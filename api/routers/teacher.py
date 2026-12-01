@@ -64,7 +64,7 @@ from src.domain.exams.open_answers import (
 )
 from src.domain.exams.results import template_results
 from src.domain.invitations import format_token
-from src.domain.learning.prealgebra import PREALGEBRA_COURSE_ID, path_record
+from src.domain.learning.prealgebra import lesson_course, path_record
 from src.domain.procedures import ReviewRoundSuperseded
 from api.config import settings
 from api.rate_limit import limiter
@@ -421,15 +421,16 @@ def student_path(student_id: int, course_id: str, user: CurrentUser, repo: RepoD
     """Spec 003 L4 (FR-042): the student's learning path — state, every answer in order and the
     post-diagnostic outcomes. Right or wrong and the tag; never the chosen value (N11)."""
     _require_teacher_student(repo, student_id, user)
-    if course_id != PREALGEBRA_COURSE_ID:
+    store = lesson_course(course_id)  # spec 003 OL (FR-066): an olympiad course shares it
+    if store is None:
         raise HTTPException(status_code=404, detail="Este curso no tiene ruta de aprendizaje")
     return {
         "student_id": student_id,
         "course_id": course_id,
         "nodes": path_record(
-            repo.get_lesson_states(student_id, course_id),
-            repo.get_lesson_answers(student_id, course_id),
-            repo.get_lesson_outcomes(student_id, course_id),
+            repo.get_lesson_states(student_id, store),
+            repo.get_lesson_answers(student_id, store),
+            repo.get_lesson_outcomes(student_id, store),
         ),
     }
 

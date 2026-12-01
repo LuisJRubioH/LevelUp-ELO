@@ -57,6 +57,7 @@ ADMIN_PASSWORD=testadmin123 python -m pytest tests/ --ignore=tests/e2e -q   # al
 python scripts/db_sync_check.py          # if a repository changed (mandatory)
 python scripts/validate_bank.py          # if items/ changed
 python scripts/build_epa8_bank.py --check   # if items/ changed (spec 008 FR-012)
+python scripts/build_olympiad_bank.py --check   # if items/ changed (spec 008 FR-039)
 cd frontend && pnpm run build            # if frontend/ changed
 python scripts/check_traceability.py     # if specs/ or a test it cites changed (--run: also runs them)
 black --check --line-length=100 src/ tests/ scripts/
@@ -70,6 +71,7 @@ $env:ADMIN_PASSWORD = "testadmin123"; python -m pytest tests/ --ignore=tests/e2e
 python scripts/db_sync_check.py
 python scripts/validate_bank.py
 python scripts/build_epa8_bank.py --check
+python scripts/build_olympiad_bank.py --check
 Push-Location frontend; pnpm run build; Pop-Location
 ```
 
@@ -615,7 +617,10 @@ Four layers in `src/` (R2). Rationale: [`docs/arquitectura.md`](docs/arquitectur
 - `selector/item_selector.py` — `AdaptiveItemSelector`: pre-filter `D ∈ [R−250, R+250]`, target
   `P ∈ [0.40, 0.75]` widened ±0.05 per step (max 10), random pick among candidates within 95 % of
   the best `P(1−P)`.
-- `learning/` — nodes, map, lessons (V2-R11 … V2-R18).
+- `learning/` — nodes, map, lessons (V2-R11 … V2-R18); `prealgebra.lesson_course` — the course
+  whose route progress a course reads and writes (Álgebra básica, and every olympiad course: spec
+  003 OL).
+- `bank/` — `rules.py` (V), `catalogue.py` (C), `recalibration.py` (L), `olympiad.py` (O).
 - `katia/katia_messages.py` — predefined KatIA messages by score band and streak.
 
 **`application/services/`** — `student_service.py` (`process_answer`, `get_next_question`,
@@ -730,6 +735,20 @@ gives block «Semillero», grade g and the name «<label> Semillero <g>°». The
 course with no entry or no name, a semillero file outside that pattern, and a catalogue entry with
 no bank file (spec 008 FR-020, FR-021).
 Blocks: `Universidad` · `Colegio` · `Concursos` · `Semillero`.
+
+**Olympiad courses** (spec 008 O, 2027 municipal olympiad): «Olimpiada 6.°» … «Olimpiada 11.°»,
+`items/bank/semillero/olimpiada_<g>.json`, block Semillero, grade g — in the catalogue of a semillero
+student of grade g only (the catalogue's `semillero_grade` reads `olimpiada_<g>`; its participants
+are imported as semillero with the form's grade). **Never edit these banks by hand**: they are
+`scripts/build_olympiad_bank.py`'s output — every non-reserved item of the grade's Semillero courses
+and of its Colegio courses (`OLYMPIAD_COLEGIO` in `src/domain/bank/olympiad.py`: 6–7 Aritmética
+básica; 8 Álgebra básica + EPA8; 9 Álgebra básica; 10–11 Trigonometría + Álgebra básica), copied
+under `OLI<g>-<source id>`, then the course's own items (its tests' unseen questions, usually
+`"reserved": true`) from `items/source/olimpiada/olimpiada_<g>.json`, ids prefixed `OLI<g>-`. After
+editing a source bank, the table or an own item: run the generator, then
+`python scripts/update_id_manifest.py`; CI runs `--check`. An id that stops being produced is
+written back retired (FR-011). Their lessons are Álgebra básica's route with its progress (spec 003
+OL, `lesson_course`).
 
 **An item's life** (spec 008 L):
 

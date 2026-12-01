@@ -9,6 +9,8 @@ to `items/bank/`; standard library only (the CI job that runs the validator inst
   (block, name). Its name is never its first item's topic (survey B14).
 - A file `items/bank/semillero/<subject>_semillero_<g>.json` needs no entry: block «Semillero»,
   grade g (6–11), name «<label> Semillero <g>°» from `SEMILLERO_SUBJECTS` (O-C3, O-C4).
+- A file `items/bank/semillero/olimpiada_<g>.json` is the olympiad course of grade g: block
+  «Semillero», grade g, name «Olimpiada <g>.°» (delivery O, FR-037; `olympiad.py`).
 - A course the catalogue does not know is not synced (O-C5) and fails validation; so does an entry
   with no bank file (O-C6).
 
@@ -21,6 +23,7 @@ from __future__ import annotations
 import re
 from typing import Iterable, NamedTuple
 
+from src.domain.bank.olympiad import olympiad_grade, olympiad_name
 from src.domain.entities import COURSE_BLOCKS, SEMILLERO_GRADES
 
 CATALOGUE_PATH = "src/domain/bank/catalogue.py"
@@ -68,13 +71,14 @@ class CourseEntry(NamedTuple):
 
 
 def semillero_grade(course_id: str) -> str | None:
-    """The grade ('6' … '11') a semillero course id ends with (`<…>_semillero_<g>`), else None.
-    The one owner of the rule (O-C8): `in_catalogue` asks it. Whether the subject is known is the
-    bank file's rule (`course_entry`), not the grade's."""
+    """The grade ('6' … '11') a semillero course id ends with (`<…>_semillero_<g>`) — or of an
+    olympiad course (`olimpiada_<g>`, delivery O, FR-037) — else None. The one owner of the rule
+    (O-C8): `in_catalogue` asks it. Whether the subject is known is the bank file's rule
+    (`course_entry`), not the grade's."""
     match = _SEMILLERO_ID.match(course_id)
     if match and match["grade"] in SEMILLERO_GRADES:
         return match["grade"]
-    return None
+    return olympiad_grade(course_id)
 
 
 def _folder(relative_path: str) -> str:
@@ -83,6 +87,9 @@ def _folder(relative_path: str) -> str:
 
 
 def _semillero_entry(course_id: str) -> CourseEntry | None:
+    olympiad = olympiad_grade(course_id)
+    if olympiad is not None:
+        return CourseEntry(SEMILLERO_BLOCK, olympiad_name(olympiad), olympiad)
     match = _SEMILLERO_ID.match(course_id)
     grade = semillero_grade(course_id)
     if not match or grade is None or match["subject"] not in SEMILLERO_SUBJECTS:
@@ -132,14 +139,14 @@ def catalogue_problems(bank_paths: Iterable[str]) -> list[str]:
             if _semillero_entry(course_id) is None:
                 problems.append(
                     f"[{path}]: un archivo de semillero se llama <materia>_semillero_<g>, con "
-                    f"materia en {{{subjects}}} y g de 6 a 11 ({CATALOGUE_PATH})"
+                    f"materia en {{{subjects}}} y g de 6 a 11, u olimpiada_<g> ({CATALOGUE_PATH})"
                 )
         elif folder:
             problems.append(
                 f"[{path}]: la sincronización lee solo items/bank/*.json e "
                 f"items/bank/{SEMILLERO_DIR}/*.json; este archivo no sería un curso"
             )
-        elif _SEMILLERO_ID.match(course_id):
+        elif _SEMILLERO_ID.match(course_id) or olympiad_grade(course_id):
             problems.append(
                 f"[{path}]: un curso de semillero va en items/bank/{SEMILLERO_DIR}/, no en la "
                 f"raíz del banco ({CATALOGUE_PATH})"

@@ -114,7 +114,7 @@ from src.domain.learning.path import (
     node_access,
 )
 from src.domain.learning.prealgebra import (
-    PREALGEBRA_COURSE_ID,
+    lesson_course,
     curriculum_map_rows,
     evaluate_interaction,
     explored_optional_branch,
@@ -1627,6 +1627,10 @@ def _lesson_with_progress(
 ) -> dict:
     """Combina el catálogo con progreso, respetando el desbloqueo secuencial.
 
+    `course_id` is the course the student opened; the progress read and repaired is that of its
+    route's course (`lesson_course`, spec 003 OL, FR-066), and the presentation band comes from the
+    opened course's diagnostic.
+
     Whether the node is open is decided by `node_access` (spec 003 L5) over the node's own data,
     the same function the map uses. In preview (spec 003 L1) every node is available and nothing
     is read or repaired for the viewer: the hub repair below writes progress.
@@ -1643,22 +1647,21 @@ def _lesson_with_progress(
             "progress": {"state": _NO_PROGRESS, "responses": {}},
             "preview": True,
         }
+    store = lesson_course(course_id)
     for node in (lesson, get_lesson(lesson["unlock_after"]) if lesson.get("unlock_after") else None):
         if node and completes_on_cards(node):
-            _complete_hub_if_cards_opened(repo, user_id, course_id, node)
-    state_of = _lesson_states(repo, user_id, course_id)
+            _complete_hub_if_cards_opened(repo, user_id, store, node)
+    state_of = _lesson_states(repo, user_id, store)
     diagnostic = repo.get_diagnostic(user_id, course_id)
     presentation = presentation_band(diagnostic.get("score_pct") if diagnostic else None)
     refused = node_access(lesson, state_of, presentation)
     if refused:
         raise HTTPException(status_code=403, detail=refused)
 
-    progress = repo.get_lesson_progress(user_id, course_id, lesson["node_id"])
-    progress["responses"] = repo.get_lesson_interactions(
-        user_id, course_id, lesson["node_id"]
-    )
+    progress = repo.get_lesson_progress(user_id, store, lesson["node_id"])
+    progress["responses"] = repo.get_lesson_interactions(user_id, store, lesson["node_id"])
     # Spec 003 L4: the post-diagnostic outcome as the server stored it, or None.
-    progress["outcome"] = repo.get_lesson_outcomes(user_id, course_id).get(lesson["node_id"])
+    progress["outcome"] = repo.get_lesson_outcomes(user_id, store).get(lesson["node_id"])
 
     lesson_payload = {**lesson}
     if (lesson.get("content") or {}).get("machines"):
@@ -1697,7 +1700,8 @@ def _lesson_with_progress(
 def lesson_detail(course_id: str, node_id: str, user: CurrentUser, repo: RepoDep):
     """Entrega metadatos curriculares sin exponer respuestas ni tocar ELO."""
     lesson = get_lesson(node_id)
-    if course_id != PREALGEBRA_COURSE_ID or lesson is None:
+    # Spec 003 OL (FR-066): Álgebra básica and every olympiad course have the route.
+    if lesson_course(course_id) is None or lesson is None:
         raise HTTPException(status_code=404, detail="Lección no encontrada")
     preview = _path_access(repo, user, course_id)
 
@@ -1719,7 +1723,8 @@ def lesson_event(
 ):
     """Registra progreso idempotente de contenido; nunca actualiza ELO."""
     lesson = get_lesson(node_id)
-    if course_id != PREALGEBRA_COURSE_ID or lesson is None:
+    store = lesson_course(course_id)  # spec 003 OL (FR-066): where the progress lives
+    if store is None or lesson is None:
         raise HTTPException(status_code=404, detail="Lección no encontrada")
     if body.event not in _LESSON_EVENTS:
         raise HTTPException(status_code=422, detail="Evento de lección inválido")
@@ -1729,11 +1734,11 @@ def lesson_event(
     if body.event == "node_completed" and current["state"] != "completed":
         # One rule for every node (spec 003 L3, FR-030): its `completion` data. A node already
         # completed stays completed (FR-004), so the check only gates a first completion.
-        answers = repo.get_lesson_interactions(user["user_id"], course_id, node_id)
+        answers = repo.get_lesson_interactions(user["user_id"], store, node_id)
         gaps = completion_gaps(lesson, answers)
         if gaps:
             raise HTTPException(status_code=409, detail=completion_refused(lesson, gaps))
-    repo.record_lesson_event(user["user_id"], course_id, node_id, body.event)
+    repo.record_lesson_event(user["user_id"], store, node_id, body.event)
     return LessonDetailResponse(
         **_lesson_with_progress(repo, user["user_id"], course_id, lesson)
     )
@@ -1752,7 +1757,8 @@ def lesson_interaction(
 ):
     """Evalúa y guarda solo una selección cerrada; no acepta texto libre."""
     lesson = get_lesson(node_id)
-    if course_id != PREALGEBRA_COURSE_ID or lesson is None:
+    store = lesson_course(course_id)  # spec 003 OL (FR-066): where the progress lives
+    if store is None or lesson is None:
         raise HTTPException(status_code=404, detail="Lección no encontrada")
     _refuse_preview(_path_access(repo, user, course_id))
     _lesson_with_progress(repo, user["user_id"], course_id, lesson)
@@ -1762,7 +1768,7 @@ def lesson_interaction(
 
     repo.save_lesson_interaction(
         user["user_id"],
-        course_id,
+        store,
         node_id,
         result["interaction_id"],
         result["selected_option"],
@@ -1770,14 +1776,14 @@ def lesson_interaction(
         result["misconception_tag"],
     )
     if completes_on_cards(lesson):
-        _complete_hub_if_cards_opened(repo, user["user_id"], course_id, lesson)
+        _complete_hub_if_cards_opened(repo, user["user_id"], store, lesson)
     # Spec 003 L4 (FR-041): the answer that finishes the post-diagnostic stores its outcome.
     outcome = None
     if is_post_diagnostic(lesson, result["interaction_id"]):
-        answers = repo.get_lesson_interactions(user["user_id"], course_id, node_id)
+        answers = repo.get_lesson_interactions(user["user_id"], store, node_id)
         outcome = post_diagnostic_outcome(lesson, answers)
         if outcome:
-            repo.save_lesson_outcome(user["user_id"], course_id, node_id, **outcome)
+            repo.save_lesson_outcome(user["user_id"], store, node_id, **outcome)
     return LessonInteractionResponse(**result, outcome=outcome["outcome"] if outcome else None)
 
 
@@ -1788,12 +1794,13 @@ def prealgebra_summary(course_id: str, user: CurrentUser, repo: RepoDep):
     No afecta ELO. MVP: persiste/lee misconceptions de las interacciones y
     propone hasta 4 nodos de repaso. Sin panel docente todavía.
     """
-    if course_id != PREALGEBRA_COURSE_ID:
+    store = lesson_course(course_id)  # spec 003 OL (FR-066)
+    if store is None:
         raise HTTPException(status_code=404, detail="Este curso no tiene ruta de aprendizaje")
     # One student's progress: a preview has none to summarise (the teacher's view is L4).
     _refuse_preview(_path_access(repo, user, course_id))
-    state_of = _lesson_states(repo, user["user_id"], course_id)
-    history = repo.get_lesson_answers(user["user_id"], course_id)
+    state_of = _lesson_states(repo, user["user_id"], store)
+    history = repo.get_lesson_answers(user["user_id"], store)
     summary = path_summary(
         state_of, lambda node_id: [a for a in history if a["node_id"] == node_id]
     )
@@ -1812,7 +1819,7 @@ def course_map(course_id: str, user: CurrentUser, repo: RepoDep):
                 MapNode(**{**row, "state": "available"})
                 for row in curriculum_map_rows(lambda _node: _NO_PROGRESS)
             ]
-            if course_id == PREALGEBRA_COURSE_ID
+            if lesson_course(course_id)
             else []
         )
         course_name = next(
@@ -1875,11 +1882,12 @@ def course_map(course_id: str, user: CurrentUser, repo: RepoDep):
     raw = raw[:30]  # tope de nodos para no saturar el mapa
 
     curriculum: list[MapNode] = []
-    if course_id == PREALGEBRA_COURSE_ID:
+    if lesson_course(course_id):
         # Una sola lectura del progreso (`_lesson_states`). La ruta, sus estados y qué nodos
         # se muestran los decide el dominio con `node_access` sobre los datos de cada nodo
-        # (spec 003 L5): el endpoint no sabe de nodos concretos.
-        _state_of = _lesson_states(repo, user["user_id"], course_id)
+        # (spec 003 L5): el endpoint no sabe de nodos concretos. Spec 003 OL (FR-066): una
+        # materia de Olimpiada muestra la ruta de Colegio con el avance de Álgebra básica.
+        _state_of = _lesson_states(repo, user["user_id"], lesson_course(course_id))
         band = presentation_band(diagnostic.get("score_pct") if diagnostic else None)
         curriculum = [MapNode(**row) for row in curriculum_map_rows(_state_of, band=band)]
 

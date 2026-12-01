@@ -26,6 +26,8 @@ freely is stored.
   question (L6)
 - `api/routers/student.py` — the lesson, event, interaction, summary and map endpoints (shared
   with spec 001)
+- `api/routers/teacher.py` — the teacher's view of a student's path (L4; OL: an olympiad course's
+  shared progress)
 - `api/schemas/student.py` — what the lesson endpoints send (shared with spec 001)
 - `frontend/src/pages/Student/Lesson.tsx`
 - `frontend/src/pages/Student/CourseMap.tsx` (shared with spec 001)
@@ -46,6 +48,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **L4** | What the teacher sees: the post-diagnostic outcome and an answer history, no free text | closed |
 | **L5** | Unlock rules from data only; the map and the API share them | closed |
 | **L6** | Feedback that tells a partial answer from a wrong one, and worked-example steps the student thinks through before seeing them (QA round 1) | closed |
+| **OL** | The olympiad courses (spec 008 O) show the Colegio route with the same progress as Álgebra básica: a lesson done from one is done in the other; access stays the opened course's | closed |
 
 ## Clarifications
 
@@ -79,6 +82,16 @@ request that completes a delivery marks it closed and fills all its rows.
 - Q: Does this delivery cover the node's default message, the internal node codes in the texts, or
   the grade at registration? → A: no. The first two are content (decisions D3 and D5, AGENTS
   V2-R11); the third is spec 004 FR-040 as it stands (D4).
+
+### Session 2026-12-01 (delivery OL)
+
+- Q: The route exists only in Álgebra básica and progress is kept per student × course. How do its
+  lessons reach an olympiad course (spec 008 FR-037)? → A: shared progress (user, 2026-12-01): the
+  olympiad course's map shows the Colegio route and its progress is Álgebra básica's — a student
+  never repeats a lesson.
+- Who may walk it stays FR-010's rule over the course opened: a student of «Olimpiada 8.°» walks
+  the route from there without being enrolled in Álgebra básica. The presentation band comes from
+  the opened course's diagnostic, as before.
 
 ### State of the survey's findings on 2026-10-18
 
@@ -215,6 +228,22 @@ fourth, opened in each of the three presentations.
 5. **US8-AS5** — **Given** a student in the «básico» presentation, **When** they open a worked
    example, **Then** no step is withheld.
 
+### User Story 9 - The olympiad course has the Colegio lessons, without repeating them (Priority: P2) — OL
+
+**Why this priority**: the olympiad's students prepare in their grade's course; the lessons are
+Colegio's, and one who already walked them in Álgebra básica must not walk them again.
+
+**Independent Test**: a student enrolled in «Olimpiada 8.°» completes a lesson there; Álgebra
+básica's progress shows it, and the olympiad map shows what was done in Álgebra básica.
+
+**Acceptance Scenarios**:
+
+1. **US9-AS1** — **Given** a student enrolled in an olympiad course, **When** they open its map,
+   **Then** it lists the route's nodes beside the course's practice topics.
+2. **US9-AS2** — **Given** a lesson completed or answered from the olympiad course, **When** the
+   student opens Álgebra básica's route (or the olympiad's again), **Then** the same progress
+   shows: it is stored once, as Álgebra básica's.
+
 ### Edge Cases
 
 - **A multiple-answer question with one right option** (9 of the 52 abstraction questions): it
@@ -302,6 +331,14 @@ fourth, opened in each of the three presentations.
 - **FR-065** [AS-IS]: The system shall send nothing to the server when a step of a worked example
   is shown.
 
+**The olympiad courses (OL)**
+
+- **FR-066** [CHANGE]: The system shall give each olympiad course (spec 008 FR-037) Álgebra
+  básica's route with its progress: the map, the lesson, its events and answers, the summary and
+  the teacher's view of a student's path, asked for the olympiad course, shall read and write
+  Álgebra básica's progress, while access remains FR-010's over the olympiad course; a course with
+  no route keeps answering 404.
+
 ### Key Entities
 
 - **Node**: one lesson of the path — its unlock data, its interactions and which of them are
@@ -354,6 +391,8 @@ fourth, opened in each of the three presentations.
 ## Out of Scope *(mandatory)*
 
 - Content authoring — AGENTS V2-R11 … V2-R18 and their tests (owner, decision 7).
+- A route of the olympiad's own, or lessons written for a grade: the olympiad courses show
+  Colegio's route as it is (OL).
 - Ratings and practice item selection — spec 001; persistence mechanics — spec 002; the item
   bank — spec 008.
 - Visual design beyond AGENTS D1 … D5.
@@ -409,9 +448,12 @@ request that closes their delivery.
 | US8-AS3 | L6 | `frontend/e2e/spec003-l6-worked-example.spec.ts › la solución espera a que todos los pasos estén a la vista` |
 | US8-AS4 | L6 | `frontend/e2e/spec003-l6-worked-example.spec.ts › mostrar un paso no envía nada al servidor`<br>`frontend/e2e/spec003-l6-worked-example.spec.ts › un paso retenido invita a pensarlo y se revela con su control` |
 | US8-AS5 | L6 | `frontend/e2e/spec003-l6-worked-example.spec.ts › básico no retiene ningún paso` |
+| US9-AS1 | OL | `tests/integration/test_spec003_ol_shared_route.py::test_spec003_ol_the_olympiad_map_shows_the_colegio_route` |
+| US9-AS2 | OL | `tests/integration/test_spec003_ol_shared_route.py::test_spec003_ol_progress_is_shared_both_ways` |
 | FR-060 | L6 | `tests/unit/domain/test_spec003_l6_feedback.py::test_right_options_only_but_not_all_is_told_so`<br>`tests/unit/domain/test_spec003_l6_feedback.py::test_no_right_only_selection_gets_the_message_of_a_wrong_answer`<br>`tests/unit/domain/test_spec003_l6_feedback.py::test_every_key_a_multiple_answer_interaction_answers_has_a_text_in_its_node`<br>`tests/unit/domain/test_spec003_l6_feedback.py::test_the_shared_texts_name_no_option`<br>`tests/integration/test_spec003_l6_feedback.py::test_the_lesson_response_carries_the_text_of_the_key_the_server_answers` |
 | FR-061 | L6 | `tests/unit/domain/test_spec003_l6_feedback.py::test_a_selection_with_a_wrong_option_is_told_so`<br>`tests/unit/domain/test_spec003_l6_feedback.py::test_every_key_a_multiple_answer_interaction_answers_has_a_text_in_its_node`<br>`tests/unit/domain/test_spec003_l6_feedback.py::test_the_shared_texts_name_no_option`<br>`tests/integration/test_spec003_l6_feedback.py::test_the_lesson_response_carries_the_text_of_the_key_the_server_answers` |
 | FR-062 | L6 | `tests/unit/domain/test_spec003_l6_feedback.py::test_grade_and_tag_of_every_multiple_answer_selection_are_unchanged` |
 | FR-063 | L6 | `frontend/e2e/spec003-l6-worked-example.spec.ts › básico no retiene ningún paso`<br>`frontend/e2e/spec003-l6-worked-example.spec.ts › intermedio retiene los dos últimos pasos y avanzado los tres últimos` |
 | FR-064 | L6 | `frontend/e2e/spec003-l6-worked-example.spec.ts › un paso retenido invita a pensarlo y se revela con su control`<br>`frontend/e2e/spec003-l6-worked-example.spec.ts › la autoexplicación aparece con su paso, no antes`<br>`frontend/e2e/spec003-l6-worked-example.spec.ts › la solución espera a que todos los pasos estén a la vista` |
 | FR-065 | L6 | `frontend/e2e/spec003-l6-worked-example.spec.ts › mostrar un paso no envía nada al servidor`<br>`frontend/e2e/spec003-l6-worked-example.spec.ts › un paso retenido invita a pensarlo y se revela con su control` |
+| FR-066 | OL | `tests/integration/test_spec003_ol_shared_route.py::test_spec003_ol_the_olympiad_map_shows_the_colegio_route`<br>`tests/integration/test_spec003_ol_shared_route.py::test_spec003_ol_progress_is_shared_both_ways`<br>`tests/integration/test_spec003_ol_shared_route.py::test_spec003_ol_only_a_student_of_the_opened_course_walks_it`<br>`tests/integration/test_spec003_ol_shared_route.py::test_spec003_ol_a_course_without_the_route_has_no_lessons`<br>`tests/integration/test_spec003_ol_shared_route.py::test_spec003_ol_the_teacher_reads_the_same_path` |

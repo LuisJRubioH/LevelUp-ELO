@@ -1,0 +1,3478 @@
+[
+    {
+        "id": "OLI7-as_7_01",
+        "content": "La suma de dos enteros positivos es 4 veces el número más pequeño. La diferencia positiva de sus cuadrados es 8 veces el número más grande. ¿Cuál es el producto de los dos números?",
+        "difficulty": 1000,
+        "topic": "Ecuaciones",
+        "options": [
+            "12",
+            "13",
+            "15",
+            "27"
+        ],
+        "correct_option": "27",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[Específica: Ecuaciones e Inecuaciones]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_02",
+        "content": "Una caja rectangular cerrada tiene superficie de 1000 cm². Su longitud es el doble del ancho y su altura es seis veces su ancho. ¿Cuál es el volumen de la caja?",
+        "difficulty": 1050,
+        "topic": "Ecuaciones y volumen",
+        "options": [
+            "1000 cm³",
+            "1500 cm³",
+            "1700 cm³",
+            "2000 cm³"
+        ],
+        "correct_option": "1500 cm³",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_03",
+        "content": "Si $\\frac{x-y}{x+y} = \\frac{9}{13}$, encuentre el valor de $\\frac{x^2}{y^2}$.",
+        "difficulty": 1100,
+        "topic": "Proporciones y álgebra",
+        "options": [
+            "$\\frac{121}{4}$",
+            "$\\frac{120}{7}$",
+            "$\\frac{123}{2}$",
+            "$\\frac{25}{4}$"
+        ],
+        "correct_option": "$\\frac{121}{4}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Modelación Algebraica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_04",
+        "content": "Factorice por completo la expresión: $3(2x - 1)^2(2)(x + 3)^{1/2} + (2x - 1)^3\\left(\\frac{1}{2}\\right)(x + 3)^{-1/2}$",
+        "difficulty": 1100,
+        "topic": "Factorización",
+        "options": [
+            "$\\frac{7}{2} (2x - 1)^2 (2x + 5) (x + 3)^{-1/2}$",
+            "$7(2x - 1)^2 (2x + 5) (x + 3)^{-1/2}$",
+            "$\\frac{7}{2} (2x - 1)^2 (x + 3)^{-1/2}$",
+            "$\\frac{7}{2} (2x - 1)^2 (2x + 5) (x + 3)^{1/2}$"
+        ],
+        "correct_option": "$\\frac{7}{2} (2x - 1)^2 (2x + 5) (x + 3)^{-1/2}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Factorización y Simplificación]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_05",
+        "content": "Factorice por completo la expresión: $(x^2 + 3)^{-1/3} - \\frac{2}{3}x^2(x^2 + 3)^{-4/3}$",
+        "difficulty": 1050,
+        "topic": "Factorización",
+        "options": [
+            "$\\frac{x^2 + 9}{3} (x^2 + 3)^{-4/3}$",
+            "$\\frac{x^2 + 9}{3} (x^2 + 3)^{-1/3}$",
+            "$(x^2 + 9)(x^2 + 3)^{-4/3}$",
+            "$\\frac{x^2 + 9}{3} (x^2 + 3)^{4/3}$"
+        ],
+        "correct_option": "$\\frac{x^2 + 9}{3} (x^2 + 3)^{-4/3}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Factorización y Simplificación]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_06",
+        "content": "Factorice por completo la expresión: $\\frac{1}{2}x^{-1/2}(3x + 4)^{1/2} - \\frac{3}{2}x^{1/2}(3x + 4)^{-1/2}$",
+        "difficulty": 1050,
+        "topic": "Factorización",
+        "options": [
+            "$2x^{-1/2}(3x + 4)^{-1/2}$",
+            "$2x^{1/2}(3x + 4)^{-1/2}$",
+            "$2x^{-1/2}(3x + 4)^{1/2}$",
+            "$\\frac{1}{2}x^{-1/2}(3x + 4)^{-1/2}$"
+        ],
+        "correct_option": "$2x^{-1/2}(3x + 4)^{-1/2}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Factorización y Simplificación]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_07",
+        "content": "Factorice por completo la expresión: $(x - 1)(x + 2)^2 - (x - 1)^2(x + 2)$",
+        "difficulty": 700,
+        "topic": "Factorización",
+        "options": [
+            "$3(x - 1)(x + 2)$",
+            "$(x - 1)(x + 2)^2$",
+            "$(x - 1)^2(x + 2)$",
+            "$3(x - 1)^2(x + 2)^2$"
+        ],
+        "correct_option": "$3(x - 1)(x + 2)$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Factorización y Simplificación]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_08",
+        "content": "Factorice por completo la expresión: $y^4(y + 2)^3 + y^5(y + 2)^4$",
+        "difficulty": 700,
+        "topic": "Factorización",
+        "options": [
+            "$y^4(y + 2)^3 (y + 1)^2$",
+            "$y^4(y + 2)^3 (y^2 + 2y + 1)$",
+            "$y^5(y + 2)^4$",
+            "$y^4(y + 2)^3 (y - 1)^2$"
+        ],
+        "correct_option": "$y^4(y + 2)^3 (y + 1)^2$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Factorización y Simplificación]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_09",
+        "content": "Factorice por completo la expresión: $(a^2 + 1)^2 - 7(a^2 + 1) + 10$",
+        "difficulty": 750,
+        "topic": "Factorización",
+        "options": [
+            "$(a - 1)(a + 1)(a - 2)(a + 2)$",
+            "$(a^2 - 1)(a^2 - 4)$",
+            "$(a - 1)(a + 1)(a^2 - 4)$",
+            "$(a^2 - 1)(a - 2)(a + 2)$"
+        ],
+        "correct_option": "$(a - 1)(a + 1)(a - 2)(a + 2)$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Factorización y Simplificación]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_10",
+        "content": "Factorice por completo la expresión: $(a^2 + 2a)^2 - 2(a^2 + 2a) - 3$",
+        "difficulty": 750,
+        "topic": "Factorización",
+        "options": [
+            "$(a + 3)(a - 1)(a + 1)^2$",
+            "$(a^2 + 2a - 3)(a + 1)^2$",
+            "$(a + 3)(a - 1)(a^2 + 2a + 1)$",
+            "$(a + 3)(a + 1)(a - 1)^2$"
+        ],
+        "correct_option": "$(a + 3)(a - 1)(a + 1)^2$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Factorización y Simplificación]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_11",
+        "content": "La ecuación dada es lineal o equivalente a una ecuación lineal. Resuelva la ecuación: $\\frac{1}{x} = \\frac{4}{3x} + 1$",
+        "difficulty": 650,
+        "topic": "Ecuaciones",
+        "options": [
+            "$x = \\frac{1}{3}$",
+            "$x = -\\frac{1}{3}$",
+            "$x = 3$",
+            "$x = -3$"
+        ],
+        "correct_option": "$x = -\\frac{1}{3}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ecuaciones e Inecuaciones]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_12",
+        "content": "De la siguiente ecuación, despeje la variable indicada: $V = \\frac{1}{3}\\pi r^2 h$; despeje $r$.",
+        "difficulty": 650,
+        "topic": "Ecuaciones",
+        "options": [
+            "$r = \\sqrt{\\frac{3V}{\\pi h}}$",
+            "$r = \\frac{3V}{\\pi h}$",
+            "$r = \\sqrt{\\frac{V}{3\\pi h}}$",
+            "$r = \\frac{\\sqrt{3V}}{\\pi h}$"
+        ],
+        "correct_option": "$r = \\sqrt{\\frac{3V}{\\pi h}}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ecuaciones e Inecuaciones]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_13",
+        "content": "De la siguiente ecuación, despeje la variable indicada: $F = G\\frac{mM}{r^2}$; despeje $r$.",
+        "difficulty": 650,
+        "topic": "Ecuaciones",
+        "options": [
+            "$r = \\sqrt{\\frac{G m M}{F}}$",
+            "$r = \\frac{G m M}{F}$",
+            "$r = \\sqrt{\\frac{F}{G m M}}$",
+            "$r = \\frac{\\sqrt{G m M}}{F}$"
+        ],
+        "correct_option": "$r = \\sqrt{\\frac{G m M}{F}}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ecuaciones e Inecuaciones]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_14",
+        "content": "De la siguiente ecuación, despeje la variable indicada: $a^2 + b^2 = c^2$; despeje $b$.",
+        "difficulty": 550,
+        "topic": "Ecuaciones",
+        "options": [
+            "$b = \\sqrt{c^2 - a^2}$",
+            "$b = c - a$",
+            "$b = \\sqrt{a^2 - c^2}$",
+            "$b = \\sqrt{c^2 + a^2}$"
+        ],
+        "correct_option": "$b = \\sqrt{c^2 - a^2}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ecuaciones e Inecuaciones]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_15",
+        "content": "De la siguiente ecuación, despeje la variable indicada: $A = P\\left(1 + \\frac{i}{100}\\right)^2$; despeje $i$.",
+        "difficulty": 750,
+        "topic": "Ecuaciones",
+        "options": [
+            "$i = 100\\left(\\sqrt{\\frac{A}{P}} - 1\\right)$",
+            "$i = \\sqrt{\\frac{A}{P}} - 1$",
+            "$i = 100\\left(\\sqrt{\\frac{A}{P}} + 1\\right)$",
+            "$i = \\frac{\\sqrt{A} - \\sqrt{P}}{100}$"
+        ],
+        "correct_option": "$i = 100\\left(\\sqrt{\\frac{A}{P}} - 1\\right)$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ecuaciones e Inecuaciones]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_16",
+        "content": "De la siguiente ecuación, despeje la variable indicada: $h = \\frac{1}{2}gt^2 + v_0t$; despeje $t$.",
+        "difficulty": 800,
+        "topic": "Ecuaciones",
+        "options": [
+            "$t = \\frac{-v_0 + \\sqrt{v_0^2 + 2gh}}{g}$",
+            "$t = \\frac{v_0 \\pm \\sqrt{v_0^2 + 2gh}}{g}$",
+            "$t = \\frac{-v_0 \\pm \\sqrt{v_0^2 + 2gh}}{g}$",
+            "$t = \\frac{v_0 \\pm \\sqrt{v_0^2 - 2gh}}{g}$"
+        ],
+        "correct_option": "$t = \\frac{-v_0 \\pm \\sqrt{v_0^2 + 2gh}}{g}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ecuaciones e Inecuaciones]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_17",
+        "content": "De la siguiente ecuación, despeje la variable indicada: $S = \\frac{n(n + 1)}{2}$; despeje $n$.",
+        "difficulty": 700,
+        "topic": "Ecuaciones",
+        "options": [
+            "$n = \\frac{-1 + \\sqrt{1 + 8S}}{2}$",
+            "$n = \\frac{1 + \\sqrt{1 + 8S}}{2}$",
+            "$n = \\frac{-1 \\pm \\sqrt{1 + 8S}}{2}$",
+            "$n = \\frac{1 \\pm \\sqrt{1 - 8S}}{2}$"
+        ],
+        "correct_option": "$n = \\frac{-1 \\pm \\sqrt{1 + 8S}}{2}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ecuaciones e Inecuaciones]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_18",
+        "content": "Una compañía que renta vehículos cobra USD 65 al día y 20 centavos por milla por rentar un camión. Miguel rentó un camión durante 3 días y su cuenta fue de USD 275. ¿Cuántas millas recorrió?",
+        "difficulty": 600,
+        "topic": "Ecuaciones",
+        "options": [
+            "350",
+            "380",
+            "400",
+            "420"
+        ],
+        "correct_option": "400",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[Específica: Ecuaciones e Inecuaciones]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_19",
+        "content": "Una compañía de telefonía celular cobra una cuota mensual de USD 10 por los primeros 1000 mensajes de texto y 10 centavos por cada mensaje adicional. La cuenta de Miriam por mensajes de texto para el mes de junio es de USD 38.50. ¿Cuántos mensajes de texto envió ella ese mes?",
+        "difficulty": 650,
+        "topic": "Paridad e imparidad",
+        "options": [
+            "1250",
+            "1285",
+            "1300",
+            "1350"
+        ],
+        "correct_option": "1285",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Teoría de Números]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_20",
+        "content": "Felicia invirtió USD 12,000, una parte al $\\frac{4}{5}\\%$ anual y el resto al $4\\%$ anual. Después de 1 año, el interés total fue de USD 525. ¿Cuánto invirtió a cada tasa?",
+        "difficulty": 800,
+        "topic": "Paridad e imparidad",
+        "options": [
+            "$\\$1{,}500$ al 0.8%, $\\$10{,}500$ al 4%",
+            "$\\$1{,}406.25$ al 0.8%, $\\$10{,}593.75$ al 4%",
+            "$\\$1{,}200$ al 0.8%, $\\$10{,}800$ al 4%",
+            "$\\$1{,}800$ al 0.8%, $\\$10{,}200$ al 4%"
+        ],
+        "correct_option": "$\\$1{,}406.25$ al 0.8%, $\\$10{,}593.75$ al 4%",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Teoría de Números]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_21",
+        "content": "¿Qué tasa anual de interés debe ganar una persona sobre una inversión de USD 3500 para recibir USD 262.50 de interés después de 1 año?",
+        "difficulty": 550,
+        "topic": "Álgebra aplicada",
+        "options": [
+            "5.5%",
+            "6.5%",
+            "7.5%",
+            "8.5%"
+        ],
+        "correct_option": "7.5%",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[Específica: Modelación Algebraica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_22",
+        "content": "Una mujer gana 15% más que su esposo. Juntos ganan $\\$69{,}875$ al año. ¿Cuál es el salario anual del esposo?",
+        "difficulty": 600,
+        "topic": "Álgebra aplicada",
+        "options": [
+            "$\\$30{,}000$",
+            "$\\$31{,}500$",
+            "$\\$32{,}500$",
+            "$\\$33{,}500$"
+        ],
+        "correct_option": "$\\$32{,}500$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[Específica: Modelación Algebraica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_23",
+        "content": "Camilo hereda dinero, lo combina con sus USD 22,000 ahorrados, duplica el total y termina con USD 134,000. ¿Cuánto heredó?",
+        "difficulty": 600,
+        "topic": "Ecuaciones",
+        "options": [
+            "$\\$40{,}000$",
+            "$\\$43{,}000$",
+            "$\\$45{,}000$",
+            "$\\$48{,}000$"
+        ],
+        "correct_option": "$\\$45{,}000$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[Específica: Ecuaciones e Inecuaciones]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_24",
+        "content": "Elena gana USD 7.50 por hora, pero si trabaja más de 35 horas a la semana le pagan 1.5 veces su salario regular por las horas extra. En una semana gana USD 352.50. ¿Cuántas horas extra trabajó?",
+        "difficulty": 650,
+        "topic": "Álgebra aplicada",
+        "options": [
+            "6",
+            "7",
+            "8",
+            "9"
+        ],
+        "correct_option": "8",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[Específica: Modelación Algebraica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_25",
+        "content": "Un plomero cobra USD 45/h y su ayudante USD 25/h. El plomero trabaja el doble de tiempo que el ayudante, y el cobro total es USD 4025. ¿Cuántas horas trabajó cada uno?",
+        "difficulty": 700,
+        "topic": "Álgebra aplicada",
+        "options": [
+            "Ayudante 30h, Plomero 60h",
+            "Ayudante 35h, Plomero 70h",
+            "Ayudante 40h, Plomero 80h",
+            "Ayudante 25h, Plomero 50h"
+        ],
+        "correct_option": "Ayudante 35h, Plomero 70h",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[Específica: Modelación Algebraica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_26",
+        "content": "Un padre tiene cuatro veces la edad de su hija; en 6 años, tendrá tres veces la edad que actualmente tiene su hija. ¿Cuál es la edad actual de la hija?",
+        "difficulty": 650,
+        "topic": "Álgebra aplicada",
+        "options": [
+            "10",
+            "11",
+            "12",
+            "13"
+        ],
+        "correct_option": "12",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[Específica: Modelación Algebraica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_27",
+        "content": "Hace siete años, un actor tenía 11 veces la edad de su hija; ahora tiene cuatro veces su edad. ¿Cuál es la edad del actor?",
+        "difficulty": 700,
+        "topic": "Álgebra aplicada",
+        "options": [
+            "35",
+            "38",
+            "40",
+            "42"
+        ],
+        "correct_option": "40",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[Específica: Modelación Algebraica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_28",
+        "content": "Hank Aaron conectó 41 cuadrangulares más que Babe Ruth. Juntos conectaron 1469. ¿Cuántos conectó Babe Ruth?",
+        "difficulty": 550,
+        "topic": "Ecuaciones",
+        "options": [
+            "700",
+            "707",
+            "714",
+            "721"
+        ],
+        "correct_option": "714",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ecuaciones e Inecuaciones]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_29",
+        "content": "Un monedero contiene igual número de monedas de 1, 5 y 10 centavos. El valor total es $\\$1.44$. ¿Cuántas monedas de cada tipo contiene?",
+        "difficulty": 600,
+        "topic": "Ecuaciones",
+        "options": [
+            "8",
+            "9",
+            "10",
+            "12"
+        ],
+        "correct_option": "9",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ecuaciones e Inecuaciones]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_30",
+        "content": "Mary tiene $\\$3.00$ en monedas de 5, 10 y 25 centavos. Ella tiene el doble de monedas de 10 que de 25, y cinco más de monedas de 5 que de 10 centavos. ¿Cuántas monedas de cada tipo tiene?",
+        "difficulty": 750,
+        "topic": "Ecuaciones",
+        "options": [
+            "5¢: 15, 10¢: 10, 25¢: 5",
+            "5¢: 10, 10¢: 5, 25¢: 10",
+            "5¢: 12, 10¢: 8, 25¢: 6",
+            "5¢: 15, 10¢: 12, 25¢: 6"
+        ],
+        "correct_option": "5¢: 15, 10¢: 10, 25¢: 5",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ecuaciones e Inecuaciones]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_31",
+        "content": "Una botella contiene 750 mL de jugo de frutas con concentración 50%. Jill quita 100 mL y agrega 100 mL de otro ponche, reduciendo la concentración al 48%. ¿Cuál era la concentración del ponche que agregó?",
+        "difficulty": 800,
+        "topic": "Ecuaciones",
+        "options": [
+            "30%",
+            "35%",
+            "40%",
+            "45%"
+        ],
+        "correct_option": "35%",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[Específica: Ecuaciones e Inecuaciones]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_32",
+        "content": "Un comerciante mezcla té de USD 3.00/lb con té de USD 2.75/lb para obtener 80 lb de mezcla a USD 2.90/lb. ¿Cuántas libras de cada tipo debe usar?",
+        "difficulty": 650,
+        "topic": "Paridad e imparidad",
+        "options": [
+            "$\\$3.00$: 40 lb, $\\$2.75$: 40 lb",
+            "$\\$3.00$: 48 lb, $\\$2.75$: 32 lb",
+            "$\\$3.00$: 50 lb, $\\$2.75$: 30 lb",
+            "$\\$3.00$: 45 lb, $\\$2.75$: 35 lb"
+        ],
+        "correct_option": "$\\$3.00$: 48 lb, $\\$2.75$: 32 lb",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Teoría de Números]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_33",
+        "content": "Candy tarda 70 minutos en entregar todos los periódicos; Tim tarda 80 minutos. ¿Cuánto tiempo les lleva a los dos cuando trabajan juntos?",
+        "difficulty": 650,
+        "topic": "Álgebra aplicada",
+        "options": [
+            "35 min",
+            "$\\frac{112}{3}$ min",
+            "38 min",
+            "40 min"
+        ],
+        "correct_option": "$\\frac{112}{3}$ min",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[Específica: Modelación Algebraica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_34",
+        "content": "Stan e Hilda podan el césped juntos en 40 minutos. Hilda trabaja el doble de rápido que Stan. ¿Cuánto tiempo le lleva a Stan podar el césped solo?",
+        "difficulty": 700,
+        "topic": "Álgebra aplicada",
+        "options": [
+            "90 min",
+            "100 min",
+            "120 min",
+            "150 min"
+        ],
+        "correct_option": "120 min",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[Específica: Modelación Algebraica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_35",
+        "content": "Betty y Karen pintan juntas una casa en dos tercios del tiempo que tarda Karen sola. Betty tarda 6 horas sola. ¿Cuánto tarda Karen sola?",
+        "difficulty": 800,
+        "topic": "Álgebra aplicada",
+        "options": [
+            "2 h",
+            "3 h",
+            "4 h",
+            "5 h"
+        ],
+        "correct_option": "3 h",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[Específica: Modelación Algebraica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_36",
+        "content": "Un vendedor viaja 120 millas a velocidad constante, luego 150 millas a 10 mi/h más. El segundo tramo tomó 6 minutos más que el primero. ¿Cuál fue su velocidad en el primer tramo?",
+        "difficulty": 850,
+        "topic": "Álgebra aplicada",
+        "options": [
+            "40 mi/h",
+            "45 mi/h",
+            "50 mi/h",
+            "55 mi/h"
+        ],
+        "correct_option": "50 mi/h",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[Específica: Modelación Algebraica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_37",
+        "content": "Kiran viajó 250 millas, luego 360 millas a 10 mi/h más. El viaje total tomó 11 horas. ¿Cuál fue su velocidad en el primer tramo?",
+        "difficulty": 850,
+        "topic": "Álgebra aplicada",
+        "options": [
+            "45 mi/h",
+            "48 mi/h",
+            "50 mi/h",
+            "52 mi/h"
+        ],
+        "correct_option": "50 mi/h",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[Específica: Modelación Algebraica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_38",
+        "content": "A una tripulación les tomó 2 h 40 min remar 6 km corriente arriba y regresar. Si la rapidez de la corriente era de 3 km/h, ¿cuál era la velocidad de remar de la tripulación en aguas tranquilas?",
+        "difficulty": 800,
+        "topic": "Álgebra aplicada",
+        "options": [
+            "4 km/h",
+            "5 km/h",
+            "6 km/h",
+            "7 km/h"
+        ],
+        "correct_option": "6 km/h",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[Específica: Modelación Algebraica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_39",
+        "content": "Simplifique la expresión: $\\frac{3(x + 2)^2(x - 3)^2 - (x + 2)^3(2)(x - 3)}{(x - 3)^4}$",
+        "difficulty": 900,
+        "topic": "Ecuaciones",
+        "options": [
+            "$\\frac{(x + 2)^2 (x - 13)}{(x - 3)^3}$",
+            "$\\frac{(x + 2)^2 (x - 13)}{(x - 3)^4}$",
+            "$\\frac{(x + 2)^2 (x - 13)}{(x - 3)^2}$",
+            "$\\frac{(x + 2)^2 (x - 13)}{(x - 3)}$"
+        ],
+        "correct_option": "$\\frac{(x + 2)^2 (x - 13)}{(x - 3)^3}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ecuaciones e Inecuaciones]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_40",
+        "content": "Simplifique la expresión: $\\frac{2x(x + 6)^4 - x^2(4)(x + 6)^3}{(x + 6)^8}$",
+        "difficulty": 900,
+        "topic": "Ecuaciones",
+        "options": [
+            "$\\frac{2x(6 - x)}{(x + 6)^5}$",
+            "$\\frac{2x(6 - x)}{(x + 6)^4}$",
+            "$\\frac{2x(6 - x)}{(x + 6)^6}$",
+            "$\\frac{2x(6 - x)}{(x + 6)^3}$"
+        ],
+        "correct_option": "$\\frac{2x(6 - x)}{(x + 6)^5}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ecuaciones e Inecuaciones]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_41",
+        "content": "Simplifique la expresión: $\\frac{2(1 + x)^{1/2} - x(1 + x)^{-1/2}}{x + 1}$",
+        "difficulty": 850,
+        "topic": "Ecuaciones",
+        "options": [
+            "$\\frac{x + 2}{(1 + x)^{3/2}}$",
+            "$\\frac{x + 2}{(1 + x)^{1/2}}$",
+            "$\\frac{x + 2}{(1 + x)^{5/2}}$",
+            "$\\frac{x + 2}{(1 + x)^{2}}$"
+        ],
+        "correct_option": "$\\frac{x + 2}{(1 + x)^{3/2}}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ecuaciones e Inecuaciones]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_42",
+        "content": "Simplifique la expresión: $\\frac{(1 - x^2)^{1/2} + x^2(1 - x^2)^{-1/2}}{1 - x^2}$",
+        "difficulty": 850,
+        "topic": "Ecuaciones",
+        "options": [
+            "$\\frac{1}{(1 - x^2)^{1/2}}$",
+            "$\\frac{1}{(1 - x^2)^{3/2}}$",
+            "$\\frac{1}{(1 - x^2)^{5/2}}$",
+            "$\\frac{1}{(1 - x^2)^{2}}$"
+        ],
+        "correct_option": "$\\frac{1}{(1 - x^2)^{3/2}}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ecuaciones e Inecuaciones]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_43",
+        "content": "Simplifique la expresión: $\\frac{3(1 + x)^{1/3} - x(1 + x)^{-2/3}}{(1 + x)^{2/3}}$",
+        "difficulty": 850,
+        "topic": "Ecuaciones",
+        "options": [
+            "$\\frac{3 + 2x}{(1 + x)^{2/3}}$",
+            "$\\frac{3 + 2x}{(1 + x)^{4/3}}$",
+            "$\\frac{3 + 2x}{(1 + x)^{5/3}}$",
+            "$\\frac{3 + 2x}{(1 + x)^{1/3}}$"
+        ],
+        "correct_option": "$\\frac{3 + 2x}{(1 + x)^{4/3}}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ecuaciones e Inecuaciones]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_44",
+        "content": "Simplifique la expresión: $\\frac{(7 - 3x)^{1/2} + \\frac{3}{2}x(7 - 3x)^{-1/2}}{7 - 3x}$",
+        "difficulty": 900,
+        "topic": "Ecuaciones",
+        "options": [
+            "$\\frac{14 - 3x}{2(7 - 3x)^{3/2}}$",
+            "$\\frac{14 - 3x}{2(7 - 3x)^{1/2}}$",
+            "$\\frac{14 - 3x}{(7 - 3x)^{3/2}}$",
+            "$\\frac{14 - 3x}{2(7 - 3x)^{5/2}}$"
+        ],
+        "correct_option": "$\\frac{14 - 3x}{2(7 - 3x)^{3/2}}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ecuaciones e Inecuaciones]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_45",
+        "content": "Simplifique la expresión: $\\frac{4x(2x - 1)^{3/2} + 3(2x - 1)^{1/2} \\cdot x^2}{(2x - 1)^{5/2}}$",
+        "difficulty": 1100,
+        "topic": "Ecuaciones",
+        "options": [
+            "$\\frac{x(11x - 4)}{(2x - 1)^{2}}$",
+            "$\\frac{x(11x - 4)}{(2x - 1)^{3}}$",
+            "$\\frac{x(11x - 4)}{(2x - 1)^{1/2}}$",
+            "$\\frac{x(11x - 4)}{(2x - 1)^{5/2}}$"
+        ],
+        "correct_option": "$\\frac{x(11x - 4)}{(2x - 1)^{2}}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ecuaciones e Inecuaciones]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_46",
+        "content": "Un recipiente con 200 L de solución al 25% de alcohol. Se extraen 50 L y se reemplazan con solución al 40%. Se repite dos veces más. ¿Cuál es el porcentaje final de alcohol después de la tercera extracción?",
+        "difficulty": 1150,
+        "topic": "Ecuaciones",
+        "options": [
+            "31.56%",
+            "32.50%",
+            "33.67%",
+            "34.25%"
+        ],
+        "correct_option": "33.67%",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ecuaciones e Inecuaciones]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_47",
+        "content": "Encuentre todos los valores reales de $k$ para los cuales la ecuación $\\frac{x}{x - 3} + \\frac{k}{x + 2} = \\frac{4}{x^2 - x - 6}$ no tiene solución real.",
+        "difficulty": 1200,
+        "topic": "Paridad e imparidad",
+        "options": [
+            "$(-\\infty, -14.63) \\cup (-1.37, \\infty)$",
+            "$(-14.63, -1.37)$",
+            "$\\{-0.8\\}$",
+            "Ninguno"
+        ],
+        "correct_option": "$(-14.63, -1.37)$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Teoría de Números]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-as_7_48",
+        "content": "Dos grifos llenan un depósito juntos en 3 horas. El grifo A, funcionando solo, tarda 2 horas menos que el grifo B solo. Si se abre primero el grifo A durante un tiempo t, luego se cierra y se abre el grifo B durante el mismo tiempo t, y al final queda vacío aún un cuarto del depósito, ¿cuánto tiempo t transcurrió?",
+        "difficulty": 1250,
+        "topic": "Álgebra aplicada",
+        "options": [
+            "1 h 30 min",
+            "2 h",
+            "2 h 15 min",
+            "2 h 30 min"
+        ],
+        "correct_option": "2 h 15 min",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[Específica: Modelación Algebraica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Septimo_Algebra_2012_F1_Q7",
+        "content": "Se tiene cierta cantidad de fichas en una bolsa, David saca la mitad de las fichas y cada minuto devuelve una, si después de 19 minutos todavía tiene 3 fichas en la mano, el número de fichas que había inicialmente en la bolsa es:",
+        "difficulty": 800,
+        "topic": "Álgebra",
+        "options": [
+            "38",
+            "44",
+            "32",
+            "41"
+        ],
+        "correct_option": "44",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Modelación Algebraica]",
+            "[General: Resolución de Problemas Aplicados]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Septimo_Algebra_2013_F1_Q1",
+        "content": "Un libro cuesta $\\$10$ más que la mitad de su precio. El precio del libro es:",
+        "difficulty": 700,
+        "topic": "Álgebra",
+        "options": [
+            "30",
+            "20",
+            "5",
+            "15"
+        ],
+        "correct_option": "20",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Modelación Algebraica]",
+            "[General: Resolución de Problemas Aplicados]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Septimo_Algebra_2013_F1_Q18",
+        "content": "Jorge y María tienen la misma cantidad de caramelos y Camilo tiene un caramelo más que Jorge. De las siguientes, la que podría ser la cantidad de caramelos que tienen los tres juntos es:",
+        "difficulty": 750,
+        "topic": "Álgebra",
+        "options": [
+            "35",
+            "32",
+            "37",
+            "39"
+        ],
+        "correct_option": "37",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Modelación Algebraica]",
+            "[General: Resolución de Problemas Aplicados]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Septimo_Algebra_2013_F1_Q20",
+        "content": "Si △ ⊕ ◯ = 4, △ ⊕ △ = 6, ◯ ⊕ □ = 7 y □ ⊕ □ = ★, entonces el valor de ★ es:",
+        "difficulty": 700,
+        "topic": "Lógica",
+        "options": [
+            "12",
+            "6",
+            "9",
+            "10"
+        ],
+        "correct_option": "12",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Modelación Algebraica]",
+            "[General: Inferencia y Deducción Lógica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Septimo_Algebra_2013_F2_Q6",
+        "content": "Si se define la operación $A * B = \\dfrac{A + B}{2B}$, el valor de $6 * (3 * 1)$ es:",
+        "difficulty": 850,
+        "topic": "Álgebra",
+        "options": [
+            "2",
+            "4",
+            "5",
+            "8"
+        ],
+        "correct_option": "2",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Modelación Algebraica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Taller2014_Nivel1_Algebra_Q1",
+        "content": "Si $a=2^{40}$, $b=3^{20}$ y $c=7^{10}$ entonces se tiene:",
+        "difficulty": 750,
+        "topic": "Álgebra",
+        "options": [
+            "$a>b>c$",
+            "$a<c<b$",
+            "$b<a<c$",
+            "$a>c>b$",
+            "$c<a<b$"
+        ],
+        "correct_option": "$a>b>c$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Potenciación y Radicación]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-ars_7_01",
+        "content": "Sara escribía en un tablero 95×95 los múltiplos positivos de 4 en orden ascendente (primera fila: 4, 8, ..., 380; segunda fila inversa: 760, 756, ..., 384; etc.). El número en la posición $U$ (última fila, última columna) es:",
+        "difficulty": 1100,
+        "topic": "Patrones numéricos",
+        "options": [
+            "35192",
+            "35196",
+            "36100",
+            "36104"
+        ],
+        "correct_option": "36100",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Sucesiones y Series]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Septimo_Aritmetica_2012_F1_Q2",
+        "content": "Alberto vende dulces, tiene 60 galletas y 132 chocolates. Alberto quiere empacar sus dulces en pequeños paquetes que contengan o galletas o chocolates, pero no ambos, pero en todos los paquetes debe haber el mismo número de dulces. Si Alberto quiere además que la cantidad de paquetes que forme sea la menor posible, la cantidad de dulces que debe incluir en cada paquete es:",
+        "difficulty": 700,
+        "topic": "Aritmética",
+        "options": [
+            "15",
+            "9",
+            "12",
+            "6"
+        ],
+        "correct_option": "12",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Operaciones con Racionales]",
+            "[General: Resolución de Problemas Aplicados]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Septimo_Aritmetica_2012_F1_Q4",
+        "content": "La cantidad de números del 1 al 2012 que son simultáneamente divisibles por 2, 3 y 5 es:",
+        "difficulty": 750,
+        "topic": "Aritmética",
+        "options": [
+            "380",
+            "210",
+            "33",
+            "67"
+        ],
+        "correct_option": "67",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Teoría de Números]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Septimo_Aritmetica_2013_F1_Q5",
+        "content": "En cierta escuela cada clase dura 45 minutos y cada descanso dura 20 minutos. Si las clases empezaron a las 6:45am, han pasado dos descansos y está comenzando la séptima clase, la hora actual es:",
+        "difficulty": 750,
+        "topic": "Aritmética",
+        "options": [
+            "10:30am",
+            "11:55am",
+            "12:40pm",
+            "1:15pm"
+        ],
+        "correct_option": "11:55am",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Proporcionalidad y Porcentajes]",
+            "[General: Resolución de Problemas Aplicados]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Septimo_Aritmetica_2013_F1_Q7",
+        "content": "Las edades de Ana, Luis y Jaime suman 32 años, la suma de sus edades dentro de 3 años será:",
+        "difficulty": 550,
+        "topic": "Aritmética",
+        "options": [
+            "41",
+            "39",
+            "35",
+            "36"
+        ],
+        "correct_option": "41",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Operaciones con Racionales]",
+            "[General: Resolución de Problemas Aplicados]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Septimo_Aritmetica_2013_F1_Q11",
+        "content": "En clase de español, el profesor pidió a los estudiantes leer un libro, si David ha leído $\\frac{3}{5}$ del libro, Esteban $\\frac{4}{7}$, Mary $\\frac{1}{2}$ y Fernando $\\frac{3}{4}$ quien ha leido la mayor parte del libro es:",
+        "difficulty": 650,
+        "topic": "Aritmética",
+        "options": [
+            "David",
+            "Esteban",
+            "Mary",
+            "Fernando"
+        ],
+        "correct_option": "Fernando",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Operaciones con Racionales]",
+            "[General: Resolución de Problemas Aplicados]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Septimo_Aritmetica_2013_F2_Q4",
+        "content": "Al realizar el producto $111111112 \\times 111111115$, el número que forman los últimos cuatro dígitos es:",
+        "difficulty": 800,
+        "topic": "Aritmética",
+        "options": [
+            "1150",
+            "9880",
+            "8880",
+            "7880"
+        ],
+        "correct_option": "9880",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Teoría de Números]",
+            "[General: Pensamiento Lateral]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Septimo_Aritmetica_2013_F2_Q5",
+        "content": "En una librería, Isabel compra un libro con la tercera parte de su dinero y una revista con las dos terceras partes de lo que le quedaba. Si al salir de la librería tenía 12000 pesos, el dinero que tenía inicialmente Isabel en pesos es:",
+        "difficulty": 850,
+        "topic": "Aritmética",
+        "options": [
+            "42000",
+            "18000",
+            "54000",
+            "36000"
+        ],
+        "correct_option": "54000",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Operaciones con Racionales]",
+            "[General: Resolución de Problemas Aplicados]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Septimo_Aritmetica_2013_F2_Q10",
+        "content": "Ricardo tiene una colección de menos de 100 carros en miniatura, entre los cuales hay algunos negros y algunos blancos. Al organizarlos nota que: si los coloca en filas de a 4 le sobra un carro, si los coloca en filas de a 5 le sobra uno, si los coloca en filas de a 6 le sobra uno. Determine el número de carros en la colección de Ricardo.",
+        "difficulty": 850,
+        "topic": "Aritmética",
+        "options": [
+            "61",
+            "81",
+            "91",
+            "41"
+        ],
+        "correct_option": "61",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Operaciones con Racionales]",
+            "[General: Resolución de Problemas Aplicados]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Taller2014_Nivel1_Aritmetica_Q3",
+        "content": "Representamos por $n!$ el producto de los números naturales de 1 hasta $n$. Por ejemplo, $6! = 6 \\times 5 \\times 4 \\times 3 \\times 2 \\times 1 = 720$. Calculando la suma $1! + 2! + 3! + 4! + 5! + \\cdots + 2014!$, ¿cuál es la cifra de las unidades del resultado obtenido?",
+        "difficulty": 800,
+        "topic": "Aritmética",
+        "options": [
+            "1",
+            "4",
+            "7",
+            "3",
+            "9"
+        ],
+        "correct_option": "3",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Teoría de Números]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Taller2014_Nivel1_Aritmetica_Q4",
+        "content": "De las siguientes opciones determine cuál es un divisor de $3^5 \\times 4^4 \\times 5^3$:",
+        "difficulty": 700,
+        "topic": "Aritmética",
+        "options": [
+            "52",
+            "42",
+            "45",
+            "85",
+            "105"
+        ],
+        "correct_option": "45",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Teoría de Números]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Taller2014_Nivel1_Aritmetica_Q5",
+        "content": "En una repostería, una bolsa de 200g de harina de trigo cuesta \\$3.000 pesos, una bolsa de 400g cuesta \\$5.000 pesos y la de 800g cuesta $\\$9.000$ pesos. Laura necesita 1.2 kg de harina de trigo para hacer una gran torta. ¿Cuál de las opciones a seguir es la más económica para comprar 1.2 kg de harina de trigo?",
+        "difficulty": 650,
+        "topic": "Aritmética",
+        "options": [
+            "6 bolsas de 200g",
+            "1 bolsa de 400g y 1 bolsa de 800g",
+            "4 bolsas de 200g y 1 bolsa de 400g",
+            "2 bolsas de 200g y 1 bolsa de 800g",
+            "2 bolsas de 200g y 2 bolsas de 400g"
+        ],
+        "correct_option": "1 bolsa de 400g y 1 bolsa de 800g",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Operaciones con Racionales]",
+            "[General: Resolución de Problemas Aplicados]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-ccs_7_01",
+        "content": "Los números 9, $b$, $c$, $d$, 9 son los primeros cinco términos de una secuencia. A partir de $c$, cada término es la suma de los dos anteriores. Encuentre el valor de $d$.",
+        "difficulty": 1000,
+        "topic": "Sucesiones recurrentes",
+        "options": [
+            "3",
+            "5",
+            "8",
+            "11"
+        ],
+        "correct_option": "3",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Sucesiones y Series]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-ccs_7_02",
+        "content": "Si $a_n = \\frac{1}{n} - \\frac{1}{n+1}$ para cada $n \\geq 1$, el valor de $a_1+a_2+a_3+\\cdots+a_{2019}$ es:",
+        "difficulty": 1050,
+        "topic": "Sumas telescópicas",
+        "options": [
+            "2019",
+            "$\\frac{2017}{2018}$",
+            "$\\frac{2018}{2019}$",
+            "$\\frac{2019}{2020}$"
+        ],
+        "correct_option": "$\\frac{2019}{2020}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Pensamiento Lateral]",
+            "[Específica: Sucesiones y Series]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-ccs_7_03",
+        "content": "En una caja grande hay 6 cajas medianas, dentro de cada una hay 3 cajas pequeñas y dentro de estas hay 2 cajas más pequeñas. El número total de cajas es:",
+        "difficulty": 950,
+        "topic": "Conteo por niveles",
+        "options": [
+            "60",
+            "61",
+            "62",
+            "63"
+        ],
+        "correct_option": "61",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Septimo_Conteo_2012_F1_Q12",
+        "content": "Encuentre todos los números pares de cinco cifras que se pueden formar con los dígitos 1, 1, 0, 4, 3.",
+        "difficulty": 850,
+        "topic": "Conteo y Combinatoria",
+        "options": [
+            "21",
+            "24",
+            "18",
+            "15"
+        ],
+        "correct_option": "21",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[General: Inferencia y Deducción Lógica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Septimo_Conteo_2013_F1_Q2",
+        "content": "De los siguientes números, el que cumple que: todos sus dígitos son diferentes, el dígito en el lugar de la unidad de mil es tres veces el dígito en el lugar de la decena, el número es impar, la suma de sus dígitos es 27, es:",
+        "difficulty": 850,
+        "topic": "Conteo y Combinatoria",
+        "options": [
+            "6927",
+            "9738",
+            "9837",
+            "6829"
+        ],
+        "correct_option": "9837",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[General: Inferencia y Deducción Lógica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Septimo_Conteo_2013_F1_Q10",
+        "content": "Un equipo de fútbol jugó 7 partidos y en todos marcó un número impar de goles. De las siguientes, una posible cantidad de goles marcados en total por el equipo es:",
+        "difficulty": 700,
+        "topic": "Conteo y Combinatoria",
+        "options": [
+            "20",
+            "5",
+            "12",
+            "15"
+        ],
+        "correct_option": "15",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[General: Inferencia y Deducción Lógica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Septimo_Conteo_2013_F1_Q16",
+        "content": "Se tiene 1 libro de sociales, 1 de matemáticas, 1 de español y un diccionario. El número de formas en que se pueden organizar todos en un estante, de modo tal que los libros de matemáticas y de español siempre estén juntos, es:",
+        "difficulty": 750,
+        "topic": "Conteo y Combinatoria",
+        "options": [
+            "6",
+            "10",
+            "12",
+            "24"
+        ],
+        "correct_option": "12",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[General: Inferencia y Deducción Lógica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Septimo_Conteo_2013_F2_Q8",
+        "content": "En las olimpiadas de matemáticas quedaron 4 finalistas: Andrea, Bruno, Carmen y Danilo, entre los cuales salen los ganadores de las tres medallas (oro, plata y bronce). El número de formas distintas en que se pueden entregar las medallas es:",
+        "difficulty": 700,
+        "topic": "Conteo y Combinatoria",
+        "options": [
+            "6",
+            "12",
+            "18",
+            "24"
+        ],
+        "correct_option": "24",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[General: Pensamiento Lateral]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Septimo_Conteo_2013_F2_Q12",
+        "content": "Se desea pintar un cubo de modo tal que cada cara quede negra o blanca. Dos formas de pintar el cubo se consideran iguales cuando al girarlo se llega de una forma a la otra. Determine la cantidad de formas distintas en que se puede pintar el cubo.",
+        "difficulty": 950,
+        "topic": "Conteo y Combinatoria",
+        "options": [
+            "10",
+            "12",
+            "8",
+            "16"
+        ],
+        "correct_option": "10",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[General: Pensamiento Lateral]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Taller2014_Nivel1_Conteo_Q1",
+        "content": "¿Cuántos números naturales menores que 30 tienen exactamente 4 divisores positivos?",
+        "difficulty": 800,
+        "topic": "Conteo y Combinatoria",
+        "options": [
+            "13",
+            "12",
+            "11",
+            "10",
+            "9"
+        ],
+        "correct_option": "9",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[General: Inferencia y Deducción Lógica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Taller2014_Nivel1_Conteo_Q3",
+        "content": "Un número natural A de 3 cifras domina a otro número natural B de 3 cifras si cada cifra de A es mayor que cada cifra correspondiente de B. Por ejemplo, 786 domina a 453, pero 615 no domina a 524 ya que 1 < 2. ¿Cuántos números de 3 cifras dominan a 314?",
+        "difficulty": 850,
+        "topic": "Conteo y Combinatoria",
+        "options": [
+            "120",
+            "240",
+            "480",
+            "360",
+            "600"
+        ],
+        "correct_option": "240",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[General: Inferencia y Deducción Lógica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-gs_7_01",
+        "content": "Dos cuadrados de lados 6 cm y 4 cm se superponen. ¿Cuál es la suma entre las áreas que no se superponen?",
+        "difficulty": 1000,
+        "topic": "Áreas y superposición",
+        "options": [
+            "$58 \\text{ cm}^2$",
+            "$57 \\text{ cm}^2$",
+            "$51 \\text{ cm}^2$",
+            "$73 \\text{ cm}^2$"
+        ],
+        "correct_option": "$51 \\text{ cm}^2$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]"
+        ],
+        "image_url": "items/images/septimo_q13_superposicion.png"
+    },
+    {
+        "id": "OLI7-gs_7_02",
+        "content": "Camilo posee dos terrenos cuadrados. Aunque aumentara 2 km a cada lado del de Bello, el de Caldas tendría $44 \\text{ km}^2$ más. Cercó ambos terrenos gastando 80 km de malla. ¿Cuántos $\\text{km}^2$ posee Camilo en total?",
+        "difficulty": 1050,
+        "topic": "Ecuaciones y áreas",
+        "options": [
+            "$200 \\text{ km}^2$",
+            "$208 \\text{ km}^2$",
+            "$320 \\text{ km}^2$",
+            "$4200 \\text{ km}^2$"
+        ],
+        "correct_option": "$320 \\text{ km}^2$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[Específica: Perímetros y Áreas]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Septimo_Geometria_2012_F1_Q5",
+        "content": "Para las siguientes figuras regulares f1, f2 y f3 representan la fracción sombreada de las figuras 1, 2 y 3 respectivamente. De las siguientes afirmaciones la única verdadera es:",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "$f_1 > f_2 > f_3$",
+            "$f_2 > f_1 > f_3$",
+            "$f_3 > f_1 > f_2$",
+            "$f_2 > f_3 > f_1$"
+        ],
+        "correct_option": "$f_2 > f_3 > f_1$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]",
+            "[Enfoque: Saber]"
+        ],
+        "image_url": "items/images/Septimo_Geometria_2012_F1_Q5.png"
+    },
+    {
+        "id": "OLI7-Septimo_Geometria_2012_F1_Q6",
+        "content": "Cuatro vecinos tienen parcelas rectangulares iguales. Cada uno de ellos levanta una cerca de alambre en su parcela para proteger la parte que tiene flores como se muestra en la figura. El vecino que más alambre necesita es:",
+        "difficulty": 750,
+        "topic": "Geometría",
+        "options": [
+            "Gonzalo",
+            "Andres",
+            "Felipe",
+            "Carlos"
+        ],
+        "correct_option": "Felipe",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]",
+            "[Enfoque: Saber]"
+        ],
+        "image_url": "items/images/Septimo_Geometria_2012_F1_Q6.png"
+    },
+    {
+        "id": "OLI7-Septimo_Geometria_2012_F1_Q9",
+        "content": "Determine el área sombreada de la figura, en unidades cuadradas (Pregunta abierta).",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "2",
+            "4",
+            "6",
+            "8"
+        ],
+        "correct_option": "4",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]",
+            "[Enfoque: Saber]"
+        ],
+        "image_url": "items/images/Septimo_Geometria_2012_F1_Q9.png"
+    },
+    {
+        "id": "OLI7-Septimo_Geometria_2013_F1_Q9",
+        "content": "La figura está compuesta de tres cuadrados. Si el área del cuadrado $A$ es $49 \\text{ cm}^2$ y el lado del cuadrado $B$ mide 3 cm, el perímetro del cuadrado $C$, en cm, es:",
+        "difficulty": 750,
+        "topic": "Geometría",
+        "options": [
+            "14",
+            "15",
+            "16",
+            "17"
+        ],
+        "correct_option": "16",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]",
+            "[Enfoque: Saber]"
+        ],
+        "image_url": "items/images/Septimo_Geometria_2013_F1_Q9.png"
+    },
+    {
+        "id": "OLI7-Septimo_Geometria_2013_F1_Q12",
+        "content": "El número de triángulos que hay en la figura es:",
+        "difficulty": 650,
+        "topic": "Geometría",
+        "options": [
+            "9",
+            "10",
+            "11",
+            "12"
+        ],
+        "correct_option": "12",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]",
+            "[Enfoque: Saber]"
+        ],
+        "image_url": "items/images/Septimo_Geometria_2013_F1_Q12.png"
+    },
+    {
+        "id": "OLI7-Septimo_Geometria_2013_F2_Q2",
+        "content": "En la figura el ángulo AFC es tres veces el ángulo AFB y los ángulos AFC y CFD son iguales. Si el ángulo AFB mide 20°, el ángulo AFD mide:",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "120°",
+            "140°",
+            "150°",
+            "160°"
+        ],
+        "correct_option": "120°",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Semejanza y Congruencia]",
+            "[Enfoque: Saber]"
+        ],
+        "image_url": "items/images/Septimo_Geometria_2013_F2_Q2.png"
+    },
+    {
+        "id": "OLI7-Taller2014_Nivel1_Geometria_Q1",
+        "content": "Con palitos de un centímetro de longitud podemos formar triángulos. Por ejemplo, con 9 palitos podemos formar un triángulo equilátero con lados de 3 cms de longitud. ¿Con cuál cantidad de palitos es imposible formar un triángulo?",
+        "difficulty": 750,
+        "topic": "Geometría",
+        "options": [
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+        ],
+        "correct_option": "4",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Taller2014_Nivel1_Geometria_Q2",
+        "content": "En la figura, $C$ es un punto en el segmento $BD$ tal que $ACDE$ es un rectángulo y $ABCE$ es un paralelogramo de área $22 \\text{ cm}^2$. ¿Cuál es el área de $ABDE$ en $\\text{cm}^2$?",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "28",
+            "33",
+            "36",
+            "42",
+            "44"
+        ],
+        "correct_option": "33",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]",
+            "[Enfoque: Saber]"
+        ],
+        "image_url": "items/images/Taller2014_Nivel1_Geometria_Q2.png"
+    },
+    {
+        "id": "OLI7-Taller2014_Nivel1_Geometria_Q4",
+        "content": "Un cubo de madera pintado de azul fue cortado en 27 cubos de menor tamaño todos iguales, y las caras de estos cubos que no fueron pintadas están en blanco. ¿Cuál es la razón entre las áreas de la superficie total pintada de azul y el área total de la superficie en blanco?",
+        "difficulty": 850,
+        "topic": "Geometría",
+        "options": [
+            "1:2",
+            "1:1",
+            "2:1",
+            "1:3",
+            "2:3"
+        ],
+        "correct_option": "1:2",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]"
+        ],
+        "image_url": "items/images/Taller2014_Nivel1_Geometria_Q4.png"
+    },
+    {
+        "id": "OLI7-ls_7_01",
+        "content": "Juan tiene dos recipientes vacíos idénticos y un vaso pequeño. Primero, llena el recipiente 1 hasta el tope con agua, y bebe dos vasos de agua del recipiente 1. Después llena completamente el recipiente 2, pero vierte un vaso del recipiente 2 al recipiente 1. ¿Cómo se compara la cantidad de agua en el recipiente 1 con la del recipiente 2?",
+        "difficulty": 900,
+        "topic": "Razonamiento lógico",
+        "options": [
+            "Son iguales",
+            "Hay más agua en el recipiente 2",
+            "Hay más agua en el recipiente 1",
+            "No puede saberse"
+        ],
+        "correct_option": "Son iguales",
+        "tags": [
+            "[Enfoque: Saber]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[General: Inferencia y Deducción Lógica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-ls_7_02",
+        "content": "Miguel compró una bolsa con 2005 caramelos de 5 colores: 390 blancos, 396 amarillos, 402 rojos, 409 verdes y 408 cafés. Sin mirar, sacaba tres caramelos: si los tres eran del mismo color, se los comía; si no, los regresaba. Continuó hasta que quedó un caramelo. ¿De qué color era?",
+        "difficulty": 1100,
+        "topic": "Invariantes",
+        "options": [
+            "Amarillo",
+            "Verde",
+            "Café",
+            "Rojo"
+        ],
+        "correct_option": "Rojo",
+        "tags": [
+            "[Enfoque: Saber]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[General: Pensamiento Lateral]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-ls_7_03",
+        "content": "Camilo tiene una chocolatina de 18 cm. La marcó para repartir entre 6 amigos en partes iguales. Como a 2 no les gusta el chocolate, remarcó en pedazos de 4 cm, dejando un pedazo de 2 cm para él. Si por error la partió en todos los pedazos marcados, la longitud que más se repitió fue:",
+        "difficulty": 950,
+        "topic": "Razonamiento lógico",
+        "options": [
+            "La de 1 cm",
+            "La de 2 cm",
+            "La de 3 cm",
+            "La misma cantidad por cada longitud"
+        ],
+        "correct_option": "La de 1 cm",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Septimo_Logica_2012_F1_Q1",
+        "content": "El mes de diciembre de cierto año tiene 5 días miércoles y tres de ellos corresponden a números pares. El día 24 de ese mes es:",
+        "difficulty": 800,
+        "topic": "Lógica",
+        "options": [
+            "Lunes",
+            "Martes",
+            "Jueves",
+            "Viernes"
+        ],
+        "correct_option": "Lunes",
+        "tags": [
+            "[Enfoque: Saber]",
+            "[General: Inferencia y Deducción Lógica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Septimo_Logica_2012_F1_Q3",
+        "content": "Las siguientes figuras muestran varias balanzas de dos brazos en equilibrio. La cantidad de triángulos necesarios para equilibrar la última balanza es:",
+        "difficulty": 850,
+        "topic": "Lógica",
+        "options": [
+            "2",
+            "3",
+            "5",
+            "4"
+        ],
+        "correct_option": "3",
+        "tags": [
+            "[Enfoque: Saber]",
+            "[General: Inferencia y Deducción Lógica]"
+        ],
+        "image_url": "items/images/Septimo_Logica_2012_F1_Q3.png"
+    },
+    {
+        "id": "OLI7-Septimo_Logica_2012_F1_Q8",
+        "content": "En la finca de Laura hay un perro, un gato, un conejo y un cerdo. Si el cerdo pesa más que el perro y el conejo pesa más que el perro y menos que el gato, pero éste último pesa más que el cerdo, entonces el animal más pesado es el:",
+        "difficulty": 650,
+        "topic": "Lógica",
+        "options": [
+            "Gato",
+            "Perro",
+            "Cerdo",
+            "Conejo"
+        ],
+        "correct_option": "Gato",
+        "tags": [
+            "[Enfoque: Saber]",
+            "[General: Inferencia y Deducción Lógica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Septimo_Logica_2012_F1_Q11",
+        "content": "En su tarea de Historia Pablito tenía que encontrar el año de independencia del país Certaba, el profesor para ayudarle le dio algunas pistas: a) Los cuatros dígitos del año son diferentes. b) El segundo y el cuarto dígitos son números primos impares y la resta de ellos da un número primo. c) El primer dígito es el tercero del año de éstas olimpiadas. d) La suma del primer y segundo dígito es ocho. e) El cuadrado del segundo dígito menos ocho veces el tercero da el primer dígito. Determine la fecha de independencia del país Certaba.",
+        "difficulty": 900,
+        "topic": "Lógica",
+        "options": [
+            "1765",
+            "1567",
+            "1365",
+            "1965"
+        ],
+        "correct_option": "1765",
+        "tags": [
+            "[Enfoque: Saber]",
+            "[General: Inferencia y Deducción Lógica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Septimo_Logica_2013_F1_Q3",
+        "content": "Sobre el tablero de la figura hay varias monedas. Si se quiere tener dos monedas en cada fila y dos monedas en cada columna, la cantidad de monedas que hay que retirar del tablero es:",
+        "difficulty": 750,
+        "topic": "Lógica",
+        "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+        ],
+        "correct_option": "2",
+        "tags": [
+            "[Enfoque: Saber]",
+            "[General: Inferencia y Deducción Lógica]"
+        ],
+        "image_url": "items/images/Septimo_Logica_2013_F1_Q3.png"
+    },
+    {
+        "id": "OLI7-Septimo_Logica_2013_F1_Q4",
+        "content": "Un grupo de chicas forma un círculo. Contando desde Martha, en sentido de las manecillas del reloj, Karla es la séptima niña. En cambio, en sentido opuesto a las manecillas del reloj, Karla es la octava niña. El número de chicas que hay en el grupo es:",
+        "difficulty": 650,
+        "topic": "Lógica",
+        "options": [
+            "13",
+            "14",
+            "15",
+            "16"
+        ],
+        "correct_option": "13",
+        "tags": [
+            "[Enfoque: Saber]",
+            "[General: Inferencia y Deducción Lógica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Septimo_Logica_2013_F1_Q6",
+        "content": "Los números en el dibujo son los precios que hay que pagar para ir de una ciudad vecina a otra. La menor cantidad de dinero que puede pagar Juan para ir de la ciudad A a la ciudad B es:",
+        "difficulty": 800,
+        "topic": "Lógica",
+        "options": [
+            "90",
+            "80",
+            "110",
+            "120"
+        ],
+        "correct_option": "90",
+        "tags": [
+            "[Enfoque: Saber]",
+            "[General: Inferencia y Deducción Lógica]"
+        ],
+        "image_url": "items/images/Septimo_Logica_2013_F1_Q6.png"
+    },
+    {
+        "id": "OLI7-Septimo_Logica_2013_F1_Q8",
+        "content": "Isis, Ana, Luz, Sol y Ema viven en la misma casa, dos de ellas viven en el primer piso y tres de ellas en el segundo piso. Sol vive en un piso diferente al de Luz y Ema. Ana vive en un piso diferente al de Isis y Luz. Las que viven en el primer piso son:",
+        "difficulty": 750,
+        "topic": "Lógica",
+        "options": [
+            "Luz y Ema",
+            "Isis y Ema",
+            "Ana y Sol",
+            "Isis y Luz"
+        ],
+        "correct_option": "Ana y Sol",
+        "tags": [
+            "[Enfoque: Saber]",
+            "[General: Inferencia y Deducción Lógica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Septimo_Logica_2013_F1_Q13",
+        "content": "En la tabla se escriben los números 1, 2, 3 de tal forma que en cada horizontal y en cada vertical aparezca cada uno de los tres números. El orden en que aparecen los números en la tercera linea horizontal es:",
+        "difficulty": 650,
+        "topic": "Lógica",
+        "options": [
+            "312",
+            "321",
+            "132",
+            "231"
+        ],
+        "correct_option": "231",
+        "tags": [
+            "[Enfoque: Saber]",
+            "[General: Pensamiento Lateral]",
+            "[Específica: Sucesiones y Series]"
+        ],
+        "image_url": "items/images/Septimo_Logica_2013_F1_Q13.png"
+    },
+    {
+        "id": "OLI7-Septimo_Logica_2013_F1_Q14",
+        "content": "Tres dados estan puestos el uno sobre el otro como lo muestra la figura. El máximo valor que pueden sumar los puntos de las caras que están juntas, teniendo en cuenta que la suma de los puntos de dos caras opuestas siempre es 7, es:",
+        "difficulty": 900,
+        "topic": "Lógica",
+        "options": [
+            "16",
+            "17",
+            "18",
+            "19"
+        ],
+        "correct_option": "16",
+        "tags": [
+            "[Enfoque: Saber]",
+            "[General: Inferencia y Deducción Lógica]"
+        ],
+        "image_url": "items/images/Septimo_Logica_2013_F1_Q14.png"
+    },
+    {
+        "id": "OLI7-Septimo_Logica_2013_F1_Q15",
+        "content": "Un reloj digital marca las 18:32. La mínima cantidad de minutos que deben pasar, para que en el reloj aparezcan los mismos cuatro dígitos, es:",
+        "difficulty": 800,
+        "topic": "Lógica",
+        "options": [
+            "180",
+            "240",
+            "295",
+            "186"
+        ],
+        "correct_option": "186",
+        "tags": [
+            "[Enfoque: Saber]",
+            "[General: Inferencia y Deducción Lógica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Septimo_Logica_2013_F1_Q17",
+        "content": "Se tienen 20 pelotas de diferentes colores: amarillas, verdes, azules y negras. 17 de ellas NO son verdes, 5 son negras y 12 NO son amarillas. La cantidad de pelotas azules que hay es:",
+        "difficulty": 750,
+        "topic": "Lógica",
+        "options": [
+            "4",
+            "3",
+            "8",
+            "7"
+        ],
+        "correct_option": "4",
+        "tags": [
+            "[Enfoque: Saber]",
+            "[General: Inferencia y Deducción Lógica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Septimo_Logica_2013_F1_Q19",
+        "content": "En un concurso de televisión tres concursantes intentan adivinar un número. Uno dice 260, otro 274 y otro 234. Si se sabe que un concursante se equivocó en 9, otro en 17 y otro en 31, entonces el número correcto es:",
+        "difficulty": 800,
+        "topic": "Lógica",
+        "options": [
+            "225",
+            "251",
+            "265",
+            "243"
+        ],
+        "correct_option": "243",
+        "tags": [
+            "[Enfoque: Saber]",
+            "[General: Inferencia y Deducción Lógica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Septimo_Logica_2013_F2_Q1",
+        "content": "En una cierta comunidad de 300 personas se tiene que: 110 son mayores de 20 años, 120 son mujeres y 50 mujeres son mayores de 20 años. El número de hombres de esta comunidad que son menores de 20 años es:",
+        "difficulty": 700,
+        "topic": "Lógica",
+        "options": [
+            "60",
+            "120",
+            "50",
+            "70"
+        ],
+        "correct_option": "120",
+        "tags": [
+            "[Enfoque: Saber]",
+            "[General: Inferencia y Deducción Lógica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Septimo_Logica_2013_F2_Q7",
+        "content": "Se sabe que las caras opuestas de un dado suman siete puntos; por ejemplo 2 y 5 son caras opuestas. Si el dado en la figura sigue el camino punteado el número que corresponde a la cara superior del dado al final del recorrido es:",
+        "difficulty": 950,
+        "topic": "Lógica",
+        "options": [
+            "2",
+            "3",
+            "5",
+            "6"
+        ],
+        "correct_option": "5",
+        "tags": [
+            "[Enfoque: Saber]",
+            "[General: Inferencia y Deducción Lógica]"
+        ],
+        "image_url": "items/images/Septimo_Logica_2013_F2_Q7.png"
+    },
+    {
+        "id": "OLI7-Septimo_Logica_2013_F2_Q9",
+        "content": "En la avenida Lógica hay cinco casas (A, B, C, D, E) que están en línea recta. Cuatro encuestadores (Marcos, Nancy, Omar, Paula) deben visitar, cada uno, solo una de las cinco casas y hacerlo teniendo en cuenta que: Marcos y Nancy deben estar separados por una casa. Omar y Paula deben estar separados por dos casas. La misma casa no puede ser visitada por dos encuestadores. De acuerdo a lo anterior, determine todas las formas distintas en que pueden ser visitadas las casas.",
+        "difficulty": 900,
+        "topic": "Lógica",
+        "options": [
+            "8",
+            "16",
+            "12",
+            "24"
+        ],
+        "correct_option": "8",
+        "tags": [
+            "[Enfoque: Saber]",
+            "[General: Inferencia y Deducción Lógica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Septimo_Logica_2013_F2_Q11",
+        "content": "Camilo tiene dos dados los cuales tienen en cada una de sus caras escrita una sílaba. Al tirar los dados Camilo puede obtener, entre otras, las siguientes palabras: CASA, MANO, TAPA, TEJA, CAPA, ROJO, LOSA y BETA, pero no puede obtener las palabras: CAMA, LOTE y ROMA. Determine cuales son las sílabas que tiene cada dado.",
+        "difficulty": 950,
+        "topic": "Lógica",
+        "options": [
+            "D1: CA, MA, LO, TE, RO, TA; D2: SA, PA, NO, JA, JO, BE",
+            "D1: CA, SA, MA, NO, TA, PA; D2: TE, JA, LO, BE, RO, JO",
+            "D1: CA, MA, TE, RO, SA, PA; D2: LO, TA, NO, JA, JO, BE",
+            "D1: CA, PA, LO, SA, BE, TA; D2: MA, NO, TE, JA, RO, JO"
+        ],
+        "correct_option": "D1: CA, MA, LO, TE, RO, TA; D2: SA, PA, NO, JA, JO, BE",
+        "tags": [
+            "[Enfoque: Saber]",
+            "[General: Inferencia y Deducción Lógica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Nivel1_Logica_2014_Q4",
+        "content": "Usando baldosas de cerámica negra en la forma de cuadrados fue elaborada una decoración en una pared, mostrada parcialmente abajo. ¿Cuántas baldosas fueron usadas en toda la decoración considerando que en la última pieza montada fueron usadas 40 baldosas?",
+        "difficulty": 750,
+        "topic": "Lógica",
+        "options": [
+            "121",
+            "60",
+            "81",
+            "68",
+            "100"
+        ],
+        "correct_option": "121",
+        "tags": [
+            "[Enfoque: Saber]",
+            "[General: Pensamiento Lateral]",
+            "[Específica: Sucesiones y Series]"
+        ],
+        "image_url": "items/images/Nivel1_Logica_2014_Q4.png"
+    },
+    {
+        "id": "OLI7-ps_gen_01",
+        "content": "Se lanzan dos dados de 6 caras estándar. ¿Cuál es la probabilidad de que la suma sea mayor o igual a 10?",
+        "difficulty": 1000,
+        "topic": "Probabilidad clásica",
+        "options": [
+            "$\\frac{1}{12}$",
+            "$\\frac{1}{6}$",
+            "$\\frac{1}{4}$",
+            "$\\frac{5}{36}$"
+        ],
+        "correct_option": "$\\frac{1}{6}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Probabilidad]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-ps_gen_02",
+        "content": "De una baraja de 52 cartas se extrae una al azar. ¿Cuál es la probabilidad de que sea una figura (J, Q, K) o un as?",
+        "difficulty": 950,
+        "topic": "Probabilidad clásica",
+        "options": [
+            "$\\frac{4}{13}$",
+            "$\\frac{3}{13}$",
+            "$\\frac{1}{4}$",
+            "$\\frac{16}{52}$"
+        ],
+        "correct_option": "$\\frac{4}{13}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Probabilidad]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Septimo_Estadistica_2013_F2_Q3",
+        "content": "En una encuesta a 300 personas sobre su mascota favorita, se obtuvo el siguiente diagrama: 15% Peces, 50% Perros, 10% Gatos, 25% Pajaros. El número de personas para las cuales su mascota favorita es un pez o un pájaro es:",
+        "difficulty": 600,
+        "topic": "Estadística",
+        "options": [
+            "40",
+            "150",
+            "180",
+            "120"
+        ],
+        "correct_option": "120",
+        "tags": [
+            "[Enfoque: Saber]",
+            "[Específica: Interpretación de Datos]",
+            "[General: Resolución de Problemas Aplicados]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Taller2014_Nivel1_Estadistica_Q1",
+        "content": "En una fiesta, el número de personas que bailan es igual al 25% de las personas que no bailan. ¿Cuál es el porcentaje del total de personas en la fiesta que no bailan?",
+        "difficulty": 700,
+        "topic": "Estadística",
+        "options": [
+            "50%",
+            "60%",
+            "80%",
+            "75%",
+            "84%"
+        ],
+        "correct_option": "80%",
+        "tags": [
+            "[Enfoque: Saber]",
+            "[Específica: Interpretación de Datos]",
+            "[General: Resolución de Problemas Aplicados]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-Taller2014_Nivel1_Estadistica_Q2",
+        "content": "Una revista publicó la tabla de un campeonato de fútbol formado por 4 equipos, presentando los goles marcados y goles recibidos por cada equipo. Por una falla en la impresión, la tabla salió con dos números borrados. Se sabe que el equipo Perlas FC recibió dos goles más que el equipo Dream FC. ¿Cuántos goles recibió el equipo Perlas FC?",
+        "difficulty": 800,
+        "topic": "Estadística",
+        "options": [
+            "3",
+            "4",
+            "5",
+            "2",
+            "6"
+        ],
+        "correct_option": "5",
+        "tags": [
+            "[Enfoque: Saber]",
+            "[Específica: Interpretación de Datos]",
+            "[General: Resolución de Problemas Aplicados]"
+        ],
+        "image_url": "items/images/Taller2014_Nivel1_Estadistica_Q2.png"
+    },
+    {
+        "id": "OLI7-Taller2014_Nivel1_Estadistica_Q3",
+        "content": "Por amenaza de erupción del volcán Galeras, 10% de los vuelos del aeropuerto de Pasto fueron cancelados. De los vuelos restantes, el 20% fueron cancelados por lluvia. ¿Qué porcentaje del total de vuelos de este aeropuerto fueron cancelados?",
+        "difficulty": 750,
+        "topic": "Estadística",
+        "options": [
+            "28%",
+            "30%",
+            "35%",
+            "38%",
+            "70%"
+        ],
+        "correct_option": "28%",
+        "tags": [
+            "[Enfoque: Saber]",
+            "[Específica: Interpretación de Datos]",
+            "[General: Resolución de Problemas Aplicados]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI7-ab1",
+        "content": "¿Cuánto es $15 \\times 4$?",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "55",
+            "60",
+            "45",
+            "70"
+        ],
+        "correct_option": "60"
+    },
+    {
+        "id": "OLI7-ab2",
+        "content": "¿Cuál es el mínimo común múltiplo (MCM) de 4 y 6?",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "8",
+            "12",
+            "24",
+            "6"
+        ],
+        "correct_option": "12"
+    },
+    {
+        "id": "OLI7-ab3",
+        "content": "Si una tienda aplica un descuento del 20% a un artículo de $\\$50$, ¿cuál es el precio final?",
+        "difficulty": 800,
+        "topic": "Aritmética Básica",
+        "options": [
+            "$\\$30$",
+            "$\\$40$",
+            "$\\$45$",
+            "$\\$35$"
+        ],
+        "correct_option": "$\\$40$"
+    },
+    {
+        "id": "OLI7-ab4",
+        "content": "Calcula: $25 + 37$",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "52",
+            "62",
+            "72",
+            "82"
+        ],
+        "correct_option": "62"
+    },
+    {
+        "id": "OLI7-ab5",
+        "content": "¿Cuánto es $48 \\div 6$?",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "6",
+            "7",
+            "8",
+            "9"
+        ],
+        "correct_option": "8"
+    },
+    {
+        "id": "OLI7-ab6",
+        "content": "Resta: $93 - 47$",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "46",
+            "56",
+            "44",
+            "54"
+        ],
+        "correct_option": "46"
+    },
+    {
+        "id": "OLI7-ab7",
+        "content": "¿Cuál es el resultado de $9 \\times 7$?",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "56",
+            "63",
+            "72",
+            "81"
+        ],
+        "correct_option": "63"
+    },
+    {
+        "id": "OLI7-ab8",
+        "content": "Suma: $124 + 389$",
+        "difficulty": 620,
+        "topic": "Aritmética Básica",
+        "options": [
+            "403",
+            "413",
+            "503",
+            "513"
+        ],
+        "correct_option": "513"
+    },
+    {
+        "id": "OLI7-ab9",
+        "content": "Multiplica: $12 \\times 12$",
+        "difficulty": 620,
+        "topic": "Aritmética Básica",
+        "options": [
+            "124",
+            "144",
+            "154",
+            "164"
+        ],
+        "correct_option": "144"
+    },
+    {
+        "id": "OLI7-ab10",
+        "content": "Divide: $144 \\div 12$",
+        "difficulty": 620,
+        "topic": "Aritmética Básica",
+        "options": [
+            "10",
+            "11",
+            "12",
+            "13"
+        ],
+        "correct_option": "12"
+    },
+    {
+        "id": "OLI7-ab11",
+        "content": "¿Cuál es el resto de $37 \\div 5$?",
+        "difficulty": 640,
+        "topic": "Aritmética Básica",
+        "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+        ],
+        "correct_option": "2"
+    },
+    {
+        "id": "OLI7-ab12",
+        "content": "Calcula: $\\frac{3}{4} + \\frac{1}{2}$",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "$\\frac{5}{6}$",
+            "$\\frac{4}{6}$",
+            "$\\frac{5}{4}$",
+            "$\\frac{4}{5}$"
+        ],
+        "correct_option": "$\\frac{5}{4}$"
+    },
+    {
+        "id": "OLI7-ab13",
+        "content": "¿Cuánto es $\\frac{2}{3}$ de 60?",
+        "difficulty": 680,
+        "topic": "Aritmética Básica",
+        "options": [
+            "20",
+            "30",
+            "40",
+            "50"
+        ],
+        "correct_option": "40"
+    },
+    {
+        "id": "OLI7-ab14",
+        "content": "Convierte $\\frac{5}{8}$ a decimal.",
+        "difficulty": 680,
+        "topic": "Aritmética Básica",
+        "options": [
+            "0.5",
+            "0.625",
+            "0.75",
+            "0.875"
+        ],
+        "correct_option": "0.625"
+    },
+    {
+        "id": "OLI7-ab15",
+        "content": "¿Cuál es el máximo común divisor (MCD) de 18 y 24?",
+        "difficulty": 720,
+        "topic": "Aritmética Básica",
+        "options": [
+            "3",
+            "4",
+            "6",
+            "8"
+        ],
+        "correct_option": "6"
+    },
+    {
+        "id": "OLI7-ab16",
+        "content": "Calcula: $15\\%$ de $200$.",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "15",
+            "20",
+            "30",
+            "35"
+        ],
+        "correct_option": "30"
+    },
+    {
+        "id": "OLI7-ab17",
+        "content": "¿Cuál es el resultado de $2^5$?",
+        "difficulty": 620,
+        "topic": "Aritmética Básica",
+        "options": [
+            "16",
+            "24",
+            "32",
+            "64"
+        ],
+        "correct_option": "32"
+    },
+    {
+        "id": "OLI7-ab18",
+        "content": "Raíz cuadrada: $\\sqrt{81}$",
+        "difficulty": 620,
+        "topic": "Aritmética Básica",
+        "options": [
+            "7",
+            "8",
+            "9",
+            "10"
+        ],
+        "correct_option": "9"
+    },
+    {
+        "id": "OLI7-ab19",
+        "content": "Suma: $3.5 + 2.75$",
+        "difficulty": 660,
+        "topic": "Aritmética Básica",
+        "options": [
+            "5.25",
+            "6.0",
+            "6.25",
+            "6.5"
+        ],
+        "correct_option": "6.25"
+    },
+    {
+        "id": "OLI7-ab20",
+        "content": "Resta: $10.3 - 4.8$",
+        "difficulty": 660,
+        "topic": "Aritmética Básica",
+        "options": [
+            "5.5",
+            "5.6",
+            "6.5",
+            "6.6"
+        ],
+        "correct_option": "5.5"
+    },
+    {
+        "id": "OLI7-ab21",
+        "content": "¿Cuántos minutos hay en 3 horas y media?",
+        "difficulty": 680,
+        "topic": "Aritmética Básica",
+        "options": [
+            "180",
+            "190",
+            "200",
+            "210"
+        ],
+        "correct_option": "210"
+    },
+    {
+        "id": "OLI7-ab22",
+        "content": "Si un kilo de manzanas cuesta $\\$2.5$, ¿cuánto cuestan 4 kilos?",
+        "difficulty": 640,
+        "topic": "Aritmética Básica",
+        "options": [
+            "$\\$8$",
+            "$\\$9$",
+            "$\\$10$",
+            "$\\$12$"
+        ],
+        "correct_option": "$\\$10$"
+    },
+    {
+        "id": "OLI7-ab23",
+        "content": "Calcula el perímetro de un cuadrado de lado 6 cm.",
+        "difficulty": 650,
+        "topic": "Aritmética Básica",
+        "options": [
+            "12 cm",
+            "18 cm",
+            "24 cm",
+            "36 cm"
+        ],
+        "correct_option": "24 cm"
+    },
+    {
+        "id": "OLI7-ab24",
+        "content": "¿Cuál es el área de un rectángulo de 5 m de ancho y 8 m de largo?",
+        "difficulty": 660,
+        "topic": "Aritmética Básica",
+        "options": [
+            "13 m²",
+            "26 m²",
+            "35 m²",
+            "40 m²"
+        ],
+        "correct_option": "40 m²"
+    },
+    {
+        "id": "OLI7-ab25",
+        "content": "Suma: $\\frac{2}{5} + \\frac{3}{10}$",
+        "difficulty": 720,
+        "topic": "Aritmética Básica",
+        "options": [
+            "$\\frac{5}{15}$",
+            "$\\frac{7}{10}$",
+            "$\\frac{5}{10}$",
+            "$\\frac{1}{2}$"
+        ],
+        "correct_option": "$\\frac{7}{10}$"
+    },
+    {
+        "id": "OLI7-ab26",
+        "content": "Multiplica: $\\frac{3}{4} \\times \\frac{2}{5}$",
+        "difficulty": 720,
+        "topic": "Aritmética Básica",
+        "options": [
+            "$\\frac{6}{20}$",
+            "$\\frac{5}{9}$",
+            "$\\frac{3}{10}$",
+            "$\\frac{1}{2}$"
+        ],
+        "correct_option": "$\\frac{3}{10}$"
+    },
+    {
+        "id": "OLI7-ab27",
+        "content": "Divide: $\\frac{5}{6} \\div \\frac{1}{3}$",
+        "difficulty": 750,
+        "topic": "Aritmética Básica",
+        "options": [
+            "$\\frac{5}{2}$",
+            "$\\frac{5}{18}$",
+            "$\\frac{3}{5}$",
+            "$\\frac{15}{6}$"
+        ],
+        "correct_option": "$\\frac{5}{2}$"
+    },
+    {
+        "id": "OLI7-ab28",
+        "content": "¿Qué porcentaje de 80 es 20?",
+        "difficulty": 720,
+        "topic": "Aritmética Básica",
+        "options": [
+            "20%",
+            "25%",
+            "30%",
+            "40%"
+        ],
+        "correct_option": "25%"
+    },
+    {
+        "id": "OLI7-ab29",
+        "content": "Calcula el 150% de 40.",
+        "difficulty": 740,
+        "topic": "Aritmética Básica",
+        "options": [
+            "40",
+            "50",
+            "60",
+            "70"
+        ],
+        "correct_option": "60"
+    },
+    {
+        "id": "OLI7-ab30",
+        "content": "Si un número es múltiplo de 3 y de 4, también es múltiplo de:",
+        "difficulty": 760,
+        "topic": "Aritmética Básica",
+        "options": [
+            "7",
+            "8",
+            "12",
+            "16"
+        ],
+        "correct_option": "12"
+    },
+    {
+        "id": "OLI7-ab31",
+        "content": "¿Cuál es el mínimo común múltiplo de 5, 10 y 15?",
+        "difficulty": 780,
+        "topic": "Aritmética Básica",
+        "options": [
+            "15",
+            "30",
+            "45",
+            "60"
+        ],
+        "correct_option": "30"
+    },
+    {
+        "id": "OLI7-ab32",
+        "content": "Expresa 0.75 como fracción irreducible.",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "$\\frac{3}{4}$",
+            "$\\frac{75}{100}$",
+            "$\\frac{7}{10}$",
+            "$\\frac{1}{2}$"
+        ],
+        "correct_option": "$\\frac{3}{4}$"
+    },
+    {
+        "id": "OLI7-ab33",
+        "content": "Calcula: $(-5) + 8$",
+        "difficulty": 620,
+        "topic": "Aritmética Básica",
+        "options": [
+            "-13",
+            "-3",
+            "3",
+            "13"
+        ],
+        "correct_option": "3"
+    },
+    {
+        "id": "OLI7-ab34",
+        "content": "Resta: $(-3) - (-7)$",
+        "difficulty": 660,
+        "topic": "Aritmética Básica",
+        "options": [
+            "-10",
+            "-4",
+            "4",
+            "10"
+        ],
+        "correct_option": "4"
+    },
+    {
+        "id": "OLI7-ab35",
+        "content": "Multiplica: $(-4) \\times 6$",
+        "difficulty": 640,
+        "topic": "Aritmética Básica",
+        "options": [
+            "-24",
+            "-10",
+            "10",
+            "24"
+        ],
+        "correct_option": "-24"
+    },
+    {
+        "id": "OLI7-ab36",
+        "content": "Divide: $(-20) \\div (-5)$",
+        "difficulty": 640,
+        "topic": "Aritmética Básica",
+        "options": [
+            "-4",
+            "-5",
+            "4",
+            "5"
+        ],
+        "correct_option": "4"
+    },
+    {
+        "id": "OLI7-ab37",
+        "content": "¿Cuál es el valor absoluto de $|-12|$?",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "-12",
+            "0",
+            "12",
+            "24"
+        ],
+        "correct_option": "12"
+    },
+    {
+        "id": "OLI7-ab38",
+        "content": "Calcula: $2^3 \\times 2^2$",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "16",
+            "32",
+            "64",
+            "128"
+        ],
+        "correct_option": "32"
+    },
+    {
+        "id": "OLI7-ab39",
+        "content": "Simplifica: $\\frac{12}{18}$",
+        "difficulty": 640,
+        "topic": "Aritmética Básica",
+        "options": [
+            "$\\frac{2}{3}$",
+            "$\\frac{3}{4}$",
+            "$\\frac{4}{6}$",
+            "$\\frac{6}{9}$"
+        ],
+        "correct_option": "$\\frac{2}{3}$"
+    },
+    {
+        "id": "OLI7-ab40",
+        "content": "Ordena de menor a mayor: $\\frac{1}{2}, \\frac{2}{3}, \\frac{3}{4}$",
+        "difficulty": 780,
+        "topic": "Aritmética Básica",
+        "options": [
+            "$\\frac{1}{2} < \\frac{2}{3} < \\frac{3}{4}$",
+            "$\\frac{2}{3} < \\frac{1}{2} < \\frac{3}{4}$",
+            "$\\frac{3}{4} < \\frac{2}{3} < \\frac{1}{2}$",
+            "$\\frac{1}{2} < \\frac{3}{4} < \\frac{2}{3}$"
+        ],
+        "correct_option": "$\\frac{1}{2} < \\frac{2}{3} < \\frac{3}{4}$"
+    },
+    {
+        "id": "OLI7-ab41",
+        "content": "¿Cuál es la fracción equivalente a $\\frac{4}{5}$ con denominador 20?",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "$\\frac{16}{20}$",
+            "$\\frac{15}{20}$",
+            "$\\frac{14}{20}$",
+            "$\\frac{12}{20}$"
+        ],
+        "correct_option": "$\\frac{16}{20}$"
+    },
+    {
+        "id": "OLI7-ab42",
+        "content": "Calcula: $\\sqrt{36} + \\sqrt{49}$",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "13",
+            "15",
+            "17",
+            "19"
+        ],
+        "correct_option": "13"
+    },
+    {
+        "id": "OLI7-ab43",
+        "content": "¿Cuánto es $5!$ (5 factorial)?",
+        "difficulty": 720,
+        "topic": "Aritmética Básica",
+        "options": [
+            "60",
+            "120",
+            "240",
+            "360"
+        ],
+        "correct_option": "120"
+    },
+    {
+        "id": "OLI7-ab44",
+        "content": "Si $a = 3$ y $b = 4$, calcula $a^2 + b^2$.",
+        "difficulty": 680,
+        "topic": "Aritmética Básica",
+        "options": [
+            "7",
+            "12",
+            "25",
+            "49"
+        ],
+        "correct_option": "25"
+    },
+    {
+        "id": "OLI7-ab45",
+        "content": "Un tren viaja a 80 km/h. ¿Cuántos kilómetros recorre en 3 horas y media?",
+        "difficulty": 760,
+        "topic": "Aritmética Básica",
+        "options": [
+            "240 km",
+            "260 km",
+            "280 km",
+            "300 km"
+        ],
+        "correct_option": "280 km"
+    },
+    {
+        "id": "OLI7-ab46",
+        "content": "Si 5 camisetas cuestan $\\$45$, ¿cuánto cuestan 8 camisetas?",
+        "difficulty": 740,
+        "topic": "Aritmética Básica",
+        "options": [
+            "$\\$60$",
+            "$\\$64$",
+            "$\\$72$",
+            "$\\$80$"
+        ],
+        "correct_option": "$\\$72$"
+    },
+    {
+        "id": "OLI7-ab47",
+        "content": "Calcula la media (promedio) de 4, 8, 12 y 16.",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "8",
+            "10",
+            "12",
+            "14"
+        ],
+        "correct_option": "10"
+    },
+    {
+        "id": "OLI7-ab48",
+        "content": "¿Cuál es la mediana de 3, 7, 9, 12, 15?",
+        "difficulty": 720,
+        "topic": "Aritmética Básica",
+        "options": [
+            "7",
+            "9",
+            "12",
+            "15"
+        ],
+        "correct_option": "9"
+    },
+    {
+        "id": "OLI7-ab49",
+        "content": "Redondea 7.638 a la décima más cercana.",
+        "difficulty": 680,
+        "topic": "Aritmética Básica",
+        "options": [
+            "7.6",
+            "7.64",
+            "7.7",
+            "8.0"
+        ],
+        "correct_option": "7.6"
+    },
+    {
+        "id": "OLI7-ab50",
+        "content": "Convierte 3/20 a porcentaje.",
+        "difficulty": 720,
+        "topic": "Aritmética Básica",
+        "options": [
+            "10%",
+            "15%",
+            "20%",
+            "25%"
+        ],
+        "correct_option": "15%"
+    },
+    {
+        "id": "OLI7-ab51",
+        "content": "Un producto cuesta $\\$120$ con un impuesto del 15%. ¿Cuál es el precio total?",
+        "difficulty": 760,
+        "topic": "Aritmética Básica",
+        "options": [
+            "$\\$132$",
+            "$\\$135$",
+            "$\\$138$",
+            "$\\$140$"
+        ],
+        "correct_option": "$\\$138$"
+    },
+    {
+        "id": "OLI7-ab52",
+        "content": "¿Cuánto es $3^4$?",
+        "difficulty": 640,
+        "topic": "Aritmética Básica",
+        "options": [
+            "27",
+            "64",
+            "81",
+            "243"
+        ],
+        "correct_option": "81"
+    },
+    {
+        "id": "OLI7-ab53",
+        "content": "Calcula: $\\sqrt[3]{27}$",
+        "difficulty": 660,
+        "topic": "Aritmética Básica",
+        "options": [
+            "3",
+            "9",
+            "27",
+            "81"
+        ],
+        "correct_option": "3"
+    },
+    {
+        "id": "OLI7-ab54",
+        "content": "Escribe 0.00045 en notación científica.",
+        "difficulty": 800,
+        "topic": "Aritmética Básica",
+        "options": [
+            "$4.5 \\times 10^{-4}$",
+            "$4.5 \\times 10^{-3}$",
+            "$45 \\times 10^{-5}$",
+            "$4.5 \\times 10^{4}$"
+        ],
+        "correct_option": "$4.5 \\times 10^{-4}$"
+    },
+    {
+        "id": "OLI7-ab55",
+        "content": "¿Cuál de estos números es primo?",
+        "difficulty": 720,
+        "topic": "Aritmética Básica",
+        "options": [
+            "27",
+            "29",
+            "33",
+            "35"
+        ],
+        "correct_option": "29"
+    },
+    {
+        "id": "OLI7-ab56",
+        "content": "Descompón 60 en factores primos.",
+        "difficulty": 720,
+        "topic": "Aritmética Básica",
+        "options": [
+            "$2^2 \\times 3 \\times 5$",
+            "$2 \\times 3 \\times 5$",
+            "$2^3 \\times 3 \\times 5$",
+            "$2 \\times 3^2 \\times 5$"
+        ],
+        "correct_option": "$2^2 \\times 3 \\times 5$"
+    },
+    {
+        "id": "OLI7-ab57",
+        "content": "Suma: $1.2 + 0.45 + 2.3$",
+        "difficulty": 660,
+        "topic": "Aritmética Básica",
+        "options": [
+            "3.85",
+            "3.95",
+            "4.05",
+            "4.15"
+        ],
+        "correct_option": "3.95"
+    },
+    {
+        "id": "OLI7-ab58",
+        "content": "Resta: $5 - 0.75$",
+        "difficulty": 640,
+        "topic": "Aritmética Básica",
+        "options": [
+            "4.25",
+            "4.75",
+            "5.25",
+            "5.75"
+        ],
+        "correct_option": "4.25"
+    },
+    {
+        "id": "OLI7-ab59",
+        "content": "Multiplica: $0.3 \\times 0.4$",
+        "difficulty": 640,
+        "topic": "Aritmética Básica",
+        "options": [
+            "0.12",
+            "0.7",
+            "1.2",
+            "12"
+        ],
+        "correct_option": "0.12"
+    },
+    {
+        "id": "OLI7-ab60",
+        "content": "Divide: $0.6 \\div 0.2$",
+        "difficulty": 660,
+        "topic": "Aritmética Básica",
+        "options": [
+            "0.3",
+            "3",
+            "30",
+            "300"
+        ],
+        "correct_option": "3"
+    },
+    {
+        "id": "OLI7-ab61",
+        "content": "¿Cuánto es $\\frac{7}{8}$ de 64?",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "48",
+            "56",
+            "60",
+            "64"
+        ],
+        "correct_option": "56"
+    },
+    {
+        "id": "OLI7-ab62",
+        "content": "Si hoy es martes, ¿qué día será en 100 días?",
+        "difficulty": 800,
+        "topic": "Aritmética Básica",
+        "options": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves"
+        ],
+        "correct_option": "jueves"
+    },
+    {
+        "id": "OLI7-ab63",
+        "content": "¿Cuál es el número romano para 49?",
+        "difficulty": 760,
+        "topic": "Aritmética Básica",
+        "options": [
+            "IL",
+            "XLIX",
+            "XLVIII",
+            "L"
+        ],
+        "correct_option": "XLIX"
+    },
+    {
+        "id": "OLI7-ab64",
+        "content": "Calcula: $2.5 \\times 3.2$",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "7.0",
+            "7.5",
+            "8.0",
+            "8.5"
+        ],
+        "correct_option": "8.0"
+    },
+    {
+        "id": "OLI7-ab65",
+        "content": "Un rectángulo tiene área 56 cm² y ancho 7 cm. ¿Cuál es su largo?",
+        "difficulty": 720,
+        "topic": "Aritmética Básica",
+        "options": [
+            "6 cm",
+            "7 cm",
+            "8 cm",
+            "9 cm"
+        ],
+        "correct_option": "8 cm"
+    },
+    {
+        "id": "OLI7-ab66",
+        "content": "¿Cuántos segundos hay en 2 horas y 15 minutos?",
+        "difficulty": 760,
+        "topic": "Aritmética Básica",
+        "options": [
+            "7200 s",
+            "8100 s",
+            "8400 s",
+            "9000 s"
+        ],
+        "correct_option": "8100 s"
+    },
+    {
+        "id": "OLI7-ab67",
+        "content": "Si un número es divisible por 9, la suma de sus dígitos es múltiplo de:",
+        "difficulty": 740,
+        "topic": "Aritmética Básica",
+        "options": [
+            "3",
+            "6",
+            "9",
+            "12"
+        ],
+        "correct_option": "9"
+    },
+    {
+        "id": "OLI7-ab68",
+        "content": "Calcula: $3 \\times (4 + 5)$",
+        "difficulty": 620,
+        "topic": "Aritmética Básica",
+        "options": [
+            "17",
+            "27",
+            "37",
+            "47"
+        ],
+        "correct_option": "27"
+    },
+    {
+        "id": "OLI7-ab69",
+        "content": "Calcula: $(5 + 3) \\times 2$",
+        "difficulty": 620,
+        "topic": "Aritmética Básica",
+        "options": [
+            "10",
+            "11",
+            "16",
+            "13"
+        ],
+        "correct_option": "16"
+    },
+    {
+        "id": "OLI7-ab70",
+        "content": "Simplifica: $\\frac{18}{24}$",
+        "difficulty": 640,
+        "topic": "Aritmética Básica",
+        "options": [
+            "$\\frac{2}{3}$",
+            "$\\frac{3}{4}$",
+            "$\\frac{1}{2}$",
+            "$\\frac{3}{8}$"
+        ],
+        "correct_option": "$\\frac{3}{4}$"
+    },
+    {
+        "id": "OLI7-ab71",
+        "content": "¿Qué fracción del día son 6 horas?",
+        "difficulty": 680,
+        "topic": "Aritmética Básica",
+        "options": [
+            "$\\frac{1}{2}$",
+            "$\\frac{1}{3}$",
+            "$\\frac{1}{4}$",
+            "$\\frac{1}{6}$"
+        ],
+        "correct_option": "$\\frac{1}{4}$"
+    },
+    {
+        "id": "OLI7-ab72",
+        "content": "Si una pizza se divide en 8 partes iguales y comes 3, ¿qué fracción queda?",
+        "difficulty": 640,
+        "topic": "Aritmética Básica",
+        "options": [
+            "$\\frac{3}{8}$",
+            "$\\frac{5}{8}$",
+            "$\\frac{1}{2}$",
+            "$\\frac{3}{5}$"
+        ],
+        "correct_option": "$\\frac{5}{8}$"
+    },
+    {
+        "id": "OLI7-ab73",
+        "content": "Calcula: $\\frac{2}{3} - \\frac{1}{6}$",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "$\\frac{1}{2}$",
+            "$\\frac{1}{3}$",
+            "$\\frac{1}{6}$",
+            "$\\frac{1}{4}$"
+        ],
+        "correct_option": "$\\frac{1}{2}$"
+    },
+    {
+        "id": "OLI7-ab74",
+        "content": "¿Cuál es el resultado de $0.25 \\times 0.4$?",
+        "difficulty": 660,
+        "topic": "Aritmética Básica",
+        "options": [
+            "0.1",
+            "0.2",
+            "0.5",
+            "1.0"
+        ],
+        "correct_option": "0.1"
+    },
+    {
+        "id": "OLI7-ab75",
+        "content": "Convierte 0.6 a fracción irreducible.",
+        "difficulty": 680,
+        "topic": "Aritmética Básica",
+        "options": [
+            "$\\frac{3}{5}$",
+            "$\\frac{6}{10}$",
+            "$\\frac{2}{3}$",
+            "$\\frac{1}{2}$"
+        ],
+        "correct_option": "$\\frac{3}{5}$"
+    },
+    {
+        "id": "OLI7-ab76",
+        "content": "¿Cuánto es $10^3$?",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "10",
+            "100",
+            "1000",
+            "10000"
+        ],
+        "correct_option": "1000"
+    },
+    {
+        "id": "OLI7-ab77",
+        "content": "Calcula: $\\frac{1}{2} + \\frac{1}{3} + \\frac{1}{6}$",
+        "difficulty": 740,
+        "topic": "Aritmética Básica",
+        "options": [
+            "1",
+            "$\\frac{5}{6}$",
+            "$\\frac{7}{6}$",
+            "$\\frac{1}{12}$"
+        ],
+        "correct_option": "1"
+    },
+    {
+        "id": "OLI7-ab78",
+        "content": "Un número aumentado en 15 es igual a 42. ¿Cuál es el número?",
+        "difficulty": 640,
+        "topic": "Aritmética Básica",
+        "options": [
+            "27",
+            "37",
+            "47",
+            "57"
+        ],
+        "correct_option": "27"
+    },
+    {
+        "id": "OLI7-ab79",
+        "content": "La mitad de un número es 28. ¿Cuál es el número?",
+        "difficulty": 620,
+        "topic": "Aritmética Básica",
+        "options": [
+            "14",
+            "28",
+            "42",
+            "56"
+        ],
+        "correct_option": "56"
+    },
+    {
+        "id": "OLI7-ab80",
+        "content": "¿Cuál es el triple de 24?",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "48",
+            "72",
+            "96",
+            "108"
+        ],
+        "correct_option": "72"
+    },
+    {
+        "id": "OLI7-ab81",
+        "content": "Suma: $\\frac{3}{7} + \\frac{2}{7}$",
+        "difficulty": 620,
+        "topic": "Aritmética Básica",
+        "options": [
+            "$\\frac{1}{7}$",
+            "$\\frac{5}{14}$",
+            "$\\frac{5}{7}$",
+            "$\\frac{6}{7}$"
+        ],
+        "correct_option": "$\\frac{5}{7}$"
+    },
+    {
+        "id": "OLI7-ab82",
+        "content": "Resta: $\\frac{7}{9} - \\frac{4}{9}$",
+        "difficulty": 620,
+        "topic": "Aritmética Básica",
+        "options": [
+            "$\\frac{1}{3}$",
+            "$\\frac{3}{9}$",
+            "$\\frac{2}{9}$",
+            "$\\frac{11}{9}$"
+        ],
+        "correct_option": "$\\frac{1}{3}$"
+    },
+    {
+        "id": "OLI7-ab83",
+        "content": "Multiplica: $\\frac{5}{6} \\times 18$",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "12",
+            "15",
+            "18",
+            "21"
+        ],
+        "correct_option": "15"
+    },
+    {
+        "id": "OLI7-ab84",
+        "content": "Divide: $\\frac{12}{25} \\div \\frac{4}{5}$",
+        "difficulty": 760,
+        "topic": "Aritmética Básica",
+        "options": [
+            "$\\frac{3}{5}$",
+            "$\\frac{5}{3}$",
+            "$\\frac{48}{125}$",
+            "$\\frac{125}{48}$"
+        ],
+        "correct_option": "$\\frac{3}{5}$"
+    },
+    {
+        "id": "OLI7-ab85",
+        "content": "¿Cuál es el 40% de 250?",
+        "difficulty": 680,
+        "topic": "Aritmética Básica",
+        "options": [
+            "80",
+            "90",
+            "100",
+            "110"
+        ],
+        "correct_option": "100"
+    },
+    {
+        "id": "OLI7-ab86",
+        "content": "Si el 25% de un número es 30, ¿cuál es el número?",
+        "difficulty": 720,
+        "topic": "Aritmética Básica",
+        "options": [
+            "90",
+            "100",
+            "110",
+            "120"
+        ],
+        "correct_option": "120"
+    },
+    {
+        "id": "OLI7-ab87",
+        "content": "Calcula: $2.4 \\div 0.6$",
+        "difficulty": 680,
+        "topic": "Aritmética Básica",
+        "options": [
+            "0.4",
+            "4",
+            "40",
+            "400"
+        ],
+        "correct_option": "4"
+    },
+    {
+        "id": "OLI7-ab88",
+        "content": "Redondea 12.456 a la centésima más cercana.",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "12.45",
+            "12.46",
+            "12.5",
+            "12.4"
+        ],
+        "correct_option": "12.46"
+    },
+    {
+        "id": "OLI7-ab89",
+        "content": "Escribe $3.2 \\times 10^5$ en notación decimal.",
+        "difficulty": 740,
+        "topic": "Aritmética Básica",
+        "options": [
+            "3200",
+            "32000",
+            "320000",
+            "3200000"
+        ],
+        "correct_option": "320000"
+    },
+    {
+        "id": "OLI7-ab90",
+        "content": "¿Cuánto es $\\sqrt{144} - \\sqrt{64}$?",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "4",
+            "8",
+            "12",
+            "20"
+        ],
+        "correct_option": "4"
+    },
+    {
+        "id": "OLI7-ab91",
+        "content": "Calcula: $2^4 + 3^2$",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "17",
+            "25",
+            "41",
+            "52"
+        ],
+        "correct_option": "25"
+    },
+    {
+        "id": "OLI7-ab92",
+        "content": "¿Cuál es el mínimo común múltiplo de 6 y 8?",
+        "difficulty": 720,
+        "topic": "Aritmética Básica",
+        "options": [
+            "12",
+            "16",
+            "24",
+            "48"
+        ],
+        "correct_option": "24"
+    },
+    {
+        "id": "OLI7-ab93",
+        "content": "¿Cuál es el máximo común divisor de 36 y 48?",
+        "difficulty": 740,
+        "topic": "Aritmética Básica",
+        "options": [
+            "6",
+            "8",
+            "12",
+            "18"
+        ],
+        "correct_option": "12"
+    },
+    {
+        "id": "OLI7-ab94",
+        "content": "Un número es divisible por 5 si termina en:",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "0 o 5",
+            "0 o 2",
+            "5 o 7",
+            "0 o 10"
+        ],
+        "correct_option": "0 o 5"
+    },
+    {
+        "id": "OLI7-ab95",
+        "content": "¿Cuál de estos números es divisible por 3?",
+        "difficulty": 640,
+        "topic": "Aritmética Básica",
+        "options": [
+            "124",
+            "233",
+            "342",
+            "451"
+        ],
+        "correct_option": "342"
+    },
+    {
+        "id": "OLI7-ab96",
+        "content": "Suma: $\\frac{5}{12} + \\frac{3}{8}$",
+        "difficulty": 800,
+        "topic": "Aritmética Básica",
+        "options": [
+            "$\\frac{19}{24}$",
+            "$\\frac{5}{8}$",
+            "$\\frac{2}{3}$",
+            "$\\frac{7}{12}$"
+        ],
+        "correct_option": "$\\frac{19}{24}$"
+    },
+    {
+        "id": "OLI7-ab97",
+        "content": "Resta: $\\frac{9}{10} - \\frac{2}{5}$",
+        "difficulty": 720,
+        "topic": "Aritmética Básica",
+        "options": [
+            "$\\frac{1}{2}$",
+            "$\\frac{3}{5}$",
+            "$\\frac{7}{10}$",
+            "$\\frac{4}{5}$"
+        ],
+        "correct_option": "$\\frac{1}{2}$"
+    },
+    {
+        "id": "OLI7-ab98",
+        "content": "Multiplica: $\\frac{7}{3} \\times \\frac{6}{14}$",
+        "difficulty": 760,
+        "topic": "Aritmética Básica",
+        "options": [
+            "1",
+            "$\\frac{1}{2}$",
+            "$\\frac{2}{3}$",
+            "$\\frac{3}{2}$"
+        ],
+        "correct_option": "1"
+    },
+    {
+        "id": "OLI7-ab99",
+        "content": "Divide: $\\frac{8}{15} \\div \\frac{4}{5}$",
+        "difficulty": 760,
+        "topic": "Aritmética Básica",
+        "options": [
+            "$\\frac{2}{3}$",
+            "$\\frac{3}{2}$",
+            "$\\frac{32}{75}$",
+            "$\\frac{75}{32}$"
+        ],
+        "correct_option": "$\\frac{2}{3}$"
+    },
+    {
+        "id": "OLI7-ab100",
+        "content": "Calcula: $\\sqrt{225}$",
+        "difficulty": 640,
+        "topic": "Aritmética Básica",
+        "options": [
+            "15",
+            "25",
+            "35",
+            "45"
+        ],
+        "correct_option": "15"
+    },
+    {
+        "id": "OLI7-ab101",
+        "content": "Si $x = 5$, ¿cuánto es $3x + 2$?",
+        "difficulty": 620,
+        "topic": "Aritmética Básica",
+        "options": [
+            "15",
+            "17",
+            "18",
+            "20"
+        ],
+        "correct_option": "17"
+    },
+    {
+        "id": "OLI7-ab102",
+        "content": "Calcula la raíz cúbica de 125.",
+        "difficulty": 680,
+        "topic": "Aritmética Básica",
+        "options": [
+            "3",
+            "5",
+            "15",
+            "25"
+        ],
+        "correct_option": "5"
+    },
+    {
+        "id": "OLI7-ab103",
+        "content": "¿Cuál es el valor de $(-2)^4$?",
+        "difficulty": 660,
+        "topic": "Aritmética Básica",
+        "options": [
+            "-16",
+            "-8",
+            "8",
+            "16"
+        ],
+        "correct_option": "16"
+    }
+]

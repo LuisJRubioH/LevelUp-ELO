@@ -153,6 +153,14 @@ garantiza la transparencia ante los estudiantes y las instituciones.
 **La respuesta correcta nunca viaja al navegador del estudiante**, ni durante el
 examen ni al enviarlo. Al responder solo se colorea la opción que eligió.
 
+**Materias de Olimpiada.** Para la Olimpiada Municipal hay una materia por grado,
+«Olimpiada 6.°» … «Olimpiada 11.°», en el bloque Semillero: solo la ven los
+estudiantes de Semillero de ese grado. Su banco mezcla el Semillero del grado y
+Colegio (6.° y 7.°: Aritmética básica; 8.°: Álgebra básica y Evaluar para Avanzar
+8.°; 9.°: Álgebra básica; 10.° y 11.°: Trigonometría y Álgebra básica), y las
+preguntas inéditas de las pruebas se agregan reservadas: solo aparecen en tus
+plantillas. Sus lecciones son las de Álgebra básica, con el mismo avance.
+
 ---
 
 ## 6 · Exportar

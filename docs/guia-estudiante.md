@@ -49,6 +49,11 @@ que todos los demás.
 Después del diagnóstico, la materia se abre en dos caminos: **Practicar** o
 **Mapa**.
 
+**Si participas en la Olimpiada Municipal**, en Semillero verás también la materia
+**Olimpiada** de tu grado (por ejemplo, «Olimpiada 8.°»). Reúne preguntas del
+Semillero de tu grado y de Colegio, y sus lecciones son las de Álgebra básica: lo
+que avances en una se ve en la otra, no tienes que repetirlas.
+
 ---
 
 ## 3 · Qué es el ELO y por qué sube y baja
