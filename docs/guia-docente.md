@@ -153,6 +153,14 @@ garantiza la transparencia ante los estudiantes y las instituciones.
 **La respuesta correcta nunca viaja al navegador del estudiante**, ni durante el
 examen ni al enviarlo. Al responder solo se colorea la opción que eligió.
 
+**Intentos y simulacros.** En el formulario de la plantilla, «Intentos y calificación»
+fija cuántos intentos tiene cada estudiante (1 a 5, o ilimitados): con más de uno cuenta
+la mejor nota. Un intento se gasta al enviarlo o cuando se le acaba el tiempo sin enviar.
+Marca **Simulacro** para una prueba de práctica que no cuenta para la clasificación ni
+para las actas. El **peso de las preguntas abiertas** dice cuánto pesan en la nota (60 %
+en la final de la olimpiada); la opción múltiple pesa el resto. Cuando alguien empieza
+el examen, estas reglas ya no cambian: duplica la plantilla para cambiarlas.
+
 **Materias de Olimpiada.** Para la Olimpiada Municipal hay una materia por grado,
 «Olimpiada 6.°» … «Olimpiada 11.°», en el bloque Semillero: solo la ven los
 estudiantes de Semillero de ese grado. Su banco mezcla el Semillero del grado y

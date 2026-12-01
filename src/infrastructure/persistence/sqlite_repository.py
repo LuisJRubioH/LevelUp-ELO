@@ -1210,6 +1210,27 @@ class SQLiteRepository:
         self._add_item_life(cursor)
         self._add_item_reserved(cursor)
         self._create_exam_open_questions(cursor)
+        self._add_exam_attempts(cursor)
+
+    def _add_exam_attempts(self, cursor):
+        """Spec 006 IN (FR-068 … FR-073): a template's rules — how many attempts it allows (0 =
+        unlimited), whether it is a practice test that never counts, how much its open questions
+        weigh in an attempt's grade (0–100 %) and how many items each attempt draws (0 = all). A
+        template with no row keeps the defaults: one attempt, not practice, no weight, all items."""
+        cursor.execute(
+            """
+            CREATE TABLE IF NOT EXISTS exam_template_rules (
+                template_id INTEGER PRIMARY KEY,
+                max_attempts INTEGER NOT NULL DEFAULT 1,
+                practice INTEGER NOT NULL DEFAULT 0,
+                open_weight INTEGER NOT NULL DEFAULT 0,
+                draw_count INTEGER NOT NULL DEFAULT 0
+            )
+            """
+        )
+        # The session the student opened, beside the submission it became: an attempt's open
+        # answers are keyed by the former, its responses by the latter (NULL before IN).
+        self._add_column_if_not_exists(cursor, "exam_sessions", "active_session_id", "TEXT")
 
     def _create_exam_open_questions(self, cursor):
         """Spec 006 AB (FR-060 … FR-067): a template's open questions of two kinds — a short answer
@@ -7078,6 +7099,62 @@ class SQLiteRepository:
         finally:
             conn.close()
 
+    def set_template_rules(
+        self, template_id: int, max_attempts: int, practice: bool, open_weight: int, draw_count: int
+    ) -> None:
+        """Spec 006 IN (FR-068, FR-071, FR-072): stores a template's rules, replacing any."""
+        conn = self.get_connection()
+        try:
+            conn.execute(
+                "INSERT INTO exam_template_rules (template_id, max_attempts, practice, open_weight,"
+                " draw_count) VALUES (?, ?, ?, ?, ?) ON CONFLICT(template_id) DO UPDATE SET"
+                " max_attempts = excluded.max_attempts, practice = excluded.practice,"
+                " open_weight = excluded.open_weight, draw_count = excluded.draw_count",
+                (template_id, max_attempts, 1 if practice else 0, open_weight, draw_count),
+            )
+            conn.commit()
+        finally:
+            conn.close()
+
+    def get_template_rules(self, template_id: int) -> dict | None:
+        """Spec 006 IN: a template's stored rules, or None when it never set them."""
+        conn = self.get_connection()
+        try:
+            r = conn.execute(
+                "SELECT max_attempts, practice, open_weight, draw_count FROM exam_template_rules"
+                " WHERE template_id = ?",
+                (template_id,),
+            ).fetchone()
+        finally:
+            conn.close()
+        if r is None:
+            return None
+        return {
+            "max_attempts": r[0],
+            "practice": bool(r[1]),
+            "open_weight": r[2],
+            "draw_count": r[3],
+        }
+
+    def count_template_attempts(self, user_id: int, template_id: int) -> int:
+        """Spec 006 IN (FR-069; FR-026): the attempts of a template a student used — each
+        submission, and each session never submitted whose time ran out."""
+        conn = self.get_connection()
+        try:
+            submitted = conn.execute(
+                "SELECT COUNT(*) FROM exam_sessions WHERE user_id = ? AND exam_template_id = ?",
+                (user_id, template_id),
+            ).fetchone()[0]
+            expired = conn.execute(
+                "SELECT COUNT(*) FROM active_exam_sessions WHERE user_id = ?"
+                " AND exam_template_id = ? AND submitted_at IS NULL"
+                " AND datetime(expires_at) < datetime('now')",
+                (user_id, template_id),
+            ).fetchone()[0]
+        finally:
+            conn.close()
+        return int(submitted) + int(expired)
+
     def expire_stale_exam_sessions(self, max_age_hours: int = 24) -> int:
         """Spec 006 FR-023: deletes the active sessions `max_age_hours` past their deadline,
         submitted or not (a submitted one is already in `exam_sessions`), except a template's
@@ -7222,7 +7299,8 @@ class SQLiteRepository:
                 "SELECT a.id, a.question_id, q.position, q.kind, q.statement, q.accepted_answers,"
                 " q.reference_solution, a.user_id, a.answer_text, a.auto_correct, a.ai_status,"
                 " a.ai_levels, a.ai_feedback, a.teacher_levels, a.verified_by, a.verified_at,"
-                " (a.image_data IS NOT NULL OR a.storage_url IS NOT NULL), a.submitted_at"
+                " (a.image_data IS NOT NULL OR a.storage_url IS NOT NULL), a.submitted_at,"
+                " a.session_id"
                 " FROM exam_open_answers a JOIN exam_open_questions q ON q.id = a.question_id"
                 " WHERE a.template_id = ? AND a.submitted_at IS NOT NULL"
                 " ORDER BY a.user_id, q.position, a.id",
@@ -7241,7 +7319,7 @@ class SQLiteRepository:
                 " q.reference_solution, a.user_id, a.answer_text, a.auto_correct, a.ai_status,"
                 " a.ai_levels, a.ai_feedback, a.teacher_levels, a.verified_by, a.verified_at,"
                 " (a.image_data IS NOT NULL OR a.storage_url IS NOT NULL), a.submitted_at,"
-                " a.template_id, t.title"
+                " a.session_id, a.template_id, t.title"
                 " FROM exam_open_answers a JOIN exam_open_questions q ON q.id = a.question_id"
                 " JOIN exam_templates t ON t.id = a.template_id"
                 " WHERE a.user_id = ? AND a.submitted_at IS NOT NULL"
@@ -7251,7 +7329,7 @@ class SQLiteRepository:
         finally:
             conn.close()
         return [
-            {**self._open_answer_row(r), "template_id": r[18], "template_title": r[19]}
+            {**self._open_answer_row(r), "template_id": r[19], "template_title": r[20]}
             for r in rows
         ]
 
@@ -7276,6 +7354,7 @@ class SQLiteRepository:
             "verified_at": None if r[15] is None else str(r[15]),
             "has_photo": bool(r[16]),
             "submitted_at": None if r[17] is None else str(r[17]),
+            "session_id": r[18],
         }
 
     def get_open_answer(self, answer_id: int) -> dict | None:
@@ -7396,15 +7475,16 @@ class SQLiteRepository:
     def get_open_template_session(
         self, user_id: int, template_id: int, course_id: str
     ) -> dict | None:
-        """Spec 006 FR-025, FR-026: the student's earliest session of this template in this
-        course that was never submitted, whether or not its time ran out; None if there is none."""
+        """Spec 006 FR-025, FR-026: the student's latest session of this template in this
+        course that was never submitted, whether or not its time ran out; None if there is none
+        (spec 006 IN: with several attempts, an earlier one that ran out stays behind it)."""
         conn = self.get_connection()
         try:
             row = conn.execute(
                 """SELECT id, item_ids, expires_at FROM active_exam_sessions
                    WHERE user_id = ? AND exam_template_id = ? AND course_id = ?
                      AND submitted_at IS NULL
-                   ORDER BY started_at, id LIMIT 1""",
+                   ORDER BY started_at DESC, id DESC LIMIT 1""",
                 (user_id, template_id, course_id),
             ).fetchone()
         finally:
@@ -7462,8 +7542,8 @@ class SQLiteRepository:
             cursor.execute(
                 """INSERT INTO exam_sessions
                    (user_id, course_id, course_name, n_questions, correct_count, score_pct,
-                    global_elo_after, global_elo_status, exam_template_id)
-                   VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)""",
+                    global_elo_after, global_elo_status, exam_template_id, active_session_id)
+                   VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)""",
                 (
                     user_id,
                     run[0],
@@ -7475,6 +7555,7 @@ class SQLiteRepository:
                     result["global_elo_after"] or 0,
                     "pending" if result["global_elo_after"] is None else "rated",
                     run[1],
+                    session_id,
                 ),
             )
             history_id = cursor.lastrowid
@@ -7847,7 +7928,8 @@ class SQLiteRepository:
         conn = self.get_connection()
         try:
             cursor = conn.execute(
-                """SELECT er.session_id, er.user_id, es.created_at AS submitted_at,
+                """SELECT er.session_id, es.active_session_id AS attempt_id, er.user_id,
+                          es.created_at AS submitted_at,
                           er.item_id, er.topic, COALESCE(i.content, er.item_id) AS content,
                           er.is_correct, er.selected_option
                    FROM exam_responses er
@@ -8180,13 +8262,16 @@ class SQLiteRepository:
                    )
                AND (ea.starts_at IS NULL OR ea.starts_at <= datetime('now'))
                AND (ea.ends_at IS NULL OR ea.ends_at >= datetime('now'))
+            LEFT JOIN exam_template_rules r ON r.template_id = et.id
             WHERE et.archived = 0
               AND et.course_id = ?
               -- Spec 006 FR-030: a template with no assignment is a draft, seen by no student.
               AND ea.id IS NOT NULL
-              -- Spec 006 FR-021, FR-022: a template is taken once.
-              AND NOT EXISTS (SELECT 1 FROM exam_sessions es
-                              WHERE es.user_id = ? AND es.exam_template_id = et.id)
+              -- Spec 006 FR-021, FR-022, IN (FR-069): while the template has attempts left.
+              AND (COALESCE(r.max_attempts, 1) = 0
+                   OR (SELECT COUNT(*) FROM exam_sessions es
+                       WHERE es.user_id = ? AND es.exam_template_id = et.id)
+                      < COALESCE(r.max_attempts, 1))
             GROUP BY et.id
             ORDER BY et.created_at DESC
             """,
@@ -8230,10 +8315,14 @@ class SQLiteRepository:
                    )
                AND (ea.starts_at IS NULL OR ea.starts_at <= datetime('now'))
                AND (ea.ends_at IS NULL OR ea.ends_at >= datetime('now'))
+            LEFT JOIN exam_template_rules r ON r.template_id = et.id
             WHERE et.archived = 0
               AND ea.id IS NOT NULL
-              AND NOT EXISTS (SELECT 1 FROM exam_sessions es
-                              WHERE es.user_id = ? AND es.exam_template_id = et.id)
+              -- Spec 006 IN (FR-069): while the template has attempts left.
+              AND (COALESCE(r.max_attempts, 1) = 0
+                   OR (SELECT COUNT(*) FROM exam_sessions es
+                       WHERE es.user_id = ? AND es.exam_template_id = et.id)
+                      < COALESCE(r.max_attempts, 1))
             ORDER BY et.created_at DESC
             """,
             (user_id, user_id, user_id, user_id),

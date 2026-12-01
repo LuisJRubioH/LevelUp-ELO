@@ -531,6 +531,9 @@ export const teacherApi = {
     time_limit_min: number;
     item_ids: string[];
     open_questions?: OpenQuestionInput[];
+    max_attempts?: number;
+    practice?: boolean;
+    open_weight?: number;
   }) => api.post<ExamTemplate>("/api/teacher/exam-templates", input),
 
   updateExamTemplate: (
@@ -540,6 +543,9 @@ export const teacherApi = {
       time_limit_min?: number;
       item_ids?: string[];
       open_questions?: OpenQuestionInput[];
+      max_attempts?: number;
+      practice?: boolean;
+      open_weight?: number;
     },
   ) => api.patch<ExamTemplate>(`/api/teacher/exam-templates/${id}`, patch),
 
@@ -593,7 +599,7 @@ export interface ExamTopicStat {
   correct: number;
   accuracy: number;
 }
-/** Spec 006 FR-033: one student's first submission. */
+/** Spec 006 FR-033, IN (FR-070): the attempt that counts for one student. */
 export interface ExamStudentResult {
   user_id: number;
   name: string;
@@ -601,11 +607,18 @@ export interface ExamStudentResult {
   correct: number;
   total: number;
   score_pct: number;
+  /** Spec 006 IN (FR-072): the attempt's grade, weighted; pending while a procedure waits. */
+  grade?: number;
+  grade_pending?: boolean;
+  attempts?: number;
   answers: { item_id: string; is_correct: boolean; selected_option: string | null }[];
 }
 
 export interface ExamResults {
   title: string;
+  max_attempts?: number;
+  practice?: boolean;
+  open_weight?: number;
   students?: ExamStudentResult[];
   n_sessions: number;
   n_students: number;
@@ -641,6 +654,10 @@ export interface ExamTemplate {
   locked?: boolean;
   /** Spec 006 FR-060: the open questions, with the reference solution only the teacher sees. */
   open_questions?: OpenQuestionStored[];
+  /** Spec 006 IN: attempts (0 = unlimited), practice test, weight (%) of the open questions. */
+  max_attempts?: number;
+  practice?: boolean;
+  open_weight?: number;
 }
 
 export interface OpenQuestionInput {

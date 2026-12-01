@@ -90,6 +90,7 @@ from src.application.services.rating_read_service import RatingReadService
 from src.application.services.student_service import NoTeacherForCourse, StudentService
 from src.application.services.study_report_service import StudyReportService
 from src.domain.elo.model import diagnostic_baseline
+from src.domain.exams.attempts import attempts_left, may_start, rules_or_default
 from src.domain.exams.open_answers import (
     AUTO,
     BLANK,
@@ -964,11 +965,43 @@ def _seconds_left(expires_at: str) -> int:
     return int((deadline - datetime.now(timezone.utc)).total_seconds())
 
 
+def _attempt_state(repo, user_id: int, template_id: int, course_id: str) -> dict:
+    """Spec 006 IN (FR-069, FR-071; FR-025, FR-026): a template's rules for this student — the
+    session they may resume (its time not over), the attempts used (submitted, or run out
+    unsubmitted) and how many are left (None = unlimited)."""
+    rules = rules_or_default(repo.get_template_rules(template_id))
+    latest = repo.get_open_template_session(user_id, template_id, course_id)
+    running = latest if latest is not None and _seconds_left(latest["expires_at"]) > 0 else None
+    used = repo.count_template_attempts(user_id, template_id)
+    if latest is not None and running is None and (
+        _seconds_left(latest["expires_at"]) + EXAM_SUBMIT_GRACE_SECONDS > 0
+    ):
+        # Its time is over for the student but its stored deadline, which adds the submission
+        # grace, is not: the repository does not count it yet, the attempt is used all the same.
+        used += 1
+    return {
+        **rules,
+        "running": running,
+        "ran_out": latest is not None and running is None,
+        "used": used,
+        "attempts_left": attempts_left(rules["max_attempts"], used),
+    }
+
+
 def _attempt_used(repo, user_id: int, template_id: int, course_id: str) -> bool:
-    """Spec 006 FR-026: the student started this template, did not submit it and its time ran
-    out; the attempt is used, so the template is no longer theirs to take."""
-    attempt = repo.get_open_template_session(user_id, template_id, course_id)
-    return attempt is not None and _seconds_left(attempt["expires_at"]) <= 0
+    """Spec 006 FR-026, IN (FR-069): no attempt of this template is left for the student and
+    none is running, so it is no longer theirs to take."""
+    state = _attempt_state(repo, user_id, template_id, course_id)
+    return state["running"] is None and not may_start(state["max_attempts"], state["used"])
+
+
+def _attempt_fields(repo, user_id: int, template_id: int, course_id: str) -> dict:
+    state = _attempt_state(repo, user_id, template_id, course_id)
+    return {
+        "max_attempts": state["max_attempts"],
+        "attempts_left": state["attempts_left"],
+        "practice": state["practice"],
+    }
 
 
 def _open_statements(
@@ -1047,6 +1080,7 @@ def list_exam_templates_for_student(
             time_limit_min=t["time_limit_min"],
             created_at=t["created_at"],
             window_ends_at=t.get("window_ends_at"),
+            **_attempt_fields(repo, user["user_id"], t["id"], course_id),
         )
         for t in templates
     ]
@@ -1064,7 +1098,10 @@ def list_pending_exams(repo: RepoDep, user: CurrentUser):
         for r in rows
         if not _attempt_used(repo, user["user_id"], r["template_id"], r["course_id"])
     ]
-    return [PendingExam(**r) for r in rows]
+    return [
+        PendingExam(**r, **_attempt_fields(repo, user["user_id"], r["template_id"], r["course_id"]))
+        for r in rows
+    ]
 
 
 @router.post("/exam/start", response_model=ExamStartResponse, dependencies=_EXAM_STUDENTS)
@@ -1088,18 +1125,18 @@ def exam_start(request: Request, body: ExamStartRequest, user: CurrentUser, repo
     # Spec 006 FR-023: sessions a day past their deadline are no longer needed.
     repo.expire_stale_exam_sessions()
     if body.template_id is not None:
-        # FR-021: a template is graded once; standard exams stay unlimited.
-        if repo.has_submitted_template(user["user_id"], body.template_id):
-            raise HTTPException(status_code=status.HTTP_409_CONFLICT, detail=_TAKEN)
         # FR-025, FR-026: a template started and not submitted resumes while its time lasts,
         # whatever the window says now; once its time ran out, the attempt is used.
-        attempt = repo.get_open_template_session(
-            user["user_id"], body.template_id, body.course_id
-        )
-        if attempt is not None:
-            if _seconds_left(attempt["expires_at"]) <= 0:
-                raise HTTPException(status_code=status.HTTP_409_CONFLICT, detail=_TIME_OVER)
-            return _resume_exam(repo, attempt, body.course_id, body.template_id)
+        state = _attempt_state(repo, user["user_id"], body.template_id, body.course_id)
+        if state["running"] is not None:
+            return _resume_exam(repo, state["running"], body.course_id, body.template_id)
+        # FR-021, IN (FR-069): a template allows its attempts (one unless the teacher set more,
+        # 0 = unlimited); standard exams stay unlimited.
+        if not may_start(state["max_attempts"], state["used"]):
+            raise HTTPException(
+                status_code=status.HTTP_409_CONFLICT,
+                detail=_TIME_OVER if state["ran_out"] else _TAKEN,
+            )
         visible = repo.list_active_templates_for_student(
             user_id=user["user_id"], course_id=body.course_id
         )
@@ -1190,10 +1227,14 @@ def exam_submit(
         raise HTTPException(status_code=400, detail="El curso no corresponde a la sesión.")
     if body.template_id is not None and body.template_id != run["template_id"]:
         raise HTTPException(status_code=400, detail="La plantilla no corresponde a la sesión.")
-    if run["template_id"] is not None and repo.has_submitted_template(
-        user["user_id"], run["template_id"]
-    ):
-        raise HTTPException(status_code=status.HTTP_409_CONFLICT, detail=_TAKEN)
+    # FR-021, IN (FR-069): this session counts as an attempt only while the template has one
+    # left; the attempts used are the other sessions (submitted, or run out unsubmitted).
+    if run["template_id"] is not None:
+        rules = rules_or_default(repo.get_template_rules(run["template_id"]))
+        if not may_start(
+            rules["max_attempts"], repo.count_template_attempts(user["user_id"], run["template_id"])
+        ):
+            raise HTTPException(status_code=status.HTTP_409_CONFLICT, detail=_TAKEN)
 
     expected_ids = run["item_ids"]
     submitted_ids = [answer.item_id for answer in body.answers]

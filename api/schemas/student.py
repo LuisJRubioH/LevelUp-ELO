@@ -246,6 +246,11 @@ class ExamTemplateSummary(BaseModel):
     time_limit_min: int
     created_at: str
     window_ends_at: str | None = None  # si la asignación tiene ends_at, lo expone
+    # Spec 006 IN (FR-069, FR-071): the attempts the template allows (0 = unlimited), how many
+    # the student still has (None = unlimited) and whether it is a practice test.
+    max_attempts: int = 1
+    attempts_left: int | None = 1
+    practice: bool = False
 
 
 class PendingExam(BaseModel):
@@ -256,6 +261,11 @@ class PendingExam(BaseModel):
     course_id: str
     course_name: str
     time_limit_min: int
+    # Spec 006 IN (FR-069, FR-071): the attempts the template allows (0 = unlimited), how many
+    # the student still has (None = unlimited) and whether it is a practice test.
+    max_attempts: int = 1
+    attempts_left: int | None = 1
+    practice: bool = False
 
 
 class ExamOpenQuestion(BaseModel):

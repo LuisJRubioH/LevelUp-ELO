@@ -221,6 +221,11 @@ class ExamTemplateCreateRequest(BaseModel):
     time_limit_min: int = Field(default=20, ge=5, le=180)
     item_ids: list[str] = Field(..., min_length=1, max_length=60)
     open_questions: list[OpenQuestionIn] = Field(default_factory=list, max_length=6)
+    # Spec 006 IN (FR-068, FR-071, FR-072): attempts (0 = unlimited), practice test, weight of
+    # the open questions in an attempt's grade.
+    max_attempts: int = Field(default=1, ge=0, le=5)
+    practice: bool = False
+    open_weight: int = Field(default=0, ge=0, le=100)
 
 
 class ExamTemplatePatchRequest(BaseModel):
@@ -229,6 +234,10 @@ class ExamTemplatePatchRequest(BaseModel):
     item_ids: list[str] | None = Field(default=None, min_length=1, max_length=60)
     # Spec 006 FR-060: replaces every open question; locked once a student started (FR-031).
     open_questions: list[OpenQuestionIn] | None = Field(default=None, max_length=6)
+    # Spec 006 IN: locked once a student started, like the items (FR-031).
+    max_attempts: int | None = Field(default=None, ge=0, le=5)
+    practice: bool | None = None
+    open_weight: int | None = Field(default=None, ge=0, le=100)
 
 
 class ExamTemplateResponse(BaseModel):
@@ -245,6 +254,9 @@ class ExamTemplateResponse(BaseModel):
     assigned: bool = False
     locked: bool = False
     open_questions: list[OpenQuestionOut] = []
+    max_attempts: int = 1
+    practice: bool = False
+    open_weight: int = 0
 
 
 class ExamAssignmentCreateRequest(BaseModel):

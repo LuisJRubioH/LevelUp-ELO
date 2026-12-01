@@ -210,6 +210,11 @@ resumen al final.
 **Los exámenes no mueven tu ELO.** Te dan una calificación, pero tu puntaje solo
 se mueve practicando, en la Liga y con los procedimientos que califica tu docente.
 
+**Intentos.** Algunos exámenes del docente permiten más de un intento: la lista dice
+cuántos te quedan y cuenta tu mejor nota. Un intento se gasta al enviarlo o si se acaba
+el tiempo sin enviarlo. Un **simulacro** es una prueba de práctica: puedes repetirlo y
+no cuenta para la clasificación.
+
 **Preguntas abiertas.** Algunos exámenes del docente terminan con preguntas
 abiertas. Si piden una **respuesta corta**, escribe solo la palabra o el número:
 se califica al enviar y da igual si escribes 2,5, 2.5 o 5/2. Si piden un

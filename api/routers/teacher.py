@@ -62,6 +62,7 @@ from src.domain.exams.open_answers import (
     valid_grade,
     valid_reason,
 )
+from src.domain.exams.attempts import attempt_grade, counted_attempt, rules_or_default
 from src.domain.exams.results import template_results
 from src.domain.invitations import format_token
 from src.domain.learning.prealgebra import lesson_course, path_record
@@ -651,6 +652,10 @@ _LOCKED = (
     "Ya hay estudiantes que empezaron este examen: sus preguntas no cambian. "
     "Duplica la plantilla para cambiarlas."
 )
+_RULES_LOCKED = (
+    "Ya hay estudiantes que empezaron este examen: sus intentos, el peso de las abiertas y si es "
+    "simulacro no cambian. Duplica la plantilla para cambiarlos."
+)
 
 
 def _template_to_response(t: dict, repo=None) -> ExamTemplateResponse:
@@ -668,7 +673,14 @@ def _template_to_response(t: dict, repo=None) -> ExamTemplateResponse:
         assigned=bool(repo and repo.list_assignments_for_template(t["id"])),
         locked=bool(repo and repo.template_has_sessions(t["id"])),
         open_questions=(repo.get_template_open_questions(t["id"]) if repo else []),
+        **_rules_out(repo, t["id"]),
     )
+
+
+def _rules_out(repo, template_id: int) -> dict:
+    """Spec 006 IN: the template's attempts, practice mark and open weight."""
+    rules = rules_or_default(repo.get_template_rules(template_id) if repo else None)
+    return {k: rules[k] for k in ("max_attempts", "practice", "open_weight")}
 
 
 def _open_questions(questions) -> list[dict]:
@@ -738,6 +750,10 @@ def create_exam_template(body: ExamTemplateCreateRequest, user: CurrentUser, rep
     )
     if body.open_questions:
         repo.set_template_open_questions(template_id, _open_questions(body.open_questions))
+    # Spec 006 IN (FR-068, FR-071, FR-072).
+    repo.set_template_rules(
+        template_id, body.max_attempts, body.practice, body.open_weight, draw_count=0
+    )
     created = repo.get_exam_template(template_id)
     return _template_to_response(created, repo)
 
@@ -779,6 +795,22 @@ def update_exam_template(
             template_id
         ):
             raise HTTPException(status_code=status.HTTP_409_CONFLICT, detail=_LOCKED)
+    # Spec 006 IN: a started template keeps its attempts, practice mark and weight (FR-031).
+    stored_rules = rules_or_default(repo.get_template_rules(template_id))
+    new_rules = {
+        **stored_rules,
+        **{
+            k: v
+            for k, v in (
+                ("max_attempts", body.max_attempts),
+                ("practice", body.practice),
+                ("open_weight", body.open_weight),
+            )
+            if v is not None
+        },
+    }
+    if new_rules != stored_rules and repo.template_has_sessions(template_id):
+        raise HTTPException(status_code=status.HTTP_409_CONFLICT, detail=_RULES_LOCKED)
     repo.update_exam_template(
         template_id,
         title=body.title,
@@ -787,6 +819,14 @@ def update_exam_template(
     )
     if open_questions is not None:
         repo.set_template_open_questions(template_id, open_questions)
+    if new_rules != stored_rules:
+        repo.set_template_rules(
+            template_id,
+            new_rules["max_attempts"],
+            new_rules["practice"],
+            new_rules["open_weight"],
+            new_rules["draw_count"],
+        )
     return _template_to_response(repo.get_exam_template(template_id), repo)
 
 
@@ -809,6 +849,15 @@ def duplicate_exam_template(template_id: int, user: CurrentUser, repo: RepoDep):
     questions = repo.get_template_open_questions(template_id)
     if questions:
         repo.set_template_open_questions(copy_id, questions)
+    # Spec 006 IN: and its rules.
+    rules = rules_or_default(repo.get_template_rules(template_id))
+    repo.set_template_rules(
+        copy_id,
+        rules["max_attempts"],
+        rules["practice"],
+        rules["open_weight"],
+        rules["draw_count"],
+    )
     return _template_to_response(repo.get_exam_template(copy_id), repo)
 
 
@@ -953,15 +1002,49 @@ def exam_template_results(template_id: int, user: CurrentUser, repo: RepoDep):
     students = {
         s["user_id"]: s["name"] for s in repo.get_teacher_dashboard_stats(template["teacher_id"])
     }
-    analysis = template_results(repo.get_exam_template_responses(template_id), students)
-    analysis["title"] = template["title"]
-    # Spec 006 FR-067: each student's open answers — short ones on submission, procedures once
-    # a teacher decided them, and how many grades were set by hand.
-    by_student: dict[int, list[dict]] = {}
+    rows = repo.get_exam_template_responses(template_id)
+    rules = rules_or_default(repo.get_template_rules(template_id))
+    # Spec 006 FR-067: each attempt's open answers — short ones on submission, procedures once a
+    # teacher decided them, and how many grades were set by hand.
+    by_session: dict[str, list[dict]] = {}
     for a in repo.list_template_open_answers(template_id):
-        by_student.setdefault(a["user_id"], []).append(_graded(a))
+        by_session.setdefault(a["session_id"], []).append(_graded(a))
+    # Spec 006 IN (FR-070, FR-072): every submitted attempt's grade, weighted as the template
+    # says; the one that counts per student — the first with one attempt, else the best.
+    attempts: dict[int, dict[str, dict]] = {}
+    for r in rows:
+        if r["user_id"] not in students:
+            continue
+        attempt = attempts.setdefault(r["user_id"], {}).setdefault(
+            r["session_id"],
+            {
+                "session_id": r["session_id"],
+                "attempt_id": r.get("attempt_id"),
+                "submitted_at": r["submitted_at"],
+                "mc": [0, 0],
+            },
+        )
+        attempt["mc"][0] += 1 if r["is_correct"] else 0
+        attempt["mc"][1] += 1
+    counted: dict[int, dict] = {}
+    for user_id, sessions in attempts.items():
+        for attempt in sessions.values():
+            open_answers = by_session.get(attempt["attempt_id"], [])
+            attempt["grade"], attempt["pending"] = attempt_grade(
+                attempt["mc"][0], attempt["mc"][1], open_answers, rules["open_weight"]
+            )
+        counted[user_id] = counted_attempt(list(sessions.values()), rules["max_attempts"])
+    analysis = template_results(
+        rows, students, counted={u: a["session_id"] for u, a in counted.items()}
+    )
+    analysis["title"] = template["title"]
+    analysis.update(_rules_out(repo, template_id))
     for student in analysis.get("students", []):
-        student["open"] = open_summary(by_student.get(student["user_id"], []))
+        attempt = counted[student["user_id"]]
+        student["open"] = open_summary(by_session.get(attempt["attempt_id"], []))
+        student["grade"] = attempt["grade"]
+        student["grade_pending"] = attempt["pending"]
+        student["attempts"] = len(attempts[student["user_id"]])
     return analysis
 
 

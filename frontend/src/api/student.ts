@@ -519,6 +519,10 @@ export interface ExamTemplateSummary {
   time_limit_min: number;
   created_at: string;
   window_ends_at?: string | null;
+  /** Spec 006 IN: attempts allowed (0 = unlimited), left (null = unlimited), practice test. */
+  max_attempts?: number;
+  attempts_left?: number | null;
+  practice?: boolean;
 }
 
 export interface PendingExam {
@@ -527,6 +531,10 @@ export interface PendingExam {
   course_id: string;
   course_name: string;
   time_limit_min: number;
+  /** Spec 006 IN: attempts allowed (0 = unlimited), left (null = unlimited), practice test. */
+  max_attempts?: number;
+  attempts_left?: number | null;
+  practice?: boolean;
 }
 
 /** Spec 006 FR-066: one of the student's own open answers and its record of manual grades. */

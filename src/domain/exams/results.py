@@ -1,7 +1,8 @@
 """
 Spec 006 X2 (FR-033): a template's results from its stored responses.
 
-Only the students the caller names count, each one on their first submission; the results are
+Only the students the caller names count, each one on their first submission — or on the attempt
+the caller says counts (spec 006 IN, FR-070); the results are
 given per student and per item, with the option each student chose and, per item, how many chose
 each wrong option. Pure: the repository returns rows, this computes.
 """
@@ -13,9 +14,12 @@ def _pct(correct: int, total: int) -> float:
     return round(correct / total * 100, 1) if total else 0.0
 
 
-def template_results(rows: list[dict], students: dict[int, str]) -> dict:
+def template_results(
+    rows: list[dict], students: dict[int, str], counted: dict[int, str] | None = None
+) -> dict:
     """`rows`: one per answered item — session_id, user_id, submitted_at, item_id, topic,
-    content, is_correct, selected_option. `students`: the teacher's students, id → name."""
+    content, is_correct, selected_option. `students`: the teacher's students, id → name.
+    `counted`: the session that counts per student; without it, each one's first submission."""
     first: dict[int, tuple] = {}
     for r in rows:
         if r["user_id"] not in students:
@@ -23,7 +27,10 @@ def template_results(rows: list[dict], students: dict[int, str]) -> dict:
         key = (str(r["submitted_at"]), r["session_id"])
         if r["user_id"] not in first or key < first[r["user_id"]]:
             first[r["user_id"]] = key
-    kept = [r for r in rows if r["user_id"] in first and r["session_id"] == first[r["user_id"]][1]]
+    chosen = {u: k[1] for u, k in first.items()}
+    if counted is not None:
+        chosen.update({u: s for u, s in counted.items() if u in chosen})
+    kept = [r for r in rows if r["user_id"] in chosen and r["session_id"] == chosen[r["user_id"]]]
 
     per_student: "OrderedDict[int, dict]" = OrderedDict()
     questions: "OrderedDict[str, dict]" = OrderedDict()

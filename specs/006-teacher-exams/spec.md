@@ -7,7 +7,7 @@
 **Status**: Approved by the owner (2026-10-19), with N1 … N11 as recommended except N10's range
 buttons, which get a use (FR-043). Written from the as-is survey
 (`docs/sdd/teacher-exams-survey.md`, LuisJRubioH/LevelUp-ELO#43), re-verified on 2026-10-19 (its
-§ 7). Delivery A pins what already holds; X1, X2, C1, P1, RV, RS, AL, AB1, AB2 and AB3 are implemented. RV
+§ 7). Delivery A pins what already holds; X1, X2, C1, P1, RV, RS, AL, AB1, AB2, AB3 and IN are implemented. RV
 (2026-10-21) fixed three findings of the 2026-10-20 review before the switch. RS (2026-11-25)
 resumes a started template instead of restarting it, ahead of the 2027 municipal olympiad, whose
 virtual phases are templates taken once. AL (2026-11-25) shows each template session its items
@@ -31,6 +31,9 @@ the student knows on a first try, without changing any rating.
 - `src/application/services/teacher_service.py` (shared with spec 005)
 - `src/domain/exams/order.py` — the order of a template's items and options (AL)
 - `src/domain/exams/open_answers.py` — the open-question rubric, the AI prompt and its parsing (AB)
+- `src/domain/exams/attempts.py` — attempts, practice tests, an attempt's weighted grade and the
+  attempt that counts (IN)
+- `src/domain/exams/results.py` — a template's results per student and per item (X2, IN)
 - `api/open_answer_review.py` — the AI's proposal, after the response is sent (AB2)
 - `src/infrastructure/external_api/math_procedure_review.py` — the vision call for a procedure
   photo (AB2; shared with spec 005)
@@ -66,6 +69,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **AB1** | The open question in a template: a short answer (a word or a number) graded on submission against the teacher's accepted answers, equivalent forms counted; a procedure question answered with a photo of the student's sheet, stored under a code; never in a rating | closed |
 | **AB2** | The AI's proposal for a procedure photo: a vision model gives a level 0–3 on each of the rubric's four criteria, asked after the submission with the answer's code and never a name; no photo is 0 without a call | closed |
 | **AB3** | The teacher decides and every manual change is on record: a queue by code with the photo and the proposal, and the short answers with their automatic grade; each manual grade recorded with who, when, before, after and why; the student and the institutions see that a grade was changed by hand; results count open answers | closed |
+| **IN** | Attempts and practice tests (olympiad, December version of the project): a template allows the attempts its teacher sets (one by default, up to five, or unlimited), an attempt run out unsubmitted is used, the best grade counts with several; a practice test («simulacro») is marked as never counting; an attempt's grade weighs the open questions as the template says; a started template keeps these rules | closed |
 
 ## Clarifications
 
@@ -155,6 +159,23 @@ request that completes a delivery marks it closed and fills all its rows.
   («Las respuestas se califican identificadas con un código»); the template's results name the
   students, as they do for multiple choice. Points: a right short answer is 1 of 1, a procedure
   0–12 of 12; the olympiad's weighting (40 % / 60 %) is adjustments 10 and 13. (2026-12-01)
+
+### Session 2026-12-01 (delivery IN)
+
+- The December version of the olympiad project gives each virtual phase two attempts, the higher
+  grade counting, and a practice test («simulacro») before each phase that may be taken as often
+  as wanted and never counts (user, 2026-12-01). The final is taken once.
+- Q: How is an attempt graded, to know which counts? → A: the template sets the weight of its
+  open questions (user, 2026-12-01: «Peso por plantilla»); the multiple choice weighs the rest;
+  within the open part each question weighs the same — a short answer 0 or 100 %, a procedure its
+  0–12 as a percentage. The final's 40 % / 60 % is a template with weight 60.
+- Q: Are the open questions drawn per attempt too? → A: yes (user, 2026-12-01): delivery SO draws
+  each attempt's questions; IN stores how many (`draw_count`, 0 = all) and draws nothing yet.
+- An attempt is a session: used once submitted, or once its time ran out unsubmitted (FR-026). A
+  procedure the teacher has not decided counts 0 and marks the grade pending.
+- «Never counts» is read by the classification and the records (adjustments 9 and 11, still to
+  build); IN stores the mark, shows it and leaves the attempts to the teacher (a practice test is
+  usually unlimited).
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -323,6 +344,27 @@ through the API on both engines.
    change is recorded with who, when, the grade before and after and the reason, the student sees
    that it was changed by hand, when and why, and the export carries the same record.
 
+### User Story 9 - Two attempts, the best counts; practice tests before each phase (Priority: P1) — IN
+
+**Why this priority**: the olympiad's virtual phases give two attempts and count the higher grade,
+and a practice test before each phase checks that everyone can get in; today a template is taken
+once and counts the first submission.
+
+**Independent Test**: on both engines, a template with two attempts is taken twice and refused a
+third time; its results count the best weighted attempt; a practice test is taken as often as
+wanted.
+
+**Acceptance Scenarios**:
+
+1. **US9-AS1** — **Given** a template with two attempts, **When** a student submits it, **Then**
+   they may start it again, the list says one attempt is left, and after the second a third start
+   is refused.
+2. **US9-AS2** — **Given** two submitted attempts and an open weight of 60 %, **When** the teacher
+   opens the results, **Then** the attempt with the higher weighted grade counts, with its answers,
+   its grade and the number of attempts.
+3. **US9-AS3** — **Given** a practice test with unlimited attempts, **When** a student takes it
+   again and again, **Then** every start is allowed and the lists mark it as a practice test.
+
 ### Edge Cases
 
 - **A student moved to another group** keeps their first submissions; the former teacher keeps
@@ -376,7 +418,8 @@ through the API on both engines.
 - **FR-020** [CHANGE]: The system shall let only a student enrolled in the course list, start and
   submit its exams, and refuse anyone else with 403 before creating a session (N1).
 - **FR-021** [CHANGE]: If a student starts a template they already submitted, then the system
-  shall refuse it with 409; standard exams stay unlimited (N3).
+  shall refuse it with 409 — once its attempts are used, as amended by IN (FR-068); standard exams
+  stay unlimited (N3).
 - **FR-022** [CHANGE]: The system shall list to a student their pending exams — assigned, open and
   not yet submitted — on the exam screen (N3).
 - **FR-022a** [CHANGE]: The system shall list to a student, and let them start, the exams of a
@@ -453,6 +496,28 @@ through the API on both engines.
   were set by hand — and the teacher's export shall carry each open answer's grade and whether and
   why it was changed by hand.
 
+**Attempts and practice tests (IN)**
+
+- **FR-068** [CHANGE]: The system shall let a teacher set how many attempts a template allows — 1
+  (the default) to 5, or 0 for unlimited — and shall let a student start it while attempts are left,
+  listing how many remain; past them, a start is refused with 409.
+- **FR-069** [CHANGE]: The system shall count as an attempt each submission and each session never
+  submitted whose time ran out (FR-026); a session still running resumes (FR-025) and is not a new
+  attempt.
+- **FR-070** [CHANGE]: The system shall count, per student, the first submission of a template that
+  allows one attempt, and otherwise the attempt with the highest grade, the earliest on a tie; the
+  results show that attempt's answers, its grade and how many attempts the student made.
+- **FR-071** [CHANGE]: The system shall let a teacher mark a template as a practice test, show the
+  mark to the teacher and to the student, and keep it for the classification and the records,
+  which never count it.
+- **FR-072** [CHANGE]: The system shall grade an attempt as its multiple choice's percentage times
+  (100 − w) % plus its open questions' mean times w %, w the template's open weight (0–100, 0 by
+  default), each open question 0 or 100 % (short) or its 0–12 as a percentage (procedure); a
+  procedure not yet decided counts 0 and marks the grade pending.
+- **FR-073** [CHANGE]: Once a student has started a template, the system shall refuse to change
+  its attempts, practice mark or open weight (409), as it refuses to change its items (FR-031); a
+  duplicate carries them.
+
 **Templates and results (X2)**
 
 - **FR-030** [CHANGE]: While a template has no assignment, the system shall show it to no student
@@ -462,8 +527,8 @@ through the API on both engines.
 - **FR-032** [CHANGE]: When a teacher assigns a template to groups, the system shall refuse a group
   of another course and commit all groups or none (N5).
 - **FR-033** [CHANGE]: The system shall compute a template's results over the teacher's own
-  students and each one's first submission, per student and per item, and store the option chosen
-  for each item (N4).
+  students and each one's first submission — or, with several attempts, the attempt that counts
+  (FR-070) — per student and per item, and store the option chosen for each item (N4).
 
 **The console from the server (C1)**
 
@@ -563,6 +628,8 @@ spec 001 FR-024m (delivery PM). The earlier approval of a 409 was withdrawn.
 - AI providers, keys, KatIA and the teacher's AI analysis — spec 005.
 - Storage, stored images and the database mechanics — spec 002.
 - V1 beyond keeping it working until it is retired (roadmap F-10).
+- Drawing each attempt's questions from a template's bank (delivery SO), the classification by
+  institution and grade, tie-breaks and records (the olympiad's adjustments 9 to 11).
 
 ## Traceability *(mandatory)*
 
@@ -604,6 +671,9 @@ closes their delivery.
 | US8-AS5 | AB2 | `tests/integration/test_spec006_ab_open.py::test_the_ai_proposes_levels_for_a_photo_with_the_code_and_no_name`<br>`tests/integration/test_spec006_ab_open.py::test_an_unreadable_reply_leaves_the_photo_to_the_teacher`<br>`tests/integration/test_spec006_ab_open.py::test_without_a_key_the_photo_waits_for_the_teacher` |
 | US8-AS6 | AB3 | `tests/integration/test_spec006_ab3_review.py::test_the_queue_shows_answers_by_code_never_by_name`<br>`tests/integration/test_spec006_ab3_review.py::test_every_manual_grade_is_recorded`<br>`frontend/e2e/spec006-ab3-review.spec.ts › cada respuesta aparece por su código y la calificación pide un motivo` |
 | US8-AS7 | AB3 | `tests/integration/test_spec006_ab3_review.py::test_every_manual_grade_is_recorded`<br>`tests/integration/test_spec006_ab3_review.py::test_the_student_sees_that_a_grade_was_set_by_hand_when_and_why`<br>`tests/integration/test_spec006_ab3_review.py::test_the_export_carries_every_open_grade_and_its_record`<br>`frontend/e2e/spec006-ab3-review.spec.ts › ve su calificación y cuándo y por qué se cambió a mano` |
+| US9-AS1 | IN | `tests/integration/test_spec006_in_attempts.py::test_spec006_in_a_template_allows_the_attempts_its_teacher_set`<br>`frontend/e2e/spec006-in-attempts.spec.ts › el estudiante ve los intentos que le quedan y los simulacros` |
+| US9-AS2 | IN | `tests/integration/test_spec006_in_attempts.py::test_spec006_in_the_best_weighted_attempt_counts` |
+| US9-AS3 | IN | `tests/integration/test_spec006_in_attempts.py::test_spec006_in_a_practice_test_is_taken_as_often_as_wanted`<br>`frontend/e2e/spec006-in-attempts.spec.ts › el estudiante ve los intentos que le quedan y los simulacros` |
 | FR-001 | A | `tests/api/test_student.py::TestExamMode::test_exam_start`<br>`tests/api/test_spec001_answer_pins.py::test_spec001_no_response_carries_the_correct_option` |
 | FR-002 | A | `tests/api/test_student.py::TestExamMode::test_exam_submit_empty` |
 | FR-003 | A | `tests/integration/test_exam_submit_deadline.py::test_a_submission_just_after_the_limit_is_graded`<br>`tests/integration/test_exam_submit_deadline.py::test_a_submission_long_after_the_limit_is_refused`<br>`frontend/e2e/exam-deadline.spec.ts › se envía al vencer el tiempo aunque el navegador haya frenado el temporizador`<br>`frontend/e2e/exam-deadline.spec.ts › un rechazo del servidor no se reintenta y muestra su motivo` |
@@ -647,3 +717,9 @@ closes their delivery.
 | FR-065 | AB3 | `tests/integration/test_spec006_ab3_review.py::test_the_queue_shows_answers_by_code_never_by_name`<br>`tests/integration/test_spec006_ab3_review.py::test_only_the_templates_teacher_reaches_the_queue_and_the_photo`<br>`tests/unit/domain/test_spec006_open_answers.py::test_the_grade_that_counts_now`<br>`frontend/e2e/spec006-ab3-review.spec.ts › cada respuesta aparece por su código y la calificación pide un motivo` |
 | FR-066 | AB3 | `tests/integration/test_spec006_ab3_review.py::test_a_grade_needs_a_reason_and_valid_levels`<br>`tests/integration/test_spec006_ab3_review.py::test_every_manual_grade_is_recorded`<br>`tests/integration/test_spec006_ab3_review.py::test_the_student_sees_that_a_grade_was_set_by_hand_when_and_why`<br>`tests/integration/test_spec006_ab3_review.py::test_the_export_carries_every_open_grade_and_its_record`<br>`tests/unit/domain/test_spec006_open_answers.py::test_a_teachers_grade_and_reason`<br>`frontend/e2e/spec006-ab3-review.spec.ts › cada respuesta aparece por su código y la calificación pide un motivo`<br>`frontend/e2e/spec006-ab3-review.spec.ts › ve su calificación y cuándo y por qué se cambió a mano` |
 | FR-067 | AB3 | `tests/integration/test_spec006_ab3_review.py::test_results_count_short_answers_now_and_procedures_once_decided`<br>`tests/integration/test_spec006_ab3_review.py::test_a_blank_procedure_counts_as_zero_without_the_teacher`<br>`tests/integration/test_spec006_ab3_review.py::test_the_export_carries_every_open_grade_and_its_record`<br>`tests/unit/domain/test_spec006_open_answers.py::test_a_students_open_summary` |
+| FR-068 | IN | `tests/integration/test_spec006_in_attempts.py::test_spec006_in_a_template_allows_the_attempts_its_teacher_set`<br>`tests/integration/test_spec006_in_attempts.py::test_spec006_in_one_attempt_stays_the_default`<br>`tests/integration/test_spec006_in_attempts.py::test_spec006_in_rules_outside_their_range_are_refused`<br>`tests/unit/domain/test_spec006_attempts.py::test_spec006_in_the_defaults_are_one_attempt_and_no_weight`<br>`tests/unit/domain/test_spec006_attempts.py::test_spec006_in_attempts_left_and_unlimited`<br>`frontend/e2e/spec006-in-attempts.spec.ts › el docente fija los intentos y el peso de las abiertas` |
+| FR-069 | IN | `tests/integration/test_spec006_in_attempts.py::test_spec006_in_an_attempt_that_ran_out_is_used`<br>`tests/unit/domain/test_spec006_attempts.py::test_spec006_in_attempts_left_and_unlimited` |
+| FR-070 | IN | `tests/integration/test_spec006_in_attempts.py::test_spec006_in_the_best_weighted_attempt_counts`<br>`tests/integration/test_spec006_in_attempts.py::test_spec006_in_one_attempt_counts_the_first_submission`<br>`tests/unit/domain/test_spec006_attempts.py::test_spec006_in_the_best_attempt_counts_with_several` |
+| FR-071 | IN | `tests/integration/test_spec006_in_attempts.py::test_spec006_in_a_practice_test_is_taken_as_often_as_wanted`<br>`frontend/e2e/spec006-in-attempts.spec.ts › el estudiante ve los intentos que le quedan y los simulacros` |
+| FR-072 | IN | `tests/integration/test_spec006_in_attempts.py::test_spec006_in_the_best_weighted_attempt_counts`<br>`tests/integration/test_spec006_in_attempts.py::test_spec006_in_rules_outside_their_range_are_refused`<br>`tests/unit/domain/test_spec006_attempts.py::test_spec006_in_an_attempt_grade_weighs_the_open_part`<br>`tests/unit/domain/test_spec006_attempts.py::test_spec006_in_an_ungraded_procedure_makes_the_grade_pending`<br>`frontend/e2e/spec006-in-attempts.spec.ts › el docente fija los intentos y el peso de las abiertas` |
+| FR-073 | IN | `tests/integration/test_spec006_in_attempts.py::test_spec006_in_a_started_template_keeps_its_rules` |

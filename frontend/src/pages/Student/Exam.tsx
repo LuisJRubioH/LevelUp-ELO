@@ -122,6 +122,19 @@ function formatTime(seconds: number) {
   return `${m}:${s.toString().padStart(2, "0")}`;
 }
 
+// ── Intentos de una prueba (spec 006 IN) ──────────────────────────────────────
+
+/** «Simulacro», «2 intentos restantes» or nothing for a test taken once. */
+function attemptsNote(
+  tpl: { max_attempts?: number; attempts_left?: number | null; practice?: boolean },
+  t: (key: string, options?: Record<string, unknown>) => string,
+): string {
+  if (tpl.practice) return t("exam.practiceTest");
+  if ((tpl.max_attempts ?? 1) <= 1) return "";
+  if (tpl.attempts_left === null || tpl.attempts_left === undefined) return t("exam.attemptsUnlimited");
+  return t("exam.attemptsLeft", { count: tpl.attempts_left });
+}
+
 // ── Preguntas abiertas ya calificadas (spec 006 FR-066) ───────────────────────
 
 /** The student's own open answers: the grade that counts and, for each grade a teacher set by
@@ -325,6 +338,7 @@ function ExamSetup({
                   <span className="font-medium">{a.title}</span>
                   <span className="block text-[11px] text-slate-500">
                     {a.course_name} · {a.time_limit_min} {t("exam.minutes")}
+                    {attemptsNote(a, t) && <> · {attemptsNote(a, t)}</>}
                   </span>
                 </button>
               </li>
@@ -423,6 +437,7 @@ function ExamSetup({
                 {templates.map((tpl) => (
                   <option key={tpl.id} value={tpl.id}>
                     {tpl.title} · {tpl.n_questions} · {tpl.time_limit_min} {t("exam.minutes")}
+                    {attemptsNote(tpl, t) ? ` · ${attemptsNote(tpl, t)}` : ""}
                   </option>
                 ))}
               </select>

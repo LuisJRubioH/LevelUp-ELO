@@ -1363,6 +1363,27 @@ class PostgresRepository:
         self._add_item_life(cursor)
         self._add_item_reserved(cursor)
         self._create_exam_open_questions(cursor)
+        self._add_exam_attempts(cursor)
+
+    def _add_exam_attempts(self, cursor):
+        """Spec 006 IN (FR-068 … FR-073): a template's rules — how many attempts it allows (0 =
+        unlimited), whether it is a practice test that never counts, how much its open questions
+        weigh in an attempt's grade (0–100 %) and how many items each attempt draws (0 = all). A
+        template with no row keeps the defaults: one attempt, not practice, no weight, all items."""
+        cursor.execute(
+            """
+            CREATE TABLE IF NOT EXISTS exam_template_rules (
+                template_id INTEGER PRIMARY KEY,
+                max_attempts INTEGER NOT NULL DEFAULT 1,
+                practice INTEGER NOT NULL DEFAULT 0,
+                open_weight INTEGER NOT NULL DEFAULT 0,
+                draw_count INTEGER NOT NULL DEFAULT 0
+            )
+            """
+        )
+        # The session the student opened, beside the submission it became: an attempt's open
+        # answers are keyed by the former, its responses by the latter (NULL before IN).
+        self._add_column_if_not_exists(cursor, "exam_sessions", "active_session_id", "TEXT")
 
     def _create_exam_open_questions(self, cursor):
         """Spec 006 AB (FR-060 … FR-067): a template's open questions of two kinds — a short answer
@@ -8329,6 +8350,72 @@ class PostgresRepository:
         finally:
             self.put_connection(conn)
 
+    def set_template_rules(
+        self, template_id: int, max_attempts: int, practice: bool, open_weight: int, draw_count: int
+    ) -> None:
+        """Spec 006 IN (FR-068, FR-071, FR-072): stores a template's rules, replacing any."""
+        conn = self.get_connection()
+        try:
+            with conn.cursor() as cursor:
+                cursor.execute(
+                    "INSERT INTO exam_template_rules (template_id, max_attempts, practice,"
+                    " open_weight, draw_count) VALUES (%s, %s, %s, %s, %s)"
+                    " ON CONFLICT (template_id) DO UPDATE SET"
+                    " max_attempts = EXCLUDED.max_attempts, practice = EXCLUDED.practice,"
+                    " open_weight = EXCLUDED.open_weight, draw_count = EXCLUDED.draw_count",
+                    (template_id, max_attempts, 1 if practice else 0, open_weight, draw_count),
+                )
+            conn.commit()
+        except Exception:
+            conn.rollback()
+            raise
+        finally:
+            self.put_connection(conn)
+
+    def get_template_rules(self, template_id: int) -> dict | None:
+        """Spec 006 IN: a template's stored rules, or None when it never set them."""
+        conn = self.get_connection()
+        try:
+            with conn.cursor(cursor_factory=RealDictCursor) as cursor:
+                cursor.execute(
+                    "SELECT max_attempts, practice, open_weight, draw_count"
+                    " FROM exam_template_rules WHERE template_id = %s",
+                    (template_id,),
+                )
+                r = cursor.fetchone()
+            conn.commit()
+        finally:
+            self.put_connection(conn)
+        if r is None:
+            return None
+        return {
+            "max_attempts": r["max_attempts"],
+            "practice": bool(r["practice"]),
+            "open_weight": r["open_weight"],
+            "draw_count": r["draw_count"],
+        }
+
+    def count_template_attempts(self, user_id: int, template_id: int) -> int:
+        """Spec 006 IN (FR-069; FR-026): the attempts of a template a student used — each
+        submission, and each session never submitted whose time ran out."""
+        conn = self.get_connection()
+        try:
+            with conn.cursor(cursor_factory=RealDictCursor) as cursor:
+                cursor.execute(
+                    "SELECT (SELECT COUNT(*) FROM exam_sessions"
+                    "        WHERE user_id = %s AND exam_template_id = %s) AS submitted,"
+                    "       (SELECT COUNT(*) FROM active_exam_sessions"
+                    "        WHERE user_id = %s AND exam_template_id = %s"
+                    "          AND submitted_at IS NULL AND expires_at < CURRENT_TIMESTAMP)"
+                    "       AS expired",
+                    (user_id, template_id, user_id, template_id),
+                )
+                r = cursor.fetchone()
+            conn.commit()
+        finally:
+            self.put_connection(conn)
+        return int(r["submitted"]) + int(r["expired"])
+
     def expire_stale_exam_sessions(self, max_age_hours: int = 24) -> int:
         """Spec 006 FR-023: deletes the active sessions `max_age_hours` past their deadline,
         submitted or not (a submitted one is already in `exam_sessions`), except a template's
@@ -8511,7 +8598,8 @@ class PostgresRepository:
         "a.id, a.question_id, q.position, q.kind, q.statement, q.accepted_answers,"
         " q.reference_solution, a.user_id, a.answer_text, a.auto_correct, a.ai_status,"
         " a.ai_levels, a.ai_feedback, a.teacher_levels, a.verified_by, a.verified_at,"
-        " (a.image_data IS NOT NULL OR a.storage_url IS NOT NULL) AS has_photo, a.submitted_at"
+        " (a.image_data IS NOT NULL OR a.storage_url IS NOT NULL) AS has_photo, a.submitted_at,"
+        " a.session_id"
     )
 
     def list_template_open_answers(self, template_id: int) -> list[dict]:
@@ -8580,6 +8668,7 @@ class PostgresRepository:
             "verified_at": None if r["verified_at"] is None else str(r["verified_at"]),
             "has_photo": bool(r["has_photo"]),
             "submitted_at": None if r["submitted_at"] is None else str(r["submitted_at"]),
+            "session_id": r["session_id"],
         }
 
     def get_open_answer(self, answer_id: int) -> dict | None:
@@ -8726,8 +8815,9 @@ class PostgresRepository:
     def get_open_template_session(
         self, user_id: int, template_id: int, course_id: str
     ) -> dict | None:
-        """Spec 006 FR-025, FR-026: the student's earliest session of this template in this
-        course that was never submitted, whether or not its time ran out; None if there is none."""
+        """Spec 006 FR-025, FR-026: the student's latest session of this template in this
+        course that was never submitted, whether or not its time ran out; None if there is none
+        (spec 006 IN: with several attempts, an earlier one that ran out stays behind it)."""
         conn = self.get_connection()
         try:
             with conn.cursor(cursor_factory=RealDictCursor) as cursor:
@@ -8735,7 +8825,7 @@ class PostgresRepository:
                     """SELECT id, item_ids, expires_at FROM active_exam_sessions
                        WHERE user_id = %s AND exam_template_id = %s AND course_id = %s
                          AND submitted_at IS NULL
-                       ORDER BY started_at, id LIMIT 1""",
+                       ORDER BY started_at DESC, id DESC LIMIT 1""",
                     (user_id, template_id, course_id),
                 )
                 row = cursor.fetchone()
@@ -8802,8 +8892,8 @@ class PostgresRepository:
                 cursor.execute(
                     """INSERT INTO exam_sessions
                        (user_id, course_id, course_name, n_questions, correct_count, score_pct,
-                        global_elo_after, global_elo_status, exam_template_id)
-                       VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s) RETURNING id""",
+                        global_elo_after, global_elo_status, exam_template_id, active_session_id)
+                       VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s) RETURNING id""",
                     (
                         user_id,
                         run["course_id"],
@@ -8815,6 +8905,7 @@ class PostgresRepository:
                         result["global_elo_after"] or 0,
                         "pending" if result["global_elo_after"] is None else "rated",
                         run["exam_template_id"],
+                        session_id,
                     ),
                 )
                 history_id = cursor.fetchone()["id"]
@@ -8909,7 +9000,8 @@ class PostgresRepository:
         try:
             cursor = conn.cursor(cursor_factory=RealDictCursor)
             cursor.execute(
-                """SELECT er.session_id, er.user_id, es.created_at AS submitted_at,
+                """SELECT er.session_id, es.active_session_id AS attempt_id, er.user_id,
+                          es.created_at AS submitted_at,
                           er.item_id, er.topic, COALESCE(i.content, er.item_id) AS content,
                           er.is_correct, er.selected_option
                    FROM exam_responses er
@@ -9263,15 +9355,18 @@ class PostgresRepository:
                    )
                    AND (ea.starts_at IS NULL OR ea.starts_at <= NOW())
                    AND (ea.ends_at IS NULL OR ea.ends_at >= NOW())
+                LEFT JOIN exam_template_rules r ON r.template_id = et.id
                 WHERE et.archived = FALSE
                   AND et.course_id = %s
                   -- Spec 006 FR-030: a template with no assignment is a draft, seen by no
                   -- student.
                   AND ea.id IS NOT NULL
-                  -- Spec 006 FR-021, FR-022: a template is taken once.
-                  AND NOT EXISTS (SELECT 1 FROM exam_sessions es
-                                  WHERE es.user_id = %s AND es.exam_template_id = et.id)
-                GROUP BY et.id
+                  -- Spec 006 FR-021, FR-022, IN (FR-069): while the template has attempts left.
+                  AND (COALESCE(r.max_attempts, 1) = 0
+                       OR (SELECT COUNT(*) FROM exam_sessions es
+                           WHERE es.user_id = %s AND es.exam_template_id = et.id)
+                          < COALESCE(r.max_attempts, 1))
+                GROUP BY et.id, r.max_attempts
                 ORDER BY et.created_at DESC
                 """,
                 (user_id, user_id, course_id, user_id),
@@ -9317,10 +9412,14 @@ class PostgresRepository:
                    )
                    AND (ea.starts_at IS NULL OR ea.starts_at <= NOW())
                    AND (ea.ends_at IS NULL OR ea.ends_at >= NOW())
+                LEFT JOIN exam_template_rules r ON r.template_id = et.id
                 WHERE et.archived = FALSE
                   AND ea.id IS NOT NULL
-                  AND NOT EXISTS (SELECT 1 FROM exam_sessions es
-                                  WHERE es.user_id = %s AND es.exam_template_id = et.id)
+                  -- Spec 006 FR-021, FR-022, IN (FR-069): while the template has attempts left.
+                  AND (COALESCE(r.max_attempts, 1) = 0
+                       OR (SELECT COUNT(*) FROM exam_sessions es
+                           WHERE es.user_id = %s AND es.exam_template_id = et.id)
+                          < COALESCE(r.max_attempts, 1))
                 ORDER BY et.created_at DESC
                 """,
                 (user_id, user_id, user_id, user_id),

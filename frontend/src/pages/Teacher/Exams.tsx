@@ -148,12 +148,30 @@ function ExamResultsDrawer({ template, onClose }: { template: ExamTemplate; onCl
             {(data.students ?? []).length > 0 && (
               <div className="gd-section">
                 <h4>Por estudiante</h4>
-                <p className="ex-res-note">Primer intento de cada estudiante tuyo.</p>
+                <p className="ex-res-note">
+                  {(data.max_attempts ?? 1) === 1
+                    ? "Primer intento de cada estudiante tuyo."
+                    : "El intento con la mejor nota de cada estudiante tuyo."}
+                  {(data.open_weight ?? 0) > 0 &&
+                    ` La nota pesa las abiertas en ${data.open_weight} % y la opción múltiple en ${100 - (data.open_weight ?? 0)} %.`}
+                  {data.practice && " Simulacro: no cuenta para la clasificación."}
+                </p>
                 {(data.students ?? []).map((st) => (
                   <div className="ex-stu" key={st.user_id}>
                     <div className="s-head">
                       <b>{st.name}</b>
-                      <span style={{ color: accColor(st.score_pct) }}>{st.score_pct}%</span>
+                      {st.grade !== undefined && st.grade !== st.score_pct ? (
+                        <span style={{ color: accColor(st.grade) }}>
+                          Nota {st.grade}%{st.grade_pending ? " (pendiente)" : ""} · OM {st.score_pct}%
+                        </span>
+                      ) : (
+                        <span style={{ color: accColor(st.score_pct) }}>
+                          {st.score_pct}%{st.grade_pending ? " (pendiente)" : ""}
+                        </span>
+                      )}
+                      {(st.attempts ?? 1) > 1 && (
+                        <span className="ex-res-note">{st.attempts} intentos</span>
+                      )}
                     </div>
                     <ol className="s-answers">
                       {st.answers.map((a, i) => (
@@ -203,6 +221,10 @@ export function TeacherExams() {
   const [formCourseId, setFormCourseId] = useState("");
   const [formTitle, setFormTitle] = useState("");
   const [formTime, setFormTime] = useState(20);
+  // Spec 006 IN: attempts (0 = unlimited), practice test and the open questions' weight (%).
+  const [formAttempts, setFormAttempts] = useState(1);
+  const [formPractice, setFormPractice] = useState(false);
+  const [formWeight, setFormWeight] = useState(0);
   const [formItemIds, setFormItemIds] = useState<string[]>([]);
   // Spec 006 FR-060: open questions, each with the reference solution the AI grades against.
   const [formOpen, setFormOpen] = useState<OpenQuestionInput[]>([]);
@@ -279,6 +301,9 @@ export function TeacherExams() {
     setFormCourseId(filterCourse || courses[0]?.id || "");
     setFormTitle("");
     setFormTime(20);
+    setFormAttempts(1);
+    setFormPractice(false);
+    setFormWeight(0);
     setFormItemIds([]);
     setFormOpen([]);
     setFilterTopic("");
@@ -290,6 +315,9 @@ export function TeacherExams() {
     setFormCourseId(tpl.course_id);
     setFormTitle(tpl.title);
     setFormTime(tpl.time_limit_min);
+    setFormAttempts(tpl.max_attempts ?? 1);
+    setFormPractice(tpl.practice ?? false);
+    setFormWeight(tpl.open_weight ?? 0);
     setFormItemIds(tpl.item_ids);
     setFormOpen(
       (tpl.open_questions ?? []).map((q) => ({
@@ -416,6 +444,9 @@ export function TeacherExams() {
           time_limit_min: formTime,
           item_ids: formItemIds,
           open_questions: cleanOpen(formOpen),
+          max_attempts: formAttempts,
+          practice: formPractice,
+          open_weight: formWeight,
         });
       } else {
         await teacherApi.createExamTemplate({
@@ -424,6 +455,9 @@ export function TeacherExams() {
           time_limit_min: formTime,
           item_ids: formItemIds,
           open_questions: cleanOpen(formOpen),
+          max_attempts: formAttempts,
+          practice: formPractice,
+          open_weight: formWeight,
         });
       }
       const updated = await teacherApi.examTemplates(filterCourse);
@@ -513,6 +547,14 @@ export function TeacherExams() {
                     <i />
                     <span>{tpl.time_limit_min} min</span>
                     <i />
+                    <span>
+                      {tpl.practice
+                        ? "Simulacro"
+                        : (tpl.max_attempts ?? 1) === 0
+                          ? "Intentos ilimitados"
+                          : `${tpl.max_attempts ?? 1} ${(tpl.max_attempts ?? 1) === 1 ? "intento" : "intentos"}`}
+                    </span>
+                    <i />
                     <span>{String(tpl.created_at).slice(0, 10)}</span>
                   </div>
                   <div className="ex-actions">
@@ -581,6 +623,54 @@ export function TeacherExams() {
                 style={{ width: "100%", accentColor: "var(--accent)" }}
               />
             </label>
+
+            <fieldset className="ex-rules" aria-label="Intentos y calificación">
+              <legend>Intentos y calificación</legend>
+              <label className="gm-field">
+                <span>Intentos por estudiante</span>
+                <select
+                  value={formAttempts}
+                  onChange={(e) => setFormAttempts(Number(e.target.value))}
+                >
+                  {[1, 2, 3, 4, 5].map((n) => (
+                    <option key={n} value={n}>
+                      {n} {n === 1 ? "intento" : "intentos (cuenta la mejor nota)"}
+                    </option>
+                  ))}
+                  <option value={0}>Ilimitados (cuenta la mejor nota)</option>
+                </select>
+              </label>
+              <label className="ex-check">
+                <input
+                  type="checkbox"
+                  checked={formPractice}
+                  onChange={(e) => {
+                    setFormPractice(e.target.checked);
+                    if (e.target.checked) setFormAttempts(0);
+                  }}
+                />{" "}
+                Simulacro: no cuenta para la clasificación ni para las actas
+              </label>
+              <label className="gm-field">
+                <span>
+                  Peso de las preguntas abiertas en la nota:{" "}
+                  <b style={{ color: "var(--accent-soft)" }}>{formWeight} %</b>
+                </span>
+                <input
+                  type="range"
+                  min={0}
+                  max={100}
+                  step={5}
+                  value={formWeight}
+                  onChange={(e) => setFormWeight(Number(e.target.value))}
+                  style={{ width: "100%", accentColor: "var(--accent)" }}
+                />
+              </label>
+              <p className="ex-open-hint">
+                La opción múltiple pesa el resto. Dentro de las abiertas, cada pregunta pesa igual.
+                Una vez que alguien empieza el examen, esto ya no cambia.
+              </p>
+            </fieldset>
 
             <div className="ex-selected">
               Preguntas seleccionadas: <b>{formItemIds.length}</b>
