@@ -122,6 +122,89 @@ function formatTime(seconds: number) {
   return `${m}:${s.toString().padStart(2, "0")}`;
 }
 
+// ── Preguntas abiertas ya calificadas (spec 006 FR-066) ───────────────────────
+
+/** The student's own open answers: the grade that counts and, for each grade a teacher set by
+ *  hand, when and why — never who. */
+function OpenReview() {
+  const { t } = useTranslation();
+  const { data: templates = [] } = useQuery({
+    queryKey: ["exam-open-results"],
+    queryFn: () => studentApi.examOpenResults(),
+  });
+  if (!Array.isArray(templates) || templates.length === 0) return null;
+  return (
+    <section aria-label={t("exam.openReviewTitle")} className="mb-6">
+      <h2 className="text-xs text-slate-400 mb-1">{t("exam.openReviewTitle")}</h2>
+      <p className="text-[11px] text-slate-500 mb-2">{t("exam.openReviewIntro")}</p>
+      <div className="space-y-3">
+        {templates.map((tpl) => (
+          <article
+            key={tpl.template_id}
+            className="rounded-lg border border-slate-700 bg-slate-800/60 px-3 py-2"
+          >
+            <h3 className="text-sm font-medium text-slate-200 mb-1.5">{tpl.title}</h3>
+            <ol className="space-y-2">
+              {tpl.questions.map((q) => {
+                const grade =
+                  q.status === "pending"
+                    ? t("exam.openPending")
+                    : q.kind === "short"
+                      ? q.points
+                        ? t("exam.openRight")
+                        : t("exam.openWrong")
+                      : t("exam.openPoints", { points: q.points, max: q.max });
+                return (
+                  <li key={q.position} className="text-xs text-slate-300">
+                    <div className="flex justify-between gap-2">
+                      <span className="text-slate-500">
+                        {q.position + 1}.{" "}
+                        {q.kind === "short" ? t("exam.openKindShort") : t("exam.openKindProcedure")}
+                      </span>
+                      <span
+                        className={
+                          q.status === "pending" ? "text-amber-300" : "text-slate-100 font-medium"
+                        }
+                      >
+                        {grade}
+                      </span>
+                    </div>
+                    <div className="text-slate-400 mt-0.5">
+                      <MathText text={q.statement} />
+                    </div>
+                    {q.kind === "short" ? (
+                      <p className="text-slate-400">
+                        {t("exam.openYourAnswer", { text: q.answer_text || t("exam.openBlank") })}
+                      </p>
+                    ) : (
+                      !q.has_photo && <p className="text-slate-500">{t("exam.openNoPhoto")}</p>
+                    )}
+                    {q.changes.length > 0 && (
+                      <div className="mt-1 border-l-2 border-amber-500/50 pl-2">
+                        <p className="text-amber-200">{t("exam.openManual")}</p>
+                        <ul>
+                          {q.changes.map((c, i) => (
+                            <li key={i} className="text-slate-400">
+                              {t("exam.openChange", {
+                                date: String(c.changed_at).slice(0, 16).replace("T", " "),
+                                reason: c.reason,
+                              })}
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    )}
+                  </li>
+                );
+              })}
+            </ol>
+          </article>
+        ))}
+      </div>
+    </section>
+  );
+}
+
 // ── Pantalla de configuración ─────────────────────────────────────────────────
 
 function ExamSetup({
@@ -249,6 +332,8 @@ function ExamSetup({
           </ul>
         </section>
       )}
+
+      <OpenReview />
 
       <div className="space-y-5">
         {/* Selector de curso */}

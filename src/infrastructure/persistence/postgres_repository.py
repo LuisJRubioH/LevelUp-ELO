@@ -8507,6 +8507,198 @@ class PostgresRepository:
             )
         return answers
 
+    _OPEN_ANSWER_COLUMNS = (
+        "a.id, a.question_id, q.position, q.kind, q.statement, q.accepted_answers,"
+        " q.reference_solution, a.user_id, a.answer_text, a.auto_correct, a.ai_status,"
+        " a.ai_levels, a.ai_feedback, a.teacher_levels, a.verified_by, a.verified_at,"
+        " (a.image_data IS NOT NULL OR a.storage_url IS NOT NULL) AS has_photo, a.submitted_at"
+    )
+
+    def list_template_open_answers(self, template_id: int) -> list[dict]:
+        """FR-065, FR-067: a template's submitted open answers with their question, the AI's
+        proposal and the teacher's grade, in question order."""
+        conn = self.get_connection()
+        try:
+            with conn.cursor(cursor_factory=RealDictCursor) as cursor:
+                cursor.execute(
+                    f"SELECT {self._OPEN_ANSWER_COLUMNS}"
+                    " FROM exam_open_answers a JOIN exam_open_questions q ON q.id = a.question_id"
+                    " WHERE a.template_id = %s AND a.submitted_at IS NOT NULL"
+                    " ORDER BY a.user_id, q.position, a.id",
+                    (template_id,),
+                )
+                rows = cursor.fetchall()
+            conn.commit()
+        finally:
+            self.put_connection(conn)
+        return [self._open_answer_row(r) for r in rows]
+
+    def list_student_open_answers(self, user_id: int) -> list[dict]:
+        """FR-066: a student's own submitted open answers, with their template's title."""
+        conn = self.get_connection()
+        try:
+            with conn.cursor(cursor_factory=RealDictCursor) as cursor:
+                cursor.execute(
+                    f"SELECT {self._OPEN_ANSWER_COLUMNS}, a.template_id, t.title"
+                    " FROM exam_open_answers a JOIN exam_open_questions q ON q.id = a.question_id"
+                    " JOIN exam_templates t ON t.id = a.template_id"
+                    " WHERE a.user_id = %s AND a.submitted_at IS NOT NULL"
+                    " ORDER BY a.submitted_at DESC, a.template_id, q.position",
+                    (user_id,),
+                )
+                rows = cursor.fetchall()
+            conn.commit()
+        finally:
+            self.put_connection(conn)
+        return [
+            {
+                **self._open_answer_row(r),
+                "template_id": r["template_id"],
+                "template_title": r["title"],
+            }
+            for r in rows
+        ]
+
+    @staticmethod
+    def _open_answer_row(r) -> dict:
+        return {
+            "id": r["id"],
+            "question_id": r["question_id"],
+            "position": r["position"],
+            "kind": r["kind"],
+            "statement": r["statement"],
+            "accepted_answers": json.loads(r["accepted_answers"] or "[]"),
+            "reference_solution": r["reference_solution"],
+            "user_id": r["user_id"],
+            "answer_text": r["answer_text"],
+            "auto_correct": None if r["auto_correct"] is None else bool(r["auto_correct"]),
+            "ai_status": r["ai_status"],
+            "ai_levels": json.loads(r["ai_levels"]) if r["ai_levels"] else None,
+            "ai_feedback": r["ai_feedback"],
+            "teacher_grade": json.loads(r["teacher_levels"]) if r["teacher_levels"] else None,
+            "verified_by": r["verified_by"],
+            "verified_at": None if r["verified_at"] is None else str(r["verified_at"]),
+            "has_photo": bool(r["has_photo"]),
+            "submitted_at": None if r["submitted_at"] is None else str(r["submitted_at"]),
+        }
+
+    def get_open_answer(self, answer_id: int) -> dict | None:
+        """FR-065, FR-066: one submitted open answer, its template and kind."""
+        conn = self.get_connection()
+        try:
+            with conn.cursor(cursor_factory=RealDictCursor) as cursor:
+                cursor.execute(
+                    "SELECT a.id, a.template_id, q.kind, a.auto_correct, a.ai_status,"
+                    " a.teacher_levels, a.user_id FROM exam_open_answers a"
+                    " JOIN exam_open_questions q ON q.id = a.question_id"
+                    " WHERE a.id = %s AND a.submitted_at IS NOT NULL",
+                    (answer_id,),
+                )
+                r = cursor.fetchone()
+            conn.commit()
+        finally:
+            self.put_connection(conn)
+        if not r:
+            return None
+        return {
+            "id": r["id"],
+            "template_id": r["template_id"],
+            "kind": r["kind"],
+            "auto_correct": None if r["auto_correct"] is None else bool(r["auto_correct"]),
+            "ai_status": r["ai_status"],
+            "teacher_grade": json.loads(r["teacher_levels"]) if r["teacher_levels"] else None,
+            "user_id": r["user_id"],
+        }
+
+    def get_open_answer_photo(self, answer_id: int) -> tuple[bytes, str] | None:
+        """FR-065: a procedure's photo and its type, for the template's teacher; read back from
+        Storage by its relative path, or from the row (R9)."""
+        conn = self.get_connection()
+        try:
+            with conn.cursor(cursor_factory=RealDictCursor) as cursor:
+                cursor.execute(
+                    "SELECT image_data, storage_url, mime_type FROM exam_open_answers"
+                    " WHERE id = %s",
+                    (answer_id,),
+                )
+                r = cursor.fetchone()
+            conn.commit()
+        finally:
+            self.put_connection(conn)
+        if not r:
+            return None
+        data = bytes(r["image_data"]) if r["image_data"] is not None else None
+        if data is None and r["storage_url"]:
+            data = self._storage.get_file("procedimientos", r["storage_url"])
+        if data is None:
+            return None
+        return data, r["mime_type"] or "image/jpeg"
+
+    def grade_open_answer(
+        self,
+        answer_id: int,
+        teacher_id: int,
+        grade_before: dict | None,
+        grade_after: dict,
+        reason: str,
+    ) -> None:
+        """FR-066: the teacher's grade and its record — who, when, before, after, reason — in one
+        transaction."""
+        conn = self.get_connection()
+        try:
+            with conn.cursor() as cursor:
+                cursor.execute(
+                    "INSERT INTO exam_open_grade_changes"
+                    " (answer_id, changed_by, grade_before, grade_after, reason)"
+                    " VALUES (%s, %s, %s, %s, %s)",
+                    (
+                        answer_id,
+                        teacher_id,
+                        json.dumps(grade_before) if grade_before is not None else None,
+                        json.dumps(grade_after),
+                        reason,
+                    ),
+                )
+                cursor.execute(
+                    "UPDATE exam_open_answers SET teacher_levels = %s, verified_by = %s,"
+                    " verified_at = CURRENT_TIMESTAMP WHERE id = %s",
+                    (json.dumps(grade_after), teacher_id, answer_id),
+                )
+            conn.commit()
+        except Exception:
+            conn.rollback()
+            raise
+        finally:
+            self.put_connection(conn)
+
+    def list_open_grade_changes(self, answer_ids: list[int]) -> list[dict]:
+        """FR-066: the record of manual grades of these answers, oldest first."""
+        if not answer_ids:
+            return []
+        conn = self.get_connection()
+        try:
+            with conn.cursor(cursor_factory=RealDictCursor) as cursor:
+                cursor.execute(
+                    "SELECT answer_id, changed_by, changed_at, grade_before, grade_after, reason"
+                    " FROM exam_open_grade_changes WHERE answer_id = ANY(%s) ORDER BY id",
+                    (list(answer_ids),),
+                )
+                rows = cursor.fetchall()
+            conn.commit()
+        finally:
+            self.put_connection(conn)
+        return [
+            {
+                "answer_id": r["answer_id"],
+                "changed_by": r["changed_by"],
+                "changed_at": str(r["changed_at"]),
+                "grade_before": json.loads(r["grade_before"]) if r["grade_before"] else None,
+                "grade_after": json.loads(r["grade_after"]),
+                "reason": r["reason"],
+            }
+            for r in rows
+        ]
+
     def set_open_answer_proposal(
         self, answer_id: int, status: str, levels: dict | None, feedback: str | None
     ) -> None:

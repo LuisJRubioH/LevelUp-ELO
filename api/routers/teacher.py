@@ -26,6 +26,7 @@ from api.dependencies import CurrentUser, RepoDep, require_role
 from api.schemas.student import LeagueStatsResponse
 from api.schemas.teacher import (
     ApproveTeacherRequest,
+    OpenGradeRequest,
     ChangeGroupRequest,
     CreateGroupRequest,
     CreateInvitationsRequest,
@@ -51,6 +52,16 @@ from api.schemas.teacher import (
 )
 from src.application.services.study_report_service import StudyReportService
 from src.application.services.teacher_service import TeacherService
+from src.domain.exams.open_answers import (
+    PROCEDURE,
+    SHORT,
+    answer_code,
+    current_grade,
+    open_summary,
+    points,
+    valid_grade,
+    valid_reason,
+)
 from src.domain.exams.results import template_results
 from src.domain.invitations import format_token
 from src.domain.learning.prealgebra import PREALGEBRA_COURSE_ID, path_record
@@ -589,7 +600,7 @@ def export_csv(user: CurrentUser, repo: RepoDep):
 
 @router.get("/export/xlsx")
 def export_xlsx(user: CurrentUser, repo: RepoDep):
-    """Exporta los datos de los estudiantes como Excel con 5 hojas."""
+    """Exporta los datos de los estudiantes como Excel con 6 hojas."""
     try:
         import openpyxl
     except ImportError:
@@ -609,6 +620,8 @@ def export_xlsx(user: CurrentUser, repo: RepoDep):
         "KatIA": repo.export_teacher_katia_summary(user["user_id"]),
         # Spec 007 FR-070 (O-S4): the League's answers per student, topic and item.
         "Liga": StudyReportService(repo).teacher_league_export(user["user_id"]),
+        # Spec 006 FR-067: every open answer with its grade and whether and why it was set by hand.
+        "Abiertas": _open_export_rows(repo, user["user_id"]),
     }
 
     for sheet_name, rows in datasets.items():
@@ -941,7 +954,148 @@ def exam_template_results(template_id: int, user: CurrentUser, repo: RepoDep):
     }
     analysis = template_results(repo.get_exam_template_responses(template_id), students)
     analysis["title"] = template["title"]
+    # Spec 006 FR-067: each student's open answers — short ones on submission, procedures once
+    # a teacher decided them, and how many grades were set by hand.
+    by_student: dict[int, list[dict]] = {}
+    for a in repo.list_template_open_answers(template_id):
+        by_student.setdefault(a["user_id"], []).append(_graded(a))
+    for student in analysis.get("students", []):
+        student["open"] = open_summary(by_student.get(student["user_id"], []))
     return analysis
+
+
+# ── Spec 006 AB3: the teacher decides, on record (FR-065 … FR-067) ─────────────────
+
+
+def _graded(answer: dict) -> dict:
+    """An open answer with the grade that counts now and whether a teacher set it."""
+    return {
+        **answer,
+        "grade": current_grade(
+            answer["kind"], answer["auto_correct"], answer["ai_status"], answer["teacher_grade"]
+        ),
+        "manual": answer["teacher_grade"] is not None,
+    }
+
+
+@router.get("/exam-templates/{template_id}/open-answers")
+def list_open_answers(template_id: int, user: CurrentUser, repo: RepoDep):
+    """FR-065: the template's open answers by code, never by name — a procedure with its photo
+    and the AI's proposal, a short answer with what was typed and its automatic grade — each with
+    the record of its manual grades."""
+    _ensure_owns_template(repo, template_id, user)
+    answers = [_graded(a) for a in repo.list_template_open_answers(template_id)]
+    changes: dict[int, list[dict]] = {}
+    for change in repo.list_open_grade_changes([a["id"] for a in answers]):
+        changes.setdefault(change["answer_id"], []).append(
+            {
+                "changed_at": change["changed_at"],
+                "grade_before": change["grade_before"],
+                "grade_after": change["grade_after"],
+                "reason": change["reason"],
+            }
+        )
+    answers.sort(key=lambda a: (a["position"], a["id"]))
+    return [
+        {
+            "id": a["id"],
+            "code": answer_code(a["id"]),
+            "question_id": a["question_id"],
+            "position": a["position"],
+            "kind": a["kind"],
+            "statement": a["statement"],
+            "accepted_answers": a["accepted_answers"] if a["kind"] == SHORT else [],
+            "reference_solution": a["reference_solution"] if a["kind"] == PROCEDURE else "",
+            "answer_text": a["answer_text"] if a["kind"] == SHORT else "",
+            "has_photo": a["has_photo"],
+            "auto_correct": a["auto_correct"],
+            "ai_status": a["ai_status"],
+            "ai_levels": a["ai_levels"],
+            "ai_feedback": a["ai_feedback"],
+            "grade": a["grade"],
+            "manual": a["manual"],
+            "changes": changes.get(a["id"], []),
+        }
+        for a in answers
+    ]
+
+
+def _owned_answer(repo, answer_id: int, user: dict) -> dict:
+    """FR-065: an open answer of one of this teacher's templates; 404 for anything else, so an
+    answer of another teacher's template is not told apart from one that does not exist."""
+    answer = repo.get_open_answer(answer_id)
+    template = repo.get_exam_template(answer["template_id"]) if answer else None
+    if not answer or not template or template["teacher_id"] != user["user_id"]:
+        raise HTTPException(status_code=404, detail="Respuesta no encontrada.")
+    return answer
+
+
+@router.get("/open-answers/{answer_id}/photo")
+def open_answer_photo(answer_id: int, user: CurrentUser, repo: RepoDep):
+    """FR-065: a procedure's photo, served as bytes from the private store (R9)."""
+    _owned_answer(repo, answer_id, user)
+    photo = repo.get_open_answer_photo(answer_id)
+    if not photo:
+        raise HTTPException(status_code=404, detail="Esta respuesta no tiene foto.")
+    data, mime = photo
+    return Response(content=data, media_type=mime, headers={"Cache-Control": "private, no-store"})
+
+
+@router.put("/open-answers/{answer_id}/grade")
+def grade_open_answer(answer_id: int, body: OpenGradeRequest, user: CurrentUser, repo: RepoDep):
+    """FR-066: the teacher's grade, with its reason, recorded with who, when, before and after."""
+    answer = _owned_answer(repo, answer_id, user)
+    if not valid_grade(answer["kind"], body.grade):
+        raise HTTPException(
+            status_code=status.HTTP_422_UNPROCESSABLE_ENTITY,
+            detail=(
+                "La calificación de una respuesta corta es correcta o incorrecta."
+                if answer["kind"] == SHORT
+                else "Cada criterio de la rúbrica va de 0 a 3."
+            ),
+        )
+    if not valid_reason(body.reason):
+        raise HTTPException(
+            status_code=status.HTTP_422_UNPROCESSABLE_ENTITY,
+            detail="Escribe el motivo de la calificación (entre 5 y 500 caracteres).",
+        )
+    before = current_grade(
+        answer["kind"], answer["auto_correct"], answer["ai_status"], answer["teacher_grade"]
+    )
+    repo.grade_open_answer(answer_id, user["user_id"], before, body.grade, body.reason.strip())
+    return {"id": answer_id, "code": answer_code(answer_id), "grade": body.grade, "manual": True}
+
+
+def _open_export_rows(repo, teacher_id: int) -> list[dict]:
+    """FR-067: every open answer of this teacher's templates with its grade and its record, for
+    the workbook's «Abiertas» sheet (the institution's report reads it)."""
+    names = {s["user_id"]: s["name"] for s in repo.get_teacher_dashboard_stats(teacher_id)}
+    rows = []
+    for template in repo.list_exam_templates(teacher_id=teacher_id, include_archived=True):
+        answers = [_graded(a) for a in repo.list_template_open_answers(template["id"])]
+        last: dict[int, dict] = {}
+        for change in repo.list_open_grade_changes([a["id"] for a in answers]):
+            last[change["answer_id"]] = change
+        for a in answers:
+            got = points(a["kind"], a["grade"])
+            change = last.get(a["id"])
+            rows.append(
+                {
+                    "plantilla": template["title"],
+                    "estudiante": names.get(a["user_id"], ""),
+                    "codigo": answer_code(a["id"]),
+                    "tipo": "respuesta corta" if a["kind"] == SHORT else "procedimiento",
+                    "pregunta": a["statement"],
+                    "respuesta": a["answer_text"] if a["kind"] == SHORT else (
+                        "foto" if a["has_photo"] else "sin foto"
+                    ),
+                    "calificacion": f"{got[0]}/{got[1]}" if got else "pendiente",
+                    "a_mano": "sí" if a["manual"] else "no",
+                    "motivo": change["reason"] if change else "",
+                    "fecha_cambio": change["changed_at"] if change else "",
+                }
+            )
+    return rows
 
 
 @router.get("/courses")

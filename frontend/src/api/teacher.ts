@@ -470,6 +470,29 @@ export const teacherApi = {
       api_key,
     }),
 
+  /** Spec 006 FR-065: a template's open answers, by code. */
+  openAnswers: (template_id: number) =>
+    api.get<OpenAnswerReview[]>(`/api/teacher/exam-templates/${template_id}/open-answers`),
+
+  /** Spec 006 FR-066: the teacher's grade, with its reason, recorded. */
+  gradeOpenAnswer: (answer_id: number, grade: OpenGrade, reason: string) =>
+    api.put<{ id: number; grade: OpenGrade; manual: boolean }>(
+      `/api/teacher/open-answers/${answer_id}/grade`,
+      { grade, reason },
+    ),
+
+  /** Spec 006 FR-065: a procedure's photo as an object URL. */
+  openAnswerPhoto: async (answer_id: number): Promise<string> => {
+    const { useAuthStore } = await import("../stores/authStore");
+    const token = useAuthStore.getState().accessToken;
+    const r = await fetch(`${API_BASE}/api/teacher/open-answers/${answer_id}/photo`, {
+      headers: token ? { Authorization: `Bearer ${token}` } : {},
+      credentials: "include",
+    });
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    return URL.createObjectURL(await r.blob());
+  },
+
   /** The submitted file as an object URL with its type: a photo, or a PDF as uploaded. */
   procedureImage: async (submission_id: number): Promise<{ url: string; type: string }> => {
     const { useAuthStore } = await import("../stores/authStore");
@@ -629,6 +652,39 @@ export interface OpenQuestionInput {
 
 export interface OpenQuestionStored extends OpenQuestionInput {
   id: number;
+}
+
+/** Spec 006 FR-065, FR-066: a short answer's grade, or a procedure's four levels 0–3. */
+export type OpenGrade =
+  | { correct: boolean }
+  | { comprension: number; estrategia: number; ejecucion: number; justificacion: number };
+
+export interface OpenGradeChange {
+  changed_at: string;
+  grade_before: OpenGrade | null;
+  grade_after: OpenGrade;
+  reason: string;
+}
+
+/** Spec 006 FR-065: an open answer as the template's teacher reviews it — by code, never by name. */
+export interface OpenAnswerReview {
+  id: number;
+  code: string;
+  question_id: number;
+  position: number;
+  kind: "short" | "procedure";
+  statement: string;
+  accepted_answers: string[];
+  reference_solution: string;
+  answer_text: string;
+  has_photo: boolean;
+  auto_correct: boolean | null;
+  ai_status: string;
+  ai_levels: Record<string, number> | null;
+  ai_feedback: string | null;
+  grade: OpenGrade | null;
+  manual: boolean;
+  changes: OpenGradeChange[];
 }
 
 export interface ItemCatalogEntry {

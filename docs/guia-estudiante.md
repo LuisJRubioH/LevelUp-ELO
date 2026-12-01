@@ -205,6 +205,14 @@ resumen al final.
 **Los exámenes no mueven tu ELO.** Te dan una calificación, pero tu puntaje solo
 se mueve practicando, en la Liga y con los procedimientos que califica tu docente.
 
+**Preguntas abiertas.** Algunos exámenes del docente terminan con preguntas
+abiertas. Si piden una **respuesta corta**, escribe solo la palabra o el número:
+se califica al enviar y da igual si escribes 2,5, 2.5 o 5/2. Si piden un
+**procedimiento**, resuélvelo en tu hoja **sin escribir tu nombre** y sube una
+foto clara; la califica una docente. En la pantalla de Exámenes, **Tus preguntas
+abiertas** te muestra cómo quedó cada una y, si una docente cambió una calificación
+a mano, cuándo y por qué.
+
 **Si se te cae internet al enviar, no pierdes el intento.** Se guarda un borrador
 en tu navegador y hay un botón de «Reintentar enviar». No cierres la pestaña.
 

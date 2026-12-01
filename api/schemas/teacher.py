@@ -207,6 +207,14 @@ class OpenQuestionOut(OpenQuestionIn):
     id: int
 
 
+class OpenGradeRequest(BaseModel):
+    """Spec 006 FR-066: a teacher's grade for one open answer — `{"correct": bool}` for a short
+    answer, the four levels 0–3 for a procedure — and the reason, always required."""
+
+    grade: dict
+    reason: str = Field(..., min_length=5, max_length=500)
+
+
 class ExamTemplateCreateRequest(BaseModel):
     course_id: str = Field(..., min_length=1)
     title: str = Field(..., min_length=1, max_length=140)

@@ -1,8 +1,8 @@
 # Plan — spec 006, deliveries AB1 … AB3: the open question
 
 **Spec**: [spec.md](spec.md) § Deliveries, AB1 … AB3 (US8-AS1 … US8-AS7; FR-060 … FR-067) ·
-**Branch**: `claude/dazzling-mendel-uta2jw` · **Date**: 2026-11-27 · **Status**: AB1 and AB2 for the
-owner's approval; AB3 planned (Clarifications, sessions 2026-11-26 and 2026-11-27)
+**Branch**: `claude/dazzling-mendel-uta2jw` · **Date**: 2026-11-27 · **Status**: AB1, AB2 and AB3 for
+the owner's approval (Clarifications, sessions 2026-11-26, 2026-11-27 and 2026-12-01)
 
 ## Summary
 
@@ -52,11 +52,26 @@ deployed database, so `SCHEMA_VERSION` 11 was redefined rather than raised again
   one call per pending photo with `rubric_from_image` and `rubric_prompt` — statement, reference,
   code — and `parse_rubric` on the reply. States: `proposed`, `failed` (provider error, unreadable
   reply, no image), `no_key` (no Groq key).
-- **AB3 (planned).** A queue for the template's teacher by code: procedures with the photo and the
-  proposal, short answers with their automatic grade. A teacher's grade — deciding a procedure or
-  changing an automatic or earlier manual grade — is written with who, when, before, after and a
-  required reason in `exam_open_grade_changes` (created in AB1's migration), shown to the student
-  with their result and listed in the institution's report; results and export count open answers.
+- **AB3: the teacher decides, on record.** No migration: `exam_open_answers.teacher_levels`,
+  `verified_by`, `verified_at` and `exam_open_grade_changes` came with AB1's version 11.
+  - *The grade that counts* (`current_grade`): the teacher's when there is one; else a short
+    answer's automatic `{"correct": bool}`, and a blank procedure's zeros; a procedure with a photo
+    has none until the teacher decides — the AI's levels stay a proposal.
+  - *Repositories* (both engines): `list_template_open_answers`, `list_student_open_answers`,
+    `get_open_answer`, `get_open_answer_photo`, `grade_open_answer(answer_id, teacher_id,
+    grade_before, grade_after, reason)` — the grade and its record row in one transaction —
+    and `list_open_grade_changes(answer_ids)`.
+  - *Teacher routes*: `GET /exam-templates/{id}/open-answers` (the queue by code, 403 for another
+    teacher's template), `GET /open-answers/{id}/photo`, `PUT /open-answers/{id}/grade` (422 for a
+    grade of the wrong shape or a reason outside 5–500; 404 for another teacher's answer). The
+    template's results add `open` per student (`open_summary`); the export adds the sheet
+    «Abiertas»: each answer's grade, whether it was set by hand, the last reason and its date.
+  - *Student route*: `GET /exam/open-results` — their answers by template, the grade that counts,
+    and each manual grade's date and reason, never who, never an accepted answer, a reference or
+    the AI's proposal.
+  - *Screens*: «Revisar abiertas» on a template with open questions opens the queue
+    (`OpenAnswersDrawer.tsx`); the exam screen shows «Tus preguntas abiertas».
+  - The institution's report (olympiad adjustment 12) is not built: it will read the export.
 
 ## Out of scope
 

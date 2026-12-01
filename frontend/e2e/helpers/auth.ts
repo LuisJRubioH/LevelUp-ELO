@@ -193,6 +193,11 @@ export async function mockStudentApi(page: Page) {
     await route.fulfill({ status: 200, contentType: "application/json", body: "[]" });
   });
 
+  // Spec 006 FR-066: the exam screen lists the student's graded open answers; none by default.
+  await page.route("**/api/student/exam/open-results", async (route) => {
+    await route.fulfill({ status: 200, contentType: "application/json", body: "[]" });
+  });
+
   await page.route("**/api/student/diagnostic/*", async (route) => {
     await route.fulfill({
       status: 200,

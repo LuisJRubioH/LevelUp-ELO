@@ -529,6 +529,27 @@ export interface PendingExam {
   time_limit_min: number;
 }
 
+/** Spec 006 FR-066: one of the student's own open answers and its record of manual grades. */
+export interface OpenResultQuestion {
+  position: number;
+  kind: "short" | "procedure";
+  statement: string;
+  answer_text: string;
+  has_photo: boolean;
+  status: "pending" | "decided";
+  grade: { correct: boolean } | Record<string, number> | null;
+  points: number | null;
+  max: number;
+  manual: boolean;
+  changes: { changed_at: string; reason: string }[];
+}
+
+export interface OpenResultTemplate {
+  template_id: number;
+  title: string;
+  questions: OpenResultQuestion[];
+}
+
 export const studentApi = {
   nextQuestion: (body: {
     course_id: string;
@@ -659,6 +680,8 @@ export const studentApi = {
     ),
 
   examPending: () => api.get<PendingExam[]>("/api/student/exam/pending"),
+
+  examOpenResults: () => api.get<OpenResultTemplate[]>("/api/student/exam/open-results"),
 
   activity: (days = 70) =>
     api.get<{ activity: Record<string, number> }>(`/api/student/activity?days=${days}`),

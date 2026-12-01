@@ -97,6 +97,8 @@ from src.domain.exams.open_answers import (
     PROCEDURE,
     SHORT,
     blank_levels,
+    current_grade,
+    points,
     short_answer_is_right,
 )
 from src.domain.exams.order import item_order, option_order
@@ -1369,6 +1371,44 @@ async def exam_open_photo(
         hashlib.sha256(image_data).hexdigest(),
     )
     return ExamOpenPhotoResponse(question_id=question_id)
+
+
+@router.get("/exam/open-results", dependencies=_EXAM_STUDENTS)
+def exam_open_results(user: CurrentUser, repo: RepoDep):
+    """Spec 006 FR-066: the student's own open answers, by template: the grade that counts now
+    (pending while a procedure awaits the teacher) and every grade set by hand, with when and
+    why — never who, never an accepted answer or a reference solution, never the AI's proposal."""
+    answers = repo.list_student_open_answers(user["user_id"])
+    changes: dict[int, list[dict]] = {}
+    for change in repo.list_open_grade_changes([a["id"] for a in answers]):
+        changes.setdefault(change["answer_id"], []).append(
+            {"changed_at": change["changed_at"], "reason": change["reason"]}
+        )
+    templates: dict[int, dict] = {}
+    for a in answers:
+        grade = current_grade(a["kind"], a["auto_correct"], a["ai_status"], a["teacher_grade"])
+        got = points(a["kind"], grade)
+        templates.setdefault(
+            a["template_id"],
+            {"template_id": a["template_id"], "title": a["template_title"], "questions": []},
+        )["questions"].append(
+            {
+                "position": a["position"],
+                "kind": a["kind"],
+                "statement": a["statement"],
+                "answer_text": a["answer_text"] if a["kind"] == SHORT else "",
+                "has_photo": a["has_photo"],
+                "status": "pending" if grade is None else "decided",
+                "grade": grade,
+                "points": got[0] if got else None,
+                "max": got[1] if got else (1 if a["kind"] == SHORT else 12),
+                "manual": a["teacher_grade"] is not None,
+                "changes": changes.get(a["id"], []),
+            }
+        )
+    for template in templates.values():
+        template["questions"].sort(key=lambda q: q["position"])
+    return list(templates.values())
 
 
 @router.get("/exam/history", dependencies=_EXAM_STUDENTS)

@@ -7,7 +7,7 @@
 **Status**: Approved by the owner (2026-10-19), with N1 … N11 as recommended except N10's range
 buttons, which get a use (FR-043). Written from the as-is survey
 (`docs/sdd/teacher-exams-survey.md`, LuisJRubioH/LevelUp-ELO#43), re-verified on 2026-10-19 (its
-§ 7). Delivery A pins what already holds; X1, X2, C1, P1, RV, RS, AL, AB1 and AB2 are implemented; AB3 is planned. RV
+§ 7). Delivery A pins what already holds; X1, X2, C1, P1, RV, RS, AL, AB1, AB2 and AB3 are implemented. RV
 (2026-10-21) fixed three findings of the 2026-10-20 review before the switch. RS (2026-11-25)
 resumes a started template instead of restarting it, ahead of the 2027 municipal olympiad, whose
 virtual phases are templates taken once. AL (2026-11-25) shows each template session its items
@@ -65,7 +65,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **AL** | A template in an order of its own: each session draws the order of the items and of each item's options; a resumed session keeps both; an option that refers to the others stays last; standard exams unchanged | closed |
 | **AB1** | The open question in a template: a short answer (a word or a number) graded on submission against the teacher's accepted answers, equivalent forms counted; a procedure question answered with a photo of the student's sheet, stored under a code; never in a rating | closed |
 | **AB2** | The AI's proposal for a procedure photo: a vision model gives a level 0–3 on each of the rubric's four criteria, asked after the submission with the answer's code and never a name; no photo is 0 without a call | closed |
-| **AB3** | The teacher decides and every manual change is on record: a queue by code with the photo and the proposal, and the short answers with their automatic grade; each manual grade recorded with who, when, before, after and why; the student and the institutions see that a grade was changed by hand; results count open answers | planned |
+| **AB3** | The teacher decides and every manual change is on record: a queue by code with the photo and the proposal, and the short answers with their automatic grade; each manual grade recorded with who, when, before, after and why; the student and the institutions see that a grade was changed by hand; results count open answers | closed |
 
 ## Clarifications
 
@@ -149,6 +149,12 @@ request that completes a delivery marks it closed and fills all its rows.
   when, the grade before and after — for transparency towards the students and the participating
   institutions (user, 2026-11-27). The reason is required, and the student and the institution see
   that the grade was changed by hand.
+- How the record reaches each: the student sees it with their open answers (when and why, never the
+  teacher's name); the institution's report is the olympiad's adjustment 12, still to build, and
+  will read the export's record. The queue stays blind — answers by code — as the project promises
+  («Las respuestas se califican identificadas con un código»); the template's results name the
+  students, as they do for multiple choice. Points: a right short answer is 1 of 1, a procedure
+  0–12 of 12; the olympiad's weighting (40 % / 60 %) is adjustments 10 and 13. (2026-12-01)
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -314,8 +320,8 @@ through the API on both engines.
    each appears by its code — a procedure with its photo and the AI's proposal, a short answer with
    its automatic grade — and the teacher's decision is recorded.
 7. **US8-AS7** — **Given** a grade a teacher changes by hand, **When** it is saved, **Then** the
-   change is recorded with who, when, the grade before and after and the reason, and the student and
-   the institution's report show that it was changed by hand, when and why.
+   change is recorded with who, when, the grade before and after and the reason, the student sees
+   that it was changed by hand, when and why, and the export carries the same record.
 
 ### Edge Cases
 
@@ -431,17 +437,21 @@ through the API on both engines.
   the answer's code and never the student's name, username or identification; it shall record the
   levels and a short comment as the AI's proposal; with no key, a failure or an unreadable reply the
   answer waits for the teacher, its state saying why.
-- **FR-065** [CHANGE]: The system shall show a template's teacher its open answers by code — a
-  procedure with its photo and the AI's proposal, a short answer with its automatic grade — and
-  shall record the grade the teacher sets.
+- **FR-065** [CHANGE]: The system shall show a template's teacher — only them — its open answers by
+  code, never by the student's name or username: a procedure with its photo and the AI's proposal,
+  a short answer with what was typed and its automatic grade; and shall record the grade the
+  teacher sets.
 - **FR-066** [CHANGE]: The system shall record every manual grade — a teacher's grade for a
   procedure, and any change of an automatic short-answer grade or of an earlier manual grade — with
-  who set it, when, the grade before and after and a reason, which it shall require; the student's
-  result and the institution's report shall show that the grade was set or changed by hand, when and
-  why.
+  who set it, when, the grade before and after and a reason of 5 to 500 characters, which it shall
+  require; the student's view of their open answers shall show that the grade was set or changed by
+  hand, when and why, never who; the export shall carry the same record, which the institution's
+  report (the olympiad's adjustment 12, not yet built) reads.
 - **FR-067** [CHANGE]: The system shall count a short answer in the template's results on
-  submission and a procedure answer once a teacher decided it, and the export shall carry each open
-  answer's grade and whether it was changed by hand.
+  submission and a procedure answer once a teacher decided it — per student, the short answers right
+  of total, the procedure points of the decided ones, how many await the teacher and how many grades
+  were set by hand — and the teacher's export shall carry each open answer's grade and whether and
+  why it was changed by hand.
 
 **Templates and results (X2)**
 
@@ -592,8 +602,8 @@ closes their delivery.
 | US8-AS3 | AB1 | `tests/integration/test_spec006_ab_open.py::test_a_procedure_photo_is_kept_and_replaced`<br>`tests/integration/test_spec006_ab_open.py::test_a_photo_upload_is_refused_when_it_should_be`<br>`tests/integration/test_spec006_ab_open.py::test_a_procedure_without_a_photo_is_blank`<br>`frontend/e2e/spec006-ab-open.spec.ts › la respuesta corta se escribe y el procedimiento se sube como foto` |
 | US8-AS4 | AB1 | `tests/integration/test_spec006_ab_open.py::test_a_started_templates_open_questions_are_locked` |
 | US8-AS5 | AB2 | `tests/integration/test_spec006_ab_open.py::test_the_ai_proposes_levels_for_a_photo_with_the_code_and_no_name`<br>`tests/integration/test_spec006_ab_open.py::test_an_unreadable_reply_leaves_the_photo_to_the_teacher`<br>`tests/integration/test_spec006_ab_open.py::test_without_a_key_the_photo_waits_for_the_teacher` |
-| US8-AS6 | AB3 | PENDING |
-| US8-AS7 | AB3 | PENDING |
+| US8-AS6 | AB3 | `tests/integration/test_spec006_ab3_review.py::test_the_queue_shows_answers_by_code_never_by_name`<br>`tests/integration/test_spec006_ab3_review.py::test_every_manual_grade_is_recorded`<br>`frontend/e2e/spec006-ab3-review.spec.ts › cada respuesta aparece por su código y la calificación pide un motivo` |
+| US8-AS7 | AB3 | `tests/integration/test_spec006_ab3_review.py::test_every_manual_grade_is_recorded`<br>`tests/integration/test_spec006_ab3_review.py::test_the_student_sees_that_a_grade_was_set_by_hand_when_and_why`<br>`tests/integration/test_spec006_ab3_review.py::test_the_export_carries_every_open_grade_and_its_record`<br>`frontend/e2e/spec006-ab3-review.spec.ts › ve su calificación y cuándo y por qué se cambió a mano` |
 | FR-001 | A | `tests/api/test_student.py::TestExamMode::test_exam_start`<br>`tests/api/test_spec001_answer_pins.py::test_spec001_no_response_carries_the_correct_option` |
 | FR-002 | A | `tests/api/test_student.py::TestExamMode::test_exam_submit_empty` |
 | FR-003 | A | `tests/integration/test_exam_submit_deadline.py::test_a_submission_just_after_the_limit_is_graded`<br>`tests/integration/test_exam_submit_deadline.py::test_a_submission_long_after_the_limit_is_refused`<br>`frontend/e2e/exam-deadline.spec.ts › se envía al vencer el tiempo aunque el navegador haya frenado el temporizador`<br>`frontend/e2e/exam-deadline.spec.ts › un rechazo del servidor no se reintenta y muestra su motivo` |
@@ -634,6 +644,6 @@ closes their delivery.
 | FR-062 | AB1 | `tests/integration/test_spec006_ab_open.py::test_short_answers_are_graded_with_equivalents`<br>`tests/integration/test_spec006_ab_open.py::test_a_typed_answer_to_a_procedure_is_refused`<br>`tests/unit/domain/test_spec006_open_answers.py::test_numbers_of_equal_value_are_one_answer`<br>`tests/unit/domain/test_spec006_open_answers.py::test_case_accents_and_spaces_are_ignored`<br>`tests/unit/domain/test_spec006_open_answers.py::test_other_answers_are_wrong`<br>`tests/unit/domain/test_spec006_open_answers.py::test_what_counts_as_a_number`<br>`frontend/e2e/spec006-ab-open.spec.ts › la respuesta corta se escribe y el procedimiento se sube como foto` |
 | FR-063 | AB1 | `tests/integration/test_spec006_ab_open.py::test_a_procedure_photo_is_kept_and_replaced`<br>`tests/integration/test_spec006_ab_open.py::test_a_photo_upload_is_refused_when_it_should_be`<br>`tests/integration/test_spec006_ab_open.py::test_a_procedure_without_a_photo_is_blank`<br>`frontend/e2e/spec006-ab-open.spec.ts › la respuesta corta se escribe y el procedimiento se sube como foto` |
 | FR-064 | AB2 | `tests/integration/test_spec006_ab_open.py::test_the_ai_proposes_levels_for_a_photo_with_the_code_and_no_name`<br>`tests/integration/test_spec006_ab_open.py::test_an_unreadable_reply_leaves_the_photo_to_the_teacher`<br>`tests/integration/test_spec006_ab_open.py::test_without_a_key_the_photo_waits_for_the_teacher`<br>`tests/unit/domain/test_spec006_open_answers.py::test_the_prompt_names_the_code_and_never_a_person`<br>`tests/unit/domain/test_spec006_open_answers.py::test_a_reply_is_read_into_four_levels_and_a_comment`<br>`tests/unit/domain/test_spec006_open_answers.py::test_an_unreadable_reply_is_none`<br>`tests/unit/domain/test_spec006_open_answers.py::test_scores_and_blanks` |
-| FR-065 | AB3 | PENDING |
-| FR-066 | AB3 | PENDING |
-| FR-067 | AB3 | PENDING |
+| FR-065 | AB3 | `tests/integration/test_spec006_ab3_review.py::test_the_queue_shows_answers_by_code_never_by_name`<br>`tests/integration/test_spec006_ab3_review.py::test_only_the_templates_teacher_reaches_the_queue_and_the_photo`<br>`tests/unit/domain/test_spec006_open_answers.py::test_the_grade_that_counts_now`<br>`frontend/e2e/spec006-ab3-review.spec.ts › cada respuesta aparece por su código y la calificación pide un motivo` |
+| FR-066 | AB3 | `tests/integration/test_spec006_ab3_review.py::test_a_grade_needs_a_reason_and_valid_levels`<br>`tests/integration/test_spec006_ab3_review.py::test_every_manual_grade_is_recorded`<br>`tests/integration/test_spec006_ab3_review.py::test_the_student_sees_that_a_grade_was_set_by_hand_when_and_why`<br>`tests/integration/test_spec006_ab3_review.py::test_the_export_carries_every_open_grade_and_its_record`<br>`tests/unit/domain/test_spec006_open_answers.py::test_a_teachers_grade_and_reason`<br>`frontend/e2e/spec006-ab3-review.spec.ts › cada respuesta aparece por su código y la calificación pide un motivo`<br>`frontend/e2e/spec006-ab3-review.spec.ts › ve su calificación y cuándo y por qué se cambió a mano` |
+| FR-067 | AB3 | `tests/integration/test_spec006_ab3_review.py::test_results_count_short_answers_now_and_procedures_once_decided`<br>`tests/integration/test_spec006_ab3_review.py::test_a_blank_procedure_counts_as_zero_without_the_teacher`<br>`tests/integration/test_spec006_ab3_review.py::test_the_export_carries_every_open_grade_and_its_record`<br>`tests/unit/domain/test_spec006_open_answers.py::test_a_students_open_summary` |

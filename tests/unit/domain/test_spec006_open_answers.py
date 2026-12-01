@@ -110,3 +110,54 @@ def test_a_teachers_levels_must_name_the_four_criteria():
     assert not valid_levels({**LEVELS, "comprension": 4})
     assert not valid_levels({k: v for k, v in LEVELS.items() if k != "estrategia"})
     assert not valid_levels({**LEVELS, "extra": 1})
+
+
+# ── The teacher's decision (FR-065 … FR-067) ──────────────────────────────────
+
+
+def test_the_grade_that_counts_now():
+    """FR-065, FR-067: a teacher's grade wins; else a short answer's automatic one and a blank
+    procedure's zeros; a procedure with a photo waits for the teacher."""
+    from src.domain.exams.open_answers import current_grade
+
+    assert current_grade("short", True, "auto", None) == {"correct": True}
+    assert current_grade("short", True, "auto", {"correct": False}) == {"correct": False}
+    assert current_grade("procedure", None, "blank", None) == blank_levels()
+    assert current_grade("procedure", None, "proposed", None) is None
+    assert current_grade("procedure", None, "proposed", LEVELS) == LEVELS
+
+
+def test_a_teachers_grade_and_reason():
+    """FR-066: a short answer is right or wrong; a procedure, four levels; a reason of 5–500."""
+    from src.domain.exams.open_answers import valid_grade, valid_reason
+
+    assert valid_grade("short", {"correct": False})
+    assert not valid_grade("short", {"correct": 1})
+    assert not valid_grade("short", LEVELS)
+    assert valid_grade("procedure", LEVELS)
+    assert not valid_grade("procedure", {"correct": True})
+    assert valid_reason("Revisé la foto.") and not valid_reason("  ok  ")
+    assert not valid_reason("x" * 501)
+
+
+def test_a_students_open_summary():
+    """FR-067: short answers right of total, decided procedure points, pending and manual."""
+    from src.domain.exams.open_answers import open_summary
+
+    summary = open_summary(
+        [
+            {"kind": "short", "grade": {"correct": True}, "manual": False},
+            {"kind": "short", "grade": {"correct": False}, "manual": True},
+            {"kind": "procedure", "grade": LEVELS, "manual": True},
+            {"kind": "procedure", "grade": None, "manual": False},
+        ]
+    )
+
+    assert summary == {
+        "short_right": 1,
+        "short_total": 2,
+        "procedure_points": 8,
+        "procedure_max": 12,
+        "procedure_pending": 1,
+        "manual": 2,
+    }

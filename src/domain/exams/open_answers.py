@@ -159,3 +159,75 @@ def short_answer_is_right(answer: str, accepted: list[str]) -> bool:
         if value is not None and as_number(option) == value:
             return True
     return False
+
+
+# ── The teacher's decision and the record of manual grades (FR-065 … FR-067) ──
+
+MIN_REASON = 5
+MAX_REASON = 500
+
+
+def automatic_grade(kind: str, auto_correct, ai_status: str) -> dict | None:
+    """The grade before any teacher: a short answer's automatic one, and a blank procedure's 0
+    on every criterion; any other procedure has none — the AI's levels are only a proposal."""
+    if kind == SHORT:
+        return {"correct": bool(auto_correct)}
+    if ai_status == BLANK:
+        return blank_levels()
+    return None
+
+
+def current_grade(kind: str, auto_correct, ai_status: str, teacher_grade) -> dict | None:
+    """The grade that counts now: the teacher's when there is one, else the automatic one; None
+    while a procedure awaits the teacher."""
+    if teacher_grade is not None:
+        return dict(teacher_grade)
+    return automatic_grade(kind, auto_correct, ai_status)
+
+
+def valid_grade(kind: str, grade: dict) -> bool:
+    """A teacher's grade: `{"correct": bool}` for a short answer, four levels 0–3 for a
+    procedure."""
+    if kind == SHORT:
+        return set(grade) == {"correct"} and isinstance(grade["correct"], bool)
+    return valid_levels(grade)
+
+
+def valid_reason(reason: str) -> bool:
+    return MIN_REASON <= len((reason or "").strip()) <= MAX_REASON
+
+
+def points(kind: str, grade: dict | None) -> tuple[int, int] | None:
+    """(points, maximum) of a graded answer: 1 of 1 for a right short answer, 0–12 of 12 for a
+    procedure; None while ungraded."""
+    if grade is None:
+        return None
+    if kind == SHORT:
+        return (1 if grade.get("correct") else 0, 1)
+    return (score(grade), MAX_SCORE)
+
+
+def open_summary(answers: list[dict]) -> dict:
+    """One student's open answers in a template's results (FR-067): short answers right of
+    total, procedure points of the decided ones, how many procedures await the teacher, and how
+    many grades were set or changed by hand."""
+    summary = {
+        "short_right": 0,
+        "short_total": 0,
+        "procedure_points": 0,
+        "procedure_max": 0,
+        "procedure_pending": 0,
+        "manual": 0,
+    }
+    for a in answers:
+        got = points(a["kind"], a["grade"])
+        if a["kind"] == SHORT:
+            summary["short_total"] += 1
+            summary["short_right"] += got[0] if got else 0
+        elif got is None:
+            summary["procedure_pending"] += 1
+        else:
+            summary["procedure_points"] += got[0]
+            summary["procedure_max"] += got[1]
+        summary["manual"] += 1 if a.get("manual") else 0
+    return summary

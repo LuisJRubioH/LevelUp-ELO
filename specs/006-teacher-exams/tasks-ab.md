@@ -53,13 +53,34 @@ green throughout.
   `AGENTS.md`. Checks: the suite on both engines, `db_sync_check.py`, `check_traceability.py`,
   `pnpm run build`, black (CI's version) and flake8.
 
-## AB3 — planned
+## AB3 — tests first (each failed on the code before it)
 
-- [ ] T018 [US8-AS6, FR-065] Tests: the queue by code — a procedure with its photo and proposal, a
-  short answer with its automatic grade; only the template's teacher.
-- [ ] T019 [US8-AS7, FR-066] Tests: a manual grade without a reason is refused; with one it is
-  recorded (who, when, before, after, reason); the student's result and the institution's report
-  show it.
-- [ ] T020 [FR-067] Tests: results and export count a short answer on submission and a procedure
-  once decided, with whether it was changed by hand.
-- [ ] T021 Implementation: repository reads and writes (both engines), routes, the queue screen.
+- [x] T018 [US8-AS6, FR-065] `tests/integration/test_spec006_ab3_review.py`: the queue by code —
+  a procedure with its photo and proposal, a short answer with its automatic grade; only the
+  template's teacher (403 on the queue, 404 on another teacher's answer).
+- [x] T019 [US8-AS7, FR-066] The same file: a grade without a reason or with the wrong shape is
+  refused; with one it is recorded (who, when, before, after, reason); the student sees when and
+  why, never who; the export carries it. Unit: `test_a_teachers_grade_and_reason`.
+- [x] T020 [FR-067] The same file: results count a short answer on submission and a procedure once
+  decided; a blank procedure is 0 without the teacher. Unit: `test_the_grade_that_counts_now`,
+  `test_a_students_open_summary`.
+- [x] T021 [US8-AS6, US8-AS7] `frontend/e2e/spec006-ab3-review.spec.ts`: the teacher's queue and
+  the student's view (both failed without the screens).
+
+## AB3 — implementation
+
+- [x] T022 `src/domain/exams/open_answers.py`: `automatic_grade`, `current_grade`, `valid_grade`,
+  `valid_reason`, `points`, `open_summary`.
+- [x] T023 Both repositories: the reads and `grade_open_answer` (grade and record in one
+  transaction); `db_sync_check.py`.
+- [x] T024 `api/routers/teacher.py`, `api/schemas/teacher.py`: the queue, the photo, the grade,
+  `open` in the results, the «Abiertas» sheet; `api/routers/student.py`: `/exam/open-results`.
+- [x] T025 `frontend/src/pages/Teacher/OpenAnswersDrawer.tsx`, `Exams.tsx`, `TeacherConsole.css`,
+  `frontend/src/api/teacher.ts`; `frontend/src/pages/Student/Exam.tsx`, `frontend/src/api/student.ts`
+  and the `es`/`en` messages.
+
+## Close AB3
+
+- [x] T026 Traceability: US8-AS6, US8-AS7 and FR-065 … FR-067 filled; AB3 `closed`; `AGENTS.md`;
+  the guides. Checks: the suite on both engines, `db_sync_check.py`, `check_traceability.py`,
+  `pnpm run build`, black (CI's version) and flake8.

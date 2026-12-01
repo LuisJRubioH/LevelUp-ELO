@@ -129,6 +129,25 @@ Exámenes junto a la opción «Estándar (auto)», que arma la plataforma sola.
 
 Los resultados quedan por plantilla.
 
+**Preguntas abiertas.** Una plantilla puede llevar, después de la opción múltiple,
+preguntas abiertas de dos clases:
+
+- **Respuesta corta** (una palabra o un número): escribes las respuestas
+  aceptadas y la plataforma la califica al enviar, sin IA, contando las formas
+  equivalentes (mayúsculas, tildes y espacios no importan; 2,5 = 2.5 = 5/2).
+- **Procedimiento**: el estudiante resuelve en su hoja, sin su nombre, y sube una
+  foto. La IA propone un nivel de 0 a 3 en comprensión, estrategia, ejecución y
+  justificación (hasta 12 puntos); **la propuesta no cuenta hasta que tú decides**.
+
+En la tarjeta de la plantilla, **Revisar abiertas** muestra cada respuesta por su
+**código** (`R-000123`), nunca por el nombre del estudiante: la respuesta corta con
+su calificación automática, el procedimiento con su foto y la propuesta de la IA.
+Toda calificación que pones a mano — decidir un procedimiento o cambiar una
+calificación automática o anterior — **pide un motivo** y queda registrada con
+quién, cuándo, la calificación anterior y la nueva. El estudiante ve que fue a mano,
+cuándo y por qué (no quién), y la exportación lleva el mismo registro: es lo que
+garantiza la transparencia ante los estudiantes y las instituciones.
+
 **Los exámenes no mueven el ELO**, ni el estándar ni el tuyo: califican y nada más.
 
 **La respuesta correcta nunca viaja al navegador del estudiante**, ni durante el
@@ -141,10 +160,11 @@ examen ni al enviarlo. Al responder solo se colorea la opción que eligió.
 Dos formatos, ambos filtrados para excluir a los usuarios de prueba:
 
 - **CSV** — intentos en plano, una fila por respuesta.
-- **XLSX** — cinco hojas: Intentos, Matrículas (con la columna
+- **XLSX** — seis hojas: Intentos, Matrículas (con la columna
   `cursos_matriculados`), Procedimientos, KatIA (conversaciones contadas por
-  curso, tema y resultado, sin texto) y Liga (respuestas de las partidas por
-  estudiante, tema y pregunta).
+  curso, tema y resultado, sin texto), Liga (respuestas de las partidas por
+  estudiante, tema y pregunta) y Abiertas (cada respuesta abierta de tus
+  plantillas con su calificación, si se puso a mano, el motivo y la fecha).
 
 Sirven para llevarlos a Excel, a SPSS o a lo que uses para calificar.
 

@@ -872,3 +872,22 @@ html.light .lue-tc .tc-brand .brand-logo-dark { display: none; }
     min-height: 44px;
   }
 }
+
+/* Spec 006 AB3: the open-answer review — answers by code, the photo, the record of manual grades. */
+.lue-tc .oa-drawer { width: min(760px, 100vw); }
+.lue-tc .oa-card { background: var(--surface-2); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 14px 16px; margin-bottom: 14px; display: flex; flex-direction: column; gap: 10px; }
+.lue-tc .oa-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.lue-tc .oa-code { font-family: var(--font-pixel); font-size: 11px; color: var(--accent-2-soft); letter-spacing: .04em; }
+.lue-tc .oa-kind { font-size: 12px; color: var(--dim); }
+.lue-tc .oa-state { margin-left: auto; font-size: 12px; font-weight: 600; color: var(--accent-soft); }
+.lue-tc .oa-state.pending { color: var(--gold); }
+.lue-tc .oa-statement { margin: 0; font-size: 14px; color: var(--text); line-height: 1.5; }
+.lue-tc .oa-body { display: flex; flex-direction: column; gap: 8px; font-size: 13px; color: var(--dim); }
+.lue-tc .oa-body p { margin: 0; }
+.lue-tc .oa-note { font-size: 12px; color: var(--dim); margin: 0; }
+.lue-tc .oa-photo img { max-width: 100%; max-height: 420px; border-radius: 10px; border: 1px solid var(--border-strong); display: block; }
+.lue-tc .oa-levels { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.lue-tc .oa-choice { border: 0; padding: 0; margin: 0; display: flex; gap: 16px; font-size: 13px; color: var(--text); }
+.lue-tc .oa-choice legend { font-size: 12px; color: var(--dim); margin-bottom: 4px; }
+.lue-tc .oa-err { color: var(--gold); font-size: 12px; margin: 0; }
+.lue-tc .oa-history { margin: 0; padding-left: 18px; font-size: 12px; color: var(--dim); border-top: 1px dashed var(--border-strong); padding-top: 8px; }

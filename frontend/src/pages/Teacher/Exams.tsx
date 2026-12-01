@@ -8,6 +8,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { MathText } from "../../components/Math/MathContent";
+import { OpenAnswersDrawer } from "./OpenAnswersDrawer";
 import {
   teacherApi,
   type ExamAssignment,
@@ -219,6 +220,8 @@ export function TeacherExams() {
   const [assignSaving, setAssignSaving] = useState(false);
   const [assignError, setAssignError] = useState("");
   const [resultsFor, setResultsFor] = useState<ExamTemplate | null>(null);
+  // Spec 006 FR-065: the template whose open answers the teacher is reviewing.
+  const [reviewFor, setReviewFor] = useState<ExamTemplate | null>(null);
 
   useEffect(() => {
     teacherApi
@@ -516,6 +519,11 @@ export function TeacherExams() {
                     <button className="ex-act results" onClick={() => setResultsFor(tpl)}>
                       Resultados
                     </button>
+                    {(tpl.open_questions?.length ?? 0) > 0 && (
+                      <button className="ex-act results" onClick={() => setReviewFor(tpl)}>
+                        Revisar abiertas
+                      </button>
+                    )}
                     <button className="ex-act assign" onClick={() => openAssign(tpl)}>
                       Asignar
                     </button>
@@ -814,6 +822,7 @@ export function TeacherExams() {
         </div>
       )}
 
+      {reviewFor && <OpenAnswersDrawer template={reviewFor} onClose={() => setReviewFor(null)} />}
       {resultsFor && (
         <ExamResultsDrawer template={resultsFor} onClose={() => setResultsFor(null)} />
       )}
