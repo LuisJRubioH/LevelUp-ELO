@@ -27,8 +27,9 @@ SCHEMA_VERSION = 12  # 1: spec 002 D1; 2: SQLite idx_attempts_user_id (D3, N1); 
 # 9: spec 008 L (items.retired_at, items.bank_difficulty, item_difficulty_changes);
 # 10: spec 008 R (items.reserved_at);
 # 11: spec 006 AB (exam_open_questions, exam_open_answers, exam_open_grade_changes);
-# 12: spec 006 IN (exam_template_rules, exam_sessions.active_session_id)
-MIGRATION_SOURCES_DIGEST = "71c2288214144ff22aed4d70fc35c75c32ef0812bc8b681a334bdb2ae3a4a2d2"
+# 12: spec 006 IN (exam_template_rules, exam_sessions.active_session_id) and SO
+#     (active_exam_sessions.open_question_ids)
+MIGRATION_SOURCES_DIGEST = "b4ddc473afd729403ba035f272988afb9561a555d9f0e65c0cf1546256ef75e9"
 
 # Every method that issues DDL, or decides whether the migration may run, on both repositories.
 _MIGRATION_METHODS = (

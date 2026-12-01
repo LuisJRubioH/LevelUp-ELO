@@ -226,6 +226,8 @@ class ExamTemplateCreateRequest(BaseModel):
     max_attempts: int = Field(default=1, ge=0, le=5)
     practice: bool = False
     open_weight: int = Field(default=0, ge=0, le=100)
+    # Spec 006 SO (FR-074): items each attempt draws (0 = every item of the template).
+    draw_count: int = Field(default=0, ge=0, le=60)
 
 
 class ExamTemplatePatchRequest(BaseModel):
@@ -238,6 +240,7 @@ class ExamTemplatePatchRequest(BaseModel):
     max_attempts: int | None = Field(default=None, ge=0, le=5)
     practice: bool | None = None
     open_weight: int | None = Field(default=None, ge=0, le=100)
+    draw_count: int | None = Field(default=None, ge=0, le=60)
 
 
 class ExamTemplateResponse(BaseModel):
@@ -257,6 +260,7 @@ class ExamTemplateResponse(BaseModel):
     max_attempts: int = 1
     practice: bool = False
     open_weight: int = 0
+    draw_count: int = 0
 
 
 class ExamAssignmentCreateRequest(BaseModel):

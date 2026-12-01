@@ -1384,6 +1384,8 @@ class PostgresRepository:
         # The session the student opened, beside the submission it became: an attempt's open
         # answers are keyed by the former, its responses by the latter (NULL before IN).
         self._add_column_if_not_exists(cursor, "exam_sessions", "active_session_id", "TEXT")
+        # Spec 006 SO: the open questions a session drew (JSON ids; NULL = all of the template's).
+        self._add_column_if_not_exists(cursor, "active_exam_sessions", "open_question_ids", "TEXT")
 
     def _create_exam_open_questions(self, cursor):
         """Spec 006 AB (FR-060 … FR-067): a template's open questions of two kinds — a short answer
@@ -8319,15 +8321,25 @@ class PostgresRepository:
         template_id: int | None,
         item_ids: list[str],
         expires_at: str,
+        open_question_ids: list[int] | None = None,
     ) -> None:
         conn = self.get_connection()
         try:
             with conn.cursor() as cursor:
                 cursor.execute(
                     """INSERT INTO active_exam_sessions
-                       (id, user_id, course_id, exam_template_id, item_ids, expires_at)
-                       VALUES (%s, %s, %s, %s, %s, %s)""",
-                    (session_id, user_id, course_id, template_id, json.dumps(item_ids), expires_at),
+                       (id, user_id, course_id, exam_template_id, item_ids, expires_at,
+                        open_question_ids)
+                       VALUES (%s, %s, %s, %s, %s, %s, %s)""",
+                    (
+                        session_id,
+                        user_id,
+                        course_id,
+                        template_id,
+                        json.dumps(item_ids),
+                        expires_at,
+                        None if open_question_ids is None else json.dumps(open_question_ids),
+                    ),
                 )
             conn.commit()
         except Exception:
@@ -8394,6 +8406,40 @@ class PostgresRepository:
             "open_weight": r["open_weight"],
             "draw_count": r["draw_count"],
         }
+
+    def list_template_seen(self, user_id: int, template_id: int) -> dict:
+        """Spec 006 SO (FR-076): what a student has already been given of a template — the items
+        and open questions of their sessions, and of their submissions."""
+        conn = self.get_connection()
+        try:
+            with conn.cursor(cursor_factory=RealDictCursor) as cursor:
+                cursor.execute(
+                    "SELECT item_ids, open_question_ids FROM active_exam_sessions"
+                    " WHERE user_id = %s AND exam_template_id = %s",
+                    (user_id, template_id),
+                )
+                sessions = cursor.fetchall()
+                cursor.execute(
+                    "SELECT DISTINCT item_id FROM exam_responses"
+                    " WHERE user_id = %s AND template_id = %s",
+                    (user_id, template_id),
+                )
+                answered = cursor.fetchall()
+                cursor.execute(
+                    "SELECT DISTINCT question_id FROM exam_open_answers"
+                    " WHERE user_id = %s AND template_id = %s",
+                    (user_id, template_id),
+                )
+                opened = cursor.fetchall()
+            conn.commit()
+        finally:
+            self.put_connection(conn)
+        items = {r["item_id"] for r in answered}
+        questions = {int(r["question_id"]) for r in opened}
+        for r in sessions:
+            items.update(json.loads(r["item_ids"] or "[]"))
+            questions.update(int(q) for q in json.loads(r["open_question_ids"] or "[]"))
+        return {"item_ids": sorted(items), "open_question_ids": sorted(questions)}
 
     def count_template_attempts(self, user_id: int, template_id: int) -> int:
         """Spec 006 IN (FR-069; FR-026): the attempts of a template a student used — each
@@ -8822,7 +8868,8 @@ class PostgresRepository:
         try:
             with conn.cursor(cursor_factory=RealDictCursor) as cursor:
                 cursor.execute(
-                    """SELECT id, item_ids, expires_at FROM active_exam_sessions
+                    """SELECT id, item_ids, expires_at, open_question_ids
+                       FROM active_exam_sessions
                        WHERE user_id = %s AND exam_template_id = %s AND course_id = %s
                          AND submitted_at IS NULL
                        ORDER BY started_at DESC, id DESC LIMIT 1""",
@@ -8838,6 +8885,9 @@ class PostgresRepository:
             "id": row["id"],
             "item_ids": json.loads(row["item_ids"]),
             "expires_at": str(row["expires_at"]),
+            "open_question_ids": (
+                json.loads(row["open_question_ids"]) if row["open_question_ids"] else None
+            ),
         }
 
     def get_active_exam_session(self, session_id: str, user_id: int) -> dict | None:
@@ -8846,7 +8896,7 @@ class PostgresRepository:
             with conn.cursor(cursor_factory=RealDictCursor) as cursor:
                 cursor.execute(
                     """SELECT id, course_id, exam_template_id, item_ids, expires_at,
-                              submitted_at, result_json
+                              submitted_at, result_json, open_question_ids
                        FROM active_exam_sessions WHERE id=%s AND user_id=%s""",
                     (session_id, user_id),
                 )
@@ -8861,6 +8911,9 @@ class PostgresRepository:
                     "expires_at": str(row["expires_at"]),
                     "submitted_at": row["submitted_at"],
                     "result": json.loads(row["result_json"]) if row["result_json"] else None,
+                    "open_question_ids": (
+                        json.loads(row["open_question_ids"]) if row["open_question_ids"] else None
+                    ),
                 }
         finally:
             self.put_connection(conn)

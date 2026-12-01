@@ -1231,6 +1231,8 @@ class SQLiteRepository:
         # The session the student opened, beside the submission it became: an attempt's open
         # answers are keyed by the former, its responses by the latter (NULL before IN).
         self._add_column_if_not_exists(cursor, "exam_sessions", "active_session_id", "TEXT")
+        # Spec 006 SO: the open questions a session drew (JSON ids; NULL = all of the template's).
+        self._add_column_if_not_exists(cursor, "active_exam_sessions", "open_question_ids", "TEXT")
 
     def _create_exam_open_questions(self, cursor):
         """Spec 006 AB (FR-060 … FR-067): a template's open questions of two kinds — a short answer
@@ -7076,13 +7078,23 @@ class SQLiteRepository:
         template_id: int | None,
         item_ids: list[str],
         expires_at: str,
+        open_question_ids: list[int] | None = None,
     ) -> None:
         conn = self.get_connection()
         conn.execute(
             """INSERT INTO active_exam_sessions
-               (id, user_id, course_id, exam_template_id, item_ids, expires_at)
-               VALUES (?, ?, ?, ?, ?, ?)""",
-            (session_id, user_id, course_id, template_id, json.dumps(item_ids), expires_at),
+               (id, user_id, course_id, exam_template_id, item_ids, expires_at,
+                open_question_ids)
+               VALUES (?, ?, ?, ?, ?, ?, ?)""",
+            (
+                session_id,
+                user_id,
+                course_id,
+                template_id,
+                json.dumps(item_ids),
+                expires_at,
+                None if open_question_ids is None else json.dumps(open_question_ids),
+            ),
         )
         conn.commit()
         conn.close()
@@ -7135,6 +7147,34 @@ class SQLiteRepository:
             "open_weight": r[2],
             "draw_count": r[3],
         }
+
+    def list_template_seen(self, user_id: int, template_id: int) -> dict:
+        """Spec 006 SO (FR-076): what a student has already been given of a template — the items
+        and open questions of their sessions, and of their submissions."""
+        conn = self.get_connection()
+        try:
+            sessions = conn.execute(
+                "SELECT item_ids, open_question_ids FROM active_exam_sessions"
+                " WHERE user_id = ? AND exam_template_id = ?",
+                (user_id, template_id),
+            ).fetchall()
+            answered = conn.execute(
+                "SELECT DISTINCT item_id FROM exam_responses WHERE user_id = ? AND template_id = ?",
+                (user_id, template_id),
+            ).fetchall()
+            opened = conn.execute(
+                "SELECT DISTINCT question_id FROM exam_open_answers"
+                " WHERE user_id = ? AND template_id = ?",
+                (user_id, template_id),
+            ).fetchall()
+        finally:
+            conn.close()
+        items = {r[0] for r in answered}
+        questions = {int(r[0]) for r in opened}
+        for item_ids, open_ids in sessions:
+            items.update(json.loads(item_ids or "[]"))
+            questions.update(int(q) for q in json.loads(open_ids or "[]"))
+        return {"item_ids": sorted(items), "open_question_ids": sorted(questions)}
 
     def count_template_attempts(self, user_id: int, template_id: int) -> int:
         """Spec 006 IN (FR-069; FR-026): the attempts of a template a student used — each
@@ -7481,7 +7521,7 @@ class SQLiteRepository:
         conn = self.get_connection()
         try:
             row = conn.execute(
-                """SELECT id, item_ids, expires_at FROM active_exam_sessions
+                """SELECT id, item_ids, expires_at, open_question_ids FROM active_exam_sessions
                    WHERE user_id = ? AND exam_template_id = ? AND course_id = ?
                      AND submitted_at IS NULL
                    ORDER BY started_at DESC, id DESC LIMIT 1""",
@@ -7491,13 +7531,18 @@ class SQLiteRepository:
             conn.close()
         if not row:
             return None
-        return {"id": row[0], "item_ids": json.loads(row[1]), "expires_at": str(row[2])}
+        return {
+            "id": row[0],
+            "item_ids": json.loads(row[1]),
+            "expires_at": str(row[2]),
+            "open_question_ids": json.loads(row[3]) if row[3] else None,
+        }
 
     def get_active_exam_session(self, session_id: str, user_id: int) -> dict | None:
         conn = self.get_connection()
         row = conn.execute(
             """SELECT id, course_id, exam_template_id, item_ids, expires_at,
-                      submitted_at, result_json
+                      submitted_at, result_json, open_question_ids
                FROM active_exam_sessions WHERE id=? AND user_id=?""",
             (session_id, user_id),
         ).fetchone()
@@ -7512,6 +7557,7 @@ class SQLiteRepository:
             "expires_at": str(row[4]),
             "submitted_at": row[5],
             "result": json.loads(row[6]) if row[6] else None,
+            "open_question_ids": json.loads(row[7]) if row[7] else None,
         }
 
     def complete_active_exam_session(

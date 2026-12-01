@@ -91,6 +91,7 @@ from src.application.services.student_service import NoTeacherForCourse, Student
 from src.application.services.study_report_service import StudyReportService
 from src.domain.elo.model import diagnostic_baseline
 from src.domain.exams.attempts import attempts_left, may_start, rules_or_default
+from src.domain.exams.draw import draw_items, draw_open_questions
 from src.domain.exams.open_answers import (
     AUTO,
     BLANK,
@@ -995,6 +996,12 @@ def _attempt_used(repo, user_id: int, template_id: int, course_id: str) -> bool:
     return state["running"] is None and not may_start(state["max_attempts"], state["used"])
 
 
+def _drawn_count(repo, template: dict) -> int:
+    """Spec 006 SO: how many items an attempt of the template has — its draw, or all."""
+    draw = rules_or_default(repo.get_template_rules(template["id"]))["draw_count"]
+    return draw if 0 < draw < len(template["item_ids"]) else len(template["item_ids"])
+
+
 def _attempt_fields(repo, user_id: int, template_id: int, course_id: str) -> dict:
     state = _attempt_state(repo, user_id, template_id, course_id)
     return {
@@ -1004,10 +1011,22 @@ def _attempt_fields(repo, user_id: int, template_id: int, course_id: str) -> dic
     }
 
 
+def _session_open_questions(repo, template_id: int | None, open_ids) -> list[dict]:
+    """Spec 006 SO (FR-076): the open questions of a session — those it drew, or every one of
+    the template's when it drew none (`open_ids` None)."""
+    if template_id is None:
+        return []
+    questions = repo.get_template_open_questions(template_id)
+    if open_ids is None:
+        return questions
+    drawn = set(open_ids)
+    return [q for q in questions if q["id"] in drawn]
+
+
 def _open_statements(
-    repo, template_id: int | None, session_id: str | None = None
+    repo, template_id: int | None, session_id: str | None = None, open_ids=None
 ) -> list[ExamOpenQuestion]:
-    """Spec 006 FR-061: a template's open questions as a student sees them — statement and kind,
+    """Spec 006 FR-061: a session's open questions as a student sees them — statement and kind,
     never an accepted answer or a reference; on a resume, which procedures have their photo."""
     if template_id is None:
         return []
@@ -1016,7 +1035,7 @@ def _open_statements(
         ExamOpenQuestion(
             id=q["id"], statement=q["statement"], kind=q["kind"], has_photo=q["id"] in with_photo
         )
-        for q in repo.get_template_open_questions(template_id)
+        for q in _session_open_questions(repo, template_id, open_ids)
     ]
 
 
@@ -1046,7 +1065,9 @@ def _resume_exam(repo, attempt: dict, course_id: str, template_id: int) -> ExamS
         time_limit_seconds=_seconds_left(attempt["expires_at"]),
         course_id=course_id,
         resumed=True,
-        open_questions=_open_statements(repo, template_id, attempt["id"]),
+        open_questions=_open_statements(
+            repo, template_id, attempt["id"], attempt.get("open_question_ids")
+        ),
     )
 
 
@@ -1076,7 +1097,7 @@ def list_exam_templates_for_student(
             id=t["id"],
             title=t["title"],
             course_id=t["course_id"],
-            n_questions=len(t["item_ids"]),
+            n_questions=_drawn_count(repo, t),
             time_limit_min=t["time_limit_min"],
             created_at=t["created_at"],
             window_ends_at=t.get("window_ends_at"),
@@ -1124,6 +1145,7 @@ def exam_start(request: Request, body: ExamStartRequest, user: CurrentUser, repo
     _require_enrolment(_make_service(repo), user["user_id"], body.course_id)
     # Spec 006 FR-023: sessions a day past their deadline are no longer needed.
     repo.expire_stale_exam_sessions()
+    open_ids = None  # Spec 006 SO: the open questions this attempt drew; None = all
     if body.template_id is not None:
         # FR-025, FR-026: a template started and not submitted resumes while its time lasts,
         # whatever the window says now; once its time ran out, the attempt is used.
@@ -1157,6 +1179,18 @@ def exam_start(request: Request, body: ExamStartRequest, user: CurrentUser, repo
                 status_code=status.HTTP_409_CONFLICT,
                 detail="La plantilla contiene preguntas que ya no están disponibles.",
             )
+        if state["draw_count"] > 0:
+            # Spec 006 SO (FR-074 … FR-076): this attempt draws its own test — one item per
+            # difficulty band and one open question of each kind, the unseen first.
+            rng = random.SystemRandom()
+            seen = repo.list_template_seen(user["user_id"], body.template_id)
+            drawn = set(draw_items(selected, state["draw_count"], set(seen["item_ids"]), rng))
+            selected = [it for it in selected if it["id"] in drawn]
+            open_ids = draw_open_questions(
+                repo.get_template_open_questions(body.template_id),
+                set(seen["open_question_ids"]),
+                rng,
+            )
         time_limit_seconds = template["time_limit_min"] * 60
     else:
         n = min(body.n_questions, 30)
@@ -1189,6 +1223,7 @@ def exam_start(request: Request, body: ExamStartRequest, user: CurrentUser, repo
         template_id=body.template_id,
         item_ids=[it["id"] for it in selected],
         expires_at=expires_at.isoformat(),
+        open_question_ids=open_ids,
     )
 
     return ExamStartResponse(
@@ -1197,7 +1232,7 @@ def exam_start(request: Request, body: ExamStartRequest, user: CurrentUser, repo
         n_questions=len(items),
         time_limit_seconds=time_limit_seconds,
         course_id=body.course_id,
-        open_questions=_open_statements(repo, body.template_id),
+        open_questions=_open_statements(repo, body.template_id, open_ids=open_ids),
     )
 
 
@@ -1246,12 +1281,11 @@ def exam_submit(
             detail="Las respuestas no corresponden exactamente a la sesión iniciada.",
         )
 
-    # Spec 006 FR-062, FR-063: every open question of the template gets an answer row — a short
-    # answer graded now, with no AI; a procedure pending the AI if its photo is in, else blank.
-    questions = (
-        repo.get_template_open_questions(run["template_id"])
-        if run["template_id"] is not None
-        else []
+    # Spec 006 FR-062, FR-063: every open question of the session (SO: those it drew) gets an
+    # answer row — a short answer graded now, with no AI; a procedure pending the AI if its photo
+    # is in, else blank.
+    questions = _session_open_questions(
+        repo, run["template_id"], run.get("open_question_ids")
     )
     short_ids = {q["id"] for q in questions if q["kind"] == SHORT}
     typed = {}
@@ -1389,10 +1423,8 @@ async def exam_open_photo(
         raise HTTPException(
             status_code=status.HTTP_409_CONFLICT, detail="El examen ya no recibe fotos."
         )
-    questions = (
-        await asyncio.to_thread(repo.get_template_open_questions, run["template_id"])
-        if run["template_id"] is not None
-        else []
+    questions = await asyncio.to_thread(
+        _session_open_questions, repo, run["template_id"], run.get("open_question_ids")
     )
     if not any(q["id"] == question_id and q["kind"] == PROCEDURE for q in questions):
         raise HTTPException(

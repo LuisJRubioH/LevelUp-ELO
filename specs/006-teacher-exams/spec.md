@@ -7,7 +7,7 @@
 **Status**: Approved by the owner (2026-10-19), with N1 … N11 as recommended except N10's range
 buttons, which get a use (FR-043). Written from the as-is survey
 (`docs/sdd/teacher-exams-survey.md`, LuisJRubioH/LevelUp-ELO#43), re-verified on 2026-10-19 (its
-§ 7). Delivery A pins what already holds; X1, X2, C1, P1, RV, RS, AL, AB1, AB2, AB3 and IN are implemented. RV
+§ 7). Delivery A pins what already holds; X1, X2, C1, P1, RV, RS, AL, AB1, AB2, AB3, IN and SO are implemented. RV
 (2026-10-21) fixed three findings of the 2026-10-20 review before the switch. RS (2026-11-25)
 resumes a started template instead of restarting it, ahead of the 2027 municipal olympiad, whose
 virtual phases are templates taken once. AL (2026-11-25) shows each template session its items
@@ -34,6 +34,8 @@ the student knows on a first try, without changing any rating.
 - `src/domain/exams/attempts.py` — attempts, practice tests, an attempt's weighted grade and the
   attempt that counts (IN)
 - `src/domain/exams/results.py` — a template's results per student and per item (X2, IN)
+- `src/domain/exams/draw.py` — each attempt's draw: one item per difficulty band, one open question
+  of each kind, the unseen first (SO)
 - `api/open_answer_review.py` — the AI's proposal, after the response is sent (AB2)
 - `src/infrastructure/external_api/math_procedure_review.py` — the vision call for a procedure
   photo (AB2; shared with spec 005)
@@ -70,6 +72,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **AB2** | The AI's proposal for a procedure photo: a vision model gives a level 0–3 on each of the rubric's four criteria, asked after the submission with the answer's code and never a name; no photo is 0 without a call | closed |
 | **AB3** | The teacher decides and every manual change is on record: a queue by code with the photo and the proposal, and the short answers with their automatic grade; each manual grade recorded with who, when, before, after and why; the student and the institutions see that a grade was changed by hand; results count open answers | closed |
 | **IN** | Attempts and practice tests (olympiad, December version of the project): a template allows the attempts its teacher sets (one by default, up to five, or unlimited), an attempt run out unsubmitted is used, the best grade counts with several; a practice test («simulacro») is marked as never counting; an attempt's grade weighs the open questions as the template says; a started template keeps these rules | closed |
+| **SO** | A different test per attempt (olympiad, December version): a template whose teacher sets how many items each attempt draws is a bank — an attempt takes that many items of comparable difficulty (one per difficulty band) and one open question of each kind, what the student has not seen first; a resume keeps the draw; the submission and the photos answer only what was drawn | closed |
 
 ## Clarifications
 
@@ -176,6 +179,16 @@ request that completes a delivery marks it closed and fills all its rows.
 - «Never counts» is read by the classification and the records (adjustments 9 and 11, still to
   build); IN stores the mark, shows it and leaves the attempts to the teacher (a practice test is
   usually unlimited).
+
+### Session 2026-12-01 (delivery SO)
+
+- The December version says each attempt is a different test of comparable difficulty, drawn from
+  a bank at least three times the test (user, 2026-12-01); the open questions are drawn too.
+- Comparable difficulty: the bank sorted by difficulty and cut into as many bands as items to draw,
+  one item from each band, so every attempt covers the same difficulty range; within a band and
+  among the open questions of a kind, what the student has not been given yet comes first.
+- One open question of each kind the template has (a short answer and a procedure, as the project's
+  tests have one of each). The «three times» is advice the form shows, not a refusal.
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -365,6 +378,24 @@ wanted.
 3. **US9-AS3** — **Given** a practice test with unlimited attempts, **When** a student takes it
    again and again, **Then** every start is allowed and the lists mark it as a practice test.
 
+### User Story 10 - Each attempt is a different test (Priority: P1) — SO
+
+**Why this priority**: with two attempts, the same questions twice would measure memory; the
+project draws each attempt from a bank three times the test.
+
+**Independent Test**: on both engines, a template of six items with a draw of two gives each
+attempt one easy and one hard item and one open question of each kind, the second attempt new ones.
+
+**Acceptance Scenarios**:
+
+1. **US10-AS1** — **Given** a template whose teacher set a draw, **When** a student starts it,
+   **Then** they get that many items, one from each difficulty band, and one open question of each
+   kind, and the list says how many questions the attempt has.
+2. **US10-AS2** — **Given** a submitted attempt, **When** the student starts the next, **Then** its
+   items and open questions are ones they were not given before, while the bank has them.
+3. **US10-AS3** — **Given** a running attempt, **When** the student resumes it, **Then** they get
+   the same draw, and an answer or a photo for an open question it did not draw is refused.
+
 ### Edge Cases
 
 - **A student moved to another group** keeps their first submissions; the former teacher keeps
@@ -518,6 +549,22 @@ wanted.
   its attempts, practice mark or open weight (409), as it refuses to change its items (FR-031); a
   duplicate carries them.
 
+**A different test per attempt (SO)**
+
+- **FR-074** [CHANGE]: The system shall let a teacher set how many items each attempt of a template
+  draws — 0 (every item, the default) up to the template's items — and shall refuse a larger
+  number with 422.
+- **FR-075** [CHANGE]: When a template draws N items, the system shall give each attempt N items,
+  one from each of N bands of the template's items sorted by difficulty, whose sizes differ by at
+  most one.
+- **FR-076** [CHANGE]: When a template draws, the system shall give each attempt one open question of
+  each kind the template has, prefer — for items and open questions alike — those the student was
+  not given in an earlier attempt, keep an attempt's draw on a resume, and accept answers and
+  photos only for the open questions the attempt drew.
+- **FR-077** [CHANGE]: The system shall keep the draw among a template's rules: shown to the teacher
+  and, as the attempt's number of questions, to the student; locked once a student started (409,
+  FR-073); carried by a duplicate.
+
 **Templates and results (X2)**
 
 - **FR-030** [CHANGE]: While a template has no assignment, the system shall show it to no student
@@ -628,8 +675,8 @@ spec 001 FR-024m (delivery PM). The earlier approval of a 409 was withdrawn.
 - AI providers, keys, KatIA and the teacher's AI analysis — spec 005.
 - Storage, stored images and the database mechanics — spec 002.
 - V1 beyond keeping it working until it is retired (roadmap F-10).
-- Drawing each attempt's questions from a template's bank (delivery SO), the classification by
-  institution and grade, tie-breaks and records (the olympiad's adjustments 9 to 11).
+- The classification by institution and grade, tie-breaks and records (the olympiad's
+  adjustments 9 to 11); a draw by topic or by thinking (pensamiento) inside the difficulty bands.
 
 ## Traceability *(mandatory)*
 
@@ -674,6 +721,9 @@ closes their delivery.
 | US9-AS1 | IN | `tests/integration/test_spec006_in_attempts.py::test_spec006_in_a_template_allows_the_attempts_its_teacher_set`<br>`frontend/e2e/spec006-in-attempts.spec.ts › el estudiante ve los intentos que le quedan y los simulacros` |
 | US9-AS2 | IN | `tests/integration/test_spec006_in_attempts.py::test_spec006_in_the_best_weighted_attempt_counts` |
 | US9-AS3 | IN | `tests/integration/test_spec006_in_attempts.py::test_spec006_in_a_practice_test_is_taken_as_often_as_wanted`<br>`frontend/e2e/spec006-in-attempts.spec.ts › el estudiante ve los intentos que le quedan y los simulacros` |
+| US10-AS1 | SO | `tests/integration/test_spec006_so_draw.py::test_spec006_so_an_attempt_draws_one_item_per_band_and_one_open_question_per_kind` |
+| US10-AS2 | SO | `tests/integration/test_spec006_so_draw.py::test_spec006_so_the_next_attempt_draws_what_was_not_seen` |
+| US10-AS3 | SO | `tests/integration/test_spec006_so_draw.py::test_spec006_so_a_resume_keeps_the_draw_and_answers_only_it` |
 | FR-001 | A | `tests/api/test_student.py::TestExamMode::test_exam_start`<br>`tests/api/test_spec001_answer_pins.py::test_spec001_no_response_carries_the_correct_option` |
 | FR-002 | A | `tests/api/test_student.py::TestExamMode::test_exam_submit_empty` |
 | FR-003 | A | `tests/integration/test_exam_submit_deadline.py::test_a_submission_just_after_the_limit_is_graded`<br>`tests/integration/test_exam_submit_deadline.py::test_a_submission_long_after_the_limit_is_refused`<br>`frontend/e2e/exam-deadline.spec.ts › se envía al vencer el tiempo aunque el navegador haya frenado el temporizador`<br>`frontend/e2e/exam-deadline.spec.ts › un rechazo del servidor no se reintenta y muestra su motivo` |
@@ -723,3 +773,7 @@ closes their delivery.
 | FR-071 | IN | `tests/integration/test_spec006_in_attempts.py::test_spec006_in_a_practice_test_is_taken_as_often_as_wanted`<br>`frontend/e2e/spec006-in-attempts.spec.ts › el estudiante ve los intentos que le quedan y los simulacros` |
 | FR-072 | IN | `tests/integration/test_spec006_in_attempts.py::test_spec006_in_the_best_weighted_attempt_counts`<br>`tests/integration/test_spec006_in_attempts.py::test_spec006_in_rules_outside_their_range_are_refused`<br>`tests/unit/domain/test_spec006_attempts.py::test_spec006_in_an_attempt_grade_weighs_the_open_part`<br>`tests/unit/domain/test_spec006_attempts.py::test_spec006_in_an_ungraded_procedure_makes_the_grade_pending`<br>`frontend/e2e/spec006-in-attempts.spec.ts › el docente fija los intentos y el peso de las abiertas` |
 | FR-073 | IN | `tests/integration/test_spec006_in_attempts.py::test_spec006_in_a_started_template_keeps_its_rules` |
+| FR-074 | SO | `tests/integration/test_spec006_so_draw.py::test_spec006_so_without_a_draw_every_item_and_open_question`<br>`tests/integration/test_spec006_so_draw.py::test_spec006_so_the_draw_is_a_rule_of_the_template`<br>`tests/unit/domain/test_spec006_draw.py::test_spec006_so_no_draw_keeps_every_item`<br>`frontend/e2e/spec006-so-draw.spec.ts › el docente fija cuántas preguntas sortea cada intento` |
+| FR-075 | SO | `tests/integration/test_spec006_so_draw.py::test_spec006_so_an_attempt_draws_one_item_per_band_and_one_open_question_per_kind`<br>`tests/unit/domain/test_spec006_draw.py::test_spec006_so_bands_cut_the_bank_by_difficulty`<br>`tests/unit/domain/test_spec006_draw.py::test_spec006_so_an_attempt_takes_one_item_per_band` |
+| FR-076 | SO | `tests/integration/test_spec006_so_draw.py::test_spec006_so_the_next_attempt_draws_what_was_not_seen`<br>`tests/integration/test_spec006_so_draw.py::test_spec006_so_a_resume_keeps_the_draw_and_answers_only_it`<br>`tests/unit/domain/test_spec006_draw.py::test_spec006_so_the_unseen_come_first`<br>`tests/unit/domain/test_spec006_draw.py::test_spec006_so_one_open_question_of_each_kind` |
+| FR-077 | SO | `tests/integration/test_spec006_so_draw.py::test_spec006_so_the_draw_is_a_rule_of_the_template`<br>`frontend/e2e/spec006-so-draw.spec.ts › el docente fija cuántas preguntas sortea cada intento` |

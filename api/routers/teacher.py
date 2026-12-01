@@ -63,6 +63,7 @@ from src.domain.exams.open_answers import (
     valid_reason,
 )
 from src.domain.exams.attempts import attempt_grade, counted_attempt, rules_or_default
+from src.domain.exams.draw import valid_draw
 from src.domain.exams.results import template_results
 from src.domain.invitations import format_token
 from src.domain.learning.prealgebra import lesson_course, path_record
@@ -680,7 +681,10 @@ def _template_to_response(t: dict, repo=None) -> ExamTemplateResponse:
 def _rules_out(repo, template_id: int) -> dict:
     """Spec 006 IN: the template's attempts, practice mark and open weight."""
     rules = rules_or_default(repo.get_template_rules(template_id) if repo else None)
-    return {k: rules[k] for k in ("max_attempts", "practice", "open_weight")}
+    return {k: rules[k] for k in ("max_attempts", "practice", "open_weight", "draw_count")}
+
+
+_DRAW_TOO_LARGE = "No se pueden sortear más preguntas de las que tiene la plantilla."
 
 
 def _open_questions(questions) -> list[dict]:
@@ -741,6 +745,8 @@ def create_exam_template(body: ExamTemplateCreateRequest, user: CurrentUser, rep
             status_code=status.HTTP_400_BAD_REQUEST,
             detail=f"Items no encontrados en el curso: {invalid[:5]}",
         )
+    if not valid_draw(body.draw_count, len(body.item_ids)):
+        raise HTTPException(status_code=422, detail=_DRAW_TOO_LARGE)
     template_id = repo.create_exam_template(
         teacher_id=user["user_id"],
         course_id=body.course_id,
@@ -750,9 +756,9 @@ def create_exam_template(body: ExamTemplateCreateRequest, user: CurrentUser, rep
     )
     if body.open_questions:
         repo.set_template_open_questions(template_id, _open_questions(body.open_questions))
-    # Spec 006 IN (FR-068, FR-071, FR-072).
+    # Spec 006 IN (FR-068, FR-071, FR-072), SO (FR-074).
     repo.set_template_rules(
-        template_id, body.max_attempts, body.practice, body.open_weight, draw_count=0
+        template_id, body.max_attempts, body.practice, body.open_weight, body.draw_count
     )
     created = repo.get_exam_template(template_id)
     return _template_to_response(created, repo)
@@ -805,10 +811,14 @@ def update_exam_template(
                 ("max_attempts", body.max_attempts),
                 ("practice", body.practice),
                 ("open_weight", body.open_weight),
+                ("draw_count", body.draw_count),
             )
             if v is not None
         },
     }
+    item_count = len(body.item_ids if body.item_ids is not None else template["item_ids"])
+    if not valid_draw(new_rules["draw_count"], item_count):
+        raise HTTPException(status_code=422, detail=_DRAW_TOO_LARGE)
     if new_rules != stored_rules and repo.template_has_sessions(template_id):
         raise HTTPException(status_code=status.HTTP_409_CONFLICT, detail=_RULES_LOCKED)
     repo.update_exam_template(

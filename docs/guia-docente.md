@@ -161,6 +161,13 @@ para las actas. El **peso de las preguntas abiertas** dice cuánto pesan en la n
 en la final de la olimpiada); la opción múltiple pesa el resto. Cuando alguien empieza
 el examen, estas reglas ya no cambian: duplica la plantilla para cambiarlas.
 
+**Una prueba distinta en cada intento.** En «Preguntas de opción múltiple por intento»
+escribe cuántas preguntas toma cada intento (0 = todas las seleccionadas). La plantilla
+pasa a ser un banco: cada intento sortea ese número con dificultad comparable (una de
+cada franja de dificultad) y una pregunta abierta de cada tipo, y prefiere las que el
+estudiante no ha visto. Selecciona al menos el triple de preguntas para que dos intentos
+no se parezcan.
+
 **Materias de Olimpiada.** Para la Olimpiada Municipal hay una materia por grado,
 «Olimpiada 6.°» … «Olimpiada 11.°», en el bloque Semillero: solo la ven los
 estudiantes de Semillero de ese grado. Su banco mezcla el Semillero del grado y
