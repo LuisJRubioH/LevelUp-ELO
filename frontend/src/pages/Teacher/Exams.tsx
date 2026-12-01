@@ -225,6 +225,8 @@ export function TeacherExams() {
   const [formAttempts, setFormAttempts] = useState(1);
   const [formPractice, setFormPractice] = useState(false);
   const [formWeight, setFormWeight] = useState(0);
+  // Spec 006 SO: items each attempt draws from the template (0 = every item).
+  const [formDraw, setFormDraw] = useState(0);
   const [formItemIds, setFormItemIds] = useState<string[]>([]);
   // Spec 006 FR-060: open questions, each with the reference solution the AI grades against.
   const [formOpen, setFormOpen] = useState<OpenQuestionInput[]>([]);
@@ -304,6 +306,7 @@ export function TeacherExams() {
     setFormAttempts(1);
     setFormPractice(false);
     setFormWeight(0);
+    setFormDraw(0);
     setFormItemIds([]);
     setFormOpen([]);
     setFilterTopic("");
@@ -318,6 +321,7 @@ export function TeacherExams() {
     setFormAttempts(tpl.max_attempts ?? 1);
     setFormPractice(tpl.practice ?? false);
     setFormWeight(tpl.open_weight ?? 0);
+    setFormDraw(tpl.draw_count ?? 0);
     setFormItemIds(tpl.item_ids);
     setFormOpen(
       (tpl.open_questions ?? []).map((q) => ({
@@ -431,6 +435,10 @@ export function TeacherExams() {
       setError("Cada pregunta abierta necesita su enunciado.");
       return;
     }
+    if (formDraw > formItemIds.length) {
+      setError("No se pueden sortear más preguntas de las que tiene la plantilla.");
+      return;
+    }
     if (formOpen.some((q) => q.kind === "short" && q.accepted_answers.every((a) => !a.trim()))) {
       setError("Cada pregunta de respuesta corta necesita al menos una respuesta aceptada.");
       return;
@@ -447,6 +455,7 @@ export function TeacherExams() {
           max_attempts: formAttempts,
           practice: formPractice,
           open_weight: formWeight,
+          draw_count: formDraw,
         });
       } else {
         await teacherApi.createExamTemplate({
@@ -458,6 +467,7 @@ export function TeacherExams() {
           max_attempts: formAttempts,
           practice: formPractice,
           open_weight: formWeight,
+          draw_count: formDraw,
         });
       }
       const updated = await teacherApi.examTemplates(filterCourse);
@@ -542,7 +552,9 @@ export function TeacherExams() {
                   </h3>
                   <div className="ex-meta">
                     <span>
-                      {tpl.item_ids.length} {tpl.item_ids.length === 1 ? "pregunta" : "preguntas"}
+                      {(tpl.draw_count ?? 0) > 0
+                        ? `Sortea ${tpl.draw_count} de ${tpl.item_ids.length} preguntas`
+                        : `${tpl.item_ids.length} ${tpl.item_ids.length === 1 ? "pregunta" : "preguntas"}`}
                     </span>
                     <i />
                     <span>{tpl.time_limit_min} min</span>
@@ -666,6 +678,24 @@ export function TeacherExams() {
                   style={{ width: "100%", accentColor: "var(--accent)" }}
                 />
               </label>
+              <label className="gm-field">
+                <span>Preguntas de opción múltiple por intento (0 = todas las seleccionadas)</span>
+                <input
+                  type="number"
+                  min={0}
+                  max={formItemIds.length || 60}
+                  value={formDraw}
+                  onChange={(e) => setFormDraw(Math.max(0, Number(e.target.value) || 0))}
+                />
+              </label>
+              {formDraw > 0 && (
+                <p className="ex-open-hint">
+                  Cada intento sortea {formDraw} de las {formItemIds.length} preguntas
+                  seleccionadas, con dificultad comparable, y una pregunta abierta de cada tipo.
+                  {formItemIds.length < formDraw * 3 &&
+                    ` Para que dos intentos no se parezcan, selecciona al menos ${formDraw * 3}.`}
+                </p>
+              )}
               <p className="ex-open-hint">
                 La opción múltiple pesa el resto. Dentro de las abiertas, cada pregunta pesa igual.
                 Una vez que alguien empieza el examen, esto ya no cambia.

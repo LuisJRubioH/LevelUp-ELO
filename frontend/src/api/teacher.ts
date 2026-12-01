@@ -534,6 +534,7 @@ export const teacherApi = {
     max_attempts?: number;
     practice?: boolean;
     open_weight?: number;
+    draw_count?: number;
   }) => api.post<ExamTemplate>("/api/teacher/exam-templates", input),
 
   updateExamTemplate: (
@@ -546,6 +547,7 @@ export const teacherApi = {
       max_attempts?: number;
       practice?: boolean;
       open_weight?: number;
+      draw_count?: number;
     },
   ) => api.patch<ExamTemplate>(`/api/teacher/exam-templates/${id}`, patch),
 
@@ -658,6 +660,8 @@ export interface ExamTemplate {
   max_attempts?: number;
   practice?: boolean;
   open_weight?: number;
+  /** Spec 006 SO: multiple-choice items each attempt draws from the template (0 = all). */
+  draw_count?: number;
 }
 
 export interface OpenQuestionInput {
