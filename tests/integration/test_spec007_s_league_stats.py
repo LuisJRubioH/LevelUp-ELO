@@ -185,7 +185,15 @@ def test_spec007_the_export_has_a_league_sheet(repo, client):
 
     book = _workbook(repo, client, teacher)
 
-    assert book.sheetnames == ["Intentos", "Matrículas", "Procedimientos", "KatIA", "Liga"]
+    # Spec 006 FR-067 appends «Abiertas» after «Liga»; the earlier sheets keep their place.
+    assert book.sheetnames == [
+        "Intentos",
+        "Matrículas",
+        "Procedimientos",
+        "KatIA",
+        "Liga",
+        "Abiertas",
+    ]
     intentos = [c.value for c in book["Intentos"][1]]
     assert intentos == list(repo.export_teacher_student_data(teacher)[0].keys())
     liga = [[c.value for c in row] for row in book["Liga"].iter_rows()]

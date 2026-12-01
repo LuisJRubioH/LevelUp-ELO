@@ -100,6 +100,14 @@ test("el libro trae la hoja Liga (spec 007 FR-070)", async ({ page }) => {
   await page.goto("/teacher/export");
   await page.getByRole("button", { name: /Excel/ }).click();
 
-  await expect(page.locator(".xp-sheet")).toHaveText(["Intentos", "Matrículas", "Procedimientos", "KatIA", "Liga"]);
-  await expect(page.getByText("Un archivo Excel con 5 hojas de datos.")).toBeVisible();
+  // Spec 006 FR-067 appends «Abiertas» after «Liga».
+  await expect(page.locator(".xp-sheet")).toHaveText([
+    "Intentos",
+    "Matrículas",
+    "Procedimientos",
+    "KatIA",
+    "Liga",
+    "Abiertas",
+  ]);
+  await expect(page.getByText("Un archivo Excel con 6 hojas de datos.")).toBeVisible();
 });
