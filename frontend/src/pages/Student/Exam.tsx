@@ -610,6 +610,10 @@ export function Exam() {
   const [uploading, setUploading] = useState<number | null>(null);
   const [photoError, setPhotoError] = useState<string | null>(null);
   const [openResults, setOpenResults] = useState<{ question_id: number; correct: boolean }[]>([]);
+  // Spec 006 GU: whether the last mark reached the server ("saved"), is on its way, or stayed on
+  // this device only ("offline"); the draft keeps it either way.
+  const [saveState, setSaveState] = useState<"idle" | "saving" | "saved" | "offline">("idle");
+  const textTimers = useRef<Record<string, ReturnType<typeof setTimeout>>>({});
 
   const itemStartTime = useRef<number>(Date.now());
   const itemTimes = useRef<Record<string, number>>({});
@@ -632,6 +636,7 @@ export function Exam() {
       setSubmitError(null);
       setSubmitAttempt(0);
       setResumed(false);
+      setSaveState("idle");
       setOpenQuestions([]);
       setOpenAnswers({});
       setOpenPending(0);
@@ -682,6 +687,8 @@ export function Exam() {
         course_id: string;
         resumed?: boolean;
         open_questions?: OpenQuestion[];
+        saved_answers?: Record<string, string>;
+        saved_open_answers?: Record<string, string>;
       }>("/api/student/exam/start", {
         course_id: courseId,
         n_questions: nQuestions,
@@ -692,12 +699,13 @@ export function Exam() {
         if (data.resumed) {
           // The answers chosen on this device before it left come back; on another device the
           // student starts the same items with the time left (spec 006 FR-025).
+          // Spec 006 GU (FR-080): what the server saved comes back on any device; what this
+          // device still holds for the same session is newer and wins.
           const draft = readDraft();
-          if (draft && draft.sessionId === data.session_id) {
-            setAnswers(draft.answers);
-            setOpenAnswers(draft.openAnswers ?? {});
-            itemTimes.current = { ...draft.itemTimes };
-          }
+          const local = draft && draft.sessionId === data.session_id ? draft : null;
+          setAnswers({ ...(data.saved_answers ?? {}), ...(local?.answers ?? {}) });
+          setOpenAnswers({ ...(data.saved_open_answers ?? {}), ...(local?.openAnswers ?? {}) });
+          if (local) itemTimes.current = { ...local.itemTimes };
         }
         setOpenQuestions(data.open_questions ?? []);
         // The server knows which photos are in, whatever device sent them (FR-061).
@@ -885,8 +893,30 @@ export function Exam() {
     [currentIdx, items]
   );
 
+  // Spec 006 GU (FR-078): each mark leaves for the server at once; a failure leaves it in the
+  // draft on this device, and the submission carries every answer anyway.
+  const persist = (request: Promise<unknown>) => {
+    setSaveState("saving");
+    request.then(
+      () => setSaveState("saved"),
+      () => setSaveState("offline"),
+    );
+  };
+
   const selectAnswer = (itemId: string, option: string) => {
     setAnswers((prev) => ({ ...prev, [itemId]: option }));
+    if (sessionId) persist(studentApi.saveExamAnswer(sessionId, itemId, option));
+  };
+
+  // Spec 006 GU (FR-079): the short answer is saved once the student stops typing for a moment.
+  const typeShortAnswer = (questionId: number, text: string) => {
+    setOpenAnswers((prev) => ({ ...prev, [questionId]: text }));
+    if (!sessionId) return;
+    clearTimeout(textTimers.current[questionId]);
+    textTimers.current[questionId] = setTimeout(
+      () => persist(studentApi.saveExamOpenAnswer(sessionId, questionId, text)),
+      700,
+    );
   };
 
   // ── Derivados ──────────────────────────────────────────────────────────────
@@ -1148,6 +1178,25 @@ export function Exam() {
         </div>
       )}
 
+      {saveState !== "idle" && (
+        <div
+          role="status"
+          aria-live="polite"
+          className={[
+            "px-4 md:px-6 py-1 text-[11px] shrink-0 text-right",
+            saveState === "offline" ? "text-amber-300" : "text-slate-500",
+          ].join(" ")}
+        >
+          {t(
+            saveState === "saved"
+              ? "exam.savedOnServer"
+              : saveState === "saving"
+                ? "exam.savingAnswer"
+                : "exam.savedOnDevice",
+          )}
+        </div>
+      )}
+
       {/* Header con timer */}
       <div className="flex items-center justify-between px-4 md:px-6 py-3 border-b border-slate-700 bg-slate-800/80 backdrop-blur-sm shrink-0">
         <div className="min-w-0">
@@ -1330,9 +1379,7 @@ export function Exam() {
                         autoComplete="off"
                         value={openAnswers[currentOpen.id] ?? ""}
                         maxLength={SHORT_MAX}
-                        onChange={(e) =>
-                          setOpenAnswers((prev) => ({ ...prev, [currentOpen.id]: e.target.value }))
-                        }
+                        onChange={(e) => typeShortAnswer(currentOpen.id, e.target.value)}
                         placeholder={t("exam.shortPlaceholder")}
                         className="w-full rounded-xl border border-slate-600 bg-slate-800/60 text-slate-200 text-base px-4 py-3 focus:border-violet-500 focus:outline-none"
                       />

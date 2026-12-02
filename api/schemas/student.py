@@ -287,6 +287,26 @@ class ExamStartResponse(BaseModel):
     # Spec 006 FR-025: true when the start resumed a session the student had already begun.
     resumed: bool = False
     open_questions: list[ExamOpenQuestion] = []
+    # Spec 006 GU (FR-080): on a resume, the answers the server saved as they were marked — the
+    # option per item and the text per short open question (keyed by its id).
+    saved_answers: dict[str, str] = {}
+    saved_open_answers: dict[str, str] = {}
+
+
+class ExamSavedAnswerRequest(BaseModel):
+    """Spec 006 GU (FR-078): the option a student just marked for an item, or None to clear it."""
+
+    session_id: str = Field(..., min_length=1, max_length=64)
+    item_id: str = Field(..., min_length=1, max_length=200)
+    selected_option: str | None = Field(default=None, max_length=4000)
+
+
+class ExamSavedOpenRequest(BaseModel):
+    """Spec 006 GU (FR-079): the text typed so far for a short open question."""
+
+    session_id: str = Field(..., min_length=1, max_length=64)
+    question_id: int
+    text: str = Field(default="", max_length=200)
 
 
 class ExamAnswerItem(BaseModel):

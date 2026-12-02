@@ -7,7 +7,7 @@
 **Status**: Approved by the owner (2026-10-19), with N1 … N11 as recommended except N10's range
 buttons, which get a use (FR-043). Written from the as-is survey
 (`docs/sdd/teacher-exams-survey.md`, LuisJRubioH/LevelUp-ELO#43), re-verified on 2026-10-19 (its
-§ 7). Delivery A pins what already holds; X1, X2, C1, P1, RV, RS, AL, AB1, AB2, AB3, IN and SO are implemented. RV
+§ 7). Delivery A pins what already holds; X1, X2, C1, P1, RV, RS, AL, AB1, AB2, AB3, IN, SO and GU are implemented. RV
 (2026-10-21) fixed three findings of the 2026-10-20 review before the switch. RS (2026-11-25)
 resumes a started template instead of restarting it, ahead of the 2027 municipal olympiad, whose
 virtual phases are templates taken once. AL (2026-11-25) shows each template session its items
@@ -73,6 +73,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **AB3** | The teacher decides and every manual change is on record: a queue by code with the photo and the proposal, and the short answers with their automatic grade; each manual grade recorded with who, when, before, after and why; the student and the institutions see that a grade was changed by hand; results count open answers | closed |
 | **IN** | Attempts and practice tests (olympiad, December version of the project): a template allows the attempts its teacher sets (one by default, up to five, or unlimited), an attempt run out unsubmitted is used, the best grade counts with several; a practice test («simulacro») is marked as never counting; an attempt's grade weighs the open questions as the template says; a started template keeps these rules | closed |
 | **SO** | A different test per attempt (olympiad, December version): a template whose teacher sets how many items each attempt draws is a bank — an attempt takes that many items of comparable difficulty (one per difficulty band) and one open question of each kind, what the student has not seen first; a resume keeps the draw; the submission and the photos answer only what was drawn | closed |
+| **GU** | Each answer saved as it is marked (olympiad, December version: the final on the finalists' phones, its live board): the option marked for an item and the text typed for a short open question reach the server at once; a resume on any device gets them back; only the student's own running session, its items, their options and its short questions are accepted | closed |
 
 ## Clarifications
 
@@ -189,6 +190,19 @@ request that completes a delivery marks it closed and fills all its rows.
   among the open questions of a kind, what the student has not been given yet comes first.
 - One open question of each kind the template has (a short answer and a procedure, as the project's
   tests have one of each). The «three times» is advice the form shows, not a refusal.
+
+### Session 2026-12-02 (delivery GU)
+
+- The December version takes the final in Oulad on each finalist's phone and shows a live board of
+  the multiple choice's right answers per finalist (adjustment 14); both need the answers on the
+  server while the test runs, not only at its submission (user, 2026-12-02: «guardar cada respuesta
+  al marcarla»). Today they stay in the browser until then, so a resume on another device starts
+  with nothing marked.
+- What is saved: the option per item (changed or cleared as the student does) and the text per
+  short open question, sent once typing pauses. A procedure is its photo, already saved (AB1).
+- The submission still carries every answer and grades as before; the saved answers serve the
+  resume and, later, the board. Grading a session whose time ran out unsubmitted from its saved
+  answers is not decided: FR-026 keeps it as a used attempt with no grade.
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -396,6 +410,25 @@ attempt one easy and one hard item and one open question of each kind, the secon
 3. **US10-AS3** — **Given** a running attempt, **When** the student resumes it, **Then** they get
    the same draw, and an answer or a photo for an open question it did not draw is refused.
 
+### User Story 11 - What I mark is saved as I go (Priority: P1) — GU
+
+**Why this priority**: at the final a phone can die or lose its connection; the board shows the
+answers as they come; neither works if answers live only in the browser until the end.
+
+**Independent Test**: on both engines, a student marks, changes and clears options and types a
+short answer; a resume with nothing kept locally gets them back; marks outside the session, after
+the submission or past the time are refused.
+
+**Acceptance Scenarios**:
+
+1. **US11-AS1** — **Given** a running exam, **When** the student marks an option, **Then** it is
+   saved on the server at once, and the screen says so — or that it stayed on the device when the
+   server cannot be reached.
+2. **US11-AS2** — **Given** answers saved on the server, **When** the student resumes the exam on
+   another device, **Then** those answers come back marked.
+3. **US11-AS3** — **Given** a submitted exam, or one whose time and grace are over, **When** a mark
+   arrives, **Then** it is refused with 409.
+
 ### Edge Cases
 
 - **A student moved to another group** keeps their first submissions; the former teacher keeps
@@ -565,6 +598,20 @@ attempt one easy and one hard item and one open question of each kind, the secon
   and, as the attempt's number of questions, to the student; locked once a student started (409,
   FR-073); carried by a duplicate.
 
+**Each answer saved as it is marked (GU)**
+
+- **FR-078** [CHANGE]: When a student marks, changes or clears the option of an item in their
+  running exam, the system shall save it on the server at once, keeping one option per item.
+- **FR-079** [CHANGE]: When a student types the answer to a short open question of their running
+  exam, the system shall save the text (up to 200 characters) on the server once typing pauses.
+- **FR-080** [CHANGE]: When a student resumes an exam (FR-025), the system shall return the saved
+  options and short answers, and the screen shall show them marked, what the device still holds
+  for the same session taking precedence.
+- **FR-081** [CHANGE]: The system shall accept a saved answer only for the student's own session,
+  not submitted and within its time and grace (else 409), and only for one of its items and that
+  item's options, or one of its short open questions (else 400); another student's session is
+  404.
+
 **Templates and results (X2)**
 
 - **FR-030** [CHANGE]: While a template has no assignment, the system shall show it to no student
@@ -677,6 +724,8 @@ spec 001 FR-024m (delivery PM). The earlier approval of a 409 was withdrawn.
 - V1 beyond keeping it working until it is retired (roadmap F-10).
 - The classification by institution and grade, tie-breaks and records (the olympiad's
   adjustments 9 to 11); a draw by topic or by thinking (pensamiento) inside the difficulty bands.
+- The final's live board (adjustment 14), which will read the saved answers, and grading a session
+  run out unsubmitted from them.
 
 ## Traceability *(mandatory)*
 
@@ -724,6 +773,9 @@ closes their delivery.
 | US10-AS1 | SO | `tests/integration/test_spec006_so_draw.py::test_spec006_so_an_attempt_draws_one_item_per_band_and_one_open_question_per_kind` |
 | US10-AS2 | SO | `tests/integration/test_spec006_so_draw.py::test_spec006_so_the_next_attempt_draws_what_was_not_seen` |
 | US10-AS3 | SO | `tests/integration/test_spec006_so_draw.py::test_spec006_so_a_resume_keeps_the_draw_and_answers_only_it` |
+| US11-AS1 | GU | `tests/integration/test_spec006_gu_saved.py::test_spec006_gu_each_mark_is_saved_and_comes_back_on_a_resume`<br>`frontend/e2e/spec006-gu-saved.spec.ts › marcar una opción la envía al servidor y lo dice`<br>`frontend/e2e/spec006-gu-saved.spec.ts › sin conexión, la respuesta sigue en este dispositivo y lo dice` |
+| US11-AS2 | GU | `tests/integration/test_spec006_gu_saved.py::test_spec006_gu_each_mark_is_saved_and_comes_back_on_a_resume`<br>`frontend/e2e/spec006-gu-saved.spec.ts › en otro dispositivo vuelven las respuestas que guardó el servidor` |
+| US11-AS3 | GU | `tests/integration/test_spec006_gu_saved.py::test_spec006_gu_a_submitted_or_ran_out_session_takes_no_more` |
 | FR-001 | A | `tests/api/test_student.py::TestExamMode::test_exam_start`<br>`tests/api/test_spec001_answer_pins.py::test_spec001_no_response_carries_the_correct_option` |
 | FR-002 | A | `tests/api/test_student.py::TestExamMode::test_exam_submit_empty` |
 | FR-003 | A | `tests/integration/test_exam_submit_deadline.py::test_a_submission_just_after_the_limit_is_graded`<br>`tests/integration/test_exam_submit_deadline.py::test_a_submission_long_after_the_limit_is_refused`<br>`frontend/e2e/exam-deadline.spec.ts › se envía al vencer el tiempo aunque el navegador haya frenado el temporizador`<br>`frontend/e2e/exam-deadline.spec.ts › un rechazo del servidor no se reintenta y muestra su motivo` |
@@ -777,3 +829,7 @@ closes their delivery.
 | FR-075 | SO | `tests/integration/test_spec006_so_draw.py::test_spec006_so_an_attempt_draws_one_item_per_band_and_one_open_question_per_kind`<br>`tests/unit/domain/test_spec006_draw.py::test_spec006_so_bands_cut_the_bank_by_difficulty`<br>`tests/unit/domain/test_spec006_draw.py::test_spec006_so_an_attempt_takes_one_item_per_band` |
 | FR-076 | SO | `tests/integration/test_spec006_so_draw.py::test_spec006_so_the_next_attempt_draws_what_was_not_seen`<br>`tests/integration/test_spec006_so_draw.py::test_spec006_so_a_resume_keeps_the_draw_and_answers_only_it`<br>`tests/unit/domain/test_spec006_draw.py::test_spec006_so_the_unseen_come_first`<br>`tests/unit/domain/test_spec006_draw.py::test_spec006_so_one_open_question_of_each_kind` |
 | FR-077 | SO | `tests/integration/test_spec006_so_draw.py::test_spec006_so_the_draw_is_a_rule_of_the_template`<br>`frontend/e2e/spec006-so-draw.spec.ts › el docente fija cuántas preguntas sortea cada intento` |
+| FR-078 | GU | `tests/integration/test_spec006_gu_saved.py::test_spec006_gu_each_mark_is_saved_and_comes_back_on_a_resume`<br>`frontend/e2e/spec006-gu-saved.spec.ts › marcar una opción la envía al servidor y lo dice` |
+| FR-079 | GU | `tests/integration/test_spec006_gu_saved.py::test_spec006_gu_a_short_answer_is_saved_as_typed` |
+| FR-080 | GU | `tests/integration/test_spec006_gu_saved.py::test_spec006_gu_each_mark_is_saved_and_comes_back_on_a_resume`<br>`tests/integration/test_spec006_gu_saved.py::test_spec006_gu_a_short_answer_is_saved_as_typed`<br>`frontend/e2e/spec006-gu-saved.spec.ts › en otro dispositivo vuelven las respuestas que guardó el servidor` |
+| FR-081 | GU | `tests/integration/test_spec006_gu_saved.py::test_spec006_gu_only_the_sessions_items_and_options`<br>`tests/integration/test_spec006_gu_saved.py::test_spec006_gu_a_submitted_or_ran_out_session_takes_no_more`<br>`tests/integration/test_spec006_gu_saved.py::test_spec006_gu_a_short_answer_is_saved_as_typed` |

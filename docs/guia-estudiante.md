@@ -223,6 +223,12 @@ foto clara; la califica una docente. En la pantalla de Exámenes, **Tus pregunta
 abiertas** te muestra cómo quedó cada una y, si una docente cambió una calificación
 a mano, cuándo y por qué.
 
+**Tus respuestas se guardan al marcarlas.** Cada opción que eliges llega al servidor
+en ese momento (arriba dice «Respuestas guardadas»). Si se te apaga el celular, entra
+desde otro dispositivo: el examen sigue con el tiempo que te queda y con lo que ya
+marcaste. Si no hay conexión, la pantalla lo dice y tus respuestas se quedan en el
+dispositivo hasta que envíes.
+
 **Si se te cae internet al enviar, no pierdes el intento.** Se guarda un borrador
 en tu navegador y hay un botón de «Reintentar enviar». No cierres la pestaña.
 

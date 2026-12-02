@@ -689,6 +689,13 @@ export const studentApi = {
 
   examPending: () => api.get<PendingExam[]>("/api/student/exam/pending"),
 
+  /** Spec 006 GU (FR-078, FR-079): each mark and each short answer saved as the student goes. */
+  saveExamAnswer: (session_id: string, item_id: string, selected_option: string | null) =>
+    api.put<void>("/api/student/exam/saved-answer", { session_id, item_id, selected_option }),
+
+  saveExamOpenAnswer: (session_id: string, question_id: number, text: string) =>
+    api.put<void>("/api/student/exam/saved-open-answer", { session_id, question_id, text }),
+
   examOpenResults: () => api.get<OpenResultTemplate[]>("/api/student/exam/open-results"),
 
   activity: (days = 70) =>

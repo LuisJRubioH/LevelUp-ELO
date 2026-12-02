@@ -193,6 +193,14 @@ export async function mockStudentApi(page: Page) {
     await route.fulfill({ status: 200, contentType: "application/json", body: "[]" });
   });
 
+  // Spec 006 GU: every mark and short answer is saved as the student goes; accepted by default.
+  await page.route("**/api/student/exam/saved-answer", async (route) => {
+    await route.fulfill({ status: 204, body: "" });
+  });
+  await page.route("**/api/student/exam/saved-open-answer", async (route) => {
+    await route.fulfill({ status: 204, body: "" });
+  });
+
   // Spec 006 FR-066: the exam screen lists the student's graded open answers; none by default.
   await page.route("**/api/student/exam/open-results", async (route) => {
     await route.fulfill({ status: 200, contentType: "application/json", body: "[]" });

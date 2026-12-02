@@ -1364,6 +1364,34 @@ class PostgresRepository:
         self._add_item_reserved(cursor)
         self._create_exam_open_questions(cursor)
         self._add_exam_attempts(cursor)
+        self._add_exam_saved_answers(cursor)
+
+    def _add_exam_saved_answers(self, cursor):
+        """Spec 006 GU (FR-078 … FR-081): every answer a student marks in an exam session, saved
+        as they mark it — the option per item and the text per short open question — so a resume on
+        any device gets them back and the final's board can read them."""
+        cursor.execute(
+            """
+            CREATE TABLE IF NOT EXISTS exam_saved_answers (
+                session_id TEXT NOT NULL,
+                item_id TEXT NOT NULL,
+                selected_option TEXT NOT NULL,
+                saved_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+                PRIMARY KEY (session_id, item_id)
+            )
+            """
+        )
+        cursor.execute(
+            """
+            CREATE TABLE IF NOT EXISTS exam_saved_open_texts (
+                session_id TEXT NOT NULL,
+                question_id INTEGER NOT NULL,
+                answer_text TEXT NOT NULL,
+                saved_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+                PRIMARY KEY (session_id, question_id)
+            )
+            """
+        )
 
     def _add_exam_attempts(self, cursor):
         """Spec 006 IN (FR-068 … FR-073): a template's rules — how many attempts it allows (0 =
@@ -8587,6 +8615,76 @@ class PostgresRepository:
             raise
         finally:
             self.put_connection(conn)
+
+    def save_exam_answer(self, session_id: str, item_id: str, selected_option: str | None) -> None:
+        """Spec 006 GU (FR-078): the option marked for an item of a session — kept, replaced, or
+        cleared with None."""
+        conn = self.get_connection()
+        try:
+            with conn.cursor() as cursor:
+                if selected_option is None:
+                    cursor.execute(
+                        "DELETE FROM exam_saved_answers WHERE session_id = %s AND item_id = %s",
+                        (session_id, item_id),
+                    )
+                else:
+                    cursor.execute(
+                        "INSERT INTO exam_saved_answers (session_id, item_id, selected_option)"
+                        " VALUES (%s, %s, %s) ON CONFLICT (session_id, item_id) DO UPDATE SET"
+                        " selected_option = EXCLUDED.selected_option,"
+                        " saved_at = CURRENT_TIMESTAMP",
+                        (session_id, item_id, selected_option),
+                    )
+            conn.commit()
+        except Exception:
+            conn.rollback()
+            raise
+        finally:
+            self.put_connection(conn)
+
+    def save_exam_open_text(self, session_id: str, question_id: int, text: str) -> None:
+        """Spec 006 GU (FR-079): the text typed for a short open question of a session."""
+        conn = self.get_connection()
+        try:
+            with conn.cursor() as cursor:
+                cursor.execute(
+                    "INSERT INTO exam_saved_open_texts (session_id, question_id, answer_text)"
+                    " VALUES (%s, %s, %s) ON CONFLICT (session_id, question_id) DO UPDATE SET"
+                    " answer_text = EXCLUDED.answer_text, saved_at = CURRENT_TIMESTAMP",
+                    (session_id, question_id, text),
+                )
+            conn.commit()
+        except Exception:
+            conn.rollback()
+            raise
+        finally:
+            self.put_connection(conn)
+
+    def get_saved_exam_answers(self, session_id: str) -> dict:
+        """Spec 006 GU (FR-080): a session's saved answers — option per item, text per short open
+        question."""
+        conn = self.get_connection()
+        try:
+            with conn.cursor(cursor_factory=RealDictCursor) as cursor:
+                cursor.execute(
+                    "SELECT item_id, selected_option FROM exam_saved_answers"
+                    " WHERE session_id = %s",
+                    (session_id,),
+                )
+                options = cursor.fetchall()
+                cursor.execute(
+                    "SELECT question_id, answer_text FROM exam_saved_open_texts"
+                    " WHERE session_id = %s",
+                    (session_id,),
+                )
+                texts = cursor.fetchall()
+            conn.commit()
+        finally:
+            self.put_connection(conn)
+        return {
+            "items": {r["item_id"]: r["selected_option"] for r in options},
+            "open": {int(r["question_id"]): r["answer_text"] for r in texts},
+        }
 
     def get_session_open_photos(self, session_id: str) -> list[int]:
         """FR-061: the procedure questions of a session that already have a photo."""

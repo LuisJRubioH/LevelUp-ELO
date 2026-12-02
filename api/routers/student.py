@@ -33,6 +33,7 @@ from fastapi import (
     HTTPException,
     Query,
     Request,
+    Response,
     UploadFile,
     status,
 )
@@ -68,6 +69,8 @@ from api.schemas.student import (
     ExamStartRequest,
     ExamOpenPhotoResponse,
     ExamOpenQuestion,
+    ExamSavedAnswerRequest,
+    ExamSavedOpenRequest,
     ExamStartResponse,
     ExamSubmitRequest,
     ExamSubmitResponse,
@@ -1068,7 +1071,70 @@ def _resume_exam(repo, attempt: dict, course_id: str, template_id: int) -> ExamS
         open_questions=_open_statements(
             repo, template_id, attempt["id"], attempt.get("open_question_ids")
         ),
+        **_saved_for(repo, attempt["id"]),
     )
+
+
+def _saved_for(repo, session_id: str) -> dict:
+    """Spec 006 GU (FR-080): a session's saved answers, as the start response carries them."""
+    saved = repo.get_saved_exam_answers(session_id)
+    return {
+        "saved_answers": saved["items"],
+        "saved_open_answers": {str(k): v for k, v in saved["open"].items()},
+    }
+
+
+_NO_LONGER_SAVES = "El examen ya no recibe respuestas."
+
+
+def _session_taking_answers(repo, user_id: int, session_id: str) -> dict:
+    """Spec 006 GU (FR-081): the student's own session, not submitted and within its time (the
+    submission grace included, so the last mark before the clock reaches zero still lands)."""
+    run = repo.get_active_exam_session(session_id, user_id)
+    if not run:
+        raise HTTPException(status_code=404, detail="Sesión de examen no encontrada.")
+    if (
+        run.get("result") is not None
+        or run.get("submitted_at")
+        or _seconds_left(run["expires_at"]) + EXAM_SUBMIT_GRACE_SECONDS <= 0
+    ):
+        raise HTTPException(status_code=status.HTTP_409_CONFLICT, detail=_NO_LONGER_SAVES)
+    return run
+
+
+@router.put(
+    "/exam/saved-answer", status_code=status.HTTP_204_NO_CONTENT, dependencies=_EXAM_STUDENTS
+)
+def exam_save_answer(body: ExamSavedAnswerRequest, user: CurrentUser, repo: RepoDep):
+    """Spec 006 GU (FR-078): saves the option a student marks, as they mark it — for an item of
+    their running session and one of its options; None clears it."""
+    run = _session_taking_answers(repo, user["user_id"], body.session_id)
+    if body.item_id not in run["item_ids"]:
+        raise HTTPException(status_code=400, detail="Esa pregunta no es de este examen.")
+    if body.selected_option is not None:
+        item = repo.get_item_by_id(body.item_id)
+        if not item or body.selected_option not in item["options"]:
+            raise HTTPException(status_code=400, detail="Una opción seleccionada no es válida.")
+    repo.save_exam_answer(body.session_id, body.item_id, body.selected_option)
+    return Response(status_code=status.HTTP_204_NO_CONTENT)
+
+
+@router.put(
+    "/exam/saved-open-answer",
+    status_code=status.HTTP_204_NO_CONTENT,
+    dependencies=_EXAM_STUDENTS,
+)
+def exam_save_open_answer(body: ExamSavedOpenRequest, user: CurrentUser, repo: RepoDep):
+    """Spec 006 GU (FR-079): saves the text typed so far for a short open question of the
+    session (SO: one it drew)."""
+    run = _session_taking_answers(repo, user["user_id"], body.session_id)
+    questions = _session_open_questions(repo, run["template_id"], run.get("open_question_ids"))
+    if not any(q["id"] == body.question_id and q["kind"] == SHORT for q in questions):
+        raise HTTPException(
+            status_code=400, detail="Esa pregunta no recibe una respuesta escrita."
+        )
+    repo.save_exam_open_text(body.session_id, body.question_id, body.text)
+    return Response(status_code=status.HTTP_204_NO_CONTENT)
 
 
 @router.get(
