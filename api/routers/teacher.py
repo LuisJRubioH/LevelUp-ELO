@@ -59,6 +59,7 @@ from src.domain.exams.open_answers import (
     current_grade,
     open_summary,
     points,
+    same_photo,
     valid_grade,
     valid_reason,
 )
@@ -1090,6 +1091,8 @@ def list_open_answers(template_id: int, user: CurrentUser, repo: RepoDep):
             }
         )
     answers.sort(key=lambda a: (a["position"], a["id"]))
+    # Spec 006 CO (FR-083): a photo whose fingerprint another answer of the template shares.
+    shared = same_photo(answers)
     return [
         {
             "id": a["id"],
@@ -1102,6 +1105,7 @@ def list_open_answers(template_id: int, user: CurrentUser, repo: RepoDep):
             "reference_solution": a["reference_solution"] if a["kind"] == PROCEDURE else "",
             "answer_text": a["answer_text"] if a["kind"] == SHORT else "",
             "has_photo": a["has_photo"],
+            "same_photo_as": [answer_code(i) for i in shared.get(a["id"], [])],
             "auto_correct": a["auto_correct"],
             "ai_status": a["ai_status"],
             "ai_levels": a["ai_levels"],
@@ -1167,6 +1171,7 @@ def _open_export_rows(repo, teacher_id: int) -> list[dict]:
     rows = []
     for template in repo.list_exam_templates(teacher_id=teacher_id, include_archived=True):
         answers = [_graded(a) for a in repo.list_template_open_answers(template["id"])]
+        shared = same_photo(answers)
         last: dict[int, dict] = {}
         for change in repo.list_open_grade_changes([a["id"] for a in answers]):
             last[change["answer_id"]] = change
@@ -1187,6 +1192,8 @@ def _open_export_rows(repo, teacher_id: int) -> list[dict]:
                     "a_mano": "sí" if a["manual"] else "no",
                     "motivo": change["reason"] if change else "",
                     "fecha_cambio": change["changed_at"] if change else "",
+                    # Spec 006 CO (FR-084): the same photo sent in another answer of the template.
+                    "misma_foto_que": ", ".join(answer_code(i) for i in shared.get(a["id"], [])),
                 }
             )
     return rows

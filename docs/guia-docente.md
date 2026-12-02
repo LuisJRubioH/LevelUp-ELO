@@ -141,7 +141,10 @@ preguntas abiertas de dos clases:
 
 En la tarjeta de la plantilla, **Revisar abiertas** muestra cada respuesta por su
 **código** (`R-000123`), nunca por el nombre del estudiante: la respuesta corta con
-su calificación automática, el procedimiento con su foto y la propuesta de la IA.
+su calificación automática, el procedimiento con su foto y la propuesta de la IA. Es
+el mismo código que el estudiante escribe en su hoja: si la foto trae otro, no es de
+esa respuesta. Si dos respuestas traen la misma foto, la cola lo avisa («Misma foto
+que…») y la exportación también.
 Toda calificación que pones a mano — decidir un procedimiento o cambiar una
 calificación automática o anterior — **pide un motivo** y queda registrada con
 quién, cuándo, la calificación anterior y la nueva. El estudiante ve que fue a mano,

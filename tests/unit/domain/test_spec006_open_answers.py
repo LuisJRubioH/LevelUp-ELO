@@ -161,3 +161,19 @@ def test_a_students_open_summary():
         "procedure_pending": 1,
         "manual": 2,
     }
+
+
+def test_spec006_co_answers_sharing_a_photo_name_each_other():
+    """FR-083: by fingerprint; an answer with no photo or a photo of its own is left out."""
+    from src.domain.exams.open_answers import same_photo
+
+    answers = [
+        {"id": 1, "file_hash": "aa"},
+        {"id": 2, "file_hash": "bb"},
+        {"id": 3, "file_hash": "aa"},
+        {"id": 4, "file_hash": None},
+        {"id": 5, "file_hash": "aa"},
+    ]
+
+    assert same_photo(answers) == {1: [3, 5], 3: [1, 5], 5: [1, 3]}
+    assert same_photo([]) == {}

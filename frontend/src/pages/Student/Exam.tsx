@@ -36,6 +36,8 @@ interface OpenQuestion {
   statement: string;
   kind: "short" | "procedure";
   has_photo?: boolean;
+  /** Spec 006 CO: the code the student writes on the sheet, and nothing else. */
+  code?: string | null;
 }
 
 const SHORT_MAX = 200;
@@ -1386,6 +1388,17 @@ export function Exam() {
                     </>
                   ) : (
                     <>
+                      {currentOpen.code && (
+                        <div className="mb-3 rounded-xl border border-amber-500/40 bg-amber-500/10 px-4 py-3 text-center">
+                          <p className="text-[11px] text-amber-200">{t("exam.sheetCodeLabel")}</p>
+                          <p
+                            className="font-mono text-2xl tracking-widest text-amber-100"
+                            aria-label={t("exam.sheetCodeAria", { code: currentOpen.code })}
+                          >
+                            {currentOpen.code}
+                          </p>
+                        </div>
+                      )}
                       <p className="text-xs text-slate-400 mb-3">{t("exam.photoHint")}</p>
                       <label
                         htmlFor={`photo-${currentOpen.id}`}

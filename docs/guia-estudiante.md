@@ -218,8 +218,9 @@ no cuenta para la clasificación.
 **Preguntas abiertas.** Algunos exámenes del docente terminan con preguntas
 abiertas. Si piden una **respuesta corta**, escribe solo la palabra o el número:
 se califica al enviar y da igual si escribes 2,5, 2.5 o 5/2. Si piden un
-**procedimiento**, resuélvelo en tu hoja **sin escribir tu nombre** y sube una
-foto clara; la califica una docente. En la pantalla de Exámenes, **Tus preguntas
+**procedimiento**, la pregunta te muestra un **código** (por ejemplo, R-000123):
+escríbelo en tu hoja, **sin tu nombre**, resuelve y sube una foto clara; la califica
+una docente. En la pantalla de Exámenes, **Tus preguntas
 abiertas** te muestra cómo quedó cada una y, si una docente cambió una calificación
 a mano, cuándo y por qué.
 

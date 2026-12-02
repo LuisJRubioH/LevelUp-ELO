@@ -7370,6 +7370,31 @@ class SQLiteRepository:
             conn.close()
         return {"items": {r[0]: r[1] for r in options}, "open": {int(r[0]): r[1] for r in texts}}
 
+    def ensure_open_answer_codes(
+        self, session_id: str, template_id: int, user_id: int, question_ids: list[int]
+    ) -> dict[int, int]:
+        """Spec 006 CO (FR-082): the answer row of each of a session's procedure questions, made
+        at the start if missing, so its code exists before the photo; question id → answer id."""
+        if not question_ids:
+            return {}
+        conn = self.get_connection()
+        try:
+            conn.executemany(
+                "INSERT INTO exam_open_answers (session_id, template_id, question_id, user_id)"
+                " VALUES (?, ?, ?, ?) ON CONFLICT (session_id, question_id) DO NOTHING",
+                [(session_id, template_id, q, user_id) for q in question_ids],
+            )
+            conn.commit()
+            marks = ",".join("?" * len(question_ids))
+            rows = conn.execute(
+                "SELECT question_id, id FROM exam_open_answers"
+                f" WHERE session_id = ? AND question_id IN ({marks})",
+                (session_id, *question_ids),
+            ).fetchall()
+        finally:
+            conn.close()
+        return {int(r[0]): int(r[1]) for r in rows}
+
     def get_session_open_photos(self, session_id: str) -> list[int]:
         """FR-061: the procedure questions of a session that already have a photo."""
         conn = self.get_connection()
@@ -7421,7 +7446,7 @@ class SQLiteRepository:
                 " q.reference_solution, a.user_id, a.answer_text, a.auto_correct, a.ai_status,"
                 " a.ai_levels, a.ai_feedback, a.teacher_levels, a.verified_by, a.verified_at,"
                 " (a.image_data IS NOT NULL OR a.storage_url IS NOT NULL), a.submitted_at,"
-                " a.session_id"
+                " a.session_id, a.file_hash"
                 " FROM exam_open_answers a JOIN exam_open_questions q ON q.id = a.question_id"
                 " WHERE a.template_id = ? AND a.submitted_at IS NOT NULL"
                 " ORDER BY a.user_id, q.position, a.id",
@@ -7440,7 +7465,7 @@ class SQLiteRepository:
                 " q.reference_solution, a.user_id, a.answer_text, a.auto_correct, a.ai_status,"
                 " a.ai_levels, a.ai_feedback, a.teacher_levels, a.verified_by, a.verified_at,"
                 " (a.image_data IS NOT NULL OR a.storage_url IS NOT NULL), a.submitted_at,"
-                " a.session_id, a.template_id, t.title"
+                " a.session_id, a.file_hash, a.template_id, t.title"
                 " FROM exam_open_answers a JOIN exam_open_questions q ON q.id = a.question_id"
                 " JOIN exam_templates t ON t.id = a.template_id"
                 " WHERE a.user_id = ? AND a.submitted_at IS NOT NULL"
@@ -7450,7 +7475,7 @@ class SQLiteRepository:
         finally:
             conn.close()
         return [
-            {**self._open_answer_row(r), "template_id": r[19], "template_title": r[20]}
+            {**self._open_answer_row(r), "template_id": r[20], "template_title": r[21]}
             for r in rows
         ]
 
@@ -7476,6 +7501,7 @@ class SQLiteRepository:
             "has_photo": bool(r[16]),
             "submitted_at": None if r[17] is None else str(r[17]),
             "session_id": r[18],
+            "file_hash": r[19],
         }
 
     def get_open_answer(self, answer_id: int) -> dict | None:

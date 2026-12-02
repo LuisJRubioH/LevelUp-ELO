@@ -231,3 +231,21 @@ def open_summary(answers: list[dict]) -> dict:
             summary["procedure_max"] += got[1]
         summary["manual"] += 1 if a.get("manual") else 0
     return summary
+
+
+# ── The code on the sheet and the same photo twice (spec 006 CO, FR-082 … FR-084) ──
+
+
+def same_photo(answers: list[dict]) -> dict[int, list[int]]:
+    """For each answer whose photo's fingerprint (`file_hash`) another answer shares, the ids of
+    those others, in id order; answers with a photo of their own are left out."""
+    by_hash: dict[str, list[int]] = {}
+    for a in answers:
+        if a.get("file_hash"):
+            by_hash.setdefault(a["file_hash"], []).append(a["id"])
+    shared: dict[int, list[int]] = {}
+    for ids in by_hash.values():
+        if len(ids) > 1:
+            for answer_id in ids:
+                shared[answer_id] = sorted(i for i in ids if i != answer_id)
+    return shared

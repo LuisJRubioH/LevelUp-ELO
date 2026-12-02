@@ -101,6 +101,7 @@ from src.domain.exams.open_answers import (
     PENDING,
     PROCEDURE,
     SHORT,
+    answer_code,
     blank_levels,
     current_grade,
     points,
@@ -1027,22 +1028,44 @@ def _session_open_questions(repo, template_id: int | None, open_ids) -> list[dic
 
 
 def _open_statements(
-    repo, template_id: int | None, session_id: str | None = None, open_ids=None
+    repo,
+    template_id: int | None,
+    session_id: str | None = None,
+    open_ids=None,
+    user_id: int | None = None,
 ) -> list[ExamOpenQuestion]:
     """Spec 006 FR-061: a session's open questions as a student sees them — statement and kind,
-    never an accepted answer or a reference; on a resume, which procedures have their photo."""
+    never an accepted answer or a reference; on a resume, which procedures have their photo; and
+    each procedure's code to write on the sheet (CO, FR-082)."""
     if template_id is None:
         return []
+    questions = _session_open_questions(repo, template_id, open_ids)
     with_photo = set(repo.get_session_open_photos(session_id)) if session_id else set()
+    codes = (
+        repo.ensure_open_answer_codes(
+            session_id,
+            template_id,
+            user_id,
+            [q["id"] for q in questions if q["kind"] == PROCEDURE],
+        )
+        if session_id and user_id is not None
+        else {}
+    )
     return [
         ExamOpenQuestion(
-            id=q["id"], statement=q["statement"], kind=q["kind"], has_photo=q["id"] in with_photo
+            id=q["id"],
+            statement=q["statement"],
+            kind=q["kind"],
+            has_photo=q["id"] in with_photo,
+            code=answer_code(codes[q["id"]]) if q["id"] in codes else None,
         )
-        for q in _session_open_questions(repo, template_id, open_ids)
+        for q in questions
     ]
 
 
-def _resume_exam(repo, attempt: dict, course_id: str, template_id: int) -> ExamStartResponse:
+def _resume_exam(
+    repo, attempt: dict, course_id: str, template_id: int, user_id: int | None = None
+) -> ExamStartResponse:
     """Spec 006 FR-025: the same session, its items in the stored order, the time left. An item
     removed from the bank since the start keeps its place, so the submission still names every
     item of the session and FR-024 reports it as not graded."""
@@ -1069,7 +1092,7 @@ def _resume_exam(repo, attempt: dict, course_id: str, template_id: int) -> ExamS
         course_id=course_id,
         resumed=True,
         open_questions=_open_statements(
-            repo, template_id, attempt["id"], attempt.get("open_question_ids")
+            repo, template_id, attempt["id"], attempt.get("open_question_ids"), user_id
         ),
         **_saved_for(repo, attempt["id"]),
     )
@@ -1217,7 +1240,9 @@ def exam_start(request: Request, body: ExamStartRequest, user: CurrentUser, repo
         # whatever the window says now; once its time ran out, the attempt is used.
         state = _attempt_state(repo, user["user_id"], body.template_id, body.course_id)
         if state["running"] is not None:
-            return _resume_exam(repo, state["running"], body.course_id, body.template_id)
+            return _resume_exam(
+                repo, state["running"], body.course_id, body.template_id, user["user_id"]
+            )
         # FR-021, IN (FR-069): a template allows its attempts (one unless the teacher set more,
         # 0 = unlimited); standard exams stay unlimited.
         if not may_start(state["max_attempts"], state["used"]):
@@ -1298,7 +1323,9 @@ def exam_start(request: Request, body: ExamStartRequest, user: CurrentUser, repo
         n_questions=len(items),
         time_limit_seconds=time_limit_seconds,
         course_id=body.course_id,
-        open_questions=_open_statements(repo, body.template_id, open_ids=open_ids),
+        open_questions=_open_statements(
+            repo, body.template_id, session_id, open_ids, user["user_id"]
+        ),
     )
 
 

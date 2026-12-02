@@ -276,6 +276,9 @@ class ExamOpenQuestion(BaseModel):
     statement: str
     kind: str
     has_photo: bool = False
+    # Spec 006 CO (FR-082): a procedure's answer code, the only thing the student writes on the
+    # sheet they photograph; None for a short answer.
+    code: str | None = None
 
 
 class ExamStartResponse(BaseModel):

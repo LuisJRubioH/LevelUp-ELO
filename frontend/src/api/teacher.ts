@@ -699,6 +699,8 @@ export interface OpenAnswerReview {
   reference_solution: string;
   answer_text: string;
   has_photo: boolean;
+  /** Spec 006 CO: the codes of other answers of the template sent with the same photo. */
+  same_photo_as?: string[];
   auto_correct: boolean | null;
   ai_status: string;
   ai_levels: Record<string, number> | null;

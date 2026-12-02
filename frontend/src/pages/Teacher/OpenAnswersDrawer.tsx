@@ -124,7 +124,19 @@ function AnswerCard({ answer, onSaved }: { answer: OpenAnswerReview; onSaved: ()
         </div>
       ) : (
         <div className="oa-body">
+          {(answer.same_photo_as?.length ?? 0) > 0 && (
+            <p className="oa-dup" role="alert">
+              Misma foto que {answer.same_photo_as?.join(", ")}: revisa si es una copia antes de
+              calificar.
+            </p>
+          )}
           {answer.has_photo ? <Photo answerId={answer.id} /> : <p className="oa-note">Sin foto: vale 0.</p>}
+          {answer.has_photo && (
+            <p className="oa-note">
+              La hoja debe llevar el código {answer.code}; si lleva otro, la foto no es de esta
+              respuesta.
+            </p>
+          )}
           {answer.ai_levels ? (
             <p className="oa-note">
               Propuesta de la IA: {gradeLabel(answer.ai_levels as OpenGrade)}

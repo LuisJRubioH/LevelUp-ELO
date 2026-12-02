@@ -8686,6 +8686,35 @@ class PostgresRepository:
             "open": {int(r["question_id"]): r["answer_text"] for r in texts},
         }
 
+    def ensure_open_answer_codes(
+        self, session_id: str, template_id: int, user_id: int, question_ids: list[int]
+    ) -> dict[int, int]:
+        """Spec 006 CO (FR-082): the answer row of each of a session's procedure questions, made
+        at the start if missing, so its code exists before the photo; question id → answer id."""
+        if not question_ids:
+            return {}
+        conn = self.get_connection()
+        try:
+            with conn.cursor(cursor_factory=RealDictCursor) as cursor:
+                cursor.executemany(
+                    "INSERT INTO exam_open_answers (session_id, template_id, question_id, user_id)"
+                    " VALUES (%s, %s, %s, %s) ON CONFLICT (session_id, question_id) DO NOTHING",
+                    [(session_id, template_id, q, user_id) for q in question_ids],
+                )
+                cursor.execute(
+                    "SELECT question_id, id FROM exam_open_answers"
+                    " WHERE session_id = %s AND question_id = ANY(%s)",
+                    (session_id, list(question_ids)),
+                )
+                rows = cursor.fetchall()
+            conn.commit()
+        except Exception:
+            conn.rollback()
+            raise
+        finally:
+            self.put_connection(conn)
+        return {int(r["question_id"]): int(r["id"]) for r in rows}
+
     def get_session_open_photos(self, session_id: str) -> list[int]:
         """FR-061: the procedure questions of a session that already have a photo."""
         conn = self.get_connection()
@@ -8743,7 +8772,7 @@ class PostgresRepository:
         " q.reference_solution, a.user_id, a.answer_text, a.auto_correct, a.ai_status,"
         " a.ai_levels, a.ai_feedback, a.teacher_levels, a.verified_by, a.verified_at,"
         " (a.image_data IS NOT NULL OR a.storage_url IS NOT NULL) AS has_photo, a.submitted_at,"
-        " a.session_id"
+        " a.session_id, a.file_hash"
     )
 
     def list_template_open_answers(self, template_id: int) -> list[dict]:
@@ -8813,6 +8842,7 @@ class PostgresRepository:
             "has_photo": bool(r["has_photo"]),
             "submitted_at": None if r["submitted_at"] is None else str(r["submitted_at"]),
             "session_id": r["session_id"],
+            "file_hash": r["file_hash"],
         }
 
     def get_open_answer(self, answer_id: int) -> dict | None:

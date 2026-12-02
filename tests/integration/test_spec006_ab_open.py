@@ -307,7 +307,15 @@ def test_a_typed_answer_to_a_procedure_is_refused(repo, client, no_ai_key):
     )
 
     assert response.status_code == 400, response.text
-    assert _answers(repo, c["student"]) == {}
+    # Nothing submitted and no text kept; the procedure's row holds only its code (spec 006 CO,
+    # FR-082), reserved at the start.
+    stored = sql(
+        repo,
+        "SELECT COUNT(*) FROM exam_open_answers WHERE user_id = ?"
+        " AND (submitted_at IS NOT NULL OR answer_text <> '')",
+        (c["student"],),
+    )
+    assert stored[0][0] == 0
 
 
 def test_a_procedure_photo_is_kept_and_replaced(repo, client, no_ai_key):

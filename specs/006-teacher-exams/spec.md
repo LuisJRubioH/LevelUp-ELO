@@ -7,7 +7,7 @@
 **Status**: Approved by the owner (2026-10-19), with N1 … N11 as recommended except N10's range
 buttons, which get a use (FR-043). Written from the as-is survey
 (`docs/sdd/teacher-exams-survey.md`, LuisJRubioH/LevelUp-ELO#43), re-verified on 2026-10-19 (its
-§ 7). Delivery A pins what already holds; X1, X2, C1, P1, RV, RS, AL, AB1, AB2, AB3, IN, SO and GU are implemented. RV
+§ 7). Delivery A pins what already holds; X1, X2, C1, P1, RV, RS, AL, AB1, AB2, AB3, IN, SO, GU and CO are implemented. RV
 (2026-10-21) fixed three findings of the 2026-10-20 review before the switch. RS (2026-11-25)
 resumes a started template instead of restarting it, ahead of the 2027 municipal olympiad, whose
 virtual phases are templates taken once. AL (2026-11-25) shows each template session its items
@@ -74,6 +74,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **IN** | Attempts and practice tests (olympiad, December version of the project): a template allows the attempts its teacher sets (one by default, up to five, or unlimited), an attempt run out unsubmitted is used, the best grade counts with several; a practice test («simulacro») is marked as never counting; an attempt's grade weighs the open questions as the template says; a started template keeps these rules | closed |
 | **SO** | A different test per attempt (olympiad, December version): a template whose teacher sets how many items each attempt draws is a bank — an attempt takes that many items of comparable difficulty (one per difficulty band) and one open question of each kind, what the student has not seen first; a resume keeps the draw; the submission and the photos answer only what was drawn | closed |
 | **GU** | Each answer saved as it is marked (olympiad, December version: the final on the finalists' phones, its live board): the option marked for an item and the text typed for a short open question reach the server at once; a resume on any device gets them back; only the student's own running session, its items, their options and its short questions are accepted | closed |
+| **CO** | The code on the procedure's sheet and the same photo twice (olympiad, December version): each procedure question has its answer code from the start, which the student writes on the sheet — the code the teacher sees in the queue; two answers of a template whose photos share a fingerprint are marked with each other's code, in the queue and in the export | closed |
 
 ## Clarifications
 
@@ -203,6 +204,18 @@ request that completes a delivery marks it closed and fills all its rows.
 - The submission still carries every answer and grades as before; the saved answers serve the
   resume and, later, the board. Grading a session whose time ran out unsubmitted from its saved
   answers is not decided: FR-026 keeps it as a used attempt with no grade.
+
+### Session 2026-12-02 (delivery CO)
+
+- The December version: «el estudiante resuelve en papel, escribe solo su código en la hoja y sube
+  una foto de su procedimiento», and «la huella digital de cada archivo permite detectar una misma
+  foto enviada por dos estudiantes» (user, 2026-12-02: «sigue con el código en la hoja»).
+- Which code: the answer's own (`R-000123`, AB2), so the sheet, the queue and the AI's prompt name
+  the answer alike, and a photo whose sheet carries another code is visibly not this answer's. It
+  must exist before the photo, so the start creates the answer row of each procedure question of
+  the session (no text, not submitted: no queue, report or grade reads it until the submission).
+- The same photo is flagged, not refused: the teacher decides, as with every grade (AB3). The
+  comparison stays within the template — the olympiad's tests are one template per grade and phase.
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -429,6 +442,23 @@ the submission or past the time are refused.
 3. **US11-AS3** — **Given** a submitted exam, or one whose time and grace are over, **When** a mark
    arrives, **Then** it is refused with 409.
 
+### User Story 12 - The sheet carries the answer's code; a copied photo shows (Priority: P1) — CO
+
+**Why this priority**: the procedure is graded blind, by code; the student needs the code before
+taking the photo, and the teacher needs to see a photo two students sent.
+
+**Independent Test**: on both engines, a procedure question comes with its code at the start, the
+same in the teacher's queue; two students sending one photo are marked with each other's code.
+
+**Acceptance Scenarios**:
+
+1. **US12-AS1** — **Given** a template with a procedure question, **When** a student starts it,
+   **Then** the question shows the code to write on the sheet, the same on a resume and in the
+   teacher's queue once submitted.
+2. **US12-AS2** — **Given** two answers of a template whose photos share a fingerprint, **When** the
+   teacher opens the queue, **Then** each is marked with the other's code, and a different photo
+   is not marked.
+
 ### Edge Cases
 
 - **A student moved to another group** keeps their first submissions; the former teacher keeps
@@ -612,6 +642,18 @@ the submission or past the time are refused.
   item's options, or one of its short open questions (else 400); another student's session is
   404.
 
+**The code on the sheet and the same photo twice (CO)**
+
+- **FR-082** [CHANGE]: When a student starts or resumes an exam with procedure questions, the
+  system shall give each its answer code (the code of AB2), create the answer for it if needed —
+  holding no text and not submitted, so nothing reads it as an answer before the submission — and
+  show the code with the question as the one thing to write on the sheet.
+- **FR-083** [CHANGE]: The system shall mark, in the teacher's queue, every answer of a template
+  whose photo's fingerprint another answer of the template shares, naming the other answers' codes;
+  it shall not refuse or grade the photo for it.
+- **FR-084** [CHANGE]: The export's «Abiertas» sheet shall name, for each answer, the codes of the
+  other answers of its template sent with the same photo.
+
 **Templates and results (X2)**
 
 - **FR-030** [CHANGE]: While a template has no assignment, the system shall show it to no student
@@ -726,6 +768,8 @@ spec 001 FR-024m (delivery PM). The earlier approval of a 409 was withdrawn.
   adjustments 9 to 11); a draw by topic or by thinking (pensamiento) inside the difficulty bands.
 - The final's live board (adjustment 14), which will read the saved answers, and grading a session
   run out unsubmitted from them.
+- Reading the code written on a photographed sheet automatically, and comparing photos across
+  templates or by likeness rather than by fingerprint.
 
 ## Traceability *(mandatory)*
 
@@ -776,6 +820,8 @@ closes their delivery.
 | US11-AS1 | GU | `tests/integration/test_spec006_gu_saved.py::test_spec006_gu_each_mark_is_saved_and_comes_back_on_a_resume`<br>`frontend/e2e/spec006-gu-saved.spec.ts › marcar una opción la envía al servidor y lo dice`<br>`frontend/e2e/spec006-gu-saved.spec.ts › sin conexión, la respuesta sigue en este dispositivo y lo dice` |
 | US11-AS2 | GU | `tests/integration/test_spec006_gu_saved.py::test_spec006_gu_each_mark_is_saved_and_comes_back_on_a_resume`<br>`frontend/e2e/spec006-gu-saved.spec.ts › en otro dispositivo vuelven las respuestas que guardó el servidor` |
 | US11-AS3 | GU | `tests/integration/test_spec006_gu_saved.py::test_spec006_gu_a_submitted_or_ran_out_session_takes_no_more` |
+| US12-AS1 | CO | `tests/integration/test_spec006_co_code.py::test_spec006_co_the_code_is_there_before_the_photo_and_is_the_queues`<br>`frontend/e2e/spec006-co-code.spec.ts › el estudiante ve el código que escribe en su hoja` |
+| US12-AS2 | CO | `tests/integration/test_spec006_co_code.py::test_spec006_co_the_same_photo_twice_is_marked`<br>`frontend/e2e/spec006-co-code.spec.ts › el docente ve cuando dos respuestas traen la misma foto` |
 | FR-001 | A | `tests/api/test_student.py::TestExamMode::test_exam_start`<br>`tests/api/test_spec001_answer_pins.py::test_spec001_no_response_carries_the_correct_option` |
 | FR-002 | A | `tests/api/test_student.py::TestExamMode::test_exam_submit_empty` |
 | FR-003 | A | `tests/integration/test_exam_submit_deadline.py::test_a_submission_just_after_the_limit_is_graded`<br>`tests/integration/test_exam_submit_deadline.py::test_a_submission_long_after_the_limit_is_refused`<br>`frontend/e2e/exam-deadline.spec.ts › se envía al vencer el tiempo aunque el navegador haya frenado el temporizador`<br>`frontend/e2e/exam-deadline.spec.ts › un rechazo del servidor no se reintenta y muestra su motivo` |
@@ -833,3 +879,6 @@ closes their delivery.
 | FR-079 | GU | `tests/integration/test_spec006_gu_saved.py::test_spec006_gu_a_short_answer_is_saved_as_typed` |
 | FR-080 | GU | `tests/integration/test_spec006_gu_saved.py::test_spec006_gu_each_mark_is_saved_and_comes_back_on_a_resume`<br>`tests/integration/test_spec006_gu_saved.py::test_spec006_gu_a_short_answer_is_saved_as_typed`<br>`frontend/e2e/spec006-gu-saved.spec.ts › en otro dispositivo vuelven las respuestas que guardó el servidor` |
 | FR-081 | GU | `tests/integration/test_spec006_gu_saved.py::test_spec006_gu_only_the_sessions_items_and_options`<br>`tests/integration/test_spec006_gu_saved.py::test_spec006_gu_a_submitted_or_ran_out_session_takes_no_more`<br>`tests/integration/test_spec006_gu_saved.py::test_spec006_gu_a_short_answer_is_saved_as_typed` |
+| FR-082 | CO | `tests/integration/test_spec006_co_code.py::test_spec006_co_the_code_is_there_before_the_photo_and_is_the_queues`<br>`frontend/e2e/spec006-co-code.spec.ts › el estudiante ve el código que escribe en su hoja` |
+| FR-083 | CO | `tests/integration/test_spec006_co_code.py::test_spec006_co_the_same_photo_twice_is_marked`<br>`tests/unit/domain/test_spec006_open_answers.py::test_spec006_co_answers_sharing_a_photo_name_each_other`<br>`frontend/e2e/spec006-co-code.spec.ts › el docente ve cuando dos respuestas traen la misma foto` |
+| FR-084 | CO | `tests/integration/test_spec006_co_code.py::test_spec006_co_the_export_says_which_photo_repeats` |
