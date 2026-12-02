@@ -203,6 +203,8 @@ export interface AdminUser {
   access_expired?: boolean;
   /** Spec 009 FR-013: the linked identification — the admin sees it; null when none. */
   identification?: string | null;
+  /** Spec 006 OB (FR-085): set on a read-only account — the institution it observes. */
+  observer_institution?: string | null;
 }
 
 /** Spec 004 FR-040: a student the admin creates one by one. */
@@ -768,6 +770,10 @@ export const adminApi = {
 
   createTeacher: (body: { username: string; email?: string }) =>
     api.post<TemporaryPassword>("/api/admin/teachers", body),
+
+  /** Spec 006 OB (FR-085): a read-only account of an institution; the password comes back once. */
+  createObserver: (body: { username: string; institution: string }) =>
+    api.post<TemporaryPassword & { institution: string }>("/api/admin/observers", body),
 
   /** Spec 004 FR-040: the temporary password comes back once. */
   createStudent: (body: CreateStudentBody) =>

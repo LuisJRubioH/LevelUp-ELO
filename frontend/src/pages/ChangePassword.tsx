@@ -11,17 +11,13 @@ import type { FormEvent } from "react";
 import { useNavigate } from "react-router-dom";
 import { motion } from "framer-motion";
 import { authApi } from "../api/auth";
-import { useAuthStore } from "../stores/authStore";
+import { homeFor, useAuthStore } from "../stores/authStore";
 import { resetClientAccountState } from "../lib/accountCleanup";
 import { useQueryClient } from "@tanstack/react-query";
 import "./Login.css";
 import "./ChangePassword.css";
 
 const MIN_LENGTH = 6;
-
-function homeFor(role: string | undefined): string {
-  return role === "teacher" ? "/teacher" : role === "admin" ? "/admin" : "/student";
-}
 
 export function ChangePassword() {
   const navigate = useNavigate();
@@ -54,7 +50,7 @@ export function ChangePassword() {
       const res = await authApi.changePassword({ current_password: current, new_password: next });
       updateAccessToken(res.access_token);
       setMustChangePassword(false);
-      navigate(homeFor(user?.role), { replace: true });
+      navigate(homeFor(user), { replace: true });
     } catch (err: unknown) {
       setError(err instanceof Error ? err.message : "No se pudo cambiar la contraseña.");
     } finally {

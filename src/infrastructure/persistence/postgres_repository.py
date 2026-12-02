@@ -1365,6 +1365,13 @@ class PostgresRepository:
         self._create_exam_open_questions(cursor)
         self._add_exam_attempts(cursor)
         self._add_exam_saved_answers(cursor)
+        self._add_observer_accounts(cursor)
+
+    def _add_observer_accounts(self, cursor):
+        """Spec 006 OB (FR-085 … FR-088): a read-only account — a teacher account marked with the
+        institution whose students it observes (NULL: an ordinary teacher). A new role would
+        change the CHECK on `users.role`, which is not additive (R8)."""
+        self._add_column_if_not_exists(cursor, "users", "observer_institution", "TEXT")
 
     def _add_exam_saved_answers(self, cursor):
         """Spec 006 GU (FR-078 … FR-081): every answer a student marks in an exam session, saved
@@ -2323,7 +2330,8 @@ class PostgresRepository:
             cursor = conn.cursor(cursor_factory=RealDictCursor)
             cursor.execute(
                 "SELECT id, username, role, group_id, education_level, current_elo, active, approved, "
-                "security_version, must_change_password, display_name, access_until "
+                "security_version, must_change_password, display_name, access_until, "
+                "observer_institution "
                 "FROM users WHERE id = %s",
                 (user_id,),
             )
@@ -2345,6 +2353,7 @@ class PostgresRepository:
             "must_change_password": bool(row["must_change_password"]),
             "display_name": row["display_name"],
             "access_until": _iso_day(row["access_until"]),
+            "observer_institution": row["observer_institution"],
         }
 
     @_timing
@@ -3702,7 +3711,7 @@ class PostgresRepository:
             cursor.execute(
                 """
                 SELECT u.id, u.username, u.display_name, u.role, u.education_level, u.approved, u.active,
-                       u.must_change_password, u.access_until,
+                       u.must_change_password, u.access_until, u.observer_institution,
                        u.created_at, g.name AS group_name, si.identification
                 FROM users u
                 LEFT JOIN groups g ON u.group_id = g.id
@@ -3799,9 +3808,14 @@ class PostgresRepository:
         finally:
             self.put_connection(conn)
 
-    def create_teacher_account(self, admin_id, username, temporary_password, email=None):
+    def create_teacher_account(
+        self, admin_id, username, temporary_password, email=None, observer_institution=None
+    ):
         """FR-031: an approved teacher with a temporary password to change at first access,
-        recorded with who created it. Returns (ok, message, user_id)."""
+        recorded with who created it. Spec 006 OB (FR-085): with `observer_institution`, a
+        read-only account of that institution, recorded as `observer_created` with the
+        institution. Returns (ok, message, user_id)."""
+        observer = (observer_institution or "").strip() or None
         if email is not None:
             email = email.strip() or None
         if email is not None:
@@ -3818,18 +3832,24 @@ class PostgresRepository:
                 return False, "Solo un administrador puede crear docentes.", None
             cursor.execute(
                 "INSERT INTO users (username, password_hash, role, approved, active,"
-                " rating_deviation, email, must_change_password, created_by)"
-                " VALUES (%s, %s, 'teacher', 1, 1, 350.0, %s, 1, %s) RETURNING id",
-                (username, password_hash, email, admin_id),
+                " rating_deviation, email, must_change_password, created_by,"
+                " observer_institution)"
+                " VALUES (%s, %s, 'teacher', 1, 1, 350.0, %s, 1, %s, %s) RETURNING id",
+                (username, password_hash, email, admin_id, observer),
             )
             user_id = cursor.fetchone()["id"]
             cursor.execute(
-                "INSERT INTO audit_account_events (actor_id, user_id, action)"
-                " VALUES (%s, %s, 'teacher_created')",
-                (admin_id, user_id),
+                "INSERT INTO audit_account_events (actor_id, user_id, action, detail)"
+                " VALUES (%s, %s, %s, %s)",
+                (
+                    admin_id,
+                    user_id,
+                    "observer_created" if observer else "teacher_created",
+                    json.dumps({"institution": observer}) if observer else None,
+                ),
             )
             conn.commit()
-            return True, "Docente creado.", int(user_id)
+            return True, "Observador creado." if observer else "Docente creado.", int(user_id)
         except psycopg2.IntegrityError:
             conn.rollback()
             return False, "El nombre de usuario ya existe.", None
@@ -4630,7 +4650,7 @@ class PostgresRepository:
             else:
                 cursor.execute(
                     "SELECT 1 FROM users WHERE id = %s AND role = 'teacher' AND approved = 1"
-                    " AND active = 1",
+                    " AND active = 1 AND observer_institution IS NULL",
                     (teacher_id,),
                 )
                 if cursor.fetchone() is None:
@@ -9471,6 +9491,74 @@ class PostgresRepository:
             raise
         finally:
             self.put_connection(conn)
+
+    def list_group_students_activity(self, group_ids: list[int], days: int = 30) -> list[dict]:
+        """Spec 006 OB (FR-086): the active, non-test students whose main group is one of
+        `group_ids` — display name, grade, group — with their practice answers in the last `days`
+        days and the day they last answered."""
+        if not group_ids:
+            return []
+        conn = self.get_connection()
+        try:
+            with conn.cursor(cursor_factory=RealDictCursor) as cursor:
+                cursor.execute(
+                    "SELECT u.id, u.display_name, u.grade, u.group_id,"
+                    " (SELECT COUNT(*) FROM attempts a WHERE a.user_id = u.id"
+                    "  AND a.timestamp >= NOW() - %s * INTERVAL '1 day') AS answers,"
+                    " (SELECT MAX(a.timestamp) FROM attempts a WHERE a.user_id = u.id)"
+                    " AS last_activity"
+                    " FROM users u WHERE u.role = 'student' AND u.active = 1"
+                    " AND COALESCE(u.is_test_user, 0) = 0 AND u.group_id = ANY(%s)"
+                    " ORDER BY u.id",
+                    (days, list(group_ids)),
+                )
+                rows = cursor.fetchall()
+            conn.commit()
+        finally:
+            self.put_connection(conn)
+        return [
+            {
+                "user_id": r["id"],
+                "display_name": r["display_name"],
+                "grade": r["grade"],
+                "group_id": r["group_id"],
+                "answers": int(r["answers"]),
+                "last_activity": str(r["last_activity"])[:10] if r["last_activity"] else None,
+            }
+            for r in rows
+        ]
+
+    def list_templates_for_groups(self, group_ids: list[int]) -> list[dict]:
+        """Spec 006 OB (FR-087): every assignment of a template to one of `group_ids`, with the
+        template's title and course, oldest template first."""
+        if not group_ids:
+            return []
+        conn = self.get_connection()
+        try:
+            with conn.cursor(cursor_factory=RealDictCursor) as cursor:
+                cursor.execute(
+                    "SELECT et.id, et.title, et.course_id, ea.group_id, ea.starts_at,"
+                    " ea.ends_at FROM exam_assignments ea"
+                    " JOIN exam_templates et ON et.id = ea.template_id"
+                    " WHERE ea.group_id = ANY(%s) AND NOT et.archived"
+                    " ORDER BY et.id, ea.group_id",
+                    (list(group_ids),),
+                )
+                rows = cursor.fetchall()
+            conn.commit()
+        finally:
+            self.put_connection(conn)
+        return [
+            {
+                "template_id": r["id"],
+                "title": r["title"],
+                "course_id": r["course_id"],
+                "group_id": r["group_id"],
+                "starts_at": str(r["starts_at"]) if r["starts_at"] else None,
+                "ends_at": str(r["ends_at"]) if r["ends_at"] else None,
+            }
+            for r in rows
+        ]
 
     def list_assignments_for_template(self, template_id: int) -> list[dict]:
         """Lista asignaciones de una plantilla con nombre del grupo (join)."""

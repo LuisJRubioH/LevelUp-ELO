@@ -22,7 +22,8 @@ from fastapi import APIRouter, Body, Depends, HTTPException, Query, Request, Res
 from fastapi.responses import StreamingResponse
 
 from api.ai_target import TIMED_OUT, UNAVAILABLE, ai_target
-from api.dependencies import CurrentUser, RepoDep, require_role
+from api.dependencies import CurrentUser, RepoDep, refuse_observer, require_role
+from api.exam_attempts import graded, graded_attempts
 from api.schemas.student import LeagueStatsResponse
 from api.schemas.teacher import (
     ApproveTeacherRequest,
@@ -63,7 +64,7 @@ from src.domain.exams.open_answers import (
     valid_grade,
     valid_reason,
 )
-from src.domain.exams.attempts import attempt_grade, counted_attempt, rules_or_default
+from src.domain.exams.attempts import rules_or_default
 from src.domain.exams.draw import valid_draw
 from src.domain.exams.results import template_results
 from src.domain.invitations import format_token
@@ -75,7 +76,8 @@ from api.rate_limit import limiter
 router = APIRouter(
     prefix="/teacher",
     tags=["teacher"],
-    dependencies=[require_role("teacher")],  # spec 006 FR-042
+    # Spec 006 FR-042; OB (FR-085): a read-only account is refused too.
+    dependencies=[require_role("teacher"), refuse_observer],
 )
 
 
@@ -1013,38 +1015,12 @@ def exam_template_results(template_id: int, user: CurrentUser, repo: RepoDep):
     students = {
         s["user_id"]: s["name"] for s in repo.get_teacher_dashboard_stats(template["teacher_id"])
     }
-    rows = repo.get_exam_template_responses(template_id)
-    rules = rules_or_default(repo.get_template_rules(template_id))
     # Spec 006 FR-067: each attempt's open answers — short ones on submission, procedures once a
-    # teacher decided them, and how many grades were set by hand.
-    by_session: dict[str, list[dict]] = {}
-    for a in repo.list_template_open_answers(template_id):
-        by_session.setdefault(a["session_id"], []).append(_graded(a))
-    # Spec 006 IN (FR-070, FR-072): every submitted attempt's grade, weighted as the template
-    # says; the one that counts per student — the first with one attempt, else the best.
-    attempts: dict[int, dict[str, dict]] = {}
-    for r in rows:
-        if r["user_id"] not in students:
-            continue
-        attempt = attempts.setdefault(r["user_id"], {}).setdefault(
-            r["session_id"],
-            {
-                "session_id": r["session_id"],
-                "attempt_id": r.get("attempt_id"),
-                "submitted_at": r["submitted_at"],
-                "mc": [0, 0],
-            },
-        )
-        attempt["mc"][0] += 1 if r["is_correct"] else 0
-        attempt["mc"][1] += 1
-    counted: dict[int, dict] = {}
-    for user_id, sessions in attempts.items():
-        for attempt in sessions.values():
-            open_answers = by_session.get(attempt["attempt_id"], [])
-            attempt["grade"], attempt["pending"] = attempt_grade(
-                attempt["mc"][0], attempt["mc"][1], open_answers, rules["open_weight"]
-            )
-        counted[user_id] = counted_attempt(list(sessions.values()), rules["max_attempts"])
+    # teacher decided them. IN (FR-070, FR-072): every submitted attempt's grade, weighted as the
+    # template says; the one that counts per student — the first with one attempt, else the best.
+    state = graded_attempts(repo, template_id, students)
+    rows, by_session = state["rows"], state["by_session"]
+    attempts, counted = state["attempts"], state["counted"]
     analysis = template_results(
         rows, students, counted={u: a["session_id"] for u, a in counted.items()}
     )
@@ -1062,15 +1038,7 @@ def exam_template_results(template_id: int, user: CurrentUser, repo: RepoDep):
 # ── Spec 006 AB3: the teacher decides, on record (FR-065 … FR-067) ─────────────────
 
 
-def _graded(answer: dict) -> dict:
-    """An open answer with the grade that counts now and whether a teacher set it."""
-    return {
-        **answer,
-        "grade": current_grade(
-            answer["kind"], answer["auto_correct"], answer["ai_status"], answer["teacher_grade"]
-        ),
-        "manual": answer["teacher_grade"] is not None,
-    }
+_graded = graded  # an open answer with the grade that counts now (FR-067)
 
 
 @router.get("/exam-templates/{template_id}/open-answers")

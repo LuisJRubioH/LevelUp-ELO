@@ -283,7 +283,8 @@ function GroupBatch({ onCreated }: { onCreated: () => void }) {
     staleTime: 60_000,
   });
   const teachers = (users?.users ?? []).filter(
-    (u) => u.role === "teacher" && Boolean(u.approved) && Boolean(u.active),
+    // Spec 006 OB (FR-085): a read-only account owns no group.
+    (u) => u.role === "teacher" && Boolean(u.approved) && Boolean(u.active) && !u.observer_institution,
   );
 
   const send = async (dryRun: boolean) => {

@@ -1212,6 +1212,13 @@ class SQLiteRepository:
         self._create_exam_open_questions(cursor)
         self._add_exam_attempts(cursor)
         self._add_exam_saved_answers(cursor)
+        self._add_observer_accounts(cursor)
+
+    def _add_observer_accounts(self, cursor):
+        """Spec 006 OB (FR-085 … FR-088): a read-only account — a teacher account marked with the
+        institution whose students it observes (NULL: an ordinary teacher). A new role would
+        change the CHECK on `users.role`, which is not additive (R8)."""
+        self._add_column_if_not_exists(cursor, "users", "observer_institution", "TEXT")
 
     def _add_exam_saved_answers(self, cursor):
         """Spec 006 GU (FR-078 … FR-081): every answer a student marks in an exam session, saved
@@ -2007,7 +2014,8 @@ class SQLiteRepository:
         cursor = conn.cursor()
         cursor.execute(
             "SELECT id, username, role, group_id, education_level, current_elo, active, approved, "
-            "security_version, must_change_password, display_name, access_until "
+            "security_version, must_change_password, display_name, access_until, "
+            "observer_institution "
             "FROM users WHERE id = ?",
             (user_id,),
         )
@@ -2028,6 +2036,7 @@ class SQLiteRepository:
             "must_change_password": bool(row[9]),
             "display_name": row[10],
             "access_until": row[11] or None,
+            "observer_institution": row[12],
         }
 
     def login_user(self, username, password):
@@ -3299,7 +3308,7 @@ class SQLiteRepository:
             cursor = conn.execute(
                 """
                 SELECT u.id, u.username, u.display_name, u.role, u.education_level, u.approved, u.active,
-                       u.must_change_password, u.access_until,
+                       u.must_change_password, u.access_until, u.observer_institution,
                        u.created_at, g.name AS group_name, si.identification
                 FROM users u
                 LEFT JOIN groups g ON u.group_id = g.id
@@ -3396,9 +3405,14 @@ class SQLiteRepository:
         finally:
             conn.close()
 
-    def create_teacher_account(self, admin_id, username, temporary_password, email=None):
+    def create_teacher_account(
+        self, admin_id, username, temporary_password, email=None, observer_institution=None
+    ):
         """FR-031: an approved teacher with a temporary password to change at first access,
-        recorded with who created it. Returns (ok, message, user_id)."""
+        recorded with who created it. Spec 006 OB (FR-085): with `observer_institution`, a
+        read-only account of that institution, recorded as `observer_created` with the
+        institution. Returns (ok, message, user_id)."""
+        observer = (observer_institution or "").strip() or None
         if email is not None:
             email = email.strip() or None
         if email is not None:
@@ -3414,18 +3428,24 @@ class SQLiteRepository:
                 return False, "Solo un administrador puede crear docentes.", None
             cursor.execute(
                 "INSERT INTO users (username, password_hash, role, approved, active,"
-                " rating_deviation, email, must_change_password, created_by)"
-                " VALUES (?, ?, 'teacher', 1, 1, 350.0, ?, 1, ?)",
-                (username, password_hash, email, admin_id),
+                " rating_deviation, email, must_change_password, created_by,"
+                " observer_institution)"
+                " VALUES (?, ?, 'teacher', 1, 1, 350.0, ?, 1, ?, ?)",
+                (username, password_hash, email, admin_id, observer),
             )
             user_id = cursor.lastrowid
             cursor.execute(
-                "INSERT INTO audit_account_events (actor_id, user_id, action)"
-                " VALUES (?, ?, 'teacher_created')",
-                (admin_id, user_id),
+                "INSERT INTO audit_account_events (actor_id, user_id, action, detail)"
+                " VALUES (?, ?, ?, ?)",
+                (
+                    admin_id,
+                    user_id,
+                    "observer_created" if observer else "teacher_created",
+                    json.dumps({"institution": observer}) if observer else None,
+                ),
             )
             conn.commit()
-            return True, "Docente creado.", int(user_id)
+            return True, "Observador creado." if observer else "Docente creado.", int(user_id)
         except sqlite3.IntegrityError:
             conn.rollback()
             return False, "El nombre de usuario ya existe.", None
@@ -4180,7 +4200,7 @@ class SQLiteRepository:
                 return False, "Solo un administrador crea grupos para un docente.", None
             cursor.execute(
                 "SELECT 1 FROM users WHERE id = ? AND role = 'teacher' AND approved = 1"
-                " AND active = 1",
+                " AND active = 1 AND observer_institution IS NULL",
                 (teacher_id,),
             )
             if cursor.fetchone() is None:
@@ -8359,6 +8379,68 @@ class SQLiteRepository:
         affected = cursor.rowcount
         conn.close()
         return affected > 0
+
+    def list_group_students_activity(self, group_ids: list[int], days: int = 30) -> list[dict]:
+        """Spec 006 OB (FR-086): the active, non-test students whose main group is one of
+        `group_ids` — display name, grade, group — with their practice answers in the last `days`
+        days and the day they last answered."""
+        if not group_ids:
+            return []
+        marks = ", ".join("?" for _ in group_ids)
+        conn = self.get_connection()
+        try:
+            rows = conn.execute(
+                "SELECT u.id, u.display_name, u.grade, u.group_id,"
+                " (SELECT COUNT(*) FROM attempts a WHERE a.user_id = u.id"
+                "  AND a.timestamp >= datetime('now', ?)),"
+                " (SELECT MAX(a.timestamp) FROM attempts a WHERE a.user_id = u.id)"
+                " FROM users u WHERE u.role = 'student' AND u.active = 1"
+                f" AND COALESCE(u.is_test_user, 0) = 0 AND u.group_id IN ({marks})"
+                " ORDER BY u.id",
+                ("-%d days" % days, *group_ids),
+            ).fetchall()
+        finally:
+            conn.close()
+        return [
+            {
+                "user_id": r[0],
+                "display_name": r[1],
+                "grade": r[2],
+                "group_id": r[3],
+                "answers": int(r[4]),
+                "last_activity": str(r[5])[:10] if r[5] else None,
+            }
+            for r in rows
+        ]
+
+    def list_templates_for_groups(self, group_ids: list[int]) -> list[dict]:
+        """Spec 006 OB (FR-087): every assignment of a template to one of `group_ids`, with the
+        template's title and course, oldest template first."""
+        if not group_ids:
+            return []
+        marks = ", ".join("?" for _ in group_ids)
+        conn = self.get_connection()
+        try:
+            rows = conn.execute(
+                "SELECT et.id, et.title, et.course_id, ea.group_id, ea.starts_at, ea.ends_at"
+                " FROM exam_assignments ea JOIN exam_templates et ON et.id = ea.template_id"
+                f" WHERE ea.group_id IN ({marks}) AND et.archived = 0"
+                " ORDER BY et.id, ea.group_id",
+                tuple(group_ids),
+            ).fetchall()
+        finally:
+            conn.close()
+        return [
+            {
+                "template_id": r[0],
+                "title": r[1],
+                "course_id": r[2],
+                "group_id": r[3],
+                "starts_at": r[4],
+                "ends_at": r[5],
+            }
+            for r in rows
+        ]
 
     def list_assignments_for_template(self, template_id: int) -> list[dict]:
         conn = self.get_connection()

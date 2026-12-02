@@ -17,6 +17,7 @@ const en: TranslationKeys = {
     users: "Users",
     reports: "Reports",
     audit: "Audit",
+    observer: "My institution",
     import: "Import students",
   },
 
@@ -479,6 +480,14 @@ const en: TranslationKeys = {
     createTeacherUsername: "Username",
     createTeacherEmail: "Email (optional)",
     createTeacherSubmit: "Create teacher",
+    // Spec 006 OB — read-only accounts of an institution
+    createObserverTitle: "Create observer (read only)",
+    createObserverHint:
+      "For a teacher of another institution: sees the participation, test results and manual changes of their institution's students, without changing or downloading anything. Gets a temporary password.",
+    createObserverUsername: "Observer username",
+    createObserverInstitution: "Institution observed",
+    createObserverSubmit: "Create observer",
+    observerOf: "observer · {{institution}}",
     // Spec 004 E3 — students created one by one and last day of access
     createStudentTitle: "Create student",
     createStudentHint:

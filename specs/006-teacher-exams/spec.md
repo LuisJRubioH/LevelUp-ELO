@@ -7,7 +7,7 @@
 **Status**: Approved by the owner (2026-10-19), with N1 … N11 as recommended except N10's range
 buttons, which get a use (FR-043). Written from the as-is survey
 (`docs/sdd/teacher-exams-survey.md`, LuisJRubioH/LevelUp-ELO#43), re-verified on 2026-10-19 (its
-§ 7). Delivery A pins what already holds; X1, X2, C1, P1, RV, RS, AL, AB1, AB2, AB3, IN, SO, GU and CO are implemented. RV
+§ 7). Delivery A pins what already holds; X1, X2, C1, P1, RV, RS, AL, AB1, AB2, AB3, IN, SO, GU, CO and OB are implemented. RV
 (2026-10-21) fixed three findings of the 2026-10-20 review before the switch. RS (2026-11-25)
 resumes a started template instead of restarting it, ahead of the 2027 municipal olympiad, whose
 virtual phases are templates taken once. AL (2026-11-25) shows each template session its items
@@ -36,6 +36,11 @@ the student knows on a first try, without changing any rating.
 - `src/domain/exams/results.py` — a template's results per student and per item (X2, IN)
 - `src/domain/exams/draw.py` — each attempt's draw: one item per difficulty band, one open question
   of each kind, the unseen first (SO)
+- `api/exam_attempts.py` — every submitted attempt graded and the one that counts, read by the
+  teacher's results and the observer's view (IN, OB)
+- `api/routers/observer.py` — the read-only view of an institution's teacher (OB)
+- `frontend/src/pages/Observer/Observer.tsx`, `frontend/src/api/observer.ts`,
+  `frontend/src/lib/openGrade.ts` — the observer's screen and how an open grade reads (OB)
 - `api/open_answer_review.py` — the AI's proposal, after the response is sent (AB2)
 - `src/infrastructure/external_api/math_procedure_review.py` — the vision call for a procedure
   photo (AB2; shared with spec 005)
@@ -74,6 +79,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **IN** | Attempts and practice tests (olympiad, December version of the project): a template allows the attempts its teacher sets (one by default, up to five, or unlimited), an attempt run out unsubmitted is used, the best grade counts with several; a practice test («simulacro») is marked as never counting; an attempt's grade weighs the open questions as the template says; a started template keeps these rules | closed |
 | **SO** | A different test per attempt (olympiad, December version): a template whose teacher sets how many items each attempt draws is a bank — an attempt takes that many items of comparable difficulty (one per difficulty band) and one open question of each kind, what the student has not seen first; a resume keeps the draw; the submission and the photos answer only what was drawn | closed |
 | **GU** | Each answer saved as it is marked (olympiad, December version: the final on the finalists' phones, its live board): the option marked for an item and the text typed for a short open question reach the server at once; a resume on any device gets them back; only the student's own running session, its items, their options and its short questions are accepted | closed |
+| **OB** | Read-only accounts (olympiad, adjustment 7): the admin creates, for a teacher of an institution, an account that sees the participation, the test results and the grades changed by hand of the students whose group is of that institution — never who changed a grade, never another institution — and changes nothing: no teacher route, no group, no export | closed |
 | **CO** | The code on the procedure's sheet and the same photo twice (olympiad, December version): each procedure question has its answer code from the start, which the student writes on the sheet — the code the teacher sees in the queue; two answers of a template whose photos share a fingerprint are marked with each other's code, in the queue and in the export | closed |
 
 ## Clarifications
@@ -216,6 +222,24 @@ request that completes a delivery marks it closed and fills all its rows.
   the session (no text, not submitted: no queue, report or grade reads it until the submission).
 - The same photo is flagged, not refused: the teacher decides, as with every grade (AB3). The
   comparison stays within the template — the olympiad's tests are one template per grade and phase.
+
+### Session 2026-12-02 (delivery OB)
+
+- The olympiad's adjustment 7: «cuentas de solo lectura para los docentes de las otras
+  instituciones», kept by the owner (2026-12-02: «Mantenerlo»; «sigue con las cuentas de solo
+  lectura»). What they see, the owner chose: participation, the results of the tests and the
+  record of manual changes — and no export.
+- Whose students: those whose main group belongs to the observer's institution, compared by
+  spec 009's key (spec 009 FR-024) — the groups the batch of spec 009 GB creates per institution
+  and grade.
+  The tests are those assigned to those groups, archived ones left out; a practice test is shown
+  and marked as never counting.
+- The account is a teacher account marked with the institution (`users.observer_institution`):
+  a new role would change the CHECK on `users.role`, which is not an additive migration (R8). The
+  mark is what every teacher route refuses, and what keeps the account out of group ownership.
+- Names: the display name, never the username (spec 009); a manual change says when, from what,
+  to what and why, never who — the institutions see that a grade was changed by hand (AB3), the
+  grader stays the committee's. The answer's code is not shown: the procedure is graded blind.
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -459,6 +483,31 @@ same in the teacher's queue; two students sending one photo are marked with each
    teacher opens the queue, **Then** each is marked with the other's code, and a different photo
    is not marked.
 
+### User Story 13 - An institution's teacher follows their students, read only (Priority: P2) — OB
+
+**Why this priority**: the olympiad's institutions ask to see how their students take part and
+how they were graded, without access to anyone else's students and without changing anything.
+
+**Independent Test**: on both engines, an observer of an institution sees its students'
+participation, results and manual changes, nothing of another institution, and is refused on
+every teacher route.
+
+**Acceptance Scenarios**:
+
+1. **US13-AS1** — **Given** the admin, **When** they create an observer with a username and an
+   institution, **Then** the account gets a temporary password to change at first access, signs
+   in to its own view, and the creation is recorded with the institution.
+2. **US13-AS2** — **Given** an observer, **When** it opens its view, **Then** it sees its
+   institution's groups and students by display name, each one's recent answers and last
+   activity, and every test assigned to those groups with each student's submitted attempts and
+   the grade that counts — a student who did not take it shown as such.
+3. **US13-AS3** — **Given** a grade of one of those students changed by hand, **When** the
+   observer opens its view, **Then** it sees when, before, after and the reason, never who.
+4. **US13-AS4** — **Given** students of another institution, **When** the observer opens its
+   view, **Then** none of them, their tests or their changes appear.
+5. **US13-AS5** — **Given** an observer, **When** it calls any teacher route, **Then** it gets
+   403; the admin cannot give it a group; the view is 403 for any other account.
+
 ### Edge Cases
 
 - **A student moved to another group** keeps their first submissions; the former teacher keeps
@@ -654,6 +703,27 @@ same in the teacher's queue; two students sending one photo are marked with each
 - **FR-084** [CHANGE]: The export's «Abiertas» sheet shall name, for each answer, the codes of the
   other answers of its template sent with the same photo.
 
+**Read-only accounts (OB)**
+
+- **FR-085** [CHANGE]: When the admin creates an observer with a username and an institution,
+  the system shall create an approved teacher account marked with that institution, with a
+  temporary password to change at first access (spec 004 FR-031), record the creation with the
+  institution, and tell the sign-in and the profile the mark; the system shall answer 403 to the
+  observer on every teacher route and refuse it as a group's owner; a missing institution or a bad
+  username is 400.
+- **FR-086** [CHANGE]: The system shall give an observer, and only an observer (else 403), the
+  groups whose institution matches its own by spec 009's key and the active, non-test students
+  whose main group is one of them — named by their display name, never their username — with their
+  practice answers in the last 30 days and their last activity.
+- **FR-087** [CHANGE]: For every non-archived test assigned to one of those groups, the system
+  shall give the observer, per student of the institution, the submitted attempts and the grade of
+  the attempt that counts (FR-070, FR-072), computed as for the template's teacher, and whether
+  the test is a practice test.
+- **FR-088** [CHANGE]: The system shall give the observer every manual grade (FR-066) of those
+  students' open answers in those tests — the student, the test, the question's position, when,
+  before, after and the reason — and never who set it or the answer's code; the observer's view
+  shall offer no export and no control that changes anything.
+
 **Templates and results (X2)**
 
 - **FR-030** [CHANGE]: While a template has no assignment, the system shall show it to no student
@@ -770,6 +840,8 @@ spec 001 FR-024m (delivery PM). The earlier approval of a 409 was withdrawn.
   run out unsubmitted from them.
 - Reading the code written on a photographed sheet automatically, and comparing photos across
   templates or by likeness rather than by fingerprint.
+- An observer of several institutions, an observer's export, and a per-student view beyond the
+  figures of FR-086 … FR-088 (OB).
 
 ## Traceability *(mandatory)*
 
@@ -822,6 +894,11 @@ closes their delivery.
 | US11-AS3 | GU | `tests/integration/test_spec006_gu_saved.py::test_spec006_gu_a_submitted_or_ran_out_session_takes_no_more` |
 | US12-AS1 | CO | `tests/integration/test_spec006_co_code.py::test_spec006_co_the_code_is_there_before_the_photo_and_is_the_queues`<br>`frontend/e2e/spec006-co-code.spec.ts › el estudiante ve el código que escribe en su hoja` |
 | US12-AS2 | CO | `tests/integration/test_spec006_co_code.py::test_spec006_co_the_same_photo_twice_is_marked`<br>`frontend/e2e/spec006-co-code.spec.ts › el docente ve cuando dos respuestas traen la misma foto` |
+| US13-AS1 | OB | `tests/integration/test_spec006_ob_observer.py::test_spec006_ob_the_admin_creates_an_observer_that_signs_in_to_its_view`<br>`frontend/e2e/spec006-ob-observer.spec.ts › el admin crea un observador de una institución y ve su contraseña temporal` |
+| US13-AS2 | OB | `tests/integration/test_spec006_ob_observer.py::test_spec006_ob_an_observer_sees_its_institutions_participation_and_results`<br>`frontend/e2e/spec006-ob-observer.spec.ts › el observador entra a su vista: participación, resultados y cambios manuales` |
+| US13-AS3 | OB | `tests/integration/test_spec006_ob_observer.py::test_spec006_ob_an_observer_sees_the_manual_changes_never_who`<br>`frontend/e2e/spec006-ob-observer.spec.ts › el observador entra a su vista: participación, resultados y cambios manuales` |
+| US13-AS4 | OB | `tests/integration/test_spec006_ob_observer.py::test_spec006_ob_an_observer_sees_nothing_of_another_institution` |
+| US13-AS5 | OB | `tests/integration/test_spec006_ob_observer.py::test_spec006_ob_an_observer_changes_nothing` |
 | FR-001 | A | `tests/api/test_student.py::TestExamMode::test_exam_start`<br>`tests/api/test_spec001_answer_pins.py::test_spec001_no_response_carries_the_correct_option` |
 | FR-002 | A | `tests/api/test_student.py::TestExamMode::test_exam_submit_empty` |
 | FR-003 | A | `tests/integration/test_exam_submit_deadline.py::test_a_submission_just_after_the_limit_is_graded`<br>`tests/integration/test_exam_submit_deadline.py::test_a_submission_long_after_the_limit_is_refused`<br>`frontend/e2e/exam-deadline.spec.ts › se envía al vencer el tiempo aunque el navegador haya frenado el temporizador`<br>`frontend/e2e/exam-deadline.spec.ts › un rechazo del servidor no se reintenta y muestra su motivo` |
@@ -882,3 +959,7 @@ closes their delivery.
 | FR-082 | CO | `tests/integration/test_spec006_co_code.py::test_spec006_co_the_code_is_there_before_the_photo_and_is_the_queues`<br>`frontend/e2e/spec006-co-code.spec.ts › el estudiante ve el código que escribe en su hoja` |
 | FR-083 | CO | `tests/integration/test_spec006_co_code.py::test_spec006_co_the_same_photo_twice_is_marked`<br>`tests/unit/domain/test_spec006_open_answers.py::test_spec006_co_answers_sharing_a_photo_name_each_other`<br>`frontend/e2e/spec006-co-code.spec.ts › el docente ve cuando dos respuestas traen la misma foto` |
 | FR-084 | CO | `tests/integration/test_spec006_co_code.py::test_spec006_co_the_export_says_which_photo_repeats` |
+| FR-085 | OB | `tests/integration/test_spec006_ob_observer.py::test_spec006_ob_the_admin_creates_an_observer_that_signs_in_to_its_view`<br>`tests/integration/test_spec006_ob_observer.py::test_spec006_ob_an_observer_changes_nothing`<br>`tests/integration/test_spec006_ob_observer.py::test_spec006_ob_what_the_admin_is_refused`<br>`frontend/e2e/spec006-ob-observer.spec.ts › el admin crea un observador de una institución y ve su contraseña temporal` |
+| FR-086 | OB | `tests/integration/test_spec006_ob_observer.py::test_spec006_ob_an_observer_sees_its_institutions_participation_and_results`<br>`tests/integration/test_spec006_ob_observer.py::test_spec006_ob_an_observer_sees_nothing_of_another_institution`<br>`tests/integration/test_spec006_ob_observer.py::test_spec006_ob_an_observer_changes_nothing` |
+| FR-087 | OB | `tests/integration/test_spec006_ob_observer.py::test_spec006_ob_an_observer_sees_its_institutions_participation_and_results`<br>`frontend/e2e/spec006-ob-observer.spec.ts › el observador entra a su vista: participación, resultados y cambios manuales` |
+| FR-088 | OB | `tests/integration/test_spec006_ob_observer.py::test_spec006_ob_an_observer_sees_the_manual_changes_never_who`<br>`frontend/e2e/spec006-ob-observer.spec.ts › el observador entra a su vista: participación, resultados y cambios manuales` |

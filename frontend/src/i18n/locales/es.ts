@@ -15,6 +15,7 @@ const es = {
     users: "Usuarios",
     reports: "Reportes",
     audit: "Auditoría",
+    observer: "Mi institución",
     import: "Importar estudiantes",
   },
 
@@ -480,6 +481,14 @@ const es = {
     createTeacherUsername: "Usuario",
     createTeacherEmail: "Correo (opcional)",
     createTeacherSubmit: "Crear docente",
+    // Spec 006 OB — cuentas de solo lectura de una institución
+    createObserverTitle: "Crear observador (solo lectura)",
+    createObserverHint:
+      "Para un docente de otra institución: ve la participación, los resultados de las pruebas y los cambios manuales de los estudiantes de su institución, sin cambiar ni descargar nada. Recibe una contraseña temporal.",
+    createObserverUsername: "Usuario del observador",
+    createObserverInstitution: "Institución que observa",
+    createObserverSubmit: "Crear observador",
+    observerOf: "observador · {{institution}}",
     // Spec 004 E3 — estudiantes creados uno a uno y último día de acceso
     createStudentTitle: "Crear estudiante",
     createStudentHint:

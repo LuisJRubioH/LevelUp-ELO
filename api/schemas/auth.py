@@ -44,6 +44,8 @@ class TokenResponse(BaseModel):
     must_change_password: bool = False
     # Spec 004 FR-020: the account's own display name (None on existing accounts).
     display_name: str | None = None
+    # Spec 006 OB (FR-085): the institution a read-only account observes; None for any other.
+    observer_institution: str | None = None
 
 
 class PasswordChangeRequest(BaseModel):
@@ -71,6 +73,8 @@ class UserProfile(BaseModel):
     # FR-014: an imported account's name is changed by the admin only.
     identification: str | None = None
     display_name_locked: bool = False
+    # Spec 006 OB (FR-085): the institution a read-only account observes.
+    observer_institution: str | None = None
 
 
 class DisplayNameRequest(BaseModel):

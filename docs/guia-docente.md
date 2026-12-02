@@ -17,6 +17,17 @@ administrador la aprueba. Mientras tanto puedes entrar pero no ves grupos.
 La consola está pensada para **escritorio** (1280 px). La vista de estudiante es
 la que está pensada para celular.
 
+**Cuenta de observador (solo lectura).** En la olimpiada, el docente de una
+institución que no organiza puede recibir del administrador una cuenta de
+observador de su institución. Con ella no hay consola: entra a **Mi institución**,
+donde ve, de los estudiantes cuyo grupo es de su institución, la **participación**
+(respuestas de los últimos 30 días y última actividad), los **resultados de las
+pruebas** asignadas a esos grupos (intentos enviados y la nota que cuenta; un
+simulacro aparece marcado como «no cuenta») y los **cambios manuales** de las
+preguntas abiertas: cuándo, de qué a qué y por qué — nunca quién calificó, ni el
+código de la respuesta, porque el procedimiento se califica a ciegas. No puede
+cambiar nada, no tiene grupos y no descarga datos. Ve solo a su institución.
+
 ---
 
 ## 2 · Grupos

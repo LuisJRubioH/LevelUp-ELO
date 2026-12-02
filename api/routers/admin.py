@@ -24,6 +24,8 @@ Endpoints del panel de administración:
   PUT  /admin/groups/{id}/institution   → institución y grado de un grupo existente (auditado)
   GET  /admin/groups?without_institution=true → solo los grupos sin institución, con su número
   GET  /admin/institutions              → las instituciones registradas, una por clave
+  Spec 006 OB:
+  POST /admin/observers                 → crea una cuenta de solo lectura de una institución
 """
 
 import re
@@ -83,6 +85,13 @@ class CreateTeacherRequest(BaseModel):
     email: str | None = Field(default=None, max_length=254)
 
 
+class CreateObserverRequest(BaseModel):
+    """Spec 006 OB (FR-085). The institution is checked by the handler: a 422 would echo it."""
+
+    username: str = Field(..., max_length=50)
+    institution: str = Field(default="", max_length=200)
+
+
 class CreateStudentRequest(BaseModel):
     """Spec 004 FR-040. Name, level, grade and last day are checked by the account rules; a 422
     here would echo the body back, so the fields are loose on purpose."""
@@ -136,6 +145,37 @@ def create_teacher(body: CreateTeacherRequest, user: CurrentUser, repo: RepoDep)
     if not ok:
         raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail=message)
     return {"user_id": teacher_id, "username": username, "temporary_password": temporary}
+
+
+@router.post("/observers", status_code=status.HTTP_201_CREATED)
+def create_observer(body: CreateObserverRequest, user: CurrentUser, repo: RepoDep):
+    """Spec 006 OB (FR-085): a read-only account for a teacher of `institution` — a temporary
+    password changed at first access, like a teacher's (FR-031); recorded with who created it and
+    the institution. It sees its institution's students and uses no teacher route."""
+    username = body.username.strip()
+    if not _USERNAME.match(username):
+        raise HTTPException(
+            status_code=status.HTTP_400_BAD_REQUEST,
+            detail="Usuario de 3 a 50 caracteres: letras, números, punto, guion, guion bajo o @.",
+        )
+    institution = " ".join(body.institution.split())
+    if comparable_key(institution) is None:
+        raise HTTPException(
+            status_code=status.HTTP_400_BAD_REQUEST,
+            detail="Escribe la institución que va a observar.",
+        )
+    temporary = generate_temporary_password()
+    ok, message, observer_id = repo.create_teacher_account(
+        user["user_id"], username, temporary, observer_institution=institution
+    )
+    if not ok:
+        raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail=message)
+    return {
+        "user_id": observer_id,
+        "username": username,
+        "institution": institution,
+        "temporary_password": temporary,
+    }
 
 
 @router.post("/students", status_code=status.HTTP_201_CREATED)

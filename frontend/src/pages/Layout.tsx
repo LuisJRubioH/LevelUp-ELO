@@ -46,6 +46,9 @@ const teacherNav: NavItem[] = [
   { path: "/teacher/export", label: "nav.export", icon: "📥" },
 ];
 
+/** Spec 006 OB (FR-085): a read-only account's only screen. */
+const observerNav: NavItem[] = [{ path: "/observer", label: "nav.observer", icon: "👁" }];
+
 const adminNav: NavItem[] = [
   { path: "/admin", label: "nav.users", icon: "👤" },
   { path: "/admin/groups", label: "nav.groups", icon: "🏫" },
@@ -155,8 +158,14 @@ export function Layout({ children }: LayoutProps) {
     };
   }, [user?.role, user?.user_id]);
 
-  const navItems =
-    user?.role === "admin" ? adminNav : user?.role === "teacher" ? teacherNav : studentNav;
+  // Spec 006 OB (FR-085): a read-only account has its view and nothing else.
+  const navItems = user?.observer_institution
+    ? observerNav
+    : user?.role === "admin"
+      ? adminNav
+      : user?.role === "teacher"
+        ? teacherNav
+        : studentNav;
 
   const handleLogout = async () => {
     try {

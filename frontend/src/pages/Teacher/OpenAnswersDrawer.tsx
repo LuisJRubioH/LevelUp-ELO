@@ -6,6 +6,7 @@
  */
 import { useCallback, useEffect, useState } from "react";
 import { MathText } from "../../components/Math/MathContent";
+import { openGradeLabel } from "../../lib/openGrade";
 import {
   teacherApi,
   type ExamTemplate,
@@ -20,12 +21,7 @@ const CRITERIA: { key: string; label: string }[] = [
   { key: "justificacion", label: "Justificación" },
 ];
 
-function gradeLabel(grade: OpenGrade | null): string {
-  if (!grade) return "pendiente";
-  if ("correct" in grade) return grade.correct ? "correcta" : "incorrecta";
-  const total = CRITERIA.reduce((sum, c) => sum + ((grade as Record<string, number>)[c.key] ?? 0), 0);
-  return `${total}/12`;
-}
+const gradeLabel = openGradeLabel;
 
 function Photo({ answerId }: { answerId: number }) {
   const [url, setUrl] = useState<string | null>(null);

@@ -596,6 +596,65 @@ function CreateGroupForTeacher({ uid }: { uid: number }) {
   );
 }
 
+/** Spec 006 OB (FR-085): a read-only account for a teacher of an institution — it sees that
+ * institution's students and changes nothing. The temporary password is shown once. */
+function CreateObserverSection({ onIssued }: { onIssued: (p: TemporaryPassword & { username: string }) => void }) {
+  const { t } = useTranslation();
+  const qc = useQueryClient();
+  const [username, setUsername] = useState("");
+  const [institution, setInstitution] = useState("");
+  const create = useMutation({
+    mutationFn: () => adminApi.createObserver({ username: username.trim(), institution }),
+    onSuccess: (res) => {
+      onIssued({ ...res, username: res.username ?? username.trim() });
+      setUsername("");
+      setInstitution("");
+      qc.invalidateQueries({ queryKey: ["admin-users"] });
+    },
+  });
+  return (
+    <form
+      onSubmit={(e) => {
+        e.preventDefault();
+        create.mutate();
+      }}
+      className="bg-slate-800 border border-slate-700 rounded-xl p-4 space-y-3"
+      aria-label={t("adminUsers.createObserverTitle")}
+    >
+      <div>
+        <h3 className="text-sm font-semibold text-slate-200">{t("adminUsers.createObserverTitle")}</h3>
+        <p className="text-xs text-slate-500">{t("adminUsers.createObserverHint")}</p>
+      </div>
+      <div className="flex gap-3 flex-wrap">
+        <input
+          required
+          value={username}
+          onChange={(e) => setUsername(e.target.value)}
+          placeholder={t("adminUsers.createTeacherUsername")}
+          aria-label={t("adminUsers.createObserverUsername")}
+          className={FIELD}
+        />
+        <input
+          required
+          value={institution}
+          onChange={(e) => setInstitution(e.target.value)}
+          placeholder={t("adminUsers.createObserverInstitution")}
+          aria-label={t("adminUsers.createObserverInstitution")}
+          className={`${FIELD} min-w-64`}
+        />
+        <Button size="sm" type="submit" loading={create.isPending}>
+          {t("adminUsers.createObserverSubmit")}
+        </Button>
+      </div>
+      {create.isError && (
+        <p role="alert" className="text-xs text-red-400">
+          {(create.error as Error).message}
+        </p>
+      )}
+    </form>
+  );
+}
+
 function UserRow({
   user,
   onIssued,
@@ -676,6 +735,11 @@ function UserRow({
       </td>
       <td className="px-4 py-3">
         <RoleBadge role={user.role} />
+        {user.observer_institution ? (
+          <span className="block mt-1 text-[11px] text-teal-300">
+            {t("adminUsers.observerOf", { institution: user.observer_institution })}
+          </span>
+        ) : null}
       </td>
       <td className="px-4 py-3 text-sm text-slate-400">
         {user.education_level ?? "—"}
@@ -731,7 +795,9 @@ function UserRow({
               {t("adminUsers.changeName")}
             </Button>
           ) : null}
-          {user.role === "teacher" && user.approved && isActive ? <CreateGroupForTeacher uid={uid} /> : null}
+          {user.role === "teacher" && user.approved && isActive && !user.observer_institution ? (
+            <CreateGroupForTeacher uid={uid} />
+          ) : null}
         </div>
       </td>
     </tr>
@@ -783,6 +849,7 @@ export function AdminUsers() {
       {issued ? <TemporaryPasswordNotice issued={issued} onClose={() => setIssued(null)} /> : null}
       <CreateStudentSection onIssued={setIssued} />
       <CreateTeacherSection onIssued={setIssued} />
+      <CreateObserverSection onIssued={setIssued} />
 
       {/* Filtros */}
       <div className="flex gap-3 flex-wrap">

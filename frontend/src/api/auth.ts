@@ -33,6 +33,8 @@ export interface TokenResponse {
   must_change_password?: boolean;
   /** Spec 004 FR-020: the account's own display name (null on existing accounts). */
   display_name?: string | null;
+  /** Spec 006 OB (FR-085): the institution a read-only account observes; null otherwise. */
+  observer_institution?: string | null;
 }
 
 export interface PasswordChange {
@@ -54,6 +56,8 @@ export interface UserProfile {
   identification?: string | null;
   /** Spec 009 FR-014: an imported account's name is changed by the admin only. */
   display_name_locked?: boolean;
+  /** Spec 006 OB (FR-085): the institution a read-only account observes; null otherwise. */
+  observer_institution?: string | null;
 }
 
 export const authApi = {

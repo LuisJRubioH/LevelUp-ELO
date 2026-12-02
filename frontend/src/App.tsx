@@ -81,6 +81,11 @@ const TeacherExams = lazy(() =>
   import("./pages/Teacher/Exams").then((m) => ({ default: m.TeacherExams }))
 );
 
+// Spec 006 OB: la vista de solo lectura de una institución
+const Observer = lazy(() =>
+  import("./pages/Observer/Observer").then((m) => ({ default: m.Observer }))
+);
+
 // Admin — cargado bajo demanda
 const AdminUsers = lazy(() =>
   import("./pages/Admin/Users").then((m) => ({ default: m.AdminUsers }))
@@ -173,9 +178,22 @@ function PathRoute({ children }: { children: React.ReactNode }) {
 }
 
 function TeacherRoute({ children }: { children: React.ReactNode }) {
+  // Spec 006 OB (FR-085): a read-only account never opens the teacher console.
+  const observer = useAuthStore((s) => Boolean(s.user?.observer_institution));
+  if (observer) return <Navigate to="/observer" replace />;
   return (
     <RequireRole role="teacher">
       <TeacherLayout>{children}</TeacherLayout>
+    </RequireRole>
+  );
+}
+
+/** Spec 006 OB (FR-085, FR-086): the observer's view, for read-only accounts only. */
+function ObserverRoute({ children }: { children: React.ReactNode }) {
+  const observer = useAuthStore((s) => Boolean(s.user?.observer_institution));
+  return (
+    <RequireRole role="teacher">
+      {observer ? <Layout>{children}</Layout> : <Navigate to="/teacher" replace />}
     </RequireRole>
   );
 }
@@ -284,6 +302,12 @@ export default function App() {
               <Route
                 path="/teacher/exams"
                 element={<TeacherRoute><TeacherExams /></TeacherRoute>}
+              />
+
+              {/* ── Observador (solo lectura) ──────────────────────────── */}
+              <Route
+                path="/observer"
+                element={<ObserverRoute><Observer /></ObserverRoute>}
               />
 
               {/* ── Admin ──────────────────────────────────────────────── */}

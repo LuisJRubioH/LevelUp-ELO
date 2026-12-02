@@ -634,7 +634,9 @@ both ways by `tests/unit/application/test_repository_contracts.py`.
 `security/hashing_service.py`, `ml/calibration.py` (isotonic calibrator, display only).
 
 **`api/`** — `main.py`, `config.py` (settings + `validate_runtime()`), `dependencies.py`,
-`routers/{student,teacher,ai,auth,…}.py`, `websocket/{pvp,notifications}.py`.
+`routers/{student,teacher,observer,ai,auth,…}.py`, `exam_attempts.py` (a template's graded
+attempts and the one that counts, shared by the teacher's results and the observer, spec 006 OB),
+`websocket/{pvp,notifications}.py`.
 
 **`frontend/src/`** — `api/client.ts` (HTTP client), `stores/` (Zustand), `pages/Student/`,
 `pages/Teacher/`, `components/KatIA/SocraticChat.tsx`, `i18n/` (es is the source of truth, en
@@ -677,7 +679,7 @@ Never `pg_advisory_lock` or `pg_advisory_xact_lock` — `statement_timeout=60s` 
 
 | Table | Key fields |
 |---|---|
-| `users` | `role`, `approved`, `active`, `group_id`, `education_level`, `grade`, `is_test_user`, `rating_deviation`, `current_elo` (legacy, not written), `email` (partial UNIQUE, NULL ok), `security_version`, `must_change_password`, `display_name` (spec 004: what classmates and teachers see; NULL → the username), `access_until` (spec 004 E3: last day of access, inclusive, Colombian time; NULL never expires), `recovery_email` (spec 009 FR-018: not unique, never read by sign-in; `email` stays the sign-in e-mail) |
+| `users` | `role`, `approved`, `active`, `group_id`, `education_level`, `grade`, `is_test_user`, `rating_deviation`, `current_elo` (legacy, not written), `email` (partial UNIQUE, NULL ok), `security_version`, `must_change_password`, `display_name` (spec 004: what classmates and teachers see; NULL → the username), `access_until` (spec 004 E3: last day of access, inclusive, Colombian time; NULL never expires), `recovery_email` (spec 009 FR-018: not unique, never read by sign-in; `email` stays the sign-in e-mail), `observer_institution` (spec 006 OB: set on a read-only teacher account — the institution it observes; NULL for every other account) |
 | `student_course_topic_elo` | PK `(user_id, course_id, topic)`, `current_elo`, `rd`, `origin`, `approximate`, `legacy_source_key`, `reconciled_at` — the rating (R15) |
 | `student_topic_elo` | PK `(user_id, topic)` — legacy rows, read only by reconciliation |
 | `student_course_topic_elo_archive` | spec 008 T: fine-topic ratings merged into their coarse topic by `scripts/repairs/merge_fine_topic_ratings.py` (rule A), with `merged_into` |
@@ -869,6 +871,11 @@ fails or does not answer in time is a 502/503 with a fixed message — never exc
   · problem reports.
 - **teacher** — approval required · ELO dashboard · procedure review · AI analysis · CSV/XLSX export
   · cross-level invite codes.
+- **observer** (spec 006 OB) — a teacher account with `users.observer_institution` set, created by
+  the admin (`POST /api/admin/observers`): reads `GET /api/observer/summary` — its institution's
+  students (by main group, `comparable_key`), their participation, the results of the tests
+  assigned to their groups and the manual grade changes, never who — and nothing else: every
+  teacher route refuses it (`refuse_observer`), it owns no group, it exports nothing.
 - **admin** — approves teachers · reassigns students (audited) · activates/deactivates users ·
   problem-report notifications · imports students from the form's export, links and unlinks
   identifications, creates groups for a teacher (spec 009 I1) — one by one, or in a batch of one
