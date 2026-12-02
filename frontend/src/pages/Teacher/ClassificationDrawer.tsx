@@ -5,7 +5,12 @@
  */
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
-import { teacherApi, type Classification, type ExamTemplate } from "../../api/teacher";
+import {
+  teacherApi,
+  type Classification,
+  type ExamTemplate,
+  type RecordFormat,
+} from "../../api/teacher";
 import { STATUS_LABEL } from "../../lib/classification";
 
 
@@ -29,6 +34,11 @@ export function ClassificationDrawer({
       .then(setData)
       .catch((e) => setErr(e instanceof Error ? e.message : "No se pudo cargar la clasificación."));
   }, [template.id]);
+
+  const download = (format: RecordFormat) =>
+    teacherApi
+      .downloadRecord(template.id, format)
+      .catch((e) => setErr(e instanceof Error ? e.message : "No se pudo descargar el acta."));
 
   const rule =
     data?.tie_rule === "break"
@@ -63,6 +73,17 @@ export function ClassificationDrawer({
                   : "Sin cupo: solo el orden por institución y grado."}
           </p>
         </div>
+        {data && !data.practice && data.blocks.length > 0 && (
+          <div className="gd-section cl-record" aria-label="Acta">
+            <span>Acta de esta prueba{data.blocks.some((b) => !b.closed) ? " (saldrá como borrador)" : ""}:</span>
+            <button className="ex-act results" onClick={() => download("pdf")}>
+              Acta PDF
+            </button>
+            <button className="ex-act results" onClick={() => download("xlsx")}>
+              Acta Excel
+            </button>
+          </div>
+        )}
         <div className="gd-section">
           {err ? (
             <p className="oa-err" role="alert">

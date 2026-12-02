@@ -18,6 +18,7 @@ const en: TranslationKeys = {
     reports: "Reports",
     audit: "Audit",
     observer: "My institution",
+    records: "Records",
     import: "Import students",
   },
 

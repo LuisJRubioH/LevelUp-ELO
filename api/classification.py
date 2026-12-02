@@ -97,10 +97,17 @@ def template_classification(repo, template: dict, institution: str | None = None
             "top_score": None,
             "previous": previous.get(student["user_id"]),
             "attempts": len(state["attempts"].get(student["user_id"], {})),
+            # Spec 006 AC (FR-100): what the record marks on the attempt that counts.
+            "ran_out": False,
+            "manual": 0,
         }
         if counted:
             entry["grade"] = counted["grade"]
             entry["pending"] = bool(counted["pending"])
+            entry["ran_out"] = bool(counted.get("ran_out"))
+            entry["manual"] = sum(
+                1 for a in state["by_session"].get(counted["attempt_id"], []) if a["manual"]
+            )
             entry["open_score"] = round(
                 open_part(state["by_session"].get(counted["attempt_id"], []))[0], 1
             )

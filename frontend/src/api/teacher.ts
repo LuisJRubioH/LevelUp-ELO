@@ -519,6 +519,13 @@ export const teacherApi = {
 
   downloadXlsx: () => _downloadBlob("/api/teacher/export/xlsx", "levelup_datos_completos.xlsx"),
 
+  /** Spec 006 AC (FR-099): a template's record — a PDF to sign or an Excel sheet. */
+  downloadRecord: (template_id: number, format: RecordFormat) =>
+    _downloadBlob(
+      `/api/teacher/exam-templates/${template_id}/record?format=${format}`,
+      `acta-${template_id}.${format}`,
+    ),
+
   // ── Sprint C: plantillas de examen del docente ───────────────────────────
   allCourses: () => api.get<{ id: string; name: string; block: string }[]>("/api/teacher/courses"),
 
@@ -682,6 +689,17 @@ export interface ExamTemplate {
   previous_template_id?: number | null;
 }
 
+/** Spec 006 AC: a record's file. */
+export type RecordFormat = "pdf" | "xlsx";
+
+export interface AdminExamTemplate {
+  id: number;
+  title: string;
+  course_id: string;
+  teacher: string | null;
+  created_at: string;
+}
+
 /** Spec 006 CL: `all` — every student tied at the cut goes on; `break` — the tie-breaks. */
 export type TieRule = "all" | "break";
 
@@ -819,6 +837,17 @@ export const adminApi = {
   // Spec 004 E2 (FR-029, FR-031)
   resetPassword: (user_id: number) =>
     api.post<TemporaryPassword>(`/api/admin/users/${user_id}/reset-password`),
+
+  /** Spec 006 AC (FR-102): every template not archived, to pick a record. */
+  examTemplates: () =>
+    api.get<{ templates: AdminExamTemplate[] }>("/api/admin/exam-templates"),
+
+  /** Spec 006 AC (FR-102): the record with each student's identification — the admin's alone. */
+  downloadRecord: (template_id: number, format: RecordFormat) =>
+    _downloadBlob(
+      `/api/admin/exam-templates/${template_id}/record?format=${format}`,
+      `acta-${template_id}.${format}`,
+    ),
 
   createTeacher: (body: { username: string; email?: string }) =>
     api.post<TemporaryPassword>("/api/admin/teachers", body),

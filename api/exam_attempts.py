@@ -45,6 +45,7 @@ def graded_attempts(repo, template_id: int, student_ids) -> dict:
                 "session_id": r["session_id"],
                 "attempt_id": r.get("attempt_id"),
                 "submitted_at": r["submitted_at"],
+                "ran_out": bool(r.get("ran_out")),  # spec 006 GS, AC
                 "mc": [0, 0],
             },
         )

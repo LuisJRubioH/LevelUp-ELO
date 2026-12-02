@@ -26,12 +26,15 @@ Endpoints del panel de administración:
   GET  /admin/institutions              → las instituciones registradas, una por clave
   Spec 006 OB:
   POST /admin/observers                 → crea una cuenta de solo lectura de una institución
+  Spec 006 AC:
+  GET  /admin/exam-templates            → las pruebas no archivadas, con su docente
+  GET  /admin/exam-templates/{id}/record → el acta, con la identificación de cada estudiante
 """
 
 import re
 from datetime import datetime, timezone
 
-from fastapi import APIRouter, HTTPException, Request, status
+from fastapi import APIRouter, HTTPException, Request, Response, status
 from pydantic import BaseModel, Field
 
 from api.config import settings
@@ -176,6 +179,43 @@ def create_observer(body: CreateObserverRequest, user: CurrentUser, repo: RepoDe
         "institution": institution,
         "temporary_password": temporary,
     }
+
+
+@router.get("/exam-templates")
+def exam_templates(user: CurrentUser, repo: RepoDep):
+    """Spec 006 AC (FR-102): every template not archived, with its teacher, to pick a record."""
+    teachers = {r["id"]: r["username"] for r in repo.get_accounts_admin() if r["role"] == "teacher"}
+    return {
+        "templates": [
+            {
+                "id": t["id"],
+                "title": t["title"],
+                "course_id": t["course_id"],
+                "teacher": teachers.get(t["teacher_id"]),
+                "created_at": str(t["created_at"]),
+            }
+            for t in repo.list_exam_templates()
+        ]
+    }
+
+
+@router.get("/exam-templates/{template_id}/record")
+def exam_template_record(template_id: int, user: CurrentUser, repo: RepoDep, format: str = "pdf"):
+    """Spec 006 AC (FR-102): the record of any template, with each student's identification
+    beside the name — the admin's alone (spec 009 FR-013)."""
+    from api.exam_record import FORMATS, build_record, filename, record_file
+
+    template = repo.get_exam_template(template_id)
+    if not template:
+        raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="Prueba no encontrada.")
+    if format not in FORMATS:
+        raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail="Formato: pdf o xlsx.")
+    content, media_type = record_file(build_record(repo, template, True), format)
+    return Response(
+        content=content,
+        media_type=media_type,
+        headers={"Content-Disposition": f'attachment; filename="{filename(template, format)}"'},
+    )
 
 
 @router.post("/students", status_code=status.HTTP_201_CREATED)

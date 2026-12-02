@@ -1367,6 +1367,14 @@ class PostgresRepository:
         self._add_exam_saved_answers(cursor)
         self._add_observer_accounts(cursor)
         self._add_exam_classification(cursor)
+        self._add_exam_ran_out(cursor)
+
+    def _add_exam_ran_out(self, cursor):
+        """Spec 006 AC (FR-100): whether a submission was sent by the time running out (GS), kept
+        with the submission for the records — the session it came from is swept after a day."""
+        self._add_column_if_not_exists(
+            cursor, "exam_sessions", "ran_out", "INTEGER NOT NULL DEFAULT 0"
+        )
 
     def _add_exam_classification(self, cursor):
         """Spec 006 CL (FR-092 … FR-097): how a template's classification is settled — how many
@@ -9178,8 +9186,9 @@ class PostgresRepository:
                 cursor.execute(
                     """INSERT INTO exam_sessions
                        (user_id, course_id, course_name, n_questions, correct_count, score_pct,
-                        global_elo_after, global_elo_status, exam_template_id, active_session_id)
-                       VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s) RETURNING id""",
+                        global_elo_after, global_elo_status, exam_template_id, active_session_id,
+                        ran_out)
+                       VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s) RETURNING id""",
                     (
                         user_id,
                         run["course_id"],
@@ -9192,6 +9201,7 @@ class PostgresRepository:
                         "pending" if result["global_elo_after"] is None else "rated",
                         run["exam_template_id"],
                         session_id,
+                        1 if result.get("ran_out") else 0,
                     ),
                 )
                 history_id = cursor.fetchone()["id"]
@@ -9289,7 +9299,7 @@ class PostgresRepository:
                 """SELECT er.session_id, es.active_session_id AS attempt_id, er.user_id,
                           es.created_at AS submitted_at,
                           er.item_id, er.topic, COALESCE(i.content, er.item_id) AS content,
-                          er.is_correct, er.selected_option
+                          er.is_correct, er.selected_option, es.ran_out
                    FROM exam_responses er
                    JOIN exam_sessions es ON es.id = er.session_id
                    LEFT JOIN items i ON i.id = er.item_id

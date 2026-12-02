@@ -25,6 +25,9 @@ from api.ai_target import TIMED_OUT, UNAVAILABLE, ai_target
 from api.dependencies import CurrentUser, RepoDep, refuse_observer, require_role
 from api.exam_attempts import graded, graded_attempts
 from api.classification import template_classification
+from api.exam_record import FORMATS as RECORD_FORMATS
+from api.exam_record import build_record, record_file
+from api.exam_record import filename as record_filename
 from api.exam_submission import finish_ran_out
 from api.schemas.student import LeagueStatsResponse
 from api.schemas.teacher import (
@@ -1074,6 +1077,28 @@ def exam_template_classification(template_id: int, user: CurrentUser, repo: Repo
     while a grade in it is pending; a practice test has none."""
     template = _ensure_owns_template(repo, template_id, user)
     return template_classification(repo, template)
+
+
+@router.get("/exam-templates/{template_id}/record")
+def exam_template_record(template_id: int, user: CurrentUser, repo: RepoDep, format: str = "pdf"):
+    """Spec 006 AC (FR-099 … FR-101): the template's record — a printable PDF with room for the
+    signatures, or an Excel sheet — with the students' display names, never an identification;
+    marked as a draft while a block is provisional."""
+    template = _ensure_owns_template(repo, template_id, user)
+    return _record_response(repo, template, format, with_identifications=False)
+
+
+def _record_response(repo, template: dict, fmt: str, with_identifications: bool) -> Response:
+    if fmt not in RECORD_FORMATS:
+        raise HTTPException(status_code=400, detail="Formato: pdf o xlsx.")
+    content, media_type = record_file(build_record(repo, template, with_identifications), fmt)
+    return Response(
+        content=content,
+        media_type=media_type,
+        headers={
+            "Content-Disposition": f'attachment; filename="{record_filename(template, fmt)}"'
+        },
+    )
 
 
 # ── Spec 006 AB3: the teacher decides, on record (FR-065 … FR-067) ─────────────────

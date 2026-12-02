@@ -7,7 +7,7 @@
 **Status**: Approved by the owner (2026-10-19), with N1 … N11 as recommended except N10's range
 buttons, which get a use (FR-043). Written from the as-is survey
 (`docs/sdd/teacher-exams-survey.md`, LuisJRubioH/LevelUp-ELO#43), re-verified on 2026-10-19 (its
-§ 7). Delivery A pins what already holds; X1, X2, C1, P1, RV, RS, AL, AB1, AB2, AB3, IN, SO, GU, CO, OB, GS and CL are implemented. RV
+§ 7). Delivery A pins what already holds; X1, X2, C1, P1, RV, RS, AL, AB1, AB2, AB3, IN, SO, GU, CO, OB, GS, CL and AC are implemented. RV
 (2026-10-21) fixed three findings of the 2026-10-20 review before the switch. RS (2026-11-25)
 resumes a started template instead of restarting it, ahead of the 2027 municipal olympiad, whose
 virtual phases are templates taken once. AL (2026-11-25) shows each template session its items
@@ -40,6 +40,8 @@ the student knows on a first try, without changing any rating.
   institution and grade, its tie-breaks, and who takes the next phase (CL)
 - `frontend/src/pages/Teacher/ClassificationDrawer.tsx`, `frontend/src/lib/classification.ts` —
   the classification as the teacher and the observer read it (CL)
+- `src/domain/exams/record.py`, `api/exam_record.py`, `frontend/src/pages/Admin/Records.tsx` — a
+  phase's record as a PDF to sign and an Excel sheet (AC)
 - `api/exam_submission.py` — a session's grading and recording, shared by the submission and the
   attempts that ran out (GS)
 - `api/exam_attempts.py` — every submitted attempt graded and the one that counts, read by the
@@ -88,6 +90,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **OB** | Read-only accounts (olympiad, adjustment 7): the admin creates, for a teacher of an institution, an account that sees the participation, the test results and the grades changed by hand of the students whose group is of that institution — never who changed a grade, never another institution — and changes nothing: no teacher route, no group, no export | closed |
 | **GS** | An attempt that ran out unsubmitted is graded from its saved answers (owner, 2026-12-02): the options and short texts saved as the student marked them are submitted as their answers — a procedure with its photo goes to the queue, without it is blank — marked as sent when the time ran out; the attempt counts as any other | closed |
 | **CL** | The classification (olympiad, adjustments 9 and 10): each template says how many of each institution and grade go on, how a tie at the cut is settled (every tied student in, or the tie-breaks: open questions, the hardest items, the previous phase) and which template is the previous phase; the classification is computed per institution and grade on the attempt that counts, provisional while a procedure is undecided, never for a practice test; the teacher and the observer read it, and a phase that names a previous one is taken only by its classified students | closed |
+| **AC** | The records (olympiad, adjustment 11): each test's record from its classification, one table per institution and grade with the ranks, grades, tie-break scores, attempts and statuses, noting a submission sent when the time ran out and the grades set by hand, as a PDF with the responsible teachers' signatures and as an Excel sheet; a draft while a block is provisional; the teacher's with display names only, the admin's with each student's identification | closed |
 | **CO** | The code on the procedure's sheet and the same photo twice (olympiad, December version): each procedure question has its answer code from the start, which the student writes on the sheet — the code the teacher sees in the queue; two answers of a template whose photos share a fingerprint are marked with each other's code, in the queue and in the export | closed |
 
 ## Clarifications
@@ -284,6 +287,19 @@ request that completes a delivery marks it closed and fills all its rows.
   rather than shut out by a rule the project does not state.
 - Who is classified: the students whose main group is assigned the template, in their group's
   institution (by spec 009's key) and grade.
+
+### Session 2026-12-02 (delivery AC)
+
+- The olympiad's adjustment 11: «OULAD ordena a los estudiantes por institución y grado, aplica los
+  cupos y los criterios de desempate del reglamento y genera las actas de cada fase» (December
+  version). Owner's answers (2026-12-02): a PDF and an Excel sheet («PDF y Excel»); the
+  identification only in the admin's record («Solo el administrador»), as spec 009 FR-013 keeps it
+  from teachers and observers.
+- The record is the classification on paper: it adds no rule. A test with a provisional block
+  gives a record marked as a draft rather than none, so the organisers can review it before
+  grading ends.
+- A submission sent when the time ran out (GS) is noted. The session that knew it is swept after a
+  day, so the submission keeps the mark (`exam_sessions.ran_out`, schema 16).
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -604,6 +620,24 @@ that phase's classified students only.
 2. **US16-AS2** — **Given** phase 1's block still provisional, **When** its qualifier opens their
    exams, **Then** phase 2 is not yet theirs.
 
+### User Story 17 - Each phase has its record (Priority: P2) — AC
+
+**Why this priority**: the project hands each phase's record to the institutions and the
+Secretaría as evidence.
+
+**Independent Test**: on both engines, a test's record lists each institution and grade as the
+classification does, as a PDF and an Excel sheet.
+
+**Acceptance Scenarios**:
+
+1. **US17-AS1** — **Given** a classified test, **When** its teacher downloads the record, **Then**
+   the PDF and the Excel sheet carry each institution and grade with ranks, grades and statuses,
+   the rules and room for the signatures, and note a grade set by hand — never an identification.
+2. **US17-AS2** — **Given** a block still provisional, **When** the record is downloaded, **Then** it
+   is marked as a draft.
+3. **US17-AS3** — **Given** the admin, **When** they pick a test and download its record, **Then**
+   each student's identification is beside the name; a teacher cannot ask for that record.
+
 ### Edge Cases
 
 - **A student moved to another group** keeps their first submissions; the former teacher keeps
@@ -858,6 +892,22 @@ that phase's classified students only.
   students who qualify — or are in an unresolved tie — in a closed block of the previous phase's
   classification (else not listed, and 403 on a start).
 
+**The records (AC)**
+
+- **FR-099** [CHANGE]: The system shall give a test's teacher its record as a PDF (with room for
+  the responsible teachers' signatures) or an Excel sheet (else 400): the test, its quota and tie
+  rule, and one table per institution and grade in the classification's order (FR-092) with the
+  rank, the display name, the grade that counts, the tie-breaks' scores, the attempts and the status.
+- **FR-100** [CHANGE]: Each row shall note what the organisers must see beside a grade: a grade
+  still pending, a submission sent when the time ran out (FR-089) — kept with the submission —
+  and how many open grades were set by hand (FR-066).
+- **FR-101** [CHANGE]: While a block of the classification is provisional (FR-095) the record shall
+  say it is a draft; with every block closed, that it is final.
+- **FR-102** [CHANGE]: The admin shall list every test not archived with its teacher and download
+  any test's record, which carries each student's identification beside the name, as
+  spec 009 FR-013 allows the admin alone; a teacher's record never does, and the admin's routes
+  refuse a teacher (403).
+
 **Templates and results (X2)**
 
 - **FR-030** [CHANGE]: While a template has no assignment, the system shall show it to no student
@@ -968,8 +1018,7 @@ spec 001 FR-024m (delivery PM). The earlier approval of a 409 was withdrawn.
 - AI providers, keys, KatIA and the teacher's AI analysis — spec 005.
 - Storage, stored images and the database mechanics — spec 002.
 - V1 beyond keeping it working until it is retired (roadmap F-10).
-- The records (the olympiad's adjustment 11), the final's written tie-break problem and its main
-  prize; a draw by topic or by thinking (pensamiento) inside the difficulty bands.
+- The final's written tie-break problem and its main prize; a draw by topic or by thinking (pensamiento) inside the difficulty bands.
 - The final's live board (adjustment 14), which will read the saved answers.
 - Reading the code written on a photographed sheet automatically, and comparing photos across
   templates or by likeness rather than by fingerprint.
@@ -1040,6 +1089,9 @@ closes their delivery.
 | US15-AS3 | CL | `tests/integration/test_spec006_cl_classification.py::test_spec006_cl_a_pending_procedure_keeps_the_block_provisional` |
 | US16-AS1 | CL | `tests/integration/test_spec006_cl_classification.py::test_spec006_cl_the_next_phase_is_for_the_classified` |
 | US16-AS2 | CL | `tests/integration/test_spec006_cl_classification.py::test_spec006_cl_the_next_phase_is_for_the_classified` |
+| US17-AS1 | AC | `tests/integration/test_spec006_ac_record.py::test_spec006_ac_the_teachers_record_as_pdf_and_excel`<br>`frontend/e2e/spec006-ac-record.spec.ts › la docente descarga el acta en PDF y en Excel desde la clasificación` |
+| US17-AS2 | AC | `tests/integration/test_spec006_ac_record.py::test_spec006_ac_a_provisional_block_makes_a_draft` |
+| US17-AS3 | AC | `tests/integration/test_spec006_ac_record.py::test_spec006_ac_the_admins_record_carries_the_identification`<br>`frontend/e2e/spec006-ac-record.spec.ts › el administrador elige una prueba y descarga su acta` |
 | FR-001 | A | `tests/api/test_student.py::TestExamMode::test_exam_start`<br>`tests/api/test_spec001_answer_pins.py::test_spec001_no_response_carries_the_correct_option` |
 | FR-002 | A | `tests/api/test_student.py::TestExamMode::test_exam_submit_empty` |
 | FR-003 | A | `tests/integration/test_exam_submit_deadline.py::test_a_submission_just_after_the_limit_is_graded`<br>`tests/integration/test_exam_submit_deadline.py::test_a_submission_long_after_the_limit_is_refused`<br>`frontend/e2e/exam-deadline.spec.ts › se envía al vencer el tiempo aunque el navegador haya frenado el temporizador`<br>`frontend/e2e/exam-deadline.spec.ts › un rechazo del servidor no se reintenta y muestra su motivo` |
@@ -1114,3 +1166,7 @@ closes their delivery.
 | FR-096 | CL | `tests/integration/test_spec006_cl_classification.py::test_spec006_cl_the_rules_of_the_classification`<br>`frontend/e2e/spec006-cl-classification.spec.ts › el docente fija el cupo y la fase anterior y lee la clasificación` |
 | FR-097 | CL | `tests/integration/test_spec006_cl_classification.py::test_spec006_cl_practice_tests_and_the_observer`<br>`frontend/e2e/spec006-cl-classification.spec.ts › el observador ve dónde queda cada estudiante en la clasificación` |
 | FR-098 | CL | `tests/integration/test_spec006_cl_classification.py::test_spec006_cl_the_next_phase_is_for_the_classified` |
+| FR-099 | AC | `tests/integration/test_spec006_ac_record.py::test_spec006_ac_the_teachers_record_as_pdf_and_excel`<br>`tests/integration/test_spec006_ac_record.py::test_spec006_ac_what_is_refused`<br>`frontend/e2e/spec006-ac-record.spec.ts › la docente descarga el acta en PDF y en Excel desde la clasificación` |
+| FR-100 | AC | `tests/integration/test_spec006_ac_record.py::test_spec006_ac_the_teachers_record_as_pdf_and_excel`<br>`tests/integration/test_spec006_ac_record.py::test_spec006_ac_an_attempt_sent_when_the_time_ran_out_is_noted` |
+| FR-101 | AC | `tests/integration/test_spec006_ac_record.py::test_spec006_ac_a_provisional_block_makes_a_draft`<br>`tests/integration/test_spec006_ac_record.py::test_spec006_ac_the_teachers_record_as_pdf_and_excel` |
+| FR-102 | AC | `tests/integration/test_spec006_ac_record.py::test_spec006_ac_the_admins_record_carries_the_identification`<br>`tests/integration/test_spec006_ac_record.py::test_spec006_ac_what_is_refused`<br>`frontend/e2e/spec006-ac-record.spec.ts › el administrador elige una prueba y descarga su acta` |

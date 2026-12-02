@@ -911,3 +911,4 @@ html.light .lue-tc .tc-brand .brand-logo-dark { display: none; }
 .lue-tc .cl-qualifies td:last-child { color: var(--accent-soft); font-weight: 600; }
 .lue-tc .cl-tied td:last-child { color: var(--gold); font-weight: 600; }
 .lue-tc .cl-absent td { color: var(--mute); }
+.lue-tc .cl-record { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 13px; color: var(--dim); }

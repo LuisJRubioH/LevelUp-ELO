@@ -99,6 +99,9 @@ const AdminReports = lazy(() =>
 const AdminAudit = lazy(() =>
   import("./pages/Admin/Audit").then((m) => ({ default: m.AdminAudit }))
 );
+const AdminRecords = lazy(() =>
+  import("./pages/Admin/Records").then((m) => ({ default: m.AdminRecords }))
+);
 const AdminImport = lazy(() =>
   import("./pages/Admin/Import").then((m) => ({ default: m.AdminImport }))
 );
@@ -328,6 +331,10 @@ export default function App() {
                 element={<AdminRoute><AdminAudit /></AdminRoute>}
               />
               {/* Spec 009 I1: the initial import from the form's export. */}
+              <Route
+                path="/admin/records"
+                element={<AdminRoute><AdminRecords /></AdminRoute>}
+              />
               <Route
                 path="/admin/import"
                 element={<AdminRoute><AdminImport /></AdminRoute>}

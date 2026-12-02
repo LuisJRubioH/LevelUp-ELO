@@ -190,6 +190,13 @@ clasificados de esa fase, y solo cuando su tabla está cerrada: califica los pro
 tiempo. Un empate que no resuelven los desempates queda marcado para que lo decida la mesa.
 Estas reglas se pueden cambiar en cualquier momento.
 
+**Actas.** En la ventana de **Clasificación**, «Acta PDF» descarga el acta para imprimir y
+firmar, y «Acta Excel» la misma tabla para trabajar: por institución y grado, con el puesto,
+la nota que cuenta, los desempates, los intentos y el estado, y una observación si el intento
+se envió al agotarse el tiempo o si alguna nota se puso a mano. Si alguna tabla sigue
+provisional, el acta dice «BORRADOR». Tu acta lleva el nombre visible de cada estudiante; la que
+descarga el administrador (menú «Actas») lleva además su documento de identidad.
+
 **Una prueba distinta en cada intento.** En «Preguntas de opción múltiple por intento»
 escribe cuántas preguntas toma cada intento (0 = todas las seleccionadas). La plantilla
 pasa a ser un banco: cada intento sortea ese número con dificultad comparable (una de
