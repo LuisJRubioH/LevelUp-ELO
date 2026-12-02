@@ -177,7 +177,10 @@ estudiantes de Semillero de ese grado. Su banco mezcla el Semillero del grado y
 Colegio (6.° y 7.°: Aritmética básica; 8.°: Álgebra básica y Evaluar para Avanzar
 8.°; 9.°: Álgebra básica; 10.° y 11.°: Trigonometría y Álgebra básica), y las
 preguntas inéditas de las pruebas se agregan reservadas: solo aparecen en tus
-plantillas. Sus lecciones son las de Álgebra básica, con el mismo avance.
+plantillas. Sus lecciones son las de Álgebra básica, con el mismo avance. Los grupos
+de cada institución y grado los crea el administrador en un solo paso (Grupos → «Crear
+grupos en bloque»), ya con la materia Olimpiada del grado, antes de importar a los
+inscritos.
 
 ---
 

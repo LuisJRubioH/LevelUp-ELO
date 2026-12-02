@@ -17,6 +17,7 @@ import { ApiError } from "../../api/client";
 import { adminApi } from "../../api/teacher";
 import type {
   AdminGroup,
+  GroupBatchReply,
   GroupInstitutionResult,
   SameInstitutionConflict,
 } from "../../api/teacher";
@@ -262,6 +263,189 @@ function GroupRow({
   );
 }
 
+// ── Spec 009 GB: many groups for one teacher in one step ─────────────────────
+
+function GroupBatch({ onCreated }: { onCreated: () => void }) {
+  const { t } = useTranslation();
+  const [open, setOpen] = useState(false);
+  const [teacherId, setTeacherId] = useState<number | "">("");
+  const [institutions, setInstitutions] = useState("");
+  const [grades, setGrades] = useState<number[]>(GRADES);
+  const [olympiad, setOlympiad] = useState(true);
+  const [plan, setPlan] = useState<GroupBatchReply | null>(null);
+  const [error, setError] = useState<string | null>(null);
+  const [busy, setBusy] = useState(false);
+
+  const { data: users } = useQuery({
+    queryKey: ["admin-users"],
+    queryFn: adminApi.users,
+    enabled: open,
+    staleTime: 60_000,
+  });
+  const teachers = (users?.users ?? []).filter(
+    (u) => u.role === "teacher" && Boolean(u.approved) && Boolean(u.active),
+  );
+
+  const send = async (dryRun: boolean) => {
+    if (teacherId === "") {
+      setError(t("adminGroups.batchNeedsTeacher"));
+      return;
+    }
+    setBusy(true);
+    setError(null);
+    try {
+      const reply = await adminApi.createGroupsBatch(teacherId, {
+        institutions: institutions.split("\n"),
+        grades,
+        olympiad,
+        dry_run: dryRun,
+      });
+      setPlan(reply);
+      if (!dryRun) onCreated();
+    } catch (err) {
+      setPlan(null);
+      setError(err instanceof ApiError ? err.detail : t("adminGroups.batchError"));
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  const toggleGrade = (grade: number) =>
+    setGrades((prev) =>
+      prev.includes(grade) ? prev.filter((g) => g !== grade) : [...prev, grade].sort((a, b) => a - b),
+    );
+
+  if (!open) {
+    return (
+      <Button variant="secondary" onClick={() => setOpen(true)}>
+        {t("adminGroups.batchOpen")}
+      </Button>
+    );
+  }
+
+  const toCreate = plan?.dry_run ? (plan.to_create ?? 0) : 0;
+
+  return (
+    <section
+      aria-label={t("adminGroups.batchTitle")}
+      className="bg-slate-800 border border-slate-700 rounded-xl p-4 space-y-3"
+    >
+      <h3 className="text-sm font-semibold text-slate-100">{t("adminGroups.batchTitle")}</h3>
+      <p className="text-xs text-slate-400">{t("adminGroups.batchIntro")}</p>
+      <label className="block text-xs text-slate-400">
+        {t("adminGroups.batchTeacher")}
+        <select
+          value={teacherId}
+          onChange={(e) => {
+            setTeacherId(e.target.value ? Number(e.target.value) : "");
+            setPlan(null);
+          }}
+          className="mt-1 w-full bg-slate-900 border border-slate-600 rounded-lg px-3 py-1.5 text-sm text-slate-200"
+        >
+          <option value="">—</option>
+          {teachers.map((u) => (
+            <option key={u.id ?? u.user_id} value={u.id ?? u.user_id}>
+              {u.username}
+            </option>
+          ))}
+        </select>
+      </label>
+      <label className="block text-xs text-slate-400">
+        {t("adminGroups.batchInstitutions")}
+        <textarea
+          rows={6}
+          value={institutions}
+          onChange={(e) => {
+            setInstitutions(e.target.value);
+            setPlan(null);
+          }}
+          className="mt-1 w-full bg-slate-900 border border-slate-600 rounded-lg px-3 py-2 text-sm text-slate-200"
+        />
+      </label>
+      <fieldset className="flex flex-wrap items-center gap-3 text-sm text-slate-300">
+        <legend className="text-xs text-slate-400 mb-1">{t("adminGroups.batchGrades")}</legend>
+        {GRADES.map((grade) => (
+          <label key={grade} className="flex items-center gap-1">
+            <input
+              type="checkbox"
+              checked={grades.includes(grade)}
+              onChange={() => {
+                toggleGrade(grade);
+                setPlan(null);
+              }}
+            />
+            {gradeLabel(grade)}
+          </label>
+        ))}
+      </fieldset>
+      <label className="flex items-center gap-2 text-sm text-slate-300">
+        <input
+          type="checkbox"
+          checked={olympiad}
+          onChange={(e) => {
+            setOlympiad(e.target.checked);
+            setPlan(null);
+          }}
+        />
+        {t("adminGroups.batchOlympiad")}
+      </label>
+      {error && (
+        <p role="alert" className="text-xs text-red-300">
+          {error}
+        </p>
+      )}
+      {plan && (
+        <div className="space-y-2">
+          <p role="status" className="text-xs text-slate-300">
+            {plan.dry_run
+              ? t("adminGroups.batchPlan", { count: toCreate, total: plan.rows.length })
+              : t("adminGroups.batchDone", { count: plan.created ?? 0 })}
+          </p>
+          <ul className="max-h-56 overflow-y-auto text-xs divide-y divide-slate-700/50">
+            {plan.rows.map((row) => (
+              <li key={row.name} className="flex justify-between gap-3 py-1">
+                <span className="text-slate-200">{row.name}</span>
+                <span
+                  className={
+                    (row.result ?? row.action) === "error"
+                      ? "text-red-300"
+                      : (row.result ?? row.action) === "exists"
+                        ? "text-slate-500"
+                        : "text-emerald-300"
+                  }
+                >
+                  {row.result === "error"
+                    ? row.message
+                    : t(
+                        (row.result ?? row.action) === "exists"
+                          ? "adminGroups.batchExists"
+                          : row.result === "created"
+                            ? "adminGroups.batchCreated"
+                            : "adminGroups.batchWillCreate",
+                      )}
+                </span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+      <div className="flex gap-2">
+        <Button variant="secondary" disabled={busy} onClick={() => send(true)}>
+          {t("adminGroups.batchReview")}
+        </Button>
+        {plan?.dry_run && toCreate > 0 && (
+          <Button disabled={busy} onClick={() => send(false)}>
+            {t("adminGroups.batchConfirm", { count: toCreate })}
+          </Button>
+        )}
+        <Button variant="ghost" onClick={() => setOpen(false)}>
+          {t("adminGroups.batchClose")}
+        </Button>
+      </div>
+    </section>
+  );
+}
+
 export function AdminGroups() {
   const { t } = useTranslation();
   const qc = useQueryClient();
@@ -339,6 +523,8 @@ export function AdminGroups() {
       <div className="bg-amber-900/20 border border-amber-700/30 rounded-lg px-4 py-2 text-xs text-amber-300">
         {t("adminGroups.warning")}
       </div>
+
+      <GroupBatch onCreated={() => qc.invalidateQueries({ queryKey: ["admin-groups"] })} />
 
       {deleteError && (
         <div

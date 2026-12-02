@@ -871,7 +871,9 @@ fails or does not answer in time is a 502/503 with a fixed message — never exc
   · cross-level invite codes.
 - **admin** — approves teachers · reassigns students (audited) · activates/deactivates users ·
   problem-report notifications · imports students from the form's export, links and unlinks
-  identifications, creates groups for a teacher (spec 009 I1).
+  identifications, creates groups for a teacher (spec 009 I1) — one by one, or in a batch of one
+  per institution × grade with the grade's olympiad course, previewed first and skipping pairs that
+  already have a group (spec 009 GB, `POST /api/admin/teachers/{id}/groups/batch`).
 
 ## Test users (local seed data)
 

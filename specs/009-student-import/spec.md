@@ -50,7 +50,7 @@ The code whose behaviour this spec defines. A path shared with another spec belo
   digest
 - `src/infrastructure/importing/spreadsheet_reader.py` — reading the Forms export
 - `api/routers/admin_import.py` — columns, preview, confirmation and its worker, state, linking,
-  unlinking, the groups the admin creates for a teacher
+  unlinking, the groups the admin creates for a teacher, one by one or in a batch (GB)
 - `api/schemas/auth.py` — the account's own identification and locked name in `/me`
 - `frontend/src/pages/Admin/Import.tsx` — «Importar estudiantes»
 - `frontend/src/pages/DisplayName.tsx` — the student's own identification and locked name
@@ -68,6 +68,7 @@ The code whose behaviour this spec defines. A path shared with another spec belo
 |---|---|---|---|
 | **I1** | The whole import: mapping, preview, confirmation, credentials, re-import, linking, who sees the identification, the name of an imported account, audit and limits | After spec 004's E3, whose creation and expiry rules it reuses; once the owner sends the form's columns (N1). | closed |
 | **GI** | A group's institution and grade: the admin edits them on an existing group, audited, and finds the groups without one (US4, FR-019 … FR-024) | Code after I1 is merged (its `groups.institution` and `groups.grade`, schema 8); before spec 007's G2, which refuses a student whose main group has no institution (spec 007 O-G5). | closed |
+| **GB** | Groups in a batch (2027 municipal olympiad): the admin creates, for one teacher, one group per institution × grade — named, labelled with the institution and grade the import pairs rows with, and with the grade's olympiad course — after a preview that names what exists already (US5, FR-025 … FR-027) | After GI and spec 008 O (the olympiad courses). | closed |
 
 ## Clarifications
 
@@ -173,6 +174,19 @@ shared views.
   account, read by the import (FR-016, FR-018), with self-service recovery as a later spec 004
   delivery; and teachers and their groups created by the admin before the import.
 
+### Session 2026-12-02 (delivery GB)
+
+- The olympiad's registration form lists the municipality's institutions and the grades 6.º to
+  11.º; the import places each registrant in the group of their institution and grade (N26 (a)),
+  so those groups must exist first — 72 for 12 institutions (user, 2026-12-02: «los 72 grupos en
+  un paso»). Today the admin creates them one at a time.
+- Each group is named «<institution> · <grade>.°», carries the institution as stored and the grade,
+  and — for the olympiad — the grade's olympiad course (spec 008 FR-037), so a student imported
+  into it is enrolled there. All belong to the teacher the admin chooses.
+- A pair whose institution (by the key of FR-024) and grade already has a group is skipped, so the
+  batch can be run again after a correction. Each group is created through the one-by-one path,
+  with its checks (approved teacher, existing course, unique name per teacher).
+
 ## User Scenarios & Testing *(mandatory)*
 
 ### User Story 1 - The admin imports a class from a Forms export (Priority: P1) — I1
@@ -252,6 +266,25 @@ able to set it on every group that holds League players (owner, 2026-10-27).
 6. **US4-AS6** — **Given** another group whose institution is the same text up to case, accents and
    spaces, with the same grade, **When** the admin saves, **Then** the screen says so before saving
    (N28; O-GI5), and the institution is stored as typed.
+
+### User Story 5 - The admin creates an olympiad's groups in one step (Priority: P1) — GB
+
+**Why this priority**: the import needs a group per institution and grade before it runs; 72 groups
+one by one is slow and error-prone.
+
+**Independent Test**: on both engines, the admin previews and then creates the groups of two
+institutions and two grades for a teacher; a second run skips them.
+
+**Acceptance Scenarios**:
+
+1. **US5-AS1** — **Given** a list of institutions and grades, **When** the admin reviews them,
+   **Then** the preview lists one group per institution × grade, with its name, institution, grade
+   and course, and nothing is created.
+2. **US5-AS2** — **Given** that preview, **When** the admin confirms it, **Then** each group exists,
+   owned by the chosen teacher, with its institution, grade and olympiad course.
+3. **US5-AS3** — **Given** groups already created, **When** the admin runs the batch again — even
+   with an institution written in another case — **Then** those pairs are skipped and only the
+   missing ones are created.
 
 ### Edge Cases
 
@@ -348,6 +381,19 @@ able to set it on every group that holds League players (owner, 2026-10-27).
   institutions already recorded, one per key, and say when another group with the same key has the
   same grade (N28).
 
+**Groups in a batch (GB)**
+
+- **FR-025** [CHANGE]: The system shall let the admin give a list of institutions (at most 40,
+  blank lines ignored, one per key of FR-024, each at most 200 characters) and grades (6 … 11),
+  and shall return, without creating anything, one row per institution × grade: the name
+  «<institution> · <grade>.°», the institution as stored, the grade, and the grade's olympiad
+  course when asked; an empty list of either, or a grade outside 6 … 11, is refused with 400.
+- **FR-026** [CHANGE]: When the admin confirms, the system shall create each row's group for the
+  chosen teacher through the one-by-one creation (N25, N26 (a)) and report each row's result —
+  created, already there, or the refusal's reason (e.g. a teacher not approved).
+- **FR-027** [CHANGE]: The system shall mark, and skip on confirmation, every row whose institution
+  (by the key of FR-024) and grade already belong to a group.
+
 ### Key Entities
 
 - **Identification link**: an account's identification, text of digits as given, unique among
@@ -413,6 +459,8 @@ able to set it on every group that holds League players (owner, 2026-10-27).
 - GI: a group's name, teacher or course; an institution per student; moving students between
   groups when a group's institution or grade changes; a catalogue of institutions with its own
   table. A group's institution edited by its teacher.
+- GB: one teacher per institution or per grade in a batch, editing or deleting groups in a batch,
+  reading the institutions from the form itself.
 
 ## Traceability *(mandatory)*
 
@@ -460,9 +508,15 @@ PostgreSQL (SC-004). GI's rows (closed) are filled the same way: the repository 
 | US4-AS4 | GI | `tests/integration/test_spec009_gi_group_institution.py::test_spec009_gi_only_an_active_admin_edits` |
 | US4-AS5 | GI | `tests/integration/test_spec009_gi_group_institution.py::test_spec009_gi_the_groups_without_institution_are_listed_with_their_count`<br>`frontend/e2e/spec009-gi-groups.spec.ts › editar la institución y el grado de un grupo sin institución (US4-AS1, US4-AS5)` |
 | US4-AS6 | GI | `tests/integration/test_spec009_gi_group_institution.py::test_spec009_gi_the_same_institution_and_grade_asks_for_confirmation`<br>`frontend/e2e/spec009-gi-groups.spec.ts › la misma institución y grado pide confirmación (US4-AS6)` |
+| US5-AS1 | GB | `tests/integration/test_spec009_gb_groups.py::test_spec009_gb_the_preview_lists_every_institution_and_grade`<br>`frontend/e2e/spec009-gb-groups.spec.ts › el admin revisa y crea los grupos de la olimpiada en un paso` |
+| US5-AS2 | GB | `tests/integration/test_spec009_gb_groups.py::test_spec009_gb_confirming_creates_them_for_the_teacher`<br>`frontend/e2e/spec009-gb-groups.spec.ts › el admin revisa y crea los grupos de la olimpiada en un paso` |
+| US5-AS3 | GB | `tests/integration/test_spec009_gb_groups.py::test_spec009_gb_a_pair_that_has_a_group_is_skipped` |
 | FR-019 | GI | `tests/unit/domain/test_spec009_gi_group_institution.py::test_spec009_gi_a_group_institution_is_stored_as_typed_and_checked`<br>`tests/integration/test_spec009_gi_group_institution.py::test_spec009_gi_the_admin_sets_a_groups_institution_and_grade`<br>`tests/integration/test_spec009_gi_group_institution.py::test_spec009_gi_an_invalid_edit_changes_nothing` |
 | FR-020 | GI | `tests/integration/test_spec009_gi_group_institution.py::test_spec009_gi_the_admin_sets_a_groups_institution_and_grade`<br>`tests/integration/test_spec009_gi_group_institution.py::test_spec009_gi_an_unchanged_save_records_nothing` |
 | FR-021 | GI | `tests/integration/test_spec009_gi_group_institution.py::test_spec009_gi_an_edit_changes_no_account` |
 | FR-022 | GI | `tests/integration/test_spec009_gi_group_institution.py::test_spec009_gi_the_groups_without_institution_are_listed_with_their_count`<br>`frontend/e2e/spec009-gi-groups.spec.ts › editar la institución y el grado de un grupo sin institución (US4-AS1, US4-AS5)` |
 | FR-023 | GI | `tests/integration/test_spec009_gi_group_institution.py::test_spec009_gi_an_invalid_edit_changes_nothing`<br>`tests/integration/test_spec009_gi_group_institution.py::test_spec009_gi_only_an_active_admin_edits` |
 | FR-024 | GI | `tests/unit/domain/test_spec009_gi_group_institution.py::test_spec009_gi_institutions_compare_by_spec004_key`<br>`tests/integration/test_spec009_gi_group_institution.py::test_spec009_gi_the_same_institution_and_grade_asks_for_confirmation`<br>`tests/integration/test_spec009_gi_group_institution.py::test_spec009_gi_recorded_institutions_one_per_key`<br>`frontend/e2e/spec009-gi-groups.spec.ts › la misma institución y grado pide confirmación (US4-AS6)` |
+| FR-025 | GB | `tests/integration/test_spec009_gb_groups.py::test_spec009_gb_the_preview_lists_every_institution_and_grade`<br>`tests/integration/test_spec009_gb_groups.py::test_spec009_gb_what_is_refused`<br>`tests/unit/domain/test_spec009_gb_plan.py::test_spec009_gb_one_row_per_institution_and_grade`<br>`tests/unit/domain/test_spec009_gb_plan.py::test_spec009_gb_what_the_plan_refuses`<br>`frontend/e2e/spec009-gb-groups.spec.ts › el admin revisa y crea los grupos de la olimpiada en un paso` |
+| FR-026 | GB | `tests/integration/test_spec009_gb_groups.py::test_spec009_gb_confirming_creates_them_for_the_teacher`<br>`tests/integration/test_spec009_gb_groups.py::test_spec009_gb_what_is_refused`<br>`frontend/e2e/spec009-gb-groups.spec.ts › el admin revisa y crea los grupos de la olimpiada en un paso` |
+| FR-027 | GB | `tests/integration/test_spec009_gb_groups.py::test_spec009_gb_a_pair_that_has_a_group_is_skipped`<br>`tests/unit/domain/test_spec009_gb_plan.py::test_spec009_gb_a_pair_with_a_group_exists_and_no_olympiad_no_course` |

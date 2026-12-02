@@ -840,4 +840,27 @@ export const adminApi = {
     teacher_id: number,
     body: { name: string; course_id: string | null; institution: string | null; grade: number | null }
   ) => api.post<{ group_id: number; name: string }>(`/api/admin/teachers/${teacher_id}/groups`, body),
+
+  /** Spec 009 GB: one group per institution × grade for a teacher — the plan, then the groups. */
+  createGroupsBatch: (
+    teacher_id: number,
+    body: { institutions: string[]; grades: number[]; olympiad: boolean; dry_run: boolean }
+  ) => api.post<GroupBatchReply>(`/api/admin/teachers/${teacher_id}/groups/batch`, body),
 };
+
+export interface GroupBatchRow {
+  institution: string;
+  grade: number;
+  name: string;
+  course_id: string | null;
+  action: "create" | "exists";
+  result?: "created" | "exists" | "error";
+  message?: string | null;
+}
+
+export interface GroupBatchReply {
+  dry_run: boolean;
+  rows: GroupBatchRow[];
+  to_create?: number;
+  created?: number;
+}
