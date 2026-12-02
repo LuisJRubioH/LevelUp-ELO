@@ -20,6 +20,10 @@ def test_spec006_in_the_defaults_are_one_attempt_and_no_weight():
         "practice": False,
         "open_weight": 0,
         "draw_count": 0,
+        # Spec 006 CL: no quota, every tied student in, no previous phase.
+        "quota": 0,
+        "tie_rule": "all",
+        "previous_template_id": None,
     }
     assert rules_or_default({"max_attempts": 2})["max_attempts"] == 2
 

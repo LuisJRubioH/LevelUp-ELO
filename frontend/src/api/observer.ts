@@ -5,7 +5,7 @@
  */
 
 import { api } from "./client";
-import type { OpenGrade } from "./teacher";
+import type { ClassificationBlock, OpenGrade } from "./teacher";
 
 export interface ObserverGroup {
   id: number;
@@ -48,6 +48,9 @@ export interface ObserverTest {
   taking: number;
   submitted: number;
   students: ObserverTestRow[];
+  /** Spec 006 CL: how many go on per institution and grade, and this institution's blocks. */
+  quota: number;
+  classification: ClassificationBlock[];
 }
 
 /** A grade changed by hand: when, from what, to what and why — never who (FR-088). */

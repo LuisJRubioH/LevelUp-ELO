@@ -1213,6 +1213,22 @@ class SQLiteRepository:
         self._add_exam_attempts(cursor)
         self._add_exam_saved_answers(cursor)
         self._add_observer_accounts(cursor)
+        self._add_exam_classification(cursor)
+
+    def _add_exam_classification(self, cursor):
+        """Spec 006 CL (FR-092 … FR-097): how a template's classification is settled — how many
+        of each institution and grade go on (0 = a ranking only), how a tie at the cut is settled
+        (`all`: every tied student goes on; `break`: the tie-breaks), and the previous phase's
+        template, whose classified students alone take this one."""
+        self._add_column_if_not_exists(
+            cursor, "exam_template_rules", "quota", "INTEGER NOT NULL DEFAULT 0"
+        )
+        self._add_column_if_not_exists(
+            cursor, "exam_template_rules", "tie_rule", "TEXT NOT NULL DEFAULT 'all'"
+        )
+        self._add_column_if_not_exists(
+            cursor, "exam_template_rules", "previous_template_id", "INTEGER"
+        )
 
     def _add_observer_accounts(self, cursor):
         """Spec 006 OB (FR-085 … FR-088): a read-only account — a teacher account marked with the
@@ -7160,17 +7176,38 @@ class SQLiteRepository:
             conn.close()
 
     def set_template_rules(
-        self, template_id: int, max_attempts: int, practice: bool, open_weight: int, draw_count: int
+        self,
+        template_id: int,
+        max_attempts: int,
+        practice: bool,
+        open_weight: int,
+        draw_count: int,
+        quota: int = 0,
+        tie_rule: str = "all",
+        previous_template_id: int | None = None,
     ) -> None:
-        """Spec 006 IN (FR-068, FR-071, FR-072): stores a template's rules, replacing any."""
+        """Spec 006 IN (FR-068, FR-071, FR-072): stores a template's rules, replacing any; CL
+        (FR-096): with how its classification is settled."""
         conn = self.get_connection()
         try:
             conn.execute(
                 "INSERT INTO exam_template_rules (template_id, max_attempts, practice, open_weight,"
-                " draw_count) VALUES (?, ?, ?, ?, ?) ON CONFLICT(template_id) DO UPDATE SET"
+                " draw_count, quota, tie_rule, previous_template_id)"
+                " VALUES (?, ?, ?, ?, ?, ?, ?, ?) ON CONFLICT(template_id) DO UPDATE SET"
                 " max_attempts = excluded.max_attempts, practice = excluded.practice,"
-                " open_weight = excluded.open_weight, draw_count = excluded.draw_count",
-                (template_id, max_attempts, 1 if practice else 0, open_weight, draw_count),
+                " open_weight = excluded.open_weight, draw_count = excluded.draw_count,"
+                " quota = excluded.quota, tie_rule = excluded.tie_rule,"
+                " previous_template_id = excluded.previous_template_id",
+                (
+                    template_id,
+                    max_attempts,
+                    1 if practice else 0,
+                    open_weight,
+                    draw_count,
+                    quota,
+                    tie_rule,
+                    previous_template_id,
+                ),
             )
             conn.commit()
         finally:
@@ -7181,8 +7218,8 @@ class SQLiteRepository:
         conn = self.get_connection()
         try:
             r = conn.execute(
-                "SELECT max_attempts, practice, open_weight, draw_count FROM exam_template_rules"
-                " WHERE template_id = ?",
+                "SELECT max_attempts, practice, open_weight, draw_count, quota, tie_rule,"
+                " previous_template_id FROM exam_template_rules WHERE template_id = ?",
                 (template_id,),
             ).fetchone()
         finally:
@@ -7194,6 +7231,9 @@ class SQLiteRepository:
             "practice": bool(r[1]),
             "open_weight": r[2],
             "draw_count": r[3],
+            "quota": r[4],
+            "tie_rule": r[5],
+            "previous_template_id": r[6],
         }
 
     def list_template_seen(self, user_id: int, template_id: int) -> dict:

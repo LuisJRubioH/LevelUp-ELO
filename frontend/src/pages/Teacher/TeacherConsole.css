@@ -897,3 +897,17 @@ html.light .lue-tc .tc-brand .brand-logo-dark { display: none; }
 .lue-tc .ex-rules legend { font-size: 13px; font-weight: 600; color: var(--text); padding: 0 6px; }
 .lue-tc .ex-check { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--text); }
 .lue-tc .oa-dup { margin: 0; font-size: 12px; font-weight: 600; color: var(--gold); border-left: 3px solid var(--gold); padding: 4px 8px; background: var(--surface-3); }
+
+/* Spec 006 CL: the classification, one table per institution and grade */
+.lue-tc .cl-block { margin-bottom: 20px; }
+.lue-tc .cl-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.lue-tc .cl-head h3 { margin: 0; font-size: 14px; letter-spacing: 0.01em; }
+.lue-tc .cl-state { font-size: 11px; padding: 2px 8px; border-radius: 999px; }
+.lue-tc .cl-state.closed { color: var(--accent-soft); border: 1px solid currentColor; }
+.lue-tc .cl-state.open { color: var(--gold); border: 1px solid currentColor; }
+.lue-tc .cl-table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 13px; font-variant-numeric: tabular-nums; }
+.lue-tc .cl-table th { text-align: left; font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--mute); padding: 4px 6px; }
+.lue-tc .cl-table td { padding: 5px 6px; border-top: 1px solid var(--border); }
+.lue-tc .cl-qualifies td:last-child { color: var(--accent-soft); font-weight: 600; }
+.lue-tc .cl-tied td:last-child { color: var(--gold); font-weight: 600; }
+.lue-tc .cl-absent td { color: var(--mute); }

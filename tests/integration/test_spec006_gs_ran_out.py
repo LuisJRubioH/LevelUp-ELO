@@ -139,9 +139,9 @@ def test_spec006_gs_a_ran_out_attempt_is_graded_from_what_was_saved(repo, client
     assert student["correct"] == 1 and student["total"] == 2
     assert student["attempts"] == 1
     assert student["open"]["short_right"] == 1
-    stored = sql(
-        repo, "SELECT result_json FROM active_exam_sessions WHERE id = ?", (session,)
-    )[0][0]
+    stored = sql(repo, "SELECT result_json FROM active_exam_sessions WHERE id = ?", (session,))[0][
+        0
+    ]
     assert '"ran_out": true' in stored
 
 

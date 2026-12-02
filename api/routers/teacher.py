@@ -24,6 +24,7 @@ from fastapi.responses import StreamingResponse
 from api.ai_target import TIMED_OUT, UNAVAILABLE, ai_target
 from api.dependencies import CurrentUser, RepoDep, refuse_observer, require_role
 from api.exam_attempts import graded, graded_attempts
+from api.classification import template_classification
 from api.exam_submission import finish_ran_out
 from api.schemas.student import LeagueStatsResponse
 from api.schemas.teacher import (
@@ -683,10 +684,45 @@ def _template_to_response(t: dict, repo=None) -> ExamTemplateResponse:
     )
 
 
+# Spec 006 IN, SO: what a started template keeps; CL: what changes at any time.
+_ATTEMPT_RULES = ("max_attempts", "practice", "open_weight", "draw_count")
+_CLASSIFICATION_RULES = ("quota", "tie_rule", "previous_template_id")
+
+
 def _rules_out(repo, template_id: int) -> dict:
-    """Spec 006 IN: the template's attempts, practice mark and open weight."""
+    """Spec 006 IN, SO, CL: the template's attempts, practice mark, open weight, draw and how its
+    classification is settled."""
     rules = rules_or_default(repo.get_template_rules(template_id) if repo else None)
-    return {k: rules[k] for k in ("max_attempts", "practice", "open_weight", "draw_count")}
+    return {k: rules[k] for k in _ATTEMPT_RULES + _CLASSIFICATION_RULES}
+
+
+def _store_rules(repo, template_id: int, rules: dict) -> None:
+    repo.set_template_rules(
+        template_id, **{k: rules[k] for k in _ATTEMPT_RULES + _CLASSIFICATION_RULES}
+    )
+
+
+_BAD_PREVIOUS = "La fase anterior debe ser otra plantilla tuya, sin formar un ciclo."
+
+
+def _check_previous(repo, user: dict, template_id: int | None, previous_id: int | None) -> None:
+    """Spec 006 CL (FR-096): the previous phase is another of the teacher's templates, and
+    following the phases back never comes round to this one."""
+    if previous_id is None:
+        return
+    seen = {template_id}
+    current = previous_id
+    for _ in range(20):
+        if current is None:
+            return
+        if current in seen:
+            raise HTTPException(status_code=422, detail=_BAD_PREVIOUS)
+        template = repo.get_exam_template(current)
+        if not template or template["teacher_id"] != user["user_id"]:
+            raise HTTPException(status_code=422, detail=_BAD_PREVIOUS)
+        seen.add(current)
+        current = rules_or_default(repo.get_template_rules(current))["previous_template_id"]
+    raise HTTPException(status_code=422, detail=_BAD_PREVIOUS)
 
 
 _DRAW_TOO_LARGE = "No se pueden sortear más preguntas de las que tiene la plantilla."
@@ -752,6 +788,7 @@ def create_exam_template(body: ExamTemplateCreateRequest, user: CurrentUser, rep
         )
     if not valid_draw(body.draw_count, len(body.item_ids)):
         raise HTTPException(status_code=422, detail=_DRAW_TOO_LARGE)
+    _check_previous(repo, user, None, body.previous_template_id)
     template_id = repo.create_exam_template(
         teacher_id=user["user_id"],
         course_id=body.course_id,
@@ -761,10 +798,8 @@ def create_exam_template(body: ExamTemplateCreateRequest, user: CurrentUser, rep
     )
     if body.open_questions:
         repo.set_template_open_questions(template_id, _open_questions(body.open_questions))
-    # Spec 006 IN (FR-068, FR-071, FR-072), SO (FR-074).
-    repo.set_template_rules(
-        template_id, body.max_attempts, body.practice, body.open_weight, body.draw_count
-    )
+    # Spec 006 IN (FR-068, FR-071, FR-072), SO (FR-074), CL (FR-096).
+    _store_rules(repo, template_id, body.model_dump())
     created = repo.get_exam_template(template_id)
     return _template_to_response(created, repo)
 
@@ -817,14 +852,22 @@ def update_exam_template(
                 ("practice", body.practice),
                 ("open_weight", body.open_weight),
                 ("draw_count", body.draw_count),
+                ("quota", body.quota),
+                ("tie_rule", body.tie_rule),
             )
             if v is not None
         },
     }
+    if "previous_template_id" in body.model_fields_set:
+        new_rules["previous_template_id"] = body.previous_template_id
+        _check_previous(repo, user, template_id, body.previous_template_id)
     item_count = len(body.item_ids if body.item_ids is not None else template["item_ids"])
     if not valid_draw(new_rules["draw_count"], item_count):
         raise HTTPException(status_code=422, detail=_DRAW_TOO_LARGE)
-    if new_rules != stored_rules and repo.template_has_sessions(template_id):
+    # CL (FR-096): how the classification is settled changes at any time.
+    if any(new_rules[k] != stored_rules[k] for k in _ATTEMPT_RULES) and repo.template_has_sessions(
+        template_id
+    ):
         raise HTTPException(status_code=status.HTTP_409_CONFLICT, detail=_RULES_LOCKED)
     repo.update_exam_template(
         template_id,
@@ -835,13 +878,7 @@ def update_exam_template(
     if open_questions is not None:
         repo.set_template_open_questions(template_id, open_questions)
     if new_rules != stored_rules:
-        repo.set_template_rules(
-            template_id,
-            new_rules["max_attempts"],
-            new_rules["practice"],
-            new_rules["open_weight"],
-            new_rules["draw_count"],
-        )
+        _store_rules(repo, template_id, new_rules)
     return _template_to_response(repo.get_exam_template(template_id), repo)
 
 
@@ -865,14 +902,7 @@ def duplicate_exam_template(template_id: int, user: CurrentUser, repo: RepoDep):
     if questions:
         repo.set_template_open_questions(copy_id, questions)
     # Spec 006 IN: and its rules.
-    rules = rules_or_default(repo.get_template_rules(template_id))
-    repo.set_template_rules(
-        copy_id,
-        rules["max_attempts"],
-        rules["practice"],
-        rules["open_weight"],
-        rules["draw_count"],
-    )
+    _store_rules(repo, copy_id, rules_or_default(repo.get_template_rules(template_id)))
     return _template_to_response(repo.get_exam_template(copy_id), repo)
 
 
@@ -1035,6 +1065,15 @@ def exam_template_results(template_id: int, user: CurrentUser, repo: RepoDep):
         student["grade_pending"] = attempt["pending"]
         student["attempts"] = len(attempts[student["user_id"]])
     return analysis
+
+
+@router.get("/exam-templates/{template_id}/classification")
+def exam_template_classification(template_id: int, user: CurrentUser, repo: RepoDep):
+    """Spec 006 CL (FR-092 … FR-097): the template's classification per institution and grade, on
+    the attempt that counts, with its quota, tie rule and tie-breaks; a block stays provisional
+    while a grade in it is pending; a practice test has none."""
+    template = _ensure_owns_template(repo, template_id, user)
+    return template_classification(repo, template)
 
 
 # ── Spec 006 AB3: the teacher decides, on record (FR-065 … FR-067) ─────────────────

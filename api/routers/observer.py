@@ -17,6 +17,7 @@ username (spec 009); a manual change says when, from what, to what and why — n
 from fastapi import APIRouter
 
 from api.dependencies import CurrentUser, RepoDep, require_observer
+from api.classification import template_classification
 from api.exam_attempts import graded_attempts
 from src.domain.identity import comparable_key
 
@@ -40,7 +41,9 @@ def _institution_groups(repo, institution: str) -> list[dict]:
     ]
 
 
-def _test_summary(repo, template: dict, students: list[dict], names: dict[int, str]) -> tuple:
+def _test_summary(
+    repo, template: dict, students: list[dict], names: dict[int, str], institution: str
+) -> tuple:
     """One test's rows for the institution's students and its manual changes."""
     state = graded_attempts(repo, template["template_id"], names)
     rules = state["rules"]
@@ -79,6 +82,10 @@ def _test_summary(repo, template: dict, students: list[dict], names: dict[int, s
         }
         for c in repo.list_open_grade_changes(list(answers))
     ]
+    stored = repo.get_exam_template(template["template_id"])
+    classification = (
+        template_classification(repo, stored, institution=institution) if stored else None
+    )
     test = {
         "template_id": template["template_id"],
         "title": template["title"],
@@ -89,6 +96,9 @@ def _test_summary(repo, template: dict, students: list[dict], names: dict[int, s
         "taking": len(rows),
         "submitted": sum(1 for r in rows if r["attempts"]),
         "students": rows,
+        # Spec 006 CL (FR-097): the observer's institution's blocks of the classification.
+        "quota": classification["quota"] if classification else 0,
+        "classification": classification["blocks"] if classification else [],
     }
     return test, changes
 
@@ -116,7 +126,7 @@ def observer_summary(user: CurrentUser, repo: RepoDep):
         entry["group_ids"].add(row["group_id"])
     tests, changes = [], []
     for template in templates.values():
-        test, template_changes = _test_summary(repo, template, students, names)
+        test, template_changes = _test_summary(repo, template, students, names, institution)
         tests.append(test)
         changes.extend(template_changes)
     changes.sort(key=lambda c: c["changed_at"], reverse=True)

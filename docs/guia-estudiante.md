@@ -213,7 +213,9 @@ se mueve practicando, en la Liga y con los procedimientos que califica tu docent
 **Intentos.** Algunos exámenes del docente permiten más de un intento: la lista dice
 cuántos te quedan y cuenta tu mejor nota. Un intento se gasta al enviarlo o si se acaba
 el tiempo sin enviarlo. Un **simulacro** es una prueba de práctica: puedes repetirlo y
-no cuenta para la clasificación.
+no cuenta para la clasificación. En la olimpiada compites con los estudiantes de tu
+misma institución y grado, con tu mejor nota; la **fase 2** y la final solo aparecen en
+tu lista si clasificaste en la fase anterior, cuando su clasificación queda cerrada.
 
 **Preguntas abiertas.** Algunos exámenes del docente terminan con preguntas
 abiertas. Si piden una **respuesta corta**, escribe solo la palabra o el número:

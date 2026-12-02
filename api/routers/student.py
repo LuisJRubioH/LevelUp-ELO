@@ -54,6 +54,7 @@ from api.exam_submission import (
     needs_proposal,
     session_open_questions,
 )
+from api.classification import admitted_to
 from api.katia_record import classify_closed
 from api.rate_limit import limiter
 from api.config import settings
@@ -1100,6 +1101,10 @@ def _saved_for(repo, session_id: str) -> dict:
 
 
 _NO_LONGER_SAVES = "El examen ya no recibe respuestas."
+_NOT_CLASSIFIED = (
+    "Esta prueba es para quienes clasificaron en la fase anterior, una vez cerrada su "
+    "clasificación."
+)
 
 
 def _session_taking_answers(repo, user_id: int, session_id: str) -> dict:
@@ -1174,6 +1179,8 @@ def list_exam_templates_for_student(
     templates = [
         t for t in templates if not _attempt_used(repo, user["user_id"], t["id"], course_id)
     ]
+    # Spec 006 CL (FR-098): a later phase is for the previous phase's classified students only.
+    templates = [t for t in templates if admitted_to(repo, t, user["user_id"])]
     return [
         ExamTemplateSummary(
             id=t["id"],
@@ -1201,6 +1208,7 @@ def list_pending_exams(repo: RepoDep, user: CurrentUser):
         r
         for r in rows
         if not _attempt_used(repo, user["user_id"], r["template_id"], r["course_id"])
+        and admitted_to(repo, {"id": r["template_id"]}, user["user_id"])  # CL (FR-098)
     ]
     return [
         PendingExam(**r, **_attempt_fields(repo, user["user_id"], r["template_id"], r["course_id"]))
@@ -1255,6 +1263,9 @@ def exam_start(request: Request, body: ExamStartRequest, user: CurrentUser, repo
                 status_code=status.HTTP_404_NOT_FOUND,
                 detail="Plantilla no disponible para el estudiante en este momento.",
             )
+        if not admitted_to(repo, template, user["user_id"]):
+            # Spec 006 CL (FR-098): only the previous phase's classified students take it.
+            raise HTTPException(status_code=status.HTTP_403_FORBIDDEN, detail=_NOT_CLASSIFIED)
         if len(template["item_ids"]) != len(set(template["item_ids"])):
             raise HTTPException(
                 status_code=status.HTTP_400_BAD_REQUEST,

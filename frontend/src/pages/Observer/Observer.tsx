@@ -13,6 +13,7 @@ import { motion } from "framer-motion";
 import { observerApi } from "../../api/observer";
 import type { ObserverSummary, ObserverTest } from "../../api/observer";
 import { openGradeLabel } from "../../lib/openGrade";
+import { STATUS_LABEL } from "../../lib/classification";
 
 type Tab = "participation" | "tests" | "changes";
 
@@ -88,6 +89,18 @@ function gradeText(row: ObserverTest["students"][number]): string {
   return row.grade_pending ? `${row.grade} (pendiente)` : String(row.grade);
 }
 
+/** Spec 006 CL (FR-097): each student's place in the classification, and whether it is final. */
+function standing(test: ObserverTest): Map<number, string> {
+  const out = new Map<number, string>();
+  for (const block of test.classification ?? []) {
+    for (const row of block.rows) {
+      if (row.status === "ranked") continue;
+      out.set(row.user_id, STATUS_LABEL[row.status] + (block.closed ? "" : " (provisional)"));
+    }
+  }
+  return out;
+}
+
 function Tests({ data, groupName }: { data: ObserverSummary; groupName: (id: number) => string }) {
   const [open, setOpen] = useState<number | null>(data.tests[0]?.template_id ?? null);
   if (data.tests.length === 0) {
@@ -125,6 +138,7 @@ function Tests({ data, groupName }: { data: ObserverSummary; groupName: (id: num
                     <th className={HEAD}>Grupo</th>
                     <th className={`${HEAD} text-right`}>Intentos enviados</th>
                     <th className={`${HEAD} text-right`}>Nota que cuenta</th>
+                    {test.quota > 0 && <th className={HEAD}>Clasificación</th>}
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-slate-800">
@@ -137,6 +151,9 @@ function Tests({ data, groupName }: { data: ObserverSummary; groupName: (id: num
                         {test.max_attempts > 0 ? ` / ${test.max_attempts}` : ""}
                       </td>
                       <td className={`${CELL} text-right tabular-nums text-slate-100`}>{gradeText(row)}</td>
+                      {test.quota > 0 && (
+                        <td className={`${CELL} text-slate-300`}>{standing(test).get(row.user_id) ?? "—"}</td>
+                      )}
                     </tr>
                   ))}
                 </tbody>

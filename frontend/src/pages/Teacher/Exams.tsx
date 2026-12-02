@@ -9,6 +9,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { MathText } from "../../components/Math/MathContent";
 import { OpenAnswersDrawer } from "./OpenAnswersDrawer";
+import { ClassificationDrawer } from "./ClassificationDrawer";
 import {
   teacherApi,
   type ExamAssignment,
@@ -17,6 +18,7 @@ import {
   type Group,
   type ItemCatalogEntry,
   type OpenQuestionInput,
+  type TieRule,
 } from "../../api/teacher";
 
 type Tab = "list" | "form";
@@ -227,6 +229,10 @@ export function TeacherExams() {
   const [formWeight, setFormWeight] = useState(0);
   // Spec 006 SO: items each attempt draws from the template (0 = every item).
   const [formDraw, setFormDraw] = useState(0);
+  // Spec 006 CL: quota per institution and grade, tie rule, previous phase.
+  const [formQuota, setFormQuota] = useState(0);
+  const [formTieRule, setFormTieRule] = useState<TieRule>("all");
+  const [formPrevious, setFormPrevious] = useState<number | null>(null);
   const [formItemIds, setFormItemIds] = useState<string[]>([]);
   // Spec 006 FR-060: open questions, each with the reference solution the AI grades against.
   const [formOpen, setFormOpen] = useState<OpenQuestionInput[]>([]);
@@ -246,6 +252,7 @@ export function TeacherExams() {
   const [resultsFor, setResultsFor] = useState<ExamTemplate | null>(null);
   // Spec 006 FR-065: the template whose open answers the teacher is reviewing.
   const [reviewFor, setReviewFor] = useState<ExamTemplate | null>(null);
+  const [classifyFor, setClassifyFor] = useState<ExamTemplate | null>(null);
 
   useEffect(() => {
     teacherApi
@@ -307,6 +314,9 @@ export function TeacherExams() {
     setFormPractice(false);
     setFormWeight(0);
     setFormDraw(0);
+    setFormQuota(0);
+    setFormTieRule("all");
+    setFormPrevious(null);
     setFormItemIds([]);
     setFormOpen([]);
     setFilterTopic("");
@@ -322,6 +332,9 @@ export function TeacherExams() {
     setFormPractice(tpl.practice ?? false);
     setFormWeight(tpl.open_weight ?? 0);
     setFormDraw(tpl.draw_count ?? 0);
+    setFormQuota(tpl.quota ?? 0);
+    setFormTieRule(tpl.tie_rule ?? "all");
+    setFormPrevious(tpl.previous_template_id ?? null);
     setFormItemIds(tpl.item_ids);
     setFormOpen(
       (tpl.open_questions ?? []).map((q) => ({
@@ -456,6 +469,9 @@ export function TeacherExams() {
           practice: formPractice,
           open_weight: formWeight,
           draw_count: formDraw,
+          quota: formQuota,
+          tie_rule: formTieRule,
+          previous_template_id: formPrevious,
         });
       } else {
         await teacherApi.createExamTemplate({
@@ -468,6 +484,9 @@ export function TeacherExams() {
           practice: formPractice,
           open_weight: formWeight,
           draw_count: formDraw,
+          quota: formQuota,
+          tie_rule: formTieRule,
+          previous_template_id: formPrevious,
         });
       }
       const updated = await teacherApi.examTemplates(filterCourse);
@@ -573,6 +592,11 @@ export function TeacherExams() {
                     <button className="ex-act results" onClick={() => setResultsFor(tpl)}>
                       Resultados
                     </button>
+                    {!tpl.practice && (
+                      <button className="ex-act results" onClick={() => setClassifyFor(tpl)}>
+                        Clasificación
+                      </button>
+                    )}
                     {(tpl.open_questions?.length ?? 0) > 0 && (
                       <button className="ex-act results" onClick={() => setReviewFor(tpl)}>
                         Revisar abiertas
@@ -701,6 +725,56 @@ export function TeacherExams() {
                 Una vez que alguien empieza el examen, esto ya no cambia.
               </p>
             </fieldset>
+
+            {!formPractice && (
+              <fieldset className="ex-rules" aria-label="Clasificación">
+                <legend>Clasificación</legend>
+                <label className="gm-field">
+                  <span>Clasifican por institución y grado (0 = solo el orden)</span>
+                  <input
+                    type="number"
+                    min={0}
+                    max={50}
+                    value={formQuota}
+                    onChange={(e) => setFormQuota(Math.max(0, Number(e.target.value) || 0))}
+                  />
+                </label>
+                <label className="gm-field">
+                  <span>Empate en el último cupo</span>
+                  <select
+                    value={formTieRule}
+                    onChange={(e) => setFormTieRule(e.target.value as TieRule)}
+                  >
+                    <option value="all">Clasifican todos los empatados (fase 1)</option>
+                    <option value="break">
+                      Desempates: abiertas, más difíciles, fase anterior (fase 2 y final)
+                    </option>
+                  </select>
+                </label>
+                <label className="gm-field">
+                  <span>Fase anterior: solo sus clasificados presentan esta</span>
+                  <select
+                    value={formPrevious ?? ""}
+                    onChange={(e) =>
+                      setFormPrevious(e.target.value === "" ? null : Number(e.target.value))
+                    }
+                  >
+                    <option value="">Ninguna</option>
+                    {templates
+                      .filter((t) => t.id !== editing?.id && !t.practice)
+                      .map((t) => (
+                        <option key={t.id} value={t.id}>
+                          {t.title}
+                        </option>
+                      ))}
+                  </select>
+                </label>
+                <p className="ex-open-hint">
+                  Se clasifica con la nota que cuenta de cada estudiante, dentro de su institución y
+                  grado. Esto se puede cambiar en cualquier momento.
+                </p>
+              </fieldset>
+            )}
 
             <div className="ex-selected">
               Preguntas seleccionadas: <b>{formItemIds.length}</b>
@@ -943,6 +1017,9 @@ export function TeacherExams() {
       )}
 
       {reviewFor && <OpenAnswersDrawer template={reviewFor} onClose={() => setReviewFor(null)} />}
+      {classifyFor && (
+        <ClassificationDrawer template={classifyFor} onClose={() => setClassifyFor(null)} />
+      )}
       {resultsFor && (
         <ExamResultsDrawer template={resultsFor} onClose={() => setResultsFor(null)} />
       )}

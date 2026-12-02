@@ -472,6 +472,10 @@ export const teacherApi = {
       api_key,
     }),
 
+  /** Spec 006 CL (FR-092 … FR-097): the template's classification per institution and grade. */
+  classification: (template_id: number) =>
+    api.get<Classification>(`/api/teacher/exam-templates/${template_id}/classification`),
+
   /** Spec 006 FR-065: a template's open answers, by code. */
   openAnswers: (template_id: number) =>
     api.get<OpenAnswerReview[]>(`/api/teacher/exam-templates/${template_id}/open-answers`),
@@ -537,6 +541,10 @@ export const teacherApi = {
     practice?: boolean;
     open_weight?: number;
     draw_count?: number;
+    /** Spec 006 CL: how many of each institution and grade go on, ties, previous phase. */
+    quota?: number;
+    tie_rule?: TieRule;
+    previous_template_id?: number | null;
   }) => api.post<ExamTemplate>("/api/teacher/exam-templates", input),
 
   updateExamTemplate: (
@@ -550,6 +558,10 @@ export const teacherApi = {
       practice?: boolean;
       open_weight?: number;
       draw_count?: number;
+      /** Spec 006 CL: how many of each institution and grade go on, ties, previous phase. */
+      quota?: number;
+      tie_rule?: TieRule;
+      previous_template_id?: number | null;
     },
   ) => api.patch<ExamTemplate>(`/api/teacher/exam-templates/${id}`, patch),
 
@@ -664,6 +676,46 @@ export interface ExamTemplate {
   open_weight?: number;
   /** Spec 006 SO: multiple-choice items each attempt draws from the template (0 = all). */
   draw_count?: number;
+  /** Spec 006 CL: quota per institution and grade (0 = a ranking), tie rule, previous phase. */
+  quota?: number;
+  tie_rule?: TieRule;
+  previous_template_id?: number | null;
+}
+
+/** Spec 006 CL: `all` — every student tied at the cut goes on; `break` — the tie-breaks. */
+export type TieRule = "all" | "break";
+
+export type ClassificationStatus = "qualifies" | "out" | "tied" | "absent" | "ranked";
+
+export interface ClassificationRow {
+  user_id: number;
+  name: string;
+  grade: number | null;
+  pending: boolean;
+  open_score: number | null;
+  top_score: number | null;
+  previous: number | null;
+  attempts: number;
+  rank: number | null;
+  status: ClassificationStatus;
+}
+
+export interface ClassificationBlock {
+  institution: string;
+  level: number | null;
+  closed: boolean;
+  unresolved: boolean;
+  rows: ClassificationRow[];
+}
+
+export interface Classification {
+  template_id: number;
+  title: string;
+  practice: boolean;
+  quota: number;
+  tie_rule: TieRule;
+  previous_template_id: number | null;
+  blocks: ClassificationBlock[];
 }
 
 export interface OpenQuestionInput {

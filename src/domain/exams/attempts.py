@@ -18,7 +18,16 @@ from src.domain.exams.open_answers import points
 
 UNLIMITED = 0
 MAX_ATTEMPTS = 5
-DEFAULT_RULES = {"max_attempts": 1, "practice": False, "open_weight": 0, "draw_count": 0}
+DEFAULT_RULES = {
+    "max_attempts": 1,
+    "practice": False,
+    "open_weight": 0,
+    "draw_count": 0,
+    # Spec 006 CL: no classification, a tie at the cut lets every tied student in, no phase before.
+    "quota": 0,
+    "tie_rule": "all",
+    "previous_template_id": None,
+}
 
 
 def rules_or_default(rules: dict | None) -> dict:
@@ -56,6 +65,17 @@ def attempt_grade(mc_correct: int, mc_total: int, open_answers: list[dict], open
     mc = _pct(mc_correct, mc_total)
     if not open_answers:
         return round(mc, 1), False
+    part, pending = open_part(open_answers)
+    weight = open_weight / 100
+    return round(mc * (1 - weight) + part * weight, 1), pending
+
+
+def open_part(open_answers: list[dict]) -> tuple[float, bool]:
+    """`(percentage, pending)` of an attempt's open questions, each weighing the same — a short
+    answer 0 or 100 %, a procedure its 0–12 as a percentage; an ungraded one counts 0 and makes it
+    pending. 0 with no open question."""
+    if not open_answers:
+        return 0.0, False
     pending = False
     shares = []
     for answer in open_answers:
@@ -65,9 +85,7 @@ def attempt_grade(mc_correct: int, mc_total: int, open_answers: list[dict], open
             shares.append(0.0)
         else:
             shares.append(_pct(*got))
-    open_part = sum(shares) / len(shares)
-    weight = open_weight / 100
-    return round(mc * (1 - weight) + open_part * weight, 1), pending
+    return sum(shares) / len(shares), pending
 
 
 def counted_attempt(attempts: list[dict], max_attempts: int) -> dict | None:

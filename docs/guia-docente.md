@@ -178,6 +178,18 @@ para las actas. El **peso de las preguntas abiertas** dice cuánto pesan en la n
 en la final de la olimpiada); la opción múltiple pesa el resto. Cuando alguien empieza
 el examen, estas reglas ya no cambian: duplica la plantilla para cambiarlas.
 
+**Clasificación.** En el formulario, «Clasificación» dice cuántos estudiantes de cada
+institución y grado pasan (por ejemplo 3 en la fase 1 y 1 en la fase 2; 0 si solo quieres el
+orden), qué hacer con un empate en el último cupo —que clasifiquen todos los empatados, como en
+la fase 1, o aplicar los desempates del reglamento: puntaje en las abiertas, luego en las
+preguntas más difíciles, luego la nota de la fase anterior— y cuál es la **fase anterior**. El
+botón **Clasificación** de cada examen muestra una tabla por institución y grado con la nota que
+cuenta, los desempates y quién clasifica. Mientras quede un procedimiento por calificar, esa
+tabla dice «Provisional». Si un examen nombra una fase anterior, solo lo ven y lo presentan los
+clasificados de esa fase, y solo cuando su tabla está cerrada: califica los procedimientos a
+tiempo. Un empate que no resuelven los desempates queda marcado para que lo decida la mesa.
+Estas reglas se pueden cambiar en cualquier momento.
+
 **Una prueba distinta en cada intento.** En «Preguntas de opción múltiple por intento»
 escribe cuántas preguntas toma cada intento (0 = todas las seleccionadas). La plantilla
 pasa a ser un banco: cada intento sortea ese número con dificultad comparable (una de

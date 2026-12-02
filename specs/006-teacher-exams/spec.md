@@ -7,7 +7,7 @@
 **Status**: Approved by the owner (2026-10-19), with N1 … N11 as recommended except N10's range
 buttons, which get a use (FR-043). Written from the as-is survey
 (`docs/sdd/teacher-exams-survey.md`, LuisJRubioH/LevelUp-ELO#43), re-verified on 2026-10-19 (its
-§ 7). Delivery A pins what already holds; X1, X2, C1, P1, RV, RS, AL, AB1, AB2, AB3, IN, SO, GU, CO, OB and GS are implemented. RV
+§ 7). Delivery A pins what already holds; X1, X2, C1, P1, RV, RS, AL, AB1, AB2, AB3, IN, SO, GU, CO, OB, GS and CL are implemented. RV
 (2026-10-21) fixed three findings of the 2026-10-20 review before the switch. RS (2026-11-25)
 resumes a started template instead of restarting it, ahead of the 2027 municipal olympiad, whose
 virtual phases are templates taken once. AL (2026-11-25) shows each template session its items
@@ -36,6 +36,10 @@ the student knows on a first try, without changing any rating.
 - `src/domain/exams/results.py` — a template's results per student and per item (X2, IN)
 - `src/domain/exams/draw.py` — each attempt's draw: one item per difficulty band, one open question
   of each kind, the unseen first (SO)
+- `src/domain/exams/classification.py`, `api/classification.py` — a phase's classification per
+  institution and grade, its tie-breaks, and who takes the next phase (CL)
+- `frontend/src/pages/Teacher/ClassificationDrawer.tsx`, `frontend/src/lib/classification.ts` —
+  the classification as the teacher and the observer read it (CL)
 - `api/exam_submission.py` — a session's grading and recording, shared by the submission and the
   attempts that ran out (GS)
 - `api/exam_attempts.py` — every submitted attempt graded and the one that counts, read by the
@@ -83,6 +87,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **GU** | Each answer saved as it is marked (olympiad, December version: the final on the finalists' phones, its live board): the option marked for an item and the text typed for a short open question reach the server at once; a resume on any device gets them back; only the student's own running session, its items, their options and its short questions are accepted | closed |
 | **OB** | Read-only accounts (olympiad, adjustment 7): the admin creates, for a teacher of an institution, an account that sees the participation, the test results and the grades changed by hand of the students whose group is of that institution — never who changed a grade, never another institution — and changes nothing: no teacher route, no group, no export | closed |
 | **GS** | An attempt that ran out unsubmitted is graded from its saved answers (owner, 2026-12-02): the options and short texts saved as the student marked them are submitted as their answers — a procedure with its photo goes to the queue, without it is blank — marked as sent when the time ran out; the attempt counts as any other | closed |
+| **CL** | The classification (olympiad, adjustments 9 and 10): each template says how many of each institution and grade go on, how a tie at the cut is settled (every tied student in, or the tie-breaks: open questions, the hardest items, the previous phase) and which template is the previous phase; the classification is computed per institution and grade on the attempt that counts, provisional while a procedure is undecided, never for a practice test; the teacher and the observer read it, and a phase that names a previous one is taken only by its classified students | closed |
 | **CO** | The code on the procedure's sheet and the same photo twice (olympiad, December version): each procedure question has its answer code from the start, which the student writes on the sheet — the code the teacher sees in the queue; two answers of a template whose photos share a fingerprint are marked with each other's code, in the queue and in the export | closed |
 
 ## Clarifications
@@ -255,6 +260,30 @@ request that completes a delivery marks it closed and fills all its rows.
 - When: a session whose stored deadline (the submission grace included) is over is submitted by a
   sweep every minute, and before any read that shows attempts — the student's lists, the teacher's
   results, queue and export, the observer's view — so no screen shows it ungraded.
+
+### Session 2026-12-02 (delivery CL)
+
+- The olympiad's adjustments 9 and 10 (user, 2026-12-02: «go»). The December version of the
+  project: the virtual phases are «una competencia interna en cada institución»; phase 1 proposes
+  «clasificar los 3 mejores puntajes de cada grado en cada institución», phase 2 «el mejor puntaje
+  de cada grado en cada institución», and «si en la fase 1 hay empate en el último cupo de una
+  institución, clasifican todos los empatados». Tie-breaks: «1. Mayor puntaje en las preguntas
+  abiertas. 2. Mayor puntaje en las preguntas del nivel de dificultad más alto, según la
+  clasificación de OULAD», and in phase 2 «si persiste el empate, la mayor nota en la fase 1».
+- The quotas are «propuesta»s, so each template sets its quota (0 = a ranking only) and its tie
+  rule; both change at any time, unlike the attempt's rules (FR-073).
+- Owner's answers (2026-12-02): a block with a procedure still undecided is shown provisional and
+  is not closed until every grade in it is decided («Pendiente, sin cerrar»); a later phase is
+  taken only by the previous phase's classified students («Sí, solo clasificados»), once their
+  block is closed.
+- «The highest difficulty level» is the top third of the template's items by difficulty (low,
+  medium, high — the bank's own scale, the bands of SO with three levels); the score is the share
+  right of the attempt's items in it. The open questions' score is the open part of the grade.
+- A tie left after every tie-break at the cut is marked for the organisers (the final's written
+  problem, criterion 3, happens off the platform); the tied students are let into the next phase
+  rather than shut out by a rule the project does not state.
+- Who is classified: the students whose main group is assigned the template, in their group's
+  institution (by spec 009's key) and grade.
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -541,6 +570,40 @@ the grade of those answers, once.
 3. **US14-AS3** — **Given** such a session, **When** the student opens their exams, **Then** it is
    in their history and a template with no attempt left is no longer theirs to take.
 
+### User Story 15 - Each institution's best go on (Priority: P1) — CL
+
+**Why this priority**: the olympiad's virtual phases exist to say, per institution and grade, who
+goes on.
+
+**Independent Test**: on both engines, a template with a quota classifies each institution's grade
+on the attempt that counts, as its tie rule says.
+
+**Acceptance Scenarios**:
+
+1. **US15-AS1** — **Given** a template with quota 1 assigned to two institutions' grade 8, **When**
+   the teacher opens its classification, **Then** each institution's best qualifies, a student who
+   did not take it is listed as absent, and with quota 2 a tie at the last place lets both in.
+2. **US15-AS2** — **Given** the tie-breaks rule and two equal grades, **When** the teacher opens the
+   classification, **Then** the higher score on the open questions goes first and qualifies.
+3. **US15-AS3** — **Given** a procedure still undecided, **When** the teacher opens the
+   classification, **Then** the block is provisional, and closed once the teacher decides it.
+
+### User Story 16 - The next phase is for the classified (Priority: P1) — CL
+
+**Why this priority**: phase 2 and the final are for those who qualified; moving students between
+groups by hand invites mistakes.
+
+**Independent Test**: on both engines, a template naming a previous phase is listed and started by
+that phase's classified students only.
+
+**Acceptance Scenarios**:
+
+1. **US16-AS1** — **Given** phase 2 naming phase 1 and phase 1's block closed, **When** its
+   qualifier opens their exams, **Then** phase 2 is listed and starts; the others neither see nor
+   start it (403).
+2. **US16-AS2** — **Given** phase 1's block still provisional, **When** its qualifier opens their
+   exams, **Then** phase 2 is not yet theirs.
+
 ### Edge Cases
 
 - **A student moved to another group** keeps their first submissions; the former teacher keeps
@@ -771,6 +834,30 @@ the grade of those answers, once.
 - **FR-091** [CHANGE]: The student shall find such an attempt in their history, and it shall count
   toward the template's attempts like a submission (FR-069, FR-070).
 
+**The classification (CL)**
+
+- **FR-092** [CHANGE]: The system shall classify a template's students — those whose main group is
+  assigned it — per institution (by spec 009's key) and grade, on the grade of the attempt that
+  counts (FR-070, FR-072), each with their rank (competition ranks) and status: qualifies, does not
+  qualify, unresolved tie, or absent (did not take it, listed last); with quota 0, a ranking only.
+- **FR-093** [CHANGE]: With the tie rule `all`, the system shall rank by grade alone and let every
+  student whose rank is within the quota qualify, so a tie at the last place lets every tied
+  student in.
+- **FR-094** [CHANGE]: With the tie rule `break`, the system shall settle equal grades by, in order,
+  the open part of the attempt that counts, the share right of its items in the template's highest
+  difficulty level (the top third by difficulty), and the grade that counts in the previous phase's
+  template; students still equal at the cut shall be marked as an unresolved tie for the organisers.
+- **FR-095** [CHANGE]: While a grade in a block is pending (FR-072), the system shall show the block
+  as provisional; it is closed once every grade in it is decided.
+- **FR-096** [CHANGE]: A template shall carry its quota per institution and grade (0–50), its tie
+  rule (`all` or `break`) and its previous phase — another of the teacher's templates, never
+  forming a cycle (else 422) — which change at any time and are carried by a duplicate.
+- **FR-097** [CHANGE]: The system shall give the classification to the template's teacher and, for
+  its institution's blocks only, to an observer (OB); a practice test has none.
+- **FR-098** [CHANGE]: A template naming a previous phase shall be listed to and started by only the
+  students who qualify — or are in an unresolved tie — in a closed block of the previous phase's
+  classification (else not listed, and 403 on a start).
+
 **Templates and results (X2)**
 
 - **FR-030** [CHANGE]: While a template has no assignment, the system shall show it to no student
@@ -881,8 +968,8 @@ spec 001 FR-024m (delivery PM). The earlier approval of a 409 was withdrawn.
 - AI providers, keys, KatIA and the teacher's AI analysis — spec 005.
 - Storage, stored images and the database mechanics — spec 002.
 - V1 beyond keeping it working until it is retired (roadmap F-10).
-- The classification by institution and grade, tie-breaks and records (the olympiad's
-  adjustments 9 to 11); a draw by topic or by thinking (pensamiento) inside the difficulty bands.
+- The records (the olympiad's adjustment 11), the final's written tie-break problem and its main
+  prize; a draw by topic or by thinking (pensamiento) inside the difficulty bands.
 - The final's live board (adjustment 14), which will read the saved answers.
 - Reading the code written on a photographed sheet automatically, and comparing photos across
   templates or by likeness rather than by fingerprint.
@@ -948,6 +1035,11 @@ closes their delivery.
 | US14-AS1 | GS | `tests/integration/test_spec006_gs_ran_out.py::test_spec006_gs_a_ran_out_attempt_is_graded_from_what_was_saved` |
 | US14-AS2 | GS | `tests/integration/test_spec006_gs_ran_out.py::test_spec006_gs_a_procedure_with_its_photo_reaches_the_queue` |
 | US14-AS3 | GS | `tests/integration/test_spec006_gs_ran_out.py::test_spec006_gs_the_student_sees_it_as_their_attempt` |
+| US15-AS1 | CL | `tests/integration/test_spec006_cl_classification.py::test_spec006_cl_each_institution_and_grade_classifies_its_best`<br>`frontend/e2e/spec006-cl-classification.spec.ts › el docente fija el cupo y la fase anterior y lee la clasificación` |
+| US15-AS2 | CL | `tests/integration/test_spec006_cl_classification.py::test_spec006_cl_break_settles_a_tie_by_the_open_questions` |
+| US15-AS3 | CL | `tests/integration/test_spec006_cl_classification.py::test_spec006_cl_a_pending_procedure_keeps_the_block_provisional` |
+| US16-AS1 | CL | `tests/integration/test_spec006_cl_classification.py::test_spec006_cl_the_next_phase_is_for_the_classified` |
+| US16-AS2 | CL | `tests/integration/test_spec006_cl_classification.py::test_spec006_cl_the_next_phase_is_for_the_classified` |
 | FR-001 | A | `tests/api/test_student.py::TestExamMode::test_exam_start`<br>`tests/api/test_spec001_answer_pins.py::test_spec001_no_response_carries_the_correct_option` |
 | FR-002 | A | `tests/api/test_student.py::TestExamMode::test_exam_submit_empty` |
 | FR-003 | A | `tests/integration/test_exam_submit_deadline.py::test_a_submission_just_after_the_limit_is_graded`<br>`tests/integration/test_exam_submit_deadline.py::test_a_submission_long_after_the_limit_is_refused`<br>`frontend/e2e/exam-deadline.spec.ts › se envía al vencer el tiempo aunque el navegador haya frenado el temporizador`<br>`frontend/e2e/exam-deadline.spec.ts › un rechazo del servidor no se reintenta y muestra su motivo` |
@@ -1015,3 +1107,10 @@ closes their delivery.
 | FR-089 | GS | `tests/integration/test_spec006_gs_ran_out.py::test_spec006_gs_a_ran_out_attempt_is_graded_from_what_was_saved`<br>`tests/integration/test_spec006_gs_ran_out.py::test_spec006_gs_a_procedure_with_its_photo_reaches_the_queue` |
 | FR-090 | GS | `tests/integration/test_spec006_gs_ran_out.py::test_spec006_gs_once_and_never_within_the_grace` |
 | FR-091 | GS | `tests/integration/test_spec006_gs_ran_out.py::test_spec006_gs_the_student_sees_it_as_their_attempt` |
+| FR-092 | CL | `tests/integration/test_spec006_cl_classification.py::test_spec006_cl_each_institution_and_grade_classifies_its_best`<br>`tests/unit/domain/test_spec006_classification.py::test_spec006_cl_blocks_are_per_institution_and_grade`<br>`tests/unit/domain/test_spec006_classification.py::test_spec006_cl_absent_pending_and_no_quota` |
+| FR-093 | CL | `tests/integration/test_spec006_cl_classification.py::test_spec006_cl_each_institution_and_grade_classifies_its_best`<br>`tests/unit/domain/test_spec006_classification.py::test_spec006_cl_with_all_a_tie_at_the_cut_lets_every_tied_student_in` |
+| FR-094 | CL | `tests/integration/test_spec006_cl_classification.py::test_spec006_cl_break_settles_a_tie_by_the_open_questions`<br>`tests/unit/domain/test_spec006_classification.py::test_spec006_cl_with_break_the_open_questions_then_the_hardest_then_the_previous_phase`<br>`tests/unit/domain/test_spec006_classification.py::test_spec006_cl_a_tie_left_at_the_cut_is_unresolved`<br>`tests/unit/domain/test_spec006_classification.py::test_spec006_cl_the_scores_the_tie_breaks_read` |
+| FR-095 | CL | `tests/integration/test_spec006_cl_classification.py::test_spec006_cl_a_pending_procedure_keeps_the_block_provisional`<br>`tests/unit/domain/test_spec006_classification.py::test_spec006_cl_absent_pending_and_no_quota` |
+| FR-096 | CL | `tests/integration/test_spec006_cl_classification.py::test_spec006_cl_the_rules_of_the_classification`<br>`frontend/e2e/spec006-cl-classification.spec.ts › el docente fija el cupo y la fase anterior y lee la clasificación` |
+| FR-097 | CL | `tests/integration/test_spec006_cl_classification.py::test_spec006_cl_practice_tests_and_the_observer`<br>`frontend/e2e/spec006-cl-classification.spec.ts › el observador ve dónde queda cada estudiante en la clasificación` |
+| FR-098 | CL | `tests/integration/test_spec006_cl_classification.py::test_spec006_cl_the_next_phase_is_for_the_classified` |

@@ -228,6 +228,11 @@ class ExamTemplateCreateRequest(BaseModel):
     open_weight: int = Field(default=0, ge=0, le=100)
     # Spec 006 SO (FR-074): items each attempt draws (0 = every item of the template).
     draw_count: int = Field(default=0, ge=0, le=60)
+    # Spec 006 CL (FR-096): how many of each institution and grade go on (0 = a ranking only),
+    # how a tie at the cut is settled, and the previous phase's template.
+    quota: int = Field(default=0, ge=0, le=50)
+    tie_rule: Literal["all", "break"] = "all"
+    previous_template_id: int | None = None
 
 
 class ExamTemplatePatchRequest(BaseModel):
@@ -241,6 +246,10 @@ class ExamTemplatePatchRequest(BaseModel):
     practice: bool | None = None
     open_weight: int | None = Field(default=None, ge=0, le=100)
     draw_count: int | None = Field(default=None, ge=0, le=60)
+    # Spec 006 CL: they change at any time; `previous_template_id` sent as null removes it.
+    quota: int | None = Field(default=None, ge=0, le=50)
+    tie_rule: Literal["all", "break"] | None = None
+    previous_template_id: int | None = None
 
 
 class ExamTemplateResponse(BaseModel):
@@ -261,6 +270,9 @@ class ExamTemplateResponse(BaseModel):
     practice: bool = False
     open_weight: int = 0
     draw_count: int = 0
+    quota: int = 0
+    tie_rule: str = "all"
+    previous_template_id: int | None = None
 
 
 class ExamAssignmentCreateRequest(BaseModel):

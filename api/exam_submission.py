@@ -149,9 +149,7 @@ def propose_in_background(repo):
     from api.open_answer_review import propose_for_session
 
     def start(session_id: str) -> None:
-        threading.Thread(
-            target=propose_for_session, args=(repo, session_id), daemon=True
-        ).start()
+        threading.Thread(target=propose_for_session, args=(repo, session_id), daemon=True).start()
 
     return start
 
@@ -191,9 +189,9 @@ def finish_ran_out_sessions(repo, *, template_id=None, user_id=None, then=None) 
         result = graded["result"]
         result["ran_out"] = True
         try:
-            result["global_elo_after"] = _make_service(repo).ratings.ratings_view(
-                run["user_id"]
-            )["overall"]
+            result["global_elo_after"] = _make_service(repo).ratings.ratings_view(run["user_id"])[
+                "overall"
+            ]
             stored = repo.complete_active_exam_session(
                 run["id"],
                 run["user_id"],
