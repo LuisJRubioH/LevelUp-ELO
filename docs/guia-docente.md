@@ -169,7 +169,10 @@ examen ni al enviarlo. Al responder solo se colorea la opción que eligió.
 
 **Intentos y simulacros.** En el formulario de la plantilla, «Intentos y calificación»
 fija cuántos intentos tiene cada estudiante (1 a 5, o ilimitados): con más de uno cuenta
-la mejor nota. Un intento se gasta al enviarlo o cuando se le acaba el tiempo sin enviar.
+la mejor nota. Un intento se gasta al enviarlo o cuando se le acaba el tiempo sin enviar;
+en ese caso se califica con lo que el estudiante dejó guardado (las opciones marcadas, las
+respuestas cortas y la foto del procedimiento si la subió), y aparece en los resultados y en
+la cola como cualquier envío.
 Marca **Simulacro** para una prueba de práctica que no cuenta para la clasificación ni
 para las actas. El **peso de las preguntas abiertas** dice cuánto pesan en la nota (60 %
 en la final de la olimpiada); la opción múltiple pesa el resto. Cuando alguien empieza

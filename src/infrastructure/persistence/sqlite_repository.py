@@ -7639,6 +7639,43 @@ class SQLiteRepository:
         finally:
             conn.close()
 
+    def list_ran_out_template_sessions(
+        self, template_id: int | None = None, user_id: int | None = None
+    ) -> list[dict]:
+        """Spec 006 GS (FR-089): the template sessions never submitted whose stored deadline (the
+        submission grace included) is over — of one template, of one student, or all — with what
+        their submission needs."""
+        where, params = [], []
+        if template_id is not None:
+            where.append(" AND exam_template_id = ?")
+            params.append(template_id)
+        if user_id is not None:
+            where.append(" AND user_id = ?")
+            params.append(user_id)
+        conn = self.get_connection()
+        try:
+            rows = conn.execute(
+                "SELECT id, user_id, exam_template_id, course_id, item_ids, open_question_ids"
+                " FROM active_exam_sessions WHERE exam_template_id IS NOT NULL"
+                " AND submitted_at IS NULL AND datetime(expires_at) < datetime('now')"
+                + "".join(where)
+                + " ORDER BY started_at, id",
+                tuple(params),
+            ).fetchall()
+        finally:
+            conn.close()
+        return [
+            {
+                "id": r[0],
+                "user_id": r[1],
+                "template_id": r[2],
+                "course_id": r[3],
+                "item_ids": json.loads(r[4]),
+                "open_question_ids": json.loads(r[5]) if r[5] else None,
+            }
+            for r in rows
+        ]
+
     def get_open_template_session(
         self, user_id: int, template_id: int, course_id: str
     ) -> dict | None:
@@ -7695,15 +7732,18 @@ class SQLiteRepository:
         result: dict,
         responses: list[dict],
         open_answers: list[dict] | None = None,
+        allow_expired: bool = False,
     ) -> bool:
+        """Records a session's submission. Spec 006 GS (FR-089): `allow_expired` records one
+        whose time ran out unsubmitted, graded from its saved answers."""
         conn = self.get_connection()
         try:
             cursor = conn.cursor()
             cursor.execute(
                 """UPDATE active_exam_sessions SET submitted_at=CURRENT_TIMESTAMP, result_json=?
                    WHERE id=? AND user_id=? AND submitted_at IS NULL
-                     AND datetime(expires_at) >= datetime('now')""",
-                (json.dumps(result), session_id, user_id),
+                     AND (? = 1 OR datetime(expires_at) >= datetime('now'))""",
+                (json.dumps(result), session_id, user_id, 1 if allow_expired else 0),
             )
             if cursor.rowcount != 1:
                 conn.rollback()

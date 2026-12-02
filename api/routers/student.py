@@ -18,7 +18,6 @@ Endpoints del flujo de práctica del estudiante:
 import asyncio
 import functools
 import hashlib
-import json
 import logging
 import random
 import uuid
@@ -47,6 +46,13 @@ from api.ai_target import (
 )
 from api.dependencies import (
     CurrentUser, RepoDep, create_procedure_review_token, decode_token, require_role,
+)
+from api.exam_submission import (
+    course_name_for,
+    finish_ran_out,
+    grade_session,
+    needs_proposal,
+    session_open_questions,
 )
 from api.katia_record import classify_closed
 from api.rate_limit import limiter
@@ -96,16 +102,11 @@ from src.domain.elo.model import diagnostic_baseline
 from src.domain.exams.attempts import attempts_left, may_start, rules_or_default
 from src.domain.exams.draw import draw_items, draw_open_questions
 from src.domain.exams.open_answers import (
-    AUTO,
-    BLANK,
-    PENDING,
     PROCEDURE,
     SHORT,
     answer_code,
-    blank_levels,
     current_grade,
     points,
-    short_answer_is_right,
 )
 from src.domain.exams.order import item_order, option_order
 from src.domain.katia.conversation import STALE_AFTER_HOURS, close_outcome
@@ -1015,16 +1016,7 @@ def _attempt_fields(repo, user_id: int, template_id: int, course_id: str) -> dic
     }
 
 
-def _session_open_questions(repo, template_id: int | None, open_ids) -> list[dict]:
-    """Spec 006 SO (FR-076): the open questions of a session — those it drew, or every one of
-    the template's when it drew none (`open_ids` None)."""
-    if template_id is None:
-        return []
-    questions = repo.get_template_open_questions(template_id)
-    if open_ids is None:
-        return questions
-    drawn = set(open_ids)
-    return [q for q in questions if q["id"] in drawn]
+_session_open_questions = session_open_questions  # spec 006 SO (FR-076)
 
 
 def _open_statements(
@@ -1176,6 +1168,7 @@ def list_exam_templates_for_student(
       el curso (FR-022a); una plantilla sin asignación es un borrador (FR-030)
     """
     _require_enrolment(_make_service(repo), user["user_id"], course_id)
+    finish_ran_out(repo, user_id=user["user_id"])  # spec 006 GS (FR-089)
     templates = repo.list_active_templates_for_student(user_id=user["user_id"], course_id=course_id)
     # FR-026: a template whose attempt ran out is no longer the student's to take.
     templates = [
@@ -1202,6 +1195,7 @@ def list_pending_exams(repo: RepoDep, user: CurrentUser):
 
     Assigned, open and not yet submitted (spec 006 FR-022); the exam screen lists them.
     """
+    finish_ran_out(repo, user_id=user["user_id"])  # spec 006 GS (FR-089)
     rows = repo.list_pending_exams_for_student(user_id=user["user_id"])
     rows = [
         r
@@ -1246,6 +1240,8 @@ def exam_start(request: Request, body: ExamStartRequest, user: CurrentUser, repo
         # FR-021, IN (FR-069): a template allows its attempts (one unless the teacher set more,
         # 0 = unlimited); standard exams stay unlimited.
         if not may_start(state["max_attempts"], state["used"]):
+            # GS (FR-089): the attempt that ran out is graded from what was saved.
+            finish_ran_out(repo, user_id=user["user_id"])
             raise HTTPException(
                 status_code=status.HTTP_409_CONFLICT,
                 detail=_TIME_OVER if state["ran_out"] else _TAKEN,
@@ -1374,9 +1370,7 @@ def exam_submit(
             detail="Las respuestas no corresponden exactamente a la sesión iniciada.",
         )
 
-    # Spec 006 FR-062, FR-063: every open question of the session (SO: those it drew) gets an
-    # answer row — a short answer graded now, with no AI; a procedure pending the AI if its photo
-    # is in, else blank.
+    # Spec 006 FR-062: only the session's short questions take a typed answer.
     questions = _session_open_questions(
         repo, run["template_id"], run.get("open_question_ids")
     )
@@ -1388,99 +1382,23 @@ def exam_submit(
                 status_code=400, detail="Una respuesta abierta no corresponde al examen."
             )
         typed[answer.question_id] = answer.text
-    with_photo = set(repo.get_session_open_photos(body.session_id)) if questions else set()
-    open_answers = []
-    open_results = []
-    for q in questions:
-        if q["kind"] == SHORT:
-            right = short_answer_is_right(typed.get(q["id"], ""), q["accepted_answers"])
-            open_answers.append(
-                {
-                    "question_id": q["id"],
-                    "text": typed.get(q["id"], ""),
-                    "auto_correct": 1 if right else 0,
-                    "ai_status": AUTO,
-                }
-            )
-            open_results.append({"question_id": q["id"], "correct": right})
-        elif q["kind"] == PROCEDURE:
-            photo = q["id"] in with_photo
-            open_answers.append(
-                {
-                    "question_id": q["id"],
-                    "text": "",
-                    "ai_status": PENDING if photo else BLANK,
-                    "ai_levels": None if photo else json.dumps(blank_levels()),
-                }
-            )
-
-    results = []
-    correct_count = 0
-    responses = []  # por pregunta, para análisis del docente
-
-    for ans in body.answers:
-        item_db = repo.get_item_by_id(ans.item_id)
-        if not item_db:
-            # FR-024: an item removed after the start is reported and not counted.
-            results.append(
-                {
-                    "item_id": ans.item_id,
-                    "graded": False,
-                    "is_correct": False,
-                    "selected_option": ans.selected_option,
-                    "elo_delta": 0.0,
-                }
-            )
-            continue
-        if ans.selected_option and ans.selected_option not in item_db["options"]:
-            raise HTTPException(status_code=400, detail="Una opción seleccionada no es válida.")
-
-        is_correct = ans.selected_option == item_db["correct_option"]
-        if is_correct:
-            correct_count += 1
-
-        results.append(
-            {
-                "item_id": ans.item_id,
-                "graded": True,
-                "is_correct": is_correct,
-                "selected_option": ans.selected_option,
-                "elo_delta": 0.0,  # examen no afecta ELO
-            }
-        )
-        responses.append(
-            {
-                "item_id": ans.item_id,
-                "topic": item_db.get("topic"),
-                "is_correct": is_correct,
-                "selected_option": ans.selected_option or None,  # spec 006 FR-033
-            }
-        )
-
-    # Rating global actual (sin modificación): None mientras el diagnóstico está pendiente.
-    graded = len(responses)
-    if graded == 0:
-        raise HTTPException(status_code=409, detail="Ninguna pregunta del examen sigue disponible.")
-    score_pct = round(correct_count / graded * 100, 1)
-    global_elo = _make_service(repo).ratings.ratings_view(user["user_id"])["overall"]
-    result = {
-        "results": results,
-        "correct_count": correct_count,
-        "total_questions": graded,
-        "score_pct": score_pct,
-        "global_elo_after": global_elo,
-        "open_results": open_results,
-        "open_pending": sum(1 for q in questions if q["kind"] == PROCEDURE),
-    }
-    # FR-023: the course's own name, not the request's.
-    course_name = next(
-        (
-            e["name"]
-            for e in repo.get_user_enrollments(user["user_id"])
-            if e["id"] == run["course_id"]
-        ),
-        run["course_id"],
+    graded = grade_session(
+        repo,
+        run,
+        body.session_id,
+        [(answer.item_id, answer.selected_option) for answer in body.answers],
+        typed,
     )
+    result, responses, open_answers = (
+        graded["result"],
+        graded["responses"],
+        graded["open_answers"],
+    )
+    # Rating global actual (sin modificación): None mientras el diagnóstico está pendiente.
+    result["global_elo_after"] = _make_service(repo).ratings.ratings_view(user["user_id"])[
+        "overall"
+    ]
+    course_name = course_name_for(repo, user["user_id"], run["course_id"])
     saved = repo.complete_active_exam_session(
         body.session_id, user["user_id"], course_name, result, responses, open_answers
     )
@@ -1489,7 +1407,7 @@ def exam_submit(
         if current and current.get("result") is not None:
             return ExamSubmitResponse(**current["result"])
         raise HTTPException(status_code=409, detail="La sesión de examen expiró.")
-    if any(a["ai_status"] == PENDING for a in open_answers):
+    if needs_proposal(open_answers):
         # FR-063: the AI's proposal, after the response is sent.
         from api.open_answer_review import propose_for_session
 
@@ -1544,6 +1462,7 @@ def exam_open_results(user: CurrentUser, repo: RepoDep):
     """Spec 006 FR-066: the student's own open answers, by template: the grade that counts now
     (pending while a procedure awaits the teacher) and every grade set by hand, with when and
     why — never who, never an accepted answer or a reference solution, never the AI's proposal."""
+    finish_ran_out(repo, user_id=user["user_id"])  # spec 006 GS (FR-089)
     answers = repo.list_student_open_answers(user["user_id"])
     changes: dict[int, list[dict]] = {}
     for change in repo.list_open_grade_changes([a["id"] for a in answers]):
@@ -1580,6 +1499,7 @@ def exam_open_results(user: CurrentUser, repo: RepoDep):
 @router.get("/exam/history", dependencies=_EXAM_STUDENTS)
 def exam_history(user: CurrentUser, repo: RepoDep):
     """Historial de intentos de examen del estudiante (últimos 20)."""
+    finish_ran_out(repo, user_id=user["user_id"])  # spec 006 GS (FR-089)
     return repo.get_exam_history(user["user_id"], limit=20)
 
 

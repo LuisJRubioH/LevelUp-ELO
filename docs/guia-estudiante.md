@@ -230,6 +230,11 @@ desde otro dispositivo: el examen sigue con el tiempo que te queda y con lo que 
 marcaste. Si no hay conexión, la pantalla lo dice y tus respuestas se quedan en el
 dispositivo hasta que envíes.
 
+**Si se acaba el tiempo sin que envíes, cuenta lo que ya estaba guardado.** El intento
+se califica con las opciones y las respuestas cortas que llegaron al servidor, y con la
+foto del procedimiento si ya la subiste. Lo que solo quedó en el celular sin conexión
+no cuenta.
+
 **Si se te cae internet al enviar, no pierdes el intento.** Se guarda un borrador
 en tu navegador y hay un botón de «Reintentar enviar». No cierres la pestaña.
 

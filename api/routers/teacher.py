@@ -24,6 +24,7 @@ from fastapi.responses import StreamingResponse
 from api.ai_target import TIMED_OUT, UNAVAILABLE, ai_target
 from api.dependencies import CurrentUser, RepoDep, refuse_observer, require_role
 from api.exam_attempts import graded, graded_attempts
+from api.exam_submission import finish_ran_out
 from api.schemas.student import LeagueStatsResponse
 from api.schemas.teacher import (
     ApproveTeacherRequest,
@@ -614,6 +615,7 @@ def export_xlsx(user: CurrentUser, repo: RepoDep):
             status_code=status.HTTP_500_INTERNAL_SERVER_ERROR,
             detail="openpyxl no instalado en el servidor.",
         )
+    finish_ran_out(repo)  # spec 006 GS (FR-089): attempts that ran out, graded first
 
     wb = openpyxl.Workbook()
     wb.remove(wb.active)
@@ -1047,6 +1049,7 @@ def list_open_answers(template_id: int, user: CurrentUser, repo: RepoDep):
     and the AI's proposal, a short answer with what was typed and its automatic grade — each with
     the record of its manual grades."""
     _ensure_owns_template(repo, template_id, user)
+    finish_ran_out(repo, template_id=template_id)  # spec 006 GS (FR-089)
     answers = [_graded(a) for a in repo.list_template_open_answers(template_id)]
     changes: dict[int, list[dict]] = {}
     for change in repo.list_open_grade_changes([a["id"] for a in answers]):

@@ -6,6 +6,7 @@ its rules say, and the attempt that counts per student. The teacher's results an
 view read the same figures from here.
 """
 
+from api.exam_submission import finish_ran_out
 from src.domain.exams.attempts import attempt_grade, counted_attempt, rules_or_default
 from src.domain.exams.open_answers import current_grade
 
@@ -24,7 +25,10 @@ def graded(answer: dict) -> dict:
 def graded_attempts(repo, template_id: int, student_ids) -> dict:
     """The template's responses, rules and open answers, and — for `student_ids` only — each
     student's submitted attempts (session id → attempt, with its grade and whether a procedure is
-    still undecided) and the one that counts: the first with one attempt allowed, else the best."""
+    still undecided) and the one that counts: the first with one attempt allowed, else the best.
+    Spec 006 GS (FR-089): a session that ran out unsubmitted is submitted from its saved answers
+    first, so it counts as the attempt it was."""
+    finish_ran_out(repo, template_id=template_id)
     rows = repo.get_exam_template_responses(template_id)
     rules = rules_or_default(repo.get_template_rules(template_id))
     open_answers = [graded(a) for a in repo.list_template_open_answers(template_id)]

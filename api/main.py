@@ -88,14 +88,18 @@ async def lifespan(app: FastAPI):
     from api.websocket import pvp as _pvp
 
     sweep = asyncio.create_task(_pvp.sweep_orphaned_matches(repo), name="pvp-orphan-sweep")
+    # Spec 006 GS (FR-089): exam attempts that ran out unsubmitted are graded from what was saved.
+    from api.exam_submission import sweep_ran_out_sessions
+
+    ran_out = asyncio.create_task(sweep_ran_out_sessions(repo), name="exam-ran-out-sweep")
 
     yield
 
     # Only the background tasks stop: no match is closed at shutdown (owner decision, 2026-10-20).
-    for task in (sweeper, sweep):
+    for task in (sweeper, sweep, ran_out):
         task.cancel()
     try:
-        await asyncio.gather(sweeper, sweep)
+        await asyncio.gather(sweeper, sweep, ran_out)
     except asyncio.CancelledError:
         pass
     lock = getattr(app.state, "single_process_lock", None)

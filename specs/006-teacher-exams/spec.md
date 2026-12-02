@@ -7,7 +7,7 @@
 **Status**: Approved by the owner (2026-10-19), with N1 … N11 as recommended except N10's range
 buttons, which get a use (FR-043). Written from the as-is survey
 (`docs/sdd/teacher-exams-survey.md`, LuisJRubioH/LevelUp-ELO#43), re-verified on 2026-10-19 (its
-§ 7). Delivery A pins what already holds; X1, X2, C1, P1, RV, RS, AL, AB1, AB2, AB3, IN, SO, GU, CO and OB are implemented. RV
+§ 7). Delivery A pins what already holds; X1, X2, C1, P1, RV, RS, AL, AB1, AB2, AB3, IN, SO, GU, CO, OB and GS are implemented. RV
 (2026-10-21) fixed three findings of the 2026-10-20 review before the switch. RS (2026-11-25)
 resumes a started template instead of restarting it, ahead of the 2027 municipal olympiad, whose
 virtual phases are templates taken once. AL (2026-11-25) shows each template session its items
@@ -36,6 +36,8 @@ the student knows on a first try, without changing any rating.
 - `src/domain/exams/results.py` — a template's results per student and per item (X2, IN)
 - `src/domain/exams/draw.py` — each attempt's draw: one item per difficulty band, one open question
   of each kind, the unseen first (SO)
+- `api/exam_submission.py` — a session's grading and recording, shared by the submission and the
+  attempts that ran out (GS)
 - `api/exam_attempts.py` — every submitted attempt graded and the one that counts, read by the
   teacher's results and the observer's view (IN, OB)
 - `api/routers/observer.py` — the read-only view of an institution's teacher (OB)
@@ -80,6 +82,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **SO** | A different test per attempt (olympiad, December version): a template whose teacher sets how many items each attempt draws is a bank — an attempt takes that many items of comparable difficulty (one per difficulty band) and one open question of each kind, what the student has not seen first; a resume keeps the draw; the submission and the photos answer only what was drawn | closed |
 | **GU** | Each answer saved as it is marked (olympiad, December version: the final on the finalists' phones, its live board): the option marked for an item and the text typed for a short open question reach the server at once; a resume on any device gets them back; only the student's own running session, its items, their options and its short questions are accepted | closed |
 | **OB** | Read-only accounts (olympiad, adjustment 7): the admin creates, for a teacher of an institution, an account that sees the participation, the test results and the grades changed by hand of the students whose group is of that institution — never who changed a grade, never another institution — and changes nothing: no teacher route, no group, no export | closed |
+| **GS** | An attempt that ran out unsubmitted is graded from its saved answers (owner, 2026-12-02): the options and short texts saved as the student marked them are submitted as their answers — a procedure with its photo goes to the queue, without it is blank — marked as sent when the time ran out; the attempt counts as any other | closed |
 | **CO** | The code on the procedure's sheet and the same photo twice (olympiad, December version): each procedure question has its answer code from the start, which the student writes on the sheet — the code the teacher sees in the queue; two answers of a template whose photos share a fingerprint are marked with each other's code, in the queue and in the export | closed |
 
 ## Clarifications
@@ -208,8 +211,8 @@ request that completes a delivery marks it closed and fills all its rows.
 - What is saved: the option per item (changed or cleared as the student does) and the text per
   short open question, sent once typing pauses. A procedure is its photo, already saved (AB1).
 - The submission still carries every answer and grades as before; the saved answers serve the
-  resume and, later, the board. Grading a session whose time ran out unsubmitted from its saved
-  answers is not decided: FR-026 keeps it as a used attempt with no grade.
+  resume and, later, the board. A session whose time ran out unsubmitted is graded from its saved
+  answers since delivery GS (FR-089).
 
 ### Session 2026-12-02 (delivery CO)
 
@@ -240,6 +243,18 @@ request that completes a delivery marks it closed and fills all its rows.
 - Names: the display name, never the username (spec 009); a manual change says when, from what,
   to what and why, never who — the institutions see that a grade was changed by hand (AB3), the
   grader stays the committee's. The answer's code is not shown: the procedure is graded blind.
+
+### Session 2026-12-02 (delivery GS)
+
+- The question left open by GU (FR-026 kept a session run out unsubmitted as a used attempt with
+  no grade): the owner chose to grade it from what was saved (2026-12-02: «Sí, con lo guardado»).
+  A dropped connection or a phone that died must not throw away what the student answered, and the
+  classification reads the attempt that counts.
+- What is graded is what reached the server: an option still only on the device is not an answer.
+  A procedure with its photo is an answer the teacher grades as any other; one without it is blank.
+- When: a session whose stored deadline (the submission grace included) is over is submitted by a
+  sweep every minute, and before any read that shows attempts — the student's lists, the teacher's
+  results, queue and export, the observer's view — so no screen shows it ungraded.
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -508,6 +523,24 @@ every teacher route.
 5. **US13-AS5** — **Given** an observer, **When** it calls any teacher route, **Then** it gets
    403; the admin cannot give it a group; the view is 403 for any other account.
 
+### User Story 14 - An attempt that ran out keeps what was answered (Priority: P1) — GS
+
+**Why this priority**: in the olympiad's virtual phases a dropped connection at the end of the
+time would otherwise cost a student a whole attempt.
+
+**Independent Test**: on both engines, a session run out unsubmitted with saved answers counts with
+the grade of those answers, once.
+
+**Acceptance Scenarios**:
+
+1. **US14-AS1** — **Given** a session with saved options and a saved short answer whose time and
+   grace ran out unsubmitted, **When** the teacher opens the results, **Then** the attempt counts
+   with the grade of those answers.
+2. **US14-AS2** — **Given** such a session with a procedure photo, **When** the teacher opens the
+   queue, **Then** the photo is there under its code, to grade as any other.
+3. **US14-AS3** — **Given** such a session, **When** the student opens their exams, **Then** it is
+   in their history and a template with no attempt left is no longer theirs to take.
+
 ### Edge Cases
 
 - **A student moved to another group** keeps their first submissions; the former teacher keeps
@@ -724,6 +757,20 @@ every teacher route.
   before, after and the reason — and never who set it or the answer's code; the observer's view
   shall offer no export and no control that changes anything.
 
+**An attempt that ran out (GS)**
+
+- **FR-089** [CHANGE]: When a template session's time and grace run out without a submission, the
+  system shall submit it with its saved answers (FR-078, FR-079) — an item with no saved option
+  unanswered, a procedure with its photo pending the teacher (FR-063), one without it blank — and
+  record it as any submission, marked as sent when the time ran out (amends FR-026: the attempt
+  is used and graded).
+- **FR-090** [CHANGE]: The system shall do so once per session — never while its stored deadline,
+  the grace included, is not over, and never over the student's own submission — by a sweep every
+  minute and before the student's exam lists, the teacher's results, queue and export, and the
+  observer's view.
+- **FR-091** [CHANGE]: The student shall find such an attempt in their history, and it shall count
+  toward the template's attempts like a submission (FR-069, FR-070).
+
 **Templates and results (X2)**
 
 - **FR-030** [CHANGE]: While a template has no assignment, the system shall show it to no student
@@ -836,8 +883,7 @@ spec 001 FR-024m (delivery PM). The earlier approval of a 409 was withdrawn.
 - V1 beyond keeping it working until it is retired (roadmap F-10).
 - The classification by institution and grade, tie-breaks and records (the olympiad's
   adjustments 9 to 11); a draw by topic or by thinking (pensamiento) inside the difficulty bands.
-- The final's live board (adjustment 14), which will read the saved answers, and grading a session
-  run out unsubmitted from them.
+- The final's live board (adjustment 14), which will read the saved answers.
 - Reading the code written on a photographed sheet automatically, and comparing photos across
   templates or by likeness rather than by fingerprint.
 - An observer of several institutions, an observer's export, and a per-student view beyond the
@@ -899,6 +945,9 @@ closes their delivery.
 | US13-AS3 | OB | `tests/integration/test_spec006_ob_observer.py::test_spec006_ob_an_observer_sees_the_manual_changes_never_who`<br>`frontend/e2e/spec006-ob-observer.spec.ts › el observador entra a su vista: participación, resultados y cambios manuales` |
 | US13-AS4 | OB | `tests/integration/test_spec006_ob_observer.py::test_spec006_ob_an_observer_sees_nothing_of_another_institution` |
 | US13-AS5 | OB | `tests/integration/test_spec006_ob_observer.py::test_spec006_ob_an_observer_changes_nothing` |
+| US14-AS1 | GS | `tests/integration/test_spec006_gs_ran_out.py::test_spec006_gs_a_ran_out_attempt_is_graded_from_what_was_saved` |
+| US14-AS2 | GS | `tests/integration/test_spec006_gs_ran_out.py::test_spec006_gs_a_procedure_with_its_photo_reaches_the_queue` |
+| US14-AS3 | GS | `tests/integration/test_spec006_gs_ran_out.py::test_spec006_gs_the_student_sees_it_as_their_attempt` |
 | FR-001 | A | `tests/api/test_student.py::TestExamMode::test_exam_start`<br>`tests/api/test_spec001_answer_pins.py::test_spec001_no_response_carries_the_correct_option` |
 | FR-002 | A | `tests/api/test_student.py::TestExamMode::test_exam_submit_empty` |
 | FR-003 | A | `tests/integration/test_exam_submit_deadline.py::test_a_submission_just_after_the_limit_is_graded`<br>`tests/integration/test_exam_submit_deadline.py::test_a_submission_long_after_the_limit_is_refused`<br>`frontend/e2e/exam-deadline.spec.ts › se envía al vencer el tiempo aunque el navegador haya frenado el temporizador`<br>`frontend/e2e/exam-deadline.spec.ts › un rechazo del servidor no se reintenta y muestra su motivo` |
@@ -963,3 +1012,6 @@ closes their delivery.
 | FR-086 | OB | `tests/integration/test_spec006_ob_observer.py::test_spec006_ob_an_observer_sees_its_institutions_participation_and_results`<br>`tests/integration/test_spec006_ob_observer.py::test_spec006_ob_an_observer_sees_nothing_of_another_institution`<br>`tests/integration/test_spec006_ob_observer.py::test_spec006_ob_an_observer_changes_nothing` |
 | FR-087 | OB | `tests/integration/test_spec006_ob_observer.py::test_spec006_ob_an_observer_sees_its_institutions_participation_and_results`<br>`frontend/e2e/spec006-ob-observer.spec.ts › el observador entra a su vista: participación, resultados y cambios manuales` |
 | FR-088 | OB | `tests/integration/test_spec006_ob_observer.py::test_spec006_ob_an_observer_sees_the_manual_changes_never_who`<br>`frontend/e2e/spec006-ob-observer.spec.ts › el observador entra a su vista: participación, resultados y cambios manuales` |
+| FR-089 | GS | `tests/integration/test_spec006_gs_ran_out.py::test_spec006_gs_a_ran_out_attempt_is_graded_from_what_was_saved`<br>`tests/integration/test_spec006_gs_ran_out.py::test_spec006_gs_a_procedure_with_its_photo_reaches_the_queue` |
+| FR-090 | GS | `tests/integration/test_spec006_gs_ran_out.py::test_spec006_gs_once_and_never_within_the_grace` |
+| FR-091 | GS | `tests/integration/test_spec006_gs_ran_out.py::test_spec006_gs_the_student_sees_it_as_their_attempt` |
