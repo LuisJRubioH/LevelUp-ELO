@@ -912,3 +912,7 @@ html.light .lue-tc .tc-brand .brand-logo-dark { display: none; }
 .lue-tc .cl-tied td:last-child { color: var(--gold); font-weight: 600; }
 .lue-tc .cl-absent td { color: var(--mute); }
 .lue-tc .cl-record { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 13px; color: var(--dim); }
+/* Spec 006 IF: the institution report's picker */
+.lue-tc .xp-report { display: flex; align-items: flex-end; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
+.lue-tc .xp-report label { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: var(--dim); }
+.lue-tc .xp-report select { min-width: 260px; }

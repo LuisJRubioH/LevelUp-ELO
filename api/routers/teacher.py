@@ -15,6 +15,7 @@ Endpoints del panel del docente:
 """
 
 import io
+import re
 from datetime import datetime, timezone
 from typing import Literal
 
@@ -29,6 +30,9 @@ from api.exam_record import FORMATS as RECORD_FORMATS
 from api.exam_record import build_record, record_file
 from api.exam_record import filename as record_filename
 from api.exam_submission import finish_ran_out
+from api.institution_report import FORMATS as REPORT_FORMATS
+from api.institution_report import institution_report, institutions_of, report_file
+from src.domain.identity import comparable_key
 from api.schemas.student import LeagueStatsResponse
 from api.schemas.teacher import (
     ApproveTeacherRequest,
@@ -1086,6 +1090,39 @@ def exam_template_record(template_id: int, user: CurrentUser, repo: RepoDep, for
     marked as a draft while a block is provisional."""
     template = _ensure_owns_template(repo, template_id, user)
     return _record_response(repo, template, format, with_identifications=False)
+
+
+@router.get("/institutions")
+def teacher_institutions(user: CurrentUser, repo: RepoDep):
+    """Spec 006 IF (FR-106): the institutions of the teacher's groups, to pick a report."""
+    return {"institutions": institutions_of(repo, user["user_id"])}
+
+
+@router.get("/institution-report")
+def teacher_institution_report(
+    user: CurrentUser,
+    repo: RepoDep,
+    institution: str = Query(..., min_length=1),
+    format: str = "json",
+):
+    """Spec 006 IF (FR-103 … FR-106): an institution's report on the teacher's tests and groups —
+    on screen, as a PDF or as an Excel sheet."""
+    if format not in REPORT_FORMATS:
+        raise HTTPException(status_code=400, detail="Formato: json, pdf o xlsx.")
+    if comparable_key(institution) not in {
+        comparable_key(i) for i in institutions_of(repo, user["user_id"])
+    }:
+        raise HTTPException(status_code=404, detail="Ninguno de tus grupos es de esa institución.")
+    data = institution_report(repo, institution, teacher_id=user["user_id"])
+    if format == "json":
+        return data
+    content, media_type = report_file(data, format)
+    name = re.sub(r"[^a-z0-9]+", "-", institution.lower()).strip("-") or "institucion"
+    return Response(
+        content=content,
+        media_type=media_type,
+        headers={"Content-Disposition": f'attachment; filename="informe-{name}.{format}"'},
+    )
 
 
 def _record_response(repo, template: dict, fmt: str, with_identifications: bool) -> Response:

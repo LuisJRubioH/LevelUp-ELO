@@ -7,7 +7,7 @@
 **Status**: Approved by the owner (2026-10-19), with N1 … N11 as recommended except N10's range
 buttons, which get a use (FR-043). Written from the as-is survey
 (`docs/sdd/teacher-exams-survey.md`, LuisJRubioH/LevelUp-ELO#43), re-verified on 2026-10-19 (its
-§ 7). Delivery A pins what already holds; X1, X2, C1, P1, RV, RS, AL, AB1, AB2, AB3, IN, SO, GU, CO, OB, GS, CL and AC are implemented. RV
+§ 7). Delivery A pins what already holds; X1, X2, C1, P1, RV, RS, AL, AB1, AB2, AB3, IN, SO, GU, CO, OB, GS, CL, AC and IF are implemented. RV
 (2026-10-21) fixed three findings of the 2026-10-20 review before the switch. RS (2026-11-25)
 resumes a started template instead of restarting it, ahead of the 2027 municipal olympiad, whose
 virtual phases are templates taken once. AL (2026-11-25) shows each template session its items
@@ -42,6 +42,9 @@ the student knows on a first try, without changing any rating.
   the classification as the teacher and the observer read it (CL)
 - `src/domain/exams/record.py`, `api/exam_record.py`, `frontend/src/pages/Admin/Records.tsx` — a
   phase's record as a PDF to sign and an Excel sheet (AC)
+- `src/domain/bank/pensamiento.py`, `src/domain/exams/report.py`, `api/institution_report.py`,
+  `api/pdf_render.py` — an institution's report by thinking and by question, and its students'
+  use of the platform (IF)
 - `api/exam_submission.py` — a session's grading and recording, shared by the submission and the
   attempts that ran out (GS)
 - `api/exam_attempts.py` — every submitted attempt graded and the one that counts, read by the
@@ -91,6 +94,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **GS** | An attempt that ran out unsubmitted is graded from its saved answers (owner, 2026-12-02): the options and short texts saved as the student marked them are submitted as their answers — a procedure with its photo goes to the queue, without it is blank — marked as sent when the time ran out; the attempt counts as any other | closed |
 | **CL** | The classification (olympiad, adjustments 9 and 10): each template says how many of each institution and grade go on, how a tie at the cut is settled (every tied student in, or the tie-breaks: open questions, the hardest items, the previous phase) and which template is the previous phase; the classification is computed per institution and grade on the attempt that counts, provisional while a procedure is undecided, never for a practice test; the teacher and the observer read it, and a phase that names a previous one is taken only by its classified students | closed |
 | **AC** | The records (olympiad, adjustment 11): each test's record from its classification, one table per institution and grade with the ranks, grades, tie-break scores, attempts and statuses, noting a submission sent when the time ran out and the grades set by hand, as a PDF with the responsible teachers' signatures and as an Excel sheet; a draft while a block is provisional; the teacher's with display names only, the admin's with each student's identification | closed |
+| **IF** | The institutions' report (olympiad, adjustment 12): for one institution, each test given to its groups — attendance, mean grade and classified students, and the share right per mathematical thinking and per question beside the whole municipality's, never naming another institution nor showing a statement — and each student's use of the platform (answers, days with practice, last activity); the teacher downloads it as a PDF or an Excel sheet, the observer reads its own on screen | closed |
 | **CO** | The code on the procedure's sheet and the same photo twice (olympiad, December version): each procedure question has its answer code from the start, which the student writes on the sheet — the code the teacher sees in the queue; two answers of a template whose photos share a fingerprint are marked with each other's code, in the queue and in the export | closed |
 
 ## Clarifications
@@ -300,6 +304,24 @@ request that completes a delivery marks it closed and fills all its rows.
   grading ends.
 - A submission sent when the time ran out (GS) is noted. The session that knew it is swept after a
   day, so the submission keeps the mark (`exam_sessions.ran_out`, schema 16).
+
+### Session 2026-12-02 (delivery IF)
+
+- The olympiad's adjustment 12 (user, 2026-12-02: «continua»). The December version: «al cierre,
+  cada institución recibe un informe del desempeño de sus estudiantes por pensamiento matemático y
+  por pregunta, junto con las estadísticas de uso de la plataforma, que muestran si cada estudiante
+  practicó en ella y con qué frecuencia».
+- The bank records a topic per item, not a thinking: a table reads the topic as one of MEN's five
+  thinkings (numérico, espacial, métrico, aleatorio, variacional), with logic, sets and invariants
+  — frequent in the olympiad — apart as «Razonamiento lógico». Every topic of the olympiad banks is
+  classified (a test pins it); the committee reviews the table.
+- A question is named by its place in the test (P1, P2, …), its topic, thinking and difficulty
+  level (the test's items in thirds), never by its statement: the olympiad's questions are reserved.
+  Each result goes beside the whole municipality's — every institution the test was given to —
+  without naming any («sin nombres de otras instituciones»).
+- Use of the platform: answers in the last 90 days, the days with practice in them and the last
+  activity. The observer, who exports nothing (OB), reads the report on screen; the teacher
+  downloads it for the institutions of their own groups, with their own tests and groups.
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -638,6 +660,25 @@ classification does, as a PDF and an Excel sheet.
 3. **US17-AS3** — **Given** the admin, **When** they pick a test and download its record, **Then**
    each student's identification is beside the name; a teacher cannot ask for that record.
 
+### User Story 18 - Each institution gets its report (Priority: P2) — IF
+
+**Why this priority**: the project's fourth specific objective returns to each institution what
+its students showed, and whether they used the platform.
+
+**Independent Test**: on both engines, an institution's report gives each test's results by
+thinking and by question beside the municipality's, and each student's use.
+
+**Acceptance Scenarios**:
+
+1. **US18-AS1** — **Given** a test taken by two institutions, **When** the teacher asks for one's
+   report, **Then** it gives its attendance, mean grade and share right per thinking and per
+   question, each beside the municipality's, naming no other institution and showing no statement.
+2. **US18-AS2** — **Given** students who practised on some days, **When** the report is read,
+   **Then** each student of the institution has their recent answers, days with practice and last
+   activity.
+3. **US18-AS3** — **Given** the teacher, **When** they download the report, **Then** it comes as a
+   PDF and as an Excel sheet; the observer reads its institution's on screen.
+
 ### Edge Cases
 
 - **A student moved to another group** keeps their first submissions; the former teacher keeps
@@ -908,6 +949,24 @@ classification does, as a PDF and an Excel sheet.
   spec 009 FR-013 allows the admin alone; a teacher's record never does, and the admin's routes
   refuse a teacher (403).
 
+**The institutions' report (IF)**
+
+- **FR-103** [CHANGE]: The system shall read each item's topic as a mathematical thinking — MEN's
+  five, «Razonamiento lógico», or «Sin clasificar» — by a table the committee reviews, under which
+  every topic of the olympiad banks is classified.
+- **FR-104** [CHANGE]: For each test given to an institution's groups (not archived, not practice),
+  the report shall give the institution's assigned and presenting students, their mean grade and
+  classified students, and the share right on the attempt that counts per thinking and per
+  question — the question by its place, topic, thinking and difficulty level — each beside every
+  assigned student's of every institution; it shall name no other institution and show no
+  statement.
+- **FR-105** [CHANGE]: The report shall give each active, non-test student of the institution their
+  practice answers and days with practice in the last 90 days and their last activity.
+- **FR-106** [CHANGE]: The teacher shall pick among their groups' institutions (another is 404) and
+  get the report of their own tests and groups as data, a PDF or an Excel sheet (another format is
+  400); the observer shall read its institution's report — every test given to its groups — on
+  screen.
+
 **Templates and results (X2)**
 
 - **FR-030** [CHANGE]: While a template has no assignment, the system shall show it to no student
@@ -1092,6 +1151,9 @@ closes their delivery.
 | US17-AS1 | AC | `tests/integration/test_spec006_ac_record.py::test_spec006_ac_the_teachers_record_as_pdf_and_excel`<br>`frontend/e2e/spec006-ac-record.spec.ts › la docente descarga el acta en PDF y en Excel desde la clasificación` |
 | US17-AS2 | AC | `tests/integration/test_spec006_ac_record.py::test_spec006_ac_a_provisional_block_makes_a_draft` |
 | US17-AS3 | AC | `tests/integration/test_spec006_ac_record.py::test_spec006_ac_the_admins_record_carries_the_identification`<br>`frontend/e2e/spec006-ac-record.spec.ts › el administrador elige una prueba y descarga su acta` |
+| US18-AS1 | IF | `tests/integration/test_spec006_if_report.py::test_spec006_if_each_test_beside_the_municipality` |
+| US18-AS2 | IF | `tests/integration/test_spec006_if_report.py::test_spec006_if_each_students_use_of_the_platform` |
+| US18-AS3 | IF | `tests/integration/test_spec006_if_report.py::test_spec006_if_as_pdf_and_excel`<br>`frontend/e2e/spec006-if-report.spec.ts › la docente elige una institución y descarga su informe`<br>`frontend/e2e/spec006-if-report.spec.ts › el observador lee el informe de su institución junto al del municipio` |
 | FR-001 | A | `tests/api/test_student.py::TestExamMode::test_exam_start`<br>`tests/api/test_spec001_answer_pins.py::test_spec001_no_response_carries_the_correct_option` |
 | FR-002 | A | `tests/api/test_student.py::TestExamMode::test_exam_submit_empty` |
 | FR-003 | A | `tests/integration/test_exam_submit_deadline.py::test_a_submission_just_after_the_limit_is_graded`<br>`tests/integration/test_exam_submit_deadline.py::test_a_submission_long_after_the_limit_is_refused`<br>`frontend/e2e/exam-deadline.spec.ts › se envía al vencer el tiempo aunque el navegador haya frenado el temporizador`<br>`frontend/e2e/exam-deadline.spec.ts › un rechazo del servidor no se reintenta y muestra su motivo` |
@@ -1170,3 +1232,7 @@ closes their delivery.
 | FR-100 | AC | `tests/integration/test_spec006_ac_record.py::test_spec006_ac_the_teachers_record_as_pdf_and_excel`<br>`tests/integration/test_spec006_ac_record.py::test_spec006_ac_an_attempt_sent_when_the_time_ran_out_is_noted` |
 | FR-101 | AC | `tests/integration/test_spec006_ac_record.py::test_spec006_ac_a_provisional_block_makes_a_draft`<br>`tests/integration/test_spec006_ac_record.py::test_spec006_ac_the_teachers_record_as_pdf_and_excel` |
 | FR-102 | AC | `tests/integration/test_spec006_ac_record.py::test_spec006_ac_the_admins_record_carries_the_identification`<br>`tests/integration/test_spec006_ac_record.py::test_spec006_ac_what_is_refused`<br>`frontend/e2e/spec006-ac-record.spec.ts › el administrador elige una prueba y descarga su acta` |
+| FR-103 | IF | `tests/unit/domain/test_spec006_report.py::test_spec006_if_a_topic_reads_as_its_thinking`<br>`tests/unit/domain/test_spec006_report.py::test_spec006_if_every_olympiad_topic_has_a_thinking` |
+| FR-104 | IF | `tests/integration/test_spec006_if_report.py::test_spec006_if_each_test_beside_the_municipality`<br>`tests/unit/domain/test_spec006_report.py::test_spec006_if_the_institution_beside_the_municipality`<br>`frontend/e2e/spec006-if-report.spec.ts › el observador lee el informe de su institución junto al del municipio` |
+| FR-105 | IF | `tests/integration/test_spec006_if_report.py::test_spec006_if_each_students_use_of_the_platform` |
+| FR-106 | IF | `tests/integration/test_spec006_if_report.py::test_spec006_if_who_gets_which_report`<br>`tests/integration/test_spec006_if_report.py::test_spec006_if_as_pdf_and_excel`<br>`frontend/e2e/spec006-if-report.spec.ts › la docente elige una institución y descarga su informe` |

@@ -19,6 +19,7 @@ from fastapi import APIRouter
 from api.dependencies import CurrentUser, RepoDep, require_observer
 from api.classification import template_classification
 from api.exam_attempts import graded_attempts
+from api.institution_report import institution_report
 from src.domain.identity import comparable_key
 
 router = APIRouter(prefix="/observer", tags=["observer"], dependencies=[require_observer])
@@ -103,6 +104,13 @@ def _test_summary(
     return test, changes
 
 
+@router.get("/report")
+def observer_report(user: CurrentUser, repo: RepoDep):
+    """Spec 006 IF (FR-106): the institution's report — every test given to its groups, by
+    thinking and by question beside the municipality, and its students' use of the platform."""
+    return institution_report(repo, user["observer_institution"])
+
+
 @router.get("/summary")
 def observer_summary(user: CurrentUser, repo: RepoDep):
     """FR-086 … FR-088: what the observer's institution's students did — read only, no export."""
@@ -151,6 +159,7 @@ def observer_summary(user: CurrentUser, repo: RepoDep):
                     "grade": s["grade"],
                     "group_id": s["group_id"],
                     "answers": s["answers"],
+                    "active_days": s.get("active_days", 0),  # spec 006 IF (FR-105)
                     "last_activity": s["last_activity"],
                 }
                 for s in students

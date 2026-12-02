@@ -11,16 +11,17 @@ import { useMemo, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { motion } from "framer-motion";
 import { observerApi } from "../../api/observer";
-import type { ObserverSummary, ObserverTest } from "../../api/observer";
+import type { ObserverSummary, ObserverTest, Share } from "../../api/observer";
 import { openGradeLabel } from "../../lib/openGrade";
 import { STATUS_LABEL } from "../../lib/classification";
 
-type Tab = "participation" | "tests" | "changes";
+type Tab = "participation" | "tests" | "changes" | "report";
 
 const TABS: { key: Tab; label: string }[] = [
   { key: "participation", label: "Participación" },
   { key: "tests", label: "Resultados de las pruebas" },
   { key: "changes", label: "Cambios manuales" },
+  { key: "report", label: "Informe" },
 ];
 
 const CELL = "px-3 py-2 text-sm";
@@ -66,6 +67,7 @@ function Participation({ data, groupName }: { data: ObserverSummary; groupName: 
             <th className={HEAD}>Estudiante</th>
             <th className={HEAD}>Grupo</th>
             <th className={`${HEAD} text-right`}>Respuestas ({data.participation_days} días)</th>
+            <th className={`${HEAD} text-right`}>Días con práctica</th>
             <th className={HEAD}>Última actividad</th>
           </tr>
         </thead>
@@ -75,6 +77,7 @@ function Participation({ data, groupName }: { data: ObserverSummary; groupName: 
               <td className={`${CELL} text-slate-100`}>{s.name}</td>
               <td className={`${CELL} text-slate-400`}>{groupName(s.group_id)}</td>
               <td className={`${CELL} text-right tabular-nums text-slate-200`}>{s.answers}</td>
+              <td className={`${CELL} text-right tabular-nums text-slate-300`}>{s.active_days ?? 0}</td>
               <td className={`${CELL} text-slate-400`}>{s.last_activity ?? "sin actividad"}</td>
             </tr>
           ))}
@@ -192,6 +195,89 @@ function Changes({ data }: { data: ObserverSummary }) {
   );
 }
 
+function pct(share: Share): string {
+  return share.pct === null ? "—" : `${share.pct} %`;
+}
+
+/** Spec 006 IF (FR-104, FR-106): each test by thinking and by question, beside the municipality. */
+function Report() {
+  const { data, isLoading, isError } = useQuery({
+    queryKey: ["observer-report"],
+    queryFn: observerApi.report,
+  });
+  if (isLoading) return <p className="text-slate-400 animate-pulse">Cargando el informe…</p>;
+  if (isError || !data) {
+    return (
+      <p role="alert" className="text-red-400">
+        No se pudo cargar el informe.
+      </p>
+    );
+  }
+  if (data.tests.length === 0) {
+    return <p className="text-sm text-slate-400">Aún no hay pruebas para el informe.</p>;
+  }
+  return (
+    <section aria-label="Informe" className="space-y-8">
+      <p className="text-xs text-slate-500">
+        Cada resultado de tu institución va junto al de todo el municipio, sin nombrar otras
+        instituciones. Las preguntas van por su número en la prueba, sin su enunciado.
+      </p>
+      {data.tests.map((test) => (
+        <article key={test.template_id} aria-label={test.title} className="space-y-3">
+          <h3 className="font-semibold text-slate-100">{test.title}</h3>
+          <div className="flex flex-wrap gap-6">
+            <Figure value={`${test.presented} / ${test.assigned}`} label="presentaron" />
+            <Figure value={test.mean_grade ?? "—"} label={`nota media (municipio ${test.municipal_mean_grade ?? "—"})`} />
+            {test.qualified !== null && <Figure value={test.qualified} label="clasificados" />}
+          </div>
+          <table className="w-full">
+            <thead>
+              <tr>
+                <th className={HEAD}>Pensamiento</th>
+                <th className={`${HEAD} text-right`}>Tu institución</th>
+                <th className={`${HEAD} text-right`}>Municipio</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-800">
+              {test.by_pensamiento.map((r) => (
+                <tr key={r.pensamiento}>
+                  <td className={`${CELL} text-slate-100`}>{r.pensamiento}</td>
+                  <td className={`${CELL} text-right tabular-nums text-slate-100`}>{pct(r.institution)}</td>
+                  <td className={`${CELL} text-right tabular-nums text-slate-400`}>{pct(r.municipal)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          <table className="w-full">
+            <thead>
+              <tr>
+                <th className={HEAD}>Pregunta</th>
+                <th className={HEAD}>Tema</th>
+                <th className={HEAD}>Nivel</th>
+                <th className={`${HEAD} text-right`}>Tu institución</th>
+                <th className={`${HEAD} text-right`}>Municipio</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-800">
+              {test.by_question.map((q) => (
+                <tr key={q.label}>
+                  <td className={`${CELL} text-slate-100`}>{q.label}</td>
+                  <td className={`${CELL} text-slate-300`}>
+                    {q.topic} <span className="text-slate-500">· {q.pensamiento}</span>
+                  </td>
+                  <td className={`${CELL} text-slate-400`}>{q.level ?? "—"}</td>
+                  <td className={`${CELL} text-right tabular-nums text-slate-100`}>{pct(q.institution)}</td>
+                  <td className={`${CELL} text-right tabular-nums text-slate-400`}>{pct(q.municipal)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </article>
+      ))}
+    </section>
+  );
+}
+
 export function Observer() {
   const [tab, setTab] = useState<Tab>("participation");
   const { data, isLoading, isError } = useQuery({ queryKey: ["observer-summary"], queryFn: observerApi.summary });
@@ -237,6 +323,7 @@ export function Observer() {
       {tab === "participation" ? <Participation data={data} groupName={groupName} /> : null}
       {tab === "tests" ? <Tests data={data} groupName={groupName} /> : null}
       {tab === "changes" ? <Changes data={data} /> : null}
+      {tab === "report" ? <Report /> : null}
     </div>
   );
 }

@@ -26,7 +26,8 @@ pruebas** asignadas a esos grupos (intentos enviados y la nota que cuenta; un
 simulacro aparece marcado como «no cuenta») y los **cambios manuales** de las
 preguntas abiertas: cuándo, de qué a qué y por qué — nunca quién calificó, ni el
 código de la respuesta, porque el procedimiento se califica a ciegas. No puede
-cambiar nada, no tiene grupos y no descarga datos. Ve solo a su institución.
+cambiar nada, no tiene grupos y no descarga datos. Ve solo a su institución. En la pestaña
+**Informe** lee el mismo informe por institución que la docente descarga.
 
 ---
 
@@ -230,6 +231,16 @@ Dos formatos, ambos filtrados para excluir a los usuarios de prueba:
 
 Sirven para llevarlos a Excel, a SPSS o a lo que uses para calificar.
 
+
+**Informe por institución.** En «Exportar datos», elige una de las instituciones de tus grupos
+y descarga su informe en PDF o Excel, para enviárselo al cierre. Trae cada prueba que diste a sus
+grupos: cuántos presentaron, la nota media y los clasificados, y el porcentaje de acierto por
+pensamiento matemático y por pregunta, siempre junto al de todo el municipio (sin nombrar otras
+instituciones). Las preguntas aparecen por su número (P1, P2…), con su tema y su nivel, nunca
+con su enunciado, porque son preguntas reservadas. Al final, el uso de la plataforma de cada
+estudiante en los últimos 90 días: respuestas, días con práctica y última actividad. El
+pensamiento de cada pregunta se deduce de su tema; si el comité ve uno mal clasificado, se
+corrige en la tabla de la plataforma.
 ---
 
 ## 7 · Las lecciones guiadas de Álgebra básica

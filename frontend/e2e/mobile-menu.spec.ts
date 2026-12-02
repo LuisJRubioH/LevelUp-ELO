@@ -51,6 +51,10 @@ test.describe("Menú móvil del panel", () => {
   test("docente en una tableta: el menú da toda la navegación y cerrar sesión", async ({ page }) => {
     await page.setViewportSize(TABLET);
     await injectAuth(page, MOCK_TEACHER);
+    // Spec 006 IF: the export page lists the institutions of the teacher's groups.
+    await page.route("**/api/teacher/institutions", (route) =>
+      route.fulfill({ status: 200, json: { institutions: [] } }),
+    );
     await page.goto("/teacher/export");
 
     await expect(drawer(page)).toBeHidden();

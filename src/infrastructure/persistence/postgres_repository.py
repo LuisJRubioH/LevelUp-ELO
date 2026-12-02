@@ -9590,7 +9590,8 @@ class PostgresRepository:
     def list_group_students_activity(self, group_ids: list[int], days: int = 30) -> list[dict]:
         """Spec 006 OB (FR-086): the active, non-test students whose main group is one of
         `group_ids` — display name, grade, group — with their practice answers in the last `days`
-        days and the day they last answered."""
+        days, the day they last answered and (IF, FR-105) on how many days of the window they
+        practised."""
         if not group_ids:
             return []
         conn = self.get_connection()
@@ -9601,11 +9602,14 @@ class PostgresRepository:
                     " (SELECT COUNT(*) FROM attempts a WHERE a.user_id = u.id"
                     "  AND a.timestamp >= NOW() - %s * INTERVAL '1 day') AS answers,"
                     " (SELECT MAX(a.timestamp) FROM attempts a WHERE a.user_id = u.id)"
-                    " AS last_activity"
+                    " AS last_activity,"
+                    " (SELECT COUNT(DISTINCT a.timestamp::date) FROM attempts a"
+                    "  WHERE a.user_id = u.id AND a.timestamp >= NOW() - %s * INTERVAL '1 day')"
+                    " AS active_days"
                     " FROM users u WHERE u.role = 'student' AND u.active = 1"
                     " AND COALESCE(u.is_test_user, 0) = 0 AND u.group_id = ANY(%s)"
                     " ORDER BY u.id",
-                    (days, list(group_ids)),
+                    (days, days, list(group_ids)),
                 )
                 rows = cursor.fetchall()
             conn.commit()
@@ -9619,6 +9623,7 @@ class PostgresRepository:
                 "group_id": r["group_id"],
                 "answers": int(r["answers"]),
                 "last_activity": str(r["last_activity"])[:10] if r["last_activity"] else None,
+                "active_days": int(r["active_days"]),  # spec 006 IF
             }
             for r in rows
         ]

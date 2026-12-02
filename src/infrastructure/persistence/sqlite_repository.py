@@ -8473,7 +8473,8 @@ class SQLiteRepository:
     def list_group_students_activity(self, group_ids: list[int], days: int = 30) -> list[dict]:
         """Spec 006 OB (FR-086): the active, non-test students whose main group is one of
         `group_ids` — display name, grade, group — with their practice answers in the last `days`
-        days and the day they last answered."""
+        days, the day they last answered and (IF, FR-105) on how many days of the window they
+        practised."""
         if not group_ids:
             return []
         marks = ", ".join("?" for _ in group_ids)
@@ -8483,11 +8484,13 @@ class SQLiteRepository:
                 "SELECT u.id, u.display_name, u.grade, u.group_id,"
                 " (SELECT COUNT(*) FROM attempts a WHERE a.user_id = u.id"
                 "  AND a.timestamp >= datetime('now', ?)),"
-                " (SELECT MAX(a.timestamp) FROM attempts a WHERE a.user_id = u.id)"
+                " (SELECT MAX(a.timestamp) FROM attempts a WHERE a.user_id = u.id),"
+                " (SELECT COUNT(DISTINCT date(a.timestamp)) FROM attempts a WHERE a.user_id = u.id"
+                "  AND a.timestamp >= datetime('now', ?))"
                 " FROM users u WHERE u.role = 'student' AND u.active = 1"
                 f" AND COALESCE(u.is_test_user, 0) = 0 AND u.group_id IN ({marks})"
                 " ORDER BY u.id",
-                ("-%d days" % days, *group_ids),
+                ("-%d days" % days, "-%d days" % days, *group_ids),
             ).fetchall()
         finally:
             conn.close()
@@ -8499,6 +8502,7 @@ class SQLiteRepository:
                 "group_id": r[3],
                 "answers": int(r[4]),
                 "last_activity": str(r[5])[:10] if r[5] else None,
+                "active_days": int(r[6]),  # spec 006 IF
             }
             for r in rows
         ]

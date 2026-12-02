@@ -620,7 +620,11 @@ Four layers in `src/` (R2). Rationale: [`docs/arquitectura.md`](docs/arquitectur
 - `learning/` — nodes, map, lessons (V2-R11 … V2-R18); `prealgebra.lesson_course` — the course
   whose route progress a course reads and writes (Álgebra básica, and every olympiad course: spec
   003 OL).
-- `bank/` — `rules.py` (V), `catalogue.py` (C), `recalibration.py` (L), `olympiad.py` (O).
+- `bank/` — `rules.py` (V), `catalogue.py` (C), `recalibration.py` (L), `olympiad.py` (O),
+  `pensamiento.py` (spec 006 IF: a topic read as MEN's mathematical thinking, for the institutions'
+  report; the committee reviews the table).
+- `exams/` — `order.py` (AL), `open_answers.py` (AB), `attempts.py` (IN), `draw.py` (SO),
+  `results.py` (X2), `classification.py` (CL), `record.py` (AC), `report.py` (IF).
 - `katia/katia_messages.py` — predefined KatIA messages by score band and streak.
 
 **`application/services/`** — `student_service.py` (`process_answer`, `get_next_question`,
@@ -636,6 +640,8 @@ both ways by `tests/unit/application/test_repository_contracts.py`.
 **`api/`** — `main.py`, `config.py` (settings + `validate_runtime()`), `dependencies.py`,
 `routers/{student,teacher,observer,ai,auth,…}.py`, `exam_attempts.py` (a template's graded
 attempts and the one that counts, shared by the teacher's results and the observer, spec 006 OB),
+`exam_submission.py` (GS), `classification.py` (CL), `exam_record.py` (AC),
+`institution_report.py` and `pdf_render.py` (IF),
 `websocket/{pvp,notifications}.py`.
 
 **`frontend/src/`** — `api/client.ts` (HTTP client), `stores/` (Zustand), `pages/Student/`,

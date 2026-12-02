@@ -12,6 +12,7 @@ import re
 from datetime import datetime, timezone
 
 from api.classification import template_classification
+from api.pdf_render import html_pdf
 from src.domain.exams.record import record
 
 FORMATS = ("pdf", "xlsx")
@@ -120,24 +121,7 @@ def _html(data: dict) -> str:
 
 
 def record_pdf(data: dict) -> bytes:
-    try:
-        import pymupdf
-    except ImportError:  # PyMuPDF before 1.24.3 names its module fitz only
-        import fitz as pymupdf
-
-    story = pymupdf.Story(html=_html(data), user_css=_CSS)
-    buffer = io.BytesIO()
-    writer = pymupdf.DocumentWriter(buffer)
-    page = pymupdf.paper_rect("a4-l")
-    where = page + (36, 36, -36, -36)
-    more = True
-    while more:
-        device = writer.begin_page(page)
-        more, _ = story.place(where)
-        story.draw(device)
-        writer.end_page()
-    writer.close()
-    return buffer.getvalue()
+    return html_pdf(_html(data), _CSS)
 
 
 def record_file(data: dict, fmt: str) -> tuple[bytes, str]:

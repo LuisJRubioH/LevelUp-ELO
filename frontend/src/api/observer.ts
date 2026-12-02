@@ -22,6 +22,8 @@ export interface ObserverStudent {
   group_id: number;
   /** Practice answers in the last `participation_days` days. */
   answers: number;
+  /** Spec 006 IF: days of the window with practice. */
+  active_days?: number;
   last_activity: string | null;
 }
 
@@ -75,6 +77,41 @@ export interface ObserverSummary {
   changes: ObserverChange[];
 }
 
+/** Spec 006 IF: a share right — the institution's or the whole municipality's. */
+export interface Share {
+  right: number;
+  total: number;
+  pct: number | null;
+}
+
+export interface ReportTest {
+  template_id: number;
+  title: string;
+  assigned: number;
+  presented: number;
+  mean_grade: number | null;
+  municipal_mean_grade: number | null;
+  qualified: number | null;
+  by_pensamiento: { pensamiento: string; institution: Share; municipal: Share }[];
+  by_question: {
+    label: string;
+    topic: string;
+    pensamiento: string;
+    level: string | null;
+    institution: Share;
+    municipal: Share;
+  }[];
+}
+
+export interface InstitutionReport {
+  institution: string;
+  usage_days: number;
+  generated_at: string;
+  tests: ReportTest[];
+}
+
 export const observerApi = {
   summary: () => api.get<ObserverSummary>("/api/observer/summary"),
+  /** Spec 006 IF (FR-106): the institution's report, by thinking and by question. */
+  report: () => api.get<InstitutionReport>("/api/observer/report"),
 };

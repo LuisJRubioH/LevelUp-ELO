@@ -519,6 +519,16 @@ export const teacherApi = {
 
   downloadXlsx: () => _downloadBlob("/api/teacher/export/xlsx", "levelup_datos_completos.xlsx"),
 
+  /** Spec 006 IF (FR-106): the institutions of the teacher's groups. */
+  institutions: () => api.get<{ institutions: string[] }>("/api/teacher/institutions"),
+
+  /** Spec 006 IF (FR-106): an institution's report as a PDF or an Excel sheet. */
+  downloadInstitutionReport: (institution: string, format: RecordFormat) =>
+    _downloadBlob(
+      `/api/teacher/institution-report?institution=${encodeURIComponent(institution)}&format=${format}`,
+      `informe.${format}`,
+    ),
+
   /** Spec 006 AC (FR-099): a template's record — a PDF to sign or an Excel sheet. */
   downloadRecord: (template_id: number, format: RecordFormat) =>
     _downloadBlob(
