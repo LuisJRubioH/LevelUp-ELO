@@ -22,7 +22,7 @@ import { authApi } from "../api/auth";
 import { takeAccessNotice } from "../api/client";
 import { studentApi } from "../api/student";
 import { prepareClientForAccount } from "../lib/accountCleanup";
-import { useAuthStore } from "../stores/authStore";
+import { homeFor, useAuthStore } from "../stores/authStore";
 import type { AuthUser } from "../stores/authStore";
 import "./Login.css";
 
@@ -203,6 +203,7 @@ export function Login() {
       grade: null,
       email: null,
       display_name: res.display_name ?? null,
+      observer_institution: res.observer_institution ?? null,
     });
     const profile = await authApi.me();
     setAuth(res.access_token, profile as AuthUser);
@@ -221,7 +222,7 @@ export function Login() {
         navigate("/cambiar-contrasena");
         return;
       }
-      navigate(res.role === "teacher" ? "/teacher" : res.role === "admin" ? "/admin" : "/student");
+      navigate(homeFor(res));
     } catch (err: unknown) {
       setError(err instanceof Error ? err.message : t({ es: "Credenciales inválidas.", en: "Invalid credentials." }));
     } finally {

@@ -54,6 +54,7 @@ from src.domain.pvp.admission import (
     institution_key,
     may_meet,
 )
+from src.domain.pvp.exhibition import EXHIBITION_REASON, queue_key
 from src.domain.pvp.match_items import choose_match_items
 from src.domain.pvp.matchmaking import (
     DAILY_CAP_REASON,
@@ -100,6 +101,12 @@ class LobbySlot:
     # Spec 007 FR-022 (O-G6): the folded key of the main group's institution — a real student
     # meets only students with the same key. Kept in memory only; never sent to the browser.
     institution: str | None = None
+    # Spec 007 EX (FR-081): waiting in the subject's exhibition queue — any institution, unrated.
+    exhibition: bool = False
+
+    @property
+    def queue_key(self) -> str:
+        return queue_key(self.course_id, self.exhibition)
 
     @property
     def rating(self) -> float:
@@ -181,6 +188,7 @@ NOT_ENROLLED_CODE = 4004  # the student is not enrolled in the subject
 BUSY_ELSEWHERE_CODE = 4412  # FR-023: a queue place or a match of the student is still in memory
 NO_RATING_CODE = 4413  # FR-020: no rating in the subject — the screen offers its diagnostic
 NO_INSTITUTION_CODE = 4414  # FR-022: a real student whose main group records no institution
+NO_EXHIBITION_CODE = 4415  # EX (FR-082): an exhibition asked for while none is open
 SERVER_ERROR_CODE = 4500  # a read failed (at entry or creating the match)
 _REFUSALS = {
     SESSION_CODE: "Tu sesión expiró. Vuelve a iniciar sesión.",
@@ -192,6 +200,7 @@ _REFUSALS = {
     ),
     NO_RATING_CODE: "Para jugar esta materia en la Liga primero haz su diagnóstico.",
     NO_INSTITUTION_CODE: "Tu grupo aún no tiene institución registrada.",
+    NO_EXHIBITION_CODE: "No hay una exhibición abierta en esta materia.",
     SERVER_ERROR_CODE: "Hubo un problema en el servidor.",
 }
 
@@ -264,7 +273,9 @@ def _pick_partner(slot: LobbySlot, queue: list[LobbySlot]) -> LobbySlot | None:
     others = [
         other
         for other in queue
-        if other is not slot and other.user_id != slot.user_id and may_meet(slot, other)
+        if other is not slot
+        and other.user_id != slot.user_id
+        and may_meet(slot, other, exhibition=slot.exhibition)
     ]
     return pick_opponent(slot, others, _now(), _window_rule())
 
@@ -657,9 +668,10 @@ def _find_place(user_id: int, course_id: str, resume: str):
         for slot in (match.p1, match.p2):
             if owns(slot):
                 return slot, match
-    for slot in _lobby.get(course_id, ()):
-        if owns(slot):
-            return slot, None  # O-M11: the same slot — its place in the queue and its joined_at
+    for exhibition in (False, True):  # EX: the subject's queue, then its exhibition's
+        for slot in _lobby.get(queue_key(course_id, exhibition), ()):
+            if owns(slot):
+                return slot, None  # O-M11: the same slot — its place and its joined_at
     return None
 
 
@@ -782,6 +794,17 @@ async def pvp_ws(websocket: WebSocket, course_id: str):
     if course_id not in enrollments:
         await _refuse(websocket, NOT_ENROLLED_CODE)
         return
+    # Spec 007 EX (FR-082): the exhibition queue only while the subject's exhibition is open.
+    exhibition = msg.get("exhibition") is True
+    if exhibition:
+        try:
+            open_now = await asyncio.to_thread(repo.get_open_pvp_exhibition, course_id)
+        except Exception as exc:
+            await _refuse(websocket, SERVER_ERROR_CODE, exc)
+            return
+        if open_now is None:
+            await _refuse(websocket, NO_EXHIBITION_CODE)
+            return
 
     # Spec 007 FR-042 (O-F1): a reconnect presenting its resume token takes its place back —
     # in a match or in the lobby — before the one-socket rule; the old socket gets 4411.
@@ -818,16 +841,23 @@ async def pvp_ws(websocket: WebSocket, course_id: str):
         return
     _league_sockets[user_id] = websocket
     try:
-        await _play(websocket, repo, limits, user_id, name, course_id)
+        await _play(websocket, repo, limits, user_id, name, course_id, exhibition)
     finally:
         if _league_sockets.get(user_id) is websocket:
             del _league_sockets[user_id]
 
 
 async def _play(
-    websocket: WebSocket, repo, limits: SocketLimits, user_id: int, name: str, course_id: str
+    websocket: WebSocket,
+    repo,
+    limits: SocketLimits,
+    user_id: int,
+    name: str,
+    course_id: str,
+    exhibition: bool = False,
 ) -> None:
-    """The League socket of an authenticated, enrolled student: lobby, match and answers."""
+    """The League socket of an authenticated, enrolled student: lobby, match and answers. In an
+    exhibition (EX, FR-081) no rating nor institution is needed to wait."""
 
     # Spec 007 FR-020 … FR-022: the course rating (spec 001 FR-026) and the entry profile, read in
     # threads, outside `_lock` (AGENTS R17). A failed read is a server error, never "no rating"
@@ -844,10 +874,10 @@ async def _play(
     refusal = entry_refusal(
         rated=course_rating is not None, is_test_user=is_test_user, institution_key=institution
     )
-    if refusal == NO_RATING:
+    if refusal == NO_RATING and not exhibition:
         await _refuse(websocket, NO_RATING_CODE)
         return
-    if refusal == NO_INSTITUTION:
+    if refusal == NO_INSTITUTION and not exhibition:
         await _refuse(websocket, NO_INSTITUTION_CODE)
         return
     player_elo, shown_elo = _slot_ratings(course_rating)
@@ -855,6 +885,7 @@ async def _play(
     slot = LobbySlot(
         user_id=user_id, name=name, elo=player_elo, ws=websocket, shown_elo=shown_elo,
         course_id=course_id, joined_at=_now(), is_test_user=is_test_user, institution=institution,
+        exhibition=exhibition,
     )
     # Spec 004 FR-027: a password change or a reset closes this socket at once.
     connections.register(user_id, websocket)
@@ -862,13 +893,13 @@ async def _play(
     # El lock solo cubre el traspaso del lobby: nada de I/O dentro. Una
     # consulta a la DB con el lock tomado congela a todos los cursos a la vez.
     async with _lock:
-        queue = _lobby.setdefault(course_id, [])
+        queue = _lobby.setdefault(slot.queue_key, [])
         # Spec 007 FR-030: the nearest waiter within the window, if any. Taking them out of
         # the queue here settles the pairing: nobody else can take them. This player is the
         # creator (p2).
         waiting = _pick_partner(slot, queue)
         if waiting is not None:
-            _leave_queue(course_id, waiting)
+            _leave_queue(slot.queue_key, waiting)
         else:
             queue.append(slot)
 
@@ -907,15 +938,25 @@ async def _form_match(
 
     now = datetime.now(timezone.utc)
     # Spec 007 FR-031 (O-M4, O-M5): the pair's matches of the Colombian day decide whether this
-    # one is rated. A failed read plays it rated (the cap is not known to be reached).
-    try:
-        rows = await asyncio.to_thread(
-            repo.get_pvp_pair_matches_since, waiting.user_id, slot.user_id, pair_day_start(now)
-        )
-        rated = pair_match_is_rated(rows, settings.pvp_daily_pair_cap)
-    except Exception as e:
-        logger.warning("PvP pair read failed: %s", type(e).__name__)
-        rated = True
+    # one is rated. A failed read plays it rated (the cap is not known to be reached). EX
+    # (FR-083): an exhibition match is never rated.
+    unrated_reason = None
+    if slot.exhibition:
+        rated, unrated_reason = False, EXHIBITION_REASON
+    else:
+        try:
+            rows = await asyncio.to_thread(
+                repo.get_pvp_pair_matches_since,
+                waiting.user_id,
+                slot.user_id,
+                pair_day_start(now),
+            )
+            rated = pair_match_is_rated(rows, settings.pvp_daily_pair_cap)
+        except Exception as e:
+            logger.warning("PvP pair read failed: %s", type(e).__name__)
+            rated = True
+        if not rated:
+            unrated_reason = DAILY_CAP_REASON
 
     # Spec 007 FR-032 (O-M8, O-M9): near the mean of the two ratings, unseen by either this week.
     try:
@@ -992,7 +1033,7 @@ async def _form_match(
         ends_at=_iso(datetime.now(timezone.utc) + timedelta(seconds=MATCH_DURATION)),
         elapsed={waiting.user_id: 0.0, slot.user_id: 0.0},
         rated=rated,
-        unrated_reason=None if rated else DAILY_CAP_REASON,
+        unrated_reason=unrated_reason,
         expect_p1=expect[waiting.user_id],
         expect_p2=expect[slot.user_id],
     )
@@ -1112,7 +1153,7 @@ async def _wait_for_match(
         # lobby (FR-005): a waiting player who drops leaves the queue.
         async with _lock:
             if slot.ws is websocket:
-                _leave_queue(course_id, slot)
+                _leave_queue(slot.queue_key, slot)
         try:
             await websocket.close()
         except Exception:
@@ -1128,7 +1169,7 @@ async def _pair_on_step(
     partner; one found, both leave the queue and the partner is returned (this waiter creates
     the match, the partner is woken through its `matched` event)."""
     async with _lock:
-        queue = _lobby.get(course_id)
+        queue = _lobby.get(slot.queue_key)
         if (
             queue is None
             or slot.ws is not websocket
@@ -1138,8 +1179,8 @@ async def _pair_on_step(
             return None  # already taken by a newcomer, or the place moved to another socket
         partner = _pick_partner(slot, queue)
         if partner is not None:
-            _leave_queue(course_id, partner)
-            _leave_queue(course_id, slot)
+            _leave_queue(slot.queue_key, partner)
+            _leave_queue(slot.queue_key, slot)
         return partner
 
 

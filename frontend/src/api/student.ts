@@ -519,6 +519,10 @@ export interface ExamTemplateSummary {
   time_limit_min: number;
   created_at: string;
   window_ends_at?: string | null;
+  /** Spec 006 IN: attempts allowed (0 = unlimited), left (null = unlimited), practice test. */
+  max_attempts?: number;
+  attempts_left?: number | null;
+  practice?: boolean;
 }
 
 export interface PendingExam {
@@ -527,9 +531,45 @@ export interface PendingExam {
   course_id: string;
   course_name: string;
   time_limit_min: number;
+  /** Spec 006 IN: attempts allowed (0 = unlimited), left (null = unlimited), practice test. */
+  max_attempts?: number;
+  attempts_left?: number | null;
+  practice?: boolean;
+}
+
+/** Spec 006 FR-066: one of the student's own open answers and its record of manual grades. */
+export interface OpenResultQuestion {
+  position: number;
+  kind: "short" | "procedure";
+  statement: string;
+  answer_text: string;
+  has_photo: boolean;
+  status: "pending" | "decided";
+  grade: { correct: boolean } | Record<string, number> | null;
+  points: number | null;
+  max: number;
+  manual: boolean;
+  changes: { changed_at: string; reason: string }[];
+}
+
+export interface OpenResultTemplate {
+  template_id: number;
+  title: string;
+  questions: OpenResultQuestion[];
+}
+
+/** Spec 007 EX (FR-082): whether the subject's League exhibition is open now. */
+export interface LeagueExhibition {
+  open: boolean;
+  title: string | null;
+  ends_at: string | null;
 }
 
 export const studentApi = {
+  /** Spec 007 EX (FR-082): the subject's exhibition, open or not. */
+  leagueExhibition: (course_id: string) =>
+    api.get<LeagueExhibition>(`/api/student/league/exhibition?course_id=${encodeURIComponent(course_id)}`),
+
   nextQuestion: (body: {
     course_id: string;
     topic?: string;
@@ -659,6 +699,15 @@ export const studentApi = {
     ),
 
   examPending: () => api.get<PendingExam[]>("/api/student/exam/pending"),
+
+  /** Spec 006 GU (FR-078, FR-079): each mark and each short answer saved as the student goes. */
+  saveExamAnswer: (session_id: string, item_id: string, selected_option: string | null) =>
+    api.put<void>("/api/student/exam/saved-answer", { session_id, item_id, selected_option }),
+
+  saveExamOpenAnswer: (session_id: string, question_id: number, text: string) =>
+    api.put<void>("/api/student/exam/saved-open-answer", { session_id, question_id, text }),
+
+  examOpenResults: () => api.get<OpenResultTemplate[]>("/api/student/exam/open-results"),
 
   activity: (days = 70) =>
     api.get<{ activity: Record<string, number> }>(`/api/student/activity?days=${days}`),

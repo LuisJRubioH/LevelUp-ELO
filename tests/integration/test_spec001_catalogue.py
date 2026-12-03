@@ -31,6 +31,12 @@ def _semillero(grade):
     return sorted(f"{subject}_semillero_{grade}" for subject in SUBJECTS)
 
 
+def _of_grade(course_id, grade):
+    """A course of grade g: a `*_semillero_g` course or the olympiad course `olimpiada_g` (spec 008
+    FR-037)."""
+    return course_id.endswith(f"_semillero_{grade}") or course_id == f"olimpiada_{grade}"
+
+
 def _gradeless_semillero(repo):
     """An account created before the rule: semillero with no grade."""
     student = make_student(repo, "semillero", "6")
@@ -60,13 +66,13 @@ def _user(repo, user_id):
 
 
 def test_spec001_semillero_catalogue_by_grade(repo):
-    """US7-AS1, US7-AS5 (repository): grade g → exactly the six `*_semillero_g` courses; no grade
-    → none; the other levels keep their block."""
+    """US7-AS1, US7-AS5 (repository): grade g → exactly the six `*_semillero_g` courses and
+    «Olimpiada g.°» (spec 008 FR-037); no grade → none; the other levels keep their block."""
     for grade in GRADES:
         courses = repo.get_available_courses_by_level("semillero", grade=grade)
         ids = {c["id"] for c in courses}
-        assert set(_semillero(grade)) <= ids, grade
-        assert all(i.endswith(f"_semillero_{grade}") for i in ids), grade
+        assert set(_semillero(grade)) | {f"olimpiada_{grade}"} <= ids, grade
+        assert all(_of_grade(i, grade) for i in ids), grade
         assert {c["block"] for c in courses} == {"Semillero"}
     assert repo.get_available_courses_by_level("semillero", grade=None) == []
     colegio = {c["id"] for c in repo.get_available_courses_by_level("colegio")}
@@ -122,7 +128,7 @@ def test_spec001_courses_of_a_grade_7_student(repo, client):
     body = client.get("/api/student/courses", headers=headers_for(repo, student)).json()
     ids = {c["id"] for c in body}
     assert set(_semillero("7")) <= ids
-    assert all(i.endswith("_semillero_7") for i in ids)
+    assert all(_of_grade(i, "7") for i in ids)
     assert all(c["in_catalogue"] and not c["enrolled"] for c in body)
 
 

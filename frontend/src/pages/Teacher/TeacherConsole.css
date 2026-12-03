@@ -755,6 +755,12 @@ html.light .lue-tc .tc-brand .brand-logo-dark { display: none; }
 .lue-tc .ex-selected { background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; padding: 13px 15px; font-size: 13px; color: var(--dim); }
 .lue-tc .ex-selected b { color: var(--accent-soft); font-family: var(--font-display); }
 .lue-tc .ex-selected .warn { color: var(--gold); font-size: 12px; margin-top: 4px; display: block; }
+.lue-tc .ex-open { border: 1px dashed var(--border-strong); border-radius: 12px; padding: 12px 15px 14px; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+.lue-tc .ex-open legend { font-family: var(--font-display); font-weight: 700; font-size: 13px; padding: 0 6px; color: var(--text); }
+.lue-tc .ex-open-count { color: var(--accent-soft); font-weight: 600; margin-left: 4px; }
+.lue-tc .ex-open-hint { font-size: 12px; color: var(--dim); margin: 0; line-height: 1.5; }
+.lue-tc .ex-open-q { display: flex; flex-direction: column; gap: 8px; padding-left: 12px; border-left: 3px solid color-mix(in srgb, var(--accent) 45%, transparent); }
+.lue-tc .ex-open textarea { width: 100%; resize: vertical; }
 .lue-tc .ex-catalog { background: var(--surface-2); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; max-height: 620px; overflow-y: auto; }
 .lue-tc .ex-cat-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
 .lue-tc .ex-cat-head h3 { font-family: var(--font-display); font-weight: 700; font-size: 14px; margin: 0; }
@@ -866,3 +872,84 @@ html.light .lue-tc .tc-brand .brand-logo-dark { display: none; }
     min-height: 44px;
   }
 }
+
+/* Spec 006 AB3: the open-answer review — answers by code, the photo, the record of manual grades. */
+.lue-tc .oa-drawer { width: min(760px, 100vw); }
+.lue-tc .oa-card { background: var(--surface-2); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 14px 16px; margin-bottom: 14px; display: flex; flex-direction: column; gap: 10px; }
+.lue-tc .oa-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.lue-tc .oa-code { font-family: var(--font-pixel); font-size: 11px; color: var(--accent-2-soft); letter-spacing: .04em; }
+.lue-tc .oa-kind { font-size: 12px; color: var(--dim); }
+.lue-tc .oa-state { margin-left: auto; font-size: 12px; font-weight: 600; color: var(--accent-soft); }
+.lue-tc .oa-state.pending { color: var(--gold); }
+.lue-tc .oa-statement { margin: 0; font-size: 14px; color: var(--text); line-height: 1.5; }
+.lue-tc .oa-body { display: flex; flex-direction: column; gap: 8px; font-size: 13px; color: var(--dim); }
+.lue-tc .oa-body p { margin: 0; }
+.lue-tc .oa-note { font-size: 12px; color: var(--dim); margin: 0; }
+.lue-tc .oa-photo img { max-width: 100%; max-height: 420px; border-radius: 10px; border: 1px solid var(--border-strong); display: block; }
+.lue-tc .oa-levels { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.lue-tc .oa-choice { border: 0; padding: 0; margin: 0; display: flex; gap: 16px; font-size: 13px; color: var(--text); }
+.lue-tc .oa-choice legend { font-size: 12px; color: var(--dim); margin-bottom: 4px; }
+.lue-tc .oa-err { color: var(--gold); font-size: 12px; margin: 0; }
+.lue-tc .oa-history { margin: 0; padding-left: 18px; font-size: 12px; color: var(--dim); border-top: 1px dashed var(--border-strong); padding-top: 8px; }
+
+/* Spec 006 IN: attempts, practice test and the open questions' weight. */
+.lue-tc .ex-rules { border: 1px solid var(--border); border-radius: 12px; padding: 12px 15px 14px; margin: 0; display: flex; flex-direction: column; gap: 10px; background: var(--surface-2); }
+.lue-tc .ex-rules legend { font-size: 13px; font-weight: 600; color: var(--text); padding: 0 6px; }
+.lue-tc .ex-check { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--text); }
+.lue-tc .oa-dup { margin: 0; font-size: 12px; font-weight: 600; color: var(--gold); border-left: 3px solid var(--gold); padding: 4px 8px; background: var(--surface-3); }
+
+/* Spec 006 CL: the classification, one table per institution and grade */
+.lue-tc .cl-block { margin-bottom: 20px; }
+.lue-tc .cl-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.lue-tc .cl-head h3 { margin: 0; font-size: 14px; letter-spacing: 0.01em; }
+.lue-tc .cl-state { font-size: 11px; padding: 2px 8px; border-radius: 999px; }
+.lue-tc .cl-state.closed { color: var(--accent-soft); border: 1px solid currentColor; }
+.lue-tc .cl-state.open { color: var(--gold); border: 1px solid currentColor; }
+.lue-tc .cl-table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 13px; font-variant-numeric: tabular-nums; }
+.lue-tc .cl-table th { text-align: left; font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--mute); padding: 4px 6px; }
+.lue-tc .cl-table td { padding: 5px 6px; border-top: 1px solid var(--border); }
+.lue-tc .cl-qualifies td:last-child { color: var(--accent-soft); font-weight: 600; }
+.lue-tc .cl-tied td:last-child { color: var(--gold); font-weight: 600; }
+.lue-tc .cl-absent td { color: var(--mute); }
+.lue-tc .cl-record { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 13px; color: var(--dim); }
+/* Spec 006 IF: the institution report's picker */
+.lue-tc .xp-report { display: flex; align-items: flex-end; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
+.lue-tc .xp-report label { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: var(--dim); }
+.lue-tc .xp-report select { min-width: 260px; }
+/* Spec 007 EX: the teacher's League exhibitions */
+.lue-tc .lx-list { list-style: none; margin: 18px 0 0; padding: 0; border-top: 1px solid var(--border); }
+.lue-tc .lx-list li { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--border); font-size: 13px; color: var(--dim); }
+.lue-tc .lx-closed { color: var(--mute); font-size: 12px; }
+/* Spec 006 TB: picking the final's tests, and the board projected in the room */
+.lue-tc .fb-picker { margin: 0 0 18px; padding: 16px 18px; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--surface); }
+.lue-tc .fb-picker p { margin: 0 0 10px; color: var(--dim); font-size: 13px; }
+.lue-tc .fb-picks { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-bottom: 12px; }
+.lue-tc .btn-pri.disabled { opacity: 0.45; pointer-events: none; }
+.lue-tc.fb-page { display: block; height: auto; min-height: 100dvh; overflow: auto; padding: 28px 40px; background: var(--canvas); color: var(--text); }
+.lue-tc .fb-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 18px; }
+.lue-tc .fb-head h1 { font-family: var(--font-display); font-size: 34px; margin: 0; letter-spacing: -0.01em; }
+.lue-tc .fb-head nav { display: flex; gap: 6px; }
+.lue-tc .fb-head nav button { font: inherit; padding: 8px 16px; border-radius: 999px; border: 1px solid var(--border-strong); background: transparent; color: var(--dim); cursor: pointer; }
+.lue-tc .fb-head nav button[aria-pressed="true"] { color: var(--text); border-color: var(--accent-soft); }
+.lue-tc .fb-weights { display: flex; flex-wrap: wrap; gap: 6px 24px; color: var(--dim); font-size: 15px; margin-bottom: 22px; }
+.lue-tc .fb-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 18px; }
+.lue-tc .fb-inst { padding: 16px 18px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
+.lue-tc .fb-inst h2 { margin: 0 0 10px; font-size: 18px; }
+.lue-tc .fb-inst ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.lue-tc .fb-inst li { display: grid; grid-template-columns: 72px 1fr auto; align-items: center; gap: 10px; font-variant-numeric: tabular-nums; }
+.lue-tc .fb-code { font-family: var(--font-pixel); font-size: 13px; letter-spacing: 0.06em; }
+.lue-tc .fb-bar { height: 10px; border-radius: 999px; background: var(--border); overflow: hidden; }
+.lue-tc .fb-bar span { display: block; height: 100%; background: var(--accent); border-radius: inherit; }
+.lue-tc .fb-count { font-size: 14px; color: var(--dim); }
+.lue-tc .fb-not_started { opacity: 0.5; }
+.lue-tc .fb-note { color: var(--dim); font-size: 16px; }
+.lue-tc .fb-reveal { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; margin-top: 30px; font-size: 16px; }
+.lue-tc .fb-reveal label { display: flex; flex-direction: column; gap: 6px; }
+.lue-tc .fb-awards { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 18px; }
+.lue-tc .fb-podium { padding: 18px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
+.lue-tc .fb-podium h2 { margin: 0 0 12px; font-size: 18px; }
+.lue-tc .fb-podium ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.lue-tc .fb-podium li { display: grid; gap: 2px; }
+.lue-tc .fb-place { color: var(--gold); font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; }
+.lue-tc .fb-prize { grid-column: 1 / -1; padding: 22px; border: 2px solid var(--gold); border-radius: var(--radius); text-align: center; font-size: 20px; }
+.lue-tc .fb-prize h2 { margin: 0 0 8px; color: var(--gold); }

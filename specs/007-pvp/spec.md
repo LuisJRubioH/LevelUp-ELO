@@ -49,6 +49,10 @@ rating, flood the server or lose a match because a tab slept.
   League's answers on the student's statistics, the teacher's student panel and the export
   (delivery S; shared with specs 001, 006 and 008)
 
+- `src/domain/pvp/exhibition.py`, `frontend/src/pages/Teacher/LeagueExhibition.tsx`,
+  `frontend/src/pages/Teacher/Groups.tsx` — the exhibition: its own queue across institutions,
+  never rated, opened by a teacher (delivery EX)
+
 ## Deliveries *(this spec is delivered in steps)*
 
 Constitution 1.1.0, § Governance: `PENDING` is allowed only in rows of an open delivery; the pull
@@ -64,6 +68,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **L** | Socket and process limits: one live socket per student, a frame size and a message rate (D9); one worker in production by any route (V17) | closed |
 | **H** | History: every match with its outcome reason and subject, as many as the screen shows (D10); a close that fails is retried, then recorded as not saved (V11) | closed |
 | **S** | Statistics: the League's answers feed the student's and the teacher's statistics (V23) | closed |
+| **EX** | The exhibition (olympiad, adjustment 15): a teacher opens a subject's exhibition for some minutes; while it is open the subject's enrolled students may join its own queue, where students of different institutions meet (test users still apart), no rating in the subject is needed, and no match moves a rating (reason `exhibition`) | closed |
 
 ## Clarifications
 
@@ -110,6 +115,23 @@ request that completes a delivery marks it closed and fills all its rows.
 - Q: Refusals and the expectation (V24)? → A: each refusal gets its own close code and message
   (session expired, not enrolled, no access, server error…), and the expectation rating is read
   again when the match is formed, not at lobby entry.
+
+### Session 2026-12-03 (delivery EX)
+
+- The olympiad's adjustment 15 (user, 2026-12-03: «sigue con la exhibición de la Liga»). The
+  project's final: «duelos de exhibición de la Liga entre integrantes del semillero o entre
+  finalistas que quieran jugar, proyectados en pantalla», and the plan: «un permiso de exhibición
+  en la Liga para emparejar estudiantes de distintas instituciones durante el evento, sin mover su
+  puntaje».
+- The permission is an exhibition a teacher opens for a subject of their groups, for a set time
+  (10 to 480 minutes), and may end early. While it is open the League screen offers it beside the
+  usual search; its queue is its own, so the ordinary League keeps its rules (FR-020 … FR-022,
+  FR-031) and a player chooses which one to join.
+- In the exhibition no rating is needed (a semillero member may never have taken the subject's
+  diagnostic) and no institution: neither can move. A test user still meets only test users
+  (FR-021), so a rehearsal never pairs a real student with a test account.
+- The screen projected is a player's own (or the room's); a spectator view of exhibition matches
+  is out of scope.
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -215,6 +237,24 @@ teacher's view count that miss.
 1. **US7-AS1** — **Given** a finished match, **When** the student or their teacher opens the
    statistics, **Then** the League's answers are counted per item and topic, marked as League
    answers.
+
+### User Story 8 - Exhibition duels at the olympiad's final (Priority: P3) — EX
+
+**Why this priority**: the final's audience waits while the tests are graded; the semillero and
+the finalists can play across institutions without anyone's rating at stake.
+
+**Independent Test**: with an exhibition open, two students of different institutions meet and
+their match changes no rating.
+
+**Acceptance Scenarios**:
+
+1. **US8-AS1** — **Given** a teacher, **When** they open an exhibition of a subject of their
+   groups, **Then** the subject's students see it open, until the teacher ends it.
+2. **US8-AS2** — **Given** an open exhibition, **When** two students of different institutions
+   join it, **Then** they meet, are told the match does not count, and no rating moves.
+3. **US8-AS3** — **Given** no exhibition open, **When** a student asks for it, **Then** the entry is
+   refused (4415); in an open one, a student with no rating nor institution may wait, the ordinary
+   queue does not meet it, and a test user meets only test users.
 
 ### Edge Cases
 
@@ -322,6 +362,23 @@ teacher's view count that miss.
   and the teacher's statistics per item and topic, marked as League answers; the match score keeps
   being computed in memory (V23).
 
+**The exhibition (EX)**
+
+- **FR-080** [CHANGE]: The system shall let a teacher open an exhibition of a subject of one of their
+  groups (else 403) for 10 to 480 minutes (else 422), one open per subject (else 409), list their
+  exhibitions and end an open one (else 404); matches already playing finish as they are.
+- **FR-081** [CHANGE]: While a subject's exhibition is open, an enrolled student who asks for it
+  shall wait in the exhibition's own queue, which needs no rating in the subject nor an
+  institution and where real students of any institutions meet; a test user meets only test users.
+- **FR-082** [CHANGE]: The system shall tell an enrolled student whether the subject's exhibition is
+  open (its name and end; else 403 for one not enrolled), and refuse with 4415 an entry that asks
+  for it while none is open; the League screen shall offer it beside the usual search.
+- **FR-083** [CHANGE]: An exhibition match shall be played unrated: `game_start` says so with the
+  reason `exhibition`, the close applies 0 to both players with that reason and touches no rating,
+  and the history shows it.
+- **FR-084** [CHANGE]: The ordinary queue shall not meet the exhibition's: a student waiting in one
+  is never paired with one waiting in the other.
+
 ### Key Entities
 
 - **Lobby slot**: a student waiting in one subject; at most one per student (G1).
@@ -368,7 +425,8 @@ teacher's view count that miss.
 - The rating formulas and their display rule — spec 001.
 - Enrolment, roles, display names and the name filter — spec 004.
 - The item bank's contents and difficulty calibration — spec 008.
-- The olympiad itself (phases by institution and grade, finalists) — a separate future spec.
+- The olympiad itself (phases by institution and grade, finalists) — spec 006 (IN … IF).
+- A spectator view of exhibition matches (EX).
 - Creating institutions and assigning students to them — spec 009.
 - Running more than one backend process (AGENTS.md R18).
 - A teacher view of the League's matches (results, opponents). The League's answers reach the
@@ -401,6 +459,9 @@ closes their delivery.
 | US6-AS1 | H | `tests/integration/test_spec007_h_history.py::test_spec007_history_lists_finished_abandoned_and_not_saved`<br>`tests/integration/test_spec007_h_history.py::test_spec007_history_pages_of_five_reach_every_match`<br>`frontend/e2e/league.spec.ts › el historial muestra partidas abandonadas y no guardadas con su materia (spec 007 US6-AS1)` |
 | US6-AS2 | H | `tests/integration/test_spec007_h_history.py::test_spec007_a_failing_close_is_retried_then_recorded_not_saved` |
 | US7-AS1 | S | `tests/integration/test_spec007_s_league_stats.py::test_spec007_a_league_miss_reaches_the_students_statistics`<br>`tests/integration/test_spec007_s_league_stats.py::test_spec007_a_league_miss_reaches_the_teachers_view`<br>`frontend/e2e/league-stats.spec.ts › la Liga aparece en mis estadísticas, aparte de la práctica (spec 007 US7-AS1)`<br>`frontend/e2e/league-stats.spec.ts › el docente ve lo que el estudiante falla en la Liga (spec 007 US7-AS1)` |
+| US8-AS1 | EX | `tests/integration/test_spec007_ex_exhibition.py::test_spec007_ex_the_teacher_opens_and_closes_an_exhibition`<br>`frontend/e2e/spec007-ex-exhibition.spec.ts › la docente abre una exhibición de una de sus materias y la termina` |
+| US8-AS2 | EX | `tests/integration/test_spec007_ex_exhibition.py::test_spec007_ex_two_institutions_meet_and_no_rating_moves`<br>`frontend/e2e/spec007-ex-exhibition.spec.ts › el estudiante ve la exhibición abierta, entra a su cola y sabe que no cuenta para el ELO` |
+| US8-AS3 | EX | `tests/integration/test_spec007_ex_exhibition.py::test_spec007_ex_its_own_queue_and_who_may_enter_it` |
 | FR-001 | A | `tests/integration/test_pvp_enrolment.py::test_pvp_admits_an_enrolled_student`<br>`tests/integration/test_pvp_enrolment.py::test_pvp_still_refuses_a_student_not_enrolled` |
 | FR-002 | A | `tests/integration/test_pvp_enrolment.py::test_pvp_matches_and_finishes_a_game_between_enrolled_students`<br>`tests/integration/test_pvp_repository.py::TestPvpMatchLifecycle::test_create_returns_match_id`<br>`tests/integration/test_pvp_normal_close.py::test_spec007_finished_match_closes_both_sockets_normally` |
 | FR-003 | A | `tests/integration/test_pvp_answer_integrity.py::test_an_answer_outside_the_match_scores_nothing`<br>`tests/integration/test_pvp_answer_integrity.py::test_an_answer_after_the_match_ended_is_ignored` |
@@ -431,3 +492,8 @@ closes their delivery.
 | FR-060 | H | `tests/integration/test_spec007_h_history.py::test_spec007_history_lists_finished_abandoned_and_not_saved`<br>`tests/integration/test_spec007_h_history.py::test_spec007_history_pages_of_five_reach_every_match`<br>`tests/integration/test_spec007_h_history.py::test_spec007_the_sweep_records_why`<br>`frontend/e2e/league.spec.ts › ver más carga la página siguiente del historial (spec 007 FR-060)` |
 | FR-061 | H | `tests/integration/test_spec007_h_history.py::test_spec007_a_failing_close_is_retried_then_recorded_not_saved`<br>`tests/integration/test_spec007_h_history.py::test_spec007_a_close_that_succeeds_on_retry_finishes_normally`<br>`tests/integration/test_spec007_h_history.py::test_spec007_abandon_is_idempotent_and_skips_a_finished_match` |
 | FR-070 | S | `tests/unit/domain/test_spec007_s_answer_stats.py::test_spec007_league_summary_counts_per_topic_and_item`<br>`tests/unit/domain/test_spec007_s_answer_stats.py::test_spec007_league_summary_of_no_answers_is_empty`<br>`tests/unit/domain/test_spec007_s_answer_stats.py::test_spec007_league_export_rows_one_per_student_topic_item`<br>`tests/integration/test_spec007_s_league_stats.py::test_spec007_league_answers_are_raw_rows_of_closed_matches`<br>`tests/integration/test_spec007_s_league_stats.py::test_spec007_answers_of_every_closed_match_count`<br>`tests/integration/test_spec007_s_league_stats.py::test_spec007_teacher_league_answers_follow_the_student_set`<br>`tests/integration/test_spec007_s_league_stats.py::test_spec007_the_export_has_a_league_sheet`<br>`tests/integration/test_spec007_s_league_stats.py::test_spec007_league_answers_leave_the_practice_figures_unchanged`<br>`tests/api/test_pvp.py::TestLeagueStats::test_the_students_league_stats_have_their_shape`<br>`tests/api/test_pvp.py::TestLeagueStats::test_the_teachers_view_is_for_teachers`<br>`frontend/e2e/league-stats.spec.ts › sin respuestas en la Liga no hay tarjeta de la Liga (spec 007 FR-070)`<br>`frontend/e2e/league-stats.spec.ts › el libro trae la hoja Liga (spec 007 FR-070)` |
+| FR-080 | EX | `tests/integration/test_spec007_ex_exhibition.py::test_spec007_ex_the_teacher_opens_and_closes_an_exhibition`<br>`tests/integration/test_spec007_ex_exhibition.py::test_spec007_ex_what_is_refused`<br>`tests/unit/domain/test_spec007_exhibition.py::test_spec007_ex_its_own_queue_and_its_length`<br>`frontend/e2e/spec007-ex-exhibition.spec.ts › la docente abre una exhibición de una de sus materias y la termina` |
+| FR-081 | EX | `tests/integration/test_spec007_ex_exhibition.py::test_spec007_ex_two_institutions_meet_and_no_rating_moves`<br>`tests/integration/test_spec007_ex_exhibition.py::test_spec007_ex_its_own_queue_and_who_may_enter_it`<br>`tests/unit/domain/test_spec007_exhibition.py::test_spec007_ex_two_institutions_meet_only_in_an_exhibition` |
+| FR-082 | EX | `tests/integration/test_spec007_ex_exhibition.py::test_spec007_ex_the_teacher_opens_and_closes_an_exhibition`<br>`tests/integration/test_spec007_ex_exhibition.py::test_spec007_ex_what_is_refused`<br>`tests/integration/test_spec007_ex_exhibition.py::test_spec007_ex_its_own_queue_and_who_may_enter_it`<br>`frontend/e2e/spec007-ex-exhibition.spec.ts › el estudiante ve la exhibición abierta, entra a su cola y sabe que no cuenta para el ELO` |
+| FR-083 | EX | `tests/integration/test_spec007_ex_exhibition.py::test_spec007_ex_two_institutions_meet_and_no_rating_moves`<br>`frontend/e2e/spec007-ex-exhibition.spec.ts › el estudiante ve la exhibición abierta, entra a su cola y sabe que no cuenta para el ELO` |
+| FR-084 | EX | `tests/integration/test_spec007_ex_exhibition.py::test_spec007_ex_its_own_queue_and_who_may_enter_it`<br>`tests/unit/domain/test_spec007_exhibition.py::test_spec007_ex_its_own_queue_and_its_length` |

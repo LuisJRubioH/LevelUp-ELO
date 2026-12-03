@@ -29,6 +29,19 @@ interface ExamItem {
   image_url?: string;
 }
 
+/** Spec 006 FR-061: an open question as the student sees it — its statement and kind, never an
+ * accepted answer or a reference solution; on a resume, whether its photo is in. */
+interface OpenQuestion {
+  id: number;
+  statement: string;
+  kind: "short" | "procedure";
+  has_photo?: boolean;
+  /** Spec 006 CO: the code the student writes on the sheet, and nothing else. */
+  code?: string | null;
+}
+
+const SHORT_MAX = 200;
+
 interface ExamResult {
   item_id: string;
   /** Spec 006 FR-024: false for an item removed from the bank after the start. */
@@ -58,6 +71,10 @@ interface ExamDraft {
   startedAt: number; // ms epoch al recibir items del backend
   timeLimitSeconds: number; // tiempo total inicial
   savedAt: number;
+  // Spec 006 FR-062: the open questions and what was typed; absent in older drafts.
+  openQuestions?: OpenQuestion[];
+  openAnswers?: Record<string, string>;
+  photos?: Record<string, boolean>;
 }
 
 function readDraft(): ExamDraft | null {
@@ -105,6 +122,102 @@ function formatTime(seconds: number) {
   const m = Math.floor(seconds / 60);
   const s = seconds % 60;
   return `${m}:${s.toString().padStart(2, "0")}`;
+}
+
+// ── Intentos de una prueba (spec 006 IN) ──────────────────────────────────────
+
+/** «Simulacro», «2 intentos restantes» or nothing for a test taken once. */
+function attemptsNote(
+  tpl: { max_attempts?: number; attempts_left?: number | null; practice?: boolean },
+  t: (key: string, options?: Record<string, unknown>) => string,
+): string {
+  if (tpl.practice) return t("exam.practiceTest");
+  if ((tpl.max_attempts ?? 1) <= 1) return "";
+  if (tpl.attempts_left === null || tpl.attempts_left === undefined) return t("exam.attemptsUnlimited");
+  return t("exam.attemptsLeft", { count: tpl.attempts_left });
+}
+
+// ── Preguntas abiertas ya calificadas (spec 006 FR-066) ───────────────────────
+
+/** The student's own open answers: the grade that counts and, for each grade a teacher set by
+ *  hand, when and why — never who. */
+function OpenReview() {
+  const { t } = useTranslation();
+  const { data: templates = [] } = useQuery({
+    queryKey: ["exam-open-results"],
+    queryFn: () => studentApi.examOpenResults(),
+  });
+  if (!Array.isArray(templates) || templates.length === 0) return null;
+  return (
+    <section aria-label={t("exam.openReviewTitle")} className="mb-6">
+      <h2 className="text-xs text-slate-400 mb-1">{t("exam.openReviewTitle")}</h2>
+      <p className="text-[11px] text-slate-500 mb-2">{t("exam.openReviewIntro")}</p>
+      <div className="space-y-3">
+        {templates.map((tpl) => (
+          <article
+            key={tpl.template_id}
+            className="rounded-lg border border-slate-700 bg-slate-800/60 px-3 py-2"
+          >
+            <h3 className="text-sm font-medium text-slate-200 mb-1.5">{tpl.title}</h3>
+            <ol className="space-y-2">
+              {tpl.questions.map((q) => {
+                const grade =
+                  q.status === "pending"
+                    ? t("exam.openPending")
+                    : q.kind === "short"
+                      ? q.points
+                        ? t("exam.openRight")
+                        : t("exam.openWrong")
+                      : t("exam.openPoints", { points: q.points, max: q.max });
+                return (
+                  <li key={q.position} className="text-xs text-slate-300">
+                    <div className="flex justify-between gap-2">
+                      <span className="text-slate-500">
+                        {q.position + 1}.{" "}
+                        {q.kind === "short" ? t("exam.openKindShort") : t("exam.openKindProcedure")}
+                      </span>
+                      <span
+                        className={
+                          q.status === "pending" ? "text-amber-300" : "text-slate-100 font-medium"
+                        }
+                      >
+                        {grade}
+                      </span>
+                    </div>
+                    <div className="text-slate-400 mt-0.5">
+                      <MathText text={q.statement} />
+                    </div>
+                    {q.kind === "short" ? (
+                      <p className="text-slate-400">
+                        {t("exam.openYourAnswer", { text: q.answer_text || t("exam.openBlank") })}
+                      </p>
+                    ) : (
+                      !q.has_photo && <p className="text-slate-500">{t("exam.openNoPhoto")}</p>
+                    )}
+                    {q.changes.length > 0 && (
+                      <div className="mt-1 border-l-2 border-amber-500/50 pl-2">
+                        <p className="text-amber-200">{t("exam.openManual")}</p>
+                        <ul>
+                          {q.changes.map((c, i) => (
+                            <li key={i} className="text-slate-400">
+                              {t("exam.openChange", {
+                                date: String(c.changed_at).slice(0, 16).replace("T", " "),
+                                reason: c.reason,
+                              })}
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    )}
+                  </li>
+                );
+              })}
+            </ol>
+          </article>
+        ))}
+      </div>
+    </section>
+  );
 }
 
 // ── Pantalla de configuración ─────────────────────────────────────────────────
@@ -227,6 +340,7 @@ function ExamSetup({
                   <span className="font-medium">{a.title}</span>
                   <span className="block text-[11px] text-slate-500">
                     {a.course_name} · {a.time_limit_min} {t("exam.minutes")}
+                    {attemptsNote(a, t) && <> · {attemptsNote(a, t)}</>}
                   </span>
                 </button>
               </li>
@@ -234,6 +348,8 @@ function ExamSetup({
           </ul>
         </section>
       )}
+
+      <OpenReview />
 
       <div className="space-y-5">
         {/* Selector de curso */}
@@ -323,6 +439,7 @@ function ExamSetup({
                 {templates.map((tpl) => (
                   <option key={tpl.id} value={tpl.id}>
                     {tpl.title} · {tpl.n_questions} · {tpl.time_limit_min} {t("exam.minutes")}
+                    {attemptsNote(tpl, t) ? ` · ${attemptsNote(tpl, t)}` : ""}
                   </option>
                 ))}
               </select>
@@ -484,6 +601,21 @@ export function Exam() {
   const [templateId, setTemplateId] = useState<number | null>(null);
   const [submitError, setSubmitError] = useState<string | null>(null);
   const [submitAttempt, setSubmitAttempt] = useState(0);
+  // Spec 006 FR-025: the server resumed a session already begun, maybe on another device.
+  const [resumed, setResumed] = useState(false);
+  // Spec 006 FR-061, FR-062: the template's open questions and the typed answers.
+  const [openQuestions, setOpenQuestions] = useState<OpenQuestion[]>([]);
+  const [openAnswers, setOpenAnswers] = useState<Record<string, string>>({});
+  const [openPending, setOpenPending] = useState(0);
+  // Spec 006 FR-063: the procedures whose photo is in, and the one uploading now.
+  const [photos, setPhotos] = useState<Record<string, boolean>>({});
+  const [uploading, setUploading] = useState<number | null>(null);
+  const [photoError, setPhotoError] = useState<string | null>(null);
+  const [openResults, setOpenResults] = useState<{ question_id: number; correct: boolean }[]>([]);
+  // Spec 006 GU: whether the last mark reached the server ("saved"), is on its way, or stayed on
+  // this device only ("offline"); the draft keeps it either way.
+  const [saveState, setSaveState] = useState<"idle" | "saving" | "saved" | "offline">("idle");
+  const textTimers = useRef<Record<string, ReturnType<typeof setTimeout>>>({});
 
   const itemStartTime = useRef<number>(Date.now());
   const itemTimes = useRef<Record<string, number>>({});
@@ -505,6 +637,13 @@ export function Exam() {
       itemTimes.current = {};
       setSubmitError(null);
       setSubmitAttempt(0);
+      setResumed(false);
+      setSaveState("idle");
+      setOpenQuestions([]);
+      setOpenAnswers({});
+      setOpenPending(0);
+      setPhotos({});
+      setOpenResults([]);
       setPhase("loading");
     },
     [],
@@ -519,6 +658,9 @@ export function Exam() {
     setTemplateId(draft.templateId);
     setItems(draft.items);
     setAnswers(draft.answers);
+    setOpenQuestions(draft.openQuestions ?? []);
+    setOpenAnswers(draft.openAnswers ?? {});
+    setPhotos(draft.photos ?? {});
     itemTimes.current = { ...draft.itemTimes };
     startedAtRef.current = draft.startedAt;
     timeLimitSecondsRef.current = draft.timeLimitSeconds;
@@ -545,6 +687,10 @@ export function Exam() {
         n_questions: number;
         time_limit_seconds: number;
         course_id: string;
+        resumed?: boolean;
+        open_questions?: OpenQuestion[];
+        saved_answers?: Record<string, string>;
+        saved_open_answers?: Record<string, string>;
       }>("/api/student/exam/start", {
         course_id: courseId,
         n_questions: nQuestions,
@@ -552,6 +698,25 @@ export function Exam() {
         template_id: templateId ?? undefined,
       })
       .then((data) => {
+        if (data.resumed) {
+          // The answers chosen on this device before it left come back; on another device the
+          // student starts the same items with the time left (spec 006 FR-025).
+          // Spec 006 GU (FR-080): what the server saved comes back on any device; what this
+          // device still holds for the same session is newer and wins.
+          const draft = readDraft();
+          const local = draft && draft.sessionId === data.session_id ? draft : null;
+          setAnswers({ ...(data.saved_answers ?? {}), ...(local?.answers ?? {}) });
+          setOpenAnswers({ ...(data.saved_open_answers ?? {}), ...(local?.openAnswers ?? {}) });
+          if (local) itemTimes.current = { ...local.itemTimes };
+        }
+        setOpenQuestions(data.open_questions ?? []);
+        // The server knows which photos are in, whatever device sent them (FR-061).
+        setPhotos(
+          Object.fromEntries(
+            (data.open_questions ?? []).filter((q) => q.has_photo).map((q) => [String(q.id), true]),
+          ),
+        );
+        setResumed(Boolean(data.resumed));
         setSessionId(data.session_id);
         setItems(data.items);
         setTimeLeft(data.time_limit_seconds);
@@ -560,8 +725,11 @@ export function Exam() {
         timeLimitSecondsRef.current = data.time_limit_seconds;
         setPhase("answering");
       })
-      .catch(() => {
-        setError(t("exam.errorStart"));
+      .catch((err: unknown) => {
+        // A 409 says why the exam cannot start: already submitted, or its time ran out (FR-026).
+        setError(
+          err instanceof ApiError && err.status === 409 ? err.detail : t("exam.errorStart"),
+        );
         setPhase("error");
       });
   }, [phase, courseId, nQuestions, timeLimitMin, templateId, t]);
@@ -582,11 +750,17 @@ export function Exam() {
       startedAt: startedAtRef.current,
       timeLimitSeconds: timeLimitSecondsRef.current,
       savedAt: Date.now(),
+      openQuestions,
+      openAnswers,
+      photos,
     });
   }, [
     phase,
     items,
     answers,
+    openQuestions,
+    openAnswers,
+    photos,
     currentIdx,
     sessionId,
     courseId,
@@ -620,6 +794,10 @@ export function Exam() {
         selected_option: answers[item.id] ?? "",
         time_taken: itemTimes.current[item.id] ?? 0,
       })),
+      // Only short answers are typed; a procedure travels as its photo (FR-062, FR-063).
+      open_answers: openQuestions
+        .filter((q) => q.kind === "short")
+        .map((q) => ({ question_id: q.id, text: openAnswers[q.id] ?? "" })),
     };
 
     // Reintentos con backoff: 0s, 3s, 8s. Cada api.post ya añade su propio retry
@@ -639,6 +817,8 @@ export function Exam() {
           total_questions: number;
           score_pct: number;
           global_elo_after: number | null;
+          open_pending?: number;
+          open_results?: { question_id: number; correct: boolean }[];
         }>("/api/student/exam/submit", payload);
 
         setResults(res.results);
@@ -648,6 +828,8 @@ export function Exam() {
           pct: res.score_pct,
           eloAfter: res.global_elo_after,
         });
+        setOpenPending(res.open_pending ?? 0);
+        setOpenResults(res.open_results ?? []);
         clearDraft();
         setSubmitAttempt(0);
         setPhase("results");
@@ -668,7 +850,7 @@ export function Exam() {
     setSubmitError(refused ? (lastError as ApiError).detail : t("exam.submitErrorDetail"));
     setSubmitAttempt(0);
     setPhase("answering");
-  }, [items, currentIdx, answers, sessionId, courseId, courseName, templateId, t]);
+  }, [items, currentIdx, answers, openQuestions, openAnswers, sessionId, courseId, courseName, templateId, t]);
 
   // Mantener ref estable para el timer
   useEffect(() => {
@@ -713,14 +895,59 @@ export function Exam() {
     [currentIdx, items]
   );
 
+  // Spec 006 GU (FR-078): each mark leaves for the server at once; a failure leaves it in the
+  // draft on this device, and the submission carries every answer anyway.
+  const persist = (request: Promise<unknown>) => {
+    setSaveState("saving");
+    request.then(
+      () => setSaveState("saved"),
+      () => setSaveState("offline"),
+    );
+  };
+
   const selectAnswer = (itemId: string, option: string) => {
     setAnswers((prev) => ({ ...prev, [itemId]: option }));
+    if (sessionId) persist(studentApi.saveExamAnswer(sessionId, itemId, option));
+  };
+
+  // Spec 006 GU (FR-079): the short answer is saved once the student stops typing for a moment.
+  const typeShortAnswer = (questionId: number, text: string) => {
+    setOpenAnswers((prev) => ({ ...prev, [questionId]: text }));
+    if (!sessionId) return;
+    clearTimeout(textTimers.current[questionId]);
+    textTimers.current[questionId] = setTimeout(
+      () => persist(studentApi.saveExamOpenAnswer(sessionId, questionId, text)),
+      700,
+    );
   };
 
   // ── Derivados ──────────────────────────────────────────────────────────────
 
   const currentItem = items[currentIdx];
-  const answeredCount = Object.keys(answers).length;
+  const totalQuestions = items.length + openQuestions.length;
+  const openIdx = currentIdx - items.length;
+  const currentOpen = openIdx >= 0 ? openQuestions[openIdx] : undefined;
+  const isAnswered = (q: OpenQuestion) =>
+    q.kind === "procedure" ? Boolean(photos[q.id]) : Boolean((openAnswers[q.id] ?? "").trim());
+  const openAnswered = openQuestions.filter(isAnswered).length;
+
+  const uploadPhoto = async (q: OpenQuestion, file: File) => {
+    setUploading(q.id);
+    setPhotoError(null);
+    const form = new FormData();
+    form.append("session_id", sessionId);
+    form.append("question_id", String(q.id));
+    form.append("file", file);
+    try {
+      await api.postForm("/api/student/exam/open-photo", form);
+      setPhotos((prev) => ({ ...prev, [q.id]: true }));
+    } catch (err) {
+      setPhotoError(err instanceof ApiError ? err.detail : t("exam.photoError"));
+    } finally {
+      setUploading(null);
+    }
+  };
+  const answeredCount = Object.keys(answers).length + openAnswered;
   const timerColor =
     timeLeft < 60
       ? "text-red-400"
@@ -796,6 +1023,19 @@ export function Exam() {
             </div>
           </div>
           <p className="text-xs text-slate-500 mt-4">{t("exam.autoGraded")}</p>
+          {openResults.length > 0 && (
+            <p className="text-xs text-slate-400 mt-1">
+              {t("exam.shortResults", {
+                right: openResults.filter((r) => r.correct).length,
+                total: openResults.length,
+              })}
+            </p>
+          )}
+          {openPending > 0 && (
+            <p className="text-xs text-sky-300 mt-1" role="status">
+              {t("exam.openPendingNote", { count: openPending })}
+            </p>
+          )}
           <p className="text-xs text-amber-400 mt-1">{t("exam.examNoEloNote")}</p>
         </div>
 
@@ -931,6 +1171,34 @@ export function Exam() {
         </div>
       )}
 
+      {resumed && (
+        <div
+          role="status"
+          className="px-4 md:px-6 py-2 border-b border-sky-700/50 bg-sky-900/30 text-xs text-sky-200 shrink-0"
+        >
+          {t("exam.resumedNotice")}
+        </div>
+      )}
+
+      {saveState !== "idle" && (
+        <div
+          role="status"
+          aria-live="polite"
+          className={[
+            "px-4 md:px-6 py-1 text-[11px] shrink-0 text-right",
+            saveState === "offline" ? "text-amber-300" : "text-slate-500",
+          ].join(" ")}
+        >
+          {t(
+            saveState === "saved"
+              ? "exam.savedOnServer"
+              : saveState === "saving"
+                ? "exam.savingAnswer"
+                : "exam.savedOnDevice",
+          )}
+        </div>
+      )}
+
       {/* Header con timer */}
       <div className="flex items-center justify-between px-4 md:px-6 py-3 border-b border-slate-700 bg-slate-800/80 backdrop-blur-sm shrink-0">
         <div className="min-w-0">
@@ -952,7 +1220,7 @@ export function Exam() {
 
         <div className="text-right">
           <p className="text-[10px] text-slate-500">
-            {t("exam.answeredOfTotal", { answered: answeredCount, total: items.length })}
+            {t("exam.answeredOfTotal", { answered: answeredCount, total: totalQuestions })}
           </p>
         </div>
       </div>
@@ -988,6 +1256,30 @@ export function Exam() {
               </button>
             );
           })}
+          {openQuestions.map((q, n) => {
+            const idx = items.length + n;
+            const active = idx === currentIdx;
+            const answered = isAnswered(q);
+            return (
+              <button
+                key={`open-${q.id}`}
+                onClick={() => goToQuestion(idx)}
+                aria-label={t("exam.openAria", { n: n + 1 })}
+                aria-current={active ? "true" : undefined}
+                className={[
+                  "w-full h-8 rounded text-xs font-bold transition-all border border-dashed",
+                  active
+                    ? "bg-violet-600 text-white border-violet-400 ring-2 ring-violet-400"
+                    : answered
+                    ? "bg-amber-500 text-slate-900 border-amber-400 hover:bg-amber-400"
+                    : "bg-slate-700 text-slate-300 border-slate-500 hover:bg-slate-600",
+                ].join(" ")}
+              >
+                {t("exam.openShort")}
+                {n + 1}
+              </button>
+            );
+          })}
         </div>
 
         {/* Modal de confirmación */}
@@ -999,13 +1291,13 @@ export function Exam() {
                 <p>
                   {t("exam.confirmAnsweredPrefix")}{" "}
                   <span className="text-emerald-400 font-semibold">{answeredCount}</span>{" "}
-                  {t("exam.confirmAnsweredSuffix", { total: items.length })}
+                  {t("exam.confirmAnsweredSuffix", { total: totalQuestions })}
                 </p>
-                {answeredCount < items.length && (
+                {answeredCount < totalQuestions && (
                   <p className="text-amber-400">
                     {t("exam.confirmUnanswered", {
-                      count: items.length - answeredCount,
-                      plural: items.length - answeredCount !== 1 ? "s" : "",
+                      count: totalQuestions - answeredCount,
+                      plural: totalQuestions - answeredCount !== 1 ? "s" : "",
                     })}
                   </p>
                 )}
@@ -1031,10 +1323,12 @@ export function Exam() {
 
         {/* Pregunta actual */}
         <div className="flex-1 overflow-y-auto p-4 md:p-6">
-          {currentItem && (
+          {(currentItem || currentOpen) && (
             <div className="max-w-2xl mx-auto">
+              {currentItem ? (
+              <>
               <p className="text-[10px] text-slate-500 mb-3 uppercase tracking-wide">
-                {t("exam.questionLabel", { n: currentIdx + 1, total: items.length })}
+                {t("exam.questionLabel", { n: currentIdx + 1, total: totalQuestions })}
               </p>
 
               <div className="sp-card mb-5">
@@ -1064,6 +1358,85 @@ export function Exam() {
                   );
                 })}
               </div>
+              </>
+              ) : currentOpen ? (
+                <>
+                  <p className="text-[10px] text-slate-500 mb-3 uppercase tracking-wide">
+                    {t("exam.openLabel", { n: openIdx + 1, total: openQuestions.length })}
+                  </p>
+                  <div className="sp-card mb-4">
+                    <p className="leading-relaxed text-[15px]" style={{ color: "var(--text)" }}>
+                      <MathText text={currentOpen.statement} />
+                    </p>
+                  </div>
+                  {currentOpen.kind === "short" ? (
+                    <>
+                      <label htmlFor={`open-${currentOpen.id}`} className="block text-xs text-slate-400 mb-2">
+                        {t("exam.shortHint")}
+                      </label>
+                      <input
+                        id={`open-${currentOpen.id}`}
+                        type="text"
+                        inputMode="text"
+                        autoComplete="off"
+                        value={openAnswers[currentOpen.id] ?? ""}
+                        maxLength={SHORT_MAX}
+                        onChange={(e) => typeShortAnswer(currentOpen.id, e.target.value)}
+                        placeholder={t("exam.shortPlaceholder")}
+                        className="w-full rounded-xl border border-slate-600 bg-slate-800/60 text-slate-200 text-base px-4 py-3 focus:border-violet-500 focus:outline-none"
+                      />
+                    </>
+                  ) : (
+                    <>
+                      {currentOpen.code && (
+                        <div className="mb-3 rounded-xl border border-amber-500/40 bg-amber-500/10 px-4 py-3 text-center">
+                          <p className="text-[11px] text-amber-200">{t("exam.sheetCodeLabel")}</p>
+                          <p
+                            className="font-mono text-2xl tracking-widest text-amber-100"
+                            aria-label={t("exam.sheetCodeAria", { code: currentOpen.code })}
+                          >
+                            {currentOpen.code}
+                          </p>
+                        </div>
+                      )}
+                      <p className="text-xs text-slate-400 mb-3">{t("exam.photoHint")}</p>
+                      <label
+                        htmlFor={`photo-${currentOpen.id}`}
+                        className="flex items-center justify-center gap-2 w-full rounded-xl border-2 border-dashed border-slate-500 hover:border-violet-500 bg-slate-800/40 text-slate-200 text-sm px-4 py-5 cursor-pointer"
+                      >
+                        {uploading === currentOpen.id
+                          ? t("exam.photoUploading")
+                          : photos[currentOpen.id]
+                            ? t("exam.photoReplace")
+                            : t("exam.photoTake")}
+                      </label>
+                      <input
+                        id={`photo-${currentOpen.id}`}
+                        type="file"
+                        accept="image/jpeg,image/png,image/webp"
+                        capture="environment"
+                        className="sr-only"
+                        disabled={uploading !== null}
+                        onChange={(e) => {
+                          const file = e.target.files?.[0];
+                          if (file) void uploadPhoto(currentOpen, file);
+                          e.target.value = "";
+                        }}
+                      />
+                      {photos[currentOpen.id] && uploading !== currentOpen.id && (
+                        <p className="text-xs text-emerald-400 mt-2" role="status">
+                          {t("exam.photoDone")}
+                        </p>
+                      )}
+                      {photoError && (
+                        <p className="text-xs text-red-400 mt-2" role="alert">
+                          {photoError}
+                        </p>
+                      )}
+                    </>
+                  )}
+                </>
+              ) : null}
 
               {/* Navegación + finalizar */}
               <div className="mt-6 space-y-3">
@@ -1076,7 +1449,7 @@ export function Exam() {
                       {t("exam.previous")}
                     </button>
                   )}
-                  {currentIdx < items.length - 1 && (
+                  {currentIdx < totalQuestions - 1 && (
                     <button
                       onClick={() => goToQuestion(currentIdx + 1)}
                       className="ml-auto bg-slate-700 hover:bg-slate-600 text-slate-300 px-4 py-2 rounded-lg text-sm transition-colors"
@@ -1088,7 +1461,7 @@ export function Exam() {
 
                 <div className="flex items-center justify-between pt-3 border-t border-slate-700">
                   <span className="text-xs text-slate-500">
-                    {t("exam.answeredOfTotal", { answered: answeredCount, total: items.length })}
+                    {t("exam.answeredOfTotal", { answered: answeredCount, total: totalQuestions })}
                   </span>
                   <button
                     onClick={() => setShowConfirm(true)}

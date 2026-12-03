@@ -15,17 +15,32 @@ Endpoints del panel del docente:
 """
 
 import io
+import re
 from datetime import datetime, timezone
 from typing import Literal
 
 from fastapi import APIRouter, Body, Depends, HTTPException, Query, Request, Response, status
+from pydantic import BaseModel, Field
 from fastapi.responses import StreamingResponse
 
 from api.ai_target import TIMED_OUT, UNAVAILABLE, ai_target
-from api.dependencies import CurrentUser, RepoDep, require_role
+from api.dependencies import CurrentUser, RepoDep, refuse_observer, require_role
+from api.exam_attempts import graded, graded_attempts
+from api.classification import template_classification
+from api.exam_record import FORMATS as RECORD_FORMATS
+from api.exam_record import build_record, record_file
+from api.exam_record import filename as record_filename
+from api.exam_submission import finish_ran_out
+from api.final_board import awards_board, live_board
+from src.domain.exams.board import CRITERIA as BOARD_CRITERIA
+from api.institution_report import FORMATS as REPORT_FORMATS
+from api.institution_report import institution_report, institutions_of, report_file
+from src.domain.identity import comparable_key
+from src.domain.pvp.exhibition import valid_minutes as valid_exhibition_minutes
 from api.schemas.student import LeagueStatsResponse
 from api.schemas.teacher import (
     ApproveTeacherRequest,
+    OpenGradeRequest,
     ChangeGroupRequest,
     CreateGroupRequest,
     CreateInvitationsRequest,
@@ -51,9 +66,22 @@ from api.schemas.teacher import (
 )
 from src.application.services.study_report_service import StudyReportService
 from src.application.services.teacher_service import TeacherService
+from src.domain.exams.open_answers import (
+    PROCEDURE,
+    SHORT,
+    answer_code,
+    current_grade,
+    open_summary,
+    points,
+    same_photo,
+    valid_grade,
+    valid_reason,
+)
+from src.domain.exams.attempts import rules_or_default
+from src.domain.exams.draw import valid_draw
 from src.domain.exams.results import template_results
 from src.domain.invitations import format_token
-from src.domain.learning.prealgebra import PREALGEBRA_COURSE_ID, path_record
+from src.domain.learning.prealgebra import lesson_course, path_record
 from src.domain.procedures import ReviewRoundSuperseded
 from api.config import settings
 from api.rate_limit import limiter
@@ -61,7 +89,8 @@ from api.rate_limit import limiter
 router = APIRouter(
     prefix="/teacher",
     tags=["teacher"],
-    dependencies=[require_role("teacher")],  # spec 006 FR-042
+    # Spec 006 FR-042; OB (FR-085): a read-only account is refused too.
+    dependencies=[require_role("teacher"), refuse_observer],
 )
 
 
@@ -410,15 +439,16 @@ def student_path(student_id: int, course_id: str, user: CurrentUser, repo: RepoD
     """Spec 003 L4 (FR-042): the student's learning path — state, every answer in order and the
     post-diagnostic outcomes. Right or wrong and the tag; never the chosen value (N11)."""
     _require_teacher_student(repo, student_id, user)
-    if course_id != PREALGEBRA_COURSE_ID:
+    store = lesson_course(course_id)  # spec 003 OL (FR-066): an olympiad course shares it
+    if store is None:
         raise HTTPException(status_code=404, detail="Este curso no tiene ruta de aprendizaje")
     return {
         "student_id": student_id,
         "course_id": course_id,
         "nodes": path_record(
-            repo.get_lesson_states(student_id, course_id),
-            repo.get_lesson_answers(student_id, course_id),
-            repo.get_lesson_outcomes(student_id, course_id),
+            repo.get_lesson_states(student_id, store),
+            repo.get_lesson_answers(student_id, store),
+            repo.get_lesson_outcomes(student_id, store),
         ),
     }
 
@@ -589,7 +619,7 @@ def export_csv(user: CurrentUser, repo: RepoDep):
 
 @router.get("/export/xlsx")
 def export_xlsx(user: CurrentUser, repo: RepoDep):
-    """Exporta los datos de los estudiantes como Excel con 5 hojas."""
+    """Exporta los datos de los estudiantes como Excel con 6 hojas."""
     try:
         import openpyxl
     except ImportError:
@@ -597,6 +627,7 @@ def export_xlsx(user: CurrentUser, repo: RepoDep):
             status_code=status.HTTP_500_INTERNAL_SERVER_ERROR,
             detail="openpyxl no instalado en el servidor.",
         )
+    finish_ran_out(repo)  # spec 006 GS (FR-089): attempts that ran out, graded first
 
     wb = openpyxl.Workbook()
     wb.remove(wb.active)
@@ -609,6 +640,8 @@ def export_xlsx(user: CurrentUser, repo: RepoDep):
         "KatIA": repo.export_teacher_katia_summary(user["user_id"]),
         # Spec 007 FR-070 (O-S4): the League's answers per student, topic and item.
         "Liga": StudyReportService(repo).teacher_league_export(user["user_id"]),
+        # Spec 006 FR-067: every open answer with its grade and whether and why it was set by hand.
+        "Abiertas": _open_export_rows(repo, user["user_id"]),
     }
 
     for sheet_name, rows in datasets.items():
@@ -637,6 +670,10 @@ _LOCKED = (
     "Ya hay estudiantes que empezaron este examen: sus preguntas no cambian. "
     "Duplica la plantilla para cambiarlas."
 )
+_RULES_LOCKED = (
+    "Ya hay estudiantes que empezaron este examen: sus intentos, el peso de las abiertas y si es "
+    "simulacro no cambian. Duplica la plantilla para cambiarlos."
+)
 
 
 def _template_to_response(t: dict, repo=None) -> ExamTemplateResponse:
@@ -653,7 +690,76 @@ def _template_to_response(t: dict, repo=None) -> ExamTemplateResponse:
         created_at=t["created_at"],
         assigned=bool(repo and repo.list_assignments_for_template(t["id"])),
         locked=bool(repo and repo.template_has_sessions(t["id"])),
+        open_questions=(repo.get_template_open_questions(t["id"]) if repo else []),
+        **_rules_out(repo, t["id"]),
     )
+
+
+# Spec 006 IN, SO: what a started template keeps; CL: what changes at any time.
+_ATTEMPT_RULES = ("max_attempts", "practice", "open_weight", "draw_count")
+_CLASSIFICATION_RULES = ("quota", "tie_rule", "previous_template_id")
+
+
+def _rules_out(repo, template_id: int) -> dict:
+    """Spec 006 IN, SO, CL: the template's attempts, practice mark, open weight, draw and how its
+    classification is settled."""
+    rules = rules_or_default(repo.get_template_rules(template_id) if repo else None)
+    return {k: rules[k] for k in _ATTEMPT_RULES + _CLASSIFICATION_RULES}
+
+
+def _store_rules(repo, template_id: int, rules: dict) -> None:
+    repo.set_template_rules(
+        template_id, **{k: rules[k] for k in _ATTEMPT_RULES + _CLASSIFICATION_RULES}
+    )
+
+
+_BAD_PREVIOUS = "La fase anterior debe ser otra plantilla tuya, sin formar un ciclo."
+
+
+def _check_previous(repo, user: dict, template_id: int | None, previous_id: int | None) -> None:
+    """Spec 006 CL (FR-096): the previous phase is another of the teacher's templates, and
+    following the phases back never comes round to this one."""
+    if previous_id is None:
+        return
+    seen = {template_id}
+    current = previous_id
+    for _ in range(20):
+        if current is None:
+            return
+        if current in seen:
+            raise HTTPException(status_code=422, detail=_BAD_PREVIOUS)
+        template = repo.get_exam_template(current)
+        if not template or template["teacher_id"] != user["user_id"]:
+            raise HTTPException(status_code=422, detail=_BAD_PREVIOUS)
+        seen.add(current)
+        current = rules_or_default(repo.get_template_rules(current))["previous_template_id"]
+    raise HTTPException(status_code=422, detail=_BAD_PREVIOUS)
+
+
+_DRAW_TOO_LARGE = "No se pueden sortear más preguntas de las que tiene la plantilla."
+
+
+def _open_questions(questions) -> list[dict]:
+    """Spec 006 FR-060: the stored form of a template's open questions, in the teacher's order:
+    a short answer keeps its accepted answers, a procedure its reference solution."""
+    return [
+        {
+            "kind": q.kind,
+            "statement": q.statement,
+            "accepted_answers": (
+                [a.strip() for a in q.accepted_answers if a.strip()] if q.kind == "short" else []
+            ),
+            "reference_solution": q.reference_solution if q.kind == "procedure" else "",
+        }
+        for q in questions
+    ]
+
+
+def _same_open_questions(stored: list[dict], given: list[dict]) -> bool:
+    def key(q):
+        return (q["kind"], q["statement"], list(q["accepted_answers"]), q["reference_solution"])
+
+    return [key(q) for q in stored] == [key(q) for q in given]
 
 
 @router.get("/exam-templates", response_model=list[ExamTemplateResponse])
@@ -682,7 +788,8 @@ def create_exam_template(body: ExamTemplateCreateRequest, user: CurrentUser, rep
     if len(body.item_ids) != len(set(body.item_ids)):
         raise HTTPException(status_code=400, detail="La plantilla contiene items duplicados.")
     # Validar que todos los item_ids existan en el curso indicado
-    bank_items = repo.get_items_from_db(course_id=body.course_id)
+    # Spec 008 FR-035: a template may hold items reserved for templates.
+    bank_items = repo.get_items_from_db(course_id=body.course_id, include_reserved=True)
     valid_ids = {it["id"] for it in bank_items}
     invalid = [i for i in body.item_ids if i not in valid_ids]
     if invalid:
@@ -690,6 +797,9 @@ def create_exam_template(body: ExamTemplateCreateRequest, user: CurrentUser, rep
             status_code=status.HTTP_400_BAD_REQUEST,
             detail=f"Items no encontrados en el curso: {invalid[:5]}",
         )
+    if not valid_draw(body.draw_count, len(body.item_ids)):
+        raise HTTPException(status_code=422, detail=_DRAW_TOO_LARGE)
+    _check_previous(repo, user, None, body.previous_template_id)
     template_id = repo.create_exam_template(
         teacher_id=user["user_id"],
         course_id=body.course_id,
@@ -697,8 +807,12 @@ def create_exam_template(body: ExamTemplateCreateRequest, user: CurrentUser, rep
         time_limit_min=body.time_limit_min,
         item_ids=body.item_ids,
     )
+    if body.open_questions:
+        repo.set_template_open_questions(template_id, _open_questions(body.open_questions))
+    # Spec 006 IN (FR-068, FR-071, FR-072), SO (FR-074), CL (FR-096).
+    _store_rules(repo, template_id, body.model_dump())
     created = repo.get_exam_template(template_id)
-    return _template_to_response(created)
+    return _template_to_response(created, repo)
 
 
 @router.patch("/exam-templates/{template_id}", response_model=ExamTemplateResponse)
@@ -719,7 +833,9 @@ def update_exam_template(
             raise HTTPException(status_code=status.HTTP_409_CONFLICT, detail=_LOCKED)
         if len(body.item_ids) != len(set(body.item_ids)):
             raise HTTPException(status_code=400, detail="La plantilla contiene items duplicados.")
-        bank_items = repo.get_items_from_db(course_id=template["course_id"])
+        bank_items = repo.get_items_from_db(
+            course_id=template["course_id"], include_reserved=True
+        )
         valid_ids = {it["id"] for it in bank_items}
         invalid = [i for i in body.item_ids if i not in valid_ids]
         if invalid:
@@ -727,12 +843,53 @@ def update_exam_template(
                 status_code=status.HTTP_400_BAD_REQUEST,
                 detail=f"Items no encontrados en el curso: {invalid[:5]}",
             )
+    open_questions = None
+    if body.open_questions is not None:
+        # Spec 006 FR-060: a started template keeps its open questions, like its items (FR-031).
+        open_questions = _open_questions(body.open_questions)
+        stored = repo.get_template_open_questions(template_id)
+        if not _same_open_questions(stored, open_questions) and repo.template_has_sessions(
+            template_id
+        ):
+            raise HTTPException(status_code=status.HTTP_409_CONFLICT, detail=_LOCKED)
+    # Spec 006 IN: a started template keeps its attempts, practice mark and weight (FR-031).
+    stored_rules = rules_or_default(repo.get_template_rules(template_id))
+    new_rules = {
+        **stored_rules,
+        **{
+            k: v
+            for k, v in (
+                ("max_attempts", body.max_attempts),
+                ("practice", body.practice),
+                ("open_weight", body.open_weight),
+                ("draw_count", body.draw_count),
+                ("quota", body.quota),
+                ("tie_rule", body.tie_rule),
+            )
+            if v is not None
+        },
+    }
+    if "previous_template_id" in body.model_fields_set:
+        new_rules["previous_template_id"] = body.previous_template_id
+        _check_previous(repo, user, template_id, body.previous_template_id)
+    item_count = len(body.item_ids if body.item_ids is not None else template["item_ids"])
+    if not valid_draw(new_rules["draw_count"], item_count):
+        raise HTTPException(status_code=422, detail=_DRAW_TOO_LARGE)
+    # CL (FR-096): how the classification is settled changes at any time.
+    if any(new_rules[k] != stored_rules[k] for k in _ATTEMPT_RULES) and repo.template_has_sessions(
+        template_id
+    ):
+        raise HTTPException(status_code=status.HTTP_409_CONFLICT, detail=_RULES_LOCKED)
     repo.update_exam_template(
         template_id,
         title=body.title,
         time_limit_min=body.time_limit_min,
         item_ids=body.item_ids,
     )
+    if open_questions is not None:
+        repo.set_template_open_questions(template_id, open_questions)
+    if new_rules != stored_rules:
+        _store_rules(repo, template_id, new_rules)
     return _template_to_response(repo.get_exam_template(template_id), repo)
 
 
@@ -751,6 +908,12 @@ def duplicate_exam_template(template_id: int, user: CurrentUser, repo: RepoDep):
         time_limit_min=template["time_limit_min"],
         item_ids=template["item_ids"],
     )
+    # Spec 006 FR-060: a duplicate carries the open questions.
+    questions = repo.get_template_open_questions(template_id)
+    if questions:
+        repo.set_template_open_questions(copy_id, questions)
+    # Spec 006 IN: and its rules.
+    _store_rules(repo, copy_id, rules_or_default(repo.get_template_rules(template_id)))
     return _template_to_response(repo.get_exam_template(copy_id), repo)
 
 
@@ -895,9 +1058,297 @@ def exam_template_results(template_id: int, user: CurrentUser, repo: RepoDep):
     students = {
         s["user_id"]: s["name"] for s in repo.get_teacher_dashboard_stats(template["teacher_id"])
     }
-    analysis = template_results(repo.get_exam_template_responses(template_id), students)
+    # Spec 006 FR-067: each attempt's open answers — short ones on submission, procedures once a
+    # teacher decided them. IN (FR-070, FR-072): every submitted attempt's grade, weighted as the
+    # template says; the one that counts per student — the first with one attempt, else the best.
+    state = graded_attempts(repo, template_id, students)
+    rows, by_session = state["rows"], state["by_session"]
+    attempts, counted = state["attempts"], state["counted"]
+    analysis = template_results(
+        rows, students, counted={u: a["session_id"] for u, a in counted.items()}
+    )
     analysis["title"] = template["title"]
+    analysis.update(_rules_out(repo, template_id))
+    for student in analysis.get("students", []):
+        attempt = counted[student["user_id"]]
+        student["open"] = open_summary(by_session.get(attempt["attempt_id"], []))
+        student["grade"] = attempt["grade"]
+        student["grade_pending"] = attempt["pending"]
+        student["attempts"] = len(attempts[student["user_id"]])
     return analysis
+
+
+@router.get("/exam-templates/{template_id}/classification")
+def exam_template_classification(template_id: int, user: CurrentUser, repo: RepoDep):
+    """Spec 006 CL (FR-092 … FR-097): the template's classification per institution and grade, on
+    the attempt that counts, with its quota, tie rule and tie-breaks; a block stays provisional
+    while a grade in it is pending; a practice test has none."""
+    template = _ensure_owns_template(repo, template_id, user)
+    return template_classification(repo, template)
+
+
+@router.get("/exam-templates/{template_id}/record")
+def exam_template_record(template_id: int, user: CurrentUser, repo: RepoDep, format: str = "pdf"):
+    """Spec 006 AC (FR-099 … FR-101): the template's record — a printable PDF with room for the
+    signatures, or an Excel sheet — with the students' display names, never an identification;
+    marked as a draft while a block is provisional."""
+    template = _ensure_owns_template(repo, template_id, user)
+    return _record_response(repo, template, format, with_identifications=False)
+
+
+def _board_templates(repo, user: dict, templates: str) -> list[dict]:
+    """Spec 006 TB (FR-111): the final's tests named in `templates` (ids, comma-separated) —
+    1 to 12 of the teacher's own, else 400/404."""
+    try:
+        ids = list(dict.fromkeys(int(t) for t in templates.split(",") if t.strip()))
+    except ValueError:
+        raise HTTPException(status_code=400, detail="Pruebas inválidas.")
+    if not 1 <= len(ids) <= 12:
+        raise HTTPException(status_code=400, detail="Elige de 1 a 12 pruebas para el tablero.")
+    return [_ensure_owns_template(repo, template_id, user) for template_id in ids]
+
+
+@router.get("/board/live")
+def final_board_live(user: CurrentUser, repo: RepoDep, templates: str = Query(...)):
+    """Spec 006 TB (FR-107, FR-108): the final's board while the finalists answer — by
+    institution, each finalist by code, with the multiple choice right so far and each test's
+    weights; no name, no grade of school, no open result."""
+    return live_board(repo, _board_templates(repo, user, templates))
+
+
+@router.get("/board/awards")
+def final_board_awards(
+    user: CurrentUser,
+    repo: RepoDep,
+    templates: str = Query(...),
+    criterion: str = "percentage",
+):
+    """Spec 006 TB (FR-109 … FR-111): the first three of each test and the main prize by the
+    chosen criterion (`percentage`, option A; `standardized`, option B) — only once every grade is
+    decided; before that, how many are pending and no name."""
+    if criterion not in BOARD_CRITERIA:
+        raise HTTPException(status_code=400, detail="Criterio: percentage o standardized.")
+    return awards_board(repo, _board_templates(repo, user, templates), criterion)
+
+
+class ExhibitionRequest(BaseModel):
+    """Spec 007 EX (FR-080): a subject, how long it stays open, a name for the screen."""
+
+    course_id: str = Field(..., min_length=1)
+    minutes: int = Field(default=120)
+    title: str = Field(default="Exhibición de la Liga", max_length=120)
+
+
+@router.post("/league/exhibitions", status_code=status.HTTP_201_CREATED)
+def open_exhibition(body: ExhibitionRequest, user: CurrentUser, repo: RepoDep):
+    """Spec 007 EX (FR-080): opens an exhibition of a subject of one of the teacher's groups for
+    10 to 480 minutes; one open per subject at a time (409)."""
+    if not valid_exhibition_minutes(body.minutes):
+        raise HTTPException(status_code=422, detail="La exhibición dura de 10 a 480 minutos.")
+    courses = {g.get("course_id") for g in repo.get_groups_by_teacher(user["user_id"])}
+    if body.course_id not in courses:
+        raise HTTPException(status_code=403, detail="Ninguno de tus grupos es de esa materia.")
+    if repo.get_open_pvp_exhibition(body.course_id) is not None:
+        raise HTTPException(
+            status_code=status.HTTP_409_CONFLICT,
+            detail="Ya hay una exhibición abierta en esa materia.",
+        )
+    title = " ".join(body.title.split()) or "Exhibición de la Liga"
+    return repo.create_pvp_exhibition(body.course_id, user["user_id"], title, body.minutes)
+
+
+@router.get("/league/exhibitions")
+def list_exhibitions(user: CurrentUser, repo: RepoDep):
+    """Spec 007 EX (FR-080): the teacher's exhibitions, the latest first, each saying if open."""
+    return {"exhibitions": repo.list_pvp_exhibitions(user["user_id"])}
+
+
+@router.delete("/league/exhibitions/{exhibition_id}", status_code=status.HTTP_204_NO_CONTENT)
+def close_exhibition(exhibition_id: int, user: CurrentUser, repo: RepoDep):
+    """Spec 007 EX (FR-080): ends the teacher's open exhibition now; matches already playing
+    finish as they are."""
+    if not repo.close_pvp_exhibition(exhibition_id, user["user_id"]):
+        raise HTTPException(status_code=404, detail="No tienes esa exhibición abierta.")
+    return Response(status_code=status.HTTP_204_NO_CONTENT)
+
+
+@router.get("/institutions")
+def teacher_institutions(user: CurrentUser, repo: RepoDep):
+    """Spec 006 IF (FR-106): the institutions of the teacher's groups, to pick a report."""
+    return {"institutions": institutions_of(repo, user["user_id"])}
+
+
+@router.get("/institution-report")
+def teacher_institution_report(
+    user: CurrentUser,
+    repo: RepoDep,
+    institution: str = Query(..., min_length=1),
+    format: str = "json",
+):
+    """Spec 006 IF (FR-103 … FR-106): an institution's report on the teacher's tests and groups —
+    on screen, as a PDF or as an Excel sheet."""
+    if format not in REPORT_FORMATS:
+        raise HTTPException(status_code=400, detail="Formato: json, pdf o xlsx.")
+    if comparable_key(institution) not in {
+        comparable_key(i) for i in institutions_of(repo, user["user_id"])
+    }:
+        raise HTTPException(status_code=404, detail="Ninguno de tus grupos es de esa institución.")
+    data = institution_report(repo, institution, teacher_id=user["user_id"])
+    if format == "json":
+        return data
+    content, media_type = report_file(data, format)
+    name = re.sub(r"[^a-z0-9]+", "-", institution.lower()).strip("-") or "institucion"
+    return Response(
+        content=content,
+        media_type=media_type,
+        headers={"Content-Disposition": f'attachment; filename="informe-{name}.{format}"'},
+    )
+
+
+def _record_response(repo, template: dict, fmt: str, with_identifications: bool) -> Response:
+    if fmt not in RECORD_FORMATS:
+        raise HTTPException(status_code=400, detail="Formato: pdf o xlsx.")
+    content, media_type = record_file(build_record(repo, template, with_identifications), fmt)
+    return Response(
+        content=content,
+        media_type=media_type,
+        headers={
+            "Content-Disposition": f'attachment; filename="{record_filename(template, fmt)}"'
+        },
+    )
+
+
+# ── Spec 006 AB3: the teacher decides, on record (FR-065 … FR-067) ─────────────────
+
+
+_graded = graded  # an open answer with the grade that counts now (FR-067)
+
+
+@router.get("/exam-templates/{template_id}/open-answers")
+def list_open_answers(template_id: int, user: CurrentUser, repo: RepoDep):
+    """FR-065: the template's open answers by code, never by name — a procedure with its photo
+    and the AI's proposal, a short answer with what was typed and its automatic grade — each with
+    the record of its manual grades."""
+    _ensure_owns_template(repo, template_id, user)
+    finish_ran_out(repo, template_id=template_id)  # spec 006 GS (FR-089)
+    answers = [_graded(a) for a in repo.list_template_open_answers(template_id)]
+    changes: dict[int, list[dict]] = {}
+    for change in repo.list_open_grade_changes([a["id"] for a in answers]):
+        changes.setdefault(change["answer_id"], []).append(
+            {
+                "changed_at": change["changed_at"],
+                "grade_before": change["grade_before"],
+                "grade_after": change["grade_after"],
+                "reason": change["reason"],
+            }
+        )
+    answers.sort(key=lambda a: (a["position"], a["id"]))
+    # Spec 006 CO (FR-083): a photo whose fingerprint another answer of the template shares.
+    shared = same_photo(answers)
+    return [
+        {
+            "id": a["id"],
+            "code": answer_code(a["id"]),
+            "question_id": a["question_id"],
+            "position": a["position"],
+            "kind": a["kind"],
+            "statement": a["statement"],
+            "accepted_answers": a["accepted_answers"] if a["kind"] == SHORT else [],
+            "reference_solution": a["reference_solution"] if a["kind"] == PROCEDURE else "",
+            "answer_text": a["answer_text"] if a["kind"] == SHORT else "",
+            "has_photo": a["has_photo"],
+            "same_photo_as": [answer_code(i) for i in shared.get(a["id"], [])],
+            "auto_correct": a["auto_correct"],
+            "ai_status": a["ai_status"],
+            "ai_levels": a["ai_levels"],
+            "ai_feedback": a["ai_feedback"],
+            "grade": a["grade"],
+            "manual": a["manual"],
+            "changes": changes.get(a["id"], []),
+        }
+        for a in answers
+    ]
+
+
+def _owned_answer(repo, answer_id: int, user: dict) -> dict:
+    """FR-065: an open answer of one of this teacher's templates; 404 for anything else, so an
+    answer of another teacher's template is not told apart from one that does not exist."""
+    answer = repo.get_open_answer(answer_id)
+    template = repo.get_exam_template(answer["template_id"]) if answer else None
+    if not answer or not template or template["teacher_id"] != user["user_id"]:
+        raise HTTPException(status_code=404, detail="Respuesta no encontrada.")
+    return answer
+
+
+@router.get("/open-answers/{answer_id}/photo")
+def open_answer_photo(answer_id: int, user: CurrentUser, repo: RepoDep):
+    """FR-065: a procedure's photo, served as bytes from the private store (R9)."""
+    _owned_answer(repo, answer_id, user)
+    photo = repo.get_open_answer_photo(answer_id)
+    if not photo:
+        raise HTTPException(status_code=404, detail="Esta respuesta no tiene foto.")
+    data, mime = photo
+    return Response(content=data, media_type=mime, headers={"Cache-Control": "private, no-store"})
+
+
+@router.put("/open-answers/{answer_id}/grade")
+def grade_open_answer(answer_id: int, body: OpenGradeRequest, user: CurrentUser, repo: RepoDep):
+    """FR-066: the teacher's grade, with its reason, recorded with who, when, before and after."""
+    answer = _owned_answer(repo, answer_id, user)
+    if not valid_grade(answer["kind"], body.grade):
+        raise HTTPException(
+            status_code=status.HTTP_422_UNPROCESSABLE_ENTITY,
+            detail=(
+                "La calificación de una respuesta corta es correcta o incorrecta."
+                if answer["kind"] == SHORT
+                else "Cada criterio de la rúbrica va de 0 a 3."
+            ),
+        )
+    if not valid_reason(body.reason):
+        raise HTTPException(
+            status_code=status.HTTP_422_UNPROCESSABLE_ENTITY,
+            detail="Escribe el motivo de la calificación (entre 5 y 500 caracteres).",
+        )
+    before = current_grade(
+        answer["kind"], answer["auto_correct"], answer["ai_status"], answer["teacher_grade"]
+    )
+    repo.grade_open_answer(answer_id, user["user_id"], before, body.grade, body.reason.strip())
+    return {"id": answer_id, "code": answer_code(answer_id), "grade": body.grade, "manual": True}
+
+
+def _open_export_rows(repo, teacher_id: int) -> list[dict]:
+    """FR-067: every open answer of this teacher's templates with its grade and its record, for
+    the workbook's «Abiertas» sheet (the institution's report reads it)."""
+    names = {s["user_id"]: s["name"] for s in repo.get_teacher_dashboard_stats(teacher_id)}
+    rows = []
+    for template in repo.list_exam_templates(teacher_id=teacher_id, include_archived=True):
+        answers = [_graded(a) for a in repo.list_template_open_answers(template["id"])]
+        shared = same_photo(answers)
+        last: dict[int, dict] = {}
+        for change in repo.list_open_grade_changes([a["id"] for a in answers]):
+            last[change["answer_id"]] = change
+        for a in answers:
+            got = points(a["kind"], a["grade"])
+            change = last.get(a["id"])
+            rows.append(
+                {
+                    "plantilla": template["title"],
+                    "estudiante": names.get(a["user_id"], ""),
+                    "codigo": answer_code(a["id"]),
+                    "tipo": "respuesta corta" if a["kind"] == SHORT else "procedimiento",
+                    "pregunta": a["statement"],
+                    "respuesta": a["answer_text"] if a["kind"] == SHORT else (
+                        "foto" if a["has_photo"] else "sin foto"
+                    ),
+                    "calificacion": f"{got[0]}/{got[1]}" if got else "pendiente",
+                    "a_mano": "sí" if a["manual"] else "no",
+                    "motivo": change["reason"] if change else "",
+                    "fecha_cambio": change["changed_at"] if change else "",
+                    # Spec 006 CO (FR-084): the same photo sent in another answer of the template.
+                    "misma_foto_que": ", ".join(answer_code(i) for i in shared.get(a["id"], [])),
+                }
+            )
+    return rows
 
 
 @router.get("/courses")
@@ -921,7 +1372,8 @@ def list_items_catalog(
     course_id: str,
 ):
     """Catálogo de items de un curso — para que el docente arme exámenes."""
-    items = repo.get_items_from_db(course_id=course_id)
+    # Spec 008 FR-035: the catalogue a template is built from includes the reserved items.
+    items = repo.get_items_from_db(course_id=course_id, include_reserved=True)
     items.sort(key=lambda it: it["difficulty"])
     return [
         ItemCatalogEntry(

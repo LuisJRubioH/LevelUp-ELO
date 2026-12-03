@@ -246,6 +246,11 @@ class ExamTemplateSummary(BaseModel):
     time_limit_min: int
     created_at: str
     window_ends_at: str | None = None  # si la asignación tiene ends_at, lo expone
+    # Spec 006 IN (FR-069, FR-071): the attempts the template allows (0 = unlimited), how many
+    # the student still has (None = unlimited) and whether it is a practice test.
+    max_attempts: int = 1
+    attempts_left: int | None = 1
+    practice: bool = False
 
 
 class PendingExam(BaseModel):
@@ -256,6 +261,24 @@ class PendingExam(BaseModel):
     course_id: str
     course_name: str
     time_limit_min: int
+    # Spec 006 IN (FR-069, FR-071): the attempts the template allows (0 = unlimited), how many
+    # the student still has (None = unlimited) and whether it is a practice test.
+    max_attempts: int = 1
+    attempts_left: int | None = 1
+    practice: bool = False
+
+
+class ExamOpenQuestion(BaseModel):
+    """Spec 006 FR-061: what a student sees of an open question — its statement and kind, never
+    an accepted answer or a reference solution; on a resume, whether its photo is in."""
+
+    id: int
+    statement: str
+    kind: str
+    has_photo: bool = False
+    # Spec 006 CO (FR-082): a procedure's answer code, the only thing the student writes on the
+    # sheet they photograph; None for a short answer.
+    code: str | None = None
 
 
 class ExamStartResponse(BaseModel):
@@ -264,12 +287,42 @@ class ExamStartResponse(BaseModel):
     n_questions: int
     time_limit_seconds: int
     course_id: str
+    # Spec 006 FR-025: true when the start resumed a session the student had already begun.
+    resumed: bool = False
+    open_questions: list[ExamOpenQuestion] = []
+    # Spec 006 GU (FR-080): on a resume, the answers the server saved as they were marked — the
+    # option per item and the text per short open question (keyed by its id).
+    saved_answers: dict[str, str] = {}
+    saved_open_answers: dict[str, str] = {}
+
+
+class ExamSavedAnswerRequest(BaseModel):
+    """Spec 006 GU (FR-078): the option a student just marked for an item, or None to clear it."""
+
+    session_id: str = Field(..., min_length=1, max_length=64)
+    item_id: str = Field(..., min_length=1, max_length=200)
+    selected_option: str | None = Field(default=None, max_length=4000)
+
+
+class ExamSavedOpenRequest(BaseModel):
+    """Spec 006 GU (FR-079): the text typed so far for a short open question."""
+
+    session_id: str = Field(..., min_length=1, max_length=64)
+    question_id: int
+    text: str = Field(default="", max_length=200)
 
 
 class ExamAnswerItem(BaseModel):
     item_id: str
     selected_option: str
     time_taken: float | None = None
+
+
+class ExamOpenAnswer(BaseModel):
+    """Spec 006 FR-062: a typed short answer; empty when none was typed."""
+
+    question_id: int
+    text: str = Field(default="", max_length=200)
 
 
 class ExamSubmitRequest(BaseModel):
@@ -281,6 +334,7 @@ class ExamSubmitRequest(BaseModel):
     template_id: int | None = Field(
         default=None, description="Plantilla del docente (para análisis de resultados)"
     )
+    open_answers: list[ExamOpenAnswer] = Field(default_factory=list, max_length=6)
 
 
 class ExamSubmitResponse(BaseModel):
@@ -289,6 +343,17 @@ class ExamSubmitResponse(BaseModel):
     total_questions: int
     score_pct: float
     global_elo_after: float | None  # overall rating at submission; None while pending
+    # Spec 006 FR-062: the short answers graded on submission (right or wrong, never the accepted
+    # answers), and the procedure answers awaiting review (a teacher decides them, FR-065).
+    open_results: list[dict] = []
+    open_pending: int = 0
+
+
+class ExamOpenPhotoResponse(BaseModel):
+    """Spec 006 FR-063: the procedure question whose photo was kept."""
+
+    question_id: int
+    has_photo: bool = True
 
 
 # ── Examen diagnóstico (inicio de materia) ────────────────────────────────────

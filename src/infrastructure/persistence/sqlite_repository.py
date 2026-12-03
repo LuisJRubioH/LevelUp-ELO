@@ -1208,6 +1208,188 @@ class SQLiteRepository:
         self._add_item_subtopics(cursor)
         self._create_student_imports(cursor)
         self._add_item_life(cursor)
+        self._add_item_reserved(cursor)
+        self._create_exam_open_questions(cursor)
+        self._add_exam_attempts(cursor)
+        self._add_exam_saved_answers(cursor)
+        self._add_observer_accounts(cursor)
+        self._add_exam_classification(cursor)
+        self._add_exam_ran_out(cursor)
+        self._create_pvp_exhibitions(cursor)
+
+    def _create_pvp_exhibitions(self, cursor):
+        """Spec 007 EX (FR-080 … FR-084): a subject's League exhibition, opened by a teacher
+        until `ends_at` — while open, its queue pairs students of any institution, unrated."""
+        cursor.execute(
+            """
+            CREATE TABLE IF NOT EXISTS pvp_exhibitions (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                course_id TEXT NOT NULL,
+                teacher_id INTEGER NOT NULL,
+                title TEXT NOT NULL,
+                starts_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+                ends_at TIMESTAMP NOT NULL,
+                created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+            )
+            """
+        )
+        cursor.execute(
+            "CREATE INDEX IF NOT EXISTS idx_pvp_exhibitions_course"
+            " ON pvp_exhibitions(course_id, ends_at)"
+        )
+
+    def _add_exam_ran_out(self, cursor):
+        """Spec 006 AC (FR-100): whether a submission was sent by the time running out (GS), kept
+        with the submission for the records — the session it came from is swept after a day."""
+        self._add_column_if_not_exists(
+            cursor, "exam_sessions", "ran_out", "INTEGER NOT NULL DEFAULT 0"
+        )
+
+    def _add_exam_classification(self, cursor):
+        """Spec 006 CL (FR-092 … FR-097): how a template's classification is settled — how many
+        of each institution and grade go on (0 = a ranking only), how a tie at the cut is settled
+        (`all`: every tied student goes on; `break`: the tie-breaks), and the previous phase's
+        template, whose classified students alone take this one."""
+        self._add_column_if_not_exists(
+            cursor, "exam_template_rules", "quota", "INTEGER NOT NULL DEFAULT 0"
+        )
+        self._add_column_if_not_exists(
+            cursor, "exam_template_rules", "tie_rule", "TEXT NOT NULL DEFAULT 'all'"
+        )
+        self._add_column_if_not_exists(
+            cursor, "exam_template_rules", "previous_template_id", "INTEGER"
+        )
+
+    def _add_observer_accounts(self, cursor):
+        """Spec 006 OB (FR-085 … FR-088): a read-only account — a teacher account marked with the
+        institution whose students it observes (NULL: an ordinary teacher). A new role would
+        change the CHECK on `users.role`, which is not additive (R8)."""
+        self._add_column_if_not_exists(cursor, "users", "observer_institution", "TEXT")
+
+    def _add_exam_saved_answers(self, cursor):
+        """Spec 006 GU (FR-078 … FR-081): every answer a student marks in an exam session, saved
+        as they mark it — the option per item and the text per short open question — so a resume on
+        any device gets them back and the final's board can read them."""
+        cursor.execute(
+            """
+            CREATE TABLE IF NOT EXISTS exam_saved_answers (
+                session_id TEXT NOT NULL,
+                item_id TEXT NOT NULL,
+                selected_option TEXT NOT NULL,
+                saved_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+                PRIMARY KEY (session_id, item_id)
+            )
+            """
+        )
+        cursor.execute(
+            """
+            CREATE TABLE IF NOT EXISTS exam_saved_open_texts (
+                session_id TEXT NOT NULL,
+                question_id INTEGER NOT NULL,
+                answer_text TEXT NOT NULL,
+                saved_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+                PRIMARY KEY (session_id, question_id)
+            )
+            """
+        )
+
+    def _add_exam_attempts(self, cursor):
+        """Spec 006 IN (FR-068 … FR-073): a template's rules — how many attempts it allows (0 =
+        unlimited), whether it is a practice test that never counts, how much its open questions
+        weigh in an attempt's grade (0–100 %) and how many items each attempt draws (0 = all). A
+        template with no row keeps the defaults: one attempt, not practice, no weight, all items."""
+        cursor.execute(
+            """
+            CREATE TABLE IF NOT EXISTS exam_template_rules (
+                template_id INTEGER PRIMARY KEY,
+                max_attempts INTEGER NOT NULL DEFAULT 1,
+                practice INTEGER NOT NULL DEFAULT 0,
+                open_weight INTEGER NOT NULL DEFAULT 0,
+                draw_count INTEGER NOT NULL DEFAULT 0
+            )
+            """
+        )
+        # The session the student opened, beside the submission it became: an attempt's open
+        # answers are keyed by the former, its responses by the latter (NULL before IN).
+        self._add_column_if_not_exists(cursor, "exam_sessions", "active_session_id", "TEXT")
+        # Spec 006 SO: the open questions a session drew (JSON ids; NULL = all of the template's).
+        self._add_column_if_not_exists(cursor, "active_exam_sessions", "open_question_ids", "TEXT")
+
+    def _create_exam_open_questions(self, cursor):
+        """Spec 006 AB (FR-060 … FR-067): a template's open questions of two kinds — a short answer
+        with its accepted answers, a procedure with its reference solution — each answer with its
+        automatic grade or its photo (R9) and the AI's proposal, the teacher's decision beside it,
+        and the record of every manual grade."""
+        cursor.execute(
+            """
+            CREATE TABLE IF NOT EXISTS exam_open_questions (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                template_id INTEGER NOT NULL,
+                position INTEGER NOT NULL,
+                kind TEXT NOT NULL DEFAULT 'procedure',
+                statement TEXT NOT NULL,
+                accepted_answers TEXT NOT NULL DEFAULT '[]',
+                reference_solution TEXT NOT NULL DEFAULT '',
+                created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+            )
+            """
+        )
+        cursor.execute(
+            "CREATE INDEX IF NOT EXISTS idx_exam_open_questions_template "
+            "ON exam_open_questions(template_id)"
+        )
+        cursor.execute(
+            """
+            CREATE TABLE IF NOT EXISTS exam_open_answers (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                session_id TEXT NOT NULL,
+                template_id INTEGER NOT NULL,
+                question_id INTEGER NOT NULL,
+                user_id INTEGER NOT NULL,
+                answer_text TEXT NOT NULL DEFAULT '',
+                auto_correct INTEGER,
+                mime_type TEXT,
+                file_hash TEXT,
+                storage_url TEXT,
+                image_data BLOB,
+                submitted_at TIMESTAMP,
+                ai_status TEXT NOT NULL DEFAULT 'pending',
+                ai_levels TEXT,
+                ai_feedback TEXT,
+                ai_at TIMESTAMP,
+                teacher_levels TEXT,
+                verified_by INTEGER,
+                verified_at TIMESTAMP,
+                UNIQUE (session_id, question_id)
+            )
+            """
+        )
+        cursor.execute(
+            "CREATE INDEX IF NOT EXISTS idx_exam_open_answers_template "
+            "ON exam_open_answers(template_id)"
+        )
+        cursor.execute(
+            """
+            CREATE TABLE IF NOT EXISTS exam_open_grade_changes (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                answer_id INTEGER NOT NULL,
+                changed_by INTEGER NOT NULL,
+                changed_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+                grade_before TEXT,
+                grade_after TEXT NOT NULL,
+                reason TEXT NOT NULL
+            )
+            """
+        )
+        cursor.execute(
+            "CREATE INDEX IF NOT EXISTS idx_exam_open_grade_changes_answer "
+            "ON exam_open_grade_changes(answer_id)"
+        )
+
+    def _add_item_reserved(self, cursor):
+        """Spec 008 R (FR-035): when an item was reserved for templates (NULL = served
+        everywhere); a reserved item reaches students only through a teacher's template."""
+        self._add_column_if_not_exists(cursor, "items", "reserved_at", "TIMESTAMP")
 
     def _add_item_life(self, cursor):
         """Spec 008 L (FR-030 … FR-032): when an item left circulation (NULL = served), the bank
@@ -1878,7 +2060,8 @@ class SQLiteRepository:
         cursor = conn.cursor()
         cursor.execute(
             "SELECT id, username, role, group_id, education_level, current_elo, active, approved, "
-            "security_version, must_change_password, display_name, access_until "
+            "security_version, must_change_password, display_name, access_until, "
+            "observer_institution "
             "FROM users WHERE id = ?",
             (user_id,),
         )
@@ -1899,6 +2082,7 @@ class SQLiteRepository:
             "must_change_password": bool(row[9]),
             "display_name": row[10],
             "access_until": row[11] or None,
+            "observer_institution": row[12],
         }
 
     def login_user(self, username, password):
@@ -3170,7 +3354,7 @@ class SQLiteRepository:
             cursor = conn.execute(
                 """
                 SELECT u.id, u.username, u.display_name, u.role, u.education_level, u.approved, u.active,
-                       u.must_change_password, u.access_until,
+                       u.must_change_password, u.access_until, u.observer_institution,
                        u.created_at, g.name AS group_name, si.identification
                 FROM users u
                 LEFT JOIN groups g ON u.group_id = g.id
@@ -3267,9 +3451,14 @@ class SQLiteRepository:
         finally:
             conn.close()
 
-    def create_teacher_account(self, admin_id, username, temporary_password, email=None):
+    def create_teacher_account(
+        self, admin_id, username, temporary_password, email=None, observer_institution=None
+    ):
         """FR-031: an approved teacher with a temporary password to change at first access,
-        recorded with who created it. Returns (ok, message, user_id)."""
+        recorded with who created it. Spec 006 OB (FR-085): with `observer_institution`, a
+        read-only account of that institution, recorded as `observer_created` with the
+        institution. Returns (ok, message, user_id)."""
+        observer = (observer_institution or "").strip() or None
         if email is not None:
             email = email.strip() or None
         if email is not None:
@@ -3285,18 +3474,24 @@ class SQLiteRepository:
                 return False, "Solo un administrador puede crear docentes.", None
             cursor.execute(
                 "INSERT INTO users (username, password_hash, role, approved, active,"
-                " rating_deviation, email, must_change_password, created_by)"
-                " VALUES (?, ?, 'teacher', 1, 1, 350.0, ?, 1, ?)",
-                (username, password_hash, email, admin_id),
+                " rating_deviation, email, must_change_password, created_by,"
+                " observer_institution)"
+                " VALUES (?, ?, 'teacher', 1, 1, 350.0, ?, 1, ?, ?)",
+                (username, password_hash, email, admin_id, observer),
             )
             user_id = cursor.lastrowid
             cursor.execute(
-                "INSERT INTO audit_account_events (actor_id, user_id, action)"
-                " VALUES (?, ?, 'teacher_created')",
-                (admin_id, user_id),
+                "INSERT INTO audit_account_events (actor_id, user_id, action, detail)"
+                " VALUES (?, ?, ?, ?)",
+                (
+                    admin_id,
+                    user_id,
+                    "observer_created" if observer else "teacher_created",
+                    json.dumps({"institution": observer}) if observer else None,
+                ),
             )
             conn.commit()
-            return True, "Docente creado.", int(user_id)
+            return True, "Observador creado." if observer else "Docente creado.", int(user_id)
         except sqlite3.IntegrityError:
             conn.rollback()
             return False, "El nombre de usuario ya existe.", None
@@ -4051,7 +4246,7 @@ class SQLiteRepository:
                 return False, "Solo un administrador crea grupos para un docente.", None
             cursor.execute(
                 "SELECT 1 FROM users WHERE id = ? AND role = 'teacher' AND approved = 1"
-                " AND active = 1",
+                " AND active = 1 AND observer_institution IS NULL",
                 (teacher_id,),
             )
             if cursor.fetchone() is None:
@@ -5227,19 +5422,22 @@ class SQLiteRepository:
                 # Sincronizar cada ítem vinculándolo al curso
                 for item in items_list:
                     cursor.execute(
-                        "SELECT difficulty, bank_difficulty, retired_at FROM items WHERE id = ?",
+                        "SELECT difficulty, bank_difficulty, retired_at, reserved_at"
+                        " FROM items WHERE id = ?",
                         (item["id"],),
                     )
                     found = cursor.fetchone()
                     retired = item.get("retired") is True  # spec 008 FR-030, FR-033
+                    reserved = item.get("reserved") is True  # spec 008 FR-035
                     if not found:
                         # A new id: the bank value is its difficulty and the value last synced;
                         # one that arrives retired is inserted retired (O-IL13).
                         cursor.execute(
                             """
                             INSERT INTO items
-                                (id, topic, content, options, correct_option, difficulty, rating_deviation, course_id, image_url, tags, block, subtopic, bank_difficulty, retired_at)
+                                (id, topic, content, options, correct_option, difficulty, rating_deviation, course_id, image_url, tags, block, subtopic, bank_difficulty, retired_at, reserved_at)
                             VALUES (?, ?, ?, ?, ?, ?, 350.0, ?, ?, ?, ?, ?, ?,
+                                    CASE WHEN ? THEN CURRENT_TIMESTAMP END,
                                     CASE WHEN ? THEN CURRENT_TIMESTAMP END)
                         """,
                             (
@@ -5256,6 +5454,7 @@ class SQLiteRepository:
                                 item.get("subtopic"),
                                 item["difficulty"],
                                 1 if retired else 0,
+                                1 if reserved else 0,
                             ),
                         )
                     else:
@@ -5286,6 +5485,13 @@ class SQLiteRepository:
                                 "UPDATE items SET retired_at = "
                                 "CASE WHEN ? THEN CURRENT_TIMESTAMP END WHERE id = ?",
                                 (1 if retired else 0, item["id"]),
+                            )
+                        # Spec 008 R: the same for the template-only mark (FR-035).
+                        if reserved != (found[3] is not None):
+                            cursor.execute(
+                                "UPDATE items SET reserved_at = "
+                                "CASE WHEN ? THEN CURRENT_TIMESTAMP END WHERE id = ?",
+                                (1 if reserved else 0, item["id"]),
                             )
                         # A bank value edited since the last sync wins; an untouched one keeps
                         # the calibration (FR-031, O-IL6, O-IL8); the RD is not touched (O-IL11).
@@ -5547,11 +5753,14 @@ class SQLiteRepository:
     # ─── Gestión de ÍTEMS (ELO Dinámico) ────────────────────────────────────────
 
     @_read_only
-    def get_items_from_db(self, topic=None, course_id=None, block=None):
+    def get_items_from_db(self, topic=None, course_id=None, block=None, include_reserved=False):
         """Obtiene ítems desde la base de datos.
         Prioridad de filtro: course_id [+ block] > topic > sin filtro.
         Only items in circulation: every serving path reads here, so a retired item is never
-        served (spec 008 FR-030, O-IL1); history reads use get_item_by_id and joins."""
+        served (spec 008 FR-030, O-IL1); history reads use get_item_by_id and joins. A reserved
+        item is left out too unless `include_reserved` — only a teacher's template asks for it
+        (spec 008 FR-035)."""
+        open_only = "" if include_reserved else " AND reserved_at IS NULL"
         conn = self.get_connection()
         cursor = conn.cursor()
         import json
@@ -5559,25 +5768,25 @@ class SQLiteRepository:
         if course_id and block:
             cursor.execute(
                 "SELECT id, topic, content, options, correct_option, difficulty, rating_deviation, image_url, tags FROM items WHERE course_id = ? AND block = ?"
-                " AND retired_at IS NULL",
+                " AND retired_at IS NULL" + open_only,
                 (course_id, block),
             )
         elif course_id:
             cursor.execute(
                 "SELECT id, topic, content, options, correct_option, difficulty, rating_deviation, image_url, tags FROM items WHERE course_id = ?"
-                " AND retired_at IS NULL",
+                " AND retired_at IS NULL" + open_only,
                 (course_id,),
             )
         elif topic and topic != "Todos":
             cursor.execute(
                 "SELECT id, topic, content, options, correct_option, difficulty, rating_deviation, image_url, tags FROM items WHERE topic = ?"
-                " AND retired_at IS NULL",
+                " AND retired_at IS NULL" + open_only,
                 (topic,),
             )
         else:
             cursor.execute(
                 "SELECT id, topic, content, options, correct_option, difficulty, rating_deviation, image_url, tags FROM items"
-                " WHERE retired_at IS NULL"
+                " WHERE retired_at IS NULL" + open_only
             )
 
         rows = cursor.fetchall()
@@ -5606,7 +5815,7 @@ class SQLiteRepository:
         cursor = conn.cursor()
         cursor.execute(
             "SELECT block, COUNT(*) FROM items WHERE course_id = ? AND block != ''"
-            " AND retired_at IS NULL GROUP BY block ORDER BY block ASC",
+            " AND retired_at IS NULL AND reserved_at IS NULL GROUP BY block ORDER BY block ASC",
             (course_id,),
         )
         rows = cursor.fetchall()
@@ -6963,13 +7172,23 @@ class SQLiteRepository:
         template_id: int | None,
         item_ids: list[str],
         expires_at: str,
+        open_question_ids: list[int] | None = None,
     ) -> None:
         conn = self.get_connection()
         conn.execute(
             """INSERT INTO active_exam_sessions
-               (id, user_id, course_id, exam_template_id, item_ids, expires_at)
-               VALUES (?, ?, ?, ?, ?, ?)""",
-            (session_id, user_id, course_id, template_id, json.dumps(item_ids), expires_at),
+               (id, user_id, course_id, exam_template_id, item_ids, expires_at,
+                open_question_ids)
+               VALUES (?, ?, ?, ?, ?, ?, ?)""",
+            (
+                session_id,
+                user_id,
+                course_id,
+                template_id,
+                json.dumps(item_ids),
+                expires_at,
+                None if open_question_ids is None else json.dumps(open_question_ids),
+            ),
         )
         conn.commit()
         conn.close()
@@ -6986,14 +7205,124 @@ class SQLiteRepository:
         finally:
             conn.close()
 
+    def set_template_rules(
+        self,
+        template_id: int,
+        max_attempts: int,
+        practice: bool,
+        open_weight: int,
+        draw_count: int,
+        quota: int = 0,
+        tie_rule: str = "all",
+        previous_template_id: int | None = None,
+    ) -> None:
+        """Spec 006 IN (FR-068, FR-071, FR-072): stores a template's rules, replacing any; CL
+        (FR-096): with how its classification is settled."""
+        conn = self.get_connection()
+        try:
+            conn.execute(
+                "INSERT INTO exam_template_rules (template_id, max_attempts, practice, open_weight,"
+                " draw_count, quota, tie_rule, previous_template_id)"
+                " VALUES (?, ?, ?, ?, ?, ?, ?, ?) ON CONFLICT(template_id) DO UPDATE SET"
+                " max_attempts = excluded.max_attempts, practice = excluded.practice,"
+                " open_weight = excluded.open_weight, draw_count = excluded.draw_count,"
+                " quota = excluded.quota, tie_rule = excluded.tie_rule,"
+                " previous_template_id = excluded.previous_template_id",
+                (
+                    template_id,
+                    max_attempts,
+                    1 if practice else 0,
+                    open_weight,
+                    draw_count,
+                    quota,
+                    tie_rule,
+                    previous_template_id,
+                ),
+            )
+            conn.commit()
+        finally:
+            conn.close()
+
+    def get_template_rules(self, template_id: int) -> dict | None:
+        """Spec 006 IN: a template's stored rules, or None when it never set them."""
+        conn = self.get_connection()
+        try:
+            r = conn.execute(
+                "SELECT max_attempts, practice, open_weight, draw_count, quota, tie_rule,"
+                " previous_template_id FROM exam_template_rules WHERE template_id = ?",
+                (template_id,),
+            ).fetchone()
+        finally:
+            conn.close()
+        if r is None:
+            return None
+        return {
+            "max_attempts": r[0],
+            "practice": bool(r[1]),
+            "open_weight": r[2],
+            "draw_count": r[3],
+            "quota": r[4],
+            "tie_rule": r[5],
+            "previous_template_id": r[6],
+        }
+
+    def list_template_seen(self, user_id: int, template_id: int) -> dict:
+        """Spec 006 SO (FR-076): what a student has already been given of a template — the items
+        and open questions of their sessions, and of their submissions."""
+        conn = self.get_connection()
+        try:
+            sessions = conn.execute(
+                "SELECT item_ids, open_question_ids FROM active_exam_sessions"
+                " WHERE user_id = ? AND exam_template_id = ?",
+                (user_id, template_id),
+            ).fetchall()
+            answered = conn.execute(
+                "SELECT DISTINCT item_id FROM exam_responses WHERE user_id = ? AND template_id = ?",
+                (user_id, template_id),
+            ).fetchall()
+            opened = conn.execute(
+                "SELECT DISTINCT question_id FROM exam_open_answers"
+                " WHERE user_id = ? AND template_id = ?",
+                (user_id, template_id),
+            ).fetchall()
+        finally:
+            conn.close()
+        items = {r[0] for r in answered}
+        questions = {int(r[0]) for r in opened}
+        for item_ids, open_ids in sessions:
+            items.update(json.loads(item_ids or "[]"))
+            questions.update(int(q) for q in json.loads(open_ids or "[]"))
+        return {"item_ids": sorted(items), "open_question_ids": sorted(questions)}
+
+    def count_template_attempts(self, user_id: int, template_id: int) -> int:
+        """Spec 006 IN (FR-069; FR-026): the attempts of a template a student used — each
+        submission, and each session never submitted whose time ran out."""
+        conn = self.get_connection()
+        try:
+            submitted = conn.execute(
+                "SELECT COUNT(*) FROM exam_sessions WHERE user_id = ? AND exam_template_id = ?",
+                (user_id, template_id),
+            ).fetchone()[0]
+            expired = conn.execute(
+                "SELECT COUNT(*) FROM active_exam_sessions WHERE user_id = ?"
+                " AND exam_template_id = ? AND submitted_at IS NULL"
+                " AND datetime(expires_at) < datetime('now')",
+                (user_id, template_id),
+            ).fetchone()[0]
+        finally:
+            conn.close()
+        return int(submitted) + int(expired)
+
     def expire_stale_exam_sessions(self, max_age_hours: int = 24) -> int:
         """Spec 006 FR-023: deletes the active sessions `max_age_hours` past their deadline,
-        submitted or not (a submitted one is already in `exam_sessions`)."""
+        submitted or not (a submitted one is already in `exam_sessions`), except a template's
+        session never submitted, which records that the attempt was used (FR-027)."""
         conn = self.get_connection()
         try:
             deleted = conn.execute(
                 "DELETE FROM active_exam_sessions"
-                " WHERE datetime(expires_at) < datetime('now', ?)",
+                " WHERE datetime(expires_at) < datetime('now', ?)"
+                " AND NOT (exam_template_id IS NOT NULL AND submitted_at IS NULL)",
                 ("-%d hours" % max_age_hours,),
             ).rowcount
             conn.commit()
@@ -7001,11 +7330,488 @@ class SQLiteRepository:
         finally:
             conn.close()
 
+    # ── Spec 006 AB: the open question (FR-060 … FR-067) ─────────────────────────
+
+    def set_template_open_questions(self, template_id: int, questions: list[dict]) -> None:
+        """FR-060: replaces a template's open questions, in the order given."""
+        conn = self.get_connection()
+        try:
+            conn.execute("DELETE FROM exam_open_questions WHERE template_id = ?", (template_id,))
+            conn.executemany(
+                "INSERT INTO exam_open_questions (template_id, position, kind, statement,"
+                " accepted_answers, reference_solution) VALUES (?, ?, ?, ?, ?, ?)",
+                [
+                    (
+                        template_id,
+                        n,
+                        q["kind"],
+                        q["statement"],
+                        json.dumps(q.get("accepted_answers") or []),
+                        q.get("reference_solution") or "",
+                    )
+                    for n, q in enumerate(questions)
+                ],
+            )
+            conn.commit()
+        finally:
+            conn.close()
+
+    def get_template_open_questions(self, template_id: int) -> list[dict]:
+        """FR-060, FR-061: a template's open questions in the teacher's order."""
+        conn = self.get_connection()
+        try:
+            rows = conn.execute(
+                "SELECT id, position, kind, statement, accepted_answers, reference_solution"
+                " FROM exam_open_questions WHERE template_id = ? ORDER BY position, id",
+                (template_id,),
+            ).fetchall()
+        finally:
+            conn.close()
+        return [
+            {
+                "id": r[0],
+                "position": r[1],
+                "kind": r[2],
+                "statement": r[3],
+                "accepted_answers": json.loads(r[4] or "[]"),
+                "reference_solution": r[5],
+            }
+            for r in rows
+        ]
+
+    def save_open_photo(
+        self,
+        session_id: str,
+        template_id: int,
+        question_id: int,
+        user_id: int,
+        image_data: bytes,
+        mime_type: str,
+        file_hash: str,
+    ) -> None:
+        """FR-063: a procedure's photo, kept in the row (SQLite has no Storage, R9); a new one
+        replaces the last."""
+        conn = self.get_connection()
+        try:
+            conn.execute(
+                """INSERT INTO exam_open_answers
+                   (session_id, template_id, question_id, user_id, mime_type, file_hash,
+                    image_data)
+                   VALUES (?, ?, ?, ?, ?, ?, ?)
+                   ON CONFLICT (session_id, question_id) DO UPDATE SET
+                     mime_type = excluded.mime_type, file_hash = excluded.file_hash,
+                     image_data = excluded.image_data, storage_url = NULL""",
+                (session_id, template_id, question_id, user_id, mime_type, file_hash, image_data),
+            )
+            conn.commit()
+        finally:
+            conn.close()
+
+    def save_exam_answer(self, session_id: str, item_id: str, selected_option: str | None) -> None:
+        """Spec 006 GU (FR-078): the option marked for an item of a session — kept, replaced, or
+        cleared with None."""
+        conn = self.get_connection()
+        try:
+            if selected_option is None:
+                conn.execute(
+                    "DELETE FROM exam_saved_answers WHERE session_id = ? AND item_id = ?",
+                    (session_id, item_id),
+                )
+            else:
+                conn.execute(
+                    "INSERT INTO exam_saved_answers (session_id, item_id, selected_option)"
+                    " VALUES (?, ?, ?) ON CONFLICT (session_id, item_id) DO UPDATE SET"
+                    " selected_option = excluded.selected_option, saved_at = CURRENT_TIMESTAMP",
+                    (session_id, item_id, selected_option),
+                )
+            conn.commit()
+        finally:
+            conn.close()
+
+    def save_exam_open_text(self, session_id: str, question_id: int, text: str) -> None:
+        """Spec 006 GU (FR-079): the text typed for a short open question of a session."""
+        conn = self.get_connection()
+        try:
+            conn.execute(
+                "INSERT INTO exam_saved_open_texts (session_id, question_id, answer_text)"
+                " VALUES (?, ?, ?) ON CONFLICT (session_id, question_id) DO UPDATE SET"
+                " answer_text = excluded.answer_text, saved_at = CURRENT_TIMESTAMP",
+                (session_id, question_id, text),
+            )
+            conn.commit()
+        finally:
+            conn.close()
+
+    def get_saved_exam_answers(self, session_id: str) -> dict:
+        """Spec 006 GU (FR-080): a session's saved answers — option per item, text per short open
+        question."""
+        conn = self.get_connection()
+        try:
+            options = conn.execute(
+                "SELECT item_id, selected_option FROM exam_saved_answers WHERE session_id = ?",
+                (session_id,),
+            ).fetchall()
+            texts = conn.execute(
+                "SELECT question_id, answer_text FROM exam_saved_open_texts"
+                " WHERE session_id = ?",
+                (session_id,),
+            ).fetchall()
+        finally:
+            conn.close()
+        return {"items": {r[0]: r[1] for r in options}, "open": {int(r[0]): r[1] for r in texts}}
+
+    def ensure_open_answer_codes(
+        self, session_id: str, template_id: int, user_id: int, question_ids: list[int]
+    ) -> dict[int, int]:
+        """Spec 006 CO (FR-082): the answer row of each of a session's procedure questions, made
+        at the start if missing, so its code exists before the photo; question id → answer id."""
+        if not question_ids:
+            return {}
+        conn = self.get_connection()
+        try:
+            conn.executemany(
+                "INSERT INTO exam_open_answers (session_id, template_id, question_id, user_id)"
+                " VALUES (?, ?, ?, ?) ON CONFLICT (session_id, question_id) DO NOTHING",
+                [(session_id, template_id, q, user_id) for q in question_ids],
+            )
+            conn.commit()
+            marks = ",".join("?" * len(question_ids))
+            rows = conn.execute(
+                "SELECT question_id, id FROM exam_open_answers"
+                f" WHERE session_id = ? AND question_id IN ({marks})",
+                (session_id, *question_ids),
+            ).fetchall()
+        finally:
+            conn.close()
+        return {int(r[0]): int(r[1]) for r in rows}
+
+    def get_session_open_photos(self, session_id: str) -> list[int]:
+        """FR-061: the procedure questions of a session that already have a photo."""
+        conn = self.get_connection()
+        try:
+            rows = conn.execute(
+                "SELECT question_id FROM exam_open_answers WHERE session_id = ?"
+                " AND (image_data IS NOT NULL OR storage_url IS NOT NULL)",
+                (session_id,),
+            ).fetchall()
+        finally:
+            conn.close()
+        return [r[0] for r in rows]
+
+    def get_session_open_answers(self, session_id: str) -> list[dict]:
+        """FR-064: a session's submitted procedure answers with their question and photo, for the
+        AI's proposal."""
+        conn = self.get_connection()
+        try:
+            rows = conn.execute(
+                "SELECT a.id, a.question_id, a.ai_status, a.mime_type, a.image_data,"
+                " q.statement, q.reference_solution FROM exam_open_answers a"
+                " JOIN exam_open_questions q ON q.id = a.question_id"
+                " WHERE a.session_id = ? AND q.kind = 'procedure'"
+                " AND a.submitted_at IS NOT NULL ORDER BY q.position, a.id",
+                (session_id,),
+            ).fetchall()
+        finally:
+            conn.close()
+        return [
+            {
+                "id": r[0],
+                "question_id": r[1],
+                "ai_status": r[2],
+                "mime_type": r[3],
+                "image": bytes(r[4]) if r[4] is not None else None,
+                "statement": r[5],
+                "reference_solution": r[6],
+            }
+            for r in rows
+        ]
+
+    def list_template_open_answers(self, template_id: int) -> list[dict]:
+        """FR-065, FR-067: a template's submitted open answers with their question, the AI's
+        proposal and the teacher's grade, in question order."""
+        conn = self.get_connection()
+        try:
+            rows = conn.execute(
+                "SELECT a.id, a.question_id, q.position, q.kind, q.statement, q.accepted_answers,"
+                " q.reference_solution, a.user_id, a.answer_text, a.auto_correct, a.ai_status,"
+                " a.ai_levels, a.ai_feedback, a.teacher_levels, a.verified_by, a.verified_at,"
+                " (a.image_data IS NOT NULL OR a.storage_url IS NOT NULL), a.submitted_at,"
+                " a.session_id, a.file_hash"
+                " FROM exam_open_answers a JOIN exam_open_questions q ON q.id = a.question_id"
+                " WHERE a.template_id = ? AND a.submitted_at IS NOT NULL"
+                " ORDER BY a.user_id, q.position, a.id",
+                (template_id,),
+            ).fetchall()
+        finally:
+            conn.close()
+        return [self._open_answer_row(r) for r in rows]
+
+    def list_student_open_answers(self, user_id: int) -> list[dict]:
+        """FR-066: a student's own submitted open answers, with their template's title."""
+        conn = self.get_connection()
+        try:
+            rows = conn.execute(
+                "SELECT a.id, a.question_id, q.position, q.kind, q.statement, q.accepted_answers,"
+                " q.reference_solution, a.user_id, a.answer_text, a.auto_correct, a.ai_status,"
+                " a.ai_levels, a.ai_feedback, a.teacher_levels, a.verified_by, a.verified_at,"
+                " (a.image_data IS NOT NULL OR a.storage_url IS NOT NULL), a.submitted_at,"
+                " a.session_id, a.file_hash, a.template_id, t.title"
+                " FROM exam_open_answers a JOIN exam_open_questions q ON q.id = a.question_id"
+                " JOIN exam_templates t ON t.id = a.template_id"
+                " WHERE a.user_id = ? AND a.submitted_at IS NOT NULL"
+                " ORDER BY a.submitted_at DESC, a.template_id, q.position",
+                (user_id,),
+            ).fetchall()
+        finally:
+            conn.close()
+        return [
+            {**self._open_answer_row(r), "template_id": r[20], "template_title": r[21]}
+            for r in rows
+        ]
+
+    @staticmethod
+    def _open_answer_row(r) -> dict:
+        return {
+            "id": r[0],
+            "question_id": r[1],
+            "position": r[2],
+            "kind": r[3],
+            "statement": r[4],
+            "accepted_answers": json.loads(r[5] or "[]"),
+            "reference_solution": r[6],
+            "user_id": r[7],
+            "answer_text": r[8],
+            "auto_correct": None if r[9] is None else bool(r[9]),
+            "ai_status": r[10],
+            "ai_levels": json.loads(r[11]) if r[11] else None,
+            "ai_feedback": r[12],
+            "teacher_grade": json.loads(r[13]) if r[13] else None,
+            "verified_by": r[14],
+            "verified_at": None if r[15] is None else str(r[15]),
+            "has_photo": bool(r[16]),
+            "submitted_at": None if r[17] is None else str(r[17]),
+            "session_id": r[18],
+            "file_hash": r[19],
+        }
+
+    def get_open_answer(self, answer_id: int) -> dict | None:
+        """FR-065, FR-066: one submitted open answer, its template and kind."""
+        conn = self.get_connection()
+        try:
+            r = conn.execute(
+                "SELECT a.id, a.template_id, q.kind, a.auto_correct, a.ai_status,"
+                " a.teacher_levels, a.user_id FROM exam_open_answers a"
+                " JOIN exam_open_questions q ON q.id = a.question_id"
+                " WHERE a.id = ? AND a.submitted_at IS NOT NULL",
+                (answer_id,),
+            ).fetchone()
+        finally:
+            conn.close()
+        if not r:
+            return None
+        return {
+            "id": r[0],
+            "template_id": r[1],
+            "kind": r[2],
+            "auto_correct": None if r[3] is None else bool(r[3]),
+            "ai_status": r[4],
+            "teacher_grade": json.loads(r[5]) if r[5] else None,
+            "user_id": r[6],
+        }
+
+    def get_open_answer_photo(self, answer_id: int) -> tuple[bytes, str] | None:
+        """FR-065: a procedure's photo and its type, for the template's teacher."""
+        conn = self.get_connection()
+        try:
+            r = conn.execute(
+                "SELECT image_data, mime_type FROM exam_open_answers WHERE id = ?", (answer_id,)
+            ).fetchone()
+        finally:
+            conn.close()
+        if not r or r[0] is None:
+            return None
+        return bytes(r[0]), r[1] or "image/jpeg"
+
+    def grade_open_answer(
+        self,
+        answer_id: int,
+        teacher_id: int,
+        grade_before: dict | None,
+        grade_after: dict,
+        reason: str,
+    ) -> None:
+        """FR-066: the teacher's grade and its record — who, when, before, after, reason — in one
+        transaction."""
+        conn = self.get_connection()
+        try:
+            conn.execute(
+                "INSERT INTO exam_open_grade_changes"
+                " (answer_id, changed_by, grade_before, grade_after, reason)"
+                " VALUES (?, ?, ?, ?, ?)",
+                (
+                    answer_id,
+                    teacher_id,
+                    json.dumps(grade_before) if grade_before is not None else None,
+                    json.dumps(grade_after),
+                    reason,
+                ),
+            )
+            conn.execute(
+                "UPDATE exam_open_answers SET teacher_levels = ?, verified_by = ?,"
+                " verified_at = CURRENT_TIMESTAMP WHERE id = ?",
+                (json.dumps(grade_after), teacher_id, answer_id),
+            )
+            conn.commit()
+        except Exception:
+            conn.rollback()
+            raise
+        finally:
+            conn.close()
+
+    def list_open_grade_changes(self, answer_ids: list[int]) -> list[dict]:
+        """FR-066: the record of manual grades of these answers, oldest first."""
+        if not answer_ids:
+            return []
+        conn = self.get_connection()
+        try:
+            marks = ", ".join("?" for _ in answer_ids)
+            rows = conn.execute(
+                "SELECT answer_id, changed_by, changed_at, grade_before, grade_after, reason"
+                f" FROM exam_open_grade_changes WHERE answer_id IN ({marks}) ORDER BY id",
+                tuple(answer_ids),
+            ).fetchall()
+        finally:
+            conn.close()
+        return [
+            {
+                "answer_id": r[0],
+                "changed_by": r[1],
+                "changed_at": str(r[2]),
+                "grade_before": json.loads(r[3]) if r[3] else None,
+                "grade_after": json.loads(r[4]),
+                "reason": r[5],
+            }
+            for r in rows
+        ]
+
+    def set_open_answer_proposal(
+        self, answer_id: int, status: str, levels: dict | None, feedback: str | None
+    ) -> None:
+        """FR-063: records the AI's proposal (or why there is none) for one answer."""
+        conn = self.get_connection()
+        try:
+            conn.execute(
+                "UPDATE exam_open_answers SET ai_status = ?, ai_levels = ?, ai_feedback = ?,"
+                " ai_at = CURRENT_TIMESTAMP WHERE id = ?",
+                (status, json.dumps(levels) if levels is not None else None, feedback, answer_id),
+            )
+            conn.commit()
+        finally:
+            conn.close()
+
+    def list_template_live_sessions(self, template_id: int) -> list[dict]:
+        """Spec 006 TB (FR-107): every session of a template still kept — its student, items,
+        whether it was submitted and whether its time is over — with the options saved in it
+        (GU), for the final's board."""
+        conn = self.get_connection()
+        try:
+            sessions = conn.execute(
+                "SELECT id, user_id, item_ids, submitted_at IS NOT NULL,"
+                " datetime(expires_at) < datetime('now') FROM active_exam_sessions"
+                " WHERE exam_template_id = ? ORDER BY started_at, id",
+                (template_id,),
+            ).fetchall()
+            saved = conn.execute(
+                "SELECT s.session_id, s.item_id, s.selected_option FROM exam_saved_answers s"
+                " JOIN active_exam_sessions a ON a.id = s.session_id"
+                " WHERE a.exam_template_id = ?",
+                (template_id,),
+            ).fetchall()
+        finally:
+            conn.close()
+        options: dict = {}
+        for session_id, item_id, option in saved:
+            options.setdefault(session_id, {})[item_id] = option
+        return [
+            {
+                "session_id": r[0],
+                "user_id": r[1],
+                "item_ids": json.loads(r[2]),
+                "submitted": bool(r[3]),
+                "expired": bool(r[4]),
+                "saved": options.get(r[0], {}),
+            }
+            for r in sessions
+        ]
+
+    def list_ran_out_template_sessions(
+        self, template_id: int | None = None, user_id: int | None = None
+    ) -> list[dict]:
+        """Spec 006 GS (FR-089): the template sessions never submitted whose stored deadline (the
+        submission grace included) is over — of one template, of one student, or all — with what
+        their submission needs."""
+        where, params = [], []
+        if template_id is not None:
+            where.append(" AND exam_template_id = ?")
+            params.append(template_id)
+        if user_id is not None:
+            where.append(" AND user_id = ?")
+            params.append(user_id)
+        conn = self.get_connection()
+        try:
+            rows = conn.execute(
+                "SELECT id, user_id, exam_template_id, course_id, item_ids, open_question_ids"
+                " FROM active_exam_sessions WHERE exam_template_id IS NOT NULL"
+                " AND submitted_at IS NULL AND datetime(expires_at) < datetime('now')"
+                + "".join(where)
+                + " ORDER BY started_at, id",
+                tuple(params),
+            ).fetchall()
+        finally:
+            conn.close()
+        return [
+            {
+                "id": r[0],
+                "user_id": r[1],
+                "template_id": r[2],
+                "course_id": r[3],
+                "item_ids": json.loads(r[4]),
+                "open_question_ids": json.loads(r[5]) if r[5] else None,
+            }
+            for r in rows
+        ]
+
+    def get_open_template_session(
+        self, user_id: int, template_id: int, course_id: str
+    ) -> dict | None:
+        """Spec 006 FR-025, FR-026: the student's latest session of this template in this
+        course that was never submitted, whether or not its time ran out; None if there is none
+        (spec 006 IN: with several attempts, an earlier one that ran out stays behind it)."""
+        conn = self.get_connection()
+        try:
+            row = conn.execute(
+                """SELECT id, item_ids, expires_at, open_question_ids FROM active_exam_sessions
+                   WHERE user_id = ? AND exam_template_id = ? AND course_id = ?
+                     AND submitted_at IS NULL
+                   ORDER BY started_at DESC, id DESC LIMIT 1""",
+                (user_id, template_id, course_id),
+            ).fetchone()
+        finally:
+            conn.close()
+        if not row:
+            return None
+        return {
+            "id": row[0],
+            "item_ids": json.loads(row[1]),
+            "expires_at": str(row[2]),
+            "open_question_ids": json.loads(row[3]) if row[3] else None,
+        }
+
     def get_active_exam_session(self, session_id: str, user_id: int) -> dict | None:
         conn = self.get_connection()
         row = conn.execute(
             """SELECT id, course_id, exam_template_id, item_ids, expires_at,
-                      submitted_at, result_json
+                      submitted_at, result_json, open_question_ids
                FROM active_exam_sessions WHERE id=? AND user_id=?""",
             (session_id, user_id),
         ).fetchone()
@@ -7020,6 +7826,7 @@ class SQLiteRepository:
             "expires_at": str(row[4]),
             "submitted_at": row[5],
             "result": json.loads(row[6]) if row[6] else None,
+            "open_question_ids": json.loads(row[7]) if row[7] else None,
         }
 
     def complete_active_exam_session(
@@ -7029,15 +7836,19 @@ class SQLiteRepository:
         course_name: str,
         result: dict,
         responses: list[dict],
+        open_answers: list[dict] | None = None,
+        allow_expired: bool = False,
     ) -> bool:
+        """Records a session's submission. Spec 006 GS (FR-089): `allow_expired` records one
+        whose time ran out unsubmitted, graded from its saved answers."""
         conn = self.get_connection()
         try:
             cursor = conn.cursor()
             cursor.execute(
                 """UPDATE active_exam_sessions SET submitted_at=CURRENT_TIMESTAMP, result_json=?
                    WHERE id=? AND user_id=? AND submitted_at IS NULL
-                     AND datetime(expires_at) >= datetime('now')""",
-                (json.dumps(result), session_id, user_id),
+                     AND (? = 1 OR datetime(expires_at) >= datetime('now'))""",
+                (json.dumps(result), session_id, user_id, 1 if allow_expired else 0),
             )
             if cursor.rowcount != 1:
                 conn.rollback()
@@ -7049,8 +7860,9 @@ class SQLiteRepository:
             cursor.execute(
                 """INSERT INTO exam_sessions
                    (user_id, course_id, course_name, n_questions, correct_count, score_pct,
-                    global_elo_after, global_elo_status, exam_template_id)
-                   VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)""",
+                    global_elo_after, global_elo_status, exam_template_id, active_session_id,
+                    ran_out)
+                   VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)""",
                 (
                     user_id,
                     run[0],
@@ -7062,6 +7874,8 @@ class SQLiteRepository:
                     result["global_elo_after"] or 0,
                     "pending" if result["global_elo_after"] is None else "rated",
                     run[1],
+                    session_id,
+                    1 if result.get("ran_out") else 0,
                 ),
             )
             history_id = cursor.lastrowid
@@ -7082,6 +7896,31 @@ class SQLiteRepository:
                             r.get("selected_option"),
                         )
                         for r in responses
+                    ],
+                )
+            if open_answers:
+                # Spec 006 FR-062: the typed answers, in the transaction that records the session.
+                cursor.executemany(
+                    """INSERT INTO exam_open_answers
+                       (session_id, template_id, question_id, user_id, answer_text,
+                        auto_correct, ai_status, ai_levels, submitted_at)
+                       VALUES (?, ?, ?, ?, ?, ?, ?, ?, CURRENT_TIMESTAMP)
+                       ON CONFLICT (session_id, question_id) DO UPDATE SET
+                         answer_text = excluded.answer_text,
+                         auto_correct = excluded.auto_correct, ai_status = excluded.ai_status,
+                         ai_levels = excluded.ai_levels, submitted_at = CURRENT_TIMESTAMP""",
+                    [
+                        (
+                            session_id,
+                            run[1],
+                            a["question_id"],
+                            user_id,
+                            a["text"],
+                            a.get("auto_correct"),
+                            a["ai_status"],
+                            a.get("ai_levels"),
+                        )
+                        for a in open_answers
                     ],
                 )
             conn.commit()
@@ -7409,9 +8248,10 @@ class SQLiteRepository:
         conn = self.get_connection()
         try:
             cursor = conn.execute(
-                """SELECT er.session_id, er.user_id, es.created_at AS submitted_at,
+                """SELECT er.session_id, es.active_session_id AS attempt_id, er.user_id,
+                          es.created_at AS submitted_at,
                           er.item_id, er.topic, COALESCE(i.content, er.item_id) AS content,
-                          er.is_correct, er.selected_option
+                          er.is_correct, er.selected_option, es.ran_out
                    FROM exam_responses er
                    JOIN exam_sessions es ON es.id = er.session_id
                    LEFT JOIN items i ON i.id = er.item_id
@@ -7687,6 +8527,158 @@ class SQLiteRepository:
         conn.close()
         return affected > 0
 
+    def create_pvp_exhibition(
+        self, course_id: str, teacher_id: int, title: str, minutes: int
+    ) -> dict:
+        """Spec 007 EX (FR-080): opens a subject's exhibition now, for `minutes` minutes."""
+        conn = self.get_connection()
+        try:
+            cursor = conn.execute(
+                "INSERT INTO pvp_exhibitions (course_id, teacher_id, title, starts_at, ends_at)"
+                " VALUES (?, ?, ?, datetime('now'), datetime('now', ?))",
+                (course_id, teacher_id, title, "+%d minutes" % minutes),
+            )
+            exhibition_id = cursor.lastrowid
+            conn.commit()
+        finally:
+            conn.close()
+        return self._pvp_exhibition(exhibition_id)
+
+    def _pvp_exhibition(self, exhibition_id: int) -> dict | None:
+        conn = self.get_connection()
+        try:
+            row = conn.execute(
+                "SELECT id, course_id, teacher_id, title, starts_at, ends_at,"
+                " datetime(ends_at) > datetime('now') FROM pvp_exhibitions WHERE id = ?",
+                (exhibition_id,),
+            ).fetchone()
+        finally:
+            conn.close()
+        return self._pvp_exhibition_row(row) if row else None
+
+    @staticmethod
+    def _pvp_exhibition_row(r) -> dict:
+        return {
+            "id": r[0],
+            "course_id": r[1],
+            "teacher_id": r[2],
+            "title": r[3],
+            "starts_at": str(r[4]),
+            "ends_at": str(r[5]),
+            "open": bool(r[6]),
+        }
+
+    def get_open_pvp_exhibition(self, course_id: str) -> dict | None:
+        """Spec 007 EX (FR-081): the subject's exhibition open now, the latest; None when none is."""
+        conn = self.get_connection()
+        try:
+            row = conn.execute(
+                "SELECT id, course_id, teacher_id, title, starts_at, ends_at, 1"
+                " FROM pvp_exhibitions WHERE course_id = ?"
+                " AND datetime(starts_at) <= datetime('now')"
+                " AND datetime(ends_at) > datetime('now')"
+                " ORDER BY id DESC LIMIT 1",
+                (course_id,),
+            ).fetchone()
+        finally:
+            conn.close()
+        return self._pvp_exhibition_row(row) if row else None
+
+    def list_pvp_exhibitions(self, teacher_id: int) -> list[dict]:
+        """Spec 007 EX (FR-080): the teacher's exhibitions, the latest first."""
+        conn = self.get_connection()
+        try:
+            rows = conn.execute(
+                "SELECT id, course_id, teacher_id, title, starts_at, ends_at,"
+                " datetime(ends_at) > datetime('now') FROM pvp_exhibitions"
+                " WHERE teacher_id = ? ORDER BY id DESC LIMIT 50",
+                (teacher_id,),
+            ).fetchall()
+        finally:
+            conn.close()
+        return [self._pvp_exhibition_row(r) for r in rows]
+
+    def close_pvp_exhibition(self, exhibition_id: int, teacher_id: int) -> bool:
+        """Spec 007 EX (FR-080): ends the teacher's open exhibition now; False when it is not
+        theirs or already over."""
+        conn = self.get_connection()
+        try:
+            changed = conn.execute(
+                "UPDATE pvp_exhibitions SET ends_at = datetime('now')"
+                " WHERE id = ? AND teacher_id = ? AND datetime(ends_at) > datetime('now')",
+                (exhibition_id, teacher_id),
+            ).rowcount
+            conn.commit()
+        finally:
+            conn.close()
+        return changed == 1
+
+    def list_group_students_activity(self, group_ids: list[int], days: int = 30) -> list[dict]:
+        """Spec 006 OB (FR-086): the active, non-test students whose main group is one of
+        `group_ids` — display name, grade, group — with their practice answers in the last `days`
+        days, the day they last answered and (IF, FR-105) on how many days of the window they
+        practised."""
+        if not group_ids:
+            return []
+        marks = ", ".join("?" for _ in group_ids)
+        conn = self.get_connection()
+        try:
+            rows = conn.execute(
+                "SELECT u.id, u.display_name, u.grade, u.group_id,"
+                " (SELECT COUNT(*) FROM attempts a WHERE a.user_id = u.id"
+                "  AND a.timestamp >= datetime('now', ?)),"
+                " (SELECT MAX(a.timestamp) FROM attempts a WHERE a.user_id = u.id),"
+                " (SELECT COUNT(DISTINCT date(a.timestamp)) FROM attempts a WHERE a.user_id = u.id"
+                "  AND a.timestamp >= datetime('now', ?))"
+                " FROM users u WHERE u.role = 'student' AND u.active = 1"
+                f" AND COALESCE(u.is_test_user, 0) = 0 AND u.group_id IN ({marks})"
+                " ORDER BY u.id",
+                ("-%d days" % days, "-%d days" % days, *group_ids),
+            ).fetchall()
+        finally:
+            conn.close()
+        return [
+            {
+                "user_id": r[0],
+                "display_name": r[1],
+                "grade": r[2],
+                "group_id": r[3],
+                "answers": int(r[4]),
+                "last_activity": str(r[5])[:10] if r[5] else None,
+                "active_days": int(r[6]),  # spec 006 IF
+            }
+            for r in rows
+        ]
+
+    def list_templates_for_groups(self, group_ids: list[int]) -> list[dict]:
+        """Spec 006 OB (FR-087): every assignment of a template to one of `group_ids`, with the
+        template's title and course, oldest template first."""
+        if not group_ids:
+            return []
+        marks = ", ".join("?" for _ in group_ids)
+        conn = self.get_connection()
+        try:
+            rows = conn.execute(
+                "SELECT et.id, et.title, et.course_id, ea.group_id, ea.starts_at, ea.ends_at"
+                " FROM exam_assignments ea JOIN exam_templates et ON et.id = ea.template_id"
+                f" WHERE ea.group_id IN ({marks}) AND et.archived = 0"
+                " ORDER BY et.id, ea.group_id",
+                tuple(group_ids),
+            ).fetchall()
+        finally:
+            conn.close()
+        return [
+            {
+                "template_id": r[0],
+                "title": r[1],
+                "course_id": r[2],
+                "group_id": r[3],
+                "starts_at": r[4],
+                "ends_at": r[5],
+            }
+            for r in rows
+        ]
+
     def list_assignments_for_template(self, template_id: int) -> list[dict]:
         conn = self.get_connection()
         cursor = conn.cursor()
@@ -7742,13 +8734,16 @@ class SQLiteRepository:
                    )
                AND (ea.starts_at IS NULL OR ea.starts_at <= datetime('now'))
                AND (ea.ends_at IS NULL OR ea.ends_at >= datetime('now'))
+            LEFT JOIN exam_template_rules r ON r.template_id = et.id
             WHERE et.archived = 0
               AND et.course_id = ?
               -- Spec 006 FR-030: a template with no assignment is a draft, seen by no student.
               AND ea.id IS NOT NULL
-              -- Spec 006 FR-021, FR-022: a template is taken once.
-              AND NOT EXISTS (SELECT 1 FROM exam_sessions es
-                              WHERE es.user_id = ? AND es.exam_template_id = et.id)
+              -- Spec 006 FR-021, FR-022, IN (FR-069): while the template has attempts left.
+              AND (COALESCE(r.max_attempts, 1) = 0
+                   OR (SELECT COUNT(*) FROM exam_sessions es
+                       WHERE es.user_id = ? AND es.exam_template_id = et.id)
+                      < COALESCE(r.max_attempts, 1))
             GROUP BY et.id
             ORDER BY et.created_at DESC
             """,
@@ -7792,10 +8787,14 @@ class SQLiteRepository:
                    )
                AND (ea.starts_at IS NULL OR ea.starts_at <= datetime('now'))
                AND (ea.ends_at IS NULL OR ea.ends_at >= datetime('now'))
+            LEFT JOIN exam_template_rules r ON r.template_id = et.id
             WHERE et.archived = 0
               AND ea.id IS NOT NULL
-              AND NOT EXISTS (SELECT 1 FROM exam_sessions es
-                              WHERE es.user_id = ? AND es.exam_template_id = et.id)
+              -- Spec 006 IN (FR-069): while the template has attempts left.
+              AND (COALESCE(r.max_attempts, 1) = 0
+                   OR (SELECT COUNT(*) FROM exam_sessions es
+                       WHERE es.user_id = ? AND es.exam_template_id = et.id)
+                      < COALESCE(r.max_attempts, 1))
             ORDER BY et.created_at DESC
             """,
             (user_id, user_id, user_id, user_id),

@@ -34,6 +34,7 @@ from src.domain.student_import import (
     classify_rows,
     confirmation_key,
     file_pairs,
+    group_batch_plan,
     preview_digest,
     read_identification,
     suggest_mapping,
@@ -109,6 +110,17 @@ class ConfirmedChange(BaseModel):
 
 class LinkRequest(BaseModel):
     identification: str = Field(..., max_length=40)
+
+
+class GroupBatchRequest(BaseModel):
+    """Spec 009 GB (FR-025): the institutions (one per entry) and grades of the groups to create
+    for one teacher; with `olympiad`, each group's course is the grade's olympiad course; with
+    `dry_run`, nothing is created and the plan comes back."""
+
+    institutions: list[str] = Field(..., max_length=200)
+    grades: list[int] = Field(..., max_length=6)
+    olympiad: bool = True
+    dry_run: bool = True
 
 
 class GroupForTeacherRequest(BaseModel):
@@ -474,6 +486,55 @@ def list_courses(user: CurrentUser, repo: RepoDep):
         "courses": [
             {"id": c["id"], "name": c["name"], "block": c.get("block")} for c in repo.get_courses()
         ]
+    }
+
+
+@router.post("/teachers/{teacher_id}/groups/batch")
+def create_groups_for_teacher(
+    teacher_id: int, body: GroupBatchRequest, user: CurrentUser, repo: RepoDep
+):
+    """Spec 009 GB (FR-025 … FR-027): one group per institution × grade, owned by the teacher, with
+    that institution, grade and — for the olympiad — the grade's course. The plan first
+    (`dry_run`); then each group through the teacher's own group creation, a pair that already
+    has a group skipped, each row's result returned."""
+    existing = [
+        {"institution": g.get("institution"), "grade": g.get("grade")}
+        for g in (dict(r) for r in repo.get_all_groups())
+    ]
+    rows, problems = group_batch_plan(body.institutions, body.grades, body.olympiad, existing)
+    if problems:
+        raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail=" ".join(problems))
+    if body.dry_run:
+        return {
+            "dry_run": True,
+            "rows": rows,
+            "to_create": sum(1 for r in rows if r["action"] == "create"),
+        }
+    results = []
+    for row in rows:
+        if row["action"] != "create":
+            results.append({**row, "result": "exists", "group_id": None, "message": None})
+            continue
+        ok, message, group_id = repo.create_group_for_teacher(
+            user["user_id"],
+            teacher_id,
+            row["name"],
+            row["course_id"],
+            institution=row["institution"],
+            grade=row["grade"],
+        )
+        results.append(
+            {
+                **row,
+                "result": "created" if ok else "error",
+                "group_id": group_id if ok else None,
+                "message": None if ok else message,
+            }
+        )
+    return {
+        "dry_run": False,
+        "rows": results,
+        "created": sum(1 for r in results if r["result"] == "created"),
     }
 
 

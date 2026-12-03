@@ -8,6 +8,8 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { MathText } from "../../components/Math/MathContent";
+import { OpenAnswersDrawer } from "./OpenAnswersDrawer";
+import { ClassificationDrawer } from "./ClassificationDrawer";
 import {
   teacherApi,
   type ExamAssignment,
@@ -15,9 +17,19 @@ import {
   type ExamTemplate,
   type Group,
   type ItemCatalogEntry,
+  type OpenQuestionInput,
+  type TieRule,
 } from "../../api/teacher";
 
 type Tab = "list" | "form";
+
+/** Spec 006 FR-060: what is saved — empty answer lines dropped, a kind's other field emptied. */
+const cleanOpen = (questions: OpenQuestionInput[]): OpenQuestionInput[] =>
+  questions.map((q) => ({
+    ...q,
+    accepted_answers: q.kind === "short" ? q.accepted_answers.map((a) => a.trim()).filter(Boolean) : [],
+    reference_solution: q.kind === "procedure" ? q.reference_solution : "",
+  }));
 interface Course {
   id: string;
   name: string;
@@ -138,12 +150,30 @@ function ExamResultsDrawer({ template, onClose }: { template: ExamTemplate; onCl
             {(data.students ?? []).length > 0 && (
               <div className="gd-section">
                 <h4>Por estudiante</h4>
-                <p className="ex-res-note">Primer intento de cada estudiante tuyo.</p>
+                <p className="ex-res-note">
+                  {(data.max_attempts ?? 1) === 1
+                    ? "Primer intento de cada estudiante tuyo."
+                    : "El intento con la mejor nota de cada estudiante tuyo."}
+                  {(data.open_weight ?? 0) > 0 &&
+                    ` La nota pesa las abiertas en ${data.open_weight} % y la opción múltiple en ${100 - (data.open_weight ?? 0)} %.`}
+                  {data.practice && " Simulacro: no cuenta para la clasificación."}
+                </p>
                 {(data.students ?? []).map((st) => (
                   <div className="ex-stu" key={st.user_id}>
                     <div className="s-head">
                       <b>{st.name}</b>
-                      <span style={{ color: accColor(st.score_pct) }}>{st.score_pct}%</span>
+                      {st.grade !== undefined && st.grade !== st.score_pct ? (
+                        <span style={{ color: accColor(st.grade) }}>
+                          Nota {st.grade}%{st.grade_pending ? " (pendiente)" : ""} · OM {st.score_pct}%
+                        </span>
+                      ) : (
+                        <span style={{ color: accColor(st.score_pct) }}>
+                          {st.score_pct}%{st.grade_pending ? " (pendiente)" : ""}
+                        </span>
+                      )}
+                      {(st.attempts ?? 1) > 1 && (
+                        <span className="ex-res-note">{st.attempts} intentos</span>
+                      )}
                     </div>
                     <ol className="s-answers">
                       {st.answers.map((a, i) => (
@@ -193,7 +223,19 @@ export function TeacherExams() {
   const [formCourseId, setFormCourseId] = useState("");
   const [formTitle, setFormTitle] = useState("");
   const [formTime, setFormTime] = useState(20);
+  // Spec 006 IN: attempts (0 = unlimited), practice test and the open questions' weight (%).
+  const [formAttempts, setFormAttempts] = useState(1);
+  const [formPractice, setFormPractice] = useState(false);
+  const [formWeight, setFormWeight] = useState(0);
+  // Spec 006 SO: items each attempt draws from the template (0 = every item).
+  const [formDraw, setFormDraw] = useState(0);
+  // Spec 006 CL: quota per institution and grade, tie rule, previous phase.
+  const [formQuota, setFormQuota] = useState(0);
+  const [formTieRule, setFormTieRule] = useState<TieRule>("all");
+  const [formPrevious, setFormPrevious] = useState<number | null>(null);
   const [formItemIds, setFormItemIds] = useState<string[]>([]);
+  // Spec 006 FR-060: open questions, each with the reference solution the AI grades against.
+  const [formOpen, setFormOpen] = useState<OpenQuestionInput[]>([]);
   const [catalog, setCatalog] = useState<ItemCatalogEntry[]>([]);
   const [catalogLoading, setCatalogLoading] = useState(false);
   const [filterTopic, setFilterTopic] = useState("");
@@ -208,6 +250,12 @@ export function TeacherExams() {
   const [assignSaving, setAssignSaving] = useState(false);
   const [assignError, setAssignError] = useState("");
   const [resultsFor, setResultsFor] = useState<ExamTemplate | null>(null);
+  // Spec 006 FR-065: the template whose open answers the teacher is reviewing.
+  const [reviewFor, setReviewFor] = useState<ExamTemplate | null>(null);
+  const [classifyFor, setClassifyFor] = useState<ExamTemplate | null>(null);
+  // Spec 006 TB: the final's tests the board shows.
+  const [boardOpen, setBoardOpen] = useState(false);
+  const [boardIds, setBoardIds] = useState<number[]>([]);
 
   useEffect(() => {
     teacherApi
@@ -265,7 +313,15 @@ export function TeacherExams() {
     setFormCourseId(filterCourse || courses[0]?.id || "");
     setFormTitle("");
     setFormTime(20);
+    setFormAttempts(1);
+    setFormPractice(false);
+    setFormWeight(0);
+    setFormDraw(0);
+    setFormQuota(0);
+    setFormTieRule("all");
+    setFormPrevious(null);
     setFormItemIds([]);
+    setFormOpen([]);
     setFilterTopic("");
     setTab("form");
   };
@@ -275,7 +331,22 @@ export function TeacherExams() {
     setFormCourseId(tpl.course_id);
     setFormTitle(tpl.title);
     setFormTime(tpl.time_limit_min);
+    setFormAttempts(tpl.max_attempts ?? 1);
+    setFormPractice(tpl.practice ?? false);
+    setFormWeight(tpl.open_weight ?? 0);
+    setFormDraw(tpl.draw_count ?? 0);
+    setFormQuota(tpl.quota ?? 0);
+    setFormTieRule(tpl.tie_rule ?? "all");
+    setFormPrevious(tpl.previous_template_id ?? null);
     setFormItemIds(tpl.item_ids);
+    setFormOpen(
+      (tpl.open_questions ?? []).map((q) => ({
+        kind: q.kind,
+        statement: q.statement,
+        accepted_answers: q.accepted_answers,
+        reference_solution: q.reference_solution,
+      })),
+    );
     setFilterTopic("");
     setTab("form");
   };
@@ -376,6 +447,18 @@ export function TeacherExams() {
       setError("Completa título, curso y al menos una pregunta.");
       return;
     }
+    if (formOpen.some((q) => !q.statement.trim())) {
+      setError("Cada pregunta abierta necesita su enunciado.");
+      return;
+    }
+    if (formDraw > formItemIds.length) {
+      setError("No se pueden sortear más preguntas de las que tiene la plantilla.");
+      return;
+    }
+    if (formOpen.some((q) => q.kind === "short" && q.accepted_answers.every((a) => !a.trim()))) {
+      setError("Cada pregunta de respuesta corta necesita al menos una respuesta aceptada.");
+      return;
+    }
     setSaving(true);
     setError("");
     try {
@@ -384,6 +467,14 @@ export function TeacherExams() {
           title: formTitle,
           time_limit_min: formTime,
           item_ids: formItemIds,
+          open_questions: cleanOpen(formOpen),
+          max_attempts: formAttempts,
+          practice: formPractice,
+          open_weight: formWeight,
+          draw_count: formDraw,
+          quota: formQuota,
+          tie_rule: formTieRule,
+          previous_template_id: formPrevious,
         });
       } else {
         await teacherApi.createExamTemplate({
@@ -391,6 +482,14 @@ export function TeacherExams() {
           title: formTitle,
           time_limit_min: formTime,
           item_ids: formItemIds,
+          open_questions: cleanOpen(formOpen),
+          max_attempts: formAttempts,
+          practice: formPractice,
+          open_weight: formWeight,
+          draw_count: formDraw,
+          quota: formQuota,
+          tie_rule: formTieRule,
+          previous_template_id: formPrevious,
         });
       }
       const updated = await teacherApi.examTemplates(filterCourse);
@@ -410,7 +509,48 @@ export function TeacherExams() {
           <h1>Exámenes</h1>
           <p>Arma plantillas de examen con preguntas calibradas y asígnalas a tus grupos con ventana de tiempo.</p>
         </div>
+        <div className="head-side">
+          <button className="btn-soft" aria-expanded={boardOpen} onClick={() => setBoardOpen((v) => !v)}>
+            📺 Tablero de la final
+          </button>
+        </div>
       </div>
+
+      {boardOpen && (
+        <section className="fb-picker" aria-label="Tablero de la final">
+          <p>
+            Elige las pruebas de la final (una por grado) y abre el tablero en otra pestaña para proyectarlo.
+            Muestra a cada finalista solo con un código; los nombres aparecen en la premiación.
+          </p>
+          <div className="fb-picks">
+            {templates
+              .filter((t) => !t.practice)
+              .map((t) => (
+                <label key={t.id} className="ex-check">
+                  <input
+                    type="checkbox"
+                    checked={boardIds.includes(t.id)}
+                    onChange={(e) =>
+                      setBoardIds((ids) =>
+                        e.target.checked ? [...ids, t.id] : ids.filter((id) => id !== t.id),
+                      )
+                    }
+                  />{" "}
+                  {t.title}
+                </label>
+              ))}
+          </div>
+          <a
+            className={"btn-pri" + (boardIds.length ? "" : " disabled")}
+            aria-disabled={!boardIds.length}
+            href={boardIds.length ? `/teacher/board?templates=${boardIds.join(",")}` : undefined}
+            target="_blank"
+            rel="noopener"
+          >
+            Abrir tablero
+          </a>
+        </section>
+      )}
 
       <div className="view-tabs">
         <button className={tab === "list" ? "on" : ""} onClick={() => setTab("list")}>
@@ -475,10 +615,20 @@ export function TeacherExams() {
                   </h3>
                   <div className="ex-meta">
                     <span>
-                      {tpl.item_ids.length} {tpl.item_ids.length === 1 ? "pregunta" : "preguntas"}
+                      {(tpl.draw_count ?? 0) > 0
+                        ? `Sortea ${tpl.draw_count} de ${tpl.item_ids.length} preguntas`
+                        : `${tpl.item_ids.length} ${tpl.item_ids.length === 1 ? "pregunta" : "preguntas"}`}
                     </span>
                     <i />
                     <span>{tpl.time_limit_min} min</span>
+                    <i />
+                    <span>
+                      {tpl.practice
+                        ? "Simulacro"
+                        : (tpl.max_attempts ?? 1) === 0
+                          ? "Intentos ilimitados"
+                          : `${tpl.max_attempts ?? 1} ${(tpl.max_attempts ?? 1) === 1 ? "intento" : "intentos"}`}
+                    </span>
                     <i />
                     <span>{String(tpl.created_at).slice(0, 10)}</span>
                   </div>
@@ -486,6 +636,16 @@ export function TeacherExams() {
                     <button className="ex-act results" onClick={() => setResultsFor(tpl)}>
                       Resultados
                     </button>
+                    {!tpl.practice && (
+                      <button className="ex-act results" onClick={() => setClassifyFor(tpl)}>
+                        Clasificación
+                      </button>
+                    )}
+                    {(tpl.open_questions?.length ?? 0) > 0 && (
+                      <button className="ex-act results" onClick={() => setReviewFor(tpl)}>
+                        Revisar abiertas
+                      </button>
+                    )}
                     <button className="ex-act assign" onClick={() => openAssign(tpl)}>
                       Asignar
                     </button>
@@ -544,10 +704,208 @@ export function TeacherExams() {
               />
             </label>
 
+            <fieldset className="ex-rules" aria-label="Intentos y calificación">
+              <legend>Intentos y calificación</legend>
+              <label className="gm-field">
+                <span>Intentos por estudiante</span>
+                <select
+                  value={formAttempts}
+                  onChange={(e) => setFormAttempts(Number(e.target.value))}
+                >
+                  {[1, 2, 3, 4, 5].map((n) => (
+                    <option key={n} value={n}>
+                      {n} {n === 1 ? "intento" : "intentos (cuenta la mejor nota)"}
+                    </option>
+                  ))}
+                  <option value={0}>Ilimitados (cuenta la mejor nota)</option>
+                </select>
+              </label>
+              <label className="ex-check">
+                <input
+                  type="checkbox"
+                  checked={formPractice}
+                  onChange={(e) => {
+                    setFormPractice(e.target.checked);
+                    if (e.target.checked) setFormAttempts(0);
+                  }}
+                />{" "}
+                Simulacro: no cuenta para la clasificación ni para las actas
+              </label>
+              <label className="gm-field">
+                <span>
+                  Peso de las preguntas abiertas en la nota:{" "}
+                  <b style={{ color: "var(--accent-soft)" }}>{formWeight} %</b>
+                </span>
+                <input
+                  type="range"
+                  min={0}
+                  max={100}
+                  step={5}
+                  value={formWeight}
+                  onChange={(e) => setFormWeight(Number(e.target.value))}
+                  style={{ width: "100%", accentColor: "var(--accent)" }}
+                />
+              </label>
+              <label className="gm-field">
+                <span>Preguntas de opción múltiple por intento (0 = todas las seleccionadas)</span>
+                <input
+                  type="number"
+                  min={0}
+                  max={formItemIds.length || 60}
+                  value={formDraw}
+                  onChange={(e) => setFormDraw(Math.max(0, Number(e.target.value) || 0))}
+                />
+              </label>
+              {formDraw > 0 && (
+                <p className="ex-open-hint">
+                  Cada intento sortea {formDraw} de las {formItemIds.length} preguntas
+                  seleccionadas, con dificultad comparable, y una pregunta abierta de cada tipo.
+                  {formItemIds.length < formDraw * 3 &&
+                    ` Para que dos intentos no se parezcan, selecciona al menos ${formDraw * 3}.`}
+                </p>
+              )}
+              <p className="ex-open-hint">
+                La opción múltiple pesa el resto. Dentro de las abiertas, cada pregunta pesa igual.
+                Una vez que alguien empieza el examen, esto ya no cambia.
+              </p>
+            </fieldset>
+
+            {!formPractice && (
+              <fieldset className="ex-rules" aria-label="Clasificación">
+                <legend>Clasificación</legend>
+                <label className="gm-field">
+                  <span>Clasifican por institución y grado (0 = solo el orden)</span>
+                  <input
+                    type="number"
+                    min={0}
+                    max={50}
+                    value={formQuota}
+                    onChange={(e) => setFormQuota(Math.max(0, Number(e.target.value) || 0))}
+                  />
+                </label>
+                <label className="gm-field">
+                  <span>Empate en el último cupo</span>
+                  <select
+                    value={formTieRule}
+                    onChange={(e) => setFormTieRule(e.target.value as TieRule)}
+                  >
+                    <option value="all">Clasifican todos los empatados (fase 1)</option>
+                    <option value="break">
+                      Desempates: abiertas, más difíciles, fase anterior (fase 2 y final)
+                    </option>
+                  </select>
+                </label>
+                <label className="gm-field">
+                  <span>Fase anterior: solo sus clasificados presentan esta</span>
+                  <select
+                    value={formPrevious ?? ""}
+                    onChange={(e) =>
+                      setFormPrevious(e.target.value === "" ? null : Number(e.target.value))
+                    }
+                  >
+                    <option value="">Ninguna</option>
+                    {templates
+                      .filter((t) => t.id !== editing?.id && !t.practice)
+                      .map((t) => (
+                        <option key={t.id} value={t.id}>
+                          {t.title}
+                        </option>
+                      ))}
+                  </select>
+                </label>
+                <p className="ex-open-hint">
+                  Se clasifica con la nota que cuenta de cada estudiante, dentro de su institución y
+                  grado. Esto se puede cambiar en cualquier momento.
+                </p>
+              </fieldset>
+            )}
+
             <div className="ex-selected">
               Preguntas seleccionadas: <b>{formItemIds.length}</b>
               {formItemIds.length === 0 && <span className="warn">Selecciona al menos una pregunta del catálogo.</span>}
             </div>
+
+            <fieldset className="ex-open" aria-label="Preguntas abiertas">
+              <legend>
+                Preguntas abiertas <span className="ex-open-count">{formOpen.length}/6</span>
+              </legend>
+              <p className="ex-open-hint">
+                <b>Respuesta corta:</b> una palabra o un número; la plataforma la califica sola y
+                acepta formas equivalentes (2,5 = 2.5 = 5/2). <b>Con procedimiento:</b> el
+                estudiante sube una foto de su hoja; la IA propone una calificación con la rúbrica
+                y la decisión es tuya. El estudiante nunca ve las respuestas ni la solución.
+              </p>
+              {formOpen.map((q, n) => {
+                const update = (patch: Partial<OpenQuestionInput>) =>
+                  setFormOpen((prev) => prev.map((x, k) => (k === n ? { ...x, ...patch } : x)));
+                return (
+                  <div key={n} className="ex-open-q">
+                    <label className="gm-field">
+                      <span>Tipo de la pregunta abierta {n + 1}</span>
+                      <select
+                        value={q.kind}
+                        onChange={(e) => update({ kind: e.target.value as OpenQuestionInput["kind"] })}
+                      >
+                        <option value="short">Respuesta corta (palabra o número)</option>
+                        <option value="procedure">Con procedimiento (foto, revisión con IA)</option>
+                      </select>
+                    </label>
+                    <label className="gm-field">
+                      <span>Enunciado de la pregunta abierta {n + 1}</span>
+                      <textarea
+                        rows={3}
+                        maxLength={4000}
+                        value={q.statement}
+                        onChange={(e) => update({ statement: e.target.value })}
+                      />
+                    </label>
+                    {q.kind === "short" ? (
+                      <label className="gm-field">
+                        <span>Respuestas aceptadas {n + 1} (una por línea)</span>
+                        <textarea
+                          rows={2}
+                          value={q.accepted_answers.join("\n")}
+                          onChange={(e) =>
+                            update({ accepted_answers: e.target.value.split("\n").slice(0, 10) })
+                          }
+                        />
+                      </label>
+                    ) : (
+                      <label className="gm-field">
+                        <span>Solución de referencia {n + 1} (solo para la IA y las docentes)</span>
+                        <textarea
+                          rows={3}
+                          maxLength={4000}
+                          value={q.reference_solution}
+                          onChange={(e) => update({ reference_solution: e.target.value })}
+                        />
+                      </label>
+                    )}
+                    <button
+                      type="button"
+                      className="btn-soft"
+                      onClick={() => setFormOpen((prev) => prev.filter((_, k) => k !== n))}
+                    >
+                      Quitar pregunta abierta {n + 1}
+                    </button>
+                  </div>
+                );
+              })}
+              {formOpen.length < 6 && (
+                <button
+                  type="button"
+                  className="btn-soft"
+                  onClick={() =>
+                    setFormOpen((prev) => [
+                      ...prev,
+                      { kind: "short", statement: "", accepted_answers: [""], reference_solution: "" },
+                    ])
+                  }
+                >
+                  + Agregar pregunta abierta
+                </button>
+              )}
+            </fieldset>
 
             <div className="gm-foot">
               <button className="btn-soft" onClick={() => setTab("list")}>
@@ -702,6 +1060,10 @@ export function TeacherExams() {
         </div>
       )}
 
+      {reviewFor && <OpenAnswersDrawer template={reviewFor} onClose={() => setReviewFor(null)} />}
+      {classifyFor && (
+        <ClassificationDrawer template={classifyFor} onClose={() => setClassifyFor(null)} />
+      )}
       {resultsFor && (
         <ExamResultsDrawer template={resultsFor} onClose={() => setResultsFor(null)} />
       )}

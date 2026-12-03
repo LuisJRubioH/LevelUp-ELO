@@ -194,6 +194,9 @@ def authenticate_access_token(
         "must_change_password": bool(current.get("must_change_password")),
         # Spec 004 FR-021: what others see of this account comes from it (PvP rival).
         "display_name": current.get("display_name"),
+        # Spec 006 OB (FR-085): set on a read-only account — a teacher account that observes an
+        # institution and may use no teacher route.
+        "observer_institution": current.get("observer_institution"),
     }
 
 
@@ -213,3 +216,26 @@ def require_role(*roles: str):
         return user
 
     return Depends(_check)
+
+
+OBSERVER_READ_ONLY = "Esta cuenta es de solo lectura: entra a la vista de observador."
+NOT_AN_OBSERVER = "Solo una cuenta de observador ve esta vista."
+
+
+def _refuse_observer(user: CurrentUser):
+    """Spec 006 OB (FR-085): a read-only account uses no teacher route — it changes nothing and
+    sees only its own view."""
+    if user.get("observer_institution"):
+        raise HTTPException(status_code=status.HTTP_403_FORBIDDEN, detail=OBSERVER_READ_ONLY)
+    return user
+
+
+def _require_observer(user: CurrentUser):
+    """Spec 006 OB (FR-086): the observer's view is for read-only accounts only."""
+    if user["role"] != "teacher" or not user.get("observer_institution"):
+        raise HTTPException(status_code=status.HTTP_403_FORBIDDEN, detail=NOT_AN_OBSERVER)
+    return user
+
+
+refuse_observer = Depends(_refuse_observer)
+require_observer = Depends(_require_observer)

@@ -203,6 +203,8 @@ export interface AdminUser {
   access_expired?: boolean;
   /** Spec 009 FR-013: the linked identification — the admin sees it; null when none. */
   identification?: string | null;
+  /** Spec 006 OB (FR-085): set on a read-only account — the institution it observes. */
+  observer_institution?: string | null;
 }
 
 /** Spec 004 FR-040: a student the admin creates one by one. */
@@ -470,6 +472,33 @@ export const teacherApi = {
       api_key,
     }),
 
+  /** Spec 006 CL (FR-092 … FR-097): the template's classification per institution and grade. */
+  classification: (template_id: number) =>
+    api.get<Classification>(`/api/teacher/exam-templates/${template_id}/classification`),
+
+  /** Spec 006 FR-065: a template's open answers, by code. */
+  openAnswers: (template_id: number) =>
+    api.get<OpenAnswerReview[]>(`/api/teacher/exam-templates/${template_id}/open-answers`),
+
+  /** Spec 006 FR-066: the teacher's grade, with its reason, recorded. */
+  gradeOpenAnswer: (answer_id: number, grade: OpenGrade, reason: string) =>
+    api.put<{ id: number; grade: OpenGrade; manual: boolean }>(
+      `/api/teacher/open-answers/${answer_id}/grade`,
+      { grade, reason },
+    ),
+
+  /** Spec 006 FR-065: a procedure's photo as an object URL. */
+  openAnswerPhoto: async (answer_id: number): Promise<string> => {
+    const { useAuthStore } = await import("../stores/authStore");
+    const token = useAuthStore.getState().accessToken;
+    const r = await fetch(`${API_BASE}/api/teacher/open-answers/${answer_id}/photo`, {
+      headers: token ? { Authorization: `Bearer ${token}` } : {},
+      credentials: "include",
+    });
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    return URL.createObjectURL(await r.blob());
+  },
+
   /** The submitted file as an object URL with its type: a photo, or a PDF as uploaded. */
   procedureImage: async (submission_id: number): Promise<{ url: string; type: string }> => {
     const { useAuthStore } = await import("../stores/authStore");
@@ -490,6 +519,43 @@ export const teacherApi = {
 
   downloadXlsx: () => _downloadBlob("/api/teacher/export/xlsx", "levelup_datos_completos.xlsx"),
 
+  /** Spec 006 TB (FR-107, FR-108): the final's board while the finalists answer. */
+  boardLive: (templates: string) =>
+    api.get<BoardLive>(`/api/teacher/board/live?templates=${encodeURIComponent(templates)}`),
+
+  /** Spec 006 TB (FR-109 … FR-111): the podium and the main prize, once every grade is decided. */
+  boardAwards: (templates: string, criterion: BoardCriterion) =>
+    api.get<BoardAwards>(
+      `/api/teacher/board/awards?templates=${encodeURIComponent(templates)}&criterion=${criterion}`,
+    ),
+
+  /** Spec 007 EX (FR-080): the teacher's League exhibitions, the latest first. */
+  exhibitions: () => api.get<{ exhibitions: LeagueExhibition[] }>("/api/teacher/league/exhibitions"),
+
+  /** Spec 007 EX (FR-080): opens a subject's exhibition for some minutes. */
+  openExhibition: (body: { course_id: string; minutes: number; title: string }) =>
+    api.post<LeagueExhibition>("/api/teacher/league/exhibitions", body),
+
+  /** Spec 007 EX (FR-080): ends an open exhibition now. */
+  closeExhibition: (id: number) => api.delete<void>(`/api/teacher/league/exhibitions/${id}`),
+
+  /** Spec 006 IF (FR-106): the institutions of the teacher's groups. */
+  institutions: () => api.get<{ institutions: string[] }>("/api/teacher/institutions"),
+
+  /** Spec 006 IF (FR-106): an institution's report as a PDF or an Excel sheet. */
+  downloadInstitutionReport: (institution: string, format: RecordFormat) =>
+    _downloadBlob(
+      `/api/teacher/institution-report?institution=${encodeURIComponent(institution)}&format=${format}`,
+      `informe.${format}`,
+    ),
+
+  /** Spec 006 AC (FR-099): a template's record — a PDF to sign or an Excel sheet. */
+  downloadRecord: (template_id: number, format: RecordFormat) =>
+    _downloadBlob(
+      `/api/teacher/exam-templates/${template_id}/record?format=${format}`,
+      `acta-${template_id}.${format}`,
+    ),
+
   // ── Sprint C: plantillas de examen del docente ───────────────────────────
   allCourses: () => api.get<{ id: string; name: string; block: string }[]>("/api/teacher/courses"),
 
@@ -507,6 +573,15 @@ export const teacherApi = {
     title: string;
     time_limit_min: number;
     item_ids: string[];
+    open_questions?: OpenQuestionInput[];
+    max_attempts?: number;
+    practice?: boolean;
+    open_weight?: number;
+    draw_count?: number;
+    /** Spec 006 CL: how many of each institution and grade go on, ties, previous phase. */
+    quota?: number;
+    tie_rule?: TieRule;
+    previous_template_id?: number | null;
   }) => api.post<ExamTemplate>("/api/teacher/exam-templates", input),
 
   updateExamTemplate: (
@@ -515,6 +590,15 @@ export const teacherApi = {
       title?: string;
       time_limit_min?: number;
       item_ids?: string[];
+      open_questions?: OpenQuestionInput[];
+      max_attempts?: number;
+      practice?: boolean;
+      open_weight?: number;
+      draw_count?: number;
+      /** Spec 006 CL: how many of each institution and grade go on, ties, previous phase. */
+      quota?: number;
+      tie_rule?: TieRule;
+      previous_template_id?: number | null;
     },
   ) => api.patch<ExamTemplate>(`/api/teacher/exam-templates/${id}`, patch),
 
@@ -568,7 +652,7 @@ export interface ExamTopicStat {
   correct: number;
   accuracy: number;
 }
-/** Spec 006 FR-033: one student's first submission. */
+/** Spec 006 FR-033, IN (FR-070): the attempt that counts for one student. */
 export interface ExamStudentResult {
   user_id: number;
   name: string;
@@ -576,11 +660,18 @@ export interface ExamStudentResult {
   correct: number;
   total: number;
   score_pct: number;
+  /** Spec 006 IN (FR-072): the attempt's grade, weighted; pending while a procedure waits. */
+  grade?: number;
+  grade_pending?: boolean;
+  attempts?: number;
   answers: { item_id: string; is_correct: boolean; selected_option: string | null }[];
 }
 
 export interface ExamResults {
   title: string;
+  max_attempts?: number;
+  practice?: boolean;
+  open_weight?: number;
   students?: ExamStudentResult[];
   n_sessions: number;
   n_students: number;
@@ -614,6 +705,164 @@ export interface ExamTemplate {
   /** Spec 006: false = a draft no student sees (FR-030); true = items locked (FR-031). */
   assigned?: boolean;
   locked?: boolean;
+  /** Spec 006 FR-060: the open questions, with the reference solution only the teacher sees. */
+  open_questions?: OpenQuestionStored[];
+  /** Spec 006 IN: attempts (0 = unlimited), practice test, weight (%) of the open questions. */
+  max_attempts?: number;
+  practice?: boolean;
+  open_weight?: number;
+  /** Spec 006 SO: multiple-choice items each attempt draws from the template (0 = all). */
+  draw_count?: number;
+  /** Spec 006 CL: quota per institution and grade (0 = a ranking), tie rule, previous phase. */
+  quota?: number;
+  tie_rule?: TieRule;
+  previous_template_id?: number | null;
+}
+
+/** Spec 006 TB: the main prize's criterion — option A or option B of the project. */
+export type BoardCriterion = "percentage" | "standardized";
+
+export interface BoardLive {
+  generated_at: string;
+  tests: {
+    template_id: number;
+    title: string;
+    weights: { multiple_choice: number; open: number; open_kinds: string[] };
+  }[];
+  institutions: {
+    institution: string;
+    finalists: {
+      code: string;
+      template_id: number;
+      right: number;
+      answered: number;
+      total: number;
+      status: "not_started" | "answering" | "submitted";
+    }[];
+  }[];
+}
+
+export interface BoardPlace {
+  name: string;
+  institution: string;
+  grade: number | null;
+}
+
+export interface BoardAwards {
+  ready: boolean;
+  pending: number;
+  criterion: BoardCriterion;
+  grades: {
+    template_id: number;
+    title: string;
+    level: number | null;
+    podium: (BoardPlace & { position: number; tied: boolean })[];
+  }[];
+  prize: (BoardPlace & { score: number; title: string })[];
+}
+
+/** Spec 007 EX: a subject's League exhibition. */
+export interface LeagueExhibition {
+  id: number;
+  course_id: string;
+  teacher_id: number;
+  title: string;
+  starts_at: string;
+  ends_at: string;
+  open: boolean;
+}
+
+/** Spec 006 AC: a record's file. */
+export type RecordFormat = "pdf" | "xlsx";
+
+export interface AdminExamTemplate {
+  id: number;
+  title: string;
+  course_id: string;
+  teacher: string | null;
+  created_at: string;
+}
+
+/** Spec 006 CL: `all` — every student tied at the cut goes on; `break` — the tie-breaks. */
+export type TieRule = "all" | "break";
+
+export type ClassificationStatus = "qualifies" | "out" | "tied" | "absent" | "ranked";
+
+export interface ClassificationRow {
+  user_id: number;
+  name: string;
+  grade: number | null;
+  pending: boolean;
+  open_score: number | null;
+  top_score: number | null;
+  previous: number | null;
+  attempts: number;
+  rank: number | null;
+  status: ClassificationStatus;
+}
+
+export interface ClassificationBlock {
+  institution: string;
+  level: number | null;
+  closed: boolean;
+  unresolved: boolean;
+  rows: ClassificationRow[];
+}
+
+export interface Classification {
+  template_id: number;
+  title: string;
+  practice: boolean;
+  quota: number;
+  tie_rule: TieRule;
+  previous_template_id: number | null;
+  blocks: ClassificationBlock[];
+}
+
+export interface OpenQuestionInput {
+  kind: "short" | "procedure";
+  statement: string;
+  accepted_answers: string[];
+  reference_solution: string;
+}
+
+export interface OpenQuestionStored extends OpenQuestionInput {
+  id: number;
+}
+
+/** Spec 006 FR-065, FR-066: a short answer's grade, or a procedure's four levels 0–3. */
+export type OpenGrade =
+  | { correct: boolean }
+  | { comprension: number; estrategia: number; ejecucion: number; justificacion: number };
+
+export interface OpenGradeChange {
+  changed_at: string;
+  grade_before: OpenGrade | null;
+  grade_after: OpenGrade;
+  reason: string;
+}
+
+/** Spec 006 FR-065: an open answer as the template's teacher reviews it — by code, never by name. */
+export interface OpenAnswerReview {
+  id: number;
+  code: string;
+  question_id: number;
+  position: number;
+  kind: "short" | "procedure";
+  statement: string;
+  accepted_answers: string[];
+  reference_solution: string;
+  answer_text: string;
+  has_photo: boolean;
+  /** Spec 006 CO: the codes of other answers of the template sent with the same photo. */
+  same_photo_as?: string[];
+  auto_correct: boolean | null;
+  ai_status: string;
+  ai_levels: Record<string, number> | null;
+  ai_feedback: string | null;
+  grade: OpenGrade | null;
+  manual: boolean;
+  changes: OpenGradeChange[];
 }
 
 export interface ItemCatalogEntry {
@@ -672,8 +921,23 @@ export const adminApi = {
   resetPassword: (user_id: number) =>
     api.post<TemporaryPassword>(`/api/admin/users/${user_id}/reset-password`),
 
+  /** Spec 006 AC (FR-102): every template not archived, to pick a record. */
+  examTemplates: () =>
+    api.get<{ templates: AdminExamTemplate[] }>("/api/admin/exam-templates"),
+
+  /** Spec 006 AC (FR-102): the record with each student's identification — the admin's alone. */
+  downloadRecord: (template_id: number, format: RecordFormat) =>
+    _downloadBlob(
+      `/api/admin/exam-templates/${template_id}/record?format=${format}`,
+      `acta-${template_id}.${format}`,
+    ),
+
   createTeacher: (body: { username: string; email?: string }) =>
     api.post<TemporaryPassword>("/api/admin/teachers", body),
+
+  /** Spec 006 OB (FR-085): a read-only account of an institution; the password comes back once. */
+  createObserver: (body: { username: string; institution: string }) =>
+    api.post<TemporaryPassword & { institution: string }>("/api/admin/observers", body),
 
   /** Spec 004 FR-040: the temporary password comes back once. */
   createStudent: (body: CreateStudentBody) =>
@@ -746,4 +1010,27 @@ export const adminApi = {
     teacher_id: number,
     body: { name: string; course_id: string | null; institution: string | null; grade: number | null }
   ) => api.post<{ group_id: number; name: string }>(`/api/admin/teachers/${teacher_id}/groups`, body),
+
+  /** Spec 009 GB: one group per institution × grade for a teacher — the plan, then the groups. */
+  createGroupsBatch: (
+    teacher_id: number,
+    body: { institutions: string[]; grades: number[]; olympiad: boolean; dry_run: boolean }
+  ) => api.post<GroupBatchReply>(`/api/admin/teachers/${teacher_id}/groups/batch`, body),
 };
+
+export interface GroupBatchRow {
+  institution: string;
+  grade: number;
+  name: string;
+  course_id: string | null;
+  action: "create" | "exists";
+  result?: "created" | "exists" | "error";
+  message?: string | null;
+}
+
+export interface GroupBatchReply {
+  dry_run: boolean;
+  rows: GroupBatchRow[];
+  to_create?: number;
+  created?: number;
+}

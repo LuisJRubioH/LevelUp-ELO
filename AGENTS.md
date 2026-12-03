@@ -57,6 +57,7 @@ ADMIN_PASSWORD=testadmin123 python -m pytest tests/ --ignore=tests/e2e -q   # al
 python scripts/db_sync_check.py          # if a repository changed (mandatory)
 python scripts/validate_bank.py          # if items/ changed
 python scripts/build_epa8_bank.py --check   # if items/ changed (spec 008 FR-012)
+python scripts/build_olympiad_bank.py --check   # if items/ changed (spec 008 FR-039)
 cd frontend && pnpm run build            # if frontend/ changed
 python scripts/check_traceability.py     # if specs/ or a test it cites changed (--run: also runs them)
 black --check --line-length=100 src/ tests/ scripts/
@@ -70,6 +71,7 @@ $env:ADMIN_PASSWORD = "testadmin123"; python -m pytest tests/ --ignore=tests/e2e
 python scripts/db_sync_check.py
 python scripts/validate_bank.py
 python scripts/build_epa8_bank.py --check
+python scripts/build_olympiad_bank.py --check
 Push-Location frontend; pnpm run build; Pop-Location
 ```
 
@@ -381,7 +383,11 @@ Orphaned matches are closed as `abandoned` with reason `orphaned`
 5 minutes (`sweep_orphaned_matches`, survey 007 V22). Shutdown only stops the sweep; it never
 closes a match. A match whose player's account expires is closed by `pvp.abandon_matches_of` →
 `abandon_pvp_match` — no rating change, both players told why, under the same `match.finished`
-guard as the normal close, so it ends once (spec 004 FR-051, FR-052).
+guard as the normal close, so it ends once (spec 004 FR-051, FR-052). Spec 007 EX: while a teacher
+keeps a subject's exhibition open (`pvp_exhibitions`), a first frame with `"exhibition": true`
+joins its own queue (`queue_key`; 4415 with none open) — no rating nor institution needed, real
+students of any institutions meet (`may_meet(…, exhibition=True)`), test users still apart — and
+every match is unrated with reason `exhibition`, closed like `daily_cap`.
 
 ---
 
@@ -612,10 +618,20 @@ Four layers in `src/` (R2). Rationale: [`docs/arquitectura.md`](docs/arquitectur
 - `pvp/admission.py` — `entry_refusal`, `may_meet`, `institution_key`: who may enter the League (a
   rating in the subject; a real student, an institution) and who may meet whom (test users only
   with test users, real students only of one institution) (spec 007 FR-020 … FR-022).
+- `pvp/exhibition.py` — `EXHIBITION_REASON`, `queue_key`, `valid_minutes`: the exhibition's own
+  queue (spec 007 EX).
 - `selector/item_selector.py` — `AdaptiveItemSelector`: pre-filter `D ∈ [R−250, R+250]`, target
   `P ∈ [0.40, 0.75]` widened ±0.05 per step (max 10), random pick among candidates within 95 % of
   the best `P(1−P)`.
-- `learning/` — nodes, map, lessons (V2-R11 … V2-R18).
+- `learning/` — nodes, map, lessons (V2-R11 … V2-R18); `prealgebra.lesson_course` — the course
+  whose route progress a course reads and writes (Álgebra básica, and every olympiad course: spec
+  003 OL).
+- `bank/` — `rules.py` (V), `catalogue.py` (C), `recalibration.py` (L), `olympiad.py` (O),
+  `pensamiento.py` (spec 006 IF: a topic read as MEN's mathematical thinking, for the institutions'
+  report; the committee reviews the table).
+- `exams/` — `order.py` (AL), `open_answers.py` (AB), `attempts.py` (IN), `draw.py` (SO),
+  `results.py` (X2), `classification.py` (CL), `record.py` (AC), `report.py` (IF), `board.py` (TB:
+  the final's board — codes, live progress, podium, main prize by option A or B).
 - `katia/katia_messages.py` — predefined KatIA messages by score band and streak.
 
 **`application/services/`** — `student_service.py` (`process_answer`, `get_next_question`,
@@ -629,7 +645,13 @@ both ways by `tests/unit/application/test_repository_contracts.py`.
 `security/hashing_service.py`, `ml/calibration.py` (isotonic calibrator, display only).
 
 **`api/`** — `main.py`, `config.py` (settings + `validate_runtime()`), `dependencies.py`,
-`routers/{student,teacher,ai,auth,…}.py`, `websocket/{pvp,notifications}.py`.
+`routers/{student,teacher,observer,ai,auth,…}.py`, `exam_attempts.py` (a template's graded
+attempts and the one that counts, shared by the teacher's results and the observer, spec 006 OB),
+`exam_submission.py` (GS), `classification.py` (CL), `exam_record.py` (AC),
+`institution_report.py` and `pdf_render.py` (IF), `final_board.py` (TB: `/api/teacher/board/live`
+and `/awards`, projected at `/teacher/board?templates=…` — codes only until every grade is
+decided),
+`websocket/{pvp,notifications}.py`.
 
 **`frontend/src/`** — `api/client.ts` (HTTP client), `stores/` (Zustand), `pages/Student/`,
 `pages/Teacher/`, `components/KatIA/SocraticChat.tsx`, `i18n/` (es is the source of truth, en
@@ -672,20 +694,24 @@ Never `pg_advisory_lock` or `pg_advisory_xact_lock` — `statement_timeout=60s` 
 
 | Table | Key fields |
 |---|---|
-| `users` | `role`, `approved`, `active`, `group_id`, `education_level`, `grade`, `is_test_user`, `rating_deviation`, `current_elo` (legacy, not written), `email` (partial UNIQUE, NULL ok), `security_version`, `must_change_password`, `display_name` (spec 004: what classmates and teachers see; NULL → the username), `access_until` (spec 004 E3: last day of access, inclusive, Colombian time; NULL never expires), `recovery_email` (spec 009 FR-018: not unique, never read by sign-in; `email` stays the sign-in e-mail) |
+| `users` | `role`, `approved`, `active`, `group_id`, `education_level`, `grade`, `is_test_user`, `rating_deviation`, `current_elo` (legacy, not written), `email` (partial UNIQUE, NULL ok), `security_version`, `must_change_password`, `display_name` (spec 004: what classmates and teachers see; NULL → the username), `access_until` (spec 004 E3: last day of access, inclusive, Colombian time; NULL never expires), `recovery_email` (spec 009 FR-018: not unique, never read by sign-in; `email` stays the sign-in e-mail), `observer_institution` (spec 006 OB: set on a read-only teacher account — the institution it observes; NULL for every other account) |
 | `student_course_topic_elo` | PK `(user_id, course_id, topic)`, `current_elo`, `rd`, `origin`, `approximate`, `legacy_source_key`, `reconciled_at` — the rating (R15) |
 | `student_topic_elo` | PK `(user_id, topic)` — legacy rows, read only by reconciliation |
 | `student_course_topic_elo_archive` | spec 008 T: fine-topic ratings merged into their coarse topic by `scripts/repairs/merge_fine_topic_ratings.py` (rule A), with `merged_into` |
 | `groups` | unique `(teacher_id, name_normalized)`, `invite_code`, `institution` and `grade` (spec 009 N26 (a): what the import pairs a file's institution and grade with; NULL when not set) |
 | `group_invitations` | single-use invitations (spec 001 delivery INV): `token` UNIQUE (10 chars, stored without the hyphen), `group_id`, `created_by`, `expires_at`, `used_by`/`used_at`, `revoked_at`. V2 no longer reads `groups.invite_code` (only frozen V1 does) |
-| `items` | `difficulty`, `rating_deviation`, `image_url`, `tags` (JSON array), `subtopic`, `retired_at` (spec 008 L: NULL = in circulation; never deleted), `bank_difficulty` (the bank value last synced; NULL until the first sync after L) |
+| `items` | `difficulty`, `rating_deviation`, `image_url`, `tags` (JSON array), `subtopic`, `retired_at` (spec 008 L: NULL = in circulation; never deleted), `bank_difficulty` (the bank value last synced; NULL until the first sync after L), `reserved_at` (spec 008 R: NOT NULL = served only through a teacher's template) |
 | `item_difficulty_changes` | spec 008 L: every difficulty change that is not an answer — `item_id`, `previous_difficulty`, `new_difficulty`, `source` (`sync`/`bank`/`dstar`), `detail`, `changed_at` |
 | `attempts` | `elo_before`, `elo_after`, `elo_valid`, `prob_failure`, `expected_score`, `time_taken`, `request_id` |
 | `procedure_submissions` | `storage_url` (relative), `image_data` (BYTEA fallback), `ai_proposed_score` (never moves rating), `teacher_score`, `elo_delta` (computed), `elo_applied`, `file_hash`, `contribution` (net amount applied; NULL = unknown, B7-P1), `contribution_origin`, `review_round`, `is_copy`; unique `(student_id, item_id)` when no duplicate exists |
 | `procedure_gradings`, `procedure_files`, `procedure_uploads` | block 7: every grading (unique per review round); each file's first sender; each student's uploads (unique `(student_id, file_hash)`) |
 | `pvp_matches` | `status` (active/finished/abandoned), `course_id`, applied deltas, `elo_reason_p1/p2` |
+| `pvp_exhibitions` | spec 007 EX: a subject's exhibition (`course_id`, `teacher_id`, `title`, `starts_at`, `ends_at`); open while `ends_at` is ahead |
 | `pvp_answers` | every judged League answer (`match_id`, `user_id`, `item_id`, `is_correct`, `answered_at`); read only by the statistics, the teacher's panel and the «Liga» sheet (spec 007 S), never by a rating |
-| `exam_sessions` | `global_elo_after` + `global_elo_status` (`rated`/`pending`; NULL = before spec 001, unknown) — the overall rating at submission |
+| `exam_open_questions`, `exam_open_answers`, `exam_open_grade_changes` | spec 006 AB: a template's open questions, `kind` `short` (`accepted_answers`, graded on submission with no AI, `auto_correct`) or `procedure` (`reference_solution`; a photo kept as procedures are, R9: `storage_url` or `image_data`, `file_hash`) — neither answer nor reference sent to a student; `ai_status` (`auto`/`pending`/`blank`/`proposed`/`failed`/`no_key`), `ai_levels`, `ai_feedback` the vision model's proposal; `teacher_levels` (the teacher's grade: `{"correct"}` or four levels), `verified_by`, `verified_at` and every manual grade in `exam_open_grade_changes` (who, when, before, after, reason) — AB3. Spec 006 CO: a procedure's row is created at the session's start (`ensure_open_answer_codes`; no text, `submitted_at` NULL) so its code `R-000123` exists before the photo — the code the student writes on the sheet; every read that means "an answer" filters `submitted_at IS NOT NULL`. The queue and the «Abiertas» sheet mark answers of a template sharing a `file_hash` |
+| `exam_sessions` | `global_elo_after` + `global_elo_status` (`rated`/`pending`; NULL = before spec 001, unknown) — the overall rating at submission; `active_session_id` (spec 006 IN: the session it came from, which keys its open answers; NULL before IN); `ran_out` (spec 006 AC: sent when the time ran out, GS — the records note it) |
+| `exam_template_rules` | spec 006 IN: PK `template_id`, `max_attempts` (default 1, 0 = unlimited), `practice` (a «simulacro», never counted by a classification), `open_weight` (0–100 % of an attempt's grade), `draw_count` (spec 006 SO: N > 0 makes the template a bank — each attempt takes N items, one per difficulty band, and one open question of each kind, the unseen first, `src/domain/exams/draw.py`; the session keeps its draw in `active_exam_sessions.open_question_ids`, NULL = all); `quota`, `tie_rule` (`all`/`break`), `previous_template_id` (spec 006 CL: the classification per institution and grade, `src/domain/exams/classification.py` + `api/classification.py`, `GET /api/teacher/exam-templates/{id}/classification`; a template naming a previous phase is listed and started only by its qualifiers in a closed block — `admitted_to`). No row = the defaults. An attempt = a submission or a session run out unsubmitted — since spec 006 GS graded from its saved answers and recorded as a submission marked `ran_out` (`api/exam_submission.py::finish_ran_out_sessions`: a sweep every minute and before every read that shows attempts); with several, the best grade counts (`src/domain/exams/attempts.py`) |
+| `exam_saved_answers`, `exam_saved_open_texts` | spec 006 GU: each answer as the student marks it — PK `(session_id, item_id)` with `selected_option`; PK `(session_id, question_id)` with `answer_text` (short questions); `saved_at`. Written by `PUT /api/student/exam/saved-answer` and `/saved-open-answer` (own running session only), returned on a resume; the submission still grades from what it carries |
 | `lesson_interactions` | the current answer per (student, course, node, interaction): the completion rule reads it (spec 003 L3) |
 | `lesson_answers` | every answer in order, append-only (spec 003 L4, FR-040): `is_expected`, `misconception_tag`; the teacher reads it without `selected_option` (N11) |
 | `lesson_outcomes` | PK `(user_id, course_id, node_id)`: the post-diagnostic outcome `gain`/`flat` the server stores (FR-041) |
@@ -730,6 +756,20 @@ course with no entry or no name, a semillero file outside that pattern, and a ca
 no bank file (spec 008 FR-020, FR-021).
 Blocks: `Universidad` · `Colegio` · `Concursos` · `Semillero`.
 
+**Olympiad courses** (spec 008 O, 2027 municipal olympiad): «Olimpiada 6.°» … «Olimpiada 11.°»,
+`items/bank/semillero/olimpiada_<g>.json`, block Semillero, grade g — in the catalogue of a semillero
+student of grade g only (the catalogue's `semillero_grade` reads `olimpiada_<g>`; its participants
+are imported as semillero with the form's grade). **Never edit these banks by hand**: they are
+`scripts/build_olympiad_bank.py`'s output — every non-reserved item of the grade's Semillero courses
+and of its Colegio courses (`OLYMPIAD_COLEGIO` in `src/domain/bank/olympiad.py`: 6–7 Aritmética
+básica; 8 Álgebra básica + EPA8; 9 Álgebra básica; 10–11 Trigonometría + Álgebra básica), copied
+under `OLI<g>-<source id>`, then the course's own items (its tests' unseen questions, usually
+`"reserved": true`) from `items/source/olimpiada/olimpiada_<g>.json`, ids prefixed `OLI<g>-`. After
+editing a source bank, the table or an own item: run the generator, then
+`python scripts/update_id_manifest.py`; CI runs `--check`. An id that stops being produced is
+written back retired (FR-011). Their lessons are Álgebra básica's route with its progress (spec 003
+OL, `lesson_course`).
+
 **An item's life** (spec 008 L):
 
 - **Retiring** (FR-030, FR-033): `"retired": true` (a JSON boolean) takes an item out of practice,
@@ -740,6 +780,12 @@ Blocks: `Universidad` · `Colegio` · `Concursos` · `Semillero`.
   (guard: `test_spec008_l_only_serving_reads_filter_retired_items`). A retired item does not count
   for the small-topic warning. Items a database holds but no bank file carries:
   `scripts/repairs/retire_orphan_items.py` (counts; `--apply` retires).
+- **Reserving** (spec 008 R, FR-035): `"reserved": true` (a JSON boolean) keeps an item out of
+  practice, the diagnostic, standard exams, PvP, the map and the block counts; only a teacher's
+  template serves it — unseen test questions, e.g. the 2027 municipal olympiad's. The sync stamps
+  `items.reserved_at`; `get_items_from_db(..., include_reserved=True)` is asked only by the
+  template paths (`api/routers/teacher.py`, `_items_from_template`). Remove the mark to serve it
+  everywhere. A reserved item does not count for the small-topic warning.
 - **Difficulty** (FR-031): a bank value edited since the last sync (`bank_difficulty`) wins over
   the calibrated one and is recorded in `item_difficulty_changes` (source `sync`); an untouched
   value keeps the calibration; the item's RD is never touched. Item-difficulty writers: the answer
@@ -796,6 +842,19 @@ fails or does not answer in time is a 502/503 with a fixed message — never exc
   (`(score − 50) × 0.2`, FR-001).
 - **Teacher analysis** (`POST /api/teacher/student/{id}/ai-analysis`): receives the student's
   procedure statistics (FR-015).
+- **Open answers** (spec 006 AB): a **short answer** is graded on submission against the
+  accepted answers, equivalents counted (`short_answer_is_right`: case, accents, spaces; 2,5 = 2.5 =
+  5/2) — no AI. A **procedure** is a photo (`POST /api/student/exam/open-photo`); after the
+  submission `api/open_answer_review.py` sends each photo to Groq's vision model
+  (`rubric_from_image`, procedure function's key or the general key) for a level 0–3 on four
+  criteria (`src/domain/exams/open_answers.py`); the prompt names the answer by its code
+  (`R-000123`), never the student. The AI proposes; the teacher decides (AB3): the queue
+  `GET /api/teacher/exam-templates/{id}/open-answers` by code, `PUT /api/teacher/open-answers/{id}/grade`
+  with a required reason (5–500), each manual grade recorded in `exam_open_grade_changes` in the
+  grade's transaction (`grade_open_answer`, both engines). The grade that counts is
+  `current_grade`: the teacher's, else a short answer's automatic one or a blank procedure's 0 —
+  never the AI's proposal. The student sees when and why (`GET /api/student/exam/open-results`),
+  never who; the XLSX sheet «Abiertas» carries the record.
 - **KatIA assets**: V1 reads `KatIA/` — always the compressed GIFs (`correcto_compressed.gif`,
   `errores_compressed.gif`); the originals are 69 MB. V2 serves their animated-WebP conversions
   and an 800 px portrait from `frontend/public/katia/` (D6). Predefined messages:
@@ -828,9 +887,18 @@ fails or does not answer in time is a 502/503 with a fixed message — never exc
   · problem reports.
 - **teacher** — approval required · ELO dashboard · procedure review · AI analysis · CSV/XLSX export
   · cross-level invite codes.
+- **observer** (spec 006 OB) — a teacher account with `users.observer_institution` set, created by
+  the admin (`POST /api/admin/observers`): reads `GET /api/observer/summary` — its institution's
+  students (by main group, `comparable_key`), their participation, the results of the tests
+  assigned to their groups and the manual grade changes, never who — and nothing else: every
+  teacher route refuses it (`refuse_observer`), it owns no group, it exports nothing.
 - **admin** — approves teachers · reassigns students (audited) · activates/deactivates users ·
   problem-report notifications · imports students from the form's export, links and unlinks
-  identifications, creates groups for a teacher (spec 009 I1).
+  identifications, creates groups for a teacher (spec 009 I1) — one by one, or in a batch of one
+  per institution × grade with the grade's olympiad course, previewed first and skipping pairs that
+  already have a group (spec 009 GB, `POST /api/admin/teachers/{id}/groups/batch`) · downloads
+  each test's record with the students' identifications (spec 006 AC, «Actas»; the teacher's
+  record, from the classification, carries display names only).
 
 ## Test users (local seed data)
 

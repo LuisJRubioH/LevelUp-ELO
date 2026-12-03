@@ -17,6 +17,16 @@ export interface AuthUser {
   email: string | null;
   /** Spec 004 FR-020: the account's own display name; null on accounts without one. */
   display_name?: string | null;
+  /** Spec 006 OB (FR-085): the institution a read-only account observes; null otherwise. */
+  observer_institution?: string | null;
+}
+
+/** Where an account starts: the observer's view, or its role's home (spec 006 OB, FR-085). */
+export function homeFor(
+  user: { role?: string; observer_institution?: string | null } | null | undefined,
+): string {
+  if (user?.observer_institution) return "/observer";
+  return user?.role === "teacher" ? "/teacher" : user?.role === "admin" ? "/admin" : "/student";
 }
 
 interface AuthState {

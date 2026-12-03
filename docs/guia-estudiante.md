@@ -6,16 +6,28 @@ Cómo funciona Oulad, en el orden en que te lo vas a encontrar.
 
 ## 1 · Entrar
 
-Te registras con usuario, correo y contraseña, y eliges tu **nivel**: Colegio,
-Universidad, Semillero o Concursos. El nivel decide qué materias ves — no lo
-cambies a mitad de curso sin avisarle a tu docente.
+Tu cuenta no la creas tú: la crea el **administrador** de la plataforma. Hay dos
+formas, y tu docente te dice cuál es la tuya:
+
+- **Importado desde el formulario de inscripción** — tu usuario y tu contraseña
+  inicial son tu número de identificación. No es obligatorio cambiar la
+  contraseña, pero puedes hacerlo cuando quieras, y conviene.
+- **Creado uno por uno** — recibes un usuario y una contraseña temporal, que la
+  plataforma te pide cambiar la primera vez que entras.
+
+Tu cuenta tiene un **nivel**: Colegio, Universidad, Semillero o Concursos. El
+nivel decide qué materias ves.
+
+Tus compañeros y tu docente ven tu **nombre para mostrar**, nunca tu usuario ni tu
+identificación. Tu acceso puede tener una fecha de fin; cuando llega, la sesión se
+cierra.
 
 Si tu docente te dio un **código de invitación**, úsalo desde Materias: te mete
 directo a su grupo, incluso si su grupo es de otro nivel. Cada código sirve para
 una sola persona, así que no lo compartas. Si te dice que ya fue usado o que
 venció, pídele uno nuevo a tu docente.
 
-Puedes entrar después con tu usuario **o** con tu correo.
+Puedes entrar con tu usuario **o**, si tu cuenta tiene uno, con tu correo.
 
 ---
 
@@ -36,6 +48,11 @@ que todos los demás.
 
 Después del diagnóstico, la materia se abre en dos caminos: **Practicar** o
 **Mapa**.
+
+**Si participas en la Olimpiada Municipal**, en Semillero verás también la materia
+**Olimpiada** de tu grado (por ejemplo, «Olimpiada 8.°»). Reúne preguntas del
+Semillero de tu grado y de Colegio, y sus lecciones son las de Álgebra básica: lo
+que avances en una se ve en la otra, no tienes que repetirlas.
 
 ---
 
@@ -118,17 +135,17 @@ Cada pantalla tiene siempre la misma forma, y conviene saberla:
 
 | Zona | Qué pasa |
 |---|---|
-| **Explorar** | Dos preguntas rápidas antes de enseñarte nada, y un intento tuyo antes de ver la solución |
+| **Explorar** | Tres preguntas rápidas antes de enseñarte nada, y un intento tuyo antes de ver la solución |
 | **Construir** | El descubrimiento, la definición y dos ejemplos resueltos paso a paso |
 | **⚠ Error** | Un ejemplo **mal resuelto**, a propósito, con el error más común del tema |
 | **Tu turno** | Práctica con pistas en tres niveles: una empujadita, una guía, y la solución |
-| **Cerrar** | Un cierre que ordena lo aprendido y las mismas preguntas del principio |
+| **Cerrar** | Un cierre que ordena lo aprendido y tres preguntas como las del principio, con otros casos |
 
 Dos cosas que suelen confundir:
 
-- **Las dos preguntas del principio no se corrigen.** Te dice «Anotado.
+- **Las tres preguntas del principio no se corrigen.** Te dice «Anotado.
   Seguimos.» y ya. No es un error: son la medida de con qué llegaste, para
-  compararla con las mismas preguntas al final. Si te las corrigiera, dejarían
+  compararla con tres preguntas del mismo tipo al final. Si te las corrigiera, dejarían
   de medir nada.
 - **La zona de error existe para que te equivoques ahí y no en el examen.** Ese
   ejemplo está mal a propósito y te pregunta qué tan seguro estabas antes de
@@ -146,6 +163,11 @@ para no hacerlo, por más que se lo pidas. Responde con preguntas que te acercan
 
 Aparece en tres sitios: el chat durante la práctica, los comentarios cuando te
 califican un procedimiento, y como narradora de las lecciones guiadas.
+
+**Lo que le escribes no se guarda.** La conversación se borra cuando respondes la
+pregunta, pasas a la siguiente, cierras sesión o pasan 24 horas sin escribir. Tu
+docente no lee tus mensajes: solo ve un resumen — si superaste la dificultad,
+cuántos turnos tomó y en qué tipo de dificultad estabas.
 
 ---
 
@@ -185,6 +207,36 @@ En **Exámenes** hay dos tipos:
 Tienen cronómetro global, mapa de respuestas para saltar entre preguntas y
 resumen al final.
 
+**Los exámenes no mueven tu ELO.** Te dan una calificación, pero tu puntaje solo
+se mueve practicando, en la Liga y con los procedimientos que califica tu docente.
+
+**Intentos.** Algunos exámenes del docente permiten más de un intento: la lista dice
+cuántos te quedan y cuenta tu mejor nota. Un intento se gasta al enviarlo o si se acaba
+el tiempo sin enviarlo. Un **simulacro** es una prueba de práctica: puedes repetirlo y
+no cuenta para la clasificación. En la olimpiada compites con los estudiantes de tu
+misma institución y grado, con tu mejor nota; la **fase 2** y la final solo aparecen en
+tu lista si clasificaste en la fase anterior, cuando su clasificación queda cerrada.
+
+**Preguntas abiertas.** Algunos exámenes del docente terminan con preguntas
+abiertas. Si piden una **respuesta corta**, escribe solo la palabra o el número:
+se califica al enviar y da igual si escribes 2,5, 2.5 o 5/2. Si piden un
+**procedimiento**, la pregunta te muestra un **código** (por ejemplo, R-000123):
+escríbelo en tu hoja, **sin tu nombre**, resuelve y sube una foto clara; la califica
+una docente. En la pantalla de Exámenes, **Tus preguntas
+abiertas** te muestra cómo quedó cada una y, si una docente cambió una calificación
+a mano, cuándo y por qué.
+
+**Tus respuestas se guardan al marcarlas.** Cada opción que eliges llega al servidor
+en ese momento (arriba dice «Respuestas guardadas»). Si se te apaga el celular, entra
+desde otro dispositivo: el examen sigue con el tiempo que te queda y con lo que ya
+marcaste. Si no hay conexión, la pantalla lo dice y tus respuestas se quedan en el
+dispositivo hasta que envíes.
+
+**Si se acaba el tiempo sin que envíes, cuenta lo que ya estaba guardado.** El intento
+se califica con las opciones y las respuestas cortas que llegaron al servidor, y con la
+foto del procedimiento si ya la subiste. Lo que solo quedó en el celular sin conexión
+no cuenta.
+
 **Si se te cae internet al enviar, no pierdes el intento.** Se guarda un borrador
 en tu navegador y hay un botón de «Reintentar enviar». No cierres la pestaña.
 
@@ -192,14 +244,27 @@ en tu navegador y hay un botón de «Reintentar enviar». No cierres la pestaña
 
 ## 10 · Liga (1 contra 1)
 
-Duelo en tiempo real contra otro estudiante de la misma materia. Entras al lobby
-y esperas rival.
+Duelo en tiempo real contra otro estudiante de la misma materia **y de tu misma
+institución**. Entras al lobby y esperas rival.
 
+- **Para entrar necesitas haber hecho el diagnóstico** de esa materia. Si no lo
+  has hecho, la pantalla te lo ofrece.
 - **10 preguntas, 180 segundos**, carrera libre — cada quien va a su ritmo.
 - Acertar suma 1 punto. **Fallar no resta.**
-- Gana quien tenga más puntos cuando ambos terminen o se acabe el tiempo.
+- Gana quien tenga más puntos cuando ambos terminen o se acabe el tiempo. Si
+  empatan, gana quien tardó menos en total.
 - **El ELO se mueve por el resultado de la partida**, como en ajedrez — no
   pregunta por pregunta. Ganarle a alguien mucho mejor que tú vale más.
+- **Te emparejan con alguien de nivel parecido.** Si no hay nadie cerca, la
+  búsqueda se amplía cada 20 segundos.
+- **Contra el mismo rival, solo cuentan tres partidas al día.** Desde la cuarta
+  juegan sin que se mueva el ELO.
+- **Si se te cae la conexión, tienes 20 segundos para volver.** Si no vuelves,
+  pierdes la partida. Si se van los dos, se anula sin cambios.
+- **Exhibición.** Cuando una docente abre una exhibición de tu materia (por
+  ejemplo, en la final de la olimpiada), la pantalla de la Liga la ofrece junto a
+  «Buscar rival». Ahí juegas contra estudiantes de cualquier institución, no hace
+  falta el diagnóstico y **ninguna partida cambia tu ELO**.
 
 ---
 
@@ -231,6 +296,7 @@ Tu vista es distinta a propósito: sin rachas de colores, sin logros, sin KatIA
 animada. Navegas por **bloques temáticos** en lista, no por el mapa de piedras —
 DIAN tiene más de 200 temas y un mapa visual sería inservible.
 
-Lo que **no** cambia: el examen mueve tu ELO igual que cualquier práctica, y las
-preguntas están calibradas a nivel de concurso — apuntan a un 25 % de acierto,
-no a un 50 %. Que se sientan duras es el diseño, no un error.
+Lo que **no** cambia: la práctica mueve tu ELO igual que en cualquier otra materia,
+y el examen, como en todas, te califica sin tocar tu ELO. Las preguntas están
+calibradas a nivel de concurso — apuntan a un 25 % de acierto, no a un 50 %. Que
+se sientan duras es el diseño, no un error.

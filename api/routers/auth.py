@@ -115,6 +115,8 @@ def _issue_session(response: Response, user_id: int, account: dict) -> TokenResp
         role=account["role"],
         must_change_password=bool(account.get("must_change_password")),
         display_name=account.get("display_name"),
+        # Spec 006 OB (FR-085): a read-only account goes to its own screen.
+        observer_institution=account.get("observer_institution"),
     )
 
 
@@ -294,6 +296,7 @@ def me(user: CurrentUserDuringPasswordChange, repo: RepoDep):
         display_name=profile.get("display_name"),
         identification=link["identification"],
         display_name_locked=link["imported"],
+        observer_institution=profile.get("observer_institution"),
     )
 
 
@@ -341,7 +344,8 @@ def _get_profile_row(repo, user_id: int) -> dict | None:
             ph = "%s" if hasattr(repo, "put_connection") else "?"
             cur.execute(
                 f"SELECT username, role, approved, education_level, grade, email, "
-                f"security_version, must_change_password, display_name, access_until "
+                f"security_version, must_change_password, display_name, access_until, "
+                f"observer_institution "
                 f"FROM users WHERE id = {ph} AND active = 1",
                 (user_id,),
             )
@@ -372,4 +376,5 @@ def _get_profile_row(repo, user_id: int) -> dict | None:
         "must_change_password": row[7],
         "display_name": row[8],
         "access_until": row[9],
+        "observer_institution": row[10],
     }

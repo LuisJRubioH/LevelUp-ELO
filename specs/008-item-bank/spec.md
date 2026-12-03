@@ -22,6 +22,9 @@ wrong item can be taken out of circulation without losing anyone's history.
 
 - `scripts/validate_bank.py` — the bank validator CI runs
 - `scripts/build_epa8_bank.py` — the EPA8 bank generator and its `--check`
+- `scripts/build_olympiad_bank.py` — the olympiad banks' generator and its `--check` (delivery O)
+- `src/domain/bank/olympiad.py` — the olympiad courses: grades, the Colegio courses each takes,
+  ids, names and how a grade's bank is composed (delivery O)
 - `scripts/update_id_manifest.py` — appends new ids to the id manifest (delivery V)
 - `src/domain/bank/rules.py` — the bank's rules, read by the validator and the EPA8 generator
   (delivery V)
@@ -43,6 +46,9 @@ wrong item can be taken out of circulation without losing anyone's history.
 - `scripts/recalibrate_items.py` — the audited recalibration script (delivery L)
 - `scripts/repairs/retire_orphan_items.py` — retires the items no bank file carries (delivery L)
 - `src/domain/selector/item_selector.py` — which items practice can serve (shared with spec 001)
+- `api/routers/teacher.py`, `api/routers/student.py` — the template paths that ask for reserved
+  items (delivery R; shared with spec 006)
+- `src/application/interfaces/repositories.py` — the item read's signature (delivery R; shared)
 - `.github/workflows/ci.yml` — the «Banco de preguntas» job (shared)
 
 ## Deliveries *(this spec is delivered in steps)*
@@ -57,6 +63,8 @@ request that completes a delivery marks it closed and fills all its rows.
 | **V** | Validator rules: an integer difficulty in 400–2000 (D1), no existing id changing course or topic against a committed id manifest (D4), the EPA8 bank checked against its generator in CI (D6) | closed |
 | **C** | One course catalogue: block and name of every course in one module that both repositories and the validator read; semillero block and grade from the file name (D5) | closed |
 | **L** | An item's life: `"retired": true` takes an item out of practice, exams and PvP without deleting it (D2); a difficulty edited in the bank wins over the calibrated one, an untouched one keeps it, and an audited recalibration script (D3). Additive migrations on both engines and a `SCHEMA_VERSION` bump (AGENTS § Database) | closed |
+| **R** | Items reserved for templates (2027 municipal olympiad): `"reserved": true` keeps an item out of practice, the diagnostic, standard exams, PvP, the map and the block counts, and serves it only through a teacher's template; additive `items.reserved_at` (both engines, `SCHEMA_VERSION` 10); the validator requires a boolean | closed |
+| **O** | Olympiad courses, one per grade (2027 municipal olympiad): «Olimpiada 6.°» … «Olimpiada 11.°» in the Semillero block, each in the catalogue of the semillero students of its grade; its bank the Semillero items of its grade and the Colegio courses of its MEN grade group, copied under their own ids by a generator CI checks byte for byte; its own unseen questions added from `items/source/olimpiada/` | closed |
 
 ## Clarifications
 
@@ -91,6 +99,32 @@ request that completes a delivery marks it closed and fills all its rows.
 - Q: What happens to ratings already stored on the old fine topics? → **To confirm in the plan**
   (Assumptions): recommended, each student's fine-topic ratings of one coarse topic are combined
   into it as their mean, marked `approximate` with provenance, never rebuilt from attempts.
+
+### Session 2026-11-25 (delivery R)
+
+- Q: The olympiad's tests use questions no student has seen, or questions of the open bank every
+  student can practise? → A: unseen ones (user, 2026-11-25: «Inéditas»). The same bank holds them,
+  marked `"reserved": true`: kept out of every serving path but a teacher's template.
+- Who may see reserved items is the console's question (spec 006 and the read-only accounts the
+  user chose for the other institutions' teachers, 2026-11-25); R serves them to any teacher who
+  builds a template, as every bank item is today.
+
+### Session 2026-12-01 (delivery O)
+
+- Q: How is each grade's olympiad test built, when the olympiad mixes subjects that Oulad keeps as
+  separate courses? → A: one olympiad course per grade (user, 2026-11-25: «Opción 1 pero con
+  detalle»): its lessons are Colegio's, and its bank mixes the Colegio and Semillero banks.
+- Q: Which Colegio material goes into each grade, beside the Semillero bank of the grade? → A: by
+  the MEN grade groups (user, 2026-12-01): 6.º–7.º Aritmética básica; 8.º Álgebra básica and
+  Evaluar para Avanzar 8.°; 9.º Álgebra básica; 10.º–11.º Trigonometría and Álgebra básica.
+  Geometría (3 items) waits until it has a practice's worth.
+- Where the courses live: only a semillero student carries a grade (spec 004), so each course is in
+  the Semillero block with grade g, and spec 001 FR-028k's catalogue of grade g includes it. Its
+  participants are imported as semillero with the form's grade (spec 009).
+- An item id never changes course (FR-011), so a course cannot hold another course's items: each is
+  a copy with its own id, `OLI<g>-<source id>`, written by a generator — as EPA8's bank is (FR-012).
+  A copy calibrates on its own; ratings are the olympiad course's (spec 001).
+- The lessons with the same progress as Álgebra básica are spec 003 delivery OL (spec 003 FR-066).
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -184,6 +218,41 @@ report are checked.
    **When** the study report is read, **Then** it shows the results per subtopic, across courses.
 4. **US5-AS4** — **Given** a topic with fewer than 5 items, **When** the validator runs, **Then**
    it warns, naming the topic, and does not fail.
+
+### User Story 6 - An unseen question for a test (Priority: P1) — R
+
+**Why this priority**: the olympiad's virtual phases are templates taken from home; a question a
+student could have practised measures memory, not reasoning.
+
+**Independent Test**: both engines sync a bank with a reserved item; the practice, diagnostic,
+exam and PvP reads skip it, and a teacher's template serves it.
+
+**Acceptance Scenarios**:
+
+1. **US6-AS1** — **Given** an item marked `"reserved": true`, **When** it is synced, **Then**
+   practice, the diagnostic, a standard exam, PvP, the map and the block counts never offer it.
+2. **US6-AS2** — **Given** that item, **When** a teacher builds a template, **Then** the catalogue
+   lists it, the template may hold it, and a student who starts the template gets it.
+3. **US6-AS3** — **Given** the mark removed or set to `false`, **When** the bank is synced,
+   **Then** the item is served everywhere again.
+
+### User Story 7 - One olympiad course per grade (Priority: P1) — O
+
+**Why this priority**: the olympiad's virtual phases are templates of one course; each grade's test
+mixes arithmetic, algebra, geometry, logic, counting and probability, which Oulad keeps apart.
+
+**Independent Test**: both engines sync the six olympiad banks; a semillero student of grade 8
+lists, enrols in and practises «Olimpiada 8.°», and the generator's `--check` passes.
+
+**Acceptance Scenarios**:
+
+1. **US7-AS1** — **Given** the synced bank, **When** a semillero student of grade 8 opens the
+   catalogue, **Then** «Olimpiada 8.°» is listed — and not for grade 9 — and practising it serves
+   its copies of the grade's Semillero items and of Álgebra básica and Evaluar para Avanzar 8.°.
+2. **US7-AS2** — **Given** a copy answered in the olympiad course, **When** the answer is saved,
+   **Then** the olympiad course's topic rating moves and the source course's does not.
+3. **US7-AS3** — **Given** the committed olympiad banks, **When** CI runs the generator's
+   `--check`, **Then** it passes, and a bank edited by hand fails it.
 
 ### Edge Cases
 
@@ -279,6 +348,32 @@ report are checked.
   items stored in the database that no bank file carries (B8; plan-l.md O-IL4, approved by the
   owner on 2026-10-27).
 
+**Items reserved for templates (R)**
+
+- **FR-035** [CHANGE]: When a bank item carries `"reserved": true`, the sync shall record when it
+  was reserved in an additive column, and the system shall serve it only through a teacher's
+  template — never in practice, the diagnostic, a standard exam, PvP, the course map or the block
+  counts; a teacher building a template shall see and choose it. Removed or `false`, the mark
+  shall be cleared and the item served everywhere again.
+- **FR-036** [CHANGE]: The validator shall require `reserved`, when present, to be a JSON boolean,
+  and shall not count a reserved item toward a topic's small-topic warning (FR-043): it is never
+  practised.
+
+**Olympiad courses (O)**
+
+- **FR-037** [CHANGE]: The catalogue shall know one olympiad course per grade 6–11, `olimpiada_<g>`
+  in `items/bank/semillero/`, block Semillero, grade g, named «Olimpiada <g>.°»; it shall be in the
+  catalogue of a semillero student of grade g only (spec 001 FR-028k).
+- **FR-038** [CHANGE]: An olympiad course's bank shall hold, each under its own id `OLI<g>-<source
+  id>` and with the source's statement, options, answer, difficulty, topic, subtopic, tags and
+  image, every item of the Semillero courses of grade g and of its Colegio courses — 6–7 Aritmética
+  básica; 8 Álgebra básica and Evaluar para Avanzar 8.°; 9 Álgebra básica; 10–11 Trigonometría and
+  Álgebra básica — except reserved ones, a retired source being copied retired; then the course's
+  own items from `items/source/olimpiada/olimpiada_<g>.json`, whose ids carry its prefix.
+- **FR-039** [CHANGE]: The olympiad banks shall be the output of `scripts/build_olympiad_bank.py`,
+  whose `--check` CI runs and which fails on any byte of difference; an id the manifest binds to an
+  olympiad course and the composition no longer yields shall stay in its bank, retired (FR-011).
+
 ### Key Entities
 
 - **Bank item**: one entry of `items/bank/**.json`; its course is its file name.
@@ -286,6 +381,10 @@ report are checked.
 - **Id manifest**: the committed record of each id's course and topic (V).
 - **Retired item**: a row kept for history and no longer served; it can return by removing the mark
   (L).
+- **Reserved item**: an item served only through a teacher's template, for unseen test questions
+  (R).
+- **Olympiad course**: «Olimpiada <g>.°», one per grade, whose bank is generated from the Semillero
+  bank of its grade, the Colegio courses of its grade group and its own unseen questions (O).
 - **Subtopic**: the fine label of an item, for study reports only (T).
 - **Difficulty change record**: one row per recalibration change — item, previous and new
   difficulty, source, time (L).
@@ -329,6 +428,8 @@ Decided by the owner on 2026-10-20 (second round); see § Clarifications.
 - Exams and the teacher's templates — spec 006, beyond not serving a retired item.
 - `items/source/` and the textbook extraction, except the EPA8 generator check (survey § 8).
 - V1 beyond keeping it working until it is retired (roadmap F-10).
+- Writing the olympiad's unseen questions and choosing which items enter a test (the olympiad's
+  question committee, adjustment 8); O only gives them a place and serves them.
 
 ## Traceability *(mandatory)*
 
@@ -344,6 +445,12 @@ closes their delivery.
 | US5-AS2 | T | `tests/integration/test_spec008_t_topics.py::test_spec008_two_answers_in_one_coarse_topic_move_one_rating` |
 | US5-AS3 | T | `tests/integration/test_spec008_t_topics.py::test_spec008_the_subtopic_report_counts_across_courses`<br>`tests/integration/test_spec008_t_topics.py::test_spec008_stats_and_teacher_view_carry_the_report`<br>`frontend/e2e/stats.spec.ts › muestra el reporte por subtema, del más débil al más firme (spec 008 US5-AS3)` |
 | US5-AS4 | T | `tests/unit/scripts/test_validate_bank.py::test_a_small_topic_warns_and_passes` |
+| US6-AS1 | R | `tests/integration/test_spec008_r_reserved.py::test_spec008_r_practice_never_serves_a_reserved_item`<br>`tests/integration/test_spec008_r_reserved.py::test_spec008_r_exams_and_the_diagnostic_skip_a_reserved_item` |
+| US6-AS2 | R | `tests/integration/test_spec008_r_reserved.py::test_spec008_r_a_template_serves_a_reserved_item` |
+| US6-AS3 | R | `tests/integration/test_spec008_r_reserved.py::test_spec008_r_a_reserved_item_is_stamped_and_released` |
+| US7-AS1 | O | `tests/integration/test_spec008_o_olympiad.py::test_spec008_o_a_semillero_student_of_the_grade_finds_and_practises_it`<br>`tests/unit/scripts/test_build_olympiad_bank.py::test_spec008_o_each_bank_is_its_grades_sources_copied` |
+| US7-AS2 | O | `tests/integration/test_spec008_o_olympiad.py::test_spec008_o_an_olympiad_answer_moves_the_olympiad_rating_only` |
+| US7-AS3 | O | `tests/unit/scripts/test_build_olympiad_bank.py::test_spec008_o_the_committed_olympiad_banks_pass_the_check`<br>`tests/unit/scripts/test_build_olympiad_bank.py::test_spec008_o_a_hand_edited_olympiad_bank_fails_the_check` |
 | US2-AS1 | V | `tests/unit/scripts/test_validate_bank.py::test_spec008_v_a_difficulty_outside_400_2000_or_not_an_integer_fails`<br>`tests/unit/scripts/test_validate_bank.py::test_spec008_v_an_integer_difficulty_in_400_2000_passes` |
 | US2-AS2 | V | `tests/unit/scripts/test_validate_bank.py::test_spec008_v_an_id_whose_course_changed_fails_naming_both_values`<br>`tests/unit/scripts/test_validate_bank.py::test_spec008_v_an_id_whose_topic_changed_fails_naming_both_values`<br>`tests/unit/scripts/test_validate_bank.py::test_spec008_v_a_new_id_fails_until_the_script_adds_it`<br>`tests/unit/scripts/test_id_manifest.py::test_spec008_v_the_script_only_appends` |
 | US2-AS3 | V | `tests/unit/scripts/test_build_epa8_bank.py::test_spec008_v_a_hand_edited_epa8_bank_fails_the_check`<br>`tests/unit/scripts/test_build_epa8_bank.py::test_spec008_v_the_committed_epa8_bank_passes_the_check` |
@@ -372,4 +479,9 @@ closes their delivery.
 | FR-031 | L | `tests/integration/test_spec008_l_item_life.py::test_spec008_l_an_untouched_bank_difficulty_keeps_the_calibration`<br>`tests/integration/test_spec008_l_item_life.py::test_spec008_l_an_edited_bank_difficulty_wins`<br>`tests/integration/test_spec008_l_item_life.py::test_spec008_l_an_edit_equal_to_the_stored_difficulty_changes_nothing`<br>`tests/integration/test_spec008_l_item_life.py::test_spec008_l_the_first_sync_after_the_migration_keeps_every_difficulty`<br>`tests/integration/test_spec008_l_item_life.py::test_spec008_l_the_upgrade_forces_one_sync` |
 | FR-032 | L | `tests/unit/domain/test_spec008_l_recalibration.py::test_spec008_l_dstar_inverts_the_expected_score`<br>`tests/unit/domain/test_spec008_l_recalibration.py::test_spec008_l_the_plan_skips_retired_few_attempts_and_small_changes`<br>`tests/integration/test_spec008_l_recalibration.py::test_spec008_l_a_dry_run_counts_and_writes_nothing`<br>`tests/integration/test_spec008_l_recalibration.py::test_spec008_l_apply_records_every_change`<br>`tests/integration/test_spec008_l_recalibration.py::test_spec008_l_an_item_moved_since_the_plan_is_skipped`<br>`tests/integration/test_spec008_l_recalibration.py::test_spec008_l_the_script_migrates_nothing` |
 | FR-034 | L | `tests/integration/test_spec008_l_item_life.py::test_spec008_l_the_orphan_repair_counts_then_retires` |
+| FR-035 | R | `tests/integration/test_spec008_r_reserved.py::test_spec008_r_a_reserved_item_is_stamped_and_released`<br>`tests/integration/test_spec008_r_reserved.py::test_spec008_r_practice_never_serves_a_reserved_item`<br>`tests/integration/test_spec008_r_reserved.py::test_spec008_r_exams_and_the_diagnostic_skip_a_reserved_item`<br>`tests/integration/test_spec008_r_reserved.py::test_spec008_r_a_template_serves_a_reserved_item` |
+| FR-036 | R | `tests/unit/scripts/test_validate_bank.py::test_spec008_r_reserved_must_be_a_boolean`<br>`tests/unit/scripts/test_validate_bank.py::test_spec008_r_reserved_items_do_not_count_for_a_small_topic` |
+| FR-037 | O | `tests/unit/domain/test_spec008_o_olympiad.py::test_spec008_o_one_course_per_grade_in_the_semillero_block`<br>`tests/unit/domain/test_spec008_o_olympiad.py::test_spec008_o_only_a_semillero_student_of_the_grade_has_it`<br>`tests/integration/test_spec008_o_olympiad.py::test_spec008_o_the_sync_creates_one_course_per_grade`<br>`tests/integration/test_spec008_o_olympiad.py::test_spec008_o_a_semillero_student_of_the_grade_finds_and_practises_it` |
+| FR-038 | O | `tests/unit/domain/test_spec008_o_olympiad.py::test_spec008_o_each_grade_takes_its_semillero_and_its_colegio_group`<br>`tests/unit/domain/test_spec008_o_olympiad.py::test_spec008_o_a_copy_keeps_the_source_under_its_own_id`<br>`tests/unit/domain/test_spec008_o_olympiad.py::test_spec008_o_reserved_sources_stay_out_and_retired_ones_stay_retired`<br>`tests/unit/domain/test_spec008_o_olympiad.py::test_spec008_o_own_items_are_added_as_written`<br>`tests/unit/scripts/test_build_olympiad_bank.py::test_spec008_o_each_bank_is_its_grades_sources_copied`<br>`tests/integration/test_spec008_o_olympiad.py::test_spec008_o_an_olympiad_answer_moves_the_olympiad_rating_only` |
+| FR-039 | O | `tests/unit/scripts/test_build_olympiad_bank.py::test_spec008_o_the_committed_olympiad_banks_pass_the_check`<br>`tests/unit/scripts/test_build_olympiad_bank.py::test_spec008_o_a_hand_edited_olympiad_bank_fails_the_check`<br>`tests/unit/domain/test_spec008_o_olympiad.py::test_spec008_o_a_published_id_never_leaves_the_bank` |
 | FR-033 | L | `tests/unit/scripts/test_validate_bank.py::test_spec008_l_an_unretired_item_keeps_its_manifest_binding`<br>`tests/integration/test_spec008_l_item_life.py::test_spec008_l_removing_the_mark_serves_it_again` |

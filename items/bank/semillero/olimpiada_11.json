@@ -1,0 +1,2968 @@
+[
+    {
+        "id": "OLI11-as_11_01",
+        "content": "¿Cuál es el valor de $b$ que satisface $\\frac{11}{\\log_2 x}+\\frac{1}{2\\log_{25} x}-\\frac{3}{\\log_8 x}=\\frac{1}{\\log_b x}$?",
+        "difficulty": 1400,
+        "topic": "Logaritmos",
+        "options": [
+            "10",
+            "12",
+            "19",
+            "20"
+        ],
+        "correct_option": "20",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Familias de Funciones]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI11-as_11_02",
+        "content": "Suponga que $f$ es una función tal que $f(1/x)-2f(x)=x$ para cada $x \\neq 0$. Hallar el valor de $f(3)$.",
+        "difficulty": 1400,
+        "topic": "Ecuaciones funcionales",
+        "options": [
+            "$-\\frac{19}{9}$",
+            "$\\frac{1}{3}$",
+            "3",
+            "$-\\frac{1}{3}$"
+        ],
+        "correct_option": "$-\\frac{19}{9}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Composición e Inversas]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI11-as_11_03",
+        "content": "Escribimos $3 \\times 2019$ como $a^2-b^2$ donde $a$ y $b$ son enteros positivos. ¿Cuál es el valor mínimo de $a^2+b^2$?",
+        "difficulty": 1450,
+        "topic": "Diferencia de cuadrados",
+        "options": [
+            "6057",
+            "673",
+            "18343625",
+            "2038185"
+        ],
+        "correct_option": "6057",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Factorización y Simplificación]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI11-ars_11_01",
+        "content": "Un número de 5 dígitos se divide entre 100, con cociente $k$ y residuo $r$. ¿Cuántos números de 5 dígitos hay tales que $k+r$ es divisible entre 11?",
+        "difficulty": 1400,
+        "topic": "Divisibilidad y conteo",
+        "options": [
+            "8080",
+            "808",
+            "8181",
+            "9090"
+        ],
+        "correct_option": "8181",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Teoría de Números]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI11-ars_11_02",
+        "content": "Se tienen boletos enumerados del 1 al $N$ y exactamente la mitad contienen el dígito 1. Si $N$ es un número de 3 dígitos, ¿cuáles valores de $N$ cumplen la condición?",
+        "difficulty": 1350,
+        "topic": "Conteo de dígitos",
+        "options": [
+            "272 y 315",
+            "270 y 235",
+            "160 y 315",
+            "270 y 272"
+        ],
+        "correct_option": "270 y 272",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Teoría de Números]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI11-ccs_11_01",
+        "content": "El total de números de cuatro cifras que empiezan en 4, terminan en 8 y son divisibles por 9, es:",
+        "difficulty": 1300,
+        "topic": "Divisibilidad y conteo",
+        "options": [
+            "8",
+            "10",
+            "12",
+            "14"
+        ],
+        "correct_option": "12",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Teoría de Números]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI11-ccs_11_02",
+        "content": "En un restaurante, se puede elegir: 2 de 5 carnes, 3 de 6 vegetales y 2 de 3 postres. ¿Cuántos menús diferentes puede formar?",
+        "difficulty": 1300,
+        "topic": "Combinaciones",
+        "options": [
+            "34",
+            "90",
+            "180",
+            "600"
+        ],
+        "correct_option": "600",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI11-ccs_11_03",
+        "content": "Un reloj digital muestra cuatro dígitos (00:00 a 23:59). ¿Cuántas veces por día la hora está formada por cuatro dígitos pares?",
+        "difficulty": 1350,
+        "topic": "Conteo sistemático",
+        "options": [
+            "60",
+            "120",
+            "180",
+            "105"
+        ],
+        "correct_option": "60",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI11-gs_11_01",
+        "content": "Si el paralelogramo $ABCD$ tiene área de $1 \\text{ m}^2$ y los puntos $E$ y $F$ son los puntos medios de los lados $AB$ y $CD$ respectivamente, ¿qué área tiene la región sombreada formada por las diagonales del paralelogramo y los segmentos a los puntos medios?",
+        "difficulty": 1350,
+        "topic": "Áreas y puntos medios",
+        "options": [
+            "$\\frac{5}{24}$",
+            "$\\frac{5}{12}$",
+            "$\\frac{5}{6}$",
+            "$\\frac{1}{6}$"
+        ],
+        "correct_option": "$\\frac{5}{12}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]"
+        ],
+        "image_url": "items/images/undecimo_q14_paralelogramo.png"
+    },
+    {
+        "id": "OLI11-gs_11_02",
+        "content": "En un triángulo equilátero $XYZ$ de área $18 \\text{ cm}^2$, se dividen los lados en tres partes iguales (puntos $A,B,C,D,E,F$). Determine el área de la figura sombreada formada al unir estos puntos.",
+        "difficulty": 1400,
+        "topic": "Áreas en triángulo equilátero",
+        "options": [
+            "4.5",
+            "6",
+            "8",
+            "10"
+        ],
+        "correct_option": "6",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]"
+        ],
+        "image_url": "items/images/undecimo_q15_equilatero_XYZ.png"
+    },
+    {
+        "id": "OLI11-gs_11_03",
+        "content": "Por un punto $P$ en el interior del triángulo rectángulo $ABC$ se trazan segmentos paralelos a los lados. Las áreas de los tres triángulos sombreados son 2, 8 y 18. El área del triángulo $ABC$ es:",
+        "difficulty": 1450,
+        "topic": "Áreas y semejanza",
+        "options": [
+            "54",
+            "64",
+            "72",
+            "90"
+        ],
+        "correct_option": "72",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]"
+        ],
+        "image_url": "items/images/undecimo_q16_triangulo_P.png"
+    },
+    {
+        "id": "OLI11-gs_11_04",
+        "content": "Se observan tres cuadrados. El más grande tiene lados de longitud 9 y el más pequeño lados de longitud 4. Si los vértices $A$, $B$ y $C$ están sobre una misma recta, la longitud de los lados del cuadrado mediano es:",
+        "difficulty": 1350,
+        "topic": "Cuadrados y colinealidad",
+        "options": [
+            "5",
+            "$\\frac{11}{2}$",
+            "6",
+            "7"
+        ],
+        "correct_option": "6",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]"
+        ],
+        "image_url": "items/images/undecimo_q13_tres_cuadrados.png"
+    },
+    {
+        "id": "OLI11-ls_11_01",
+        "content": "John contó los subconjuntos de $X$ y Mary los de $Y$. John contó 96 subconjuntos más que Mary. ¿Cuántos elementos tiene $X$?",
+        "difficulty": 1300,
+        "topic": "Lógica y conjuntos",
+        "options": [
+            "3",
+            "7",
+            "9",
+            "17"
+        ],
+        "correct_option": "7",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI11-ls_11_02",
+        "content": "Consideremos todos los subconjuntos no vacíos de $\\{1,2,3,4,5\\}$. Cada subconjunto se ordena de mayor a menor y se suman de manera alternante (ej: $\\{3,1,5\\} \\to 5-3+1=3$). ¿Cuánto vale la suma de todos los resultados?",
+        "difficulty": 1400,
+        "topic": "Lógica combinatoria",
+        "options": [
+            "40",
+            "60",
+            "80",
+            "50"
+        ],
+        "correct_option": "80",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI11-ps_11_01",
+        "content": "En una caja hay 5 tarjetas marcadas del 1 al 5. Lina saca una a una y forma un número de 5 cifras. La probabilidad de que sea par y su cifra de las decenas sea par, es:",
+        "difficulty": 1350,
+        "topic": "Probabilidad con permutaciones",
+        "options": [
+            "$\\frac{1}{6}$",
+            "$\\frac{1}{10}$",
+            "$\\frac{1}{12}$",
+            "$\\frac{1}{15}$"
+        ],
+        "correct_option": "$\\frac{1}{10}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Probabilidad]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI11-ps_gen_06",
+        "content": "En un cajón Daniel tiene 40 medias rojas, 10 negras y 14 azules. ¿Cuál es el menor número de medias que debe sacar (sin mirar) para tener certeza de sacar dos del mismo color?",
+        "difficulty": 900,
+        "topic": "Principio del palomar",
+        "options": [
+            "3",
+            "4",
+            "5",
+            "10"
+        ],
+        "correct_option": "4",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Pensamiento Lateral]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI11-trig1",
+        "content": "Un triángulo rectángulo tiene catetos de longitud $3$ y $4$. ¿Cuánto mide su hipotenusa?",
+        "difficulty": 650,
+        "topic": "Trigonometría",
+        "options": [
+            "$5$",
+            "$6$",
+            "$7$",
+            "$\\sqrt{7}$"
+        ],
+        "correct_option": "$5$"
+    },
+    {
+        "id": "OLI11-trig2",
+        "content": "¿Cuál es el valor exacto de $\\sin(30°)$?",
+        "difficulty": 700,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\dfrac{\\sqrt{3}}{2}$",
+            "$\\dfrac{1}{2}$",
+            "$1$",
+            "$\\dfrac{\\sqrt{2}}{2}$"
+        ],
+        "correct_option": "$\\dfrac{1}{2}$"
+    },
+    {
+        "id": "OLI11-trig3",
+        "content": "En un triángulo rectángulo, la hipotenusa mide $10$ y uno de los catetos mide $6$. ¿Cuánto mide el otro cateto?",
+        "difficulty": 800,
+        "topic": "Trigonometría",
+        "options": [
+            "$4$",
+            "$6$",
+            "$8$",
+            "$\\sqrt{64}$"
+        ],
+        "correct_option": "$8$"
+    },
+    {
+        "id": "OLI11-trig4",
+        "content": "En un triángulo rectángulo, los catetos miden $5$ y $12$. ¿Cuánto mide la hipotenusa?",
+        "difficulty": 620,
+        "topic": "Trigonometría",
+        "options": [
+            "$10$",
+            "$13$",
+            "$15$",
+            "$17$"
+        ],
+        "correct_option": "$13$"
+    },
+    {
+        "id": "OLI11-trig5",
+        "content": "¿Cuál es el valor exacto de $\\cos(60°)$?",
+        "difficulty": 640,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\dfrac{1}{2}$",
+            "$\\dfrac{\\sqrt{3}}{2}$",
+            "$\\dfrac{\\sqrt{2}}{2}$",
+            "$1$"
+        ],
+        "correct_option": "$\\dfrac{1}{2}$"
+    },
+    {
+        "id": "OLI11-trig6",
+        "content": "Calcula $\\tan(45°)$.",
+        "difficulty": 620,
+        "topic": "Trigonometría",
+        "options": [
+            "$0$",
+            "$\\dfrac{1}{2}$",
+            "$1$",
+            "$\\sqrt{3}$"
+        ],
+        "correct_option": "$1$"
+    },
+    {
+        "id": "OLI11-trig7",
+        "content": "Si $\\sin(\\theta) = \\dfrac{3}{5}$ y $\\theta$ es un ángulo agudo, ¿cuánto vale $\\cos(\\theta)$?",
+        "difficulty": 750,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\dfrac{4}{5}$",
+            "$\\dfrac{2}{5}$",
+            "$\\dfrac{1}{5}$",
+            "$\\dfrac{3}{4}$"
+        ],
+        "correct_option": "$\\dfrac{4}{5}$"
+    },
+    {
+        "id": "OLI11-trig8",
+        "content": "Un árbol proyecta una sombra de $10$ m cuando el ángulo de elevación del sol es de $30°$. ¿Cuál es la altura aproximada del árbol?",
+        "difficulty": 820,
+        "topic": "Trigonometría",
+        "options": [
+            "$5.77$ m",
+            "$8.66$ m",
+            "$10$ m",
+            "$17.32$ m"
+        ],
+        "correct_option": "$5.77$ m"
+    },
+    {
+        "id": "OLI11-trig9",
+        "content": "Expresa $120°$ en radianes.",
+        "difficulty": 700,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\dfrac{\\pi}{3}$",
+            "$\\dfrac{2\\pi}{3}$",
+            "$\\dfrac{4\\pi}{3}$",
+            "$\\dfrac{5\\pi}{3}$"
+        ],
+        "correct_option": "$\\dfrac{2\\pi}{3}$"
+    },
+    {
+        "id": "OLI11-trig10",
+        "content": "¿Cuál es el valor de $\\sin(90°)$?",
+        "difficulty": 600,
+        "topic": "Trigonometría",
+        "options": [
+            "$0$",
+            "$\\dfrac{1}{2}$",
+            "$1$",
+            "$\\sqrt{2}$"
+        ],
+        "correct_option": "$1$"
+    },
+    {
+        "id": "OLI11-trig11",
+        "content": "Simplifica: $\\sin^2(x) + \\cos^2(x)$",
+        "difficulty": 650,
+        "topic": "Trigonometría",
+        "options": [
+            "$0$",
+            "$1$",
+            "$\\sin(x)\\cos(x)$",
+            "$\\tan(x)$"
+        ],
+        "correct_option": "$1$"
+    },
+    {
+        "id": "OLI11-trig12",
+        "content": "Si $\\cos(\\theta) = \\dfrac{1}{2}$, ¿cuál es un posible valor de $\\theta$ en grados?",
+        "difficulty": 680,
+        "topic": "Trigonometría",
+        "options": [
+            "$30°$",
+            "$45°$",
+            "$60°$",
+            "$90°$"
+        ],
+        "correct_option": "$60°$"
+    },
+    {
+        "id": "OLI11-trig13",
+        "content": "En un triángulo rectángulo, la hipotenusa mide $2$ y un cateto mide $\\sqrt{3}$. ¿Cuánto mide el otro cateto?",
+        "difficulty": 720,
+        "topic": "Trigonometría",
+        "options": [
+            "$1$",
+            "$\\sqrt{2}$",
+            "$\\sqrt{3}$",
+            "$2$"
+        ],
+        "correct_option": "$1$"
+    },
+    {
+        "id": "OLI11-trig14",
+        "content": "Calcula $\\sec(60°)$.",
+        "difficulty": 740,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\dfrac{1}{2}$",
+            "$2$",
+            "$\\dfrac{\\sqrt{3}}{2}$",
+            "$\\dfrac{2\\sqrt{3}}{3}$"
+        ],
+        "correct_option": "$2$"
+    },
+    {
+        "id": "OLI11-trig15",
+        "content": "¿Cuál es el valor de $\\sin(150°)$?",
+        "difficulty": 780,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\dfrac{1}{2}$",
+            "$-\\dfrac{1}{2}$",
+            "$\\dfrac{\\sqrt{3}}{2}$",
+            "$-\\dfrac{\\sqrt{3}}{2}$"
+        ],
+        "correct_option": "$\\dfrac{1}{2}$"
+    },
+    {
+        "id": "OLI11-trig16",
+        "content": "Convierte $\\dfrac{\\pi}{4}$ radianes a grados.",
+        "difficulty": 660,
+        "topic": "Trigonometría",
+        "options": [
+            "$30°$",
+            "$45°$",
+            "$60°$",
+            "$90°$"
+        ],
+        "correct_option": "$45°$"
+    },
+    {
+        "id": "OLI11-trig17",
+        "content": "Si $\\tan(\\theta) = 1$, ¿cuánto vale $\\theta$ en grados (para el ángulo agudo)?",
+        "difficulty": 640,
+        "topic": "Trigonometría",
+        "options": [
+            "$30°$",
+            "$45°$",
+            "$60°$",
+            "$90°$"
+        ],
+        "correct_option": "$45°$"
+    },
+    {
+        "id": "OLI11-trig18",
+        "content": "Un poste de $6$ m de altura produce una sombra de $6$ m. ¿Cuál es el ángulo de elevación del sol?",
+        "difficulty": 760,
+        "topic": "Trigonometría",
+        "options": [
+            "$30°$",
+            "$45°$",
+            "$60°$",
+            "$75°$"
+        ],
+        "correct_option": "$45°$"
+    },
+    {
+        "id": "OLI11-trig19",
+        "content": "Calcula $\\csc(30°)$.",
+        "difficulty": 740,
+        "topic": "Trigonometría",
+        "options": [
+            "$2$",
+            "$\\dfrac{2\\sqrt{3}}{3}$",
+            "$\\sqrt{2}$",
+            "$\\dfrac{1}{2}$"
+        ],
+        "correct_option": "$2$"
+    },
+    {
+        "id": "OLI11-trig20",
+        "content": "¿Cuál es el signo de $\\cos(120°)$?",
+        "difficulty": 700,
+        "topic": "Trigonometría",
+        "options": [
+            "Positivo",
+            "Negativo",
+            "Cero",
+            "No está definido"
+        ],
+        "correct_option": "Negativo"
+    },
+    {
+        "id": "OLI11-trig21",
+        "content": "Resuelve para $x$: $\\sin(x) = \\dfrac{\\sqrt{3}}{2}$ para $0° \\leq x \\leq 90°$.",
+        "difficulty": 720,
+        "topic": "Trigonometría",
+        "options": [
+            "$30°$",
+            "$45°$",
+            "$60°$",
+            "$90°$"
+        ],
+        "correct_option": "$60°$"
+    },
+    {
+        "id": "OLI11-trig22",
+        "content": "Una escalera de $5$ m está apoyada en una pared formando un ángulo de $60°$ con el suelo. ¿A qué altura llega la escalera?",
+        "difficulty": 800,
+        "topic": "Trigonometría",
+        "options": [
+            "$2.5$ m",
+            "$4.33$ m",
+            "$5$ m",
+            "$10$ m"
+        ],
+        "correct_option": "$4.33$ m"
+    },
+    {
+        "id": "OLI11-trig23",
+        "content": "Expresa $\\dfrac{3\\pi}{2}$ radianes en grados.",
+        "difficulty": 680,
+        "topic": "Trigonometría",
+        "options": [
+            "$90°$",
+            "$180°$",
+            "$270°$",
+            "$360°$"
+        ],
+        "correct_option": "$270°$"
+    },
+    {
+        "id": "OLI11-trig24",
+        "content": "¿Cuál es el valor de $\\cos(180°)$?",
+        "difficulty": 620,
+        "topic": "Trigonometría",
+        "options": [
+            "$0$",
+            "$1$",
+            "$-1$",
+            "$\\dfrac{1}{2}$"
+        ],
+        "correct_option": "$-1$"
+    },
+    {
+        "id": "OLI11-trig25",
+        "content": "Simplifica: $\\tan(x) \\cdot \\cos(x)$",
+        "difficulty": 740,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\sin(x)$",
+            "$\\cos(x)$",
+            "$\\sec(x)$",
+            "$\\csc(x)$"
+        ],
+        "correct_option": "$\\sin(x)$"
+    },
+    {
+        "id": "OLI11-trig26",
+        "content": "Si $\\sin(\\theta) = \\dfrac{12}{13}$ y $\\theta$ es agudo, halla $\\tan(\\theta)$.",
+        "difficulty": 780,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\dfrac{5}{12}$",
+            "$\\dfrac{12}{5}$",
+            "$\\dfrac{13}{12}$",
+            "$\\dfrac{5}{13}$"
+        ],
+        "correct_option": "$\\dfrac{12}{5}$"
+    },
+    {
+        "id": "OLI11-trig27",
+        "content": "Calcula la longitud del arco de un círculo de radio $4$ cm con ángulo central de $60°$.",
+        "difficulty": 820,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\dfrac{4\\pi}{3}$ cm",
+            "$\\dfrac{2\\pi}{3}$ cm",
+            "$\\dfrac{\\pi}{3}$ cm",
+            "$\\dfrac{8\\pi}{3}$ cm"
+        ],
+        "correct_option": "$\\dfrac{4\\pi}{3}$ cm"
+    },
+    {
+        "id": "OLI11-trig28",
+        "content": "¿Cuál es el valor de $\\sin(270°)$?",
+        "difficulty": 660,
+        "topic": "Trigonometría",
+        "options": [
+            "$0$",
+            "$1$",
+            "$-1$",
+            "$\\dfrac{1}{2}$"
+        ],
+        "correct_option": "$-1$"
+    },
+    {
+        "id": "OLI11-trig29",
+        "content": "En un triángulo rectángulo, un ángulo agudo mide $30°$ y la hipotenusa mide $10$. ¿Cuánto mide el cateto opuesto?",
+        "difficulty": 720,
+        "topic": "Trigonometría",
+        "options": [
+            "$5$",
+            "$5\\sqrt{3}$",
+            "$10$",
+            "$\\dfrac{10}{\\sqrt{3}}$"
+        ],
+        "correct_option": "$5$"
+    },
+    {
+        "id": "OLI11-trig30",
+        "content": "Expresa $\\sin(\\pi - x)$ en términos de $\\sin(x)$ o $\\cos(x)$.",
+        "difficulty": 840,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\sin(x)$",
+            "$-\\sin(x)$",
+            "$\\cos(x)$",
+            "$-\\cos(x)$"
+        ],
+        "correct_option": "$\\sin(x)$"
+    },
+    {
+        "id": "OLI11-trig31",
+        "content": "Calcula $\\cot(45°)$.",
+        "difficulty": 660,
+        "topic": "Trigonometría",
+        "options": [
+            "$0$",
+            "$1$",
+            "$\\sqrt{3}$",
+            "$\\dfrac{\\sqrt{3}}{3}$"
+        ],
+        "correct_option": "$1$"
+    },
+    {
+        "id": "OLI11-trig32",
+        "content": "Si $\\cos(\\theta) = -\\dfrac{1}{2}$ y $\\theta$ está en el segundo cuadrante, ¿cuánto vale $\\sin(\\theta)$?",
+        "difficulty": 860,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\dfrac{\\sqrt{3}}{2}$",
+            "$-\\dfrac{\\sqrt{3}}{2}$",
+            "$\\dfrac{1}{2}$",
+            "$-\\dfrac{1}{2}$"
+        ],
+        "correct_option": "$\\dfrac{\\sqrt{3}}{2}$"
+    },
+    {
+        "id": "OLI11-trig33",
+        "content": "Un observador ve la cima de una montaña con un ángulo de elevación de $45°$ desde un punto a $500$ m de la base. ¿Cuál es la altura de la montaña?",
+        "difficulty": 760,
+        "topic": "Trigonometría",
+        "options": [
+            "$250$ m",
+            "$500$ m",
+            "$707$ m",
+            "$1000$ m"
+        ],
+        "correct_option": "$500$ m"
+    },
+    {
+        "id": "OLI11-trig34",
+        "content": "Convierte $\\dfrac{5\\pi}{6}$ radianes a grados.",
+        "difficulty": 680,
+        "topic": "Trigonometría",
+        "options": [
+            "$120°$",
+            "$135°$",
+            "$150°$",
+            "$165°$"
+        ],
+        "correct_option": "$150°$"
+    },
+    {
+        "id": "OLI11-trig35",
+        "content": "¿Cuál es el período de la función $y = \\sin(2x)$?",
+        "difficulty": 820,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\pi$",
+            "$2\\pi$",
+            "$\\dfrac{\\pi}{2}$",
+            "$4\\pi$"
+        ],
+        "correct_option": "$\\pi$"
+    },
+    {
+        "id": "OLI11-trig36",
+        "content": "Simplifica: $\\dfrac{\\sin(x)}{\\cos(x)}$",
+        "difficulty": 600,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\tan(x)$",
+            "$\\cot(x)$",
+            "$\\sec(x)$",
+            "$\\csc(x)$"
+        ],
+        "correct_option": "$\\tan(x)$"
+    },
+    {
+        "id": "OLI11-trig37",
+        "content": "Halla el valor de $\\cos(240°)$.",
+        "difficulty": 780,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\dfrac{1}{2}$",
+            "$-\\dfrac{1}{2}$",
+            "$\\dfrac{\\sqrt{3}}{2}$",
+            "$-\\dfrac{\\sqrt{3}}{2}$"
+        ],
+        "correct_option": "$-\\dfrac{1}{2}$"
+    },
+    {
+        "id": "OLI11-trig38",
+        "content": "Si $\\tan(\\theta) = \\dfrac{3}{4}$ y $\\theta$ es agudo, halla $\\sin(\\theta)$.",
+        "difficulty": 800,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\dfrac{3}{5}$",
+            "$\\dfrac{4}{5}$",
+            "$\\dfrac{3}{4}$",
+            "$\\dfrac{5}{3}$"
+        ],
+        "correct_option": "$\\dfrac{3}{5}$"
+    },
+    {
+        "id": "OLI11-trig39",
+        "content": "Una torre de $20$ m de altura proyecta una sombra de $20\\sqrt{3}$ m. ¿Cuál es el ángulo de elevación del sol?",
+        "difficulty": 820,
+        "topic": "Trigonometría",
+        "options": [
+            "$30°$",
+            "$45°$",
+            "$60°$",
+            "$75°$"
+        ],
+        "correct_option": "$30°$"
+    },
+    {
+        "id": "OLI11-trig40",
+        "content": "Expresa $\\cos(\\pi + x)$ en términos de $\\sin(x)$ o $\\cos(x)$.",
+        "difficulty": 840,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\cos(x)$",
+            "$-\\cos(x)$",
+            "$\\sin(x)$",
+            "$-\\sin(x)$"
+        ],
+        "correct_option": "$-\\cos(x)$"
+    },
+    {
+        "id": "OLI11-trig41",
+        "content": "Calcula $\\sin(\\dfrac{\\pi}{3})$.",
+        "difficulty": 640,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\dfrac{1}{2}$",
+            "$\\dfrac{\\sqrt{3}}{2}$",
+            "$\\dfrac{\\sqrt{2}}{2}$",
+            "$1$"
+        ],
+        "correct_option": "$\\dfrac{\\sqrt{3}}{2}$"
+    },
+    {
+        "id": "OLI11-trig42",
+        "content": "¿Cuál es la amplitud de la función $y = 3\\cos(x)$?",
+        "difficulty": 700,
+        "topic": "Trigonometría",
+        "options": [
+            "$1$",
+            "$3$",
+            "$\\dfrac{1}{3}$",
+            "$\\pi$"
+        ],
+        "correct_option": "$3$"
+    },
+    {
+        "id": "OLI11-trig43",
+        "content": "Resuelve para $x$ en $[0, 2\\pi]$: $\\cos(x) = \\dfrac{\\sqrt{2}}{2}$.",
+        "difficulty": 800,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\dfrac{\\pi}{4}$ y $\\dfrac{7\\pi}{4}$",
+            "$\\dfrac{\\pi}{4}$ y $\\dfrac{3\\pi}{4}$",
+            "$\\dfrac{\\pi}{6}$ y $\\dfrac{11\\pi}{6}$",
+            "$\\dfrac{\\pi}{3}$ y $\\dfrac{5\\pi}{3}$"
+        ],
+        "correct_option": "$\\dfrac{\\pi}{4}$ y $\\dfrac{7\\pi}{4}$"
+    },
+    {
+        "id": "OLI11-trig44",
+        "content": "Un triángulo tiene lados $a=7$, $b=8$ y $c=9$. Calcula el coseno del ángulo opuesto al lado $a$ usando la ley del coseno.",
+        "difficulty": 950,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\dfrac{2}{3}$",
+            "$\\dfrac{1}{3}$",
+            "$\\dfrac{4}{9}$",
+            "$\\dfrac{5}{9}$"
+        ],
+        "correct_option": "$\\dfrac{2}{3}$"
+    },
+    {
+        "id": "OLI11-trig45",
+        "content": "Convierte $210°$ a radianes.",
+        "difficulty": 700,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\dfrac{5\\pi}{6}$",
+            "$\\dfrac{7\\pi}{6}$",
+            "$\\dfrac{4\\pi}{3}$",
+            "$\\dfrac{5\\pi}{3}$"
+        ],
+        "correct_option": "$\\dfrac{7\\pi}{6}$"
+    },
+    {
+        "id": "OLI11-trig46",
+        "content": "¿Cuál es el valor de $\\tan(120°)$?",
+        "difficulty": 760,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\sqrt{3}$",
+            "$-\\sqrt{3}$",
+            "$\\dfrac{1}{\\sqrt{3}}$",
+            "$-\\dfrac{1}{\\sqrt{3}}$"
+        ],
+        "correct_option": "$-\\sqrt{3}$"
+    },
+    {
+        "id": "OLI11-trig47",
+        "content": "Simplifica: $\\sin(\\dfrac{\\pi}{2} - x)$",
+        "difficulty": 740,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\sin(x)$",
+            "$\\cos(x)$",
+            "$-\\sin(x)$",
+            "$-\\cos(x)$"
+        ],
+        "correct_option": "$\\cos(x)$"
+    },
+    {
+        "id": "OLI11-trig48",
+        "content": "Un barco navega $15$ km hacia el este y luego $8$ km hacia el norte. ¿A qué distancia está del punto de partida?",
+        "difficulty": 700,
+        "topic": "Trigonometría",
+        "options": [
+            "$17$ km",
+            "$23$ km",
+            "$7$ km",
+            "$\\sqrt{289}$ km"
+        ],
+        "correct_option": "$17$ km"
+    },
+    {
+        "id": "OLI11-trig49",
+        "content": "Halla $\\csc(\\dfrac{\\pi}{6})$.",
+        "difficulty": 720,
+        "topic": "Trigonometría",
+        "options": [
+            "$2$",
+            "$\\dfrac{2\\sqrt{3}}{3}$",
+            "$\\sqrt{2}$",
+            "$\\dfrac{1}{2}$"
+        ],
+        "correct_option": "$2$"
+    },
+    {
+        "id": "OLI11-trig50",
+        "content": "Si $\\sin(\\theta) = \\dfrac{4}{5}$ y $\\theta$ está en el segundo cuadrante, halla $\\cos(\\theta)$.",
+        "difficulty": 820,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\dfrac{3}{5}$",
+            "$-\\dfrac{3}{5}$",
+            "$\\dfrac{4}{3}$",
+            "$-\\dfrac{4}{3}$"
+        ],
+        "correct_option": "$-\\dfrac{3}{5}$"
+    },
+    {
+        "id": "OLI11-trig51",
+        "content": "Calcula la longitud de la hipotenusa de un triángulo rectángulo con catetos $1$ y $\\sqrt{3}$.",
+        "difficulty": 680,
+        "topic": "Trigonometría",
+        "options": [
+            "$2$",
+            "$\\sqrt{2}$",
+            "$\\sqrt{3}$",
+            "$\\sqrt{10}$"
+        ],
+        "correct_option": "$2$"
+    },
+    {
+        "id": "OLI11-trig52",
+        "content": "Expresa $\\tan(\\pi - x)$ en términos de $\\tan(x)$.",
+        "difficulty": 800,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\tan(x)$",
+            "$-\\tan(x)$",
+            "$\\cot(x)$",
+            "$-\\cot(x)$"
+        ],
+        "correct_option": "$-\\tan(x)$"
+    },
+    {
+        "id": "OLI11-trig53",
+        "content": "¿Cuál es el valor de $\\cos(\\dfrac{5\\pi}{4})$?",
+        "difficulty": 780,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\dfrac{\\sqrt{2}}{2}$",
+            "$-\\dfrac{\\sqrt{2}}{2}$",
+            "$\\dfrac{1}{2}$",
+            "$-\\dfrac{1}{2}$"
+        ],
+        "correct_option": "$-\\dfrac{\\sqrt{2}}{2}$"
+    },
+    {
+        "id": "OLI11-trig54",
+        "content": "Un avión despega con un ángulo de $15°$ y recorre $2000$ m en línea recta. ¿A qué altura se encuentra?",
+        "difficulty": 840,
+        "topic": "Trigonometría",
+        "options": [
+            "$517.6$ m",
+            "$1931.8$ m",
+            "$2000$ m",
+            "$500$ m"
+        ],
+        "correct_option": "$517.6$ m"
+    },
+    {
+        "id": "OLI11-trig55",
+        "content": "Convierte $\\dfrac{11\\pi}{6}$ radianes a grados.",
+        "difficulty": 680,
+        "topic": "Trigonometría",
+        "options": [
+            "$300°$",
+            "$315°$",
+            "$330°$",
+            "$345°$"
+        ],
+        "correct_option": "$330°$"
+    },
+    {
+        "id": "OLI11-trig56",
+        "content": "Simplifica: $1 - \\sin^2(x)$",
+        "difficulty": 660,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\cos^2(x)$",
+            "$\\sin^2(x)$",
+            "$\\tan^2(x)$",
+            "$\\sec^2(x)$"
+        ],
+        "correct_option": "$\\cos^2(x)$"
+    },
+    {
+        "id": "OLI11-trig57",
+        "content": "Halla $\\sec(\\dfrac{\\pi}{4})$.",
+        "difficulty": 720,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\sqrt{2}$",
+            "$\\dfrac{\\sqrt{2}}{2}$",
+            "$2$",
+            "$\\dfrac{2\\sqrt{3}}{3}$"
+        ],
+        "correct_option": "$\\sqrt{2}$"
+    },
+    {
+        "id": "OLI11-trig58",
+        "content": "Si $\\cos(\\theta) = -\\dfrac{\\sqrt{3}}{2}$ y $\\theta$ está en el tercer cuadrante, halla $\\sin(\\theta)$.",
+        "difficulty": 860,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\dfrac{1}{2}$",
+            "$-\\dfrac{1}{2}$",
+            "$\\dfrac{\\sqrt{3}}{2}$",
+            "$-\\dfrac{\\sqrt{3}}{2}$"
+        ],
+        "correct_option": "$-\\dfrac{1}{2}$"
+    },
+    {
+        "id": "OLI11-trig59",
+        "content": "Una persona camina $4$ km hacia el norte y luego $3$ km hacia el oeste. ¿Cuál es su distancia al punto de partida?",
+        "difficulty": 700,
+        "topic": "Trigonometría",
+        "options": [
+            "$5$ km",
+            "$7$ km",
+            "$1$ km",
+            "$12$ km"
+        ],
+        "correct_option": "$5$ km"
+    },
+    {
+        "id": "OLI11-trig60",
+        "content": "Calcula $\\sin(\\dfrac{7\\pi}{6})$.",
+        "difficulty": 760,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\dfrac{1}{2}$",
+            "$-\\dfrac{1}{2}$",
+            "$\\dfrac{\\sqrt{3}}{2}$",
+            "$-\\dfrac{\\sqrt{3}}{2}$"
+        ],
+        "correct_option": "$-\\dfrac{1}{2}$"
+    },
+    {
+        "id": "OLI11-trig61",
+        "content": "Resuelve para $x$ en $[0, 2\\pi]$: $\\sin(x) = -\\dfrac{\\sqrt{3}}{2}$.",
+        "difficulty": 820,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\dfrac{4\\pi}{3}$ y $\\dfrac{5\\pi}{3}$",
+            "$\\dfrac{2\\pi}{3}$ y $\\dfrac{4\\pi}{3}$",
+            "$\\dfrac{5\\pi}{3}$ y $\\dfrac{11\\pi}{6}$",
+            "$\\dfrac{\\pi}{3}$ y $\\dfrac{2\\pi}{3}$"
+        ],
+        "correct_option": "$\\dfrac{4\\pi}{3}$ y $\\dfrac{5\\pi}{3}$"
+    },
+    {
+        "id": "OLI11-trig62",
+        "content": "Un triángulo tiene ángulos $A=40°$, $B=60°$ y lado $a=10$. Usa la ley de senos para hallar el lado $b$.",
+        "difficulty": 950,
+        "topic": "Trigonometría",
+        "options": [
+            "$13.47$",
+            "$15.32$",
+            "$12.86$",
+            "$14.34$"
+        ],
+        "correct_option": "$13.47$"
+    },
+    {
+        "id": "OLI11-trig63",
+        "content": "Expresa $\\cos(\\dfrac{3\\pi}{2} + x)$ en términos de $\\sin(x)$ o $\\cos(x)$.",
+        "difficulty": 880,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\sin(x)$",
+            "$-\\sin(x)$",
+            "$\\cos(x)$",
+            "$-\\cos(x)$"
+        ],
+        "correct_option": "$\\sin(x)$"
+    },
+    {
+        "id": "OLI11-trig64",
+        "content": "¿Cuál es el rango de la función $y = \\cos(x)$?",
+        "difficulty": 700,
+        "topic": "Trigonometría",
+        "options": [
+            "$[-1, 1]$",
+            "$(-1, 1)$",
+            "$[0, 1]$",
+            "$(-\\infty, \\infty)$"
+        ],
+        "correct_option": "$[-1, 1]$"
+    },
+    {
+        "id": "OLI11-trig65",
+        "content": "Halla $\\cot(\\dfrac{\\pi}{3})$.",
+        "difficulty": 720,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\dfrac{1}{\\sqrt{3}}$",
+            "$\\sqrt{3}$",
+            "$\\dfrac{\\sqrt{3}}{3}$",
+            "$1$"
+        ],
+        "correct_option": "$\\dfrac{1}{\\sqrt{3}}$"
+    },
+    {
+        "id": "OLI11-trig66",
+        "content": "Si $\\tan(\\theta) = -1$ y $\\theta$ está en el cuarto cuadrante, halla $\\sin(\\theta)$.",
+        "difficulty": 840,
+        "topic": "Trigonometría",
+        "options": [
+            "$-\\dfrac{\\sqrt{2}}{2}$",
+            "$\\dfrac{\\sqrt{2}}{2}$",
+            "$-\\dfrac{1}{2}$",
+            "$\\dfrac{1}{2}$"
+        ],
+        "correct_option": "$-\\dfrac{\\sqrt{2}}{2}$"
+    },
+    {
+        "id": "OLI11-trig67",
+        "content": "Un cable de $10$ m está sujeto a una torre y forma un ángulo de $30°$ con el suelo. ¿A qué altura está sujeto?",
+        "difficulty": 740,
+        "topic": "Trigonometría",
+        "options": [
+            "$5$ m",
+            "$8.66$ m",
+            "$10$ m",
+            "$20$ m"
+        ],
+        "correct_option": "$5$ m"
+    },
+    {
+        "id": "OLI11-trig68",
+        "content": "Convierte $300°$ a radianes.",
+        "difficulty": 680,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\dfrac{5\\pi}{3}$",
+            "$\\dfrac{4\\pi}{3}$",
+            "$\\dfrac{7\\pi}{4}$",
+            "$\\dfrac{11\\pi}{6}$"
+        ],
+        "correct_option": "$\\dfrac{5\\pi}{3}$"
+    },
+    {
+        "id": "OLI11-trig69",
+        "content": "Simplifica: $\\cos^2(x) - \\sin^2(x)$",
+        "difficulty": 780,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\cos(2x)$",
+            "$\\sin(2x)$",
+            "$1$",
+            "$\\tan(2x)$"
+        ],
+        "correct_option": "$\\cos(2x)$"
+    },
+    {
+        "id": "OLI11-trig70",
+        "content": "Calcula $\\sin(315°)$.",
+        "difficulty": 760,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\dfrac{\\sqrt{2}}{2}$",
+            "$-\\dfrac{\\sqrt{2}}{2}$",
+            "$\\dfrac{1}{2}$",
+            "$-\\dfrac{1}{2}$"
+        ],
+        "correct_option": "$-\\dfrac{\\sqrt{2}}{2}$"
+    },
+    {
+        "id": "OLI11-trig71",
+        "content": "Un triángulo tiene lados $a=5$, $b=6$ y $c=7$. Usa la ley del coseno para hallar el ángulo $C$ (opuesto a $c$).",
+        "difficulty": 1000,
+        "topic": "Trigonometría",
+        "options": [
+            "$78.46°$",
+            "$60°$",
+            "$45°$",
+            "$90°$"
+        ],
+        "correct_option": "$78.46°$"
+    },
+    {
+        "id": "OLI11-trig72",
+        "content": "Expresa $\\sin(\\pi + x)$ en términos de $\\sin(x)$.",
+        "difficulty": 800,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\sin(x)$",
+            "$-\\sin(x)$",
+            "$\\cos(x)$",
+            "$-\\cos(x)$"
+        ],
+        "correct_option": "$-\\sin(x)$"
+    },
+    {
+        "id": "OLI11-trig73",
+        "content": "Halla el valor de $\\tan(\\dfrac{5\\pi}{4})$.",
+        "difficulty": 780,
+        "topic": "Trigonometría",
+        "options": [
+            "$1$",
+            "$-1$",
+            "$\\sqrt{3}$",
+            "$-\\sqrt{3}$"
+        ],
+        "correct_option": "$1$"
+    },
+    {
+        "id": "OLI11-trig74",
+        "content": "Si $\\sec(\\theta) = 2$, halla $\\cos(\\theta)$.",
+        "difficulty": 700,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\dfrac{1}{2}$",
+            "$2$",
+            "$\\dfrac{\\sqrt{3}}{2}$",
+            "$\\dfrac{2\\sqrt{3}}{3}$"
+        ],
+        "correct_option": "$\\dfrac{1}{2}$"
+    },
+    {
+        "id": "OLI11-trig75",
+        "content": "Una escalera de $6$ m está apoyada en una pared a $5$ m de altura. ¿Qué ángulo forma con el suelo?",
+        "difficulty": 800,
+        "topic": "Trigonometría",
+        "options": [
+            "$33.56°$",
+            "$45°$",
+            "$56.44°$",
+            "$60°$"
+        ],
+        "correct_option": "$56.44°$"
+    },
+    {
+        "id": "OLI11-trig76",
+        "content": "Convierte $\\dfrac{7\\pi}{4}$ radianes a grados.",
+        "difficulty": 680,
+        "topic": "Trigonometría",
+        "options": [
+            "$315°$",
+            "$300°$",
+            "$330°$",
+            "$345°$"
+        ],
+        "correct_option": "$315°$"
+    },
+    {
+        "id": "OLI11-trig77",
+        "content": "Simplifica: $\\dfrac{1}{\\cos(x)}$",
+        "difficulty": 600,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\sec(x)$",
+            "$\\csc(x)$",
+            "$\\tan(x)$",
+            "$\\cot(x)$"
+        ],
+        "correct_option": "$\\sec(x)$"
+    },
+    {
+        "id": "OLI11-trig78",
+        "content": "Calcula $\\cos(\\dfrac{4\\pi}{3})$.",
+        "difficulty": 760,
+        "topic": "Trigonometría",
+        "options": [
+            "$-\\dfrac{1}{2}$",
+            "$\\dfrac{1}{2}$",
+            "$-\\dfrac{\\sqrt{3}}{2}$",
+            "$\\dfrac{\\sqrt{3}}{2}$"
+        ],
+        "correct_option": "$-\\dfrac{1}{2}$"
+    },
+    {
+        "id": "OLI11-trig79",
+        "content": "Resuelve para $x$ en $[0, 2\\pi]$: $\\tan(x) = \\sqrt{3}$.",
+        "difficulty": 800,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\dfrac{\\pi}{3}$ y $\\dfrac{4\\pi}{3}$",
+            "$\\dfrac{\\pi}{6}$ y $\\dfrac{7\\pi}{6}$",
+            "$\\dfrac{\\pi}{4}$ y $\\dfrac{5\\pi}{4}$",
+            "$\\dfrac{2\\pi}{3}$ y $\\dfrac{5\\pi}{3}$"
+        ],
+        "correct_option": "$\\dfrac{\\pi}{3}$ y $\\dfrac{4\\pi}{3}$"
+    },
+    {
+        "id": "OLI11-trig80",
+        "content": "Un árbol de $8$ m proyecta una sombra de $6$ m. ¿Cuál es el ángulo de elevación del sol?",
+        "difficulty": 780,
+        "topic": "Trigonometría",
+        "options": [
+            "$53.13°$",
+            "$36.87°$",
+            "$45°$",
+            "$60°$"
+        ],
+        "correct_option": "$53.13°$"
+    },
+    {
+        "id": "OLI11-trig81",
+        "content": "Expresa $\\sin(2x)$ en términos de $\\sin(x)$ y $\\cos(x)$.",
+        "difficulty": 820,
+        "topic": "Trigonometría",
+        "options": [
+            "$2\\sin(x)\\cos(x)$",
+            "$\\sin^2(x) - \\cos^2(x)$",
+            "$\\cos^2(x) - \\sin^2(x)$",
+            "$2\\cos^2(x) - 1$"
+        ],
+        "correct_option": "$2\\sin(x)\\cos(x)$"
+    },
+    {
+        "id": "OLI11-trig82",
+        "content": "Halla $\\csc(\\dfrac{2\\pi}{3})$.",
+        "difficulty": 760,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\dfrac{2\\sqrt{3}}{3}$",
+            "$\\sqrt{3}$",
+            "$2$",
+            "$\\dfrac{1}{2}$"
+        ],
+        "correct_option": "$\\dfrac{2\\sqrt{3}}{3}$"
+    },
+    {
+        "id": "OLI11-trig83",
+        "content": "Si $\\sin(\\theta) = -\\dfrac{1}{2}$ y $\\theta$ está en el cuarto cuadrante, halla $\\tan(\\theta)$.",
+        "difficulty": 840,
+        "topic": "Trigonometría",
+        "options": [
+            "$-\\dfrac{1}{\\sqrt{3}}$",
+            "$\\dfrac{1}{\\sqrt{3}}$",
+            "$-\\sqrt{3}$",
+            "$\\sqrt{3}$"
+        ],
+        "correct_option": "$-\\dfrac{1}{\\sqrt{3}}$"
+    },
+    {
+        "id": "OLI11-trig84",
+        "content": "Un barco ve un faro con un ángulo de elevación de $10°$ desde una distancia de $500$ m. ¿Cuál es la altura del faro?",
+        "difficulty": 820,
+        "topic": "Trigonometría",
+        "options": [
+            "$88.16$ m",
+            "$492.4$ m",
+            "$86.6$ m",
+            "$500$ m"
+        ],
+        "correct_option": "$88.16$ m"
+    },
+    {
+        "id": "OLI11-trig85",
+        "content": "Convierte $\\dfrac{5\\pi}{12}$ radianes a grados.",
+        "difficulty": 720,
+        "topic": "Trigonometría",
+        "options": [
+            "$75°$",
+            "$60°$",
+            "$45°$",
+            "$90°$"
+        ],
+        "correct_option": "$75°$"
+    },
+    {
+        "id": "OLI11-trig86",
+        "content": "Simplifica: $\\sin(x) \\cot(x)$",
+        "difficulty": 740,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\cos(x)$",
+            "$\\sin(x)$",
+            "$\\tan(x)$",
+            "$\\sec(x)$"
+        ],
+        "correct_option": "$\\cos(x)$"
+    },
+    {
+        "id": "OLI11-trig87",
+        "content": "Calcula $\\tan(330°)$.",
+        "difficulty": 760,
+        "topic": "Trigonometría",
+        "options": [
+            "$-\\dfrac{1}{\\sqrt{3}}$",
+            "$\\dfrac{1}{\\sqrt{3}}$",
+            "$-\\sqrt{3}$",
+            "$\\sqrt{3}$"
+        ],
+        "correct_option": "$-\\dfrac{1}{\\sqrt{3}}$"
+    },
+    {
+        "id": "OLI11-trig88",
+        "content": "Un triángulo tiene lados $a=8$, $b=10$ y el ángulo $C=50°$. Usa la ley del coseno para hallar el lado $c$.",
+        "difficulty": 950,
+        "topic": "Trigonometría",
+        "options": [
+            "$7.82$",
+            "$9.12$",
+            "$6.45$",
+            "$8.34$"
+        ],
+        "correct_option": "$7.82$"
+    },
+    {
+        "id": "OLI11-trig89",
+        "content": "Expresa $\\cos(\\dfrac{\\pi}{2} + x)$ en términos de $\\sin(x)$ o $\\cos(x)$.",
+        "difficulty": 800,
+        "topic": "Trigonometría",
+        "options": [
+            "$-\\sin(x)$",
+            "$\\sin(x)$",
+            "$-\\cos(x)$",
+            "$\\cos(x)$"
+        ],
+        "correct_option": "$-\\sin(x)$"
+    },
+    {
+        "id": "OLI11-trig90",
+        "content": "Halla $\\sec(\\dfrac{3\\pi}{4})$.",
+        "difficulty": 760,
+        "topic": "Trigonometría",
+        "options": [
+            "$-\\sqrt{2}$",
+            "$\\sqrt{2}$",
+            "$-\\dfrac{2\\sqrt{3}}{3}$",
+            "$\\dfrac{2\\sqrt{3}}{3}$"
+        ],
+        "correct_option": "$-\\sqrt{2}$"
+    },
+    {
+        "id": "OLI11-trig91",
+        "content": "Resuelve para $x$ en $[0, 2\\pi]$: $\\cos(2x) = \\dfrac{1}{2}$.",
+        "difficulty": 880,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\dfrac{\\pi}{6}, \\dfrac{5\\pi}{6}, \\dfrac{7\\pi}{6}, \\dfrac{11\\pi}{6}$",
+            "$\\dfrac{\\pi}{3}, \\dfrac{2\\pi}{3}, \\dfrac{4\\pi}{3}, \\dfrac{5\\pi}{3}$",
+            "$\\dfrac{\\pi}{4}, \\dfrac{3\\pi}{4}, \\dfrac{5\\pi}{4}, \\dfrac{7\\pi}{4}$",
+            "$\\dfrac{\\pi}{2}, \\pi, \\dfrac{3\\pi}{2}, 2\\pi$"
+        ],
+        "correct_option": "$\\dfrac{\\pi}{6}, \\dfrac{5\\pi}{6}, \\dfrac{7\\pi}{6}, \\dfrac{11\\pi}{6}$"
+    },
+    {
+        "id": "OLI11-trig92",
+        "content": "Un observador en un barco ve la cima de un acantilado con un ángulo de $20°$. Si se acerca $100$ m, el ángulo es de $35°$. ¿Cuál es la altura del acantilado?",
+        "difficulty": 1200,
+        "topic": "Trigonometría",
+        "options": [
+            "$102.2$ m",
+            "$150.5$ m",
+            "$89.3$ m",
+            "$120.7$ m"
+        ],
+        "correct_option": "$102.2$ m"
+    },
+    {
+        "id": "OLI11-trig93",
+        "content": "Convierte $\\dfrac{13\\pi}{6}$ radianes a grados (ángulo mayor a 360°).",
+        "difficulty": 700,
+        "topic": "Trigonometría",
+        "options": [
+            "$390°$",
+            "$360°$",
+            "$30°$",
+            "$210°$"
+        ],
+        "correct_option": "$390°$"
+    },
+    {
+        "id": "OLI11-trig94",
+        "content": "Simplifica: $\\sin^2(x) \\sec(x) \\csc(x)$",
+        "difficulty": 860,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\tan(x)$",
+            "$\\cot(x)$",
+            "$\\sin(x)\\cos(x)$",
+            "$1$"
+        ],
+        "correct_option": "$\\tan(x)$"
+    },
+    {
+        "id": "OLI11-trig95",
+        "content": "Calcula $\\cos(\\dfrac{11\\pi}{6})$.",
+        "difficulty": 760,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\dfrac{\\sqrt{3}}{2}$",
+            "$-\\dfrac{\\sqrt{3}}{2}$",
+            "$\\dfrac{1}{2}$",
+            "$-\\dfrac{1}{2}$"
+        ],
+        "correct_option": "$\\dfrac{\\sqrt{3}}{2}$"
+    },
+    {
+        "id": "OLI11-trig96",
+        "content": "Halla $\\cot(\\dfrac{2\\pi}{3})$.",
+        "difficulty": 780,
+        "topic": "Trigonometría",
+        "options": [
+            "$-\\dfrac{1}{\\sqrt{3}}$",
+            "$\\dfrac{1}{\\sqrt{3}}$",
+            "$-\\sqrt{3}$",
+            "$\\sqrt{3}$"
+        ],
+        "correct_option": "$-\\dfrac{1}{\\sqrt{3}}$"
+    },
+    {
+        "id": "OLI11-trig97",
+        "content": "Si $\\csc(\\theta) = 2$, halla $\\sin(\\theta)$.",
+        "difficulty": 680,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\dfrac{1}{2}$",
+            "$2$",
+            "$\\dfrac{\\sqrt{3}}{2}$",
+            "$\\dfrac{1}{\\sqrt{3}}$"
+        ],
+        "correct_option": "$\\dfrac{1}{2}$"
+    },
+    {
+        "id": "OLI11-trig98",
+        "content": "Una antena de $12$ m está sujeta por un cable que forma un ángulo de $40°$ con la horizontal. ¿Cuál es la longitud del cable?",
+        "difficulty": 800,
+        "topic": "Trigonometría",
+        "options": [
+            "$15.67$ m",
+            "$18.66$ m",
+            "$14.34$ m",
+            "$12.56$ m"
+        ],
+        "correct_option": "$18.66$ m"
+    },
+    {
+        "id": "OLI11-trig99",
+        "content": "Expresa $\\sin(3x)$ en términos de $\\sin(x)$ (identidad del ángulo triple).",
+        "difficulty": 1200,
+        "topic": "Trigonometría",
+        "options": [
+            "$3\\sin(x) - 4\\sin^3(x)$",
+            "$4\\sin^3(x) - 3\\sin(x)$",
+            "$3\\sin(x) - \\sin^3(x)$",
+            "$\\sin^3(x) - 3\\sin(x)$"
+        ],
+        "correct_option": "$3\\sin(x) - 4\\sin^3(x)$"
+    },
+    {
+        "id": "OLI11-trig100",
+        "content": "Resuelve el triángulo con $a=7$, $b=8$, $c=9$ (halla el ángulo $A$, opuesto a $a$).",
+        "difficulty": 1000,
+        "topic": "Trigonometría",
+        "options": [
+            "$48.19°$",
+            "$58.41°$",
+            "$73.40°$",
+            "$41.12°$"
+        ],
+        "correct_option": "$48.19°$"
+    },
+    {
+        "id": "OLI11-trig101",
+        "content": "Convierte $\\dfrac{17\\pi}{12}$ radianes a grados.",
+        "difficulty": 740,
+        "topic": "Trigonometría",
+        "options": [
+            "$255°$",
+            "$240°$",
+            "$270°$",
+            "$225°$"
+        ],
+        "correct_option": "$255°$"
+    },
+    {
+        "id": "OLI11-trig102",
+        "content": "Simplifica: $\\dfrac{\\sin(x)}{1 - \\cos^2(x)}$",
+        "difficulty": 820,
+        "topic": "Trigonometría",
+        "options": [
+            "$\\csc(x)$",
+            "$\\sec(x)$",
+            "$\\sin(x)$",
+            "$\\tan(x)$"
+        ],
+        "correct_option": "$\\csc(x)$"
+    },
+    {
+        "id": "OLI11-trig103",
+        "content": "Calcula $\\tan(\\dfrac{11\\pi}{6})$.",
+        "difficulty": 780,
+        "topic": "Trigonometría",
+        "options": [
+            "$-\\dfrac{1}{\\sqrt{3}}$",
+            "$\\dfrac{1}{\\sqrt{3}}$",
+            "$-\\sqrt{3}$",
+            "$\\sqrt{3}$"
+        ],
+        "correct_option": "$-\\dfrac{1}{\\sqrt{3}}$"
+    },
+    {
+        "id": "OLI11-alb1",
+        "content": "Resuelve para $x$: $2x + 3 = 11$",
+        "difficulty": 600,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 3$",
+            "$x = 4$",
+            "$x = 5$",
+            "$x = 7$"
+        ],
+        "correct_option": "$x = 4$"
+    },
+    {
+        "id": "OLI11-alb2",
+        "content": "Simplifica la expresión: $3x + 5y - x + 2y$",
+        "difficulty": 700,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$4x + 7y$",
+            "$2x + 7y$",
+            "$3x + 3y$",
+            "$4x + 3y$"
+        ],
+        "correct_option": "$2x + 7y$"
+    },
+    {
+        "id": "OLI11-alb3",
+        "content": "Resuelve para $x$: $3(x - 2) = 9$",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 3$",
+            "$x = 4$",
+            "$x = 5$",
+            "$x = 6$"
+        ],
+        "correct_option": "$x = 5$"
+    },
+    {
+        "id": "OLI11-alb4",
+        "content": "Resuelve para $x$: $5x - 7 = 3x + 9$",
+        "difficulty": 650,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 6$",
+            "$x = 8$",
+            "$x = 10$",
+            "$x = 12$"
+        ],
+        "correct_option": "$x = 8$"
+    },
+    {
+        "id": "OLI11-alb5",
+        "content": "Simplifica: $4(2x - 3) + 5x$",
+        "difficulty": 700,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$13x - 12$",
+            "$8x - 12 + 5x$",
+            "$13x - 3$",
+            "$8x - 7$"
+        ],
+        "correct_option": "$13x - 12$"
+    },
+    {
+        "id": "OLI11-alb6",
+        "content": "Resuelve para $x$: $\\frac{x}{3} + 4 = 10$",
+        "difficulty": 600,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 12$",
+            "$x = 18$",
+            "$x = 6$",
+            "$x = 24$"
+        ],
+        "correct_option": "$x = 18$"
+    },
+    {
+        "id": "OLI11-alb7",
+        "content": "¿Cuál es el valor de $x$ en $2(x - 5) = 3x + 4$?",
+        "difficulty": 750,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = -14$",
+            "$x = 14$",
+            "$x = -6$",
+            "$x = 6$"
+        ],
+        "correct_option": "$x = -14$"
+    },
+    {
+        "id": "OLI11-alb8",
+        "content": "Simplifica: $3x^2 + 2x - 5x^2 + 7x$",
+        "difficulty": 680,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$-2x^2 + 9x$",
+            "$8x^2 + 9x$",
+            "$-2x^2 + 5x$",
+            "$3x^2 + 9x$"
+        ],
+        "correct_option": "$-2x^2 + 9x$"
+    },
+    {
+        "id": "OLI11-alb9",
+        "content": "Resuelve el sistema: $\\begin{cases} x + y = 7 \\\\ 2x - y = 5 \\end{cases}$",
+        "difficulty": 850,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 4, y = 3$",
+            "$x = 3, y = 4$",
+            "$x = 2, y = 5$",
+            "$x = 5, y = 2$"
+        ],
+        "correct_option": "$x = 4, y = 3$"
+    },
+    {
+        "id": "OLI11-alb10",
+        "content": "Factoriza: $x^2 - 9$",
+        "difficulty": 720,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$(x - 3)^2$",
+            "$(x + 3)(x - 3)$",
+            "$(x + 3)^2$",
+            "$x(x - 9)$"
+        ],
+        "correct_option": "$(x + 3)(x - 3)$"
+    },
+    {
+        "id": "OLI11-alb11",
+        "content": "Resuelve para $x$: $x^2 - 5x + 6 = 0$",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 2, 3$",
+            "$x = -2, -3$",
+            "$x = 1, 6$",
+            "$x = -1, -6$"
+        ],
+        "correct_option": "$x = 2, 3$"
+    },
+    {
+        "id": "OLI11-alb12",
+        "content": "Simplifica: $\\frac{2x}{3} + \\frac{x}{2}$",
+        "difficulty": 750,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$\\frac{7x}{6}$",
+            "$\\frac{3x}{5}$",
+            "$\\frac{5x}{6}$",
+            "$\\frac{4x}{5}$"
+        ],
+        "correct_option": "$\\frac{7x}{6}$"
+    },
+    {
+        "id": "OLI11-alb13",
+        "content": "Resuelve la desigualdad: $3x - 5 < 7$",
+        "difficulty": 700,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x < 4$",
+            "$x > 4$",
+            "$x < \\frac{12}{3}$",
+            "$x < 2$"
+        ],
+        "correct_option": "$x < 4$"
+    },
+    {
+        "id": "OLI11-alb14",
+        "content": "Calcula el valor de $x$ en $4^{x} = 16$",
+        "difficulty": 680,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 2$",
+            "$x = 4$",
+            "$x = 8$",
+            "$x = 16$"
+        ],
+        "correct_option": "$x = 2$"
+    },
+    {
+        "id": "OLI11-alb15",
+        "content": "Simplifica: $(2x^3)(3x^2)$",
+        "difficulty": 650,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$6x^5$",
+            "$5x^5$",
+            "$6x^6$",
+            "$5x^6$"
+        ],
+        "correct_option": "$6x^5$"
+    },
+    {
+        "id": "OLI11-alb16",
+        "content": "Resuelve para $x$: $\\sqrt{x} = 5$",
+        "difficulty": 620,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 25$",
+            "$x = 5$",
+            "$x = \\sqrt{5}$",
+            "$x = 10$"
+        ],
+        "correct_option": "$x = 25$"
+    },
+    {
+        "id": "OLI11-alb17",
+        "content": "Factoriza: $x^2 + 6x + 9$",
+        "difficulty": 730,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$(x + 3)^2$",
+            "$(x - 3)^2$",
+            "$(x + 9)(x + 1)$",
+            "$(x + 3)(x - 3)$"
+        ],
+        "correct_option": "$(x + 3)^2$"
+    },
+    {
+        "id": "OLI11-alb18",
+        "content": "Resuelve el sistema: $\\begin{cases} 2x + 3y = 12 \\\\ x - y = 1 \\end{cases}$",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 3, y = 2$",
+            "$x = 2, y = 3$",
+            "$x = 4, y = 1$",
+            "$x = 1, y = 0$"
+        ],
+        "correct_option": "$x = 3, y = 2$"
+    },
+    {
+        "id": "OLI11-alb19",
+        "content": "Simplifica: $\\frac{x^2 - 4}{x - 2}$",
+        "difficulty": 850,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x + 2$",
+            "$x - 2$",
+            "$x^2 - 2$",
+            "$\\frac{x-2}{x+2}$"
+        ],
+        "correct_option": "$x + 2$"
+    },
+    {
+        "id": "OLI11-alb20",
+        "content": "Resuelve para $x$: $|x - 3| = 5$",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 8$ o $x = -2$",
+            "$x = 8$ o $x = 2$",
+            "$x = -8$ o $x = 2$",
+            "$x = 5$ o $x = -5$"
+        ],
+        "correct_option": "$x = 8$ o $x = -2$"
+    },
+    {
+        "id": "OLI11-alb21",
+        "content": "Calcula el producto: $(x + 4)(x - 3)$",
+        "difficulty": 700,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x^2 + x - 12$",
+            "$x^2 - x - 12$",
+            "$x^2 + 7x - 12$",
+            "$x^2 - 7x - 12$"
+        ],
+        "correct_option": "$x^2 + x - 12$"
+    },
+    {
+        "id": "OLI11-alb22",
+        "content": "Resuelve para $x$: $\\frac{2}{x} = 3$",
+        "difficulty": 680,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = \\frac{2}{3}$",
+            "$x = \\frac{3}{2}$",
+            "$x = 6$",
+            "$x = \\frac{1}{3}$"
+        ],
+        "correct_option": "$x = \\frac{2}{3}$"
+    },
+    {
+        "id": "OLI11-alb23",
+        "content": "Simplifica: $\\sqrt{50}$",
+        "difficulty": 660,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$5\\sqrt{2}$",
+            "$2\\sqrt{5}$",
+            "$10\\sqrt{5}$",
+            "$5\\sqrt{10}$"
+        ],
+        "correct_option": "$5\\sqrt{2}$"
+    },
+    {
+        "id": "OLI11-alb24",
+        "content": "Resuelve la ecuación cuadrática: $2x^2 - 8x = 0$",
+        "difficulty": 750,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 0, 4$",
+            "$x = 0, -4$",
+            "$x = 2, 4$",
+            "$x = 0, 2$"
+        ],
+        "correct_option": "$x = 0, 4$"
+    },
+    {
+        "id": "OLI11-alb25",
+        "content": "Factoriza: $x^2 - 5x - 14$",
+        "difficulty": 820,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$(x - 7)(x + 2)$",
+            "$(x + 7)(x - 2)$",
+            "$(x - 7)(x - 2)$",
+            "$(x + 7)(x + 2)$"
+        ],
+        "correct_option": "$(x - 7)(x + 2)$"
+    },
+    {
+        "id": "OLI11-alb26",
+        "content": "Resuelve la desigualdad: $2x + 1 \\leq 5x - 8$",
+        "difficulty": 780,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x \\geq 3$",
+            "$x \\leq 3$",
+            "$x \\geq -3$",
+            "$x \\leq -3$"
+        ],
+        "correct_option": "$x \\geq 3$"
+    },
+    {
+        "id": "OLI11-alb27",
+        "content": "Simplifica: $\\frac{3}{x+1} + \\frac{2}{x-1}$",
+        "difficulty": 950,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$\\frac{5x -1}{(x+1)(x-1)}$",
+            "$\\frac{5x +1}{(x+1)(x-1)}$",
+            "$\\frac{5}{(x+1)(x-1)}$",
+            "$\\frac{5x}{(x+1)(x-1)}$"
+        ],
+        "correct_option": "$\\frac{5x -1}{(x+1)(x-1)}$"
+    },
+    {
+        "id": "OLI11-alb28",
+        "content": "Resuelve para $x$: $3^{x-1} = 27$",
+        "difficulty": 720,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 4$",
+            "$x = 3$",
+            "$x = 2$",
+            "$x = 5$"
+        ],
+        "correct_option": "$x = 4$"
+    },
+    {
+        "id": "OLI11-alb29",
+        "content": "Calcula el valor de $x$ en $\\frac{x-2}{3} = \\frac{x+1}{4}$",
+        "difficulty": 850,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 11$",
+            "$x = -11$",
+            "$x = 5$",
+            "$x = -5$"
+        ],
+        "correct_option": "$x = 11$"
+    },
+    {
+        "id": "OLI11-alb30",
+        "content": "Simplifica: $(3x^2y)(-2xy^3)$",
+        "difficulty": 700,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$-6x^3y^4$",
+            "$6x^3y^4$",
+            "$-6x^2y^3$",
+            "$-5x^3y^4$"
+        ],
+        "correct_option": "$-6x^3y^4$"
+    },
+    {
+        "id": "OLI11-alb31",
+        "content": "Resuelve el sistema: $\\begin{cases} 3x - 2y = 7 \\\\ 4x + y = 13 \\end{cases}$",
+        "difficulty": 1000,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 3, y = 1$",
+            "$x = 1, y = 3$",
+            "$x = 2, y = -1$",
+            "$x = 4, y = -3$"
+        ],
+        "correct_option": "$x = 3, y = 1$"
+    },
+    {
+        "id": "OLI11-alb32",
+        "content": "Factoriza: $4x^2 - 9$",
+        "difficulty": 720,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$(2x - 3)(2x + 3)$",
+            "$(4x - 3)(x + 3)$",
+            "$(2x - 3)^2$",
+            "$(2x + 3)^2$"
+        ],
+        "correct_option": "$(2x - 3)(2x + 3)$"
+    },
+    {
+        "id": "OLI11-alb33",
+        "content": "Resuelve para $x$: $x^2 + 4x - 21 = 0$",
+        "difficulty": 820,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 3, -7$",
+            "$x = -3, 7$",
+            "$x = 3, 7$",
+            "$x = -3, -7$"
+        ],
+        "correct_option": "$x = 3, -7$"
+    },
+    {
+        "id": "OLI11-alb34",
+        "content": "Simplifica: $\\frac{5x}{x^2 - 4} - \\frac{2}{x-2}$",
+        "difficulty": 1050,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$\\frac{3x+4}{(x-2)(x+2)}$",
+            "$\\frac{3x-4}{(x-2)(x+2)}$",
+            "$\\frac{5x-2}{(x-2)(x+2)}$",
+            "$\\frac{7x+4}{(x-2)(x+2)}$"
+        ],
+        "correct_option": "$\\frac{3x+4}{(x-2)(x+2)}$"
+    },
+    {
+        "id": "OLI11-alb35",
+        "content": "Resuelve la desigualdad: $x^2 - 4x - 5 < 0$",
+        "difficulty": 950,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$-1 < x < 5$",
+            "$x < -1$ o $x > 5$",
+            "$-5 < x < 1$",
+            "$x < -5$ o $x > 1$"
+        ],
+        "correct_option": "$-1 < x < 5$"
+    },
+    {
+        "id": "OLI11-alb36",
+        "content": "Calcula el valor de $x$ en $\\sqrt{2x+3} = 5$",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 11$",
+            "$x = 22$",
+            "$x = 12.5$",
+            "$x = 25$"
+        ],
+        "correct_option": "$x = 11$"
+    },
+    {
+        "id": "OLI11-alb37",
+        "content": "Simplifica: $\\frac{x^3 - 8}{x - 2}$",
+        "difficulty": 950,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x^2 + 2x + 4$",
+            "$x^2 - 2x + 4$",
+            "$x^2 + 2x - 4$",
+            "$x^2 - 2x - 4$"
+        ],
+        "correct_option": "$x^2 + 2x + 4$"
+    },
+    {
+        "id": "OLI11-alb38",
+        "content": "Resuelve para $x$: $\\frac{2x-1}{3} - \\frac{x}{2} = 1$",
+        "difficulty": 880,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 8$",
+            "$x = 10$",
+            "$x = 6$",
+            "$x = 4$"
+        ],
+        "correct_option": "$x = 8$"
+    },
+    {
+        "id": "OLI11-alb39",
+        "content": "Factoriza: $x^3 - 27$",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$(x - 3)(x^2 + 3x + 9)$",
+            "$(x + 3)(x^2 - 3x + 9)$",
+            "$(x - 3)(x^2 - 3x + 9)$",
+            "$(x + 3)(x^2 + 3x + 9)$"
+        ],
+        "correct_option": "$(x - 3)(x^2 + 3x + 9)$"
+    },
+    {
+        "id": "OLI11-alb40",
+        "content": "Resuelve el sistema: $\\begin{cases} 5x + 2y = 20 \\\\ 3x - y = 1 \\end{cases}$",
+        "difficulty": 950,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 2, y = 5$",
+            "$x = 5, y = 2$",
+            "$x = 3, y = 4$",
+            "$x = 4, y = 3$"
+        ],
+        "correct_option": "$x = 2, y = 5$"
+    },
+    {
+        "id": "OLI11-alb41",
+        "content": "Simplifica: $(2x^2 + 3x - 1) - (x^2 - 2x + 4)$",
+        "difficulty": 750,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x^2 + 5x - 5$",
+            "$x^2 + x - 5$",
+            "$x^2 + 5x + 3$",
+            "$x^2 + x + 3$"
+        ],
+        "correct_option": "$x^2 + 5x - 5$"
+    },
+    {
+        "id": "OLI11-alb42",
+        "content": "Resuelve para $x$: $\\frac{3}{x-2} = \\frac{5}{x+1}$",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = -\\frac{13}{2}$",
+            "$x = \\frac{13}{2}$",
+            "$x = -\\frac{7}{2}$",
+            "$x = \\frac{7}{2}$"
+        ],
+        "correct_option": "$x = -\\frac{13}{2}$"
+    },
+    {
+        "id": "OLI11-alb43",
+        "content": "Calcula el producto: $(2x - 3)^2$",
+        "difficulty": 730,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$4x^2 - 12x + 9$",
+            "$4x^2 + 12x + 9$",
+            "$4x^2 - 6x + 9$",
+            "$4x^2 - 9$"
+        ],
+        "correct_option": "$4x^2 - 12x + 9$"
+    },
+    {
+        "id": "OLI11-alb44",
+        "content": "Resuelve la desigualdad: $3 - 2x > 7$",
+        "difficulty": 720,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x < -2$",
+            "$x > -2$",
+            "$x < 2$",
+            "$x > 2$"
+        ],
+        "correct_option": "$x < -2$"
+    },
+    {
+        "id": "OLI11-alb45",
+        "content": "Simplifica: $\\sqrt{72}$",
+        "difficulty": 680,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$6\\sqrt{2}$",
+            "$2\\sqrt{18}$",
+            "$3\\sqrt{8}$",
+            "$12\\sqrt{6}$"
+        ],
+        "correct_option": "$6\\sqrt{2}$"
+    },
+    {
+        "id": "OLI11-alb46",
+        "content": "Resuelve para $x$: $x^2 + 9 = 0$ (en números reales)",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "No hay solución real",
+            "$x = 3$",
+            "$x = -3$",
+            "$x = \\pm 3$"
+        ],
+        "correct_option": "No hay solución real"
+    },
+    {
+        "id": "OLI11-alb47",
+        "content": "Factoriza: $3x^2 - 12$",
+        "difficulty": 700,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$3(x - 2)(x + 2)$",
+            "$3(x^2 - 4)$",
+            "$(3x - 6)(x + 2)$",
+            "$3(x - 2)^2$"
+        ],
+        "correct_option": "$3(x - 2)(x + 2)$"
+    },
+    {
+        "id": "OLI11-alb48",
+        "content": "Resuelve el sistema: $\\begin{cases} 2x + y = 10 \\\\ x - 3y = -2 \\end{cases}$",
+        "difficulty": 920,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 4, y = 2$",
+            "$x = 2, y = 6$",
+            "$x = 3, y = 4$",
+            "$x = 5, y = 0$"
+        ],
+        "correct_option": "$x = 4, y = 2$"
+    },
+    {
+        "id": "OLI11-alb49",
+        "content": "Simplifica: $\\frac{2}{x} - \\frac{3}{x^2}$",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$\\frac{2x - 3}{x^2}$",
+            "$\\frac{2 - 3x}{x^2}$",
+            "$\\frac{2x - 3}{x}$",
+            "$\\frac{2 - 3}{x^2}$"
+        ],
+        "correct_option": "$\\frac{2x - 3}{x^2}$"
+    },
+    {
+        "id": "OLI11-alb50",
+        "content": "Resuelve para $x$: $5^{2x} = 25$",
+        "difficulty": 750,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 1$",
+            "$x = 2$",
+            "$x = \\frac{1}{2}$",
+            "$x = 0$"
+        ],
+        "correct_option": "$x = 1$"
+    },
+    {
+        "id": "OLI11-alb51",
+        "content": "Calcula el valor de $x$ en $\\sqrt{x+7} - 3 = 0$",
+        "difficulty": 780,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 2$",
+            "$x = 16$",
+            "$x = 4$",
+            "$x = 9$"
+        ],
+        "correct_option": "$x = 2$"
+    },
+    {
+        "id": "OLI11-alb52",
+        "content": "Factoriza: $x^2 - 7x + 12$",
+        "difficulty": 720,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$(x - 3)(x - 4)$",
+            "$(x + 3)(x + 4)$",
+            "$(x - 2)(x - 6)$",
+            "$(x + 2)(x + 6)$"
+        ],
+        "correct_option": "$(x - 3)(x - 4)$"
+    },
+    {
+        "id": "OLI11-alb53",
+        "content": "Resuelve la ecuación cuadrática: $x^2 - 6x + 9 = 0$",
+        "difficulty": 750,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 3$ (doble)",
+            "$x = \\pm 3$",
+            "$x = 3$ y $x = -3$",
+            "$x = 9$"
+        ],
+        "correct_option": "$x = 3$ (doble)"
+    },
+    {
+        "id": "OLI11-alb54",
+        "content": "Simplifica: $\\frac{x^2 - 1}{x^2 + 2x + 1}$",
+        "difficulty": 880,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$\\frac{x-1}{x+1}$",
+            "$\\frac{x+1}{x-1}$",
+            "$\\frac{x-1}{x+1}$ con $x \\neq -1$",
+            "$\\frac{x+1}{x-1}$ con $x \\neq 1$"
+        ],
+        "correct_option": "$\\frac{x-1}{x+1}$ con $x \\neq -1$"
+    },
+    {
+        "id": "OLI11-alb55",
+        "content": "Resuelve el sistema: $\\begin{cases} 4x - 3y = 11 \\\\ 2x + 5y = -1 \\end{cases}$",
+        "difficulty": 1050,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 2, y = -1$",
+            "$x = -1, y = 2$",
+            "$x = 1, y = -2$",
+            "$x = -2, y = 1$"
+        ],
+        "correct_option": "$x = 2, y = -1$"
+    },
+    {
+        "id": "OLI11-alb56",
+        "content": "Resuelve para $x$: $|2x + 1| = 7$",
+        "difficulty": 820,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 3$ o $x = -4$",
+            "$x = 3$ o $x = 4$",
+            "$x = -3$ o $x = 4$",
+            "$x = -3$ o $x = -4$"
+        ],
+        "correct_option": "$x = 3$ o $x = -4$"
+    },
+    {
+        "id": "OLI11-alb57",
+        "content": "Simplifica: $(x^2y^3)(xy^4)$",
+        "difficulty": 680,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x^3y^7$",
+            "$x^2y^{12}$",
+            "$x^3y^{12}$",
+            "$x^2y^7$"
+        ],
+        "correct_option": "$x^3y^7$"
+    },
+    {
+        "id": "OLI11-alb58",
+        "content": "Resuelve la desigualdad: $\\frac{x-2}{3} \\geq 4$",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x \\geq 14$",
+            "$x \\geq 10$",
+            "$x \\leq 14$",
+            "$x \\leq 10$"
+        ],
+        "correct_option": "$x \\geq 14$"
+    },
+    {
+        "id": "OLI11-alb59",
+        "content": "Factoriza: $2x^2 + 7x + 3$",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$(2x + 1)(x + 3)$",
+            "$(2x + 3)(x + 1)$",
+            "$(x + 3)(2x + 1)$",
+            "$(2x - 1)(x - 3)$"
+        ],
+        "correct_option": "$(2x + 1)(x + 3)$"
+    },
+    {
+        "id": "OLI11-alb60",
+        "content": "Resuelve para $x$: $\\frac{x}{x-2} = 3$",
+        "difficulty": 850,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 3$",
+            "$x = 6$",
+            "$x = -3$",
+            "$x = 1$"
+        ],
+        "correct_option": "$x = 3$"
+    },
+    {
+        "id": "OLI11-alb61",
+        "content": "Calcula el valor de $x$ en $2^{x+1} = 16$",
+        "difficulty": 720,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 3$",
+            "$x = 4$",
+            "$x = 5$",
+            "$x = 2$"
+        ],
+        "correct_option": "$x = 3$"
+    },
+    {
+        "id": "OLI11-alb62",
+        "content": "Simplifica: $\\sqrt{12} + \\sqrt{27}$",
+        "difficulty": 750,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$5\\sqrt{3}$",
+            "$\\sqrt{39}$",
+            "$6\\sqrt{3}$",
+            "$7\\sqrt{3}$"
+        ],
+        "correct_option": "$5\\sqrt{3}$"
+    },
+    {
+        "id": "OLI11-alb63",
+        "content": "Resuelve el sistema: $\\begin{cases} x + 2y = 5 \\\\ 3x - y = 1 \\end{cases}$",
+        "difficulty": 880,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 1, y = 2$",
+            "$x = 2, y = 1.5$",
+            "$x = 2, y = 1$",
+            "$x = 1, y = 1$"
+        ],
+        "correct_option": "$x = 1, y = 2$"
+    },
+    {
+        "id": "OLI11-alb64",
+        "content": "Factoriza: $x^3 - 64$",
+        "difficulty": 950,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$(x - 4)(x^2 + 4x + 16)$",
+            "$(x + 4)(x^2 - 4x + 16)$",
+            "$(x - 4)(x^2 - 4x + 16)$",
+            "$(x + 4)(x^2 + 4x + 16)$"
+        ],
+        "correct_option": "$(x - 4)(x^2 + 4x + 16)$"
+    },
+    {
+        "id": "OLI11-alb65",
+        "content": "Resuelve para $x$: $\\frac{2x+3}{5} - \\frac{x-2}{2} = 1$",
+        "difficulty": 950,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 6$",
+            "$x = 4$",
+            "$x = 2$",
+            "$x = 8$"
+        ],
+        "correct_option": "$x = 6$"
+    },
+    {
+        "id": "OLI11-alb66",
+        "content": "Simplifica: $(3x^2 - 2x + 1) + (x^2 + 4x - 3)$",
+        "difficulty": 700,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$4x^2 + 2x - 2$",
+            "$4x^2 + 2x + 2$",
+            "$4x^2 - 2x - 2$",
+            "$2x^2 + 2x - 2$"
+        ],
+        "correct_option": "$4x^2 + 2x - 2$"
+    },
+    {
+        "id": "OLI11-alb67",
+        "content": "Resuelve la desigualdad: $x^2 - 9 \\leq 0$",
+        "difficulty": 820,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$-3 \\leq x \\leq 3$",
+            "$x \\leq -3$ o $x \\geq 3$",
+            "$x \\leq 3$",
+            "$x \\geq -3$"
+        ],
+        "correct_option": "$-3 \\leq x \\leq 3$"
+    },
+    {
+        "id": "OLI11-alb68",
+        "content": "Calcula el producto: $(\\sqrt{2} + \\sqrt{3})(\\sqrt{2} - \\sqrt{3})$",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$-1$",
+            "$1$",
+            "$5$",
+            "$-5$"
+        ],
+        "correct_option": "$-1$"
+    },
+    {
+        "id": "OLI11-alb69",
+        "content": "Resuelve para $x$: $x^2 + 5x + 6 = 0$",
+        "difficulty": 750,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = -2, -3$",
+            "$x = 2, 3$",
+            "$x = -1, -6$",
+            "$x = 1, 6$"
+        ],
+        "correct_option": "$x = -2, -3$"
+    },
+    {
+        "id": "OLI11-alb70",
+        "content": "Simplifica: $\\frac{1}{x-1} - \\frac{1}{x+1}$",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$\\frac{2}{x^2-1}$",
+            "$\\frac{-2}{x^2-1}$",
+            "$\\frac{2x}{x^2-1}$",
+            "$\\frac{0}{x^2-1}$"
+        ],
+        "correct_option": "$\\frac{2}{x^2-1}$"
+    },
+    {
+        "id": "OLI11-alb71",
+        "content": "Resuelve el sistema: $\\begin{cases} 3x + 4y = 18 \\\\ 2x - 5y = -11 \\end{cases}$",
+        "difficulty": 1100,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 2, y = 3$",
+            "$x = 3, y = 2$",
+            "$x = 4, y = 1.5$",
+            "$x = 1, y = 4$"
+        ],
+        "correct_option": "$x = 2, y = 3$"
+    },
+    {
+        "id": "OLI11-alb72",
+        "content": "Factoriza: $9x^2 - 30x + 25$",
+        "difficulty": 850,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$(3x - 5)^2$",
+            "$(3x + 5)^2$",
+            "$(9x - 5)(x - 5)$",
+            "$(3x - 5)(3x + 5)$"
+        ],
+        "correct_option": "$(3x - 5)^2$"
+    },
+    {
+        "id": "OLI11-alb73",
+        "content": "Resuelve para $x$: $\\sqrt{2x-1} = x - 2$",
+        "difficulty": 1050,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 3$",
+            "$x = 5$",
+            "$x = 1$",
+            "$x = 3$ y $x = 5$"
+        ],
+        "correct_option": "$x = 5$"
+    },
+    {
+        "id": "OLI11-alb74",
+        "content": "Simplifica: $\\frac{x^2 - 5x + 6}{x^2 - 4}$",
+        "difficulty": 920,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$\\frac{x-3}{x+2}$",
+            "$\\frac{x-2}{x+2}$",
+            "$\\frac{x-3}{x-2}$",
+            "$\\frac{x+3}{x+2}$"
+        ],
+        "correct_option": "$\\frac{x-3}{x+2}$"
+    },
+    {
+        "id": "OLI11-alb75",
+        "content": "Resuelve la desigualdad: $3x + 2 \\leq 5x - 4$",
+        "difficulty": 750,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x \\geq 3$",
+            "$x \\leq 3$",
+            "$x \\geq -3$",
+            "$x \\leq -3$"
+        ],
+        "correct_option": "$x \\geq 3$"
+    },
+    {
+        "id": "OLI11-alb76",
+        "content": "Calcula el valor de $x$ en $\\frac{x+3}{2} = \\frac{2x-1}{3}$",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 11$",
+            "$x = 7$",
+            "$x = 5$",
+            "$x = 3$"
+        ],
+        "correct_option": "$x = 11$"
+    },
+    {
+        "id": "OLI11-alb77",
+        "content": "Factoriza: $x^2 + 7x + 10$",
+        "difficulty": 700,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$(x + 2)(x + 5)$",
+            "$(x - 2)(x - 5)$",
+            "$(x + 1)(x + 10)$",
+            "$(x + 7)(x + 3)$"
+        ],
+        "correct_option": "$(x + 2)(x + 5)$"
+    },
+    {
+        "id": "OLI11-alb78",
+        "content": "Resuelve para $x$: $2^{x} = \\frac{1}{8}$",
+        "difficulty": 780,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = -3$",
+            "$x = 3$",
+            "$x = -\\frac{1}{3}$",
+            "$x = \\frac{1}{3}$"
+        ],
+        "correct_option": "$x = -3$"
+    },
+    {
+        "id": "OLI11-alb79",
+        "content": "Simplifica: $\\sqrt{50} - \\sqrt{18}$",
+        "difficulty": 750,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$2\\sqrt{2}$",
+            "$5\\sqrt{2} - 3\\sqrt{2}$",
+            "$\\sqrt{32}$",
+            "$4\\sqrt{2}$"
+        ],
+        "correct_option": "$2\\sqrt{2}$"
+    },
+    {
+        "id": "OLI11-alb80",
+        "content": "Resuelve el sistema: $\\begin{cases} 5x - 2y = 8 \\\\ 3x + 4y = 10 \\end{cases}$",
+        "difficulty": 1000,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 2, y = 1$",
+            "$x = 1, y = 2$",
+            "$x = 2, y = -1$",
+            "$x = -2, y = 1$"
+        ],
+        "correct_option": "$x = 2, y = 1$"
+    },
+    {
+        "id": "OLI11-alb81",
+        "content": "Resuelve la ecuación cuadrática: $3x^2 - 5x - 2 = 0$",
+        "difficulty": 950,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 2, -\\frac{1}{3}$",
+            "$x = -2, \\frac{1}{3}$",
+            "$x = \\frac{5 \\pm \\sqrt{25+24}}{6}$",
+            "$x = \\frac{5 \\pm 7}{6}$"
+        ],
+        "correct_option": "$x = 2, -\\frac{1}{3}$"
+    },
+    {
+        "id": "OLI11-alb82",
+        "content": "Factoriza: $x^2 - 8x + 16$",
+        "difficulty": 700,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$(x - 4)^2$",
+            "$(x + 4)^2$",
+            "$(x - 8)^2$",
+            "$(x - 2)(x - 8)$"
+        ],
+        "correct_option": "$(x - 4)^2$"
+    },
+    {
+        "id": "OLI11-alb83",
+        "content": "Resuelve para $x$: $|3x - 2| = 5$",
+        "difficulty": 850,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = \\frac{7}{3}$ o $x = -1$",
+            "$x = \\frac{7}{3}$ o $x = 1$",
+            "$x = -\\frac{7}{3}$ o $x = 1$",
+            "$x = -\\frac{7}{3}$ o $x = -1$"
+        ],
+        "correct_option": "$x = \\frac{7}{3}$ o $x = -1$"
+    },
+    {
+        "id": "OLI11-alb84",
+        "content": "Simplifica: $\\frac{4x^2 - 9}{2x - 3}$",
+        "difficulty": 880,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$2x + 3$",
+            "$2x - 3$",
+            "$4x + 3$",
+            "$4x - 3$"
+        ],
+        "correct_option": "$2x + 3$"
+    },
+    {
+        "id": "OLI11-alb85",
+        "content": "Resuelve la desigualdad: $2x^2 - 5x - 3 < 0$",
+        "difficulty": 1000,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$-\\frac{1}{2} < x < 3$",
+            "$x < -\\frac{1}{2}$ o $x > 3$",
+            "$-3 < x < \\frac{1}{2}$",
+            "$x < -3$ o $x > \\frac{1}{2}$"
+        ],
+        "correct_option": "$-\\frac{1}{2} < x < 3$"
+    },
+    {
+        "id": "OLI11-alb86",
+        "content": "Calcula el valor de $x$ en $\\sqrt{3x+1} = 2$",
+        "difficulty": 750,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 1$",
+            "$x = \\frac{5}{3}$",
+            "$x = 3$",
+            "$x = 5$"
+        ],
+        "correct_option": "$x = 1$"
+    },
+    {
+        "id": "OLI11-alb87",
+        "content": "Factoriza: $8x^3 - 27$",
+        "difficulty": 1050,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$(2x - 3)(4x^2 + 6x + 9)$",
+            "$(2x + 3)(4x^2 - 6x + 9)$",
+            "$(2x - 3)(4x^2 - 6x + 9)$",
+            "$(2x + 3)(4x^2 + 6x + 9)$"
+        ],
+        "correct_option": "$(2x - 3)(4x^2 + 6x + 9)$"
+    },
+    {
+        "id": "OLI11-alb88",
+        "content": "Resuelve para $x$: $\\frac{x+2}{x-3} = 2$",
+        "difficulty": 820,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 8$",
+            "$x = 4$",
+            "$x = 5$",
+            "$x = 6$"
+        ],
+        "correct_option": "$x = 8$"
+    },
+    {
+        "id": "OLI11-alb89",
+        "content": "Simplifica: $(2x^3 - 3x^2 + x) - (x^3 - 2x^2 + 3x)$",
+        "difficulty": 780,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x^3 - x^2 - 2x$",
+            "$x^3 - x^2 + 4x$",
+            "$x^3 - 5x^2 - 2x$",
+            "$x^3 - 5x^2 + 4x$"
+        ],
+        "correct_option": "$x^3 - x^2 - 2x$"
+    },
+    {
+        "id": "OLI11-alb90",
+        "content": "Resuelve el sistema: $\\begin{cases} 2x - 3y = 5 \\\\ 4x + y = 3 \\end{cases}$",
+        "difficulty": 950,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 1, y = -1$",
+            "$x = -1, y = 1$",
+            "$x = 2, y = -1$",
+            "$x = -2, y = 1$"
+        ],
+        "correct_option": "$x = 1, y = -1$"
+    },
+    {
+        "id": "OLI11-alb91",
+        "content": "Resuelve para $x$: $\\log_2 (x) + \\log_2 (x-2) = 3$",
+        "difficulty": 1200,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 4$",
+            "$x = 2$",
+            "$x = 8$",
+            "$x = 6$"
+        ],
+        "correct_option": "$x = 4$"
+    },
+    {
+        "id": "OLI11-alb92",
+        "content": "Factoriza: $x^4 - 16$",
+        "difficulty": 1000,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$(x^2 + 4)(x + 2)(x - 2)$",
+            "$(x^2 - 4)^2$",
+            "$(x^2 + 4)^2$",
+            "$(x^2 + 4)(x^2 - 4)$"
+        ],
+        "correct_option": "$(x^2 + 4)(x + 2)(x - 2)$"
+    },
+    {
+        "id": "OLI11-alb93",
+        "content": "Resuelve la desigualdad: $\\frac{x-1}{x+2} \\geq 0$",
+        "difficulty": 1050,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x \\leq -2$ o $x \\geq 1$",
+            "$-2 < x \\leq 1$",
+            "$x < -2$ o $x \\geq 1$",
+            "$-2 \\leq x \\leq 1$"
+        ],
+        "correct_option": "$x < -2$ o $x \\geq 1$"
+    },
+    {
+        "id": "OLI11-alb94",
+        "content": "Calcula el producto: $(x + \\frac{1}{2})(x - \\frac{1}{2})$",
+        "difficulty": 700,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x^2 - \\frac{1}{4}$",
+            "$x^2 + \\frac{1}{4}$",
+            "$x^2 - \\frac{1}{2}$",
+            "$x^2 + \\frac{1}{2}$"
+        ],
+        "correct_option": "$x^2 - \\frac{1}{4}$"
+    },
+    {
+        "id": "OLI11-alb95",
+        "content": "Resuelve para $x$: $\\frac{3}{2x-1} = \\frac{2}{x+3}$",
+        "difficulty": 950,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = -\\frac{11}{5}$",
+            "$x = \\frac{11}{5}$",
+            "$x = -\\frac{11}{7}$",
+            "$x = \\frac{11}{7}$"
+        ],
+        "correct_option": "$x = -\\frac{11}{5}$"
+    },
+    {
+        "id": "OLI11-alb96",
+        "content": "Simplifica: $\\sqrt{75} + \\sqrt{12}$",
+        "difficulty": 750,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$7\\sqrt{3}$",
+            "$5\\sqrt{3} + 2\\sqrt{3}$",
+            "$\\sqrt{87}$",
+            "$9\\sqrt{3}$"
+        ],
+        "correct_option": "$7\\sqrt{3}$"
+    },
+    {
+        "id": "OLI11-alb97",
+        "content": "Resuelve el sistema: $\\begin{cases} 7x - 3y = 15 \\\\ 2x + 5y = 16 \\end{cases}$",
+        "difficulty": 1100,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 3, y = 2$",
+            "$x = 2, y = 3$",
+            "$x = 4, y = 1$",
+            "$x = 1, y = 4$"
+        ],
+        "correct_option": "$x = 3, y = 2$"
+    },
+    {
+        "id": "OLI11-alb98",
+        "content": "Resuelve para $x$: $x^2 + 2x - 15 = 0$",
+        "difficulty": 750,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 3, -5$",
+            "$x = -3, 5$",
+            "$x = 3, 5$",
+            "$x = -3, -5$"
+        ],
+        "correct_option": "$x = 3, -5$"
+    },
+    {
+        "id": "OLI11-alb99",
+        "content": "Factoriza: $6x^2 + 13x - 5$",
+        "difficulty": 950,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$(3x - 1)(2x + 5)$",
+            "$(3x + 1)(2x - 5)$",
+            "$(2x - 1)(3x + 5)$",
+            "$(2x + 1)(3x - 5)$"
+        ],
+        "correct_option": "$(3x - 1)(2x + 5)$"
+    },
+    {
+        "id": "OLI11-alb100",
+        "content": "Resuelve la desigualdad: $x^2 - 3x - 10 \\geq 0$",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x \\leq -2$ o $x \\geq 5$",
+            "$-2 \\leq x \\leq 5$",
+            "$x \\leq -5$ o $x \\geq 2$",
+            "$-5 \\leq x \\leq 2$"
+        ],
+        "correct_option": "$x \\leq -2$ o $x \\geq 5$"
+    },
+    {
+        "id": "OLI11-alb101",
+        "content": "Calcula el valor de $x$ en $\\frac{2x-1}{3} - \\frac{x-2}{5} = 2$",
+        "difficulty": 920,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 7$",
+            "$x = 9$",
+            "$x = 11$",
+            "$x = 13$"
+        ],
+        "correct_option": "$x = 7$"
+    },
+    {
+        "id": "OLI11-alb102",
+        "content": "Simplifica: $(\\sqrt{5} + \\sqrt{2})^2$",
+        "difficulty": 850,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$7 + 2\\sqrt{10}$",
+            "$5 + 2\\sqrt{10}$",
+            "$7 + \\sqrt{10}$",
+            "$5 + \\sqrt{10}$"
+        ],
+        "correct_option": "$7 + 2\\sqrt{10}$"
+    },
+    {
+        "id": "OLI11-alb103",
+        "content": "Resuelve para $x$: $\\sqrt{x+5} = \\sqrt{2x - 3}$",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 8$",
+            "$x = 2$",
+            "$x = -2$",
+            "$x = 5$"
+        ],
+        "correct_option": "$x = 8$"
+    }
+]

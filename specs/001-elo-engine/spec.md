@@ -1097,7 +1097,8 @@ is the net amount its gradings actually applied to the rating.
 - **FR-028k** [CHANGE]: The system shall define a student's **catalogue** from their education
   level and, for semillero, their grade: for universidad, colegio and concursos, every course of
   that level's block; for semillero with grade *g* (6–11), exactly the semillero courses of grade
-  *g* (those whose id ends in `_semillero_g`); for semillero without a grade, no course. The
+  *g* (those whose id ends in `_semillero_g`, and the olympiad course `olimpiada_g` — spec 008
+  FR-037, 2026-12-01); for semillero without a grade, no course. The
   catalogue offered to the student and the "current level and grade" of FR-028a are the same set,
   computed by one domain rule. *(Today: a semillero student with a grade is offered no course,
   because the catalogue looks for a block `Semillero g°` that no course has; one without a grade

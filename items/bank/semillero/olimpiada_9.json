@@ -1,0 +1,2522 @@
+[
+    {
+        "id": "OLI9-as_9_01",
+        "content": "$2x^4-3x^3+ax^2+7x+b$ es divisible por $x^2+x-2$. El valor de $\\frac{a}{b}$ es:",
+        "difficulty": 1200,
+        "topic": "División de polinomios",
+        "options": [
+            "-2",
+            "$-\\frac{3}{2}$",
+            "$\\frac{3}{5}$",
+            "1"
+        ],
+        "correct_option": "1",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Operatoria de Polinomios]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-as_9_02",
+        "content": "Dado que $2^x = 8^{y+1}$ y $9^y = 3^{x-9}$. ¿Cuál es el valor de $x+y$?",
+        "difficulty": 1200,
+        "topic": "Ecuaciones exponenciales",
+        "options": [
+            "15",
+            "18",
+            "20",
+            "27"
+        ],
+        "correct_option": "27",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Familias de Funciones]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-as_9_03",
+        "content": "El valor del producto $\\left(1-\\frac{1}{2^2}\\right)\\left(1-\\frac{1}{3^2}\\right)\\cdots\\left(1-\\frac{1}{9^2}\\right)\\left(1-\\frac{1}{10^2}\\right)$ es:",
+        "difficulty": 1250,
+        "topic": "Productos telescópicos",
+        "options": [
+            "$-\\frac{7}{18}$",
+            "$\\frac{11}{10}$",
+            "$\\frac{11}{20}$",
+            "$\\frac{9}{23}$"
+        ],
+        "correct_option": "$\\frac{11}{20}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[General: Pensamiento Lateral]",
+            "[Específica: Operatoria de Polinomios]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-as_9_04",
+        "content": "Una función $f(n)$ definida para todo entero positivo cumple $f(m)+f(n)=f(mn)$. Si $f(2)=\\frac{19}{3}$, $f(3)=200$ y $f(5)=500$. ¿Cuál es el valor de $f(9000)$?",
+        "difficulty": 1300,
+        "topic": "Funciones y propiedades",
+        "options": [
+            "2019",
+            "2020",
+            "1919",
+            "2222"
+        ],
+        "correct_option": "2020",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Familias de Funciones]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_2012_F1_Q1",
+        "content": "Mi tía Rosa se reduce la edad en 5 años y mi tía Marta se reduce la edad en 7 años. Cierto día, cuando las fui a visitar, les pregunté sus edades. Según lo que me dijeron, resultó que la diferencia de sus edades era 11 años. Si mi tía Marta es la mayor, la verdadera diferencia entre sus edades es:",
+        "difficulty": 700,
+        "topic": "Álgebra",
+        "options": [
+            "12",
+            "6",
+            "13",
+            "11"
+        ],
+        "correct_option": "13",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Específica: Modelación Algebraica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_2012_F1_Q4",
+        "content": "En un garaje hay 16 vehículos entre bicicletas y carros. Si el número de ruedas es 52. la cantidad de carros y bicicletas que hay en el garaje es:",
+        "difficulty": 650,
+        "topic": "Álgebra",
+        "options": [
+            "10 bicicletas y 6 carros",
+            "8 bicicletas y 8 carros",
+            "7 bicicletas y 9 carros",
+            "6 bicicletas y 10 carros"
+        ],
+        "correct_option": "6 bicicletas y 10 carros",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ecuaciones e Inecuaciones]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_2012_F1_Q10",
+        "content": "En un curso hay 45 alumnos entre chicos y chicas. El 32% de los chicos y el 60% de las chicas estudian francés, siendo en total 20 los alumnos que estudian francés. Determine la cantidad de chicos y chicas que hay en la clase.",
+        "difficulty": 850,
+        "topic": "Álgebra",
+        "options": [
+            "20 chicos y 25 chicas",
+            "25 chicos y 20 chicas",
+            "15 chicos y 30 chicas",
+            "30 chicos y 15 chicas"
+        ],
+        "correct_option": "25 chicos y 20 chicas",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ecuaciones e Inecuaciones]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_2013_F1_Q1",
+        "content": "El número positivo que debe ocupar el lugar $X$ para que se tenga la igualdad en la suma $\\frac{X}{3} + \\frac{X}{6} = 2$, es:",
+        "difficulty": 600,
+        "topic": "Álgebra",
+        "options": [
+            "1",
+            "2",
+            "5",
+            "4"
+        ],
+        "correct_option": "4",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Teoría de Números]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_2013_F1_Q3",
+        "content": "Cincuenta y seis galletas han de servir de comida a diez animales; cada animal es un perro o un gato. Cada perro ha de obtener seis galletas y cada gato cinco. La cantidad de perros y gatos que hay, es respectivamente:",
+        "difficulty": 700,
+        "topic": "Álgebra",
+        "options": [
+            "7 y 3",
+            "2 y 8",
+            "5 y 5",
+            "6 y 4"
+        ],
+        "correct_option": "6 y 4",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ecuaciones e Inecuaciones]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_2013_F1_Q7",
+        "content": "En un campeonato, cada equipo jugó 24 partidos. Al final del campeonato el equipo A no empató ningún partido y ganó 10 más de los que perdió; el equipo B no perdió ningún partido y empató 6 más de los que ganó. El número de partidos ganados entre A y B fue:",
+        "difficulty": 800,
+        "topic": "Álgebra",
+        "options": [
+            "10",
+            "26",
+            "19",
+            "24"
+        ],
+        "correct_option": "26",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[Específica: Modelación Algebraica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_2013_F1_Q11",
+        "content": "Si $n$ es un número par, entonces de las siguientes expresiones la única que es siempre par es:",
+        "difficulty": 750,
+        "topic": "Álgebra",
+        "options": [
+            "$\\frac{n}{2}$",
+            "$n^2 + 3n$",
+            "$(n+1)^2$",
+            "$\\frac{n(n+1)}{2}$"
+        ],
+        "correct_option": "$n^2 + 3n$",
+        "tags": [
+            "[Enfoque: Saber]",
+            "[Específica: Teoría de Números]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_2013_F1_Q13",
+        "content": "Si $a < 0$ la única expresión negativa es:",
+        "difficulty": 650,
+        "topic": "Álgebra",
+        "options": [
+            "$a^3$",
+            "$-a^3$",
+            "$a^4$",
+            "$-\\frac{1}{a}$"
+        ],
+        "correct_option": "$a^3$",
+        "tags": [
+            "[Enfoque: Saber]",
+            "[Específica: Ecuaciones e Inecuaciones]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_2013_F1_Q15",
+        "content": "Sean $x, y$ dos números reales tales que $x^2 = y^2$ pero $x \\neq y$. El valor de $x^2 - 5x + 7 - y^2 - 5y$ es:",
+        "difficulty": 850,
+        "topic": "Álgebra",
+        "options": [
+            "$0$",
+            "$-3$",
+            "$7$",
+            "$2$"
+        ],
+        "correct_option": "$7$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ecuaciones e Inecuaciones]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_2013_F1_Q20",
+        "content": "Carlos, Alberto, Fabian, Lucas y Roberto son futbolistas con diferente cantidad de goles convertidos. Se sabe que: Carlos tiene dos goles más que Alberto, Fabian tiene dos goles más que Roberto pero uno menos que Alberto, y Lucas más goles que Roberto pero menos que Alberto. La diferencia entre los goles de Carlos y Lucas es:",
+        "difficulty": 800,
+        "topic": "Álgebra",
+        "options": [
+            "1",
+            "3",
+            "2",
+            "4"
+        ],
+        "correct_option": "4",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ecuaciones e Inecuaciones]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_2013_F2_Q3",
+        "content": "Si $a$, $b$ y $c$ son tres números que cumplen que: $a + b = 3$, $ac + b = 18$, $bc + a = 6$ entonces el valor de $c$ es:",
+        "difficulty": 800,
+        "topic": "Álgebra",
+        "options": [
+            "2",
+            "6",
+            "3",
+            "7"
+        ],
+        "correct_option": "7",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ecuaciones e Inecuaciones]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_2013_F2_Q5",
+        "content": "La ecuación $y=ax^2+bx+c$ se utilizó para hacer las siguientes relaciones: si $x=0$, $y=3$ y si $x=-2$, $y=5$. El valor de $2a - b$ es:",
+        "difficulty": 850,
+        "topic": "Álgebra",
+        "options": [
+            "$-1$",
+            "$1$",
+            "$-3$",
+            "$3$"
+        ],
+        "correct_option": "$1$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Teoría de Números]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_2013_F2_Q10",
+        "content": "Si $f(x)$ es un polinomio que satisface que $f(x^2 + 1) = x^4 + 5x^2 + 3$, calcule $f(x^2 - 1)$.",
+        "difficulty": 950,
+        "topic": "Álgebra",
+        "options": [
+            "$x^4 - 2x^2 + 3$",
+            "$x^4 + x^2 - 3$",
+            "$x^4 - 3x^2 + 1$",
+            "$x^4 + 3x^2 - 1$"
+        ],
+        "correct_option": "$x^4 + x^2 - 3$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ecuaciones e Inecuaciones]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Taller2014_Nivel2_Algebra_Q1_9",
+        "content": "Un número de 3 cifras es 629 veces menor que la suma de todos los otros números de 3 cifras. Este número es:",
+        "difficulty": 850,
+        "topic": "Álgebra",
+        "options": [
+            "450",
+            "785",
+            "430",
+            "471",
+            "525"
+        ],
+        "correct_option": "785",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Teoría de Números]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Taller2014_Nivel2_Algebra_Q2_9",
+        "content": "Los números $a$ y $b$ son reales no-negativos tales que $a^3+a < b-b^3$. Entonces:",
+        "difficulty": 900,
+        "topic": "Álgebra",
+        "options": [
+            "$b<a<1$",
+            "$a=b=1$",
+            "$a<1<b$",
+            "$a<b<1$",
+            "$1<a<b$"
+        ],
+        "correct_option": "$a<b<1$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Potenciación y Radicación]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Taller2014_Nivel2_Algebra_Q3_9",
+        "content": "Diana comenzó a bajar una escalera de 30 escalones en el mismo instante en que Sandra comenzó a subirla. Diana había bajado $\\frac{3}{4}$ de la escalera cuando se encontró con Sandra. En el momento en que Diana acabe de bajar, ¿cuántos escalones le restan por subir a Sandra?",
+        "difficulty": 800,
+        "topic": "Álgebra",
+        "options": [
+            "2",
+            "8",
+            "20",
+            "10",
+            "16"
+        ],
+        "correct_option": "20",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Modelación Algebraica]",
+            "[General: Resolución de Problemas Aplicados]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Taller2014_Nivel2_Algebra_Q4_9",
+        "content": "¿Cuál es el valor de la expresión $20142014^2 + 20142006 - 16 \\times 20142010$?",
+        "difficulty": 850,
+        "topic": "Álgebra",
+        "options": [
+            "$2 \\times 20142010^2$",
+            "$2 \\times 20142014^2$",
+            "$2 \\times 20142006^2$",
+            "$2 \\times 20142010$",
+            "$2 \\times 20142014$"
+        ],
+        "correct_option": "$2 \\times 20142006^2$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Potenciación y Radicación]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Taller2014_Nivel2_Algebra_Q32_9",
+        "content": "¿Cuántos son los pares de enteros positivos $(x, y)$ tales que $x^2 - y^2 = 2^{2014}$?",
+        "difficulty": 950,
+        "topic": "Álgebra",
+        "options": [
+            "1003",
+            "1004",
+            "1005",
+            "1006",
+            "1007"
+        ],
+        "correct_option": "1006",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ecuaciones e Inecuaciones]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Taller2014_Nivel2_Algebra_Q42_9",
+        "content": "Si $\\dfrac{1}{x+5} = 4$ entonces el valor de $\\dfrac{x+6}{25-x^2}$ es igual a:",
+        "difficulty": 800,
+        "topic": "Álgebra",
+        "options": [
+            "$\\dfrac{20}{39}$",
+            "$\\dfrac{39}{20}$",
+            "$-20$",
+            "$80$",
+            "$\\dfrac{80}{39}$"
+        ],
+        "correct_option": "$\\dfrac{20}{39}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ecuaciones e Inecuaciones]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Noveno_Aritmetica_2012_F1_Q2",
+        "content": "De las siguientes secuencias la única que está ordenada de menor a mayor es:",
+        "difficulty": 750,
+        "topic": "Aritmética",
+        "options": [
+            "$(-3)^4,\\ 2^2,\\ 3^{1/3},\\ 15,\\ 2^{-1/4}$",
+            "$(-3)^4,\\ 15,\\ 2^{-1/4},\\ 2^2,\\ 3^{1/3}$",
+            "$2^{-1/4},\\ 3^{1/3},\\ 2^2,\\ 15,\\ (-3)^4$",
+            "$2^{-1/4},\\ 15,\\ 3^{1/3},\\ 2^2,\\ (-3)^4$"
+        ],
+        "correct_option": "$2^{-1/4},\\ 3^{1/3},\\ 2^2,\\ 15,\\ (-3)^4$",
+        "tags": [
+            "[Enfoque: Saber]",
+            "[Específica: Operaciones con Racionales]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Noveno_Aritmetica_2012_F1_Q6",
+        "content": "De los siguientes números el que da un producto con mayor número de ceros en su terminación, al ser multiplicado por 768, es:",
+        "difficulty": 800,
+        "topic": "Aritmética",
+        "options": [
+            "1000",
+            "625",
+            "250",
+            "1750"
+        ],
+        "correct_option": "625",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[Específica: Operaciones con Racionales]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Noveno_Aritmetica_2012_F1_Q11",
+        "content": "Los enteros positivos $x$ e $y$ no tienen divisores comunes mayores que 1, y se cumple que $xy = 300$. Halle el menor y el mayor valor posible de $x+y$.",
+        "difficulty": 850,
+        "topic": "Aritmética",
+        "options": [
+            "Menor: 35, Mayor: 300",
+            "Menor: 37, Mayor: 301",
+            "Menor: 40, Mayor: 152",
+            "Menor: 37, Mayor: 152"
+        ],
+        "correct_option": "Menor: 37, Mayor: 301",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Operaciones con Racionales]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Noveno_Aritmetica_2013_F1_Q4",
+        "content": "El valor numérico de la siguiente expresión es: $\\dfrac{2013 \\times 2{,}013}{201{,}3 \\times 20{,}13}$",
+        "difficulty": 700,
+        "topic": "Aritmética",
+        "options": [
+            "2013",
+            "1000",
+            "1",
+            "100"
+        ],
+        "correct_option": "1",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Operaciones con Racionales]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Noveno_Aritmetica_2013_F1_Q10",
+        "content": "El producto de 600 y un entero positivo N es un cubo perfecto. El menor valor posible de N es:",
+        "difficulty": 850,
+        "topic": "Aritmética",
+        "options": [
+            "45",
+            "90",
+            "250",
+            "500"
+        ],
+        "correct_option": "45",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[Específica: Operaciones con Racionales]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Noveno_Aritmetica_2013_F1_Q17",
+        "content": "Si $a$ y $b$ tienen máximo común divisor igual a 4 y $\\dfrac{a}{b} = 0{,}3$. El producto de $a \\cdot b$ es:",
+        "difficulty": 800,
+        "topic": "Aritmética",
+        "options": [
+            "960",
+            "480",
+            "120",
+            "30"
+        ],
+        "correct_option": "480",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[Específica: Teoría de Números]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Noveno_Aritmetica_2013_F2_Q1",
+        "content": "La suma de los 50 primeros dígitos de la expansión decimal de $\\frac{1}{7}$ es:",
+        "difficulty": 850,
+        "topic": "Aritmética",
+        "options": [
+            "221",
+            "216",
+            "210",
+            "214"
+        ],
+        "correct_option": "221",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-ccs_9_01",
+        "content": "Se tienen los dígitos 0, 1, 2, 3, 4 y 5 y se forman números de tres dígitos (cada dígito se usa una sola vez). ¿Cuántos de estos números son mayores que 240?",
+        "difficulty": 1200,
+        "topic": "Conteo ordenado",
+        "options": [
+            "80",
+            "37",
+            "83",
+            "67"
+        ],
+        "correct_option": "83",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-ccs_9_02",
+        "content": "Camila crea el 3-cambio: tomar $abc$ y crear $cab$. Si la unidad es 2 y el 3-cambio es 36 unidades menor que el original, ¿cuánto es la suma de los dígitos?",
+        "difficulty": 1250,
+        "topic": "Valor posicional",
+        "options": [
+            "5",
+            "8",
+            "9",
+            "11"
+        ],
+        "correct_option": "9",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_2013_F1_Q2",
+        "content": "Carlos tiene un candado en forma de cadena el cual se asegura por código, el código del candado es un número de 2 cifras y se sabe que: el producto de los dígitos es impar y la suma es un cuadrado perfecto. El número de códigos posibles es:",
+        "difficulty": 750,
+        "topic": "Conteo y combinatoria",
+        "options": [
+            "6",
+            "4",
+            "3",
+            "5"
+        ],
+        "correct_option": "4",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[Específica: Conteo y Combinatoria]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_2013_F1_Q9",
+        "content": "Las páginas de un libro están numeradas del 1 al 500. El número de veces que aparece el número 5 es:",
+        "difficulty": 800,
+        "topic": "Conteo y combinatoria",
+        "options": [
+            "51",
+            "81",
+            "101",
+            "210"
+        ],
+        "correct_option": "101",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[Específica: Conteo y Combinatoria]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_2013_F1_Q16",
+        "content": "Un número se llama 'Cuatreado' si al multiplicar sus cifras el resultado es un número que es múltiplo de 4. La cantidad de números de dos cifras que NO son 'cuatreados' es:",
+        "difficulty": 850,
+        "topic": "Conteo y combinatoria",
+        "options": [
+            "35",
+            "55",
+            "50",
+            "45"
+        ],
+        "correct_option": "55",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_2013_F2_Q12",
+        "content": "Determine el número de formas en que se pueden sentar tres hombres y tres mujeres en una mesa circular, de modo que queden intercalados por género.",
+        "difficulty": 900,
+        "topic": "Conteo y combinatoria",
+        "options": [
+            "6",
+            "12",
+            "18",
+            "24"
+        ],
+        "correct_option": "12",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Taller2014_Nivel2_Conteo_Q1_9",
+        "content": "¿Cuántos enteros positivos menores que 500 tienen exactamente 15 divisores enteros positivos?",
+        "difficulty": 900,
+        "topic": "Conteo y combinatoria",
+        "options": [
+            "0",
+            "2",
+            "3",
+            "4",
+            "5"
+        ],
+        "correct_option": "3",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Específica: Teoría de Números]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-gs_9_01",
+        "content": "En los lados $AD$ y $BC$ del rectángulo $ABCD$ se escogen puntos $F$ y $E$ tal que $AECF$ sea un rombo. Si $AD=16$ cm y $AB=12$ cm, ¿cuánto mide $EF$?",
+        "difficulty": 1200,
+        "topic": "Rombos y rectángulos",
+        "options": [
+            "11",
+            "12",
+            "13",
+            "15"
+        ],
+        "correct_option": "15",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]"
+        ],
+        "image_url": "items/images/noveno_q14_rombo.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_2012_F1_Q5",
+        "content": "La suma de las áreas de todos los triángulos que se pueden formar en la figura es:",
+        "difficulty": 850,
+        "topic": "Geometría",
+        "options": [
+            "10",
+            "8",
+            "7",
+            "6"
+        ],
+        "correct_option": "10",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]"
+        ],
+        "image_url": "items/images/Noveno_Geometria_2012_F1_Q5.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_2012_F1_Q8",
+        "content": "Un cubo $4\\times4\\times4$ está formado por 64 cubos de $1\\times1\\times1$. Si se hacen seis agujeros de tamaño $4\\times1\\times1$ atravesando el cubo grande como se indica en la figura, entonces la cantidad de cubos de $1\\times1\\times1$ que quedan del cubo inicial es:",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "44",
+            "42",
+            "40",
+            "46"
+        ],
+        "correct_option": "44",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]"
+        ],
+        "image_url": "items/images/Noveno_Geometria_2012_F1_Q8.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_2012_F1_Q9",
+        "content": "En la figura los puntos P, Q, R y S dividen cada lado del rectángulo en razón 1:2. Determine el cociente entre el área del paralelogramo PQRS y el área del rectángulo ABCD.",
+        "difficulty": 950,
+        "topic": "Geometría",
+        "options": [
+            "$\\dfrac{1}{2}$",
+            "$\\dfrac{5}{9}$",
+            "$\\dfrac{4}{9}$",
+            "$\\dfrac{2}{9}$"
+        ],
+        "correct_option": "$\\dfrac{5}{9}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]"
+        ],
+        "image_url": "items/images/Noveno_Geometria_2012_F1_Q9.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_2013_F1_Q5",
+        "content": "El triángulo $ABC$ es rectángulo en $B$ y tiene $50 \\text{ cm}^2$ de área, $D$ es el punto medio de $BC$ y $AB = 12{,}5$ cm. Si los arcos $BC$ y $CD$ son semicircunferencias, el área de la región sombreada es:",
+        "difficulty": 850,
+        "topic": "Geometría",
+        "options": [
+            "$6\\pi + 25$",
+            "$4\\pi + 25$",
+            "$6\\pi + 50$",
+            "$4\\pi + 50$"
+        ],
+        "correct_option": "$6\\pi + 25$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]"
+        ],
+        "image_url": "items/images/Noveno_Geometria_2013_F1_Q5.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_2013_F1_Q8",
+        "content": "En el cuadrado $ABCD$ de la figura se tiene que $BC = PQ$ y que $PB = \\dfrac{1}{5} AB$. La razón entre el área sombreada y el área no sombreada es:",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "$\\dfrac{25}{17}$",
+            "$\\dfrac{17}{38}$",
+            "$\\dfrac{17}{33}$",
+            "$\\dfrac{25}{50}$"
+        ],
+        "correct_option": "$\\dfrac{17}{33}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]"
+        ],
+        "image_url": "items/images/Noveno_Geometria_2013_F1_Q8.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_2013_F1_Q12",
+        "content": "Se toman dos cuadrados cualesquiera y se sobreponen de cualquier manera. De los siguientes polígonos, el único que NO puede corresponder a la forma de la parte sobrepuesta es:",
+        "difficulty": 750,
+        "topic": "Geometría",
+        "options": [
+            "Triángulo",
+            "Cuadrado",
+            "Octágono",
+            "Hexágono"
+        ],
+        "correct_option": "Octágono",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_2013_F1_Q18",
+        "content": "Un vaso se llena con agua y se voltea 45° como muestra la figura. El porcentaje de agua en el vaso es:",
+        "difficulty": 750,
+        "topic": "Geometría",
+        "options": [
+            "25%",
+            "20%",
+            "30%",
+            "33%"
+        ],
+        "correct_option": "25%",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[Específica: Perímetros y Áreas]"
+        ],
+        "image_url": "items/images/Noveno_Geometria_2013_F1_Q18.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_2013_F2_Q2",
+        "content": "Sea $ABCD$ un rectángulo con $AB=5$ unidades, $EC=2$ unidades y $AE=AD$. El valor de $AD$, en unidades, es:",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "$\\dfrac{5}{2}$",
+            "$\\dfrac{29}{4}$",
+            "$\\dfrac{25}{8}$",
+            "$\\dfrac{29}{2}$"
+        ],
+        "correct_option": "$\\dfrac{29}{4}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]"
+        ],
+        "image_url": "items/images/Noveno_Geometria_2013_F2_Q2.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_2013_F2_Q8",
+        "content": "En la figura, el triángulo $ABC$ es isósceles con $AB = AC$. Además, se sabe que $D$ esta sobre $AC$ de tal manera que $AD = DB = BC$. La medida del ángulo $ABD$ es:",
+        "difficulty": 850,
+        "topic": "Geometría",
+        "options": [
+            "18°",
+            "30°",
+            "45°",
+            "36°"
+        ],
+        "correct_option": "36°",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]"
+        ],
+        "image_url": "items/images/Noveno_Geometria_2013_F2_Q8.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_2013_F2_Q11",
+        "content": "En un triángulo $ABC$, $AD$ es la bisectriz del ángulo $BAC$; $BE$ es la altura desde $B$ sobre $AD$ y $F$ es el punto medio de $AB$. Sabiendo que $AB=28$, $BC=33$ y $CA=37$, halle la longitud de $EF$.",
+        "difficulty": 950,
+        "topic": "Geometría",
+        "options": [
+            "14",
+            "16.5",
+            "18",
+            "12"
+        ],
+        "correct_option": "14",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-ls_9_01",
+        "content": "El candado de Carlos tiene clave de 3 dígitos diferentes. La primera cifra es igual al cuadrado de la razón entre la segunda y la tercera cifra. ¿Cuántas claves de tres dígitos cumplen estas condiciones?",
+        "difficulty": 1150,
+        "topic": "Lógica y conteo",
+        "options": [
+            "1",
+            "3",
+            "4",
+            "7"
+        ],
+        "correct_option": "4",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-ls_9_02",
+        "content": "Andrés, José, Camilo, Esteban, Juan y Antonio se sentaron alrededor de una mesa circular. Ni Andrés, ni José, ni Camilo se sentaron uno junto a otro. Además, los nombres de cualquier dos personas sentadas juntas empezaban con letras distintas. ¿Quién estaba en la posición opuesta a Camilo?",
+        "difficulty": 1200,
+        "topic": "Lógica combinatoria",
+        "options": [
+            "Andrés",
+            "José",
+            "Esteban",
+            "Antonio"
+        ],
+        "correct_option": "Antonio",
+        "tags": [
+            "[Enfoque: Saber]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[General: Inferencia y Deducción Lógica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-ls_9_03",
+        "content": "María, Fernando y Santiago deben adivinar un número de tres dígitos. Sus respuestas son: 221, 122 y 112. Uno acertó, otro falló en la posición de un dígito y el otro falló en las tres posiciones. ¿Quién(es) acertó (acertaron) el último dígito?",
+        "difficulty": 1200,
+        "topic": "Lógica deductiva",
+        "options": [
+            "María",
+            "Fernando y Santiago",
+            "María y Fernando",
+            "Santiago"
+        ],
+        "correct_option": "María y Fernando",
+        "tags": [
+            "[Enfoque: Saber]",
+            "[General: Inferencia y Deducción Lógica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Noveno_Logica_2012_F1_Q3",
+        "content": "Betty compró una bolsa con 2000 caramelos de 5 colores; 387 eran blancos, 396 amarillos, 402 rojos, 407 verdes y 408 cafés. Decidió comerse los caramelos de la siguiente forma: Sin mirar sacaba tres de la bolsa, si los tres eran del mismo color, se los comía, si no, los regresaba a la bolsa. Continuó así hasta que sólo quedaron dos caramelos en la bolsa. El color de los dos caramelos que quedaron es:",
+        "difficulty": 850,
+        "topic": "Lógica",
+        "options": [
+            "Verde",
+            "Rojo",
+            "Blanco",
+            "Amarillo"
+        ],
+        "correct_option": "Verde",
+        "tags": [
+            "[Enfoque: Saber]",
+            "[General: Inferencia y Deducción Lógica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Noveno_Logica_2012_F1_Q7",
+        "content": "Cinco amigos P, Q, R, S y T se dan la mano. Tanto P como Q estrecharon la mano de uno de sus amigos solamente, mientras que R, S y T estrecharon cada uno la mano de dos. Si P estrechó la mano de T, entonces podemos asegurar que quienes no se dieron la mano fueron:",
+        "difficulty": 800,
+        "topic": "Lógica",
+        "options": [
+            "T y S",
+            "T y R",
+            "Q y T",
+            "Q y S"
+        ],
+        "correct_option": "Q y T",
+        "tags": [
+            "[Enfoque: Saber]",
+            "[General: Inferencia y Deducción Lógica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Noveno_Logica_2013_F1_Q6",
+        "content": "En una caja grande hay 6 cajas medianas, dentro de cada una hay tres cajas pequeñas y dentro de estas, hay dos cajas más pequeñas. El número total de cajas es:",
+        "difficulty": 700,
+        "topic": "Lógica",
+        "options": [
+            "60",
+            "62",
+            "61",
+            "63"
+        ],
+        "correct_option": "61",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Noveno_Logica_2013_F1_Q14",
+        "content": "A continuación se muestra el árbol genealógico de Carlos, en el cual sólo se muestran hombres. Las flechas son dirijidas de padres a hijos. El nombre del hijo del hermano del abuelo del hermano del padre de Carlos es:",
+        "difficulty": 650,
+        "topic": "Lógica",
+        "options": [
+            "Mario",
+            "Gabriel",
+            "Roger",
+            "Norberto"
+        ],
+        "correct_option": "Gabriel",
+        "tags": [
+            "[Enfoque: Saber]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[General: Inferencia y Deducción Lógica]"
+        ],
+        "image_url": "items/images/Noveno_Logica_2013_F1_Q14.png"
+    },
+    {
+        "id": "OLI9-Noveno_Logica_2013_F2_Q4",
+        "content": "En el siguiente mini sudoku se debe llenar cada casilla de tal manera que cada fila, columna y cuadrado de 2x2 contenga los números del 1 al 4. El número de soluciones de este es:",
+        "difficulty": 800,
+        "topic": "Lógica",
+        "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+        ],
+        "correct_option": "4",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]"
+        ],
+        "image_url": "items/images/Noveno_Logica_2013_F2_Q4.png"
+    },
+    {
+        "id": "OLI9-Taller2014_Nivel2_Logica_Q1_9",
+        "content": "Una gran empresa posee 84 funcionarios y cada uno de ellos habla por lo menos una de las lenguas entre Español e Inglés. Por otro lado, 20% de los que hablan Español también hablan Inglés y 80% de los que hablan Inglés también hablan Español. ¿Cuántos funcionarios hablan las dos lenguas?",
+        "difficulty": 800,
+        "topic": "Lógica",
+        "options": [
+            "12",
+            "14",
+            "15",
+            "16",
+            "18"
+        ],
+        "correct_option": "16",
+        "tags": [
+            "[Enfoque: Saber]",
+            "[General: Inferencia y Deducción Lógica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Taller2014_Nivel2_Logica_Q2_9",
+        "content": "Patricia lanzó un dado 10 veces y obtuvo 57 como suma de todos los puntos obtenidos en esos lanzamientos. Por lo menos, ¿cuántas veces salieron los 6 puntos?",
+        "difficulty": 750,
+        "topic": "Lógica",
+        "options": [
+            "5",
+            "7",
+            "8",
+            "6",
+            "9"
+        ],
+        "correct_option": "7",
+        "tags": [
+            "[Enfoque: Saber]",
+            "[General: Pensamiento Lateral]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Taller2014_Nivel2_Logica_Q3_9",
+        "content": "En una fila para comprar boletas para un juego de la selección Colombia, habían 49 personas: 25 hinchas del Nacional, 14 hinchas del Medellín y 10 hinchas del Envigado. Si cada persona de la fila es hincha fiel de un único equipo y dos hinchas del mismo equipo no están en posiciones consecutivas, podemos concluir que:",
+        "difficulty": 850,
+        "topic": "Lógica",
+        "options": [
+            "Tal fila no existe.",
+            "Algún de los hinchas de las extremidades de la fila es del Envigado.",
+            "Algún de los hinchas de las extremidades de la fila es del Medellín.",
+            "Algún hincha del Medellín es vecino de un hincha del Envigado.",
+            "Algún hincha del Envigado es vecino de dos hinchas del Nacional."
+        ],
+        "correct_option": "Algún hincha del Envigado es vecino de dos hinchas del Nacional.",
+        "tags": [
+            "[Enfoque: Saber]",
+            "[General: Inferencia y Deducción Lógica]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Taller2014_Nivel2_Logica_Q4_9",
+        "content": "El profesor Buenapapa aplicó un examen de 6 preguntas para 18 estudiantes. Cada pregunta vale 0 o 1 punto; no hay puntuaciones parciales. Buenapapa verificó que cada estudiante respondió acertadamente 4 preguntas y que cada pregunta tuvo una misma cantidad m de aciertos. ¿Cuál es el valor de m?",
+        "difficulty": 800,
+        "topic": "Lógica",
+        "options": [
+            "6",
+            "9",
+            "10",
+            "12",
+            "14"
+        ],
+        "correct_option": "12",
+        "tags": [
+            "[Enfoque: Saber]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[General: Pensamiento Lateral]"
+        ],
+        "image_url": "items/images/Taller2014_Nivel2_Logica_Q4.png"
+    },
+    {
+        "id": "OLI9-ps_9_01",
+        "content": "El departamento de matemáticas consta de 9 hombres y 11 mujeres, incluido el Sr. y la Sra. Zapata. Se elige al azar un comité de 3 hombres y 3 mujeres. ¿Cuál es la probabilidad de que la pareja Zapata forme parte del comité?",
+        "difficulty": 1250,
+        "topic": "Probabilidad combinatoria",
+        "options": [
+            "$\\frac{1}{11}$",
+            "$\\frac{28}{84}$",
+            "$\\frac{20}{80}$",
+            "$\\frac{5}{36}$"
+        ],
+        "correct_option": "$\\frac{28}{84}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Probabilidad]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-ps_9_02",
+        "content": "Enrique e Isabel juegan con 2 dados, cada dado tiene los números 1, 2, 3, 5, 7, 11 en sus caras. Isabel gana si el producto de los dos números es primo. ¿Cuál es la probabilidad de que Isabel gane?",
+        "difficulty": 1200,
+        "topic": "Probabilidad con dados",
+        "options": [
+            "$\\frac{5}{36}$",
+            "$\\frac{13}{36}$",
+            "$\\frac{5}{18}$",
+            "$\\frac{17}{36}$"
+        ],
+        "correct_option": "$\\frac{5}{18}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[Específica: Probabilidad]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Noveno_Probabilidad_2013_F2_Q7",
+        "content": "Si a se escoge al azar del conjunto {1,2,3,4,5} y b es escogido al azar del conjunto {6,7,8}, la probabilidad que a sea par es:",
+        "difficulty": 600,
+        "topic": "Probabilidad",
+        "options": [
+            "$\\frac{2}{5}$",
+            "$\\frac{2}{3}$",
+            "$\\frac{13}{15}$",
+            "$\\frac{3}{5}$"
+        ],
+        "correct_option": "$\\frac{2}{5}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Probabilidad]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-Noveno_Estadistica_2013_F1_Q19",
+        "content": "De mil televidentes encuestados se obtiene la siguiente información: 391 ven programas deportivos, 230 cómicos, 545 mundo animal, 98 cómicos y deportivos, 152 cómicos y mundo animal, 88 deportivos y mundo animal, 90 no ven ninguno de estos tres programas. El número de entrevistados que ven los tres tipos de programas es:",
+        "difficulty": 850,
+        "topic": "Estadística",
+        "options": [
+            "41",
+            "76",
+            "82",
+            "100"
+        ],
+        "correct_option": "76",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[Específica: Medidas de Tendencia y Dispersión]"
+        ],
+        "image_url": ""
+    },
+    {
+        "id": "OLI9-alb1",
+        "content": "Resuelve para $x$: $2x + 3 = 11$",
+        "difficulty": 600,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 3$",
+            "$x = 4$",
+            "$x = 5$",
+            "$x = 7$"
+        ],
+        "correct_option": "$x = 4$"
+    },
+    {
+        "id": "OLI9-alb2",
+        "content": "Simplifica la expresión: $3x + 5y - x + 2y$",
+        "difficulty": 700,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$4x + 7y$",
+            "$2x + 7y$",
+            "$3x + 3y$",
+            "$4x + 3y$"
+        ],
+        "correct_option": "$2x + 7y$"
+    },
+    {
+        "id": "OLI9-alb3",
+        "content": "Resuelve para $x$: $3(x - 2) = 9$",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 3$",
+            "$x = 4$",
+            "$x = 5$",
+            "$x = 6$"
+        ],
+        "correct_option": "$x = 5$"
+    },
+    {
+        "id": "OLI9-alb4",
+        "content": "Resuelve para $x$: $5x - 7 = 3x + 9$",
+        "difficulty": 650,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 6$",
+            "$x = 8$",
+            "$x = 10$",
+            "$x = 12$"
+        ],
+        "correct_option": "$x = 8$"
+    },
+    {
+        "id": "OLI9-alb5",
+        "content": "Simplifica: $4(2x - 3) + 5x$",
+        "difficulty": 700,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$13x - 12$",
+            "$8x - 12 + 5x$",
+            "$13x - 3$",
+            "$8x - 7$"
+        ],
+        "correct_option": "$13x - 12$"
+    },
+    {
+        "id": "OLI9-alb6",
+        "content": "Resuelve para $x$: $\\frac{x}{3} + 4 = 10$",
+        "difficulty": 600,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 12$",
+            "$x = 18$",
+            "$x = 6$",
+            "$x = 24$"
+        ],
+        "correct_option": "$x = 18$"
+    },
+    {
+        "id": "OLI9-alb7",
+        "content": "¿Cuál es el valor de $x$ en $2(x - 5) = 3x + 4$?",
+        "difficulty": 750,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = -14$",
+            "$x = 14$",
+            "$x = -6$",
+            "$x = 6$"
+        ],
+        "correct_option": "$x = -14$"
+    },
+    {
+        "id": "OLI9-alb8",
+        "content": "Simplifica: $3x^2 + 2x - 5x^2 + 7x$",
+        "difficulty": 680,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$-2x^2 + 9x$",
+            "$8x^2 + 9x$",
+            "$-2x^2 + 5x$",
+            "$3x^2 + 9x$"
+        ],
+        "correct_option": "$-2x^2 + 9x$"
+    },
+    {
+        "id": "OLI9-alb9",
+        "content": "Resuelve el sistema: $\\begin{cases} x + y = 7 \\\\ 2x - y = 5 \\end{cases}$",
+        "difficulty": 850,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 4, y = 3$",
+            "$x = 3, y = 4$",
+            "$x = 2, y = 5$",
+            "$x = 5, y = 2$"
+        ],
+        "correct_option": "$x = 4, y = 3$"
+    },
+    {
+        "id": "OLI9-alb10",
+        "content": "Factoriza: $x^2 - 9$",
+        "difficulty": 720,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$(x - 3)^2$",
+            "$(x + 3)(x - 3)$",
+            "$(x + 3)^2$",
+            "$x(x - 9)$"
+        ],
+        "correct_option": "$(x + 3)(x - 3)$"
+    },
+    {
+        "id": "OLI9-alb11",
+        "content": "Resuelve para $x$: $x^2 - 5x + 6 = 0$",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 2, 3$",
+            "$x = -2, -3$",
+            "$x = 1, 6$",
+            "$x = -1, -6$"
+        ],
+        "correct_option": "$x = 2, 3$"
+    },
+    {
+        "id": "OLI9-alb12",
+        "content": "Simplifica: $\\frac{2x}{3} + \\frac{x}{2}$",
+        "difficulty": 750,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$\\frac{7x}{6}$",
+            "$\\frac{3x}{5}$",
+            "$\\frac{5x}{6}$",
+            "$\\frac{4x}{5}$"
+        ],
+        "correct_option": "$\\frac{7x}{6}$"
+    },
+    {
+        "id": "OLI9-alb13",
+        "content": "Resuelve la desigualdad: $3x - 5 < 7$",
+        "difficulty": 700,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x < 4$",
+            "$x > 4$",
+            "$x < \\frac{12}{3}$",
+            "$x < 2$"
+        ],
+        "correct_option": "$x < 4$"
+    },
+    {
+        "id": "OLI9-alb14",
+        "content": "Calcula el valor de $x$ en $4^{x} = 16$",
+        "difficulty": 680,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 2$",
+            "$x = 4$",
+            "$x = 8$",
+            "$x = 16$"
+        ],
+        "correct_option": "$x = 2$"
+    },
+    {
+        "id": "OLI9-alb15",
+        "content": "Simplifica: $(2x^3)(3x^2)$",
+        "difficulty": 650,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$6x^5$",
+            "$5x^5$",
+            "$6x^6$",
+            "$5x^6$"
+        ],
+        "correct_option": "$6x^5$"
+    },
+    {
+        "id": "OLI9-alb16",
+        "content": "Resuelve para $x$: $\\sqrt{x} = 5$",
+        "difficulty": 620,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 25$",
+            "$x = 5$",
+            "$x = \\sqrt{5}$",
+            "$x = 10$"
+        ],
+        "correct_option": "$x = 25$"
+    },
+    {
+        "id": "OLI9-alb17",
+        "content": "Factoriza: $x^2 + 6x + 9$",
+        "difficulty": 730,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$(x + 3)^2$",
+            "$(x - 3)^2$",
+            "$(x + 9)(x + 1)$",
+            "$(x + 3)(x - 3)$"
+        ],
+        "correct_option": "$(x + 3)^2$"
+    },
+    {
+        "id": "OLI9-alb18",
+        "content": "Resuelve el sistema: $\\begin{cases} 2x + 3y = 12 \\\\ x - y = 1 \\end{cases}$",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 3, y = 2$",
+            "$x = 2, y = 3$",
+            "$x = 4, y = 1$",
+            "$x = 1, y = 0$"
+        ],
+        "correct_option": "$x = 3, y = 2$"
+    },
+    {
+        "id": "OLI9-alb19",
+        "content": "Simplifica: $\\frac{x^2 - 4}{x - 2}$",
+        "difficulty": 850,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x + 2$",
+            "$x - 2$",
+            "$x^2 - 2$",
+            "$\\frac{x-2}{x+2}$"
+        ],
+        "correct_option": "$x + 2$"
+    },
+    {
+        "id": "OLI9-alb20",
+        "content": "Resuelve para $x$: $|x - 3| = 5$",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 8$ o $x = -2$",
+            "$x = 8$ o $x = 2$",
+            "$x = -8$ o $x = 2$",
+            "$x = 5$ o $x = -5$"
+        ],
+        "correct_option": "$x = 8$ o $x = -2$"
+    },
+    {
+        "id": "OLI9-alb21",
+        "content": "Calcula el producto: $(x + 4)(x - 3)$",
+        "difficulty": 700,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x^2 + x - 12$",
+            "$x^2 - x - 12$",
+            "$x^2 + 7x - 12$",
+            "$x^2 - 7x - 12$"
+        ],
+        "correct_option": "$x^2 + x - 12$"
+    },
+    {
+        "id": "OLI9-alb22",
+        "content": "Resuelve para $x$: $\\frac{2}{x} = 3$",
+        "difficulty": 680,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = \\frac{2}{3}$",
+            "$x = \\frac{3}{2}$",
+            "$x = 6$",
+            "$x = \\frac{1}{3}$"
+        ],
+        "correct_option": "$x = \\frac{2}{3}$"
+    },
+    {
+        "id": "OLI9-alb23",
+        "content": "Simplifica: $\\sqrt{50}$",
+        "difficulty": 660,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$5\\sqrt{2}$",
+            "$2\\sqrt{5}$",
+            "$10\\sqrt{5}$",
+            "$5\\sqrt{10}$"
+        ],
+        "correct_option": "$5\\sqrt{2}$"
+    },
+    {
+        "id": "OLI9-alb24",
+        "content": "Resuelve la ecuación cuadrática: $2x^2 - 8x = 0$",
+        "difficulty": 750,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 0, 4$",
+            "$x = 0, -4$",
+            "$x = 2, 4$",
+            "$x = 0, 2$"
+        ],
+        "correct_option": "$x = 0, 4$"
+    },
+    {
+        "id": "OLI9-alb25",
+        "content": "Factoriza: $x^2 - 5x - 14$",
+        "difficulty": 820,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$(x - 7)(x + 2)$",
+            "$(x + 7)(x - 2)$",
+            "$(x - 7)(x - 2)$",
+            "$(x + 7)(x + 2)$"
+        ],
+        "correct_option": "$(x - 7)(x + 2)$"
+    },
+    {
+        "id": "OLI9-alb26",
+        "content": "Resuelve la desigualdad: $2x + 1 \\leq 5x - 8$",
+        "difficulty": 780,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x \\geq 3$",
+            "$x \\leq 3$",
+            "$x \\geq -3$",
+            "$x \\leq -3$"
+        ],
+        "correct_option": "$x \\geq 3$"
+    },
+    {
+        "id": "OLI9-alb27",
+        "content": "Simplifica: $\\frac{3}{x+1} + \\frac{2}{x-1}$",
+        "difficulty": 950,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$\\frac{5x -1}{(x+1)(x-1)}$",
+            "$\\frac{5x +1}{(x+1)(x-1)}$",
+            "$\\frac{5}{(x+1)(x-1)}$",
+            "$\\frac{5x}{(x+1)(x-1)}$"
+        ],
+        "correct_option": "$\\frac{5x -1}{(x+1)(x-1)}$"
+    },
+    {
+        "id": "OLI9-alb28",
+        "content": "Resuelve para $x$: $3^{x-1} = 27$",
+        "difficulty": 720,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 4$",
+            "$x = 3$",
+            "$x = 2$",
+            "$x = 5$"
+        ],
+        "correct_option": "$x = 4$"
+    },
+    {
+        "id": "OLI9-alb29",
+        "content": "Calcula el valor de $x$ en $\\frac{x-2}{3} = \\frac{x+1}{4}$",
+        "difficulty": 850,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 11$",
+            "$x = -11$",
+            "$x = 5$",
+            "$x = -5$"
+        ],
+        "correct_option": "$x = 11$"
+    },
+    {
+        "id": "OLI9-alb30",
+        "content": "Simplifica: $(3x^2y)(-2xy^3)$",
+        "difficulty": 700,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$-6x^3y^4$",
+            "$6x^3y^4$",
+            "$-6x^2y^3$",
+            "$-5x^3y^4$"
+        ],
+        "correct_option": "$-6x^3y^4$"
+    },
+    {
+        "id": "OLI9-alb31",
+        "content": "Resuelve el sistema: $\\begin{cases} 3x - 2y = 7 \\\\ 4x + y = 13 \\end{cases}$",
+        "difficulty": 1000,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 3, y = 1$",
+            "$x = 1, y = 3$",
+            "$x = 2, y = -1$",
+            "$x = 4, y = -3$"
+        ],
+        "correct_option": "$x = 3, y = 1$"
+    },
+    {
+        "id": "OLI9-alb32",
+        "content": "Factoriza: $4x^2 - 9$",
+        "difficulty": 720,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$(2x - 3)(2x + 3)$",
+            "$(4x - 3)(x + 3)$",
+            "$(2x - 3)^2$",
+            "$(2x + 3)^2$"
+        ],
+        "correct_option": "$(2x - 3)(2x + 3)$"
+    },
+    {
+        "id": "OLI9-alb33",
+        "content": "Resuelve para $x$: $x^2 + 4x - 21 = 0$",
+        "difficulty": 820,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 3, -7$",
+            "$x = -3, 7$",
+            "$x = 3, 7$",
+            "$x = -3, -7$"
+        ],
+        "correct_option": "$x = 3, -7$"
+    },
+    {
+        "id": "OLI9-alb34",
+        "content": "Simplifica: $\\frac{5x}{x^2 - 4} - \\frac{2}{x-2}$",
+        "difficulty": 1050,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$\\frac{3x+4}{(x-2)(x+2)}$",
+            "$\\frac{3x-4}{(x-2)(x+2)}$",
+            "$\\frac{5x-2}{(x-2)(x+2)}$",
+            "$\\frac{7x+4}{(x-2)(x+2)}$"
+        ],
+        "correct_option": "$\\frac{3x+4}{(x-2)(x+2)}$"
+    },
+    {
+        "id": "OLI9-alb35",
+        "content": "Resuelve la desigualdad: $x^2 - 4x - 5 < 0$",
+        "difficulty": 950,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$-1 < x < 5$",
+            "$x < -1$ o $x > 5$",
+            "$-5 < x < 1$",
+            "$x < -5$ o $x > 1$"
+        ],
+        "correct_option": "$-1 < x < 5$"
+    },
+    {
+        "id": "OLI9-alb36",
+        "content": "Calcula el valor de $x$ en $\\sqrt{2x+3} = 5$",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 11$",
+            "$x = 22$",
+            "$x = 12.5$",
+            "$x = 25$"
+        ],
+        "correct_option": "$x = 11$"
+    },
+    {
+        "id": "OLI9-alb37",
+        "content": "Simplifica: $\\frac{x^3 - 8}{x - 2}$",
+        "difficulty": 950,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x^2 + 2x + 4$",
+            "$x^2 - 2x + 4$",
+            "$x^2 + 2x - 4$",
+            "$x^2 - 2x - 4$"
+        ],
+        "correct_option": "$x^2 + 2x + 4$"
+    },
+    {
+        "id": "OLI9-alb38",
+        "content": "Resuelve para $x$: $\\frac{2x-1}{3} - \\frac{x}{2} = 1$",
+        "difficulty": 880,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 8$",
+            "$x = 10$",
+            "$x = 6$",
+            "$x = 4$"
+        ],
+        "correct_option": "$x = 8$"
+    },
+    {
+        "id": "OLI9-alb39",
+        "content": "Factoriza: $x^3 - 27$",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$(x - 3)(x^2 + 3x + 9)$",
+            "$(x + 3)(x^2 - 3x + 9)$",
+            "$(x - 3)(x^2 - 3x + 9)$",
+            "$(x + 3)(x^2 + 3x + 9)$"
+        ],
+        "correct_option": "$(x - 3)(x^2 + 3x + 9)$"
+    },
+    {
+        "id": "OLI9-alb40",
+        "content": "Resuelve el sistema: $\\begin{cases} 5x + 2y = 20 \\\\ 3x - y = 1 \\end{cases}$",
+        "difficulty": 950,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 2, y = 5$",
+            "$x = 5, y = 2$",
+            "$x = 3, y = 4$",
+            "$x = 4, y = 3$"
+        ],
+        "correct_option": "$x = 2, y = 5$"
+    },
+    {
+        "id": "OLI9-alb41",
+        "content": "Simplifica: $(2x^2 + 3x - 1) - (x^2 - 2x + 4)$",
+        "difficulty": 750,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x^2 + 5x - 5$",
+            "$x^2 + x - 5$",
+            "$x^2 + 5x + 3$",
+            "$x^2 + x + 3$"
+        ],
+        "correct_option": "$x^2 + 5x - 5$"
+    },
+    {
+        "id": "OLI9-alb42",
+        "content": "Resuelve para $x$: $\\frac{3}{x-2} = \\frac{5}{x+1}$",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = -\\frac{13}{2}$",
+            "$x = \\frac{13}{2}$",
+            "$x = -\\frac{7}{2}$",
+            "$x = \\frac{7}{2}$"
+        ],
+        "correct_option": "$x = -\\frac{13}{2}$"
+    },
+    {
+        "id": "OLI9-alb43",
+        "content": "Calcula el producto: $(2x - 3)^2$",
+        "difficulty": 730,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$4x^2 - 12x + 9$",
+            "$4x^2 + 12x + 9$",
+            "$4x^2 - 6x + 9$",
+            "$4x^2 - 9$"
+        ],
+        "correct_option": "$4x^2 - 12x + 9$"
+    },
+    {
+        "id": "OLI9-alb44",
+        "content": "Resuelve la desigualdad: $3 - 2x > 7$",
+        "difficulty": 720,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x < -2$",
+            "$x > -2$",
+            "$x < 2$",
+            "$x > 2$"
+        ],
+        "correct_option": "$x < -2$"
+    },
+    {
+        "id": "OLI9-alb45",
+        "content": "Simplifica: $\\sqrt{72}$",
+        "difficulty": 680,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$6\\sqrt{2}$",
+            "$2\\sqrt{18}$",
+            "$3\\sqrt{8}$",
+            "$12\\sqrt{6}$"
+        ],
+        "correct_option": "$6\\sqrt{2}$"
+    },
+    {
+        "id": "OLI9-alb46",
+        "content": "Resuelve para $x$: $x^2 + 9 = 0$ (en números reales)",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "No hay solución real",
+            "$x = 3$",
+            "$x = -3$",
+            "$x = \\pm 3$"
+        ],
+        "correct_option": "No hay solución real"
+    },
+    {
+        "id": "OLI9-alb47",
+        "content": "Factoriza: $3x^2 - 12$",
+        "difficulty": 700,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$3(x - 2)(x + 2)$",
+            "$3(x^2 - 4)$",
+            "$(3x - 6)(x + 2)$",
+            "$3(x - 2)^2$"
+        ],
+        "correct_option": "$3(x - 2)(x + 2)$"
+    },
+    {
+        "id": "OLI9-alb48",
+        "content": "Resuelve el sistema: $\\begin{cases} 2x + y = 10 \\\\ x - 3y = -2 \\end{cases}$",
+        "difficulty": 920,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 4, y = 2$",
+            "$x = 2, y = 6$",
+            "$x = 3, y = 4$",
+            "$x = 5, y = 0$"
+        ],
+        "correct_option": "$x = 4, y = 2$"
+    },
+    {
+        "id": "OLI9-alb49",
+        "content": "Simplifica: $\\frac{2}{x} - \\frac{3}{x^2}$",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$\\frac{2x - 3}{x^2}$",
+            "$\\frac{2 - 3x}{x^2}$",
+            "$\\frac{2x - 3}{x}$",
+            "$\\frac{2 - 3}{x^2}$"
+        ],
+        "correct_option": "$\\frac{2x - 3}{x^2}$"
+    },
+    {
+        "id": "OLI9-alb50",
+        "content": "Resuelve para $x$: $5^{2x} = 25$",
+        "difficulty": 750,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 1$",
+            "$x = 2$",
+            "$x = \\frac{1}{2}$",
+            "$x = 0$"
+        ],
+        "correct_option": "$x = 1$"
+    },
+    {
+        "id": "OLI9-alb51",
+        "content": "Calcula el valor de $x$ en $\\sqrt{x+7} - 3 = 0$",
+        "difficulty": 780,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 2$",
+            "$x = 16$",
+            "$x = 4$",
+            "$x = 9$"
+        ],
+        "correct_option": "$x = 2$"
+    },
+    {
+        "id": "OLI9-alb52",
+        "content": "Factoriza: $x^2 - 7x + 12$",
+        "difficulty": 720,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$(x - 3)(x - 4)$",
+            "$(x + 3)(x + 4)$",
+            "$(x - 2)(x - 6)$",
+            "$(x + 2)(x + 6)$"
+        ],
+        "correct_option": "$(x - 3)(x - 4)$"
+    },
+    {
+        "id": "OLI9-alb53",
+        "content": "Resuelve la ecuación cuadrática: $x^2 - 6x + 9 = 0$",
+        "difficulty": 750,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 3$ (doble)",
+            "$x = \\pm 3$",
+            "$x = 3$ y $x = -3$",
+            "$x = 9$"
+        ],
+        "correct_option": "$x = 3$ (doble)"
+    },
+    {
+        "id": "OLI9-alb54",
+        "content": "Simplifica: $\\frac{x^2 - 1}{x^2 + 2x + 1}$",
+        "difficulty": 880,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$\\frac{x-1}{x+1}$",
+            "$\\frac{x+1}{x-1}$",
+            "$\\frac{x-1}{x+1}$ con $x \\neq -1$",
+            "$\\frac{x+1}{x-1}$ con $x \\neq 1$"
+        ],
+        "correct_option": "$\\frac{x-1}{x+1}$ con $x \\neq -1$"
+    },
+    {
+        "id": "OLI9-alb55",
+        "content": "Resuelve el sistema: $\\begin{cases} 4x - 3y = 11 \\\\ 2x + 5y = -1 \\end{cases}$",
+        "difficulty": 1050,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 2, y = -1$",
+            "$x = -1, y = 2$",
+            "$x = 1, y = -2$",
+            "$x = -2, y = 1$"
+        ],
+        "correct_option": "$x = 2, y = -1$"
+    },
+    {
+        "id": "OLI9-alb56",
+        "content": "Resuelve para $x$: $|2x + 1| = 7$",
+        "difficulty": 820,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 3$ o $x = -4$",
+            "$x = 3$ o $x = 4$",
+            "$x = -3$ o $x = 4$",
+            "$x = -3$ o $x = -4$"
+        ],
+        "correct_option": "$x = 3$ o $x = -4$"
+    },
+    {
+        "id": "OLI9-alb57",
+        "content": "Simplifica: $(x^2y^3)(xy^4)$",
+        "difficulty": 680,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x^3y^7$",
+            "$x^2y^{12}$",
+            "$x^3y^{12}$",
+            "$x^2y^7$"
+        ],
+        "correct_option": "$x^3y^7$"
+    },
+    {
+        "id": "OLI9-alb58",
+        "content": "Resuelve la desigualdad: $\\frac{x-2}{3} \\geq 4$",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x \\geq 14$",
+            "$x \\geq 10$",
+            "$x \\leq 14$",
+            "$x \\leq 10$"
+        ],
+        "correct_option": "$x \\geq 14$"
+    },
+    {
+        "id": "OLI9-alb59",
+        "content": "Factoriza: $2x^2 + 7x + 3$",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$(2x + 1)(x + 3)$",
+            "$(2x + 3)(x + 1)$",
+            "$(x + 3)(2x + 1)$",
+            "$(2x - 1)(x - 3)$"
+        ],
+        "correct_option": "$(2x + 1)(x + 3)$"
+    },
+    {
+        "id": "OLI9-alb60",
+        "content": "Resuelve para $x$: $\\frac{x}{x-2} = 3$",
+        "difficulty": 850,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 3$",
+            "$x = 6$",
+            "$x = -3$",
+            "$x = 1$"
+        ],
+        "correct_option": "$x = 3$"
+    },
+    {
+        "id": "OLI9-alb61",
+        "content": "Calcula el valor de $x$ en $2^{x+1} = 16$",
+        "difficulty": 720,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 3$",
+            "$x = 4$",
+            "$x = 5$",
+            "$x = 2$"
+        ],
+        "correct_option": "$x = 3$"
+    },
+    {
+        "id": "OLI9-alb62",
+        "content": "Simplifica: $\\sqrt{12} + \\sqrt{27}$",
+        "difficulty": 750,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$5\\sqrt{3}$",
+            "$\\sqrt{39}$",
+            "$6\\sqrt{3}$",
+            "$7\\sqrt{3}$"
+        ],
+        "correct_option": "$5\\sqrt{3}$"
+    },
+    {
+        "id": "OLI9-alb63",
+        "content": "Resuelve el sistema: $\\begin{cases} x + 2y = 5 \\\\ 3x - y = 1 \\end{cases}$",
+        "difficulty": 880,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 1, y = 2$",
+            "$x = 2, y = 1.5$",
+            "$x = 2, y = 1$",
+            "$x = 1, y = 1$"
+        ],
+        "correct_option": "$x = 1, y = 2$"
+    },
+    {
+        "id": "OLI9-alb64",
+        "content": "Factoriza: $x^3 - 64$",
+        "difficulty": 950,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$(x - 4)(x^2 + 4x + 16)$",
+            "$(x + 4)(x^2 - 4x + 16)$",
+            "$(x - 4)(x^2 - 4x + 16)$",
+            "$(x + 4)(x^2 + 4x + 16)$"
+        ],
+        "correct_option": "$(x - 4)(x^2 + 4x + 16)$"
+    },
+    {
+        "id": "OLI9-alb65",
+        "content": "Resuelve para $x$: $\\frac{2x+3}{5} - \\frac{x-2}{2} = 1$",
+        "difficulty": 950,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 6$",
+            "$x = 4$",
+            "$x = 2$",
+            "$x = 8$"
+        ],
+        "correct_option": "$x = 6$"
+    },
+    {
+        "id": "OLI9-alb66",
+        "content": "Simplifica: $(3x^2 - 2x + 1) + (x^2 + 4x - 3)$",
+        "difficulty": 700,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$4x^2 + 2x - 2$",
+            "$4x^2 + 2x + 2$",
+            "$4x^2 - 2x - 2$",
+            "$2x^2 + 2x - 2$"
+        ],
+        "correct_option": "$4x^2 + 2x - 2$"
+    },
+    {
+        "id": "OLI9-alb67",
+        "content": "Resuelve la desigualdad: $x^2 - 9 \\leq 0$",
+        "difficulty": 820,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$-3 \\leq x \\leq 3$",
+            "$x \\leq -3$ o $x \\geq 3$",
+            "$x \\leq 3$",
+            "$x \\geq -3$"
+        ],
+        "correct_option": "$-3 \\leq x \\leq 3$"
+    },
+    {
+        "id": "OLI9-alb68",
+        "content": "Calcula el producto: $(\\sqrt{2} + \\sqrt{3})(\\sqrt{2} - \\sqrt{3})$",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$-1$",
+            "$1$",
+            "$5$",
+            "$-5$"
+        ],
+        "correct_option": "$-1$"
+    },
+    {
+        "id": "OLI9-alb69",
+        "content": "Resuelve para $x$: $x^2 + 5x + 6 = 0$",
+        "difficulty": 750,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = -2, -3$",
+            "$x = 2, 3$",
+            "$x = -1, -6$",
+            "$x = 1, 6$"
+        ],
+        "correct_option": "$x = -2, -3$"
+    },
+    {
+        "id": "OLI9-alb70",
+        "content": "Simplifica: $\\frac{1}{x-1} - \\frac{1}{x+1}$",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$\\frac{2}{x^2-1}$",
+            "$\\frac{-2}{x^2-1}$",
+            "$\\frac{2x}{x^2-1}$",
+            "$\\frac{0}{x^2-1}$"
+        ],
+        "correct_option": "$\\frac{2}{x^2-1}$"
+    },
+    {
+        "id": "OLI9-alb71",
+        "content": "Resuelve el sistema: $\\begin{cases} 3x + 4y = 18 \\\\ 2x - 5y = -11 \\end{cases}$",
+        "difficulty": 1100,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 2, y = 3$",
+            "$x = 3, y = 2$",
+            "$x = 4, y = 1.5$",
+            "$x = 1, y = 4$"
+        ],
+        "correct_option": "$x = 2, y = 3$"
+    },
+    {
+        "id": "OLI9-alb72",
+        "content": "Factoriza: $9x^2 - 30x + 25$",
+        "difficulty": 850,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$(3x - 5)^2$",
+            "$(3x + 5)^2$",
+            "$(9x - 5)(x - 5)$",
+            "$(3x - 5)(3x + 5)$"
+        ],
+        "correct_option": "$(3x - 5)^2$"
+    },
+    {
+        "id": "OLI9-alb73",
+        "content": "Resuelve para $x$: $\\sqrt{2x-1} = x - 2$",
+        "difficulty": 1050,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 3$",
+            "$x = 5$",
+            "$x = 1$",
+            "$x = 3$ y $x = 5$"
+        ],
+        "correct_option": "$x = 5$"
+    },
+    {
+        "id": "OLI9-alb74",
+        "content": "Simplifica: $\\frac{x^2 - 5x + 6}{x^2 - 4}$",
+        "difficulty": 920,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$\\frac{x-3}{x+2}$",
+            "$\\frac{x-2}{x+2}$",
+            "$\\frac{x-3}{x-2}$",
+            "$\\frac{x+3}{x+2}$"
+        ],
+        "correct_option": "$\\frac{x-3}{x+2}$"
+    },
+    {
+        "id": "OLI9-alb75",
+        "content": "Resuelve la desigualdad: $3x + 2 \\leq 5x - 4$",
+        "difficulty": 750,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x \\geq 3$",
+            "$x \\leq 3$",
+            "$x \\geq -3$",
+            "$x \\leq -3$"
+        ],
+        "correct_option": "$x \\geq 3$"
+    },
+    {
+        "id": "OLI9-alb76",
+        "content": "Calcula el valor de $x$ en $\\frac{x+3}{2} = \\frac{2x-1}{3}$",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 11$",
+            "$x = 7$",
+            "$x = 5$",
+            "$x = 3$"
+        ],
+        "correct_option": "$x = 11$"
+    },
+    {
+        "id": "OLI9-alb77",
+        "content": "Factoriza: $x^2 + 7x + 10$",
+        "difficulty": 700,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$(x + 2)(x + 5)$",
+            "$(x - 2)(x - 5)$",
+            "$(x + 1)(x + 10)$",
+            "$(x + 7)(x + 3)$"
+        ],
+        "correct_option": "$(x + 2)(x + 5)$"
+    },
+    {
+        "id": "OLI9-alb78",
+        "content": "Resuelve para $x$: $2^{x} = \\frac{1}{8}$",
+        "difficulty": 780,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = -3$",
+            "$x = 3$",
+            "$x = -\\frac{1}{3}$",
+            "$x = \\frac{1}{3}$"
+        ],
+        "correct_option": "$x = -3$"
+    },
+    {
+        "id": "OLI9-alb79",
+        "content": "Simplifica: $\\sqrt{50} - \\sqrt{18}$",
+        "difficulty": 750,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$2\\sqrt{2}$",
+            "$5\\sqrt{2} - 3\\sqrt{2}$",
+            "$\\sqrt{32}$",
+            "$4\\sqrt{2}$"
+        ],
+        "correct_option": "$2\\sqrt{2}$"
+    },
+    {
+        "id": "OLI9-alb80",
+        "content": "Resuelve el sistema: $\\begin{cases} 5x - 2y = 8 \\\\ 3x + 4y = 10 \\end{cases}$",
+        "difficulty": 1000,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 2, y = 1$",
+            "$x = 1, y = 2$",
+            "$x = 2, y = -1$",
+            "$x = -2, y = 1$"
+        ],
+        "correct_option": "$x = 2, y = 1$"
+    },
+    {
+        "id": "OLI9-alb81",
+        "content": "Resuelve la ecuación cuadrática: $3x^2 - 5x - 2 = 0$",
+        "difficulty": 950,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 2, -\\frac{1}{3}$",
+            "$x = -2, \\frac{1}{3}$",
+            "$x = \\frac{5 \\pm \\sqrt{25+24}}{6}$",
+            "$x = \\frac{5 \\pm 7}{6}$"
+        ],
+        "correct_option": "$x = 2, -\\frac{1}{3}$"
+    },
+    {
+        "id": "OLI9-alb82",
+        "content": "Factoriza: $x^2 - 8x + 16$",
+        "difficulty": 700,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$(x - 4)^2$",
+            "$(x + 4)^2$",
+            "$(x - 8)^2$",
+            "$(x - 2)(x - 8)$"
+        ],
+        "correct_option": "$(x - 4)^2$"
+    },
+    {
+        "id": "OLI9-alb83",
+        "content": "Resuelve para $x$: $|3x - 2| = 5$",
+        "difficulty": 850,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = \\frac{7}{3}$ o $x = -1$",
+            "$x = \\frac{7}{3}$ o $x = 1$",
+            "$x = -\\frac{7}{3}$ o $x = 1$",
+            "$x = -\\frac{7}{3}$ o $x = -1$"
+        ],
+        "correct_option": "$x = \\frac{7}{3}$ o $x = -1$"
+    },
+    {
+        "id": "OLI9-alb84",
+        "content": "Simplifica: $\\frac{4x^2 - 9}{2x - 3}$",
+        "difficulty": 880,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$2x + 3$",
+            "$2x - 3$",
+            "$4x + 3$",
+            "$4x - 3$"
+        ],
+        "correct_option": "$2x + 3$"
+    },
+    {
+        "id": "OLI9-alb85",
+        "content": "Resuelve la desigualdad: $2x^2 - 5x - 3 < 0$",
+        "difficulty": 1000,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$-\\frac{1}{2} < x < 3$",
+            "$x < -\\frac{1}{2}$ o $x > 3$",
+            "$-3 < x < \\frac{1}{2}$",
+            "$x < -3$ o $x > \\frac{1}{2}$"
+        ],
+        "correct_option": "$-\\frac{1}{2} < x < 3$"
+    },
+    {
+        "id": "OLI9-alb86",
+        "content": "Calcula el valor de $x$ en $\\sqrt{3x+1} = 2$",
+        "difficulty": 750,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 1$",
+            "$x = \\frac{5}{3}$",
+            "$x = 3$",
+            "$x = 5$"
+        ],
+        "correct_option": "$x = 1$"
+    },
+    {
+        "id": "OLI9-alb87",
+        "content": "Factoriza: $8x^3 - 27$",
+        "difficulty": 1050,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$(2x - 3)(4x^2 + 6x + 9)$",
+            "$(2x + 3)(4x^2 - 6x + 9)$",
+            "$(2x - 3)(4x^2 - 6x + 9)$",
+            "$(2x + 3)(4x^2 + 6x + 9)$"
+        ],
+        "correct_option": "$(2x - 3)(4x^2 + 6x + 9)$"
+    },
+    {
+        "id": "OLI9-alb88",
+        "content": "Resuelve para $x$: $\\frac{x+2}{x-3} = 2$",
+        "difficulty": 820,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 8$",
+            "$x = 4$",
+            "$x = 5$",
+            "$x = 6$"
+        ],
+        "correct_option": "$x = 8$"
+    },
+    {
+        "id": "OLI9-alb89",
+        "content": "Simplifica: $(2x^3 - 3x^2 + x) - (x^3 - 2x^2 + 3x)$",
+        "difficulty": 780,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x^3 - x^2 - 2x$",
+            "$x^3 - x^2 + 4x$",
+            "$x^3 - 5x^2 - 2x$",
+            "$x^3 - 5x^2 + 4x$"
+        ],
+        "correct_option": "$x^3 - x^2 - 2x$"
+    },
+    {
+        "id": "OLI9-alb90",
+        "content": "Resuelve el sistema: $\\begin{cases} 2x - 3y = 5 \\\\ 4x + y = 3 \\end{cases}$",
+        "difficulty": 950,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 1, y = -1$",
+            "$x = -1, y = 1$",
+            "$x = 2, y = -1$",
+            "$x = -2, y = 1$"
+        ],
+        "correct_option": "$x = 1, y = -1$"
+    },
+    {
+        "id": "OLI9-alb91",
+        "content": "Resuelve para $x$: $\\log_2 (x) + \\log_2 (x-2) = 3$",
+        "difficulty": 1200,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 4$",
+            "$x = 2$",
+            "$x = 8$",
+            "$x = 6$"
+        ],
+        "correct_option": "$x = 4$"
+    },
+    {
+        "id": "OLI9-alb92",
+        "content": "Factoriza: $x^4 - 16$",
+        "difficulty": 1000,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$(x^2 + 4)(x + 2)(x - 2)$",
+            "$(x^2 - 4)^2$",
+            "$(x^2 + 4)^2$",
+            "$(x^2 + 4)(x^2 - 4)$"
+        ],
+        "correct_option": "$(x^2 + 4)(x + 2)(x - 2)$"
+    },
+    {
+        "id": "OLI9-alb93",
+        "content": "Resuelve la desigualdad: $\\frac{x-1}{x+2} \\geq 0$",
+        "difficulty": 1050,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x \\leq -2$ o $x \\geq 1$",
+            "$-2 < x \\leq 1$",
+            "$x < -2$ o $x \\geq 1$",
+            "$-2 \\leq x \\leq 1$"
+        ],
+        "correct_option": "$x < -2$ o $x \\geq 1$"
+    },
+    {
+        "id": "OLI9-alb94",
+        "content": "Calcula el producto: $(x + \\frac{1}{2})(x - \\frac{1}{2})$",
+        "difficulty": 700,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x^2 - \\frac{1}{4}$",
+            "$x^2 + \\frac{1}{4}$",
+            "$x^2 - \\frac{1}{2}$",
+            "$x^2 + \\frac{1}{2}$"
+        ],
+        "correct_option": "$x^2 - \\frac{1}{4}$"
+    },
+    {
+        "id": "OLI9-alb95",
+        "content": "Resuelve para $x$: $\\frac{3}{2x-1} = \\frac{2}{x+3}$",
+        "difficulty": 950,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = -\\frac{11}{5}$",
+            "$x = \\frac{11}{5}$",
+            "$x = -\\frac{11}{7}$",
+            "$x = \\frac{11}{7}$"
+        ],
+        "correct_option": "$x = -\\frac{11}{5}$"
+    },
+    {
+        "id": "OLI9-alb96",
+        "content": "Simplifica: $\\sqrt{75} + \\sqrt{12}$",
+        "difficulty": 750,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$7\\sqrt{3}$",
+            "$5\\sqrt{3} + 2\\sqrt{3}$",
+            "$\\sqrt{87}$",
+            "$9\\sqrt{3}$"
+        ],
+        "correct_option": "$7\\sqrt{3}$"
+    },
+    {
+        "id": "OLI9-alb97",
+        "content": "Resuelve el sistema: $\\begin{cases} 7x - 3y = 15 \\\\ 2x + 5y = 16 \\end{cases}$",
+        "difficulty": 1100,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 3, y = 2$",
+            "$x = 2, y = 3$",
+            "$x = 4, y = 1$",
+            "$x = 1, y = 4$"
+        ],
+        "correct_option": "$x = 3, y = 2$"
+    },
+    {
+        "id": "OLI9-alb98",
+        "content": "Resuelve para $x$: $x^2 + 2x - 15 = 0$",
+        "difficulty": 750,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 3, -5$",
+            "$x = -3, 5$",
+            "$x = 3, 5$",
+            "$x = -3, -5$"
+        ],
+        "correct_option": "$x = 3, -5$"
+    },
+    {
+        "id": "OLI9-alb99",
+        "content": "Factoriza: $6x^2 + 13x - 5$",
+        "difficulty": 950,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$(3x - 1)(2x + 5)$",
+            "$(3x + 1)(2x - 5)$",
+            "$(2x - 1)(3x + 5)$",
+            "$(2x + 1)(3x - 5)$"
+        ],
+        "correct_option": "$(3x - 1)(2x + 5)$"
+    },
+    {
+        "id": "OLI9-alb100",
+        "content": "Resuelve la desigualdad: $x^2 - 3x - 10 \\geq 0$",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x \\leq -2$ o $x \\geq 5$",
+            "$-2 \\leq x \\leq 5$",
+            "$x \\leq -5$ o $x \\geq 2$",
+            "$-5 \\leq x \\leq 2$"
+        ],
+        "correct_option": "$x \\leq -2$ o $x \\geq 5$"
+    },
+    {
+        "id": "OLI9-alb101",
+        "content": "Calcula el valor de $x$ en $\\frac{2x-1}{3} - \\frac{x-2}{5} = 2$",
+        "difficulty": 920,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 7$",
+            "$x = 9$",
+            "$x = 11$",
+            "$x = 13$"
+        ],
+        "correct_option": "$x = 7$"
+    },
+    {
+        "id": "OLI9-alb102",
+        "content": "Simplifica: $(\\sqrt{5} + \\sqrt{2})^2$",
+        "difficulty": 850,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$7 + 2\\sqrt{10}$",
+            "$5 + 2\\sqrt{10}$",
+            "$7 + \\sqrt{10}$",
+            "$5 + \\sqrt{10}$"
+        ],
+        "correct_option": "$7 + 2\\sqrt{10}$"
+    },
+    {
+        "id": "OLI9-alb103",
+        "content": "Resuelve para $x$: $\\sqrt{x+5} = \\sqrt{2x - 3}$",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$x = 8$",
+            "$x = 2$",
+            "$x = -2$",
+            "$x = 5$"
+        ],
+        "correct_option": "$x = 8$"
+    }
+]

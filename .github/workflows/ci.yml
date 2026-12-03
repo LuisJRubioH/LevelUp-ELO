@@ -39,6 +39,10 @@ jobs:
       - name: Banco EPA8 igual a su generador
         run: python scripts/build_epa8_bank.py --check
 
+      # Spec 008 FR-039 (delivery O): the six olympiad banks are their generator's output.
+      - name: Bancos de Olimpiada iguales a su generador
+        run: python scripts/build_olympiad_bank.py --check
+
       # Spec 008 FR-011 (D4, O-V5): the id manifest only grows. Skipped when the base has no
       # manifest (the pull request that introduces it).
       - name: Manifiesto de ids solo crece
@@ -57,7 +61,7 @@ jobs:
         run: pip install "pytest>=9.0,<10.0"
 
       - name: Pruebas de contenido del banco
-        run: python -m pytest tests/unit/infrastructure/test_bank_content.py tests/unit/scripts/test_validate_bank.py tests/unit/scripts/test_build_epa8_bank.py tests/unit/scripts/test_id_manifest.py tests/unit/domain/test_spec008_v_bank_rules.py tests/unit/domain/test_spec008_c_catalogue.py -q
+        run: python -m pytest tests/unit/infrastructure/test_bank_content.py tests/unit/scripts/test_validate_bank.py tests/unit/scripts/test_build_epa8_bank.py tests/unit/scripts/test_build_olympiad_bank.py tests/unit/scripts/test_id_manifest.py tests/unit/domain/test_spec008_v_bank_rules.py tests/unit/domain/test_spec008_c_catalogue.py tests/unit/domain/test_spec008_o_olympiad.py -q
 
   # ── Job 2: Linting y formateo ─────────────────────────────────────────
   lint:

@@ -12,6 +12,20 @@ from .nodes import a00_hub, s00_hub_bagdad
 from .selection_feedback import selection_feedback_key, with_selection_feedback
 
 PREALGEBRA_COURSE_ID = "algebra_basica"
+
+
+def lesson_course(course_id: str) -> str | None:
+    """The course whose lesson progress a course's route reads and writes, or None when the
+    course has no route (spec 003 delivery OL, FR-066). Álgebra básica keeps its own; each
+    olympiad course (spec 008 FR-037) shows the same Colegio route with the same progress, so a
+    lesson done in one is done in the other."""
+    from src.domain.bank.olympiad import olympiad_grade
+
+    if course_id == PREALGEBRA_COURSE_ID or olympiad_grade(course_id) is not None:
+        return PREALGEBRA_COURSE_ID
+    return None
+
+
 WELCOME_NODE_ID = "PREALG-N1-B01-BIENVENIDA"
 TRIGGER_NODE_ID = "PREALG-N1-B02-PREGUNTA-DETONADORA"
 STAIRCASE_NODE_ID = "PREALG-N1-B03-ESCALERA-NECESIDAD"

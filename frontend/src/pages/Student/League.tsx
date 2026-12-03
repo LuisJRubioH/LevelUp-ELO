@@ -35,10 +35,13 @@ function EloCount({ value }: { value: number }) {
 }
 
 /** Why a finished match left the rating where it was (spec 001, FR-029c): keys of `league.reasons`. */
-const ELO_REASONS = new Set(["no_rated_topics", "not_applied", "daily_cap"]);
+const ELO_REASONS = new Set(["no_rated_topics", "not_applied", "daily_cap", "exhibition"]);
 
 /** Spec 007 FR-031 (O-M6): the notice for a match the server will not rate, by its reason. */
-const UNRATED_NOTICES: Record<string, string> = { daily_cap: "league.unrated.dailyCap" };
+const UNRATED_NOTICES: Record<string, string> = {
+  daily_cap: "league.unrated.dailyCap",
+  exhibition: "league.unrated.exhibition", // spec 007 EX (FR-083)
+};
 
 /** Why a match closed without a winner (spec 004 FR-051): no rating moved for either player. */
 /** Why a match ended with no winner (spec 004 FR-052): keys of `league.abandonReasons`. */
@@ -52,6 +55,13 @@ export function League() {
   const [choice, setChoice] = useState<{ itemId: string; option: string } | null>(null);
 
   const { data: courses } = useQuery({ queryKey: ["courses"], queryFn: () => studentApi.courses() });
+  // Spec 007 EX (FR-082): an open exhibition of the subject is offered beside the usual search.
+  const { data: exhibition } = useQuery({
+    queryKey: ["league-exhibition", selectedCourse],
+    queryFn: () => studentApi.leagueExhibition(selectedCourse),
+    enabled: !!selectedCourse,
+    refetchInterval: 60_000,
+  });
   const enrolled = courses?.filter((c) => c.enrolled) ?? [];
 
   const {
@@ -126,9 +136,25 @@ export function League() {
                 </Link>
               )}
 
-              <button className="dx-btn pv-cta" disabled={!selectedCourse} onClick={connect}>
+              <button className="dx-btn pv-cta" disabled={!selectedCourse} onClick={() => connect()}>
                 {t("league.findOpponent")}
               </button>
+
+              {exhibition?.open && (
+                <motion.div
+                  className="pv-exhibition"
+                  initial={{ opacity: 0, scale: 0.97 }}
+                  animate={{ opacity: 1, scale: 1 }}
+                  role="region"
+                  aria-label={t("league.exhibition.title")}
+                >
+                  <b>{exhibition.title}</b>
+                  <span>{t("league.exhibition.hint")}</span>
+                  <button className="dx-btn pv-cta" onClick={() => connect({ exhibition: true })}>
+                    {t("league.exhibition.play")}
+                  </button>
+                </motion.div>
+              )}
 
               <HistoryPanel userId={user?.user_id} />
             </>

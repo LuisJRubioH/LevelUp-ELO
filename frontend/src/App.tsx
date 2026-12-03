@@ -81,6 +81,16 @@ const TeacherExams = lazy(() =>
   import("./pages/Teacher/Exams").then((m) => ({ default: m.TeacherExams }))
 );
 
+// Spec 006 OB: la vista de solo lectura de una institución
+const Observer = lazy(() =>
+  import("./pages/Observer/Observer").then((m) => ({ default: m.Observer }))
+);
+
+// Spec 006 TB: el tablero de la final, para proyectar
+const FinalBoard = lazy(() =>
+  import("./pages/Teacher/FinalBoard").then((m) => ({ default: m.FinalBoard }))
+);
+
 // Admin — cargado bajo demanda
 const AdminUsers = lazy(() =>
   import("./pages/Admin/Users").then((m) => ({ default: m.AdminUsers }))
@@ -93,6 +103,9 @@ const AdminReports = lazy(() =>
 );
 const AdminAudit = lazy(() =>
   import("./pages/Admin/Audit").then((m) => ({ default: m.AdminAudit }))
+);
+const AdminRecords = lazy(() =>
+  import("./pages/Admin/Records").then((m) => ({ default: m.AdminRecords }))
 );
 const AdminImport = lazy(() =>
   import("./pages/Admin/Import").then((m) => ({ default: m.AdminImport }))
@@ -173,9 +186,22 @@ function PathRoute({ children }: { children: React.ReactNode }) {
 }
 
 function TeacherRoute({ children }: { children: React.ReactNode }) {
+  // Spec 006 OB (FR-085): a read-only account never opens the teacher console.
+  const observer = useAuthStore((s) => Boolean(s.user?.observer_institution));
+  if (observer) return <Navigate to="/observer" replace />;
   return (
     <RequireRole role="teacher">
       <TeacherLayout>{children}</TeacherLayout>
+    </RequireRole>
+  );
+}
+
+/** Spec 006 OB (FR-085, FR-086): the observer's view, for read-only accounts only. */
+function ObserverRoute({ children }: { children: React.ReactNode }) {
+  const observer = useAuthStore((s) => Boolean(s.user?.observer_institution));
+  return (
+    <RequireRole role="teacher">
+      {observer ? <Layout>{children}</Layout> : <Navigate to="/teacher" replace />}
     </RequireRole>
   );
 }
@@ -286,6 +312,18 @@ export default function App() {
                 element={<TeacherRoute><TeacherExams /></TeacherRoute>}
               />
 
+              {/* Spec 006 TB: a pantalla completa, sin la barra de la consola, para el video beam. */}
+              <Route
+                path="/teacher/board"
+                element={<RequireRole role="teacher"><FinalBoard /></RequireRole>}
+              />
+
+              {/* ── Observador (solo lectura) ──────────────────────────── */}
+              <Route
+                path="/observer"
+                element={<ObserverRoute><Observer /></ObserverRoute>}
+              />
+
               {/* ── Admin ──────────────────────────────────────────────── */}
               <Route
                 path="/admin"
@@ -304,6 +342,10 @@ export default function App() {
                 element={<AdminRoute><AdminAudit /></AdminRoute>}
               />
               {/* Spec 009 I1: the initial import from the form's export. */}
+              <Route
+                path="/admin/records"
+                element={<AdminRoute><AdminRecords /></AdminRoute>}
+              />
               <Route
                 path="/admin/import"
                 element={<AdminRoute><AdminImport /></AdminRoute>}

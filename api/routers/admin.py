@@ -24,12 +24,17 @@ Endpoints del panel de administración:
   PUT  /admin/groups/{id}/institution   → institución y grado de un grupo existente (auditado)
   GET  /admin/groups?without_institution=true → solo los grupos sin institución, con su número
   GET  /admin/institutions              → las instituciones registradas, una por clave
+  Spec 006 OB:
+  POST /admin/observers                 → crea una cuenta de solo lectura de una institución
+  Spec 006 AC:
+  GET  /admin/exam-templates            → las pruebas no archivadas, con su docente
+  GET  /admin/exam-templates/{id}/record → el acta, con la identificación de cada estudiante
 """
 
 import re
 from datetime import datetime, timezone
 
-from fastapi import APIRouter, HTTPException, Request, status
+from fastapi import APIRouter, HTTPException, Request, Response, status
 from pydantic import BaseModel, Field
 
 from api.config import settings
@@ -81,6 +86,13 @@ _USERNAME = re.compile(r"^[A-Za-z0-9._@-]{3,50}$")
 class CreateTeacherRequest(BaseModel):
     username: str = Field(..., max_length=50)
     email: str | None = Field(default=None, max_length=254)
+
+
+class CreateObserverRequest(BaseModel):
+    """Spec 006 OB (FR-085). The institution is checked by the handler: a 422 would echo it."""
+
+    username: str = Field(..., max_length=50)
+    institution: str = Field(default="", max_length=200)
 
 
 class CreateStudentRequest(BaseModel):
@@ -136,6 +148,74 @@ def create_teacher(body: CreateTeacherRequest, user: CurrentUser, repo: RepoDep)
     if not ok:
         raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail=message)
     return {"user_id": teacher_id, "username": username, "temporary_password": temporary}
+
+
+@router.post("/observers", status_code=status.HTTP_201_CREATED)
+def create_observer(body: CreateObserverRequest, user: CurrentUser, repo: RepoDep):
+    """Spec 006 OB (FR-085): a read-only account for a teacher of `institution` — a temporary
+    password changed at first access, like a teacher's (FR-031); recorded with who created it and
+    the institution. It sees its institution's students and uses no teacher route."""
+    username = body.username.strip()
+    if not _USERNAME.match(username):
+        raise HTTPException(
+            status_code=status.HTTP_400_BAD_REQUEST,
+            detail="Usuario de 3 a 50 caracteres: letras, números, punto, guion, guion bajo o @.",
+        )
+    institution = " ".join(body.institution.split())
+    if comparable_key(institution) is None:
+        raise HTTPException(
+            status_code=status.HTTP_400_BAD_REQUEST,
+            detail="Escribe la institución que va a observar.",
+        )
+    temporary = generate_temporary_password()
+    ok, message, observer_id = repo.create_teacher_account(
+        user["user_id"], username, temporary, observer_institution=institution
+    )
+    if not ok:
+        raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail=message)
+    return {
+        "user_id": observer_id,
+        "username": username,
+        "institution": institution,
+        "temporary_password": temporary,
+    }
+
+
+@router.get("/exam-templates")
+def exam_templates(user: CurrentUser, repo: RepoDep):
+    """Spec 006 AC (FR-102): every template not archived, with its teacher, to pick a record."""
+    teachers = {r["id"]: r["username"] for r in repo.get_accounts_admin() if r["role"] == "teacher"}
+    return {
+        "templates": [
+            {
+                "id": t["id"],
+                "title": t["title"],
+                "course_id": t["course_id"],
+                "teacher": teachers.get(t["teacher_id"]),
+                "created_at": str(t["created_at"]),
+            }
+            for t in repo.list_exam_templates()
+        ]
+    }
+
+
+@router.get("/exam-templates/{template_id}/record")
+def exam_template_record(template_id: int, user: CurrentUser, repo: RepoDep, format: str = "pdf"):
+    """Spec 006 AC (FR-102): the record of any template, with each student's identification
+    beside the name — the admin's alone (spec 009 FR-013)."""
+    from api.exam_record import FORMATS, build_record, filename, record_file
+
+    template = repo.get_exam_template(template_id)
+    if not template:
+        raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="Prueba no encontrada.")
+    if format not in FORMATS:
+        raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail="Formato: pdf o xlsx.")
+    content, media_type = record_file(build_record(repo, template, True), format)
+    return Response(
+        content=content,
+        media_type=media_type,
+        headers={"Content-Disposition": f'attachment; filename="{filename(template, format)}"'},
+    )
 
 
 @router.post("/students", status_code=status.HTTP_201_CREATED)

@@ -401,3 +401,68 @@ def suggest_mapping(header) -> dict:
         else:
             mapping[field] = match
     return mapping
+
+
+# ── Spec 009 GB (FR-025 … FR-027): many groups for one teacher in one step ─────────────────
+
+GROUP_BATCH_MAX_INSTITUTIONS = 40
+
+
+def group_batch_name(institution: str, grade: int) -> str:
+    """The name of a batch group: «<institution> · <grade>.°»."""
+    return f"{institution} · {grade}.°"
+
+
+def group_batch_plan(institutions, grades, olympiad: bool, existing) -> tuple[list, list]:
+    """`(rows, problems)`: one row per institution × grade — `institution` as stored, `grade`,
+    `name`, `course_id` (the grade's olympiad course when `olympiad`, else None) and `action`:
+    `create`, or `exists` when a group (`existing`: `{institution, grade}`) already has that
+    institution, compared by key (spec 004), and that grade. An institution written twice counts
+    once (its first spelling); blank lines are ignored. Problems: no institution or grade, more
+    than 40 institutions, an institution over 200 characters, a grade outside 6 … 11."""
+    from src.domain.bank.olympiad import olympiad_course
+    from src.domain.identity import comparable_key
+
+    problems: list[str] = []
+    names: list[str] = []
+    seen_keys: set = set()
+    for raw in institutions or []:
+        if not isinstance(raw, str) or not stored_institution(raw):
+            continue
+        name = stored_institution(raw)
+        if len(name) > GROUP_INSTITUTION_MAX_LENGTH:
+            problems.append(f"«{name[:40]}…» tiene más de 200 caracteres.")
+            continue
+        key = comparable_key(name)
+        if key not in seen_keys:
+            seen_keys.add(key)
+            names.append(name)
+    chosen = sorted({g for g in grades or [] if type(g) is int})
+    if any(type(g) is not int or g not in GROUP_GRADES for g in grades or []):
+        problems.append("El grado del grupo va de 6.º a 11.º.")
+    if not names:
+        problems.append("Escribe al menos una institución.")
+    if not chosen:
+        problems.append("Elige al menos un grado.")
+    if len(names) > GROUP_BATCH_MAX_INSTITUTIONS:
+        problems.append(f"Son más de {GROUP_BATCH_MAX_INSTITUTIONS} instituciones.")
+    if problems:
+        return [], problems
+    taken = {
+        (comparable_key(g.get("institution")), g.get("grade"))
+        for g in existing
+        if g.get("institution") and g.get("grade") is not None
+    }
+    rows = []
+    for name in names:
+        for grade in chosen:
+            rows.append(
+                {
+                    "institution": name,
+                    "grade": grade,
+                    "name": group_batch_name(name, grade),
+                    "course_id": olympiad_course(str(grade)) if olympiad else None,
+                    "action": "exists" if (comparable_key(name), grade) in taken else "create",
+                }
+            )
+    return rows, problems

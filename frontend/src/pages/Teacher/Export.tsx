@@ -6,13 +6,14 @@
  * (El preview/filtros/columnas/recents del prototipo eran mock; se omiten.)
  */
 
-import { useState } from "react";
-import { teacherApi } from "../../api/teacher";
+import { useEffect, useState } from "react";
+import { teacherApi, type RecordFormat } from "../../api/teacher";
 
 type Fmt = "csv" | "xlsx";
 
 // Spec 007 FR-070 (O-S4): «Liga» counts the League's answers per student, topic and item.
-const SHEETS = ["Intentos", "Matrículas", "Procedimientos", "KatIA", "Liga"];
+// Spec 006 FR-067: «Abiertas» carries each open answer's grade and its record of manual grades.
+const SHEETS = ["Intentos", "Matrículas", "Procedimientos", "KatIA", "Liga", "Abiertas"];
 
 // Columns of the «Intentos» sheet / CSV (export_teacher_student_data).
 const FIELDS: { k: string; d: string }[] = [
@@ -22,6 +23,61 @@ const FIELDS: { k: string; d: string }[] = [
   { k: "prob_failure", d: "Probabilidad estimada de fallo de la pregunta." },
   { k: "confidence_score", d: "Confianza declarada por el estudiante." },
 ];
+
+/** Spec 006 IF (FR-106): one institution's report, to send to it at the close. */
+function InstitutionReport() {
+  const [institutions, setInstitutions] = useState<string[] | null>(null);
+  const [chosen, setChosen] = useState("");
+  const [error, setError] = useState("");
+
+  useEffect(() => {
+    teacherApi
+      .institutions()
+      .then((r) => {
+        setInstitutions(r.institutions);
+        setChosen(r.institutions[0] ?? "");
+      })
+      .catch(() => setInstitutions([]));
+  }, []);
+
+  const download = (format: RecordFormat) => {
+    setError("");
+    teacherApi
+      .downloadInstitutionReport(chosen, format)
+      .catch((e) => setError(e instanceof Error ? e.message : "No se pudo descargar el informe."));
+  };
+
+  if (!institutions || institutions.length === 0) return null;
+  return (
+    <section className="xp-card" aria-label="Informe por institución">
+      <h4>Informe por institución</h4>
+      <div className="xp-sub">
+        Las pruebas que diste a sus grupos, por pensamiento matemático y por pregunta junto al
+        resultado de todo el municipio, y el uso de la plataforma de cada estudiante. No nombra
+        otras instituciones ni muestra los enunciados.
+      </div>
+      <div className="xp-report">
+        <label>
+          <span>Institución</span>
+          <select value={chosen} onChange={(e) => setChosen(e.target.value)}>
+            {institutions.map((i) => (
+              <option key={i} value={i}>
+                {i}
+              </option>
+            ))}
+          </select>
+        </label>
+        <button className="btn-pri" onClick={() => download("pdf")}>
+          Informe PDF
+        </button>
+        <button className="btn-pri" onClick={() => download("xlsx")}>
+          Informe Excel
+        </button>
+      </div>
+      {error && <p className="xp-err">{error}</p>}
+    </section>
+  );
+}
 
 export function TeacherExport() {
   const [fmt, setFmt] = useState<Fmt>("csv");
@@ -83,13 +139,15 @@ export function TeacherExport() {
         <div className="xp-export-bar">
           <div className="xp-export-info">
             <b>{fmt === "csv" ? "levelup_intentos.csv" : "levelup_datos_completos.xlsx"}</b>
-            <span>{fmt === "csv" ? "Un archivo CSV con todos los intentos." : "Un archivo Excel con 5 hojas de datos."}</span>
+            <span>{fmt === "csv" ? "Un archivo CSV con todos los intentos." : "Un archivo Excel con 6 hojas de datos."}</span>
           </div>
           <button className="btn-pri xp-export-btn" onClick={handleExport} disabled={loading}>
             {loading ? "Generando…" : "⬇ Descargar"}
           </button>
         </div>
       </div>
+
+      <InstitutionReport />
 
       <div className="xp-card">
         <h4>Qué incluye el detalle</h4>
