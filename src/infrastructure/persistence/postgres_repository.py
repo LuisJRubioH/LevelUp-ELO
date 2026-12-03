@@ -9076,6 +9076,46 @@ class PostgresRepository:
         finally:
             self.put_connection(conn)
 
+    def list_template_live_sessions(self, template_id: int) -> list[dict]:
+        """Spec 006 TB (FR-107): every session of a template still kept — its student, items,
+        whether it was submitted and whether its time is over — with the options saved in it
+        (GU), for the final's board."""
+        conn = self.get_connection()
+        try:
+            with conn.cursor(cursor_factory=RealDictCursor) as cursor:
+                cursor.execute(
+                    "SELECT id, user_id, item_ids, submitted_at IS NOT NULL AS submitted,"
+                    " expires_at < CURRENT_TIMESTAMP AS expired FROM active_exam_sessions"
+                    " WHERE exam_template_id = %s ORDER BY started_at, id",
+                    (template_id,),
+                )
+                sessions = cursor.fetchall()
+                cursor.execute(
+                    "SELECT s.session_id, s.item_id, s.selected_option"
+                    " FROM exam_saved_answers s"
+                    " JOIN active_exam_sessions a ON a.id = s.session_id"
+                    " WHERE a.exam_template_id = %s",
+                    (template_id,),
+                )
+                saved = cursor.fetchall()
+            conn.commit()
+        finally:
+            self.put_connection(conn)
+        options: dict = {}
+        for r in saved:
+            options.setdefault(r["session_id"], {})[r["item_id"]] = r["selected_option"]
+        return [
+            {
+                "session_id": r["id"],
+                "user_id": r["user_id"],
+                "item_ids": json.loads(r["item_ids"]),
+                "submitted": bool(r["submitted"]),
+                "expired": bool(r["expired"]),
+                "saved": options.get(r["id"], {}),
+            }
+            for r in sessions
+        ]
+
     def list_ran_out_template_sessions(
         self, template_id: int | None = None, user_id: int | None = None
     ) -> list[dict]:

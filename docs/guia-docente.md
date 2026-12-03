@@ -198,6 +198,17 @@ clasificados de esa fase, y solo cuando su tabla está cerrada: califica los pro
 tiempo. Un empate que no resuelven los desempates queda marcado para que lo decida la mesa.
 Estas reglas se pueden cambiar en cualquier momento.
 
+**Tablero de la final.** En «Exámenes», «Tablero de la final» te deja elegir las pruebas de la
+final (una por grado) y abre el tablero en otra pestaña para proyectarlo. **En vivo** muestra cada
+institución con sus finalistas identificados solo con un código —sin nombre ni grado— y los aciertos
+de opción múltiple que llevan, y se actualiza cada pocos segundos; arriba aparece el peso de la
+opción múltiple y de las abiertas. Las abiertas no se muestran hasta la premiación. **Premiación**
+pide el criterio del premio mayor (mayor porcentaje, opción A, o mayor distancia sobre el promedio
+de su grado, opción B) y revela los tres primeros de cada grado y el premio mayor. Si falta
+calificar algún procedimiento, dice cuántas notas faltan y no muestra ningún nombre. Un empate que
+no resuelven las abiertas ni las preguntas más difíciles aparece como «empate» para el problema de
+desempate.
+
 **Actas.** En la ventana de **Clasificación**, «Acta PDF» descarga el acta para imprimir y
 firmar, y «Acta Excel» la misma tabla para trabajar: por institución y grado, con el puesto,
 la nota que cuenta, los desempates, los intentos y el estado, y una observación si el intento

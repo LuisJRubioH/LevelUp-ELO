@@ -86,6 +86,11 @@ const Observer = lazy(() =>
   import("./pages/Observer/Observer").then((m) => ({ default: m.Observer }))
 );
 
+// Spec 006 TB: el tablero de la final, para proyectar
+const FinalBoard = lazy(() =>
+  import("./pages/Teacher/FinalBoard").then((m) => ({ default: m.FinalBoard }))
+);
+
 // Admin — cargado bajo demanda
 const AdminUsers = lazy(() =>
   import("./pages/Admin/Users").then((m) => ({ default: m.AdminUsers }))
@@ -305,6 +310,12 @@ export default function App() {
               <Route
                 path="/teacher/exams"
                 element={<TeacherRoute><TeacherExams /></TeacherRoute>}
+              />
+
+              {/* Spec 006 TB: a pantalla completa, sin la barra de la consola, para el video beam. */}
+              <Route
+                path="/teacher/board"
+                element={<RequireRole role="teacher"><FinalBoard /></RequireRole>}
               />
 
               {/* ── Observador (solo lectura) ──────────────────────────── */}

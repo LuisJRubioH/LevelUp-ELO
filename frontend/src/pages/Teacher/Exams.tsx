@@ -253,6 +253,9 @@ export function TeacherExams() {
   // Spec 006 FR-065: the template whose open answers the teacher is reviewing.
   const [reviewFor, setReviewFor] = useState<ExamTemplate | null>(null);
   const [classifyFor, setClassifyFor] = useState<ExamTemplate | null>(null);
+  // Spec 006 TB: the final's tests the board shows.
+  const [boardOpen, setBoardOpen] = useState(false);
+  const [boardIds, setBoardIds] = useState<number[]>([]);
 
   useEffect(() => {
     teacherApi
@@ -506,7 +509,48 @@ export function TeacherExams() {
           <h1>Exámenes</h1>
           <p>Arma plantillas de examen con preguntas calibradas y asígnalas a tus grupos con ventana de tiempo.</p>
         </div>
+        <div className="head-side">
+          <button className="btn-soft" aria-expanded={boardOpen} onClick={() => setBoardOpen((v) => !v)}>
+            📺 Tablero de la final
+          </button>
+        </div>
       </div>
+
+      {boardOpen && (
+        <section className="fb-picker" aria-label="Tablero de la final">
+          <p>
+            Elige las pruebas de la final (una por grado) y abre el tablero en otra pestaña para proyectarlo.
+            Muestra a cada finalista solo con un código; los nombres aparecen en la premiación.
+          </p>
+          <div className="fb-picks">
+            {templates
+              .filter((t) => !t.practice)
+              .map((t) => (
+                <label key={t.id} className="ex-check">
+                  <input
+                    type="checkbox"
+                    checked={boardIds.includes(t.id)}
+                    onChange={(e) =>
+                      setBoardIds((ids) =>
+                        e.target.checked ? [...ids, t.id] : ids.filter((id) => id !== t.id),
+                      )
+                    }
+                  />{" "}
+                  {t.title}
+                </label>
+              ))}
+          </div>
+          <a
+            className={"btn-pri" + (boardIds.length ? "" : " disabled")}
+            aria-disabled={!boardIds.length}
+            href={boardIds.length ? `/teacher/board?templates=${boardIds.join(",")}` : undefined}
+            target="_blank"
+            rel="noopener"
+          >
+            Abrir tablero
+          </a>
+        </section>
+      )}
 
       <div className="view-tabs">
         <button className={tab === "list" ? "on" : ""} onClick={() => setTab("list")}>

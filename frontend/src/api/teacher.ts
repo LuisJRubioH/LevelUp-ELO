@@ -519,6 +519,16 @@ export const teacherApi = {
 
   downloadXlsx: () => _downloadBlob("/api/teacher/export/xlsx", "levelup_datos_completos.xlsx"),
 
+  /** Spec 006 TB (FR-107, FR-108): the final's board while the finalists answer. */
+  boardLive: (templates: string) =>
+    api.get<BoardLive>(`/api/teacher/board/live?templates=${encodeURIComponent(templates)}`),
+
+  /** Spec 006 TB (FR-109 … FR-111): the podium and the main prize, once every grade is decided. */
+  boardAwards: (templates: string, criterion: BoardCriterion) =>
+    api.get<BoardAwards>(
+      `/api/teacher/board/awards?templates=${encodeURIComponent(templates)}&criterion=${criterion}`,
+    ),
+
   /** Spec 007 EX (FR-080): the teacher's League exhibitions, the latest first. */
   exhibitions: () => api.get<{ exhibitions: LeagueExhibition[] }>("/api/teacher/league/exhibitions"),
 
@@ -707,6 +717,48 @@ export interface ExamTemplate {
   quota?: number;
   tie_rule?: TieRule;
   previous_template_id?: number | null;
+}
+
+/** Spec 006 TB: the main prize's criterion — option A or option B of the project. */
+export type BoardCriterion = "percentage" | "standardized";
+
+export interface BoardLive {
+  generated_at: string;
+  tests: {
+    template_id: number;
+    title: string;
+    weights: { multiple_choice: number; open: number; open_kinds: string[] };
+  }[];
+  institutions: {
+    institution: string;
+    finalists: {
+      code: string;
+      template_id: number;
+      right: number;
+      answered: number;
+      total: number;
+      status: "not_started" | "answering" | "submitted";
+    }[];
+  }[];
+}
+
+export interface BoardPlace {
+  name: string;
+  institution: string;
+  grade: number | null;
+}
+
+export interface BoardAwards {
+  ready: boolean;
+  pending: number;
+  criterion: BoardCriterion;
+  grades: {
+    template_id: number;
+    title: string;
+    level: number | null;
+    podium: (BoardPlace & { position: number; tied: boolean })[];
+  }[];
+  prize: (BoardPlace & { score: number; title: string })[];
 }
 
 /** Spec 007 EX: a subject's League exhibition. */

@@ -7709,6 +7709,41 @@ class SQLiteRepository:
         finally:
             conn.close()
 
+    def list_template_live_sessions(self, template_id: int) -> list[dict]:
+        """Spec 006 TB (FR-107): every session of a template still kept — its student, items,
+        whether it was submitted and whether its time is over — with the options saved in it
+        (GU), for the final's board."""
+        conn = self.get_connection()
+        try:
+            sessions = conn.execute(
+                "SELECT id, user_id, item_ids, submitted_at IS NOT NULL,"
+                " datetime(expires_at) < datetime('now') FROM active_exam_sessions"
+                " WHERE exam_template_id = ? ORDER BY started_at, id",
+                (template_id,),
+            ).fetchall()
+            saved = conn.execute(
+                "SELECT s.session_id, s.item_id, s.selected_option FROM exam_saved_answers s"
+                " JOIN active_exam_sessions a ON a.id = s.session_id"
+                " WHERE a.exam_template_id = ?",
+                (template_id,),
+            ).fetchall()
+        finally:
+            conn.close()
+        options: dict = {}
+        for session_id, item_id, option in saved:
+            options.setdefault(session_id, {})[item_id] = option
+        return [
+            {
+                "session_id": r[0],
+                "user_id": r[1],
+                "item_ids": json.loads(r[2]),
+                "submitted": bool(r[3]),
+                "expired": bool(r[4]),
+                "saved": options.get(r[0], {}),
+            }
+            for r in sessions
+        ]
+
     def list_ran_out_template_sessions(
         self, template_id: int | None = None, user_id: int | None = None
     ) -> list[dict]:

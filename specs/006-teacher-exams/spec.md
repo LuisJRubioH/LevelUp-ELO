@@ -7,7 +7,7 @@
 **Status**: Approved by the owner (2026-10-19), with N1 … N11 as recommended except N10's range
 buttons, which get a use (FR-043). Written from the as-is survey
 (`docs/sdd/teacher-exams-survey.md`, LuisJRubioH/LevelUp-ELO#43), re-verified on 2026-10-19 (its
-§ 7). Delivery A pins what already holds; X1, X2, C1, P1, RV, RS, AL, AB1, AB2, AB3, IN, SO, GU, CO, OB, GS, CL, AC and IF are implemented. RV
+§ 7). Delivery A pins what already holds; X1, X2, C1, P1, RV, RS, AL, AB1, AB2, AB3, IN, SO, GU, CO, OB, GS, CL, AC, IF and TB are implemented. RV
 (2026-10-21) fixed three findings of the 2026-10-20 review before the switch. RS (2026-11-25)
 resumes a started template instead of restarting it, ahead of the 2027 municipal olympiad, whose
 virtual phases are templates taken once. AL (2026-11-25) shows each template session its items
@@ -45,6 +45,8 @@ the student knows on a first try, without changing any rating.
 - `src/domain/bank/pensamiento.py`, `src/domain/exams/report.py`, `api/institution_report.py`,
   `api/pdf_render.py` — an institution's report by thinking and by question, and its students'
   use of the platform (IF)
+- `src/domain/exams/board.py`, `api/final_board.py`, `frontend/src/pages/Teacher/FinalBoard.tsx` —
+  the final's board: live progress by code, then the podium and the main prize (TB)
 - `api/exam_submission.py` — a session's grading and recording, shared by the submission and the
   attempts that ran out (GS)
 - `api/exam_attempts.py` — every submitted attempt graded and the one that counts, read by the
@@ -95,6 +97,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **CL** | The classification (olympiad, adjustments 9 and 10): each template says how many of each institution and grade go on, how a tie at the cut is settled (every tied student in, or the tie-breaks: open questions, the hardest items, the previous phase) and which template is the previous phase; the classification is computed per institution and grade on the attempt that counts, provisional while a procedure is undecided, never for a practice test; the teacher and the observer read it, and a phase that names a previous one is taken only by its classified students | closed |
 | **AC** | The records (olympiad, adjustment 11): each test's record from its classification, one table per institution and grade with the ranks, grades, tie-break scores, attempts and statuses, noting a submission sent when the time ran out and the grades set by hand, as a PDF with the responsible teachers' signatures and as an Excel sheet; a draft while a block is provisional; the teacher's with display names only, the admin's with each student's identification | closed |
 | **IF** | The institutions' report (olympiad, adjustment 12): for one institution, each test given to its groups — attendance, mean grade and classified students, and the share right per mathematical thinking and per question beside the whole municipality's, never naming another institution nor showing a statement — and each student's use of the platform (answers, days with practice, last activity); the teacher downloads it as a PDF or an Excel sheet, the observer reads its own on screen | closed |
+| **TB** | The final's board (olympiad, adjustment 14): projected from the teacher's panel for the final's tests — while the finalists answer, each institution with its finalists by a code, never a name nor a grade, and their multiple-choice items right so far, with each test's weights; at the awards, once every grade is decided, the first three of each grade and the main prize by the criterion chosen (highest percentage, or standardised within one's grade) | closed |
 | **CO** | The code on the procedure's sheet and the same photo twice (olympiad, December version): each procedure question has its answer code from the start, which the student writes on the sheet — the code the teacher sees in the queue; two answers of a template whose photos share a fingerprint are marked with each other's code, in the queue and in the export | closed |
 
 ## Clarifications
@@ -322,6 +325,27 @@ request that completes a delivery marks it closed and fills all its rows.
 - Use of the platform: answers in the last 90 days, the days with practice in them and the last
   activity. The observer, who exports nothing (OB), reads the report on screen; the teacher
   downloads it for the institutions of their own groups, with their own tests and groups.
+
+### Session 2026-12-03 (delivery TB)
+
+- The olympiad's adjustment 14 (user, 2026-12-03: «sigue con el tablero de la final»). The
+  December version: «mientras los finalistas responden, un tablero proyectado en video beam desde el
+  panel docente muestra a los asistentes la evolución de los aciertos de opción múltiple. El
+  tablero organiza a los finalistas por institución, cada una con la lista de sus hasta seis
+  finalistas identificados solo con un código […]. El tablero muestra también el peso de cada tipo
+  de pregunta. Las preguntas abiertas pesan más y su resultado se revela en la premiación», and «en
+  la premiación, el tablero revela los tres primeros puestos de cada grado y el ganador del premio
+  mayor, con los resultados ya verificados por las docentes».
+- The code must not tell who the finalist is: an institution has one finalist per grade, so the
+  code shows neither the name nor the grade (three letters and a digit, stable for the board).
+- Live progress reads the options saved as they are marked (GU) and, once submitted, the attempt
+  that counts; the board refreshes every few seconds.
+- «Verificados»: the awards reveal nothing — not a name — until every grade of the chosen tests is
+  decided; then each grade's podium ranks by the grade, the open questions and the hardest items
+  (the final's criteria 1 and 2); equals left share the place for criterion 3, the written problem,
+  decided off the platform.
+- The main prize's criterion is still the rectory's choice (A, the highest percentage; B, the
+  farthest above one's own grade's mean): the board offers both, the organiser picks one.
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -679,6 +703,24 @@ thinking and by question beside the municipality's, and each student's use.
 3. **US18-AS3** — **Given** the teacher, **When** they download the report, **Then** it comes as a
    PDF and as an Excel sheet; the observer reads its institution's on screen.
 
+### User Story 19 - The final's board in the room (Priority: P2) — TB
+
+**Why this priority**: the final is the olympiad's public moment; the room follows the finalists
+without knowing who is who, and the awards are read from verified results.
+
+**Independent Test**: on both engines, the board shows each finalist's progress by code while they
+answer, and the podium and the main prize only once every grade is decided.
+
+**Acceptance Scenarios**:
+
+1. **US19-AS1** — **Given** the final's tests, **When** the teacher projects the board while the
+   finalists answer, **Then** each institution lists its finalists by code with their multiple
+   choice right so far and each test's weights, naming no one.
+2. **US19-AS2** — **Given** a grade still pending, **When** the awards are asked for, **Then** they
+   say how many grades are pending and name no one.
+3. **US19-AS3** — **Given** every grade decided, **When** the awards are shown, **Then** each grade's
+   first three and the main prize by the chosen criterion appear with their names and institutions.
+
 ### Edge Cases
 
 - **A student moved to another group** keeps their first submissions; the former teacher keeps
@@ -967,6 +1009,26 @@ thinking and by question beside the municipality's, and each student's use.
   400); the observer shall read its institution's report — every test given to its groups — on
   screen.
 
+**The final's board (TB)**
+
+- **FR-107** [CHANGE]: For the final's tests the teacher picks, the board shall list each
+  institution's finalists — the active, non-test students whose main group is assigned a test — by
+  a code that tells neither their name nor their grade, stable for the board, with their state (not
+  started, answering, submitted) and their multiple-choice items right, answered and in total: from
+  the options saved so far while answering, from the attempt that counts once submitted.
+- **FR-108** [CHANGE]: The board shall show each test's weights — multiple choice and open
+  questions, and which kinds of open question it has — and never an open question's result, a name
+  or a username while the finalists answer; the screen refreshes on its own.
+- **FR-109** [CHANGE]: Once every grade of the chosen tests is decided, the awards shall give each
+  test's first three by the grade, then the open questions, then the hardest items, equals sharing
+  a place marked as tied, with their display names and institutions.
+- **FR-110** [CHANGE]: The awards shall give the main prize's winner — several when tied — by the
+  criterion asked for: the highest percentage (option A) or the most standard deviations above
+  the mean of one's own test's finalists (option B).
+- **FR-111** [CHANGE]: While a grade of the chosen tests is pending the awards shall give only how
+  many are and no name; the board takes 1 to 12 of the teacher's own tests (else 400, another's
+  403) and a known criterion (else 400).
+
 **Templates and results (X2)**
 
 - **FR-030** [CHANGE]: While a template has no assignment, the system shall show it to no student
@@ -1078,7 +1140,6 @@ spec 001 FR-024m (delivery PM). The earlier approval of a 409 was withdrawn.
 - Storage, stored images and the database mechanics — spec 002.
 - V1 beyond keeping it working until it is retired (roadmap F-10).
 - The final's written tie-break problem and its main prize; a draw by topic or by thinking (pensamiento) inside the difficulty bands.
-- The final's live board (adjustment 14), which will read the saved answers.
 - Reading the code written on a photographed sheet automatically, and comparing photos across
   templates or by likeness rather than by fingerprint.
 - An observer of several institutions, an observer's export, and a per-student view beyond the
@@ -1154,6 +1215,9 @@ closes their delivery.
 | US18-AS1 | IF | `tests/integration/test_spec006_if_report.py::test_spec006_if_each_test_beside_the_municipality` |
 | US18-AS2 | IF | `tests/integration/test_spec006_if_report.py::test_spec006_if_each_students_use_of_the_platform` |
 | US18-AS3 | IF | `tests/integration/test_spec006_if_report.py::test_spec006_if_as_pdf_and_excel`<br>`frontend/e2e/spec006-if-report.spec.ts › la docente elige una institución y descarga su informe`<br>`frontend/e2e/spec006-if-report.spec.ts › el observador lee el informe de su institución junto al del municipio` |
+| US19-AS1 | TB | `tests/integration/test_spec006_tb_board.py::test_spec006_tb_the_live_board_by_code`<br>`frontend/e2e/spec006-tb-board.spec.ts › el tablero en vivo muestra a cada finalista por código y se actualiza solo` |
+| US19-AS2 | TB | `tests/integration/test_spec006_tb_board.py::test_spec006_tb_the_awards_wait_for_every_grade_then_reveal`<br>`frontend/e2e/spec006-tb-board.spec.ts › la premiación espera las notas y luego revela el podio y el premio mayor` |
+| US19-AS3 | TB | `tests/integration/test_spec006_tb_board.py::test_spec006_tb_the_awards_wait_for_every_grade_then_reveal`<br>`frontend/e2e/spec006-tb-board.spec.ts › la premiación espera las notas y luego revela el podio y el premio mayor` |
 | FR-001 | A | `tests/api/test_student.py::TestExamMode::test_exam_start`<br>`tests/api/test_spec001_answer_pins.py::test_spec001_no_response_carries_the_correct_option` |
 | FR-002 | A | `tests/api/test_student.py::TestExamMode::test_exam_submit_empty` |
 | FR-003 | A | `tests/integration/test_exam_submit_deadline.py::test_a_submission_just_after_the_limit_is_graded`<br>`tests/integration/test_exam_submit_deadline.py::test_a_submission_long_after_the_limit_is_refused`<br>`frontend/e2e/exam-deadline.spec.ts › se envía al vencer el tiempo aunque el navegador haya frenado el temporizador`<br>`frontend/e2e/exam-deadline.spec.ts › un rechazo del servidor no se reintenta y muestra su motivo` |
@@ -1236,3 +1300,8 @@ closes their delivery.
 | FR-104 | IF | `tests/integration/test_spec006_if_report.py::test_spec006_if_each_test_beside_the_municipality`<br>`tests/unit/domain/test_spec006_report.py::test_spec006_if_the_institution_beside_the_municipality`<br>`frontend/e2e/spec006-if-report.spec.ts › el observador lee el informe de su institución junto al del municipio` |
 | FR-105 | IF | `tests/integration/test_spec006_if_report.py::test_spec006_if_each_students_use_of_the_platform` |
 | FR-106 | IF | `tests/integration/test_spec006_if_report.py::test_spec006_if_who_gets_which_report`<br>`tests/integration/test_spec006_if_report.py::test_spec006_if_as_pdf_and_excel`<br>`frontend/e2e/spec006-if-report.spec.ts › la docente elige una institución y descarga su informe` |
+| FR-107 | TB | `tests/integration/test_spec006_tb_board.py::test_spec006_tb_the_live_board_by_code`<br>`tests/unit/domain/test_spec006_board.py::test_spec006_tb_a_code_is_stable_and_tells_nothing`<br>`tests/unit/domain/test_spec006_board.py::test_spec006_tb_right_so_far_counts_only_what_was_saved` |
+| FR-108 | TB | `tests/integration/test_spec006_tb_board.py::test_spec006_tb_the_live_board_by_code`<br>`frontend/e2e/spec006-tb-board.spec.ts › el tablero en vivo muestra a cada finalista por código y se actualiza solo` |
+| FR-109 | TB | `tests/integration/test_spec006_tb_board.py::test_spec006_tb_the_awards_wait_for_every_grade_then_reveal`<br>`tests/unit/domain/test_spec006_board.py::test_spec006_tb_the_podium_and_its_ties` |
+| FR-110 | TB | `tests/integration/test_spec006_tb_board.py::test_spec006_tb_the_main_prize_by_the_standardized_criterion`<br>`tests/unit/domain/test_spec006_board.py::test_spec006_tb_the_main_prize_by_either_criterion` |
+| FR-111 | TB | `tests/integration/test_spec006_tb_board.py::test_spec006_tb_the_awards_wait_for_every_grade_then_reveal`<br>`tests/integration/test_spec006_tb_board.py::test_spec006_tb_what_is_refused`<br>`frontend/e2e/spec006-tb-board.spec.ts › la premiación espera las notas y luego revela el podio y el premio mayor` |

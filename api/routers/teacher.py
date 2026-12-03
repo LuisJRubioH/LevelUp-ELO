@@ -31,6 +31,8 @@ from api.exam_record import FORMATS as RECORD_FORMATS
 from api.exam_record import build_record, record_file
 from api.exam_record import filename as record_filename
 from api.exam_submission import finish_ran_out
+from api.final_board import awards_board, live_board
+from src.domain.exams.board import CRITERIA as BOARD_CRITERIA
 from api.institution_report import FORMATS as REPORT_FORMATS
 from api.institution_report import institution_report, institutions_of, report_file
 from src.domain.identity import comparable_key
@@ -1092,6 +1094,41 @@ def exam_template_record(template_id: int, user: CurrentUser, repo: RepoDep, for
     marked as a draft while a block is provisional."""
     template = _ensure_owns_template(repo, template_id, user)
     return _record_response(repo, template, format, with_identifications=False)
+
+
+def _board_templates(repo, user: dict, templates: str) -> list[dict]:
+    """Spec 006 TB (FR-111): the final's tests named in `templates` (ids, comma-separated) —
+    1 to 12 of the teacher's own, else 400/404."""
+    try:
+        ids = list(dict.fromkeys(int(t) for t in templates.split(",") if t.strip()))
+    except ValueError:
+        raise HTTPException(status_code=400, detail="Pruebas inválidas.")
+    if not 1 <= len(ids) <= 12:
+        raise HTTPException(status_code=400, detail="Elige de 1 a 12 pruebas para el tablero.")
+    return [_ensure_owns_template(repo, template_id, user) for template_id in ids]
+
+
+@router.get("/board/live")
+def final_board_live(user: CurrentUser, repo: RepoDep, templates: str = Query(...)):
+    """Spec 006 TB (FR-107, FR-108): the final's board while the finalists answer — by
+    institution, each finalist by code, with the multiple choice right so far and each test's
+    weights; no name, no grade of school, no open result."""
+    return live_board(repo, _board_templates(repo, user, templates))
+
+
+@router.get("/board/awards")
+def final_board_awards(
+    user: CurrentUser,
+    repo: RepoDep,
+    templates: str = Query(...),
+    criterion: str = "percentage",
+):
+    """Spec 006 TB (FR-109 … FR-111): the first three of each test and the main prize by the
+    chosen criterion (`percentage`, option A; `standardized`, option B) — only once every grade is
+    decided; before that, how many are pending and no name."""
+    if criterion not in BOARD_CRITERIA:
+        raise HTTPException(status_code=400, detail="Criterio: percentage o standardized.")
+    return awards_board(repo, _board_templates(repo, user, templates), criterion)
 
 
 class ExhibitionRequest(BaseModel):

@@ -630,7 +630,8 @@ Four layers in `src/` (R2). Rationale: [`docs/arquitectura.md`](docs/arquitectur
   `pensamiento.py` (spec 006 IF: a topic read as MEN's mathematical thinking, for the institutions'
   report; the committee reviews the table).
 - `exams/` — `order.py` (AL), `open_answers.py` (AB), `attempts.py` (IN), `draw.py` (SO),
-  `results.py` (X2), `classification.py` (CL), `record.py` (AC), `report.py` (IF).
+  `results.py` (X2), `classification.py` (CL), `record.py` (AC), `report.py` (IF), `board.py` (TB:
+  the final's board — codes, live progress, podium, main prize by option A or B).
 - `katia/katia_messages.py` — predefined KatIA messages by score band and streak.
 
 **`application/services/`** — `student_service.py` (`process_answer`, `get_next_question`,
@@ -647,7 +648,9 @@ both ways by `tests/unit/application/test_repository_contracts.py`.
 `routers/{student,teacher,observer,ai,auth,…}.py`, `exam_attempts.py` (a template's graded
 attempts and the one that counts, shared by the teacher's results and the observer, spec 006 OB),
 `exam_submission.py` (GS), `classification.py` (CL), `exam_record.py` (AC),
-`institution_report.py` and `pdf_render.py` (IF),
+`institution_report.py` and `pdf_render.py` (IF), `final_board.py` (TB: `/api/teacher/board/live`
+and `/awards`, projected at `/teacher/board?templates=…` — codes only until every grade is
+decided),
 `websocket/{pvp,notifications}.py`.
 
 **`frontend/src/`** — `api/client.ts` (HTTP client), `stores/` (Zustand), `pages/Student/`,
