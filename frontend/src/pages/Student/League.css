@@ -221,3 +221,17 @@
   color: var(--gold);
   border: 1px solid var(--gold);
 }
+
+/* Spec 007 EX: the subject's exhibition, offered under the usual search */
+.lue-dx .pv-exhibition {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 18px;
+  padding: 14px 16px;
+  border: 1px dashed var(--accent-soft, currentColor);
+  border-radius: 14px;
+  text-align: left;
+}
+.lue-dx .pv-exhibition span { color: var(--dim, inherit); font-size: 13px; }
+.lue-dx .pv-exhibition .pv-cta { margin-top: 6px; }

@@ -1205,6 +1205,7 @@ const en: TranslationKeys = {
       account_expired: "the account expired",
       forfeit: "by abandonment",
       daily_cap: "no ELO: you had already played 3 today",
+      exhibition: "exhibition, no ELO",
       unknown: "no result",
     },
     closeNotices: {
@@ -1217,6 +1218,7 @@ const en: TranslationKeys = {
       noRating: "To play this subject in the League, take its diagnostic first.",
       noInstitution:
         "Your group has no institution recorded yet, and the League only pairs students of the same institution. Ask your teacher to request it from the administrator.",
+      noExhibition: "This subject's exhibition has closed.",
       noItems: "This subject has no league questions yet.",
       secondTab: "You already have the League open in another tab. Close it to play here.",
       tooManyMessages: "Too many messages. Enter the League again.",
@@ -1241,10 +1243,18 @@ const en: TranslationKeys = {
         "Your ELO did not change: you have no rating in this subject yet. Take its diagnostic so matches count.",
       not_applied: "Your ELO did not change: we could not save this match's result.",
       daily_cap: "Your ELO did not change: this match did not count, you already played 3 today.",
+      exhibition: "Your ELO did not change: it was an exhibition match.",
     },
     // Spec 007 FR-031 (O-M6): told in `game_start`, before the first item.
     unrated: {
       dailyCap: "This match does not count for your ELO: you already played 3 matches today",
+      exhibition: "Exhibition match: it does not count for your ELO",
+    },
+    // Spec 007 EX (FR-082): the subject's exhibition, offered beside the usual search.
+    exhibition: {
+      title: "Exhibition",
+      hint: "Play students of any institution. It does not count for your ELO.",
+      play: "Play the exhibition",
     },
     // Spec 007 FR-070: the League's answers on the statistics — for study, never a rating.
     stats: {

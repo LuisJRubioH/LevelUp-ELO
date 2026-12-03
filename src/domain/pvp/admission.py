@@ -43,11 +43,12 @@ class Entrant(Protocol):
     institution: str | None  # the folded key (`institution_key`)
 
 
-def may_meet(a: Entrant, b: Entrant) -> bool:
+def may_meet(a: Entrant, b: Entrant, exhibition: bool = False) -> bool:
     """FR-021, FR-022: two test users always meet; two real students meet when both have the
-    same institution key; a test user and a real student never do."""
+    same institution key; a test user and a real student never do. In an exhibition (EX,
+    FR-081) two real students meet whatever their institutions."""
     if bool(a.is_test_user) != bool(b.is_test_user):
         return False
-    if a.is_test_user:
+    if a.is_test_user or exhibition:
         return True
     return a.institution is not None and a.institution == b.institution

@@ -558,7 +558,18 @@ export interface OpenResultTemplate {
   questions: OpenResultQuestion[];
 }
 
+/** Spec 007 EX (FR-082): whether the subject's League exhibition is open now. */
+export interface LeagueExhibition {
+  open: boolean;
+  title: string | null;
+  ends_at: string | null;
+}
+
 export const studentApi = {
+  /** Spec 007 EX (FR-082): the subject's exhibition, open or not. */
+  leagueExhibition: (course_id: string) =>
+    api.get<LeagueExhibition>(`/api/student/league/exhibition?course_id=${encodeURIComponent(course_id)}`),
+
   nextQuestion: (body: {
     course_id: string;
     topic?: string;

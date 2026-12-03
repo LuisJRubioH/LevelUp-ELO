@@ -519,6 +519,16 @@ export const teacherApi = {
 
   downloadXlsx: () => _downloadBlob("/api/teacher/export/xlsx", "levelup_datos_completos.xlsx"),
 
+  /** Spec 007 EX (FR-080): the teacher's League exhibitions, the latest first. */
+  exhibitions: () => api.get<{ exhibitions: LeagueExhibition[] }>("/api/teacher/league/exhibitions"),
+
+  /** Spec 007 EX (FR-080): opens a subject's exhibition for some minutes. */
+  openExhibition: (body: { course_id: string; minutes: number; title: string }) =>
+    api.post<LeagueExhibition>("/api/teacher/league/exhibitions", body),
+
+  /** Spec 007 EX (FR-080): ends an open exhibition now. */
+  closeExhibition: (id: number) => api.delete<void>(`/api/teacher/league/exhibitions/${id}`),
+
   /** Spec 006 IF (FR-106): the institutions of the teacher's groups. */
   institutions: () => api.get<{ institutions: string[] }>("/api/teacher/institutions"),
 
@@ -697,6 +707,17 @@ export interface ExamTemplate {
   quota?: number;
   tie_rule?: TieRule;
   previous_template_id?: number | null;
+}
+
+/** Spec 007 EX: a subject's League exhibition. */
+export interface LeagueExhibition {
+  id: number;
+  course_id: string;
+  teacher_id: number;
+  title: string;
+  starts_at: string;
+  ends_at: string;
+  open: boolean;
 }
 
 /** Spec 006 AC: a record's file. */

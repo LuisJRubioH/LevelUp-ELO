@@ -369,6 +369,17 @@ def stats(user: CurrentUser, repo: RepoDep):
     )
 
 
+@router.get("/league/exhibition")
+def league_exhibition(user: CurrentUser, repo: RepoDep, course_id: str = Query(..., min_length=1)):
+    """Spec 007 EX (FR-082): whether the subject's exhibition is open now — its name and end —
+    for the League screen to offer it. Enrolled students only (403)."""
+    _require_enrolment(_make_service(repo), user["user_id"], course_id)
+    open_now = repo.get_open_pvp_exhibition(course_id)
+    if open_now is None:
+        return {"open": False, "title": None, "ends_at": None}
+    return {"open": True, "title": open_now["title"], "ends_at": open_now["ends_at"]}
+
+
 @router.get("/league/stats", response_model=LeagueStatsResponse)
 def league_stats(user: CurrentUser, repo: RepoDep):
     """Spec 007 FR-070 (O-S1, O-S6): the student's League answers per topic and the items they

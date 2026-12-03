@@ -12,6 +12,7 @@ import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
 import { AnimatePresence, motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { RankPill } from "../../components/ELO/RankBadge";
+import { LeagueExhibitionModal } from "./LeagueExhibition";
 import {
   teacherApi,
   type ConsoleFigures,
@@ -555,6 +556,7 @@ export function TeacherGroups() {
   const [creating, setCreating] = useState(false);
   const [createError, setCreateError] = useState("");
   const [q, setQ] = useState("");
+  const [exhibiting, setExhibiting] = useState(false); // spec 007 EX
 
   const { data: groups = [], isLoading, isError } = useQuery({
     queryKey: ["teacher-groups"],
@@ -637,6 +639,9 @@ export function TeacherGroups() {
             <span className="ic">🔍</span>
             <input placeholder="Buscar grupo…" value={q} onChange={(e) => setQ(e.target.value)} />
           </div>
+          <button className="btn-soft" onClick={() => setExhibiting(true)}>
+            🏁 Exhibición de la Liga
+          </button>
           <button
             className="btn-pri"
             onClick={() => {
@@ -701,6 +706,13 @@ export function TeacherGroups() {
           onCreate={(course_id, name) => createMutation.mutate({ course_id, name })}
           creating={createMutation.isPending}
           error={createError}
+        />
+      )}
+      {exhibiting && (
+        <LeagueExhibitionModal
+          groups={groups}
+          courseNames={new Map(allCourses.map((c) => [c.id, c.name] as const))}
+          onClose={() => setExhibiting(false)}
         />
       )}
     </>

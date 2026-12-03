@@ -79,6 +79,7 @@ const CLOSE_NOTICES: Record<number, string> = {
   4412: "busyElsewhere", // spec 007 FR-023: a search or a match of yours is still running
   4413: "noRating", // spec 007 FR-020: the screen offers the subject's diagnostic
   4414: "noInstitution", // spec 007 FR-022: the student's group records no institution
+  4415: "noExhibition", // spec 007 EX (FR-082): the exhibition closed before the entry
   4429: "tooManyMessages", // spec 007 FR-051
   4500: "serverError",
 };
@@ -223,14 +224,19 @@ export function usePvpMatch(courseId: string | null) {
     goTo("idle");
   };
 
-  const openSocket = (course: string, resume: string | null) => {
+  const openSocket = (course: string, resume: string | null, exhibition = false) => {
     const socket = new WebSocket(`${wsBase()}/api/ws/pvp/${course}`);
     ws.current = socket;
 
     socket.onopen = () => {
       // The store's token, read now: a refresh during a reconnect replaced it.
       const access = useAuthStore.getState().accessToken;
-      socket.send(JSON.stringify(resume ? { token: access, resume } : { token: access }));
+      // Spec 007 EX (FR-082): a new entry asks for the exhibition's queue; a resume needs no flag.
+      socket.send(
+        JSON.stringify(
+          resume ? { token: access, resume } : exhibition ? { token: access, exhibition: true } : { token: access },
+        ),
+      );
     };
 
     socket.onmessage = (e) => {
@@ -372,7 +378,7 @@ export function usePvpMatch(courseId: string | null) {
     reconnectRef.current.timer = setTimeout(() => openSocket(course, resume), RECONNECT_EVERY_MS);
   }
 
-  const connect = useCallback(() => {
+  const connect = useCallback((options?: { exhibition?: boolean }) => {
     if (!courseId || !token) return;
     goTo("connecting");
     clearFeedback();
@@ -388,7 +394,7 @@ export function usePvpMatch(courseId: string | null) {
     setUnratedReason(null);
     endsAtRef.current = null;
     // A reload during a match comes back to it with the tab's resume token (O-F1).
-    openSocket(courseId, readResume(courseId));
+    openSocket(courseId, readResume(courseId), options?.exhibition === true);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [courseId, token]);
 

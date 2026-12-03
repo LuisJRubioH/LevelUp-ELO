@@ -20,6 +20,7 @@ from datetime import datetime, timezone
 from typing import Literal
 
 from fastapi import APIRouter, Body, Depends, HTTPException, Query, Request, Response, status
+from pydantic import BaseModel, Field
 from fastapi.responses import StreamingResponse
 
 from api.ai_target import TIMED_OUT, UNAVAILABLE, ai_target
@@ -33,6 +34,7 @@ from api.exam_submission import finish_ran_out
 from api.institution_report import FORMATS as REPORT_FORMATS
 from api.institution_report import institution_report, institutions_of, report_file
 from src.domain.identity import comparable_key
+from src.domain.pvp.exhibition import valid_minutes as valid_exhibition_minutes
 from api.schemas.student import LeagueStatsResponse
 from api.schemas.teacher import (
     ApproveTeacherRequest,
@@ -1090,6 +1092,47 @@ def exam_template_record(template_id: int, user: CurrentUser, repo: RepoDep, for
     marked as a draft while a block is provisional."""
     template = _ensure_owns_template(repo, template_id, user)
     return _record_response(repo, template, format, with_identifications=False)
+
+
+class ExhibitionRequest(BaseModel):
+    """Spec 007 EX (FR-080): a subject, how long it stays open, a name for the screen."""
+
+    course_id: str = Field(..., min_length=1)
+    minutes: int = Field(default=120)
+    title: str = Field(default="Exhibición de la Liga", max_length=120)
+
+
+@router.post("/league/exhibitions", status_code=status.HTTP_201_CREATED)
+def open_exhibition(body: ExhibitionRequest, user: CurrentUser, repo: RepoDep):
+    """Spec 007 EX (FR-080): opens an exhibition of a subject of one of the teacher's groups for
+    10 to 480 minutes; one open per subject at a time (409)."""
+    if not valid_exhibition_minutes(body.minutes):
+        raise HTTPException(status_code=422, detail="La exhibición dura de 10 a 480 minutos.")
+    courses = {g.get("course_id") for g in repo.get_groups_by_teacher(user["user_id"])}
+    if body.course_id not in courses:
+        raise HTTPException(status_code=403, detail="Ninguno de tus grupos es de esa materia.")
+    if repo.get_open_pvp_exhibition(body.course_id) is not None:
+        raise HTTPException(
+            status_code=status.HTTP_409_CONFLICT,
+            detail="Ya hay una exhibición abierta en esa materia.",
+        )
+    title = " ".join(body.title.split()) or "Exhibición de la Liga"
+    return repo.create_pvp_exhibition(body.course_id, user["user_id"], title, body.minutes)
+
+
+@router.get("/league/exhibitions")
+def list_exhibitions(user: CurrentUser, repo: RepoDep):
+    """Spec 007 EX (FR-080): the teacher's exhibitions, the latest first, each saying if open."""
+    return {"exhibitions": repo.list_pvp_exhibitions(user["user_id"])}
+
+
+@router.delete("/league/exhibitions/{exhibition_id}", status_code=status.HTTP_204_NO_CONTENT)
+def close_exhibition(exhibition_id: int, user: CurrentUser, repo: RepoDep):
+    """Spec 007 EX (FR-080): ends the teacher's open exhibition now; matches already playing
+    finish as they are."""
+    if not repo.close_pvp_exhibition(exhibition_id, user["user_id"]):
+        raise HTTPException(status_code=404, detail="No tienes esa exhibición abierta.")
+    return Response(status_code=status.HTTP_204_NO_CONTENT)
 
 
 @router.get("/institutions")

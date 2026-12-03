@@ -1215,6 +1215,28 @@ class SQLiteRepository:
         self._add_observer_accounts(cursor)
         self._add_exam_classification(cursor)
         self._add_exam_ran_out(cursor)
+        self._create_pvp_exhibitions(cursor)
+
+    def _create_pvp_exhibitions(self, cursor):
+        """Spec 007 EX (FR-080 … FR-084): a subject's League exhibition, opened by a teacher
+        until `ends_at` — while open, its queue pairs students of any institution, unrated."""
+        cursor.execute(
+            """
+            CREATE TABLE IF NOT EXISTS pvp_exhibitions (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                course_id TEXT NOT NULL,
+                teacher_id INTEGER NOT NULL,
+                title TEXT NOT NULL,
+                starts_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+                ends_at TIMESTAMP NOT NULL,
+                created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+            )
+            """
+        )
+        cursor.execute(
+            "CREATE INDEX IF NOT EXISTS idx_pvp_exhibitions_course"
+            " ON pvp_exhibitions(course_id, ends_at)"
+        )
 
     def _add_exam_ran_out(self, cursor):
         """Spec 006 AC (FR-100): whether a submission was sent by the time running out (GS), kept
@@ -8469,6 +8491,92 @@ class SQLiteRepository:
         affected = cursor.rowcount
         conn.close()
         return affected > 0
+
+    def create_pvp_exhibition(
+        self, course_id: str, teacher_id: int, title: str, minutes: int
+    ) -> dict:
+        """Spec 007 EX (FR-080): opens a subject's exhibition now, for `minutes` minutes."""
+        conn = self.get_connection()
+        try:
+            cursor = conn.execute(
+                "INSERT INTO pvp_exhibitions (course_id, teacher_id, title, starts_at, ends_at)"
+                " VALUES (?, ?, ?, datetime('now'), datetime('now', ?))",
+                (course_id, teacher_id, title, "+%d minutes" % minutes),
+            )
+            exhibition_id = cursor.lastrowid
+            conn.commit()
+        finally:
+            conn.close()
+        return self._pvp_exhibition(exhibition_id)
+
+    def _pvp_exhibition(self, exhibition_id: int) -> dict | None:
+        conn = self.get_connection()
+        try:
+            row = conn.execute(
+                "SELECT id, course_id, teacher_id, title, starts_at, ends_at,"
+                " datetime(ends_at) > datetime('now') FROM pvp_exhibitions WHERE id = ?",
+                (exhibition_id,),
+            ).fetchone()
+        finally:
+            conn.close()
+        return self._pvp_exhibition_row(row) if row else None
+
+    @staticmethod
+    def _pvp_exhibition_row(r) -> dict:
+        return {
+            "id": r[0],
+            "course_id": r[1],
+            "teacher_id": r[2],
+            "title": r[3],
+            "starts_at": str(r[4]),
+            "ends_at": str(r[5]),
+            "open": bool(r[6]),
+        }
+
+    def get_open_pvp_exhibition(self, course_id: str) -> dict | None:
+        """Spec 007 EX (FR-081): the subject's exhibition open now, the latest; None when none is."""
+        conn = self.get_connection()
+        try:
+            row = conn.execute(
+                "SELECT id, course_id, teacher_id, title, starts_at, ends_at, 1"
+                " FROM pvp_exhibitions WHERE course_id = ?"
+                " AND datetime(starts_at) <= datetime('now')"
+                " AND datetime(ends_at) > datetime('now')"
+                " ORDER BY id DESC LIMIT 1",
+                (course_id,),
+            ).fetchone()
+        finally:
+            conn.close()
+        return self._pvp_exhibition_row(row) if row else None
+
+    def list_pvp_exhibitions(self, teacher_id: int) -> list[dict]:
+        """Spec 007 EX (FR-080): the teacher's exhibitions, the latest first."""
+        conn = self.get_connection()
+        try:
+            rows = conn.execute(
+                "SELECT id, course_id, teacher_id, title, starts_at, ends_at,"
+                " datetime(ends_at) > datetime('now') FROM pvp_exhibitions"
+                " WHERE teacher_id = ? ORDER BY id DESC LIMIT 50",
+                (teacher_id,),
+            ).fetchall()
+        finally:
+            conn.close()
+        return [self._pvp_exhibition_row(r) for r in rows]
+
+    def close_pvp_exhibition(self, exhibition_id: int, teacher_id: int) -> bool:
+        """Spec 007 EX (FR-080): ends the teacher's open exhibition now; False when it is not
+        theirs or already over."""
+        conn = self.get_connection()
+        try:
+            changed = conn.execute(
+                "UPDATE pvp_exhibitions SET ends_at = datetime('now')"
+                " WHERE id = ? AND teacher_id = ? AND datetime(ends_at) > datetime('now')",
+                (exhibition_id, teacher_id),
+            ).rowcount
+            conn.commit()
+        finally:
+            conn.close()
+        return changed == 1
 
     def list_group_students_activity(self, group_ids: list[int], days: int = 30) -> list[dict]:
         """Spec 006 OB (FR-086): the active, non-test students whose main group is one of

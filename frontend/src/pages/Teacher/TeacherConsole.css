@@ -916,3 +916,7 @@ html.light .lue-tc .tc-brand .brand-logo-dark { display: none; }
 .lue-tc .xp-report { display: flex; align-items: flex-end; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
 .lue-tc .xp-report label { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: var(--dim); }
 .lue-tc .xp-report select { min-width: 260px; }
+/* Spec 007 EX: the teacher's League exhibitions */
+.lue-tc .lx-list { list-style: none; margin: 18px 0 0; padding: 0; border-top: 1px solid var(--border); }
+.lue-tc .lx-list li { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--border); font-size: 13px; color: var(--dim); }
+.lue-tc .lx-closed { color: var(--mute); font-size: 12px; }

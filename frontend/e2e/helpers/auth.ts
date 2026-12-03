@@ -75,6 +75,10 @@ export async function mockStudentApi(page: Page) {
       json: { ...MOCK_STUDENT, approved: true, display_name: null, identification: null, display_name_locked: false },
     });
   });
+  // Spec 007 EX: the League asks whether the subject's exhibition is open — by default it is not.
+  await page.route("**/api/student/league/exhibition?*", async (route) => {
+    await route.fulfill({ json: { open: false, title: null, ends_at: null } });
+  });
   await page.route("**/api/student/map/*", async (route) => {
     await route.fulfill({ json: { course_id: "calculo", course_name: "Cálculo Diferencial", diagnostic_done: true, nodes: [] } });
   });

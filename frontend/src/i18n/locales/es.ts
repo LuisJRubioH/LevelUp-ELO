@@ -1208,6 +1208,7 @@ const es = {
       account_expired: "la cuenta venció",
       forfeit: "por abandono",
       daily_cap: "sin ELO: ya habían jugado 3 hoy",
+      exhibition: "exhibición, sin ELO",
       unknown: "sin resultado",
     },
     closeNotices: {
@@ -1220,6 +1221,7 @@ const es = {
       noRating: "Para jugar esta materia en la Liga primero haz su diagnóstico.",
       noInstitution:
         "Tu grupo aún no tiene institución registrada, y la Liga solo enfrenta a estudiantes de la misma institución. Pídele a tu docente que la solicite al administrador.",
+      noExhibition: "La exhibición de esta materia ya se cerró.",
       noItems: "Esta materia todavía no tiene preguntas para la liga.",
       secondTab: "Ya tienes la Liga abierta en otra pestaña. Ciérrala para jugar aquí.",
       tooManyMessages: "Demasiados mensajes. Vuelve a entrar a la Liga.",
@@ -1244,10 +1246,18 @@ const es = {
         "Tu ELO no cambió: aún no tienes nota en esta materia. Haz su diagnóstico para que las partidas cuenten.",
       not_applied: "Tu ELO no cambió: no pudimos guardar el resultado de esta partida.",
       daily_cap: "Tu ELO no cambió: esta partida no contaba, ya jugaron 3 partidas hoy.",
+      exhibition: "Tu ELO no cambió: fue una partida de exhibición.",
     },
     // Spec 007 FR-031 (O-M6): told in `game_start`, before the first item.
     unrated: {
       dailyCap: "Esta partida no cuenta para tu ELO: ya jugaron 3 partidas hoy",
+      exhibition: "Partida de exhibición: no cuenta para tu ELO",
+    },
+    // Spec 007 EX (FR-082): the subject's exhibition, offered beside the usual search.
+    exhibition: {
+      title: "Exhibición",
+      hint: "Juega contra estudiantes de cualquier institución. No cuenta para tu ELO.",
+      play: "Jugar la exhibición",
     },
     // Spec 007 FR-070: the League's answers on the statistics — for study, never a rating.
     stats: {

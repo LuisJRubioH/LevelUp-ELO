@@ -261,6 +261,10 @@ institución**. Entras al lobby y esperas rival.
   juegan sin que se mueva el ELO.
 - **Si se te cae la conexión, tienes 20 segundos para volver.** Si no vuelves,
   pierdes la partida. Si se van los dos, se anula sin cambios.
+- **Exhibición.** Cuando una docente abre una exhibición de tu materia (por
+  ejemplo, en la final de la olimpiada), la pantalla de la Liga la ofrece junto a
+  «Buscar rival». Ahí juegas contra estudiantes de cualquier institución, no hace
+  falta el diagnóstico y **ninguna partida cambia tu ELO**.
 
 ---
 

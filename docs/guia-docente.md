@@ -56,6 +56,13 @@ admin lo mueve. Queda **auditado** — quién, cuándo y de dónde a dónde.
 Los nombres de grupo se normalizan: no puedes tener dos que solo se diferencien
 en mayúsculas o tildes.
 
+
+**Exhibición de la Liga.** En «Grupos», el botón «Exhibición de la Liga» abre una exhibición
+de una de tus materias por el tiempo que elijas (de 10 minutos a 8 horas), por ejemplo mientras
+se califica la final de la olimpiada. Mientras esté abierta, tus estudiantes de esa materia ven
+«Jugar la exhibición» en la Liga y se enfrentan con estudiantes de cualquier institución. Ninguna
+partida de exhibición cambia el ELO. Puedes terminarla antes con «Terminar»; las partidas en
+curso acaban normalmente.
 ---
 
 ## 3 · Dashboard — leer el grupo

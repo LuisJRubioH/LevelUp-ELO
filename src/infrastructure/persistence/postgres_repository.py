@@ -1368,6 +1368,28 @@ class PostgresRepository:
         self._add_observer_accounts(cursor)
         self._add_exam_classification(cursor)
         self._add_exam_ran_out(cursor)
+        self._create_pvp_exhibitions(cursor)
+
+    def _create_pvp_exhibitions(self, cursor):
+        """Spec 007 EX (FR-080 … FR-084): a subject's League exhibition, opened by a teacher
+        until `ends_at` — while open, its queue pairs students of any institution, unrated."""
+        cursor.execute(
+            """
+            CREATE TABLE IF NOT EXISTS pvp_exhibitions (
+                id SERIAL PRIMARY KEY,
+                course_id TEXT NOT NULL,
+                teacher_id INTEGER NOT NULL,
+                title TEXT NOT NULL,
+                starts_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+                ends_at TIMESTAMP NOT NULL,
+                created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+            )
+            """
+        )
+        cursor.execute(
+            "CREATE INDEX IF NOT EXISTS idx_pvp_exhibitions_course"
+            " ON pvp_exhibitions(course_id, ends_at)"
+        )
 
     def _add_exam_ran_out(self, cursor):
         """Spec 006 AC (FR-100): whether a submission was sent by the time running out (GS), kept
@@ -9586,6 +9608,112 @@ class PostgresRepository:
             raise
         finally:
             self.put_connection(conn)
+
+    def create_pvp_exhibition(
+        self, course_id: str, teacher_id: int, title: str, minutes: int
+    ) -> dict:
+        """Spec 007 EX (FR-080): opens a subject's exhibition now, for `minutes` minutes."""
+        conn = self.get_connection()
+        try:
+            with conn.cursor(cursor_factory=RealDictCursor) as cursor:
+                cursor.execute(
+                    "INSERT INTO pvp_exhibitions (course_id, teacher_id, title, starts_at, ends_at)"
+                    " VALUES (%s, %s, %s, CURRENT_TIMESTAMP,"
+                    " CURRENT_TIMESTAMP + %s * INTERVAL '1 minute') RETURNING id",
+                    (course_id, teacher_id, title, minutes),
+                )
+                exhibition_id = cursor.fetchone()["id"]
+            conn.commit()
+        except Exception:
+            conn.rollback()
+            raise
+        finally:
+            self.put_connection(conn)
+        return self._pvp_exhibition(exhibition_id)
+
+    _EXHIBITION_COLUMNS = (
+        "id, course_id, teacher_id, title, starts_at, ends_at,"
+        " ends_at > CURRENT_TIMESTAMP AS is_open"
+    )
+
+    def _pvp_exhibition(self, exhibition_id: int) -> dict | None:
+        conn = self.get_connection()
+        try:
+            with conn.cursor(cursor_factory=RealDictCursor) as cursor:
+                cursor.execute(
+                    f"SELECT {self._EXHIBITION_COLUMNS} FROM pvp_exhibitions WHERE id = %s",
+                    (exhibition_id,),
+                )
+                row = cursor.fetchone()
+            conn.commit()
+        finally:
+            self.put_connection(conn)
+        return self._pvp_exhibition_row(row) if row else None
+
+    @staticmethod
+    def _pvp_exhibition_row(r) -> dict:
+        return {
+            "id": r["id"],
+            "course_id": r["course_id"],
+            "teacher_id": r["teacher_id"],
+            "title": r["title"],
+            "starts_at": str(r["starts_at"])[:19],
+            "ends_at": str(r["ends_at"])[:19],
+            "open": bool(r["is_open"]),
+        }
+
+    def get_open_pvp_exhibition(self, course_id: str) -> dict | None:
+        """Spec 007 EX (FR-081): the subject's exhibition open now, the latest; None when none is."""
+        conn = self.get_connection()
+        try:
+            with conn.cursor(cursor_factory=RealDictCursor) as cursor:
+                cursor.execute(
+                    f"SELECT {self._EXHIBITION_COLUMNS} FROM pvp_exhibitions"
+                    " WHERE course_id = %s AND starts_at <= CURRENT_TIMESTAMP"
+                    " AND ends_at > CURRENT_TIMESTAMP ORDER BY id DESC LIMIT 1",
+                    (course_id,),
+                )
+                row = cursor.fetchone()
+            conn.commit()
+        finally:
+            self.put_connection(conn)
+        return self._pvp_exhibition_row(row) if row else None
+
+    def list_pvp_exhibitions(self, teacher_id: int) -> list[dict]:
+        """Spec 007 EX (FR-080): the teacher's exhibitions, the latest first."""
+        conn = self.get_connection()
+        try:
+            with conn.cursor(cursor_factory=RealDictCursor) as cursor:
+                cursor.execute(
+                    f"SELECT {self._EXHIBITION_COLUMNS} FROM pvp_exhibitions"
+                    " WHERE teacher_id = %s ORDER BY id DESC LIMIT 50",
+                    (teacher_id,),
+                )
+                rows = cursor.fetchall()
+            conn.commit()
+        finally:
+            self.put_connection(conn)
+        return [self._pvp_exhibition_row(r) for r in rows]
+
+    def close_pvp_exhibition(self, exhibition_id: int, teacher_id: int) -> bool:
+        """Spec 007 EX (FR-080): ends the teacher's open exhibition now; False when it is not
+        theirs or already over."""
+        conn = self.get_connection()
+        try:
+            with conn.cursor() as cursor:
+                cursor.execute(
+                    "UPDATE pvp_exhibitions SET ends_at = CURRENT_TIMESTAMP"
+                    " WHERE id = %s AND teacher_id = %s AND ends_at > CURRENT_TIMESTAMP",
+                    (exhibition_id, teacher_id),
+                )
+                changed = cursor.rowcount
+            conn.commit()
+        except Exception:
+            conn.rollback()
+            raise
+        finally:
+            self.put_connection(conn)
+        return changed == 1
 
     def list_group_students_activity(self, group_ids: list[int], days: int = 30) -> list[dict]:
         """Spec 006 OB (FR-086): the active, non-test students whose main group is one of

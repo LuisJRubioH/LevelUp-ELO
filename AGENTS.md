@@ -383,7 +383,11 @@ Orphaned matches are closed as `abandoned` with reason `orphaned`
 5 minutes (`sweep_orphaned_matches`, survey 007 V22). Shutdown only stops the sweep; it never
 closes a match. A match whose player's account expires is closed by `pvp.abandon_matches_of` →
 `abandon_pvp_match` — no rating change, both players told why, under the same `match.finished`
-guard as the normal close, so it ends once (spec 004 FR-051, FR-052).
+guard as the normal close, so it ends once (spec 004 FR-051, FR-052). Spec 007 EX: while a teacher
+keeps a subject's exhibition open (`pvp_exhibitions`), a first frame with `"exhibition": true`
+joins its own queue (`queue_key`; 4415 with none open) — no rating nor institution needed, real
+students of any institutions meet (`may_meet(…, exhibition=True)`), test users still apart — and
+every match is unrated with reason `exhibition`, closed like `daily_cap`.
 
 ---
 
@@ -614,6 +618,8 @@ Four layers in `src/` (R2). Rationale: [`docs/arquitectura.md`](docs/arquitectur
 - `pvp/admission.py` — `entry_refusal`, `may_meet`, `institution_key`: who may enter the League (a
   rating in the subject; a real student, an institution) and who may meet whom (test users only
   with test users, real students only of one institution) (spec 007 FR-020 … FR-022).
+- `pvp/exhibition.py` — `EXHIBITION_REASON`, `queue_key`, `valid_minutes`: the exhibition's own
+  queue (spec 007 EX).
 - `selector/item_selector.py` — `AdaptiveItemSelector`: pre-filter `D ∈ [R−250, R+250]`, target
   `P ∈ [0.40, 0.75]` widened ±0.05 per step (max 10), random pick among candidates within 95 % of
   the best `P(1−P)`.
@@ -697,6 +703,7 @@ Never `pg_advisory_lock` or `pg_advisory_xact_lock` — `statement_timeout=60s` 
 | `procedure_submissions` | `storage_url` (relative), `image_data` (BYTEA fallback), `ai_proposed_score` (never moves rating), `teacher_score`, `elo_delta` (computed), `elo_applied`, `file_hash`, `contribution` (net amount applied; NULL = unknown, B7-P1), `contribution_origin`, `review_round`, `is_copy`; unique `(student_id, item_id)` when no duplicate exists |
 | `procedure_gradings`, `procedure_files`, `procedure_uploads` | block 7: every grading (unique per review round); each file's first sender; each student's uploads (unique `(student_id, file_hash)`) |
 | `pvp_matches` | `status` (active/finished/abandoned), `course_id`, applied deltas, `elo_reason_p1/p2` |
+| `pvp_exhibitions` | spec 007 EX: a subject's exhibition (`course_id`, `teacher_id`, `title`, `starts_at`, `ends_at`); open while `ends_at` is ahead |
 | `pvp_answers` | every judged League answer (`match_id`, `user_id`, `item_id`, `is_correct`, `answered_at`); read only by the statistics, the teacher's panel and the «Liga» sheet (spec 007 S), never by a rating |
 | `exam_open_questions`, `exam_open_answers`, `exam_open_grade_changes` | spec 006 AB: a template's open questions, `kind` `short` (`accepted_answers`, graded on submission with no AI, `auto_correct`) or `procedure` (`reference_solution`; a photo kept as procedures are, R9: `storage_url` or `image_data`, `file_hash`) — neither answer nor reference sent to a student; `ai_status` (`auto`/`pending`/`blank`/`proposed`/`failed`/`no_key`), `ai_levels`, `ai_feedback` the vision model's proposal; `teacher_levels` (the teacher's grade: `{"correct"}` or four levels), `verified_by`, `verified_at` and every manual grade in `exam_open_grade_changes` (who, when, before, after, reason) — AB3. Spec 006 CO: a procedure's row is created at the session's start (`ensure_open_answer_codes`; no text, `submitted_at` NULL) so its code `R-000123` exists before the photo — the code the student writes on the sheet; every read that means "an answer" filters `submitted_at IS NOT NULL`. The queue and the «Abiertas» sheet mark answers of a template sharing a `file_hash` |
 | `exam_sessions` | `global_elo_after` + `global_elo_status` (`rated`/`pending`; NULL = before spec 001, unknown) — the overall rating at submission; `active_session_id` (spec 006 IN: the session it came from, which keys its open answers; NULL before IN); `ran_out` (spec 006 AC: sent when the time ran out, GS — the records note it) |
