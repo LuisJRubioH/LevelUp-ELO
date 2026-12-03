@@ -17,7 +17,7 @@ import inspect
 import json
 import os
 
-SCHEMA_VERSION = 17  # 1: spec 002 D1; 2: SQLite idx_attempts_user_id (D3, N1); 3: spec 003 L4;
+SCHEMA_VERSION = 18  # 1: spec 002 D1; 2: SQLite idx_attempts_user_id (D3, N1); 3: spec 003 L4;
 # 4: spec 005 K3 (katia_conversations, katia_messages);
 # 5: spec 006 X2 (exam_responses.selected_option);
 # 6: spec 008 T (items.subtopic, student_course_topic_elo_archive);
@@ -33,8 +33,9 @@ SCHEMA_VERSION = 17  # 1: spec 002 D1; 2: SQLite idx_attempts_user_id (D3, N1); 
 # 14: spec 006 OB (users.observer_institution);
 # 15: spec 006 CL (exam_template_rules.quota, tie_rule, previous_template_id);
 # 16: spec 006 AC (exam_sessions.ran_out);
-# 17: spec 007 EX (pvp_exhibitions)
-MIGRATION_SOURCES_DIGEST = "e20170f1d8b77b29de16aa0128809dab337541acb3cecbe6527aa19f3ad52bcc"
+# 17: spec 007 EX (pvp_exhibitions);
+# 18: spec 008 IM (items.imported_at, items.imported_by, imported_item_images)
+MIGRATION_SOURCES_DIGEST = "7292f8d8400132e1d468b14e561a91294b8009f56f33454544b799ec849f93f6"
 
 # Every method that issues DDL, or decides whether the migration may run, on both repositories.
 _MIGRATION_METHODS = (
@@ -62,6 +63,7 @@ _MIGRATION_METHODS = (
     "_add_exam_classification",
     "_add_exam_ran_out",
     "_create_pvp_exhibitions",
+    "_add_imported_items",
 )
 
 # Spec 008 L (O-IL7): what the sync writes changed (retired_at, bank_difficulty), so every database

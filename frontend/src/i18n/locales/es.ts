@@ -17,6 +17,7 @@ const es = {
     audit: "Auditoría",
     observer: "Mi institución",
     records: "Actas",
+    items: "Preguntas inéditas",
     import: "Importar estudiantes",
   },
 

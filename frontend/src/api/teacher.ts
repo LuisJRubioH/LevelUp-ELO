@@ -873,6 +873,36 @@ export interface ItemCatalogEntry {
   tags: string[];
 }
 
+/** Spec 008 IM: one question of the committee's file, as reviewed. */
+export interface ItemImportRow {
+  index: number;
+  id?: string;
+  grade?: string;
+  topic?: string;
+  course: string | null;
+  result: "create" | "exists" | "error";
+  message: string | null;
+}
+
+export interface ItemImportResult {
+  rows: ItemImportRow[];
+  counts: { create: number; exists: number; error: number };
+  unused_images: string[];
+  stored: number | null;
+}
+
+export interface ImportedItem {
+  id: string;
+  course_id: string;
+  course: string;
+  topic: string;
+  content: string;
+  difficulty: number;
+  image_url: string | null;
+  imported_at: string;
+  retired: boolean;
+}
+
 // ── API Admin ─────────────────────────────────────────────────────────────────
 
 export const adminApi = {
@@ -994,6 +1024,21 @@ export const adminApi = {
       `/api/admin/users/${user_id}/identification`,
       { identification }
     ),
+
+  /** Spec 008 IM (FR-050 … FR-053): reviews the committee's file, or imports it with `apply`. */
+  importItems: (file: File, images: File[], apply: boolean) => {
+    const form = new FormData();
+    form.append("file", file);
+    for (const image of images) form.append("images", image);
+    form.append("apply", apply ? "true" : "false");
+    return api.postForm<ItemImportResult>("/api/admin/items/import", form);
+  },
+
+  /** Spec 008 IM (FR-055): every imported question, never its correct option. */
+  importedItems: () => api.get<{ items: ImportedItem[] }>("/api/admin/items/imported"),
+
+  setImportedItemRetired: (item_id: string, retired: boolean) =>
+    api.put<void>(`/api/admin/items/imported/${encodeURIComponent(item_id)}/retired`, { retired }),
 
   /** FR-017: removes a link made by mistake; the username and password stay. */
   unlinkIdentification: (user_id: number) =>

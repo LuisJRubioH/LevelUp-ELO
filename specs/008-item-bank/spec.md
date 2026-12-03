@@ -50,6 +50,10 @@ wrong item can be taken out of circulation without losing anyone's history.
   items (delivery R; shared with spec 006)
 - `src/application/interfaces/repositories.py` — the item read's signature (delivery R; shared)
 - `.github/workflows/ci.yml` — the «Banco de preguntas» job (shared)
+- `src/domain/bank/item_import.py` — reading the committee's file of unseen questions (delivery IM)
+- `api/routers/item_import.py` — the admin's import, the imported questions and their images
+  (delivery IM)
+- `frontend/src/pages/Admin/Items.tsx` — the admin's «Preguntas inéditas» screen (delivery IM)
 
 ## Deliveries *(this spec is delivered in steps)*
 
@@ -65,6 +69,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **L** | An item's life: `"retired": true` takes an item out of practice, exams and PvP without deleting it (D2); a difficulty edited in the bank wins over the calibrated one, an untouched one keeps it, and an audited recalibration script (D3). Additive migrations on both engines and a `SCHEMA_VERSION` bump (AGENTS § Database) | closed |
 | **R** | Items reserved for templates (2027 municipal olympiad): `"reserved": true` keeps an item out of practice, the diagnostic, standard exams, PvP, the map and the block counts, and serves it only through a teacher's template; additive `items.reserved_at` (both engines, `SCHEMA_VERSION` 10); the validator requires a boolean | closed |
 | **O** | Olympiad courses, one per grade (2027 municipal olympiad): «Olimpiada 6.°» … «Olimpiada 11.°» in the Semillero block, each in the catalogue of the semillero students of its grade; its bank the Semillero items of its grade and the Colegio courses of its MEN grade group, copied under their own ids by a generator CI checks byte for byte; its own unseen questions added from `items/source/olimpiada/` | closed |
+| **IM** | The olympiad's unseen questions imported by the admin from the committee's JSON file and images, without a change to the repository: each in the olympiad course of its grade, reserved; reviewed before anything is stored; stored in one transaction, the same file twice storing nothing; additive `items.imported_at`, `items.imported_by` and `imported_item_images` (both engines, `SCHEMA_VERSION` 18) | closed |
 
 ## Clarifications
 
@@ -125,6 +130,23 @@ request that completes a delivery marks it closed and fills all its rows.
   a copy with its own id, `OLI<g>-<source id>`, written by a generator — as EPA8's bank is (FR-012).
   A copy calibrates on its own; ratings are the olympiad course's (spec 001).
 - The lessons with the same progress as Álgebra básica are spec 003 delivery OL (spec 003 FR-066).
+
+### Session 2026-12-03 (delivery IM)
+
+- Q: Who adds the committee's roughly 800 unseen questions, if a change to the repository needs a
+  developer? → A: the admin, from the platform (user, 2026-12-03: «sigue con la importación de
+  preguntas inéditas»).
+- Q: In what format does the committee hand them? → A: a JSON file (user, 2026-12-03: «JSON»).
+- Q: How does the committee state a question's difficulty? → A: as a number on the platform's
+  scale, an integer in 400–2000, as the bank's rule says (user, 2026-12-03: «Número ELO 400–2000»;
+  FR-010).
+- Q: Can a question carry a figure? → A: yes, optional: an image file sent with the JSON and named
+  by the question (user, 2026-12-03).
+- The imported questions live only in the database, not in `items/bank/`: the bank sync never
+  touches them (it reads only the bank files' ids), the id manifest does not record them, and the
+  orphan repair (FR-034) leaves them alone. An imported question's id comes from its grade,
+  statement and options (`OLI<g>-IN-<hash>`), so it cannot collide with a generated copy
+  (`OLI<g>-<source id>`) nor change course (FR-011's meaning).
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -254,6 +276,28 @@ lists, enrols in and practises «Olimpiada 8.°», and the generator's `--check`
 3. **US7-AS3** — **Given** the committed olympiad banks, **When** CI runs the generator's
    `--check`, **Then** it passes, and a bank edited by hand fails it.
 
+### User Story 8 - The committee's questions without a developer (Priority: P1) — IM
+
+**Why this priority**: the olympiad's committee writes about 800 unseen questions; each round of
+corrections cannot wait for a change to the repository and a deploy.
+
+**Independent Test**: both engines take an admin's import of a JSON file and an image: the review
+stores nothing, the import stores each question reserved in its grade's olympiad course, a
+template's catalogue lists it and practice does not.
+
+**Acceptance Scenarios**:
+
+1. **US8-AS1** — **Given** the committee's file with an image, **When** the admin reviews it,
+   **Then** each question shows its course and nothing is stored; **When** the admin imports it,
+   **Then** each new question is stored reserved in the olympiad course of its grade with its image,
+   a teacher building a template sees it, and practice never; the same file again stores nothing.
+2. **US8-AS2** — **Given** a file with a question in error (a correct option not among the options,
+   an image that cannot be read), **When** the admin reviews it, **Then** the question is named
+   with its reason, and the import stores nothing until the file has no error.
+3. **US8-AS3** — **Given** an imported question with a mistake, **When** the admin retires it,
+   **Then** no new template nor attempt serves it and its history stays; the admin can serve it
+   again.
+
 ### Edge Cases
 
 - **An exam already started with an item retired since**: the item is graded as it was served;
@@ -295,7 +339,8 @@ lists, enrols in and practises «Olimpiada 8.°», and the generator's `--check`
   raw probability when no model exists.
 - **FR-007** [AS-IS]: The repositories shall offer no item loader or item-difficulty update besides
   the bank sync, the answer transaction and the audited recalibration (FR-032; amended by
-  delivery L).
+  delivery L), and the admin's import of unseen questions, which only inserts new ones (FR-053;
+  amended by delivery IM).
 
 **Topics and subtopics (T)**
 
@@ -374,6 +419,32 @@ lists, enrols in and practises «Olimpiada 8.°», and the generator's `--check`
   whose `--check` CI runs and which fails on any byte of difference; an id the manifest binds to an
   olympiad course and the composition no longer yields shall stay in its bank, retired (FR-011).
 
+**Unseen questions imported by the admin (IM)**
+
+- **FR-050** [CHANGE]: The system shall let the admin import a JSON file — a list of questions, or
+  an object whose `items` is that list — with the image files it names; each question shall go to
+  the olympiad course of its grade (FR-037), reserved (FR-035), with its topic, optional subtopic,
+  statement, options, correct option and difficulty, under an id derived from its grade, statement
+  and options.
+- **FR-051** [CHANGE]: The system shall refuse a question whose grade is not 6–11, whose topic or
+  statement is missing, which has fewer than 2 or more than 6 options or a repeated one, whose
+  correct option is not one of its options verbatim, whose difficulty is not an integer in
+  400–2000 (FR-010), whose subtopic is not text, or whose image is not a PNG, JPG, WebP or GIF
+  that was sent and can be read — naming the question by its position and the reason.
+- **FR-052** [CHANGE]: The review shall store nothing and shall answer, per question, whether it is
+  new, already imported (its id is stored) or in error, with the counts and the images no question
+  names; a question repeated in the file shall be an error after its first occurrence.
+- **FR-053** [CHANGE]: When the admin imports a file with no error, the system shall store its new
+  questions in one transaction, recording when and by which admin, and shall answer how many were
+  stored; with any error it shall store nothing; a question already stored shall be left as it is.
+- **FR-054** [CHANGE]: An imported question's image shall be stored in the database as WebP, at
+  most 1600 px on its longer side (constitution D6), under a token derived from its content, and
+  served by that token to anyone who has it, like the bank's images.
+- **FR-055** [CHANGE]: The admin shall list the imported questions — course, topic, statement,
+  difficulty, image, whether retired — never their correct option, and shall retire one or serve it
+  again (FR-030's meaning); a bank item cannot be retired this way, and the orphan repair (FR-034)
+  shall not retire an imported question.
+
 ### Key Entities
 
 - **Bank item**: one entry of `items/bank/**.json`; its course is its file name.
@@ -385,6 +456,8 @@ lists, enrols in and practises «Olimpiada 8.°», and the generator's `--check`
   (R).
 - **Olympiad course**: «Olimpiada <g>.°», one per grade, whose bank is generated from the Semillero
   bank of its grade, the Colegio courses of its grade group and its own unseen questions (O).
+- **Imported question**: an unseen question the admin imported (IM): reserved, in its grade's
+  olympiad course, kept in the database only, with who imported it and when.
 - **Subtopic**: the fine label of an item, for study reports only (T).
 - **Difficulty change record**: one row per recalibration change — item, previous and new
   difficulty, source, time (L).
@@ -429,7 +502,10 @@ Decided by the owner on 2026-10-20 (second round); see § Clarifications.
 - `items/source/` and the textbook extraction, except the EPA8 generator check (survey § 8).
 - V1 beyond keeping it working until it is retired (roadmap F-10).
 - Writing the olympiad's unseen questions and choosing which items enter a test (the olympiad's
-  question committee, adjustment 8); O only gives them a place and serves them.
+  question committee, adjustment 8); O gives them a place, IM lets the admin load them, and both
+  only serve them.
+- Editing an imported question in place (IM): a correction is retired and imported again, so the
+  question students saw keeps its text in their history.
 
 ## Traceability *(mandatory)*
 
@@ -451,6 +527,9 @@ closes their delivery.
 | US7-AS1 | O | `tests/integration/test_spec008_o_olympiad.py::test_spec008_o_a_semillero_student_of_the_grade_finds_and_practises_it`<br>`tests/unit/scripts/test_build_olympiad_bank.py::test_spec008_o_each_bank_is_its_grades_sources_copied` |
 | US7-AS2 | O | `tests/integration/test_spec008_o_olympiad.py::test_spec008_o_an_olympiad_answer_moves_the_olympiad_rating_only` |
 | US7-AS3 | O | `tests/unit/scripts/test_build_olympiad_bank.py::test_spec008_o_the_committed_olympiad_banks_pass_the_check`<br>`tests/unit/scripts/test_build_olympiad_bank.py::test_spec008_o_a_hand_edited_olympiad_bank_fails_the_check` |
+| US8-AS1 | IM | `tests/integration/test_spec008_im_import.py::test_spec008_im_review_then_import_reserved` |
+| US8-AS2 | IM | `tests/integration/test_spec008_im_import.py::test_spec008_im_errors_stop_the_import`<br>`frontend/e2e/spec008-im-items.spec.ts › el administrador revisa el archivo, corrige el error, importa y retira una pregunta` |
+| US8-AS3 | IM | `tests/integration/test_spec008_im_import.py::test_spec008_im_list_and_retire` |
 | US2-AS1 | V | `tests/unit/scripts/test_validate_bank.py::test_spec008_v_a_difficulty_outside_400_2000_or_not_an_integer_fails`<br>`tests/unit/scripts/test_validate_bank.py::test_spec008_v_an_integer_difficulty_in_400_2000_passes` |
 | US2-AS2 | V | `tests/unit/scripts/test_validate_bank.py::test_spec008_v_an_id_whose_course_changed_fails_naming_both_values`<br>`tests/unit/scripts/test_validate_bank.py::test_spec008_v_an_id_whose_topic_changed_fails_naming_both_values`<br>`tests/unit/scripts/test_validate_bank.py::test_spec008_v_a_new_id_fails_until_the_script_adds_it`<br>`tests/unit/scripts/test_id_manifest.py::test_spec008_v_the_script_only_appends` |
 | US2-AS3 | V | `tests/unit/scripts/test_build_epa8_bank.py::test_spec008_v_a_hand_edited_epa8_bank_fails_the_check`<br>`tests/unit/scripts/test_build_epa8_bank.py::test_spec008_v_the_committed_epa8_bank_passes_the_check` |
@@ -484,4 +563,10 @@ closes their delivery.
 | FR-037 | O | `tests/unit/domain/test_spec008_o_olympiad.py::test_spec008_o_one_course_per_grade_in_the_semillero_block`<br>`tests/unit/domain/test_spec008_o_olympiad.py::test_spec008_o_only_a_semillero_student_of_the_grade_has_it`<br>`tests/integration/test_spec008_o_olympiad.py::test_spec008_o_the_sync_creates_one_course_per_grade`<br>`tests/integration/test_spec008_o_olympiad.py::test_spec008_o_a_semillero_student_of_the_grade_finds_and_practises_it` |
 | FR-038 | O | `tests/unit/domain/test_spec008_o_olympiad.py::test_spec008_o_each_grade_takes_its_semillero_and_its_colegio_group`<br>`tests/unit/domain/test_spec008_o_olympiad.py::test_spec008_o_a_copy_keeps_the_source_under_its_own_id`<br>`tests/unit/domain/test_spec008_o_olympiad.py::test_spec008_o_reserved_sources_stay_out_and_retired_ones_stay_retired`<br>`tests/unit/domain/test_spec008_o_olympiad.py::test_spec008_o_own_items_are_added_as_written`<br>`tests/unit/scripts/test_build_olympiad_bank.py::test_spec008_o_each_bank_is_its_grades_sources_copied`<br>`tests/integration/test_spec008_o_olympiad.py::test_spec008_o_an_olympiad_answer_moves_the_olympiad_rating_only` |
 | FR-039 | O | `tests/unit/scripts/test_build_olympiad_bank.py::test_spec008_o_the_committed_olympiad_banks_pass_the_check`<br>`tests/unit/scripts/test_build_olympiad_bank.py::test_spec008_o_a_hand_edited_olympiad_bank_fails_the_check`<br>`tests/unit/domain/test_spec008_o_olympiad.py::test_spec008_o_a_published_id_never_leaves_the_bank` |
+| FR-050 | IM | `tests/unit/domain/test_spec008_im_import.py::test_spec008_im_a_valid_question_goes_to_its_grades_olympiad_course_reserved`<br>`tests/unit/domain/test_spec008_im_import.py::test_spec008_im_the_files_shape`<br>`tests/integration/test_spec008_im_import.py::test_spec008_im_review_then_import_reserved` |
+| FR-051 | IM | `tests/unit/domain/test_spec008_im_import.py::test_spec008_im_what_a_question_needs`<br>`tests/integration/test_spec008_im_import.py::test_spec008_im_errors_stop_the_import` |
+| FR-052 | IM | `tests/unit/domain/test_spec008_im_import.py::test_spec008_im_a_repeated_or_known_question`<br>`tests/integration/test_spec008_im_import.py::test_spec008_im_review_then_import_reserved` |
+| FR-053 | IM | `tests/integration/test_spec008_im_import.py::test_spec008_im_review_then_import_reserved`<br>`tests/integration/test_spec008_im_import.py::test_spec008_im_errors_stop_the_import` |
+| FR-054 | IM | `tests/integration/test_spec008_im_import.py::test_spec008_im_review_then_import_reserved` |
+| FR-055 | IM | `tests/integration/test_spec008_im_import.py::test_spec008_im_list_and_retire`<br>`frontend/e2e/spec008-im-items.spec.ts › el administrador revisa el archivo, corrige el error, importa y retira una pregunta` |
 | FR-033 | L | `tests/unit/scripts/test_validate_bank.py::test_spec008_l_an_unretired_item_keeps_its_manifest_binding`<br>`tests/integration/test_spec008_l_item_life.py::test_spec008_l_removing_the_mark_serves_it_again` |

@@ -107,6 +107,9 @@ const AdminAudit = lazy(() =>
 const AdminRecords = lazy(() =>
   import("./pages/Admin/Records").then((m) => ({ default: m.AdminRecords }))
 );
+const AdminItems = lazy(() =>
+  import("./pages/Admin/Items").then((m) => ({ default: m.AdminItems }))
+);
 const AdminImport = lazy(() =>
   import("./pages/Admin/Import").then((m) => ({ default: m.AdminImport }))
 );
@@ -345,6 +348,11 @@ export default function App() {
               <Route
                 path="/admin/records"
                 element={<AdminRoute><AdminRecords /></AdminRoute>}
+              />
+              {/* Spec 008 IM: the olympiad's unseen questions. */}
+              <Route
+                path="/admin/items"
+                element={<AdminRoute><AdminItems /></AdminRoute>}
               />
               <Route
                 path="/admin/import"

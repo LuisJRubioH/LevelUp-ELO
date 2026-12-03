@@ -1216,6 +1216,25 @@ class SQLiteRepository:
         self._add_exam_classification(cursor)
         self._add_exam_ran_out(cursor)
         self._create_pvp_exhibitions(cursor)
+        self._add_imported_items(cursor)
+
+    def _add_imported_items(self, cursor):
+        """Spec 008 IM (FR-050 … FR-055): the unseen questions the admin imports — `imported_at` and
+        `imported_by` on the item (NULL for every bank item: the orphan sweep leaves the imported
+        ones alone) — and their images, served by an unguessable token."""
+        self._add_column_if_not_exists(cursor, "items", "imported_at", "TIMESTAMP")
+        self._add_column_if_not_exists(cursor, "items", "imported_by", "INTEGER")
+        cursor.execute(
+            """
+            CREATE TABLE IF NOT EXISTS imported_item_images (
+                token TEXT PRIMARY KEY,
+                item_id TEXT NOT NULL,
+                content_type TEXT NOT NULL,
+                data BLOB NOT NULL,
+                created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+            )
+            """
+        )
 
     def _create_pvp_exhibitions(self, cursor):
         """Spec 007 EX (FR-080 … FR-084): a subject's League exhibition, opened by a teacher
@@ -5901,6 +5920,131 @@ class SQLiteRepository:
             conn.close()
         return {"applied": applied, "skipped_moved": skipped}
 
+    def existing_item_ids(self, ids: list[str]) -> set[str]:
+        """Spec 008 IM (FR-052): which of `ids` the database already holds."""
+        if not ids:
+            return set()
+        conn = self.get_connection()
+        try:
+            found = set()
+            for start in range(0, len(ids), 500):
+                chunk = ids[start : start + 500]
+                marks = ", ".join("?" for _ in chunk)
+                found.update(
+                    r[0]
+                    for r in conn.execute(
+                        f"SELECT id FROM items WHERE id IN ({marks})", tuple(chunk)
+                    ).fetchall()
+                )
+        finally:
+            conn.close()
+        return found
+
+    def import_reserved_items(self, admin_id: int, items: list[dict], images: dict) -> int:
+        """Spec 008 IM (FR-053): stores the admin's unseen questions in one transaction —
+        reserved for templates, in their olympiad course, marked as imported and by whom — each
+        image once under its token (`images`: file name → (token, content type, bytes)). An id
+        already present is left as it is. Returns how many were stored."""
+        conn = self.get_connection()
+        cursor = conn.cursor()
+        stored = 0
+        try:
+            cursor.execute("BEGIN IMMEDIATE")
+            saved_images = set()
+            for item in items:
+                image = item.get("image")
+                image_url = None
+                if image:
+                    token, content_type, data = images[image]
+                    image_url = f"api/item-images/{token}"
+                    if token not in saved_images:
+                        cursor.execute(
+                            "INSERT OR IGNORE INTO imported_item_images"
+                            " (token, item_id, content_type, data) VALUES (?, ?, ?, ?)",
+                            (token, item["id"], content_type, data),
+                        )
+                        saved_images.add(token)
+                cursor.execute(
+                    "INSERT OR IGNORE INTO items (id, topic, content, options, correct_option,"
+                    " difficulty, rating_deviation, course_id, image_url, tags, block, subtopic,"
+                    " bank_difficulty, reserved_at, imported_at, imported_by)"
+                    " VALUES (?, ?, ?, ?, ?, ?, 350.0, ?, ?, '[]', '', ?, ?, CURRENT_TIMESTAMP,"
+                    " CURRENT_TIMESTAMP, ?)",
+                    (
+                        item["id"],
+                        item["topic"],
+                        item["content"],
+                        json.dumps(item["options"]),
+                        item["correct_option"],
+                        item["difficulty"],
+                        item["course_id"],
+                        image_url,
+                        item.get("subtopic"),
+                        item["difficulty"],
+                        admin_id,
+                    ),
+                )
+                stored += cursor.rowcount
+            cursor.execute("COMMIT")
+        except Exception:
+            cursor.execute("ROLLBACK")
+            raise
+        finally:
+            conn.close()
+        return stored
+
+    def get_imported_item_image(self, token: str) -> dict | None:
+        """Spec 008 IM (FR-054): an imported question's image by its token."""
+        conn = self.get_connection()
+        try:
+            row = conn.execute(
+                "SELECT content_type, data FROM imported_item_images WHERE token = ?", (token,)
+            ).fetchone()
+        finally:
+            conn.close()
+        return {"content_type": row[0], "data": bytes(row[1])} if row else None
+
+    def list_imported_items(self) -> list[dict]:
+        """Spec 008 IM (FR-055): every imported question, the latest first, with whether it is
+        retired — never the correct option."""
+        conn = self.get_connection()
+        try:
+            rows = conn.execute(
+                "SELECT id, course_id, topic, content, difficulty, image_url, imported_at,"
+                " retired_at FROM items WHERE imported_at IS NOT NULL"
+                " ORDER BY imported_at DESC, course_id, id"
+            ).fetchall()
+        finally:
+            conn.close()
+        return [
+            {
+                "id": r[0],
+                "course_id": r[1],
+                "topic": r[2],
+                "content": r[3],
+                "difficulty": r[4],
+                "image_url": r[5],
+                "imported_at": str(r[6])[:19],
+                "retired": r[7] is not None,
+            }
+            for r in rows
+        ]
+
+    def set_imported_item_retired(self, item_id: str, retired: bool) -> bool:
+        """Spec 008 IM (FR-055): retires an imported question, or serves it again (FR-030's
+        meaning). False when `item_id` is not an imported question."""
+        conn = self.get_connection()
+        try:
+            cursor = conn.execute(
+                "UPDATE items SET retired_at = CASE WHEN ? THEN COALESCE(retired_at,"
+                " CURRENT_TIMESTAMP) END WHERE id = ? AND imported_at IS NOT NULL",
+                (1 if retired else 0, item_id),
+            )
+            conn.commit()
+            return cursor.rowcount > 0
+        finally:
+            conn.close()
+
     def retire_orphan_items(self, apply: bool = False) -> int:
         """Spec 008 FR-034 (O-IL4): the items in circulation that no bank file carries (an
         older bank's ids, e.g. `albS*`). Counts them; with `apply`, stamps their `retired_at`.
@@ -5910,7 +6054,10 @@ class SQLiteRepository:
             raise RuntimeError(f"no bank items in {self.BANK_DIR}: nothing to compare with")
         conn = self.get_connection()
         try:
-            rows = conn.execute("SELECT id FROM items WHERE retired_at IS NULL").fetchall()
+            # Spec 008 IM: an imported question is in no bank file by design.
+            rows = conn.execute(
+                "SELECT id FROM items WHERE retired_at IS NULL AND imported_at IS NULL"
+            ).fetchall()
             orphans = sorted(r[0] for r in rows if r[0] not in bank_ids)
             if apply and orphans:
                 conn.executemany(

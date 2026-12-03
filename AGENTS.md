@@ -700,7 +700,8 @@ Never `pg_advisory_lock` or `pg_advisory_xact_lock` — `statement_timeout=60s` 
 | `student_course_topic_elo_archive` | spec 008 T: fine-topic ratings merged into their coarse topic by `scripts/repairs/merge_fine_topic_ratings.py` (rule A), with `merged_into` |
 | `groups` | unique `(teacher_id, name_normalized)`, `invite_code`, `institution` and `grade` (spec 009 N26 (a): what the import pairs a file's institution and grade with; NULL when not set) |
 | `group_invitations` | single-use invitations (spec 001 delivery INV): `token` UNIQUE (10 chars, stored without the hyphen), `group_id`, `created_by`, `expires_at`, `used_by`/`used_at`, `revoked_at`. V2 no longer reads `groups.invite_code` (only frozen V1 does) |
-| `items` | `difficulty`, `rating_deviation`, `image_url`, `tags` (JSON array), `subtopic`, `retired_at` (spec 008 L: NULL = in circulation; never deleted), `bank_difficulty` (the bank value last synced; NULL until the first sync after L), `reserved_at` (spec 008 R: NOT NULL = served only through a teacher's template) |
+| `items` | `difficulty`, `rating_deviation`, `image_url`, `tags` (JSON array), `subtopic`, `retired_at` (spec 008 L: NULL = in circulation; never deleted), `bank_difficulty` (the bank value last synced; NULL until the first sync after L), `reserved_at` (spec 008 R: NOT NULL = served only through a teacher's template), `imported_at` and `imported_by` (spec 008 IM: NOT NULL = an unseen question the admin imported, in no bank file) |
+| `imported_item_images` | spec 008 IM: an imported question's image — `token` (32 hex of the WebP's SHA-256), `item_id`, `content_type`, `data` (WebP, ≤ 1600 px); served at `/api/item-images/<token>` |
 | `item_difficulty_changes` | spec 008 L: every difficulty change that is not an answer — `item_id`, `previous_difficulty`, `new_difficulty`, `source` (`sync`/`bank`/`dstar`), `detail`, `changed_at` |
 | `attempts` | `elo_before`, `elo_after`, `elo_valid`, `prob_failure`, `expected_score`, `time_taken`, `request_id` |
 | `procedure_submissions` | `storage_url` (relative), `image_data` (BYTEA fallback), `ai_proposed_score` (never moves rating), `teacher_score`, `elo_delta` (computed), `elo_applied`, `file_hash`, `contribution` (net amount applied; NULL = unknown, B7-P1), `contribution_origin`, `review_round`, `is_copy`; unique `(student_id, item_id)` when no duplicate exists |
@@ -786,6 +787,16 @@ OL, `lesson_course`).
   `items.reserved_at`; `get_items_from_db(..., include_reserved=True)` is asked only by the
   template paths (`api/routers/teacher.py`, `_items_from_template`). Remove the mark to serve it
   everywhere. A reserved item does not count for the small-topic warning.
+- **Importing** (spec 008 IM, FR-050 … FR-055): the olympiad committee's unseen questions reach
+  the database without a commit — the admin's «Preguntas inéditas» (`/admin/items`,
+  `api/routers/item_import.py`) takes a JSON file and its images (format:
+  [`docs/preguntas-ineditas.md`](docs/preguntas-ineditas.md)), reviews it, and imports only a file
+  with no error, in one transaction. Each question goes to `olimpiada_<g>` reserved, with id
+  `OLI<g>-IN-<hash of grade, statement, options>` (the same file twice stores nothing) and
+  `items.imported_at`; its image is WebP in `imported_item_images`. Imported questions are in no
+  bank file and no manifest: the sync never touches them and `retire_orphan_items` skips them. A
+  wrong one is retired from the screen and imported corrected — never edited in place. The import
+  inserts a difficulty; it never changes one.
 - **Difficulty** (FR-031): a bank value edited since the last sync (`bank_difficulty`) wins over
   the calibrated one and is recorded in `item_difficulty_changes` (source `sync`); an untouched
   value keeps the calibration; the item's RD is never touched. Item-difficulty writers: the answer
@@ -898,7 +909,9 @@ fails or does not answer in time is a 502/503 with a fixed message — never exc
   per institution × grade with the grade's olympiad course, previewed first and skipping pairs that
   already have a group (spec 009 GB, `POST /api/admin/teachers/{id}/groups/batch`) · downloads
   each test's record with the students' identifications (spec 006 AC, «Actas»; the teacher's
-  record, from the classification, carries display names only).
+  record, from the classification, carries display names only) · imports the olympiad committee's unseen
+  questions from a JSON file and its images, and retires a wrong one (spec 008 IM, «Preguntas
+  inéditas»).
 
 ## Test users (local seed data)
 
