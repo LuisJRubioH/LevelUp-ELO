@@ -110,7 +110,11 @@ export function ClassificationDrawer({
                     {block.institution} · {block.level ?? "?"}.°
                   </h3>
                   <span className={block.closed ? "cl-state closed" : "cl-state open"}>
-                    {block.closed ? "Cerrada" : "Provisional: hay procedimientos por calificar"}
+                    {block.closed
+                      ? "Cerrada"
+                      : block.rows.some((r) => r.paper_waiting)
+                        ? "Provisional: hay hojas en papel por digitar"
+                        : "Provisional: hay procedimientos por calificar"}
                   </span>
                 </header>
                 {block.unresolved && (
@@ -132,7 +136,11 @@ export function ClassificationDrawer({
                     {block.rows.map((row) => (
                       <tr key={row.user_id} className={`cl-${row.status}`}>
                         <td>{row.rank ?? "—"}</td>
-                        <td>{row.name}</td>
+                        <td>
+                          {row.name}
+                          {row.paper && <span className="cl-paper"> · papel</span>}
+                          {row.paper_waiting && <span className="cl-paper"> · hoja por digitar</span>}
+                        </td>
                         <td>
                           {score(row.grade)}
                           {row.pending ? " (pendiente)" : ""}

@@ -11,6 +11,7 @@ import { MathText } from "../../components/Math/MathContent";
 import { OpenAnswersDrawer } from "./OpenAnswersDrawer";
 import { ClassificationDrawer } from "./ClassificationDrawer";
 import { OrganizersDialog } from "./OrganizersDialog";
+import { PaperDrawer } from "./PaperDrawer";
 import { useAuthStore } from "../../stores/authStore";
 import {
   teacherApi,
@@ -260,6 +261,8 @@ export function TeacherExams() {
   const [boardIds, setBoardIds] = useState<number[]>([]);
   // Spec 006 OR: the template whose co-organisers its author is choosing.
   const [organizersFor, setOrganizersFor] = useState<ExamTemplate | null>(null);
+  // Spec 006 PA: the final's sheets on paper, an extraordinary plan.
+  const [paperFor, setPaperFor] = useState<ExamTemplate | null>(null);
   const myId = useAuthStore((s) => s.user?.user_id);
 
   useEffect(() => {
@@ -665,6 +668,11 @@ export function TeacherExams() {
                     {(tpl.open_questions?.length ?? 0) > 0 && (
                       <button className="ex-act results" onClick={() => setReviewFor(tpl)}>
                         Revisar abiertas
+                      </button>
+                    )}
+                    {!tpl.practice && (
+                      <button className="ex-act results" onClick={() => setPaperFor(tpl)}>
+                        Hojas en papel
                       </button>
                     )}
                     {tpl.role === "organizer" ? (
@@ -1106,6 +1114,7 @@ export function TeacherExams() {
           onClose={() => setOrganizersFor(null)}
         />
       )}
+      {paperFor && <PaperDrawer template={paperFor} onClose={() => setPaperFor(null)} />}
     </>
   );
 }

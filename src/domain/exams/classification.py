@@ -11,8 +11,9 @@ and grade compete among themselves, on the grade of the attempt that counts (FR-
   then by the score on the items of the highest difficulty level, then by the grade of the previous
   phase; students still equal at the cut are an unresolved tie the organisers decide.
 
-A block is closed only when no grade in it is pending (a procedure the teacher has not decided);
-until then it is provisional. A practice test is never classified. Pure: no I/O.
+A block is closed only when no grade in it is pending (a procedure the teacher has not decided,
+or — spec 006 PA — a sheet on paper not captured yet, whose student has no grade so far); until
+then it is provisional. A practice test is never classified. Pure: no I/O.
 """
 
 from __future__ import annotations
@@ -85,7 +86,7 @@ def classify_block(entries: list[dict], quota: int, tie_rule: str) -> dict:
         rows.append({**entry, "rank": None, "status": ABSENT})
     return {
         "rows": rows,
-        "closed": not any(e.get("pending") for e in taken),
+        "closed": not any(e.get("pending") for e in entries),
         "unresolved": unresolved,
     }
 

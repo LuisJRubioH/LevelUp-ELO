@@ -81,6 +81,10 @@ def template_classification(repo, template: dict, institution: str | None = None
         answers_by_session.setdefault(r["session_id"], []).append(
             (r["item_id"], bool(r["is_correct"]))
         )
+    corrections: dict = {}  # spec 006 PA (FR-122): typing corrections per captured sheet
+    for entry in repo.list_paper_captures(template["id"]):
+        if entry["kind"] == "correction":
+            corrections[entry["session_id"]] = corrections.get(entry["session_id"], 0) + 1
     entries = []
     for student in students:
         group = groups[student["group_id"]]
@@ -100,11 +104,20 @@ def template_classification(repo, template: dict, institution: str | None = None
             # Spec 006 AC (FR-100): what the record marks on the attempt that counts.
             "ran_out": False,
             "manual": 0,
+            # Spec 006 PA (FR-119, FR-122): a sheet on paper waiting for its capture keeps the
+            # block provisional; a captured one is marked, with its typing corrections.
+            "paper": False,
+            "paper_waiting": student["user_id"] in state["paper_waiting"],
+            "paper_corrections": 0,
         }
+        if entry["paper_waiting"]:
+            entry["pending"] = True
         if counted:
             entry["grade"] = counted["grade"]
-            entry["pending"] = bool(counted["pending"])
+            entry["pending"] = entry["pending"] or bool(counted["pending"])
             entry["ran_out"] = bool(counted.get("ran_out"))
+            entry["paper"] = bool(counted.get("paper"))
+            entry["paper_corrections"] = corrections.get(counted["attempt_id"], 0)
             entry["manual"] = sum(
                 1 for a in state["by_session"].get(counted["attempt_id"], []) if a["manual"]
             )

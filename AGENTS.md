@@ -48,6 +48,11 @@ the development copy `Ori-G-A/Oulad_redesing` through the checklist in
 host settings come before the merge. `render.yaml` and `frontend/vercel.json` describe the hosting;
 the Render dashboard holds the settings the running service actually uses.
 
+**Load rehearsal** (spec 006 LT): `python scripts/load_test_exam.py local --students 300` runs it
+on a server and database of its own; `prepare` / `run` take a rehearsal deployment's URL and its
+name in `--confirm`. It talks only HTTP, invents every account and refuses production
+(`levelup-elo.onrender.com`, any `*.vercel.app`). Details: `docs/arquitectura.md` § Capacidad.
+
 ### Verify before saying "done"
 
 Bash / Git Bash / CI:
@@ -651,6 +656,8 @@ attempts and the one that counts, shared by the teacher's results and the observ
 `institution_report.py` and `pdf_render.py` (IF), `final_board.py` (TB: `/api/teacher/board/live`
 and `/awards`, projected at `/teacher/board?templates=…` — codes only until every grade is
 decided),
+`routers/paper_sheets.py` (spec 006 PA: the final's sheets on paper — prepared, printed at
+`/teacher/paper-print`, captured and corrected by the author or a co-organiser),
 `websocket/{pvp,notifications}.py`.
 
 **`frontend/src/`** — `api/client.ts` (HTTP client), `stores/` (Zustand), `pages/Student/`,
@@ -710,9 +717,10 @@ Never `pg_advisory_lock` or `pg_advisory_xact_lock` — `statement_timeout=60s` 
 | `pvp_exhibitions` | spec 007 EX: a subject's exhibition (`course_id`, `teacher_id`, `title`, `starts_at`, `ends_at`); open while `ends_at` is ahead |
 | `pvp_answers` | every judged League answer (`match_id`, `user_id`, `item_id`, `is_correct`, `answered_at`); read only by the statistics, the teacher's panel and the «Liga» sheet (spec 007 S), never by a rating |
 | `exam_open_questions`, `exam_open_answers`, `exam_open_grade_changes` | spec 006 AB: a template's open questions, `kind` `short` (`accepted_answers`, graded on submission with no AI, `auto_correct`) or `procedure` (`reference_solution`; a photo kept as procedures are, R9: `storage_url` or `image_data`, `file_hash`) — neither answer nor reference sent to a student; `ai_status` (`auto`/`pending`/`blank`/`proposed`/`failed`/`no_key`), `ai_levels`, `ai_feedback` the vision model's proposal; `teacher_levels` (the teacher's grade: `{"correct"}` or four levels), `verified_by`, `verified_at` and every manual grade in `exam_open_grade_changes` (who, when, before, after, reason) — AB3. Spec 006 CO: a procedure's row is created at the session's start (`ensure_open_answer_codes`; no text, `submitted_at` NULL) so its code `R-000123` exists before the photo — the code the student writes on the sheet; every read that means "an answer" filters `submitted_at IS NOT NULL`. The queue and the «Abiertas» sheet mark answers of a template sharing a `file_hash` |
-| `exam_sessions` | `global_elo_after` + `global_elo_status` (`rated`/`pending`; NULL = before spec 001, unknown) — the overall rating at submission; `active_session_id` (spec 006 IN: the session it came from, which keys its open answers; NULL before IN); `ran_out` (spec 006 AC: sent when the time ran out, GS — the records note it) |
+| `exam_sessions` | `global_elo_after` + `global_elo_status` (`rated`/`pending`; NULL = before spec 001, unknown) — the overall rating at submission; `active_session_id` (spec 006 IN: the session it came from, which keys its open answers; NULL before IN); `ran_out` (spec 006 AC: sent when the time ran out, GS — the records note it); `paper` (spec 006 PA: captured from a sheet on paper) |
 | `exam_template_rules` | spec 006 IN: PK `template_id`, `max_attempts` (default 1, 0 = unlimited), `practice` (a «simulacro», never counted by a classification), `open_weight` (0–100 % of an attempt's grade), `draw_count` (spec 006 SO: N > 0 makes the template a bank — each attempt takes N items, one per difficulty band, and one open question of each kind, the unseen first, `src/domain/exams/draw.py`; the session keeps its draw in `active_exam_sessions.open_question_ids`, NULL = all); `quota`, `tie_rule` (`all`/`break`), `previous_template_id` (spec 006 CL: the classification per institution and grade, `src/domain/exams/classification.py` + `api/classification.py`, `GET /api/teacher/exam-templates/{id}/classification`; a template naming a previous phase is listed and started only by its qualifiers in a closed block — `admitted_to`). No row = the defaults. An attempt = a submission or a session run out unsubmitted — since spec 006 GS graded from its saved answers and recorded as a submission marked `ran_out` (`api/exam_submission.py::finish_ran_out_sessions`: a sweep every minute and before every read that shows attempts); with several, the best grade counts (`src/domain/exams/attempts.py`) |
 | `exam_template_organizers` | spec 006 OR: PK `(template_id, teacher_id)`, `added_by`, `added_at` — a template's co-organisers, chosen by its author among approved, active, non-observer teachers. They grade its open answers and read its results, classification, record and board (`_ensure_sees_template` in `api/routers/teacher.py`); editing, assigning, duplicating, archiving and choosing co-organisers stay the author's (`_ensure_owns_template`) |
+| `exam_paper_captures` | spec 006 PA: every capture and correction of a sheet on paper — `session_id`, `template_id`, `user_id`, `captured_by`, `kind` (`capture`/`correction`), `reason` (a correction's, 5–500), `before_json`, `after_json`, `created_at`. A sheet is the attempt's `active_exam_sessions` row with `paper_by`/`paper_at` set and `expires_at` a year ahead: while it waits it blocks the test online (409), is never swept by GS nor counted as an attempt, and keeps the classification provisional; its capture is graded as a submission (`complete_active_exam_session(…, paper_capture=)`) |
 | `exam_saved_answers`, `exam_saved_open_texts` | spec 006 GU: each answer as the student marks it — PK `(session_id, item_id)` with `selected_option`; PK `(session_id, question_id)` with `answer_text` (short questions); `saved_at`. Written by `PUT /api/student/exam/saved-answer` and `/saved-open-answer` (own running session only), returned on a resume; the submission still grades from what it carries |
 | `lesson_interactions` | the current answer per (student, course, node, interaction): the completion rule reads it (spec 003 L3) |
 | `lesson_answers` | every answer in order, append-only (spec 003 L4, FR-040): `is_expected`, `misconception_tag`; the teacher reads it without `selected_option` (N11) |

@@ -623,6 +623,43 @@ export const teacherApi = {
   removeOrganizer: (id: number, teacher_id: number) =>
     api.delete<void>(`/api/teacher/exam-templates/${id}/organizers/${teacher_id}`),
 
+  /** Spec 006 PA (FR-117): the template's finalists and their sheets on paper. */
+  paperOverview: (id: number) =>
+    api.get<PaperOverview>(`/api/teacher/exam-templates/${id}/paper`),
+
+  /** Spec 006 PA (FR-117): one sheet per chosen finalist. */
+  prepareSheets: (id: number, student_ids: number[]) =>
+    api.post<PreparedSheets>(`/api/teacher/exam-templates/${id}/paper/sheets`, { student_ids }),
+
+  /** Spec 006 PA (FR-118): the sheets to print. */
+  printSheets: (id: number, sessions: string[]) =>
+    api.get<PrintedSheets>(
+      `/api/teacher/exam-templates/${id}/paper/print?sessions=${encodeURIComponent(sessions.join(","))}`,
+    ),
+
+  /** Spec 006 PA (FR-120, FR-121): one sheet, to capture or to correct. */
+  paperSheet: (session_id: string) =>
+    api.get<PaperSheetDetail>(`/api/teacher/paper-sheets/${session_id}`),
+
+  /** Spec 006 PA (FR-120): the photo of a procedure's page. */
+  paperPhoto: (session_id: string, question_id: number, file: File) => {
+    const form = new FormData();
+    form.append("question_id", String(question_id));
+    form.append("file", file);
+    return api.postForm<{ question_id: number }>(
+      `/api/teacher/paper-sheets/${session_id}/photo`,
+      form,
+    );
+  },
+
+  /** Spec 006 PA (FR-120): the sheet captured. */
+  captureSheet: (session_id: string, body: PaperCapture) =>
+    api.post<PaperGrade>(`/api/teacher/paper-sheets/${session_id}/capture`, body),
+
+  /** Spec 006 PA (FR-121): a captured sheet corrected, with a reason. */
+  correctSheet: (session_id: string, body: PaperCorrection) =>
+    api.post<PaperGrade>(`/api/teacher/paper-sheets/${session_id}/correction`, body),
+
   /** Spec 006 FR-031: a copy, unassigned and unlocked, of a template already taken. */
   duplicateExamTemplate: (id: number) =>
     api.post<ExamTemplate>(`/api/teacher/exam-templates/${id}/duplicate`, {}),
@@ -753,6 +790,83 @@ export interface TemplateOrganizer extends Colleague {
 /** Spec 006 TB: the main prize's criterion — option A or option B of the project. */
 export type BoardCriterion = "percentage" | "standardized";
 
+/** Spec 006 PA: what a sheet would do for a finalist — a new one, continue the running attempt
+ * on paper, the one already waiting — or that no attempt is left. */
+export type PaperState = "available" | "online" | "sheet" | "done";
+
+export interface PaperLogEntry {
+  kind: "capture" | "correction";
+  by: string;
+  at: string;
+  reason: string | null;
+}
+
+export interface PaperFinalist {
+  user_id: number;
+  name: string;
+  institution: string;
+  code: string;
+  state: PaperState;
+  attempts_used: number;
+  sheets: { session_id: string; captured: boolean; printed_at: string | null; log: PaperLogEntry[] }[];
+}
+
+export interface PaperOverview {
+  template_id: number;
+  title: string;
+  time_limit_min: number;
+  finalists: PaperFinalist[];
+}
+
+export interface PreparedSheets {
+  sheets: { user_id: number; session_id: string; made: "new" | "continued" | "existing" }[];
+  refused: { user_id: number; name: string | null; reason: string }[];
+}
+
+export interface PaperSheet {
+  session_id: string;
+  user_id: number;
+  name: string;
+  institution: string;
+  code: string;
+  captured: boolean;
+  items: { number: number; item_id: string; content: string; image_url: string | null; options: string[] }[];
+  short_questions: { id: number; statement: string }[];
+  procedures: { id: number; statement: string; code: string; has_photo: boolean }[];
+}
+
+export interface PrintedSheets {
+  template_id: number;
+  title: string;
+  time_limit_min: number;
+  sheets: PaperSheet[];
+}
+
+export interface PaperSheetDetail extends PaperSheet {
+  title: string;
+  prefill: { items: Record<string, string | null>; open: Record<string, string> };
+  prefill_source: "phone" | "capture" | null;
+}
+
+export interface PaperCapture {
+  answers: { item_id: string; selected_option: string | null }[];
+  open_answers: { question_id: number; text: string }[];
+  blank_procedures: number[];
+}
+
+export interface PaperCorrection {
+  answers: { item_id: string; selected_option: string | null }[];
+  open_answers: { question_id: number; text: string }[];
+  reason: string;
+}
+
+export interface PaperGrade {
+  correct_count: number;
+  total_questions: number;
+  score_pct: number;
+  open_pending?: number;
+}
+
 export interface BoardLive {
   generated_at: string;
   tests: {
@@ -768,7 +882,7 @@ export interface BoardLive {
       right: number;
       answered: number;
       total: number;
-      status: "not_started" | "answering" | "submitted";
+      status: "not_started" | "answering" | "submitted" | "paper";
     }[];
   }[];
 }
@@ -830,6 +944,10 @@ export interface ClassificationRow {
   attempts: number;
   rank: number | null;
   status: ClassificationStatus;
+  /** Spec 006 PA: the attempt that counts came from paper; a sheet still waits for capture. */
+  paper?: boolean;
+  paper_waiting?: boolean;
+  paper_corrections?: number;
 }
 
 export interface ClassificationBlock {
