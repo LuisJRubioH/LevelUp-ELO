@@ -54,6 +54,8 @@ the student knows on a first try, without changing any rating.
   final's sheets on paper: prepared, printed, captured and corrected (PA)
 - `scripts/load_test_exam.py` — the exam load rehearsal: hundreds of invented students take one
   test at once through the HTTP API, never against production (LT)
+- `scripts/backup_phase.py`, `scripts/backup_storage_bucket.py` — a phase's copy of the database
+  and the bucket, with its record, and its proof by restoring it into an empty database (BK)
 - `api/exam_submission.py` — a session's grading and recording, shared by the submission and the
   attempts that ran out (GS)
 - `api/exam_attempts.py` — every submitted attempt graded and the one that counts, read by the
@@ -109,6 +111,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **OR** | A template's co-organisers (olympiad: the organising teachers share the tests): the author makes approved colleagues co-organisers of one or several of their templates; a co-organiser grades the open answers and reads the results, the classification, the record and the board, and never edits, assigns, duplicates or archives the template; additive `exam_template_organizers` (both engines, `SCHEMA_VERSION` 19) | closed |
 | **PA** | The final's sheets on paper (olympiad, adjustment 13: an extraordinary plan if the room cannot take the test in Oulad): the author or a co-organiser prepares one sheet per finalist — a new attempt drawn as online, or the running one continued on paper — and prints it with the finalist's code, the options lettered in the session's order and each procedure on a page carrying only its code; while it waits the finalist cannot take the test online, no sweep grades it and the classification stays provisional; it is captured after the test and graded as any submission, marked «en papel»; a typing mistake is corrected with a reason, logged with who, when, before and after; additive `active_exam_sessions.paper_by`, `paper_at`, `exam_sessions.paper`, `exam_paper_captures` (both engines, `SCHEMA_VERSION` 20) | closed |
 | **LT** | The exam load rehearsal (olympiad, the plan's operation: «un ensayo de carga con varios cientos de estudiantes simultáneos antes de la fase 1»): `scripts/load_test_exam.py` prepares, through the target's own API, a teacher, one group per institution with the grade's olympiad course, invented students imported as the form will be (access ending in a few days) and an assigned test; then has them take it at once — sign in, list, start, save each answer, a share resuming after a drop, the procedure's photo, submit — and reports each step's percentiles, its errors and a verdict; `local` runs it on a server of its own over a throwaway database; it never runs against production | closed |
+| **BK** | A phase's backups (olympiad, the plan's operation: «respaldo antes y después de cada fase»): `scripts/backup_phase.py backup` copies the database — the application's schema, dumped in the snapshot where it also records each table's rows and fingerprint, the schema version and the phase's counts for the tests named, so a copy taken while students answer agrees with its record — and, if asked, the bucket's photos; it writes the file sums and, if asked, encrypts it all into one file proved by decrypting it; `verify` restores it into an empty local database and finds the same tables, version, counts and photos; the bucket's check counts the exam photos too; a runbook for each phase's day | closed |
 
 ## Clarifications
 
@@ -410,6 +413,24 @@ request that completes a delivery marks it closed and fills all its rows.
 - The verdict: each step's 95th percentile under its bound (saving an answer 1 s, starting 3 s,
   submitting 5 s, signing in 5 s), no server error, no request without an answer, and every
   student's test submitted; exit 1 otherwise, so it can gate a deploy.
+
+### Session 2026-12-05 (delivery BK)
+
+- With the load rehearsal done, the user chose the backups as the next part (2026-12-05: «Copias
+  de seguridad»). The plan asks for a copy before and after each phase; the only written procedure
+  was the transfer's (`docs/transfer.md` § 4), meant for one migration.
+- The copy is logical — `pg_dump` of the `public` schema, as the transfer's rehearsal — plus the
+  bucket's photos; Supabase's own daily backups stay as they are. This one is the organiser's: kept
+  out of Supabase and proved.
+- A copy counts once it has been restored: the verification restores it into an empty local
+  database and compares it with the record the copy carries ("an untested backup is not a backup",
+  `docs/transfer.md` § 4).
+- A copy may be taken while students answer: the dump and its record share one snapshot, so they
+  agree. Without that snapshot (`--no-shared-snapshot`), only before or after a phase.
+- Encrypted with `BACKUP_PASSPHRASE`, AES-256, the `.tar.gz.gpg` of `docs/transfer.md` § 4.1, so one
+  restore procedure serves both; the plain copy is removed once the encrypted file is proved.
+- The bucket's check (`backup_storage_bucket.py`) read only `procedure_submissions` and missed the
+  exam photos stored since spec 006 AB; it reads `exam_open_answers` too.
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -803,6 +824,27 @@ edit.
    classification, the record and the board.
 3. **US20-AS3** — **Given** a co-organiser, **When** they try to edit, assign, duplicate or archive
    the template, **Then** it is refused and the template is unchanged.
+
+### User Story 23 - Each phase is copied before and after, and the copy is proved (Priority: P2) — BK
+
+**Why this priority**: a phase's submissions, photos and hand-made grades cannot be asked of the
+students again; the plan asks for a copy before and after each phase.
+
+**Independent Test**: on PostgreSQL, copy a database holding a phase — while rows keep arriving —
+restore it into an empty database and find the same; damage a copy, break its record, drop a photo
+from its bucket and see each one fail.
+
+**Acceptance Scenarios**:
+
+1. **US23-AS1** — **Given** a phase about to start, under way or just over, **When** the organiser
+   copies it, **Then** the copy holds the database, its record — every table's rows and
+   fingerprint and the phase's counts, taken at the same moment — and the bucket's photos, and its
+   verification restores it into an empty database and finds the same.
+2. **US23-AS2** — **Given** a copy with a file changed or a content that does not match its
+   record, **When** the organiser verifies it, **Then** the verification fails naming what
+   differs; and it restores into no database that holds tables, is remote or is the copy's source.
+3. **US23-AS3** — **Given** a copy whose bucket lacks a photo the database cites, **When** the
+   organiser verifies it, **Then** it fails.
 
 ### User Story 22 - Before phase 1, the platform is rehearsed with hundreds at once (Priority: P2) — LT
 
@@ -1230,6 +1272,33 @@ follow.
   `POSTGRES_TEST_DATABASE_URL`, dropped at the end — with no AI key, prepare and run the rehearsal
   against it, and stop it.
 
+**A phase's backups (BK)**
+
+- **FR-128** [CHANGE]: When the organiser backs up a phase, the system shall refuse a folder that
+  is not empty, only read the source, and in one read-only repeatable-read transaction whose
+  snapshot `pg_dump` takes (`--snapshot`) dump the `public` schema and record every table's rows
+  and order-independent fingerprint, the schema version and, for each test named, its title,
+  course and counts — submissions, students, ran out, on paper, running, sheets waiting, open
+  answers, photos, grade changes and paper captures — so the dump and the record see the same data
+  while students answer; and write `meta.json` and `SHA256SUMS` of every file.
+- **FR-129** [CHANGE]: With `--encrypt`, the system shall require `BACKUP_PASSPHRASE` of 12
+  characters or more, encrypt the whole copy into one `<folder>.tar.gz.gpg` (gpg, AES-256), decrypt
+  it again and compare it with the archive, and then remove the plain copy unless `--keep-plain`
+  says otherwise; no plain archive is left.
+- **FR-130** [CHANGE]: When the organiser verifies a copy (a folder or its `.gpg`, decrypted with
+  `BACKUP_PASSPHRASE`), the system shall check every file against `SHA256SUMS` with none missing or
+  added, list the dump, restore it only into a database without tables — refusing a remote host
+  unless `--allow-remote-scratch` and the copy's source always — and compare every table's rows and
+  fingerprint, the schema version and each test's counts with the record; any difference fails
+  with exit 1.
+- **FR-131** [CHANGE]: The bucket's copy shall count as cited every `storage_url` of
+  `procedure_submissions` and of `exam_open_answers`; the verification shall check each object's
+  SHA-256 and that every photo the restored copy cites is in the copy's bucket, and fail a copy
+  without the bucket that cites photos unless `--database-only` says the photos were copied apart.
+- **FR-132** [CHANGE]: The backup and the verification shall print counts and checks only — never a
+  student's name, an answer, a reason or a stored path; the copy itself holds student data and is
+  never committed.
+
 **Templates and results (X2)**
 
 - **FR-030** [CHANGE]: While a template has no assignment, the system shall show it to no student
@@ -1353,6 +1422,8 @@ spec 001 FR-024m (delivery PM). The earlier approval of a 409 was withdrawn.
   and a server-side PDF of the sheets: the browser prints them (PA).
 - In the load rehearsal: the browser and its assets, the League's sockets, the teacher's screens
   while students answer, and a rehearsal deployment itself — the owner provides it (LT).
+- In the phase backups: restoring production from a copy (the owner's, `docs/transfer.md` § 4.1),
+  copies on a schedule, and Supabase's own backups (BK).
 
 ## Traceability *(mandatory)*
 
@@ -1538,3 +1609,11 @@ closes their delivery.
 | FR-125 | LT | `tests/integration/test_spec006_lt_load_rehearsal.py::test_spec006_lt_the_students_take_the_test_and_the_report_passes`<br>`tests/unit/scripts/test_spec006_lt_load_rehearsal.py::test_spec006_lt_invented_documents_and_think_ranges` |
 | FR-126 | LT | `tests/unit/scripts/test_spec006_lt_load_rehearsal.py::test_spec006_lt_the_report_counts_each_step_and_gives_a_verdict`<br>`tests/integration/test_spec006_lt_load_rehearsal.py::test_spec006_lt_the_students_take_the_test_and_the_report_passes` |
 | FR-127 | LT | `tests/integration/test_spec006_lt_load_rehearsal.py::test_spec006_lt_the_local_mode_runs_on_its_own_server` |
+| US23-AS1 | BK | `tests/integration/test_spec006_bk_phase_backup.py::test_spec006_bk_a_phase_backup_restores_with_the_same_content`<br>`tests/integration/test_spec006_bk_phase_backup.py::test_spec006_bk_the_copy_and_its_record_see_the_same_moment` |
+| US23-AS2 | BK | `tests/integration/test_spec006_bk_phase_backup.py::test_spec006_bk_a_damaged_backup_fails_its_verification`<br>`tests/unit/scripts/test_spec006_bk_phase_backup.py::test_spec006_bk_the_sums_catch_a_changed_a_missing_and_an_extra_file` |
+| US23-AS3 | BK | `tests/integration/test_spec006_bk_phase_backup.py::test_spec006_bk_every_cited_photo_is_in_the_bucket_copy` |
+| FR-128 | BK | `tests/integration/test_spec006_bk_phase_backup.py::test_spec006_bk_a_phase_backup_restores_with_the_same_content`<br>`tests/integration/test_spec006_bk_phase_backup.py::test_spec006_bk_the_copy_and_its_record_see_the_same_moment`<br>`tests/unit/scripts/test_spec006_bk_phase_backup.py::test_spec006_bk_templates_are_ids_separated_by_commas` |
+| FR-129 | BK | `tests/integration/test_spec006_bk_phase_backup.py::test_spec006_bk_an_encrypted_backup_decrypts_and_restores` |
+| FR-130 | BK | `tests/integration/test_spec006_bk_phase_backup.py::test_spec006_bk_a_damaged_backup_fails_its_verification`<br>`tests/unit/scripts/test_spec006_bk_phase_backup.py::test_spec006_bk_a_restored_copy_is_compared_table_by_table` |
+| FR-131 | BK | `tests/integration/test_spec006_bk_phase_backup.py::test_spec006_bk_every_cited_photo_is_in_the_bucket_copy` |
+| FR-132 | BK | `tests/integration/test_spec006_bk_phase_backup.py::test_spec006_bk_a_phase_backup_restores_with_the_same_content` |

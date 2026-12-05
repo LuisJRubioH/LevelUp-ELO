@@ -10,7 +10,8 @@ With --database-url it also proves the backup is complete, against two lists rea
 database in a READ ONLY transaction:
   - storage.objects for the bucket: Supabase's own catalogue of every stored file. A key that
     cannot list the private bucket gets an empty listing, not an error; this check catches it.
-  - procedure_submissions.storage_url: every file the application references.
+  - procedure_submissions.storage_url and exam_open_answers.storage_url: every file the
+    application references (a procedure's photo, an exam's procedure answer).
 With --strict-catalog an unreadable storage.objects is a failure instead of a warning.
 
     python scripts/backup_storage_bucket.py --out backup-procedimientos-YYYYMMDD \\
@@ -60,6 +61,11 @@ def _list(client, bucket, prefix=""):
         offset += PAGE
 
 
+# The tables whose storage_url cites a file of the bucket (AGENTS.md R9): a procedure's photo and,
+# since spec 006 AB, an exam's procedure answer (spec 006 BK, FR-131).
+REFERENCING_TABLES = ("procedure_submissions", "exam_open_answers")
+
+
 def _expected(database_url, sslmode, bucket):
     """(catalogue paths or None if unreadable, referenced paths) — read-only."""
     import psycopg2
@@ -67,12 +73,17 @@ def _expected(database_url, sslmode, bucket):
     conn = psycopg2.connect(database_url, sslmode=sslmode)
     conn.set_session(readonly=True)
     try:
+        referenced = set()
         with conn.cursor() as cur:
-            cur.execute(
-                "SELECT storage_url FROM procedure_submissions"
-                " WHERE storage_url IS NOT NULL AND storage_url <> ''"
-            )
-            referenced = {row[0] for row in cur.fetchall()}
+            for table in REFERENCING_TABLES:
+                cur.execute("SELECT to_regclass(%s)", (f"public.{table}",))
+                if cur.fetchone()[0] is None:
+                    continue
+                cur.execute(
+                    f"SELECT storage_url FROM {table}"
+                    " WHERE storage_url IS NOT NULL AND storage_url <> ''"
+                )
+                referenced.update(row[0] for row in cur.fetchall())
         conn.commit()
         try:
             with conn.cursor() as cur:
