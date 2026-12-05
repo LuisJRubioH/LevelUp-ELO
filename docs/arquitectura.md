@@ -338,6 +338,30 @@ Para 20–30 estudiantes en clase, subir a una instancia de pago. No por CPU —
 0.1 vCPU llega a ritmo normal— sino por **el spin-down y la falta de margen para ráfagas**. El
 código no es lo que hay que optimizar todavía.
 
+### Ensayo de carga de una prueba (spec 006 LT)
+
+`measure_capacity.py` mide el coste de la práctica en proceso. Para una fase de la olimpiada, con
+cientos de estudiantes presentando la misma prueba, está `scripts/load_test_exam.py`: por la API
+HTTP real, cada estudiante inventado entra con su documento, abre la prueba, guarda cada respuesta
+al marcarla, una parte se cae a mitad y la retoma, sube la foto del procedimiento y envía. El
+informe da, por paso, los percentiles 50/95/99 y los errores, y un veredicto (p95 de guardar una
+respuesta ≤ 1 s, de iniciar ≤ 3 s, de enviar ≤ 5 s; ningún 5xx; todos enviaron).
+
+```bash
+python scripts/load_test_exam.py local --students 300 --postgres   # servidor y base propios
+LOAD_ADMIN_USER=admin LOAD_ADMIN_PASSWORD=… python scripts/load_test_exam.py prepare \
+    --base-url https://<ensayo> --confirm <ensayo> --students 400 --plan ensayo.json
+python scripts/load_test_exam.py run --plan ensayo.json --confirm <ensayo> --ramp 120
+```
+
+Nunca contra producción: rechaza `levelup-elo.onrender.com` y todo `*.vercel.app` (el frontend
+reenvía `/api` a producción). El ensayo que vale es contra un entorno con el mismo plan de Render
+y una base Supabase aparte; en local solo da el suelo. Medido en local el 2026-12-05 (PostgreSQL,
+300 estudiantes en 60 s): todo respondido, p95 de guardar 0,53 s y de enviar 1,36 s. Con 350 en
+30 s, el límite global de ingresos (300 por minuto) rechazó 116 ingresos que se reintentaron: si
+una institución hace entrar a todos a la vez, conviene escalonar la entrada o subir
+`RATE_LIMIT_LOGIN_GLOBAL`.
+
 ---
 
 ## Límites conocidos

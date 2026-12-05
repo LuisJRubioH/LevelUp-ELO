@@ -48,6 +48,11 @@ the development copy `Ori-G-A/Oulad_redesing` through the checklist in
 host settings come before the merge. `render.yaml` and `frontend/vercel.json` describe the hosting;
 the Render dashboard holds the settings the running service actually uses.
 
+**Load rehearsal** (spec 006 LT): `python scripts/load_test_exam.py local --students 300` runs it
+on a server and database of its own; `prepare` / `run` take a rehearsal deployment's URL and its
+name in `--confirm`. It talks only HTTP, invents every account and refuses production
+(`levelup-elo.onrender.com`, any `*.vercel.app`). Details: `docs/arquitectura.md` § Capacidad.
+
 ### Verify before saying "done"
 
 Bash / Git Bash / CI:

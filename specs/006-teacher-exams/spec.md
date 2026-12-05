@@ -52,6 +52,8 @@ the student knows on a first try, without changing any rating.
 - `api/routers/paper_sheets.py`, `frontend/src/pages/Teacher/PaperDrawer.tsx`,
   `frontend/src/pages/Teacher/PaperPrint.tsx`, `frontend/src/pages/Teacher/PaperPrint.css` — the
   final's sheets on paper: prepared, printed, captured and corrected (PA)
+- `scripts/load_test_exam.py` — the exam load rehearsal: hundreds of invented students take one
+  test at once through the HTTP API, never against production (LT)
 - `api/exam_submission.py` — a session's grading and recording, shared by the submission and the
   attempts that ran out (GS)
 - `api/exam_attempts.py` — every submitted attempt graded and the one that counts, read by the
@@ -106,6 +108,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **CO** | The code on the procedure's sheet and the same photo twice (olympiad, December version): each procedure question has its answer code from the start, which the student writes on the sheet — the code the teacher sees in the queue; two answers of a template whose photos share a fingerprint are marked with each other's code, in the queue and in the export | closed |
 | **OR** | A template's co-organisers (olympiad: the organising teachers share the tests): the author makes approved colleagues co-organisers of one or several of their templates; a co-organiser grades the open answers and reads the results, the classification, the record and the board, and never edits, assigns, duplicates or archives the template; additive `exam_template_organizers` (both engines, `SCHEMA_VERSION` 19) | closed |
 | **PA** | The final's sheets on paper (olympiad, adjustment 13: an extraordinary plan if the room cannot take the test in Oulad): the author or a co-organiser prepares one sheet per finalist — a new attempt drawn as online, or the running one continued on paper — and prints it with the finalist's code, the options lettered in the session's order and each procedure on a page carrying only its code; while it waits the finalist cannot take the test online, no sweep grades it and the classification stays provisional; it is captured after the test and graded as any submission, marked «en papel»; a typing mistake is corrected with a reason, logged with who, when, before and after; additive `active_exam_sessions.paper_by`, `paper_at`, `exam_sessions.paper`, `exam_paper_captures` (both engines, `SCHEMA_VERSION` 20) | closed |
+| **LT** | The exam load rehearsal (olympiad, the plan's operation: «un ensayo de carga con varios cientos de estudiantes simultáneos antes de la fase 1»): `scripts/load_test_exam.py` prepares, through the target's own API, a teacher, one group per institution with the grade's olympiad course, invented students imported as the form will be (access ending in a few days) and an assigned test; then has them take it at once — sign in, list, start, save each answer, a share resuming after a drop, the procedure's photo, submit — and reports each step's percentiles, its errors and a verdict; `local` runs it on a server of its own over a throwaway database; it never runs against production | closed |
 
 ## Clarifications
 
@@ -390,6 +393,23 @@ request that completes a delivery marks it closed and fills all its rows.
   (a second teacher typing the same sheet) is not done: the capture shows a review of every letter
   before it saves, and the correction covers a mistake found later.
 - The author and the co-organisers (OR) prepare, capture and correct sheets.
+
+### Session 2026-12-05 (delivery LT)
+
+- With every adjustment of the plan done, the user chose the load rehearsal as the next part
+  (2026-12-05: «Ensayo de carga»). The plan asks for it before phase 1, against the risk «caída del
+  servidor durante la fase».
+- The rehearsal talks only HTTP with its target — it never reads `DATABASE_URL` — so the same
+  steps run on this machine and on a rehearsal deployment. It refuses production: the API's host
+  and every `*.vercel.app` (the frontend's rewrite sends `/api` to production's API, previews
+  included); any other host but this machine must be named in `--confirm`.
+- Its data are invented: documents of ten digits starting with 9, institutions «Colegio Ensayo
+  <tag>», imported with access ending in a few days, so a rehearsal deployment cleans itself up.
+- A virtual student does what the test's screen does, compressing the thinking time; a sign-in
+  refused by the limit (429) is tried again as a person would, and the report counts each refusal.
+- The verdict: each step's 95th percentile under its bound (saving an answer 1 s, starting 3 s,
+  submitting 5 s, signing in 5 s), no server error, no request without an answer, and every
+  student's test submitted; exit 1 otherwise, so it can gate a deploy.
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -784,6 +804,22 @@ edit.
 3. **US20-AS3** — **Given** a co-organiser, **When** they try to edit, assign, duplicate or archive
    the template, **Then** it is refused and the template is unchanged.
 
+### User Story 22 - Before phase 1, the platform is rehearsed with hundreds at once (Priority: P2) — LT
+
+**Why this priority**: a server that falls in the middle of a phase costs students their attempt;
+the plan asks for a rehearsal with several hundred students at once before phase 1.
+
+**Independent Test**: on both engines, prepare a rehearsal through the API, have its students take
+the test at once and read the report; ask for production and be refused.
+
+**Acceptance Scenarios**:
+
+1. **US22-AS1** — **Given** a rehearsal target, **When** the organiser prepares it and runs it,
+   **Then** every invented student signs in, takes the test — resuming after a drop where it was
+   drawn — and submits it, and the report gives each step's times and errors and a verdict.
+2. **US22-AS2** — **Given** production's address, **When** the organiser asks for a rehearsal
+   against it, **Then** it is refused whatever the confirmation says, and nothing is sent.
+
 ### User Story 21 - If the final falls back to paper, its sheets enter Oulad (Priority: P3) — PA
 
 **Why this priority**: an extraordinary plan — the final runs in Oulad on the finalists' phones —
@@ -1166,6 +1202,34 @@ follow.
   captured sheet as the attempt it is; the record shall note a sheet captured from paper and its
   typing corrections, and a sheet still to capture (FR-100).
 
+**The exam load rehearsal (LT)**
+
+- **FR-123** [CHANGE]: The load rehearsal shall refuse a target that is production — the API's host
+  `levelup-elo.onrender.com` or any `*.vercel.app` — whatever its confirmation, and any other host
+  but this machine unless `--confirm` names it exactly; it shall reach its target only through the
+  HTTP API, never through a database URL.
+- **FR-124** [CHANGE]: When the organiser prepares a rehearsal, the system shall create, through the
+  target's admin and teacher API, a teacher (their temporary password changed), one group per
+  institution with the grade and its olympiad course, the invented students imported into them as
+  semillero of that grade with access ending in the given days, and a test of the grade's olympiad
+  course — the given items, each attempt drawing the given number, a short and a procedure
+  question — assigned to every group; and write a plan holding only invented credentials.
+- **FR-125** [CHANGE]: When the organiser runs a plan, each invented student shall, starting spread
+  over the ramp, sign in (a sign-in refused with 429 tried again after a pause, up to six times),
+  find the test among their pending ones, start it, save each answer as they mark it after a
+  thinking time, save the short answer, upload the procedure's photo and submit; the given share
+  shall drop halfway, sign in again and resume the same session. `/api/health` is timed every
+  5 s meanwhile.
+- **FR-126** [CHANGE]: The rehearsal shall report, per step, the requests, the answered with 2xx,
+  the others by status (0 = no answer) and the 50th, 95th and 99th percentile and the maximum of
+  the answered; how each student ended; and a verdict that fails on a step's 95th percentile over
+  its bound, a 5xx, a request without an answer or a student who did not submit — exit 1 then —
+  and saves it as JSON when asked.
+- **FR-127** [CHANGE]: The local mode shall start this checkout's server on a throwaway database —
+  a new SQLite file, or a new database beside the local PostgreSQL of
+  `POSTGRES_TEST_DATABASE_URL`, dropped at the end — with no AI key, prepare and run the rehearsal
+  against it, and stop it.
+
 **Templates and results (X2)**
 
 - **FR-030** [CHANGE]: While a template has no assignment, the system shall show it to no student
@@ -1287,6 +1351,8 @@ spec 001 FR-024m (delivery PM). The earlier approval of a 409 was withdrawn.
   co-organised templates in the teacher's XLSX export or the institutions' report (OR).
 - Reading the marks of a sheet automatically, double entry of a sheet, sheets for a practice test
   and a server-side PDF of the sheets: the browser prints them (PA).
+- In the load rehearsal: the browser and its assets, the League's sockets, the teacher's screens
+  while students answer, and a rehearsal deployment itself — the owner provides it (LT).
 
 ## Traceability *(mandatory)*
 
@@ -1465,3 +1531,10 @@ closes their delivery.
 | FR-120 | PA | `tests/integration/test_spec006_pa_paper.py::test_spec006_pa_a_captured_sheet_is_an_attempt_marked_on_paper`<br>`tests/integration/test_spec006_pa_paper.py::test_spec006_pa_a_blank_procedure_and_a_correction_with_its_reason`<br>`frontend/e2e/spec006-pa-paper.spec.ts › digita la hoja con un procedimiento en blanco y luego corrige una letra con su motivo` |
 | FR-121 | PA | `tests/integration/test_spec006_pa_paper.py::test_spec006_pa_a_blank_procedure_and_a_correction_with_its_reason`<br>`frontend/e2e/spec006-pa-paper.spec.ts › digita la hoja con un procedimiento en blanco y luego corrige una letra con su motivo` |
 | FR-122 | PA | `tests/integration/test_spec006_pa_paper.py::test_spec006_pa_a_captured_sheet_is_an_attempt_marked_on_paper`<br>`tests/integration/test_spec006_pa_paper.py::test_spec006_pa_a_blank_procedure_and_a_correction_with_its_reason`<br>`tests/unit/domain/test_spec006_pa_paper.py::test_spec006_pa_the_record_notes_paper_sheets` |
+| US22-AS1 | LT | `tests/integration/test_spec006_lt_load_rehearsal.py::test_spec006_lt_the_students_take_the_test_and_the_report_passes`<br>`tests/integration/test_spec006_lt_load_rehearsal.py::test_spec006_lt_the_local_mode_runs_on_its_own_server` |
+| US22-AS2 | LT | `tests/unit/scripts/test_spec006_lt_load_rehearsal.py::test_spec006_lt_never_runs_against_production_nor_an_unconfirmed_host` |
+| FR-123 | LT | `tests/unit/scripts/test_spec006_lt_load_rehearsal.py::test_spec006_lt_never_runs_against_production_nor_an_unconfirmed_host` |
+| FR-124 | LT | `tests/integration/test_spec006_lt_load_rehearsal.py::test_spec006_lt_prepare_builds_the_rehearsal_through_the_api`<br>`tests/unit/scripts/test_spec006_lt_load_rehearsal.py::test_spec006_lt_invented_documents_and_think_ranges` |
+| FR-125 | LT | `tests/integration/test_spec006_lt_load_rehearsal.py::test_spec006_lt_the_students_take_the_test_and_the_report_passes`<br>`tests/unit/scripts/test_spec006_lt_load_rehearsal.py::test_spec006_lt_invented_documents_and_think_ranges` |
+| FR-126 | LT | `tests/unit/scripts/test_spec006_lt_load_rehearsal.py::test_spec006_lt_the_report_counts_each_step_and_gives_a_verdict`<br>`tests/integration/test_spec006_lt_load_rehearsal.py::test_spec006_lt_the_students_take_the_test_and_the_report_passes` |
+| FR-127 | LT | `tests/integration/test_spec006_lt_load_rehearsal.py::test_spec006_lt_the_local_mode_runs_on_its_own_server` |
