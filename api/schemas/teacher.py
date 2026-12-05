@@ -273,6 +273,17 @@ class ExamTemplateResponse(BaseModel):
     quota: int = 0
     tie_rule: str = "all"
     previous_template_id: int | None = None
+    # Spec 006 OR (FR-114): "author" for the teacher's own template, "organizer" for one they
+    # co-organise — then `author_name` names its author.
+    role: str = "author"
+    author_name: str | None = None
+
+
+class OrganizersRequest(BaseModel):
+    """Spec 006 OR (FR-112): the teachers to add as co-organisers of each of the templates."""
+
+    template_ids: list[int] = Field(..., min_length=1, max_length=30)
+    teacher_ids: list[int] = Field(..., min_length=1, max_length=20)
 
 
 class ExamAssignmentCreateRequest(BaseModel):

@@ -10,6 +10,8 @@ import { useEffect, useMemo, useState } from "react";
 import { MathText } from "../../components/Math/MathContent";
 import { OpenAnswersDrawer } from "./OpenAnswersDrawer";
 import { ClassificationDrawer } from "./ClassificationDrawer";
+import { OrganizersDialog } from "./OrganizersDialog";
+import { useAuthStore } from "../../stores/authStore";
 import {
   teacherApi,
   type ExamAssignment,
@@ -256,6 +258,9 @@ export function TeacherExams() {
   // Spec 006 TB: the final's tests the board shows.
   const [boardOpen, setBoardOpen] = useState(false);
   const [boardIds, setBoardIds] = useState<number[]>([]);
+  // Spec 006 OR: the template whose co-organisers its author is choosing.
+  const [organizersFor, setOrganizersFor] = useState<ExamTemplate | null>(null);
+  const myId = useAuthStore((s) => s.user?.user_id);
 
   useEffect(() => {
     teacherApi
@@ -358,6 +363,17 @@ export function TeacherExams() {
       setTemplates((prev) => prev.filter((x) => x.id !== tpl.id));
     } catch {
       setError("No se pudo archivar el examen.");
+    }
+  };
+
+  // Spec 006 OR (FR-112): a co-organiser leaves a test.
+  const leave = async (tpl: ExamTemplate) => {
+    if (myId === undefined || !confirm(`¿Dejar de coorganizar "${tpl.title}"?`)) return;
+    try {
+      await teacherApi.removeOrganizer(tpl.id, myId);
+      setTemplates((prev) => prev.filter((x) => x.id !== tpl.id));
+    } catch {
+      setError("No se pudo dejar la prueba.");
     }
   };
 
@@ -612,6 +628,11 @@ export function TeacherExams() {
                         Ya presentado
                       </span>
                     )}
+                    {tpl.role === "organizer" && (
+                      <span className="ex-badge" title="Calificas y ves sus resultados; no la editas">
+                        Coorganizas · de {tpl.author_name ?? "otra docente"}
+                      </span>
+                    )}
                   </h3>
                   <div className="ex-meta">
                     <span>
@@ -646,20 +667,31 @@ export function TeacherExams() {
                         Revisar abiertas
                       </button>
                     )}
-                    <button className="ex-act assign" onClick={() => openAssign(tpl)}>
-                      Asignar
-                    </button>
-                    <button className="ex-act edit" onClick={() => startEdit(tpl)}>
-                      Editar
-                    </button>
-                    {tpl.locked && (
-                      <button className="ex-act edit" onClick={() => duplicate(tpl)}>
-                        Duplicar
+                    {tpl.role === "organizer" ? (
+                      <button className="ex-act archive" onClick={() => leave(tpl)}>
+                        Dejar de coorganizar
                       </button>
+                    ) : (
+                      <>
+                        <button className="ex-act assign" onClick={() => openAssign(tpl)}>
+                          Asignar
+                        </button>
+                        <button className="ex-act edit" onClick={() => startEdit(tpl)}>
+                          Editar
+                        </button>
+                        <button className="ex-act edit" onClick={() => setOrganizersFor(tpl)}>
+                          Coorganizadores
+                        </button>
+                        {tpl.locked && (
+                          <button className="ex-act edit" onClick={() => duplicate(tpl)}>
+                            Duplicar
+                          </button>
+                        )}
+                        <button className="ex-act archive" onClick={() => archive(tpl)}>
+                          Archivar
+                        </button>
+                      </>
                     )}
-                    <button className="ex-act archive" onClick={() => archive(tpl)}>
-                      Archivar
-                    </button>
                   </div>
                 </div>
               ))}
@@ -805,7 +837,7 @@ export function TeacherExams() {
                   >
                     <option value="">Ninguna</option>
                     {templates
-                      .filter((t) => t.id !== editing?.id && !t.practice)
+                      .filter((t) => t.id !== editing?.id && !t.practice && t.role !== "organizer")
                       .map((t) => (
                         <option key={t.id} value={t.id}>
                           {t.title}
@@ -1066,6 +1098,13 @@ export function TeacherExams() {
       )}
       {resultsFor && (
         <ExamResultsDrawer template={resultsFor} onClose={() => setResultsFor(null)} />
+      )}
+      {organizersFor && (
+        <OrganizersDialog
+          template={organizersFor}
+          others={templates.filter((t) => t.id !== organizersFor.id && t.role !== "organizer")}
+          onClose={() => setOrganizersFor(null)}
+        />
       )}
     </>
   );

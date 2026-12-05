@@ -56,6 +56,7 @@ const adminNav: NavItem[] = [
   { path: "/admin/audit", label: "nav.audit", icon: "📜" },
   { path: "/admin/import", label: "nav.import", icon: "📥" },
   { path: "/admin/records", label: "nav.records", icon: "🧾" },
+  { path: "/admin/items", label: "nav.items", icon: "🗂" },
 ];
 
 interface LayoutProps {
