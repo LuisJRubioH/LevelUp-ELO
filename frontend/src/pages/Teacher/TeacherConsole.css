@@ -942,6 +942,7 @@ html.light .lue-tc .tc-brand .brand-logo-dark { display: none; }
 .lue-tc .fb-bar span { display: block; height: 100%; background: var(--accent); border-radius: inherit; }
 .lue-tc .fb-count { font-size: 14px; color: var(--dim); }
 .lue-tc .fb-not_started { opacity: 0.5; }
+.lue-tc .fb-paper .fb-count { font-style: italic; color: var(--gold); }
 .lue-tc .fb-note { color: var(--dim); font-size: 16px; }
 .lue-tc .fb-reveal { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; margin-top: 30px; font-size: 16px; }
 .lue-tc .fb-reveal label { display: flex; flex-direction: column; gap: 6px; }
@@ -953,3 +954,30 @@ html.light .lue-tc .tc-brand .brand-logo-dark { display: none; }
 .lue-tc .fb-place { color: var(--gold); font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; }
 .lue-tc .fb-prize { grid-column: 1 / -1; padding: 22px; border: 2px solid var(--gold); border-radius: var(--radius); text-align: center; font-size: 20px; }
 .lue-tc .fb-prize h2 { margin: 0 0 8px; color: var(--gold); }
+
+/* ============================================================ HOJAS EN PAPEL (spec 006 PA) */
+.lue-tc .pa-toolbar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.lue-tc .pa-table td { vertical-align: top; }
+.lue-tc .pa-code { font-family: var(--font-pixel); font-size: 11px; letter-spacing: .06em; color: var(--accent-2-soft); }
+.lue-tc .pa-sheet-head { display: flex; align-items: center; gap: 14px; margin-bottom: 12px; }
+.lue-tc .pa-items { list-style: none; margin: 0 0 14px; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.lue-tc .pa-item { background: var(--surface-2); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 10px 12px; }
+.lue-tc .pa-q { display: flex; gap: 8px; font-size: 13px; color: var(--dim); margin-bottom: 8px; }
+.lue-tc .pa-n { font-family: var(--font-display); font-weight: 700; color: var(--text); min-width: 22px; }
+.lue-tc .pa-content { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.lue-tc .pa-opts { display: flex; flex-wrap: wrap; gap: 6px; }
+.lue-tc .pa-opt { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; padding: 5px 10px; border-radius: 8px; border: 1px solid var(--border-strong); cursor: pointer; color: var(--dim); }
+.lue-tc .pa-opt input { position: absolute; opacity: 0; pointer-events: none; }
+.lue-tc .pa-opt b { font-family: var(--font-display); color: var(--text); }
+.lue-tc .pa-opt.on { border-color: var(--accent); color: var(--text); background: color-mix(in srgb, var(--accent) 16%, transparent); }
+.lue-tc .pa-opt:focus-within { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
+.lue-tc .pa-short, .lue-tc .pa-proc { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; font-size: 13px; }
+.lue-tc .pa-short input, .lue-tc .pa-short textarea { width: 100%; font-family: var(--font-body); font-size: 13.5px; color: var(--text); background: var(--surface-2); border: 1px solid var(--border-strong); border-radius: 10px; padding: 10px 12px; }
+.lue-tc .pa-short textarea { min-height: 72px; resize: vertical; }
+.lue-tc .pa-short input:focus, .lue-tc .pa-short textarea:focus { outline: none; border-color: var(--accent-2); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-2) 16%, transparent); }
+.lue-tc .pa-proc { background: var(--surface-2); border: 1px dashed var(--border-strong); border-radius: var(--radius-sm); padding: 10px 12px; }
+.lue-tc .pa-proc input[type="file"] { font-size: 12.5px; color: var(--dim); }
+.lue-tc .pa-review { list-style: none; margin: 0 0 12px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(56px, 1fr)); gap: 6px; }
+.lue-tc .pa-review li { display: flex; justify-content: space-between; padding: 6px 8px; border: 1px solid var(--border); border-radius: 8px; font-size: 12.5px; }
+.lue-tc .pa-review b { font-family: var(--font-display); color: var(--accent-soft); }
+.lue-tc .cl-paper { font-size: 11.5px; color: var(--gold); }

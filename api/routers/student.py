@@ -989,8 +989,19 @@ def _attempt_state(repo, user_id: int, template_id: int, course_id: str) -> dict
     unsubmitted) and how many are left (None = unlimited)."""
     rules = rules_or_default(repo.get_template_rules(template_id))
     latest = repo.get_open_template_session(user_id, template_id, course_id)
-    running = latest if latest is not None and _seconds_left(latest["expires_at"]) > 0 else None
     used = repo.count_template_attempts(user_id, template_id)
+    if latest is not None and latest.get("paper"):
+        # Spec 006 PA (FR-119): the student takes it on paper; until the sheet is captured it is
+        # neither theirs to resume nor an attempt used.
+        return {
+            **rules,
+            "running": None,
+            "ran_out": False,
+            "paper": True,
+            "used": used,
+            "attempts_left": attempts_left(rules["max_attempts"], used),
+        }
+    running = latest if latest is not None and _seconds_left(latest["expires_at"]) > 0 else None
     if latest is not None and running is None and (
         _seconds_left(latest["expires_at"]) + EXAM_SUBMIT_GRACE_SECONDS > 0
     ):
@@ -1001,6 +1012,7 @@ def _attempt_state(repo, user_id: int, template_id: int, course_id: str) -> dict
         **rules,
         "running": running,
         "ran_out": latest is not None and running is None,
+        "paper": False,
         "used": used,
         "attempts_left": attempts_left(rules["max_attempts"], used),
     }
@@ -1010,6 +1022,8 @@ def _attempt_used(repo, user_id: int, template_id: int, course_id: str) -> bool:
     """Spec 006 FR-026, IN (FR-069): no attempt of this template is left for the student and
     none is running, so it is no longer theirs to take."""
     state = _attempt_state(repo, user_id, template_id, course_id)
+    if state["paper"]:
+        return True  # spec 006 PA (FR-119): on paper, never online
     return state["running"] is None and not may_start(state["max_attempts"], state["used"])
 
 
@@ -1112,6 +1126,8 @@ def _saved_for(repo, session_id: str) -> dict:
 
 
 _NO_LONGER_SAVES = "El examen ya no recibe respuestas."
+# Spec 006 PA (FR-119): the student takes this test on paper; a teacher captures the sheet.
+ON_PAPER = "Esta prueba la presentas en papel: tu docente digita tus respuestas."
 _NOT_CLASSIFIED = (
     "Esta prueba es para quienes clasificaron en la fase anterior, una vez cerrada su "
     "clasificación."
@@ -1124,6 +1140,8 @@ def _session_taking_answers(repo, user_id: int, session_id: str) -> dict:
     run = repo.get_active_exam_session(session_id, user_id)
     if not run:
         raise HTTPException(status_code=404, detail="Sesión de examen no encontrada.")
+    if run.get("paper"):
+        raise HTTPException(status_code=status.HTTP_409_CONFLICT, detail=ON_PAPER)
     if (
         run.get("result") is not None
         or run.get("submitted_at")
@@ -1227,6 +1245,41 @@ def list_pending_exams(repo: RepoDep, user: CurrentUser):
     ]
 
 
+def draw_template_attempt(
+    repo, template: dict, user_id: int, draw_count: int
+) -> tuple[list[dict], list[int] | None]:
+    """A new attempt of a template for a student: its items, in the order drawn for it (spec 006
+    FR-028; each item's options follow the session, `option_order`), and the open questions it
+    drew (spec 006 SO, FR-074 … FR-076: one item per difficulty band and one open question of
+    each kind, the unseen first; None = every open question). Shared by the online start and the
+    sheet on paper (spec 006 PA, FR-117). Raises 400 for a template with a repeated item and 409
+    for one with an item no longer available."""
+    if len(template["item_ids"]) != len(set(template["item_ids"])):
+        raise HTTPException(
+            status_code=status.HTTP_400_BAD_REQUEST,
+            detail="La plantilla contiene preguntas duplicadas.",
+        )
+    selected = _items_from_template(repo, template)
+    if len(selected) != len(template["item_ids"]):
+        raise HTTPException(
+            status_code=status.HTTP_409_CONFLICT,
+            detail="La plantilla contiene preguntas que ya no están disponibles.",
+        )
+    rng = random.SystemRandom()
+    open_ids = None
+    if draw_count > 0:
+        seen = repo.list_template_seen(user_id, template["id"])
+        drawn = set(draw_items(selected, draw_count, set(seen["item_ids"]), rng))
+        selected = [it for it in selected if it["id"] in drawn]
+        open_ids = draw_open_questions(
+            repo.get_template_open_questions(template["id"]),
+            set(seen["open_question_ids"]),
+            rng,
+        )
+    by_id = {it["id"]: it for it in selected}
+    return [by_id[i] for i in item_order(list(by_id), rng)], open_ids
+
+
 @router.post("/exam/start", response_model=ExamStartResponse, dependencies=_EXAM_STUDENTS)
 @limiter.limit(settings.rate_limit_exam_start)
 def exam_start(request: Request, body: ExamStartRequest, user: CurrentUser, repo: RepoDep):
@@ -1252,6 +1305,8 @@ def exam_start(request: Request, body: ExamStartRequest, user: CurrentUser, repo
         # FR-025, FR-026: a template started and not submitted resumes while its time lasts,
         # whatever the window says now; once its time ran out, the attempt is used.
         state = _attempt_state(repo, user["user_id"], body.template_id, body.course_id)
+        if state["paper"]:
+            raise HTTPException(status_code=status.HTTP_409_CONFLICT, detail=ON_PAPER)
         if state["running"] is not None:
             return _resume_exam(
                 repo, state["running"], body.course_id, body.template_id, user["user_id"]
@@ -1277,29 +1332,9 @@ def exam_start(request: Request, body: ExamStartRequest, user: CurrentUser, repo
         if not admitted_to(repo, template, user["user_id"]):
             # Spec 006 CL (FR-098): only the previous phase's classified students take it.
             raise HTTPException(status_code=status.HTTP_403_FORBIDDEN, detail=_NOT_CLASSIFIED)
-        if len(template["item_ids"]) != len(set(template["item_ids"])):
-            raise HTTPException(
-                status_code=status.HTTP_400_BAD_REQUEST,
-                detail="La plantilla contiene preguntas duplicadas.",
-            )
-        selected = _items_from_template(repo, template)
-        if len(selected) != len(template["item_ids"]):
-            raise HTTPException(
-                status_code=status.HTTP_409_CONFLICT,
-                detail="La plantilla contiene preguntas que ya no están disponibles.",
-            )
-        if state["draw_count"] > 0:
-            # Spec 006 SO (FR-074 … FR-076): this attempt draws its own test — one item per
-            # difficulty band and one open question of each kind, the unseen first.
-            rng = random.SystemRandom()
-            seen = repo.list_template_seen(user["user_id"], body.template_id)
-            drawn = set(draw_items(selected, state["draw_count"], set(seen["item_ids"]), rng))
-            selected = [it for it in selected if it["id"] in drawn]
-            open_ids = draw_open_questions(
-                repo.get_template_open_questions(body.template_id),
-                set(seen["open_question_ids"]),
-                rng,
-            )
+        selected, open_ids = draw_template_attempt(
+            repo, template, user["user_id"], state["draw_count"]
+        )
         time_limit_seconds = template["time_limit_min"] * 60
     else:
         n = min(body.n_questions, 30)
@@ -1313,10 +1348,6 @@ def exam_start(request: Request, body: ExamStartRequest, user: CurrentUser, repo
         )
 
     session_id = uuid.uuid4().hex
-    if body.template_id is not None:
-        # FR-028: a template's items in an order drawn for this session, its options too.
-        by_id = {it["id"]: it for it in selected}
-        selected = [by_id[i] for i in item_order(list(by_id), random.SystemRandom())]
     shuffled_for = session_id if body.template_id is not None else None
     items = [_exam_item(it, shuffled_for) for it in selected]
 
@@ -1368,6 +1399,8 @@ def exam_submit(
         raise HTTPException(status_code=404, detail="Sesión de examen no encontrada.")
     if run.get("result") is not None:
         return ExamSubmitResponse(**run["result"])
+    if run.get("paper"):
+        raise HTTPException(status_code=status.HTTP_409_CONFLICT, detail=ON_PAPER)
     _require_enrolment(_make_service(repo), user["user_id"], run["course_id"])
     if body.course_id and body.course_id != run["course_id"]:
         raise HTTPException(status_code=400, detail="El curso no corresponde a la sesión.")
@@ -1452,6 +1485,8 @@ async def exam_open_photo(
     run = await asyncio.to_thread(repo.get_active_exam_session, session_id, user["user_id"])
     if not run:
         raise HTTPException(status_code=404, detail="Sesión de examen no encontrada.")
+    if run.get("paper"):
+        raise HTTPException(status_code=status.HTTP_409_CONFLICT, detail=ON_PAPER)
     if run.get("result") is not None or _seconds_left(run["expires_at"]) <= 0:
         raise HTTPException(
             status_code=status.HTTP_409_CONFLICT, detail="El examen ya no recibe fotos."

@@ -22,6 +22,7 @@ from src.domain.exams.board import main_prize, podium, right_so_far, unique_code
 from src.domain.exams.open_answers import PROCEDURE, SHORT
 
 NOT_STARTED, ANSWERING, SUBMITTED = "not_started", "answering", "submitted"
+PAPER = "paper"  # spec 006 PA (FR-119): the finalist answers on paper; nothing to count yet
 
 
 def _finalists(repo, template: dict) -> tuple[list[dict], dict]:
@@ -53,7 +54,7 @@ def live_board(repo, templates: list[dict]) -> dict:
             answers.setdefault(r["session_id"], []).append(bool(r["is_correct"]))
         sessions = {}
         for s in repo.list_template_live_sessions(template["id"]):
-            if not s["submitted"] and not s["expired"]:
+            if not s["submitted"] and not s["expired"] and not s["paper"]:
                 sessions[s["user_id"]] = s  # the latest running session per student
         correct: dict = {}
         for session in sessions.values():
@@ -74,6 +75,8 @@ def live_board(repo, templates: list[dict]) -> dict:
             if counted:
                 marks = answers.get(counted["session_id"], [])
                 right, answered, total, status = sum(marks), len(marks), len(marks), SUBMITTED
+            elif user_id in state["paper_waiting"]:
+                right, answered, total, status = 0, 0, 0, PAPER
             elif user_id in sessions:
                 session = sessions[user_id]
                 right, answered, total = right_so_far(

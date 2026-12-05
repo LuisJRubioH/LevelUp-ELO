@@ -49,6 +49,9 @@ the student knows on a first try, without changing any rating.
   the final's board: live progress by code, then the podium and the main prize (TB)
 - `frontend/src/pages/Teacher/OrganizersDialog.tsx` — the author chooses a template's
   co-organisers (OR)
+- `api/routers/paper_sheets.py`, `frontend/src/pages/Teacher/PaperDrawer.tsx`,
+  `frontend/src/pages/Teacher/PaperPrint.tsx`, `frontend/src/pages/Teacher/PaperPrint.css` — the
+  final's sheets on paper: prepared, printed, captured and corrected (PA)
 - `api/exam_submission.py` — a session's grading and recording, shared by the submission and the
   attempts that ran out (GS)
 - `api/exam_attempts.py` — every submitted attempt graded and the one that counts, read by the
@@ -102,6 +105,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **TB** | The final's board (olympiad, adjustment 14): projected from the teacher's panel for the final's tests — while the finalists answer, each institution with its finalists by a code, never a name nor a grade, and their multiple-choice items right so far, with each test's weights; at the awards, once every grade is decided, the first three of each grade and the main prize by the criterion chosen (highest percentage, or standardised within one's grade) | closed |
 | **CO** | The code on the procedure's sheet and the same photo twice (olympiad, December version): each procedure question has its answer code from the start, which the student writes on the sheet — the code the teacher sees in the queue; two answers of a template whose photos share a fingerprint are marked with each other's code, in the queue and in the export | closed |
 | **OR** | A template's co-organisers (olympiad: the organising teachers share the tests): the author makes approved colleagues co-organisers of one or several of their templates; a co-organiser grades the open answers and reads the results, the classification, the record and the board, and never edits, assigns, duplicates or archives the template; additive `exam_template_organizers` (both engines, `SCHEMA_VERSION` 19) | closed |
+| **PA** | The final's sheets on paper (olympiad, adjustment 13: an extraordinary plan if the room cannot take the test in Oulad): the author or a co-organiser prepares one sheet per finalist — a new attempt drawn as online, or the running one continued on paper — and prints it with the finalist's code, the options lettered in the session's order and each procedure on a page carrying only its code; while it waits the finalist cannot take the test online, no sweep grades it and the classification stays provisional; it is captured after the test and graded as any submission, marked «en papel»; a typing mistake is corrected with a reason, logged with who, when, before and after; additive `active_exam_sessions.paper_by`, `paper_at`, `exam_sessions.paper`, `exam_paper_captures` (both engines, `SCHEMA_VERSION` 20) | closed |
 
 ## Clarifications
 
@@ -363,6 +367,29 @@ request that completes a delivery marks it closed and fills all its rows.
 - A co-organiser reads what the author reads: the author's students, by display name — spec 009 FR-013
   still keeps identifications to the admin; a grade they give is recorded with them (AB3). A
   read-only account (OB) is never a co-organiser.
+
+### Session 2026-12-05 (delivery PA)
+
+- The December version of the project takes the final in Oulad on each finalist's phone, the
+  institution's tablets as a backup and paper as the last alternative; on paper, Oulad had no way
+  to record the answers, so the grade, the classification, the record and the board's awards would
+  be computed by hand. The user asked for the capture of the paper sheets (2026-12-05: «hagamos la
+  captura en papel»), as an extraordinary plan kept available in case something out of the
+  ordinary happens.
+- Q: One printed version per grade or one sheet per finalist? → A: one sheet per finalist (user,
+  2026-12-05: «con hoja por finalista»): each sheet is an attempt drawn as an online start draws it
+  (SO, AL), so the paper keeps the draw and the order of options of the phone.
+- A finalist whose phone attempt is running gets that attempt continued on paper — the same items
+  in the same order — and the options it saved come pre-marked in the capture, to compare with the
+  sheet.
+- A procedure is captured as the photo of its page — it goes to the AI and the queue by its code
+  (AB2, AB3), so the teacher may still grade it by hand — or marked blank (0); the sheet's
+  procedure pages carry only the answer code, never the name.
+- A typing mistake is corrected with a reason, logged with who, when, before and after, as a
+  manual grade is (AB3); a procedure's grade is the queue's, never the correction's. Double entry
+  (a second teacher typing the same sheet) is not done: the capture shows a review of every letter
+  before it saves, and the correction covers a mistake found later.
+- The author and the co-organisers (OR) prepare, capture and correct sheets.
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -757,6 +784,30 @@ edit.
 3. **US20-AS3** — **Given** a co-organiser, **When** they try to edit, assign, duplicate or archive
    the template, **Then** it is refused and the template is unchanged.
 
+### User Story 21 - If the final falls back to paper, its sheets enter Oulad (Priority: P3) — PA
+
+**Why this priority**: an extraordinary plan — the final runs in Oulad on the finalists' phones —
+but if the room cannot take it there, the podium, the main prize and the record must not be
+computed by hand.
+
+**Independent Test**: on both engines, the organiser prepares sheets for three finalists (one
+new, one continued from a phone, one refused), prints them, captures one with a photo and one with
+a blank procedure, and corrects a typing mistake; the classification, the board and the record
+follow.
+
+**Acceptance Scenarios**:
+
+1. **US21-AS1** — **Given** the final's finalists, **When** the organiser prepares their sheets,
+   **Then** each gets one sheet — a new attempt, or their running attempt continued on paper — with
+   their code, the options lettered in the session's order and each procedure's code, and while
+   it waits the finalist cannot take the test online and their block stays provisional.
+2. **US21-AS2** — **Given** a printed sheet answered on paper, **When** the organiser captures the
+   letters, the short answers and each procedure's photo, **Then** it is graded and recorded as a
+   submission marked «en papel», with who captured it, and the procedure goes to the queue.
+3. **US21-AS3** — **Given** a captured sheet with a letter typed wrong, **When** the organiser
+   corrects it with a reason, **Then** the grade follows and the correction is logged with who,
+   when, before and after, and the record counts it.
+
 ### Edge Cases
 
 - **A student moved to another group** keeps their first submissions; the former teacher keeps
@@ -770,6 +821,9 @@ edit.
 - **A template with no assignment**, shown to every enrolled student on `main`, is a draft from the
   switch on (FR-030): students see it again once the teacher assigns it. The precheck counts such
   templates before the switch (`docs/transfer.md` § 6; owner, 2026-10-21).
+- **A sheet on paper and the phone** (PA): a finalist whose sheet waits for its capture is told, on
+  the phone, that they take the test on paper; once captured, the sheet is an attempt like any
+  other, so a test of one attempt is then over for them.
 - **A group without a course** ranks a student linked to it by their main group on their overall
   rating (the teacher reviews every course, spec 001 FR-028d) and a student linked to it only by an
   enrolment in course X on X (FR-041a, N7).
@@ -1082,6 +1136,36 @@ edit.
 - **FR-116** [CHANGE]: A teacher who neither wrote nor co-organises a template shall read nothing
   of it: 403 for the template's routes, 404 for one of its open answers (FR-065).
 
+**The final's sheets on paper (PA)**
+
+- **FR-117** [CHANGE]: When the author or a co-organiser of a template prepares sheets on paper
+  for some of its students — those of its groups (by main group) who may take it, for a later
+  phase its previous phase's qualifiers (FR-098) — the system shall give each one sheet: the sheet
+  already waiting, else their running attempt continued on paper, else a new attempt drawn as an
+  online start draws it (FR-028, FR-074 … FR-076); a student with no attempt left, or not among
+  the template's students, gets none, and the response says why.
+- **FR-118** [CHANGE]: A sheet shall print the template's title and time, the student's display
+  name, institution and board code (FR-107), each item in the session's order with its options in
+  the session's order lettered A, B, …, a box per short question, and each procedure on a page of
+  its own carrying only its answer code (FR-082); never the correct option.
+- **FR-119** [CHANGE]: While a student's sheet waits for its capture, the system shall refuse to
+  start, resume, save or submit that template online for them (409, saying the test is on paper),
+  leave it out of their lists, never grade it as an attempt that ran out (FR-089) nor count it as an
+  attempt used, show them on the board as on paper, and keep their classification block
+  provisional (FR-094).
+- **FR-120** [CHANGE]: When the author or a co-organiser captures a sheet — the option marked per
+  item or none, the text of each short answer, and for each procedure the photo of its page or the
+  mark «en blanco» (422 without one or the other) — the system shall grade and record it as a
+  submission (FR-062, FR-063), marked as captured from paper, with who captured it and what was
+  typed logged in the same transaction; a sheet is captured once (409 after).
+- **FR-121** [CHANGE]: When the author or a co-organiser corrects a captured sheet's options or
+  short answers with a reason (5–500 characters), the system shall regrade it in one transaction
+  and log the correction with who, when, the reason, before and after; a correction that changes
+  nothing, or one before the capture, is refused; a procedure's grade stays the queue's (FR-066).
+- **FR-122** [CHANGE]: The classification, the record and the institutions' report shall read a
+  captured sheet as the attempt it is; the record shall note a sheet captured from paper and its
+  typing corrections, and a sheet still to capture (FR-100).
+
 **Templates and results (X2)**
 
 - **FR-030** [CHANGE]: While a template has no assignment, the system shall show it to no student
@@ -1137,6 +1221,8 @@ edit.
 - **Exam session**: one student's start and submission; graded on the server; never moves a
   rating.
 - **Teacher's student set**: the students the console, metrics and exports describe.
+- **Sheet on paper** (PA): an attempt a teacher printed for a student, waiting for its capture or
+  captured — then a submission marked so, with every capture and correction logged.
 - **Basis**: the rating a set of the console is ranked on — a course's rating, or the mean of the
   courses that link each student to the teacher (FR-041a, FR-041b).
 
@@ -1199,6 +1285,8 @@ spec 001 FR-024m (delivery PM). The earlier approval of a 409 was withdrawn.
   figures of FR-086 … FR-088 (OB).
 - A co-organiser who edits or assigns a template, co-organisers added by the admin, and the
   co-organised templates in the teacher's XLSX export or the institutions' report (OR).
+- Reading the marks of a sheet automatically, double entry of a sheet, sheets for a practice test
+  and a server-side PDF of the sheets: the browser prints them (PA).
 
 ## Traceability *(mandatory)*
 
@@ -1368,3 +1456,12 @@ closes their delivery.
 | FR-114 | OR | `tests/integration/test_spec006_or_organizers.py::test_spec006_or_the_author_adds_colleagues_to_several_templates`<br>`frontend/e2e/spec006-or-organizers.spec.ts › una coorganizadora ve de quién es la prueba, la revisa sin editarla y puede dejarla` |
 | FR-115 | OR | `tests/integration/test_spec006_or_organizers.py::test_spec006_or_a_coorganiser_grades_and_sees_but_never_edits` |
 | FR-116 | OR | `tests/integration/test_spec006_or_organizers.py::test_spec006_or_a_coorganiser_grades_and_sees_but_never_edits`<br>`tests/integration/test_spec006_or_organizers.py::test_spec006_or_removing_a_coorganiser_and_leaving` |
+| US21-AS1 | PA | `tests/integration/test_spec006_pa_paper.py::test_spec006_pa_one_sheet_per_finalist_blocks_the_test_online`<br>`frontend/e2e/spec006-pa-paper.spec.ts › prepara la hoja de una finalista y la imprime con su código y sus opciones con letra` |
+| US21-AS2 | PA | `tests/integration/test_spec006_pa_paper.py::test_spec006_pa_a_captured_sheet_is_an_attempt_marked_on_paper`<br>`frontend/e2e/spec006-pa-paper.spec.ts › digita la hoja con un procedimiento en blanco y luego corrige una letra con su motivo` |
+| US21-AS3 | PA | `tests/integration/test_spec006_pa_paper.py::test_spec006_pa_a_blank_procedure_and_a_correction_with_its_reason`<br>`frontend/e2e/spec006-pa-paper.spec.ts › digita la hoja con un procedimiento en blanco y luego corrige una letra con su motivo` |
+| FR-117 | PA | `tests/integration/test_spec006_pa_paper.py::test_spec006_pa_one_sheet_per_finalist_blocks_the_test_online`<br>`frontend/e2e/spec006-pa-paper.spec.ts › prepara la hoja de una finalista y la imprime con su código y sus opciones con letra` |
+| FR-118 | PA | `tests/integration/test_spec006_pa_paper.py::test_spec006_pa_one_sheet_per_finalist_blocks_the_test_online`<br>`frontend/e2e/spec006-pa-paper.spec.ts › prepara la hoja de una finalista y la imprime con su código y sus opciones con letra` |
+| FR-119 | PA | `tests/integration/test_spec006_pa_paper.py::test_spec006_pa_one_sheet_per_finalist_blocks_the_test_online`<br>`tests/integration/test_spec006_pa_paper.py::test_spec006_pa_a_waiting_sheet_is_never_swept_nor_counted`<br>`tests/unit/domain/test_spec006_pa_paper.py::test_spec006_pa_a_waiting_sheet_keeps_the_block_provisional` |
+| FR-120 | PA | `tests/integration/test_spec006_pa_paper.py::test_spec006_pa_a_captured_sheet_is_an_attempt_marked_on_paper`<br>`tests/integration/test_spec006_pa_paper.py::test_spec006_pa_a_blank_procedure_and_a_correction_with_its_reason`<br>`frontend/e2e/spec006-pa-paper.spec.ts › digita la hoja con un procedimiento en blanco y luego corrige una letra con su motivo` |
+| FR-121 | PA | `tests/integration/test_spec006_pa_paper.py::test_spec006_pa_a_blank_procedure_and_a_correction_with_its_reason`<br>`frontend/e2e/spec006-pa-paper.spec.ts › digita la hoja con un procedimiento en blanco y luego corrige una letra con su motivo` |
+| FR-122 | PA | `tests/integration/test_spec006_pa_paper.py::test_spec006_pa_a_captured_sheet_is_an_attempt_marked_on_paper`<br>`tests/integration/test_spec006_pa_paper.py::test_spec006_pa_a_blank_procedure_and_a_correction_with_its_reason`<br>`tests/unit/domain/test_spec006_pa_paper.py::test_spec006_pa_the_record_notes_paper_sheets` |
