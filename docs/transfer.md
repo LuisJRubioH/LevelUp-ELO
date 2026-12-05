@@ -276,8 +276,9 @@ the address (§ 3.2), only public registration's per-address limit, which then c
 3. **Storage:** export the `procedimientos` bucket (procedure images). The dashboard has no bulk
    download; `python scripts/backup_storage_bucket.py --out backup-procedimientos-YYYYMMDD
    --database-url "$MIGRATION_DATABASE_URL"` saves every object with a SHA-256 manifest and checks
-   that each `procedure_submissions.storage_url` is in the backup (needs `SUPABASE_URL`,
-   `SUPABASE_KEY`).
+   that each `procedure_submissions.storage_url` and `exam_open_answers.storage_url` is in the
+   backup (needs `SUPABASE_URL`, `SUPABASE_KEY`). A phase of the olympiad has its own copies and
+   their proof: `docs/respaldos-fases.md` (spec 006 BK).
 4. **Record the legacy rating state** for the reconciliation audit (§ 5) — row counts of
    `student_topic_elo`, `users` (with `current_elo`), `attempts` and `exam_sessions`.
 5. Keep the dump and the export until § 6 passes. The dump holds student data: never commit it.

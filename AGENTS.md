@@ -53,6 +53,12 @@ on a server and database of its own; `prepare` / `run` take a rehearsal deployme
 name in `--confirm`. It talks only HTTP, invents every account and refuses production
 (`levelup-elo.onrender.com`, any `*.vercel.app`). Details: `docs/arquitectura.md` § Capacidad.
 
+**Phase backups** (spec 006 BK): `python scripts/backup_phase.py backup --database-url … --out …
+--label … --templates … --bucket --encrypt` copies the `public` schema and the bucket, recording in
+the dump's own snapshot each table's rows and fingerprint and the phase's counts; `verify --backup …
+--scratch-url …` restores it into an empty local database and compares. Only reads the source;
+counts on screen, never student data. The day's runbook: [`docs/respaldos-fases.md`](docs/respaldos-fases.md).
+
 ### Verify before saying "done"
 
 Bash / Git Bash / CI:
