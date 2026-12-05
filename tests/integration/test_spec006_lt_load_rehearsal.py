@@ -7,6 +7,7 @@ a drop, upload the procedure's photo and submit. The local mode runs both on its
 import asyncio
 import subprocess
 import sys
+import uuid
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -28,13 +29,21 @@ def _fresh_limits():
     limiter.reset()
 
 
-def _prepare(client, students=6):
-    from api.config import settings
+def _admin(repo) -> tuple[str, str]:
+    """An admin of the rehearsal's own: CI's integration job sets no ADMIN_PASSWORD."""
+    username, password = f"lt_admin_{uuid.uuid4().hex[:8]}", "lt-admin-password-1"
+    ok, message = repo.register_user(username, password, "teacher")
+    assert ok, message
+    sql(repo, "UPDATE users SET role = 'admin', approved = 1 WHERE username = ?", (username,))
+    return username, password
 
+
+def _prepare(repo, client, students=6):
+    admin_user, admin_password = _admin(repo)
     return lt.prepare(
         client,
-        admin_user=settings.admin_user,
-        admin_password=settings.admin_password,
+        admin_user=admin_user,
+        admin_password=admin_password,
         students=students,
         institutions=2,
         grade=8,
@@ -58,7 +67,7 @@ def test_spec006_lt_prepare_builds_the_rehearsal_through_the_api(repo, client):
     with grade 8 and «Olimpiada 8.°», the invented students imported into them as semillero of
     grade 8 with access ending in two days, and a test of eight items drawing four, with a short
     and a procedure question, assigned to both groups. The plan holds only invented credentials."""
-    plan = _prepare(client)
+    plan = _prepare(repo, client)
 
     assert plan["course_id"] == "olimpiada_8" and len(plan["students"]) == 6
     assert all(s["username"] == s["password"] for s in plan["students"])
@@ -100,7 +109,7 @@ def test_spec006_lt_the_students_take_the_test_and_the_report_passes(repo, clien
     saves each of their four answers, drops halfway and resumes the same session, saves the short
     answer, uploads the photo and submits; the report counts each step and passes, and the
     database holds one submission and one photo per student."""
-    plan = _prepare(client)
+    plan = _prepare(repo, client)
     settings = lt.RunSettings(ramp=0, think=(0, 0), resume_share=1.0, photo_kb=5, seed=3)
 
     summary = asyncio.run(lt.run(_asgi_clients(), plan, settings))
