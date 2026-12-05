@@ -55,10 +55,12 @@ The code whose behaviour this spec defines. A path shared with another spec belo
 - `frontend/src/pages/Admin/Import.tsx` — «Importar estudiantes»
 - `frontend/src/pages/DisplayName.tsx` — the student's own identification and locked name
 - `scripts/measure_import.py` — the 500-student measurement (SC-002)
-- `frontend/src/pages/Admin/Groups.tsx` — GI: the groups' institution and grade, the filter of
+- `frontend/src/pages/Admin/Groups.tsx` — GI and EA: the groups' institution and grade, the end
+  of access of whole institutions; GI: the filter of
   groups without one, the edit
 - `frontend/src/pages/Admin/Audit.tsx` — GI: the edit's audit entry
-- `frontend/src/api/teacher.ts` — GI: `adminApi`, the edit's call and the group's fields
+- `frontend/src/api/teacher.ts` — GI: `adminApi`, the edit's call and the group's fields; EA: the
+  end of access's call
 - `src/domain/identity.py` — GI: `comparable_key`, spec 004's comparison of names for two
   institutions (FR-024; shared with spec 007 G2)
 
@@ -69,6 +71,7 @@ The code whose behaviour this spec defines. A path shared with another spec belo
 | **I1** | The whole import: mapping, preview, confirmation, credentials, re-import, linking, who sees the identification, the name of an imported account, audit and limits | After spec 004's E3, whose creation and expiry rules it reuses; once the owner sends the form's columns (N1). | closed |
 | **GI** | A group's institution and grade: the admin edits them on an existing group, audited, and finds the groups without one (US4, FR-019 … FR-024) | Code after I1 is merged (its `groups.institution` and `groups.grade`, schema 8); before spec 007's G2, which refuses a student whose main group has no institution (spec 007 O-G5). | closed |
 | **GB** | Groups in a batch (2027 municipal olympiad): the admin creates, for one teacher, one group per institution × grade — named, labelled with the institution and grade the import pairs rows with, and with the grade's olympiad course — after a preview that names what exists already (US5, FR-025 … FR-027) | After GI and spec 008 O (the olympiad courses). | closed |
+| **EA** | The end of access of whole institutions (2027 municipal olympiad, at its close): the admin ticks institutions and writes one last day; a preview counts, per institution, its students (by their main group) and read-only accounts, its test users apart, how many take the day and how many keep an earlier one; confirmed with the preview's digest, every chosen account without a last day or with a later one takes it in one transaction, each change recorded as spec 004's (US6, FR-028 … FR-031) | After GB; spec 004's last day of access (E3) and spec 006 OB's read-only accounts. | closed |
 
 ## Clarifications
 
@@ -187,6 +190,24 @@ shared views.
   batch can be run again after a correction. Each group is created through the one-by-one path,
   with its checks (approved teacher, existing course, unique name per teacher).
 
+### Session 2026-12-05 (delivery EA)
+
+- The olympiad's students of the municipality's institutions are imported with a last day of
+  access (spec 004 FR-046), but the day can change — the final moves, an import was run without
+  one — and today the admin sets it account by account. The user chose this part on 2026-12-05
+  («Fin de acceso masivo»): one step from the admin, with a preview first.
+- An account belongs to an institution as spec 007 G2 reads it: a student by their main group's
+  institution, compared by the key of FR-024; a read-only account (spec 006 OB) by the institution
+  it observes, unless the admin leaves those out. The organiser's own institution is simply not
+  ticked; the system does not guess which one it is.
+- The batch only brings a last day forward or gives one: an account that already ends that day or
+  earlier keeps its day, and extending or removing a day stays one account at a time
+  (spec 004 FR-050). A test user is never touched (R6). A day before today is refused, so a typing slip does
+  not end every account at once; today itself is allowed and ends access at midnight.
+- The preview carries a digest of the accounts and the day; a confirmation whose accounts changed
+  meanwhile is refused (409), as the import's confirmation is (FR-003). The preview counts and never
+  names an account.
+
 ## User Scenarios & Testing *(mandatory)*
 
 ### User Story 1 - The admin imports a class from a Forms export (Priority: P1) — I1
@@ -285,6 +306,28 @@ institutions and two grades for a teacher; a second run skips them.
 3. **US5-AS3** — **Given** groups already created, **When** the admin runs the batch again — even
    with an institution written in another case — **Then** those pairs are skipped and only the
    missing ones are created.
+
+### User Story 6 - At the olympiad's close, the other institutions' accounts end together (Priority: P2) — EA
+
+**Why this priority**: hundreds of imported accounts of other institutions must stop on one day;
+setting it account by account is slow and leaves some open.
+
+**Independent Test**: on both engines, the admin previews the end of access of two institutions —
+with a test user, an account ending earlier, a read-only account and a third institution left
+open — confirms it, and finds each account as expected and each change recorded.
+
+**Acceptance Scenarios**:
+
+1. **US6-AS1** — **Given** institutions the admin ticks and a last day, **When** the admin reviews
+   them, **Then** each institution shows its students, its read-only accounts, its test users apart,
+   how many take the day and how many keep an earlier one, and nothing changes.
+2. **US6-AS2** — **Given** that preview, **When** the admin confirms it, **Then** each chosen account
+   without a last day or with a later one ends on that day, each change is recorded as a
+   one-by-one change, and test users, earlier days and the institutions not ticked stay as they
+   were.
+3. **US6-AS3** — **Given** accounts that changed since the preview, a day before today or someone
+   other than the admin, **When** the batch is confirmed, **Then** it is refused and nothing
+   changes.
 
 ### Edge Cases
 
@@ -394,6 +437,26 @@ institutions and two grades for a teacher; a second run skips them.
 - **FR-027** [CHANGE]: The system shall mark, and skip on confirmation, every row whose institution
   (by the key of FR-024) and grade already belong to a group.
 
+**The end of access of whole institutions (EA)**
+
+- **FR-028** [CHANGE]: The system shall choose, for the institutions the admin gives (by the key of
+  FR-024), every student whose main group has that institution and — unless the admin leaves them
+  out — every read-only account (spec 006 OB) observing it; a test user is counted apart and never
+  chosen; an account whose last day is already the given day or earlier keeps it, and every other
+  chosen account takes it.
+- **FR-029** [CHANGE]: When the admin reviews the batch, the system shall return, changing nothing,
+  per institution its students, read-only accounts, test users, the accounts that take the day and
+  those that keep an earlier one, the totals and a digest of the accounts and the day — never an
+  account's name or username; no institution, more than 40, one over 200 characters, no day, a day
+  not written `YYYY-MM-DD` or a day before today in Colombia is refused with 400.
+- **FR-030** [CHANGE]: When the admin confirms with the preview's digest, the system shall give the
+  day to the chosen accounts in one transaction, each locked and changed only while it still has
+  no last day or a later one; a confirmation whose digest is missing or no longer matches the
+  accounts is refused with 409 and changes nothing; only an active admin may confirm.
+- **FR-031** [CHANGE]: Each change shall be recorded as spec 004's change of a last day
+  (`access_until_changed`, the admin, the account, the day), marked «en bloque», and the account
+  then expires as any account with that last day (spec 004 FR-047 … spec 004 FR-052).
+
 ### Key Entities
 
 - **Identification link**: an account's identification, text of digits as given, unique among
@@ -461,6 +524,9 @@ institutions and two grades for a teacher; a second run skips them.
   table. A group's institution edited by its teacher.
 - GB: one teacher per institution or per grade in a batch, editing or deleting groups in a batch,
   reading the institutions from the form itself.
+- EA: extending or removing a last day in a batch, ending teachers' accounts other than read-only
+  ones, a list of the accounts by name in the preview, and marking which institution is the
+  organiser's.
 
 ## Traceability *(mandatory)*
 
@@ -520,3 +586,10 @@ PostgreSQL (SC-004). GI's rows (closed) are filled the same way: the repository 
 | FR-025 | GB | `tests/integration/test_spec009_gb_groups.py::test_spec009_gb_the_preview_lists_every_institution_and_grade`<br>`tests/integration/test_spec009_gb_groups.py::test_spec009_gb_what_is_refused`<br>`tests/unit/domain/test_spec009_gb_plan.py::test_spec009_gb_one_row_per_institution_and_grade`<br>`tests/unit/domain/test_spec009_gb_plan.py::test_spec009_gb_what_the_plan_refuses`<br>`frontend/e2e/spec009-gb-groups.spec.ts › el admin revisa y crea los grupos de la olimpiada en un paso` |
 | FR-026 | GB | `tests/integration/test_spec009_gb_groups.py::test_spec009_gb_confirming_creates_them_for_the_teacher`<br>`tests/integration/test_spec009_gb_groups.py::test_spec009_gb_what_is_refused`<br>`frontend/e2e/spec009-gb-groups.spec.ts › el admin revisa y crea los grupos de la olimpiada en un paso` |
 | FR-027 | GB | `tests/integration/test_spec009_gb_groups.py::test_spec009_gb_a_pair_that_has_a_group_is_skipped`<br>`tests/unit/domain/test_spec009_gb_plan.py::test_spec009_gb_a_pair_with_a_group_exists_and_no_olympiad_no_course` |
+| US6-AS1 | EA | `tests/integration/test_spec009_ea_access_batch.py::test_spec009_ea_the_preview_counts_each_institution_and_changes_nothing`<br>`frontend/e2e/spec009-ea-access.spec.ts › el admin pone el último día a las cuentas de otras instituciones en un paso` |
+| US6-AS2 | EA | `tests/integration/test_spec009_ea_access_batch.py::test_spec009_ea_confirming_gives_the_day_and_records_each_change`<br>`frontend/e2e/spec009-ea-access.spec.ts › el admin pone el último día a las cuentas de otras instituciones en un paso` |
+| US6-AS3 | EA | `tests/integration/test_spec009_ea_access_batch.py::test_spec009_ea_what_is_refused` |
+| FR-028 | EA | `tests/integration/test_spec009_ea_access_batch.py::test_spec009_ea_confirming_gives_the_day_and_records_each_change`<br>`tests/integration/test_spec009_ea_access_batch.py::test_spec009_ea_without_observers_only_students`<br>`tests/unit/domain/test_spec009_ea_access_plan.py::test_spec009_ea_who_takes_the_day_and_who_keeps_an_earlier_one`<br>`tests/unit/domain/test_spec009_ea_access_plan.py::test_spec009_ea_read_only_accounts_go_by_the_institution_they_observe` |
+| FR-029 | EA | `tests/integration/test_spec009_ea_access_batch.py::test_spec009_ea_the_preview_counts_each_institution_and_changes_nothing`<br>`tests/integration/test_spec009_ea_access_batch.py::test_spec009_ea_what_is_refused`<br>`tests/unit/domain/test_spec009_ea_access_plan.py::test_spec009_ea_the_digest_names_the_accounts_and_the_day`<br>`tests/unit/domain/test_spec009_ea_access_plan.py::test_spec009_ea_what_the_plan_refuses`<br>`frontend/e2e/spec009-ea-access.spec.ts › el admin pone el último día a las cuentas de otras instituciones en un paso` |
+| FR-030 | EA | `tests/integration/test_spec009_ea_access_batch.py::test_spec009_ea_confirming_gives_the_day_and_records_each_change`<br>`tests/integration/test_spec009_ea_access_batch.py::test_spec009_ea_what_is_refused`<br>`frontend/e2e/spec009-ea-access.spec.ts › el admin pone el último día a las cuentas de otras instituciones en un paso` |
+| FR-031 | EA | `tests/integration/test_spec009_ea_access_batch.py::test_spec009_ea_confirming_gives_the_day_and_records_each_change` |

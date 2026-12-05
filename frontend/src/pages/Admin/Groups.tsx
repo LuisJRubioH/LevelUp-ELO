@@ -7,6 +7,9 @@
  * grupos siguen sin institución, puede mostrar solo esos y edita la institución y el grado de cada
  * uno. Las instituciones ya registradas se ofrecen al escribir (una por clave, del servidor), otro
  * grupo con la misma institución y grado se nombra antes de guardar, y ningún estudiante cambia.
+ *
+ * Spec 009 EA (FR-028 … FR-031): al cerrar la olimpiada, el admin marca las instituciones y da un
+ * último día de acceso a todas sus cuentas en un paso, después de revisar cuántas lo toman.
  */
 
 import { useId, useState } from "react";
@@ -16,6 +19,7 @@ import { useTranslation } from "react-i18next";
 import { ApiError } from "../../api/client";
 import { adminApi } from "../../api/teacher";
 import type {
+  AccessBatchReply,
   AdminGroup,
   GroupBatchReply,
   GroupInstitutionResult,
@@ -447,6 +451,206 @@ function GroupBatch({ onCreated }: { onCreated: () => void }) {
   );
 }
 
+// ── Spec 009 EA: one last day of access for whole institutions ──────────────
+
+function AccessBatch() {
+  const { t } = useTranslation();
+  const qc = useQueryClient();
+  const [open, setOpen] = useState(false);
+  const [chosen, setChosen] = useState<string[]>([]);
+  const [day, setDay] = useState("");
+  const [observers, setObservers] = useState(true);
+  const [plan, setPlan] = useState<AccessBatchReply | null>(null);
+  const [error, setError] = useState<string | null>(null);
+  const [busy, setBusy] = useState(false);
+
+  const { data: recorded } = useQuery({
+    queryKey: ["admin-institutions"],
+    queryFn: adminApi.institutions,
+    enabled: open,
+    staleTime: 30_000,
+  });
+  const institutions = recorded?.institutions ?? [];
+
+  const reset = () => setPlan(null);
+
+  const send = async (dryRun: boolean) => {
+    if (chosen.length === 0 || !day) {
+      setError(t("adminGroups.accessNeedsChoice"));
+      return;
+    }
+    setBusy(true);
+    setError(null);
+    try {
+      const reply = await adminApi.accessUntilBatch({
+        institutions: chosen,
+        access_until: day,
+        include_observers: observers,
+        dry_run: dryRun,
+        digest: dryRun ? undefined : plan?.digest,
+      });
+      setPlan(reply);
+      if (!dryRun) {
+        qc.invalidateQueries({ queryKey: ["admin-users"] });
+        qc.invalidateQueries({ queryKey: ["admin-account-audit"] });
+      }
+    } catch (err) {
+      setPlan(null);
+      setError(err instanceof ApiError ? err.detail : t("adminGroups.accessError"));
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  const toggle = (institution: string) => {
+    setChosen((prev) =>
+      prev.includes(institution) ? prev.filter((i) => i !== institution) : [...prev, institution],
+    );
+    reset();
+  };
+
+  if (!open) {
+    return (
+      <Button variant="secondary" onClick={() => setOpen(true)}>
+        {t("adminGroups.accessOpen")}
+      </Button>
+    );
+  }
+
+  const columns: [keyof AccessBatchReply["institutions"][number], string][] = [
+    ["students", "adminGroups.accessColStudents"],
+    ["observers", "adminGroups.accessColObservers"],
+    ["test_users", "adminGroups.accessColTest"],
+    ["change", "adminGroups.accessColChange"],
+    ["kept", "adminGroups.accessColKept"],
+  ];
+
+  return (
+    <section
+      aria-label={t("adminGroups.accessTitle")}
+      className="bg-slate-800 border border-slate-700 border-l-2 border-l-[color:var(--color-partial)] rounded-xl p-4 space-y-3"
+    >
+      <h3 className="text-sm font-semibold text-slate-100">{t("adminGroups.accessTitle")}</h3>
+      <p className="text-xs text-slate-400">{t("adminGroups.accessIntro")}</p>
+      <fieldset className="space-y-1">
+        <legend className="text-xs text-slate-400 mb-1">{t("adminGroups.accessInstitutions")}</legend>
+        {institutions.length === 0 ? (
+          <p className="text-xs text-slate-500">{t("adminGroups.accessNone")}</p>
+        ) : (
+          <div className="grid gap-1 sm:grid-cols-2 max-h-56 overflow-y-auto">
+            {institutions.map((r) => (
+              <label key={r.institution} className="flex items-center gap-2 text-sm text-slate-300">
+                <input
+                  type="checkbox"
+                  checked={chosen.includes(r.institution)}
+                  onChange={() => toggle(r.institution)}
+                />
+                <span className="text-slate-200">{r.institution}</span>
+                <span className="text-xs text-slate-500">
+                  {t("adminGroups.accessGroups", { count: r.groups })}
+                </span>
+              </label>
+            ))}
+          </div>
+        )}
+      </fieldset>
+      <label className="block text-xs text-slate-400">
+        {t("adminGroups.accessDay")}
+        <input
+          type="date"
+          value={day}
+          onChange={(e) => {
+            setDay(e.target.value);
+            reset();
+          }}
+          className="mt-1 block bg-slate-900 border border-slate-600 rounded-lg px-3 py-1.5 text-sm text-slate-200 tabular-nums"
+        />
+      </label>
+      <label className="flex items-center gap-2 text-sm text-slate-300">
+        <input
+          type="checkbox"
+          checked={observers}
+          onChange={(e) => {
+            setObservers(e.target.checked);
+            reset();
+          }}
+        />
+        {t("adminGroups.accessObservers")}
+      </label>
+      {error && (
+        <p role="alert" className="text-xs text-red-300">
+          {error}
+        </p>
+      )}
+      {plan && (
+        <motion.div
+          initial={{ opacity: 0, y: -4 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.18, ease: "easeOut" }}
+          className="space-y-2"
+        >
+          <p role="status" className="text-xs text-slate-300">
+            {plan.dry_run
+              ? t("adminGroups.accessPlan", {
+                  count: plan.change,
+                  kept: plan.kept,
+                  day: plan.access_until,
+                })
+              : t("adminGroups.accessDone", { count: plan.changed ?? 0, day: plan.access_until })}
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full text-xs">
+              <thead>
+                <tr className="text-slate-500 border-b border-slate-700">
+                  <th className="px-2 py-1 text-left">{t("adminGroups.accessColInstitution")}</th>
+                  {columns.map(([key, label]) => (
+                    <th key={key} className="px-2 py-1 text-right">
+                      {t(label)}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-700/50">
+                {plan.institutions.map((row) => (
+                  <tr key={row.institution}>
+                    <td className="px-2 py-1 text-slate-200">{row.institution}</td>
+                    {columns.map(([key]) => (
+                      <td
+                        key={key}
+                        className={
+                          "px-2 py-1 text-right tabular-nums " +
+                          (key === "change"
+                            ? "font-semibold text-[color:var(--color-partial)]"
+                            : "text-slate-300")
+                        }
+                      >
+                        {row[key]}
+                      </td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </motion.div>
+      )}
+      <div className="flex flex-wrap gap-2">
+        <Button variant="secondary" disabled={busy} onClick={() => send(true)}>
+          {t("adminGroups.accessReview")}
+        </Button>
+        {plan?.dry_run && plan.change > 0 && (
+          <Button disabled={busy} onClick={() => send(false)}>
+            {t("adminGroups.accessConfirm", { count: plan.change })}
+          </Button>
+        )}
+        <Button variant="ghost" onClick={() => setOpen(false)}>
+          {t("adminGroups.batchClose")}
+        </Button>
+      </div>
+    </section>
+  );
+}
+
 export function AdminGroups() {
   const { t } = useTranslation();
   const qc = useQueryClient();
@@ -525,7 +729,14 @@ export function AdminGroups() {
         {t("adminGroups.warning")}
       </div>
 
-      <GroupBatch onCreated={() => qc.invalidateQueries({ queryKey: ["admin-groups"] })} />
+      <div className="space-y-3">
+        <div>
+          <GroupBatch onCreated={() => qc.invalidateQueries({ queryKey: ["admin-groups"] })} />
+        </div>
+        <div>
+          <AccessBatch />
+        </div>
+      </div>
 
       {deleteError && (
         <div

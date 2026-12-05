@@ -20,6 +20,8 @@ Endpoints del panel de administración:
   Spec 004 E3:
   POST /admin/students                  → crea un estudiante con contraseña temporal y grupo
   PUT  /admin/users/{id}/access-until   → fija, cambia, amplía o quita el último día de acceso
+  Spec 009 EA:
+  POST /admin/access-until/batch        → un último día para las cuentas de varias instituciones
   Spec 009 GI:
   PUT  /admin/groups/{id}/institution   → institución y grado de un grupo existente (auditado)
   GET  /admin/groups?without_institution=true → solo los grupos sin institución, con su número
@@ -43,7 +45,8 @@ from api.rate_limit import limiter
 from api.schemas.auth import DisplayNameRequest
 from api.schemas.teacher import ChangeGroupRequest
 from api.websocket.connections import EXPIRED_CODE, EXPIRED_REASON, close_user_sync
-from src.domain.identity import access_expired, comparable_key
+from src.domain.identity import access_expired, colombia_today, comparable_key
+from src.domain.student_import import access_batch_plan
 from src.infrastructure.security.hashing_service import generate_temporary_password
 
 router = APIRouter(
@@ -111,6 +114,17 @@ class AccessUntilRequest(BaseModel):
     """Spec 004 FR-050: `YYYY-MM-DD`, inclusive and in Colombian time; null removes it."""
 
     access_until: str | None = Field(default=None, max_length=20)
+
+
+class AccessBatchRequest(BaseModel):
+    """Spec 009 EA (FR-028 … FR-030): the institutions and the last day; `dry_run` returns the
+    plan, and the confirmation carries the plan's `digest`."""
+
+    institutions: list[str] = Field(..., max_length=200)
+    access_until: str | None = Field(default=None, max_length=20)
+    include_observers: bool = True
+    dry_run: bool = True
+    digest: str | None = Field(default=None, max_length=64)
 
 
 @router.post("/users/{user_id}/reset-password")
@@ -265,6 +279,39 @@ def change_access_until(user_id: int, body: AccessUntilRequest, user: CurrentUse
     if expired:
         close_user_sync(user_id, code=EXPIRED_CODE, reason=EXPIRED_REASON)
     return {"user_id": user_id, "access_until": access_until, "access_expired": expired}
+
+
+@router.post("/access-until/batch")
+def access_until_batch(body: AccessBatchRequest, user: CurrentUser, repo: RepoDep):
+    """Spec 009 EA (FR-028 … FR-031): el último día de acceso de todas las cuentas de las
+    instituciones elegidas — los estudiantes por la institución de su grupo principal y, si se
+    pide, las cuentas de solo lectura de esas instituciones —, nunca un usuario de prueba ni una
+    cuenta que ya termina ese día o antes. Primero la vista previa, con cuentas por institución
+    y nunca un nombre; la confirmación lleva su huella y se rechaza si la lista cambió. Cada cambio
+    queda registrado como el de una cuenta."""
+    plan, problems = access_batch_plan(
+        repo.get_access_batch_accounts(),
+        body.institutions,
+        body.access_until,
+        colombia_today(datetime.now(timezone.utc)),
+        include_observers=body.include_observers,
+    )
+    if problems:
+        raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail=" ".join(problems))
+    user_ids = plan.pop("user_ids")
+    if body.dry_run:
+        return {"dry_run": True, **plan}
+    if body.digest != plan["digest"]:
+        raise HTTPException(
+            status_code=status.HTTP_409_CONFLICT,
+            detail="Las cuentas cambiaron desde la vista previa: revísalas de nuevo.",
+        )
+    ok, message, changed = repo.set_access_until_batch(
+        user["user_id"], user_ids, plan["access_until"]
+    )
+    if not ok:
+        raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail=message)
+    return {"dry_run": False, **plan, "changed": changed}
 
 
 @router.put("/users/{user_id}/display-name")

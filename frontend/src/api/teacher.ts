@@ -1210,7 +1210,34 @@ export const adminApi = {
     teacher_id: number,
     body: { institutions: string[]; grades: number[]; olympiad: boolean; dry_run: boolean }
   ) => api.post<GroupBatchReply>(`/api/admin/teachers/${teacher_id}/groups/batch`, body),
+  // Spec 009 EA (FR-028 … FR-031): one last day of access for whole institutions.
+  accessUntilBatch: (body: {
+    institutions: string[];
+    access_until: string;
+    include_observers: boolean;
+    dry_run: boolean;
+    digest?: string;
+  }) => api.post<AccessBatchReply>("/api/admin/access-until/batch", body),
 };
+
+export interface AccessBatchInstitution {
+  institution: string;
+  students: number;
+  observers: number;
+  test_users: number;
+  change: number;
+  kept: number;
+}
+
+export interface AccessBatchReply {
+  dry_run: boolean;
+  access_until: string;
+  institutions: AccessBatchInstitution[];
+  change: number;
+  kept: number;
+  digest: string;
+  changed?: number;
+}
 
 export interface GroupBatchRow {
   institution: string;
