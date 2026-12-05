@@ -52,7 +52,11 @@ function Live({ templates }: { templates: string }) {
                     />
                   </span>
                   <span className="fb-count">
-                    {f.status === "not_started" ? "—" : `${f.right} aciertos`}
+                    {f.status === "not_started"
+                      ? "—"
+                      : f.status === "paper"
+                        ? "en papel"
+                        : `${f.right} aciertos`}
                     {f.status === "submitted" && " · entregó"}
                   </span>
                 </li>

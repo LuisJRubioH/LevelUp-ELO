@@ -17,6 +17,11 @@
   /* Ni sí ni no: cierra salvo en un caso, y ese caso es contenido. */
   --color-partial: #f59e0b;
 
+  /* Spec 006 PA: the sheets on paper print in ink on white, whatever the theme. */
+  --print-paper: #ffffff;
+  --print-ink: #111111;
+  --print-rule: #6b7280;
+
   /* Custom surface colors (dark = default) */
   --surface: #12121a;
   --canvas: #0a0a0f;

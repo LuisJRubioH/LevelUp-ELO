@@ -90,6 +90,10 @@ const Observer = lazy(() =>
 const FinalBoard = lazy(() =>
   import("./pages/Teacher/FinalBoard").then((m) => ({ default: m.FinalBoard }))
 );
+// Spec 006 PA: the sheets on paper, printed from a tab of their own.
+const PaperPrint = lazy(() =>
+  import("./pages/Teacher/PaperPrint").then((m) => ({ default: m.PaperPrint }))
+);
 
 // Admin — cargado bajo demanda
 const AdminUsers = lazy(() =>
@@ -319,6 +323,10 @@ export default function App() {
               <Route
                 path="/teacher/board"
                 element={<RequireRole role="teacher"><FinalBoard /></RequireRole>}
+              />
+              <Route
+                path="/teacher/paper-print"
+                element={<RequireRole role="teacher"><PaperPrint /></RequireRole>}
               />
 
               {/* ── Observador (solo lectura) ──────────────────────────── */}

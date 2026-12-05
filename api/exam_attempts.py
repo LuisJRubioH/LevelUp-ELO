@@ -46,6 +46,7 @@ def graded_attempts(repo, template_id: int, student_ids) -> dict:
                 "attempt_id": r.get("attempt_id"),
                 "submitted_at": r["submitted_at"],
                 "ran_out": bool(r.get("ran_out")),  # spec 006 GS, AC
+                "paper": bool(r.get("paper")),  # spec 006 PA
                 "mc": [0, 0],
             },
         )
@@ -61,6 +62,10 @@ def graded_attempts(repo, template_id: int, student_ids) -> dict:
                 rules["open_weight"],
             )
         counted[user_id] = counted_attempt(list(sessions.values()), rules["max_attempts"])
+    # Spec 006 PA (FR-119): a finalist whose sheet on paper waits for its capture.
+    paper_waiting = {
+        s["user_id"] for s in repo.list_template_paper_sheets(template_id) if not s["submitted"]
+    }
     return {
         "rows": rows,
         "rules": rules,
@@ -68,4 +73,5 @@ def graded_attempts(repo, template_id: int, student_ids) -> dict:
         "by_session": by_session,
         "attempts": attempts,
         "counted": counted,
+        "paper_waiting": paper_waiting,
     }

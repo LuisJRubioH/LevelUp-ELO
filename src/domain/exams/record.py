@@ -3,7 +3,8 @@ Spec 006 delivery AC (FR-099 … FR-102): a phase's record («acta»), from its 
 
 One table per institution and grade, in the classification's order: the rank, the student, the
 grade that counts, the tie-breaks' scores, the attempts, the status, and what the organisers must
-see beside a grade — sent when the time ran out, grades set by hand, a grade still pending. A
+see beside a grade — sent when the time ran out, grades set by hand, a grade still pending, a
+sheet on paper (spec 006 PA: captured, with its typing corrections, or still to capture). A
 record with a provisional block is a draft. The identification column is present only when the
 caller passes the identifications (the admin's record). Pure: no I/O; the files are drawn by the
 API.
@@ -38,6 +39,14 @@ def _notes(row: dict) -> str:
     notes = []
     if row.get("pending"):
         notes.append("nota pendiente")
+    if row.get("paper_waiting"):
+        notes.append("hoja en papel por digitar")
+    if row.get("paper"):
+        notes.append("hoja en papel")
+    corrections = row.get("paper_corrections") or 0
+    if corrections:
+        word = "corrección" if corrections == 1 else "correcciones"
+        notes.append(f"{corrections} {word} de digitación")
     if row.get("ran_out"):
         notes.append("enviado al agotarse el tiempo")
     manual = row.get("manual") or 0

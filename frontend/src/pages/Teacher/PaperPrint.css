@@ -1,0 +1,43 @@
+/* Spec 006 PA (FR-118): the sheets on paper. Ink on white, one sheet per finalist and each
+   procedure on its own page; the toolbar never prints. */
+.pp-root { background: var(--print-paper); color: var(--print-ink); min-height: 100vh; font-family: "Inter", system-ui, sans-serif; }
+.pp-msg { padding: 32px; color: var(--print-ink); background: var(--print-paper); }
+.pp-toolbar { position: sticky; top: 0; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 24px; background: var(--print-paper); border-bottom: 1px solid var(--print-rule); font-size: 14px; z-index: 1; }
+.pp-toolbar button { font: inherit; font-weight: 600; padding: 8px 18px; border-radius: 8px; border: 1px solid var(--print-ink); background: var(--print-ink); color: var(--print-paper); cursor: pointer; }
+.pp-sheet { max-width: 780px; margin: 0 auto; padding: 32px 24px 48px; }
+.pp-sheet + .pp-sheet { border-top: 2px dashed var(--print-rule); }
+.pp-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; border-bottom: 2px solid var(--print-ink); padding-bottom: 10px; margin-bottom: 12px; }
+.pp-head h1 { font-family: "Poppins", sans-serif; font-size: 20px; margin: 0; letter-spacing: -.01em; }
+.pp-head h2 { font-family: "Poppins", sans-serif; font-size: 17px; margin: 0; }
+.pp-head p { margin: 4px 0 0; font-size: 14px; }
+.pp-code { border: 2px solid var(--print-ink); border-radius: 8px; padding: 6px 12px; text-align: center; min-width: 120px; }
+.pp-code span { display: block; font-size: 10px; text-transform: uppercase; letter-spacing: .08em; }
+.pp-code strong { font-family: ui-monospace, monospace; font-size: 20px; letter-spacing: .08em; }
+.pp-rules { font-size: 12.5px; line-height: 1.45; margin: 0 0 16px; }
+.pp-items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+.pp-item { break-inside: avoid; }
+.pp-q { display: flex; gap: 8px; font-size: 14.5px; line-height: 1.5; }
+.pp-n { font-weight: 700; min-width: 24px; }
+.pp-img { max-width: 60%; max-height: 220px; margin: 8px 0 0 32px; display: block; }
+.pp-opts { list-style: none; margin: 6px 0 0 32px; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 18px; font-size: 14px; }
+.pp-opts li { display: flex; align-items: baseline; gap: 8px; }
+.pp-letter { display: inline-grid; place-items: center; width: 22px; height: 22px; border: 1.5px solid var(--print-ink); border-radius: 50%; font-size: 12px; font-weight: 700; flex: none; }
+.pp-short { margin-top: 18px; break-inside: avoid; font-size: 14px; }
+.pp-short h2 { font-size: 14px; margin: 0 0 4px; }
+.pp-box { height: 48px; border: 1.5px solid var(--print-ink); border-radius: 6px; margin-top: 8px; }
+.pp-proc { margin-top: 32px; font-size: 14px; }
+.pp-space { height: 560px; border: 1px solid var(--print-rule); border-radius: 6px; margin-top: 12px; }
+
+@media print {
+  @page { margin: 14mm; }
+  .pp-toolbar { display: none; }
+  .pp-sheet { max-width: none; padding: 0; }
+  .pp-sheet + .pp-sheet { border-top: 0; break-before: page; }
+  .pp-proc { break-before: page; margin-top: 0; }
+  .pp-space { height: 200mm; }
+}
+
+@media (max-width: 600px) {
+  .pp-opts { grid-template-columns: 1fr; }
+  .pp-head { flex-direction: column; }
+}

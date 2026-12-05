@@ -224,6 +224,21 @@ el acta y el tablero; no edita la prueba, no la asigna, no la duplica ni la arch
 exámenes la ve marcada «Coorganizas · de» y tu nombre, y puede dejarla cuando quiera. Tú la quitas
 desde la misma ventana.
 
+**Hojas en papel (plan extraordinario).** Si el día de la final la sala no puede presentar la
+prueba en Oulad, «Hojas en papel» en la tarjeta de la prueba prepara una hoja por finalista: elige
+a los finalistas y pulsa «Preparar e imprimir». Cada hoja es un intento sorteado como si empezara
+en el celular —o el intento que ya llevaba en el celular, con las mismas preguntas—, lleva su
+nombre, su institución y su código del tablero, las opciones con letra en su orden, un recuadro por
+respuesta corta y cada procedimiento en una hoja aparte que solo lleva su código (no el nombre).
+Mientras la hoja espera, el finalista no puede presentar la prueba en línea, el tablero lo muestra
+«en papel» y la clasificación sigue provisional. Al terminar, «Digitar» pide la letra marcada en
+cada pregunta, el texto de cada respuesta corta y, por procedimiento, la foto de su hoja o «en
+blanco»; «Revisar» te muestra todo antes de guardar. La hoja queda calificada como cualquier
+intento, marcada «papel», y los procedimientos pasan a «Revisar abiertas» por su código. Si notas
+después una letra mal digitada, «Corregir» la cambia con un motivo; la corrección queda registrada
+con quién, cuándo, antes y después, y el acta la cuenta. Tú y tus coorganizadoras pueden preparar,
+digitar y corregir.
+
 **Una prueba distinta en cada intento.** En «Preguntas de opción múltiple por intento»
 escribe cuántas preguntas toma cada intento (0 = todas las seleccionadas). La plantilla
 pasa a ser un banco: cada intento sortea ese número con dificultad comparable (una de

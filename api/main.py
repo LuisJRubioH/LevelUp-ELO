@@ -44,6 +44,7 @@ from api.routers import (
     item_import,
     meta,
     observer,
+    paper_sheets,
     student,
     teacher,
 )
@@ -200,6 +201,7 @@ if os.path.isdir(_ASSETS_DIR):
 app.include_router(auth.router, prefix="/api")
 app.include_router(student.router, prefix="/api")
 app.include_router(teacher.router, prefix="/api")
+app.include_router(paper_sheets.router, prefix="/api")  # spec 006 PA
 app.include_router(admin.router, prefix="/api")
 app.include_router(admin_import.router, prefix="/api")
 app.include_router(item_import.router, prefix="/api")

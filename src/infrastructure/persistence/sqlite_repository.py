@@ -1218,6 +1218,7 @@ class SQLiteRepository:
         self._create_pvp_exhibitions(cursor)
         self._add_imported_items(cursor)
         self._create_exam_template_organizers(cursor)
+        self._add_paper_sheets(cursor)
 
     def _add_imported_items(self, cursor):
         """Spec 008 IM (FR-050 … FR-055): the unseen questions the admin imports — `imported_at` and
@@ -1235,6 +1236,36 @@ class SQLiteRepository:
                 created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
             )
             """
+        )
+
+    def _add_paper_sheets(self, cursor):
+        """Spec 006 PA (FR-117 … FR-122): a finalist's sheet on paper — the session a teacher
+        printed (`paper_by`, `paper_at`), the submission it became once captured
+        (`exam_sessions.paper`) and every capture and correction of it, with who, when and why."""
+        self._add_column_if_not_exists(cursor, "active_exam_sessions", "paper_by", "INTEGER")
+        self._add_column_if_not_exists(cursor, "active_exam_sessions", "paper_at", "TIMESTAMP")
+        self._add_column_if_not_exists(
+            cursor, "exam_sessions", "paper", "INTEGER NOT NULL DEFAULT 0"
+        )
+        cursor.execute(
+            """
+            CREATE TABLE IF NOT EXISTS exam_paper_captures (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                session_id TEXT NOT NULL,
+                template_id INTEGER NOT NULL,
+                user_id INTEGER NOT NULL,
+                captured_by INTEGER NOT NULL,
+                kind TEXT NOT NULL,
+                reason TEXT,
+                before_json TEXT,
+                after_json TEXT NOT NULL,
+                created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+            )
+            """
+        )
+        cursor.execute(
+            "CREATE INDEX IF NOT EXISTS idx_exam_paper_captures_template"
+            " ON exam_paper_captures (template_id, session_id)"
         )
 
     def _create_exam_template_organizers(self, cursor):
@@ -7473,7 +7504,7 @@ class SQLiteRepository:
             expired = conn.execute(
                 "SELECT COUNT(*) FROM active_exam_sessions WHERE user_id = ?"
                 " AND exam_template_id = ? AND submitted_at IS NULL"
-                " AND datetime(expires_at) < datetime('now')",
+                " AND datetime(expires_at) < datetime('now') AND paper_by IS NULL",
                 (user_id, template_id),
             ).fetchone()[0]
         finally:
@@ -7884,7 +7915,8 @@ class SQLiteRepository:
         try:
             sessions = conn.execute(
                 "SELECT id, user_id, item_ids, submitted_at IS NOT NULL,"
-                " datetime(expires_at) < datetime('now') FROM active_exam_sessions"
+                " datetime(expires_at) < datetime('now'), paper_by IS NOT NULL"
+                " FROM active_exam_sessions"
                 " WHERE exam_template_id = ? ORDER BY started_at, id",
                 (template_id,),
             ).fetchall()
@@ -7906,6 +7938,7 @@ class SQLiteRepository:
                 "item_ids": json.loads(r[2]),
                 "submitted": bool(r[3]),
                 "expired": bool(r[4]),
+                "paper": bool(r[5]),  # spec 006 PA
                 "saved": options.get(r[0], {}),
             }
             for r in sessions
@@ -7930,6 +7963,7 @@ class SQLiteRepository:
                 "SELECT id, user_id, exam_template_id, course_id, item_ids, open_question_ids"
                 " FROM active_exam_sessions WHERE exam_template_id IS NOT NULL"
                 " AND submitted_at IS NULL AND datetime(expires_at) < datetime('now')"
+                " AND paper_by IS NULL"  # spec 006 PA: a sheet waits for capture
                 + "".join(where)
                 + " ORDER BY started_at, id",
                 tuple(params),
@@ -7957,7 +7991,8 @@ class SQLiteRepository:
         conn = self.get_connection()
         try:
             row = conn.execute(
-                """SELECT id, item_ids, expires_at, open_question_ids FROM active_exam_sessions
+                """SELECT id, item_ids, expires_at, open_question_ids, paper_by
+                   FROM active_exam_sessions
                    WHERE user_id = ? AND exam_template_id = ? AND course_id = ?
                      AND submitted_at IS NULL
                    ORDER BY started_at DESC, id DESC LIMIT 1""",
@@ -7972,13 +8007,14 @@ class SQLiteRepository:
             "item_ids": json.loads(row[1]),
             "expires_at": str(row[2]),
             "open_question_ids": json.loads(row[3]) if row[3] else None,
+            "paper": row[4] is not None,  # spec 006 PA
         }
 
     def get_active_exam_session(self, session_id: str, user_id: int) -> dict | None:
         conn = self.get_connection()
         row = conn.execute(
             """SELECT id, course_id, exam_template_id, item_ids, expires_at,
-                      submitted_at, result_json, open_question_ids
+                      submitted_at, result_json, open_question_ids, paper_by
                FROM active_exam_sessions WHERE id=? AND user_id=?""",
             (session_id, user_id),
         ).fetchone()
@@ -7994,6 +8030,7 @@ class SQLiteRepository:
             "submitted_at": row[5],
             "result": json.loads(row[6]) if row[6] else None,
             "open_question_ids": json.loads(row[7]) if row[7] else None,
+            "paper": row[8] is not None,  # spec 006 PA
         }
 
     def complete_active_exam_session(
@@ -8005,9 +8042,12 @@ class SQLiteRepository:
         responses: list[dict],
         open_answers: list[dict] | None = None,
         allow_expired: bool = False,
+        paper_capture: dict | None = None,
     ) -> bool:
         """Records a session's submission. Spec 006 GS (FR-089): `allow_expired` records one
-        whose time ran out unsubmitted, graded from its saved answers."""
+        whose time ran out unsubmitted, graded from its saved answers. Spec 006 PA (FR-120):
+        `paper_capture` (`{"by", "after"}`) records a sheet captured from paper, marked so, with
+        its capture logged in the same transaction."""
         conn = self.get_connection()
         try:
             cursor = conn.cursor()
@@ -8028,8 +8068,8 @@ class SQLiteRepository:
                 """INSERT INTO exam_sessions
                    (user_id, course_id, course_name, n_questions, correct_count, score_pct,
                     global_elo_after, global_elo_status, exam_template_id, active_session_id,
-                    ran_out)
-                   VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)""",
+                    ran_out, paper)
+                   VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)""",
                 (
                     user_id,
                     run[0],
@@ -8043,9 +8083,22 @@ class SQLiteRepository:
                     run[1],
                     session_id,
                     1 if result.get("ran_out") else 0,
+                    1 if paper_capture else 0,
                 ),
             )
             history_id = cursor.lastrowid
+            if paper_capture:
+                cursor.execute(
+                    "INSERT INTO exam_paper_captures (session_id, template_id, user_id,"
+                    " captured_by, kind, after_json) VALUES (?, ?, ?, ?, 'capture', ?)",
+                    (
+                        session_id,
+                        run[1],
+                        user_id,
+                        paper_capture["by"],
+                        json.dumps(paper_capture["after"]),
+                    ),
+                )
             if responses:
                 cursor.executemany(
                     """INSERT INTO exam_responses
@@ -8097,6 +8150,198 @@ class SQLiteRepository:
             raise
         finally:
             conn.close()
+
+    # ── Spec 006 PA: a finalist's sheet on paper (FR-117 … FR-122) ──────────────────────────
+    def mark_paper_sheet(self, session_id: str, teacher_id: int, expires_at: str) -> bool:
+        """FR-117: turns a session never submitted into a sheet on paper, printed by `teacher_id`.
+        A sheet has no clock: its deadline moves to `expires_at` (far ahead), so no sweep grades,
+        counts or deletes it while it waits for its capture. False if it was already a sheet or
+        was submitted."""
+        conn = self.get_connection()
+        try:
+            changed = conn.execute(
+                "UPDATE active_exam_sessions SET paper_by = ?, paper_at = CURRENT_TIMESTAMP,"
+                " expires_at = ? WHERE id = ? AND submitted_at IS NULL AND paper_by IS NULL",
+                (teacher_id, expires_at, session_id),
+            ).rowcount
+            conn.commit()
+            return changed == 1
+        finally:
+            conn.close()
+
+    def _paper_sheet_row(self, r) -> dict:
+        return {
+            "id": r[0],
+            "user_id": r[1],
+            "course_id": r[2],
+            "template_id": r[3],
+            "item_ids": json.loads(r[4]),
+            "open_question_ids": json.loads(r[5]) if r[5] else None,
+            "paper_by": r[6],
+            "paper_at": str(r[7])[:19] if r[7] else None,
+            "submitted": r[8] is not None,
+            "result": json.loads(r[9]) if r[9] else None,
+        }
+
+    _PAPER_SHEET_COLUMNS = (
+        "SELECT id, user_id, course_id, exam_template_id, item_ids, open_question_ids, paper_by,"
+        " paper_at, submitted_at, result_json FROM active_exam_sessions"
+    )
+
+    def list_template_paper_sheets(self, template_id: int) -> list[dict]:
+        """FR-117, FR-119: a template's sheets on paper, captured or waiting."""
+        conn = self.get_connection()
+        try:
+            rows = conn.execute(
+                self._PAPER_SHEET_COLUMNS
+                + " WHERE exam_template_id = ? AND paper_by IS NOT NULL ORDER BY paper_at, id",
+                (template_id,),
+            ).fetchall()
+        finally:
+            conn.close()
+        return [self._paper_sheet_row(r) for r in rows]
+
+    def get_paper_sheet(self, session_id: str) -> dict | None:
+        """FR-118, FR-120: one sheet on paper; None if the session is not one."""
+        conn = self.get_connection()
+        try:
+            row = conn.execute(
+                self._PAPER_SHEET_COLUMNS + " WHERE id = ? AND paper_by IS NOT NULL",
+                (session_id,),
+            ).fetchone()
+        finally:
+            conn.close()
+        return self._paper_sheet_row(row) if row else None
+
+    def get_paper_capture(self, session_id: str) -> dict:
+        """FR-121: what a captured sheet holds now — the option per item and the text per open
+        answer — for its correction."""
+        conn = self.get_connection()
+        try:
+            items = conn.execute(
+                "SELECT er.item_id, er.selected_option FROM exam_responses er"
+                " JOIN exam_sessions es ON es.id = er.session_id"
+                " WHERE es.active_session_id = ? ORDER BY er.id",
+                (session_id,),
+            ).fetchall()
+            texts = conn.execute(
+                "SELECT question_id, answer_text FROM exam_open_answers"
+                " WHERE session_id = ? AND submitted_at IS NOT NULL",
+                (session_id,),
+            ).fetchall()
+        finally:
+            conn.close()
+        return {
+            "items": {r[0]: r[1] for r in items},
+            "open": {int(r[0]): r[1] or "" for r in texts},
+        }
+
+    def correct_paper_capture(
+        self,
+        session_id: str,
+        corrected_by: int,
+        reason: str,
+        result: dict,
+        responses: list[dict],
+        short_answers: list[dict],
+        before: dict,
+        after: dict,
+    ) -> bool:
+        """FR-121: corrects a captured sheet in one transaction — each item's option and whether
+        it is right, each short answer's text and grade, the submission's counts — and logs the
+        correction with who, why, before and after. False if the sheet was not captured."""
+        conn = self.get_connection()
+        try:
+            cursor = conn.cursor()
+            row = cursor.execute(
+                "SELECT id, exam_template_id, user_id FROM exam_sessions"
+                " WHERE active_session_id = ? AND paper = 1",
+                (session_id,),
+            ).fetchone()
+            if not row:
+                conn.rollback()
+                return False
+            history_id, template_id, user_id = row
+            cursor.execute(
+                "UPDATE exam_sessions SET n_questions = ?, correct_count = ?, score_pct = ?"
+                " WHERE id = ?",
+                (
+                    result["total_questions"],
+                    result["correct_count"],
+                    result["score_pct"],
+                    history_id,
+                ),
+            )
+            cursor.executemany(
+                "UPDATE exam_responses SET selected_option = ?, is_correct = ?"
+                " WHERE session_id = ? AND item_id = ?",
+                [
+                    (
+                        r.get("selected_option"),
+                        1 if r.get("is_correct") else 0,
+                        history_id,
+                        r["item_id"],
+                    )
+                    for r in responses
+                ],
+            )
+            cursor.executemany(
+                "UPDATE exam_open_answers SET answer_text = ?, auto_correct = ?"
+                " WHERE session_id = ? AND question_id = ?",
+                [
+                    (a["text"], a.get("auto_correct"), session_id, a["question_id"])
+                    for a in short_answers
+                ],
+            )
+            cursor.execute(
+                "UPDATE active_exam_sessions SET result_json = ? WHERE id = ?",
+                (json.dumps(result), session_id),
+            )
+            cursor.execute(
+                "INSERT INTO exam_paper_captures (session_id, template_id, user_id, captured_by,"
+                " kind, reason, before_json, after_json) VALUES (?, ?, ?, ?, 'correction', ?, ?, ?)",
+                (
+                    session_id,
+                    template_id,
+                    user_id,
+                    corrected_by,
+                    reason,
+                    json.dumps(before),
+                    json.dumps(after),
+                ),
+            )
+            conn.commit()
+            return True
+        except Exception:
+            conn.rollback()
+            raise
+        finally:
+            conn.close()
+
+    def list_paper_captures(self, template_id: int) -> list[dict]:
+        """FR-120, FR-121: every capture and correction of a template's sheets, in order."""
+        conn = self.get_connection()
+        try:
+            rows = conn.execute(
+                "SELECT session_id, user_id, captured_by, kind, reason, before_json, after_json,"
+                " created_at FROM exam_paper_captures WHERE template_id = ? ORDER BY id",
+                (template_id,),
+            ).fetchall()
+        finally:
+            conn.close()
+        return [
+            {
+                "session_id": r[0],
+                "user_id": r[1],
+                "captured_by": r[2],
+                "kind": r[3],
+                "reason": r[4],
+                "before": json.loads(r[5]) if r[5] else None,
+                "after": json.loads(r[6]),
+                "created_at": str(r[7])[:19],
+            }
+            for r in rows
+        ]
 
     @_read_only
     def get_diagnostic(self, user_id: int, course_id: str) -> dict | None:
@@ -8418,7 +8663,7 @@ class SQLiteRepository:
                 """SELECT er.session_id, es.active_session_id AS attempt_id, er.user_id,
                           es.created_at AS submitted_at,
                           er.item_id, er.topic, COALESCE(i.content, er.item_id) AS content,
-                          er.is_correct, er.selected_option, es.ran_out
+                          er.is_correct, er.selected_option, es.ran_out, es.paper
                    FROM exam_responses er
                    JOIN exam_sessions es ON es.id = er.session_id
                    LEFT JOIN items i ON i.id = er.item_id

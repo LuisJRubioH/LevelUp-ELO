@@ -1371,6 +1371,7 @@ class PostgresRepository:
         self._create_pvp_exhibitions(cursor)
         self._add_imported_items(cursor)
         self._create_exam_template_organizers(cursor)
+        self._add_paper_sheets(cursor)
 
     def _add_imported_items(self, cursor):
         """Spec 008 IM (FR-050 … FR-055): the unseen questions the admin imports — `imported_at` and
@@ -1388,6 +1389,36 @@ class PostgresRepository:
                 created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
             )
             """
+        )
+
+    def _add_paper_sheets(self, cursor):
+        """Spec 006 PA (FR-117 … FR-122): a finalist's sheet on paper — the session a teacher
+        printed (`paper_by`, `paper_at`), the submission it became once captured
+        (`exam_sessions.paper`) and every capture and correction of it, with who, when and why."""
+        self._add_column_if_not_exists(cursor, "active_exam_sessions", "paper_by", "INTEGER")
+        self._add_column_if_not_exists(cursor, "active_exam_sessions", "paper_at", "TIMESTAMP")
+        self._add_column_if_not_exists(
+            cursor, "exam_sessions", "paper", "INTEGER NOT NULL DEFAULT 0"
+        )
+        cursor.execute(
+            """
+            CREATE TABLE IF NOT EXISTS exam_paper_captures (
+                id SERIAL PRIMARY KEY,
+                session_id TEXT NOT NULL,
+                template_id INTEGER NOT NULL,
+                user_id INTEGER NOT NULL,
+                captured_by INTEGER NOT NULL,
+                kind TEXT NOT NULL,
+                reason TEXT,
+                before_json TEXT,
+                after_json TEXT NOT NULL,
+                created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+            )
+            """
+        )
+        cursor.execute(
+            "CREATE INDEX IF NOT EXISTS idx_exam_paper_captures_template"
+            " ON exam_paper_captures (template_id, session_id)"
         )
 
     def _create_exam_template_organizers(self, cursor):
@@ -8742,8 +8773,8 @@ class PostgresRepository:
                     "        WHERE user_id = %s AND exam_template_id = %s) AS submitted,"
                     "       (SELECT COUNT(*) FROM active_exam_sessions"
                     "        WHERE user_id = %s AND exam_template_id = %s"
-                    "          AND submitted_at IS NULL AND expires_at < CURRENT_TIMESTAMP)"
-                    "       AS expired",
+                    "          AND submitted_at IS NULL AND expires_at < CURRENT_TIMESTAMP"
+                    "          AND paper_by IS NULL) AS expired",
                     (user_id, template_id, user_id, template_id),
                 )
                 r = cursor.fetchone()
@@ -9257,7 +9288,8 @@ class PostgresRepository:
             with conn.cursor(cursor_factory=RealDictCursor) as cursor:
                 cursor.execute(
                     "SELECT id, user_id, item_ids, submitted_at IS NOT NULL AS submitted,"
-                    " expires_at < CURRENT_TIMESTAMP AS expired FROM active_exam_sessions"
+                    " expires_at < CURRENT_TIMESTAMP AS expired, paper_by IS NOT NULL AS paper"
+                    " FROM active_exam_sessions"
                     " WHERE exam_template_id = %s ORDER BY started_at, id",
                     (template_id,),
                 )
@@ -9283,6 +9315,7 @@ class PostgresRepository:
                 "item_ids": json.loads(r["item_ids"]),
                 "submitted": bool(r["submitted"]),
                 "expired": bool(r["expired"]),
+                "paper": bool(r["paper"]),  # spec 006 PA
                 "saved": options.get(r["id"], {}),
             }
             for r in sessions
@@ -9308,6 +9341,7 @@ class PostgresRepository:
                     "SELECT id, user_id, exam_template_id, course_id, item_ids, open_question_ids"
                     " FROM active_exam_sessions WHERE exam_template_id IS NOT NULL"
                     " AND submitted_at IS NULL AND expires_at < CURRENT_TIMESTAMP"
+                    " AND paper_by IS NULL"  # spec 006 PA: a sheet waits for capture
                     + "".join(where)
                     + " ORDER BY started_at, id",
                     tuple(params),
@@ -9340,7 +9374,7 @@ class PostgresRepository:
         try:
             with conn.cursor(cursor_factory=RealDictCursor) as cursor:
                 cursor.execute(
-                    """SELECT id, item_ids, expires_at, open_question_ids
+                    """SELECT id, item_ids, expires_at, open_question_ids, paper_by
                        FROM active_exam_sessions
                        WHERE user_id = %s AND exam_template_id = %s AND course_id = %s
                          AND submitted_at IS NULL
@@ -9360,6 +9394,7 @@ class PostgresRepository:
             "open_question_ids": (
                 json.loads(row["open_question_ids"]) if row["open_question_ids"] else None
             ),
+            "paper": row["paper_by"] is not None,  # spec 006 PA
         }
 
     def get_active_exam_session(self, session_id: str, user_id: int) -> dict | None:
@@ -9368,7 +9403,7 @@ class PostgresRepository:
             with conn.cursor(cursor_factory=RealDictCursor) as cursor:
                 cursor.execute(
                     """SELECT id, course_id, exam_template_id, item_ids, expires_at,
-                              submitted_at, result_json, open_question_ids
+                              submitted_at, result_json, open_question_ids, paper_by
                        FROM active_exam_sessions WHERE id=%s AND user_id=%s""",
                     (session_id, user_id),
                 )
@@ -9386,6 +9421,7 @@ class PostgresRepository:
                     "open_question_ids": (
                         json.loads(row["open_question_ids"]) if row["open_question_ids"] else None
                     ),
+                    "paper": row["paper_by"] is not None,  # spec 006 PA
                 }
         finally:
             self.put_connection(conn)
@@ -9399,9 +9435,12 @@ class PostgresRepository:
         responses: list[dict],
         open_answers: list[dict] | None = None,
         allow_expired: bool = False,
+        paper_capture: dict | None = None,
     ) -> bool:
         """Records a session's submission. Spec 006 GS (FR-089): `allow_expired` records one
-        whose time ran out unsubmitted, graded from its saved answers."""
+        whose time ran out unsubmitted, graded from its saved answers. Spec 006 PA (FR-120):
+        `paper_capture` (`{"by", "after"}`) records a sheet captured from paper, marked so, with
+        its capture logged in the same transaction."""
         conn = self.get_connection()
         try:
             with conn.cursor(cursor_factory=RealDictCursor) as cursor:
@@ -9421,8 +9460,8 @@ class PostgresRepository:
                     """INSERT INTO exam_sessions
                        (user_id, course_id, course_name, n_questions, correct_count, score_pct,
                         global_elo_after, global_elo_status, exam_template_id, active_session_id,
-                        ran_out)
-                       VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s) RETURNING id""",
+                        ran_out, paper)
+                       VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s) RETURNING id""",
                     (
                         user_id,
                         run["course_id"],
@@ -9436,9 +9475,22 @@ class PostgresRepository:
                         run["exam_template_id"],
                         session_id,
                         1 if result.get("ran_out") else 0,
+                        1 if paper_capture else 0,
                     ),
                 )
                 history_id = cursor.fetchone()["id"]
+                if paper_capture:
+                    cursor.execute(
+                        "INSERT INTO exam_paper_captures (session_id, template_id, user_id,"
+                        " captured_by, kind, after_json) VALUES (%s, %s, %s, %s, 'capture', %s)",
+                        (
+                            session_id,
+                            run["exam_template_id"],
+                            user_id,
+                            paper_capture["by"],
+                            json.dumps(paper_capture["after"]),
+                        ),
+                    )
                 if responses:
                     psycopg2.extras.execute_batch(
                         cursor,
@@ -9495,6 +9547,225 @@ class PostgresRepository:
         finally:
             self.put_connection(conn)
 
+    # ── Spec 006 PA: a finalist's sheet on paper (FR-117 … FR-122) ──────────────────────────
+    def mark_paper_sheet(self, session_id: str, teacher_id: int, expires_at: str) -> bool:
+        """FR-117: turns a session never submitted into a sheet on paper, printed by `teacher_id`.
+        A sheet has no clock: its deadline moves to `expires_at` (far ahead), so no sweep grades,
+        counts or deletes it while it waits for its capture. False if it was already a sheet or
+        was submitted."""
+        conn = self.get_connection()
+        try:
+            with conn.cursor() as cursor:
+                cursor.execute(
+                    "UPDATE active_exam_sessions SET paper_by = %s, paper_at = CURRENT_TIMESTAMP,"
+                    " expires_at = %s WHERE id = %s AND submitted_at IS NULL AND paper_by IS NULL",
+                    (teacher_id, expires_at, session_id),
+                )
+                changed = cursor.rowcount
+            conn.commit()
+            return changed == 1
+        except Exception:
+            conn.rollback()
+            raise
+        finally:
+            self.put_connection(conn)
+
+    @staticmethod
+    def _paper_sheet_row(r) -> dict:
+        return {
+            "id": r["id"],
+            "user_id": r["user_id"],
+            "course_id": r["course_id"],
+            "template_id": r["exam_template_id"],
+            "item_ids": json.loads(r["item_ids"]),
+            "open_question_ids": (
+                json.loads(r["open_question_ids"]) if r["open_question_ids"] else None
+            ),
+            "paper_by": r["paper_by"],
+            "paper_at": str(r["paper_at"])[:19] if r["paper_at"] else None,
+            "submitted": r["submitted_at"] is not None,
+            "result": json.loads(r["result_json"]) if r["result_json"] else None,
+        }
+
+    _PAPER_SHEET_COLUMNS = (
+        "SELECT id, user_id, course_id, exam_template_id, item_ids, open_question_ids, paper_by,"
+        " paper_at, submitted_at, result_json FROM active_exam_sessions"
+    )
+
+    def list_template_paper_sheets(self, template_id: int) -> list[dict]:
+        """FR-117, FR-119: a template's sheets on paper, captured or waiting."""
+        conn = self.get_connection()
+        try:
+            with conn.cursor(cursor_factory=RealDictCursor) as cursor:
+                cursor.execute(
+                    self._PAPER_SHEET_COLUMNS
+                    + " WHERE exam_template_id = %s AND paper_by IS NOT NULL"
+                    " ORDER BY paper_at, id",
+                    (template_id,),
+                )
+                rows = cursor.fetchall()
+            conn.commit()
+        finally:
+            self.put_connection(conn)
+        return [self._paper_sheet_row(r) for r in rows]
+
+    def get_paper_sheet(self, session_id: str) -> dict | None:
+        """FR-118, FR-120: one sheet on paper; None if the session is not one."""
+        conn = self.get_connection()
+        try:
+            with conn.cursor(cursor_factory=RealDictCursor) as cursor:
+                cursor.execute(
+                    self._PAPER_SHEET_COLUMNS + " WHERE id = %s AND paper_by IS NOT NULL",
+                    (session_id,),
+                )
+                row = cursor.fetchone()
+            conn.commit()
+        finally:
+            self.put_connection(conn)
+        return self._paper_sheet_row(row) if row else None
+
+    def get_paper_capture(self, session_id: str) -> dict:
+        """FR-121: what a captured sheet holds now — the option per item and the text per open
+        answer — for its correction."""
+        conn = self.get_connection()
+        try:
+            with conn.cursor(cursor_factory=RealDictCursor) as cursor:
+                cursor.execute(
+                    "SELECT er.item_id, er.selected_option FROM exam_responses er"
+                    " JOIN exam_sessions es ON es.id = er.session_id"
+                    " WHERE es.active_session_id = %s ORDER BY er.id",
+                    (session_id,),
+                )
+                items = cursor.fetchall()
+                cursor.execute(
+                    "SELECT question_id, answer_text FROM exam_open_answers"
+                    " WHERE session_id = %s AND submitted_at IS NOT NULL",
+                    (session_id,),
+                )
+                texts = cursor.fetchall()
+            conn.commit()
+        finally:
+            self.put_connection(conn)
+        return {
+            "items": {r["item_id"]: r["selected_option"] for r in items},
+            "open": {int(r["question_id"]): r["answer_text"] or "" for r in texts},
+        }
+
+    def correct_paper_capture(
+        self,
+        session_id: str,
+        corrected_by: int,
+        reason: str,
+        result: dict,
+        responses: list[dict],
+        short_answers: list[dict],
+        before: dict,
+        after: dict,
+    ) -> bool:
+        """FR-121: corrects a captured sheet in one transaction — each item's option and whether
+        it is right, each short answer's text and grade, the submission's counts — and logs the
+        correction with who, why, before and after. False if the sheet was not captured."""
+        conn = self.get_connection()
+        try:
+            with conn.cursor(cursor_factory=RealDictCursor) as cursor:
+                cursor.execute(
+                    "SELECT id, exam_template_id, user_id FROM exam_sessions"
+                    " WHERE active_session_id = %s AND paper = 1 FOR UPDATE",
+                    (session_id,),
+                )
+                row = cursor.fetchone()
+                if not row:
+                    conn.rollback()
+                    return False
+                history_id = row["id"]
+                cursor.execute(
+                    "UPDATE exam_sessions SET n_questions = %s, correct_count = %s,"
+                    " score_pct = %s WHERE id = %s",
+                    (
+                        result["total_questions"],
+                        result["correct_count"],
+                        result["score_pct"],
+                        history_id,
+                    ),
+                )
+                psycopg2.extras.execute_batch(
+                    cursor,
+                    "UPDATE exam_responses SET selected_option = %s, is_correct = %s"
+                    " WHERE session_id = %s AND item_id = %s",
+                    [
+                        (
+                            r.get("selected_option"),
+                            1 if r.get("is_correct") else 0,
+                            history_id,
+                            r["item_id"],
+                        )
+                        for r in responses
+                    ],
+                )
+                psycopg2.extras.execute_batch(
+                    cursor,
+                    "UPDATE exam_open_answers SET answer_text = %s, auto_correct = %s"
+                    " WHERE session_id = %s AND question_id = %s",
+                    [
+                        (a["text"], a.get("auto_correct"), session_id, a["question_id"])
+                        for a in short_answers
+                    ],
+                )
+                cursor.execute(
+                    "UPDATE active_exam_sessions SET result_json = %s WHERE id = %s",
+                    (json.dumps(result), session_id),
+                )
+                cursor.execute(
+                    "INSERT INTO exam_paper_captures (session_id, template_id, user_id,"
+                    " captured_by, kind, reason, before_json, after_json)"
+                    " VALUES (%s, %s, %s, %s, 'correction', %s, %s, %s)",
+                    (
+                        session_id,
+                        row["exam_template_id"],
+                        row["user_id"],
+                        corrected_by,
+                        reason,
+                        json.dumps(before),
+                        json.dumps(after),
+                    ),
+                )
+            conn.commit()
+            return True
+        except Exception:
+            conn.rollback()
+            raise
+        finally:
+            self.put_connection(conn)
+
+    def list_paper_captures(self, template_id: int) -> list[dict]:
+        """FR-120, FR-121: every capture and correction of a template's sheets, in order."""
+        conn = self.get_connection()
+        try:
+            with conn.cursor(cursor_factory=RealDictCursor) as cursor:
+                cursor.execute(
+                    "SELECT session_id, user_id, captured_by, kind, reason, before_json,"
+                    " after_json, created_at FROM exam_paper_captures"
+                    " WHERE template_id = %s ORDER BY id",
+                    (template_id,),
+                )
+                rows = cursor.fetchall()
+            conn.commit()
+        finally:
+            self.put_connection(conn)
+        return [
+            {
+                "session_id": r["session_id"],
+                "user_id": r["user_id"],
+                "captured_by": r["captured_by"],
+                "kind": r["kind"],
+                "reason": r["reason"],
+                "before": json.loads(r["before_json"]) if r["before_json"] else None,
+                "after": json.loads(r["after_json"]),
+                "created_at": str(r["created_at"])[:19],
+            }
+            for r in rows
+        ]
+
     def get_answer_by_request_id(self, user_id: int, request_id: str) -> dict | None:
         conn = self.get_connection()
         try:
@@ -9533,7 +9804,7 @@ class PostgresRepository:
                 """SELECT er.session_id, es.active_session_id AS attempt_id, er.user_id,
                           es.created_at AS submitted_at,
                           er.item_id, er.topic, COALESCE(i.content, er.item_id) AS content,
-                          er.is_correct, er.selected_option, es.ran_out
+                          er.is_correct, er.selected_option, es.ran_out, es.paper
                    FROM exam_responses er
                    JOIN exam_sessions es ON es.id = er.session_id
                    LEFT JOIN items i ON i.id = er.item_id
