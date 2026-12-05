@@ -256,6 +256,10 @@ plantillas. Sus lecciones son las de Álgebra básica, con el mismo avance. Los 
 de cada institución y grado los crea el administrador en un solo paso (Grupos → «Crear
 grupos en bloque»), ya con la materia Olimpiada del grado, antes de importar a los
 inscritos.
+Al cerrar la olimpiada, el administrador termina el acceso de las otras instituciones en
+un paso (Grupos → «Fin del acceso por institución»). Marca las instituciones, sin la propia,
+y escribe el último día. Antes de aplicarlo revisa, por institución, cuántas cuentas toman ese
+día y cuántas conservan uno anterior. Los usuarios de prueba no se tocan.
 
 ---
 

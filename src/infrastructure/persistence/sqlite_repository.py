@@ -3756,6 +3756,81 @@ class SQLiteRepository:
             conn.close()
         return {r[0]: r[1] or None for r in rows}
 
+    def get_access_batch_accounts(self):
+        """Spec 009 EA (FR-028): every student and teacher with what the end of access of an
+        institution reads — role, test user, last day, the main group's institution and the
+        observed one (spec 006 OB). Raw rows; the domain chooses."""
+        conn = self.get_connection()
+        try:
+            cursor = conn.execute(
+                """
+                SELECT u.id, u.role, u.is_test_user, u.access_until, g.institution,
+                       u.observer_institution
+                FROM users u
+                LEFT JOIN groups g ON u.group_id = g.id
+                WHERE u.role IN ('student', 'teacher')
+                ORDER BY u.id
+                """
+            )
+            cols = [c[0] for c in cursor.description]
+            return [dict(zip(cols, r)) for r in cursor.fetchall()]
+        finally:
+            conn.close()
+
+    def set_access_until_batch(self, admin_id, user_ids, access_until):
+        """Spec 009 EA (FR-030): an active admin gives the accounts one last day of access, in one
+        transaction. Each account is changed only while it is a student or a teacher without a
+        last day or with a later one — an earlier day set meanwhile is kept — and each change is
+        recorded as the one-by-one change is (spec 004 FR-050), marked «en bloque». Returns (ok,
+        message, changed)."""
+        from src.domain.identity import parse_last_day
+
+        try:
+            last_day = parse_last_day(access_until)
+        except ValueError as exc:
+            return False, str(exc), 0
+        if last_day is None:
+            return False, "Escribe el último día de acceso.", 0
+        value = last_day.isoformat()
+        ids = sorted({int(u) for u in user_ids})
+        conn = self.get_connection()
+        conn.isolation_level = None  # explicit transaction: the whole batch or nothing
+        try:
+            cursor = conn.cursor()
+            cursor.execute("BEGIN IMMEDIATE")
+            if not self._is_active_admin(cursor, admin_id):
+                conn.rollback()
+                return False, "Solo un administrador cambia el último día de acceso.", 0
+            changed = 0
+            for start in range(0, len(ids), 500):
+                chunk = ids[start : start + 500]
+                marks = ",".join("?" * len(chunk))
+                cursor.execute(
+                    f"SELECT id, role, access_until FROM users WHERE id IN ({marks}) ORDER BY id",
+                    chunk,
+                )
+                for user_id, role, current in cursor.fetchall():
+                    if role not in ("student", "teacher"):
+                        continue
+                    if current and parse_last_day(current) <= last_day:
+                        continue
+                    cursor.execute(
+                        "UPDATE users SET access_until = ? WHERE id = ?", (value, user_id)
+                    )
+                    cursor.execute(
+                        "INSERT INTO audit_account_events (actor_id, user_id, action, detail)"
+                        " VALUES (?, ?, 'access_until_changed', ?)",
+                        (admin_id, user_id, f"{value} (en bloque)"),
+                    )
+                    changed += 1
+            conn.commit()
+            return True, "Último día de acceso actualizado.", changed
+        except Exception:
+            conn.rollback()
+            raise
+        finally:
+            conn.close()
+
     def get_account_audit(self, limit=100):
         """FR-029, FR-031: administrative account operations, most recent first."""
         conn = self.get_connection()

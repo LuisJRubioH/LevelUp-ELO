@@ -466,3 +466,99 @@ def group_batch_plan(institutions, grades, olympiad: bool, existing) -> tuple[li
                 }
             )
     return rows, problems
+
+
+# ── Spec 009 EA: the end of access of whole institutions ─────────────────────
+
+
+def access_batch_plan(accounts, institutions, last_day, today, include_observers=True):
+    """`(plan, problems)`: the accounts of the chosen institutions and what one last day of
+    access (FR-028 … FR-030) does to each — without I/O.
+
+    `accounts`: `{id, role, is_test_user, access_until, institution, observer_institution}`, the
+    institution being the account's main group's. A student counts when that institution matches
+    a chosen one by key (spec 004); a read-only account (spec 006 OB) when its observed
+    institution does and `include_observers`. A test user is never chosen (R6), only counted. An
+    account whose last day is already that day or earlier keeps it (`kept`); the others —
+    without a last day or with a later one — take it (`change`).
+
+    `plan`: `institutions` (one entry per chosen key, in the order given: `institution`,
+    `students`, `observers`, `test_users`, `change`, `kept`), the totals, `user_ids` (sorted) and
+    `digest`, which names that list and that day. Problems: no institution, more than 40, one
+    over 200 characters, no day or a day that is not `YYYY-MM-DD`, a day before `today`."""
+    from src.domain.identity import comparable_key
+
+    problems: list[str] = []
+    chosen: dict = {}
+    for raw in institutions or []:
+        if not isinstance(raw, str) or not stored_institution(raw):
+            continue
+        name = stored_institution(raw)
+        if len(name) > GROUP_INSTITUTION_MAX_LENGTH:
+            problems.append(f"«{name[:40]}…» tiene más de 200 caracteres.")
+            continue
+        chosen.setdefault(comparable_key(name), name)
+    if not chosen:
+        problems.append("Elige al menos una institución.")
+    if len(chosen) > GROUP_BATCH_MAX_INSTITUTIONS:
+        problems.append(f"Son más de {GROUP_BATCH_MAX_INSTITUTIONS} instituciones.")
+    day = None
+    if last_day in (None, ""):
+        problems.append("Escribe el último día de acceso.")
+    else:
+        try:
+            day = parse_last_day(last_day)
+        except ValueError:
+            problems.append("El último día va como AAAA-MM-DD.")
+        else:
+            if day < today:
+                problems.append("El último día no puede ser anterior a hoy.")
+    if problems:
+        return None, problems
+
+    rows = {
+        key: {
+            "institution": name,
+            "students": 0,
+            "observers": 0,
+            "test_users": 0,
+            "change": 0,
+            "kept": 0,
+        }
+        for key, name in chosen.items()
+    }
+    user_ids = []
+    for account in accounts:
+        role = account.get("role")
+        if role == "student":
+            key, kind = comparable_key(account.get("institution")), "students"
+        elif role == "teacher" and include_observers and account.get("observer_institution"):
+            key, kind = comparable_key(account.get("observer_institution")), "observers"
+        else:
+            continue
+        row = rows.get(key)
+        if row is None:
+            continue
+        if account.get("is_test_user"):
+            row["test_users"] += 1
+            continue
+        row[kind] += 1
+        current = parse_last_day(account.get("access_until"))
+        if current is not None and current <= day:
+            row["kept"] += 1
+        else:
+            row["change"] += 1
+            user_ids.append(int(account["id"]))
+    user_ids.sort()
+    digest = hashlib.sha256(
+        f"{day.isoformat()}|{','.join(map(str, user_ids))}".encode()
+    ).hexdigest()[:16]
+    entries = list(rows.values())
+    return {
+        "access_until": day.isoformat(),
+        "institutions": entries,
+        "change": len(user_ids),
+        "kept": sum(r["kept"] for r in entries),
+        "user_ids": user_ids,
+        "digest": digest,
+    }, []

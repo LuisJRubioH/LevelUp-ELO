@@ -923,7 +923,11 @@ fails or does not answer in time is a 502/503 with a fixed message — never exc
   problem-report notifications · imports students from the form's export, links and unlinks
   identifications, creates groups for a teacher (spec 009 I1) — one by one, or in a batch of one
   per institution × grade with the grade's olympiad course, previewed first and skipping pairs that
-  already have a group (spec 009 GB, `POST /api/admin/teachers/{id}/groups/batch`) · downloads
+  already have a group (spec 009 GB, `POST /api/admin/teachers/{id}/groups/batch`) · at the
+  olympiad's close gives the accounts of the institutions it ticks one last day of access in one
+  step — students by main group, read-only accounts by observed institution, never a test user nor
+  an earlier day — after a preview whose digest the confirmation carries (spec 009 EA,
+  `POST /api/admin/access-until/batch`) · downloads
   each test's record with the students' identifications (spec 006 AC, «Actas»; the teacher's
   record, from the classification, carries display names only) · imports the olympiad committee's unseen
   questions from a JSON file and its images, and retires a wrong one (spec 008 IM, «Preguntas
