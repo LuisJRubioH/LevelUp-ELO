@@ -1217,6 +1217,7 @@ class SQLiteRepository:
         self._add_exam_ran_out(cursor)
         self._create_pvp_exhibitions(cursor)
         self._add_imported_items(cursor)
+        self._create_exam_template_organizers(cursor)
 
     def _add_imported_items(self, cursor):
         """Spec 008 IM (FR-050 … FR-055): the unseen questions the admin imports — `imported_at` and
@@ -1234,6 +1235,25 @@ class SQLiteRepository:
                 created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
             )
             """
+        )
+
+    def _create_exam_template_organizers(self, cursor):
+        """Spec 006 OR (FR-112 … FR-116): the teachers a template's author made co-organisers — they
+        grade its open answers and read its results, classification, record and board."""
+        cursor.execute(
+            """
+            CREATE TABLE IF NOT EXISTS exam_template_organizers (
+                template_id INTEGER NOT NULL,
+                teacher_id INTEGER NOT NULL,
+                added_by INTEGER NOT NULL,
+                added_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+                PRIMARY KEY (template_id, teacher_id)
+            )
+            """
+        )
+        cursor.execute(
+            "CREATE INDEX IF NOT EXISTS idx_exam_template_organizers_teacher"
+            " ON exam_template_organizers (teacher_id)"
         )
 
     def _create_pvp_exhibitions(self, cursor):
@@ -8553,6 +8573,86 @@ class SQLiteRepository:
             }
             for r in rows
         ]
+
+    def list_template_organizers(self, template_id: int) -> list[dict]:
+        """Spec 006 OR (FR-113): a template's co-organisers, each with the name colleagues see."""
+        conn = self.get_connection()
+        try:
+            rows = conn.execute(
+                "SELECT o.teacher_id, COALESCE(u.display_name, u.username), o.added_at"
+                " FROM exam_template_organizers o JOIN users u ON u.id = o.teacher_id"
+                " WHERE o.template_id = ? ORDER BY o.added_at, o.teacher_id",
+                (template_id,),
+            ).fetchall()
+        finally:
+            conn.close()
+        return [{"teacher_id": r[0], "name": r[1], "added_at": str(r[2])[:19]} for r in rows]
+
+    def add_template_organizers(
+        self, template_ids: list[int], teacher_ids: list[int], added_by: int
+    ) -> int:
+        """Spec 006 OR (FR-112): makes each teacher a co-organiser of each template, in one
+        transaction; a pair already there stays as it is. Returns how many pairs were added."""
+        conn = self.get_connection()
+        cursor = conn.cursor()
+        added = 0
+        try:
+            cursor.execute("BEGIN IMMEDIATE")
+            for template_id in template_ids:
+                for teacher_id in teacher_ids:
+                    cursor.execute(
+                        "INSERT OR IGNORE INTO exam_template_organizers"
+                        " (template_id, teacher_id, added_by) VALUES (?, ?, ?)",
+                        (template_id, teacher_id, added_by),
+                    )
+                    added += cursor.rowcount
+            cursor.execute("COMMIT")
+        except Exception:
+            cursor.execute("ROLLBACK")
+            raise
+        finally:
+            conn.close()
+        return added
+
+    def remove_template_organizer(self, template_id: int, teacher_id: int) -> bool:
+        """Spec 006 OR (FR-112): the teacher stops co-organising the template."""
+        conn = self.get_connection()
+        try:
+            cursor = conn.execute(
+                "DELETE FROM exam_template_organizers WHERE template_id = ? AND teacher_id = ?",
+                (template_id, teacher_id),
+            )
+            conn.commit()
+            return cursor.rowcount > 0
+        finally:
+            conn.close()
+
+    def organized_template_ids(self, teacher_id: int) -> list[int]:
+        """Spec 006 OR (FR-114): the templates the teacher co-organises."""
+        conn = self.get_connection()
+        try:
+            rows = conn.execute(
+                "SELECT template_id FROM exam_template_organizers WHERE teacher_id = ?"
+                " ORDER BY template_id",
+                (teacher_id,),
+            ).fetchall()
+        finally:
+            conn.close()
+        return [r[0] for r in rows]
+
+    def list_colleague_teachers(self) -> list[dict]:
+        """Spec 006 OR (FR-112): the approved, active teacher accounts that may co-organise — never
+        an observer (spec 006 OB) — with the name colleagues see."""
+        conn = self.get_connection()
+        try:
+            rows = conn.execute(
+                "SELECT id, COALESCE(display_name, username) FROM users"
+                " WHERE role = 'teacher' AND approved = 1 AND active = 1"
+                " AND observer_institution IS NULL ORDER BY 2, id"
+            ).fetchall()
+        finally:
+            conn.close()
+        return [{"teacher_id": r[0], "name": r[1]} for r in rows]
 
     def update_exam_template(
         self,

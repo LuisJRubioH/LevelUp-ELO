@@ -605,6 +605,24 @@ export const teacherApi = {
   archiveExamTemplate: (id: number) =>
     api.delete<void>(`/api/teacher/exam-templates/${id}`),
 
+  /** Spec 006 OR (FR-112): the teachers who may co-organise a template. */
+  colleagues: () => api.get<Colleague[]>("/api/teacher/colleagues"),
+
+  /** Spec 006 OR (FR-113): a template's co-organisers. */
+  templateOrganizers: (id: number) =>
+    api.get<TemplateOrganizer[]>(`/api/teacher/exam-templates/${id}/organizers`),
+
+  /** Spec 006 OR (FR-112): the author adds colleagues to one or several templates. */
+  addOrganizers: (template_ids: number[], teacher_ids: number[]) =>
+    api.post<{ added: number }>("/api/teacher/exam-templates/organizers", {
+      template_ids,
+      teacher_ids,
+    }),
+
+  /** Spec 006 OR (FR-112): the author removes a co-organiser, or a co-organiser leaves. */
+  removeOrganizer: (id: number, teacher_id: number) =>
+    api.delete<void>(`/api/teacher/exam-templates/${id}/organizers/${teacher_id}`),
+
   /** Spec 006 FR-031: a copy, unassigned and unlocked, of a template already taken. */
   duplicateExamTemplate: (id: number) =>
     api.post<ExamTemplate>(`/api/teacher/exam-templates/${id}/duplicate`, {}),
@@ -717,6 +735,19 @@ export interface ExamTemplate {
   quota?: number;
   tie_rule?: TieRule;
   previous_template_id?: number | null;
+  /** Spec 006 OR: "organizer" for a template the teacher co-organises, by `author_name`. */
+  role?: "author" | "organizer";
+  author_name?: string | null;
+}
+
+/** Spec 006 OR: a teacher, as colleagues see them. */
+export interface Colleague {
+  teacher_id: number;
+  name: string;
+}
+
+export interface TemplateOrganizer extends Colleague {
+  added_at: string;
 }
 
 /** Spec 006 TB: the main prize's criterion — option A or option B of the project. */

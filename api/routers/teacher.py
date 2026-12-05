@@ -41,6 +41,7 @@ from api.schemas.student import LeagueStatsResponse
 from api.schemas.teacher import (
     ApproveTeacherRequest,
     OpenGradeRequest,
+    OrganizersRequest,
     ChangeGroupRequest,
     CreateGroupRequest,
     CreateInvitationsRequest,
@@ -676,10 +677,15 @@ _RULES_LOCKED = (
 )
 
 
-def _template_to_response(t: dict, repo=None) -> ExamTemplateResponse:
+def _template_to_response(
+    t: dict, repo=None, author_name: str | None = None
+) -> ExamTemplateResponse:
     """With `repo`, also whether the template is assigned (else a draft, spec 006 FR-030) and
-    whether its items are locked (FR-031)."""
+    whether its items are locked (FR-031). With `author_name`, a template the teacher
+    co-organises (spec 006 OR, FR-114)."""
     return ExamTemplateResponse(
+        role="organizer" if author_name is not None else "author",
+        author_name=author_name,
         id=t["id"],
         teacher_id=t["teacher_id"],
         course_id=t["course_id"],
@@ -769,13 +775,27 @@ def list_exam_templates(
     course_id: str | None = None,
     include_archived: bool = False,
 ):
-    """Lista las plantillas creadas por el docente actual (filtrable por curso)."""
+    """Lista las plantillas creadas por el docente actual (filtrable por curso), y después las que
+    co-organiza, con el nombre de su autora (spec 006 OR, FR-114)."""
     templates = repo.list_exam_templates(
         course_id=course_id,
         teacher_id=user["user_id"],
         include_archived=include_archived,
     )
-    return [_template_to_response(t, repo) for t in templates]
+    own = [_template_to_response(t, repo) for t in templates]
+    organised = []
+    names = None
+    for template_id in repo.organized_template_ids(user["user_id"]):
+        template = repo.get_exam_template(template_id)
+        if not template or (template["archived"] and not include_archived):
+            continue
+        if course_id is not None and template["course_id"] != course_id:
+            continue
+        if names is None:
+            names = _teacher_names(repo)
+        author = names.get(template["teacher_id"], "—")
+        organised.append(_template_to_response(template, repo, author_name=author))
+    return own + organised
 
 
 @router.post(
@@ -914,6 +934,10 @@ def duplicate_exam_template(template_id: int, user: CurrentUser, repo: RepoDep):
         repo.set_template_open_questions(copy_id, questions)
     # Spec 006 IN: and its rules.
     _store_rules(repo, copy_id, rules_or_default(repo.get_template_rules(template_id)))
+    # Spec 006 OR (FR-112): and its co-organisers.
+    organisers = [o["teacher_id"] for o in repo.list_template_organizers(template_id)]
+    if organisers:
+        repo.add_template_organizers([copy_id], organisers, user["user_id"])
     return _template_to_response(repo.get_exam_template(copy_id), repo)
 
 
@@ -977,6 +1001,73 @@ def _ensure_owns_template(repo, template_id: int, user: dict) -> dict:
     if template["teacher_id"] != user["user_id"]:
         raise HTTPException(status_code=403, detail="No es tu plantilla.")
     return template
+
+
+def _is_organiser(repo, template_id: int, user: dict) -> bool:
+    return template_id in repo.organized_template_ids(user["user_id"])
+
+
+def _ensure_sees_template(repo, template_id: int, user: dict) -> dict:
+    """Spec 006 OR (FR-115): the template's author or one of its co-organisers — who grade its
+    open answers and read its results, classification, record and board; editing, assigning,
+    archiving and choosing the co-organisers stay with the author (`_ensure_owns_template`)."""
+    template = repo.get_exam_template(template_id)
+    if not template:
+        raise HTTPException(status_code=404, detail="Plantilla no encontrada.")
+    if template["teacher_id"] != user["user_id"] and not _is_organiser(repo, template_id, user):
+        raise HTTPException(status_code=403, detail="No es tu plantilla.")
+    return template
+
+
+def _teacher_names(repo) -> dict:
+    return {t["teacher_id"]: t["name"] for t in repo.list_colleague_teachers()}
+
+
+@router.get("/colleagues")
+def colleagues(user: CurrentUser, repo: RepoDep):
+    """Spec 006 OR (FR-112): the approved, active teachers who may co-organise a template — never
+    an observer, never oneself — by the name colleagues see."""
+    return [t for t in repo.list_colleague_teachers() if t["teacher_id"] != user["user_id"]]
+
+
+@router.get("/exam-templates/{template_id}/organizers")
+def template_organizers(template_id: int, user: CurrentUser, repo: RepoDep):
+    """Spec 006 OR (FR-113): the template's co-organisers, for its author and for them."""
+    _ensure_sees_template(repo, template_id, user)
+    return repo.list_template_organizers(template_id)
+
+
+@router.post("/exam-templates/organizers")
+def add_organizers(body: OrganizersRequest, user: CurrentUser, repo: RepoDep):
+    """Spec 006 OR (FR-112): the author makes approved colleagues co-organisers of one or several
+    of their templates — the tests of a phase or of the final — in one transaction."""
+    template_ids = list(dict.fromkeys(body.template_ids))
+    for template_id in template_ids:
+        _ensure_owns_template(repo, template_id, user)
+    allowed = {t["teacher_id"] for t in repo.list_colleague_teachers()} - {user["user_id"]}
+    teacher_ids = list(dict.fromkeys(body.teacher_ids))
+    if any(t not in allowed for t in teacher_ids):
+        raise HTTPException(
+            status_code=status.HTTP_422_UNPROCESSABLE_ENTITY,
+            detail="Solo se puede agregar a docentes aprobados y activos, distintos de ti.",
+        )
+    added = repo.add_template_organizers(template_ids, teacher_ids, user["user_id"])
+    return {"added": added}
+
+
+@router.delete(
+    "/exam-templates/{template_id}/organizers/{teacher_id}",
+    status_code=status.HTTP_204_NO_CONTENT,
+)
+def remove_organizer(template_id: int, teacher_id: int, user: CurrentUser, repo: RepoDep):
+    """Spec 006 OR (FR-112): the author removes a co-organiser, or a co-organiser leaves."""
+    if teacher_id == user["user_id"]:
+        _ensure_sees_template(repo, template_id, user)
+    else:
+        _ensure_owns_template(repo, template_id, user)
+    if not repo.remove_template_organizer(template_id, teacher_id):
+        raise HTTPException(status_code=404, detail="No es coorganizador de esta plantilla.")
+    return Response(status_code=status.HTTP_204_NO_CONTENT)
 
 
 @router.get(
@@ -1053,7 +1144,7 @@ def exam_template_results(template_id: int, user: CurrentUser, repo: RepoDep):
     """Análisis de resultados del examen: por pregunta, por tópico, mejor/peor
     pregunta y tema a reforzar. Los exámenes se califican automáticamente; este
     endpoint solo agrega las respuestas ya guardadas (no afecta ELO)."""
-    template = _ensure_owns_template(repo, template_id, user)
+    template = _ensure_sees_template(repo, template_id, user)
     # Spec 006 FR-033: the template author's students, each on their first submission.
     students = {
         s["user_id"]: s["name"] for s in repo.get_teacher_dashboard_stats(template["teacher_id"])
@@ -1083,7 +1174,7 @@ def exam_template_classification(template_id: int, user: CurrentUser, repo: Repo
     """Spec 006 CL (FR-092 … FR-097): the template's classification per institution and grade, on
     the attempt that counts, with its quota, tie rule and tie-breaks; a block stays provisional
     while a grade in it is pending; a practice test has none."""
-    template = _ensure_owns_template(repo, template_id, user)
+    template = _ensure_sees_template(repo, template_id, user)
     return template_classification(repo, template)
 
 
@@ -1092,20 +1183,20 @@ def exam_template_record(template_id: int, user: CurrentUser, repo: RepoDep, for
     """Spec 006 AC (FR-099 … FR-101): the template's record — a printable PDF with room for the
     signatures, or an Excel sheet — with the students' display names, never an identification;
     marked as a draft while a block is provisional."""
-    template = _ensure_owns_template(repo, template_id, user)
+    template = _ensure_sees_template(repo, template_id, user)
     return _record_response(repo, template, format, with_identifications=False)
 
 
 def _board_templates(repo, user: dict, templates: str) -> list[dict]:
     """Spec 006 TB (FR-111): the final's tests named in `templates` (ids, comma-separated) —
-    1 to 12 of the teacher's own, else 400/404."""
+    1 to 12 of the teacher's own or co-organised (spec 006 OR), else 400/403/404."""
     try:
         ids = list(dict.fromkeys(int(t) for t in templates.split(",") if t.strip()))
     except ValueError:
         raise HTTPException(status_code=400, detail="Pruebas inválidas.")
     if not 1 <= len(ids) <= 12:
         raise HTTPException(status_code=400, detail="Elige de 1 a 12 pruebas para el tablero.")
-    return [_ensure_owns_template(repo, template_id, user) for template_id in ids]
+    return [_ensure_sees_template(repo, template_id, user) for template_id in ids]
 
 
 @router.get("/board/live")
@@ -1229,7 +1320,7 @@ def list_open_answers(template_id: int, user: CurrentUser, repo: RepoDep):
     """FR-065: the template's open answers by code, never by name — a procedure with its photo
     and the AI's proposal, a short answer with what was typed and its automatic grade — each with
     the record of its manual grades."""
-    _ensure_owns_template(repo, template_id, user)
+    _ensure_sees_template(repo, template_id, user)
     finish_ran_out(repo, template_id=template_id)  # spec 006 GS (FR-089)
     answers = [_graded(a) for a in repo.list_template_open_answers(template_id)]
     changes: dict[int, list[dict]] = {}
@@ -1271,11 +1362,19 @@ def list_open_answers(template_id: int, user: CurrentUser, repo: RepoDep):
 
 
 def _owned_answer(repo, answer_id: int, user: dict) -> dict:
-    """FR-065: an open answer of one of this teacher's templates; 404 for anything else, so an
-    answer of another teacher's template is not told apart from one that does not exist."""
+    """FR-065: an open answer of one of this teacher's templates, or of one they co-organise
+    (spec 006 OR, FR-115); 404 for anything else, so an answer of another teacher's template is
+    not told apart from one that does not exist."""
     answer = repo.get_open_answer(answer_id)
     template = repo.get_exam_template(answer["template_id"]) if answer else None
-    if not answer or not template or template["teacher_id"] != user["user_id"]:
+    if (
+        not answer
+        or not template
+        or (
+            template["teacher_id"] != user["user_id"]
+            and not _is_organiser(repo, template["id"], user)
+        )
+    ):
         raise HTTPException(status_code=404, detail="Respuesta no encontrada.")
     return answer
 

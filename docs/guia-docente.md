@@ -216,6 +216,14 @@ se envió al agotarse el tiempo o si alguna nota se puso a mano. Si alguna tabla
 provisional, el acta dice «BORRADOR». Tu acta lleva el nombre visible de cada estudiante; la que
 descarga el administrador (menú «Actas») lleva además su documento de identidad.
 
+**Coorganizadores.** En la tarjeta de una prueba tuya, «Coorganizadores» te deja elegir, por su
+nombre, a otras docentes aprobadas que te ayudan con ella; puedes agregarlas también a otras de tus
+pruebas a la vez (las de una fase o las de la final). Una coorganizadora califica las preguntas
+abiertas —su calificación queda registrada con su nombre— y ve los resultados, la clasificación,
+el acta y el tablero; no edita la prueba, no la asigna, no la duplica ni la archiva. En su lista de
+exámenes la ve marcada «Coorganizas · de» y tu nombre, y puede dejarla cuando quiera. Tú la quitas
+desde la misma ventana.
+
 **Una prueba distinta en cada intento.** En «Preguntas de opción múltiple por intento»
 escribe cuántas preguntas toma cada intento (0 = todas las seleccionadas). La plantilla
 pasa a ser un banco: cada intento sortea ese número con dificultad comparable (una de

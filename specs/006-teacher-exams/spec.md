@@ -47,6 +47,8 @@ the student knows on a first try, without changing any rating.
   use of the platform (IF)
 - `src/domain/exams/board.py`, `api/final_board.py`, `frontend/src/pages/Teacher/FinalBoard.tsx` —
   the final's board: live progress by code, then the podium and the main prize (TB)
+- `frontend/src/pages/Teacher/OrganizersDialog.tsx` — the author chooses a template's
+  co-organisers (OR)
 - `api/exam_submission.py` — a session's grading and recording, shared by the submission and the
   attempts that ran out (GS)
 - `api/exam_attempts.py` — every submitted attempt graded and the one that counts, read by the
@@ -99,6 +101,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **IF** | The institutions' report (olympiad, adjustment 12): for one institution, each test given to its groups — attendance, mean grade and classified students, and the share right per mathematical thinking and per question beside the whole municipality's, never naming another institution nor showing a statement — and each student's use of the platform (answers, days with practice, last activity); the teacher downloads it as a PDF or an Excel sheet, the observer reads its own on screen | closed |
 | **TB** | The final's board (olympiad, adjustment 14): projected from the teacher's panel for the final's tests — while the finalists answer, each institution with its finalists by a code, never a name nor a grade, and their multiple-choice items right so far, with each test's weights; at the awards, once every grade is decided, the first three of each grade and the main prize by the criterion chosen (highest percentage, or standardised within one's grade) | closed |
 | **CO** | The code on the procedure's sheet and the same photo twice (olympiad, December version): each procedure question has its answer code from the start, which the student writes on the sheet — the code the teacher sees in the queue; two answers of a template whose photos share a fingerprint are marked with each other's code, in the queue and in the export | closed |
+| **OR** | A template's co-organisers (olympiad: the organising teachers share the tests): the author makes approved colleagues co-organisers of one or several of their templates; a co-organiser grades the open answers and reads the results, the classification, the record and the board, and never edits, assigns, duplicates or archives the template; additive `exam_template_organizers` (both engines, `SCHEMA_VERSION` 19) | closed |
 
 ## Clarifications
 
@@ -346,6 +349,20 @@ request that completes a delivery marks it closed and fills all its rows.
   decided off the platform.
 - The main prize's criterion is still the rectory's choice (A, the highest percentage; B, the
   farthest above one's own grade's mean): the board offers both, the organiser picks one.
+
+### Session 2026-12-05 (delivery OR)
+
+- Only a template's author could manage it, so one teacher had to grade every procedure of a phase
+  and project the board alone (gap reported to the user on 2026-12-03). The user asked for
+  co-organisers (2026-12-05: «hagamos lo de los coorganizadores»).
+- Q: What may a co-organiser do? → A: grade and see (user, 2026-12-05: «Calificar y ver»): grade
+  the open answers, read the results, the classification and the record, project the board. Editing
+  the items, the rules and the assignments, duplicating and archiving stay with the author.
+- Q: Who adds them? → A: the template's author (user, 2026-12-05: «La autora de la prueba»), from
+  «Exámenes», choosing approved colleagues by name, for one or several of their tests at once.
+- A co-organiser reads what the author reads: the author's students, by display name — spec 009 FR-013
+  still keeps identifications to the admin; a grade they give is recorded with them (AB3). A
+  read-only account (OB) is never a co-organiser.
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -721,6 +738,25 @@ answer, and the podium and the main prize only once every grade is decided.
 3. **US19-AS3** — **Given** every grade decided, **When** the awards are shown, **Then** each grade's
    first three and the main prize by the chosen criterion appear with their names and institutions.
 
+### User Story 20 - The organisers share the tests (Priority: P2) — OR
+
+**Why this priority**: an olympiad phase has hundreds of procedures to verify; one teacher cannot
+grade them alone before the classification closes.
+
+**Independent Test**: on both engines, the author adds a colleague to two templates; the colleague
+grades a procedure and reads the results, classification, record and board, and is refused every
+edit.
+
+**Acceptance Scenarios**:
+
+1. **US20-AS1** — **Given** two of an author's templates, **When** the author adds an approved
+   colleague to both, **Then** the colleague lists them as co-organised, with the author's name.
+2. **US20-AS2** — **Given** a co-organiser, **When** they grade a procedure of the template,
+   **Then** the grade counts and its record names them, and they read the results, the
+   classification, the record and the board.
+3. **US20-AS3** — **Given** a co-organiser, **When** they try to edit, assign, duplicate or archive
+   the template, **Then** it is refused and the template is unchanged.
+
 ### Edge Cases
 
 - **A student moved to another group** keeps their first submissions; the former teacher keeps
@@ -1029,6 +1065,23 @@ answer, and the podium and the main prize only once every grade is decided.
   many are and no name; the board takes 1 to 12 of the teacher's own tests (else 400, another's
   403) and a known criterion (else 400).
 
+**A template's co-organisers (OR)**
+
+- **FR-112** [CHANGE]: The author of a template shall make co-organisers of one or several of
+  their templates at once, among the approved, active teacher accounts other than themselves and
+  never a read-only account (OB), and shall remove one; a co-organiser may leave on their own; a
+  duplicate keeps its source's co-organisers.
+- **FR-113** [CHANGE]: The author and the co-organisers shall read a template's co-organisers, by
+  the name colleagues see.
+- **FR-114** [CHANGE]: A teacher's list of templates shall give, after their own, the ones they
+  co-organise, each marked as such with its author's name.
+- **FR-115** [CHANGE]: A co-organiser shall grade the template's open answers — the grade recorded
+  with them (FR-066) — and read its results, classification, record and board as its author does;
+  editing it, its rules, its open questions and its assignments, duplicating, archiving it and
+  choosing its co-organisers shall stay the author's (403 to anyone else).
+- **FR-116** [CHANGE]: A teacher who neither wrote nor co-organises a template shall read nothing
+  of it: 403 for the template's routes, 404 for one of its open answers (FR-065).
+
 **Templates and results (X2)**
 
 - **FR-030** [CHANGE]: While a template has no assignment, the system shall show it to no student
@@ -1144,6 +1197,8 @@ spec 001 FR-024m (delivery PM). The earlier approval of a 409 was withdrawn.
   templates or by likeness rather than by fingerprint.
 - An observer of several institutions, an observer's export, and a per-student view beyond the
   figures of FR-086 … FR-088 (OB).
+- A co-organiser who edits or assigns a template, co-organisers added by the admin, and the
+  co-organised templates in the teacher's XLSX export or the institutions' report (OR).
 
 ## Traceability *(mandatory)*
 
@@ -1218,6 +1273,9 @@ closes their delivery.
 | US19-AS1 | TB | `tests/integration/test_spec006_tb_board.py::test_spec006_tb_the_live_board_by_code`<br>`frontend/e2e/spec006-tb-board.spec.ts › el tablero en vivo muestra a cada finalista por código y se actualiza solo` |
 | US19-AS2 | TB | `tests/integration/test_spec006_tb_board.py::test_spec006_tb_the_awards_wait_for_every_grade_then_reveal`<br>`frontend/e2e/spec006-tb-board.spec.ts › la premiación espera las notas y luego revela el podio y el premio mayor` |
 | US19-AS3 | TB | `tests/integration/test_spec006_tb_board.py::test_spec006_tb_the_awards_wait_for_every_grade_then_reveal`<br>`frontend/e2e/spec006-tb-board.spec.ts › la premiación espera las notas y luego revela el podio y el premio mayor` |
+| US20-AS1 | OR | `tests/integration/test_spec006_or_organizers.py::test_spec006_or_the_author_adds_colleagues_to_several_templates`<br>`frontend/e2e/spec006-or-organizers.spec.ts › una coorganizadora ve de quién es la prueba, la revisa sin editarla y puede dejarla` |
+| US20-AS2 | OR | `tests/integration/test_spec006_or_organizers.py::test_spec006_or_a_coorganiser_grades_and_sees_but_never_edits` |
+| US20-AS3 | OR | `tests/integration/test_spec006_or_organizers.py::test_spec006_or_a_coorganiser_grades_and_sees_but_never_edits`<br>`frontend/e2e/spec006-or-organizers.spec.ts › una coorganizadora ve de quién es la prueba, la revisa sin editarla y puede dejarla` |
 | FR-001 | A | `tests/api/test_student.py::TestExamMode::test_exam_start`<br>`tests/api/test_spec001_answer_pins.py::test_spec001_no_response_carries_the_correct_option` |
 | FR-002 | A | `tests/api/test_student.py::TestExamMode::test_exam_submit_empty` |
 | FR-003 | A | `tests/integration/test_exam_submit_deadline.py::test_a_submission_just_after_the_limit_is_graded`<br>`tests/integration/test_exam_submit_deadline.py::test_a_submission_long_after_the_limit_is_refused`<br>`frontend/e2e/exam-deadline.spec.ts › se envía al vencer el tiempo aunque el navegador haya frenado el temporizador`<br>`frontend/e2e/exam-deadline.spec.ts › un rechazo del servidor no se reintenta y muestra su motivo` |
@@ -1305,3 +1363,8 @@ closes their delivery.
 | FR-109 | TB | `tests/integration/test_spec006_tb_board.py::test_spec006_tb_the_awards_wait_for_every_grade_then_reveal`<br>`tests/unit/domain/test_spec006_board.py::test_spec006_tb_the_podium_and_its_ties` |
 | FR-110 | TB | `tests/integration/test_spec006_tb_board.py::test_spec006_tb_the_main_prize_by_the_standardized_criterion`<br>`tests/unit/domain/test_spec006_board.py::test_spec006_tb_the_main_prize_by_either_criterion` |
 | FR-111 | TB | `tests/integration/test_spec006_tb_board.py::test_spec006_tb_the_awards_wait_for_every_grade_then_reveal`<br>`tests/integration/test_spec006_tb_board.py::test_spec006_tb_what_is_refused`<br>`frontend/e2e/spec006-tb-board.spec.ts › la premiación espera las notas y luego revela el podio y el premio mayor` |
+| FR-112 | OR | `tests/integration/test_spec006_or_organizers.py::test_spec006_or_the_author_adds_colleagues_to_several_templates`<br>`tests/integration/test_spec006_or_organizers.py::test_spec006_or_removing_a_coorganiser_and_leaving`<br>`frontend/e2e/spec006-or-organizers.spec.ts › la autora agrega una coorganizadora a dos pruebas y la quita` |
+| FR-113 | OR | `tests/integration/test_spec006_or_organizers.py::test_spec006_or_the_author_adds_colleagues_to_several_templates` |
+| FR-114 | OR | `tests/integration/test_spec006_or_organizers.py::test_spec006_or_the_author_adds_colleagues_to_several_templates`<br>`frontend/e2e/spec006-or-organizers.spec.ts › una coorganizadora ve de quién es la prueba, la revisa sin editarla y puede dejarla` |
+| FR-115 | OR | `tests/integration/test_spec006_or_organizers.py::test_spec006_or_a_coorganiser_grades_and_sees_but_never_edits` |
+| FR-116 | OR | `tests/integration/test_spec006_or_organizers.py::test_spec006_or_a_coorganiser_grades_and_sees_but_never_edits`<br>`tests/integration/test_spec006_or_organizers.py::test_spec006_or_removing_a_coorganiser_and_leaving` |
