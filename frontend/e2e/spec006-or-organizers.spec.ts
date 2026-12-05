@@ -58,7 +58,15 @@ test("la autora agrega una coorganizadora a dos pruebas y la quita", async ({ pa
   await injectAuth(page, MOCK_TEACHER);
   await page.goto("/teacher/exams");
 
-  await page.locator(".ex-card").filter({ hasText: "Fase 1 · 8.°" }).getByRole("button", { name: "Coorganizadores" }).click();
+  // The author's card carries six actions: they wrap inside the card instead of running under
+  // the next card (where a narrower font metric left «Coorganizadores» unclickable).
+  const card = page.locator(".ex-card").filter({ hasText: "Fase 1 · 8.°" });
+  const cardBox = await card.boundingBox();
+  for (const button of await card.locator(".ex-actions button").all()) {
+    const box = await button.boundingBox();
+    expect(box!.x + box!.width).toBeLessThanOrEqual(cardBox!.x + cardBox!.width);
+  }
+  await card.getByRole("button", { name: "Coorganizadores" }).click();
   const dialog = page.getByRole("dialog", { name: "Coorganizadores" });
   await expect(dialog.getByText("Solo tú.")).toBeVisible();
   await dialog.getByLabel("Buscar docente").fill("marta");
