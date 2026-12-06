@@ -1,0 +1,1949 @@
+{
+  "aviso": "Borradores generados por scripts/draft_olympiad_items.py a partir de un libro de texto. Ninguno se importa mientras lleve \"borrador\": revisa enunciado, respuesta, distractores, tema y dificultad, cambia los datos si la pregunta debe ser inédita, y borra esa línea.",
+  "items": [
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Diagnóstico — lo que sabes",
+      "content": "Observa el patrón y halla $x$: $1^2=1$; $11^2=121$; $111^2=12.321$; $1.111^2=1.234.321$; $11.111^2=x$.",
+      "options": [
+        "$123\\,454\\,321$",
+        "$123\\,454\\,322$",
+        "$22\\,222$",
+        "$11\\,111$"
+      ],
+      "correct_option": "$123\\,454\\,321$",
+      "difficulty": 1000,
+      "distractores": {
+        "$11\\,111$": "Olvida el exponente",
+        "$22\\,222$": "Multiplica la base por el exponente",
+        "$123\\,454\\,322$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P29-D1",
+        "pagina": 29,
+        "referencia": "Diagnóstico, ítem a"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Diagnóstico — lo que sabes",
+      "content": "¿Cuál es el volumen de un paralelepípedo de dimensiones $x$, $y$ y $z$?",
+      "options": [
+        "$x y$",
+        "$y z$",
+        "$x y z$",
+        "$x z$"
+      ],
+      "correct_option": "$x y z$",
+      "difficulty": 850,
+      "distractores": {
+        "$x z$": "Deja un factor sin escribir",
+        "$y z$": "Deja un factor sin escribir",
+        "$x y$": "Deja un factor sin escribir"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P29-D2b",
+        "pagina": 29,
+        "referencia": "Diagnóstico, ítem b (segundo sólido)"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Diagnóstico — lo que sabes",
+      "content": "¿Cuál es el volumen de un paralelepípedo de dimensiones $m$, $n$ y $o$?",
+      "options": [
+        "$m o$",
+        "$m n o$",
+        "$n o$",
+        "$m n$"
+      ],
+      "correct_option": "$m n o$",
+      "difficulty": 850,
+      "distractores": {
+        "$n o$": "Deja un factor sin escribir",
+        "$m n$": "Deja un factor sin escribir",
+        "$m o$": "Deja un factor sin escribir"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P29-D2c",
+        "pagina": 29,
+        "referencia": "Diagnóstico, ítem b (tercer sólido)"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Apertura — El servidor del califa",
+      "content": "Escribe en lenguaje algebraico: «El cubo de un número menos tres veces su cuadrado menos cinco unidades».",
+      "options": [
+        "$x^{3} - 3 x^{2}$",
+        "$- 3 x^{3} + x^{3} - 5$",
+        "$x^{3} - 3 x^{2} + 5$",
+        "$x^{3} - 3 x^{2} - 5$"
+      ],
+      "correct_option": "$x^{3} - 3 x^{2} - 5$",
+      "difficulty": 1000,
+      "distractores": {
+        "$x^{3} - 3 x^{2} + 5$": "Cambia el signo de un término",
+        "$x^{3} - 3 x^{2}$": "Omite un término",
+        "$- 3 x^{3} + x^{3} - 5$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P29-RESPONDER2",
+        "pagina": 29,
+        "referencia": "Para responder, pregunta 2"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Aplicación — Modelos polinomiales de crecimiento",
+      "content": "Calcula el crecimiento $y$ (en mm) de un árbol con $y=0{,}1418+0{,}0035t-0{,}000022t^2$ si $t=10$ años.",
+      "options": [
+        "$0{,}1746$",
+        "$0{,}1046$",
+        "$-0{,}109$",
+        "$0{,}179$"
+      ],
+      "correct_option": "$0{,}1746$",
+      "difficulty": 1150,
+      "distractores": {
+        "$-0{,}109$": "Cambia el signo de un término",
+        "$0{,}179$": "Cambia el signo de un término",
+        "$0{,}1046$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P43-A7-t10",
+        "pagina": 43,
+        "referencia": "Plantea y actúa, actividad 7 (t = 10)"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Aplicación — Modelos polinomiales de crecimiento",
+      "content": "Calcula el crecimiento $y$ (en mm) con $y=0{,}1418+0{,}0035t-0{,}000022t^2$ si $t=20$ años.",
+      "options": [
+        "$0{,}063$",
+        "$0{,}2206$",
+        "$-0{,}0806$",
+        "$0{,}203$"
+      ],
+      "correct_option": "$0{,}203$",
+      "difficulty": 1150,
+      "distractores": {
+        "$0{,}063$": "Cambia el signo de un término",
+        "$-0{,}0806$": "Cambia el signo de un término",
+        "$0{,}2206$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P43-A7-t20",
+        "pagina": 43,
+        "referencia": "Plantea y actúa, actividad 7 (t = 20)"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Aplicación — Modelos polinomiales de crecimiento",
+      "content": "Calcula el crecimiento $y$ (en mm) con $y=0{,}1418+0{,}0035t-0{,}000022t^2$ si $t=30$ años.",
+      "options": [
+        "$0{,}227$",
+        "$-0{,}0566$",
+        "$0{,}017$",
+        "$0{,}2666$"
+      ],
+      "correct_option": "$0{,}227$",
+      "difficulty": 1150,
+      "distractores": {
+        "$-0{,}0566$": "Cambia el signo de un término",
+        "$0{,}017$": "Cambia el signo de un término",
+        "$0{,}2666$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P43-A7-t30",
+        "pagina": 43,
+        "referencia": "Plantea y actúa, actividad 7 (t = 30)"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Aplicación — Modelos polinomiales de crecimiento",
+      "content": "Calcula el crecimiento $y$ (en mm) con $y=0{,}1418+0{,}0035t-0{,}000022t^2$ si $t=40$ años.",
+      "options": [
+        "$-0{,}037$",
+        "$0{,}317$",
+        "$0{,}2466$",
+        "$-0{,}0334$"
+      ],
+      "correct_option": "$0{,}2466$",
+      "difficulty": 1250,
+      "distractores": {
+        "$-0{,}0334$": "Cambia el signo de un término",
+        "$0{,}317$": "Cambia el signo de un término",
+        "$-0{,}037$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P43-A7-t40",
+        "pagina": 43,
+        "referencia": "Plantea y actúa, actividad 7 (t = 40)"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Expresiones algebraicas y monomios",
+      "content": "Determina el valor numérico de $-ab$ para $a=8$ y $b=-4$.",
+      "options": [
+        "$31$",
+        "$32$",
+        "$33$",
+        "$-32$"
+      ],
+      "correct_option": "$32$",
+      "difficulty": 900,
+      "distractores": {
+        "$33$": "Se equivoca por uno en la cuenta",
+        "$31$": "Se equivoca por uno en la cuenta",
+        "$-32$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P33-A3a",
+        "pagina": 33,
+        "referencia": "Actividad 3, ítem a"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Expresiones algebraicas y monomios",
+      "content": "Determina el valor numérico de $-\\dfrac{1}{4}ab^2$ para $a=\\dfrac{1}{3}$ y $b=-3$.",
+      "options": [
+        "$-\\dfrac{4}{3}$",
+        "$\\dfrac{1}{2}$",
+        "$-\\dfrac{3}{4}$",
+        "$\\dfrac{1}{4}$"
+      ],
+      "correct_option": "$-\\dfrac{3}{4}$",
+      "difficulty": 1100,
+      "distractores": {
+        "$\\dfrac{1}{4}$": "Olvida el exponente",
+        "$\\dfrac{1}{2}$": "Multiplica la base por el exponente",
+        "$-\\dfrac{4}{3}$": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P33-A3b",
+        "pagina": 33,
+        "referencia": "Actividad 3, ítem b"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Expresiones algebraicas y monomios",
+      "content": "Determina el valor numérico de $\\dfrac{3}{2}x^3y$ para $x=2$ y $y=\\dfrac{1}{2}$.",
+      "options": [
+        "$-6$",
+        "$7$",
+        "$5$",
+        "$6$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1000,
+      "distractores": {
+        "$7$": "Se equivoca por uno en la cuenta",
+        "$5$": "Se equivoca por uno en la cuenta",
+        "$-6$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P33-A3c",
+        "pagina": 33,
+        "referencia": "Actividad 3, ítem c"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Expresiones algebraicas y monomios",
+      "content": "Determina el valor numérico de $2x^5y^4z^3$ para $x=-1$, $y=-3$ y $z=2$.",
+      "options": [
+        "$48$",
+        "$-324$",
+        "$192$",
+        "$-1296$"
+      ],
+      "correct_option": "$-1296$",
+      "difficulty": 1250,
+      "distractores": {
+        "$-324$": "Olvida el exponente",
+        "$192$": "Multiplica la base por el exponente",
+        "$48$": "Olvida el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P33-A3d",
+        "pagina": 33,
+        "referencia": "Actividad 3, ítem d"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Expresiones algebraicas y monomios",
+      "content": "Determina el valor numérico de $-\\dfrac{1}{3}n^6m^4$ para $n=2$ y $m=-1$.",
+      "options": [
+        "$-\\dfrac{2}{3}$",
+        "$\\dfrac{64}{3}$",
+        "$-4$",
+        "$-\\dfrac{64}{3}$"
+      ],
+      "correct_option": "$-\\dfrac{64}{3}$",
+      "difficulty": 1100,
+      "distractores": {
+        "$\\dfrac{64}{3}$": "Olvida el exponente",
+        "$-4$": "Multiplica la base por el exponente",
+        "$-\\dfrac{2}{3}$": "Olvida el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P33-A3e",
+        "pagina": 33,
+        "referencia": "Actividad 3, ítem e"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Expresiones algebraicas y monomios",
+      "content": "Determina el valor numérico de $0{,}75m^2n^4$ para $m=-2$ y $n=-1$.",
+      "options": [
+        "$3$",
+        "$4$",
+        "$-3$",
+        "$-12$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1000,
+      "distractores": {
+        "$-3$": "Multiplica la base por el exponente",
+        "$-12$": "Multiplica la base por el exponente",
+        "$4$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P33-A3f",
+        "pagina": 33,
+        "referencia": "Actividad 3, ítem f"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Expresiones algebraicas y monomios",
+      "content": "Determina el valor numérico de $\\dfrac{9}{8}s^3t^2$ para $s=2$ y $t=\\dfrac{1}{3}$.",
+      "options": [
+        "$6$",
+        "$2$",
+        "$1$",
+        "$3$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1100,
+      "distractores": {
+        "$6$": "Multiplica la base por el exponente",
+        "$3$": "Olvida el exponente",
+        "$2$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P33-A3g",
+        "pagina": 33,
+        "referencia": "Actividad 3, ítem g"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Expresiones algebraicas y monomios",
+      "content": "Determina el valor numérico de $-\\left[-\\left(\\dfrac{4}{5}m^2p^3\\right)\\right]$ para $m=-5$ y $p=\\dfrac{1}{4}$.",
+      "options": [
+        "$\\dfrac{5}{16}$",
+        "$-\\dfrac{1}{16}$",
+        "$-\\dfrac{1}{8}$",
+        "$5$"
+      ],
+      "correct_option": "$\\dfrac{5}{16}$",
+      "difficulty": 1300,
+      "distractores": {
+        "$5$": "Olvida el exponente",
+        "$-\\dfrac{1}{8}$": "Multiplica la base por el exponente",
+        "$-\\dfrac{1}{16}$": "Olvida el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P33-A3h",
+        "pagina": 33,
+        "referencia": "Actividad 3, ítem h"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Expresiones algebraicas y monomios",
+      "content": "Con $g\\approx 10\\text{ m/s}^2$, calcula el valor numérico de $\\dfrac{1}{2}gt^2$ para $t=1$ s.",
+      "options": [
+        "$4$",
+        "$5$",
+        "$10$",
+        "$6$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 950,
+      "distractores": {
+        "$10$": "Multiplica la base por el exponente",
+        "$6$": "Se equivoca por uno en la cuenta",
+        "$4$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P33-A7b-t1",
+        "pagina": 33,
+        "referencia": "Actividad 7, ítem b (t = 1 s)"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Expresiones algebraicas y monomios",
+      "content": "Con $g\\approx 10\\text{ m/s}^2$, calcula el valor numérico de $\\dfrac{1}{2}gt^2$ para $t=3$ s.",
+      "options": [
+        "$15$",
+        "$45$",
+        "$30$",
+        "$46$"
+      ],
+      "correct_option": "$45$",
+      "difficulty": 950,
+      "distractores": {
+        "$15$": "Olvida el exponente",
+        "$30$": "Multiplica la base por el exponente",
+        "$46$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P33-A7b-t3",
+        "pagina": 33,
+        "referencia": "Actividad 7, ítem b (t = 3 s)"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Expresiones algebraicas y monomios",
+      "content": "Con $g\\approx 10\\text{ m/s}^2$, calcula el valor numérico de $\\dfrac{1}{2}gt^2$ para $t=5$ s.",
+      "options": [
+        "$125$",
+        "$126$",
+        "$50$",
+        "$25$"
+      ],
+      "correct_option": "$125$",
+      "difficulty": 1000,
+      "distractores": {
+        "$25$": "Olvida el exponente",
+        "$50$": "Multiplica la base por el exponente",
+        "$126$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P33-A7b-t5",
+        "pagina": 33,
+        "referencia": "Actividad 7, ítem b (t = 5 s)"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Polinomios",
+      "content": "Halla el opuesto del polinomio $-[2m^6-8m^4+3]$.",
+      "options": [
+        "$2 m^{6} - 8 m^{4}$",
+        "$2 m^{7} - 8 m^{4} + 3$",
+        "$2 m^{6} - 8 m^{4} + 3$",
+        "$2 m^{6} + 8 m^{4} + 3$"
+      ],
+      "correct_option": "$2 m^{6} - 8 m^{4} + 3$",
+      "difficulty": 1150,
+      "distractores": {
+        "$2 m^{6} + 8 m^{4} + 3$": "Cambia el signo de un término",
+        "$2 m^{6} - 8 m^{4}$": "Omite un término",
+        "$2 m^{7} - 8 m^{4} + 3$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P37-A6a",
+        "pagina": 37,
+        "referencia": "Actividad 6, fila 1"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Polinomios",
+      "content": "Halla el opuesto del polinomio $7a^2b-4ab+2b-1$.",
+      "options": [
+        "$- 7 a^{2} b + 4 a b - 2 b + 1$",
+        "$7 a^{2} b + 4 a b - 2 b + 1$",
+        "$- 7 a^{2} b + 2 a b - 2 b + 1$",
+        "$- 7 a^{2} b + 4 a b - 2 b$"
+      ],
+      "correct_option": "$- 7 a^{2} b + 4 a b - 2 b + 1$",
+      "difficulty": 1000,
+      "distractores": {
+        "$7 a^{2} b + 4 a b - 2 b + 1$": "Cambia el signo de un término",
+        "$- 7 a^{2} b + 4 a b - 2 b$": "Omite un término",
+        "$- 7 a^{2} b + 2 a b - 2 b + 1$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P37-A6b",
+        "pagina": 37,
+        "referencia": "Actividad 6, fila 2"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Polinomios",
+      "content": "Halla el opuesto del polinomio $-\\dfrac{1}{5}m^5+4m^4+2mn-8$.",
+      "options": [
+        "$\\frac{m^{6}}{5} - 4 m^{4} - 2 m n + 8$",
+        "$\\frac{m^{5}}{5} - 4 m^{4} - 2 m n - 8$",
+        "$\\frac{m^{5}}{5} - 4 m^{4} - 2 m n + 8$",
+        "$- 4 m^{4} - 2 m n + 8$"
+      ],
+      "correct_option": "$\\frac{m^{5}}{5} - 4 m^{4} - 2 m n + 8$",
+      "difficulty": 1050,
+      "distractores": {
+        "$\\frac{m^{5}}{5} - 4 m^{4} - 2 m n - 8$": "Cambia el signo de un término",
+        "$- 4 m^{4} - 2 m n + 8$": "Omite un término",
+        "$\\frac{m^{6}}{5} - 4 m^{4} - 2 m n + 8$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P37-A6c",
+        "pagina": 37,
+        "referencia": "Actividad 6, fila 3"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Lenguaje algebraico",
+      "content": "Escribe una expresión algebraica para el perímetro de un rectángulo de altura $y$ y base $y+4$ cm.",
+      "options": [
+        "$8 - 4 y$",
+        "$2 y + 8$",
+        "$4 y + 8$",
+        "$4 y - 8$"
+      ],
+      "correct_option": "$4 y + 8$",
+      "difficulty": 1000,
+      "distractores": {
+        "$8 - 4 y$": "Cambia el signo de un término",
+        "$2 y + 8$": "Se equivoca en un coeficiente",
+        "$4 y - 8$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P40-T2-03a",
+        "pagina": 40,
+        "referencia": "Taller 2, actividad 3, ítem a"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Lenguaje algebraico",
+      "content": "Escribe una expresión algebraica para el perímetro del cuadrilátero de lados $x+y$ (superior), $2x$ (izquierdo), $3y$ (derecho) y $2y-x$ (inferior).",
+      "options": [
+        "$- 2 x + 6 y$",
+        "$2 x + 3 y$",
+        "$2 x + 6 y$",
+        "$2 x - 6 y$"
+      ],
+      "correct_option": "$2 x + 6 y$",
+      "difficulty": 1150,
+      "distractores": {
+        "$- 2 x + 6 y$": "Cambia el signo de un término",
+        "$2 x + 3 y$": "Se equivoca en un coeficiente",
+        "$2 x - 6 y$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P40-T2-03c",
+        "pagina": 40,
+        "referencia": "Taller 2, actividad 3, ítem c"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Lenguaje algebraico",
+      "content": "Escribe una expresión algebraica para el perímetro del trapecio de lados $a+b$ (superior), $2b$ (izquierdo), $5$ (derecho) y $3a$ (inferior).",
+      "options": [
+        "$4 a + 3 b + 5$",
+        "$- 4 a + 3 b + 5$",
+        "$4 a + 5$",
+        "$2 a + 3 b + 5$"
+      ],
+      "correct_option": "$4 a + 3 b + 5$",
+      "difficulty": 1050,
+      "distractores": {
+        "$- 4 a + 3 b + 5$": "Cambia el signo de un término",
+        "$4 a + 5$": "Omite un término",
+        "$2 a + 3 b + 5$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P40-T2-03f",
+        "pagina": 40,
+        "referencia": "Taller 2, actividad 3, ítem f"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Monomios",
+      "content": "Determina el valor numérico de $2xyz$ si $x=-3$, $y=\\dfrac{1}{4}$ y $z=-2$.",
+      "options": [
+        "$4$",
+        "$2$",
+        "$-3$",
+        "$3$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 950,
+      "distractores": {
+        "$4$": "Se equivoca por uno en la cuenta",
+        "$2$": "Se equivoca por uno en la cuenta",
+        "$-3$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P40-T2-08a",
+        "pagina": 40,
+        "referencia": "Taller 2, actividad 8, ítem a"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Monomios",
+      "content": "Determina el valor numérico de $\\dfrac{1}{3}x^2$ si $x=-3$.",
+      "options": [
+        "$-2$",
+        "$4$",
+        "$-1$",
+        "$3$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 900,
+      "distractores": {
+        "$-1$": "Olvida el exponente",
+        "$-2$": "Multiplica la base por el exponente",
+        "$4$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P40-T2-08b",
+        "pagina": 40,
+        "referencia": "Taller 2, actividad 8, ítem b"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Monomios",
+      "content": "Determina el valor numérico de $-5xy^2$ si $x=-3$ y $y=\\dfrac{1}{4}$.",
+      "options": [
+        "$\\dfrac{15}{16}$",
+        "$\\dfrac{15}{4}$",
+        "$\\dfrac{15}{2}$",
+        "$\\dfrac{16}{15}$"
+      ],
+      "correct_option": "$\\dfrac{15}{16}$",
+      "difficulty": 1050,
+      "distractores": {
+        "$\\dfrac{15}{4}$": "Olvida el exponente",
+        "$\\dfrac{15}{2}$": "Multiplica la base por el exponente",
+        "$\\dfrac{16}{15}$": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P40-T2-08c",
+        "pagina": 40,
+        "referencia": "Taller 2, actividad 8, ítem c"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Monomios",
+      "content": "Determina el valor numérico de $\\dfrac{5}{4}x^2z^3$ si $x=-3$ y $z=-2$.",
+      "options": [
+        "$-90$",
+        "$-89$",
+        "$30$",
+        "$60$"
+      ],
+      "correct_option": "$-90$",
+      "difficulty": 1100,
+      "distractores": {
+        "$60$": "Multiplica la base por el exponente",
+        "$30$": "Olvida el exponente",
+        "$-89$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P40-T2-08d",
+        "pagina": 40,
+        "referencia": "Taller 2, actividad 8, ítem d"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Monomios",
+      "content": "Determina el valor numérico de $-8x^4y^3z^2$ si $x=-3$, $y=\\dfrac{1}{4}$ y $z=-2$.",
+      "options": [
+        "$-1944$",
+        "$-648$",
+        "$\\dfrac{81}{4}$",
+        "$-\\dfrac{81}{2}$"
+      ],
+      "correct_option": "$-\\dfrac{81}{2}$",
+      "difficulty": 1200,
+      "distractores": {
+        "$\\dfrac{81}{4}$": "Olvida el exponente",
+        "$-1944$": "Multiplica la base por el exponente",
+        "$-648$": "Olvida el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P40-T2-08e",
+        "pagina": 40,
+        "referencia": "Taller 2, actividad 8, ítem e"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Monomios",
+      "content": "Determina el valor numérico de $0{,}75x^3y^2z^2$ si $x=-3$, $y=\\dfrac{1}{4}$ y $z=-2$.",
+      "options": [
+        "$-\\dfrac{81}{16}$",
+        "$-\\dfrac{81}{4}$",
+        "$-\\dfrac{9}{16}$",
+        "$-\\dfrac{27}{16}$"
+      ],
+      "correct_option": "$-\\dfrac{81}{16}$",
+      "difficulty": 1200,
+      "distractores": {
+        "$-\\dfrac{9}{16}$": "Olvida el exponente",
+        "$-\\dfrac{27}{16}$": "Multiplica la base por el exponente",
+        "$-\\dfrac{81}{4}$": "Olvida el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P40-T2-08f",
+        "pagina": 40,
+        "referencia": "Taller 2, actividad 8, ítem f"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Monomios",
+      "content": "Para una masa $m$ que se desplaza con velocidad $v$, la energía cinética es $k=\\dfrac{1}{2}mv^2$. Determina el valor de la energía cinética si $m=200\\text{ kg}$ y $v=20\\text{ m/s}$.",
+      "options": [
+        "$2000$",
+        "$4000$",
+        "$40\\,000$",
+        "$40\\,001$"
+      ],
+      "correct_option": "$40\\,000$",
+      "difficulty": 1050,
+      "distractores": {
+        "$2000$": "Olvida el exponente",
+        "$4000$": "Multiplica la base por el exponente",
+        "$40\\,001$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P40-T2-09",
+        "pagina": 40,
+        "referencia": "Taller 2, actividad 9"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Polinomios",
+      "content": "Reduce los términos semejantes: $-x-[x-(x-y)+(-3x-5y)]$.",
+      "options": [
+        "$- 2 x + 4 y$",
+        "$2 x + 2 y$",
+        "$2 x + 4 y$",
+        "$2 x - 4 y$"
+      ],
+      "correct_option": "$2 x + 4 y$",
+      "difficulty": 1200,
+      "distractores": {
+        "$- 2 x + 4 y$": "Cambia el signo de un término",
+        "$2 x + 2 y$": "Se equivoca en un coeficiente",
+        "$2 x - 4 y$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P41-T2-12a",
+        "pagina": 41,
+        "referencia": "Taller 2, actividad 12, ítem a"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Polinomios",
+      "content": "Reduce los términos semejantes: $\\dfrac{1}{5}a-\\left[\\left(\\dfrac{-3}{2}a+\\dfrac{4}{5}b\\right)-\\dfrac{1}{6}b\\right]-\\dfrac{1}{4}a$.",
+      "options": [
+        "$\\frac{29 a}{20} - \\frac{19 b}{30}$",
+        "$- \\frac{29 a}{20} - \\frac{19 b}{30}$",
+        "$- (\\frac{29 a}{20} - \\frac{19 b}{30})$",
+        "$\\frac{29 a}{20} + \\frac{19 b}{30}$"
+      ],
+      "correct_option": "$\\frac{29 a}{20} - \\frac{19 b}{30}$",
+      "difficulty": 1350,
+      "distractores": {
+        "$\\frac{29 a}{20} + \\frac{19 b}{30}$": "Cambia el signo de un término",
+        "$- \\frac{29 a}{20} - \\frac{19 b}{30}$": "Cambia el signo de un término",
+        "$- (\\frac{29 a}{20} - \\frac{19 b}{30})$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P41-T2-12b",
+        "pagina": 41,
+        "referencia": "Taller 2, actividad 12, ítem b"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Polinomios",
+      "content": "Reduce los términos semejantes: $\\dfrac{3}{2}x+\\left[\\left(\\dfrac{-1}{6}y-\\dfrac{1}{7}x\\right)+\\dfrac{2}{3}y\\right]+\\dfrac{1}{5}x$.",
+      "options": [
+        "$\\frac{109 x}{70} - \\frac{y}{2}$",
+        "$- (\\frac{109 x}{70} + \\frac{y}{2})$",
+        "$- \\frac{109 x}{70} + \\frac{y}{2}$",
+        "$\\frac{109 x}{70} + \\frac{y}{2}$"
+      ],
+      "correct_option": "$\\frac{109 x}{70} + \\frac{y}{2}$",
+      "difficulty": 1350,
+      "distractores": {
+        "$\\frac{109 x}{70} - \\frac{y}{2}$": "Cambia el signo de un término",
+        "$- \\frac{109 x}{70} + \\frac{y}{2}$": "Cambia el signo de un término",
+        "$- (\\frac{109 x}{70} + \\frac{y}{2})$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P41-T2-12c",
+        "pagina": 41,
+        "referencia": "Taller 2, actividad 12, ítem c"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Polinomios",
+      "content": "Reduce: $-\\left\\{0{,}25a\\left[\\dfrac{2}{3}b-\\left(0{,}75a+\\dfrac{3}{2}b\\right)\\right]\\right\\}$.",
+      "options": [
+        "$\\frac{3 a^{2}}{16} - \\frac{5 a b}{24}$",
+        "$- \\frac{3 a^{2}}{16} + \\frac{5 a b}{24}$",
+        "$\\frac{3 a^{3}}{16} + \\frac{5 a b}{24}$",
+        "$\\frac{3 a^{2}}{16} + \\frac{5 a b}{24}$"
+      ],
+      "correct_option": "$\\frac{3 a^{2}}{16} + \\frac{5 a b}{24}$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\frac{3 a^{2}}{16} - \\frac{5 a b}{24}$": "Cambia el signo de un término",
+        "$\\frac{3 a^{3}}{16} + \\frac{5 a b}{24}$": "Se equivoca en un exponente",
+        "$- \\frac{3 a^{2}}{16} + \\frac{5 a b}{24}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P41-T2-12d",
+        "pagina": 41,
+        "referencia": "Taller 2, actividad 12, ítem d"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Polinomios",
+      "content": "Reduce los términos semejantes: $-\\dfrac{4}{5}x-\\left[\\left(\\dfrac{-4}{3}x+\\dfrac{2}{5}y\\right)+\\dfrac{5}{6}x\\right]$.",
+      "options": [
+        "$\\frac{3 x}{10} - \\frac{2 y}{5}$",
+        "$- (- \\frac{3 x}{10} - \\frac{2 y}{5})$",
+        "$- \\frac{3 x}{10} - \\frac{2 y}{5}$",
+        "$- \\frac{3 x}{10} + \\frac{2 y}{5}$"
+      ],
+      "correct_option": "$- \\frac{3 x}{10} - \\frac{2 y}{5}$",
+      "difficulty": 1300,
+      "distractores": {
+        "$\\frac{3 x}{10} - \\frac{2 y}{5}$": "Cambia el signo de un término",
+        "$- \\frac{3 x}{10} + \\frac{2 y}{5}$": "Cambia el signo de un término",
+        "$- (- \\frac{3 x}{10} - \\frac{2 y}{5})$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P41-T2-12e",
+        "pagina": 41,
+        "referencia": "Taller 2, actividad 12, ítem e"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Polinomios",
+      "content": "Escribe la suma de las áreas de los rectángulos en forma de expresión algebraica: $(3x\\times x)$, $(1\\times x)$, $(3x\\times 2x)$ y $(1\\times 2x)$.",
+      "options": [
+        "$9 x^{3} + 3 x$",
+        "$9 x^{2} + 3 x$",
+        "$- 9 x^{2} + 3 x$",
+        "$18 x^{2} + 3 x$"
+      ],
+      "correct_option": "$9 x^{2} + 3 x$",
+      "difficulty": 1200,
+      "distractores": {
+        "$- 9 x^{2} + 3 x$": "Cambia el signo de un término",
+        "$18 x^{2} + 3 x$": "Se equivoca en un coeficiente",
+        "$9 x^{3} + 3 x$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P41-T2-16a",
+        "pagina": 41,
+        "referencia": "Taller 2, actividad 16, ítem a"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Polinomios",
+      "content": "Escribe la suma de las áreas de los rectángulos: $(2x\\times x)$, $(1\\times x)$, $(2x\\times 4x)$ y $(1\\times 4x)$.",
+      "options": [
+        "$- 10 x^{2} + 5 x$",
+        "$10 x^{2} + 5 x$",
+        "$10 x^{3} + 5 x$",
+        "$10 x^{2} + 10 x$"
+      ],
+      "correct_option": "$10 x^{2} + 5 x$",
+      "difficulty": 1200,
+      "distractores": {
+        "$- 10 x^{2} + 5 x$": "Cambia el signo de un término",
+        "$10 x^{2} + 10 x$": "Se equivoca en un coeficiente",
+        "$10 x^{3} + 5 x$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P41-T2-16b",
+        "pagina": 41,
+        "referencia": "Taller 2, actividad 16, ítem b"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Polinomios",
+      "content": "Escribe la suma de las áreas de los rectángulos: $(4x\\times x)$, $(2\\times x)$, $(4x\\times 2x)$ y $(2\\times 2x)$.",
+      "options": [
+        "$12 x^{2} + 6 x$",
+        "$12 x^{3} + 6 x$",
+        "$6 x^{2} + 6 x$",
+        "$12 x^{2} - 6 x$"
+      ],
+      "correct_option": "$12 x^{2} + 6 x$",
+      "difficulty": 1200,
+      "distractores": {
+        "$12 x^{2} - 6 x$": "Cambia el signo de un término",
+        "$6 x^{2} + 6 x$": "Se equivoca en un coeficiente",
+        "$12 x^{3} + 6 x$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P41-T2-16c",
+        "pagina": 41,
+        "referencia": "Taller 2, actividad 16, ítem c"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Polinomios",
+      "content": "Escribe la suma de las áreas de los rectángulos: $(3x\\times 2x)$, $(3\\times 2x)$, $(3x\\times 5)$ y $(3\\times 5)$.",
+      "options": [
+        "$6 x^{2} + 21 x + 15$",
+        "$- 6 x^{2} + 21 x + 15$",
+        "$21 x + 15$",
+        "$6 x^{2} + 42 x + 15$"
+      ],
+      "correct_option": "$6 x^{2} + 21 x + 15$",
+      "difficulty": 1300,
+      "distractores": {
+        "$- 6 x^{2} + 21 x + 15$": "Cambia el signo de un término",
+        "$21 x + 15$": "Omite un término",
+        "$6 x^{2} + 42 x + 15$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P41-T2-16d",
+        "pagina": 41,
+        "referencia": "Taller 2, actividad 16, ítem d"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico",
+      "content": "Determina el valor numérico de $3xyz$ si $x=-2$, $y=3$ y $z=4$.",
+      "options": [
+        "$-73$",
+        "$72$",
+        "$-72$",
+        "$-71$"
+      ],
+      "correct_option": "$-72$",
+      "difficulty": 900,
+      "distractores": {
+        "$-71$": "Se equivoca por uno en la cuenta",
+        "$-73$": "Se equivoca por uno en la cuenta",
+        "$72$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P41-T2-17a",
+        "pagina": 41,
+        "referencia": "Taller 2, actividad 17, ítem a"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico",
+      "content": "Determina el valor numérico de $2x^2y-3xy^2$ si $x=-2$ y $y=3$.",
+      "options": [
+        "$42$",
+        "$78$",
+        "$60$",
+        "$-30$"
+      ],
+      "correct_option": "$78$",
+      "difficulty": 1050,
+      "distractores": {
+        "$-30$": "Cambia el signo de un término",
+        "$42$": "Olvida el exponente",
+        "$60$": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P41-T2-17b",
+        "pagina": 41,
+        "referencia": "Taller 2, actividad 17, ítem b"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico",
+      "content": "Determina el valor numérico de $-\\dfrac{1}{2}x^3y^2+3x^2z^2$ si $x=-2$, $y=3$ y $z=4$.",
+      "options": [
+        "$132$",
+        "$228$",
+        "$156$",
+        "$204$"
+      ],
+      "correct_option": "$228$",
+      "difficulty": 1150,
+      "distractores": {
+        "$156$": "Cambia el signo de un término",
+        "$204$": "Olvida el exponente",
+        "$132$": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P41-T2-17c",
+        "pagina": 41,
+        "referencia": "Taller 2, actividad 17, ítem c"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico",
+      "content": "Determina el valor numérico de $\\dfrac{2}{3}x^3y^2z-10x^2y^3z^2+12$ si $x=-2$, $y=3$ y $z=4$.",
+      "options": [
+        "$-17\\,076$",
+        "$-17\\,460$",
+        "$8460$",
+        "$17\\,100$"
+      ],
+      "correct_option": "$-17\\,460$",
+      "difficulty": 1300,
+      "distractores": {
+        "$-17\\,076$": "Cambia el signo de un término",
+        "$8460$": "Olvida el exponente",
+        "$17\\,100$": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P41-T2-17d",
+        "pagina": 41,
+        "referencia": "Taller 2, actividad 17, ítem d"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico",
+      "content": "Determina el valor numérico de $\\dfrac{5}{4}xy^2z^3+\\dfrac{1}{2}x^2y^3z^2-\\dfrac{2}{5}x^3y^2z^3-\\dfrac{1}{2}$ si $x=-2$, $y=3$ y $z=4$.",
+      "options": [
+        "$\\dfrac{6907}{10}$",
+        "$\\dfrac{12677}{10}$",
+        "$\\dfrac{12667}{10}$",
+        "$\\dfrac{379}{10}$"
+      ],
+      "correct_option": "$\\dfrac{12667}{10}$",
+      "difficulty": 1400,
+      "distractores": {
+        "$\\dfrac{12677}{10}$": "Cambia el signo de un término",
+        "$\\dfrac{379}{10}$": "Olvida el exponente",
+        "$\\dfrac{6907}{10}$": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P41-T2-17e",
+        "pagina": 41,
+        "referencia": "Taller 2, actividad 17, ítem e"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico",
+      "content": "Determina el valor numérico de $x^2(y+2)-y(x+2)+2y^3$ si $x=-2$ y $y=3$.",
+      "options": [
+        "$44$",
+        "$38$",
+        "$74$",
+        "$58$"
+      ],
+      "correct_option": "$74$",
+      "difficulty": 1250,
+      "distractores": {
+        "$58$": "Cambia el signo de un término",
+        "$44$": "Olvida el exponente",
+        "$38$": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P41-T2-17f",
+        "pagina": 41,
+        "referencia": "Taller 2, actividad 17, ítem f"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico",
+      "content": "El costo total de producción de $x$ toneladas es $C=10+72x-5x^2-\\dfrac{x^3}{4}$. Calcula el costo de producción de una tonelada.",
+      "options": [
+        "$56{,}75$",
+        "$76{,}75$",
+        "$77{,}25$",
+        "$71{,}75$"
+      ],
+      "correct_option": "$76{,}75$",
+      "difficulty": 1100,
+      "distractores": {
+        "$77{,}25$": "Cambia el signo de un término",
+        "$71{,}75$": "Multiplica la base por el exponente",
+        "$56{,}75$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P41-T2-18a",
+        "pagina": 41,
+        "referencia": "Taller 2, actividad 18, ítem a"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico",
+      "content": "Con $C=10+72x-5x^2-\\dfrac{x^3}{4}$, calcula el costo de producción de 64 toneladas.",
+      "options": [
+        "$-15\\,910$",
+        "$-81\\,398$",
+        "$-61\\,238$",
+        "$49\\,674$"
+      ],
+      "correct_option": "$-81\\,398$",
+      "difficulty": 1350,
+      "distractores": {
+        "$49\\,674$": "Cambia el signo de un término",
+        "$-61\\,238$": "Olvida el exponente",
+        "$-15\\,910$": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P41-T2-18b",
+        "pagina": 41,
+        "referencia": "Taller 2, actividad 18, ítem b"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico de un polinomio",
+      "content": "Determina el valor numérico de $3x-y$ si $x=-2$, $y=\\dfrac{1}{3}$ y $z=-5$.",
+      "options": [
+        "$\\dfrac{17}{3}$",
+        "$-\\dfrac{3}{19}$",
+        "$-\\dfrac{17}{3}$",
+        "$-\\dfrac{19}{3}$"
+      ],
+      "correct_option": "$-\\dfrac{19}{3}$",
+      "difficulty": 900,
+      "distractores": {
+        "$-\\dfrac{17}{3}$": "Cambia el signo de un término",
+        "$\\dfrac{17}{3}$": "Cambia el signo de un término",
+        "$-\\dfrac{3}{19}$": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P39-A2a",
+        "pagina": 39,
+        "referencia": "Actividad 2, ítem a"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico de un polinomio",
+      "content": "Determina el valor numérico de $2x^2y-3x$ si $x=-2$ y $y=\\dfrac{1}{3}$.",
+      "options": [
+        "$\\dfrac{10}{3}$",
+        "$\\dfrac{14}{3}$",
+        "$-\\dfrac{10}{3}$",
+        "$\\dfrac{26}{3}$"
+      ],
+      "correct_option": "$\\dfrac{26}{3}$",
+      "difficulty": 1000,
+      "distractores": {
+        "$-\\dfrac{10}{3}$": "Cambia el signo de un término",
+        "$\\dfrac{14}{3}$": "Olvida el exponente",
+        "$\\dfrac{10}{3}$": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P39-A2b",
+        "pagina": 39,
+        "referencia": "Actividad 2, ítem b"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico de un polinomio",
+      "content": "Determina el valor numérico de $8x^2-5x+9$ si $x=-2$.",
+      "options": [
+        "$33$",
+        "$3$",
+        "$51$",
+        "$-13$"
+      ],
+      "correct_option": "$51$",
+      "difficulty": 1000,
+      "distractores": {
+        "$33$": "Cambia el signo de un término",
+        "$3$": "Olvida el exponente",
+        "$-13$": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P39-A2c",
+        "pagina": 39,
+        "referencia": "Actividad 2, ítem c"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico de un polinomio",
+      "content": "Determina el valor numérico de $x^2+y^2+z^2$ si $x=-2$, $y=\\dfrac{1}{3}$ y $z=-5$.",
+      "options": [
+        "$\\dfrac{260}{9}$",
+        "$\\dfrac{190}{9}$",
+        "$\\dfrac{88}{3}$",
+        "$\\dfrac{262}{9}$"
+      ],
+      "correct_option": "$\\dfrac{262}{9}$",
+      "difficulty": 1000,
+      "distractores": {
+        "$\\dfrac{260}{9}$": "Cambia el signo de un término",
+        "$\\dfrac{88}{3}$": "Olvida el exponente",
+        "$\\dfrac{190}{9}$": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P39-A2d",
+        "pagina": 39,
+        "referencia": "Actividad 2, ítem d"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico de un polinomio",
+      "content": "Determina el valor numérico de $9x^2y^3z+2xy^2z^2-10$ si $x=-2$, $y=\\dfrac{1}{3}$ y $z=-5$.",
+      "options": [
+        "$-\\dfrac{70}{9}$",
+        "$-\\dfrac{250}{9}$",
+        "$-\\dfrac{110}{9}$",
+        "$-\\dfrac{160}{9}$"
+      ],
+      "correct_option": "$-\\dfrac{250}{9}$",
+      "difficulty": 1300,
+      "distractores": {
+        "$-\\dfrac{70}{9}$": "Cambia el signo de un término",
+        "$-\\dfrac{160}{9}$": "Olvida el exponente",
+        "$-\\dfrac{110}{9}$": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P39-A2e",
+        "pagina": 39,
+        "referencia": "Actividad 2, ítem e"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico de un polinomio",
+      "content": "Determina el valor numérico de $3x^2y-5xy^2+x-3y+2$ si $x=-2$ y $y=\\dfrac{1}{3}$.",
+      "options": [
+        "$\\dfrac{37}{9}$",
+        "$\\dfrac{19}{3}$",
+        "$\\dfrac{29}{3}$",
+        "$-\\dfrac{35}{9}$"
+      ],
+      "correct_option": "$\\dfrac{37}{9}$",
+      "difficulty": 1250,
+      "distractores": {
+        "$-\\dfrac{35}{9}$": "Cambia el signo de un término",
+        "$\\dfrac{19}{3}$": "Olvida el exponente",
+        "$\\dfrac{29}{3}$": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P39-A2f",
+        "pagina": 39,
+        "referencia": "Actividad 2, ítem f"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico de un polinomio",
+      "content": "Determina el valor numérico de $2xyz-8x+3z+4y$ si $x=-2$, $y=\\dfrac{1}{3}$ y $z=-5$.",
+      "options": [
+        "$-23$",
+        "$39$",
+        "$10$",
+        "$9$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1150,
+      "distractores": {
+        "$39$": "Cambia el signo de un término",
+        "$-23$": "Cambia el signo de un término",
+        "$10$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P39-A2g",
+        "pagina": 39,
+        "referencia": "Actividad 2, ítem g"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico de un polinomio",
+      "content": "Determina el valor numérico de $\\dfrac{1}{2}x^2y-\\dfrac{3}{2}xy^2+\\dfrac{1}{5}y$ si $x=-2$ y $y=\\dfrac{1}{3}$.",
+      "options": [
+        "$-\\dfrac{4}{15}$",
+        "$\\dfrac{26}{15}$",
+        "$\\dfrac{16}{15}$",
+        "$\\dfrac{2}{5}$"
+      ],
+      "correct_option": "$\\dfrac{16}{15}$",
+      "difficulty": 1250,
+      "distractores": {
+        "$\\dfrac{2}{5}$": "Cambia el signo de un término",
+        "$\\dfrac{26}{15}$": "Olvida el exponente",
+        "$-\\dfrac{4}{15}$": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P39-A2h",
+        "pagina": 39,
+        "referencia": "Actividad 2, ítem h"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico de un polinomio",
+      "content": "Determina el valor numérico de $\\dfrac{3}{4}x^3y^2z-\\dfrac{7}{2}x^2y^3z^2+\\dfrac{1}{5}xy^4z$ si $x=-2$, $y=\\dfrac{1}{3}$ y $z=-5$.",
+      "options": [
+        "$-\\dfrac{1318}{81}$",
+        "$\\dfrac{797}{81}$",
+        "$-\\dfrac{778}{81}$",
+        "$\\dfrac{572}{81}$"
+      ],
+      "correct_option": "$-\\dfrac{778}{81}$",
+      "difficulty": 1400,
+      "distractores": {
+        "$-\\dfrac{1318}{81}$": "Cambia el signo de un término",
+        "$\\dfrac{797}{81}$": "Olvida el exponente",
+        "$\\dfrac{572}{81}$": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P39-A2i",
+        "pagina": 39,
+        "referencia": "Actividad 2, ítem i"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico de un polinomio",
+      "content": "Determina el valor numérico de $-\\dfrac{1}{5}y^2z+\\dfrac{1}{3}yz^2+\\dfrac{1}{2}y-3$ si $y=\\dfrac{1}{3}$ y $z=-5$.",
+      "options": [
+        "$\\dfrac{1}{18}$",
+        "$\\dfrac{11}{18}$",
+        "$-\\dfrac{1}{6}$",
+        "$\\dfrac{5}{18}$"
+      ],
+      "correct_option": "$\\dfrac{1}{18}$",
+      "difficulty": 1300,
+      "distractores": {
+        "$-\\dfrac{1}{6}$": "Cambia el signo de un término",
+        "$\\dfrac{5}{18}$": "Olvida el exponente",
+        "$\\dfrac{11}{18}$": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P39-A2j",
+        "pagina": 39,
+        "referencia": "Actividad 2, ítem j"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico de un polinomio",
+      "content": "Determina el perímetro de un cuadrado de lado $3a^2+a$, si $a=3$.",
+      "options": [
+        "$120$",
+        "$48$",
+        "$84$",
+        "$96$"
+      ],
+      "correct_option": "$120$",
+      "difficulty": 1000,
+      "distractores": {
+        "$96$": "Cambia el signo de un término",
+        "$48$": "Olvida el exponente",
+        "$84$": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P39-A3a",
+        "pagina": 39,
+        "referencia": "Actividad 3, ítem a"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico de un polinomio",
+      "content": "Determina el perímetro de un triángulo isósceles de lados iguales $2a+4b$ y base $8b-10c$, si $a=3$, $b=2$ y $c=\\dfrac{1}{2}$.",
+      "options": [
+        "$49$",
+        "$15$",
+        "$7$",
+        "$39$"
+      ],
+      "correct_option": "$39$",
+      "difficulty": 1050,
+      "distractores": {
+        "$49$": "Cambia el signo de un término",
+        "$15$": "Cambia el signo de un término",
+        "$7$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P39-A3b",
+        "pagina": 39,
+        "referencia": "Actividad 3, ítem b"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico de un polinomio",
+      "content": "Determina el perímetro de un pentágono regular de lado $3abc$, si $a=3$, $b=2$ y $c=\\dfrac{1}{2}$.",
+      "options": [
+        "$46$",
+        "$44$",
+        "$45$",
+        "$-45$"
+      ],
+      "correct_option": "$45$",
+      "difficulty": 1000,
+      "distractores": {
+        "$46$": "Se equivoca por uno en la cuenta",
+        "$44$": "Se equivoca por uno en la cuenta",
+        "$-45$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P39-A3c",
+        "pagina": 39,
+        "referencia": "Actividad 3, ítem c"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico de un polinomio",
+      "content": "Determina el perímetro de un rectángulo de base $5b+3$ y altura $3a^2-20c$, si $a=3$, $b=2$ y $c=\\dfrac{1}{2}$.",
+      "options": [
+        "$42$",
+        "$100$",
+        "$24$",
+        "$60$"
+      ],
+      "correct_option": "$60$",
+      "difficulty": 1050,
+      "distractores": {
+        "$100$": "Cambia el signo de un término",
+        "$24$": "Olvida el exponente",
+        "$42$": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P39-A3e",
+        "pagina": 39,
+        "referencia": "Actividad 3, ítem e"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico de un polinomio",
+      "content": "Determina el área del trapecio de base menor $2x$, base mayor $4x$ (formada por $x+2x+x$) y altura $4y$; con $x=6$ y $y=4$.",
+      "options": [
+        "$96$",
+        "$288$",
+        "$289$",
+        "$-96$"
+      ],
+      "correct_option": "$288$",
+      "difficulty": 1250,
+      "distractores": {
+        "$96$": "Cambia el signo de un término",
+        "$-96$": "Cambia el signo de un término",
+        "$289$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P39-A4b",
+        "pagina": 39,
+        "referencia": "Actividad 4, ítem b"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico de un polinomio",
+      "content": "La utilidad de una compañía está dada por $2x^2-80x$, donde $x$ es el número de artículos vendidos al mes. Si la compañía vende 100 artículos, ¿cuál es la utilidad?",
+      "options": [
+        "$-7800$",
+        "$-7600$",
+        "$12\\,000$",
+        "$28\\,000$"
+      ],
+      "correct_option": "$12\\,000$",
+      "difficulty": 1050,
+      "distractores": {
+        "$28\\,000$": "Cambia el signo de un término",
+        "$-7800$": "Olvida el exponente",
+        "$-7600$": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P39-A6",
+        "pagina": 39,
+        "referencia": "Actividad 6"
+      },
+      "revisar": [
+        "La extracción corrigió un error del libro: confirma la respuesta.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico de un polinomio",
+      "content": "El costo total $C$ de elaborar $x$ mesas está dado por $C=x^3+5x+16.000$. ¿Cuál es el costo de producción de una mesa?",
+      "options": [
+        "$-15\\,994$",
+        "$16\\,006$",
+        "$16\\,008$",
+        "$15\\,996$"
+      ],
+      "correct_option": "$16\\,006$",
+      "difficulty": 950,
+      "distractores": {
+        "$15\\,996$": "Cambia el signo de un término",
+        "$16\\,008$": "Multiplica la base por el exponente",
+        "$-15\\,994$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P39-A7a",
+        "pagina": 39,
+        "referencia": "Actividad 7, ítem a"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico de un polinomio",
+      "content": "Con $C=x^3+5x+16.000$, ¿cuál es el costo de producción de 40 mesas?",
+      "options": [
+        "$16\\,320$",
+        "$16\\,240$",
+        "$48\\,200$",
+        "$80\\,200$"
+      ],
+      "correct_option": "$80\\,200$",
+      "difficulty": 1100,
+      "distractores": {
+        "$48\\,200$": "Cambia el signo de un término",
+        "$16\\,240$": "Olvida el exponente",
+        "$16\\,320$": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U2-P39-A7b",
+        "pagina": 39,
+        "referencia": "Actividad 7, ítem b"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    }
+  ]
+}

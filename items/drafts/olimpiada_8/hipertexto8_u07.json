@@ -1,0 +1,3119 @@
+{
+  "aviso": "Borradores generados por scripts/draft_olympiad_items.py a partir de un libro de texto. Ninguno se importa mientras lleve \"borrador\": revisa enunciado, respuesta, distractores, tema y dificultad, cambia los datos si la pregunta debe ser inédita, y borra esa línea.",
+  "items": [
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Problemas con inecuaciones",
+      "content": "¿Cuál es el menor número entero que, disminuido en $8$, es menor que su triple?",
+      "options": [
+        "$-3$",
+        "$3$",
+        "$-2$",
+        "$-4$"
+      ],
+      "correct_option": "$-3$",
+      "difficulty": 900,
+      "distractores": {
+        "$-2$": "Se equivoca por uno en la cuenta",
+        "$-4$": "Se equivoca por uno en la cuenta",
+        "$3$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P201-A7",
+        "pagina": 201,
+        "referencia": "Actividad 7"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Problemas con inecuaciones",
+      "content": "El piso de una piscina rectangular tiene un área menor que $72 m^{2}$. Si el ancho mide $8$ m, ¿cuál es el mayor valor entero que puede medir el largo?",
+      "options": [
+        "$9$",
+        "$7$",
+        "$-8$",
+        "$8$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 900,
+      "distractores": {
+        "$9$": "Se equivoca por uno en la cuenta",
+        "$7$": "Se equivoca por uno en la cuenta",
+        "$-8$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P201-A8",
+        "pagina": 201,
+        "referencia": "Actividad 8"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones racionales con coeficientes literales",
+      "content": "Halla la solución para $x$ de $\\dfrac{x}{n}+\\dfrac{3}{n}=\\dfrac{5}{n}$.",
+      "options": [
+        "$x = 3$",
+        "$x = -2$",
+        "$x = 2$",
+        "$x = 8$"
+      ],
+      "correct_option": "$x = 2$",
+      "difficulty": 1000,
+      "distractores": {
+        "$x = -2$": "Transpone un término sin cambiarle el signo",
+        "$x = 8$": "Cambia el signo de un término",
+        "$x = 3$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P188-A8a",
+        "pagina": 188,
+        "referencia": "Actividad 8, ítem a"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de la forma x ± a = b",
+      "content": "Resuelve y comprueba $x+8=4$.",
+      "options": [
+        "$x = 4$",
+        "$x = 12$",
+        "$x = -4$",
+        "$x = -3$"
+      ],
+      "correct_option": "$x = -4$",
+      "difficulty": 700,
+      "distractores": {
+        "$x = 4$": "Transpone un término sin cambiarle el signo",
+        "$x = 12$": "Cambia el signo de un término",
+        "$x = -3$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P175-A4a",
+        "pagina": 175,
+        "referencia": "Actividad 4, ítem a"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de la forma x ± a = b",
+      "content": "Resuelve y comprueba $7=m+9$.",
+      "options": [
+        "$m = 2$",
+        "$m = -1$",
+        "$m = -2$",
+        "$m = 16$"
+      ],
+      "correct_option": "$m = -2$",
+      "difficulty": 700,
+      "distractores": {
+        "$m = 2$": "Transpone un término sin cambiarle el signo",
+        "$m = 16$": "Cambia el signo de un término",
+        "$m = -1$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P175-A4b",
+        "pagina": 175,
+        "referencia": "Actividad 4, ítem b"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de la forma x ± a = b",
+      "content": "Resuelve y comprueba $a-5=3$.",
+      "options": [
+        "$a = -8$",
+        "$a = 8$",
+        "$a = 9$",
+        "$a = -2$"
+      ],
+      "correct_option": "$a = 8$",
+      "difficulty": 700,
+      "distractores": {
+        "$a = -2$": "Transpone un término sin cambiarle el signo",
+        "$a = -8$": "Cambia el signo de un término",
+        "$a = 9$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P175-A4c",
+        "pagina": 175,
+        "referencia": "Actividad 4, ítem c"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de la forma x ± a = b",
+      "content": "Resuelve y comprueba $n-9=-2$.",
+      "options": [
+        "$n = -11$",
+        "$n = 7$",
+        "$n = -7$",
+        "$n = 8$"
+      ],
+      "correct_option": "$n = 7$",
+      "difficulty": 700,
+      "distractores": {
+        "$n = -7$": "Transpone un término sin cambiarle el signo",
+        "$n = -11$": "Transpone un término sin cambiarle el signo",
+        "$n = 8$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P175-A4d",
+        "pagina": 175,
+        "referencia": "Actividad 4, ítem d"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de la forma x ± a = b",
+      "content": "Resuelve y comprueba $z-7=-3$.",
+      "options": [
+        "$z = -10$",
+        "$z = 5$",
+        "$z = -4$",
+        "$z = 4$"
+      ],
+      "correct_option": "$z = 4$",
+      "difficulty": 700,
+      "distractores": {
+        "$z = -10$": "Transpone un término sin cambiarle el signo",
+        "$z = -4$": "Transpone un término sin cambiarle el signo",
+        "$z = 5$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P175-A4e",
+        "pagina": 175,
+        "referencia": "Actividad 4, ítem e"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de la forma x ± a = b",
+      "content": "Resuelve y comprueba $r+4=-8$.",
+      "options": [
+        "$r = -11$",
+        "$r = -12$",
+        "$r = 12$",
+        "$r = -4$"
+      ],
+      "correct_option": "$r = -12$",
+      "difficulty": 700,
+      "distractores": {
+        "$r = 12$": "Transpone un término sin cambiarle el signo",
+        "$r = -4$": "Transpone un término sin cambiarle el signo",
+        "$r = -11$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P175-A4f",
+        "pagina": 175,
+        "referencia": "Actividad 4, ítem f"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de la forma x ± a = b",
+      "content": "Resuelve y comprueba $-6=p+3$.",
+      "options": [
+        "$p = -9$",
+        "$p = 9$",
+        "$p = -8$",
+        "$p = -3$"
+      ],
+      "correct_option": "$p = -9$",
+      "difficulty": 700,
+      "distractores": {
+        "$p = 9$": "Transpone un término sin cambiarle el signo",
+        "$p = -3$": "Transpone un término sin cambiarle el signo",
+        "$p = -8$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P175-A4g",
+        "pagina": 175,
+        "referencia": "Actividad 4, ítem g"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de la forma x ± a = b",
+      "content": "Resuelve y comprueba $-3+q=-2$.",
+      "options": [
+        "$q = -1$",
+        "$q = -5$",
+        "$q = 1$",
+        "$q = 2$"
+      ],
+      "correct_option": "$q = 1$",
+      "difficulty": 700,
+      "distractores": {
+        "$q = -5$": "Transpone un término sin cambiarle el signo",
+        "$q = -1$": "Cambia el signo de un término",
+        "$q = 2$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P175-A4h",
+        "pagina": 175,
+        "referencia": "Actividad 4, ítem h"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de la forma x ± a = b",
+      "content": "Resuelve y comprueba $9=2+n$.",
+      "options": [
+        "$n = 7$",
+        "$n = 11$",
+        "$n = 8$",
+        "$n = -7$"
+      ],
+      "correct_option": "$n = 7$",
+      "difficulty": 700,
+      "distractores": {
+        "$n = -7$": "Transpone un término sin cambiarle el signo",
+        "$n = 11$": "Cambia el signo de un término",
+        "$n = 8$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P175-A4i",
+        "pagina": 175,
+        "referencia": "Actividad 4, ítem i"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de la forma x ± a = b",
+      "content": "Resuelve y comprueba $-18=-25-d$.",
+      "options": [
+        "$d = -6$",
+        "$d = 43$",
+        "$d = -7$",
+        "$d = 7$"
+      ],
+      "correct_option": "$d = -7$",
+      "difficulty": 800,
+      "distractores": {
+        "$d = 7$": "Transpone un término sin cambiarle el signo",
+        "$d = 43$": "Transpone un término sin cambiarle el signo",
+        "$d = -6$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P175-A4j",
+        "pagina": 175,
+        "referencia": "Actividad 4, ítem j"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de la forma x ± a = b",
+      "content": "Resuelve y comprueba $-81-k=100$.",
+      "options": [
+        "$k = -180$",
+        "$k = -19$",
+        "$k = 181$",
+        "$k = -181$"
+      ],
+      "correct_option": "$k = -181$",
+      "difficulty": 800,
+      "distractores": {
+        "$k = 181$": "Transpone un término sin cambiarle el signo",
+        "$k = -19$": "Cambia el signo de un término",
+        "$k = -180$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P175-A4k",
+        "pagina": 175,
+        "referencia": "Actividad 4, ítem k"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de la forma x ± a = b",
+      "content": "Resuelve y comprueba $-75-s=10$.",
+      "options": [
+        "$s = -84$",
+        "$s = 85$",
+        "$s = 65$",
+        "$s = -85$"
+      ],
+      "correct_option": "$s = -85$",
+      "difficulty": 800,
+      "distractores": {
+        "$s = 85$": "Transpone un término sin cambiarle el signo",
+        "$s = 65$": "Cambia el signo de un término",
+        "$s = -84$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P175-A4l",
+        "pagina": 175,
+        "referencia": "Actividad 4, ítem l"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Problemas con ecuaciones de área",
+      "content": "Un triángulo tiene base de $4$ cm y área de $16$ cm². Plantea la ecuación de área y halla la altura.",
+      "options": [
+        "$9$",
+        "$-8$",
+        "$8$",
+        "$7$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 850,
+      "distractores": {
+        "$9$": "Se equivoca por uno en la cuenta",
+        "$7$": "Se equivoca por uno en la cuenta",
+        "$-8$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P175-A7a",
+        "pagina": 175,
+        "referencia": "Actividad 7, ítem a"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Problemas con ecuaciones de área",
+      "content": "Un triángulo tiene base perpendicular de $9$ cm y área de $90$ cm². Plantea la ecuación de área y halla la altura.",
+      "options": [
+        "$21$",
+        "$-20$",
+        "$19$",
+        "$20$"
+      ],
+      "correct_option": "$20$",
+      "difficulty": 900,
+      "distractores": {
+        "$21$": "Se equivoca por uno en la cuenta",
+        "$19$": "Se equivoca por uno en la cuenta",
+        "$-20$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P175-A7d",
+        "pagina": 175,
+        "referencia": "Actividad 7, ítem d"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Solución de ecuaciones lineales",
+      "content": "Escribe el procedimiento para resolver la ecuación $9x-2=7$.",
+      "options": [
+        "$x = -1$",
+        "$x = 2$",
+        "$x = 1$",
+        "$x = 0$"
+      ],
+      "correct_option": "$x = 1$",
+      "difficulty": 800,
+      "distractores": {
+        "$x = -1$": "Transpone un término sin cambiarle el signo",
+        "$x = 2$": "Se equivoca por uno en la cuenta",
+        "$x = 0$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P177-A1",
+        "pagina": 177,
+        "referencia": "Actividad 1"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Solución de ecuaciones lineales",
+      "content": "Resuelve y comprueba $2x+15=3$.",
+      "options": [
+        "$x = -6$",
+        "$x = 6$",
+        "$x = -5$",
+        "$x = 9$"
+      ],
+      "correct_option": "$x = -6$",
+      "difficulty": 800,
+      "distractores": {
+        "$x = 6$": "Transpone un término sin cambiarle el signo",
+        "$x = 9$": "Transpone un término sin cambiarle el signo",
+        "$x = -5$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P177-A2a",
+        "pagina": 177,
+        "referencia": "Actividad 2, ítem a"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Solución de ecuaciones lineales",
+      "content": "Resuelve y comprueba $3a-7=8$.",
+      "options": [
+        "$a = 4$",
+        "$a = 5$",
+        "$a = -5$",
+        "$a = 6$"
+      ],
+      "correct_option": "$a = 5$",
+      "difficulty": 800,
+      "distractores": {
+        "$a = -5$": "Transpone un término sin cambiarle el signo",
+        "$a = 6$": "Se equivoca por uno en la cuenta",
+        "$a = 4$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P177-A2b",
+        "pagina": 177,
+        "referencia": "Actividad 2, ítem b"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Solución de ecuaciones lineales",
+      "content": "Resuelve y comprueba $-4b-5=6$.",
+      "options": [
+        "$b = -\\dfrac{4}{11}$",
+        "$b = -\\dfrac{11}{4}$",
+        "$b = \\dfrac{11}{4}$",
+        "$b = -\\dfrac{1}{4}$"
+      ],
+      "correct_option": "$b = -\\dfrac{11}{4}$",
+      "difficulty": 900,
+      "distractores": {
+        "$b = -\\dfrac{1}{4}$": "Transpone un término sin cambiarle el signo",
+        "$b = \\dfrac{11}{4}$": "Transpone un término sin cambiarle el signo",
+        "$b = -\\dfrac{4}{11}$": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P177-A2c",
+        "pagina": 177,
+        "referencia": "Actividad 2, ítem c"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Solución de ecuaciones lineales",
+      "content": "Resuelve y comprueba $3m+6=-12$.",
+      "options": [
+        "$m = 6$",
+        "$m = -5$",
+        "$m = -2$",
+        "$m = -6$"
+      ],
+      "correct_option": "$m = -6$",
+      "difficulty": 800,
+      "distractores": {
+        "$m = -2$": "Transpone un término sin cambiarle el signo",
+        "$m = 6$": "Cambia el signo de un término",
+        "$m = -5$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P177-A2d",
+        "pagina": 177,
+        "referencia": "Actividad 2, ítem d"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Solución de ecuaciones lineales",
+      "content": "Resuelve y comprueba $-26+4n=-45$.",
+      "options": [
+        "$n = -\\dfrac{4}{19}$",
+        "$n = -\\dfrac{19}{4}$",
+        "$n = -\\dfrac{71}{4}$",
+        "$n = \\dfrac{19}{4}$"
+      ],
+      "correct_option": "$n = -\\dfrac{19}{4}$",
+      "difficulty": 900,
+      "distractores": {
+        "$n = -\\dfrac{71}{4}$": "Transpone un término sin cambiarle el signo",
+        "$n = \\dfrac{19}{4}$": "Transpone un término sin cambiarle el signo",
+        "$n = -\\dfrac{4}{19}$": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P177-A2e",
+        "pagina": 177,
+        "referencia": "Actividad 2, ítem e"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Solución de ecuaciones lineales",
+      "content": "Resuelve y comprueba $18-5p=16$.",
+      "options": [
+        "$p = -\\dfrac{2}{5}$",
+        "$p = -\\dfrac{34}{5}$",
+        "$p = \\dfrac{2}{5}$",
+        "$p = \\dfrac{5}{2}$"
+      ],
+      "correct_option": "$p = \\dfrac{2}{5}$",
+      "difficulty": 850,
+      "distractores": {
+        "$p = -\\dfrac{34}{5}$": "Transpone un término sin cambiarle el signo",
+        "$p = -\\dfrac{2}{5}$": "Cambia el signo de un término",
+        "$p = \\dfrac{5}{2}$": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P177-A2f",
+        "pagina": 177,
+        "referencia": "Actividad 2, ítem f"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Solución de ecuaciones lineales",
+      "content": "Resuelve y comprueba $-9+20x=-26$.",
+      "options": [
+        "$x = -\\dfrac{20}{17}$",
+        "$x = \\dfrac{17}{20}$",
+        "$x = -\\dfrac{7}{4}$",
+        "$x = -\\dfrac{17}{20}$"
+      ],
+      "correct_option": "$x = -\\dfrac{17}{20}$",
+      "difficulty": 900,
+      "distractores": {
+        "$x = \\dfrac{17}{20}$": "Transpone un término sin cambiarle el signo",
+        "$x = -\\dfrac{7}{4}$": "Cambia el signo de un término",
+        "$x = -\\dfrac{20}{17}$": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P177-A2g",
+        "pagina": 177,
+        "referencia": "Actividad 2, ítem g"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Solución de ecuaciones lineales",
+      "content": "Resuelve y comprueba $40=5y-75$.",
+      "options": [
+        "$y = 24$",
+        "$y = -7$",
+        "$y = -23$",
+        "$y = 23$"
+      ],
+      "correct_option": "$y = 23$",
+      "difficulty": 850,
+      "distractores": {
+        "$y = -7$": "Transpone un término sin cambiarle el signo",
+        "$y = -23$": "Cambia el signo de un término",
+        "$y = 24$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P177-A2h",
+        "pagina": 177,
+        "referencia": "Actividad 2, ítem h"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Solución de ecuaciones lineales",
+      "content": "Resuelve y comprueba $2=35p-4$.",
+      "options": [
+        "$p = -\\dfrac{6}{35}$",
+        "$p = \\dfrac{35}{6}$",
+        "$p = \\dfrac{6}{35}$",
+        "$p = -\\dfrac{2}{35}$"
+      ],
+      "correct_option": "$p = \\dfrac{6}{35}$",
+      "difficulty": 850,
+      "distractores": {
+        "$p = -\\dfrac{2}{35}$": "Transpone un término sin cambiarle el signo",
+        "$p = -\\dfrac{6}{35}$": "Transpone un término sin cambiarle el signo",
+        "$p = \\dfrac{35}{6}$": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P177-A2k",
+        "pagina": 177,
+        "referencia": "Actividad 2, ítem k"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Solución de ecuaciones lineales",
+      "content": "Resuelve y comprueba $5+5x=3$.",
+      "options": [
+        "$x = -\\dfrac{5}{2}$",
+        "$x = -\\dfrac{2}{5}$",
+        "$x = \\dfrac{8}{5}$",
+        "$x = \\dfrac{2}{5}$"
+      ],
+      "correct_option": "$x = -\\dfrac{2}{5}$",
+      "difficulty": 850,
+      "distractores": {
+        "$x = \\dfrac{2}{5}$": "Transpone un término sin cambiarle el signo",
+        "$x = \\dfrac{8}{5}$": "Transpone un término sin cambiarle el signo",
+        "$x = -\\dfrac{5}{2}$": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P177-A2l",
+        "pagina": 177,
+        "referencia": "Actividad 2, ítem l"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Comprobación de soluciones",
+      "content": "Decide si $n=-18$ es solución de $\\dfrac12n+6=15$; si no, resuelve correctamente.",
+      "options": [
+        "$n = -18$",
+        "$n = 18$",
+        "$n = 19$",
+        "$n = 42$"
+      ],
+      "correct_option": "$n = 18$",
+      "difficulty": 900,
+      "distractores": {
+        "$n = 42$": "Transpone un término sin cambiarle el signo",
+        "$n = -18$": "Cambia el signo de un término",
+        "$n = 19$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P177-A5a",
+        "pagina": 177,
+        "referencia": "Actividad 5, ítem a"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Comprobación de soluciones",
+      "content": "Decide si $a=-\\dfrac32$ es solución de $3a-\\dfrac12=-5$; si no, resuelve correctamente.",
+      "options": [
+        "$a = -\\dfrac{2}{3}$",
+        "$a = -\\dfrac{3}{2}$",
+        "$a = \\dfrac{3}{2}$",
+        "$a = -\\dfrac{11}{6}$"
+      ],
+      "correct_option": "$a = -\\dfrac{3}{2}$",
+      "difficulty": 900,
+      "distractores": {
+        "$a = -\\dfrac{11}{6}$": "Transpone un término sin cambiarle el signo",
+        "$a = \\dfrac{3}{2}$": "Transpone un término sin cambiarle el signo",
+        "$a = -\\dfrac{2}{3}$": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P177-A5b",
+        "pagina": 177,
+        "referencia": "Actividad 5, ítem b"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Comprobación de soluciones",
+      "content": "Decide si $p=\\dfrac{11}{2}$ es solución de $\\dfrac23p-\\dfrac14=6$; si no, resuelve correctamente.",
+      "options": [
+        "$p = -\\dfrac{75}{8}$",
+        "$p = \\dfrac{69}{8}$",
+        "$p = \\dfrac{75}{8}$",
+        "$p = \\dfrac{8}{75}$"
+      ],
+      "correct_option": "$p = \\dfrac{75}{8}$",
+      "difficulty": 1000,
+      "distractores": {
+        "$p = -\\dfrac{75}{8}$": "Transpone un término sin cambiarle el signo",
+        "$p = \\dfrac{69}{8}$": "Cambia el signo de un término",
+        "$p = \\dfrac{8}{75}$": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P177-A5c",
+        "pagina": 177,
+        "referencia": "Actividad 5, ítem c"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Comprobación de soluciones",
+      "content": "Decide si $y=15$ es solución de $\\dfrac16y+\\dfrac24=3$; si no, resuelve correctamente.",
+      "options": [
+        "$y = 16$",
+        "$y = -15$",
+        "$y = 21$",
+        "$y = 15$"
+      ],
+      "correct_option": "$y = 15$",
+      "difficulty": 950,
+      "distractores": {
+        "$y = 21$": "Transpone un término sin cambiarle el signo",
+        "$y = -15$": "Cambia el signo de un término",
+        "$y = 16$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P177-A5d",
+        "pagina": 177,
+        "referencia": "Actividad 5, ítem d"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Comprobación de soluciones",
+      "content": "Decide si $m=2$ es solución de $\\dfrac75m-4=\\dfrac17$; si no, resuelve correctamente.",
+      "options": [
+        "$m = -\\dfrac{145}{49}$",
+        "$m = -\\dfrac{135}{49}$",
+        "$m = \\dfrac{49}{145}$",
+        "$m = \\dfrac{145}{49}$"
+      ],
+      "correct_option": "$m = \\dfrac{145}{49}$",
+      "difficulty": 1050,
+      "distractores": {
+        "$m = -\\dfrac{135}{49}$": "Transpone un término sin cambiarle el signo",
+        "$m = -\\dfrac{145}{49}$": "Transpone un término sin cambiarle el signo",
+        "$m = \\dfrac{49}{145}$": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P177-A5e",
+        "pagina": 177,
+        "referencia": "Actividad 5, ítem e"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Comprobación de soluciones",
+      "content": "Decide si $w=-\\dfrac25$ es solución de $\\dfrac49w-\\dfrac16=-\\dfrac13$; si no, resuelve correctamente.",
+      "options": [
+        "$w = -\\dfrac{8}{3}$",
+        "$w = -\\dfrac{3}{8}$",
+        "$w = \\dfrac{3}{8}$",
+        "$w = -\\dfrac{9}{8}$"
+      ],
+      "correct_option": "$w = -\\dfrac{3}{8}$",
+      "difficulty": 1050,
+      "distractores": {
+        "$w = \\dfrac{3}{8}$": "Transpone un término sin cambiarle el signo",
+        "$w = -\\dfrac{9}{8}$": "Transpone un término sin cambiarle el signo",
+        "$w = -\\dfrac{8}{3}$": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P177-A5f",
+        "pagina": 177,
+        "referencia": "Actividad 5, ítem f"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Comprobación de soluciones",
+      "content": "Decide si $z=\\dfrac69$ es solución de $z+7=-\\dfrac49$; si no, resuelve correctamente.",
+      "options": [
+        "$z = -\\dfrac{9}{67}$",
+        "$z = \\dfrac{59}{9}$",
+        "$z = \\dfrac{67}{9}$",
+        "$z = -\\dfrac{67}{9}$"
+      ],
+      "correct_option": "$z = -\\dfrac{67}{9}$",
+      "difficulty": 950,
+      "distractores": {
+        "$z = \\dfrac{59}{9}$": "Transpone un término sin cambiarle el signo",
+        "$z = \\dfrac{67}{9}$": "Cambia el signo de un término",
+        "$z = -\\dfrac{9}{67}$": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P177-A5g",
+        "pagina": 177,
+        "referencia": "Actividad 5, ítem g"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Reducción de términos semejantes",
+      "content": "Reduce términos semejantes y resuelve $3x+5-8x+2=6x-1$.",
+      "options": [
+        "$x = \\dfrac{4}{11}$",
+        "$x = -\\dfrac{8}{5}$",
+        "$x = -8$",
+        "$x = \\dfrac{8}{11}$"
+      ],
+      "correct_option": "$x = \\dfrac{8}{11}$",
+      "difficulty": 950,
+      "distractores": {
+        "$x = -8$": "Transpone un término sin cambiarle el signo",
+        "$x = \\dfrac{4}{11}$": "Cambia el signo de un término",
+        "$x = -\\dfrac{8}{5}$": "Transpone un término sin cambiarle el signo"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P180-A4a",
+        "pagina": 180,
+        "referencia": "Actividad 4, ítem a"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Reducción de términos semejantes",
+      "content": "Reduce términos semejantes y resuelve $-5x+4+9x-6=2x-8$.",
+      "options": [
+        "$x = -3$",
+        "$x = 5$",
+        "$x = 1$",
+        "$x = -1$"
+      ],
+      "correct_option": "$x = -3$",
+      "difficulty": 900,
+      "distractores": {
+        "$x = -1$": "Cambia el signo de un término",
+        "$x = 5$": "Transpone un término sin cambiarle el signo",
+        "$x = 1$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P180-A4b",
+        "pagina": 180,
+        "referencia": "Actividad 4, ítem b"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Reducción de términos semejantes",
+      "content": "Reduce términos semejantes y resuelve $-9x+12=3x-8+6x-9$.",
+      "options": [
+        "$x = \\dfrac{29}{12}$",
+        "$x = \\dfrac{29}{18}$",
+        "$x = \\dfrac{29}{6}$",
+        "$x = \\dfrac{11}{18}$"
+      ],
+      "correct_option": "$x = \\dfrac{29}{18}$",
+      "difficulty": 1000,
+      "distractores": {
+        "$x = \\dfrac{29}{12}$": "Transpone un término sin cambiarle el signo",
+        "$x = \\dfrac{11}{18}$": "Cambia el signo de un término",
+        "$x = \\dfrac{29}{6}$": "Transpone un término sin cambiarle el signo"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P180-A4c",
+        "pagina": 180,
+        "referencia": "Actividad 4, ítem c"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Reducción de términos semejantes",
+      "content": "Reduce términos semejantes y resuelve $10x-21=8x-7-12x-6$.",
+      "options": [
+        "$x = -\\dfrac{4}{3}$",
+        "$x = \\dfrac{4}{7}$",
+        "$x = -\\dfrac{4}{5}$",
+        "$x = \\dfrac{4}{15}$"
+      ],
+      "correct_option": "$x = \\dfrac{4}{7}$",
+      "difficulty": 1000,
+      "distractores": {
+        "$x = \\dfrac{4}{15}$": "Transpone un término sin cambiarle el signo",
+        "$x = -\\dfrac{4}{3}$": "Cambia el signo de un término",
+        "$x = -\\dfrac{4}{5}$": "Transpone un término sin cambiarle el signo"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P180-A4d",
+        "pagina": 180,
+        "referencia": "Actividad 4, ítem d"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Reducción de términos semejantes",
+      "content": "Reduce términos semejantes y resuelve $7x-12+9x-5-6x+8=-3x+4$.",
+      "options": [
+        "$x = -13$",
+        "$x = 0$",
+        "$x = 2$",
+        "$x = 1$"
+      ],
+      "correct_option": "$x = 1$",
+      "difficulty": 950,
+      "distractores": {
+        "$x = -13$": "Cambia el signo de un término",
+        "$x = 2$": "Se equivoca por uno en la cuenta",
+        "$x = 0$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P180-A4e",
+        "pagina": 180,
+        "referencia": "Actividad 4, ítem e"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Reducción de términos semejantes",
+      "content": "Reduce términos semejantes y resuelve $-5x-21-8x-7+9x+20=-6x+12$.",
+      "options": [
+        "$x = -2$",
+        "$x = 10$",
+        "$x = 3$",
+        "$x = -11$"
+      ],
+      "correct_option": "$x = 10$",
+      "difficulty": 950,
+      "distractores": {
+        "$x = -2$": "Transpone un término sin cambiarle el signo",
+        "$x = 3$": "Transpone un término sin cambiarle el signo",
+        "$x = -11$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P180-A4f",
+        "pagina": 180,
+        "referencia": "Actividad 4, ítem f"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Reducción de términos semejantes",
+      "content": "Reduce términos semejantes y resuelve $15x-29=-8x+7-5x+6+9x-21$.",
+      "options": [
+        "$x = 7$",
+        "$x = \\dfrac{63}{19}$",
+        "$x = \\dfrac{21}{19}$",
+        "$x = \\dfrac{21}{37}$"
+      ],
+      "correct_option": "$x = \\dfrac{21}{19}$",
+      "difficulty": 1050,
+      "distractores": {
+        "$x = 7$": "Transpone un término sin cambiarle el signo",
+        "$x = \\dfrac{21}{37}$": "Cambia el signo de un término",
+        "$x = \\dfrac{63}{19}$": "Transpone un término sin cambiarle el signo"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P180-A4g",
+        "pagina": 180,
+        "referencia": "Actividad 4, ítem g"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Reducción de términos semejantes",
+      "content": "Reduce términos semejantes y resuelve $-24x-31=-9x+6+18x-25-5x+10$.",
+      "options": [
+        "$x = -\\dfrac{11}{14}$",
+        "$x = -\\dfrac{18}{7}$",
+        "$x = \\dfrac{11}{10}$",
+        "$x = -\\dfrac{1}{14}$"
+      ],
+      "correct_option": "$x = -\\dfrac{11}{14}$",
+      "difficulty": 1050,
+      "distractores": {
+        "$x = \\dfrac{11}{10}$": "Transpone un término sin cambiarle el signo",
+        "$x = -\\dfrac{1}{14}$": "Cambia el signo de un término",
+        "$x = -\\dfrac{18}{7}$": "Transpone un término sin cambiarle el signo"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P180-A4h",
+        "pagina": 180,
+        "referencia": "Actividad 4, ítem h"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Reducción de términos semejantes",
+      "content": "Reduce términos semejantes y resuelve $-11x+31-8x+40x-9=-5x+8+15x$.",
+      "options": [
+        "$x = \\dfrac{14}{69}$",
+        "$x = -\\dfrac{14}{11}$",
+        "$x = \\dfrac{48}{11}$",
+        "$x = -\\dfrac{14}{27}$"
+      ],
+      "correct_option": "$x = -\\dfrac{14}{11}$",
+      "difficulty": 1100,
+      "distractores": {
+        "$x = \\dfrac{14}{69}$": "Transpone un término sin cambiarle el signo",
+        "$x = \\dfrac{48}{11}$": "Cambia el signo de un término",
+        "$x = -\\dfrac{14}{27}$": "Transpone un término sin cambiarle el signo"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P180-A4i",
+        "pagina": 180,
+        "referencia": "Actividad 4, ítem i"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Reducción de términos semejantes",
+      "content": "Reduce términos semejantes y resuelve $-4x+5+7x-8+12x-5=-9x+7x+8$.",
+      "options": [
+        "$x = \\dfrac{16}{3}$",
+        "$x = \\dfrac{6}{17}$",
+        "$x = \\dfrac{16}{25}$",
+        "$x = \\dfrac{16}{17}$"
+      ],
+      "correct_option": "$x = \\dfrac{16}{17}$",
+      "difficulty": 1100,
+      "distractores": {
+        "$x = \\dfrac{16}{3}$": "Transpone un término sin cambiarle el signo",
+        "$x = \\dfrac{16}{25}$": "Cambia el signo de un término",
+        "$x = \\dfrac{6}{17}$": "Transpone un término sin cambiarle el signo"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P180-A4j",
+        "pagina": 180,
+        "referencia": "Actividad 4, ítem j"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Reducción de términos semejantes",
+      "content": "Reduce términos semejantes y resuelve $8x+7x+5-3x+4-12x=12x+3-5x$.",
+      "options": [
+        "$x = \\dfrac{12}{7}$",
+        "$x = \\dfrac{6}{17}$",
+        "$x = -\\dfrac{6}{17}$",
+        "$x = \\dfrac{6}{7}$"
+      ],
+      "correct_option": "$x = \\dfrac{6}{7}$",
+      "difficulty": 1100,
+      "distractores": {
+        "$x = \\dfrac{12}{7}$": "Transpone un término sin cambiarle el signo",
+        "$x = -\\dfrac{6}{17}$": "Transpone un término sin cambiarle el signo",
+        "$x = \\dfrac{6}{17}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P180-A4k",
+        "pagina": 180,
+        "referencia": "Actividad 4, ítem k"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Reducción de términos semejantes",
+      "content": "Reduce términos semejantes y resuelve $9x-7-3x+5+6x-10=2x-3+8x$.",
+      "options": [
+        "$x = -\\dfrac{11}{2}$",
+        "$x = \\dfrac{1}{2}$",
+        "$x = -\\dfrac{5}{2}$",
+        "$x = \\dfrac{9}{2}$"
+      ],
+      "correct_option": "$x = \\dfrac{9}{2}$",
+      "difficulty": 1000,
+      "distractores": {
+        "$x = \\dfrac{1}{2}$": "Transpone un término sin cambiarle el signo",
+        "$x = -\\dfrac{11}{2}$": "Transpone un término sin cambiarle el signo",
+        "$x = -\\dfrac{5}{2}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P180-A4l",
+        "pagina": 180,
+        "referencia": "Actividad 4, ítem l"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Reducción de términos semejantes",
+      "content": "Reduce términos semejantes y resuelve $5+8x-15-16x+25-3x-8-18x-9=0$.",
+      "options": [
+        "$x = -\\dfrac{2}{23}$",
+        "$x = \\dfrac{14}{29}$",
+        "$x = -\\dfrac{12}{29}$",
+        "$x = -\\dfrac{2}{29}$"
+      ],
+      "correct_option": "$x = -\\dfrac{2}{29}$",
+      "difficulty": 1050,
+      "distractores": {
+        "$x = -\\dfrac{2}{23}$": "Transpone un término sin cambiarle el signo",
+        "$x = \\dfrac{14}{29}$": "Cambia el signo de un término",
+        "$x = -\\dfrac{12}{29}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P180-A4m",
+        "pagina": 180,
+        "referencia": "Actividad 4, ítem m"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con paréntesis",
+      "content": "Resuelve $5(x+1)=8(x-3)$.",
+      "options": [
+        "$x = \\dfrac{29}{3}$",
+        "$x = \\dfrac{19}{3}$",
+        "$x = \\dfrac{29}{13}$",
+        "$x = -\\dfrac{19}{3}$"
+      ],
+      "correct_option": "$x = \\dfrac{29}{3}$",
+      "difficulty": 900,
+      "distractores": {
+        "$x = \\dfrac{29}{13}$": "Cambia el signo de un término",
+        "$x = -\\dfrac{19}{3}$": "Cambia el signo de un término",
+        "$x = \\dfrac{19}{3}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P182-A2a",
+        "pagina": 182,
+        "referencia": "Actividad 2, ítem a"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con paréntesis",
+      "content": "Resuelve $9(a-3)=-4(a+2)$.",
+      "options": [
+        "$a = -\\dfrac{19}{5}$",
+        "$a = \\dfrac{19}{13}$",
+        "$a = \\dfrac{19}{5}$",
+        "$a = -\\dfrac{35}{13}$"
+      ],
+      "correct_option": "$a = \\dfrac{19}{13}$",
+      "difficulty": 950,
+      "distractores": {
+        "$a = \\dfrac{19}{5}$": "Cambia el signo de un término",
+        "$a = -\\dfrac{19}{5}$": "Cambia el signo de un término",
+        "$a = -\\dfrac{35}{13}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P182-A2b",
+        "pagina": 182,
+        "referencia": "Actividad 2, ítem b"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con paréntesis",
+      "content": "Resuelve $12(b+8)=-16(b+1)$.",
+      "options": [
+        "$b = 28$",
+        "$b = -3$",
+        "$b = -28$",
+        "$b = -4$"
+      ],
+      "correct_option": "$b = -4$",
+      "difficulty": 900,
+      "distractores": {
+        "$b = 28$": "Cambia el signo de un término",
+        "$b = -28$": "Cambia el signo de un término",
+        "$b = -3$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P182-A2c",
+        "pagina": 182,
+        "referencia": "Actividad 2, ítem c"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con paréntesis",
+      "content": "Resuelve $13+2(x+1)=4(x+2)$.",
+      "options": [
+        "$x = \\dfrac{1}{2}$",
+        "$x = -\\dfrac{19}{2}$",
+        "$x = \\dfrac{7}{2}$",
+        "$x = \\dfrac{7}{6}$"
+      ],
+      "correct_option": "$x = \\dfrac{7}{2}$",
+      "difficulty": 900,
+      "distractores": {
+        "$x = -\\dfrac{19}{2}$": "Transpone un término sin cambiarle el signo",
+        "$x = \\dfrac{7}{6}$": "Cambia el signo de un término",
+        "$x = \\dfrac{1}{2}$": "Transpone un término sin cambiarle el signo"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P182-A2d",
+        "pagina": 182,
+        "referencia": "Actividad 2, ítem d"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con paréntesis",
+      "content": "Resuelve $-29+14(y-3)=-9(y-8)$.",
+      "options": [
+        "$y = -\\dfrac{1}{23}$",
+        "$y = \\dfrac{143}{23}$",
+        "$y = \\dfrac{85}{23}$",
+        "$y = -\\dfrac{59}{5}$"
+      ],
+      "correct_option": "$y = \\dfrac{143}{23}$",
+      "difficulty": 1000,
+      "distractores": {
+        "$y = \\dfrac{85}{23}$": "Transpone un término sin cambiarle el signo",
+        "$y = -\\dfrac{1}{23}$": "Cambia el signo de un término",
+        "$y = -\\dfrac{59}{5}$": "Transpone un término sin cambiarle el signo"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P182-A2e",
+        "pagina": 182,
+        "referencia": "Actividad 2, ítem e"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con paréntesis y fracciones",
+      "content": "Resuelve $\\dfrac{1}{4}(x-2)=\\dfrac{9}{5}\\left(x+\\dfrac{1}{3}\\right)$.",
+      "options": [
+        "$x = -\\dfrac{2}{31}$",
+        "$x = \\dfrac{22}{41}$",
+        "$x = \\dfrac{2}{31}$",
+        "$x = -\\dfrac{22}{31}$"
+      ],
+      "correct_option": "$x = -\\dfrac{22}{31}$",
+      "difficulty": 1100,
+      "distractores": {
+        "$x = -\\dfrac{2}{31}$": "Cambia el signo de un término",
+        "$x = \\dfrac{22}{41}$": "Cambia el signo de un término",
+        "$x = \\dfrac{2}{31}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P182-A2f",
+        "pagina": 182,
+        "referencia": "Actividad 2, ítem f"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con paréntesis y fracciones",
+      "content": "Resuelve $\\dfrac{9}{5}\\left(w+\\dfrac{1}{4}\\right)=\\dfrac{1}{3}\\left(2w+\\dfrac{8}{9}\\right)$.",
+      "options": [
+        "$w = -\\dfrac{83}{1332}$",
+        "$w = -\\dfrac{83}{612}$",
+        "$w = \\dfrac{83}{1332}$",
+        "$w = -\\dfrac{403}{612}$"
+      ],
+      "correct_option": "$w = -\\dfrac{83}{612}$",
+      "difficulty": 1150,
+      "distractores": {
+        "$w = -\\dfrac{403}{612}$": "Cambia el signo de un término",
+        "$w = \\dfrac{83}{1332}$": "Cambia el signo de un término",
+        "$w = -\\dfrac{83}{1332}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P182-A2g",
+        "pagina": 182,
+        "referencia": "Actividad 2, ítem g"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con paréntesis y fracciones",
+      "content": "Resuelve $\\dfrac{3}{4}(a+5)=-\\dfrac{1}{2}(a-3)$.",
+      "options": [
+        "$a = \\dfrac{21}{5}$",
+        "$a = -9$",
+        "$a = -\\dfrac{9}{5}$",
+        "$a = 9$"
+      ],
+      "correct_option": "$a = -\\dfrac{9}{5}$",
+      "difficulty": 1000,
+      "distractores": {
+        "$a = \\dfrac{21}{5}$": "Cambia el signo de un término",
+        "$a = -9$": "Cambia el signo de un término",
+        "$a = 9$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P182-A2h",
+        "pagina": 182,
+        "referencia": "Actividad 2, ítem h"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con paréntesis y fracciones",
+      "content": "Resuelve $4\\left(x-\\dfrac{1}{3}\\right)+\\dfrac{2}{5}(x+2)=\\dfrac{1}{5}(x+2)$.",
+      "options": [
+        "$x = \\dfrac{26}{57}$",
+        "$x = \\dfrac{14}{51}$",
+        "$x = \\dfrac{2}{9}$",
+        "$x = \\dfrac{38}{51}$"
+      ],
+      "correct_option": "$x = \\dfrac{2}{9}$",
+      "difficulty": 1150,
+      "distractores": {
+        "$x = \\dfrac{26}{57}$": "Transpone un término sin cambiarle el signo",
+        "$x = \\dfrac{14}{51}$": "Cambia el signo de un término",
+        "$x = \\dfrac{38}{51}$": "Transpone un término sin cambiarle el signo"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P182-A2i",
+        "pagina": 182,
+        "referencia": "Actividad 2, ítem i"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con paréntesis y fracciones",
+      "content": "Resuelve $16\\left(\\dfrac{3}{4}+\\dfrac{4}{5}y\\right)=\\dfrac{1}{5}y+\\dfrac{7}{9}(y+2)$.",
+      "options": [
+        "$y = -\\dfrac{305}{301}$",
+        "$y = \\dfrac{47}{62}$",
+        "$y = -\\dfrac{235}{301}$",
+        "$y = -\\dfrac{235}{266}$"
+      ],
+      "correct_option": "$y = -\\dfrac{235}{266}$",
+      "difficulty": 1200,
+      "distractores": {
+        "$y = \\dfrac{47}{62}$": "Cambia el signo de un término",
+        "$y = -\\dfrac{305}{301}$": "Transpone un término sin cambiarle el signo",
+        "$y = -\\dfrac{235}{301}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P182-A2j",
+        "pagina": 182,
+        "referencia": "Actividad 2, ítem j"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con paréntesis y fracciones",
+      "content": "Resuelve $\\dfrac{14}{5}(x+2)+\\dfrac{1}{9}(x-3)=\\dfrac{2}{5}(x+1)$.",
+      "options": [
+        "$x = -\\dfrac{219}{113}$",
+        "$x = -\\dfrac{285}{139}$",
+        "$x = -\\dfrac{255}{113}$",
+        "$x = -\\dfrac{249}{103}$"
+      ],
+      "correct_option": "$x = -\\dfrac{219}{113}$",
+      "difficulty": 1200,
+      "distractores": {
+        "$x = -\\dfrac{249}{103}$": "Transpone un término sin cambiarle el signo",
+        "$x = -\\dfrac{255}{113}$": "Cambia el signo de un término",
+        "$x = -\\dfrac{285}{139}$": "Transpone un término sin cambiarle el signo"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P182-A2k",
+        "pagina": 182,
+        "referencia": "Actividad 2, ítem k"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con paréntesis y fracciones",
+      "content": "Resuelve $\\dfrac{4}{7}(t+9)-4\\left(\\dfrac{1}{5}-2t\\right)=t-2$.",
+      "options": [
+        "$t = \\dfrac{278}{295}$",
+        "$t = -\\dfrac{82}{265}$",
+        "$t = -\\dfrac{222}{265}$",
+        "$t = -\\dfrac{222}{335}$"
+      ],
+      "correct_option": "$t = -\\dfrac{222}{265}$",
+      "difficulty": 1200,
+      "distractores": {
+        "$t = -\\dfrac{222}{335}$": "Transpone un término sin cambiarle el signo",
+        "$t = \\dfrac{278}{295}$": "Cambia el signo de un término",
+        "$t = -\\dfrac{82}{265}$": "Transpone un término sin cambiarle el signo"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P182-A2l",
+        "pagina": 182,
+        "referencia": "Actividad 2, ítem l"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con signos de agrupación",
+      "content": "Resuelve $-5(x-4)=2x-3[2x-(2x+1)]+4x$.",
+      "options": [
+        "$x = \\dfrac{17}{23}$",
+        "$x = \\dfrac{23}{11}$",
+        "$x = \\dfrac{17}{7}$",
+        "$x = \\dfrac{17}{11}$"
+      ],
+      "correct_option": "$x = \\dfrac{17}{11}$",
+      "difficulty": 1100,
+      "distractores": {
+        "$x = \\dfrac{23}{11}$": "Cambia el signo de un término",
+        "$x = \\dfrac{17}{7}$": "Cambia el signo de un término",
+        "$x = \\dfrac{17}{23}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P182-A3b",
+        "pagina": 182,
+        "referencia": "Actividad 3, ítem b"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con signos de agrupación",
+      "content": "Resuelve $-2(x-6)+3(2x-4)=-2[-x-(7x+1)-3x]$.",
+      "options": [
+        "$x = \\dfrac{11}{15}$",
+        "$x = -\\dfrac{1}{15}$",
+        "$x = -\\dfrac{13}{7}$",
+        "$x = -\\dfrac{1}{9}$"
+      ],
+      "correct_option": "$x = -\\dfrac{1}{9}$",
+      "difficulty": 1150,
+      "distractores": {
+        "$x = \\dfrac{11}{15}$": "Transpone un término sin cambiarle el signo",
+        "$x = -\\dfrac{1}{15}$": "Cambia el signo de un término",
+        "$x = -\\dfrac{13}{7}$": "Transpone un término sin cambiarle el signo"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P182-A3c",
+        "pagina": 182,
+        "referencia": "Actividad 3, ítem c"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con signos de agrupación",
+      "content": "Resuelve $-[3x-4(2x-1)-6x]+4x=-5x+3(x-6)$.",
+      "options": [
+        "$x = -\\dfrac{14}{17}$",
+        "$x = -22$",
+        "$x = -2$",
+        "$x = \\dfrac{22}{5}$"
+      ],
+      "correct_option": "$x = -\\dfrac{14}{17}$",
+      "difficulty": 1150,
+      "distractores": {
+        "$x = \\dfrac{22}{5}$": "Transpone un término sin cambiarle el signo",
+        "$x = -22$": "Cambia el signo de un término",
+        "$x = -2$": "Transpone un término sin cambiarle el signo"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P182-A3d",
+        "pagina": 182,
+        "referencia": "Actividad 3, ítem d"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con signos de agrupación",
+      "content": "Resuelve $-4[x(2x-3)-2(x+5)]+3x=-2(2x-3)^2$.",
+      "options": [
+        "$x = 57$",
+        "$x = 58$",
+        "$x = -22$",
+        "$x = 59$"
+      ],
+      "correct_option": "$x = 58$",
+      "difficulty": 1250,
+      "distractores": {
+        "$x = -22$": "Cambia el signo de un término",
+        "$x = 59$": "Se equivoca por uno en la cuenta",
+        "$x = 57$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P182-A3e",
+        "pagina": 182,
+        "referencia": "Actividad 3, ítem e"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con signos de agrupación",
+      "content": "Resuelve $5(x-3)-(3x+2)(x-2)-7x=-3(x+1)^2$.",
+      "options": [
+        "$x = 1$",
+        "$x = -2$",
+        "$x = 11$",
+        "$x = -4$"
+      ],
+      "correct_option": "$x = 1$",
+      "difficulty": 1250,
+      "distractores": {
+        "$x = 11$": "Transpone un término sin cambiarle el signo",
+        "$x = -4$": "Cambia el signo de un término",
+        "$x = -2$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P182-A3f",
+        "pagina": 182,
+        "referencia": "Actividad 3, ítem f"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con signos de agrupación",
+      "content": "Resuelve $2\\{3x-4[3x-(6x+2)+2x]\\}=2(x-4)$.",
+      "options": [
+        "$x = -3$",
+        "$x = 2$",
+        "$x = -1$",
+        "$x = -2$"
+      ],
+      "correct_option": "$x = -2$",
+      "difficulty": 1200,
+      "distractores": {
+        "$x = -1$": "Se equivoca por uno en la cuenta",
+        "$x = -3$": "Se equivoca por uno en la cuenta",
+        "$x = 2$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P182-A3g",
+        "pagina": 182,
+        "referencia": "Actividad 3, ítem g"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con signos de agrupación",
+      "content": "Resuelve $-5(x-7)=-4\\{2(x-3)-3[x-4(3x-2)]\\}$.",
+      "options": [
+        "$x = \\dfrac{17}{27}$",
+        "$x = \\dfrac{17}{29}$",
+        "$x = \\dfrac{107}{153}$",
+        "$x = -\\dfrac{107}{135}$"
+      ],
+      "correct_option": "$x = \\dfrac{17}{27}$",
+      "difficulty": 1250,
+      "distractores": {
+        "$x = -\\dfrac{107}{135}$": "Cambia el signo de un término",
+        "$x = \\dfrac{107}{153}$": "Cambia el signo de un término",
+        "$x = \\dfrac{17}{29}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P182-A3h",
+        "pagina": 182,
+        "referencia": "Actividad 3, ítem h"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con denominadores constantes",
+      "content": "Resuelve y verifica $\\dfrac{2m}{5}-\\dfrac{1}{3}=4$.",
+      "options": [
+        "$m = -\\dfrac{65}{6}$",
+        "$m = \\dfrac{65}{6}$",
+        "$m = \\dfrac{55}{6}$",
+        "$m = \\dfrac{6}{65}$"
+      ],
+      "correct_option": "$m = \\dfrac{65}{6}$",
+      "difficulty": 950,
+      "distractores": {
+        "$m = -\\dfrac{65}{6}$": "Transpone un término sin cambiarle el signo",
+        "$m = \\dfrac{55}{6}$": "Cambia el signo de un término",
+        "$m = \\dfrac{6}{65}$": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P186-A3a",
+        "pagina": 186,
+        "referencia": "Actividad 3, ítem a"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con denominadores constantes",
+      "content": "Resuelve y verifica $\\dfrac{a}{5}+\\dfrac{2a}{3}=\\dfrac{2}{3}$.",
+      "options": [
+        "$a = \\dfrac{13}{10}$",
+        "$a = \\dfrac{10}{7}$",
+        "$a = -\\dfrac{10}{7}$",
+        "$a = \\dfrac{10}{13}$"
+      ],
+      "correct_option": "$a = \\dfrac{10}{13}$",
+      "difficulty": 950,
+      "distractores": {
+        "$a = -\\dfrac{10}{7}$": "Transpone un término sin cambiarle el signo",
+        "$a = \\dfrac{10}{7}$": "Cambia el signo de un término",
+        "$a = \\dfrac{13}{10}$": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P186-A3b",
+        "pagina": 186,
+        "referencia": "Actividad 3, ítem b"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con denominadores constantes",
+      "content": "Resuelve y verifica $\\dfrac{8w}{3}-\\dfrac{7w}{2}+\\dfrac{1}{5}=0$.",
+      "options": [
+        "$w = -\\dfrac{6}{25}$",
+        "$w = \\dfrac{6}{25}$",
+        "$w = \\dfrac{6}{185}$",
+        "$w = -\\dfrac{6}{185}$"
+      ],
+      "correct_option": "$w = \\dfrac{6}{25}$",
+      "difficulty": 1000,
+      "distractores": {
+        "$w = \\dfrac{6}{185}$": "Transpone un término sin cambiarle el signo",
+        "$w = -\\dfrac{6}{25}$": "Cambia el signo de un término",
+        "$w = -\\dfrac{6}{185}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P186-A3c",
+        "pagina": 186,
+        "referencia": "Actividad 3, ítem c"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con denominadores constantes",
+      "content": "Resuelve y verifica $\\dfrac{2m}{3}-\\dfrac{8m}{4}-\\dfrac{1}{2}=\\dfrac{1}{5}$.",
+      "options": [
+        "$m = -\\dfrac{21}{40}$",
+        "$m = \\dfrac{21}{80}$",
+        "$m = -\\dfrac{21}{80}$",
+        "$m = \\dfrac{9}{40}$"
+      ],
+      "correct_option": "$m = -\\dfrac{21}{40}$",
+      "difficulty": 1000,
+      "distractores": {
+        "$m = -\\dfrac{21}{80}$": "Transpone un término sin cambiarle el signo",
+        "$m = \\dfrac{9}{40}$": "Transpone un término sin cambiarle el signo",
+        "$m = \\dfrac{21}{80}$": "Transpone un término sin cambiarle el signo"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P186-A3d",
+        "pagina": 186,
+        "referencia": "Actividad 3, ítem d"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con denominadores constantes",
+      "content": "Resuelve y verifica $\\dfrac{3y}{4}-\\dfrac{2}{5}=2y$.",
+      "options": [
+        "$y = -\\dfrac{25}{8}$",
+        "$y = -\\dfrac{8}{55}$",
+        "$y = -\\dfrac{8}{25}$",
+        "$y = \\dfrac{8}{25}$"
+      ],
+      "correct_option": "$y = -\\dfrac{8}{25}$",
+      "difficulty": 950,
+      "distractores": {
+        "$y = -\\dfrac{8}{55}$": "Transpone un término sin cambiarle el signo",
+        "$y = \\dfrac{8}{25}$": "Cambia el signo de un término",
+        "$y = -\\dfrac{25}{8}$": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P186-A3e",
+        "pagina": 186,
+        "referencia": "Actividad 3, ítem e"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con denominadores constantes",
+      "content": "Resuelve y verifica $\\dfrac{7x}{2}=\\dfrac{x}{4}-\\dfrac{1}{3}$.",
+      "options": [
+        "$x = -\\dfrac{4}{45}$",
+        "$x = -\\dfrac{39}{4}$",
+        "$x = -\\dfrac{4}{39}$",
+        "$x = \\dfrac{4}{39}$"
+      ],
+      "correct_option": "$x = -\\dfrac{4}{39}$",
+      "difficulty": 950,
+      "distractores": {
+        "$x = -\\dfrac{4}{45}$": "Transpone un término sin cambiarle el signo",
+        "$x = \\dfrac{4}{39}$": "Cambia el signo de un término",
+        "$x = -\\dfrac{39}{4}$": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P186-A3f",
+        "pagina": 186,
+        "referencia": "Actividad 3, ítem f"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con denominadores constantes",
+      "content": "Resuelve y verifica $\\dfrac{9b}{6}-\\dfrac{1}{3}+\\dfrac{b}{4}=0$.",
+      "options": [
+        "$b = -\\dfrac{4}{15}$",
+        "$b = -\\dfrac{4}{21}$",
+        "$b = \\dfrac{4}{15}$",
+        "$b = \\dfrac{4}{21}$"
+      ],
+      "correct_option": "$b = \\dfrac{4}{21}$",
+      "difficulty": 950,
+      "distractores": {
+        "$b = -\\dfrac{4}{21}$": "Transpone un término sin cambiarle el signo",
+        "$b = -\\dfrac{4}{15}$": "Cambia el signo de un término",
+        "$b = \\dfrac{4}{15}$": "Transpone un término sin cambiarle el signo"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P186-A3g",
+        "pagina": 186,
+        "referencia": "Actividad 3, ítem g"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con denominadores constantes",
+      "content": "Resuelve y verifica $\\dfrac{7y}{3}+\\dfrac{5y}{4}-\\dfrac{y}{12}=\\dfrac{1}{6}$.",
+      "options": [
+        "$y = \\dfrac{1}{6}$",
+        "$y = \\dfrac{1}{21}$",
+        "$y = -\\dfrac{1}{7}$",
+        "$y = \\dfrac{1}{22}$"
+      ],
+      "correct_option": "$y = \\dfrac{1}{21}$",
+      "difficulty": 1000,
+      "distractores": {
+        "$y = \\dfrac{1}{22}$": "Transpone un término sin cambiarle el signo",
+        "$y = \\dfrac{1}{6}$": "Cambia el signo de un término",
+        "$y = -\\dfrac{1}{7}$": "Transpone un término sin cambiarle el signo"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P186-A3h",
+        "pagina": 186,
+        "referencia": "Actividad 3, ítem h"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones racionales",
+      "content": "Resuelve $\\dfrac{2}{3x-2}-\\dfrac{7}{4}=0$.",
+      "options": [
+        "$x = -\\dfrac{2}{7}$",
+        "$x = \\dfrac{22}{21}$",
+        "$x = \\dfrac{2}{7}$",
+        "$x = \\dfrac{23}{24}$"
+      ],
+      "correct_option": "$x = \\dfrac{22}{21}$",
+      "difficulty": 1100,
+      "distractores": {
+        "$x = \\dfrac{2}{7}$": "Transpone un término sin cambiarle el signo",
+        "$x = \\dfrac{23}{24}$": "Multiplica en vez de dividir",
+        "$x = -\\dfrac{2}{7}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P186-A6a",
+        "pagina": 186,
+        "referencia": "Actividad 6, ítem a"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones racionales",
+      "content": "Resuelve $\\dfrac{5}{x+4}=\\dfrac{3}{x+3}$.",
+      "options": [
+        "$x = \\dfrac{27}{2}$",
+        "$x = -\\dfrac{27}{2}$",
+        "$x = \\dfrac{3}{8}$",
+        "$x = -\\dfrac{3}{2}$"
+      ],
+      "correct_option": "$x = -\\dfrac{3}{2}$",
+      "difficulty": 1100,
+      "distractores": {
+        "$x = \\dfrac{3}{8}$": "Cambia el signo de un término",
+        "$x = \\dfrac{27}{2}$": "Cambia el signo de un término",
+        "$x = -\\dfrac{27}{2}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P186-A6b",
+        "pagina": 186,
+        "referencia": "Actividad 6, ítem b"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones racionales",
+      "content": "Resuelve $\\dfrac{5}{x-3}=\\dfrac{2}{x^2-9}$.",
+      "options": [
+        "$x = 13$",
+        "$x = \\dfrac{13}{5}$",
+        "$x = -\\dfrac{13}{5}$",
+        "$x = \\dfrac{39}{8}$"
+      ],
+      "correct_option": "$x = -\\dfrac{13}{5}$",
+      "difficulty": 1150,
+      "distractores": {
+        "$x = \\dfrac{13}{5}$": "Cambia el signo de un término",
+        "$x = 13$": "Olvida el exponente",
+        "$x = \\dfrac{39}{8}$": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P186-A6c",
+        "pagina": 186,
+        "referencia": "Actividad 6, ítem c"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones racionales",
+      "content": "Resuelve $\\dfrac{2}{5}+\\dfrac{x^2+5x}{5x+4}=\\dfrac{x}{5}$.",
+      "options": [
+        "$x = \\dfrac{8}{19}$",
+        "$x = \\dfrac{8}{39}$",
+        "$x = \\dfrac{8}{11}$",
+        "$x = -\\dfrac{8}{31}$"
+      ],
+      "correct_option": "$x = -\\dfrac{8}{31}$",
+      "difficulty": 1200,
+      "distractores": {
+        "$x = \\dfrac{8}{11}$": "Transpone un término sin cambiarle el signo",
+        "$x = \\dfrac{8}{39}$": "Cambia el signo de un término",
+        "$x = \\dfrac{8}{19}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P186-A6d",
+        "pagina": 186,
+        "referencia": "Actividad 6, ítem d"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones racionales",
+      "content": "Resuelve $\\dfrac{6}{4x-5}=\\dfrac{9}{5}$.",
+      "options": [
+        "$x = \\dfrac{25}{12}$",
+        "$x = \\dfrac{53}{40}$",
+        "$x = -\\dfrac{5}{12}$",
+        "$x = -\\dfrac{25}{12}$"
+      ],
+      "correct_option": "$x = \\dfrac{25}{12}$",
+      "difficulty": 1100,
+      "distractores": {
+        "$x = \\dfrac{53}{40}$": "Multiplica en vez de dividir",
+        "$x = -\\dfrac{25}{12}$": "Cambia el signo de un término",
+        "$x = -\\dfrac{5}{12}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P186-A6e",
+        "pagina": 186,
+        "referencia": "Actividad 6, ítem e"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones racionales",
+      "content": "Resuelve $\\dfrac{4x+5}{3x-3}-\\dfrac{4x+2}{3x+5}=0$.",
+      "options": [
+        "$x = -\\dfrac{19}{17}$",
+        "$x = -\\dfrac{31}{41}$",
+        "$x = \\dfrac{19}{11}$",
+        "$x = -\\dfrac{19}{53}$"
+      ],
+      "correct_option": "$x = -\\dfrac{31}{41}$",
+      "difficulty": 1200,
+      "distractores": {
+        "$x = -\\dfrac{19}{17}$": "Cambia el signo de un término",
+        "$x = \\dfrac{19}{11}$": "Cambia el signo de un término",
+        "$x = -\\dfrac{19}{53}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P186-A6f",
+        "pagina": 186,
+        "referencia": "Actividad 6, ítem f"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones racionales",
+      "content": "Resuelve $\\dfrac{3}{5x-1}-\\dfrac{4}{5x+1}=0$.",
+      "options": [
+        "$x = \\dfrac{7}{5}$",
+        "$x = -\\dfrac{7}{5}$",
+        "$x = \\dfrac{1}{35}$",
+        "$x = \\dfrac{5}{7}$"
+      ],
+      "correct_option": "$x = \\dfrac{7}{5}$",
+      "difficulty": 1150,
+      "distractores": {
+        "$x = \\dfrac{1}{35}$": "Transpone un término sin cambiarle el signo",
+        "$x = \\dfrac{5}{7}$": "Invierte la fracción",
+        "$x = -\\dfrac{7}{5}$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P186-A6g",
+        "pagina": 186,
+        "referencia": "Actividad 6, ítem g"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones racionales",
+      "content": "Resuelve $\\dfrac{2}{x^2-4}-\\dfrac{1}{x+2}=0$.",
+      "options": [
+        "$x = -4$",
+        "$x = 0$",
+        "$x = 4$",
+        "$x = -8$"
+      ],
+      "correct_option": "$x = 4$",
+      "difficulty": 1150,
+      "distractores": {
+        "$x = 0$": "Transpone un término sin cambiarle el signo",
+        "$x = -8$": "Olvida el exponente",
+        "$x = -4$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P186-A6h",
+        "pagina": 186,
+        "referencia": "Actividad 6, ítem h"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones racionales",
+      "content": "Resuelve $\\dfrac{3x-4}{2x+1}=\\dfrac{3x-2}{2x+3}$.",
+      "options": [
+        "$x = 6$",
+        "$x = 4$",
+        "$x = -5$",
+        "$x = 5$"
+      ],
+      "correct_option": "$x = 5$",
+      "difficulty": 1150,
+      "distractores": {
+        "$x = 6$": "Se equivoca por uno en la cuenta",
+        "$x = 4$": "Se equivoca por uno en la cuenta",
+        "$x = -5$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P186-A6i",
+        "pagina": 186,
+        "referencia": "Actividad 6, ítem i"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones racionales",
+      "content": "Resuelve $\\dfrac{x}{3}-\\dfrac{x^2-8x}{3x-2}=\\dfrac{5}{3}$.",
+      "options": [
+        "$x = -\\dfrac{10}{7}$",
+        "$x = \\dfrac{10}{41}$",
+        "$x = -\\dfrac{7}{10}$",
+        "$x = \\dfrac{10}{11}$"
+      ],
+      "correct_option": "$x = -\\dfrac{10}{7}$",
+      "difficulty": 1200,
+      "distractores": {
+        "$x = \\dfrac{10}{11}$": "Cambia el signo de un término",
+        "$x = \\dfrac{10}{41}$": "Cambia el signo de un término",
+        "$x = -\\dfrac{7}{10}$": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P186-A6j",
+        "pagina": 186,
+        "referencia": "Actividad 6, ítem j"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones racionales compuestas",
+      "content": "Resuelve $\\dfrac{1+3x}{1+2x}-\\dfrac{1-3x}{1-2x}=-\\dfrac{2x-12}{1-4x^2}$.",
+      "options": [
+        "$x = -3$",
+        "$x = 3$",
+        "$x = -7$",
+        "$x = -5$"
+      ],
+      "correct_option": "$x = 3$",
+      "difficulty": 1250,
+      "distractores": {
+        "$x = -7$": "Cambia el signo de un término",
+        "$x = -5$": "Cambia el signo de un término",
+        "$x = -3$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P186-A7a",
+        "pagina": 186,
+        "referencia": "Actividad 7, ítem a"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones racionales compuestas",
+      "content": "Resuelve $\\dfrac{5}{x-2}-\\dfrac{3}{x+4}=\\dfrac{6}{x^2+2x-8}$.",
+      "options": [
+        "$x = -10$",
+        "$x = -40$",
+        "$x = -9$",
+        "$x = -1$"
+      ],
+      "correct_option": "$x = -10$",
+      "difficulty": 1250,
+      "distractores": {
+        "$x = -1$": "Transpone un término sin cambiarle el signo",
+        "$x = -40$": "Multiplica la base por el exponente",
+        "$x = -9$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P186-A7b",
+        "pagina": 186,
+        "referencia": "Actividad 7, ítem b"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones racionales compuestas",
+      "content": "Resuelve $\\dfrac{5x-2}{x^2+x-12}-\\dfrac{7}{x+4}=\\dfrac{2}{2x-6}$.",
+      "options": [
+        "$x = -5$",
+        "$x = 5$",
+        "$x = 6$",
+        "$x = 4$"
+      ],
+      "correct_option": "$x = 5$",
+      "difficulty": 1300,
+      "distractores": {
+        "$x = 6$": "Se equivoca por uno en la cuenta",
+        "$x = 4$": "Se equivoca por uno en la cuenta",
+        "$x = -5$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P186-A7c",
+        "pagina": 186,
+        "referencia": "Actividad 7, ítem c"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones racionales compuestas",
+      "content": "Resuelve $\\dfrac{9}{2x+10}-\\dfrac{2x-3}{x^2+2x-15}=\\dfrac{11}{3x-9}$.",
+      "options": [
+        "$x = -\\dfrac{173}{7}$",
+        "$x = -\\dfrac{209}{7}$",
+        "$x = -\\dfrac{11}{61}$",
+        "$x = \\dfrac{209}{17}$"
+      ],
+      "correct_option": "$x = -\\dfrac{173}{7}$",
+      "difficulty": 1300,
+      "distractores": {
+        "$x = -\\dfrac{11}{61}$": "Transpone un término sin cambiarle el signo",
+        "$x = \\dfrac{209}{17}$": "Transpone un término sin cambiarle el signo",
+        "$x = -\\dfrac{209}{7}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P186-A7d",
+        "pagina": 186,
+        "referencia": "Actividad 7, ítem d"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Aplicación de fórmulas geométricas",
+      "content": "Halla el área de un triángulo de $30$ cm de base y $4$ cm de altura.",
+      "options": [
+        "$61$",
+        "$60$",
+        "$59$",
+        "$-60$"
+      ],
+      "correct_option": "$60$",
+      "difficulty": 750,
+      "distractores": {
+        "$61$": "Se equivoca por uno en la cuenta",
+        "$59$": "Se equivoca por uno en la cuenta",
+        "$-60$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P195-A5",
+        "pagina": 195,
+        "referencia": "Actividad 5"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Aplicación de fórmulas geométricas",
+      "content": "Halla el área de un cuadrado cuyo lado mide $5$ cm.",
+      "options": [
+        "$10$",
+        "$25$",
+        "$5$",
+        "$26$"
+      ],
+      "correct_option": "$25$",
+      "difficulty": 700,
+      "distractores": {
+        "$5$": "Olvida el exponente",
+        "$10$": "Multiplica la base por el exponente",
+        "$26$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P195-A6",
+        "pagina": 195,
+        "referencia": "Actividad 6"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Aplicación de fórmulas geométricas",
+      "content": "Halla el área de un círculo de $3$ cm de radio.",
+      "options": [
+        "$3 \\pi$",
+        "$- 9 \\pi$",
+        "$6 \\pi$",
+        "$9 \\pi$"
+      ],
+      "correct_option": "$9 \\pi$",
+      "difficulty": 800,
+      "distractores": {
+        "$3 \\pi$": "Olvida el exponente",
+        "$6 \\pi$": "Multiplica la base por el exponente",
+        "$- 9 \\pi$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P195-A7",
+        "pagina": 195,
+        "referencia": "Actividad 7"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Aplicación de fórmulas geométricas",
+      "content": "La hipotenusa de un triángulo rectángulo mide $5$ cm y uno de sus catetos mide $4$ cm. Halla el otro cateto.",
+      "options": [
+        "$3$",
+        "$4$",
+        "$9$",
+        "$2$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 850,
+      "distractores": {
+        "$9$": "Olvida la raíz",
+        "$4$": "Se equivoca por uno en la cuenta",
+        "$2$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P195-A8",
+        "pagina": 195,
+        "referencia": "Actividad 8"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Aplicación de fórmulas geométricas",
+      "content": "Halla el volumen de un cilindro de $10$ cm de altura y $3$ cm de radio en la base.",
+      "options": [
+        "$30 \\pi$",
+        "$- 90 \\pi$",
+        "$90 \\pi$",
+        "$60 \\pi$"
+      ],
+      "correct_option": "$90 \\pi$",
+      "difficulty": 850,
+      "distractores": {
+        "$30 \\pi$": "Olvida el exponente",
+        "$60 \\pi$": "Multiplica la base por el exponente",
+        "$- 90 \\pi$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P195-A10",
+        "pagina": 195,
+        "referencia": "Actividad 10"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de movimiento uniforme",
+      "content": "Plantea $x=vt$ y determina la velocidad si la distancia es 18 y el tiempo es 3.",
+      "options": [
+        "$6$",
+        "$5$",
+        "$-6$",
+        "$7$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 700,
+      "distractores": {
+        "$7$": "Se equivoca por uno en la cuenta",
+        "$5$": "Se equivoca por uno en la cuenta",
+        "$-6$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P202-A2a",
+        "pagina": 202,
+        "referencia": "Taller 7, actividad 2, primera columna"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de movimiento uniforme",
+      "content": "Plantea $x=vt$ y determina la velocidad si la distancia es 78 y el tiempo es 13.",
+      "options": [
+        "$-6$",
+        "$6$",
+        "$5$",
+        "$7$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 700,
+      "distractores": {
+        "$7$": "Se equivoca por uno en la cuenta",
+        "$5$": "Se equivoca por uno en la cuenta",
+        "$-6$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P202-A2b",
+        "pagina": 202,
+        "referencia": "Taller 7, actividad 2, segunda columna"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de movimiento uniforme",
+      "content": "Plantea $x=vt$ y determina la velocidad si la distancia es 54 y el tiempo es 9.",
+      "options": [
+        "$-6$",
+        "$5$",
+        "$6$",
+        "$7$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 700,
+      "distractores": {
+        "$7$": "Se equivoca por uno en la cuenta",
+        "$5$": "Se equivoca por uno en la cuenta",
+        "$-6$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P202-A2c",
+        "pagina": 202,
+        "referencia": "Taller 7, actividad 2, tercera columna"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de movimiento uniforme",
+      "content": "Plantea $x=vt$ y determina la velocidad si la distancia es 72 y el tiempo es 12.",
+      "options": [
+        "$-6$",
+        "$5$",
+        "$7$",
+        "$6$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 700,
+      "distractores": {
+        "$7$": "Se equivoca por uno en la cuenta",
+        "$5$": "Se equivoca por uno en la cuenta",
+        "$-6$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P202-A2d",
+        "pagina": 202,
+        "referencia": "Taller 7, actividad 2, cuarta columna"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de movimiento uniforme",
+      "content": "Plantea $x=vt$ y determina la velocidad si la distancia es 120 y el tiempo es 20.",
+      "options": [
+        "$5$",
+        "$7$",
+        "$6$",
+        "$-6$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 700,
+      "distractores": {
+        "$7$": "Se equivoca por uno en la cuenta",
+        "$5$": "Se equivoca por uno en la cuenta",
+        "$-6$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P202-A2e",
+        "pagina": 202,
+        "referencia": "Taller 7, actividad 2, quinta columna"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con fracciones",
+      "content": "Resuelve $\\dfrac{x}{2}+\\dfrac{x+1}{3}=\\dfrac{x+4}{5}$.",
+      "options": [
+        "$x = \\dfrac{14}{19}$",
+        "$x = -\\dfrac{14}{11}$",
+        "$x = -\\dfrac{34}{19}$",
+        "$x = -34$"
+      ],
+      "correct_option": "$x = \\dfrac{14}{19}$",
+      "difficulty": 1000,
+      "distractores": {
+        "$x = -34$": "Transpone un término sin cambiarle el signo",
+        "$x = -\\dfrac{34}{19}$": "Cambia el signo de un término",
+        "$x = -\\dfrac{14}{11}$": "Transpone un término sin cambiarle el signo"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P202-A9a",
+        "pagina": 202,
+        "referencia": "Taller 7, actividad 9, ítem a"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con fracciones",
+      "content": "Resuelve $\\dfrac{5n}{3}-\\dfrac{n}{2}+\\dfrac{3n}{4}-\\dfrac17=0$.",
+      "options": [
+        "$n = \\dfrac{12}{35}$",
+        "$n = \\dfrac{12}{245}$",
+        "$n = -\\dfrac{12}{161}$",
+        "$n = \\dfrac{12}{161}$"
+      ],
+      "correct_option": "$n = \\dfrac{12}{161}$",
+      "difficulty": 1100,
+      "distractores": {
+        "$n = -\\dfrac{12}{161}$": "Transpone un término sin cambiarle el signo",
+        "$n = \\dfrac{12}{245}$": "Cambia el signo de un término",
+        "$n = \\dfrac{12}{35}$": "Transpone un término sin cambiarle el signo"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P202-A9b",
+        "pagina": 202,
+        "referencia": "Taller 7, actividad 9, ítem b"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con fracciones",
+      "content": "Resuelve $\\dfrac{2a}{5}-\\dfrac{3a}{40}+\\dfrac78=\\dfrac1{16}$.",
+      "options": [
+        "$a = -\\dfrac{5}{2}$",
+        "$a = \\dfrac{65}{38}$",
+        "$a = -\\dfrac{65}{38}$",
+        "$a = \\dfrac{75}{26}$"
+      ],
+      "correct_option": "$a = -\\dfrac{5}{2}$",
+      "difficulty": 1050,
+      "distractores": {
+        "$a = \\dfrac{75}{26}$": "Transpone un término sin cambiarle el signo",
+        "$a = \\dfrac{65}{38}$": "Cambia el signo de un término",
+        "$a = -\\dfrac{65}{38}$": "Transpone un término sin cambiarle el signo"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P202-A9c",
+        "pagina": 202,
+        "referencia": "Taller 7, actividad 9, ítem c"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones racionales",
+      "content": "Resuelve $\\dfrac{3}{x+4}-\\dfrac{5}{x-3}=\\dfrac{1}{x-3}$.",
+      "options": [
+        "$x = 5$",
+        "$x = -11$",
+        "$x = -1$",
+        "$x = -10$"
+      ],
+      "correct_option": "$x = -11$",
+      "difficulty": 1150,
+      "distractores": {
+        "$x = -1$": "Cambia el signo de un término",
+        "$x = 5$": "Cambia el signo de un término",
+        "$x = -10$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P202-A9d",
+        "pagina": 202,
+        "referencia": "Taller 7, actividad 9, ítem d"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones racionales",
+      "content": "Resuelve $\\dfrac{8}{y+5}+\\dfrac{9}{y-2}=\\dfrac{1}{y+5}$.",
+      "options": [
+        "$y = -\\dfrac{59}{2}$",
+        "$y = -\\dfrac{31}{16}$",
+        "$y = -\\dfrac{155}{17}$",
+        "$y = -\\dfrac{31}{2}$"
+      ],
+      "correct_option": "$y = -\\dfrac{31}{16}$",
+      "difficulty": 1150,
+      "distractores": {
+        "$y = -\\dfrac{59}{2}$": "Transpone un término sin cambiarle el signo",
+        "$y = -\\dfrac{155}{17}$": "Cambia el signo de un término",
+        "$y = -\\dfrac{31}{2}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P202-A9e",
+        "pagina": 202,
+        "referencia": "Taller 7, actividad 9, ítem e"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones racionales",
+      "content": "Resuelve $\\dfrac{1}{2x+2}+\\dfrac{1}{3x-3}=\\dfrac{1}{6x-6}$.",
+      "options": [
+        "$x = \\dfrac{1}{3}$",
+        "$x = 2$",
+        "$x = \\dfrac{3}{2}$",
+        "$x = \\dfrac{1}{2}$"
+      ],
+      "correct_option": "$x = \\dfrac{1}{2}$",
+      "difficulty": 1200,
+      "distractores": {
+        "$x = 2$": "Transpone un término sin cambiarle el signo",
+        "$x = \\dfrac{1}{3}$": "Cambia el signo de un término",
+        "$x = \\dfrac{3}{2}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P202-A9f",
+        "pagina": 202,
+        "referencia": "Taller 7, actividad 9, ítem f"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Problemas de tasas de trabajo",
+      "content": "Una llave llena un tanque en $4$ horas y otra lo llena en $6$ horas. ¿Cuánto tardan las dos llaves abiertas simultáneamente en llenar el mismo tanque?",
+      "options": [
+        "$\\dfrac{12}{5}$",
+        "$5$",
+        "$12$",
+        "$\\dfrac{5}{12}$"
+      ],
+      "correct_option": "$\\dfrac{12}{5}$",
+      "difficulty": 1000,
+      "distractores": {
+        "$\\dfrac{5}{12}$": "Multiplica en vez de dividir",
+        "$12$": "Cambia el signo de un término",
+        "$5$": "Suma numeradores y denominadores"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P203-A17",
+        "pagina": 203,
+        "referencia": "Taller 7, actividad 17"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Problemas de distancia, rapidez y tiempo",
+      "content": "Un automóvil ha recorrido $120$ km a $75$ km/h y debe recorrer $496$ km en total. ¿Cuántas horas más debe viajar si mantiene la misma velocidad?",
+      "options": [
+        "$\\dfrac{376}{75}$",
+        "$-\\dfrac{616}{75}$",
+        "$\\dfrac{75}{376}$",
+        "$\\dfrac{616}{75}$"
+      ],
+      "correct_option": "$\\dfrac{376}{75}$",
+      "difficulty": 900,
+      "distractores": {
+        "$\\dfrac{616}{75}$": "Cambia el signo de un término",
+        "$-\\dfrac{616}{75}$": "Cambia el signo de un término",
+        "$\\dfrac{75}{376}$": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U7-P203-A18",
+        "pagina": 203,
+        "referencia": "Taller 7, actividad 18"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    }
+  ]
+}

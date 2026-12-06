@@ -1,0 +1,2591 @@
+{
+  "aviso": "Borradores generados por scripts/draft_olympiad_items.py a partir de un libro de texto. Ninguno se importa mientras lleve \"borrador\": revisa enunciado, respuesta, distractores, tema y dificultad, cambia los datos si la pregunta debe ser inédita, y borra esa línea.",
+  "items": [
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con signos de agrupación",
+      "content": "Elimina los signos de agrupación en $-{-[-(2x^{2}y-3xy^{2}-4)]}$.",
+      "options": [
+        "$- 2 x^{2} y + 3 x y^{2} - 4$",
+        "$- 2 x^{2} y + 3 x y^{2} + 4$",
+        "$- 2 x^{2} y + 3 x y^{3} + 4$",
+        "$- 2 x^{2} y + 4$"
+      ],
+      "correct_option": "$- 2 x^{2} y + 3 x y^{2} + 4$",
+      "difficulty": 400,
+      "distractores": {
+        "$- 2 x^{2} y + 3 x y^{2} - 4$": "Cambia el signo de un término",
+        "$- 2 x^{2} y + 4$": "Omite un término",
+        "$- 2 x^{2} y + 3 x y^{3} + 4$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P194-A108",
+        "pagina": 194,
+        "referencia": "Actividad 108"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Uso de signos de agrupación",
+      "content": "Ubica paréntesis en $- -3x+8=2x+4$ para que la solución sea $x=-16$.",
+      "options": [
+        "$x = -32$",
+        "$x = 32$",
+        "$x = -16$",
+        "$x = -15$"
+      ],
+      "correct_option": "$x = -16$",
+      "difficulty": 500,
+      "distractores": {
+        "$x = 32$": "Cambia el signo de un término",
+        "$x = -32$": "Cambia el signo de un término",
+        "$x = -15$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P194-A112",
+        "pagina": 194,
+        "referencia": "Actividad 112"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Verificación de soluciones",
+      "content": "Verifica la solución propuesta $x=1$ para $3x+7=5(x+1)$.",
+      "options": [
+        "$x = 1$",
+        "$x = -6$",
+        "$x = 2$",
+        "$x = 6$"
+      ],
+      "correct_option": "$x = 1$",
+      "difficulty": 400,
+      "distractores": {
+        "$x = -6$": "Cambia el signo de un término",
+        "$x = 6$": "Cambia el signo de un término",
+        "$x = 2$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P194-A113",
+        "pagina": 194,
+        "referencia": "Actividad 113"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Verificación de soluciones",
+      "content": "Verifica la solución propuesta $y=-1/4$ para $-(1/4)(y+2)=(y-3)/8$; si es errónea, corrígela.",
+      "options": [
+        "$y = -\\dfrac{1}{3}$",
+        "$y = -1$",
+        "$y = 1$",
+        "$y = \\dfrac{7}{3}$"
+      ],
+      "correct_option": "$y = -\\dfrac{1}{3}$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = 1$": "Cambia el signo de un término",
+        "$y = -1$": "Cambia el signo de un término",
+        "$y = \\dfrac{7}{3}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P194-A114",
+        "pagina": 194,
+        "referencia": "Actividad 114"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Verificación de soluciones",
+      "content": "Verifica la solución propuesta $a=19/3$ para $(a-3)/5=(a-5)/2$.",
+      "options": [
+        "$a = -\\dfrac{31}{3}$",
+        "$a = \\dfrac{19}{7}$",
+        "$a = \\dfrac{19}{3}$",
+        "$a = -\\dfrac{19}{7}$"
+      ],
+      "correct_option": "$a = \\dfrac{19}{3}$",
+      "difficulty": 400,
+      "distractores": {
+        "$a = -\\dfrac{19}{7}$": "Cambia el signo de un término",
+        "$a = -\\dfrac{31}{3}$": "Cambia el signo de un término",
+        "$a = \\dfrac{19}{7}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P194-A115",
+        "pagina": 194,
+        "referencia": "Actividad 115"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Verificación de soluciones",
+      "content": "Verifica la solución propuesta $b=-10$ para $5(b-3)=4(b+1)$; si es errónea, corrígela.",
+      "options": [
+        "$b = 20$",
+        "$b = -11$",
+        "$b = 19$",
+        "$b = 11$"
+      ],
+      "correct_option": "$b = 19$",
+      "difficulty": 400,
+      "distractores": {
+        "$b = 11$": "Cambia el signo de un término",
+        "$b = -11$": "Cambia el signo de un término",
+        "$b = 20$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P194-A116",
+        "pagina": 194,
+        "referencia": "Actividad 116"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Verificación de soluciones",
+      "content": "Verifica la solución propuesta $c=1$ para $3(c+8)=c+2$; si es errónea, corrígela.",
+      "options": [
+        "$c = 13$",
+        "$c = -11$",
+        "$c = -13$",
+        "$c = -10$"
+      ],
+      "correct_option": "$c = -11$",
+      "difficulty": 400,
+      "distractores": {
+        "$c = 13$": "Cambia el signo de un término",
+        "$c = -13$": "Transpone un término sin cambiarle el signo",
+        "$c = -10$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P194-A117",
+        "pagina": 194,
+        "referencia": "Actividad 117"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Verificación de soluciones",
+      "content": "Verifica la solución propuesta $x=3/4$ para $(4/3)(x+2)=x-1$; si es errónea, corrígela.",
+      "options": [
+        "$x = -11$",
+        "$x = -10$",
+        "$x = 5$",
+        "$x = -5$"
+      ],
+      "correct_option": "$x = -11$",
+      "difficulty": 400,
+      "distractores": {
+        "$x = -5$": "Cambia el signo de un término",
+        "$x = 5$": "Cambia el signo de un término",
+        "$x = -10$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P194-A118",
+        "pagina": 194,
+        "referencia": "Actividad 118"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Verificación de soluciones",
+      "content": "Verifica la solución propuesta $m=-1$ para $(m-1)/3=(4m+2)/3$.",
+      "options": [
+        "$m = -2$",
+        "$m = 0$",
+        "$m = 1$",
+        "$m = -1$"
+      ],
+      "correct_option": "$m = -1$",
+      "difficulty": 400,
+      "distractores": {
+        "$m = 0$": "Se equivoca por uno en la cuenta",
+        "$m = -2$": "Se equivoca por uno en la cuenta",
+        "$m = 1$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P194-A119",
+        "pagina": 194,
+        "referencia": "Actividad 119"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con coeficientes racionales",
+      "content": "Resuelve y verifica $(x-4)/3+5=0$.",
+      "options": [
+        "$x = -19$",
+        "$x = -11$",
+        "$x = 11$",
+        "$x = 19$"
+      ],
+      "correct_option": "$x = -11$",
+      "difficulty": 400,
+      "distractores": {
+        "$x = 19$": "Transpone un término sin cambiarle el signo",
+        "$x = 11$": "Cambia el signo de un término",
+        "$x = -19$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P197-A129",
+        "pagina": 197,
+        "referencia": "Actividad 129"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con coeficientes racionales",
+      "content": "Resuelve y verifica $-x+1/3=5+x/6$.",
+      "options": [
+        "$x = -3$",
+        "$x = 4$",
+        "$x = -4$",
+        "$x = -5$"
+      ],
+      "correct_option": "$x = -4$",
+      "difficulty": 400,
+      "distractores": {
+        "$x = -3$": "Se equivoca por uno en la cuenta",
+        "$x = -5$": "Se equivoca por uno en la cuenta",
+        "$x = 4$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P197-A130",
+        "pagina": 197,
+        "referencia": "Actividad 130"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con coeficientes racionales",
+      "content": "Resuelve y verifica $-(x+2)/12=5x/2-x$.",
+      "options": [
+        "$x = -\\dfrac{2}{19}$",
+        "$x = \\dfrac{2}{19}$",
+        "$x = \\dfrac{2}{41}$",
+        "$x = -\\dfrac{2}{17}$"
+      ],
+      "correct_option": "$x = -\\dfrac{2}{19}$",
+      "difficulty": 450,
+      "distractores": {
+        "$x = \\dfrac{2}{19}$": "Cambia el signo de un término",
+        "$x = \\dfrac{2}{41}$": "Transpone un término sin cambiarle el signo",
+        "$x = -\\dfrac{2}{17}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P197-A131",
+        "pagina": 197,
+        "referencia": "Actividad 131"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con coeficientes racionales",
+      "content": "Resuelve y verifica $(x-3)/8-(3+5x)/9=(2x+1)/6$.",
+      "options": [
+        "$x = -\\dfrac{63}{55}$",
+        "$x = -\\dfrac{3}{11}$",
+        "$x = -\\dfrac{9}{73}$",
+        "$x = \\dfrac{3}{5}$"
+      ],
+      "correct_option": "$x = -\\dfrac{63}{55}$",
+      "difficulty": 500,
+      "distractores": {
+        "$x = \\dfrac{3}{5}$": "Transpone un término sin cambiarle el signo",
+        "$x = -\\dfrac{3}{11}$": "Cambia el signo de un término",
+        "$x = -\\dfrac{9}{73}$": "Transpone un término sin cambiarle el signo"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P197-A132",
+        "pagina": 197,
+        "referencia": "Actividad 132"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con coeficientes racionales",
+      "content": "Resuelve y verifica $3-(15+3x)/14=(2x-5)/7$.",
+      "options": [
+        "$x = -\\dfrac{47}{7}$",
+        "$x = \\dfrac{37}{7}$",
+        "$x = 37$",
+        "$x = 67$"
+      ],
+      "correct_option": "$x = \\dfrac{37}{7}$",
+      "difficulty": 500,
+      "distractores": {
+        "$x = -\\dfrac{47}{7}$": "Transpone un término sin cambiarle el signo",
+        "$x = 37$": "Cambia el signo de un término",
+        "$x = 67$": "Transpone un término sin cambiarle el signo"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P197-A133",
+        "pagina": 197,
+        "referencia": "Actividad 133"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con coeficientes racionales",
+      "content": "Resuelve y verifica $x/2+(x-1)/3-(x+1)/4=1$.",
+      "options": [
+        "$x = 1$",
+        "$x = -\\dfrac{19}{5}$",
+        "$x = \\dfrac{19}{7}$",
+        "$x = \\dfrac{19}{13}$"
+      ],
+      "correct_option": "$x = \\dfrac{19}{7}$",
+      "difficulty": 500,
+      "distractores": {
+        "$x = 1$": "Transpone un término sin cambiarle el signo",
+        "$x = \\dfrac{19}{13}$": "Cambia el signo de un término",
+        "$x = -\\dfrac{19}{5}$": "Transpone un término sin cambiarle el signo"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P197-A134",
+        "pagina": 197,
+        "referencia": "Actividad 134"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con coeficientes racionales",
+      "content": "Resuelve y verifica $x/3+(x+2)/4=3+(x+3)/9$.",
+      "options": [
+        "$x = 6$",
+        "$x = -102$",
+        "$x = -138$",
+        "$x = 7$"
+      ],
+      "correct_option": "$x = 6$",
+      "difficulty": 500,
+      "distractores": {
+        "$x = -138$": "Cambia el signo de un término",
+        "$x = -102$": "Cambia el signo de un término",
+        "$x = 7$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P197-A135",
+        "pagina": 197,
+        "referencia": "Actividad 135"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de la forma x±a=b",
+      "content": "Resuelve $x-13=20$.",
+      "options": [
+        "$x = 33$",
+        "$x = 7$",
+        "$x = -33$",
+        "$x = 34$"
+      ],
+      "correct_option": "$x = 33$",
+      "difficulty": 400,
+      "distractores": {
+        "$x = -33$": "Transpone un término sin cambiarle el signo",
+        "$x = 7$": "Transpone un término sin cambiarle el signo",
+        "$x = 34$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P187-A06",
+        "pagina": 187,
+        "referencia": "Actividad 6"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 250; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de la forma x±a=b",
+      "content": "Resuelve $m+50=-45$.",
+      "options": [
+        "$m = 95$",
+        "$m = -94$",
+        "$m = -95$",
+        "$m = 5$"
+      ],
+      "correct_option": "$m = -95$",
+      "difficulty": 400,
+      "distractores": {
+        "$m = 95$": "Transpone un término sin cambiarle el signo",
+        "$m = 5$": "Cambia el signo de un término",
+        "$m = -94$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P187-A07",
+        "pagina": 187,
+        "referencia": "Actividad 7"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de la forma x±a=b",
+      "content": "Resuelve $10=p-62$.",
+      "options": [
+        "$p = 73$",
+        "$p = -72$",
+        "$p = -52$",
+        "$p = 72$"
+      ],
+      "correct_option": "$p = 72$",
+      "difficulty": 400,
+      "distractores": {
+        "$p = -52$": "Transpone un término sin cambiarle el signo",
+        "$p = -72$": "Cambia el signo de un término",
+        "$p = 73$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P187-A08",
+        "pagina": 187,
+        "referencia": "Actividad 8"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de la forma x±a=b",
+      "content": "Resuelve $r-6=1/8$.",
+      "options": [
+        "$r = \\dfrac{49}{8}$",
+        "$r = \\dfrac{8}{49}$",
+        "$r = -\\dfrac{49}{8}$",
+        "$r = -\\dfrac{47}{8}$"
+      ],
+      "correct_option": "$r = \\dfrac{49}{8}$",
+      "difficulty": 400,
+      "distractores": {
+        "$r = -\\dfrac{47}{8}$": "Transpone un término sin cambiarle el signo",
+        "$r = -\\dfrac{49}{8}$": "Cambia el signo de un término",
+        "$r = \\dfrac{8}{49}$": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P187-A09",
+        "pagina": 187,
+        "referencia": "Actividad 9"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de la forma x±a=b",
+      "content": "Resuelve $25/4+n=-7/4$.",
+      "options": [
+        "$n = -7$",
+        "$n = 8$",
+        "$n = -8$",
+        "$n = -9$"
+      ],
+      "correct_option": "$n = -8$",
+      "difficulty": 400,
+      "distractores": {
+        "$n = 8$": "Cambia el signo de un término",
+        "$n = -7$": "Se equivoca por uno en la cuenta",
+        "$n = -9$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P187-A10",
+        "pagina": 187,
+        "referencia": "Actividad 10"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de la forma x±a=b",
+      "content": "Resuelve $3-l=2$.",
+      "options": [
+        "$l = 1$",
+        "$l = -1$",
+        "$l = -5$",
+        "$l = 2$"
+      ],
+      "correct_option": "$l = 1$",
+      "difficulty": 400,
+      "distractores": {
+        "$l = -5$": "Transpone un término sin cambiarle el signo",
+        "$l = -1$": "Transpone un término sin cambiarle el signo",
+        "$l = 2$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P187-A11",
+        "pagina": 187,
+        "referencia": "Actividad 11"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 250; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de la forma x±a=b",
+      "content": "Resuelve $a+\\sqrt{9}=\\sqrt{16}$.",
+      "options": [
+        "$a = 7$",
+        "$a = 1$",
+        "$a = -1$",
+        "$a = 13$"
+      ],
+      "correct_option": "$a = 1$",
+      "difficulty": 400,
+      "distractores": {
+        "$a = -1$": "Transpone un término sin cambiarle el signo",
+        "$a = 13$": "Olvida la raíz",
+        "$a = 7$": "Transpone un término sin cambiarle el signo"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P187-A12",
+        "pagina": 187,
+        "referencia": "Actividad 12"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de la forma x±a=b",
+      "content": "Resuelve $\\sqrt{841}=m-5$.",
+      "options": [
+        "$m = 34$",
+        "$m = 846$",
+        "$m = 24$",
+        "$m = -34$"
+      ],
+      "correct_option": "$m = 34$",
+      "difficulty": 400,
+      "distractores": {
+        "$m = 846$": "Olvida la raíz",
+        "$m = -34$": "Transpone un término sin cambiarle el signo",
+        "$m = 24$": "Transpone un término sin cambiarle el signo"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P187-A13",
+        "pagina": 187,
+        "referencia": "Actividad 13"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de la forma x±a=b",
+      "content": "Resuelve $1/3+b=4/3$.",
+      "options": [
+        "$b = 1$",
+        "$b = -1$",
+        "$b = 2$",
+        "$b = 0$"
+      ],
+      "correct_option": "$b = 1$",
+      "difficulty": 400,
+      "distractores": {
+        "$b = -1$": "Transpone un término sin cambiarle el signo",
+        "$b = 2$": "Se equivoca por uno en la cuenta",
+        "$b = 0$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P187-A14",
+        "pagina": 187,
+        "referencia": "Actividad 14"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de la forma x±a=b",
+      "content": "Resuelve $c-1/2=3$.",
+      "options": [
+        "$c = \\dfrac{2}{7}$",
+        "$c = -\\dfrac{7}{2}$",
+        "$c = \\dfrac{7}{2}$",
+        "$c = \\dfrac{5}{2}$"
+      ],
+      "correct_option": "$c = \\dfrac{7}{2}$",
+      "difficulty": 400,
+      "distractores": {
+        "$c = \\dfrac{5}{2}$": "Transpone un término sin cambiarle el signo",
+        "$c = -\\dfrac{7}{2}$": "Transpone un término sin cambiarle el signo",
+        "$c = \\dfrac{2}{7}$": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P187-A15",
+        "pagina": 187,
+        "referencia": "Actividad 15"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de la forma ax=b",
+      "content": "Resuelve $-2m=16$.",
+      "options": [
+        "$m = -8$",
+        "$m = -9$",
+        "$m = -7$",
+        "$m = 8$"
+      ],
+      "correct_option": "$m = -8$",
+      "difficulty": 400,
+      "distractores": {
+        "$m = -7$": "Se equivoca por uno en la cuenta",
+        "$m = -9$": "Se equivoca por uno en la cuenta",
+        "$m = 8$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P187-A17",
+        "pagina": 187,
+        "referencia": "Actividad 17"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de la forma ax=b",
+      "content": "Resuelve $-p=12$.",
+      "options": [
+        "$p = -11$",
+        "$p = -12$",
+        "$p = -13$",
+        "$p = 12$"
+      ],
+      "correct_option": "$p = -12$",
+      "difficulty": 400,
+      "distractores": {
+        "$p = -11$": "Se equivoca por uno en la cuenta",
+        "$p = -13$": "Se equivoca por uno en la cuenta",
+        "$p = 12$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P187-A18",
+        "pagina": 187,
+        "referencia": "Actividad 18"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 250; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de la forma ax=b",
+      "content": "Resuelve $(1/3)x=27$.",
+      "options": [
+        "$x = -81$",
+        "$x = 81$",
+        "$x = 80$",
+        "$x = 82$"
+      ],
+      "correct_option": "$x = 81$",
+      "difficulty": 400,
+      "distractores": {
+        "$x = 82$": "Se equivoca por uno en la cuenta",
+        "$x = 80$": "Se equivoca por uno en la cuenta",
+        "$x = -81$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P187-A19",
+        "pagina": 187,
+        "referencia": "Actividad 19"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de la forma ax=b",
+      "content": "Resuelve $-(2/5)m=20$.",
+      "options": [
+        "$m = -49$",
+        "$m = 50$",
+        "$m = -50$",
+        "$m = -51$"
+      ],
+      "correct_option": "$m = -50$",
+      "difficulty": 400,
+      "distractores": {
+        "$m = -49$": "Se equivoca por uno en la cuenta",
+        "$m = -51$": "Se equivoca por uno en la cuenta",
+        "$m = 50$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P187-A20",
+        "pagina": 187,
+        "referencia": "Actividad 20"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de la forma ax=b",
+      "content": "Resuelve $\\sqrt{2}\\cdot a=\\sqrt{8}$.",
+      "options": [
+        "$a = 2$",
+        "$a = -2$",
+        "$a = 1$",
+        "$a = 3$"
+      ],
+      "correct_option": "$a = 2$",
+      "difficulty": 400,
+      "distractores": {
+        "$a = 3$": "Se equivoca por uno en la cuenta",
+        "$a = 1$": "Se equivoca por uno en la cuenta",
+        "$a = -2$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P187-A22",
+        "pagina": 187,
+        "referencia": "Actividad 22"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de la forma ax=b",
+      "content": "Resuelve $12=\\sqrt{441}\\cdot n$.",
+      "options": [
+        "$n = \\dfrac{4}{7}$",
+        "$n = \\dfrac{4}{147}$",
+        "$n = -\\dfrac{4}{7}$",
+        "$n = \\dfrac{7}{4}$"
+      ],
+      "correct_option": "$n = \\dfrac{4}{7}$",
+      "difficulty": 400,
+      "distractores": {
+        "$n = \\dfrac{4}{147}$": "Olvida la raíz",
+        "$n = \\dfrac{7}{4}$": "Invierte la fracción",
+        "$n = -\\dfrac{4}{7}$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P187-A24",
+        "pagina": 187,
+        "referencia": "Actividad 24"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de la forma ax=b",
+      "content": "Resuelve $y/5=\\sqrt[3]{125}$.",
+      "options": [
+        "$y = 26$",
+        "$y = 25$",
+        "$y = 24$",
+        "$y = -25$"
+      ],
+      "correct_option": "$y = 25$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = 26$": "Se equivoca por uno en la cuenta",
+        "$y = 24$": "Se equivoca por uno en la cuenta",
+        "$y = -25$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P187-A25",
+        "pagina": 187,
+        "referencia": "Actividad 25"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de la forma ax=b",
+      "content": "Resuelve $-p/4=\\sqrt{256}$.",
+      "options": [
+        "$p = -65$",
+        "$p = -63$",
+        "$p = -1024$",
+        "$p = -64$"
+      ],
+      "correct_option": "$p = -64$",
+      "difficulty": 400,
+      "distractores": {
+        "$p = -1024$": "Olvida la raíz",
+        "$p = -63$": "Se equivoca por uno en la cuenta",
+        "$p = -65$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P187-A26",
+        "pagina": 187,
+        "referencia": "Actividad 26"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de la forma ax=b",
+      "content": "Resuelve $-n/4=\\sqrt{4}$.",
+      "options": [
+        "$n = -8$",
+        "$n = -7$",
+        "$n = -9$",
+        "$n = -16$"
+      ],
+      "correct_option": "$n = -8$",
+      "difficulty": 400,
+      "distractores": {
+        "$n = -16$": "Olvida la raíz",
+        "$n = -7$": "Se equivoca por uno en la cuenta",
+        "$n = -9$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P187-A27",
+        "pagina": 187,
+        "referencia": "Actividad 27"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Resolución de ecuaciones",
+      "content": "Resuelve $5x-7=2$.",
+      "options": [
+        "$x = \\dfrac{5}{9}$",
+        "$x = \\dfrac{9}{5}$",
+        "$x = -\\dfrac{9}{5}$",
+        "$x = -1$"
+      ],
+      "correct_option": "$x = \\dfrac{9}{5}$",
+      "difficulty": 400,
+      "distractores": {
+        "$x = -1$": "Transpone un término sin cambiarle el signo",
+        "$x = -\\dfrac{9}{5}$": "Transpone un término sin cambiarle el signo",
+        "$x = \\dfrac{5}{9}$": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P189-A44",
+        "pagina": 189,
+        "referencia": "Actividad 44"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Resolución de ecuaciones",
+      "content": "Resuelve $-6m-18=-12$.",
+      "options": [
+        "$m = 1$",
+        "$m = 0$",
+        "$m = -1$",
+        "$m = 5$"
+      ],
+      "correct_option": "$m = -1$",
+      "difficulty": 400,
+      "distractores": {
+        "$m = 5$": "Transpone un término sin cambiarle el signo",
+        "$m = 1$": "Transpone un término sin cambiarle el signo",
+        "$m = 0$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P189-A45",
+        "pagina": 189,
+        "referencia": "Actividad 45"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Resolución de ecuaciones",
+      "content": "Resuelve $-3p+4=7$.",
+      "options": [
+        "$p = -2$",
+        "$p = 0$",
+        "$p = -1$",
+        "$p = 1$"
+      ],
+      "correct_option": "$p = -1$",
+      "difficulty": 400,
+      "distractores": {
+        "$p = 1$": "Transpone un término sin cambiarle el signo",
+        "$p = 0$": "Se equivoca por uno en la cuenta",
+        "$p = -2$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P189-A46",
+        "pagina": 189,
+        "referencia": "Actividad 46"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Resolución de ecuaciones",
+      "content": "Resuelve $(1/5)n-6=9$.",
+      "options": [
+        "$n = -75$",
+        "$n = 76$",
+        "$n = 15$",
+        "$n = 75$"
+      ],
+      "correct_option": "$n = 75$",
+      "difficulty": 400,
+      "distractores": {
+        "$n = 15$": "Transpone un término sin cambiarle el signo",
+        "$n = -75$": "Cambia el signo de un término",
+        "$n = 76$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P189-A47",
+        "pagina": 189,
+        "referencia": "Actividad 47"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Resolución de ecuaciones",
+      "content": "Resuelve $\\sqrt{2}\\cdot l+\\sqrt{2}=\\sqrt{8}$.",
+      "options": [
+        "$l = 2$",
+        "$l = -1$",
+        "$l = 3$",
+        "$l = 1$"
+      ],
+      "correct_option": "$l = 1$",
+      "difficulty": 450,
+      "distractores": {
+        "$l = 3$": "Transpone un término sin cambiarle el signo",
+        "$l = -1$": "Cambia el signo de un término",
+        "$l = 2$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P189-A48",
+        "pagina": 189,
+        "referencia": "Actividad 48"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Resolución de ecuaciones",
+      "content": "Resuelve $3x-1=6$.",
+      "options": [
+        "$x = -\\dfrac{7}{3}$",
+        "$x = \\dfrac{7}{3}$",
+        "$x = \\dfrac{5}{3}$",
+        "$x = \\dfrac{3}{7}$"
+      ],
+      "correct_option": "$x = \\dfrac{7}{3}$",
+      "difficulty": 400,
+      "distractores": {
+        "$x = -\\dfrac{7}{3}$": "Transpone un término sin cambiarle el signo",
+        "$x = \\dfrac{5}{3}$": "Cambia el signo de un término",
+        "$x = \\dfrac{3}{7}$": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P189-A49",
+        "pagina": 189,
+        "referencia": "Actividad 49"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Resolución de ecuaciones",
+      "content": "Resuelve $12y+100=24$.",
+      "options": [
+        "$y = \\dfrac{19}{3}$",
+        "$y = -\\dfrac{19}{3}$",
+        "$y = -\\dfrac{3}{19}$",
+        "$y = \\dfrac{31}{3}$"
+      ],
+      "correct_option": "$y = -\\dfrac{19}{3}$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = \\dfrac{31}{3}$": "Transpone un término sin cambiarle el signo",
+        "$y = \\dfrac{19}{3}$": "Cambia el signo de un término",
+        "$y = -\\dfrac{3}{19}$": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P189-A50",
+        "pagina": 189,
+        "referencia": "Actividad 50"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Resolución de ecuaciones",
+      "content": "Resuelve $-88=6a-22$.",
+      "options": [
+        "$a = -11$",
+        "$a = -10$",
+        "$a = -12$",
+        "$a = 11$"
+      ],
+      "correct_option": "$a = -11$",
+      "difficulty": 400,
+      "distractores": {
+        "$a = 11$": "Cambia el signo de un término",
+        "$a = -10$": "Se equivoca por uno en la cuenta",
+        "$a = -12$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P189-A51",
+        "pagina": 189,
+        "referencia": "Actividad 51"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Resolución de ecuaciones",
+      "content": "Resuelve $-1/5=65p+13$.",
+      "options": [
+        "$p = -\\dfrac{66}{325}$",
+        "$p = -\\dfrac{325}{66}$",
+        "$p = \\dfrac{66}{325}$",
+        "$p = \\dfrac{64}{325}$"
+      ],
+      "correct_option": "$p = -\\dfrac{66}{325}$",
+      "difficulty": 450,
+      "distractores": {
+        "$p = \\dfrac{66}{325}$": "Transpone un término sin cambiarle el signo",
+        "$p = \\dfrac{64}{325}$": "Transpone un término sin cambiarle el signo",
+        "$p = -\\dfrac{325}{66}$": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P189-A52",
+        "pagina": 189,
+        "referencia": "Actividad 52"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Corrección de procedimientos",
+      "content": "Encuentra y corrige el error del procedimiento que intenta resolver $6x+60=120$.",
+      "options": [
+        "$x = 10$",
+        "$x = 11$",
+        "$x = -10$",
+        "$x = 30$"
+      ],
+      "correct_option": "$x = 10$",
+      "difficulty": 450,
+      "distractores": {
+        "$x = -10$": "Transpone un término sin cambiarle el signo",
+        "$x = 30$": "Transpone un término sin cambiarle el signo",
+        "$x = 11$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P189-A58",
+        "pagina": 189,
+        "referencia": "Actividad 58"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones racionales",
+      "content": "Resuelve $2/5-5/7=1/x$.",
+      "options": [
+        "$x = -\\dfrac{35}{39}$",
+        "$x = -\\dfrac{11}{35}$",
+        "$x = -\\dfrac{35}{11}$",
+        "$x = \\dfrac{35}{39}$"
+      ],
+      "correct_option": "$x = -\\dfrac{35}{11}$",
+      "difficulty": 400,
+      "distractores": {
+        "$x = \\dfrac{35}{39}$": "Transpone un término sin cambiarle el signo",
+        "$x = -\\dfrac{11}{35}$": "Multiplica en vez de dividir",
+        "$x = -\\dfrac{35}{39}$": "Transpone un término sin cambiarle el signo"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P200-A163",
+        "pagina": 200,
+        "referencia": "Actividad 163"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones racionales",
+      "content": "Resuelve $1/a=1/4+1/6$.",
+      "options": [
+        "$a = \\dfrac{12}{5}$",
+        "$a = \\dfrac{5}{12}$",
+        "$a = -12$",
+        "$a = 5$"
+      ],
+      "correct_option": "$a = \\dfrac{12}{5}$",
+      "difficulty": 400,
+      "distractores": {
+        "$a = \\dfrac{5}{12}$": "Multiplica en vez de dividir",
+        "$a = -12$": "Transpone un término sin cambiarle el signo",
+        "$a = 5$": "Suma numeradores y denominadores"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P200-A164",
+        "pagina": 200,
+        "referencia": "Actividad 164"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones racionales",
+      "content": "Resuelve $3/m+5/(3m)=1$.",
+      "options": [
+        "$m = \\dfrac{14}{3}$",
+        "$m = -\\dfrac{4}{3}$",
+        "$m = \\dfrac{3}{14}$",
+        "$m = \\dfrac{4}{3}$"
+      ],
+      "correct_option": "$m = \\dfrac{14}{3}$",
+      "difficulty": 450,
+      "distractores": {
+        "$m = -\\dfrac{4}{3}$": "Transpone un término sin cambiarle el signo",
+        "$m = \\dfrac{4}{3}$": "Transpone un término sin cambiarle el signo",
+        "$m = \\dfrac{3}{14}$": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P200-A165",
+        "pagina": 200,
+        "referencia": "Actividad 165"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones racionales",
+      "content": "Resuelve $3/(9m-9)+1/(4m+4)-1/(12m-12)=0$.",
+      "options": [
+        "$m = 1$",
+        "$m = -1$",
+        "$m = -4$",
+        "$m = 0$"
+      ],
+      "correct_option": "$m = 0$",
+      "difficulty": 550,
+      "distractores": {
+        "$m = -4$": "Transpone un término sin cambiarle el signo",
+        "$m = 1$": "Se equivoca por uno en la cuenta",
+        "$m = -1$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P200-A166",
+        "pagina": 200,
+        "referencia": "Actividad 166"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones racionales",
+      "content": "Resuelve $-7/10+(3x+1)/(4x+4)=1/5$.",
+      "options": [
+        "$x = -\\dfrac{3}{5}$",
+        "$x = -\\dfrac{13}{33}$",
+        "$x = -\\dfrac{13}{3}$",
+        "$x = -\\dfrac{23}{33}$"
+      ],
+      "correct_option": "$x = -\\dfrac{13}{3}$",
+      "difficulty": 550,
+      "distractores": {
+        "$x = -\\dfrac{23}{33}$": "Transpone un término sin cambiarle el signo",
+        "$x = -\\dfrac{13}{33}$": "Cambia el signo de un término",
+        "$x = -\\dfrac{3}{5}$": "Transpone un término sin cambiarle el signo"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P200-A167",
+        "pagina": 200,
+        "referencia": "Actividad 167"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones racionales",
+      "content": "Resuelve $y^{2}/(y^{2}-4)=y/(y+2)+2/(2-y)$.",
+      "options": [
+        "$y = -1$",
+        "$y = -2$",
+        "$y = 1$",
+        "$y = 0$"
+      ],
+      "correct_option": "$y = -1$",
+      "difficulty": 600,
+      "distractores": {
+        "$y = 1$": "Cambia el signo de un término",
+        "$y = 0$": "Se equivoca por uno en la cuenta",
+        "$y = -2$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P200-A168",
+        "pagina": 200,
+        "referencia": "Actividad 168"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones racionales",
+      "content": "Resuelve $2/(3b-1)+6b^{2}/(9b^{2}-1)=2/3$.",
+      "options": [
+        "$b = \\dfrac{4}{9}$",
+        "$b = \\dfrac{2}{9}$",
+        "$b = -\\dfrac{2}{9}$",
+        "$b = -\\dfrac{4}{9}$"
+      ],
+      "correct_option": "$b = -\\dfrac{4}{9}$",
+      "difficulty": 600,
+      "distractores": {
+        "$b = -\\dfrac{2}{9}$": "Transpone un término sin cambiarle el signo",
+        "$b = \\dfrac{2}{9}$": "Cambia el signo de un término",
+        "$b = \\dfrac{4}{9}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P200-A169",
+        "pagina": 200,
+        "referencia": "Actividad 169"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones racionales",
+      "content": "Resuelve $(x-5)/(x^{2}+2x-3)-(x-4)/(x^{2}-9)=5/(x^{2}-4x+3)$.",
+      "options": [
+        "$x = -2$",
+        "$x = -\\dfrac{1}{2}$",
+        "$x = 17$",
+        "$x = \\dfrac{1}{4}$"
+      ],
+      "correct_option": "$x = -\\dfrac{1}{2}$",
+      "difficulty": 650,
+      "distractores": {
+        "$x = 17$": "Cambia el signo de un término",
+        "$x = \\dfrac{1}{4}$": "Cambia el signo de un término",
+        "$x = -2$": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P200-A170",
+        "pagina": 200,
+        "referencia": "Actividad 170"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Tabla de igualdades racionales",
+      "content": "Halla x para que $(-2)^{2}/(2x+11)=5/[5(x+1)]$.",
+      "options": [
+        "$x = \\dfrac{15}{2}$",
+        "$x = -\\dfrac{13}{4}$",
+        "$x = \\dfrac{7}{2}$",
+        "$x = -\\dfrac{5}{2}$"
+      ],
+      "correct_option": "$x = \\dfrac{7}{2}$",
+      "difficulty": 550,
+      "distractores": {
+        "$x = -\\dfrac{13}{4}$": "Olvida el exponente",
+        "$x = -\\dfrac{5}{2}$": "Multiplica la base por el exponente",
+        "$x = \\dfrac{15}{2}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P200-A179-04",
+        "pagina": 200,
+        "referencia": "Actividad 179, fila 2 columna 2"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Aplicaciones físicas de fórmulas",
+      "content": "Calcula la velocidad inicial de un proyectil si $x=560$ m, $g=10 m/s^{2}$ y $t=8$ s en $v_{0}=x/t-gt/2$.",
+      "options": [
+        "$-110$",
+        "$30$",
+        "$31$",
+        "$110$"
+      ],
+      "correct_option": "$30$",
+      "difficulty": 400,
+      "distractores": {
+        "$110$": "Cambia el signo de un término",
+        "$-110$": "Cambia el signo de un término",
+        "$31$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P206-A224",
+        "pagina": 206,
+        "referencia": "Actividad 224"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Aplicaciones de fórmulas",
+      "content": "Calcula la velocidad de un cuerpo de $60$ kg cuya energía cinética es $120$ J.",
+      "options": [
+        "$2$",
+        "$1$",
+        "$4$",
+        "$3$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 400,
+      "distractores": {
+        "$4$": "Olvida la raíz",
+        "$3$": "Se equivoca por uno en la cuenta",
+        "$1$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P206-A232",
+        "pagina": 206,
+        "referencia": "Actividad 232"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Aplicación de fórmulas",
+      "content": "La dureza D del agua se calcula mediante $D=10(Ca/40{,}1+Mg/24{,}3)$. Si $D=43$ y $Mg=11 mg/L$, determina la concentración de calcio Ca.",
+      "options": [
+        "$-\\dfrac{4631149}{24300}$",
+        "$\\dfrac{3748949}{24300}$",
+        "$-\\dfrac{105463}{10}$",
+        "$\\dfrac{4631149}{24300}$"
+      ],
+      "correct_option": "$\\dfrac{3748949}{24300}$",
+      "difficulty": 550,
+      "distractores": {
+        "$-\\dfrac{4631149}{24300}$": "Cambia el signo de un término",
+        "$-\\dfrac{105463}{10}$": "Multiplica en vez de dividir",
+        "$\\dfrac{4631149}{24300}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P213-A278",
+        "pagina": 213,
+        "referencia": "Actividad 278"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Lo que sabes: valor numérico",
+      "content": "Calcula el valor numérico de $7ab$ si $a=-2$ y $b=3$.",
+      "options": [
+        "$-42$",
+        "$-41$",
+        "$-43$",
+        "$42$"
+      ],
+      "correct_option": "$-42$",
+      "difficulty": 400,
+      "distractores": {
+        "$-41$": "Se equivoca por uno en la cuenta",
+        "$-43$": "Se equivoca por uno en la cuenta",
+        "$42$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P182-A01A",
+        "pagina": 182,
+        "referencia": "Actividad 1.a"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 250; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Lo que sabes: valor numérico",
+      "content": "Calcula el valor numérico de $3a^{2}-5ab$ si $a=-2$ y $b=3$.",
+      "options": [
+        "$18$",
+        "$24$",
+        "$42$",
+        "$-18$"
+      ],
+      "correct_option": "$42$",
+      "difficulty": 400,
+      "distractores": {
+        "$-18$": "Cambia el signo de un término",
+        "$24$": "Olvida el exponente",
+        "$18$": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P182-A01B",
+        "pagina": 182,
+        "referencia": "Actividad 1.b"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Lo que sabes: valor numérico",
+      "content": "Calcula el valor numérico de $b(a+b)-a$ si $a=-2$ y $b=3$.",
+      "options": [
+        "$1$",
+        "$5$",
+        "$-13$",
+        "$-1$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 400,
+      "distractores": {
+        "$-13$": "Cambia el signo de un término",
+        "$-1$": "Cambia el signo de un término",
+        "$1$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P182-A01C",
+        "pagina": 182,
+        "referencia": "Actividad 1.c"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Lo que sabes: valor numérico",
+      "content": "Calcula el valor numérico de $(2a-b)(2a+b)$ si $a=-2$ y $b=3$.",
+      "options": [
+        "$7$",
+        "$-49$",
+        "$49$",
+        "$-1$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 400,
+      "distractores": {
+        "$-1$": "Cambia el signo de un término",
+        "$-49$": "Cambia el signo de un término",
+        "$49$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P182-A01D",
+        "pagina": 182,
+        "referencia": "Actividad 1.d"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Lo que sabes: operaciones algebraicas",
+      "content": "Resuelve y simplifica $(2x-5)+(3x+7)$.",
+      "options": [
+        "$5 x + 2$",
+        "$2 - 5 x$",
+        "$10 x + 2$",
+        "$5 x - 2$"
+      ],
+      "correct_option": "$5 x + 2$",
+      "difficulty": 400,
+      "distractores": {
+        "$5 x - 2$": "Cambia el signo de un término",
+        "$10 x + 2$": "Se equivoca en un coeficiente",
+        "$2 - 5 x$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P182-A02A",
+        "pagina": 182,
+        "referencia": "Actividad 2.a"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Lo que sabes: operaciones algebraicas",
+      "content": "Desarrolla y simplifica $(m+n)^{2}$.",
+      "options": [
+        "$m^{2} + 2 m n$",
+        "$m^{2} + 2 m n + n^{2}$",
+        "$m^{3} + 2 m n + n^{2}$",
+        "$m^{2} + 2 m n - n^{2}$"
+      ],
+      "correct_option": "$m^{2} + 2 m n + n^{2}$",
+      "difficulty": 400,
+      "distractores": {
+        "$m^{2} + 2 m n - n^{2}$": "Cambia el signo de un término",
+        "$m^{2} + 2 m n$": "Omite un término",
+        "$m^{3} + 2 m n + n^{2}$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P182-A02B",
+        "pagina": 182,
+        "referencia": "Actividad 2.b"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Lo que sabes: operaciones algebraicas",
+      "content": "Resuelve y simplifica $(3a-2b+8)-(a-b+4)$.",
+      "options": [
+        "$2 a - b$",
+        "$2 a - b + 4$",
+        "$- 2 a - b + 4$",
+        "$2 a - b - 4$"
+      ],
+      "correct_option": "$2 a - b + 4$",
+      "difficulty": 400,
+      "distractores": {
+        "$- 2 a - b + 4$": "Cambia el signo de un término",
+        "$2 a - b$": "Omite un término",
+        "$2 a - b - 4$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P182-A02C",
+        "pagina": 182,
+        "referencia": "Actividad 2.c"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Lo que sabes: factorización",
+      "content": "Factoriza $y^{2}-2y+1$.",
+      "options": [
+        "$\\left(y - 1\\right)^{2}$",
+        "$y - 1$",
+        "$\\left(y - 1\\right)^{3}$",
+        "$\\left(- y - 1\\right)^{2}$"
+      ],
+      "correct_option": "$\\left(y - 1\\right)^{2}$",
+      "difficulty": 400,
+      "distractores": {
+        "$\\left(y - 1\\right)^{3}$": "Se equivoca en un exponente",
+        "$y - 1$": "Olvida el exponente",
+        "$\\left(- y - 1\\right)^{2}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P182-A03A",
+        "pagina": 182,
+        "referencia": "Actividad 3.a"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Lo que sabes: factorización",
+      "content": "Factoriza $ax^{2}-3a^{2}x$.",
+      "options": [
+        "$a x \\left(- 3 a - x\\right)$",
+        "$a \\left(- 3 a + x\\right)$",
+        "$a x \\left(- 3 a + x\\right)$",
+        "$a x \\left(- 6 a + x\\right)$"
+      ],
+      "correct_option": "$a x \\left(- 3 a + x\\right)$",
+      "difficulty": 400,
+      "distractores": {
+        "$a \\left(- 3 a + x\\right)$": "Deja un factor sin escribir",
+        "$a x \\left(- 3 a - x\\right)$": "Cambia el signo de un término",
+        "$a x \\left(- 6 a + x\\right)$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P182-A03B",
+        "pagina": 182,
+        "referencia": "Actividad 3.b"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Lo que sabes: factorización",
+      "content": "Factoriza $x^{2}-4x-5$.",
+      "options": [
+        "$\\left(x + 1\\right) \\left(x - 5\\right)$",
+        "$\\left(x - 1\\right) \\left(x - 5\\right)$",
+        "$x + 1$",
+        "$x - 5$"
+      ],
+      "correct_option": "$\\left(x + 1\\right) \\left(x - 5\\right)$",
+      "difficulty": 400,
+      "distractores": {
+        "$x - 5$": "Deja un factor sin escribir",
+        "$\\left(x - 1\\right) \\left(x - 5\\right)$": "Cambia el signo de un término",
+        "$x + 1$": "Deja un factor sin escribir"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P182-A03C",
+        "pagina": 182,
+        "referencia": "Actividad 3.c"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Lo que sabes: factorización",
+      "content": "Factoriza $am^{2}+3am+2a$.",
+      "options": [
+        "$a \\left(m - 1\\right) \\left(m + 2\\right)$",
+        "$\\left(m + 1\\right) \\left(m + 2\\right)$",
+        "$a \\left(m + 1\\right) \\left(m + 2\\right)$",
+        "$a \\left(m + 2\\right)$"
+      ],
+      "correct_option": "$a \\left(m + 1\\right) \\left(m + 2\\right)$",
+      "difficulty": 450,
+      "distractores": {
+        "$\\left(m + 1\\right) \\left(m + 2\\right)$": "Deja un factor sin escribir",
+        "$a \\left(m - 1\\right) \\left(m + 2\\right)$": "Cambia el signo de un término",
+        "$a \\left(m + 2\\right)$": "Deja un factor sin escribir"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P182-A03D",
+        "pagina": 182,
+        "referencia": "Actividad 3.d"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con Microsoft Mathematics",
+      "content": "Resuelve $a-4=3(5a+8)$ y comprueba la respuesta.",
+      "options": [
+        "$a = -2$",
+        "$a = 2$",
+        "$a = -3$",
+        "$a = -1$"
+      ],
+      "correct_option": "$a = -2$",
+      "difficulty": 400,
+      "distractores": {
+        "$a = -1$": "Se equivoca por uno en la cuenta",
+        "$a = -3$": "Se equivoca por uno en la cuenta",
+        "$a = 2$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P219-A04A",
+        "pagina": 219,
+        "referencia": "Actividad 4.a"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con Microsoft Mathematics",
+      "content": "Resuelve $(y-4)/3-(y-2)/4=y/2$ y comprueba la respuesta.",
+      "options": [
+        "$y = -2$",
+        "$y = 22$",
+        "$y = 10$",
+        "$y = -1$"
+      ],
+      "correct_option": "$y = -2$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = 22$": "Transpone un término sin cambiarle el signo",
+        "$y = 10$": "Cambia el signo de un término",
+        "$y = -1$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P219-A04B",
+        "pagina": 219,
+        "referencia": "Actividad 4.b"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones con Microsoft Mathematics",
+      "content": "Resuelve $(2z-4)/5+(8+z)/3=z/6$ y comprueba la respuesta.",
+      "options": [
+        "$z = -\\dfrac{56}{17}$",
+        "$z = \\dfrac{104}{7}$",
+        "$z = -\\dfrac{104}{17}$",
+        "$z = -\\dfrac{104}{3}$"
+      ],
+      "correct_option": "$z = -\\dfrac{56}{17}$",
+      "difficulty": 450,
+      "distractores": {
+        "$z = \\dfrac{104}{7}$": "Transpone un término sin cambiarle el signo",
+        "$z = -\\dfrac{104}{3}$": "Transpone un término sin cambiarle el signo",
+        "$z = -\\dfrac{104}{17}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P219-A04C",
+        "pagina": 219,
+        "referencia": "Actividad 4.c"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Problemas con ecuaciones",
+      "content": "Acapulco tiene x días de lluvia y Nueva York y días. Si $(x+1)/9+x+9=98$ y $y-x=y/3+x/40$, ¿cuántos días menos llueve en Acapulco que en Nueva York?",
+      "options": [
+        "$43$",
+        "$44$",
+        "$-203$",
+        "$203$"
+      ],
+      "correct_option": "$43$",
+      "difficulty": 500,
+      "distractores": {
+        "$203$": "Cambia el signo de un término",
+        "$-203$": "Cambia el signo de un término",
+        "$44$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P217-A306",
+        "pagina": 217,
+        "referencia": "Actividad 306"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Problemas para repasar",
+      "content": "Una empresa tiene costo $C(x)=5.100+1.240x$ e ingreso $I(x)=1.300x$. ¿Cuál es la ganancia cuando vende $280$ artículos?",
+      "options": [
+        "$716\\,300$",
+        "$21\\,900$",
+        "$706\\,100$",
+        "$11\\,700$"
+      ],
+      "correct_option": "$11\\,700$",
+      "difficulty": 400,
+      "distractores": {
+        "$716\\,300$": "Cambia el signo de un término",
+        "$706\\,100$": "Cambia el signo de un término",
+        "$21\\,900$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P216-PR01",
+        "pagina": 216,
+        "referencia": "Problema resuelto, pregunta 1"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Transposición de términos",
+      "content": "En la ecuación $(1/5)x+4=6-2x$, indica qué términos deben transponerse para reunir las expresiones con x en un miembro y los términos independientes en el otro; después resuélvela.",
+      "options": [
+        "$x = \\dfrac{50}{11}$",
+        "$x = \\dfrac{10}{9}$",
+        "$x = -\\dfrac{50}{11}$",
+        "$x = \\dfrac{10}{11}$"
+      ],
+      "correct_option": "$x = \\dfrac{10}{11}$",
+      "difficulty": 400,
+      "distractores": {
+        "$x = \\dfrac{50}{11}$": "Transpone un término sin cambiarle el signo",
+        "$x = \\dfrac{10}{9}$": "Cambia el signo de un término",
+        "$x = -\\dfrac{50}{11}$": "Transpone un término sin cambiarle el signo"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P190-EJ01",
+        "pagina": 190,
+        "referencia": "Ejemplo 1"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Transposición de términos",
+      "content": "Resuelve $4x+8=26-5x$ mediante transposición de términos y comprueba la solución.",
+      "options": [
+        "$x = 2$",
+        "$x = 3$",
+        "$x = 18$",
+        "$x = -18$"
+      ],
+      "correct_option": "$x = 2$",
+      "difficulty": 400,
+      "distractores": {
+        "$x = 18$": "Transpone un término sin cambiarle el signo",
+        "$x = -18$": "Transpone un término sin cambiarle el signo",
+        "$x = 3$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P190-EJ02",
+        "pagina": 190,
+        "referencia": "Ejemplo 2"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de la forma ax±b=cx±d",
+      "content": "Resuelve $3x+5=-x+1$.",
+      "options": [
+        "$x = 2$",
+        "$x = -2$",
+        "$x = -1$",
+        "$x = 0$"
+      ],
+      "correct_option": "$x = -1$",
+      "difficulty": 400,
+      "distractores": {
+        "$x = -2$": "Transpone un término sin cambiarle el signo",
+        "$x = 2$": "Cambia el signo de un término",
+        "$x = 0$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P192-A81",
+        "pagina": 192,
+        "referencia": "Actividad 81"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de la forma ax±b=cx±d",
+      "content": "Resuelve $9x-1=6x+11$.",
+      "options": [
+        "$x = 4$",
+        "$x = -4$",
+        "$x = 5$",
+        "$x = 3$"
+      ],
+      "correct_option": "$x = 4$",
+      "difficulty": 400,
+      "distractores": {
+        "$x = 5$": "Se equivoca por uno en la cuenta",
+        "$x = 3$": "Se equivoca por uno en la cuenta",
+        "$x = -4$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P192-A82",
+        "pagina": 192,
+        "referencia": "Actividad 82"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de la forma ax±b=cx±d",
+      "content": "Resuelve $(2/3)x+4=(1/2)x+6$.",
+      "options": [
+        "$x = 60$",
+        "$x = -60$",
+        "$x = 13$",
+        "$x = 12$"
+      ],
+      "correct_option": "$x = 12$",
+      "difficulty": 450,
+      "distractores": {
+        "$x = 60$": "Transpone un término sin cambiarle el signo",
+        "$x = -60$": "Transpone un término sin cambiarle el signo",
+        "$x = 13$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P192-A83",
+        "pagina": 192,
+        "referencia": "Actividad 83"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de la forma ax±b=cx±d",
+      "content": "Resuelve $-4x+5=2x+2$.",
+      "options": [
+        "$x = -\\dfrac{7}{6}$",
+        "$x = \\dfrac{1}{2}$",
+        "$x = -\\dfrac{3}{2}$",
+        "$x = \\dfrac{3}{2}$"
+      ],
+      "correct_option": "$x = \\dfrac{1}{2}$",
+      "difficulty": 400,
+      "distractores": {
+        "$x = -\\dfrac{7}{6}$": "Transpone un término sin cambiarle el signo",
+        "$x = -\\dfrac{3}{2}$": "Cambia el signo de un término",
+        "$x = \\dfrac{3}{2}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P192-A84",
+        "pagina": 192,
+        "referencia": "Actividad 84"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de la forma ax±b=cx±d",
+      "content": "Resuelve $(3/4)x-1/5=3/10+(1/4)x$.",
+      "options": [
+        "$x = -1$",
+        "$x = 0$",
+        "$x = 2$",
+        "$x = 1$"
+      ],
+      "correct_option": "$x = 1$",
+      "difficulty": 500,
+      "distractores": {
+        "$x = 2$": "Se equivoca por uno en la cuenta",
+        "$x = 0$": "Se equivoca por uno en la cuenta",
+        "$x = -1$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P192-A85",
+        "pagina": 192,
+        "referencia": "Actividad 85"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Ecuaciones de la forma ax±b=cx±d",
+      "content": "Resuelve $0{,}5x-7=3x-12$.",
+      "options": [
+        "$x = 2$",
+        "$x = 3$",
+        "$x = 1$",
+        "$x = -2$"
+      ],
+      "correct_option": "$x = 2$",
+      "difficulty": 400,
+      "distractores": {
+        "$x = 3$": "Se equivoca por uno en la cuenta",
+        "$x = 1$": "Se equivoca por uno en la cuenta",
+        "$x = -2$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P192-A88",
+        "pagina": 192,
+        "referencia": "Actividad 88"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Reducción y transposición de términos",
+      "content": "Resuelve $2x-3+5x-9=4x-8+2x$.",
+      "options": [
+        "$x = 4$",
+        "$x = -2$",
+        "$x = 20$",
+        "$x = -14$"
+      ],
+      "correct_option": "$x = 4$",
+      "difficulty": 400,
+      "distractores": {
+        "$x = 20$": "Cambia el signo de un término",
+        "$x = -2$": "Transpone un término sin cambiarle el signo",
+        "$x = -14$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P192-A97",
+        "pagina": 192,
+        "referencia": "Actividad 97"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Reducción y transposición de términos",
+      "content": "Resuelve $8x+9-12x=4x-13-5x+35$.",
+      "options": [
+        "$x = -13$",
+        "$x = 19$",
+        "$x = -\\dfrac{13}{3}$",
+        "$x = \\dfrac{13}{21}$"
+      ],
+      "correct_option": "$x = -\\dfrac{13}{3}$",
+      "difficulty": 450,
+      "distractores": {
+        "$x = \\dfrac{13}{21}$": "Transpone un término sin cambiarle el signo",
+        "$x = 19$": "Cambia el signo de un término",
+        "$x = -13$": "Transpone un término sin cambiarle el signo"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P192-A98",
+        "pagina": 192,
+        "referencia": "Actividad 98"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Reducción y transposición de términos",
+      "content": "Resuelve $(2/3)x-3/4+(7/10)x=1/2+(3/5)x-1/8$.",
+      "options": [
+        "$x = -\\dfrac{135}{68}$",
+        "$x = \\dfrac{15}{92}$",
+        "$x = \\dfrac{135}{92}$",
+        "$x = -\\dfrac{45}{92}$"
+      ],
+      "correct_option": "$x = \\dfrac{135}{92}$",
+      "difficulty": 550,
+      "distractores": {
+        "$x = -\\dfrac{135}{68}$": "Transpone un término sin cambiarle el signo",
+        "$x = -\\dfrac{45}{92}$": "Cambia el signo de un término",
+        "$x = \\dfrac{15}{92}$": "Transpone un término sin cambiarle el signo"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P192-A99",
+        "pagina": 192,
+        "referencia": "Actividad 99"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Ecuaciones e Inecuaciones",
+      "subtopic": "Análisis de errores",
+      "content": "En el procedimiento mostrado para resolver $9x-5+7x=6x+7$ se concluye erróneamente que $x=1/5$. Encuentra los errores y resuelve correctamente.",
+      "options": [
+        "$x = -\\dfrac{3}{2}$",
+        "$x = \\dfrac{6}{5}$",
+        "$x = \\dfrac{1}{5}$",
+        "$x = -\\dfrac{1}{5}$"
+      ],
+      "correct_option": "$x = \\dfrac{6}{5}$",
+      "difficulty": 500,
+      "distractores": {
+        "$x = -\\dfrac{1}{5}$": "Transpone un término sin cambiarle el signo",
+        "$x = -\\dfrac{3}{2}$": "Transpone un término sin cambiarle el signo",
+        "$x = \\dfrac{1}{5}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U7-P192-A102",
+        "pagina": 192,
+        "referencia": "Actividad 102"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    }
+  ]
+}

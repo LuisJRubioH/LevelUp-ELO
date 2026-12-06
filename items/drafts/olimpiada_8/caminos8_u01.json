@@ -1,0 +1,1177 @@
+{
+  "aviso": "Borradores generados por scripts/draft_olympiad_items.py a partir de un libro de texto. Ninguno se importa mientras lleve \"borrador\": revisa enunciado, respuesta, distractores, tema y dificultad, cambia los datos si la pregunta debe ser inédita, y borra esa línea.",
+  "items": [
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Expresión decimal de un racional",
+      "content": "Escribe un número decimal asociado al racional $-5/8$.",
+      "options": [
+        "$-0{,}0625$",
+        "$-6{,}25$",
+        "$-0{,}625$",
+        "$-1{,}6$"
+      ],
+      "correct_option": "$-0{,}625$",
+      "difficulty": 400,
+      "distractores": {
+        "$-1{,}6$": "Invierte la fracción",
+        "$-6{,}25$": "Corre la coma un lugar",
+        "$-0{,}0625$": "Corre la coma un lugar"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P017-A43",
+        "pagina": 17,
+        "referencia": "Actividad 43"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Aplicación de decimales",
+      "content": "¿En cuánto aumentó en total el nivel del mar al considerar los aportes de Alaska, Groenlandia y el mar Amundsen?",
+      "options": [
+        "$0{,}21$",
+        "$0{,}07$",
+        "$0{,}19$",
+        "$0{,}47$"
+      ],
+      "correct_option": "$0{,}47$",
+      "difficulty": 400,
+      "distractores": {
+        "$0{,}21$": "Cambia el signo de un término",
+        "$0{,}07$": "Cambia el signo de un término",
+        "$0{,}19$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P017-A65",
+        "pagina": 17,
+        "referencia": "Actividad 65"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Operaciones con números enteros",
+      "content": "Resuelve: $5+(-3)-6-(-1)$.",
+      "options": [
+        "$3$",
+        "$9$",
+        "$-5$",
+        "$-3$"
+      ],
+      "correct_option": "$-3$",
+      "difficulty": 400,
+      "distractores": {
+        "$3$": "Cambia el signo de un término",
+        "$9$": "Cambia el signo de un término",
+        "$-5$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P012-A20",
+        "pagina": 12,
+        "referencia": "Actividad 20"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Polinomios aritméticos en Z",
+      "content": "Resuelve: $[7-(6-2)]-(3-1)$.",
+      "options": [
+        "$-13$",
+        "$1$",
+        "$7$",
+        "$-1$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 400,
+      "distractores": {
+        "$7$": "Cambia el signo de un término",
+        "$-13$": "Cambia el signo de un término",
+        "$-1$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P012-A21",
+        "pagina": 12,
+        "referencia": "Actividad 21"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Polinomios aritméticos en Z",
+      "content": "Resuelve: $-6\\cdot {[-32\\div 8+(9-27)]-14}-(-2)$.",
+      "options": [
+        "$50$",
+        "$218$",
+        "$214$",
+        "$170$"
+      ],
+      "correct_option": "$218$",
+      "difficulty": 600,
+      "distractores": {
+        "$50$": "Cambia el signo de un término",
+        "$214$": "Cambia el signo de un término",
+        "$170$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P012-A22",
+        "pagina": 12,
+        "referencia": "Actividad 22"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Polinomios aritméticos en Z",
+      "content": "Resuelve: $4\\cdot 3+[5-2(8+4)]+6$.",
+      "options": [
+        "$-13$",
+        "$47$",
+        "$-1$",
+        "$-25$"
+      ],
+      "correct_option": "$-1$",
+      "difficulty": 500,
+      "distractores": {
+        "$-25$": "Cambia el signo de un término",
+        "$-13$": "Cambia el signo de un término",
+        "$47$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P012-A23",
+        "pagina": 12,
+        "referencia": "Actividad 23"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Problemas con números enteros",
+      "content": "La suma de tres enteros es $-5$ y dos de los sumandos son números opuestos. ¿Cuál es el otro sumando?",
+      "options": [
+        "$5$",
+        "$-5$",
+        "$-4$",
+        "$-6$"
+      ],
+      "correct_option": "$-5$",
+      "difficulty": 400,
+      "distractores": {
+        "$5$": "Cambia el signo de un término",
+        "$-4$": "Se equivoca por uno en la cuenta",
+        "$-6$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P012-A24",
+        "pagina": 12,
+        "referencia": "Actividad 24"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Problemas con números enteros",
+      "content": "Un refrigerador baja su temperatura $3$ °C cada $20$ minutos. Si inicialmente está a $9$ °C, ¿cuánto tiempo debe pasar para alcanzar $-27$ °C?",
+      "options": [
+        "$2400$ minutos",
+        "$120$ minutos",
+        "$24$ minutos",
+        "$240$ minutos"
+      ],
+      "correct_option": "$240$ minutos",
+      "difficulty": 500,
+      "distractores": {
+        "$120$ minutos": "Cambia el signo de un término",
+        "$2400$ minutos": "Corre la coma un lugar",
+        "$24$ minutos": "Corre la coma un lugar"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P012-A26",
+        "pagina": 12,
+        "referencia": "Actividad 26"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Aplicación del número de oro",
+      "content": "Si el abdomen de una abeja mide $1{,}2$ cm, el abdomen dividido entre φ es la longitud del tórax y el tórax dividido entre φ es la longitud de la cabeza, ¿cuánto mide la cabeza?",
+      "options": [
+        "$- \\frac{9}{5} - \\frac{3 \\sqrt{5}}{5}$",
+        "$\\frac{9}{5} - \\frac{3 \\sqrt{5}}{5}$",
+        "$-\\dfrac{6}{5}$",
+        "$\\frac{3 \\sqrt{5}}{5} + \\frac{9}{5}$"
+      ],
+      "correct_option": "$\\frac{9}{5} - \\frac{3 \\sqrt{5}}{5}$",
+      "difficulty": 550,
+      "distractores": {
+        "$- \\frac{9}{5} - \\frac{3 \\sqrt{5}}{5}$": "Cambia el signo de un término",
+        "$-\\dfrac{6}{5}$": "Olvida la raíz",
+        "$\\frac{3 \\sqrt{5}}{5} + \\frac{9}{5}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P019-A76",
+        "pagina": 19,
+        "referencia": "Actividad 76"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Lo que sabes",
+      "content": "El punto de fusión del oxígeno es $-218$ °C y el del hidrógeno es $-259$ °C. ¿En cuántos grados difieren?",
+      "options": [
+        "$477$",
+        "$41$",
+        "$42$",
+        "$40$"
+      ],
+      "correct_option": "$41$",
+      "difficulty": 400,
+      "distractores": {
+        "$477$": "Cambia el signo de un término",
+        "$42$": "Se equivoca por uno en la cuenta",
+        "$40$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P008-A1b",
+        "pagina": 8,
+        "referencia": "Actividad 1, ítem b"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Divisibilidad en N",
+      "content": "La cantidad de estudiantes de un colegio es mayor que $900$ y menor que $1.000$. Al formar grupos de $5$, $6$, $9$ y $11$ estudiantes siempre sobra $1$. ¿Cuántos estudiantes hay?",
+      "options": [
+        "$991$",
+        "$989$",
+        "$-989$",
+        "$992$"
+      ],
+      "correct_option": "$991$",
+      "difficulty": 650,
+      "distractores": {
+        "$-989$": "Cambia el signo de un término",
+        "$989$": "Cambia el signo de un término",
+        "$992$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P010-A14",
+        "pagina": 10,
+        "referencia": "Actividad 14"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Orden en N",
+      "content": "Un número excede en $5$ a otro número. ¿Cuál es la diferencia entre ellos?",
+      "options": [
+        "$5$",
+        "$-5$",
+        "$6$",
+        "$4$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 400,
+      "distractores": {
+        "$6$": "Se equivoca por uno en la cuenta",
+        "$4$": "Se equivoca por uno en la cuenta",
+        "$-5$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P010-A17",
+        "pagina": 10,
+        "referencia": "Actividad 17"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 250; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Operaciones en Q",
+      "content": "Resuelve: $-1/2+{[3/7-(1/4-5/2)]-(3/2-(5/4)(1/7))}$.",
+      "options": [
+        "$\\dfrac{13}{7}$",
+        "$-\\dfrac{51}{14}$",
+        "$\\dfrac{19}{14}$",
+        "$\\dfrac{6}{7}$"
+      ],
+      "correct_option": "$\\dfrac{6}{7}$",
+      "difficulty": 700,
+      "distractores": {
+        "$\\dfrac{13}{7}$": "Cambia el signo de un término",
+        "$\\dfrac{19}{14}$": "Cambia el signo de un término",
+        "$-\\dfrac{51}{14}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P015-A34",
+        "pagina": 15,
+        "referencia": "Actividad 34"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Operaciones en Q",
+      "content": "Resuelve: ${[(5/3)-(-2/5)]-(4/3\\div 1/2)}\\cdot (-3/5+7/2)$.",
+      "options": [
+        "$-\\dfrac{203}{50}$",
+        "$-\\dfrac{87}{50}$",
+        "$\\dfrac{203}{50}$",
+        "$-\\dfrac{12}{35}$"
+      ],
+      "correct_option": "$-\\dfrac{87}{50}$",
+      "difficulty": 700,
+      "distractores": {
+        "$-\\dfrac{203}{50}$": "Cambia el signo de un término",
+        "$\\dfrac{203}{50}$": "Multiplica en vez de dividir",
+        "$-\\dfrac{12}{35}$": "Suma numeradores y denominadores"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P015-A35",
+        "pagina": 15,
+        "referencia": "Actividad 35"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Problemas con racionales",
+      "content": "¿Cuánto dinero le quedó a Tomás después de las compras?",
+      "options": [
+        "$1\\,610\\,000$ pesos",
+        "$490\\,000$ pesos",
+        "$2\\,390\\,000$ pesos",
+        "$10\\,000$ pesos"
+      ],
+      "correct_option": "$10\\,000$ pesos",
+      "difficulty": 450,
+      "distractores": {
+        "$490\\,000$ pesos": "Cambia el signo de un término",
+        "$1\\,610\\,000$ pesos": "Cambia el signo de un término",
+        "$2\\,390\\,000$ pesos": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P015-A41",
+        "pagina": 15,
+        "referencia": "Actividad 41"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Operaciones con números reales",
+      "content": "Realiza la operación $-3+4\\sqrt{2}+5/2$.",
+      "options": [
+        "$- \\frac{1}{2} + 4 \\sqrt{2}$",
+        "$\\frac{1}{2} + 4 \\sqrt{2}$",
+        "$- \\frac{1}{2} + 2 \\sqrt{2}$",
+        "$- 4 \\sqrt{2} - \\frac{1}{2}$"
+      ],
+      "correct_option": "$- \\frac{1}{2} + 4 \\sqrt{2}$",
+      "difficulty": 450,
+      "distractores": {
+        "$- 4 \\sqrt{2} - \\frac{1}{2}$": "Cambia el signo de un término",
+        "$- \\frac{1}{2} + 2 \\sqrt{2}$": "Se equivoca en un coeficiente",
+        "$\\frac{1}{2} + 4 \\sqrt{2}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P023-A80",
+        "pagina": 23,
+        "referencia": "Actividad 80"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Operaciones con números reales",
+      "content": "Realiza la operación $0{,}111$... con período $1$, más $1/4$, menos $\\sqrt{3}$, más $\\sqrt{2}$.",
+      "options": [
+        "$- \\sqrt{3} - \\sqrt{2} + \\frac{13}{36}$",
+        "$- \\sqrt{3} + \\sqrt{2}$",
+        "$\\frac{13}{36} + \\sqrt{2} + \\sqrt{3}$",
+        "$- \\sqrt{3} + \\frac{13}{36} + \\sqrt{2}$"
+      ],
+      "correct_option": "$- \\sqrt{3} + \\frac{13}{36} + \\sqrt{2}$",
+      "difficulty": 550,
+      "distractores": {
+        "$\\frac{13}{36} + \\sqrt{2} + \\sqrt{3}$": "Cambia el signo de un término",
+        "$- \\sqrt{3} + \\sqrt{2}$": "Omite un término",
+        "$- \\sqrt{3} - \\sqrt{2} + \\frac{13}{36}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P023-A81",
+        "pagina": 23,
+        "referencia": "Actividad 81"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Operaciones con números reales",
+      "content": "Realiza la operación (2/3-π/4)+(π/2-5/6).",
+      "options": [
+        "$\\frac{1}{6} + \\frac{\\pi}{4}$",
+        "$\\frac{-\\pi}{4} - \\frac{1}{6}$",
+        "$- \\frac{1}{6} + \\frac{\\pi}{4}$",
+        "$\\pi - \\frac{1}{6}$"
+      ],
+      "correct_option": "$- \\frac{1}{6} + \\frac{\\pi}{4}$",
+      "difficulty": 500,
+      "distractores": {
+        "$\\frac{-\\pi}{4} - \\frac{1}{6}$": "Cambia el signo de un término",
+        "$\\pi - \\frac{1}{6}$": "Olvida el denominador",
+        "$\\frac{1}{6} + \\frac{\\pi}{4}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P023-A82",
+        "pagina": 23,
+        "referencia": "Actividad 82"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Operaciones con números reales",
+      "content": "Realiza la operación $(6-8\\sqrt{2})\\div 4$.",
+      "options": [
+        "$\\frac{3}{2} + 2 \\sqrt{2}$",
+        "$- (- 2 \\sqrt{2} + \\frac{3}{2})$",
+        "$- 2 \\sqrt{2} - \\frac{3}{2}$",
+        "$- 2 \\sqrt{2} + \\frac{3}{2}$"
+      ],
+      "correct_option": "$- 2 \\sqrt{2} + \\frac{3}{2}$",
+      "difficulty": 450,
+      "distractores": {
+        "$\\frac{3}{2} + 2 \\sqrt{2}$": "Cambia el signo de un término",
+        "$- 2 \\sqrt{2} - \\frac{3}{2}$": "Cambia el signo de un término",
+        "$- (- 2 \\sqrt{2} + \\frac{3}{2})$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P023-A84",
+        "pagina": 23,
+        "referencia": "Actividad 84"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Operaciones con números reales",
+      "content": "Realiza la operación $(\\sqrt{5}-4)(\\sqrt{5}+\\sqrt{2})$.",
+      "options": [
+        "$- 4 \\sqrt{5} - 4 \\sqrt{2} - \\sqrt{10} + 5$",
+        "$- 4 \\sqrt{5} - 4 \\sqrt{2} + \\sqrt{10} + 5$",
+        "$- 4 \\sqrt{5} - 4 \\sqrt{2} + \\sqrt{10}$",
+        "$- 4 \\sqrt{2} - 2 \\sqrt{5} + \\sqrt{10} + 5$"
+      ],
+      "correct_option": "$- 4 \\sqrt{5} - 4 \\sqrt{2} + \\sqrt{10} + 5$",
+      "difficulty": 550,
+      "distractores": {
+        "$- 4 \\sqrt{5} - 4 \\sqrt{2} - \\sqrt{10} + 5$": "Cambia el signo de un término",
+        "$- 4 \\sqrt{5} - 4 \\sqrt{2} + \\sqrt{10}$": "Omite un término",
+        "$- 4 \\sqrt{2} - 2 \\sqrt{5} + \\sqrt{10} + 5$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P023-A85",
+        "pagina": 23,
+        "referencia": "Actividad 85"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Área del triángulo equilátero",
+      "content": "El lado de un triángulo equilátero mide $6$ cm y el de un segundo triángulo mide $4$ cm. Usando $A=\\sqrt{3}\\cdot L^{2}/4$, ¿cuántas veces es el área del primero respecto a la del segundo?",
+      "options": [
+        "$108$",
+        "$\\dfrac{3}{4}$",
+        "$\\dfrac{3}{8}$",
+        "$\\dfrac{9}{4}$"
+      ],
+      "correct_option": "$\\dfrac{9}{4}$",
+      "difficulty": 500,
+      "distractores": {
+        "$\\dfrac{3}{8}$": "Olvida el exponente",
+        "$\\dfrac{3}{4}$": "Multiplica la base por el exponente",
+        "$108$": "Multiplica en vez de dividir"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P023-A108",
+        "pagina": 23,
+        "referencia": "Actividad 108"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Problemas con números naturales",
+      "content": "Calcula el área de un cuadrado de lado $3$ cm.",
+      "options": [
+        "$90$ 9 cm²",
+        "$6$ 9 cm²",
+        "$9$ 9 cm²",
+        "$3$ 9 cm²"
+      ],
+      "correct_option": "$9$ 9 cm²",
+      "difficulty": 400,
+      "distractores": {
+        "$3$ 9 cm²": "Olvida el exponente",
+        "$6$ 9 cm²": "Multiplica la base por el exponente",
+        "$90$ 9 cm²": "Corre la coma un lugar"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P026-A120",
+        "pagina": 26,
+        "referencia": "Actividad 120"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Problemas con números naturales",
+      "content": "Una caja rectangular tiene volumen $108$ cm³, largo $4$ cm y ancho $3$ cm. Calcula su altura.",
+      "options": [
+        "$10$ 9 cm",
+        "$9$ 9 cm",
+        "$1296$ 9 cm",
+        "$90$ 9 cm"
+      ],
+      "correct_option": "$9$ 9 cm",
+      "difficulty": 400,
+      "distractores": {
+        "$1296$ 9 cm": "Multiplica en vez de dividir",
+        "$90$ 9 cm": "Corre la coma un lugar",
+        "$10$ 9 cm": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P026-A121",
+        "pagina": 26,
+        "referencia": "Actividad 121"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Operaciones con números enteros",
+      "content": "Evalúa $3-2a+5b-c$ para $a=-1$, $b=-2$ y $c=2$.",
+      "options": [
+        "$-3$",
+        "$-13$",
+        "$-7$",
+        "$13$"
+      ],
+      "correct_option": "$-7$",
+      "difficulty": 400,
+      "distractores": {
+        "$13$": "Cambia el signo de un término",
+        "$-3$": "Cambia el signo de un término",
+        "$-13$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P026-A123",
+        "pagina": 26,
+        "referencia": "Actividad 123"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Operaciones con números enteros",
+      "content": "Evalúa $4a-10\\div b-8\\div c$ para $a=-1$, $b=-2$ y $c=2$.",
+      "options": [
+        "$-13$",
+        "$-2$",
+        "$5$",
+        "$-3$"
+      ],
+      "correct_option": "$-3$",
+      "difficulty": 450,
+      "distractores": {
+        "$5$": "Cambia el signo de un término",
+        "$-13$": "Cambia el signo de un término",
+        "$-2$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P026-A124",
+        "pagina": 26,
+        "referencia": "Actividad 124"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Operaciones con números enteros",
+      "content": "Evalúa $13-3[(a-b)(b-c)]$ para $a=-1$, $b=-2$ y $c=2$.",
+      "options": [
+        "$49$",
+        "$1$",
+        "$25$",
+        "$13$"
+      ],
+      "correct_option": "$25$",
+      "difficulty": 500,
+      "distractores": {
+        "$1$": "Cambia el signo de un término",
+        "$49$": "Cambia el signo de un término",
+        "$13$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P026-A125",
+        "pagina": 26,
+        "referencia": "Actividad 125"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Operaciones con números enteros",
+      "content": "Evalúa $(-2a+b)-(cb-3a)$ para $a=-1$, $b=-2$ y $c=2$.",
+      "options": [
+        "$7$",
+        "$-3$",
+        "$1$",
+        "$-7$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 500,
+      "distractores": {
+        "$-3$": "Cambia el signo de un término",
+        "$-7$": "Cambia el signo de un término",
+        "$7$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P026-A126",
+        "pagina": 26,
+        "referencia": "Actividad 126"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Operaciones con números enteros",
+      "content": "Evalúa $11-{a+[(2-3b)-(c+4\\cdot 2)]}$ para $a=-1$, $b=-2$ y $c=2$.",
+      "options": [
+        "$18$",
+        "$-6$",
+        "$-2$",
+        "$14$"
+      ],
+      "correct_option": "$14$",
+      "difficulty": 550,
+      "distractores": {
+        "$-2$": "Cambia el signo de un término",
+        "$18$": "Cambia el signo de un término",
+        "$-6$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P026-A127",
+        "pagina": 26,
+        "referencia": "Actividad 127"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Operaciones con números racionales",
+      "content": "Resuelve $2/3-(5/2+7/4)$.",
+      "options": [
+        "$-\\dfrac{43}{12}$",
+        "$-\\dfrac{4}{3}$",
+        "$\\dfrac{17}{12}$",
+        "$-\\dfrac{59}{12}$"
+      ],
+      "correct_option": "$-\\dfrac{43}{12}$",
+      "difficulty": 450,
+      "distractores": {
+        "$-\\dfrac{59}{12}$": "Cambia el signo de un término",
+        "$-\\dfrac{4}{3}$": "Suma numeradores y denominadores",
+        "$\\dfrac{17}{12}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P027-A132",
+        "pagina": 27,
+        "referencia": "Actividad 132"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Operaciones con números racionales",
+      "content": "Resuelve $(-1/4-5/2)\\div (8/3-1/6)$.",
+      "options": [
+        "$-\\dfrac{55}{8}$",
+        "$\\dfrac{33}{34}$",
+        "$-\\dfrac{11}{10}$",
+        "$\\dfrac{9}{10}$"
+      ],
+      "correct_option": "$-\\dfrac{11}{10}$",
+      "difficulty": 500,
+      "distractores": {
+        "$\\dfrac{33}{34}$": "Cambia el signo de un término",
+        "$-\\dfrac{55}{8}$": "Multiplica en vez de dividir",
+        "$\\dfrac{9}{10}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P027-A133",
+        "pagina": 27,
+        "referencia": "Actividad 133"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Operaciones con números racionales",
+      "content": "Resuelve $[(3-5/4)(-7/6)]\\div (15/2)$.",
+      "options": [
+        "$\\dfrac{119}{180}$",
+        "$-\\dfrac{119}{180}$",
+        "$-\\dfrac{245}{16}$",
+        "$-\\dfrac{49}{180}$"
+      ],
+      "correct_option": "$-\\dfrac{49}{180}$",
+      "difficulty": 550,
+      "distractores": {
+        "$-\\dfrac{119}{180}$": "Cambia el signo de un término",
+        "$-\\dfrac{245}{16}$": "Multiplica en vez de dividir",
+        "$\\dfrac{119}{180}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P027-A134",
+        "pagina": 27,
+        "referencia": "Actividad 134"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Problemas con números racionales",
+      "content": "En una expedición, $1/3$ de los estudiantes viaja a Antioquia, $2/15$ a La Guajira y $2/5$ al Eje Cafetero. ¿Qué fracción viajó en total?",
+      "options": [
+        "$\\dfrac{1}{15}$",
+        "$\\dfrac{13}{15}$",
+        "$\\dfrac{1}{5}$",
+        "$\\dfrac{3}{5}$"
+      ],
+      "correct_option": "$\\dfrac{13}{15}$",
+      "difficulty": 450,
+      "distractores": {
+        "$\\dfrac{1}{5}$": "Cambia el signo de un término",
+        "$\\dfrac{1}{15}$": "Cambia el signo de un término",
+        "$\\dfrac{3}{5}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P027-A135",
+        "pagina": 27,
+        "referencia": "Actividad 135"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Perímetros con números reales",
+      "content": "Calcula el perímetro de un triángulo de base $6$ cm y altura $3$ cm, cuyo pie divide la base en segmentos de $2$ cm y $4$ cm.",
+      "options": [
+        "$-11 + \\sqrt{13}$",
+        "$- (\\sqrt{13} + 11)$",
+        "$\\sqrt{13} + 11$",
+        "$11 - \\sqrt{13}$"
+      ],
+      "correct_option": "$\\sqrt{13} + 11$",
+      "difficulty": 550,
+      "distractores": {
+        "$-11 + \\sqrt{13}$": "Cambia el signo de un término",
+        "$11 - \\sqrt{13}$": "Cambia el signo de un término",
+        "$- (\\sqrt{13} + 11)$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P027-A149",
+        "pagina": 27,
+        "referencia": "Actividad 149"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Perímetros con números reales",
+      "content": "Calcula el perímetro de un rectángulo de lados $\\sqrt{3}+1$ y $4-2\\sqrt{3}$.",
+      "options": [
+        "$10 - 2 \\sqrt{3}$",
+        "$- (10 - 2 \\sqrt{3})$",
+        "$-10 - 2 \\sqrt{3}$",
+        "$2 \\sqrt{3} + 10$"
+      ],
+      "correct_option": "$10 - 2 \\sqrt{3}$",
+      "difficulty": 500,
+      "distractores": {
+        "$2 \\sqrt{3} + 10$": "Cambia el signo de un término",
+        "$-10 - 2 \\sqrt{3}$": "Cambia el signo de un término",
+        "$- (10 - 2 \\sqrt{3})$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P027-A150",
+        "pagina": 27,
+        "referencia": "Actividad 150"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Repaso de números reales",
+      "content": "La superficie de Colombia es $1.141.748$ km². Si Amazonas y Vichada tienen $109.665$ km² y $100.242$ km², respectivamente, ¿qué fracción de la superficie del país representan entre los dos?",
+      "options": [
+        "$\\dfrac{9423}{1141748}$",
+        "$\\dfrac{2529}{13756}$",
+        "$-\\dfrac{9423}{1141748}$",
+        "$\\dfrac{13756}{2529}$"
+      ],
+      "correct_option": "$\\dfrac{2529}{13756}$",
+      "difficulty": 500,
+      "distractores": {
+        "$-\\dfrac{9423}{1141748}$": "Cambia el signo de un término",
+        "$\\dfrac{9423}{1141748}$": "Cambia el signo de un término",
+        "$\\dfrac{13756}{2529}$": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P029-A153",
+        "pagina": 29,
+        "referencia": "Actividad 153"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Repaso de números reales",
+      "content": "El abismo Challenger está a $11.034$ m bajo el nivel del mar y el monte Everest a $8.848$ m sobre el nivel del mar. ¿Cuál es la diferencia, en metros, entre ambos lugares?",
+      "options": [
+        "$19\\,882$ 19.882 m",
+        "$19\\,883$ 19.882 m",
+        "$2186$ 19.882 m",
+        "$198\\,820$ 19.882 m"
+      ],
+      "correct_option": "$19\\,882$ 19.882 m",
+      "difficulty": 400,
+      "distractores": {
+        "$2186$ 19.882 m": "Cambia el signo de un término",
+        "$198\\,820$ 19.882 m": "Corre la coma un lugar",
+        "$19\\,883$ 19.882 m": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P029-A154",
+        "pagina": 29,
+        "referencia": "Actividad 154"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Repaso de números reales",
+      "content": "En un pueblo, $13/24$ de la población son mujeres y, respecto a los hombres, $6/11$ son menores de edad. Si hay $2.400$ habitantes, ¿cuántos hombres menores de edad hay?",
+      "options": [
+        "$599$",
+        "$601$",
+        "$600$",
+        "$-600$"
+      ],
+      "correct_option": "$600$",
+      "difficulty": 500,
+      "distractores": {
+        "$601$": "Se equivoca por uno en la cuenta",
+        "$599$": "Se equivoca por uno en la cuenta",
+        "$-600$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P029-A155",
+        "pagina": 29,
+        "referencia": "Actividad 155"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Repaso de números reales",
+      "content": "Un campo de entrenamiento tiene forma de sector circular de un cuarto de círculo y radio $115$ m. Calcula su perímetro.",
+      "options": [
+        "$-230 + \\frac{115 \\pi}{2}$",
+        "$230 + 115 \\pi$",
+        "$\\frac{115 \\pi}{2} + 230$",
+        "$- \\frac{115 \\pi}{2} + 230$"
+      ],
+      "correct_option": "$\\frac{115 \\pi}{2} + 230$",
+      "difficulty": 550,
+      "distractores": {
+        "$-230 + \\frac{115 \\pi}{2}$": "Cambia el signo de un término",
+        "$230 + 115 \\pi$": "Olvida el denominador",
+        "$- \\frac{115 \\pi}{2} + 230$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P029-A156",
+        "pagina": 29,
+        "referencia": "Actividad 156"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento numérico",
+      "subtopic": "Repaso de números reales",
+      "content": "El campo es un cuarto de círculo de radio $115$ m y contiene, junto al vértice, un cuadrado de lado $20$ m que no pertenece al jardín. Calcula el área de la superficie del jardín.",
+      "options": [
+        "$-400 + 13225 \\pi$",
+        "$- \\frac{13225 \\pi}{4} - 400$",
+        "$400 + \\frac{13225 \\pi}{4}$",
+        "$-400 + \\frac{13225 \\pi}{4}$"
+      ],
+      "correct_option": "$-400 + \\frac{13225 \\pi}{4}$",
+      "difficulty": 600,
+      "distractores": {
+        "$400 + \\frac{13225 \\pi}{4}$": "Cambia el signo de un término",
+        "$-400 + 13225 \\pi$": "Olvida el denominador",
+        "$- \\frac{13225 \\pi}{4} - 400$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U1-P029-A158",
+        "pagina": 29,
+        "referencia": "Actividad 158"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    }
+  ]
+}

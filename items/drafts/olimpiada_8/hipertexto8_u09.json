@@ -1,0 +1,1954 @@
+{
+  "aviso": "Borradores generados por scripts/draft_olympiad_items.py a partir de un libro de texto. Ninguno se importa mientras lleve \"borrador\": revisa enunciado, respuesta, distractores, tema y dificultad, cambia los datos si la pregunta debe ser inédita, y borra esa línea.",
+  "items": [
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Propiedades de triángulos según sus lados",
+      "content": "¿Cuál es la medida de cada ángulo interior de un triángulo equilátero?",
+      "options": [
+        "$6$ grados",
+        "$600$ grados",
+        "$61$ grados",
+        "$60$ grados"
+      ],
+      "correct_option": "$60$ grados",
+      "difficulty": 450,
+      "distractores": {
+        "$600$ grados": "Corre la coma un lugar",
+        "$6$ grados": "Corre la coma un lugar",
+        "$61$ grados": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P248-A2a",
+        "pagina": 248,
+        "referencia": "Actividad 2, ítem a"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Lados congruentes en un triángulo isósceles",
+      "content": "El triángulo STR es isósceles y los lados t y r tienen la misma medida. Si $t=2x$ y $r=4x-18$, calcula x.",
+      "options": [
+        "$9$",
+        "$-3$",
+        "$36$",
+        "$3$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 600,
+      "distractores": {
+        "$36$": "Multiplica en vez de dividir",
+        "$-3$": "Cambia el signo de un término",
+        "$3$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P248-A3x",
+        "pagina": 248,
+        "referencia": "Actividad 3, valor de x"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Lados congruentes en un triángulo isósceles",
+      "content": "En el triángulo STR, el lado ST está representado por $r=4x-18$ y $x=9$. Halla la medida de ST.",
+      "options": [
+        "$19$ unidades",
+        "$18$ unidades",
+        "$180$ unidades",
+        "$54$ unidades"
+      ],
+      "correct_option": "$18$ unidades",
+      "difficulty": 550,
+      "distractores": {
+        "$54$ unidades": "Cambia el signo de un término",
+        "$180$ unidades": "Corre la coma un lugar",
+        "$19$ unidades": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P248-A3-ST",
+        "pagina": 248,
+        "referencia": "Actividad 3, lado ST"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Lados congruentes en un triángulo isósceles",
+      "content": "En el triángulo STR, el lado SR está representado por $t=2x$ y $x=9$. Halla la medida de SR.",
+      "options": [
+        "$17$ unidades",
+        "$19$ unidades",
+        "$180$ unidades",
+        "$18$ unidades"
+      ],
+      "correct_option": "$18$ unidades",
+      "difficulty": 550,
+      "distractores": {
+        "$180$ unidades": "Corre la coma un lugar",
+        "$19$ unidades": "Se equivoca por uno en la cuenta",
+        "$17$ unidades": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P248-A3-SR",
+        "pagina": 248,
+        "referencia": "Actividad 3, lado SR"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de longitud",
+      "content": "Convierte $521$ dm a cm.",
+      "options": [
+        "$521$ cm",
+        "$52\\,100$ cm",
+        "$5211$ cm",
+        "$5210$ cm"
+      ],
+      "correct_option": "$5210$ cm",
+      "difficulty": 400,
+      "distractores": {
+        "$52\\,100$ cm": "Corre la coma un lugar",
+        "$521$ cm": "Corre la coma un lugar",
+        "$5211$ cm": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P267-A2a",
+        "pagina": 267,
+        "referencia": "Actividad 2, ítem a"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de longitud",
+      "content": "Convierte $13$ m a dm.",
+      "options": [
+        "$13$ dm",
+        "$130$ dm",
+        "$131$ dm",
+        "$1300$ dm"
+      ],
+      "correct_option": "$130$ dm",
+      "difficulty": 400,
+      "distractores": {
+        "$1300$ dm": "Corre la coma un lugar",
+        "$13$ dm": "Corre la coma un lugar",
+        "$131$ dm": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P267-A2b",
+        "pagina": 267,
+        "referencia": "Actividad 2, ítem b"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de longitud",
+      "content": "Convierte $3{,}28$ km a m.",
+      "options": [
+        "$328$ m",
+        "$3280$ m",
+        "$32\\,800$ m",
+        "$3281$ m"
+      ],
+      "correct_option": "$3280$ m",
+      "difficulty": 450,
+      "distractores": {
+        "$32\\,800$ m": "Corre la coma un lugar",
+        "$328$ m": "Corre la coma un lugar",
+        "$3281$ m": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P267-A2c",
+        "pagina": 267,
+        "referencia": "Actividad 2, ítem c"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de longitud",
+      "content": "Convierte $340$ hm a km.",
+      "options": [
+        "$34$ km",
+        "$33$ km",
+        "$340$ km",
+        "$35$ km"
+      ],
+      "correct_option": "$34$ km",
+      "difficulty": 400,
+      "distractores": {
+        "$340$ km": "Corre la coma un lugar",
+        "$35$ km": "Se equivoca por uno en la cuenta",
+        "$33$ km": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P267-A2d",
+        "pagina": 267,
+        "referencia": "Actividad 2, ítem d"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de longitud",
+      "content": "Convierte $6{,}32$ dam a cm.",
+      "options": [
+        "$6321$ cm",
+        "$632$ cm",
+        "$63\\,200$ cm",
+        "$6320$ cm"
+      ],
+      "correct_option": "$6320$ cm",
+      "difficulty": 450,
+      "distractores": {
+        "$63\\,200$ cm": "Corre la coma un lugar",
+        "$632$ cm": "Corre la coma un lugar",
+        "$6321$ cm": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P267-A2e",
+        "pagina": 267,
+        "referencia": "Actividad 2, ítem e"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de longitud",
+      "content": "Convierte $21{,}5$ hm a m.",
+      "options": [
+        "$215$ m",
+        "$2151$ m",
+        "$2150$ m",
+        "$21\\,500$ m"
+      ],
+      "correct_option": "$2150$ m",
+      "difficulty": 400,
+      "distractores": {
+        "$21\\,500$ m": "Corre la coma un lugar",
+        "$215$ m": "Corre la coma un lugar",
+        "$2151$ m": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P267-A2i",
+        "pagina": 267,
+        "referencia": "Actividad 2, ítem i"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de longitud",
+      "content": "Convierte $0{,}03$ km a cm.",
+      "options": [
+        "$3001$ cm",
+        "$300$ cm",
+        "$3000$ cm",
+        "$30\\,000$ cm"
+      ],
+      "correct_option": "$3000$ cm",
+      "difficulty": 500,
+      "distractores": {
+        "$30\\,000$ cm": "Corre la coma un lugar",
+        "$300$ cm": "Corre la coma un lugar",
+        "$3001$ cm": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P267-A2k",
+        "pagina": 267,
+        "referencia": "Actividad 2, ítem k"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de longitud",
+      "content": "Convierte $0{,}005$ hm a m.",
+      "options": [
+        "$0{,}05$ m",
+        "$0{,}5$ m",
+        "$2$ m",
+        "$5$ m"
+      ],
+      "correct_option": "$0{,}5$ m",
+      "difficulty": 450,
+      "distractores": {
+        "$2$ m": "Invierte la fracción",
+        "$5$ m": "Corre la coma un lugar",
+        "$0{,}05$ m": "Corre la coma un lugar"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P267-A2l",
+        "pagina": 267,
+        "referencia": "Actividad 2, ítem l"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Perímetro y conversión de unidades",
+      "content": "El perímetro de un nonágono regular es $63$ m. Calcula la medida de cada lado en hm.",
+      "options": [
+        "$\\dfrac{7}{100}$ hm",
+        "$\\dfrac{7}{10}$ hm",
+        "$\\dfrac{7}{1000}$ hm",
+        "$\\dfrac{100}{7}$ hm"
+      ],
+      "correct_option": "$\\dfrac{7}{100}$ hm",
+      "difficulty": 500,
+      "distractores": {
+        "$\\dfrac{100}{7}$ hm": "Invierte la fracción",
+        "$\\dfrac{7}{10}$ hm": "Corre la coma un lugar",
+        "$\\dfrac{7}{1000}$ hm": "Corre la coma un lugar"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P267-A5",
+        "pagina": 267,
+        "referencia": "Actividad 5"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de superficie",
+      "content": "Convierte $34 hm^{2}$ a $dm^{2}$.",
+      "options": [
+        "$34\\,000\\,000$ dm²",
+        "$34\\,000$ dm²",
+        "$68\\,000$ dm²",
+        "$340\\,000\\,000$ dm²"
+      ],
+      "correct_option": "$34\\,000\\,000$ dm²",
+      "difficulty": 500,
+      "distractores": {
+        "$34\\,000$ dm²": "Olvida el exponente",
+        "$68\\,000$ dm²": "Multiplica la base por el exponente",
+        "$340\\,000\\,000$ dm²": "Corre la coma un lugar"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P269-A2a",
+        "pagina": 269,
+        "referencia": "Actividad 2, ítem a"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de superficie",
+      "content": "Convierte $15$ cm² a $dam^{2}$.",
+      "options": [
+        "$\\dfrac{3}{400}$ dam²",
+        "$15\\,000\\,000$ dam²",
+        "$\\dfrac{3}{200000}$ dam²",
+        "$\\dfrac{3}{200}$ dam²"
+      ],
+      "correct_option": "$\\dfrac{3}{200000}$ dam²",
+      "difficulty": 550,
+      "distractores": {
+        "$15\\,000\\,000$ dam²": "Multiplica en vez de dividir",
+        "$\\dfrac{3}{200}$ dam²": "Olvida el exponente",
+        "$\\dfrac{3}{400}$ dam²": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P269-A2b",
+        "pagina": 269,
+        "referencia": "Actividad 2, ítem b"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de superficie",
+      "content": "Convierte $30$ mm² a $m^{2}$.",
+      "options": [
+        "$\\dfrac{3}{100000}$ m²",
+        "$30\\,000\\,000$ m²",
+        "$\\dfrac{3}{200}$ m²",
+        "$\\dfrac{3}{100}$ m²"
+      ],
+      "correct_option": "$\\dfrac{3}{100000}$ m²",
+      "difficulty": 500,
+      "distractores": {
+        "$30\\,000\\,000$ m²": "Multiplica en vez de dividir",
+        "$\\dfrac{3}{100}$ m²": "Olvida el exponente",
+        "$\\dfrac{3}{200}$ m²": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P269-A2c",
+        "pagina": 269,
+        "referencia": "Actividad 2, ítem c"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de superficie",
+      "content": "Convierte $7 dam^{2}$ a km².",
+      "options": [
+        "$\\dfrac{7}{100}$ km²",
+        "$\\dfrac{7}{200}$ km²",
+        "$70\\,000$ km²",
+        "$\\dfrac{7}{10000}$ km²"
+      ],
+      "correct_option": "$\\dfrac{7}{10000}$ km²",
+      "difficulty": 500,
+      "distractores": {
+        "$70\\,000$ km²": "Multiplica en vez de dividir",
+        "$\\dfrac{7}{100}$ km²": "Olvida el exponente",
+        "$\\dfrac{7}{200}$ km²": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P269-A2d",
+        "pagina": 269,
+        "referencia": "Actividad 2, ítem d"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de superficie",
+      "content": "Convierte $1.200 m^{2}$ a km².",
+      "options": [
+        "$\\dfrac{3}{2500}$ km²",
+        "$\\dfrac{6}{5}$ km²",
+        "$1\\,200\\,000\\,000$ km²",
+        "$\\dfrac{3}{5}$ km²"
+      ],
+      "correct_option": "$\\dfrac{3}{2500}$ km²",
+      "difficulty": 500,
+      "distractores": {
+        "$1\\,200\\,000\\,000$ km²": "Multiplica en vez de dividir",
+        "$\\dfrac{6}{5}$ km²": "Olvida el exponente",
+        "$\\dfrac{3}{5}$ km²": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P269-A2e",
+        "pagina": 269,
+        "referencia": "Actividad 2, ítem e"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de superficie",
+      "content": "Convierte $425 m^{2}$ a cm².",
+      "options": [
+        "$85\\,000$ cm²",
+        "$4\\,250\\,000$ cm²",
+        "$42\\,500$ cm²",
+        "$42\\,500\\,000$ cm²"
+      ],
+      "correct_option": "$4\\,250\\,000$ cm²",
+      "difficulty": 450,
+      "distractores": {
+        "$42\\,500$ cm²": "Olvida el exponente",
+        "$85\\,000$ cm²": "Multiplica la base por el exponente",
+        "$42\\,500\\,000$ cm²": "Corre la coma un lugar"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P269-A2f",
+        "pagina": 269,
+        "referencia": "Actividad 2, ítem f"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de superficie",
+      "content": "Convierte $136 dm^{2}$ a mm².",
+      "options": [
+        "$27\\,200$ mm²",
+        "$1\\,360\\,000$ mm²",
+        "$13\\,600$ mm²",
+        "$13\\,600\\,000$ mm²"
+      ],
+      "correct_option": "$1\\,360\\,000$ mm²",
+      "difficulty": 450,
+      "distractores": {
+        "$13\\,600$ mm²": "Olvida el exponente",
+        "$27\\,200$ mm²": "Multiplica la base por el exponente",
+        "$13\\,600\\,000$ mm²": "Corre la coma un lugar"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P269-A2g",
+        "pagina": 269,
+        "referencia": "Actividad 2, ítem g"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de superficie",
+      "content": "Convierte $35 m^{2}$ a $dam^{2}$.",
+      "options": [
+        "$\\dfrac{7}{2}$ dam²",
+        "$\\dfrac{7}{20}$ dam²",
+        "$\\dfrac{7}{4}$ dam²",
+        "$3500$ dam²"
+      ],
+      "correct_option": "$\\dfrac{7}{20}$ dam²",
+      "difficulty": 450,
+      "distractores": {
+        "$3500$ dam²": "Multiplica en vez de dividir",
+        "$\\dfrac{7}{2}$ dam²": "Olvida el exponente",
+        "$\\dfrac{7}{4}$ dam²": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P269-A2h",
+        "pagina": 269,
+        "referencia": "Actividad 2, ítem h"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de superficie",
+      "content": "Convierte $50 m^{2}$ a $hm^{2}$.",
+      "options": [
+        "$\\dfrac{1}{200}$ hm²",
+        "$\\dfrac{1}{2}$ hm²",
+        "$500\\,000$ hm²",
+        "$\\dfrac{1}{4}$ hm²"
+      ],
+      "correct_option": "$\\dfrac{1}{200}$ hm²",
+      "difficulty": 500,
+      "distractores": {
+        "$500\\,000$ hm²": "Multiplica en vez de dividir",
+        "$\\dfrac{1}{2}$ hm²": "Olvida el exponente",
+        "$\\dfrac{1}{4}$ hm²": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P269-A2i",
+        "pagina": 269,
+        "referencia": "Actividad 2, ítem i"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de superficie",
+      "content": "Convierte $1{,}785$ mm² a $hm^{2}$.",
+      "options": [
+        "$\\dfrac{357}{2000000000000}$ hm²",
+        "$\\dfrac{357}{40000000}$ hm²",
+        "$17\\,850\\,000\\,000$ hm²",
+        "$\\dfrac{357}{20000000}$ hm²"
+      ],
+      "correct_option": "$\\dfrac{357}{2000000000000}$ hm²",
+      "difficulty": 600,
+      "distractores": {
+        "$17\\,850\\,000\\,000$ hm²": "Multiplica en vez de dividir",
+        "$\\dfrac{357}{20000000}$ hm²": "Olvida el exponente",
+        "$\\dfrac{357}{40000000}$ hm²": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P269-A2j",
+        "pagina": 269,
+        "referencia": "Actividad 2, ítem j"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de superficie",
+      "content": "Convierte $25{,}06 m^{2}$ a cm².",
+      "options": [
+        "$250\\,600$ cm²",
+        "$2\\,506\\,000$ cm²",
+        "$2506$ cm²",
+        "$5012$ cm²"
+      ],
+      "correct_option": "$250\\,600$ cm²",
+      "difficulty": 500,
+      "distractores": {
+        "$2506$ cm²": "Olvida el exponente",
+        "$5012$ cm²": "Multiplica la base por el exponente",
+        "$2\\,506\\,000$ cm²": "Corre la coma un lugar"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P269-A2k",
+        "pagina": 269,
+        "referencia": "Actividad 2, ítem k"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de superficie",
+      "content": "Convierte $2{,}60 m^{2}$ a mm².",
+      "options": [
+        "$26\\,000\\,000$ mm²",
+        "$2\\,600\\,000$ mm²",
+        "$5200$ mm²",
+        "$2600$ mm²"
+      ],
+      "correct_option": "$2\\,600\\,000$ mm²",
+      "difficulty": 500,
+      "distractores": {
+        "$2600$ mm²": "Olvida el exponente",
+        "$5200$ mm²": "Multiplica la base por el exponente",
+        "$26\\,000\\,000$ mm²": "Corre la coma un lugar"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P269-A2l",
+        "pagina": 269,
+        "referencia": "Actividad 2, ítem l"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de superficie",
+      "content": "Convierte $0{,}0005$ mm² a $m^{2}$.",
+      "options": [
+        "$\\dfrac{1}{2000000}$ m²",
+        "$\\dfrac{1}{4000000}$ m²",
+        "$\\dfrac{1}{2000000000}$ m²",
+        "$500$ m²"
+      ],
+      "correct_option": "$\\dfrac{1}{2000000000}$ m²",
+      "difficulty": 600,
+      "distractores": {
+        "$500$ m²": "Multiplica en vez de dividir",
+        "$\\dfrac{1}{2000000}$ m²": "Olvida el exponente",
+        "$\\dfrac{1}{4000000}$ m²": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P269-A2m",
+        "pagina": 269,
+        "referencia": "Actividad 2, ítem m"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de superficie",
+      "content": "Convierte $0{,}24$ cm² a $m^{2}$.",
+      "options": [
+        "$\\dfrac{3}{1250}$ m²",
+        "$2400$ m²",
+        "$\\dfrac{3}{2500}$ m²",
+        "$\\dfrac{3}{125000}$ m²"
+      ],
+      "correct_option": "$\\dfrac{3}{125000}$ m²",
+      "difficulty": 550,
+      "distractores": {
+        "$2400$ m²": "Multiplica en vez de dividir",
+        "$\\dfrac{3}{1250}$ m²": "Olvida el exponente",
+        "$\\dfrac{3}{2500}$ m²": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P269-A2n",
+        "pagina": 269,
+        "referencia": "Actividad 2, ítem n"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de superficie",
+      "content": "Convierte $3{,}27 dam^{2}$ a cm².",
+      "options": [
+        "$32\\,700\\,000$ cm²",
+        "$3\\,270\\,000$ cm²",
+        "$3270$ cm²",
+        "$6540$ cm²"
+      ],
+      "correct_option": "$3\\,270\\,000$ cm²",
+      "difficulty": 500,
+      "distractores": {
+        "$3270$ cm²": "Olvida el exponente",
+        "$6540$ cm²": "Multiplica la base por el exponente",
+        "$32\\,700\\,000$ cm²": "Corre la coma un lugar"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P269-A2o",
+        "pagina": 269,
+        "referencia": "Actividad 2, ítem o"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de superficie",
+      "content": "Convierte $18{,}1 dam^{2}$ a $hm^{2}$.",
+      "options": [
+        "$\\dfrac{181}{1000}$ hm²",
+        "$1810$ hm²",
+        "$\\dfrac{181}{200}$ hm²",
+        "$\\dfrac{181}{100}$ hm²"
+      ],
+      "correct_option": "$\\dfrac{181}{1000}$ hm²",
+      "difficulty": 500,
+      "distractores": {
+        "$1810$ hm²": "Multiplica en vez de dividir",
+        "$\\dfrac{181}{100}$ hm²": "Olvida el exponente",
+        "$\\dfrac{181}{200}$ hm²": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P269-A2p",
+        "pagina": 269,
+        "referencia": "Actividad 2, ítem p"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de superficie",
+      "content": "Convierte $3{,}5 hm^{2}$ a km².",
+      "options": [
+        "$\\dfrac{7}{200}$ km²",
+        "$\\dfrac{7}{40}$ km²",
+        "$350$ km²",
+        "$\\dfrac{7}{20}$ km²"
+      ],
+      "correct_option": "$\\dfrac{7}{200}$ km²",
+      "difficulty": 500,
+      "distractores": {
+        "$350$ km²": "Multiplica en vez de dividir",
+        "$\\dfrac{7}{20}$ km²": "Olvida el exponente",
+        "$\\dfrac{7}{40}$ km²": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P269-A2q",
+        "pagina": 269,
+        "referencia": "Actividad 2, ítem q"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de superficie",
+      "content": "Convierte $0{,}09$ cm² a $m^{2}$.",
+      "options": [
+        "$\\dfrac{9}{1000000}$ m²",
+        "$900$ m²",
+        "$\\dfrac{9}{20000}$ m²",
+        "$\\dfrac{9}{10000}$ m²"
+      ],
+      "correct_option": "$\\dfrac{9}{1000000}$ m²",
+      "difficulty": 550,
+      "distractores": {
+        "$900$ m²": "Multiplica en vez de dividir",
+        "$\\dfrac{9}{10000}$ m²": "Olvida el exponente",
+        "$\\dfrac{9}{20000}$ m²": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P269-A2r",
+        "pagina": 269,
+        "referencia": "Actividad 2, ítem r"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Área de un cuadrado a partir de la diagonal",
+      "content": "La diagonal de un cuadrado mide $7{,}07$ cm. Calcula el área usando literalmente esa medida.",
+      "options": [
+        "$\\dfrac{707}{200}$ cm²",
+        "$\\dfrac{20000}{499849}$ cm²",
+        "$\\dfrac{499849}{20000}$ cm²",
+        "$\\dfrac{707}{100}$ cm²"
+      ],
+      "correct_option": "$\\dfrac{499849}{20000}$ cm²",
+      "difficulty": 600,
+      "distractores": {
+        "$\\dfrac{707}{200}$ cm²": "Olvida el exponente",
+        "$\\dfrac{707}{100}$ cm²": "Multiplica la base por el exponente",
+        "$\\dfrac{20000}{499849}$ cm²": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P269-A4a",
+        "pagina": 269,
+        "referencia": "Actividad 4, ítem a"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Área y teorema de Pitágoras",
+      "content": "El área de un triángulo rectángulo es $12$ cm² y uno de los catetos mide $6$ cm. Calcula la longitud de la hipotenusa.",
+      "options": [
+        "$2 \\sqrt{5}$ cm",
+        "$\\sqrt{22}$ cm",
+        "$52$ cm",
+        "$2 \\sqrt{13}$ cm"
+      ],
+      "correct_option": "$2 \\sqrt{13}$ cm",
+      "difficulty": 600,
+      "distractores": {
+        "$52$ cm": "Olvida la raíz",
+        "$2 \\sqrt{5}$ cm": "Cambia el signo de un término",
+        "$\\sqrt{22}$ cm": "Olvida el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P269-A4b",
+        "pagina": 269,
+        "referencia": "Actividad 4, ítem b"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Área y recubrimiento",
+      "content": "Una sala tiene un área de $30 m^{2}$. ¿Cuántas baldosas cuadradas de $25$ cm de lado se necesitan como mínimo para embaldosarla, sin considerar desperdicio?",
+      "options": [
+        "$4800$ baldosas",
+        "$60$ baldosas",
+        "$480$ baldosas",
+        "$120$ baldosas"
+      ],
+      "correct_option": "$480$ baldosas",
+      "difficulty": 550,
+      "distractores": {
+        "$120$ baldosas": "Olvida el exponente",
+        "$60$ baldosas": "Multiplica la base por el exponente",
+        "$4800$ baldosas": "Corre la coma un lugar"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P269-A5",
+        "pagina": 269,
+        "referencia": "Actividad 5"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Fracciones de un área",
+      "content": "Un terreno tiene $1 hm^{2}$. Se destinan dos quintas partes a un jardín y el resto a parcelas de cultivo de $400 m^{2}$. ¿Cuántas parcelas se pueden formar?",
+      "options": [
+        "$35$ parcelas",
+        "$15$ parcelas",
+        "$16$ parcelas",
+        "$150$ parcelas"
+      ],
+      "correct_option": "$15$ parcelas",
+      "difficulty": 550,
+      "distractores": {
+        "$35$ parcelas": "Cambia el signo de un término",
+        "$150$ parcelas": "Corre la coma un lugar",
+        "$16$ parcelas": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P269-A6",
+        "pagina": 269,
+        "referencia": "Actividad 6"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Área de un romboide",
+      "content": "En el mismo jardín, calcula el área del romboide sin redondear las dos proyecciones que componen la base.",
+      "options": [
+        "$38 \\sqrt{237} + 81928$ m²",
+        "$38 \\sqrt{237} + 76 \\sqrt{881}$ m²",
+        "$38 \\sqrt{237} + 532 \\sqrt{11}$ m²",
+        "$38 \\sqrt{237} + 76 \\sqrt{1261}$ m²"
+      ],
+      "correct_option": "$38 \\sqrt{237} + 532 \\sqrt{11}$ m²",
+      "difficulty": 750,
+      "distractores": {
+        "$38 \\sqrt{237} + 81928$ m²": "Olvida la raíz",
+        "$38 \\sqrt{237} + 76 \\sqrt{881}$ m²": "Multiplica la base por el exponente",
+        "$38 \\sqrt{237} + 76 \\sqrt{1261}$ m²": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P269-A7-area",
+        "pagina": 269,
+        "referencia": "Actividad 7: área"
+      },
+      "revisar": [
+        "La extracción corrigió un error del libro: confirma la respuesta.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Aplicación de ángulos en paralelas",
+      "content": "En la situación del tiro libre, l∥m, $m∠FDB=75°$, $m∠FBD=50°$, $m∠ADF=20°$ y $m∠BAF=40°$. Halla el ángulo de visión de la portería desde A, es decir, m∠DAB.",
+      "options": [
+        "$85$ grados",
+        "$45$ grados",
+        "$235$ grados",
+        "$195$ grados"
+      ],
+      "correct_option": "$45$ grados",
+      "difficulty": 700,
+      "distractores": {
+        "$235$ grados": "Cambia el signo de un término",
+        "$195$ grados": "Cambia el signo de un término",
+        "$85$ grados": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P244-A4-A",
+        "pagina": 244,
+        "referencia": "Actividad 4, apertura desde A"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Aplicación de ángulos en paralelas",
+      "content": "En la situación del tiro libre, $m∠FDB=75°$ y $m∠FBD=50°$. Halla el ángulo de visión de la portería desde F, es decir, m∠DFB.",
+      "options": [
+        "$155$ grados",
+        "$205$ grados",
+        "$550$ grados",
+        "$55$ grados"
+      ],
+      "correct_option": "$55$ grados",
+      "difficulty": 650,
+      "distractores": {
+        "$205$ grados": "Cambia el signo de un término",
+        "$155$ grados": "Cambia el signo de un término",
+        "$550$ grados": "Corre la coma un lugar"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P244-A4-F",
+        "pagina": 244,
+        "referencia": "Actividad 4, apertura desde F"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de longitud",
+      "content": "Convierte $290$ m a cm.",
+      "options": [
+        "$290\\,000$ cm",
+        "$2900$ cm",
+        "$29\\,001$ cm",
+        "$29\\,000$ cm"
+      ],
+      "correct_option": "$29\\,000$ cm",
+      "difficulty": 400,
+      "distractores": {
+        "$290\\,000$ cm": "Corre la coma un lugar",
+        "$2900$ cm": "Corre la coma un lugar",
+        "$29\\,001$ cm": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P271-A12a",
+        "pagina": 271,
+        "referencia": "Actividad 12, ítem a"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de longitud",
+      "content": "Convierte $45{,}56$ km a m.",
+      "options": [
+        "$45\\,561$ m",
+        "$45\\,560$ m",
+        "$4556$ m",
+        "$455\\,600$ m"
+      ],
+      "correct_option": "$45\\,560$ m",
+      "difficulty": 450,
+      "distractores": {
+        "$455\\,600$ m": "Corre la coma un lugar",
+        "$4556$ m": "Corre la coma un lugar",
+        "$45\\,561$ m": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P271-A12b",
+        "pagina": 271,
+        "referencia": "Actividad 12, ítem b"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de longitud",
+      "content": "Convierte $1.800$ mm a dam.",
+      "options": [
+        "$\\dfrac{9}{500}$ dam",
+        "$\\dfrac{50}{9}$ dam",
+        "$\\dfrac{9}{5}$ dam",
+        "$\\dfrac{9}{50}$ dam"
+      ],
+      "correct_option": "$\\dfrac{9}{50}$ dam",
+      "difficulty": 500,
+      "distractores": {
+        "$\\dfrac{50}{9}$ dam": "Invierte la fracción",
+        "$\\dfrac{9}{5}$ dam": "Corre la coma un lugar",
+        "$\\dfrac{9}{500}$ dam": "Corre la coma un lugar"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P271-A12c",
+        "pagina": 271,
+        "referencia": "Actividad 12, ítem c"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de longitud",
+      "content": "Convierte $600{,}8$ m a km.",
+      "options": [
+        "$\\dfrac{751}{12500}$ km",
+        "$\\dfrac{751}{1250}$ km",
+        "$\\dfrac{1250}{751}$ km",
+        "$\\dfrac{751}{125}$ km"
+      ],
+      "correct_option": "$\\dfrac{751}{1250}$ km",
+      "difficulty": 450,
+      "distractores": {
+        "$\\dfrac{1250}{751}$ km": "Invierte la fracción",
+        "$\\dfrac{751}{125}$ km": "Corre la coma un lugar",
+        "$\\dfrac{751}{12500}$ km": "Corre la coma un lugar"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P271-A12d",
+        "pagina": 271,
+        "referencia": "Actividad 12, ítem d"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de longitud",
+      "content": "Convierte $89{,}72$ hm a cm.",
+      "options": [
+        "$8\\,972\\,000$ cm",
+        "$897\\,200$ cm",
+        "$89\\,720$ cm",
+        "$897\\,201$ cm"
+      ],
+      "correct_option": "$897\\,200$ cm",
+      "difficulty": 500,
+      "distractores": {
+        "$8\\,972\\,000$ cm": "Corre la coma un lugar",
+        "$89\\,720$ cm": "Corre la coma un lugar",
+        "$897\\,201$ cm": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P271-A12e",
+        "pagina": 271,
+        "referencia": "Actividad 12, ítem e"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de longitud",
+      "content": "Convierte $543{,}98$ dm a hm.",
+      "options": [
+        "$\\dfrac{27199}{500000}$ hm",
+        "$\\dfrac{27199}{50000}$ hm",
+        "$\\dfrac{50000}{27199}$ hm",
+        "$\\dfrac{27199}{5000}$ hm"
+      ],
+      "correct_option": "$\\dfrac{27199}{50000}$ hm",
+      "difficulty": 500,
+      "distractores": {
+        "$\\dfrac{50000}{27199}$ hm": "Invierte la fracción",
+        "$\\dfrac{27199}{5000}$ hm": "Corre la coma un lugar",
+        "$\\dfrac{27199}{500000}$ hm": "Corre la coma un lugar"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P271-A12f",
+        "pagina": 271,
+        "referencia": "Actividad 12, ítem f"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Aplicaciones de longitud",
+      "content": "¿Cuál es el perímetro, en metros, de un terreno rectangular de $0{,}12$ dam de largo y $600$ cm de ancho?",
+      "options": [
+        "$\\dfrac{5}{72}$ m",
+        "$\\dfrac{48}{5}$ m",
+        "$\\dfrac{612}{55}$ m",
+        "$\\dfrac{72}{5}$ m"
+      ],
+      "correct_option": "$\\dfrac{72}{5}$ m",
+      "difficulty": 550,
+      "distractores": {
+        "$\\dfrac{612}{55}$ m": "Suma numeradores y denominadores",
+        "$\\dfrac{48}{5}$ m": "Cambia el signo de un término",
+        "$\\dfrac{5}{72}$ m": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P271-A13a",
+        "pagina": 271,
+        "referencia": "Actividad 13, ítem a"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Aplicaciones de longitud",
+      "content": "¿Cuántos trozos completos de alambre de $12{,}75$ cm pueden cortarse de un rollo de $17{,}25$ m?",
+      "options": [
+        "$136$ trozos",
+        "$1350$ trozos",
+        "$135$ trozos",
+        "$134$ trozos"
+      ],
+      "correct_option": "$135$ trozos",
+      "difficulty": 600,
+      "distractores": {
+        "$1350$ trozos": "Corre la coma un lugar",
+        "$136$ trozos": "Se equivoca por uno en la cuenta",
+        "$134$ trozos": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P271-A13b",
+        "pagina": 271,
+        "referencia": "Actividad 13, ítem b"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de área",
+      "content": "Convierte $72{,}5 m^{2}$ a $dm^{2}$.",
+      "options": [
+        "$725$ dm²",
+        "$72\\,500$ dm²",
+        "$1450$ dm²",
+        "$7250$ dm²"
+      ],
+      "correct_option": "$7250$ dm²",
+      "difficulty": 450,
+      "distractores": {
+        "$725$ dm²": "Olvida el exponente",
+        "$1450$ dm²": "Multiplica la base por el exponente",
+        "$72\\,500$ dm²": "Corre la coma un lugar"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P271-A14a",
+        "pagina": 271,
+        "referencia": "Actividad 14, ítem a"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de área",
+      "content": "Convierte $19{,}6$ cm² a $hm^{2}$.",
+      "options": [
+        "$\\dfrac{49}{50000}$ hm²",
+        "$\\dfrac{49}{250000000}$ hm²",
+        "$1\\,960\\,000\\,000$ hm²",
+        "$\\dfrac{49}{25000}$ hm²"
+      ],
+      "correct_option": "$\\dfrac{49}{250000000}$ hm²",
+      "difficulty": 550,
+      "distractores": {
+        "$1\\,960\\,000\\,000$ hm²": "Multiplica en vez de dividir",
+        "$\\dfrac{49}{25000}$ hm²": "Olvida el exponente",
+        "$\\dfrac{49}{50000}$ hm²": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P271-A14b",
+        "pagina": 271,
+        "referencia": "Actividad 14, ítem b"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de área",
+      "content": "Convierte $60{,}9$ mm² a cm².",
+      "options": [
+        "$6090$ cm²",
+        "$\\dfrac{609}{200}$ cm²",
+        "$\\dfrac{609}{100}$ cm²",
+        "$\\dfrac{609}{1000}$ cm²"
+      ],
+      "correct_option": "$\\dfrac{609}{1000}$ cm²",
+      "difficulty": 500,
+      "distractores": {
+        "$6090$ cm²": "Multiplica en vez de dividir",
+        "$\\dfrac{609}{100}$ cm²": "Olvida el exponente",
+        "$\\dfrac{609}{200}$ cm²": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P271-A14c",
+        "pagina": 271,
+        "referencia": "Actividad 14, ítem c"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de área",
+      "content": "Convierte $0{,}45$ km² a $m^{2}$.",
+      "options": [
+        "$4\\,500\\,000$ m²",
+        "$900$ m²",
+        "$450\\,000$ m²",
+        "$450$ m²"
+      ],
+      "correct_option": "$450\\,000$ m²",
+      "difficulty": 500,
+      "distractores": {
+        "$450$ m²": "Olvida el exponente",
+        "$900$ m²": "Multiplica la base por el exponente",
+        "$4\\,500\\,000$ m²": "Corre la coma un lugar"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P271-A14d",
+        "pagina": 271,
+        "referencia": "Actividad 14, ítem d"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de área",
+      "content": "Convierte $400 hm^{2}$ a km².",
+      "options": [
+        "$20$ km²",
+        "$4$ km²",
+        "$40$ km²",
+        "$40\\,000$ km²"
+      ],
+      "correct_option": "$4$ km²",
+      "difficulty": 450,
+      "distractores": {
+        "$40\\,000$ km²": "Multiplica en vez de dividir",
+        "$40$ km²": "Olvida el exponente",
+        "$20$ km²": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P271-A14e",
+        "pagina": 271,
+        "referencia": "Actividad 14, ítem e"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de área",
+      "content": "Convierte $2{,}85 dam^{2}$ a mm².",
+      "options": [
+        "$28\\,500$ mm²",
+        "$57\\,000$ mm²",
+        "$2\\,850\\,000\\,000$ mm²",
+        "$285\\,000\\,000$ mm²"
+      ],
+      "correct_option": "$285\\,000\\,000$ mm²",
+      "difficulty": 550,
+      "distractores": {
+        "$28\\,500$ mm²": "Olvida el exponente",
+        "$57\\,000$ mm²": "Multiplica la base por el exponente",
+        "$2\\,850\\,000\\,000$ mm²": "Corre la coma un lugar"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P271-A14f",
+        "pagina": 271,
+        "referencia": "Actividad 14, ítem f"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Aplicaciones de área",
+      "content": "Una piscina cuadrada de $14$ m de lado está rodeada por un andén uniforme de $2$ m de ancho. ¿Cuál es el área del andén?",
+      "options": [
+        "$520$ m²",
+        "$296$ m²",
+        "$310$ m²",
+        "$128$ m²"
+      ],
+      "correct_option": "$128$ m²",
+      "difficulty": 600,
+      "distractores": {
+        "$520$ m²": "Cambia el signo de un término",
+        "$310$ m²": "Olvida el exponente",
+        "$296$ m²": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P271-A15a",
+        "pagina": 271,
+        "referencia": "Actividad 15, ítem a"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Aplicaciones de área",
+      "content": "¿Qué superficie se puede cubrir con $52$ baldosas cuadradas de $20$ cm de lado?",
+      "options": [
+        "$20\\,800$ cm²",
+        "$1040$ cm²",
+        "$208\\,000$ cm²",
+        "$2080$ cm²"
+      ],
+      "correct_option": "$20\\,800$ cm²",
+      "difficulty": 500,
+      "distractores": {
+        "$1040$ cm²": "Olvida el exponente",
+        "$2080$ cm²": "Multiplica la base por el exponente",
+        "$208\\,000$ cm²": "Corre la coma un lugar"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P271-A15b",
+        "pagina": 271,
+        "referencia": "Actividad 15, ítem b"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Problemas algebraicos con Pitágoras",
+      "content": "En un triángulo rectángulo, la diferencia entre los catetos es $4$ cm y la hipotenusa mide $20$ cm. Halla el cateto menor.",
+      "options": [
+        "$120$ cm",
+        "$16$ cm",
+        "$12$ cm",
+        "$390$ cm"
+      ],
+      "correct_option": "$12$ cm",
+      "difficulty": 700,
+      "distractores": {
+        "$390$ cm": "Olvida la raíz",
+        "$16$ cm": "Cambia el signo de un término",
+        "$120$ cm": "Corre la coma un lugar"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P250-A6b-menor",
+        "pagina": 250,
+        "referencia": "Actividad 6, ítem b, cateto menor"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Problemas algebraicos con Pitágoras",
+      "content": "En un triángulo rectángulo, la diferencia entre los catetos es $4$ cm y la hipotenusa mide $20$ cm. Halla el cateto mayor.",
+      "options": [
+        "$16$ cm",
+        "$160$ cm",
+        "$17$ cm",
+        "$8$ cm"
+      ],
+      "correct_option": "$16$ cm",
+      "difficulty": 650,
+      "distractores": {
+        "$8$ cm": "Cambia el signo de un término",
+        "$160$ cm": "Corre la coma un lugar",
+        "$17$ cm": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P250-A6b-mayor",
+        "pagina": 250,
+        "referencia": "Actividad 6, ítem b, cateto mayor"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Problemas algebraicos con Pitágoras",
+      "content": "En un triángulo rectángulo, un cateto mide $0{,}2$ cm menos que la hipotenusa y el otro cateto mide $1{,}4$ cm. Halla la hipotenusa.",
+      "options": [
+        "$5$ cm",
+        "$4$ cm",
+        "$50$ cm",
+        "$6$ cm"
+      ],
+      "correct_option": "$5$ cm",
+      "difficulty": 750,
+      "distractores": {
+        "$50$ cm": "Corre la coma un lugar",
+        "$6$ cm": "Se equivoca por uno en la cuenta",
+        "$4$ cm": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P250-A6c-hipotenusa",
+        "pagina": 250,
+        "referencia": "Actividad 6, ítem c, hipotenusa"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Problemas algebraicos con Pitágoras",
+      "content": "En un triángulo rectángulo, un cateto mide $0{,}2$ cm menos que la hipotenusa y el otro cateto mide $1{,}4$ cm. Halla el cateto desconocido.",
+      "options": [
+        "$\\dfrac{24}{5}$ cm",
+        "$\\dfrac{26}{5}$ cm",
+        "$\\dfrac{5}{24}$ cm",
+        "$48$ cm"
+      ],
+      "correct_option": "$\\dfrac{24}{5}$ cm",
+      "difficulty": 700,
+      "distractores": {
+        "$\\dfrac{26}{5}$ cm": "Cambia el signo de un término",
+        "$\\dfrac{5}{24}$ cm": "Invierte la fracción",
+        "$48$ cm": "Corre la coma un lugar"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P250-A6c-cateto",
+        "pagina": 250,
+        "referencia": "Actividad 6, ítem c, cateto faltante"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Diagonal de una pantalla",
+      "content": "Una pantalla rectangular mide $14{,}2$ cm de alto y $15{,}4$ cm de ancho. Halla la longitud de su diagonal.",
+      "options": [
+        "$\\frac{\\sqrt{10970}}{5}$ cm",
+        "$\\frac{2 \\sqrt{1571}}{5}$ cm",
+        "$\\frac{\\sqrt{6639}}{5}$ cm",
+        "$\\dfrac{2194}{5}$ cm"
+      ],
+      "correct_option": "$\\frac{\\sqrt{10970}}{5}$ cm",
+      "difficulty": 600,
+      "distractores": {
+        "$\\dfrac{2194}{5}$ cm": "Olvida la raíz",
+        "$\\frac{2 \\sqrt{1571}}{5}$ cm": "Olvida el exponente",
+        "$\\frac{\\sqrt{6639}}{5}$ cm": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P250-A7",
+        "pagina": 250,
+        "referencia": "Actividad 7"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Problemas con suma de ángulos de un triángulo",
+      "content": "En un triángulo PQR, Q mide $15°$ más que R y P mide la mitad de Q. Halla m∠P.",
+      "options": [
+        "$24$ grados",
+        "$42$ grados",
+        "$39$ grados",
+        "$45$ grados"
+      ],
+      "correct_option": "$39$ grados",
+      "difficulty": 700,
+      "distractores": {
+        "$42$ grados": "Cambia el signo de un término",
+        "$24$ grados": "Cambia el signo de un término",
+        "$45$ grados": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P247-A6-P",
+        "pagina": 247,
+        "referencia": "Actividad 6, ángulo P"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Problemas con suma de ángulos de un triángulo",
+      "content": "En un triángulo PQR, Q mide $15°$ más que R y P mide la mitad de Q. Halla m∠Q.",
+      "options": [
+        "$78$ grados",
+        "$48$ grados",
+        "$84$ grados",
+        "$90$ grados"
+      ],
+      "correct_option": "$78$ grados",
+      "difficulty": 700,
+      "distractores": {
+        "$48$ grados": "Cambia el signo de un término",
+        "$84$ grados": "Cambia el signo de un término",
+        "$90$ grados": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P247-A6-Q",
+        "pagina": 247,
+        "referencia": "Actividad 6, ángulo Q"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Problemas con suma de ángulos de un triángulo",
+      "content": "En un triángulo PQR, Q mide $15°$ más que R y P mide la mitad de Q. Halla m∠R.",
+      "options": [
+        "$63$ grados",
+        "$75$ grados",
+        "$69$ grados",
+        "$630$ grados"
+      ],
+      "correct_option": "$63$ grados",
+      "difficulty": 700,
+      "distractores": {
+        "$69$ grados": "Cambia el signo de un término",
+        "$75$ grados": "Cambia el signo de un término",
+        "$630$ grados": "Corre la coma un lugar"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P247-A6-R",
+        "pagina": 247,
+        "referencia": "Actividad 6, ángulo R"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Ángulos expresados algebraicamente",
+      "content": "Los ángulos de un triángulo se expresan como $2x+15$, $x+20$ y $3x+25$ grados. Halla la medida del ángulo $2x+15$.",
+      "options": [
+        "$25$ grados",
+        "$550$ grados",
+        "$95$ grados",
+        "$55$ grados"
+      ],
+      "correct_option": "$55$ grados",
+      "difficulty": 650,
+      "distractores": {
+        "$95$ grados": "Cambia el signo de un término",
+        "$25$ grados": "Cambia el signo de un término",
+        "$550$ grados": "Corre la coma un lugar"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P247-A7a",
+        "pagina": 247,
+        "referencia": "Actividad 7, expresión 2x+15"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Ángulos expresados algebraicamente",
+      "content": "Los ángulos de un triángulo se expresan como $2x+15$, $x+20$ y $3x+25$ grados. Halla la medida del ángulo $x+20$.",
+      "options": [
+        "$4$ grados",
+        "$400$ grados",
+        "$60$ grados",
+        "$40$ grados"
+      ],
+      "correct_option": "$40$ grados",
+      "difficulty": 650,
+      "distractores": {
+        "$60$ grados": "Cambia el signo de un término",
+        "$400$ grados": "Corre la coma un lugar",
+        "$4$ grados": "Corre la coma un lugar"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P247-A7b",
+        "pagina": 247,
+        "referencia": "Actividad 7, expresión x+20"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Ángulos expresados algebraicamente",
+      "content": "Los ángulos de un triángulo se expresan como $2x+15$, $x+20$ y $3x+25$ grados. Halla la medida del ángulo $3x+25$.",
+      "options": [
+        "$35$ grados",
+        "$850$ grados",
+        "$145$ grados",
+        "$85$ grados"
+      ],
+      "correct_option": "$85$ grados",
+      "difficulty": 650,
+      "distractores": {
+        "$145$ grados": "Cambia el signo de un término",
+        "$35$ grados": "Cambia el signo de un término",
+        "$850$ grados": "Corre la coma un lugar"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U9-P247-A7c",
+        "pagina": 247,
+        "referencia": "Actividad 7, expresión 3x+25"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    }
+  ]
+}
