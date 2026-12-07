@@ -1,0 +1,1159 @@
+{
+  "aviso": "Borradores generados por scripts/draft_olympiad_items.py a partir de un libro de texto. Ninguno se importa mientras lleve \"borrador\": revisa enunciado, respuesta, distractores, tema y dificultad, cambia los datos si la pregunta debe ser inédita, y borra esa línea.",
+  "items": [
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Conteo de caminos",
+      "content": "En el arreglo triangular A; B,C; D,E,F; G,H,I,J, ¿cuántos caminos hay desde A hasta H si en cada paso se baja a una de las dos letras adyacentes?",
+      "options": [
+        "$-3$",
+        "$3$",
+        "$2$",
+        "$4$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 600,
+      "distractores": {
+        "$4$": "Se equivoca por uno en la cuenta",
+        "$2$": "Se equivoca por uno en la cuenta",
+        "$-3$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P275-R1b",
+        "pagina": 275,
+        "referencia": "Prepárate para razonar, ítem b"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Probabilidad clásica",
+      "content": "Si los siete movimientos posibles se consideran igualmente probables y exactamente dos permiten dar jaque mate, ¿cuál es la probabilidad de no poder dar jaque mate?",
+      "options": [
+        "$\\dfrac{9}{7}$",
+        "$-\\dfrac{9}{7}$",
+        "$\\dfrac{5}{7}$",
+        "$\\dfrac{7}{5}$"
+      ],
+      "correct_option": "$\\dfrac{5}{7}$",
+      "difficulty": 550,
+      "distractores": {
+        "$-\\dfrac{9}{7}$": "Cambia el signo de un término",
+        "$\\dfrac{9}{7}$": "Cambia el signo de un término",
+        "$\\dfrac{7}{5}$": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P275-P1b",
+        "pagina": 275,
+        "referencia": "Para responder, primera pregunta, no dar jaque mate"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Y esto que aprendí, ¿para qué me sirve? · Probabilidad en la lotería en línea",
+      "content": "Lectura «Probabilidad en la lotería en línea». Baloto consiste en acertar en cualquier orden $6$, $5$, $4$ o $3$ números de una matriz del $1$ al $45$. ¿Cuántos elementos tiene el espacio muestral del evento «ganar el premio mayor del Baloto», es decir acertar $6$ números de los $45$ posibles?",
+      "options": [
+        "$8\\,145\\,061$",
+        "$8\\,145\\,060$",
+        "$8\\,145\\,059$",
+        "$-8\\,145\\,060$"
+      ],
+      "correct_option": "$8\\,145\\,060$",
+      "difficulty": 700,
+      "distractores": {
+        "$8\\,145\\,061$": "Se equivoca por uno en la cuenta",
+        "$8\\,145\\,059$": "Se equivoca por uno en la cuenta",
+        "$-8\\,145\\,060$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P301-A2",
+        "pagina": 301,
+        "referencia": "Recupera información, actividad 2"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Asignación de posiciones",
+      "content": "Un equipo de baloncesto está conformado por $12$ estudiantes. ¿De cuántas maneras se pueden asignar las $5$ posiciones de juego?",
+      "options": [
+        "$-95\\,040$",
+        "$95\\,041$",
+        "$95\\,040$",
+        "$95\\,039$"
+      ],
+      "correct_option": "$95\\,040$",
+      "difficulty": 650,
+      "distractores": {
+        "$95\\,041$": "Se equivoca por uno en la cuenta",
+        "$95\\,039$": "Se equivoca por uno en la cuenta",
+        "$-95\\,040$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P294-A3a",
+        "pagina": 294,
+        "referencia": "Actividad 3, ítem a"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Permutaciones con posición fija",
+      "content": "¿De cuántas maneras se pueden asignar las $5$ posiciones del equipo de $12$ estudiantes si una posición determinada solo puede ser ocupada por Jaime Palacios?",
+      "options": [
+        "$7919$",
+        "$-7920$",
+        "$7921$",
+        "$7920$"
+      ],
+      "correct_option": "$7920$",
+      "difficulty": 700,
+      "distractores": {
+        "$7921$": "Se equivoca por uno en la cuenta",
+        "$7919$": "Se equivoca por uno en la cuenta",
+        "$-7920$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P294-A3b",
+        "pagina": 294,
+        "referencia": "Actividad 3, ítem b"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Permutaciones con participantes obligatorios",
+      "content": "¿De cuántas maneras pueden ocuparse las $5$ posiciones si Jaime Palacios debe estar en una de ellas y Santiago Pérez en otra?",
+      "options": [
+        "$14\\,400$",
+        "$14\\,401$",
+        "$-14\\,400$",
+        "$14\\,399$"
+      ],
+      "correct_option": "$14\\,400$",
+      "difficulty": 750,
+      "distractores": {
+        "$14\\,401$": "Se equivoca por uno en la cuenta",
+        "$14\\,399$": "Se equivoca por uno en la cuenta",
+        "$-14\\,400$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P294-A3c",
+        "pagina": 294,
+        "referencia": "Actividad 3, ítem c"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Permutaciones completas",
+      "content": "En una carrera de Fórmula $1$ participan $8$ autos. ¿De cuántas maneras diferentes pueden asignarse las $8$ posiciones de salida?",
+      "options": [
+        "$40\\,320$",
+        "$-40\\,320$",
+        "$40\\,319$",
+        "$40\\,321$"
+      ],
+      "correct_option": "$40\\,320$",
+      "difficulty": 550,
+      "distractores": {
+        "$40\\,321$": "Se equivoca por uno en la cuenta",
+        "$40\\,319$": "Se equivoca por uno en la cuenta",
+        "$-40\\,320$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P294-A4a",
+        "pagina": 294,
+        "referencia": "Actividad 4, ítem a"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Permutaciones parciales",
+      "content": "¿De cuántas maneras diferentes pueden asignarse los primeros tres premios entre los $8$ autos de la carrera?",
+      "options": [
+        "$-336$",
+        "$336$",
+        "$337$",
+        "$335$"
+      ],
+      "correct_option": "$336$",
+      "difficulty": 550,
+      "distractores": {
+        "$337$": "Se equivoca por uno en la cuenta",
+        "$335$": "Se equivoca por uno en la cuenta",
+        "$-336$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P294-A4b",
+        "pagina": 294,
+        "referencia": "Actividad 4, ítem b"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Ordenación de objetos",
+      "content": "Una persona tiene $8$ libros diferentes de física y $4$ libros diferentes de matemáticas. ¿De cuántas maneras puede acomodar solo los libros de física?",
+      "options": [
+        "$40\\,321$",
+        "$40\\,320$",
+        "$-40\\,320$",
+        "$40\\,319$"
+      ],
+      "correct_option": "$40\\,320$",
+      "difficulty": 500,
+      "distractores": {
+        "$40\\,321$": "Se equivoca por uno en la cuenta",
+        "$40\\,319$": "Se equivoca por uno en la cuenta",
+        "$-40\\,320$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P294-A5a",
+        "pagina": 294,
+        "referencia": "Actividad 5, ítem a"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Ordenación de objetos",
+      "content": "¿De cuántas maneras puede acomodar a la vez los $8$ libros diferentes de física y los $4$ libros diferentes de matemáticas?",
+      "options": [
+        "$479\\,001\\,601$",
+        "$479\\,001\\,599$",
+        "$479\\,001\\,600$",
+        "$-479\\,001\\,600$"
+      ],
+      "correct_option": "$479\\,001\\,600$",
+      "difficulty": 600,
+      "distractores": {
+        "$479\\,001\\,601$": "Se equivoca por uno en la cuenta",
+        "$479\\,001\\,599$": "Se equivoca por uno en la cuenta",
+        "$-479\\,001\\,600$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P294-A5b",
+        "pagina": 294,
+        "referencia": "Actividad 5, ítem b"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Permutaciones con restricciones",
+      "content": "En una presentación musical se sientan $5$ hombres y $4$ mujeres en una fila. ¿De cuántas formas pueden acomodarse si pueden sentarse en cualquier lugar?",
+      "options": [
+        "$362\\,879$",
+        "$-362\\,880$",
+        "$362\\,880$",
+        "$362\\,881$"
+      ],
+      "correct_option": "$362\\,880$",
+      "difficulty": 550,
+      "distractores": {
+        "$362\\,881$": "Se equivoca por uno en la cuenta",
+        "$362\\,879$": "Se equivoca por uno en la cuenta",
+        "$-362\\,880$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P294-A6a",
+        "pagina": 294,
+        "referencia": "Actividad 6, ítem a"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Permutaciones por bloques",
+      "content": "¿De cuántas formas pueden acomodarse los $5$ hombres y las $4$ mujeres si las mujeres deben quedar juntas entre sí y los hombres juntos entre sí?",
+      "options": [
+        "$5761$",
+        "$-5760$",
+        "$5760$",
+        "$5759$"
+      ],
+      "correct_option": "$5760$",
+      "difficulty": 700,
+      "distractores": {
+        "$5761$": "Se equivoca por uno en la cuenta",
+        "$5759$": "Se equivoca por uno en la cuenta",
+        "$-5760$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P294-A6b",
+        "pagina": 294,
+        "referencia": "Actividad 6, ítem b"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Permutaciones con posiciones reservadas",
+      "content": "¿De cuántas formas pueden acomodarse si los $5$ hombres deben ocupar los sitios impares de la fila?",
+      "options": [
+        "$-2880$",
+        "$2880$",
+        "$2879$",
+        "$2881$"
+      ],
+      "correct_option": "$2880$",
+      "difficulty": 650,
+      "distractores": {
+        "$2881$": "Se equivoca por uno en la cuenta",
+        "$2879$": "Se equivoca por uno en la cuenta",
+        "$-2880$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P294-A6c",
+        "pagina": 294,
+        "referencia": "Actividad 6, ítem c"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Combinaciones",
+      "content": "Un gerente tiene cinco celulares para la venta y escoge al azar dos para inspeccionarlos. ¿De cuántas formas puede escogerlos?",
+      "options": [
+        "$10$",
+        "$-10$",
+        "$11$",
+        "$9$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 500,
+      "distractores": {
+        "$11$": "Se equivoca por uno en la cuenta",
+        "$9$": "Se equivoca por uno en la cuenta",
+        "$-10$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P294-A7",
+        "pagina": 294,
+        "referencia": "Actividad 7"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Combinaciones",
+      "content": "Cinco estudiantes son postulados para representar al colegio en un foro y deben elegirse tres. ¿De cuántas formas es posible elegirlos?",
+      "options": [
+        "$10$",
+        "$-10$",
+        "$11$",
+        "$9$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 500,
+      "distractores": {
+        "$11$": "Se equivoca por uno en la cuenta",
+        "$9$": "Se equivoca por uno en la cuenta",
+        "$-10$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P294-A8a",
+        "pagina": 294,
+        "referencia": "Actividad 8, ítem a"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Combinaciones",
+      "content": "Si el colegio obtiene un cupo adicional y debe escoger cuatro representantes entre los cinco postulados, ¿de cuántas formas puede hacerlo?",
+      "options": [
+        "$-5$",
+        "$5$",
+        "$6$",
+        "$4$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 500,
+      "distractores": {
+        "$6$": "Se equivoca por uno en la cuenta",
+        "$4$": "Se equivoca por uno en la cuenta",
+        "$-5$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P294-A8b",
+        "pagina": 294,
+        "referencia": "Actividad 8, ítem b"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Combinaciones",
+      "content": "Un examen tiene $10$ preguntas y un estudiante debe contestar $7$. ¿De cuántas maneras puede elegirlas?",
+      "options": [
+        "$119$",
+        "$-120$",
+        "$120$",
+        "$121$"
+      ],
+      "correct_option": "$120$",
+      "difficulty": 550,
+      "distractores": {
+        "$121$": "Se equivoca por uno en la cuenta",
+        "$119$": "Se equivoca por uno en la cuenta",
+        "$-120$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P294-A10a",
+        "pagina": 294,
+        "referencia": "Actividad 10, ítem a"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Combinaciones con elementos obligatorios",
+      "content": "Si las primeras cuatro preguntas del examen son obligatorias y debe contestar siete en total, ¿de cuántas formas puede elegir las preguntas?",
+      "options": [
+        "$19$",
+        "$-20$",
+        "$20$",
+        "$21$"
+      ],
+      "correct_option": "$20$",
+      "difficulty": 600,
+      "distractores": {
+        "$21$": "Se equivoca por uno en la cuenta",
+        "$19$": "Se equivoca por uno en la cuenta",
+        "$-20$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P294-A10b",
+        "pagina": 294,
+        "referencia": "Actividad 10, ítem b"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Combinaciones",
+      "content": "¿De cuántas maneras se pueden sacar tres balotas enumeradas, en cualquier orden, de una bolsa que contiene cinco balotas?",
+      "options": [
+        "$9$",
+        "$-10$",
+        "$11$",
+        "$10$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 500,
+      "distractores": {
+        "$11$": "Se equivoca por uno en la cuenta",
+        "$9$": "Se equivoca por uno en la cuenta",
+        "$-10$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P294-A12",
+        "pagina": 294,
+        "referencia": "Actividad 12"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Distribución en grupos de capacidad fija",
+      "content": "¿De cuántas formas diferentes pueden alojarse nueve estudiantes en tres habitaciones triples distintas?",
+      "options": [
+        "$1681$",
+        "$1679$",
+        "$-1680$",
+        "$1680$"
+      ],
+      "correct_option": "$1680$",
+      "difficulty": 750,
+      "distractores": {
+        "$1681$": "Se equivoca por uno en la cuenta",
+        "$1679$": "Se equivoca por uno en la cuenta",
+        "$-1680$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P294-A13",
+        "pagina": 294,
+        "referencia": "Actividad 13"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Frecuencias cualitativas",
+      "content": "Una encuesta sobre preferencia musical obtuvo: salsa $14$ estudiantes, pop $7$, reguetón $13$ y vallenato $6$. ¿A cuántos estudiantes se encuestó?",
+      "options": [
+        "$40$",
+        "$14$",
+        "$12$",
+        "$26$"
+      ],
+      "correct_option": "$40$",
+      "difficulty": 400,
+      "distractores": {
+        "$12$": "Cambia el signo de un término",
+        "$14$": "Cambia el signo de un término",
+        "$26$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P298-A3a",
+        "pagina": 298,
+        "referencia": "Actividad 3, ítem a"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Principio de multiplicación",
+      "content": "Una lotería emite billetes para cada sorteo. Cada billete tiene un número formado por cuatro dígitos para el número principal y otro formado por dos dígitos para la serie. ¿Cuántos billetes emite la lotería?",
+      "options": [
+        "$1\\,000\\,000$",
+        "$1000$",
+        "$4000$",
+        "$100\\,000$"
+      ],
+      "correct_option": "$1\\,000\\,000$",
+      "difficulty": 600,
+      "distractores": {
+        "$1000$": "Olvida el exponente",
+        "$4000$": "Multiplica la base por el exponente",
+        "$100\\,000$": "Olvida el exponente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P299-A8",
+        "pagina": 299,
+        "referencia": "Actividad 8"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Diagrama de árbol",
+      "content": "Fernando desea un helado y le dan a escoger: tamaño grande o pequeño; sabores fresa, mora o coco; salsas piña, naranja o durazno. ¿Cuántas posibilidades le ofrecen en la venta?",
+      "options": [
+        "$-18$",
+        "$18$",
+        "$19$",
+        "$17$"
+      ],
+      "correct_option": "$18$",
+      "difficulty": 500,
+      "distractores": {
+        "$19$": "Se equivoca por uno en la cuenta",
+        "$17$": "Se equivoca por uno en la cuenta",
+        "$-18$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P299-A9a",
+        "pagina": 299,
+        "referencia": "Actividad 9, ítem a"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Diagrama de árbol",
+      "content": "En un restaurante el menú está dado por $3$ platos principales, $2$ platos alternativos, $4$ postres y $2$ bebidas. ¿De cuántas maneras se puede elegir un menú en dicho restaurante?",
+      "options": [
+        "$49$",
+        "$-48$",
+        "$47$",
+        "$48$"
+      ],
+      "correct_option": "$48$",
+      "difficulty": 550,
+      "distractores": {
+        "$49$": "Se equivoca por uno en la cuenta",
+        "$47$": "Se equivoca por uno en la cuenta",
+        "$-48$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P299-A9b",
+        "pagina": 299,
+        "referencia": "Actividad 9, ítem b"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Permutaciones y combinaciones",
+      "content": "¿Cuántos números de $3$ cifras distintas se pueden formar con los números $9$, $8$, $7$, $6$, $5$ y $4$?",
+      "options": [
+        "$119$",
+        "$120$",
+        "$-120$",
+        "$121$"
+      ],
+      "correct_option": "$120$",
+      "difficulty": 650,
+      "distractores": {
+        "$121$": "Se equivoca por uno en la cuenta",
+        "$119$": "Se equivoca por uno en la cuenta",
+        "$-120$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P299-A10a",
+        "pagina": 299,
+        "referencia": "Actividad 10, ítem a"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Permutaciones y combinaciones",
+      "content": "En una carrera de $200$ metros participaron $10$ atletas. ¿De cuántas formas distintas podrán ser premiados los tres primeros lugares con medalla de oro, plata y bronce?",
+      "options": [
+        "$720$",
+        "$721$",
+        "$719$",
+        "$-720$"
+      ],
+      "correct_option": "$720$",
+      "difficulty": 650,
+      "distractores": {
+        "$721$": "Se equivoca por uno en la cuenta",
+        "$719$": "Se equivoca por uno en la cuenta",
+        "$-720$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P299-A10c",
+        "pagina": 299,
+        "referencia": "Actividad 10, ítem c"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Permutaciones y combinaciones",
+      "content": "Un bailarín tiene una secuencia de $10$ pasos para una audición. ¿Cuántas coreografías diferentes puede hacer sin repetir pasos?",
+      "options": [
+        "$3\\,628\\,800$",
+        "$-3\\,628\\,800$",
+        "$3\\,628\\,801$",
+        "$3\\,628\\,799$"
+      ],
+      "correct_option": "$3\\,628\\,800$",
+      "difficulty": 700,
+      "distractores": {
+        "$3\\,628\\,801$": "Se equivoca por uno en la cuenta",
+        "$3\\,628\\,799$": "Se equivoca por uno en la cuenta",
+        "$-3\\,628\\,800$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P299-A10d",
+        "pagina": 299,
+        "referencia": "Actividad 10, ítem d"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Permutaciones y combinaciones",
+      "content": "Se quiere formar un comité de tres personas que se escogerán al azar entre un grupo de seis candidatos. ¿De cuántas formas se puede hacer esta elección?",
+      "options": [
+        "$-20$",
+        "$21$",
+        "$20$",
+        "$19$"
+      ],
+      "correct_option": "$20$",
+      "difficulty": 700,
+      "distractores": {
+        "$21$": "Se equivoca por uno en la cuenta",
+        "$19$": "Se equivoca por uno en la cuenta",
+        "$-20$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P299-A10e",
+        "pagina": 299,
+        "referencia": "Actividad 10, ítem e"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Probabilidad",
+      "content": "Una secretaria tiene que enviar tres cartas con sus sobres correspondientes. Si las guarda al azar en los sobres, ¿cuál es la probabilidad de que, al menos, una de las cartas vaya en el sobre que le corresponde?",
+      "options": [
+        "$\\dfrac{2}{3}$",
+        "$-\\dfrac{4}{3}$",
+        "$\\dfrac{4}{3}$",
+        "$\\dfrac{3}{2}$"
+      ],
+      "correct_option": "$\\dfrac{2}{3}$",
+      "difficulty": 800,
+      "distractores": {
+        "$-\\dfrac{4}{3}$": "Cambia el signo de un término",
+        "$\\dfrac{4}{3}$": "Cambia el signo de un término",
+        "$\\dfrac{3}{2}$": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P299-A11",
+        "pagina": 299,
+        "referencia": "Actividad 11"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Probabilidad",
+      "content": "En un barrio hay $100$ adolescentes; $40$ de los niños y $35$ de las niñas juegan fútbol. El total de niñas en el barrio es de $45$. Si elegimos un adolescente al azar, ¿cuál es la probabilidad de que sea chico?",
+      "options": [
+        "$\\dfrac{11}{20}$",
+        "$-\\dfrac{29}{20}$",
+        "$\\dfrac{29}{20}$",
+        "$\\dfrac{20}{11}$"
+      ],
+      "correct_option": "$\\dfrac{11}{20}$",
+      "difficulty": 500,
+      "distractores": {
+        "$-\\dfrac{29}{20}$": "Cambia el signo de un término",
+        "$\\dfrac{29}{20}$": "Cambia el signo de un término",
+        "$\\dfrac{20}{11}$": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P299-A12a",
+        "pagina": 299,
+        "referencia": "Actividad 12, ítem a"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Probabilidad",
+      "content": "En un barrio hay $100$ adolescentes; $40$ de los niños y $35$ de las niñas juegan fútbol. El total de niñas es $45$. Si sabemos que el adolescente elegido juega fútbol, ¿cuál es la probabilidad de que sea chica?",
+      "options": [
+        "$\\dfrac{7}{15}$",
+        "$2625$",
+        "$7$",
+        "$-7$"
+      ],
+      "correct_option": "$\\dfrac{7}{15}$",
+      "difficulty": 750,
+      "distractores": {
+        "$2625$": "Multiplica en vez de dividir",
+        "$-7$": "Cambia el signo de un término",
+        "$7$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P299-A12b",
+        "pagina": 299,
+        "referencia": "Actividad 12, ítem b"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Probabilidad",
+      "content": "En un barrio hay $100$ adolescentes; $40$ de los niños y $35$ de las niñas juegan fútbol. El total de niñas es $45$. ¿Cuál es la probabilidad de que el adolescente elegido sea un chico que no juegue fútbol?",
+      "options": [
+        "$\\dfrac{21}{20}$",
+        "$\\dfrac{19}{20}$",
+        "$-\\dfrac{37}{20}$",
+        "$\\dfrac{3}{20}$"
+      ],
+      "correct_option": "$\\dfrac{3}{20}$",
+      "difficulty": 650,
+      "distractores": {
+        "$\\dfrac{21}{20}$": "Cambia el signo de un término",
+        "$-\\dfrac{37}{20}$": "Cambia el signo de un término",
+        "$\\dfrac{19}{20}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P299-A12c",
+        "pagina": 299,
+        "referencia": "Actividad 12, ítem c"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Experimentos sucesivos con repetición",
+      "content": "Se lanza un dado cuatro veces consecutivas y se observa el resultado de cada lanzamiento. ¿Puede utilizarse el principio de multiplicación y cuántas secuencias son posibles?",
+      "options": [
+        "$-1296$",
+        "$1295$",
+        "$1297$",
+        "$1296$"
+      ],
+      "correct_option": "$1296$",
+      "difficulty": 550,
+      "distractores": {
+        "$1297$": "Se equivoca por uno en la cuenta",
+        "$1295$": "Se equivoca por uno en la cuenta",
+        "$-1296$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P291-A2c",
+        "pagina": 291,
+        "referencia": "Actividad 2, ítem c"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Selecciones ordenadas sin repetición",
+      "content": "Cuatro equipos —Los duros, Las estrellas, Los mejores y Las águilas— disputan el primer y el segundo lugar. ¿De cuántas maneras diferentes pueden ubicarse en esos lugares?",
+      "options": [
+        "$12$",
+        "$-12$",
+        "$13$",
+        "$11$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 550,
+      "distractores": {
+        "$13$": "Se equivoca por uno en la cuenta",
+        "$11$": "Se equivoca por uno en la cuenta",
+        "$-12$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P291-A2d",
+        "pagina": 291,
+        "referencia": "Actividad 2, ítem d"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Experimentos sucesivos con repetición",
+      "content": "Se lanza una moneda cinco veces y se observan los resultados. ¿Puede utilizarse el principio de multiplicación y cuántas secuencias son posibles?",
+      "options": [
+        "$-32$",
+        "$32$",
+        "$33$",
+        "$31$"
+      ],
+      "correct_option": "$32$",
+      "difficulty": 500,
+      "distractores": {
+        "$33$": "Se equivoca por uno en la cuenta",
+        "$31$": "Se equivoca por uno en la cuenta",
+        "$-32$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P291-A2e",
+        "pagina": 291,
+        "referencia": "Actividad 2, ítem e"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Diagrama de árbol",
+      "content": "Un médico clasifica a sus pacientes por sexo —masculino o femenino— y por tipo de sangre —A, B, AB u O—. ¿De cuántas formas puede clasificarlos?",
+      "options": [
+        "$7$",
+        "$8$",
+        "$-8$",
+        "$9$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 500,
+      "distractores": {
+        "$9$": "Se equivoca por uno en la cuenta",
+        "$7$": "Se equivoca por uno en la cuenta",
+        "$-8$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P291-A3a",
+        "pagina": 291,
+        "referencia": "Actividad 3, ítem a"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Diagrama de árbol",
+      "content": "Para comprar un jugo se puede escoger vaso grande o pequeño; sabor lulo, mango o mora; y vaso rojo, amarillo o blanco. ¿Cuántas posibilidades diferentes se ofrecen?",
+      "options": [
+        "$-18$",
+        "$19$",
+        "$17$",
+        "$18$"
+      ],
+      "correct_option": "$18$",
+      "difficulty": 550,
+      "distractores": {
+        "$19$": "Se equivoca por uno en la cuenta",
+        "$17$": "Se equivoca por uno en la cuenta",
+        "$-18$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P291-A3b",
+        "pagina": 291,
+        "referencia": "Actividad 3, ítem b"
+      },
+      "revisar": [
+        "La extracción corrigió un error del libro: confirma la respuesta.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Diagrama de árbol",
+      "content": "Claudia tiene $2$ blusas, una azul y otra verde, y $3$ faldas, una roja, una negra y otra violeta. ¿De cuántas formas diferentes puede vestirse con estas prendas?",
+      "options": [
+        "$7$",
+        "$6$",
+        "$5$",
+        "$-6$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 450,
+      "distractores": {
+        "$7$": "Se equivoca por uno en la cuenta",
+        "$5$": "Se equivoca por uno en la cuenta",
+        "$-6$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P291-A3c",
+        "pagina": 291,
+        "referencia": "Actividad 3, ítem c"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Ordenaciones sin repetición",
+      "content": "Armando cambia mensualmente la clave de su cuenta. Cada clave utiliza los cuatro dígitos $0$, $1$, $2$ y $3$ sin repetir ninguno. ¿Cuántos meses puede pasar sin repetir una clave?",
+      "options": [
+        "$24$ meses",
+        "$23$ meses",
+        "$25$ meses",
+        "$240$ meses"
+      ],
+      "correct_option": "$24$ meses",
+      "difficulty": 650,
+      "distractores": {
+        "$240$ meses": "Corre la coma un lugar",
+        "$25$ meses": "Se equivoca por uno en la cuenta",
+        "$23$ meses": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U10-P291-A3d",
+        "pagina": 291,
+        "referencia": "Actividad 3, ítem d"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    }
+  ]
+}

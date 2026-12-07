@@ -1,0 +1,931 @@
+{
+  "aviso": "Borradores generados por scripts/draft_olympiad_items.py a partir de un libro de texto. Ninguno se importa mientras lleve \"borrador\": revisa enunciado, respuesta, distractores, tema y dificultad, cambia los datos si la pregunta debe ser inédita, y borra esa línea.",
+  "items": [
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Área de polígonos regulares",
+      "content": "Calcula el área de un pentágono regular de lado $2{,}8$ cm y radio $2{,}4$ cm usando $A=P\\cdot a/2$.",
+      "options": [
+        "$\\frac{7 \\sqrt{193}}{5}$",
+        "$\\frac{7 \\sqrt{95}}{5}$",
+        "$\\frac{7 \\sqrt{11}}{5}$",
+        "$\\dfrac{133}{5}$"
+      ],
+      "correct_option": "$\\frac{7 \\sqrt{95}}{5}$",
+      "difficulty": 450,
+      "distractores": {
+        "$\\dfrac{133}{5}$": "Olvida la raíz",
+        "$\\frac{7 \\sqrt{193}}{5}$": "Cambia el signo de un término",
+        "$\\frac{7 \\sqrt{11}}{5}$": "Olvida el exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U9-P283-A184",
+        "pagina": 283,
+        "referencia": "Actividad 184"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Áreas de circunferencias",
+      "content": "Una circunferencia está circunscrita a un cuadrado de área $36 m^{2}$. Determina el área de la región encerrada por la circunferencia.",
+      "options": [
+        "$18 \\pi$",
+        "$6 \\sqrt{2} \\pi$",
+        "$36 \\pi$",
+        "$3 \\sqrt{2} \\pi$"
+      ],
+      "correct_option": "$18 \\pi$",
+      "difficulty": 400,
+      "distractores": {
+        "$3 \\sqrt{2} \\pi$": "Olvida el exponente",
+        "$6 \\sqrt{2} \\pi$": "Multiplica la base por el exponente",
+        "$36 \\pi$": "Olvida la raíz"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U9-P283-A185",
+        "pagina": 283,
+        "referencia": "Actividad 185"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Área del cuadrado",
+      "content": "La diagonal de un cuadrado mide $5{,}6$ cm. Halla el área del cuadrado.",
+      "options": [
+        "$\\dfrac{25}{392}$",
+        "$\\dfrac{28}{5}$",
+        "$\\dfrac{392}{25}$",
+        "$\\dfrac{14}{5}$"
+      ],
+      "correct_option": "$\\dfrac{392}{25}$",
+      "difficulty": 400,
+      "distractores": {
+        "$\\dfrac{14}{5}$": "Olvida el exponente",
+        "$\\dfrac{28}{5}$": "Multiplica la base por el exponente",
+        "$\\dfrac{25}{392}$": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U9-P283-A186",
+        "pagina": 283,
+        "referencia": "Actividad 186"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Área del triángulo equilátero",
+      "content": "Calcula el lado de un triángulo equilátero cuya área es $36\\sqrt{3}$ cm².",
+      "options": [
+        "$13$",
+        "$12$",
+        "$11$",
+        "$144$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 400,
+      "distractores": {
+        "$144$": "Olvida la raíz",
+        "$13$": "Se equivoca por uno en la cuenta",
+        "$11$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U9-P283-A187",
+        "pagina": 283,
+        "referencia": "Actividad 187"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Ejemplos: conversión de unidades de superficie",
+      "content": "Convierte $4$ km² a metros cuadrados.",
+      "options": [
+        "$4\\,000\\,001$",
+        "$8000$",
+        "$4\\,000\\,000$",
+        "$4000$"
+      ],
+      "correct_option": "$4\\,000\\,000$",
+      "difficulty": 400,
+      "distractores": {
+        "$4000$": "Olvida el exponente",
+        "$8000$": "Multiplica la base por el exponente",
+        "$4\\,000\\,001$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U9-P282-EJ01",
+        "pagina": 282,
+        "referencia": "Ejemplo 1"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 250; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de longitud",
+      "content": "Convierte $3$ km a metros.",
+      "options": [
+        "$3000$",
+        "$90$",
+        "$3001$",
+        "$30$"
+      ],
+      "correct_option": "$3000$",
+      "difficulty": 400,
+      "distractores": {
+        "$30$": "Olvida el exponente",
+        "$90$": "Multiplica la base por el exponente",
+        "$3001$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U9-P281-A160",
+        "pagina": 281,
+        "referencia": "Actividad 160"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 200; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de longitud",
+      "content": "Convierte $6{,}8$ dam a decímetros.",
+      "options": [
+        "$136$",
+        "$68$",
+        "$681$",
+        "$680$"
+      ],
+      "correct_option": "$680$",
+      "difficulty": 400,
+      "distractores": {
+        "$68$": "Olvida el exponente",
+        "$136$": "Multiplica la base por el exponente",
+        "$681$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U9-P281-A161",
+        "pagina": 281,
+        "referencia": "Actividad 161"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 200; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de longitud",
+      "content": "Convierte $789$ cm a decámetros.",
+      "options": [
+        "$\\dfrac{263}{10}$",
+        "$789\\,000$",
+        "$\\dfrac{789}{10}$",
+        "$\\dfrac{789}{1000}$"
+      ],
+      "correct_option": "$\\dfrac{789}{1000}$",
+      "difficulty": 400,
+      "distractores": {
+        "$789\\,000$": "Multiplica en vez de dividir",
+        "$\\dfrac{789}{10}$": "Olvida el exponente",
+        "$\\dfrac{263}{10}$": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U9-P281-A162",
+        "pagina": 281,
+        "referencia": "Actividad 162"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 250; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de longitud",
+      "content": "Convierte $45{,}89$ hm a metros.",
+      "options": [
+        "$4589$",
+        "$4588$",
+        "$-4589$",
+        "$4590$"
+      ],
+      "correct_option": "$4589$",
+      "difficulty": 400,
+      "distractores": {
+        "$4590$": "Se equivoca por uno en la cuenta",
+        "$4588$": "Se equivoca por uno en la cuenta",
+        "$-4589$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U9-P281-A163",
+        "pagina": 281,
+        "referencia": "Actividad 163"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 200; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de longitud",
+      "content": "Convierte $897{,}3$ cm a hectómetros.",
+      "options": [
+        "$\\dfrac{8973}{100}$",
+        "$\\dfrac{8973}{100000}$",
+        "$8\\,973\\,000$",
+        "$\\dfrac{8973}{400}$"
+      ],
+      "correct_option": "$\\dfrac{8973}{100000}$",
+      "difficulty": 400,
+      "distractores": {
+        "$8\\,973\\,000$": "Multiplica en vez de dividir",
+        "$\\dfrac{8973}{100}$": "Olvida el exponente",
+        "$\\dfrac{8973}{400}$": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U9-P281-A164",
+        "pagina": 281,
+        "referencia": "Actividad 164"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 250; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de longitud",
+      "content": "Convierte $4{,}78$ m a milímetros.",
+      "options": [
+        "$4781$",
+        "$4780$",
+        "$-4780$",
+        "$4779$"
+      ],
+      "correct_option": "$4780$",
+      "difficulty": 400,
+      "distractores": {
+        "$4781$": "Se equivoca por uno en la cuenta",
+        "$4779$": "Se equivoca por uno en la cuenta",
+        "$-4780$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U9-P281-A165",
+        "pagina": 281,
+        "referencia": "Actividad 165"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 200; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Conversión de unidades de longitud",
+      "content": "Convierte $654{,}9$ mm a metros.",
+      "options": [
+        "$\\dfrac{6549}{10000}$",
+        "$\\dfrac{6549}{100}$",
+        "$654\\,900$",
+        "$\\dfrac{2183}{100}$"
+      ],
+      "correct_option": "$\\dfrac{6549}{10000}$",
+      "difficulty": 400,
+      "distractores": {
+        "$654\\,900$": "Multiplica en vez de dividir",
+        "$\\dfrac{6549}{100}$": "Olvida el exponente",
+        "$\\dfrac{2183}{100}$": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U9-P281-A166",
+        "pagina": 281,
+        "referencia": "Actividad 166"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 200; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Ángulos entre rectas paralelas",
+      "content": "En dos rectas paralelas m y n cortadas por la transversal s, halla $m∠3$ si $m∠8=72°$.",
+      "options": [
+        "$-252$",
+        "$108$",
+        "$109$",
+        "$252$"
+      ],
+      "correct_option": "$108$",
+      "difficulty": 400,
+      "distractores": {
+        "$-252$": "Cambia el signo de un término",
+        "$252$": "Cambia el signo de un término",
+        "$109$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U9-P260-A33",
+        "pagina": 260,
+        "referencia": "Actividad 33"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Ángulos entre rectas paralelas",
+      "content": "En dos rectas paralelas m y n cortadas por la transversal s, halla $m∠7$ si $m∠2=67°$.",
+      "options": [
+        "$114$",
+        "$113$",
+        "$-247$",
+        "$247$"
+      ],
+      "correct_option": "$113$",
+      "difficulty": 400,
+      "distractores": {
+        "$-247$": "Cambia el signo de un término",
+        "$247$": "Cambia el signo de un término",
+        "$114$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U9-P260-A34",
+        "pagina": 260,
+        "referencia": "Actividad 34"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Teorema de Pitágoras",
+      "content": "Halla la hipotenusa x de un triángulo rectángulo cuyos catetos miden $12$ cm y $16$ cm.",
+      "options": [
+        "$400$",
+        "$19$",
+        "$21$",
+        "$20$"
+      ],
+      "correct_option": "$20$",
+      "difficulty": 400,
+      "distractores": {
+        "$400$": "Olvida la raíz",
+        "$21$": "Se equivoca por uno en la cuenta",
+        "$19$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U9-P266-A74",
+        "pagina": 266,
+        "referencia": "Actividad 74"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 250; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Teorema de Pitágoras",
+      "content": "Halla la hipotenusa x de un triángulo rectángulo cuyos catetos miden $21$ cm y $28$ cm.",
+      "options": [
+        "$34$",
+        "$35$",
+        "$36$",
+        "$1225$"
+      ],
+      "correct_option": "$35$",
+      "difficulty": 400,
+      "distractores": {
+        "$1225$": "Olvida la raíz",
+        "$36$": "Se equivoca por uno en la cuenta",
+        "$34$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U9-P266-A75",
+        "pagina": 266,
+        "referencia": "Actividad 75"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 250; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Teorema de Pitágoras",
+      "content": "Halla el cateto x de un triángulo rectángulo cuya hipotenusa mide $17$ cm y el otro cateto $15$ cm.",
+      "options": [
+        "$8$",
+        "$9$",
+        "$64$",
+        "$7$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 400,
+      "distractores": {
+        "$64$": "Olvida la raíz",
+        "$9$": "Se equivoca por uno en la cuenta",
+        "$7$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U9-P266-A76",
+        "pagina": 266,
+        "referencia": "Actividad 76"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 250; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Teorema de Pitágoras",
+      "content": "Halla el cateto x de un triángulo rectángulo cuya hipotenusa mide $37$ cm y el otro cateto $12$ cm.",
+      "options": [
+        "$34$",
+        "$1225$",
+        "$36$",
+        "$35$"
+      ],
+      "correct_option": "$35$",
+      "difficulty": 400,
+      "distractores": {
+        "$1225$": "Olvida la raíz",
+        "$36$": "Se equivoca por uno en la cuenta",
+        "$34$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U9-P266-A77",
+        "pagina": 266,
+        "referencia": "Actividad 77"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 250; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Aplicaciones del teorema de Pitágoras",
+      "content": "Una rampa de $25$ m se apoya formando un triángulo rectángulo cuya base horizontal mide $24$ m. Halla la altura alcanzada.",
+      "options": [
+        "$49$",
+        "$6$",
+        "$8$",
+        "$7$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 400,
+      "distractores": {
+        "$49$": "Olvida la raíz",
+        "$8$": "Se equivoca por uno en la cuenta",
+        "$6$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U9-P266-A82",
+        "pagina": 266,
+        "referencia": "Actividad 82"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Aplicaciones del teorema de Pitágoras",
+      "content": "Un triángulo isósceles tiene lados iguales de $13$ cm y base de $10$ cm. Halla su altura x.",
+      "options": [
+        "$1$",
+        "$12$",
+        "$13$",
+        "$144$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 400,
+      "distractores": {
+        "$144$": "Olvida la raíz",
+        "$1$": "Multiplica la base por el exponente",
+        "$13$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U9-P266-A84",
+        "pagina": 266,
+        "referencia": "Actividad 84"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Aplicaciones del teorema de Pitágoras",
+      "content": "Halla la diagonal x de un rectángulo cuyos lados miden $12$ cm y $5$ cm.",
+      "options": [
+        "$169$",
+        "$7$",
+        "$14$",
+        "$13$"
+      ],
+      "correct_option": "$13$",
+      "difficulty": 400,
+      "distractores": {
+        "$169$": "Olvida la raíz",
+        "$7$": "Multiplica la base por el exponente",
+        "$14$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U9-P266-A86",
+        "pagina": 266,
+        "referencia": "Actividad 86"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 250; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Problemas para repasar: teorema de Pitágoras",
+      "content": "Una escalera de $35$ m se apoya en un edificio para alcanzar una altura de $30$ m. ¿A qué distancia horizontal x de la base del edificio debe colocarse?",
+      "options": [
+        "$\\sqrt{1195}$",
+        "$325$",
+        "$5 \\sqrt{85}$",
+        "$5 \\sqrt{13}$"
+      ],
+      "correct_option": "$5 \\sqrt{13}$",
+      "difficulty": 400,
+      "distractores": {
+        "$325$": "Olvida la raíz",
+        "$5 \\sqrt{85}$": "Cambia el signo de un término",
+        "$\\sqrt{1195}$": "Olvida el exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U9-P287-A212",
+        "pagina": 287,
+        "referencia": "Actividad 212"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Problemas para repasar: teorema de Pitágoras",
+      "content": "Una rampa para motocicleta tiene $160$ m de recorrido horizontal y salva una altura de $20$ m. Determina la distancia que recorre el motociclista sobre la rampa.",
+      "options": [
+        "$26\\,000$",
+        "$20 \\sqrt{65}$",
+        "$12 \\sqrt{5}$",
+        "$2 \\sqrt{6405}$"
+      ],
+      "correct_option": "$20 \\sqrt{65}$",
+      "difficulty": 400,
+      "distractores": {
+        "$26\\,000$": "Olvida la raíz",
+        "$2 \\sqrt{6405}$": "Olvida el exponente",
+        "$12 \\sqrt{5}$": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U9-P287-A216",
+        "pagina": 287,
+        "referencia": "Actividad 216"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Problemas para repasar: triángulo equilátero y círculos notables",
+      "content": "Un triángulo equilátero está inscrito en una circunferencia de radio R y circunscrito a otra de radio r. La región rellena es el interior del triángulo menos el círculo inscrito. Si $R+r=9$ cm, determina el área rellena.",
+      "options": [
+        "$- 27 \\sqrt{3} - 9 \\pi$",
+        "$81 - 9 \\pi$",
+        "$- 9 \\pi + 27 \\sqrt{3}$",
+        "$9 \\pi + 27 \\sqrt{3}$"
+      ],
+      "correct_option": "$- 9 \\pi + 27 \\sqrt{3}$",
+      "difficulty": 600,
+      "distractores": {
+        "$- 27 \\sqrt{3} - 9 \\pi$": "Cambia el signo de un término",
+        "$81 - 9 \\pi$": "Olvida la raíz",
+        "$9 \\pi + 27 \\sqrt{3}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U9-P287-A218",
+        "pagina": 287,
+        "referencia": "Actividad 218"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Repaso: triángulos",
+      "content": "En ΔABC, los ángulos interiores miden $3x-40°$, $5x-40°$ y $x+30°$. Calcula la suma de las medidas de los ángulos interiores.",
+      "options": [
+        "$180$",
+        "$181$",
+        "$179$",
+        "$-180$"
+      ],
+      "correct_option": "$180$",
+      "difficulty": 400,
+      "distractores": {
+        "$181$": "Se equivoca por uno en la cuenta",
+        "$179$": "Se equivoca por uno en la cuenta",
+        "$-180$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U9-P284-A197",
+        "pagina": 284,
+        "referencia": "Actividad 197"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 250; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Repaso: conversión de longitud",
+      "content": "Convierte $451$ km a decímetros.",
+      "options": [
+        "$4\\,510\\,001$",
+        "$4510$",
+        "$4\\,510\\,000$",
+        "$18\\,040$"
+      ],
+      "correct_option": "$4\\,510\\,000$",
+      "difficulty": 400,
+      "distractores": {
+        "$4510$": "Olvida el exponente",
+        "$18\\,040$": "Multiplica la base por el exponente",
+        "$4\\,510\\,001$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U9-P285-A208",
+        "pagina": 285,
+        "referencia": "Actividad 208"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 200; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Repaso: conversión de longitud",
+      "content": "Convierte $14{,}5$ mm a decámetros.",
+      "options": [
+        "$\\dfrac{29}{20}$",
+        "$\\dfrac{29}{80}$",
+        "$145\\,000$",
+        "$\\dfrac{29}{20000}$"
+      ],
+      "correct_option": "$\\dfrac{29}{20000}$",
+      "difficulty": 400,
+      "distractores": {
+        "$145\\,000$": "Multiplica en vez de dividir",
+        "$\\dfrac{29}{20}$": "Olvida el exponente",
+        "$\\dfrac{29}{80}$": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U9-P285-A209",
+        "pagina": 285,
+        "referencia": "Actividad 209"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 250; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Repaso: conversión de superficie",
+      "content": "Convierte $258$ cm² a hectómetros cuadrados.",
+      "options": [
+        "$\\dfrac{129}{50000000}$",
+        "$25\\,800\\,000\\,000$",
+        "$\\dfrac{129}{5}$",
+        "$\\dfrac{129}{40}$"
+      ],
+      "correct_option": "$\\dfrac{129}{50000000}$",
+      "difficulty": 400,
+      "distractores": {
+        "$25\\,800\\,000\\,000$": "Multiplica en vez de dividir",
+        "$\\dfrac{129}{5}$": "Olvida el exponente",
+        "$\\dfrac{129}{40}$": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U9-P285-A210",
+        "pagina": 285,
+        "referencia": "Actividad 210"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Propiedades de los triángulos",
+      "content": "Comprueba la suma de los ángulos interiores del triángulo cuyos ángulos miden $45°$, $70°$ y $65°$.",
+      "options": [
+        "$50$",
+        "$40$",
+        "$90$",
+        "$180$"
+      ],
+      "correct_option": "$180$",
+      "difficulty": 400,
+      "distractores": {
+        "$40$": "Cambia el signo de un término",
+        "$50$": "Cambia el signo de un término",
+        "$90$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U9-P261-EJ01",
+        "pagina": 261,
+        "referencia": "Propiedad 1: ejemplo"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 200; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Geometría",
+      "subtopic": "Propiedades de los triángulos",
+      "content": "Halla el ángulo exterior de un triángulo si sus dos ángulos interiores no adyacentes miden $45°$ y $65°$.",
+      "options": [
+        "$20$",
+        "$111$",
+        "$110$",
+        "$-20$"
+      ],
+      "correct_option": "$110$",
+      "difficulty": 400,
+      "distractores": {
+        "$-20$": "Cambia el signo de un término",
+        "$20$": "Cambia el signo de un término",
+        "$111$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U9-P261-EJ04",
+        "pagina": 261,
+        "referencia": "Propiedad 4: ejemplo"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 250; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    }
+  ]
+}

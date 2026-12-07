@@ -54,6 +54,10 @@ wrong item can be taken out of circulation without losing anyone's history.
 - `api/routers/item_import.py` — the admin's import, the imported questions and their images
   (delivery IM)
 - `frontend/src/pages/Admin/Items.tsx` — the admin's «Preguntas inéditas» screen (delivery IM)
+- `scripts/draft_olympiad_items.py` — drafts of questions for the committee from the extracted
+  textbook statements (delivery BR)
+- `items/drafts/olimpiada_8/` — the drafts it wrote, waiting for the committee's review (delivery
+  BR; outside `items/bank/`, so neither the sync, the validator nor the manifest reads them)
 
 ## Deliveries *(this spec is delivered in steps)*
 
@@ -69,6 +73,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **L** | An item's life: `"retired": true` takes an item out of practice, exams and PvP without deleting it (D2); a difficulty edited in the bank wins over the calibrated one, an untouched one keeps it, and an audited recalibration script (D3). Additive migrations on both engines and a `SCHEMA_VERSION` bump (AGENTS § Database) | closed |
 | **R** | Items reserved for templates (2027 municipal olympiad): `"reserved": true` keeps an item out of practice, the diagnostic, standard exams, PvP, the map and the block counts, and serves it only through a teacher's template; additive `items.reserved_at` (both engines, `SCHEMA_VERSION` 10); the validator requires a boolean | closed |
 | **O** | Olympiad courses, one per grade (2027 municipal olympiad): «Olimpiada 6.°» … «Olimpiada 11.°» in the Semillero block, each in the catalogue of the semillero students of its grade; its bank the Semillero items of its grade and the Colegio courses of its MEN grade group, copied under their own ids by a generator CI checks byte for byte; its own unseen questions added from `items/source/olimpiada/` | closed |
+| **BR** | Drafts of questions for the committee: three wrong options — each one named error — proposed for the extracted grade-8 textbook statements that have one checkable answer, written in the import format of IM, one file per book and unit, every question marked «borrador»; the import refuses a question with that mark, so no draft is stored before the committee reviews it | closed |
 | **IM** | The olympiad's unseen questions imported by the admin from the committee's JSON file and images, without a change to the repository: each in the olympiad course of its grade, reserved; reviewed before anything is stored; stored in one transaction, the same file twice storing nothing; additive `items.imported_at`, `items.imported_by` and `imported_item_images` (both engines, `SCHEMA_VERSION` 18) | closed |
 
 ## Clarifications
@@ -147,6 +152,22 @@ request that completes a delivery marks it closed and fills all its rows.
   orphan repair (FR-034) leaves them alone. An imported question's id comes from its grade,
   statement and options (`OLI<g>-IN-<hash>`), so it cannot collide with a generated copy
   (`OLI<g>-<source id>`) nor change course (FR-011's meaning).
+
+### Session 2026-12-06 (delivery BR)
+
+- Q: The committee writes about 800 unseen questions from nothing; can the textbook extraction
+  help? → A: yes: propose the wrong options for the statements already extracted, which carry an
+  answer and a difficulty, in the import format, for the committee to review instead of writing
+  from nothing (user, the olympiad plan: «Borradores de preguntas»).
+- Which statements: those whose answer is one and can be checked — a number, an equation with one
+  solution, an expression (Implementacion/CABOS_SUELTOS.md D4: «un distractor bueno no es un número
+  al azar, es el resultado de cometer un error concreto»). Each wrong option is one named error
+  applied once to the computation or to the answer, so the committee judges the error, not a
+  number.
+- A draft is not an unseen question: it comes from a textbook students may own. Every file and
+  every question says so, and the committee changes the data of the ones the test needs unseen.
+- The import refuses a question still marked «borrador»: the only way a draft reaches the database
+  is a person removing the mark after reading it.
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -298,6 +319,27 @@ template's catalogue lists it and practice does not.
    **Then** no new template nor attempt serves it and its history stays; the admin can serve it
    again.
 
+### User Story 9 - Drafts instead of a blank page (Priority: P2) — BR
+
+**Why this priority**: the committee's questions need wrong options that diagnose an error; the
+textbook extraction already has thousands of statements with their answer and difficulty, and
+none with options.
+
+**Independent Test**: the script, run on the extracted books, writes files the import reads; a
+question with its «borrador» mark is refused, and the same question without it is new.
+
+**Acceptance Scenarios**:
+
+1. **US9-AS1** — **Given** the extracted grade-8 books, **When** the script runs, **Then** each
+   statement with one checkable answer that needs nothing the draft lacks becomes a question in the
+   import format — grade 8, the unit's topic, the book's section as subtopic, the statement in
+   LaTeX, its answer and three wrong options each with the error it comes from, its difficulty on
+   the platform's scale, its source and what to review — one file per book and unit, every question
+   marked «borrador»; the rest are counted by reason.
+2. **US9-AS2** — **Given** a file with a draft still marked «borrador», **When** the admin reviews
+   it, **Then** the question is an error naming the mark and nothing can be imported; **When** the
+   committee removes the mark, **Then** the question is new.
+
 ### Edge Cases
 
 - **An exam already started with an item retired since**: the item is graded as it was served;
@@ -313,6 +355,10 @@ template's catalogue lists it and practice does not.
 - **Regrouping topics (B19)** happens once, in delivery T, before V commits the id manifest;
   after that the manifest forbids topic changes (FR-011).
 - **An item with no subtopic**: allowed; it simply does not appear in the per-subtopic report.
+- **A draft whose wrong options cannot all be told apart** (BR): fewer than three distinct
+  distractors — the item is not drafted and is counted; the script never pads with a random number.
+- **A draft imported, then the script run again** (BR): the script rewrites only its own files in
+  `items/drafts/`; the imported question keeps its id (from its reviewed statement and options).
 
 ## Requirements *(mandatory)*
 
@@ -419,6 +465,32 @@ template's catalogue lists it and practice does not.
   whose `--check` CI runs and which fails on any byte of difference; an id the manifest binds to an
   olympiad course and the composition no longer yields shall stay in its bank, retired (FR-011).
 
+**Drafts for the committee (BR)**
+
+- **FR-056** [CHANGE]: `scripts/draft_olympiad_items.py` shall draft, from the extracted grade-8
+  textbooks in `items/source/` (Caminos del Saber, Hipertexto), each item whose answer is one and
+  checkable — a number (`numerico`), an equation with one solution (`ecuacion`), an expression
+  (`simbolico`) — and that has no open doubt of the extraction (`verificar`), needs no figure or
+  context the draft lacks, asks to fill no boxes, writes no options, asks for nothing open, writes
+  no price with `$` and is not too long for an option; the draft is a question in the import format
+  (FR-050): grade 8, the topic of the book's unit among those the olympiad course already has, the
+  book's section as subtopic, the statement with its formulas in LaTeX, the answer as the correct
+  option, the book's difficulty brought into 400–2000 (FR-010), with its source (book, item, page)
+  and the notes of what to review.
+- **FR-057** [CHANGE]: Each draft shall carry three wrong options, each the result of one named
+  error applied once to the computation or to the answer (a sign changed, an exponent forgotten, a
+  term left out, a term moved across without changing its sign…), none equal or equivalent to the
+  correct option nor to another, of the correct option's kind (an integer for an integer, a
+  terminating decimal for a decimal, never a negative measure); the errors and the options' order
+  shall depend only on the source item; an item with fewer than three shall not be drafted.
+- **FR-058** [CHANGE]: The script shall write one file per book and unit, of at most 1,500
+  questions, into `items/drafts/olimpiada_8/` (or the folder it is given), every question marked
+  `"borrador": true`, removing its own files of an earlier run, and shall print the drafts per book
+  and the items left out per reason; it shall read only the extracted books and write nothing else.
+- **FR-059** [CHANGE]: The import (FR-051) shall refuse a question that carries `borrador`, whatever
+  its value, naming the mark, so no draft is stored until the committee has reviewed it and removed
+  the mark.
+
 **Unseen questions imported by the admin (IM)**
 
 - **FR-050** [CHANGE]: The system shall let the admin import a JSON file — a list of questions, or
@@ -456,6 +528,9 @@ template's catalogue lists it and practice does not.
   (R).
 - **Olympiad course**: «Olimpiada <g>.°», one per grade, whose bank is generated from the Semillero
   bank of its grade, the Colegio courses of its grade group and its own unseen questions (O).
+- **Draft** (BR): a question in the import format proposed from a textbook statement, with its
+  wrong options' errors, its source and what to review, marked «borrador» until the committee
+  reviews it.
 - **Imported question**: an unseen question the admin imported (IM): reserved, in its grade's
   olympiad course, kept in the database only, with who imported it and when.
 - **Subtopic**: the fine label of an item, for study reports only (T).
@@ -499,7 +574,10 @@ Decided by the owner on 2026-10-20 (second round); see § Clarifications.
 - The rating arithmetic and the item-difficulty update after an answer — spec 001.
 - The schema-version mechanics and the bank fingerprint itself — spec 002.
 - Exams and the teacher's templates — spec 006, beyond not serving a retired item.
-- `items/source/` and the textbook extraction, except the EPA8 generator check (survey § 8).
+- `items/source/` and the textbook extraction, except the EPA8 generator check (survey § 8) and
+  the drafts generator (BR), which only reads it.
+- Choosing which drafts enter a test, rewriting their data so they are unseen, and drafting the
+  extraction's open answers (BR): the committee's.
 - V1 beyond keeping it working until it is retired (roadmap F-10).
 - Writing the olympiad's unseen questions and choosing which items enter a test (the olympiad's
   question committee, adjustment 8); O gives them a place, IM lets the admin load them, and both
@@ -570,3 +648,9 @@ closes their delivery.
 | FR-054 | IM | `tests/integration/test_spec008_im_import.py::test_spec008_im_review_then_import_reserved` |
 | FR-055 | IM | `tests/integration/test_spec008_im_import.py::test_spec008_im_list_and_retire`<br>`frontend/e2e/spec008-im-items.spec.ts › el administrador revisa el archivo, corrige el error, importa y retira una pregunta` |
 | FR-033 | L | `tests/unit/scripts/test_validate_bank.py::test_spec008_l_an_unretired_item_keeps_its_manifest_binding`<br>`tests/integration/test_spec008_l_item_life.py::test_spec008_l_removing_the_mark_serves_it_again` |
+| US9-AS1 | BR | `tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_a_draft_is_a_question_in_the_import_format`<br>`tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_the_committed_drafts_are_whole_and_wait_for_review` |
+| US9-AS2 | BR | `tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_the_import_refuses_a_draft` |
+| FR-056 | BR | `tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_a_draft_is_a_question_in_the_import_format`<br>`tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_what_is_not_drafted`<br>`tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_unicode_statements_become_latex`<br>`tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_a_difficulty_off_the_scale_is_brought_to_its_edge` |
+| FR-057 | BR | `tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_each_distractor_is_a_named_error`<br>`tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_the_same_source_gives_the_same_draft`<br>`tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_what_is_not_drafted` |
+| FR-058 | BR | `tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_the_script_counts_what_it_wrote`<br>`tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_the_committed_drafts_are_whole_and_wait_for_review` |
+| FR-059 | BR | `tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_the_import_refuses_a_draft`<br>`tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_the_committed_drafts_are_whole_and_wait_for_review` |

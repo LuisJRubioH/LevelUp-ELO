@@ -1,0 +1,2181 @@
+{
+  "aviso": "Borradores generados por scripts/draft_olympiad_items.py a partir de un libro de texto. Ninguno se importa mientras lleve \"borrador\": revisa enunciado, respuesta, distractores, tema y dificultad, cambia los datos si la pregunta debe ser inédita, y borra esa línea.",
+  "items": [
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Modelo lineal de calorías",
+      "content": "Según $C(x)=\\frac{235}{8}x$, ¿cuántas calorías se queman aproximadamente al recorrer 23 km en una hora?",
+      "options": [
+        "$\\dfrac{8}{5405}$ calorías",
+        "$\\dfrac{1081}{16}$ calorías",
+        "$\\dfrac{27025}{4}$ calorías",
+        "$\\dfrac{5405}{8}$ calorías"
+      ],
+      "correct_option": "$\\dfrac{5405}{8}$ calorías",
+      "difficulty": 650,
+      "distractores": {
+        "$\\dfrac{8}{5405}$ calorías": "Invierte la fracción",
+        "$\\dfrac{27025}{4}$ calorías": "Corre la coma un lugar",
+        "$\\dfrac{1081}{16}$ calorías": "Corre la coma un lugar"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P237-A3b",
+        "pagina": 237,
+        "referencia": "Actividad 3, cálculo"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación de la recta dados dos puntos",
+      "content": "Halla la ecuación de la recta que pasa por los puntos $(1,2)$ y $(5,4)$.",
+      "options": [
+        "$y = \\frac{x - 1}{2} - 2$",
+        "$y = \\frac{x + 1}{2} + 2$",
+        "$y = \\left(x - 1\\right) + 2$",
+        "$y = \\frac{x - 1}{2} + 2$"
+      ],
+      "correct_option": "$y = \\frac{x - 1}{2} + 2$",
+      "difficulty": 700,
+      "distractores": {
+        "$y = \\frac{x + 1}{2} + 2$": "Cambia el signo de un término",
+        "$y = \\left(x - 1\\right) + 2$": "Olvida el denominador",
+        "$y = \\frac{x - 1}{2} - 2$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P227-A1a",
+        "pagina": 227,
+        "referencia": "Actividad 1, ítem a"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación de la recta dados dos puntos",
+      "content": "Halla la ecuación de la recta que pasa por los puntos $(-2,5)$ y $(7,8)$.",
+      "options": [
+        "$y = \\left(x + 2\\right) + 5$",
+        "$y = \\frac{2 - x}{3} + 5$",
+        "$y = \\frac{x + 2}{3} + 5$",
+        "$y = \\frac{x + 2}{3} - 5$"
+      ],
+      "correct_option": "$y = \\frac{x + 2}{3} + 5$",
+      "difficulty": 700,
+      "distractores": {
+        "$y = \\frac{2 - x}{3} + 5$": "Cambia el signo de un término",
+        "$y = \\left(x + 2\\right) + 5$": "Olvida el denominador",
+        "$y = \\frac{x + 2}{3} - 5$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P227-A1b",
+        "pagina": 227,
+        "referencia": "Actividad 1, ítem b"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación de la recta dados dos puntos",
+      "content": "Halla la ecuación de la recta que pasa por los puntos $(-6,5)$ y $(-8,4)$.",
+      "options": [
+        "$y = \\frac{x + 6}{2} - 5$",
+        "$y = \\frac{x + 6}{2} + 5$",
+        "$y = \\left(x + 6\\right) + 5$",
+        "$y = 5 - \\frac{x + 6}{2}$"
+      ],
+      "correct_option": "$y = \\frac{x + 6}{2} + 5$",
+      "difficulty": 700,
+      "distractores": {
+        "$y = \\frac{x + 6}{2} - 5$": "Cambia el signo de un término",
+        "$y = \\left(x + 6\\right) + 5$": "Olvida el denominador",
+        "$y = 5 - \\frac{x + 6}{2}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P227-A1c",
+        "pagina": 227,
+        "referencia": "Actividad 1, ítem c"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación de la recta dados dos puntos",
+      "content": "Halla la ecuación de la recta que pasa por los puntos $(-4,-7)$ y $(-6,3)$.",
+      "options": [
+        "$y = - 10 \\left(x + 4\\right) - 7$",
+        "$y = - 5 \\left(x + 4\\right) - 7$",
+        "$y = 5 \\left(x + 4\\right) - 7$",
+        "$y = - 5 \\left(4 - x\\right) - 7$"
+      ],
+      "correct_option": "$y = - 5 \\left(x + 4\\right) - 7$",
+      "difficulty": 750,
+      "distractores": {
+        "$y = - 5 \\left(4 - x\\right) - 7$": "Cambia el signo de un término",
+        "$y = - 10 \\left(x + 4\\right) - 7$": "Se equivoca en un coeficiente",
+        "$y = 5 \\left(x + 4\\right) - 7$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P227-A1d",
+        "pagina": 227,
+        "referencia": "Actividad 1, ítem d"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación de la recta dados dos puntos",
+      "content": "Halla la ecuación de la recta que pasa por los puntos $(-8,-9)$ y $(-5,-7)$.",
+      "options": [
+        "$y = \\frac{2 \\left(x + 8\\right)}{3} - 9$",
+        "$y = \\frac{2 \\left(x - 8\\right)}{3} - 9$",
+        "$y = - \\frac{2 \\left(x + 8\\right)}{3} - 9$",
+        "$y = 2 \\left(x + 8\\right) - 9$"
+      ],
+      "correct_option": "$y = \\frac{2 \\left(x + 8\\right)}{3} - 9$",
+      "difficulty": 750,
+      "distractores": {
+        "$y = - \\frac{2 \\left(x + 8\\right)}{3} - 9$": "Cambia el signo de un término",
+        "$y = 2 \\left(x + 8\\right) - 9$": "Olvida el denominador",
+        "$y = \\frac{2 \\left(x - 8\\right)}{3} - 9$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P227-A1e",
+        "pagina": 227,
+        "referencia": "Actividad 1, ítem e"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación de la recta dados dos puntos",
+      "content": "Halla la ecuación de la recta que pasa por los puntos $(10,21)$ y $(-21,10)$.",
+      "options": [
+        "$y = \\frac{11 \\left(x - 10\\right)}{31} + 21$",
+        "$y = 11 \\left(x - 10\\right) + 21$",
+        "$y = - \\frac{11 \\left(x - 10\\right)}{31} + 21$",
+        "$y = \\frac{11 \\left(- x - 10\\right)}{31} + 21$"
+      ],
+      "correct_option": "$y = \\frac{11 \\left(x - 10\\right)}{31} + 21$",
+      "difficulty": 800,
+      "distractores": {
+        "$y = - \\frac{11 \\left(x - 10\\right)}{31} + 21$": "Cambia el signo de un término",
+        "$y = 11 \\left(x - 10\\right) + 21$": "Olvida el denominador",
+        "$y = \\frac{11 \\left(- x - 10\\right)}{31} + 21$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P227-A1f",
+        "pagina": 227,
+        "referencia": "Actividad 1, ítem f"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación de la recta dados dos puntos",
+      "content": "Halla la ecuación de la recta que pasa por los puntos $(-0{,}5,1)$ y $(-1,3{,}5)$.",
+      "options": [
+        "$y = - 5 \\left(x + \\frac{1}{2}\\right) - 1$",
+        "$y = 1 - 5 \\left(x + \\frac{1}{2}\\right)$",
+        "$y = 1 - 10 \\left(x + \\frac{1}{2}\\right)$",
+        "$y = 5 \\left(x + \\frac{1}{2}\\right) + 1$"
+      ],
+      "correct_option": "$y = 1 - 5 \\left(x + \\frac{1}{2}\\right)$",
+      "difficulty": 750,
+      "distractores": {
+        "$y = - 5 \\left(x + \\frac{1}{2}\\right) - 1$": "Cambia el signo de un término",
+        "$y = 1 - 10 \\left(x + \\frac{1}{2}\\right)$": "Se equivoca en un coeficiente",
+        "$y = 5 \\left(x + \\frac{1}{2}\\right) + 1$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P227-A1g",
+        "pagina": 227,
+        "referencia": "Actividad 1, ítem g"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación de la recta dados dos puntos",
+      "content": "Halla la ecuación de la recta que pasa por los puntos $(7,2{,}01)$ y $(-3,-4{,}9)$.",
+      "options": [
+        "$y = \\frac{691 \\left(x - 7\\right)}{1000} - \\frac{201}{100}$",
+        "$y = \\frac{691 \\left(x + 7\\right)}{1000} + \\frac{201}{100}$",
+        "$y = \\frac{691 \\left(x - 7\\right)}{1000} + \\frac{201}{100}$",
+        "$y = 691 \\left(x - 7\\right) + \\frac{201}{100}$"
+      ],
+      "correct_option": "$y = \\frac{691 \\left(x - 7\\right)}{1000} + \\frac{201}{100}$",
+      "difficulty": 800,
+      "distractores": {
+        "$y = \\frac{691 \\left(x - 7\\right)}{1000} - \\frac{201}{100}$": "Cambia el signo de un término",
+        "$y = 691 \\left(x - 7\\right) + \\frac{201}{100}$": "Olvida el denominador",
+        "$y = \\frac{691 \\left(x + 7\\right)}{1000} + \\frac{201}{100}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P227-A1h",
+        "pagina": 227,
+        "referencia": "Actividad 1, ítem h"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Comparación de costos lineales",
+      "content": "El local Arlequín cobra $300.000 más $30.000 por asistente. Escribe su costo $A(n)$.",
+      "options": [
+        "$30000 n + 300000$",
+        "$15000 n + 300000$",
+        "$30000 n - 300000$",
+        "$300000 - 30000 n$"
+      ],
+      "correct_option": "$30000 n + 300000$",
+      "difficulty": 700,
+      "distractores": {
+        "$300000 - 30000 n$": "Cambia el signo de un término",
+        "$15000 n + 300000$": "Se equivoca en un coeficiente",
+        "$30000 n - 300000$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P227-A4a",
+        "pagina": 227,
+        "referencia": "Actividad 4, oferta de Arlequín"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Comparación de costos lineales",
+      "content": "El local Mítica cobra $200.000 más $35.000 por asistente. Escribe su costo $M(n)$.",
+      "options": [
+        "$35000 n + 200000$",
+        "$35000 n - 200000$",
+        "$17500 n + 200000$",
+        "$200000 - 35000 n$"
+      ],
+      "correct_option": "$35000 n + 200000$",
+      "difficulty": 700,
+      "distractores": {
+        "$35000 n - 200000$": "Cambia el signo de un término",
+        "$17500 n + 200000$": "Se equivoca en un coeficiente",
+        "$200000 - 35000 n$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P227-A4b",
+        "pagina": 227,
+        "referencia": "Actividad 4, oferta de Mítica"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación dados pendiente e intercepto",
+      "content": "Escribe la ecuación de la recta con pendiente $m=4$ y $y$-intercepto 6.",
+      "options": [
+        "$y = - 2 \\left(2 x + 3\\right)$",
+        "$y = 2 \\left(3 - 2 x\\right)$",
+        "$y = 2 \\left(2 x + 3\\right)$",
+        "$y = 2 \\left(2 x - 3\\right)$"
+      ],
+      "correct_option": "$y = 2 \\left(2 x + 3\\right)$",
+      "difficulty": 650,
+      "distractores": {
+        "$y = 2 \\left(2 x - 3\\right)$": "Cambia el signo de un término",
+        "$y = 2 \\left(3 - 2 x\\right)$": "Cambia el signo de un término",
+        "$y = - 2 \\left(2 x + 3\\right)$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P222-A3a",
+        "pagina": 222,
+        "referencia": "Actividad 3, ítem a"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación dados pendiente e intercepto",
+      "content": "Escribe la ecuación de la recta con pendiente $m=\\frac15$ y $y$-intercepto $-2$.",
+      "options": [
+        "$y = \\frac{x + 10}{5}$",
+        "$y = \\frac{x - 10}{5}$",
+        "$y = \\frac{- x - 10}{5}$",
+        "$y = x - 10$"
+      ],
+      "correct_option": "$y = \\frac{x - 10}{5}$",
+      "difficulty": 700,
+      "distractores": {
+        "$y = x - 10$": "Olvida el denominador",
+        "$y = \\frac{x + 10}{5}$": "Cambia el signo de un término",
+        "$y = \\frac{- x - 10}{5}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P222-A3b",
+        "pagina": 222,
+        "referencia": "Actividad 3, ítem b"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación dados pendiente e intercepto",
+      "content": "Escribe la ecuación de la recta con pendiente $m=-\\frac47$ y $y$-intercepto $\\frac15$.",
+      "options": [
+        "$y = \\frac{7 - 10 x}{35}$",
+        "$y = \\frac{7 - 20 x}{35}$",
+        "$y = \\frac{20 x + 7}{35}$",
+        "$y = 7 - 20 x$"
+      ],
+      "correct_option": "$y = \\frac{7 - 20 x}{35}$",
+      "difficulty": 750,
+      "distractores": {
+        "$y = 7 - 20 x$": "Olvida el denominador",
+        "$y = \\frac{20 x + 7}{35}$": "Cambia el signo de un término",
+        "$y = \\frac{7 - 10 x}{35}$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P222-A3c",
+        "pagina": 222,
+        "referencia": "Actividad 3, ítem c"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación dados pendiente e intercepto",
+      "content": "Escribe la ecuación de la recta con pendiente $m=0$ y $y$-intercepto $6{,}3$.",
+      "options": [
+        "$y = -6 + \\frac{3}{10}$",
+        "$y = \\frac{3}{10} + 6$",
+        "$y = 6 - \\frac{3}{10}$",
+        "$y = - (\\frac{3}{10} + 6)$"
+      ],
+      "correct_option": "$y = \\frac{3}{10} + 6$",
+      "difficulty": 650,
+      "distractores": {
+        "$y = -6 + \\frac{3}{10}$": "Cambia el signo de un término",
+        "$y = 6 - \\frac{3}{10}$": "Cambia el signo de un término",
+        "$y = - (\\frac{3}{10} + 6)$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P222-A3d",
+        "pagina": 222,
+        "referencia": "Actividad 3, ítem d"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación dados pendiente e intercepto",
+      "content": "Escribe la ecuación de la recta con pendiente $m=\\frac95$ y $y$-intercepto $-\\frac23$.",
+      "options": [
+        "$y = \\frac{54 x - 10}{15}$",
+        "$y = \\frac{27 x - 10}{15}$",
+        "$y = 27 x - 10$",
+        "$y = \\frac{- 27 x - 10}{15}$"
+      ],
+      "correct_option": "$y = \\frac{27 x - 10}{15}$",
+      "difficulty": 750,
+      "distractores": {
+        "$y = 27 x - 10$": "Olvida el denominador",
+        "$y = \\frac{- 27 x - 10}{15}$": "Cambia el signo de un término",
+        "$y = \\frac{54 x - 10}{15}$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P222-A3e",
+        "pagina": 222,
+        "referencia": "Actividad 3, ítem e"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación dados pendiente e intercepto",
+      "content": "Escribe la ecuación de la recta con pendiente $m=\\sqrt[4]{16}$ y $y$-intercepto $1{,}5$.",
+      "options": [
+        "$y = \\frac{2 x + 3}{2}$",
+        "$y = \\frac{4 x - 3}{2}$",
+        "$y = \\frac{4 x + 3}{2}$",
+        "$y = 4 x + 3$"
+      ],
+      "correct_option": "$y = \\frac{4 x + 3}{2}$",
+      "difficulty": 750,
+      "distractores": {
+        "$y = 4 x + 3$": "Olvida el denominador",
+        "$y = \\frac{4 x - 3}{2}$": "Cambia el signo de un término",
+        "$y = \\frac{2 x + 3}{2}$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P222-A3f",
+        "pagina": 222,
+        "referencia": "Actividad 3, ítem f"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación dados pendiente e intercepto",
+      "content": "Escribe la ecuación de la recta con pendiente $m=0{,}9$ y $y$-intercepto $5{,}63$.",
+      "options": [
+        "$y = \\frac{45 x + 563}{100}$",
+        "$y = 90 x + 563$",
+        "$y = \\frac{90 x + 563}{100}$",
+        "$y = \\frac{563 - 90 x}{100}$"
+      ],
+      "correct_option": "$y = \\frac{90 x + 563}{100}$",
+      "difficulty": 700,
+      "distractores": {
+        "$y = 90 x + 563$": "Olvida el denominador",
+        "$y = \\frac{563 - 90 x}{100}$": "Cambia el signo de un término",
+        "$y = \\frac{45 x + 563}{100}$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P222-A3g",
+        "pagina": 222,
+        "referencia": "Actividad 3, ítem g"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación dados pendiente e intercepto",
+      "content": "Escribe la ecuación de la recta con pendiente $m=0{,}7$ y $y$-intercepto $-5{,}2$.",
+      "options": [
+        "$y = 7 x - 52$",
+        "$y = \\frac{7 x - 52}{10}$",
+        "$y = \\frac{14 x - 52}{10}$",
+        "$y = \\frac{- 7 x - 52}{10}$"
+      ],
+      "correct_option": "$y = \\frac{7 x - 52}{10}$",
+      "difficulty": 700,
+      "distractores": {
+        "$y = 7 x - 52$": "Olvida el denominador",
+        "$y = \\frac{- 7 x - 52}{10}$": "Cambia el signo de un término",
+        "$y = \\frac{14 x - 52}{10}$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P222-A3h",
+        "pagina": 222,
+        "referencia": "Actividad 3, ítem h"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Forma general de la recta",
+      "content": "Escribe en forma general la recta $y=4x+6$.",
+      "options": [
+        "$2 x + 6$",
+        "$4 x + 6$",
+        "$6 - 4 x$",
+        "$4 x - 6$"
+      ],
+      "correct_option": "$4 x + 6$",
+      "difficulty": 650,
+      "distractores": {
+        "$4 x - 6$": "Cambia el signo de un término",
+        "$2 x + 6$": "Se equivoca en un coeficiente",
+        "$6 - 4 x$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P229-A2a",
+        "pagina": 229,
+        "referencia": "Actividad 2, ítem a"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Forma general de la recta",
+      "content": "Escribe en forma general la recta $y=7x-2$.",
+      "options": [
+        "$14 x - 2$",
+        "$- 7 x - 2$",
+        "$7 x + 2$",
+        "$7 x - 2$"
+      ],
+      "correct_option": "$7 x - 2$",
+      "difficulty": 650,
+      "distractores": {
+        "$7 x + 2$": "Cambia el signo de un término",
+        "$14 x - 2$": "Se equivoca en un coeficiente",
+        "$- 7 x - 2$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P229-A2b",
+        "pagina": 229,
+        "referencia": "Actividad 2, ítem b"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Forma general de la recta",
+      "content": "Escribe en forma general la recta $y=-5x+2$.",
+      "options": [
+        "$5 x + 2$",
+        "$2 - 5 x$",
+        "$2 - 10 x$",
+        "$- 5 x - 2$"
+      ],
+      "correct_option": "$2 - 5 x$",
+      "difficulty": 650,
+      "distractores": {
+        "$- 5 x - 2$": "Cambia el signo de un término",
+        "$2 - 10 x$": "Se equivoca en un coeficiente",
+        "$5 x + 2$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P229-A2c",
+        "pagina": 229,
+        "referencia": "Actividad 2, ítem c"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Forma general de la recta",
+      "content": "Escribe en forma general la recta $y=-5x-8$.",
+      "options": [
+        "$5 x - 8$",
+        "$8 - 5 x$",
+        "$- 10 x - 8$",
+        "$- 5 x - 8$"
+      ],
+      "correct_option": "$- 5 x - 8$",
+      "difficulty": 650,
+      "distractores": {
+        "$8 - 5 x$": "Cambia el signo de un término",
+        "$- 10 x - 8$": "Se equivoca en un coeficiente",
+        "$5 x - 8$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P229-A2d",
+        "pagina": 229,
+        "referencia": "Actividad 2, ítem d"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Forma general de la recta",
+      "content": "Escribe en forma general la recta $y=\\frac43x-1$.",
+      "options": [
+        "$4 x - 1$",
+        "$- \\frac{4 x}{3} - 1$",
+        "$\\frac{4 x}{3} + 1$",
+        "$\\frac{4 x}{3} - 1$"
+      ],
+      "correct_option": "$\\frac{4 x}{3} - 1$",
+      "difficulty": 700,
+      "distractores": {
+        "$\\frac{4 x}{3} + 1$": "Cambia el signo de un término",
+        "$4 x - 1$": "Olvida el denominador",
+        "$- \\frac{4 x}{3} - 1$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P229-A2e",
+        "pagina": 229,
+        "referencia": "Actividad 2, ítem e"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Forma general de la recta",
+      "content": "Escribe en forma general la recta $y=\\frac54x+\\frac27$.",
+      "options": [
+        "$- \\frac{5 x}{4} + \\frac{2}{7}$",
+        "$\\frac{5 x}{4} + \\frac{2}{7}$",
+        "$5 x + \\frac{2}{7}$",
+        "$\\frac{5 x}{4} - \\frac{2}{7}$"
+      ],
+      "correct_option": "$\\frac{5 x}{4} + \\frac{2}{7}$",
+      "difficulty": 800,
+      "distractores": {
+        "$- \\frac{5 x}{4} + \\frac{2}{7}$": "Cambia el signo de un término",
+        "$5 x + \\frac{2}{7}$": "Olvida el denominador",
+        "$\\frac{5 x}{4} - \\frac{2}{7}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P229-A2f",
+        "pagina": 229,
+        "referencia": "Actividad 2, ítem f"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Forma general de la recta",
+      "content": "Escribe en forma general la recta $y=-\\frac29x-\\frac95$.",
+      "options": [
+        "$- \\frac{2 x}{9} + \\frac{9}{5}$",
+        "$- 2 x - \\frac{9}{5}$",
+        "$\\frac{2 x}{9} - \\frac{9}{5}$",
+        "$- \\frac{2 x}{9} - \\frac{9}{5}$"
+      ],
+      "correct_option": "$- \\frac{2 x}{9} - \\frac{9}{5}$",
+      "difficulty": 800,
+      "distractores": {
+        "$- \\frac{2 x}{9} + \\frac{9}{5}$": "Cambia el signo de un término",
+        "$- 2 x - \\frac{9}{5}$": "Olvida el denominador",
+        "$\\frac{2 x}{9} - \\frac{9}{5}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P229-A2g",
+        "pagina": 229,
+        "referencia": "Actividad 2, ítem g"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Forma general de la recta",
+      "content": "Escribe en forma general la recta $y=-4(x+6)-8$.",
+      "options": [
+        "$- 2 x - 32$",
+        "$- 4 x - 32$",
+        "$4 x - 32$",
+        "$32 - 4 x$"
+      ],
+      "correct_option": "$- 4 x - 32$",
+      "difficulty": 700,
+      "distractores": {
+        "$32 - 4 x$": "Cambia el signo de un término",
+        "$- 2 x - 32$": "Se equivoca en un coeficiente",
+        "$4 x - 32$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P229-A2h",
+        "pagina": 229,
+        "referencia": "Actividad 2, ítem h"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Pendiente desde expresiones",
+      "content": "Indica la pendiente de $f(x)=7x+3$.",
+      "options": [
+        "$7$",
+        "$1$",
+        "$13$",
+        "$-7$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 650,
+      "distractores": {
+        "$-7$": "Cambia el signo de un término",
+        "$13$": "Cambia el signo de un término",
+        "$1$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P220-A2a",
+        "pagina": 220,
+        "referencia": "Actividad 2, ítem a"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Pendiente desde expresiones",
+      "content": "Indica la pendiente de $y=2-6x$.",
+      "options": [
+        "$-2$",
+        "$6$",
+        "$-6$",
+        "$-10$"
+      ],
+      "correct_option": "$-6$",
+      "difficulty": 650,
+      "distractores": {
+        "$6$": "Cambia el signo de un término",
+        "$-2$": "Cambia el signo de un término",
+        "$-10$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P220-A2b",
+        "pagina": 220,
+        "referencia": "Actividad 2, ítem b"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Pendiente desde expresiones",
+      "content": "Indica la pendiente de $f(x)=\\frac12x+3$.",
+      "options": [
+        "$-\\dfrac{11}{2}$",
+        "$\\dfrac{13}{2}$",
+        "$\\dfrac{1}{2}$",
+        "$-\\dfrac{1}{2}$"
+      ],
+      "correct_option": "$\\dfrac{1}{2}$",
+      "difficulty": 650,
+      "distractores": {
+        "$\\dfrac{13}{2}$": "Cambia el signo de un término",
+        "$-\\dfrac{1}{2}$": "Cambia el signo de un término",
+        "$-\\dfrac{11}{2}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P220-A2c",
+        "pagina": 220,
+        "referencia": "Actividad 2, ítem c"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Pendiente desde expresiones",
+      "content": "Indica la pendiente de $y=2-\\frac14x$.",
+      "options": [
+        "$\\dfrac{15}{4}$",
+        "$\\dfrac{1}{4}$",
+        "$-\\dfrac{17}{4}$",
+        "$-\\dfrac{1}{4}$"
+      ],
+      "correct_option": "$-\\dfrac{1}{4}$",
+      "difficulty": 650,
+      "distractores": {
+        "$\\dfrac{15}{4}$": "Cambia el signo de un término",
+        "$\\dfrac{1}{4}$": "Cambia el signo de un término",
+        "$-\\dfrac{17}{4}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P220-A2d",
+        "pagina": 220,
+        "referencia": "Actividad 2, ítem d"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Pendiente desde expresiones",
+      "content": "Indica la pendiente de $f(x)=\\frac{4x-1}{2}$.",
+      "options": [
+        "$-1$",
+        "$2$",
+        "$-2$",
+        "$1$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 700,
+      "distractores": {
+        "$-2$": "Cambia el signo de un término",
+        "$1$": "Cambia el signo de un término",
+        "$-1$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P220-A2e",
+        "pagina": 220,
+        "referencia": "Actividad 2, ítem e"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Pendiente desde expresiones",
+      "content": "Indica la pendiente de $f(x)=4x-\\frac35$.",
+      "options": [
+        "$5$",
+        "$4$",
+        "$3$",
+        "$-4$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 650,
+      "distractores": {
+        "$-4$": "Cambia el signo de un término",
+        "$5$": "Se equivoca por uno en la cuenta",
+        "$3$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P220-A2f",
+        "pagina": 220,
+        "referencia": "Actividad 2, ítem f"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Pendiente desde expresiones",
+      "content": "Indica la pendiente de $f(x)=-\\frac53x+8$.",
+      "options": [
+        "$\\dfrac{43}{3}$",
+        "$-\\dfrac{5}{3}$",
+        "$-\\dfrac{53}{3}$",
+        "$\\dfrac{5}{3}$"
+      ],
+      "correct_option": "$-\\dfrac{5}{3}$",
+      "difficulty": 700,
+      "distractores": {
+        "$\\dfrac{43}{3}$": "Cambia el signo de un término",
+        "$-\\dfrac{53}{3}$": "Cambia el signo de un término",
+        "$\\dfrac{5}{3}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P220-A2g",
+        "pagina": 220,
+        "referencia": "Actividad 2, ítem g"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Pendiente desde expresiones",
+      "content": "Indica la pendiente de $f(x)=1{,}4x+3{,}2$.",
+      "options": [
+        "$\\dfrac{7}{5}$",
+        "$-5$",
+        "$-\\dfrac{7}{5}$",
+        "$\\dfrac{39}{5}$"
+      ],
+      "correct_option": "$\\dfrac{7}{5}$",
+      "difficulty": 650,
+      "distractores": {
+        "$-\\dfrac{7}{5}$": "Cambia el signo de un término",
+        "$\\dfrac{39}{5}$": "Cambia el signo de un término",
+        "$-5$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P220-A2h",
+        "pagina": 220,
+        "referencia": "Actividad 2, ítem h"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Pendiente desde expresiones",
+      "content": "Indica la pendiente de $f(x)=1{,}4x+\\frac25$.",
+      "options": [
+        "$\\dfrac{11}{5}$",
+        "$\\dfrac{3}{5}$",
+        "$-\\dfrac{7}{5}$",
+        "$\\dfrac{7}{5}$"
+      ],
+      "correct_option": "$\\dfrac{7}{5}$",
+      "difficulty": 650,
+      "distractores": {
+        "$\\dfrac{3}{5}$": "Cambia el signo de un término",
+        "$\\dfrac{11}{5}$": "Cambia el signo de un término",
+        "$-\\dfrac{7}{5}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P220-A2i",
+        "pagina": 220,
+        "referencia": "Actividad 2, ítem i"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Pendiente desde expresiones",
+      "content": "Indica la pendiente de $y=\\frac{7+5x}{6}$.",
+      "options": [
+        "$\\dfrac{5}{6}$",
+        "$-\\dfrac{5}{6}$",
+        "$\\dfrac{19}{6}$",
+        "$-\\dfrac{19}{6}$"
+      ],
+      "correct_option": "$\\dfrac{5}{6}$",
+      "difficulty": 700,
+      "distractores": {
+        "$-\\dfrac{19}{6}$": "Cambia el signo de un término",
+        "$\\dfrac{19}{6}$": "Cambia el signo de un término",
+        "$-\\dfrac{5}{6}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P220-A2j",
+        "pagina": 220,
+        "referencia": "Actividad 2, ítem j"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Pendiente entre dos puntos",
+      "content": "Determina la pendiente de la recta que pasa por $(1,3)$ y $(2,4)$.",
+      "options": [
+        "$2$",
+        "$7$",
+        "$1$",
+        "$-7$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 700,
+      "distractores": {
+        "$7$": "Cambia el signo de un término",
+        "$-7$": "Cambia el signo de un término",
+        "$2$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P220-A3a",
+        "pagina": 220,
+        "referencia": "Actividad 3, ítem a"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Pendiente entre dos puntos",
+      "content": "Determina la pendiente de la recta que pasa por $(-6,-3)$ y $(7,2)$.",
+      "options": [
+        "$65$",
+        "$5$",
+        "$\\dfrac{5}{13}$",
+        "$-5$"
+      ],
+      "correct_option": "$\\dfrac{5}{13}$",
+      "difficulty": 750,
+      "distractores": {
+        "$-5$": "Cambia el signo de un término",
+        "$65$": "Multiplica en vez de dividir",
+        "$5$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P220-A3b",
+        "pagina": 220,
+        "referencia": "Actividad 3, ítem b"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Pendiente entre dos puntos",
+      "content": "Determina la pendiente de la recta que pasa por $(1{,}3,6)$ y $(2,-1)$; el primer punto usa coma decimal, es decir, $x=1{,}3$.",
+      "options": [
+        "$-9$",
+        "$-10$",
+        "$-11$",
+        "$10$"
+      ],
+      "correct_option": "$-10$",
+      "difficulty": 800,
+      "distractores": {
+        "$-9$": "Se equivoca por uno en la cuenta",
+        "$-11$": "Se equivoca por uno en la cuenta",
+        "$10$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P220-A3c",
+        "pagina": 220,
+        "referencia": "Actividad 3, ítem c"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Pendiente entre dos puntos",
+      "content": "Determina la pendiente de la recta que pasa por $(6{,}5,-1)$ y $(4,-7)$; el primer punto tiene $x=6{,}5$.",
+      "options": [
+        "$15$",
+        "$\\dfrac{12}{5}$",
+        "$\\dfrac{4}{7}$",
+        "$-\\dfrac{16}{5}$"
+      ],
+      "correct_option": "$\\dfrac{12}{5}$",
+      "difficulty": 800,
+      "distractores": {
+        "$\\dfrac{4}{7}$": "Cambia el signo de un término",
+        "$15$": "Multiplica en vez de dividir",
+        "$-\\dfrac{16}{5}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P220-A3d",
+        "pagina": 220,
+        "referencia": "Actividad 3, ítem d"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Pendiente entre dos puntos",
+      "content": "Determina la pendiente de la recta que pasa por $(-4,5)$ y $(6,3)$.",
+      "options": [
+        "$\\dfrac{4}{5}$",
+        "$-\\dfrac{1}{5}$",
+        "$-20$",
+        "$-\\dfrac{4}{5}$"
+      ],
+      "correct_option": "$-\\dfrac{1}{5}$",
+      "difficulty": 750,
+      "distractores": {
+        "$\\dfrac{4}{5}$": "Cambia el signo de un término",
+        "$-20$": "Multiplica en vez de dividir",
+        "$-\\dfrac{4}{5}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P220-A3e",
+        "pagina": 220,
+        "referencia": "Actividad 3, ítem e"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Pendiente entre dos puntos",
+      "content": "Determina la pendiente de la recta que pasa por $(-8,-3)$ y $(-5,-4)$.",
+      "options": [
+        "$-\\dfrac{7}{3}$",
+        "$\\dfrac{1}{13}$",
+        "$-\\dfrac{1}{3}$",
+        "$-3$"
+      ],
+      "correct_option": "$-\\dfrac{1}{3}$",
+      "difficulty": 750,
+      "distractores": {
+        "$\\dfrac{1}{13}$": "Cambia el signo de un término",
+        "$-3$": "Multiplica en vez de dividir",
+        "$-\\dfrac{7}{3}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P220-A3f",
+        "pagina": 220,
+        "referencia": "Actividad 3, ítem f"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Pendiente entre dos puntos",
+      "content": "Determina la pendiente de la recta que pasa por $(\\frac14,4)$ y $(6,\\frac13)$.",
+      "options": [
+        "$\\dfrac{44}{75}$",
+        "$-\\dfrac{253}{12}$",
+        "$-\\dfrac{44}{75}$",
+        "$-\\dfrac{44}{69}$"
+      ],
+      "correct_option": "$-\\dfrac{44}{69}$",
+      "difficulty": 900,
+      "distractores": {
+        "$-\\dfrac{44}{75}$": "Cambia el signo de un término",
+        "$-\\dfrac{253}{12}$": "Multiplica en vez de dividir",
+        "$\\dfrac{44}{75}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P220-A3g",
+        "pagina": 220,
+        "referencia": "Actividad 3, ítem g"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Pendiente entre dos puntos",
+      "content": "Determina la pendiente de la recta que pasa por $(-\\frac43,2)$ y $(\\frac75,-\\frac83)$.",
+      "options": [
+        "$-\\dfrac{574}{45}$",
+        "$70$",
+        "$-\\dfrac{70}{41}$",
+        "$-\\dfrac{10}{41}$"
+      ],
+      "correct_option": "$-\\dfrac{70}{41}$",
+      "difficulty": 950,
+      "distractores": {
+        "$70$": "Cambia el signo de un término",
+        "$-\\dfrac{574}{45}$": "Multiplica en vez de dividir",
+        "$-\\dfrac{10}{41}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P220-A3h",
+        "pagina": 220,
+        "referencia": "Actividad 3, ítem h"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación con punto y pendiente",
+      "content": "Halla la ecuación de la recta que pasa por $N(3,1)$ y tiene pendiente $m=2$.",
+      "options": [
+        "$y = 2 \\left(x - 3\\right) + 1$",
+        "$y = 2 \\left(- x - 3\\right) + 1$",
+        "$y = 2 \\left(x + 3\\right) + 1$",
+        "$y = 1 - 2 \\left(x - 3\\right)$"
+      ],
+      "correct_option": "$y = 2 \\left(x - 3\\right) + 1$",
+      "difficulty": 700,
+      "distractores": {
+        "$y = 1 - 2 \\left(x - 3\\right)$": "Cambia el signo de un término",
+        "$y = 2 \\left(x + 3\\right) + 1$": "Cambia el signo de un término",
+        "$y = 2 \\left(- x - 3\\right) + 1$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P225-A1a",
+        "pagina": 225,
+        "referencia": "Actividad 1, ítem a"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación con punto y pendiente",
+      "content": "Halla la ecuación de la recta que pasa por $R(4,5)$ y tiene pendiente $m=-3$.",
+      "options": [
+        "$y = 5 - 6 \\left(x - 4\\right)$",
+        "$y = 5 - 3 \\left(x - 4\\right)$",
+        "$y = 3 \\left(x - 4\\right) + 5$",
+        "$y = 5 - 3 \\left(- x - 4\\right)$"
+      ],
+      "correct_option": "$y = 5 - 3 \\left(x - 4\\right)$",
+      "difficulty": 700,
+      "distractores": {
+        "$y = 5 - 3 \\left(- x - 4\\right)$": "Cambia el signo de un término",
+        "$y = 5 - 6 \\left(x - 4\\right)$": "Se equivoca en un coeficiente",
+        "$y = 3 \\left(x - 4\\right) + 5$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P225-A1b",
+        "pagina": 225,
+        "referencia": "Actividad 1, ítem b"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación con punto y pendiente",
+      "content": "Halla la ecuación de la recta que pasa por $P(4,-2)$ y tiene pendiente $m=3$.",
+      "options": [
+        "$y = 3 \\left(x - 4\\right) - 2$",
+        "$y = 6 \\left(x - 4\\right) - 2$",
+        "$y = 3 \\left(- x - 4\\right) - 2$",
+        "$y = - 3 \\left(x - 4\\right) - 2$"
+      ],
+      "correct_option": "$y = 3 \\left(x - 4\\right) - 2$",
+      "difficulty": 700,
+      "distractores": {
+        "$y = - 3 \\left(x - 4\\right) - 2$": "Cambia el signo de un término",
+        "$y = 6 \\left(x - 4\\right) - 2$": "Se equivoca en un coeficiente",
+        "$y = 3 \\left(- x - 4\\right) - 2$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P225-A1c",
+        "pagina": 225,
+        "referencia": "Actividad 1, ítem c"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación con punto y pendiente",
+      "content": "Halla la ecuación de la recta que pasa por $Q(5,2)$ y tiene pendiente $m=1$.",
+      "options": [
+        "$y = x + 2$",
+        "$y = x - 5 + 2$",
+        "$y = x + 2 + 5$",
+        "$y = x - 5 - 2$"
+      ],
+      "correct_option": "$y = x - 5 + 2$",
+      "difficulty": 650,
+      "distractores": {
+        "$y = x - 5 - 2$": "Cambia el signo de un término",
+        "$y = x + 2$": "Omite un término",
+        "$y = x + 2 + 5$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P225-A1d",
+        "pagina": 225,
+        "referencia": "Actividad 1, ítem d"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación con punto y pendiente",
+      "content": "Halla la ecuación de la recta que pasa por $W(-1,3)$ y tiene pendiente $m=-2$.",
+      "options": [
+        "$y = - 2 \\left(x + 1\\right) - 3$",
+        "$y = 3 - 2 \\left(1 - x\\right)$",
+        "$y = 3 - 2 \\left(x - 1\\right)$",
+        "$y = 3 - 2 \\left(x + 1\\right)$"
+      ],
+      "correct_option": "$y = 3 - 2 \\left(x + 1\\right)$",
+      "difficulty": 700,
+      "distractores": {
+        "$y = 3 - 2 \\left(1 - x\\right)$": "Cambia el signo de un término",
+        "$y = - 2 \\left(x + 1\\right) - 3$": "Cambia el signo de un término",
+        "$y = 3 - 2 \\left(x - 1\\right)$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P225-A1e",
+        "pagina": 225,
+        "referencia": "Actividad 1, ítem e"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación con punto y pendiente",
+      "content": "Halla la ecuación de la recta que pasa por $E(8,-3)$ y tiene pendiente $m=-10$.",
+      "options": [
+        "$y = - 5 \\left(x - 8\\right) - 3$",
+        "$y = - 10 \\left(x - 8\\right) - 3$",
+        "$y = 10 \\left(x - 8\\right) - 3$",
+        "$y = - 10 \\left(- x - 8\\right) - 3$"
+      ],
+      "correct_option": "$y = - 10 \\left(x - 8\\right) - 3$",
+      "difficulty": 750,
+      "distractores": {
+        "$y = - 10 \\left(- x - 8\\right) - 3$": "Cambia el signo de un término",
+        "$y = - 5 \\left(x - 8\\right) - 3$": "Se equivoca en un coeficiente",
+        "$y = 10 \\left(x - 8\\right) - 3$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P225-A1f",
+        "pagina": 225,
+        "referencia": "Actividad 1, ítem f"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación con punto y pendiente",
+      "content": "Halla la ecuación de la recta que pasa por $T(-2,-1)$ y tiene pendiente $m=4$.",
+      "options": [
+        "$y = 4 \\left(x + 2\\right) - 1$",
+        "$y = 4 \\left(x - 2\\right) - 1$",
+        "$y = - 4 \\left(x + 2\\right) - 1$",
+        "$y = 2 \\left(x + 2\\right) - 1$"
+      ],
+      "correct_option": "$y = 4 \\left(x + 2\\right) - 1$",
+      "difficulty": 700,
+      "distractores": {
+        "$y = - 4 \\left(x + 2\\right) - 1$": "Cambia el signo de un término",
+        "$y = 2 \\left(x + 2\\right) - 1$": "Se equivoca en un coeficiente",
+        "$y = 4 \\left(x - 2\\right) - 1$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P225-A1g",
+        "pagina": 225,
+        "referencia": "Actividad 1, ítem g"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación con punto y pendiente",
+      "content": "Halla la ecuación de la recta que pasa por $Z(-4,-5)$ y tiene pendiente $m=8$.",
+      "options": [
+        "$y = 8 \\left(x + 4\\right) - 5$",
+        "$y = 4 \\left(x + 4\\right) - 5$",
+        "$y = - 8 \\left(x + 4\\right) - 5$",
+        "$y = 8 \\left(4 - x\\right) - 5$"
+      ],
+      "correct_option": "$y = 8 \\left(x + 4\\right) - 5$",
+      "difficulty": 750,
+      "distractores": {
+        "$y = - 8 \\left(x + 4\\right) - 5$": "Cambia el signo de un término",
+        "$y = 4 \\left(x + 4\\right) - 5$": "Se equivoca en un coeficiente",
+        "$y = 8 \\left(4 - x\\right) - 5$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P225-A1h",
+        "pagina": 225,
+        "referencia": "Actividad 1, ítem h"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación con punto y pendiente",
+      "content": "Halla la ecuación de la recta que pasa por $R(-3,-10)$ y tiene pendiente $m=-5$.",
+      "options": [
+        "$y = - 5 \\left(3 - x\\right) - 10$",
+        "$y = - 10 \\left(x + 3\\right) - 10$",
+        "$y = - 5 \\left(x + 3\\right) - 10$",
+        "$y = - 5 \\left(x - 3\\right) - 10$"
+      ],
+      "correct_option": "$y = - 5 \\left(x + 3\\right) - 10$",
+      "difficulty": 750,
+      "distractores": {
+        "$y = - 5 \\left(x - 3\\right) - 10$": "Cambia el signo de un término",
+        "$y = - 10 \\left(x + 3\\right) - 10$": "Se equivoca en un coeficiente",
+        "$y = - 5 \\left(3 - x\\right) - 10$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P225-A1i",
+        "pagina": 225,
+        "referencia": "Actividad 1, ítem i"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Modelo de estatura masculina",
+      "content": "La estatura $E$ de un hombre equivale al triple de la longitud $H$ de su húmero más una constante. Si un hombre de 170 cm tiene un húmero de 33 cm, halla la ecuación.",
+      "options": [
+        "$y = 3 \\left(h - 33\\right) - 170$",
+        "$y = 3 \\left(h + 33\\right) + 170$",
+        "$y = 6 \\left(h - 33\\right) + 170$",
+        "$y = 3 \\left(h - 33\\right) + 170$"
+      ],
+      "correct_option": "$y = 3 \\left(h - 33\\right) + 170$",
+      "difficulty": 800,
+      "distractores": {
+        "$y = 3 \\left(h - 33\\right) - 170$": "Cambia el signo de un término",
+        "$y = 6 \\left(h - 33\\right) + 170$": "Se equivoca en un coeficiente",
+        "$y = 3 \\left(h + 33\\right) + 170$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P225-A6",
+        "pagina": 225,
+        "referencia": "Actividad 6"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Rectas de un cuadrilátero",
+      "content": "Para el cuadrilátero con $A(-3,2)$, $B(1,-5)$, $C(8,1)$ y $D(4,4)$, halla la ecuación de la diagonal $AC$.",
+      "options": [
+        "$y = \\frac{- x - 3}{11} + 2$",
+        "$y = \\left(- x - 3\\right) + 2$",
+        "$y = 2 - \\frac{- x - 3}{11}$",
+        "$y = \\frac{3 - x}{11} + 2$"
+      ],
+      "correct_option": "$y = \\frac{- x - 3}{11} + 2$",
+      "difficulty": 850,
+      "distractores": {
+        "$y = 2 - \\frac{- x - 3}{11}$": "Cambia el signo de un término",
+        "$y = \\left(- x - 3\\right) + 2$": "Olvida el denominador",
+        "$y = \\frac{3 - x}{11} + 2$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P225-A8aAC",
+        "pagina": 225,
+        "referencia": "Actividad 8, ítem a, diagonal AC"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Rectas de un cuadrilátero",
+      "content": "Para el cuadrilátero con $A(-3,2)$, $B(1,-5)$, $C(8,1)$ y $D(4,4)$, halla la ecuación de la diagonal $BD$.",
+      "options": [
+        "$y = 3 \\left(x - 1\\right) + 5$",
+        "$y = 3 \\left(x + 1\\right) - 5$",
+        "$y = 6 \\left(x - 1\\right) - 5$",
+        "$y = 3 \\left(x - 1\\right) - 5$"
+      ],
+      "correct_option": "$y = 3 \\left(x - 1\\right) - 5$",
+      "difficulty": 800,
+      "distractores": {
+        "$y = 3 \\left(x - 1\\right) + 5$": "Cambia el signo de un término",
+        "$y = 6 \\left(x - 1\\right) - 5$": "Se equivoca en un coeficiente",
+        "$y = 3 \\left(x + 1\\right) - 5$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P225-A8aBD",
+        "pagina": 225,
+        "referencia": "Actividad 8, ítem a, diagonal BD"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Rectas de un cuadrilátero",
+      "content": "Halla la ecuación del lado $AB$ del cuadrilátero $A(-3,2)$, $B(1,-5)$, $C(8,1)$, $D(4,4)$.",
+      "options": [
+        "$y = - \\frac{7 \\left(x + 3\\right)}{4} + 2$",
+        "$y = \\frac{7 \\left(x + 3\\right)}{4} + 2$",
+        "$y = 2 - 7 \\left(x + 3\\right)$",
+        "$y = - \\frac{7 \\left(x + 3\\right)}{4} - 2$"
+      ],
+      "correct_option": "$y = - \\frac{7 \\left(x + 3\\right)}{4} + 2$",
+      "difficulty": 850,
+      "distractores": {
+        "$y = \\frac{7 \\left(x + 3\\right)}{4} + 2$": "Cambia el signo de un término",
+        "$y = 2 - 7 \\left(x + 3\\right)$": "Olvida el denominador",
+        "$y = - \\frac{7 \\left(x + 3\\right)}{4} - 2$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P225-A8bAB",
+        "pagina": 225,
+        "referencia": "Actividad 8, ítem b, lado AB"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Rectas de un cuadrilátero",
+      "content": "Halla la ecuación del lado $BC$ del cuadrilátero $A(-3,2)$, $B(1,-5)$, $C(8,1)$, $D(4,4)$.",
+      "options": [
+        "$y = 6 \\left(x - 1\\right) - 5$",
+        "$y = \\frac{6 \\left(x + 1\\right)}{7} - 5$",
+        "$y = \\frac{6 \\left(- x - 1\\right)}{7} - 5$",
+        "$y = \\frac{6 \\left(x - 1\\right)}{7} - 5$"
+      ],
+      "correct_option": "$y = \\frac{6 \\left(x - 1\\right)}{7} - 5$",
+      "difficulty": 850,
+      "distractores": {
+        "$y = \\frac{6 \\left(- x - 1\\right)}{7} - 5$": "Cambia el signo de un término",
+        "$y = 6 \\left(x - 1\\right) - 5$": "Olvida el denominador",
+        "$y = \\frac{6 \\left(x + 1\\right)}{7} - 5$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P225-A8bBC",
+        "pagina": 225,
+        "referencia": "Actividad 8, ítem b, lado BC"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Rectas de un cuadrilátero",
+      "content": "Halla la ecuación del lado $CD$ del cuadrilátero $A(-3,2)$, $B(1,-5)$, $C(8,1)$, $D(4,4)$.",
+      "options": [
+        "$y = - \\frac{3 \\left(- x - 8\\right)}{4} + 1$",
+        "$y = 1 - 3 \\left(x - 8\\right)$",
+        "$y = - \\frac{3 \\left(x + 8\\right)}{4} + 1$",
+        "$y = - \\frac{3 \\left(x - 8\\right)}{4} + 1$"
+      ],
+      "correct_option": "$y = - \\frac{3 \\left(x - 8\\right)}{4} + 1$",
+      "difficulty": 850,
+      "distractores": {
+        "$y = - \\frac{3 \\left(x + 8\\right)}{4} + 1$": "Cambia el signo de un término",
+        "$y = 1 - 3 \\left(x - 8\\right)$": "Olvida el denominador",
+        "$y = - \\frac{3 \\left(- x - 8\\right)}{4} + 1$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P225-A8bCD",
+        "pagina": 225,
+        "referencia": "Actividad 8, ítem b, lado CD"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Rectas de un cuadrilátero",
+      "content": "Halla la ecuación del lado $DA$ del cuadrilátero $A(-3,2)$, $B(1,-5)$, $C(8,1)$, $D(4,4)$.",
+      "options": [
+        "$y = 2 \\left(x - 4\\right) + 4$",
+        "$y = \\frac{2 \\left(x - 4\\right)}{7} + 4$",
+        "$y = - \\frac{2 \\left(x - 4\\right)}{7} + 4$",
+        "$y = \\frac{2 \\left(- x - 4\\right)}{7} + 4$"
+      ],
+      "correct_option": "$y = \\frac{2 \\left(x - 4\\right)}{7} + 4$",
+      "difficulty": 850,
+      "distractores": {
+        "$y = \\frac{2 \\left(- x - 4\\right)}{7} + 4$": "Cambia el signo de un término",
+        "$y = 2 \\left(x - 4\\right) + 4$": "Olvida el denominador",
+        "$y = - \\frac{2 \\left(x - 4\\right)}{7} + 4$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P225-A8bDA",
+        "pagina": 225,
+        "referencia": "Actividad 8, ítem b, lado DA"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Recta paralela por un punto",
+      "content": "Halla la ecuación de la recta paralela a $y=7x-4$ que pasa por $M(1,2)$.",
+      "options": [
+        "$y = 14 \\left(x - 1\\right) + 2$",
+        "$y = 7 \\left(x - 1\\right) + 2$",
+        "$y = 7 \\left(- x - 1\\right) + 2$",
+        "$y = 2 - 7 \\left(x - 1\\right)$"
+      ],
+      "correct_option": "$y = 7 \\left(x - 1\\right) + 2$",
+      "difficulty": 700,
+      "distractores": {
+        "$y = 7 \\left(- x - 1\\right) + 2$": "Cambia el signo de un término",
+        "$y = 14 \\left(x - 1\\right) + 2$": "Se equivoca en un coeficiente",
+        "$y = 2 - 7 \\left(x - 1\\right)$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P232-A4a",
+        "pagina": 232,
+        "referencia": "Actividad 4, ítem a"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Recta paralela por un punto",
+      "content": "Halla la ecuación de la recta paralela a $3x+6y-2=0$ que pasa por $N(3,0)$.",
+      "options": [
+        "$y = \\frac{x + 3}{2}$",
+        "$y = \\frac{- x - 3}{2}$",
+        "$y = \\frac{3 - x}{2}$",
+        "$y = 3 - x$"
+      ],
+      "correct_option": "$y = \\frac{3 - x}{2}$",
+      "difficulty": 750,
+      "distractores": {
+        "$y = 3 - x$": "Olvida el denominador",
+        "$y = \\frac{x + 3}{2}$": "Cambia el signo de un término",
+        "$y = \\frac{- x - 3}{2}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P232-A4b",
+        "pagina": 232,
+        "referencia": "Actividad 4, ítem b"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Recta paralela por un punto",
+      "content": "Halla la ecuación de la recta paralela a $y=-\\frac34x-16$ que pasa por $P(\\frac13,\\frac25)$.",
+      "options": [
+        "$y = - 3 \\left(x - \\frac{1}{3}\\right) + \\frac{2}{5}$",
+        "$y = - \\frac{3 \\left(x - \\frac{1}{3}\\right)}{4} + \\frac{2}{5}$",
+        "$y = \\frac{3 \\left(x - \\frac{1}{3}\\right)}{4} + \\frac{2}{5}$",
+        "$y = - \\frac{3 \\left(- x - \\frac{1}{3}\\right)}{4} + \\frac{2}{5}$"
+      ],
+      "correct_option": "$y = - \\frac{3 \\left(x - \\frac{1}{3}\\right)}{4} + \\frac{2}{5}$",
+      "difficulty": 800,
+      "distractores": {
+        "$y = - \\frac{3 \\left(- x - \\frac{1}{3}\\right)}{4} + \\frac{2}{5}$": "Cambia el signo de un término",
+        "$y = - 3 \\left(x - \\frac{1}{3}\\right) + \\frac{2}{5}$": "Olvida el denominador",
+        "$y = \\frac{3 \\left(x - \\frac{1}{3}\\right)}{4} + \\frac{2}{5}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P232-A4c",
+        "pagina": 232,
+        "referencia": "Actividad 4, ítem c"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Recta paralela por un punto",
+      "content": "Halla la ecuación de la recta paralela a $4x+y-2=0$ que pasa por $Q(-\\frac13,-\\frac72)$.",
+      "options": [
+        "$y = - 4 \\left(x + \\frac{1}{3}\\right) + \\frac{7}{2}$",
+        "$y = - 4 \\left(x - \\frac{1}{3}\\right) - \\frac{7}{2}$",
+        "$y = - 2 \\left(x + \\frac{1}{3}\\right) - \\frac{7}{2}$",
+        "$y = - 4 \\left(x + \\frac{1}{3}\\right) - \\frac{7}{2}$"
+      ],
+      "correct_option": "$y = - 4 \\left(x + \\frac{1}{3}\\right) - \\frac{7}{2}$",
+      "difficulty": 800,
+      "distractores": {
+        "$y = - 4 \\left(x - \\frac{1}{3}\\right) - \\frac{7}{2}$": "Cambia el signo de un término",
+        "$y = - 2 \\left(x + \\frac{1}{3}\\right) - \\frac{7}{2}$": "Se equivoca en un coeficiente",
+        "$y = - 4 \\left(x + \\frac{1}{3}\\right) + \\frac{7}{2}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P232-A4d",
+        "pagina": 232,
+        "referencia": "Actividad 4, ítem d"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Proporcionalidad en un contexto",
+      "content": "¿Cuánta sal hay aproximadamente en $100$ litros de agua de mar si hay $25$ g por litro?",
+      "options": [
+        "$2500$ gramos de sal",
+        "$250$ gramos de sal",
+        "$2501$ gramos de sal",
+        "$25\\,000$ gramos de sal"
+      ],
+      "correct_option": "$2500$ gramos de sal",
+      "difficulty": 600,
+      "distractores": {
+        "$25\\,000$ gramos de sal": "Corre la coma un lugar",
+        "$250$ gramos de sal": "Corre la coma un lugar",
+        "$2501$ gramos de sal": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P234-A7c",
+        "pagina": 234,
+        "referencia": "Actividad 7, ítem c"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación dados pendiente e intercepto",
+      "content": "Halla la ecuación de la recta con pendiente $m=-2$ que pasa por $(0,6)$.",
+      "options": [
+        "$y = 2 x + 6$",
+        "$y = 6 - 2 x$",
+        "$y = - (6 - 2 x)$",
+        "$y = - 2 x - 6$"
+      ],
+      "correct_option": "$y = 6 - 2 x$",
+      "difficulty": 600,
+      "distractores": {
+        "$y = 2 x + 6$": "Cambia el signo de un término",
+        "$y = - 2 x - 6$": "Cambia el signo de un término",
+        "$y = - (6 - 2 x)$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P235-A11a",
+        "pagina": 235,
+        "referencia": "Actividad 11, ítem a"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación dados pendiente e intercepto",
+      "content": "Halla la ecuación de la recta con pendiente $m=-7$ que pasa por $(0,2)$.",
+      "options": [
+        "$y = 7 x + 2$",
+        "$y = 2 - 14 x$",
+        "$y = 2 - 7 x$",
+        "$y = - 7 x - 2$"
+      ],
+      "correct_option": "$y = 2 - 7 x$",
+      "difficulty": 600,
+      "distractores": {
+        "$y = - 7 x - 2$": "Cambia el signo de un término",
+        "$y = 2 - 14 x$": "Se equivoca en un coeficiente",
+        "$y = 7 x + 2$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P235-A11b",
+        "pagina": 235,
+        "referencia": "Actividad 11, ítem b"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación dados pendiente e intercepto",
+      "content": "Halla la ecuación de la recta con pendiente $m=5$ que pasa por $(0,-2)$.",
+      "options": [
+        "$y = 10 x - 2$",
+        "$y = 5 x - 2$",
+        "$y = - 5 x - 2$",
+        "$y = 5 x + 2$"
+      ],
+      "correct_option": "$y = 5 x - 2$",
+      "difficulty": 600,
+      "distractores": {
+        "$y = 5 x + 2$": "Cambia el signo de un término",
+        "$y = 10 x - 2$": "Se equivoca en un coeficiente",
+        "$y = - 5 x - 2$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P235-A11c",
+        "pagina": 235,
+        "referencia": "Actividad 11, ítem c"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación dados pendiente e intercepto",
+      "content": "Halla la ecuación de la recta con pendiente $m=\\frac52$ que pasa por $(0,\\frac12)$.",
+      "options": [
+        "$y = - \\frac{5 x}{2} + \\frac{1}{2}$",
+        "$y = 5 x + \\frac{1}{2}$",
+        "$y = \\frac{5 x}{2} + \\frac{1}{2}$",
+        "$y = \\frac{5 x}{2} - \\frac{1}{2}$"
+      ],
+      "correct_option": "$y = \\frac{5 x}{2} + \\frac{1}{2}$",
+      "difficulty": 650,
+      "distractores": {
+        "$y = - \\frac{5 x}{2} + \\frac{1}{2}$": "Cambia el signo de un término",
+        "$y = 5 x + \\frac{1}{2}$": "Olvida el denominador",
+        "$y = \\frac{5 x}{2} - \\frac{1}{2}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P235-A11d",
+        "pagina": 235,
+        "referencia": "Actividad 11, ítem d"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Modelo afín de costo",
+      "content": "¿Cuánto se paga por 32 horas de alquiler si el costo es $C(h)=5000+1500h$?",
+      "options": [
+        "$530\\,000$ pesos",
+        "$53\\,000$ pesos",
+        "$5300$ pesos",
+        "$43\\,000$ pesos"
+      ],
+      "correct_option": "$53\\,000$ pesos",
+      "difficulty": 650,
+      "distractores": {
+        "$43\\,000$ pesos": "Cambia el signo de un término",
+        "$530\\,000$ pesos": "Corre la coma un lugar",
+        "$5300$ pesos": "Corre la coma un lugar"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P235-A13b",
+        "pagina": 235,
+        "referencia": "Actividad 13, cálculo"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Rectas paralela y perpendicular por un punto",
+      "content": "Halla la recta paralela a $y=\\frac45x+2$ que pasa por $M(8,2)$.",
+      "options": [
+        "$\\frac{4 \\left(x - 8\\right)}{5} + 2$",
+        "$\\frac{4 \\left(x + 8\\right)}{5} + 2$",
+        "$- \\frac{4 \\left(x - 8\\right)}{5} + 2$",
+        "$4 \\left(x - 8\\right) + 2$"
+      ],
+      "correct_option": "$\\frac{4 \\left(x - 8\\right)}{5} + 2$",
+      "difficulty": 750,
+      "distractores": {
+        "$- \\frac{4 \\left(x - 8\\right)}{5} + 2$": "Cambia el signo de un término",
+        "$4 \\left(x - 8\\right) + 2$": "Olvida el denominador",
+        "$\\frac{4 \\left(x + 8\\right)}{5} + 2$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P235-A16-paralela",
+        "pagina": 235,
+        "referencia": "Actividad 16, recta paralela"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Rectas paralela y perpendicular por un punto",
+      "content": "Halla la recta perpendicular a $y=\\frac45x+2$ que pasa por $M(8,2)$.",
+      "options": [
+        "$2 - 5 \\left(x - 8\\right)$",
+        "$- \\frac{5 \\left(x + 8\\right)}{4} + 2$",
+        "$- \\frac{5 \\left(x - 8\\right)}{4} + 2$",
+        "$- \\frac{5 \\left(- x - 8\\right)}{4} + 2$"
+      ],
+      "correct_option": "$- \\frac{5 \\left(x - 8\\right)}{4} + 2$",
+      "difficulty": 750,
+      "distractores": {
+        "$- \\frac{5 \\left(- x - 8\\right)}{4} + 2$": "Cambia el signo de un término",
+        "$2 - 5 \\left(x - 8\\right)$": "Olvida el denominador",
+        "$- \\frac{5 \\left(x + 8\\right)}{4} + 2$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P235-A16-perpendicular",
+        "pagina": 235,
+        "referencia": "Actividad 16, recta perpendicular"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Interpretación de gráficas de movimiento",
+      "content": "¿Cuánto tiempo duró el recorrido del móvil representado desde $A=(0,0)$ hasta $D=(9,0)$?",
+      "options": [
+        "$90$ segundos",
+        "$10$ segundos",
+        "$9$ segundos",
+        "$8$ segundos"
+      ],
+      "correct_option": "$9$ segundos",
+      "difficulty": 650,
+      "distractores": {
+        "$90$ segundos": "Corre la coma un lugar",
+        "$10$ segundos": "Se equivoca por uno en la cuenta",
+        "$8$ segundos": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P215-A6b",
+        "pagina": 215,
+        "referencia": "Actividad 6, ítem b"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ángulos internos de polígonos",
+      "content": "Halla la suma de los ángulos internos de un dodecágono.",
+      "options": [
+        "$180$ grados",
+        "$1800$ grados",
+        "$2520$ grados",
+        "$18\\,000$ grados"
+      ],
+      "correct_option": "$1800$ grados",
+      "difficulty": 750,
+      "distractores": {
+        "$2520$ grados": "Cambia el signo de un término",
+        "$18\\,000$ grados": "Corre la coma un lugar",
+        "$180$ grados": "Corre la coma un lugar"
+      },
+      "fuente": {
+        "libro": "Hipertexto Matemáticas 8 (Santillana)",
+        "id": "HT8-U8-P215-A7c",
+        "pagina": 215,
+        "referencia": "Actividad 7, ítem c"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    }
+  ]
+}

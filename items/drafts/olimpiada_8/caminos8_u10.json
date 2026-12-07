@@ -1,0 +1,312 @@
+{
+  "aviso": "Borradores generados por scripts/draft_olympiad_items.py a partir de un libro de texto. Ninguno se importa mientras lleve \"borrador\": revisa enunciado, respuesta, distractores, tema y dificultad, cambia los datos si la pregunta debe ser inédita, y borra esa línea.",
+  "items": [
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Afianzo competencias: mediana",
+      "content": "Calcula la mediana de las tallas $45$, $51$, $49$, $51$, $47$, $53$, $48$, $53$, $49$, $53$, $48$, $53$, $49$, $52$, $48$, $55$, $51$, $55$, $51$, $57$, $53$, $53$, $54$, $61$, $53$, $55$, $52$, $49$, $56$, $48$, $52$, $48$, $55$, $47$, $56$, $46$, $57$, $49$, $59$, $51$, $59$, $47$, $60$, $57$, $41$, $53$, $48$, $47$, $41$, $55$, $49$, $49$, $48$, $53$, $48$, $43$, $48$, $48$, $58$ y $53$, e interprétala.",
+      "options": [
+        "$0$",
+        "$52$",
+        "$51$",
+        "$50$"
+      ],
+      "correct_option": "$51$",
+      "difficulty": 400,
+      "distractores": {
+        "$0$": "Cambia el signo de un término",
+        "$52$": "Se equivoca por uno en la cuenta",
+        "$50$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U10-P308-A32",
+        "pagina": 308,
+        "referencia": "Actividad 32"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Afianzo competencias: percentiles",
+      "content": "Calcula el percentil $95$ de las tallas $45$, $51$, $49$, $51$, $47$, $53$, $48$, $53$, $49$, $53$, $48$, $53$, $49$, $52$, $48$, $55$, $51$, $55$, $51$, $57$, $53$, $53$, $54$, $61$, $53$, $55$, $52$, $49$, $56$, $48$, $52$, $48$, $55$, $47$, $56$, $46$, $57$, $49$, $59$, $51$, $59$, $47$, $60$, $57$, $41$, $53$, $48$, $47$, $41$, $55$, $49$, $49$, $48$, $53$, $48$, $43$, $48$, $48$, $58$ y $53$, e interprétalo.",
+      "options": [
+        "$0$",
+        "$60$",
+        "$58$",
+        "$59$"
+      ],
+      "correct_option": "$59$",
+      "difficulty": 450,
+      "distractores": {
+        "$0$": "Cambia el signo de un término",
+        "$60$": "Se equivoca por uno en la cuenta",
+        "$58$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U10-P308-A33",
+        "pagina": 308,
+        "referencia": "Actividad 33"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Afianzo competencias: rango",
+      "content": "Calcula el rango de las tallas de los $60$ bebés y escribe una interpretación.",
+      "options": [
+        "$102$",
+        "$21$",
+        "$-102$",
+        "$20$"
+      ],
+      "correct_option": "$20$",
+      "difficulty": 400,
+      "distractores": {
+        "$102$": "Cambia el signo de un término",
+        "$-102$": "Cambia el signo de un término",
+        "$21$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U10-P308-A35",
+        "pagina": 308,
+        "referencia": "Actividad 35"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 250; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Lo que sabes: media aritmética",
+      "content": "Las calificaciones promedio de cuatro estudiantes son $1{,}7$; $4{,}5$; $3{,}8$ y $2{,}9$. Calcula el promedio del grupo.",
+      "options": [
+        "$\\dfrac{129}{40}$",
+        "$\\dfrac{53}{40}$",
+        "$\\dfrac{71}{40}$",
+        "$\\dfrac{19}{8}$"
+      ],
+      "correct_option": "$\\dfrac{129}{40}$",
+      "difficulty": 400,
+      "distractores": {
+        "$\\dfrac{19}{8}$": "Cambia el signo de un término",
+        "$\\dfrac{71}{40}$": "Cambia el signo de un término",
+        "$\\dfrac{53}{40}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U10-P292-A02",
+        "pagina": 292,
+        "referencia": "Actividad 2"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 200; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Medidas de tendencia central y posición",
+      "content": "Las notas de $30$ estudiantes son $75$, $85$, $82$, $92$, $80$, $90$, $67$, $89$, $90$, $77$, $88$, $70$, $89$, $91$, $96$, $79$, $79$, $80$, $97$, $76$, $40$, $85$, $90$, $67$, $45$, $60$, $79$, $82$, $99$ y $60$. Determina el promedio del grupo.",
+      "options": [
+        "$\\dfrac{2201}{30}$",
+        "$\\dfrac{793}{10}$",
+        "$\\dfrac{727}{10}$",
+        "$\\dfrac{2197}{30}$"
+      ],
+      "correct_option": "$\\dfrac{793}{10}$",
+      "difficulty": 400,
+      "distractores": {
+        "$\\dfrac{2201}{30}$": "Cambia el signo de un término",
+        "$\\dfrac{2197}{30}$": "Cambia el signo de un término",
+        "$\\dfrac{727}{10}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U10-P301-A01",
+        "pagina": 301,
+        "referencia": "Actividad 1"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Medidas de tendencia central y posición",
+      "content": "En las notas $75$, $85$, $82$, $92$, $80$, $90$, $67$, $89$, $90$, $77$, $88$, $70$, $89$, $91$, $96$, $79$, $79$, $80$, $97$, $76$, $40$, $85$, $90$, $67$, $45$, $60$, $79$, $82$, $99$ y $60$, el examen se aprueba con una nota mayor o igual que $70$. ¿Qué porcentaje aprobó?",
+      "options": [
+        "$-80$",
+        "$81$",
+        "$79$",
+        "$80$"
+      ],
+      "correct_option": "$80$",
+      "difficulty": 400,
+      "distractores": {
+        "$81$": "Se equivoca por uno en la cuenta",
+        "$79$": "Se equivoca por uno en la cuenta",
+        "$-80$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U10-P301-A02",
+        "pagina": 301,
+        "referencia": "Actividad 2"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Deciles",
+      "content": "Calcula el decil $9$ de las notas $75$, $85$, $82$, $92$, $80$, $90$, $67$, $89$, $90$, $77$, $88$, $70$, $89$, $91$, $96$, $79$, $79$, $80$, $97$, $76$, $40$, $85$, $90$, $67$, $45$, $60$, $79$, $82$, $99$ y $60$, e interprétalo.",
+      "options": [
+        "$2$",
+        "$94$",
+        "$-2$",
+        "$95$"
+      ],
+      "correct_option": "$94$",
+      "difficulty": 450,
+      "distractores": {
+        "$2$": "Cambia el signo de un término",
+        "$-2$": "Cambia el signo de un término",
+        "$95$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U10-P301-A05",
+        "pagina": 301,
+        "referencia": "Actividad 5"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Comparación con la media",
+      "content": "¿Cuántos de los pesos $54$, $56$, $67$, $65$, $87$, $56$, $55$, $58$, $47$, $61$, $48$, $66$, $59$, $49$, $65$, $48$, $78$, $49$, $49$ y $51$ están por encima del promedio?",
+      "options": [
+        "$7$",
+        "$-8$",
+        "$9$",
+        "$8$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 400,
+      "distractores": {
+        "$9$": "Se equivoca por uno en la cuenta",
+        "$7$": "Se equivoca por uno en la cuenta",
+        "$-8$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U10-P301-A13",
+        "pagina": 301,
+        "referencia": "Actividad 13"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Comparación con la media",
+      "content": "¿Cuántas de las tallas $1{,}57$; $1{,}55$; $1{,}67$; $1{,}72$; $1{,}71$; $1{,}67$; $1{,}60$; $1{,}63$; $1{,}51$; $1{,}55$; $1{,}60$; $1{,}62$; $1{,}69$; $1{,}49$; $1{,}63$; $1{,}50$; $1{,}70$; $1{,}47$; $1{,}56$ y $1{,}61$ están por debajo del promedio?",
+      "options": [
+        "$-10$",
+        "$10$",
+        "$11$",
+        "$9$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 400,
+      "distractores": {
+        "$11$": "Se equivoca por uno en la cuenta",
+        "$9$": "Se equivoca por uno en la cuenta",
+        "$-10$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U10-P301-A14",
+        "pagina": 301,
+        "referencia": "Actividad 14"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento aleatorio",
+      "subtopic": "Percentiles",
+      "content": "¿Qué talla tiene el $70%$ o menos de los estudiantes si las tallas son $1{,}57$; $1{,}55$; $1{,}67$; $1{,}72$; $1{,}71$; $1{,}67$; $1{,}60$; $1{,}63$; $1{,}51$; $1{,}55$; $1{,}60$; $1{,}62$; $1{,}69$; $1{,}49$; $1{,}63$; $1{,}50$; $1{,}70$; $1{,}47$; $1{,}56$ y $1{,}61$?",
+      "options": [
+        "$\\dfrac{33}{20}$",
+        "$\\dfrac{20}{33}$",
+        "$\\dfrac{1}{50}$",
+        "$-\\dfrac{1}{50}$"
+      ],
+      "correct_option": "$\\dfrac{33}{20}$",
+      "difficulty": 400,
+      "distractores": {
+        "$\\dfrac{1}{50}$": "Cambia el signo de un término",
+        "$-\\dfrac{1}{50}$": "Cambia el signo de un término",
+        "$\\dfrac{20}{33}$": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U10-P301-A16",
+        "pagina": 301,
+        "referencia": "Actividad 16"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    }
+  ]
+}

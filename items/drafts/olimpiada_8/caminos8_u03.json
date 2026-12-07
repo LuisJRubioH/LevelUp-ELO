@@ -1,0 +1,3236 @@
+{
+  "aviso": "Borradores generados por scripts/draft_olympiad_items.py a partir de un libro de texto. Ninguno se importa mientras lleve \"borrador\": revisa enunciado, respuesta, distractores, tema y dificultad, cambia los datos si la pregunta debe ser inédita, y borra esa línea.",
+  "items": [
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Suma de monomios semejantes",
+      "content": "Suma $3xy$ y xy.",
+      "options": [
+        "$2 x y$",
+        "$4 x y$",
+        "$4 y$",
+        "$4 x$"
+      ],
+      "correct_option": "$4 x y$",
+      "difficulty": 400,
+      "distractores": {
+        "$2 x y$": "Se equivoca en un coeficiente",
+        "$4 y$": "Deja un factor sin escribir",
+        "$4 x$": "Deja un factor sin escribir"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P056-A5",
+        "pagina": 56,
+        "referencia": "Actividad 5"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 250; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Suma de monomios semejantes",
+      "content": "Suma $5rs$ y $7rs$.",
+      "options": [
+        "$12 r$",
+        "$12 s$",
+        "$12 r s$",
+        "$6 r s$"
+      ],
+      "correct_option": "$12 r s$",
+      "difficulty": 400,
+      "distractores": {
+        "$6 r s$": "Se equivoca en un coeficiente",
+        "$12 r$": "Deja un factor sin escribir",
+        "$12 s$": "Deja un factor sin escribir"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P056-A6",
+        "pagina": 56,
+        "referencia": "Actividad 6"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 250; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Suma de monomios semejantes",
+      "content": "Suma $-2tu$, $5tu$ y $2tu$.",
+      "options": [
+        "$5 u$",
+        "$10 t u$",
+        "$5 t$",
+        "$5 t u$"
+      ],
+      "correct_option": "$5 t u$",
+      "difficulty": 400,
+      "distractores": {
+        "$10 t u$": "Se equivoca en un coeficiente",
+        "$5 t$": "Deja un factor sin escribir",
+        "$5 u$": "Deja un factor sin escribir"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P056-A7",
+        "pagina": 56,
+        "referencia": "Actividad 7"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Suma de monomios semejantes",
+      "content": "Suma $-8xy$ y $-6xy$.",
+      "options": [
+        "$- 7 x y$",
+        "$- 14 y$",
+        "$- 14 x y$",
+        "$- 14 x$"
+      ],
+      "correct_option": "$- 14 x y$",
+      "difficulty": 400,
+      "distractores": {
+        "$- 7 x y$": "Se equivoca en un coeficiente",
+        "$- 14 y$": "Deja un factor sin escribir",
+        "$- 14 x$": "Deja un factor sin escribir"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P056-A8",
+        "pagina": 56,
+        "referencia": "Actividad 8"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Suma de monomios semejantes",
+      "content": "Suma $x^{2}$, $-3x^{2}$ y $-5x^{2}$.",
+      "options": [
+        "$7 x^{2}$",
+        "$- 7 x^{3}$",
+        "$- 7 x^{2}$",
+        "$- 14 x^{2}$"
+      ],
+      "correct_option": "$- 7 x^{2}$",
+      "difficulty": 400,
+      "distractores": {
+        "$- 14 x^{2}$": "Se equivoca en un coeficiente",
+        "$- 7 x^{3}$": "Se equivoca en un exponente",
+        "$7 x^{2}$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P056-A12",
+        "pagina": 56,
+        "referencia": "Actividad 12"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Suma de monomios semejantes",
+      "content": "Suma $-3x^{2}$, $-x^{2}$ y $-2x^{2}$.",
+      "options": [
+        "$- 6 x^{2}$",
+        "$6 x^{2}$",
+        "$- 3 x^{2}$",
+        "$- 6 x^{3}$"
+      ],
+      "correct_option": "$- 6 x^{2}$",
+      "difficulty": 400,
+      "distractores": {
+        "$- 3 x^{2}$": "Se equivoca en un coeficiente",
+        "$- 6 x^{3}$": "Se equivoca en un exponente",
+        "$6 x^{2}$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P056-A14",
+        "pagina": 56,
+        "referencia": "Actividad 14"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Suma de monomios semejantes",
+      "content": "Suma $(2/5)m^{2}n$, $-4m^{2}n$ y $8m^{2}n$.",
+      "options": [
+        "$\\frac{22 m^{3} n}{5}$",
+        "$- \\frac{22 m^{2} n}{5}$",
+        "$22 m^{2} n$",
+        "$\\frac{22 m^{2} n}{5}$"
+      ],
+      "correct_option": "$\\frac{22 m^{2} n}{5}$",
+      "difficulty": 400,
+      "distractores": {
+        "$22 m^{2} n$": "Olvida el denominador",
+        "$\\frac{22 m^{3} n}{5}$": "Se equivoca en un exponente",
+        "$- \\frac{22 m^{2} n}{5}$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P056-A15",
+        "pagina": 56,
+        "referencia": "Actividad 15"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Suma de monomios semejantes",
+      "content": "Suma $(7/6)x^{2}$, $-5x^{2}$ y $-(7/6)x^{2}$.",
+      "options": [
+        "$- 5 x^{3}$",
+        "$- 10 x^{2}$",
+        "$- 5 x^{2}$",
+        "$5 x^{2}$"
+      ],
+      "correct_option": "$- 5 x^{2}$",
+      "difficulty": 400,
+      "distractores": {
+        "$- 10 x^{2}$": "Se equivoca en un coeficiente",
+        "$- 5 x^{3}$": "Se equivoca en un exponente",
+        "$5 x^{2}$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P056-A16",
+        "pagina": 56,
+        "referencia": "Actividad 16"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Suma de monomios semejantes",
+      "content": "Suma $m^{3}n^{2}$, $(1/5)m^{3}n^{2}$ y $-7m^{3}n^{2}$.",
+      "options": [
+        "$- \\frac{29}{5} m^{3} n^{2}$",
+        "$- \\frac{29}{5} m^{3} n^{3}$",
+        "$- \\frac{29}{5} m^{4} n^{2}$",
+        "$- \\frac{29}{5} n^{2}$"
+      ],
+      "correct_option": "$- \\frac{29}{5} m^{3} n^{2}$",
+      "difficulty": 400,
+      "distractores": {
+        "$- \\frac{29}{5} m^{4} n^{2}$": "Se equivoca en un exponente",
+        "$- \\frac{29}{5} n^{2}$": "Deja un factor sin escribir",
+        "$- \\frac{29}{5} m^{3} n^{3}$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P056-A17",
+        "pagina": 56,
+        "referencia": "Actividad 17"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Cuadrado mágico aditivo",
+      "content": "Halla la suma de todos los monomios del cuadrado mágico de $4\\times 4$ cuya suma por fila es $22x^{2}$.",
+      "options": [
+        "$44 x^{2}$",
+        "$88 x^{3}$",
+        "$88 x^{2}$",
+        "$- 88 x^{2}$"
+      ],
+      "correct_option": "$88 x^{2}$",
+      "difficulty": 400,
+      "distractores": {
+        "$44 x^{2}$": "Se equivoca en un coeficiente",
+        "$88 x^{3}$": "Se equivoca en un exponente",
+        "$- 88 x^{2}$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P056-A29",
+        "pagina": 56,
+        "referencia": "Actividad 29"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Perímetros con monomios",
+      "content": "Calcula el perímetro de un triángulo cuyos lados miden $3ab^{3}$, $4ab^{3}$ y $5ab^{3}$.",
+      "options": [
+        "$12 a b^{3}$",
+        "$12 b^{3}$",
+        "$6 a b^{3}$",
+        "$12 a b^{4}$"
+      ],
+      "correct_option": "$12 a b^{3}$",
+      "difficulty": 400,
+      "distractores": {
+        "$6 a b^{3}$": "Se equivoca en un coeficiente",
+        "$12 a b^{4}$": "Se equivoca en un exponente",
+        "$12 b^{3}$": "Deja un factor sin escribir"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P056-A30",
+        "pagina": 56,
+        "referencia": "Actividad 30"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Perímetros con monomios",
+      "content": "Calcula el perímetro de un trapecio cuya base superior mide $2m^{4}n$, la inferior $5m^{4}n$ y cuyos dos lados oblicuos iguales miden $3m^{4}n$ cada uno.",
+      "options": [
+        "$13 m^{4}$",
+        "$26 m^{4} n$",
+        "$13 m^{5} n$",
+        "$13 m^{4} n$"
+      ],
+      "correct_option": "$13 m^{4} n$",
+      "difficulty": 400,
+      "distractores": {
+        "$26 m^{4} n$": "Se equivoca en un coeficiente",
+        "$13 m^{5} n$": "Se equivoca en un exponente",
+        "$13 m^{4}$": "Deja un factor sin escribir"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P056-A31",
+        "pagina": 56,
+        "referencia": "Actividad 31"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Problemas de perímetro",
+      "content": "Una zona verde tiene forma de L dentro de un rectángulo de $12xy$ por $10xy$. En la esquina inferior izquierda hay un establo rectangular de $5xy$ por $4xy$. Determina la cantidad de alambre necesaria para cercar todo el perímetro de la zona verde.",
+      "options": [
+        "$22 x y$",
+        "$44 x y$",
+        "$44 y$",
+        "$44 x$"
+      ],
+      "correct_option": "$44 x y$",
+      "difficulty": 550,
+      "distractores": {
+        "$22 x y$": "Se equivoca en un coeficiente",
+        "$44 y$": "Deja un factor sin escribir",
+        "$44 x$": "Deja un factor sin escribir"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P056-A34",
+        "pagina": 56,
+        "referencia": "Actividad 34"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "División entre monomios",
+      "content": "Divide $-6m^{4}$ entre $2m^{2}$.",
+      "options": [
+        "$- 3 m^{3}$",
+        "$3 m^{2}$",
+        "$- 6 m^{2}$",
+        "$- 3 m^{2}$"
+      ],
+      "correct_option": "$- 3 m^{2}$",
+      "difficulty": 400,
+      "distractores": {
+        "$- 6 m^{2}$": "Se equivoca en un coeficiente",
+        "$- 3 m^{3}$": "Se equivoca en un exponente",
+        "$3 m^{2}$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P066-A109",
+        "pagina": 66,
+        "referencia": "Actividad 109"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "División entre monomios",
+      "content": "Divide $-8a^{4}b^{5}$ entre $2ab$.",
+      "options": [
+        "$- 4 a^{4} b^{4}$",
+        "$- 2 a^{3} b^{4}$",
+        "$- 4 a^{3} b^{4}$",
+        "$- 4 a^{3}$"
+      ],
+      "correct_option": "$- 4 a^{3} b^{4}$",
+      "difficulty": 400,
+      "distractores": {
+        "$- 2 a^{3} b^{4}$": "Se equivoca en un coeficiente",
+        "$- 4 a^{4} b^{4}$": "Se equivoca en un exponente",
+        "$- 4 a^{3}$": "Deja un factor sin escribir"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P066-A111",
+        "pagina": 66,
+        "referencia": "Actividad 111"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "División entre monomios",
+      "content": "Divide $-6m^{3}n^{4}y^{3}$ entre $3mn$.",
+      "options": [
+        "$- 2 m^{3} n^{3} y^{3}$",
+        "$- 2 m^{2} n^{4} y^{3}$",
+        "$- 2 m^{2} n^{3} y^{3}$",
+        "$- 2 m^{2} y^{3}$"
+      ],
+      "correct_option": "$- 2 m^{2} n^{3} y^{3}$",
+      "difficulty": 400,
+      "distractores": {
+        "$- 2 m^{3} n^{3} y^{3}$": "Se equivoca en un exponente",
+        "$- 2 m^{2} y^{3}$": "Deja un factor sin escribir",
+        "$- 2 m^{2} n^{4} y^{3}$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P066-A112",
+        "pagina": 66,
+        "referencia": "Actividad 112"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "División entre monomios",
+      "content": "Divide $-9x^{4}y^{2}z^{3}$ entre $3xyz^{3}$.",
+      "options": [
+        "$- 3 x^{3}$",
+        "$- 3 x^{4} y$",
+        "$- 6 x^{3} y$",
+        "$- 3 x^{3} y$"
+      ],
+      "correct_option": "$- 3 x^{3} y$",
+      "difficulty": 400,
+      "distractores": {
+        "$- 6 x^{3} y$": "Se equivoca en un coeficiente",
+        "$- 3 x^{4} y$": "Se equivoca en un exponente",
+        "$- 3 x^{3}$": "Deja un factor sin escribir"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P066-A114",
+        "pagina": 66,
+        "referencia": "Actividad 114"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "División entre monomios",
+      "content": "Divide $16w^{5}z^{3}$ entre $4w^{2}z^{3}$.",
+      "options": [
+        "$4 w^{3}$",
+        "$4 w^{4}$",
+        "$2 w^{3}$",
+        "$- 4 w^{3}$"
+      ],
+      "correct_option": "$4 w^{3}$",
+      "difficulty": 400,
+      "distractores": {
+        "$2 w^{3}$": "Se equivoca en un coeficiente",
+        "$4 w^{4}$": "Se equivoca en un exponente",
+        "$- 4 w^{3}$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P066-A116",
+        "pagina": 66,
+        "referencia": "Actividad 116"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "División entre monomios",
+      "content": "Divide $4w^{8}y^{6}$ entre $-2wy$.",
+      "options": [
+        "$- 2 w^{7} y^{5}$",
+        "$- 2 w^{8} y^{5}$",
+        "$- 2 y^{5}$",
+        "$- 2 w^{7} y^{6}$"
+      ],
+      "correct_option": "$- 2 w^{7} y^{5}$",
+      "difficulty": 400,
+      "distractores": {
+        "$- 2 w^{8} y^{5}$": "Se equivoca en un exponente",
+        "$- 2 y^{5}$": "Deja un factor sin escribir",
+        "$- 2 w^{7} y^{6}$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P066-A117",
+        "pagina": 66,
+        "referencia": "Actividad 117"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Corrección de divisiones de polinomios",
+      "content": "Revisa y corrige: $(8x^{4}y^{3}-2xy)/(4xy)=2x^{2}y^{2}$.",
+      "options": [
+        "$2 x^{3} y^{2} + \\frac{1}{2}$",
+        "$- 2 x^{3} y^{2} - \\frac{1}{2}$",
+        "$2 x^{3} y^{3} - \\frac{1}{2}$",
+        "$2 x^{3} y^{2} - \\frac{1}{2}$"
+      ],
+      "correct_option": "$2 x^{3} y^{2} - \\frac{1}{2}$",
+      "difficulty": 550,
+      "distractores": {
+        "$2 x^{3} y^{2} + \\frac{1}{2}$": "Cambia el signo de un término",
+        "$2 x^{3} y^{3} - \\frac{1}{2}$": "Se equivoca en un exponente",
+        "$- 2 x^{3} y^{2} - \\frac{1}{2}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P066-A122",
+        "pagina": 66,
+        "referencia": "Actividad 122"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Corrección de divisiones de polinomios",
+      "content": "Revisa y corrige: $(-(6/5)p^{7}q^{5}+(5/3)p^{3}q^{2})/(-7p^{3}q^{2})=(7/3)p^{2}q$.",
+      "options": [
+        "$\\frac{6 p^{4} q^{4}}{35} - \\frac{5}{21}$",
+        "$- \\frac{6 p^{4} q^{3}}{35} - \\frac{5}{21}$",
+        "$\\frac{6 p^{4} q^{3}}{35} - \\frac{5}{21}$",
+        "$6 p^{4} q^{3} - \\frac{5}{21}$"
+      ],
+      "correct_option": "$\\frac{6 p^{4} q^{3}}{35} - \\frac{5}{21}$",
+      "difficulty": 700,
+      "distractores": {
+        "$- \\frac{6 p^{4} q^{3}}{35} - \\frac{5}{21}$": "Cambia el signo de un término",
+        "$6 p^{4} q^{3} - \\frac{5}{21}$": "Olvida el denominador",
+        "$\\frac{6 p^{4} q^{4}}{35} - \\frac{5}{21}$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P066-A123",
+        "pagina": 66,
+        "referencia": "Actividad 123"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Corrección de divisiones con exponentes literales",
+      "content": "Revisa y corrige: $(7m^{a} n^{b}-5m^{d} n^{b})/(-(4/5)n^{c})=-(35/4)m^{a} n^{b-c}$.",
+      "options": [
+        "$- \\frac{35}{4} m^{a} n^{b - c} + \\frac{25 m^{d} n^{b - c}}{4}$",
+        "$- \\frac{35}{4} m^{a} n^{b - c} + \\frac{25 m^{d} n^{b + c}}{4}$",
+        "$\\frac{35 m^{a} n^{b - c}}{4} + \\frac{25 m^{d} n^{b - c}}{4}$",
+        "$- \\frac{35}{4} m^{a} n^{b - c} + 25 m^{d} n^{b - c}$"
+      ],
+      "correct_option": "$- \\frac{35}{4} m^{a} n^{b - c} + \\frac{25 m^{d} n^{b - c}}{4}$",
+      "difficulty": 850,
+      "distractores": {
+        "$- \\frac{35}{4} m^{a} n^{b - c} + \\frac{25 m^{d} n^{b + c}}{4}$": "Cambia el signo de un término",
+        "$- \\frac{35}{4} m^{a} n^{b - c} + 25 m^{d} n^{b - c}$": "Olvida el denominador",
+        "$\\frac{35 m^{a} n^{b - c}}{4} + \\frac{25 m^{d} n^{b - c}}{4}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P066-A124",
+        "pagina": 66,
+        "referencia": "Actividad 124"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Corrección de divisiones con exponentes literales",
+      "content": "Revisa y corrige la división $[-(3/5)s^{3a-2}t^{b+4}u^{3-a}]/[(-5/2)s^{a+2}t^{-b-4}u^{-4+a}]$.",
+      "options": [
+        "$\\frac{6 s^{2 a - 4} t^{2 b + 8} u^{2 a + 7}}{25}$",
+        "$\\frac{6 s^{2 a - 4} t^{2 b + 8} u^{- 2 a - 7}}{25}$",
+        "$6 s^{2 a - 4} t^{2 b + 8} u^{7 - 2 a}$",
+        "$\\frac{6 s^{2 a - 4} t^{2 b + 8} u^{7 - 2 a}}{25}$"
+      ],
+      "correct_option": "$\\frac{6 s^{2 a - 4} t^{2 b + 8} u^{7 - 2 a}}{25}$",
+      "difficulty": 900,
+      "distractores": {
+        "$6 s^{2 a - 4} t^{2 b + 8} u^{7 - 2 a}$": "Olvida el denominador",
+        "$\\frac{6 s^{2 a - 4} t^{2 b + 8} u^{2 a + 7}}{25}$": "Cambia el signo de un término",
+        "$\\frac{6 s^{2 a - 4} t^{2 b + 8} u^{- 2 a - 7}}{25}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P066-A125",
+        "pagina": 66,
+        "referencia": "Actividad 125"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Área de la base a partir del volumen",
+      "content": "Un prisma de altura $2m$ tiene volumen $6m^{2}-mn-2n^{2}m$. Halla un polinomio que exprese el área del triángulo de la base.",
+      "options": [
+        "$6 m - n^{2} - \\frac{1}{2} n$",
+        "$3 m + n^{2} - \\frac{1}{2} n$",
+        "$3 m - n^{2} - \\frac{1}{2} n$",
+        "$- n^{2} - \\frac{1}{2} n$"
+      ],
+      "correct_option": "$3 m - n^{2} - \\frac{1}{2} n$",
+      "difficulty": 600,
+      "distractores": {
+        "$3 m + n^{2} - \\frac{1}{2} n$": "Cambia el signo de un término",
+        "$- n^{2} - \\frac{1}{2} n$": "Omite un término",
+        "$6 m - n^{2} - \\frac{1}{2} n$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P066-A130",
+        "pagina": 66,
+        "referencia": "Actividad 130"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Problemas de división de polinomios",
+      "content": "Catalina compra $27y^{6}z^{5}x^{3}+9y^{5}z^{4}x^{3}$ metros de hilo y usa $3y^{5}z^{2}x^{3}$ metros por vestido. Halla la expresión para la cantidad de vestidos que puede confeccionar.",
+      "options": [
+        "$9 y z^{4} + 3 z^{2}$",
+        "$- 9 y z^{3} + 3 z^{2}$",
+        "$9 y z^{3} + 3 z^{2}$",
+        "$9 y z^{3} + 6 z^{2}$"
+      ],
+      "correct_option": "$9 y z^{3} + 3 z^{2}$",
+      "difficulty": 650,
+      "distractores": {
+        "$- 9 y z^{3} + 3 z^{2}$": "Cambia el signo de un término",
+        "$9 y z^{3} + 6 z^{2}$": "Se equivoca en un coeficiente",
+        "$9 y z^{4} + 3 z^{2}$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P066-A131",
+        "pagina": 66,
+        "referencia": "Actividad 131"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Problemas de división de polinomios",
+      "content": "Si Catalina utiliza $12y^{5}z^{4}x^{3}+18y^{5}z^{4}x^{4}$ metros de hilo y conserva un consumo de $3y^{5}z^{2}x^{3}$ por vestido, ¿cuántos vestidos confeccionará?",
+      "options": [
+        "$6 x z^{2} - 4 z^{2}$",
+        "$6 x z^{2} + 4 z^{2}$",
+        "$3 x z^{2} + 4 z^{2}$",
+        "$6 x z^{3} + 4 z^{2}$"
+      ],
+      "correct_option": "$6 x z^{2} + 4 z^{2}$",
+      "difficulty": 650,
+      "distractores": {
+        "$6 x z^{2} - 4 z^{2}$": "Cambia el signo de un término",
+        "$3 x z^{2} + 4 z^{2}$": "Se equivoca en un coeficiente",
+        "$6 x z^{3} + 4 z^{2}$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P066-A132",
+        "pagina": 66,
+        "referencia": "Actividad 132"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Problemas de división de polinomios",
+      "content": "Si el grupo tiene $30$ estudiantes, ¿cuántas boletas debe vender cada estudiante según $(80x^{2}+40x)/(20x)$?",
+      "options": [
+        "$123$",
+        "$118$",
+        "$-118$",
+        "$122$"
+      ],
+      "correct_option": "$122$",
+      "difficulty": 400,
+      "distractores": {
+        "$118$": "Cambia el signo de un término",
+        "$-118$": "Cambia el signo de un término",
+        "$123$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P066-A134",
+        "pagina": 66,
+        "referencia": "Actividad 134"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Problemas con división de polinomios",
+      "content": "Camilo compra $24x^{4}+14x^{3}+10x^{2}+2x+15$ metros de alambre. El perímetro del terreno es $8x^{2}+2x$ y sobran $15$ metros. Halla cuántas vueltas puede dar al terreno.",
+      "options": [
+        "$6 x^{2} + x + 1$",
+        "$3 x^{2} + 1$",
+        "$3 x^{2} + x + 1$",
+        "$3 x^{2} - x + 1$"
+      ],
+      "correct_option": "$3 x^{2} + x + 1$",
+      "difficulty": 750,
+      "distractores": {
+        "$3 x^{2} - x + 1$": "Cambia el signo de un término",
+        "$3 x^{2} + 1$": "Omite un término",
+        "$6 x^{2} + x + 1$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P068-A150",
+        "pagina": 68,
+        "referencia": "Actividad 150"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Problemas con división de polinomios",
+      "content": "Un ciclista recorre una distancia $2x^{3}-4x-2$ con velocidad constante $2x+2$. Escribe la expresión del tiempo empleado.",
+      "options": [
+        "$x^{2} - x - 1$",
+        "$x^{3} - x - 1$",
+        "$- x^{2} - x - 1$",
+        "$x^{2} - x$"
+      ],
+      "correct_option": "$x^{2} - x - 1$",
+      "difficulty": 600,
+      "distractores": {
+        "$- x^{2} - x - 1$": "Cambia el signo de un término",
+        "$x^{2} - x$": "Omite un término",
+        "$x^{3} - x - 1$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P068-A151",
+        "pagina": 68,
+        "referencia": "Actividad 151"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Problemas con división de polinomios",
+      "content": "El volumen de un cono es $8t^{4}+14t^{3}+23t^{2}+5t$ y (1/3)πr²=2t³+3t²+5t. Determina su altura h.",
+      "options": [
+        "$2 t + 1$",
+        "$1 - 4 t$",
+        "$4 t + 1$",
+        "$4 t - 1$"
+      ],
+      "correct_option": "$4 t + 1$",
+      "difficulty": 700,
+      "distractores": {
+        "$1 - 4 t$": "Cambia el signo de un término",
+        "$2 t + 1$": "Se equivoca en un coeficiente",
+        "$4 t - 1$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P068-A152",
+        "pagina": 68,
+        "referencia": "Actividad 152"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Factor faltante mediante división",
+      "content": "El polinomio $30m^{3}n^{2}-45m^{2}n^{4}$ tiene tres factores. Si dos son $3m$ y $-5mn$, halla el tercero.",
+      "options": [
+        "$2 m n + 3 n^{3}$",
+        "$- 2 m n + 6 n^{3}$",
+        "$- 2 m n + 3 n^{3}$",
+        "$- 2 m n + 3 n^{4}$"
+      ],
+      "correct_option": "$- 2 m n + 3 n^{3}$",
+      "difficulty": 650,
+      "distractores": {
+        "$2 m n + 3 n^{3}$": "Cambia el signo de un término",
+        "$- 2 m n + 6 n^{3}$": "Se equivoca en un coeficiente",
+        "$- 2 m n + 3 n^{4}$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P068-A153",
+        "pagina": 68,
+        "referencia": "Actividad 153"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Factor faltante mediante división",
+      "content": "¿Por cuánto hay que multiplicar $x-3$ para obtener $x^{3}-x^{2}-7x+3$?",
+      "options": [
+        "$x^{2} - 2 x - 1$",
+        "$x^{2} - 1$",
+        "$x^{3} + 2 x - 1$",
+        "$x^{2} + 2 x - 1$"
+      ],
+      "correct_option": "$x^{2} + 2 x - 1$",
+      "difficulty": 550,
+      "distractores": {
+        "$x^{2} - 2 x - 1$": "Cambia el signo de un término",
+        "$x^{2} - 1$": "Omite un término",
+        "$x^{3} + 2 x - 1$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P068-A154",
+        "pagina": 68,
+        "referencia": "Actividad 154"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Ejercicios de repaso: adición y sustracción",
+      "content": "Reduce $(x-2y)+(3x-y)$.",
+      "options": [
+        "$4 x + 3 y$",
+        "$4 x - 6 y$",
+        "$- 4 x - 3 y$",
+        "$4 x - 3 y$"
+      ],
+      "correct_option": "$4 x - 3 y$",
+      "difficulty": 400,
+      "distractores": {
+        "$4 x + 3 y$": "Cambia el signo de un término",
+        "$4 x - 6 y$": "Se equivoca en un coeficiente",
+        "$- 4 x - 3 y$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P074-A217",
+        "pagina": 74,
+        "referencia": "Actividad 217"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Ejercicios de repaso: adición y sustracción",
+      "content": "Reduce $(-x^{2}y+8xy-xy^{2})-(5xy^{2}+x^{2}y)+7xy$.",
+      "options": [
+        "$- 2 x^{2} y - 6 x y^{2} + 15 x y$",
+        "$- 2 x^{2} y - 6 x y^{3} + 15 x y$",
+        "$- 6 x y^{2} + 15 x y$",
+        "$- 2 x^{2} y + 6 x y^{2} + 15 x y$"
+      ],
+      "correct_option": "$- 2 x^{2} y - 6 x y^{2} + 15 x y$",
+      "difficulty": 500,
+      "distractores": {
+        "$- 2 x^{2} y + 6 x y^{2} + 15 x y$": "Cambia el signo de un término",
+        "$- 6 x y^{2} + 15 x y$": "Omite un término",
+        "$- 2 x^{2} y - 6 x y^{3} + 15 x y$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P074-A218",
+        "pagina": 74,
+        "referencia": "Actividad 218"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Ejercicios de repaso: adición y sustracción",
+      "content": "Reduce $(4a^{2}-6a+7)+(6a-23-9a^{2})$.",
+      "options": [
+        "$- 10 a^{2} - 16$",
+        "$- 5 a^{2} - 16$",
+        "$5 a^{2} - 16$",
+        "$- 5 a^{3} - 16$"
+      ],
+      "correct_option": "$- 5 a^{2} - 16$",
+      "difficulty": 400,
+      "distractores": {
+        "$5 a^{2} - 16$": "Cambia el signo de un término",
+        "$- 10 a^{2} - 16$": "Se equivoca en un coeficiente",
+        "$- 5 a^{3} - 16$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P074-A219",
+        "pagina": 74,
+        "referencia": "Actividad 219"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Ejercicios de repaso: adición y sustracción",
+      "content": "Reduce $(x-y+z)-(2x-3y^{2}-z)+(x^{2}+y^{2}+z^{2})$.",
+      "options": [
+        "$x^{2} - x + 4 y^{2} - y + z^{3} + 2 z$",
+        "$x^{2} - x + 4 y^{2} + y + z^{2} + 2 z$",
+        "$x^{2} - x + 4 y^{2} - y + z^{2} + 2 z$",
+        "$x^{2} - x + 4 y^{2} + z^{2} + 2 z$"
+      ],
+      "correct_option": "$x^{2} - x + 4 y^{2} - y + z^{2} + 2 z$",
+      "difficulty": 500,
+      "distractores": {
+        "$x^{2} - x + 4 y^{2} + y + z^{2} + 2 z$": "Cambia el signo de un término",
+        "$x^{2} - x + 4 y^{2} + z^{2} + 2 z$": "Omite un término",
+        "$x^{2} - x + 4 y^{2} - y + z^{3} + 2 z$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P074-A220",
+        "pagina": 74,
+        "referencia": "Actividad 220"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Ejercicios de repaso: adición y sustracción",
+      "content": "Reduce $(-(2/3)m^{2}n+3mn^{2})-((3/7)m^{2}n+(7/5)mn^{2})-m^{2}n$.",
+      "options": [
+        "$- \\frac{44}{21} m^{2} n + \\frac{8 m n^{3}}{5}$",
+        "$- \\frac{44}{21} m^{2} n - \\frac{8 m n^{2}}{5}$",
+        "$- \\frac{44}{21} m^{2} n + 8 m n^{2}$",
+        "$- \\frac{44}{21} m^{2} n + \\frac{8 m n^{2}}{5}$"
+      ],
+      "correct_option": "$- \\frac{44}{21} m^{2} n + \\frac{8 m n^{2}}{5}$",
+      "difficulty": 600,
+      "distractores": {
+        "$- \\frac{44}{21} m^{2} n - \\frac{8 m n^{2}}{5}$": "Cambia el signo de un término",
+        "$- \\frac{44}{21} m^{2} n + \\frac{8 m n^{3}}{5}$": "Se equivoca en un exponente",
+        "$- \\frac{44}{21} m^{2} n + 8 m n^{2}$": "Olvida el denominador"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P074-A221",
+        "pagina": 74,
+        "referencia": "Actividad 221"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Polinomio desconocido",
+      "content": "La suma de $-7ab^{3}-3b^{2}+2a-18$ y un polinomio desconocido es $-3ab^{3}+5b^{2}-7a-4$. Halla el polinomio desconocido.",
+      "options": [
+        "$4 a b^{3} - 9 a - 8 b^{2} + 14$",
+        "$4 a b^{3} - 9 a + 4 b^{2} + 14$",
+        "$4 a b^{3} - 9 a + 8 b^{2}$",
+        "$4 a b^{3} - 9 a + 8 b^{2} + 14$"
+      ],
+      "correct_option": "$4 a b^{3} - 9 a + 8 b^{2} + 14$",
+      "difficulty": 500,
+      "distractores": {
+        "$4 a b^{3} - 9 a - 8 b^{2} + 14$": "Cambia el signo de un término",
+        "$4 a b^{3} - 9 a + 8 b^{2}$": "Omite un término",
+        "$4 a b^{3} - 9 a + 4 b^{2} + 14$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P074-A226",
+        "pagina": 74,
+        "referencia": "Actividad 226"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Multiplicación de polinomios",
+      "content": "Multiplica $(x+3)(x+5)$.",
+      "options": [
+        "$x^{3} + 8 x + 15$",
+        "$x^{2} + 8 x + 15$",
+        "$- x^{2} + 8 x + 15$",
+        "$x^{2} + 15$"
+      ],
+      "correct_option": "$x^{2} + 8 x + 15$",
+      "difficulty": 400,
+      "distractores": {
+        "$- x^{2} + 8 x + 15$": "Cambia el signo de un término",
+        "$x^{2} + 15$": "Omite un término",
+        "$x^{3} + 8 x + 15$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P074-A228",
+        "pagina": 74,
+        "referencia": "Actividad 228"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Multiplicación de polinomios",
+      "content": "Multiplica $(2x-5)(x+4)$.",
+      "options": [
+        "$2 x^{2} + 3 x + 20$",
+        "$2 x^{2} + 3 x$",
+        "$2 x^{2} + 3 x - 20$",
+        "$2 x^{3} + 3 x - 20$"
+      ],
+      "correct_option": "$2 x^{2} + 3 x - 20$",
+      "difficulty": 400,
+      "distractores": {
+        "$2 x^{2} + 3 x + 20$": "Cambia el signo de un término",
+        "$2 x^{2} + 3 x$": "Omite un término",
+        "$2 x^{3} + 3 x - 20$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P074-A229",
+        "pagina": 74,
+        "referencia": "Actividad 229"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Multiplicación de polinomios",
+      "content": "Multiplica $((6/5)x^{2}-2xy+(7/4)y^{2})(2x^{2}+3y^{2})$.",
+      "options": [
+        "$\\frac{12 x^{4}}{5} - 4 x^{3} y - \\frac{71 x^{2} y^{2}}{10} - 6 x y^{3} + \\frac{21 y^{4}}{4}$",
+        "$\\frac{12 x^{4}}{5} - 4 x^{3} y - 6 x y^{3} + \\frac{21 y^{4}}{4}$",
+        "$\\frac{12 x^{4}}{5} - 4 x^{3} y + \\frac{71 x^{2} y^{2}}{10} - 6 x y^{3} + \\frac{21 y^{4}}{4}$",
+        "$\\frac{12 x^{4}}{5} - 4 x^{3} y + \\frac{71 x^{2} y^{2}}{10} - 6 x y^{3} + 21 y^{4}$"
+      ],
+      "correct_option": "$\\frac{12 x^{4}}{5} - 4 x^{3} y + \\frac{71 x^{2} y^{2}}{10} - 6 x y^{3} + \\frac{21 y^{4}}{4}$",
+      "difficulty": 700,
+      "distractores": {
+        "$\\frac{12 x^{4}}{5} - 4 x^{3} y - \\frac{71 x^{2} y^{2}}{10} - 6 x y^{3} + \\frac{21 y^{4}}{4}$": "Cambia el signo de un término",
+        "$\\frac{12 x^{4}}{5} - 4 x^{3} y - 6 x y^{3} + \\frac{21 y^{4}}{4}$": "Omite un término",
+        "$\\frac{12 x^{4}}{5} - 4 x^{3} y + \\frac{71 x^{2} y^{2}}{10} - 6 x y^{3} + 21 y^{4}$": "Olvida el denominador"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P074-A230",
+        "pagina": 74,
+        "referencia": "Actividad 230"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Multiplicación de polinomios",
+      "content": "Multiplica $(a+b+c)(a-2b-c)$.",
+      "options": [
+        "$- a b - 2 b^{2} - 3 b c - c^{2}$",
+        "$a^{3} - a b - 2 b^{2} - 3 b c - c^{2}$",
+        "$a^{2} - a b - 2 b^{2} + 3 b c - c^{2}$",
+        "$a^{2} - a b - 2 b^{2} - 3 b c - c^{2}$"
+      ],
+      "correct_option": "$a^{2} - a b - 2 b^{2} - 3 b c - c^{2}$",
+      "difficulty": 550,
+      "distractores": {
+        "$a^{2} - a b - 2 b^{2} + 3 b c - c^{2}$": "Cambia el signo de un término",
+        "$- a b - 2 b^{2} - 3 b c - c^{2}$": "Omite un término",
+        "$a^{3} - a b - 2 b^{2} - 3 b c - c^{2}$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P074-A231",
+        "pagina": 74,
+        "referencia": "Actividad 231"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Multiplicación de polinomios",
+      "content": "Multiplica $((3/4)x^{2}+(2/5)x-5)((7/3)x^{2}-6x+2)$.",
+      "options": [
+        "$\\frac{7 x^{4}}{4} - \\frac{107 x^{3}}{30} - \\frac{377 x^{2}}{30} + \\frac{154 x}{5} - 10$",
+        "$\\frac{7 x^{4}}{4} - 107 x^{3} - \\frac{377 x^{2}}{30} + \\frac{154 x}{5} - 10$",
+        "$\\frac{7 x^{4}}{4} - \\frac{107 x^{3}}{30} + \\frac{154 x}{5} - 10$",
+        "$\\frac{7 x^{4}}{4} - \\frac{107 x^{3}}{30} - \\frac{377 x^{2}}{30} + \\frac{154 x}{5} + 10$"
+      ],
+      "correct_option": "$\\frac{7 x^{4}}{4} - \\frac{107 x^{3}}{30} - \\frac{377 x^{2}}{30} + \\frac{154 x}{5} - 10$",
+      "difficulty": 750,
+      "distractores": {
+        "$\\frac{7 x^{4}}{4} - \\frac{107 x^{3}}{30} - \\frac{377 x^{2}}{30} + \\frac{154 x}{5} + 10$": "Cambia el signo de un término",
+        "$\\frac{7 x^{4}}{4} - \\frac{107 x^{3}}{30} + \\frac{154 x}{5} - 10$": "Omite un término",
+        "$\\frac{7 x^{4}}{4} - 107 x^{3} - \\frac{377 x^{2}}{30} + \\frac{154 x}{5} - 10$": "Olvida el denominador"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P074-A232",
+        "pagina": 74,
+        "referencia": "Actividad 232"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Volúmenes con polinomios",
+      "content": "Halla el volumen del prisma rectangular cuyas dimensiones son $8x+3$, $6x+5$ y $7x+3$.",
+      "options": [
+        "$336 x^{3} + 279 x + 45$",
+        "$336 x^{3} + 550 x^{2} + 279 x + 45$",
+        "$336 x^{3} + 275 x^{2} + 279 x + 45$",
+        "$336 x^{3} + 550 x^{2} - 279 x + 45$"
+      ],
+      "correct_option": "$336 x^{3} + 550 x^{2} + 279 x + 45$",
+      "difficulty": 600,
+      "distractores": {
+        "$336 x^{3} + 550 x^{2} - 279 x + 45$": "Cambia el signo de un término",
+        "$336 x^{3} + 279 x + 45$": "Omite un término",
+        "$336 x^{3} + 275 x^{2} + 279 x + 45$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P074-A233",
+        "pagina": 74,
+        "referencia": "Actividad 233"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Áreas con polinomios",
+      "content": "Halla el área del marco cuadrado naranja cuyo lado exterior es $6x+5y-3$ y cuyo lado interior es $7x-8y$.",
+      "options": [
+        "$- 13 x^{2} + 172 x y - 36 x - 39 y^{2} - 30 y$",
+        "$- 26 x^{2} + 172 x y - 36 x - 39 y^{2} - 30 y + 9$",
+        "$- 13 x^{2} + 172 x y - 36 x - 39 y^{2} + 30 y + 9$",
+        "$- 13 x^{2} + 172 x y - 36 x - 39 y^{2} - 30 y + 9$"
+      ],
+      "correct_option": "$- 13 x^{2} + 172 x y - 36 x - 39 y^{2} - 30 y + 9$",
+      "difficulty": 650,
+      "distractores": {
+        "$- 13 x^{2} + 172 x y - 36 x - 39 y^{2} + 30 y + 9$": "Cambia el signo de un término",
+        "$- 13 x^{2} + 172 x y - 36 x - 39 y^{2} - 30 y$": "Omite un término",
+        "$- 26 x^{2} + 172 x y - 36 x - 39 y^{2} - 30 y + 9$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P074-A236",
+        "pagina": 74,
+        "referencia": "Actividad 236"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones combinadas",
+      "content": "Resuelve $[(2m+n)(3m-2n)]-(4m^{2}-3mn)$.",
+      "options": [
+        "$2 m^{2} + 2 m n - 2 n^{2}$",
+        "$2 m^{2} + 2 m n - 2 n^{3}$",
+        "$2 m n - 2 n^{2}$",
+        "$2 m^{2} - 2 m n - 2 n^{2}$"
+      ],
+      "correct_option": "$2 m^{2} + 2 m n - 2 n^{2}$",
+      "difficulty": 500,
+      "distractores": {
+        "$2 m^{2} - 2 m n - 2 n^{2}$": "Cambia el signo de un término",
+        "$2 m n - 2 n^{2}$": "Omite un término",
+        "$2 m^{2} + 2 m n - 2 n^{3}$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P075-A246",
+        "pagina": 75,
+        "referencia": "Actividad 246"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones combinadas",
+      "content": "Resuelve $((1/2)x^{4}-5x^{3})[(7x^{5}-4x)-(x^{3}+x)/(x^{2}+1)]$.",
+      "options": [
+        "$\\frac{7 x^{9}}{2} + 35 x^{8} - \\frac{5 x^{5}}{2} + 25 x^{4}$",
+        "$\\frac{7 x^{9}}{2} - 35 x^{8} - 5 x^{5} + 25 x^{4}$",
+        "$\\frac{7 x^{9}}{2} - 35 x^{8} - \\frac{5 x^{5}}{2} + 25 x^{4}$",
+        "$\\frac{7 x^{9}}{2} - 35 x^{8} + 25 x^{4}$"
+      ],
+      "correct_option": "$\\frac{7 x^{9}}{2} - 35 x^{8} - \\frac{5 x^{5}}{2} + 25 x^{4}$",
+      "difficulty": 750,
+      "distractores": {
+        "$\\frac{7 x^{9}}{2} + 35 x^{8} - \\frac{5 x^{5}}{2} + 25 x^{4}$": "Cambia el signo de un término",
+        "$\\frac{7 x^{9}}{2} - 35 x^{8} + 25 x^{4}$": "Omite un término",
+        "$\\frac{7 x^{9}}{2} - 35 x^{8} - 5 x^{5} + 25 x^{4}$": "Olvida el denominador"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P075-A247",
+        "pagina": 75,
+        "referencia": "Actividad 247"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones con polinomios definidos",
+      "content": "Dados $L=x+y+y^{2}$, $M=3x-2y$, $N=5xy-y$, $P=x^{2}+7yx$, $Q=-y^{3}-2xy-y$ y $R=5xy^{-1}-y$, calcula $-M(N-L)+Q$.",
+      "options": [
+        "$- 15 x^{2} y + 3 x^{2} + 13 x y^{2} - 2 x y - 3 y^{3} - 4 y^{2} - y$",
+        "$- 15 x^{2} y + 13 x y^{2} + 2 x y - 3 y^{3} - 4 y^{2} - y$",
+        "$- 15 x^{2} y + 3 x^{2} + 26 x y^{2} + 2 x y - 3 y^{3} - 4 y^{2} - y$",
+        "$- 15 x^{2} y + 3 x^{2} + 13 x y^{2} + 2 x y - 3 y^{3} - 4 y^{2} - y$"
+      ],
+      "correct_option": "$- 15 x^{2} y + 3 x^{2} + 13 x y^{2} + 2 x y - 3 y^{3} - 4 y^{2} - y$",
+      "difficulty": 800,
+      "distractores": {
+        "$- 15 x^{2} y + 3 x^{2} + 13 x y^{2} - 2 x y - 3 y^{3} - 4 y^{2} - y$": "Cambia el signo de un término",
+        "$- 15 x^{2} y + 13 x y^{2} + 2 x y - 3 y^{3} - 4 y^{2} - y$": "Omite un término",
+        "$- 15 x^{2} y + 3 x^{2} + 26 x y^{2} + 2 x y - 3 y^{3} - 4 y^{2} - y$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P075-A248",
+        "pagina": 75,
+        "referencia": "Actividad 248"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones con polinomios definidos",
+      "content": "Con los mismos polinomios L, M, N, P y Q, calcula $QL-(-MN+P)$.",
+      "options": [
+        "$13 x^{2} y - x^{2} - 3 x y^{3} - 12 x y^{2} - 11 x y - y^{5} - y^{3} + y^{2}$",
+        "$26 x^{2} y - x^{2} - 3 x y^{3} - 12 x y^{2} - 11 x y - y^{5} - y^{4} - y^{3} + y^{2}$",
+        "$13 x^{2} y - x^{2} - 3 x y^{3} - 12 x y^{2} - 11 x y - y^{5} - y^{4} - y^{3} + y^{2}$",
+        "$13 x^{2} y - x^{2} - 3 x y^{3} - 12 x y^{2} - 11 x y - y^{5} - y^{4} + y^{3} + y^{2}$"
+      ],
+      "correct_option": "$13 x^{2} y - x^{2} - 3 x y^{3} - 12 x y^{2} - 11 x y - y^{5} - y^{4} - y^{3} + y^{2}$",
+      "difficulty": 850,
+      "distractores": {
+        "$13 x^{2} y - x^{2} - 3 x y^{3} - 12 x y^{2} - 11 x y - y^{5} - y^{4} + y^{3} + y^{2}$": "Cambia el signo de un término",
+        "$13 x^{2} y - x^{2} - 3 x y^{3} - 12 x y^{2} - 11 x y - y^{5} - y^{3} + y^{2}$": "Omite un término",
+        "$26 x^{2} y - x^{2} - 3 x y^{3} - 12 x y^{2} - 11 x y - y^{5} - y^{4} - y^{3} + y^{2}$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P075-A249",
+        "pagina": 75,
+        "referencia": "Actividad 249"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones con polinomios definidos",
+      "content": "Con $L=x+y+y^{2}$, $M=3x-2y$, $N=5xy-y$, $P=x^{2}+7yx$ y $Q=-y^{3}-2xy-y$, calcula $-L-(P-(M+N-Q))$.",
+      "options": [
+        "$- x^{3} + 2 x + y^{3} - y^{2} - 3 y$",
+        "$- x^{2} + 2 x + y^{3} + y^{2} - 3 y$",
+        "$- x^{2} + 2 x + y^{3} - y^{2} - 3 y$",
+        "$- x^{2} + 2 x + y^{3} - 3 y$"
+      ],
+      "correct_option": "$- x^{2} + 2 x + y^{3} - y^{2} - 3 y$",
+      "difficulty": 750,
+      "distractores": {
+        "$- x^{2} + 2 x + y^{3} + y^{2} - 3 y$": "Cambia el signo de un término",
+        "$- x^{2} + 2 x + y^{3} - 3 y$": "Omite un término",
+        "$- x^{3} + 2 x + y^{3} - y^{2} - 3 y$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P075-A250",
+        "pagina": 75,
+        "referencia": "Actividad 250"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Multiplicación de monomios",
+      "content": "Multiplica $(a^{2}b^{3})(-a^{3}b^{4}c)$.",
+      "options": [
+        "$- a^{6} b^{7} c$",
+        "$- a^{5} c$",
+        "$- a^{5} b^{8} c$",
+        "$- a^{5} b^{7} c$"
+      ],
+      "correct_option": "$- a^{5} b^{7} c$",
+      "difficulty": 400,
+      "distractores": {
+        "$- a^{5} b^{8} c$": "Se equivoca en un exponente",
+        "$- a^{5} c$": "Deja un factor sin escribir",
+        "$- a^{6} b^{7} c$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P061-A65",
+        "pagina": 61,
+        "referencia": "Actividad 65"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Multiplicación de monomios",
+      "content": "Multiplica $(-8pq^{2}x)(p^{2}qr^{3})$.",
+      "options": [
+        "$- 8 p^{3} q^{3} r^{4} x$",
+        "$- 8 p^{3} q^{3} r^{3} x$",
+        "$- 8 p^{3} q^{3} x$",
+        "$- 4 p^{3} q^{3} r^{3} x$"
+      ],
+      "correct_option": "$- 8 p^{3} q^{3} r^{3} x$",
+      "difficulty": 400,
+      "distractores": {
+        "$- 4 p^{3} q^{3} r^{3} x$": "Se equivoca en un coeficiente",
+        "$- 8 p^{3} q^{3} r^{4} x$": "Se equivoca en un exponente",
+        "$- 8 p^{3} q^{3} x$": "Deja un factor sin escribir"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P061-A66",
+        "pagina": 61,
+        "referencia": "Actividad 66"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Multiplicación de monomios",
+      "content": "Multiplica $(-5pxy)(7x^{2}q)((1/35)x^{2}rq^{2}p^{2})$.",
+      "options": [
+        "$- p^{3} q^{3} r x^{5} y$",
+        "$- p^{4} q^{3} r x^{5} y$",
+        "$- p^{3} q^{4} r x^{5} y$",
+        "$- p^{3} r x^{5} y$"
+      ],
+      "correct_option": "$- p^{3} q^{3} r x^{5} y$",
+      "difficulty": 500,
+      "distractores": {
+        "$- p^{4} q^{3} r x^{5} y$": "Se equivoca en un exponente",
+        "$- p^{3} r x^{5} y$": "Deja un factor sin escribir",
+        "$- p^{3} q^{4} r x^{5} y$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P061-A67",
+        "pagina": 61,
+        "referencia": "Actividad 67"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Multiplicación de monomios",
+      "content": "Multiplica $((3/7)x^{2}r^{5})(-(7/3)x^{3}p^{4}q)((2/5)xr^{6}p^{3})$.",
+      "options": [
+        "$- \\frac{2}{5} p^{7} q r^{11} x^{7}$",
+        "$- \\frac{2}{5} p^{7} q r^{11} x^{6}$",
+        "$- \\frac{2}{5} p^{8} q r^{11} x^{6}$",
+        "$- \\frac{2}{5} q r^{11} x^{6}$"
+      ],
+      "correct_option": "$- \\frac{2}{5} p^{7} q r^{11} x^{6}$",
+      "difficulty": 550,
+      "distractores": {
+        "$- \\frac{2}{5} p^{7} q r^{11} x^{7}$": "Se equivoca en un exponente",
+        "$- \\frac{2}{5} q r^{11} x^{6}$": "Deja un factor sin escribir",
+        "$- \\frac{2}{5} p^{8} q r^{11} x^{6}$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P061-A68",
+        "pagina": 61,
+        "referencia": "Actividad 68"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Multiplicación de monomios",
+      "content": "Multiplica $(2p^{5}q)(-13px^{5})(-pq^{4}r^{3}x)$.",
+      "options": [
+        "$26 p^{7} q^{5} r^{3} x^{6}$",
+        "$13 p^{7} q^{5} r^{3} x^{6}$",
+        "$26 q^{5} r^{3} x^{6}$",
+        "$26 p^{8} q^{5} r^{3} x^{6}$"
+      ],
+      "correct_option": "$26 p^{7} q^{5} r^{3} x^{6}$",
+      "difficulty": 500,
+      "distractores": {
+        "$13 p^{7} q^{5} r^{3} x^{6}$": "Se equivoca en un coeficiente",
+        "$26 p^{8} q^{5} r^{3} x^{6}$": "Se equivoca en un exponente",
+        "$26 q^{5} r^{3} x^{6}$": "Deja un factor sin escribir"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P061-A69",
+        "pagina": 61,
+        "referencia": "Actividad 69"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Multiplicación de monomios",
+      "content": "Multiplica $((3/4)x^{6}r^{2})((7/2)p^{4}r^{7})((2/3)xq^{2})$.",
+      "options": [
+        "$\\frac{7 p^{5} q^{2} r^{9} x^{7}}{4}$",
+        "$\\frac{7 p^{4} q^{2} r^{9} x^{7}}{4}$",
+        "$7 p^{4} q^{2} r^{9} x^{7}$",
+        "$\\frac{7 p^{4} q^{2} r^{9} x^{8}}{4}$"
+      ],
+      "correct_option": "$\\frac{7 p^{4} q^{2} r^{9} x^{7}}{4}$",
+      "difficulty": 500,
+      "distractores": {
+        "$7 p^{4} q^{2} r^{9} x^{7}$": "Olvida el denominador",
+        "$\\frac{7 p^{4} q^{2} r^{9} x^{8}}{4}$": "Se equivoca en un exponente",
+        "$\\frac{7 p^{5} q^{2} r^{9} x^{7}}{4}$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P061-A70",
+        "pagina": 61,
+        "referencia": "Actividad 70"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Multiplicación de monomios",
+      "content": "Multiplica $(6xq^{3}rp^{6})(-4p^{3}q^{6}xr^{8})$.",
+      "options": [
+        "$- 24 p^{9} q^{9} r^{10} x^{2}$",
+        "$- 12 p^{9} q^{9} r^{9} x^{2}$",
+        "$- 24 p^{9} q^{9} r^{9} x^{2}$",
+        "$- 24 p^{9} q^{9} x^{2}$"
+      ],
+      "correct_option": "$- 24 p^{9} q^{9} r^{9} x^{2}$",
+      "difficulty": 450,
+      "distractores": {
+        "$- 12 p^{9} q^{9} r^{9} x^{2}$": "Se equivoca en un coeficiente",
+        "$- 24 p^{9} q^{9} r^{10} x^{2}$": "Se equivoca en un exponente",
+        "$- 24 p^{9} q^{9} x^{2}$": "Deja un factor sin escribir"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P061-A71",
+        "pagina": 61,
+        "referencia": "Actividad 71"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Multiplicación de monomios",
+      "content": "Multiplica $(9ab^{3}c)(11a^{2}b^{6}c)$.",
+      "options": [
+        "$198 a^{3} b^{9} c^{2}$",
+        "$99 a^{3} b^{10} c^{2}$",
+        "$99 a^{3} c^{2}$",
+        "$99 a^{3} b^{9} c^{2}$"
+      ],
+      "correct_option": "$99 a^{3} b^{9} c^{2}$",
+      "difficulty": 400,
+      "distractores": {
+        "$198 a^{3} b^{9} c^{2}$": "Se equivoca en un coeficiente",
+        "$99 a^{3} b^{10} c^{2}$": "Se equivoca en un exponente",
+        "$99 a^{3} c^{2}$": "Deja un factor sin escribir"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P061-A72",
+        "pagina": 61,
+        "referencia": "Actividad 72"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Multiplicación de monomios",
+      "content": "Multiplica $(-5l^{2}m^{3}n)(7l^{3}m^{2}n)$.",
+      "options": [
+        "$- 35 l^{5} m^{5} n^{3}$",
+        "$- 35 l^{5} m^{5} n^{2}$",
+        "$- 35 l^{5} n^{2}$",
+        "$- 70 l^{5} m^{5} n^{2}$"
+      ],
+      "correct_option": "$- 35 l^{5} m^{5} n^{2}$",
+      "difficulty": 400,
+      "distractores": {
+        "$- 70 l^{5} m^{5} n^{2}$": "Se equivoca en un coeficiente",
+        "$- 35 l^{5} m^{5} n^{3}$": "Se equivoca en un exponente",
+        "$- 35 l^{5} n^{2}$": "Deja un factor sin escribir"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P061-A73",
+        "pagina": 61,
+        "referencia": "Actividad 73"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Multiplicación de monomios",
+      "content": "Multiplica $(6x^{2}y^{5}z)(-8x^{2}y^{4})$.",
+      "options": [
+        "$- 48 x^{5} y^{9} z$",
+        "$- 48 x^{4} y^{9} z$",
+        "$- 24 x^{4} y^{9} z$",
+        "$- 48 x^{4} y^{9}$"
+      ],
+      "correct_option": "$- 48 x^{4} y^{9} z$",
+      "difficulty": 400,
+      "distractores": {
+        "$- 24 x^{4} y^{9} z$": "Se equivoca en un coeficiente",
+        "$- 48 x^{5} y^{9} z$": "Se equivoca en un exponente",
+        "$- 48 x^{4} y^{9}$": "Deja un factor sin escribir"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P061-A74",
+        "pagina": 61,
+        "referencia": "Actividad 74"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Multiplicación de monomios",
+      "content": "Multiplica $((1/2)xy^{2})((3/4)x^{3}y^{3})$.",
+      "options": [
+        "$3 x^{4} y^{5}$",
+        "$\\frac{3 x^{5} y^{5}}{8}$",
+        "$\\frac{3 x^{4} y^{5}}{8}$",
+        "$\\frac{3 x^{4} y^{6}}{8}$"
+      ],
+      "correct_option": "$\\frac{3 x^{4} y^{5}}{8}$",
+      "difficulty": 400,
+      "distractores": {
+        "$3 x^{4} y^{5}$": "Olvida el denominador",
+        "$\\frac{3 x^{5} y^{5}}{8}$": "Se equivoca en un exponente",
+        "$\\frac{3 x^{4} y^{6}}{8}$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P061-A75",
+        "pagina": 61,
+        "referencia": "Actividad 75"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Multiplicación de polinomios",
+      "content": "Multiplica $(6ab+10)(7a-2b)$.",
+      "options": [
+        "$42 a^{2} b - 12 a b^{2} + 70 a - 20 b$",
+        "$42 a^{2} b - 12 a b^{2} + 35 a - 20 b$",
+        "$42 a^{2} b - 12 a b^{2} - 20 b$",
+        "$- 42 a^{2} b - 12 a b^{2} + 70 a - 20 b$"
+      ],
+      "correct_option": "$42 a^{2} b - 12 a b^{2} + 70 a - 20 b$",
+      "difficulty": 550,
+      "distractores": {
+        "$- 42 a^{2} b - 12 a b^{2} + 70 a - 20 b$": "Cambia el signo de un término",
+        "$42 a^{2} b - 12 a b^{2} - 20 b$": "Omite un término",
+        "$42 a^{2} b - 12 a b^{2} + 35 a - 20 b$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P064-A82",
+        "pagina": 64,
+        "referencia": "Actividad 82"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Multiplicación de polinomios",
+      "content": "Multiplica $(-12mn+5)(-3mn-2)$.",
+      "options": [
+        "$36 m^{2} n^{2} + 9 m n$",
+        "$18 m^{2} n^{2} + 9 m n - 10$",
+        "$36 m^{2} n^{2} - 9 m n - 10$",
+        "$36 m^{2} n^{2} + 9 m n - 10$"
+      ],
+      "correct_option": "$36 m^{2} n^{2} + 9 m n - 10$",
+      "difficulty": 550,
+      "distractores": {
+        "$36 m^{2} n^{2} - 9 m n - 10$": "Cambia el signo de un término",
+        "$36 m^{2} n^{2} + 9 m n$": "Omite un término",
+        "$18 m^{2} n^{2} + 9 m n - 10$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P064-A83",
+        "pagina": 64,
+        "referencia": "Actividad 83"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Multiplicación de polinomios",
+      "content": "Multiplica $(3a-5b+3c)(4a+2b+c)$.",
+      "options": [
+        "$12 a^{2} - 14 a b + 15 a c - 10 b^{2} + b c + 3 c^{2}$",
+        "$- 12 a^{2} - 14 a b + 15 a c - 10 b^{2} + b c + 3 c^{2}$",
+        "$12 a^{2} + 15 a c - 10 b^{2} + b c + 3 c^{2}$",
+        "$12 a^{2} - 14 a b + 15 a c - 5 b^{2} + b c + 3 c^{2}$"
+      ],
+      "correct_option": "$12 a^{2} - 14 a b + 15 a c - 10 b^{2} + b c + 3 c^{2}$",
+      "difficulty": 700,
+      "distractores": {
+        "$- 12 a^{2} - 14 a b + 15 a c - 10 b^{2} + b c + 3 c^{2}$": "Cambia el signo de un término",
+        "$12 a^{2} + 15 a c - 10 b^{2} + b c + 3 c^{2}$": "Omite un término",
+        "$12 a^{2} - 14 a b + 15 a c - 5 b^{2} + b c + 3 c^{2}$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P064-A84",
+        "pagina": 64,
+        "referencia": "Actividad 84"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Multiplicación de polinomios",
+      "content": "Multiplica $(5x+8y+12)(-3x-4y+9)$.",
+      "options": [
+        "$- 15 x^{2} - 44 x y + 9 x - 32 y^{2} + 108$",
+        "$- 15 x^{2} - 44 x y + 9 x - 32 y^{2} + 24 y + 108$",
+        "$- 15 x^{2} - 44 x y - 9 x - 32 y^{2} + 24 y + 108$",
+        "$- 15 x^{2} - 44 x y + 9 x - 16 y^{2} + 24 y + 108$"
+      ],
+      "correct_option": "$- 15 x^{2} - 44 x y + 9 x - 32 y^{2} + 24 y + 108$",
+      "difficulty": 700,
+      "distractores": {
+        "$- 15 x^{2} - 44 x y - 9 x - 32 y^{2} + 24 y + 108$": "Cambia el signo de un término",
+        "$- 15 x^{2} - 44 x y + 9 x - 32 y^{2} + 108$": "Omite un término",
+        "$- 15 x^{2} - 44 x y + 9 x - 16 y^{2} + 24 y + 108$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P064-A85",
+        "pagina": 64,
+        "referencia": "Actividad 85"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Multiplicación de polinomios",
+      "content": "Multiplica $(-3x^{2}y-2xy^{2}-xy)(x^{2}-y^{2})$.",
+      "options": [
+        "$- 3 x^{4} y - 2 x^{3} y^{2} - x^{3} y + 3 x^{2} y^{3} + 2 x y^{4} + x y^{3}$",
+        "$3 x^{4} y - 2 x^{3} y^{2} - x^{3} y + 3 x^{2} y^{3} + 2 x y^{4} + x y^{3}$",
+        "$- 6 x^{4} y - 2 x^{3} y^{2} - x^{3} y + 3 x^{2} y^{3} + 2 x y^{4} + x y^{3}$",
+        "$- 2 x^{3} y^{2} - x^{3} y + 3 x^{2} y^{3} + 2 x y^{4} + x y^{3}$"
+      ],
+      "correct_option": "$- 3 x^{4} y - 2 x^{3} y^{2} - x^{3} y + 3 x^{2} y^{3} + 2 x y^{4} + x y^{3}$",
+      "difficulty": 750,
+      "distractores": {
+        "$3 x^{4} y - 2 x^{3} y^{2} - x^{3} y + 3 x^{2} y^{3} + 2 x y^{4} + x y^{3}$": "Cambia el signo de un término",
+        "$- 2 x^{3} y^{2} - x^{3} y + 3 x^{2} y^{3} + 2 x y^{4} + x y^{3}$": "Omite un término",
+        "$- 6 x^{4} y - 2 x^{3} y^{2} - x^{3} y + 3 x^{2} y^{3} + 2 x y^{4} + x y^{3}$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P064-A86",
+        "pagina": 64,
+        "referencia": "Actividad 86"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Multiplicación de polinomios",
+      "content": "Multiplica $(9m-n+3m^{2}+2)(m-n)$.",
+      "options": [
+        "$3 m^{3} - 3 m^{2} n + 9 m^{2} - 10 m n + 2 m + n^{2} + 2 n$",
+        "$3 m^{3} - 3 m^{2} n + 9 m^{2} - 5 m n + 2 m + n^{2} - 2 n$",
+        "$3 m^{3} - 3 m^{2} n + 9 m^{2} - 10 m n + 2 m + n^{2} - 2 n$",
+        "$- 3 m^{2} n + 9 m^{2} - 10 m n + 2 m + n^{2} - 2 n$"
+      ],
+      "correct_option": "$3 m^{3} - 3 m^{2} n + 9 m^{2} - 10 m n + 2 m + n^{2} - 2 n$",
+      "difficulty": 750,
+      "distractores": {
+        "$3 m^{3} - 3 m^{2} n + 9 m^{2} - 10 m n + 2 m + n^{2} + 2 n$": "Cambia el signo de un término",
+        "$- 3 m^{2} n + 9 m^{2} - 10 m n + 2 m + n^{2} - 2 n$": "Omite un término",
+        "$3 m^{3} - 3 m^{2} n + 9 m^{2} - 5 m n + 2 m + n^{2} - 2 n$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P064-A87",
+        "pagina": 64,
+        "referencia": "Actividad 87"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Multiplicación de polinomios",
+      "content": "Multiplica $(4p-2q+r)(-3p+5q-12)$.",
+      "options": [
+        "$- 12 p^{2} + 26 p q - 3 p r - 48 p - 10 q^{2} + 5 q r + 24 q$",
+        "$- 12 p^{2} + 26 p q + 3 p r - 48 p - 10 q^{2} + 5 q r + 24 q - 12 r$",
+        "$- 6 p^{2} + 26 p q - 3 p r - 48 p - 10 q^{2} + 5 q r + 24 q - 12 r$",
+        "$- 12 p^{2} + 26 p q - 3 p r - 48 p - 10 q^{2} + 5 q r + 24 q - 12 r$"
+      ],
+      "correct_option": "$- 12 p^{2} + 26 p q - 3 p r - 48 p - 10 q^{2} + 5 q r + 24 q - 12 r$",
+      "difficulty": 750,
+      "distractores": {
+        "$- 12 p^{2} + 26 p q + 3 p r - 48 p - 10 q^{2} + 5 q r + 24 q - 12 r$": "Cambia el signo de un término",
+        "$- 12 p^{2} + 26 p q - 3 p r - 48 p - 10 q^{2} + 5 q r + 24 q$": "Omite un término",
+        "$- 6 p^{2} + 26 p q - 3 p r - 48 p - 10 q^{2} + 5 q r + 24 q - 12 r$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P064-A88",
+        "pagina": 64,
+        "referencia": "Actividad 88"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Multiplicación de polinomios",
+      "content": "Multiplica $(2n+5s-3t)(8n-2r+4t)$.",
+      "options": [
+        "$16 n^{2} - 4 n r + 40 n s - 16 n t + 6 r t + 20 s t - 12 t^{2}$",
+        "$16 n^{2} - 4 n r + 40 n s - 16 n t - 10 r s + 6 r t - 20 s t - 12 t^{2}$",
+        "$16 n^{2} - 4 n r + 20 n s - 16 n t - 10 r s + 6 r t + 20 s t - 12 t^{2}$",
+        "$16 n^{2} - 4 n r + 40 n s - 16 n t - 10 r s + 6 r t + 20 s t - 12 t^{2}$"
+      ],
+      "correct_option": "$16 n^{2} - 4 n r + 40 n s - 16 n t - 10 r s + 6 r t + 20 s t - 12 t^{2}$",
+      "difficulty": 750,
+      "distractores": {
+        "$16 n^{2} - 4 n r + 40 n s - 16 n t - 10 r s + 6 r t - 20 s t - 12 t^{2}$": "Cambia el signo de un término",
+        "$16 n^{2} - 4 n r + 40 n s - 16 n t + 6 r t + 20 s t - 12 t^{2}$": "Omite un término",
+        "$16 n^{2} - 4 n r + 20 n s - 16 n t - 10 r s + 6 r t + 20 s t - 12 t^{2}$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P064-A89",
+        "pagina": 64,
+        "referencia": "Actividad 89"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Multiplicación de polinomios",
+      "content": "Multiplica $((21/4)x+3y)(5x-8y+6)$.",
+      "options": [
+        "$\\frac{105 x^{2}}{4} - 27 x y + \\frac{63 x}{2} - 24 y^{2} + 18 y$",
+        "$\\frac{105 x^{2}}{4} - 27 x y + \\frac{63 x}{2} + 24 y^{2} + 18 y$",
+        "$105 x^{2} - 27 x y + \\frac{63 x}{2} - 24 y^{2} + 18 y$",
+        "$- 27 x y + \\frac{63 x}{2} - 24 y^{2} + 18 y$"
+      ],
+      "correct_option": "$\\frac{105 x^{2}}{4} - 27 x y + \\frac{63 x}{2} - 24 y^{2} + 18 y$",
+      "difficulty": 750,
+      "distractores": {
+        "$\\frac{105 x^{2}}{4} - 27 x y + \\frac{63 x}{2} + 24 y^{2} + 18 y$": "Cambia el signo de un término",
+        "$- 27 x y + \\frac{63 x}{2} - 24 y^{2} + 18 y$": "Omite un término",
+        "$105 x^{2} - 27 x y + \\frac{63 x}{2} - 24 y^{2} + 18 y$": "Olvida el denominador"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P064-A90",
+        "pagina": 64,
+        "referencia": "Actividad 90"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Multiplicación con exponentes literales",
+      "content": "Multiplica $((1/9)x^{4}-2x^{a+1})(4x^{2a-2}+3)$.",
+      "options": [
+        "$\\frac{1}{3} x^{4} - 6 x^{a + 1} - \\frac{4 x^{2 a + 2}}{9} - 8 x^{3 a - 1}$",
+        "$\\frac{1}{3} x^{4} - 6 x^{a + 1} + \\frac{4 x^{2 a + 2}}{9} - 8 x^{3 a - 1}$",
+        "$\\frac{1}{3} x^{4} - 6 x^{a + 1} + 4 x^{2 a + 2} - 8 x^{3 a - 1}$",
+        "$- 6 x^{a + 1} + \\frac{4 x^{2 a + 2}}{9} - 8 x^{3 a - 1}$"
+      ],
+      "correct_option": "$\\frac{1}{3} x^{4} - 6 x^{a + 1} + \\frac{4 x^{2 a + 2}}{9} - 8 x^{3 a - 1}$",
+      "difficulty": 850,
+      "distractores": {
+        "$\\frac{1}{3} x^{4} - 6 x^{a + 1} - \\frac{4 x^{2 a + 2}}{9} - 8 x^{3 a - 1}$": "Cambia el signo de un término",
+        "$- 6 x^{a + 1} + \\frac{4 x^{2 a + 2}}{9} - 8 x^{3 a - 1}$": "Omite un término",
+        "$\\frac{1}{3} x^{4} - 6 x^{a + 1} + 4 x^{2 a + 2} - 8 x^{3 a - 1}$": "Olvida el denominador"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P064-A91",
+        "pagina": 64,
+        "referencia": "Actividad 91"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Multiplicación con exponentes literales",
+      "content": "Multiplica $(-(1/6)p^{4+3x}-(2/7)q^{4-2x})(p+4q)$.",
+      "options": [
+        "$- \\frac{2 p q^{4 - 2 x}}{7} - \\frac{2 p^{3 x + 4} q}{3} - \\frac{1}{6} p^{3 x + 5} - \\frac{8 q^{2 x + 5}}{7}$",
+        "$- \\frac{2 p q^{4 - 2 x}}{7} - \\frac{1}{6} p^{3 x + 5} - \\frac{2 p^{6 x + 4} q}{3} - \\frac{8 q^{5 - 2 x}}{7}$",
+        "$- \\frac{2 p q^{4 - 2 x}}{7} - \\frac{2 p^{3 x + 4} q}{3} - \\frac{1}{6} p^{3 x + 5} - \\frac{8 q^{5 - 2 x}}{7}$",
+        "$- \\frac{2 p q^{4 - 2 x}}{7} - \\frac{1}{6} p^{3 x + 5} - \\frac{8 q^{5 - 2 x}}{7}$"
+      ],
+      "correct_option": "$- \\frac{2 p q^{4 - 2 x}}{7} - \\frac{2 p^{3 x + 4} q}{3} - \\frac{1}{6} p^{3 x + 5} - \\frac{8 q^{5 - 2 x}}{7}$",
+      "difficulty": 900,
+      "distractores": {
+        "$- \\frac{2 p q^{4 - 2 x}}{7} - \\frac{2 p^{3 x + 4} q}{3} - \\frac{1}{6} p^{3 x + 5} - \\frac{8 q^{2 x + 5}}{7}$": "Cambia el signo de un término",
+        "$- \\frac{2 p q^{4 - 2 x}}{7} - \\frac{1}{6} p^{3 x + 5} - \\frac{8 q^{5 - 2 x}}{7}$": "Omite un término",
+        "$- \\frac{2 p q^{4 - 2 x}}{7} - \\frac{1}{6} p^{3 x + 5} - \\frac{2 p^{6 x + 4} q}{3} - \\frac{8 q^{5 - 2 x}}{7}$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P064-A92",
+        "pagina": 64,
+        "referencia": "Actividad 92"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Áreas mediante productos de polinomios",
+      "content": "Un marco rectangular tiene dimensiones exteriores $2x+3$ y $x+4$, y la fotografía interior mide $2x$ por x. Halla el área del marco.",
+      "options": [
+        "$11 x + 12$",
+        "$12 - 11 x$",
+        "$22 x + 12$",
+        "$11 x - 12$"
+      ],
+      "correct_option": "$11 x + 12$",
+      "difficulty": 600,
+      "distractores": {
+        "$12 - 11 x$": "Cambia el signo de un término",
+        "$22 x + 12$": "Se equivoca en un coeficiente",
+        "$11 x - 12$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P064-A98",
+        "pagina": 64,
+        "referencia": "Actividad 98"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Volumen mediante productos de polinomios",
+      "content": "Halla el volumen de un prisma rectangular cuyas dimensiones son $8xy^{2}+5$, $4xy^{2}+8$ y $2xy^{2}-xy$.",
+      "options": [
+        "$64 x^{3} y^{6} - 32 x^{3} y^{5} + 168 x^{2} y^{4} - 84 x^{2} y^{3} + 80 x y^{2}$",
+        "$64 x^{3} y^{6} - 32 x^{3} y^{5} + 168 x^{2} y^{4} - 84 x^{2} y^{3} + 80 x y^{2} - 40 x y$",
+        "$64 x^{3} y^{6} - 32 x^{3} y^{5} + 168 x^{2} y^{4} - 84 x^{2} y^{3} + 80 x y^{2} + 40 x y$",
+        "$64 x^{3} y^{6} - 32 x^{3} y^{5} + 168 x^{2} y^{4} - 42 x^{2} y^{3} + 80 x y^{2} - 40 x y$"
+      ],
+      "correct_option": "$64 x^{3} y^{6} - 32 x^{3} y^{5} + 168 x^{2} y^{4} - 84 x^{2} y^{3} + 80 x y^{2} - 40 x y$",
+      "difficulty": 850,
+      "distractores": {
+        "$64 x^{3} y^{6} - 32 x^{3} y^{5} + 168 x^{2} y^{4} - 84 x^{2} y^{3} + 80 x y^{2} + 40 x y$": "Cambia el signo de un término",
+        "$64 x^{3} y^{6} - 32 x^{3} y^{5} + 168 x^{2} y^{4} - 84 x^{2} y^{3} + 80 x y^{2}$": "Omite un término",
+        "$64 x^{3} y^{6} - 32 x^{3} y^{5} + 168 x^{2} y^{4} - 42 x^{2} y^{3} + 80 x y^{2} - 40 x y$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P064-A99",
+        "pagina": 64,
+        "referencia": "Actividad 99"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Volumen mediante productos de polinomios",
+      "content": "Halla el volumen de un prisma rectangular cuyas dimensiones son $18x^{3}y^{4}+1$, $9x^{5}y^{4}$ y $3x^{3}y^{4}-1$.",
+      "options": [
+        "$486 x^{11} y^{12} - 135 x^{8} y^{8} - 9 x^{5} y^{4}$",
+        "$- 135 x^{8} y^{8} - 9 x^{5} y^{4}$",
+        "$- 486 x^{11} y^{12} - 135 x^{8} y^{8} - 9 x^{5} y^{4}$",
+        "$486 x^{11} y^{12} - 135 x^{8} y^{8} - 18 x^{5} y^{4}$"
+      ],
+      "correct_option": "$486 x^{11} y^{12} - 135 x^{8} y^{8} - 9 x^{5} y^{4}$",
+      "difficulty": 900,
+      "distractores": {
+        "$- 486 x^{11} y^{12} - 135 x^{8} y^{8} - 9 x^{5} y^{4}$": "Cambia el signo de un término",
+        "$- 135 x^{8} y^{8} - 9 x^{5} y^{4}$": "Omite un término",
+        "$486 x^{11} y^{12} - 135 x^{8} y^{8} - 18 x^{5} y^{4}$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P064-A100",
+        "pagina": 64,
+        "referencia": "Actividad 100"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Volumen mediante productos de polinomios",
+      "content": "Un sofá está formado por tres prismas iguales de dimensiones $x^{2}+m$, $m^{2}x$ y $7x^{2}+mx$. Halla su volumen total.",
+      "options": [
+        "$3 m^{4} x^{2} + 21 m^{3} x^{3} + 21 m^{2} x^{5}$",
+        "$6 m^{4} x^{2} + 3 m^{3} x^{4} + 21 m^{3} x^{3} + 21 m^{2} x^{5}$",
+        "$3 m^{4} x^{2} + 3 m^{3} x^{4} + 21 m^{3} x^{3} + 21 m^{2} x^{5}$",
+        "$3 m^{4} x^{2} + 3 m^{3} x^{4} - 21 m^{3} x^{3} + 21 m^{2} x^{5}$"
+      ],
+      "correct_option": "$3 m^{4} x^{2} + 3 m^{3} x^{4} + 21 m^{3} x^{3} + 21 m^{2} x^{5}$",
+      "difficulty": 850,
+      "distractores": {
+        "$3 m^{4} x^{2} + 3 m^{3} x^{4} - 21 m^{3} x^{3} + 21 m^{2} x^{5}$": "Cambia el signo de un término",
+        "$3 m^{4} x^{2} + 21 m^{3} x^{3} + 21 m^{2} x^{5}$": "Omite un término",
+        "$6 m^{4} x^{2} + 3 m^{3} x^{4} + 21 m^{3} x^{3} + 21 m^{2} x^{5}$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P064-A102",
+        "pagina": 64,
+        "referencia": "Actividad 102"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Áreas mediante productos de polinomios",
+      "content": "Halla el área de un triángulo de base $a+b$ y altura $3a+5b$.",
+      "options": [
+        "$- \\frac{3 a^{2}}{2} + 4 a b + \\frac{5 b^{2}}{2}$",
+        "$\\frac{3 a^{2}}{2} + \\frac{5 b^{2}}{2}$",
+        "$\\frac{3 a^{2}}{2} + 4 a b + \\frac{5 b^{2}}{2}$",
+        "$3 a^{2} + 4 a b + \\frac{5 b^{2}}{2}$"
+      ],
+      "correct_option": "$\\frac{3 a^{2}}{2} + 4 a b + \\frac{5 b^{2}}{2}$",
+      "difficulty": 600,
+      "distractores": {
+        "$- \\frac{3 a^{2}}{2} + 4 a b + \\frac{5 b^{2}}{2}$": "Cambia el signo de un término",
+        "$\\frac{3 a^{2}}{2} + \\frac{5 b^{2}}{2}$": "Omite un término",
+        "$3 a^{2} + 4 a b + \\frac{5 b^{2}}{2}$": "Olvida el denominador"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P064-A103",
+        "pagina": 64,
+        "referencia": "Actividad 103"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones combinadas con polinomios",
+      "content": "Con $m=3x^{2}+4x-3$, $q=-4x^{3}-2x^{2}+5x$ y $p=-3x^{3}-7x^{2}+x-1$, calcula $m-(q\\cdot m)-p$.",
+      "options": [
+        "$12 x^{5} + 22 x^{4} + 16 x^{3} - 16 x^{2} + 18 x - 2$",
+        "$12 x^{5} - 16 x^{3} - 16 x^{2} + 18 x - 2$",
+        "$12 x^{5} + 22 x^{4} - 16 x^{3} - 16 x^{2} + 18 x - 2$",
+        "$12 x^{5} + 22 x^{4} - 16 x^{3} - 16 x^{2} + 9 x - 2$"
+      ],
+      "correct_option": "$12 x^{5} + 22 x^{4} - 16 x^{3} - 16 x^{2} + 18 x - 2$",
+      "difficulty": 750,
+      "distractores": {
+        "$12 x^{5} + 22 x^{4} + 16 x^{3} - 16 x^{2} + 18 x - 2$": "Cambia el signo de un término",
+        "$12 x^{5} - 16 x^{3} - 16 x^{2} + 18 x - 2$": "Omite un término",
+        "$12 x^{5} + 22 x^{4} - 16 x^{3} - 16 x^{2} + 9 x - 2$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P073-A203",
+        "pagina": 73,
+        "referencia": "Actividad 203"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones combinadas con polinomios",
+      "content": "Con $m=3x^{2}+4x-3$, $n=5x^{5}+3x^{2}+2$, $q=-4x^{3}-2x^{2}+5x$ y $p=-3x^{3}-7x^{2}+x-1$, calcula $m+(q\\cdot n)-p$.",
+      "options": [
+        "$- 20 x^{8} - 10 x^{7} + 25 x^{6} - 12 x^{5} - 3 x^{4} + 10 x^{3} + 6 x^{2} + 13 x - 2$",
+        "$- 20 x^{8} - 10 x^{7} + 25 x^{6} - 12 x^{5} - 6 x^{4} + 10 x^{3} + 6 x^{2} + 13 x - 2$",
+        "$- 20 x^{8} - 10 x^{7} + 25 x^{6} - 12 x^{5} - 6 x^{4} + 10 x^{3} + 13 x - 2$",
+        "$- 20 x^{8} - 10 x^{7} + 25 x^{6} - 12 x^{5} - 6 x^{4} + 10 x^{3} + 6 x^{2} + 13 x + 2$"
+      ],
+      "correct_option": "$- 20 x^{8} - 10 x^{7} + 25 x^{6} - 12 x^{5} - 6 x^{4} + 10 x^{3} + 6 x^{2} + 13 x - 2$",
+      "difficulty": 850,
+      "distractores": {
+        "$- 20 x^{8} - 10 x^{7} + 25 x^{6} - 12 x^{5} - 6 x^{4} + 10 x^{3} + 6 x^{2} + 13 x + 2$": "Cambia el signo de un término",
+        "$- 20 x^{8} - 10 x^{7} + 25 x^{6} - 12 x^{5} - 6 x^{4} + 10 x^{3} + 13 x - 2$": "Omite un término",
+        "$- 20 x^{8} - 10 x^{7} + 25 x^{6} - 12 x^{5} - 3 x^{4} + 10 x^{3} + 6 x^{2} + 13 x - 2$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P073-A205",
+        "pagina": 73,
+        "referencia": "Actividad 205"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Traducción y solución de operaciones",
+      "content": "Suma $xy^{2}+x^{3}y^{4}-x^{2}$ con el producto de $5x^{3}y^{4}+3x$ por $2x^{3}-4x^{2}+3x$.",
+      "options": [
+        "$10 x^{6} y^{4} - 10 x^{5} y^{4} + 15 x^{4} y^{4} + 6 x^{4} + x^{3} y^{4} - 12 x^{3} + 8 x^{2} + x y^{2}$",
+        "$10 x^{6} y^{4} - 20 x^{5} y^{4} - 15 x^{4} y^{4} + 6 x^{4} + x^{3} y^{4} - 12 x^{3} + 8 x^{2} + x y^{2}$",
+        "$- 20 x^{5} y^{4} + 15 x^{4} y^{4} + 6 x^{4} + x^{3} y^{4} - 12 x^{3} + 8 x^{2} + x y^{2}$",
+        "$10 x^{6} y^{4} - 20 x^{5} y^{4} + 15 x^{4} y^{4} + 6 x^{4} + x^{3} y^{4} - 12 x^{3} + 8 x^{2} + x y^{2}$"
+      ],
+      "correct_option": "$10 x^{6} y^{4} - 20 x^{5} y^{4} + 15 x^{4} y^{4} + 6 x^{4} + x^{3} y^{4} - 12 x^{3} + 8 x^{2} + x y^{2}$",
+      "difficulty": 850,
+      "distractores": {
+        "$10 x^{6} y^{4} - 20 x^{5} y^{4} - 15 x^{4} y^{4} + 6 x^{4} + x^{3} y^{4} - 12 x^{3} + 8 x^{2} + x y^{2}$": "Cambia el signo de un término",
+        "$- 20 x^{5} y^{4} + 15 x^{4} y^{4} + 6 x^{4} + x^{3} y^{4} - 12 x^{3} + 8 x^{2} + x y^{2}$": "Omite un término",
+        "$10 x^{6} y^{4} - 10 x^{5} y^{4} + 15 x^{4} y^{4} + 6 x^{4} + x^{3} y^{4} - 12 x^{3} + 8 x^{2} + x y^{2}$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P073-A210",
+        "pagina": 73,
+        "referencia": "Actividad 210"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Traducción y solución de operaciones",
+      "content": "Al producto de $9x^{3}+6x^{2}+7$ por $3x^{2}$ réstale la diferencia entre $(1/2)x^{3}-(3/4)x^{2}$ y $(3/5)x^{2}+(1/7)x^{3}$.",
+      "options": [
+        "$27 x^{5} + 9 x^{4} - \\frac{5 x^{3}}{14} + \\frac{447 x^{2}}{20}$",
+        "$27 x^{5} + 18 x^{4} - \\frac{5 x^{3}}{14} + \\frac{447 x^{2}}{20}$",
+        "$27 x^{5} - \\frac{5 x^{3}}{14} + \\frac{447 x^{2}}{20}$",
+        "$27 x^{5} + 18 x^{4} - \\frac{5 x^{3}}{14} - \\frac{447 x^{2}}{20}$"
+      ],
+      "correct_option": "$27 x^{5} + 18 x^{4} - \\frac{5 x^{3}}{14} + \\frac{447 x^{2}}{20}$",
+      "difficulty": 900,
+      "distractores": {
+        "$27 x^{5} + 18 x^{4} - \\frac{5 x^{3}}{14} - \\frac{447 x^{2}}{20}$": "Cambia el signo de un término",
+        "$27 x^{5} - \\frac{5 x^{3}}{14} + \\frac{447 x^{2}}{20}$": "Omite un término",
+        "$27 x^{5} + 9 x^{4} - \\frac{5 x^{3}}{14} + \\frac{447 x^{2}}{20}$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P073-A211",
+        "pagina": 73,
+        "referencia": "Actividad 211"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Traducción y solución de operaciones",
+      "content": "Suma el producto de $(2/3)x^{2}-4x^{3}$ por $x^{5}+x^{3}$ a la división de $7x^{2}+25x-12$ entre $x+4$.",
+      "options": [
+        "$- 2 x^{8} + \\frac{2 x^{7}}{3} - 4 x^{6} + \\frac{2 x^{5}}{3} + 7 x - 3$",
+        "$- 4 x^{8} - 4 x^{6} + \\frac{2 x^{5}}{3} + 7 x - 3$",
+        "$- 4 x^{8} + \\frac{2 x^{7}}{3} - 4 x^{6} + \\frac{2 x^{5}}{3} + 7 x - 3$",
+        "$- 4 x^{8} + \\frac{2 x^{7}}{3} - 4 x^{6} - \\frac{2 x^{5}}{3} + 7 x - 3$"
+      ],
+      "correct_option": "$- 4 x^{8} + \\frac{2 x^{7}}{3} - 4 x^{6} + \\frac{2 x^{5}}{3} + 7 x - 3$",
+      "difficulty": 850,
+      "distractores": {
+        "$- 4 x^{8} + \\frac{2 x^{7}}{3} - 4 x^{6} - \\frac{2 x^{5}}{3} + 7 x - 3$": "Cambia el signo de un término",
+        "$- 4 x^{8} - 4 x^{6} + \\frac{2 x^{5}}{3} + 7 x - 3$": "Omite un término",
+        "$- 2 x^{8} + \\frac{2 x^{7}}{3} - 4 x^{6} + \\frac{2 x^{5}}{3} + 7 x - 3$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P073-A212",
+        "pagina": 73,
+        "referencia": "Actividad 212"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Sustracción de polinomios",
+      "content": "Resta $(1/4)x-(4/3)y+5z$ de $(7/9)z+(5/7)y-2x$ y describe el procedimiento.",
+      "options": [
+        "$- \\frac{9}{4} x + \\frac{43 y}{21}$",
+        "$\\frac{9 x}{4} + \\frac{43 y}{21} - \\frac{38 z}{9}$",
+        "$- \\frac{9}{4} x + \\frac{43 y}{21} - \\frac{38 z}{9}$",
+        "$- \\frac{9}{4} x + 43 y - \\frac{38 z}{9}$"
+      ],
+      "correct_option": "$- \\frac{9}{4} x + \\frac{43 y}{21} - \\frac{38 z}{9}$",
+      "difficulty": 500,
+      "distractores": {
+        "$\\frac{9 x}{4} + \\frac{43 y}{21} - \\frac{38 z}{9}$": "Cambia el signo de un término",
+        "$- \\frac{9}{4} x + \\frac{43 y}{21}$": "Omite un término",
+        "$- \\frac{9}{4} x + 43 y - \\frac{38 z}{9}$": "Olvida el denominador"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P059-A36",
+        "pagina": 59,
+        "referencia": "Actividad 36"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones entre polinomios",
+      "content": "Calcula $(5a-2b+3c)+(-7a+9b-2c)$.",
+      "options": [
+        "$- 2 a - 7 b + c$",
+        "$- 2 a + c$",
+        "$- 2 a + 14 b + c$",
+        "$- 2 a + 7 b + c$"
+      ],
+      "correct_option": "$- 2 a + 7 b + c$",
+      "difficulty": 400,
+      "distractores": {
+        "$- 2 a - 7 b + c$": "Cambia el signo de un término",
+        "$- 2 a + c$": "Omite un término",
+        "$- 2 a + 14 b + c$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P059-A37",
+        "pagina": 59,
+        "referencia": "Actividad 37"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones entre polinomios",
+      "content": "Calcula $((1/5)x+3y-2z)-((3/5)x-2y)$.",
+      "options": [
+        "$- \\frac{2}{5} x + 5 y$",
+        "$\\frac{2 x}{5} + 5 y - 2 z$",
+        "$- \\frac{2}{5} x + 5 y - 2 z$",
+        "$- \\frac{2}{5} x + 10 y - 2 z$"
+      ],
+      "correct_option": "$- \\frac{2}{5} x + 5 y - 2 z$",
+      "difficulty": 400,
+      "distractores": {
+        "$\\frac{2 x}{5} + 5 y - 2 z$": "Cambia el signo de un término",
+        "$- \\frac{2}{5} x + 5 y$": "Omite un término",
+        "$- \\frac{2}{5} x + 10 y - 2 z$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P059-A38",
+        "pagina": 59,
+        "referencia": "Actividad 38"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones entre polinomios",
+      "content": "Calcula $(m+n-w)-(-2m-3n-4w)$.",
+      "options": [
+        "$3 m + 4 n + 6 w$",
+        "$3 m + 4 n + 3 w$",
+        "$3 m + 3 w$",
+        "$3 m - 4 n + 3 w$"
+      ],
+      "correct_option": "$3 m + 4 n + 3 w$",
+      "difficulty": 400,
+      "distractores": {
+        "$3 m - 4 n + 3 w$": "Cambia el signo de un término",
+        "$3 m + 3 w$": "Omite un término",
+        "$3 m + 4 n + 6 w$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P059-A39",
+        "pagina": 59,
+        "referencia": "Actividad 39"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones entre polinomios",
+      "content": "Calcula $(5y^{2}+3y)+(5y-(1/4)y^{2})+((1/3)y^{2}+y)$.",
+      "options": [
+        "$\\frac{61 y^{2}}{12} - 9 y$",
+        "$\\frac{61 y^{3}}{12} + 9 y$",
+        "$61 y^{2} + 9 y$",
+        "$\\frac{61 y^{2}}{12} + 9 y$"
+      ],
+      "correct_option": "$\\frac{61 y^{2}}{12} + 9 y$",
+      "difficulty": 450,
+      "distractores": {
+        "$\\frac{61 y^{2}}{12} - 9 y$": "Cambia el signo de un término",
+        "$61 y^{2} + 9 y$": "Olvida el denominador",
+        "$\\frac{61 y^{3}}{12} + 9 y$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P059-A40",
+        "pagina": 59,
+        "referencia": "Actividad 40"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones entre polinomios",
+      "content": "Calcula $(1{,}5m+2{,}3n+5p)-(-2{,}3m-3{,}2p+12n)$.",
+      "options": [
+        "$\\frac{19 m}{5} + \\frac{97 n}{10} + \\frac{41 p}{5}$",
+        "$\\frac{19 m}{5} + \\frac{41 p}{5}$",
+        "$\\frac{19 m}{5} - \\frac{97 n}{10} + 41 p$",
+        "$\\frac{19 m}{5} - \\frac{97 n}{10} + \\frac{41 p}{5}$"
+      ],
+      "correct_option": "$\\frac{19 m}{5} - \\frac{97 n}{10} + \\frac{41 p}{5}$",
+      "difficulty": 450,
+      "distractores": {
+        "$\\frac{19 m}{5} + \\frac{97 n}{10} + \\frac{41 p}{5}$": "Cambia el signo de un término",
+        "$\\frac{19 m}{5} + \\frac{41 p}{5}$": "Omite un término",
+        "$\\frac{19 m}{5} - \\frac{97 n}{10} + 41 p$": "Olvida el denominador"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P059-A41",
+        "pagina": 59,
+        "referencia": "Actividad 41"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones entre polinomios",
+      "content": "Calcula $(1/5-(2/3)x)+((3/4)x+2y)-(3/7-4x+3y)$.",
+      "options": [
+        "$\\frac{49 x}{12} - y$",
+        "$\\frac{49 x}{12} - y - \\frac{8}{35}$",
+        "$49 x - y - \\frac{8}{35}$",
+        "$\\frac{49 x}{12} + y - \\frac{8}{35}$"
+      ],
+      "correct_option": "$\\frac{49 x}{12} - y - \\frac{8}{35}$",
+      "difficulty": 500,
+      "distractores": {
+        "$\\frac{49 x}{12} + y - \\frac{8}{35}$": "Cambia el signo de un término",
+        "$\\frac{49 x}{12} - y$": "Omite un término",
+        "$49 x - y - \\frac{8}{35}$": "Olvida el denominador"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P059-A42",
+        "pagina": 59,
+        "referencia": "Actividad 42"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Sustracción de polinomios",
+      "content": "Resta $5x^{2}+6x$ de $-4x^{2}-3x+x^{3}$.",
+      "options": [
+        "$x^{3} - 9 x^{2}$",
+        "$x^{3} - 9 x^{2} - 9 x$",
+        "$- x^{3} - 9 x^{2} - 9 x$",
+        "$x^{4} - 9 x^{2} - 9 x$"
+      ],
+      "correct_option": "$x^{3} - 9 x^{2} - 9 x$",
+      "difficulty": 400,
+      "distractores": {
+        "$- x^{3} - 9 x^{2} - 9 x$": "Cambia el signo de un término",
+        "$x^{3} - 9 x^{2}$": "Omite un término",
+        "$x^{4} - 9 x^{2} - 9 x$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P059-A43",
+        "pagina": 59,
+        "referencia": "Actividad 43"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Sustracción de polinomios",
+      "content": "Resta $-7y^{2}+8y$ de $-y^{3}+5y-1$.",
+      "options": [
+        "$- y^{3} - 7 y^{2} - 3 y - 1$",
+        "$- y^{3} + 7 y^{3} - 3 y - 1$",
+        "$- y^{3} + 7 y^{2} - 3 y - 1$",
+        "$7 y^{2} - 3 y - 1$"
+      ],
+      "correct_option": "$- y^{3} + 7 y^{2} - 3 y - 1$",
+      "difficulty": 400,
+      "distractores": {
+        "$- y^{3} - 7 y^{2} - 3 y - 1$": "Cambia el signo de un término",
+        "$7 y^{2} - 3 y - 1$": "Omite un término",
+        "$- y^{3} + 7 y^{3} - 3 y - 1$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P059-A44",
+        "pagina": 59,
+        "referencia": "Actividad 44"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Sustracción de polinomios",
+      "content": "De $(3/4)rs+(1/4)r^{2}s+(5/4)r^{3}s$ resta $(1/2)r^{3}s-(1/7)r^{2}s$.",
+      "options": [
+        "$- \\frac{3 r^{3} s}{4} + \\frac{11 r^{2} s}{28} + \\frac{3 r s}{4}$",
+        "$\\frac{3 r^{3} s}{4} + \\frac{3 r s}{4}$",
+        "$\\frac{3 r^{3} s}{4} + \\frac{11 r^{2} s}{28} + \\frac{3 r s}{4}$",
+        "$\\frac{3 r^{3} s}{4} + 11 r^{2} s + \\frac{3 r s}{4}$"
+      ],
+      "correct_option": "$\\frac{3 r^{3} s}{4} + \\frac{11 r^{2} s}{28} + \\frac{3 r s}{4}$",
+      "difficulty": 500,
+      "distractores": {
+        "$- \\frac{3 r^{3} s}{4} + \\frac{11 r^{2} s}{28} + \\frac{3 r s}{4}$": "Cambia el signo de un término",
+        "$\\frac{3 r^{3} s}{4} + \\frac{3 r s}{4}$": "Omite un término",
+        "$\\frac{3 r^{3} s}{4} + 11 r^{2} s + \\frac{3 r s}{4}$": "Olvida el denominador"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P059-A45",
+        "pagina": 59,
+        "referencia": "Actividad 45"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones combinadas entre polinomios",
+      "content": "Sean $A=7m^{2}+3mn+6n^{2}$, $B=-5m^{3}+5mn+6m^{2}-n^{2}$ y $C=6m^{3}+4mn-2n^{2}+m^{2}$. Calcula $A-B+C$.",
+      "options": [
+        "$22 m^{3} + 2 m^{2} + 2 m n + 5 n^{2}$",
+        "$11 m^{3} + 2 m^{2} + 2 m n$",
+        "$11 m^{3} + 2 m^{2} + 2 m n - 5 n^{2}$",
+        "$11 m^{3} + 2 m^{2} + 2 m n + 5 n^{2}$"
+      ],
+      "correct_option": "$11 m^{3} + 2 m^{2} + 2 m n + 5 n^{2}$",
+      "difficulty": 550,
+      "distractores": {
+        "$11 m^{3} + 2 m^{2} + 2 m n - 5 n^{2}$": "Cambia el signo de un término",
+        "$11 m^{3} + 2 m^{2} + 2 m n$": "Omite un término",
+        "$22 m^{3} + 2 m^{2} + 2 m n + 5 n^{2}$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P059-A46",
+        "pagina": 59,
+        "referencia": "Actividad 46"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones combinadas entre polinomios",
+      "content": "Con A, B y C definidos en la actividad $46$, calcula $A+B+C$.",
+      "options": [
+        "$m^{3} + 14 m^{2} + 12 m n + 3 n^{2}$",
+        "$m^{4} + 14 m^{2} + 12 m n + 3 n^{2}$",
+        "$m^{3} + 12 m n + 3 n^{2}$",
+        "$- m^{3} + 14 m^{2} + 12 m n + 3 n^{2}$"
+      ],
+      "correct_option": "$m^{3} + 14 m^{2} + 12 m n + 3 n^{2}$",
+      "difficulty": 500,
+      "distractores": {
+        "$- m^{3} + 14 m^{2} + 12 m n + 3 n^{2}$": "Cambia el signo de un término",
+        "$m^{3} + 12 m n + 3 n^{2}$": "Omite un término",
+        "$m^{4} + 14 m^{2} + 12 m n + 3 n^{2}$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P059-A47",
+        "pagina": 59,
+        "referencia": "Actividad 47"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones combinadas entre polinomios",
+      "content": "Con A, B y C definidos en la actividad $46$, calcula $A-B-C$.",
+      "options": [
+        "$- m^{3} - 6 m n + 9 n^{3}$",
+        "$- m^{3} - 6 m n + 9 n^{2}$",
+        "$m^{3} - 6 m n + 9 n^{2}$",
+        "$- m^{3} - 6 m n$"
+      ],
+      "correct_option": "$- m^{3} - 6 m n + 9 n^{2}$",
+      "difficulty": 550,
+      "distractores": {
+        "$m^{3} - 6 m n + 9 n^{2}$": "Cambia el signo de un término",
+        "$- m^{3} - 6 m n$": "Omite un término",
+        "$- m^{3} - 6 m n + 9 n^{3}$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P059-A48",
+        "pagina": 59,
+        "referencia": "Actividad 48"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones combinadas entre polinomios",
+      "content": "Con A, B y C definidos en la actividad $46$, calcula $(A+B)-(A-C)$.",
+      "options": [
+        "$m^{3} + 7 m^{2} + 9 m n - 3 n^{2}$",
+        "$m^{3} + 7 m^{2} - 3 n^{2}$",
+        "$m^{4} + 7 m^{2} + 9 m n - 3 n^{2}$",
+        "$- m^{3} + 7 m^{2} + 9 m n - 3 n^{2}$"
+      ],
+      "correct_option": "$m^{3} + 7 m^{2} + 9 m n - 3 n^{2}$",
+      "difficulty": 550,
+      "distractores": {
+        "$- m^{3} + 7 m^{2} + 9 m n - 3 n^{2}$": "Cambia el signo de un término",
+        "$m^{3} + 7 m^{2} - 3 n^{2}$": "Omite un término",
+        "$m^{4} + 7 m^{2} + 9 m n - 3 n^{2}$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P059-A49",
+        "pagina": 59,
+        "referencia": "Actividad 49"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones combinadas entre polinomios",
+      "content": "Con A, B y C definidos en la actividad $46$, calcula $(A-B)+(A+C)$.",
+      "options": [
+        "$11 m^{3} + 9 m^{2} + 11 n^{2}$",
+        "$11 m^{3} + 9 m^{2} + 10 m n + 11 n^{2}$",
+        "$11 m^{3} + 9 m^{2} + 5 m n + 11 n^{2}$",
+        "$11 m^{3} + 9 m^{2} - 5 m n + 11 n^{2}$"
+      ],
+      "correct_option": "$11 m^{3} + 9 m^{2} + 5 m n + 11 n^{2}$",
+      "difficulty": 600,
+      "distractores": {
+        "$11 m^{3} + 9 m^{2} - 5 m n + 11 n^{2}$": "Cambia el signo de un término",
+        "$11 m^{3} + 9 m^{2} + 11 n^{2}$": "Omite un término",
+        "$11 m^{3} + 9 m^{2} + 10 m n + 11 n^{2}$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P059-A50",
+        "pagina": 59,
+        "referencia": "Actividad 50"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones combinadas entre polinomios",
+      "content": "Con A, B y C definidos en la actividad $46$, calcula $A-(B+A+C)$.",
+      "options": [
+        "$- m^{4} - 7 m^{2} - 9 m n + 3 n^{2}$",
+        "$- 7 m^{2} - 9 m n + 3 n^{2}$",
+        "$- m^{3} - 7 m^{2} - 9 m n + 3 n^{2}$",
+        "$- m^{3} - 7 m^{2} - 9 m n - 3 n^{2}$"
+      ],
+      "correct_option": "$- m^{3} - 7 m^{2} - 9 m n + 3 n^{2}$",
+      "difficulty": 550,
+      "distractores": {
+        "$- m^{3} - 7 m^{2} - 9 m n - 3 n^{2}$": "Cambia el signo de un término",
+        "$- 7 m^{2} - 9 m n + 3 n^{2}$": "Omite un término",
+        "$- m^{4} - 7 m^{2} - 9 m n + 3 n^{2}$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P059-A51",
+        "pagina": 59,
+        "referencia": "Actividad 51"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Problemas con sustracción de polinomios",
+      "content": "Un terreno tiene área total $(11/3)x-(10/2)y+4$ y las torres ocupan $(5/3)x-(3/4)y+12$. Determina el área destinada a zona verde.",
+      "options": [
+        "$2 x - \\frac{17 y}{4}$",
+        "$- 2 x - \\frac{17 y}{4} - 8$",
+        "$2 x - \\frac{17 y}{4} - 8$",
+        "$2 x - 17 y - 8$"
+      ],
+      "correct_option": "$2 x - \\frac{17 y}{4} - 8$",
+      "difficulty": 500,
+      "distractores": {
+        "$- 2 x - \\frac{17 y}{4} - 8$": "Cambia el signo de un término",
+        "$2 x - \\frac{17 y}{4}$": "Omite un término",
+        "$2 x - 17 y - 8$": "Olvida el denominador"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P059-A52",
+        "pagina": 59,
+        "referencia": "Actividad 52"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Problemas con perímetros y polinomios",
+      "content": "Un terreno tiene lados $8xy$, $12x^{3}y$, $10xy$, $6x^{3}y$ y $7x^{3}y$. Si el primer día se cercan $7x^{3}y+3xy$, ¿qué longitud queda para el segundo día?",
+      "options": [
+        "$- 18 x^{3} y + 15 x y$",
+        "$18 x^{3} y + 15 x y$",
+        "$18 x^{3} y + 30 x y$",
+        "$18 x^{4} y + 15 x y$"
+      ],
+      "correct_option": "$18 x^{3} y + 15 x y$",
+      "difficulty": 550,
+      "distractores": {
+        "$- 18 x^{3} y + 15 x y$": "Cambia el signo de un término",
+        "$18 x^{3} y + 30 x y$": "Se equivoca en un coeficiente",
+        "$18 x^{4} y + 15 x y$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P059-A53",
+        "pagina": 59,
+        "referencia": "Actividad 53"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Signos de agrupación",
+      "content": "Elimina los signos de agrupación y simplifica $-8-{-7y+[-6y+4z-(2t-3y+5z)]+3}$.",
+      "options": [
+        "$10 y + z - 11$",
+        "$2 t + 10 y + z - 11$",
+        "$2 t + 5 y + z - 11$",
+        "$2 t + 10 y - z - 11$"
+      ],
+      "correct_option": "$2 t + 10 y + z - 11$",
+      "difficulty": 500,
+      "distractores": {
+        "$2 t + 10 y - z - 11$": "Cambia el signo de un término",
+        "$10 y + z - 11$": "Omite un término",
+        "$2 t + 5 y + z - 11$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P059-A55",
+        "pagina": 59,
+        "referencia": "Actividad 55"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Signos de agrupación",
+      "content": "Elimina los signos de agrupación y simplifica $3y^{2}+5y-(4y^{2}+5)-8y^{2}-(-7y-3y^{2})$.",
+      "options": [
+        "$- 6 y^{2} - 12 y - 5$",
+        "$- 6 y^{2} - 5$",
+        "$- 6 y^{2} + 6 y - 5$",
+        "$- 6 y^{2} + 12 y - 5$"
+      ],
+      "correct_option": "$- 6 y^{2} + 12 y - 5$",
+      "difficulty": 450,
+      "distractores": {
+        "$- 6 y^{2} - 12 y - 5$": "Cambia el signo de un término",
+        "$- 6 y^{2} - 5$": "Omite un término",
+        "$- 6 y^{2} + 6 y - 5$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P059-A56",
+        "pagina": 59,
+        "referencia": "Actividad 56"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Signos de agrupación",
+      "content": "Elimina los signos de agrupación y simplifica $7z-[(2z+y)-(-5y+3z)+9]-12z$.",
+      "options": [
+        "$- 6 y - 9$",
+        "$- 6 y - 4 z - 9$",
+        "$- 3 y - 4 z - 9$",
+        "$- 6 y - 4 z + 9$"
+      ],
+      "correct_option": "$- 6 y - 4 z - 9$",
+      "difficulty": 450,
+      "distractores": {
+        "$- 6 y - 4 z + 9$": "Cambia el signo de un término",
+        "$- 6 y - 9$": "Omite un término",
+        "$- 3 y - 4 z - 9$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P059-A57",
+        "pagina": 59,
+        "referencia": "Actividad 57"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Signos de agrupación",
+      "content": "Elimina los signos de agrupación y simplifica ${-7/10 t-[-3u-(3/4 t-8u)-6/5 t+5u]+9/2$ t}.",
+      "options": [
+        "$23 t - 10 u$",
+        "$\\frac{23 t}{4} - 10 u$",
+        "$\\frac{23 t}{4} - 5 u$",
+        "$\\frac{23 t}{4} + 10 u$"
+      ],
+      "correct_option": "$\\frac{23 t}{4} - 10 u$",
+      "difficulty": 550,
+      "distractores": {
+        "$\\frac{23 t}{4} + 10 u$": "Cambia el signo de un término",
+        "$23 t - 10 u$": "Olvida el denominador",
+        "$\\frac{23 t}{4} - 5 u$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P059-A58",
+        "pagina": 59,
+        "referencia": "Actividad 58"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Modelación de movimiento",
+      "content": "Los dos móviles parten del mismo punto en sentidos opuestos y recorren $d_{1}=8t^{2}+6t$ y $d_{2}=5t^{2}+9t$. Halla la distancia que los separa en función de t.",
+      "options": [
+        "$13 t^{3} + 15 t$",
+        "$13 t^{2} + 15 t$",
+        "$13 t^{2} + 30 t$",
+        "$13 t^{2} - 15 t$"
+      ],
+      "correct_option": "$13 t^{2} + 15 t$",
+      "difficulty": 450,
+      "distractores": {
+        "$13 t^{2} - 15 t$": "Cambia el signo de un término",
+        "$13 t^{2} + 30 t$": "Se equivoca en un coeficiente",
+        "$13 t^{3} + 15 t$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P077-A257",
+        "pagina": 77,
+        "referencia": "Actividad 257"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Conteo mediante productos de polinomios",
+      "content": "La base rectangular de un montón de ladrillos tiene $10x+6$ ladrillos de ancho y $10y+2$ de largo. Halla cuántos ladrillos hay en una capa.",
+      "options": [
+        "$100 x y + 10 x + 60 y + 12$",
+        "$100 x y + 20 x + 60 y + 12$",
+        "$20 x + 60 y + 12$",
+        "$100 x y + 20 x + 60 y - 12$"
+      ],
+      "correct_option": "$100 x y + 20 x + 60 y + 12$",
+      "difficulty": 450,
+      "distractores": {
+        "$100 x y + 20 x + 60 y - 12$": "Cambia el signo de un término",
+        "$20 x + 60 y + 12$": "Omite un término",
+        "$100 x y + 10 x + 60 y + 12$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P077-A260",
+        "pagina": 77,
+        "referencia": "Actividad 260"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Conteo mediante productos de polinomios",
+      "content": "El montón tiene $10x+6$ ladrillos de ancho, $10y+2$ de largo y $10z+1$ de alto. Halla el número total de ladrillos.",
+      "options": [
+        "$500 x y z + 100 x y + 200 x z + 20 x + 600 y z + 60 y + 120 z + 12$",
+        "$- 1000 x y z + 100 x y + 200 x z + 20 x + 600 y z + 60 y + 120 z + 12$",
+        "$1000 x y z + 100 x y + 200 x z + 20 x + 600 y z + 120 z + 12$",
+        "$1000 x y z + 100 x y + 200 x z + 20 x + 600 y z + 60 y + 120 z + 12$"
+      ],
+      "correct_option": "$1000 x y z + 100 x y + 200 x z + 20 x + 600 y z + 60 y + 120 z + 12$",
+      "difficulty": 550,
+      "distractores": {
+        "$- 1000 x y z + 100 x y + 200 x z + 20 x + 600 y z + 60 y + 120 z + 12$": "Cambia el signo de un término",
+        "$1000 x y z + 100 x y + 200 x z + 20 x + 600 y z + 120 z + 12$": "Omite un término",
+        "$500 x y z + 100 x y + 200 x z + 20 x + 600 y z + 60 y + 120 z + 12$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U3-P077-A261",
+        "pagina": 77,
+        "referencia": "Actividad 261"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    }
+  ]
+}

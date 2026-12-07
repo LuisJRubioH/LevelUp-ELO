@@ -1,0 +1,1845 @@
+{
+  "aviso": "Borradores generados por scripts/draft_olympiad_items.py a partir de un libro de texto. Ninguno se importa mientras lleve \"borrador\": revisa enunciado, respuesta, distractores, tema y dificultad, cambia los datos si la pregunta debe ser inédita, y borra esa línea.",
+  "items": [
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación explícita desde m y b",
+      "content": "Escribe la ecuación explícita de la recta con $m=2$ y $b=-3$.",
+      "options": [
+        "$y = 2 x - 3$",
+        "$y = - (2 x - 3)$",
+        "$y = - 2 x - 3$",
+        "$y = 2 x + 3$"
+      ],
+      "correct_option": "$y = 2 x - 3$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = - 2 x - 3$": "Cambia el signo de un término",
+        "$y = 2 x + 3$": "Cambia el signo de un término",
+        "$y = - (2 x - 3)$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P235-A131",
+        "pagina": 235,
+        "referencia": "Actividad 131"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 250; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación explícita desde m y b",
+      "content": "Escribe la ecuación explícita de la recta con $m=-2$ y $b=4$.",
+      "options": [
+        "$y = - (4 - 2 x)$",
+        "$y = 2 x + 4$",
+        "$y = 4 - 2 x$",
+        "$y = - 2 x - 4$"
+      ],
+      "correct_option": "$y = 4 - 2 x$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = - 2 x - 4$": "Cambia el signo de un término",
+        "$y = 2 x + 4$": "Cambia el signo de un término",
+        "$y = - (4 - 2 x)$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P235-A132",
+        "pagina": 235,
+        "referencia": "Actividad 132"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 250; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación explícita desde m y b",
+      "content": "Escribe la ecuación explícita de la recta con $m=-5$ y $b=-1$.",
+      "options": [
+        "$y = 5 x - 1$",
+        "$y = 1 - 5 x$",
+        "$y = - 10 x - 1$",
+        "$y = - 5 x - 1$"
+      ],
+      "correct_option": "$y = - 5 x - 1$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = 1 - 5 x$": "Cambia el signo de un término",
+        "$y = - 10 x - 1$": "Se equivoca en un coeficiente",
+        "$y = 5 x - 1$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P235-A133",
+        "pagina": 235,
+        "referencia": "Actividad 133"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 250; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación explícita desde m y b",
+      "content": "Escribe la ecuación explícita de la recta con $m=-3$ y $b=-2$.",
+      "options": [
+        "$y = - 3 x - 2$",
+        "$y = - 6 x - 2$",
+        "$y = 3 x - 2$",
+        "$y = 2 - 3 x$"
+      ],
+      "correct_option": "$y = - 3 x - 2$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = 2 - 3 x$": "Cambia el signo de un término",
+        "$y = - 6 x - 2$": "Se equivoca en un coeficiente",
+        "$y = 3 x - 2$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P235-A134",
+        "pagina": 235,
+        "referencia": "Actividad 134"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 250; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación explícita desde m y b",
+      "content": "Escribe la ecuación explícita de la recta con $m=4$ y $b=-7$.",
+      "options": [
+        "$y = 2 x - 7$",
+        "$y = 4 x - 7$",
+        "$y = - 4 x - 7$",
+        "$y = 4 x + 7$"
+      ],
+      "correct_option": "$y = 4 x - 7$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = - 4 x - 7$": "Cambia el signo de un término",
+        "$y = 2 x - 7$": "Se equivoca en un coeficiente",
+        "$y = 4 x + 7$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P235-A135",
+        "pagina": 235,
+        "referencia": "Actividad 135"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 250; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación explícita desde m y b",
+      "content": "Escribe la ecuación explícita de la recta con $m=12$ y $b=-8$.",
+      "options": [
+        "$y = 12 x - 8$",
+        "$y = 12 x + 8$",
+        "$y = - 12 x - 8$",
+        "$y = 6 x - 8$"
+      ],
+      "correct_option": "$y = 12 x - 8$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = - 12 x - 8$": "Cambia el signo de un término",
+        "$y = 6 x - 8$": "Se equivoca en un coeficiente",
+        "$y = 12 x + 8$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P235-A136",
+        "pagina": 235,
+        "referencia": "Actividad 136"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 250; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación explícita desde m y b",
+      "content": "Escribe la ecuación explícita de la recta con $m=17$ y $b=10$.",
+      "options": [
+        "$y = 17 x - 10$",
+        "$y = 10 - 17 x$",
+        "$y = 17 x + 10$",
+        "$y = 34 x + 10$"
+      ],
+      "correct_option": "$y = 17 x + 10$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = 10 - 17 x$": "Cambia el signo de un término",
+        "$y = 34 x + 10$": "Se equivoca en un coeficiente",
+        "$y = 17 x - 10$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P235-A137",
+        "pagina": 235,
+        "referencia": "Actividad 137"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 250; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Conversión a ecuación explícita",
+      "content": "Halla la ecuación explícita de $3y=5x-4$.",
+      "options": [
+        "$y = \\frac{5 x}{3} - \\frac{4}{3}$",
+        "$y = - \\frac{5 x}{3} - \\frac{4}{3}$",
+        "$y = 5 x - \\frac{4}{3}$",
+        "$y = \\frac{5 x}{3} + \\frac{4}{3}$"
+      ],
+      "correct_option": "$y = \\frac{5 x}{3} - \\frac{4}{3}$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = - \\frac{5 x}{3} - \\frac{4}{3}$": "Cambia el signo de un término",
+        "$y = 5 x - \\frac{4}{3}$": "Olvida el denominador",
+        "$y = \\frac{5 x}{3} + \\frac{4}{3}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P235-A146",
+        "pagina": 235,
+        "referencia": "Actividad 146"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Conversión a ecuación explícita",
+      "content": "Halla la ecuación explícita de $2y=4x-8$.",
+      "options": [
+        "$y = - 2 x - 4$",
+        "$y = 2 x + 4$",
+        "$y = 2 x - 4$",
+        "$y = - (2 x - 4)$"
+      ],
+      "correct_option": "$y = 2 x - 4$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = - 2 x - 4$": "Cambia el signo de un término",
+        "$y = 2 x + 4$": "Cambia el signo de un término",
+        "$y = - (2 x - 4)$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P235-A147",
+        "pagina": 235,
+        "referencia": "Actividad 147"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Conversión a ecuación explícita",
+      "content": "Halla la ecuación explícita de $4y=-8x-16$.",
+      "options": [
+        "$y = 2 x - 4$",
+        "$y = 4 - 2 x$",
+        "$y = - (- 2 x - 4)$",
+        "$y = - 2 x - 4$"
+      ],
+      "correct_option": "$y = - 2 x - 4$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = 4 - 2 x$": "Cambia el signo de un término",
+        "$y = 2 x - 4$": "Cambia el signo de un término",
+        "$y = - (- 2 x - 4)$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P235-A148",
+        "pagina": 235,
+        "referencia": "Actividad 148"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Conversión a ecuación explícita",
+      "content": "Halla la ecuación explícita de $11x=y-22$.",
+      "options": [
+        "$y = 11 x - 22$",
+        "$y = 22 - 11 x$",
+        "$y = 22 x + 22$",
+        "$y = 11 x + 22$"
+      ],
+      "correct_option": "$y = 11 x + 22$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = 11 x - 22$": "Cambia el signo de un término",
+        "$y = 22 x + 22$": "Se equivoca en un coeficiente",
+        "$y = 22 - 11 x$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P235-A149",
+        "pagina": 235,
+        "referencia": "Actividad 149"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Modelación lineal de costos",
+      "content": "En un curso de baile cobran $60.000 de inscripción y $30.000 por hora. Escribe la función de costo C(t).",
+      "options": [
+        "$15000 t + 60000$",
+        "$30000 t - 60000$",
+        "$60000 - 30000 t$",
+        "$30000 t + 60000$"
+      ],
+      "correct_option": "$30000 t + 60000$",
+      "difficulty": 400,
+      "distractores": {
+        "$60000 - 30000 t$": "Cambia el signo de un término",
+        "$15000 t + 60000$": "Se equivoca en un coeficiente",
+        "$30000 t - 60000$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P235-A157",
+        "pagina": 235,
+        "referencia": "Actividad 157"
+      },
+      "revisar": [
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Modelación lineal de costos",
+      "content": "¿Cuánto se paga por $15$ horas de clase si el costo es $C(t)=60000+30000t$?",
+      "options": [
+        "$510\\,000$",
+        "$510\\,001$",
+        "$390\\,000$",
+        "$-390\\,000$"
+      ],
+      "correct_option": "$510\\,000$",
+      "difficulty": 400,
+      "distractores": {
+        "$390\\,000$": "Cambia el signo de un término",
+        "$-390\\,000$": "Cambia el signo de un término",
+        "$510\\,001$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P235-A158",
+        "pagina": 235,
+        "referencia": "Actividad 158"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Conversión entre formas de la recta",
+      "content": "Determina la ecuación explícita de la recta $3x+3y-6=0$.",
+      "options": [
+        "$y = 2 - x$",
+        "$y = x + 2$",
+        "$y = - x - 2$",
+        "$y = - (2 - x)$"
+      ],
+      "correct_option": "$y = 2 - x$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = x + 2$": "Cambia el signo de un término",
+        "$y = - x - 2$": "Cambia el signo de un término",
+        "$y = - (2 - x)$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P241-A210",
+        "pagina": 241,
+        "referencia": "Actividad 210"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación punto-pendiente",
+      "content": "Escribe la ecuación explícita de la recta que pasa por $P(-2,3)$ y tiene pendiente $2$.",
+      "options": [
+        "$y = - (2 x + 7)$",
+        "$y = 7 - 2 x$",
+        "$y = 2 x - 7$",
+        "$y = 2 x + 7$"
+      ],
+      "correct_option": "$y = 2 x + 7$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = 2 x - 7$": "Cambia el signo de un término",
+        "$y = 7 - 2 x$": "Cambia el signo de un término",
+        "$y = - (2 x + 7)$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P248-A288",
+        "pagina": 248,
+        "referencia": "Actividad 288"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación punto-pendiente",
+      "content": "Escribe la ecuación explícita de la recta que pasa por $P(1/4,-5)$ y tiene pendiente $-3$.",
+      "options": [
+        "$y = 3 x - \\frac{17}{4}$",
+        "$y = - 6 x - \\frac{17}{4}$",
+        "$y = - 3 x + \\frac{17}{4}$",
+        "$y = - 3 x - \\frac{17}{4}$"
+      ],
+      "correct_option": "$y = - 3 x - \\frac{17}{4}$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = - 3 x + \\frac{17}{4}$": "Cambia el signo de un término",
+        "$y = - 6 x - \\frac{17}{4}$": "Se equivoca en un coeficiente",
+        "$y = 3 x - \\frac{17}{4}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P248-A289",
+        "pagina": 248,
+        "referencia": "Actividad 289"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación punto-pendiente",
+      "content": "Escribe la ecuación explícita de la recta que pasa por $P(-2/3{,}1/2)$ y tiene pendiente $-1/5$.",
+      "options": [
+        "$y = \\frac{-x}{5} - \\frac{11}{30}$",
+        "$y = - \\frac{-x}{5} + \\frac{11}{30}$",
+        "$y = \\frac{-x}{5} + \\frac{11}{30}$",
+        "$y = - x + \\frac{11}{30}$"
+      ],
+      "correct_option": "$y = \\frac{-x}{5} + \\frac{11}{30}$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = - \\frac{-x}{5} + \\frac{11}{30}$": "Cambia el signo de un término",
+        "$y = - x + \\frac{11}{30}$": "Olvida el denominador",
+        "$y = \\frac{-x}{5} - \\frac{11}{30}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P248-A290",
+        "pagina": 248,
+        "referencia": "Actividad 290"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Aplicación: espectrofotometría",
+      "content": "Para una muestra de levotiroxina, la absorbancia A y la concentración C satisfacen $A=0{,}0015C+0{,}12$. Halla C si $A=0{,}5$.",
+      "options": [
+        "$-\\dfrac{1240}{3}$",
+        "$\\dfrac{57}{100000}$",
+        "$\\dfrac{1240}{3}$",
+        "$\\dfrac{760}{3}$"
+      ],
+      "correct_option": "$\\dfrac{760}{3}$",
+      "difficulty": 400,
+      "distractores": {
+        "$\\dfrac{1240}{3}$": "Cambia el signo de un término",
+        "$\\dfrac{57}{100000}$": "Multiplica en vez de dividir",
+        "$-\\dfrac{1240}{3}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P252-A02",
+        "pagina": 252,
+        "referencia": "Actividad 2"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Funciones afines en contexto",
+      "content": "Halla una expresión algebraica para el salario S del vendedor en función del número n de electrodomésticos vendidos.",
+      "options": [
+        "$10000 n + 580000$",
+        "$580000 - 20000 n$",
+        "$20000 n + 580000$",
+        "$20000 n - 580000$"
+      ],
+      "correct_option": "$20000 n + 580000$",
+      "difficulty": 400,
+      "distractores": {
+        "$20000 n - 580000$": "Cambia el signo de un término",
+        "$10000 n + 580000$": "Se equivoca en un coeficiente",
+        "$580000 - 20000 n$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P226-A43",
+        "pagina": 226,
+        "referencia": "Actividad 43"
+      },
+      "revisar": [
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Modelación de funciones",
+      "content": "Una sustancia inicia a $-15$ °C y aumenta $3$ °C por minuto. Halla una expresión para la temperatura T después de m minutos.",
+      "options": [
+        "$6 m - 15$",
+        "$3 m - 15$",
+        "$- 3 m - 15$",
+        "$3 m + 15$"
+      ],
+      "correct_option": "$3 m - 15$",
+      "difficulty": 400,
+      "distractores": {
+        "$- 3 m - 15$": "Cambia el signo de un término",
+        "$6 m - 15$": "Se equivoca en un coeficiente",
+        "$3 m + 15$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P224-A25",
+        "pagina": 224,
+        "referencia": "Actividad 25"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Movimiento uniforme",
+      "content": "Halla la expresión algebraica de la función distancia-tiempo que pasa por $(0,15)$ y tiene velocidad $5 m/s$.",
+      "options": [
+        "$15 - 5 t$",
+        "$5 t + 15$",
+        "$10 t + 15$",
+        "$5 t - 15$"
+      ],
+      "correct_option": "$5 t + 15$",
+      "difficulty": 400,
+      "distractores": {
+        "$5 t - 15$": "Cambia el signo de un término",
+        "$10 t + 15$": "Se equivoca en un coeficiente",
+        "$15 - 5 t$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P229-A85",
+        "pagina": 229,
+        "referencia": "Actividad 85"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Movimiento uniforme",
+      "content": "¿En qué momento el móvil descrito por $d(t)=5t+15$ estará a $80$ metros del punto de referencia?",
+      "options": [
+        "$t = -13$",
+        "$t = 13$",
+        "$t = 14$",
+        "$t = 19$"
+      ],
+      "correct_option": "$t = 13$",
+      "difficulty": 400,
+      "distractores": {
+        "$t = -13$": "Transpone un término sin cambiarle el signo",
+        "$t = 19$": "Cambia el signo de un término",
+        "$t = 14$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P229-A86",
+        "pagina": 229,
+        "referencia": "Actividad 86"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Pendiente entre dos puntos",
+      "content": "Calcula la pendiente de la recta que pasa por $(1,2)$ y $(-1,0)$.",
+      "options": [
+        "$-1$",
+        "$2$",
+        "$4$",
+        "$1$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 400,
+      "distractores": {
+        "$-1$": "Cambia el signo de un término",
+        "$4$": "Multiplica en vez de dividir",
+        "$2$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P232-A93",
+        "pagina": 232,
+        "referencia": "Actividad 93"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Pendiente entre dos puntos",
+      "content": "Calcula la pendiente de la recta que pasa por $(3,-3)$ y $(-2,1)$.",
+      "options": [
+        "$\\dfrac{2}{5}$",
+        "$4$",
+        "$-\\dfrac{4}{5}$",
+        "$-20$"
+      ],
+      "correct_option": "$-\\dfrac{4}{5}$",
+      "difficulty": 400,
+      "distractores": {
+        "$\\dfrac{2}{5}$": "Cambia el signo de un término",
+        "$-20$": "Multiplica en vez de dividir",
+        "$4$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P232-A94",
+        "pagina": 232,
+        "referencia": "Actividad 94"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Pendiente entre dos puntos",
+      "content": "Calcula la pendiente de la recta que pasa por $(1/4{,}2)$ y $(-2/5,-3)$.",
+      "options": [
+        "$\\dfrac{100}{13}$",
+        "$\\dfrac{13}{4}$",
+        "$-\\dfrac{20}{13}$",
+        "$-\\dfrac{100}{3}$"
+      ],
+      "correct_option": "$\\dfrac{100}{13}$",
+      "difficulty": 400,
+      "distractores": {
+        "$-\\dfrac{20}{13}$": "Cambia el signo de un término",
+        "$\\dfrac{13}{4}$": "Multiplica en vez de dividir",
+        "$-\\dfrac{100}{3}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P232-A95",
+        "pagina": 232,
+        "referencia": "Actividad 95"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Pendiente entre dos puntos",
+      "content": "Calcula la pendiente de la recta que pasa por $(-3/2{,}3)$ y $(4,-4)$.",
+      "options": [
+        "$-\\dfrac{77}{2}$",
+        "$-\\dfrac{14}{5}$",
+        "$\\dfrac{14}{5}$",
+        "$-\\dfrac{14}{11}$"
+      ],
+      "correct_option": "$-\\dfrac{14}{11}$",
+      "difficulty": 400,
+      "distractores": {
+        "$\\dfrac{14}{5}$": "Cambia el signo de un término",
+        "$-\\dfrac{77}{2}$": "Multiplica en vez de dividir",
+        "$-\\dfrac{14}{5}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P232-A96",
+        "pagina": 232,
+        "referencia": "Actividad 96"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Pendiente entre dos puntos",
+      "content": "Calcula la pendiente de la recta que pasa por $(-9,7)$ y $(9,-7)$.",
+      "options": [
+        "$0$",
+        "$-252$",
+        "$-\\dfrac{9}{7}$",
+        "$-\\dfrac{7}{9}$"
+      ],
+      "correct_option": "$-\\dfrac{7}{9}$",
+      "difficulty": 400,
+      "distractores": {
+        "$-252$": "Multiplica en vez de dividir",
+        "$0$": "Cambia el signo de un término",
+        "$-\\dfrac{9}{7}$": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P232-A97",
+        "pagina": 232,
+        "referencia": "Actividad 97"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Pendiente entre dos puntos",
+      "content": "Calcula la pendiente de la recta que pasa por $(1/2{,}1/4)$ y $(4,5)$.",
+      "options": [
+        "$-\\dfrac{19}{18}$",
+        "$\\dfrac{133}{8}$",
+        "$\\dfrac{19}{14}$",
+        "$\\dfrac{19}{18}$"
+      ],
+      "correct_option": "$\\dfrac{19}{14}$",
+      "difficulty": 400,
+      "distractores": {
+        "$\\dfrac{19}{18}$": "Cambia el signo de un término",
+        "$\\dfrac{133}{8}$": "Multiplica en vez de dividir",
+        "$-\\dfrac{19}{18}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P232-A98",
+        "pagina": 232,
+        "referencia": "Actividad 98"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Pendiente entre dos puntos",
+      "content": "Calcula la pendiente de la recta que pasa por $(-1/3,-1/7)$ y $(1,2)$.",
+      "options": [
+        "$\\dfrac{20}{7}$",
+        "$\\dfrac{45}{28}$",
+        "$-\\dfrac{45}{14}$",
+        "$-\\dfrac{39}{28}$"
+      ],
+      "correct_option": "$\\dfrac{45}{28}$",
+      "difficulty": 400,
+      "distractores": {
+        "$-\\dfrac{45}{14}$": "Cambia el signo de un término",
+        "$\\dfrac{20}{7}$": "Multiplica en vez de dividir",
+        "$-\\dfrac{39}{28}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P232-A99",
+        "pagina": 232,
+        "referencia": "Actividad 99"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Pendiente entre dos puntos",
+      "content": "Calcula la pendiente de la recta que pasa por $(-8,-6)$ y $(4,3)$.",
+      "options": [
+        "$\\dfrac{3}{4}$",
+        "$108$",
+        "$\\dfrac{1}{4}$",
+        "$\\dfrac{9}{4}$"
+      ],
+      "correct_option": "$\\dfrac{3}{4}$",
+      "difficulty": 400,
+      "distractores": {
+        "$\\dfrac{1}{4}$": "Cambia el signo de un término",
+        "$108$": "Multiplica en vez de dividir",
+        "$\\dfrac{9}{4}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P232-A100",
+        "pagina": 232,
+        "referencia": "Actividad 100"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Pendiente entre dos puntos",
+      "content": "Calcula la pendiente de la recta que pasa por $(-7,5)$ y $(-5,8)$.",
+      "options": [
+        "$\\dfrac{13}{2}$",
+        "$-\\dfrac{1}{4}$",
+        "$\\dfrac{3}{2}$",
+        "$6$"
+      ],
+      "correct_option": "$\\dfrac{3}{2}$",
+      "difficulty": 400,
+      "distractores": {
+        "$\\dfrac{13}{2}$": "Cambia el signo de un término",
+        "$6$": "Multiplica en vez de dividir",
+        "$-\\dfrac{1}{4}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P232-A101",
+        "pagina": 232,
+        "referencia": "Actividad 101"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Pendiente entre dos puntos",
+      "content": "Calcula la pendiente de la recta que pasa por $(1/3{,}4)$ y $(2/7{,}9)$.",
+      "options": [
+        "$-105$",
+        "$-273$",
+        "$273$",
+        "$-104$"
+      ],
+      "correct_option": "$-105$",
+      "difficulty": 450,
+      "distractores": {
+        "$273$": "Cambia el signo de un término",
+        "$-273$": "Cambia el signo de un término",
+        "$-104$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P232-A102",
+        "pagina": 232,
+        "referencia": "Actividad 102"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Pendiente entre dos puntos",
+      "content": "Calcula la pendiente de la recta que pasa por $(2/5,-6)$ y $(-1/3{,}0)$.",
+      "options": [
+        "$\\dfrac{90}{11}$",
+        "$90$",
+        "$-\\dfrac{90}{11}$",
+        "$-\\dfrac{22}{5}$"
+      ],
+      "correct_option": "$-\\dfrac{90}{11}$",
+      "difficulty": 450,
+      "distractores": {
+        "$\\dfrac{90}{11}$": "Cambia el signo de un término",
+        "$-\\dfrac{22}{5}$": "Multiplica en vez de dividir",
+        "$90$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P232-A103",
+        "pagina": 232,
+        "referencia": "Actividad 103"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Pendiente entre dos puntos",
+      "content": "Calcula la pendiente de la recta que pasa por $(2,8)$ y $(-1,3)$.",
+      "options": [
+        "$-\\dfrac{11}{3}$",
+        "$-5$",
+        "$15$",
+        "$\\dfrac{5}{3}$"
+      ],
+      "correct_option": "$\\dfrac{5}{3}$",
+      "difficulty": 400,
+      "distractores": {
+        "$-\\dfrac{11}{3}$": "Cambia el signo de un término",
+        "$15$": "Multiplica en vez de dividir",
+        "$-5$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P232-A104",
+        "pagina": 232,
+        "referencia": "Actividad 104"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Pendiente entre dos puntos",
+      "content": "Calcula la pendiente de la recta que pasa por $(1/9,-2/5)$ y $(0,-1)$.",
+      "options": [
+        "$\\dfrac{63}{5}$",
+        "$-\\dfrac{27}{5}$",
+        "$\\dfrac{27}{5}$",
+        "$\\dfrac{1}{15}$"
+      ],
+      "correct_option": "$\\dfrac{27}{5}$",
+      "difficulty": 450,
+      "distractores": {
+        "$\\dfrac{63}{5}$": "Cambia el signo de un término",
+        "$\\dfrac{1}{15}$": "Multiplica en vez de dividir",
+        "$-\\dfrac{27}{5}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P232-A105",
+        "pagina": 232,
+        "referencia": "Actividad 105"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Pendiente entre dos puntos",
+      "content": "Calcula la pendiente de la recta que pasa por $(-2/7{,}1/3)$ y $(3,0)$.",
+      "options": [
+        "$-\\dfrac{7}{69}$",
+        "$\\dfrac{7}{57}$",
+        "$-\\dfrac{23}{21}$",
+        "$\\dfrac{7}{69}$"
+      ],
+      "correct_option": "$-\\dfrac{7}{69}$",
+      "difficulty": 450,
+      "distractores": {
+        "$-\\dfrac{23}{21}$": "Multiplica en vez de dividir",
+        "$\\dfrac{7}{57}$": "Cambia el signo de un término",
+        "$\\dfrac{7}{69}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P232-A106",
+        "pagina": 232,
+        "referencia": "Actividad 106"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación punto-pendiente",
+      "content": "Halla la ecuación explícita de la recta que pasa por $P(-1,2)$ y tiene pendiente $3$.",
+      "options": [
+        "$y = 3 x - 5$",
+        "$y = 6 x + 5$",
+        "$y = 5 - 3 x$",
+        "$y = 3 x + 5$"
+      ],
+      "correct_option": "$y = 3 x + 5$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = 3 x - 5$": "Cambia el signo de un término",
+        "$y = 6 x + 5$": "Se equivoca en un coeficiente",
+        "$y = 5 - 3 x$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P237-A159",
+        "pagina": 237,
+        "referencia": "Actividad 159"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación punto-pendiente",
+      "content": "Halla la ecuación explícita de la recta que pasa por $P(1,0)$ y tiene pendiente $-2$.",
+      "options": [
+        "$y = 2 - 2 x$",
+        "$y = 2 x + 2$",
+        "$y = - 2 x - 2$",
+        "$y = - (2 - 2 x)$"
+      ],
+      "correct_option": "$y = 2 - 2 x$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = 2 x + 2$": "Cambia el signo de un término",
+        "$y = - 2 x - 2$": "Cambia el signo de un término",
+        "$y = - (2 - 2 x)$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P237-A160",
+        "pagina": 237,
+        "referencia": "Actividad 160"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación punto-pendiente",
+      "content": "Halla la ecuación explícita de la recta que pasa por $P(-3,-1)$ y tiene pendiente $4$.",
+      "options": [
+        "$y = 4 x + 11$",
+        "$y = 11 - 4 x$",
+        "$y = 2 x + 11$",
+        "$y = 4 x - 11$"
+      ],
+      "correct_option": "$y = 4 x + 11$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = 4 x - 11$": "Cambia el signo de un término",
+        "$y = 2 x + 11$": "Se equivoca en un coeficiente",
+        "$y = 11 - 4 x$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P237-A161",
+        "pagina": 237,
+        "referencia": "Actividad 161"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación punto-pendiente",
+      "content": "Halla la ecuación explícita de la recta que pasa por $P(0{,}4/5)$ y tiene pendiente $-1$.",
+      "options": [
+        "$y = x + \\frac{4}{5}$",
+        "$y = - x + \\frac{4}{5}$",
+        "$y = - x - \\frac{4}{5}$",
+        "$y = - (- x + \\frac{4}{5})$"
+      ],
+      "correct_option": "$y = - x + \\frac{4}{5}$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = x + \\frac{4}{5}$": "Cambia el signo de un término",
+        "$y = - x - \\frac{4}{5}$": "Cambia el signo de un término",
+        "$y = - (- x + \\frac{4}{5})$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P237-A162",
+        "pagina": 237,
+        "referencia": "Actividad 162"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación punto-pendiente",
+      "content": "Halla la ecuación explícita de la recta que pasa por $P(-7,-1)$ y tiene pendiente $5$.",
+      "options": [
+        "$y = 34 - 5 x$",
+        "$y = 5 x - 34$",
+        "$y = 5 x + 34$",
+        "$y = 10 x + 34$"
+      ],
+      "correct_option": "$y = 5 x + 34$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = 34 - 5 x$": "Cambia el signo de un término",
+        "$y = 10 x + 34$": "Se equivoca en un coeficiente",
+        "$y = 5 x - 34$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P237-A163",
+        "pagina": 237,
+        "referencia": "Actividad 163"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación punto-pendiente",
+      "content": "Halla la ecuación explícita de la recta que pasa por $P(-2,4)$ y tiene pendiente $-8$.",
+      "options": [
+        "$y = 12 - 8 x$",
+        "$y = - 4 x - 12$",
+        "$y = 8 x - 12$",
+        "$y = - 8 x - 12$"
+      ],
+      "correct_option": "$y = - 8 x - 12$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = 12 - 8 x$": "Cambia el signo de un término",
+        "$y = - 4 x - 12$": "Se equivoca en un coeficiente",
+        "$y = 8 x - 12$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P237-A164",
+        "pagina": 237,
+        "referencia": "Actividad 164"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación punto-pendiente",
+      "content": "Halla la ecuación explícita de la recta que pasa por $P(-1,-10)$ y tiene pendiente $4$.",
+      "options": [
+        "$y = 4 x + 6$",
+        "$y = - 4 x - 6$",
+        "$y = 2 x - 6$",
+        "$y = 4 x - 6$"
+      ],
+      "correct_option": "$y = 4 x - 6$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = 4 x + 6$": "Cambia el signo de un término",
+        "$y = 2 x - 6$": "Se equivoca en un coeficiente",
+        "$y = - 4 x - 6$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P237-A165",
+        "pagina": 237,
+        "referencia": "Actividad 165"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Ecuación punto-pendiente",
+      "content": "Halla la ecuación explícita de la recta que pasa por $P(1/2{,}1/3)$ y tiene pendiente $1/7$.",
+      "options": [
+        "$y = - \\frac{x}{7} + \\frac{11}{42}$",
+        "$y = \\frac{x}{7} + \\frac{11}{42}$",
+        "$y = \\frac{x}{7} - \\frac{11}{42}$",
+        "$y = x + \\frac{11}{42}$"
+      ],
+      "correct_option": "$y = \\frac{x}{7} + \\frac{11}{42}$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = - \\frac{x}{7} + \\frac{11}{42}$": "Cambia el signo de un término",
+        "$y = x + \\frac{11}{42}$": "Olvida el denominador",
+        "$y = \\frac{x}{7} - \\frac{11}{42}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P237-A166",
+        "pagina": 237,
+        "referencia": "Actividad 166"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Variación lineal del nivel de agua",
+      "content": "Halla la ecuación del nivel h del estanque que inicia en $240$ cm y desciende $6$ cm por minuto.",
+      "options": [
+        "$y = - 6 t - 240$",
+        "$y = 240 - 6 t$",
+        "$y = 240 - 3 t$",
+        "$y = 6 t + 240$"
+      ],
+      "correct_option": "$y = 240 - 6 t$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = 6 t + 240$": "Cambia el signo de un término",
+        "$y = 240 - 3 t$": "Se equivoca en un coeficiente",
+        "$y = - 6 t - 240$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P237-A178",
+        "pagina": 237,
+        "referencia": "Actividad 178"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Costo de afiliación",
+      "content": "Halla la ecuación del costo C, en miles de pesos, de la afiliación al club durante t meses.",
+      "options": [
+        "$y = 50 t - 300$",
+        "$y = 300 - 50 t$",
+        "$y = 50 t + 300$",
+        "$y = 25 t + 300$"
+      ],
+      "correct_option": "$y = 50 t + 300$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = 300 - 50 t$": "Cambia el signo de un término",
+        "$y = 25 t + 300$": "Se equivoca en un coeficiente",
+        "$y = 50 t - 300$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P237-A180",
+        "pagina": 237,
+        "referencia": "Actividad 180"
+      },
+      "revisar": [
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Recta por dos puntos",
+      "content": "Halla la ecuación de la recta que pasa por $P(-2,1)$ y $Q(-1,2)$.",
+      "options": [
+        "$y = 3 - x$",
+        "$y = x + 3$",
+        "$y = - (x + 3)$",
+        "$y = x - 3$"
+      ],
+      "correct_option": "$y = x + 3$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = 3 - x$": "Cambia el signo de un término",
+        "$y = x - 3$": "Cambia el signo de un término",
+        "$y = - (x + 3)$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P239-A184",
+        "pagina": 239,
+        "referencia": "Actividad 184"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Recta por dos puntos",
+      "content": "Halla la ecuación de la recta que pasa por $P(7,3)$ y $Q(4,5)$.",
+      "options": [
+        "$y = - \\frac{2 x}{3} - \\frac{23}{3}$",
+        "$y = - 2 x + \\frac{23}{3}$",
+        "$y = \\frac{2 x}{3} + \\frac{23}{3}$",
+        "$y = - \\frac{2 x}{3} + \\frac{23}{3}$"
+      ],
+      "correct_option": "$y = - \\frac{2 x}{3} + \\frac{23}{3}$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = - \\frac{2 x}{3} - \\frac{23}{3}$": "Cambia el signo de un término",
+        "$y = - 2 x + \\frac{23}{3}$": "Olvida el denominador",
+        "$y = \\frac{2 x}{3} + \\frac{23}{3}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P239-A185",
+        "pagina": 239,
+        "referencia": "Actividad 185"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Recta por dos puntos",
+      "content": "Halla la ecuación de la recta que pasa por $P(-1,10)$ y $Q(2,-9)$.",
+      "options": [
+        "$y = - \\frac{19 x}{3} + \\frac{11}{3}$",
+        "$y = \\frac{19 x}{3} + \\frac{11}{3}$",
+        "$y = - 19 x + \\frac{11}{3}$",
+        "$y = - \\frac{19 x}{3} - \\frac{11}{3}$"
+      ],
+      "correct_option": "$y = - \\frac{19 x}{3} + \\frac{11}{3}$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = - \\frac{19 x}{3} - \\frac{11}{3}$": "Cambia el signo de un término",
+        "$y = - 19 x + \\frac{11}{3}$": "Olvida el denominador",
+        "$y = \\frac{19 x}{3} + \\frac{11}{3}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P239-A186",
+        "pagina": 239,
+        "referencia": "Actividad 186"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Recta por dos puntos",
+      "content": "Halla la ecuación de la recta que pasa por $P(8,4)$ y $Q(1/3{,}2)$.",
+      "options": [
+        "$y = 6 x + \\frac{44}{23}$",
+        "$y = - \\frac{6 x}{23} + \\frac{44}{23}$",
+        "$y = \\frac{6 x}{23} + \\frac{44}{23}$",
+        "$y = \\frac{6 x}{23} - \\frac{44}{23}$"
+      ],
+      "correct_option": "$y = \\frac{6 x}{23} + \\frac{44}{23}$",
+      "difficulty": 450,
+      "distractores": {
+        "$y = \\frac{6 x}{23} - \\frac{44}{23}$": "Cambia el signo de un término",
+        "$y = 6 x + \\frac{44}{23}$": "Olvida el denominador",
+        "$y = - \\frac{6 x}{23} + \\frac{44}{23}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P239-A187",
+        "pagina": 239,
+        "referencia": "Actividad 187"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Recta por dos puntos",
+      "content": "Halla la ecuación de la recta que pasa por $P(-5,6)$ y $Q(-4,4)$.",
+      "options": [
+        "$y = - (- 2 x - 4)$",
+        "$y = - 2 x - 4$",
+        "$y = 2 x - 4$",
+        "$y = 4 - 2 x$"
+      ],
+      "correct_option": "$y = - 2 x - 4$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = 4 - 2 x$": "Cambia el signo de un término",
+        "$y = 2 x - 4$": "Cambia el signo de un término",
+        "$y = - (- 2 x - 4)$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P239-A188",
+        "pagina": 239,
+        "referencia": "Actividad 188"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Recta por dos puntos",
+      "content": "Halla la ecuación de la recta que pasa por $P(-6,2)$ y $Q(-4,1)$.",
+      "options": [
+        "$y = - x - 1$",
+        "$y = \\frac{-x}{2} - 1$",
+        "$y = - \\frac{-x}{2} - 1$",
+        "$y = \\frac{-x}{2} + 1$"
+      ],
+      "correct_option": "$y = \\frac{-x}{2} - 1$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = \\frac{-x}{2} + 1$": "Cambia el signo de un término",
+        "$y = - x - 1$": "Olvida el denominador",
+        "$y = - \\frac{-x}{2} - 1$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P239-A189",
+        "pagina": 239,
+        "referencia": "Actividad 189"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Recta por dos puntos",
+      "content": "Halla la ecuación de la recta que pasa por $P(1/8{,}4)$ y $Q(1/4,-5)$.",
+      "options": [
+        "$y = 13 - 72 x$",
+        "$y = 72 x + 13$",
+        "$y = 13 - 36 x$",
+        "$y = - 72 x - 13$"
+      ],
+      "correct_option": "$y = 13 - 72 x$",
+      "difficulty": 450,
+      "distractores": {
+        "$y = 72 x + 13$": "Cambia el signo de un término",
+        "$y = 13 - 36 x$": "Se equivoca en un coeficiente",
+        "$y = - 72 x - 13$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P239-A190",
+        "pagina": 239,
+        "referencia": "Actividad 190"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Rectas paralelas por un punto",
+      "content": "Halla la ecuación de la recta paralela a $y=6x-4$ que pasa por $A(3,2)$.",
+      "options": [
+        "$y = 6 x + 16$",
+        "$y = 3 x - 16$",
+        "$y = - 6 x - 16$",
+        "$y = 6 x - 16$"
+      ],
+      "correct_option": "$y = 6 x - 16$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = 6 x + 16$": "Cambia el signo de un término",
+        "$y = 3 x - 16$": "Se equivoca en un coeficiente",
+        "$y = - 6 x - 16$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P244-A230",
+        "pagina": 244,
+        "referencia": "Actividad 230"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Rectas paralelas por un punto",
+      "content": "Halla la ecuación de la recta paralela a $y=7x+3$ que pasa por $B(-1,5)$.",
+      "options": [
+        "$y = 7 x + 12$",
+        "$y = 14 x + 12$",
+        "$y = 12 - 7 x$",
+        "$y = 7 x - 12$"
+      ],
+      "correct_option": "$y = 7 x + 12$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = 12 - 7 x$": "Cambia el signo de un término",
+        "$y = 14 x + 12$": "Se equivoca en un coeficiente",
+        "$y = 7 x - 12$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P244-A231",
+        "pagina": 244,
+        "referencia": "Actividad 231"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Rectas paralelas por un punto",
+      "content": "Halla la ecuación de la recta paralela a $y=8-x/3$ que pasa por $C(-4,9)$.",
+      "options": [
+        "$y = \\frac{-x}{3} + \\frac{23}{3}$",
+        "$y = - x + \\frac{23}{3}$",
+        "$y = - \\frac{-x}{3} + \\frac{23}{3}$",
+        "$y = \\frac{-x}{3} - \\frac{23}{3}$"
+      ],
+      "correct_option": "$y = \\frac{-x}{3} + \\frac{23}{3}$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = - \\frac{-x}{3} + \\frac{23}{3}$": "Cambia el signo de un término",
+        "$y = - x + \\frac{23}{3}$": "Olvida el denominador",
+        "$y = \\frac{-x}{3} - \\frac{23}{3}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P244-A232",
+        "pagina": 244,
+        "referencia": "Actividad 232"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Rectas paralelas por un punto",
+      "content": "Halla la ecuación de la recta paralela a $-4x+6y+9=0$ que pasa por $E(1/3{,}1/4)$.",
+      "options": [
+        "$y = \\frac{2 x}{3} - \\frac{1}{36}$",
+        "$y = - \\frac{2 x}{3} + \\frac{1}{36}$",
+        "$y = 2 x + \\frac{1}{36}$",
+        "$y = \\frac{2 x}{3} + \\frac{1}{36}$"
+      ],
+      "correct_option": "$y = \\frac{2 x}{3} + \\frac{1}{36}$",
+      "difficulty": 450,
+      "distractores": {
+        "$y = \\frac{2 x}{3} - \\frac{1}{36}$": "Cambia el signo de un término",
+        "$y = 2 x + \\frac{1}{36}$": "Olvida el denominador",
+        "$y = - \\frac{2 x}{3} + \\frac{1}{36}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P244-A234",
+        "pagina": 244,
+        "referencia": "Actividad 234"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Modelación de velocidad",
+      "content": "Determina en qué instante son iguales las velocidades $v_{1}=360-t$ y $v_{2}=t$.",
+      "options": [
+        "$-180$",
+        "$179$",
+        "$181$",
+        "$180$"
+      ],
+      "correct_option": "$180$",
+      "difficulty": 400,
+      "distractores": {
+        "$181$": "Se equivoca por uno en la cuenta",
+        "$179$": "Se equivoca por uno en la cuenta",
+        "$-180$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P244-A242",
+        "pagina": 244,
+        "referencia": "Actividad 242"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Conversión entre formas de la recta",
+      "content": "Determina la ecuación explícita de $8x-3y+12=0$.",
+      "options": [
+        "$y = \\frac{8 x}{3} + 4$",
+        "$y = 8 x + 4$",
+        "$y = - \\frac{8 x}{3} + 4$",
+        "$y = \\frac{8 x}{3} - 4$"
+      ],
+      "correct_option": "$y = \\frac{8 x}{3} + 4$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = - \\frac{8 x}{3} + 4$": "Cambia el signo de un término",
+        "$y = 8 x + 4$": "Olvida el denominador",
+        "$y = \\frac{8 x}{3} - 4$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P249-A295",
+        "pagina": 249,
+        "referencia": "Actividad 295"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Pensamiento variacional",
+      "subtopic": "Conversión entre formas de la recta",
+      "content": "Determina la ecuación explícita de $-15y+6x=-4$.",
+      "options": [
+        "$y = 2 x + \\frac{4}{15}$",
+        "$y = \\frac{2 x}{5} + \\frac{4}{15}$",
+        "$y = - \\frac{2 x}{5} + \\frac{4}{15}$",
+        "$y = \\frac{2 x}{5} - \\frac{4}{15}$"
+      ],
+      "correct_option": "$y = \\frac{2 x}{5} + \\frac{4}{15}$",
+      "difficulty": 400,
+      "distractores": {
+        "$y = - \\frac{2 x}{5} + \\frac{4}{15}$": "Cambia el signo de un término",
+        "$y = 2 x + \\frac{4}{15}$": "Olvida el denominador",
+        "$y = \\frac{2 x}{5} - \\frac{4}{15}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U8-P249-A296",
+        "pagina": 249,
+        "referencia": "Actividad 296"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    }
+  ]
+}

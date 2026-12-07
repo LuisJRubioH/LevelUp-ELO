@@ -812,6 +812,12 @@ OL, `lesson_course`).
   bank file and no manifest: the sync never touches them and `retire_orphan_items` skips them. A
   wrong one is retired from the screen and imported corrected — never edited in place. The import
   inserts a difficulty; it never changes one.
+- **Drafts for the committee** (spec 008 BR, FR-056 … FR-059): `python scripts/draft_olympiad_items.py`
+  turns the extracted grade-8 textbook statements with one checkable answer (`items/source/caminos8`,
+  `hipertexto8`) into questions in the import format, each with three wrong options from named
+  errors, into `items/drafts/olimpiada_8/` (outside `items/bank/`: nothing reads it as a course).
+  Every question carries `"borrador": true` and the import refuses it until the committee removes
+  the mark (format: `docs/preguntas-ineditas.md` § Borradores).
 - **Difficulty** (FR-031): a bank value edited since the last sync (`bank_difficulty`) wins over
   the calibrated one and is recorded in `item_difficulty_changes` (source `sync`); an untouched
   value keeps the calibration; the item's RD is never touched. Item-difficulty writers: the answer

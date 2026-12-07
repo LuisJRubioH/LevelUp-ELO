@@ -1,0 +1,1581 @@
+{
+  "aviso": "Borradores generados por scripts/draft_olympiad_items.py a partir de un libro de texto. Ninguno se importa mientras lleve \"borrador\": revisa enunciado, respuesta, distractores, tema y dificultad, cambia los datos si la pregunta debe ser inédita, y borra esa línea.",
+  "items": [
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Lenguaje algebraico: monomios",
+      "content": "¿Cuál es el grado absoluto del monomio $-5xy^{2}z^{3}$?",
+      "options": [
+        "$2$",
+        "$6$",
+        "$4$",
+        "$0$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 400,
+      "distractores": {
+        "$0$": "Cambia el signo de un término",
+        "$2$": "Cambia el signo de un término",
+        "$4$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P039-A1",
+        "pagina": 39,
+        "referencia": "Actividad 1"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Lenguaje algebraico: monomios",
+      "content": "¿Cuál es el coeficiente del monomio $170mz^{2}y$?",
+      "options": [
+        "$170$",
+        "$171$",
+        "$-170$",
+        "$169$"
+      ],
+      "correct_option": "$170$",
+      "difficulty": 400,
+      "distractores": {
+        "$171$": "Se equivoca por uno en la cuenta",
+        "$169$": "Se equivoca por uno en la cuenta",
+        "$-170$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P039-A2",
+        "pagina": 39,
+        "referencia": "Actividad 2"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 250; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Lenguaje algebraico: monomios",
+      "content": "Si un monomio tiene siete variables y cada una está elevada al cuadrado, ¿cuál es el grado relativo respecto de cualquiera de sus variables?",
+      "options": [
+        "$1$",
+        "$3$",
+        "$2$",
+        "$-2$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 400,
+      "distractores": {
+        "$3$": "Se equivoca por uno en la cuenta",
+        "$1$": "Se equivoca por uno en la cuenta",
+        "$-2$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P039-A3",
+        "pagina": 39,
+        "referencia": "Actividad 3"
+      },
+      "revisar": [
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Lenguaje algebraico: monomios",
+      "content": "El valor numérico de un monomio es $64$, su coeficiente es $8$ y su única variable está elevada al cubo. ¿Cuál es el valor real de la variable?",
+      "options": [
+        "$-2$",
+        "$3$",
+        "$1$",
+        "$2$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 400,
+      "distractores": {
+        "$3$": "Se equivoca por uno en la cuenta",
+        "$1$": "Se equivoca por uno en la cuenta",
+        "$-2$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P039-A4",
+        "pagina": 39,
+        "referencia": "Actividad 4"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Lenguaje algebraico: traducción de enunciados",
+      "content": "Escribe la expresión algebraica correspondiente a la cuarta parte del cuadrado de un número x.",
+      "options": [
+        "$\\frac{x^{3}}{4}$",
+        "$- \\frac{x^{2}}{4}$",
+        "$\\frac{x^{2}}{4}$",
+        "$x^{2}$"
+      ],
+      "correct_option": "$\\frac{x^{2}}{4}$",
+      "difficulty": 400,
+      "distractores": {
+        "$x^{2}$": "Olvida el denominador",
+        "$\\frac{x^{3}}{4}$": "Se equivoca en un exponente",
+        "$- \\frac{x^{2}}{4}$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P039-A16",
+        "pagina": 39,
+        "referencia": "Actividad 16"
+      },
+      "revisar": [
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Lenguaje algebraico: traducción de enunciados",
+      "content": "Escribe la expresión algebraica correspondiente a la mitad de la diferencia entre dos números distintos x y y.",
+      "options": [
+        "$\\frac{x + y}{2}$",
+        "$\\frac{- x - y}{2}$",
+        "$x - y$",
+        "$\\frac{x - y}{2}$"
+      ],
+      "correct_option": "$\\frac{x - y}{2}$",
+      "difficulty": 400,
+      "distractores": {
+        "$x - y$": "Olvida el denominador",
+        "$\\frac{x + y}{2}$": "Cambia el signo de un término",
+        "$\\frac{- x - y}{2}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P039-A17",
+        "pagina": 39,
+        "referencia": "Actividad 17"
+      },
+      "revisar": [
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Lenguaje algebraico: traducción de enunciados",
+      "content": "Escribe la expresión algebraica correspondiente a la raíz cúbica de la suma de los cuadrados de dos números x y y.",
+      "options": [
+        "$\\left(x^{3} + y^{2}\\right)^{\\frac{1}{3}}$",
+        "$\\left(x^{2} + y^{2}\\right)^{\\frac{1}{3}}$",
+        "$\\left(- x^{2} + y^{2}\\right)^{\\frac{1}{3}}$",
+        "$\\left(x^{2} - y^{2}\\right)^{\\frac{1}{3}}$"
+      ],
+      "correct_option": "$\\left(x^{2} + y^{2}\\right)^{\\frac{1}{3}}$",
+      "difficulty": 400,
+      "distractores": {
+        "$\\left(- x^{2} + y^{2}\\right)^{\\frac{1}{3}}$": "Cambia el signo de un término",
+        "$\\left(x^{3} + y^{2}\\right)^{\\frac{1}{3}}$": "Se equivoca en un exponente",
+        "$\\left(x^{2} - y^{2}\\right)^{\\frac{1}{3}}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P039-A18",
+        "pagina": 39,
+        "referencia": "Actividad 18"
+      },
+      "revisar": [
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Lenguaje algebraico: valor numérico",
+      "content": "Calcula el valor numérico de $5a^{2}b^{3}$ si $a=-2$ y $b=1$.",
+      "options": [
+        "$-10$",
+        "$60$",
+        "$20$",
+        "$-20$"
+      ],
+      "correct_option": "$20$",
+      "difficulty": 400,
+      "distractores": {
+        "$-10$": "Olvida el exponente",
+        "$60$": "Multiplica la base por el exponente",
+        "$-20$": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P039-A22",
+        "pagina": 39,
+        "referencia": "Actividad 22"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Lenguaje algebraico: valor numérico",
+      "content": "Calcula el valor numérico de $-4cd^{4}$ si $c=-3$ y $d=2$.",
+      "options": [
+        "$193$",
+        "$192$",
+        "$96$",
+        "$24$"
+      ],
+      "correct_option": "$192$",
+      "difficulty": 400,
+      "distractores": {
+        "$24$": "Olvida el exponente",
+        "$96$": "Multiplica la base por el exponente",
+        "$193$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P039-A23",
+        "pagina": 39,
+        "referencia": "Actividad 23"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Lenguaje algebraico: valor numérico",
+      "content": "Calcula el valor numérico de $(3/4)m^{2}n^{3}p$ si $m=2$, $n=-2$ y $p=-1/6$.",
+      "options": [
+        "$1$",
+        "$2$",
+        "$4$",
+        "$3$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 450,
+      "distractores": {
+        "$2$": "Olvida el exponente",
+        "$3$": "Multiplica la base por el exponente",
+        "$1$": "Olvida el exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P039-A24",
+        "pagina": 39,
+        "referencia": "Actividad 24"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Lenguaje algebraico: solución de problemas",
+      "content": "Un objeto se deja caer desde un puente de $40$ m. Decide si llegará al suelo antes o después de $3$ segundos usando $h=gt^{2}/2$, con $g=9{,}8 m/s^{2}$.",
+      "options": [
+        "$\\dfrac{7}{20}$ 20/7 s ≈ 2,86 s; llega antes de 3 s",
+        "$\\dfrac{400}{49}$ 20/7 s ≈ 2,86 s; llega antes de 3 s",
+        "$28$ 20/7 s ≈ 2,86 s; llega antes de 3 s",
+        "$\\dfrac{20}{7}$ 20/7 s ≈ 2,86 s; llega antes de 3 s"
+      ],
+      "correct_option": "$\\dfrac{20}{7}$ 20/7 s ≈ 2,86 s; llega antes de 3 s",
+      "difficulty": 550,
+      "distractores": {
+        "$\\dfrac{400}{49}$ 20/7 s ≈ 2,86 s; llega antes de 3 s": "Olvida la raíz",
+        "$28$ 20/7 s ≈ 2,86 s; llega antes de 3 s": "Multiplica en vez de dividir",
+        "$\\dfrac{7}{20}$ 20/7 s ≈ 2,86 s; llega antes de 3 s": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P039-A28",
+        "pagina": 39,
+        "referencia": "Actividad 28"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Lo que sabes",
+      "content": "Resuelve el polinomio aritmético $2^{3}\\div 4+15^{2}\\div (-5)$.",
+      "options": [
+        "$-43$",
+        "$47$",
+        "$-47$",
+        "$-1$"
+      ],
+      "correct_option": "$-43$",
+      "difficulty": 400,
+      "distractores": {
+        "$-47$": "Cambia el signo de un término",
+        "$47$": "Cambia el signo de un término",
+        "$-1$": "Olvida el exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P034-A2a",
+        "pagina": 34,
+        "referencia": "Actividad 2, ítem a"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Lo que sabes",
+      "content": "Resuelve el polinomio aritmético $[(7^{2}-7)\\div (-6)]+30$.",
+      "options": [
+        "$-37$",
+        "$30$",
+        "$23$",
+        "$37$"
+      ],
+      "correct_option": "$23$",
+      "difficulty": 400,
+      "distractores": {
+        "$30$": "Olvida el exponente",
+        "$-37$": "Cambia el signo de un término",
+        "$37$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P034-A2b",
+        "pagina": 34,
+        "referencia": "Actividad 2, ítem b"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Lo que sabes",
+      "content": "Calcula el perímetro del cuadrilátero cuyos lados miden $3$ cm, $1{,}5$ cm, $2{,}5$ cm y $2$ cm.",
+      "options": [
+        "$6$ 9 cm",
+        "$4$ 9 cm",
+        "$9$ 9 cm",
+        "$3$ 9 cm"
+      ],
+      "correct_option": "$9$ 9 cm",
+      "difficulty": 400,
+      "distractores": {
+        "$6$ 9 cm": "Cambia el signo de un término",
+        "$4$ 9 cm": "Cambia el signo de un término",
+        "$3$ 9 cm": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P034-A3b",
+        "pagina": 34,
+        "referencia": "Actividad 3, figura derecha"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Trabaja con Microsoft Mathematics",
+      "content": "Calcula el valor numérico de $-ab^{2}+(1/4)ab^{3}-a^{3}b^{2}+9a^{2}b^{3}$ cuando $a=-2$ y $b=3$.",
+      "options": [
+        "$\\dfrac{2061}{2}$",
+        "$-\\dfrac{1791}{2}$",
+        "$\\dfrac{2097}{2}$",
+        "$\\dfrac{2121}{2}$"
+      ],
+      "correct_option": "$\\dfrac{2097}{2}$",
+      "difficulty": 500,
+      "distractores": {
+        "$-\\dfrac{1791}{2}$": "Cambia el signo de un término",
+        "$\\dfrac{2121}{2}$": "Olvida el exponente",
+        "$\\dfrac{2061}{2}$": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P051-A08A",
+        "pagina": 51,
+        "referencia": "Actividad 8.a"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Trabaja con Microsoft Mathematics",
+      "content": "Calcula el valor numérico de $(5/3)a^{2}b^{2}-(3/7)a^{2}b^{3}+a^{2}b^{4}-11a^{4}b$ cuando $a=-2$ y $b=3$.",
+      "options": [
+        "$-\\dfrac{1332}{7}$",
+        "$-\\dfrac{2172}{7}$",
+        "$-\\dfrac{1472}{7}$",
+        "$-\\dfrac{3516}{7}$"
+      ],
+      "correct_option": "$-\\dfrac{1332}{7}$",
+      "difficulty": 550,
+      "distractores": {
+        "$-\\dfrac{2172}{7}$": "Cambia el signo de un término",
+        "$-\\dfrac{3516}{7}$": "Olvida el exponente",
+        "$-\\dfrac{1472}{7}$": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P051-A08B",
+        "pagina": 51,
+        "referencia": "Actividad 8.b"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Polinomios",
+      "content": "Determina el polinomio opuesto de $(1/2)x-3$.",
+      "options": [
+        "$3 - x$",
+        "$3 - \\frac{-x}{2}$",
+        "$\\frac{-x}{2} - 3$",
+        "$\\frac{-x}{2} + 3$"
+      ],
+      "correct_option": "$\\frac{-x}{2} + 3$",
+      "difficulty": 400,
+      "distractores": {
+        "$\\frac{-x}{2} - 3$": "Cambia el signo de un término",
+        "$3 - x$": "Olvida el denominador",
+        "$3 - \\frac{-x}{2}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P043-A30",
+        "pagina": 43,
+        "referencia": "Actividad 30"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Polinomios",
+      "content": "En $a^{2}x^{3}-7a^{3}x^{2}+2x^{3}a^{2}-7a^{2}x^{2}+4$, identifica los términos semejantes.",
+      "options": [
+        "$\\frac{2 a^{3} x^{3}}{2}$",
+        "$2 a^{2} x^{3}$",
+        "$\\frac{2 a^{2} x^{4}}{2}$",
+        "$\\frac{2 a^{2} x^{3}}{2}$"
+      ],
+      "correct_option": "$\\frac{2 a^{2} x^{3}}{2}$",
+      "difficulty": 400,
+      "distractores": {
+        "$2 a^{2} x^{3}$": "Olvida el denominador",
+        "$\\frac{2 a^{3} x^{3}}{2}$": "Se equivoca en un exponente",
+        "$\\frac{2 a^{2} x^{4}}{2}$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P043-A32",
+        "pagina": 43,
+        "referencia": "Actividad 32"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Grado de polinomios",
+      "content": "En $4x^{2n+3}-5x^{2n}+2{,}8x^{2n-1}$, el grado relativo respecto de x es $15$. Halla $n^{2}$.",
+      "options": [
+        "$6$",
+        "$36$",
+        "$81$",
+        "$12$"
+      ],
+      "correct_option": "$36$",
+      "difficulty": 550,
+      "distractores": {
+        "$6$": "Olvida el exponente",
+        "$12$": "Multiplica la base por el exponente",
+        "$81$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P043-A49",
+        "pagina": 43,
+        "referencia": "Actividad 49"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Término independiente",
+      "content": "Determina el término independiente de $(a+2)x^{a+3}-ax+(3a+2)$.",
+      "options": [
+        "$2 - 3 a$",
+        "$3 a + 2$",
+        "$3 a - 2$",
+        "$6 a + 2$"
+      ],
+      "correct_option": "$3 a + 2$",
+      "difficulty": 400,
+      "distractores": {
+        "$2 - 3 a$": "Cambia el signo de un término",
+        "$6 a + 2$": "Se equivoca en un coeficiente",
+        "$3 a - 2$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P043-A50",
+        "pagina": 43,
+        "referencia": "Actividad 50"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Modelación con polinomios",
+      "content": "Los autos A, B y C cuestan $21$, $35$ y $50$ millones. Si se venden x, y y z unidades, escribe el polinomio de las ventas mensuales.",
+      "options": [
+        "$21 x + 35 y + 50 z$",
+        "$21 x + 70 y + 50 z$",
+        "$35 y + 50 z$",
+        "$21 x + 35 y - 50 z$"
+      ],
+      "correct_option": "$21 x + 35 y + 50 z$",
+      "difficulty": 400,
+      "distractores": {
+        "$21 x + 35 y - 50 z$": "Cambia el signo de un término",
+        "$35 y + 50 z$": "Omite un término",
+        "$21 x + 70 y + 50 z$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P043-A51",
+        "pagina": 43,
+        "referencia": "Actividad 51"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Término independiente",
+      "content": "Si $y=x^{2}/2$ y $z=1/4$, ¿cuál es el término independiente del polinomio resultante $y+z^{3}$?",
+      "options": [
+        "$64$",
+        "$\\dfrac{1}{4}$",
+        "$\\dfrac{3}{4}$",
+        "$\\dfrac{1}{64}$"
+      ],
+      "correct_option": "$\\dfrac{1}{64}$",
+      "difficulty": 450,
+      "distractores": {
+        "$\\dfrac{1}{4}$": "Olvida el exponente",
+        "$\\dfrac{3}{4}$": "Multiplica la base por el exponente",
+        "$64$": "Invierte la fracción"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P043-A52",
+        "pagina": 43,
+        "referencia": "Actividad 52"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Problemas para repasar: índice de masa corporal",
+      "content": "Calcula el IMC de una persona cuya masa corporal es $75$ kg y cuya estatura es $1{,}8$ m, usando $IMC=m/E^{2}$.",
+      "options": [
+        "$\\dfrac{125}{6}$ kg/m²",
+        "$243$ kg/m²",
+        "$\\dfrac{125}{3}$ kg/m²",
+        "$\\dfrac{625}{27}$ kg/m²"
+      ],
+      "correct_option": "$\\dfrac{625}{27}$ kg/m²",
+      "difficulty": 450,
+      "distractores": {
+        "$243$ kg/m²": "Multiplica en vez de dividir",
+        "$\\dfrac{125}{3}$ kg/m²": "Olvida el exponente",
+        "$\\dfrac{125}{6}$ kg/m²": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P049-A117",
+        "pagina": 49,
+        "referencia": "Actividad 117"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "La extracción corrigió un error del libro: confirma la respuesta.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Problemas para repasar: movimiento uniformemente acelerado",
+      "content": "Si a y $v_{0}$ son valores conocidos y x es la variable, ¿cuál es el grado absoluto de $v_{0}^{2}+2ax$?",
+      "options": [
+        "$-1$",
+        "$1$",
+        "$2$",
+        "$0$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 400,
+      "distractores": {
+        "$2$": "Se equivoca por uno en la cuenta",
+        "$0$": "Se equivoca por uno en la cuenta",
+        "$-1$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P049-A119",
+        "pagina": 49,
+        "referencia": "Actividad 119"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Problemas para repasar: movimiento uniformemente acelerado",
+      "content": "Halla la velocidad final de un móvil que parte con $59$ km/h, acelera a $20$ km/h² y se desplaza $120$ km, usando $Vf=\\sqrt{v_{0}^{2}+2ax}$.",
+      "options": [
+        "$910$ km/h",
+        "$8281$ km/h",
+        "$91$ km/h",
+        "$92$ km/h"
+      ],
+      "correct_option": "$91$ km/h",
+      "difficulty": 450,
+      "distractores": {
+        "$8281$ km/h": "Olvida la raíz",
+        "$910$ km/h": "Corre la coma un lugar",
+        "$92$ km/h": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P049-A120",
+        "pagina": 49,
+        "referencia": "Actividad 120"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Problemas para repasar: movimiento uniformemente acelerado",
+      "content": "Halla la velocidad final de un móvil que parte sin velocidad inicial, acelera a $10$ km/h² y se desplaza $80$ km, usando $Vf=\\sqrt{v_{0}^{2}+2ax}$.",
+      "options": [
+        "$4$ km/h",
+        "$400$ km/h",
+        "$1600$ km/h",
+        "$40$ km/h"
+      ],
+      "correct_option": "$40$ km/h",
+      "difficulty": 400,
+      "distractores": {
+        "$1600$ km/h": "Olvida la raíz",
+        "$400$ km/h": "Corre la coma un lugar",
+        "$4$ km/h": "Corre la coma un lugar"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P049-A121",
+        "pagina": 49,
+        "referencia": "Actividad 121"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Problemas para repasar: consumo de calorías",
+      "content": "Usa el polinomio impreso para mujeres, $66{,}5+13{,}8p+5h-6{,}8e$, y calcula las calorías para una mujer de $28$ años, $70$ kg y $1{,}72$ m de estatura.",
+      "options": [
+        "$\\dfrac{8507}{10}$ calorías",
+        "$\\dfrac{1667}{2}$ calorías",
+        "$\\dfrac{2463}{2}$ calorías",
+        "$\\dfrac{7177}{10}$ calorías"
+      ],
+      "correct_option": "$\\dfrac{8507}{10}$ calorías",
+      "difficulty": 450,
+      "distractores": {
+        "$\\dfrac{7177}{10}$ calorías": "Cambia el signo de un término",
+        "$\\dfrac{1667}{2}$ calorías": "Cambia el signo de un término",
+        "$\\dfrac{2463}{2}$ calorías": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P049-A123",
+        "pagina": 49,
+        "referencia": "Actividad 123"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Grado de monomios",
+      "content": "Halla a en $5x^{a} y^{4}$ si el grado absoluto es $5$.",
+      "options": [
+        "$9$",
+        "$-9$",
+        "$2$",
+        "$1$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 400,
+      "distractores": {
+        "$9$": "Cambia el signo de un término",
+        "$-9$": "Cambia el signo de un término",
+        "$2$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P046-A89",
+        "pagina": 46,
+        "referencia": "Actividad 89"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Grado de monomios",
+      "content": "Halla a en $-8x^{a+3}y^{2}$ si el grado relativo respecto de x es $10$.",
+      "options": [
+        "$7$",
+        "$-13$",
+        "$8$",
+        "$13$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 400,
+      "distractores": {
+        "$-13$": "Cambia el signo de un término",
+        "$13$": "Cambia el signo de un término",
+        "$8$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P046-A90",
+        "pagina": 46,
+        "referencia": "Actividad 90"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Grado de monomios",
+      "content": "Halla a en $(1/3)y^{2a-1}$ si el grado relativo respecto de y es $13$.",
+      "options": [
+        "$-6$",
+        "$7$",
+        "$8$",
+        "$6$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 400,
+      "distractores": {
+        "$-6$": "Cambia el signo de un término",
+        "$6$": "Cambia el signo de un término",
+        "$8$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P046-A91",
+        "pagina": 46,
+        "referencia": "Actividad 91"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Grado de monomios",
+      "content": "Halla a en $21x^{20}y^{a-4}$ si el grado absoluto es $35$.",
+      "options": [
+        "$59$",
+        "$-51$",
+        "$11$",
+        "$19$"
+      ],
+      "correct_option": "$19$",
+      "difficulty": 400,
+      "distractores": {
+        "$59$": "Cambia el signo de un término",
+        "$11$": "Cambia el signo de un término",
+        "$-51$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P046-A92",
+        "pagina": 46,
+        "referencia": "Actividad 92"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico de monomios",
+      "content": "Calcula $3x^{3}y^{2}z$ si $x=3/2$, $y=-2$ y $z=3$.",
+      "options": [
+        "$-\\dfrac{243}{4}$",
+        "$54$",
+        "$-\\dfrac{243}{2}$",
+        "$\\dfrac{243}{2}$"
+      ],
+      "correct_option": "$\\dfrac{243}{2}$",
+      "difficulty": 400,
+      "distractores": {
+        "$-\\dfrac{243}{4}$": "Olvida el exponente",
+        "$-\\dfrac{243}{2}$": "Multiplica la base por el exponente",
+        "$54$": "Olvida el exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P046-A93",
+        "pagina": 46,
+        "referencia": "Actividad 93"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico de monomios",
+      "content": "Calcula $5xy^{3}z^{2}$ si $x=3/2$, $y=-2$ y $z=3$.",
+      "options": [
+        "$-405$",
+        "$-540$",
+        "$-135$",
+        "$-180$"
+      ],
+      "correct_option": "$-540$",
+      "difficulty": 400,
+      "distractores": {
+        "$-135$": "Olvida el exponente",
+        "$-405$": "Multiplica la base por el exponente",
+        "$-180$": "Olvida el exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P046-A94",
+        "pagina": 46,
+        "referencia": "Actividad 94"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico de monomios",
+      "content": "Calcula $(2/7)x^{4}y^{2}z^{2}$ si $x=3/2$, $y=-2$ y $z=3$.",
+      "options": [
+        "$\\dfrac{729}{14}$",
+        "$\\dfrac{108}{7}$",
+        "$\\dfrac{432}{7}$",
+        "$-\\dfrac{729}{28}$"
+      ],
+      "correct_option": "$\\dfrac{729}{14}$",
+      "difficulty": 450,
+      "distractores": {
+        "$\\dfrac{108}{7}$": "Olvida el exponente",
+        "$\\dfrac{432}{7}$": "Multiplica la base por el exponente",
+        "$-\\dfrac{729}{28}$": "Olvida el exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P046-A95",
+        "pagina": 46,
+        "referencia": "Actividad 95"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico de polinomios",
+      "content": "Calcula $9m-3n+r$ si $m=5$, $n=-3$ y $r=-1$.",
+      "options": [
+        "$55$",
+        "$53$",
+        "$-37$",
+        "$35$"
+      ],
+      "correct_option": "$53$",
+      "difficulty": 400,
+      "distractores": {
+        "$-37$": "Cambia el signo de un término",
+        "$55$": "Cambia el signo de un término",
+        "$35$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P047-A100",
+        "pagina": 47,
+        "referencia": "Actividad 100"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico de polinomios",
+      "content": "Calcula $-3m^{2}n+2mr^{3}-n^{2}+5$ si $m=5$, $n=-3$ y $r=-1$.",
+      "options": [
+        "$211$",
+        "$191$",
+        "$229$",
+        "$-239$"
+      ],
+      "correct_option": "$211$",
+      "difficulty": 400,
+      "distractores": {
+        "$-239$": "Cambia el signo de un término",
+        "$191$": "Multiplica la base por el exponente",
+        "$229$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P047-A101",
+        "pagina": 47,
+        "referencia": "Actividad 101"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico de polinomios",
+      "content": "Calcula $4m^{3}-2n^{2}-5r^{4}-3$ si $m=5$, $n=-3$ y $r=-1$.",
+      "options": [
+        "$510$",
+        "$474$",
+        "$498$",
+        "$34$"
+      ],
+      "correct_option": "$474$",
+      "difficulty": 400,
+      "distractores": {
+        "$510$": "Cambia el signo de un término",
+        "$498$": "Olvida el exponente",
+        "$34$": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P047-A102",
+        "pagina": 47,
+        "referencia": "Actividad 102"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico de polinomios",
+      "content": "Calcula $(2/5)mn^{2}-n^{2}+7m^{3}r$ si $m=5$, $n=-3$ y $r=-1$.",
+      "options": [
+        "$-26$",
+        "$-902$",
+        "$-866$",
+        "$-96$"
+      ],
+      "correct_option": "$-866$",
+      "difficulty": 450,
+      "distractores": {
+        "$-902$": "Cambia el signo de un término",
+        "$-26$": "Olvida el exponente",
+        "$-96$": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P047-A103",
+        "pagina": 47,
+        "referencia": "Actividad 103"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Grado de polinomios",
+      "content": "Halla a en $3m^{3a+2}n^{2}-5m^{6}n$ si el grado absoluto del polinomio es $13$.",
+      "options": [
+        "$-3$",
+        "$4$",
+        "$3$",
+        "$2$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 500,
+      "distractores": {
+        "$4$": "Se equivoca por uno en la cuenta",
+        "$2$": "Se equivoca por uno en la cuenta",
+        "$-3$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P047-A104",
+        "pagina": 47,
+        "referencia": "Actividad 104"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Polinomios completos",
+      "content": "Halla k para que $-2x^{k+2}+3x^{2k-1}+4x^{2}-6x-k$ sea completo y esté ordenado en forma descendente.",
+      "options": [
+        "$6$",
+        "$2$",
+        "$-6$",
+        "$3$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 550,
+      "distractores": {
+        "$-6$": "Cambia el signo de un término",
+        "$6$": "Cambia el signo de un término",
+        "$3$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P047-A105",
+        "pagina": 47,
+        "referencia": "Actividad 105"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Polinomio opuesto",
+      "content": "Determina el polinomio opuesto de $(5/4)x^{3}-(3/5)x^{2}y+(1/3)y^{2}$.",
+      "options": [
+        "$- \\frac{5}{4} x^{3} + \\frac{3 x^{2} y}{5} - \\frac{1}{3} y^{2}$",
+        "$\\frac{3 x^{2} y}{5} - \\frac{1}{3} y^{2}$",
+        "$\\frac{5 x^{3}}{4} + \\frac{3 x^{2} y}{5} - \\frac{1}{3} y^{2}$",
+        "$- \\frac{5}{4} x^{4} + \\frac{3 x^{2} y}{5} - \\frac{1}{3} y^{2}$"
+      ],
+      "correct_option": "$- \\frac{5}{4} x^{3} + \\frac{3 x^{2} y}{5} - \\frac{1}{3} y^{2}$",
+      "difficulty": 450,
+      "distractores": {
+        "$\\frac{5 x^{3}}{4} + \\frac{3 x^{2} y}{5} - \\frac{1}{3} y^{2}$": "Cambia el signo de un término",
+        "$\\frac{3 x^{2} y}{5} - \\frac{1}{3} y^{2}$": "Omite un término",
+        "$- \\frac{5}{4} x^{4} + \\frac{3 x^{2} y}{5} - \\frac{1}{3} y^{2}$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P047-A106",
+        "pagina": 47,
+        "referencia": "Actividad 106"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico de polinomios",
+      "content": "Calcula $x-y+z$ si $x=-2$, $y=-4$ y $z=4$.",
+      "options": [
+        "$10$",
+        "$6$",
+        "$7$",
+        "$-2$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 400,
+      "distractores": {
+        "$-2$": "Cambia el signo de un término",
+        "$10$": "Cambia el signo de un término",
+        "$7$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P045-A57",
+        "pagina": 45,
+        "referencia": "Actividad 57"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico de polinomios",
+      "content": "Calcula $3x+z-y$ si $x=-2$, $y=-4$ y $z=4$.",
+      "options": [
+        "$-6$",
+        "$14$",
+        "$2$",
+        "$3$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 400,
+      "distractores": {
+        "$-6$": "Cambia el signo de un término",
+        "$14$": "Cambia el signo de un término",
+        "$3$": "Se equivoca por uno en la cuenta"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P045-A58",
+        "pagina": 45,
+        "referencia": "Actividad 58"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 300; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico de polinomios",
+      "content": "Calcula $2xz-3xy+4$ si $x=-2$, $y=-4$ y $z=4$.",
+      "options": [
+        "$-4$",
+        "$-44$",
+        "$12$",
+        "$-36$"
+      ],
+      "correct_option": "$-36$",
+      "difficulty": 400,
+      "distractores": {
+        "$-44$": "Cambia el signo de un término",
+        "$12$": "Cambia el signo de un término",
+        "$-4$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P045-A59",
+        "pagina": 45,
+        "referencia": "Actividad 59"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico de polinomios",
+      "content": "Calcula $x^{2}-y^{2}-z^{2}$ si $x=-2$, $y=-4$ y $z=4$.",
+      "options": [
+        "$-36$",
+        "$-28$",
+        "$-8$",
+        "$-4$"
+      ],
+      "correct_option": "$-28$",
+      "difficulty": 400,
+      "distractores": {
+        "$-36$": "Cambia el signo de un término",
+        "$-8$": "Olvida el exponente",
+        "$-4$": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P045-A60",
+        "pagina": 45,
+        "referencia": "Actividad 60"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico de polinomios",
+      "content": "Calcula $5x^{2}y+3y^{2}z-2xz$ si $x=-2$, $y=-4$ y $z=4$.",
+      "options": [
+        "$-112$",
+        "$288$",
+        "$128$",
+        "$-256$"
+      ],
+      "correct_option": "$128$",
+      "difficulty": 400,
+      "distractores": {
+        "$-256$": "Cambia el signo de un término",
+        "$-112$": "Olvida el exponente",
+        "$288$": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P045-A61",
+        "pagina": 45,
+        "referencia": "Actividad 61"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico de polinomios",
+      "content": "Calcula $8-2xy^{2}+3x^{2}y-z^{2}$ si $x=-2$, $y=-4$ y $z=4$.",
+      "options": [
+        "$8$",
+        "$80$",
+        "$104$",
+        "$-8$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 450,
+      "distractores": {
+        "$-8$": "Cambia el signo de un término",
+        "$80$": "Olvida el exponente",
+        "$104$": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P045-A62",
+        "pagina": 45,
+        "referencia": "Actividad 62"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico de polinomios",
+      "content": "Calcula $(3/4)x^{2}y^{2}-(1/4)xz^{2}-13$ si $x=-2$, $y=-4$ y $z=4$.",
+      "options": [
+        "$69$",
+        "$-17$",
+        "$43$",
+        "$-53$"
+      ],
+      "correct_option": "$43$",
+      "difficulty": 450,
+      "distractores": {
+        "$69$": "Cambia el signo de un término",
+        "$-17$": "Olvida el exponente",
+        "$-53$": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P045-A63",
+        "pagina": 45,
+        "referencia": "Actividad 63"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico de polinomios",
+      "content": "Calcula $-(2/3)xy^{3}z^{2}+(1/9)x^{3}y^{2}z$ si $x=-2$, $y=-4$ y $z=4$.",
+      "options": [
+        "$-\\dfrac{2816}{9}$",
+        "$-\\dfrac{12800}{9}$",
+        "$-\\dfrac{3584}{9}$",
+        "$-\\dfrac{11776}{9}$"
+      ],
+      "correct_option": "$-\\dfrac{12800}{9}$",
+      "difficulty": 550,
+      "distractores": {
+        "$-\\dfrac{11776}{9}$": "Cambia el signo de un término",
+        "$-\\dfrac{3584}{9}$": "Olvida el exponente",
+        "$-\\dfrac{2816}{9}$": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P045-A64",
+        "pagina": 45,
+        "referencia": "Actividad 64"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Valor numérico de polinomios",
+      "content": "Encuentra el error en el cálculo de $4m^{3}n^{2}-2m^{2}n^{3}+5mn$ para $m=-2$ y $n=3$, donde el libro muestra $-288-218-30=-536$.",
+      "options": [
+        "$-534$",
+        "$-102$",
+        "$-342$",
+        "$-474$"
+      ],
+      "correct_option": "$-534$",
+      "difficulty": 450,
+      "distractores": {
+        "$-474$": "Cambia el signo de un término",
+        "$-342$": "Olvida el exponente",
+        "$-102$": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P045-A65",
+        "pagina": 45,
+        "referencia": "Actividad 65"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Aplicaciones de polinomios",
+      "content": "Las utilidades, en millones, son $3x^{2}-50x+10$. Calcúlalas para $50$ seguros vendidos.",
+      "options": [
+        "$10\\,010$ 5.010 millones de pesos",
+        "$4990$ 5.010 millones de pesos",
+        "$5010$ 5.010 millones de pesos",
+        "$50\\,100$ 5.010 millones de pesos"
+      ],
+      "correct_option": "$5010$ 5.010 millones de pesos",
+      "difficulty": 400,
+      "distractores": {
+        "$4990$ 5.010 millones de pesos": "Cambia el signo de un término",
+        "$10\\,010$ 5.010 millones de pesos": "Cambia el signo de un término",
+        "$50\\,100$ 5.010 millones de pesos": "Corre la coma un lugar"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P045-A72",
+        "pagina": 45,
+        "referencia": "Actividad 72"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Aplicaciones de polinomios",
+      "content": "Calcula el desplazamiento $v_{0}t+(1/2)at^{2}$ en $30$ s, con $v_{0}=20 m/s$ y $a=3 m/s^{2}$.",
+      "options": [
+        "$750$ 1.950 m",
+        "$1950$ 1.950 m",
+        "$690$ 1.950 m",
+        "$645$ 1.950 m"
+      ],
+      "correct_option": "$1950$ 1.950 m",
+      "difficulty": 450,
+      "distractores": {
+        "$750$ 1.950 m": "Cambia el signo de un término",
+        "$645$ 1.950 m": "Olvida el exponente",
+        "$690$ 1.950 m": "Multiplica la base por el exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U2-P045-A73",
+        "pagina": 45,
+        "referencia": "Actividad 73"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    }
+  ]
+}

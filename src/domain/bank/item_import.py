@@ -8,7 +8,9 @@ subtopic and the file name of an image sent with it. Every question goes to the 
 its grade, reserved for templates (FR-035): no practice, no diagnostic, no League ever shows it.
 
 Its id is derived from its grade, statement and options (`OLI<g>-IN-<hash>`), so importing the same
-file again changes nothing — the question "exists". Pure: no I/O.
+file again changes nothing — the question "exists". A question still marked `"borrador"` (delivery
+BR: a draft `scripts/draft_olympiad_items.py` wrote) is refused until the committee removes the
+mark. Pure: no I/O.
 """
 
 from __future__ import annotations
@@ -43,6 +45,8 @@ def _text(value) -> str | None:
 def _problem(raw, images: set[str], unreadable: set[str]) -> tuple[str | None, dict | None]:
     if not isinstance(raw, dict):
         return "No es un objeto con los campos de la pregunta.", None
+    if "borrador" in raw:  # FR-059: a draft is imported only once the committee has reviewed it
+        return "Es un borrador: revísalo y borra la línea «borrador».", None
     grade = str(raw.get("grade", "")).strip()
     if grade not in OLYMPIAD_GRADES:
         return "El grado debe ser 6, 7, 8, 9, 10 u 11.", None

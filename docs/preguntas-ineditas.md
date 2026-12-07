@@ -64,3 +64,43 @@ Una lista de preguntas, o un objeto con la lista en `items`:
 - **Un error detiene todo**: si una sola pregunta tiene un error, no se importa ninguna. Se corrige
   el archivo y se vuelve a revisar.
 - **Límites**: un archivo de hasta 5 MB y 1.500 preguntas; hasta 400 imágenes de 5 MB cada una.
+
+## Borradores: preguntas propuestas a partir de los libros
+
+Para no escribir desde cero, `items/drafts/olimpiada_8/` trae **borradores** en este mismo formato:
+unos 2.200 enunciados de 8.° tomados de los libros extraídos (Caminos del Saber e Hipertexto), con
+su respuesta, su dificultad y **tres opciones incorrectas propuestas**. Hay un archivo por libro y
+unidad (`hipertexto8_u04.json` es la unidad 4, productos notables).
+
+Cada opción incorrecta es el resultado de **un error concreto**, y el borrador lo nombra en
+`distractores`:
+
+```json
+"content": "Halla la potencia: $(6x+1)^2$.",
+"options": ["$36 x^{2} + 6 x + 1$", "$36 x^{2} + 12 x - 1$", "$36 x^{2} + 12 x$", "$36 x^{2} + 12 x + 1$"],
+"correct_option": "$36 x^{2} + 12 x + 1$",
+"distractores": {
+  "$36 x^{2} + 12 x - 1$": "Cambia el signo de un término",
+  "$36 x^{2} + 12 x$": "Omite un término",
+  "$36 x^{2} + 6 x + 1$": "Se equivoca en un coeficiente"
+},
+"fuente": {"libro": "Hipertexto Matemáticas 8 (Santillana)", "id": "HT8-U4-P74-A2a", "pagina": 74},
+"revisar": ["Viene de un libro de texto: cambia los datos si debe ser inédita."]
+```
+
+Al revisar cada borrador:
+
+1. **¿El enunciado se lee bien?** En los de Caminos las fórmulas se pasaron de símbolos a LaTeX de
+   forma automática: el borrador lo avisa en `revisar`.
+2. **¿La respuesta es correcta y las tres incorrectas son errores que un estudiante comete?** Se
+   puede cambiar cualquier opción; la correcta debe seguir escrita igual que en `correct_option`.
+3. **¿El tema y la dificultad sirven?** La dificultad es la del libro, llevada a la escala 400–2000.
+4. **¿Debe ser inédita?** Un enunciado de un libro de texto **no lo es**: los estudiantes pueden
+   tener el libro. Cambia los números o el contexto.
+5. **Borra la línea `"borrador": true`.** Mientras esté, la importación rechaza la pregunta
+   («Es un borrador: revísalo y borra la línea «borrador».») y no se importa nada del archivo. Los
+   campos `distractores`, `fuente` y `revisar` pueden quedarse: la importación no los lee.
+
+Lo más práctico es copiar a un archivo nuevo solo las preguntas revisadas, ya sin la marca, e
+importar ese archivo. Los borradores se generan con `python scripts/draft_olympiad_items.py`, que
+solo lee `items/source/` y escribe esa carpeta; volver a correrlo reemplaza sus archivos.

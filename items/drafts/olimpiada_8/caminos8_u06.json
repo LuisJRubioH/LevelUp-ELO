@@ -1,0 +1,3340 @@
+{
+  "aviso": "Borradores generados por scripts/draft_olympiad_items.py a partir de un libro de texto. Ninguno se importa mientras lleve \"borrador\": revisa enunciado, respuesta, distractores, tema y dificultad, cambia los datos si la pregunta debe ser inédita, y borra esa línea.",
+  "items": [
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Aplicación de la ley de Poiseuille",
+      "content": "Si $C=1$, simplifica la resistencia $R=CL/r^{4}$ cuando $L=x^{2}-4$ y $r=x+2$.",
+      "options": [
+        "$\\frac{1}{\\left(x + 2\\right)^{3}}$",
+        "$\\frac{x - 2}{\\left(x + 2\\right)^{3}}$",
+        "$x - 2$",
+        "$\\frac{x + 2}{\\left(x + 2\\right)^{3}}$"
+      ],
+      "correct_option": "$\\frac{x - 2}{\\left(x + 2\\right)^{3}}$",
+      "difficulty": 550,
+      "distractores": {
+        "$\\frac{1}{\\left(x + 2\\right)^{3}}$": "Deja un factor sin escribir",
+        "$x - 2$": "Olvida el denominador",
+        "$\\frac{x + 2}{\\left(x + 2\\right)^{3}}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P180-A02A",
+        "pagina": 180,
+        "referencia": "Actividad 2.a"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Aplicación de la ley de Poiseuille",
+      "content": "Si $C=1$, simplifica la resistencia $R=CL/r^{4}$ cuando $L=x^{2}-10x+21$ y $r=x-7$.",
+      "options": [
+        "$\\frac{x - 3}{\\left(x + 7\\right)^{3}}$",
+        "$\\frac{1}{\\left(x - 7\\right)^{3}}$",
+        "$x - 3$",
+        "$\\frac{x - 3}{\\left(x - 7\\right)^{3}}$"
+      ],
+      "correct_option": "$\\frac{x - 3}{\\left(x - 7\\right)^{3}}$",
+      "difficulty": 550,
+      "distractores": {
+        "$\\frac{1}{\\left(x - 7\\right)^{3}}$": "Deja un factor sin escribir",
+        "$x - 3$": "Olvida el denominador",
+        "$\\frac{x - 3}{\\left(x + 7\\right)^{3}}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P180-A02B",
+        "pagina": 180,
+        "referencia": "Actividad 2.b"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Aplicación de la ley de Poiseuille",
+      "content": "Si $C=1$, simplifica la resistencia $R=CL/r^{4}$ cuando $L=2x^{2}-6x-20$ y $r=x-5$.",
+      "options": [
+        "$\\frac{2 \\left(x + 2\\right)}{\\left(x + 5\\right)^{3}}$",
+        "$2 \\left(x + 2\\right)$",
+        "$\\frac{2}{\\left(x - 5\\right)^{3}}$",
+        "$\\frac{2 \\left(x + 2\\right)}{\\left(x - 5\\right)^{3}}$"
+      ],
+      "correct_option": "$\\frac{2 \\left(x + 2\\right)}{\\left(x - 5\\right)^{3}}$",
+      "difficulty": 600,
+      "distractores": {
+        "$\\frac{2}{\\left(x - 5\\right)^{3}}$": "Deja un factor sin escribir",
+        "$2 \\left(x + 2\\right)$": "Olvida el denominador",
+        "$\\frac{2 \\left(x + 2\\right)}{\\left(x + 5\\right)^{3}}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P180-A02C",
+        "pagina": 180,
+        "referencia": "Actividad 2.c"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Aplicación de la ley de Poiseuille",
+      "content": "Si $C=1$, simplifica la resistencia $R=CL/r^{4}$ cuando $L=4x^{4}+12x^{3}+12x^{2}+4x$ y $r=x+1$.",
+      "options": [
+        "$\\frac{4 x}{x - 1}$",
+        "$4 x$",
+        "$\\frac{4 x}{x + 1}$",
+        "$\\frac{2 x}{x + 1}$"
+      ],
+      "correct_option": "$\\frac{4 x}{x + 1}$",
+      "difficulty": 650,
+      "distractores": {
+        "$\\frac{2 x}{x + 1}$": "Se equivoca en un coeficiente",
+        "$4 x$": "Olvida el denominador",
+        "$\\frac{4 x}{x - 1}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P180-A02D",
+        "pagina": 180,
+        "referencia": "Actividad 2.d"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "División de fracciones algebraicas",
+      "content": "Resuelve $(y^{3}+2y^{2}-3y)/(4y^{2}+8y+3) \\div  (y^{2}-y)/(2y^{2}+3y)$.",
+      "options": [
+        "$\\frac{y \\left(y + 3\\right)}{2 y + 1}$",
+        "$y \\left(y + 3\\right)$",
+        "$\\frac{y \\left(3 - y\\right)}{2 y + 1}$",
+        "$\\frac{y}{2 y + 1}$"
+      ],
+      "correct_option": "$\\frac{y \\left(y + 3\\right)}{2 y + 1}$",
+      "difficulty": 650,
+      "distractores": {
+        "$\\frac{y}{2 y + 1}$": "Deja un factor sin escribir",
+        "$y \\left(y + 3\\right)$": "Olvida el denominador",
+        "$\\frac{y \\left(3 - y\\right)}{2 y + 1}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P169-A199",
+        "pagina": 169,
+        "referencia": "Actividad 199"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "División de fracciones algebraicas",
+      "content": "Resuelve $(2x^{2}+7x-15)/(x^{3}+4x^{2}) \\div  (x^{2}-3x-40)/(x^{2}-4x-32)$.",
+      "options": [
+        "$\\frac{1}{x^{2}}$",
+        "$\\frac{- 2 x - 3}{x^{2}}$",
+        "$\\frac{2 x - 3}{x^{2}}$",
+        "$2 x - 3$"
+      ],
+      "correct_option": "$\\frac{2 x - 3}{x^{2}}$",
+      "difficulty": 650,
+      "distractores": {
+        "$\\frac{1}{x^{2}}$": "Deja un factor sin escribir",
+        "$2 x - 3$": "Olvida el denominador",
+        "$\\frac{- 2 x - 3}{x^{2}}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P169-A200",
+        "pagina": 169,
+        "referencia": "Actividad 200"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Simplificación de expresiones racionales",
+      "content": "Simplifica $18x^{2}y^{3}/(6x^{5}y)$.",
+      "options": [
+        "$\\frac{3 y^{3}}{x^{3}}$",
+        "$\\frac{6 y^{2}}{x^{3}}$",
+        "$\\frac{3 y^{2}}{x^{3}}$",
+        "$3 y^{2}$"
+      ],
+      "correct_option": "$\\frac{3 y^{2}}{x^{3}}$",
+      "difficulty": 450,
+      "distractores": {
+        "$\\frac{6 y^{2}}{x^{3}}$": "Se equivoca en un coeficiente",
+        "$3 y^{2}$": "Olvida el denominador",
+        "$\\frac{3 y^{3}}{x^{3}}$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P176-A249",
+        "pagina": 176,
+        "referencia": "Actividad 249"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Simplificación de expresiones racionales",
+      "content": "Simplifica $ab/(ab+b^{2})$.",
+      "options": [
+        "$\\frac{a}{- a + b}$",
+        "$\\frac{a}{a + b}$",
+        "$a$",
+        "$\\frac{a}{a - b}$"
+      ],
+      "correct_option": "$\\frac{a}{a + b}$",
+      "difficulty": 450,
+      "distractores": {
+        "$a$": "Olvida el denominador",
+        "$\\frac{a}{- a + b}$": "Cambia el signo de un término",
+        "$\\frac{a}{a - b}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P176-A250",
+        "pagina": 176,
+        "referencia": "Actividad 250"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Simplificación de expresiones racionales",
+      "content": "Simplifica $(ax-ay+bx-by)/(x^{2}-y^{2})$.",
+      "options": [
+        "$\\frac{a + b}{x + y}$",
+        "$\\frac{- a + b}{x + y}$",
+        "$\\frac{1}{x + y}$",
+        "$a + b$"
+      ],
+      "correct_option": "$\\frac{a + b}{x + y}$",
+      "difficulty": 500,
+      "distractores": {
+        "$\\frac{1}{x + y}$": "Deja un factor sin escribir",
+        "$a + b$": "Olvida el denominador",
+        "$\\frac{- a + b}{x + y}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P176-A251",
+        "pagina": 176,
+        "referencia": "Actividad 251"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Simplificación de expresiones racionales",
+      "content": "Simplifica $(x^{3}+1)/(x^{4}-x^{3}+x-1)$.",
+      "options": [
+        "$\\frac{1}{- x - 1}$",
+        "$\\frac{1}{x + 1}$",
+        "$\\frac{1}{x - 1}$",
+        "$- \\frac{1}{x - 1}$"
+      ],
+      "correct_option": "$\\frac{1}{x - 1}$",
+      "difficulty": 550,
+      "distractores": {
+        "$\\frac{1}{- x - 1}$": "Cambia el signo de un término",
+        "$\\frac{1}{x + 1}$": "Cambia el signo de un término",
+        "$- \\frac{1}{x - 1}$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P176-A253",
+        "pagina": 176,
+        "referencia": "Actividad 253"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Simplificación de expresiones racionales",
+      "content": "Simplifica $(3+2a-8a^{2})/(4+5a-6a^{2})$.",
+      "options": [
+        "$\\frac{4 a - 3}{3 a + 4}$",
+        "$\\frac{1}{3 a - 4}$",
+        "$\\frac{4 a - 3}{3 a - 4}$",
+        "$4 a - 3$"
+      ],
+      "correct_option": "$\\frac{4 a - 3}{3 a - 4}$",
+      "difficulty": 550,
+      "distractores": {
+        "$\\frac{1}{3 a - 4}$": "Deja un factor sin escribir",
+        "$4 a - 3$": "Olvida el denominador",
+        "$\\frac{4 a - 3}{3 a + 4}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P176-A254",
+        "pagina": 176,
+        "referencia": "Actividad 254"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones entre fracciones algebraicas",
+      "content": "Resuelve $(m-2)/(2m)+(3m-1)/(3m)-(m+1)/(4m)$.",
+      "options": [
+        "$15 m - 19$",
+        "$\\frac{15 m - 19}{12 m}$",
+        "$\\frac{1}{12 m}$",
+        "$\\frac{- 15 m - 19}{12 m}$"
+      ],
+      "correct_option": "$\\frac{15 m - 19}{12 m}$",
+      "difficulty": 500,
+      "distractores": {
+        "$\\frac{1}{12 m}$": "Deja un factor sin escribir",
+        "$15 m - 19$": "Olvida el denominador",
+        "$\\frac{- 15 m - 19}{12 m}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P176-A258",
+        "pagina": 176,
+        "referencia": "Actividad 258"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones entre fracciones algebraicas",
+      "content": "Resuelve $x/(3x+9)+(x-2)/(3x-9)-2x^{2}/(3x^{2}-27)$.",
+      "options": [
+        "$- \\frac{2}{3 \\left(x - 3\\right)}$",
+        "$- \\frac{2}{3 \\left(x + 3\\right)}$",
+        "$- \\frac{2}{3 \\left(- x - 3\\right)}$",
+        "$- \\frac{2}{6 \\left(x - 3\\right)}$"
+      ],
+      "correct_option": "$- \\frac{2}{3 \\left(x - 3\\right)}$",
+      "difficulty": 600,
+      "distractores": {
+        "$- \\frac{2}{6 \\left(x - 3\\right)}$": "Se equivoca en un coeficiente",
+        "$- \\frac{2}{3 \\left(x + 3\\right)}$": "Cambia el signo de un término",
+        "$- \\frac{2}{3 \\left(- x - 3\\right)}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P176-A259",
+        "pagina": 176,
+        "referencia": "Actividad 259"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones entre fracciones algebraicas",
+      "content": "Realiza y simplifica $(x+5)/(3y)-[(5x+30)/(9y^{2})]\\cdot [3y/(x+4)]$.",
+      "options": [
+        "$\\frac{x^{2} + 4 x - 10}{3 y \\left(x + 4\\right)}$",
+        "$\\frac{- x^{2} + 4 x - 10}{3 y \\left(x + 4\\right)}$",
+        "$\\frac{1}{3 y \\left(x + 4\\right)}$",
+        "$x^{2} + 4 x - 10$"
+      ],
+      "correct_option": "$\\frac{x^{2} + 4 x - 10}{3 y \\left(x + 4\\right)}$",
+      "difficulty": 600,
+      "distractores": {
+        "$\\frac{1}{3 y \\left(x + 4\\right)}$": "Deja un factor sin escribir",
+        "$x^{2} + 4 x - 10$": "Olvida el denominador",
+        "$\\frac{- x^{2} + 4 x - 10}{3 y \\left(x + 4\\right)}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P177-A264",
+        "pagina": 177,
+        "referencia": "Actividad 264"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones entre fracciones algebraicas",
+      "content": "Realiza y simplifica $[(x^{4}-1)/(x^{4}-81)]\\cdot [(x^{2}-1)/(x+1)]\\div [(x^{2}+1)/(x^{2}+9)]$.",
+      "options": [
+        "$\\frac{\\left(x + 1\\right) \\left(x - 1\\right)^{3}}{\\left(x + 3\\right) \\left(x - 3\\right)}$",
+        "$\\frac{\\left(x + 1\\right) \\left(x - 1\\right)^{2}}{\\left(x + 3\\right) \\left(x - 3\\right)}$",
+        "$\\left(x + 1\\right) \\left(x - 1\\right)^{2}$",
+        "$\\frac{\\left(x + 1\\right) \\left(x - 1\\right)^{2}}{x - 3}$"
+      ],
+      "correct_option": "$\\frac{\\left(x + 1\\right) \\left(x - 1\\right)^{2}}{\\left(x + 3\\right) \\left(x - 3\\right)}$",
+      "difficulty": 650,
+      "distractores": {
+        "$\\frac{\\left(x + 1\\right) \\left(x - 1\\right)^{2}}{x - 3}$": "Deja un factor sin escribir",
+        "$\\left(x + 1\\right) \\left(x - 1\\right)^{2}$": "Olvida el denominador",
+        "$\\frac{\\left(x + 1\\right) \\left(x - 1\\right)^{3}}{\\left(x + 3\\right) \\left(x - 3\\right)}$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P177-A265",
+        "pagina": 177,
+        "referencia": "Actividad 265"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones entre fracciones algebraicas",
+      "content": "Realiza y simplifica ${[(x^{2}-x-12)/(x^{2}-2x-8)]\\cdot [(x^{2}+4x+4)/(x^{2}+5x+6)]}\\div [(x-7)/(x+6)]$.",
+      "options": [
+        "$\\frac{x + 6}{x + 7}$",
+        "$x + 6$",
+        "$\\frac{1}{x - 7}$",
+        "$\\frac{x + 6}{x - 7}$"
+      ],
+      "correct_option": "$\\frac{x + 6}{x - 7}$",
+      "difficulty": 700,
+      "distractores": {
+        "$\\frac{1}{x - 7}$": "Deja un factor sin escribir",
+        "$x + 6$": "Olvida el denominador",
+        "$\\frac{x + 6}{x + 7}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P177-A267",
+        "pagina": 177,
+        "referencia": "Actividad 267"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Fracciones algebraicas complejas",
+      "content": "Simplifica $[x-2/(x+3)]\\div [x+(2x-3)/(x+3)]$.",
+      "options": [
+        "$\\frac{1}{x^{2} + 5 x - 3}$",
+        "$x^{2} + 3 x - 2$",
+        "$\\frac{x^{2} + 3 x + 2}{x^{2} + 5 x - 3}$",
+        "$\\frac{x^{2} + 3 x - 2}{x^{2} + 5 x - 3}$"
+      ],
+      "correct_option": "$\\frac{x^{2} + 3 x - 2}{x^{2} + 5 x - 3}$",
+      "difficulty": 600,
+      "distractores": {
+        "$\\frac{1}{x^{2} + 5 x - 3}$": "Deja un factor sin escribir",
+        "$x^{2} + 3 x - 2$": "Olvida el denominador",
+        "$\\frac{x^{2} + 3 x + 2}{x^{2} + 5 x - 3}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P177-A269",
+        "pagina": 177,
+        "referencia": "Actividad 269"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Fracciones algebraicas complejas",
+      "content": "Simplifica $[1+1/(a-1)]\\div [a/(a+1)-a^{2}/(a^{2}-1)]$.",
+      "options": [
+        "$1 - a$",
+        "$- (- a - 1)$",
+        "$a - 1$",
+        "$- a - 1$"
+      ],
+      "correct_option": "$- a - 1$",
+      "difficulty": 650,
+      "distractores": {
+        "$1 - a$": "Cambia el signo de un término",
+        "$a - 1$": "Cambia el signo de un término",
+        "$- (- a - 1)$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P177-A270",
+        "pagina": 177,
+        "referencia": "Actividad 270"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Identificación de una operación por su resultado",
+      "content": "Averigua qué estudiante obtuvo el resultado de $(a+3)/(6b)\\div [(a^{2}-9)/(2b)]$.",
+      "options": [
+        "$\\frac{1}{3 \\left(a + 3\\right)}$",
+        "$\\frac{1}{3 \\left(- a - 3\\right)}$",
+        "$\\frac{1}{3 \\left(a - 3\\right)}$",
+        "$\\frac{1}{6 \\left(a - 3\\right)}$"
+      ],
+      "correct_option": "$\\frac{1}{3 \\left(a - 3\\right)}$",
+      "difficulty": 500,
+      "distractores": {
+        "$\\frac{1}{6 \\left(a - 3\\right)}$": "Se equivoca en un coeficiente",
+        "$\\frac{1}{3 \\left(a + 3\\right)}$": "Cambia el signo de un término",
+        "$\\frac{1}{3 \\left(- a - 3\\right)}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P177-A271",
+        "pagina": 177,
+        "referencia": "Actividad 271"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Identificación de una operación por su resultado",
+      "content": "Averigua qué estudiante obtuvo el resultado de $(3a^{2}+3ab)/b\\div [(ab+b^{2})/(3a)]$.",
+      "options": [
+        "$9 a^{2}$",
+        "$\\frac{9 a^{2}}{b^{3}}$",
+        "$\\frac{9 a^{2}}{b^{2}}$",
+        "$\\frac{18 a^{2}}{b^{2}}$"
+      ],
+      "correct_option": "$\\frac{9 a^{2}}{b^{2}}$",
+      "difficulty": 500,
+      "distractores": {
+        "$\\frac{18 a^{2}}{b^{2}}$": "Se equivoca en un coeficiente",
+        "$9 a^{2}$": "Olvida el denominador",
+        "$\\frac{9 a^{2}}{b^{3}}$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P177-A272",
+        "pagina": 177,
+        "referencia": "Actividad 272"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Identificación de una operación por su resultado",
+      "content": "Averigua qué estudiante obtuvo el resultado de $[(a^{2}+b^{2})/(a-3)]\\cdot (a/4)\\cdot (3b/a)$.",
+      "options": [
+        "$\\frac{3 b \\left(a^{2} + b^{2}\\right)}{2 \\left(a - 3\\right)}$",
+        "$\\frac{3 b}{4 \\left(a - 3\\right)}$",
+        "$3 b \\left(a^{2} + b^{2}\\right)$",
+        "$\\frac{3 b \\left(a^{2} + b^{2}\\right)}{4 \\left(a - 3\\right)}$"
+      ],
+      "correct_option": "$\\frac{3 b \\left(a^{2} + b^{2}\\right)}{4 \\left(a - 3\\right)}$",
+      "difficulty": 550,
+      "distractores": {
+        "$\\frac{3 b \\left(a^{2} + b^{2}\\right)}{2 \\left(a - 3\\right)}$": "Se equivoca en un coeficiente",
+        "$\\frac{3 b}{4 \\left(a - 3\\right)}$": "Deja un factor sin escribir",
+        "$3 b \\left(a^{2} + b^{2}\\right)$": "Olvida el denominador"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P177-A273",
+        "pagina": 177,
+        "referencia": "Actividad 273"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Simplificación de fracciones complejas",
+      "content": "Simplifica $[17c^{4}b/(3cd^{3})] \\div  [51a^{2}b/(2cd^{4})]$.",
+      "options": [
+        "$\\frac{2 c^{4} d}{9 a^{2}}$",
+        "$\\frac{2 c^{4} d}{9 a^{3}}$",
+        "$\\frac{2 c^{4} d}{18 a^{2}}$",
+        "$2 c^{4} d$"
+      ],
+      "correct_option": "$\\frac{2 c^{4} d}{9 a^{2}}$",
+      "difficulty": 550,
+      "distractores": {
+        "$2 c^{4} d$": "Olvida el denominador",
+        "$\\frac{2 c^{4} d}{9 a^{3}}$": "Se equivoca en un exponente",
+        "$\\frac{2 c^{4} d}{18 a^{2}}$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P175-A223",
+        "pagina": 175,
+        "referencia": "Actividad 223"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Simplificación de fracciones complejas",
+      "content": "Simplifica $[1+1/(a-1)] \\div  [1+1/(a^{2}-1)]$.",
+      "options": [
+        "$a + 1$",
+        "$\\frac{a + 1}{a}$",
+        "$\\frac{a - 1}{a}$",
+        "$\\frac{1}{a}$"
+      ],
+      "correct_option": "$\\frac{a + 1}{a}$",
+      "difficulty": 550,
+      "distractores": {
+        "$\\frac{1}{a}$": "Deja un factor sin escribir",
+        "$a + 1$": "Olvida el denominador",
+        "$\\frac{a - 1}{a}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P175-A224",
+        "pagina": 175,
+        "referencia": "Actividad 224"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Simplificación de fracciones complejas",
+      "content": "Simplifica $[(x^{2}-16)/(x-4)] \\div  [(x+4)/(x-4)]$.",
+      "options": [
+        "$- (x - 4)$",
+        "$- x - 4$",
+        "$x - 4$",
+        "$x + 4$"
+      ],
+      "correct_option": "$x - 4$",
+      "difficulty": 500,
+      "distractores": {
+        "$- x - 4$": "Cambia el signo de un término",
+        "$x + 4$": "Cambia el signo de un término",
+        "$- (x - 4)$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P175-A225",
+        "pagina": 175,
+        "referencia": "Actividad 225"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Simplificación de fracciones complejas",
+      "content": "Simplifica $(a/b-b/a) \\div  (1+b/a)$.",
+      "options": [
+        "$\\frac{a - b}{b}$",
+        "$\\frac{1}{b}$",
+        "$\\frac{- a - b}{b}$",
+        "$a - b$"
+      ],
+      "correct_option": "$\\frac{a - b}{b}$",
+      "difficulty": 550,
+      "distractores": {
+        "$\\frac{1}{b}$": "Deja un factor sin escribir",
+        "$a - b$": "Olvida el denominador",
+        "$\\frac{- a - b}{b}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P175-A226",
+        "pagina": 175,
+        "referencia": "Actividad 226"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Simplificación de fracciones complejas",
+      "content": "Simplifica $(1/n-2/n^{2}+3) \\div  (6-1/n-2/n^{2})$.",
+      "options": [
+        "$n + 1$",
+        "$\\frac{n + 1}{1 - 2 n}$",
+        "$\\frac{n + 1}{2 n + 1}$",
+        "$\\frac{1}{2 n + 1}$"
+      ],
+      "correct_option": "$\\frac{n + 1}{2 n + 1}$",
+      "difficulty": 600,
+      "distractores": {
+        "$\\frac{1}{2 n + 1}$": "Deja un factor sin escribir",
+        "$n + 1$": "Olvida el denominador",
+        "$\\frac{n + 1}{1 - 2 n}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P175-A228",
+        "pagina": 175,
+        "referencia": "Actividad 228"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Simplificación de fracciones complejas",
+      "content": "Simplifica $[(x-3)/(x+3)-(x+3)/(x-3)] \\div  [9/(x^{2}-9)+x^{2}/(x^{2}-9)]$.",
+      "options": [
+        "$- \\frac{6 x}{x^{2} + 9}$",
+        "$- 12 x$",
+        "$- \\frac{12 x}{x^{2} + 9}$",
+        "$- \\frac{12 x}{9 - x^{2}}$"
+      ],
+      "correct_option": "$- \\frac{12 x}{x^{2} + 9}$",
+      "difficulty": 650,
+      "distractores": {
+        "$- \\frac{6 x}{x^{2} + 9}$": "Se equivoca en un coeficiente",
+        "$- 12 x$": "Olvida el denominador",
+        "$- \\frac{12 x}{9 - x^{2}}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P175-A229",
+        "pagina": 175,
+        "referencia": "Actividad 229"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones con fracciones complejas",
+      "content": "Simplifica ${[(a^{2}-1)/(a^{2}+1)-(a^{2}+1)/(a^{2}-1)] \\div  [(a-1)/(a+1)-(a+1)/(a-1)]} \\div  [(a+1/a)/a^{2}-1]$.",
+      "options": [
+        "$\\frac{-a^{4}}{\\left(a^{2} + 1\\right) \\left(a^{4} - a^{2} - 1\\right)}$",
+        "$\\frac{-a^{4}}{a^{3} - a^{2} - 1}$",
+        "$\\frac{-a^{4}}{\\left(a^{2} + 1\\right) \\left(a^{3} - a^{2} - 1\\right)}$",
+        "$- a^{4}$"
+      ],
+      "correct_option": "$\\frac{-a^{4}}{\\left(a^{2} + 1\\right) \\left(a^{3} - a^{2} - 1\\right)}$",
+      "difficulty": 750,
+      "distractores": {
+        "$- a^{4}$": "Olvida el denominador",
+        "$\\frac{-a^{4}}{\\left(a^{2} + 1\\right) \\left(a^{4} - a^{2} - 1\\right)}$": "Se equivoca en un exponente",
+        "$\\frac{-a^{4}}{a^{3} - a^{2} - 1}$": "Deja un factor sin escribir"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P175-A235",
+        "pagina": 175,
+        "referencia": "Actividad 235"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones con fracciones complejas",
+      "content": "Simplifica ${[(x^{2}-1)/(x^{2}+2x+1)\\cdot (2x^{2}-8x-10)/(x-1)] \\div  [(2x+2)/(x^{2}+x-2) \\div  (x+1)/(x^{3}-4x^{2}-7x+10)]} \\cdot  [(1/(x+1)-1/x) \\div  (1/(x+1)+1/x)]$.",
+      "options": [
+        "$- \\frac{1}{2 x + 1}$",
+        "$- \\frac{1}{1 - 2 x}$",
+        "$\\frac{1}{2 x + 1}$",
+        "$- \\frac{1}{2 x - 1}$"
+      ],
+      "correct_option": "$- \\frac{1}{2 x + 1}$",
+      "difficulty": 800,
+      "distractores": {
+        "$- \\frac{1}{1 - 2 x}$": "Cambia el signo de un término",
+        "$- \\frac{1}{2 x - 1}$": "Cambia el signo de un término",
+        "$\\frac{1}{2 x + 1}$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P175-A236",
+        "pagina": 175,
+        "referencia": "Actividad 236"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Amplificación de fracciones algebraicas",
+      "content": "Amplifica $(5-x)/(x+4)$ por $x^{2}/x^{2}$.",
+      "options": [
+        "$\\frac{x^{2} \\left(5 - x\\right)}{x^{2} \\left(x + 4\\right)}$",
+        "$\\frac{x^{3} \\left(5 - x\\right)}{x^{2} \\left(x + 4\\right)}$",
+        "$x^{2} \\left(5 - x\\right)$",
+        "$\\frac{x^{2} \\left(5 - x\\right)}{x^{2}}$"
+      ],
+      "correct_option": "$\\frac{x^{2} \\left(5 - x\\right)}{x^{2} \\left(x + 4\\right)}$",
+      "difficulty": 400,
+      "distractores": {
+        "$\\frac{x^{2} \\left(5 - x\\right)}{x^{2}}$": "Deja un factor sin escribir",
+        "$x^{2} \\left(5 - x\\right)$": "Olvida el denominador",
+        "$\\frac{x^{3} \\left(5 - x\\right)}{x^{2} \\left(x + 4\\right)}$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P155-A73",
+        "pagina": 155,
+        "referencia": "Actividad 73"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Amplificación de fracciones algebraicas",
+      "content": "Amplifica $a/(a+4)$ por $5a^{3}/5a^{3}$.",
+      "options": [
+        "$\\frac{5 a^{4}}{10 a^{3} \\left(a + 4\\right)}$",
+        "$5 a^{4}$",
+        "$\\frac{5 a^{4}}{5 a^{4} \\left(a + 4\\right)}$",
+        "$\\frac{5 a^{4}}{5 a^{3} \\left(a + 4\\right)}$"
+      ],
+      "correct_option": "$\\frac{5 a^{4}}{5 a^{3} \\left(a + 4\\right)}$",
+      "difficulty": 400,
+      "distractores": {
+        "$\\frac{5 a^{4}}{10 a^{3} \\left(a + 4\\right)}$": "Se equivoca en un coeficiente",
+        "$5 a^{4}$": "Olvida el denominador",
+        "$\\frac{5 a^{4}}{5 a^{4} \\left(a + 4\\right)}$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P155-A74",
+        "pagina": 155,
+        "referencia": "Actividad 74"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Amplificación de fracciones algebraicas",
+      "content": "Amplifica $(y-3)/(y+4)$ por $(y-1)/(y-1)$.",
+      "options": [
+        "$\\frac{\\left(y - 1\\right) \\left(y - 3\\right)}{\\left(y + 4\\right) \\left(y - 1\\right)}$",
+        "$\\frac{y - 1}{\\left(y + 4\\right) \\left(y - 1\\right)}$",
+        "$\\left(y - 1\\right) \\left(y - 3\\right)$",
+        "$\\frac{\\left(- y - 1\\right) \\left(y - 3\\right)}{\\left(y + 4\\right) \\left(y - 1\\right)}$"
+      ],
+      "correct_option": "$\\frac{\\left(y - 1\\right) \\left(y - 3\\right)}{\\left(y + 4\\right) \\left(y - 1\\right)}$",
+      "difficulty": 400,
+      "distractores": {
+        "$\\frac{y - 1}{\\left(y + 4\\right) \\left(y - 1\\right)}$": "Deja un factor sin escribir",
+        "$\\left(y - 1\\right) \\left(y - 3\\right)$": "Olvida el denominador",
+        "$\\frac{\\left(- y - 1\\right) \\left(y - 3\\right)}{\\left(y + 4\\right) \\left(y - 1\\right)}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P155-A75",
+        "pagina": 155,
+        "referencia": "Actividad 75"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Amplificación de fracciones algebraicas",
+      "content": "Amplifica $(4x^{2}-y)/(x^{2}-3y)$ por $(x+y)/(x+y)$.",
+      "options": [
+        "$\\frac{\\left(x + y\\right) \\left(- 4 x^{2} - y\\right)}{\\left(x + y\\right) \\left(x^{2} - 3 y\\right)}$",
+        "$\\frac{\\left(x + y\\right) \\left(4 x^{2} - y\\right)}{x^{2} - 3 y}$",
+        "$\\frac{\\left(x + y\\right) \\left(4 x^{2} - y\\right)}{\\left(x + y\\right) \\left(x^{2} - 3 y\\right)}$",
+        "$\\left(x + y\\right) \\left(4 x^{2} - y\\right)$"
+      ],
+      "correct_option": "$\\frac{\\left(x + y\\right) \\left(4 x^{2} - y\\right)}{\\left(x + y\\right) \\left(x^{2} - 3 y\\right)}$",
+      "difficulty": 450,
+      "distractores": {
+        "$\\frac{\\left(x + y\\right) \\left(4 x^{2} - y\\right)}{x^{2} - 3 y}$": "Deja un factor sin escribir",
+        "$\\left(x + y\\right) \\left(4 x^{2} - y\\right)$": "Olvida el denominador",
+        "$\\frac{\\left(x + y\\right) \\left(- 4 x^{2} - y\\right)}{\\left(x + y\\right) \\left(x^{2} - 3 y\\right)}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P155-A76",
+        "pagina": 155,
+        "referencia": "Actividad 76"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Amplificación de fracciones algebraicas",
+      "content": "Amplifica $(x^{2}+x+1)/(x+4)$ por $(x-1)/(x-1)$.",
+      "options": [
+        "$\\left(x - 1\\right) \\left(x^{2} + x + 1\\right)$",
+        "$\\frac{\\left(x - 1\\right) \\left(x^{2} + x + 1\\right)}{\\left(x + 4\\right) \\left(x - 1\\right)}$",
+        "$\\frac{\\left(x + 1\\right) \\left(x^{2} + x + 1\\right)}{\\left(x + 4\\right) \\left(x - 1\\right)}$",
+        "$\\frac{\\left(x - 1\\right) \\left(x^{2} + x + 1\\right)}{x - 1}$"
+      ],
+      "correct_option": "$\\frac{\\left(x - 1\\right) \\left(x^{2} + x + 1\\right)}{\\left(x + 4\\right) \\left(x - 1\\right)}$",
+      "difficulty": 450,
+      "distractores": {
+        "$\\frac{\\left(x - 1\\right) \\left(x^{2} + x + 1\\right)}{x - 1}$": "Deja un factor sin escribir",
+        "$\\left(x - 1\\right) \\left(x^{2} + x + 1\\right)$": "Olvida el denominador",
+        "$\\frac{\\left(x + 1\\right) \\left(x^{2} + x + 1\\right)}{\\left(x + 4\\right) \\left(x - 1\\right)}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P155-A77",
+        "pagina": 155,
+        "referencia": "Actividad 77"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Simplificación de fracciones algebraicas",
+      "content": "Simplifica $120a^{4}y^{5}/(45a^{2}y^{3})$.",
+      "options": [
+        "$\\frac{8 a^{2} y^{3}}{3}$",
+        "$\\frac{8 a^{2} y^{2}}{3}$",
+        "$8 a^{2} y^{2}$",
+        "$\\frac{8 a^{3} y^{2}}{3}$"
+      ],
+      "correct_option": "$\\frac{8 a^{2} y^{2}}{3}$",
+      "difficulty": 450,
+      "distractores": {
+        "$8 a^{2} y^{2}$": "Olvida el denominador",
+        "$\\frac{8 a^{3} y^{2}}{3}$": "Se equivoca en un exponente",
+        "$\\frac{8 a^{2} y^{3}}{3}$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P155-A86",
+        "pagina": 155,
+        "referencia": "Actividad 86"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Simplificación de fracciones algebraicas",
+      "content": "Simplifica $42x^{11}y^{8}z^{7}/(72x^{9}yz^{8})$.",
+      "options": [
+        "$\\frac{14 x^{2} y^{7}}{12 z}$",
+        "$\\frac{7 x^{2} y^{7}}{12 z}$",
+        "$7 x^{2} y^{7}$",
+        "$\\frac{7 x^{2} y^{8}}{12 z}$"
+      ],
+      "correct_option": "$\\frac{7 x^{2} y^{7}}{12 z}$",
+      "difficulty": 500,
+      "distractores": {
+        "$\\frac{14 x^{2} y^{7}}{12 z}$": "Se equivoca en un coeficiente",
+        "$7 x^{2} y^{7}$": "Olvida el denominador",
+        "$\\frac{7 x^{2} y^{8}}{12 z}$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P155-A87",
+        "pagina": 155,
+        "referencia": "Actividad 87"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Simplificación de fracciones algebraicas",
+      "content": "Simplifica $(-54m^{5}n^{15}p^{8})/(-162m^{7}n^{20}p^{10})$.",
+      "options": [
+        "$\\frac{1}{3 m^{3} n^{5} p^{2}}$",
+        "$\\frac{1}{6 m^{2} n^{5} p^{2}}$",
+        "$\\frac{1}{3 m^{2} n^{6} p^{2}}$",
+        "$\\frac{1}{3 m^{2} n^{5} p^{2}}$"
+      ],
+      "correct_option": "$\\frac{1}{3 m^{2} n^{5} p^{2}}$",
+      "difficulty": 500,
+      "distractores": {
+        "$\\frac{1}{6 m^{2} n^{5} p^{2}}$": "Se equivoca en un coeficiente",
+        "$\\frac{1}{3 m^{2} n^{6} p^{2}}$": "Se equivoca en un exponente",
+        "$\\frac{1}{3 m^{3} n^{5} p^{2}}$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P155-A88",
+        "pagina": 155,
+        "referencia": "Actividad 88"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Simplificación de fracciones algebraicas",
+      "content": "Simplifica $(x^{2}-49)/(x+7)$.",
+      "options": [
+        "$x + 7$",
+        "$- (x - 7)$",
+        "$- x - 7$",
+        "$x - 7$"
+      ],
+      "correct_option": "$x - 7$",
+      "difficulty": 400,
+      "distractores": {
+        "$x + 7$": "Cambia el signo de un término",
+        "$- x - 7$": "Cambia el signo de un término",
+        "$- (x - 7)$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P155-A89",
+        "pagina": 155,
+        "referencia": "Actividad 89"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Simplificación de fracciones algebraicas",
+      "content": "Simplifica $(a^{3}+8)/(3a^{2}+a-10)$.",
+      "options": [
+        "$\\frac{a^{2} - 2 a + 4}{3 a - 5}$",
+        "$\\frac{- a^{2} - 2 a + 4}{3 a - 5}$",
+        "$a^{2} - 2 a + 4$",
+        "$\\frac{1}{3 a - 5}$"
+      ],
+      "correct_option": "$\\frac{a^{2} - 2 a + 4}{3 a - 5}$",
+      "difficulty": 550,
+      "distractores": {
+        "$\\frac{1}{3 a - 5}$": "Deja un factor sin escribir",
+        "$a^{2} - 2 a + 4$": "Olvida el denominador",
+        "$\\frac{- a^{2} - 2 a + 4}{3 a - 5}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P155-A90",
+        "pagina": 155,
+        "referencia": "Actividad 90"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Simplificación de fracciones algebraicas",
+      "content": "Simplifica $(3m+m^{2})/(m^{2}+6m+9)$.",
+      "options": [
+        "$\\frac{m}{3 - m}$",
+        "$m$",
+        "$\\frac{m}{m - 3}$",
+        "$\\frac{m}{m + 3}$"
+      ],
+      "correct_option": "$\\frac{m}{m + 3}$",
+      "difficulty": 500,
+      "distractores": {
+        "$m$": "Olvida el denominador",
+        "$\\frac{m}{m - 3}$": "Cambia el signo de un término",
+        "$\\frac{m}{3 - m}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P155-A91",
+        "pagina": 155,
+        "referencia": "Actividad 91"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Simplificación de fracciones algebraicas",
+      "content": "Simplifica $(x^{2}-y^{2})/(x^{4}-y^{4})$.",
+      "options": [
+        "$\\frac{1}{x^{2} + y^{2}}$",
+        "$\\frac{1}{- x^{2} + y^{2}}$",
+        "$\\frac{1}{x^{3} + y^{2}}$",
+        "$\\frac{1}{x^{2} - y^{2}}$"
+      ],
+      "correct_option": "$\\frac{1}{x^{2} + y^{2}}$",
+      "difficulty": 500,
+      "distractores": {
+        "$\\frac{1}{- x^{2} + y^{2}}$": "Cambia el signo de un término",
+        "$\\frac{1}{x^{3} + y^{2}}$": "Se equivoca en un exponente",
+        "$\\frac{1}{x^{2} - y^{2}}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P155-A92",
+        "pagina": 155,
+        "referencia": "Actividad 92"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Simplificación de fracciones algebraicas",
+      "content": "Simplifica $(2n^{2}-4n-6)/(8n^{3}+8)$.",
+      "options": [
+        "$n - 3$",
+        "$\\frac{n - 3}{4 \\left(n^{2} - n + 1\\right)}$",
+        "$\\frac{1}{4 \\left(n^{2} - n + 1\\right)}$",
+        "$\\frac{n - 3}{4 \\left(- n^{2} - n + 1\\right)}$"
+      ],
+      "correct_option": "$\\frac{n - 3}{4 \\left(n^{2} - n + 1\\right)}$",
+      "difficulty": 550,
+      "distractores": {
+        "$\\frac{1}{4 \\left(n^{2} - n + 1\\right)}$": "Deja un factor sin escribir",
+        "$n - 3$": "Olvida el denominador",
+        "$\\frac{n - 3}{4 \\left(- n^{2} - n + 1\\right)}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P155-A93",
+        "pagina": 155,
+        "referencia": "Actividad 93"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Reducción de fracciones algebraicas",
+      "content": "Reduce $(3x^{2}-10x+3)/(3x^{2}-7x+2)$.",
+      "options": [
+        "$\\frac{1}{x - 2}$",
+        "$\\frac{x + 3}{x - 2}$",
+        "$x - 3$",
+        "$\\frac{x - 3}{x - 2}$"
+      ],
+      "correct_option": "$\\frac{x - 3}{x - 2}$",
+      "difficulty": 550,
+      "distractores": {
+        "$\\frac{1}{x - 2}$": "Deja un factor sin escribir",
+        "$x - 3$": "Olvida el denominador",
+        "$\\frac{x + 3}{x - 2}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P155-A98",
+        "pagina": 155,
+        "referencia": "Actividad 98"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Reducción de fracciones algebraicas",
+      "content": "Reduce $(18n^{2}m+27nm^{2})/(4n^{2}+12nm+9m^{2})$.",
+      "options": [
+        "$\\frac{9 m n}{3 m - 2 n}$",
+        "$\\frac{9 m n}{3 m + 2 n}$",
+        "$\\frac{18 m n}{3 m + 2 n}$",
+        "$9 m n$"
+      ],
+      "correct_option": "$\\frac{9 m n}{3 m + 2 n}$",
+      "difficulty": 600,
+      "distractores": {
+        "$\\frac{18 m n}{3 m + 2 n}$": "Se equivoca en un coeficiente",
+        "$9 m n$": "Olvida el denominador",
+        "$\\frac{9 m n}{3 m - 2 n}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P155-A99",
+        "pagina": 155,
+        "referencia": "Actividad 99"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Reducción de fracciones algebraicas",
+      "content": "Reduce $(2ax^{2}+2axy-bxy-by^{2})/(6abx^{2}-3b^{2}xy)$.",
+      "options": [
+        "$\\frac{1}{3 b x}$",
+        "$\\frac{x - y}{3 b x}$",
+        "$x + y$",
+        "$\\frac{x + y}{3 b x}$"
+      ],
+      "correct_option": "$\\frac{x + y}{3 b x}$",
+      "difficulty": 650,
+      "distractores": {
+        "$\\frac{1}{3 b x}$": "Deja un factor sin escribir",
+        "$x + y$": "Olvida el denominador",
+        "$\\frac{x - y}{3 b x}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P155-A100",
+        "pagina": 155,
+        "referencia": "Actividad 100"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Reducción de fracciones algebraicas",
+      "content": "Reduce $(a^{2}-b^{2})/(a^{2}+2ab+b^{2})$.",
+      "options": [
+        "$\\frac{1}{a + b}$",
+        "$\\frac{a - b}{a + b}$",
+        "$\\frac{a + b}{a + b}$",
+        "$a - b$"
+      ],
+      "correct_option": "$\\frac{a - b}{a + b}$",
+      "difficulty": 500,
+      "distractores": {
+        "$\\frac{1}{a + b}$": "Deja un factor sin escribir",
+        "$a - b$": "Olvida el denominador",
+        "$\\frac{a + b}{a + b}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P155-A101",
+        "pagina": 155,
+        "referencia": "Actividad 101"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Reducción de fracciones algebraicas",
+      "content": "Reduce $(m+n)^{3}/(m^{3}+n^{3})$.",
+      "options": [
+        "$\\frac{\\left(m + n\\right)^{3}}{m^{2} - m n + n^{2}}$",
+        "$\\frac{1}{m^{2} - m n + n^{2}}$",
+        "$\\frac{\\left(m + n\\right)^{2}}{m^{2} - m n + n^{2}}$",
+        "$\\left(m + n\\right)^{2}$"
+      ],
+      "correct_option": "$\\frac{\\left(m + n\\right)^{2}}{m^{2} - m n + n^{2}}$",
+      "difficulty": 550,
+      "distractores": {
+        "$\\frac{1}{m^{2} - m n + n^{2}}$": "Deja un factor sin escribir",
+        "$\\left(m + n\\right)^{2}$": "Olvida el denominador",
+        "$\\frac{\\left(m + n\\right)^{3}}{m^{2} - m n + n^{2}}$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P155-A102",
+        "pagina": 155,
+        "referencia": "Actividad 102"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Reducción de fracciones algebraicas",
+      "content": "Reduce $(6t^{2}+5t-6)/(15t^{2}-7t-2)$.",
+      "options": [
+        "$2 t + 3$",
+        "$\\frac{1}{5 t + 1}$",
+        "$\\frac{2 t + 3}{5 t + 1}$",
+        "$\\frac{2 t + 3}{1 - 5 t}$"
+      ],
+      "correct_option": "$\\frac{2 t + 3}{5 t + 1}$",
+      "difficulty": 550,
+      "distractores": {
+        "$\\frac{1}{5 t + 1}$": "Deja un factor sin escribir",
+        "$2 t + 3$": "Olvida el denominador",
+        "$\\frac{2 t + 3}{1 - 5 t}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P155-A103",
+        "pagina": 155,
+        "referencia": "Actividad 103"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Reducción de fracciones algebraicas",
+      "content": "Reduce $(m^{2}-m-20)/(m^{2}-7m+10)$.",
+      "options": [
+        "$m + 4$",
+        "$\\frac{m + 4}{m - 2}$",
+        "$\\frac{1}{m - 2}$",
+        "$\\frac{m + 4}{- m - 2}$"
+      ],
+      "correct_option": "$\\frac{m + 4}{m - 2}$",
+      "difficulty": 550,
+      "distractores": {
+        "$\\frac{1}{m - 2}$": "Deja un factor sin escribir",
+        "$m + 4$": "Olvida el denominador",
+        "$\\frac{m + 4}{- m - 2}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P155-A104",
+        "pagina": 155,
+        "referencia": "Actividad 104"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Reducción de fracciones algebraicas",
+      "content": "Reduce $(n^{3}+1)/(n^{4}-n^{3}+n-1)$.",
+      "options": [
+        "$- \\frac{1}{n - 1}$",
+        "$\\frac{1}{n - 1}$",
+        "$\\frac{1}{- n - 1}$",
+        "$\\frac{1}{n + 1}$"
+      ],
+      "correct_option": "$\\frac{1}{n - 1}$",
+      "difficulty": 600,
+      "distractores": {
+        "$\\frac{1}{n + 1}$": "Cambia el signo de un término",
+        "$\\frac{1}{- n - 1}$": "Cambia el signo de un término",
+        "$- \\frac{1}{n - 1}$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P155-A105",
+        "pagina": 155,
+        "referencia": "Actividad 105"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Reducción de fracciones algebraicas",
+      "content": "Reduce $(x^{2}-5x+6)/(3x^{2}-4x-15)$.",
+      "options": [
+        "$\\frac{x - 2}{3 x - 5}$",
+        "$x - 2$",
+        "$\\frac{x - 2}{3 x + 5}$",
+        "$\\frac{1}{3 x + 5}$"
+      ],
+      "correct_option": "$\\frac{x - 2}{3 x + 5}$",
+      "difficulty": 550,
+      "distractores": {
+        "$\\frac{1}{3 x + 5}$": "Deja un factor sin escribir",
+        "$x - 2$": "Olvida el denominador",
+        "$\\frac{x - 2}{3 x - 5}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P155-A106",
+        "pagina": 155,
+        "referencia": "Actividad 106"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Aplicación de fracciones algebraicas",
+      "content": "Una torta tiene inicialmente masa m g y volumen V cm³. Cada minuto pierde $2$ g y gana $50$ cm³. Determina su densidad después de t minutos.",
+      "options": [
+        "$\\frac{m - 2 t}{V + 50 t}$",
+        "$m - 2 t$",
+        "$\\frac{1}{V + 50 t}$",
+        "$\\frac{- m - 2 t}{V + 50 t}$"
+      ],
+      "correct_option": "$\\frac{m - 2 t}{V + 50 t}$",
+      "difficulty": 500,
+      "distractores": {
+        "$\\frac{1}{V + 50 t}$": "Deja un factor sin escribir",
+        "$m - 2 t$": "Olvida el denominador",
+        "$\\frac{- m - 2 t}{V + 50 t}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P155-A107",
+        "pagina": 155,
+        "referencia": "Actividad 107"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Lo que sabes: fracciones algebraicas",
+      "content": "Resuelve $(x^{2}-xy+y)+(x^{2}+xy+y)$.",
+      "options": [
+        "$2 x^{2} + 2 y$",
+        "$2 x^{3} + 2 y$",
+        "$- 2 x^{2} + 2 y$",
+        "$2 x^{2} - 2 y$"
+      ],
+      "correct_option": "$2 x^{2} + 2 y$",
+      "difficulty": 400,
+      "distractores": {
+        "$2 x^{2} - 2 y$": "Cambia el signo de un término",
+        "$2 x^{3} + 2 y$": "Se equivoca en un exponente",
+        "$- 2 x^{2} + 2 y$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P144-A03A",
+        "pagina": 144,
+        "referencia": "Actividad 3.a"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Lo que sabes: fracciones algebraicas",
+      "content": "Resuelve $(x^{2}-xy)(x^{2}+y)$.",
+      "options": [
+        "$x^{4} + x^{3} y + x^{2} y - x y^{2}$",
+        "$x^{5} - x^{3} y + x^{2} y - x y^{2}$",
+        "$x^{4} - x^{3} y + x^{2} y$",
+        "$x^{4} - x^{3} y + x^{2} y - x y^{2}$"
+      ],
+      "correct_option": "$x^{4} - x^{3} y + x^{2} y - x y^{2}$",
+      "difficulty": 450,
+      "distractores": {
+        "$x^{4} + x^{3} y + x^{2} y - x y^{2}$": "Cambia el signo de un término",
+        "$x^{4} - x^{3} y + x^{2} y$": "Omite un término",
+        "$x^{5} - x^{3} y + x^{2} y - x y^{2}$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P144-A03B",
+        "pagina": 144,
+        "referencia": "Actividad 3.b"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Lo que sabes: fracciones algebraicas",
+      "content": "Resuelve $(x+8)(x-3)$.",
+      "options": [
+        "$x^{3} + 5 x - 24$",
+        "$5 x - 24$",
+        "$x^{2} - 5 x - 24$",
+        "$x^{2} + 5 x - 24$"
+      ],
+      "correct_option": "$x^{2} + 5 x - 24$",
+      "difficulty": 400,
+      "distractores": {
+        "$x^{2} - 5 x - 24$": "Cambia el signo de un término",
+        "$5 x - 24$": "Omite un término",
+        "$x^{3} + 5 x - 24$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P144-A03C",
+        "pagina": 144,
+        "referencia": "Actividad 3.c"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Lo que sabes: fracciones algebraicas",
+      "content": "Desarrolla $(a+b)^{2}$.",
+      "options": [
+        "$a^{2} + 2 a b + b^{2}$",
+        "$2 a b + b^{2}$",
+        "$- a^{2} + 2 a b + b^{2}$",
+        "$a^{3} + 2 a b + b^{2}$"
+      ],
+      "correct_option": "$a^{2} + 2 a b + b^{2}$",
+      "difficulty": 400,
+      "distractores": {
+        "$- a^{2} + 2 a b + b^{2}$": "Cambia el signo de un término",
+        "$2 a b + b^{2}$": "Omite un término",
+        "$a^{3} + 2 a b + b^{2}$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P144-A03D",
+        "pagina": 144,
+        "referencia": "Actividad 3.d"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Lo que sabes: fracciones algebraicas",
+      "content": "Factoriza $a^{2}+2ab+b^{2}$.",
+      "options": [
+        "$\\left(a + b\\right)^{2}$",
+        "$\\left(a - b\\right)^{2}$",
+        "$a + b$",
+        "$\\left(a + b\\right)^{3}$"
+      ],
+      "correct_option": "$\\left(a + b\\right)^{2}$",
+      "difficulty": 400,
+      "distractores": {
+        "$\\left(a + b\\right)^{3}$": "Se equivoca en un exponente",
+        "$a + b$": "Olvida el exponente",
+        "$\\left(a - b\\right)^{2}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P144-A04A",
+        "pagina": 144,
+        "referencia": "Actividad 4.a"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Lo que sabes: fracciones algebraicas",
+      "content": "Factoriza $a^{2}-b^{2}$.",
+      "options": [
+        "$a + b$",
+        "$a - b$",
+        "$\\left(a - b\\right) \\left(a + b\\right)$",
+        "$\\left(- a + b\\right) \\left(a - b\\right)$"
+      ],
+      "correct_option": "$\\left(a - b\\right) \\left(a + b\\right)$",
+      "difficulty": 400,
+      "distractores": {
+        "$a + b$": "Deja un factor sin escribir",
+        "$\\left(- a + b\\right) \\left(a - b\\right)$": "Cambia el signo de un término",
+        "$a - b$": "Deja un factor sin escribir"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P144-A04B",
+        "pagina": 144,
+        "referencia": "Actividad 4.b"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "El libro le da dificultad 350; se llevó a 400, el borde de la escala.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Lo que sabes: fracciones algebraicas",
+      "content": "Factoriza $a^{3}+b^{3}$.",
+      "options": [
+        "$\\left(a + b\\right) \\left(a^{2} + b^{2}\\right)$",
+        "$\\left(a + b\\right) \\left(a^{2} + a b + b^{2}\\right)$",
+        "$\\left(a + b\\right) \\left(a^{2} - a b + b^{2}\\right)$",
+        "$a + b$"
+      ],
+      "correct_option": "$\\left(a + b\\right) \\left(a^{2} - a b + b^{2}\\right)$",
+      "difficulty": 400,
+      "distractores": {
+        "$a + b$": "Deja un factor sin escribir",
+        "$\\left(a + b\\right) \\left(a^{2} + a b + b^{2}\\right)$": "Cambia el signo de un término",
+        "$\\left(a + b\\right) \\left(a^{2} + b^{2}\\right)$": "Omite un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P144-A04C",
+        "pagina": 144,
+        "referencia": "Actividad 4.c"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Trabaja con Microsoft Mathematics: fracciones algebraicas complejas",
+      "content": "Simplifica la fracción compleja $[a-2b-4b^{2}/(a+b)]/[a-3b-5b^{2}/(a+b)]$.",
+      "options": [
+        "$\\frac{a - 3 b}{a - 4 b}$",
+        "$\\frac{1}{a - 4 b}$",
+        "$a - 3 b$",
+        "$\\frac{- a - 3 b}{a - 4 b}$"
+      ],
+      "correct_option": "$\\frac{a - 3 b}{a - 4 b}$",
+      "difficulty": 700,
+      "distractores": {
+        "$\\frac{1}{a - 4 b}$": "Deja un factor sin escribir",
+        "$a - 3 b$": "Olvida el denominador",
+        "$\\frac{- a - 3 b}{a - 4 b}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P181-A06",
+        "pagina": 181,
+        "referencia": "Actividad 6"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Trabaja con Microsoft Mathematics: fracciones algebraicas complejas",
+      "content": "Utiliza Microsoft Mathematics para simplificar $[2-1/(2-1/x)]/[2+3/(2-1/x)]$.",
+      "options": [
+        "$3 x - 2$",
+        "$\\frac{3 x - 2}{- 7 x - 2}$",
+        "$\\frac{3 x - 2}{7 x - 2}$",
+        "$\\frac{1}{7 x - 2}$"
+      ],
+      "correct_option": "$\\frac{3 x - 2}{7 x - 2}$",
+      "difficulty": 700,
+      "distractores": {
+        "$\\frac{1}{7 x - 2}$": "Deja un factor sin escribir",
+        "$3 x - 2$": "Olvida el denominador",
+        "$\\frac{3 x - 2}{- 7 x - 2}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P181-A07A",
+        "pagina": 181,
+        "referencia": "Actividad 7.a"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Trabaja con Microsoft Mathematics: fracciones algebraicas complejas",
+      "content": "Utiliza Microsoft Mathematics para simplificar $(2/x+2)/(1-1/x^{2})$.",
+      "options": [
+        "$\\frac{2 x}{- x - 1}$",
+        "$\\frac{2 x}{x + 1}$",
+        "$\\frac{2 x}{x - 1}$",
+        "$2 x$"
+      ],
+      "correct_option": "$\\frac{2 x}{x - 1}$",
+      "difficulty": 650,
+      "distractores": {
+        "$2 x$": "Olvida el denominador",
+        "$\\frac{2 x}{x + 1}$": "Cambia el signo de un término",
+        "$\\frac{2 x}{- x - 1}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P181-A07B",
+        "pagina": 181,
+        "referencia": "Actividad 7.b"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Multiplicación de fracciones algebraicas",
+      "content": "Organiza la multiplicación con $9a^{5}y/(13x)$, $18a^{2}x^{3}/y^{2}$ y $26x^{4}/(a^{3}y^{3})$, identificando producto y factores.",
+      "options": [
+        "$18 a^{2} x^{3}$",
+        "$\\frac{9 a^{2} x^{3}}{y^{2}}$",
+        "$\\frac{18 a^{2} x^{4}}{y^{2}}$",
+        "$\\frac{18 a^{2} x^{3}}{y^{2}}$"
+      ],
+      "correct_option": "$\\frac{18 a^{2} x^{3}}{y^{2}}$",
+      "difficulty": 500,
+      "distractores": {
+        "$\\frac{9 a^{2} x^{3}}{y^{2}}$": "Se equivoca en un coeficiente",
+        "$18 a^{2} x^{3}$": "Olvida el denominador",
+        "$\\frac{18 a^{2} x^{4}}{y^{2}}$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P166-A166",
+        "pagina": 166,
+        "referencia": "Actividad 166"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Multiplicación de fracciones algebraicas",
+      "content": "Organiza la multiplicación con $2c^{3}/(15d^{3})$, $5c^{2}/(7cn^{2})$, $2c^{4}/(7dn^{3})$ y $3d^{2}/n$, identificando producto y factores.",
+      "options": [
+        "$2 c^{4}$",
+        "$\\frac{2 c^{4}}{7 d n^{4}}$",
+        "$\\frac{2 c^{4}}{14 d n^{3}}$",
+        "$\\frac{2 c^{4}}{7 d n^{3}}$"
+      ],
+      "correct_option": "$\\frac{2 c^{4}}{7 d n^{3}}$",
+      "difficulty": 550,
+      "distractores": {
+        "$2 c^{4}$": "Olvida el denominador",
+        "$\\frac{2 c^{4}}{7 d n^{4}}$": "Se equivoca en un exponente",
+        "$\\frac{2 c^{4}}{14 d n^{3}}$": "Se equivoca en un coeficiente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P166-A168",
+        "pagina": 166,
+        "referencia": "Actividad 168"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Multiplicación de fracciones algebraicas",
+      "content": "Organiza la multiplicación con $(x^{2}-4)/(x-3)$, $(x+3)/(x-5)$, $(x^{2}-9)/(x^{2}-4x+4)$ y $(x-2)/(x^{2}-3x-10)$.",
+      "options": [
+        "$\\frac{x + 3}{x + 5}$",
+        "$\\frac{x + 3}{x - 5}$",
+        "$x + 3$",
+        "$\\frac{1}{x - 5}$"
+      ],
+      "correct_option": "$\\frac{x + 3}{x - 5}$",
+      "difficulty": 650,
+      "distractores": {
+        "$\\frac{1}{x - 5}$": "Deja un factor sin escribir",
+        "$x + 3$": "Olvida el denominador",
+        "$\\frac{x + 3}{x + 5}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P166-A169",
+        "pagina": 166,
+        "referencia": "Actividad 169"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Productos de fracciones algebraicas",
+      "content": "Resuelve $3x^{2}y/(5xy) \\cdot  4xy^{4}/(6xy) \\cdot  90x^{2}yz/(8xz^{3})$.",
+      "options": [
+        "$\\frac{9 x^{2} y^{4}}{2 z^{2}}$",
+        "$\\frac{9 x^{2} y^{4}}{2 z^{3}}$",
+        "$9 x^{2} y^{4}$",
+        "$\\frac{18 x^{2} y^{4}}{2 z^{2}}$"
+      ],
+      "correct_option": "$\\frac{9 x^{2} y^{4}}{2 z^{2}}$",
+      "difficulty": 550,
+      "distractores": {
+        "$\\frac{18 x^{2} y^{4}}{2 z^{2}}$": "Se equivoca en un coeficiente",
+        "$9 x^{2} y^{4}$": "Olvida el denominador",
+        "$\\frac{9 x^{2} y^{4}}{2 z^{3}}$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P166-A172",
+        "pagina": 166,
+        "referencia": "Actividad 172"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Productos de fracciones algebraicas",
+      "content": "Resuelve $(x+2)/(x-1) \\cdot  (x^{2}-1)/(x^{2}-4) \\cdot  (x+4)/(x-2)$.",
+      "options": [
+        "$\\left(x + 1\\right) \\left(x + 4\\right)$",
+        "$\\frac{\\left(4 - x\\right) \\left(x + 1\\right)}{\\left(x - 2\\right)^{2}}$",
+        "$\\frac{\\left(x + 1\\right) \\left(x + 4\\right)}{\\left(x - 2\\right)^{2}}$",
+        "$\\frac{x + 1}{\\left(x - 2\\right)^{2}}$"
+      ],
+      "correct_option": "$\\frac{\\left(x + 1\\right) \\left(x + 4\\right)}{\\left(x - 2\\right)^{2}}$",
+      "difficulty": 550,
+      "distractores": {
+        "$\\frac{x + 1}{\\left(x - 2\\right)^{2}}$": "Deja un factor sin escribir",
+        "$\\left(x + 1\\right) \\left(x + 4\\right)$": "Olvida el denominador",
+        "$\\frac{\\left(4 - x\\right) \\left(x + 1\\right)}{\\left(x - 2\\right)^{2}}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P166-A173",
+        "pagina": 166,
+        "referencia": "Actividad 173"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Productos de fracciones algebraicas",
+      "content": "Resuelve $9xy^{2}/(4ab) \\cdot  7a^{2}/(18xy) \\cdot  3b/(42y) \\cdot  2y/(ab)$.",
+      "options": [
+        "$y$",
+        "$\\frac{y}{4 b}$",
+        "$- \\frac{y}{8 b}$",
+        "$\\frac{y}{8 b}$"
+      ],
+      "correct_option": "$\\frac{y}{8 b}$",
+      "difficulty": 550,
+      "distractores": {
+        "$y$": "Olvida el denominador",
+        "$\\frac{y}{4 b}$": "Se equivoca en un coeficiente",
+        "$- \\frac{y}{8 b}$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P166-A174",
+        "pagina": 166,
+        "referencia": "Actividad 174"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Productos de fracciones algebraicas",
+      "content": "Resuelve $(2x^{2}+x)/(6x) \\cdot  8x^{3}/(4x+2) \\cdot  (x-3)/(12x)$.",
+      "options": [
+        "$\\frac{x^{2}}{18}$",
+        "$\\frac{x^{3} \\left(x - 3\\right)}{18}$",
+        "$x^{2} \\left(x - 3\\right)$",
+        "$\\frac{x^{2} \\left(x - 3\\right)}{18}$"
+      ],
+      "correct_option": "$\\frac{x^{2} \\left(x - 3\\right)}{18}$",
+      "difficulty": 550,
+      "distractores": {
+        "$\\frac{x^{2}}{18}$": "Deja un factor sin escribir",
+        "$x^{2} \\left(x - 3\\right)$": "Olvida el denominador",
+        "$\\frac{x^{3} \\left(x - 3\\right)}{18}$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P166-A175",
+        "pagina": 166,
+        "referencia": "Actividad 175"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Productos de fracciones algebraicas",
+      "content": "Resuelve $(2ab+3b^{2})/(10b^{2}+6ab-25b-15a) \\cdot  (2b^{3}-2a^{2}b-5b^{2}+5a^{2})/(2a^{2}b+5ab^{2}+3b^{3})$.",
+      "options": [
+        "$\\frac{- a + b}{3 a + 5 b}$",
+        "$\\frac{- a - b}{3 a + 5 b}$",
+        "$- a + b$",
+        "$\\frac{1}{3 a + 5 b}$"
+      ],
+      "correct_option": "$\\frac{- a + b}{3 a + 5 b}$",
+      "difficulty": 750,
+      "distractores": {
+        "$\\frac{1}{3 a + 5 b}$": "Deja un factor sin escribir",
+        "$- a + b$": "Olvida el denominador",
+        "$\\frac{- a - b}{3 a + 5 b}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P166-A178",
+        "pagina": 166,
+        "referencia": "Actividad 178"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Productos de fracciones algebraicas",
+      "content": "Resuelve $(x^{2}-9)/(x-3)^{2} \\cdot  (x^{2}-7x+12)/(x^{2}+8x+16) \\cdot  (x+4)/(x^{2}+3x)$.",
+      "options": [
+        "$x - 4$",
+        "$\\frac{1}{x \\left(x + 4\\right)}$",
+        "$\\frac{x - 4}{x \\left(x + 4\\right)}$",
+        "$\\frac{x - 4}{x \\left(x - 4\\right)}$"
+      ],
+      "correct_option": "$\\frac{x - 4}{x \\left(x + 4\\right)}$",
+      "difficulty": 650,
+      "distractores": {
+        "$\\frac{1}{x \\left(x + 4\\right)}$": "Deja un factor sin escribir",
+        "$x - 4$": "Olvida el denominador",
+        "$\\frac{x - 4}{x \\left(x - 4\\right)}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P166-A179",
+        "pagina": 166,
+        "referencia": "Actividad 179"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Aplicación: resistencias en paralelo",
+      "content": "Dos resistencias en paralelo tienen valores $R_{1}=x^{2}-xy$ y $R_{2}=xy$. Calcula la resistencia equivalente usando 1/Rₑ=1/R₁+1/R₂.",
+      "options": [
+        "$y \\left(- x - y\\right)$",
+        "$y \\left(x - y\\right)$",
+        "$y$",
+        "$x - y$"
+      ],
+      "correct_option": "$y \\left(x - y\\right)$",
+      "difficulty": 600,
+      "distractores": {
+        "$y$": "Deja un factor sin escribir",
+        "$y \\left(- x - y\\right)$": "Cambia el signo de un término",
+        "$x - y$": "Deja un factor sin escribir"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P163-EJ01",
+        "pagina": 163,
+        "referencia": "Ejemplo resuelto 2"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Cálculo de expresiones racionales",
+      "content": "Si $A=1/(x^{2}-1)$, $B=3/(2x-2)$ y $C=3/(3x+3)$, calcula $A+B-C$.",
+      "options": [
+        "$\\frac{x + 7}{2 \\left(x + 1\\right) \\left(x - 1\\right)}$",
+        "$\\frac{1}{2 \\left(x + 1\\right) \\left(x - 1\\right)}$",
+        "$x + 7$",
+        "$\\frac{7 - x}{2 \\left(x + 1\\right) \\left(x - 1\\right)}$"
+      ],
+      "correct_option": "$\\frac{x + 7}{2 \\left(x + 1\\right) \\left(x - 1\\right)}$",
+      "difficulty": 550,
+      "distractores": {
+        "$\\frac{1}{2 \\left(x + 1\\right) \\left(x - 1\\right)}$": "Deja un factor sin escribir",
+        "$x + 7$": "Olvida el denominador",
+        "$\\frac{7 - x}{2 \\left(x + 1\\right) \\left(x - 1\\right)}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P163-A158",
+        "pagina": 163,
+        "referencia": "Actividad 158"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Cálculo de expresiones racionales",
+      "content": "Si $A=1/(x^{2}-1)$, $B=3/(2x-2)$ y $C=3/(3x+3)$, calcula $A-B+C$.",
+      "options": [
+        "$\\frac{- x - 3}{2 \\left(x + 1\\right) \\left(x + 1\\right)}$",
+        "$- x - 3$",
+        "$\\frac{- x - 3}{2 \\left(x + 1\\right) \\left(x - 1\\right)}$",
+        "$\\frac{- x - 3}{2 \\left(x + 1\\right)}$"
+      ],
+      "correct_option": "$\\frac{- x - 3}{2 \\left(x + 1\\right) \\left(x - 1\\right)}$",
+      "difficulty": 550,
+      "distractores": {
+        "$\\frac{- x - 3}{2 \\left(x + 1\\right)}$": "Deja un factor sin escribir",
+        "$- x - 3$": "Olvida el denominador",
+        "$\\frac{- x - 3}{2 \\left(x + 1\\right) \\left(x + 1\\right)}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P163-A159",
+        "pagina": 163,
+        "referencia": "Actividad 159"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones con fracciones algebraicas",
+      "content": "Resuelve $(b^{2}+6b-7)/(b-5) - (b^{2}-5b)/(b-5) + (b+8)/(5-b)$.",
+      "options": [
+        "$\\frac{5}{b - 5}$",
+        "$\\frac{10 \\left(2 b - 3\\right)}{b - 5}$",
+        "$5 \\left(2 b - 3\\right)$",
+        "$\\frac{5 \\left(2 b - 3\\right)}{b - 5}$"
+      ],
+      "correct_option": "$\\frac{5 \\left(2 b - 3\\right)}{b - 5}$",
+      "difficulty": 550,
+      "distractores": {
+        "$\\frac{10 \\left(2 b - 3\\right)}{b - 5}$": "Se equivoca en un coeficiente",
+        "$\\frac{5}{b - 5}$": "Deja un factor sin escribir",
+        "$5 \\left(2 b - 3\\right)$": "Olvida el denominador"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P163-A161",
+        "pagina": 163,
+        "referencia": "Actividad 161"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones con fracciones algebraicas",
+      "content": "Resuelve $1/(ax) - 1/(a^{2}+ax) + 1/(a+x) - 2/(a^{2}-x^{2})$.",
+      "options": [
+        "$\\frac{- a x - a + x^{2} + 3 x}{x \\left(a + x\\right)}$",
+        "$- a x - a + x^{2} + 3 x$",
+        "$\\frac{- a x - a + x^{2} + 3 x}{x \\left(- a + x\\right) \\left(a - x\\right)}$",
+        "$\\frac{- a x - a + x^{2} + 3 x}{x \\left(- a + x\\right) \\left(a + x\\right)}$"
+      ],
+      "correct_option": "$\\frac{- a x - a + x^{2} + 3 x}{x \\left(- a + x\\right) \\left(a + x\\right)}$",
+      "difficulty": 700,
+      "distractores": {
+        "$\\frac{- a x - a + x^{2} + 3 x}{x \\left(a + x\\right)}$": "Deja un factor sin escribir",
+        "$- a x - a + x^{2} + 3 x$": "Olvida el denominador",
+        "$\\frac{- a x - a + x^{2} + 3 x}{x \\left(- a + x\\right) \\left(a - x\\right)}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P163-A163",
+        "pagina": 163,
+        "referencia": "Actividad 163"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Uso de signos de agrupación",
+      "content": "Introduce signos de agrupación en $x-2-4/(x+1)\\cdot x+4x/3$ para obtener $(7x^{3}-7x^{2}-42x)/(3x+3)$.",
+      "options": [
+        "$7 x^{3} - 7 x^{2} - 42 x$",
+        "$\\frac{7 x^{3} - 7 x^{2} - 42 x}{3 x + 3}$",
+        "$\\frac{7 x^{3} - 7 x^{2} - 42 x}{3 - 3 x}$",
+        "$\\frac{1}{3 x + 3}$"
+      ],
+      "correct_option": "$\\frac{7 x^{3} - 7 x^{2} - 42 x}{3 x + 3}$",
+      "difficulty": 600,
+      "distractores": {
+        "$\\frac{1}{3 x + 3}$": "Deja un factor sin escribir",
+        "$7 x^{3} - 7 x^{2} - 42 x$": "Olvida el denominador",
+        "$\\frac{7 x^{3} - 7 x^{2} - 42 x}{3 - 3 x}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P172-A205",
+        "pagina": 172,
+        "referencia": "Actividad 205"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Uso de signos de agrupación",
+      "content": "Introduce signos de agrupación en $(a^{2}+3a)/(1-a^{2}) \\div  (1-a)/(a+1) + a/(a-1)$ para obtener $(a^{2}+3a)/(1-3a)$.",
+      "options": [
+        "$\\frac{a^{2} + 3 a}{3 a + 1}$",
+        "$\\frac{1}{1 - 3 a}$",
+        "$\\frac{a^{2} + 3 a}{1 - 3 a}$",
+        "$a^{2} + 3 a$"
+      ],
+      "correct_option": "$\\frac{a^{2} + 3 a}{1 - 3 a}$",
+      "difficulty": 650,
+      "distractores": {
+        "$\\frac{1}{1 - 3 a}$": "Deja un factor sin escribir",
+        "$a^{2} + 3 a$": "Olvida el denominador",
+        "$\\frac{a^{2} + 3 a}{3 a + 1}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P172-A206",
+        "pagina": 172,
+        "referencia": "Actividad 206"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones combinadas",
+      "content": "Resuelve $[3ab/(5c^{5}) \\cdot  6b/(4a^{2}c)] \\div  [4a^{5}/b^{3}]$.",
+      "options": [
+        "$\\frac{9 b^{5}}{40 a^{6} c^{6}}$",
+        "$\\frac{9 b^{6}}{40 a^{6} c^{6}}$",
+        "$\\frac{18 b^{5}}{40 a^{6} c^{6}}$",
+        "$9 b^{5}$"
+      ],
+      "correct_option": "$\\frac{9 b^{5}}{40 a^{6} c^{6}}$",
+      "difficulty": 600,
+      "distractores": {
+        "$\\frac{18 b^{5}}{40 a^{6} c^{6}}$": "Se equivoca en un coeficiente",
+        "$9 b^{5}$": "Olvida el denominador",
+        "$\\frac{9 b^{6}}{40 a^{6} c^{6}}$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P172-A208",
+        "pagina": 172,
+        "referencia": "Actividad 208"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones combinadas",
+      "content": "Resuelve $4x/(x+1) \\div  [3x^{4}/(x^{2}-1)] \\cdot  (x^{2}+2x)/(8x)$.",
+      "options": [
+        "$\\frac{\\left(x + 2\\right) \\left(x - 1\\right)}{6 x^{3}}$",
+        "$\\frac{x + 2}{6 x^{3}}$",
+        "$\\left(x + 2\\right) \\left(x - 1\\right)$",
+        "$\\frac{\\left(x - 2\\right) \\left(x - 1\\right)}{6 x^{3}}$"
+      ],
+      "correct_option": "$\\frac{\\left(x + 2\\right) \\left(x - 1\\right)}{6 x^{3}}$",
+      "difficulty": 600,
+      "distractores": {
+        "$\\frac{x + 2}{6 x^{3}}$": "Deja un factor sin escribir",
+        "$\\left(x + 2\\right) \\left(x - 1\\right)$": "Olvida el denominador",
+        "$\\frac{\\left(x - 2\\right) \\left(x - 1\\right)}{6 x^{3}}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P172-A209",
+        "pagina": 172,
+        "referencia": "Actividad 209"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones combinadas",
+      "content": "Resuelve $(x^{2}-x-6)/(4x+8) \\cdot  [5/(x^{2}-5x+6) \\div  3/(x^{2}-4x+4)]$.",
+      "options": [
+        "$\\frac{5 \\left(x + 2\\right)}{12}$",
+        "$\\frac{5 \\left(- x - 2\\right)}{12}$",
+        "$\\frac{5 \\left(x - 2\\right)}{12}$",
+        "$5 \\left(x - 2\\right)$"
+      ],
+      "correct_option": "$\\frac{5 \\left(x - 2\\right)}{12}$",
+      "difficulty": 650,
+      "distractores": {
+        "$5 \\left(x - 2\\right)$": "Olvida el denominador",
+        "$\\frac{5 \\left(x + 2\\right)}{12}$": "Cambia el signo de un término",
+        "$\\frac{5 \\left(- x - 2\\right)}{12}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P172-A211",
+        "pagina": 172,
+        "referencia": "Actividad 211"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones combinadas",
+      "content": "Resuelve $(n+m)/(n^{2}+2mn+m^{2}) + (n+m)/(n-m) \\cdot  (n-m)/(n+m)$.",
+      "options": [
+        "$\\frac{m + n + 1}{m + n}$",
+        "$m + n + 1$",
+        "$\\frac{1}{m + n}$",
+        "$\\frac{- m + n + 1}{m + n}$"
+      ],
+      "correct_option": "$\\frac{m + n + 1}{m + n}$",
+      "difficulty": 550,
+      "distractores": {
+        "$\\frac{1}{m + n}$": "Deja un factor sin escribir",
+        "$m + n + 1$": "Olvida el denominador",
+        "$\\frac{- m + n + 1}{m + n}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P172-A212",
+        "pagina": 172,
+        "referencia": "Actividad 212"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones combinadas",
+      "content": "Resuelve $(a-6-10/(a+3)) \\div  (a+2-2/(a+3))$.",
+      "options": [
+        "$a - 7$",
+        "$\\frac{a - 7}{a + 1}$",
+        "$\\frac{a - 7}{1 - a}$",
+        "$\\frac{1}{a + 1}$"
+      ],
+      "correct_option": "$\\frac{a - 7}{a + 1}$",
+      "difficulty": 600,
+      "distractores": {
+        "$\\frac{1}{a + 1}$": "Deja un factor sin escribir",
+        "$a - 7$": "Olvida el denominador",
+        "$\\frac{a - 7}{1 - a}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P172-A213",
+        "pagina": 172,
+        "referencia": "Actividad 213"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Problemas para repasar: pintura de un edificio",
+      "content": "Si el segundo grupo debe pintar la superficie total N menos $1.000 m^{2}$ que corresponden al primero, ¿qué parte del trabajo total realiza?",
+      "options": [
+        "$\\frac{total + 1000}{total}$",
+        "$\\frac{total - 1000}{total}$",
+        "$total - 1000$",
+        "$\\frac{1}{total}$"
+      ],
+      "correct_option": "$\\frac{total - 1000}{total}$",
+      "difficulty": 500,
+      "distractores": {
+        "$\\frac{1}{total}$": "Deja un factor sin escribir",
+        "$total - 1000$": "Olvida el denominador",
+        "$\\frac{total + 1000}{total}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P179-A277",
+        "pagina": 179,
+        "referencia": "Actividad 277"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Problemas para repasar: áreas proporcionales",
+      "content": "En el rectángulo de cuatro partes, $A=(2x^{2}+2x)/(2x^{2})$, $B=(x^{2}-2x-3)/(x^{2}-3x)$ y $C=(x+2)/(x^{2}-4)$. Determina el área de la cuarta región mediante $AC/B$.",
+      "options": [
+        "$\\frac{1}{- x - 2}$",
+        "$\\frac{1}{x + 2}$",
+        "$- \\frac{1}{x - 2}$",
+        "$\\frac{1}{x - 2}$"
+      ],
+      "correct_option": "$\\frac{1}{x - 2}$",
+      "difficulty": 650,
+      "distractores": {
+        "$\\frac{1}{x + 2}$": "Cambia el signo de un término",
+        "$\\frac{1}{- x - 2}$": "Cambia el signo de un término",
+        "$- \\frac{1}{x - 2}$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P179-A280",
+        "pagina": 179,
+        "referencia": "Actividad 280"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones con distinto denominador",
+      "content": "Resuelve $5n/(4m) + 3/(2m^{2})$.",
+      "options": [
+        "$\\frac{5 m n - 6}{4 m^{2}}$",
+        "$5 m n + 6$",
+        "$\\frac{5 m n + 6}{4 m^{2}}$",
+        "$\\frac{1}{4 m^{2}}$"
+      ],
+      "correct_option": "$\\frac{5 m n + 6}{4 m^{2}}$",
+      "difficulty": 450,
+      "distractores": {
+        "$\\frac{1}{4 m^{2}}$": "Deja un factor sin escribir",
+        "$5 m n + 6$": "Olvida el denominador",
+        "$\\frac{5 m n - 6}{4 m^{2}}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P161-A137",
+        "pagina": 161,
+        "referencia": "Actividad 137"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones con distinto denominador",
+      "content": "Resuelve $(x+y)/(2x^{2}) + (5-x)/(6x) + (y-7)/(20x^{3})$.",
+      "options": [
+        "$\\frac{1}{60 x^{3}}$",
+        "$\\frac{- 10 x^{3} + 80 x^{2} + 30 x y + 3 y - 21}{60 x^{3}}$",
+        "$- 10 x^{3} + 80 x^{2} + 30 x y + 3 y - 21$",
+        "$\\frac{- 10 x^{3} - 80 x^{2} + 30 x y + 3 y - 21}{60 x^{3}}$"
+      ],
+      "correct_option": "$\\frac{- 10 x^{3} + 80 x^{2} + 30 x y + 3 y - 21}{60 x^{3}}$",
+      "difficulty": 600,
+      "distractores": {
+        "$\\frac{1}{60 x^{3}}$": "Deja un factor sin escribir",
+        "$- 10 x^{3} + 80 x^{2} + 30 x y + 3 y - 21$": "Olvida el denominador",
+        "$\\frac{- 10 x^{3} - 80 x^{2} + 30 x y + 3 y - 21}{60 x^{3}}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P161-A138",
+        "pagina": 161,
+        "referencia": "Actividad 138"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones con distinto denominador",
+      "content": "Resuelve $(n+m)/(n^{2}-nm) + (n+m)/(nm+m^{2})$.",
+      "options": [
+        "$\\frac{m^{2} + n^{2}}{m n \\left(- m + n\\right)}$",
+        "$\\frac{1}{m n \\left(- m + n\\right)}$",
+        "$\\frac{- m^{2} + n^{2}}{m n \\left(- m + n\\right)}$",
+        "$m^{2} + n^{2}$"
+      ],
+      "correct_option": "$\\frac{m^{2} + n^{2}}{m n \\left(- m + n\\right)}$",
+      "difficulty": 600,
+      "distractores": {
+        "$\\frac{1}{m n \\left(- m + n\\right)}$": "Deja un factor sin escribir",
+        "$m^{2} + n^{2}$": "Olvida el denominador",
+        "$\\frac{- m^{2} + n^{2}}{m n \\left(- m + n\\right)}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P161-A139",
+        "pagina": 161,
+        "referencia": "Actividad 139"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones con distinto denominador",
+      "content": "Resuelve $1/(a+a^{2}) + 3/(a-a^{2}) + (8+a)/(1-a^{2})$.",
+      "options": [
+        "$- a^{2} - 10 a - 4$",
+        "$\\frac{- a^{2} - 10 a - 4}{a \\left(a - 1\\right) \\left(a - 1\\right)}$",
+        "$\\frac{- a^{2} - 10 a - 4}{a \\left(a + 1\\right) \\left(a - 1\\right)}$",
+        "$\\frac{- a^{2} - 10 a - 4}{a \\left(a + 1\\right)}$"
+      ],
+      "correct_option": "$\\frac{- a^{2} - 10 a - 4}{a \\left(a + 1\\right) \\left(a - 1\\right)}$",
+      "difficulty": 650,
+      "distractores": {
+        "$\\frac{- a^{2} - 10 a - 4}{a \\left(a + 1\\right)}$": "Deja un factor sin escribir",
+        "$- a^{2} - 10 a - 4$": "Olvida el denominador",
+        "$\\frac{- a^{2} - 10 a - 4}{a \\left(a - 1\\right) \\left(a - 1\\right)}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P161-A140",
+        "pagina": 161,
+        "referencia": "Actividad 140"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones con distinto denominador",
+      "content": "Resuelve $2/(m-5) + (1-m)/(m^{2}-1) + (12-m^{2})/(m^{3}-5m^{2}-m+5)$.",
+      "options": [
+        "$\\frac{6 m + 5}{\\left(m + 1\\right) \\left(m - 1\\right) \\left(m - 5\\right)}$",
+        "$\\frac{6 m + 5}{\\left(m + 1\\right) \\left(m + 1\\right) \\left(m - 5\\right)}$",
+        "$6 m + 5$",
+        "$\\frac{1}{\\left(m + 1\\right) \\left(m - 1\\right) \\left(m - 5\\right)}$"
+      ],
+      "correct_option": "$\\frac{6 m + 5}{\\left(m + 1\\right) \\left(m - 1\\right) \\left(m - 5\\right)}$",
+      "difficulty": 700,
+      "distractores": {
+        "$\\frac{1}{\\left(m + 1\\right) \\left(m - 1\\right) \\left(m - 5\\right)}$": "Deja un factor sin escribir",
+        "$6 m + 5$": "Olvida el denominador",
+        "$\\frac{6 m + 5}{\\left(m + 1\\right) \\left(m + 1\\right) \\left(m - 5\\right)}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P161-A141",
+        "pagina": 161,
+        "referencia": "Actividad 141"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Operaciones con distinto denominador",
+      "content": "Resuelve $2x/(x^{2}+3x+2) + (x+4)/(x^{2}-4) + (2x-3)/(x^{2}-x-2)$.",
+      "options": [
+        "$\\frac{5 x^{2} - 2 x - 2}{\\left(x + 1\\right) \\left(x + 2\\right) \\left(x - 2\\right)}$",
+        "$\\frac{5 x^{2} + 2 x - 2}{\\left(x + 1\\right) \\left(x + 2\\right) \\left(x - 2\\right)}$",
+        "$5 x^{2} + 2 x - 2$",
+        "$\\frac{5 x^{2} + 2 x - 2}{\\left(x + 1\\right) \\left(x - 2\\right)}$"
+      ],
+      "correct_option": "$\\frac{5 x^{2} + 2 x - 2}{\\left(x + 1\\right) \\left(x + 2\\right) \\left(x - 2\\right)}$",
+      "difficulty": 700,
+      "distractores": {
+        "$\\frac{5 x^{2} + 2 x - 2}{\\left(x + 1\\right) \\left(x - 2\\right)}$": "Deja un factor sin escribir",
+        "$5 x^{2} + 2 x - 2$": "Olvida el denominador",
+        "$\\frac{5 x^{2} - 2 x - 2}{\\left(x + 1\\right) \\left(x + 2\\right) \\left(x - 2\\right)}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P161-A142",
+        "pagina": 161,
+        "referencia": "Actividad 142"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Verificación y corrección de operaciones",
+      "content": "Indica si $(x-1)/(x^{2}+x) - 1/(2x+2) - 1/(2x-2) = (1+2x)/[x(1-x^{2})]$.",
+      "options": [
+        "$1 - 2 x$",
+        "$\\frac{- 2 x - 1}{x \\left(x + 1\\right) \\left(x - 1\\right)}$",
+        "$\\frac{1 - 2 x}{x \\left(x + 1\\right) \\left(x - 1\\right)}$",
+        "$\\frac{1 - 2 x}{x \\left(x + 1\\right)}$"
+      ],
+      "correct_option": "$\\frac{1 - 2 x}{x \\left(x + 1\\right) \\left(x - 1\\right)}$",
+      "difficulty": 650,
+      "distractores": {
+        "$\\frac{1 - 2 x}{x \\left(x + 1\\right)}$": "Deja un factor sin escribir",
+        "$1 - 2 x$": "Olvida el denominador",
+        "$\\frac{- 2 x - 1}{x \\left(x + 1\\right) \\left(x - 1\\right)}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P161-A143",
+        "pagina": 161,
+        "referencia": "Actividad 143"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Verificación y corrección de operaciones",
+      "content": "Indica si $x/(x^{2}-y^{2}) - y/(x^{2}+xy) = y^{2}/[x(x^{2}-y^{2})]$.",
+      "options": [
+        "$\\frac{1}{x \\left(x - y\\right) \\left(x + y\\right)}$",
+        "$\\frac{x^{2} - x y + y^{2}}{x \\left(- x - y\\right) \\left(x + y\\right)}$",
+        "$\\frac{x^{2} - x y + y^{2}}{x \\left(x - y\\right) \\left(x + y\\right)}$",
+        "$x^{2} - x y + y^{2}$"
+      ],
+      "correct_option": "$\\frac{x^{2} - x y + y^{2}}{x \\left(x - y\\right) \\left(x + y\\right)}$",
+      "difficulty": 650,
+      "distractores": {
+        "$\\frac{1}{x \\left(x - y\\right) \\left(x + y\\right)}$": "Deja un factor sin escribir",
+        "$x^{2} - x y + y^{2}$": "Olvida el denominador",
+        "$\\frac{x^{2} - x y + y^{2}}{x \\left(- x - y\\right) \\left(x + y\\right)}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P161-A144",
+        "pagina": 161,
+        "referencia": "Actividad 144"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Verificación y corrección de operaciones",
+      "content": "Indica si $a/(a^{2}-ab) - 1/a - 1/(b-a) = 2/(b-a)$.",
+      "options": [
+        "$a + b$",
+        "$\\frac{a + b}{a \\left(a - b\\right)}$",
+        "$\\frac{1}{a \\left(a - b\\right)}$",
+        "$\\frac{a - b}{a \\left(a - b\\right)}$"
+      ],
+      "correct_option": "$\\frac{a + b}{a \\left(a - b\\right)}$",
+      "difficulty": 600,
+      "distractores": {
+        "$\\frac{1}{a \\left(a - b\\right)}$": "Deja un factor sin escribir",
+        "$a + b$": "Olvida el denominador",
+        "$\\frac{a - b}{a \\left(a - b\\right)}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P161-A145",
+        "pagina": 161,
+        "referencia": "Actividad 145"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Verificación y corrección de operaciones",
+      "content": "Indica si $(2x-1)/(x^{2}+5x-6) - (3+x)/(x^{2}+2x-3) = (x-1)/[(x+5)(x-2)]$.",
+      "options": [
+        "$\\frac{x - 7}{\\left(x + 6\\right) \\left(x - 1\\right)}$",
+        "$x - 7$",
+        "$\\frac{x + 7}{\\left(x + 6\\right) \\left(x - 1\\right)}$",
+        "$\\frac{x - 7}{x - 1}$"
+      ],
+      "correct_option": "$\\frac{x - 7}{\\left(x + 6\\right) \\left(x - 1\\right)}$",
+      "difficulty": 650,
+      "distractores": {
+        "$\\frac{x - 7}{x - 1}$": "Deja un factor sin escribir",
+        "$x - 7$": "Olvida el denominador",
+        "$\\frac{x + 7}{\\left(x + 6\\right) \\left(x - 1\\right)}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P161-A146",
+        "pagina": 161,
+        "referencia": "Actividad 146"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Verificación y corrección de operaciones",
+      "content": "Indica si $1/(n-3m) - (n^{2}+9m^{2})/(n^{3}-27m^{3}) - n/(n^{2}+3mn+9m^{2}) = n/m$.",
+      "options": [
+        "$\\frac{- n \\left(6 m - n\\right)}{3 m - n}$",
+        "$\\frac{- n \\left(6 m - n\\right)}{\\left(3 m - n\\right) \\left(9 m^{2} + 3 m n + n^{2}\\right)}$",
+        "$\\frac{- n \\left(6 m - n\\right)}{\\left(3 m - n\\right) \\left(- 9 m^{2} + 3 m n + n^{2}\\right)}$",
+        "$- n \\left(6 m - n\\right)$"
+      ],
+      "correct_option": "$\\frac{- n \\left(6 m - n\\right)}{\\left(3 m - n\\right) \\left(9 m^{2} + 3 m n + n^{2}\\right)}$",
+      "difficulty": 750,
+      "distractores": {
+        "$\\frac{- n \\left(6 m - n\\right)}{3 m - n}$": "Deja un factor sin escribir",
+        "$- n \\left(6 m - n\\right)$": "Olvida el denominador",
+        "$\\frac{- n \\left(6 m - n\\right)}{\\left(3 m - n\\right) \\left(- 9 m^{2} + 3 m n + n^{2}\\right)}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P161-A147",
+        "pagina": 161,
+        "referencia": "Actividad 147"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Planteamiento de expresiones algebraicas",
+      "content": "Si $(xy-2)/(5x^{2}y)$ es la diferencia y $(4x-1)/(15x^{2}y^{2})$ es el minuendo, determina el sustraendo.",
+      "options": [
+        "$- 3 x y^{2} + 4 x + 6 y - 1$",
+        "$\\frac{- 3 x y^{2} + 4 x - 6 y - 1}{15 x^{2} y^{2}}$",
+        "$\\frac{- 3 x y^{2} + 4 x + 6 y - 1}{15 x^{2} y^{2}}$",
+        "$\\frac{1}{15 x^{2} y^{2}}$"
+      ],
+      "correct_option": "$\\frac{- 3 x y^{2} + 4 x + 6 y - 1}{15 x^{2} y^{2}}$",
+      "difficulty": 650,
+      "distractores": {
+        "$\\frac{1}{15 x^{2} y^{2}}$": "Deja un factor sin escribir",
+        "$- 3 x y^{2} + 4 x + 6 y - 1$": "Olvida el denominador",
+        "$\\frac{- 3 x y^{2} + 4 x - 6 y - 1}{15 x^{2} y^{2}}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P161-A149",
+        "pagina": 161,
+        "referencia": "Actividad 149"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Planteamiento de expresiones algebraicas",
+      "content": "¿Qué fracción algebraica sumada con $2x/(x+3)$ da como resultado $(x-2)/(x-3)$?",
+      "options": [
+        "$\\frac{6 - x}{\\left(x + 3\\right) \\left(x - 3\\right)}$",
+        "$\\left(6 - x\\right) \\left(x - 1\\right)$",
+        "$\\frac{\\left(6 - x\\right) \\left(x - 1\\right)}{\\left(x + 3\\right) \\left(x - 3\\right)}$",
+        "$\\frac{\\left(6 - x\\right) \\left(x - 1\\right)}{\\left(3 - x\\right) \\left(x - 3\\right)}$"
+      ],
+      "correct_option": "$\\frac{\\left(6 - x\\right) \\left(x - 1\\right)}{\\left(x + 3\\right) \\left(x - 3\\right)}$",
+      "difficulty": 600,
+      "distractores": {
+        "$\\frac{6 - x}{\\left(x + 3\\right) \\left(x - 3\\right)}$": "Deja un factor sin escribir",
+        "$\\left(6 - x\\right) \\left(x - 1\\right)$": "Olvida el denominador",
+        "$\\frac{\\left(6 - x\\right) \\left(x - 1\\right)}{\\left(3 - x\\right) \\left(x - 3\\right)}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P161-A150",
+        "pagina": 161,
+        "referencia": "Actividad 150"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Planteamiento de expresiones algebraicas",
+      "content": "¿Qué expresión se debe restar de $(3m+2n)/(2m-n)$ para que la diferencia sea $(2m+3n)/(4m^{2}+2mn+n^{2})$?",
+      "options": [
+        "$\\frac{12 m^{3} + 14 m^{2} n - 4 m^{2} + 7 m n^{2} - 4 m n + 2 n^{3} + 3 n^{2}}{\\left(2 m - n\\right) \\left(4 m^{2} - 2 m n + n^{2}\\right)}$",
+        "$12 m^{3} + 14 m^{2} n - 4 m^{2} + 7 m n^{2} - 4 m n + 2 n^{3} + 3 n^{2}$",
+        "$\\frac{12 m^{3} + 14 m^{2} n - 4 m^{2} + 7 m n^{2} - 4 m n + 2 n^{3} + 3 n^{2}}{2 m - n}$",
+        "$\\frac{12 m^{3} + 14 m^{2} n - 4 m^{2} + 7 m n^{2} - 4 m n + 2 n^{3} + 3 n^{2}}{\\left(2 m - n\\right) \\left(4 m^{2} + 2 m n + n^{2}\\right)}$"
+      ],
+      "correct_option": "$\\frac{12 m^{3} + 14 m^{2} n - 4 m^{2} + 7 m n^{2} - 4 m n + 2 n^{3} + 3 n^{2}}{\\left(2 m - n\\right) \\left(4 m^{2} + 2 m n + n^{2}\\right)}$",
+      "difficulty": 700,
+      "distractores": {
+        "$\\frac{12 m^{3} + 14 m^{2} n - 4 m^{2} + 7 m n^{2} - 4 m n + 2 n^{3} + 3 n^{2}}{2 m - n}$": "Deja un factor sin escribir",
+        "$12 m^{3} + 14 m^{2} n - 4 m^{2} + 7 m n^{2} - 4 m n + 2 n^{3} + 3 n^{2}$": "Olvida el denominador",
+        "$\\frac{12 m^{3} + 14 m^{2} n - 4 m^{2} + 7 m n^{2} - 4 m n + 2 n^{3} + 3 n^{2}}{\\left(2 m - n\\right) \\left(4 m^{2} - 2 m n + n^{2}\\right)}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P161-A151",
+        "pagina": 161,
+        "referencia": "Actividad 151"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Aplicación de fracciones algebraicas",
+      "content": "Un terreno rectangular tiene largo b m y área a $m^{2}$. Compara el ancho si se aumenta el área en $1 m^{2}$ sin cambiar el largo, con el ancho si se aumenta el largo en $1$ m sin cambiar el área.",
+      "options": [
+        "$\\frac{a + b + 1}{b \\left(b + 1\\right)}$",
+        "$\\frac{- a + b + 1}{b \\left(b + 1\\right)}$",
+        "$\\frac{1}{b \\left(b + 1\\right)}$",
+        "$a + b + 1$"
+      ],
+      "correct_option": "$\\frac{a + b + 1}{b \\left(b + 1\\right)}$",
+      "difficulty": 600,
+      "distractores": {
+        "$\\frac{1}{b \\left(b + 1\\right)}$": "Deja un factor sin escribir",
+        "$a + b + 1$": "Olvida el denominador",
+        "$\\frac{- a + b + 1}{b \\left(b + 1\\right)}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P161-A157",
+        "pagina": 161,
+        "referencia": "Actividad 157"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Suma y resta con igual denominador",
+      "content": "Resuelve $2x^{2}y/(x+y) + 5x^{3}y/(x+y)$.",
+      "options": [
+        "$\\frac{x^{2} y}{x + y}$",
+        "$\\frac{x^{2} y \\left(5 x + 2\\right)}{x + y}$",
+        "$x^{2} y \\left(5 x + 2\\right)$",
+        "$\\frac{x^{3} y \\left(5 x + 2\\right)}{x + y}$"
+      ],
+      "correct_option": "$\\frac{x^{2} y \\left(5 x + 2\\right)}{x + y}$",
+      "difficulty": 450,
+      "distractores": {
+        "$\\frac{x^{2} y}{x + y}$": "Deja un factor sin escribir",
+        "$x^{2} y \\left(5 x + 2\\right)$": "Olvida el denominador",
+        "$\\frac{x^{3} y \\left(5 x + 2\\right)}{x + y}$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P158-A111",
+        "pagina": 158,
+        "referencia": "Actividad 111"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Suma y resta con igual denominador",
+      "content": "Resuelve $12a^{4}b^{3}c/(15abc^{2}) - 7a^{4}b^{3}c/(15abc^{2}) - 30a^{4}b^{3}c/(15abc^{2})$.",
+      "options": [
+        "$- \\frac{10 a^{3} b^{2}}{3 c}$",
+        "$- 5 a^{3} b^{2}$",
+        "$- \\frac{5 a^{3} b^{2}}{3 c}$",
+        "$- \\frac{5 a^{3} b^{3}}{3 c}$"
+      ],
+      "correct_option": "$- \\frac{5 a^{3} b^{2}}{3 c}$",
+      "difficulty": 500,
+      "distractores": {
+        "$- \\frac{10 a^{3} b^{2}}{3 c}$": "Se equivoca en un coeficiente",
+        "$- 5 a^{3} b^{2}$": "Olvida el denominador",
+        "$- \\frac{5 a^{3} b^{3}}{3 c}$": "Se equivoca en un exponente"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P158-A112",
+        "pagina": 158,
+        "referencia": "Actividad 112"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Suma y resta con igual denominador",
+      "content": "Resuelve $m^{2}/(m-n) - n^{2}/(m-n)$.",
+      "options": [
+        "$m + n$",
+        "$- m + n$",
+        "$- (m + n)$",
+        "$m - n$"
+      ],
+      "correct_option": "$m + n$",
+      "difficulty": 450,
+      "distractores": {
+        "$m - n$": "Cambia el signo de un término",
+        "$- m + n$": "Cambia el signo de un término",
+        "$- (m + n)$": "Cambia el signo del resultado"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P158-A113",
+        "pagina": 158,
+        "referencia": "Actividad 113"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Suma y resta con igual denominador",
+      "content": "Resuelve $(5x^{2}+10x)/(x^{2}+3x-10) - (x+2)/(x^{2}+3x-10)$.",
+      "options": [
+        "$\\frac{\\left(x + 2\\right) \\left(5 x + 1\\right)}{\\left(x + 5\\right) \\left(x - 2\\right)}$",
+        "$\\frac{\\left(x + 2\\right) \\left(5 x - 1\\right)}{\\left(x + 5\\right) \\left(x - 2\\right)}$",
+        "$\\frac{\\left(x + 2\\right) \\left(5 x - 1\\right)}{x - 2}$",
+        "$\\left(x + 2\\right) \\left(5 x - 1\\right)$"
+      ],
+      "correct_option": "$\\frac{\\left(x + 2\\right) \\left(5 x - 1\\right)}{\\left(x + 5\\right) \\left(x - 2\\right)}$",
+      "difficulty": 550,
+      "distractores": {
+        "$\\frac{\\left(x + 2\\right) \\left(5 x - 1\\right)}{x - 2}$": "Deja un factor sin escribir",
+        "$\\left(x + 2\\right) \\left(5 x - 1\\right)$": "Olvida el denominador",
+        "$\\frac{\\left(x + 2\\right) \\left(5 x + 1\\right)}{\\left(x + 5\\right) \\left(x - 2\\right)}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P158-A114",
+        "pagina": 158,
+        "referencia": "Actividad 114"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Suma y resta con igual denominador",
+      "content": "Resuelve $(4x+1)/(x-1) + (3x-6)/(x-1)$.",
+      "options": [
+        "$\\frac{1}{x - 1}$",
+        "$\\frac{7 x - 5}{x - 1}$",
+        "$\\frac{7 x + 5}{x - 1}$",
+        "$7 x - 5$"
+      ],
+      "correct_option": "$\\frac{7 x - 5}{x - 1}$",
+      "difficulty": 400,
+      "distractores": {
+        "$\\frac{1}{x - 1}$": "Deja un factor sin escribir",
+        "$7 x - 5$": "Olvida el denominador",
+        "$\\frac{7 x + 5}{x - 1}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P158-A115",
+        "pagina": 158,
+        "referencia": "Actividad 115"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Suma y resta con igual denominador",
+      "content": "Resuelve $(5a-3)/(a+2) - (2a+5)/(a+2)$.",
+      "options": [
+        "$3 a - 8$",
+        "$\\frac{3 a - 8}{2 - a}$",
+        "$\\frac{3 a - 8}{a + 2}$",
+        "$\\frac{1}{a + 2}$"
+      ],
+      "correct_option": "$\\frac{3 a - 8}{a + 2}$",
+      "difficulty": 400,
+      "distractores": {
+        "$\\frac{1}{a + 2}$": "Deja un factor sin escribir",
+        "$3 a - 8$": "Olvida el denominador",
+        "$\\frac{3 a - 8}{2 - a}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P158-A116",
+        "pagina": 158,
+        "referencia": "Actividad 116"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Suma y resta con igual denominador",
+      "content": "Resuelve $(4mn^{2}-3m^{2}n)/(m^{3}+n^{3}) + (m^{3}-mn^{2})/(m^{3}+n^{3}) + (mn^{2}-4n^{3})/(m^{3}+n^{3})$.",
+      "options": [
+        "$\\left(m - 2 n\\right) \\left(m^{2} - m n + 2 n^{2}\\right)$",
+        "$\\frac{\\left(m - 2 n\\right) \\left(m^{2} - m n + 2 n^{2}\\right)}{m^{2} - m n + n^{2}}$",
+        "$\\frac{\\left(m - 2 n\\right) \\left(m^{2} - m n + 2 n^{2}\\right)}{\\left(m + n\\right) \\left(m^{2} - m n + n^{2}\\right)}$",
+        "$\\frac{\\left(- m - 2 n\\right) \\left(m^{2} - m n + 2 n^{2}\\right)}{\\left(m + n\\right) \\left(m^{2} - m n + n^{2}\\right)}$"
+      ],
+      "correct_option": "$\\frac{\\left(m - 2 n\\right) \\left(m^{2} - m n + 2 n^{2}\\right)}{\\left(m + n\\right) \\left(m^{2} - m n + n^{2}\\right)}$",
+      "difficulty": 650,
+      "distractores": {
+        "$\\frac{\\left(m - 2 n\\right) \\left(m^{2} - m n + 2 n^{2}\\right)}{m^{2} - m n + n^{2}}$": "Deja un factor sin escribir",
+        "$\\left(m - 2 n\\right) \\left(m^{2} - m n + 2 n^{2}\\right)$": "Olvida el denominador",
+        "$\\frac{\\left(- m - 2 n\\right) \\left(m^{2} - m n + 2 n^{2}\\right)}{\\left(m + n\\right) \\left(m^{2} - m n + n^{2}\\right)}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P158-A117",
+        "pagina": 158,
+        "referencia": "Actividad 117"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Suma y resta con igual denominador",
+      "content": "Resuelve $(x^{2}y-7xy)/(10x^{2}+xy-21y^{2}) - (7xy-x^{2}y-xy^{2})/(10x^{2}+xy-21y^{2}) - (21y^{2}-2xy^{2})/(10x^{2}+xy-21y^{2})$.",
+      "options": [
+        "$y \\left(x - 7\\right)$",
+        "$\\frac{y \\left(x - 7\\right)}{5 x - 7 y}$",
+        "$\\frac{y \\left(x - 7\\right)}{- 5 x - 7 y}$",
+        "$\\frac{y}{5 x - 7 y}$"
+      ],
+      "correct_option": "$\\frac{y \\left(x - 7\\right)}{5 x - 7 y}$",
+      "difficulty": 700,
+      "distractores": {
+        "$\\frac{y}{5 x - 7 y}$": "Deja un factor sin escribir",
+        "$y \\left(x - 7\\right)$": "Olvida el denominador",
+        "$\\frac{y \\left(x - 7\\right)}{- 5 x - 7 y}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P158-A118",
+        "pagina": 158,
+        "referencia": "Actividad 118"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Simplificación de resultados",
+      "content": "Simplifica $7(a^{2}-2a+1)/(5a^{2}-8a+3)$.",
+      "options": [
+        "$7 \\left(a - 1\\right)$",
+        "$\\frac{7 \\left(a - 1\\right)}{10 a - 3}$",
+        "$\\frac{7}{5 a - 3}$",
+        "$\\frac{7 \\left(a - 1\\right)}{5 a - 3}$"
+      ],
+      "correct_option": "$\\frac{7 \\left(a - 1\\right)}{5 a - 3}$",
+      "difficulty": 500,
+      "distractores": {
+        "$\\frac{7 \\left(a - 1\\right)}{10 a - 3}$": "Se equivoca en un coeficiente",
+        "$\\frac{7}{5 a - 3}$": "Deja un factor sin escribir",
+        "$7 \\left(a - 1\\right)$": "Olvida el denominador"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P158-A127",
+        "pagina": 158,
+        "referencia": "Actividad 127"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Simplificación de resultados",
+      "content": "Simplifica $(3-2x)/(x^{2}+x-2)$.",
+      "options": [
+        "$\\frac{3 - 2 x}{x - 1}$",
+        "$\\frac{3 - 2 x}{\\left(x + 2\\right) \\left(x - 1\\right)}$",
+        "$3 - 2 x$",
+        "$\\frac{3 - 2 x}{\\left(2 - x\\right) \\left(x - 1\\right)}$"
+      ],
+      "correct_option": "$\\frac{3 - 2 x}{\\left(x + 2\\right) \\left(x - 1\\right)}$",
+      "difficulty": 450,
+      "distractores": {
+        "$\\frac{3 - 2 x}{x - 1}$": "Deja un factor sin escribir",
+        "$3 - 2 x$": "Olvida el denominador",
+        "$\\frac{3 - 2 x}{\\left(2 - x\\right) \\left(x - 1\\right)}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P158-A128",
+        "pagina": 158,
+        "referencia": "Actividad 128"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    },
+    {
+      "borrador": true,
+      "grade": 8,
+      "topic": "Expresiones algebraicas",
+      "subtopic": "Simplificación de resultados",
+      "content": "Simplifica $-(a^{2}+7a+6)/(10a+5)$.",
+      "options": [
+        "$\\frac{a + 6}{5 \\left(2 a + 1\\right)}$",
+        "$\\frac{\\left(- a - 1\\right) \\left(a + 6\\right)}{5 \\left(1 - 2 a\\right)}$",
+        "$\\frac{\\left(- a - 1\\right) \\left(a + 6\\right)}{5 \\left(2 a + 1\\right)}$",
+        "$\\left(- a - 1\\right) \\left(a + 6\\right)$"
+      ],
+      "correct_option": "$\\frac{\\left(- a - 1\\right) \\left(a + 6\\right)}{5 \\left(2 a + 1\\right)}$",
+      "difficulty": 500,
+      "distractores": {
+        "$\\frac{a + 6}{5 \\left(2 a + 1\\right)}$": "Deja un factor sin escribir",
+        "$\\left(- a - 1\\right) \\left(a + 6\\right)$": "Olvida el denominador",
+        "$\\frac{\\left(- a - 1\\right) \\left(a + 6\\right)}{5 \\left(1 - 2 a\\right)}$": "Cambia el signo de un término"
+      },
+      "fuente": {
+        "libro": "Los Caminos del Saber Matemáticas 8 (Santillana)",
+        "id": "CS8-U6-P158-A129",
+        "pagina": 158,
+        "referencia": "Actividad 129"
+      },
+      "revisar": [
+        "El enunciado venía con símbolos Unicode y se pasó a LaTeX: revisa las fórmulas.",
+        "Viene de un libro de texto: cambia los datos si debe ser inédita."
+      ]
+    }
+  ]
+}
