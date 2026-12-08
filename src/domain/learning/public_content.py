@@ -364,6 +364,11 @@ _GRAPH_FIELDS = (
     ".graph.at",
     ".graph.slope_step",
     ".graph.slope_range",
+    # G2
+    ".graph.conic",
+    ".graph.orientation",
+    ".graph.p_step",
+    ".graph.xs",
 )
 _GRAPH_ITEM_LISTS = (".practice[]", ".diagnostic.items[]", ".post_diagnostic.items[]")
 PUBLIC_PATHS = PUBLIC_PATHS | frozenset(

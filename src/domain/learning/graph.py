@@ -101,6 +101,35 @@ def _call(kind: str, family: str, params, x: float) -> float | None:
     return value if math.isfinite(value) else None
 
 
+# ── Conics (G2, FR-082): `a` is always the horizontal semi-axis, `b` the vertical one ──────
+
+CONICS = {
+    "circle": ("h", "k", "r"),
+    "ellipse": ("h", "k", "a", "b"),
+    "hyperbola": ("h", "k", "a", "b"),
+    "parabola": ("h", "k", "p"),
+}
+ORIENTATIONS = ("vertical", "horizontal")
+
+
+def conic_residual(conic: str, orientation: str | None, params, x: float, y: float) -> float:
+    """The implicit equation's left side minus its right side: zero on the curve."""
+    h, k = params[0], params[1]
+    dx, dy = x - h, y - k
+    if conic == "circle":
+        return dx**2 + dy**2 - params[2] ** 2
+    if conic == "ellipse":
+        return dx**2 / params[2] ** 2 + dy**2 / params[3] ** 2 - 1
+    if conic == "hyperbola":
+        a, b = params[2], params[3]
+        sign = 1 if orientation == "horizontal" else -1
+        return sign * (dx**2 / a**2 - dy**2 / b**2) - 1
+    if conic == "parabola":
+        p = params[2]
+        return dx**2 - 4 * p * dy if orientation == "vertical" else dy**2 - 4 * p * dx
+    raise ValueError(f"unknown conic: {conic!r}")
+
+
 def evaluate(family: str, params, x: float) -> float | None:
     """f(x) for the family, or None where it is not defined."""
     return _call("f", family, params, x)
@@ -117,7 +146,7 @@ ANSWER_RE = re.compile(r"-?\d{1,4}(?:\.\d{1,4})?(?:;-?\d{1,4}(?:\.\d{1,4})?){0,1
 MAX_VALUES = 12
 _EPS = 1e-9
 
-VARIANTS = ("point", "curve", "tangent")
+VARIANTS = ("point", "curve", "tangent", "conic", "model", "derivative")
 
 
 def format_value(value: float) -> str:
@@ -137,10 +166,24 @@ def _bounds(graph: dict) -> list[tuple[float, float]]:
         x = tuple(number(v) for v in graph["view"]["x"])
         y = tuple(number(v) for v in graph["view"]["y"])
         return [x, y] * len(graph["handles"])
-    if variant == "curve":
+    if variant in ("curve", "model"):
         return [tuple(number(v) for v in p["range"]) for p in graph["params"]]
     if variant == "tangent":
         return [tuple(number(v) for v in graph["slope_range"])]
+    if variant == "conic":
+        x_lo, x_hi = (number(v) for v in graph["view"]["x"])
+        y_lo, y_hi = (number(v) for v in graph["view"]["y"])
+        width, height = x_hi - x_lo, y_hi - y_lo
+        sizes = {
+            "circle": [(0, width)],
+            "ellipse": [(0, width), (0, height)],
+            "hyperbola": [(0, width), (0, height)],
+            "parabola": [(-max(width, height), max(width, height))],
+        }[graph["conic"]]
+        return [(x_lo, x_hi), (y_lo, y_hi), *sizes]
+    if variant == "derivative":
+        y = tuple(number(v) for v in graph["view"]["y"])
+        return [y] * len(graph["xs"])
     raise ValueError(f"unknown graph variant: {variant!r}")
 
 
@@ -159,6 +202,8 @@ def parse_answer(graph: dict, text: str) -> tuple[float, ...] | None:
     values = tuple(float(part) for part in raw.split(";"))
     if not _in_bounds(values, _bounds(graph)):
         return None
+    if graph["variant"] == "conic" and any(abs(v) <= _EPS for v in values[2:]):
+        return None  # a conic with a size of zero is not a conic (G2, FR-082)
     return values
 
 
@@ -190,6 +235,34 @@ def _data(graph: dict) -> list[tuple[float, float]]:
     return [(number(x), number(y)) for x, y in graph["data"]]
 
 
+def _rms(family: str, params, targets) -> float | None:
+    """Root-mean-square vertical distance from the curve to the targets (G2, FR-083)."""
+    squares = []
+    for x, y in targets:
+        value = evaluate(family, params, x)
+        if value is None:
+            return None
+        squares.append((value - y) ** 2)
+    return math.sqrt(sum(squares) / len(squares))
+
+
+def _all_close(values, wanted, tolerance: float) -> bool:
+    return len(values) == len(wanted) and all(
+        abs(v - w) <= tolerance + _EPS for v, w in zip(values, wanted)
+    )
+
+
+def _derivative_right(graph: dict, values, tolerance: float) -> bool:
+    """Each height within the tolerance of f′ there, with its sign; near zero counts as zero."""
+    for x, height in zip((number(x) for x in graph["xs"]), values):
+        slope = derivative(graph["family"], graph["fixed"], x)
+        if slope is None or abs(height - slope) > tolerance + _EPS:
+            return False
+        if abs(slope) > tolerance and math.copysign(1, height) != math.copysign(1, slope):
+            return False
+    return True
+
+
 def is_right(graph: dict, rule: dict, values) -> bool:
     """The property the variant names, with the item's tolerance."""
     variant, tolerance = graph["variant"], rule["tolerance"]
@@ -201,6 +274,13 @@ def is_right(graph: dict, rule: dict, values) -> bool:
     if variant == "tangent":
         slope = derivative(graph["family"], graph["fixed"], number(graph["at"]))
         return slope is not None and abs(values[0] - slope) <= tolerance + _EPS
+    if variant == "conic":
+        return _all_close(values, rule["reference"], tolerance)
+    if variant == "model":
+        rms = _rms(graph["family"], values, _data(graph))
+        return rms is not None and rms <= tolerance + _EPS
+    if variant == "derivative":
+        return _derivative_right(graph, values, tolerance)
     raise ValueError(f"unknown graph variant: {variant!r}")
 
 
@@ -219,6 +299,17 @@ def matches_error(graph: dict, rule: dict, values, error_answer) -> bool:
         return _curve_through(graph["family"], values, targets, tolerance)
     if variant == "tangent":
         return abs(values[0] - error_answer[0]) <= tolerance + _EPS
+    if variant in ("conic", "derivative"):
+        return _all_close(values, error_answer, tolerance)
+    if variant == "model":
+        targets = []
+        for x, _ in _data(graph):
+            y = evaluate(graph["family"], error_answer, x)
+            if y is None:
+                return False
+            targets.append((x, y))
+        rms = _rms(graph["family"], values, targets)
+        return rms is not None and rms <= tolerance + _EPS
     raise ValueError(f"unknown graph variant: {variant!r}")
 
 
@@ -317,7 +408,7 @@ def validate_item(item: dict, feedback_keys, where: str) -> None:
         _check(1 <= len(handles) <= 4, where, "a point item has one to four handles")
         _check(all(h.get("id") and h.get("label") for h in handles), where, "handle without label")
         grid = [step_x, step_y] * len(handles)
-    elif variant == "curve":
+    elif variant in ("curve", "model"):
         _check_params(graph, where)
         data = graph.get("data") or []
         _check(len(data) >= 2, where, "a curve item shows at least two data points")
@@ -326,9 +417,38 @@ def validate_item(item: dict, feedback_keys, where: str) -> None:
         )
         for x, y in _data(graph):
             _check(x_lo <= x <= x_hi and y_lo <= y <= y_hi, where, "a data point outside the view")
-        display = graph.get("display_tolerance")
-        _check(isinstance(display, (int, float)) and display > 0, where, "no display_tolerance")
+        if variant == "curve":
+            display = graph.get("display_tolerance")
+            _check(isinstance(display, (int, float)) and display > 0, where, "no display_tolerance")
         grid = [number(p["step"]) for p in graph["params"]]
+    elif variant == "conic":
+        conic, orientation = graph.get("conic"), graph.get("orientation")
+        _check(conic in CONICS, where, f"unknown conic {conic!r}")
+        if conic in ("parabola", "hyperbola"):
+            _check(orientation in ORIENTATIONS, where, "a parabola or hyperbola needs orientation")
+        if conic == "parabola":
+            p_step = number(graph.get("p_step", step_y if orientation == "vertical" else step_x))
+            _check(p_step > 0, where, "bad p_step")
+            grid = [step_x, step_y, p_step]
+        else:
+            grid = [step_x, step_y, step_x, step_y][: len(CONICS[conic])]
+    elif variant == "derivative":
+        family = graph.get("family")
+        _check(family in FAMILIES, where, f"unknown family {family!r}")
+        fixed = graph.get("fixed") or []
+        _check(len(fixed) == len(FAMILIES[family]["params"]), where, "fixed parameters count")
+        xs = [number(x) for x in graph.get("xs") or []]
+        _check(3 <= len(xs) <= 9, where, "a derivative item has three to nine abscissas")
+        _check(all(a < b for a, b in zip(xs, xs[1:])), where, "the abscissas must increase")
+        (x_lo, x_hi), (y_lo, y_hi) = (
+            tuple(number(v) for v in graph["view"][a]) for a in ("x", "y")
+        )
+        for x in xs:
+            _check(x_lo <= x <= x_hi, where, "an abscissa outside the view")
+            value, slope = evaluate(family, fixed, x), derivative(family, fixed, x)
+            _check(value is not None and slope is not None, where, "f or f′ undefined there")
+            _check(y_lo <= slope <= y_hi, where, "f′ leaves the view at an abscissa")
+        grid = [step_y] * len(xs)
     else:  # tangent
         family = graph.get("family")
         _check(family in FAMILIES, where, f"unknown family {family!r}")

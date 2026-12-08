@@ -174,12 +174,27 @@ function GraphField({
   const start = initialValues(spec);
   const restored = parseAnswer(engine.answerOf(item.id), start.length);
   const [values, setValues] = useState(restored ?? start);
-  const needs = spec.variant === "point" ? (spec.handles ?? []).length : spec.variant === "tangent" ? 1 : 0;
+  // Points: every one moved. A line, a conic or a sketch of f′: any handle moved (G2).
+  const needs =
+    spec.variant === "point"
+      ? (spec.handles ?? []).length
+      : spec.variant === "tangent" || spec.variant === "conic" || spec.variant === "derivative"
+        ? 1
+        : 0;
   const [moved, setMoved] = useState<Set<number>>(
     () => new Set(restored ? Array.from({ length: needs }, (_, i) => i) : []),
   );
   const ready = moved.size >= needs;
-  const what = spec.variant === "tangent" ? "la recta" : needs > 1 ? "cada punto" : "el punto";
+  const what =
+    spec.variant === "tangent"
+      ? "la recta"
+      : spec.variant === "conic"
+        ? "la cónica"
+        : spec.variant === "derivative"
+          ? "los puntos"
+          : needs > 1
+            ? "cada punto"
+            : "el punto";
   return (
     <div className="block-graph">
       <InteractiveGraph

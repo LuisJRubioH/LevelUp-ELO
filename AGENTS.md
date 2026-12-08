@@ -602,7 +602,7 @@ every match is unrated with reason `exhibition`, closed like `daily_cap`.
     grow.
   - `test_every_focal_misconception_is_distinct` only catches LITERAL collisions; two nodes
     teaching the same error under different tags must be caught in review.
-- **V2-R19 — Graph items (spec 003 G1).** A practice, diagnostic or post-diagnostic item may be
+- **V2-R19 — Graph items (spec 003 G1, G2).** A practice, diagnostic or post-diagnostic item may be
   `kind: "graph"`: a public `graph` object (`variant` `point` | `curve` | `tangent`, `view` with
   `x`, `y`, `step` — numbers or `"pi/6"`-style strings — and per variant `handles`, `family` +
   `params` + `data` + `display_tolerance`, or `family` + `fixed` + `at` + `slope_step` +
@@ -614,7 +614,14 @@ every match is unrated with reason `exhibition`, closed like `daily_cap`.
   `tests/fixtures/graph_family_samples.json`). A curve is graded by the data points it passes
   through, never by equal parameters (N14). A bad item stops the catalogue from loading (FR-081).
   `content["explore_graph"]` (variant `explore`) draws a graph with no question in «explorar»:
-  nothing is sent. Examples: `tests/graph_items.py`.
+  nothing is sent. G2 adds three variants on the same engine: `conic` (`conic` circle | ellipse |
+  parabola | hyperbola, `orientation` for the last two, optional `p_step`; answer `h;k;sizes`, `a`
+  the horizontal semi-axis, `b` the vertical; graded value by value; residual
+  `graph.conic_residual` ↔ `families.ts::conicResidual`, fixture key `conics`), `model` (as
+  `curve` without `display_tolerance`; graded by the RMS vertical distance ≤ `tolerance`; the
+  browser's meter shows that distance and sends nothing) and `derivative` (`family` + `fixed` +
+  `xs`, 3–9 abscissas; one height per abscissa, within `tolerance` of f′ and with its sign).
+  Examples: `tests/graph_items.py`.
 
 ---
 

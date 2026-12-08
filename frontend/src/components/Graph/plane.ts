@@ -20,6 +20,23 @@ export function initialValues(spec: GraphSpec): number[] {
     ]);
   }
   if (spec.variant === "tangent") return [0];
+  if (spec.variant === "conic") {
+    // As the points: the centre one step in from the lower-left corner, never where an answer
+    // centred at the origin would be; one grid step of each size (G2, FR-082).
+    const [xLo] = spec.view.x.map(num);
+    const [yLo] = spec.view.y.map(num);
+    const [sx, sy] = spec.view.step.map(num);
+    const h = Math.ceil(xLo / sx) * sx + sx;
+    const k = Math.ceil(yLo / sy) * sy + sy;
+    if (spec.conic === "circle") return [h, k, sx];
+    if (spec.conic === "parabola") {
+      const pStep = num(spec.p_step ?? (spec.orientation === "vertical" ? sy : sx));
+      const axisStep = spec.orientation === "vertical" ? sy : sx;
+      return [h, k, Math.max(1, Math.round(axisStep / pStep)) * pStep];
+    }
+    return [h, k, sx, sy];
+  }
+  if (spec.variant === "derivative") return (spec.xs ?? []).map(() => 0);
   return (spec.params ?? []).map((p) => num(p.start));
 }
 

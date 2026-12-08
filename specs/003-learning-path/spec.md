@@ -59,7 +59,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **L6** | Feedback that tells a partial answer from a wrong one, and worked-example steps the student thinks through before seeing them (QA round 1) | closed |
 | **OL** | The olympiad courses (spec 008 O) show the Colegio route with the same progress as Álgebra básica: a lesson done from one is done in the other; access stays the opened course's | closed |
 | **G1** | The interactive graph in a lesson: the plane, its handles, grading on the server with tolerance and named errors; «Pon el punto», «Ajusta la curva», «Pon la tangente» and the exploration graph | closed |
-| **G2** | Three more variants on G1's engine: «Atrapa la cónica», «Ajusta el modelo», «Dibuja la derivada» | planned |
+| **G2** | Three more variants on G1's engine: «Atrapa la cónica», «Ajusta el modelo», «Dibuja la derivada» | closed |
 
 ## Clarifications
 
@@ -122,6 +122,8 @@ request that completes a delivery marks it closed and fills all its rows.
 - Q: Where may a graph appear? → A: only in the lessons, the eleven-block nodes (owner,
   2026-12-08) — not in the item bank, the League nor the exams, which keep their options.
 - N14 … N17 approved by the owner on 2026-12-08, with plan-g1.md; G1 starts.
+- G2 carried out the same day on the owner's instruction («empieza a ejecutar por tu cuenta»),
+  with plan-g2.md and tasks-g2.md; the owner reviews both with the code in the pull request.
 
 ### State of the survey's findings on 2026-10-18
 
@@ -698,9 +700,9 @@ request that closes their delivery.
 | FR-079 | G1 | `tests/unit/domain/test_spec003_g1_graph.py::test_a_slope_within_tolerance_of_the_derivative_is_right`<br>`frontend/e2e/spec003-g1-graph.spec.ts › pon la tangente: la recta gira por el punto y nada dice si está bien antes de comprobar` |
 | FR-080 | G1 | `tests/unit/domain/test_spec003_g1_graph.py::test_an_explore_graph_registers_no_interaction`<br>`frontend/e2e/spec003-g1-graph.spec.ts › explorar: mover no envía nada ni cuenta para completar` |
 | FR-081 | G1 | `tests/unit/domain/test_spec003_g1_graph.py::test_the_load_check_refuses_each_bad_item`<br>`tests/unit/domain/test_spec003_g1_graph.py::test_the_load_check_accepts_the_test_items`<br>`tests/unit/domain/test_spec003_g1_graph.py::test_a_bad_graph_item_stops_the_catalogue` |
-| US14-AS1 | G2 | `PENDING` |
-| US14-AS2 | G2 | `PENDING` |
-| US14-AS3 | G2 | `PENDING` |
-| FR-082 | G2 | `PENDING` |
-| FR-083 | G2 | `PENDING` |
-| FR-084 | G2 | `PENDING` |
+| US14-AS1 | G2 | `tests/integration/test_spec003_g2_graph.py::test_each_g2_variant_is_graded_on_the_server`<br>`tests/unit/domain/test_spec003_g2_graph.py::test_a_conic_with_centre_and_sizes_within_tolerance_is_right`<br>`tests/unit/domain/test_spec003_g2_graph.py::test_a_conic_matching_a_named_error_answers_it`<br>`frontend/e2e/spec003-g2-graph.spec.ts › atrapa la cónica: con el dedo, el centro y los semiejes; lo dibujado cumple la ecuación`<br>`frontend/e2e/spec003-g2-graph.spec.ts › atrapa la cónica: solo con el teclado, y los semiejes cambiados dan el error con nombre` |
+| US14-AS2 | G2 | `tests/integration/test_spec003_g2_graph.py::test_each_g2_variant_is_graded_on_the_server`<br>`tests/unit/domain/test_spec003_g2_graph.py::test_a_model_within_the_rms_bound_is_right`<br>`frontend/e2e/spec003-g2-graph.spec.ts › ajusta el modelo: la distancia media cambia al mover y no envía nada` |
+| US14-AS3 | G2 | `tests/integration/test_spec003_g2_graph.py::test_each_g2_variant_is_graded_on_the_server`<br>`tests/unit/domain/test_spec003_g2_graph.py::test_a_derivative_sketch_within_tolerance_and_with_its_signs_is_right`<br>`tests/unit/domain/test_spec003_g2_graph.py::test_drawing_f_itself_answers_its_named_error`<br>`frontend/e2e/spec003-g2-graph.spec.ts › dibuja la derivada: dibujar f da el error con nombre; las alturas de f′, bien` |
+| FR-082 | G2 | `tests/unit/domain/test_spec003_g2_graph.py::test_a_conic_with_centre_and_sizes_within_tolerance_is_right`<br>`tests/unit/domain/test_spec003_g2_graph.py::test_a_conic_with_no_size_a_missing_value_or_outside_the_view_is_refused`<br>`tests/unit/domain/test_spec003_g2_graph.py::test_a_parabola_with_p_zero_is_refused`<br>`tests/unit/domain/test_spec003_g2_graph.py::test_the_conic_residual_matches_the_fixture_and_is_zero_on_the_curve`<br>`tests/integration/test_spec003_g2_graph.py::test_a_conic_without_size_is_refused`<br>`frontend/e2e/spec003-g2-graph.spec.ts › la parábola: el vértice y el foco, que nunca cae en el vértice`<br>`frontend/e2e/spec003-g2-graph.spec.ts › las cónicas del navegador dan los mismos valores que el servidor` |
+| FR-083 | G2 | `tests/unit/domain/test_spec003_g2_graph.py::test_a_model_within_the_rms_bound_is_right`<br>`tests/unit/domain/test_spec003_g2_graph.py::test_a_model_matching_a_named_error_answers_it`<br>`frontend/e2e/spec003-g2-graph.spec.ts › ajusta el modelo: la distancia media cambia al mover y no envía nada` |
+| FR-084 | G2 | `tests/unit/domain/test_spec003_g2_graph.py::test_a_derivative_sketch_within_tolerance_and_with_its_signs_is_right`<br>`tests/unit/domain/test_spec003_g2_graph.py::test_the_sign_is_required_where_the_derivative_is_not_near_zero`<br>`frontend/e2e/spec003-g2-graph.spec.ts › dibuja la derivada: dibujar f da el error con nombre; las alturas de f′, bien` |

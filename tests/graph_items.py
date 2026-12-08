@@ -127,11 +127,120 @@ EXPLORE_GRAPH = {
     ],
 }
 
+# ── G2 ──────────────────────────────────────────────────────────────────────────────────
+
+# (x − 1)²/16 + (y + 1)²/4 = 1: centre (1, −1), a = 4, b = 2.
+ELLIPSE_ITEM = {
+    "id": "G05",
+    "kind": "graph",
+    "tipo": "estandar",
+    "prompt": "Atrapa la elipse $\\dfrac{(x-1)^2}{16}+\\dfrac{(y+1)^2}{4}=1$.",
+    "hints": {"n1": "Empieza por el centro.", "n2": "a va con x.", "n3": "a = 4, b = 2."},
+    "graph": {
+        "variant": "conic",
+        "view": {"x": [-6, 6], "y": [-5, 5], "step": [1, 1]},
+        "conic": "ellipse",
+    },
+    "reference": [1, -1, 4, 2],
+    "tolerance": 0.25,
+    "named_errors": [
+        {
+            "answer": [1, -1, 2, 4],
+            "misconception": "intercambia_semiejes_elipse",
+            "feedback": "semiejes_intercambiados",
+        }
+    ],
+}
+
+# y = x²: vertex (0, 0), p = 1/4.
+PARABOLA_ITEM = {
+    "id": "G06",
+    "kind": "graph",
+    "tipo": "estandar",
+    "prompt": "Ubica el vértice y el foco de $y = x^2$.",
+    "hints": {"n1": "El vértice es el punto más bajo.", "n2": "$x^2 = 4py$.", "n3": "$p = 1/4$."},
+    "graph": {
+        "variant": "conic",
+        "view": {"x": [-4, 4], "y": [-2, 6], "step": [1, 1]},
+        "conic": "parabola",
+        "orientation": "vertical",
+        "p_step": 0.25,
+    },
+    "reference": [0, 0, 0.25],
+    "tolerance": 0.1,
+    "named_errors": [
+        {"answer": [0, 0, 1], "misconception": "confunde_p_con_4p_parabola", "feedback": "p_y_4p"}
+    ],
+}
+
+# Five measurements around y = 2x + 1.
+MODEL_ITEM = {
+    "id": "G07",
+    "kind": "graph",
+    "tipo": "estandar",
+    "prompt": "Ajusta la recta a las mediciones: que la distancia media sea la menor posible.",
+    "hints": {"n1": "Mira la tendencia.", "n2": "¿Cuánto sube por cada paso?", "n3": "m ≈ 2."},
+    "graph": {
+        "variant": "model",
+        "view": {"x": [-1, 5], "y": [-1, 10], "step": [1, 1]},
+        "family": "linear",
+        "params": [
+            {"name": "m", "label": "Pendiente", "range": [-3, 3], "step": 0.1, "start": 0},
+            {"name": "b", "label": "Corte", "range": [-5, 5], "step": 0.5, "start": 0},
+        ],
+        "data": [[0, 1.1], [1, 2.9], [2, 5.2], [3, 6.8], [4, 9.1]],
+    },
+    "reference": [2, 1],
+    "tolerance": 0.3,
+    "named_errors": [
+        {
+            "answer": [1, 2],
+            "misconception": "intercambia_pendiente_y_corte",
+            "feedback": "pendiente_y_corte",
+        }
+    ],
+}
+
+# f(x) = (x − 1)² − 1; f′(x) = 2(x − 1) at x = −1 … 3.
+DERIVATIVE_ITEM = {
+    "id": "G08",
+    "kind": "graph",
+    "tipo": "estandar",
+    "prompt": "Dibuja la derivada: sube o baja cada punto hasta la pendiente de la curva.",
+    "hints": {
+        "n1": "¿Dónde sube la curva?",
+        "n2": "En el vértice la pendiente es 0.",
+        "n3": "Es una recta.",
+    },
+    "graph": {
+        "variant": "derivative",
+        "view": {"x": [-2, 4], "y": [-5, 5], "step": [1, 1]},
+        "family": "quadratic",
+        "fixed": [1, 1, -1],
+        "xs": [-1, 0, 1, 2, 3],
+    },
+    "reference": [-4, -2, 0, 2, 4],
+    "tolerance": 0.5,
+    "named_errors": [
+        {
+            "answer": [3, 0, -1, 0, 3],
+            "misconception": "dibuja_la_funcion_no_su_derivada",
+            "feedback": "eso_es_f",
+        }
+    ],
+}
+
+G2_ITEMS = [ELLIPSE_ITEM, PARABOLA_ITEM, MODEL_ITEM, DERIVATIVE_ITEM]
+
 FEEDBACK = {
     "coordenadas_invertidas": "Pusiste primero el sur: la primera coordenada es el este (x).",
     "signo_de_la_coordenada": "Hacia el sur la y es negativa.",
     "periodo_y_frecuencia": "La onda se repite cada π: B es cuántas veces cabe en 2π.",
     "secante_no_tangente": "Esa recta corta la curva en otro punto: es una secante.",
+    "semiejes_intercambiados": "El semieje horizontal va bajo la x: es a = 4.",
+    "p_y_4p": "En $x^2 = 4py$, el número junto a y es 4p, no p.",
+    "pendiente_y_corte": "La pendiente es lo que sube por cada paso; el corte, dónde empieza.",
+    "eso_es_f": "Esa es la curva misma: la derivada dice qué tan inclinada está.",
 }
 
 ITEMS = [POINT_ITEM, TWO_POINTS_ITEM, CURVE_ITEM, TANGENT_ITEM]

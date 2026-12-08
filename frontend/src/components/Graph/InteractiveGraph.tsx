@@ -1,20 +1,33 @@
 /**
  * Spec 003 G1 — the interactive graph of a lesson (FR-070 … FR-080; N14 … N17).
  *
- * One SVG plane, drawn without a library (owner, 2026-12-08). Four variants:
+ * One SVG plane, drawn without a library (owner, 2026-12-08). Seven variants:
  * - `point`: the student drags one to four points (or moves them with the arrow keys);
  * - `curve`: sliders move a family's parameters; a live count tells how many of the visible data
  *   points the curve passes through (FR-078, N17) — computed here, sending nothing;
  * - `tangent`: a handle turns a line through a fixed point of a fixed curve; nothing says whether
  *   it is right before «Comprobar» (FR-079);
- * - `explore`: sliders and a curve, no question, nothing sent (FR-080).
+ * - `explore`: sliders and a curve, no question, nothing sent (FR-080);
+ * - `conic` (G2, FR-082): a centre or vertex that moves freely and size handles that move along
+ *   their own axis and travel with it;
+ * - `model` (G2, FR-083): sliders, and a live mean distance to the data that sends nothing;
+ * - `derivative` (G2, FR-084): f drawn muted, one handle per abscissa that moves up and down.
  *
  * This component never grades: it reports the handles' values and the parent sends them.
  * Tick labels are SVG text (N16); every statement stays in MathText.
  */
 import { useEffect, useId, useRef, useState, type KeyboardEvent, type PointerEvent } from "react";
 import { motion, useReducedMotion } from "framer-motion";
-import { evaluate, num, piDivisor, type FamilyName, type GraphNumber } from "./families";
+import {
+  conicPoints,
+  evaluate,
+  num,
+  piDivisor,
+  type ConicName,
+  type FamilyName,
+  type GraphNumber,
+  type Orientation,
+} from "./families";
 import { snap } from "./answer";
 import { H, PAD, W, piLabel, readValue } from "./plane";
 import "./graph.css";
@@ -28,7 +41,7 @@ export type GraphParam = {
 };
 
 export type GraphSpec = {
-  variant: "point" | "curve" | "tangent" | "explore";
+  variant: "point" | "curve" | "tangent" | "explore" | "conic" | "model" | "derivative";
   prompt?: string;
   view: { x: [GraphNumber, GraphNumber]; y: [GraphNumber, GraphNumber]; step: [GraphNumber, GraphNumber] };
   handles?: { id: string; label: string }[];
@@ -41,6 +54,21 @@ export type GraphSpec = {
   at?: GraphNumber;
   slope_step?: GraphNumber;
   slope_range?: [GraphNumber, GraphNumber];
+  conic?: ConicName;
+  orientation?: Orientation;
+  p_step?: GraphNumber;
+  xs?: GraphNumber[];
+};
+
+/** A handle that is not a free point of the `point` variant (G2). */
+type Grip = {
+  x: number;
+  y: number;
+  /** Which way the arrows and the finger move it. */
+  axis: "both" | "x" | "y";
+  label: string;
+  testid: string;
+  small?: boolean;
 };
 
 export function InteractiveGraph({
@@ -70,6 +98,16 @@ export function InteractiveGraph({
     return () => observer.disconnect();
   }, []);
   const hitR = Math.max(26, 23 / unit);
+  // The values as last emitted: a drag fires moves faster than the parent re-renders, and a move
+  // computed from the render's `values` would undo the one before it.
+  const latest = useRef(values);
+  useEffect(() => {
+    latest.current = values;
+  }, [values]);
+  const emit = (next: number[], index: number) => {
+    latest.current = next;
+    onChange(next, index);
+  };
 
   const [xLo, xHi] = spec.view.x.map(num);
   const [yLo, yHi] = spec.view.y.map(num);
@@ -89,7 +127,11 @@ export function InteractiveGraph({
 
   // ── What is drawn ─────────────────────────────────────────────────────────
   const curveParams =
-    spec.variant === "tangent" ? (spec.fixed ?? []) : spec.variant === "point" ? null : values;
+    spec.variant === "tangent" || spec.variant === "derivative"
+      ? (spec.fixed ?? [])
+      : spec.variant === "point" || spec.variant === "conic"
+        ? null
+        : values;
   const curvePath = (() => {
     if (!spec.family || !curveParams) return "";
     const steps = 240;
@@ -110,11 +152,105 @@ export function InteractiveGraph({
   })();
 
   const data = (spec.data ?? []).map(([x, y]) => ({ x: num(x), y: num(y) }));
+  // Only «Ajusta la curva» marks the points it passes through; a model is near them, not on them.
   const hits = data.map((p) => {
-    if (!spec.family) return false;
+    if (!spec.family || spec.variant !== "curve") return false;
     const y = evaluate(spec.family, values, p.x);
     return y !== null && Math.abs(y - p.y) <= (spec.display_tolerance ?? 0);
   });
+
+  // «Ajusta el modelo» (FR-083): the root-mean-square vertical distance, here only for the meter.
+  const meanDistance = (() => {
+    if (spec.variant !== "model" || !spec.family || data.length === 0) return null;
+    let sum = 0;
+    for (const p of data) {
+      const y = evaluate(spec.family, values, p.x);
+      if (y === null) return null;
+      sum += (y - p.y) ** 2;
+    }
+    return Math.sqrt(sum / data.length);
+  })();
+
+  // «Atrapa la cónica» (FR-082): values = h, k, then the sizes (r · a, b · p).
+  const span = Math.max(xHi - xLo, yHi - yLo) * 2;
+  const pStep = num(spec.p_step ?? (spec.orientation === "vertical" ? sy : sx));
+  const conicPaths =
+    spec.variant === "conic" && spec.conic
+      ? conicPoints(spec.conic, spec.orientation, values, span).map((branch) => {
+          let d = "";
+          let pen = false;
+          for (const [x, y] of branch) {
+            const near = x >= xLo - span && x <= xHi + span && y >= yLo - span && y <= yHi + span;
+            if (!near || !Number.isFinite(x) || !Number.isFinite(y)) {
+              pen = false;
+              continue;
+            }
+            d += `${pen ? "L" : "M"}${px(x).toFixed(2)},${py(y).toFixed(2)}`;
+            pen = true;
+          }
+          return d;
+        })
+      : [];
+  const grips: Grip[] = (() => {
+    if (spec.variant === "conic" && spec.conic) {
+      const [h, k] = values;
+      const centre: Grip = {
+        x: h,
+        y: k,
+        axis: "both",
+        label: `${spec.conic === "parabola" ? "Vértice" : "Centro"}: x = ${readValue(h, spec.view.step[0])}, y = ${readValue(k, spec.view.step[1])}. Muévelo con las flechas.`,
+        testid: "graph-handle-centre",
+      };
+      if (spec.conic === "parabola") {
+        const p = values[2];
+        const vertical = spec.orientation === "vertical";
+        return [
+          centre,
+          {
+            x: vertical ? h : h + p,
+            y: vertical ? k + p : k,
+            axis: vertical ? "y" : "x",
+            label: `Foco: a ${readValue(p, pStep)} del vértice. Muévelo con las flechas.`,
+            testid: "graph-handle-p",
+            small: true,
+          },
+        ];
+      }
+      const a = values[2];
+      const first: Grip = {
+        x: h + a,
+        y: k,
+        axis: "x",
+        label: `${spec.conic === "circle" ? "Radio" : "Semieje horizontal"}: ${readValue(a, spec.view.step[0])}. Muévelo con las flechas.`,
+        testid: spec.conic === "circle" ? "graph-handle-r" : "graph-handle-a",
+        small: true,
+      };
+      if (spec.conic === "circle") return [centre, first];
+      const b = values[3];
+      return [
+        centre,
+        first,
+        {
+          x: h,
+          y: k + b,
+          axis: "y",
+          label: `Semieje vertical: ${readValue(b, spec.view.step[1])}. Muévelo con las flechas.`,
+          testid: "graph-handle-b",
+          small: true,
+        },
+      ];
+    }
+    if (spec.variant === "derivative") {
+      return (spec.xs ?? []).map((xv, i) => ({
+        x: num(xv),
+        y: values[i],
+        axis: "y" as const,
+        label: `Altura en x = ${readValue(num(xv), spec.view.step[0])}: ${readValue(values[i], spec.view.step[1])}. Muévela con las flechas.`,
+        testid: `graph-handle-d${i}`,
+      }));
+    }
+    return [];
+  })();
 
   const x0 = spec.at !== undefined ? num(spec.at) : 0;
   const y0 = spec.variant === "tangent" && spec.family ? (evaluate(spec.family, spec.fixed ?? [], x0) ?? 0) : 0;
@@ -130,18 +266,44 @@ export function InteractiveGraph({
 
   // ── Moving ────────────────────────────────────────────────────────────────
   const setPoint = (index: number, x: number, y: number) => {
-    const next = [...values];
+    const current = latest.current;
+    const next = [...current];
     next[2 * index] = snap(x, sx, xLo, xHi);
     next[2 * index + 1] = snap(y, sy, yLo, yHi);
-    if (next[2 * index] !== values[2 * index] || next[2 * index + 1] !== values[2 * index + 1]) {
-      onChange(next, index);
+    if (next[2 * index] !== current[2 * index] || next[2 * index + 1] !== current[2 * index + 1]) {
+      emit(next, index);
     }
   };
   const setSlope = (m: number) => {
     const step = num(spec.slope_step ?? 0.5);
     const [lo, hi] = (spec.slope_range ?? [-10, 10]).map(num);
     const next = snap(m, step, lo, hi);
-    if (next !== values[0]) onChange([next], 0);
+    if (next !== latest.current[0]) emit([next], 0);
+  };
+
+  /** Moves grip `index` toward (x, y), along its own axis (G2). */
+  const setGrip = (index: number, x: number, y: number) => {
+    const current = latest.current;
+    const next = [...current];
+    if (spec.variant === "derivative") {
+      next[index] = snap(y, sy, yLo, yHi);
+    } else if (spec.variant === "conic") {
+      const [h, k] = current;
+      if (index === 0) {
+        next[0] = snap(x, sx, xLo, xHi);
+        next[1] = snap(y, sy, yLo, yHi);
+      } else if (spec.conic === "parabola") {
+        const reach = Math.max(xHi - xLo, yHi - yLo);
+        const p = snap(spec.orientation === "vertical" ? y - k : x - h, pStep, -reach, reach);
+        if (Math.abs(p) < 1e-9) return; // p = 0 is no parabola: the focus stays where it was
+        next[2] = p;
+      } else if (index === 1) {
+        next[2] = snap(x - h, sx, sx, xHi - xLo);
+      } else {
+        next[3] = snap(y - k, sy, sy, yHi - yLo);
+      }
+    }
+    if (next.some((v, i) => v !== current[i])) emit(next, index);
   };
 
   const startDrag = (event: PointerEvent<SVGGElement>) => {
@@ -160,6 +322,8 @@ export function InteractiveGraph({
     if (!at) return;
     if (spec.variant === "tangent") {
       if (Math.abs(at.x - x0) > 1e-6) setSlope((at.y - y0) / (at.x - x0));
+    } else if (grips.length > 0) {
+      setGrip(dragging.current, at.x, at.y);
     } else {
       setPoint(dragging.current, at.x, at.y);
     }
@@ -180,7 +344,41 @@ export function InteractiveGraph({
     const move = moves[event.key];
     if (!move) return;
     event.preventDefault();
-    setPoint(index, values[2 * index] + move[0] * times, values[2 * index + 1] + move[1] * times);
+    const current = latest.current;
+    setPoint(index, current[2 * index] + move[0] * times, current[2 * index + 1] + move[1] * times);
+  };
+  const onGripKey = (index: number) => (event: KeyboardEvent<SVGGElement>) => {
+    if (disabled) return;
+    const grip = grips[index];
+    const times = event.shiftKey ? 5 : 1;
+    // A parabola's focus steps by p_step; everything else by the grid.
+    const stepX = spec.variant === "conic" && spec.conic === "parabola" && index === 1 ? pStep : sx;
+    const stepY = spec.variant === "conic" && spec.conic === "parabola" && index === 1 ? pStep : sy;
+    const moves: Record<string, [number, number]> = {
+      ArrowRight: [stepX, 0],
+      ArrowLeft: [-stepX, 0],
+      ArrowUp: [0, stepY],
+      ArrowDown: [0, -stepY],
+    };
+    let move = moves[event.key];
+    if (!move) return;
+    event.preventDefault();
+    // A handle that moves along one axis takes every arrow: up and right grow it.
+    if (grip.axis === "x" && move[0] === 0) move = [move[1] * (stepX / stepY), 0];
+    if (grip.axis === "y" && move[1] === 0) move = [0, move[0] * (stepY / stepX)];
+    let x = grip.x + move[0] * times;
+    let y = grip.y + move[1] * times;
+    // A parabola's focus may cross the vertex: skip p = 0.
+    if (spec.variant === "conic" && spec.conic === "parabola" && index === 1) {
+      const vertical = spec.orientation === "vertical";
+      const p = (vertical ? y - values[1] : x - values[0]);
+      if (Math.abs(p) < 1e-9) {
+        const jump = Math.sign(vertical ? move[1] : move[0]) * pStep;
+        if (vertical) y += jump;
+        else x += jump;
+      }
+    }
+    setGrip(index, x, y);
   };
   const onSlopeKey = (event: KeyboardEvent<SVGGElement>) => {
     if (disabled) return;
@@ -188,7 +386,7 @@ export function InteractiveGraph({
     const delta = { ArrowUp: step, ArrowRight: step, ArrowDown: -step, ArrowLeft: -step }[event.key];
     if (delta === undefined) return;
     event.preventDefault();
-    setSlope(values[0] + delta);
+    setSlope(latest.current[0] + delta);
   };
 
   // ── Axes and grid ─────────────────────────────────────────────────────────
@@ -212,7 +410,7 @@ export function InteractiveGraph({
   const hitCount = hits.filter(Boolean).length;
 
   return (
-    <div className={`graph ${disabled ? "is-locked" : ""}`}>
+    <div className={`graph ${disabled ? "is-locked" : ""} ${spec.variant === "derivative" ? "is-derivative" : ""}`}>
       <svg
         ref={svgRef}
         className="graph-plane"
@@ -297,6 +495,56 @@ export function InteractiveGraph({
           </>
         )}
 
+        {spec.variant === "conic" && spec.conic === "hyperbola" && (
+          <g className="graph-guide" aria-hidden="true">
+            <rect
+              x={px(values[0] - values[2])}
+              y={py(values[1] + values[3])}
+              width={px(values[0] + values[2]) - px(values[0] - values[2])}
+              height={py(values[1] - values[3]) - py(values[1] + values[3])}
+            />
+            {[1, -1].map((s) => (
+              <line
+                key={`as${s}`}
+                x1={px(values[0] - span)}
+                y1={py(values[1] - (s * values[3] * span) / values[2])}
+                x2={px(values[0] + span)}
+                y2={py(values[1] + (s * values[3] * span) / values[2])}
+              />
+            ))}
+          </g>
+        )}
+        {conicPaths.map((d, i) => (
+          <path key={`c${i}`} className="graph-curve" d={d} aria-hidden="true" data-testid="graph-conic" />
+        ))}
+
+        {spec.variant === "derivative" && (
+          <polyline
+            className="graph-sketch"
+            points={grips.map((g) => `${px(g.x).toFixed(2)},${py(g.y).toFixed(2)}`).join(" ")}
+            aria-hidden="true"
+          />
+        )}
+
+        {grips.map((grip, i) => (
+          <g
+            key={grip.testid}
+            className={`graph-handle ${grip.small ? "is-size" : ""}`}
+            tabIndex={disabled ? -1 : 0}
+            role="button"
+            aria-roledescription="punto movible"
+            aria-label={grip.label}
+            aria-disabled={disabled}
+            onPointerDown={startDrag}
+            data-index={i}
+            onKeyDown={onGripKey(i)}
+            data-testid={grip.testid}
+          >
+            <circle className="graph-hit" cx={px(grip.x)} cy={py(grip.y)} r={grip.small ? hitR * 0.8 : hitR} />
+            <circle className="graph-knob" cx={px(grip.x)} cy={py(grip.y)} r={grip.small ? 6 : 8} />
+          </g>
+        ))}
+
         {pointHandles.map((handle, i) => {
           const x = values[2 * i];
           const y = values[2 * i + 1];
@@ -327,7 +575,7 @@ export function InteractiveGraph({
         })}
       </svg>
 
-      {(spec.variant === "curve" || spec.variant === "explore") && (
+      {(spec.variant === "curve" || spec.variant === "explore" || spec.variant === "model") && (
         <div className="graph-sliders">
           {(spec.params ?? []).map((p, i) => (
             <label key={p.name} className="graph-slider">
@@ -343,9 +591,9 @@ export function InteractiveGraph({
                 disabled={disabled}
                 aria-valuetext={`${p.label}: ${readValue(values[i], p.step)}`}
                 onChange={(event) => {
-                  const next = [...values];
+                  const next = [...latest.current];
                   next[i] = snap(Number(event.target.value), num(p.step), num(p.range[0]), num(p.range[1]));
-                  onChange(next, i);
+                  emit(next, i);
                 }}
                 data-testid={`graph-param-${p.name}`}
               />
@@ -365,6 +613,28 @@ export function InteractiveGraph({
             {hitCount}
           </motion.b>{" "}
           de {data.length} puntos
+        </p>
+      )}
+      {meanDistance !== null && (
+        <p className="graph-meter" role="status" data-testid="graph-distance">
+          Distancia media a los puntos:{" "}
+          <motion.b
+            key={readValue(meanDistance, 0.01)}
+            initial={reduceMotion ? false : { scale: 1.2 }}
+            animate={{ scale: 1 }}
+          >
+            {readValue(Math.round(meanDistance * 100) / 100, 0.01)}
+          </motion.b>
+        </p>
+      )}
+      {spec.variant === "conic" && (
+        <p className="graph-readout" aria-hidden="true">
+          {spec.conic === "parabola" ? "vértice" : "centro"} = ({readValue(values[0], spec.view.step[0])};{" "}
+          {readValue(values[1], spec.view.step[1])})
+          {spec.conic === "circle" && `   r = ${readValue(values[2], spec.view.step[0])}`}
+          {spec.conic === "parabola" && `   p = ${readValue(values[2], pStep)}`}
+          {(spec.conic === "ellipse" || spec.conic === "hyperbola") &&
+            `   a = ${readValue(values[2], spec.view.step[0])}   b = ${readValue(values[3], spec.view.step[1])}`}
         </p>
       )}
       {spec.variant === "point" && (

@@ -1,8 +1,16 @@
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { test, expect } from "./fixtures";
-import { injectAuth, mockStudentApi } from "./helpers/auth";
-import type { Locator, Page } from "@playwright/test";
+import type { Page } from "@playwright/test";
+import {
+  NODE,
+  PHONE,
+  noSideScroll,
+  openGraphLesson,
+  touchDrag,
+  type Grades,
+  type Responses,
+} from "./helpers/graph";
 import { derivative, evaluate, type FamilyName } from "../src/components/Graph/families";
 
 /**
@@ -11,10 +19,6 @@ import { derivative, evaluate, type FamilyName } from "../src/components/Graph/f
  * grades the way `src/domain/learning/graph.py` does for these items (the server's own tests
  * prove that); here the screen is under test — what it draws, what it sends and when.
  */
-const COURSE = "algebra_basica";
-const NODE = "PREALG-N1-B04-NATURALES-CONTAR";
-const LESSON_URL = `**/api/student/lessons/${COURSE}/${NODE}`;
-const PHONE = { width: 375, height: 812 };
 
 const POINT = {
   id: "G01",
@@ -86,122 +90,15 @@ const FEEDBACK = {
 };
 
 /** What the server answers for these items (graph.py's grading, written out). */
-const GRADES: Record<string, Record<string, string>> = {
+const GRADES: Grades = {
   [`${NODE}-G01`]: { "3;-2": "correct", "-2;3": "coordenadas_invertidas" },
   [`${NODE}-G03`]: { "2;2;0;1": "correct", "2;0.5;0;1": "periodo_y_frecuencia" },
   [`${NODE}-G04`]: { "2": "correct", "3": "secante_no_tangente" },
 };
 
-type Responses = Record<string, { selected_option: string; is_expected: boolean | null }>;
-
-function lesson(practice: object[], responses: Responses = {}, explore?: object) {
-  return {
-    node_id: NODE,
-    node_type: "concept",
-    course_id: COURSE,
-    i18n_prefix: "",
-    next_node_id: null,
-    state: "current",
-    presentation: "basico",
-    explored_complex_branch: false,
-    affects_elo: false,
-    is_safe_zone: true,
-    optional_branch: false,
-    objectives: [],
-    optional_objectives: [],
-    unlock_after: null,
-    interactions: [],
-    progress: {
-      state: "current",
-      objectives_viewed: false,
-      math_convention_viewed: false,
-      viewed_at: null,
-      completed_at: null,
-      responses,
-    },
-    content: {
-      kind: "eleven_block_node",
-      title: "Mapa de la rada",
-      intro: "Coordenadas en el mapa.",
-      ...(explore ? { explore_graph: explore } : {}),
-      discovery: { eyebrow: "Descubre", title: "Ubicar", body: "…", cases: [], resolution: "…" },
-      definition_title: "El plano",
-      definition_katex: "(x, y)",
-      definition_symbols: [],
-      definition: "Dos números ubican un punto.",
-      worked_examples: [],
-      practice,
-      feedback: FEEDBACK,
-      footer: { label: "Dominio", states: { sin_ayuda: "Sin ayuda", consolidacion: "Con ayuda", repasar: "Repasar" } },
-      finish_label: "Terminar el nodo",
-    },
-  };
-}
-
-/** Opens the lesson; returns the bodies sent to `/interactions` and every API request made. */
-async function open(page: Page, practice: object[], responses: Responses = {}, explore?: object) {
-  const sent: { interaction_id: string; selected_option: string }[] = [];
-  const requests: string[] = [];
-  page.on("request", (request) => {
-    const url = new URL(request.url());
-    if (url.pathname.startsWith("/api/")) requests.push(`${request.method()} ${url.pathname}`);
-  });
-  await page.route(LESSON_URL, (route) => route.fulfill({ json: lesson(practice, responses, explore) }));
-  await page.route(`${LESSON_URL}/events`, (route) =>
-    route.fulfill({ json: lesson(practice, responses, explore) }),
-  );
-  await page.route(`${LESSON_URL}/interactions`, async (route) => {
-    const body = route.request().postDataJSON();
-    sent.push(body);
-    const key = GRADES[body.interaction_id]?.[body.selected_option] ?? "default";
-    await route.fulfill({
-      json: {
-        interaction_id: body.interaction_id,
-        selected_option: body.selected_option,
-        is_expected: key === "correct",
-        misconception_tag: null,
-        feedback_key: key,
-      },
-    });
-  });
-  await mockStudentApi(page);
-  await injectAuth(page);
-  await page.goto(`/student/course/${COURSE}/lesson/${NODE}`);
-  await expect(page.getByRole("heading", { name: "Mapa de la rada" })).toBeVisible();
-  await page.waitForLoadState("networkidle");
-  return { sent, requests };
-}
-
-/** The client point of a data coordinate on a plane (the plane's own mapping, W 360 × H 300). */
-async function clientPoint(plane: Locator, view: { x: number[]; y: number[] }, x: number, y: number) {
-  const box = (await plane.boundingBox())!;
-  const [W, H, PAD] = [360, 300, 30];
-  const vx = PAD + ((x - view.x[0]) / (view.x[1] - view.x[0])) * (W - 2 * PAD);
-  const vy = H - PAD - ((y - view.y[0]) / (view.y[1] - view.y[0])) * (H - 2 * PAD);
-  return { clientX: box.x + (vx * box.width) / W, clientY: box.y + (vy * box.height) / H };
-}
-
-/** A finger drag: pointer events of type touch, from the handle to (x, y). */
-async function touchDrag(plane: Locator, handle: Locator, view: { x: number[]; y: number[] }, x: number, y: number) {
-  const from = (await handle.locator(".graph-knob").boundingBox())!;
-  const start = { clientX: from.x + from.width / 2, clientY: from.y + from.height / 2 };
-  const touch = { pointerId: 7, pointerType: "touch", isPrimary: true, bubbles: true };
-  await handle.dispatchEvent("pointerdown", { ...touch, ...start });
-  const end = await clientPoint(plane, view, x, y);
-  for (const t of [0.5, 1]) {
-    await plane.dispatchEvent("pointermove", {
-      ...touch,
-      clientX: start.clientX + (end.clientX - start.clientX) * t,
-      clientY: start.clientY + (end.clientY - start.clientY) * t,
-    });
-  }
-  await plane.dispatchEvent("pointerup", { ...touch, ...end });
-}
-
-async function noSideScroll(page: Page) {
-  const width = await page.evaluate(() => document.documentElement.scrollWidth);
-  expect(width).toBeLessThanOrEqual(PHONE.width);
-}
+/** Opens the lesson with these items; the mock answers with GRADES and FEEDBACK. */
+const open = (page: Page, practice: object[], responses: Responses = {}, explore?: object) =>
+  openGraphLesson(page, { practice, responses, explore, feedback: FEEDBACK, grades: GRADES });
 
 const POINT_VIEW = { x: [-5, 5], y: [-5, 5] };
 const TANGENT_VIEW = { x: [-3, 3], y: [-2, 6] };

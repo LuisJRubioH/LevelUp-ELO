@@ -97,3 +97,62 @@ export function piDivisor(step: GraphNumber): number | null {
   if (!match || (match[2] && match[2] !== "1")) return null;
   return match[3] ? Number(match[3]) : 1;
 }
+
+// ── Conics (spec 003 G2, FR-082): `a` is the horizontal semi-axis, `b` the vertical one ───
+
+export type ConicName = "circle" | "ellipse" | "hyperbola" | "parabola";
+export type Orientation = "vertical" | "horizontal";
+
+/** The implicit equation's left side minus its right side, as `graph.conic_residual`. */
+export function conicResidual(
+  conic: ConicName,
+  orientation: Orientation | null | undefined,
+  p: number[],
+  x: number,
+  y: number,
+): number {
+  const dx = x - p[0];
+  const dy = y - p[1];
+  if (conic === "circle") return dx ** 2 + dy ** 2 - p[2] ** 2;
+  if (conic === "ellipse") return dx ** 2 / p[2] ** 2 + dy ** 2 / p[3] ** 2 - 1;
+  if (conic === "hyperbola") {
+    const sign = orientation === "horizontal" ? 1 : -1;
+    return sign * (dx ** 2 / p[2] ** 2 - dy ** 2 / p[3] ** 2) - 1;
+  }
+  return orientation === "vertical" ? dx ** 2 - 4 * p[2] * dy : dy ** 2 - 4 * p[2] * dx;
+}
+
+/** Points along the conic, one list per branch, reaching `span` beyond the centre. */
+export function conicPoints(
+  conic: ConicName,
+  orientation: Orientation | null | undefined,
+  p: number[],
+  span: number,
+): [number, number][][] {
+  const [h, k] = p;
+  const steps = 240;
+  const range = (lo: number, hi: number) =>
+    Array.from({ length: steps + 1 }, (_, i) => lo + ((hi - lo) * i) / steps);
+  if (conic === "circle" || conic === "ellipse") {
+    const a = p[2];
+    const b = conic === "circle" ? p[2] : p[3];
+    return [range(0, 2 * Math.PI).map((t) => [h + a * Math.cos(t), k + b * Math.sin(t)])];
+  }
+  if (conic === "hyperbola") {
+    const [a, b] = [p[2], p[3]];
+    const reach = Math.asinh(span / Math.min(a, b));
+    return [1, -1].map((s) =>
+      range(-reach, reach).map((t): [number, number] =>
+        orientation === "horizontal"
+          ? [h + s * a * Math.cosh(t), k + b * Math.sinh(t)]
+          : [h + a * Math.sinh(t), k + s * b * Math.cosh(t)],
+      ),
+    );
+  }
+  const q = p[2];
+  return [
+    range(-span, span).map((t): [number, number] =>
+      orientation === "vertical" ? [h + t, k + (t * t) / (4 * q)] : [h + (t * t) / (4 * q), k + t],
+    ),
+  ];
+}

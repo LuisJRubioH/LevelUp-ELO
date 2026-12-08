@@ -1,5 +1,5 @@
 {
- "_comment": "Spec 003 G1 (FR-076, SC-007): what src/domain/learning/graph.py computes; frontend/src/components/Graph/families.ts must agree to 1e-9. tests/unit/domain/test_spec003_g1_graph.py recomputes it. null = not defined.",
+ "_comment": "Spec 003 G1 (FR-076, SC-007): what src/domain/learning/graph.py computes; frontend/src/components/Graph/families.ts must agree to 1e-9. tests/unit/domain/test_spec003_g1_graph.py recomputes it. null = not defined. `conics`: graph.conic_residual at sample points (G2, FR-082).",
  "samples": [
   {
    "family": "linear",
@@ -535,6 +535,239 @@
     2.8853900817779268,
     1.0492327570101552,
     0.7213475204444817
+   ]
+  }
+ ],
+ "conics": [
+  {
+   "conic": "circle",
+   "orientation": null,
+   "params": [
+    1,
+    -1,
+    2
+   ],
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     1.5,
+     -2
+    ],
+    [
+     -3,
+     4
+    ],
+    [
+     2.25,
+     0.5
+    ],
+    [
+     5,
+     -1
+    ]
+   ],
+   "residual": [
+    -2,
+    -2.75,
+    37,
+    -0.1875,
+    12
+   ]
+  },
+  {
+   "conic": "ellipse",
+   "orientation": null,
+   "params": [
+    1,
+    -1,
+    4,
+    2
+   ],
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     1.5,
+     -2
+    ],
+    [
+     -3,
+     4
+    ],
+    [
+     2.25,
+     0.5
+    ],
+    [
+     5,
+     -1
+    ]
+   ],
+   "residual": [
+    -0.6875,
+    -0.734375,
+    6.25,
+    -0.33984375,
+    0.0
+   ]
+  },
+  {
+   "conic": "hyperbola",
+   "orientation": "horizontal",
+   "params": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     1.5,
+     -2
+    ],
+    [
+     -3,
+     4
+    ],
+    [
+     2.25,
+     0.5
+    ],
+    [
+     5,
+     -1
+    ]
+   ],
+   "residual": [
+    -1.1111111111111112,
+    -1.4375,
+    0.25,
+    0.23784722222222232,
+    4.805555555555555
+   ]
+  },
+  {
+   "conic": "hyperbola",
+   "orientation": "vertical",
+   "params": [
+    -1,
+    0,
+    3,
+    2
+   ],
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     1.5,
+     -2
+    ],
+    [
+     -3,
+     4
+    ],
+    [
+     2.25,
+     0.5
+    ],
+    [
+     5,
+     -1
+    ]
+   ],
+   "residual": [
+    -1.1111111111111112,
+    -0.6944444444444444,
+    2.5555555555555554,
+    -2.111111111111111,
+    -4.75
+   ]
+  },
+  {
+   "conic": "parabola",
+   "orientation": "vertical",
+   "params": [
+    0,
+    0,
+    0.25
+   ],
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     1.5,
+     -2
+    ],
+    [
+     -3,
+     4
+    ],
+    [
+     2.25,
+     0.5
+    ],
+    [
+     5,
+     -1
+    ]
+   ],
+   "residual": [
+    0.0,
+    4.25,
+    5.0,
+    4.5625,
+    26.0
+   ]
+  },
+  {
+   "conic": "parabola",
+   "orientation": "horizontal",
+   "params": [
+    1,
+    2,
+    -0.5
+   ],
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     1.5,
+     -2
+    ],
+    [
+     -3,
+     4
+    ],
+    [
+     2.25,
+     0.5
+    ],
+    [
+     5,
+     -1
+    ]
+   ],
+   "residual": [
+    2.0,
+    17.0,
+    -4.0,
+    4.75,
+    17.0
    ]
   }
  ]
