@@ -9,6 +9,10 @@
 2026-10-18 (its § 7). Nothing in deliveries L1 … L5 is implemented.
 **Amended 2026-11-12**: delivery L6, from the first QA round with a tester
 (`docs/qa/2026-11-ronda-1.md`, its decisions D1 and D2, approved by the owner on 2026-11-12).
+**Amended 2026-12-08**: deliveries G1 and G2, the interactive graph — activity A15 «Construye en
+la gráfica» and A01 «Manipula y observa» of `Implementacion/CATALOGO_ACTIVIDADES.md`, the piece the
+10.° and 11.° routes need (`Implementacion/CATALOGO_ACTIVIDADES_10_11.md` § 3) — from the owner's
+decisions of 2026-12-08.
 
 **Input**: Roadmap M3 (`docs/sdd/roadmap.md`): the course map, the eleven-block nodes, the unlock
 chain, misconception tags and diagnostic gating. AGENTS V2-R11 … V2-R18 stay the authoring rules
@@ -24,6 +28,8 @@ freely is stored.
 - `src/domain/learning/prealgebra.py` — catalogue, unlock data, map rows, interaction grading
 - `src/domain/learning/selection_feedback.py` — the two shared messages of a multiple-answer
   question (L6)
+- `src/domain/learning/public_content.py` — what a lesson sends to the browser (L2; G1: the
+  graph's public fields)
 - `api/routers/student.py` — the lesson, event, interaction, summary and map endpoints (shared
   with spec 001)
 - `api/routers/teacher.py` — the teacher's view of a student's path (L4; OL: an olympiad course's
@@ -49,6 +55,8 @@ request that completes a delivery marks it closed and fills all its rows.
 | **L5** | Unlock rules from data only; the map and the API share them | closed |
 | **L6** | Feedback that tells a partial answer from a wrong one, and worked-example steps the student thinks through before seeing them (QA round 1) | closed |
 | **OL** | The olympiad courses (spec 008 O) show the Colegio route with the same progress as Álgebra básica: a lesson done from one is done in the other; access stays the opened course's | closed |
+| **G1** | The interactive graph in a lesson: the plane, its handles, grading on the server with tolerance and named errors; «Pon el punto», «Ajusta la curva», «Pon la tangente» and the exploration graph | planned |
+| **G2** | Three more variants on G1's engine: «Atrapa la cónica», «Ajusta el modelo», «Dibuja la derivada» | planned |
 
 ## Clarifications
 
@@ -92,6 +100,24 @@ request that completes a delivery marks it closed and fills all its rows.
 - Who may walk it stays FR-010's rule over the course opened: a student of «Olimpiada 8.°» walks
   the route from there without being enrolled in Álgebra básica. The presentation band comes from
   the opened course's diagnostic, as before.
+
+### Session 2026-12-08 (owner decisions on the interactive graph, G1 and G2)
+
+- Q: A graph library or a component of our own? → A: a component of our own, drawn in SVG, with
+  no new runtime dependency (owner, 2026-12-08). Evaluated and set aside: `mafs` 0.21 (MIT; no
+  release since 2025-03; pins KaTeX 0.16 while the app uses 0.18) and `jsxgraph` 1.14 (MIT or
+  LGPL-3.0; 75 MB unpacked, far more than six variants need).
+- Q: Python? → A: what runs in the browser is TypeScript, because a phone must answer a finger at
+  once and Pyodide is too heavy to load on one; Python keeps what it does today — the node module
+  holds the item, and the server grades it, now with tolerance.
+- Q: Feedback while the student moves the graph? → A: mixed (owner, 2026-12-08): live only when
+  the target is already on screen — the data points of «Ajusta la curva» and «Ajusta el modelo»;
+  otherwise the student presses «Comprobar» and the server grades.
+- Q: How many variants? → A: all six by the end of the work (owner, 2026-12-08), built in order:
+  «Pon el punto», «Ajusta la curva», «Pon la tangente» first (G1), then «Atrapa la cónica»,
+  «Ajusta el modelo», «Dibuja la derivada» (G2).
+- Q: Where may a graph appear? → A: only in the lessons, the eleven-block nodes (owner,
+  2026-12-08) — not in the item bank, the League nor the exams, which keep their options.
 
 ### State of the survey's findings on 2026-10-18
 
@@ -244,6 +270,103 @@ básica's progress shows it, and the olympiad map shows what was done in Álgebr
    student opens Álgebra básica's route (or the olympiad's again), **Then** the same progress
    shows: it is stored once, as Álgebra básica's.
 
+### User Story 10 - I answer with the graph, and the lesson names my mistake (Priority: P1) — G1
+
+**Why this priority**: in 10.° and 11.° many answers are a place on the plane or a shape; asked as
+text or options, the question gives the answer away or measures something else (catalogue A15).
+
+**Independent Test**: a «Pon el punto» practice item asks for the point (3, −2); the student puts
+it at (−2, 3) and the lesson answers the item's named error for swapped coordinates; they move it
+to (3, −2), the item is right and counts toward completing the node.
+
+**Acceptance Scenarios**:
+
+1. **US10-AS1** — **Given** a «Pon el punto» item, **When** the student places its points and
+   presses «Comprobar», **Then** the server grades them with the item's tolerance and the item
+   shows right, or the feedback the server answers.
+2. **US10-AS2** — **Given** an item with a named error, **When** the answer matches it, **Then**
+   the feedback and the misconception tag stored are that error's.
+3. **US10-AS3** — **Given** a node with graph items, **When** its lesson is loaded, **Then** no
+   reference answer, grading tolerance or named error is in the response.
+4. **US10-AS4** — **Given** a graph item answered, **When** the student reloads the lesson,
+   **Then** its handles stand where the stored answer put them, and a right one stays locked as
+   right.
+5. **US10-AS5** — **Given** a node whose practice holds graph items, **When** every required
+   answer is right, **Then** the node completes (FR-030) and no rating moves (FR-001).
+6. **US10-AS6** — **Given** a screen 375 px wide, **When** the student answers with touch only, or
+   with the keyboard only, **Then** every handle can be reached and moved, and the page does not
+   scroll sideways.
+
+### User Story 11 - I fit a curve to points I can see, and the graph tells me while I move it (Priority: P1) — G1
+
+**Why this priority**: modelling a periodic phenomenon is DBA 4 of 10.°, and seeing the fit grow is
+the feedback (owner, mixed feedback).
+
+**Independent Test**: an item shows six measurements of a tide and a cosine; while the student
+drags the amplitude and period handles, a counter tells how many measurements the curve passes
+through; with all six, «Comprobar» confirms it on the server.
+
+**Acceptance Scenarios**:
+
+1. **US11-AS1** — **Given** an «Ajusta la curva» item, **When** the student moves a handle,
+   **Then** the curve and the count of the points it passes through change at once, and nothing is
+   sent to the server.
+2. **US11-AS2** — **Given** a curve that passes through every point, **When** the student presses
+   «Comprobar», **Then** the server grades it right, also when its parameters differ from the
+   author's but draw the same curve over the view (a wave shifted by one period).
+3. **US11-AS3** — **Given** a curve that matches a named error (the period read as the
+   frequency), **When** it is sent, **Then** the item answers that error.
+
+### User Story 12 - I draw the tangent and check it (Priority: P1) — G1
+
+**Why this priority**: the slope of the tangent is DBA 5 of 11.° and the meaning of the derivative
+the 11.° route builds on.
+
+**Independent Test**: the item shows y = x² and the point (1, 1); the student turns a line through
+the point; at slope 2 «Comprobar» says right; at the slope of the secant to (2, 4), the named error
+says so.
+
+**Acceptance Scenarios**:
+
+1. **US12-AS1** — **Given** a «Pon la tangente» item, **When** the student turns the line,
+   **Then** it stays through the point and nothing says whether it is right until they press
+   «Comprobar».
+2. **US12-AS2** — **Given** a line whose slope is within the tolerance of the derivative at the
+   point, **When** it is sent, **Then** the server grades it right.
+
+### User Story 13 - I play with the graph before I am asked (Priority: P2) — G1
+
+**Why this priority**: «Manipula y observa» (A01) opens the «explorar» zone of many 10.° and 11.°
+nodes, and it is the same piece without a question (N15).
+
+**Independent Test**: in the «explorar» zone a wave with a period handle and no question; the
+student moves it and watches the wave stretch; nothing reaches the server.
+
+**Acceptance Scenarios**:
+
+1. **US13-AS1** — **Given** an exploration graph, **When** the student moves its handles,
+   **Then** the curve responds, and nothing is sent, stored or graded, nor needed to complete the
+   node.
+
+### User Story 14 - Conics, models and the derivative (Priority: P2) — G2
+
+**Why this priority**: the conics are DBA 5 of 10.°, models from measurements DBA 7 of 11.°, and
+reading f′ from f DBA 5 and 8 of 11.° (`Implementacion/MALLAS_10_11_BRECHAS_Y_MAPA.md` § 1).
+
+**Independent Test**: one item of each variant, answered right and with its named error.
+
+**Acceptance Scenarios**:
+
+1. **US14-AS1** — **Given** an «Atrapa la cónica» item that names an ellipse by its equation,
+   **When** the student moves its centre and semi-axes to match and sends it, **Then** it is
+   right; with the two semi-axes swapped, the named error answers.
+2. **US14-AS2** — **Given** an «Ajusta el modelo» item with measured data, **When** the student
+   moves the model, **Then** a closeness meter computed from the visible points changes at once;
+   sent, it is right when the distance the item bounds is not exceeded.
+3. **US14-AS3** — **Given** a «Dibuja la derivada» item, **When** the student drags the heights
+   of its points to sketch f′ and sends them, **Then** it is right when each height has the sign
+   of f′ there and lies within the tolerance; drawing f itself answers the named error.
+
 ### Edge Cases
 
 - **A multiple-answer question with one right option** (9 of the 52 abstraction questions): it
@@ -251,6 +374,14 @@ básica's progress shows it, and the olympiad map shows what was done in Álgebr
 - **A multiple-answer question with messages of its own**: it keeps them (US7-AS4).
 - **A revealed step after a reload**: like every step of a worked example today, it is not
   remembered; the example starts again from its first step.
+- **A graph answer with a handle outside the view, a value too many or text** (a request made by
+  hand): refused with 422 like any malformed answer; nothing stored (FR-071).
+- **A periodic curve fitted one period off**, or a parabola drawn by other parameters: right if it
+  draws the same curve over the view — the server grades the curve, not the numbers (FR-078).
+- **A tangent at a point with no derivative, or steeper than the view can show**: the item is
+  refused when the catalogue loads (FR-081); no student meets it.
+- **A graph item seen from a screen narrower than 375 px or turned sideways**: the plane keeps its
+  proportions and shrinks; handles keep their 44 px of touch area (FR-074).
 - **A node completed before L3** (on answers present): it stays completed; L3 applies to nodes not
   yet completed.
 - **A student enrolled through an invitation** in a course outside their level (spec 001 FR-028l):
@@ -339,6 +470,67 @@ básica's progress shows it, and the olympiad map shows what was done in Álgebr
   Álgebra básica's progress, while access remains FR-010's over the olympiad course; a course with
   no route keeps answering 404.
 
+**The interactive graph (G1)**
+
+- **FR-070** [CHANGE]: Where a lesson item declares the kind `graph`, the system shall draw a
+  coordinate plane with the item's view — the range of each axis, its grid step and its labels,
+  multiples of π allowed on the horizontal one — and the item's handles, and shall send as the
+  answer only the handles' values: numbers with a point as decimal separator and at most four
+  decimals, at most twelve, separated by `;`.
+- **FR-071** [CHANGE]: When the server receives a graph answer, the system shall refuse it as
+  malformed (FR-003) if it is not in that format, holds a number of values other than the item's
+  handles or puts a handle outside the view; otherwise it shall grade it by the property its
+  variant names (FR-077 … FR-079, FR-082 … FR-084) with the item's tolerance, store it in that
+  format, and count it toward completion like any other answer (FR-030).
+- **FR-072** [CHANGE]: Where a graph item declares named errors — each an alternative answer with
+  its own feedback key and misconception tag — the system shall answer a wrong answer with the
+  first named error it matches, under the same property and tolerance, and any other wrong answer
+  with the node's default feedback and the item's default tag.
+- **FR-073** [CHANGE]: The system shall keep a graph item's reference answer, grading tolerance and
+  named errors on the server: no lesson response shall hold them (FR-020).
+- **FR-074** [CHANGE]: The system shall let a handle be moved by touch, mouse and keyboard — an
+  arrow key moves the focused handle one grid step — snapped to the item's grid; shall give each
+  handle a touch area of at least 44 px and a label that reads its values; and shall fit the plane
+  in a screen 375 px wide without horizontal scroll.
+- **FR-075** [CHANGE]: When a lesson holding a graph item already answered is loaded, the system
+  shall place its handles where the last stored answer put them.
+- **FR-076** [CHANGE]: The system shall draw a curve only from a closed list of families —
+  linear, quadratic, cubic, sine, cosine, exponential and logarithmic — and the server and the
+  browser shall evaluate each family the same way.
+- **FR-077** [CHANGE] «Pon el punto»: The system shall grade the item right when each point lies
+  within the tolerance of the reference answer's point, in the item's order, or in any order where
+  the item says the order does not matter.
+- **FR-078** [CHANGE] «Ajusta la curva»: While the student moves a handle, the system shall
+  redraw the curve and show how many of the item's data points it passes through, computed in the
+  browser from the visible points and the item's display tolerance, sending nothing; it shall
+  grade the item right when every data point lies within the grading tolerance of the curve,
+  whatever parameters draw it.
+- **FR-079** [CHANGE] «Pon la tangente»: The system shall keep the line through the item's point
+  while it turns, show no sign of right or wrong before the answer is sent, and grade it right
+  when its slope lies within the tolerance of the curve's derivative at the point.
+- **FR-080** [CHANGE]: Where a graph declares no question (exploration, N15), the system shall let
+  the student move its handles and see the curve respond, and shall send, store and grade nothing.
+- **FR-081** [CHANGE]: The system shall reject at catalogue load a graph item whose variant or
+  family is not on the list; whose reference answer — one the author declares for every item,
+  kept on the server — lies outside its view, off its grid or is not graded right; whose named
+  error is graded right or answers a feedback key its node does not define; or, a tangent, whose
+  point has no derivative or one steeper than the view can show.
+
+**Three more variants (G2)**
+
+- **FR-082** [CHANGE] «Atrapa la cónica»: The system shall add to the families the circle, the
+  parabola, the ellipse and the hyperbola with axes parallel to the coordinate axes; the student
+  moves the conic's centre or vertex and its size handles, and the item is right when the centre
+  and every size lie within the tolerance of the item's.
+- **FR-083** [CHANGE] «Ajusta el modelo»: While the student moves a handle, the system shall show
+  the mean distance from the visible data points to the curve, computed in the browser and sending
+  nothing; it shall grade the item right when the root-mean-square distance does not exceed the
+  item's bound.
+- **FR-084** [CHANGE] «Dibuja la derivada»: The system shall show the item's curve and three to
+  nine handles at fixed abscissas that move only up and down; the item is right when each height
+  has the sign of the derivative at its abscissa — within the tolerance of zero counts as zero —
+  and lies within the tolerance of it.
+
 ### Key Entities
 
 - **Node**: one lesson of the path — its unlock data, its interactions and which of them are
@@ -346,6 +538,9 @@ básica's progress shows it, and the olympiad map shows what was done in Álgebr
 - **Progress**: per student, course and node — viewed or completed; never moves back.
 - **Answer**: per interaction, kept in order — right or wrong and its misconception tag; never free
   text.
+- **Graph item** (G1): a lesson item of kind `graph` — its variant, view, family and handles are
+  public; its reference answer, grading tolerance and named errors stay on the server. Its answer is the
+  handles' numbers, never free text.
 
 ## Success Criteria *(mandatory)*
 
@@ -361,6 +556,12 @@ básica's progress shows it, and the olympiad map shows what was done in Álgebr
   checked over every multiple-answer interaction of the catalogue and every selection it admits.
 - **SC-005**: 0 withheld steps without a control that reveals them, checked in the two
   presentations that withhold steps.
+- **SC-006**: 0 graph reference answers, grading tolerances or named errors in any lesson response, checked
+  over every graph item of the catalogue.
+- **SC-007**: every family evaluated by the server and by the browser agrees to within 10⁻⁹ over a
+  fixed set of samples.
+- **SC-008**: each variant is answered, right and with a named error, on a screen 375 px wide with
+  touch only and with the keyboard only.
 
 ## Assumptions
 
@@ -369,6 +570,10 @@ básica's progress shows it, and the olympiad map shows what was done in Álgebr
 - Lessons never move a rating (FR-001); ratings belong to spec 001.
 - The cut-offs that give a student a presentation (`presentation_band`) are provisional and stay
   outside L6: it specifies what a presentation does to a worked example, not who gets which.
+- The graph's items are written by the nodes of the 10.° and 11.° routes (content, V2-R11); G1 and
+  G2 build and prove the engine with items written for the tests.
+- An interaction answer is at most 160 characters (`LessonInteractionRequest`); twelve values of
+  FR-070's format fit in it.
 
 ## New Decisions and Contradictions
 
@@ -387,6 +592,10 @@ básica's progress shows it, and the olympiad map shows what was done in Álgebr
 | N11 | What the teacher sees of an answer (L4). | **Approved** (owner, 2026-10-19): Right or wrong and the misconception tag, never the chosen value. |
 | N12 | A multiple-answer selection that is right but incomplete gets the feedback of a wrong one (QA round 1, Q2). | **Approved** (owner, 2026-11-12): FR-060, FR-061 — messages shared by every node; what is graded and stored does not change (FR-062). |
 | N13 | A withheld worked-example step offers nothing to complete, and nothing specified what a presentation does to a worked example (QA round 1, Q4). | **Approved** (owner, 2026-11-12): think, then reveal (FR-064); no field, nothing stored (FR-065). FR-063 writes down today's counts. |
+| N14 | A graph answer is graded by what it draws, not by equal numbers: a wave one period off, or a parabola written another way, is the same curve. | **Proposed**: grade the property each variant names (FR-077 … FR-079, FR-082 … FR-084); named errors are alternative answers under the same property (FR-072). |
+| N15 | «Manipula y observa» (A01) is the same piece with no question, and the 10.° and 11.° plans open many nodes with it. | **Proposed**: an exploration graph in G1 (FR-080): nothing sent, stored or graded. |
+| N16 | AGENTS D5 asks for math through KaTeX, but KaTeX inside an SVG needs `foreignObject`, which Safari on iOS lays out badly. | **Proposed**: the axis tick labels (−π, π/2, 3) are SVG text; every statement, prompt and feedback stays in `MathText`. |
+| N17 | The live count of «Ajusta la curva» needs a tolerance in the browser. | **Proposed**: a display tolerance, public, apart from the grading tolerance, which stays on the server (FR-073); the server decides (FR-078). |
 
 ## Out of Scope *(mandatory)*
 
@@ -398,6 +607,10 @@ básica's progress shows it, and the olympiad map shows what was done in Álgebr
 - Visual design beyond AGENTS D1 … D5.
 - The node's default feedback text and the node codes cited in lesson texts (QA round 1, D3 and
   D5): content, under AGENTS V2-R11.
+- The graph in the item bank, practice, the League or the exams (owner, 2026-12-08): lessons only.
+- Free drawing, rotated conics, three-dimensional and polar planes, and the phone's sensors
+  (catalogue A23): not in G1 nor G2.
+- The 10.° and 11.° nodes that will use the graph: content (V2-R11).
 
 ## Traceability *(mandatory)*
 
@@ -457,3 +670,33 @@ request that closes their delivery.
 | FR-064 | L6 | `frontend/e2e/spec003-l6-worked-example.spec.ts › un paso retenido invita a pensarlo y se revela con su control`<br>`frontend/e2e/spec003-l6-worked-example.spec.ts › la autoexplicación aparece con su paso, no antes`<br>`frontend/e2e/spec003-l6-worked-example.spec.ts › la solución espera a que todos los pasos estén a la vista` |
 | FR-065 | L6 | `frontend/e2e/spec003-l6-worked-example.spec.ts › mostrar un paso no envía nada al servidor`<br>`frontend/e2e/spec003-l6-worked-example.spec.ts › un paso retenido invita a pensarlo y se revela con su control` |
 | FR-066 | OL | `tests/integration/test_spec003_ol_shared_route.py::test_spec003_ol_the_olympiad_map_shows_the_colegio_route`<br>`tests/integration/test_spec003_ol_shared_route.py::test_spec003_ol_progress_is_shared_both_ways`<br>`tests/integration/test_spec003_ol_shared_route.py::test_spec003_ol_only_a_student_of_the_opened_course_walks_it`<br>`tests/integration/test_spec003_ol_shared_route.py::test_spec003_ol_a_course_without_the_route_has_no_lessons`<br>`tests/integration/test_spec003_ol_shared_route.py::test_spec003_ol_the_teacher_reads_the_same_path` |
+| US10-AS1 | G1 | `PENDING` |
+| US10-AS2 | G1 | `PENDING` |
+| US10-AS3 | G1 | `PENDING` |
+| US10-AS4 | G1 | `PENDING` |
+| US10-AS5 | G1 | `PENDING` |
+| US10-AS6 | G1 | `PENDING` |
+| US11-AS1 | G1 | `PENDING` |
+| US11-AS2 | G1 | `PENDING` |
+| US11-AS3 | G1 | `PENDING` |
+| US12-AS1 | G1 | `PENDING` |
+| US12-AS2 | G1 | `PENDING` |
+| US13-AS1 | G1 | `PENDING` |
+| FR-070 | G1 | `PENDING` |
+| FR-071 | G1 | `PENDING` |
+| FR-072 | G1 | `PENDING` |
+| FR-073 | G1 | `PENDING` |
+| FR-074 | G1 | `PENDING` |
+| FR-075 | G1 | `PENDING` |
+| FR-076 | G1 | `PENDING` |
+| FR-077 | G1 | `PENDING` |
+| FR-078 | G1 | `PENDING` |
+| FR-079 | G1 | `PENDING` |
+| FR-080 | G1 | `PENDING` |
+| FR-081 | G1 | `PENDING` |
+| US14-AS1 | G2 | `PENDING` |
+| US14-AS2 | G2 | `PENDING` |
+| US14-AS3 | G2 | `PENDING` |
+| FR-082 | G2 | `PENDING` |
+| FR-083 | G2 | `PENDING` |
+| FR-084 | G2 | `PENDING` |

@@ -28,9 +28,9 @@ no la conquista. Si se incluye a los pueblos del golfo (gunadule, emberá, zenú
 que revise un docente; no se inventan saberes. Las palabras del oficio (astrolabio, ballestilla,
 cuadrante) solo con imagen y explicadas en la misma frase.
 
-### 11.° — Newton y Leibniz (1665–1700) · época decidida; escenas propuestas
+### 11.° — Newton y Leibniz (1665–1700) · época y escenas aprobadas por el dueño, 2026-12-08
 
-| Nivel | Escena (propuesta) | La matemática |
+| Nivel | Escena | La matemática |
 |---|---|---|
 | N1 · Números reales | La máquina de calcular de Leibniz, presentada en Londres (1673) | qué números puede escribir una máquina y cuáles no; aproximar; ordenar |
 | N2 · Funciones y modelos | Leibniz pone nombre a la «función»; Newton y Jakob Bernoulli describen curvas con coordenadas polares | relaciones entre magnitudes que cambian; una misma curva en dos sistemas de coordenadas |
