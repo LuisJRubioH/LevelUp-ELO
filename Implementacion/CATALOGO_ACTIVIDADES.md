@@ -1,13 +1,26 @@
-# Catálogo de tipos de actividad
+# Catálogo de tipos de actividad — general
 
 Fecha: 2026-12-08. Origen: conversación del dueño con Miller — el contenido y las definiciones
 están bien, pero la **forma** es poco variada (presentación, práctica y evaluación) para
 estudiantes con la atención entrenada por pantallas de recompensa rápida. Este catálogo sirve para
 **elegir la siguiente actividad consultando una tabla**, sin decidirlo desde cero cada vez.
 
-Se usa en las lecciones de 11 bloques (V2-R11), en las preguntas del banco (práctica, Liga,
-diagnóstico) y en los exámenes del docente. Primero va en trigonometría (10.°) y cálculo (11.°);
-sirve para cualquier grado.
+## 0. Cómo se guarda: dos capas
+
+| Capa | Archivo | Qué tiene |
+|---|---|---|
+| **General** (este archivo) | `Implementacion/CATALOGO_ACTIVIDADES.md` | Cada tipo de actividad, cuándo conviene, las reglas de ritmo y lenguaje, la tabla para elegir y lo que falta desarrollar. Ejemplos de varias materias y grados. Vale para **cualquier materia y grado** |
+| **Específica** (una por materia o grupo de materias en construcción) | `Implementacion/CATALOGO_ACTIVIDADES_<materias>.md` — hoy: [`CATALOGO_ACTIVIDADES_10_11.md`](CATALOGO_ACTIVIDADES_10_11.md) (trigonometría 10.° y cálculo 11.°) | Los ejemplos concretos de esas materias, su actividad diferenciadora, su marco narrativo y **qué tipos van en cada nivel** |
+
+Reglas de las dos capas:
+- **Los códigos (A01…, M01…) son estables** y significan lo mismo en las dos capas. Un código no se
+  renumera; un tipo que se abandona se marca *retirado*.
+- **Un tipo nuevo se agrega primero aquí** (definición, cuándo conviene, estado) y después se
+  usa en un catálogo específico. Un catálogo específico no inventa tipos.
+- **Un catálogo específico se arma con la plantilla del § 7.**
+
+Se aplica a las lecciones de 11 bloques (V2-R11), a las preguntas del banco (práctica, Liga,
+diagnóstico) y a los exámenes del docente.
 
 ---
 
@@ -17,22 +30,27 @@ sirve para cualquier grado.
 
 | Objetivo | Se reconoce porque… |
 |---|---|
-| **Recordar** | la respuesta es un hecho que debe salir sin pensar (sen 30°, la derivada de xⁿ) |
+| **Recordar** | la respuesta es un hecho que debe salir sin pensar (una tabla de multiplicar, sen 30°) |
 | **Calcular** | hay que ejecutar un procedimiento de varios pasos |
-| **Relacionar representaciones** | hay que pasar entre gráfica, ecuación, tabla y situación |
+| **Relacionar representaciones** | hay que pasar entre gráfica, ecuación, tabla, dibujo y situación |
 | **Justificar** | hay que decidir si algo es cierto, dónde está el error o por qué funciona |
 | **Modelar** | hay que llevar una situación real a matemáticas, o al revés |
+| **Elegir el método** | hay varios procedimientos posibles y el reto es saber cuál aplica |
 
-**Paso 2 — ¿En qué momento estamos?** Los cinco momentos son las zonas de la lección de 11
-bloques, más la evaluación.
+**Paso 2 — ¿En qué momento estamos?** Los momentos son las zonas de la lección de 11 bloques,
+más la evaluación.
 
 | Objetivo ↓ · Momento → | Abrir (`explorar`) | Construir (`construir`, `trampa`) | Practicar (`tu turno`) | Cerrar (`cerrar`) | Evaluar (examen, simulacro) |
 |---|---|---|---|---|---|
 | **Recordar** | A02 | A03 | A07 · A17 | A17 | A07 · A18 |
-| **Calcular** | A02 | A03 → A04 | A08 · A18 · A09 | A21 | A18 · A19 |
+| **Calcular** | A02 | A03 → A04 | A08 · A18 · A09 | A21 · A27 | A18 · A19 |
 | **Relacionar representaciones** | A01 | A01 · A11 | A11 · A12 · A16 | A15 | A11 · A16 |
-| **Justificar** | A02 | A04 · A05 | A09 · A13 · A10 | A22 | A13 · A09 |
-| **Modelar** | A06 + A01 | A15 | A15 · A16 | A21 | A16 |
+| **Justificar** | A02 | A04 · A05 | A09 · A13 · A10 · A25 | A22 | A13 · A09 |
+| **Modelar** | A06 + A01 · A23 | A15 · A23 | A15 · A16 · A28 | A21 · A27 | A16 |
+| **Elegir el método** | — | A05 | A24 | A24 · A27 | A24 · A19 |
+
+**A26 (¿qué tan seguro estás?)** se suma a cualquier A07, A08 o A13 de práctica; no cuenta como
+tipo aparte para la regla 4. **M01 (repaso espaciado)** no se elige: corre siempre (§ 3).
 
 **Paso 3 — Desempate** (en este orden):
 
@@ -43,7 +61,8 @@ bloques, más la evaluación.
 3. **Si la respuesta es una gráfica o una forma, no se pide en texto**: A15 o A11.
 4. **No más de 3 actividades seguidas del mismo tipo.**
 5. **Contra reloj (A17) solo para lo que ya se entendió**, nunca para un concepto nuevo.
-6. Si dos tipos empatan, el que la plataforma ya tiene (columna «Hoy» del § 3).
+6. **Si se puede medir de verdad, se mide** (A23) antes de dar los datos hechos.
+7. Si dos tipos empatan, el que la plataforma ya tiene (columna «Hoy» del § 4).
 
 ---
 
@@ -51,14 +70,15 @@ bloques, más la evaluación.
 
 ### Ritmo (atención)
 
-- **Ciclo corto**: cada actividad se resuelve en **menos de 90 segundos**. Lo largo se parte.
-- **Respuesta inmediata y con nombre**: al responder, el estudiante sabe en menos de un segundo si
-  acertó, y si no, **qué error cometió** (el distractor es un error con nombre).
+- **Ciclo corto**: cada actividad se resuelve en **menos de 90 segundos**. Lo largo se parte (A21,
+  A27 son cadenas de partes cortas; A23 y A28 son las únicas que pueden durar más).
+- **Respuesta inmediata y con nombre**: en menos de un segundo el estudiante sabe si acertó, y si
+  no, **qué error cometió** (el distractor es un error con nombre).
 - **Progreso visible**: barra del nodo y del nivel; cada acierto la mueve.
 - **Cambio de tipo cada 3 o 4 actividades** (desempate 4).
-- **Un momento de manipulación por nodo**: al menos una A01 o A15, donde el estudiante mueve
-  algo y la matemática responde.
-- **Pantallas cortas**: la consigna cabe en **40 palabras**; si necesita más, es una A16 con
+- **Un momento de manipulación por nodo**: al menos una A01, A15 o A23, donde el estudiante mueve
+  o mide algo y la matemática responde.
+- **Pantallas cortas**: la consigna cabe en **40 palabras**; si necesita más, es una A16 con la
   información aparte.
 
 ### Lenguaje y lore (acotación de Miller)
@@ -67,12 +87,13 @@ El lore se queda como **marco**: personaje, lugar y una escena corta que enganch
 
 1. **Ninguna consigna depende del lore**: si se borra la ambientación, la pregunta se sigue
    entendiendo y se resuelve igual.
-2. **Palabras de todos los días.** Prueba: *¿lo diría un muchacho de 15 años en Chigorodó?* Si
-   no, se cambia o se explica en la misma frase («un astrolabio, un disco para medir ángulos del
-   cielo»). Un objeto de época solo aparece si hay imagen.
+2. **Palabras de todos los días.** Prueba: *¿lo diría un muchacho de 15 años en Chigorodó?* (para
+   primaria, uno de 10). Si no, se cambia o se explica en la misma frase («un astrolabio, un disco
+   para medir ángulos del cielo»). Un objeto de época solo aparece si hay imagen.
 3. **Las palabras técnicas de matemáticas sí van**, porque son el contenido: se enseñan, no se
    evitan.
-4. **La escena de apertura tiene 3 frases como máximo**, y no hay lore en medio de la práctica.
+4. **La escena de apertura tiene 3 frases como máximo**, y no hay lore en medio de la práctica (la
+   excepción es A27, donde la historia es la que encadena los problemas).
 5. Hechos históricos solo como ambientación (como en V2-R15 (e)): nada de citas inventadas ni de
    cifras atribuidas sin fuente.
 
@@ -84,64 +105,73 @@ El lore se queda como **marco**: personaje, lugar y una escena corta que enganch
 
 ---
 
-## 3. El catálogo
+## 3. Mecánica transversal
+
+### M01 · Repaso espaciado
+- **Qué es**: las preguntas de nodos y niveles anteriores **vuelven** días después, mezcladas con
+  lo nuevo: una o dos de cada cinco en la práctica, más a menudo las que el estudiante falló y las
+  que acertó diciendo «adiviné» (A26).
+- **Por qué**: lo que se vuelve a recuperar de memoria con días de por medio dura mucho más que lo
+  practicado de corrido. Junto con la mezcla de tipos de problema (A24), es de lo que más evidencia
+  tiene a favor del aprendizaje que dura.
+- **Regla**: ningún nodo se da por aprendido solo con la práctica del día; su último chequeo es
+  una pregunta de repaso días después.
+- **Hoy**: 🔧. El selector adaptativo elige por dificultad (rating ± 250), no por tiempo
+  transcurrido ni por lo fallado antes.
+
+---
+
+## 4. El catálogo
 
 **Hoy**: ✅ la plataforma lo tiene · 🟡 se arma con lo que hay, con limitaciones · 🔧 requiere
 desarrollo. **Saber 11**: la competencia que más trabaja (Interpretación 34 %, Formulación 43 %,
-Argumentación 23 %).
+Argumentación 23 %). Los ejemplos de trigonometría y cálculo están en el catálogo de 10.° y 11.°;
+aquí van ejemplos de otras materias para mostrar que el tipo es general.
 
 ### Presentar y descubrir
 
 #### A01 · Manipula y observa
 - **Qué hace**: mueve un deslizador o arrastra un punto y mira qué cambia; luego responde qué
   pasó.
-- **Trigonometría**: gira el radio en el círculo unitario y ve cómo el seno sube y baja como la
-  altura del punto.
-- **Cálculo**: acerca el segundo punto al primero (h → 0) y ve la secante volverse tangente.
+- **Ejemplos**: (7.°) arrastra el numerador y el denominador y ve cómo cambia el trozo de pizza;
+  (9.°) mueve la pendiente de y = mx + b y ve girar la recta.
 - **Conviene cuando** el concepto es una **relación que cambia**: un parámetro, una función, un
-  límite. Gana a A03 cuando el estudiante puede descubrir la regla mirando.
+  límite, una proporción. Gana a A03 cuando el estudiante puede descubrir la regla mirando.
 - **No conviene** para hechos aislados ni definiciones de palabras.
-- **Duración**: 60–90 s. **Saber 11**: Interpretación. **Hoy**: 🔧 (gráfica interactiva, la misma
-  pieza de A15).
+- **Duración**: 60–90 s. **Saber 11**: Interpretación. **Hoy**: 🔧 (gráfica interactiva).
 
 #### A02 · Predice y comprueba
 - **Qué hace**: se compromete con una predicción antes de ver; se revela; explica la diferencia.
-- **Trigonometría**: «Si duplico el ángulo, ¿se duplica el seno?» → ve sen 60° ≠ 2·sen 30°.
-- **Cálculo**: «La velocidad media entre 0 y 2 s, ¿es el promedio de las velocidades en 0 y en 2?»
+- **Ejemplos**: (6.°) «¿multiplicar siempre agranda?» → prueba con 0,5; (estadística) «si
+  agrego un dato muy grande, ¿cambia más la media o la mediana?».
 - **Conviene cuando** hay un **error típico fuerte**: la predicción equivocada es el gancho.
 - **No conviene** si no hay intuición previa a la que apelar.
-- **Duración**: 45 s. **Saber 11**: Argumentación. **Hoy**: ✅ (es el «intento genuino» de
+- **Duración**: 45 s. **Saber 11**: Argumentación. **Hoy**: ✅ (el «intento genuino» de
   `explorar`).
 
 #### A03 · Ejemplo resuelto por pasos
 - **Qué hace**: ve una solución completa que se destapa paso a paso; en uno de los pasos completa
   él.
-- **Trigonometría**: resolver un triángulo con la ley del seno.
-- **Cálculo**: derivar un producto.
+- **Ejemplos**: (8.°) factorizar un trinomio; (7.°) resolver una regla de tres.
 - **Conviene** la **primera vez** con un procedimiento de varios pasos.
 - **No conviene** a quien ya lo domina: pasar a A08 o A18 (desempate 2).
 - **Duración**: 60–90 s. **Saber 11**: Formulación. **Hoy**: ✅ (`worked_examples`).
 
 #### A04 · Ejemplo con error (la trampa)
 - **Qué hace**: ve una solución con el error típico y debe encontrarlo y corregirlo.
-- **Trigonometría**: alguien escribe sen(a + b) = sen a + sen b.
-- **Cálculo**: alguien deriva (x² + 1)³ como 3(x² + 1)².
-- **Conviene** justo **después del primer ejemplo resuelto**, cuando el error focal del nodo es
-  el que se va a cometer.
-- **Duración**: 60 s. **Saber 11**: Argumentación. **Hoy**: ✅ (tarjeta `trap` de la zona
-  `trampa`).
+- **Ejemplos**: (8.°) alguien escribe (a + b)² = a² + b²; (6.°) alguien suma ½ + ⅓ = 2/5.
+- **Conviene** justo **después del primer ejemplo resuelto**, con el error focal del nodo.
+- **Duración**: 60 s. **Saber 11**: Argumentación. **Hoy**: ✅ (tarjeta `trap`).
 
 #### A05 · Dos caminos
 - **Qué hace**: compara dos métodos válidos y decide cuál conviene en un caso.
-- **Trigonometría**: altura de una torre con la ley del seno, o con dos triángulos rectángulos.
-- **Cálculo**: derivar (x + 1)(x − 1) con la regla del producto, o multiplicando primero.
+- **Ejemplos**: (9.°) un sistema 2 × 2 por sustitución o por igualación; (6.°) el MCM por listas
+  o por factorización prima.
 - **Conviene cuando** hay dos caminos y elegir bien es parte de saber.
 - **Duración**: 60–90 s. **Saber 11**: Formulación. **Hoy**: ✅ (`method_comparison`).
 
 #### A06 · Escena corta
 - **Qué hace**: lee 2 o 3 frases de la historia y una pregunta que abre el tema.
-- **Ejemplo**: «Un piloto ve la costa con un ángulo de 12° y, un kilómetro más adelante, de 20°. ¿Qué tan
-  lejos está?» (se resuelve más adelante).
 - **Conviene** solo **al abrir un nivel o un nodo**. Nunca en medio de la práctica.
 - **Duración**: 20 s. **Hoy**: ✅ (`kicker` y escena del nodo).
 
@@ -150,89 +180,127 @@ Argumentación 23 %).
 #### A07 · Selección única con errores con nombre
 - **Qué hace**: elige una opción; cada opción incorrecta es un error concreto, y la
   retroalimentación lo nombra.
-- **Trigonometría**: cos 120° → opciones ½ (olvidó el signo), −½, −√3/2 (confundió seno y
-  coseno), √3/2.
+- **Ejemplo**: (8.°) (x + 3)² → x² + 9 (olvidó el doble producto), x² + 6x + 9, x² + 3x + 9
+  (doble producto a medias), 2x + 6 (multiplicó por 2).
 - **Conviene** como **chequeo rápido** y para **diagnosticar qué error** comete.
 - **No conviene** cuando adivinar entre 4 es demasiado fácil: A08.
 - **Duración**: 20–40 s. **Saber 11**: todas (es el formato de la prueba). **Hoy**: ✅.
 
 #### A08 · Escribe el número
 - **Qué hace**: escribe el resultado.
-- **Cálculo**: pendiente de la tangente a y = x² en x = 3.
 - **Conviene** en cálculos donde las opciones regalarían la respuesta.
 - **Duración**: 30–60 s. **Saber 11**: Formulación. **Hoy**: ✅ con valor exacto; 🔧 con
-  tolerancia (necesaria para A14 y para resultados decimales).
+  tolerancia (necesaria para A14, A23 y resultados decimales).
 
 #### A09 · ¿En qué paso está el error?
 - **Qué hace**: ve una solución numerada y elige el paso donde está el error.
-- **Cálculo**: la inecuación que «resuelve» Ana pasando a multiplicar un negativo sin cambiar el
-  sentido (es el ejemplo del DBA 2 de 11.°).
-- **Trigonometría**: una verificación de identidad que divide por sen x sin advertir que puede ser
-  0.
+- **Ejemplos**: (8.°) una ecuación donde se «pasa a restar» un factor; (9.°) un sistema donde se
+  suma una ecuación con la otra sin multiplicar todo el renglón.
 - **Conviene** en procedimientos largos donde importa **validar**, no solo ejecutar.
-- **Duración**: 45–60 s. **Saber 11**: Argumentación. **Hoy**: 🟡 (selección única cuyas opciones
-  son los pasos).
+- **Duración**: 45–60 s. **Saber 11**: Argumentación. **Hoy**: 🟡 (selección única cuyas
+  opciones son los pasos).
 
 #### A10 · Ordena los pasos
 - **Qué hace**: recibe los pasos desordenados de una solución y los ordena; puede sobrar un paso
   falso.
-- **Trigonometría**: verificar tan x · cos x = sen x.
-- **Cálculo**: plantear y resolver una optimización.
-- **Conviene cuando** la **estructura** de la solución importa más que el cálculo
-  (demostraciones, identidades, planteamientos).
+- **Ejemplos**: (8.°) resolver 3(x − 2) = 2x + 1; (geometría) una demostración de congruencia.
+- **Conviene cuando** la **estructura** de la solución importa más que el cálculo.
 - **Duración**: 60 s. **Saber 11**: Formulación. **Hoy**: 🔧 (arrastrar para ordenar).
 
 #### A11 · Empareja representaciones
-- **Qué hace**: une cada gráfica con su ecuación, o cada situación con su gráfica.
-- **Trigonometría**: y = 2 sen x, y = sen 2x, y = sen x + 2 ↔ tres gráficas.
-- **Cálculo**: tres funciones ↔ las gráficas de sus derivadas.
+- **Qué hace**: une cada gráfica con su ecuación, cada tabla con su situación, cada fracción con
+  su dibujo.
+- **Ejemplos**: (6.°) ¾, 0,75, 75 % y un dibujo; (estadística) cuatro conjuntos de datos y sus
+  diagramas de caja.
 - **Conviene** para **pasar entre representaciones**, lo que Saber 11 más pregunta.
 - **Duración**: 45–75 s. **Saber 11**: Interpretación. **Hoy**: 🟡 (una selección por pareja);
   🔧 (emparejar en una sola pantalla).
 
 #### A12 · Clasifica arrastrando
 - **Qué hace**: arrastra tarjetas a grupos.
-- **Trigonometría (cónicas)**: ecuaciones a «circunferencia», «parábola», «elipse», «hipérbola».
-- **Cálculo**: funciones a «continua en x = 2», «hueco», «salto», «asíntota».
+- **Ejemplos**: números a ℕ, ℤ, ℚ, 𝕀; variables a «cualitativa» o «cuantitativa».
 - **Conviene** para **distinguir conceptos parecidos**.
 - **Duración**: 45–75 s. **Saber 11**: Interpretación. **Hoy**: 🟡 (`multi_select` por fila, como
   en el clasificador de conjuntos); 🔧 (arrastrar: estaba en el diseño original y se omitió).
 
 #### A13 · Verdadero o falso, y por qué
 - **Qué hace**: decide si una afirmación general es cierta y luego elige la razón correcta.
-- **Trigonometría**: «sen² x + cos² x = 1 para todo x» → cierto, y la razón es el teorema de
-  Pitágoras en el círculo unitario.
-- **Cálculo**: «Si f es continua en a, es derivable en a» → falso; la razón es |x| en 0.
+- **Ejemplo**: (7.°) «todo número negativo elevado al cuadrado es negativo» → falso; la razón es
+  (−3)² = 9.
 - **Conviene** para **argumentación**. La segunda pregunta quita el 50 % de adivinar.
 - **Duración**: 40 s. **Saber 11**: Argumentación. **Hoy**: 🟡 (dos selecciones seguidas).
 
 #### A14 · Estima antes de calcular
 - **Qué hace**: da un valor aproximado (o lo marca en una recta) antes de calcular.
-- **Trigonometría**: «¿Más o menos cuánto mide este ángulo?»; «¿sen 50° es mayor o menor que
-  0,7?»
-- **Cálculo**: estimar un límite con una tabla; estimar la pendiente en un punto de una gráfica.
-- **Conviene** para **sentido numérico**, límites y razón de cambio (DBA 6 de 10.°, DBA 4 de
-  11.°).
+- **Ejemplos**: (6.°) ¿dónde cae 7/8 en la recta?; (estadística) ¿más o menos cuál es el promedio
+  de esta tabla?
+- **Conviene** para **sentido numérico** y para detectar resultados absurdos.
 - **Duración**: 20–30 s. **Saber 11**: Formulación. **Hoy**: 🔧 (número con tolerancia o recta
   numérica).
 
-#### A15 · Construye en la gráfica ★ actividad diferenciadora
-Ver § 4.
+#### A15 · Construye en la gráfica
+- **Qué hace**: el estudiante mueve parámetros, puntos o rectas hasta que la gráfica cumpla una
+  condición; se comprueba con tolerancia.
+- **Ejemplos**: (9.°) mover la recta para que pase por dos puntos; (estadística) dibujar el
+  histograma con las alturas correctas.
+- **Conviene** cuando **la respuesta es una gráfica** o cuando hay que ajustar un modelo a datos.
+- **Duración**: 60–90 s. **Saber 11**: Interpretación y Formulación. **Hoy**: 🔧 (la misma pieza
+  de A01). Es la diferenciadora de 10.° y 11.° (ver el catálogo específico).
 
 #### A16 · Situación con información (tipo Saber 11)
 - **Qué hace**: lee una tabla, una gráfica o un texto corto y responde 1 a 3 preguntas sobre él.
-- **Ejemplo**: una tabla de la altura de la marea cada hora: «¿cada cuánto se repite?», «¿cuál
-  función la describe?».
 - **Conviene** para **transferir** y para entrenar la lectura de información, que es la mitad de
   Saber 11.
 - **Duración**: 60–120 s. **Saber 11**: Interpretación. **Hoy**: ✅ (enunciado con imagen o
   tabla).
 
+#### A23 · Laboratorio con el celular
+- **Qué hace**: usa el celular como instrumento (sensor de inclinación, acelerómetro, cronómetro,
+  cámara) para **medir algo real** y luego trabaja con su propia medida.
+- **Ejemplos**: (7.°) medir el tiempo de una caída y hacer la tabla; (estadística) medir 20 veces
+  lo mismo y estudiar la dispersión; (geometría) medir ángulos del aula.
+- **Conviene cuando** la magnitud **se puede medir de verdad** en el colegio, y cuando el objetivo
+  incluye la **precisión de la medición** (comparar con otro instrumento o con un compañero).
+- **No conviene** si el fenómeno no se puede reproducir en clase o el sensor no es fiable para esa
+  medida.
+- **Duración**: 5–10 min, fuera del ciclo de 90 s (es una salida al patio). **Saber 11**:
+  Formulación. **Hoy**: 🔧 (lectura de sensores del navegador; en iPhone el estudiante debe dar
+  permiso; usa la gráfica de A15 para los datos).
+
+#### A24 · ¿Qué herramienta uso?
+- **Qué hace**: ve varios problemas **mezclados** y, sin resolverlos, dice qué método aplica a
+  cada uno.
+- **Ejemplos**: (8.°) factor común, diferencia de cuadrados o trinomio; (9.°) sustitución o
+  igualación; (estadística) media o mediana para describir estos datos.
+- **Conviene** después de que se aprendieron **dos o más métodos** del mismo tipo de problema:
+  mezclar tipos es de lo que más ayuda en matemáticas, y el libro nunca lo hace porque el capítulo
+  ya dice qué método usar.
+- **Duración**: 45–60 s por grupo de 3 o 4 problemas. **Saber 11**: Formulación. **Hoy**: 🟡
+  (selección única; el nodo G05 de álgebra ya lo hace).
+
+#### A25 · Construye un ejemplo
+- **Qué hace**: produce un ejemplo que cumpla condiciones; vale cualquier respuesta correcta,
+  porque se revisa la propiedad y no una respuesta única.
+- **Ejemplos**: (7.°) «escribe una fracción entre ⅓ y ½»; (8.°) «escribe un trinomio que sea
+  cuadrado perfecto»; (estadística) «escribe 5 datos con media 6 y mediana 4».
+- **Conviene** para comprobar que se entiende la **definición**, no solo el procedimiento; y como
+  contraejemplo («escribe un número que no cumpla…»).
+- **Duración**: 45–60 s. **Saber 11**: Argumentación. **Hoy**: 🔧 (un verificador por propiedad
+  para cada caso).
+
+#### A26 · ¿Qué tan seguro estás?
+- **Qué hace**: antes de ver si acertó, marca «seguro», «dudo» o «adiviné».
+- **Conviene** en la práctica, sumado a A07, A08 o A13: un error cometido con mucha seguridad, una
+  vez corregido, se recuerda mejor; y el docente ve quién cree saber y no sabe. Alimenta M01.
+- **No conviene** en exámenes ni en contra reloj.
+- **Duración**: +3 s. **Hoy**: 🟡 (existe en la trampa, `confidence_prompt`); 🔧 (en toda la
+  práctica, guardado).
+
 ### Retar y evaluar
 
 #### A17 · Ronda contra reloj
 - **Qué hace**: responde tantas como pueda en 60 s; la racha suma.
-- **Trigonometría**: valores del círculo unitario. **Cálculo**: derivadas inmediatas.
+- **Ejemplos**: tablas de multiplicar, conversión fracción–decimal–porcentaje.
 - **Conviene** para volver **automático** lo ya entendido. Es el formato que más compite con las
   redes por la atención: usarlo como premio al cerrar, no como entrada.
 - **Duración**: 60 s. **Hoy**: 🟡 (la Liga, entre dos); 🔧 (ronda individual dentro de la lección).
@@ -240,19 +308,18 @@ Ver § 4.
 #### A18 · Pregunta paramétrica
 - **Qué hace**: la misma pregunta con otros números cada vez; las opciones incorrectas se calculan
   con el error con nombre aplicado a esos números.
-- **Ejemplo**: «Un poste de *h* m da una sombra de *s* m…» con *h* y *s* sorteados en rangos que
+- **Ejemplo**: (7.°) «un descuento del *p* % sobre *x* pesos» con *p* y *x* sorteados en rangos que
   conservan la dificultad.
 - **Conviene** para **practicar muchas veces sin memorizar la respuesta** y en exámenes, donde
   copiar deja de servir.
 - **Hoy**: 🔧 (hoy cada pregunta es un texto fijo).
 
 #### A19 · Examen por secciones sorteadas
-- **Qué hace** (el docente): arma secciones (naturales, enteros, racionales, reales) con varias
-  preguntas cada una; cada estudiante recibe una al azar de cada sección, en orden distinto y con
-  las opciones en orden distinto.
+- **Qué hace** (el docente): arma secciones con varias preguntas cada una; cada estudiante recibe
+  una al azar de cada sección, en orden distinto y con las opciones en orden distinto.
 - **Conviene** en evaluaciones programadas.
-- **Hoy**: 🟡 (orden de preguntas y opciones ya cambia por estudiante; el sorteo actual es por
-  franjas de dificultad, no por sección); 🔧 (sorteo por sección).
+- **Hoy**: 🟡 (el orden de preguntas y de opciones ya cambia por estudiante; el sorteo actual es
+  por franjas de dificultad, no por sección); 🔧 (sorteo por sección).
 
 #### A20 · Duelo de la Liga
 - **Qué hace**: partida contra un compañero de nivel parecido.
@@ -260,11 +327,9 @@ Ver § 4.
 - **Hoy**: ✅.
 
 #### A21 · Reto del cierre
-- **Qué hace**: un problema más rico que junta lo del nodo o del nivel, en 2 o 3 partes.
-- **Trigonometría**: calcular la distancia a la costa con dos observaciones (vuelve la escena de
-  A06).
-- **Cálculo**: la caja de volumen máximo.
-- **Conviene** al **cerrar**: la escena de apertura se resuelve aquí.
+- **Qué hace**: un problema más rico que junta lo del nodo o del nivel, en 2 o 3 partes; resuelve
+  la escena de apertura (A06).
+- **Conviene** al **cerrar**.
 - **Duración**: 2–3 min. **Saber 11**: Formulación. **Hoy**: 🟡 (práctica en partes).
 
 #### A22 · Explícalo
@@ -272,25 +337,24 @@ Ver § 4.
 - **Conviene** **una vez por nodo**, en el punto focal.
 - **Hoy**: ✅ (`self_explanation`).
 
----
+#### A27 · Misión encadenada
+- **Qué hace**: una cadena de 3 a 5 problemas donde **la respuesta de cada uno abre el
+  siguiente**, como un cuarto de escape; la historia es la que los une.
+- **Ejemplo**: (6.°) el código del candado es el MCM de los turnos de tres guardias; con él se abre
+  la caja que trae el siguiente problema.
+- **Conviene** al **cerrar un nivel**: junta temas, y es donde el lore trabaja a favor.
+- **No conviene** si un error al principio bloquea todo: cada eslabón da una pista tras dos
+  intentos fallidos.
+- **Duración**: 4–8 min. **Saber 11**: Formulación. **Hoy**: 🔧 (extensión de A21).
 
-## 4. La actividad diferenciadora: construir en la gráfica (A15)
-
-Es la que no habíamos tenido: **el estudiante mueve la matemática con el dedo y la situación
-responde**. Cumple los DBA donde más falta hacía (DBA 4 y 7 de 10.°, DBA 5 de 11.°), dura menos de
-90 segundos y se siente como un juego, sin ser un adorno.
-
-| Variante | Qué mueve el estudiante | Qué se comprueba | Dónde |
-|---|---|---|---|
-| **Ajusta la curva** | deslizadores de amplitud, periodo, desfase y altura de y = a·sen(b(x − c)) + d | que la curva pase por los puntos de datos reales, con tolerancia | 10.° N2: altura del sol al mediodía a lo largo del año, marea en un puerto, una rueda que gira |
-| **Pon el punto** | un punto en el círculo unitario o en una gráfica | el ángulo o el valor pedido | 10.° N1–N2 |
-| **Atrapa la cónica** | foco, vértice o semiejes | que la cónica pase por los puntos (una órbita, una trayectoria) | 10.° N4 |
-| **Pon la tangente** | una recta que gira alrededor de un punto de la curva | que la pendiente coincida con la derivada, con tolerancia | 11.° N4 |
-| **Dibuja la derivada** | puntos de la gráfica de f′ a partir de la de f | signo y ceros de f′ en el lugar correcto | 11.° N4 (aplicaciones) |
-
-Respuesta inmediata: la curva cambia de color al acercarse; al fallar se dice qué parámetro está
-lejos («el periodo está bien, la altura no»). Requiere **una pieza nueva de gráfica interactiva**
-que sirve para A01, A14 y A15: es la primera prioridad de desarrollo del catálogo.
+#### A28 · Información partida
+- **Qué hace**: dos estudiantes tienen **cada uno la mitad de los datos**; ninguno resuelve solo.
+- **Ejemplos**: (6.°) uno tiene el precio y el otro el descuento; (estadística) cada uno tiene la
+  mitad de una encuesta.
+- **Conviene** para el **trabajo colaborativo** (logros del «Ser» de las mallas) y para que
+  explicar sea necesario. Es el único modo cooperativo: la Liga es competitiva.
+- **Duración**: 5 min. **Saber 11**: Formulación. **Hoy**: 🔧 (emparejar estudiantes en tiempo
+  real; puede reutilizar lo que hace la Liga).
 
 ---
 
@@ -298,48 +362,52 @@ que sirve para A01, A14 y A15: es la primera prioridad de desarrollo del catálo
 
 | # | Pieza | Habilita | Por qué en este orden |
 |---|---|---|---|
-| 1 | Gráfica interactiva (deslizadores, puntos, recta que gira, comprobación con tolerancia) | A01, A14, A15 | Es la diferenciadora y la que piden los DBA de 10.° y 11.° |
-| 2 | Pregunta paramétrica (plantilla con variables, respuesta y distractores calculados) | A18, A19 | Práctica sin memorizar y exámenes donde copiar no sirve |
-| 3 | Arrastrar (ordenar, emparejar, clasificar) sobre una sola base | A10, A11, A12 | Tres tipos con un desarrollo |
-| 4 | Número con tolerancia | A08, A14 | Pequeño; lo necesitan 1 y los decimales |
-| 5 | Sorteo por secciones y registro de salidas del examen | A19 | Exámenes del docente (spec 006) |
-| 6 | Ronda contra reloj individual | A17 | Motivación al cerrar |
+| 1 | Gráfica interactiva (deslizadores, puntos, recta que gira, comprobación con tolerancia) | A01, A14, A15; muestra los datos de A23 | La diferenciadora de 10.° y 11.°, y la que piden sus DBA |
+| 2 | Pregunta paramétrica (plantilla con variables, respuesta y distractores calculados) | A18, A19 | Práctica sin memorizar; exámenes donde copiar no sirve |
+| 3 | Repaso espaciado en el selector | M01 | Lo que más ayuda a que dure lo aprendido; sin pantallas nuevas |
+| 4 | Arrastrar (ordenar, emparejar, clasificar) sobre una sola base | A10, A11, A12 | Tres tipos con un desarrollo |
+| 5 | Número con tolerancia y seguridad en toda la práctica | A08, A14, A23, A26 | Pequeños |
+| 6 | Sensores del celular | A23 | Pequeño una vez exista 1 |
+| 7 | Sorteo por secciones y registro de salidas del examen | A19 | Exámenes del docente (spec 006) |
+| 8 | Verificador por propiedad | A25 | Un verificador por familia de ejemplos |
+| 9 | Ronda contra reloj individual y misión encadenada | A17, A27 | Motivación al cerrar |
+| 10 | Modo cooperativo | A28 | El más costoso |
 
 Cada pieza es una entrega de spec (003 para la lección, 008 para el banco, 006 para los
-exámenes), con sus pruebas, como el resto del proyecto.
+exámenes, 001 para el selector), con sus pruebas, como el resto del proyecto.
 
 ---
 
-## 6. Marco histórico de 10.° y 11.°
+## 6. Agregar un tipo nuevo
 
-**11.° — Cálculo** (decidido): la época de **Newton y Leibniz** (1665–1700).
+1. Darle el siguiente código libre (A29…; M02… si es una mecánica que corre sola).
+2. Escribir su ficha en el § 4 con los mismos campos: qué hace, ejemplos de al menos dos materias o
+   grados, cuándo conviene, cuándo no, duración, Saber 11, hoy.
+3. Ubicarlo en la tabla del § 1 y, si necesita desarrollo, en el § 5.
+4. Solo entonces usarlo en un catálogo específico.
 
-**10.° — Trigonometría** (propuesta): **de los pilotos a Kepler, 1500–1610**. Termina donde
-empieza 11.°: *Kepler describió las órbitas; Newton explicó por qué*. Cada periodo es una
-estación del viaje y su matemática es la que de verdad se usó allí:
+---
 
-| Nivel | Escena | La matemática que se usaba |
-|---|---|---|
-| N1 · Ángulos y triángulos | La escuela de pilotos (Sevilla, la Casa de Contratación, fundada en 1503) y la llegada al golfo de Urabá (1510) | medir la altura del sol para saber la latitud; la distancia a la costa con dos observaciones |
-| N2 · Funciones trigonométricas | Los diarios de navegación | la altura del sol al mediodía a lo largo del año y las mareas: fenómenos que se repiten («Ajusta la curva») |
-| N3 · Identidades y ecuaciones | El observatorio de Tycho Brahe en la isla de Hven (1576–1597) | **multiplicar números enormes con una identidad** (prostaféresis: cos A · cos B = ½[cos(A − B) + cos(A + B)]), antes de que existieran los logaritmos |
-| N4 · Cónicas | Kepler con los datos de Tycho (Praga, publicado en 1609) | la órbita de Marte no es un círculo: es una **elipse**; la sombra de un reloj de sol dibuja una **hipérbola** en un día; la bala de cañón traza una **parábola** (Galileo, 1638) |
+## 7. Plantilla de un catálogo específico
 
-Por qué esta y no otra:
-- **Es cronológica**: 10.° (1500–1610) desemboca en 11.° (1665–1700).
-- **Es local**: el golfo de Urabá queda muy cerca de Chigorodó.
-- **La matemática es real**, no decorado: la identidad de N3 fue de verdad una máquina de
-  calcular, y la elipse de N4 es la que Newton explicará en 11.°.
-- No repite escenarios: Grecia es preálgebra y Bagdad es álgebra.
+```markdown
+# Catálogo de actividades — <materias y grados>
 
-Cuidados:
-- Urabá en 1510 es también la llegada de la conquista. El foco es **la medición y el mar**, no la
-  conquista. Si se incluye a los pueblos del golfo (gunadule, emberá, zenú), que sea con fuentes
-  que revise un docente; no se inventan saberes.
-- Las palabras del oficio (astrolabio, ballestilla, cuadrante) solo con imagen y explicadas en la
-  misma frase (§ 2, regla 2).
+Capa específica del catálogo general (Implementacion/CATALOGO_ACTIVIDADES.md).
 
-Alternativa considerada: la **Expedición Geodésica** a los Andes (1735–1744), que midió la forma
-de la Tierra con cadenas de triángulos para poner a prueba a Newton. Es andina y muy
-trigonométrica, pero ocurre **después** de Newton: el orden 10.° → 11.° iría hacia atrás en el
-tiempo. Queda como posible escena del reto de cierre de 11.°.
+## 1. Marco narrativo
+Época y lugar por nivel; la matemática que de verdad se usaba allí; cuidados.
+
+## 2. Ejemplos por tipo
+| Código | <Materia 1> | <Materia 2> |   (solo los tipos que se van a usar)
+
+## 3. La actividad diferenciadora de estas materias
+Variantes, qué se mueve, qué se comprueba, dónde.
+
+## 4. Plan por nivel
+Por nivel: qué tipos van en cada zona (explorar, construir, trampa, tu turno, cerrar) y en la
+evaluación. Respeta las reglas del § 2 del general (un momento de manipulación por nodo, no más
+de 3 seguidas del mismo tipo).
+
+## 5. Qué desarrollo necesitan estas materias primero
+```
