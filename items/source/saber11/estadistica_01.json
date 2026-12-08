@@ -1,0 +1,384 @@
+{
+ "items": [
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "representación de datos en tablas y gráficas",
+   "content": "La gráfica muestra los kilogramos de material reciclable recogidos por un barrio durante cuatro días. ¿Cuántos kilogramos más se recogieron el jueves que el martes?",
+   "options": [
+    "$7$ kg",
+    "$10$ kg",
+    "$13$ kg",
+    "$43$ kg"
+   ],
+   "correct_option": "$7$ kg",
+   "difficulty": 800,
+   "image": "estadistica_01_01.png",
+   "competencia": "interpretacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "varianza, percentiles, mediana y correlación",
+   "content": "Diez personas registran los libros leídos en un mes: tres leyeron $2$ libros, cinco leyeron $4$ y dos leyeron $6$. ¿Cuál es la mediana del número de libros leídos?",
+   "options": [
+    "$5$",
+    "$4$",
+    "$3$",
+    "$3{,}8$"
+   ],
+   "correct_option": "$4$",
+   "difficulty": 1000,
+   "competencia": "interpretacion",
+   "contexto": "personal",
+   "generico": false,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "varianza, percentiles, mediana y correlación",
+   "content": "En una lista de cien tiempos de recorrido ordenados de menor a mayor, el dato que ocupa la posición $75$ es $42$ minutos. ¿Qué afirmación se deduce necesariamente?",
+   "options": [
+    "Por lo menos $75$ recorridos duraron más de $42$ minutos.",
+    "Todos los recorridos duraron menos de $42$ minutos.",
+    "Por lo menos $75$ recorridos duraron como máximo $42$ minutos.",
+    "Exactamente $75$ recorridos duraron $42$ minutos."
+   ],
+   "correct_option": "Por lo menos $75$ recorridos duraron como máximo $42$ minutos.",
+   "difficulty": 1100,
+   "competencia": "interpretacion",
+   "contexto": "comunitario",
+   "generico": false,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "población, muestra e inferencia",
+   "content": "Un colegio tiene $900$ estudiantes. Para estudiar sus hábitos de transporte se eligen al azar $90$ de la lista completa y se les encuesta. ¿Cuál es la muestra del estudio?",
+   "options": [
+    "Los $900$ estudiantes del colegio.",
+    "Los medios de transporte disponibles.",
+    "Los $810$ estudiantes no encuestados.",
+    "Los $90$ estudiantes encuestados."
+   ],
+   "correct_option": "Los $90$ estudiantes encuestados.",
+   "difficulty": 850,
+   "competencia": "interpretacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "estimación del error",
+   "content": "Una encuesta estima un apoyo del $52\\,\\%$ a una propuesta, con margen de error de $3$ puntos porcentuales. Al sumar y restar ese margen a la estimación, ¿qué intervalo se obtiene?",
+   "options": [
+    "Del $49\\,\\%$ al $55\\,\\%$.",
+    "Del $50{,}44\\,\\%$ al $53{,}56\\,\\%$.",
+    "Del $3\\,\\%$ al $52\\,\\%$.",
+    "Del $52\\,\\%$ al $55\\,\\%$."
+   ],
+   "correct_option": "Del $49\\,\\%$ al $55\\,\\%$.",
+   "difficulty": 1100,
+   "competencia": "interpretacion",
+   "contexto": "comunitario",
+   "generico": false,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "varianza, percentiles, mediana y correlación",
+   "content": "La gráfica relaciona las horas de uso de cinco baterías y su carga restante. ¿Qué describe mejor la asociación observada?",
+   "options": [
+    "No se observa ninguna asociación.",
+    "A más horas de uso, menor carga restante.",
+    "A más horas de uso, mayor carga restante.",
+    "La carga permanece constante."
+   ],
+   "correct_option": "A más horas de uso, menor carga restante.",
+   "difficulty": 1000,
+   "image": "estadistica_01_06.png",
+   "competencia": "interpretacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "promedio y rango",
+   "content": "Los tiempos, en minutos, de cinco entregas fueron $12$, $15$, $11$, $18$ y $14$. ¿Cuál es el rango de estos tiempos?",
+   "options": [
+    "$6$ minutos",
+    "$18$ minutos",
+    "$7$ minutos",
+    "$14$ minutos"
+   ],
+   "correct_option": "$7$ minutos",
+   "difficulty": 800,
+   "competencia": "interpretacion",
+   "contexto": "laboral",
+   "generico": true,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "promedio y rango",
+   "content": "Cuatro notas tienen promedio $3{,}8$. Para que el promedio de las cinco notas sea $4{,}0$, ¿qué nota se necesita en la quinta evaluación?",
+   "options": [
+    "$4{,}2$",
+    "$4{,}0$",
+    "$3{,}8$",
+    "$4{,}8$"
+   ],
+   "correct_option": "$4{,}8$",
+   "difficulty": 1050,
+   "competencia": "formulacion",
+   "contexto": "personal",
+   "generico": true,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "conteos con principios de suma y multiplicación",
+   "content": "Un restaurante permite armar un menú con una de tres sopas y uno de cuatro platos principales. También ofrece dos menús especiales que no llevan sopa ni se combinan con las otras opciones. ¿Cuántos menús distintos se pueden elegir?",
+   "options": [
+    "$14$",
+    "$9$",
+    "$12$",
+    "$24$"
+   ],
+   "correct_option": "$14$",
+   "difficulty": 900,
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": true,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "probabilidad",
+   "content": "Una caja contiene cuatro pilas nuevas y dos usadas, indistinguibles al tacto. Se sacan dos pilas al azar sin devolver la primera. ¿Cuál es la probabilidad de que ambas sean nuevas?",
+   "options": [
+    "$\\dfrac{1}{3}$",
+    "$\\dfrac{2}{5}$",
+    "$\\dfrac{4}{9}$",
+    "$\\dfrac{2}{3}$"
+   ],
+   "correct_option": "$\\dfrac{2}{5}$",
+   "difficulty": 1250,
+   "competencia": "formulacion",
+   "contexto": "personal",
+   "generico": true,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "combinaciones y permutaciones",
+   "content": "De siete voluntarios se elige un comité de tres personas, sin cargos distintos. ¿Cuántos comités diferentes pueden formarse?",
+   "options": [
+    "$21$",
+    "$343$",
+    "$35$",
+    "$210$"
+   ],
+   "correct_option": "$35$",
+   "difficulty": 1200,
+   "competencia": "formulacion",
+   "contexto": "comunitario",
+   "generico": false,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "combinaciones y permutaciones",
+   "content": "En una competencia con seis finalistas, ¿de cuántas maneras se pueden asignar oro, plata y bronce si cada finalista recibe como máximo una medalla?",
+   "options": [
+    "$20$",
+    "$18$",
+    "$216$",
+    "$120$"
+   ],
+   "correct_option": "$120$",
+   "difficulty": 1150,
+   "competencia": "formulacion",
+   "contexto": "comunitario",
+   "generico": false,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "conjuntos: unión, intersección y contenencia",
+   "content": "De $40$ familias, $22$ tienen bicicleta, $17$ motocicleta y $9$ ambas. ¿Cuántas no tienen ninguno de esos dos vehículos?",
+   "options": [
+    "$10$",
+    "$1$",
+    "$9$",
+    "$30$"
+   ],
+   "correct_option": "$10$",
+   "difficulty": 1100,
+   "competencia": "formulacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "varianza, percentiles, mediana y correlación",
+   "content": "Los errores de medición de cuatro piezas, en milímetros, son $1$, $1$, $3$ y $3$. Se define la varianza como el promedio de los cuadrados de las diferencias respecto a la media de estos cuatro datos. ¿Cuál es la varianza?",
+   "options": [
+    "$0$ mm$^2$",
+    "$1$ mm$^2$",
+    "$2$ mm$^2$",
+    "$4$ mm$^2$"
+   ],
+   "correct_option": "$1$ mm$^2$",
+   "difficulty": 1300,
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": false,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "población, muestra e inferencia",
+   "content": "En una muestra aleatoria de $200$ hogares de un municipio, $70$ separan residuos. Al aplicar esa proporción a los $1\\,800$ hogares del municipio, ¿cuántos se estima que separan residuos?",
+   "options": [
+    "$1\\,260$ hogares",
+    "$70$ hogares",
+    "$630$ hogares",
+    "$700$ hogares"
+   ],
+   "correct_option": "$630$ hogares",
+   "difficulty": 1100,
+   "competencia": "formulacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "promedio y rango",
+   "content": "Un taller registró un promedio de $18$ minutos por reparación en $12$ reparaciones y otro promedio de $24$ minutos en $8$ reparaciones. ¿Cuál es el promedio de tiempo de las $20$ reparaciones juntas?",
+   "options": [
+    "$21$ minutos",
+    "$42$ minutos",
+    "$21{,}6$ minutos",
+    "$20{,}4$ minutos"
+   ],
+   "correct_option": "$20{,}4$ minutos",
+   "difficulty": 1250,
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": true,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "población, muestra e inferencia",
+   "content": "Para estimar cuántos habitantes de una ciudad usan bicicleta, se encuesta únicamente a quienes llegan a un cicloparqueadero. Se afirma que el porcentaje obtenido representa a toda la ciudad. ¿Cuál es la objeción más pertinente?",
+   "options": [
+    "La selección favorece a usuarios de bicicleta y puede sesgar la estimación.",
+    "Una encuesta nunca puede aportar información sobre una ciudad.",
+    "Es obligatorio encuestar exactamente a la mitad de los habitantes.",
+    "Todo porcentaje calculado con datos reales representa a la población."
+   ],
+   "correct_option": "La selección favorece a usuarios de bicicleta y puede sesgar la estimación.",
+   "difficulty": 1200,
+   "competencia": "argumentacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "varianza, percentiles, mediana y correlación",
+   "content": "En varios barrios, durante los días más calurosos aumentan tanto la venta de helados como el uso de piscinas. Un estudiante concluye que comprar helado causa que las personas usen piscinas. ¿Por qué no está justificada la conclusión?",
+   "options": [
+    "La conclusión solo falla porque las ventas no se expresan en porcentajes.",
+    "La asociación puede explicarse por la temperatura y no demuestra causalidad.",
+    "Dos cantidades que aumentan juntas nunca están relacionadas.",
+    "La causalidad se demuestra siempre con dos variables que aumentan."
+   ],
+   "correct_option": "La asociación puede explicarse por la temperatura y no demuestra causalidad.",
+   "difficulty": 1250,
+   "competencia": "argumentacion",
+   "contexto": "comunitario",
+   "generico": false,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "promedio y rango",
+   "content": "Cinco trabajadores reciben al día $60$, $60$, $60$, $60$ y $300$ miles de pesos. El empleador afirma: «Como el promedio es $108$ mil, la mayoría recibe al menos $108$ mil». ¿Qué evaluación es correcta?",
+   "options": [
+    "Es verdadera: todo pago debe ser mayor o igual que el promedio.",
+    "Es falsa: el promedio de los pagos es $60$ mil pesos.",
+    "Es falsa: cuatro de los cinco pagos están por debajo del promedio.",
+    "Es verdadera: el promedio siempre coincide con el pago más frecuente."
+   ],
+   "correct_option": "Es falsa: cuatro de los cinco pagos están por debajo del promedio.",
+   "difficulty": 1250,
+   "competencia": "argumentacion",
+   "contexto": "laboral",
+   "generico": true,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "probabilidad",
+   "content": "Una moneda equilibrada ha caído en cara en cuatro lanzamientos independientes. Una persona dice que la probabilidad de sello en el siguiente es mayor que $\\dfrac{1}{2}$. ¿Cuál razón permite evaluar su afirmación?",
+   "options": [
+    "Es verdadera: los resultados obligan a compensar las caras.",
+    "Es verdadera: después de cuatro caras la probabilidad de sello es $1$.",
+    "Es falsa: después de cuatro caras la probabilidad de sello es $0$.",
+    "Es falsa: la independencia mantiene la probabilidad de sello en $\\dfrac{1}{2}$."
+   ],
+   "correct_option": "Es falsa: la independencia mantiene la probabilidad de sello en $\\dfrac{1}{2}$.",
+   "difficulty": 1100,
+   "competencia": "argumentacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "estimación del error",
+   "content": "Dos sondeos independientes estiman el apoyo a una propuesta: $48\\,\\%$ y $51\\,\\%$, cada uno con margen de $3$ puntos porcentuales. Se afirma que esos resultados por sí solos prueban un aumento real. ¿Qué limita esa conclusión?",
+   "options": [
+    "Los intervalos de $45\\,\\%$ a $51\\,\\%$ y de $48\\,\\%$ a $54\\,\\%$ se superponen; los valores centrales no bastan para probar el aumento.",
+    "Los márgenes iguales obligan a que los porcentajes verdaderos sean idénticos.",
+    "Todo cambio de $3$ puntos porcentuales se debe necesariamente a un error.",
+    "El segundo sondeo prueba que exactamente el $51\\,\\%$ de la población apoya la propuesta."
+   ],
+   "correct_option": "Los intervalos de $45\\,\\%$ a $51\\,\\%$ y de $48\\,\\%$ a $54\\,\\%$ se superponen; los valores centrales no bastan para probar el aumento.",
+   "difficulty": 1500,
+   "competencia": "argumentacion",
+   "contexto": "comunitario",
+   "generico": false,
+   "fuente": "propia"
+  }
+ ]
+}
