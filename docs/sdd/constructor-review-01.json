@@ -1,0 +1,2547 @@
+{
+ "date": "2026-12-08",
+ "purpose": "Review evidence for the planner; this file is not a question batch or a runtime input.",
+ "planner_context": {
+  "repository": "LuisJRubioH/LevelUp-ELO",
+  "branch": "claude/quirky-cerf-4zdhsb",
+  "map_path": "Implementacion/MALLAS_10_11_BRECHAS_Y_MAPA.md",
+  "map_blob_sha": "d02b98e0553b34a6a76919e9df6042f5994795f6",
+  "original_checker_sha256": "8042928b8bc41db3ae25eec988431f530f6f8d477365b1b9887f25478dafc516"
+ },
+ "status": "constructor review; owner decisions and empirical difficulty calibration remain separate",
+ "evidence_policy": "Distractor explanations describe possible error procedures, not measured diagnoses of students. Entries marked weak need editorial review.",
+ "sources": [
+  {
+   "path": "items/source/saber11/estadistica_01.json",
+   "sha256": "689e6b61125f091f62b839d851edca2e1340b24d2a4d771f15357c783c9ab17a"
+  },
+  {
+   "path": "items/source/saber11/algebra_calculo_01.json",
+   "sha256": "94742524a4570298ed9f07ca5fee985100589fe1a2c2fd966437bbbd1ad38b52"
+  },
+  {
+   "path": "items/source/saber11/geometria_01.json",
+   "sha256": "e8472429610154609703f125d95114e58c6f220f6094fa172ce4ce025bb9d358"
+  },
+  {
+   "path": "items/source/mapa_10_11/asignacion_existentes.json",
+   "sha256": "287d4eaddb54d6d896884d8e7d4a91a2e6cdaa35402cd606d8f325507c0cbb05"
+  },
+  {
+   "path": "items/source/mapa_10_11/nuevos/reales_01.json",
+   "sha256": "8f5241a842aae91fdc3421e9033276d1d3ae56937fd795e21e4b9105106eb578"
+  },
+  {
+   "path": "items/source/mapa_10_11/nuevos/reales_02.json",
+   "sha256": "c1b7e5e06762e680c608b9d5256cfd023a0c74172a30434ef1891bc80858ab7e"
+  }
+ ],
+ "input_banks": [
+  {
+   "path": "items/bank/trigonometria.json",
+   "sha256": "c6b9b9ef39778f128714806cb7fedfd54f9f18ed31e424e1b6652e3bb8deb603",
+   "items": 103,
+   "first_id": "trig1",
+   "last_id": "trig103"
+  },
+  {
+   "path": "items/bank/calculo_diferencial.json",
+   "sha256": "3f517a4513d752c53c45b117ec8c91c034892d6256a5f76328659499e87472c8",
+   "items": 120,
+   "first_id": "q21",
+   "last_id": "q140"
+  }
+ ],
+ "saber11_summary": {
+  "items": 60,
+  "categories": {
+   "Estadística": 21,
+   "Álgebra y cálculo": 21,
+   "Geometría": 18
+  },
+  "competencies": {
+   "interpretacion": 20,
+   "formulacion": 26,
+   "argumentacion": 14
+  },
+  "contexts": {
+   "comunitario": 16,
+   "personal": 12,
+   "matematico": 15,
+   "laboral": 17
+  },
+  "generic": {
+   "generic": 29,
+   "non_generic": 31
+  },
+  "difficulty": {
+   "minimum": 800,
+   "maximum": 1500,
+   "at_least_1600": 0,
+   "status": "author estimates, not empirical calibration"
+  },
+  "images": 6,
+  "weak_distractors": 0,
+  "subtopic_coverage": [
+   {
+    "topic": "Estadística",
+    "subtopic": "representación de datos en tablas y gráficas",
+    "items": 1,
+    "competencies": {
+     "interpretacion": 1
+    }
+   },
+   {
+    "topic": "Estadística",
+    "subtopic": "conjuntos: unión, intersección y contenencia",
+    "items": 1,
+    "competencies": {
+     "formulacion": 1
+    }
+   },
+   {
+    "topic": "Estadística",
+    "subtopic": "promedio y rango",
+    "items": 4,
+    "competencies": {
+     "interpretacion": 1,
+     "formulacion": 2,
+     "argumentacion": 1
+    }
+   },
+   {
+    "topic": "Estadística",
+    "subtopic": "conteos con principios de suma y multiplicación",
+    "items": 1,
+    "competencies": {
+     "formulacion": 1
+    }
+   },
+   {
+    "topic": "Estadística",
+    "subtopic": "población, muestra e inferencia",
+    "items": 3,
+    "competencies": {
+     "interpretacion": 1,
+     "formulacion": 1,
+     "argumentacion": 1
+    }
+   },
+   {
+    "topic": "Estadística",
+    "subtopic": "probabilidad",
+    "items": 2,
+    "competencies": {
+     "formulacion": 1,
+     "argumentacion": 1
+    }
+   },
+   {
+    "topic": "Estadística",
+    "subtopic": "estimación del error",
+    "items": 2,
+    "competencies": {
+     "interpretacion": 1,
+     "argumentacion": 1
+    }
+   },
+   {
+    "topic": "Estadística",
+    "subtopic": "varianza, percentiles, mediana y correlación",
+    "items": 5,
+    "competencies": {
+     "interpretacion": 3,
+     "formulacion": 1,
+     "argumentacion": 1
+    }
+   },
+   {
+    "topic": "Estadística",
+    "subtopic": "combinaciones y permutaciones",
+    "items": 2,
+    "competencies": {
+     "formulacion": 2
+    }
+   },
+   {
+    "topic": "Geometría",
+    "subtopic": "figuras planas y sus medidas",
+    "items": 2,
+    "competencies": {
+     "formulacion": 1,
+     "argumentacion": 1
+    }
+   },
+   {
+    "topic": "Geometría",
+    "subtopic": "sólidos y sus medidas",
+    "items": 2,
+    "competencies": {
+     "interpretacion": 1,
+     "formulacion": 1
+    }
+   },
+   {
+    "topic": "Geometría",
+    "subtopic": "paralelismo y perpendicularidad",
+    "items": 1,
+    "competencies": {
+     "interpretacion": 1
+    }
+   },
+   {
+    "topic": "Geometría",
+    "subtopic": "desigualdad triangular",
+    "items": 1,
+    "competencies": {
+     "argumentacion": 1
+    }
+   },
+   {
+    "topic": "Geometría",
+    "subtopic": "coordenadas cartesianas",
+    "items": 1,
+    "competencies": {
+     "interpretacion": 1
+    }
+   },
+   {
+    "topic": "Geometría",
+    "subtopic": "polígonos y pirámides",
+    "items": 2,
+    "competencies": {
+     "formulacion": 2
+    }
+   },
+   {
+    "topic": "Geometría",
+    "subtopic": "congruencia y semejanza",
+    "items": 2,
+    "competencies": {
+     "formulacion": 1,
+     "argumentacion": 1
+    }
+   },
+   {
+    "topic": "Geometría",
+    "subtopic": "teoremas de Pitágoras y Tales",
+    "items": 2,
+    "competencies": {
+     "formulacion": 2
+    }
+   },
+   {
+    "topic": "Geometría",
+    "subtopic": "coordenadas polares y tridimensionales",
+    "items": 2,
+    "competencies": {
+     "interpretacion": 2
+    }
+   },
+   {
+    "topic": "Geometría",
+    "subtopic": "transformaciones en el plano",
+    "items": 3,
+    "competencies": {
+     "interpretacion": 1,
+     "formulacion": 1,
+     "argumentacion": 1
+    }
+   },
+   {
+    "topic": "Álgebra y cálculo",
+    "subtopic": "fracciones, razones, decimales y porcentajes",
+    "items": 4,
+    "competencies": {
+     "interpretacion": 1,
+     "formulacion": 2,
+     "argumentacion": 1
+    }
+   },
+   {
+    "topic": "Álgebra y cálculo",
+    "subtopic": "propiedades de las operaciones y notación científica",
+    "items": 2,
+    "competencies": {
+     "formulacion": 1,
+     "argumentacion": 1
+    }
+   },
+   {
+    "topic": "Álgebra y cálculo",
+    "subtopic": "relaciones lineales y razones de cambio",
+    "items": 4,
+    "competencies": {
+     "interpretacion": 1,
+     "formulacion": 2,
+     "argumentacion": 1
+    }
+   },
+   {
+    "topic": "Álgebra y cálculo",
+    "subtopic": "expresiones algebraicas",
+    "items": 3,
+    "competencies": {
+     "interpretacion": 1,
+     "formulacion": 1,
+     "argumentacion": 1
+    }
+   },
+   {
+    "topic": "Álgebra y cálculo",
+    "subtopic": "funciones y sus gráficas",
+    "items": 4,
+    "competencies": {
+     "interpretacion": 2,
+     "formulacion": 1,
+     "argumentacion": 1
+    }
+   },
+   {
+    "topic": "Álgebra y cálculo",
+    "subtopic": "sucesiones y límites",
+    "items": 4,
+    "competencies": {
+     "interpretacion": 2,
+     "formulacion": 2
+    }
+   }
+  ]
+ },
+ "answer_reviews": [
+  {
+   "batch": "estadistica_01.json",
+   "position": 1,
+   "correct_option": "$7$ kg",
+   "solution": "Thursday minus Tuesday: 25 - 18 = 7 kg.",
+   "distractors": [
+    {
+     "option": "$10$ kg",
+     "rationale": "Subtracts Wednesday instead of Tuesday: 25 - 15 = 10.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$13$ kg",
+     "rationale": "Subtracts Monday instead of Tuesday: 25 - 12 = 13.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$43$ kg",
+     "rationale": "Adds the two compared values: 25 + 18 = 43.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "estadistica_01.json",
+   "position": 2,
+   "correct_option": "$4$",
+   "solution": "The ordered positions 5 and 6 both contain 4 books, so the median is 4.",
+   "distractors": [
+    {
+     "option": "$3$",
+     "rationale": "Reports the number of distinct values, rather than the median.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$3{,}8$",
+     "rationale": "Computes the mean: (3*2 + 5*4 + 2*6)/10 = 3.8.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$5$",
+     "rationale": "Reports the frequency of the value 4, rather than the value at the middle positions.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "estadistica_01.json",
+   "position": 3,
+   "correct_option": "Por lo menos $75$ recorridos duraron como máximo $42$ minutos.",
+   "solution": "All ordered positions 1 through 75 are at most the value in position 75, namely 42.",
+   "distractors": [
+    {
+     "option": "Exactamente $75$ recorridos duraron $42$ minutos.",
+     "rationale": "Confuses an ordered position with the number of observations equal to that value.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "Por lo menos $75$ recorridos duraron más de $42$ minutos.",
+     "rationale": "Reverses the direction of the order comparison.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "Todos los recorridos duraron menos de $42$ minutos.",
+     "rationale": "Extends a statement about the first 75 positions to all 100 positions and makes the bound strict.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "estadistica_01.json",
+   "position": 4,
+   "correct_option": "Los $90$ estudiantes encuestados.",
+   "solution": "The sample consists of the 90 selected and surveyed students; the population has 900.",
+   "distractors": [
+    {
+     "option": "Los $900$ estudiantes del colegio.",
+     "rationale": "Confuses the entire population with the selected sample.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "Los medios de transporte disponibles.",
+     "rationale": "Reports the subject of the survey rather than the sampled people.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "Los $810$ estudiantes no encuestados.",
+     "rationale": "Uses the complement of the sample: 900 - 90 = 810.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "estadistica_01.json",
+   "position": 5,
+   "correct_option": "Del $49\\,\\%$ al $55\\,\\%$.",
+   "solution": "The requested endpoints are 52 - 3 = 49 and 52 + 3 = 55 percent.",
+   "distractors": [
+    {
+     "option": "Del $50{,}44\\,\\%$ al $53{,}56\\,\\%$.",
+     "rationale": "Treats 3 percentage points as 3 percent of 52, giving a margin of 1.56 points.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "Del $3\\,\\%$ al $52\\,\\%$.",
+     "rationale": "Uses the error margin itself as the lower endpoint.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "Del $52\\,\\%$ al $55\\,\\%$.",
+     "rationale": "Adds the margin but omits the lower side of the interval.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "estadistica_01.json",
+   "position": 6,
+   "correct_option": "A más horas de uso, menor carga restante.",
+   "solution": "The plotted pairs go from (1,90) to (5,30): charge falls as hours of use rise.",
+   "distractors": [
+    {
+     "option": "A más horas de uso, mayor carga restante.",
+     "rationale": "Reverses the direction of association.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "La carga permanece constante.",
+     "rationale": "Reads a decreasing pattern as a constant response.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "No se observa ninguna asociación.",
+     "rationale": "Fails to recognize the decreasing association visible in all five pairs.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "estadistica_01.json",
+   "position": 7,
+   "correct_option": "$7$ minutos",
+   "solution": "The range is the largest minus the smallest observation: 18 - 11 = 7 minutes.",
+   "distractors": [
+    {
+     "option": "$14$ minutos",
+     "rationale": "Computes the mean: (12 + 15 + 11 + 18 + 14)/5 = 14.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$6$ minutos",
+     "rationale": "Uses the first observation 12 as the minimum instead of finding 11: 18 - 12 = 6.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$18$ minutos",
+     "rationale": "Reports the maximum alone.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "estadistica_01.json",
+   "position": 8,
+   "correct_option": "$4{,}8$",
+   "solution": "The first four grades sum to 4*3.8 = 15.2; five grades averaging 4 must sum to 20; the missing grade is 4.8.",
+   "distractors": [
+    {
+     "option": "$4{,}2$",
+     "rationale": "Adds the difference between the two averages only once: 4 + (4 - 3.8) = 4.2.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$4{,}0$",
+     "rationale": "Uses the target mean as the missing grade, ignoring the previous total.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$3{,}8$",
+     "rationale": "Copies the old mean, which would leave the five-grade mean unchanged.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "estadistica_01.json",
+   "position": 9,
+   "correct_option": "$14$",
+   "solution": "There are 3*4 = 12 soup/main combinations and 2 disjoint special menus, for a total of 14.",
+   "distractors": [
+    {
+     "option": "$9$",
+     "rationale": "Adds all choice counts: 3 + 4 + 2 = 9.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$12$",
+     "rationale": "Counts the combinations but omits the special menus.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$24$",
+     "rationale": "Multiplies by 2, incorrectly treating the special menus as another choice for each regular combination.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "estadistica_01.json",
+   "position": 10,
+   "correct_option": "$\\dfrac{2}{5}$",
+   "solution": "Without replacement, P(two new) = (4/6)*(3/5) = 2/5.",
+   "distractors": [
+    {
+     "option": "$\\dfrac{4}{9}$",
+     "rationale": "Assumes replacement: (4/6)^2 = 4/9.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$\\dfrac{2}{3}$",
+     "rationale": "Stops after the first-draw probability 4/6 = 2/3.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$\\dfrac{1}{3}$",
+     "rationale": "Reports the single-draw used proportion 2/6=1/3, changing both the requested event and the number of draws.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "estadistica_01.json",
+   "position": 11,
+   "correct_option": "$35$",
+   "solution": "An unordered three-person committee can be chosen in C(7,3) = 7*6*5/(3*2*1) = 35 ways.",
+   "distractors": [
+    {
+     "option": "$210$",
+     "rationale": "Counts ordered triples, 7*6*5 = 210, even though the positions carry no roles.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$21$",
+     "rationale": "Counts two-person subsets: C(7,2) = 21.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$343$",
+     "rationale": "Uses 7^3, allowing repetition and distinguishing order.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "estadistica_01.json",
+   "position": 12,
+   "correct_option": "$120$",
+   "solution": "The medals are different roles, so the count is 6*5*4 = 120.",
+   "distractors": [
+    {
+     "option": "$20$",
+     "rationale": "Counts an unordered set of three finalists: C(6,3) = 20.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$18$",
+     "rationale": "Multiplies the number of finalists by the number of roles, 6*3=18, instead of counting successive choices.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$216$",
+     "rationale": "Uses 6^3 and allows one finalist to occupy several medal positions.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "estadistica_01.json",
+   "position": 13,
+   "correct_option": "$10$",
+   "solution": "At least one vehicle: 22 + 17 - 9 = 30; neither: 40 - 30 = 10.",
+   "distractors": [
+    {
+     "option": "$1$",
+     "rationale": "Subtracts 22 + 17 from 40 without correcting the double count of the intersection.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$9$",
+     "rationale": "Reports the intersection rather than the complement of the union.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$30$",
+     "rationale": "Reports the union rather than those outside it.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "estadistica_01.json",
+   "position": 14,
+   "correct_option": "$1$ mm$^2$",
+   "solution": "The mean is 2; squared deviations are 1,1,1,1; their average is 1 square millimetre.",
+   "distractors": [
+    {
+     "option": "$2$ mm$^2$",
+     "rationale": "Uses the range, 3 - 1 = 2, rather than the average squared deviation.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$4$ mm$^2$",
+     "rationale": "Squares the range: (3 - 1)^2 = 4.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$0$ mm$^2$",
+     "rationale": "Averages signed deviations, which cancel, instead of their squares.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "estadistica_01.json",
+   "position": 15,
+   "correct_option": "$630$ hogares",
+   "solution": "The estimated proportion is 70/200 = 0.35; 1800*0.35 = 630 households.",
+   "distractors": [
+    {
+     "option": "$700$ hogares",
+     "rationale": "Uses 1800/200 = 9 approximately as 10, then multiplies 70 by 10.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$1\\,260$ hogares",
+     "rationale": "Treats the sample count 70 as 70 percent, using 70/100 instead of 70/200: 1800*0.70=1260.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$70$ hogares",
+     "rationale": "Reports the sample count without scaling it to the population.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "estadistica_01.json",
+   "position": 16,
+   "correct_option": "$20{,}4$ minutos",
+   "solution": "Total time is 12*18 + 8*24 = 408 minutes; divide by 20 repairs to obtain 20.4.",
+   "distractors": [
+    {
+     "option": "$21$ minutos",
+     "rationale": "Averages the two group means without weighting them by their group sizes.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$42$ minutos",
+     "rationale": "Adds the means: 18 + 24 = 42.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$21{,}6$ minutos",
+     "rationale": "Swaps the group sizes used as weights: (12*24+8*18)/20=21.6.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "estadistica_01.json",
+   "position": 17,
+   "correct_option": "La selección favorece a usuarios de bicicleta y puede sesgar la estimación.",
+   "solution": "Selection at a bicycle parking facility preferentially includes bicycle users; it does not represent all city residents.",
+   "distractors": [
+    {
+     "option": "Una encuesta nunca puede aportar información sobre una ciudad.",
+     "rationale": "Rejects all surveys rather than identifying this sampling bias.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "Es obligatorio encuestar exactamente a la mitad de los habitantes.",
+     "rationale": "Invents a universal requirement to survey half of the population.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "Todo porcentaje calculado con datos reales representa a la población.",
+     "rationale": "Assumes that using real data automatically makes a sample representative.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "estadistica_01.json",
+   "position": 18,
+   "correct_option": "La asociación puede explicarse por la temperatura y no demuestra causalidad.",
+   "solution": "Temperature is a possible common cause of both increases; association alone does not establish the claimed direction of causation.",
+   "distractors": [
+    {
+     "option": "Dos cantidades que aumentan juntas nunca están relacionadas.",
+     "rationale": "Denies the possibility of association despite the described co-movement.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "La causalidad se demuestra siempre con dos variables que aumentan.",
+     "rationale": "Treats positive association as sufficient evidence of causation.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "La conclusión solo falla porque las ventas no se expresan en porcentajes.",
+     "rationale": "Treats a change of measurement scale as the missing causal evidence.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "estadistica_01.json",
+   "position": 19,
+   "correct_option": "Es falsa: cuatro de los cinco pagos están por debajo del promedio.",
+   "solution": "The total is 540 and the mean is 108 thousand pesos; only one payment is at least 108, so the claim about a majority is false.",
+   "distractors": [
+    {
+     "option": "Es verdadera: el promedio siempre coincide con el pago más frecuente.",
+     "rationale": "Assumes that the mean must coincide with the mode.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "Es verdadera: todo pago debe ser mayor o igual que el promedio.",
+     "rationale": "Treats the mean as a lower bound on every observation.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "Es falsa: el promedio de los pagos es $60$ mil pesos.",
+     "rationale": "Replaces the mean with the mode or median, both 60 here.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "estadistica_01.json",
+   "position": 20,
+   "correct_option": "Es falsa: la independencia mantiene la probabilidad de sello en $\\dfrac{1}{2}$.",
+   "solution": "Independence and a balanced coin give P(tails on the next throw) = 1/2 regardless of the previous four results.",
+   "distractors": [
+    {
+     "option": "Es verdadera: los resultados obligan a compensar las caras.",
+     "rationale": "Uses the gambler's fallacy: a short run is assumed to require compensation.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "Es verdadera: después de cuatro caras la probabilidad de sello es $1$.",
+     "rationale": "Turns the compensation idea into certainty of tails.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "Es falsa: después de cuatro caras la probabilidad de sello es $0$.",
+     "rationale": "Turns the previous run of heads into certainty that tails cannot occur.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "estadistica_01.json",
+   "position": 21,
+   "correct_option": "Los intervalos de $45\\,\\%$ a $51\\,\\%$ y de $48\\,\\%$ a $54\\,\\%$ se superponen; los valores centrales no bastan para probar el aumento.",
+   "solution": "The reported intervals [45,51] and [48,54] overlap. The point estimates and unspecified margins alone do not establish a real increase; this is not a general claim that any overlapping confidence intervals imply no significant difference.",
+   "distractors": [
+    {
+     "option": "Los márgenes iguales obligan a que los porcentajes verdaderos sean idénticos.",
+     "rationale": "Confuses equal uncertainty widths with equal underlying support.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "Todo cambio de $3$ puntos porcentuales se debe necesariamente a un error.",
+     "rationale": "Claims that the observed difference must be an error, which the data do not establish.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "El segundo sondeo prueba que exactamente el $51\\,\\%$ de la población apoya la propuesta.",
+     "rationale": "Treats an estimate as an exact population percentage.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "algebra_calculo_01.json",
+   "position": 1,
+   "correct_option": "$25\\,\\%$",
+   "solution": "The increase is 20000 relative to the initial 80000: 20000/80000 = 25 percent.",
+   "distractors": [
+    {
+     "option": "$20\\,\\%$",
+     "rationale": "Uses the final value as denominator: 20000/100000 = 20 percent.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$80\\,\\%$",
+     "rationale": "Reports initial/final, 80000/100000 = 80 percent, rather than the relative increase.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$125\\,\\%$",
+     "rationale": "Reports final/initial, 100000/80000 = 125 percent, without subtracting the original 100 percent.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "algebra_calculo_01.json",
+   "position": 2,
+   "correct_option": "El aumento del precio por cada kilómetro recorrido.",
+   "solution": "C(x+1) - C(x) = 1800 pesos for every extra kilometre.",
+   "distractors": [
+    {
+     "option": "El precio de un envío de cero kilómetros.",
+     "rationale": "Confuses the slope with the fixed charge of 5000 pesos.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "La distancia máxima que puede recorrer el envío.",
+     "rationale": "Treats a price-per-distance coefficient as a distance bound.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "El precio total de todos los envíos del día.",
+     "rationale": "Treats a marginal charge for one shipment as an aggregate daily price.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "algebra_calculo_01.json",
+   "position": 3,
+   "correct_option": "Entre los minutos $2$ y $4$.",
+   "solution": "The horizontal graph segment from minute 2 to minute 4 has no change in volume.",
+   "distractors": [
+    {
+     "option": "Entre los minutos $0$ y $2$.",
+     "rationale": "Selects the increasing segment from 0 to 2.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "Entre los minutos $4$ y $6$.",
+     "rationale": "Selects the increasing segment from 4 to 6.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "Durante los seis minutos.",
+     "rationale": "Extends the constant segment to the entire observed time span.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "algebra_calculo_01.json",
+   "position": 4,
+   "correct_option": "$9$ m",
+   "solution": "The highest point of the plotted trajectory has vertical coordinate 9 metres at t=3 seconds.",
+   "distractors": [
+    {
+     "option": "$6$ m",
+     "rationale": "Reports the time when the flight ends as if it were a height.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$3$ m",
+     "rationale": "Reports the time coordinate of the maximum rather than its height.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$0$ m",
+     "rationale": "Reports the endpoint height rather than the maximum.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "algebra_calculo_01.json",
+   "position": 5,
+   "correct_option": "$32\\,000$ pesos",
+   "solution": "The successive increases are all 5000 pesos; 27000 + 5000 = 32000.",
+   "distractors": [
+    {
+     "option": "$39\\,000$ pesos",
+     "rationale": "Adds the initial balance 12000 instead of the weekly increment.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$27\\,000$ pesos",
+     "rationale": "Copies the fourth balance, 27000, without applying the next weekly increment.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$54\\,000$ pesos",
+     "rationale": "Doubles the fourth balance instead of adding the fixed increment.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "algebra_calculo_01.json",
+   "position": 6,
+   "correct_option": "Un costo fijo que no depende del número de cuadernos.",
+   "solution": "C(0)=80000 and changing n changes only 2500*n; the constant term is the fixed cost.",
+   "distractors": [
+    {
+     "option": "El costo de fabricar cada cuaderno adicional.",
+     "rationale": "Confuses the fixed cost with the variable cost per additional notebook.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "El número de cuadernos producidos.",
+     "rationale": "Confuses a monetary amount with the input quantity.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "La ganancia que produce cada cuaderno.",
+     "rationale": "Confuses cost with profit; no revenue model is provided.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "algebra_calculo_01.json",
+   "position": 7,
+   "correct_option": "Sus términos se acercan a $2$ por debajo.",
+   "solution": "For n>=1, 1/n is positive and tends to zero; therefore 2-1/n remains below 2 and tends to 2.",
+   "distractors": [
+    {
+     "option": "Sus términos se acercan a $2$ por encima.",
+     "rationale": "Reverses the sign of the term subtracted from 2.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "Sus términos se acercan a $0$.",
+     "rationale": "Drops the constant 2 and reports only the limit of 1/n.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "Sus términos crecen sin cota superior.",
+     "rationale": "Assumes that an increasing sequence cannot be bounded.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "algebra_calculo_01.json",
+   "position": 8,
+   "correct_option": "$235\\,000$ pesos",
+   "solution": "Discounted price: 250000*0.88=220000; add 15000 delivery to obtain 235000 pesos.",
+   "distractors": [
+    {
+     "option": "$220\\,000$ pesos",
+     "rationale": "Omits the delivery charge.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$233\\,200$ pesos",
+     "rationale": "Discounts the delivery as well: (250000+15000)*0.88=233200.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$265\\,000$ pesos",
+     "rationale": "Adds delivery without applying the discount.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "algebra_calculo_01.json",
+   "position": 9,
+   "correct_option": "$6$ litros",
+   "solution": "The mixture has 2+5=7 equal parts; concentrate occupies 2/7 of 21 litres, which is 6.",
+   "distractors": [
+    {
+     "option": "$8{,}4$ litros",
+     "rationale": "Uses 2/5 of the total rather than 2/(2+5).",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$15$ litros",
+     "rationale": "Reports the water amount, 5/7 of 21.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$10{,}5$ litros",
+     "rationale": "Splits the drink equally between concentrate and water despite the 2:5 ratio.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "algebra_calculo_01.json",
+   "position": 10,
+   "correct_option": "$1{,}2\\times10^4$",
+   "solution": "2400*5=12000 labels, or 1.2 times 10^4.",
+   "distractors": [
+    {
+     "option": "$1{,}2\\times10^3$",
+     "rationale": "Multiplies the significand and normalizes it without increasing the exponent from 3 to 4.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$7{,}4\\times10^3$",
+     "rationale": "Adds 5 as if it were 5*10^3: (2.4+5)*10^3.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$1{,}2\\times10^5$",
+     "rationale": "Moves the exponent two places instead of one when normalizing 12*10^3.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "algebra_calculo_01.json",
+   "position": 11,
+   "correct_option": "$100$ minutos",
+   "solution": "18000+100m=10000+180m gives 8000=80m, so m=100 minutes.",
+   "distractors": [
+    {
+     "option": "$80$ minutos",
+     "rationale": "Reports the rate difference 180-100=80 as a duration.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$350$ minutos",
+     "rationale": "Adds the fixed charges instead of subtracting them: (18000+10000)/(180-100)=350.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$280$ minutos",
+     "rationale": "Reports 100+180=280, combining rates instead of solving for time.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "algebra_calculo_01.json",
+   "position": 12,
+   "correct_option": "$5$ m",
+   "solution": "x(x+4)=45 gives (x-5)(x+9)=0; the positive width is 5 metres.",
+   "distractors": [
+    {
+     "option": "$9$ m",
+     "rationale": "Reports the corresponding length x+4=9 instead of the width.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$\\sqrt{45}$ m",
+     "rationale": "Assumes that the garden is a square: x*x=45 gives x=sqrt(45), ignoring the stated difference of 4 metres.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$4$ m",
+     "rationale": "Copies the fixed length difference 4 as the width.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "algebra_calculo_01.json",
+   "position": 13,
+   "correct_option": "$100$ unidades",
+   "solution": "Complete the square: G(x)=36-(x-10)^2. The maximizing x=10 represents ten tens, or 100 units.",
+   "distractors": [
+    {
+     "option": "$10$ unidades",
+     "rationale": "Fails to convert tens into individual units.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$200$ unidades",
+     "rationale": "Uses the upper endpoint x=20 instead of the maximizing input x=10.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$36$ unidades",
+     "rationale": "Reports the maximum gain, 36 thousand pesos, as a number of units.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "algebra_calculo_01.json",
+   "position": 14,
+   "correct_option": "$60\\,000$ pesos",
+   "solution": "Weekly amounts are 5000,7000,9000,11000,13000,15000; the total is 60000.",
+   "distractors": [
+    {
+     "option": "$15\\,000$ pesos",
+     "rationale": "Reports only the sixth-week contribution, 5000+5*2000=15000.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$30\\,000$ pesos",
+     "rationale": "Repeats the first contribution six times: 6*5000=30000.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$42\\,000$ pesos",
+     "rationale": "Uses the second-week contribution for every week: 6*7000=42000.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "algebra_calculo_01.json",
+   "position": 15,
+   "correct_option": "$22$ minutos",
+   "solution": "The removed volume is 900-240=660 litres; at 30 litres/minute this takes 22 minutes.",
+   "distractors": [
+    {
+     "option": "$8$ minutos",
+     "rationale": "Computes 240/30=8, which is the time to drain the remaining water, not the elapsed time.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$30$ minutos",
+     "rationale": "Computes the time to empty the whole initial deposit: 900/30=30.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$38$ minutos",
+     "rationale": "Adds the initial and remaining volumes: (900+240)/30=38.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "algebra_calculo_01.json",
+   "position": 16,
+   "correct_option": "$4$",
+   "solution": "For x!=2, f(x)=(x-2)(x+2)/(x-2)=x+2; its limit at 2 is 4, which fills the removable hole.",
+   "distractors": [
+    {
+     "option": "$0$",
+     "rationale": "Replaces the indeterminate form 0/0 with zero.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$2$",
+     "rationale": "Copies the input value 2 rather than the limit of the function.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "No existe ningún valor posible.",
+     "rationale": "Assumes that the missing original value prevents any continuous extension.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "algebra_calculo_01.json",
+   "position": 17,
+   "correct_option": "Es falso: el precio final es el $96\\,\\%$ del inicial, porque $1{,}2\\cdot0{,}8=0{,}96$.",
+   "solution": "Successive price factors multiply: 1.2*0.8=0.96, giving a final price 4 percent below the initial one.",
+   "distractors": [
+    {
+     "option": "Es verdadero: los porcentajes iguales siempre se cancelan.",
+     "rationale": "Adds opposite percentage changes even though they use different bases.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "Es falso: el precio final es el $120\\,\\%$ del inicial.",
+     "rationale": "Accounts for the increase but omits the later discount.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "Es verdadero: el descuento se calcula sobre el precio inicial.",
+     "rationale": "Uses the initial price as the base for the second percentage.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "algebra_calculo_01.json",
+   "position": 18,
+   "correct_option": "Es falsa: la tarifa fija impide que la razón entre costo y distancia sea constante.",
+   "solution": "For positive distance d, C(d)/d=4000/d+1000 varies with d; the positive fixed charge rules out direct proportionality.",
+   "distractors": [
+    {
+     "option": "Es verdadera: cualquier relación que crece es de proporcionalidad directa.",
+     "rationale": "Uses monotonic growth as the definition of direct proportionality.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "Es verdadera: basta con que cada kilómetro adicional cueste lo mismo.",
+     "rationale": "Confuses a constant marginal charge with a constant cost/distance ratio.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "Es falsa: el costo disminuye cuando aumenta la distancia.",
+     "rationale": "Reverses the direction of change in a line with positive slope.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "algebra_calculo_01.json",
+   "position": 19,
+   "correct_option": "En el paso 1: al distribuir, $3(x-2)=3x-6$.",
+   "solution": "Distribution requires 3*x-3*2=3x-6. The first displayed step already changes the equation.",
+   "distractors": [
+    {
+     "option": "En el paso 2: sumar $2$ a ambos lados nunca es válido.",
+     "rationale": "Rejects a valid operation performed on both sides of the displayed equation.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "En el paso 3: se debe multiplicar $14$ por $3$.",
+     "rationale": "Confuses undoing multiplication by 3 with multiplying by 3.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "No hay error: los tres pasos son correctos.",
+     "rationale": "Fails to apply the multiplier to both terms inside the parentheses.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "algebra_calculo_01.json",
+   "position": 20,
+   "correct_option": "$f(x)=x^2$, porque cumple ambos valores y $f(0)=0$.",
+   "solution": "x^2 gives value 1 at both endpoints but value 0 at the midpoint, so the universal conclusion is false.",
+   "distractors": [
+    {
+     "option": "$f(x)=1$, porque cumple ambos valores.",
+     "rationale": "Provides an example consistent with the claim instead of a counterexample.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$f(x)=x$, porque toma valores distintos en los extremos.",
+     "rationale": "Uses a function that does not meet f(-1)=f(1)=1.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$f(x)=x+1$, porque tiene pendiente distinta de cero.",
+     "rationale": "Uses a function that does not meet the two endpoint conditions.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "algebra_calculo_01.json",
+   "position": 21,
+   "correct_option": "La suma de exponentes corresponde al producto de potencias de igual base; aquí la suma es $11\\,000$.",
+   "solution": "The exponent-sum rule applies to multiplication of equal bases. Addition gives 1000+10000=11000.",
+   "distractors": [
+    {
+     "option": "Al sumar potencias de igual base siempre se multiplican los exponentes.",
+     "rationale": "Invents an exponent-product rule for addition.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "La igualdad es correcta porque $3+4=7$.",
+     "rationale": "Applies the multiplication rule to a sum.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "La suma correcta es $2\\times10^7$ porque hay dos términos.",
+     "rationale": "Applies the multiplication rule to the exponents and then attaches a factor 2 for the number of addends.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "geometria_01.json",
+   "position": 1,
+   "correct_option": "$5$ cuadras",
+   "solution": "The x coordinates agree, so the straight-line distance is |6-1|=5 blocks.",
+   "distractors": [
+    {
+     "option": "$7$ cuadras",
+     "rationale": "Adds the vertical coordinates instead of subtracting them.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$4$ cuadras",
+     "rationale": "Subtracts the common x coordinate from the final y coordinate: 6-2=4.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$\\sqrt{29}$ cuadras",
+     "rationale": "Incorrectly treats the common x coordinate 2 as a horizontal separation: sqrt(2^2+5^2).",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "geometria_01.json",
+   "position": 2,
+   "correct_option": "$(0,4)$",
+   "solution": "Cartesian coordinates are (r*cos(theta),r*sin(theta))=(0,4).",
+   "distractors": [
+    {
+     "option": "$(4,0)$",
+     "rationale": "Swaps the axes or treats 90 degrees as a direction along the positive horizontal axis.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$(0,-4)$",
+     "rationale": "Reverses the prescribed positive angular direction.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$(4,4)$",
+     "rationale": "Uses r as both coordinates, ignoring the angle.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "geometria_01.json",
+   "position": 3,
+   "correct_option": "Son paralelas.",
+   "solution": "In the Euclidean plane, two distinct lines perpendicular to the same line are parallel.",
+   "distractors": [
+    {
+     "option": "Son perpendiculares.",
+     "rationale": "Confuses each line being perpendicular to t with r and s being perpendicular to each other.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "Se cortan en un único punto.",
+     "rationale": "Assumes that two lines perpendicular to the same line must intersect.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "Forman un ángulo de $45^\\circ$.",
+     "rationale": "Replaces the marked right angles by an unsupported 45-degree angle.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "geometria_01.json",
+   "position": 4,
+   "correct_option": "$30\\cdot20\\cdot10$",
+   "solution": "A rectangular box has volume length*width*height = 30*20*10 cubic centimetres.",
+   "distractors": [
+    {
+     "option": "$2(30\\cdot20+30\\cdot10+20\\cdot10)$",
+     "rationale": "Uses the total surface-area formula instead of volume.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$30+20+10$",
+     "rationale": "Adds the three lengths, producing a length rather than a volume.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$4(30+20+10)$",
+     "rationale": "Uses the sum of the twelve edge lengths rather than volume.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "geometria_01.json",
+   "position": 5,
+   "correct_option": "$5$ m",
+   "solution": "The statement defines z as altitude, so the third coordinate 5 is the height in metres.",
+   "distractors": [
+    {
+     "option": "$3$ m",
+     "rationale": "Reads the x coordinate as altitude.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$4$ m",
+     "rationale": "Reads the y coordinate as altitude.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$12$ m",
+     "rationale": "Adds all three coordinates, which does not give altitude.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "geometria_01.json",
+   "position": 6,
+   "correct_option": "$(3,-1)$",
+   "solution": "Subtract coordinates of any point from its image: (4-1,1-2)=(3,-1); the other two pairs give the same vector.",
+   "distractors": [
+    {
+     "option": "$(3,1)$",
+     "rationale": "Drops the negative sign of the vertical displacement.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$(-3,1)$",
+     "rationale": "Reverses the translation direction for both components.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$(4,-1)$",
+     "rationale": "Uses the image x coordinate 4 instead of the horizontal displacement 3.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "geometria_01.json",
+   "position": 7,
+   "correct_option": "$24$ m$^2$",
+   "solution": "The border removes one metre at each opposite side, leaving (8-2)*(6-2)=6*4=24 square metres.",
+   "distractors": [
+    {
+     "option": "$35$ m$^2$",
+     "rationale": "Removes one metre from only one side of each dimension: (8-1)*(6-1)=35.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$28$ m$^2$",
+     "rationale": "Reports the perimeter 2*(8+6)=28 as an area.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$48$ m$^2$",
+     "rationale": "Uses the full patio area 8*6=48, ignoring the border.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "geometria_01.json",
+   "position": 8,
+   "correct_option": "$120$ cm$^3$",
+   "solution": "The base area is 6^2=36 square centimetres; volume = (1/3)*36*10=120 cubic centimetres.",
+   "distractors": [
+    {
+     "option": "$360$ cm$^3$",
+     "rationale": "Omits the factor 1/3, using a prism formula.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$60$ cm$^3$",
+     "rationale": "Uses the side length instead of the square base area, then omits the factor 1/3: 6*10=60.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$180$ cm$^3$",
+     "rationale": "Uses 1/2 instead of 1/3 for the solid volume: (1/2)*36*10=180.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "geometria_01.json",
+   "position": 9,
+   "correct_option": "$15$ m",
+   "solution": "Six centimetres on the plan represent 6*250=1500 centimetres, equal to 15 metres.",
+   "distractors": [
+    {
+     "option": "$1{,}5$ m",
+     "rationale": "Converts centimetres to metres by dividing by 1000 instead of 100.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$150$ m",
+     "rationale": "Converts centimetres to metres by dividing by 10 instead of 100.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$1\\,500$ m",
+     "rationale": "Calculates 1500 centimetres but labels that numerical value as metres without converting units.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "geometria_01.json",
+   "position": 10,
+   "correct_option": "$1{,}5$ m",
+   "solution": "The ramp is the hypotenuse: sqrt(0.9^2+1.2^2)=sqrt(2.25)=1.5 metres.",
+   "distractors": [
+    {
+     "option": "$2{,}1$ m",
+     "rationale": "Adds the two legs instead of applying Pythagoras.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$0{,}3$ m",
+     "rationale": "Subtracts the two legs instead of applying Pythagoras.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$1{,}44$ m",
+     "rationale": "Reports 1.2^2=1.44 without including the other squared leg or taking a square root.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "geometria_01.json",
+   "position": 11,
+   "correct_option": "$(3,-1)$",
+   "solution": "Reflection across the vertical axis changes (-2,3) into (2,3); translation then gives (2+1,3-4)=(3,-1).",
+   "distractors": [
+    {
+     "option": "$(-1,-1)$",
+     "rationale": "Applies the translation without the preceding reflection: (-2+1,3-4).",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$(3,7)$",
+     "rationale": "Reverses the sign of the vertical translation: (2+1,3+4).",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$(1,-7)$",
+     "rationale": "Reflects across the horizontal axis instead: (-2,-3)+(1,-4)=(1,-7).",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "geometria_01.json",
+   "position": 12,
+   "correct_option": "$6$ m",
+   "solution": "Similar right triangles give h/8=1.5/2, so h=6 metres.",
+   "distractors": [
+    {
+     "option": "$10{,}67$ m",
+     "rationale": "Inverts the reference height/shadow ratio: h=8*(2/1.5).",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$4$ m",
+     "rationale": "Reports the shadow scale factor 8/2=4 as the height.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$12$ m",
+     "rationale": "Multiplies 1.5*8 without dividing by the reference shadow length 2.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "geometria_01.json",
+   "position": 13,
+   "correct_option": "$942$ L",
+   "solution": "V=3.14*(0.5)^2*1.2=0.942 cubic metres; multiply by 1000 litres per cubic metre to get 942 litres.",
+   "distractors": [
+    {
+     "option": "$94{,}2$ L",
+     "rationale": "Uses a factor of 100 instead of 1000 to convert cubic metres to litres.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$1\\,884$ L",
+     "rationale": "Uses r instead of r^2: 3.14*0.5*1.2*1000=1884.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$3\\,768$ L",
+     "rationale": "Doubles the radius to obtain the diameter, then uses that diameter as r: 3.14*(2*0.5)^2*1.2*1000=3768.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "geometria_01.json",
+   "position": 14,
+   "correct_option": "$135^\\circ$",
+   "solution": "The interior angle sum is (8-2)*180=1080 degrees; regularity makes each of the eight angles 1080/8=135 degrees.",
+   "distractors": [
+    {
+     "option": "$45^\\circ$",
+     "rationale": "Reports the exterior angle 360/8=45 degrees.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$120^\\circ$",
+     "rationale": "Uses the regular-hexagon interior angle instead of the octagon angle.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "$1\\,080^\\circ$",
+     "rationale": "Reports the total interior angle sum rather than one angle.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "geometria_01.json",
+   "position": 15,
+   "correct_option": "No puede: $4+7<12$, y la suma de dos lados debe superar al tercero.",
+   "solution": "The two shorter lengths sum to 11, less than 12, so they cannot form a nondegenerate triangle.",
+   "distractors": [
+    {
+     "option": "Sí puede: las tres longitudes son positivas.",
+     "rationale": "Uses positivity alone and ignores the triangle inequality.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "Sí puede: $4+12>7$ es suficiente para garantizar un triángulo.",
+     "rationale": "Checks only one of the inequalities, although the sum of the two shortest sides fails.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "No puede: todos los triángulos deben tener dos lados iguales.",
+     "rationale": "Invents a requirement that a triangle be isosceles.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "geometria_01.json",
+   "position": 16,
+   "correct_option": "Son semejantes, pero no congruentes: los lados correspondientes tienen razón $2$ y no son iguales.",
+   "solution": "All corresponding lengths have ratio 2, establishing similarity; unequal corresponding lengths rule out congruence.",
+   "distractors": [
+    {
+     "option": "Son congruentes porque toda proporción conserva las longitudes.",
+     "rationale": "Confuses a common scale factor with preservation of lengths.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "No son semejantes porque sus perímetros son distintos.",
+     "rationale": "Treats different perimeters as ruling out similarity.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "Son congruentes porque ambos tienen tres lados.",
+     "rationale": "Treats the number of sides alone as sufficient for congruence.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "geometria_01.json",
+   "position": 17,
+   "correct_option": "Es falso: el área se multiplica por $2\\cdot2=4$.",
+   "solution": "For area A=L*W, doubling both dimensions gives (2L)*(2W)=4A.",
+   "distractors": [
+    {
+     "option": "Es verdadero: duplicar cualquier medida siempre duplica el área.",
+     "rationale": "Applies the linear scale factor directly to area.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "Es falso: el área permanece igual porque se conserva la forma.",
+     "rationale": "Confuses preservation of shape with preservation of area under scaling.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "Es verdadero: el perímetro y el área cambian siempre por el mismo factor.",
+     "rationale": "Assumes that area scales in the same way as perimeter.",
+     "needs_editorial_review": false
+    }
+   ]
+  },
+  {
+   "batch": "geometria_01.json",
+   "position": 18,
+   "correct_option": "Una traslación conserva las distancias y el área, aunque cambie la posición.",
+   "solution": "A translation is an isometry; each side length and the enclosed area are unchanged by the displacement (4,1).",
+   "distractors": [
+    {
+     "option": "Alejarse del origen disminuye siempre el área.",
+     "rationale": "Attributes a systematic area decrease to distance from the origin.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "Una traslación multiplica cada lado por la longitud del vector.",
+     "rationale": "Confuses translation by a vector with multiplication of side lengths by a scale factor.",
+     "needs_editorial_review": false
+    },
+    {
+     "option": "Todo triángulo tiene la misma área sin importar sus lados.",
+     "rationale": "Claims area invariance for all triangles, rather than for a triangle and its translated image.",
+     "needs_editorial_review": false
+    }
+   ]
+  }
+ ],
+ "source_refinements": [
+  {
+   "batch": "estadistica_01.json",
+   "position": 16,
+   "previous_distractor": "$19{,}2$ minutos",
+   "replacement": "$21{,}6$ minutos",
+   "reason": "Swapping the group sizes in a weighted mean.",
+   "correct_option_changed": false
+  },
+  {
+   "batch": "algebra_calculo_01.json",
+   "position": 5,
+   "previous_distractor": "$30\\,000$ pesos",
+   "replacement": "$27\\,000$ pesos",
+   "reason": "Copying the previous balance without the next increment.",
+   "correct_option_changed": false
+  },
+  {
+   "batch": "algebra_calculo_01.json",
+   "position": 11,
+   "previous_distractor": "$35$ minutos",
+   "replacement": "$350$ minutos",
+   "reason": "Adding the fixed charges instead of subtracting them.",
+   "correct_option_changed": false
+  },
+  {
+   "batch": "algebra_calculo_01.json",
+   "position": 12,
+   "previous_distractor": "$15$ m",
+   "replacement": "$\\sqrt{45}$ m",
+   "reason": "Treating the non-square rectangle as a square.",
+   "correct_option_changed": false
+  },
+  {
+   "batch": "geometria_01.json",
+   "position": 9,
+   "previous_distractor": "$24$ m",
+   "replacement": "$1\\,500$ m",
+   "reason": "Reporting centimetres as metres without converting units.",
+   "correct_option_changed": false
+  },
+  {
+   "batch": "geometria_01.json",
+   "position": 13,
+   "previous_distractor": "$3\\,140$ L",
+   "replacement": "$3\\,768$ L",
+   "reason": "Substituting the diameter for the radius in the volume formula.",
+   "correct_option_changed": false
+  }
+ ],
+ "existing_assignment_summary": [
+  {
+   "grade": "10",
+   "level": "N1",
+   "topic": "Ángulos y su medida",
+   "assigned": 12,
+   "flagged": 0,
+   "planner_target": 25,
+   "gap_to_planner_target": 13,
+   "external_work_in_progress": false,
+   "subtopics": [
+    {
+     "subtopic": "grados y radianes",
+     "assigned": 11
+    },
+    {
+     "subtopic": "arco y sector",
+     "assigned": 1
+    },
+    {
+     "subtopic": "ángulo de referencia y coterminales",
+     "assigned": 0
+    },
+    {
+     "subtopic": "velocidad angular",
+     "assigned": 0
+    }
+   ]
+  },
+  {
+   "grade": "10",
+   "level": "N1",
+   "topic": "Triángulo rectángulo",
+   "assigned": 36,
+   "flagged": 6,
+   "planner_target": 30,
+   "gap_to_planner_target": 0,
+   "external_work_in_progress": false,
+   "subtopics": [
+    {
+     "subtopic": "razones trigonométricas",
+     "assigned": 16
+    },
+    {
+     "subtopic": "teorema de Pitágoras",
+     "assigned": 7
+    },
+    {
+     "subtopic": "ángulos de elevación y depresión",
+     "assigned": 7
+    },
+    {
+     "subtopic": "resolución de triángulos rectángulos",
+     "assigned": 6
+    }
+   ]
+  },
+  {
+   "grade": "10",
+   "level": "N1",
+   "topic": "Triángulos oblicuángulos",
+   "assigned": 5,
+   "flagged": 0,
+   "planner_target": 25,
+   "gap_to_planner_target": 20,
+   "external_work_in_progress": false,
+   "subtopics": [
+    {
+     "subtopic": "ley del seno",
+     "assigned": 1
+    },
+    {
+     "subtopic": "ley del coseno",
+     "assigned": 4
+    },
+    {
+     "subtopic": "área de un triángulo",
+     "assigned": 0
+    }
+   ]
+  },
+  {
+   "grade": "10",
+   "level": "N2",
+   "topic": "Funciones trigonométricas",
+   "assigned": 26,
+   "flagged": 0,
+   "planner_target": 40,
+   "gap_to_planner_target": 14,
+   "external_work_in_progress": false,
+   "subtopics": [
+    {
+     "subtopic": "círculo unitario y signos",
+     "assigned": 23
+    },
+    {
+     "subtopic": "gráficas y transformaciones",
+     "assigned": 3
+    },
+    {
+     "subtopic": "modelación de fenómenos periódicos",
+     "assigned": 0
+    },
+    {
+     "subtopic": "razón de cambio",
+     "assigned": 0
+    },
+    {
+     "subtopic": "funciones inversas",
+     "assigned": 0
+    }
+   ]
+  },
+  {
+   "grade": "10",
+   "level": "N3",
+   "topic": "Identidades y ecuaciones trigonométricas",
+   "assigned": 24,
+   "flagged": 1,
+   "planner_target": 35,
+   "gap_to_planner_target": 11,
+   "external_work_in_progress": false,
+   "subtopics": [
+    {
+     "subtopic": "identidades fundamentales",
+     "assigned": 10
+    },
+    {
+     "subtopic": "reducción al primer cuadrante",
+     "assigned": 7
+    },
+    {
+     "subtopic": "suma y diferencia de ángulos",
+     "assigned": 1
+    },
+    {
+     "subtopic": "ángulo doble y medio",
+     "assigned": 2
+    },
+    {
+     "subtopic": "verificación de identidades",
+     "assigned": 0
+    },
+    {
+     "subtopic": "ecuaciones trigonométricas",
+     "assigned": 4
+    }
+   ]
+  },
+  {
+   "grade": "10",
+   "level": "N4",
+   "topic": "Geometría analítica y cónicas",
+   "assigned": 0,
+   "flagged": 0,
+   "planner_target": 40,
+   "gap_to_planner_target": 40,
+   "external_work_in_progress": true,
+   "subtopics": [
+    {
+     "subtopic": "distancia y punto medio",
+     "assigned": 0
+    },
+    {
+     "subtopic": "la recta",
+     "assigned": 0
+    },
+    {
+     "subtopic": "circunferencia",
+     "assigned": 0
+    },
+    {
+     "subtopic": "parábola",
+     "assigned": 0
+    },
+    {
+     "subtopic": "elipse",
+     "assigned": 0
+    },
+    {
+     "subtopic": "hipérbola",
+     "assigned": 0
+    },
+    {
+     "subtopic": "reconocer la cónica",
+     "assigned": 0
+    },
+    {
+     "subtopic": "transformaciones en el plano",
+     "assigned": 0
+    }
+   ]
+  },
+  {
+   "grade": "11",
+   "level": "N1",
+   "topic": "Números reales y desigualdades",
+   "assigned": 0,
+   "flagged": 0,
+   "planner_target": 30,
+   "gap_to_planner_target": 30,
+   "external_work_in_progress": false,
+   "subtopics": [
+    {
+     "subtopic": "sistemas numéricos",
+     "assigned": 0
+    },
+    {
+     "subtopic": "intervalos",
+     "assigned": 0
+    },
+    {
+     "subtopic": "valor absoluto",
+     "assigned": 0
+    },
+    {
+     "subtopic": "inecuaciones",
+     "assigned": 0
+    }
+   ]
+  },
+  {
+   "grade": "11",
+   "level": "N2",
+   "topic": "Funciones",
+   "assigned": 25,
+   "flagged": 1,
+   "planner_target": 40,
+   "gap_to_planner_target": 15,
+   "external_work_in_progress": false,
+   "subtopics": [
+    {
+     "subtopic": "dominio y rango",
+     "assigned": 12
+    },
+    {
+     "subtopic": "clasificación y propiedades",
+     "assigned": 7
+    },
+    {
+     "subtopic": "transformaciones de gráficas",
+     "assigned": 1
+    },
+    {
+     "subtopic": "composición e inversa",
+     "assigned": 5
+    },
+    {
+     "subtopic": "exponencial y logarítmica",
+     "assigned": 0
+    },
+    {
+     "subtopic": "coordenadas polares",
+     "assigned": 0
+    }
+   ]
+  },
+  {
+   "grade": "11",
+   "level": "N3",
+   "topic": "Límites y continuidad",
+   "assigned": 24,
+   "flagged": 3,
+   "planner_target": 30,
+   "gap_to_planner_target": 6,
+   "external_work_in_progress": false,
+   "subtopics": [
+    {
+     "subtopic": "sucesiones y aproximación",
+     "assigned": 0
+    },
+    {
+     "subtopic": "error y precisión",
+     "assigned": 0
+    },
+    {
+     "subtopic": "cálculo de límites",
+     "assigned": 12
+    },
+    {
+     "subtopic": "límites al infinito y asíntotas",
+     "assigned": 6
+    },
+    {
+     "subtopic": "continuidad",
+     "assigned": 6
+    }
+   ]
+  },
+  {
+   "grade": "11",
+   "level": "N4",
+   "topic": "La derivada",
+   "assigned": 27,
+   "flagged": 1,
+   "planner_target": 40,
+   "gap_to_planner_target": 13,
+   "external_work_in_progress": false,
+   "subtopics": [
+    {
+     "subtopic": "tasa media e instantánea",
+     "assigned": 1
+    },
+    {
+     "subtopic": "definición y recta tangente",
+     "assigned": 4
+    },
+    {
+     "subtopic": "reglas de derivación",
+     "assigned": 7
+    },
+    {
+     "subtopic": "regla de la cadena",
+     "assigned": 6
+    },
+    {
+     "subtopic": "derivadas de funciones trascendentes",
+     "assigned": 9
+    }
+   ]
+  },
+  {
+   "grade": "11",
+   "level": "N4",
+   "topic": "Aplicaciones de la derivada",
+   "assigned": 25,
+   "flagged": 0,
+   "planner_target": 30,
+   "gap_to_planner_target": 5,
+   "external_work_in_progress": false,
+   "subtopics": [
+    {
+     "subtopic": "crecimiento y concavidad",
+     "assigned": 5
+    },
+    {
+     "subtopic": "gráfica a partir de la derivada",
+     "assigned": 0
+    },
+    {
+     "subtopic": "extremos y optimización",
+     "assigned": 11
+    },
+    {
+     "subtopic": "movimiento y razón de cambio",
+     "assigned": 9
+    }
+   ]
+  }
+ ],
+ "existing_assignment_flags": [
+  {
+   "id": "trig3",
+   "bank": "trigonometria",
+   "category": "equivalent_options",
+   "assigned_subtopic": "teorema de Pitágoras",
+   "recorded_flag": "ERROR: las opciones $8$ y $\\sqrt{64}$ son equivalentes y ambas correctas.",
+   "action": "Owner review; no bank, manifest or assignment change is applied by this report."
+  },
+  {
+   "id": "trig12",
+   "bank": "trigonometria",
+   "category": "rule_gap",
+   "assigned_subtopic": "razones trigonométricas",
+   "recorded_flag": "La regla 7 exige un ángulo agudo, pero el enunciado no lo restringe; se propone razones trigonométricas porque pide un posible ángulo y la clave es 60°.",
+   "action": "Owner review; no bank, manifest or assignment change is applied by this report."
+  },
+  {
+   "id": "trig21",
+   "bank": "trigonometria",
+   "category": "rule_overlap",
+   "assigned_subtopic": "razones trigonométricas",
+   "recorded_flag": "Coinciden las reglas 7 (ángulo agudo con razón dada) y 10 (resuelve para x); se aplica primero la regla 7.",
+   "action": "Owner review; no bank, manifest or assignment change is applied by this report."
+  },
+  {
+   "id": "trig65",
+   "bank": "trigonometria",
+   "category": "equivalent_options",
+   "assigned_subtopic": "razones trigonométricas",
+   "recorded_flag": "ERROR: las opciones 1/√3 y √3/3 son equivalentes y ambas correctas.",
+   "action": "Owner review; no bank, manifest or assignment change is applied by this report."
+  },
+  {
+   "id": "trig92",
+   "bank": "trigonometria",
+   "category": "numerical_key",
+   "assigned_subtopic": "ángulos de elevación y depresión",
+   "recorded_flag": "ERROR: suponiendo desplazamiento horizontal hacia la base, h=100·tan(20°)·tan(35°)/(tan(35°)−tan(20°)) ≈ 75.80 m, no 102.2 m; además la regla 14 señala dos observaciones como caso dudoso.",
+   "action": "Owner review; no bank, manifest or assignment change is applied by this report."
+  },
+  {
+   "id": "trig98",
+   "bank": "trigonometria",
+   "category": "rounding",
+   "assigned_subtopic": "resolución de triángulos rectángulos",
+   "recorded_flag": "ERROR: 12/sen(40°) ≈ 18.6687 m; redondeado a dos decimales es 18.67 m, mientras que la clave 18.66 m parece truncada.",
+   "action": "Owner review; no bank, manifest or assignment change is applied by this report."
+  },
+  {
+   "id": "trig99",
+   "bank": "trigonometria",
+   "category": "rule_gap",
+   "assigned_subtopic": "suma y diferencia de ángulos",
+   "recorded_flag": "La regla 14 señala el ángulo triple como caso sin asignación directa; se propone suma y diferencia de ángulos porque sin(3x) se obtiene al expandir sin(2x+x), aunque no hay subtema de ángulo triple.",
+   "action": "Owner review; no bank, manifest or assignment change is applied by this report."
+  },
+  {
+   "id": "q29",
+   "bank": "calculo_diferencial",
+   "category": "rule_overlap",
+   "assigned_subtopic": "cálculo de límites",
+   "recorded_flag": "Coinciden las reglas 7 (otro \\lim) y 9 (definición de derivada como límite); se aplica primero la regla 7.",
+   "action": "Owner review; no bank, manifest or assignment change is applied by this report."
+  },
+  {
+   "id": "q39",
+   "bank": "calculo_diferencial",
+   "category": "rule_gap",
+   "assigned_subtopic": "definición y recta tangente",
+   "recorded_flag": "Ninguna regla menciona directamente la no derivabilidad de |x| sin relacionarla con continuidad; se propone definición y recta tangente por el límite de pendientes en x=0.",
+   "action": "Owner review; no bank, manifest or assignment change is applied by this report."
+  },
+  {
+   "id": "cd_q55",
+   "bank": "calculo_diferencial",
+   "category": "rule_gap",
+   "assigned_subtopic": "clasificación y propiedades",
+   "recorded_flag": "Ninguna regla clasifica directamente la simplificación algebraica de una función racional; se propone clasificación y propiedades, pero también podría usarse para estudiar continuidad.",
+   "action": "Owner review; no bank, manifest or assignment change is applied by this report."
+  },
+  {
+   "id": "q86",
+   "bank": "calculo_diferencial",
+   "category": "rule_overlap",
+   "assigned_subtopic": "cálculo de límites",
+   "recorded_flag": "Coinciden las reglas 7 (otro \\lim) y 8 (continuidad); se aplica primero la regla 7 aunque el propósito es caracterizar continuidad.",
+   "action": "Owner review; no bank, manifest or assignment change is applied by this report."
+  },
+  {
+   "id": "q91",
+   "bank": "calculo_diferencial",
+   "category": "rule_overlap",
+   "assigned_subtopic": "continuidad",
+   "recorded_flag": "Coinciden las reglas 8 (continuidad) y 9 (relación entre derivable y continua); se aplica primero la regla 8.",
+   "action": "Owner review; no bank, manifest or assignment change is applied by this report."
+  }
+ ],
+ "outstanding_inputs": [
+  "Grade 10 and 11 textbooks and extraction assignments have not been supplied locally.",
+  "Graph runtime belongs to the planner's G2 work; these deliverables contain source content."
+ ],
+ "reference_inventory": [
+  {
+   "filename": "cuadernillo-matematicas-11-1.pdf",
+   "source_location": "Local Downloads folder",
+   "sha256": "b184eb59e74444c03de17c5b8936ce8dfc387b74e1a122dd0ac67a55c9e0cff7",
+   "document_year": 2023,
+   "publisher_attribution": "Icfes (document imprint)",
+   "pages": 10,
+   "questions": 20,
+   "status": "reference inventory",
+   "question_index": [
+    {
+     "number": 1,
+     "start_page": 2
+    },
+    {
+     "number": 2,
+     "start_page": 2
+    },
+    {
+     "number": 3,
+     "start_page": 3
+    },
+    {
+     "number": 4,
+     "start_page": 3
+    },
+    {
+     "number": 5,
+     "start_page": 3
+    },
+    {
+     "number": 6,
+     "start_page": 4
+    },
+    {
+     "number": 7,
+     "start_page": 4
+    },
+    {
+     "number": 8,
+     "start_page": 5
+    },
+    {
+     "number": 9,
+     "start_page": 6
+    },
+    {
+     "number": 10,
+     "start_page": 6
+    },
+    {
+     "number": 11,
+     "start_page": 7
+    },
+    {
+     "number": 12,
+     "start_page": 7
+    },
+    {
+     "number": 13,
+     "start_page": 7
+    },
+    {
+     "number": 14,
+     "start_page": 8
+    },
+    {
+     "number": 15,
+     "start_page": 8
+    },
+    {
+     "number": 16,
+     "start_page": 8
+    },
+    {
+     "number": 17,
+     "start_page": 9
+    },
+    {
+     "number": 18,
+     "start_page": 9
+    },
+    {
+     "number": 19,
+     "start_page": 10
+    },
+    {
+     "number": 20,
+     "start_page": 10
+    }
+   ],
+   "answer_key_status": "not established by this inventory",
+   "visual_checks_pages": [
+    1
+   ]
+  },
+  {
+   "filename": "09-Marzo_Cuadernillo-de-Preguntas-Matematicas-Saber-11-2026.pdf",
+   "source_location": "Local Downloads folder",
+   "sha256": "6be1c518ce557b4fd25d181be4741ea3873a2e156379a4b4b83f174f7987d0be",
+   "document_year": 2026,
+   "publisher_attribution": "Icfes (document imprint)",
+   "pages": 35,
+   "questions": 50,
+   "status": "reference inventory",
+   "question_index": [
+    {
+     "number": 1,
+     "start_page": 6
+    },
+    {
+     "number": 2,
+     "start_page": 6
+    },
+    {
+     "number": 3,
+     "start_page": 7
+    },
+    {
+     "number": 4,
+     "start_page": 8
+    },
+    {
+     "number": 5,
+     "start_page": 8
+    },
+    {
+     "number": 6,
+     "start_page": 8
+    },
+    {
+     "number": 7,
+     "start_page": 9
+    },
+    {
+     "number": 8,
+     "start_page": 9
+    },
+    {
+     "number": 9,
+     "start_page": 10
+    },
+    {
+     "number": 10,
+     "start_page": 11
+    },
+    {
+     "number": 11,
+     "start_page": 11
+    },
+    {
+     "number": 12,
+     "start_page": 12
+    },
+    {
+     "number": 13,
+     "start_page": 12
+    },
+    {
+     "number": 14,
+     "start_page": 13
+    },
+    {
+     "number": 15,
+     "start_page": 13
+    },
+    {
+     "number": 16,
+     "start_page": 14
+    },
+    {
+     "number": 17,
+     "start_page": 14
+    },
+    {
+     "number": 18,
+     "start_page": 15
+    },
+    {
+     "number": 19,
+     "start_page": 15
+    },
+    {
+     "number": 20,
+     "start_page": 16
+    },
+    {
+     "number": 21,
+     "start_page": 16
+    },
+    {
+     "number": 22,
+     "start_page": 17
+    },
+    {
+     "number": 23,
+     "start_page": 17
+    },
+    {
+     "number": 24,
+     "start_page": 18
+    },
+    {
+     "number": 25,
+     "start_page": 19
+    },
+    {
+     "number": 26,
+     "start_page": 19
+    },
+    {
+     "number": 27,
+     "start_page": 20
+    },
+    {
+     "number": 28,
+     "start_page": 20
+    },
+    {
+     "number": 29,
+     "start_page": 21
+    },
+    {
+     "number": 30,
+     "start_page": 21
+    },
+    {
+     "number": 31,
+     "start_page": 22
+    },
+    {
+     "number": 32,
+     "start_page": 22
+    },
+    {
+     "number": 33,
+     "start_page": 23
+    },
+    {
+     "number": 34,
+     "start_page": 24
+    },
+    {
+     "number": 35,
+     "start_page": 24
+    },
+    {
+     "number": 36,
+     "start_page": 25
+    },
+    {
+     "number": 37,
+     "start_page": 25
+    },
+    {
+     "number": 38,
+     "start_page": 25
+    },
+    {
+     "number": 39,
+     "start_page": 26
+    },
+    {
+     "number": 40,
+     "start_page": 26
+    },
+    {
+     "number": 41,
+     "start_page": 27
+    },
+    {
+     "number": 42,
+     "start_page": 27
+    },
+    {
+     "number": 43,
+     "start_page": 28
+    },
+    {
+     "number": 44,
+     "start_page": 29
+    },
+    {
+     "number": 45,
+     "start_page": 29
+    },
+    {
+     "number": 46,
+     "start_page": 30
+    },
+    {
+     "number": 47,
+     "start_page": 30
+    },
+    {
+     "number": 48,
+     "start_page": 31
+    },
+    {
+     "number": 49,
+     "start_page": 31
+    },
+    {
+     "number": 50,
+     "start_page": 32
+    }
+   ],
+   "answer_key_pages": [
+    33,
+    34
+   ],
+   "answer_key_positions_verified": 50,
+   "usage_terms_pages": [
+    3
+   ],
+   "visual_checks_pages": [
+    1,
+    5,
+    33,
+    34
+   ]
+  }
+ ],
+ "encargo03_reales": {
+  "items": 30,
+  "subtopics": {
+   "sistemas numéricos": 6,
+   "intervalos": 7,
+   "valor absoluto": 8,
+   "inecuaciones": 9
+  },
+  "demands": {
+   "interpretacion": 7,
+   "argumentacion": 8,
+   "rutina": 10,
+   "modelacion": 5
+  },
+  "difficulty_bands": {
+   "<900": 8,
+   "900-1199": 11,
+   ">=1200": 11
+  },
+  "original_checker": "OK (parcial: con --final se exigen las metas): 30 preguntas",
+  "independently_recomputed_solution_sets": 24,
+  "classification_items_reviewed": 6,
+  "encargo03_total_target": 90,
+  "remaining": {
+   "Triángulos oblicuángulos": 20,
+   "Geometría analítica y cónicas": 40
+  }
+ }
+}
