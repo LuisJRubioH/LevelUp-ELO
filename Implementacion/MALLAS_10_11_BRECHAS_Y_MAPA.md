@@ -319,7 +319,11 @@ Proporción de demanda por tema, tomada de Saber 11 (§ 1.3): unas **34 % de int
 1. **Encargo 01** (ya): asignar nivel, tema y subtema a los 223 ítems existentes —
    `Implementacion/encargos/ENCARGO_01_asignar_temas_10_11.md`.
 2. Cuando lleguen los libros: transcribir y limpiar según la lección de 8.° (encargo aparte).
-3. Escribir ítems desde las plantillas y el catálogo de errores, en lotes por subtema.
+3. Escribir ítems desde las plantillas y el catálogo de errores, en lotes por subtema:
+   **Encargo 03** (los tres temas casi vacíos: oblicuángulos, cónicas, reales y desigualdades;
+   catálogo en `Implementacion/encargos/catalogo_errores_10_11.json`), **Encargo 04** (lo propio
+   de la olimpiada en 10.° y 11.°) y **Encargo 05** (preguntas de gráfica para las lecciones).
+   Orden y forma de entrega: `Implementacion/encargos/README.md`.
 
 ### Saber 11 en paralelo (decisión del dueño, 2026-12-08)
 

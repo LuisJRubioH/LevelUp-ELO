@@ -1,0 +1,380 @@
+{
+ "_nota": "Catálogo de errores nombrados por subtema para el encargo 03 (planeador, 2026-12-08). Etiquetas con el formato de AGENTS.md V2-R18: síntoma_operación. Los genéricos son hábitos de proceso y valen en cualquier subtema.",
+ "temas": {
+  "Triángulos oblicuángulos": {
+   "nivel": "N1",
+   "grado": "10",
+   "subtemas": {
+    "ley del seno": [
+     {
+      "etiqueta": "ley_seno_empareja_lado_con_angulo_no_opuesto",
+      "error": "Pone en la proporción un lado con un ángulo que no es su opuesto.",
+      "ejemplo": "a/sen B = b/sen A"
+     },
+     {
+      "etiqueta": "ley_seno_invierte_la_proporcion",
+      "error": "Despeja al revés: multiplica por el seno que debía dividir.",
+      "ejemplo": "a = b·sen B / sen A en vez de b·sen A / sen B"
+     },
+     {
+      "etiqueta": "ley_seno_ignora_el_caso_ambiguo",
+      "error": "En el caso lado-lado-ángulo da un solo triángulo cuando hay dos (o uno cuando no hay ninguno).",
+      "ejemplo": "solo B = 40°, olvida B = 140°"
+     },
+     {
+      "etiqueta": "angulos_del_triangulo_no_suman_180",
+      "error": "Halla el tercer ángulo restando de 360° o sin restar los dos dados.",
+      "ejemplo": "C = 360° − 50° − 70°"
+     }
+    ],
+    "ley del coseno": [
+     {
+      "etiqueta": "ley_coseno_signo_del_termino_2ab",
+      "error": "Suma el término 2ab·cos C en vez de restarlo.",
+      "ejemplo": "c² = a² + b² + 2ab·cos C"
+     },
+     {
+      "etiqueta": "ley_coseno_como_pitagoras",
+      "error": "Omite el término 2ab·cos C, como si el triángulo fuera rectángulo.",
+      "ejemplo": "c² = a² + b²"
+     },
+     {
+      "etiqueta": "ley_coseno_angulo_no_comprendido",
+      "error": "Usa un ángulo que no está entre los dos lados conocidos.",
+      "ejemplo": "con a, b y el ángulo A"
+     },
+     {
+      "etiqueta": "ley_coseno_olvida_la_raiz",
+      "error": "Da c² como si fuera c.",
+      "ejemplo": "c = 49 en vez de c = 7"
+     }
+    ],
+    "área de un triángulo": [
+     {
+      "etiqueta": "area_triangulo_olvida_el_medio",
+      "error": "Calcula a·b·sen C sin el factor 1/2.",
+      "ejemplo": "A = a·b·sen C"
+     },
+     {
+      "etiqueta": "area_triangulo_angulo_no_comprendido",
+      "error": "Usa un ángulo que no está entre los dos lados.",
+      "ejemplo": "½·a·b·sen A"
+     },
+     {
+      "etiqueta": "area_triangulo_usa_el_coseno",
+      "error": "Pone coseno donde va seno.",
+      "ejemplo": "½·a·b·cos C"
+     },
+     {
+      "etiqueta": "area_triangulo_como_rectangulo",
+      "error": "Toma dos lados como base y altura aunque el ángulo entre ellos no sea recto.",
+      "ejemplo": "½·a·b"
+     }
+    ]
+   }
+  },
+  "Geometría analítica y cónicas": {
+   "nivel": "N4",
+   "grado": "10",
+   "subtemas": {
+    "distancia y punto medio": [
+     {
+      "etiqueta": "distancia_suma_las_diferencias",
+      "error": "Suma las diferencias de coordenadas en vez de usar Pitágoras.",
+      "ejemplo": "d = |Δx| + |Δy|"
+     },
+     {
+      "etiqueta": "distancia_olvida_la_raiz",
+      "error": "Da Δx² + Δy² como la distancia.",
+      "ejemplo": "d = 25 en vez de 5"
+     },
+     {
+      "etiqueta": "punto_medio_resta_las_coordenadas",
+      "error": "Resta las coordenadas en vez de sumarlas.",
+      "ejemplo": "((x₂ − x₁)/2, (y₂ − y₁)/2)"
+     },
+     {
+      "etiqueta": "punto_medio_olvida_dividir",
+      "error": "Suma las coordenadas sin dividir entre 2.",
+      "ejemplo": "(x₁ + x₂, y₁ + y₂)"
+     }
+    ],
+    "la recta": [
+     {
+      "etiqueta": "pendiente_invertida",
+      "error": "Divide el cambio en x entre el cambio en y.",
+      "ejemplo": "m = Δx/Δy"
+     },
+     {
+      "etiqueta": "pendiente_resta_cruzada",
+      "error": "Resta las y en un orden y las x en el otro.",
+      "ejemplo": "(y₂ − y₁)/(x₁ − x₂)"
+     },
+     {
+      "etiqueta": "perpendicular_solo_cambia_el_signo",
+      "error": "Toma −m como pendiente perpendicular.",
+      "ejemplo": "m = 2 → m⊥ = −2"
+     },
+     {
+      "etiqueta": "perpendicular_solo_invierte",
+      "error": "Toma 1/m como pendiente perpendicular.",
+      "ejemplo": "m = 2 → m⊥ = 1/2"
+     },
+     {
+      "etiqueta": "corte_con_y_leido_como_corte_con_x",
+      "error": "Lee el término independiente de y = mx + b como el corte con el eje x.",
+      "ejemplo": "y = 2x + 6 corta el eje x en 6"
+     }
+    ],
+    "circunferencia": [
+     {
+      "etiqueta": "centro_con_el_signo_de_la_ecuacion",
+      "error": "Lee el centro con el signo que aparece en (x − h)².",
+      "ejemplo": "(x − 3)² + (y + 2)² = 9 → centro (−3, 2)"
+     },
+     {
+      "etiqueta": "radio_es_el_lado_derecho",
+      "error": "Toma el lado derecho de la ecuación como radio.",
+      "ejemplo": "r = 9 en vez de 3"
+     },
+     {
+      "etiqueta": "completar_cuadrado_no_suma_al_otro_lado",
+      "error": "Completa el cuadrado sin sumar lo mismo al otro lado.",
+      "ejemplo": "x² + 6x = 7 → (x + 3)² = 7"
+     },
+     {
+      "etiqueta": "completar_cuadrado_no_toma_la_mitad",
+      "error": "Suma el cuadrado del coeficiente y no el de su mitad.",
+      "ejemplo": "x² + 6x + 36"
+     }
+    ],
+    "parábola": [
+     {
+      "etiqueta": "confunde_p_con_4p_parabola",
+      "error": "Toma como p el número que acompaña a la variable lineal (que es 4p).",
+      "ejemplo": "x² = 8y → p = 8"
+     },
+     {
+      "etiqueta": "foco_del_lado_contrario_parabola",
+      "error": "Ubica el foco del lado hacia donde la parábola no abre.",
+      "ejemplo": "x² = 8y → foco (0, −2)"
+     },
+     {
+      "etiqueta": "orientacion_por_la_variable_cuadrada_invertida",
+      "error": "Cree que la parábola abre hacia el eje de la variable que está al cuadrado.",
+      "ejemplo": "x² = 8y abre hacia la derecha"
+     },
+     {
+      "etiqueta": "vertice_con_el_signo_de_la_ecuacion",
+      "error": "Lee el vértice con el signo que aparece en la ecuación.",
+      "ejemplo": "(y − 1)² = 4(x + 2) → vértice (2, −1)"
+     }
+    ],
+    "elipse": [
+     {
+      "etiqueta": "intercambia_semiejes_elipse",
+      "error": "Pone el semieje horizontal bajo la y y el vertical bajo la x.",
+      "ejemplo": "x²/16 + y²/4 = 1 → a vertical = 4"
+     },
+     {
+      "etiqueta": "semieje_es_el_denominador_elipse",
+      "error": "Toma el denominador como semieje, sin sacar raíz.",
+      "ejemplo": "x²/16 → semieje 16"
+     },
+     {
+      "etiqueta": "focos_con_suma_elipse",
+      "error": "Calcula c² = a² + b² en una elipse.",
+      "ejemplo": "c² = 16 + 4"
+     },
+     {
+      "etiqueta": "eje_mayor_por_el_primer_termino_elipse",
+      "error": "Decide el eje mayor por el término que va primero y no por el denominador mayor.",
+      "ejemplo": "y²/25 + x²/9 → eje mayor horizontal"
+     }
+    ],
+    "hipérbola": [
+     {
+      "etiqueta": "focos_con_resta_hiperbola",
+      "error": "Calcula c² = a² − b² en una hipérbola.",
+      "ejemplo": "c² = 16 − 9"
+     },
+     {
+      "etiqueta": "asintotas_invertidas_hiperbola",
+      "error": "Usa a/b en vez de b/a (o al revés) como pendiente de las asíntotas.",
+      "ejemplo": "x²/16 − y²/9 = 1 → y = ±(4/3)x"
+     },
+     {
+      "etiqueta": "eje_transverso_por_el_mayor_denominador",
+      "error": "Elige el eje transverso por el mayor denominador, como en la elipse, y no por el término positivo.",
+      "ejemplo": "y²/4 − x²/9 = 1 → eje horizontal"
+     },
+     {
+      "etiqueta": "semieje_es_el_denominador_hiperbola",
+      "error": "Toma el denominador como semieje, sin sacar raíz.",
+      "ejemplo": "x²/16 → a = 16"
+     }
+    ],
+    "reconocer la cónica": [
+     {
+      "etiqueta": "coeficientes_distintos_mismo_signo_es_circunferencia",
+      "error": "Llama circunferencia a Ax² + Cy² = F con A ≠ C del mismo signo.",
+      "ejemplo": "4x² + 9y² = 36 es una circunferencia"
+     },
+     {
+      "etiqueta": "signos_opuestos_es_elipse",
+      "error": "Llama elipse a una ecuación con x² e y² de signos opuestos.",
+      "ejemplo": "x² − y² = 4 es una elipse"
+     },
+     {
+      "etiqueta": "una_sola_cuadratica_es_circunferencia",
+      "error": "Llama circunferencia o elipse a una ecuación con una sola variable al cuadrado.",
+      "ejemplo": "y = x² + 2x es una circunferencia"
+     },
+     {
+      "etiqueta": "ignora_el_caso_degenerado",
+      "error": "Llama cónica a una ecuación sin puntos o con un solo punto.",
+      "ejemplo": "x² + y² = −4 es una circunferencia"
+     }
+    ],
+    "transformaciones en el plano": [
+     {
+      "etiqueta": "traslacion_con_el_signo_contrario",
+      "error": "Mueve la figura en el sentido opuesto al de la traslación.",
+      "ejemplo": "(x − 2)² traslada a la izquierda"
+     },
+     {
+      "etiqueta": "reflexion_sobre_el_eje_equivocado",
+      "error": "Refleja sobre el eje x cambiando el signo de la x.",
+      "ejemplo": "(3, 2) → (−3, 2) al reflejar sobre el eje x"
+     },
+     {
+      "etiqueta": "rotacion_90_sin_cambiar_signo",
+      "error": "Rota 90° intercambiando las coordenadas sin cambiar ningún signo.",
+      "ejemplo": "(3, 2) → (2, 3)"
+     },
+     {
+      "etiqueta": "homotecia_suma_la_razon",
+      "error": "Suma la razón de la homotecia en vez de multiplicar por ella.",
+      "ejemplo": "(3, 2) con razón 2 → (5, 4)"
+     }
+    ]
+   }
+  },
+  "Números reales y desigualdades": {
+   "nivel": "N1",
+   "grado": "11",
+   "subtemas": {
+    "sistemas numéricos": [
+     {
+      "etiqueta": "raiz_siempre_es_irracional",
+      "error": "Cree que toda raíz es irracional.",
+      "ejemplo": "√49 es irracional"
+     },
+     {
+      "etiqueta": "decimal_periodico_es_irracional",
+      "error": "Cree que un decimal infinito periódico es irracional.",
+      "ejemplo": "0,333… es irracional"
+     },
+     {
+      "etiqueta": "pi_es_racional_por_su_aproximacion",
+      "error": "Toma π por 3,14 o 22/7 y lo llama racional.",
+      "ejemplo": "π = 22/7, luego π ∈ ℚ"
+     },
+     {
+      "etiqueta": "inclusion_de_conjuntos_invertida",
+      "error": "Invierte la contenencia entre los conjuntos numéricos.",
+      "ejemplo": "ℝ ⊂ ℚ"
+     }
+    ],
+    "intervalos": [
+     {
+      "etiqueta": "corchete_y_parentesis_invertidos",
+      "error": "Usa corchete para un extremo que no se incluye, o paréntesis para uno que sí.",
+      "ejemplo": "x < 3 → (−∞, 3]"
+     },
+     {
+      "etiqueta": "infinito_con_corchete",
+      "error": "Cierra el intervalo en ±∞.",
+      "ejemplo": "[2, ∞]"
+     },
+     {
+      "etiqueta": "interseccion_como_union",
+      "error": "Da la unión cuando se pide la intersección, o al revés.",
+      "ejemplo": "[1, 5] ∩ [3, 8] = [1, 8]"
+     },
+     {
+      "etiqueta": "extremos_en_orden_inverso",
+      "error": "Escribe el extremo mayor primero.",
+      "ejemplo": "−2 < x ≤ 4 → (4, −2]"
+     }
+    ],
+    "valor absoluto": [
+     {
+      "etiqueta": "valor_absoluto_quita_signos_de_adentro",
+      "error": "Quita los signos de lo que está dentro del valor absoluto.",
+      "ejemplo": "|x − 3| = x + 3"
+     },
+     {
+      "etiqueta": "ecuacion_valor_absoluto_una_solucion",
+      "error": "Da una sola solución a |x − a| = b con b > 0.",
+      "ejemplo": "|x − 1| = 4 → x = 5"
+     },
+     {
+      "etiqueta": "valor_absoluto_igual_a_negativo_tiene_solucion",
+      "error": "Da soluciones a |expresión| = número negativo.",
+      "ejemplo": "|x| = −2 → x = ±2"
+     },
+     {
+      "etiqueta": "menor_que_como_union",
+      "error": "Resuelve |x| < a como x < −a o x > a.",
+      "ejemplo": "|x| < 3 → x < −3 o x > 3"
+     },
+     {
+      "etiqueta": "mayor_que_como_intervalo",
+      "error": "Resuelve |x| > a como −a < x < a.",
+      "ejemplo": "|x| > 3 → −3 < x < 3"
+     }
+    ],
+    "inecuaciones": [
+     {
+      "etiqueta": "no_invierte_con_negativo",
+      "error": "No invierte la desigualdad al multiplicar o dividir por un negativo.",
+      "ejemplo": "−2x < 6 → x < −3"
+     },
+     {
+      "etiqueta": "invierte_al_sumar_negativo",
+      "error": "Invierte la desigualdad al sumar o restar un negativo.",
+      "ejemplo": "x − 5 > 2 → x < 7"
+     },
+     {
+      "etiqueta": "cuadratica_como_lineal",
+      "error": "Saca raíz a los dos lados como en una ecuación y pierde la mitad de la solución.",
+      "ejemplo": "x² < 9 → x < 3"
+     },
+     {
+      "etiqueta": "multiplica_por_expresion_de_signo_desconocido",
+      "error": "Multiplica por una expresión con la variable sin saber su signo.",
+      "ejemplo": "1/x > 2 → 1 > 2x"
+     },
+     {
+      "etiqueta": "incluye_el_cero_del_denominador",
+      "error": "Incluye en la solución el valor que anula el denominador.",
+      "ejemplo": "(x + 1)/(x − 2) ≥ 0 incluye x = 2"
+     }
+    ]
+   }
+  }
+ },
+ "genericos": [
+  {
+   "etiqueta": "habito_se_detiene_en_un_paso_intermedio",
+   "error": "Da como respuesta un resultado intermedio correcto del procedimiento.",
+   "ejemplo": "da el valor de c² o de sen B en vez de lo pedido"
+  },
+  {
+   "etiqueta": "habito_cambia_de_unidad_sin_convertir",
+   "error": "Mezcla grados con radianes, o unidades de longitud distintas, sin convertir.",
+   "ejemplo": "sen 30 con la calculadora en radianes"
+  }
+ ]
+}
