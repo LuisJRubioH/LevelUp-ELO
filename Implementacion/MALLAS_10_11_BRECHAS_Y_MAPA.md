@@ -150,34 +150,45 @@ lógica) casi no existe.
 
 ---
 
-## 5. Mapa de contenido v0 para la app
+## 5. Mapa de contenido v0 para la app — 4 niveles, uno por periodo
 
-Un **tema** es la llave del rating (spec 008 T: mínimo 5 ítems, aviso si hay menos); el
-**subtema** es solo para el reporte de estudio. Meta: **≥ 25 ítems por tema** (permite que el
-selector adaptativo encuentre ítems en ±250 del rating) con dificultad repartida en 600–1600.
+Decisión (dueño, 2026-12-08): el banco se **reagrupa en temas** y el mapa tiene **4 niveles, uno
+por periodo** del año escolar (§ 3). Un **tema** es la llave del rating (spec 008 T: aviso con
+menos de 5 ítems); el **subtema** es solo para el reporte de estudio. Las listas de subtemas son
+**cerradas**: un ítem que no cabe en ninguna se marca como duda, no se inventa un subtema.
+Meta: **≥ 25 ítems por tema**, dificultad repartida en 600–1600 (el selector busca en ±250 del
+rating).
 
 ### 10.° — Trigonometría y geometría analítica
 
-| Tema (rating) | Subtemas | Meta | Hay |
-|---|---|---|---|
-| Ángulos y su medida | grados/radianes · arco y sector · referencia y coterminales · velocidad angular | 25 | ~15 |
-| Triángulo rectángulo | razones · Pitágoras · elevación y depresión · resolución de triángulos | 30 | ~31 |
-| Triángulos oblicuángulos | ley del seno · ley del coseno · caso ambiguo · área | 25 | ~5 |
-| Funciones trigonométricas | círculo unitario y signos · valores notables · gráficas y transformaciones · modelación periódica · tasa media · inversas | 40 | ~29 |
-| Identidades y ecuaciones | fundamentales · suma y diferencia · ángulo doble · verificación · ecuaciones | 35 | ~23 |
-| Geometría analítica y cónicas | distancia, punto medio, recta · circunferencia · parábola · elipse · hipérbola · reconocer la cónica | 40 | 0 |
+| Nivel (periodo) | Tema (rating) | Subtemas (lista cerrada) | Meta | Hay |
+|---|---|---|---|---|
+| N1 · Ángulos y resolución de triángulos | Ángulos y su medida | grados y radianes · arco y sector · ángulo de referencia y coterminales · velocidad angular | 25 | ~15 |
+| | Triángulo rectángulo | razones trigonométricas · teorema de Pitágoras · ángulos de elevación y depresión · resolución de triángulos rectángulos | 30 | ~31 |
+| | Triángulos oblicuángulos | ley del seno · ley del coseno · área de un triángulo | 25 | ~5 |
+| N2 · Funciones trigonométricas | Funciones trigonométricas | círculo unitario y signos · gráficas y transformaciones · modelación de fenómenos periódicos · tasa de cambio media · funciones inversas | 40 | ~29 |
+| N3 · Identidades y ecuaciones | Identidades y ecuaciones trigonométricas | identidades fundamentales · reducción al primer cuadrante · suma y diferencia de ángulos · ángulo doble y medio · verificación de identidades · ecuaciones trigonométricas | 35 | ~23 |
+| N4 · Geometría analítica y cónicas | Geometría analítica y cónicas | distancia y punto medio · la recta · circunferencia · parábola · elipse · hipérbola · reconocer la cónica | 40 | 0 |
 
-### 11.° — Precálculo y cálculo
+### 11.° — Precálculo y cálculo (curso Colegio nuevo, aparte de `calculo_diferencial`)
 
-| Tema (rating) | Subtemas | Meta | Hay |
-|---|---|---|---|
-| Reales y desigualdades | sistemas numéricos · intervalos · valor absoluto · inecuaciones | 30 | 0 |
-| Funciones | dominio y rango · transformaciones · composición e inversa · exponencial y logarítmica · polares | 40 | ~28 |
-| Límites y continuidad | sucesiones · límites · al infinito y asíntotas · continuidad | 30 | ~25 |
-| La derivada: concepto y reglas | tasa media e instantánea · pendiente de la tangente · reglas · trigonométricas · cadena | 40 | ~35 |
-| Aplicaciones de la derivada | crecimiento y concavidad · gráfica desde f′ · extremos y optimización · movimiento | 30 | ~22 |
+| Nivel (periodo) | Tema (rating) | Subtemas (lista cerrada) | Meta | Hay |
+|---|---|---|---|---|
+| N1 · Números reales | Números reales y desigualdades | sistemas numéricos · intervalos · valor absoluto · inecuaciones | 30 | 0 |
+| N2 · Funciones y modelos | Funciones | dominio y rango · clasificación y propiedades · transformaciones de gráficas · composición e inversa · exponencial y logarítmica · coordenadas polares | 40 | ~28 |
+| N3 · Límites | Límites y continuidad | sucesiones y aproximación · cálculo de límites · límites al infinito y asíntotas · continuidad | 30 | ~25 |
+| N4 · La derivada | La derivada | tasa media e instantánea · definición y recta tangente · reglas de derivación · regla de la cadena · derivadas de funciones trascendentes | 40 | ~35 |
+| | Aplicaciones de la derivada | crecimiento y concavidad · gráfica a partir de la derivada · extremos y optimización · movimiento y razón de cambio | 30 | ~22 |
 
-### Olimpiada 10.° y 11.° (lo propio, además de lo copiado)
+Los ~10 ítems universitarios de `calculo_diferencial` (Taylor, hiperbólicas, `x^x`, Rolle y valor
+medio, elasticidad) se quedan solo en ese curso.
+
+### Olimpiada 10.° y 11.°
+
+Decisión (dueño, 2026-12-08): **Olimpiada 11.°** suma, del curso nuevo de 11.°, solo los temas
+**Números reales y desigualdades** y **Funciones**; límites y derivadas quedan para el año
+escolar. Olimpiada 10.° sigue con Trigonometría (ya reagrupada, cónicas incluidas) y Álgebra
+básica. Lo propio de olimpiada, en los bancos Semillero de cada grado:
 
 | Tema | Por qué | Meta por grado |
 |---|---|---|
@@ -191,20 +202,37 @@ selector adaptativo encuentre ítems en ±250 del rating) con dificultad reparti
 
 ## 6. Plan de trabajo y reparto planeador / constructor
 
-**Planeador (esta sesión)** — lo que exige decisiones o criterio:
+### Lección de 8.° que no se repite
 
-1. Spec 008, entrega nueva: reagrupar `trigonometria` en los temas de § 5 (ids nuevos; los viejos
-   quedan retirados, como se hizo con DIAN y EPA8 en la entrega T) y crear el curso Colegio de
-   11.° separado del `calculo_diferencial` universitario; decidir qué entra a `OLYMPIAD_COLEGIO`.
-2. Catálogo de **errores nombrados por tema** (para distractores: cada opción incorrecta es un
-   error concreto, Implementacion/CABOS_SUELTOS.md D4) y plantillas de ítem por subtema.
-3. Ítems difíciles de olimpiada y de cónicas, y revisión de todo lo que produzca el constructor.
+En 8.° los libros se transcribieron casi completos y el banco heredó sus defectos: ejercicios
+repetidos, mucho cálculo rutinario, poca modelación, interpretación o argumentación, y la
+presentación del libro en vez de una propia (dueño, 2026-12-08). Para 10.° y 11.° el libro es
+**materia prima**, no el banco:
 
-**Constructor (el otro agente)** — repetitivo, sin decisiones:
+1. **Transcribir** (constructor): todo, con página y referencia, como en 8.°.
+2. **Limpiar** (constructor con reglas fijas, planeador decide los casos dudosos): quitar
+   duplicados y casi duplicados, marcar cada ejercicio con nivel, tema y subtema de § 5, y con su
+   **demanda**: `rutina` (aplicar un procedimiento), `interpretacion` (leer una gráfica, tabla o
+   situación), `modelacion` (plantear desde un contexto), `argumentacion` (validar, encontrar el
+   error, decidir si algo es cierto). Son las tres competencias ICFES de la malla.
+3. **Equilibrar** (planeador): por subtema, como máximo la mitad de `rutina`; lo que falte se
+   escribe con plantillas propias, no con más ejercicios del libro.
+4. **Presentar** (planeador, luego constructor): el mapa de lecciones (11 bloques, V2-R11) se
+   diseña desde el mapa de § 5 y los errores típicos de cada subtema, no desde el índice del libro.
 
-1. Asignar a cada uno de los 223 ítems existentes su tema y subtema de § 5 en un archivo de
-   asignación (no toca el banco); los dudosos se marcan, no se deciden.
-2. Si hay libros de 10.° y 11.°: transcribir sus ejercicios a `items/source/<libro>10|11/` con el
-   formato de `items/source/caminos8/` (como se hizo en 8.°).
-3. Escribir ítems a partir de las plantillas y del catálogo de errores, en lotes por subtema,
-   corriendo `validate_bank.py` y `update_id_manifest.py`.
+### Planeador (esta sesión)
+
+1. Cotejar § 1–2 con los PDF del MEN cuando lleguen (texto literal y numeración de los DBA).
+2. Spec 008, entrega nueva: reagrupar `trigonometria` en los temas de § 5 (ids nuevos, los viejos
+   retirados, como DIAN y EPA8 en la entrega T); crear el curso Colegio de 11.°; añadir a
+   `OLYMPIAD_COLEGIO["11"]` sus dos temas.
+3. Catálogo de **errores nombrados por subtema** (cada opción incorrecta es un error concreto,
+   Implementacion/CABOS_SUELTOS.md D4) y plantillas de ítem para lo que el libro no trae.
+4. Ítems difíciles de olimpiada y de cónicas; revisión de todo lo que produzca el constructor.
+
+### Constructor (el otro agente)
+
+1. **Encargo 01** (ya): asignar nivel, tema y subtema a los 223 ítems existentes —
+   `Implementacion/encargos/ENCARGO_01_asignar_temas_10_11.md`.
+2. Cuando lleguen los libros: transcribir y limpiar según la lección de 8.° (encargo aparte).
+3. Escribir ítems desde las plantillas y el catálogo de errores, en lotes por subtema.
