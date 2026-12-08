@@ -30,6 +30,9 @@ freely is stored.
   question (L6)
 - `src/domain/learning/public_content.py` — what a lesson sends to the browser (L2; G1: the
   graph's public fields)
+- `src/domain/learning/graph.py` — the interactive graph: families, answer format, grading, load
+  check (G1)
+- `frontend/src/components/Graph/` — the plane the student moves (G1)
 - `api/routers/student.py` — the lesson, event, interaction, summary and map endpoints (shared
   with spec 001)
 - `api/routers/teacher.py` — the teacher's view of a student's path (L4; OL: an olympiad course's
@@ -55,7 +58,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **L5** | Unlock rules from data only; the map and the API share them | closed |
 | **L6** | Feedback that tells a partial answer from a wrong one, and worked-example steps the student thinks through before seeing them (QA round 1) | closed |
 | **OL** | The olympiad courses (spec 008 O) show the Colegio route with the same progress as Álgebra básica: a lesson done from one is done in the other; access stays the opened course's | closed |
-| **G1** | The interactive graph in a lesson: the plane, its handles, grading on the server with tolerance and named errors; «Pon el punto», «Ajusta la curva», «Pon la tangente» and the exploration graph | planned |
+| **G1** | The interactive graph in a lesson: the plane, its handles, grading on the server with tolerance and named errors; «Pon el punto», «Ajusta la curva», «Pon la tangente» and the exploration graph | closed |
 | **G2** | Three more variants on G1's engine: «Atrapa la cónica», «Ajusta el modelo», «Dibuja la derivada» | planned |
 
 ## Clarifications
@@ -118,6 +121,7 @@ request that completes a delivery marks it closed and fills all its rows.
   «Ajusta el modelo», «Dibuja la derivada» (G2).
 - Q: Where may a graph appear? → A: only in the lessons, the eleven-block nodes (owner,
   2026-12-08) — not in the item bank, the League nor the exams, which keep their options.
+- N14 … N17 approved by the owner on 2026-12-08, with plan-g1.md; G1 starts.
 
 ### State of the survey's findings on 2026-10-18
 
@@ -592,10 +596,10 @@ reading f′ from f DBA 5 and 8 of 11.° (`Implementacion/MALLAS_10_11_BRECHAS_Y
 | N11 | What the teacher sees of an answer (L4). | **Approved** (owner, 2026-10-19): Right or wrong and the misconception tag, never the chosen value. |
 | N12 | A multiple-answer selection that is right but incomplete gets the feedback of a wrong one (QA round 1, Q2). | **Approved** (owner, 2026-11-12): FR-060, FR-061 — messages shared by every node; what is graded and stored does not change (FR-062). |
 | N13 | A withheld worked-example step offers nothing to complete, and nothing specified what a presentation does to a worked example (QA round 1, Q4). | **Approved** (owner, 2026-11-12): think, then reveal (FR-064); no field, nothing stored (FR-065). FR-063 writes down today's counts. |
-| N14 | A graph answer is graded by what it draws, not by equal numbers: a wave one period off, or a parabola written another way, is the same curve. | **Proposed**: grade the property each variant names (FR-077 … FR-079, FR-082 … FR-084); named errors are alternative answers under the same property (FR-072). |
-| N15 | «Manipula y observa» (A01) is the same piece with no question, and the 10.° and 11.° plans open many nodes with it. | **Proposed**: an exploration graph in G1 (FR-080): nothing sent, stored or graded. |
-| N16 | AGENTS D5 asks for math through KaTeX, but KaTeX inside an SVG needs `foreignObject`, which Safari on iOS lays out badly. | **Proposed**: the axis tick labels (−π, π/2, 3) are SVG text; every statement, prompt and feedback stays in `MathText`. |
-| N17 | The live count of «Ajusta la curva» needs a tolerance in the browser. | **Proposed**: a display tolerance, public, apart from the grading tolerance, which stays on the server (FR-073); the server decides (FR-078). |
+| N14 | A graph answer is graded by what it draws, not by equal numbers: a wave one period off, or a parabola written another way, is the same curve. | **Approved** (owner, 2026-12-08): grade the property each variant names (FR-077 … FR-079, FR-082 … FR-084); named errors are alternative answers under the same property (FR-072). |
+| N15 | «Manipula y observa» (A01) is the same piece with no question, and the 10.° and 11.° plans open many nodes with it. | **Approved** (owner, 2026-12-08): an exploration graph in G1 (FR-080): nothing sent, stored or graded. |
+| N16 | AGENTS D5 asks for math through KaTeX, but KaTeX inside an SVG needs `foreignObject`, which Safari on iOS lays out badly. | **Approved** (owner, 2026-12-08): the axis tick labels (−π, π/2, 3) are SVG text; every statement, prompt and feedback stays in `MathText`. |
+| N17 | The live count of «Ajusta la curva» needs a tolerance in the browser. | **Approved** (owner, 2026-12-08): a display tolerance, public, apart from the grading tolerance, which stays on the server (FR-073); the server decides (FR-078). |
 
 ## Out of Scope *(mandatory)*
 
@@ -670,30 +674,30 @@ request that closes their delivery.
 | FR-064 | L6 | `frontend/e2e/spec003-l6-worked-example.spec.ts › un paso retenido invita a pensarlo y se revela con su control`<br>`frontend/e2e/spec003-l6-worked-example.spec.ts › la autoexplicación aparece con su paso, no antes`<br>`frontend/e2e/spec003-l6-worked-example.spec.ts › la solución espera a que todos los pasos estén a la vista` |
 | FR-065 | L6 | `frontend/e2e/spec003-l6-worked-example.spec.ts › mostrar un paso no envía nada al servidor`<br>`frontend/e2e/spec003-l6-worked-example.spec.ts › un paso retenido invita a pensarlo y se revela con su control` |
 | FR-066 | OL | `tests/integration/test_spec003_ol_shared_route.py::test_spec003_ol_the_olympiad_map_shows_the_colegio_route`<br>`tests/integration/test_spec003_ol_shared_route.py::test_spec003_ol_progress_is_shared_both_ways`<br>`tests/integration/test_spec003_ol_shared_route.py::test_spec003_ol_only_a_student_of_the_opened_course_walks_it`<br>`tests/integration/test_spec003_ol_shared_route.py::test_spec003_ol_a_course_without_the_route_has_no_lessons`<br>`tests/integration/test_spec003_ol_shared_route.py::test_spec003_ol_the_teacher_reads_the_same_path` |
-| US10-AS1 | G1 | `PENDING` |
-| US10-AS2 | G1 | `PENDING` |
-| US10-AS3 | G1 | `PENDING` |
-| US10-AS4 | G1 | `PENDING` |
-| US10-AS5 | G1 | `PENDING` |
-| US10-AS6 | G1 | `PENDING` |
-| US11-AS1 | G1 | `PENDING` |
-| US11-AS2 | G1 | `PENDING` |
-| US11-AS3 | G1 | `PENDING` |
-| US12-AS1 | G1 | `PENDING` |
-| US12-AS2 | G1 | `PENDING` |
-| US13-AS1 | G1 | `PENDING` |
-| FR-070 | G1 | `PENDING` |
-| FR-071 | G1 | `PENDING` |
-| FR-072 | G1 | `PENDING` |
-| FR-073 | G1 | `PENDING` |
-| FR-074 | G1 | `PENDING` |
-| FR-075 | G1 | `PENDING` |
-| FR-076 | G1 | `PENDING` |
-| FR-077 | G1 | `PENDING` |
-| FR-078 | G1 | `PENDING` |
-| FR-079 | G1 | `PENDING` |
-| FR-080 | G1 | `PENDING` |
-| FR-081 | G1 | `PENDING` |
+| US10-AS1 | G1 | `tests/integration/test_spec003_g1_graph.py::test_a_graph_answer_is_graded_stored_and_counted`<br>`tests/unit/domain/test_spec003_g1_graph.py::test_a_point_within_tolerance_is_right_in_order_or_in_any_order`<br>`frontend/e2e/spec003-g1-graph.spec.ts › pon el punto: con el dedo, en 375 px, sin desplazar la página` |
+| US10-AS2 | G1 | `tests/unit/domain/test_spec003_g1_graph.py::test_named_errors_answer_in_the_authors_order`<br>`tests/integration/test_spec003_g1_graph.py::test_a_graph_answer_is_graded_stored_and_counted`<br>`frontend/e2e/spec003-g1-graph.spec.ts › el error con nombre llega del servidor` |
+| US10-AS3 | G1 | `tests/integration/test_spec003_g1_graph.py::test_no_lesson_response_holds_a_graph_key`<br>`tests/unit/domain/test_spec003_l2_public_content.py::test_a_graph_item_is_projected_without_its_keys` |
+| US10-AS4 | G1 | `tests/integration/test_spec003_g1_graph.py::test_a_graph_answer_is_graded_stored_and_counted`<br>`frontend/e2e/spec003-g1-graph.spec.ts › al recargar, los puntos quedan donde estaban` |
+| US10-AS5 | G1 | `tests/integration/test_spec003_g1_graph.py::test_a_graph_answer_is_graded_stored_and_counted`<br>`tests/integration/test_spec003_g1_graph.py::test_a_graph_answer_moves_no_rating` |
+| US10-AS6 | G1 | `frontend/e2e/spec003-g1-graph.spec.ts › pon el punto: con el dedo, en 375 px, sin desplazar la página`<br>`frontend/e2e/spec003-g1-graph.spec.ts › pon el punto: solo con el teclado` |
+| US11-AS1 | G1 | `frontend/e2e/spec003-g1-graph.spec.ts › ajusta la curva: el contador cambia al mover y no envía nada` |
+| US11-AS2 | G1 | `tests/unit/domain/test_spec003_g1_graph.py::test_a_curve_through_every_data_point_is_right_whatever_its_parameters`<br>`frontend/e2e/spec003-g1-graph.spec.ts › ajusta la curva: comprobar con todos los puntos` |
+| US11-AS3 | G1 | `tests/unit/domain/test_spec003_g1_graph.py::test_a_curve_matching_a_named_error_answers_it` |
+| US12-AS1 | G1 | `frontend/e2e/spec003-g1-graph.spec.ts › pon la tangente: la recta gira por el punto y nada dice si está bien antes de comprobar` |
+| US12-AS2 | G1 | `tests/unit/domain/test_spec003_g1_graph.py::test_a_slope_within_tolerance_of_the_derivative_is_right`<br>`frontend/e2e/spec003-g1-graph.spec.ts › pon la tangente: la recta gira por el punto y nada dice si está bien antes de comprobar` |
+| US13-AS1 | G1 | `tests/unit/domain/test_spec003_g1_graph.py::test_an_explore_graph_registers_no_interaction`<br>`frontend/e2e/spec003-g1-graph.spec.ts › explorar: mover no envía nada ni cuenta para completar` |
+| FR-070 | G1 | `tests/unit/domain/test_spec003_g1_graph.py::test_an_answer_outside_the_format_the_count_or_the_view_is_refused`<br>`tests/unit/domain/test_spec003_g1_graph.py::test_an_answer_is_stored_in_its_normal_form`<br>`frontend/e2e/spec003-g1-graph.spec.ts › pon el punto: con el dedo, en 375 px, sin desplazar la página` |
+| FR-071 | G1 | `tests/unit/domain/test_spec003_g1_graph.py::test_an_answer_outside_the_format_the_count_or_the_view_is_refused`<br>`tests/unit/domain/test_spec003_g1_graph.py::test_an_answer_outside_a_parameter_or_slope_range_is_refused`<br>`tests/integration/test_spec003_g1_graph.py::test_a_malformed_graph_answer_is_refused_and_stores_nothing`<br>`tests/integration/test_spec003_g1_graph.py::test_a_graph_answer_is_graded_stored_and_counted` |
+| FR-072 | G1 | `tests/unit/domain/test_spec003_g1_graph.py::test_named_errors_answer_in_the_authors_order`<br>`tests/unit/domain/test_spec003_g1_graph.py::test_a_wrong_answer_without_a_named_error_gets_the_default`<br>`tests/unit/domain/test_spec003_g1_graph.py::test_a_curve_matching_a_named_error_answers_it`<br>`tests/unit/domain/test_spec003_g1_graph.py::test_the_secant_slope_answers_its_named_error` |
+| FR-073 | G1 | `tests/unit/domain/test_spec003_l2_public_content.py::test_a_graph_item_is_projected_without_its_keys`<br>`tests/integration/test_spec003_g1_graph.py::test_no_lesson_response_holds_a_graph_key` |
+| FR-074 | G1 | `frontend/e2e/spec003-g1-graph.spec.ts › pon el punto: con el dedo, en 375 px, sin desplazar la página`<br>`frontend/e2e/spec003-g1-graph.spec.ts › pon el punto: solo con el teclado`<br>`frontend/e2e/spec003-g1-graph.spec.ts › pon la tangente: la recta gira por el punto y nada dice si está bien antes de comprobar` |
+| FR-075 | G1 | `frontend/e2e/spec003-g1-graph.spec.ts › al recargar, los puntos quedan donde estaban`<br>`tests/integration/test_spec003_g1_graph.py::test_a_graph_answer_is_graded_stored_and_counted` |
+| FR-076 | G1 | `tests/unit/domain/test_spec003_g1_graph.py::test_every_family_matches_the_fixture`<br>`frontend/e2e/spec003-g1-graph.spec.ts › las familias dibujan lo mismo que calcula el servidor` |
+| FR-077 | G1 | `tests/unit/domain/test_spec003_g1_graph.py::test_a_point_within_tolerance_is_right_in_order_or_in_any_order`<br>`tests/unit/domain/test_spec003_g1_graph.py::test_a_right_answer_answers_correct_with_no_tag` |
+| FR-078 | G1 | `tests/unit/domain/test_spec003_g1_graph.py::test_a_curve_through_every_data_point_is_right_whatever_its_parameters`<br>`frontend/e2e/spec003-g1-graph.spec.ts › ajusta la curva: el contador cambia al mover y no envía nada`<br>`frontend/e2e/spec003-g1-graph.spec.ts › ajusta la curva: comprobar con todos los puntos` |
+| FR-079 | G1 | `tests/unit/domain/test_spec003_g1_graph.py::test_a_slope_within_tolerance_of_the_derivative_is_right`<br>`frontend/e2e/spec003-g1-graph.spec.ts › pon la tangente: la recta gira por el punto y nada dice si está bien antes de comprobar` |
+| FR-080 | G1 | `tests/unit/domain/test_spec003_g1_graph.py::test_an_explore_graph_registers_no_interaction`<br>`frontend/e2e/spec003-g1-graph.spec.ts › explorar: mover no envía nada ni cuenta para completar` |
+| FR-081 | G1 | `tests/unit/domain/test_spec003_g1_graph.py::test_the_load_check_refuses_each_bad_item`<br>`tests/unit/domain/test_spec003_g1_graph.py::test_the_load_check_accepts_the_test_items`<br>`tests/unit/domain/test_spec003_g1_graph.py::test_a_bad_graph_item_stops_the_catalogue` |
 | US14-AS1 | G2 | `PENDING` |
 | US14-AS2 | G2 | `PENDING` |
 | US14-AS3 | G2 | `PENDING` |

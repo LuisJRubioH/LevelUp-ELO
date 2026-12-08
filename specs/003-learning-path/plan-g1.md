@@ -1,9 +1,8 @@
 # Plan — spec 003, delivery G1: the interactive graph
 
 **Spec**: [spec.md](spec.md) § Deliveries, G1 (US10 … US13; FR-070 … FR-081; SC-006 … SC-008;
-N14 … N17) · **Branch**: `003-learning-path-g1`, from `main` · **Date**: 2026-12-08 · **Status**:
-proposed — the owner's five decisions are recorded (§ Clarifications, session 2026-12-08); N14 …
-N17 and this plan await approval in the docs PR
+N14 … N17) · **Branch**: `claude/quirky-cerf-4zdhsb` · **Date**: 2026-12-08 · **Status**:
+approved by the owner on 2026-12-08, with N14 … N17 (§ Clarifications, session 2026-12-08)
 
 ## Summary
 

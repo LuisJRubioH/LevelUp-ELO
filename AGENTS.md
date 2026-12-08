@@ -602,6 +602,19 @@ every match is unrated with reason `exhibition`, closed like `daily_cap`.
     grow.
   - `test_every_focal_misconception_is_distinct` only catches LITERAL collisions; two nodes
     teaching the same error under different tags must be caught in review.
+- **V2-R19 — Graph items (spec 003 G1).** A practice, diagnostic or post-diagnostic item may be
+  `kind: "graph"`: a public `graph` object (`variant` `point` | `curve` | `tangent`, `view` with
+  `x`, `y`, `step` — numbers or `"pi/6"`-style strings — and per variant `handles`, `family` +
+  `params` + `data` + `display_tolerance`, or `family` + `fixed` + `at` + `slope_step` +
+  `slope_range`) and three server-only keys: `reference` (a flat list of numbers that must be on
+  the grid and graded right), `tolerance`, `named_errors` (`answer`, `misconception`, `feedback`
+  — a key of the node's `feedback`). Families: `linear`, `quadratic`, `cubic`, `sine`, `cosine`,
+  `exponential`, `logarithmic` (`src/domain/learning/graph.py`, mirrored in
+  `frontend/src/components/Graph/families.ts`; a new family goes in both and in
+  `tests/fixtures/graph_family_samples.json`). A curve is graded by the data points it passes
+  through, never by equal parameters (N14). A bad item stops the catalogue from loading (FR-081).
+  `content["explore_graph"]` (variant `explore`) draws a graph with no question in «explorar»:
+  nothing is sent. Examples: `tests/graph_items.py`.
 
 ---
 

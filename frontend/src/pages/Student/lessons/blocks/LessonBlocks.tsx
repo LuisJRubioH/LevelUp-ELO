@@ -13,6 +13,9 @@ import { motion, useReducedMotion } from "framer-motion";
 import { studentApi } from "../../../../api/student";
 import { MathFormula, MathText } from "../../../../components/Math/MathContent";
 import { Button } from "../../../../components/ui/Button";
+import { InteractiveGraph, type GraphSpec } from "../../../../components/Graph/InteractiveGraph";
+import { initialValues } from "../../../../components/Graph/plane";
+import { formatAnswer, parseAnswer } from "../../../../components/Graph/answer";
 import "./lessonBlocks.css";
 
 // ─── Zonas de color ────────────────────────────────────────────────────────
@@ -47,13 +50,15 @@ export function LessonZone({
 export type ItemOption = { id: string; text?: string; latex?: string };
 export type LessonItem = {
   id: string;
-  kind: "numeric" | "text_exact" | "single_select" | "multi_select";
+  kind: "numeric" | "text_exact" | "single_select" | "multi_select" | "graph";
   prompt: string;
   expr?: string;
   options?: ItemOption[];
   hints?: { n1: string; n2: string; n3: string };
   tipo?: string;
   confidence?: string;
+  /** Spec 003 G1: what is drawn and what moves; the server keeps the keys (FR-073). */
+  graph?: GraphSpec;
 };
 
 type Restored = Record<string, { selected_option: string; is_expected: boolean | null }>;
@@ -148,6 +153,76 @@ function NumericField({
         Comprobar
       </Button>
     </div>
+  );
+}
+
+// ─── Spec 003 G1 · La gráfica interactiva ──────────────────────────────────
+// El estudiante mueve; el servidor califica (FR-071). «Comprobar» se habilita
+// cuando cada punto o la recta se movió al menos una vez: lo que el autor dejó
+// en su sitio de partida no es una respuesta.
+
+function GraphField({
+  item,
+  engine,
+  disabled,
+}: {
+  item: LessonItem;
+  engine: ItemEngine;
+  disabled: boolean;
+}) {
+  const spec = item.graph as GraphSpec;
+  const start = initialValues(spec);
+  const restored = parseAnswer(engine.answerOf(item.id), start.length);
+  const [values, setValues] = useState(restored ?? start);
+  const needs = spec.variant === "point" ? (spec.handles ?? []).length : spec.variant === "tangent" ? 1 : 0;
+  const [moved, setMoved] = useState<Set<number>>(
+    () => new Set(restored ? Array.from({ length: needs }, (_, i) => i) : []),
+  );
+  const ready = moved.size >= needs;
+  const what = spec.variant === "tangent" ? "la recta" : needs > 1 ? "cada punto" : "el punto";
+  return (
+    <div className="block-graph">
+      <InteractiveGraph
+        spec={spec}
+        values={values}
+        disabled={disabled}
+        label={item.prompt}
+        onChange={(next, index) => {
+          setValues(next);
+          setMoved((current) => new Set(current).add(index));
+        }}
+      />
+      <div className="graph-actions">
+        <Button
+          variant="secondary"
+          disabled={disabled || !ready || engine.pending}
+          onClick={() => engine.submit(item.id, formatAnswer(values))}
+        >
+          Comprobar
+        </Button>
+        {!ready && !disabled && <small>Mueve {what} antes de comprobar.</small>}
+      </div>
+    </div>
+  );
+}
+
+/** Spec 003 G1 (FR-080): una gráfica para explorar, sin pregunta; no envía nada. */
+export function ExploreGraph({ spec }: { spec: GraphSpec }) {
+  const [values, setValues] = useState(() => initialValues(spec));
+  return (
+    <section className="block-explore-graph" aria-label="Explora la gráfica">
+      {spec.prompt && (
+        <p>
+          <MathText text={spec.prompt} />
+        </p>
+      )}
+      <InteractiveGraph
+        spec={spec}
+        values={values}
+        label={spec.prompt ?? "Gráfica para explorar"}
+        onChange={(next) => setValues(next)}
+      />
+    </section>
   );
 }
 
@@ -341,7 +416,9 @@ export function LessonItemCard({
         </h3>
         {item.expr && <MathFormula math={item.expr} display />}
         {isTrap && item.confidence === "fija" && <ConfidenceSlider itemId={item.id} />}
-        {item.kind === "numeric" || item.kind === "text_exact" ? (
+        {item.kind === "graph" && item.graph ? (
+          <GraphField item={item} engine={engine} disabled={done} />
+        ) : item.kind === "numeric" || item.kind === "text_exact" ? (
           <NumericField item={item} engine={engine} disabled={done} />
         ) : item.kind === "multi_select" ? (
           <MultiOptionRow item={item} engine={engine} disabled={done} />
