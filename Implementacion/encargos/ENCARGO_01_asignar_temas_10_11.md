@@ -47,9 +47,9 @@ python -I Implementacion/encargos/check_encargo_01.py
 | N1 | Ángulos y su medida | grados y radianes · arco y sector · ángulo de referencia y coterminales · velocidad angular |
 | N1 | Triángulo rectángulo | razones trigonométricas · teorema de Pitágoras · ángulos de elevación y depresión · resolución de triángulos rectángulos |
 | N1 | Triángulos oblicuángulos | ley del seno · ley del coseno · área de un triángulo |
-| N2 | Funciones trigonométricas | círculo unitario y signos · gráficas y transformaciones · modelación de fenómenos periódicos · tasa de cambio media · funciones inversas |
+| N2 | Funciones trigonométricas | círculo unitario y signos · gráficas y transformaciones · modelación de fenómenos periódicos · razón de cambio · funciones inversas |
 | N3 | Identidades y ecuaciones trigonométricas | identidades fundamentales · reducción al primer cuadrante · suma y diferencia de ángulos · ángulo doble y medio · verificación de identidades · ecuaciones trigonométricas |
-| N4 | Geometría analítica y cónicas | distancia y punto medio · la recta · circunferencia · parábola · elipse · hipérbola · reconocer la cónica |
+| N4 | Geometría analítica y cónicas | distancia y punto medio · la recta · circunferencia · parábola · elipse · hipérbola · reconocer la cónica · transformaciones en el plano |
 
 ### 11.° (banco `calculo_diferencial`)
 
@@ -57,7 +57,7 @@ python -I Implementacion/encargos/check_encargo_01.py
 |---|---|---|
 | N1 | Números reales y desigualdades | sistemas numéricos · intervalos · valor absoluto · inecuaciones |
 | N2 | Funciones | dominio y rango · clasificación y propiedades · transformaciones de gráficas · composición e inversa · exponencial y logarítmica · coordenadas polares |
-| N3 | Límites y continuidad | sucesiones y aproximación · cálculo de límites · límites al infinito y asíntotas · continuidad |
+| N3 | Límites y continuidad | sucesiones y aproximación · error y precisión · cálculo de límites · límites al infinito y asíntotas · continuidad |
 | N4 | La derivada | tasa media e instantánea · definición y recta tangente · reglas de derivación · regla de la cadena · derivadas de funciones trascendentes |
 | N4 | Aplicaciones de la derivada | crecimiento y concavidad · gráfica a partir de la derivada · extremos y optimización · movimiento y razón de cambio |
 

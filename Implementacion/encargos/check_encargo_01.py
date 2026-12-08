@@ -31,7 +31,7 @@ MAP = {
             "círculo unitario y signos",
             "gráficas y transformaciones",
             "modelación de fenómenos periódicos",
-            "tasa de cambio media",
+            "razón de cambio",
             "funciones inversas",
         ],
         ("N3", "Identidades y ecuaciones trigonométricas"): [
@@ -50,6 +50,7 @@ MAP = {
             "elipse",
             "hipérbola",
             "reconocer la cónica",
+            "transformaciones en el plano",
         ],
     },
     "11": {
@@ -69,6 +70,7 @@ MAP = {
         ],
         ("N3", "Límites y continuidad"): [
             "sucesiones y aproximación",
+            "error y precisión",
             "cálculo de límites",
             "límites al infinito y asíntotas",
             "continuidad",

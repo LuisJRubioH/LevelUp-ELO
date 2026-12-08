@@ -1,44 +1,111 @@
-# Mallas 10.° y 11.° — brechas frente a DBA y Estándares, y mapa de contenido v0
+# Mallas 10.° y 11.° — brechas frente a DBA, Estándares y Saber 11, y mapa de contenido v0
 
-Fecha: 2026-12-08. Fuente de las mallas: `COMPILADO_BACHILLERATO.xlsx` (I. E. Los Andes, Chigorodó),
-hojas «TRIGONOMETRIA 10°», «CALCULO 11°», «ESTADISTICA 10°», «ESTADISTICA 11°».
+Fecha: 2026-12-08 (cotejo con los documentos del MEN y del Icfes el mismo día). Fuente de las
+mallas: `COMPILADO_BACHILLERATO.xlsx` (I. E. Los Andes, Chigorodó), hojas «TRIGONOMETRIA 10°»,
+«CALCULO 11°», «ESTADISTICA 10°», «ESTADISTICA 11°».
 
-> **Advertencia de fuente.** La red de este entorno no alcanza `mineducacion.gov.co` ni
-> `colombiaaprende.edu.co`, así que los DBA (MEN, versión 2, 2016) y los Estándares Básicos de
-> Competencias en Matemáticas (MEN, 2006) se usan aquí **por su contenido**, de referencia, no
-> citados del PDF. La numeración de los DBA **no se afirma** salvo donde se dice «verificar».
-> Antes de copiar un enunciado a la malla oficial, cotejarlo con el PDF del MEN (subirlo a la
-> sesión basta para que se haga el cotejo literal).
+Documentos de referencia (subidos por el dueño):
 
----
-
-## 0. Resumen en cinco líneas
-
-1. **Falta un bloque entero que piden DBA y Estándares de 10.°–11.°: lugares geométricos y cónicas**
-   (circunferencia, parábola, elipse, hipérbola). No está en ninguna malla de 10.° ni de 11.°.
-2. **Faltan también**: orden de los reales, intervalos, valor absoluto e inecuaciones; razón de
-   cambio media (velocidad media) en 10.°; coordenadas polares en 11.°; conteo con y sin
-   reemplazo y correlación en Estadística 11.°.
-3. **Hay DBA citados en el grado o el periodo equivocado** (independencia/probabilidad condicional
-   aparece en 10.°; el DBA de correlaciones se repite en tres periodos de 11.° que no tratan de
-   correlación).
-4. **Hay celdas copiadas de otro periodo o de otra área** (Cálculo P4 repite los logros de límites;
-   Trigonometría P2 trae un indicador de teoría de números; varios «Ser» son de ciudadanas).
-5. En la app: el banco de Trigonometría es **un solo tema** (103 ítems, casi todos valores de
-   ángulos notables) y el de Cálculo es de **nivel universitario y un solo tema** (120 ítems).
-   Sin temas, el rating no dice *qué* sabe el estudiante: hay que reagrupar (§ 5).
+| Documento | Uso aquí |
+|---|---|
+| **DBA de Matemáticas V.2** (MEN, 2016; archivo «DBA de Matemáticas 2017», pp. 74–86) | Enunciados de 10.° y 11.° citados **literalmente** en § 1 |
+| **Estándares en Lenguaje y Matemáticas**, banda «Grado 10.º a 11.º» (pp. 28–29) | Es una versión **adaptada en primera persona** («Encuentro…», «Utilizo…») de los Estándares Básicos de Competencias (MEN, 2006), no el texto oficial de 2006. Se usa por su contenido |
+| **Marco de referencia Matemáticas Saber 11.°** (Icfes) | Contenidos genéricos y no genéricos, pesos por categoría y por competencia (§ 1.3) |
+| **Lineamientos Curriculares de Matemáticas** (MEN, 1998) | Procesos generales (razonamiento, resolución de problemas, comunicación, modelación, ejercitación de procedimientos): base de la etiqueta de demanda de § 6 |
+| **Mallas de Aprendizaje de Matemáticas** (MEN) | Solo cubre **1.° a 5.°**: no aplica a 10.° y 11.° |
 
 ---
 
-## 1. Lo que piden DBA y Estándares en 10.°–11.° (por contenido)
+## 0. Resumen
 
-| Línea | DBA (contenido) | Estándares 10–11 (contenido) |
+1. **Falta un DBA entero en las mallas: el DBA 5 de 10.° (lugares geométricos y cónicas).** No
+   está en ninguna malla de 10.° ni de 11.°; su evidencia nombra «las expresiones simbólicas de
+   las cónicas».
+2. **De los 10 DBA de 10.°, la malla de Trigonometría solo trabaja el DBA 4** (funciones
+   periódicas). Faltan el 1 y el 2 (reales, densidad, orden, intervalos), el 3 (velocidad y
+   aceleración media), el 5 (cónicas), el 6 y el 7 (razón de cambio, pendiente de la tangente).
+3. **De los 8 DBA de matemáticas de 11.°, la malla de Cálculo trabaja el 1, el 3, el 7 y el 8.**
+   Faltan el 2 (inecuaciones), el 4 (precisión de la medición), el 6 (coordenadas polares y
+   esféricas) y queda débil el 5 (derivada como pendiente de la tangente: el periodo 4 tiene los
+   logros de límites copiados).
+4. **DBA citados con el número o el grado equivocado**: Trigonometría P1 cita un «DBA 2» que no
+   existe con ese texto; Estadística 10.° P4 cita el DBA 10 **de 11.°**.
+5. **Saber 11 pesa 35–40 % en estadística y 20–35 % en geometría, y no evalúa derivadas.** Evalúa
+   sucesiones y límites, coordenadas polares y tridimensionales, transformaciones en el plano,
+   combinaciones y permutaciones, varianza, percentiles y correlación, estimación del error.
+6. En la app: Trigonometría es **un solo tema** (103 ítems, casi todos valores de ángulos
+   notables) y Cálculo es de **nivel universitario y un solo tema** (120). Se reagrupan (§ 5).
+
+---
+
+## 1. Qué piden los documentos
+
+### 1.1 DBA de 10.° (texto literal, V.2)
+
+| DBA | Enunciado | Evidencias clave | ¿En la malla 2026? |
+|---|---|---|---|
+| 1 | «Utiliza las propiedades de los números reales para justificar procedimientos y diferentes representaciones de subconjuntos de ellos.» | existencia de irracionales, ubicarlos en la recta, **densidad** | No |
+| 2 | «Utiliza las propiedades algebraicas de equivalencia y de orden de los números reales para comprender y crear estrategias que permitan compararlos y comparar subconjuntos de ellos (por ejemplo, intervalos).» | ordenar reales, efecto de operar con números mayores y menores que 1, **intervalos** | No |
+| 3 | «Resuelve problemas que involucran el significado de medidas de magnitudes relacionales (velocidad media, aceleración media) a partir de tablas, gráficas y expresiones algebraicas.» | razón de cambio con unidades | No |
+| 4 | «Comprende y utiliza funciones para modelar fenómenos periódicos y justifica las soluciones.» | razones en el triángulo rectángulo, **ángulos de referencia en el círculo unitario**, modelar movimiento circular, péndulo, pistón | **Sí** (Trigonometría P1–P4) |
+| 5 | «Explora y describe las propiedades de los lugares geométricos y de sus transformaciones a partir de diferentes representaciones.» | localizar en el plano, **«utiliza las expresiones simbólicas de las cónicas»**, representar lugares geométricos desde su ecuación | **No** |
+| 6 | «Comprende y usa el concepto de razón de cambio para estudiar el cambio promedio y el cambio alrededor de un punto y lo reconoce en representaciones gráficas, numéricas y algebraicas.» | tendencia numérica, aproximación sucesiva | No |
+| 7 | «Resuelve problemas mediante el uso de las propiedades de las funciones y usa representaciones tabulares, gráficas y algebraicas para estudiar la variación, la tendencia numérica y las razones de cambio entre magnitudes.» | **«usa la pendiente de la recta tangente como razón de cambio»** | No |
+| 8 | «Selecciona muestras aleatorias en poblaciones grandes para inferir el comportamiento de las variables en estudio. Interpreta, valora y analiza críticamente los resultados y las inferencias presentadas en estudios estadísticos.» | población, tamaño y método de muestra, inferencia, crítica de estudios en medios | Sí (Estadística P1) |
+| 9 | «Comprende y explica el carácter relativo de las medidas de tendencias central y de dispersión, junto con algunas de sus propiedades, y la necesidad de complementar una medida con otra para obtener mejores lecturas de los datos.» | | Sí (Estadística P2–P3) |
+| 10 | «Propone y realiza experimentos aleatorios en contextos de las ciencias naturales o sociales y predice la ocurrencia de eventos, en casos para los cuales el espacio muestral es indeterminado.» | **probabilidad frecuencial** | Logros sí (P4), pero el periodo cita otro DBA (B1) |
+
+### 1.2 DBA de 11.° (texto literal, V.2)
+
+| DBA | Enunciado | Evidencias clave | ¿En la malla 2026? |
+|---|---|---|---|
+| 1 | «Utiliza las propiedades de los números (naturales, enteros, racionales y reales) y sus relaciones y operaciones para construir y comparar los distintos sistemas numéricos.» | densidad, notaciones de subconjuntos | Sí (Cálculo P1) |
+| 2 | «Justifica la validez de las propiedades de orden de los números reales y las utiliza para resolver problemas analíticos que se modelen con inecuaciones.» | **validar la solución de otro** (el ejemplo es el error de Ana al despejar) | **No** |
+| 3 | «Utiliza instrumentos, unidades de medida, sus relaciones y la noción de derivada como razón de cambio, para resolver problemas, estimar cantidades y juzgar la pertinencia de las soluciones de acuerdo al contexto.» | velocidad, aceleración, unidades | Sí (Cálculo P4, sin número) |
+| 4 | «Interpreta y diseña técnicas para hacer mediciones con niveles crecientes de precisión (uso de diferentes instrumentos para la misma medición, revisión de escalas y rangos de medida, estimaciones, verificaciones a través de mediciones indirectas).» | **precisión vs exactitud** | **No** |
+| 5 | «Interpreta la noción de derivada como razón de cambio y como valor de la pendiente de la tangente a una curva y desarrolla métodos para hallar las derivadas de algunas funciones básicas en contextos matemáticos y no matemáticos.» | derivada por métodos **gráficos y numéricos** | Débil (C1) |
+| 6 | «Modela objetos geométricos en diversos sistemas de coordenadas (cartesiano, polar, esférico) y realiza comparaciones y toma decisiones con respecto a los modelos.» | | **No** |
+| 7 | «Usa propiedades y modelos funcionales para analizar situaciones y para establecer relaciones funcionales entre variables que permiten estudiar la variación en situaciones intraescolares y extraescolares.» | signo de la derivada y forma de la función | Sí (Cálculo P2) |
+| 8 | «Encuentra derivadas de funciones, reconoce sus propiedades y las utiliza para resolver problemas.» | | Sí (Cálculo P4) |
+| 9 | «Plantea y resuelve situaciones problemáticas del contexto real y/o matemático que implican la exploración de posibles asociaciones o correlaciones entre las variables estudiadas.» | plan de recolección, **gráficos de dispersión, desviación estándar, coeficiente de variación y de correlación** | Parcial (Estadística P1–P3) |
+| 10 | «Plantea y resuelve problemas en los que se reconoce cuando dos eventos son o no independientes y usa la probabilidad condicional para comprobarlo.» | | Sí (Estadística P4) |
+
+Nota: el DBA de **conteo con y sin reemplazo** («Encuentra el número de posibles resultados de
+experimentos aleatorios, con reemplazo y sin reemplazo…») es el **DBA 11 de 9.°**, no de 11.°.
+En 10.°–11.° el conteo lo piden los Estándares y Saber 11 (combinaciones y permutaciones).
+
+### 1.3 Estándares (banda 10.°–11.°) y Saber 11
+
+**Estándares** (versión adaptada): números — racionales vs irracionales en forma decimal,
+propiedades de los sistemas, notaciones de reales; **geometría — cónicas (elipses, parábolas,
+hipérbolas) y su relación con el álgebra, una figura en coordenadas cartesianas, polares y
+esféricas, curvas y lugares geométricos**; medidas — mediciones muy exactas, **aproximación
+sucesiva y rangos de variación hacia el límite**, velocidad y densidad; datos — crítica de estudios
+en medios, diseñar experimentos, variables relacionadas, percentiles, cuartiles, varianza,
+**covarianza, correlación y normalidad**, probabilidad condicional e independencia,
+**combinaciones, permutaciones, muestreo con reemplazo**; variación — aproximación en procesos
+infinitos, **derivada como razón de cambio instantánea**, expresiones y gráficas de funciones,
+funciones trigonométricas para variación periódica.
+
+**Saber 11 (Icfes)** — unas 50 preguntas de selección múltiple:
+
+| Categoría | Peso | Contenidos no genéricos (los propios de la escuela) |
 |---|---|---|
-| **Reales** | 10.°: propiedades de los reales para justificar procedimientos y representar subconjuntos; propiedades de equivalencia y **orden** para comparar reales y subconjuntos (**intervalos**). 11.°: propiedades de ℕ, ℤ, ℚ, ℝ para construir y comparar sistemas; **orden** de los reales para resolver problemas con **inecuaciones** | Representaciones decimales (racional vs irracional); **densidad e incompletitud** de ℚ; comparar propiedades de los sistemas; **argumentos de teoría de números** sobre naturales; notaciones de reales según la situación |
-| **Geometría** | 10.°: **lugares geométricos y sus transformaciones** desde varias representaciones. 11.°: modelar objetos en **varios sistemas de coordenadas (cartesiano, polar, esférico)** | Curvas de los cortes de cilindro y cono (**cónicas**); propiedades de las cónicas por transformaciones de su ecuación; localización en sistemas cartesiano, **polar**, cilíndrico, esférico; argumentos geométricos en otras ciencias; **fenómenos periódicos con funciones trigonométricas** |
-| **Medida** | 10.°: magnitudes relacionales (**velocidad media, aceleración media**) en tablas, gráficas y fórmulas. 11.°: mediciones con **precisión creciente**; instrumentos, unidades y **derivada como razón de cambio** para estimar y juzgar pertinencia | Medición con precisión específica; magnitudes definidas como razón (velocidad, aceleración, densidad media); **aproximación sucesiva, rangos de variación y límites** en medición |
-| **Variación** | 10.°: **razón de cambio** (cambio promedio y alrededor de un punto); **funciones para fenómenos periódicos**; propiedades de funciones y sus representaciones para estudiar variación y tendencia. 11.°: **derivada** como razón de cambio y **pendiente de la tangente**, métodos para derivar funciones básicas; modelos funcionales para la variación | Aproximación en procesos infinitos; derivada (razón de cambio, pendiente) y derivadas de funciones básicas; relación entre expresiones, **gráficas de polinómicas y racionales y sus derivadas**; variación periódica y **sus derivadas** |
-| **Datos y azar** | 10.°: **muestras aleatorias** para inferir; carácter **relativo** de medidas de centro y dispersión; experimentos aleatorios con espacio muestral indeterminado (frecuencia). 11.°: **conteo con y sin reemplazo** y probabilidad de eventos compuestos; **asociación y correlación**; **independencia y probabilidad condicional** | Lectura crítica de estudios en medios; diseñar experimentos; tendencias en variables relacionadas; población, muestra, variable aleatoria, parámetros y estadígrafos; percentiles, cuartiles, varianza, **covarianza, correlación, normalidad**; probabilidad condicional e independencia; permutaciones, combinaciones, muestreo con reemplazo; inferencias desde muestras |
+| Álgebra y cálculo | 35–40 % | expresiones algebraicas; gráfica y expresión de funciones racionales, **trigonométricas**, polinomiales, exponenciales y logarítmicas (periodicidad, dominio, rango, crecimiento, intersecciones); **sucesiones y sus límites** |
+| Estadística | 35–40 % | **estimación del error**; varianza, percentiles, mediana, **correlación**; **combinaciones y permutaciones** |
+| Geometría | 20–35 % | sólidos y polígonos; congruencia y semejanza; Pitágoras y Tales; **coordenadas polares y tridimensionales**; **transformaciones en el plano** |
+
+| Competencia | Peso |
+|---|---|
+| Interpretación y representación | 34 % |
+| Formulación y ejecución | 43 % |
+| Argumentación (validar procedimientos, establecer la validez de una solución) | ≈ 23 % |
+
+Consecuencias para la planeación: la **derivada** es DBA de 11.° pero **no** es contenido de
+Saber 11; la **estadística** pesa tanto como álgebra y cálculo juntos; y las **cónicas** no
+aparecen nombradas en Saber 11, aunque sí las coordenadas, las transformaciones y la gráfica de
+funciones: se pueden enseñar como lugares geométricos y transformaciones, que es lo que Saber 11
+mide.
 
 ---
 
@@ -48,78 +115,88 @@ hojas «TRIGONOMETRIA 10°», «CALCULO 11°», «ESTADISTICA 10°», «ESTADIST
 
 | # | Falta | Lo pide | Dónde ponerlo (propuesta) |
 |---|---|---|---|
-| A1 | **Lugares geométricos y cónicas**: distancia y punto medio, recta, circunferencia, parábola, elipse, hipérbola; traslaciones de su ecuación; cortes del cono | DBA 10.° (lugares geométricos), Estándares espacial | **10.°, nuevo P4** (§ 3). Es la brecha más grande |
-| A2 | **Orden de los reales, intervalos, valor absoluto, inecuaciones** (lineales, cuadráticas, racionales, con valor absoluto) | DBA 10.° y 11.° (orden) | **11.° P1**, ampliando «Sistemas de números reales»; en 10.°, al menos dominio y rango escritos como intervalos |
-| A3 | **Razón de cambio media** (velocidad media, pendiente de la secante) | DBA 10.° (razón de cambio; magnitudes relacionales), Estándares métrico | **10.° P2** (funciones trigonométricas): tasa media de una función periódica. Prepara la derivada de 11.° |
-| A4 | **Coordenadas polares** (conversión, gráficas sencillas: r = a, θ = c, rosas, cardioide) | DBA 11.° (sistemas de coordenadas), Estándares espacial | **11.° P2** (funciones) o 10.° P4 junto a cónicas |
-| A5 | **Densidad/incompletitud de ℚ y argumentos de teoría de números** | Estándares numérico | **11.° P1**. Además es terreno natural de olimpiada |
-| A6 | **Gráfica de f a partir de f′** (crecimiento, concavidad) para polinómicas y racionales; **derivadas de funciones trigonométricas** como variación periódica | Estándares variacional | **11.° P4** |
-| A7 | **Precisión de medición / error** (aproximación, cifras, error relativo) | DBA 11.° (precisión), Estándares métrico | Transversal: en 10.° P1 ya hay un logro de precisión; falta en 11.° (aproximación de límites y derivadas numéricas) |
-| A8 | **Conteo con y sin reemplazo, probabilidad compuesta** | DBA 11.° | **Estadística 11.°**: el título de P4 dice «técnica de conteo» pero sus logros no la tratan |
-| A9 | **Covarianza, coeficiente de correlación, recta de regresión**; distribución **normal** | DBA 11.° (correlaciones), Estándares aleatorio | **Estadística 11.°**, un periodo propio (hoy solo «gráficos de dispersión») |
-| A10 | **Probabilidad frecuencial** (espacio muestral indeterminado, simulación) | DBA 10.° (verificar enunciado) | **Estadística 10.° P4** |
+| A1 | **Lugares geométricos y cónicas**: distancia y punto medio, recta, circunferencia, parábola, elipse, hipérbola; traslación de su ecuación | **DBA 5 de 10.°**, Estándares geometría | **10.°, nuevo P4** (§ 3). Es la brecha más grande |
+| A2 | **Reales: irracionales, densidad, orden, intervalos** | **DBA 1 y 2 de 10.°**, DBA 1 de 11.° | **10.° P1** (corto, como entrada) y **11.° P1** |
+| A3 | **Inecuaciones** (lineales, cuadráticas, racionales, con valor absoluto) y validar soluciones ajenas | **DBA 2 de 11.°** | **11.° P1** |
+| A4 | **Velocidad y aceleración media; razón de cambio promedio y alrededor de un punto; pendiente de la tangente como razón de cambio** | **DBA 3, 6 y 7 de 10.°** | **10.° P2** (tasa de cambio de funciones periódicas: rueda, péndulo). Prepara la derivada de 11.° |
+| A5 | **Coordenadas polares y esféricas** | **DBA 6 de 11.°**, Estándares, **Saber 11** | **11.° P2** |
+| A6 | **Precisión de la medición** (precisión vs exactitud, error, aproximación) | **DBA 4 de 11.°**, Estándares, Saber 11 (estimación del error) | **11.° P3** (aproximación sucesiva y límites) |
+| A7 | **Derivada por métodos gráficos y numéricos**; gráfica de f desde f′; derivadas trigonométricas | DBA 5 y 7 de 11.°, Estándares | **11.° P4** |
+| A8 | **Sucesiones y sus límites** | Estándares (procesos infinitos), **Saber 11** | **11.° P3** |
+| A9 | **Combinaciones y permutaciones, muestreo con reemplazo** | Estándares, Saber 11 (DBA 11 de **9.°** como base) | **Estadística 11.°**: P4 dice «técnica de conteo» pero sus logros no la tratan |
+| A10 | **Coeficiente de correlación, coeficiente de variación, normalidad** | DBA 9 de 11.°, Estándares, Saber 11 | **Estadística 11.°**, P3 o un periodo propio |
+| A11 | **Transformaciones en el plano** (traslación, rotación, homotecia, reflexión) | **Saber 11**, DBA 5 de 10.° («sus transformaciones») | **10.° P4**, con las cónicas (trasladar una cónica) |
 
 ### 2B. DBA citados donde no corresponden
 
 | # | Dónde | Qué pasa | Ajuste |
 |---|---|---|---|
-| B1 | Estadística 10.° P4 | Cita «DBA 10 V2: eventos independientes y probabilidad condicional». Ese enunciado es de **11.°** (verificar) | En 10.° citar el DBA de experimentos aleatorios / frecuencia; pasar independencia a 11.° (ya está allí) |
-| B2 | Estadística 11.° P1, P2, P3 | Los tres citan «DBA 9: asociaciones o correlaciones», pero tratan tendencia central, muestreo y dispersión | Citar en P3 (o en el periodo nuevo de correlación) solo; P1–P2 con el DBA de conteo/probabilidad compuesta o el de muestreo según quede el orden |
-| B3 | Estadística 10.° P2 y P3 | El mismo DBA 9 («carácter relativo») en ambos | Aceptable si se dice qué evidencia cubre cada periodo (centro en P2, dispersión en P3) |
-| B4 | Trigonometría 10.° P1 | Cita «DBA 2: identificar y construir ángulos de referencia y realizar conversiones…». Ese texto no coincide con el DBA 2 de 10.° que conocemos (orden de los reales) | Verificar contra el PDF; si no es un DBA, citar el de fenómenos periódicos o el estándar métrico, y dejar el texto como indicador |
-| B5 | Trigonometría 10.° P3 y P4 | La celda DBA trae una descripción de procedimiento («usar operaciones algebraicas e identidades… para convertir uno de los lados…»), no un DBA | Citar el DBA de funciones periódicas (P2–P4) o el estándar correspondiente |
-| B6 | Cálculo 11.° P1 | Cita el DBA de propiedades de los sistemas numéricos (bien) pero **no** el de orden e inecuaciones | Agregarlo junto con A2 |
-| B7 | Cálculo 11.° P2 y P3 | No citan DBA (P2 y P3 traen texto de logro en la columna DBA) | P2: DBA de modelos funcionales; P3: estándar de aproximación y límites |
+| B1 | Estadística 10.° P4 | Cita «DBA 10 V2: eventos independientes y probabilidad condicional»: es el **DBA 10 de 11.°**. El DBA 10 de 10.° es el de experimentos aleatorios con espacio muestral indeterminado, y los logros del periodo ya lo copian | Cambiar el texto del DBA por el de 10.° |
+| B2 | Estadística 11.° P1 | Cita el DBA 9 (correlaciones) en un periodo de tendencia central | En P1 basta como antesala si el periodo termina en comparar dos variables; si no, citar el DBA 8 de 10.° como repaso. P2 (plan de recolección) y P3 (gráficos de dispersión) sí corresponden al DBA 9 |
+| B3 | Trigonometría 10.° P1 | Cita «DBA 2: identificar y construir ángulos de referencia y realizar conversiones…». El DBA 2 de 10.° es el de **orden de los reales**; los ángulos de referencia son evidencia del **DBA 4** | Citar el DBA 4 |
+| B4 | Trigonometría 10.° P3 y P4 | La celda DBA trae un logro (P3) y una descripción de procedimiento (P4), no un DBA | P3: DBA 4 (y DBA 5 si se trabaja con coordenadas); P4: DBA 4 |
+| B5 | Trigonometría 10.° P2 | Texto del DBA 4 sin número | Ponerle «DBA 4» |
+| B6 | Cálculo 11.° P2 y P3 | La columna DBA trae logros | P2: **DBA 7** (y 6 si entran polares); P3: DBA 4 y Estándares de aproximación y límites |
+| B7 | Cálculo 11.° P4 | Texto del DBA 3 sin número; falta el DBA 5 y el 8 | Citar **DBA 3, 5 y 8** |
 
 ### 2C. Errores de diligenciamiento (copiar y pegar)
 
 | # | Dónde | Qué hay | Ajuste |
 |---|---|---|---|
-| C1 | Cálculo 11.° P4 (derivadas) | Los logros Saber/Hacer y un indicador **repiten los de límites** («Hallar el valor del límite…», «Establece la existencia del límite…») | Logros propios: derivada como pendiente de la tangente y razón de cambio; reglas de derivación; aplicaciones (crecimiento, extremos, optimización) |
-| C2 | Trigonometría 10.° P2 | Indicador «Utilizar argumentos de la teoría de números para justificar relaciones que involucran números naturales» | Es un estándar numérico; moverlo a 11.° P1 (A5) |
-| C3 | Trigonometría 10.° P4 | El título es «identidades **y ecuaciones**», pero ningún logro ni indicador trata ecuaciones trigonométricas, ni identidades de suma/diferencia y ángulo doble | Agregar indicador de ecuaciones (soluciones en [0, 2π) y generales) e identidades de suma, diferencia y ángulo doble |
-| C4 | Trigonometría 10.° P1 | El logro «Saber» resuelve triángulos con razones, pero el ámbito es ángulos y medida; falta longitud de arco, sector, ángulo de referencia y coterminales | Ajustar el ámbito a «Ángulos, medida y triángulo rectángulo» y listar esos contenidos |
-| C5 | Trigonometría 10.° P2–P4, Cálculo 11.° | Varios logros «Ser» son competencias ciudadanas («derechos», «discriminación», «personas en desventaja») sin vínculo con el periodo | Opcional: logros «Ser» del área (rigor, verificación, trabajo colaborativo) |
-| C6 | Estadística 10.° P1 y P2 | Las preguntas problematizadoras están cruzadas: P1 pregunta por tendencia central, P2 por muestreo | Intercambiarlas o reescribirlas |
-| C7 | Las cuatro hojas | Las columnas de competencias ICFES son idénticas en todos los periodos | Aceptable; si se quiere afinar, dar a cada periodo la competencia que más trabaja |
+| C1 | Cálculo 11.° P4 (derivadas) | Los logros Saber/Hacer y un indicador **repiten los de límites** («Hallar el valor del límite…», «Establece la existencia del límite…») | Logros propios: derivada como pendiente de la tangente y razón de cambio (DBA 5); reglas (DBA 8); aplicaciones (DBA 3 y 7) |
+| C2 | Trigonometría 10.° P2 | Indicador «Utilizar argumentos de la teoría de números para justificar relaciones que involucran números naturales» | Es de números; moverlo a 11.° P1 |
+| C3 | Trigonometría 10.° P4 | Título «identidades **y ecuaciones**», pero ningún logro trata ecuaciones, ni identidades de suma, diferencia y ángulo doble | Agregarlos |
+| C4 | Trigonometría 10.° P1 | El ámbito es ángulos y medida, pero falta longitud de arco, sector, ángulo de referencia y coterminales | Ajustar el ámbito a «Ángulos, medida y triángulo rectángulo» y listarlos |
+| C5 | Trigonometría 10.° P2–P4, Cálculo 11.° | Varios logros «Ser» son competencias ciudadanas («derechos», «discriminación») sin vínculo con el periodo | Opcional: logros «Ser» del área (rigor, verificación, trabajo colaborativo) |
+| C6 | Estadística 10.° P1 y P2 | Las preguntas problematizadoras están cruzadas: P1 pregunta por tendencia central, P2 por muestreo | Intercambiarlas |
+| C7 | Las cuatro hojas | Las columnas de competencias ICFES son idénticas en todos los periodos | Aceptable; para afinar, dar a cada periodo la que más trabaja (Saber 11 reparte 34 / 43 / 23 %) |
 | C8 | Ortografía visible | «DELSENO», «DEFUNCIONES», «DELOS», «CONTTEO», «presición», «demostra» | Corregir |
 
 ---
 
 ## 3. Reorganización propuesta (lo que está en tu control)
 
-Cuatro periodos por grado, como hoy. Lo nuevo va en **negrita**.
+Cuatro periodos por grado, como hoy. Lo nuevo va en **negrita**. Con esto quedan cubiertos los
+10 DBA de 10.° y los 10 de 11.°.
 
 ### Matemáticas 10.° (hoy «Trigonometría»)
 
-| P | Ámbito | Contenido | DBA/Estándar que cubre |
+| P | Ámbito | Contenido | DBA de 10.° |
 |---|---|---|---|
-| 1 | Ángulos y resolución de triángulos | grados y radianes, **arco y sector**, **ángulo de referencia y coterminales**, razones en el triángulo rectángulo, elevación y depresión, **ley del seno y del coseno, área** | estándar métrico (precisión), argumentos geométricos |
-| 2 | Funciones trigonométricas y fenómenos periódicos | círculo unitario, signos por cuadrante, gráficas, **amplitud, periodo, desfase y desplazamiento vertical**, modelación (mareas, ruedas, sonido), **tasa de cambio media**, inversas, **dominio y rango como intervalos** | DBA fenómenos periódicos, DBA razón de cambio, DBA orden (intervalos) |
-| 3 | Identidades y ecuaciones trigonométricas | identidades fundamentales, **suma y diferencia, ángulo doble**, verificación de identidades, **ecuaciones trigonométricas** | DBA fenómenos periódicos (justificar soluciones) |
-| 4 | **Geometría analítica y cónicas** | **distancia, punto medio, recta; circunferencia, parábola, elipse, hipérbola como lugares geométricos; traslación de la ecuación; cortes del cono** | **DBA lugares geométricos, estándares espaciales de cónicas** |
+| 1 | Ángulos y resolución de triángulos | **entrada corta: irracionales en la recta (√2 como diagonal), densidad, intervalos**; grados y radianes, **arco y sector**, **ángulo de referencia y coterminales**, razones en el triángulo rectángulo, elevación y depresión, **ley del seno y del coseno, área** | **1, 2**, 4 |
+| 2 | Funciones trigonométricas y fenómenos periódicos | círculo unitario, signos por cuadrante, gráficas, **amplitud, periodo, desfase y desplazamiento vertical**, modelación (rueda, péndulo, pistón, mareas), **velocidad media y tasa de cambio promedio; tasa alrededor de un punto y pendiente de la tangente (estimadas en tablas y gráficas)**, inversas, **dominio y rango como intervalos** | 4, **3, 6, 7**, 2 |
+| 3 | Identidades y ecuaciones trigonométricas | identidades fundamentales, **suma y diferencia, ángulo doble**, verificación de identidades, **ecuaciones trigonométricas** | 4 |
+| 4 | **Geometría analítica, cónicas y transformaciones** | **distancia, punto medio, recta; circunferencia, parábola, elipse, hipérbola como lugares geométricos; traslación, rotación, reflexión y homotecia en el plano; trasladar una cónica cambiando su ecuación** | **5** |
 
-Ley del seno y del coseno sube a P1 para cerrar en un periodo «resolver cualquier triángulo»; así
-queda un periodo entero para cónicas sin quitar nada de lo que hoy se enseña.
+La ley del seno y del coseno sube a P1 para cerrar en un periodo «resolver cualquier triángulo»;
+así queda un periodo entero para cónicas sin quitar nada de lo que hoy se enseña. La razón de
+cambio de P2 se trabaja con tablas y gráficas, sin derivadas: es la antesala del 11.°.
 
 ### Matemáticas 11.° (hoy «Cálculo»)
 
-| P | Ámbito | Contenido | DBA/Estándar |
+| P | Ámbito | Contenido | DBA de 11.° |
 |---|---|---|---|
-| 1 | Números reales y desigualdades | sistemas numéricos, decimales, **densidad**, **orden, intervalos, valor absoluto, inecuaciones**, **argumentos de teoría de números** | DBA sistemas numéricos, **DBA orden/inecuaciones**, estándares numéricos |
-| 2 | Funciones y modelos | clases de funciones, dominio y rango, transformaciones, composición e inversa, **exponencial y logarítmica como modelos**, **coordenadas polares** | DBA modelos funcionales, **DBA sistemas de coordenadas** |
-| 3 | Límites y continuidad | **sucesiones y aproximación**, límites (tablas, gráfica, álgebra), límites al infinito y asíntotas, continuidad | estándares de aproximación y límites |
-| 4 | La derivada | **pendiente de la tangente y razón de cambio** (definición), reglas, **derivadas trigonométricas**, crecimiento, concavidad, **gráfica desde f′**, optimización, velocidad y aceleración | DBA derivada (los dos), estándares variacionales |
+| 1 | Números reales y desigualdades | sistemas numéricos, decimales, **densidad**, **orden, intervalos, valor absoluto, inecuaciones**, **validar la solución de otro** (encontrar el error), **argumentos de teoría de números** | 1, **2** |
+| 2 | Funciones y modelos | clases de funciones, dominio y rango, transformaciones, composición e inversa, **exponencial y logarítmica como modelos**, **coordenadas polares (y noción de esféricas)** | 7, **6** |
+| 3 | Sucesiones, límites y continuidad | **sucesiones y su límite**, **aproximación sucesiva, error y precisión de una medición**, límites (tablas, gráfica, álgebra), límites al infinito y asíntotas, continuidad | **4**, Estándares |
+| 4 | La derivada | **pendiente de la tangente y razón de cambio (gráfica y numéricamente, luego por definición)**, reglas, **derivadas trigonométricas**, crecimiento, concavidad, **gráfica desde f′**, optimización, velocidad y aceleración con unidades | 3, **5**, 7, 8 |
+
+Saber 11 no evalúa derivadas pero sí sucesiones y límites, polares y gráficas de funciones: P1–P3
+son los periodos que más rinden para la prueba; P4 cumple los DBA.
 
 ### Estadística 10.° y 11.°
 
-- **10.°**: P1 población, muestra, variables y **muestreo** · P2 tendencia central · P3 posición y
-  dispersión (carácter relativo) · P4 **probabilidad frecuencial y clásica, experimentos y
-  simulación**, conteo básico.
-- **11.°**: P1 diseño de estudios y **lectura crítica de estudios en medios** · P2 **conteo con y
-  sin reemplazo, permutaciones, combinaciones, probabilidad compuesta** · P3 probabilidad
-  condicional, independencia, variable aleatoria discreta, **binomial y noción de normal** ·
-  P4 **correlación: dispersión, covarianza, coeficiente r, recta de regresión**.
+- **10.°** (DBA 8, 9 y 10 de 10.°): P1 población, muestra, variables y **muestreo** · P2
+  tendencia central · P3 posición y dispersión (carácter relativo) · P4 **probabilidad
+  frecuencial, experimentos y simulación** (citar el DBA 10 de 10.°, B1), conteo básico.
+- **11.°** (DBA 9 y 10 de 11.°): P1 diseño de estudios y **lectura crítica de estudios en
+  medios** · P2 **conteo con y sin reemplazo, permutaciones, combinaciones, probabilidad
+  compuesta** · P3 probabilidad condicional e independencia, variable aleatoria discreta,
+  **noción de normal** · P4 **correlación: dispersión, coeficiente de variación, covarianza,
+  coeficiente de correlación, recta de regresión**.
+- Saber 11 pone aquí el 35–40 % de la prueba: conviene que la institución sepa que hoy la app
+  **no tiene un curso Colegio de estadística** (solo `probabilidad`, universitario). Queda
+  anotado como trabajo posterior en § 6.
 
 ---
 
@@ -163,21 +240,25 @@ rating).
 
 | Nivel (periodo) | Tema (rating) | Subtemas (lista cerrada) | Meta | Hay |
 |---|---|---|---|---|
-| N1 · Ángulos y resolución de triángulos | Ángulos y su medida | grados y radianes · arco y sector · ángulo de referencia y coterminales · velocidad angular | 25 | ~15 |
+| N1 · Ángulos y resolución de triángulos (DBA 1, 2, 4) | Ángulos y su medida | grados y radianes · arco y sector · ángulo de referencia y coterminales · velocidad angular | 25 | ~15 |
 | | Triángulo rectángulo | razones trigonométricas · teorema de Pitágoras · ángulos de elevación y depresión · resolución de triángulos rectángulos | 30 | ~31 |
 | | Triángulos oblicuángulos | ley del seno · ley del coseno · área de un triángulo | 25 | ~5 |
-| N2 · Funciones trigonométricas | Funciones trigonométricas | círculo unitario y signos · gráficas y transformaciones · modelación de fenómenos periódicos · tasa de cambio media · funciones inversas | 40 | ~29 |
-| N3 · Identidades y ecuaciones | Identidades y ecuaciones trigonométricas | identidades fundamentales · reducción al primer cuadrante · suma y diferencia de ángulos · ángulo doble y medio · verificación de identidades · ecuaciones trigonométricas | 35 | ~23 |
-| N4 · Geometría analítica y cónicas | Geometría analítica y cónicas | distancia y punto medio · la recta · circunferencia · parábola · elipse · hipérbola · reconocer la cónica | 40 | 0 |
+| N2 · Funciones trigonométricas (DBA 2, 3, 4, 6, 7) | Funciones trigonométricas | círculo unitario y signos · gráficas y transformaciones · modelación de fenómenos periódicos · razón de cambio · funciones inversas | 40 | ~29 |
+| N3 · Identidades y ecuaciones (DBA 4) | Identidades y ecuaciones trigonométricas | identidades fundamentales · reducción al primer cuadrante · suma y diferencia de ángulos · ángulo doble y medio · verificación de identidades · ecuaciones trigonométricas | 35 | ~23 |
+| N4 · Geometría analítica y cónicas (DBA 5) | Geometría analítica y cónicas | distancia y punto medio · la recta · circunferencia · parábola · elipse · hipérbola · reconocer la cónica · transformaciones en el plano | 40 | 0 |
+
+La entrada de reales del P1 de 10.° (DBA 1 y 2) no abre un tema propio en el curso de 10.°: la
+ruta de Álgebra básica ya la tiene (conjuntos numéricos, irracionales, recta real — PREALG N1
+B04–B08) y el curso de 11.° la retoma en su N1.
 
 ### 11.° — Precálculo y cálculo (curso Colegio nuevo, aparte de `calculo_diferencial`)
 
 | Nivel (periodo) | Tema (rating) | Subtemas (lista cerrada) | Meta | Hay |
 |---|---|---|---|---|
-| N1 · Números reales | Números reales y desigualdades | sistemas numéricos · intervalos · valor absoluto · inecuaciones | 30 | 0 |
-| N2 · Funciones y modelos | Funciones | dominio y rango · clasificación y propiedades · transformaciones de gráficas · composición e inversa · exponencial y logarítmica · coordenadas polares | 40 | ~28 |
-| N3 · Límites | Límites y continuidad | sucesiones y aproximación · cálculo de límites · límites al infinito y asíntotas · continuidad | 30 | ~25 |
-| N4 · La derivada | La derivada | tasa media e instantánea · definición y recta tangente · reglas de derivación · regla de la cadena · derivadas de funciones trascendentes | 40 | ~35 |
+| N1 · Números reales (DBA 1, 2) | Números reales y desigualdades | sistemas numéricos · intervalos · valor absoluto · inecuaciones | 30 | 0 |
+| N2 · Funciones y modelos (DBA 6, 7) | Funciones | dominio y rango · clasificación y propiedades · transformaciones de gráficas · composición e inversa · exponencial y logarítmica · coordenadas polares | 40 | ~28 |
+| N3 · Sucesiones y límites (DBA 4) | Límites y continuidad | sucesiones y aproximación · error y precisión · cálculo de límites · límites al infinito y asíntotas · continuidad | 30 | ~25 |
+| N4 · La derivada (DBA 3, 5, 7, 8) | La derivada | tasa media e instantánea · definición y recta tangente · reglas de derivación · regla de la cadena · derivadas de funciones trascendentes | 40 | ~35 |
 | | Aplicaciones de la derivada | crecimiento y concavidad · gráfica a partir de la derivada · extremos y optimización · movimiento y razón de cambio | 30 | ~22 |
 
 Los ~10 ítems universitarios de `calculo_diferencial` (Taylor, hiperbólicas, `x^x`, Rolle y valor
@@ -220,9 +301,12 @@ presentación del libro en vez de una propia (dueño, 2026-12-08). Para 10.° y 
 4. **Presentar** (planeador, luego constructor): el mapa de lecciones (11 bloques, V2-R11) se
    diseña desde el mapa de § 5 y los errores típicos de cada subtema, no desde el índice del libro.
 
+Proporción de demanda por tema, tomada de Saber 11 (§ 1.3): unas **34 % de interpretación**,
+**43 % de formulación y ejecución** (que incluye la rutina) y **23 % de argumentación**.
+
 ### Planeador (esta sesión)
 
-1. Cotejar § 1–2 con los PDF del MEN cuando lleguen (texto literal y numeración de los DBA).
+1. ~~Cotejar § 1–2 con los PDF del MEN~~ — hecho el 2026-12-08 (DBA literales en § 1).
 2. Spec 008, entrega nueva: reagrupar `trigonometria` en los temas de § 5 (ids nuevos, los viejos
    retirados, como DIAN y EPA8 en la entrega T); crear el curso Colegio de 11.°; añadir a
    `OLYMPIAD_COLEGIO["11"]` sus dos temas.
@@ -236,3 +320,8 @@ presentación del libro en vez de una propia (dueño, 2026-12-08). Para 10.° y 
    `Implementacion/encargos/ENCARGO_01_asignar_temas_10_11.md`.
 2. Cuando lleguen los libros: transcribir y limpiar según la lección de 8.° (encargo aparte).
 3. Escribir ítems desde las plantillas y el catálogo de errores, en lotes por subtema.
+
+### Después (anotado, fuera de esta prioridad)
+
+- Un curso Colegio de **estadística y probabilidad** para 10.° y 11.°: Saber 11 le da el 35–40 %
+  y hoy la app solo tiene `probabilidad` (universitario).
