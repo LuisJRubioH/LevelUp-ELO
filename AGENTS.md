@@ -69,6 +69,7 @@ python scripts/db_sync_check.py          # if a repository changed (mandatory)
 python scripts/validate_bank.py          # if items/ changed
 python scripts/build_epa8_bank.py --check   # if items/ changed (spec 008 FR-012)
 python scripts/build_olympiad_bank.py --check   # if items/ changed (spec 008 FR-039)
+python scripts/build_saber11_bank.py --check    # if items/ changed (spec 008 FR-064)
 cd frontend && pnpm run build            # if frontend/ changed
 python scripts/check_traceability.py     # if specs/ or a test it cites changed (--run: also runs them)
 black --check --line-length=100 src/ tests/ scripts/
@@ -83,6 +84,7 @@ python scripts/db_sync_check.py
 python scripts/validate_bank.py
 python scripts/build_epa8_bank.py --check
 python scripts/build_olympiad_bank.py --check
+python scripts/build_saber11_bank.py --check
 Push-Location frontend; pnpm run build; Pop-Location
 ```
 
@@ -805,6 +807,15 @@ editing a source bank, the table or an own item: run the generator, then
 `python scripts/update_id_manifest.py`; CI runs `--check`. An id that stops being produced is
 written back retired (FR-011). Their lessons are Álgebra básica's route with its progress (spec 003
 OL, `lesson_course`).
+
+**Saber 11** (spec 008 S11): «Saber 11 — Matemáticas», `items/bank/saber11_matematicas.json`, is
+`scripts/build_saber11_bank.py`'s output from the batches in `items/source/saber11/` (format:
+`Implementacion/encargos/ENCARGO_02_saber11_matematicas.md`) — never edit it by hand. Topics are
+the Icfes categories and subtopics their closed list (`src/domain/bank/saber11.py`); competence,
+context and generic content become readable tags; an id is `S11-<hash of topic, statement,
+options>`; a question carrying `duda` waits outside the bank; images become WebP under
+`items/assets/saber11/`. After regenerating, `python scripts/update_id_manifest.py`. The catalogue
+entry arrives with the first batch (FR-065).
 
 **An item's life** (spec 008 L):
 

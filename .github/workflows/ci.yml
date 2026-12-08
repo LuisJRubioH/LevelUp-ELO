@@ -43,6 +43,10 @@ jobs:
       - name: Bancos de Olimpiada iguales a su generador
         run: python scripts/build_olympiad_bank.py --check
 
+      # Spec 008 FR-064 (delivery S11): the Saber 11 bank is its generator's output.
+      - name: Banco Saber 11 igual a su generador
+        run: python scripts/build_saber11_bank.py --check
+
       # Spec 008 FR-011 (D4, O-V5): the id manifest only grows. Skipped when the base has no
       # manifest (the pull request that introduces it).
       - name: Manifiesto de ids solo crece
