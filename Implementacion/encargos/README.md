@@ -8,8 +8,8 @@ esta carpeta, sin editar) dice `OK`.
 
 | # | Encargo | Estado | Verificador |
 |---|---|---|---|
-| 01 | [Asignar nivel, tema y subtema a los 223 ítems de 10.° y 11.°](ENCARGO_01_asignar_temas_10_11.md) | entregado según el dueño; **falta subirlo** (abajo) | `check_encargo_01.py` |
-| 02 | [Preguntas de preparación Saber 11](ENCARGO_02_saber11_matematicas.md) | entregado según el dueño; **falta subirlo** | — (lo revisa el generador del planeador) |
+| 01 | [Asignar nivel, tema y subtema a los 223 ítems de 10.° y 11.°](ENCARGO_01_asignar_temas_10_11.md) | entregado en local; se sube con el próximo push | `check_encargo_01.py` |
+| 02 | [Preguntas de preparación Saber 11](ENCARGO_02_saber11_matematicas.md) | entregado en local; se sube con el próximo push | — (lo revisa el generador del planeador) |
 | 03 | [Preguntas nuevas para los tres temas que le faltan al banco de 10.° y 11.°](ENCARGO_03_temas_que_faltan_10_11.md) | **siguiente** | `check_encargo_03.py` |
 | 04 | [Olimpiada 10.° y 11.°: lo propio de la olimpiada](ENCARGO_04_olimpiada_10_11.md) | después del 03, o en paralelo | `check_encargo_04.py` |
 | 05 | [Preguntas de gráfica para las lecciones de 10.° y 11.°](ENCARGO_05_graficas_10_11.md) | cuando quieras cambiar de tipo de trabajo | `check_encargo_05.py` |
@@ -24,8 +24,8 @@ interactiva recién terminada.
 2. **Un commit por lote**, con el resultado del verificador en el mensaje (la última línea, la del
    `OK`).
 3. Sube la rama (`git push -u origin <tu-rama>`) y dile al dueño el nombre de la rama y el commit.
-   **Una entrega que no está en GitHub el planeador no la puede ver.** Las de los encargos 01 y 02
-   no aparecen en ninguna rama del repositorio: súbelas así antes de empezar el 03.
+   Puedes trabajar en local y subir varios lotes juntos; el planeador revisa lo que está en GitHub,
+   así que cada push es lo que entra a revisión. Las entregas de 01 y 02 van en el primero.
 4. No abras pull request salvo que el dueño lo pida.
 
 ## Lo que no se toca
