@@ -321,6 +321,16 @@ Proporción de demanda por tema, tomada de Saber 11 (§ 1.3): unas **34 % de int
 2. Cuando lleguen los libros: transcribir y limpiar según la lección de 8.° (encargo aparte).
 3. Escribir ítems desde las plantillas y el catálogo de errores, en lotes por subtema.
 
+### Saber 11 en paralelo (decisión del dueño, 2026-12-08)
+
+- El entrenamiento Saber 11 empieza **ya**, en paralelo con los temas del año.
+- Curso **«Saber 11 — Matemáticas»** en el bloque **Colegio**, para que los estudiantes entrenen por
+  su cuenta; temas = las tres categorías del Icfes, subtemas = sus contenidos (tabla 1 del
+  marco), competencia y contexto en etiquetas.
+- El constructor recopila las preguntas en la plantilla de siempre más cinco campos
+  (`Implementacion/encargos/ENCARGO_02_saber11_matematicas.md`); el planeador escribe el
+  generador que las lleva al banco. Después el constructor pasa a los libros de 10.° y 11.°.
+
 ### Después (anotado, fuera de esta prioridad)
 
 - Un curso Colegio de **estadística y probabilidad** para 10.° y 11.°: Saber 11 le da el 35–40 %
