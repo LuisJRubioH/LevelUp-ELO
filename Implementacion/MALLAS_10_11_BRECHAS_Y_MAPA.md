@@ -314,7 +314,8 @@ Proporción de demanda por tema, tomada de Saber 11 (§ 1.3): unas **34 % de int
    - ~~crear el curso Colegio de 11.°, «Precálculo y cálculo»~~ — entrega PC: 101 copias de
      `calculo_diferencial` (las de 11.° del encargo 01) y las 30 de reales del encargo 03, por
      generador (`scripts/build_precalculo_bank.py`); `calculo_diferencial` sigue universitario;
-   - añadir a `OLYMPIAD_COLEGIO["11"]` sus dos temas.
+   - ~~añadir a `OLYMPIAD_COLEGIO["11"]` sus dos temas~~ — entrega O11: `OLYMPIAD_TOPICS` presta a
+     Olimpiada 11.° los 55 ítems de reales y funciones del curso de 11.°.
 3. Catálogo de **errores nombrados por subtema** (cada opción incorrecta es un error concreto,
    Implementacion/CABOS_SUELTOS.md D4) y plantillas de ítem para lo que el libro no trae.
 4. Ítems difíciles de olimpiada y de cónicas; revisión de todo lo que produzca el constructor.

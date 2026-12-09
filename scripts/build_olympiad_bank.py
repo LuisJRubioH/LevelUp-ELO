@@ -30,6 +30,7 @@ from src.domain.bank.catalogue import SEMILLERO_DIR, SEMILLERO_SUBJECTS  # noqa:
 from src.domain.bank.olympiad import (  # noqa: E402
     OLYMPIAD_GRADES,
     compose,
+    copied_items,
     olympiad_course,
     source_courses,
 )
@@ -79,7 +80,10 @@ def build(bank: Path = BANK, own_dir: Path = OWN, manifest: Path = MANIFEST):
         own = _read(own_dir / f"{course}.json")
         for item in own:
             every_item.setdefault(item.get("id"), item)
-        sources = [_read(_bank_file(bank, c)) for c in source_courses(grade, SEMILLERO_SUBJECTS)]
+        sources = [
+            copied_items(grade, c, _read(_bank_file(bank, c)))
+            for c in source_courses(grade, SEMILLERO_SUBJECTS)
+        ]
         items, found = compose(grade, sources, own, published.get(course, []), every_item)
         problems += [f"[{course}] {p}" for p in found + _own_problems(own)]
         texts[course] = json.dumps(items, ensure_ascii=False, indent=4) + "\n"

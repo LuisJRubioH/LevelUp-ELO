@@ -806,7 +806,8 @@ are imported as semillero with the form's grade). **Never edit these banks by ha
 `scripts/build_olympiad_bank.py`'s output — every non-reserved item of the grade's Semillero courses
 and of its Colegio courses (`OLYMPIAD_COLEGIO` in `src/domain/bank/olympiad.py`: 6–7 Aritmética
 básica; 8 Álgebra básica + EPA8; 9 Álgebra básica; 10–11 Trigonometría y Geometría Analítica +
-Álgebra básica), copied
+Álgebra básica; 11 also Precálculo y cálculo, only its topics «Números reales y desigualdades» and
+«Funciones» — `OLYMPIAD_TOPICS`, spec 008 O11), copied
 under `OLI<g>-<source id>`, then the course's own items (its tests' unseen questions, usually
 `"reserved": true`) from `items/source/olimpiada/olimpiada_<g>.json`, ids prefixed `OLI<g>-`. After
 editing a source bank, the table or an own item: run the generator, then

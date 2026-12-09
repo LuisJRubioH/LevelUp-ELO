@@ -3082,5 +3082,865 @@
             "$x = 5$"
         ],
         "correct_option": "$x = 8$"
+    },
+    {
+        "id": "OLI11-PC11-cd_q41",
+        "content": "¿Cuál de las siguientes es una función par?",
+        "difficulty": 600,
+        "topic": "Funciones",
+        "subtopic": "clasificación y propiedades",
+        "options": [
+            "$f(x) = x^2$",
+            "$f(x) = x^3$",
+            "$f(x) = x$",
+            "$f(x) = \\sin(x)$"
+        ],
+        "correct_option": "$f(x) = x^2$"
+    },
+    {
+        "id": "OLI11-PC11-cd_q42",
+        "content": "¿Cuál de las siguientes es una función impar?",
+        "difficulty": 620,
+        "topic": "Funciones",
+        "subtopic": "clasificación y propiedades",
+        "options": [
+            "$f(x) = x^3$",
+            "$f(x) = x^2$",
+            "$f(x) = |x|$",
+            "$f(x) = \\cos(x)$"
+        ],
+        "correct_option": "$f(x) = x^3$"
+    },
+    {
+        "id": "OLI11-PC11-cd_q43",
+        "content": "Si $f(x) = 2x + 1$ y $g(x) = x^2$, entonces $(f \\circ g)(x)$ es:",
+        "difficulty": 680,
+        "topic": "Funciones",
+        "subtopic": "composición e inversa",
+        "options": [
+            "$2x^2 + 1$",
+            "$(2x+1)^2$",
+            "$2x^2$",
+            "$4x^2 + 1$"
+        ],
+        "correct_option": "$2x^2 + 1$"
+    },
+    {
+        "id": "OLI11-PC11-cd_q44",
+        "content": "Si $f(x) = 2x + 1$ y $g(x) = x^2$, entonces $(g \\circ f)(x)$ es:",
+        "difficulty": 700,
+        "topic": "Funciones",
+        "subtopic": "composición e inversa",
+        "options": [
+            "$(2x+1)^2$",
+            "$2x^2 + 1$",
+            "$4x^2 + 4x + 1$",
+            "$2x^2$"
+        ],
+        "correct_option": "$(2x+1)^2$"
+    },
+    {
+        "id": "OLI11-PC11-cd_q45",
+        "content": "La función $f(x) = \\sqrt{x}$ es de tipo:",
+        "difficulty": 620,
+        "topic": "Funciones",
+        "subtopic": "clasificación y propiedades",
+        "options": [
+            "Algebraica irracional",
+            "Trascendente",
+            "Polinómica",
+            "Racional"
+        ],
+        "correct_option": "Algebraica irracional"
+    },
+    {
+        "id": "OLI11-PC11-cd_q46",
+        "content": "¿Cuál es la inversa de $f(x) = 3x - 2$?",
+        "difficulty": 700,
+        "topic": "Funciones",
+        "subtopic": "composición e inversa",
+        "options": [
+            "$f^{-1}(x) = \\frac{x+2}{3}$",
+            "$f^{-1}(x) = \\frac{x-2}{3}$",
+            "$f^{-1}(x) = 3x + 2$",
+            "$f^{-1}(x) = \\frac{x}{3} + 2$"
+        ],
+        "correct_option": "$f^{-1}(x) = \\frac{x+2}{3}$"
+    },
+    {
+        "id": "OLI11-PC11-cd_q48",
+        "content": "La función $f(x) = a^x$ con $a > 0$ y $a \\neq 1$ es de tipo:",
+        "difficulty": 640,
+        "topic": "Funciones",
+        "subtopic": "clasificación y propiedades",
+        "options": [
+            "Exponencial",
+            "Logarítmica",
+            "Potencia",
+            "Polinómica"
+        ],
+        "correct_option": "Exponencial"
+    },
+    {
+        "id": "OLI11-PC11-cd_q49",
+        "content": "¿Cuánto vale $f(g(2))$ si $f(x) = x + 1$ y $g(x) = x^2 - 1$?",
+        "difficulty": 650,
+        "topic": "Funciones",
+        "subtopic": "composición e inversa",
+        "options": [
+            "$4$",
+            "$3$",
+            "$5$",
+            "$8$"
+        ],
+        "correct_option": "$4$"
+    },
+    {
+        "id": "OLI11-PC11-cd_q50",
+        "content": "La función $f(x) = \\lfloor x \\rfloor$ (parte entera o piso) es:",
+        "difficulty": 720,
+        "topic": "Funciones",
+        "subtopic": "clasificación y propiedades",
+        "options": [
+            "Escalonada",
+            "Continua",
+            "Diferenciable en todo punto",
+            "Biyectiva"
+        ],
+        "correct_option": "Escalonada"
+    },
+    {
+        "id": "OLI11-PC11-cd_q51",
+        "content": "Si $f(x) = \\ln(x)$ y $g(x) = e^x$, entonces $(f \\circ g)(x)$ es:",
+        "difficulty": 680,
+        "topic": "Funciones",
+        "subtopic": "composición e inversa",
+        "options": [
+            "$x$",
+            "$e^{\\ln(x)}$",
+            "$\\ln(x) \\cdot e^x$",
+            "$e^x + \\ln(x)$"
+        ],
+        "correct_option": "$x$"
+    },
+    {
+        "id": "OLI11-PC11-cd_q52",
+        "content": "Una función $f$ es inyectiva si y solo si:",
+        "difficulty": 780,
+        "topic": "Funciones",
+        "subtopic": "clasificación y propiedades",
+        "options": [
+            "$f(a) = f(b) \\Rightarrow a = b$",
+            "$a = b \\Rightarrow f(a) = f(b)$",
+            "Toda recta horizontal corta la gráfica al menos una vez",
+            "$f$ es continua"
+        ],
+        "correct_option": "$f(a) = f(b) \\Rightarrow a = b$"
+    },
+    {
+        "id": "OLI11-PC11-cd_q53",
+        "content": "La gráfica de $f(x) = (x-3)^2 + 1$ es una parábola con vértice en:",
+        "difficulty": 660,
+        "topic": "Funciones",
+        "subtopic": "transformaciones de gráficas",
+        "options": [
+            "$(3, 1)$",
+            "$(1, 3)$",
+            "$(-3, 1)$",
+            "$(3, -1)$"
+        ],
+        "correct_option": "$(3, 1)$"
+    },
+    {
+        "id": "OLI11-PC11-cd_q55",
+        "content": "La función $f(x) = \\frac{x^2 - 1}{x - 1}$ simplificada para $x \\neq 1$ es:",
+        "difficulty": 680,
+        "topic": "Funciones",
+        "subtopic": "clasificación y propiedades",
+        "options": [
+            "$x + 1$",
+            "$x - 1$",
+            "$x^2$",
+            "$1$"
+        ],
+        "correct_option": "$x + 1$"
+    },
+    {
+        "id": "OLI11-PC11-cd_q56",
+        "content": "El dominio de $f(x) = \\sqrt{x - 3}$ es:",
+        "difficulty": 620,
+        "topic": "Funciones",
+        "subtopic": "dominio y rango",
+        "options": [
+            "$[3, \\infty)$",
+            "$(3, \\infty)$",
+            "$(-\\infty, 3]$",
+            "$\\mathbb{R}$"
+        ],
+        "correct_option": "$[3, \\infty)$"
+    },
+    {
+        "id": "OLI11-PC11-cd_q57",
+        "content": "El dominio de $f(x) = \\ln(x - 1)$ es:",
+        "difficulty": 680,
+        "topic": "Funciones",
+        "subtopic": "dominio y rango",
+        "options": [
+            "$(1, \\infty)$",
+            "$[1, \\infty)$",
+            "$(0, \\infty)$",
+            "$\\mathbb{R}$"
+        ],
+        "correct_option": "$(1, \\infty)$"
+    },
+    {
+        "id": "OLI11-PC11-cd_q58",
+        "content": "El rango de $f(x) = x^2$ es:",
+        "difficulty": 600,
+        "topic": "Funciones",
+        "subtopic": "dominio y rango",
+        "options": [
+            "$[0, \\infty)$",
+            "$\\mathbb{R}$",
+            "$(0, \\infty)$",
+            "$(-\\infty, 0]$"
+        ],
+        "correct_option": "$[0, \\infty)$"
+    },
+    {
+        "id": "OLI11-PC11-cd_q59",
+        "content": "El dominio de $f(x) = \\frac{1}{x^2 - 4}$ es:",
+        "difficulty": 720,
+        "topic": "Funciones",
+        "subtopic": "dominio y rango",
+        "options": [
+            "$\\mathbb{R} \\setminus \\{-2, 2\\}$",
+            "$\\mathbb{R} \\setminus \\{2\\}$",
+            "$\\mathbb{R}$",
+            "$(-2, 2)$"
+        ],
+        "correct_option": "$\\mathbb{R} \\setminus \\{-2, 2\\}$"
+    },
+    {
+        "id": "OLI11-PC11-cd_q60",
+        "content": "El rango de $f(x) = e^x$ es:",
+        "difficulty": 660,
+        "topic": "Funciones",
+        "subtopic": "dominio y rango",
+        "options": [
+            "$(0, \\infty)$",
+            "$\\mathbb{R}$",
+            "$[0, \\infty)$",
+            "$[1, \\infty)$"
+        ],
+        "correct_option": "$(0, \\infty)$"
+    },
+    {
+        "id": "OLI11-PC11-cd_q61",
+        "content": "El dominio de $f(x) = \\sqrt{4 - x^2}$ es:",
+        "difficulty": 740,
+        "topic": "Funciones",
+        "subtopic": "dominio y rango",
+        "options": [
+            "$[-2, 2]$",
+            "$(-2, 2)$",
+            "$[0, 2]$",
+            "$\\mathbb{R}$"
+        ],
+        "correct_option": "$[-2, 2]$"
+    },
+    {
+        "id": "OLI11-PC11-cd_q62",
+        "content": "El rango de $f(x) = \\sin(x)$ es:",
+        "difficulty": 620,
+        "topic": "Funciones",
+        "subtopic": "dominio y rango",
+        "options": [
+            "$[-1, 1]$",
+            "$[0, 1]$",
+            "$\\mathbb{R}$",
+            "$(-1, 1)$"
+        ],
+        "correct_option": "$[-1, 1]$"
+    },
+    {
+        "id": "OLI11-PC11-cd_q63",
+        "content": "El dominio de $f(x) = \\arcsin(x)$ es:",
+        "difficulty": 750,
+        "topic": "Funciones",
+        "subtopic": "dominio y rango",
+        "options": [
+            "$[-1, 1]$",
+            "$\\mathbb{R}$",
+            "$[0, \\pi]$",
+            "$(-\\infty, 1]$"
+        ],
+        "correct_option": "$[-1, 1]$"
+    },
+    {
+        "id": "OLI11-PC11-cd_q64",
+        "content": "El rango de $f(x) = \\arctan(x)$ es:",
+        "difficulty": 800,
+        "topic": "Funciones",
+        "subtopic": "dominio y rango",
+        "options": [
+            "$\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$",
+            "$\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$",
+            "$\\mathbb{R}$",
+            "$[0, \\pi]$"
+        ],
+        "correct_option": "$\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$"
+    },
+    {
+        "id": "OLI11-PC11-cd_q65",
+        "content": "El dominio de $f(x) = \\frac{\\sqrt{x}}{x - 1}$ es:",
+        "difficulty": 820,
+        "topic": "Funciones",
+        "subtopic": "dominio y rango",
+        "options": [
+            "$[0, 1) \\cup (1, \\infty)$",
+            "$(0, \\infty)$",
+            "$[0, \\infty)$",
+            "$\\mathbb{R} \\setminus \\{1\\}$"
+        ],
+        "correct_option": "$[0, 1) \\cup (1, \\infty)$"
+    },
+    {
+        "id": "OLI11-PC11-cd_q66",
+        "content": "El rango de $f(x) = |x - 2| + 3$ es:",
+        "difficulty": 700,
+        "topic": "Funciones",
+        "subtopic": "dominio y rango",
+        "options": [
+            "$[3, \\infty)$",
+            "$[2, \\infty)$",
+            "$\\mathbb{R}$",
+            "$(3, \\infty)$"
+        ],
+        "correct_option": "$[3, \\infty)$"
+    },
+    {
+        "id": "OLI11-PC11-cd_q67",
+        "content": "El dominio de $f(x) = \\log_2(x^2 - 9)$ es:",
+        "difficulty": 860,
+        "topic": "Funciones",
+        "subtopic": "dominio y rango",
+        "options": [
+            "$(-\\infty, -3) \\cup (3, \\infty)$",
+            "$(-3, 3)$",
+            "$(3, \\infty)$",
+            "$\\mathbb{R} \\setminus \\{-3, 3\\}$"
+        ],
+        "correct_option": "$(-\\infty, -3) \\cup (3, \\infty)$"
+    },
+    {
+        "id": "OLI11-PC11-df0cea448a",
+        "content": "Una tabla contiene, en este orden, $\\sqrt{64}$, $0{,}\\overline{12}$ y $\\pi$. ¿Cómo se clasifican como racionales o irracionales?",
+        "difficulty": 750,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "sistemas numéricos",
+        "options": [
+            "Racional; racional; irracional.",
+            "Irracional; racional; irracional.",
+            "Racional; irracional; irracional.",
+            "Racional; racional; racional."
+        ],
+        "correct_option": "Racional; racional; irracional.",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-3b02a267e2",
+        "content": "En una discusión sobre números reales, ¿cuál de las siguientes afirmaciones es falsa?",
+        "difficulty": 850,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "sistemas numéricos",
+        "options": [
+            "$\\pi$ es irracional aunque pueda aproximarse por $3{,}14$.",
+            "Todo número real es racional.",
+            "$\\sqrt{121}$ es racional.",
+            "$0{,}\\overline{3}$ es racional."
+        ],
+        "correct_option": "Todo número real es racional.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-4faac616c2",
+        "content": "Considera los conjuntos $\\mathbb{N}$, $\\mathbb{Z}$, $\\mathbb{Q}$ y $\\mathbb{R}$, y llama $\\mathbb{I}$ al conjunto de irracionales. ¿Qué lista da el conjunto más pequeño al que pertenece cada número, en el orden $\\sqrt{169}$, $-\\dfrac{5}{2}$, $0{,}\\overline{27}$?",
+        "difficulty": 800,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "sistemas numéricos",
+        "options": [
+            "$\\mathbb{N};\\ \\mathbb{Q};\\ \\mathbb{I}$.",
+            "$\\mathbb{N};\\ \\mathbb{N};\\ \\mathbb{N}$.",
+            "$\\mathbb{N};\\ \\mathbb{Q};\\ \\mathbb{Q}$.",
+            "$\\mathbb{I};\\ \\mathbb{Q};\\ \\mathbb{Q}$."
+        ],
+        "correct_option": "$\\mathbb{N};\\ \\mathbb{Q};\\ \\mathbb{Q}$.",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-6b06de6101",
+        "content": "En un diagrama de conjuntos, la región $\\mathbb{Q}$ aparece completamente dentro de $\\mathbb{R}$. ¿Cuál de estas lecturas de ubicación es correcta?",
+        "difficulty": 850,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "sistemas numéricos",
+        "options": [
+            "$\\sqrt{144}$ queda fuera de $\\mathbb{Q}$ porque está escrito con una raíz.",
+            "$0{,}\\overline{81}$ queda fuera de $\\mathbb{Q}$ porque tiene infinitas cifras.",
+            "$\\pi$ está en $\\mathbb{Q}$ porque se aproxima por $3{,}14$.",
+            "Si un número está en $\\mathbb{Q}$, también está en $\\mathbb{R}$."
+        ],
+        "correct_option": "Si un número está en $\\mathbb{Q}$, también está en $\\mathbb{R}$.",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-20130a756a",
+        "content": "Lina afirma que $\\sqrt{225}$ y $0{,}\\overline{18}$ son irracionales: el primero porque tiene una raíz y el segundo porque su escritura no termina. ¿Qué evaluación es correcta?",
+        "difficulty": 1100,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "sistemas numéricos",
+        "options": [
+            "Ambos son racionales, aunque el decimal periódico no es entero.",
+            "Solo el decimal es racional; $\\sqrt{225}$ es irracional.",
+            "Solo la raíz es racional; el decimal periódico es irracional.",
+            "Ambos son naturales, porque todo racional pertenece a $\\mathbb{N}$."
+        ],
+        "correct_option": "Ambos son racionales, aunque el decimal periódico no es entero.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-bfe41fc520",
+        "content": "Para un cálculo, un estudiante escribe $\\pi=\\dfrac{22}{7}$ como igualdad exacta y concluye que $\\pi$ es racional. ¿Qué respuesta corrige su argumento?",
+        "difficulty": 1200,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "sistemas numéricos",
+        "options": [
+            "El error es que $\\dfrac{22}{7}$ es irracional, pues su decimal infinito es periódico.",
+            "$\\dfrac{22}{7}$ es racional y aproxima a $\\pi$, pero no es exactamente $\\pi$; este sigue siendo irracional.",
+            "El argumento es válido: ser aproximadamente $\\dfrac{22}{7}$ hace racional a $\\pi$.",
+            "La conclusión es válida porque todo real pertenece a $\\mathbb{Q}$."
+        ],
+        "correct_option": "$\\dfrac{22}{7}$ es racional y aproxima a $\\pi$, pero no es exactamente $\\pi$; este sigue siendo irracional.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-f01db4828d",
+        "content": "Un cálculo llega a $0<x+4\\leq10$. ¿Qué intervalo contiene exactamente los valores de $x$ que cumplen esa cadena?",
+        "difficulty": 750,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "intervalos",
+        "options": [
+            "$(6,-4]$",
+            "$(0,10]$",
+            "$(-4,6]$",
+            "$[-4,6)$"
+        ],
+        "correct_option": "$(-4,6]$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-eb4d139d69",
+        "content": "En un eje medido en centímetros, un tramo sombreado va de $-200$ cm, con punto lleno, a $500$ cm, con punto abierto. ¿Qué intervalo describe ese tramo al expresar sus coordenadas en metros?",
+        "difficulty": 850,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "intervalos",
+        "options": [
+            "$(-2,5]$",
+            "$[5,-2)$",
+            "$[-200,500)$",
+            "$[-2,5)$"
+        ],
+        "correct_option": "$[-2,5)$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-7e4de1a876",
+        "content": "Dos algoritmos usan el mismo parámetro real $p$. El primero admite valores no menores que $-3$ y el segundo exige valores menores que $8$; para ejecutarlos juntos deben cumplirse ambas reglas. ¿Qué intervalo se debe permitir?",
+        "difficulty": 1050,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "intervalos",
+        "options": [
+            "$[-3,8)$",
+            "$(-3,8]$",
+            "$(-\\infty,\\infty)$",
+            "$[8,-3)$"
+        ],
+        "correct_option": "$[-3,8)$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-43e4e9aeda",
+        "content": "Sean $A=[1,\\infty)$ y $B=(-\\infty,7)$. ¿Cuál es $A\\cap B$?",
+        "difficulty": 950,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "intervalos",
+        "options": [
+            "$[7,1)$",
+            "$[1,7)$",
+            "$(1,7]$",
+            "$(-\\infty,\\infty)$"
+        ],
+        "correct_option": "$[1,7)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-55f15aa7bb",
+        "content": "Una pantalla muestra dos regiones seleccionadas de la recta real: todos los valores $x\\leq-5$ y, por separado, todos los valores $x>2$. ¿Qué escritura representa la selección completa?",
+        "difficulty": 1000,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "intervalos",
+        "options": [
+            "$[-\\infty,-5]\\cup(2,\\infty]$",
+            "$\\varnothing$",
+            "$(-\\infty,-5]\\cup(2,\\infty)$",
+            "$(-\\infty,-5)\\cup[2,\\infty)$"
+        ],
+        "correct_option": "$(-\\infty,-5]\\cup(2,\\infty)$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-0d5ced9c80",
+        "content": "Sofía afirma que los valores comunes a $A=(-6,4]$ y $B=[0,10)$ forman $(-6,10)$. ¿Cuál es la corrección adecuada para $A\\cap B$?",
+        "difficulty": 1250,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "intervalos",
+        "options": [
+            "$(-6,10)$",
+            "$(0,4)$",
+            "$[4,0]$",
+            "$[0,4]$"
+        ],
+        "correct_option": "$[0,4]$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-79c7081baf",
+        "content": "¿Qué intervalo se obtiene al calcular $[-2,\\infty)\\cap(3,\\infty)$?",
+        "difficulty": 1050,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "intervalos",
+        "options": [
+            "$(3,\\infty)$",
+            "$[3,\\infty)$",
+            "$(3,\\infty]$",
+            "$[-2,\\infty)$"
+        ],
+        "correct_option": "$(3,\\infty)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-9c1996f84a",
+        "content": "¿Cuál es el conjunto completo de soluciones reales de $|2x-6|=8$?",
+        "difficulty": 850,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "valor absoluto",
+        "options": [
+            "$\\{-4,4\\}$",
+            "$\\{-1,7\\}$",
+            "$\\{7\\}$",
+            "$\\{1\\}$"
+        ],
+        "correct_option": "$\\{-1,7\\}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-6a1bdb2d86",
+        "content": "Andrés resuelve $|x-4|=6$ escribiendo solo $x-4=6$ y presenta $x=10$ como respuesta completa. ¿Cuál es el conjunto completo que debe obtener?",
+        "difficulty": 1100,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "valor absoluto",
+        "options": [
+            "$\\{2\\}$",
+            "$\\{-6,6\\}$",
+            "$\\{-2,10\\}$",
+            "$\\{10\\}$"
+        ],
+        "correct_option": "$\\{-2,10\\}$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-e1d8338172",
+        "content": "Una ficha describe dos conjuntos de puntos de la recta: $A$, los que están a distancia $3$ del punto $1$; y $B$, los que estarían a distancia $-4$ del punto $-2$. ¿Qué fila identifica correctamente ambos conjuntos?",
+        "difficulty": 1000,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "valor absoluto",
+        "options": [
+            "$A=\\{4\\}$; $B=\\varnothing$.",
+            "$A=\\{-2,4\\}$; $B=\\{-6,2\\}$.",
+            "$A=\\{2\\}$; $B=\\varnothing$.",
+            "$A=\\{-2,4\\}$; $B=\\varnothing$."
+        ],
+        "correct_option": "$A=\\{-2,4\\}$; $B=\\varnothing$.",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-f7b5a10df5",
+        "content": "Una vitrina debe mantenerse a una temperatura $T$ cuya diferencia respecto a $18\\,^\\circ\\mathrm{C}$ sea de, como máximo, $4\\,^\\circ\\mathrm{C}$. ¿Qué intervalo de temperaturas cumple la especificación?",
+        "difficulty": 1050,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "valor absoluto",
+        "options": [
+            "$[14,22]$",
+            "$(-\\infty,14]\\cup[22,\\infty)$",
+            "$(-\\infty,-14]$",
+            "$[-4,4]$"
+        ],
+        "correct_option": "$[14,22]$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-f410111621",
+        "content": "Un laboratorio acepta discos cuyo diámetro difiera de $200$ mm en, como máximo, $3$ mm. Si el diámetro $d$ se reporta en centímetros, ¿qué intervalo de valores se acepta?",
+        "difficulty": 1300,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "valor absoluto",
+        "options": [
+            "$[197,203]$",
+            "$[19{,}7,20{,}3]$",
+            "$(-\\infty,19{,}7]\\cup[20{,}3,\\infty)$",
+            "$(-\\infty,-19{,}7]$"
+        ],
+        "correct_option": "$[19{,}7,20{,}3]$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-39fe9e0aa8",
+        "content": "Ana dice que tanto $|x-2|<3$ como $|x-2|>5$ se resuelven dejando $x$ entre dos extremos. ¿Qué par de conjuntos solución permite evaluar correctamente esa afirmación, en el orden dado?",
+        "difficulty": 1350,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "valor absoluto",
+        "options": [
+            "$(-1,5)$; $(-3,7)$.",
+            "$(-\\infty,1)$; $(3,\\infty)$.",
+            "$(-1,5)$; $(-\\infty,-3)\\cup(7,\\infty)$.",
+            "$(-\\infty,-1)\\cup(5,\\infty)$; $(-\\infty,-3)\\cup(7,\\infty)$."
+        ],
+        "correct_option": "$(-1,5)$; $(-\\infty,-3)\\cup(7,\\infty)$.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-2e7ed7872a",
+        "content": "Para resolver $|3x-12|=9$ se puede sacar factor común $3$ dentro del valor absoluto. ¿Cuál es el conjunto final de soluciones reales?",
+        "difficulty": 1150,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "valor absoluto",
+        "options": [
+            "$\\{7\\}$",
+            "$\\{-1\\}$",
+            "$\\{-3,3\\}$",
+            "$\\{1,7\\}$"
+        ],
+        "correct_option": "$\\{1,7\\}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-3fb9da5559",
+        "content": "Se resuelven por separado $E_1:|x-6|=2$ y $E_2:|2x+2|=-6$. ¿Cuál es el par de conjuntos solución, en ese orden?",
+        "difficulty": 1250,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "valor absoluto",
+        "options": [
+            "$\\{4,8\\}$; $\\varnothing$.",
+            "$\\{8\\}$; $\\varnothing$.",
+            "$\\{4,8\\}$; $\\{-4,2\\}$.",
+            "$\\{-4\\}$; $\\varnothing$."
+        ],
+        "correct_option": "$\\{4,8\\}$; $\\varnothing$.",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-9af4ce3fd8",
+        "content": "¿Qué conjunto de números reales cumple simultáneamente $-2x<6$ y $x-5>2$?",
+        "difficulty": 850,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "inecuaciones",
+        "options": [
+            "$(-3,\\infty)$",
+            "$(7,\\infty)$",
+            "$\\varnothing$",
+            "$(-3,7)$"
+        ],
+        "correct_option": "$(7,\\infty)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-83ffce1fde",
+        "content": "Una tabla de admisión tiene dos filas: regla A, $x-3\\leq8$; regla B, $-2x<-10$. Solo se admiten los valores que pasan las dos filas. ¿Qué intervalo describe los admitidos?",
+        "difficulty": 1000,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "inecuaciones",
+        "options": [
+            "$[11,\\infty)$",
+            "$(-\\infty,11]$",
+            "$(5,11]$",
+            "$(-\\infty,5)$"
+        ],
+        "correct_option": "$(5,11]$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-841e39871e",
+        "content": "Una reserva de $80\\,000$ pesos paga un servicio a $5\\,000$ pesos por hora y debe conservar al menos $20\\,000$ pesos al finalizar. Para la duración real $h\\geq0$, se exige además que el exceso respecto a $4$ horas sea positivo. ¿Qué intervalo de duraciones cumple ambas condiciones?",
+        "difficulty": 1100,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "inecuaciones",
+        "options": [
+            "$[12,\\infty)$",
+            "$[0,4)$",
+            "$[0,12]$",
+            "$(4,12]$"
+        ],
+        "correct_option": "$(4,12]$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-ba8cfb75c1",
+        "content": "¿Cuál es el conjunto solución del sistema $x^2<25$ y $x-4<0$?",
+        "difficulty": 1200,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "inecuaciones",
+        "options": [
+            "$(-5,4)$",
+            "$(-\\infty,4)$",
+            "$(4,5)$",
+            "$(-5,5)$"
+        ],
+        "correct_option": "$(-5,4)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-732f978aa3",
+        "content": "Mateo sostiene que $x^2\\geq16$ y $x-7\\leq0$ solo se cumplen para $4\\leq x\\leq7$, porque al sacar raíz basta tomar la positiva. ¿Cuál es el conjunto completo que muestra lo que olvidó?",
+        "difficulty": 1400,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "inecuaciones",
+        "options": [
+            "$(-\\infty,7]$",
+            "$(-\\infty,-4]\\cup[4,7]$",
+            "$[4,7]$",
+            "$[7,\\infty)$"
+        ],
+        "correct_option": "$(-\\infty,-4]\\cup[4,7]$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-c8684095b1",
+        "content": "Nicolás divide $-2x^2>-18$ entre $-2$ sin cambiar el signo y termina con $x<-3$ o $x>3$. ¿Qué conjunto es realmente la solución de la desigualdad original?",
+        "difficulty": 1250,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "inecuaciones",
+        "options": [
+            "$(-\\infty,3)$",
+            "$\\{-3,3\\}$",
+            "$(-3,3)$",
+            "$(-\\infty,-3)\\cup(3,\\infty)$"
+        ],
+        "correct_option": "$(-3,3)$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-77d83b418b",
+        "content": "La tabla de signos de $\\dfrac{x+1}{x-3}$ marca signo positivo a la izquierda de $-1$ y a la derecha de $3$, y negativo entre ellos. ¿Qué conjunto resuelve $\\dfrac{x+1}{x-3}\\geq0$, atendiendo también a los puntos frontera?",
+        "difficulty": 1350,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "inecuaciones",
+        "options": [
+            "$[-1,3)\\cup(3,\\infty)$",
+            "$(-\\infty,-1]\\cup[3,\\infty)$",
+            "$\\{-1,3\\}$",
+            "$(-\\infty,-1]\\cup(3,\\infty)$"
+        ],
+        "correct_option": "$(-\\infty,-1]\\cup(3,\\infty)$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-814d72e4e2",
+        "content": "¿Cuál es el conjunto solución real de $\\dfrac{x-2}{x+4}<0$?",
+        "difficulty": 1500,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "inecuaciones",
+        "options": [
+            "$(-4,2)$",
+            "$(-\\infty,-4)\\cup(-4,2)$",
+            "$[-4,2)$",
+            "$\\{-4,2\\}$"
+        ],
+        "correct_option": "$(-4,2)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-1ca3101cac",
+        "content": "Un indicador se calcula tomando el doble de un parámetro real $x$, restándole $6$ y dividiendo el resultado entre $x-5$. Un protocolo admite únicamente indicadores no positivos. ¿Qué valores de $x$ se deben permitir?",
+        "difficulty": 1550,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "inecuaciones",
+        "options": [
+            "$\\{3,5\\}$",
+            "$[3,5)$",
+            "$(-\\infty,3]$",
+            "$[3,5]$"
+        ],
+        "correct_option": "$[3,5)$",
+        "tags": [
+            "Modelación"
+        ]
     }
 ]
