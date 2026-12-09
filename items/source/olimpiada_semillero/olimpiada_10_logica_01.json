@@ -1,0 +1,319 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "Una sola de cuatro personas ganó una carrera. Ana dice: «Ganó Beto». Beto dice: «Ganó Diego». Celia dice: «Yo no gané». Diego dice: «La afirmación de Beto es falsa». Exactamente una de las cuatro afirmaciones es verdadera. ¿Quién ganó?",
+      "options": [
+        "$\\text{Celia}$",
+        "$\\text{Ana}$",
+        "$\\text{Beto}$",
+        "$\\text{Diego}$"
+      ],
+      "correct_option": "$\\text{Celia}$",
+      "difficulty": 1250,
+      "distractores": {
+        "$\\text{Ana}$": "Comprueba que Ana no afirma haber ganado pero no cuenta las dos verdades que quedarían.",
+        "$\\text{Beto}$": "Elige a la persona nombrada por Ana sin revisar que entonces habría tres afirmaciones verdaderas.",
+        "$\\text{Diego}$": "Toma como cierta la afirmación de Beto pero no advierte que Celia también diría la verdad."
+      },
+      "solucion": "Las afirmaciones de Beto y Diego son negaciones una de otra, de modo que exactamente una de ellas ya es verdadera. Para que solo haya una verdad total, las afirmaciones de Ana y Celia deben ser falsas. La de Celia falsa significa que ella ganó. En ese caso solo Diego dice la verdad, por lo que la condición se cumple.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "Dos personas A y B pertenecen cada una a uno de dos tipos: veraz, que siempre dice la verdad, o mentirosa, que siempre miente. A dice: «B es mentirosa». B dice: «A y yo somos del mismo tipo». ¿Cuáles son sus tipos?",
+      "options": [
+        "$\\text{A mentirosa; B mentirosa}$",
+        "$\\text{A veraz; B mentirosa}$",
+        "$\\text{A veraz; B veraz}$",
+        "$\\text{A mentirosa; B veraz}$"
+      ],
+      "correct_option": "$\\text{A veraz; B mentirosa}$",
+      "difficulty": 1200,
+      "distractores": {
+        "$\\text{A veraz; B veraz}$": "Acepta a ambas como veraces aunque la afirmación de A sería falsa.",
+        "$\\text{A mentirosa; B veraz}$": "Hace falsa la afirmación de A pero no comprueba que B también afirmaría algo falso.",
+        "$\\text{A mentirosa; B mentirosa}$": "Acepta a ambas como mentirosas aunque las dos afirmaciones serían verdaderas."
+      },
+      "solucion": "Si A fuera mentirosa, su afirmación sería falsa y B tendría que ser veraz. Pero B diría que son del mismo tipo, que sería falso: contradicción. Por tanto A es veraz y B mentirosa. Entonces la frase de B es efectivamente falsa porque sus tipos son distintos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "Cada tarjeta tiene una letra en una cara y un número entero en la otra. Cuatro tarjetas muestran, respectivamente, A, D, 4 y 7. Se quiere comprobar la regla «si una tarjeta tiene vocal, su número es par». ¿Qué conjunto mínimo de tarjetas se debe voltear para detectar cualquier posible incumplimiento entre estas cuatro?",
+      "options": [
+        "$\\{A\\}$",
+        "$\\{A,D,4,7\\}$",
+        "$\\{A,7\\}$",
+        "$\\{A,4\\}$"
+      ],
+      "correct_option": "$\\{A,7\\}$",
+      "difficulty": 1400,
+      "distractores": {
+        "$\\{A,4\\}$": "Busca confirmar la regla con un número par y no examina el posible contraejemplo impar.",
+        "$\\{A\\}$": "Revisa la vocal visible pero no el número impar que podría esconder otra vocal.",
+        "$\\{A,D,4,7\\}$": "Examina también tarjetas que no pueden aportar un contraejemplo y pierde la condición de mínimo."
+      },
+      "solucion": "Hay que mirar detrás de A: un número impar la refutaría. También detrás de 7: una vocal la refutaría. D no es vocal y por eso no activa la condición; detrás de 4 puede haber vocal o consonante sin incumplirla. Las dos tarjetas A y 7 son necesarias, y juntas bastan.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "Las proposiciones $P,Q,R$ tienen exactamente dos valores verdaderos. Además son verdaderas las implicaciones $P\\Rightarrow Q$ y $Q\\Rightarrow R$. ¿Cuántas asignaciones de verdad cumplen todas las condiciones?",
+      "options": [
+        "$2$",
+        "$3$",
+        "$0$",
+        "$1$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1350,
+      "distractores": {
+        "$2$": "Controla solo una de las dos implicaciones y deja pasar otra asignación.",
+        "$3$": "Cuenta las tres elecciones de dos verdades sin aplicar las implicaciones.",
+        "$0$": "Considera falsa una implicación cuando su antecedente es falso."
+      },
+      "solucion": "Si P fuera verdadera, la primera implicación haría verdadera Q y la segunda haría verdadera R, dando tres verdades. Por tanto P es falsa. Para tener exactamente dos verdades, Q y R deben ser verdaderas. La asignación $(F,V,V)$ cumple ambas implicaciones y es la única.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "Un tablero de 25 casillas comienza totalmente blanco. En cada jugada se eligen dos casillas distintas, cualesquiera, y se invierte el color de ambas. ¿Cuál es el mayor número de casillas negras que puede haber después de exactamente 13 jugadas?",
+      "options": [
+        "$24$",
+        "$25$",
+        "$26$",
+        "$22$"
+      ],
+      "correct_option": "$24$",
+      "difficulty": 1400,
+      "distractores": {
+        "$25$": "Llena todo el tablero sin advertir que el número de casillas negras permanece par.",
+        "$26$": "Suma dos casillas nuevas por jugada sin respetar que el tablero solo tiene 25.",
+        "$22$": "Tras pintar 24 casillas obliga a que la última jugada elija dos negras en lugar de una de cada color."
+      },
+      "solucion": "Cada jugada cambia la cantidad de negras en $2$, $0$ o $-2$, así que esa cantidad siempre es par. Como solo hay 25 casillas, no puede superar 24. Para alcanzarlo, en las primeras doce jugadas se eligen doce parejas disjuntas y quedan 24 negras. La decimotercera jugada invierte la única blanca y una negra; siguen quedando 24 negras.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "En una pizarra están escritos los números $1,2,\\ldots,10$. Cada jugada borra dos números $a,b$ y escribe en su lugar $a+b+1$. Se continúa hasta dejar un solo número. ¿Cuál será ese número?",
+      "options": [
+        "$46$",
+        "$64$",
+        "$55$",
+        "$65$"
+      ],
+      "correct_option": "$64$",
+      "difficulty": 1150,
+      "distractores": {
+        "$55$": "Conserva la suma inicial e ignora la unidad que se añade en cada operación.",
+        "$65$": "Cuenta diez operaciones cuando pasar de diez números a uno requiere nueve.",
+        "$46$": "Resta las nueve unidades adicionales en vez de sumarlas."
+      },
+      "solucion": "La suma inicial es $55$. Cada jugada reduce en uno la cantidad de números y aumenta en uno su suma. Para pasar de diez números a uno se hacen exactamente nueve jugadas, sin importar qué pares se elijan. El único número final es $55+9=64$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "Tres montones ordenados de piedras empiezan con $(6,10,14)$. En cada jugada se retiran dos piedras de uno de los montones y se añade una a cada uno de los otros dos, sin permitir cantidades negativas. ¿Cuál de los siguientes estados se puede alcanzar?",
+      "options": [
+        "$(8,11,11)$",
+        "$(9,9,12)$",
+        "$(8,9,13)$",
+        "$(10,10,10)$"
+      ],
+      "correct_option": "$(8,9,13)$",
+      "difficulty": 1500,
+      "distractores": {
+        "$(10,10,10)$": "Conserva la suma pero no revisa los residuos de las diferencias entre montones.",
+        "$(8,11,11)$": "Comprueba solo el total 30 y permite que se igualen residuos inicialmente distintos.",
+        "$(9,9,12)$": "Cree que basta con mantener el total y la divisibilidad de las cantidades por 3."
+      },
+      "solucion": "En cada jugada los tres montones cambian en cantidades congruentes con $1$ módulo $3$, pues $-2\\equiv1$. Por ello las diferencias entre montones conservan sus residuos. Inicialmente los tres residuos son distintos, y deben seguir siéndolo; las otras tres opciones tienen residuos iguales. El estado $(8,9,13)$ sí se obtiene: primero se retiran dos del tercer montón, dando $(7,11,12)$, y luego dos del segundo, dando $(8,9,13)$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "Se comienza con el entero $1$ y la única operación permitida es reemplazar el número actual $n$ por $3n+2$. ¿Cuál de estos números se puede alcanzar tras una cantidad finita de operaciones?",
+      "options": [
+        "$81$",
+        "$159$",
+        "$35$",
+        "$53$"
+      ],
+      "correct_option": "$53$",
+      "difficulty": 1400,
+      "distractores": {
+        "$81$": "Usa una potencia de 3 como resultado y olvida el factor inicial y el desplazamiento.",
+        "$159$": "Parte del 53 alcanzable pero multiplica por 3 sin añadir las dos unidades exigidas.",
+        "$35$": "Parte del 17 alcanzable pero aplica dos n más 1 en lugar de tres n más 2."
+      },
+      "solucion": "Si se suma uno al número, la operación se transforma en $n+1\\mapsto3(n+1)$. Después de $k$ operaciones debe cumplirse $n+1=2\\cdot3^k$. El número 53 cumple $54=2\\cdot27$ y aparece en la cadena $1,5,17,53$. Para 81, 159 y 35, los cocientes $(n+1)/2$ son 41, 80 y 18, ninguno potencia de 3.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "A un tablero rectangular de seis filas y ocho columnas se le quitan las casillas $(1,1)$ y $(6,8)$, esquinas opuestas. Una ficha de dominó cubre dos casillas adyacentes por un lado. ¿Cuál es el menor número de casillas adicionales que se pueden quitar para que lo restante se pueda cubrir con dominós, sin huecos ni superposiciones?",
+      "options": [
+        "$2$",
+        "$0$",
+        "$1$",
+        "$6$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1550,
+      "distractores": {
+        "$0$": "Usa solo que quedan 46 casillas y no comprueba el balance de colores.",
+        "$1$": "Intenta reparar una esquina con una sola casilla y deja un número impar de casillas.",
+        "$6$": "Borra bloques de dos por dos en ambas esquinas en vez de quitar solo una vecina de cada esquina."
+      },
+      "solucion": "Coloreando como ajedrez, las dos esquinas retiradas tienen el mismo color. Quedan dos casillas más de un color que del otro, y cada dominó cubre una de cada color. Hace falta quitar al menos dos casillas adicionales del color sobrante. Basta quitar $(1,2)$ y $(6,7)$: las filas primera y última quedan con seis casillas consecutivas cada una y las cuatro filas centrales conservan ocho. Todas se cubren horizontalmente. El mínimo es 2.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "Nueve jugadores disputan todos contra todos una sola vez, sin empates. Para cada resultado posible del torneo se toma la menor cantidad de victorias entre los nueve jugadores. ¿Cuál es el mayor valor que puede tener esa cantidad mínima?",
+      "options": [
+        "$3$",
+        "$4$",
+        "$5$",
+        "$8$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1500,
+      "distractores": {
+        "$5$": "Exige al menos cinco victorias por jugador y supera las 36 victorias totales disponibles.",
+        "$8$": "Entrega el máximo individual de victorias en lugar de maximizar la cantidad mínima.",
+        "$3$": "Resta una victoria al promedio 4 porque cree imposible que todos alcancen el mismo promedio."
+      },
+      "solucion": "Hay $\\binom92=36$ partidos y cada uno aporta una victoria, así que el promedio es 4 y el mínimo no puede superar 4. Se alcanza: numeramos los jugadores de 0 a 8 y hacemos que cada uno gane a los cuatro siguientes en orden circular. Para cada pareja exactamente una de las dos direcciones tiene distancia de 1 a 4, por lo que cada partido tiene un ganador y todos ganan cuatro. La respuesta es 4.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "La suma de tres enteros positivos consecutivos es un cuadrado perfecto. Si el entero central es mayor que $10$, ¿cuál es el menor valor que puede tener?",
+      "options": [
+        "$18$",
+        "$27$",
+        "$12$",
+        "$3$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 1250,
+      "distractores": {
+        "$3$": "Da un bloque válido pero incumple que el entero central supere 10.",
+        "$18$": "Toma un múltiplo de 3 sin comprobar que el triple sea un cuadrado.",
+        "$27$": "Encuentra el cuadrado 81 y omite el bloque anterior cuya suma es 36."
+      },
+      "solucion": "Si el central es $m$, la suma es $3m$. Si $3m=k^2$, entonces $3$ divide a $k$, de modo que $k=3t$ y $m=3t^2$. El menor valor mayor que 10 se obtiene con $t=2$: $m=12$. En efecto $11+12+13=36$. Para $t=1$, el central sería 3, y los siguientes valores crecen.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "Los enteros $1,2,3,4,5,6,7$ se colocan una sola vez cada uno en un círculo. Se consideran las siete parejas de vecinos, incluida la que cierra el círculo. ¿Cuál es la mayor cantidad de esas parejas cuya suma puede ser impar?",
+      "options": [
+        "$7$",
+        "$4$",
+        "$3$",
+        "$6$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1300,
+      "distractores": {
+        "$7$": "Alterna paridades alrededor de un círculo impar y no comprueba el cierre.",
+        "$4$": "Cuenta los números impares en vez de las parejas con suma impar.",
+        "$3$": "Cuenta los números pares en vez de las parejas con suma impar."
+      },
+      "solucion": "Una suma vecina es impar exactamente cuando cambia la paridad. Al recorrer un círculo, la cantidad de cambios debe ser par para volver a la paridad inicial; por eso no pueden ser siete y el máximo es a lo sumo seis. Se alcanza con el orden $1,2,3,4,5,6,7$: las primeras seis parejas suman impar y solo la pareja final $7,1$ suma par.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "orden y posición",
+      "content": "Cinco corredores A, B, C, D y E terminan sin empates. A llega antes que C, C antes que E y B antes que D. ¿Cuál es la posición más tardía que puede ocupar C, contando del primero al quinto?",
+      "options": [
+        "$4$",
+        "$5$",
+        "$3$",
+        "$2$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1150,
+      "distractores": {
+        "$5$": "Olvida que E tiene que llegar después de C.",
+        "$3$": "Supone que C debe ser central entre los cinco por estar entre A y E.",
+        "$2$": "Entrega la posición más temprana posible y no la más tardía."
+      },
+      "solucion": "C no puede ser quinto, porque E debe llegar después. Sí puede ser cuarto: el orden B, D, A, C, E cumple todas las condiciones. Por tanto la posición más tardía es la cuarta. Las restricciones no obligan a que A, C y E sean consecutivos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "orden y posición",
+      "content": "Seis libros distintos A, B, C, D, E y F se ponen en fila. A debe quedar antes que B y B antes que C; D y E deben ser vecinos, en cualquier orden; F no puede quedar en ninguno de los extremos. ¿Cuántas filas cumplen todo?",
+      "options": [
+        "$144$",
+        "$24$",
+        "$40$",
+        "$12$"
+      ],
+      "correct_option": "$24$",
+      "difficulty": 1450,
+      "distractores": {
+        "$40$": "Cuenta los órdenes con D y E juntos sin retirar los que tienen F en un extremo.",
+        "$12$": "Impone que D esté antes que E aunque ambos órdenes internos están permitidos.",
+        "$144$": "Permite los seis órdenes de A, B y C en lugar del único orden creciente."
+      },
+      "solucion": "Unimos D y E en un bloque que puede orientarse de dos maneras. Entre las cinco entidades A, B, C, bloque y F, el orden relativo de A, B, C queda fijado, así que hay $2\\cdot5!/3!=40$ filas. Con F en un extremo específico quedan $2\\cdot4!/3!=8$. Los dos extremos son casos disjuntos y se excluyen ambos: $40-8-8=24$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "orden y posición",
+      "content": "Siete personas distintas A, B, C, D, E, F y G forman una fila. A es vecina de B y C también es vecina de B; D y E son vecinos, y F está antes que G. ¿Cuántas filas son posibles?",
+      "options": [
+        "$24$",
+        "$144$",
+        "$48$",
+        "$96$"
+      ],
+      "correct_option": "$48$",
+      "difficulty": 1400,
+      "distractores": {
+        "$96$": "Omite la condición de que F esté antes que G.",
+        "$24$": "Permite solo el bloque ABC y omite la orientación CBA.",
+        "$144$": "Permite las seis permutaciones de A, B y C aunque B debe estar en medio del bloque."
+      },
+      "solucion": "Como B debe tener por vecinos a A y C, los tres forman un bloque ABC o CBA. D y E forman otro bloque con dos orientaciones. Quedan cuatro entidades: esos dos bloques, F y G. De sus $4!$ órdenes, exactamente la mitad tienen F antes que G. El total es $2\\cdot2\\cdot4!/2=48$.",
+      "fuente": "propia"
+    }
+  ]
+}

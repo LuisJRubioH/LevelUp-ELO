@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-09",
+  "branch": "codex/008-constructor-delivery-2",
+  "base_commit": "142c1d9178dda51a84a127a05665b773ccfb202b",
+  "scope": "Complete the grade 10 source quota of encargo 04; publication and acceptance belong to the planner.",
+  "grade_10_total": 115,
+  "new_in_this_delivery": 90,
+  "previous_number_theory_batch": 25,
+  "grade_11_remaining": 115,
+  "full_assignment_state": "Partial; grade 11 is still open",
+  "coverage": [
+    {
+      "file": "items/source/olimpiada_semillero/olimpiada_10_algebra_funciones_01.json",
+      "topic": "Álgebra y funciones",
+      "count": 25,
+      "difficulty_at_least_1400": 12,
+      "subtopics": {
+        "ecuaciones y sistemas": 5,
+        "desigualdades": 5,
+        "funciones y gráficas": 5,
+        "sucesiones y patrones": 5,
+        "expresiones y factorización": 5
+      },
+      "sha256": "4b3d0f5c3fb9dfa7d0ebb14917e0908bcced9098ba69014b8609473519232e07"
+    },
+    {
+      "file": "items/source/olimpiada_semillero/olimpiada_10_conteo_probabilidad_01.json",
+      "topic": "Conteo y probabilidad",
+      "count": 25,
+      "difficulty_at_least_1400": 11,
+      "subtopics": {
+        "principio de la suma y del producto": 5,
+        "permutaciones y combinaciones": 5,
+        "complemento y conteo por casos": 5,
+        "principio del palomar": 5,
+        "probabilidad clásica": 5
+      },
+      "sha256": "afc21d15647f1b37f1ba48bcf111c167e6df0bce0a3637ef6d1853f8b856d624"
+    },
+    {
+      "file": "items/source/olimpiada_semillero/olimpiada_10_geometria_01.json",
+      "topic": "Geometría",
+      "count": 25,
+      "difficulty_at_least_1400": 18,
+      "subtopics": {
+        "áreas y perímetros": 5,
+        "semejanza y Tales": 5,
+        "ángulos en la circunferencia": 5,
+        "trigonometría aplicada": 5,
+        "geometría analítica y cónicas": 5
+      },
+      "sha256": "015b645e69ceccb23a3d9df411472875eedd16d4e0aaab1b2a1913bc19e2b8a0"
+    },
+    {
+      "file": "items/source/olimpiada_semillero/olimpiada_10_logica_01.json",
+      "topic": "Lógica y razonamiento",
+      "count": 15,
+      "difficulty_at_least_1400": 8,
+      "subtopics": {
+        "proposiciones y verdad": 4,
+        "invariantes": 4,
+        "casos y paridad": 4,
+        "orden y posición": 3
+      },
+      "sha256": "fe2dc4c96242dfbc733b02aec29d63982ada3a00134c0a4467668be42a37dee1"
+    },
+    {
+      "file": "items/source/olimpiada_semillero/olimpiada_10_teoria_numeros_01.json",
+      "topic": "Teoría de números",
+      "count": 25,
+      "difficulty_at_least_1400": 15,
+      "subtopics": {
+        "divisibilidad y criterios": 4,
+        "residuos y congruencias": 5,
+        "primos y factorización": 4,
+        "MCD y MCM": 4,
+        "cifras y sistemas de numeración": 4,
+        "ecuaciones en enteros": 4
+      },
+      "sha256": "bc0d7251eefb09043067fe51b1c46398b08d451b68e113857e596a60cd3b4804"
+    }
+  ],
+  "original_checker_result": "OK (parcial: con --final se exigen las metas): 115 preguntas",
+  "checker_sha256": "29c7ac378d4ab2990cd88615213c525fbb61691b376ad717ffea5b1e0fae1b2d",
+  "mathematical_review": {
+    "counting": "All 25 keys verified by independent finite enumeration or extremal constructions; all 75 wrong options excluded. Proofs and error explanations reviewed.",
+    "geometry": "All 25 keys verified with independent coordinates, polynomial systems, area calculations or exact optimization certificates; all 75 wrong options excluded.",
+    "algebra": "All 25 keys verified with independent symbolic systems, exact roots, bounds, functional constraints and rational recurrence calculations; all 75 wrong options excluded.",
+    "logic": "All 15 keys verified through truth assignments, graph/board constructions, finite state reachability and exhaustive ordering counts. Wrong alternatives reviewed.",
+    "latex": "All grade 10 source expressions parsed with strict KaTeX; per-file counts recorded separately below."
+  },
+  "verification": {
+    "bank_validation": "PASS; published banks unchanged",
+    "epa8_generator_check": "PASS",
+    "olympiad_generator_check": "PASS",
+    "saber11_generator_check": "PASS",
+    "black": "PASS; 443 files unchanged",
+    "flake8": "PASS; E9,F63,F7,F82",
+    "pytest_command": "ADMIN_PASSWORD=testadmin123 PYTHONUTF8=1 python -m pytest tests/ --ignore=tests/e2e -q",
+    "pytest": {
+      "passed": 2748,
+      "skipped": 685,
+      "failed": 1,
+      "duration_seconds": 1279.62,
+      "failure": "tests/integration/test_spec006_lt_load_rehearsal.py::test_spec006_lt_the_local_mode_runs_on_its_own_server",
+      "details": "All 3 students submitted; health p95 2.581 s exceeds the 1.0 s threshold. The same failure was documented and reproduced in delivery 02. No application, test or load-script changes were made."
+    },
+    "limitations": "The full application suite is not green; source-content acceptance checks pass. Encargo 04 --final remains pending grade 11."
+  },
+  "untouched": [
+    "Implementacion/encargos/",
+    "items/bank/",
+    "items/id_manifest.json",
+    "src/",
+    "api/",
+    "frontend/",
+    "scripts/",
+    "tests/"
+  ],
+  "strict_katex_expression_counts": {
+    "olimpiada_10_algebra_funciones_01.json": 310,
+    "olimpiada_10_conteo_probabilidad_01.json": 238,
+    "olimpiada_10_geometria_01.json": 436,
+    "olimpiada_10_logica_01.json": 113,
+    "olimpiada_10_teoria_numeros_01.json": 401
+  }
+}
