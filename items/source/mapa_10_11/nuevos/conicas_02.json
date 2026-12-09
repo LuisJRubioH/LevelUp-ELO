@@ -160,8 +160,7 @@
     "$F_{1,2}=\\left(-2,1\\pm 2 \\sqrt{5}\\right)$.": "intercambia_semiejes_elipse"
    },
    "solucion": "En una elipse se resta: $c^2=36-16=20$, así que $c=2\\sqrt{5}$. Con centro $(-2,1)$ y eje mayor horizontal, los focos son $(-2\\pm2\\sqrt{5},1)$.",
-   "fuente": "propia",
-   "duda": "Observación del ejemplo del encargo: la opción 6 no resulta de tomar 36 y 16 como semiejes; ese error produce c=√(36²−16²)=4√65. En esta pregunta se usa ese resultado para la etiqueta semieje_es_el_denominador_elipse."
+   "fuente": "propia"
   },
   {
    "grade": 10,

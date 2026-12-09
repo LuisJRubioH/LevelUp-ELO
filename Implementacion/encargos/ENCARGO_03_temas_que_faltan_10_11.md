@@ -37,14 +37,14 @@ lleva las preguntas al banco con su generador (ids, validación, manifiesto).
       "topic": "Geometría analítica y cónicas",
       "subtopic": "elipse",
       "content": "Una pista de patinaje tiene forma de elipse: $\\dfrac{x^2}{36}+\\dfrac{y^2}{16}=1$ (en metros). ¿A qué distancia del centro están sus focos?",
-      "options": ["$2\\sqrt{5}$ m", "$2\\sqrt{13}$ m", "$20$ m", "$6$ m"],
+      "options": ["$2\\sqrt{5}$ m", "$2\\sqrt{13}$ m", "$20$ m", "$4\\sqrt{65}$ m"],
       "correct_option": "$2\\sqrt{5}$ m",
       "difficulty": 1150,
       "demanda": "modelacion",
       "distractores": {
         "$2\\sqrt{13}$ m": "focos_con_suma_elipse",
         "$20$ m": "habito_se_detiene_en_un_paso_intermedio",
-        "$6$ m": "semieje_es_el_denominador_elipse"
+        "$4\\sqrt{65}$ m": "semieje_es_el_denominador_elipse"
       },
       "solucion": "a² = 36 y b² = 16; en la elipse c² = a² − b² = 20, luego c = √20 = 2√5.",
       "fuente": "propia"

@@ -71,6 +71,7 @@ python scripts/build_epa8_bank.py --check   # if items/ changed (spec 008 FR-012
 python scripts/build_olympiad_bank.py --check   # if items/ changed (spec 008 FR-039)
 python scripts/build_saber11_bank.py --check    # if items/ changed (spec 008 FR-064)
 python scripts/build_precalculo_bank.py --check  # if items/ changed (spec 008 FR-072)
+python scripts/build_trigonometria_bank.py --check  # if items/ changed (spec 008 FR-076)
 cd frontend && pnpm run build            # if frontend/ changed
 python scripts/check_traceability.py     # if specs/ or a test it cites changed (--run: also runs them)
 black --check --line-length=100 src/ tests/ scripts/
@@ -87,6 +88,7 @@ python scripts/build_epa8_bank.py --check
 python scripts/build_olympiad_bank.py --check
 python scripts/build_saber11_bank.py --check
 python scripts/build_precalculo_bank.py --check
+python scripts/build_trigonometria_bank.py --check
 Push-Location frontend; pnpm run build; Pop-Location
 ```
 
@@ -833,8 +835,13 @@ and subtopic lists of `src/domain/bank/mapa_10_11.py`; the validator fails on an
 `src/domain/bank/precalculo.py`), then the grade-11 questions of `items/source/mapa_10_11/nuevos/`
 (format: `Implementacion/encargos/ENCARGO_03_temas_que_faltan_10_11.md`), id `PC11-<hash of topic,
 statement, options>`, demand as a tag, images as WebP under `items/assets/precalculo/`; a question
-carrying `duda` waits outside the bank. `calculo_diferencial` stays a Universidad course. After
-regenerating, `python scripts/update_id_manifest.py`.
+carrying `duda` waits outside the bank. `calculo_diferencial` stays a Universidad course.
+«Trigonometría y Geometría Analítica» is likewise `scripts/build_trigonometria_bank.py`'s output
+(spec 008 TG): its older items, verbatim, from `items/source/mapa_10_11/trigonometria_base.json` —
+**correct an old item there, not in the bank** — then the grade-10 questions of `nuevos/`, id
+`TG10-<hash>`, images under `items/assets/trigonometria/`. After regenerating either course: for
+the 10.° one `python scripts/build_olympiad_bank.py` (Olimpiada 10.° and 11.° copy it), then
+`python scripts/update_id_manifest.py`.
 
 **An item's life** (spec 008 L):
 

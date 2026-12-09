@@ -51,6 +51,10 @@ jobs:
       - name: Banco de Precálculo y cálculo igual a su generador
         run: python scripts/build_precalculo_bank.py --check
 
+      # Spec 008 FR-076 (delivery TG): the 10.° course's bank is its generator's output.
+      - name: Banco de Trigonometría y Geometría Analítica igual a su generador
+        run: python scripts/build_trigonometria_bank.py --check
+
       # Spec 008 FR-011 (D4, O-V5): the id manifest only grows. Skipped when the base has no
       # manifest (the pull request that introduces it).
       - name: Manifiesto de ids solo crece
@@ -69,7 +73,7 @@ jobs:
         run: pip install "pytest>=9.0,<10.0"
 
       - name: Pruebas de contenido del banco
-        run: python -m pytest tests/unit/infrastructure/test_bank_content.py tests/unit/domain/test_spec008_rg_regroup.py tests/unit/scripts/test_spec008_pc_bank.py tests/unit/scripts/test_validate_bank.py tests/unit/scripts/test_build_epa8_bank.py tests/unit/scripts/test_build_olympiad_bank.py tests/unit/scripts/test_id_manifest.py tests/unit/domain/test_spec008_v_bank_rules.py tests/unit/domain/test_spec008_c_catalogue.py tests/unit/domain/test_spec008_o_olympiad.py -q
+        run: python -m pytest tests/unit/infrastructure/test_bank_content.py tests/unit/domain/test_spec008_rg_regroup.py tests/unit/scripts/test_spec008_pc_bank.py tests/unit/scripts/test_spec008_tg_bank.py tests/unit/scripts/test_validate_bank.py tests/unit/scripts/test_build_epa8_bank.py tests/unit/scripts/test_build_olympiad_bank.py tests/unit/scripts/test_id_manifest.py tests/unit/domain/test_spec008_v_bank_rules.py tests/unit/domain/test_spec008_c_catalogue.py tests/unit/domain/test_spec008_o_olympiad.py -q
 
   # ── Job 2: Linting y formateo ─────────────────────────────────────────
   lint:

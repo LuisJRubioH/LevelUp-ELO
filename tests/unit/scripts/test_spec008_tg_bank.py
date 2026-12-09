@@ -1,0 +1,202 @@
+"""Spec 008 delivery TG (FR-076 … FR-078): the 10.° course's bank, its base and the builder's new
+questions (encargo 03: oblique triangles, analytic geometry and conics)."""
+
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+import pytest
+
+from scripts import build_trigonometria_bank as script
+from src.domain.bank.mapa_10_11 import TRIGONOMETRIA_TOPICS, map_problem
+from src.domain.bank.nuevos_10_11 import TRIGONOMETRIA_COURSE, new_id
+from src.domain.bank.trigonometria import COURSE_ID, compose
+
+ROOT = Path(__file__).resolve().parents[3]
+
+
+def _base(ident="trig1", **change) -> dict:
+    item = {
+        "id": ident,
+        "content": f"¿Cuánto es $\\sin 30^\\circ$? ({ident})",
+        "difficulty": 700,
+        "topic": "Triángulo rectángulo",
+        "subtopic": "razones trigonométricas",
+        "options": ["$\\frac{1}{2}$", "$1$", "$0$", "$2$"],
+        "correct_option": "$\\frac{1}{2}$",
+    }
+    item.update(change)
+    return item
+
+
+def _question(**change) -> dict:
+    question = {
+        "grade": 10,
+        "nivel": "N4",
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "parábola",
+        "content": "¿Dónde está el foco de la parábola $x^2=12y$?",
+        "options": ["$\\left(0,3\\right)$", "$\\left(0,12\\right)$", "$(0,-3)$", "$(3,0)$"],
+        "correct_option": "$\\left(0,3\\right)$",
+        "difficulty": 800,
+        "demanda": "rutina",
+        "distractores": {"$\\left(0,12\\right)$": "a", "$(0,-3)$": "b", "$(3,0)$": "c"},
+        "solucion": "4p = 12, p = 3.",
+        "fuente": "propia",
+    }
+    question.update(change)
+    return question
+
+
+def _compose(base=(), batches=(), images=(), published=(), previous=None):
+    return compose(list(base), list(batches), set(images), list(published), previous or {})
+
+
+def test_spec008_tg_the_base_comes_first_as_written():
+    """FR-076: the base's items enter first, verbatim, with their ids; a base item named like a
+    new question, or a repeated base id, stops the build."""
+    base = [_base("trig1"), _base("trig2", retired=True, tags=["x"])]
+    bank, problems, waiting = _compose(base, [("conicas_01.json", [_question()])])
+    assert problems == [] and waiting == []
+    assert bank[:2] == base and len(bank) == 3
+    _, problems, _ = _compose([_base("TG10-abc"), _base("trig1"), _base("trig1")])
+    assert any("TG10-abc" in p for p in problems)
+    assert any("trig1: id duplicado" in p for p in problems)
+
+
+def test_spec008_tg_a_new_question_enters_with_its_id_tag_and_image():
+    """FR-077, US14-AS1: a new 10.° question enters with `TG10-<hash>`, the bank's fields, its
+    demand as a tag and its image under the course's assets; an 11.° question is another
+    course's; a null `duda` is no doubt."""
+    question = _question(image="conicas_01_02.png", duda=None)
+    eleven = _question(grade=11, topic="Funciones", subtopic="dominio y rango")
+    bank, problems, waiting = _compose(
+        batches=[("conicas_01.json", [question, eleven])], images={"conicas_01_02.png"}
+    )
+    assert problems == [] and waiting == []
+    assert bank == [
+        {
+            "id": new_id(
+                TRIGONOMETRIA_COURSE, question["topic"], question["content"], question["options"]
+            ),
+            "content": question["content"],
+            "difficulty": 800,
+            "topic": "Geometría analítica y cónicas",
+            "subtopic": "parábola",
+            "options": question["options"],
+            "correct_option": "$\\left(0,3\\right)$",
+            "tags": ["Rutina"],
+            "image_url": "items/assets/trigonometria/conicas_01_02.webp",
+        }
+    ]
+    assert bank[0]["id"].startswith("TG10-") and len(bank[0]["id"]) == len("TG10-") + 10
+
+
+def test_spec008_tg_a_new_question_is_checked_against_the_10_map():
+    """FR-077, FR-078: a 10.° question off the 10.° map, without its image or with a doubt does
+    not enter; the same question twice is one."""
+    _, problems, _ = _compose(batches=[("a.json", [_question(subtopic="la hipérbola")])])
+    assert problems and "lista cerrada" in problems[0]
+    _, problems, _ = _compose(batches=[("a.json", [_question(image="falta.png")])])
+    assert problems and "nuevos/img" in problems[0]
+    bank, problems, waiting = _compose(batches=[("a.json", [_question(duda="¿clave?")])])
+    assert bank == [] and problems == [] and waiting == ["a.json #1: ¿clave?"]
+    _, problems, _ = _compose(batches=[("a.json", [_question()]), ("b.json", [_question()])])
+    assert problems == ["b.json #1: la misma pregunta que a.json #1"]
+
+
+def test_spec008_tg_a_published_item_never_leaves():
+    """FR-077 (FR-011): a published id no source yields any more stays, retired, as it was."""
+    old = _base("trig9")
+    bank, problems, _ = _compose(published=["trig9"], previous={"trig9": old})
+    assert problems == [] and bank == [{**old, "retired": True}]
+    _, problems, _ = _compose(published=["TG10-0000000000"])
+    assert problems and "FR-011" in problems[0]
+
+
+def test_spec008_tg_the_script_writes_and_checks_the_bank(tmp_path, monkeypatch, capsys):
+    """FR-076, FR-077: the script writes the bank and each image as WebP under the course's
+    assets; `--check` fails until the bank is, byte for byte, its output."""
+    pytest.importorskip("PIL")
+    from PIL import Image
+
+    new = tmp_path / "nuevos"
+    (new / "img").mkdir(parents=True)
+    Image.new("RGB", (2400, 1200), "white").save(new / "img" / "conicas_01_02.png")
+    question = _question(image="conicas_01_02.png")
+    (new / "conicas_01.json").write_text(json.dumps({"items": [question]}), encoding="utf-8")
+    base = tmp_path / "trigonometria_base.json"
+    base.write_text(json.dumps([_base()]), encoding="utf-8")
+    manifest = tmp_path / "id_manifest.json"
+    manifest.write_text("{}", encoding="utf-8")
+    bank = tmp_path / f"{COURSE_ID}.json"
+    for name, value in {
+        "NEW": new,
+        "BASE": base,
+        "BANK": bank,
+        "MANIFEST": manifest,
+        "ROOT": tmp_path,
+    }.items():
+        monkeypatch.setattr(script, name, value)
+    monkeypatch.setattr(script.sys, "argv", ["build_trigonometria_bank.py", "--check"])
+    assert script.main() == 1  # no bank yet
+    monkeypatch.setattr(script.sys, "argv", ["build_trigonometria_bank.py"])
+    assert script.main() == 0
+    items = json.loads(bank.read_text(encoding="utf-8"))
+    assert [i["id"] for i in items][0] == "trig1" and len(items) == 2
+    webp = tmp_path / items[1]["image_url"]
+    assert items[1]["image_url"].startswith("items/assets/trigonometria/")
+    with Image.open(webp) as picture:
+        assert max(picture.size) == 1600
+    monkeypatch.setattr(script.sys, "argv", ["build_trigonometria_bank.py", "--check"])
+    assert script.main() == 0
+    bank.write_text(bank.read_text(encoding="utf-8").replace("800", "810"), encoding="utf-8")
+    assert script.main() == 1
+    assert "no es la salida del generador" in capsys.readouterr().out
+
+
+def test_spec008_tg_the_committed_bank_is_the_generators_output():
+    """FR-076, FR-077, US14-AS1: the committed bank is the generator's output; it starts with the
+    base, as written; the manifest binds each id to the course and its topic; each image it names
+    is served."""
+    text, problems, waiting = script.build()
+    assert problems == [] and waiting == []
+    assert script.BANK.read_text(encoding="utf-8") == text
+    bank = json.loads(text)
+    base = json.loads(script.BASE.read_text(encoding="utf-8"))
+    assert bank[: len(base)] == base
+    manifest = json.loads((ROOT / "items" / "id_manifest.json").read_text(encoding="utf-8"))
+    for item in bank:
+        assert manifest[item["id"]][:2] == [COURSE_ID, item["topic"]], item["id"]
+        if item.get("image_url"):
+            assert (ROOT / item["image_url"]).is_file(), item["image_url"]
+
+
+def test_spec008_tg_encargo_03_fills_the_two_empty_topics():
+    """FR-078, US14-AS1: the 10.° course's items are all on its map, and encargo 03 brings
+    oblique triangles to 25 items and analytic geometry and conics from 0 to 40."""
+    bank = json.loads(script.BANK.read_text(encoding="utf-8"))
+    for item in bank:
+        assert map_problem(item["topic"], item.get("subtopic")) is None, item["id"]
+    live = [i for i in bank if not i.get("retired")]
+    count = {t: sum(1 for i in live if i["topic"] == t) for t in TRIGONOMETRIA_TOPICS}
+    assert count["Triángulos oblicuángulos"] == 25
+    assert count["Geometría analítica y cónicas"] == 40
+    conics = {i["subtopic"] for i in live if i["topic"] == "Geometría analítica y cónicas"}
+    assert conics == set(TRIGONOMETRIA_TOPICS["Geometría analítica y cónicas"])
+
+
+def test_spec008_tg_the_olympiads_copy_the_new_questions():
+    """FR-078, US14-AS2: Olimpiada 10.° and 11.° copy every new 10.° question, as they copy the
+    rest of the course (FR-038)."""
+    new = [
+        i["id"]
+        for i in json.loads(script.BANK.read_text(encoding="utf-8"))
+        if i["id"].startswith("TG10-")
+    ]
+    assert len(new) == 60
+    for grade in ("10", "11"):
+        path = ROOT / "items" / "bank" / "semillero" / f"olimpiada_{grade}.json"
+        ids = {i["id"] for i in json.loads(path.read_text(encoding="utf-8"))}
+        assert {f"OLI{grade}-{ident}" for ident in new} <= ids, grade
