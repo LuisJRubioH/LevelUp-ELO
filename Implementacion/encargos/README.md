@@ -8,9 +8,9 @@ esta carpeta, sin editar) dice `OK`.
 
 | # | Encargo | Estado | Verificador |
 |---|---|---|---|
-| 01 | [Asignar nivel, tema y subtema a los 223 ítems de 10.° y 11.°](ENCARGO_01_asignar_temas_10_11.md) | entregado en local; se sube con el próximo push | `check_encargo_01.py` |
-| 02 | [Preguntas de preparación Saber 11](ENCARGO_02_saber11_matematicas.md) | entregado en local; se sube con el próximo push | — (lo revisa el generador del planeador) |
-| 03 | [Preguntas nuevas para los tres temas que le faltan al banco de 10.° y 11.°](ENCARGO_03_temas_que_faltan_10_11.md) | **siguiente** | `check_encargo_03.py` |
+| 01 | [Asignar nivel, tema y subtema a los 223 ítems de 10.° y 11.°](ENCARGO_01_asignar_temas_10_11.md) | **aceptado** 2026-12-09 ([revisión](REVISION_ENTREGA_1.md)) | `check_encargo_01.py` |
+| 02 | [Preguntas de preparación Saber 11](ENCARGO_02_saber11_matematicas.md) | lote 1 **aceptado** (60 preguntas, ya en el banco); siguen lotes ([revisión](REVISION_ENTREGA_1.md)) | `python scripts/build_saber11_bank.py` |
+| 03 | [Preguntas nuevas para los tres temas que le faltan al banco de 10.° y 11.°](ENCARGO_03_temas_que_faltan_10_11.md) | reales **aceptado** (30/30); **siguen** oblicuángulos y cónicas | `check_encargo_03.py` |
 | 04 | [Olimpiada 10.° y 11.°: lo propio de la olimpiada](ENCARGO_04_olimpiada_10_11.md) | después del 03, o en paralelo | `check_encargo_04.py` |
 | 05 | [Preguntas de gráfica para las lecciones de 10.° y 11.°](ENCARGO_05_graficas_10_11.md) | cuando quieras cambiar de tipo de trabajo | `check_encargo_05.py` |
 

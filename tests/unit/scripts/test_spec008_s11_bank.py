@@ -181,3 +181,11 @@ def test_spec008_s11_the_committed_bank_is_the_generators_output():
     assert problems == []
     if text is not None:
         assert script.BANK.read_text(encoding="utf-8") == text
+
+
+def test_spec008_s11_the_catalogue_names_the_course_once_it_has_a_bank():
+    from src.domain.bank.catalogue import COURSES
+
+    assert script.BANK.is_file() and json.loads(script.BANK.read_text(encoding="utf-8"))
+    assert COURSES[COURSE_ID] == ("Colegio", "Saber 11 — Matemáticas")
+    assert saber11.COURSE_NAME == COURSES[COURSE_ID][1]
