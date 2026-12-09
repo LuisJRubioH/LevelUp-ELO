@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿Cuál es el mayor entero positivo que divide a $n^5-n$ para todo entero $n$?",
+      "options": [
+        "$30$",
+        "$6$",
+        "$10$",
+        "$60$"
+      ],
+      "correct_option": "$30$",
+      "difficulty": 1500,
+      "distractores": {
+        "$6$": "Comprueba divisibilidad por 2 y 3 pero omite el factor 5.",
+        "$10$": "Usa los factores 2 y 5 pero no comprueba el factor 3.",
+        "$60$": "Duplica el divisor común sin comprobar el caso n igual a 2."
+      },
+      "solucion": "La expresión es $n(n-1)(n+1)(n^2+1)$: los tres primeros factores aseguran divisibilidad por 2 y por 3. Módulo 5, si n es 0, 1 o 4, sirve uno de esos factores; si es 2 o 3, $n^2+1$ es múltiplo de 5. Por tanto siempre divide 30. Con $n=2$ el valor es exactamente 30, así que no puede haber un divisor universal mayor.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿Cuánto suman los enteros positivos $n$ para los que $2n+1$ divide a $n^2+n+7$?",
+      "options": [
+        "$13$",
+        "$18$",
+        "$3$",
+        "$39$"
+      ],
+      "correct_option": "$18$",
+      "difficulty": 1500,
+      "distractores": {
+        "$3$": "Entrega la cantidad de soluciones y no su suma.",
+        "$39$": "Suma los divisores 3, 9 y 27 sin convertirlos a valores de n.",
+        "$13$": "Conserva solo la mayor solución y omite las otras dos."
+      },
+      "solucion": "La identidad $4(n^2+n+7)=(2n+1)^2+27$ y la imparidad de $2n+1$ muestran que la divisibilidad equivale a que $2n+1$ divida a 27. Para n positivo, los divisores posibles son $3,9,27$, dando $n=1,4,13$. Su suma es 18. La equivalencia usa que 4 y $2n+1$ son coprimos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿Para cuántos enteros positivos $n$ el número $n!$ termina en exactamente seis ceros decimales?",
+      "options": [
+        "$25$",
+        "$6$",
+        "$5$",
+        "$1$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1300,
+      "distractores": {
+        "$1$": "Encuentra el primer factorial adecuado pero no cuenta los siguientes con la misma cantidad de ceros.",
+        "$25$": "Entrega el menor n que sirve en lugar de la cantidad de valores.",
+        "$6$": "Confunde la cantidad de ceros con la cantidad de factoriales."
+      },
+      "solucion": "La cantidad de ceros es la cantidad de factores 5, pues sobran factores 2. Para $n=24$ es 4; al llegar a 25 se añaden dos factores 5 y pasa a 6. Se mantiene en 6 para $25,26,27,28,29$, y en 30 aumenta a 7. Como el conteo no disminuye, esos cinco son todos los valores.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "Los enteros positivos coprimos $a,b$ cumplen que $a+b$ divide a $a^2+b^2$. ¿Cuánto vale $a+b$?",
+      "options": [
+        "$1$",
+        "$4$",
+        "$3$",
+        "$2$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1450,
+      "distractores": {
+        "$1$": "Entrega el producto de la solución a igual a b igual a 1 y no su suma.",
+        "$4$": "Acepta a igual a b igual a 2 sin respetar que sean coprimos.",
+        "$3$": "Prueba a igual a 1 y b igual a 2 pero no comprueba la divisibilidad de 5 por 3."
+      },
+      "solucion": "Como $a^2+b^2=(a+b)^2-2ab$, la suma divide a $2ab$. Además es coprima con a y con b, porque a y b son coprimos. Por ello debe dividir a 2. Al ser $a+b\\ge2$, la única posibilidad es $a+b=2$, alcanzada por $a=b=1$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Qué número forman las tres últimas cifras de $2^{100}$?",
+      "options": [
+        "$376$",
+        "$1$",
+        "$0$",
+        "$576$"
+      ],
+      "correct_option": "$376$",
+      "difficulty": 1650,
+      "distractores": {
+        "$1$": "Conserva solo la congruencia módulo 125 y no la combina con la divisibilidad por 8.",
+        "$0$": "Usa únicamente que la potencia es divisible por 8 y supone tres ceros finales.",
+        "$576$": "Usa período 20 para las tres últimas cifras y sustituye la potencia por 2 elevado a 20."
+      },
+      "solucion": "Módulo 125, $2^{10}\\equiv24$, $2^{20}\\equiv76$ y $2^{50}\\equiv-1$, por lo que $2^{100}\\equiv1$. Además $2^{100}\\equiv0\\pmod8$. Entre $1,126,251,376,501,626,751,876$, los números de 0 a 999 congruentes con 1 módulo 125, solo 376 es múltiplo de 8. Ese es el residuo módulo 1000.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Cuál es el residuo de $1+2+2^2+\\cdots+2^{1000}$ al dividir entre $7$?",
+      "options": [
+        "$7$",
+        "$3$",
+        "$0$",
+        "$2$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1400,
+      "distractores": {
+        "$0$": "Agrupa ciclos completos y descarta los dos términos que sobran.",
+        "$2$": "Calcula solo el último término en lugar de la suma completa.",
+        "$7$": "Entrega la suma de un ciclo sin reducir ni contar los términos restantes."
+      },
+      "solucion": "Las potencias de 2 módulo 7 siguen el ciclo $1,2,4$, cuya suma es 7. Hay 1001 términos: los primeros 999 forman 333 ciclos completos. Los dos restantes son congruentes con 1 y 2. El residuo total es $1+2=3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "Si $p$ es un primo mayor que $3$, ¿cuál es el residuo de $p^2$ al dividir entre $24$?",
+      "options": [
+        "$0$",
+        "$16$",
+        "$1$",
+        "$9$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1450,
+      "distractores": {
+        "$9$": "Usa el primo 3 aunque está excluido por el enunciado.",
+        "$0$": "Supone que el cuadrado de un primo mayor que 3 es divisible por 24.",
+        "$16$": "Permite un número par como p y calcula un residuo que ningún primo mayor que 3 produce."
+      },
+      "solucion": "p es impar, así que $p^2\\equiv1\\pmod8$: el producto de los vecinos pares p menos 1 y p más 1 es múltiplo de 8. Como p no es múltiplo de 3, $p^2\\equiv1\\pmod3$. Entonces $p^2-1$ es divisible por 8 y por 3; como son coprimos, es divisible por 24. El residuo es 1.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Cuánto suman los enteros $x$ con $0\\le x<15$ que satisfacen $x^2\\equiv4\\pmod{15}$?",
+      "options": [
+        "$15$",
+        "$4$",
+        "$13$",
+        "$30$"
+      ],
+      "correct_option": "$30$",
+      "difficulty": 1550,
+      "distractores": {
+        "$15$": "Conserva solo los residuos 2 y 13, como si toda cuadrática modular tuviera solo dos raíces.",
+        "$4$": "Entrega la cantidad de residuos solución y no su suma.",
+        "$13$": "Encuentra la mayor solución y no suma las demás."
+      },
+      "solucion": "Módulo 3 se necesita $x\\equiv1$ o $2$, y módulo 5 se necesita $x\\equiv2$ o $3$. Las cuatro combinaciones dan $x=2,7,8,13$ en el intervalo indicado. Se comprueba que sus cuadrados dejan residuo 4 módulo 15. La suma es $2+7+8+13=30$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Para cuántos enteros $n$ de $1$ a $50$ el número $3^n+4^n$ es divisible por $7$?",
+      "options": [
+        "$25$",
+        "$50$",
+        "$0$",
+        "$24$"
+      ],
+      "correct_option": "$25$",
+      "difficulty": 1250,
+      "distractores": {
+        "$50$": "Traslada la divisibilidad de 3 más 4 a todas las sumas de potencias.",
+        "$0$": "Supone que dos potencias coprimas con 7 no pueden sumar un múltiplo de 7.",
+        "$24$": "Excluye n igual a 1 por creer que solo se admiten potencias de exponente al menos 2."
+      },
+      "solucion": "Módulo 7 se tiene $4\\equiv-3$, por lo que $3^n+4^n\\equiv3^n(1+(-1)^n)$. Para n impar se anula. Para n par vale $2\\cdot3^n$, que no es divisible por 7. Sirven exactamente los 25 exponentes impares del intervalo.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "Dos primos positivos $p>q$ cumplen $p^2-q^2=24$. ¿Cuánto vale $p+q$?",
+      "options": [
+        "$24$",
+        "$12$",
+        "$6$",
+        "$7$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 1350,
+      "distractores": {
+        "$6$": "Usa la pareja de factores 4 y 6 aunque produciría q igual a 1, que no es primo.",
+        "$7$": "Entrega el valor de p sin sumar q.",
+        "$24$": "Entrega la diferencia de cuadrados dada como si fuera la suma de los primos."
+      },
+      "solucion": "Los factores $p-q$ y $p+q$ tienen la misma paridad y producto 24. Las parejas positivas de igual paridad con el primero menor son $(2,12)$ y $(4,6)$. La primera da $p=7,q=5$, ambos primos; la segunda da $p=5,q=1$ y se descarta. Por tanto $p+q=12$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Cuál es el menor entero positivo $N$ para el que $N/2$ es un cuadrado perfecto entero y $N/3$ es un cubo perfecto entero?",
+      "options": [
+        "$72$",
+        "$432$",
+        "$648$",
+        "$6$"
+      ],
+      "correct_option": "$648$",
+      "difficulty": 1500,
+      "distractores": {
+        "$6$": "Exige solo que N sea múltiplo de 2 y de 3 sin controlar los exponentes.",
+        "$72$": "Hace que N sobre 2 sea un cuadrado pero no que N sobre 3 sea un cubo.",
+        "$432$": "Intercambia las condiciones y hace cúbico el cociente por 2 y cuadrado el cociente por 3."
+      },
+      "solucion": "En $N=2^a3^b$ los exponentes mínimos deben cumplir que $a-1$ y b sean pares, mientras a y $b-1$ sean múltiplos de 3. Los menores valores son $a=3,b=4$. Los demás primos solo podrían aumentar N. Así $N=2^3\\cdot3^4=648$, y $648/2=324=18^2$, $648/3=216=6^3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Cuántos enteros distintos de la forma $2^a3^b$, con $a,b$ enteros estrictamente positivos, tienen exactamente doce divisores positivos?",
+      "options": [
+        "$2$",
+        "$6$",
+        "$12$",
+        "$4$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1250,
+      "distractores": {
+        "$2$": "Identifica los exponentes intercambiados aunque están asignados a primos distintos.",
+        "$6$": "Admite exponente cero y agrega las dos formas con un solo primo.",
+        "$12$": "Confunde el número de divisores de cada entero con la cantidad de enteros que sirven."
+      },
+      "solucion": "El número de divisores es $(a+1)(b+1)=12$, con ambos factores al menos 2. Las parejas ordenadas posibles son $(2,6),(3,4),(4,3),(6,2)$, correspondientes a $(a,b)=(1,5),(2,3),(3,2),(5,1)$. Dan cuatro enteros distintos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Cuál es el MCD de $2^{32}+1$ y $2^{16}+1$?",
+      "options": [
+        "$1$",
+        "$2$",
+        "$65537$",
+        "$3$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1500,
+      "distractores": {
+        "$2$": "Entrega el residuo 2 de la división sin comprobar que ambos números son impares.",
+        "$65537$": "Supone que el segundo divide al primero porque 16 divide a 32.",
+        "$3$": "Traslada el factor 3 de 2 más 1 a las sumas con exponentes pares."
+      },
+      "solucion": "Sea $u=2^{16}$. Al dividir $u^2+1$ entre $u+1$, el residuo es 2, pues $u^2+1=(u-1)(u+1)+2$. Entonces el MCD divide a 2. Como $u+1$ es impar, el único divisor común posible es 1.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "¿Cuál es el MCD de $2^{84}-1$ y $2^{30}-1$?",
+      "options": [
+        "$3$",
+        "$63$",
+        "$6$",
+        "$1073741823$"
+      ],
+      "correct_option": "$63$",
+      "difficulty": 1600,
+      "distractores": {
+        "$6$": "Entrega el MCD de los exponentes sin volver a formar la potencia menos uno.",
+        "$1073741823$": "Supone que el menor exponente divide al mayor sin comprobarlo.",
+        "$3$": "Calcula solo un divisor común pequeño y lo presenta como el máximo."
+      },
+      "solucion": "Para $a>b$, dividir $2^a-1$ entre $2^b-1$ reduce el exponente a su residuo módulo b: $2^a\\equiv2^{a\\bmod b}\\pmod{2^b-1}$. Aplicar Euclides a $84,30$ da $24,6,0$, por lo que el MCD buscado es $2^6-1=63$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "¿Cuántas parejas de enteros positivos $(a,b)$ con $a<b$ cumplen $\\operatorname{MCD}(a,b)=15$ y $a+b=180$?",
+      "options": [
+        "$4$",
+        "$6$",
+        "$2$",
+        "$5$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1400,
+      "distractores": {
+        "$5$": "Cuenta todas las parejas reducidas que suman 12 sin comprobar que sean coprimas.",
+        "$4$": "Cuenta ambas ordenaciones de las parejas y no impone a menor que b.",
+        "$6$": "Agrega también la pareja reducida 6 y 6, aunque no tiene MCD igual a 1."
+      },
+      "solucion": "Escribimos $a=15u$, $b=15v$, con $u<v$ y $u+v=12$. Además $\\operatorname{MCD}(u,v)=\\operatorname{MCD}(u,12)=1$. Para $u=1,2,3,4,5$, solo sirven 1 y 5. Las parejas originales son $(15,165)$ y $(75,105)$: dos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "Entre los enteros $n>100$, ¿cuál es el menor que hace máximo el valor $\\operatorname{MCD}(n+2,2n+1)$?",
+      "options": [
+        "$100$",
+        "$101$",
+        "$3$",
+        "$103$"
+      ],
+      "correct_option": "$103$",
+      "difficulty": 1400,
+      "distractores": {
+        "$100$": "Encuentra un índice con MCD máximo pero incumple la desigualdad estricta n mayor que 100.",
+        "$101$": "Elige el primer entero permitido sin comprobar que su MCD sea máximo.",
+        "$3$": "Entrega el máximo MCD en lugar del menor índice que lo produce."
+      },
+      "solucion": "Como $2(n+2)-(2n+1)=3$, el MCD solo puede ser 1 o 3. Vale 3 cuando $n+2$ es múltiplo de 3, es decir $n\\equiv1\\pmod3$. El menor de esos enteros estrictamente mayor que 100 es 103; sus dos números son 105 y 207, con MCD 3.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "Dos enteros positivos coprimos $a,b$ suman $29$ y su producto es un cuadrado perfecto. ¿Cuánto vale $ab$?",
+      "options": [
+        "$100$",
+        "$28$",
+        "$210$",
+        "$10$"
+      ],
+      "correct_option": "$100$",
+      "difficulty": 1450,
+      "distractores": {
+        "$28$": "Usa la pareja 1 y 28 por ser coprima pero no comprueba que el producto sea cuadrado.",
+        "$210$": "Elige los dos enteros más cercanos 14 y 15 sin exigir producto cuadrado.",
+        "$10$": "Entrega el producto de las raíces cuadradas 2 y 5 en lugar del producto de a y b."
+      },
+      "solucion": "Si a y b son coprimos y ab es cuadrado, cada exponente primo de cada número debe ser par por separado. Así ambos son cuadrados. Los cuadrados positivos menores que 29 son $1,4,9,16,25$; la única pareja que suma 29 es $4+25$. Por tanto $ab=4\\cdot25=100$, y esos dos números son coprimos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "¿Cuál es la última cifra decimal de $1!+2!+3!+\\cdots+100!$?",
+      "options": [
+        "$4$",
+        "$3$",
+        "$0$",
+        "$9$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1250,
+      "distractores": {
+        "$0$": "Descarta todos los términos suponiendo que cualquier factorial termina en cero.",
+        "$9$": "Suma solo hasta 3 factorial e ignora que 4 factorial todavía afecta la última cifra.",
+        "$4$": "Usa únicamente la última cifra de 4 factorial y olvida los tres primeros términos."
+      },
+      "solucion": "Para $n\\ge5$, el factorial contiene factores 2 y 5 y termina en cero. Solo afectan la última cifra los términos $1!+2!+3!+4!=1+2+6+24=33$. Por ello la última cifra de toda la suma es 3.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "¿Cuántos números decimales de seis cifras se convierten en su cuádruplo al mover su última cifra al principio, sin alterar el orden de las otras cinco?",
+      "options": [
+        "$5$",
+        "$4$",
+        "$6$",
+        "$9$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1600,
+      "distractores": {
+        "$9$": "Cuenta también los valores de una, dos y tres unidades de la cifra final que producen solo cinco cifras.",
+        "$5$": "Descarta la cifra final 9 aunque produce un número y un cuádruplo válidos.",
+        "$4$": "Entrega el multiplicador de la rotación en lugar de contar las soluciones."
+      },
+      "solucion": "Escribimos $N=10a+d$, con $10000\\le a\\le99999$ y $0\\le d\\le9$. La rotación es $100000d+a=4(10a+d)$, luego $39a=99996d$ y $a=2564d$. Por tanto $N=25641d$. Para que a tenga cinco cifras se necesita $d\\ge4$; todos los valores $d=4,5,6,7,8,9$ sirven y sus productos siguen teniendo seis cifras. Son seis números.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "¿Para cuántas bases enteras $b$ de $3$ a $100$, incluidas ambas, el numeral $121_b$ representa un cuadrado perfecto?",
+      "options": [
+        "$99$",
+        "$1$",
+        "$97$",
+        "$98$"
+      ],
+      "correct_option": "$98$",
+      "difficulty": 1100,
+      "distractores": {
+        "$99$": "Incluye también la base 2, donde la cifra 2 no es admisible.",
+        "$1$": "Considera únicamente la base decimal y no interpreta el valor posicional en las otras bases.",
+        "$97$": "Excluye uno de los extremos aunque el intervalo de bases incluye ambos."
+      },
+      "solucion": "El numeral vale $b^2+2b+1=(b+1)^2$, un cuadrado para toda base admisible. Las cifras 1 y 2 son válidas desde la base 3. En el intervalo de 3 a 100 hay $100-3+1=98$ bases, todas sirven.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "Un número decimal de tres cifras es igual a once veces la suma de sus cifras. ¿Cuál es ese número?",
+      "options": [
+        "$198$",
+        "$189$",
+        "$18$",
+        "$11$"
+      ],
+      "correct_option": "$198$",
+      "difficulty": 1450,
+      "distractores": {
+        "$189$": "Intercambia la función de las cifras de decenas y unidades al resolver la ecuación.",
+        "$18$": "Entrega la suma de las cifras de la solución en lugar del número.",
+        "$11$": "Entrega el multiplicador indicado por el enunciado sin hallar el número."
+      },
+      "solucion": "Si las cifras son a, b, c, se cumple $100a+10b+c=11(a+b+c)$, o $89a=b+10c$. El miembro derecho no supera 99, y a es positivo; por tanto $a=1$. Entonces $b+10c=89$, que obliga a $c=8$, $b=9$. El número es 198 y efectivamente $198=11(1+9+8)$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "¿Cuántas parejas ordenadas de enteros $(x,y)$ satisfacen $x^2+xy+y^2=7$? Se permiten valores negativos y cero.",
+      "options": [
+        "$24$",
+        "$12$",
+        "$6$",
+        "$3$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 1700,
+      "distractores": {
+        "$6$": "Identifica una pareja con su opuesta y cuenta solo una de cada cambio simultáneo de signo.",
+        "$3$": "Agrupa por valores absolutos y no distingue ni signos ni orden.",
+        "$24$": "Vuelve a intercambiar las coordenadas después de haber contado parejas ordenadas."
+      },
+      "solucion": "La identidad $(2x+y)^2+3y^2=28$ obliga a $|y|\\le3$. Para $y=0$ no hay solución; para $y=\\pm1$, la primera raíz cuadrada es 5; para $y=\\pm2$, es 4; y para $y=\\pm3$, es 1. En cada uno de esos seis valores de y, las dos opciones $2x+y=\\pm\\sqrt{28-3y^2}$ dan enteros x. En total hay $6\\cdot2=12$ parejas.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "Los enteros positivos $x,y$ cumplen $xy+x+y=2024$. ¿Cuál es el menor valor de $x+y$?",
+      "options": [
+        "$2024$",
+        "$44$",
+        "$88$",
+        "$90$"
+      ],
+      "correct_option": "$88$",
+      "difficulty": 1450,
+      "distractores": {
+        "$90$": "Minimiza la suma de x más 1 e y más 1 y no retira las dos unidades añadidas.",
+        "$2024$": "Entrega el miembro derecho y no usa la relación entre suma y producto.",
+        "$44$": "Halla el valor común de x e y pero no suma ambas variables."
+      },
+      "solucion": "La ecuación equivale a $(x+1)(y+1)=2025=45^2$. La desigualdad entre media aritmética y geométrica da $(x+1)+(y+1)\\ge90$, así que $x+y\\ge88$. Se alcanza con $x=y=44$, que son positivos y satisfacen la ecuación original.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "¿Cuántas parejas ordenadas de enteros $(x,y)$ con $1\\le x,y\\le20$ cumplen $x^2+y^2=2xy+9$?",
+      "options": [
+        "$17$",
+        "$40$",
+        "$400$",
+        "$34$"
+      ],
+      "correct_option": "$34$",
+      "difficulty": 1300,
+      "distractores": {
+        "$17$": "Resuelve solo x menos y igual a 3 y olvida el signo negativo.",
+        "$40$": "Da dos valores de y por cada x sin excluir los que salen del intervalo.",
+        "$400$": "Cuenta todas las parejas posibles sin imponer la ecuación."
+      },
+      "solucion": "La ecuación es $(x-y)^2=9$, luego $x-y=3$ o $x-y=-3$. En el primer caso $y=1,2,\\ldots,17$ y en el segundo $x=1,2,\\ldots,17$. Son dos conjuntos disjuntos de 17 parejas, por lo que hay $34$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "¿Cuántas ternas de enteros positivos $(x,y,z)$ con $x\\le y\\le z$ satisfacen $xy+xz+yz=xyz$?",
+      "options": [
+        "$3$",
+        "$1$",
+        "$2$",
+        "$10$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1600,
+      "distractores": {
+        "$1$": "Supone que las tres variables deben ser iguales y omite las ternas no constantes.",
+        "$2$": "Excluye la terna con tres valores iguales aunque las desigualdades no son estrictas.",
+        "$10$": "Cuenta todas las permutaciones de cada terna y pierde la condición de orden."
+      },
+      "solucion": "Dividir entre xyz da $1/x+1/y+1/z=1$. No puede ser $x=1$; además $1\\le3/x$, así que $x\\le3$. Si $x=3$, todas deben ser 3. Si $x=2$, queda $1/y+1/z=1/2$; y debe ser 3 o 4, porque y igual a 2 haría imposible el término positivo restante y y mayor que 4 daría una suma menor que 1/2. Se obtienen $(2,3,6)$ y $(2,4,4)$. Con $(3,3,3)$ son tres ternas.",
+      "fuente": "propia"
+    }
+  ]
+}
