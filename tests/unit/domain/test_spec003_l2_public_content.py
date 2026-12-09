@@ -91,3 +91,31 @@ def test_the_projection_does_not_touch_the_catalogue():
     content = prealgebra._LESSONS[node_id]["content"]
     public_content(content)
     assert any("expected" in item or "answer" in item for item in content["practice"])
+
+
+def test_a_graph_item_is_projected_without_its_keys(monkeypatch):
+    """Spec 003 G1 (FR-073, SC-006): what is drawn and what moves reaches the browser; the
+    reference answer, the grading tolerance and the named errors never do. Also as a diagnostic
+    or post-diagnostic item, and the exploration graph whole."""
+    from tests.graph_items import ITEMS, NODE, add_graph_items
+
+    add_graph_items(monkeypatch)
+    content = prealgebra._LESSONS[NODE]["content"]
+    content["diagnostic"] = {**content.get("diagnostic", {}), "items": [ITEMS[0]]}
+    content["post_diagnostic"] = {**content.get("post_diagnostic", {}), "items": [ITEMS[3]]}
+    public = public_content(content)
+
+    sent = [i for i in public["practice"] if i.get("kind") == "graph"]
+    sent += public["diagnostic"]["items"] + public["post_diagnostic"]["items"]
+    assert len(sent) == 6
+    for item in sent:
+        assert not {"reference", "tolerance", "named_errors"} & set(item)
+        original = next(i for i in ITEMS if i["id"] == item["id"])
+        assert item["graph"] == original["graph"], "a public graph field was dropped"
+        assert item["hints"] == original["hints"] and item["prompt"] == original["prompt"]
+    assert public["explore_graph"] == content["explore_graph"]
+    assert {
+        p
+        for p in _paths(content)
+        if p not in PUBLIC_PATHS | OPAQUE_PATHS | INTERNAL_PATHS and not _is_key(p)
+    } == set(), "a graph field is not classified"

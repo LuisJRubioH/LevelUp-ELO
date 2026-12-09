@@ -31,6 +31,11 @@ GRADING_KEYS = frozenset(
         "misconception_incorrect",
         "misconception_missing",
         "trap_options",
+        # Spec 003 G1 (FR-073): a graph item's reference answer, grading tolerance and named
+        # errors. `display_tolerance` (N17) is public.
+        "named_errors",
+        "reference",
+        "tolerance",
     }
 )
 
@@ -330,6 +335,52 @@ PUBLIC_PATHS = frozenset(
         ".worked_examples[].title",
         ".worked_examples[].trap",
     }
+)
+
+
+# Spec 003 G1: the public fields of a graph — what is drawn and what moves (FR-070, FR-073).
+_GRAPH_FIELDS = (
+    ".graph",
+    ".graph.variant",
+    ".graph.prompt",
+    ".graph.view",
+    ".graph.view.x",
+    ".graph.view.y",
+    ".graph.view.step",
+    ".graph.handles",
+    ".graph.handles[].id",
+    ".graph.handles[].label",
+    ".graph.any_order",
+    ".graph.family",
+    ".graph.params",
+    ".graph.params[].name",
+    ".graph.params[].label",
+    ".graph.params[].range",
+    ".graph.params[].step",
+    ".graph.params[].start",
+    ".graph.data",
+    ".graph.display_tolerance",
+    ".graph.fixed",
+    ".graph.at",
+    ".graph.slope_step",
+    ".graph.slope_range",
+    # G2
+    ".graph.conic",
+    ".graph.orientation",
+    ".graph.p_step",
+    ".graph.xs",
+)
+_GRAPH_ITEM_LISTS = (".practice[]", ".diagnostic.items[]", ".post_diagnostic.items[]")
+PUBLIC_PATHS = PUBLIC_PATHS | frozenset(
+    {f"{items}{field}" for items in _GRAPH_ITEM_LISTS for field in _GRAPH_FIELDS}
+    | {f"{items}.prompt" for items in _GRAPH_ITEM_LISTS}
+    | {
+        f"{items}.hints{level}"
+        for items in _GRAPH_ITEM_LISTS
+        for level in ("", ".n1", ".n2", ".n3")
+    }
+    | {f"{items}{field}" for items in _GRAPH_ITEM_LISTS for field in (".id", ".kind", ".tipo")}
+    | {f".explore_graph{field[len('.graph'):]}" for field in _GRAPH_FIELDS}
 )
 
 

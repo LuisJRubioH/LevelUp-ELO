@@ -58,6 +58,9 @@ wrong item can be taken out of circulation without losing anyone's history.
   textbook statements (delivery BR)
 - `items/drafts/olimpiada_8/` — the drafts it wrote, waiting for the committee's review (delivery
   BR; outside `items/bank/`, so neither the sync, the validator nor the manifest reads them)
+- `src/domain/bank/saber11.py` — the course «Saber 11 — Matemáticas»: the Icfes categories and
+  subtopics, ids, tags and how its bank is composed (delivery S11)
+- `scripts/build_saber11_bank.py` — the Saber 11 bank's generator and its `--check` (delivery S11)
 
 ## Deliveries *(this spec is delivered in steps)*
 
@@ -74,6 +77,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **R** | Items reserved for templates (2027 municipal olympiad): `"reserved": true` keeps an item out of practice, the diagnostic, standard exams, PvP, the map and the block counts, and serves it only through a teacher's template; additive `items.reserved_at` (both engines, `SCHEMA_VERSION` 10); the validator requires a boolean | closed |
 | **O** | Olympiad courses, one per grade (2027 municipal olympiad): «Olimpiada 6.°» … «Olimpiada 11.°» in the Semillero block, each in the catalogue of the semillero students of its grade; its bank the Semillero items of its grade and the Colegio courses of its MEN grade group, copied under their own ids by a generator CI checks byte for byte; its own unseen questions added from `items/source/olimpiada/` | closed |
 | **BR** | Drafts of questions for the committee: three wrong options — each one named error — proposed for the extracted grade-8 textbook statements that have one checkable answer, written in the import format of IM, one file per book and unit, every question marked «borrador»; the import refuses a question with that mark, so no draft is stored before the committee reviews it | closed |
+| **S11** | The course «Saber 11 — Matemáticas» (block Colegio): its questions gathered in `items/source/saber11/` with the Icfes category, subtopic, competence and context, checked against the framework's closed lists and written to the bank by a generator CI checks byte for byte; ids from the question itself, so a batch can be reordered; a question with a doubt waits outside the bank. The catalogue names the course once its first batch is in (60 questions, 2026-12-09) | closed |
 | **IM** | The olympiad's unseen questions imported by the admin from the committee's JSON file and images, without a change to the repository: each in the olympiad course of its grade, reserved; reviewed before anything is stored; stored in one transaction, the same file twice storing nothing; additive `items.imported_at`, `items.imported_by` and `imported_item_images` (both engines, `SCHEMA_VERSION` 18) | closed |
 
 ## Clarifications
@@ -168,6 +172,19 @@ request that completes a delivery marks it closed and fills all its rows.
   every question says so, and the committee changes the data of the ones the test needs unseen.
 - The import refuses a question still marked «borrador»: the only way a draft reaches the database
   is a person removing the mark after reading it.
+
+### Session 2026-12-08 (delivery S11)
+
+- Q: Preparation for the Saber 11 test? → A: start now, alongside the year's topics; a course
+  «Saber 11 — Matemáticas» in the Colegio block, for students to train on their own and teachers to
+  build mock tests; topics the three categories of the Icfes framework, subtopics its contents
+  (Marco de referencia Saber 11, table 1), competence and context as tags; open for practice, not
+  reserved (owner; Implementacion/MALLAS_10_11_BRECHAS_Y_MAPA.md § 6).
+- The questions are gathered by hand (the builder, Implementacion/encargos/ENCARGO_02); the planner
+  writes the generator. An id is derived from the topic, statement and options, as IM's, so a batch
+  can be split or reordered without moving an id; the topic is in the key because an id never
+  changes topic (FR-011). A question whose key or subtopic its author doubts carries `duda` and
+  waits outside the bank: nobody but the planner decides it.
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -340,6 +357,23 @@ question with its «borrador» mark is refused, and the same question without it
    it, **Then** the question is an error naming the mark and nothing can be imported; **When** the
    committee removes the mark, **Then** the question is new.
 
+### User Story 10 - Training for Saber 11 (Priority: P1) — S11
+
+**Why this priority**: the Icfes test closes school; the platform has no course for it.
+
+**Independent Test**: the generator, run on a batch, writes the bank with the question's category,
+subtopic and readable tags, refuses a question off the framework's lists, and `--check` fails when
+the bank was edited by hand.
+
+**Acceptance Scenarios**:
+
+1. **US10-AS1** — **Given** a batch in `items/source/saber11/`, **When** the generator runs,
+   **Then** each question without a doubt enters `items/bank/saber11_matematicas.json` with its id
+   `S11-…`, its category as topic, its subtopic, and its competence, context and kind of content as
+   tags, its image as WebP; a question carrying `duda` is listed and left out.
+2. **US10-AS2** — **Given** a question corrected after it was published, **When** the generator
+   runs, **Then** the corrected one has a new id and the published one stays in the bank, retired.
+
 ### Edge Cases
 
 - **An exam already started with an item retired since**: the item is graded as it was served;
@@ -490,6 +524,34 @@ question with its «borrador» mark is refused, and the same question without it
 - **FR-059** [CHANGE]: The import (FR-051) shall refuse a question that carries `borrador`, whatever
   its value, naming the mark, so no draft is stored until the committee has reviewed it and removed
   the mark.
+
+**Saber 11 (S11)**
+
+- **FR-060** [CHANGE]: The Saber 11 generator shall refuse a source question — naming its batch,
+  position and reason — whose grade is not 11, whose topic is not one of `Estadística`,
+  `Geometría`, `Álgebra y cálculo`, whose subtopic is not in that category's closed list or whose
+  `generico` does not match the list, which has not exactly 4 distinct options or whose correct
+  option is not one of them, whose difficulty breaks FR-010, whose text holds a control character
+  or an unpaired `$`, whose competence is not `interpretacion`, `formulacion`, `argumentacion`,
+  whose context is not `personal`, `laboral`, `comunitario`, `matematico`, which has no source,
+  or whose image is not in the batch's `img/`.
+- **FR-061** [CHANGE]: A question's id shall be `S11-` and a hash of its topic, statement and
+  options; the same question twice shall be an error after its first occurrence; an id the
+  manifest binds to the course that no batch yields any more shall stay in the bank, retired, as it
+  was (FR-011).
+- **FR-062** [CHANGE]: A question in the bank shall carry its id, statement, difficulty, topic,
+  subtopic, options, correct option and three readable tags — its competence, its context and
+  whether its content is generic — and, when it has an image, `image_url` to its WebP of at most
+  1600 px a side under `items/assets/saber11/` (constitution D6); its source, group and grade shall
+  stay in the batch.
+- **FR-063** [CHANGE]: A question carrying `duda` shall not enter the bank; the generator shall
+  list it with its doubt and shall not count it as an error.
+- **FR-064** [CHANGE]: `build_saber11_bank.py --check` shall fail when the bank is not, byte for
+  byte, what the generator writes, or an image it names is missing, and CI shall run it; with no
+  batch, no bank and no published id it shall succeed with nothing to check.
+- **FR-065** [CHANGE]: The course catalogue shall name `saber11_matematicas` «Saber 11 —
+  Matemáticas» in the Colegio block once its bank holds the first batch (FR-020: no catalogue entry
+  without a bank file).
 
 **Unseen questions imported by the admin (IM)**
 
@@ -654,3 +716,11 @@ closes their delivery.
 | FR-057 | BR | `tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_each_distractor_is_a_named_error`<br>`tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_the_same_source_gives_the_same_draft`<br>`tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_what_is_not_drafted` |
 | FR-058 | BR | `tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_the_script_counts_what_it_wrote`<br>`tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_the_committed_drafts_are_whole_and_wait_for_review` |
 | FR-059 | BR | `tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_the_import_refuses_a_draft`<br>`tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_the_committed_drafts_are_whole_and_wait_for_review` |
+| US10-AS1 | S11 | `tests/unit/scripts/test_spec008_s11_bank.py::test_spec008_s11_a_question_enters_the_bank_with_its_tags`<br>`tests/unit/scripts/test_spec008_s11_bank.py::test_spec008_s11_a_doubt_waits_outside_the_bank`<br>`tests/unit/scripts/test_spec008_s11_bank.py::test_spec008_s11_the_script_writes_and_checks_the_bank` |
+| US10-AS2 | S11 | `tests/unit/scripts/test_spec008_s11_bank.py::test_spec008_s11_a_published_question_never_leaves` |
+| FR-060 | S11 | `tests/unit/scripts/test_spec008_s11_bank.py::test_spec008_s11_the_closed_lists_are_enforced` |
+| FR-061 | S11 | `tests/unit/scripts/test_spec008_s11_bank.py::test_spec008_s11_the_id_follows_the_question_not_its_place`<br>`tests/unit/scripts/test_spec008_s11_bank.py::test_spec008_s11_a_published_question_never_leaves` |
+| FR-062 | S11 | `tests/unit/scripts/test_spec008_s11_bank.py::test_spec008_s11_a_question_enters_the_bank_with_its_tags`<br>`tests/unit/scripts/test_spec008_s11_bank.py::test_spec008_s11_the_script_writes_and_checks_the_bank` |
+| FR-063 | S11 | `tests/unit/scripts/test_spec008_s11_bank.py::test_spec008_s11_a_doubt_waits_outside_the_bank` |
+| FR-064 | S11 | `tests/unit/scripts/test_spec008_s11_bank.py::test_spec008_s11_the_script_writes_and_checks_the_bank`<br>`tests/unit/scripts/test_spec008_s11_bank.py::test_spec008_s11_nothing_to_build_is_not_an_error`<br>`tests/unit/scripts/test_spec008_s11_bank.py::test_spec008_s11_the_committed_bank_is_the_generators_output` |
+| FR-065 | S11 | `tests/unit/scripts/test_spec008_s11_bank.py::test_spec008_s11_the_catalogue_names_the_course_once_it_has_a_bank` |

@@ -1,0 +1,330 @@
+{
+ "items": [
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "coordenadas cartesianas",
+   "content": "En el plano de un barrio, la biblioteca está en $(2,1)$ y el puesto de salud en $(2,6)$. Cada unidad representa una cuadra. ¿Cuál es la distancia en línea recta entre ambos lugares?",
+   "options": [
+    "$5$ cuadras",
+    "$7$ cuadras",
+    "$4$ cuadras",
+    "$\\sqrt{29}$ cuadras"
+   ],
+   "correct_option": "$5$ cuadras",
+   "difficulty": 800,
+   "competencia": "interpretacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "coordenadas polares y tridimensionales",
+   "content": "Un punto tiene coordenadas polares $(r,\\theta)=(4,90^\\circ)$; el ángulo se mide desde el eje horizontal positivo en sentido antihorario. ¿Cuáles son sus coordenadas cartesianas?",
+   "options": [
+    "$(4,4)$",
+    "$(0,4)$",
+    "$(4,0)$",
+    "$(0,-4)$"
+   ],
+   "correct_option": "$(0,4)$",
+   "difficulty": 1050,
+   "competencia": "interpretacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "paralelismo y perpendicularidad",
+   "content": "La figura muestra dos rectas horizontales $r$ y $s$ y una transversal vertical $t$. Los cuadrados marcan ángulos rectos. ¿Cuál relación entre $r$ y $s$ se deduce de las marcas?",
+   "options": [
+    "Se cortan en un único punto.",
+    "Forman un ángulo de $45^\\circ$.",
+    "Son paralelas.",
+    "Son perpendiculares."
+   ],
+   "correct_option": "Son paralelas.",
+   "difficulty": 850,
+   "image": "geometria_01_03.png",
+   "competencia": "interpretacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "sólidos y sus medidas",
+   "content": "Una caja rectangular mide $30$ cm de largo, $20$ cm de ancho y $10$ cm de alto. ¿Qué expresión representa su volumen en centímetros cúbicos?",
+   "options": [
+    "$2(30\\cdot20+30\\cdot10+20\\cdot10)$",
+    "$30+20+10$",
+    "$4(30+20+10)$",
+    "$30\\cdot20\\cdot10$"
+   ],
+   "correct_option": "$30\\cdot20\\cdot10$",
+   "difficulty": 850,
+   "competencia": "interpretacion",
+   "contexto": "laboral",
+   "generico": true,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "coordenadas polares y tridimensionales",
+   "content": "Un dron se localiza mediante coordenadas $(x,y,z)$, en metros, donde $z$ indica la altura sobre el suelo. Si está en $(3,4,5)$, ¿a qué altura se encuentra?",
+   "options": [
+    "$5$ m",
+    "$3$ m",
+    "$4$ m",
+    "$12$ m"
+   ],
+   "correct_option": "$5$ m",
+   "difficulty": 950,
+   "competencia": "interpretacion",
+   "contexto": "laboral",
+   "generico": false,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "transformaciones en el plano",
+   "content": "Una transformación lleva $A=(1,2)$ a $A'=(4,1)$, $B=(2,2)$ a $B'=(5,1)$ y $C=(1,3)$ a $C'=(4,2)$. ¿Qué vector traslada cada punto a su imagen?",
+   "options": [
+    "$(4,-1)$",
+    "$(3,-1)$",
+    "$(3,1)$",
+    "$(-3,1)$"
+   ],
+   "correct_option": "$(3,-1)$",
+   "difficulty": 1100,
+   "competencia": "interpretacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "figuras planas y sus medidas",
+   "content": "Un patio rectangular mide $8$ m por $6$ m. Se deja en su interior un borde de $1$ m de ancho a lo largo de los cuatro lados y se cubre con baldosas solo el rectángulo central. ¿Qué área se cubre?",
+   "options": [
+    "$28$ m$^2$",
+    "$48$ m$^2$",
+    "$24$ m$^2$",
+    "$35$ m$^2$"
+   ],
+   "correct_option": "$24$ m$^2$",
+   "difficulty": 1050,
+   "competencia": "formulacion",
+   "contexto": "personal",
+   "generico": true,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "polígonos y pirámides",
+   "content": "Un adorno tiene forma de pirámide de base cuadrada de lado $6$ cm. La altura perpendicular a la base es $10$ cm. Usando $V=\\dfrac{1}{3}A_bh$, ¿cuál es su volumen?",
+   "options": [
+    "$360$ cm$^3$",
+    "$60$ cm$^3$",
+    "$180$ cm$^3$",
+    "$120$ cm$^3$"
+   ],
+   "correct_option": "$120$ cm$^3$",
+   "difficulty": 1200,
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": false,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "congruencia y semejanza",
+   "content": "Un plano tiene escala $1:250$. Un sendero recto mide $6$ cm en el plano. ¿Cuánto mide el sendero real?",
+   "options": [
+    "$15$ m",
+    "$1{,}5$ m",
+    "$150$ m",
+    "$1\\,500$ m"
+   ],
+   "correct_option": "$15$ m",
+   "difficulty": 1050,
+   "competencia": "formulacion",
+   "contexto": "comunitario",
+   "generico": false,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "teoremas de Pitágoras y Tales",
+   "content": "Una rampa recta salva una altura de $0{,}9$ m y su proyección horizontal mide $1{,}2$ m. ¿Cuál es la longitud de la rampa?",
+   "options": [
+    "$1{,}44$ m",
+    "$1{,}5$ m",
+    "$2{,}1$ m",
+    "$0{,}3$ m"
+   ],
+   "correct_option": "$1{,}5$ m",
+   "difficulty": 1100,
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": false,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "transformaciones en el plano",
+   "content": "El punto $P=(-2,3)$ se refleja primero respecto al eje vertical y después se traslada mediante el vector $(1,-4)$. ¿Cuál es su posición final?",
+   "options": [
+    "$(3,7)$",
+    "$(1,-7)$",
+    "$(3,-1)$",
+    "$(-1,-1)$"
+   ],
+   "correct_option": "$(3,-1)$",
+   "difficulty": 1200,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "teoremas de Pitágoras y Tales",
+   "content": "Una vara vertical de $1{,}5$ m proyecta una sombra de $2$ m. A la vez, un árbol vertical sobre el mismo terreno horizontal proyecta una sombra de $8$ m. Suponiendo rayos solares paralelos, ¿cuál es la altura del árbol?",
+   "options": [
+    "$10{,}67$ m",
+    "$4$ m",
+    "$12$ m",
+    "$6$ m"
+   ],
+   "correct_option": "$6$ m",
+   "difficulty": 1250,
+   "competencia": "formulacion",
+   "contexto": "comunitario",
+   "generico": false,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "sólidos y sus medidas",
+   "content": "Un tanque cilíndrico tiene radio interior de $0{,}5$ m y altura interior de $1{,}2$ m. Usando $V=\\pi r^2h$, $\\pi\\approx3{,}14$ y $1$ m$^3=1\\,000$ L, ¿qué capacidad tiene?",
+   "options": [
+    "$942$ L",
+    "$94{,}2$ L",
+    "$1\\,884$ L",
+    "$3\\,768$ L"
+   ],
+   "correct_option": "$942$ L",
+   "difficulty": 1300,
+   "competencia": "formulacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "polígonos y pirámides",
+   "content": "La suma de los ángulos interiores de un polígono convexo de $n$ lados es $(n-2)180^\\circ$. ¿Cuánto mide cada ángulo interior de un octágono regular?",
+   "options": [
+    "$1\\,080^\\circ$",
+    "$135^\\circ$",
+    "$45^\\circ$",
+    "$120^\\circ$"
+   ],
+   "correct_option": "$135^\\circ$",
+   "difficulty": 1200,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "desigualdad triangular",
+   "content": "Un artesano dispone de varillas de $4$ cm, $7$ cm y $12$ cm y afirma que puede formar un triángulo. ¿Cuál argumento evalúa correctamente su afirmación?",
+   "options": [
+    "Sí puede: $4+12>7$ es suficiente para garantizar un triángulo.",
+    "No puede: todos los triángulos deben tener dos lados iguales.",
+    "No puede: $4+7<12$, y la suma de dos lados debe superar al tercero.",
+    "Sí puede: las tres longitudes son positivas."
+   ],
+   "correct_option": "No puede: $4+7<12$, y la suma de dos lados debe superar al tercero.",
+   "difficulty": 1050,
+   "competencia": "argumentacion",
+   "contexto": "laboral",
+   "generico": true,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "congruencia y semejanza",
+   "content": "Un triángulo tiene lados $3$, $4$ y $5$ cm y otro tiene lados $6$, $8$ y $10$ cm. Una estudiante afirma que son congruentes porque sus lados son proporcionales. ¿Qué respuesta es correcta?",
+   "options": [
+    "Son congruentes porque toda proporción conserva las longitudes.",
+    "No son semejantes porque sus perímetros son distintos.",
+    "Son congruentes porque ambos tienen tres lados.",
+    "Son semejantes, pero no congruentes: los lados correspondientes tienen razón $2$ y no son iguales."
+   ],
+   "correct_option": "Son semejantes, pero no congruentes: los lados correspondientes tienen razón $2$ y no son iguales.",
+   "difficulty": 1200,
+   "competencia": "argumentacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "figuras planas y sus medidas",
+   "content": "Un aviso dice: «Si se duplican el largo y el ancho de una fotografía rectangular, su área también se duplica». ¿Cuál es la evaluación correcta?",
+   "options": [
+    "Es falso: el área se multiplica por $2\\cdot2=4$.",
+    "Es verdadero: duplicar cualquier medida siempre duplica el área.",
+    "Es falso: el área permanece igual porque se conserva la forma.",
+    "Es verdadero: el perímetro y el área cambian siempre por el mismo factor."
+   ],
+   "correct_option": "Es falso: el área se multiplica por $2\\cdot2=4$.",
+   "difficulty": 1150,
+   "competencia": "argumentacion",
+   "contexto": "personal",
+   "generico": true,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "transformaciones en el plano",
+   "content": "La figura muestra un triángulo y su imagen al trasladarlo mediante el vector $(4,1)$. Un estudiante afirma que el triángulo trasladado tiene mayor área porque está más lejos del origen. ¿Qué razón permite rechazar la afirmación?",
+   "options": [
+    "Todo triángulo tiene la misma área sin importar sus lados.",
+    "Una traslación conserva las distancias y el área, aunque cambie la posición.",
+    "Alejarse del origen disminuye siempre el área.",
+    "Una traslación multiplica cada lado por la longitud del vector."
+   ],
+   "correct_option": "Una traslación conserva las distancias y el área, aunque cambie la posición.",
+   "difficulty": 1300,
+   "image": "geometria_01_18.png",
+   "competencia": "argumentacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "propia"
+  }
+ ]
+}

@@ -1,0 +1,2009 @@
+[
+ {
+  "id": "trig1",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulo rectángulo",
+  "subtema": "teorema de Pitágoras",
+  "duda": null
+ },
+ {
+  "id": "trig2",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulo rectángulo",
+  "subtema": "razones trigonométricas",
+  "duda": null
+ },
+ {
+  "id": "trig3",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulo rectángulo",
+  "subtema": "teorema de Pitágoras",
+  "duda": "ERROR: las opciones $8$ y $\\sqrt{64}$ son equivalentes y ambas correctas."
+ },
+ {
+  "id": "trig4",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulo rectángulo",
+  "subtema": "teorema de Pitágoras",
+  "duda": null
+ },
+ {
+  "id": "trig5",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulo rectángulo",
+  "subtema": "razones trigonométricas",
+  "duda": null
+ },
+ {
+  "id": "trig6",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulo rectángulo",
+  "subtema": "razones trigonométricas",
+  "duda": null
+ },
+ {
+  "id": "trig7",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulo rectángulo",
+  "subtema": "razones trigonométricas",
+  "duda": null
+ },
+ {
+  "id": "trig8",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulo rectángulo",
+  "subtema": "ángulos de elevación y depresión",
+  "duda": null
+ },
+ {
+  "id": "trig9",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Ángulos y su medida",
+  "subtema": "grados y radianes",
+  "duda": null
+ },
+ {
+  "id": "trig10",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N2",
+  "tema": "Funciones trigonométricas",
+  "subtema": "círculo unitario y signos",
+  "duda": null
+ },
+ {
+  "id": "trig11",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N3",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "subtema": "identidades fundamentales",
+  "duda": null
+ },
+ {
+  "id": "trig12",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulo rectángulo",
+  "subtema": "razones trigonométricas",
+  "duda": "La regla 7 exige un ángulo agudo, pero el enunciado no lo restringe; se propone razones trigonométricas porque pide un posible ángulo y la clave es 60°."
+ },
+ {
+  "id": "trig13",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulo rectángulo",
+  "subtema": "teorema de Pitágoras",
+  "duda": null
+ },
+ {
+  "id": "trig14",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulo rectángulo",
+  "subtema": "razones trigonométricas",
+  "duda": null
+ },
+ {
+  "id": "trig15",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N2",
+  "tema": "Funciones trigonométricas",
+  "subtema": "círculo unitario y signos",
+  "duda": null
+ },
+ {
+  "id": "trig16",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Ángulos y su medida",
+  "subtema": "grados y radianes",
+  "duda": null
+ },
+ {
+  "id": "trig17",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulo rectángulo",
+  "subtema": "razones trigonométricas",
+  "duda": null
+ },
+ {
+  "id": "trig18",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulo rectángulo",
+  "subtema": "ángulos de elevación y depresión",
+  "duda": null
+ },
+ {
+  "id": "trig19",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulo rectángulo",
+  "subtema": "razones trigonométricas",
+  "duda": null
+ },
+ {
+  "id": "trig20",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N2",
+  "tema": "Funciones trigonométricas",
+  "subtema": "círculo unitario y signos",
+  "duda": null
+ },
+ {
+  "id": "trig21",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulo rectángulo",
+  "subtema": "razones trigonométricas",
+  "duda": "Coinciden las reglas 7 (ángulo agudo con razón dada) y 10 (resuelve para x); se aplica primero la regla 7."
+ },
+ {
+  "id": "trig22",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulo rectángulo",
+  "subtema": "resolución de triángulos rectángulos",
+  "duda": null
+ },
+ {
+  "id": "trig23",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Ángulos y su medida",
+  "subtema": "grados y radianes",
+  "duda": null
+ },
+ {
+  "id": "trig24",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N2",
+  "tema": "Funciones trigonométricas",
+  "subtema": "círculo unitario y signos",
+  "duda": null
+ },
+ {
+  "id": "trig25",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N3",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "subtema": "identidades fundamentales",
+  "duda": null
+ },
+ {
+  "id": "trig26",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulo rectángulo",
+  "subtema": "razones trigonométricas",
+  "duda": null
+ },
+ {
+  "id": "trig27",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Ángulos y su medida",
+  "subtema": "arco y sector",
+  "duda": null
+ },
+ {
+  "id": "trig28",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N2",
+  "tema": "Funciones trigonométricas",
+  "subtema": "círculo unitario y signos",
+  "duda": null
+ },
+ {
+  "id": "trig29",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulo rectángulo",
+  "subtema": "resolución de triángulos rectángulos",
+  "duda": null
+ },
+ {
+  "id": "trig30",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N3",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "subtema": "reducción al primer cuadrante",
+  "duda": null
+ },
+ {
+  "id": "trig31",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulo rectángulo",
+  "subtema": "razones trigonométricas",
+  "duda": null
+ },
+ {
+  "id": "trig32",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N2",
+  "tema": "Funciones trigonométricas",
+  "subtema": "círculo unitario y signos",
+  "duda": null
+ },
+ {
+  "id": "trig33",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulo rectángulo",
+  "subtema": "ángulos de elevación y depresión",
+  "duda": null
+ },
+ {
+  "id": "trig34",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Ángulos y su medida",
+  "subtema": "grados y radianes",
+  "duda": null
+ },
+ {
+  "id": "trig35",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N2",
+  "tema": "Funciones trigonométricas",
+  "subtema": "gráficas y transformaciones",
+  "duda": null
+ },
+ {
+  "id": "trig36",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N3",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "subtema": "identidades fundamentales",
+  "duda": null
+ },
+ {
+  "id": "trig37",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N2",
+  "tema": "Funciones trigonométricas",
+  "subtema": "círculo unitario y signos",
+  "duda": null
+ },
+ {
+  "id": "trig38",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulo rectángulo",
+  "subtema": "razones trigonométricas",
+  "duda": null
+ },
+ {
+  "id": "trig39",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulo rectángulo",
+  "subtema": "ángulos de elevación y depresión",
+  "duda": null
+ },
+ {
+  "id": "trig40",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N3",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "subtema": "reducción al primer cuadrante",
+  "duda": null
+ },
+ {
+  "id": "trig41",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulo rectángulo",
+  "subtema": "razones trigonométricas",
+  "duda": null
+ },
+ {
+  "id": "trig42",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N2",
+  "tema": "Funciones trigonométricas",
+  "subtema": "gráficas y transformaciones",
+  "duda": null
+ },
+ {
+  "id": "trig43",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N3",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "subtema": "ecuaciones trigonométricas",
+  "duda": null
+ },
+ {
+  "id": "trig44",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulos oblicuángulos",
+  "subtema": "ley del coseno",
+  "duda": null
+ },
+ {
+  "id": "trig45",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Ángulos y su medida",
+  "subtema": "grados y radianes",
+  "duda": null
+ },
+ {
+  "id": "trig46",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N2",
+  "tema": "Funciones trigonométricas",
+  "subtema": "círculo unitario y signos",
+  "duda": null
+ },
+ {
+  "id": "trig47",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N3",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "subtema": "reducción al primer cuadrante",
+  "duda": null
+ },
+ {
+  "id": "trig48",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulo rectángulo",
+  "subtema": "teorema de Pitágoras",
+  "duda": null
+ },
+ {
+  "id": "trig49",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulo rectángulo",
+  "subtema": "razones trigonométricas",
+  "duda": null
+ },
+ {
+  "id": "trig50",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N2",
+  "tema": "Funciones trigonométricas",
+  "subtema": "círculo unitario y signos",
+  "duda": null
+ },
+ {
+  "id": "trig51",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulo rectángulo",
+  "subtema": "teorema de Pitágoras",
+  "duda": null
+ },
+ {
+  "id": "trig52",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N3",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "subtema": "reducción al primer cuadrante",
+  "duda": null
+ },
+ {
+  "id": "trig53",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N2",
+  "tema": "Funciones trigonométricas",
+  "subtema": "círculo unitario y signos",
+  "duda": null
+ },
+ {
+  "id": "trig54",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulo rectángulo",
+  "subtema": "resolución de triángulos rectángulos",
+  "duda": null
+ },
+ {
+  "id": "trig55",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Ángulos y su medida",
+  "subtema": "grados y radianes",
+  "duda": null
+ },
+ {
+  "id": "trig56",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N3",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "subtema": "identidades fundamentales",
+  "duda": null
+ },
+ {
+  "id": "trig57",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulo rectángulo",
+  "subtema": "razones trigonométricas",
+  "duda": null
+ },
+ {
+  "id": "trig58",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N2",
+  "tema": "Funciones trigonométricas",
+  "subtema": "círculo unitario y signos",
+  "duda": null
+ },
+ {
+  "id": "trig59",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulo rectángulo",
+  "subtema": "teorema de Pitágoras",
+  "duda": null
+ },
+ {
+  "id": "trig60",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N2",
+  "tema": "Funciones trigonométricas",
+  "subtema": "círculo unitario y signos",
+  "duda": null
+ },
+ {
+  "id": "trig61",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N3",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "subtema": "ecuaciones trigonométricas",
+  "duda": null
+ },
+ {
+  "id": "trig62",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulos oblicuángulos",
+  "subtema": "ley del seno",
+  "duda": null
+ },
+ {
+  "id": "trig63",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N3",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "subtema": "reducción al primer cuadrante",
+  "duda": null
+ },
+ {
+  "id": "trig64",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N2",
+  "tema": "Funciones trigonométricas",
+  "subtema": "gráficas y transformaciones",
+  "duda": null
+ },
+ {
+  "id": "trig65",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulo rectángulo",
+  "subtema": "razones trigonométricas",
+  "duda": "ERROR: las opciones 1/√3 y √3/3 son equivalentes y ambas correctas."
+ },
+ {
+  "id": "trig66",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N2",
+  "tema": "Funciones trigonométricas",
+  "subtema": "círculo unitario y signos",
+  "duda": null
+ },
+ {
+  "id": "trig67",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulo rectángulo",
+  "subtema": "resolución de triángulos rectángulos",
+  "duda": null
+ },
+ {
+  "id": "trig68",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Ángulos y su medida",
+  "subtema": "grados y radianes",
+  "duda": null
+ },
+ {
+  "id": "trig69",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N3",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "subtema": "ángulo doble y medio",
+  "duda": null
+ },
+ {
+  "id": "trig70",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N2",
+  "tema": "Funciones trigonométricas",
+  "subtema": "círculo unitario y signos",
+  "duda": null
+ },
+ {
+  "id": "trig71",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulos oblicuángulos",
+  "subtema": "ley del coseno",
+  "duda": null
+ },
+ {
+  "id": "trig72",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N3",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "subtema": "reducción al primer cuadrante",
+  "duda": null
+ },
+ {
+  "id": "trig73",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N2",
+  "tema": "Funciones trigonométricas",
+  "subtema": "círculo unitario y signos",
+  "duda": null
+ },
+ {
+  "id": "trig74",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N3",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "subtema": "identidades fundamentales",
+  "duda": null
+ },
+ {
+  "id": "trig75",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulo rectángulo",
+  "subtema": "resolución de triángulos rectángulos",
+  "duda": null
+ },
+ {
+  "id": "trig76",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Ángulos y su medida",
+  "subtema": "grados y radianes",
+  "duda": null
+ },
+ {
+  "id": "trig77",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N3",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "subtema": "identidades fundamentales",
+  "duda": null
+ },
+ {
+  "id": "trig78",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N2",
+  "tema": "Funciones trigonométricas",
+  "subtema": "círculo unitario y signos",
+  "duda": null
+ },
+ {
+  "id": "trig79",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N3",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "subtema": "ecuaciones trigonométricas",
+  "duda": null
+ },
+ {
+  "id": "trig80",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulo rectángulo",
+  "subtema": "ángulos de elevación y depresión",
+  "duda": null
+ },
+ {
+  "id": "trig81",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N3",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "subtema": "ángulo doble y medio",
+  "duda": null
+ },
+ {
+  "id": "trig82",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N2",
+  "tema": "Funciones trigonométricas",
+  "subtema": "círculo unitario y signos",
+  "duda": null
+ },
+ {
+  "id": "trig83",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N2",
+  "tema": "Funciones trigonométricas",
+  "subtema": "círculo unitario y signos",
+  "duda": null
+ },
+ {
+  "id": "trig84",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulo rectángulo",
+  "subtema": "ángulos de elevación y depresión",
+  "duda": null
+ },
+ {
+  "id": "trig85",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Ángulos y su medida",
+  "subtema": "grados y radianes",
+  "duda": null
+ },
+ {
+  "id": "trig86",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N3",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "subtema": "identidades fundamentales",
+  "duda": null
+ },
+ {
+  "id": "trig87",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N2",
+  "tema": "Funciones trigonométricas",
+  "subtema": "círculo unitario y signos",
+  "duda": null
+ },
+ {
+  "id": "trig88",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulos oblicuángulos",
+  "subtema": "ley del coseno",
+  "duda": null
+ },
+ {
+  "id": "trig89",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N3",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "subtema": "reducción al primer cuadrante",
+  "duda": null
+ },
+ {
+  "id": "trig90",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N2",
+  "tema": "Funciones trigonométricas",
+  "subtema": "círculo unitario y signos",
+  "duda": null
+ },
+ {
+  "id": "trig91",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N3",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "subtema": "ecuaciones trigonométricas",
+  "duda": null
+ },
+ {
+  "id": "trig92",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulo rectángulo",
+  "subtema": "ángulos de elevación y depresión",
+  "duda": "ERROR: suponiendo desplazamiento horizontal hacia la base, h=100·tan(20°)·tan(35°)/(tan(35°)−tan(20°)) ≈ 75.80 m, no 102.2 m; además la regla 14 señala dos observaciones como caso dudoso."
+ },
+ {
+  "id": "trig93",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Ángulos y su medida",
+  "subtema": "grados y radianes",
+  "duda": null
+ },
+ {
+  "id": "trig94",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N3",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "subtema": "identidades fundamentales",
+  "duda": null
+ },
+ {
+  "id": "trig95",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N2",
+  "tema": "Funciones trigonométricas",
+  "subtema": "círculo unitario y signos",
+  "duda": null
+ },
+ {
+  "id": "trig96",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N2",
+  "tema": "Funciones trigonométricas",
+  "subtema": "círculo unitario y signos",
+  "duda": null
+ },
+ {
+  "id": "trig97",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N3",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "subtema": "identidades fundamentales",
+  "duda": null
+ },
+ {
+  "id": "trig98",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulo rectángulo",
+  "subtema": "resolución de triángulos rectángulos",
+  "duda": "ERROR: 12/sen(40°) ≈ 18.6687 m; redondeado a dos decimales es 18.67 m, mientras que la clave 18.66 m parece truncada."
+ },
+ {
+  "id": "trig99",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N3",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "subtema": "suma y diferencia de ángulos",
+  "duda": "La regla 14 señala el ángulo triple como caso sin asignación directa; se propone suma y diferencia de ángulos porque sin(3x) se obtiene al expandir sin(2x+x), aunque no hay subtema de ángulo triple."
+ },
+ {
+  "id": "trig100",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulos oblicuángulos",
+  "subtema": "ley del coseno",
+  "duda": null
+ },
+ {
+  "id": "trig101",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Ángulos y su medida",
+  "subtema": "grados y radianes",
+  "duda": null
+ },
+ {
+  "id": "trig102",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N3",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "subtema": "identidades fundamentales",
+  "duda": null
+ },
+ {
+  "id": "trig103",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N2",
+  "tema": "Funciones trigonométricas",
+  "subtema": "círculo unitario y signos",
+  "duda": null
+ },
+ {
+  "id": "q21",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "La derivada",
+  "subtema": "reglas de derivación",
+  "duda": null
+ },
+ {
+  "id": "q22",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "La derivada",
+  "subtema": "derivadas de funciones trascendentes",
+  "duda": null
+ },
+ {
+  "id": "q23",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "La derivada",
+  "subtema": "derivadas de funciones trascendentes",
+  "duda": null
+ },
+ {
+  "id": "q24",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "La derivada",
+  "subtema": "derivadas de funciones trascendentes",
+  "duda": null
+ },
+ {
+  "id": "q25",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "La derivada",
+  "subtema": "reglas de derivación",
+  "duda": null
+ },
+ {
+  "id": "q26",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "La derivada",
+  "subtema": "derivadas de funciones trascendentes",
+  "duda": null
+ },
+ {
+  "id": "q27",
+  "banco": "calculo_diferencial",
+  "grado": "universidad",
+  "nivel": null,
+  "tema": null,
+  "subtema": null,
+  "duda": null
+ },
+ {
+  "id": "q28",
+  "banco": "calculo_diferencial",
+  "grado": "universidad",
+  "nivel": null,
+  "tema": null,
+  "subtema": null,
+  "duda": null
+ },
+ {
+  "id": "q29",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N3",
+  "tema": "Límites y continuidad",
+  "subtema": "cálculo de límites",
+  "duda": "Coinciden las reglas 7 (otro \\lim) y 9 (definición de derivada como límite); se aplica primero la regla 7."
+ },
+ {
+  "id": "q30",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "La derivada",
+  "subtema": "definición y recta tangente",
+  "duda": null
+ },
+ {
+  "id": "q31",
+  "banco": "calculo_diferencial",
+  "grado": "universidad",
+  "nivel": null,
+  "tema": null,
+  "subtema": null,
+  "duda": null
+ },
+ {
+  "id": "q32",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "Aplicaciones de la derivada",
+  "subtema": "extremos y optimización",
+  "duda": null
+ },
+ {
+  "id": "q33",
+  "banco": "calculo_diferencial",
+  "grado": "universidad",
+  "nivel": null,
+  "tema": null,
+  "subtema": null,
+  "duda": null
+ },
+ {
+  "id": "q34",
+  "banco": "calculo_diferencial",
+  "grado": "universidad",
+  "nivel": null,
+  "tema": null,
+  "subtema": null,
+  "duda": null
+ },
+ {
+  "id": "q35",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "La derivada",
+  "subtema": "reglas de derivación",
+  "duda": null
+ },
+ {
+  "id": "q36",
+  "banco": "calculo_diferencial",
+  "grado": "universidad",
+  "nivel": null,
+  "tema": null,
+  "subtema": null,
+  "duda": null
+ },
+ {
+  "id": "q37",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "Aplicaciones de la derivada",
+  "subtema": "extremos y optimización",
+  "duda": null
+ },
+ {
+  "id": "q38",
+  "banco": "calculo_diferencial",
+  "grado": "universidad",
+  "nivel": null,
+  "tema": null,
+  "subtema": null,
+  "duda": null
+ },
+ {
+  "id": "q39",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "La derivada",
+  "subtema": "definición y recta tangente",
+  "duda": "Ninguna regla menciona directamente la no derivabilidad de |x| sin relacionarla con continuidad; se propone definición y recta tangente por el límite de pendientes en x=0."
+ },
+ {
+  "id": "q40",
+  "banco": "calculo_diferencial",
+  "grado": "universidad",
+  "nivel": null,
+  "tema": null,
+  "subtema": null,
+  "duda": null
+ },
+ {
+  "id": "cd_q41",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N2",
+  "tema": "Funciones",
+  "subtema": "clasificación y propiedades",
+  "duda": null
+ },
+ {
+  "id": "cd_q42",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N2",
+  "tema": "Funciones",
+  "subtema": "clasificación y propiedades",
+  "duda": null
+ },
+ {
+  "id": "cd_q43",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N2",
+  "tema": "Funciones",
+  "subtema": "composición e inversa",
+  "duda": null
+ },
+ {
+  "id": "cd_q44",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N2",
+  "tema": "Funciones",
+  "subtema": "composición e inversa",
+  "duda": null
+ },
+ {
+  "id": "cd_q45",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N2",
+  "tema": "Funciones",
+  "subtema": "clasificación y propiedades",
+  "duda": null
+ },
+ {
+  "id": "cd_q46",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N2",
+  "tema": "Funciones",
+  "subtema": "composición e inversa",
+  "duda": null
+ },
+ {
+  "id": "cd_q47",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N3",
+  "tema": "Límites y continuidad",
+  "subtema": "límites al infinito y asíntotas",
+  "duda": null
+ },
+ {
+  "id": "cd_q48",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N2",
+  "tema": "Funciones",
+  "subtema": "clasificación y propiedades",
+  "duda": null
+ },
+ {
+  "id": "cd_q49",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N2",
+  "tema": "Funciones",
+  "subtema": "composición e inversa",
+  "duda": null
+ },
+ {
+  "id": "cd_q50",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N2",
+  "tema": "Funciones",
+  "subtema": "clasificación y propiedades",
+  "duda": null
+ },
+ {
+  "id": "cd_q51",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N2",
+  "tema": "Funciones",
+  "subtema": "composición e inversa",
+  "duda": null
+ },
+ {
+  "id": "cd_q52",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N2",
+  "tema": "Funciones",
+  "subtema": "clasificación y propiedades",
+  "duda": null
+ },
+ {
+  "id": "cd_q53",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N2",
+  "tema": "Funciones",
+  "subtema": "transformaciones de gráficas",
+  "duda": null
+ },
+ {
+  "id": "cd_q54",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N3",
+  "tema": "Límites y continuidad",
+  "subtema": "límites al infinito y asíntotas",
+  "duda": null
+ },
+ {
+  "id": "cd_q55",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N2",
+  "tema": "Funciones",
+  "subtema": "clasificación y propiedades",
+  "duda": "Ninguna regla clasifica directamente la simplificación algebraica de una función racional; se propone clasificación y propiedades, pero también podría usarse para estudiar continuidad."
+ },
+ {
+  "id": "cd_q56",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N2",
+  "tema": "Funciones",
+  "subtema": "dominio y rango",
+  "duda": null
+ },
+ {
+  "id": "cd_q57",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N2",
+  "tema": "Funciones",
+  "subtema": "dominio y rango",
+  "duda": null
+ },
+ {
+  "id": "cd_q58",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N2",
+  "tema": "Funciones",
+  "subtema": "dominio y rango",
+  "duda": null
+ },
+ {
+  "id": "cd_q59",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N2",
+  "tema": "Funciones",
+  "subtema": "dominio y rango",
+  "duda": null
+ },
+ {
+  "id": "cd_q60",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N2",
+  "tema": "Funciones",
+  "subtema": "dominio y rango",
+  "duda": null
+ },
+ {
+  "id": "cd_q61",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N2",
+  "tema": "Funciones",
+  "subtema": "dominio y rango",
+  "duda": null
+ },
+ {
+  "id": "cd_q62",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N2",
+  "tema": "Funciones",
+  "subtema": "dominio y rango",
+  "duda": null
+ },
+ {
+  "id": "cd_q63",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N2",
+  "tema": "Funciones",
+  "subtema": "dominio y rango",
+  "duda": null
+ },
+ {
+  "id": "cd_q64",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N2",
+  "tema": "Funciones",
+  "subtema": "dominio y rango",
+  "duda": null
+ },
+ {
+  "id": "cd_q65",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N2",
+  "tema": "Funciones",
+  "subtema": "dominio y rango",
+  "duda": null
+ },
+ {
+  "id": "cd_q66",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N2",
+  "tema": "Funciones",
+  "subtema": "dominio y rango",
+  "duda": null
+ },
+ {
+  "id": "cd_q67",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N2",
+  "tema": "Funciones",
+  "subtema": "dominio y rango",
+  "duda": null
+ },
+ {
+  "id": "cd_q68",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N3",
+  "tema": "Límites y continuidad",
+  "subtema": "cálculo de límites",
+  "duda": null
+ },
+ {
+  "id": "cd_q69",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N3",
+  "tema": "Límites y continuidad",
+  "subtema": "cálculo de límites",
+  "duda": null
+ },
+ {
+  "id": "cd_q70",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N3",
+  "tema": "Límites y continuidad",
+  "subtema": "límites al infinito y asíntotas",
+  "duda": null
+ },
+ {
+  "id": "cd_q71",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N3",
+  "tema": "Límites y continuidad",
+  "subtema": "cálculo de límites",
+  "duda": null
+ },
+ {
+  "id": "cd_q72",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N3",
+  "tema": "Límites y continuidad",
+  "subtema": "límites al infinito y asíntotas",
+  "duda": null
+ },
+ {
+  "id": "cd_q73",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N3",
+  "tema": "Límites y continuidad",
+  "subtema": "cálculo de límites",
+  "duda": null
+ },
+ {
+  "id": "cd_q74",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N3",
+  "tema": "Límites y continuidad",
+  "subtema": "cálculo de límites",
+  "duda": null
+ },
+ {
+  "id": "cd_q75",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N3",
+  "tema": "Límites y continuidad",
+  "subtema": "cálculo de límites",
+  "duda": null
+ },
+ {
+  "id": "cd_q76",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N3",
+  "tema": "Límites y continuidad",
+  "subtema": "cálculo de límites",
+  "duda": null
+ },
+ {
+  "id": "cd_q77",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N3",
+  "tema": "Límites y continuidad",
+  "subtema": "límites al infinito y asíntotas",
+  "duda": null
+ },
+ {
+  "id": "cd_q78",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N3",
+  "tema": "Límites y continuidad",
+  "subtema": "cálculo de límites",
+  "duda": null
+ },
+ {
+  "id": "cd_q79",
+  "banco": "calculo_diferencial",
+  "grado": "universidad",
+  "nivel": null,
+  "tema": null,
+  "subtema": null,
+  "duda": null
+ },
+ {
+  "id": "cd_q80",
+  "banco": "calculo_diferencial",
+  "grado": "universidad",
+  "nivel": null,
+  "tema": null,
+  "subtema": null,
+  "duda": null
+ },
+ {
+  "id": "q81",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N3",
+  "tema": "Límites y continuidad",
+  "subtema": "cálculo de límites",
+  "duda": null
+ },
+ {
+  "id": "q82",
+  "banco": "calculo_diferencial",
+  "grado": "universidad",
+  "nivel": null,
+  "tema": null,
+  "subtema": null,
+  "duda": null
+ },
+ {
+  "id": "q83",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N3",
+  "tema": "Límites y continuidad",
+  "subtema": "cálculo de límites",
+  "duda": null
+ },
+ {
+  "id": "q84",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N3",
+  "tema": "Límites y continuidad",
+  "subtema": "límites al infinito y asíntotas",
+  "duda": null
+ },
+ {
+  "id": "q85",
+  "banco": "calculo_diferencial",
+  "grado": "universidad",
+  "nivel": null,
+  "tema": null,
+  "subtema": null,
+  "duda": null
+ },
+ {
+  "id": "q86",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N3",
+  "tema": "Límites y continuidad",
+  "subtema": "cálculo de límites",
+  "duda": "Coinciden las reglas 7 (otro \\lim) y 8 (continuidad); se aplica primero la regla 7 aunque el propósito es caracterizar continuidad."
+ },
+ {
+  "id": "q87",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N3",
+  "tema": "Límites y continuidad",
+  "subtema": "continuidad",
+  "duda": null
+ },
+ {
+  "id": "q88",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N3",
+  "tema": "Límites y continuidad",
+  "subtema": "continuidad",
+  "duda": null
+ },
+ {
+  "id": "q89",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N3",
+  "tema": "Límites y continuidad",
+  "subtema": "continuidad",
+  "duda": null
+ },
+ {
+  "id": "q90",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "La derivada",
+  "subtema": "definición y recta tangente",
+  "duda": null
+ },
+ {
+  "id": "q91",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N3",
+  "tema": "Límites y continuidad",
+  "subtema": "continuidad",
+  "duda": "Coinciden las reglas 8 (continuidad) y 9 (relación entre derivable y continua); se aplica primero la regla 8."
+ },
+ {
+  "id": "q92",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N3",
+  "tema": "Límites y continuidad",
+  "subtema": "continuidad",
+  "duda": null
+ },
+ {
+  "id": "q93",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N3",
+  "tema": "Límites y continuidad",
+  "subtema": "continuidad",
+  "duda": null
+ },
+ {
+  "id": "q94",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "La derivada",
+  "subtema": "derivadas de funciones trascendentes",
+  "duda": null
+ },
+ {
+  "id": "q95",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "La derivada",
+  "subtema": "derivadas de funciones trascendentes",
+  "duda": null
+ },
+ {
+  "id": "q96",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "La derivada",
+  "subtema": "derivadas de funciones trascendentes",
+  "duda": null
+ },
+ {
+  "id": "q97",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "La derivada",
+  "subtema": "derivadas de funciones trascendentes",
+  "duda": null
+ },
+ {
+  "id": "q98",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "La derivada",
+  "subtema": "reglas de derivación",
+  "duda": null
+ },
+ {
+  "id": "q99",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "La derivada",
+  "subtema": "regla de la cadena",
+  "duda": null
+ },
+ {
+  "id": "q100",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "La derivada",
+  "subtema": "regla de la cadena",
+  "duda": null
+ },
+ {
+  "id": "q101",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "La derivada",
+  "subtema": "regla de la cadena",
+  "duda": null
+ },
+ {
+  "id": "q102",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "La derivada",
+  "subtema": "regla de la cadena",
+  "duda": null
+ },
+ {
+  "id": "q103",
+  "banco": "calculo_diferencial",
+  "grado": "universidad",
+  "nivel": null,
+  "tema": null,
+  "subtema": null,
+  "duda": null
+ },
+ {
+  "id": "q104",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "La derivada",
+  "subtema": "regla de la cadena",
+  "duda": null
+ },
+ {
+  "id": "q105",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "La derivada",
+  "subtema": "reglas de derivación",
+  "duda": null
+ },
+ {
+  "id": "q106",
+  "banco": "calculo_diferencial",
+  "grado": "universidad",
+  "nivel": null,
+  "tema": null,
+  "subtema": null,
+  "duda": null
+ },
+ {
+  "id": "q107",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "La derivada",
+  "subtema": "derivadas de funciones trascendentes",
+  "duda": null
+ },
+ {
+  "id": "q108",
+  "banco": "calculo_diferencial",
+  "grado": "universidad",
+  "nivel": null,
+  "tema": null,
+  "subtema": null,
+  "duda": null
+ },
+ {
+  "id": "q109",
+  "banco": "calculo_diferencial",
+  "grado": "universidad",
+  "nivel": null,
+  "tema": null,
+  "subtema": null,
+  "duda": null
+ },
+ {
+  "id": "q110",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "La derivada",
+  "subtema": "reglas de derivación",
+  "duda": null
+ },
+ {
+  "id": "q111",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "La derivada",
+  "subtema": "reglas de derivación",
+  "duda": null
+ },
+ {
+  "id": "q112",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "La derivada",
+  "subtema": "regla de la cadena",
+  "duda": null
+ },
+ {
+  "id": "q113",
+  "banco": "calculo_diferencial",
+  "grado": "universidad",
+  "nivel": null,
+  "tema": null,
+  "subtema": null,
+  "duda": null
+ },
+ {
+  "id": "q114",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "Aplicaciones de la derivada",
+  "subtema": "movimiento y razón de cambio",
+  "duda": null
+ },
+ {
+  "id": "q115",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "Aplicaciones de la derivada",
+  "subtema": "movimiento y razón de cambio",
+  "duda": null
+ },
+ {
+  "id": "q116",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "Aplicaciones de la derivada",
+  "subtema": "movimiento y razón de cambio",
+  "duda": null
+ },
+ {
+  "id": "q117",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "Aplicaciones de la derivada",
+  "subtema": "movimiento y razón de cambio",
+  "duda": null
+ },
+ {
+  "id": "q118",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "Aplicaciones de la derivada",
+  "subtema": "movimiento y razón de cambio",
+  "duda": null
+ },
+ {
+  "id": "q119",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "La derivada",
+  "subtema": "tasa media e instantánea",
+  "duda": null
+ },
+ {
+  "id": "q120",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "Aplicaciones de la derivada",
+  "subtema": "movimiento y razón de cambio",
+  "duda": null
+ },
+ {
+  "id": "q121",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "Aplicaciones de la derivada",
+  "subtema": "movimiento y razón de cambio",
+  "duda": null
+ },
+ {
+  "id": "q122",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "La derivada",
+  "subtema": "definición y recta tangente",
+  "duda": null
+ },
+ {
+  "id": "q123",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "Aplicaciones de la derivada",
+  "subtema": "movimiento y razón de cambio",
+  "duda": null
+ },
+ {
+  "id": "q124",
+  "banco": "calculo_diferencial",
+  "grado": "universidad",
+  "nivel": null,
+  "tema": null,
+  "subtema": null,
+  "duda": null
+ },
+ {
+  "id": "q125",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "Aplicaciones de la derivada",
+  "subtema": "movimiento y razón de cambio",
+  "duda": null
+ },
+ {
+  "id": "q126",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "Aplicaciones de la derivada",
+  "subtema": "extremos y optimización",
+  "duda": null
+ },
+ {
+  "id": "q127",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "Aplicaciones de la derivada",
+  "subtema": "extremos y optimización",
+  "duda": null
+ },
+ {
+  "id": "q128",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "Aplicaciones de la derivada",
+  "subtema": "extremos y optimización",
+  "duda": null
+ },
+ {
+  "id": "q129",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "Aplicaciones de la derivada",
+  "subtema": "extremos y optimización",
+  "duda": null
+ },
+ {
+  "id": "q130",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "Aplicaciones de la derivada",
+  "subtema": "extremos y optimización",
+  "duda": null
+ },
+ {
+  "id": "q131",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "Aplicaciones de la derivada",
+  "subtema": "extremos y optimización",
+  "duda": null
+ },
+ {
+  "id": "q132",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "Aplicaciones de la derivada",
+  "subtema": "crecimiento y concavidad",
+  "duda": null
+ },
+ {
+  "id": "q133",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "Aplicaciones de la derivada",
+  "subtema": "crecimiento y concavidad",
+  "duda": null
+ },
+ {
+  "id": "q134",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "Aplicaciones de la derivada",
+  "subtema": "extremos y optimización",
+  "duda": null
+ },
+ {
+  "id": "q135",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "Aplicaciones de la derivada",
+  "subtema": "crecimiento y concavidad",
+  "duda": null
+ },
+ {
+  "id": "q136",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "Aplicaciones de la derivada",
+  "subtema": "crecimiento y concavidad",
+  "duda": null
+ },
+ {
+  "id": "q137",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "Aplicaciones de la derivada",
+  "subtema": "extremos y optimización",
+  "duda": null
+ },
+ {
+  "id": "q138",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "Aplicaciones de la derivada",
+  "subtema": "crecimiento y concavidad",
+  "duda": null
+ },
+ {
+  "id": "q139",
+  "banco": "calculo_diferencial",
+  "grado": "universidad",
+  "nivel": null,
+  "tema": null,
+  "subtema": null,
+  "duda": null
+ },
+ {
+  "id": "q140",
+  "banco": "calculo_diferencial",
+  "grado": "11",
+  "nivel": "N4",
+  "tema": "Aplicaciones de la derivada",
+  "subtema": "extremos y optimización",
+  "duda": null
+ }
+]

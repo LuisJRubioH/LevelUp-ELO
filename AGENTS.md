@@ -69,6 +69,7 @@ python scripts/db_sync_check.py          # if a repository changed (mandatory)
 python scripts/validate_bank.py          # if items/ changed
 python scripts/build_epa8_bank.py --check   # if items/ changed (spec 008 FR-012)
 python scripts/build_olympiad_bank.py --check   # if items/ changed (spec 008 FR-039)
+python scripts/build_saber11_bank.py --check    # if items/ changed (spec 008 FR-064)
 cd frontend && pnpm run build            # if frontend/ changed
 python scripts/check_traceability.py     # if specs/ or a test it cites changed (--run: also runs them)
 black --check --line-length=100 src/ tests/ scripts/
@@ -83,6 +84,7 @@ python scripts/db_sync_check.py
 python scripts/validate_bank.py
 python scripts/build_epa8_bank.py --check
 python scripts/build_olympiad_bank.py --check
+python scripts/build_saber11_bank.py --check
 Push-Location frontend; pnpm run build; Pop-Location
 ```
 
@@ -602,6 +604,26 @@ every match is unrated with reason `exhibition`, closed like `daily_cap`.
     grow.
   - `test_every_focal_misconception_is_distinct` only catches LITERAL collisions; two nodes
     teaching the same error under different tags must be caught in review.
+- **V2-R19 — Graph items (spec 003 G1, G2).** A practice, diagnostic or post-diagnostic item may be
+  `kind: "graph"`: a public `graph` object (`variant` `point` | `curve` | `tangent`, `view` with
+  `x`, `y`, `step` — numbers or `"pi/6"`-style strings — and per variant `handles`, `family` +
+  `params` + `data` + `display_tolerance`, or `family` + `fixed` + `at` + `slope_step` +
+  `slope_range`) and three server-only keys: `reference` (a flat list of numbers that must be on
+  the grid and graded right), `tolerance`, `named_errors` (`answer`, `misconception`, `feedback`
+  — a key of the node's `feedback`). Families: `linear`, `quadratic`, `cubic`, `sine`, `cosine`,
+  `exponential`, `logarithmic` (`src/domain/learning/graph.py`, mirrored in
+  `frontend/src/components/Graph/families.ts`; a new family goes in both and in
+  `tests/fixtures/graph_family_samples.json`). A curve is graded by the data points it passes
+  through, never by equal parameters (N14). A bad item stops the catalogue from loading (FR-081).
+  `content["explore_graph"]` (variant `explore`) draws a graph with no question in «explorar»:
+  nothing is sent. G2 adds three variants on the same engine: `conic` (`conic` circle | ellipse |
+  parabola | hyperbola, `orientation` for the last two, optional `p_step`; answer `h;k;sizes`, `a`
+  the horizontal semi-axis, `b` the vertical; graded value by value; residual
+  `graph.conic_residual` ↔ `families.ts::conicResidual`, fixture key `conics`), `model` (as
+  `curve` without `display_tolerance`; graded by the RMS vertical distance ≤ `tolerance`; the
+  browser's meter shows that distance and sends nothing) and `derivative` (`family` + `fixed` +
+  `xs`, 3–9 abscissas; one height per abscissa, within `tolerance` of f′ and with its sign).
+  Examples: `tests/graph_items.py`.
 
 ---
 
@@ -785,6 +807,15 @@ editing a source bank, the table or an own item: run the generator, then
 `python scripts/update_id_manifest.py`; CI runs `--check`. An id that stops being produced is
 written back retired (FR-011). Their lessons are Álgebra básica's route with its progress (spec 003
 OL, `lesson_course`).
+
+**Saber 11** (spec 008 S11): «Saber 11 — Matemáticas», `items/bank/saber11_matematicas.json`, is
+`scripts/build_saber11_bank.py`'s output from the batches in `items/source/saber11/` (format:
+`Implementacion/encargos/ENCARGO_02_saber11_matematicas.md`) — never edit it by hand. Topics are
+the Icfes categories and subtopics their closed list (`src/domain/bank/saber11.py`); competence,
+context and generic content become readable tags; an id is `S11-<hash of topic, statement,
+options>`; a question carrying `duda` waits outside the bank; images become WebP under
+`items/assets/saber11/`. After regenerating, `python scripts/update_id_manifest.py`. The catalogue
+entry arrives with the first batch (FR-065).
 
 **An item's life** (spec 008 L):
 

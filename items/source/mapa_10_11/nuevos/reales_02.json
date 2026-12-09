@@ -1,0 +1,349 @@
+{
+ "items": [
+  {
+   "grade": 11,
+   "nivel": "N1",
+   "topic": "Números reales y desigualdades",
+   "subtopic": "valor absoluto",
+   "content": "Una ficha describe dos conjuntos de puntos de la recta: $A$, los que están a distancia $3$ del punto $1$; y $B$, los que estarían a distancia $-4$ del punto $-2$. ¿Qué fila identifica correctamente ambos conjuntos?",
+   "options": [
+    "$A=\\{4\\}$; $B=\\varnothing$.",
+    "$A=\\{-2,4\\}$; $B=\\{-6,2\\}$.",
+    "$A=\\{2\\}$; $B=\\varnothing$.",
+    "$A=\\{-2,4\\}$; $B=\\varnothing$."
+   ],
+   "correct_option": "$A=\\{-2,4\\}$; $B=\\varnothing$.",
+   "difficulty": 1000,
+   "demanda": "interpretacion",
+   "distractores": {
+    "$A=\\{4\\}$; $B=\\varnothing$.": "ecuacion_valor_absoluto_una_solucion",
+    "$A=\\{-2,4\\}$; $B=\\{-6,2\\}$.": "valor_absoluto_igual_a_negativo_tiene_solucion",
+    "$A=\\{2\\}$; $B=\\varnothing$.": "valor_absoluto_quita_signos_de_adentro"
+   },
+   "solucion": "Para $A$, $|x-1|=3$ da $x=-2$ y $x=4$. Para $B$ no hay puntos, porque una distancia, equivalente a $|x+2|$, nunca puede ser negativa.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "nivel": "N1",
+   "topic": "Números reales y desigualdades",
+   "subtopic": "valor absoluto",
+   "content": "Una vitrina debe mantenerse a una temperatura $T$ cuya diferencia respecto a $18\\,^\\circ\\mathrm{C}$ sea de, como máximo, $4\\,^\\circ\\mathrm{C}$. ¿Qué intervalo de temperaturas cumple la especificación?",
+   "options": [
+    "$[14,22]$",
+    "$(-\\infty,14]\\cup[22,\\infty)$",
+    "$(-\\infty,-14]$",
+    "$[-4,4]$"
+   ],
+   "correct_option": "$[14,22]$",
+   "difficulty": 1050,
+   "demanda": "modelacion",
+   "distractores": {
+    "$(-\\infty,14]\\cup[22,\\infty)$": "menor_que_como_union",
+    "$(-\\infty,-14]$": "valor_absoluto_quita_signos_de_adentro",
+    "$[-4,4]$": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "La especificación se modela como $|T-18|\\leq4$. Esto equivale a $-4\\leq T-18\\leq4$, y al sumar $18$ se obtiene $14\\leq T\\leq22$.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "nivel": "N1",
+   "topic": "Números reales y desigualdades",
+   "subtopic": "valor absoluto",
+   "content": "Un laboratorio acepta discos cuyo diámetro difiera de $200$ mm en, como máximo, $3$ mm. Si el diámetro $d$ se reporta en centímetros, ¿qué intervalo de valores se acepta?",
+   "options": [
+    "$[197,203]$",
+    "$[19{,}7,20{,}3]$",
+    "$(-\\infty,19{,}7]\\cup[20{,}3,\\infty)$",
+    "$(-\\infty,-19{,}7]$"
+   ],
+   "correct_option": "$[19{,}7,20{,}3]$",
+   "difficulty": 1300,
+   "demanda": "modelacion",
+   "distractores": {
+    "$(-\\infty,19{,}7]\\cup[20{,}3,\\infty)$": "menor_que_como_union",
+    "$(-\\infty,-19{,}7]$": "valor_absoluto_quita_signos_de_adentro",
+    "$[197,203]$": "habito_cambia_de_unidad_sin_convertir"
+   },
+   "solucion": "En milímetros se exige $|d_{\\mathrm{mm}}-200|\\leq3$, es decir, $197\\leq d_{\\mathrm{mm}}\\leq203$. Dividir los extremos entre $10$ da el intervalo en centímetros $[19{,}7,20{,}3]$.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "nivel": "N1",
+   "topic": "Números reales y desigualdades",
+   "subtopic": "valor absoluto",
+   "content": "Ana dice que tanto $|x-2|<3$ como $|x-2|>5$ se resuelven dejando $x$ entre dos extremos. ¿Qué par de conjuntos solución permite evaluar correctamente esa afirmación, en el orden dado?",
+   "options": [
+    "$(-1,5)$; $(-3,7)$.",
+    "$(-\\infty,1)$; $(3,\\infty)$.",
+    "$(-1,5)$; $(-\\infty,-3)\\cup(7,\\infty)$.",
+    "$(-\\infty,-1)\\cup(5,\\infty)$; $(-\\infty,-3)\\cup(7,\\infty)$."
+   ],
+   "correct_option": "$(-1,5)$; $(-\\infty,-3)\\cup(7,\\infty)$.",
+   "difficulty": 1350,
+   "demanda": "argumentacion",
+   "distractores": {
+    "$(-\\infty,-1)\\cup(5,\\infty)$; $(-\\infty,-3)\\cup(7,\\infty)$.": "menor_que_como_union",
+    "$(-1,5)$; $(-3,7)$.": "mayor_que_como_intervalo",
+    "$(-\\infty,1)$; $(3,\\infty)$.": "valor_absoluto_quita_signos_de_adentro"
+   },
+   "solucion": "La primera exige estar a menos de $3$ unidades de $2$: $-1<x<5$. La segunda exige estar a más de $5$ unidades de $2$: $x<-3$ o $x>7$, por lo que no se expresa como un único intervalo interior.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "nivel": "N1",
+   "topic": "Números reales y desigualdades",
+   "subtopic": "valor absoluto",
+   "content": "Para resolver $|3x-12|=9$ se puede sacar factor común $3$ dentro del valor absoluto. ¿Cuál es el conjunto final de soluciones reales?",
+   "options": [
+    "$\\{7\\}$",
+    "$\\{-1\\}$",
+    "$\\{-3,3\\}$",
+    "$\\{1,7\\}$"
+   ],
+   "correct_option": "$\\{1,7\\}$",
+   "difficulty": 1150,
+   "demanda": "rutina",
+   "distractores": {
+    "$\\{7\\}$": "ecuacion_valor_absoluto_una_solucion",
+    "$\\{-1\\}$": "valor_absoluto_quita_signos_de_adentro",
+    "$\\{-3,3\\}$": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "$|3x-12|=3|x-4|$, de modo que $|x-4|=3$. Las dos posibilidades $x-4=\\pm3$ dan $x=1$ y $x=7$.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "nivel": "N1",
+   "topic": "Números reales y desigualdades",
+   "subtopic": "valor absoluto",
+   "content": "Se resuelven por separado $E_1:|x-6|=2$ y $E_2:|2x+2|=-6$. ¿Cuál es el par de conjuntos solución, en ese orden?",
+   "options": [
+    "$\\{4,8\\}$; $\\varnothing$.",
+    "$\\{8\\}$; $\\varnothing$.",
+    "$\\{4,8\\}$; $\\{-4,2\\}$.",
+    "$\\{-4\\}$; $\\varnothing$."
+   ],
+   "correct_option": "$\\{4,8\\}$; $\\varnothing$.",
+   "difficulty": 1250,
+   "demanda": "rutina",
+   "distractores": {
+    "$\\{8\\}$; $\\varnothing$.": "ecuacion_valor_absoluto_una_solucion",
+    "$\\{4,8\\}$; $\\{-4,2\\}$.": "valor_absoluto_igual_a_negativo_tiene_solucion",
+    "$\\{-4\\}$; $\\varnothing$.": "valor_absoluto_quita_signos_de_adentro"
+   },
+   "solucion": "$E_1$ equivale a $x-6=\\pm2$, así que tiene soluciones $4$ y $8$. En $E_2$, el lado izquierdo es no negativo y no puede valer $-6$, por lo que su solución es el conjunto vacío.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "nivel": "N1",
+   "topic": "Números reales y desigualdades",
+   "subtopic": "inecuaciones",
+   "content": "¿Qué conjunto de números reales cumple simultáneamente $-2x<6$ y $x-5>2$?",
+   "options": [
+    "$(-3,\\infty)$",
+    "$(7,\\infty)$",
+    "$\\varnothing$",
+    "$(-3,7)$"
+   ],
+   "correct_option": "$(7,\\infty)$",
+   "difficulty": 850,
+   "demanda": "rutina",
+   "distractores": {
+    "$\\varnothing$": "no_invierte_con_negativo",
+    "$(-3,7)$": "invierte_al_sumar_negativo",
+    "$(-3,\\infty)$": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "La primera desigualdad da $x>-3$, al invertir el signo por dividir entre $-2$, y la segunda da $x>7$. La intersección de ambas es $(7,\\infty)$.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "nivel": "N1",
+   "topic": "Números reales y desigualdades",
+   "subtopic": "inecuaciones",
+   "content": "Una tabla de admisión tiene dos filas: regla A, $x-3\\leq8$; regla B, $-2x<-10$. Solo se admiten los valores que pasan las dos filas. ¿Qué intervalo describe los admitidos?",
+   "options": [
+    "$[11,\\infty)$",
+    "$(-\\infty,11]$",
+    "$(5,11]$",
+    "$(-\\infty,5)$"
+   ],
+   "correct_option": "$(5,11]$",
+   "difficulty": 1000,
+   "demanda": "interpretacion",
+   "distractores": {
+    "$(-\\infty,5)$": "no_invierte_con_negativo",
+    "$[11,\\infty)$": "invierte_al_sumar_negativo",
+    "$(-\\infty,11]$": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "La regla A equivale a $x\\leq11$ y la B a $x>5$. Exigir las dos filas da $5<x\\leq11$, o $(5,11]$.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "nivel": "N1",
+   "topic": "Números reales y desigualdades",
+   "subtopic": "inecuaciones",
+   "content": "Una reserva de $80\\,000$ pesos paga un servicio a $5\\,000$ pesos por hora y debe conservar al menos $20\\,000$ pesos al finalizar. Para la duración real $h\\geq0$, se exige además que el exceso respecto a $4$ horas sea positivo. ¿Qué intervalo de duraciones cumple ambas condiciones?",
+   "options": [
+    "$[12,\\infty)$",
+    "$[0,4)$",
+    "$[0,12]$",
+    "$(4,12]$"
+   ],
+   "correct_option": "$(4,12]$",
+   "difficulty": 1100,
+   "demanda": "modelacion",
+   "distractores": {
+    "$[12,\\infty)$": "no_invierte_con_negativo",
+    "$[0,4)$": "invierte_al_sumar_negativo",
+    "$[0,12]$": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "El dinero restante exige $80\\,000-5\\,000h\\geq20\\,000$, que da $h\\leq12$. El exceso positivo significa $h-4>0$, así que la duración debe pertenecer a $(4,12]$.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "nivel": "N1",
+   "topic": "Números reales y desigualdades",
+   "subtopic": "inecuaciones",
+   "content": "¿Cuál es el conjunto solución del sistema $x^2<25$ y $x-4<0$?",
+   "options": [
+    "$(-5,4)$",
+    "$(-\\infty,4)$",
+    "$(4,5)$",
+    "$(-5,5)$"
+   ],
+   "correct_option": "$(-5,4)$",
+   "difficulty": 1200,
+   "demanda": "rutina",
+   "distractores": {
+    "$(-\\infty,4)$": "cuadratica_como_lineal",
+    "$(4,5)$": "invierte_al_sumar_negativo",
+    "$(-5,5)$": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "$x^2<25$ equivale a $-5<x<5$ y $x-4<0$ equivale a $x<4$. La intersección es $(-5,4)$.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "nivel": "N1",
+   "topic": "Números reales y desigualdades",
+   "subtopic": "inecuaciones",
+   "content": "Mateo sostiene que $x^2\\geq16$ y $x-7\\leq0$ solo se cumplen para $4\\leq x\\leq7$, porque al sacar raíz basta tomar la positiva. ¿Cuál es el conjunto completo que muestra lo que olvidó?",
+   "options": [
+    "$(-\\infty,7]$",
+    "$(-\\infty,-4]\\cup[4,7]$",
+    "$[4,7]$",
+    "$[7,\\infty)$"
+   ],
+   "correct_option": "$(-\\infty,-4]\\cup[4,7]$",
+   "difficulty": 1400,
+   "demanda": "argumentacion",
+   "distractores": {
+    "$[4,7]$": "cuadratica_como_lineal",
+    "$[7,\\infty)$": "invierte_al_sumar_negativo",
+    "$(-\\infty,7]$": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "La primera condición admite $x\\leq-4$ o $x\\geq4$, no solo la rama positiva. Al intersectar con $x\\leq7$ queda $(-\\infty,-4]\\cup[4,7]$.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "nivel": "N1",
+   "topic": "Números reales y desigualdades",
+   "subtopic": "inecuaciones",
+   "content": "Nicolás divide $-2x^2>-18$ entre $-2$ sin cambiar el signo y termina con $x<-3$ o $x>3$. ¿Qué conjunto es realmente la solución de la desigualdad original?",
+   "options": [
+    "$(-\\infty,3)$",
+    "$\\{-3,3\\}$",
+    "$(-3,3)$",
+    "$(-\\infty,-3)\\cup(3,\\infty)$"
+   ],
+   "correct_option": "$(-3,3)$",
+   "difficulty": 1250,
+   "demanda": "argumentacion",
+   "distractores": {
+    "$(-\\infty,-3)\\cup(3,\\infty)$": "no_invierte_con_negativo",
+    "$(-\\infty,3)$": "cuadratica_como_lineal",
+    "$\\{-3,3\\}$": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "Al dividir entre $-2$ se debe obtener $x^2<9$. Esto exige $-3<x<3$; los valores $\\pm3$ solo son las fronteras y no satisfacen la desigualdad estricta.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "nivel": "N1",
+   "topic": "Números reales y desigualdades",
+   "subtopic": "inecuaciones",
+   "content": "La tabla de signos de $\\dfrac{x+1}{x-3}$ marca signo positivo a la izquierda de $-1$ y a la derecha de $3$, y negativo entre ellos. ¿Qué conjunto resuelve $\\dfrac{x+1}{x-3}\\geq0$, atendiendo también a los puntos frontera?",
+   "options": [
+    "$[-1,3)\\cup(3,\\infty)$",
+    "$(-\\infty,-1]\\cup[3,\\infty)$",
+    "$\\{-1,3\\}$",
+    "$(-\\infty,-1]\\cup(3,\\infty)$"
+   ],
+   "correct_option": "$(-\\infty,-1]\\cup(3,\\infty)$",
+   "difficulty": 1350,
+   "demanda": "interpretacion",
+   "distractores": {
+    "$[-1,3)\\cup(3,\\infty)$": "multiplica_por_expresion_de_signo_desconocido",
+    "$(-\\infty,-1]\\cup[3,\\infty)$": "incluye_el_cero_del_denominador",
+    "$\\{-1,3\\}$": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "Se toman los tramos positivos y se añade $x=-1$, donde el numerador vale cero y el denominador no. Se excluye $x=3$ porque anula el denominador, por lo que queda $(-\\infty,-1]\\cup(3,\\infty)$.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "nivel": "N1",
+   "topic": "Números reales y desigualdades",
+   "subtopic": "inecuaciones",
+   "content": "¿Cuál es el conjunto solución real de $\\dfrac{x-2}{x+4}<0$?",
+   "options": [
+    "$(-4,2)$",
+    "$(-\\infty,-4)\\cup(-4,2)$",
+    "$[-4,2)$",
+    "$\\{-4,2\\}$"
+   ],
+   "correct_option": "$(-4,2)$",
+   "difficulty": 1500,
+   "demanda": "rutina",
+   "distractores": {
+    "$(-\\infty,-4)\\cup(-4,2)$": "multiplica_por_expresion_de_signo_desconocido",
+    "$[-4,2)$": "incluye_el_cero_del_denominador",
+    "$\\{-4,2\\}$": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "El cociente es negativo cuando numerador y denominador tienen signos opuestos, lo que ocurre para $-4<x<2$. Se excluyen $-4$, donde no está definido, y $2$, donde el cociente es cero.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "nivel": "N1",
+   "topic": "Números reales y desigualdades",
+   "subtopic": "inecuaciones",
+   "content": "Un indicador se calcula tomando el doble de un parámetro real $x$, restándole $6$ y dividiendo el resultado entre $x-5$. Un protocolo admite únicamente indicadores no positivos. ¿Qué valores de $x$ se deben permitir?",
+   "options": [
+    "$\\{3,5\\}$",
+    "$[3,5)$",
+    "$(-\\infty,3]$",
+    "$[3,5]$"
+   ],
+   "correct_option": "$[3,5)$",
+   "difficulty": 1550,
+   "demanda": "modelacion",
+   "distractores": {
+    "$(-\\infty,3]$": "multiplica_por_expresion_de_signo_desconocido",
+    "$[3,5]$": "incluye_el_cero_del_denominador",
+    "$\\{3,5\\}$": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "El protocolo se traduce en $\\dfrac{2x-6}{x-5}\\leq0$, con $x\\ne5$. El numerador se anula en $3$ y el cociente es negativo entre $3$ y $5$, por lo que se permite $[3,5)$.",
+   "fuente": "propia"
+  }
+ ]
+}

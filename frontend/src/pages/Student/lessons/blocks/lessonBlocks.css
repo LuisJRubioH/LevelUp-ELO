@@ -485,3 +485,17 @@
 .blk-closure tr.is-yes td:nth-child(2) { color: var(--color-correct); font-weight: 800; font-size: 18px; }
 .blk-closure tr.is-no td:nth-child(2) { color: var(--dim); font-weight: 800; font-size: 18px; }
 .blk-closure tr.is-partial td:nth-child(2) { color: var(--color-partial); font-weight: 800; font-size: 18px; }
+
+/* Spec 003 G1: on a phone the graph needs the width more than the item number does (FR-074). */
+.block-graph { display: grid; gap: 0.6rem; }
+.block-explore-graph { display: grid; gap: 0.6rem; }
+
+@media (max-width: 480px) {
+  .block-item:has(.block-graph) {
+    padding: 0.9rem 0.6rem;
+    gap: 0.5rem;
+  }
+  .block-item:has(.block-graph) > .block-item-number {
+    display: none;
+  }
+}

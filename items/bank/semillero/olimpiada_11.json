@@ -322,7 +322,7 @@
             "$4$",
             "$6$",
             "$8$",
-            "$\\sqrt{64}$"
+            "$\\sqrt{136}$"
         ],
         "correct_option": "$8$"
     },
@@ -1127,7 +1127,7 @@
         "options": [
             "$\\dfrac{1}{\\sqrt{3}}$",
             "$\\sqrt{3}$",
-            "$\\dfrac{\\sqrt{3}}{3}$",
+            "$\\dfrac{\\sqrt{3}}{2}$",
             "$1$"
         ],
         "correct_option": "$\\dfrac{1}{\\sqrt{3}}$"
@@ -1481,7 +1481,8 @@
             "$89.3$ m",
             "$120.7$ m"
         ],
-        "correct_option": "$102.2$ m"
+        "correct_option": "$102.2$ m",
+        "retired": true
     },
     {
         "id": "OLI11-trig93",
@@ -1555,11 +1556,11 @@
         "topic": "Trigonometría",
         "options": [
             "$15.67$ m",
-            "$18.66$ m",
+            "$18.67$ m",
             "$14.34$ m",
             "$12.56$ m"
         ],
-        "correct_option": "$18.66$ m"
+        "correct_option": "$18.67$ m"
     },
     {
         "id": "OLI11-trig99",
@@ -1625,6 +1626,19 @@
             "$\\sqrt{3}$"
         ],
         "correct_option": "$-\\dfrac{1}{\\sqrt{3}}$"
+    },
+    {
+        "id": "OLI11-trig104",
+        "content": "Desde un barco, un observador ve la cima de un acantilado vertical con un ángulo de elevación de $20°$. Avanza $100$ m en línea recta hacia la base del acantilado y ahora la ve con un ángulo de $35°$. ¿Cuál es, aproximadamente, la altura del acantilado?",
+        "difficulty": 1200,
+        "topic": "Trigonometría",
+        "options": [
+            "$75.8$ m",
+            "$108.2$ m",
+            "$70.0$ m",
+            "$36.4$ m"
+        ],
+        "correct_option": "$75.8$ m"
     },
     {
         "id": "OLI11-alb1",

@@ -66,3 +66,30 @@ Checked on the L6 additions only (US7, US8, FR-060 … FR-065, SC-004, SC-005, N
 - [x] `[AS-IS]` and `[CHANGE]` are told apart: FR-062, FR-063 and FR-065 write down what holds
   today and are pinned before any change
 - [x] Traceability: 15 rows, all `PENDING` in a delivery that is `planned`
+
+## Amendment G1 and G2 (2026-12-08)
+
+Checked on the G1 and G2 additions only (US10 … US14, FR-070 … FR-084, SC-006 … SC-008,
+N14 … N17).
+
+- [x] No implementation detail — the requirements name what is drawn, sent, graded and kept;
+  file names, the item's fields and the component stay in the plan. FR-070 names the answer's
+  format because it is what the server stores and the teacher's record keeps (FR-006, FR-040)
+- [x] No [NEEDS CLARIFICATION] marker — the five questions were answered by the owner on
+  2026-12-08 (§ Clarifications); N14 … N17 are proposals the docs PR puts to the owner
+- [x] Testable — each FR names something observable: what a response holds, which answer is
+  refused, which is right, what moves without a request, where a handle stands after a reload,
+  what the catalogue refuses at load
+- [x] Measurable success criteria (SC-006 over every graph item; SC-007 to 10⁻⁹ over fixed
+  samples; SC-008 per variant, touch only and keyboard only, 375 px)
+- [x] Every FR has a scenario or a row of its own: FR-070, FR-071 ↔ US10-AS1; FR-072 ↔ US10-AS2,
+  US11-AS3; FR-073 ↔ US10-AS3; FR-074 ↔ US10-AS6; FR-075 ↔ US10-AS4; FR-076 ↔ SC-007 and its own
+  row; FR-077 ↔ US10-AS1; FR-078 ↔ US11-AS1, AS2; FR-079 ↔ US12; FR-080 ↔ US13; FR-081 ↔ its own
+  row; FR-082 … FR-084 ↔ US14-AS1 … AS3. US10-AS5 ties the graph to FR-001 and FR-030
+- [x] Edge cases named — a hand-made answer, a curve one period off, a tangent with no
+  derivative, a narrow or turned screen
+- [x] Scope bounded — lessons only (owner); free drawing, rotated conics, 3-D, polar planes and
+  sensors out; the nodes that will use the graph are content
+- [x] `[AS-IS]` and `[CHANGE]` are told apart: every G requirement is `[CHANGE]` — a new kind of
+  item; what it must not disturb (FR-001, FR-006, FR-020, FR-030) is already pinned by L2 … L4
+- [x] Traceability: 30 rows, all `PENDING`, in two deliveries that are `planned`

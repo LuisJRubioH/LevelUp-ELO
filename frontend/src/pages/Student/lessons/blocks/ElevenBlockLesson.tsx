@@ -21,6 +21,7 @@ import {
   AbstractionQuestion,
   BridgeBlock,
   DiagnosticBlock,
+  ExploreGraph,
   GenuineAttempt,
   LessonItemCard,
   LessonZone,
@@ -222,6 +223,8 @@ export function ElevenBlockLesson({
           )}
 
           {content.staircase && <StaircaseExplorer staircase={content.staircase} />}
+
+          {content.explore_graph && <ExploreGraph spec={content.explore_graph} />}
 
           {content.diagnostic && (
             <DiagnosticBlock

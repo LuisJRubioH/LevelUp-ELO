@@ -1,0 +1,169 @@
+/* Spec 003 G1 — the interactive graph. Colours come from index.css tokens (AGENTS D1–D6).
+   D1: the plane reads like squared paper — a fine grid, a firm axis, tabular numbers — and the
+   knob is the only filled thing the student can grab. */
+
+.graph {
+  display: grid;
+  gap: 0.6rem;
+  width: 100%;
+  max-width: 28rem;
+}
+
+.graph-plane {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid var(--color-slate-800);
+  border-radius: 0.75rem;
+  background: var(--canvas);
+  /* Only the plane takes the finger: the page still scrolls outside it (FR-074). */
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.graph-grid line {
+  stroke: var(--color-slate-800);
+  stroke-width: 1;
+}
+
+.graph-axes line {
+  stroke: var(--color-slate-500);
+  stroke-width: 1.5;
+}
+
+.graph-axes text,
+.graph-handle-label {
+  fill: var(--color-slate-400);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.graph-curve {
+  fill: none;
+  stroke: var(--zone-build);
+  stroke-width: 2.5;
+  stroke-linejoin: round;
+}
+
+.graph-tangent {
+  stroke: var(--zone-explore);
+  stroke-width: 2;
+  stroke-dasharray: 6 4;
+}
+
+.graph-anchor {
+  fill: var(--color-slate-100);
+}
+
+.graph-datum {
+  fill: var(--canvas);
+  stroke: var(--color-slate-400);
+  stroke-width: 2;
+}
+
+.graph-datum.is-hit {
+  fill: var(--color-correct);
+  stroke: var(--color-correct);
+}
+
+.graph-handle {
+  cursor: grab;
+  outline: none;
+}
+
+.graph-handle:active {
+  cursor: grabbing;
+}
+
+/* 44 px of touch area at the plane's full width, transparent (FR-074). */
+.graph-hit {
+  fill: transparent;
+}
+
+.graph-knob {
+  fill: var(--color-katia-purple);
+  stroke: var(--canvas);
+  stroke-width: 2;
+}
+
+.graph-handle:focus-visible .graph-knob {
+  stroke: var(--focus-ring);
+  stroke-width: 4;
+}
+
+.graph.is-locked .graph-handle {
+  cursor: default;
+}
+
+.graph.is-locked .graph-knob {
+  fill: var(--color-correct);
+}
+
+.graph-sliders {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.graph-slider {
+  display: grid;
+  gap: 0.15rem;
+  font-size: 0.875rem;
+}
+
+.graph-slider b {
+  font-variant-numeric: tabular-nums;
+}
+
+.graph-slider input[type="range"] {
+  width: 100%;
+  min-height: 44px;
+  accent-color: var(--zone-build);
+}
+
+.graph-meter,
+.graph-readout {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--color-slate-400);
+  font-variant-numeric: tabular-nums;
+}
+
+.graph-meter b {
+  display: inline-block;
+  color: var(--color-slate-100);
+}
+
+.graph-actions {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* Spec 003 G2. The hyperbola's box and asymptotes are a guide, never the answer: dashed, faint. */
+.graph-guide rect,
+.graph-guide line {
+  fill: none;
+  stroke: var(--color-slate-500);
+  stroke-width: 1;
+  stroke-dasharray: 4 4;
+}
+
+/* «Dibuja la derivada»: f stays muted so the student's sketch of f′ is what stands out. */
+.graph.is-derivative .graph-curve {
+  stroke: var(--color-slate-500);
+  stroke-width: 2;
+}
+
+.graph-sketch {
+  fill: none;
+  stroke: var(--color-katia-purple);
+  stroke-width: 2.5;
+  stroke-linejoin: round;
+}
+
+/* A size handle is smaller than the centre and sits on top of it (plan-g2 § Risks). */
+.graph-handle.is-size .graph-knob {
+  fill: var(--zone-explore);
+}

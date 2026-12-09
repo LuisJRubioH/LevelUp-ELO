@@ -1,0 +1,47 @@
+# Encargos del constructor
+
+El planeador decide y revisa; el constructor hace el trabajo largo y repetible con reglas fijas.
+Cada encargo trae su verificador: una entrega se acepta solo si el verificador **original** (el de
+esta carpeta, sin editar) dice `OK`.
+
+## En qué orden
+
+| # | Encargo | Estado | Verificador |
+|---|---|---|---|
+| 01 | [Asignar nivel, tema y subtema a los 223 ítems de 10.° y 11.°](ENCARGO_01_asignar_temas_10_11.md) | **aceptado** 2026-12-09 ([revisión](REVISION_ENTREGA_1.md)) | `check_encargo_01.py` |
+| 02 | [Preguntas de preparación Saber 11](ENCARGO_02_saber11_matematicas.md) | lote 1 **aceptado** (60 preguntas, ya en el banco); siguen lotes ([revisión](REVISION_ENTREGA_1.md)) | `python scripts/build_saber11_bank.py` |
+| 03 | [Preguntas nuevas para los tres temas que le faltan al banco de 10.° y 11.°](ENCARGO_03_temas_que_faltan_10_11.md) | reales **aceptado** (30/30); **siguen** oblicuángulos y cónicas | `check_encargo_03.py` |
+| 04 | [Olimpiada 10.° y 11.°: lo propio de la olimpiada](ENCARGO_04_olimpiada_10_11.md) | después del 03, o en paralelo | `check_encargo_04.py` |
+| 05 | [Preguntas de gráfica para las lecciones de 10.° y 11.°](ENCARGO_05_graficas_10_11.md) | cuando quieras cambiar de tipo de trabajo | `check_encargo_05.py` |
+
+El 03 va primero porque el banco de 10.° y 11.° es lo que el planeador reagrupa ahora (spec 008):
+cónicas está en cero. El 04 es la prioridad del dueño para la olimpiada; el 05 usa la gráfica
+interactiva recién terminada.
+
+## Cómo entregar
+
+1. Trabaja en tu rama, nunca en `main`, en el repositorio `LuisJRubioH/LevelUp-ELO`.
+2. **Un commit por lote**, con el resultado del verificador en el mensaje (la última línea, la del
+   `OK`).
+3. Sube la rama (`git push -u origin <tu-rama>`) y dile al dueño el nombre de la rama y el commit.
+   Puedes trabajar en local y subir varios lotes juntos; el planeador revisa lo que está en GitHub,
+   así que cada push es lo que entra a revisión. Las entregas de 01 y 02 van en el primero.
+4. No abras pull request salvo que el dueño lo pida.
+
+## Lo que no se toca
+
+- Los archivos de esta carpeta: encargos, verificadores, `_comun.py` y `catalogo_errores_10_11.json`.
+  Si una regla o el catálogo te parece mal, dilo en el campo `duda` de la pregunta o en el mensaje
+  del commit; el planeador lo corrige aquí.
+- `items/bank/`, `items/id_manifest.json`, `src/`, `scripts/`, `tests/`, `frontend/`.
+
+## Cómo se corre un verificador
+
+Desde la raíz del repositorio, con Python 3.10 o más, sin instalar nada:
+
+```bash
+python -I Implementacion/encargos/check_encargo_03.py
+```
+
+Sin `--final` revisa la forma de lo que haya, aunque sea un lote; con `--final` exige además las
+metas del encargo. Imprime `OK` o un error por línea, con el archivo y el número de la pregunta.

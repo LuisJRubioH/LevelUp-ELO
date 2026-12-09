@@ -7,6 +7,7 @@ las reglas de presentación y los invariantes que no dependen de la interfaz.
 import re
 from copy import deepcopy
 
+from . import graph
 from .nodes import NODE_MODULES
 from .nodes import a00_hub, s00_hub_bagdad
 from .selection_feedback import selection_feedback_key, with_selection_feedback
@@ -1363,6 +1364,32 @@ def _register_mixed_interactions(
                 "feedback_incorrect": item.get("feedback_incorrect", "default"),
                 "misconception_incorrect": item.get("misconception_incorrect"),
             }
+        elif kind == "graph":
+            # Spec 003 G1: the answer is the handles' numbers; the server grades it by the
+            # property its variant names, with tolerance (graph.py). The load check (FR-081)
+            # runs here, so a bad item stops the catalogue from loading.
+            feedback_keys = set((_LESSONS[node_id].get("content") or {}).get("feedback", {}))
+            rule = graph.build_rule(
+                item,
+                feedback_keys | {"correct", "default"},
+                f"error_{concept_slug}",
+                interaction_id,
+            )
+            if required:
+                _LESSONS[node_id]["interactions"].append(
+                    {
+                        "interaction_id": interaction_id,
+                        "type": "graph_input",
+                        "prompt_key": item["id"],
+                        "option_keys": [],
+                        "can_retry": True,
+                    }
+                )
+            _INTERACTION_RULES[interaction_id] = {
+                "node_id": node_id,
+                "input_kind": "graph",
+                **rule,
+            }
         else:
             raise ValueError(f"unsupported N4 interaction kind: {kind}")
 
@@ -1970,6 +1997,9 @@ for _node_module in NODE_MODULES:
     _LESSONS[_node_id]["interactions"] = []
 
     _register_mixed_interactions(_node_id, _slug, _content.get("practice", []))
+    if _content.get("explore_graph"):
+        # Spec 003 G1 (FR-080): an exploration graph registers nothing; it is only checked.
+        graph.validate_explore(_content["explore_graph"], f"{_node_id} explore_graph")
     if _content.get("closing_item"):
         _register_mixed_interactions(
             _node_id,
@@ -2372,6 +2402,9 @@ def evaluate_interaction(node_id: str, interaction_id: str, selected_option: str
         return None
 
     input_kind = rule.get("input_kind", "single_select")
+    if input_kind == "graph":
+        graded = graph.grade(rule, selected_option)
+        return None if graded is None else {"interaction_id": interaction_id, **graded}
     if input_kind == "numeric":
         raw_option = selected_option.strip().replace(" ", "").replace(".", ",").replace("−", "-")
         if not re.fullmatch(r"-?\d{1,6}(,\d{1,4})?", raw_option):

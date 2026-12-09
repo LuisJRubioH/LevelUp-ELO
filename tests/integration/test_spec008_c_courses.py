@@ -43,6 +43,8 @@ COURSE_ROWS = {
 }
 # Spec 008 delivery O (FR-037): the six olympiad courses the bank has held since 2026-12-01.
 OLYMPIAD_ROWS = {f"olimpiada_{g}": (f"Olimpiada {g}.°", "Semillero") for g in range(6, 12)}
+# Spec 008 delivery S11 (FR-065): Saber 11, since 2026-12-09.
+SABER11_ROWS = {"saber11_matematicas": ("Saber 11 — Matemáticas", "Colegio")}
 
 
 def _course_row(repo, course_id):
@@ -69,19 +71,19 @@ def _write(path, items):
 def test_spec008_c_synced_courses_keep_their_block_and_name(repo):
     """FR-020 (O-C2): a sync of the real bank stores exactly the 49 course rows it stored before
     C — the ten courses once named by their first item's topic keep that name — and, since
-    delivery O, the six olympiad courses."""
+    delivery O, the six olympiad courses, and since S11, Saber 11."""
     if is_postgres(repo):  # the shared database's bootstrap may predate this code: sync now
         repo.sync_items_from_bank_folder(repo.BANK_DIR)
         rows = {
             r[0]: (r[1], r[2])
             for r in sql(repo, "SELECT id, name, block FROM courses")
-            if r[0] in COURSE_ROWS or r[0] in OLYMPIAD_ROWS
+            if r[0] in COURSE_ROWS or r[0] in OLYMPIAD_ROWS or r[0] in SABER11_ROWS
         }
     else:
         rows = {r[0]: (r[1], r[2]) for r in sql(repo, "SELECT id, name, block FROM courses")}
 
     assert len(COURSE_ROWS) == 49
-    assert rows == {**COURSE_ROWS, **OLYMPIAD_ROWS}
+    assert rows == {**COURSE_ROWS, **OLYMPIAD_ROWS, **SABER11_ROWS}
 
 
 def test_spec008_c_both_engines_sync_the_catalogues_block_and_name(repo, tmp_path, monkeypatch):

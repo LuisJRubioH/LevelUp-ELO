@@ -1,0 +1,349 @@
+{
+ "items": [
+  {
+   "grade": 11,
+   "nivel": "N1",
+   "topic": "Números reales y desigualdades",
+   "subtopic": "sistemas numéricos",
+   "content": "Una tabla contiene, en este orden, $\\sqrt{64}$, $0{,}\\overline{12}$ y $\\pi$. ¿Cómo se clasifican como racionales o irracionales?",
+   "options": [
+    "Racional; racional; irracional.",
+    "Irracional; racional; irracional.",
+    "Racional; irracional; irracional.",
+    "Racional; racional; racional."
+   ],
+   "correct_option": "Racional; racional; irracional.",
+   "difficulty": 750,
+   "demanda": "interpretacion",
+   "distractores": {
+    "Irracional; racional; irracional.": "raiz_siempre_es_irracional",
+    "Racional; irracional; irracional.": "decimal_periodico_es_irracional",
+    "Racional; racional; racional.": "pi_es_racional_por_su_aproximacion"
+   },
+   "solucion": "$\\sqrt{64}=8$ y $0{,}\\overline{12}=\\dfrac{12}{99}=\\dfrac{4}{33}$ son racionales; $\\pi$ es irracional.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "nivel": "N1",
+   "topic": "Números reales y desigualdades",
+   "subtopic": "sistemas numéricos",
+   "content": "En una discusión sobre números reales, ¿cuál de las siguientes afirmaciones es falsa?",
+   "options": [
+    "$\\pi$ es irracional aunque pueda aproximarse por $3{,}14$.",
+    "Todo número real es racional.",
+    "$\\sqrt{121}$ es racional.",
+    "$0{,}\\overline{3}$ es racional."
+   ],
+   "correct_option": "Todo número real es racional.",
+   "difficulty": 850,
+   "demanda": "argumentacion",
+   "distractores": {
+    "$\\sqrt{121}$ es racional.": "raiz_siempre_es_irracional",
+    "$0{,}\\overline{3}$ es racional.": "decimal_periodico_es_irracional",
+    "$\\pi$ es irracional aunque pueda aproximarse por $3{,}14$.": "pi_es_racional_por_su_aproximacion"
+   },
+   "solucion": "La afirmación «todo real es racional» falla, por ejemplo, con $\\sqrt{2}$. Las otras son verdaderas: $\\sqrt{121}=11$, $0{,}\\overline{3}=\\dfrac{1}{3}$ y $\\pi$ no es una fracción exacta.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "nivel": "N1",
+   "topic": "Números reales y desigualdades",
+   "subtopic": "sistemas numéricos",
+   "content": "Considera los conjuntos $\\mathbb{N}$, $\\mathbb{Z}$, $\\mathbb{Q}$ y $\\mathbb{R}$, y llama $\\mathbb{I}$ al conjunto de irracionales. ¿Qué lista da el conjunto más pequeño al que pertenece cada número, en el orden $\\sqrt{169}$, $-\\dfrac{5}{2}$, $0{,}\\overline{27}$?",
+   "options": [
+    "$\\mathbb{N};\\ \\mathbb{Q};\\ \\mathbb{I}$.",
+    "$\\mathbb{N};\\ \\mathbb{N};\\ \\mathbb{N}$.",
+    "$\\mathbb{N};\\ \\mathbb{Q};\\ \\mathbb{Q}$.",
+    "$\\mathbb{I};\\ \\mathbb{Q};\\ \\mathbb{Q}$."
+   ],
+   "correct_option": "$\\mathbb{N};\\ \\mathbb{Q};\\ \\mathbb{Q}$.",
+   "difficulty": 800,
+   "demanda": "rutina",
+   "distractores": {
+    "$\\mathbb{I};\\ \\mathbb{Q};\\ \\mathbb{Q}$.": "raiz_siempre_es_irracional",
+    "$\\mathbb{N};\\ \\mathbb{Q};\\ \\mathbb{I}$.": "decimal_periodico_es_irracional",
+    "$\\mathbb{N};\\ \\mathbb{N};\\ \\mathbb{N}$.": "inclusion_de_conjuntos_invertida"
+   },
+   "solucion": "$\\sqrt{169}=13$ es natural; $-\\dfrac{5}{2}$ es racional no entero y $0{,}\\overline{27}=\\dfrac{3}{11}$ es racional no entero. Que los naturales estén contenidos en los racionales no implica la inclusión inversa.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "nivel": "N1",
+   "topic": "Números reales y desigualdades",
+   "subtopic": "sistemas numéricos",
+   "content": "En un diagrama de conjuntos, la región $\\mathbb{Q}$ aparece completamente dentro de $\\mathbb{R}$. ¿Cuál de estas lecturas de ubicación es correcta?",
+   "options": [
+    "$\\sqrt{144}$ queda fuera de $\\mathbb{Q}$ porque está escrito con una raíz.",
+    "$0{,}\\overline{81}$ queda fuera de $\\mathbb{Q}$ porque tiene infinitas cifras.",
+    "$\\pi$ está en $\\mathbb{Q}$ porque se aproxima por $3{,}14$.",
+    "Si un número está en $\\mathbb{Q}$, también está en $\\mathbb{R}$."
+   ],
+   "correct_option": "Si un número está en $\\mathbb{Q}$, también está en $\\mathbb{R}$.",
+   "difficulty": 850,
+   "demanda": "interpretacion",
+   "distractores": {
+    "$\\sqrt{144}$ queda fuera de $\\mathbb{Q}$ porque está escrito con una raíz.": "raiz_siempre_es_irracional",
+    "$0{,}\\overline{81}$ queda fuera de $\\mathbb{Q}$ porque tiene infinitas cifras.": "decimal_periodico_es_irracional",
+    "$\\pi$ está en $\\mathbb{Q}$ porque se aproxima por $3{,}14$.": "pi_es_racional_por_su_aproximacion"
+   },
+   "solucion": "La región contenida representa $\\mathbb{Q}\\subset\\mathbb{R}$: todo racional es real. Una raíz exacta y un decimal periódico son racionales, mientras que una aproximación decimal no convierte a $\\pi$ en racional.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "nivel": "N1",
+   "topic": "Números reales y desigualdades",
+   "subtopic": "sistemas numéricos",
+   "content": "Lina afirma que $\\sqrt{225}$ y $0{,}\\overline{18}$ son irracionales: el primero porque tiene una raíz y el segundo porque su escritura no termina. ¿Qué evaluación es correcta?",
+   "options": [
+    "Ambos son racionales, aunque el decimal periódico no es entero.",
+    "Solo el decimal es racional; $\\sqrt{225}$ es irracional.",
+    "Solo la raíz es racional; el decimal periódico es irracional.",
+    "Ambos son naturales, porque todo racional pertenece a $\\mathbb{N}$."
+   ],
+   "correct_option": "Ambos son racionales, aunque el decimal periódico no es entero.",
+   "difficulty": 1100,
+   "demanda": "argumentacion",
+   "distractores": {
+    "Solo el decimal es racional; $\\sqrt{225}$ es irracional.": "raiz_siempre_es_irracional",
+    "Solo la raíz es racional; el decimal periódico es irracional.": "decimal_periodico_es_irracional",
+    "Ambos son naturales, porque todo racional pertenece a $\\mathbb{N}$.": "inclusion_de_conjuntos_invertida"
+   },
+   "solucion": "$\\sqrt{225}=15$ y $0{,}\\overline{18}=\\dfrac{18}{99}=\\dfrac{2}{11}$ son racionales. El segundo no es entero ni natural, por lo que tampoco vale invertir la inclusión entre naturales y racionales.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "nivel": "N1",
+   "topic": "Números reales y desigualdades",
+   "subtopic": "sistemas numéricos",
+   "content": "Para un cálculo, un estudiante escribe $\\pi=\\dfrac{22}{7}$ como igualdad exacta y concluye que $\\pi$ es racional. ¿Qué respuesta corrige su argumento?",
+   "options": [
+    "El error es que $\\dfrac{22}{7}$ es irracional, pues su decimal infinito es periódico.",
+    "$\\dfrac{22}{7}$ es racional y aproxima a $\\pi$, pero no es exactamente $\\pi$; este sigue siendo irracional.",
+    "El argumento es válido: ser aproximadamente $\\dfrac{22}{7}$ hace racional a $\\pi$.",
+    "La conclusión es válida porque todo real pertenece a $\\mathbb{Q}$."
+   ],
+   "correct_option": "$\\dfrac{22}{7}$ es racional y aproxima a $\\pi$, pero no es exactamente $\\pi$; este sigue siendo irracional.",
+   "difficulty": 1200,
+   "demanda": "argumentacion",
+   "distractores": {
+    "El argumento es válido: ser aproximadamente $\\dfrac{22}{7}$ hace racional a $\\pi$.": "pi_es_racional_por_su_aproximacion",
+    "La conclusión es válida porque todo real pertenece a $\\mathbb{Q}$.": "inclusion_de_conjuntos_invertida",
+    "El error es que $\\dfrac{22}{7}$ es irracional, pues su decimal infinito es periódico.": "decimal_periodico_es_irracional"
+   },
+   "solucion": "$\\dfrac{22}{7}$ es racional por ser cociente de enteros con denominador no nulo. Es una aproximación de $\\pi$, y reemplazar una aproximación por una igualdad exacta no demuestra que $\\pi\\in\\mathbb{Q}$.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "nivel": "N1",
+   "topic": "Números reales y desigualdades",
+   "subtopic": "intervalos",
+   "content": "Un cálculo llega a $0<x+4\\leq10$. ¿Qué intervalo contiene exactamente los valores de $x$ que cumplen esa cadena?",
+   "options": [
+    "$(6,-4]$",
+    "$(0,10]$",
+    "$(-4,6]$",
+    "$[-4,6)$"
+   ],
+   "correct_option": "$(-4,6]$",
+   "difficulty": 750,
+   "demanda": "rutina",
+   "distractores": {
+    "$[-4,6)$": "corchete_y_parentesis_invertidos",
+    "$(6,-4]$": "extremos_en_orden_inverso",
+    "$(0,10]$": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "Al restar $4$ en las tres partes queda $-4<x\\leq6$, es decir, $(-4,6]$. El intervalo $(0,10]$ corresponde a $x+4$, no a $x$.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "nivel": "N1",
+   "topic": "Números reales y desigualdades",
+   "subtopic": "intervalos",
+   "content": "En un eje medido en centímetros, un tramo sombreado va de $-200$ cm, con punto lleno, a $500$ cm, con punto abierto. ¿Qué intervalo describe ese tramo al expresar sus coordenadas en metros?",
+   "options": [
+    "$(-2,5]$",
+    "$[5,-2)$",
+    "$[-200,500)$",
+    "$[-2,5)$"
+   ],
+   "correct_option": "$[-2,5)$",
+   "difficulty": 850,
+   "demanda": "interpretacion",
+   "distractores": {
+    "$(-2,5]$": "corchete_y_parentesis_invertidos",
+    "$[5,-2)$": "extremos_en_orden_inverso",
+    "$[-200,500)$": "habito_cambia_de_unidad_sin_convertir"
+   },
+   "solucion": "Dividir entre $100$ convierte los extremos a $-2$ m y $5$ m. El punto lleno incluye $-2$ y el abierto excluye $5$, por lo que corresponde $[-2,5)$.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "nivel": "N1",
+   "topic": "Números reales y desigualdades",
+   "subtopic": "intervalos",
+   "content": "Dos algoritmos usan el mismo parámetro real $p$. El primero admite valores no menores que $-3$ y el segundo exige valores menores que $8$; para ejecutarlos juntos deben cumplirse ambas reglas. ¿Qué intervalo se debe permitir?",
+   "options": [
+    "$[-3,8)$",
+    "$(-3,8]$",
+    "$(-\\infty,\\infty)$",
+    "$[8,-3)$"
+   ],
+   "correct_option": "$[-3,8)$",
+   "difficulty": 1050,
+   "demanda": "modelacion",
+   "distractores": {
+    "$(-3,8]$": "corchete_y_parentesis_invertidos",
+    "$(-\\infty,\\infty)$": "interseccion_como_union",
+    "$[8,-3)$": "extremos_en_orden_inverso"
+   },
+   "solucion": "Las dos reglas se traducen en $p\\geq-3$ y $p<8$. Su intersección es $[-3,8)$; la unión admitiría todos los reales y no exigiría las dos condiciones a la vez.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "nivel": "N1",
+   "topic": "Números reales y desigualdades",
+   "subtopic": "intervalos",
+   "content": "Sean $A=[1,\\infty)$ y $B=(-\\infty,7)$. ¿Cuál es $A\\cap B$?",
+   "options": [
+    "$[7,1)$",
+    "$[1,7)$",
+    "$(1,7]$",
+    "$(-\\infty,\\infty)$"
+   ],
+   "correct_option": "$[1,7)$",
+   "difficulty": 950,
+   "demanda": "rutina",
+   "distractores": {
+    "$(1,7]$": "corchete_y_parentesis_invertidos",
+    "$(-\\infty,\\infty)$": "interseccion_como_union",
+    "$[7,1)$": "extremos_en_orden_inverso"
+   },
+   "solucion": "Un número común a ambos conjuntos cumple $x\\geq1$ y $x<7$. Por eso la intersección es $[1,7)$, mientras que su unión sí sería todo $\\mathbb{R}$.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "nivel": "N1",
+   "topic": "Números reales y desigualdades",
+   "subtopic": "intervalos",
+   "content": "Una pantalla muestra dos regiones seleccionadas de la recta real: todos los valores $x\\leq-5$ y, por separado, todos los valores $x>2$. ¿Qué escritura representa la selección completa?",
+   "options": [
+    "$[-\\infty,-5]\\cup(2,\\infty]$",
+    "$\\varnothing$",
+    "$(-\\infty,-5]\\cup(2,\\infty)$",
+    "$(-\\infty,-5)\\cup[2,\\infty)$"
+   ],
+   "correct_option": "$(-\\infty,-5]\\cup(2,\\infty)$",
+   "difficulty": 1000,
+   "demanda": "interpretacion",
+   "distractores": {
+    "$(-\\infty,-5)\\cup[2,\\infty)$": "corchete_y_parentesis_invertidos",
+    "$[-\\infty,-5]\\cup(2,\\infty]$": "infinito_con_corchete",
+    "$\\varnothing$": "interseccion_como_union"
+   },
+   "solucion": "La selección reúne las dos regiones, por lo que se usa la unión $(-\\infty,-5]\\cup(2,\\infty)$. Se incluye $-5$, se excluye $2$ y los infinitos nunca son extremos incluidos.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "nivel": "N1",
+   "topic": "Números reales y desigualdades",
+   "subtopic": "intervalos",
+   "content": "Sofía afirma que los valores comunes a $A=(-6,4]$ y $B=[0,10)$ forman $(-6,10)$. ¿Cuál es la corrección adecuada para $A\\cap B$?",
+   "options": [
+    "$(-6,10)$",
+    "$(0,4)$",
+    "$[4,0]$",
+    "$[0,4]$"
+   ],
+   "correct_option": "$[0,4]$",
+   "difficulty": 1250,
+   "demanda": "argumentacion",
+   "distractores": {
+    "$(-6,10)$": "interseccion_como_union",
+    "$(0,4)$": "corchete_y_parentesis_invertidos",
+    "$[4,0]$": "extremos_en_orden_inverso"
+   },
+   "solucion": "Para estar en ambos intervalos se necesita $0\\leq x\\leq4$; ambos extremos pertenecen a los dos conjuntos. Sofía escribió la unión en lugar de la intersección.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "nivel": "N1",
+   "topic": "Números reales y desigualdades",
+   "subtopic": "intervalos",
+   "content": "¿Qué intervalo se obtiene al calcular $[-2,\\infty)\\cap(3,\\infty)$?",
+   "options": [
+    "$(3,\\infty)$",
+    "$[3,\\infty)$",
+    "$(3,\\infty]$",
+    "$[-2,\\infty)$"
+   ],
+   "correct_option": "$(3,\\infty)$",
+   "difficulty": 1050,
+   "demanda": "rutina",
+   "distractores": {
+    "$[3,\\infty)$": "corchete_y_parentesis_invertidos",
+    "$(3,\\infty]$": "infinito_con_corchete",
+    "$[-2,\\infty)$": "interseccion_como_union"
+   },
+   "solucion": "La condición más restrictiva es $x>3$, que también garantiza $x\\geq-2$. El resultado es $(3,\\infty)$, sin incluir $3$ ni el infinito.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "nivel": "N1",
+   "topic": "Números reales y desigualdades",
+   "subtopic": "valor absoluto",
+   "content": "¿Cuál es el conjunto completo de soluciones reales de $|2x-6|=8$?",
+   "options": [
+    "$\\{-4,4\\}$",
+    "$\\{-1,7\\}$",
+    "$\\{7\\}$",
+    "$\\{1\\}$"
+   ],
+   "correct_option": "$\\{-1,7\\}$",
+   "difficulty": 850,
+   "demanda": "rutina",
+   "distractores": {
+    "$\\{7\\}$": "ecuacion_valor_absoluto_una_solucion",
+    "$\\{1\\}$": "valor_absoluto_quita_signos_de_adentro",
+    "$\\{-4,4\\}$": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "Al dividir entre $2$ se obtiene $|x-3|=4$, así que $x-3=4$ o $x-3=-4$. Al trasladar de regreso se llega a $x=7$ o $x=-1$.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "nivel": "N1",
+   "topic": "Números reales y desigualdades",
+   "subtopic": "valor absoluto",
+   "content": "Andrés resuelve $|x-4|=6$ escribiendo solo $x-4=6$ y presenta $x=10$ como respuesta completa. ¿Cuál es el conjunto completo que debe obtener?",
+   "options": [
+    "$\\{2\\}$",
+    "$\\{-6,6\\}$",
+    "$\\{-2,10\\}$",
+    "$\\{10\\}$"
+   ],
+   "correct_option": "$\\{-2,10\\}$",
+   "difficulty": 1100,
+   "demanda": "argumentacion",
+   "distractores": {
+    "$\\{10\\}$": "ecuacion_valor_absoluto_una_solucion",
+    "$\\{2\\}$": "valor_absoluto_quita_signos_de_adentro",
+    "$\\{-6,6\\}$": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "Además de $x-4=6$, debe considerar $x-4=-6$. Las dos ramas producen $x=10$ y $x=-2$; los números $\\pm6$ son desplazamientos respecto a $4$, no las dos posiciones finales.",
+   "fuente": "propia"
+  }
+ ]
+}
