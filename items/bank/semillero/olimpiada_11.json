@@ -4974,5 +4974,355 @@
         "tags": [
             "Modelación"
         ]
+    },
+    {
+        "id": "OLI11-PR-f94e28bdc9",
+        "content": "¿Para cuántos enteros $n$ con $1\\le n\\le100$ es $n^3-n$ divisible por $24$?",
+        "difficulty": 1200,
+        "topic": "Teoría de números",
+        "subtopic": "divisibilidad y criterios",
+        "options": [
+            "$62$",
+            "$50$",
+            "$100$",
+            "$12$"
+        ],
+        "correct_option": "$62$"
+    },
+    {
+        "id": "OLI11-PR-201bee083e",
+        "content": "Para $k=1,2,\\ldots,100$ se escribe el número formado por $k$ unos: $1,11,111,\\ldots$ ¿Cuántos de esos $100$ números son divisibles por $7$?",
+        "difficulty": 1450,
+        "topic": "Teoría de números",
+        "subtopic": "divisibilidad y criterios",
+        "options": [
+            "$14$",
+            "$16$",
+            "$33$",
+            "$17$"
+        ],
+        "correct_option": "$16$"
+    },
+    {
+        "id": "OLI11-PR-18895b4f4f",
+        "content": "¿Cuántos de los números $2^1+1,\\;2^2+1,\\;\\ldots,\\;2^{50}+1$ son divisibles por $3$?",
+        "difficulty": 1100,
+        "topic": "Teoría de números",
+        "subtopic": "divisibilidad y criterios",
+        "options": [
+            "$50$",
+            "$16$",
+            "$25$",
+            "$0$"
+        ],
+        "correct_option": "$25$"
+    },
+    {
+        "id": "OLI11-PR-7d8431e01b",
+        "content": "Se escriben seguidos los números del $1$ al $99$ y se forma el número $N=123456789101112\\ldots9899$. ¿Cuál es el residuo de dividir $N$ entre $36$?",
+        "difficulty": 1500,
+        "topic": "Teoría de números",
+        "subtopic": "divisibilidad y criterios",
+        "options": [
+            "$0$",
+            "$3$",
+            "$18$",
+            "$27$"
+        ],
+        "correct_option": "$27$"
+    },
+    {
+        "id": "OLI11-PR-61ea10663c",
+        "content": "¿Para cuántos enteros $n$ con $1\\le n\\le100$ se cumple que $\\lfloor\\sqrt n\\rfloor$ divide a $n$?",
+        "difficulty": 1550,
+        "topic": "Teoría de números",
+        "subtopic": "divisibilidad y criterios",
+        "options": [
+            "$28$",
+            "$10$",
+            "$27$",
+            "$19$"
+        ],
+        "correct_option": "$28$"
+    },
+    {
+        "id": "OLI11-PR-bc20b59165",
+        "content": "La sucesión de Fibonacci empieza con $F_1=F_2=1$ y cumple $F_{k+2}=F_{k+1}+F_k$. ¿Cuántos de los términos $F_1,F_2,\\ldots,F_{100}$ son pares?",
+        "difficulty": 1250,
+        "topic": "Teoría de números",
+        "subtopic": "residuos y congruencias",
+        "options": [
+            "$50$",
+            "$33$",
+            "$34$",
+            "$67$"
+        ],
+        "correct_option": "$33$"
+    },
+    {
+        "id": "OLI11-PR-44b131ab43",
+        "content": "La sucesión $a_1=3$, $a_{k+1}=3^{a_k}$ empieza $3,\\;27,\\;3^{27},\\ldots$ ¿Cuál es la última cifra de $a_{2026}$?",
+        "difficulty": 1450,
+        "topic": "Teoría de números",
+        "subtopic": "residuos y congruencias",
+        "options": [
+            "$3$",
+            "$9$",
+            "$7$",
+            "$1$"
+        ],
+        "correct_option": "$7$"
+    },
+    {
+        "id": "OLI11-PR-a287e89daf",
+        "content": "¿Cuántos enteros $n$ con $1\\le n\\le1000$ dejan residuo $2$ al dividir entre $3$, residuo $3$ al dividir entre $5$ y residuo $2$ al dividir entre $7$?",
+        "difficulty": 1350,
+        "topic": "Teoría de números",
+        "subtopic": "residuos y congruencias",
+        "options": [
+            "$9$",
+            "$1$",
+            "$48$",
+            "$10$"
+        ],
+        "correct_option": "$10$"
+    },
+    {
+        "id": "OLI11-PR-8483cd9716",
+        "content": "¿Cuál es el residuo de dividir $98!$ entre $101$? ($101$ es primo.)",
+        "difficulty": 1650,
+        "topic": "Teoría de números",
+        "subtopic": "residuos y congruencias",
+        "options": [
+            "$50$",
+            "$100$",
+            "$0$",
+            "$51$"
+        ],
+        "correct_option": "$50$"
+    },
+    {
+        "id": "OLI11-PR-d7d13f31dd",
+        "content": "¿Cuántos divisores positivos de $10^6$ son cuadrados perfectos?",
+        "difficulty": 1250,
+        "topic": "Teoría de números",
+        "subtopic": "primos y factorización",
+        "options": [
+            "$49$",
+            "$16$",
+            "$9$",
+            "$8$"
+        ],
+        "correct_option": "$16$"
+    },
+    {
+        "id": "OLI11-PR-3fbfdaedc4",
+        "content": "¿Para cuántos enteros positivos $n$ es primo el número $n^4+4$?",
+        "difficulty": 1350,
+        "topic": "Teoría de números",
+        "subtopic": "primos y factorización",
+        "options": [
+            "$0$",
+            "$2$",
+            "$1$",
+            "Infinitos"
+        ],
+        "correct_option": "$1$"
+    },
+    {
+        "id": "OLI11-PR-d211a6a826",
+        "content": "¿Cuál es el mayor factor primo de $2^{20}-1$?",
+        "difficulty": 1350,
+        "topic": "Teoría de números",
+        "subtopic": "primos y factorización",
+        "options": [
+            "$31$",
+            "$1025$",
+            "$1023$",
+            "$41$"
+        ],
+        "correct_option": "$41$"
+    },
+    {
+        "id": "OLI11-PR-a51ab73065",
+        "content": "¿Para cuántos enteros $n$ con $1\\le n\\le100$ es impar la suma de todos los divisores positivos de $n$?",
+        "difficulty": 1650,
+        "topic": "Teoría de números",
+        "subtopic": "primos y factorización",
+        "options": [
+            "$17$",
+            "$10$",
+            "$50$",
+            "$7$"
+        ],
+        "correct_option": "$17$"
+    },
+    {
+        "id": "OLI11-PR-c3417afdc1",
+        "content": "Sea $a_n=n^2+1$. Al variar el entero positivo $n$, ¿cuál es el mayor valor posible de $\\operatorname{MCD}(a_n,a_{n+1})$?",
+        "difficulty": 1500,
+        "topic": "Teoría de números",
+        "subtopic": "MCD y MCM",
+        "options": [
+            "$1$",
+            "$5$",
+            "$2$",
+            "No tiene máximo"
+        ],
+        "correct_option": "$5$"
+    },
+    {
+        "id": "OLI11-PR-86890c2a31",
+        "content": "Con la sucesión de Fibonacci ($F_1=F_2=1$, $F_{k+2}=F_{k+1}+F_k$), ¿cuánto vale $\\operatorname{MCD}(F_{100},F_{75})$?",
+        "difficulty": 1550,
+        "topic": "Teoría de números",
+        "subtopic": "MCD y MCM",
+        "options": [
+            "$25$",
+            "$1$",
+            "$F_{25}$",
+            "$F_{300}$"
+        ],
+        "correct_option": "$F_{25}$"
+    },
+    {
+        "id": "OLI11-PR-fc5ac58501",
+        "content": "¿Cuál es el período (el menor positivo) de la función $f(x)=\\sin\\dfrac x4+\\cos\\dfrac x6$?",
+        "difficulty": 1350,
+        "topic": "Teoría de números",
+        "subtopic": "MCD y MCM",
+        "options": [
+            "$20\\pi$",
+            "$96\\pi$",
+            "$4\\pi$",
+            "$24\\pi$"
+        ],
+        "correct_option": "$24\\pi$"
+    },
+    {
+        "id": "OLI11-PR-f8c5b7399a",
+        "content": "¿Cuántas parejas ordenadas $(a,b)$ de enteros positivos cumplen $\\operatorname{MCM}(a,b)=72$?",
+        "difficulty": 1450,
+        "topic": "Teoría de números",
+        "subtopic": "MCD y MCM",
+        "options": [
+            "$35$",
+            "$12$",
+            "$18$",
+            "$144$"
+        ],
+        "correct_option": "$35$"
+    },
+    {
+        "id": "OLI11-PR-088daf17fe",
+        "content": "Sabiendo que $\\log_{10}2\\approx0{,}30103$, ¿cuántas cifras tiene $2^{100}$ escrito en base diez?",
+        "difficulty": 1300,
+        "topic": "Teoría de números",
+        "subtopic": "cifras y sistemas de numeración",
+        "options": [
+            "$30$",
+            "$31$",
+            "$100$",
+            "$32$"
+        ],
+        "correct_option": "$31$"
+    },
+    {
+        "id": "OLI11-PR-563922ecb7",
+        "content": "¿En cuántas bases $b$, con $3\\le b\\le20$, el número que se escribe $144$ en base $b$ es un cuadrado perfecto?",
+        "difficulty": 1350,
+        "topic": "Teoría de números",
+        "subtopic": "cifras y sistemas de numeración",
+        "options": [
+            "$18$",
+            "$1$",
+            "$16$",
+            "$0$"
+        ],
+        "correct_option": "$16$"
+    },
+    {
+        "id": "OLI11-PR-8eed7900fb",
+        "content": "¿Cuál es la suma de las cifras de $10^{50}-50$?",
+        "difficulty": 1350,
+        "topic": "Teoría de números",
+        "subtopic": "cifras y sistemas de numeración",
+        "options": [
+            "$450$",
+            "$441$",
+            "$427$",
+            "$437$"
+        ],
+        "correct_option": "$437$"
+    },
+    {
+        "id": "OLI11-PR-b00936d808",
+        "content": "¿Con cuántos ceros termina $100!$ cuando se escribe en base $12$?",
+        "difficulty": 1600,
+        "topic": "Teoría de números",
+        "subtopic": "cifras y sistemas de numeración",
+        "options": [
+            "$48$",
+            "$24$",
+            "$97$",
+            "$8$"
+        ],
+        "correct_option": "$48$"
+    },
+    {
+        "id": "OLI11-PR-4531eea247",
+        "content": "¿Cuántas parejas de enteros positivos $(x,y)$ con $x<100$ cumplen $x^2-2y^2=1$?",
+        "difficulty": 1600,
+        "topic": "Teoría de números",
+        "subtopic": "ecuaciones en enteros",
+        "options": [
+            "$1$",
+            "$3$",
+            "$0$",
+            "Infinitas"
+        ],
+        "correct_option": "$3$"
+    },
+    {
+        "id": "OLI11-PR-9eb915cd75",
+        "content": "¿Cuántas parejas de enteros $(x,y)$, con cualquier signo, cumplen $x^2+y^2=50$?",
+        "difficulty": 1350,
+        "topic": "Teoría de números",
+        "subtopic": "ecuaciones en enteros",
+        "options": [
+            "$3$",
+            "$8$",
+            "$12$",
+            "$16$"
+        ],
+        "correct_option": "$12$"
+    },
+    {
+        "id": "OLI11-PR-aa0ae1fb11",
+        "content": "Solo hay billetes de $7$ y de $11$ pesos. ¿Cuál es el mayor monto entero que no se puede pagar exactamente con ellos?",
+        "difficulty": 1450,
+        "topic": "Teoría de números",
+        "subtopic": "ecuaciones en enteros",
+        "options": [
+            "$77$",
+            "$18$",
+            "$60$",
+            "$59$"
+        ],
+        "correct_option": "$59$"
+    },
+    {
+        "id": "OLI11-PR-bba3b9a73b",
+        "content": "¿Cuántas parejas de enteros positivos $(m,k)$ cumplen $2^m-3^k=1$?",
+        "difficulty": 1500,
+        "topic": "Teoría de números",
+        "subtopic": "ecuaciones en enteros",
+        "options": [
+            "$1$",
+            "$0$",
+            "$2$",
+            "Infinitas"
+        ],
+        "correct_option": "$1$"
     }
 ]

@@ -100,7 +100,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **PC** | The 11.° Colegio course «Precálculo y cálculo» (owner, 2026-12-09, D3): its bank written by a generator CI checks byte for byte, from the `calculo_diferencial` items the builder assigned to 11.° — copied under their own ids with the map's topic and subtopic, so `calculo_diferencial` stays a Universidad course — and the new 11.° questions of encargo 03, with an id from the question itself; every item on the 11.° map's closed lists | closed |
 | **O11** | Olimpiada 11.° takes from «Precálculo y cálculo» its topics «Números reales y desigualdades» and «Funciones» — limits and derivatives stay for the school year (owner, 2026-12-08); a Colegio course can lend an olympiad grade only some of its topics | closed |
 | **TG** | The 10.° course's bank written by a generator CI checks byte for byte: its items from before, kept verbatim as its base, then the builder's new 10.° questions of encargo 03 — 20 oblique triangles and 40 of analytic geometry and conics, each key reviewed by the planner — with an id from the question itself and their figures as WebP; Olimpiada 10.° and 11.° copy them | closed |
-| **OP** | The olympiad's own practice questions (encargo 04: number theory, counting and probability, geometry, algebra and functions, logic) enter Olimpiada 10.° and 11.° through the olympiad generator, batch by batch, each key reviewed by the planner: not reserved, with an id from the question itself, on the encargo's closed lists, a question with a doubt waiting outside; 10.° complete: 25 questions each of number theory, counting and probability, geometry, and algebra and functions, and 15 of logic | closed |
+| **OP** | The olympiad's own practice questions (encargo 04: number theory, counting and probability, geometry, algebra and functions, logic) enter Olimpiada 10.° and 11.° through the olympiad generator, batch by batch, each key reviewed by the planner: not reserved, with an id from the question itself, on the encargo's closed lists, a question with a doubt waiting outside; 10.° complete: 25 questions each of number theory, counting and probability, geometry, and algebra and functions, and 15 of logic; 11.°: 25 of number theory | closed |
 | **IM** | The olympiad's unseen questions imported by the admin from the committee's JSON file and images, without a change to the repository: each in the olympiad course of its grade, reserved; reviewed before anything is stored; stored in one transaction, the same file twice storing nothing; additive `items.imported_at`, `items.imported_by` and `imported_item_images` (both engines, `SCHEMA_VERSION` 18) | closed |
 
 ## Clarifications
@@ -288,8 +288,11 @@ request that completes a delivery marks it closed and fills all its rows.
 - The fourth batch, 25 algebra and functions questions for 10.°, is the planner's too, at the
   owner's request, each key computed exactly or by search.
 - The fifth batch, 15 logic and reasoning questions for 10.°, is the planner's too, at the owner's
-  request, each key checked by exhaustive search over every case. It completes 10.°; the builder
-  goes on with 11.°.
+  request, each key checked by exhaustive search over every case. It completes 10.°.
+- The sixth batch, the first for 11.°, 25 number theory questions, is the planner's too, at the
+  owner's request, each key computed exactly or by search; it leans on 11.° ideas (sequences,
+  Wilson's theorem, a function's period, Pell's equation). The builder goes on with Conteo y
+  probabilidad of 11.°.
 
 ## User Scenarios & Testing *(mandatory)*
 
