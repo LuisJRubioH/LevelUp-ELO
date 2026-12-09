@@ -363,6 +363,237 @@
      }
     ]
    }
+  },
+  "Funciones trigonométricas": {
+   "nivel": "N2",
+   "grado": "10",
+   "subtemas": {
+    "modelación de fenómenos periódicos": [
+     {
+      "etiqueta": "b_leido_como_periodo",
+      "error": "Pone el periodo (o el número de ciclos) donde va el coeficiente b, sin pasar por b = 2π/T.",
+      "ejemplo": "periodo 12 h → cos(12t)"
+     },
+     {
+      "etiqueta": "periodo_multiplica_por_b",
+      "error": "Calcula el periodo como 2π·b en vez de 2π/b.",
+      "ejemplo": "cos(4πt) → T = 8π²"
+     },
+     {
+      "etiqueta": "periodo_y_frecuencia_confundidos",
+      "error": "Da la frecuencia (ciclos por unidad) cuando se pide el periodo, o al revés.",
+      "ejemplo": "T = 0,5 s → responde 2 s"
+     },
+     {
+      "etiqueta": "amplitud_es_la_diferencia_completa",
+      "error": "Toma como amplitud la diferencia entre el máximo y el mínimo, sin dividir entre 2.",
+      "ejemplo": "entre 3 y 11 → a = 8"
+     },
+     {
+      "etiqueta": "amplitud_es_el_maximo",
+      "error": "Toma el valor máximo como amplitud.",
+      "ejemplo": "entre 3 y 11 → a = 11"
+     },
+     {
+      "etiqueta": "linea_media_omitida",
+      "error": "Olvida el desplazamiento vertical d y centra el modelo en 0.",
+      "ejemplo": "altura entre 0 y 70 → 35 cos(bt)"
+     },
+     {
+      "etiqueta": "arranque_en_el_punto_equivocado",
+      "error": "Elige seno, coseno o −coseno sin mirar dónde está el fenómeno en t = 0.",
+      "ejemplo": "empieza en el mínimo → +cos"
+     },
+     {
+      "etiqueta": "desfase_leido_como_maximo",
+      "error": "Lee el desfase de sen(b(t − c)) como el instante del máximo, cuando ahí la función pasa por la línea media.",
+      "ejemplo": "sen(π(h − 9)/12) → máximo a las 9"
+     },
+     {
+      "etiqueta": "desfase_con_signo_contrario",
+      "error": "Traslada el modelo en el sentido opuesto al desfase.",
+      "ejemplo": "sen(π(h − 9)/12) → corre 9 h a la izquierda"
+     },
+     {
+      "etiqueta": "maximo_y_minimo_confundidos",
+      "error": "Da el instante del mínimo cuando se pide el del máximo, o al revés.",
+      "ejemplo": "día más largo → día 354"
+     },
+     {
+      "etiqueta": "complemento_del_intervalo",
+      "error": "Da la parte del periodo en que la condición no se cumple.",
+      "ejemplo": "tiempo bajo el agua → tiempo fuera"
+     },
+     {
+      "etiqueta": "solo_una_raiz_en_el_periodo",
+      "error": "Usa una sola solución de la ecuación trigonométrica en el periodo y pierde la otra.",
+      "ejemplo": "cos θ = −1/3 → solo θ ≈ 1,91"
+     },
+     {
+      "etiqueta": "tiempo_proporcional_a_la_altura",
+      "error": "Reparte el tiempo en proporción a la altura, como si la altura cambiara a ritmo constante.",
+      "ejemplo": "un tercio del radio bajo el agua → un tercio de la vuelta"
+     }
+    ],
+    "razón de cambio": [
+     {
+      "etiqueta": "tasa_es_el_cambio_total",
+      "error": "Da el cambio Δy sin dividir entre el tiempo transcurrido.",
+      "ejemplo": "de 7,9 a 36,1 en 2 min → 28,2"
+     },
+     {
+      "etiqueta": "tasa_invertida",
+      "error": "Divide el cambio de tiempo entre el cambio de la cantidad.",
+      "ejemplo": "Δt/Δh en min/m"
+     },
+     {
+      "etiqueta": "tasa_es_el_valor_de_la_funcion",
+      "error": "Toma el valor de la cantidad en un punto como su ritmo de cambio.",
+      "ejemplo": "en t = 2 la altura es 22 → sube a 22 m/min"
+     },
+     {
+      "etiqueta": "tasa_resta_en_orden_cruzado",
+      "error": "Resta los valores en un orden y los tiempos en el otro, y cambia el signo.",
+      "ejemplo": "(T(12) − T(21))/(21 − 12)"
+     },
+     {
+      "etiqueta": "tasa_media_cero_es_quieto",
+      "error": "Cree que una tasa promedio 0 significa que la cantidad no cambió en todo el intervalo.",
+      "ejemplo": "una vuelta completa → la cabina no se movió"
+     },
+     {
+      "etiqueta": "tasa_con_el_recorrido_total",
+      "error": "Usa la distancia total recorrida (subidas más bajadas) en vez del cambio neto.",
+      "ejemplo": "sube 40 y baja 40 → 80/8"
+     },
+     {
+      "etiqueta": "ritmo_angular_constante_es_tasa_constante",
+      "error": "Cree que si el ángulo crece a ritmo constante, la altura también cambia a ritmo constante.",
+      "ejemplo": "rueda uniforme → altura lineal"
+     },
+     {
+      "etiqueta": "tasa_maxima_y_nula_intercambiadas",
+      "error": "Ubica el cambio más rápido en los extremos de la oscilación y el más lento en la línea media.",
+      "ejemplo": "el péndulo va más rápido arriba"
+     }
+    ]
+   }
+  },
+  "La derivada": {
+   "nivel": "N4",
+   "grado": "11",
+   "subtemas": {
+    "tasa media e instantánea": [
+     {
+      "etiqueta": "tasa_media_sin_dividir",
+      "error": "Da el cambio f(b) − f(a) sin dividir entre b − a.",
+      "ejemplo": "de 4,9 a 44,1 → 39,2 m/s"
+     },
+     {
+      "etiqueta": "tasa_media_invertida",
+      "error": "Divide el cambio de la variable entre el cambio de la función.",
+      "ejemplo": "(b − a)/(f(b) − f(a))"
+     },
+     {
+      "etiqueta": "tasa_media_promedia_valores",
+      "error": "Promedia los valores de la función en vez de dividir su cambio entre el del tiempo.",
+      "ejemplo": "(f(1) + f(3))/2"
+     },
+     {
+      "etiqueta": "tasa_media_resta_en_orden_cruzado",
+      "error": "Resta f(a) − f(b) sobre b − a y cambia el signo.",
+      "ejemplo": "(350 − 290)/4 = 15"
+     },
+     {
+      "etiqueta": "instantanea_como_media_de_un_intervalo",
+      "error": "Da la tasa media de un intervalo fijo como la tasa instantánea.",
+      "ejemplo": "v(3) ≈ media en [3; 3,1]"
+     },
+     {
+      "etiqueta": "instantanea_es_el_valor_de_la_funcion",
+      "error": "Da f(a) como la tasa instantánea en a.",
+      "ejemplo": "v(3) = s(3) = 44,1"
+     },
+     {
+      "etiqueta": "cociente_con_h_cero",
+      "error": "Pone h = 0 en el cociente y concluye que la tasa es 0 o que no existe.",
+      "ejemplo": "en un instante Δt = 0 → v = 0"
+     },
+     {
+      "etiqueta": "secante_confundida_con_tangente",
+      "error": "Lee la pendiente de una secante como la tasa instantánea en uno de sus extremos.",
+      "ejemplo": "pendiente de PQ = velocidad en P"
+     },
+     {
+      "etiqueta": "media_tomada_como_constante",
+      "error": "Cree que la tasa instantánea es igual a la media en todo el intervalo.",
+      "ejemplo": "120 km en 2 h → siempre a 60"
+     },
+     {
+      "etiqueta": "media_asignada_al_punto_medio",
+      "error": "Cree que la tasa instantánea en el punto medio del intervalo es la media.",
+      "ejemplo": "a la hora iba a 60 km/h"
+     },
+     {
+      "etiqueta": "media_tomada_como_maximo",
+      "error": "Toma la tasa media como cota superior de la tasa instantánea.",
+      "ejemplo": "nunca pasó de 60 km/h"
+     }
+    ]
+   }
+  },
+  "Aplicaciones de la derivada": {
+   "nivel": "N4",
+   "grado": "11",
+   "subtemas": {
+    "gráfica a partir de la derivada": [
+     {
+      "etiqueta": "lee_f_prima_como_f",
+      "error": "Lee la gráfica o la fórmula de f′ como si fuera la de f.",
+      "ejemplo": "f′ es mínima en 0,5 → f es mínima en 0,5"
+     },
+     {
+      "etiqueta": "maximo_y_minimo_invertidos",
+      "error": "Llama mínimo al punto donde f′ pasa de + a −, o máximo donde pasa de − a +.",
+      "ejemplo": "f′ = (x − 1)(x − 4) → máximo en 4"
+     },
+     {
+      "etiqueta": "extremo_donde_f_prima_es_extrema",
+      "error": "Ubica un extremo de f donde f′ es máxima o mínima (eso es un punto de inflexión).",
+      "ejemplo": "f′ = sen x → máximo de f en π/2"
+     },
+     {
+      "etiqueta": "cero_sin_cambio_de_signo_es_extremo",
+      "error": "Llama extremo a un cero de f′ en el que f′ no cambia de signo.",
+      "ejemplo": "f′ = (x + 1)²(2 − x) → extremo en −1"
+     },
+     {
+      "etiqueta": "todo_cero_de_f_prima_es_el_mismo_extremo",
+      "error": "Da a todos los ceros de f′ el mismo tipo de extremo, sin mirar el cambio de signo.",
+      "ejemplo": "ceros en −2 y 3 → dos mínimos"
+     },
+     {
+      "etiqueta": "signo_de_f_prima_invertido",
+      "error": "Asocia crecimiento de f con f′ < 0 y decrecimiento con f′ > 0.",
+      "ejemplo": "f crece → f′ negativa"
+     },
+     {
+      "etiqueta": "concavidad_leida_como_crecimiento",
+      "error": "Lee la concavidad de f como el signo de f′.",
+      "ejemplo": "f cóncava hacia abajo → f′ < 0"
+     },
+     {
+      "etiqueta": "signo_de_f_prima_ignorado",
+      "error": "Supone que f crece en todo el intervalo, sin mirar dónde f′ es negativa.",
+      "ejemplo": "r(t) = 6t − t² en [0, 8] → máximo en 8"
+     },
+     {
+      "etiqueta": "f_negativa_donde_f_prima_negativa",
+      "error": "Confunde el signo de f′ con el signo de f.",
+      "ejemplo": "f′ < 0 en (π, 2π) → f < 0 ahí"
+     }
+    ]
+   }
   }
  },
  "genericos": [

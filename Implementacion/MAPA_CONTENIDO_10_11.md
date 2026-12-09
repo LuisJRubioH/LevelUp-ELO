@@ -96,8 +96,8 @@ Medido sobre `items/bank/trigonometria.json` (164 ítems) y `items/bank/precalcu
 |---|---|---|---|---|---|---|---|
 | T10.F1 | círculo unitario y signos | da el valor exacto y el signo de una razón de cualquier ángulo desde el círculo unitario (DBA 4) | T10.A3, T10.R2 | 23 | 8 | 0 | 0 |
 | T10.F2 | gráficas y transformaciones | lee y escribe amplitud, periodo, desfase y desplazamiento vertical de y = a·sen(bx + c) + d; dominio y rango como intervalos (DBA 4, 2) | T10.F1 | 3 | 10 | 0 | **7** |
-| T10.F3 | modelación de fenómenos periódicos | plantea una función sinusoidal para una rueda, un péndulo o una marea y la usa para predecir (DBA 4) | T10.F2 | 0 | 8 | 0 | **8** |
-| T10.F4 | razón de cambio | estima la tasa de cambio promedio y alrededor de un punto en una tabla o gráfica periódica, con unidades; sin derivadas (DBA 3, 6, 7) | T10.F2 | 0 | 7 | 0 | **7** |
+| T10.F3 | modelación de fenómenos periódicos | plantea una función sinusoidal para una rueda, un péndulo o una marea y la usa para predecir (DBA 4) | T10.F2 | 8 | 8 | 3 | 0 ¹ |
+| T10.F4 | razón de cambio | estima la tasa de cambio promedio y alrededor de un punto en una tabla o gráfica periódica, con unidades; sin derivadas (DBA 3, 6, 7) | T10.F2 | 7 | 7 | 3 | 0 ¹ |
 | T10.F5 | funciones inversas | calcula arcsen, arccos y arctan y explica por qué se restringe el dominio | T10.F2 | 0 | 7 | 0 | **7** |
 
 **N3 · Identidades y ecuaciones trigonométricas** (periodo 3; DBA 4)
@@ -181,13 +181,13 @@ Encaja con la escena del nivel (Newton en Woolsthorpe y las «últimas razones»
 
 | Id | Subtema | Objetivo: el estudiante… | Prerreq. | Hay | Meta | Dif. | Falta |
 |---|---|---|---|---|---|---|---|
-| C11.D1 | tasa media e instantánea | pasa de la tasa media a la instantánea en tablas y gráficas, con unidades (DBA 3, 5) | T10.F4, C11.L3 | 1 | 8 | 0 | **7** |
+| C11.D1 | tasa media e instantánea | pasa de la tasa media a la instantánea en tablas y gráficas, con unidades (DBA 3, 5) | T10.F4, C11.L3 | 8 | 8 | 3 | 0 ¹ |
 | C11.D2 | definición y recta tangente | calcula la derivada por definición y la ecuación de la recta tangente (DBA 5) | C11.D1 | 5 | 8 | 1 | 3 |
 | C11.D3 | reglas de derivación | aplica las reglas de potencia, suma, producto y cociente (DBA 8) | C11.D2 | 7 | 8 | 1 | 1 |
 | C11.D4 | regla de la cadena | deriva composiciones (DBA 8) | C11.D3, C11.F4 | 6 | 8 | 0 | 2 |
 | C11.D5 | derivadas de funciones trascendentes | deriva funciones trigonométricas, exponenciales y logarítmicas (DBA 8) | C11.D4, C11.F5 | 9 | 8 | 0 | 0 |
 | C11.P1 | crecimiento y concavidad | usa el signo de f′ y f″ para describir la forma de f (DBA 7) | C11.D3 | 5 | 8 | 1 | 3 |
-| C11.P2 | gráfica a partir de la derivada | reconoce la gráfica de f desde la de f′ y al revés (DBA 5, 7) | C11.P1 | 0 | 7 | 0 | **7** |
+| C11.P2 | gráfica a partir de la derivada | reconoce la gráfica de f desde la de f′ y al revés (DBA 5, 7) | C11.P1 | 7 | 7 | 4 | 0 ¹ |
 | C11.P3 | extremos y optimización | plantea y resuelve un problema de máximos y mínimos y juzga la solución (DBA 3) | C11.P1 | 11 | 8 | 8 | 0 |
 | C11.P4 | movimiento y razón de cambio | interpreta velocidad y aceleración como derivadas, con unidades (DBA 3) | C11.D3 | 9 | 7 | 5 | 0 |
 
@@ -196,6 +196,9 @@ Encaja con la escena del nivel (Newton en Woolsthorpe y las «últimas razones»
 Sin cambios frente a MALLAS § 5: cinco temas propios por grado (meta 25, 25, 25, 25 y 15) más los
 temas que prestan los cursos (10.°: Trigonometría y Álgebra básica; 11.°: además Reales y
 Funciones). Pendiente en 11.°: Geometría (#211), Álgebra y funciones, Lógica y razonamiento.
+
+¹ Primer ciclo (razón de cambio) entregado el 2026-12-09: 29 preguntas nuevas y una ficha por
+subtema ([`fichas_10_11/`](fichas_10_11/README.md)); espera revisión del dueño en su PR.
 
 ---
 
