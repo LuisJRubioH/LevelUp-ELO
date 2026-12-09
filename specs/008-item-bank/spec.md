@@ -61,6 +61,12 @@ wrong item can be taken out of circulation without losing anyone's history.
 - `src/domain/bank/saber11.py` — the course «Saber 11 — Matemáticas»: the Icfes categories and
   subtopics, ids, tags and how its bank is composed (delivery S11)
 - `scripts/build_saber11_bank.py` — the Saber 11 bank's generator and its `--check` (delivery S11)
+- `src/domain/bank/mapa_10_11.py` — the closed lists of the 10.° map (delivery RG)
+- `items/topic_regroups.json` — the recorded regroups, the one exception to FR-011 (delivery RG)
+- `src/domain/elo/regrouping.py` — what the ratings of a regrouped topic become (deliveries T, RG)
+- `scripts/repairs/split_topic_ratings.py` — splits the ratings of a regrouped topic (delivery RG)
+- `src/domain/bank/pensamiento.py` — the thinking each topic is read as (delivery RG; owned by
+  spec 006 IF)
 
 ## Deliveries *(this spec is delivered in steps)*
 
@@ -78,6 +84,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **O** | Olympiad courses, one per grade (2027 municipal olympiad): «Olimpiada 6.°» … «Olimpiada 11.°» in the Semillero block, each in the catalogue of the semillero students of its grade; its bank the Semillero items of its grade and the Colegio courses of its MEN grade group, copied under their own ids by a generator CI checks byte for byte; its own unseen questions added from `items/source/olimpiada/` | closed |
 | **BR** | Drafts of questions for the committee: three wrong options — each one named error — proposed for the extracted grade-8 textbook statements that have one checkable answer, written in the import format of IM, one file per book and unit, every question marked «borrador»; the import refuses a question with that mark, so no draft is stored before the committee reviews it | closed |
 | **S11** | The course «Saber 11 — Matemáticas» (block Colegio): its questions gathered in `items/source/saber11/` with the Icfes category, subtopic, competence and context, checked against the framework's closed lists and written to the bank by a generator CI checks byte for byte; ids from the question itself, so a batch can be reordered; a question with a doubt waits outside the bank. The catalogue names the course once its first batch is in (60 questions, 2026-12-09) | closed |
+| **RG** | The 10.° course regrouped into the six topics of its map (owner, 2026-12-08/09): its 104 items and their 208 olympiad copies change topic once, in place, with a subtopic from the map's closed lists; the change is recorded in `items/topic_regroups.json`, the one exception to FR-011, and the CI accepts exactly it; the ratings on «Trigonometría» are copied to each new topic by a repair and the old rows archived; the course is renamed «Trigonometría y Geometría Analítica» | closed |
 | **IM** | The olympiad's unseen questions imported by the admin from the committee's JSON file and images, without a change to the repository: each in the olympiad course of its grade, reserved; reviewed before anything is stored; stored in one transaction, the same file twice storing nothing; additive `items.imported_at`, `items.imported_by` and `imported_item_images` (both engines, `SCHEMA_VERSION` 18) | closed |
 
 ## Clarifications
@@ -185,6 +192,24 @@ request that completes a delivery marks it closed and fills all its rows.
   can be split or reordered without moving an id; the topic is in the key because an id never
   changes topic (FR-011). A question whose key or subtopic its author doubts carries `duda` and
   waits outside the bank: nobody but the planner decides it.
+
+### Session 2026-12-09 (delivery RG)
+
+- Q: How do the 103 items of «Trigonometría» reach the topics of the 10.° map? → A: their topic
+  changes in place, once, from a reviewed list, recorded beside the manifest; not new ids with the
+  old ones retired, which would silently shrink every template that uses them, the olympiad's
+  included, and restart each item's uncertainty (owner, approving
+  Implementacion/DECISIONES_REAGRUPACION_10_11.md D1 A). The rule FR-011 stays for everything
+  else; a new regroup is a new amendment.
+- Q: The ratings students already have on «Trigonometría»? → A: copied to each of the six new
+  topics as an approximate starting point with its provenance; the old row archived (D2 A). The
+  course rating does not move the day of the change.
+- Q: The course's name? → A: «Trigonometría y Geometría Analítica» (same id), since conics are in
+  it (D3). The 11.° course is «Precálculo y cálculo» (its own delivery).
+- Q: How is it delivered? → A: one pull request per task (owner, 2026-12-09); RG is one.
+- The list is the builder's assignment (encargo 01, `items/source/mapa_10_11/asignacion_existentes.json`),
+  reviewed by the planner (Implementacion/encargos/REVISION_ENTREGA_1.md); trig104, which
+  replaced trig92, takes trig92's place.
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -374,6 +399,24 @@ the bank was edited by hand.
 2. **US10-AS2** — **Given** a question corrected after it was published, **When** the generator
    runs, **Then** the corrected one has a new id and the published one stays in the bank, retired.
 
+### User Story 11 - The 10.° course follows its map (Priority: P1) — RG
+
+**Why this priority**: one topic for a whole year hides where a student stands; the map has six,
+and new items (cónicas, oblicuángulos) arrive under them.
+
+**Independent Test**: the bank's 10.° items each carry a topic and subtopic of the map; the CI
+accepts the manifest change only as recorded; the repair copies a rating to every new topic.
+
+**Acceptance Scenarios**:
+
+1. **US11-AS1** — **Given** the regroup recorded in `items/topic_regroups.json`, **When** the bank
+   is validated and the manifest compared with its base, **Then** every item of `trigonometria`
+   and every olympiad copy of one is on its recorded topic with a subtopic of the map, and the
+   comparison passes; **When** any other entry changes, **Then** it fails as before.
+2. **US11-AS2** — **Given** a student with a rating on «Trigonometría», **When** the repair runs
+   with `--apply`, **Then** each of the six topics starts at that rating and RD, approximate, the
+   course rating is the same, the old row is archived, and a second run finds nothing.
+
 ### Edge Cases
 
 - **An exam already started with an item retired since**: the item is graded as it was served;
@@ -389,6 +432,12 @@ the bank was edited by hand.
 - **Regrouping topics (B19)** happens once, in delivery T, before V commits the id manifest;
   after that the manifest forbids topic changes (FR-011).
 - **An item with no subtopic**: allowed; it simply does not appear in the per-subtopic report.
+- **An answer between the deploy and the repair** (RG): an item already on its new topic meets a
+  student with no row there and rates from 1000 (FR-004); the repair then leaves that row as it
+  is. The repair is run right after the deploy, as T's was.
+- **An unseen question imported under «Trigonometría»** (RG, IM): it is in no bank file, so the
+  regroup does not move it; a template answer on it would rate the old topic again. The committee
+  imports under the map's topics from now on.
 - **A draft whose wrong options cannot all be told apart** (BR): fewer than three distinct
   distractors — the item is not drafted and is counted; the script never pads with a random number.
 - **A draft imported, then the script run again** (BR): the script rewrites only its own files in
@@ -442,7 +491,7 @@ the bank was edited by hand.
 - **FR-011** [CHANGE]: If an id in the committed id manifest (`items/id_manifest.json`, outside
   `items/bank/`) appears in the bank with another course or topic, then the validator shall fail
   naming the id and both values; a new id shall be added to the manifest by a script, never by
-  hand (D4, N1).
+  hand (D4, N1). The one exception is a regroup recorded by a spec amendment (FR-066 … FR-068).
 - **FR-012** [CHANGE]: The «Banco de preguntas» CI job shall run `build_epa8_bank.py --check` and
   fail when the EPA8 bank differs from its generator's output (D6).
 
@@ -552,6 +601,28 @@ the bank was edited by hand.
 - **FR-065** [CHANGE]: The course catalogue shall name `saber11_matematicas` «Saber 11 —
   Matemáticas» in the Colegio block once its bank holds the first batch (FR-020: no catalogue entry
   without a bank file).
+
+**The 10.° course regrouped (RG)**
+
+- **FR-066** [CHANGE]: `items/topic_regroups.json` shall record each regroup — the topic its items
+  leave, its courses, the topics they go to and each id's new topic — and the validator shall fail
+  on a regroup with any of these missing, an id sent to a topic not in its list or to the one it
+  leaves, or an id in two regroups.
+- **FR-067** [CHANGE]: `update_id_manifest.py` shall move an entry listed in a regroup, still on
+  the old topic in one of its courses, to its recorded topic; nothing else in an entry changes.
+- **FR-068** [CHANGE]: `update_id_manifest.py --against BASE` shall accept a changed entry only when
+  it is its recorded regroup — same course, one of the regroup's, from the old topic to the recorded
+  one — and shall fail as before on any other change or removal (FR-011).
+- **FR-069** [CHANGE]: A repair shall copy each stored rating on a regrouped topic to every topic
+  of its regroup — the same rating and RD (within 30–350), approximate, the old key as provenance —
+  except where the student already has that row, which it never touches; it shall archive the old
+  row with the new topics and remove it from the live store; it shall count by default, write only
+  with `--apply`, never touch attempts, and find nothing a second time. Both engines.
+- **FR-070** [CHANGE]: Every item of `trigonometria` shall carry a topic and subtopic of the 10.°
+  map's closed lists (Implementacion/MALLAS_10_11_BRECHAS_Y_MAPA.md § 5), checked by the validator;
+  the catalogue shall name the course «Trigonometría y Geometría Analítica»; and the institutions'
+  report shall read its function and identity topics as variational thinking, its angles as
+  metric and the rest as spatial.
 
 **Unseen questions imported by the admin (IM)**
 
@@ -716,6 +787,13 @@ closes their delivery.
 | FR-057 | BR | `tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_each_distractor_is_a_named_error`<br>`tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_the_same_source_gives_the_same_draft`<br>`tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_what_is_not_drafted` |
 | FR-058 | BR | `tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_the_script_counts_what_it_wrote`<br>`tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_the_committed_drafts_are_whole_and_wait_for_review` |
 | FR-059 | BR | `tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_the_import_refuses_a_draft`<br>`tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_the_committed_drafts_are_whole_and_wait_for_review` |
+| US11-AS1 | RG | `tests/unit/domain/test_spec008_rg_regroup.py::test_spec008_rg_the_bank_the_record_and_the_manifest_agree`<br>`tests/unit/domain/test_spec008_rg_regroup.py::test_spec008_rg_the_ci_check_accepts_only_the_recorded_regroup`<br>`tests/unit/domain/test_spec008_rg_regroup.py::test_spec008_rg_every_item_of_the_course_is_on_the_map` |
+| US11-AS2 | RG | `tests/integration/test_spec008_rg_split.py::test_spec008_rg_the_split_keeps_the_course_rating_and_archives_the_old_row`<br>`tests/integration/test_spec008_rg_split.py::test_spec008_rg_a_second_run_finds_nothing` |
+| FR-066 | RG | `tests/unit/domain/test_spec008_rg_regroup.py::test_spec008_rg_the_record_is_checked`<br>`tests/unit/domain/test_spec008_rg_regroup.py::test_spec008_rg_the_committed_record_is_the_10_map` |
+| FR-067 | RG | `tests/unit/domain/test_spec008_rg_regroup.py::test_spec008_rg_the_manifest_takes_the_record_once`<br>`tests/unit/domain/test_spec008_rg_regroup.py::test_spec008_rg_the_bank_the_record_and_the_manifest_agree` |
+| FR-068 | RG | `tests/unit/domain/test_spec008_rg_regroup.py::test_spec008_rg_only_a_recorded_change_is_allowed`<br>`tests/unit/domain/test_spec008_rg_regroup.py::test_spec008_rg_the_ci_check_accepts_only_the_recorded_regroup` |
+| FR-069 | RG | `tests/unit/domain/test_spec008_rg_regroup.py::test_spec008_rg_a_rating_is_copied_to_every_new_topic`<br>`tests/unit/domain/test_spec008_rg_regroup.py::test_spec008_rg_the_repair_splits_the_three_courses_into_six_topics`<br>`tests/integration/test_spec008_rg_split.py::test_spec008_rg_counting_writes_nothing`<br>`tests/integration/test_spec008_rg_split.py::test_spec008_rg_the_split_keeps_the_course_rating_and_archives_the_old_row`<br>`tests/integration/test_spec008_rg_split.py::test_spec008_rg_a_second_run_finds_nothing` |
+| FR-070 | RG | `tests/unit/domain/test_spec008_rg_regroup.py::test_spec008_rg_every_item_of_the_course_is_on_the_map`<br>`tests/unit/domain/test_spec008_rg_regroup.py::test_spec008_rg_the_report_reads_each_new_topic` |
 | US10-AS1 | S11 | `tests/unit/scripts/test_spec008_s11_bank.py::test_spec008_s11_a_question_enters_the_bank_with_its_tags`<br>`tests/unit/scripts/test_spec008_s11_bank.py::test_spec008_s11_a_doubt_waits_outside_the_bank`<br>`tests/unit/scripts/test_spec008_s11_bank.py::test_spec008_s11_the_script_writes_and_checks_the_bank` |
 | US10-AS2 | S11 | `tests/unit/scripts/test_spec008_s11_bank.py::test_spec008_s11_a_published_question_never_leaves` |
 | FR-060 | S11 | `tests/unit/scripts/test_spec008_s11_bank.py::test_spec008_s11_the_closed_lists_are_enforced` |

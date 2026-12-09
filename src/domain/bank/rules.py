@@ -7,6 +7,10 @@ Read by `scripts/validate_bank.py` and `scripts/build_epa8_bank.py`; standard li
 - FR-011 (D4): an id never changes course or topic. `items/id_manifest.json` records each id's
   course (the bank file name without extension) and topic, `{"<id>": ["<course>", "<topic>"]}`,
   sorted, one line per id (O-V3); it only grows, through `scripts/update_id_manifest.py` (O-V4).
+- FR-066 … FR-068 (delivery RG): the one exception, a recorded regroup. `items/topic_regroups.json`
+  names, per regroup, the topic its items leave, the courses, the topics they go to and each id's
+  new topic; such an entry may change topic once, from the old topic to its recorded one, and
+  nothing else may change. Adding a regroup is a spec amendment.
 """
 
 from __future__ import annotations
@@ -17,6 +21,7 @@ from typing import Iterable
 DIFFICULTY_RANGE = (400, 2000)
 MANIFEST_PATH = "items/id_manifest.json"
 MANIFEST_SCRIPT = "python scripts/update_id_manifest.py"
+REGROUPS_PATH = "items/topic_regroups.json"
 
 # (id, course, topic) of each bank item whose id and topic are text
 BankEntry = tuple[str, str, str]
@@ -83,14 +88,16 @@ def appended_manifest(manifest: dict, bank_entries: Iterable[BankEntry]) -> dict
     return dict(sorted(grown.items()))
 
 
-def manifest_changes(base: dict, head: dict) -> list[str]:
+def manifest_changes(base: dict, head: dict, regroups: dict | None = None) -> list[str]:
     """Entries of the base manifest that the head changed or removed (O-V5: the manifest only
-    grows)."""
+    grows), except a recorded regroup's topic change (FR-068)."""
     changes = []
     for item_id, value in sorted(base.items()):
         if item_id not in head:
             changes.append(f"'{item_id}' {list(value)} se quitó del manifiesto")
-        elif list(head[item_id]) != list(value):
+        elif list(head[item_id]) != list(value) and not is_allowed_change(
+            item_id, value, head[item_id], regroups or {}
+        ):
             changes.append(f"'{item_id}' cambió en el manifiesto: {list(value)} → {head[item_id]}")
     return changes
 
@@ -114,3 +121,83 @@ def manifest_format_problem(data: object) -> str | None:
         ):
             return f"{MANIFEST_PATH}: '{item_id}' debe ser [curso, tema], es {value!r}"
     return None
+
+
+def regroups_problems(regroups: object) -> list[str]:
+    """What is wrong with the regroup record (FR-066): each regroup has a `from` topic, a list of
+    `courses`, a list of `topics` and `items` mapping ids to one of those topics; no id appears in
+    two regroups and no regroup sends an id to its `from` topic."""
+    if not isinstance(regroups, dict):
+        return [f"{REGROUPS_PATH} debe ser un objeto JSON"]
+    problems, seen = [], {}
+    for name, regroup in regroups.items():
+        where = f"{REGROUPS_PATH} «{name}»"
+        if not isinstance(regroup, dict):
+            problems.append(f"{where} debe ser un objeto")
+            continue
+        old, courses, topics, items = (
+            regroup.get("from"),
+            regroup.get("courses"),
+            regroup.get("topics"),
+            regroup.get("items"),
+        )
+        if not isinstance(old, str) or not old:
+            problems.append(f"{where}: falta el tema que se deja (from)")
+        for key, value in (("courses", courses), ("topics", topics)):
+            if not (isinstance(value, list) and value and all(isinstance(v, str) for v in value)):
+                problems.append(f"{where}: {key} debe ser una lista de textos")
+        if not isinstance(items, dict) or not items:
+            problems.append(f"{where}: items debe ser un objeto id → tema")
+            continue
+        for item_id, topic in items.items():
+            if isinstance(topics, list) and topic not in topics:
+                problems.append(f"{where}: '{item_id}' va a {topic!r}, que no está en topics")
+            if topic == old:
+                problems.append(f"{where}: '{item_id}' no cambia de tema")
+            if item_id in seen:
+                problems.append(
+                    f"'{item_id}' está en dos reagrupaciones: «{seen[item_id]}» y «{name}»"
+                )
+            seen.setdefault(item_id, name)
+    return problems
+
+
+def allowed_topic_changes(regroups: dict) -> dict:
+    """`{id: (courses, old topic, new topic)}` of every recorded regroup."""
+    allowed = {}
+    for regroup in regroups.values():
+        for item_id, topic in regroup["items"].items():
+            allowed[item_id] = (tuple(regroup["courses"]), regroup["from"], topic)
+    return allowed
+
+
+def is_allowed_change(item_id: str, before, after, regroups: dict) -> bool:
+    """True when the manifest entry of `item_id` going from `before` to `after` is its recorded
+    regroup: same course, one of the regroup's, from the old topic to the recorded one."""
+    rule = allowed_topic_changes(regroups).get(item_id)
+    if rule is None:
+        return False
+    courses, old, new = rule
+    course, topic = list(before)
+    return course in courses and topic == old and list(after) == [course, new]
+
+
+def regrouped_manifest(manifest: dict, regroups: dict) -> dict:
+    """The manifest with every recorded regroup applied: an entry still on its old topic, in one of
+    the regroup's courses, moves to its recorded topic (FR-067). Other entries are untouched."""
+    moved = {item_id: list(value) for item_id, value in manifest.items()}
+    for item_id, (courses, old, new) in allowed_topic_changes(regroups).items():
+        value = moved.get(item_id)
+        if value and value[0] in courses and value[1] == old:
+            moved[item_id] = [value[0], new]
+    return dict(sorted(moved.items()))
+
+
+def rating_splitting(regroups: dict) -> dict:
+    """`{course: {old topic: [new topics]}}` the rating repair reads (FR-069): every topic of the
+    regroup, in its order, for each of its courses."""
+    splitting: dict = {}
+    for regroup in regroups.values():
+        for course in regroup["courses"]:
+            splitting.setdefault(course, {})[regroup["from"]] = list(regroup["topics"])
+    return splitting

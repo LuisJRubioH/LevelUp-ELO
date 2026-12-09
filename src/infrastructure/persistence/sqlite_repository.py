@@ -1824,6 +1824,85 @@ class SQLiteRepository:
         finally:
             conn.close()
 
+    def split_topic_ratings(self, splitting: dict, apply: bool = False) -> int:
+        """Spec 008 RG (owner, 2026-12-09): each stored rating on a topic the bank split is copied
+        to every new topic — the same rating and RD, approximate, the old key as provenance —
+        unless the student already has that new row, which is never touched. The old row is
+        copied to `student_course_topic_elo_archive` (`merged_into`: the new topics, as JSON) and
+        removed from the live store; attempts are never touched. `splitting` is
+        {course_id: {old_topic: [new topics]}}. Returns the old rows found; writes only with
+        `apply`."""
+        from src.domain.elo.regrouping import plan_topic_split
+
+        conn = self.get_connection()
+        try:
+            conn.row_factory = sqlite3.Row
+            old = []
+            for course_id, mapping in splitting.items():
+                if not mapping:
+                    continue
+                marks = ",".join("?" * len(mapping))
+                old += [
+                    dict(row)
+                    for row in conn.execute(
+                        "SELECT user_id, course_id, topic, current_elo, rd"
+                        f" FROM student_course_topic_elo WHERE course_id = ? AND topic IN ({marks})",
+                        (course_id, *mapping),
+                    ).fetchall()
+                ]
+            if not apply or not old:
+                return len(old)
+            conn.execute("BEGIN IMMEDIATE")
+            users = sorted({row["user_id"] for row in old})
+            marks = ",".join("?" * len(users))
+            existing = {
+                (r["user_id"], r["course_id"], r["topic"])
+                for r in conn.execute(
+                    "SELECT user_id, course_id, topic FROM student_course_topic_elo"
+                    f" WHERE user_id IN ({marks})",
+                    users,
+                ).fetchall()
+            }
+            for row in plan_topic_split(old, splitting, existing):
+                conn.execute(
+                    """INSERT INTO student_course_topic_elo
+                        (user_id, course_id, topic, current_elo, rd, origin, approximate,
+                         legacy_source_key, reconciled_at)
+                    VALUES (?, ?, ?, ?, ?, 'legacy_topic_row', 1, ?, CURRENT_TIMESTAMP)""",
+                    (
+                        row["user_id"],
+                        row["course_id"],
+                        row["topic"],
+                        row["rating"],
+                        row["rd"],
+                        row["source"],
+                    ),
+                )
+            for row in old:
+                into = json.dumps(splitting[row["course_id"]][row["topic"]], ensure_ascii=False)
+                conn.execute(
+                    """INSERT OR IGNORE INTO student_course_topic_elo_archive
+                        (user_id, course_id, topic, current_elo, rd, origin, approximate,
+                         legacy_source_key, reconciled_at, created_at, updated_at, merged_into)
+                    SELECT user_id, course_id, topic, current_elo, rd, origin, approximate,
+                           legacy_source_key, reconciled_at, created_at, updated_at, ?
+                    FROM student_course_topic_elo
+                    WHERE user_id = ? AND course_id = ? AND topic = ?""",
+                    (into, row["user_id"], row["course_id"], row["topic"]),
+                )
+                conn.execute(
+                    "DELETE FROM student_course_topic_elo"
+                    " WHERE user_id = ? AND course_id = ? AND topic = ?",
+                    (row["user_id"], row["course_id"], row["topic"]),
+                )
+            conn.commit()
+            return len(old)
+        except Exception:
+            conn.rollback()
+            raise
+        finally:
+            conn.close()
+
     def repair_users_without_password(self, apply: bool = False) -> int:
         """Deactivates active users whose password hash is empty (they cannot sign in)."""
         conn = self.get_connection()

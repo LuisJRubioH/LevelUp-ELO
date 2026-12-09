@@ -44,7 +44,7 @@ COURSES: dict[str, tuple[str, str]] = {
     "algebra_basica": ("Colegio", "Álgebra Básica"),
     "aritmetica_basica": ("Colegio", "Aritmética Básica"),
     "geometria": ("Colegio", "Geometría"),
-    "trigonometria": ("Colegio", "Trigonometría"),
+    "trigonometria": ("Colegio", "Trigonometría y Geometría Analítica"),  # spec 008 RG
     "evaluar_para_avanzar_8": ("Colegio", "Evaluar para Avanzar — Matemáticas 8.°"),
     "saber11_matematicas": ("Colegio", "Saber 11 — Matemáticas"),  # spec 008 S11 (FR-065)
     # ── Concursos (preparación para concursos públicos) ───────────────────────
