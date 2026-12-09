@@ -1,0 +1,1926 @@
+[
+    {
+        "id": "PC11-q21",
+        "content": "Derivada de $x^3$.",
+        "difficulty": 600,
+        "topic": "La derivada",
+        "subtopic": "reglas de derivación",
+        "options": [
+            "$3x^2$",
+            "$x^2$",
+            "$3x$",
+            "$0$"
+        ],
+        "correct_option": "$3x^2$"
+    },
+    {
+        "id": "PC11-q22",
+        "content": "Derivada de $\\sin(x)$.",
+        "difficulty": 650,
+        "topic": "La derivada",
+        "subtopic": "derivadas de funciones trascendentes",
+        "options": [
+            "$\\cos(x)$",
+            "-$\\cos(x)$",
+            "$\\sin(x)$",
+            "-$\\sin(x)$"
+        ],
+        "correct_option": "$\\cos(x)$"
+    },
+    {
+        "id": "PC11-q23",
+        "content": "Derivada de $e^x$.",
+        "difficulty": 700,
+        "topic": "La derivada",
+        "subtopic": "derivadas de funciones trascendentes",
+        "options": [
+            "$e^x$",
+            "$e^x+1$",
+            "$x e^{x-1}$",
+            "$\\ln(x)$"
+        ],
+        "correct_option": "$e^x$"
+    },
+    {
+        "id": "PC11-q24",
+        "content": "Derivada de $\\ln(x)$.",
+        "difficulty": 750,
+        "topic": "La derivada",
+        "subtopic": "derivadas de funciones trascendentes",
+        "options": [
+            "$\\frac{1}{x}$",
+            "$\\ln(x)$",
+            "$\\frac{1}{x^2}$",
+            "$x$"
+        ],
+        "correct_option": "$\\frac{1}{x}$"
+    },
+    {
+        "id": "PC11-q25",
+        "content": "La derivada de $f(x)g(x)$ es:",
+        "difficulty": 800,
+        "topic": "La derivada",
+        "subtopic": "reglas de derivación",
+        "options": [
+            "$f' g + f g'$",
+            "$f' g'$",
+            "$f g' + f' g$",
+            "$f''(x) g(x) + f(x) g''(x)$"
+        ],
+        "correct_option": "$f' g + f g'$"
+    },
+    {
+        "id": "PC11-q26",
+        "content": "Derivada de $\\tan(x)$.",
+        "difficulty": 850,
+        "topic": "La derivada",
+        "subtopic": "derivadas de funciones trascendentes",
+        "options": [
+            "$\\sec^2(x)$",
+            "$\\csc^2(x)$",
+            "$\\sec(x)\\tan(x)$",
+            "$1+\\tan^2(x)$"
+        ],
+        "correct_option": "$\\sec^2(x)$"
+    },
+    {
+        "id": "PC11-q29",
+        "content": "Usando la definición de derivada, $f'(a) = \\lim_{h \\to 0} \\frac{f(a+h)-f(a)}{h}$, para $f(x)=x^2$, el límite es igual a:",
+        "difficulty": 1000,
+        "topic": "La derivada",
+        "subtopic": "definición y recta tangente",
+        "options": [
+            "$2a$",
+            "$a^2$",
+            "$2a+h$",
+            "$a$"
+        ],
+        "correct_option": "$2a$"
+    },
+    {
+        "id": "PC11-q30",
+        "content": "Halla la ecuación de la recta tangente a $y=x^2$ en $x=1$.",
+        "difficulty": 1050,
+        "topic": "La derivada",
+        "subtopic": "definición y recta tangente",
+        "options": [
+            "$y=2x-1$",
+            "$y=2x+1$",
+            "$y=x-1$",
+            "$y=2x$"
+        ],
+        "correct_option": "$y=2x-1$"
+    },
+    {
+        "id": "PC11-q32",
+        "content": "Determina los puntos críticos de $f(x) = x^{3} - 3x$.",
+        "difficulty": 1150,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "extremos y optimización",
+        "options": [
+            "x=1 y x=-1",
+            "x=0 y x=1",
+            "x=0 y x=-1",
+            "x=1 y x=0"
+        ],
+        "correct_option": "x=1 y x=-1"
+    },
+    {
+        "id": "PC11-q35",
+        "content": "Para f(x)=$x^{2}$, la segunda derivada es:",
+        "difficulty": 1300,
+        "topic": "La derivada",
+        "subtopic": "reglas de derivación",
+        "options": [
+            "2",
+            "2x",
+            "0",
+            "1"
+        ],
+        "correct_option": "2"
+    },
+    {
+        "id": "PC11-q37",
+        "content": "Halla el valor máximo de $f(x) = -x^{2} + 4x$ en el intervalo [0,3].",
+        "difficulty": 1400,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "extremos y optimización",
+        "options": [
+            "4",
+            "3",
+            "0",
+            "5"
+        ],
+        "correct_option": "4"
+    },
+    {
+        "id": "PC11-q39",
+        "content": "¿Es f(x)=|x| diferenciable en x=0?",
+        "difficulty": 1500,
+        "topic": "La derivada",
+        "subtopic": "definición y recta tangente",
+        "options": [
+            "No",
+            "Sí",
+            "Solo la derivada por la izquierda existe",
+            "Solo la derivada por la derecha existe"
+        ],
+        "correct_option": "No"
+    },
+    {
+        "id": "PC11-cd_q41",
+        "content": "¿Cuál de las siguientes es una función par?",
+        "difficulty": 600,
+        "topic": "Funciones",
+        "subtopic": "clasificación y propiedades",
+        "options": [
+            "$f(x) = x^2$",
+            "$f(x) = x^3$",
+            "$f(x) = x$",
+            "$f(x) = \\sin(x)$"
+        ],
+        "correct_option": "$f(x) = x^2$"
+    },
+    {
+        "id": "PC11-cd_q42",
+        "content": "¿Cuál de las siguientes es una función impar?",
+        "difficulty": 620,
+        "topic": "Funciones",
+        "subtopic": "clasificación y propiedades",
+        "options": [
+            "$f(x) = x^3$",
+            "$f(x) = x^2$",
+            "$f(x) = |x|$",
+            "$f(x) = \\cos(x)$"
+        ],
+        "correct_option": "$f(x) = x^3$"
+    },
+    {
+        "id": "PC11-cd_q43",
+        "content": "Si $f(x) = 2x + 1$ y $g(x) = x^2$, entonces $(f \\circ g)(x)$ es:",
+        "difficulty": 680,
+        "topic": "Funciones",
+        "subtopic": "composición e inversa",
+        "options": [
+            "$2x^2 + 1$",
+            "$(2x+1)^2$",
+            "$2x^2$",
+            "$4x^2 + 1$"
+        ],
+        "correct_option": "$2x^2 + 1$"
+    },
+    {
+        "id": "PC11-cd_q44",
+        "content": "Si $f(x) = 2x + 1$ y $g(x) = x^2$, entonces $(g \\circ f)(x)$ es:",
+        "difficulty": 700,
+        "topic": "Funciones",
+        "subtopic": "composición e inversa",
+        "options": [
+            "$(2x+1)^2$",
+            "$2x^2 + 1$",
+            "$4x^2 + 4x + 1$",
+            "$2x^2$"
+        ],
+        "correct_option": "$(2x+1)^2$"
+    },
+    {
+        "id": "PC11-cd_q45",
+        "content": "La función $f(x) = \\sqrt{x}$ es de tipo:",
+        "difficulty": 620,
+        "topic": "Funciones",
+        "subtopic": "clasificación y propiedades",
+        "options": [
+            "Algebraica irracional",
+            "Trascendente",
+            "Polinómica",
+            "Racional"
+        ],
+        "correct_option": "Algebraica irracional"
+    },
+    {
+        "id": "PC11-cd_q46",
+        "content": "¿Cuál es la inversa de $f(x) = 3x - 2$?",
+        "difficulty": 700,
+        "topic": "Funciones",
+        "subtopic": "composición e inversa",
+        "options": [
+            "$f^{-1}(x) = \\frac{x+2}{3}$",
+            "$f^{-1}(x) = \\frac{x-2}{3}$",
+            "$f^{-1}(x) = 3x + 2$",
+            "$f^{-1}(x) = \\frac{x}{3} + 2$"
+        ],
+        "correct_option": "$f^{-1}(x) = \\frac{x+2}{3}$"
+    },
+    {
+        "id": "PC11-cd_q47",
+        "content": "Si $f(x) = \\frac{1}{x-2}$, ¿cuál es la asíntota vertical?",
+        "difficulty": 660,
+        "topic": "Límites y continuidad",
+        "subtopic": "límites al infinito y asíntotas",
+        "options": [
+            "$x = 2$",
+            "$x = 0$",
+            "$x = -2$",
+            "No tiene"
+        ],
+        "correct_option": "$x = 2$"
+    },
+    {
+        "id": "PC11-cd_q48",
+        "content": "La función $f(x) = a^x$ con $a > 0$ y $a \\neq 1$ es de tipo:",
+        "difficulty": 640,
+        "topic": "Funciones",
+        "subtopic": "clasificación y propiedades",
+        "options": [
+            "Exponencial",
+            "Logarítmica",
+            "Potencia",
+            "Polinómica"
+        ],
+        "correct_option": "Exponencial"
+    },
+    {
+        "id": "PC11-cd_q49",
+        "content": "¿Cuánto vale $f(g(2))$ si $f(x) = x + 1$ y $g(x) = x^2 - 1$?",
+        "difficulty": 650,
+        "topic": "Funciones",
+        "subtopic": "composición e inversa",
+        "options": [
+            "$4$",
+            "$3$",
+            "$5$",
+            "$8$"
+        ],
+        "correct_option": "$4$"
+    },
+    {
+        "id": "PC11-cd_q50",
+        "content": "La función $f(x) = \\lfloor x \\rfloor$ (parte entera o piso) es:",
+        "difficulty": 720,
+        "topic": "Funciones",
+        "subtopic": "clasificación y propiedades",
+        "options": [
+            "Escalonada",
+            "Continua",
+            "Diferenciable en todo punto",
+            "Biyectiva"
+        ],
+        "correct_option": "Escalonada"
+    },
+    {
+        "id": "PC11-cd_q51",
+        "content": "Si $f(x) = \\ln(x)$ y $g(x) = e^x$, entonces $(f \\circ g)(x)$ es:",
+        "difficulty": 680,
+        "topic": "Funciones",
+        "subtopic": "composición e inversa",
+        "options": [
+            "$x$",
+            "$e^{\\ln(x)}$",
+            "$\\ln(x) \\cdot e^x$",
+            "$e^x + \\ln(x)$"
+        ],
+        "correct_option": "$x$"
+    },
+    {
+        "id": "PC11-cd_q52",
+        "content": "Una función $f$ es inyectiva si y solo si:",
+        "difficulty": 780,
+        "topic": "Funciones",
+        "subtopic": "clasificación y propiedades",
+        "options": [
+            "$f(a) = f(b) \\Rightarrow a = b$",
+            "$a = b \\Rightarrow f(a) = f(b)$",
+            "Toda recta horizontal corta la gráfica al menos una vez",
+            "$f$ es continua"
+        ],
+        "correct_option": "$f(a) = f(b) \\Rightarrow a = b$"
+    },
+    {
+        "id": "PC11-cd_q53",
+        "content": "La gráfica de $f(x) = (x-3)^2 + 1$ es una parábola con vértice en:",
+        "difficulty": 660,
+        "topic": "Funciones",
+        "subtopic": "transformaciones de gráficas",
+        "options": [
+            "$(3, 1)$",
+            "$(1, 3)$",
+            "$(-3, 1)$",
+            "$(3, -1)$"
+        ],
+        "correct_option": "$(3, 1)$"
+    },
+    {
+        "id": "PC11-cd_q54",
+        "content": "¿Cuál es la asíntota horizontal de $f(x) = \\frac{2x}{x+1}$?",
+        "difficulty": 750,
+        "topic": "Límites y continuidad",
+        "subtopic": "límites al infinito y asíntotas",
+        "options": [
+            "$y = 2$",
+            "$y = 1$",
+            "$y = 0$",
+            "No tiene"
+        ],
+        "correct_option": "$y = 2$"
+    },
+    {
+        "id": "PC11-cd_q55",
+        "content": "La función $f(x) = \\frac{x^2 - 1}{x - 1}$ simplificada para $x \\neq 1$ es:",
+        "difficulty": 680,
+        "topic": "Funciones",
+        "subtopic": "clasificación y propiedades",
+        "options": [
+            "$x + 1$",
+            "$x - 1$",
+            "$x^2$",
+            "$1$"
+        ],
+        "correct_option": "$x + 1$"
+    },
+    {
+        "id": "PC11-cd_q56",
+        "content": "El dominio de $f(x) = \\sqrt{x - 3}$ es:",
+        "difficulty": 620,
+        "topic": "Funciones",
+        "subtopic": "dominio y rango",
+        "options": [
+            "$[3, \\infty)$",
+            "$(3, \\infty)$",
+            "$(-\\infty, 3]$",
+            "$\\mathbb{R}$"
+        ],
+        "correct_option": "$[3, \\infty)$"
+    },
+    {
+        "id": "PC11-cd_q57",
+        "content": "El dominio de $f(x) = \\ln(x - 1)$ es:",
+        "difficulty": 680,
+        "topic": "Funciones",
+        "subtopic": "dominio y rango",
+        "options": [
+            "$(1, \\infty)$",
+            "$[1, \\infty)$",
+            "$(0, \\infty)$",
+            "$\\mathbb{R}$"
+        ],
+        "correct_option": "$(1, \\infty)$"
+    },
+    {
+        "id": "PC11-cd_q58",
+        "content": "El rango de $f(x) = x^2$ es:",
+        "difficulty": 600,
+        "topic": "Funciones",
+        "subtopic": "dominio y rango",
+        "options": [
+            "$[0, \\infty)$",
+            "$\\mathbb{R}$",
+            "$(0, \\infty)$",
+            "$(-\\infty, 0]$"
+        ],
+        "correct_option": "$[0, \\infty)$"
+    },
+    {
+        "id": "PC11-cd_q59",
+        "content": "El dominio de $f(x) = \\frac{1}{x^2 - 4}$ es:",
+        "difficulty": 720,
+        "topic": "Funciones",
+        "subtopic": "dominio y rango",
+        "options": [
+            "$\\mathbb{R} \\setminus \\{-2, 2\\}$",
+            "$\\mathbb{R} \\setminus \\{2\\}$",
+            "$\\mathbb{R}$",
+            "$(-2, 2)$"
+        ],
+        "correct_option": "$\\mathbb{R} \\setminus \\{-2, 2\\}$"
+    },
+    {
+        "id": "PC11-cd_q60",
+        "content": "El rango de $f(x) = e^x$ es:",
+        "difficulty": 660,
+        "topic": "Funciones",
+        "subtopic": "dominio y rango",
+        "options": [
+            "$(0, \\infty)$",
+            "$\\mathbb{R}$",
+            "$[0, \\infty)$",
+            "$[1, \\infty)$"
+        ],
+        "correct_option": "$(0, \\infty)$"
+    },
+    {
+        "id": "PC11-cd_q61",
+        "content": "El dominio de $f(x) = \\sqrt{4 - x^2}$ es:",
+        "difficulty": 740,
+        "topic": "Funciones",
+        "subtopic": "dominio y rango",
+        "options": [
+            "$[-2, 2]$",
+            "$(-2, 2)$",
+            "$[0, 2]$",
+            "$\\mathbb{R}$"
+        ],
+        "correct_option": "$[-2, 2]$"
+    },
+    {
+        "id": "PC11-cd_q62",
+        "content": "El rango de $f(x) = \\sin(x)$ es:",
+        "difficulty": 620,
+        "topic": "Funciones",
+        "subtopic": "dominio y rango",
+        "options": [
+            "$[-1, 1]$",
+            "$[0, 1]$",
+            "$\\mathbb{R}$",
+            "$(-1, 1)$"
+        ],
+        "correct_option": "$[-1, 1]$"
+    },
+    {
+        "id": "PC11-cd_q63",
+        "content": "El dominio de $f(x) = \\arcsin(x)$ es:",
+        "difficulty": 750,
+        "topic": "Funciones",
+        "subtopic": "dominio y rango",
+        "options": [
+            "$[-1, 1]$",
+            "$\\mathbb{R}$",
+            "$[0, \\pi]$",
+            "$(-\\infty, 1]$"
+        ],
+        "correct_option": "$[-1, 1]$"
+    },
+    {
+        "id": "PC11-cd_q64",
+        "content": "El rango de $f(x) = \\arctan(x)$ es:",
+        "difficulty": 800,
+        "topic": "Funciones",
+        "subtopic": "dominio y rango",
+        "options": [
+            "$\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$",
+            "$\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$",
+            "$\\mathbb{R}$",
+            "$[0, \\pi]$"
+        ],
+        "correct_option": "$\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$"
+    },
+    {
+        "id": "PC11-cd_q65",
+        "content": "El dominio de $f(x) = \\frac{\\sqrt{x}}{x - 1}$ es:",
+        "difficulty": 820,
+        "topic": "Funciones",
+        "subtopic": "dominio y rango",
+        "options": [
+            "$[0, 1) \\cup (1, \\infty)$",
+            "$(0, \\infty)$",
+            "$[0, \\infty)$",
+            "$\\mathbb{R} \\setminus \\{1\\}$"
+        ],
+        "correct_option": "$[0, 1) \\cup (1, \\infty)$"
+    },
+    {
+        "id": "PC11-cd_q66",
+        "content": "El rango de $f(x) = |x - 2| + 3$ es:",
+        "difficulty": 700,
+        "topic": "Funciones",
+        "subtopic": "dominio y rango",
+        "options": [
+            "$[3, \\infty)$",
+            "$[2, \\infty)$",
+            "$\\mathbb{R}$",
+            "$(3, \\infty)$"
+        ],
+        "correct_option": "$[3, \\infty)$"
+    },
+    {
+        "id": "PC11-cd_q67",
+        "content": "El dominio de $f(x) = \\log_2(x^2 - 9)$ es:",
+        "difficulty": 860,
+        "topic": "Funciones",
+        "subtopic": "dominio y rango",
+        "options": [
+            "$(-\\infty, -3) \\cup (3, \\infty)$",
+            "$(-3, 3)$",
+            "$(3, \\infty)$",
+            "$\\mathbb{R} \\setminus \\{-3, 3\\}$"
+        ],
+        "correct_option": "$(-\\infty, -3) \\cup (3, \\infty)$"
+    },
+    {
+        "id": "PC11-cd_q68",
+        "content": "$\\lim_{x \\to 2} (3x + 1) =$",
+        "difficulty": 600,
+        "topic": "Límites y continuidad",
+        "subtopic": "cálculo de límites",
+        "options": [
+            "$7$",
+            "$6$",
+            "$5$",
+            "$8$"
+        ],
+        "correct_option": "$7$"
+    },
+    {
+        "id": "PC11-cd_q69",
+        "content": "$\\lim_{x \\to 0} \\frac{x^2 + x}{x} =$",
+        "difficulty": 650,
+        "topic": "Límites y continuidad",
+        "subtopic": "cálculo de límites",
+        "options": [
+            "$1$",
+            "$0$",
+            "$\\infty$",
+            "No existe"
+        ],
+        "correct_option": "$1$"
+    },
+    {
+        "id": "PC11-cd_q70",
+        "content": "$\\lim_{x \\to \\infty} \\frac{3x^2 + 1}{x^2 - 2} =$",
+        "difficulty": 750,
+        "topic": "Límites y continuidad",
+        "subtopic": "límites al infinito y asíntotas",
+        "options": [
+            "$3$",
+            "$1$",
+            "$\\infty$",
+            "$0$"
+        ],
+        "correct_option": "$3$"
+    },
+    {
+        "id": "PC11-cd_q71",
+        "content": "$\\lim_{x \\to 0} \\frac{\\tan(x)}{x} =$",
+        "difficulty": 800,
+        "topic": "Límites y continuidad",
+        "subtopic": "cálculo de límites",
+        "options": [
+            "$1$",
+            "$0$",
+            "$\\infty$",
+            "No existe"
+        ],
+        "correct_option": "$1$"
+    },
+    {
+        "id": "PC11-cd_q72",
+        "content": "$\\lim_{x \\to \\infty} \\left(1 + \\frac{1}{x}\\right)^x =$",
+        "difficulty": 900,
+        "topic": "Límites y continuidad",
+        "subtopic": "límites al infinito y asíntotas",
+        "options": [
+            "$e$",
+            "$1$",
+            "$\\infty$",
+            "$0$"
+        ],
+        "correct_option": "$e$"
+    },
+    {
+        "id": "PC11-cd_q73",
+        "content": "$\\lim_{x \\to 0^+} \\ln(x) =$",
+        "difficulty": 700,
+        "topic": "Límites y continuidad",
+        "subtopic": "cálculo de límites",
+        "options": [
+            "$-\\infty$",
+            "$0$",
+            "$1$",
+            "$\\infty$"
+        ],
+        "correct_option": "$-\\infty$"
+    },
+    {
+        "id": "PC11-cd_q74",
+        "content": "$\\lim_{x \\to 0} \\frac{e^x - 1}{x} =$",
+        "difficulty": 850,
+        "topic": "Límites y continuidad",
+        "subtopic": "cálculo de límites",
+        "options": [
+            "$1$",
+            "$e$",
+            "$0$",
+            "$\\infty$"
+        ],
+        "correct_option": "$1$"
+    },
+    {
+        "id": "PC11-cd_q75",
+        "content": "$\\lim_{x \\to 0} \\frac{1 - \\cos(x)}{x^2} =$",
+        "difficulty": 950,
+        "topic": "Límites y continuidad",
+        "subtopic": "cálculo de límites",
+        "options": [
+            "$\\frac{1}{2}$",
+            "$1$",
+            "$0$",
+            "$\\infty$"
+        ],
+        "correct_option": "$\\frac{1}{2}$"
+    },
+    {
+        "id": "PC11-cd_q76",
+        "content": "$\\lim_{x \\to 3} \\frac{x^2 - 9}{x - 3} =$",
+        "difficulty": 680,
+        "topic": "Límites y continuidad",
+        "subtopic": "cálculo de límites",
+        "options": [
+            "$6$",
+            "$3$",
+            "$0$",
+            "$9$"
+        ],
+        "correct_option": "$6$"
+    },
+    {
+        "id": "PC11-cd_q77",
+        "content": "$\\lim_{x \\to \\infty} \\frac{5x^3 - x}{2x^3 + 3} =$",
+        "difficulty": 780,
+        "topic": "Límites y continuidad",
+        "subtopic": "límites al infinito y asíntotas",
+        "options": [
+            "$\\frac{5}{2}$",
+            "$5$",
+            "$\\infty$",
+            "$0$"
+        ],
+        "correct_option": "$\\frac{5}{2}$"
+    },
+    {
+        "id": "PC11-cd_q78",
+        "content": "$\\lim_{x \\to 0} \\frac{\\sin(3x)}{x} =$",
+        "difficulty": 820,
+        "topic": "Límites y continuidad",
+        "subtopic": "cálculo de límites",
+        "options": [
+            "$3$",
+            "$1$",
+            "$0$",
+            "$\\frac{1}{3}$"
+        ],
+        "correct_option": "$3$"
+    },
+    {
+        "id": "PC11-q81",
+        "content": "Si $\\lim_{x \\to a} f(x) = L$ y $\\lim_{x \\to a} g(x) = M$ con $M \\neq 0$, entonces $\\lim_{x \\to a} \\frac{f(x)}{g(x)} =$",
+        "difficulty": 720,
+        "topic": "Límites y continuidad",
+        "subtopic": "cálculo de límites",
+        "options": [
+            "$\\frac{L}{M}$",
+            "$L \\cdot M$",
+            "$L - M$",
+            "$\\frac{M}{L}$"
+        ],
+        "correct_option": "$\\frac{L}{M}$"
+    },
+    {
+        "id": "PC11-q83",
+        "content": "El límite $\\lim_{x \\to 0} \\frac{|x|}{x}$:",
+        "difficulty": 780,
+        "topic": "Límites y continuidad",
+        "subtopic": "cálculo de límites",
+        "options": [
+            "No existe",
+            "$1$",
+            "$-1$",
+            "$0$"
+        ],
+        "correct_option": "No existe"
+    },
+    {
+        "id": "PC11-q84",
+        "content": "$\\lim_{x \\to \\infty} \\frac{2x + 1}{x^2} =$",
+        "difficulty": 700,
+        "topic": "Límites y continuidad",
+        "subtopic": "límites al infinito y asíntotas",
+        "options": [
+            "$0$",
+            "$2$",
+            "$\\infty$",
+            "$1$"
+        ],
+        "correct_option": "$0$"
+    },
+    {
+        "id": "PC11-q86",
+        "content": "Una función $f$ es continua en $x = a$ si se cumplen tres condiciones: $f(a)$ existe, $\\lim_{x \\to a} f(x)$ existe, y:",
+        "difficulty": 750,
+        "topic": "Límites y continuidad",
+        "subtopic": "continuidad",
+        "options": [
+            "$\\lim_{x \\to a} f(x) = f(a)$",
+            "$f'(a)$ existe",
+            "$f$ es diferenciable en $a$",
+            "$f(a) > 0$"
+        ],
+        "correct_option": "$\\lim_{x \\to a} f(x) = f(a)$"
+    },
+    {
+        "id": "PC11-q87",
+        "content": "La función $f(x) = \\frac{x^2 - 4}{x - 2}$ tiene una discontinuidad en $x = 2$ de tipo:",
+        "difficulty": 820,
+        "topic": "Límites y continuidad",
+        "subtopic": "continuidad",
+        "options": [
+            "Removible",
+            "De salto",
+            "Esencial",
+            "No tiene discontinuidad"
+        ],
+        "correct_option": "Removible"
+    },
+    {
+        "id": "PC11-q88",
+        "content": "El Teorema del Valor Intermedio establece que si $f$ es continua en $[a,b]$ y $N$ está entre $f(a)$ y $f(b)$, entonces:",
+        "difficulty": 900,
+        "topic": "Límites y continuidad",
+        "subtopic": "continuidad",
+        "options": [
+            "Existe $c \\in (a,b)$ tal que $f(c) = N$",
+            "Existe $c \\in (a,b)$ tal que $f'(c) = N$",
+            "$f$ tiene un máximo en $(a,b)$",
+            "$f$ es diferenciable en $(a,b)$"
+        ],
+        "correct_option": "Existe $c \\in (a,b)$ tal que $f(c) = N$"
+    },
+    {
+        "id": "PC11-q89",
+        "content": "$f(x) = \\begin{cases} x^2 & \\text{si } x \\leq 1 \\\\ 2x - 1 & \\text{si } x > 1 \\end{cases}$ ¿Es continua en $x=1$?",
+        "difficulty": 850,
+        "topic": "Límites y continuidad",
+        "subtopic": "continuidad",
+        "options": [
+            "Sí",
+            "No",
+            "Solo por la izquierda",
+            "Solo por la derecha"
+        ],
+        "correct_option": "Sí"
+    },
+    {
+        "id": "PC11-q90",
+        "content": "Toda función diferenciable en un punto es:",
+        "difficulty": 800,
+        "topic": "La derivada",
+        "subtopic": "definición y recta tangente",
+        "options": [
+            "Continua en ese punto",
+            "Integrable en ese punto",
+            "Acotada globalmente",
+            "Derivable de todo orden"
+        ],
+        "correct_option": "Continua en ese punto"
+    },
+    {
+        "id": "PC11-q91",
+        "content": "¿Es cierto que toda función continua es diferenciable?",
+        "difficulty": 780,
+        "topic": "Límites y continuidad",
+        "subtopic": "continuidad",
+        "options": [
+            "No",
+            "Sí",
+            "Solo para polinomios",
+            "Solo en intervalos abiertos"
+        ],
+        "correct_option": "No"
+    },
+    {
+        "id": "PC11-q92",
+        "content": "La función $f(x) = \\frac{1}{x}$ es continua en:",
+        "difficulty": 700,
+        "topic": "Límites y continuidad",
+        "subtopic": "continuidad",
+        "options": [
+            "$\\mathbb{R} \\setminus \\{0\\}$",
+            "$\\mathbb{R}$",
+            "$(0, \\infty)$",
+            "Ningún punto"
+        ],
+        "correct_option": "$\\mathbb{R} \\setminus \\{0\\}$"
+    },
+    {
+        "id": "PC11-q93",
+        "content": "Si $f$ y $g$ son continuas en $x = a$, entonces $f \\cdot g$ es:",
+        "difficulty": 720,
+        "topic": "Límites y continuidad",
+        "subtopic": "continuidad",
+        "options": [
+            "Continua en $x = a$",
+            "Diferenciable en $x = a$",
+            "Discontinua en $x = a$",
+            "No se puede determinar"
+        ],
+        "correct_option": "Continua en $x = a$"
+    },
+    {
+        "id": "PC11-q94",
+        "content": "Derivada de $\\cos(x)$.",
+        "difficulty": 650,
+        "topic": "La derivada",
+        "subtopic": "derivadas de funciones trascendentes",
+        "options": [
+            "$-\\sin(x)$",
+            "$\\sin(x)$",
+            "$-\\cos(x)$",
+            "$\\sec^2(x)$"
+        ],
+        "correct_option": "$-\\sin(x)$"
+    },
+    {
+        "id": "PC11-q95",
+        "content": "Derivada de $\\cot(x)$.",
+        "difficulty": 850,
+        "topic": "La derivada",
+        "subtopic": "derivadas de funciones trascendentes",
+        "options": [
+            "$-\\csc^2(x)$",
+            "$\\csc^2(x)$",
+            "$-\\sec^2(x)$",
+            "$\\tan^2(x)$"
+        ],
+        "correct_option": "$-\\csc^2(x)$"
+    },
+    {
+        "id": "PC11-q96",
+        "content": "Derivada de $\\sec(x)$.",
+        "difficulty": 870,
+        "topic": "La derivada",
+        "subtopic": "derivadas de funciones trascendentes",
+        "options": [
+            "$\\sec(x)\\tan(x)$",
+            "$\\sec^2(x)$",
+            "$-\\csc(x)\\cot(x)$",
+            "$\\tan(x)$"
+        ],
+        "correct_option": "$\\sec(x)\\tan(x)$"
+    },
+    {
+        "id": "PC11-q97",
+        "content": "Derivada de $\\csc(x)$.",
+        "difficulty": 880,
+        "topic": "La derivada",
+        "subtopic": "derivadas de funciones trascendentes",
+        "options": [
+            "$-\\csc(x)\\cot(x)$",
+            "$\\csc(x)\\cot(x)$",
+            "$-\\sec(x)\\tan(x)$",
+            "$\\csc^2(x)$"
+        ],
+        "correct_option": "$-\\csc(x)\\cot(x)$"
+    },
+    {
+        "id": "PC11-q98",
+        "content": "La regla del cociente establece que $\\left(\\frac{f}{g}\\right)' =$",
+        "difficulty": 850,
+        "topic": "La derivada",
+        "subtopic": "reglas de derivación",
+        "options": [
+            "$\\frac{f'g - fg'}{g^2}$",
+            "$\\frac{f'g + fg'}{g^2}$",
+            "$\\frac{f'}{g'}$",
+            "$\\frac{fg' - f'g}{g^2}$"
+        ],
+        "correct_option": "$\\frac{f'g - fg'}{g^2}$"
+    },
+    {
+        "id": "PC11-q99",
+        "content": "Si $y = \\sin(3x^2)$, entonces $\\frac{dy}{dx} =$",
+        "difficulty": 900,
+        "topic": "La derivada",
+        "subtopic": "regla de la cadena",
+        "options": [
+            "$6x\\cos(3x^2)$",
+            "$\\cos(3x^2)$",
+            "$3x^2\\cos(3x^2)$",
+            "$6x\\sin(3x^2)$"
+        ],
+        "correct_option": "$6x\\cos(3x^2)$"
+    },
+    {
+        "id": "PC11-q100",
+        "content": "Derivada de $e^{5x}$.",
+        "difficulty": 750,
+        "topic": "La derivada",
+        "subtopic": "regla de la cadena",
+        "options": [
+            "$5e^{5x}$",
+            "$e^{5x}$",
+            "$5xe^{5x}$",
+            "$e^{5x+1}$"
+        ],
+        "correct_option": "$5e^{5x}$"
+    },
+    {
+        "id": "PC11-q101",
+        "content": "Derivada de $\\ln(x^2 + 1)$.",
+        "difficulty": 850,
+        "topic": "La derivada",
+        "subtopic": "regla de la cadena",
+        "options": [
+            "$\\frac{2x}{x^2+1}$",
+            "$\\frac{1}{x^2+1}$",
+            "$\\frac{2x}{x^2}$",
+            "$\\ln(2x)$"
+        ],
+        "correct_option": "$\\frac{2x}{x^2+1}$"
+    },
+    {
+        "id": "PC11-q102",
+        "content": "Si $y = (2x+1)^5$, entonces $\\frac{dy}{dx} =$",
+        "difficulty": 820,
+        "topic": "La derivada",
+        "subtopic": "regla de la cadena",
+        "options": [
+            "$10(2x+1)^4$",
+            "$5(2x+1)^4$",
+            "$10x(2x+1)^4$",
+            "$(2x+1)^4$"
+        ],
+        "correct_option": "$10(2x+1)^4$"
+    },
+    {
+        "id": "PC11-q104",
+        "content": "Si $y = \\sqrt{x^2 + 4}$, entonces $\\frac{dy}{dx} =$",
+        "difficulty": 880,
+        "topic": "La derivada",
+        "subtopic": "regla de la cadena",
+        "options": [
+            "$\\frac{x}{\\sqrt{x^2+4}}$",
+            "$\\frac{1}{2\\sqrt{x^2+4}}$",
+            "$\\frac{2x}{\\sqrt{x^2+4}}$",
+            "$\\sqrt{2x}$"
+        ],
+        "correct_option": "$\\frac{x}{\\sqrt{x^2+4}}$"
+    },
+    {
+        "id": "PC11-q105",
+        "content": "Derivada de $x \\cdot e^x$.",
+        "difficulty": 800,
+        "topic": "La derivada",
+        "subtopic": "reglas de derivación",
+        "options": [
+            "$(1+x)e^x$",
+            "$xe^x$",
+            "$e^x$",
+            "$(x-1)e^x$"
+        ],
+        "correct_option": "$(1+x)e^x$"
+    },
+    {
+        "id": "PC11-q107",
+        "content": "Si $y = \\log_{10}(x)$, entonces $\\frac{dy}{dx} =$",
+        "difficulty": 820,
+        "topic": "La derivada",
+        "subtopic": "derivadas de funciones trascendentes",
+        "options": [
+            "$\\frac{1}{x \\ln(10)}$",
+            "$\\frac{1}{x}$",
+            "$\\frac{\\ln(10)}{x}$",
+            "$\\frac{10}{x}$"
+        ],
+        "correct_option": "$\\frac{1}{x \\ln(10)}$"
+    },
+    {
+        "id": "PC11-q110",
+        "content": "La tercera derivada de $f(x) = x^4$ es:",
+        "difficulty": 750,
+        "topic": "La derivada",
+        "subtopic": "reglas de derivación",
+        "options": [
+            "$24x$",
+            "$12x^2$",
+            "$4x^3$",
+            "$24$"
+        ],
+        "correct_option": "$24x$"
+    },
+    {
+        "id": "PC11-q111",
+        "content": "Derivada de $\\frac{\\sin(x)}{x}$.",
+        "difficulty": 920,
+        "topic": "La derivada",
+        "subtopic": "reglas de derivación",
+        "options": [
+            "$\\frac{x\\cos(x) - \\sin(x)}{x^2}$",
+            "$\\frac{\\cos(x)}{x}$",
+            "$\\frac{\\cos(x) - \\sin(x)}{x}$",
+            "$\\cos(x) \\cdot \\ln(x)$"
+        ],
+        "correct_option": "$\\frac{x\\cos(x) - \\sin(x)}{x^2}$"
+    },
+    {
+        "id": "PC11-q112",
+        "content": "Si $y = e^{x^2}$, entonces $\\frac{dy}{dx} =$",
+        "difficulty": 830,
+        "topic": "La derivada",
+        "subtopic": "regla de la cadena",
+        "options": [
+            "$2xe^{x^2}$",
+            "$e^{x^2}$",
+            "$x^2 e^{x^2}$",
+            "$2e^{x^2}$"
+        ],
+        "correct_option": "$2xe^{x^2}$"
+    },
+    {
+        "id": "PC11-q114",
+        "content": "Un globo esférico se infla a razón de $10 \\text{ cm}^3/\\text{s}$. ¿A qué tasa cambia el radio cuando $r = 5$ cm? ($V = \\frac{4}{3}\\pi r^3$)",
+        "difficulty": 1150,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "movimiento y razón de cambio",
+        "options": [
+            "$\\frac{1}{10\\pi}$ cm/s",
+            "$\\frac{10}{\\pi}$ cm/s",
+            "$\\frac{2}{5\\pi}$ cm/s",
+            "$\\frac{1}{5\\pi}$ cm/s"
+        ],
+        "correct_option": "$\\frac{1}{10\\pi}$ cm/s"
+    },
+    {
+        "id": "PC11-q115",
+        "content": "La velocidad instantánea de un objeto con posición $s(t) = 3t^2 - 2t + 1$ en $t = 2$ es:",
+        "difficulty": 800,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "movimiento y razón de cambio",
+        "options": [
+            "$10$",
+            "$12$",
+            "$8$",
+            "$9$"
+        ],
+        "correct_option": "$10$"
+    },
+    {
+        "id": "PC11-q116",
+        "content": "La aceleración de un objeto con posición $s(t) = t^3 - 6t^2 + 9t$ es:",
+        "difficulty": 900,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "movimiento y razón de cambio",
+        "options": [
+            "$6t - 12$",
+            "$3t^2 - 12t + 9$",
+            "$6t$",
+            "$3t - 6$"
+        ],
+        "correct_option": "$6t - 12$"
+    },
+    {
+        "id": "PC11-q117",
+        "content": "Una escalera de 10 m está apoyada en una pared. La base se desliza a 1 m/s. ¿A qué tasa baja la parte superior cuando la base está a 6 m de la pared?",
+        "difficulty": 1250,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "movimiento y razón de cambio",
+        "options": [
+            "$-\\frac{3}{4}$ m/s",
+            "$-\\frac{4}{3}$ m/s",
+            "$-1$ m/s",
+            "$-\\frac{6}{8}$ m/s"
+        ],
+        "correct_option": "$-\\frac{3}{4}$ m/s"
+    },
+    {
+        "id": "PC11-q118",
+        "content": "Si el área de un círculo crece a $6$ cm$^2$/s, ¿a qué tasa crece el radio cuando $r = 3$ cm?",
+        "difficulty": 1100,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "movimiento y razón de cambio",
+        "options": [
+            "$\\frac{1}{\\pi}$ cm/s",
+            "$\\frac{3}{\\pi}$ cm/s",
+            "$\\frac{6}{\\pi}$ cm/s",
+            "$\\pi$ cm/s"
+        ],
+        "correct_option": "$\\frac{1}{\\pi}$ cm/s"
+    },
+    {
+        "id": "PC11-q119",
+        "content": "La tasa de cambio promedio de $f(x) = x^3$ en el intervalo $[1, 3]$ es:",
+        "difficulty": 750,
+        "topic": "La derivada",
+        "subtopic": "tasa media e instantánea",
+        "options": [
+            "$13$",
+            "$9$",
+            "$26$",
+            "$27$"
+        ],
+        "correct_option": "$13$"
+    },
+    {
+        "id": "PC11-q120",
+        "content": "Un cono tiene radio y altura proporcionales ($r = h/2$). Si el volumen crece a $5$ cm$^3$/s, ¿cuánto crece $h$ cuando $h = 4$? ($V = \\frac{1}{3}\\pi r^2 h$)",
+        "difficulty": 1350,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "movimiento y razón de cambio",
+        "options": [
+            "$\\frac{5}{4\\pi}$ cm/s",
+            "$\\frac{15}{4\\pi}$ cm/s",
+            "$\\frac{5}{\\pi}$ cm/s",
+            "$\\frac{1}{4\\pi}$ cm/s"
+        ],
+        "correct_option": "$\\frac{5}{4\\pi}$ cm/s"
+    },
+    {
+        "id": "PC11-q121",
+        "content": "Si $C(x) = 500 + 10x + 0.01x^2$ es la función de costo, el costo marginal cuando $x = 100$ es:",
+        "difficulty": 950,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "movimiento y razón de cambio",
+        "options": [
+            "$12$",
+            "$10$",
+            "$500$",
+            "$20$"
+        ],
+        "correct_option": "$12$"
+    },
+    {
+        "id": "PC11-q122",
+        "content": "La derivada de $f(x) = x^2$ representa geométricamente:",
+        "difficulty": 700,
+        "topic": "La derivada",
+        "subtopic": "definición y recta tangente",
+        "options": [
+            "La pendiente de la recta tangente a la curva",
+            "El área bajo la curva",
+            "La longitud de arco",
+            "La concavidad"
+        ],
+        "correct_option": "La pendiente de la recta tangente a la curva"
+    },
+    {
+        "id": "PC11-q123",
+        "content": "Dos autos parten del mismo punto: uno va al norte a 60 km/h y otro al este a 80 km/h. ¿A qué tasa se separan después de 2 horas?",
+        "difficulty": 1300,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "movimiento y razón de cambio",
+        "options": [
+            "$100$ km/h",
+            "$140$ km/h",
+            "$200$ km/h",
+            "$70$ km/h"
+        ],
+        "correct_option": "$100$ km/h"
+    },
+    {
+        "id": "PC11-q125",
+        "content": "Si la posición de una partícula es $s(t) = \\sin(\\pi t)$, su velocidad en $t = \\frac{1}{2}$ es:",
+        "difficulty": 900,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "movimiento y razón de cambio",
+        "options": [
+            "$0$",
+            "$\\pi$",
+            "$1$",
+            "$-\\pi$"
+        ],
+        "correct_option": "$0$"
+    },
+    {
+        "id": "PC11-q126",
+        "content": "Halla dos números positivos cuya suma es 20 y cuyo producto es máximo.",
+        "difficulty": 1000,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "extremos y optimización",
+        "options": [
+            "$10$ y $10$",
+            "$5$ y $15$",
+            "$1$ y $19$",
+            "$8$ y $12$"
+        ],
+        "correct_option": "$10$ y $10$"
+    },
+    {
+        "id": "PC11-q127",
+        "content": "¿Cuáles son las dimensiones del rectángulo de perímetro 40 con área máxima?",
+        "difficulty": 1050,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "extremos y optimización",
+        "options": [
+            "$10 \\times 10$",
+            "$5 \\times 15$",
+            "$8 \\times 12$",
+            "$20 \\times 0$"
+        ],
+        "correct_option": "$10 \\times 10$"
+    },
+    {
+        "id": "PC11-q128",
+        "content": "Halla el punto sobre la curva $y = \\sqrt{x}$ más cercano al punto $(3, 0)$.",
+        "difficulty": 1350,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "extremos y optimización",
+        "options": [
+            "$\\left(\\frac{5}{2}, \\sqrt{\\frac{5}{2}}\\right)$",
+            "$(1, 1)$",
+            "$(4, 2)$",
+            "$(3, \\sqrt{3})$"
+        ],
+        "correct_option": "$\\left(\\frac{5}{2}, \\sqrt{\\frac{5}{2}}\\right)$"
+    },
+    {
+        "id": "PC11-q129",
+        "content": "El criterio de la segunda derivada establece que si $f'(c) = 0$ y $f''(c) > 0$, entonces $f$ tiene en $c$:",
+        "difficulty": 950,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "extremos y optimización",
+        "options": [
+            "Un mínimo local",
+            "Un máximo local",
+            "Un punto de inflexión",
+            "No se puede determinar"
+        ],
+        "correct_option": "Un mínimo local"
+    },
+    {
+        "id": "PC11-q130",
+        "content": "Halla el valor máximo absoluto de $f(x) = x^3 - 3x + 2$ en $[-2, 2]$.",
+        "difficulty": 1200,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "extremos y optimización",
+        "options": [
+            "$4$",
+            "$2$",
+            "$0$",
+            "$6$"
+        ],
+        "correct_option": "$4$"
+    },
+    {
+        "id": "PC11-q131",
+        "content": "Un granjero tiene 200 m de cerca para cercar un campo rectangular adyacente a un río (no necesita cerca en ese lado). ¿Cuáles son las dimensiones que maximizan el área?",
+        "difficulty": 1250,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "extremos y optimización",
+        "options": [
+            "$50 \\times 100$",
+            "$100 \\times 100$",
+            "$25 \\times 150$",
+            "$40 \\times 120$"
+        ],
+        "correct_option": "$50 \\times 100$"
+    },
+    {
+        "id": "PC11-q132",
+        "content": "Un punto de inflexión de $f$ es un punto donde:",
+        "difficulty": 900,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "crecimiento y concavidad",
+        "options": [
+            "$f$ cambia de concavidad",
+            "$f'(x) = 0$",
+            "$f$ alcanza un extremo",
+            "$f$ es discontinua"
+        ],
+        "correct_option": "$f$ cambia de concavidad"
+    },
+    {
+        "id": "PC11-q133",
+        "content": "Los puntos de inflexión de $f(x) = x^3 - 3x^2 + 2$ se encuentran donde:",
+        "difficulty": 1100,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "crecimiento y concavidad",
+        "options": [
+            "$f''(x) = 0$, es decir $x = 1$",
+            "$f'(x) = 0$",
+            "$x = 0$",
+            "$x = 2$"
+        ],
+        "correct_option": "$f''(x) = 0$, es decir $x = 1$"
+    },
+    {
+        "id": "PC11-q134",
+        "content": "Se quiere construir una caja sin tapa a partir de una lámina de $12 \\times 12$ cm, recortando cuadrados de lado $x$ en las esquinas. ¿Qué valor de $x$ maximiza el volumen?",
+        "difficulty": 1400,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "extremos y optimización",
+        "options": [
+            "$2$",
+            "$3$",
+            "$4$",
+            "$1$"
+        ],
+        "correct_option": "$2$"
+    },
+    {
+        "id": "PC11-q135",
+        "content": "Si $f'(x) > 0$ en un intervalo, entonces $f$ es:",
+        "difficulty": 700,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "crecimiento y concavidad",
+        "options": [
+            "Creciente en ese intervalo",
+            "Decreciente en ese intervalo",
+            "Constante",
+            "Cóncava hacia arriba"
+        ],
+        "correct_option": "Creciente en ese intervalo"
+    },
+    {
+        "id": "PC11-q136",
+        "content": "Si $f''(x) < 0$ en un intervalo, entonces la gráfica de $f$ es:",
+        "difficulty": 780,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "crecimiento y concavidad",
+        "options": [
+            "Cóncava hacia abajo",
+            "Cóncava hacia arriba",
+            "Creciente",
+            "Decreciente"
+        ],
+        "correct_option": "Cóncava hacia abajo"
+    },
+    {
+        "id": "PC11-q137",
+        "content": "Minimizar el costo de una lata cilíndrica de volumen $1000$ cm$^3$. Si el costo del material es uniforme, las dimensiones óptimas satisfacen $r = h/2$ y el radio es:",
+        "difficulty": 1500,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "extremos y optimización",
+        "options": [
+            "$\\left(\\frac{500}{\\pi}\\right)^{1/3}$ cm",
+            "$\\left(\\frac{1000}{\\pi}\\right)^{1/3}$ cm",
+            "$10$ cm",
+            "$\\frac{10}{\\pi}$ cm"
+        ],
+        "correct_option": "$\\left(\\frac{500}{\\pi}\\right)^{1/3}$ cm"
+    },
+    {
+        "id": "PC11-q138",
+        "content": "Halla los intervalos de crecimiento de $f(x) = x^3 - 12x$.",
+        "difficulty": 1050,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "crecimiento y concavidad",
+        "options": [
+            "$(-\\infty, -2) \\cup (2, \\infty)$",
+            "$(-2, 2)$",
+            "$(0, \\infty)$",
+            "$(-\\infty, 0)$"
+        ],
+        "correct_option": "$(-\\infty, -2) \\cup (2, \\infty)$"
+    },
+    {
+        "id": "PC11-q140",
+        "content": "Halla el valor mínimo absoluto de $f(x) = x + \\frac{4}{x}$ para $x > 0$.",
+        "difficulty": 1200,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "extremos y optimización",
+        "options": [
+            "$4$",
+            "$2$",
+            "$5$",
+            "$8$"
+        ],
+        "correct_option": "$4$"
+    },
+    {
+        "id": "PC11-df0cea448a",
+        "content": "Una tabla contiene, en este orden, $\\sqrt{64}$, $0{,}\\overline{12}$ y $\\pi$. ¿Cómo se clasifican como racionales o irracionales?",
+        "difficulty": 750,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "sistemas numéricos",
+        "options": [
+            "Racional; racional; irracional.",
+            "Irracional; racional; irracional.",
+            "Racional; irracional; irracional.",
+            "Racional; racional; racional."
+        ],
+        "correct_option": "Racional; racional; irracional.",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "PC11-3b02a267e2",
+        "content": "En una discusión sobre números reales, ¿cuál de las siguientes afirmaciones es falsa?",
+        "difficulty": 850,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "sistemas numéricos",
+        "options": [
+            "$\\pi$ es irracional aunque pueda aproximarse por $3{,}14$.",
+            "Todo número real es racional.",
+            "$\\sqrt{121}$ es racional.",
+            "$0{,}\\overline{3}$ es racional."
+        ],
+        "correct_option": "Todo número real es racional.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "PC11-4faac616c2",
+        "content": "Considera los conjuntos $\\mathbb{N}$, $\\mathbb{Z}$, $\\mathbb{Q}$ y $\\mathbb{R}$, y llama $\\mathbb{I}$ al conjunto de irracionales. ¿Qué lista da el conjunto más pequeño al que pertenece cada número, en el orden $\\sqrt{169}$, $-\\dfrac{5}{2}$, $0{,}\\overline{27}$?",
+        "difficulty": 800,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "sistemas numéricos",
+        "options": [
+            "$\\mathbb{N};\\ \\mathbb{Q};\\ \\mathbb{I}$.",
+            "$\\mathbb{N};\\ \\mathbb{N};\\ \\mathbb{N}$.",
+            "$\\mathbb{N};\\ \\mathbb{Q};\\ \\mathbb{Q}$.",
+            "$\\mathbb{I};\\ \\mathbb{Q};\\ \\mathbb{Q}$."
+        ],
+        "correct_option": "$\\mathbb{N};\\ \\mathbb{Q};\\ \\mathbb{Q}$.",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "PC11-6b06de6101",
+        "content": "En un diagrama de conjuntos, la región $\\mathbb{Q}$ aparece completamente dentro de $\\mathbb{R}$. ¿Cuál de estas lecturas de ubicación es correcta?",
+        "difficulty": 850,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "sistemas numéricos",
+        "options": [
+            "$\\sqrt{144}$ queda fuera de $\\mathbb{Q}$ porque está escrito con una raíz.",
+            "$0{,}\\overline{81}$ queda fuera de $\\mathbb{Q}$ porque tiene infinitas cifras.",
+            "$\\pi$ está en $\\mathbb{Q}$ porque se aproxima por $3{,}14$.",
+            "Si un número está en $\\mathbb{Q}$, también está en $\\mathbb{R}$."
+        ],
+        "correct_option": "Si un número está en $\\mathbb{Q}$, también está en $\\mathbb{R}$.",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "PC11-20130a756a",
+        "content": "Lina afirma que $\\sqrt{225}$ y $0{,}\\overline{18}$ son irracionales: el primero porque tiene una raíz y el segundo porque su escritura no termina. ¿Qué evaluación es correcta?",
+        "difficulty": 1100,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "sistemas numéricos",
+        "options": [
+            "Ambos son racionales, aunque el decimal periódico no es entero.",
+            "Solo el decimal es racional; $\\sqrt{225}$ es irracional.",
+            "Solo la raíz es racional; el decimal periódico es irracional.",
+            "Ambos son naturales, porque todo racional pertenece a $\\mathbb{N}$."
+        ],
+        "correct_option": "Ambos son racionales, aunque el decimal periódico no es entero.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "PC11-bfe41fc520",
+        "content": "Para un cálculo, un estudiante escribe $\\pi=\\dfrac{22}{7}$ como igualdad exacta y concluye que $\\pi$ es racional. ¿Qué respuesta corrige su argumento?",
+        "difficulty": 1200,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "sistemas numéricos",
+        "options": [
+            "El error es que $\\dfrac{22}{7}$ es irracional, pues su decimal infinito es periódico.",
+            "$\\dfrac{22}{7}$ es racional y aproxima a $\\pi$, pero no es exactamente $\\pi$; este sigue siendo irracional.",
+            "El argumento es válido: ser aproximadamente $\\dfrac{22}{7}$ hace racional a $\\pi$.",
+            "La conclusión es válida porque todo real pertenece a $\\mathbb{Q}$."
+        ],
+        "correct_option": "$\\dfrac{22}{7}$ es racional y aproxima a $\\pi$, pero no es exactamente $\\pi$; este sigue siendo irracional.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "PC11-f01db4828d",
+        "content": "Un cálculo llega a $0<x+4\\leq10$. ¿Qué intervalo contiene exactamente los valores de $x$ que cumplen esa cadena?",
+        "difficulty": 750,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "intervalos",
+        "options": [
+            "$(6,-4]$",
+            "$(0,10]$",
+            "$(-4,6]$",
+            "$[-4,6)$"
+        ],
+        "correct_option": "$(-4,6]$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "PC11-eb4d139d69",
+        "content": "En un eje medido en centímetros, un tramo sombreado va de $-200$ cm, con punto lleno, a $500$ cm, con punto abierto. ¿Qué intervalo describe ese tramo al expresar sus coordenadas en metros?",
+        "difficulty": 850,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "intervalos",
+        "options": [
+            "$(-2,5]$",
+            "$[5,-2)$",
+            "$[-200,500)$",
+            "$[-2,5)$"
+        ],
+        "correct_option": "$[-2,5)$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "PC11-7e4de1a876",
+        "content": "Dos algoritmos usan el mismo parámetro real $p$. El primero admite valores no menores que $-3$ y el segundo exige valores menores que $8$; para ejecutarlos juntos deben cumplirse ambas reglas. ¿Qué intervalo se debe permitir?",
+        "difficulty": 1050,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "intervalos",
+        "options": [
+            "$[-3,8)$",
+            "$(-3,8]$",
+            "$(-\\infty,\\infty)$",
+            "$[8,-3)$"
+        ],
+        "correct_option": "$[-3,8)$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "PC11-43e4e9aeda",
+        "content": "Sean $A=[1,\\infty)$ y $B=(-\\infty,7)$. ¿Cuál es $A\\cap B$?",
+        "difficulty": 950,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "intervalos",
+        "options": [
+            "$[7,1)$",
+            "$[1,7)$",
+            "$(1,7]$",
+            "$(-\\infty,\\infty)$"
+        ],
+        "correct_option": "$[1,7)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "PC11-55f15aa7bb",
+        "content": "Una pantalla muestra dos regiones seleccionadas de la recta real: todos los valores $x\\leq-5$ y, por separado, todos los valores $x>2$. ¿Qué escritura representa la selección completa?",
+        "difficulty": 1000,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "intervalos",
+        "options": [
+            "$[-\\infty,-5]\\cup(2,\\infty]$",
+            "$\\varnothing$",
+            "$(-\\infty,-5]\\cup(2,\\infty)$",
+            "$(-\\infty,-5)\\cup[2,\\infty)$"
+        ],
+        "correct_option": "$(-\\infty,-5]\\cup(2,\\infty)$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "PC11-0d5ced9c80",
+        "content": "Sofía afirma que los valores comunes a $A=(-6,4]$ y $B=[0,10)$ forman $(-6,10)$. ¿Cuál es la corrección adecuada para $A\\cap B$?",
+        "difficulty": 1250,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "intervalos",
+        "options": [
+            "$(-6,10)$",
+            "$(0,4)$",
+            "$[4,0]$",
+            "$[0,4]$"
+        ],
+        "correct_option": "$[0,4]$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "PC11-79c7081baf",
+        "content": "¿Qué intervalo se obtiene al calcular $[-2,\\infty)\\cap(3,\\infty)$?",
+        "difficulty": 1050,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "intervalos",
+        "options": [
+            "$(3,\\infty)$",
+            "$[3,\\infty)$",
+            "$(3,\\infty]$",
+            "$[-2,\\infty)$"
+        ],
+        "correct_option": "$(3,\\infty)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "PC11-9c1996f84a",
+        "content": "¿Cuál es el conjunto completo de soluciones reales de $|2x-6|=8$?",
+        "difficulty": 850,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "valor absoluto",
+        "options": [
+            "$\\{-4,4\\}$",
+            "$\\{-1,7\\}$",
+            "$\\{7\\}$",
+            "$\\{1\\}$"
+        ],
+        "correct_option": "$\\{-1,7\\}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "PC11-6a1bdb2d86",
+        "content": "Andrés resuelve $|x-4|=6$ escribiendo solo $x-4=6$ y presenta $x=10$ como respuesta completa. ¿Cuál es el conjunto completo que debe obtener?",
+        "difficulty": 1100,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "valor absoluto",
+        "options": [
+            "$\\{2\\}$",
+            "$\\{-6,6\\}$",
+            "$\\{-2,10\\}$",
+            "$\\{10\\}$"
+        ],
+        "correct_option": "$\\{-2,10\\}$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "PC11-e1d8338172",
+        "content": "Una ficha describe dos conjuntos de puntos de la recta: $A$, los que están a distancia $3$ del punto $1$; y $B$, los que estarían a distancia $-4$ del punto $-2$. ¿Qué fila identifica correctamente ambos conjuntos?",
+        "difficulty": 1000,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "valor absoluto",
+        "options": [
+            "$A=\\{4\\}$; $B=\\varnothing$.",
+            "$A=\\{-2,4\\}$; $B=\\{-6,2\\}$.",
+            "$A=\\{2\\}$; $B=\\varnothing$.",
+            "$A=\\{-2,4\\}$; $B=\\varnothing$."
+        ],
+        "correct_option": "$A=\\{-2,4\\}$; $B=\\varnothing$.",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "PC11-f7b5a10df5",
+        "content": "Una vitrina debe mantenerse a una temperatura $T$ cuya diferencia respecto a $18\\,^\\circ\\mathrm{C}$ sea de, como máximo, $4\\,^\\circ\\mathrm{C}$. ¿Qué intervalo de temperaturas cumple la especificación?",
+        "difficulty": 1050,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "valor absoluto",
+        "options": [
+            "$[14,22]$",
+            "$(-\\infty,14]\\cup[22,\\infty)$",
+            "$(-\\infty,-14]$",
+            "$[-4,4]$"
+        ],
+        "correct_option": "$[14,22]$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "PC11-f410111621",
+        "content": "Un laboratorio acepta discos cuyo diámetro difiera de $200$ mm en, como máximo, $3$ mm. Si el diámetro $d$ se reporta en centímetros, ¿qué intervalo de valores se acepta?",
+        "difficulty": 1300,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "valor absoluto",
+        "options": [
+            "$[197,203]$",
+            "$[19{,}7,20{,}3]$",
+            "$(-\\infty,19{,}7]\\cup[20{,}3,\\infty)$",
+            "$(-\\infty,-19{,}7]$"
+        ],
+        "correct_option": "$[19{,}7,20{,}3]$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "PC11-39fe9e0aa8",
+        "content": "Ana dice que tanto $|x-2|<3$ como $|x-2|>5$ se resuelven dejando $x$ entre dos extremos. ¿Qué par de conjuntos solución permite evaluar correctamente esa afirmación, en el orden dado?",
+        "difficulty": 1350,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "valor absoluto",
+        "options": [
+            "$(-1,5)$; $(-3,7)$.",
+            "$(-\\infty,1)$; $(3,\\infty)$.",
+            "$(-1,5)$; $(-\\infty,-3)\\cup(7,\\infty)$.",
+            "$(-\\infty,-1)\\cup(5,\\infty)$; $(-\\infty,-3)\\cup(7,\\infty)$."
+        ],
+        "correct_option": "$(-1,5)$; $(-\\infty,-3)\\cup(7,\\infty)$.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "PC11-2e7ed7872a",
+        "content": "Para resolver $|3x-12|=9$ se puede sacar factor común $3$ dentro del valor absoluto. ¿Cuál es el conjunto final de soluciones reales?",
+        "difficulty": 1150,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "valor absoluto",
+        "options": [
+            "$\\{7\\}$",
+            "$\\{-1\\}$",
+            "$\\{-3,3\\}$",
+            "$\\{1,7\\}$"
+        ],
+        "correct_option": "$\\{1,7\\}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "PC11-3fb9da5559",
+        "content": "Se resuelven por separado $E_1:|x-6|=2$ y $E_2:|2x+2|=-6$. ¿Cuál es el par de conjuntos solución, en ese orden?",
+        "difficulty": 1250,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "valor absoluto",
+        "options": [
+            "$\\{4,8\\}$; $\\varnothing$.",
+            "$\\{8\\}$; $\\varnothing$.",
+            "$\\{4,8\\}$; $\\{-4,2\\}$.",
+            "$\\{-4\\}$; $\\varnothing$."
+        ],
+        "correct_option": "$\\{4,8\\}$; $\\varnothing$.",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "PC11-9af4ce3fd8",
+        "content": "¿Qué conjunto de números reales cumple simultáneamente $-2x<6$ y $x-5>2$?",
+        "difficulty": 850,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "inecuaciones",
+        "options": [
+            "$(-3,\\infty)$",
+            "$(7,\\infty)$",
+            "$\\varnothing$",
+            "$(-3,7)$"
+        ],
+        "correct_option": "$(7,\\infty)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "PC11-83ffce1fde",
+        "content": "Una tabla de admisión tiene dos filas: regla A, $x-3\\leq8$; regla B, $-2x<-10$. Solo se admiten los valores que pasan las dos filas. ¿Qué intervalo describe los admitidos?",
+        "difficulty": 1000,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "inecuaciones",
+        "options": [
+            "$[11,\\infty)$",
+            "$(-\\infty,11]$",
+            "$(5,11]$",
+            "$(-\\infty,5)$"
+        ],
+        "correct_option": "$(5,11]$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "PC11-841e39871e",
+        "content": "Una reserva de $80\\,000$ pesos paga un servicio a $5\\,000$ pesos por hora y debe conservar al menos $20\\,000$ pesos al finalizar. Para la duración real $h\\geq0$, se exige además que el exceso respecto a $4$ horas sea positivo. ¿Qué intervalo de duraciones cumple ambas condiciones?",
+        "difficulty": 1100,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "inecuaciones",
+        "options": [
+            "$[12,\\infty)$",
+            "$[0,4)$",
+            "$[0,12]$",
+            "$(4,12]$"
+        ],
+        "correct_option": "$(4,12]$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "PC11-ba8cfb75c1",
+        "content": "¿Cuál es el conjunto solución del sistema $x^2<25$ y $x-4<0$?",
+        "difficulty": 1200,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "inecuaciones",
+        "options": [
+            "$(-5,4)$",
+            "$(-\\infty,4)$",
+            "$(4,5)$",
+            "$(-5,5)$"
+        ],
+        "correct_option": "$(-5,4)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "PC11-732f978aa3",
+        "content": "Mateo sostiene que $x^2\\geq16$ y $x-7\\leq0$ solo se cumplen para $4\\leq x\\leq7$, porque al sacar raíz basta tomar la positiva. ¿Cuál es el conjunto completo que muestra lo que olvidó?",
+        "difficulty": 1400,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "inecuaciones",
+        "options": [
+            "$(-\\infty,7]$",
+            "$(-\\infty,-4]\\cup[4,7]$",
+            "$[4,7]$",
+            "$[7,\\infty)$"
+        ],
+        "correct_option": "$(-\\infty,-4]\\cup[4,7]$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "PC11-c8684095b1",
+        "content": "Nicolás divide $-2x^2>-18$ entre $-2$ sin cambiar el signo y termina con $x<-3$ o $x>3$. ¿Qué conjunto es realmente la solución de la desigualdad original?",
+        "difficulty": 1250,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "inecuaciones",
+        "options": [
+            "$(-\\infty,3)$",
+            "$\\{-3,3\\}$",
+            "$(-3,3)$",
+            "$(-\\infty,-3)\\cup(3,\\infty)$"
+        ],
+        "correct_option": "$(-3,3)$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "PC11-77d83b418b",
+        "content": "La tabla de signos de $\\dfrac{x+1}{x-3}$ marca signo positivo a la izquierda de $-1$ y a la derecha de $3$, y negativo entre ellos. ¿Qué conjunto resuelve $\\dfrac{x+1}{x-3}\\geq0$, atendiendo también a los puntos frontera?",
+        "difficulty": 1350,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "inecuaciones",
+        "options": [
+            "$[-1,3)\\cup(3,\\infty)$",
+            "$(-\\infty,-1]\\cup[3,\\infty)$",
+            "$\\{-1,3\\}$",
+            "$(-\\infty,-1]\\cup(3,\\infty)$"
+        ],
+        "correct_option": "$(-\\infty,-1]\\cup(3,\\infty)$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "PC11-814d72e4e2",
+        "content": "¿Cuál es el conjunto solución real de $\\dfrac{x-2}{x+4}<0$?",
+        "difficulty": 1500,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "inecuaciones",
+        "options": [
+            "$(-4,2)$",
+            "$(-\\infty,-4)\\cup(-4,2)$",
+            "$[-4,2)$",
+            "$\\{-4,2\\}$"
+        ],
+        "correct_option": "$(-4,2)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "PC11-1ca3101cac",
+        "content": "Un indicador se calcula tomando el doble de un parámetro real $x$, restándole $6$ y dividiendo el resultado entre $x-5$. Un protocolo admite únicamente indicadores no positivos. ¿Qué valores de $x$ se deben permitir?",
+        "difficulty": 1550,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "inecuaciones",
+        "options": [
+            "$\\{3,5\\}$",
+            "$[3,5)$",
+            "$(-\\infty,3]$",
+            "$[3,5]$"
+        ],
+        "correct_option": "$[3,5)$",
+        "tags": [
+            "Modelación"
+        ]
+    }
+]

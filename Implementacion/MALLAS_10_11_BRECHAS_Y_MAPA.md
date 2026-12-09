@@ -311,7 +311,9 @@ Proporción de demanda por tema, tomada de Saber 11 (§ 1.3): unas **34 % de int
    - ~~reagrupar `trigonometria` en los temas de § 5~~ — entrega RG: cambio de tema en su sitio,
      registrado en `items/topic_regroups.json`, ratings copiados a cada tema nuevo; el curso pasa a
      «Trigonometría y Geometría Analítica»;
-   - crear el curso Colegio de 11.°, «Precálculo y cálculo»;
+   - ~~crear el curso Colegio de 11.°, «Precálculo y cálculo»~~ — entrega PC: 101 copias de
+     `calculo_diferencial` (las de 11.° del encargo 01) y las 30 de reales del encargo 03, por
+     generador (`scripts/build_precalculo_bank.py`); `calculo_diferencial` sigue universitario;
    - añadir a `OLYMPIAD_COLEGIO["11"]` sus dos temas.
 3. Catálogo de **errores nombrados por subtema** (cada opción incorrecta es un error concreto,
    Implementacion/CABOS_SUELTOS.md D4) y plantillas de ítem para lo que el libro no trae.

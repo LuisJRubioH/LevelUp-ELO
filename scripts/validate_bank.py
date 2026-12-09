@@ -45,7 +45,7 @@ if str(_ROOT) not in sys.path:
     sys.path.insert(0, str(_ROOT))  # run as `python scripts/validate_bank.py`, from any directory
 
 from src.domain.bank import catalogue, rules  # noqa: E402  (stdlib only: the CI job installs none)
-from src.domain.bank.mapa_10_11 import TRIGONOMETRIA, map_problem  # noqa: E402  (spec 008 RG)
+from src.domain.bank.mapa_10_11 import MAPS, map_problem  # noqa: E402  (spec 008 RG, PC)
 
 # ── Configuración ──────────────────────────────────────────────────────────────
 BANK_DIR = Path("items/bank")
@@ -267,17 +267,18 @@ def validate_regroups() -> None:
     errors.extend(rules.regroups_problems(regroups))
 
 
-def validate_map_10(json_files: list) -> None:
-    """Spec 008 FR-070: every item of the 10.° course is on its map's closed lists."""
+def validate_maps_10_11(json_files: list) -> None:
+    """Spec 008 FR-070, FR-073: every item of the 10.° and 11.° courses is on its map's closed
+    lists."""
     for json_file in json_files:
-        if json_file.stem != TRIGONOMETRIA:
+        if json_file.stem not in MAPS:
             continue
         for item in validate_file(json_file):
-            problem = map_problem(item.get("topic"), item.get("subtopic"))
+            problem = map_problem(item.get("topic"), item.get("subtopic"), json_file.stem)
             if problem:
                 errors.append(
-                    f"[{json_file.name}] '{item.get('id')}': {problem} (spec 008 FR-070); un ítem "
-                    "que no cabe en el mapa es una duda para el planeador"
+                    f"[{json_file.name}] '{item.get('id')}': {problem} (spec 008 FR-070, "
+                    "FR-073); un ítem que no cabe en el mapa es una duda para el planeador"
                 )
 
 
@@ -333,7 +334,7 @@ def main() -> None:
     # ── Ningún id cambia de curso ni de tema (spec 008 FR-011, D4) ───────────
     validate_manifest(bank_entries)
     validate_regroups()
-    validate_map_10(json_files)
+    validate_maps_10_11(json_files)
 
     # ── Verificar IDs duplicados globales ────────────────────────────────────
     seen_ids = {}

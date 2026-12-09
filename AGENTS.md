@@ -70,6 +70,7 @@ python scripts/validate_bank.py          # if items/ changed
 python scripts/build_epa8_bank.py --check   # if items/ changed (spec 008 FR-012)
 python scripts/build_olympiad_bank.py --check   # if items/ changed (spec 008 FR-039)
 python scripts/build_saber11_bank.py --check    # if items/ changed (spec 008 FR-064)
+python scripts/build_precalculo_bank.py --check  # if items/ changed (spec 008 FR-072)
 cd frontend && pnpm run build            # if frontend/ changed
 python scripts/check_traceability.py     # if specs/ or a test it cites changed (--run: also runs them)
 black --check --line-length=100 src/ tests/ scripts/
@@ -85,6 +86,7 @@ python scripts/validate_bank.py
 python scripts/build_epa8_bank.py --check
 python scripts/build_olympiad_bank.py --check
 python scripts/build_saber11_bank.py --check
+python scripts/build_precalculo_bank.py --check
 Push-Location frontend; pnpm run build; Pop-Location
 ```
 
@@ -820,6 +822,18 @@ context and generic content become readable tags; an id is `S11-<hash of topic, 
 options>`; a question carrying `duda` waits outside the bank; images become WebP under
 `items/assets/saber11/`. After regenerating, `python scripts/update_id_manifest.py`. The catalogue
 entry arrives with the first batch (FR-065).
+
+**The 10.° and 11.° map** (spec 008 RG, PC): `trigonometria` («Trigonometría y Geometría
+Analítica», 10.°) and `precalculo_calculo` («Precálculo y cálculo», 11.°) follow the closed topic
+and subtopic lists of `src/domain/bank/mapa_10_11.py`; the validator fails on an item off them.
+«Precálculo y cálculo» is `scripts/build_precalculo_bank.py`'s output — never edit it by hand: copies
+`PC11-<id>` of the `calculo_diferencial` items the builder assigned to 11.°
+(`items/source/mapa_10_11/asignacion_existentes.json`, with the planner's decisions in
+`src/domain/bank/precalculo.py`), then the grade-11 questions of `items/source/mapa_10_11/nuevos/`
+(format: `Implementacion/encargos/ENCARGO_03_temas_que_faltan_10_11.md`), id `PC11-<hash of topic,
+statement, options>`, demand as a tag, images as WebP under `items/assets/precalculo/`; a question
+carrying `duda` waits outside the bank. `calculo_diferencial` stays a Universidad course. After
+regenerating, `python scripts/update_id_manifest.py`.
 
 **An item's life** (spec 008 L):
 
