@@ -1,6 +1,6 @@
 # Mapa de contenido 10.° y 11.° — v1 (spec)
 
-Fecha: 2026-12-09 · Estado: **aprobado por el dueño (2026-12-09)**, con los supuestos de § 6 · Parte de
+Fecha: 2026-12-09 · Estado: **aprobado por el dueño (2026-12-09)**, con los supuestos de § 6 y dos apartados agregados el mismo día (C11.R0, C11.L0) · Parte de
 [`MALLAS_10_11_BRECHAS_Y_MAPA.md`](MALLAS_10_11_BRECHAS_Y_MAPA.md) § 5 (el mapa v0: niveles, temas y
 subtemas cerrados), que sigue siendo la fuente de las decisiones ya tomadas. Este documento le
 agrega lo que el v0 no tenía y que hace falta para trabajar por orden:
@@ -128,12 +128,22 @@ Medido sobre `items/bank/trigonometria.json` (164 ítems) y `items/bank/precalcu
 
 **N1 · Números reales y desigualdades** (periodo 1; DBA 1, 2)
 
+*Apartado de entrada — repaso de expresiones algebraicas* (pedido del dueño, 2026-12-09). Corto y
+muy básico, antes de inecuaciones: lo justo para despejar y factorizar sin tropezar. Es un
+**apartado de lección**, no un subtema del banco: no tiene rating propio ni meta de ítems. Su
+práctica sale del curso «Álgebra básica», que ya tiene estos temas, y sus errores son los que esa
+ruta ya nombra.
+
+| Id | Apartado | Objetivo: el estudiante… | Viene de (Álgebra básica) | Lo usa |
+|---|---|---|---|---|
+| C11.R0 | repaso de expresiones algebraicas | reduce términos semejantes, quita signos de agrupación, multiplica monomios y binomios (productos notables) y factoriza por factor común, diferencia de cuadrados y trinomio | ALG-N1 «La obra de la pirámide» (O01–O04), ALG-N2 (P01–P04), ALG-N3 (G01–G05) | C11.R3, C11.R4, C11.L3 |
+
 | Id | Subtema | Objetivo: el estudiante… | Prerreq. | Hay | Meta | Dif. | Falta |
 |---|---|---|---|---|---|---|---|
 | C11.R1 | sistemas numéricos | clasifica números, justifica que hay irracionales y usa la densidad (DBA 1) | ALG conjuntos numéricos | 6 | 7 | 2 | 1 |
 | C11.R2 | intervalos | escribe y opera conjuntos como intervalos, desigualdades y en la recta (DBA 2) | C11.R1 | 7 | 7 | 1 | 0 |
 | C11.R3 | valor absoluto | interpreta \|x − a\| como distancia y resuelve ecuaciones e inecuaciones con él (DBA 2) | C11.R2 | 8 | 8 | 5 | 0 |
-| C11.R4 | inecuaciones | resuelve inecuaciones lineales, cuadráticas y racionales y valida la solución de otro (DBA 2) | C11.R2 | 9 | 8 | 7 | 0 |
+| C11.R4 | inecuaciones | resuelve inecuaciones lineales, cuadráticas y racionales y valida la solución de otro (DBA 2) | C11.R2, C11.R0 | 9 | 8 | 7 | 0 |
 
 **N2 · Funciones y modelos** (periodo 2; DBA 6, 7)
 
@@ -148,9 +158,20 @@ Medido sobre `items/bank/trigonometria.json` (164 ítems) y `items/bank/precalcu
 
 **N3 · Sucesiones, límites y continuidad** (periodo 3; DBA 4, Estándares)
 
+*Apartado de entrada — exploración de lo infinitesimal* (pedido del dueño, 2026-12-09). Antes de
+calcular límites: qué significa «acercarse sin llegar» y «tan pequeño como se quiera». Es un
+**apartado de lección**, exploratorio y sin rating propio; las preguntas que salgan de él se
+guardan en el subtema C11.L1 (sucesiones y aproximación), que es donde el banco ya lo admite.
+Encaja con la escena del nivel (Newton en Woolsthorpe y las «últimas razones»,
+`CATALOGO_ACTIVIDADES_10_11.md`).
+
+| Id | Apartado | Objetivo: el estudiante… | Prerreq. | Lo usa |
+|---|---|---|---|---|
+| C11.L0 | lo infinitesimal | explora cantidades cada vez más pequeñas (partir a la mitad sin fin, 0,999…, el área de un círculo con polígonos, la pendiente entre dos puntos que se juntan) y distingue «muy pequeño» de «cero» | C11.R1 (densidad) | C11.L1, C11.L3, C11.D1 |
+
 | Id | Subtema | Objetivo: el estudiante… | Prerreq. | Hay | Meta | Dif. | Falta |
 |---|---|---|---|---|---|---|---|
-| C11.L1 | sucesiones y aproximación | describe el término general de una sucesión y decide hacia dónde tiende (Saber 11) | C11.F2 | 0 | 6 | 0 | **6** |
+| C11.L1 | sucesiones y aproximación | describe el término general de una sucesión y decide hacia dónde tiende (Saber 11) | C11.F2, C11.L0 | 0 | 6 | 0 | **6** |
 | C11.L2 | error y precisión | distingue precisión y exactitud y acota el error de una aproximación o medición (DBA 4) | C11.L1 | 0 | 6 | 0 | **6** |
 | C11.L3 | cálculo de límites | calcula límites con tablas, gráficas y álgebra (factorizar, racionalizar) | C11.L1 | 10 | 6 | 0 | 0 |
 | C11.L4 | límites al infinito y asíntotas | calcula límites al infinito y halla asíntotas | C11.L3 | 6 | 6 | 0 | 0 |
@@ -240,5 +261,9 @@ subtemas, para que pregunta y contenido salgan juntos.
   que lleguen, las brechas de Prioridad 1 se escriben con plantillas, como el encargo 03.
 - **[S4]** Estadística de 10.° y 11.° queda fuera de este mapa, como en MALLAS § 6 («después»),
   aunque Saber 11 le da 35–40 %; su mapa se abre aparte cuando el dueño lo pida.
+- **[S6]** Los dos apartados que el dueño agregó (C11.R0, repaso de álgebra; C11.L0, lo
+  infinitesimal) son de lección, no subtemas del banco: no cambian la lista cerrada de
+  `src/domain/bank/mapa_10_11.py` ni piden enmienda a la spec 008. Si más adelante se quiere que
+  tengan rating propio, ahí sí hace falta la enmienda.
 - **[S5]** Las «fichas» de contenido complementario son texto para el estudiante dentro de la app
   (no PDF para el docente).
