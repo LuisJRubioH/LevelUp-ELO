@@ -49,7 +49,9 @@ funciones» 25, five per subtopic, nine at 1400 or more; `olimpiada_10`: 359 →
 (planner, at the owner's request): «Lógica y razonamiento» 15 (4, 4, 3, 4 per subtopic), five at
 1400 or more, each key checked by exhaustive search; `olimpiada_10`: 384 → 399. 10.° is complete.
 Sixth batch, the first for 11.° (planner, at the owner's request): «Teoría de números» 25 (5, 4, 4,
-4, 4, 4 per subtopic), thirteen at 1400 or more; `olimpiada_11`: 338 → 363.
+4, 4, 4 per subtopic), thirteen at 1400 or more; `olimpiada_11`: 338 → 363. Seventh batch (planner,
+at the owner's request): «Conteo y probabilidad» 25 for 11.°, five per subtopic, thirteen at 1400
+or more; `olimpiada_11`: 363 → 388.
 
 ## Risks and rollout
 

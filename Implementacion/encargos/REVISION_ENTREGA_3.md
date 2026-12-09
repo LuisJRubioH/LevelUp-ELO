@@ -40,10 +40,11 @@ probabilidad, Geometría, Álgebra y funciones y Lógica y razonamiento
 15), cada clave comprobada por cálculo exacto, conteo exhaustivo o coordenadas. Antes de tu
 próximo lote trae el cambio con `git pull`.
 
-**Teoría de números de 11.° también está** (`olimpiada_11_teoria_numeros_01.json`, 25
-preguntas, también mía a pedido del dueño): no la escribas.
+**Teoría de números y Conteo y probabilidad de 11.° también están**
+(`olimpiada_11_teoria_numeros_01.json` y `olimpiada_11_conteo_probabilidad_01.json`, 25 preguntas
+cada uno, también míos a pedido del dueño): no los escribas.
 
-Sigue con **Conteo y probabilidad de 11.°** (25 preguntas) y luego los demás temas de 11.°. En
+Sigue con **Geometría de 11.°** (25 preguntas) y luego los demás temas de 11.°. En
 11.° caben ideas de su año: sucesiones, desigualdades con medias, probabilidad condicional
 sencilla.
 Cuidado con repetir ideas que ya están: por ejemplo, el cajón de medias ya aparece en

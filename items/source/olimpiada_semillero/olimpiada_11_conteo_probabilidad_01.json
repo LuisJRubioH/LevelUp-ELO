@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "¿Cuántas funciones $f:\\{1,2,3,4\\}\\to\\{1,2,3\\}$ cumplen $f(1)\\ne f(2)$?",
+      "options": [
+        "$54$",
+        "$81$",
+        "$24$",
+        "$18$"
+      ],
+      "correct_option": "$54$",
+      "difficulty": 1150,
+      "distractores": {
+        "$81$": "Olvida la condición sobre f(1) y f(2)",
+        "$24$": "Exige que ninguna imagen repita la de f(1)",
+        "$18$": "Deja fijo el valor de f(1)"
+      },
+      "solucion": "$f(1)$ tiene $3$ valores posibles; $f(2)$, los $2$ distintos de $f(1)$; $f(3)$ y $f(4)$, $3$ cada uno. Por el principio del producto son $3\\cdot2\\cdot3\\cdot3=54$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "Se lanza una moneda $8$ veces y se anota la sucesión de caras (C) y sellos (S). ¿Cuántas de las $256$ sucesiones posibles no tienen dos caras seguidas?",
+      "options": [
+        "$34$",
+        "$55$",
+        "$89$",
+        "$128$"
+      ],
+      "correct_option": "$55$",
+      "difficulty": 1450,
+      "distractores": {
+        "$34$": "Usa un término anterior de la sucesión",
+        "$89$": "Usa un término posterior de la sucesión",
+        "$128$": "Supone que la mitad de las sucesiones cumplen"
+      },
+      "solucion": "Sea $a_k$ el número de sucesiones buenas de longitud $k$. Una buena termina en S (antes, una buena de $k-1$) o en SC (antes, una buena de $k-2$): $a_k=a_{k-1}+a_{k-2}$, con $a_1=2$ y $a_2=3$. Sigue $5,8,13,21,34,55$: $a_8=55$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "Un club tiene $6$ mujeres y $5$ hombres. Se elige un presidente y un secretario, que deben ser de distinto sexo. ¿De cuántas maneras se puede hacer?",
+      "options": [
+        "$30$",
+        "$110$",
+        "$60$",
+        "$11$"
+      ],
+      "correct_option": "$60$",
+      "difficulty": 1050,
+      "distractores": {
+        "$30$": "Olvida que los dos cargos son distintos",
+        "$110$": "Ignora la condición sobre el sexo",
+        "$11$": "Suma las cantidades en vez de multiplicarlas"
+      },
+      "solucion": "Si el presidente es mujer, hay $6\\cdot5=30$ maneras; si es hombre, $5\\cdot6=30$. Por el principio de la suma son $30+30=60$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "¿Cuántos enteros $n$ con $1\\le n\\le1000$ se escriben en base $3$ sin usar la cifra $2$?",
+      "options": [
+        "$63$",
+        "$127$",
+        "$42$",
+        "$105$"
+      ],
+      "correct_option": "$105$",
+      "difficulty": 1500,
+      "distractores": {
+        "$63$": "Olvida los de siete cifras en base tres",
+        "$127$": "Cuenta todos los de siete cifras sin revisar la cota",
+        "$42$": "Solo cuenta los de siete cifras en base tres"
+      },
+      "solucion": "En base $3$, $1000=1101001_3$. Con cifras $0$ y $1$ hay $2^6-1=63$ números de hasta seis cifras. Los de siete empiezan en $1$ y no deben pasar de $1101001_3$: los de la forma $10\\ast\\ast\\ast\\ast\\ast$ son $32$, los de la forma $1100\\ast\\ast\\ast$ son $8$, y $1101000$ y $1101001$ son $2$. En total $63+42=105$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "¿Cuántos cuadrados de cualquier tamaño, con lados sobre las líneas de la cuadrícula, hay en un tablero de $6\\times6$ casillas?",
+      "options": [
+        "$91$",
+        "$36$",
+        "$37$",
+        "$441$"
+      ],
+      "correct_option": "$91$",
+      "difficulty": 1200,
+      "distractores": {
+        "$36$": "Solo cuenta las casillas",
+        "$37$": "Suma el tablero completo a las casillas",
+        "$441$": "Cuenta todos los rectángulos"
+      },
+      "solucion": "Un cuadrado de lado $k$ tiene $(7-k)$ posiciones horizontales y $(7-k)$ verticales. Sumando por tamaños: $36+25+16+9+4+1=91$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "¿Cuántos números de cinco cifras tienen sus cifras en orden estrictamente creciente de izquierda a derecha?",
+      "options": [
+        "$252$",
+        "$126$",
+        "$15120$",
+        "$120$"
+      ],
+      "correct_option": "$126$",
+      "difficulty": 1250,
+      "distractores": {
+        "$252$": "Incluye el cero entre las cifras posibles",
+        "$15120$": "Ordena de cualquier manera cinco cifras del uno al nueve",
+        "$120$": "Cuenta los órdenes de cinco cifras"
+      },
+      "solucion": "Cada número así corresponde a elegir cinco cifras distintas, que solo se pueden ordenar de una manera. El $0$ no puede estar: iría de primero. Son $\\binom95=126$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "Cinco cartas distintas se meten al azar en sus cinco sobres, una por sobre. ¿De cuántas maneras puede ocurrir que ninguna carta quede en su propio sobre?",
+      "options": [
+        "$120$",
+        "$119$",
+        "$44$",
+        "$76$"
+      ],
+      "correct_option": "$44$",
+      "difficulty": 1450,
+      "distractores": {
+        "$120$": "Cuenta todas las maneras de meter las cartas",
+        "$119$": "Solo descarta el caso en que todas aciertan",
+        "$76$": "Cuenta las maneras con al menos un acierto"
+      },
+      "solucion": "Por inclusión y exclusión, quitando las maneras con alguna carta en su sobre: $5!-\\binom51 4!+\\binom52 3!-\\binom53 2!+\\binom54 1!-\\binom55 0!=120-120+60-20+5-1=44$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "¿Cuál es el coeficiente de $x^3$ en el desarrollo de $\\left(x+\\dfrac2x\\right)^9$?",
+      "options": [
+        "$84$",
+        "$168$",
+        "$5376$",
+        "$672$"
+      ],
+      "correct_option": "$672$",
+      "difficulty": 1400,
+      "distractores": {
+        "$84$": "Olvida la potencia del dos",
+        "$168$": "Usa dos en vez de su cubo",
+        "$5376$": "Toma el exponente del otro sumando"
+      },
+      "solucion": "El término general es $\\binom9k x^{9-k}\\left(\\dfrac2x\\right)^k=\\binom9k2^kx^{9-2k}$. Para $x^3$ hace falta $9-2k=3$, es decir $k=3$: $\\binom93\\cdot2^3=84\\cdot8=672$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "¿Cuántos subconjuntos de tres elementos de $\\{1,2,\\ldots,10\\}$ no contienen dos números consecutivos?",
+      "options": [
+        "$56$",
+        "$120$",
+        "$64$",
+        "$84$"
+      ],
+      "correct_option": "$56$",
+      "difficulty": 1500,
+      "distractores": {
+        "$120$": "Olvida la condición de no ser consecutivos",
+        "$64$": "Cuenta los que sí tienen dos consecutivos",
+        "$84$": "Deja un hueco de menos entre los elegidos"
+      },
+      "solucion": "Si $a<b<c$ no tienen consecutivos, entonces $a<b-1<c-2$ son tres números distintos de $\\{1,\\ldots,8\\}$, y al revés. Por eso hay tantos como subconjuntos de tres de ocho: $\\binom83=56$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "En un torneo, cada equipo juega exactamente una vez contra cada uno de los demás, y en total se jugaron $66$ partidos. ¿Cuántos equipos había?",
+      "options": [
+        "$11$",
+        "$12$",
+        "$33$",
+        "$66$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 1100,
+      "distractores": {
+        "$11$": "Usa la suma de uno hasta n",
+        "$33$": "Divide los partidos entre dos",
+        "$66$": "Cree que cada partido aporta un equipo"
+      },
+      "solucion": "Con $m$ equipos hay $\\binom m2=\\dfrac{m(m-1)}2$ partidos. De $\\dfrac{m(m-1)}2=66$ sale $m(m-1)=132=12\\cdot11$: $m=12$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "¿Cuántos enteros del $1$ al $1000$ no son divisibles por $2$, ni por $3$, ni por $5$?",
+      "options": [
+        "$267$",
+        "$734$",
+        "$266$",
+        "$33$"
+      ],
+      "correct_option": "$266$",
+      "difficulty": 1300,
+      "distractores": {
+        "$267$": "Redondea hacia arriba el producto de fracciones",
+        "$734$": "Cuenta los que sí son divisibles por alguno",
+        "$33$": "Cuenta los divisibles por los tres"
+      },
+      "solucion": "Por inclusión y exclusión, los divisibles por alguno son $(500+333+200)-(166+100+66)+33=734$. Quedan $1000-734=266$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "¿De cuántas maneras se pueden repartir $5$ libros distintos entre $3$ niños de modo que cada niño reciba al menos un libro?",
+      "options": [
+        "$243$",
+        "$147$",
+        "$90$",
+        "$150$"
+      ],
+      "correct_option": "$150$",
+      "difficulty": 1500,
+      "distractores": {
+        "$243$": "Olvida que cada niño recibe al menos uno",
+        "$147$": "No suma los repartos que dejan a dos sin libros",
+        "$90$": "Solo cuenta el reparto dos, dos, uno"
+      },
+      "solucion": "Sin condición hay $3^5=243$ repartos. Quitando los que dejan a algún niño sin libros, por inclusión y exclusión: $243-\\binom31 2^5+\\binom32 1^5=243-96+3=150$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "¿Cuántos enteros del $1$ al $600$ no son cuadrados perfectos ni cubos perfectos?",
+      "options": [
+        "$570$",
+        "$568$",
+        "$576$",
+        "$592$"
+      ],
+      "correct_option": "$570$",
+      "difficulty": 1250,
+      "distractores": {
+        "$568$": "No suma los que son cuadrados y cubos",
+        "$576$": "Solo descuenta los cuadrados perfectos",
+        "$592$": "Solo descuenta los cubos perfectos"
+      },
+      "solucion": "Hasta $600$ hay $24$ cuadrados ($24^2=576$) y $8$ cubos ($8^3=512$). Los que son ambas cosas son sextas potencias: $1$ y $64$. Se descuentan $24+8-2=30$: quedan $570$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "Se lanzan cuatro dados distinguibles. ¿En cuántos de los $1296$ resultados el mayor número obtenido es exactamente $5$?",
+      "options": [
+        "$625$",
+        "$369$",
+        "$500$",
+        "$671$"
+      ],
+      "correct_option": "$369$",
+      "difficulty": 1400,
+      "distractores": {
+        "$625$": "Cuenta los resultados con todos los dados hasta cinco",
+        "$500$": "Fija un dado con cinco y multiplica por cuatro",
+        "$671$": "Cuenta los resultados con al menos un seis"
+      },
+      "solucion": "Que el máximo sea a lo sumo $5$ ocurre en $5^4=625$ resultados; a lo sumo $4$, en $4^4=256$. El máximo es exactamente $5$ en la diferencia: $625-256=369$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "¿Cuántos triángulos (de área positiva) tienen sus tres vértices entre los $9$ puntos de una cuadrícula de $3\\times3$?",
+      "options": [
+        "$84$",
+        "$78$",
+        "$76$",
+        "$82$"
+      ],
+      "correct_option": "$76$",
+      "difficulty": 1450,
+      "distractores": {
+        "$84$": "Olvida descontar los puntos alineados",
+        "$78$": "Solo descuenta filas y columnas",
+        "$82$": "Solo descuenta las dos diagonales"
+      },
+      "solucion": "Hay $\\binom93=84$ tríos de puntos. Están alineados los de cada fila ($3$), cada columna ($3$) y cada diagonal ($2$): $8$ tríos que no forman triángulo. Quedan $84-8=76$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "¿Cuántos puntos de coordenadas enteras hay que tomar en el plano, como mínimo, para asegurar que el punto medio de dos de ellos también tenga coordenadas enteras?",
+      "options": [
+        "$3$",
+        "$4$",
+        "$9$",
+        "$5$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1350,
+      "distractores": {
+        "$3$": "Solo mira la paridad de una coordenada",
+        "$4$": "Olvida sumar uno al número de clases",
+        "$9$": "Cuenta ocho clases de paridad en vez de cuatro"
+      },
+      "solucion": "El punto medio de $(a,b)$ y $(c,d)$ es entero si $a,c$ tienen la misma paridad y $b,d$ también. Las parejas de paridades son $4$: con $5$ puntos, dos caen en la misma clase. Con $4$ no basta: $(0,0),(0,1),(1,0),(1,1)$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "En una reunión de $10$ personas, cada una cuenta cuántos amigos tiene entre las otras nueve (la amistad es mutua). ¿Cuál es la mayor cantidad de valores distintos que puede haber entre esas $10$ cuentas?",
+      "options": [
+        "$9$",
+        "$10$",
+        "$8$",
+        "$5$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1450,
+      "distractores": {
+        "$10$": "Olvida que cero y nueve se excluyen",
+        "$8$": "Descarta a la vez el cero y el nueve",
+        "$5$": "Supone que las cuentas se repiten en parejas"
+      },
+      "solucion": "Cada cuenta está entre $0$ y $9$, pero no pueden aparecer las dos: quien tiene $9$ amigos es amigo de todos. Quedan $9$ valores para $10$ personas, así que hay a lo sumo $9$ distintos. Se alcanzan: si la persona $i$ es amiga de la $j$ cuando $i+j>10$, las cuentas son $1,2,3,4,5,5,6,7,8,9$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "¿Cuántos números reales del intervalo $[0,1]$ hay que elegir, como mínimo, para asegurar que dos de ellos estén a distancia menor o igual que $\\dfrac1{10}$?",
+      "options": [
+        "$12$",
+        "$11$",
+        "$10$",
+        "$9$"
+      ],
+      "correct_option": "$11$",
+      "difficulty": 1350,
+      "distractores": {
+        "$12$": "Exige una distancia estrictamente menor",
+        "$10$": "Olvida sumar uno al número de cajas",
+        "$9$": "Cuenta solo los puntos interiores de la división"
+      },
+      "solucion": "Se parte $[0,1]$ en los $10$ intervalos $\\left[\\frac k{10},\\frac{k+1}{10}\\right]$: con $11$ números, dos caen en el mismo y distan a lo sumo $\\frac1{10}$. Con $10$ no basta: $0,\\frac19,\\frac29,\\ldots,1$ distan $\\frac19>\\frac1{10}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "¿Cuál es el menor $m$ tal que toda sucesión de $m$ números reales distintos tiene una subsucesión creciente de $4$ términos o una decreciente de $4$ términos?",
+      "options": [
+        "$9$",
+        "$16$",
+        "$10$",
+        "$7$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 1600,
+      "distractores": {
+        "$9$": "Olvida sumar uno al producto",
+        "$16$": "Eleva cuatro al cuadrado",
+        "$7$": "Suma las dos longitudes y resta uno"
+      },
+      "solucion": "A cada término se le asigna la longitud de la subsucesión creciente más larga que termina en él. Si no hay crecientes de $4$, esa longitud vale $1$, $2$ o $3$; con $10$ términos, por el palomar, $4$ comparten valor, y esos $4$ forman una decreciente. Con $9$ no basta: $7,8,9,4,5,6,1,2,3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "¿Cuántos enteros hay que elegir, como mínimo, para asegurar que la suma o la diferencia de dos de ellos sea múltiplo de $10$?",
+      "options": [
+        "$11$",
+        "$6$",
+        "$5$",
+        "$7$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1350,
+      "distractores": {
+        "$11$": "Solo considera la diferencia de los números",
+        "$6$": "Olvida sumar uno al número de clases",
+        "$5$": "Cuenta solo las parejas de residuos opuestos"
+      },
+      "solucion": "Se agrupan los residuos módulo $10$ en $\\{0\\},\\{5\\},\\{1,9\\},\\{2,8\\},\\{3,7\\},\\{4,6\\}$: dos números de la misma clase tienen suma o diferencia múltiplo de $10$. Son $6$ clases, así que $7$ números bastan; con $0,1,2,3,4,5$ no basta.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Una familia tiene dos hijos, y se sabe que al menos uno es niña. Si niño y niña son igualmente probables, ¿cuál es la probabilidad de que los dos sean niñas?",
+      "options": [
+        "$\\frac{1}{3}$",
+        "$\\frac{1}{2}$",
+        "$\\frac{1}{4}$",
+        "$\\frac{2}{3}$"
+      ],
+      "correct_option": "$\\frac{1}{3}$",
+      "difficulty": 1300,
+      "distractores": {
+        "$\\frac{1}{2}$": "Supone que solo falta decidir el otro hijo",
+        "$\\frac{1}{4}$": "Ignora la información de que hay una niña",
+        "$\\frac{2}{3}$": "Calcula la probabilidad de un niño y una niña"
+      },
+      "solucion": "Las familias posibles son NN, NM, MN y MM, igual de probables. La información descarta NN: quedan $3$ casos, y solo MM tiene dos niñas. La probabilidad es $\\frac13$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "La urna A tiene $3$ bolas blancas y $2$ negras; la urna B, $1$ blanca y $4$ negras. Se elige una urna al azar y de ella se saca una bola, que resulta blanca. ¿Cuál es la probabilidad de que viniera de la urna A?",
+      "options": [
+        "$\\frac{3}{5}$",
+        "$\\frac{3}{4}$",
+        "$\\frac{3}{10}$",
+        "$\\frac{1}{2}$"
+      ],
+      "correct_option": "$\\frac{3}{4}$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\frac{3}{5}$": "Confunde la condición con lo condicionado",
+        "$\\frac{3}{10}$": "Calcula elegir A y sacar blanca",
+        "$\\frac{1}{2}$": "Ignora el color de la bola"
+      },
+      "solucion": "Sacar blanca de A tiene probabilidad $\\frac12\\cdot\\frac35=\\frac3{10}$, y de B, $\\frac12\\cdot\\frac15=\\frac1{10}$. Sabiendo que salió blanca, la probabilidad de A es $\\dfrac{3/10}{3/10+1/10}=\\frac34$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se hacen dos cortes al azar, independientes y uniformes, en un palo de longitud $1$, y queda partido en tres trozos. ¿Cuál es la probabilidad de que con los tres trozos se pueda formar un triángulo?",
+      "options": [
+        "$\\frac{1}{2}$",
+        "$\\frac{3}{4}$",
+        "$\\frac{1}{4}$",
+        "$\\frac{1}{3}$"
+      ],
+      "correct_option": "$\\frac{1}{4}$",
+      "difficulty": 1500,
+      "distractores": {
+        "$\\frac{1}{2}$": "Solo exige que los cortes queden a lados distintos del centro",
+        "$\\frac{3}{4}$": "Calcula la probabilidad de que no se forme",
+        "$\\frac{1}{3}$": "Supone tres casos igualmente probables"
+      },
+      "solucion": "Se forma un triángulo si ningún trozo mide $\\frac12$ o más. Con los cortes en $x$ e $y$, el cuadrado unitario de parejas $(x,y)$ tiene área $1$, y la región buena son dos triángulos de área $\\frac18$ cada uno: el de $x<\\frac12<y$ con $y-x<\\frac12$ y su simétrico. La probabilidad es $\\frac14$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se lanzan dos dados distinguibles y se sabe que al menos uno muestra un $3$. ¿Cuál es la probabilidad de que la suma sea $7$?",
+      "options": [
+        "$\\frac{1}{6}$",
+        "$\\frac{1}{18}$",
+        "$\\frac{1}{11}$",
+        "$\\frac{2}{11}$"
+      ],
+      "correct_option": "$\\frac{2}{11}$",
+      "difficulty": 1350,
+      "distractores": {
+        "$\\frac{1}{6}$": "Ignora la información del tres",
+        "$\\frac{1}{18}$": "Calcula la probabilidad conjunta sin condicionar",
+        "$\\frac{1}{11}$": "Cuenta una sola de las dos parejas"
+      },
+      "solucion": "Los resultados con algún $3$ son $6+6-1=11$. De ellos suman $7$ el $(3,4)$ y el $(4,3)$. La probabilidad es $\\frac2{11}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Ana y Beto lanzan un dado por turnos, empezando Ana, y gana el primero que saque un $6$. ¿Cuál es la probabilidad de que gane Ana?",
+      "options": [
+        "$\\frac{6}{11}$",
+        "$\\frac{1}{2}$",
+        "$\\frac{1}{6}$",
+        "$\\frac{5}{11}$"
+      ],
+      "correct_option": "$\\frac{6}{11}$",
+      "difficulty": 1500,
+      "distractores": {
+        "$\\frac{1}{2}$": "Ignora la ventaja de empezar",
+        "$\\frac{1}{6}$": "Solo cuenta el primer lanzamiento",
+        "$\\frac{5}{11}$": "Da la probabilidad de que gane Beto"
+      },
+      "solucion": "Ana gana en su primer turno con probabilidad $\\frac16$; si los dos fallan (probabilidad $\\frac{25}{36}$), el juego vuelve a empezar igual. Entonces $p=\\frac16+\\frac{25}{36}p$, y $p=\\dfrac{1/6}{11/36}=\\frac6{11}$.",
+      "fuente": "propia"
+    }
+  ]
+}

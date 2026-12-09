@@ -242,10 +242,9 @@ def _committed(grade: str) -> list[dict]:
 
 def test_spec008_op_the_committed_banks_hold_every_reviewed_question():
     """FR-079, FR-080, US15-AS1: the committed olympiad banks hold exactly the batches' questions
-    of their grade, none reserved, each on the closed lists; the batches fill «Teoría de números»,
-    «Conteo y probabilidad», «Geometría» and «Álgebra y funciones» of 10.° with at least 25 questions
-    and every subtopic at least three times, and «Lógica y razonamiento» with at least 15 and every
-    subtopic at least twice; and «Teoría de números» of 11.° likewise."""
+    of their grade, none reserved, each on the closed lists; each topic written so far reaches its
+    quota with every subtopic covered — 25 questions and every subtopic at least three times, or for
+    «Lógica y razonamiento» 15 and twice (encargo 04)."""
     batches, images = script._batches(SOURCE)
     for grade in ("10", "11"):
         practice, problems, _ = practice_items(grade, batches, images)
@@ -263,6 +262,7 @@ def test_spec008_op_the_committed_banks_hold_every_reviewed_question():
         ("10", "algebra_funciones"): (25, 3),
         ("10", "logica"): (15, 2),
         ("11", "teoria_numeros"): (25, 3),
+        ("11", "conteo_probabilidad"): (25, 3),
     }
     for (grade, slug), (quota, least) in goals.items():
         topic, subtopics = PRACTICE_TOPICS[slug]
