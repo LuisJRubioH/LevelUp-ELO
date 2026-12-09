@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Los números reales $x,y$ cumplen $x+y=7$ y $x^2+y^2=29$. ¿Cuánto vale $x^3+y^3$?",
+      "options": [
+        "$133$",
+        "$343$",
+        "$210$",
+        "$49$"
+      ],
+      "correct_option": "$133$",
+      "difficulty": 1200,
+      "distractores": {
+        "$343$": "Eleva x más y al cubo y omite los términos cruzados.",
+        "$210$": "Entrega el término de corrección tres xy por x más y sin restarlo del cubo.",
+        "$49$": "Eleva al cuadrado la suma dada y no calcula la suma de cubos."
+      },
+      "solucion": "De $(x+y)^2=x^2+y^2+2xy$ resulta $49=29+2xy$, por lo que $xy=10$. La identidad $x^3+y^3=(x+y)^3-3xy(x+y)$ da $343-3\\cdot10\\cdot7=133$, sin tener que resolver el sistema para cada variable.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Un número real no nulo $x$ satisface $x+1/x=3$. ¿Cuánto vale $x^4+1/x^4$?",
+      "options": [
+        "$7$",
+        "$47$",
+        "$49$",
+        "$81$"
+      ],
+      "correct_option": "$47$",
+      "difficulty": 1300,
+      "distractores": {
+        "$49$": "Eleva siete al cuadrado pero no resta el término cruzado 2.",
+        "$81$": "Eleva la igualdad original a la cuarta potencia y omite todos los términos cruzados.",
+        "$7$": "Se detiene en el valor de x al cuadrado más su recíproco."
+      },
+      "solucion": "Primero $(x+1/x)^2=x^2+1/x^2+2$, por lo que $x^2+1/x^2=7$. Al volver a elevar al cuadrado, $49=x^4+1/x^4+2$. Por tanto el valor pedido es $47$, igual para las dos soluciones posibles de la ecuación inicial.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "¿Cuántas parejas ordenadas de números reales $(x,y)$ satisfacen simultáneamente $x+y=6$ y $xy=10$?",
+      "options": [
+        "$1$",
+        "$4$",
+        "$0$",
+        "$2$"
+      ],
+      "correct_option": "$0$",
+      "difficulty": 1100,
+      "distractores": {
+        "$2$": "Supone que una ecuación cuadrática siempre tiene dos raíces reales sin revisar el discriminante.",
+        "$1$": "Usa x igual a y igual a 3 sin comprobar que su producto es 9 y no 10.",
+        "$4$": "Cuenta dos elecciones independientes para cada variable aunque el sistema las vincula."
+      },
+      "solucion": "Los dos números tendrían que ser raíces de $t^2-6t+10=0$. Su discriminante es $36-40=-4$, así que no hay raíces reales. También, de $(x-y)^2=(x+y)^2-4xy$ saldría $(x-y)^2=-4$, imposible en los reales. No hay parejas.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "¿Cuál es el producto de las dos soluciones reales de $|x-2|+|x+1|=9$?",
+      "options": [
+        "$20$",
+        "$1$",
+        "$-4$",
+        "$-20$"
+      ],
+      "correct_option": "$-20$",
+      "difficulty": 1250,
+      "distractores": {
+        "$20$": "Multiplica los valores absolutos de las soluciones y pierde el signo del producto.",
+        "$1$": "Entrega la suma de las soluciones en lugar de su producto.",
+        "$-4$": "Conserva solo la solución del intervalo a la izquierda de menos uno."
+      },
+      "solucion": "En $-1\\le x\\le2$, la suma es $3$ y no sirve. Para $x>2$, queda $2x-1=9$ y $x=5$. Para $x<-1$, queda $-2x+1=9$ y $x=-4$. Su producto es $5(-4)=-20$. Los intervalos revisados cubren todos los reales.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "¿Cuánto suman todas las soluciones reales distintas de $(x^2-5x+5)^2-3(x^2-5x+5)+2=0$?",
+      "options": [
+        "$10$",
+        "$5$",
+        "$3$",
+        "$4$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 1450,
+      "distractores": {
+        "$5$": "Resuelve solo una de las dos ecuaciones cuadráticas que aparecen tras factorizar.",
+        "$3$": "Suma las raíces 1 y 2 de la variable auxiliar y no las raíces en x.",
+        "$4$": "Informa la cantidad de raíces reales en vez de sumarlas."
+      },
+      "solucion": "Con $u=x^2-5x+5$, la ecuación es $(u-1)(u-2)=0$. Se obtienen $x^2-5x+4=0$ y $x^2-5x+3=0$. Sus discriminantes son $9$ y $13$, ambos positivos, y no comparten raíces porque una raíz común obligaría a $u=1$ y $u=2$. Cada pareja suma $5$, de modo que las cuatro raíces suman $10$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Para números reales positivos $x,y$ con $x+y=10$, ¿cuál es el menor valor de $1/x+1/y$?",
+      "options": [
+        "$\\frac{5}{12}$",
+        "$\\frac{2}{5}$",
+        "$\\frac{1}{10}$",
+        "$\\frac{1}{5}$"
+      ],
+      "correct_option": "$\\frac{2}{5}$",
+      "difficulty": 1300,
+      "distractores": {
+        "$\\frac{1}{10}$": "Reemplaza la suma de recíprocos por el recíproco de la suma.",
+        "$\\frac{1}{5}$": "Usa solo uno de los recíprocos cuando x e y valen 5.",
+        "$\\frac{5}{12}$": "Prueba x igual a 4 e y igual a 6 y da ese valor como mínimo sin justificarlo."
+      },
+      "solucion": "La suma es $(x+y)/(xy)=10/(xy)$. Como $(x-y)^2\\ge0$, se tiene $xy\\le(x+y)^2/4=25$. Por tanto $10/(xy)\\ge10/25=2/5$, con igualdad en $x=y=5$. La positividad permite invertir la desigualdad del producto de esa manera.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Tres números reales positivos $a,b,c$ cumplen $abc=8$. ¿Cuál es el menor valor posible de $(a+b)(b+c)(c+a)$?",
+      "options": [
+        "$16$",
+        "$32$",
+        "$64$",
+        "$8$"
+      ],
+      "correct_option": "$64$",
+      "difficulty": 1400,
+      "distractores": {
+        "$8$": "Sustituye cada suma por la media geométrica sin su factor 2.",
+        "$16$": "Conserva un solo factor 2 al multiplicar las tres desigualdades.",
+        "$32$": "Pierde uno de los tres factores 2 al multiplicar las cotas."
+      },
+      "solucion": "Las desigualdades $a+b\\ge2\\sqrt{ab}$, $b+c\\ge2\\sqrt{bc}$ y $c+a\\ge2\\sqrt{ca}$ se pueden multiplicar porque todo es positivo. Resulta $(a+b)(b+c)(c+a)\\ge8abc=64$. La igualdad se alcanza con $a=b=c=2$, que sí cumple $abc=8$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Para números reales $x,y$ que cumplen $x^2+y^2=1$, ¿cuál es el mayor valor posible de $x+2y$?",
+      "options": [
+        "$3$",
+        "$\\sqrt{2}$",
+        "$5$",
+        "$\\sqrt{5}$"
+      ],
+      "correct_option": "$\\sqrt{5}$",
+      "difficulty": 1450,
+      "distractores": {
+        "$3$": "Toma x e y iguales a 1 a la vez aunque eso viola la restricción.",
+        "$\\sqrt{2}$": "Omite el coeficiente 2 de y y maximiza x más y.",
+        "$5$": "Obtiene una cota para el cuadrado de la expresión y olvida tomar la raíz."
+      },
+      "solucion": "La identidad $5(x^2+y^2)-(x+2y)^2=(2x-y)^2\\ge0$ muestra que $(x+2y)^2\\le5$. Así $x+2y\\le\\sqrt5$. Se alcanza con $x=1/\\sqrt5$ y $y=2/\\sqrt5$, que tienen suma de cuadrados igual a $1$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Para números reales positivos $a,b$ con $ab=1$, ¿cuál es el menor valor de $(a^2+b^2)/(a+b)$?",
+      "options": [
+        "$1$",
+        "$2$",
+        "$\\frac{1}{2}$",
+        "$0$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1500,
+      "distractores": {
+        "$2$": "Minimiza solo el numerador y no lo divide entre la suma correspondiente.",
+        "$\\frac{1}{2}$": "Reemplaza a al cuadrado más b al cuadrado por ab antes de dividir.",
+        "$0$": "Cambia el numerador por a menos b al cuadrado y elimina el término 2ab."
+      },
+      "solucion": "Sea $S=a+b$. Por $ab=1$, se tiene $S\\ge2$ y la expresión vale $(S^2-2)/S$. Restar 1 produce $(S^2-S-2)/S=(S-2)(S+1)/S\\ge0$. Por ello el mínimo es $1$, alcanzado con $a=b=1$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Los números reales positivos $x,y$ cumplen $x+y=6$. ¿Cuál es el mayor valor de $xy(x-y)^2$?",
+      "options": [
+        "$9$",
+        "$81$",
+        "$0$",
+        "$243$"
+      ],
+      "correct_option": "$81$",
+      "difficulty": 1600,
+      "distractores": {
+        "$0$": "Impone x igual a y porque maximiza xy, pero anula el otro factor.",
+        "$243$": "Usa x menos y al cuadrado igual a 36 menos xy y pierde el coeficiente 4.",
+        "$9$": "Maximiza solo el producto xy y entrega ese valor sin el factor restante."
+      },
+      "solucion": "Con $p=xy$, se tiene $0<p\\le9$ y $(x-y)^2=36-4p$. La expresión es $36p-4p^2=81-4(p-9/2)^2\\le81$. La igualdad exige $p=9/2$, que es posible con $x=3+3/\\sqrt2$ y $y=3-3/\\sqrt2$, ambos positivos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Para $f(x)=x^2-4x+7$, dos números reales distintos $a,b$ cumplen $f(a)=f(b)$. ¿Cuánto vale $a+b$?",
+      "options": [
+        "$7$",
+        "$-4$",
+        "$4$",
+        "$2$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1200,
+      "distractores": {
+        "$2$": "Entrega la abscisa del vértice en lugar de sumar las dos abscisas simétricas.",
+        "$7$": "Usa el término constante como si fuera la suma de las preimágenes.",
+        "$-4$": "Copia el coeficiente lineal sin cambiar su signo al factorizar."
+      },
+      "solucion": "Restar las dos igualdades da $a^2-b^2-4(a-b)=0$, es decir $(a-b)(a+b-4)=0$. Como $a\\ne b$, se debe cumplir $a+b=4$. Geométricamente, los dos puntos con igual altura son simétricos respecto de la recta $x=2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Una función real satisface $f(x)+2f(-x)=3x+6$ para todo número real $x$. ¿Cuánto vale $f(2)$?",
+      "options": [
+        "$4$",
+        "$-12$",
+        "$12$",
+        "$-4$"
+      ],
+      "correct_option": "$-4$",
+      "difficulty": 1450,
+      "distractores": {
+        "$4$": "Supone que la función es par y divide entre tres la igualdad para x igual a 2.",
+        "$-12$": "Supone que la función es impar y reemplaza f de menos 2 por menos f de 2.",
+        "$12$": "Da el miembro derecho de la igualdad sin aislar f de 2."
+      },
+      "solucion": "Para $x=2$, se tiene $f(2)+2f(-2)=12$. Para $x=-2$, se obtiene $f(-2)+2f(2)=0$. La segunda igualdad da $f(-2)=-2f(2)$; sustituirla en la primera produce $-3f(2)=12$, de donde $f(2)=-4$. De hecho $f(x)=2-3x$ satisface la regla completa.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Una función $f:\\mathbb R\\to\\mathbb R$ cumple $f(f(x))=x$ para todo real $x$ y $f(3)=7$. ¿Cuánto vale $f(7)$?",
+      "options": [
+        "$3$",
+        "$7$",
+        "$21$",
+        "$49$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1100,
+      "distractores": {
+        "$7$": "Trata 7 como punto fijo sin aplicar la composición en x igual a 3.",
+        "$21$": "Interpreta f de 7 como multiplicar 7 por el dato de entrada 3.",
+        "$49$": "Confunde aplicar dos veces la función con elevar al cuadrado el valor 7."
+      },
+      "solucion": "Usar $x=3$ en $f(f(x))=x$ da $f(f(3))=3$. Como $f(3)=7$, se obtiene directamente $f(7)=3$. La condición es consistente: por ejemplo $f(x)=10-x$ verifica la composición y el valor dado.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Una función real cumple $f(x+1)=f(x)+2$ para todo $x$ y $f(0)=1$. ¿Cuánto vale $f(20)+f(-20)$?",
+      "options": [
+        "$0$",
+        "$2$",
+        "$82$",
+        "$80$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1150,
+      "distractores": {
+        "$82$": "Supone que f de menos 20 es igual a f de 20 y duplica 41.",
+        "$80$": "Resta f de menos 20 en lugar de sumarlo.",
+        "$0$": "Supone que la función es impar aunque su valor en cero es 1."
+      },
+      "solucion": "Avanzar veinte unidades desde cero suma $40$, de modo que $f(20)=41$. Retroceder veinte unidades resta $40$, así que $f(-20)=-39$. La suma es $41-39=2$. No hace falta suponer que la función sea lineal fuera de los enteros.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "¿En cuántos puntos distintos se cortan las gráficas $y=|x^2-4|$ y $y=3$?",
+      "options": [
+        "$3$",
+        "$8$",
+        "$4$",
+        "$2$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1350,
+      "distractores": {
+        "$2$": "Resuelve solo x al cuadrado menos 4 igual a 3 y pierde la otra rama del valor absoluto.",
+        "$3$": "Une indebidamente las dos intersecciones interiores en un único punto central.",
+        "$8$": "Cuenta otra vez cada raíz al separar el valor absoluto después de haber usado ambos signos."
+      },
+      "solucion": "La igualdad $|x^2-4|=3$ equivale a $x^2-4=3$ o $x^2-4=-3$. Resultan $x=\\pm\\sqrt7$ y $x=\\pm1$, cuatro valores reales distintos. Cada uno determina un punto con ordenada $3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Una sucesión se define por $a_1=1/2$ y $a_{n+1}=a_n/(1+2a_n)$ para $n\\ge1$. ¿Cuánto vale $a_{50}$?",
+      "options": [
+        "$\\frac{1}{51}$",
+        "$\\frac{1}{2}$",
+        "$2^{-50}$",
+        "$\\frac{1}{100}$"
+      ],
+      "correct_option": "$\\frac{1}{100}$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\frac{1}{51}$": "Incrementa el recíproco en 1 en lugar de en 2.",
+        "$\\frac{1}{2}$": "Supone que el primer término se mantiene constante bajo la recurrencia.",
+        "$2^{-50}$": "Observa que el segundo término es la mitad del primero y supone que siempre se divide entre dos."
+      },
+      "solucion": "Todos los términos son positivos. Al invertir la recurrencia se obtiene $1/a_{n+1}=1/a_n+2$. Como $1/a_1=2$, por inducción $1/a_n=2n$. Por tanto $a_{50}=1/(2\\cdot50)=1/100$. La sucesión de recíprocos es aritmética.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Se define $a_1=2$ y $a_{n+1}=1/(1-a_n)$. ¿Cuánto vale $a_{2027}$?",
+      "options": [
+        "$-1$",
+        "$2$",
+        "$\\frac{1}{2}$",
+        "$1$"
+      ],
+      "correct_option": "$-1$",
+      "difficulty": 1400,
+      "distractores": {
+        "$2$": "Toma el inicio del ciclo aunque el índice pedido corresponde a su segundo término.",
+        "$\\frac{1}{2}$": "Asigna el residuo 2 al tercer término en lugar de al segundo.",
+        "$1$": "Obtiene el valor absoluto del término y pierde su signo negativo."
+      },
+      "solucion": "Los primeros términos son $2,-1,1/2,2$, y a partir de ahí se repite el ciclo de longitud tres. Ninguno es 1, por lo que la recurrencia está definida siempre. Como $2027=3\\cdot675+2$, corresponde el segundo término del ciclo: $a_{2027}=-1$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Los cinco números $a_1,a_2,a_3,a_4,a_5$ forman una progresión aritmética y $a_1+a_3+a_5=45$. ¿Cuánto vale $a_3$?",
+      "options": [
+        "$9$",
+        "$15$",
+        "$45$",
+        "$30$"
+      ],
+      "correct_option": "$15$",
+      "difficulty": 1050,
+      "distractores": {
+        "$45$": "Entrega la suma de los tres términos en vez del término central.",
+        "$30$": "Suma los dos términos extremos iguales en promedio al central y no divide entre dos.",
+        "$9$": "Divide 45 entre los cinco términos aunque solo se sumaron tres."
+      },
+      "solucion": "En una progresión aritmética, $a_1+a_5=2a_3$. Así $a_1+a_3+a_5=3a_3=45$, de donde $a_3=15$. El resultado no depende de la diferencia común; por ejemplo $11,13,15,17,19$ cumple la condición.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Tres números positivos $a,b,c$, en ese orden, forman una progresión geométrica. Se cumple $a+b+c=21$ y $ac=36$. ¿Cuánto vale $a^2+b^2+c^2$?",
+      "options": [
+        "$225$",
+        "$153$",
+        "$189$",
+        "$441$"
+      ],
+      "correct_option": "$189$",
+      "difficulty": 1350,
+      "distractores": {
+        "$441$": "Eleva al cuadrado la suma de términos sin retirar los productos cruzados.",
+        "$225$": "Entrega a más c al cuadrado y no incorpora correctamente los cuadrados individuales.",
+        "$153$": "Calcula a al cuadrado más c al cuadrado y omite b al cuadrado."
+      },
+      "solucion": "Por ser una progresión geométrica positiva, $b^2=ac=36$ y $b=6$. Entonces $a+c=15$, y $a^2+c^2=15^2-2\\cdot36=153$. Al sumar $b^2=36$ se obtiene $189$. Los extremos pueden ser $3$ y $12$, así que los datos son realizables.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Los números $1,2,\\ldots,100$ se colocan en un círculo, cada uno una sola vez. Se suman las diferencias absolutas de cada número con el siguiente, incluyendo el último con el primero. ¿Cuál es la menor suma posible?",
+      "options": [
+        "$99$",
+        "$100$",
+        "$200$",
+        "$198$"
+      ],
+      "correct_option": "$198$",
+      "difficulty": 1450,
+      "distractores": {
+        "$99$": "Cuenta un recorrido de 1 a 100 pero olvida que el círculo tiene dos recorridos entre ellos.",
+        "$100$": "Supone que los cien saltos pueden valer 1, incluido el que cierra el círculo.",
+        "$200$": "Usa 100 como diferencia entre el máximo y el mínimo y la duplica."
+      },
+      "solucion": "Entre las posiciones de 1 y 100 hay dos recorridos por el círculo. Por la desigualdad triangular, la suma de diferencias absolutas de cada recorrido es al menos $100-1=99$. El total es al menos $198$. Se alcanza colocando los números en orden creciente: los 99 saltos internos suman 99 y el salto de cierre vale otros 99.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "¿Cuánto vale el producto $(1+1/2)(1+1/3)(1+1/4)\\cdots(1+1/20)$?",
+      "options": [
+        "$\\frac{21}{2}$",
+        "$21$",
+        "$19$",
+        "$\\frac{2}{21}$"
+      ],
+      "correct_option": "$\\frac{21}{2}$",
+      "difficulty": 1200,
+      "distractores": {
+        "$21$": "Cancela también el denominador inicial 2 aunque no tiene factor numerador que lo elimine.",
+        "$19$": "Entrega la cantidad de factores en lugar del valor de su producto.",
+        "$\\frac{2}{21}$": "Invierte cada factor y calcula el producto recíproco."
+      },
+      "solucion": "Cada factor es $(n+1)/n$. El producto queda $(3/2)(4/3)(5/4)\\cdots(21/20)$. Todos los factores intermedios se cancelan; solo quedan el numerador 21 y el denominador 2. El valor es $21/2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "Los números reales $x,y,z$ cumplen $x+y+z=0$ y $xyz=6$. ¿Cuánto vale $x^3+y^3+z^3$?",
+      "options": [
+        "$-18$",
+        "$18$",
+        "$6$",
+        "$0$"
+      ],
+      "correct_option": "$18$",
+      "difficulty": 1350,
+      "distractores": {
+        "$6$": "Recuerda la relación con el producto xyz pero omite el factor 3.",
+        "$0$": "Confunde la suma de cubos con el cubo de la suma.",
+        "$-18$": "Cambia el signo del término tres xyz en la identidad de suma de cubos."
+      },
+      "solucion": "La identidad $x^3+y^3+z^3-3xyz=(x+y+z)(x^2+y^2+z^2-xy-yz-zx)$ hace cero el miembro derecho. Por tanto la suma de cubos es $3xyz=18$. Los datos son posibles: la terna $(-1,-2,3)$ cumple ambas condiciones.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "¿Para cuántos enteros $n$ de $1$ a $50$, incluidos ambos, el número $n^4+4$ es primo?",
+      "options": [
+        "$25$",
+        "$50$",
+        "$1$",
+        "$0$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1500,
+      "distractores": {
+        "$0$": "Aplica la factorización pero supone que los dos factores siempre son mayores que 1, incluso para n igual a 1.",
+        "$25$": "Descarta los n pares y considera primo todo resultado que queda impar.",
+        "$50$": "Supone que sumar 4 a una cuarta potencia siempre produce un primo."
+      },
+      "solucion": "Se factoriza $n^4+4=(n^2-2n+2)(n^2+2n+2)$. Para $n\\ge2$, el primer factor es $(n-1)^2+1\\ge2$ y el segundo también supera 1, por lo que el número es compuesto. Para $n=1$ se obtiene $5$, primo. Hay exactamente un valor admisible.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "Tres números reales cumplen $x^2+y^2+z^2=xy+yz+zx$ y $x+y+z=12$. ¿Cuánto vale $xyz$?",
+      "options": [
+        "$1728$",
+        "$16$",
+        "$0$",
+        "$64$"
+      ],
+      "correct_option": "$64$",
+      "difficulty": 1450,
+      "distractores": {
+        "$1728$": "Eleva al cubo la suma 12 como si fuera el producto de las variables.",
+        "$16$": "Obtiene el valor común 4 pero lo eleva al cuadrado en vez de al cubo.",
+        "$0$": "Deduce que las variables son cero cuando lo que se anula son sus diferencias."
+      },
+      "solucion": "Multiplicar por dos y reagrupar da $(x-y)^2+(y-z)^2+(z-x)^2=0$. Cada cuadrado es no negativo, así que todos se anulan: $x=y=z$. Como suman 12, cada variable vale 4 y el producto es $4^3=64$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "Un polinomio mónico $P(x)$ de grado cuatro satisface $P(1)=P(2)=P(3)=P(4)=5$. ¿Cuánto vale $P(5)$? Mónico significa que el coeficiente de $x^4$ es $1$.",
+      "options": [
+        "$29$",
+        "$24$",
+        "$5$",
+        "$120$"
+      ],
+      "correct_option": "$29$",
+      "difficulty": 1550,
+      "distractores": {
+        "$24$": "Evalúa P menos 5 en el punto pedido pero olvida volver a sumar 5.",
+        "$5$": "Cree que cuatro valores iguales obligan a que un polinomio de grado cuatro sea constante.",
+        "$120$": "Añade el factor correspondiente a una raíz cero inexistente y calcula cinco factorial."
+      },
+      "solucion": "El polinomio $Q(x)=P(x)-5$ sigue siendo mónico de grado cuatro y tiene las cuatro raíces distintas $1,2,3,4$. Por ello $Q(x)=(x-1)(x-2)(x-3)(x-4)$. Evaluar en 5 da $Q(5)=4\\cdot3\\cdot2\\cdot1=24$, así que $P(5)=29$.",
+      "fuente": "propia"
+    }
+  ]
+}
