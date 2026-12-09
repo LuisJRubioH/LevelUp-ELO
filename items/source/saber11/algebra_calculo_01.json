@@ -1,0 +1,384 @@
+{
+ "items": [
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "fracciones, razones, decimales y porcentajes",
+   "content": "Una factura de energía pasa de $80\\,000$ a $100\\,000$ pesos. ¿En qué porcentaje aumentó respecto al valor inicial?",
+   "options": [
+    "$25\\,\\%$",
+    "$20\\,\\%$",
+    "$80\\,\\%$",
+    "$125\\,\\%$"
+   ],
+   "correct_option": "$25\\,\\%$",
+   "difficulty": 800,
+   "competencia": "interpretacion",
+   "contexto": "personal",
+   "generico": true,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "relaciones lineales y razones de cambio",
+   "content": "El precio de un envío se calcula con $C(x)=5\\,000+1\\,800x$, donde $x$ es la distancia en kilómetros y $C(x)$ está en pesos. ¿Qué representa $1\\,800$?",
+   "options": [
+    "El precio total de todos los envíos del día.",
+    "El aumento del precio por cada kilómetro recorrido.",
+    "El precio de un envío de cero kilómetros.",
+    "La distancia máxima que puede recorrer el envío."
+   ],
+   "correct_option": "El aumento del precio por cada kilómetro recorrido.",
+   "difficulty": 900,
+   "competencia": "interpretacion",
+   "contexto": "laboral",
+   "generico": true,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "funciones y sus gráficas",
+   "content": "La gráfica representa el volumen de agua de un tanque durante seis minutos. ¿En qué intervalo de tiempo el volumen permanece constante?",
+   "options": [
+    "Entre los minutos $4$ y $6$.",
+    "Durante los seis minutos.",
+    "Entre los minutos $2$ y $4$.",
+    "Entre los minutos $0$ y $2$."
+   ],
+   "correct_option": "Entre los minutos $2$ y $4$.",
+   "difficulty": 950,
+   "image": "algebra_calculo_01_03.png",
+   "competencia": "interpretacion",
+   "contexto": "laboral",
+   "generico": false,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "funciones y sus gráficas",
+   "content": "La gráfica muestra la altura $h(t)$ de una pelota durante su vuelo, desde que sale hasta que llega al suelo. ¿Cuál es la altura máxima que se observa?",
+   "options": [
+    "$6$ m",
+    "$3$ m",
+    "$0$ m",
+    "$9$ m"
+   ],
+   "correct_option": "$9$ m",
+   "difficulty": 1100,
+   "image": "algebra_calculo_01_04.png",
+   "competencia": "interpretacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "sucesiones y límites",
+   "content": "Los ahorros acumulados al terminar las primeras cuatro semanas son $12\\,000$, $17\\,000$, $22\\,000$ y $27\\,000$ pesos. Se mantiene el mismo aumento semanal. ¿Cuánto se tendrá al terminar la quinta semana?",
+   "options": [
+    "$32\\,000$ pesos",
+    "$39\\,000$ pesos",
+    "$27\\,000$ pesos",
+    "$54\\,000$ pesos"
+   ],
+   "correct_option": "$32\\,000$ pesos",
+   "difficulty": 900,
+   "competencia": "interpretacion",
+   "contexto": "personal",
+   "generico": false,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "expresiones algebraicas",
+   "content": "El costo de producir $n$ cuadernos es $C(n)=2\\,500n+80\\,000$, en pesos. ¿Qué representa el término $80\\,000$?",
+   "options": [
+    "La ganancia que produce cada cuaderno.",
+    "Un costo fijo que no depende del número de cuadernos.",
+    "El costo de fabricar cada cuaderno adicional.",
+    "El número de cuadernos producidos."
+   ],
+   "correct_option": "Un costo fijo que no depende del número de cuadernos.",
+   "difficulty": 1000,
+   "competencia": "interpretacion",
+   "contexto": "laboral",
+   "generico": false,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "sucesiones y límites",
+   "content": "Una sucesión se define por $a_n=2-\\dfrac{1}{n}$ para enteros $n\\geq1$. ¿Qué ocurre cuando $n$ aumenta sin límite?",
+   "options": [
+    "Sus términos se acercan a $0$.",
+    "Sus términos crecen sin cota superior.",
+    "Sus términos se acercan a $2$ por debajo.",
+    "Sus términos se acercan a $2$ por encima."
+   ],
+   "correct_option": "Sus términos se acercan a $2$ por debajo.",
+   "difficulty": 1250,
+   "competencia": "interpretacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "fracciones, razones, decimales y porcentajes",
+   "content": "Una bicicleta cuesta $250\\,000$ pesos. Se aplica un descuento del $12\\,\\%$ sobre ese precio y luego se cobra una entrega de $15\\,000$ pesos. ¿Cuánto se paga en total?",
+   "options": [
+    "$220\\,000$ pesos",
+    "$233\\,200$ pesos",
+    "$265\\,000$ pesos",
+    "$235\\,000$ pesos"
+   ],
+   "correct_option": "$235\\,000$ pesos",
+   "difficulty": 1100,
+   "competencia": "formulacion",
+   "contexto": "personal",
+   "generico": true,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "fracciones, razones, decimales y porcentajes",
+   "content": "Una bebida mezcla concentrado y agua en razón $2:5$. Se necesitan $21$ litros de bebida, sin pérdida de volumen. ¿Cuántos litros de concentrado se requieren?",
+   "options": [
+    "$6$ litros",
+    "$8{,}4$ litros",
+    "$15$ litros",
+    "$10{,}5$ litros"
+   ],
+   "correct_option": "$6$ litros",
+   "difficulty": 1000,
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": true,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "propiedades de las operaciones y notación científica",
+   "content": "Una máquina imprime $2{,}4\\times10^3$ etiquetas por hora. Si trabaja $5$ horas a esa misma tasa, ¿cuántas etiquetas imprime?",
+   "options": [
+    "$1{,}2\\times10^5$",
+    "$1{,}2\\times10^4$",
+    "$1{,}2\\times10^3$",
+    "$7{,}4\\times10^3$"
+   ],
+   "correct_option": "$1{,}2\\times10^4$",
+   "difficulty": 1100,
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": true,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "relaciones lineales y razones de cambio",
+   "content": "Dos planes cuestan, en pesos, $A(m)=18\\,000+100m$ y $B(m)=10\\,000+180m$, donde $m$ son los minutos usados en el mes. ¿Para cuántos minutos cuestan lo mismo?",
+   "options": [
+    "$350$ minutos",
+    "$280$ minutos",
+    "$100$ minutos",
+    "$80$ minutos"
+   ],
+   "correct_option": "$100$ minutos",
+   "difficulty": 1200,
+   "competencia": "formulacion",
+   "contexto": "personal",
+   "generico": true,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "expresiones algebraicas",
+   "content": "Un jardín rectangular tiene largo $x+4$ metros y ancho $x$ metros. Su área es $45$ m$^2$. ¿Cuánto mide el ancho?",
+   "options": [
+    "$9$ m",
+    "$\\sqrt{45}$ m",
+    "$4$ m",
+    "$5$ m"
+   ],
+   "correct_option": "$5$ m",
+   "difficulty": 1300,
+   "competencia": "formulacion",
+   "contexto": "personal",
+   "generico": false,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "funciones y sus gráficas",
+   "content": "La ganancia diaria de un puesto es $G(x)=-x^2+20x-64$, en miles de pesos, donde $x$ es el número de decenas de unidades vendidas y $0\\leq x\\leq20$. ¿Cuántas unidades debe vender para alcanzar la ganancia máxima del modelo?",
+   "options": [
+    "$100$ unidades",
+    "$10$ unidades",
+    "$200$ unidades",
+    "$36$ unidades"
+   ],
+   "correct_option": "$100$ unidades",
+   "difficulty": 1350,
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": false,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "sucesiones y límites",
+   "content": "En la primera semana una persona ahorra $5\\,000$ pesos y cada semana siguiente ahorra $2\\,000$ pesos más que en la anterior. ¿Cuánto habrá ahorrado en total al terminar la sexta semana?",
+   "options": [
+    "$42\\,000$ pesos",
+    "$60\\,000$ pesos",
+    "$15\\,000$ pesos",
+    "$30\\,000$ pesos"
+   ],
+   "correct_option": "$60\\,000$ pesos",
+   "difficulty": 1200,
+   "competencia": "formulacion",
+   "contexto": "personal",
+   "generico": false,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "relaciones lineales y razones de cambio",
+   "content": "Un depósito contiene $900$ litros y se vacía a una tasa constante de $30$ litros por minuto, sin recibir agua. ¿Cuántos minutos transcurren hasta que quedan $240$ litros?",
+   "options": [
+    "$30$ minutos",
+    "$38$ minutos",
+    "$22$ minutos",
+    "$8$ minutos"
+   ],
+   "correct_option": "$22$ minutos",
+   "difficulty": 1150,
+   "competencia": "formulacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "sucesiones y límites",
+   "content": "Para $x\\ne2$, se define $f(x)=\\dfrac{x^2-4}{x-2}$. Se quiere añadir un valor $f(2)$ de modo que no haya un salto ni un hueco al acercarse a $2$. ¿Qué valor se debe asignar?",
+   "options": [
+    "$0$",
+    "$2$",
+    "No existe ningún valor posible.",
+    "$4$"
+   ],
+   "correct_option": "$4$",
+   "difficulty": 1450,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "fracciones, razones, decimales y porcentajes",
+   "content": "Una chaqueta sube de precio un $20\\,\\%$ y luego recibe un descuento del $20\\,\\%$ sobre el nuevo precio. Un comprador dice que vuelve al precio inicial. ¿Cuál evaluación es correcta?",
+   "options": [
+    "Es falso: el precio final es el $96\\,\\%$ del inicial, porque $1{,}2\\cdot0{,}8=0{,}96$.",
+    "Es verdadero: los porcentajes iguales siempre se cancelan.",
+    "Es falso: el precio final es el $120\\,\\%$ del inicial.",
+    "Es verdadero: el descuento se calcula sobre el precio inicial."
+   ],
+   "correct_option": "Es falso: el precio final es el $96\\,\\%$ del inicial, porque $1{,}2\\cdot0{,}8=0{,}96$.",
+   "difficulty": 1200,
+   "competencia": "argumentacion",
+   "contexto": "personal",
+   "generico": true,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "relaciones lineales y razones de cambio",
+   "content": "Una empresa cobra $4\\,000$ pesos de tarifa fija más $1\\,000$ pesos por kilómetro. Un estudiante afirma que el costo es directamente proporcional a la distancia. ¿Qué argumento evalúa su afirmación?",
+   "options": [
+    "Es falsa: el costo disminuye cuando aumenta la distancia.",
+    "Es falsa: la tarifa fija impide que la razón entre costo y distancia sea constante.",
+    "Es verdadera: cualquier relación que crece es de proporcionalidad directa.",
+    "Es verdadera: basta con que cada kilómetro adicional cueste lo mismo."
+   ],
+   "correct_option": "Es falsa: la tarifa fija impide que la razón entre costo y distancia sea constante.",
+   "difficulty": 1100,
+   "competencia": "argumentacion",
+   "contexto": "laboral",
+   "generico": true,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "expresiones algebraicas",
+   "content": "Al resolver $3(x-2)=12$, una estudiante escribe: paso 1, $3x-2=12$; paso 2, $3x=14$; paso 3, $x=\\dfrac{14}{3}$. ¿Dónde aparece el primer error?",
+   "options": [
+    "En el paso 3: se debe multiplicar $14$ por $3$.",
+    "No hay error: los tres pasos son correctos.",
+    "En el paso 1: al distribuir, $3(x-2)=3x-6$.",
+    "En el paso 2: sumar $2$ a ambos lados nunca es válido."
+   ],
+   "correct_option": "En el paso 1: al distribuir, $3(x-2)=3x-6$.",
+   "difficulty": 1150,
+   "competencia": "argumentacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "funciones y sus gráficas",
+   "content": "Un estudiante observa que $f(-1)=1$ y $f(1)=1$ y concluye que cualquier función con esos valores debe ser constante entre $-1$ y $1$. ¿Qué ejemplo refuta la conclusión?",
+   "options": [
+    "$f(x)=1$, porque cumple ambos valores.",
+    "$f(x)=x$, porque toma valores distintos en los extremos.",
+    "$f(x)=x+1$, porque tiene pendiente distinta de cero.",
+    "$f(x)=x^2$, porque cumple ambos valores y $f(0)=0$."
+   ],
+   "correct_option": "$f(x)=x^2$, porque cumple ambos valores y $f(0)=0$.",
+   "difficulty": 1400,
+   "competencia": "argumentacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "propiedades de las operaciones y notación científica",
+   "content": "Un estudiante afirma que $10^3+10^4=10^7$ porque «se suman los exponentes». ¿Cuál explicación identifica el error?",
+   "options": [
+    "La suma de exponentes corresponde al producto de potencias de igual base; aquí la suma es $11\\,000$.",
+    "Al sumar potencias de igual base siempre se multiplican los exponentes.",
+    "La igualdad es correcta porque $3+4=7$.",
+    "La suma correcta es $2\\times10^7$ porque hay dos términos."
+   ],
+   "correct_option": "La suma de exponentes corresponde al producto de potencias de igual base; aquí la suma es $11\\,000$.",
+   "difficulty": 1250,
+   "competencia": "argumentacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "propia"
+  }
+ ]
+}
