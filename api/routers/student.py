@@ -1608,6 +1608,7 @@ def diagnostic_status(course_id: str, user: CurrentUser, repo: RepoDep, redo: bo
             topic=it.get("topic"),
             difficulty=int(it.get("difficulty", 1000)),
             options=it.get("options", []),
+            image_url=it.get("image_url"),
         )
         for it in items
     ]

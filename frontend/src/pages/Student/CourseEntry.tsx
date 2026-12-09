@@ -18,6 +18,7 @@ import {
 import { usePracticeStore } from "../../stores/practiceStore";
 import { ConcoursEntry } from "./ConcoursEntry";
 import { MathText } from "../../components/Math/MathContent";
+import { QuestionImage } from "../../components/Question/QuestionImage";
 import "./CourseEntry.css";
 
 const KEYS = ["A", "B", "C", "D", "E", "F"];
@@ -143,6 +144,7 @@ function Diagnostic({
             <p className="dx-prompt">
               <MathText text={q.content} />
             </p>
+            <QuestionImage key={q.id} imageUrl={q.image_url} className="dx-figure" />
             <div className="dx-options">
               {q.options.map((opt, i) => (
                 <button
