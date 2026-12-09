@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "¿Cuál es el producto de las soluciones reales de $\\dfrac{x+1}{x-1}+\\dfrac{x-1}{x+1}=\\dfrac{10}{3}$?",
+      "options": [
+        "$-4$",
+        "$4$",
+        "$-1$",
+        "$2$"
+      ],
+      "correct_option": "$-4$",
+      "difficulty": 1300,
+      "distractores": {
+        "$4$": "Multiplica las magnitudes de las dos raíces y pierde el signo de la negativa.",
+        "$-1$": "Confunde el producto de los valores excluidos del dominio con el de las soluciones.",
+        "$2$": "Entrega la cantidad de soluciones en lugar de su producto."
+      },
+      "solucion": "El dominio excluye $x=\\pm1$. Al sumar fracciones queda $2(x^2+1)/(x^2-1)=10/3$. Multiplicar da $6x^2+6=10x^2-10$, por lo que $x^2=4$ y $x=\\pm2$. Ambas raíces están en el dominio y su producto es $-4$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Los números reales $x,y,z$ cumplen $x+y+z=0$, $x^2+y^2+z^2=6$ y $xyz=1$. ¿Cuánto vale $x^6+y^6+z^6$?",
+      "options": [
+        "$3$",
+        "$57$",
+        "$216$",
+        "$54$"
+      ],
+      "correct_option": "$57$",
+      "difficulty": 1600,
+      "distractores": {
+        "$216$": "Eleva la suma de cuadrados al cubo sin retirar los términos mixtos.",
+        "$54$": "Conserva nueve veces la suma de cuadrados pero omite las tres constantes.",
+        "$3$": "Conserva solo las constantes al elevar al cuadrado la relación cúbica."
+      },
+      "solucion": "La suma de productos por pares es $(0^2-6)/2=-3$. Por ello x,y,z son raíces de $t^3-3t-1=0$, y cada una cumple $t^3=3t+1$. Al cuadrar y sumar se obtiene $\\sum t^6=9\\sum t^2+6\\sum t+3=54+0+3=57$. El cúbico tiene tres raíces reales distintas, pues sus extremos en $-1$ y $1$ tienen signos opuestos y cambia de signo también en los extremos infinitos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "¿Para cuántos enteros $a$ con $-5\\le a\\le5$ la ecuación $x^2-(a+2)x+2a=0$ tiene exactamente una raíz real distinta dentro del intervalo abierto $(0,3)$?",
+      "options": [
+        "$8$",
+        "$11$",
+        "$10$",
+        "$9$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 1450,
+      "distractores": {
+        "$9$": "Descarta a igual a 2 porque confunde una raíz doble con dos raíces distintas.",
+        "$8$": "Excluye a igual a 0 y a igual a 3 aunque la otra raíz 2 sigue dentro del intervalo.",
+        "$11$": "Incluye a igual a 1, donde hay dos raíces distintas dentro del intervalo."
+      },
+      "solucion": "La ecuación factoriza como $(x-a)(x-2)=0$. La raíz 2 siempre está en el intervalo. Solo falla la condición cuando a aporta otra raíz distinta dentro de $(0,3)$; entre los enteros permitidos eso ocurre únicamente para $a=1$. Para $a=2$ hay una sola raíz distinta. De los once enteros se excluye uno: quedan diez.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "¿Cuánto suman las soluciones reales distintas de $|x^2-5x+4|=2x-2$?",
+      "options": [
+        "$10$",
+        "$3$",
+        "$7$",
+        "$9$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1450,
+      "distractores": {
+        "$10$": "Cuenta dos veces la raíz 1, que aparece en ambas ramas del valor absoluto.",
+        "$3$": "Entrega la cantidad de raíces distintas en vez de sumarlas.",
+        "$7$": "Resuelve solo la rama con signo positivo y conserva las raíces 1 y 6."
+      },
+      "solucion": "El miembro derecho debe ser no negativo, así que $x\\ge1$. La rama $x^2-5x+4=2x-2$ da $x=1,6$, y la rama $x^2-5x+4=-2x+2$ da $x=1,2$. Los tres valores distintos $1,2,6$ verifican la ecuación y suman 9; no se duplica el 1.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Los números reales $x,y,z$ cumplen $x+y+z=6$, $x^2+y^2+z^2=14$ y $x^3+y^3+z^3=36$. ¿Cuánto vale $xyz$?",
+      "options": [
+        "$6$",
+        "$18$",
+        "$11$",
+        "$36$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1550,
+      "distractores": {
+        "$18$": "Despeja tres xyz en la identidad cúbica pero olvida dividir entre tres.",
+        "$11$": "Entrega la suma de productos por pares y no el producto triple.",
+        "$36$": "Usa directamente la suma de cubos dada como si fuera el producto."
+      },
+      "solucion": "La suma de productos por pares es $(6^2-14)/2=11$. La identidad de cubos da $36=6^3-3\\cdot6\\cdot11+3xyz=18+3xyz$, de donde $xyz=6$. Los valores 1,2,3 realizan el sistema, así que el resultado corresponde a datos consistentes.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Para números reales positivos $x,y,z$ con $x+y+z=3$, ¿cuál es el menor valor de $x/(y+z)+y/(z+x)+z/(x+y)$?",
+      "options": [
+        "$3$",
+        "$\\frac{3}{2}$",
+        "$\\frac{1}{2}$",
+        "$1$"
+      ],
+      "correct_option": "$\\frac{3}{2}$",
+      "difficulty": 1500,
+      "distractores": {
+        "$\\frac{1}{2}$": "Divide la suma de numeradores entre la suma de denominadores como si fuera igual a la suma de cocientes.",
+        "$1$": "Omite uno de los tres términos al evaluar la igualdad con las variables iguales.",
+        "$3$": "Suma los numeradores e ignora los denominadores."
+      },
+      "solucion": "La expresión es $3(1/(3-x)+1/(3-y)+1/(3-z))-3$. Los tres denominadores positivos suman 6, por lo que la suma de sus recíprocos es al menos $9/6=3/2$ por Cauchy. Se obtiene una cota $3(3/2)-3=3/2$. La igualdad se alcanza con $x=y=z=1$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "¿Cuál es el menor valor de $(x+1/x)^2-4(x-1/x)$ para $x>0$?",
+      "options": [
+        "$-4$",
+        "$\\frac{1}{4}$",
+        "$0$",
+        "$4$"
+      ],
+      "correct_option": "$0$",
+      "difficulty": 1500,
+      "distractores": {
+        "$4$": "Usa x igual a 1 porque minimiza el primer término, sin considerar el segundo.",
+        "$-4$": "Completa el cuadrado de u al cuadrado menos cuatro u pero no repone la constante 4.",
+        "$\\frac{1}{4}$": "Prueba solo valores enteros de x y usa el valor obtenido en x igual a 2."
+      },
+      "solucion": "Con $u=x-1/x$, se tiene $(x+1/x)^2=u^2+4$. La expresión completa es $u^2-4u+4=(u-2)^2\\ge0$. La igualdad requiere $x-1/x=2$, cuya solución positiva es $x=1+\\sqrt2$. Por tanto el mínimo 0 sí se alcanza.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Si $x,y$ son reales y $x^2+y^2=4$, ¿cuál es el mayor valor de $(x+y)(x-y)$?",
+      "options": [
+        "$8$",
+        "$2$",
+        "$0$",
+        "$4$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1100,
+      "distractores": {
+        "$8$": "Maximiza por separado las dos sumas y multiplica cotas que no se alcanzan a la vez.",
+        "$2$": "Entrega el máximo de x en vez del de la expresión.",
+        "$0$": "Impone x igual a y aunque eso anula uno de los factores."
+      },
+      "solucion": "El producto es $x^2-y^2=4-2y^2\\le4$. La igualdad se consigue con $y=0$ y $x=2$ o $x=-2$, que cumplen la restricción. No se deben maximizar los dos factores por separado.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Los números reales $x,y,z$ cumplen $x^2+y^2+z^2=1$. ¿Cuál es la diferencia entre el máximo y el mínimo posibles de $xy+yz+zx$?",
+      "options": [
+        "$\\frac{3}{2}$",
+        "$1$",
+        "$\\frac{1}{2}$",
+        "$2$"
+      ],
+      "correct_option": "$\\frac{3}{2}$",
+      "difficulty": 1450,
+      "distractores": {
+        "$1$": "Entrega solo el máximo e ignora el mínimo negativo.",
+        "$\\frac{1}{2}$": "Entrega solo la magnitud del mínimo.",
+        "$2$": "Supone una cota inferior de menos uno sin usar la restricción completa."
+      },
+      "solucion": "Si $S=xy+yz+zx$, entonces $S=((x+y+z)^2-1)/2\\ge-1/2$, con igualdad por ejemplo en $(1/\\sqrt2,-1/\\sqrt2,0)$. Cauchy da $(x+y+z)^2\\le3$, así que $S\\le1$, alcanzado con las tres variables iguales a $1/\\sqrt3$. La diferencia es $1-(-1/2)=3/2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Para números reales positivos $a,b$ con $ab=4$, ¿cuál es el menor valor de $1/(a+1)+1/(b+1)$?",
+      "options": [
+        "$\\frac{1}{2}$",
+        "$\\frac{2}{3}$",
+        "$\\frac{1}{3}$",
+        "$1$"
+      ],
+      "correct_option": "$\\frac{2}{3}$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\frac{1}{3}$": "Omite uno de los términos al evaluar en a igual a b igual a 2.",
+        "$1$": "Da el límite superior al separar mucho a y b en vez del mínimo.",
+        "$\\frac{1}{2}$": "Usa a igual a b igual a 1 aunque ese producto no es 4."
+      },
+      "solucion": "Con $S=a+b\\ge4$, la suma es $(S+2)/(S+5)$. Restar $2/3$ da $(S-4)/(3(S+5))\\ge0$. La igualdad se alcanza cuando $a=b=2$, por lo que el mínimo es $2/3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Una función sobre los racionales positivos cumple $f(xy)=f(x)+f(y)$ para todos los racionales positivos x,y, con $f(2)=1$ y $f(3)=2$. ¿Cuánto vale $f(72)$?",
+      "options": [
+        "$4$",
+        "$12$",
+        "$7$",
+        "$8$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1350,
+      "distractores": {
+        "$8$": "Intercambia los exponentes de 2 y de 3 en la factorización de 72.",
+        "$4$": "Conserva solo el aporte de las potencias de 3 y omite las de 2.",
+        "$12$": "Multiplica los aportes de las dos potencias en lugar de sumarlos."
+      },
+      "solucion": "La factorización es $72=2^3\\cdot3^2$. La regla funcional aplicada repetidamente da $f(72)=3f(2)+2f(3)=3+4=7$. Las condiciones son consistentes: se puede definir f de un racional como el exponente de 2 más dos veces el de 3 en su factorización, ignorando los demás primos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Una función real satisface $f(x)+f(x+1)=2x+1$ para todo real $x$ y $f(0)=3$. ¿Cuánto vale $f(100)$?",
+      "options": [
+        "$100$",
+        "$97$",
+        "$203$",
+        "$103$"
+      ],
+      "correct_option": "$103$",
+      "difficulty": 1450,
+      "distractores": {
+        "$100$": "Omite el desplazamiento inicial y supone f de x igual a x.",
+        "$97$": "Usa el signo alternante del caso impar aunque 100 es par.",
+        "$203$": "Aplica el incremento 2 cien veces en lugar de una vez por cada avance de dos posiciones."
+      },
+      "solucion": "Escribir la regla para x y para $x+1$ y restar da $f(x+2)-f(x)=2$. Desde 0 hasta 100 hay cincuenta avances de dos unidades, así que $f(100)=f(0)+50\\cdot2=103$. La función $f(x)=x+3\\cos(\\pi x)$ verifica ambas condiciones y muestra que son consistentes.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Sean $f(x)=(x^2-1)/(x-1)$, definida para $x\\ne1$, y $g(x)=x+1$, definida para todo real. ¿En qué conjunto ambas composiciones $f(g(x))$ y $g(f(x))$ están definidas y tienen el mismo valor?",
+      "options": [
+        "$\\mathbb R\\setminus\\{0,1\\}$",
+        "$\\mathbb R$",
+        "$\\mathbb R\\setminus\\{1\\}$",
+        "$\\mathbb R\\setminus\\{0\\}$"
+      ],
+      "correct_option": "$\\mathbb R\\setminus\\{0,1\\}$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\mathbb R$": "Simplifica f a x más 1 y olvida todas las restricciones del dominio original.",
+        "$\\mathbb R\\setminus\\{1\\}$": "Conserva el dominio de f pero no revisa que g de x también debe evitar 1.",
+        "$\\mathbb R\\setminus\\{0\\}$": "Revisa la composición exterior f pero olvida que f de x exige x distinto de 1."
+      },
+      "solucion": "En su dominio, $f(x)=x+1$. La composición $f(g(x))$ exige $g(x)\\ne1$, es decir $x\\ne0$. La composición $g(f(x))$ exige $x\\ne1$. En la intersección de esos dominios, ambas valen $x+2$. El conjunto pedido es todos los reales salvo 0 y 1.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "¿Para cuántos enteros $k$ de $-5$ a $5$ la recta horizontal $y=k$ corta a la curva $y=x^3-3x$ en exactamente tres puntos reales distintos?",
+      "options": [
+        "$2$",
+        "$3$",
+        "$5$",
+        "$11$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1500,
+      "distractores": {
+        "$5$": "Incluye k igual a menos 2 y a 2 aunque allí dos raíces coinciden.",
+        "$11$": "Supone que toda cúbica tiene tres raíces reales distintas para cualquier nivel.",
+        "$2$": "Cuenta los dos valores críticos y no los niveles enteros entre ellos."
+      },
+      "solucion": "La derivada de $x^3-3x$ es $3(x^2-1)$. La función tiene máximo local 2 en $x=-1$ y mínimo local $-2$ en $x=1$, y es estrictamente monótona en los tres intervalos que separan esos puntos. Hay tres intersecciones distintas exactamente cuando $-2<k<2$. Los enteros son $-1,0,1$, tres niveles.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Una función continua $f:\\mathbb R\\to\\mathbb R$ satisface $f(x)^2=x^2$ para todo real y $f(1)=f(-1)=1$. ¿Cuál es necesariamente $f(x)$?",
+      "options": [
+        "$-x$",
+        "$x^2$",
+        "$|x|$",
+        "$x$"
+      ],
+      "correct_option": "$|x|$",
+      "difficulty": 1500,
+      "distractores": {
+        "$x$": "Elige la raíz positiva algebraica x sin revisar el dato en menos uno.",
+        "$-x$": "Elige menos x para todos los valores y contradice el dato en uno.",
+        "$x^2$": "Confunde la función con su cuadrado y no comprueba la identidad para otros valores."
+      },
+      "solucion": "Para x distinto de cero, f no se anula. Por continuidad no puede cambiar de signo en ninguno de los intervalos $(-\\infty,0)$ y $(0,\\infty)$ sin pasar por cero. Los datos en 1 y en menos 1 fijan signo positivo en ambos intervalos, así que $f(x)=|x|$ allí. En cero, la identidad exige $f(0)=0$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Una sucesión cumple $a_0=0$, $a_1=1$ y $a_{n+2}=3a_{n+1}-2a_n$ para $n\\ge0$. ¿Cuánto vale $a_{10}$?",
+      "options": [
+        "$1024$",
+        "$511$",
+        "$10$",
+        "$1023$"
+      ],
+      "correct_option": "$1023$",
+      "difficulty": 1450,
+      "distractores": {
+        "$1024$": "Identifica las potencias de dos pero omite restar una unidad.",
+        "$511$": "Se detiene en el término de índice 9 y no calcula el pedido.",
+        "$10$": "Supone diferencia constante porque los dos primeros términos difieren en uno."
+      },
+      "solucion": "Si $d_n=a_{n+1}-a_n$, la recurrencia da $d_{n+1}=2d_n$ y $d_0=1$. Por tanto $a_{10}=a_0+\\sum_{j=0}^9d_j=1+2+\\cdots+2^9=2^{10}-1=1023$. La transformación convierte una recurrencia de segundo orden en una geométrica.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "¿Cuánto vale $\\displaystyle\\sum_{n=1}^{20}\\dfrac1{n^2+n}$?",
+      "options": [
+        "$\\frac{20}{21}$",
+        "$1$",
+        "$\\frac{1}{21}$",
+        "$20$"
+      ],
+      "correct_option": "$\\frac{20}{21}$",
+      "difficulty": 1250,
+      "distractores": {
+        "$1$": "Cancela todos los extremos y pierde el último término negativo.",
+        "$\\frac{1}{21}$": "Entrega solo el extremo final que debe restarse de 1.",
+        "$20$": "Trata cada fracción como si valiera una unidad."
+      },
+      "solucion": "Cada término se escribe $1/(n(n+1))=1/n-1/(n+1)$. Al sumar, todos los términos interiores se cancelan: queda $1-1/21=20/21$. Los extremos no desaparecen al telescopar.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Una sucesión tiene $a_1=3$ y $a_{n+1}=(2a_n+1)/(a_n+2)$. ¿Cuánto vale $(a_5-1)/(a_5+1)$?",
+      "options": [
+        "$\\frac{1}{2}$",
+        "$\\frac{1}{162}$",
+        "$\\frac{1}{81}$",
+        "$\\frac{1}{486}$"
+      ],
+      "correct_option": "$\\frac{1}{162}$",
+      "difficulty": 1600,
+      "distractores": {
+        "$\\frac{1}{81}$": "Aplica la razón geométrica pero toma el valor inicial transformado igual a 1 en lugar de un medio.",
+        "$\\frac{1}{486}$": "Hace cinco pasos de recurrencia cuando de a uno a a cinco hay cuatro.",
+        "$\\frac{1}{2}$": "Conserva el valor inicial transformado sin aplicar la recurrencia."
+      },
+      "solucion": "Ponemos $b_n=(a_n-1)/(a_n+1)$. Sustituir la fórmula da $b_{n+1}=(a_n-1)/(3(a_n+1))=b_n/3$. Como $b_1=1/2$, resulta $b_5=(1/2)3^{-4}=1/162$. Los términos a son positivos, por lo que los denominadores usados no se anulan.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "¿Cuánto vale $\\lfloor\\sqrt1\\rfloor+\\lfloor\\sqrt2\\rfloor+\\cdots+\\lfloor\\sqrt{100}\\rfloor$? El símbolo $\\lfloor t\\rfloor$ indica el mayor entero menor o igual que t.",
+      "options": [
+        "$1000$",
+        "$615$",
+        "$625$",
+        "$580$"
+      ],
+      "correct_option": "$625$",
+      "difficulty": 1450,
+      "distractores": {
+        "$580$": "Da a cada bloque entre cuadrados consecutivos longitud dos k en lugar de dos k más uno.",
+        "$1000$": "Sustituye todos los sumandos por el valor máximo 10.",
+        "$615$": "Suma solo hasta 99 y omite el término de n igual a 100."
+      },
+      "solucion": "Para $k=1,\\ldots,9$, el valor k aparece desde $n=k^2$ hasta $n=(k+1)^2-1$, es decir $2k+1$ veces. El valor 10 aparece solo en 100. La suma es $\\sum_{k=1}^9k(2k+1)+10=2\\cdot285+45+10=625$. Se suman bloques completos sin calcular cien raíces por separado.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Se define $a_0=1$ y $a_{n+1}=a_0+a_1+\\cdots+a_n$ para $n\\ge0$. ¿Cuánto vale $a_{10}$?",
+      "options": [
+        "$1024$",
+        "$10$",
+        "$256$",
+        "$512$"
+      ],
+      "correct_option": "$512$",
+      "difficulty": 1450,
+      "distractores": {
+        "$1024$": "Duplica desde a cero y no advierte que a uno también vale 1.",
+        "$10$": "Supone que cada suma agrega solo una unidad al término anterior.",
+        "$256$": "Se detiene en a nueve y pierde la última duplicación."
+      },
+      "solucion": "Primero $a_1=a_0=1$. Para $n\\ge1$, las definiciones dan $a_{n+1}=a_n+(a_0+\\cdots+a_{n-1})=2a_n$. Por ello $a_n=2^{n-1}$ para $n\\ge1$, y $a_{10}=2^9=512$. El primer paso es especial y no se debe duplicar el 1 inicial.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "Sea $\\omega$ un número complejo con $\\omega^3=1$ y $\\omega\\ne1$. ¿Cuánto vale $(1+\\omega)^{2025}+(1+\\omega^2)^{2025}$?",
+      "options": [
+        "$-2$",
+        "$2$",
+        "$0$",
+        "$-1$"
+      ],
+      "correct_option": "$-2$",
+      "difficulty": 1550,
+      "distractores": {
+        "$2$": "Usa las potencias cúbicas de omega pero olvida que los dos signos negativos tienen exponente impar.",
+        "$0$": "Supone que omega más omega al cuadrado es cero en vez de menos uno.",
+        "$-1$": "Calcula solo uno de los dos sumandos iguales."
+      },
+      "solucion": "Como $\\omega\\ne1$, de $\\omega^3-1=0$ se obtiene $1+\\omega+\\omega^2=0$. Así $1+\\omega=-\\omega^2$ y $1+\\omega^2=-\\omega$. Puesto que 2025 es impar y múltiplo de 3, cada potencia pedida vale $-1$. La suma es $-2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "Un polinomio mónico P de grado tres cumple $P(0)=1$, $P(1)=2$ y $P(2)=3$. ¿Cuánto vale $P(3)$?",
+      "options": [
+        "$7$",
+        "$10$",
+        "$6$",
+        "$4$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 1550,
+      "distractores": {
+        "$6$": "Calcula P menos x menos 1 en el punto pedido pero no repone los términos retirados.",
+        "$4$": "Supone que P es la recta x más 1 por pasar por los tres datos, ignorando el grado tres.",
+        "$7$": "Repone la constante 1 pero omite el término x al reconstruir P."
+      },
+      "solucion": "El polinomio $Q(x)=P(x)-x-1$ es mónico de grado tres y se anula en 0,1,2. Por tanto $Q(x)=x(x-1)(x-2)$. En $x=3$, vale 6, así que $P(3)=6+3+1=10$. Restar la tendencia lineal revela las tres raíces necesarias.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "Tres números reales distintos $a,b,c$ suman $7$. ¿Cuánto vale $(a^2-b^2)/(a-b)+(b^2-c^2)/(b-c)+(c^2-a^2)/(c-a)$?",
+      "options": [
+        "$0$",
+        "$21$",
+        "$14$",
+        "$7$"
+      ],
+      "correct_option": "$14$",
+      "difficulty": 1100,
+      "distractores": {
+        "$7$": "Cuenta cada variable una sola vez después de factorizar.",
+        "$0$": "Cancela cíclicamente numeradores aunque tienen denominadores distintos.",
+        "$21$": "Cuenta cada variable tres veces en vez de dos."
+      },
+      "solucion": "Las diferencias no son cero porque los números son distintos. Factorizar cada diferencia de cuadrados convierte los cocientes en $a+b$, $b+c$ y $c+a$. La suma es $2(a+b+c)=14$. No se deben sumar numeradores antes de reconocer sus factores.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "¿Cuál es el menor valor, para $x$ real, de $(x-1)(x-2)(x-3)(x-4)+1$?",
+      "options": [
+        "$1$",
+        "$-1$",
+        "$5$",
+        "$0$"
+      ],
+      "correct_option": "$0$",
+      "difficulty": 1450,
+      "distractores": {
+        "$1$": "Supone que el producto de cuatro factores siempre es no negativo.",
+        "$-1$": "Factoriza el producto pero olvida sumar la unidad final.",
+        "$5$": "Usa el término constante de la cuadrática intermedia en lugar de minimizar su cuadrado."
+      },
+      "solucion": "Agrupamos $(x-1)(x-4)=x^2-5x+4$ y $(x-2)(x-3)=x^2-5x+6$. Si $u=x^2-5x+5$, la expresión es $(u-1)(u+1)+1=u^2\\ge0$. Se puede hacer $u=0$, pues la ecuación $x^2-5x+5=0$ tiene discriminante 5 positivo. Por tanto el mínimo es 0.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "Los reales no nulos $x,y,z$ cumplen $x+y+z=0$ y $x/y+y/z+z/x=2$. ¿Cuánto vale $y/x+z/y+x/z$?",
+      "options": [
+        "$-5$",
+        "$5$",
+        "$-3$",
+        "$1$"
+      ],
+      "correct_option": "$-5$",
+      "difficulty": 1450,
+      "distractores": {
+        "$5$": "Cambia el signo de la relación obtenida al expandir el producto de sumas.",
+        "$-3$": "Entrega la suma de las dos expresiones cíclicas y no retira el valor 2 ya dado.",
+        "$1$": "Usa suma igual a 3 en lugar de menos 3 y luego resta 2."
+      },
+      "solucion": "Como las variables no son cero, se puede multiplicar $(x+y+z)(1/x+1/y+1/z)=0$. Al expandir aparecen los tres términos diagonales 1 y las dos sumas cíclicas. Por eso ambas sumas juntas valen $-3$. Si la primera vale 2, la segunda es $-3-2=-5$. Las condiciones son consistentes: tomando y igual a 1, z igual a menos x menos 1, la primera suma recorre todos los reales al variar x positivo.",
+      "fuente": "propia"
+    }
+  ]
+}
