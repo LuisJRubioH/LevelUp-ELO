@@ -41,7 +41,8 @@ carries its named error.
 ## Measured
 
 `olimpiada_10`: 284 → 309 («Teoría de números»: 25, every subtopic 3–5). `olimpiada_11`
-unchanged.
+unchanged. Second batch (planner, at the owner's request): «Conteo y probabilidad» 25, five per
+subtopic, ten at 1400 or more; `olimpiada_10`: 309 → 334.
 
 ## Risks and rollout
 
