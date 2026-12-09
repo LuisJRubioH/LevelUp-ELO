@@ -5189,6 +5189,216 @@
         "correct_option": "$4$"
     },
     {
+        "id": "OLI10-PR-7261c3aca3",
+        "content": "En una isla, los caballeros siempre dicen la verdad y los mentirosos siempre mienten. A dice: «B es mentiroso». B dice: «A y yo somos del mismo tipo». ¿Qué son A y B?",
+        "difficulty": 1200,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "proposiciones y verdad",
+        "options": [
+            "A es caballero y B es mentiroso",
+            "A es mentiroso y B es caballero",
+            "A es caballero y B es caballero",
+            "A es mentiroso y B es mentiroso"
+        ],
+        "correct_option": "A es caballero y B es mentiroso"
+    },
+    {
+        "id": "OLI10-PR-1becf3e8c4",
+        "content": "¿Cuál es la negación de la afirmación «Todos los estudiantes del grupo aprobaron algún examen»?",
+        "difficulty": 1350,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "proposiciones y verdad",
+        "options": [
+            "Ningún estudiante del grupo aprobó algún examen",
+            "Algún estudiante del grupo no aprobó ningún examen",
+            "Todos los estudiantes del grupo reprobaron algún examen",
+            "Algún estudiante del grupo reprobó algún examen"
+        ],
+        "correct_option": "Algún estudiante del grupo no aprobó ningún examen"
+    },
+    {
+        "id": "OLI10-PR-5441053920",
+        "content": "Una hoja tiene cinco afirmaciones numeradas. La afirmación $k$ dice: «Exactamente $k$ afirmaciones de esta hoja son falsas», para $k=1,2,3,4,5$. ¿Cuántas de las cinco afirmaciones son verdaderas?",
+        "difficulty": 1450,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "proposiciones y verdad",
+        "options": [
+            "$0$",
+            "$4$",
+            "$1$",
+            "$5$"
+        ],
+        "correct_option": "$1$"
+    },
+    {
+        "id": "OLI10-PR-068b69cfae",
+        "content": "Cada tarjeta tiene una letra en una cara y un número en la otra. Sobre la mesa se ven cuatro caras: A, K, 4 y 7. Hay que comprobar la regla «si una tarjeta tiene una vocal, en la otra cara tiene un número par». ¿Qué tarjetas hay que voltear, y solo esas?",
+        "difficulty": 1300,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "proposiciones y verdad",
+        "options": [
+            "A y 4",
+            "Solo A",
+            "A, 4 y 7",
+            "A y 7"
+        ],
+        "correct_option": "A y 7"
+    },
+    {
+        "id": "OLI10-PR-422c3ee782",
+        "content": "En la pizarra están los números $1,2,3,\\ldots,10$. En cada paso se borran dos de ellos, $a$ y $b$, y se escribe $|a-b|$. Se repite hasta que queda un solo número. ¿Cuál de estos puede ser el número final?",
+        "difficulty": 1400,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "invariantes",
+        "options": [
+            "$1$",
+            "$0$",
+            "$2$",
+            "$10$"
+        ],
+        "correct_option": "$1$"
+    },
+    {
+        "id": "OLI10-PR-b2695fb5f5",
+        "content": "A un tablero de ajedrez de $8\\times8$ se le quitan dos casillas de esquinas opuestas. ¿Cuántas fichas de dominó de $2\\times1$, como máximo, se pueden colocar sobre las $62$ casillas que quedan, sin superponerse ni salirse?",
+        "difficulty": 1600,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "invariantes",
+        "options": [
+            "$31$",
+            "$30$",
+            "$32$",
+            "$29$"
+        ],
+        "correct_option": "$30$"
+    },
+    {
+        "id": "OLI10-PR-4b8dcd2edf",
+        "content": "Una rana empieza en el $0$ de la recta numérica y da saltos de $1$ o de $3$ unidades, hacia la derecha o hacia la izquierda. ¿En cuál de estas posiciones puede estar después de exactamente $25$ saltos?",
+        "difficulty": 1250,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "invariantes",
+        "options": [
+            "$10$",
+            "$0$",
+            "$7$",
+            "$77$"
+        ],
+        "correct_option": "$7$"
+    },
+    {
+        "id": "OLI10-PR-cf6dc17d57",
+        "content": "Sobre una mesa hay $7$ vasos boca arriba. En cada movimiento se voltean exactamente $4$ vasos, cualesquiera. ¿Cuál es el menor número de movimientos para dejar los $7$ boca abajo?",
+        "difficulty": 1450,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "invariantes",
+        "options": [
+            "$2$",
+            "$4$",
+            "$7$",
+            "Es imposible"
+        ],
+        "correct_option": "Es imposible"
+    },
+    {
+        "id": "OLI10-PR-acb4302ba5",
+        "content": "Delante de cada uno de los números $1,2,3,\\ldots,10$ se escribe un signo $+$ o $-$, y se calcula la suma. ¿Cuál es el menor valor no negativo que puede tener esa suma?",
+        "difficulty": 1300,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "casos y paridad",
+        "options": [
+            "$1$",
+            "$0$",
+            "$2$",
+            "$55$"
+        ],
+        "correct_option": "$1$"
+    },
+    {
+        "id": "OLI10-PR-834bc0c35d",
+        "content": "¿Cuántos números de dos cifras son iguales al doble del producto de sus cifras?",
+        "difficulty": 1350,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "casos y paridad",
+        "options": [
+            "$0$",
+            "$1$",
+            "$2$",
+            "$3$"
+        ],
+        "correct_option": "$1$"
+    },
+    {
+        "id": "OLI10-PR-5c4f2ed653",
+        "content": "En una reunión, algunas parejas de personas se dan la mano (cada pareja a lo sumo una vez). ¿Cuál de estas afirmaciones es cierta siempre, sea cual sea la reunión?",
+        "difficulty": 1450,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "casos y paridad",
+        "options": [
+            "El número total de apretones es par",
+            "Todas las personas dieron la misma cantidad de apretones",
+            "El número de personas que dieron una cantidad impar de apretones es par",
+            "El número de personas que dieron una cantidad par de apretones es par"
+        ],
+        "correct_option": "El número de personas que dieron una cantidad impar de apretones es par"
+    },
+    {
+        "id": "OLI10-PR-e626425772",
+        "content": "Ana, Beto, Carla y Dani hacen una fila. Ana no está ni de primera ni de última; Beto está justo detrás de Carla; y Dani está en algún lugar delante de Ana. ¿Quién está de último?",
+        "difficulty": 1150,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "orden y posición",
+        "options": [
+            "Ana",
+            "Carla",
+            "Dani",
+            "Beto"
+        ],
+        "correct_option": "Beto"
+    },
+    {
+        "id": "OLI10-PR-dd4ca9352f",
+        "content": "En una carrera de cinco corredores no hubo empates. Pablo llegó antes que Quique, Rosa llegó justo después de Pablo, Sara llegó de tercera y Tomás no llegó de último. ¿Quién llegó de último?",
+        "difficulty": 1250,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "orden y posición",
+        "options": [
+            "Quique",
+            "Rosa",
+            "Tomás",
+            "Pablo"
+        ],
+        "correct_option": "Quique"
+    },
+    {
+        "id": "OLI10-PR-386e453719",
+        "content": "En un año que no es bisiesto, el $1$ de enero es lunes. ¿Qué día de la semana es el $31$ de diciembre de ese año?",
+        "difficulty": 1100,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "orden y posición",
+        "options": [
+            "Martes",
+            "Lunes",
+            "Domingo",
+            "Miércoles"
+        ],
+        "correct_option": "Lunes"
+    },
+    {
+        "id": "OLI10-PR-291eceda62",
+        "content": "En una fila de $20$ personas, Juan es el séptimo contando desde adelante y María es la quinta contando desde atrás. ¿Cuántas personas hay entre Juan y María?",
+        "difficulty": 1050,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "orden y posición",
+        "options": [
+            "$9$",
+            "$7$",
+            "$8$",
+            "$12$"
+        ],
+        "correct_option": "$8$"
+    },
+    {
         "id": "OLI10-PR-a5d26d73d3",
         "content": "¿Cuál es el menor entero positivo $n$ tal que $n-1$ es divisible por $2$, $n-2$ por $3$, $n-3$ por $4$, $n-4$ por $5$ y $n-5$ por $6$?",
         "difficulty": 1100,

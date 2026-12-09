@@ -1,0 +1,319 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "En una isla, los caballeros siempre dicen la verdad y los mentirosos siempre mienten. A dice: «B es mentiroso». B dice: «A y yo somos del mismo tipo». ¿Qué son A y B?",
+      "options": [
+        "A es caballero y B es mentiroso",
+        "A es mentiroso y B es caballero",
+        "A es caballero y B es caballero",
+        "A es mentiroso y B es mentiroso"
+      ],
+      "correct_option": "A es caballero y B es mentiroso",
+      "difficulty": 1200,
+      "distractores": {
+        "A es mentiroso y B es caballero": "Cree a B sin comprobar lo que afirma",
+        "A es caballero y B es caballero": "Supone que los dos dicen la verdad",
+        "A es mentiroso y B es mentiroso": "Toma la afirmación de B como verdadera"
+      },
+      "solucion": "Se prueban los cuatro casos. Si B fuera caballero, A y B serían del mismo tipo, y A, caballero, no podría decir que B miente. Luego B es mentiroso, y su frase es falsa: A y B son de tipos distintos, así que A es caballero. En efecto, A dice la verdad: B es mentiroso.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "¿Cuál es la negación de la afirmación «Todos los estudiantes del grupo aprobaron algún examen»?",
+      "options": [
+        "Ningún estudiante del grupo aprobó algún examen",
+        "Algún estudiante del grupo no aprobó ningún examen",
+        "Todos los estudiantes del grupo reprobaron algún examen",
+        "Algún estudiante del grupo reprobó algún examen"
+      ],
+      "correct_option": "Algún estudiante del grupo no aprobó ningún examen",
+      "difficulty": 1350,
+      "distractores": {
+        "Ningún estudiante del grupo aprobó algún examen": "Cambia «todos» por «ninguno» al negar",
+        "Todos los estudiantes del grupo reprobaron algún examen": "Niega el verbo y deja los cuantificadores",
+        "Algún estudiante del grupo reprobó algún examen": "Niega el «todos» pero no el «algún»"
+      },
+      "solucion": "Negar «todos cumplen algo» es decir que alguno no lo cumple. Lo que cada estudiante cumple es «aprobó algún examen», y su negación es «no aprobó ningún examen». Por eso la negación es: algún estudiante no aprobó ningún examen.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "Una hoja tiene cinco afirmaciones numeradas. La afirmación $k$ dice: «Exactamente $k$ afirmaciones de esta hoja son falsas», para $k=1,2,3,4,5$. ¿Cuántas de las cinco afirmaciones son verdaderas?",
+      "options": [
+        "$0$",
+        "$4$",
+        "$1$",
+        "$5$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1450,
+      "distractores": {
+        "$0$": "Supone que todas deben ser falsas",
+        "$4$": "Da el número de afirmaciones falsas",
+        "$5$": "Supone que todas pueden ser verdaderas a la vez"
+      },
+      "solucion": "Dos afirmaciones distintas dan números distintos de falsas, así que a lo sumo una es verdadera. Si ninguna lo fuera, habría $5$ falsas y la quinta sería verdadera: contradicción. Entonces hay exactamente una verdadera y $4$ falsas, y la verdadera es la cuarta. La respuesta es $1$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "Cada tarjeta tiene una letra en una cara y un número en la otra. Sobre la mesa se ven cuatro caras: A, K, 4 y 7. Hay que comprobar la regla «si una tarjeta tiene una vocal, en la otra cara tiene un número par». ¿Qué tarjetas hay que voltear, y solo esas?",
+      "options": [
+        "A y 4",
+        "Solo A",
+        "A, 4 y 7",
+        "A y 7"
+      ],
+      "correct_option": "A y 7",
+      "difficulty": 1300,
+      "distractores": {
+        "A y 4": "Busca tarjetas que confirmen la regla en vez de refutarla",
+        "Solo A": "Olvida que un impar puede ocultar una vocal",
+        "A, 4 y 7": "Voltea también una tarjeta que no puede romper la regla"
+      },
+      "solucion": "La regla solo se rompe con una vocal y un impar en la misma tarjeta. La A puede tener un impar detrás, y el 7 puede tener una vocal: hay que voltearlas. La K no tiene vocal, y detrás del 4 cualquier letra cumple la regla: no hace falta voltearlas.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "En la pizarra están los números $1,2,3,\\ldots,10$. En cada paso se borran dos de ellos, $a$ y $b$, y se escribe $|a-b|$. Se repite hasta que queda un solo número. ¿Cuál de estos puede ser el número final?",
+      "options": [
+        "$1$",
+        "$0$",
+        "$2$",
+        "$10$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1400,
+      "distractores": {
+        "$0$": "Cree que siempre se pueden anular todos los números",
+        "$2$": "No revisa la paridad de la suma",
+        "$10$": "Supone que el número mayor sobrevive"
+      },
+      "solucion": "$|a-b|$ tiene la misma paridad que $a+b$, así que la paridad de la suma de la pizarra nunca cambia. Al principio la suma es $55$, impar: el número final es impar. De las opciones solo sirve el $1$, y se alcanza, por ejemplo emparejando $(2,1),(4,3),\\ldots,(10,9)$ para dejar cinco unos y luego restándolos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "A un tablero de ajedrez de $8\\times8$ se le quitan dos casillas de esquinas opuestas. ¿Cuántas fichas de dominó de $2\\times1$, como máximo, se pueden colocar sobre las $62$ casillas que quedan, sin superponerse ni salirse?",
+      "options": [
+        "$31$",
+        "$30$",
+        "$32$",
+        "$29$"
+      ],
+      "correct_option": "$30$",
+      "difficulty": 1600,
+      "distractores": {
+        "$31$": "Divide las casillas entre dos sin mirar los colores",
+        "$32$": "Cuenta los dominós del tablero completo",
+        "$29$": "Descuenta un dominó por cada esquina quitada"
+      },
+      "solucion": "Cada dominó cubre una casilla blanca y una negra. Las dos esquinas opuestas son del mismo color, así que quedan $30$ casillas de ese color y $32$ del otro: caben a lo sumo $30$ dominós. Y $30$ sí caben, por ejemplo llenando fila por fila y dejando sin cubrir dos casillas del color más numeroso.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "Una rana empieza en el $0$ de la recta numérica y da saltos de $1$ o de $3$ unidades, hacia la derecha o hacia la izquierda. ¿En cuál de estas posiciones puede estar después de exactamente $25$ saltos?",
+      "options": [
+        "$10$",
+        "$0$",
+        "$7$",
+        "$77$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1250,
+      "distractores": {
+        "$10$": "No tiene en cuenta la paridad de los saltos",
+        "$0$": "Supone que puede volver siempre al punto de partida",
+        "$77$": "Olvida que el salto más largo es de tres unidades"
+      },
+      "solucion": "Cada salto es impar, así que cambia la paridad de la posición. Tras $25$ saltos la posición es impar, y además está a lo sumo a $25\\cdot3=75$ del $0$. Eso descarta $10$, $0$ y $77$. El $7$ se alcanza: por ejemplo $16$ saltos de $+1$ y $9$ de $-1$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "Sobre una mesa hay $7$ vasos boca arriba. En cada movimiento se voltean exactamente $4$ vasos, cualesquiera. ¿Cuál es el menor número de movimientos para dejar los $7$ boca abajo?",
+      "options": [
+        "$2$",
+        "$4$",
+        "$7$",
+        "Es imposible"
+      ],
+      "correct_option": "Es imposible",
+      "difficulty": 1450,
+      "distractores": {
+        "$2$": "Cuenta los vasos que se voltean sin revisar las repeticiones",
+        "$4$": "Voltea cada vaso una vez en algún movimiento",
+        "$7$": "Hace un movimiento por cada vaso"
+      },
+      "solucion": "Voltear $4$ vasos cambia el número de vasos boca arriba en una cantidad par: si $j$ de los volteados estaban boca arriba, el número pasa de $u$ a $u-j+(4-j)=u+4-2j$. Así, ese número conserva su paridad. Empieza en $7$, impar, y nunca puede llegar a $0$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "Delante de cada uno de los números $1,2,3,\\ldots,10$ se escribe un signo $+$ o $-$, y se calcula la suma. ¿Cuál es el menor valor no negativo que puede tener esa suma?",
+      "options": [
+        "$1$",
+        "$0$",
+        "$2$",
+        "$55$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1300,
+      "distractores": {
+        "$0$": "No tiene en cuenta la paridad de la suma",
+        "$2$": "Cree que la suma siempre es par",
+        "$55$": "Deja todos los signos positivos"
+      },
+      "solucion": "Cambiar el signo de un número $k$ cambia la suma en $2k$, que es par. Con todos positivos la suma es $55$, impar, así que toda suma posible es impar y no puede ser $0$. El $1$ se alcanza: $1+2+\\cdots+10-(10+9+8)=55-54=1$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "¿Cuántos números de dos cifras son iguales al doble del producto de sus cifras?",
+      "options": [
+        "$0$",
+        "$1$",
+        "$2$",
+        "$3$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1350,
+      "distractores": {
+        "$0$": "Descarta los casos sin revisarlos uno por uno",
+        "$2$": "Cuenta también el número con las cifras invertidas",
+        "$3$": "Acepta casos en que la igualdad no se cumple"
+      },
+      "solucion": "Con cifras $a$ y $b$: $10a+b=2ab$, así que $b=a(2b-10)$ y $b$ es múltiplo de $a$, con $2b-10>0$, es decir $b\\ge6$. Revisando $b=6,7,8,9$: $b=6$ da $a=3$ ($36=2\\cdot3\\cdot6$); $b=7,8,9$ no dan $a$ entero entre $1$ y $9$. Solo el $36$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "En una reunión, algunas parejas de personas se dan la mano (cada pareja a lo sumo una vez). ¿Cuál de estas afirmaciones es cierta siempre, sea cual sea la reunión?",
+      "options": [
+        "El número total de apretones es par",
+        "Todas las personas dieron la misma cantidad de apretones",
+        "El número de personas que dieron una cantidad impar de apretones es par",
+        "El número de personas que dieron una cantidad par de apretones es par"
+      ],
+      "correct_option": "El número de personas que dieron una cantidad impar de apretones es par",
+      "difficulty": 1450,
+      "distractores": {
+        "El número total de apretones es par": "Confunde la suma de apretones con el número de apretones",
+        "Todas las personas dieron la misma cantidad de apretones": "Generaliza a partir de un solo ejemplo",
+        "El número de personas que dieron una cantidad par de apretones es par": "Aplica la paridad a las cantidades pares en vez de las impares"
+      },
+      "solucion": "Si se suma, persona por persona, cuántas manos dio, cada apretón se cuenta dos veces: la suma es el doble del número de apretones, par. En una suma par, los sumandos impares son una cantidad par. Las otras afirmaciones fallan, por ejemplo, con tres personas y un solo apretón.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "orden y posición",
+      "content": "Ana, Beto, Carla y Dani hacen una fila. Ana no está ni de primera ni de última; Beto está justo detrás de Carla; y Dani está en algún lugar delante de Ana. ¿Quién está de último?",
+      "options": [
+        "Ana",
+        "Carla",
+        "Dani",
+        "Beto"
+      ],
+      "correct_option": "Beto",
+      "difficulty": 1150,
+      "distractores": {
+        "Ana": "Ignora la condición de que Ana no es la última",
+        "Carla": "Pone a Beto delante de Carla",
+        "Dani": "Entiende que Dani está detrás de Ana"
+      },
+      "solucion": "Si Ana fuera tercera, Dani estaría en el lugar $1$ o $2$ y quedarían libres dos lugares no seguidos para Carla y Beto, que deben ir juntos. Entonces Ana es segunda, Dani primero, y Carla y Beto ocupan los lugares $3$ y $4$, en ese orden: Beto es el último.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "orden y posición",
+      "content": "En una carrera de cinco corredores no hubo empates. Pablo llegó antes que Quique, Rosa llegó justo después de Pablo, Sara llegó de tercera y Tomás no llegó de último. ¿Quién llegó de último?",
+      "options": [
+        "Quique",
+        "Rosa",
+        "Tomás",
+        "Pablo"
+      ],
+      "correct_option": "Quique",
+      "difficulty": 1250,
+      "distractores": {
+        "Rosa": "Pone a Rosa en cualquier lugar detrás de Pablo",
+        "Tomás": "Pasa por alto la condición sobre Tomás",
+        "Pablo": "Invierte el orden entre Pablo y Quique"
+      },
+      "solucion": "Pablo y Rosa van seguidos y Sara ocupa el tercer lugar, así que Pablo y Rosa son primero y segundo, o cuarto y quinto. En el segundo caso Quique no podría llegar después de Pablo. Entonces Pablo es primero, Rosa segunda, Sara tercera, y como Tomás no es último, Tomás es cuarto y Quique quinto.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "orden y posición",
+      "content": "En un año que no es bisiesto, el $1$ de enero es lunes. ¿Qué día de la semana es el $31$ de diciembre de ese año?",
+      "options": [
+        "Martes",
+        "Lunes",
+        "Domingo",
+        "Miércoles"
+      ],
+      "correct_option": "Lunes",
+      "difficulty": 1100,
+      "distractores": {
+        "Martes": "Avanza trescientos sesenta y cinco días desde el primero",
+        "Domingo": "Supone que el año termina el día antes de empezar",
+        "Miércoles": "Cuenta dos días de más por el cambio de año"
+      },
+      "solucion": "Del $1$ de enero al $31$ de diciembre hay $364$ días de diferencia, y $364=7\\cdot52$: son semanas completas. El $31$ de diciembre cae el mismo día de la semana que el $1$ de enero: lunes.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "orden y posición",
+      "content": "En una fila de $20$ personas, Juan es el séptimo contando desde adelante y María es la quinta contando desde atrás. ¿Cuántas personas hay entre Juan y María?",
+      "options": [
+        "$9$",
+        "$7$",
+        "$8$",
+        "$12$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 1050,
+      "distractores": {
+        "$9$": "Cuenta a uno de los dos como si estuviera entre ellos",
+        "$7$": "Resta una persona de más",
+        "$12$": "Suma las dos posiciones"
+      },
+      "solucion": "Contando desde adelante, María está en el lugar $20-5+1=16$. Entre el lugar $7$ y el $16$ están los lugares $8,9,\\ldots,15$: son $16-7-1=8$ personas.",
+      "fuente": "propia"
+    }
+  ]
+}
