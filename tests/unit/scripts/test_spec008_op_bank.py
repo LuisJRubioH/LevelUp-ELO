@@ -220,7 +220,9 @@ def test_spec008_op_the_script_writes_the_images_and_checks_them(tmp_path):
     ]
     # the committed batch is absent here: its published ids stay, retired (FR-081)
     assert sum(1 for i in ten if i.get("retired")) == len(_committed_practice("10"))
-    assert not any("-PR-" in i["id"] for i in json.loads(texts["olimpiada_11"]))
+    eleven = [i for i in json.loads(texts["olimpiada_11"]) if "-PR-" in i["id"]]
+    assert all(i.get("retired") for i in eleven)
+    assert len(eleven) == len(_committed_practice("11"))
 
     assert script.missing_images(texts, root=tmp_path) == ["items/assets/olimpiada/f_01.webp"]
     assert script.write_images(texts, practice_dir=practice, root=tmp_path) == 1
@@ -243,7 +245,7 @@ def test_spec008_op_the_committed_banks_hold_every_reviewed_question():
     of their grade, none reserved, each on the closed lists; the batches fill «Teoría de números»,
     «Conteo y probabilidad», «Geometría» and «Álgebra y funciones» of 10.° with at least 25 questions
     and every subtopic at least three times, and «Lógica y razonamiento» with at least 15 and every
-    subtopic at least twice."""
+    subtopic at least twice; and «Teoría de números» of 11.° likewise."""
     batches, images = script._batches(SOURCE)
     for grade in ("10", "11"):
         practice, problems, _ = practice_items(grade, batches, images)
@@ -255,15 +257,16 @@ def test_spec008_op_the_committed_banks_hold_every_reviewed_question():
         assert not any(i.get("reserved") for i in held)
 
     goals = {
-        "teoria_numeros": (25, 3),
-        "conteo_probabilidad": (25, 3),
-        "geometria": (25, 3),
-        "algebra_funciones": (25, 3),
-        "logica": (15, 2),
+        ("10", "teoria_numeros"): (25, 3),
+        ("10", "conteo_probabilidad"): (25, 3),
+        ("10", "geometria"): (25, 3),
+        ("10", "algebra_funciones"): (25, 3),
+        ("10", "logica"): (15, 2),
+        ("11", "teoria_numeros"): (25, 3),
     }
-    for slug, (quota, least) in goals.items():
+    for (grade, slug), (quota, least) in goals.items():
         topic, subtopics = PRACTICE_TOPICS[slug]
-        held = [i for i in _committed("10") if i.get("topic") == topic]
+        held = [i for i in _committed(grade) if i.get("topic") == topic]
         counts = Counter(i["subtopic"] for i in held)
         assert len(held) >= quota, topic
         assert set(counts) == set(subtopics), topic

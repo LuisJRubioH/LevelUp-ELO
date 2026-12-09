@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿Para cuántos enteros $n$ con $1\\le n\\le100$ es $n^3-n$ divisible por $24$?",
+      "options": [
+        "$62$",
+        "$50$",
+        "$100$",
+        "$12$"
+      ],
+      "correct_option": "$62$",
+      "difficulty": 1200,
+      "distractores": {
+        "$50$": "Solo cuenta los valores impares de n",
+        "$100$": "Cree que el producto de tres consecutivos siempre es múltiplo de veinticuatro",
+        "$12$": "Solo cuenta los múltiplos de ocho"
+      },
+      "solucion": "$n^3-n=(n-1)n(n+1)$ siempre es múltiplo de $3$, así que basta el $8$. Si $n$ es impar, $n-1$ y $n+1$ son pares consecutivos y uno es múltiplo de $4$: el producto es múltiplo de $8$. Si $n$ es par, $n\\pm1$ son impares y hace falta que $8\\mid n$. Son $50$ impares y $12$ múltiplos de $8$: $62$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "Para $k=1,2,\\ldots,100$ se escribe el número formado por $k$ unos: $1,11,111,\\ldots$ ¿Cuántos de esos $100$ números son divisibles por $7$?",
+      "options": [
+        "$14$",
+        "$16$",
+        "$33$",
+        "$17$"
+      ],
+      "correct_option": "$16$",
+      "difficulty": 1450,
+      "distractores": {
+        "$14$": "Busca números con una cantidad de unos múltiplo de siete",
+        "$33$": "Usa el criterio de divisibilidad del tres",
+        "$17$": "Redondea hacia arriba la división de cien entre seis"
+      },
+      "solucion": "El número de $k$ unos es $\\dfrac{10^k-1}{9}$, y como $7$ no divide a $9$, es múltiplo de $7$ si y solo si $10^k\\equiv1\\pmod7$. Las potencias de $10$ módulo $7$ son $3,2,6,4,5,1$: se repiten cada $6$. Entonces $k$ debe ser múltiplo de $6$: $6,12,\\ldots,96$, que son $16$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿Cuántos de los números $2^1+1,\\;2^2+1,\\;\\ldots,\\;2^{50}+1$ son divisibles por $3$?",
+      "options": [
+        "$50$",
+        "$16$",
+        "$25$",
+        "$0$"
+      ],
+      "correct_option": "$25$",
+      "difficulty": 1100,
+      "distractores": {
+        "$50$": "Cree que todos son múltiplos de tres",
+        "$16$": "Cuenta los exponentes que son múltiplos de tres",
+        "$0$": "Cree que una potencia de dos más uno nunca es múltiplo de tres"
+      },
+      "solucion": "Como $2\\equiv-1\\pmod3$, se tiene $2^k+1\\equiv(-1)^k+1\\pmod3$: vale $0$ si $k$ es impar y $2$ si $k$ es par. Son divisibles los de exponente impar: $25$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "Se escriben seguidos los números del $1$ al $99$ y se forma el número $N=123456789101112\\ldots9899$. ¿Cuál es el residuo de dividir $N$ entre $36$?",
+      "options": [
+        "$0$",
+        "$3$",
+        "$18$",
+        "$27$"
+      ],
+      "correct_option": "$27$",
+      "difficulty": 1500,
+      "distractores": {
+        "$0$": "Aplica solo el criterio del nueve",
+        "$3$": "Aplica solo el criterio del cuatro",
+        "$18$": "Reduce la suma de las cifras en vez del número"
+      },
+      "solucion": "Con $36=4\\cdot9$. Módulo $4$ cuentan las dos últimas cifras: $99\\equiv3$. Módulo $9$ cuenta la suma de las cifras, que es congruente con $1+2+\\cdots+99=4950\\equiv0$. El número entre $0$ y $35$ múltiplo de $9$ y con residuo $3$ entre $4$ es $27$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿Para cuántos enteros $n$ con $1\\le n\\le100$ se cumple que $\\lfloor\\sqrt n\\rfloor$ divide a $n$?",
+      "options": [
+        "$28$",
+        "$10$",
+        "$27$",
+        "$19$"
+      ],
+      "correct_option": "$28$",
+      "difficulty": 1550,
+      "distractores": {
+        "$10$": "Solo cuenta los cuadrados perfectos",
+        "$27$": "Olvida el caso n igual a cien",
+        "$19$": "Olvida el múltiplo más grande de cada bloque"
+      },
+      "solucion": "Si $\\lfloor\\sqrt n\\rfloor=k$, entonces $k^2\\le n\\le k^2+2k$, y en ese bloque los múltiplos de $k$ son $k^2$, $k^2+k$ y $k^2+2k$: tres por bloque. Para $k=1,\\ldots,9$ son $27$, y el bloque $k=10$ solo llega a $n=100$, que también sirve: $28$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "La sucesión de Fibonacci empieza con $F_1=F_2=1$ y cumple $F_{k+2}=F_{k+1}+F_k$. ¿Cuántos de los términos $F_1,F_2,\\ldots,F_{100}$ son pares?",
+      "options": [
+        "$50$",
+        "$33$",
+        "$34$",
+        "$67$"
+      ],
+      "correct_option": "$33$",
+      "difficulty": 1250,
+      "distractores": {
+        "$50$": "Supone que la mitad de los términos son pares",
+        "$34$": "Empieza a contar el ciclo con un par",
+        "$67$": "Cuenta los términos impares"
+      },
+      "solucion": "Módulo $2$ la sucesión es $1,1,0,1,1,0,\\ldots$: se repite cada $3$ y el par es el tercero. Los pares son $F_3,F_6,\\ldots,F_{99}$: $33$ términos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "La sucesión $a_1=3$, $a_{k+1}=3^{a_k}$ empieza $3,\\;27,\\;3^{27},\\ldots$ ¿Cuál es la última cifra de $a_{2026}$?",
+      "options": [
+        "$3$",
+        "$9$",
+        "$7$",
+        "$1$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1450,
+      "distractores": {
+        "$3$": "Toma la última cifra del primer término",
+        "$9$": "Supone que el exponente es par",
+        "$1$": "Supone que el exponente es múltiplo de cuatro"
+      },
+      "solucion": "La última cifra de $3^m$ depende de $m$ módulo $4$: $3,9,7,1$. Cada término es una potencia impar de $3$, y $3^{\\text{impar}}\\equiv3\\pmod4$. Así, para $k\\ge2$, $a_k=3^{a_{k-1}}$ con $a_{k-1}\\equiv3\\pmod4$, y su última cifra es la de $3^3=27$: $7$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Cuántos enteros $n$ con $1\\le n\\le1000$ dejan residuo $2$ al dividir entre $3$, residuo $3$ al dividir entre $5$ y residuo $2$ al dividir entre $7$?",
+      "options": [
+        "$9$",
+        "$1$",
+        "$48$",
+        "$10$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 1350,
+      "distractores": {
+        "$9$": "Divide mil entre ciento cinco y trunca",
+        "$1$": "Da solo la menor solución",
+        "$48$": "Ignora la condición del cinco"
+      },
+      "solucion": "Las condiciones de $3$ y $7$ dicen $n\\equiv2\\pmod{21}$: $2,23,44,\\ldots$; de esos, el primero con residuo $3$ entre $5$ es $23$. Por el teorema chino del residuo, las soluciones son $n\\equiv23\\pmod{105}$: $23,128,\\ldots,968$, que son $10$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Cuál es el residuo de dividir $98!$ entre $101$? ($101$ es primo.)",
+      "options": [
+        "$50$",
+        "$100$",
+        "$0$",
+        "$51$"
+      ],
+      "correct_option": "$50$",
+      "difficulty": 1650,
+      "distractores": {
+        "$100$": "Aplica el teorema de Wilson a noventa y ocho factorial",
+        "$0$": "Cree que ciento uno divide a noventa y ocho factorial",
+        "$51$": "Divide entre dos sin cuidar el signo"
+      },
+      "solucion": "Por el teorema de Wilson, $100!\\equiv-1\\pmod{101}$. Como $100\\equiv-1$ y $99\\equiv-2$, $100!=100\\cdot99\\cdot98!\\equiv2\\cdot98!$. Entonces $2\\cdot98!\\equiv-1\\equiv100$, y $98!\\equiv50$, porque $2\\cdot50=100$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Cuántos divisores positivos de $10^6$ son cuadrados perfectos?",
+      "options": [
+        "$49$",
+        "$16$",
+        "$9$",
+        "$8$"
+      ],
+      "correct_option": "$16$",
+      "difficulty": 1250,
+      "distractores": {
+        "$49$": "Cuenta todos los divisores",
+        "$9$": "Olvida el exponente cero",
+        "$8$": "Suma las opciones en vez de multiplicarlas"
+      },
+      "solucion": "Como $10^6=2^6\\cdot5^6$, un divisor es $2^a5^b$ con $0\\le a,b\\le6$, y es cuadrado cuando $a$ y $b$ son pares: cada uno puede ser $0,2,4,6$. Son $4\\cdot4=16$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Para cuántos enteros positivos $n$ es primo el número $n^4+4$?",
+      "options": [
+        "$0$",
+        "$2$",
+        "$1$",
+        "Infinitos"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1350,
+      "distractores": {
+        "$0$": "Factoriza y olvida que un factor puede valer uno",
+        "$2$": "Cuenta los factores de la factorización",
+        "Infinitos": "Cree que hay infinitos porque hay infinitos primos"
+      },
+      "solucion": "Completando el cuadrado, $n^4+4=(n^2+2)^2-(2n)^2=(n^2+2n+2)(n^2-2n+2)$. Para que sea primo, el factor menor, $(n-1)^2+1$, debe ser $1$: solo $n=1$, que da $5$, primo.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Cuál es el mayor factor primo de $2^{20}-1$?",
+      "options": [
+        "$31$",
+        "$1025$",
+        "$1023$",
+        "$41$"
+      ],
+      "correct_option": "$41$",
+      "difficulty": 1350,
+      "distractores": {
+        "$31$": "Factoriza solo dos a la diez menos uno",
+        "$1025$": "Cree que dos a la diez más uno es primo",
+        "$1023$": "Cree que dos a la diez menos uno es primo"
+      },
+      "solucion": "$2^{20}-1=(2^{10}-1)(2^{10}+1)=1023\\cdot1025$. Además $1023=3\\cdot11\\cdot31$ y $1025=5^2\\cdot41$. El mayor primo es $41$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Para cuántos enteros $n$ con $1\\le n\\le100$ es impar la suma de todos los divisores positivos de $n$?",
+      "options": [
+        "$17$",
+        "$10$",
+        "$50$",
+        "$7$"
+      ],
+      "correct_option": "$17$",
+      "difficulty": 1650,
+      "distractores": {
+        "$10$": "Solo cuenta los cuadrados perfectos",
+        "$50$": "Cree que basta con que n sea impar",
+        "$7$": "Solo cuenta el doble de los cuadrados"
+      },
+      "solucion": "La suma de divisores es el producto de $1+p+\\cdots+p^e$ sobre los primos de $n$. Con $p=2$ ese factor siempre es impar; con $p$ impar es impar solo si $e$ es par. Así, la suma es impar si y solo si $n$ es un cuadrado o el doble de un cuadrado: $10$ cuadrados y $7$ dobles ($2,8,18,32,50,72,98$), en total $17$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "Sea $a_n=n^2+1$. Al variar el entero positivo $n$, ¿cuál es el mayor valor posible de $\\operatorname{MCD}(a_n,a_{n+1})$?",
+      "options": [
+        "$1$",
+        "$5$",
+        "$2$",
+        "No tiene máximo"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1500,
+      "distractores": {
+        "$1$": "Cree que términos consecutivos son primos entre sí",
+        "$2$": "Solo revisa la paridad de los términos",
+        "No tiene máximo": "Cree que el MCD crece con n"
+      },
+      "solucion": "Si $d$ divide a $n^2+1$ y a $(n+1)^2+1$, divide a su diferencia, $2n+1$, y entonces a $4(n^2+1)-(2n+1)(2n-1)=5$. Así $d\\le5$, y $d=5$ se alcanza: $a_2=5$, $a_3=10$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "Con la sucesión de Fibonacci ($F_1=F_2=1$, $F_{k+2}=F_{k+1}+F_k$), ¿cuánto vale $\\operatorname{MCD}(F_{100},F_{75})$?",
+      "options": [
+        "$25$",
+        "$1$",
+        "$F_{25}$",
+        "$F_{300}$"
+      ],
+      "correct_option": "$F_{25}$",
+      "difficulty": 1550,
+      "distractores": {
+        "$25$": "Da el MCD de los índices en vez del término",
+        "$1$": "Cree que dos términos de Fibonacci son primos entre sí",
+        "$F_{300}$": "Toma el MCM de los índices"
+      },
+      "solucion": "En la sucesión de Fibonacci se cumple $\\operatorname{MCD}(F_m,F_n)=F_{\\operatorname{MCD}(m,n)}$, porque el algoritmo de Euclides sobre los términos imita al de los índices: $\\operatorname{MCD}(F_m,F_n)=\\operatorname{MCD}(F_{m-n},F_n)$. Como $\\operatorname{MCD}(100,75)=25$, el resultado es $F_{25}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "¿Cuál es el período (el menor positivo) de la función $f(x)=\\sin\\dfrac x4+\\cos\\dfrac x6$?",
+      "options": [
+        "$20\\pi$",
+        "$96\\pi$",
+        "$4\\pi$",
+        "$24\\pi$"
+      ],
+      "correct_option": "$24\\pi$",
+      "difficulty": 1350,
+      "distractores": {
+        "$20\\pi$": "Suma los dos períodos",
+        "$96\\pi$": "Multiplica los dos períodos",
+        "$4\\pi$": "Toma el MCD de los períodos"
+      },
+      "solucion": "$\\sin\\dfrac x4$ tiene período $8\\pi$ y $\\cos\\dfrac x6$ tiene período $12\\pi$. La suma se repite cuando ambas se repiten a la vez: en el menor múltiplo común de $8\\pi$ y $12\\pi$, que es $24\\pi$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "¿Cuántas parejas ordenadas $(a,b)$ de enteros positivos cumplen $\\operatorname{MCM}(a,b)=72$?",
+      "options": [
+        "$35$",
+        "$12$",
+        "$18$",
+        "$144$"
+      ],
+      "correct_option": "$35$",
+      "difficulty": 1450,
+      "distractores": {
+        "$12$": "Cuenta los divisores de setenta y dos",
+        "$18$": "Cuenta las parejas sin orden",
+        "$144$": "Toma cualquier pareja de divisores"
+      },
+      "solucion": "Con $72=2^3\\cdot3^2$, $a=2^x3^y$ y $b=2^u3^v$. Para el $2$, el mayor de $x,u$ debe ser $3$: hay $4\\cdot4-3\\cdot3=7$ parejas de exponentes. Para el $3$: $3\\cdot3-2\\cdot2=5$. En total $7\\cdot5=35$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "Sabiendo que $\\log_{10}2\\approx0{,}30103$, ¿cuántas cifras tiene $2^{100}$ escrito en base diez?",
+      "options": [
+        "$30$",
+        "$31$",
+        "$100$",
+        "$32$"
+      ],
+      "correct_option": "$31$",
+      "difficulty": 1300,
+      "distractores": {
+        "$30$": "Toma la parte entera del logaritmo sin sumar uno",
+        "$100$": "Cuenta una cifra por cada factor",
+        "$32$": "Redondea el logaritmo hacia arriba y suma uno"
+      },
+      "solucion": "Un número $N\\ge1$ tiene $\\lfloor\\log_{10}N\\rfloor+1$ cifras. Aquí $\\log_{10}2^{100}=100\\cdot0{,}30103=30{,}103$, así que $2^{100}$ tiene $30+1=31$ cifras.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "¿En cuántas bases $b$, con $3\\le b\\le20$, el número que se escribe $144$ en base $b$ es un cuadrado perfecto?",
+      "options": [
+        "$18$",
+        "$1$",
+        "$16$",
+        "$0$"
+      ],
+      "correct_option": "$16$",
+      "difficulty": 1350,
+      "distractores": {
+        "$18$": "Incluye las bases donde no existe la cifra cuatro",
+        "$1$": "Solo prueba la base diez",
+        "$0$": "Cree que cambiar de base destruye el cuadrado"
+      },
+      "solucion": "En base $b$, $144$ vale $b^2+4b+4=(b+2)^2$: es cuadrado en toda base donde se pueda escribir. La cifra $4$ exige $b\\ge5$, así que sirven las bases $5,6,\\ldots,20$: son $16$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "¿Cuál es la suma de las cifras de $10^{50}-50$?",
+      "options": [
+        "$450$",
+        "$441$",
+        "$427$",
+        "$437$"
+      ],
+      "correct_option": "$437$",
+      "difficulty": 1350,
+      "distractores": {
+        "$450$": "Supone que quedan cincuenta nueves",
+        "$441$": "Cuenta un nueve de más",
+        "$427$": "Resta las cifras de cincuenta a los nueves"
+      },
+      "solucion": "$10^{50}-50=10^{50}-100+50$, y $10^{50}-100$ se escribe con $48$ nueves seguidos de $00$. Al sumar $50$ queda $99\\ldots9950$: $48$ nueves, un $5$ y un $0$. La suma es $48\\cdot9+5=437$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "¿Con cuántos ceros termina $100!$ cuando se escribe en base $12$?",
+      "options": [
+        "$48$",
+        "$24$",
+        "$97$",
+        "$8$"
+      ],
+      "correct_option": "$48$",
+      "difficulty": 1600,
+      "distractores": {
+        "$24$": "Cuenta los ceros finales en base diez",
+        "$97$": "Usa el exponente del dos sin dividirlo",
+        "$8$": "Cuenta los múltiplos de doce"
+      },
+      "solucion": "Los ceros finales en base $12$ son la mayor potencia de $12=2^2\\cdot3$ que divide a $100!$. El exponente de $2$ es $50+25+12+6+3+1=97$, que da $\\lfloor97/2\\rfloor=48$ copias de $2^2$; el de $3$ es $33+11+3+1=48$. El menor es $48$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "¿Cuántas parejas de enteros positivos $(x,y)$ con $x<100$ cumplen $x^2-2y^2=1$?",
+      "options": [
+        "$1$",
+        "$3$",
+        "$0$",
+        "Infinitas"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1600,
+      "distractores": {
+        "$1$": "Se queda con la primera solución",
+        "$0$": "Cree que la irracionalidad de raíz de dos lo impide",
+        "Infinitas": "Olvida la cota sobre x"
+      },
+      "solucion": "La menor solución es $(3,2)$. De una solución $(x,y)$ sale otra mayor con $(x+y\\sqrt2)(3+2\\sqrt2)$, es decir $(3x+4y,\\,2x+3y)$: $(3,2)$, $(17,12)$, $(99,70)$, $(577,408)$… Con $x<100$ quedan $3$, y una búsqueda directa confirma que no hay otras.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "¿Cuántas parejas de enteros $(x,y)$, con cualquier signo, cumplen $x^2+y^2=50$?",
+      "options": [
+        "$3$",
+        "$8$",
+        "$12$",
+        "$16$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 1350,
+      "distractores": {
+        "$3$": "Solo cuenta las soluciones positivas",
+        "$8$": "Olvida las soluciones con cinco",
+        "$16$": "Cuenta dos veces la pareja de cincos al permutarla"
+      },
+      "solucion": "Los cuadrados que suman $50$ son $1+49$ y $25+25$. De $1+49$ salen $(\\pm1,\\pm7)$ y $(\\pm7,\\pm1)$: $8$ parejas. De $25+25$ salen $(\\pm5,\\pm5)$: $4$ parejas, porque cambiar el orden no da nada nuevo. En total $12$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "Solo hay billetes de $7$ y de $11$ pesos. ¿Cuál es el mayor monto entero que no se puede pagar exactamente con ellos?",
+      "options": [
+        "$77$",
+        "$18$",
+        "$60$",
+        "$59$"
+      ],
+      "correct_option": "$59$",
+      "difficulty": 1450,
+      "distractores": {
+        "$77$": "Toma el producto de las dos denominaciones",
+        "$18$": "Suma las dos denominaciones",
+        "$60$": "Da el primer monto desde el que todo se puede pagar"
+      },
+      "solucion": "Con $7$ y $11$ primos entre sí, el mayor monto imposible es $7\\cdot11-7-11=59$. Se comprueba que $59-11b$ no es múltiplo de $7$ para $b=0,\\ldots,5$, y que $60,61,\\ldots,66$ sí se pagan; sumando sietes, se paga todo lo que sigue.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "¿Cuántas parejas de enteros positivos $(m,k)$ cumplen $2^m-3^k=1$?",
+      "options": [
+        "$1$",
+        "$0$",
+        "$2$",
+        "Infinitas"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1500,
+      "distractores": {
+        "$0$": "Descarta los valores pequeños sin probarlos",
+        "$2$": "Incluye una pareja con exponente cero",
+        "Infinitas": "Supone que la igualdad se repite con potencias mayores"
+      },
+      "solucion": "Si $m\\ge3$, $2^m\\equiv0\\pmod8$, y haría falta $3^k\\equiv-1\\equiv7\\pmod8$; pero las potencias de $3$ módulo $8$ son solo $3$ y $1$. Entonces $m\\le2$: $m=1$ da $3^k=1$, sin $k$ positivo, y $m=2$ da $3^k=3$, $k=1$. La única pareja es $(2,1)$.",
+      "fuente": "propia"
+    }
+  ]
+}
