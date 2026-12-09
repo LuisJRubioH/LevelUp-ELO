@@ -24,7 +24,7 @@
   "nivel": "N1",
   "tema": "Triángulo rectángulo",
   "subtema": "teorema de Pitágoras",
-  "duda": "ERROR: las opciones $8$ y $\\sqrt{64}$ son equivalentes y ambas correctas."
+  "duda": null
  },
  {
   "id": "trig4",
@@ -105,7 +105,7 @@
   "nivel": "N1",
   "tema": "Triángulo rectángulo",
   "subtema": "razones trigonométricas",
-  "duda": "La regla 7 exige un ángulo agudo, pero el enunciado no lo restringe; se propone razones trigonométricas porque pide un posible ángulo y la clave es 60°."
+  "duda": null
  },
  {
   "id": "trig13",
@@ -186,7 +186,7 @@
   "nivel": "N1",
   "tema": "Triángulo rectángulo",
   "subtema": "razones trigonométricas",
-  "duda": "Coinciden las reglas 7 (ángulo agudo con razón dada) y 10 (resuelve para x); se aplica primero la regla 7."
+  "duda": null
  },
  {
   "id": "trig22",
@@ -582,7 +582,7 @@
   "nivel": "N1",
   "tema": "Triángulo rectángulo",
   "subtema": "razones trigonométricas",
-  "duda": "ERROR: las opciones 1/√3 y √3/3 son equivalentes y ambas correctas."
+  "duda": null
  },
  {
   "id": "trig66",
@@ -825,7 +825,7 @@
   "nivel": "N1",
   "tema": "Triángulo rectángulo",
   "subtema": "ángulos de elevación y depresión",
-  "duda": "ERROR: suponiendo desplazamiento horizontal hacia la base, h=100·tan(20°)·tan(35°)/(tan(35°)−tan(20°)) ≈ 75.80 m, no 102.2 m; además la regla 14 señala dos observaciones como caso dudoso."
+  "duda": null
  },
  {
   "id": "trig93",
@@ -879,7 +879,7 @@
   "nivel": "N1",
   "tema": "Triángulo rectángulo",
   "subtema": "resolución de triángulos rectángulos",
-  "duda": "ERROR: 12/sen(40°) ≈ 18.6687 m; redondeado a dos decimales es 18.67 m, mientras que la clave 18.66 m parece truncada."
+  "duda": null
  },
  {
   "id": "trig99",
@@ -888,7 +888,7 @@
   "nivel": "N3",
   "tema": "Identidades y ecuaciones trigonométricas",
   "subtema": "suma y diferencia de ángulos",
-  "duda": "La regla 14 señala el ángulo triple como caso sin asignación directa; se propone suma y diferencia de ángulos porque sin(3x) se obtiene al expandir sin(2x+x), aunque no hay subtema de ángulo triple."
+  "duda": null
  },
  {
   "id": "trig100",
@@ -924,6 +924,15 @@
   "nivel": "N2",
   "tema": "Funciones trigonométricas",
   "subtema": "círculo unitario y signos",
+  "duda": null
+ },
+ {
+  "id": "trig104",
+  "banco": "trigonometria",
+  "grado": "10",
+  "nivel": "N1",
+  "tema": "Triángulo rectángulo",
+  "subtema": "ángulos de elevación y depresión",
   "duda": null
  },
  {
@@ -1002,10 +1011,10 @@
   "id": "q29",
   "banco": "calculo_diferencial",
   "grado": "11",
-  "nivel": "N3",
-  "tema": "Límites y continuidad",
-  "subtema": "cálculo de límites",
-  "duda": "Coinciden las reglas 7 (otro \\lim) y 9 (definición de derivada como límite); se aplica primero la regla 7."
+  "nivel": "N4",
+  "tema": "La derivada",
+  "subtema": "definición y recta tangente",
+  "duda": null
  },
  {
   "id": "q30",
@@ -1095,7 +1104,7 @@
   "nivel": "N4",
   "tema": "La derivada",
   "subtema": "definición y recta tangente",
-  "duda": "Ninguna regla menciona directamente la no derivabilidad de |x| sin relacionarla con continuidad; se propone definición y recta tangente por el límite de pendientes en x=0."
+  "duda": null
  },
  {
   "id": "q40",
@@ -1239,7 +1248,7 @@
   "nivel": "N2",
   "tema": "Funciones",
   "subtema": "clasificación y propiedades",
-  "duda": "Ninguna regla clasifica directamente la simplificación algebraica de una función racional; se propone clasificación y propiedades, pero también podría usarse para estudiar continuidad."
+  "duda": null
  },
  {
   "id": "cd_q56",
@@ -1517,8 +1526,8 @@
   "grado": "11",
   "nivel": "N3",
   "tema": "Límites y continuidad",
-  "subtema": "cálculo de límites",
-  "duda": "Coinciden las reglas 7 (otro \\lim) y 8 (continuidad); se aplica primero la regla 7 aunque el propósito es caracterizar continuidad."
+  "subtema": "continuidad",
+  "duda": null
  },
  {
   "id": "q87",
@@ -1563,7 +1572,7 @@
   "nivel": "N3",
   "tema": "Límites y continuidad",
   "subtema": "continuidad",
-  "duda": "Coinciden las reglas 8 (continuidad) y 9 (relación entre derivable y continua); se aplica primero la regla 8."
+  "duda": null
  },
  {
   "id": "q92",
