@@ -6026,6 +6026,216 @@
         "correct_option": "$\\frac{3\\sqrt2}8$"
     },
     {
+        "id": "OLI11-PR-dcf1b44769",
+        "content": "¿Cuál de estas afirmaciones es lógicamente equivalente a «Si llueve, entonces la calle se moja»?",
+        "difficulty": 1150,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "proposiciones y verdad",
+        "options": [
+            "«Si la calle no se moja, entonces no llueve»",
+            "«Si la calle se moja, entonces llueve»",
+            "«Si no llueve, entonces la calle no se moja»",
+            "«Llueve y la calle no se moja»"
+        ],
+        "correct_option": "«Si la calle no se moja, entonces no llueve»"
+    },
+    {
+        "id": "OLI11-PR-637385da51",
+        "content": "De tres sospechosos, exactamente uno rompió la vasija, y exactamente uno de los tres dice la verdad. A dice: «Yo no fui». B dice: «Fue A». C dice: «Yo no fui». ¿Quién rompió la vasija?",
+        "difficulty": 1300,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "proposiciones y verdad",
+        "options": [
+            "A",
+            "C",
+            "B",
+            "No se puede saber"
+        ],
+        "correct_option": "C"
+    },
+    {
+        "id": "OLI11-PR-8795785548",
+        "content": "Seis personas están sentadas alrededor de una mesa redonda; cada una es caballero (siempre dice la verdad) o mentiroso (siempre miente). Cada una dice: «Mis dos vecinos son mentirosos». ¿Cuántos caballeros puede haber en la mesa?",
+        "difficulty": 1500,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "proposiciones y verdad",
+        "options": [
+            "Solo $3$",
+            "Solo $2$",
+            "$2$ o $3$",
+            "$0$, $2$ o $3$"
+        ],
+        "correct_option": "$2$ o $3$"
+    },
+    {
+        "id": "OLI11-PR-f963f99d43",
+        "content": "Para un número real $x$, ¿qué clase de condición es «$x^2>4$» para que se cumpla «$x>2$»?",
+        "difficulty": 1350,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "proposiciones y verdad",
+        "options": [
+            "Suficiente, pero no necesaria",
+            "Necesaria y suficiente",
+            "Ni necesaria ni suficiente",
+            "Necesaria, pero no suficiente"
+        ],
+        "correct_option": "Necesaria, pero no suficiente"
+    },
+    {
+        "id": "OLI11-PR-de3aa6fbf5",
+        "content": "En la pizarra están los números $1,2,3,\\ldots,20$. En cada paso se borran dos números $a$ y $b$ y se escribe $a+b+ab$. Al final queda un solo número. ¿Cuál es?",
+        "difficulty": 1550,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "invariantes",
+        "options": [
+            "$21!-1$",
+            "$20!$",
+            "$21!$",
+            "$210$"
+        ],
+        "correct_option": "$21!-1$"
+    },
+    {
+        "id": "OLI11-PR-a9f7ef9e99",
+        "content": "En una circunferencia están escritos, en orden, los números $1,0,1,0,0,0$. En cada paso se suma $1$ a dos números vecinos. ¿Se puede lograr que los seis números sean iguales?",
+        "difficulty": 1450,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "invariantes",
+        "options": [
+            "Sí, en dos pasos",
+            "No, nunca",
+            "Sí, en cuatro pasos",
+            "Solo si también se puede restar"
+        ],
+        "correct_option": "No, nunca"
+    },
+    {
+        "id": "OLI11-PR-b36b3770dc",
+        "content": "En una mesa hay $2026$ fichas. Dos jugadores se turnan para quitar $1$, $2$ o $3$ fichas, y gana quien quite la última. Con juego perfecto, ¿qué pasa?",
+        "difficulty": 1300,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "invariantes",
+        "options": [
+            "Gana el primero, quitando $1$ ficha al inicio",
+            "Gana el primero, quitando $3$ fichas al inicio",
+            "Gana el primero, quitando $2$ fichas al inicio",
+            "Gana el segundo"
+        ],
+        "correct_option": "Gana el primero, quitando $2$ fichas al inicio"
+    },
+    {
+        "id": "OLI11-PR-b6cf91bc46",
+        "content": "Hay tres montones de $3$, $4$ y $5$ fichas. Dos jugadores se turnan; en cada turno se quitan cuantas fichas se quiera, al menos una, de un solo montón, y gana quien quite la última. ¿Cuántas de las jugadas posibles del primer jugador en su primer turno le aseguran ganar?",
+        "difficulty": 1650,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "invariantes",
+        "options": [
+            "$0$",
+            "$3$",
+            "$12$",
+            "$1$"
+        ],
+        "correct_option": "$1$"
+    },
+    {
+        "id": "OLI11-PR-147b1e1c45",
+        "content": "¿Cuántas parejas de enteros $(x,y)$ cumplen $x^2-y^2=2026$?",
+        "difficulty": 1350,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "casos y paridad",
+        "options": [
+            "$0$",
+            "$4$",
+            "$8$",
+            "$2$"
+        ],
+        "correct_option": "$0$"
+    },
+    {
+        "id": "OLI11-PR-96f1dc45b9",
+        "content": "¿Para cuántas ordenaciones $(a_1,a_2,\\ldots,a_7)$ de los números $1,2,\\ldots,7$ es impar el producto $(a_1-1)(a_2-2)\\cdots(a_7-7)$?",
+        "difficulty": 1500,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "casos y paridad",
+        "options": [
+            "$144$",
+            "$0$",
+            "$5040$",
+            "$2520$"
+        ],
+        "correct_option": "$0$"
+    },
+    {
+        "id": "OLI11-PR-20cac7aa8e",
+        "content": "El león miente los lunes, martes y miércoles, y dice la verdad los demás días. El unicornio miente los jueves, viernes y sábados, y dice la verdad los demás días. Hoy los dos dicen: «Ayer fue uno de los días en que miento». ¿Qué día es hoy?",
+        "difficulty": 1300,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "casos y paridad",
+        "options": [
+            "Lunes",
+            "Domingo",
+            "Jueves",
+            "Miércoles"
+        ],
+        "correct_option": "Jueves"
+    },
+    {
+        "id": "OLI11-PR-f6c9e74c89",
+        "content": "¿Cuál es el menor $n$ tal que, si cada número de $1,2,\\ldots,n$ se pinta de rojo o de azul, siempre hay tres números del mismo color en progresión aritmética?",
+        "difficulty": 1600,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "casos y paridad",
+        "options": [
+            "$5$",
+            "$8$",
+            "$3$",
+            "$9$"
+        ],
+        "correct_option": "$9$"
+    },
+    {
+        "id": "OLI11-PR-ccb7c0ea8f",
+        "content": "Cinco libros (rojo, azul, verde, amarillo y blanco) están en fila en un estante. El amarillo está en el centro; el verde, justo a la derecha del amarillo; el blanco, en un extremo; el rojo, en algún lugar a la izquierda del azul; y el azul no está junto al amarillo. ¿Qué libro está en el extremo derecho?",
+        "difficulty": 1150,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "orden y posición",
+        "options": [
+            "El azul",
+            "El blanco",
+            "El verde",
+            "El rojo"
+        ],
+        "correct_option": "El azul"
+    },
+    {
+        "id": "OLI11-PR-6a13e04399",
+        "content": "Ana, Beto y Carlos ocuparon los tres primeros puestos de una carrera, sin empates. De estas tres afirmaciones, exactamente una es verdadera: «Ana fue primera», «Beto no fue primero», «Carlos no fue tercero». ¿Quién fue tercero?",
+        "difficulty": 1350,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "orden y posición",
+        "options": [
+            "Carlos",
+            "Ana",
+            "Beto",
+            "No se puede saber"
+        ],
+        "correct_option": "Ana"
+    },
+    {
+        "id": "OLI11-PR-c3800452b3",
+        "content": "Seis personas, $A$, $B$, $C$, $D$, $E$ y $F$, se sientan en seis sillas equidistantes alrededor de una mesa redonda. $B$ está frente a $A$; $C$ está junto a $A$; siguiendo el sentido de las agujas del reloj, $E$ va justo después de $B$ y $F$ justo después de $A$; y $D$ no está junto a $C$. ¿Quién está frente a $C$?",
+        "difficulty": 1400,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "orden y posición",
+        "options": [
+            "$E$",
+            "$B$",
+            "$D$",
+            "$F$"
+        ],
+        "correct_option": "$D$"
+    },
+    {
         "id": "OLI11-PR-f94e28bdc9",
         "content": "¿Para cuántos enteros $n$ con $1\\le n\\le100$ es $n^3-n$ divisible por $24$?",
         "difficulty": 1200,

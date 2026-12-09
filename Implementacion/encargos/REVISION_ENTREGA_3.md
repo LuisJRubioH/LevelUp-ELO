@@ -37,16 +37,13 @@ pregunta entra tal cual; no hace falta tocarla.
 probabilidad, Geometría, Álgebra y funciones y Lógica y razonamiento
 (`olimpiada_10_conteo_probabilidad_01.json`, `olimpiada_10_geometria_01.json`,
 `olimpiada_10_algebra_funciones_01.json`, 25 preguntas cada uno, y `olimpiada_10_logica_01.json`,
-15), cada clave comprobada por cálculo exacto, conteo exhaustivo o coordenadas. Antes de tu
-próximo lote trae el cambio con `git pull`.
+15), cada clave comprobada por cálculo exacto, conteo exhaustivo o coordenadas. Trae el cambio
+con `git pull`.
 
-**Teoría de números, Conteo y probabilidad, Geometría y Álgebra y funciones de 11.° también
-están** (`olimpiada_11_teoria_numeros_01.json`, `olimpiada_11_conteo_probabilidad_01.json`,
-`olimpiada_11_geometria_01.json` y `olimpiada_11_algebra_funciones_01.json`, 25 preguntas cada uno,
-también míos a pedido del dueño): no los escribas.
+**11.° también está completo** (`olimpiada_11_teoria_numeros_01.json`,
+`olimpiada_11_conteo_probabilidad_01.json`, `olimpiada_11_geometria_01.json`,
+`olimpiada_11_algebra_funciones_01.json`, 25 preguntas cada uno, y `olimpiada_11_logica_01.json`,
+15; también míos a pedido del dueño).
 
-Lo único que falta del encargo es **Lógica y razonamiento de 11.°** (15 preguntas). En
-11.° caben ideas de su año: sucesiones, desigualdades con medias, probabilidad condicional
-sencilla.
-Cuidado con repetir ideas que ya están: por ejemplo, el cajón de medias ya aparece en
-`probabilidad_semillero_11`.
+**El encargo 04 está terminado**: 230 preguntas, y `check_encargo_04.py --final` pasa. No
+escribas más lotes de este encargo; espera el siguiente encargo del dueño.
