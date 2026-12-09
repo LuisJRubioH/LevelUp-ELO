@@ -4137,5 +4137,355 @@
             "$x = 5$"
         ],
         "correct_option": "$x = 8$"
+    },
+    {
+        "id": "OLI10-PR-a5d26d73d3",
+        "content": "¿Cuál es el menor entero positivo $n$ tal que $n-1$ es divisible por $2$, $n-2$ por $3$, $n-3$ por $4$, $n-4$ por $5$ y $n-5$ por $6$?",
+        "difficulty": 1100,
+        "topic": "Teoría de números",
+        "subtopic": "divisibilidad y criterios",
+        "options": [
+            "$59$",
+            "$60$",
+            "$119$",
+            "$29$"
+        ],
+        "correct_option": "$59$"
+    },
+    {
+        "id": "OLI10-PR-75dc00f966",
+        "content": "Sea $n$ un entero positivo. ¿Cuánto suman todos los valores de $n$ para los cuales $n+1$ divide exactamente a $n+7$?",
+        "difficulty": 1150,
+        "topic": "Teoría de números",
+        "subtopic": "divisibilidad y criterios",
+        "options": [
+            "$3$",
+            "$8$",
+            "$5$",
+            "$11$"
+        ],
+        "correct_option": "$8$"
+    },
+    {
+        "id": "OLI10-PR-5b5ce4da81",
+        "content": "¿Cuál es el mayor entero positivo que divide a $n(n+1)(n+2)$ para todo entero positivo $n$?",
+        "difficulty": 1050,
+        "topic": "Teoría de números",
+        "subtopic": "divisibilidad y criterios",
+        "options": [
+            "$3$",
+            "$12$",
+            "$6$",
+            "$2$"
+        ],
+        "correct_option": "$6$"
+    },
+    {
+        "id": "OLI10-PR-6835847ef3",
+        "content": "¿Qué entero positivo $n$ cumple que $n+2$ divide a $n^2+5n+10$?",
+        "difficulty": 1400,
+        "topic": "Teoría de números",
+        "subtopic": "divisibilidad y criterios",
+        "options": [
+            "$10$",
+            "$4$",
+            "$6$",
+            "$2$"
+        ],
+        "correct_option": "$2$"
+    },
+    {
+        "id": "OLI10-PR-84ad90a273",
+        "content": "¿Qué número forman las dos últimas cifras de $3^{2028}+7^{2028}$?",
+        "difficulty": 1400,
+        "topic": "Teoría de números",
+        "subtopic": "residuos y congruencias",
+        "options": [
+            "$62$",
+            "$61$",
+            "$2$",
+            "$82$"
+        ],
+        "correct_option": "$62$"
+    },
+    {
+        "id": "OLI10-PR-5575d15d90",
+        "content": "¿Cuál es el menor entero positivo $n$ para el cual $2^n-1$ es divisible por $7$ y $5^n-1$ es divisible por $13$?",
+        "difficulty": 1250,
+        "topic": "Teoría de números",
+        "subtopic": "residuos y congruencias",
+        "options": [
+            "$7$",
+            "$12$",
+            "$3$",
+            "$4$"
+        ],
+        "correct_option": "$12$"
+    },
+    {
+        "id": "OLI10-PR-625b4ca971",
+        "content": "¿Cuál es el residuo de $1^2+2^2+\\cdots+2026^2$ al dividir entre $3$?",
+        "difficulty": 1300,
+        "topic": "Teoría de números",
+        "subtopic": "residuos y congruencias",
+        "options": [
+            "$2$",
+            "$1351$",
+            "$1$",
+            "$0$"
+        ],
+        "correct_option": "$1$"
+    },
+    {
+        "id": "OLI10-PR-aff0c9d2e3",
+        "content": "Al variar el entero $n$, ¿cuál es el conjunto de todos los residuos posibles de $n^2+n+1$ al dividir entre $5$?",
+        "difficulty": 1250,
+        "topic": "Teoría de números",
+        "subtopic": "residuos y congruencias",
+        "options": [
+            "$\\{0,1,2,3\\}$",
+            "$\\{1,3\\}$",
+            "$\\{0,1,4\\}$",
+            "$\\{1,2,3\\}$"
+        ],
+        "correct_option": "$\\{1,2,3\\}$"
+    },
+    {
+        "id": "OLI10-PR-5181882c39",
+        "content": "¿Cuántos enteros $n$ entre $1$ y $120$, incluidos ambos, cumplen $n^2\\equiv1\\pmod8$?",
+        "difficulty": 1400,
+        "topic": "Teoría de números",
+        "subtopic": "residuos y congruencias",
+        "options": [
+            "$60$",
+            "$30$",
+            "$15$",
+            "$120$"
+        ],
+        "correct_option": "$60$"
+    },
+    {
+        "id": "OLI10-PR-4b76c062ea",
+        "content": "Los tres números $p$, $p+10$ y $p+14$ son primos positivos. ¿Cuál es $p$?",
+        "difficulty": 1200,
+        "topic": "Teoría de números",
+        "subtopic": "primos y factorización",
+        "options": [
+            "$7$",
+            "$3$",
+            "$2$",
+            "$5$"
+        ],
+        "correct_option": "$3$"
+    },
+    {
+        "id": "OLI10-PR-12c91591d6",
+        "content": "¿Cuál es el menor entero positivo $N$ que es un cuadrado perfecto y para el cual $N/18$ es un cubo perfecto entero?",
+        "difficulty": 1500,
+        "topic": "Teoría de números",
+        "subtopic": "primos y factorización",
+        "options": [
+            "$486$",
+            "$104976$",
+            "$144$",
+            "$36$"
+        ],
+        "correct_option": "$144$"
+    },
+    {
+        "id": "OLI10-PR-de17055572",
+        "content": "¿Cuántos enteros positivos menores que $100$ son divisibles por $4$ y tienen exactamente seis divisores positivos?",
+        "difficulty": 1500,
+        "topic": "Teoría de números",
+        "subtopic": "primos y factorización",
+        "options": [
+            "$8$",
+            "$24$",
+            "$12$",
+            "$9$"
+        ],
+        "correct_option": "$9$"
+    },
+    {
+        "id": "OLI10-PR-48c4dd08c3",
+        "content": "Un entero positivo $N$ tiene exactamente tres factores primos distintos. El producto de todos sus divisores positivos es $N^6$. ¿Cuál es el menor valor de $N$?",
+        "difficulty": 1550,
+        "topic": "Teoría de números",
+        "subtopic": "primos y factorización",
+        "options": [
+            "$60$",
+            "$30$",
+            "$72$",
+            "$120$"
+        ],
+        "correct_option": "$60$"
+    },
+    {
+        "id": "OLI10-PR-2396b36edf",
+        "content": "¿Cuántas parejas de enteros positivos $(a,b)$ con $a<b$ cumplen $\\operatorname{MCD}(a,b)=12$ y $\\operatorname{MCM}(a,b)=720$?",
+        "difficulty": 1400,
+        "topic": "Teoría de números",
+        "subtopic": "MCD y MCM",
+        "options": [
+            "$3$",
+            "$4$",
+            "$6$",
+            "$8$"
+        ],
+        "correct_option": "$4$"
+    },
+    {
+        "id": "OLI10-PR-eebf158f60",
+        "content": "Para un entero positivo par $n$, ¿cuál es $\\operatorname{MCD}(n^2-1,n^2+2n+1)$?",
+        "difficulty": 1450,
+        "topic": "Teoría de números",
+        "subtopic": "MCD y MCM",
+        "options": [
+            "$(n+1)^2$",
+            "$1$",
+            "$n+1$",
+            "$2(n+1)$"
+        ],
+        "correct_option": "$n+1$"
+    },
+    {
+        "id": "OLI10-PR-b0b66acc83",
+        "content": "Dos enteros positivos tienen MCD $18$ y MCM $540$. ¿Cuál es el menor valor posible de su suma?",
+        "difficulty": 1450,
+        "topic": "Teoría de números",
+        "subtopic": "MCD y MCM",
+        "options": [
+            "$558$",
+            "$306$",
+            "$234$",
+            "$198$"
+        ],
+        "correct_option": "$198$"
+    },
+    {
+        "id": "OLI10-PR-648cb0f600",
+        "content": "¿Cuántos divisores positivos $d$ de $360$ cumplen $\\operatorname{MCD}(d,72)=8$?",
+        "difficulty": 1300,
+        "topic": "Teoría de números",
+        "subtopic": "MCD y MCM",
+        "options": [
+            "$2$",
+            "$4$",
+            "$6$",
+            "$24$"
+        ],
+        "correct_option": "$2$"
+    },
+    {
+        "id": "OLI10-PR-f8e2559ce8",
+        "content": "¿Cuántos números decimales de tres cifras tienen suma de cifras $18$ y son divisibles por $11$?",
+        "difficulty": 1350,
+        "topic": "Teoría de números",
+        "subtopic": "cifras y sistemas de numeración",
+        "options": [
+            "$90$",
+            "$9$",
+            "$10$",
+            "$8$"
+        ],
+        "correct_option": "$9$"
+    },
+    {
+        "id": "OLI10-PR-dfdf4d9269",
+        "content": "Considera todos los enteros cuya escritura en base $2$ tiene exactamente seis cifras y se lee igual de izquierda a derecha que de derecha a izquierda. ¿Cuánto suman esos enteros, en base decimal?",
+        "difficulty": 1400,
+        "topic": "Teoría de números",
+        "subtopic": "cifras y sistemas de numeración",
+        "options": [
+            "$16$",
+            "$63$",
+            "$192$",
+            "$96$"
+        ],
+        "correct_option": "$192$"
+    },
+    {
+        "id": "OLI10-PR-e1816d1c4e",
+        "content": "Un número decimal $N$ de tres cifras y el número $R$ que se obtiene invirtiéndolas tienen ambos tres cifras. ¿Cuántos valores de $N$ cumplen $N-R=396$?",
+        "difficulty": 1400,
+        "topic": "Teoría de números",
+        "subtopic": "cifras y sistemas de numeración",
+        "options": [
+            "$60$",
+            "$5$",
+            "$100$",
+            "$50$"
+        ],
+        "correct_option": "$50$"
+    },
+    {
+        "id": "OLI10-PR-4f4eed37aa",
+        "content": "Para cada número decimal de tres cifras, se escribe dos veces seguida su misma secuencia de cifras, formando un número de seis cifras. ¿Cuál es el MCD de todos los números así obtenidos?",
+        "difficulty": 1400,
+        "topic": "Teoría de números",
+        "subtopic": "cifras y sistemas de numeración",
+        "options": [
+            "$1001$",
+            "$999$",
+            "$111111$",
+            "$1000$"
+        ],
+        "correct_option": "$1001$"
+    },
+    {
+        "id": "OLI10-PR-58a9d5a7b1",
+        "content": "¿Cuántas parejas de enteros positivos $(x,y)$ con $x\\le y$ satisfacen $\\dfrac1x+\\dfrac1y=\\dfrac16$?",
+        "difficulty": 1450,
+        "topic": "Teoría de números",
+        "subtopic": "ecuaciones en enteros",
+        "options": [
+            "$1$",
+            "$5$",
+            "$9$",
+            "$4$"
+        ],
+        "correct_option": "$5$"
+    },
+    {
+        "id": "OLI10-PR-4e963b7da1",
+        "content": "¿Cuántas parejas de enteros positivos $(x,y)$ con $x>y$ satisfacen $x^2-y^2=105$?",
+        "difficulty": 1400,
+        "topic": "Teoría de números",
+        "subtopic": "ecuaciones en enteros",
+        "options": [
+            "$3$",
+            "$1$",
+            "$4$",
+            "$8$"
+        ],
+        "correct_option": "$4$"
+    },
+    {
+        "id": "OLI10-PR-452f547e20",
+        "content": "Tres enteros positivos $x\\le y\\le z$ cumplen $x+y+z=20$ y $x^2+y^2+z^2=138$. ¿Cuánto vale $xyz$?",
+        "difficulty": 1500,
+        "topic": "Teoría de números",
+        "subtopic": "ecuaciones en enteros",
+        "options": [
+            "$138$",
+            "$288$",
+            "$294$",
+            "$280$"
+        ],
+        "correct_option": "$280$"
+    },
+    {
+        "id": "OLI10-PR-a6e37d9a18",
+        "content": "¿Cuántas parejas de enteros positivos $(x,y)$ satisfacen $2x+3y=101$ y $x<y$?",
+        "difficulty": 1350,
+        "topic": "Teoría de números",
+        "subtopic": "ecuaciones en enteros",
+        "options": [
+            "$7$",
+            "$17$",
+            "$13$",
+            "$6$"
+        ],
+        "correct_option": "$7$"
     }
 ]

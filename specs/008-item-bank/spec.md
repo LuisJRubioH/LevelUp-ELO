@@ -68,6 +68,8 @@ wrong item can be taken out of circulation without losing anyone's history.
 - `src/domain/bank/nuevos_10_11.py` — the builder's new 10.° and 11.° questions: their checks,
   ids, tags and images (deliveries PC, TG)
 - `src/domain/bank/trigonometria.py` — how the 10.° course's bank is composed (delivery TG)
+- `src/domain/bank/olympiad_practice.py` — the olympiad's practice questions of encargo 04: their
+  closed lists, checks, ids and images (delivery OP)
 - `scripts/build_trigonometria_bank.py` — the 10.° course's generator and its `--check` (delivery
   TG)
 - `items/source/mapa_10_11/trigonometria_base.json` — the 10.° course's items from before TG, where
@@ -98,6 +100,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **PC** | The 11.° Colegio course «Precálculo y cálculo» (owner, 2026-12-09, D3): its bank written by a generator CI checks byte for byte, from the `calculo_diferencial` items the builder assigned to 11.° — copied under their own ids with the map's topic and subtopic, so `calculo_diferencial` stays a Universidad course — and the new 11.° questions of encargo 03, with an id from the question itself; every item on the 11.° map's closed lists | closed |
 | **O11** | Olimpiada 11.° takes from «Precálculo y cálculo» its topics «Números reales y desigualdades» and «Funciones» — limits and derivatives stay for the school year (owner, 2026-12-08); a Colegio course can lend an olympiad grade only some of its topics | closed |
 | **TG** | The 10.° course's bank written by a generator CI checks byte for byte: its items from before, kept verbatim as its base, then the builder's new 10.° questions of encargo 03 — 20 oblique triangles and 40 of analytic geometry and conics, each key reviewed by the planner — with an id from the question itself and their figures as WebP; Olimpiada 10.° and 11.° copy them | closed |
+| **OP** | The olympiad's own practice questions (encargo 04: number theory, counting and probability, geometry, algebra and functions, logic) enter Olimpiada 10.° and 11.° through the olympiad generator, batch by batch, each key reviewed by the planner: not reserved, with an id from the question itself, on the encargo's closed lists, a question with a doubt waiting outside; first batch, 25 number-theory questions for 10.° | closed |
 | **IM** | The olympiad's unseen questions imported by the admin from the committee's JSON file and images, without a change to the repository: each in the olympiad course of its grade, reserved; reviewed before anything is stored; stored in one transaction, the same file twice storing nothing; additive `items.imported_at`, `items.imported_by` and `imported_item_images` (both engines, `SCHEMA_VERSION` 18) | closed |
 
 ## Clarifications
@@ -261,6 +264,22 @@ request that completes a delivery marks it closed and fills all its rows.
   edit; ids `TG10-` and a hash, as PC's. The base is where a correction to an old item is made.
 - A `duda` that is null or empty is no doubt (the builder's checker writes `null` once a doubt is
   resolved).
+
+### Session 2026-12-09 (delivery OP)
+
+- Where do encargo 04's practice questions go? → in the olympiad course of their grade, not in the
+  Semillero banks (planner, 2026-12-09; MALLAS § 5 corrected): the Semillero banks are one per
+  subject and the olympiad already copies them, so a question written for the olympiad would enter
+  twice, once with an id no student needs. The olympiad generator adds them after the course's own
+  items.
+- Reserved? → no: a student trains with them (encargo 04). The committee's unseen questions stay
+  the only reserved ones (FR-035, FR-050).
+- Ids → `OLI<g>-PR-` and a hash of topic, statement and options, as S11's: a batch can be
+  reordered or split. No bank id starts with `PR-`, so a practice id never looks like a copy.
+- A published practice id no batch yields stays, retired, as the bank last held it (FR-011): the
+  olympiad generator rebuilds a copy from its source, but a practice question has none in the bank.
+- The first batch (builder, `constructor-delivery-02.json`): 25 number-theory questions for 10.°.
+  The planner solved every key and checked each by exhaustive search: none wrong, no doubt.
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -518,6 +537,25 @@ hand.
 2. **US14-AS2** — **Given** the new bank, **When** the olympiad generator runs, **Then**
    Olimpiada 10.° and 11.° hold a copy of each new question.
 
+### User Story 15 - The olympiad trains its own topics (Priority: P1) — OP
+
+**Why this priority**: Olimpiada 10.° and 11.° were, but for one question per topic, copies of
+their Colegio courses; number theory, counting, geometry and logic — what an olympiad asks — had
+nothing to train on.
+
+**Independent Test**: the olympiad generator, run on a batch, writes each question into its
+grade's olympiad bank on the encargo's closed lists; `--check` fails when the bank was edited by
+hand.
+
+**Acceptance Scenarios**:
+
+1. **US15-AS1** — **Given** a batch of encargo 04 for 10.°, **When** the olympiad generator runs,
+   **Then** `olimpiada_10` holds each of its questions without a doubt as `OLI10-PR-…` with its
+   statement, answer, difficulty, topic and subtopic, not reserved, and `olimpiada_11` none of
+   them.
+2. **US15-AS2** — **Given** a question with a doubt, **When** the generator runs, **Then** it is
+   listed and left out of the bank.
+
 ### Edge Cases
 
 - **An exam already started with an item retired since**: the item is graded as it was served;
@@ -774,6 +812,24 @@ hand.
 - **FR-078** [CHANGE]: Every new 10.° question shall be on the 10.° map (FR-070), and Olimpiada
   10.° and 11.° shall copy it as they copy the rest of the course (FR-038).
 
+**The olympiad's practice questions (OP)**
+
+- **FR-079** [CHANGE]: Each question of `items/source/olimpiada_semillero/olimpiada_<g>_<tema>_<nn>.json`
+  (g 10 or 11; encargo 04) without a non-empty `duda` shall enter `olimpiada_<g>` after the course's
+  own items (FR-038), not reserved, with id `OLI<g>-PR-` and a hash of its topic, statement and
+  options, its statement, options, answer, difficulty, topic and subtopic, and its image as WebP
+  under `items/assets/olimpiada/`; its solution, named errors and source stay in the source. The
+  generator shall refuse — naming the file and position — a question with an unknown field, of
+  another grade or topic than its file, without four distinct options, whose answer is not one of
+  them, whose difficulty breaks FR-010, whose image is unknown, or a repeated one, and a file not
+  named like a batch; a question with `duda` it shall list and leave out. `--check` shall fail when
+  an image a bank names is missing.
+- **FR-080** [CHANGE]: Every practice question shall carry one of encargo 04's five topics and a
+  subtopic of its closed list, and the institutions' report shall read each topic as a thinking.
+- **FR-081** [CHANGE]: A published practice id no batch yields shall stay in its olympiad bank,
+  retired, as the bank last held it (FR-011); one the bank does not hold either shall stop the
+  build.
+
 **Unseen questions imported by the admin (IM)**
 
 - **FR-050** [CHANGE]: The system shall let the admin import a JSON file — a list of questions, or
@@ -965,3 +1021,8 @@ closes their delivery.
 | FR-076 | TG | `tests/unit/scripts/test_spec008_tg_bank.py::test_spec008_tg_the_base_comes_first_as_written`<br>`tests/unit/scripts/test_spec008_tg_bank.py::test_spec008_tg_the_script_writes_and_checks_the_bank`<br>`tests/unit/scripts/test_spec008_tg_bank.py::test_spec008_tg_the_committed_bank_is_the_generators_output`<br>`tests/unit/scripts/test_spec008_tg_bank.py::test_spec008_tg_a_published_item_never_leaves` |
 | FR-077 | TG | `tests/unit/scripts/test_spec008_tg_bank.py::test_spec008_tg_a_new_question_enters_with_its_id_tag_and_image`<br>`tests/unit/scripts/test_spec008_tg_bank.py::test_spec008_tg_a_new_question_is_checked_against_the_10_map`<br>`tests/unit/scripts/test_spec008_tg_bank.py::test_spec008_tg_a_published_item_never_leaves`<br>`tests/unit/scripts/test_spec008_tg_bank.py::test_spec008_tg_the_script_writes_and_checks_the_bank` |
 | FR-078 | TG | `tests/unit/scripts/test_spec008_tg_bank.py::test_spec008_tg_encargo_03_fills_the_two_empty_topics`<br>`tests/unit/scripts/test_spec008_tg_bank.py::test_spec008_tg_a_new_question_is_checked_against_the_10_map`<br>`tests/unit/scripts/test_spec008_tg_bank.py::test_spec008_tg_the_olympiads_copy_the_new_questions` |
+| US15-AS1 | OP | `tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_a_practice_question_enters_its_grades_olympiad`<br>`tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_the_committed_banks_hold_every_reviewed_question` |
+| US15-AS2 | OP | `tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_a_doubt_waits_outside_the_bank`<br>`tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_the_script_writes_the_images_and_checks_them` |
+| FR-079 | OP | `tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_a_practice_question_enters_its_grades_olympiad`<br>`tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_the_id_follows_the_question_not_its_place`<br>`tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_a_practice_question_is_checked`<br>`tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_a_repeated_question_or_a_bad_file_name_is_a_problem`<br>`tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_a_doubt_waits_outside_the_bank`<br>`tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_the_script_writes_the_images_and_checks_them`<br>`tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_the_committed_banks_hold_every_reviewed_question`<br>`tests/unit/scripts/test_build_olympiad_bank.py::test_spec008_o_the_committed_olympiad_banks_pass_the_check` |
+| FR-080 | OP | `tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_a_practice_question_is_checked`<br>`tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_the_committed_banks_hold_every_reviewed_question`<br>`tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_the_report_reads_each_practice_topic` |
+| FR-081 | OP | `tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_a_published_practice_item_never_leaves`<br>`tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_the_script_writes_the_images_and_checks_them` |

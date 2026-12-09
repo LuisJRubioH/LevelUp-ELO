@@ -269,7 +269,10 @@ medio, elasticidad) se quedan solo en ese curso.
 Decisión (dueño, 2026-12-08): **Olimpiada 11.°** suma, del curso nuevo de 11.°, solo los temas
 **Números reales y desigualdades** y **Funciones**; límites y derivadas quedan para el año
 escolar. Olimpiada 10.° sigue con Trigonometría (ya reagrupada, cónicas incluidas) y Álgebra
-básica. Lo propio de olimpiada, en los bancos Semillero de cada grado:
+básica. Lo propio de olimpiada va en el **curso de Olimpiada** de cada grado, no en los bancos
+Semillero (planeador, 2026-12-09, spec 008 OP: los bancos Semillero son por asignatura y la
+olimpiada ya los copia; una pregunta escrita para la olimpiada entra una vez, con su id
+`OLI<g>-PR-…`, en el curso donde se entrena):
 
 | Tema | Por qué | Meta por grado |
 |---|---|---|
@@ -318,6 +321,8 @@ Proporción de demanda por tema, tomada de Saber 11 (§ 1.3): unas **34 % de int
      entrega TG: `trigonometria` pasa a generador (base + nuevas), 164 ítems;
    - ~~añadir a `OLYMPIAD_COLEGIO["11"]` sus dos temas~~ — entrega O11: `OLYMPIAD_TOPICS` presta a
      Olimpiada 11.° los 55 ítems de reales y funciones del curso de 11.°.
+   - llevar a Olimpiada 10.° y 11.° las preguntas de práctica del encargo 04 — entrega OP: lote
+     por lote, por el generador de olimpiada; 10.°: Teoría de números (25) ya está.
 3. Catálogo de **errores nombrados por subtema** (cada opción incorrecta es un error concreto,
    Implementacion/CABOS_SUELTOS.md D4) y plantillas de ítem para lo que el libro no trae.
 4. Ítems difíciles de olimpiada y de cónicas; revisión de todo lo que produzca el constructor.

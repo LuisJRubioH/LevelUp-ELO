@@ -9,7 +9,8 @@ Estándares Básicos de Competencias (MEN, 2006): sixth–seventh, eighth–nint
 2026-12-01). An item id never changes course (FR-011), so every item is a copy with its own id,
 `OLI<g>-<source id>`, written by `scripts/build_olympiad_bank.py`; the course's own items — the
 unseen questions of its tests, usually `"reserved": true` (FR-035) — come from
-`items/source/olimpiada/olimpiada_<g>.json`. A Colegio course may lend only some of its topics
+`items/source/olimpiada/olimpiada_<g>.json`, and its practice questions (spec 008 OP) from
+`items/source/olimpiada_semillero/` (`src/domain/bank/olympiad_practice.py`). A Colegio course may lend only some of its topics
 (`OLYMPIAD_TOPICS`, spec 008 O11). Pure: no I/O.
 """
 
@@ -107,6 +108,8 @@ def compose(
     own: list[dict],
     published: list[str],
     every_item: dict[str, dict],
+    practice: list[dict] = (),
+    previous: dict[str, dict] | None = None,
 ) -> tuple[list[dict], list[str]]:
     """The bank of `olimpiada_<grade>` and its problems.
 
@@ -115,7 +118,9 @@ def compose(
     own item by id. A reserved source item is not copied (it is its own course's unseen question);
     a retired one is copied retired. A published id the composition no longer yields stays,
     retired, rebuilt from its source (FR-011: an id never leaves the bank); one that cannot be
-    rebuilt is a problem."""
+    rebuilt is a problem. `practice` are the course's practice questions (spec 008 OP), after its
+    own items; a published practice id no batch yields stays, retired, as `previous` (the bank as
+    last written) holds it."""
     bank: list[dict] = []
     problems: list[str] = []
     prefix = copy_id(grade, "")
@@ -131,10 +136,14 @@ def compose(
                 f"{ident or '<sin id>'}: un ítem propio de la olimpiada se llama {prefix}…"
             )
         bank.append(dict(item))
+    bank += [dict(item) for item in practice]
 
     produced = {item["id"] for item in bank}
     for ident in published:
         if ident in produced:
+            continue
+        if ident.startswith(copy_id(grade, "PR-")) and ident in (previous or {}):
+            bank.append({**previous[ident], "retired": True})
             continue
         source = every_item.get(ident[len(prefix) :]) if ident.startswith(prefix) else None
         if source is None:
