@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "En un triángulo $ABC$, los puntos $M$ y $N$ son los puntos medios de $AB$ y $AC$. El cuadrilátero $MBCN$ tiene área $36$. ¿Cuál es el área del triángulo $ABC$?",
+      "options": [
+        "$48$",
+        "$36$",
+        "$144$",
+        "$72$"
+      ],
+      "correct_option": "$48$",
+      "difficulty": 1200,
+      "distractores": {
+        "$36$": "Usa el área del cuadrilátero como si fuera la del triángulo completo.",
+        "$144$": "Considera que el cuadrilátero, y no el triángulo pequeño, ocupa un cuarto del total.",
+        "$72$": "Supone que el segmento de puntos medios divide el área en dos mitades."
+      },
+      "solucion": "El triángulo $AMN$ es semejante al original con razón de longitudes $1/2$, de modo que ocupa $1/4$ de su área. El cuadrilátero ocupa los otros $3/4$. Si el área total es $S$, entonces $3S/4=36$ y $S=48$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "De un rectángulo de lados $14$ y $10$ se recorta en cada esquina un triángulo rectángulo isósceles cuyos dos catetos miden $2$ y están sobre los lados del rectángulo. ¿Cuál es el perímetro de la figura que queda?",
+      "options": [
+        "$16 \\sqrt{2} + 32$",
+        "$8 \\sqrt{2} + 32$",
+        "$48$",
+        "$8 \\sqrt{2} + 40$"
+      ],
+      "correct_option": "$8 \\sqrt{2} + 32$",
+      "difficulty": 1400,
+      "distractores": {
+        "$48$": "Supone que recortar las esquinas conserva el perímetro del rectángulo.",
+        "$8 \\sqrt{2} + 40$": "Resta solo un cateto por esquina en lugar de los dos que se eliminan.",
+        "$16 \\sqrt{2} + 32$": "Duplica la hipotenusa de cada triángulo recortado."
+      },
+      "solucion": "El perímetro inicial es $2(14+10)=48$. En cada esquina desaparecen dos segmentos de longitud 2, pero aparece una hipotenusa de longitud $2\\sqrt2$. Las cuatro esquinas cambian el perímetro en $-16+8\\sqrt2$, por lo que queda $32+8\\sqrt2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Un punto interior de un triángulo equilátero está a distancias perpendiculares $1$, $2$ y $3$ de sus tres lados. ¿Cuál es el área del triángulo?",
+      "options": [
+        "$18$",
+        "$6$",
+        "$12 \\sqrt{3}$",
+        "$6 \\sqrt{3}$"
+      ],
+      "correct_option": "$12 \\sqrt{3}$",
+      "difficulty": 1500,
+      "distractores": {
+        "$6 \\sqrt{3}$": "Usa la mitad de la longitud correcta del lado al calcular el área.",
+        "$18$": "Toma la suma de las distancias como longitud del lado en lugar de como altura.",
+        "$6$": "Suma las tres distancias y presenta esa longitud como un área."
+      },
+      "solucion": "Si el lado mide $a$, unir el punto con los vértices descompone el área en tres triángulos con base $a$. Su suma es $a(1+2+3)/2=3a$. El área del equilátero también es $ah/2$, así que su altura es $h=6$. Como $h=a\\sqrt3/2$, se tiene $a=4\\sqrt3$ y el área es $3a=12\\sqrt3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "El punto $P$ está dentro del rectángulo $ABCD$, cuyos vértices están nombrados en orden. Las áreas de $PAB$, $PCD$ y $PBC$ son $12$, $18$ y $10$, respectivamente. ¿Cuál es el área de $PDA$?",
+      "options": [
+        "$40$",
+        "$8$",
+        "$30$",
+        "$20$"
+      ],
+      "correct_option": "$20$",
+      "difficulty": 1300,
+      "distractores": {
+        "$40$": "Suma las tres áreas dadas y no usa la igualdad de las sumas opuestas.",
+        "$8$": "Resta el área de PBC solo de PCD en lugar de la suma opuesta.",
+        "$30$": "Da la suma de PAB y PCD sin retirar el área de PBC."
+      },
+      "solucion": "Los triángulos de bases opuestas $AB$ y $CD$ suman la mitad del rectángulo, porque sus alturas suman la distancia entre esos lados. Lo mismo pasa con las bases $BC$ y $DA$. Por ello $[PBC]+[PDA]=[PAB]+[PCD]=30$, de donde $[PDA]=20$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "En un cuadrado $ABCD$ de lado $11$, se toman $E$ en $AB$, $F$ en $BC$, $G$ en $CD$ y $H$ en $DA$ de modo que $AE=BF=CG=DH=3$. ¿Cuál es el área del cuadrilátero $EFGH$?",
+      "options": [
+        "$73$",
+        "$64$",
+        "$48$",
+        "$25$"
+      ],
+      "correct_option": "$73$",
+      "difficulty": 1200,
+      "distractores": {
+        "$64$": "Trata el cuadrilátero inclinado como un cuadrado de lado 8.",
+        "$48$": "Entrega el área total de los cuatro triángulos retirados.",
+        "$25$": "Resta dos veces 3 al lado y eleva 5 al cuadrado."
+      },
+      "solucion": "Alrededor de $EFGH$ quedan cuatro triángulos rectángulos, cada uno con catetos $3$ y $8$. Su área total es $4\\cdot(3\\cdot8/2)=48$. El cuadrado original tiene área $121$, así que el cuadrilátero ocupa $121-48=73$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Un trapecio $ABCD$, con los vértices en orden, tiene bases paralelas $AB=14$ y $CD=6$, y área $100$. Sus diagonales se cortan en $O$. ¿Cuál es el área de $AOB$?",
+      "options": [
+        "$98$",
+        "$49$",
+        "$9$",
+        "$70$"
+      ],
+      "correct_option": "$49$",
+      "difficulty": 1450,
+      "distractores": {
+        "$9$": "Calcula el triángulo apoyado en la base menor en lugar del apoyado en AB.",
+        "$70$": "Aplica la razón de longitudes 14 sobre 20 directamente al área total.",
+        "$98$": "Multiplica la base por la altura del triángulo sin dividir entre dos."
+      },
+      "solucion": "Los triángulos $AOB$ y $COD$ son semejantes, con razón $14:6$. Sus alturas respecto de las bases también están en esa razón y suman la altura $h$ del trapecio. Como $100=(14+6)h/2$, resulta $h=10$ y la altura de $AOB$ es $7$. Su área es $14\\cdot7/2=49$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "En el triángulo $ABC$, un segmento $DE$ paralelo a $BC$ une $D$ en $AB$ con $E$ en $AC$. Se sabe que $DE=6$, $BC=10$ y que el cuadrilátero $DBCE$ tiene área $32$. ¿Cuál es el área de $ABC$?",
+      "options": [
+        "$200$",
+        "$32$",
+        "$50$",
+        "$80$"
+      ],
+      "correct_option": "$50$",
+      "difficulty": 1300,
+      "distractores": {
+        "$80$": "Usa la razón lineal tres quintos como razón de áreas.",
+        "$200$": "Eleva al cuadrado el complemento de la razón lineal en vez de restar la razón de áreas.",
+        "$32$": "Omite el triángulo ADE y conserva solo el área del cuadrilátero."
+      },
+      "solucion": "Por semejanza, el área de $ADE$ es $(6/10)^2=9/25$ del área total. El cuadrilátero ocupa $16/25$. Si $S$ es el área de $ABC$, entonces $(16/25)S=32$, de donde $S=50$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "En un triángulo rectángulo, la altura trazada desde el ángulo recto divide la hipotenusa en segmentos de longitudes $9$ y $16$. ¿Cuál es el radio de la circunferencia inscrita?",
+      "options": [
+        "$12$",
+        "$10$",
+        "$\\frac{25}{2}$",
+        "$5$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1350,
+      "distractores": {
+        "$12$": "Entrega la altura sobre la hipotenusa en lugar del radio inscrito.",
+        "$10$": "Calcula el exceso de la suma de catetos sobre la hipotenusa pero no lo divide entre dos.",
+        "$\\frac{25}{2}$": "Da el radio de la circunferencia circunscrita, la mitad de la hipotenusa."
+      },
+      "solucion": "La hipotenusa mide $25$. La semejanza de los triángulos da catetos $\\sqrt{25\\cdot9}=15$ y $\\sqrt{25\\cdot16}=20$. El radio inscrito en un triángulo rectángulo es $(a+b-c)/2$, de modo que vale $(15+20-25)/2=5$. También el área $150$ dividida entre el semiperímetro $30$ da $5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "En un triángulo $ABC$, $D$ es el punto medio de $BC$ y $E$ está en $AC$ con $AE:EC=2:1$. Las rectas $AD$ y $BE$ se cortan en $P$. ¿Cuál es la razón $AP:PD$?",
+      "options": [
+        "$4$",
+        "$2$",
+        "$3$",
+        "$1$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1500,
+      "distractores": {
+        "$2$": "Aplica la razón del baricentro aunque BE no es una mediana.",
+        "$3$": "Usa la suma de las partes de AE y EC sin incorporar que D es punto medio.",
+        "$1$": "Supone que las dos cevianas se cortan en el punto medio de AD."
+      },
+      "solucion": "Aplicamos Menelao al triángulo $ADC$ con la transversal $P,E,B$, donde $B$ está en la prolongación de $CD$. Se obtiene $(DP/PA)(AE/EC)(CB/BD)=1$. Los dos últimos factores son $2$ y $2$, por lo que $DP/PA=1/4$ y $AP:PD=4:1$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "El triángulo $ABC$ tiene área $90$. Un punto $D$ en $BC$ cumple $BD:DC=1:2$. La paralela a $AB$ por $D$ corta $AC$ en $E$. ¿Cuál es el área de $ADE$?",
+      "options": [
+        "$50$",
+        "$20$",
+        "$40$",
+        "$30$"
+      ],
+      "correct_option": "$20$",
+      "difficulty": 1450,
+      "distractores": {
+        "$40$": "Entrega el área del triángulo CDE en vez de ADE.",
+        "$30$": "Usa solo la fracción AE sobre AC y no la altura correspondiente al punto D.",
+        "$50$": "Resta CDE al triángulo completo y conserva también el triángulo ABD."
+      },
+      "solucion": "La semejanza de $CDE$ y $CBA$ da $CE/CA=CD/CB=2/3$, así que $AE/AC=1/3$. Los triángulos $ADC$ y $ABC$ comparten altura desde $A$, luego $[ADC]=(2/3)90=60$. Dentro de $ADC$, los triángulos $ADE$ y $ADC$ comparten altura desde $D$ sobre $AC$, por lo que $[ADE]=(AE/AC)60=20$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Un cuadrilátero convexo $ABCD$ está inscrito en una circunferencia y cumple $AB=BC$, $CD=DA$ y $\\angle ABC=110^\\circ$. ¿Cuánto mide $\\angle BCD$, en grados?",
+      "options": [
+        "$110$",
+        "$55$",
+        "$90$",
+        "$70$"
+      ],
+      "correct_option": "$90$",
+      "difficulty": 1350,
+      "distractores": {
+        "$70$": "Da el ángulo ADC, suplementario del ángulo ABC, en lugar de BCD.",
+        "$110$": "Supone que los ángulos vecinos B y C son iguales por las dos parejas de lados iguales.",
+        "$55$": "Divide por dos el ángulo inscrito ABC como si fuera un ángulo central."
+      },
+      "solucion": "Los triángulos $ABD$ y $CBD$ tienen iguales sus tres lados correspondientes: $AB=CB$, $AD=CD$ y $BD$ es común. Así, los ángulos en $A$ y $C$ son iguales. Al ser opuestos en un cuadrilátero cíclico, suman $180^\\circ$; cada uno mide $90^\\circ$. El dato de $110^\\circ$ es compatible y determina $70^\\circ$ en $D$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "La tangente a una circunferencia en $A$ forma un ángulo agudo de $35^\\circ$ con la cuerda $AB$. El punto $C$ pertenece al arco menor $AB$, sin ser un extremo. ¿Cuánto mide $\\angle ACB$, en grados?",
+      "options": [
+        "$35$",
+        "$70$",
+        "$110$",
+        "$145$"
+      ],
+      "correct_option": "$145$",
+      "difficulty": 1450,
+      "distractores": {
+        "$35$": "Ubica C en el arco mayor aunque el enunciado lo coloca en el arco menor.",
+        "$70$": "Entrega la medida del arco menor AB en lugar del ángulo inscrito pedido.",
+        "$110$": "Resta de 180 la medida del arco menor sin dividir el arco interceptado entre dos."
+      },
+      "solucion": "El arco menor $AB$ mide $2\\cdot35^\\circ=70^\\circ$. Como $C$ está en ese arco, el ángulo $ACB$ intercepta el arco mayor, de medida $290^\\circ$. Su mitad es $145^\\circ$. Si se colocara C en el arco mayor, se obtendría el otro ángulo, de $35^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Los vértices de un nonágono regular están nombrados $A,B,C,D,E,F,G,H,I$ en orden alrededor de su circunferencia. Las diagonales $AD$ y $BF$ se cortan en $P$. ¿Cuánto mide $\\angle APB$, en grados?",
+      "options": [
+        "$60$",
+        "$120$",
+        "$40$",
+        "$30$"
+      ],
+      "correct_option": "$60$",
+      "difficulty": 1450,
+      "distractores": {
+        "$120$": "Elige el ángulo adyacente suplementario en vez del formado por los rayos PA y PB.",
+        "$40$": "Usa solo el arco AB y no incorpora el arco DF.",
+        "$30$": "Vuelve a dividir entre dos después de aplicar la regla de cuerdas que se cortan."
+      },
+      "solucion": "Cada arco entre vértices consecutivos mide $360^\\circ/9=40^\\circ$. Para el ángulo de cuerdas $APB$ se toman los arcos $AB$ y $DF$, que miden $40^\\circ$ y $80^\\circ$. El ángulo es la semisuma: $(40+80)/2=60^\\circ$. Las diagonales se cruzan porque sus extremos alternan en la circunferencia.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "En una circunferencia, $D$ es el punto medio del arco mayor $AB$ y $C$ es un punto del arco menor $AB$, distinto de sus extremos. Si $\\angle ADB=40^\\circ$, ¿cuánto mide $\\angle ACD$, en grados?",
+      "options": [
+        "$140$",
+        "$70$",
+        "$40$",
+        "$80$"
+      ],
+      "correct_option": "$70$",
+      "difficulty": 1400,
+      "distractores": {
+        "$40$": "Copia el ángulo ADB aunque ACD intercepta otro arco.",
+        "$80$": "Usa la medida del arco menor AB como si fuera el ángulo ACD.",
+        "$140$": "Entrega el arco AD que no contiene C sin tomar su mitad."
+      },
+      "solucion": "El ángulo $ADB$ intercepta el arco menor $AB$, que mide $80^\\circ$. El arco mayor mide $280^\\circ$, y $D$ lo divide en dos arcos de $140^\\circ$. El ángulo $ACD$ intercepta uno de estos arcos, el que no contiene a C, por lo que mide $70^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "El triángulo $ABC$ tiene ángulos $A=50^\\circ$, $B=60^\\circ$ y $C=70^\\circ$. Su incentro es $I$, y la bisectriz interna de $A$ vuelve a cortar la circunferencia circunscrita en $D$. ¿Cuánto mide $\\angle BID$, en grados?",
+      "options": [
+        "$35$",
+        "$65$",
+        "$55$",
+        "$125$"
+      ],
+      "correct_option": "$55$",
+      "difficulty": 1450,
+      "distractores": {
+        "$125$": "Da el ángulo BIA y no usa que ID prolonga el rayo IA.",
+        "$35$": "Entrega la mitad del ángulo C en vez del ángulo entre las bisectrices indicadas.",
+        "$65$": "Usa la mitad del ángulo A donde corresponde la mitad del ángulo C."
+      },
+      "solucion": "En el triángulo $ABI$, los ángulos en $A$ y $B$ son $25^\\circ$ y $30^\\circ$, porque $AI$ y $BI$ son bisectrices. Así $\\angle BIA=125^\\circ$. El orden sobre la bisectriz es $A,I,D$, por lo que los rayos $IA$ e $ID$ son opuestos. Entonces $\\angle BID=180^\\circ-125^\\circ=55^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Dos puntos de observación están en un terreno horizontal, separados $24$ m. El pie de una torre vertical está entre ellos y en la misma recta. Los ángulos de elevación a la cima son $30^\\circ$ y $60^\\circ$. ¿Cuál es la altura de la torre, en metros?",
+      "options": [
+        "$12 \\sqrt{3}$",
+        "$8 \\sqrt{3}$",
+        "$12$",
+        "$6 \\sqrt{3}$"
+      ],
+      "correct_option": "$6 \\sqrt{3}$",
+      "difficulty": 1350,
+      "distractores": {
+        "$12 \\sqrt{3}$": "Resta las distancias al pie de la torre como si los observadores estuvieran al mismo lado.",
+        "$8 \\sqrt{3}$": "Usa los 24 metros como distancia desde el observador de 30 grados hasta el pie.",
+        "$12$": "Sustituye los dos ángulos por 45 grados y divide la separación en mitades."
+      },
+      "solucion": "Si la altura es $h$, las distancias desde el pie hasta los observadores son $h\\cot30^\\circ=h\\sqrt3$ y $h\\cot60^\\circ=h/\\sqrt3$. Deben sumarse, pues el pie está entre ellos: $h(\\sqrt3+1/\\sqrt3)=24$. Esto da $h=6\\sqrt3$ m.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Dos lados de un triángulo suman $12$ y forman entre sí un ángulo de $60^\\circ$. ¿Cuál es la mayor área posible del triángulo?",
+      "options": [
+        "$9 \\sqrt{3}$",
+        "$18 \\sqrt{3}$",
+        "$36 \\sqrt{3}$",
+        "$9$"
+      ],
+      "correct_option": "$9 \\sqrt{3}$",
+      "difficulty": 1400,
+      "distractores": {
+        "$18 \\sqrt{3}$": "Omite el factor un medio de la fórmula del área.",
+        "$36 \\sqrt{3}$": "Asigna longitud 12 a cada lado aunque su suma debe ser 12.",
+        "$9$": "Usa el seno de 30 grados en lugar del seno de 60 grados."
+      },
+      "solucion": "Si los lados son $b,c$, el área es $bc\\sin60^\\circ/2=bc\\sqrt3/4$. La identidad $(b-c)^2\\ge0$ implica $bc\\le(b+c)^2/4=36$, con igualdad cuando $b=c=6$. Por tanto el área máxima es $36\\sqrt3/4=9\\sqrt3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "En un triángulo $APB$ se conoce $AB=12$, $\\angle PAB=15^\\circ$ y $\\angle PBA=30^\\circ$. ¿Cuál es la distancia perpendicular de $P$ a $AB$?",
+      "options": [
+        "$-6 + 6 \\sqrt{3}$",
+        "$-3 + 3 \\sqrt{3}$",
+        "$6 \\sqrt{2}$",
+        "$3 + 3 \\sqrt{3}$"
+      ],
+      "correct_option": "$-3 + 3 \\sqrt{3}$",
+      "difficulty": 1500,
+      "distractores": {
+        "$6 \\sqrt{2}$": "Entrega la longitud AP y no su proyección perpendicular sobre AB.",
+        "$3 + 3 \\sqrt{3}$": "Usa la suma en la identidad del seno de 45 menos 30 grados.",
+        "$-6 + 6 \\sqrt{3}$": "Duplica el seno de 15 grados y por ello duplica la altura."
+      },
+      "solucion": "El ángulo $APB$ mide $135^\\circ$. Por la ley del seno, $AP=12\\sin30^\\circ/\\sin135^\\circ=6\\sqrt2$. La altura buscada es $AP\\sin15^\\circ$. Usar $\\sin15^\\circ=(\\sqrt6-\\sqrt2)/4$ da $6\\sqrt2(\\sqrt6-\\sqrt2)/4=3(\\sqrt3-1)$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Un triángulo rectángulo tiene hipotenusa $10$. Para uno de sus ángulos agudos $\\theta$ se cumple $\\sin\\theta+\\cos\\theta=7/5$. ¿Cuál es su área?",
+      "options": [
+        "$\\frac{49}{2}$",
+        "$6$",
+        "$24$",
+        "$48$"
+      ],
+      "correct_option": "$24$",
+      "difficulty": 1450,
+      "distractores": {
+        "$48$": "Multiplica los catetos pero omite dividir su producto entre dos.",
+        "$\\frac{49}{2}$": "Supone iguales los catetos a partir de su suma y obtiene solo una cota superior.",
+        "$6$": "Usa hipotenusa 5 al tomar por error la mitad del dato."
+      },
+      "solucion": "Elevar al cuadrado la igualdad y usar $\\sin^2\\theta+\\cos^2\\theta=1$ da $2\\sin\\theta\\cos\\theta=49/25-1=24/25$. Los catetos son $10\\sin\\theta$ y $10\\cos\\theta$, así que el área es $50\\sin\\theta\\cos\\theta=50(12/25)=24$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "En un triángulo $ABC$, los lados $a,b$ se oponen a los ángulos $A,B$. Se fija $A=30^\\circ$, $a=5$ y $b=8$. Hay dos triángulos no congruentes compatibles con estos datos. ¿Cuánto suman sus áreas?",
+      "options": [
+        "$8 \\sqrt{3}$",
+        "$6 + 8 \\sqrt{3}$",
+        "$-6 + 8 \\sqrt{3}$",
+        "$16 \\sqrt{3}$"
+      ],
+      "correct_option": "$16 \\sqrt{3}$",
+      "difficulty": 1650,
+      "distractores": {
+        "$8 \\sqrt{3}$": "Entrega la media de las dos áreas en lugar de su suma.",
+        "$6 + 8 \\sqrt{3}$": "Conserva únicamente el triángulo de mayor área y descarta la otra solución.",
+        "$-6 + 8 \\sqrt{3}$": "Conserva únicamente el triángulo de menor área y descarta la otra solución."
+      },
+      "solucion": "Si $c$ es el tercer lado, la ley del coseno en $A$ da $25=64+c^2-8\\sqrt3c$. Las dos raíces positivas son $c=4\\sqrt3+3$ y $c=4\\sqrt3-3$. Cada área vale $bc\\sin A/2=2c$, de modo que suman $2(8\\sqrt3)=16\\sqrt3$. Las dos raíces satisfacen las desigualdades del triángulo.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "La recta $x+y=14$ corta a la circunferencia $x^2+y^2=100$ en los puntos $P$ y $Q$. ¿Cuál es la longitud de la cuerda $PQ$?",
+      "options": [
+        "$2 \\sqrt{2}$",
+        "$14 \\sqrt{2}$",
+        "$4$",
+        "$\\sqrt{2}$"
+      ],
+      "correct_option": "$2 \\sqrt{2}$",
+      "difficulty": 1450,
+      "distractores": {
+        "$14 \\sqrt{2}$": "Mide el segmento entre los cortes de la recta con los ejes en vez de la cuerda.",
+        "$4$": "Suma los cambios absolutos de coordenadas en lugar de usar distancia recta.",
+        "$\\sqrt{2}$": "Entrega la distancia del punto medio de la cuerda a un extremo."
+      },
+      "solucion": "De $(x+y)^2=x^2+y^2+2xy$ se obtiene $196=100+2xy$, luego $xy=48$. Las coordenadas son las raíces de $t^2-14t+48=0$, es decir $6$ y $8$. Así $P=(6,8)$ y $Q=(8,6)$, cuya distancia es $\\sqrt{2^2+(-2)^2}=2\\sqrt2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "Los puntos cuya suma de distancias a $(-3,0)$ y $(3,0)$ es $10$ forman una elipse. ¿Cuál es el área máxima de un rectángulo con lados paralelos a los ejes y sus cuatro vértices sobre esa elipse?",
+      "options": [
+        "$50$",
+        "$40$",
+        "$80$",
+        "$20$"
+      ],
+      "correct_option": "$40$",
+      "difficulty": 1600,
+      "distractores": {
+        "$80$": "Usa a la vez los extremos de ambos semiejes como esquina del rectángulo aunque no están en la elipse.",
+        "$20$": "Calcula dos xy en lugar de cuatro xy para el rectángulo completo.",
+        "$50$": "Trata la elipse como una circunferencia de radio 5 e ignora su distancia focal."
+      },
+      "solucion": "El semieje mayor es $a=5$, la distancia focal es $c=3$ y el otro semieje es $b=\\sqrt{25-9}=4$. Una esquina en el primer cuadrante cumple $x^2/25+y^2/16=1$. Para $u=x/5$, $v=y/4$, se tiene $u^2+v^2=1$ y $2uv\\le1$. El área es $4xy=80uv\\le40$, con igualdad en $u=v=1/\\sqrt2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "En la parábola $y=x^2$ se fija $A=(-2,4)$ y se toma otro punto $B=(t,t^2)$. El punto medio de $AB$ debe pertenecer a la recta $y=2x+6$. ¿Cuál es el producto de los dos valores posibles de $t$?",
+      "options": [
+        "$2$",
+        "$-2$",
+        "$-4$",
+        "$4$"
+      ],
+      "correct_option": "$-4$",
+      "difficulty": 1500,
+      "distractores": {
+        "$4$": "Cambia el signo del término independiente al usar el producto de las raíces.",
+        "$2$": "Entrega la suma de las raíces en lugar de su producto.",
+        "$-2$": "Toma directamente el coeficiente de t como producto de las raíces."
+      },
+      "solucion": "El punto medio es $((t-2)/2,(t^2+4)/2)$. Sustituirlo en la recta da $(t^2+4)/2=t+4$, es decir $t^2-2t-4=0$. Sus raíces son reales y distintas, $1\\pm\\sqrt5$, ninguna igual a $-2$. El producto de las raíces es el término independiente $-4$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "¿Para cuántos valores enteros positivos de $k$ la circunferencia $x^2+y^2=k$ corta a la elipse $x^2/16+y^2/9=1$ en exactamente cuatro puntos reales distintos?",
+      "options": [
+        "$8$",
+        "$7$",
+        "$0$",
+        "$6$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1500,
+      "distractores": {
+        "$8$": "Incluye k igual a 9 y a 16, donde hay solo dos puntos de intersección.",
+        "$7$": "Excluye solo uno de los dos casos de tangencia.",
+        "$0$": "Exige que el radio sea entero aunque se pide entero el cuadrado del radio."
+      },
+      "solucion": "En la elipse, el cuadrado de la distancia al origen va de $9$ a $16$. Para un valor estrictamente intermedio, las ecuaciones determinan $x^2>0$ y $y^2>0$, dando cuatro combinaciones de signos. En los extremos una coordenada es cero y quedan solo dos puntos. Por tanto $9<k<16$, es decir $k=10,11,12,13,14,15$: seis valores.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "La tangente a la hipérbola $xy=12$ en un punto del primer cuadrante forma un triángulo con los dos semiejes positivos. ¿Cuál es el área de ese triángulo?",
+      "options": [
+        "$24$",
+        "$12$",
+        "$48$",
+        "$6$"
+      ],
+      "correct_option": "$24$",
+      "difficulty": 1550,
+      "distractores": {
+        "$12$": "Usa el rectángulo hasta el punto de tangencia en lugar del triángulo hasta los cortes.",
+        "$48$": "Multiplica los dos interceptos y no divide entre dos.",
+        "$6$": "Divide entre dos el producto de las coordenadas del punto y omite que los interceptos se duplican."
+      },
+      "solucion": "Si el punto de tangencia es $(a,b)$, con $ab=12$, su tangente es $x/a+y/b=2$. En efecto, al sustituir $y=b(2-x/a)$ en $xy=ab$ queda $(x-a)^2=0$, una intersección doble. Los cortes con los ejes son $(2a,0)$ y $(0,2b)$. El área del triángulo es $(2a)(2b)/2=2ab=24$, independiente del punto elegido.",
+      "fuente": "propia"
+    }
+  ]
+}
