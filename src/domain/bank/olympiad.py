@@ -9,7 +9,9 @@ Estándares Básicos de Competencias (MEN, 2006): sixth–seventh, eighth–nint
 2026-12-01). An item id never changes course (FR-011), so every item is a copy with its own id,
 `OLI<g>-<source id>`, written by `scripts/build_olympiad_bank.py`; the course's own items — the
 unseen questions of its tests, usually `"reserved": true` (FR-035) — come from
-`items/source/olimpiada/olimpiada_<g>.json`. Pure: no I/O.
+`items/source/olimpiada/olimpiada_<g>.json`, and its practice questions (spec 008 OP) from
+`items/source/olimpiada_semillero/` (`src/domain/bank/olympiad_practice.py`). A Colegio course may lend only some of its topics
+(`OLYMPIAD_TOPICS`, spec 008 O11). Pure: no I/O.
 """
 
 from __future__ import annotations
@@ -29,7 +31,14 @@ OLYMPIAD_COLEGIO: dict[str, tuple[str, ...]] = {
     "8": ("algebra_basica", "evaluar_para_avanzar_8"),
     "9": ("algebra_basica",),
     "10": ("trigonometria", "algebra_basica"),
-    "11": ("trigonometria", "algebra_basica"),
+    "11": ("trigonometria", "algebra_basica", "precalculo_calculo"),
+}
+
+# A Colegio course that lends a grade only some of its topics (spec 008 O11, owner 2026-12-08):
+# Olimpiada 11.° takes from «Precálculo y cálculo» its reals and its functions; limits and
+# derivatives are for the school year. A course not listed lends every topic.
+OLYMPIAD_TOPICS: dict[tuple[str, str], tuple[str, ...]] = {
+    ("11", "precalculo_calculo"): ("Números reales y desigualdades", "Funciones"),
 }
 
 # What a copy carries, in this order: the source's statement, answer, rating keys and image.
@@ -74,6 +83,15 @@ def source_courses(grade: str, semillero_subjects) -> list[str]:
     return semillero + list(OLYMPIAD_COLEGIO[grade])
 
 
+def copied_items(grade: str, course: str, items: list[dict]) -> list[dict]:
+    """The items of `course` the grade's bank copies: all of them, or those of the topics
+    `OLYMPIAD_TOPICS` lists for (grade, course)."""
+    topics = OLYMPIAD_TOPICS.get((grade, course))
+    if topics is None:
+        return list(items)
+    return [item for item in items if item.get("topic") in topics]
+
+
 def _copy(grade: str, item: dict, retired: bool) -> dict:
     copy = {"id": copy_id(grade, item["id"])}
     for field in COPIED_FIELDS:
@@ -90,6 +108,8 @@ def compose(
     own: list[dict],
     published: list[str],
     every_item: dict[str, dict],
+    practice: list[dict] = (),
+    previous: dict[str, dict] | None = None,
 ) -> tuple[list[dict], list[str]]:
     """The bank of `olimpiada_<grade>` and its problems.
 
@@ -98,7 +118,9 @@ def compose(
     own item by id. A reserved source item is not copied (it is its own course's unseen question);
     a retired one is copied retired. A published id the composition no longer yields stays,
     retired, rebuilt from its source (FR-011: an id never leaves the bank); one that cannot be
-    rebuilt is a problem."""
+    rebuilt is a problem. `practice` are the course's practice questions (spec 008 OP), after its
+    own items; a published practice id no batch yields stays, retired, as `previous` (the bank as
+    last written) holds it."""
     bank: list[dict] = []
     problems: list[str] = []
     prefix = copy_id(grade, "")
@@ -114,10 +136,14 @@ def compose(
                 f"{ident or '<sin id>'}: un ítem propio de la olimpiada se llama {prefix}…"
             )
         bank.append(dict(item))
+    bank += [dict(item) for item in practice]
 
     produced = {item["id"] for item in bank}
     for ident in published:
         if ident in produced:
+            continue
+        if ident.startswith(copy_id(grade, "PR-")) and ident in (previous or {}):
+            bank.append({**previous[ident], "retired": True})
             continue
         source = every_item.get(ident[len(prefix) :]) if ident.startswith(prefix) else None
         if source is None:

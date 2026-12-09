@@ -5,7 +5,9 @@ from src.domain.bank.catalogue import course_entry, semillero_grade
 from src.domain.bank.olympiad import (
     OLYMPIAD_COLEGIO,
     OLYMPIAD_GRADES,
+    OLYMPIAD_TOPICS,
     compose,
+    copied_items,
     copy_id,
     olympiad_grade,
     source_courses,
@@ -46,14 +48,14 @@ def test_spec008_o_only_a_semillero_student_of_the_grade_has_it():
 
 
 def test_spec008_o_each_grade_takes_its_semillero_and_its_colegio_group():
-    """FR-038 (user, 2026-12-01): the MEN grade groups."""
+    """FR-038 (user, 2026-12-01): the MEN grade groups; FR-075: 11.° also takes the 11.° course."""
     assert OLYMPIAD_COLEGIO == {
         "6": ("aritmetica_basica",),
         "7": ("aritmetica_basica",),
         "8": ("algebra_basica", "evaluar_para_avanzar_8"),
         "9": ("algebra_basica",),
         "10": ("trigonometria", "algebra_basica"),
-        "11": ("trigonometria", "algebra_basica"),
+        "11": ("trigonometria", "algebra_basica", "precalculo_calculo"),
     }
     assert source_courses("8", ["algebra", "logica"]) == [
         "algebra_semillero_8",
@@ -102,3 +104,20 @@ def test_spec008_o_a_published_id_never_leaves_the_bank():
 
     _, problems = compose("8", [], [], ["OLI8-gone"], {})
     assert problems and "OLI8-gone" in problems[0]
+
+
+def test_spec008_o11_olympiad_11_takes_only_reals_and_functions_from_the_11_course():
+    """FR-075 (owner, 2026-12-08): from «Precálculo y cálculo» the 11.° olympiad copies only the
+    topics «Números reales y desigualdades» and «Funciones»; every other course lends them all."""
+    assert OLYMPIAD_TOPICS == {
+        ("11", "precalculo_calculo"): ("Números reales y desigualdades", "Funciones"),
+    }
+    items = [
+        {"id": "a", "topic": "Números reales y desigualdades"},
+        {"id": "b", "topic": "Funciones"},
+        {"id": "c", "topic": "La derivada"},
+        {"id": "d", "topic": "Límites y continuidad"},
+    ]
+    assert [i["id"] for i in copied_items("11", "precalculo_calculo", items)] == ["a", "b"]
+    assert copied_items("11", "trigonometria", items) == items
+    assert copied_items("10", "precalculo_calculo", items) == items

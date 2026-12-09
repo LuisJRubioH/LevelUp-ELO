@@ -2114,6 +2114,79 @@ class PostgresRepository:
         finally:
             self.put_connection(conn)
 
+    def split_topic_ratings(self, splitting: dict, apply: bool = False) -> int:
+        """Spec 008 RG (owner, 2026-12-09): each stored rating on a topic the bank split is copied
+        to every new topic — the same rating and RD, approximate, the old key as provenance —
+        unless the student already has that new row, which is never touched. The old row is
+        copied to `student_course_topic_elo_archive` (`merged_into`: the new topics, as JSON) and
+        removed from the live store; attempts are never touched. `splitting` is
+        {course_id: {old_topic: [new topics]}}. Returns the old rows found; writes only with
+        `apply`."""
+        from src.domain.elo.regrouping import plan_topic_split
+
+        conn = self.get_connection()
+        try:
+            cursor = conn.cursor(cursor_factory=RealDictCursor)
+            old = []
+            for course_id, mapping in splitting.items():
+                if not mapping:
+                    continue
+                cursor.execute(
+                    "SELECT user_id, course_id, topic, current_elo, rd FROM student_course_topic_elo"
+                    " WHERE course_id = %s AND topic = ANY(%s)",
+                    (course_id, list(mapping)),
+                )
+                old += [dict(row) for row in cursor.fetchall()]
+            if not apply or not old:
+                return len(old)
+            cursor.execute(
+                "SELECT user_id, course_id, topic FROM student_course_topic_elo"
+                " WHERE user_id = ANY(%s)",
+                (sorted({row["user_id"] for row in old}),),
+            )
+            existing = {(r["user_id"], r["course_id"], r["topic"]) for r in cursor.fetchall()}
+            for row in plan_topic_split(old, splitting, existing):
+                cursor.execute(
+                    """INSERT INTO student_course_topic_elo
+                        (user_id, course_id, topic, current_elo, rd, origin, approximate,
+                         legacy_source_key, reconciled_at)
+                    VALUES (%s, %s, %s, %s, %s, 'legacy_topic_row', TRUE, %s, NOW())""",
+                    (
+                        row["user_id"],
+                        row["course_id"],
+                        row["topic"],
+                        row["rating"],
+                        row["rd"],
+                        row["source"],
+                    ),
+                )
+            for row in old:
+                into = json.dumps(splitting[row["course_id"]][row["topic"]], ensure_ascii=False)
+                cursor.execute(
+                    """INSERT INTO student_course_topic_elo_archive
+                        (user_id, course_id, topic, current_elo, rd, origin, approximate,
+                         legacy_source_key, reconciled_at, created_at, updated_at, merged_into)
+                    SELECT user_id, course_id, topic, current_elo, rd, origin,
+                           CASE WHEN approximate THEN 1 ELSE 0 END, legacy_source_key,
+                           reconciled_at, created_at, updated_at, %s
+                    FROM student_course_topic_elo
+                    WHERE user_id = %s AND course_id = %s AND topic = %s
+                    ON CONFLICT DO NOTHING""",
+                    (into, row["user_id"], row["course_id"], row["topic"]),
+                )
+                cursor.execute(
+                    "DELETE FROM student_course_topic_elo"
+                    " WHERE user_id = %s AND course_id = %s AND topic = %s",
+                    (row["user_id"], row["course_id"], row["topic"]),
+                )
+            conn.commit()
+            return len(old)
+        except Exception:
+            conn.rollback()
+            raise
+        finally:
+            self.put_connection(conn)
+
     def repair_users_without_password(self, apply: bool = False) -> int:
         """Deactivates active users whose password hash is empty (they cannot sign in)."""
         conn = self.get_connection()

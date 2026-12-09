@@ -1,0 +1,468 @@
+{
+ "items": [
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Triángulos oblicuángulos",
+   "subtopic": "ley del seno",
+   "content": "En un triángulo, los lados $a$, $b$ y $c$ son opuestos a $A$, $B$ y $C$. Si $A=30^\\circ$, $B=70^\\circ$ y $a=10$, ¿qué expresión da la longitud de $c$?",
+   "options": [
+    "$10\\,\\dfrac{\\sin(80^\\circ)}{\\sin(30^\\circ)}$",
+    "$10\\,\\dfrac{\\sin(80^\\circ)}{\\sin(70^\\circ)}$",
+    "$10\\,\\dfrac{\\sin(30^\\circ)}{\\sin(80^\\circ)}$",
+    "$\\dfrac{10}{\\sin(30^\\circ)}$"
+   ],
+   "correct_option": "$10\\,\\dfrac{\\sin(80^\\circ)}{\\sin(30^\\circ)}$",
+   "difficulty": 800,
+   "demanda": "rutina",
+   "distractores": {
+    "$10\\,\\dfrac{\\sin(80^\\circ)}{\\sin(70^\\circ)}$": "ley_seno_empareja_lado_con_angulo_no_opuesto",
+    "$10\\,\\dfrac{\\sin(30^\\circ)}{\\sin(80^\\circ)}$": "ley_seno_invierte_la_proporcion",
+    "$\\dfrac{10}{\\sin(30^\\circ)}$": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "El tercer ángulo es $C=180^\\circ-30^\\circ-70^\\circ=80^\\circ$. De $a/\\sin A=c/\\sin C$ resulta $c=10\\sin80^\\circ/\\sin30^\\circ$.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Triángulos oblicuángulos",
+   "subtopic": "ley del seno",
+   "content": "En el triángulo de la figura, ¿qué expresión da la longitud de $AB$?",
+   "options": [
+    "$\\dfrac{6}{\\sin(40^\\circ)}$",
+    "$6\\,\\dfrac{\\sin(75^\\circ)}{\\sin(40^\\circ)}$",
+    "$6\\,\\dfrac{\\sin(75^\\circ)}{\\sin(65^\\circ)}$",
+    "$6\\,\\dfrac{\\sin(40^\\circ)}{\\sin(75^\\circ)}$"
+   ],
+   "correct_option": "$6\\,\\dfrac{\\sin(75^\\circ)}{\\sin(40^\\circ)}$",
+   "difficulty": 850,
+   "demanda": "interpretacion",
+   "distractores": {
+    "$6\\,\\dfrac{\\sin(75^\\circ)}{\\sin(65^\\circ)}$": "ley_seno_empareja_lado_con_angulo_no_opuesto",
+    "$6\\,\\dfrac{\\sin(40^\\circ)}{\\sin(75^\\circ)}$": "ley_seno_invierte_la_proporcion",
+    "$\\dfrac{6}{\\sin(40^\\circ)}$": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "La figura da $A=40^\\circ$, $B=65^\\circ$ y $BC=6$, de modo que $C=75^\\circ$. Como $BC$ se opone a $A$ y $AB$ a $C$, $AB=6\\sin75^\\circ/\\sin40^\\circ$.",
+   "fuente": "propia",
+   "image": "oblicuangulos_01_02.png"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Triángulos oblicuángulos",
+   "subtopic": "ley del seno",
+   "content": "Dos puntos de observación $A$ y $B$, situados en la misma orilla de un río, están separados $120$ m. Al observar una torre $C$ en la otra orilla se miden $\\angle CAB=50^\\circ$ y $\\angle ABC=70^\\circ$; ¿qué expresión permite calcular la distancia $AC$?",
+   "options": [
+    "$120\\,\\dfrac{\\sin(60^\\circ)}{\\sin(70^\\circ)}$ m",
+    "$\\dfrac{120}{\\sin(60^\\circ)}$ m",
+    "$120\\,\\dfrac{\\sin(70^\\circ)}{\\sin(60^\\circ)}$ m",
+    "$120\\,\\dfrac{\\sin(70^\\circ)}{\\sin(50^\\circ)}$ m"
+   ],
+   "correct_option": "$120\\,\\dfrac{\\sin(70^\\circ)}{\\sin(60^\\circ)}$ m",
+   "difficulty": 1150,
+   "demanda": "modelacion",
+   "distractores": {
+    "$120\\,\\dfrac{\\sin(70^\\circ)}{\\sin(50^\\circ)}$ m": "ley_seno_empareja_lado_con_angulo_no_opuesto",
+    "$120\\,\\dfrac{\\sin(60^\\circ)}{\\sin(70^\\circ)}$ m": "ley_seno_invierte_la_proporcion",
+    "$\\dfrac{120}{\\sin(60^\\circ)}$ m": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "El ángulo en la torre es $60^\\circ$ y se opone al tramo conocido $AB=120$ m. La distancia $AC$ se opone a $70^\\circ$, por lo que $AC=120\\sin70^\\circ/\\sin60^\\circ$.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Triángulos oblicuángulos",
+   "subtopic": "ley del seno",
+   "content": "Para $A=35^\\circ$, $B=80^\\circ$ y $a=14$, con las letras de lados opuestas a las de ángulos, Ana escribe $c=14\\sin35^\\circ/\\sin65^\\circ$. ¿Qué expresión corrige su despeje?",
+   "options": [
+    "$14\\,\\dfrac{\\sin(65^\\circ)}{\\sin(80^\\circ)}$",
+    "$14\\,\\dfrac{\\sin(35^\\circ)}{\\sin(65^\\circ)}$",
+    "$-14\\,\\dfrac{\\sin(65^\\circ)}{\\sin(35^\\circ)}$",
+    "$14\\,\\dfrac{\\sin(65^\\circ)}{\\sin(35^\\circ)}$"
+   ],
+   "correct_option": "$14\\,\\dfrac{\\sin(65^\\circ)}{\\sin(35^\\circ)}$",
+   "difficulty": 1250,
+   "demanda": "argumentacion",
+   "distractores": {
+    "$14\\,\\dfrac{\\sin(65^\\circ)}{\\sin(80^\\circ)}$": "ley_seno_empareja_lado_con_angulo_no_opuesto",
+    "$14\\,\\dfrac{\\sin(35^\\circ)}{\\sin(65^\\circ)}$": "ley_seno_invierte_la_proporcion",
+    "$-14\\,\\dfrac{\\sin(65^\\circ)}{\\sin(35^\\circ)}$": "angulos_del_triangulo_no_suman_180"
+   },
+   "solucion": "El ángulo $C$ es $65^\\circ$, pues la suma es $180^\\circ$, no $360^\\circ$. De $14/\\sin35^\\circ=c/\\sin65^\\circ$ se obtiene $c=14\\sin65^\\circ/\\sin35^\\circ$.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Triángulos oblicuángulos",
+   "subtopic": "ley del seno",
+   "content": "En un triángulo $ABC$, $A=45^\\circ$, $B=75^\\circ$ y el lado $a$, opuesto a $A$, mide $2{,}4$ km. ¿Qué expresión da el lado $b$, opuesto a $B$, en metros?",
+   "options": [
+    "$2400\\,\\dfrac{\\sin(75^\\circ)}{\\sin(45^\\circ)}$ m",
+    "$2400\\,\\dfrac{\\sin(75^\\circ)}{\\sin(60^\\circ)}$ m",
+    "$2400\\,\\dfrac{\\sin(45^\\circ)}{\\sin(75^\\circ)}$ m",
+    "$\\frac{12}{5}\\,\\dfrac{\\sin(75^\\circ)}{\\sin(45^\\circ)}$ m"
+   ],
+   "correct_option": "$2400\\,\\dfrac{\\sin(75^\\circ)}{\\sin(45^\\circ)}$ m",
+   "difficulty": 1100,
+   "demanda": "rutina",
+   "distractores": {
+    "$2400\\,\\dfrac{\\sin(75^\\circ)}{\\sin(60^\\circ)}$ m": "ley_seno_empareja_lado_con_angulo_no_opuesto",
+    "$2400\\,\\dfrac{\\sin(45^\\circ)}{\\sin(75^\\circ)}$ m": "ley_seno_invierte_la_proporcion",
+    "$\\frac{12}{5}\\,\\dfrac{\\sin(75^\\circ)}{\\sin(45^\\circ)}$ m": "habito_cambia_de_unidad_sin_convertir"
+   },
+   "solucion": "El lado conocido es $a=2\\,400$ m y su ángulo opuesto es $45^\\circ$. La ley del seno da $b=2\\,400\\sin75^\\circ/\\sin45^\\circ$, sin emparejar $a$ con el ángulo restante de $60^\\circ$.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Triángulos oblicuángulos",
+   "subtopic": "ley del seno",
+   "content": "Con $A=30^\\circ$, $a=8$ y $b=12$, una estudiante usa solo el valor principal de $\\arcsin(b\\sin A/a)$. ¿Cuál es el conjunto completo de ángulos $B$ posibles, redondeados a dos decimales, si cada lado se opone a la letra mayúscula correspondiente?",
+   "options": [
+    "$B\\in\\{0{,}85^\\circ\\}$",
+    "$B\\in\\{48{,}59^\\circ,\\ 131{,}41^\\circ\\}$",
+    "$B\\in\\{48{,}59^\\circ\\}$",
+    "$B\\in\\{19{,}47^\\circ\\}$"
+   ],
+   "correct_option": "$B\\in\\{48{,}59^\\circ,\\ 131{,}41^\\circ\\}$",
+   "difficulty": 1500,
+   "demanda": "argumentacion",
+   "distractores": {
+    "$B\\in\\{48{,}59^\\circ\\}$": "ley_seno_ignora_el_caso_ambiguo",
+    "$B\\in\\{19{,}47^\\circ\\}$": "ley_seno_invierte_la_proporcion",
+    "$B\\in\\{0{,}85^\\circ\\}$": "habito_cambia_de_unidad_sin_convertir"
+   },
+   "solucion": "La ley del seno da $\\sin B=12\\sin 30^\\circ/8$ y admite tanto el ángulo principal como su suplemento. Los dos dejan un tercer ángulo positivo: $B\\approx 48{,}59^\\circ$ o $B\\approx 131{,}41^\\circ$.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Triángulos oblicuángulos",
+   "subtopic": "ley del seno",
+   "content": "Una ficha de medición registra $a=9$, $b=12$ y $A=40^\\circ$, con $a$ opuesto a $A$ y $b$ a $B$. ¿Qué conjunto recoge todos los ángulos $B$ posibles, aproximados a dos decimales?",
+   "options": [
+    "$B\\in\\{28{,}82^\\circ\\}$",
+    "$B\\in\\{1{,}03^\\circ\\}$",
+    "$B\\in\\{58{,}99^\\circ,\\ 121{,}01^\\circ\\}$",
+    "$B\\in\\{58{,}99^\\circ\\}$"
+   ],
+   "correct_option": "$B\\in\\{58{,}99^\\circ,\\ 121{,}01^\\circ\\}$",
+   "difficulty": 1400,
+   "demanda": "rutina",
+   "distractores": {
+    "$B\\in\\{58{,}99^\\circ\\}$": "ley_seno_ignora_el_caso_ambiguo",
+    "$B\\in\\{28{,}82^\\circ\\}$": "ley_seno_invierte_la_proporcion",
+    "$B\\in\\{1{,}03^\\circ\\}$": "habito_cambia_de_unidad_sin_convertir"
+   },
+   "solucion": "La ley del seno da $\\sin B=12\\sin 40^\\circ/9$ y admite tanto el ángulo principal como su suplemento. Los dos dejan un tercer ángulo positivo: $B\\approx 58{,}99^\\circ$ o $B\\approx 121{,}01^\\circ$.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Triángulos oblicuángulos",
+   "subtopic": "ley del coseno",
+   "content": "Dos lados de un triángulo miden $5$ y $8$, y el ángulo comprendido entre ellos es $60^\\circ$. ¿Cuánto mide el lado opuesto a ese ángulo?",
+   "options": [
+    "$\\sqrt{129}$",
+    "$\\sqrt{89}$",
+    "$49$",
+    "$7$"
+   ],
+   "correct_option": "$7$",
+   "difficulty": 750,
+   "demanda": "rutina",
+   "distractores": {
+    "$\\sqrt{129}$": "ley_coseno_signo_del_termino_2ab",
+    "$\\sqrt{89}$": "ley_coseno_como_pitagoras",
+    "$49$": "ley_coseno_olvida_la_raiz"
+   },
+   "solucion": "El ángulo comprendido es $60^\\circ$, así que $c^2=5^2+8^2-2\\cdot5\\cdot8\\cos(60^\\circ)=49$. La longitud es $c=7$, después de extraer la raíz.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Triángulos oblicuángulos",
+   "subtopic": "ley del coseno",
+   "content": "En un triángulo se conocen dos lados de $9$ y $12$ y el ángulo de $60^\\circ$ que forman. ¿Cuál es la longitud exacta del tercer lado?",
+   "options": [
+    "$3 \\sqrt{13}$",
+    "$3 \\sqrt{37}$",
+    "$15$",
+    "$117$"
+   ],
+   "correct_option": "$3 \\sqrt{13}$",
+   "difficulty": 900,
+   "demanda": "rutina",
+   "distractores": {
+    "$3 \\sqrt{37}$": "ley_coseno_signo_del_termino_2ab",
+    "$15$": "ley_coseno_como_pitagoras",
+    "$117$": "ley_coseno_olvida_la_raiz"
+   },
+   "solucion": "El ángulo comprendido es $60^\\circ$, así que $c^2=9^2+12^2-2\\cdot9\\cdot12\\cos(60^\\circ)=117$. La longitud es $c=3 \\sqrt{13}$, después de extraer la raíz.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Triángulos oblicuángulos",
+   "subtopic": "ley del coseno",
+   "content": "Lee las longitudes y el ángulo marcado en la figura. ¿Cuánto mide el lado $AB$?",
+   "options": [
+    "$37$",
+    "$\\sqrt{37}$",
+    "$\\sqrt{93}$",
+    "$\\sqrt{65}$"
+   ],
+   "correct_option": "$\\sqrt{37}$",
+   "difficulty": 850,
+   "demanda": "interpretacion",
+   "distractores": {
+    "$\\sqrt{93}$": "ley_coseno_signo_del_termino_2ab",
+    "$\\sqrt{65}$": "ley_coseno_como_pitagoras",
+    "$37$": "ley_coseno_olvida_la_raiz"
+   },
+   "solucion": "El ángulo comprendido es $60^\\circ$, así que $c^2=4^2+7^2-2\\cdot4\\cdot7\\cos(60^\\circ)=37$. La longitud es $c=\\sqrt{37}$, después de extraer la raíz.",
+   "fuente": "propia",
+   "image": "oblicuangulos_01_10.png"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Triángulos oblicuángulos",
+   "subtopic": "ley del coseno",
+   "content": "En la figura, el ángulo marcado es obtuso y está entre los dos lados conocidos. ¿Cuál es la longitud exacta de $AB$?",
+   "options": [
+    "$\\sqrt{74}$",
+    "$109$",
+    "$\\sqrt{109}$",
+    "$\\sqrt{39}$"
+   ],
+   "correct_option": "$\\sqrt{109}$",
+   "difficulty": 1050,
+   "demanda": "interpretacion",
+   "distractores": {
+    "$\\sqrt{39}$": "ley_coseno_signo_del_termino_2ab",
+    "$\\sqrt{74}$": "ley_coseno_como_pitagoras",
+    "$109$": "ley_coseno_olvida_la_raiz"
+   },
+   "solucion": "El ángulo comprendido es $120^\\circ$, así que $c^2=7^2+5^2-2\\cdot7\\cdot5\\cos(120^\\circ)=109$. La longitud es $c=\\sqrt{109}$, después de extraer la raíz.",
+   "fuente": "propia",
+   "image": "oblicuangulos_01_11.png"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Triángulos oblicuángulos",
+   "subtopic": "ley del coseno",
+   "content": "Dos barcos salen del mismo puerto siguiendo trayectorias rectas que forman $60^\\circ$. Cuando uno ha recorrido $6$ km y el otro $10$ km, ¿cuántos kilómetros los separan en línea recta?",
+   "options": [
+    "$14$",
+    "$2 \\sqrt{34}$",
+    "$76$",
+    "$2 \\sqrt{19}$"
+   ],
+   "correct_option": "$2 \\sqrt{19}$",
+   "difficulty": 1150,
+   "demanda": "modelacion",
+   "distractores": {
+    "$14$": "ley_coseno_signo_del_termino_2ab",
+    "$2 \\sqrt{34}$": "ley_coseno_como_pitagoras",
+    "$76$": "ley_coseno_olvida_la_raiz"
+   },
+   "solucion": "El ángulo comprendido es $60^\\circ$, así que $c^2=6^2+10^2-2\\cdot6\\cdot10\\cos(60^\\circ)=76$. La longitud es $c=2 \\sqrt{19}$, después de extraer la raíz.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Triángulos oblicuángulos",
+   "subtopic": "ley del coseno",
+   "content": "Diana aplica Pitágoras a dos lados de $6$ y $11$ y da $\\sqrt{157}$ para el tercero, aunque el ángulo comprendido es $60^\\circ$. ¿Qué longitud corrige su resultado?",
+   "options": [
+    "$\\sqrt{91}$",
+    "$\\sqrt{223}$",
+    "$\\sqrt{157}$",
+    "$91$"
+   ],
+   "correct_option": "$\\sqrt{91}$",
+   "difficulty": 1300,
+   "demanda": "argumentacion",
+   "distractores": {
+    "$\\sqrt{223}$": "ley_coseno_signo_del_termino_2ab",
+    "$\\sqrt{157}$": "ley_coseno_como_pitagoras",
+    "$91$": "ley_coseno_olvida_la_raiz"
+   },
+   "solucion": "El ángulo comprendido es $60^\\circ$, así que $c^2=6^2+11^2-2\\cdot6\\cdot11\\cos(60^\\circ)=91$. La longitud es $c=\\sqrt{91}$, después de extraer la raíz.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Triángulos oblicuángulos",
+   "subtopic": "ley del coseno",
+   "content": "Martín usa $c^2=a^2+b^2+2ab\\cos C$ para dos lados de $3$ y $4$ que forman $135^\\circ$. ¿Qué longitud resulta al corregir el signo de la ley del coseno?",
+   "options": [
+    "$12 \\sqrt{2} + 25$",
+    "$\\sqrt{12 \\sqrt{2} + 25}$",
+    "$\\sqrt{25 - 12 \\sqrt{2}}$",
+    "$5$"
+   ],
+   "correct_option": "$\\sqrt{12 \\sqrt{2} + 25}$",
+   "difficulty": 1400,
+   "demanda": "argumentacion",
+   "distractores": {
+    "$\\sqrt{25 - 12 \\sqrt{2}}$": "ley_coseno_signo_del_termino_2ab",
+    "$5$": "ley_coseno_como_pitagoras",
+    "$12 \\sqrt{2} + 25$": "ley_coseno_olvida_la_raiz"
+   },
+   "solucion": "El ángulo comprendido es $135^\\circ$, así que $c^2=3^2+4^2-2\\cdot3\\cdot4\\cos(135^\\circ)=12 \\sqrt{2} + 25$. La longitud es $c=\\sqrt{12 \\sqrt{2} + 25}$, después de extraer la raíz.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Triángulos oblicuángulos",
+   "subtopic": "área de un triángulo",
+   "content": "Los lados de un triángulo que forman $60^\\circ$ miden $6$ m y $10$ m. ¿Qué expresión da su área exacta?",
+   "options": [
+    "$30\\cos(60^\\circ)$ m$^2$",
+    "$30$ m$^2$",
+    "$30\\sin(60^\\circ)$ m$^2$",
+    "$60\\sin(60^\\circ)$ m$^2$"
+   ],
+   "correct_option": "$30\\sin(60^\\circ)$ m$^2$",
+   "difficulty": 800,
+   "demanda": "rutina",
+   "distractores": {
+    "$60\\sin(60^\\circ)$ m$^2$": "area_triangulo_olvida_el_medio",
+    "$30\\cos(60^\\circ)$ m$^2$": "area_triangulo_usa_el_coseno",
+    "$30$ m$^2$": "area_triangulo_como_rectangulo"
+   },
+   "solucion": "El área se calcula con la mitad del producto de los lados y el seno del ángulo comprendido: $A=\\dfrac{1}{2}\\cdot6\\cdot10\\sin(60^\\circ)=30\\sin(60^\\circ)$ m$^2$. El factor $\\sin(60^\\circ)$ incorpora la altura perpendicular.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Triángulos oblicuángulos",
+   "subtopic": "área de un triángulo",
+   "content": "En un triángulo, dos lados de $9$ m y $8$ m forman un ángulo de $70^\\circ$. ¿Qué expresión representa el área?",
+   "options": [
+    "$72\\sin(70^\\circ)$ m$^2$",
+    "$36\\cos(70^\\circ)$ m$^2$",
+    "$36$ m$^2$",
+    "$36\\sin(70^\\circ)$ m$^2$"
+   ],
+   "correct_option": "$36\\sin(70^\\circ)$ m$^2$",
+   "difficulty": 1000,
+   "demanda": "rutina",
+   "distractores": {
+    "$72\\sin(70^\\circ)$ m$^2$": "area_triangulo_olvida_el_medio",
+    "$36\\cos(70^\\circ)$ m$^2$": "area_triangulo_usa_el_coseno",
+    "$36$ m$^2$": "area_triangulo_como_rectangulo"
+   },
+   "solucion": "El área se calcula con la mitad del producto de los lados y el seno del ángulo comprendido: $A=\\dfrac{1}{2}\\cdot9\\cdot8\\sin(70^\\circ)=36\\sin(70^\\circ)$ m$^2$. El factor $\\sin(70^\\circ)$ incorpora la altura perpendicular.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Triángulos oblicuángulos",
+   "subtopic": "área de un triángulo",
+   "content": "Las medidas de la figura están en metros. ¿Qué expresión da el área del triángulo, usando el ángulo que está entre los lados señalados?",
+   "options": [
+    "$20\\sin(40^\\circ)$ m$^2$",
+    "$40\\sin(40^\\circ)$ m$^2$",
+    "$20\\cos(40^\\circ)$ m$^2$",
+    "$20$ m$^2$"
+   ],
+   "correct_option": "$20\\sin(40^\\circ)$ m$^2$",
+   "difficulty": 950,
+   "demanda": "interpretacion",
+   "distractores": {
+    "$40\\sin(40^\\circ)$ m$^2$": "area_triangulo_olvida_el_medio",
+    "$20\\cos(40^\\circ)$ m$^2$": "area_triangulo_usa_el_coseno",
+    "$20$ m$^2$": "area_triangulo_como_rectangulo"
+   },
+   "solucion": "El área se calcula con la mitad del producto de los lados y el seno del ángulo comprendido: $A=\\dfrac{1}{2}\\cdot8\\cdot5\\sin(40^\\circ)=20\\sin(40^\\circ)$ m$^2$. El factor $\\sin(40^\\circ)$ incorpora la altura perpendicular.",
+   "fuente": "propia",
+   "image": "oblicuangulos_01_17.png"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Triángulos oblicuángulos",
+   "subtopic": "área de un triángulo",
+   "content": "Para fabricar una vela triangular, se unen bordes de $4$ m y $7$ m formando un ángulo de $50^\\circ$. Sin contar márgenes de costura, ¿qué expresión da la cantidad de tela necesaria?",
+   "options": [
+    "$14$ m$^2$",
+    "$14\\sin(50^\\circ)$ m$^2$",
+    "$28\\sin(50^\\circ)$ m$^2$",
+    "$14\\cos(50^\\circ)$ m$^2$"
+   ],
+   "correct_option": "$14\\sin(50^\\circ)$ m$^2$",
+   "difficulty": 1100,
+   "demanda": "modelacion",
+   "distractores": {
+    "$28\\sin(50^\\circ)$ m$^2$": "area_triangulo_olvida_el_medio",
+    "$14\\cos(50^\\circ)$ m$^2$": "area_triangulo_usa_el_coseno",
+    "$14$ m$^2$": "area_triangulo_como_rectangulo"
+   },
+   "solucion": "El área se calcula con la mitad del producto de los lados y el seno del ángulo comprendido: $A=\\dfrac{1}{2}\\cdot4\\cdot7\\sin(50^\\circ)=14\\sin(50^\\circ)$ m$^2$. El factor $\\sin(50^\\circ)$ incorpora la altura perpendicular.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Triángulos oblicuángulos",
+   "subtopic": "área de un triángulo",
+   "content": "Una parcela triangular tiene dos linderos de $12$ m y $15$ m que forman un ángulo de $110^\\circ$. Se quiere cubrir todo el terreno con una malla; ¿qué expresión da el área mínima de malla, sin solapes?",
+   "options": [
+    "$90\\cos(110^\\circ)$ m$^2$",
+    "$90$ m$^2$",
+    "$90\\sin(110^\\circ)$ m$^2$",
+    "$180\\sin(110^\\circ)$ m$^2$"
+   ],
+   "correct_option": "$90\\sin(110^\\circ)$ m$^2$",
+   "difficulty": 1250,
+   "demanda": "modelacion",
+   "distractores": {
+    "$180\\sin(110^\\circ)$ m$^2$": "area_triangulo_olvida_el_medio",
+    "$90\\cos(110^\\circ)$ m$^2$": "area_triangulo_usa_el_coseno",
+    "$90$ m$^2$": "area_triangulo_como_rectangulo"
+   },
+   "solucion": "El área se calcula con la mitad del producto de los lados y el seno del ángulo comprendido: $A=\\dfrac{1}{2}\\cdot12\\cdot15\\sin(110^\\circ)=90\\sin(110^\\circ)$ m$^2$. El factor $\\sin(110^\\circ)$ incorpora la altura perpendicular.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Triángulos oblicuángulos",
+   "subtopic": "área de un triángulo",
+   "content": "Un estudiante calcula el área de una placa triangular de lados $5$ m y $11$ m y ángulo comprendido de $35^\\circ$ como $55\\sin35^\\circ$ m$^2$. ¿Qué expresión corrige el procedimiento?",
+   "options": [
+    "$55\\sin(35^\\circ)$ m$^2$",
+    "$\\frac{55}{2}\\cos(35^\\circ)$ m$^2$",
+    "$\\frac{55}{2}$ m$^2$",
+    "$\\frac{55}{2}\\sin(35^\\circ)$ m$^2$"
+   ],
+   "correct_option": "$\\frac{55}{2}\\sin(35^\\circ)$ m$^2$",
+   "difficulty": 1350,
+   "demanda": "argumentacion",
+   "distractores": {
+    "$55\\sin(35^\\circ)$ m$^2$": "area_triangulo_olvida_el_medio",
+    "$\\frac{55}{2}\\cos(35^\\circ)$ m$^2$": "area_triangulo_usa_el_coseno",
+    "$\\frac{55}{2}$ m$^2$": "area_triangulo_como_rectangulo"
+   },
+   "solucion": "El área se calcula con la mitad del producto de los lados y el seno del ángulo comprendido: $A=\\dfrac{1}{2}\\cdot5\\cdot11\\sin(35^\\circ)=\\frac{55}{2}\\sin(35^\\circ)$ m$^2$. El factor $\\sin(35^\\circ)$ incorpora la altura perpendicular.",
+   "fuente": "propia"
+  }
+ ]
+}

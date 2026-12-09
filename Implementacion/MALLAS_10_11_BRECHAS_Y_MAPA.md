@@ -269,7 +269,10 @@ medio, elasticidad) se quedan solo en ese curso.
 Decisión (dueño, 2026-12-08): **Olimpiada 11.°** suma, del curso nuevo de 11.°, solo los temas
 **Números reales y desigualdades** y **Funciones**; límites y derivadas quedan para el año
 escolar. Olimpiada 10.° sigue con Trigonometría (ya reagrupada, cónicas incluidas) y Álgebra
-básica. Lo propio de olimpiada, en los bancos Semillero de cada grado:
+básica. Lo propio de olimpiada va en el **curso de Olimpiada** de cada grado, no en los bancos
+Semillero (planeador, 2026-12-09, spec 008 OP: los bancos Semillero son por asignatura y la
+olimpiada ya los copia; una pregunta escrita para la olimpiada entra una vez, con su id
+`OLI<g>-PR-…`, en el curso donde se entrena):
 
 | Tema | Por qué | Meta por grado |
 |---|---|---|
@@ -307,9 +310,20 @@ Proporción de demanda por tema, tomada de Saber 11 (§ 1.3): unas **34 % de int
 ### Planeador (esta sesión)
 
 1. ~~Cotejar § 1–2 con los PDF del MEN~~ — hecho el 2026-12-08 (DBA literales en § 1).
-2. Spec 008, entrega nueva: reagrupar `trigonometria` en los temas de § 5 (ids nuevos, los viejos
-   retirados, como DIAN y EPA8 en la entrega T); crear el curso Colegio de 11.°; añadir a
-   `OLYMPIAD_COLEGIO["11"]` sus dos temas.
+2. Spec 008, entregas nuevas, un PR por tarea (dueño, 2026-12-09):
+   - ~~reagrupar `trigonometria` en los temas de § 5~~ — entrega RG: cambio de tema en su sitio,
+     registrado en `items/topic_regroups.json`, ratings copiados a cada tema nuevo; el curso pasa a
+     «Trigonometría y Geometría Analítica»;
+   - ~~crear el curso Colegio de 11.°, «Precálculo y cálculo»~~ — entrega PC: 101 copias de
+     `calculo_diferencial` (las de 11.° del encargo 01) y las 30 de reales del encargo 03, por
+     generador (`scripts/build_precalculo_bank.py`); `calculo_diferencial` sigue universitario;
+   - ~~llevar al banco de 10.° las 60 preguntas del encargo 03 (oblicuángulos y cónicas)~~ —
+     entrega TG: `trigonometria` pasa a generador (base + nuevas), 164 ítems;
+   - ~~añadir a `OLYMPIAD_COLEGIO["11"]` sus dos temas~~ — entrega O11: `OLYMPIAD_TOPICS` presta a
+     Olimpiada 11.° los 55 ítems de reales y funciones del curso de 11.°.
+   - llevar a Olimpiada 10.° y 11.° las preguntas de práctica del encargo 04 — entrega OP: lote
+     por lote, por el generador de olimpiada; 10.°: Teoría de números (25) y Conteo y probabilidad (25, escritas
+     por el planeador a pedido del dueño) ya están.
 3. Catálogo de **errores nombrados por subtema** (cada opción incorrecta es un error concreto,
    Implementacion/CABOS_SUELTOS.md D4) y plantillas de ítem para lo que el libro no trae.
 4. Ítems difíciles de olimpiada y de cónicas; revisión de todo lo que produzca el constructor.

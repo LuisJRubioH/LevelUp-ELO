@@ -70,6 +70,8 @@ python scripts/validate_bank.py          # if items/ changed
 python scripts/build_epa8_bank.py --check   # if items/ changed (spec 008 FR-012)
 python scripts/build_olympiad_bank.py --check   # if items/ changed (spec 008 FR-039)
 python scripts/build_saber11_bank.py --check    # if items/ changed (spec 008 FR-064)
+python scripts/build_precalculo_bank.py --check  # if items/ changed (spec 008 FR-072)
+python scripts/build_trigonometria_bank.py --check  # if items/ changed (spec 008 FR-076)
 cd frontend && pnpm run build            # if frontend/ changed
 python scripts/check_traceability.py     # if specs/ or a test it cites changed (--run: also runs them)
 black --check --line-length=100 src/ tests/ scripts/
@@ -85,6 +87,8 @@ python scripts/validate_bank.py
 python scripts/build_epa8_bank.py --check
 python scripts/build_olympiad_bank.py --check
 python scripts/build_saber11_bank.py --check
+python scripts/build_precalculo_bank.py --check
+python scripts/build_trigonometria_bank.py --check
 Push-Location frontend; pnpm run build; Pop-Location
 ```
 
@@ -717,8 +721,8 @@ Bootstrap (spec 002 D1): `_migrate_db()` → `_seed_admin()` → `_seed_demo_dat
   2, so the first start after L's deploy resyncs and fills `items.bank_difficulty`.
 - **No data repair at start** (spec 002 FR-018). `scripts/repairs/` —
   `deactivate_users_without_password.py`, `rename_duplicate_groups.py`,
-  `backfill_prob_failure.py`, `merge_fine_topic_ratings.py`, `retire_orphan_items.py` (spec 008
-  FR-034: retires the items no bank file carries) — count by default, write with `--apply`, print counts only. A
+  `backfill_prob_failure.py`, `merge_fine_topic_ratings.py`, `split_topic_ratings.py` (spec 008
+  RG), `retire_orphan_items.py` (spec 008 FR-034: retires the items no bank file carries) — count by default, write with `--apply`, print counts only. A
   migration that needs one stops with `MigrationNeedsRepair` naming it.
 - The one R8 exception: `procedure_submissions.image_data DROP NOT NULL`, issued only while the
   column is still `NOT NULL` (PostgreSQL).
@@ -778,7 +782,10 @@ in `src/domain/bank/rules.py` (spec 008 V), read by the validator and the EPA8 g
   (appends; never by hand) and commit the manifest with the item; the validator names the command
   when an id is missing. A moved item gets a **new id**; the old one stays in the bank and the
   manifest, marked `"retired": true`. A topic rename is a spec amendment, not
-  an edit. CI fails if a pull request changes or removes a manifest entry
+  an edit: the amendment records a **regroup** in `items/topic_regroups.json` (spec 008 RG — the
+  one exception, used once for the 10.° map), `update_id_manifest.py` applies it, CI's `--against`
+  accepts exactly it, and `scripts/repairs/split_topic_ratings.py` (counts; `--apply` writes)
+  copies the old topic's ratings to each new topic right after the deploy. CI fails if a pull request changes or removes a manifest entry
   (`update_id_manifest.py --against` the base's manifest). The manifest is outside `items/bank/`,
   so it does not enter the bank fingerprint.
 - **EPA8** (FR-012): `items/bank/evaluar_para_avanzar_8.json` is `scripts/build_epa8_bank.py`'s
@@ -800,10 +807,16 @@ student of grade g only (the catalogue's `semillero_grade` reads `olimpiada_<g>`
 are imported as semillero with the form's grade). **Never edit these banks by hand**: they are
 `scripts/build_olympiad_bank.py`'s output — every non-reserved item of the grade's Semillero courses
 and of its Colegio courses (`OLYMPIAD_COLEGIO` in `src/domain/bank/olympiad.py`: 6–7 Aritmética
-básica; 8 Álgebra básica + EPA8; 9 Álgebra básica; 10–11 Trigonometría + Álgebra básica), copied
+básica; 8 Álgebra básica + EPA8; 9 Álgebra básica; 10–11 Trigonometría y Geometría Analítica +
+Álgebra básica; 11 also Precálculo y cálculo, only its topics «Números reales y desigualdades» and
+«Funciones» — `OLYMPIAD_TOPICS`, spec 008 O11), copied
 under `OLI<g>-<source id>`, then the course's own items (its tests' unseen questions, usually
-`"reserved": true`) from `items/source/olimpiada/olimpiada_<g>.json`, ids prefixed `OLI<g>-`. After
-editing a source bank, the table or an own item: run the generator, then
+`"reserved": true`) from `items/source/olimpiada/olimpiada_<g>.json`, ids prefixed `OLI<g>-`, then
+the practice questions of 10.° and 11.° (spec 008 OP) from the builder's batches in
+`items/source/olimpiada_semillero/` (format: `Implementacion/encargos/ENCARGO_04_olimpiada_10_11.md`),
+not reserved, id `OLI<g>-PR-<hash of topic, statement, options>`, images as WebP under
+`items/assets/olimpiada/`; a question carrying `duda` waits outside the bank. After
+editing a source bank, the table, an own item or a batch: run the generator, then
 `python scripts/update_id_manifest.py`; CI runs `--check`. An id that stops being produced is
 written back retired (FR-011). Their lessons are Álgebra básica's route with its progress (spec 003
 OL, `lesson_course`).
@@ -816,6 +829,23 @@ context and generic content become readable tags; an id is `S11-<hash of topic, 
 options>`; a question carrying `duda` waits outside the bank; images become WebP under
 `items/assets/saber11/`. After regenerating, `python scripts/update_id_manifest.py`. The catalogue
 entry arrives with the first batch (FR-065).
+
+**The 10.° and 11.° map** (spec 008 RG, PC): `trigonometria` («Trigonometría y Geometría
+Analítica», 10.°) and `precalculo_calculo` («Precálculo y cálculo», 11.°) follow the closed topic
+and subtopic lists of `src/domain/bank/mapa_10_11.py`; the validator fails on an item off them.
+«Precálculo y cálculo» is `scripts/build_precalculo_bank.py`'s output — never edit it by hand: copies
+`PC11-<id>` of the `calculo_diferencial` items the builder assigned to 11.°
+(`items/source/mapa_10_11/asignacion_existentes.json`, with the planner's decisions in
+`src/domain/bank/precalculo.py`), then the grade-11 questions of `items/source/mapa_10_11/nuevos/`
+(format: `Implementacion/encargos/ENCARGO_03_temas_que_faltan_10_11.md`), id `PC11-<hash of topic,
+statement, options>`, demand as a tag, images as WebP under `items/assets/precalculo/`; a question
+carrying `duda` waits outside the bank. `calculo_diferencial` stays a Universidad course.
+«Trigonometría y Geometría Analítica» is likewise `scripts/build_trigonometria_bank.py`'s output
+(spec 008 TG): its older items, verbatim, from `items/source/mapa_10_11/trigonometria_base.json` —
+**correct an old item there, not in the bank** — then the grade-10 questions of `nuevos/`, id
+`TG10-<hash>`, images under `items/assets/trigonometria/`. After regenerating either course: for
+the 10.° one `python scripts/build_olympiad_bank.py` (Olimpiada 10.° and 11.° copy it), then
+`python scripts/update_id_manifest.py`.
 
 **An item's life** (spec 008 L):
 

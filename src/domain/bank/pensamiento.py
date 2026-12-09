@@ -34,6 +34,11 @@ def _plain(text: str) -> str:
 _RULES: tuple[tuple[str, tuple[str, ...]], ...] = (
     # A few topics whose words would read wrong further down.
     (VARIACIONAL, ("serie", "progresion", "telescop")),
+    # The 10.° map's trigonometric functions and identities (spec 008 RG) are functions and
+    # equations, though their names say «trigonométric».
+    (VARIACIONAL, ("funciones trigonometricas", "identidades y ecuaciones trigonometricas")),
+    # The 11.° map's limits and derivatives (spec 008 PC) are processes of variation.
+    (VARIACIONAL, ("limite", "derivada")),
     (
         NUMERICO,
         ("modular", "valor posicional", "conteo posicional", "con fracciones", "cuantitativ"),

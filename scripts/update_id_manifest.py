@@ -4,7 +4,8 @@
 topic. This script is the only way an id enters it (O-V4): it appends the ids the manifest lacks,
 never changes or removes an entry, and writes the committed format (sorted, one line per id). It
 refuses — exit 1, nothing written — when an id already listed has another course or topic in the
-bank: a moved item gets a new id.
+bank: a moved item gets a new id. The one exception is a regroup recorded in
+`items/topic_regroups.json` (spec 008 RG, FR-067): its entries move to their recorded topic.
 
     python scripts/update_id_manifest.py                   # append the new ids
     python scripts/update_id_manifest.py --against BASE    # CI: fail if an entry of BASE changed
@@ -28,6 +29,7 @@ from src.domain.bank import rules  # noqa: E402
 
 BANK_DIR = Path("items/bank")
 MANIFEST = Path(rules.MANIFEST_PATH)
+REGROUPS = Path(rules.REGROUPS_PATH)
 
 
 def bank_entries(bank_dir: Path) -> list:
@@ -50,6 +52,17 @@ def read_manifest(path: Path) -> dict:
     return data
 
 
+def read_regroups(path: Path) -> dict:
+    """The recorded regroups (FR-066); none when the file does not exist."""
+    if not path.is_file():
+        return {}
+    data = json.loads(path.read_text(encoding="utf-8"))
+    problems = rules.regroups_problems(data)
+    if problems:
+        raise SystemExit("\n".join(f"ERROR  {p}" for p in problems))
+    return data
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument(
@@ -63,7 +76,7 @@ def main() -> int:
     if args.against:
         base = read_manifest(Path(args.against))
         head = read_manifest(MANIFEST) if MANIFEST.is_file() else {}
-        changes = rules.manifest_changes(base, head)
+        changes = rules.manifest_changes(base, head, read_regroups(REGROUPS))
         for change in changes:
             print(f"ERROR  {change}")
         if changes:
@@ -72,10 +85,18 @@ def main() -> int:
                 f"los ids nuevos se agregan con {rules.MANIFEST_SCRIPT}, nunca a mano."
             )
             return 1
+        regrouped = sum(1 for i, v in base.items() if i in head and list(head[i]) != list(v))
+        if regrouped:
+            print(
+                f"{MANIFEST}: {regrouped} de las {len(base)} entradas de la base cambiaron de tema "
+                f"por una reagrupación registrada en {REGROUPS}; ninguna otra cambió"
+            )
+            return 0
         print(f"{MANIFEST}: ninguna de las {len(base)} entradas de la base cambió")
         return 0
 
     manifest = read_manifest(MANIFEST) if MANIFEST.is_file() else {}
+    manifest = rules.regrouped_manifest(manifest, read_regroups(REGROUPS))
     entries = bank_entries(BANK_DIR)
     moved = rules.moved_ids(manifest, entries)
     if moved:

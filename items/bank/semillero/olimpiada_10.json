@@ -314,7 +314,8 @@
         "id": "OLI10-trig1",
         "content": "Un triángulo rectángulo tiene catetos de longitud $3$ y $4$. ¿Cuánto mide su hipotenusa?",
         "difficulty": 650,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "teorema de Pitágoras",
         "options": [
             "$5$",
             "$6$",
@@ -327,7 +328,8 @@
         "id": "OLI10-trig2",
         "content": "¿Cuál es el valor exacto de $\\sin(30°)$?",
         "difficulty": 700,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "razones trigonométricas",
         "options": [
             "$\\dfrac{\\sqrt{3}}{2}$",
             "$\\dfrac{1}{2}$",
@@ -340,7 +342,8 @@
         "id": "OLI10-trig3",
         "content": "En un triángulo rectángulo, la hipotenusa mide $10$ y uno de los catetos mide $6$. ¿Cuánto mide el otro cateto?",
         "difficulty": 800,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "teorema de Pitágoras",
         "options": [
             "$4$",
             "$6$",
@@ -353,7 +356,8 @@
         "id": "OLI10-trig4",
         "content": "En un triángulo rectángulo, los catetos miden $5$ y $12$. ¿Cuánto mide la hipotenusa?",
         "difficulty": 620,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "teorema de Pitágoras",
         "options": [
             "$10$",
             "$13$",
@@ -366,7 +370,8 @@
         "id": "OLI10-trig5",
         "content": "¿Cuál es el valor exacto de $\\cos(60°)$?",
         "difficulty": 640,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "razones trigonométricas",
         "options": [
             "$\\dfrac{1}{2}$",
             "$\\dfrac{\\sqrt{3}}{2}$",
@@ -379,7 +384,8 @@
         "id": "OLI10-trig6",
         "content": "Calcula $\\tan(45°)$.",
         "difficulty": 620,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "razones trigonométricas",
         "options": [
             "$0$",
             "$\\dfrac{1}{2}$",
@@ -392,7 +398,8 @@
         "id": "OLI10-trig7",
         "content": "Si $\\sin(\\theta) = \\dfrac{3}{5}$ y $\\theta$ es un ángulo agudo, ¿cuánto vale $\\cos(\\theta)$?",
         "difficulty": 750,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "razones trigonométricas",
         "options": [
             "$\\dfrac{4}{5}$",
             "$\\dfrac{2}{5}$",
@@ -405,7 +412,8 @@
         "id": "OLI10-trig8",
         "content": "Un árbol proyecta una sombra de $10$ m cuando el ángulo de elevación del sol es de $30°$. ¿Cuál es la altura aproximada del árbol?",
         "difficulty": 820,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "ángulos de elevación y depresión",
         "options": [
             "$5.77$ m",
             "$8.66$ m",
@@ -418,7 +426,8 @@
         "id": "OLI10-trig9",
         "content": "Expresa $120°$ en radianes.",
         "difficulty": 700,
-        "topic": "Trigonometría",
+        "topic": "Ángulos y su medida",
+        "subtopic": "grados y radianes",
         "options": [
             "$\\dfrac{\\pi}{3}$",
             "$\\dfrac{2\\pi}{3}$",
@@ -431,7 +440,8 @@
         "id": "OLI10-trig10",
         "content": "¿Cuál es el valor de $\\sin(90°)$?",
         "difficulty": 600,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$0$",
             "$\\dfrac{1}{2}$",
@@ -444,7 +454,8 @@
         "id": "OLI10-trig11",
         "content": "Simplifica: $\\sin^2(x) + \\cos^2(x)$",
         "difficulty": 650,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "identidades fundamentales",
         "options": [
             "$0$",
             "$1$",
@@ -457,7 +468,8 @@
         "id": "OLI10-trig12",
         "content": "Si $\\cos(\\theta) = \\dfrac{1}{2}$, ¿cuál es un posible valor de $\\theta$ en grados?",
         "difficulty": 680,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "razones trigonométricas",
         "options": [
             "$30°$",
             "$45°$",
@@ -470,7 +482,8 @@
         "id": "OLI10-trig13",
         "content": "En un triángulo rectángulo, la hipotenusa mide $2$ y un cateto mide $\\sqrt{3}$. ¿Cuánto mide el otro cateto?",
         "difficulty": 720,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "teorema de Pitágoras",
         "options": [
             "$1$",
             "$\\sqrt{2}$",
@@ -483,7 +496,8 @@
         "id": "OLI10-trig14",
         "content": "Calcula $\\sec(60°)$.",
         "difficulty": 740,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "razones trigonométricas",
         "options": [
             "$\\dfrac{1}{2}$",
             "$2$",
@@ -496,7 +510,8 @@
         "id": "OLI10-trig15",
         "content": "¿Cuál es el valor de $\\sin(150°)$?",
         "difficulty": 780,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$\\dfrac{1}{2}$",
             "$-\\dfrac{1}{2}$",
@@ -509,7 +524,8 @@
         "id": "OLI10-trig16",
         "content": "Convierte $\\dfrac{\\pi}{4}$ radianes a grados.",
         "difficulty": 660,
-        "topic": "Trigonometría",
+        "topic": "Ángulos y su medida",
+        "subtopic": "grados y radianes",
         "options": [
             "$30°$",
             "$45°$",
@@ -522,7 +538,8 @@
         "id": "OLI10-trig17",
         "content": "Si $\\tan(\\theta) = 1$, ¿cuánto vale $\\theta$ en grados (para el ángulo agudo)?",
         "difficulty": 640,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "razones trigonométricas",
         "options": [
             "$30°$",
             "$45°$",
@@ -535,7 +552,8 @@
         "id": "OLI10-trig18",
         "content": "Un poste de $6$ m de altura produce una sombra de $6$ m. ¿Cuál es el ángulo de elevación del sol?",
         "difficulty": 760,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "ángulos de elevación y depresión",
         "options": [
             "$30°$",
             "$45°$",
@@ -548,7 +566,8 @@
         "id": "OLI10-trig19",
         "content": "Calcula $\\csc(30°)$.",
         "difficulty": 740,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "razones trigonométricas",
         "options": [
             "$2$",
             "$\\dfrac{2\\sqrt{3}}{3}$",
@@ -561,7 +580,8 @@
         "id": "OLI10-trig20",
         "content": "¿Cuál es el signo de $\\cos(120°)$?",
         "difficulty": 700,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "Positivo",
             "Negativo",
@@ -574,7 +594,8 @@
         "id": "OLI10-trig21",
         "content": "Resuelve para $x$: $\\sin(x) = \\dfrac{\\sqrt{3}}{2}$ para $0° \\leq x \\leq 90°$.",
         "difficulty": 720,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "razones trigonométricas",
         "options": [
             "$30°$",
             "$45°$",
@@ -587,7 +608,8 @@
         "id": "OLI10-trig22",
         "content": "Una escalera de $5$ m está apoyada en una pared formando un ángulo de $60°$ con el suelo. ¿A qué altura llega la escalera?",
         "difficulty": 800,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "resolución de triángulos rectángulos",
         "options": [
             "$2.5$ m",
             "$4.33$ m",
@@ -600,7 +622,8 @@
         "id": "OLI10-trig23",
         "content": "Expresa $\\dfrac{3\\pi}{2}$ radianes en grados.",
         "difficulty": 680,
-        "topic": "Trigonometría",
+        "topic": "Ángulos y su medida",
+        "subtopic": "grados y radianes",
         "options": [
             "$90°$",
             "$180°$",
@@ -613,7 +636,8 @@
         "id": "OLI10-trig24",
         "content": "¿Cuál es el valor de $\\cos(180°)$?",
         "difficulty": 620,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$0$",
             "$1$",
@@ -626,7 +650,8 @@
         "id": "OLI10-trig25",
         "content": "Simplifica: $\\tan(x) \\cdot \\cos(x)$",
         "difficulty": 740,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "identidades fundamentales",
         "options": [
             "$\\sin(x)$",
             "$\\cos(x)$",
@@ -639,7 +664,8 @@
         "id": "OLI10-trig26",
         "content": "Si $\\sin(\\theta) = \\dfrac{12}{13}$ y $\\theta$ es agudo, halla $\\tan(\\theta)$.",
         "difficulty": 780,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "razones trigonométricas",
         "options": [
             "$\\dfrac{5}{12}$",
             "$\\dfrac{12}{5}$",
@@ -652,7 +678,8 @@
         "id": "OLI10-trig27",
         "content": "Calcula la longitud del arco de un círculo de radio $4$ cm con ángulo central de $60°$.",
         "difficulty": 820,
-        "topic": "Trigonometría",
+        "topic": "Ángulos y su medida",
+        "subtopic": "arco y sector",
         "options": [
             "$\\dfrac{4\\pi}{3}$ cm",
             "$\\dfrac{2\\pi}{3}$ cm",
@@ -665,7 +692,8 @@
         "id": "OLI10-trig28",
         "content": "¿Cuál es el valor de $\\sin(270°)$?",
         "difficulty": 660,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$0$",
             "$1$",
@@ -678,7 +706,8 @@
         "id": "OLI10-trig29",
         "content": "En un triángulo rectángulo, un ángulo agudo mide $30°$ y la hipotenusa mide $10$. ¿Cuánto mide el cateto opuesto?",
         "difficulty": 720,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "resolución de triángulos rectángulos",
         "options": [
             "$5$",
             "$5\\sqrt{3}$",
@@ -691,7 +720,8 @@
         "id": "OLI10-trig30",
         "content": "Expresa $\\sin(\\pi - x)$ en términos de $\\sin(x)$ o $\\cos(x)$.",
         "difficulty": 840,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "reducción al primer cuadrante",
         "options": [
             "$\\sin(x)$",
             "$-\\sin(x)$",
@@ -704,7 +734,8 @@
         "id": "OLI10-trig31",
         "content": "Calcula $\\cot(45°)$.",
         "difficulty": 660,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "razones trigonométricas",
         "options": [
             "$0$",
             "$1$",
@@ -717,7 +748,8 @@
         "id": "OLI10-trig32",
         "content": "Si $\\cos(\\theta) = -\\dfrac{1}{2}$ y $\\theta$ está en el segundo cuadrante, ¿cuánto vale $\\sin(\\theta)$?",
         "difficulty": 860,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$\\dfrac{\\sqrt{3}}{2}$",
             "$-\\dfrac{\\sqrt{3}}{2}$",
@@ -730,7 +762,8 @@
         "id": "OLI10-trig33",
         "content": "Un observador ve la cima de una montaña con un ángulo de elevación de $45°$ desde un punto a $500$ m de la base. ¿Cuál es la altura de la montaña?",
         "difficulty": 760,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "ángulos de elevación y depresión",
         "options": [
             "$250$ m",
             "$500$ m",
@@ -743,7 +776,8 @@
         "id": "OLI10-trig34",
         "content": "Convierte $\\dfrac{5\\pi}{6}$ radianes a grados.",
         "difficulty": 680,
-        "topic": "Trigonometría",
+        "topic": "Ángulos y su medida",
+        "subtopic": "grados y radianes",
         "options": [
             "$120°$",
             "$135°$",
@@ -756,7 +790,8 @@
         "id": "OLI10-trig35",
         "content": "¿Cuál es el período de la función $y = \\sin(2x)$?",
         "difficulty": 820,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "gráficas y transformaciones",
         "options": [
             "$\\pi$",
             "$2\\pi$",
@@ -769,7 +804,8 @@
         "id": "OLI10-trig36",
         "content": "Simplifica: $\\dfrac{\\sin(x)}{\\cos(x)}$",
         "difficulty": 600,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "identidades fundamentales",
         "options": [
             "$\\tan(x)$",
             "$\\cot(x)$",
@@ -782,7 +818,8 @@
         "id": "OLI10-trig37",
         "content": "Halla el valor de $\\cos(240°)$.",
         "difficulty": 780,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$\\dfrac{1}{2}$",
             "$-\\dfrac{1}{2}$",
@@ -795,7 +832,8 @@
         "id": "OLI10-trig38",
         "content": "Si $\\tan(\\theta) = \\dfrac{3}{4}$ y $\\theta$ es agudo, halla $\\sin(\\theta)$.",
         "difficulty": 800,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "razones trigonométricas",
         "options": [
             "$\\dfrac{3}{5}$",
             "$\\dfrac{4}{5}$",
@@ -808,7 +846,8 @@
         "id": "OLI10-trig39",
         "content": "Una torre de $20$ m de altura proyecta una sombra de $20\\sqrt{3}$ m. ¿Cuál es el ángulo de elevación del sol?",
         "difficulty": 820,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "ángulos de elevación y depresión",
         "options": [
             "$30°$",
             "$45°$",
@@ -821,7 +860,8 @@
         "id": "OLI10-trig40",
         "content": "Expresa $\\cos(\\pi + x)$ en términos de $\\sin(x)$ o $\\cos(x)$.",
         "difficulty": 840,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "reducción al primer cuadrante",
         "options": [
             "$\\cos(x)$",
             "$-\\cos(x)$",
@@ -834,7 +874,8 @@
         "id": "OLI10-trig41",
         "content": "Calcula $\\sin(\\dfrac{\\pi}{3})$.",
         "difficulty": 640,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "razones trigonométricas",
         "options": [
             "$\\dfrac{1}{2}$",
             "$\\dfrac{\\sqrt{3}}{2}$",
@@ -847,7 +888,8 @@
         "id": "OLI10-trig42",
         "content": "¿Cuál es la amplitud de la función $y = 3\\cos(x)$?",
         "difficulty": 700,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "gráficas y transformaciones",
         "options": [
             "$1$",
             "$3$",
@@ -860,7 +902,8 @@
         "id": "OLI10-trig43",
         "content": "Resuelve para $x$ en $[0, 2\\pi]$: $\\cos(x) = \\dfrac{\\sqrt{2}}{2}$.",
         "difficulty": 800,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "ecuaciones trigonométricas",
         "options": [
             "$\\dfrac{\\pi}{4}$ y $\\dfrac{7\\pi}{4}$",
             "$\\dfrac{\\pi}{4}$ y $\\dfrac{3\\pi}{4}$",
@@ -873,7 +916,8 @@
         "id": "OLI10-trig44",
         "content": "Un triángulo tiene lados $a=7$, $b=8$ y $c=9$. Calcula el coseno del ángulo opuesto al lado $a$ usando la ley del coseno.",
         "difficulty": 950,
-        "topic": "Trigonometría",
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "ley del coseno",
         "options": [
             "$\\dfrac{2}{3}$",
             "$\\dfrac{1}{3}$",
@@ -886,7 +930,8 @@
         "id": "OLI10-trig45",
         "content": "Convierte $210°$ a radianes.",
         "difficulty": 700,
-        "topic": "Trigonometría",
+        "topic": "Ángulos y su medida",
+        "subtopic": "grados y radianes",
         "options": [
             "$\\dfrac{5\\pi}{6}$",
             "$\\dfrac{7\\pi}{6}$",
@@ -899,7 +944,8 @@
         "id": "OLI10-trig46",
         "content": "¿Cuál es el valor de $\\tan(120°)$?",
         "difficulty": 760,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$\\sqrt{3}$",
             "$-\\sqrt{3}$",
@@ -912,7 +958,8 @@
         "id": "OLI10-trig47",
         "content": "Simplifica: $\\sin(\\dfrac{\\pi}{2} - x)$",
         "difficulty": 740,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "reducción al primer cuadrante",
         "options": [
             "$\\sin(x)$",
             "$\\cos(x)$",
@@ -925,7 +972,8 @@
         "id": "OLI10-trig48",
         "content": "Un barco navega $15$ km hacia el este y luego $8$ km hacia el norte. ¿A qué distancia está del punto de partida?",
         "difficulty": 700,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "teorema de Pitágoras",
         "options": [
             "$17$ km",
             "$23$ km",
@@ -938,7 +986,8 @@
         "id": "OLI10-trig49",
         "content": "Halla $\\csc(\\dfrac{\\pi}{6})$.",
         "difficulty": 720,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "razones trigonométricas",
         "options": [
             "$2$",
             "$\\dfrac{2\\sqrt{3}}{3}$",
@@ -951,7 +1000,8 @@
         "id": "OLI10-trig50",
         "content": "Si $\\sin(\\theta) = \\dfrac{4}{5}$ y $\\theta$ está en el segundo cuadrante, halla $\\cos(\\theta)$.",
         "difficulty": 820,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$\\dfrac{3}{5}$",
             "$-\\dfrac{3}{5}$",
@@ -964,7 +1014,8 @@
         "id": "OLI10-trig51",
         "content": "Calcula la longitud de la hipotenusa de un triángulo rectángulo con catetos $1$ y $\\sqrt{3}$.",
         "difficulty": 680,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "teorema de Pitágoras",
         "options": [
             "$2$",
             "$\\sqrt{2}$",
@@ -977,7 +1028,8 @@
         "id": "OLI10-trig52",
         "content": "Expresa $\\tan(\\pi - x)$ en términos de $\\tan(x)$.",
         "difficulty": 800,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "reducción al primer cuadrante",
         "options": [
             "$\\tan(x)$",
             "$-\\tan(x)$",
@@ -990,7 +1042,8 @@
         "id": "OLI10-trig53",
         "content": "¿Cuál es el valor de $\\cos(\\dfrac{5\\pi}{4})$?",
         "difficulty": 780,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$\\dfrac{\\sqrt{2}}{2}$",
             "$-\\dfrac{\\sqrt{2}}{2}$",
@@ -1003,7 +1056,8 @@
         "id": "OLI10-trig54",
         "content": "Un avión despega con un ángulo de $15°$ y recorre $2000$ m en línea recta. ¿A qué altura se encuentra?",
         "difficulty": 840,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "resolución de triángulos rectángulos",
         "options": [
             "$517.6$ m",
             "$1931.8$ m",
@@ -1016,7 +1070,8 @@
         "id": "OLI10-trig55",
         "content": "Convierte $\\dfrac{11\\pi}{6}$ radianes a grados.",
         "difficulty": 680,
-        "topic": "Trigonometría",
+        "topic": "Ángulos y su medida",
+        "subtopic": "grados y radianes",
         "options": [
             "$300°$",
             "$315°$",
@@ -1029,7 +1084,8 @@
         "id": "OLI10-trig56",
         "content": "Simplifica: $1 - \\sin^2(x)$",
         "difficulty": 660,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "identidades fundamentales",
         "options": [
             "$\\cos^2(x)$",
             "$\\sin^2(x)$",
@@ -1042,7 +1098,8 @@
         "id": "OLI10-trig57",
         "content": "Halla $\\sec(\\dfrac{\\pi}{4})$.",
         "difficulty": 720,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "razones trigonométricas",
         "options": [
             "$\\sqrt{2}$",
             "$\\dfrac{\\sqrt{2}}{2}$",
@@ -1055,7 +1112,8 @@
         "id": "OLI10-trig58",
         "content": "Si $\\cos(\\theta) = -\\dfrac{\\sqrt{3}}{2}$ y $\\theta$ está en el tercer cuadrante, halla $\\sin(\\theta)$.",
         "difficulty": 860,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$\\dfrac{1}{2}$",
             "$-\\dfrac{1}{2}$",
@@ -1068,7 +1126,8 @@
         "id": "OLI10-trig59",
         "content": "Una persona camina $4$ km hacia el norte y luego $3$ km hacia el oeste. ¿Cuál es su distancia al punto de partida?",
         "difficulty": 700,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "teorema de Pitágoras",
         "options": [
             "$5$ km",
             "$7$ km",
@@ -1081,7 +1140,8 @@
         "id": "OLI10-trig60",
         "content": "Calcula $\\sin(\\dfrac{7\\pi}{6})$.",
         "difficulty": 760,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$\\dfrac{1}{2}$",
             "$-\\dfrac{1}{2}$",
@@ -1094,7 +1154,8 @@
         "id": "OLI10-trig61",
         "content": "Resuelve para $x$ en $[0, 2\\pi]$: $\\sin(x) = -\\dfrac{\\sqrt{3}}{2}$.",
         "difficulty": 820,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "ecuaciones trigonométricas",
         "options": [
             "$\\dfrac{4\\pi}{3}$ y $\\dfrac{5\\pi}{3}$",
             "$\\dfrac{2\\pi}{3}$ y $\\dfrac{4\\pi}{3}$",
@@ -1107,7 +1168,8 @@
         "id": "OLI10-trig62",
         "content": "Un triángulo tiene ángulos $A=40°$, $B=60°$ y lado $a=10$. Usa la ley de senos para hallar el lado $b$.",
         "difficulty": 950,
-        "topic": "Trigonometría",
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "ley del seno",
         "options": [
             "$13.47$",
             "$15.32$",
@@ -1120,7 +1182,8 @@
         "id": "OLI10-trig63",
         "content": "Expresa $\\cos(\\dfrac{3\\pi}{2} + x)$ en términos de $\\sin(x)$ o $\\cos(x)$.",
         "difficulty": 880,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "reducción al primer cuadrante",
         "options": [
             "$\\sin(x)$",
             "$-\\sin(x)$",
@@ -1133,7 +1196,8 @@
         "id": "OLI10-trig64",
         "content": "¿Cuál es el rango de la función $y = \\cos(x)$?",
         "difficulty": 700,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "gráficas y transformaciones",
         "options": [
             "$[-1, 1]$",
             "$(-1, 1)$",
@@ -1146,7 +1210,8 @@
         "id": "OLI10-trig65",
         "content": "Halla $\\cot(\\dfrac{\\pi}{3})$.",
         "difficulty": 720,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "razones trigonométricas",
         "options": [
             "$\\dfrac{1}{\\sqrt{3}}$",
             "$\\sqrt{3}$",
@@ -1159,7 +1224,8 @@
         "id": "OLI10-trig66",
         "content": "Si $\\tan(\\theta) = -1$ y $\\theta$ está en el cuarto cuadrante, halla $\\sin(\\theta)$.",
         "difficulty": 840,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$-\\dfrac{\\sqrt{2}}{2}$",
             "$\\dfrac{\\sqrt{2}}{2}$",
@@ -1172,7 +1238,8 @@
         "id": "OLI10-trig67",
         "content": "Un cable de $10$ m está sujeto a una torre y forma un ángulo de $30°$ con el suelo. ¿A qué altura está sujeto?",
         "difficulty": 740,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "resolución de triángulos rectángulos",
         "options": [
             "$5$ m",
             "$8.66$ m",
@@ -1185,7 +1252,8 @@
         "id": "OLI10-trig68",
         "content": "Convierte $300°$ a radianes.",
         "difficulty": 680,
-        "topic": "Trigonometría",
+        "topic": "Ángulos y su medida",
+        "subtopic": "grados y radianes",
         "options": [
             "$\\dfrac{5\\pi}{3}$",
             "$\\dfrac{4\\pi}{3}$",
@@ -1198,7 +1266,8 @@
         "id": "OLI10-trig69",
         "content": "Simplifica: $\\cos^2(x) - \\sin^2(x)$",
         "difficulty": 780,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "ángulo doble y medio",
         "options": [
             "$\\cos(2x)$",
             "$\\sin(2x)$",
@@ -1211,7 +1280,8 @@
         "id": "OLI10-trig70",
         "content": "Calcula $\\sin(315°)$.",
         "difficulty": 760,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$\\dfrac{\\sqrt{2}}{2}$",
             "$-\\dfrac{\\sqrt{2}}{2}$",
@@ -1224,7 +1294,8 @@
         "id": "OLI10-trig71",
         "content": "Un triángulo tiene lados $a=5$, $b=6$ y $c=7$. Usa la ley del coseno para hallar el ángulo $C$ (opuesto a $c$).",
         "difficulty": 1000,
-        "topic": "Trigonometría",
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "ley del coseno",
         "options": [
             "$78.46°$",
             "$60°$",
@@ -1237,7 +1308,8 @@
         "id": "OLI10-trig72",
         "content": "Expresa $\\sin(\\pi + x)$ en términos de $\\sin(x)$.",
         "difficulty": 800,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "reducción al primer cuadrante",
         "options": [
             "$\\sin(x)$",
             "$-\\sin(x)$",
@@ -1250,7 +1322,8 @@
         "id": "OLI10-trig73",
         "content": "Halla el valor de $\\tan(\\dfrac{5\\pi}{4})$.",
         "difficulty": 780,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$1$",
             "$-1$",
@@ -1263,7 +1336,8 @@
         "id": "OLI10-trig74",
         "content": "Si $\\sec(\\theta) = 2$, halla $\\cos(\\theta)$.",
         "difficulty": 700,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "identidades fundamentales",
         "options": [
             "$\\dfrac{1}{2}$",
             "$2$",
@@ -1276,7 +1350,8 @@
         "id": "OLI10-trig75",
         "content": "Una escalera de $6$ m está apoyada en una pared a $5$ m de altura. ¿Qué ángulo forma con el suelo?",
         "difficulty": 800,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "resolución de triángulos rectángulos",
         "options": [
             "$33.56°$",
             "$45°$",
@@ -1289,7 +1364,8 @@
         "id": "OLI10-trig76",
         "content": "Convierte $\\dfrac{7\\pi}{4}$ radianes a grados.",
         "difficulty": 680,
-        "topic": "Trigonometría",
+        "topic": "Ángulos y su medida",
+        "subtopic": "grados y radianes",
         "options": [
             "$315°$",
             "$300°$",
@@ -1302,7 +1378,8 @@
         "id": "OLI10-trig77",
         "content": "Simplifica: $\\dfrac{1}{\\cos(x)}$",
         "difficulty": 600,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "identidades fundamentales",
         "options": [
             "$\\sec(x)$",
             "$\\csc(x)$",
@@ -1315,7 +1392,8 @@
         "id": "OLI10-trig78",
         "content": "Calcula $\\cos(\\dfrac{4\\pi}{3})$.",
         "difficulty": 760,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$-\\dfrac{1}{2}$",
             "$\\dfrac{1}{2}$",
@@ -1328,7 +1406,8 @@
         "id": "OLI10-trig79",
         "content": "Resuelve para $x$ en $[0, 2\\pi]$: $\\tan(x) = \\sqrt{3}$.",
         "difficulty": 800,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "ecuaciones trigonométricas",
         "options": [
             "$\\dfrac{\\pi}{3}$ y $\\dfrac{4\\pi}{3}$",
             "$\\dfrac{\\pi}{6}$ y $\\dfrac{7\\pi}{6}$",
@@ -1341,7 +1420,8 @@
         "id": "OLI10-trig80",
         "content": "Un árbol de $8$ m proyecta una sombra de $6$ m. ¿Cuál es el ángulo de elevación del sol?",
         "difficulty": 780,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "ángulos de elevación y depresión",
         "options": [
             "$53.13°$",
             "$36.87°$",
@@ -1354,7 +1434,8 @@
         "id": "OLI10-trig81",
         "content": "Expresa $\\sin(2x)$ en términos de $\\sin(x)$ y $\\cos(x)$.",
         "difficulty": 820,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "ángulo doble y medio",
         "options": [
             "$2\\sin(x)\\cos(x)$",
             "$\\sin^2(x) - \\cos^2(x)$",
@@ -1367,7 +1448,8 @@
         "id": "OLI10-trig82",
         "content": "Halla $\\csc(\\dfrac{2\\pi}{3})$.",
         "difficulty": 760,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$\\dfrac{2\\sqrt{3}}{3}$",
             "$\\sqrt{3}$",
@@ -1380,7 +1462,8 @@
         "id": "OLI10-trig83",
         "content": "Si $\\sin(\\theta) = -\\dfrac{1}{2}$ y $\\theta$ está en el cuarto cuadrante, halla $\\tan(\\theta)$.",
         "difficulty": 840,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$-\\dfrac{1}{\\sqrt{3}}$",
             "$\\dfrac{1}{\\sqrt{3}}$",
@@ -1393,7 +1476,8 @@
         "id": "OLI10-trig84",
         "content": "Un barco ve un faro con un ángulo de elevación de $10°$ desde una distancia de $500$ m. ¿Cuál es la altura del faro?",
         "difficulty": 820,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "ángulos de elevación y depresión",
         "options": [
             "$88.16$ m",
             "$492.4$ m",
@@ -1406,7 +1490,8 @@
         "id": "OLI10-trig85",
         "content": "Convierte $\\dfrac{5\\pi}{12}$ radianes a grados.",
         "difficulty": 720,
-        "topic": "Trigonometría",
+        "topic": "Ángulos y su medida",
+        "subtopic": "grados y radianes",
         "options": [
             "$75°$",
             "$60°$",
@@ -1419,7 +1504,8 @@
         "id": "OLI10-trig86",
         "content": "Simplifica: $\\sin(x) \\cot(x)$",
         "difficulty": 740,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "identidades fundamentales",
         "options": [
             "$\\cos(x)$",
             "$\\sin(x)$",
@@ -1432,7 +1518,8 @@
         "id": "OLI10-trig87",
         "content": "Calcula $\\tan(330°)$.",
         "difficulty": 760,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$-\\dfrac{1}{\\sqrt{3}}$",
             "$\\dfrac{1}{\\sqrt{3}}$",
@@ -1445,7 +1532,8 @@
         "id": "OLI10-trig88",
         "content": "Un triángulo tiene lados $a=8$, $b=10$ y el ángulo $C=50°$. Usa la ley del coseno para hallar el lado $c$.",
         "difficulty": 950,
-        "topic": "Trigonometría",
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "ley del coseno",
         "options": [
             "$7.82$",
             "$9.12$",
@@ -1458,7 +1546,8 @@
         "id": "OLI10-trig89",
         "content": "Expresa $\\cos(\\dfrac{\\pi}{2} + x)$ en términos de $\\sin(x)$ o $\\cos(x)$.",
         "difficulty": 800,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "reducción al primer cuadrante",
         "options": [
             "$-\\sin(x)$",
             "$\\sin(x)$",
@@ -1471,7 +1560,8 @@
         "id": "OLI10-trig90",
         "content": "Halla $\\sec(\\dfrac{3\\pi}{4})$.",
         "difficulty": 760,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$-\\sqrt{2}$",
             "$\\sqrt{2}$",
@@ -1484,7 +1574,8 @@
         "id": "OLI10-trig91",
         "content": "Resuelve para $x$ en $[0, 2\\pi]$: $\\cos(2x) = \\dfrac{1}{2}$.",
         "difficulty": 880,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "ecuaciones trigonométricas",
         "options": [
             "$\\dfrac{\\pi}{6}, \\dfrac{5\\pi}{6}, \\dfrac{7\\pi}{6}, \\dfrac{11\\pi}{6}$",
             "$\\dfrac{\\pi}{3}, \\dfrac{2\\pi}{3}, \\dfrac{4\\pi}{3}, \\dfrac{5\\pi}{3}$",
@@ -1497,7 +1588,8 @@
         "id": "OLI10-trig92",
         "content": "Un observador en un barco ve la cima de un acantilado con un ángulo de $20°$. Si se acerca $100$ m, el ángulo es de $35°$. ¿Cuál es la altura del acantilado?",
         "difficulty": 1200,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "ángulos de elevación y depresión",
         "options": [
             "$102.2$ m",
             "$150.5$ m",
@@ -1511,7 +1603,8 @@
         "id": "OLI10-trig93",
         "content": "Convierte $\\dfrac{13\\pi}{6}$ radianes a grados (ángulo mayor a 360°).",
         "difficulty": 700,
-        "topic": "Trigonometría",
+        "topic": "Ángulos y su medida",
+        "subtopic": "grados y radianes",
         "options": [
             "$390°$",
             "$360°$",
@@ -1524,7 +1617,8 @@
         "id": "OLI10-trig94",
         "content": "Simplifica: $\\sin^2(x) \\sec(x) \\csc(x)$",
         "difficulty": 860,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "identidades fundamentales",
         "options": [
             "$\\tan(x)$",
             "$\\cot(x)$",
@@ -1537,7 +1631,8 @@
         "id": "OLI10-trig95",
         "content": "Calcula $\\cos(\\dfrac{11\\pi}{6})$.",
         "difficulty": 760,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$\\dfrac{\\sqrt{3}}{2}$",
             "$-\\dfrac{\\sqrt{3}}{2}$",
@@ -1550,7 +1645,8 @@
         "id": "OLI10-trig96",
         "content": "Halla $\\cot(\\dfrac{2\\pi}{3})$.",
         "difficulty": 780,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$-\\dfrac{1}{\\sqrt{3}}$",
             "$\\dfrac{1}{\\sqrt{3}}$",
@@ -1563,7 +1659,8 @@
         "id": "OLI10-trig97",
         "content": "Si $\\csc(\\theta) = 2$, halla $\\sin(\\theta)$.",
         "difficulty": 680,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "identidades fundamentales",
         "options": [
             "$\\dfrac{1}{2}$",
             "$2$",
@@ -1576,7 +1673,8 @@
         "id": "OLI10-trig98",
         "content": "Una antena de $12$ m está sujeta por un cable que forma un ángulo de $40°$ con la horizontal. ¿Cuál es la longitud del cable?",
         "difficulty": 800,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "resolución de triángulos rectángulos",
         "options": [
             "$15.67$ m",
             "$18.67$ m",
@@ -1589,7 +1687,8 @@
         "id": "OLI10-trig99",
         "content": "Expresa $\\sin(3x)$ en términos de $\\sin(x)$ (identidad del ángulo triple).",
         "difficulty": 1200,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "suma y diferencia de ángulos",
         "options": [
             "$3\\sin(x) - 4\\sin^3(x)$",
             "$4\\sin^3(x) - 3\\sin(x)$",
@@ -1602,7 +1701,8 @@
         "id": "OLI10-trig100",
         "content": "Resuelve el triángulo con $a=7$, $b=8$, $c=9$ (halla el ángulo $A$, opuesto a $a$).",
         "difficulty": 1000,
-        "topic": "Trigonometría",
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "ley del coseno",
         "options": [
             "$48.19°$",
             "$58.41°$",
@@ -1615,7 +1715,8 @@
         "id": "OLI10-trig101",
         "content": "Convierte $\\dfrac{17\\pi}{12}$ radianes a grados.",
         "difficulty": 740,
-        "topic": "Trigonometría",
+        "topic": "Ángulos y su medida",
+        "subtopic": "grados y radianes",
         "options": [
             "$255°$",
             "$240°$",
@@ -1628,7 +1729,8 @@
         "id": "OLI10-trig102",
         "content": "Simplifica: $\\dfrac{\\sin(x)}{1 - \\cos^2(x)}$",
         "difficulty": 820,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "identidades fundamentales",
         "options": [
             "$\\csc(x)$",
             "$\\sec(x)$",
@@ -1641,7 +1743,8 @@
         "id": "OLI10-trig103",
         "content": "Calcula $\\tan(\\dfrac{11\\pi}{6})$.",
         "difficulty": 780,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$-\\dfrac{1}{\\sqrt{3}}$",
             "$\\dfrac{1}{\\sqrt{3}}$",
@@ -1654,7 +1757,8 @@
         "id": "OLI10-trig104",
         "content": "Desde un barco, un observador ve la cima de un acantilado vertical con un ángulo de elevación de $20°$. Avanza $100$ m en línea recta hacia la base del acantilado y ahora la ve con un ángulo de $35°$. ¿Cuál es, aproximadamente, la altura del acantilado?",
         "difficulty": 1200,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "ángulos de elevación y depresión",
         "options": [
             "$75.8$ m",
             "$108.2$ m",
@@ -1662,6 +1766,1038 @@
             "$36.4$ m"
         ],
         "correct_option": "$75.8$ m"
+    },
+    {
+        "id": "OLI10-TG10-c81440aedb",
+        "content": "Los extremos de un segmento son $A=(-4,2)$ y $B=(8,6)$, con coordenadas en centímetros. ¿Cuáles son las coordenadas de su punto medio al expresarlas en metros?",
+        "difficulty": 750,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "distancia y punto medio",
+        "options": [
+            "$\\left(\\frac{1}{50},\\frac{1}{25}\\right)$ m",
+            "$\\left(\\frac{3}{50},\\frac{1}{50}\\right)$ m",
+            "$\\left(\\frac{1}{25},\\frac{2}{25}\\right)$ m",
+            "$\\left(2,4\\right)$ m"
+        ],
+        "correct_option": "$\\left(\\frac{1}{50},\\frac{1}{25}\\right)$ m",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-1c3918d375",
+        "content": "En el plano de la figura cada unidad representa un metro. ¿Qué opción da la distancia recta entre $P$ y $Q$ y las coordenadas de su punto medio?",
+        "difficulty": 800,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "distancia y punto medio",
+        "options": [
+            "Distancia $10$ m; punto medio $\\left(2,6\\right)$.",
+            "Distancia $10$ m; punto medio $\\left(1,3\\right)$.",
+            "Distancia $14$ m; punto medio $\\left(1,3\\right)$.",
+            "Distancia $100$ m; punto medio $\\left(1,3\\right)$."
+        ],
+        "correct_option": "Distancia $10$ m; punto medio $\\left(1,3\\right)$.",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/trigonometria/conicas_01_02.webp"
+    },
+    {
+        "id": "OLI10-TG10-22217630b9",
+        "content": "Dos sensores están en $(-4,-2)$ y $(8,3)$ en un plano medido en metros. Se instalará un repetidor exactamente a mitad de camino y un cable recto unirá los sensores; ¿qué opción ubica el repetidor y calcula la longitud del cable?",
+        "difficulty": 1050,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "distancia y punto medio",
+        "options": [
+            "Repetidor en $\\left(2,\\frac{1}{2}\\right)$; cable de $17$ m.",
+            "Repetidor en $\\left(2,\\frac{1}{2}\\right)$; cable de $169$ m.",
+            "Repetidor en $\\left(2,\\frac{1}{2}\\right)$; cable de $13$ m.",
+            "Repetidor en $\\left(6,\\frac{5}{2}\\right)$; cable de $13$ m."
+        ],
+        "correct_option": "Repetidor en $\\left(2,\\frac{1}{2}\\right)$; cable de $13$ m.",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-b5390df10b",
+        "content": "Ana calcula la distancia entre $A=(2,-3)$ y $B=(5,1)$ como $|5-2|+|1-(-3)|=7$. ¿Qué opción corrige esa distancia y además ubica correctamente el punto medio?",
+        "difficulty": 1250,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "distancia y punto medio",
+        "options": [
+            "Distancia $7$; punto medio $\\left(\\frac{7}{2},-1\\right)$.",
+            "Distancia $25$; punto medio $\\left(\\frac{7}{2},-1\\right)$.",
+            "Distancia $5$; punto medio $\\left(\\frac{3}{2},2\\right)$.",
+            "Distancia $5$; punto medio $\\left(\\frac{7}{2},-1\\right)$."
+        ],
+        "correct_option": "Distancia $5$; punto medio $\\left(\\frac{7}{2},-1\\right)$.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-69b8d2f4dc",
+        "content": "Una recta pasa por $(0,1)$ y $(2,5)$. ¿Cuál es la coordenada $x$ de su corte con el eje horizontal?",
+        "difficulty": 800,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "la recta",
+        "options": [
+            "$- \\frac{1}{2}$",
+            "$1$",
+            "$-2$",
+            "$\\frac{1}{2}$"
+        ],
+        "correct_option": "$- \\frac{1}{2}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-17dc24f584",
+        "content": "¿Qué ecuación tiene la recta perpendicular a $y=3x-2$ que corta el eje vertical en $4$?",
+        "difficulty": 900,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "la recta",
+        "options": [
+            "$y=\\frac{4}{3} - \\frac{x}{3}$",
+            "$y=4 - \\frac{x}{3}$",
+            "$y=4 - 3 x$",
+            "$y=\\frac{x}{3} + 4$"
+        ],
+        "correct_option": "$y=4 - \\frac{x}{3}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-9dffd177e1",
+        "content": "Lee la recta del gráfico. ¿Qué par da primero su corte con el eje $x$ y después la pendiente de una recta perpendicular a ella?",
+        "difficulty": 850,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "la recta",
+        "options": [
+            "$\\left(4,- \\frac{1}{2}\\right)$",
+            "$\\left(4,2\\right)$",
+            "$\\left(4,-2\\right)$",
+            "$\\left(-2,-2\\right)$"
+        ],
+        "correct_option": "$\\left(4,-2\\right)$",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/trigonometria/conicas_01_07.webp"
+    },
+    {
+        "id": "OLI10-TG10-8d51256778",
+        "content": "Una tabla registra los pares $(x,y)=(-1,5)$, $(1,1)$ y $(3,-3)$ de una misma recta. ¿Qué ecuación representa todos los pares?",
+        "difficulty": 1100,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "la recta",
+        "options": [
+            "$y=\\frac{9}{2} - \\frac{x}{2}$",
+            "$y=2 x + 7$",
+            "$y=6 - 2 x$",
+            "$y=3 - 2 x$"
+        ],
+        "correct_option": "$y=3 - 2 x$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-e65fe091d4",
+        "content": "En un plano en metros, una pasarela recta une $(2,3)$ con $(6,5)$. Desde una entrada en $(0,8)$ se trazará un ramal perpendicular a ella; ¿qué ecuación representa el ramal?",
+        "difficulty": 1150,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "la recta",
+        "options": [
+            "$y=8 - 2 x$",
+            "$y=8 - \\frac{x}{2}$",
+            "$y=2 x + 8$",
+            "$y=16 - 2 x$"
+        ],
+        "correct_option": "$y=8 - 2 x$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-b511239fd5",
+        "content": "Una recta pasa por $(-2,-1)$ y $(2,7)$. Pablo afirma que basta cambiar el signo de su pendiente para obtener la de una perpendicular; ¿qué par de pendientes corrige su afirmación, primero la original y después la perpendicular?",
+        "difficulty": 1300,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "la recta",
+        "options": [
+            "$\\left(\\frac{1}{2},-2\\right)$",
+            "$\\left(2,- \\frac{1}{2}\\right)$",
+            "$\\left(2,-2\\right)$",
+            "$\\left(2,\\frac{1}{2}\\right)$"
+        ],
+        "correct_option": "$\\left(2,- \\frac{1}{2}\\right)$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-d1e1eec73a",
+        "content": "Las coordenadas de $(x-200)^2+(y+300)^2=160\\,000$ están en centímetros. ¿Qué opción da el centro y el radio de la circunferencia en metros?",
+        "difficulty": 850,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "circunferencia",
+        "options": [
+            "Centro $\\left(2,-3\\right)$ y radio $1600$ m.",
+            "Centro $\\left(200,-300\\right)$ y radio $400$ m.",
+            "Centro $\\left(2,-3\\right)$ y radio $4$ m.",
+            "Centro $\\left(-2,3\\right)$ y radio $4$ m."
+        ],
+        "correct_option": "Centro $\\left(2,-3\\right)$ y radio $4$ m.",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-be49b33bef",
+        "content": "¿Qué centro y radio tiene la circunferencia $x^2+y^2-6x+4y=12$, con coordenadas en metros?",
+        "difficulty": 1050,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "circunferencia",
+        "options": [
+            "Centro $\\left(3,-2\\right)$ y radio $2 \\sqrt{3}$ m.",
+            "Centro $\\left(6,-4\\right)$ y radio $8$ m.",
+            "Centro $\\left(3,-2\\right)$ y radio $25$ m.",
+            "Centro $\\left(3,-2\\right)$ y radio $5$ m."
+        ],
+        "correct_option": "Centro $\\left(3,-2\\right)$ y radio $5$ m.",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-9a585a1a9a",
+        "content": "El dibujo muestra $(x+1)^2+(y-2)^2=9$ en una cuadrícula donde cada unidad equivale a medio metro. ¿Qué opción expresa el centro y el radio de la circunferencia en metros?",
+        "difficulty": 1000,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "circunferencia",
+        "options": [
+            "Centro $\\left(- \\frac{1}{2},1\\right)$ y radio $\\frac{3}{2}$ m.",
+            "Centro $\\left(\\frac{1}{2},-1\\right)$ y radio $\\frac{3}{2}$ m.",
+            "Centro $\\left(- \\frac{1}{2},1\\right)$ y radio $\\frac{9}{2}$ m.",
+            "Centro $\\left(-1,2\\right)$ y radio $3$ m."
+        ],
+        "correct_option": "Centro $\\left(- \\frac{1}{2},1\\right)$ y radio $\\frac{3}{2}$ m.",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/trigonometria/conicas_01_13.webp"
+    },
+    {
+        "id": "OLI10-TG10-8a4f62f64e",
+        "content": "En el plano de un jardín, medido en metros, un aspersor está en $(2,-1)$ y moja hasta una distancia de $300$ cm de su posición. ¿Qué ecuación representa el borde de la zona regada en las coordenadas del plano?",
+        "difficulty": 1200,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "circunferencia",
+        "options": [
+            "$\\left(x - 2\\right)^{2}+\\left(y + 1\\right)^{2}=90000$",
+            "$\\left(x - 2\\right)^{2}+\\left(y + 1\\right)^{2}=9$",
+            "$\\left(x + 2\\right)^{2}+\\left(y - 1\\right)^{2}=9$",
+            "$\\left(x - 2\\right)^{2}+\\left(y + 1\\right)^{2}=3$"
+        ],
+        "correct_option": "$\\left(x - 2\\right)^{2}+\\left(y + 1\\right)^{2}=9$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-512c5288e6",
+        "content": "Luis transforma $x^2+y^2+8x-2y=8$ en $(x+4)^2+(y-1)^2=8$, sin modificar el lado derecho. ¿Qué opción corrige su resultado y describe la circunferencia original, en metros?",
+        "difficulty": 1350,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "circunferencia",
+        "options": [
+            "Centro $\\left(-8,2\\right)$ y radio $2 \\sqrt{19}$ m.",
+            "Centro $\\left(-4,1\\right)$ y radio $25$ m.",
+            "Centro $\\left(-4,1\\right)$ y radio $5$ m.",
+            "Centro $\\left(-4,1\\right)$ y radio $2 \\sqrt{2}$ m."
+        ],
+        "correct_option": "Centro $\\left(-4,1\\right)$ y radio $5$ m.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-131c65198c",
+        "content": "Para $x^2+y^2-2x-10y=10$, Carla usa los cuadrados de $2$ y $10$ para completar cuadrados y concluye que el centro es $(2,10)$. ¿Cuál es el centro y radio correctos, en metros?",
+        "difficulty": 1450,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "circunferencia",
+        "options": [
+            "Centro $\\left(2,10\\right)$ y radio $\\sqrt{114}$ m.",
+            "Centro $\\left(1,5\\right)$ y radio $\\sqrt{10}$ m.",
+            "Centro $\\left(-1,-5\\right)$ y radio $6$ m.",
+            "Centro $\\left(1,5\\right)$ y radio $6$ m."
+        ],
+        "correct_option": "Centro $\\left(1,5\\right)$ y radio $6$ m.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-33381db03d",
+        "content": "¿Dónde está el foco de la parábola $x^2=12y$?",
+        "difficulty": 800,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "parábola",
+        "options": [
+            "$\\left(0,3\\right)$",
+            "$\\left(0,12\\right)$",
+            "$\\left(0,-3\\right)$",
+            "$\\left(3,0\\right)$"
+        ],
+        "correct_option": "$\\left(0,3\\right)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-21d540be03",
+        "content": "¿Qué par de vértice y foco corresponde a $(y+2)^2=8(x-1)$?",
+        "difficulty": 1100,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "parábola",
+        "options": [
+            "Vértice $\\left(-1,2\\right)$ y foco $\\left(1,2\\right)$.",
+            "Vértice $\\left(1,-2\\right)$ y foco $\\left(3,-2\\right)$.",
+            "Vértice $\\left(1,-2\\right)$ y foco $\\left(9,-2\\right)$.",
+            "Vértice $\\left(1,-2\\right)$ y foco $\\left(-1,-2\\right)$."
+        ],
+        "correct_option": "Vértice $\\left(1,-2\\right)$ y foco $\\left(3,-2\\right)$.",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-1e644e8e16",
+        "content": "La parábola del gráfico tiene eje vertical y pasa por el punto marcado $(0,2)$. ¿Qué opción ubica su vértice y su foco?",
+        "difficulty": 900,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "parábola",
+        "options": [
+            "Vértice $\\left(-2,1\\right)$ y foco $\\left(-2,0\\right)$.",
+            "Vértice $\\left(2,-1\\right)$ y foco $\\left(2,0\\right)$.",
+            "Vértice $\\left(-2,1\\right)$ y foco $\\left(-2,2\\right)$.",
+            "Vértice $\\left(-2,1\\right)$ y foco $\\left(-2,5\\right)$."
+        ],
+        "correct_option": "Vértice $\\left(-2,1\\right)$ y foco $\\left(-2,2\\right)$.",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/trigonometria/conicas_01_19.webp"
+    },
+    {
+        "id": "OLI10-TG10-87a6aa99a5",
+        "content": "La sección de un reflector tiene vértice en el origen y eje vertical. Su receptor se ubica en el foco, a $2{,}5$ m por encima del vértice; ¿qué ecuación debe tener la sección, usando metros?",
+        "difficulty": 1250,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "parábola",
+        "options": [
+            "$x^2=\\dfrac{5}{2}y$",
+            "$x^2=-10y$",
+            "$y^2=10x$",
+            "$x^2=10y$"
+        ],
+        "correct_option": "$x^2=10y$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-4647189749",
+        "content": "En $(y-3)^2=-16(x+2)$, Bruno coloca el foco cuatro unidades a la derecha del vértice porque usa la distancia positiva $4$. ¿Qué opción corrige la ubicación?",
+        "difficulty": 1350,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "parábola",
+        "options": [
+            "Vértice $\\left(-2,3\\right)$ y foco $\\left(-6,3\\right)$.",
+            "Vértice $\\left(-2,3\\right)$ y foco $\\left(2,3\\right)$.",
+            "Vértice $\\left(-2,3\\right)$ y foco $\\left(-18,3\\right)$.",
+            "Vértice $\\left(-2,3\\right)$ y foco $\\left(-2,-1\\right)$."
+        ],
+        "correct_option": "Vértice $\\left(-2,3\\right)$ y foco $\\left(-6,3\\right)$.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-6f47bba81d",
+        "content": "Una estudiante lee el vértice de $(x-4)^2=-8(y+1)$ como $(-4,1)$, copiando los signos visibles. ¿Qué par de vértice y foco es correcto?",
+        "difficulty": 1400,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "parábola",
+        "options": [
+            "Vértice $\\left(4,-1\\right)$ y foco $\\left(4,1\\right)$.",
+            "Vértice $\\left(4,-1\\right)$ y foco $\\left(4,-3\\right)$.",
+            "Vértice $\\left(-4,1\\right)$ y foco $\\left(-4,-1\\right)$.",
+            "Vértice $\\left(4,-1\\right)$ y foco $\\left(4,-9\\right)$."
+        ],
+        "correct_option": "Vértice $\\left(4,-1\\right)$ y foco $\\left(4,-3\\right)$.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-c53458a31c",
+        "content": "¿Dónde están los focos de $\\dfrac{x^2}{25}+\\dfrac{y^2}{9}=1$?",
+        "difficulty": 850,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "elipse",
+        "options": [
+            "$F_{1,2}=\\left(0\\pm 4 \\sqrt{34},0\\right)$.",
+            "$F_{1,2}=\\left(0,0\\pm 4\\right)$.",
+            "$F_{1,2}=\\left(0\\pm 4,0\\right)$.",
+            "$F_{1,2}=\\left(0\\pm \\sqrt{34},0\\right)$."
+        ],
+        "correct_option": "$F_{1,2}=\\left(0\\pm 4,0\\right)$.",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-73c0cb8bcc",
+        "content": "En $\\dfrac{x^2}{16}+\\dfrac{y^2}{49}=1$, ¿qué par de focos es correcto?",
+        "difficulty": 1150,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "elipse",
+        "options": [
+            "$F_{1,2}=\\left(0,0\\pm \\sqrt{65}\\right)$.",
+            "$F_{1,2}=\\left(0,0\\pm \\sqrt{2145}\\right)$.",
+            "$F_{1,2}=\\left(0\\pm \\sqrt{33},0\\right)$.",
+            "$F_{1,2}=\\left(0,0\\pm \\sqrt{33}\\right)$."
+        ],
+        "correct_option": "$F_{1,2}=\\left(0,0\\pm \\sqrt{33}\\right)$.",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-11cc0e3a8e",
+        "content": "La elipse $(x-1)^2/16+(y+1)^2/4=1$ está dibujada en una cuadrícula donde cada unidad representa $2$ m. ¿Qué opción da, en metros, el centro y las longitudes de los semiejes horizontal y vertical, en ese orden?",
+        "difficulty": 950,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "elipse",
+        "options": [
+            "Centro $\\left(2,-2\\right)$; semiejes $(8,4)$.",
+            "Centro $\\left(2,-2\\right)$; semiejes $(4,8)$.",
+            "Centro $\\left(2,-2\\right)$; semiejes $(32,8)$.",
+            "Centro $\\left(1,-1\\right)$; semiejes $(4,2)$."
+        ],
+        "correct_option": "Centro $\\left(2,-2\\right)$; semiejes $(8,4)$.",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/trigonometria/conicas_02_05.webp"
+    },
+    {
+        "id": "OLI10-TG10-964bc8cf05",
+        "content": "Una tabla de cortes para $\\dfrac{y^2}{25}+\\dfrac{x^2}{9}=1$ registra $(3,0)$, $(-3,0)$, $(0,5)$ y $(0,-5)$. ¿Dónde deben ubicarse sus focos?",
+        "difficulty": 1100,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "elipse",
+        "options": [
+            "$F_{1,2}=\\left(0,0\\pm 4 \\sqrt{34}\\right)$.",
+            "$F_{1,2}=\\left(0,0\\pm 4\\right)$.",
+            "$F_{1,2}=\\left(0\\pm 4,0\\right)$.",
+            "$F_{1,2}=\\left(0,0\\pm \\sqrt{34}\\right)$."
+        ],
+        "correct_option": "$F_{1,2}=\\left(0,0\\pm 4\\right)$.",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-21098dd652",
+        "content": "Julia calcula los focos de $\\dfrac{(x+2)^2}{36}+\\dfrac{(y-1)^2}{16}=1$ usando $c^2=36+16$. ¿Qué opción corrige el cálculo y conserva el centro y la orientación adecuados?",
+        "difficulty": 1350,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "elipse",
+        "options": [
+            "$F_{1,2}=\\left(-2\\pm 4 \\sqrt{65},1\\right)$.",
+            "$F_{1,2}=\\left(-2,1\\pm 2 \\sqrt{5}\\right)$.",
+            "$F_{1,2}=\\left(-2\\pm 2 \\sqrt{5},1\\right)$.",
+            "$F_{1,2}=\\left(-2\\pm 2 \\sqrt{13},1\\right)$."
+        ],
+        "correct_option": "$F_{1,2}=\\left(-2\\pm 2 \\sqrt{5},1\\right)$.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-764bc64ade",
+        "content": "Diego dice que en $\\dfrac{(x-3)^2}{25}+\\dfrac{(y+1)^2}{64}=1$ el eje mayor es horizontal porque el término con $x$ aparece primero. Si $c$ es la distancia del centro a cada foco, ¿qué descripción corrige su lectura?",
+        "difficulty": 1500,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "elipse",
+        "options": [
+            "Eje mayor horizontal; $c=\\sqrt{39}$; longitud del eje mayor $16$.",
+            "Eje mayor vertical; $c=\\sqrt{3471}$; longitud del eje mayor $128$.",
+            "Eje mayor vertical; $c=\\sqrt{89}$; longitud del eje mayor $16$.",
+            "Eje mayor vertical; $c=\\sqrt{39}$; longitud del eje mayor $16$."
+        ],
+        "correct_option": "Eje mayor vertical; $c=\\sqrt{39}$; longitud del eje mayor $16$.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-5bbab5fd60",
+        "content": "Para $\\dfrac{x^2}{16}-\\dfrac{y^2}{9}=1$, sea $c$ la distancia del centro a cada foco. ¿Qué opción da el eje transverso, $c$ y las pendientes de las asíntotas?",
+        "difficulty": 1150,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "hipérbola",
+        "options": [
+            "Eje transverso horizontal; $c=5$; pendientes $\\pm \\frac{3}{4}$.",
+            "Eje transverso horizontal; $c=\\sqrt{7}$; pendientes $\\pm \\frac{3}{4}$.",
+            "Eje transverso horizontal; $c=5$; pendientes $\\pm \\frac{4}{3}$.",
+            "Eje transverso horizontal; $c=\\sqrt{337}$; pendientes $\\pm \\frac{9}{16}$."
+        ],
+        "correct_option": "Eje transverso horizontal; $c=5$; pendientes $\\pm \\frac{3}{4}$.",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-035bdf9ee2",
+        "content": "El gráfico corresponde a $\\dfrac{(y+1)^2}{4}-\\dfrac{(x-1)^2}{9}=1$. Si $c$ es la distancia del centro a cada foco, ¿qué lectura del eje transverso y de las asíntotas es correcta?",
+        "difficulty": 1250,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "hipérbola",
+        "options": [
+            "Eje transverso vertical; $c=\\sqrt{97}$; pendientes $\\pm \\frac{4}{9}$.",
+            "Eje transverso vertical; $c=\\sqrt{13}$; pendientes $\\pm \\frac{2}{3}$.",
+            "Eje transverso horizontal; $c=\\sqrt{13}$; pendientes $\\pm \\frac{2}{3}$.",
+            "Eje transverso vertical; $c=\\sqrt{13}$; pendientes $\\pm \\frac{3}{2}$."
+        ],
+        "correct_option": "Eje transverso vertical; $c=\\sqrt{13}$; pendientes $\\pm \\frac{2}{3}$.",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/trigonometria/conicas_02_10.webp"
+    },
+    {
+        "id": "OLI10-TG10-afc67982e0",
+        "content": "Ana aplica la fórmula de los focos de una elipse a $\\dfrac{x^2}{25}-\\dfrac{y^2}{9}=1$ y escribe $c^2=25-9$. ¿Qué descripción corrige el error, incluyendo las asíntotas?",
+        "difficulty": 1450,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "hipérbola",
+        "options": [
+            "Eje transverso horizontal; $c=\\sqrt{34}$; pendientes $\\pm \\frac{5}{3}$.",
+            "Eje transverso horizontal; $c=\\sqrt{706}$; pendientes $\\pm \\frac{9}{25}$.",
+            "Eje transverso horizontal; $c=\\sqrt{34}$; pendientes $\\pm \\frac{3}{5}$.",
+            "Eje transverso horizontal; $c=4$; pendientes $\\pm \\frac{3}{5}$."
+        ],
+        "correct_option": "Eje transverso horizontal; $c=\\sqrt{34}$; pendientes $\\pm \\frac{3}{5}$.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-d74abce863",
+        "content": "Bruno ubica horizontalmente los focos de $\\dfrac{(y-2)^2}{9}-\\dfrac{(x+1)^2}{25}=1$ porque $25>9$. ¿Qué opción corrige su ubicación?",
+        "difficulty": 1500,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "hipérbola",
+        "options": [
+            "$F_{1,2}=\\left(-1\\pm \\sqrt{34},2\\right)$.",
+            "No hay focos reales, porque $9-25<0$.",
+            "$F_{1,2}=\\left(-1,2\\pm \\sqrt{706}\\right)$.",
+            "$F_{1,2}=\\left(-1,2\\pm \\sqrt{34}\\right)$."
+        ],
+        "correct_option": "$F_{1,2}=\\left(-1,2\\pm \\sqrt{34}\\right)$.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-9287c7a2a7",
+        "content": "La figura muestra los conjuntos $E_1:4x^2+9y^2=36$, $E_2:x^2-y^2=4$ y $E_3:y=x^2+2x$. ¿Qué fila los clasifica en ese orden?",
+        "difficulty": 850,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "reconocer la cónica",
+        "options": [
+            "Elipse; hipérbola; parábola.",
+            "Circunferencia; hipérbola; parábola.",
+            "Elipse; elipse; parábola.",
+            "Elipse; hipérbola; circunferencia."
+        ],
+        "correct_option": "Elipse; hipérbola; parábola.",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/trigonometria/conicas_02_13.webp"
+    },
+    {
+        "id": "OLI10-TG10-f69356ace0",
+        "content": "Raúl afirma que $E_1:9x^2+16y^2=144$, $E_2:4x^2-y^2=16$ y $E_3:x^2=6y$ son circunferencias porque contienen cuadrados. ¿Qué clasificación corrige esa afirmación, en el orden dado?",
+        "difficulty": 1100,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "reconocer la cónica",
+        "options": [
+            "Elipse; hipérbola; circunferencia.",
+            "Elipse; hipérbola; parábola.",
+            "Circunferencia; hipérbola; parábola.",
+            "Elipse; elipse; parábola."
+        ],
+        "correct_option": "Elipse; hipérbola; parábola.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-c1cbdd9cab",
+        "content": "Una estudiante llama circunferencia no degenerada a $E_1:x^2+y^2=0$. ¿Qué fila describe correctamente los conjuntos reales de $E_1$, $E_2:9x^2+4y^2=36$ y $E_3:x^2-4y^2=1$, indicando explícitamente los casos degenerados?",
+        "difficulty": 1250,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "reconocer la cónica",
+        "options": [
+            "Un solo punto; circunferencia; hipérbola.",
+            "Un solo punto; elipse; elipse.",
+            "Un solo punto; elipse; hipérbola.",
+            "Circunferencia no degenerada; elipse; hipérbola."
+        ],
+        "correct_option": "Un solo punto; elipse; hipérbola.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-33bdab2e44",
+        "content": "Un programa etiqueta $E_1:x^2+y^2=-9$ como circunferencia sin comprobar si hay puntos reales. ¿Qué fila corrige el resultado para $E_1$, $E_2:y^2-6y=8x$ y $E_3:25x^2+4y^2=100$?",
+        "difficulty": 1400,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "reconocer la cónica",
+        "options": [
+            "Circunferencia no degenerada; parábola; elipse.",
+            "Sin puntos reales; circunferencia; elipse.",
+            "Sin puntos reales; parábola; circunferencia.",
+            "Sin puntos reales; parábola; elipse."
+        ],
+        "correct_option": "Sin puntos reales; parábola; elipse.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-5744269e10",
+        "content": "El punto $P=(2,1)$ se traslada por $(3,-2)$, luego se refleja sobre el eje $x$ y finalmente recibe una homotecia de centro en el origen y razón $2$. ¿Cuál es su posición final?",
+        "difficulty": 1300,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "transformaciones en el plano",
+        "options": [
+            "$\\left(10,2\\right)$",
+            "$\\left(-2,-6\\right)$",
+            "$\\left(-10,-2\\right)$",
+            "$\\left(7,3\\right)$"
+        ],
+        "correct_option": "$\\left(10,2\\right)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-2f3b64716b",
+        "content": "Lee el punto $P$ del gráfico. Se gira $90^\\circ$ en sentido antihorario alrededor del origen, se traslada por $(-2,1)$ y se refleja sobre el eje $y$, en ese orden; ¿dónde termina?",
+        "difficulty": 1150,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "transformaciones en el plano",
+        "options": [
+            "$\\left(-5,-2\\right)$",
+            "$\\left(5,2\\right)$",
+            "$\\left(-1,2\\right)$",
+            "$\\left(1,0\\right)$"
+        ],
+        "correct_option": "$\\left(5,2\\right)$",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/trigonometria/conicas_02_18.webp"
+    },
+    {
+        "id": "OLI10-TG10-1476feb1bb",
+        "content": "Un patrón está dibujado a escala $1:3$ y marca una esquina en $(-1,2)$ cm. La máquina amplía el patrón al tamaño real, lo gira $90^\\circ$ en sentido antihorario y coloca su origen en $(4,-2)$ cm de la mesa; ¿qué coordenadas finales debe cortar para esa esquina?",
+        "difficulty": 1400,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "transformaciones en el plano",
+        "options": [
+            "$\\left(10,-5\\right)$ cm",
+            "$\\left(-10,-1\\right)$ cm",
+            "$\\left(-2,-5\\right)$ cm",
+            "$\\left(-1,0\\right)$ cm"
+        ],
+        "correct_option": "$\\left(-2,-5\\right)$ cm",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-79f4f03556",
+        "content": "Ana dice que trasladar $P=(2,-3)$ por $(1,2)$ y después aplicar una homotecia de razón $2$ con centro en el origen da lo mismo que hacer esas dos operaciones en el orden inverso. ¿Qué par de resultados permite comprobar su afirmación, primero trasladar y luego ampliar, y después ampliar y luego trasladar?",
+        "difficulty": 1500,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "transformaciones en el plano",
+        "options": [
+            "$\\left(2,-10\\right)$; $\\left(3,-8\\right)$.",
+            "$\\left(5,1\\right)$; $\\left(5,1\\right)$.",
+            "$\\left(3,-1\\right)$; $\\left(4,-6\\right)$.",
+            "$\\left(6,-2\\right)$; $\\left(5,-4\\right)$."
+        ],
+        "correct_option": "$\\left(6,-2\\right)$; $\\left(5,-4\\right)$.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-b5b434cc5b",
+        "content": "En un triángulo, los lados $a$, $b$ y $c$ son opuestos a $A$, $B$ y $C$. Si $A=30^\\circ$, $B=70^\\circ$ y $a=10$, ¿qué expresión da la longitud de $c$?",
+        "difficulty": 800,
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "ley del seno",
+        "options": [
+            "$10\\,\\dfrac{\\sin(80^\\circ)}{\\sin(30^\\circ)}$",
+            "$10\\,\\dfrac{\\sin(80^\\circ)}{\\sin(70^\\circ)}$",
+            "$10\\,\\dfrac{\\sin(30^\\circ)}{\\sin(80^\\circ)}$",
+            "$\\dfrac{10}{\\sin(30^\\circ)}$"
+        ],
+        "correct_option": "$10\\,\\dfrac{\\sin(80^\\circ)}{\\sin(30^\\circ)}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-0d1649b3e3",
+        "content": "En el triángulo de la figura, ¿qué expresión da la longitud de $AB$?",
+        "difficulty": 850,
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "ley del seno",
+        "options": [
+            "$\\dfrac{6}{\\sin(40^\\circ)}$",
+            "$6\\,\\dfrac{\\sin(75^\\circ)}{\\sin(40^\\circ)}$",
+            "$6\\,\\dfrac{\\sin(75^\\circ)}{\\sin(65^\\circ)}$",
+            "$6\\,\\dfrac{\\sin(40^\\circ)}{\\sin(75^\\circ)}$"
+        ],
+        "correct_option": "$6\\,\\dfrac{\\sin(75^\\circ)}{\\sin(40^\\circ)}$",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/trigonometria/oblicuangulos_01_02.webp"
+    },
+    {
+        "id": "OLI10-TG10-4c36ae651b",
+        "content": "Dos puntos de observación $A$ y $B$, situados en la misma orilla de un río, están separados $120$ m. Al observar una torre $C$ en la otra orilla se miden $\\angle CAB=50^\\circ$ y $\\angle ABC=70^\\circ$; ¿qué expresión permite calcular la distancia $AC$?",
+        "difficulty": 1150,
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "ley del seno",
+        "options": [
+            "$120\\,\\dfrac{\\sin(60^\\circ)}{\\sin(70^\\circ)}$ m",
+            "$\\dfrac{120}{\\sin(60^\\circ)}$ m",
+            "$120\\,\\dfrac{\\sin(70^\\circ)}{\\sin(60^\\circ)}$ m",
+            "$120\\,\\dfrac{\\sin(70^\\circ)}{\\sin(50^\\circ)}$ m"
+        ],
+        "correct_option": "$120\\,\\dfrac{\\sin(70^\\circ)}{\\sin(60^\\circ)}$ m",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-595ef77d9c",
+        "content": "Para $A=35^\\circ$, $B=80^\\circ$ y $a=14$, con las letras de lados opuestas a las de ángulos, Ana escribe $c=14\\sin35^\\circ/\\sin65^\\circ$. ¿Qué expresión corrige su despeje?",
+        "difficulty": 1250,
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "ley del seno",
+        "options": [
+            "$14\\,\\dfrac{\\sin(65^\\circ)}{\\sin(80^\\circ)}$",
+            "$14\\,\\dfrac{\\sin(35^\\circ)}{\\sin(65^\\circ)}$",
+            "$-14\\,\\dfrac{\\sin(65^\\circ)}{\\sin(35^\\circ)}$",
+            "$14\\,\\dfrac{\\sin(65^\\circ)}{\\sin(35^\\circ)}$"
+        ],
+        "correct_option": "$14\\,\\dfrac{\\sin(65^\\circ)}{\\sin(35^\\circ)}$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-bb7a936265",
+        "content": "En un triángulo $ABC$, $A=45^\\circ$, $B=75^\\circ$ y el lado $a$, opuesto a $A$, mide $2{,}4$ km. ¿Qué expresión da el lado $b$, opuesto a $B$, en metros?",
+        "difficulty": 1100,
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "ley del seno",
+        "options": [
+            "$2400\\,\\dfrac{\\sin(75^\\circ)}{\\sin(45^\\circ)}$ m",
+            "$2400\\,\\dfrac{\\sin(75^\\circ)}{\\sin(60^\\circ)}$ m",
+            "$2400\\,\\dfrac{\\sin(45^\\circ)}{\\sin(75^\\circ)}$ m",
+            "$\\frac{12}{5}\\,\\dfrac{\\sin(75^\\circ)}{\\sin(45^\\circ)}$ m"
+        ],
+        "correct_option": "$2400\\,\\dfrac{\\sin(75^\\circ)}{\\sin(45^\\circ)}$ m",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-8cc2f6a28d",
+        "content": "Con $A=30^\\circ$, $a=8$ y $b=12$, una estudiante usa solo el valor principal de $\\arcsin(b\\sin A/a)$. ¿Cuál es el conjunto completo de ángulos $B$ posibles, redondeados a dos decimales, si cada lado se opone a la letra mayúscula correspondiente?",
+        "difficulty": 1500,
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "ley del seno",
+        "options": [
+            "$B\\in\\{0{,}85^\\circ\\}$",
+            "$B\\in\\{48{,}59^\\circ,\\ 131{,}41^\\circ\\}$",
+            "$B\\in\\{48{,}59^\\circ\\}$",
+            "$B\\in\\{19{,}47^\\circ\\}$"
+        ],
+        "correct_option": "$B\\in\\{48{,}59^\\circ,\\ 131{,}41^\\circ\\}$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-abc1004549",
+        "content": "Una ficha de medición registra $a=9$, $b=12$ y $A=40^\\circ$, con $a$ opuesto a $A$ y $b$ a $B$. ¿Qué conjunto recoge todos los ángulos $B$ posibles, aproximados a dos decimales?",
+        "difficulty": 1400,
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "ley del seno",
+        "options": [
+            "$B\\in\\{28{,}82^\\circ\\}$",
+            "$B\\in\\{1{,}03^\\circ\\}$",
+            "$B\\in\\{58{,}99^\\circ,\\ 121{,}01^\\circ\\}$",
+            "$B\\in\\{58{,}99^\\circ\\}$"
+        ],
+        "correct_option": "$B\\in\\{58{,}99^\\circ,\\ 121{,}01^\\circ\\}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-319d66ecd5",
+        "content": "Dos lados de un triángulo miden $5$ y $8$, y el ángulo comprendido entre ellos es $60^\\circ$. ¿Cuánto mide el lado opuesto a ese ángulo?",
+        "difficulty": 750,
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "ley del coseno",
+        "options": [
+            "$\\sqrt{129}$",
+            "$\\sqrt{89}$",
+            "$49$",
+            "$7$"
+        ],
+        "correct_option": "$7$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-1cc2b45206",
+        "content": "En un triángulo se conocen dos lados de $9$ y $12$ y el ángulo de $60^\\circ$ que forman. ¿Cuál es la longitud exacta del tercer lado?",
+        "difficulty": 900,
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "ley del coseno",
+        "options": [
+            "$3 \\sqrt{13}$",
+            "$3 \\sqrt{37}$",
+            "$15$",
+            "$117$"
+        ],
+        "correct_option": "$3 \\sqrt{13}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-a7d42e2ea8",
+        "content": "Lee las longitudes y el ángulo marcado en la figura. ¿Cuánto mide el lado $AB$?",
+        "difficulty": 850,
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "ley del coseno",
+        "options": [
+            "$37$",
+            "$\\sqrt{37}$",
+            "$\\sqrt{93}$",
+            "$\\sqrt{65}$"
+        ],
+        "correct_option": "$\\sqrt{37}$",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/trigonometria/oblicuangulos_01_10.webp"
+    },
+    {
+        "id": "OLI10-TG10-5ba77da4fb",
+        "content": "En la figura, el ángulo marcado es obtuso y está entre los dos lados conocidos. ¿Cuál es la longitud exacta de $AB$?",
+        "difficulty": 1050,
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "ley del coseno",
+        "options": [
+            "$\\sqrt{74}$",
+            "$109$",
+            "$\\sqrt{109}$",
+            "$\\sqrt{39}$"
+        ],
+        "correct_option": "$\\sqrt{109}$",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/trigonometria/oblicuangulos_01_11.webp"
+    },
+    {
+        "id": "OLI10-TG10-e218c55329",
+        "content": "Dos barcos salen del mismo puerto siguiendo trayectorias rectas que forman $60^\\circ$. Cuando uno ha recorrido $6$ km y el otro $10$ km, ¿cuántos kilómetros los separan en línea recta?",
+        "difficulty": 1150,
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "ley del coseno",
+        "options": [
+            "$14$",
+            "$2 \\sqrt{34}$",
+            "$76$",
+            "$2 \\sqrt{19}$"
+        ],
+        "correct_option": "$2 \\sqrt{19}$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-8ad57e7577",
+        "content": "Diana aplica Pitágoras a dos lados de $6$ y $11$ y da $\\sqrt{157}$ para el tercero, aunque el ángulo comprendido es $60^\\circ$. ¿Qué longitud corrige su resultado?",
+        "difficulty": 1300,
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "ley del coseno",
+        "options": [
+            "$\\sqrt{91}$",
+            "$\\sqrt{223}$",
+            "$\\sqrt{157}$",
+            "$91$"
+        ],
+        "correct_option": "$\\sqrt{91}$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-adbff0fb1c",
+        "content": "Martín usa $c^2=a^2+b^2+2ab\\cos C$ para dos lados de $3$ y $4$ que forman $135^\\circ$. ¿Qué longitud resulta al corregir el signo de la ley del coseno?",
+        "difficulty": 1400,
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "ley del coseno",
+        "options": [
+            "$12 \\sqrt{2} + 25$",
+            "$\\sqrt{12 \\sqrt{2} + 25}$",
+            "$\\sqrt{25 - 12 \\sqrt{2}}$",
+            "$5$"
+        ],
+        "correct_option": "$\\sqrt{12 \\sqrt{2} + 25}$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-6bf77ae2cd",
+        "content": "Los lados de un triángulo que forman $60^\\circ$ miden $6$ m y $10$ m. ¿Qué expresión da su área exacta?",
+        "difficulty": 800,
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "área de un triángulo",
+        "options": [
+            "$30\\cos(60^\\circ)$ m$^2$",
+            "$30$ m$^2$",
+            "$30\\sin(60^\\circ)$ m$^2$",
+            "$60\\sin(60^\\circ)$ m$^2$"
+        ],
+        "correct_option": "$30\\sin(60^\\circ)$ m$^2$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-05a959e22c",
+        "content": "En un triángulo, dos lados de $9$ m y $8$ m forman un ángulo de $70^\\circ$. ¿Qué expresión representa el área?",
+        "difficulty": 1000,
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "área de un triángulo",
+        "options": [
+            "$72\\sin(70^\\circ)$ m$^2$",
+            "$36\\cos(70^\\circ)$ m$^2$",
+            "$36$ m$^2$",
+            "$36\\sin(70^\\circ)$ m$^2$"
+        ],
+        "correct_option": "$36\\sin(70^\\circ)$ m$^2$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-12360ac02f",
+        "content": "Las medidas de la figura están en metros. ¿Qué expresión da el área del triángulo, usando el ángulo que está entre los lados señalados?",
+        "difficulty": 950,
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "área de un triángulo",
+        "options": [
+            "$20\\sin(40^\\circ)$ m$^2$",
+            "$40\\sin(40^\\circ)$ m$^2$",
+            "$20\\cos(40^\\circ)$ m$^2$",
+            "$20$ m$^2$"
+        ],
+        "correct_option": "$20\\sin(40^\\circ)$ m$^2$",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/trigonometria/oblicuangulos_01_17.webp"
+    },
+    {
+        "id": "OLI10-TG10-70a64810c8",
+        "content": "Para fabricar una vela triangular, se unen bordes de $4$ m y $7$ m formando un ángulo de $50^\\circ$. Sin contar márgenes de costura, ¿qué expresión da la cantidad de tela necesaria?",
+        "difficulty": 1100,
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "área de un triángulo",
+        "options": [
+            "$14$ m$^2$",
+            "$14\\sin(50^\\circ)$ m$^2$",
+            "$28\\sin(50^\\circ)$ m$^2$",
+            "$14\\cos(50^\\circ)$ m$^2$"
+        ],
+        "correct_option": "$14\\sin(50^\\circ)$ m$^2$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-ce5747c671",
+        "content": "Una parcela triangular tiene dos linderos de $12$ m y $15$ m que forman un ángulo de $110^\\circ$. Se quiere cubrir todo el terreno con una malla; ¿qué expresión da el área mínima de malla, sin solapes?",
+        "difficulty": 1250,
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "área de un triángulo",
+        "options": [
+            "$90\\cos(110^\\circ)$ m$^2$",
+            "$90$ m$^2$",
+            "$90\\sin(110^\\circ)$ m$^2$",
+            "$180\\sin(110^\\circ)$ m$^2$"
+        ],
+        "correct_option": "$90\\sin(110^\\circ)$ m$^2$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-6834649590",
+        "content": "Un estudiante calcula el área de una placa triangular de lados $5$ m y $11$ m y ángulo comprendido de $35^\\circ$ como $55\\sin35^\\circ$ m$^2$. ¿Qué expresión corrige el procedimiento?",
+        "difficulty": 1350,
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "área de un triángulo",
+        "options": [
+            "$55\\sin(35^\\circ)$ m$^2$",
+            "$\\frac{55}{2}\\cos(35^\\circ)$ m$^2$",
+            "$\\frac{55}{2}$ m$^2$",
+            "$\\frac{55}{2}\\sin(35^\\circ)$ m$^2$"
+        ],
+        "correct_option": "$\\frac{55}{2}\\sin(35^\\circ)$ m$^2$",
+        "tags": [
+            "Argumentación"
+        ]
     },
     {
         "id": "OLI10-alb1",
@@ -3001,5 +4137,705 @@
             "$x = 5$"
         ],
         "correct_option": "$x = 8$"
+    },
+    {
+        "id": "OLI10-PR-f052f4e2c7",
+        "content": "¿Cuántos números de tres cifras tienen todas sus cifras impares y distintas entre sí?",
+        "difficulty": 1050,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio de la suma y del producto",
+        "options": [
+            "$60$",
+            "$125$",
+            "$10$",
+            "$48$"
+        ],
+        "correct_option": "$60$"
+    },
+    {
+        "id": "OLI10-PR-cc794e57ff",
+        "content": "¿Cuántos números de una, dos o tres cifras se pueden escribir usando solo las cifras $1$, $2$ y $3$, que pueden repetirse?",
+        "difficulty": 1000,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio de la suma y del producto",
+        "options": [
+            "$27$",
+            "$39$",
+            "$15$",
+            "$729$"
+        ],
+        "correct_option": "$39$"
+    },
+    {
+        "id": "OLI10-PR-8bdbe1167f",
+        "content": "¿Cuántos enteros del $1$ al $999$, incluidos ambos, no tienen la cifra $7$ en su escritura?",
+        "difficulty": 1300,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio de la suma y del producto",
+        "options": [
+            "$729$",
+            "$271$",
+            "$728$",
+            "$648$"
+        ],
+        "correct_option": "$728$"
+    },
+    {
+        "id": "OLI10-PR-6fc027e35c",
+        "content": "¿Cuántos números de cuatro cifras tienen una suma de cifras par?",
+        "difficulty": 1350,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio de la suma y del producto",
+        "options": [
+            "$5000$",
+            "$500$",
+            "$9000$",
+            "$4500$"
+        ],
+        "correct_option": "$4500$"
+    },
+    {
+        "id": "OLI10-PR-33b79e40d9",
+        "content": "¿Cuántas parejas ordenadas $(A,B)$ de subconjuntos de $\\{1,2,3,4,5\\}$ cumplen que $A$ está contenido en $B$ (pueden ser iguales)?",
+        "difficulty": 1600,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio de la suma y del producto",
+        "options": [
+            "$243$",
+            "$1024$",
+            "$32$",
+            "$211$"
+        ],
+        "correct_option": "$243$"
+    },
+    {
+        "id": "OLI10-PR-1c4fb2a29f",
+        "content": "¿Cuántas palabras distintas, con o sin sentido, se forman reordenando todas las letras de CARACAS?",
+        "difficulty": 1150,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "permutaciones y combinaciones",
+        "options": [
+            "$5040$",
+            "$420$",
+            "$2520$",
+            "$840$"
+        ],
+        "correct_option": "$420$"
+    },
+    {
+        "id": "OLI10-PR-d050d6a0cf",
+        "content": "Seis amigos, entre ellos Ana y Beto, se sientan alrededor de una mesa redonda. Dos disposiciones que solo difieren por una rotación se consideran iguales. ¿De cuántas maneras pueden sentarse si Ana y Beto no deben quedar juntos?",
+        "difficulty": 1450,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "permutaciones y combinaciones",
+        "options": [
+            "$480$",
+            "$48$",
+            "$72$",
+            "$120$"
+        ],
+        "correct_option": "$72$"
+    },
+    {
+        "id": "OLI10-PR-f72e79fa46",
+        "content": "En una cuadrícula, una hormiga va del punto $(0,0)$ al punto $(5,3)$ moviéndose solo una unidad a la derecha o una unidad hacia arriba en cada paso. ¿Cuántos caminos distintos pasan por el punto $(2,1)$?",
+        "difficulty": 1350,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "permutaciones y combinaciones",
+        "options": [
+            "$56$",
+            "$13$",
+            "$26$",
+            "$30$"
+        ],
+        "correct_option": "$30$"
+    },
+    {
+        "id": "OLI10-PR-ce27e17e14",
+        "content": "En un octágono convexo se trazan todas sus diagonales, y no hay tres que pasen por un mismo punto interior. ¿Cuántos puntos de corte entre diagonales quedan en el interior del octágono?",
+        "difficulty": 1700,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "permutaciones y combinaciones",
+        "options": [
+            "$70$",
+            "$20$",
+            "$190$",
+            "$28$"
+        ],
+        "correct_option": "$70$"
+    },
+    {
+        "id": "OLI10-PR-62118194af",
+        "content": "¿De cuántas maneras se pueden repartir $10$ caramelos idénticos entre $4$ niños de modo que cada niño reciba al menos un caramelo?",
+        "difficulty": 1550,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "permutaciones y combinaciones",
+        "options": [
+            "$286$",
+            "$84$",
+            "$120$",
+            "$210$"
+        ],
+        "correct_option": "$84$"
+    },
+    {
+        "id": "OLI10-PR-85be82b01c",
+        "content": "¿Cuántos números de cuatro cifras tienen al menos una cifra repetida?",
+        "difficulty": 1300,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "complemento y conteo por casos",
+        "options": [
+            "$4536$",
+            "$3960$",
+            "$4464$",
+            "$4960$"
+        ],
+        "correct_option": "$4464$"
+    },
+    {
+        "id": "OLI10-PR-631b98b2a4",
+        "content": "Se lanzan tres dados distinguibles. ¿En cuántos de los resultados posibles aparece al menos un $6$?",
+        "difficulty": 1150,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "complemento y conteo por casos",
+        "options": [
+            "$108$",
+            "$75$",
+            "$125$",
+            "$91$"
+        ],
+        "correct_option": "$91$"
+    },
+    {
+        "id": "OLI10-PR-c5681eee59",
+        "content": "¿Cuántos subconjuntos de $\\{1,2,3,\\ldots,10\\}$ contienen al menos un número par?",
+        "difficulty": 1200,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "complemento y conteo por casos",
+        "options": [
+            "$992$",
+            "$31$",
+            "$32$",
+            "$1023$"
+        ],
+        "correct_option": "$992$"
+    },
+    {
+        "id": "OLI10-PR-691556f3eb",
+        "content": "¿Cuántos triángulos no congruentes entre sí tienen lados de longitud entera y perímetro $12$?",
+        "difficulty": 1450,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "complemento y conteo por casos",
+        "options": [
+            "$6$",
+            "$3$",
+            "$10$",
+            "$2$"
+        ],
+        "correct_option": "$3$"
+    },
+    {
+        "id": "OLI10-PR-08d6fb1c43",
+        "content": "¿Cuántos números de tres cifras tienen exactamente dos cifras iguales?",
+        "difficulty": 1400,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "complemento y conteo por casos",
+        "options": [
+            "$252$",
+            "$270$",
+            "$243$",
+            "$648$"
+        ],
+        "correct_option": "$243$"
+    },
+    {
+        "id": "OLI10-PR-53786a98cc",
+        "content": "En un cajón oscuro hay $10$ medias rojas, $8$ azules y $1$ verde. ¿Cuántas medias hay que sacar, como mínimo, para asegurar que tres sean del mismo color?",
+        "difficulty": 1250,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio del palomar",
+        "options": [
+            "$7$",
+            "$9$",
+            "$12$",
+            "$6$"
+        ],
+        "correct_option": "$6$"
+    },
+    {
+        "id": "OLI10-PR-f3ded9bb04",
+        "content": "¿Cuántos números distintos hay que elegir, como mínimo, del conjunto $\\{1,2,\\ldots,20\\}$ para asegurar que dos de ellos sumen $21$?",
+        "difficulty": 1300,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio del palomar",
+        "options": [
+            "$11$",
+            "$10$",
+            "$20$",
+            "$12$"
+        ],
+        "correct_option": "$11$"
+    },
+    {
+        "id": "OLI10-PR-0184655212",
+        "content": "¿Cuál es la menor cantidad de enteros que hay que elegir para asegurar que la diferencia de dos de ellos sea divisible por $7$?",
+        "difficulty": 1150,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio del palomar",
+        "options": [
+            "$7$",
+            "$8$",
+            "$14$",
+            "$15$"
+        ],
+        "correct_option": "$8$"
+    },
+    {
+        "id": "OLI10-PR-33c0547f88",
+        "content": "¿Cuántos números distintos hay que elegir, como mínimo, del conjunto $\\{1,2,\\ldots,100\\}$ para asegurar que uno de ellos divida a otro?",
+        "difficulty": 1800,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio del palomar",
+        "options": [
+            "$50$",
+            "$26$",
+            "$51$",
+            "$8$"
+        ],
+        "correct_option": "$51$"
+    },
+    {
+        "id": "OLI10-PR-322d4a4783",
+        "content": "¿Cuál es el menor número de personas que debe tener un grupo para asegurar que al menos cuatro de ellas cumplan años en el mismo mes?",
+        "difficulty": 1200,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio del palomar",
+        "options": [
+            "$48$",
+            "$36$",
+            "$13$",
+            "$37$"
+        ],
+        "correct_option": "$37$"
+    },
+    {
+        "id": "OLI10-PR-41857f83f9",
+        "content": "Se lanzan dos dados. ¿Cuál es la probabilidad de que el producto de los resultados sea par?",
+        "difficulty": 1100,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "probabilidad clásica",
+        "options": [
+            "$\\frac{3}{4}$",
+            "$\\frac{1}{2}$",
+            "$\\frac{1}{4}$",
+            "$\\frac{2}{3}$"
+        ],
+        "correct_option": "$\\frac{3}{4}$"
+    },
+    {
+        "id": "OLI10-PR-76a9845bd7",
+        "content": "Se eligen al azar dos vértices distintos de un cubo. ¿Cuál es la probabilidad de que estén unidos por una arista del cubo?",
+        "difficulty": 1350,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "probabilidad clásica",
+        "options": [
+            "$\\frac{3}{14}$",
+            "$\\frac{3}{7}$",
+            "$\\frac{3}{8}$",
+            "$\\frac{6}{7}$"
+        ],
+        "correct_option": "$\\frac{3}{7}$"
+    },
+    {
+        "id": "OLI10-PR-27b6d19ed7",
+        "content": "Se eligen al azar tres vértices distintos de un hexágono regular. ¿Cuál es la probabilidad de que formen un triángulo equilátero?",
+        "difficulty": 1400,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "probabilidad clásica",
+        "options": [
+            "$\\frac{1}{20}$",
+            "$\\frac{1}{3}$",
+            "$\\frac{1}{10}$",
+            "$\\frac{2}{5}$"
+        ],
+        "correct_option": "$\\frac{1}{10}$"
+    },
+    {
+        "id": "OLI10-PR-3b39304603",
+        "content": "Se ordenan al azar en una fila las letras A, B, C, D y E. ¿Cuál es la probabilidad de que la A quede en algún lugar a la izquierda de la B, no necesariamente junto a ella?",
+        "difficulty": 1450,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "probabilidad clásica",
+        "options": [
+            "$\\frac{1}{5}$",
+            "$\\frac{2}{5}$",
+            "$\\frac{1}{20}$",
+            "$\\frac{1}{2}$"
+        ],
+        "correct_option": "$\\frac{1}{2}$"
+    },
+    {
+        "id": "OLI10-PR-624948b48f",
+        "content": "Se elige al azar uno de los divisores positivos de $72$. ¿Cuál es la probabilidad de que sea un cuadrado perfecto?",
+        "difficulty": 1500,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "probabilidad clásica",
+        "options": [
+            "$\\frac{1}{3}$",
+            "$\\frac{1}{4}$",
+            "$\\frac{1}{18}$",
+            "$\\frac{1}{6}$"
+        ],
+        "correct_option": "$\\frac{1}{3}$"
+    },
+    {
+        "id": "OLI10-PR-a5d26d73d3",
+        "content": "¿Cuál es el menor entero positivo $n$ tal que $n-1$ es divisible por $2$, $n-2$ por $3$, $n-3$ por $4$, $n-4$ por $5$ y $n-5$ por $6$?",
+        "difficulty": 1100,
+        "topic": "Teoría de números",
+        "subtopic": "divisibilidad y criterios",
+        "options": [
+            "$59$",
+            "$60$",
+            "$119$",
+            "$29$"
+        ],
+        "correct_option": "$59$"
+    },
+    {
+        "id": "OLI10-PR-75dc00f966",
+        "content": "Sea $n$ un entero positivo. ¿Cuánto suman todos los valores de $n$ para los cuales $n+1$ divide exactamente a $n+7$?",
+        "difficulty": 1150,
+        "topic": "Teoría de números",
+        "subtopic": "divisibilidad y criterios",
+        "options": [
+            "$3$",
+            "$8$",
+            "$5$",
+            "$11$"
+        ],
+        "correct_option": "$8$"
+    },
+    {
+        "id": "OLI10-PR-5b5ce4da81",
+        "content": "¿Cuál es el mayor entero positivo que divide a $n(n+1)(n+2)$ para todo entero positivo $n$?",
+        "difficulty": 1050,
+        "topic": "Teoría de números",
+        "subtopic": "divisibilidad y criterios",
+        "options": [
+            "$3$",
+            "$12$",
+            "$6$",
+            "$2$"
+        ],
+        "correct_option": "$6$"
+    },
+    {
+        "id": "OLI10-PR-6835847ef3",
+        "content": "¿Qué entero positivo $n$ cumple que $n+2$ divide a $n^2+5n+10$?",
+        "difficulty": 1400,
+        "topic": "Teoría de números",
+        "subtopic": "divisibilidad y criterios",
+        "options": [
+            "$10$",
+            "$4$",
+            "$6$",
+            "$2$"
+        ],
+        "correct_option": "$2$"
+    },
+    {
+        "id": "OLI10-PR-84ad90a273",
+        "content": "¿Qué número forman las dos últimas cifras de $3^{2028}+7^{2028}$?",
+        "difficulty": 1400,
+        "topic": "Teoría de números",
+        "subtopic": "residuos y congruencias",
+        "options": [
+            "$62$",
+            "$61$",
+            "$2$",
+            "$82$"
+        ],
+        "correct_option": "$62$"
+    },
+    {
+        "id": "OLI10-PR-5575d15d90",
+        "content": "¿Cuál es el menor entero positivo $n$ para el cual $2^n-1$ es divisible por $7$ y $5^n-1$ es divisible por $13$?",
+        "difficulty": 1250,
+        "topic": "Teoría de números",
+        "subtopic": "residuos y congruencias",
+        "options": [
+            "$7$",
+            "$12$",
+            "$3$",
+            "$4$"
+        ],
+        "correct_option": "$12$"
+    },
+    {
+        "id": "OLI10-PR-625b4ca971",
+        "content": "¿Cuál es el residuo de $1^2+2^2+\\cdots+2026^2$ al dividir entre $3$?",
+        "difficulty": 1300,
+        "topic": "Teoría de números",
+        "subtopic": "residuos y congruencias",
+        "options": [
+            "$2$",
+            "$1351$",
+            "$1$",
+            "$0$"
+        ],
+        "correct_option": "$1$"
+    },
+    {
+        "id": "OLI10-PR-aff0c9d2e3",
+        "content": "Al variar el entero $n$, ¿cuál es el conjunto de todos los residuos posibles de $n^2+n+1$ al dividir entre $5$?",
+        "difficulty": 1250,
+        "topic": "Teoría de números",
+        "subtopic": "residuos y congruencias",
+        "options": [
+            "$\\{0,1,2,3\\}$",
+            "$\\{1,3\\}$",
+            "$\\{0,1,4\\}$",
+            "$\\{1,2,3\\}$"
+        ],
+        "correct_option": "$\\{1,2,3\\}$"
+    },
+    {
+        "id": "OLI10-PR-5181882c39",
+        "content": "¿Cuántos enteros $n$ entre $1$ y $120$, incluidos ambos, cumplen $n^2\\equiv1\\pmod8$?",
+        "difficulty": 1400,
+        "topic": "Teoría de números",
+        "subtopic": "residuos y congruencias",
+        "options": [
+            "$60$",
+            "$30$",
+            "$15$",
+            "$120$"
+        ],
+        "correct_option": "$60$"
+    },
+    {
+        "id": "OLI10-PR-4b76c062ea",
+        "content": "Los tres números $p$, $p+10$ y $p+14$ son primos positivos. ¿Cuál es $p$?",
+        "difficulty": 1200,
+        "topic": "Teoría de números",
+        "subtopic": "primos y factorización",
+        "options": [
+            "$7$",
+            "$3$",
+            "$2$",
+            "$5$"
+        ],
+        "correct_option": "$3$"
+    },
+    {
+        "id": "OLI10-PR-12c91591d6",
+        "content": "¿Cuál es el menor entero positivo $N$ que es un cuadrado perfecto y para el cual $N/18$ es un cubo perfecto entero?",
+        "difficulty": 1500,
+        "topic": "Teoría de números",
+        "subtopic": "primos y factorización",
+        "options": [
+            "$486$",
+            "$104976$",
+            "$144$",
+            "$36$"
+        ],
+        "correct_option": "$144$"
+    },
+    {
+        "id": "OLI10-PR-de17055572",
+        "content": "¿Cuántos enteros positivos menores que $100$ son divisibles por $4$ y tienen exactamente seis divisores positivos?",
+        "difficulty": 1500,
+        "topic": "Teoría de números",
+        "subtopic": "primos y factorización",
+        "options": [
+            "$8$",
+            "$24$",
+            "$12$",
+            "$9$"
+        ],
+        "correct_option": "$9$"
+    },
+    {
+        "id": "OLI10-PR-48c4dd08c3",
+        "content": "Un entero positivo $N$ tiene exactamente tres factores primos distintos. El producto de todos sus divisores positivos es $N^6$. ¿Cuál es el menor valor de $N$?",
+        "difficulty": 1550,
+        "topic": "Teoría de números",
+        "subtopic": "primos y factorización",
+        "options": [
+            "$60$",
+            "$30$",
+            "$72$",
+            "$120$"
+        ],
+        "correct_option": "$60$"
+    },
+    {
+        "id": "OLI10-PR-2396b36edf",
+        "content": "¿Cuántas parejas de enteros positivos $(a,b)$ con $a<b$ cumplen $\\operatorname{MCD}(a,b)=12$ y $\\operatorname{MCM}(a,b)=720$?",
+        "difficulty": 1400,
+        "topic": "Teoría de números",
+        "subtopic": "MCD y MCM",
+        "options": [
+            "$3$",
+            "$4$",
+            "$6$",
+            "$8$"
+        ],
+        "correct_option": "$4$"
+    },
+    {
+        "id": "OLI10-PR-eebf158f60",
+        "content": "Para un entero positivo par $n$, ¿cuál es $\\operatorname{MCD}(n^2-1,n^2+2n+1)$?",
+        "difficulty": 1450,
+        "topic": "Teoría de números",
+        "subtopic": "MCD y MCM",
+        "options": [
+            "$(n+1)^2$",
+            "$1$",
+            "$n+1$",
+            "$2(n+1)$"
+        ],
+        "correct_option": "$n+1$"
+    },
+    {
+        "id": "OLI10-PR-b0b66acc83",
+        "content": "Dos enteros positivos tienen MCD $18$ y MCM $540$. ¿Cuál es el menor valor posible de su suma?",
+        "difficulty": 1450,
+        "topic": "Teoría de números",
+        "subtopic": "MCD y MCM",
+        "options": [
+            "$558$",
+            "$306$",
+            "$234$",
+            "$198$"
+        ],
+        "correct_option": "$198$"
+    },
+    {
+        "id": "OLI10-PR-648cb0f600",
+        "content": "¿Cuántos divisores positivos $d$ de $360$ cumplen $\\operatorname{MCD}(d,72)=8$?",
+        "difficulty": 1300,
+        "topic": "Teoría de números",
+        "subtopic": "MCD y MCM",
+        "options": [
+            "$2$",
+            "$4$",
+            "$6$",
+            "$24$"
+        ],
+        "correct_option": "$2$"
+    },
+    {
+        "id": "OLI10-PR-f8e2559ce8",
+        "content": "¿Cuántos números decimales de tres cifras tienen suma de cifras $18$ y son divisibles por $11$?",
+        "difficulty": 1350,
+        "topic": "Teoría de números",
+        "subtopic": "cifras y sistemas de numeración",
+        "options": [
+            "$90$",
+            "$9$",
+            "$10$",
+            "$8$"
+        ],
+        "correct_option": "$9$"
+    },
+    {
+        "id": "OLI10-PR-dfdf4d9269",
+        "content": "Considera todos los enteros cuya escritura en base $2$ tiene exactamente seis cifras y se lee igual de izquierda a derecha que de derecha a izquierda. ¿Cuánto suman esos enteros, en base decimal?",
+        "difficulty": 1400,
+        "topic": "Teoría de números",
+        "subtopic": "cifras y sistemas de numeración",
+        "options": [
+            "$16$",
+            "$63$",
+            "$192$",
+            "$96$"
+        ],
+        "correct_option": "$192$"
+    },
+    {
+        "id": "OLI10-PR-e1816d1c4e",
+        "content": "Un número decimal $N$ de tres cifras y el número $R$ que se obtiene invirtiéndolas tienen ambos tres cifras. ¿Cuántos valores de $N$ cumplen $N-R=396$?",
+        "difficulty": 1400,
+        "topic": "Teoría de números",
+        "subtopic": "cifras y sistemas de numeración",
+        "options": [
+            "$60$",
+            "$5$",
+            "$100$",
+            "$50$"
+        ],
+        "correct_option": "$50$"
+    },
+    {
+        "id": "OLI10-PR-4f4eed37aa",
+        "content": "Para cada número decimal de tres cifras, se escribe dos veces seguida su misma secuencia de cifras, formando un número de seis cifras. ¿Cuál es el MCD de todos los números así obtenidos?",
+        "difficulty": 1400,
+        "topic": "Teoría de números",
+        "subtopic": "cifras y sistemas de numeración",
+        "options": [
+            "$1001$",
+            "$999$",
+            "$111111$",
+            "$1000$"
+        ],
+        "correct_option": "$1001$"
+    },
+    {
+        "id": "OLI10-PR-58a9d5a7b1",
+        "content": "¿Cuántas parejas de enteros positivos $(x,y)$ con $x\\le y$ satisfacen $\\dfrac1x+\\dfrac1y=\\dfrac16$?",
+        "difficulty": 1450,
+        "topic": "Teoría de números",
+        "subtopic": "ecuaciones en enteros",
+        "options": [
+            "$1$",
+            "$5$",
+            "$9$",
+            "$4$"
+        ],
+        "correct_option": "$5$"
+    },
+    {
+        "id": "OLI10-PR-4e963b7da1",
+        "content": "¿Cuántas parejas de enteros positivos $(x,y)$ con $x>y$ satisfacen $x^2-y^2=105$?",
+        "difficulty": 1400,
+        "topic": "Teoría de números",
+        "subtopic": "ecuaciones en enteros",
+        "options": [
+            "$3$",
+            "$1$",
+            "$4$",
+            "$8$"
+        ],
+        "correct_option": "$4$"
+    },
+    {
+        "id": "OLI10-PR-452f547e20",
+        "content": "Tres enteros positivos $x\\le y\\le z$ cumplen $x+y+z=20$ y $x^2+y^2+z^2=138$. ¿Cuánto vale $xyz$?",
+        "difficulty": 1500,
+        "topic": "Teoría de números",
+        "subtopic": "ecuaciones en enteros",
+        "options": [
+            "$138$",
+            "$288$",
+            "$294$",
+            "$280$"
+        ],
+        "correct_option": "$280$"
+    },
+    {
+        "id": "OLI10-PR-a6e37d9a18",
+        "content": "¿Cuántas parejas de enteros positivos $(x,y)$ satisfacen $2x+3y=101$ y $x<y$?",
+        "difficulty": 1350,
+        "topic": "Teoría de números",
+        "subtopic": "ecuaciones en enteros",
+        "options": [
+            "$7$",
+            "$17$",
+            "$13$",
+            "$6$"
+        ],
+        "correct_option": "$7$"
     }
 ]

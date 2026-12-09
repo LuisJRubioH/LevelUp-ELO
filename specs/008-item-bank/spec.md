@@ -23,8 +23,8 @@ wrong item can be taken out of circulation without losing anyone's history.
 - `scripts/validate_bank.py` — the bank validator CI runs
 - `scripts/build_epa8_bank.py` — the EPA8 bank generator and its `--check`
 - `scripts/build_olympiad_bank.py` — the olympiad banks' generator and its `--check` (delivery O)
-- `src/domain/bank/olympiad.py` — the olympiad courses: grades, the Colegio courses each takes,
-  ids, names and how a grade's bank is composed (delivery O)
+- `src/domain/bank/olympiad.py` — the olympiad courses: grades, the Colegio courses each takes
+  and the topics a course lends, ids, names and how a grade's bank is composed (deliveries O, O11)
 - `scripts/update_id_manifest.py` — appends new ids to the id manifest (delivery V)
 - `src/domain/bank/rules.py` — the bank's rules, read by the validator and the EPA8 generator
   (delivery V)
@@ -61,6 +61,24 @@ wrong item can be taken out of circulation without losing anyone's history.
 - `src/domain/bank/saber11.py` — the course «Saber 11 — Matemáticas»: the Icfes categories and
   subtopics, ids, tags and how its bank is composed (delivery S11)
 - `scripts/build_saber11_bank.py` — the Saber 11 bank's generator and its `--check` (delivery S11)
+- `src/domain/bank/mapa_10_11.py` — the closed lists of the 10.° and 11.° map (deliveries RG, PC)
+- `src/domain/bank/precalculo.py` — the 11.° course «Precálculo y cálculo»: its sources, ids,
+  tags and how its bank is composed (delivery PC)
+- `scripts/build_precalculo_bank.py` — the 11.° course's generator and its `--check` (delivery PC)
+- `src/domain/bank/nuevos_10_11.py` — the builder's new 10.° and 11.° questions: their checks,
+  ids, tags and images (deliveries PC, TG)
+- `src/domain/bank/trigonometria.py` — how the 10.° course's bank is composed (delivery TG)
+- `src/domain/bank/olympiad_practice.py` — the olympiad's practice questions of encargo 04: their
+  closed lists, checks, ids and images (delivery OP)
+- `scripts/build_trigonometria_bank.py` — the 10.° course's generator and its `--check` (delivery
+  TG)
+- `items/source/mapa_10_11/trigonometria_base.json` — the 10.° course's items from before TG, where
+  a correction to one of them is made (delivery TG)
+- `items/topic_regroups.json` — the recorded regroups, the one exception to FR-011 (delivery RG)
+- `src/domain/elo/regrouping.py` — what the ratings of a regrouped topic become (deliveries T, RG)
+- `scripts/repairs/split_topic_ratings.py` — splits the ratings of a regrouped topic (delivery RG)
+- `src/domain/bank/pensamiento.py` — the thinking each topic is read as (deliveries RG, PC; owned
+  by spec 006 IF)
 
 ## Deliveries *(this spec is delivered in steps)*
 
@@ -78,6 +96,11 @@ request that completes a delivery marks it closed and fills all its rows.
 | **O** | Olympiad courses, one per grade (2027 municipal olympiad): «Olimpiada 6.°» … «Olimpiada 11.°» in the Semillero block, each in the catalogue of the semillero students of its grade; its bank the Semillero items of its grade and the Colegio courses of its MEN grade group, copied under their own ids by a generator CI checks byte for byte; its own unseen questions added from `items/source/olimpiada/` | closed |
 | **BR** | Drafts of questions for the committee: three wrong options — each one named error — proposed for the extracted grade-8 textbook statements that have one checkable answer, written in the import format of IM, one file per book and unit, every question marked «borrador»; the import refuses a question with that mark, so no draft is stored before the committee reviews it | closed |
 | **S11** | The course «Saber 11 — Matemáticas» (block Colegio): its questions gathered in `items/source/saber11/` with the Icfes category, subtopic, competence and context, checked against the framework's closed lists and written to the bank by a generator CI checks byte for byte; ids from the question itself, so a batch can be reordered; a question with a doubt waits outside the bank. The catalogue names the course once its first batch is in (60 questions, 2026-12-09) | closed |
+| **RG** | The 10.° course regrouped into the six topics of its map (owner, 2026-12-08/09): its 104 items and their 208 olympiad copies change topic once, in place, with a subtopic from the map's closed lists; the change is recorded in `items/topic_regroups.json`, the one exception to FR-011, and the CI accepts exactly it; the ratings on «Trigonometría» are copied to each new topic by a repair and the old rows archived; the course is renamed «Trigonometría y Geometría Analítica» | closed |
+| **PC** | The 11.° Colegio course «Precálculo y cálculo» (owner, 2026-12-09, D3): its bank written by a generator CI checks byte for byte, from the `calculo_diferencial` items the builder assigned to 11.° — copied under their own ids with the map's topic and subtopic, so `calculo_diferencial` stays a Universidad course — and the new 11.° questions of encargo 03, with an id from the question itself; every item on the 11.° map's closed lists | closed |
+| **O11** | Olimpiada 11.° takes from «Precálculo y cálculo» its topics «Números reales y desigualdades» and «Funciones» — limits and derivatives stay for the school year (owner, 2026-12-08); a Colegio course can lend an olympiad grade only some of its topics | closed |
+| **TG** | The 10.° course's bank written by a generator CI checks byte for byte: its items from before, kept verbatim as its base, then the builder's new 10.° questions of encargo 03 — 20 oblique triangles and 40 of analytic geometry and conics, each key reviewed by the planner — with an id from the question itself and their figures as WebP; Olimpiada 10.° and 11.° copy them | closed |
+| **OP** | The olympiad's own practice questions (encargo 04: number theory, counting and probability, geometry, algebra and functions, logic) enter Olimpiada 10.° and 11.° through the olympiad generator, batch by batch, each key reviewed by the planner: not reserved, with an id from the question itself, on the encargo's closed lists, a question with a doubt waiting outside; first batches, 25 number-theory and 25 counting and probability questions for 10.° | closed |
 | **IM** | The olympiad's unseen questions imported by the admin from the committee's JSON file and images, without a change to the repository: each in the olympiad course of its grade, reserved; reviewed before anything is stored; stored in one transaction, the same file twice storing nothing; additive `items.imported_at`, `items.imported_by` and `imported_item_images` (both engines, `SCHEMA_VERSION` 18) | closed |
 
 ## Clarifications
@@ -185,6 +208,81 @@ request that completes a delivery marks it closed and fills all its rows.
   can be split or reordered without moving an id; the topic is in the key because an id never
   changes topic (FR-011). A question whose key or subtopic its author doubts carries `duda` and
   waits outside the bank: nobody but the planner decides it.
+
+### Session 2026-12-09 (delivery RG)
+
+- Q: How do the 103 items of «Trigonometría» reach the topics of the 10.° map? → A: their topic
+  changes in place, once, from a reviewed list, recorded beside the manifest; not new ids with the
+  old ones retired, which would silently shrink every template that uses them, the olympiad's
+  included, and restart each item's uncertainty (owner, approving
+  Implementacion/DECISIONES_REAGRUPACION_10_11.md D1 A). The rule FR-011 stays for everything
+  else; a new regroup is a new amendment.
+- Q: The ratings students already have on «Trigonometría»? → A: copied to each of the six new
+  topics as an approximate starting point with its provenance; the old row archived (D2 A). The
+  course rating does not move the day of the change.
+- Q: The course's name? → A: «Trigonometría y Geometría Analítica» (same id), since conics are in
+  it (D3). The 11.° course is «Precálculo y cálculo» (its own delivery).
+- Q: How is it delivered? → A: one pull request per task (owner, 2026-12-09); RG is one.
+- The list is the builder's assignment (encargo 01, `items/source/mapa_10_11/asignacion_existentes.json`),
+  reviewed by the planner (Implementacion/encargos/REVISION_ENTREGA_1.md); trig104, which
+  replaced trig92, takes trig92's place.
+
+### Session 2026-12-09 (delivery PC)
+
+- Q: The 11.° course? → A: a new Colegio course «Precálculo y cálculo», apart from
+  `calculo_diferencial`, which keeps its university items (owner, approving
+  Implementacion/DECISIONES_REAGRUPACION_10_11.md D3 without the «Matemáticas 11.° —» prefix).
+  Its five topics and closed subtopics are the 11.° map's (MALLAS § 5).
+- The `calculo_diferencial` items reach it as copies under `PC11-<id>`, as the olympiad's do
+  (FR-011: an id never changes course), with the topic and subtopic of the builder's assignment
+  (encargo 01) and the planner's two changes (REVISION_ENTREGA_1: q29, q86). The 19 items the
+  assignment leaves at university level are not copied.
+- The new questions (encargo 03, `items/source/mapa_10_11/nuevos/`) of grade 11 enter with an id
+  from their topic, statement and options, as S11's; their demand becomes a readable tag; the
+  solution, the named errors and the source stay in the source. A question with `duda` waits, as
+  in S11. The planner reviews every key before a batch enters (30 reviewed, 2026-12-09).
+- The olympiad 11.° adding the course's two first topics is its own pull request (owner,
+  2026-12-08: one pull request per task).
+
+### Session 2026-12-09 (delivery O11)
+
+- Q: What does Olimpiada 11.° take from the 11.° course? → A: only «Números reales y
+  desigualdades» and «Funciones»; limits and derivatives are for the school year (owner,
+  2026-12-08, Implementacion/MALLAS_10_11_BRECHAS_Y_MAPA.md § 5). Olimpiada 10.° takes nothing
+  from it. The copies are the olympiad's as always (`OLI11-<id>`), so the topics a course lends are
+  a table beside the Colegio courses, not a filter in the generator.
+
+### Session 2026-12-09 (delivery TG)
+
+- The builder's second delivery completes encargo 03: 20 oblique-triangle and 40 conic questions
+  with 12 figures, the original checkers passing. The planner reviewed every key and figure (none
+  wrong). The one doubt (conicas_02 #7) was about the encargo's own example — its distractor «6 m»
+  does not come from taking the denominators as semi-axes, which gives 4√65 — so the question
+  enters as written and the example is corrected (Implementacion/encargos/REVISION_ENTREGA_2.md).
+- How do they reach `trigonometria`, a bank edited by hand? → its items move verbatim to a base
+  file and the bank becomes a generator's output, as S11's and PC's, so a later batch needs no hand
+  edit; ids `TG10-` and a hash, as PC's. The base is where a correction to an old item is made.
+- A `duda` that is null or empty is no doubt (the builder's checker writes `null` once a doubt is
+  resolved).
+
+### Session 2026-12-09 (delivery OP)
+
+- Where do encargo 04's practice questions go? → in the olympiad course of their grade, not in the
+  Semillero banks (planner, 2026-12-09; MALLAS § 5 corrected): the Semillero banks are one per
+  subject and the olympiad already copies them, so a question written for the olympiad would enter
+  twice, once with an id no student needs. The olympiad generator adds them after the course's own
+  items.
+- Reserved? → no: a student trains with them (encargo 04). The committee's unseen questions stay
+  the only reserved ones (FR-035, FR-050).
+- Ids → `OLI<g>-PR-` and a hash of topic, statement and options, as S11's: a batch can be
+  reordered or split. No bank id starts with `PR-`, so a practice id never looks like a copy.
+- A published practice id no batch yields stays, retired, as the bank last held it (FR-011): the
+  olympiad generator rebuilds a copy from its source, but a practice question has none in the bank.
+- The first batch (builder, `constructor-delivery-02.json`): 25 number-theory questions for 10.°.
+  The planner solved every key and checked each by exhaustive search: none wrong, no doubt.
+- The second batch, 25 counting and probability questions for 10.°, is written by the planner at
+  the owner's request (2026-12-09), each key computed by exhaustive count; the builder goes on
+  with Geometría. It needs no change to the generator.
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -374,6 +472,93 @@ the bank was edited by hand.
 2. **US10-AS2** — **Given** a question corrected after it was published, **When** the generator
    runs, **Then** the corrected one has a new id and the published one stays in the bank, retired.
 
+### User Story 11 - The 10.° course follows its map (Priority: P1) — RG
+
+**Why this priority**: one topic for a whole year hides where a student stands; the map has six,
+and new items (cónicas, oblicuángulos) arrive under them.
+
+**Independent Test**: the bank's 10.° items each carry a topic and subtopic of the map; the CI
+accepts the manifest change only as recorded; the repair copies a rating to every new topic.
+
+**Acceptance Scenarios**:
+
+1. **US11-AS1** — **Given** the regroup recorded in `items/topic_regroups.json`, **When** the bank
+   is validated and the manifest compared with its base, **Then** every item of `trigonometria`
+   and every olympiad copy of one is on its recorded topic with a subtopic of the map, and the
+   comparison passes; **When** any other entry changes, **Then** it fails as before.
+2. **US11-AS2** — **Given** a student with a rating on «Trigonometría», **When** the repair runs
+   with `--apply`, **Then** each of the six topics starts at that rating and RD, approximate, the
+   course rating is the same, the old row is archived, and a second run finds nothing.
+
+### User Story 12 - An 11.° course that follows its map (Priority: P1) — PC
+
+**Why this priority**: 11.° has no Colegio course; `calculo_diferencial` is a university course
+with one topic, and the year's first two terms (reals, functions) are not calculus.
+
+**Independent Test**: the generator, run on the assignment and a batch, writes the bank with each
+item on the map; `--check` fails when the bank was edited by hand.
+
+**Acceptance Scenarios**:
+
+1. **US12-AS1** — **Given** the builder's assignment of `calculo_diferencial`, **When** the
+   generator runs, **Then** each item assigned to 11.° is in `items/bank/precalculo_calculo.json`
+   as `PC11-<id>` with its source's statement, options, answer and difficulty and the assigned
+   topic and subtopic, a university item is not, and `calculo_diferencial` is unchanged.
+2. **US12-AS2** — **Given** a batch of new 11.° questions, **When** the generator runs, **Then**
+   each question without a doubt enters with its id `PC11-…`, its topic and subtopic and its
+   demand as a tag; a 10.° question is left for its own course.
+
+### User Story 13 - The 11.° olympiad trains the year's first two terms (Priority: P1) — O11
+
+**Why this priority**: the 11.° olympiad held only trigonometry and algebra; reals, inequalities and
+functions — the 11.° map's first two terms — were missing.
+
+**Independent Test**: the committed 11.° olympiad bank holds a copy of each reals and functions
+item of «Precálculo y cálculo» and none of its limits or derivatives.
+
+**Acceptance Scenarios**:
+
+1. **US13-AS1** — **Given** «Precálculo y cálculo», **When** the olympiad generator runs, **Then**
+   `olimpiada_11` holds a copy `OLI11-<id>` of each of its items on «Números reales y
+   desigualdades» or «Funciones», none on its other topics, and `olimpiada_10` none of it.
+
+### User Story 14 - Oblique triangles and conics in the 10.° course (Priority: P1) — TG
+
+**Why this priority**: the 10.° map's fourth term, analytic geometry and conics, had no item, and
+oblique triangles five; neither topic could hold a rating.
+
+**Independent Test**: the generator, run on the base and the builder's files, writes the bank
+with the base first and each new question on the map; `--check` fails when the bank was edited by
+hand.
+
+**Acceptance Scenarios**:
+
+1. **US14-AS1** — **Given** the base and encargo 03's 10.° files, **When** the generator runs,
+   **Then** `items/bank/trigonometria.json` holds the base as written, then each new question
+   without a doubt as `TG10-…` with its topic, subtopic, demand tag and figure, and every subtopic
+   of «Geometría analítica y cónicas» has items.
+2. **US14-AS2** — **Given** the new bank, **When** the olympiad generator runs, **Then**
+   Olimpiada 10.° and 11.° hold a copy of each new question.
+
+### User Story 15 - The olympiad trains its own topics (Priority: P1) — OP
+
+**Why this priority**: Olimpiada 10.° and 11.° were, but for one question per topic, copies of
+their Colegio courses; number theory, counting, geometry and logic — what an olympiad asks — had
+nothing to train on.
+
+**Independent Test**: the olympiad generator, run on a batch, writes each question into its
+grade's olympiad bank on the encargo's closed lists; `--check` fails when the bank was edited by
+hand.
+
+**Acceptance Scenarios**:
+
+1. **US15-AS1** — **Given** a batch of encargo 04 for 10.°, **When** the olympiad generator runs,
+   **Then** `olimpiada_10` holds each of its questions without a doubt as `OLI10-PR-…` with its
+   statement, answer, difficulty, topic and subtopic, not reserved, and `olimpiada_11` none of
+   them.
+2. **US15-AS2** — **Given** a question with a doubt, **When** the generator runs, **Then** it is
+   listed and left out of the bank.
+
 ### Edge Cases
 
 - **An exam already started with an item retired since**: the item is graded as it was served;
@@ -389,6 +574,18 @@ the bank was edited by hand.
 - **Regrouping topics (B19)** happens once, in delivery T, before V commits the id manifest;
   after that the manifest forbids topic changes (FR-011).
 - **An item with no subtopic**: allowed; it simply does not appear in the per-subtopic report.
+- **An answer between the deploy and the repair** (RG): an item already on its new topic meets a
+  student with no row there and rates from 1000 (FR-004); the repair then leaves that row as it
+  is. The repair is run right after the deploy, as T's was.
+- **An unseen question imported under «Trigonometría»** (RG, IM): it is in no bank file, so the
+  regroup does not move it; a template answer on it would rate the old topic again. The committee
+  imports under the map's topics from now on.
+- **A copied item corrected in `calculo_diferencial`** (PC): the copy follows it at the next
+  generation, as an olympiad copy does; a change of topic would be refused by the manifest.
+- **A source item that leaves the assignment** (PC): its published copy stays in the bank,
+  retired (FR-011).
+- **An 11.° course item whose topic the olympiad does not take** (O11): never copied; a topic
+  never changes (FR-011), so a copy never has to leave for that reason.
 - **A draft whose wrong options cannot all be told apart** (BR): fewer than three distinct
   distractors — the item is not drafted and is counted; the script never pads with a random number.
 - **A draft imported, then the script run again** (BR): the script rewrites only its own files in
@@ -442,7 +639,7 @@ the bank was edited by hand.
 - **FR-011** [CHANGE]: If an id in the committed id manifest (`items/id_manifest.json`, outside
   `items/bank/`) appears in the bank with another course or topic, then the validator shall fail
   naming the id and both values; a new id shall be added to the manifest by a script, never by
-  hand (D4, N1).
+  hand (D4, N1). The one exception is a regroup recorded by a spec amendment (FR-066 … FR-068).
 - **FR-012** [CHANGE]: The «Banco de preguntas» CI job shall run `build_epa8_bank.py --check` and
   fail when the EPA8 bank differs from its generator's output (D6).
 
@@ -552,6 +749,89 @@ the bank was edited by hand.
 - **FR-065** [CHANGE]: The course catalogue shall name `saber11_matematicas` «Saber 11 —
   Matemáticas» in the Colegio block once its bank holds the first batch (FR-020: no catalogue entry
   without a bank file).
+
+**The 10.° course regrouped (RG)**
+
+- **FR-066** [CHANGE]: `items/topic_regroups.json` shall record each regroup — the topic its items
+  leave, its courses, the topics they go to and each id's new topic — and the validator shall fail
+  on a regroup with any of these missing, an id sent to a topic not in its list or to the one it
+  leaves, or an id in two regroups.
+- **FR-067** [CHANGE]: `update_id_manifest.py` shall move an entry listed in a regroup, still on
+  the old topic in one of its courses, to its recorded topic; nothing else in an entry changes.
+- **FR-068** [CHANGE]: `update_id_manifest.py --against BASE` shall accept a changed entry only when
+  it is its recorded regroup — same course, one of the regroup's, from the old topic to the recorded
+  one — and shall fail as before on any other change or removal (FR-011).
+- **FR-069** [CHANGE]: A repair shall copy each stored rating on a regrouped topic to every topic
+  of its regroup — the same rating and RD (within 30–350), approximate, the old key as provenance —
+  except where the student already has that row, which it never touches; it shall archive the old
+  row with the new topics and remove it from the live store; it shall count by default, write only
+  with `--apply`, never touch attempts, and find nothing a second time. Both engines.
+- **FR-070** [CHANGE]: Every item of `trigonometria` shall carry a topic and subtopic of the 10.°
+  map's closed lists (Implementacion/MALLAS_10_11_BRECHAS_Y_MAPA.md § 5), checked by the validator;
+  the catalogue shall name the course «Trigonometría y Geometría Analítica»; and the institutions'
+  report shall read its function and identity topics as variational thinking, its angles as
+  metric and the rest as spatial.
+
+**The 11.° course (PC)**
+
+- **FR-071** [CHANGE]: The course catalogue shall name `precalculo_calculo` «Precálculo y cálculo»
+  in the Colegio block; `calculo_diferencial` shall keep its items, its topic and its block.
+- **FR-072** [CHANGE]: `items/bank/precalculo_calculo.json` shall be what
+  `build_precalculo_bank.py` writes: a copy `PC11-<id>` of each `calculo_diferencial` item the
+  assignment gives to grade 11 — its statement, options, answer, difficulty and image, the
+  assigned topic and subtopic with the planner's decisions, retired when its source is, never one
+  that is reserved — then each grade-11 question of `items/source/mapa_10_11/nuevos/` without
+  `duda`, with id `PC11-` and a hash of its topic, statement and options, its demand as a tag and
+  its image as WebP. A published id no source yields stays, retired. The generator shall refuse —
+  naming the file and position, or the assignment row — a question with an unknown field, without
+  four distinct options, whose answer is not one of them, whose difficulty breaks FR-010, whose
+  demand or image is unknown, or a repeated one, and an assigned id the source lacks; a question
+  with `duda` it shall list and leave out. `--check` shall fail when the bank is not, byte for
+  byte, its output, or an image it names is missing, and CI shall run it.
+- **FR-073** [CHANGE]: Every item of `precalculo_calculo` shall carry a topic and subtopic of the
+  11.° map's closed lists (Implementacion/MALLAS_10_11_BRECHAS_Y_MAPA.md § 5), checked by the
+  generator and the validator.
+- **FR-074** [CHANGE]: The institutions' report shall read the five topics of the 11.° map as
+  variational thinking.
+
+**Olimpiada 11.° and the 11.° course (O11)**
+
+- **FR-075** [CHANGE]: Olimpiada 11.° shall also take «Precálculo y cálculo» (FR-038), copying
+  only its items on «Números reales y desigualdades» and «Funciones»; every other Colegio course
+  of an olympiad grade shall lend all its topics, as before.
+
+**The 10.° course's bank (TG)**
+
+- **FR-076** [CHANGE]: `items/bank/trigonometria.json` shall be what `build_trigonometria_bank.py`
+  writes: first the items of `items/source/mapa_10_11/trigonometria_base.json`, as written, then
+  the course's new questions (FR-077), then each published id no source yields, retired. A base
+  item without an id, with a `TG10-` id or with a repeated one shall stop the build. `--check`
+  shall fail when the bank is not, byte for byte, its output, or an image it names is missing, and
+  CI shall run it.
+- **FR-077** [CHANGE]: Each grade-10 question of `items/source/mapa_10_11/nuevos/` shall enter
+  `trigonometria` as each grade-11 one enters `precalculo_calculo` (FR-072) — checked, with id
+  `TG10-` and a hash of its topic, statement and options, its demand as a tag, its image as WebP
+  under `items/assets/trigonometria/`, and listed and left out while it carries a non-empty `duda`.
+- **FR-078** [CHANGE]: Every new 10.° question shall be on the 10.° map (FR-070), and Olimpiada
+  10.° and 11.° shall copy it as they copy the rest of the course (FR-038).
+
+**The olympiad's practice questions (OP)**
+
+- **FR-079** [CHANGE]: Each question of `items/source/olimpiada_semillero/olimpiada_<g>_<tema>_<nn>.json`
+  (g 10 or 11; encargo 04) without a non-empty `duda` shall enter `olimpiada_<g>` after the course's
+  own items (FR-038), not reserved, with id `OLI<g>-PR-` and a hash of its topic, statement and
+  options, its statement, options, answer, difficulty, topic and subtopic, and its image as WebP
+  under `items/assets/olimpiada/`; its solution, named errors and source stay in the source. The
+  generator shall refuse — naming the file and position — a question with an unknown field, of
+  another grade or topic than its file, without four distinct options, whose answer is not one of
+  them, whose difficulty breaks FR-010, whose image is unknown, or a repeated one, and a file not
+  named like a batch; a question with `duda` it shall list and leave out. `--check` shall fail when
+  an image a bank names is missing.
+- **FR-080** [CHANGE]: Every practice question shall carry one of encargo 04's five topics and a
+  subtopic of its closed list, and the institutions' report shall read each topic as a thinking.
+- **FR-081** [CHANGE]: A published practice id no batch yields shall stay in its olympiad bank,
+  retired, as the bank last held it (FR-011); one the bank does not hold either shall stop the
+  build.
 
 **Unseen questions imported by the admin (IM)**
 
@@ -716,6 +996,13 @@ closes their delivery.
 | FR-057 | BR | `tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_each_distractor_is_a_named_error`<br>`tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_the_same_source_gives_the_same_draft`<br>`tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_what_is_not_drafted` |
 | FR-058 | BR | `tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_the_script_counts_what_it_wrote`<br>`tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_the_committed_drafts_are_whole_and_wait_for_review` |
 | FR-059 | BR | `tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_the_import_refuses_a_draft`<br>`tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_the_committed_drafts_are_whole_and_wait_for_review` |
+| US11-AS1 | RG | `tests/unit/domain/test_spec008_rg_regroup.py::test_spec008_rg_the_bank_the_record_and_the_manifest_agree`<br>`tests/unit/domain/test_spec008_rg_regroup.py::test_spec008_rg_the_ci_check_accepts_only_the_recorded_regroup`<br>`tests/unit/domain/test_spec008_rg_regroup.py::test_spec008_rg_every_item_of_the_course_is_on_the_map` |
+| US11-AS2 | RG | `tests/integration/test_spec008_rg_split.py::test_spec008_rg_the_split_keeps_the_course_rating_and_archives_the_old_row`<br>`tests/integration/test_spec008_rg_split.py::test_spec008_rg_a_second_run_finds_nothing` |
+| FR-066 | RG | `tests/unit/domain/test_spec008_rg_regroup.py::test_spec008_rg_the_record_is_checked`<br>`tests/unit/domain/test_spec008_rg_regroup.py::test_spec008_rg_the_committed_record_is_the_10_map` |
+| FR-067 | RG | `tests/unit/domain/test_spec008_rg_regroup.py::test_spec008_rg_the_manifest_takes_the_record_once`<br>`tests/unit/domain/test_spec008_rg_regroup.py::test_spec008_rg_the_bank_the_record_and_the_manifest_agree` |
+| FR-068 | RG | `tests/unit/domain/test_spec008_rg_regroup.py::test_spec008_rg_only_a_recorded_change_is_allowed`<br>`tests/unit/domain/test_spec008_rg_regroup.py::test_spec008_rg_the_ci_check_accepts_only_the_recorded_regroup` |
+| FR-069 | RG | `tests/unit/domain/test_spec008_rg_regroup.py::test_spec008_rg_a_rating_is_copied_to_every_new_topic`<br>`tests/unit/domain/test_spec008_rg_regroup.py::test_spec008_rg_the_repair_splits_the_three_courses_into_six_topics`<br>`tests/integration/test_spec008_rg_split.py::test_spec008_rg_counting_writes_nothing`<br>`tests/integration/test_spec008_rg_split.py::test_spec008_rg_the_split_keeps_the_course_rating_and_archives_the_old_row`<br>`tests/integration/test_spec008_rg_split.py::test_spec008_rg_a_second_run_finds_nothing` |
+| FR-070 | RG | `tests/unit/domain/test_spec008_rg_regroup.py::test_spec008_rg_every_item_of_the_course_is_on_the_map`<br>`tests/unit/domain/test_spec008_rg_regroup.py::test_spec008_rg_the_report_reads_each_new_topic` |
 | US10-AS1 | S11 | `tests/unit/scripts/test_spec008_s11_bank.py::test_spec008_s11_a_question_enters_the_bank_with_its_tags`<br>`tests/unit/scripts/test_spec008_s11_bank.py::test_spec008_s11_a_doubt_waits_outside_the_bank`<br>`tests/unit/scripts/test_spec008_s11_bank.py::test_spec008_s11_the_script_writes_and_checks_the_bank` |
 | US10-AS2 | S11 | `tests/unit/scripts/test_spec008_s11_bank.py::test_spec008_s11_a_published_question_never_leaves` |
 | FR-060 | S11 | `tests/unit/scripts/test_spec008_s11_bank.py::test_spec008_s11_the_closed_lists_are_enforced` |
@@ -724,3 +1011,21 @@ closes their delivery.
 | FR-063 | S11 | `tests/unit/scripts/test_spec008_s11_bank.py::test_spec008_s11_a_doubt_waits_outside_the_bank` |
 | FR-064 | S11 | `tests/unit/scripts/test_spec008_s11_bank.py::test_spec008_s11_the_script_writes_and_checks_the_bank`<br>`tests/unit/scripts/test_spec008_s11_bank.py::test_spec008_s11_nothing_to_build_is_not_an_error`<br>`tests/unit/scripts/test_spec008_s11_bank.py::test_spec008_s11_the_committed_bank_is_the_generators_output` |
 | FR-065 | S11 | `tests/unit/scripts/test_spec008_s11_bank.py::test_spec008_s11_the_catalogue_names_the_course_once_it_has_a_bank` |
+| US12-AS1 | PC | `tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pc_an_assigned_item_is_copied_with_its_topic`<br>`tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pc_the_course_is_in_the_catalogue_and_calculo_stays` |
+| US12-AS2 | PC | `tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pc_a_new_question_enters_with_its_demand` |
+| FR-071 | PC | `tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pc_the_course_is_in_the_catalogue_and_calculo_stays` |
+| FR-072 | PC | `tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pc_an_assigned_item_is_copied_with_its_topic`<br>`tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pc_the_planners_decisions_win_over_the_assignment`<br>`tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pc_an_assignment_off_the_map_or_without_its_item_is_a_problem`<br>`tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pc_a_new_question_enters_with_its_demand`<br>`tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pc_the_id_follows_the_question_not_its_place`<br>`tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pc_a_new_question_is_checked`<br>`tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pc_a_doubt_waits_outside_the_bank`<br>`tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pc_a_published_item_never_leaves`<br>`tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pc_the_script_writes_and_checks_the_bank`<br>`tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pc_the_committed_bank_is_the_generators_output` |
+| FR-073 | PC | `tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pc_every_item_of_the_course_is_on_the_map`<br>`tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pc_a_new_question_is_checked`<br>`tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pc_an_assignment_off_the_map_or_without_its_item_is_a_problem`<br>`tests/unit/scripts/test_validate_bank.py::test_spec008_pc_the_validator_checks_the_11_map` |
+| FR-074 | PC | `tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pc_the_report_reads_each_topic` |
+| US13-AS1 | O11 | `tests/unit/scripts/test_build_olympiad_bank.py::test_spec008_o11_the_committed_olympiad_11_holds_the_11_course_reals_and_functions` |
+| FR-075 | O11 | `tests/unit/domain/test_spec008_o_olympiad.py::test_spec008_o11_olympiad_11_takes_only_reals_and_functions_from_the_11_course`<br>`tests/unit/domain/test_spec008_o_olympiad.py::test_spec008_o_each_grade_takes_its_semillero_and_its_colegio_group`<br>`tests/unit/scripts/test_build_olympiad_bank.py::test_spec008_o_each_bank_is_its_grades_sources_copied`<br>`tests/unit/scripts/test_build_olympiad_bank.py::test_spec008_o11_the_committed_olympiad_11_holds_the_11_course_reals_and_functions` |
+| US14-AS1 | TG | `tests/unit/scripts/test_spec008_tg_bank.py::test_spec008_tg_the_committed_bank_is_the_generators_output`<br>`tests/unit/scripts/test_spec008_tg_bank.py::test_spec008_tg_encargo_03_fills_the_two_empty_topics`<br>`tests/unit/scripts/test_spec008_tg_bank.py::test_spec008_tg_a_new_question_enters_with_its_id_tag_and_image` |
+| US14-AS2 | TG | `tests/unit/scripts/test_spec008_tg_bank.py::test_spec008_tg_the_olympiads_copy_the_new_questions` |
+| FR-076 | TG | `tests/unit/scripts/test_spec008_tg_bank.py::test_spec008_tg_the_base_comes_first_as_written`<br>`tests/unit/scripts/test_spec008_tg_bank.py::test_spec008_tg_the_script_writes_and_checks_the_bank`<br>`tests/unit/scripts/test_spec008_tg_bank.py::test_spec008_tg_the_committed_bank_is_the_generators_output`<br>`tests/unit/scripts/test_spec008_tg_bank.py::test_spec008_tg_a_published_item_never_leaves` |
+| FR-077 | TG | `tests/unit/scripts/test_spec008_tg_bank.py::test_spec008_tg_a_new_question_enters_with_its_id_tag_and_image`<br>`tests/unit/scripts/test_spec008_tg_bank.py::test_spec008_tg_a_new_question_is_checked_against_the_10_map`<br>`tests/unit/scripts/test_spec008_tg_bank.py::test_spec008_tg_a_published_item_never_leaves`<br>`tests/unit/scripts/test_spec008_tg_bank.py::test_spec008_tg_the_script_writes_and_checks_the_bank` |
+| FR-078 | TG | `tests/unit/scripts/test_spec008_tg_bank.py::test_spec008_tg_encargo_03_fills_the_two_empty_topics`<br>`tests/unit/scripts/test_spec008_tg_bank.py::test_spec008_tg_a_new_question_is_checked_against_the_10_map`<br>`tests/unit/scripts/test_spec008_tg_bank.py::test_spec008_tg_the_olympiads_copy_the_new_questions` |
+| US15-AS1 | OP | `tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_a_practice_question_enters_its_grades_olympiad`<br>`tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_the_committed_banks_hold_every_reviewed_question` |
+| US15-AS2 | OP | `tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_a_doubt_waits_outside_the_bank`<br>`tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_the_script_writes_the_images_and_checks_them` |
+| FR-079 | OP | `tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_a_practice_question_enters_its_grades_olympiad`<br>`tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_the_id_follows_the_question_not_its_place`<br>`tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_a_practice_question_is_checked`<br>`tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_a_repeated_question_or_a_bad_file_name_is_a_problem`<br>`tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_a_doubt_waits_outside_the_bank`<br>`tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_the_script_writes_the_images_and_checks_them`<br>`tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_the_committed_banks_hold_every_reviewed_question`<br>`tests/unit/scripts/test_build_olympiad_bank.py::test_spec008_o_the_committed_olympiad_banks_pass_the_check` |
+| FR-080 | OP | `tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_a_practice_question_is_checked`<br>`tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_the_committed_banks_hold_every_reviewed_question`<br>`tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_the_report_reads_each_practice_topic` |
+| FR-081 | OP | `tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_a_published_practice_item_never_leaves`<br>`tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_the_script_writes_the_images_and_checks_them` |
