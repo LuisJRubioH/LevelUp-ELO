@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-09",
+  "branch": "codex/008-constructor-delivery-2",
+  "scope": "Complete encargo 04 as source content. Planner review and publication remain pending.",
+  "total_questions": 230,
+  "by_grade": {
+    "10": 115,
+    "11": 115
+  },
+  "new_in_grade_11_delivery": 115,
+  "original_checker": "OK (completo): 230 preguntas",
+  "original_checker_sha256": "29c7ac378d4ab2990cd88615213c525fbb61691b376ad717ffea5b1e0fae1b2d",
+  "coverage": [
+    {
+      "file": "items/source/olimpiada_semillero/olimpiada_10_algebra_funciones_01.json",
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "count": 25,
+      "difficulty_at_least_1400": 12,
+      "subtopics": {
+        "ecuaciones y sistemas": 5,
+        "desigualdades": 5,
+        "funciones y gráficas": 5,
+        "sucesiones y patrones": 5,
+        "expresiones y factorización": 5
+      },
+      "sha256": "4b3d0f5c3fb9dfa7d0ebb14917e0908bcced9098ba69014b8609473519232e07"
+    },
+    {
+      "file": "items/source/olimpiada_semillero/olimpiada_10_conteo_probabilidad_01.json",
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "count": 25,
+      "difficulty_at_least_1400": 11,
+      "subtopics": {
+        "principio de la suma y del producto": 5,
+        "permutaciones y combinaciones": 5,
+        "complemento y conteo por casos": 5,
+        "principio del palomar": 5,
+        "probabilidad clásica": 5
+      },
+      "sha256": "afc21d15647f1b37f1ba48bcf111c167e6df0bce0a3637ef6d1853f8b856d624"
+    },
+    {
+      "file": "items/source/olimpiada_semillero/olimpiada_10_geometria_01.json",
+      "grade": 10,
+      "topic": "Geometría",
+      "count": 25,
+      "difficulty_at_least_1400": 18,
+      "subtopics": {
+        "áreas y perímetros": 5,
+        "semejanza y Tales": 5,
+        "ángulos en la circunferencia": 5,
+        "trigonometría aplicada": 5,
+        "geometría analítica y cónicas": 5
+      },
+      "sha256": "015b645e69ceccb23a3d9df411472875eedd16d4e0aaab1b2a1913bc19e2b8a0"
+    },
+    {
+      "file": "items/source/olimpiada_semillero/olimpiada_10_logica_01.json",
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "count": 15,
+      "difficulty_at_least_1400": 8,
+      "subtopics": {
+        "proposiciones y verdad": 4,
+        "invariantes": 4,
+        "casos y paridad": 4,
+        "orden y posición": 3
+      },
+      "sha256": "fe2dc4c96242dfbc733b02aec29d63982ada3a00134c0a4467668be42a37dee1"
+    },
+    {
+      "file": "items/source/olimpiada_semillero/olimpiada_10_teoria_numeros_01.json",
+      "grade": 10,
+      "topic": "Teoría de números",
+      "count": 25,
+      "difficulty_at_least_1400": 15,
+      "subtopics": {
+        "divisibilidad y criterios": 4,
+        "residuos y congruencias": 5,
+        "primos y factorización": 4,
+        "MCD y MCM": 4,
+        "cifras y sistemas de numeración": 4,
+        "ecuaciones en enteros": 4
+      },
+      "sha256": "bc0d7251eefb09043067fe51b1c46398b08d451b68e113857e596a60cd3b4804"
+    },
+    {
+      "file": "items/source/olimpiada_semillero/olimpiada_11_algebra_funciones_01.json",
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "count": 25,
+      "difficulty_at_least_1400": 20,
+      "subtopics": {
+        "ecuaciones y sistemas": 5,
+        "desigualdades": 5,
+        "funciones y gráficas": 5,
+        "sucesiones y patrones": 5,
+        "expresiones y factorización": 5
+      },
+      "sha256": "df2cc6b092ebfde8f0a424480ae7ae0683aaace46d20b1a903afde1fdab0d223"
+    },
+    {
+      "file": "items/source/olimpiada_semillero/olimpiada_11_conteo_probabilidad_01.json",
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "count": 25,
+      "difficulty_at_least_1400": 23,
+      "subtopics": {
+        "principio de la suma y del producto": 5,
+        "permutaciones y combinaciones": 5,
+        "complemento y conteo por casos": 5,
+        "principio del palomar": 5,
+        "probabilidad clásica": 5
+      },
+      "sha256": "024140942b0dc5e9790bf457fa127d437e7723cf1bedf7dbbca2420131253a2a"
+    },
+    {
+      "file": "items/source/olimpiada_semillero/olimpiada_11_geometria_01.json",
+      "grade": 11,
+      "topic": "Geometría",
+      "count": 25,
+      "difficulty_at_least_1400": 22,
+      "subtopics": {
+        "áreas y perímetros": 5,
+        "semejanza y Tales": 5,
+        "ángulos en la circunferencia": 5,
+        "trigonometría aplicada": 5,
+        "geometría analítica y cónicas": 5
+      },
+      "sha256": "91689a0dc25a1f7811e5266135db6631bb74e6d0bee9dc597149a0301711a337"
+    },
+    {
+      "file": "items/source/olimpiada_semillero/olimpiada_11_logica_01.json",
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "count": 15,
+      "difficulty_at_least_1400": 10,
+      "subtopics": {
+        "proposiciones y verdad": 4,
+        "invariantes": 4,
+        "casos y paridad": 4,
+        "orden y posición": 3
+      },
+      "sha256": "7de39ee99951f75652774f4e538627501fdda6b13d943e0564e0acf3bc0da6a8"
+    },
+    {
+      "file": "items/source/olimpiada_semillero/olimpiada_11_teoria_numeros_01.json",
+      "grade": 11,
+      "topic": "Teoría de números",
+      "count": 25,
+      "difficulty_at_least_1400": 18,
+      "subtopics": {
+        "divisibilidad y criterios": 4,
+        "residuos y congruencias": 5,
+        "primos y factorización": 4,
+        "MCD y MCM": 4,
+        "cifras y sistemas de numeración": 4,
+        "ecuaciones en enteros": 4
+      },
+      "sha256": "fd763ecebea292fd996292ab386258ab0b7745299cf28dc42f778c8752136c13"
+    }
+  ],
+  "strict_katex_expression_counts": {
+    "olimpiada_10_algebra_funciones_01.json": 310,
+    "olimpiada_10_conteo_probabilidad_01.json": 238,
+    "olimpiada_10_geometria_01.json": 436,
+    "olimpiada_10_logica_01.json": 113,
+    "olimpiada_10_teoria_numeros_01.json": 401,
+    "olimpiada_11_algebra_funciones_01.json": 304,
+    "olimpiada_11_conteo_probabilidad_01.json": 223,
+    "olimpiada_11_geometria_01.json": 325,
+    "olimpiada_11_logica_01.json": 112,
+    "olimpiada_11_teoria_numeros_01.json": 290
+  },
+  "strict_katex_total": 2752,
+  "mathematical_checks": {
+    "number_theory_11": "25 proofs cross-checked using exact arithmetic, primality/divisor calculations and independent bounded enumeration; 75 wrong alternatives excluded.",
+    "counting_11": "25 keys cross-checked through exact enumeration, multiset dynamic programming, finite graph coloring, extremal constructions and conditional sample spaces; 75 wrong alternatives excluded.",
+    "geometry_11": "25 keys cross-checked by coordinates, polygon determinants, exact optimization, trigonometric calculations and independent polynomial systems; 75 wrong alternatives excluded.",
+    "algebra_11": "25 keys cross-checked through symbolic systems, sum-of-squares certificates, Sturm root counts, domain/sign proofs, rational recurrences and polynomial remainder arithmetic. Numeric wrong alternatives excluded; domain/function choices reviewed.",
+    "logic_11": "15 keys cross-checked through exhaustive truth assignments, all combine orders, finite switch reachability, invariance identities, complete magic-square/ordering enumeration and explicit tournament constructions.",
+    "grade_10": "The 115 grade 10 keys were checked by derivation and independent computations, as documented in constructor-delivery-02.json and constructor-delivery-03.json."
+  },
+  "repository_checks": {
+    "validate_bank": "PASS; 3503 unique published items; published banks unchanged",
+    "epa8_generator_check": "PASS",
+    "olympiad_generator_check": "PASS",
+    "saber11_generator_check": "PASS",
+    "black": "PASS; 443 unchanged files",
+    "flake8": "PASS; E9,F63,F7,F82",
+    "full_suite": {
+      "passed": 2748,
+      "skipped": 685,
+      "failed": 1,
+      "failure": "tests/integration/test_spec006_lt_load_rehearsal.py::test_spec006_lt_the_local_mode_runs_on_its_own_server",
+      "details": "All 3 students submitted; health p95 2.581 s exceeds 1.0 s. Same out-of-scope latency failure documented in the previous delivery. No application/test/load-script changes."
+    },
+    "limitation": "The full application suite is not green; original content acceptance checks pass."
+  },
+  "untouched": [
+    "Implementacion/encargos/",
+    "items/bank/",
+    "items/id_manifest.json",
+    "src/",
+    "api/",
+    "frontend/",
+    "scripts/",
+    "tests/"
+  ],
+  "next_assignment": "Encargo 05: 44 interactive graph source questions"
+}

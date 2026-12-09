@@ -1,0 +1,319 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "¿Cuántas asignaciones de verdad a $P,Q,R$ hacen verdaderas simultáneamente $P\\Leftrightarrow(Q\\lor R)$ y $Q\\Leftrightarrow\\neg R$?",
+      "options": [
+        "$2$",
+        "$1$",
+        "$4$",
+        "$0$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1300,
+      "distractores": {
+        "$1$": "Sustituye la primera equivalencia por una condición que exige Q verdadera siempre que P lo sea.",
+        "$4$": "Aplica solo la primera equivalencia y deja libres las cuatro combinaciones de Q y R.",
+        "$0$": "Trata Q equivalente a no R como contradicción aunque son proposiciones distintas."
+      },
+      "solucion": "La segunda condición exige que Q y R tengan valores opuestos. Así $Q\\lor R$ siempre es verdadera y la primera condición obliga a P verdadera. Se puede elegir R verdadera o falsa, y Q queda determinada. Las dos asignaciones son $(V,V,F)$ y $(V,F,V)$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "Una sola de cinco personas A, B, C, D y E es culpable. A dice «B es culpable»; B dice «C es culpable»; C dice «A miente»; D dice «Yo soy culpable»; E dice «C no es culpable». Si exactamente dos afirmaciones son verdaderas, ¿cuántas personas distintas podrían ser la culpable?",
+      "options": [
+        "$2$",
+        "$4$",
+        "$1$",
+        "$5$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1400,
+      "distractores": {
+        "$1$": "Supone que dos verdades bastan para identificar un único culpable sin revisar los casos.",
+        "$5$": "Acepta también a D, aunque su afirmación añadiría una tercera verdad.",
+        "$2$": "Confunde la cantidad de verdades con la cantidad de culpables posibles."
+      },
+      "solucion": "Las afirmaciones de A y C son opuestas, por lo que aportan exactamente una verdad. Lo mismo ocurre con las de B y E. Ya hay dos verdades, así que la de D debe ser falsa y D no es culpable. Cualquiera de A, B, C o E deja exactamente esas dos verdades, por lo que hay cuatro posibilidades.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "A, B y C son cada uno veraz o mentiroso: los veraces siempre dicen verdad y los mentirosos siempre mienten. A afirma «B y C son de tipos distintos»; B afirma «A es veraz»; C afirma «B es mentiroso». ¿Cuál es la clasificación?",
+      "options": [
+        "$\\text{Solo A veraz}$",
+        "$\\text{Solo B veraz}$",
+        "$\\text{A y B veraces; C mentiroso}$",
+        "$\\text{Los tres veraces}$"
+      ],
+      "correct_option": "$\\text{A y B veraces; C mentiroso}$",
+      "difficulty": 1400,
+      "distractores": {
+        "$\\text{Los tres veraces}$": "Acepta a C como veraz aunque su afirmación contradice que B sea veraz.",
+        "$\\text{Solo A veraz}$": "Hace mentiroso a B aunque B estaría afirmando una verdad sobre A.",
+        "$\\text{Solo B veraz}$": "Hace veraz a B mientras B afirma que A, declarado mentiroso, es veraz."
+      },
+      "solucion": "La afirmación de B obliga a que A y B tengan el mismo tipo. La de C obliga a que C tenga el tipo contrario de B. Entonces B y C sí son distintos y la frase de A es verdadera. A y B son veraces y C mentiroso; sus tres frases quedan coherentes con esos tipos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "¿Cuál es la negación lógica de «Para todo real x existe un real y tal que $y^2>x$»?",
+      "options": [
+        "$\\forall x\\in\\mathbb R\\;\\exists y\\in\\mathbb R:\\;y^2\\le x$",
+        "$\\exists x\\in\\mathbb R\\;\\exists y\\in\\mathbb R:\\;y^2\\le x$",
+        "$\\exists x\\in\\mathbb R\\;\\forall y\\in\\mathbb R:\\;y^2<x$",
+        "$\\exists x\\in\\mathbb R\\;\\forall y\\in\\mathbb R:\\;y^2\\le x$"
+      ],
+      "correct_option": "$\\exists x\\in\\mathbb R\\;\\forall y\\in\\mathbb R:\\;y^2\\le x$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\forall x\\in\\mathbb R\\;\\exists y\\in\\mathbb R:\\;y^2\\le x$": "Niega la desigualdad pero conserva ambos cuantificadores sin intercambiarlos.",
+        "$\\exists x\\in\\mathbb R\\;\\exists y\\in\\mathbb R:\\;y^2\\le x$": "Intercambia el primer cuantificador pero no convierte el segundo en universal.",
+        "$\\exists x\\in\\mathbb R\\;\\forall y\\in\\mathbb R:\\;y^2<x$": "Intercambia los cuantificadores pero niega mayor que como menor estricto, perdiendo la igualdad."
+      },
+      "solucion": "La negación de «para todo x» es «existe x». Dentro, negar «existe y» da «para todo y», y negar $y^2>x$ da $y^2\\le x$. Por tanto la negación completa afirma que existe un real x que es cota superior de todos los cuadrados reales. Esa afirmación es falsa, de acuerdo con que la original es verdadera.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "En una pizarra están escritos $1,2,3,4,5$. Cada jugada borra dos valores a,b y escribe $a+b+ab$. Tras cuatro jugadas queda un solo número. ¿Cuál es?",
+      "options": [
+        "$719$",
+        "$15$",
+        "$720$",
+        "$120$"
+      ],
+      "correct_option": "$719$",
+      "difficulty": 1450,
+      "distractores": {
+        "$15$": "Conserva solo la suma inicial e ignora los productos añadidos.",
+        "$720$": "Obtiene el producto de los valores aumentados en uno pero no retira la unidad al final.",
+        "$120$": "Multiplica los valores originales en vez de los valores aumentados en uno."
+      },
+      "solucion": "La regla cumple $1+(a+b+ab)=(1+a)(1+b)$. Por ello el producto de uno más cada valor escrito se conserva al combinar dos entradas. El número final N cumple $N+1=(1+1)(2+1)(3+1)(4+1)(5+1)=720$. Así $N=719$, independientemente del orden de las jugadas.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "Seis interruptores numerados del 1 al 6 están en círculo, todos apagados. Cada jugada invierte tres interruptores consecutivos, permitiendo atravesar el cierre del círculo. En una cadena de seis cifras, 1 indica encendido. ¿Cuál de estas configuraciones se puede obtener?",
+      "options": [
+        "$\\text{111100}$",
+        "$\\text{100100}$",
+        "$\\text{110000}$",
+        "$\\text{101000}$"
+      ],
+      "correct_option": "$\\text{100100}$",
+      "difficulty": 1500,
+      "distractores": {
+        "$\\text{110000}$": "Revisa solo la cantidad total de encendidos y no las paridades de las tres clases de posiciones.",
+        "$\\text{101000}$": "Permite que cambien dos paridades de clase sin cambiar la tercera.",
+        "$\\text{111100}$": "Supone alcanzable toda cadena con un número par de unos sin revisar las clases módulo 3."
+      },
+      "solucion": "Agrupamos las posiciones en $\\{1,4\\}$, $\\{2,5\\}$ y $\\{3,6\\}$. Cada jugada invierte una posición de cada grupo, por lo que las tres paridades de cantidad de encendidos siempre son iguales. De las opciones solo 100100 cumple esto: sus tres paridades son pares. Se alcanza invirtiendo primero 1,2,3 y luego 2,3,4; quedan encendidos solo 1 y 4.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "Una terna de números reales empieza en $(1,2,2)$. En cada jugada se eligen dos coordenadas a,b y se reemplazan por $(a+b)/\\sqrt2$ y $(a-b)/\\sqrt2$, conservando el orden de esas dos posiciones. ¿Cuál de las siguientes ternas se puede alcanzar?",
+      "options": [
+        "$(1,1,1)$",
+        "$(3,2,0)$",
+        "$(1,2\\sqrt{2},0)$",
+        "$(2,2,2)$"
+      ],
+      "correct_option": "$(1,2\\sqrt{2},0)$",
+      "difficulty": 1300,
+      "distractores": {
+        "$(2,2,2)$": "Conserva aproximadamente el tamaño de cada coordenada pero aumenta la suma de cuadrados de 9 a 12.",
+        "$(1,1,1)$": "Supone que se puede igualar todo a 1 aunque la suma de cuadrados bajaría de 9 a 3.",
+        "$(3,2,0)$": "Conserva la suma lineal de los datos en lugar de la suma de cuadrados."
+      },
+      "solucion": "Cada jugada preserva $a^2+b^2$, pues $((a+b)^2+(a-b)^2)/2=a^2+b^2$. La suma de cuadrados inicial es 9; las otras tres opciones tienen 12,3,13 y no sirven. La terna $(1,2\\sqrt2,0)$ se logra en una jugada usando las coordenadas segunda y tercera, ambas iguales a 2.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "Se comienza con la pareja de enteros positivos $(2025,945)$. Mientras ambos sean positivos se reemplaza $(a,b)$ por $(|a-b|,\\min(a,b))$. Cuando uno llegue a cero, ¿cuánto vale el otro?",
+      "options": [
+        "$1080$",
+        "$945$",
+        "$1$",
+        "$135$"
+      ],
+      "correct_option": "$135$",
+      "difficulty": 1300,
+      "distractores": {
+        "$1080$": "Se detiene en la primera resta y no conserva el proceso hasta llegar a cero.",
+        "$945$": "Usa el menor número inicial como si siempre fuera el MCD.",
+        "$1$": "Supone que restar repetidamente siempre llega a dos números coprimos."
+      },
+      "solucion": "El MCD se conserva porque $\\operatorname{MCD}(a,b)=\\operatorname{MCD}(|a-b|,\\min(a,b))$. La suma disminuye en cada jugada con ambos positivos, de modo que el proceso termina. El MCD inicial es $\\operatorname{MCD}(2025,945)=\\operatorname{MCD}(945,135)=135$. Cuando un número es cero, el otro es precisamente ese MCD.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "Diez jugadores disputan todos contra todos una vez, sin empates. Se cuenta cuántos jugadores terminan con una cantidad par de victorias, permitiendo cero victorias. ¿Cuál es el menor valor posible de ese conteo?",
+      "options": [
+        "$1$",
+        "$0$",
+        "$5$",
+        "$10$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1500,
+      "distractores": {
+        "$0$": "Hace impares las diez cantidades de victorias aunque entonces su suma sería par y no 45.",
+        "$5$": "Supone que debe haber la misma cantidad de jugadores con victorias pares e impares.",
+        "$10$": "Exige victorias pares a todos y no distingue una cantidad posible de una cantidad mínima."
+      },
+      "solucion": "Hay $\\binom{10}{2}=45$ victorias en total, número impar. Si los diez conteos fueran impares, su suma sería par, de modo que al menos un jugador debe tener conteo par. Se puede lograr uno: entre nueve jugadores se organiza un torneo circular donde cada uno vence a los cuatro siguientes; todos tienen cuatro victorias. Se añade un décimo que pierde contra todos: los nueve pasan a cinco victorias impares y el nuevo queda con cero, par. El mínimo es 1.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "¿Para cuántos enteros $n$ de $1$ a $100$ la suma $n^2+(n+1)^2+(n+2)^2+(n+3)^2+(n+4)^2$ es divisible por $10$?",
+      "options": [
+        "$10$",
+        "$50$",
+        "$100$",
+        "$20$"
+      ],
+      "correct_option": "$50$",
+      "difficulty": 1300,
+      "distractores": {
+        "$100$": "Comprueba solo la divisibilidad por 5 y no la paridad del cociente.",
+        "$20$": "Exige que n sea múltiplo de 5 aunque no es necesario.",
+        "$10$": "Exige que n sea múltiplo de 10 cuando basta con que sea par."
+      },
+      "solucion": "La suma se desarrolla como $5n^2+20n+30=5(n^2+4n+6)$. Para que sea múltiplo de 10, el paréntesis debe ser par. Su paridad es la de $n^2$, que es la de n. Sirven exactamente los cincuenta n pares del intervalo.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "Cada casilla de una cuadrícula $3\\times3$ se colorea blanca o negra. ¿Cuántos coloreados tienen una cantidad impar de casillas negras en cada fila y en cada columna?",
+      "options": [
+        "$64$",
+        "$8$",
+        "$16$",
+        "$32$"
+      ],
+      "correct_option": "$16$",
+      "difficulty": 1500,
+      "distractores": {
+        "$32$": "Trata la esquina inferior derecha como una quinta decisión libre cuando ya está determinada.",
+        "$64$": "Impone solo la condición sobre filas y no la de columnas.",
+        "$8$": "Considera independientes las seis condiciones de paridad, aunque una se deduce de las otras."
+      },
+      "solucion": "Se eligen libremente los colores del bloque superior izquierdo $2\\times2$, con $2^4=16$ opciones. La última casilla de las dos primeras filas y de las dos primeras columnas queda forzada para hacer esas cuatro cantidades impares. La esquina final se elige para hacer impar la tercera fila. La tercera columna queda automáticamente impar: las paridades totales calculadas por filas y columnas deben coincidir. Cada elección inicial tiene una única extensión válida.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "Los nueve enteros impares $1,3,5,\\ldots,17$ se colocan una vez cada uno en una cuadrícula $3\\times3$ de modo que todas las filas, columnas y las dos diagonales tengan la misma suma. ¿Qué número ocupa el centro?",
+      "options": [
+        "$27$",
+        "$17$",
+        "$1$",
+        "$9$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1250,
+      "distractores": {
+        "$27$": "Entrega la suma común de una fila y no el valor de la casilla central.",
+        "$17$": "Supone que el centro debe contener el mayor número.",
+        "$1$": "Supone que el centro debe contener el menor número."
+      },
+      "solucion": "La suma total es 81, así que la suma común es 27. Las cuatro líneas que pasan por el centro —fila, columna y diagonales— suman $4\\cdot27=108$. En ese conteo todas las casillas exteriores aparecen una vez y el centro c aparece cuatro veces. Por eso $108=81+3c$ y $c=9$. Por ejemplo, las filas $(15,1,11)$, $(5,9,13)$ y $(7,17,3)$ verifican que la disposición existe.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "orden y posición",
+      "content": "Cinco proyectos A, B, C, D y E se ejecutan uno por uno. A y B deben terminar antes de C; C y D deben terminar antes de E. ¿Cuántos órdenes de ejecución son posibles?",
+      "options": [
+        "$8$",
+        "$12$",
+        "$24$",
+        "$2$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 1450,
+      "distractores": {
+        "$12$": "Impone solo A antes de C y no también B antes de C, manteniendo E al final.",
+        "$24$": "Fija E al final pero no controla los requisitos entre A, B y C.",
+        "$2$": "Obliga a D a ir primero aunque solo se exige que vaya antes que E."
+      },
+      "solucion": "Los cuatro proyectos A,B,C,D son antecesores de E, por lo que E va último. Entre los $4!$ órdenes de los otros cuatro, C debe aparecer después de A y B. De los seis órdenes relativos de A,B,C, dos cumplen esto, así que se conserva un tercio: $4!/3=8$. D puede ocupar cualquiera de las posiciones permitidas por esos órdenes.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "orden y posición",
+      "content": "Seis proyectos A, B, C, D, E y F se ejecutan uno por uno. A y B deben ir antes de C; C antes de D y de E; y tanto D como E antes de F. ¿Cuántos órdenes son posibles?",
+      "options": [
+        "$2$",
+        "$4$",
+        "$8$",
+        "$12$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1450,
+      "distractores": {
+        "$8$": "Añade dos posiciones posibles para F aunque las condiciones lo obligan a ser último.",
+        "$12$": "Da libertad a los tres primeros proyectos y permite C antes de alguno de sus requisitos.",
+        "$2$": "Fija el orden D,E aunque las dos orientaciones de ese par son posibles."
+      },
+      "solucion": "A y B ocupan necesariamente los dos primeros lugares, en dos órdenes. C es tercero. D y E ocupan los lugares cuarto y quinto, también en dos órdenes, y F es último. El total es $2\\cdot2=4$, y cada uno de esos órdenes cumple todas las precedencias.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "orden y posición",
+      "content": "Siete estudiantes A, B, C, D, E, F y G forman una fila. A debe quedar antes que B y B antes que C, sin que dos de A,B,C sean vecinos. D debe estar inmediatamente antes de E, y F antes de G. ¿Cuántas filas cumplen todo?",
+      "options": [
+        "$72$",
+        "$18$",
+        "$12$",
+        "$24$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 1550,
+      "distractores": {
+        "$24$": "Permite también el bloque ED aunque se exige D inmediatamente antes de E.",
+        "$72$": "Da los seis órdenes posibles a A, B y C en vez de su único orden permitido.",
+        "$18$": "Asigna tres elecciones a cada posición del bloque DE e ignora que el conteo cambia cerca de los extremos."
+      },
+      "solucion": "Fijamos el inicio del bloque DE en una de las posiciones 1 a 6. Entre las cinco posiciones restantes se escogen tres no vecinas para A,B,C; su orden ya está fijado. Los dos espacios sobrantes los ocupan F,G en su único orden permitido. Para los seis inicios del bloque, las cantidades de ternas disponibles son respectivamente $1,3,2,2,3,1$. Por ejemplo, si el bloque inicia en 2, las disponibles son 1,4,5,6,7 y debe tomarse 1 junto con una de las tres parejas no vecinas del tramo 4 a 7. La suma es $1+3+2+2+3+1=12$.",
+      "fuente": "propia"
+    }
+  ]
+}
