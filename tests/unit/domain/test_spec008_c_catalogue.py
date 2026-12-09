@@ -37,8 +37,9 @@ def test_spec008_c_every_bank_course_has_a_block_and_a_name():
     from src.domain.entities import COURSE_BLOCKS
 
     paths = _bank_paths()
-    # the 49 of C, the six olympiad courses (delivery O, FR-037) and Saber 11 (delivery S11)
-    assert len(paths) == 56
+    # the 49 of C, the six olympiad courses (delivery O, FR-037), Saber 11 (delivery S11) and
+    # the 11.° course (delivery PC, FR-071)
+    assert len(paths) == 57
     for path in paths:
         entry = course_entry(Path(path).stem, path)
         assert entry is not None, path

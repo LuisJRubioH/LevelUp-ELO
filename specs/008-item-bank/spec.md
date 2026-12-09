@@ -61,12 +61,15 @@ wrong item can be taken out of circulation without losing anyone's history.
 - `src/domain/bank/saber11.py` — the course «Saber 11 — Matemáticas»: the Icfes categories and
   subtopics, ids, tags and how its bank is composed (delivery S11)
 - `scripts/build_saber11_bank.py` — the Saber 11 bank's generator and its `--check` (delivery S11)
-- `src/domain/bank/mapa_10_11.py` — the closed lists of the 10.° map (delivery RG)
+- `src/domain/bank/mapa_10_11.py` — the closed lists of the 10.° and 11.° map (deliveries RG, PC)
+- `src/domain/bank/precalculo.py` — the 11.° course «Precálculo y cálculo»: its sources, ids,
+  tags and how its bank is composed (delivery PC)
+- `scripts/build_precalculo_bank.py` — the 11.° course's generator and its `--check` (delivery PC)
 - `items/topic_regroups.json` — the recorded regroups, the one exception to FR-011 (delivery RG)
 - `src/domain/elo/regrouping.py` — what the ratings of a regrouped topic become (deliveries T, RG)
 - `scripts/repairs/split_topic_ratings.py` — splits the ratings of a regrouped topic (delivery RG)
-- `src/domain/bank/pensamiento.py` — the thinking each topic is read as (delivery RG; owned by
-  spec 006 IF)
+- `src/domain/bank/pensamiento.py` — the thinking each topic is read as (deliveries RG, PC; owned
+  by spec 006 IF)
 
 ## Deliveries *(this spec is delivered in steps)*
 
@@ -85,6 +88,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **BR** | Drafts of questions for the committee: three wrong options — each one named error — proposed for the extracted grade-8 textbook statements that have one checkable answer, written in the import format of IM, one file per book and unit, every question marked «borrador»; the import refuses a question with that mark, so no draft is stored before the committee reviews it | closed |
 | **S11** | The course «Saber 11 — Matemáticas» (block Colegio): its questions gathered in `items/source/saber11/` with the Icfes category, subtopic, competence and context, checked against the framework's closed lists and written to the bank by a generator CI checks byte for byte; ids from the question itself, so a batch can be reordered; a question with a doubt waits outside the bank. The catalogue names the course once its first batch is in (60 questions, 2026-12-09) | closed |
 | **RG** | The 10.° course regrouped into the six topics of its map (owner, 2026-12-08/09): its 104 items and their 208 olympiad copies change topic once, in place, with a subtopic from the map's closed lists; the change is recorded in `items/topic_regroups.json`, the one exception to FR-011, and the CI accepts exactly it; the ratings on «Trigonometría» are copied to each new topic by a repair and the old rows archived; the course is renamed «Trigonometría y Geometría Analítica» | closed |
+| **PC** | The 11.° Colegio course «Precálculo y cálculo» (owner, 2026-12-09, D3): its bank written by a generator CI checks byte for byte, from the `calculo_diferencial` items the builder assigned to 11.° — copied under their own ids with the map's topic and subtopic, so `calculo_diferencial` stays a Universidad course — and the new 11.° questions of encargo 03, with an id from the question itself; every item on the 11.° map's closed lists | closed |
 | **IM** | The olympiad's unseen questions imported by the admin from the committee's JSON file and images, without a change to the repository: each in the olympiad course of its grade, reserved; reviewed before anything is stored; stored in one transaction, the same file twice storing nothing; additive `items.imported_at`, `items.imported_by` and `imported_item_images` (both engines, `SCHEMA_VERSION` 18) | closed |
 
 ## Clarifications
@@ -210,6 +214,23 @@ request that completes a delivery marks it closed and fills all its rows.
 - The list is the builder's assignment (encargo 01, `items/source/mapa_10_11/asignacion_existentes.json`),
   reviewed by the planner (Implementacion/encargos/REVISION_ENTREGA_1.md); trig104, which
   replaced trig92, takes trig92's place.
+
+### Session 2026-12-09 (delivery PC)
+
+- Q: The 11.° course? → A: a new Colegio course «Precálculo y cálculo», apart from
+  `calculo_diferencial`, which keeps its university items (owner, approving
+  Implementacion/DECISIONES_REAGRUPACION_10_11.md D3 without the «Matemáticas 11.° —» prefix).
+  Its five topics and closed subtopics are the 11.° map's (MALLAS § 5).
+- The `calculo_diferencial` items reach it as copies under `PC11-<id>`, as the olympiad's do
+  (FR-011: an id never changes course), with the topic and subtopic of the builder's assignment
+  (encargo 01) and the planner's two changes (REVISION_ENTREGA_1: q29, q86). The 19 items the
+  assignment leaves at university level are not copied.
+- The new questions (encargo 03, `items/source/mapa_10_11/nuevos/`) of grade 11 enter with an id
+  from their topic, statement and options, as S11's; their demand becomes a readable tag; the
+  solution, the named errors and the source stay in the source. A question with `duda` waits, as
+  in S11. The planner reviews every key before a batch enters (30 reviewed, 2026-12-09).
+- The olympiad 11.° adding the course's two first topics is its own pull request (owner,
+  2026-12-08: one pull request per task).
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -417,6 +438,24 @@ accepts the manifest change only as recorded; the repair copies a rating to ever
    with `--apply`, **Then** each of the six topics starts at that rating and RD, approximate, the
    course rating is the same, the old row is archived, and a second run finds nothing.
 
+### User Story 12 - An 11.° course that follows its map (Priority: P1) — PC
+
+**Why this priority**: 11.° has no Colegio course; `calculo_diferencial` is a university course
+with one topic, and the year's first two terms (reals, functions) are not calculus.
+
+**Independent Test**: the generator, run on the assignment and a batch, writes the bank with each
+item on the map; `--check` fails when the bank was edited by hand.
+
+**Acceptance Scenarios**:
+
+1. **US12-AS1** — **Given** the builder's assignment of `calculo_diferencial`, **When** the
+   generator runs, **Then** each item assigned to 11.° is in `items/bank/precalculo_calculo.json`
+   as `PC11-<id>` with its source's statement, options, answer and difficulty and the assigned
+   topic and subtopic, a university item is not, and `calculo_diferencial` is unchanged.
+2. **US12-AS2** — **Given** a batch of new 11.° questions, **When** the generator runs, **Then**
+   each question without a doubt enters with its id `PC11-…`, its topic and subtopic and its
+   demand as a tag; a 10.° question is left for its own course.
+
 ### Edge Cases
 
 - **An exam already started with an item retired since**: the item is graded as it was served;
@@ -438,6 +477,10 @@ accepts the manifest change only as recorded; the repair copies a rating to ever
 - **An unseen question imported under «Trigonometría»** (RG, IM): it is in no bank file, so the
   regroup does not move it; a template answer on it would rate the old topic again. The committee
   imports under the map's topics from now on.
+- **A copied item corrected in `calculo_diferencial`** (PC): the copy follows it at the next
+  generation, as an olympiad copy does; a change of topic would be refused by the manifest.
+- **A source item that leaves the assignment** (PC): its published copy stays in the bank,
+  retired (FR-011).
 - **A draft whose wrong options cannot all be told apart** (BR): fewer than three distinct
   distractors — the item is not drafted and is counted; the script never pads with a random number.
 - **A draft imported, then the script run again** (BR): the script rewrites only its own files in
@@ -624,6 +667,28 @@ accepts the manifest change only as recorded; the repair copies a rating to ever
   report shall read its function and identity topics as variational thinking, its angles as
   metric and the rest as spatial.
 
+**The 11.° course (PC)**
+
+- **FR-071** [CHANGE]: The course catalogue shall name `precalculo_calculo` «Precálculo y cálculo»
+  in the Colegio block; `calculo_diferencial` shall keep its items, its topic and its block.
+- **FR-072** [CHANGE]: `items/bank/precalculo_calculo.json` shall be what
+  `build_precalculo_bank.py` writes: a copy `PC11-<id>` of each `calculo_diferencial` item the
+  assignment gives to grade 11 — its statement, options, answer, difficulty and image, the
+  assigned topic and subtopic with the planner's decisions, retired when its source is, never one
+  that is reserved — then each grade-11 question of `items/source/mapa_10_11/nuevos/` without
+  `duda`, with id `PC11-` and a hash of its topic, statement and options, its demand as a tag and
+  its image as WebP. A published id no source yields stays, retired. The generator shall refuse —
+  naming the file and position, or the assignment row — a question with an unknown field, without
+  four distinct options, whose answer is not one of them, whose difficulty breaks FR-010, whose
+  demand or image is unknown, or a repeated one, and an assigned id the source lacks; a question
+  with `duda` it shall list and leave out. `--check` shall fail when the bank is not, byte for
+  byte, its output, or an image it names is missing, and CI shall run it.
+- **FR-073** [CHANGE]: Every item of `precalculo_calculo` shall carry a topic and subtopic of the
+  11.° map's closed lists (Implementacion/MALLAS_10_11_BRECHAS_Y_MAPA.md § 5), checked by the
+  generator and the validator.
+- **FR-074** [CHANGE]: The institutions' report shall read the five topics of the 11.° map as
+  variational thinking.
+
 **Unseen questions imported by the admin (IM)**
 
 - **FR-050** [CHANGE]: The system shall let the admin import a JSON file — a list of questions, or
@@ -802,3 +867,9 @@ closes their delivery.
 | FR-063 | S11 | `tests/unit/scripts/test_spec008_s11_bank.py::test_spec008_s11_a_doubt_waits_outside_the_bank` |
 | FR-064 | S11 | `tests/unit/scripts/test_spec008_s11_bank.py::test_spec008_s11_the_script_writes_and_checks_the_bank`<br>`tests/unit/scripts/test_spec008_s11_bank.py::test_spec008_s11_nothing_to_build_is_not_an_error`<br>`tests/unit/scripts/test_spec008_s11_bank.py::test_spec008_s11_the_committed_bank_is_the_generators_output` |
 | FR-065 | S11 | `tests/unit/scripts/test_spec008_s11_bank.py::test_spec008_s11_the_catalogue_names_the_course_once_it_has_a_bank` |
+| US12-AS1 | PC | `tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pc_an_assigned_item_is_copied_with_its_topic`<br>`tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pc_the_course_is_in_the_catalogue_and_calculo_stays` |
+| US12-AS2 | PC | `tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pc_a_new_question_enters_with_its_demand` |
+| FR-071 | PC | `tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pc_the_course_is_in_the_catalogue_and_calculo_stays` |
+| FR-072 | PC | `tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pc_an_assigned_item_is_copied_with_its_topic`<br>`tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pc_the_planners_decisions_win_over_the_assignment`<br>`tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pc_an_assignment_off_the_map_or_without_its_item_is_a_problem`<br>`tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pc_a_new_question_enters_with_its_demand`<br>`tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pc_the_id_follows_the_question_not_its_place`<br>`tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pc_a_new_question_is_checked`<br>`tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pc_a_doubt_waits_outside_the_bank`<br>`tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pc_a_published_item_never_leaves`<br>`tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pc_the_script_writes_and_checks_the_bank`<br>`tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pc_the_committed_bank_is_the_generators_output` |
+| FR-073 | PC | `tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pc_every_item_of_the_course_is_on_the_map`<br>`tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pc_a_new_question_is_checked`<br>`tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pc_an_assignment_off_the_map_or_without_its_item_is_a_problem`<br>`tests/unit/scripts/test_validate_bank.py::test_spec008_pc_the_validator_checks_the_11_map` |
+| FR-074 | PC | `tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pc_the_report_reads_each_topic` |

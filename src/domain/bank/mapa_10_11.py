@@ -1,10 +1,11 @@
-"""Spec 008 delivery RG: the closed lists of the 10.° content map (owner, 2026-12-08;
-Implementacion/MALLAS_10_11_BRECHAS_Y_MAPA.md § 5).
+"""Spec 008 deliveries RG and PC: the closed lists of the 10.° and 11.° content map (owner,
+2026-12-08; Implementacion/MALLAS_10_11_BRECHAS_Y_MAPA.md § 5).
 
-The course `trigonometria` («Trigonometría y Geometría Analítica») has four levels, one per school
-term, and six topics; a topic carries the rating (spec 008 T), a subtopic is only for the study
-report. The lists are closed: an item that fits none is a doubt for the planner, never a new
-subtopic. Pure: no I/O.
+The course `trigonometria` («Trigonometría y Geometría Analítica», 10.°) has four levels, one per
+school term, and six topics; `precalculo_calculo` («Precálculo y cálculo», 11.°) four levels and
+five topics. A topic carries the rating (spec 008 T), a subtopic is only for the study report. The
+lists are closed: an item that fits none is a doubt for the planner, never a new subtopic. Pure:
+no I/O.
 """
 
 from __future__ import annotations
@@ -54,10 +55,58 @@ TRIGONOMETRIA_TOPICS: dict[str, tuple[str, ...]] = {
 }
 
 
-def map_problem(topic: object, subtopic: object) -> str | None:
-    """None when (topic, subtopic) is on the 10.° map; otherwise what is wrong."""
-    if topic not in TRIGONOMETRIA_TOPICS:
-        return f"tema {topic!r} no está en el mapa de 10.°"
-    if subtopic not in TRIGONOMETRIA_TOPICS[topic]:
+PRECALCULO = "precalculo_calculo"
+
+# The 11.° course (spec 008 PC): topic → its subtopics, in the map's order (level N1 … N4).
+PRECALCULO_TOPICS: dict[str, tuple[str, ...]] = {
+    "Números reales y desigualdades": (
+        "sistemas numéricos",
+        "intervalos",
+        "valor absoluto",
+        "inecuaciones",
+    ),
+    "Funciones": (
+        "dominio y rango",
+        "clasificación y propiedades",
+        "transformaciones de gráficas",
+        "composición e inversa",
+        "exponencial y logarítmica",
+        "coordenadas polares",
+    ),
+    "Límites y continuidad": (
+        "sucesiones y aproximación",
+        "error y precisión",
+        "cálculo de límites",
+        "límites al infinito y asíntotas",
+        "continuidad",
+    ),
+    "La derivada": (
+        "tasa media e instantánea",
+        "definición y recta tangente",
+        "reglas de derivación",
+        "regla de la cadena",
+        "derivadas de funciones trascendentes",
+    ),
+    "Aplicaciones de la derivada": (
+        "crecimiento y concavidad",
+        "gráfica a partir de la derivada",
+        "extremos y optimización",
+        "movimiento y razón de cambio",
+    ),
+}
+
+# Each mapped course: its grade and its closed lists.
+MAPS: dict[str, tuple[str, dict[str, tuple[str, ...]]]] = {
+    TRIGONOMETRIA: ("10.°", TRIGONOMETRIA_TOPICS),
+    PRECALCULO: ("11.°", PRECALCULO_TOPICS),
+}
+
+
+def map_problem(topic: object, subtopic: object, course: str = TRIGONOMETRIA) -> str | None:
+    """None when (topic, subtopic) is on the map of `course`; otherwise what is wrong."""
+    grade, topics = MAPS[course]
+    if topic not in topics:
+        return f"tema {topic!r} no está en el mapa de {grade}"
+    if subtopic not in topics[topic]:
         return f"subtema {subtopic!r} no está en la lista cerrada de «{topic}»"
     return None

@@ -539,3 +539,21 @@ def test_spec008_r_reserved_items_do_not_count_for_a_small_topic(tmp_path):
     assert result.returncode == 0, result.stdout
     warning = [line for line in result.stdout.splitlines() if "tema 'Fracciones'" in line]
     assert warning and "4 ítem(s)" in warning[0]
+
+
+def test_spec008_pc_the_validator_checks_the_11_map(tmp_path):
+    """Spec 008 FR-073: an item of `precalculo_calculo` off the 11.° map's closed lists fails the
+    validator, naming the requirement; one on it passes."""
+    result = _run(
+        tmp_path / "off",
+        {"topic": "La derivada", "subtopic": "integrales"},
+        course="precalculo_calculo",
+    )
+    assert result.returncode == 1
+    assert "lista cerrada" in result.stdout and "FR-073" in result.stdout
+    result = _run(
+        tmp_path / "on",
+        {"topic": "La derivada", "subtopic": "regla de la cadena"},
+        course="precalculo_calculo",
+    )
+    assert result.returncode == 0, result.stdout
