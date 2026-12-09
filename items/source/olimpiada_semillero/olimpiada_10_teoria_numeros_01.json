@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿Cuál es el menor entero positivo $n$ tal que $n-1$ es divisible por $2$, $n-2$ por $3$, $n-3$ por $4$, $n-4$ por $5$ y $n-5$ por $6$?",
+      "options": [
+        "$59$",
+        "$60$",
+        "$119$",
+        "$29$"
+      ],
+      "correct_option": "$59$",
+      "difficulty": 1100,
+      "distractores": {
+        "$60$": "Entrega el MCM de los divisores sin restarle una unidad.",
+        "$119$": "Usa el segundo múltiplo común y no el primero admisible.",
+        "$29$": "Calcula el MCM sin el factor 4 y luego resta una unidad."
+      },
+      "solucion": "En cada condición, sumar al número que se divide una cantidad igual al divisor da $n+1$: por ejemplo $(n-3)+4=n+1$. Así, $n+1$ debe ser múltiplo de $2,3,4,5,6$, cuyo MCM es $60$. El primer valor positivo posible es $n=59$, y verifica las cinco condiciones.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "Sea $n$ un entero positivo. ¿Cuánto suman todos los valores de $n$ para los cuales $n+1$ divide exactamente a $n+7$?",
+      "options": [
+        "$3$",
+        "$8$",
+        "$5$",
+        "$11$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 1150,
+      "distractores": {
+        "$5$": "Conserva solo el mayor divisor posible y pierde los otros valores.",
+        "$11$": "Suma los divisores de 6 mayores que 1 en vez de restarles 1.",
+        "$3$": "Responde la cantidad de valores admisibles en lugar de su suma."
+      },
+      "solucion": "Como $n+7=(n+1)+6$, la divisibilidad equivale a que $n+1$ divida a $6$. Además $n+1\\ge2$, por lo que vale $2,3$ o $6$. Los valores de $n$ son $1,2,5$ y su suma es $8$. No hay otros, pues todo divisor positivo de 6 ya fue considerado.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿Cuál es el mayor entero positivo que divide a $n(n+1)(n+2)$ para todo entero positivo $n$?",
+      "options": [
+        "$3$",
+        "$12$",
+        "$6$",
+        "$2$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1050,
+      "distractores": {
+        "$2$": "Usa solo la existencia de un factor par y olvida el múltiplo de 3.",
+        "$3$": "Usa solo el múltiplo de 3 y no la paridad.",
+        "$12$": "Supone que entre tres consecutivos siempre hay un múltiplo de 4."
+      },
+      "solucion": "Entre tres enteros consecutivos hay un múltiplo de $3$ y al menos un par; por ello el producto siempre es divisible por $6$. Para $n=1$, el producto es exactamente $6$, de modo que ningún entero mayor puede dividir a todos los productos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿Qué entero positivo $n$ cumple que $n+2$ divide a $n^2+5n+10$?",
+      "options": [
+        "$10$",
+        "$4$",
+        "$6$",
+        "$2$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1400,
+      "distractores": {
+        "$10$": "Exige divisibilidad por n en lugar de por n más 2 y usa que n divide a 10.",
+        "$4$": "Entrega el residuo constante de la división en lugar del valor de n.",
+        "$6$": "Cambia n más 2 por n menos 2 y resuelve la divisibilidad equivocada."
+      },
+      "solucion": "La identidad $n^2+5n+10=(n+2)(n+3)+4$ muestra que $n+2$ debe dividir a $4$. Por ser $n$ positivo, $n+2\\ge3$; el único divisor de 4 que sirve es 4. Por tanto $n=2$, y efectivamente $4$ divide a $24$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Qué número forman las dos últimas cifras de $3^{2028}+7^{2028}$?",
+      "options": [
+        "$62$",
+        "$61$",
+        "$2$",
+        "$82$"
+      ],
+      "correct_option": "$62$",
+      "difficulty": 1400,
+      "distractores": {
+        "$61$": "Calcula correctamente la primera potencia pero omite el segundo sumando.",
+        "$2$": "Usa solo las últimas cifras individuales y las presenta como las dos últimas.",
+        "$82$": "Usa el residuo 4 del exponente en lugar del residuo 8 dentro del ciclo de 20."
+      },
+      "solucion": "Módulo $100$, $3^{20}\\equiv1$ y $2028\\equiv8\\pmod{20}$, así que $3^{2028}\\equiv3^8\\equiv61$. Además $7^4\\equiv1\\pmod{100}$ y $4$ divide a $2028$, por lo que $7^{2028}\\equiv1$. La suma termina en $62$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Cuál es el menor entero positivo $n$ para el cual $2^n-1$ es divisible por $7$ y $5^n-1$ es divisible por $13$?",
+      "options": [
+        "$7$",
+        "$12$",
+        "$3$",
+        "$4$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 1250,
+      "distractores": {
+        "$3$": "Usa únicamente el período de las potencias de 2 módulo 7.",
+        "$4$": "Usa únicamente el período de las potencias de 5 módulo 13.",
+        "$7$": "Suma los dos períodos en vez de buscar un múltiplo común."
+      },
+      "solucion": "Las potencias de $2$ módulo $7$ recorren $2,4,1$, de modo que $3$ debe dividir a $n$. Las potencias de $5$ módulo $13$ recorren $5,12,8,1$, así que $4$ debe dividir a $n$. El primer exponente que cumple ambas condiciones es $\\operatorname{mcm}(3,4)=12$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Cuál es el residuo de $1^2+2^2+\\cdots+2026^2$ al dividir entre $3$?",
+      "options": [
+        "$2$",
+        "$1351$",
+        "$1$",
+        "$0$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1300,
+      "distractores": {
+        "$0$": "Elimina el último cuadrado y conserva solo los bloques completos.",
+        "$2$": "Entrega el residuo de un bloque de tres sin contar los 675 bloques.",
+        "$1351$": "Cuenta los términos no divisibles por 3 pero no reduce esa cuenta módulo 3."
+      },
+      "solucion": "Cada bloque de tres consecutivos aporta residuos $1+1+0=2$. Los primeros $2025$ términos forman $675$ bloques y aportan $1350$, múltiplo de $3$. El último término cumple $2026^2\\equiv1\\pmod3$, así que el residuo total es $1$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "Al variar el entero $n$, ¿cuál es el conjunto de todos los residuos posibles de $n^2+n+1$ al dividir entre $5$?",
+      "options": [
+        "$\\{0,1,2,3\\}$",
+        "$\\{1,3\\}$",
+        "$\\{0,1,4\\}$",
+        "$\\{1,2,3\\}$"
+      ],
+      "correct_option": "$\\{1,2,3\\}$",
+      "difficulty": 1250,
+      "distractores": {
+        "$\\{0,1,2,3\\}$": "Agrega el residuo cero suponiendo que toda cuadrática tiene una raíz módulo 5.",
+        "$\\{1,3\\}$": "Revisa solamente las clases cero y uno y omite la clase dos.",
+        "$\\{0,1,4\\}$": "Calcula los residuos cuadrados e ignora los términos n más 1."
+      },
+      "solucion": "Basta revisar las cinco clases de $n$ módulo $5$. Para $n\\equiv0,1,2,3,4$, la expresión da respectivamente $1,3,2,3,1$. Por tanto se alcanzan exactamente $1,2,3$, y nunca $0$ ni $4$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Cuántos enteros $n$ entre $1$ y $120$, incluidos ambos, cumplen $n^2\\equiv1\\pmod8$?",
+      "options": [
+        "$60$",
+        "$30$",
+        "$15$",
+        "$120$"
+      ],
+      "correct_option": "$60$",
+      "difficulty": 1400,
+      "distractores": {
+        "$30$": "Admite solo los residuos 1 y 7 e ignora que 3 y 5 también sirven.",
+        "$15$": "Conserva únicamente los números congruentes con 1 módulo 8.",
+        "$120$": "Supone que cualquier cuadrado, incluso el de un par, deja residuo 1."
+      },
+      "solucion": "Si $n=2k+1$, entonces $n^2-1=4k(k+1)$ es múltiplo de $8$, pues $k(k+1)$ es par. Si $n$ es par, su cuadrado es par y no puede ser congruente con $1$ módulo $8$. Sirven exactamente los $60$ impares del intervalo.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "Los tres números $p$, $p+10$ y $p+14$ son primos positivos. ¿Cuál es $p$?",
+      "options": [
+        "$7$",
+        "$3$",
+        "$2$",
+        "$5$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1200,
+      "distractores": {
+        "$2$": "Acepta el primo par sin revisar que los otros dos números son pares mayores que 2.",
+        "$5$": "Comprueba p y p más 14 pero no descubre que p más 10 es compuesto.",
+        "$7$": "Comprueba p y p más 10 pero omite que p más 14 es múltiplo de 3."
+      },
+      "solucion": "Si $p\\equiv1\\pmod3$, entonces $p+14$ es múltiplo de $3$ y mayor que $3$. Si $p\\equiv2\\pmod3$, sucede lo mismo con $p+10$. Queda $p\\equiv0\\pmod3$ y, como $p$ es primo, $p=3$. Los otros dos son $13$ y $17$, ambos primos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Cuál es el menor entero positivo $N$ que es un cuadrado perfecto y para el cual $N/18$ es un cubo perfecto entero?",
+      "options": [
+        "$486$",
+        "$104976$",
+        "$144$",
+        "$36$"
+      ],
+      "correct_option": "$144$",
+      "difficulty": 1500,
+      "distractores": {
+        "$36$": "Busca el menor cuadrado múltiplo de 18 pero no exige que el cociente sea cubo.",
+        "$486$": "Elige el cociente cúbico 27 sin comprobar que el producto con 18 sea cuadrado.",
+        "$104976$": "Usa 18 a la cuarta como solución y no minimiza por separado los exponentes primos."
+      },
+      "solucion": "En $18=2\\cdot3^2$, si los exponentes de $2$ y $3$ en $N$ son $a,b$, ambos deben ser pares. Para que $N/18$ sea cubo, $a-1$ y $b-2$ deben ser múltiplos de $3$. Los menores exponentes admisibles son $a=4,b=2$. Ningún primo adicional disminuye el número: $N=2^4\\cdot3^2=144$, y $144/18=8=2^3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Cuántos enteros positivos menores que $100$ son divisibles por $4$ y tienen exactamente seis divisores positivos?",
+      "options": [
+        "$8$",
+        "$24$",
+        "$12$",
+        "$9$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1500,
+      "distractores": {
+        "$8$": "Cuenta los números de forma cuatro por un primo impar pero olvida el 32.",
+        "$24$": "Cuenta todos los múltiplos de 4 menores que 100 sin exigir seis divisores.",
+        "$12$": "Agrega 18, 50 y 98 porque confunde ser par con ser divisible por 4."
+      },
+      "solucion": "Seis divisores exigen la forma $p^5$ o $p^2q$, con primos distintos $p,q$. En la primera forma, la divisibilidad por $4$ deja solo $2^5=32$. En la segunda, debe ser $p=2$ y $q$ impar: $4q<100$ permite $q=3,5,7,11,13,17,19,23$. Son ocho números más $32$: en total $9$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "Un entero positivo $N$ tiene exactamente tres factores primos distintos. El producto de todos sus divisores positivos es $N^6$. ¿Cuál es el menor valor de $N$?",
+      "options": [
+        "$60$",
+        "$30$",
+        "$72$",
+        "$120$"
+      ],
+      "correct_option": "$60$",
+      "difficulty": 1550,
+      "distractores": {
+        "$30$": "Usa los tres primos mínimos una sola vez y no exige doce divisores.",
+        "$72$": "Minimiza entre números con doce divisores pero usa solo dos primos distintos.",
+        "$120$": "Asigna exponente 3 al primo 2 y cuenta ese aporte como tres divisores en vez de cuatro."
+      },
+      "solucion": "Si $d$ es el número de divisores, emparejar cada divisor con $N$ dividido por él da producto $N^{d/2}$; también vale cuando $N$ es cuadrado, dejando su raíz en medio. Como $N>1$, se obtiene $d=12$. Con tres primos distintos, los factores $(a+1)(b+1)(c+1)=12$ y cada uno al menos $2$ obligan a los exponentes $2,1,1$. Se usan $2,3,5$ y se asigna el exponente mayor al primo menor: $2^2\\cdot3\\cdot5=60$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "¿Cuántas parejas de enteros positivos $(a,b)$ con $a<b$ cumplen $\\operatorname{MCD}(a,b)=12$ y $\\operatorname{MCM}(a,b)=720$?",
+      "options": [
+        "$3$",
+        "$4$",
+        "$6$",
+        "$8$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1400,
+      "distractores": {
+        "$6$": "Cuenta las seis parejas de factores de 60 aunque dos no sean coprimas.",
+        "$8$": "Cuenta por separado las dos ordenaciones y olvida la condición a menor que b.",
+        "$3$": "Descarta la pareja cuyo menor número es igual al MCD sin que el enunciado lo prohíba."
+      },
+      "solucion": "Escribimos $a=12u$, $b=12v$, con $u<v$ y $\\operatorname{MCD}(u,v)=1$. El MCM exige $uv=60$. Las parejas coprimas son $(1,60),(3,20),(4,15),(5,12)$; las parejas $(2,30),(6,10)$ no sirven. Hay $4$ posibilidades.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "Para un entero positivo par $n$, ¿cuál es $\\operatorname{MCD}(n^2-1,n^2+2n+1)$?",
+      "options": [
+        "$(n+1)^2$",
+        "$1$",
+        "$n+1$",
+        "$2(n+1)$"
+      ],
+      "correct_option": "$n+1$",
+      "difficulty": 1450,
+      "distractores": {
+        "$2(n+1)$": "Supone que dos enteros que difieren en 2 siempre tienen MCD igual a 2.",
+        "$(n+1)^2$": "Considera que todo el segundo número divide al primero por compartir un factor.",
+        "$1$": "Calcula el MCD después de retirar el factor común y no lo repone."
+      },
+      "solucion": "Factorizar da $(n-1)(n+1)$ y $(n+1)^2$, cuyo MCD es $(n+1)\\operatorname{MCD}(n-1,n+1)$. Ese último MCD divide a la diferencia $2$. Como $n$ es par, $n-1$ y $n+1$ son impares, de modo que su MCD es $1$. El resultado es $n+1$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "Dos enteros positivos tienen MCD $18$ y MCM $540$. ¿Cuál es el menor valor posible de su suma?",
+      "options": [
+        "$558$",
+        "$306$",
+        "$234$",
+        "$198$"
+      ],
+      "correct_option": "$198$",
+      "difficulty": 1450,
+      "distractores": {
+        "$558$": "Elige la pareja reducida 1 y 30 y no compara las demás sumas.",
+        "$306$": "Se detiene en la pareja reducida 2 y 15 antes de revisar las otras.",
+        "$234$": "Escoge la pareja reducida 3 y 10 sin revisar la pareja 5 y 6."
+      },
+      "solucion": "Los números son $18u$ y $18v$, con $uv=30$ y $u,v$ coprimos. Sin importar el orden, las parejas son $(1,30),(2,15),(3,10),(5,6)$, con sumas $31,17,13,11$. La mínima suma original es $18\\cdot11=198$, alcanzada por $90$ y $108$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "¿Cuántos divisores positivos $d$ de $360$ cumplen $\\operatorname{MCD}(d,72)=8$?",
+      "options": [
+        "$2$",
+        "$4$",
+        "$6$",
+        "$24$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1300,
+      "distractores": {
+        "$4$": "Admite exponentes 2 y 3 del primo 2 aunque el MCD exige exactamente el segundo.",
+        "$6$": "Permite los tres exponentes del primo 3 aunque ninguno positivo conserva el MCD 8.",
+        "$24$": "Cuenta todos los divisores de 360 y no aplica la condición del MCD."
+      },
+      "solucion": "Como $360=2^3\\cdot3^2\\cdot5$ y $72=2^3\\cdot3^2$, el MCD igual a $8$ obliga a que $d$ tenga exponente $3$ en el primo $2$ y exponente $0$ en el primo $3$. El exponente del $5$ puede ser $0$ o $1$. Los únicos valores son $8$ y $40$: hay $2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "¿Cuántos números decimales de tres cifras tienen suma de cifras $18$ y son divisibles por $11$?",
+      "options": [
+        "$90$",
+        "$9$",
+        "$10$",
+        "$8$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1350,
+      "distractores": {
+        "$10$": "Permite que la cifra de las centenas sea cero y cuenta un número de dos cifras.",
+        "$8$": "Excluye la cifra cero en las unidades y pierde el número 990.",
+        "$90$": "Fija la cifra central en 9 pero elige libremente las otras dos sin conservar la suma."
+      },
+      "solucion": "Sean $a,b,c$ sus cifras, con $a\\ne0$. Las condiciones dan $a+b+c=18$ y $a-b+c=18-2b$, múltiplo de $11$. Para $0\\le b\\le9$, ese múltiplo solo puede ser $0$ (el valor 11 requeriría $b=3{,}5$). Así $b=9$ y $a+c=9$. Hay una opción para cada $a=1,\\ldots,9$, incluidas $a=9,c=0$: son $9$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "Considera todos los enteros cuya escritura en base $2$ tiene exactamente seis cifras y se lee igual de izquierda a derecha que de derecha a izquierda. ¿Cuánto suman esos enteros, en base decimal?",
+      "options": [
+        "$16$",
+        "$63$",
+        "$192$",
+        "$96$"
+      ],
+      "correct_option": "$192$",
+      "difficulty": 1400,
+      "distractores": {
+        "$96$": "Considera solo las escrituras 100001 y 111111 y pierde las otras dos.",
+        "$16$": "Cuenta cuatro cifras interiores como independientes e informa una cantidad en vez de sumar.",
+        "$63$": "Entrega únicamente el mayor palíndromo binario de seis cifras."
+      },
+      "solucion": "La forma binaria debe ser $1bccb1$, donde $b,c$ valen $0$ o $1$. En decimal representa $33+18b+12c$, de modo que los cuatro valores son $33,45,51,63$. Su suma es $192$. La simetría deja dos cifras libres, no cuatro.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "Un número decimal $N$ de tres cifras y el número $R$ que se obtiene invirtiéndolas tienen ambos tres cifras. ¿Cuántos valores de $N$ cumplen $N-R=396$?",
+      "options": [
+        "$60$",
+        "$5$",
+        "$100$",
+        "$50$"
+      ],
+      "correct_option": "$50$",
+      "difficulty": 1400,
+      "distractores": {
+        "$60$": "Permite cero en las unidades de N aunque entonces R deja de tener tres cifras.",
+        "$5$": "Cuenta solo las parejas de cifras extremas y no las diez opciones de la cifra central.",
+        "$100$": "Cuenta ambas orientaciones de las cifras y cambia la diferencia por su valor absoluto."
+      },
+      "solucion": "Para $N=100a+10b+c$ y $R=100c+10b+a$, se tiene $N-R=99(a-c)$. Entonces $a-c=4$. Como $a,c\\in\\{1,\\ldots,9\\}$, hay cinco parejas: $(5,1),\\ldots,(9,5)$. Cada una admite diez cifras centrales, incluidas cero: $5\\cdot10=50$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "Para cada número decimal de tres cifras, se escribe dos veces seguida su misma secuencia de cifras, formando un número de seis cifras. ¿Cuál es el MCD de todos los números así obtenidos?",
+      "options": [
+        "$1001$",
+        "$999$",
+        "$111111$",
+        "$1000$"
+      ],
+      "correct_option": "$1001$",
+      "difficulty": 1400,
+      "distractores": {
+        "$999$": "Usa la diferencia entre un número desplazado y el original en vez de sumarlos.",
+        "$111111$": "Toma un número con todas las cifras iguales como divisor común de cualquier repetición.",
+        "$1000$": "Conserva solo el desplazamiento de tres posiciones e ignora la segunda copia."
+      },
+      "solucion": "Si el bloque original vale $k$, la repetición vale $1000k+k=1001k$, así que $1001$ divide a todos. No puede haber un factor común mayor: los bloques $100$ y $101$ están permitidos y su MCD es $1$, por lo que $\\operatorname{MCD}(1001\\cdot100,1001\\cdot101)=1001$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "¿Cuántas parejas de enteros positivos $(x,y)$ con $x\\le y$ satisfacen $\\dfrac1x+\\dfrac1y=\\dfrac16$?",
+      "options": [
+        "$1$",
+        "$5$",
+        "$9$",
+        "$4$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1450,
+      "distractores": {
+        "$9$": "Cuenta las parejas ordenadas de factores de 36 sin imponer x menor o igual que y.",
+        "$4$": "Descarta la solución con x igual a y aunque la desigualdad permite igualdad.",
+        "$1$": "Supone que ambos denominadores deben ser iguales y conserva solo esa solución."
+      },
+      "solucion": "Multiplicar por $6xy$ y completar el producto da $(x-6)(y-6)=36$. De la ecuación original se deduce $x,y>6$. Las parejas de factores positivos con el primero menor o igual son $(1,36),(2,18),(3,12),(4,9),(6,6)$. Cada una produce una solución y son $5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "¿Cuántas parejas de enteros positivos $(x,y)$ con $x>y$ satisfacen $x^2-y^2=105$?",
+      "options": [
+        "$3$",
+        "$1$",
+        "$4$",
+        "$8$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1400,
+      "distractores": {
+        "$8$": "Cuenta por separado ambas ordenaciones de cada pareja de factores positivos.",
+        "$3$": "Excluye el factor 1 por no ser primo aunque los factores no tienen que ser primos.",
+        "$1$": "Supone sin justificación que x e y son consecutivos y usa solo x menos y igual a 1."
+      },
+      "solucion": "Los factores $x-y$ y $x+y$ son positivos, de la misma paridad y su producto es $105$. Las parejas ordenadas de menor a mayor son $(1,105),(3,35),(5,21),(7,15)$. Todas son impares, por lo que $x$ es la semisuma y $y$ la semidiferencia, ambos enteros positivos. Hay $4$ soluciones.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "Tres enteros positivos $x\\le y\\le z$ cumplen $x+y+z=20$ y $x^2+y^2+z^2=138$. ¿Cuánto vale $xyz$?",
+      "options": [
+        "$138$",
+        "$288$",
+        "$294$",
+        "$280$"
+      ],
+      "correct_option": "$280$",
+      "difficulty": 1500,
+      "distractores": {
+        "$138$": "Informa la suma de cuadrados dada en vez del producto pedido.",
+        "$288$": "Usa la terna 6, 6, 8 que suma 20 pero tiene suma de cuadrados 136.",
+        "$294$": "Usa la terna equilibrada 6, 7, 7 que suma 20 pero tiene suma de cuadrados 134."
+      },
+      "solucion": "Como $x\\le20/3$, se tiene $x\\le6$. Si $x\\le4$, la desigualdad $y^2+z^2\\ge(y+z)^2/2$ da $138\\ge x^2+(20-x)^2/2\\ge144$, contradicción. Si $x=5$, quedan $y+z=15$, $y^2+z^2=113$, luego $yz=56$ y $(y,z)=(7,8)$. Si $x=6$, se obtendrían $y+z=14$, $yz=47$, cuyo discriminante $8$ no es cuadrado. La única terna es $(5,7,8)$ y su producto es $280$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "¿Cuántas parejas de enteros positivos $(x,y)$ satisfacen $2x+3y=101$ y $x<y$?",
+      "options": [
+        "$7$",
+        "$17$",
+        "$13$",
+        "$6$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1350,
+      "distractores": {
+        "$17$": "Cuenta todos los valores impares positivos de y hasta 33 sin exigir x menor que y.",
+        "$13$": "Cuenta todos los enteros de 21 a 33 e ignora que y debe ser impar.",
+        "$6$": "Excluye y igual a 33 porque no admite x igual a 1 aunque es positivo."
+      },
+      "solucion": "La paridad de $101-3y=2x$ obliga a que $y$ sea impar. La positividad de $x$ exige $y\\le33$, y $x<y$ equivale a $101<5y$, de donde $y\\ge21$. Los valores $21,23,25,27,29,31,33$ producen exactamente siete parejas admisibles.",
+      "fuente": "propia"
+    }
+  ]
+}

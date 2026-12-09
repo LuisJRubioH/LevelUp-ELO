@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-09",
+  "branch": "codex/008-constructor-delivery-2",
+  "base_commit": "55805bd",
+  "scope": "Source-content delivery for planner review; published banks and application code are unchanged.",
+  "classification": {
+    "rows": 224,
+    "unresolved_doubts": 0,
+    "corrections": [
+      "q29: derivative, definition and tangent",
+      "q86: continuity",
+      "trig104 included",
+      "reviewed doubt fields set to null as required by original checker"
+    ]
+  },
+  "encargo_03": {
+    "state": "Complete source submission; planner acceptance pending",
+    "total": 90,
+    "previously_accepted_reals": 30,
+    "new_oblique_triangles": 20,
+    "new_conics": 40,
+    "new_figures": 12,
+    "verification": [
+      "Original check_encargo_03.py --final: OK (completo): 90 preguntas",
+      "Original check_encargo_01.py: OK: 224 filas, 0 con duda",
+      "Original checker also passes on byte-identical-checker snapshots of the 50- and 70-question commits",
+      "Independent symbolic and coordinate calculations verify all 60 new keys and reject every wrong option as equivalent to the key",
+      "Independent error-recipe calculations verify all 180 new distractors against their catalogued errors",
+      "Strict KaTeX parse: 741 expressions across the 60 new questions",
+      "All 12 PNG figures visually inspected; the tall three-conic panel inspected at full size"
+    ],
+    "planner_observation": {
+      "file": "items/source/mapa_10_11/nuevos/conicas_02.json",
+      "item": 7,
+      "issue": "The task document illustrative ellipse distractor says treating denominators 36 and 16 as semiaxes gives 6. That procedure gives sqrt(36^2 - 16^2) = 4 sqrt(65). The source item uses the latter and records the document issue in duda. No task document or catalogue was edited."
+    }
+  },
+  "encargo_04": {
+    "state": "First partial source submission; full assignment remains open",
+    "grade": 10,
+    "topic": "Teoría de números",
+    "new_questions": 25,
+    "difficulty_at_least_1400": 15,
+    "subtopics": {
+      "divisibilidad y criterios": 4,
+      "residuos y congruencias": 5,
+      "primos y factorización": 4,
+      "MCD y MCM": 4,
+      "cifras y sistemas de numeración": 4,
+      "ecuaciones en enteros": 4
+    },
+    "verification": [
+      "Original check_encargo_04.py: OK (parcial: con --final se exigen las metas): 25 preguntas",
+      "All 25 answers checked twice: mathematical derivation in each solution and independent enumeration or arithmetic",
+      "Strict KaTeX parse: 401 expressions",
+      "All wrong options reviewed against their stated error and excluded from the independently verified answer"
+    ],
+    "remaining_assignment_questions": 205
+  },
+  "repository_verification": {
+    "validate_bank": "PASS: 3503 unique published items; 250 existing sparse-topic warnings",
+    "generator_checks": {
+      "epa8": "PASS",
+      "olympiad": "PASS",
+      "saber11": "PASS"
+    },
+    "black": "PASS: 443 files unchanged",
+    "flake8": "PASS: E9,F63,F7,F82",
+    "pytest": {
+      "command": "ADMIN_PASSWORD=testadmin123 PYTHONUTF8=1 python -m pytest tests/ --ignore=tests/e2e -q",
+      "passed": 2748,
+      "skipped": 685,
+      "failed": 1,
+      "failure": "tests/integration/test_spec006_lt_load_rehearsal.py::test_spec006_lt_the_local_mode_runs_on_its_own_server",
+      "details": "All 3 students submitted. The local load report failed its health p95 threshold: 6.92 s versus 1.0 s.",
+      "isolated_retest": "Failed again: health p95 7.583 s > 1.0 s; login p95 5.456 s > 5.0 s. All 3 students submitted.",
+      "limitation": "The full suite is not green. No runtime, test, threshold, or load-script changes were made in this content delivery."
+    }
+  },
+  "source_sha256": {
+    "items/source/mapa_10_11/asignacion_existentes.json": "95be3e1ce31e2ed425b01fca87abf7b2b8f249d16ed129a9cbc1aa85c47b044e",
+    "items/source/mapa_10_11/nuevos/oblicuangulos_01.json": "82174a5103a287afa59eb856699b979b89f484f4cbab2331939d3e922e15f84a",
+    "items/source/mapa_10_11/nuevos/conicas_01.json": "ad41d336b3cb0f03650d40e11505e6b1894028a17438514d7dae88f2f6f7a0ab",
+    "items/source/mapa_10_11/nuevos/conicas_02.json": "bffe1c2108f5b9b28b7ff220e6e2c90f754a2e2fd0bfb1d2b214472e549ce331",
+    "items/source/olimpiada_semillero/olimpiada_10_teoria_numeros_01.json": "bc0d7251eefb09043067fe51b1c46398b08d451b68e113857e596a60cd3b4804"
+  },
+  "original_checker_sha256": {
+    "check_encargo_01.py": "3aff91855a774a74020776110489d0df31fee9d68902e92f33db5d27de727838",
+    "check_encargo_03.py": "62817706ded88bcee1cff7cc24c21df42e4ca691061b3d7199da902008adcf73",
+    "check_encargo_04.py": "29c7ac378d4ab2990cd88615213c525fbb61691b376ad717ffea5b1e0fae1b2d",
+    "_comun.py": "abe76236597926380293ffd87d9e6359f6ddc86fe0df9c6d37cf829c3f4d8b0e",
+    "catalogo_errores_10_11.json": "bdc00ff5a3e9793811efbf3d65a003ed2236d6a2ee8403ef9eac07cd8da5038a"
+  },
+  "next_batches": [
+    "Encargo 04: grade 10 counting and probability, then the remaining topics and grade 11",
+    "Encargo 05: 44 interactive-graph source questions",
+    "Encargo 02: a subsequent batch following planner delivery-1 feedback"
+  ]
+}
