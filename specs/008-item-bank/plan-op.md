@@ -52,7 +52,9 @@ Sixth batch, the first for 11.° (planner, at the owner's request): «Teoría de
 4, 4, 4 per subtopic), thirteen at 1400 or more; `olimpiada_11`: 338 → 363. Seventh batch (planner,
 at the owner's request): «Conteo y probabilidad» 25 for 11.°, five per subtopic, thirteen at 1400
 or more; `olimpiada_11`: 363 → 388. Eighth batch (planner, at the owner's request): «Geometría» 25
-for 11.°, five per subtopic, fourteen at 1400 or more; `olimpiada_11`: 388 → 413.
+for 11.°, five per subtopic, fourteen at 1400 or more; `olimpiada_11`: 388 → 413. Ninth batch
+(planner, at the owner's request): «Álgebra y funciones» 25 for 11.°, five per subtopic, fourteen
+at 1400 or more; `olimpiada_11`: 413 → 438.
 
 ## Risks and rollout
 

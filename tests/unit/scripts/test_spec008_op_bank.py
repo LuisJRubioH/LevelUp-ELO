@@ -264,6 +264,7 @@ def test_spec008_op_the_committed_banks_hold_every_reviewed_question():
         ("11", "teoria_numeros"): (25, 3),
         ("11", "conteo_probabilidad"): (25, 3),
         ("11", "geometria"): (25, 3),
+        ("11", "algebra_funciones"): (25, 3),
     }
     for (grade, slug), (quota, least) in goals.items():
         topic, subtopics = PRACTICE_TOPICS[slug]
