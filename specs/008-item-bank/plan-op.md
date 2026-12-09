@@ -42,7 +42,9 @@ carries its named error.
 
 `olimpiada_10`: 284 → 309 («Teoría de números»: 25, every subtopic 3–5). `olimpiada_11`
 unchanged. Second batch (planner, at the owner's request): «Conteo y probabilidad» 25, five per
-subtopic, ten at 1400 or more; `olimpiada_10`: 309 → 334.
+subtopic, ten at 1400 or more; `olimpiada_10`: 309 → 334. Third batch (planner, at the owner's
+request): «Geometría» 25, five per subtopic, eleven at 1400 or more, each key checked with
+coordinates; `olimpiada_10`: 334 → 359.
 
 ## Risks and rollout
 
