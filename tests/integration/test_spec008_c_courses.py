@@ -25,7 +25,7 @@ COURSE_ROWS = {
     "algebra_basica": ("Álgebra Básica", "Colegio"),
     "aritmetica_basica": ("Aritmética Básica", "Colegio"),
     "geometria": ("Geometría", "Colegio"),
-    "trigonometria": ("Trigonometría", "Colegio"),
+    "trigonometria": ("Trigonometría y Geometría Analítica", "Colegio"),  # renamed by RG
     "evaluar_para_avanzar_8": ("Evaluar para Avanzar — Matemáticas 8.°", "Colegio"),
     "algebra_lineal": ("Álgebra Lineal", "Universidad"),
     "calculo_diferencial": ("Cálculo Diferencial", "Universidad"),

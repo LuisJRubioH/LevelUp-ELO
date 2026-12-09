@@ -717,8 +717,8 @@ Bootstrap (spec 002 D1): `_migrate_db()` → `_seed_admin()` → `_seed_demo_dat
   2, so the first start after L's deploy resyncs and fills `items.bank_difficulty`.
 - **No data repair at start** (spec 002 FR-018). `scripts/repairs/` —
   `deactivate_users_without_password.py`, `rename_duplicate_groups.py`,
-  `backfill_prob_failure.py`, `merge_fine_topic_ratings.py`, `retire_orphan_items.py` (spec 008
-  FR-034: retires the items no bank file carries) — count by default, write with `--apply`, print counts only. A
+  `backfill_prob_failure.py`, `merge_fine_topic_ratings.py`, `split_topic_ratings.py` (spec 008
+  RG), `retire_orphan_items.py` (spec 008 FR-034: retires the items no bank file carries) — count by default, write with `--apply`, print counts only. A
   migration that needs one stops with `MigrationNeedsRepair` naming it.
 - The one R8 exception: `procedure_submissions.image_data DROP NOT NULL`, issued only while the
   column is still `NOT NULL` (PostgreSQL).
@@ -778,7 +778,10 @@ in `src/domain/bank/rules.py` (spec 008 V), read by the validator and the EPA8 g
   (appends; never by hand) and commit the manifest with the item; the validator names the command
   when an id is missing. A moved item gets a **new id**; the old one stays in the bank and the
   manifest, marked `"retired": true`. A topic rename is a spec amendment, not
-  an edit. CI fails if a pull request changes or removes a manifest entry
+  an edit: the amendment records a **regroup** in `items/topic_regroups.json` (spec 008 RG — the
+  one exception, used once for the 10.° map), `update_id_manifest.py` applies it, CI's `--against`
+  accepts exactly it, and `scripts/repairs/split_topic_ratings.py` (counts; `--apply` writes)
+  copies the old topic's ratings to each new topic right after the deploy. CI fails if a pull request changes or removes a manifest entry
   (`update_id_manifest.py --against` the base's manifest). The manifest is outside `items/bank/`,
   so it does not enter the bank fingerprint.
 - **EPA8** (FR-012): `items/bank/evaluar_para_avanzar_8.json` is `scripts/build_epa8_bank.py`'s
@@ -800,7 +803,8 @@ student of grade g only (the catalogue's `semillero_grade` reads `olimpiada_<g>`
 are imported as semillero with the form's grade). **Never edit these banks by hand**: they are
 `scripts/build_olympiad_bank.py`'s output — every non-reserved item of the grade's Semillero courses
 and of its Colegio courses (`OLYMPIAD_COLEGIO` in `src/domain/bank/olympiad.py`: 6–7 Aritmética
-básica; 8 Álgebra básica + EPA8; 9 Álgebra básica; 10–11 Trigonometría + Álgebra básica), copied
+básica; 8 Álgebra básica + EPA8; 9 Álgebra básica; 10–11 Trigonometría y Geometría Analítica +
+Álgebra básica), copied
 under `OLI<g>-<source id>`, then the course's own items (its tests' unseen questions, usually
 `"reserved": true`) from `items/source/olimpiada/olimpiada_<g>.json`, ids prefixed `OLI<g>-`. After
 editing a source bank, the table or an own item: run the generator, then

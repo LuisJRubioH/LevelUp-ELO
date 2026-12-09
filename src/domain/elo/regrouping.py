@@ -40,3 +40,30 @@ def plan_topic_merge(fine_rows, regrouping, existing) -> list[dict]:
             }
         )
     return planned
+
+
+def plan_topic_split(old_rows, splitting, existing) -> list[dict]:
+    """Spec 008 RG (owner, 2026-12-09): the rows to insert when one topic is split into several.
+
+    Each student's rating on the old topic becomes the starting point of every new topic, copied
+    as it is (rating and RD) and marked approximate with the old key as provenance, so the course
+    rating does not move the day of the change. A new-topic row the student already has is never
+    touched. `old_rows`: dicts with user_id, course_id, topic, current_elo, rd. `splitting`:
+    {course_id: {old_topic: [new topics]}}. `existing`: {(user_id, course_id, topic)}.
+    """
+    planned = []
+    for row in sorted(old_rows, key=lambda r: (r["user_id"], r["course_id"], r["topic"])):
+        for topic in splitting[row["course_id"]][row["topic"]]:
+            if (row["user_id"], row["course_id"], topic) in existing:
+                continue
+            planned.append(
+                {
+                    "user_id": row["user_id"],
+                    "course_id": row["course_id"],
+                    "topic": topic,
+                    "rating": float(row["current_elo"]),
+                    "rd": min(RD_CEILING, max(RD_FLOOR, float(row["rd"]))),
+                    "source": f"spec 008 RG split: {row['topic']}",
+                }
+            )
+    return planned

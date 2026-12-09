@@ -307,9 +307,12 @@ Proporción de demanda por tema, tomada de Saber 11 (§ 1.3): unas **34 % de int
 ### Planeador (esta sesión)
 
 1. ~~Cotejar § 1–2 con los PDF del MEN~~ — hecho el 2026-12-08 (DBA literales en § 1).
-2. Spec 008, entrega nueva: reagrupar `trigonometria` en los temas de § 5 (ids nuevos, los viejos
-   retirados, como DIAN y EPA8 en la entrega T); crear el curso Colegio de 11.°; añadir a
-   `OLYMPIAD_COLEGIO["11"]` sus dos temas.
+2. Spec 008, entregas nuevas, un PR por tarea (dueño, 2026-12-09):
+   - ~~reagrupar `trigonometria` en los temas de § 5~~ — entrega RG: cambio de tema en su sitio,
+     registrado en `items/topic_regroups.json`, ratings copiados a cada tema nuevo; el curso pasa a
+     «Trigonometría y Geometría Analítica»;
+   - crear el curso Colegio de 11.°, «Precálculo y cálculo»;
+   - añadir a `OLYMPIAD_COLEGIO["11"]` sus dos temas.
 3. Catálogo de **errores nombrados por subtema** (cada opción incorrecta es un error concreto,
    Implementacion/CABOS_SUELTOS.md D4) y plantillas de ítem para lo que el libro no trae.
 4. Ítems difíciles de olimpiada y de cónicas; revisión de todo lo que produzca el constructor.

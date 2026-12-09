@@ -314,7 +314,8 @@
         "id": "OLI10-trig1",
         "content": "Un triángulo rectángulo tiene catetos de longitud $3$ y $4$. ¿Cuánto mide su hipotenusa?",
         "difficulty": 650,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "teorema de Pitágoras",
         "options": [
             "$5$",
             "$6$",
@@ -327,7 +328,8 @@
         "id": "OLI10-trig2",
         "content": "¿Cuál es el valor exacto de $\\sin(30°)$?",
         "difficulty": 700,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "razones trigonométricas",
         "options": [
             "$\\dfrac{\\sqrt{3}}{2}$",
             "$\\dfrac{1}{2}$",
@@ -340,7 +342,8 @@
         "id": "OLI10-trig3",
         "content": "En un triángulo rectángulo, la hipotenusa mide $10$ y uno de los catetos mide $6$. ¿Cuánto mide el otro cateto?",
         "difficulty": 800,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "teorema de Pitágoras",
         "options": [
             "$4$",
             "$6$",
@@ -353,7 +356,8 @@
         "id": "OLI10-trig4",
         "content": "En un triángulo rectángulo, los catetos miden $5$ y $12$. ¿Cuánto mide la hipotenusa?",
         "difficulty": 620,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "teorema de Pitágoras",
         "options": [
             "$10$",
             "$13$",
@@ -366,7 +370,8 @@
         "id": "OLI10-trig5",
         "content": "¿Cuál es el valor exacto de $\\cos(60°)$?",
         "difficulty": 640,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "razones trigonométricas",
         "options": [
             "$\\dfrac{1}{2}$",
             "$\\dfrac{\\sqrt{3}}{2}$",
@@ -379,7 +384,8 @@
         "id": "OLI10-trig6",
         "content": "Calcula $\\tan(45°)$.",
         "difficulty": 620,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "razones trigonométricas",
         "options": [
             "$0$",
             "$\\dfrac{1}{2}$",
@@ -392,7 +398,8 @@
         "id": "OLI10-trig7",
         "content": "Si $\\sin(\\theta) = \\dfrac{3}{5}$ y $\\theta$ es un ángulo agudo, ¿cuánto vale $\\cos(\\theta)$?",
         "difficulty": 750,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "razones trigonométricas",
         "options": [
             "$\\dfrac{4}{5}$",
             "$\\dfrac{2}{5}$",
@@ -405,7 +412,8 @@
         "id": "OLI10-trig8",
         "content": "Un árbol proyecta una sombra de $10$ m cuando el ángulo de elevación del sol es de $30°$. ¿Cuál es la altura aproximada del árbol?",
         "difficulty": 820,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "ángulos de elevación y depresión",
         "options": [
             "$5.77$ m",
             "$8.66$ m",
@@ -418,7 +426,8 @@
         "id": "OLI10-trig9",
         "content": "Expresa $120°$ en radianes.",
         "difficulty": 700,
-        "topic": "Trigonometría",
+        "topic": "Ángulos y su medida",
+        "subtopic": "grados y radianes",
         "options": [
             "$\\dfrac{\\pi}{3}$",
             "$\\dfrac{2\\pi}{3}$",
@@ -431,7 +440,8 @@
         "id": "OLI10-trig10",
         "content": "¿Cuál es el valor de $\\sin(90°)$?",
         "difficulty": 600,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$0$",
             "$\\dfrac{1}{2}$",
@@ -444,7 +454,8 @@
         "id": "OLI10-trig11",
         "content": "Simplifica: $\\sin^2(x) + \\cos^2(x)$",
         "difficulty": 650,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "identidades fundamentales",
         "options": [
             "$0$",
             "$1$",
@@ -457,7 +468,8 @@
         "id": "OLI10-trig12",
         "content": "Si $\\cos(\\theta) = \\dfrac{1}{2}$, ¿cuál es un posible valor de $\\theta$ en grados?",
         "difficulty": 680,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "razones trigonométricas",
         "options": [
             "$30°$",
             "$45°$",
@@ -470,7 +482,8 @@
         "id": "OLI10-trig13",
         "content": "En un triángulo rectángulo, la hipotenusa mide $2$ y un cateto mide $\\sqrt{3}$. ¿Cuánto mide el otro cateto?",
         "difficulty": 720,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "teorema de Pitágoras",
         "options": [
             "$1$",
             "$\\sqrt{2}$",
@@ -483,7 +496,8 @@
         "id": "OLI10-trig14",
         "content": "Calcula $\\sec(60°)$.",
         "difficulty": 740,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "razones trigonométricas",
         "options": [
             "$\\dfrac{1}{2}$",
             "$2$",
@@ -496,7 +510,8 @@
         "id": "OLI10-trig15",
         "content": "¿Cuál es el valor de $\\sin(150°)$?",
         "difficulty": 780,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$\\dfrac{1}{2}$",
             "$-\\dfrac{1}{2}$",
@@ -509,7 +524,8 @@
         "id": "OLI10-trig16",
         "content": "Convierte $\\dfrac{\\pi}{4}$ radianes a grados.",
         "difficulty": 660,
-        "topic": "Trigonometría",
+        "topic": "Ángulos y su medida",
+        "subtopic": "grados y radianes",
         "options": [
             "$30°$",
             "$45°$",
@@ -522,7 +538,8 @@
         "id": "OLI10-trig17",
         "content": "Si $\\tan(\\theta) = 1$, ¿cuánto vale $\\theta$ en grados (para el ángulo agudo)?",
         "difficulty": 640,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "razones trigonométricas",
         "options": [
             "$30°$",
             "$45°$",
@@ -535,7 +552,8 @@
         "id": "OLI10-trig18",
         "content": "Un poste de $6$ m de altura produce una sombra de $6$ m. ¿Cuál es el ángulo de elevación del sol?",
         "difficulty": 760,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "ángulos de elevación y depresión",
         "options": [
             "$30°$",
             "$45°$",
@@ -548,7 +566,8 @@
         "id": "OLI10-trig19",
         "content": "Calcula $\\csc(30°)$.",
         "difficulty": 740,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "razones trigonométricas",
         "options": [
             "$2$",
             "$\\dfrac{2\\sqrt{3}}{3}$",
@@ -561,7 +580,8 @@
         "id": "OLI10-trig20",
         "content": "¿Cuál es el signo de $\\cos(120°)$?",
         "difficulty": 700,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "Positivo",
             "Negativo",
@@ -574,7 +594,8 @@
         "id": "OLI10-trig21",
         "content": "Resuelve para $x$: $\\sin(x) = \\dfrac{\\sqrt{3}}{2}$ para $0° \\leq x \\leq 90°$.",
         "difficulty": 720,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "razones trigonométricas",
         "options": [
             "$30°$",
             "$45°$",
@@ -587,7 +608,8 @@
         "id": "OLI10-trig22",
         "content": "Una escalera de $5$ m está apoyada en una pared formando un ángulo de $60°$ con el suelo. ¿A qué altura llega la escalera?",
         "difficulty": 800,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "resolución de triángulos rectángulos",
         "options": [
             "$2.5$ m",
             "$4.33$ m",
@@ -600,7 +622,8 @@
         "id": "OLI10-trig23",
         "content": "Expresa $\\dfrac{3\\pi}{2}$ radianes en grados.",
         "difficulty": 680,
-        "topic": "Trigonometría",
+        "topic": "Ángulos y su medida",
+        "subtopic": "grados y radianes",
         "options": [
             "$90°$",
             "$180°$",
@@ -613,7 +636,8 @@
         "id": "OLI10-trig24",
         "content": "¿Cuál es el valor de $\\cos(180°)$?",
         "difficulty": 620,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$0$",
             "$1$",
@@ -626,7 +650,8 @@
         "id": "OLI10-trig25",
         "content": "Simplifica: $\\tan(x) \\cdot \\cos(x)$",
         "difficulty": 740,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "identidades fundamentales",
         "options": [
             "$\\sin(x)$",
             "$\\cos(x)$",
@@ -639,7 +664,8 @@
         "id": "OLI10-trig26",
         "content": "Si $\\sin(\\theta) = \\dfrac{12}{13}$ y $\\theta$ es agudo, halla $\\tan(\\theta)$.",
         "difficulty": 780,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "razones trigonométricas",
         "options": [
             "$\\dfrac{5}{12}$",
             "$\\dfrac{12}{5}$",
@@ -652,7 +678,8 @@
         "id": "OLI10-trig27",
         "content": "Calcula la longitud del arco de un círculo de radio $4$ cm con ángulo central de $60°$.",
         "difficulty": 820,
-        "topic": "Trigonometría",
+        "topic": "Ángulos y su medida",
+        "subtopic": "arco y sector",
         "options": [
             "$\\dfrac{4\\pi}{3}$ cm",
             "$\\dfrac{2\\pi}{3}$ cm",
@@ -665,7 +692,8 @@
         "id": "OLI10-trig28",
         "content": "¿Cuál es el valor de $\\sin(270°)$?",
         "difficulty": 660,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$0$",
             "$1$",
@@ -678,7 +706,8 @@
         "id": "OLI10-trig29",
         "content": "En un triángulo rectángulo, un ángulo agudo mide $30°$ y la hipotenusa mide $10$. ¿Cuánto mide el cateto opuesto?",
         "difficulty": 720,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "resolución de triángulos rectángulos",
         "options": [
             "$5$",
             "$5\\sqrt{3}$",
@@ -691,7 +720,8 @@
         "id": "OLI10-trig30",
         "content": "Expresa $\\sin(\\pi - x)$ en términos de $\\sin(x)$ o $\\cos(x)$.",
         "difficulty": 840,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "reducción al primer cuadrante",
         "options": [
             "$\\sin(x)$",
             "$-\\sin(x)$",
@@ -704,7 +734,8 @@
         "id": "OLI10-trig31",
         "content": "Calcula $\\cot(45°)$.",
         "difficulty": 660,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "razones trigonométricas",
         "options": [
             "$0$",
             "$1$",
@@ -717,7 +748,8 @@
         "id": "OLI10-trig32",
         "content": "Si $\\cos(\\theta) = -\\dfrac{1}{2}$ y $\\theta$ está en el segundo cuadrante, ¿cuánto vale $\\sin(\\theta)$?",
         "difficulty": 860,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$\\dfrac{\\sqrt{3}}{2}$",
             "$-\\dfrac{\\sqrt{3}}{2}$",
@@ -730,7 +762,8 @@
         "id": "OLI10-trig33",
         "content": "Un observador ve la cima de una montaña con un ángulo de elevación de $45°$ desde un punto a $500$ m de la base. ¿Cuál es la altura de la montaña?",
         "difficulty": 760,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "ángulos de elevación y depresión",
         "options": [
             "$250$ m",
             "$500$ m",
@@ -743,7 +776,8 @@
         "id": "OLI10-trig34",
         "content": "Convierte $\\dfrac{5\\pi}{6}$ radianes a grados.",
         "difficulty": 680,
-        "topic": "Trigonometría",
+        "topic": "Ángulos y su medida",
+        "subtopic": "grados y radianes",
         "options": [
             "$120°$",
             "$135°$",
@@ -756,7 +790,8 @@
         "id": "OLI10-trig35",
         "content": "¿Cuál es el período de la función $y = \\sin(2x)$?",
         "difficulty": 820,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "gráficas y transformaciones",
         "options": [
             "$\\pi$",
             "$2\\pi$",
@@ -769,7 +804,8 @@
         "id": "OLI10-trig36",
         "content": "Simplifica: $\\dfrac{\\sin(x)}{\\cos(x)}$",
         "difficulty": 600,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "identidades fundamentales",
         "options": [
             "$\\tan(x)$",
             "$\\cot(x)$",
@@ -782,7 +818,8 @@
         "id": "OLI10-trig37",
         "content": "Halla el valor de $\\cos(240°)$.",
         "difficulty": 780,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$\\dfrac{1}{2}$",
             "$-\\dfrac{1}{2}$",
@@ -795,7 +832,8 @@
         "id": "OLI10-trig38",
         "content": "Si $\\tan(\\theta) = \\dfrac{3}{4}$ y $\\theta$ es agudo, halla $\\sin(\\theta)$.",
         "difficulty": 800,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "razones trigonométricas",
         "options": [
             "$\\dfrac{3}{5}$",
             "$\\dfrac{4}{5}$",
@@ -808,7 +846,8 @@
         "id": "OLI10-trig39",
         "content": "Una torre de $20$ m de altura proyecta una sombra de $20\\sqrt{3}$ m. ¿Cuál es el ángulo de elevación del sol?",
         "difficulty": 820,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "ángulos de elevación y depresión",
         "options": [
             "$30°$",
             "$45°$",
@@ -821,7 +860,8 @@
         "id": "OLI10-trig40",
         "content": "Expresa $\\cos(\\pi + x)$ en términos de $\\sin(x)$ o $\\cos(x)$.",
         "difficulty": 840,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "reducción al primer cuadrante",
         "options": [
             "$\\cos(x)$",
             "$-\\cos(x)$",
@@ -834,7 +874,8 @@
         "id": "OLI10-trig41",
         "content": "Calcula $\\sin(\\dfrac{\\pi}{3})$.",
         "difficulty": 640,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "razones trigonométricas",
         "options": [
             "$\\dfrac{1}{2}$",
             "$\\dfrac{\\sqrt{3}}{2}$",
@@ -847,7 +888,8 @@
         "id": "OLI10-trig42",
         "content": "¿Cuál es la amplitud de la función $y = 3\\cos(x)$?",
         "difficulty": 700,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "gráficas y transformaciones",
         "options": [
             "$1$",
             "$3$",
@@ -860,7 +902,8 @@
         "id": "OLI10-trig43",
         "content": "Resuelve para $x$ en $[0, 2\\pi]$: $\\cos(x) = \\dfrac{\\sqrt{2}}{2}$.",
         "difficulty": 800,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "ecuaciones trigonométricas",
         "options": [
             "$\\dfrac{\\pi}{4}$ y $\\dfrac{7\\pi}{4}$",
             "$\\dfrac{\\pi}{4}$ y $\\dfrac{3\\pi}{4}$",
@@ -873,7 +916,8 @@
         "id": "OLI10-trig44",
         "content": "Un triángulo tiene lados $a=7$, $b=8$ y $c=9$. Calcula el coseno del ángulo opuesto al lado $a$ usando la ley del coseno.",
         "difficulty": 950,
-        "topic": "Trigonometría",
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "ley del coseno",
         "options": [
             "$\\dfrac{2}{3}$",
             "$\\dfrac{1}{3}$",
@@ -886,7 +930,8 @@
         "id": "OLI10-trig45",
         "content": "Convierte $210°$ a radianes.",
         "difficulty": 700,
-        "topic": "Trigonometría",
+        "topic": "Ángulos y su medida",
+        "subtopic": "grados y radianes",
         "options": [
             "$\\dfrac{5\\pi}{6}$",
             "$\\dfrac{7\\pi}{6}$",
@@ -899,7 +944,8 @@
         "id": "OLI10-trig46",
         "content": "¿Cuál es el valor de $\\tan(120°)$?",
         "difficulty": 760,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$\\sqrt{3}$",
             "$-\\sqrt{3}$",
@@ -912,7 +958,8 @@
         "id": "OLI10-trig47",
         "content": "Simplifica: $\\sin(\\dfrac{\\pi}{2} - x)$",
         "difficulty": 740,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "reducción al primer cuadrante",
         "options": [
             "$\\sin(x)$",
             "$\\cos(x)$",
@@ -925,7 +972,8 @@
         "id": "OLI10-trig48",
         "content": "Un barco navega $15$ km hacia el este y luego $8$ km hacia el norte. ¿A qué distancia está del punto de partida?",
         "difficulty": 700,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "teorema de Pitágoras",
         "options": [
             "$17$ km",
             "$23$ km",
@@ -938,7 +986,8 @@
         "id": "OLI10-trig49",
         "content": "Halla $\\csc(\\dfrac{\\pi}{6})$.",
         "difficulty": 720,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "razones trigonométricas",
         "options": [
             "$2$",
             "$\\dfrac{2\\sqrt{3}}{3}$",
@@ -951,7 +1000,8 @@
         "id": "OLI10-trig50",
         "content": "Si $\\sin(\\theta) = \\dfrac{4}{5}$ y $\\theta$ está en el segundo cuadrante, halla $\\cos(\\theta)$.",
         "difficulty": 820,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$\\dfrac{3}{5}$",
             "$-\\dfrac{3}{5}$",
@@ -964,7 +1014,8 @@
         "id": "OLI10-trig51",
         "content": "Calcula la longitud de la hipotenusa de un triángulo rectángulo con catetos $1$ y $\\sqrt{3}$.",
         "difficulty": 680,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "teorema de Pitágoras",
         "options": [
             "$2$",
             "$\\sqrt{2}$",
@@ -977,7 +1028,8 @@
         "id": "OLI10-trig52",
         "content": "Expresa $\\tan(\\pi - x)$ en términos de $\\tan(x)$.",
         "difficulty": 800,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "reducción al primer cuadrante",
         "options": [
             "$\\tan(x)$",
             "$-\\tan(x)$",
@@ -990,7 +1042,8 @@
         "id": "OLI10-trig53",
         "content": "¿Cuál es el valor de $\\cos(\\dfrac{5\\pi}{4})$?",
         "difficulty": 780,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$\\dfrac{\\sqrt{2}}{2}$",
             "$-\\dfrac{\\sqrt{2}}{2}$",
@@ -1003,7 +1056,8 @@
         "id": "OLI10-trig54",
         "content": "Un avión despega con un ángulo de $15°$ y recorre $2000$ m en línea recta. ¿A qué altura se encuentra?",
         "difficulty": 840,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "resolución de triángulos rectángulos",
         "options": [
             "$517.6$ m",
             "$1931.8$ m",
@@ -1016,7 +1070,8 @@
         "id": "OLI10-trig55",
         "content": "Convierte $\\dfrac{11\\pi}{6}$ radianes a grados.",
         "difficulty": 680,
-        "topic": "Trigonometría",
+        "topic": "Ángulos y su medida",
+        "subtopic": "grados y radianes",
         "options": [
             "$300°$",
             "$315°$",
@@ -1029,7 +1084,8 @@
         "id": "OLI10-trig56",
         "content": "Simplifica: $1 - \\sin^2(x)$",
         "difficulty": 660,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "identidades fundamentales",
         "options": [
             "$\\cos^2(x)$",
             "$\\sin^2(x)$",
@@ -1042,7 +1098,8 @@
         "id": "OLI10-trig57",
         "content": "Halla $\\sec(\\dfrac{\\pi}{4})$.",
         "difficulty": 720,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "razones trigonométricas",
         "options": [
             "$\\sqrt{2}$",
             "$\\dfrac{\\sqrt{2}}{2}$",
@@ -1055,7 +1112,8 @@
         "id": "OLI10-trig58",
         "content": "Si $\\cos(\\theta) = -\\dfrac{\\sqrt{3}}{2}$ y $\\theta$ está en el tercer cuadrante, halla $\\sin(\\theta)$.",
         "difficulty": 860,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$\\dfrac{1}{2}$",
             "$-\\dfrac{1}{2}$",
@@ -1068,7 +1126,8 @@
         "id": "OLI10-trig59",
         "content": "Una persona camina $4$ km hacia el norte y luego $3$ km hacia el oeste. ¿Cuál es su distancia al punto de partida?",
         "difficulty": 700,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "teorema de Pitágoras",
         "options": [
             "$5$ km",
             "$7$ km",
@@ -1081,7 +1140,8 @@
         "id": "OLI10-trig60",
         "content": "Calcula $\\sin(\\dfrac{7\\pi}{6})$.",
         "difficulty": 760,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$\\dfrac{1}{2}$",
             "$-\\dfrac{1}{2}$",
@@ -1094,7 +1154,8 @@
         "id": "OLI10-trig61",
         "content": "Resuelve para $x$ en $[0, 2\\pi]$: $\\sin(x) = -\\dfrac{\\sqrt{3}}{2}$.",
         "difficulty": 820,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "ecuaciones trigonométricas",
         "options": [
             "$\\dfrac{4\\pi}{3}$ y $\\dfrac{5\\pi}{3}$",
             "$\\dfrac{2\\pi}{3}$ y $\\dfrac{4\\pi}{3}$",
@@ -1107,7 +1168,8 @@
         "id": "OLI10-trig62",
         "content": "Un triángulo tiene ángulos $A=40°$, $B=60°$ y lado $a=10$. Usa la ley de senos para hallar el lado $b$.",
         "difficulty": 950,
-        "topic": "Trigonometría",
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "ley del seno",
         "options": [
             "$13.47$",
             "$15.32$",
@@ -1120,7 +1182,8 @@
         "id": "OLI10-trig63",
         "content": "Expresa $\\cos(\\dfrac{3\\pi}{2} + x)$ en términos de $\\sin(x)$ o $\\cos(x)$.",
         "difficulty": 880,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "reducción al primer cuadrante",
         "options": [
             "$\\sin(x)$",
             "$-\\sin(x)$",
@@ -1133,7 +1196,8 @@
         "id": "OLI10-trig64",
         "content": "¿Cuál es el rango de la función $y = \\cos(x)$?",
         "difficulty": 700,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "gráficas y transformaciones",
         "options": [
             "$[-1, 1]$",
             "$(-1, 1)$",
@@ -1146,7 +1210,8 @@
         "id": "OLI10-trig65",
         "content": "Halla $\\cot(\\dfrac{\\pi}{3})$.",
         "difficulty": 720,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "razones trigonométricas",
         "options": [
             "$\\dfrac{1}{\\sqrt{3}}$",
             "$\\sqrt{3}$",
@@ -1159,7 +1224,8 @@
         "id": "OLI10-trig66",
         "content": "Si $\\tan(\\theta) = -1$ y $\\theta$ está en el cuarto cuadrante, halla $\\sin(\\theta)$.",
         "difficulty": 840,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$-\\dfrac{\\sqrt{2}}{2}$",
             "$\\dfrac{\\sqrt{2}}{2}$",
@@ -1172,7 +1238,8 @@
         "id": "OLI10-trig67",
         "content": "Un cable de $10$ m está sujeto a una torre y forma un ángulo de $30°$ con el suelo. ¿A qué altura está sujeto?",
         "difficulty": 740,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "resolución de triángulos rectángulos",
         "options": [
             "$5$ m",
             "$8.66$ m",
@@ -1185,7 +1252,8 @@
         "id": "OLI10-trig68",
         "content": "Convierte $300°$ a radianes.",
         "difficulty": 680,
-        "topic": "Trigonometría",
+        "topic": "Ángulos y su medida",
+        "subtopic": "grados y radianes",
         "options": [
             "$\\dfrac{5\\pi}{3}$",
             "$\\dfrac{4\\pi}{3}$",
@@ -1198,7 +1266,8 @@
         "id": "OLI10-trig69",
         "content": "Simplifica: $\\cos^2(x) - \\sin^2(x)$",
         "difficulty": 780,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "ángulo doble y medio",
         "options": [
             "$\\cos(2x)$",
             "$\\sin(2x)$",
@@ -1211,7 +1280,8 @@
         "id": "OLI10-trig70",
         "content": "Calcula $\\sin(315°)$.",
         "difficulty": 760,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$\\dfrac{\\sqrt{2}}{2}$",
             "$-\\dfrac{\\sqrt{2}}{2}$",
@@ -1224,7 +1294,8 @@
         "id": "OLI10-trig71",
         "content": "Un triángulo tiene lados $a=5$, $b=6$ y $c=7$. Usa la ley del coseno para hallar el ángulo $C$ (opuesto a $c$).",
         "difficulty": 1000,
-        "topic": "Trigonometría",
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "ley del coseno",
         "options": [
             "$78.46°$",
             "$60°$",
@@ -1237,7 +1308,8 @@
         "id": "OLI10-trig72",
         "content": "Expresa $\\sin(\\pi + x)$ en términos de $\\sin(x)$.",
         "difficulty": 800,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "reducción al primer cuadrante",
         "options": [
             "$\\sin(x)$",
             "$-\\sin(x)$",
@@ -1250,7 +1322,8 @@
         "id": "OLI10-trig73",
         "content": "Halla el valor de $\\tan(\\dfrac{5\\pi}{4})$.",
         "difficulty": 780,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$1$",
             "$-1$",
@@ -1263,7 +1336,8 @@
         "id": "OLI10-trig74",
         "content": "Si $\\sec(\\theta) = 2$, halla $\\cos(\\theta)$.",
         "difficulty": 700,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "identidades fundamentales",
         "options": [
             "$\\dfrac{1}{2}$",
             "$2$",
@@ -1276,7 +1350,8 @@
         "id": "OLI10-trig75",
         "content": "Una escalera de $6$ m está apoyada en una pared a $5$ m de altura. ¿Qué ángulo forma con el suelo?",
         "difficulty": 800,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "resolución de triángulos rectángulos",
         "options": [
             "$33.56°$",
             "$45°$",
@@ -1289,7 +1364,8 @@
         "id": "OLI10-trig76",
         "content": "Convierte $\\dfrac{7\\pi}{4}$ radianes a grados.",
         "difficulty": 680,
-        "topic": "Trigonometría",
+        "topic": "Ángulos y su medida",
+        "subtopic": "grados y radianes",
         "options": [
             "$315°$",
             "$300°$",
@@ -1302,7 +1378,8 @@
         "id": "OLI10-trig77",
         "content": "Simplifica: $\\dfrac{1}{\\cos(x)}$",
         "difficulty": 600,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "identidades fundamentales",
         "options": [
             "$\\sec(x)$",
             "$\\csc(x)$",
@@ -1315,7 +1392,8 @@
         "id": "OLI10-trig78",
         "content": "Calcula $\\cos(\\dfrac{4\\pi}{3})$.",
         "difficulty": 760,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$-\\dfrac{1}{2}$",
             "$\\dfrac{1}{2}$",
@@ -1328,7 +1406,8 @@
         "id": "OLI10-trig79",
         "content": "Resuelve para $x$ en $[0, 2\\pi]$: $\\tan(x) = \\sqrt{3}$.",
         "difficulty": 800,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "ecuaciones trigonométricas",
         "options": [
             "$\\dfrac{\\pi}{3}$ y $\\dfrac{4\\pi}{3}$",
             "$\\dfrac{\\pi}{6}$ y $\\dfrac{7\\pi}{6}$",
@@ -1341,7 +1420,8 @@
         "id": "OLI10-trig80",
         "content": "Un árbol de $8$ m proyecta una sombra de $6$ m. ¿Cuál es el ángulo de elevación del sol?",
         "difficulty": 780,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "ángulos de elevación y depresión",
         "options": [
             "$53.13°$",
             "$36.87°$",
@@ -1354,7 +1434,8 @@
         "id": "OLI10-trig81",
         "content": "Expresa $\\sin(2x)$ en términos de $\\sin(x)$ y $\\cos(x)$.",
         "difficulty": 820,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "ángulo doble y medio",
         "options": [
             "$2\\sin(x)\\cos(x)$",
             "$\\sin^2(x) - \\cos^2(x)$",
@@ -1367,7 +1448,8 @@
         "id": "OLI10-trig82",
         "content": "Halla $\\csc(\\dfrac{2\\pi}{3})$.",
         "difficulty": 760,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$\\dfrac{2\\sqrt{3}}{3}$",
             "$\\sqrt{3}$",
@@ -1380,7 +1462,8 @@
         "id": "OLI10-trig83",
         "content": "Si $\\sin(\\theta) = -\\dfrac{1}{2}$ y $\\theta$ está en el cuarto cuadrante, halla $\\tan(\\theta)$.",
         "difficulty": 840,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$-\\dfrac{1}{\\sqrt{3}}$",
             "$\\dfrac{1}{\\sqrt{3}}$",
@@ -1393,7 +1476,8 @@
         "id": "OLI10-trig84",
         "content": "Un barco ve un faro con un ángulo de elevación de $10°$ desde una distancia de $500$ m. ¿Cuál es la altura del faro?",
         "difficulty": 820,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "ángulos de elevación y depresión",
         "options": [
             "$88.16$ m",
             "$492.4$ m",
@@ -1406,7 +1490,8 @@
         "id": "OLI10-trig85",
         "content": "Convierte $\\dfrac{5\\pi}{12}$ radianes a grados.",
         "difficulty": 720,
-        "topic": "Trigonometría",
+        "topic": "Ángulos y su medida",
+        "subtopic": "grados y radianes",
         "options": [
             "$75°$",
             "$60°$",
@@ -1419,7 +1504,8 @@
         "id": "OLI10-trig86",
         "content": "Simplifica: $\\sin(x) \\cot(x)$",
         "difficulty": 740,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "identidades fundamentales",
         "options": [
             "$\\cos(x)$",
             "$\\sin(x)$",
@@ -1432,7 +1518,8 @@
         "id": "OLI10-trig87",
         "content": "Calcula $\\tan(330°)$.",
         "difficulty": 760,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$-\\dfrac{1}{\\sqrt{3}}$",
             "$\\dfrac{1}{\\sqrt{3}}$",
@@ -1445,7 +1532,8 @@
         "id": "OLI10-trig88",
         "content": "Un triángulo tiene lados $a=8$, $b=10$ y el ángulo $C=50°$. Usa la ley del coseno para hallar el lado $c$.",
         "difficulty": 950,
-        "topic": "Trigonometría",
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "ley del coseno",
         "options": [
             "$7.82$",
             "$9.12$",
@@ -1458,7 +1546,8 @@
         "id": "OLI10-trig89",
         "content": "Expresa $\\cos(\\dfrac{\\pi}{2} + x)$ en términos de $\\sin(x)$ o $\\cos(x)$.",
         "difficulty": 800,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "reducción al primer cuadrante",
         "options": [
             "$-\\sin(x)$",
             "$\\sin(x)$",
@@ -1471,7 +1560,8 @@
         "id": "OLI10-trig90",
         "content": "Halla $\\sec(\\dfrac{3\\pi}{4})$.",
         "difficulty": 760,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$-\\sqrt{2}$",
             "$\\sqrt{2}$",
@@ -1484,7 +1574,8 @@
         "id": "OLI10-trig91",
         "content": "Resuelve para $x$ en $[0, 2\\pi]$: $\\cos(2x) = \\dfrac{1}{2}$.",
         "difficulty": 880,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "ecuaciones trigonométricas",
         "options": [
             "$\\dfrac{\\pi}{6}, \\dfrac{5\\pi}{6}, \\dfrac{7\\pi}{6}, \\dfrac{11\\pi}{6}$",
             "$\\dfrac{\\pi}{3}, \\dfrac{2\\pi}{3}, \\dfrac{4\\pi}{3}, \\dfrac{5\\pi}{3}$",
@@ -1497,7 +1588,8 @@
         "id": "OLI10-trig92",
         "content": "Un observador en un barco ve la cima de un acantilado con un ángulo de $20°$. Si se acerca $100$ m, el ángulo es de $35°$. ¿Cuál es la altura del acantilado?",
         "difficulty": 1200,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "ángulos de elevación y depresión",
         "options": [
             "$102.2$ m",
             "$150.5$ m",
@@ -1511,7 +1603,8 @@
         "id": "OLI10-trig93",
         "content": "Convierte $\\dfrac{13\\pi}{6}$ radianes a grados (ángulo mayor a 360°).",
         "difficulty": 700,
-        "topic": "Trigonometría",
+        "topic": "Ángulos y su medida",
+        "subtopic": "grados y radianes",
         "options": [
             "$390°$",
             "$360°$",
@@ -1524,7 +1617,8 @@
         "id": "OLI10-trig94",
         "content": "Simplifica: $\\sin^2(x) \\sec(x) \\csc(x)$",
         "difficulty": 860,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "identidades fundamentales",
         "options": [
             "$\\tan(x)$",
             "$\\cot(x)$",
@@ -1537,7 +1631,8 @@
         "id": "OLI10-trig95",
         "content": "Calcula $\\cos(\\dfrac{11\\pi}{6})$.",
         "difficulty": 760,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$\\dfrac{\\sqrt{3}}{2}$",
             "$-\\dfrac{\\sqrt{3}}{2}$",
@@ -1550,7 +1645,8 @@
         "id": "OLI10-trig96",
         "content": "Halla $\\cot(\\dfrac{2\\pi}{3})$.",
         "difficulty": 780,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$-\\dfrac{1}{\\sqrt{3}}$",
             "$\\dfrac{1}{\\sqrt{3}}$",
@@ -1563,7 +1659,8 @@
         "id": "OLI10-trig97",
         "content": "Si $\\csc(\\theta) = 2$, halla $\\sin(\\theta)$.",
         "difficulty": 680,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "identidades fundamentales",
         "options": [
             "$\\dfrac{1}{2}$",
             "$2$",
@@ -1576,7 +1673,8 @@
         "id": "OLI10-trig98",
         "content": "Una antena de $12$ m está sujeta por un cable que forma un ángulo de $40°$ con la horizontal. ¿Cuál es la longitud del cable?",
         "difficulty": 800,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "resolución de triángulos rectángulos",
         "options": [
             "$15.67$ m",
             "$18.67$ m",
@@ -1589,7 +1687,8 @@
         "id": "OLI10-trig99",
         "content": "Expresa $\\sin(3x)$ en términos de $\\sin(x)$ (identidad del ángulo triple).",
         "difficulty": 1200,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "suma y diferencia de ángulos",
         "options": [
             "$3\\sin(x) - 4\\sin^3(x)$",
             "$4\\sin^3(x) - 3\\sin(x)$",
@@ -1602,7 +1701,8 @@
         "id": "OLI10-trig100",
         "content": "Resuelve el triángulo con $a=7$, $b=8$, $c=9$ (halla el ángulo $A$, opuesto a $a$).",
         "difficulty": 1000,
-        "topic": "Trigonometría",
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "ley del coseno",
         "options": [
             "$48.19°$",
             "$58.41°$",
@@ -1615,7 +1715,8 @@
         "id": "OLI10-trig101",
         "content": "Convierte $\\dfrac{17\\pi}{12}$ radianes a grados.",
         "difficulty": 740,
-        "topic": "Trigonometría",
+        "topic": "Ángulos y su medida",
+        "subtopic": "grados y radianes",
         "options": [
             "$255°$",
             "$240°$",
@@ -1628,7 +1729,8 @@
         "id": "OLI10-trig102",
         "content": "Simplifica: $\\dfrac{\\sin(x)}{1 - \\cos^2(x)}$",
         "difficulty": 820,
-        "topic": "Trigonometría",
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "identidades fundamentales",
         "options": [
             "$\\csc(x)$",
             "$\\sec(x)$",
@@ -1641,7 +1743,8 @@
         "id": "OLI10-trig103",
         "content": "Calcula $\\tan(\\dfrac{11\\pi}{6})$.",
         "difficulty": 780,
-        "topic": "Trigonometría",
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
         "options": [
             "$-\\dfrac{1}{\\sqrt{3}}$",
             "$\\dfrac{1}{\\sqrt{3}}$",
@@ -1654,7 +1757,8 @@
         "id": "OLI10-trig104",
         "content": "Desde un barco, un observador ve la cima de un acantilado vertical con un ángulo de elevación de $20°$. Avanza $100$ m en línea recta hacia la base del acantilado y ahora la ve con un ángulo de $35°$. ¿Cuál es, aproximadamente, la altura del acantilado?",
         "difficulty": 1200,
-        "topic": "Trigonometría",
+        "topic": "Triángulo rectángulo",
+        "subtopic": "ángulos de elevación y depresión",
         "options": [
             "$75.8$ m",
             "$108.2$ m",

@@ -1,5 +1,9 @@
 # Decisiones para reagrupar el banco de 10.° y 11.° y crear Saber 11
 
+> **Decidido (dueño, 2026-12-09):** las cuatro recomendaciones, con dos ajustes: el curso de 11.° se
+> llama **«Precálculo y cálculo»**, y la ejecución va en **un PR por tarea**. Reagrupación: spec 008
+> entrega RG.
+
 Planeador, 2026-12-08. Para el dueño. Es el paso 2 del plan del planeador en
 `MALLAS_10_11_BRECHAS_Y_MAPA.md` § 6: una entrega nueva de la spec 008 (banco de preguntas). Cada
 decisión trae las opciones, lo que implica cada una y la recomendación. Lo medido en el repositorio
