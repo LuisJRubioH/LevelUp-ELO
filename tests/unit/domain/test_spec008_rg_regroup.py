@@ -113,11 +113,16 @@ def test_spec008_rg_the_ci_check_accepts_only_the_recorded_regroup(tmp_path):
 
 
 def test_spec008_rg_the_bank_the_record_and_the_manifest_agree():
-    """Every item of the course and every olympiad copy of one left «Trigonometría» for its
-    recorded topic, and the manifest says so; no other entry is in the record."""
+    """Every item the course held before TG and every olympiad copy of one left «Trigonometría»
+    for its recorded topic, and the manifest says so; no other entry is in the record. The new
+    questions of TG (`TG10-…`, spec 008 FR-077) were born on the map's topics."""
     record = _load(rules.REGROUPS_PATH)["trigonometria-2026-12"]["items"]
     manifest = _load(rules.MANIFEST_PATH)
-    trig = {i["id"]: i for i in _load("items/bank/trigonometria.json")}
+    trig = {
+        i["id"]: i
+        for i in _load("items/bank/trigonometria.json")
+        if not i["id"].startswith("TG10-")
+    }
     copies = {}
     for grade in ("10", "11"):
         for item in _load(f"items/bank/semillero/olimpiada_{grade}.json"):

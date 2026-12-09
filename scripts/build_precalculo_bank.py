@@ -27,6 +27,7 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
+from src.domain.bank.nuevos_10_11 import PRECALCULO_COURSE  # noqa: E402
 from src.domain.bank.precalculo import COURSE_ID, SOURCE_COURSE, compose  # noqa: E402
 
 MAP_SOURCE = ROOT / "items" / "source" / "mapa_10_11"
@@ -77,15 +78,21 @@ def build(
     return json.dumps(items, ensure_ascii=False, indent=4) + "\n", problems, waiting
 
 
-def write_images(items: list[dict], new: Path | None = None, root: Path | None = None) -> int:
-    """Each new question's image as WebP, quality 90, at most 1600 px a side (AGENTS D6)."""
+def write_images(
+    items: list[dict],
+    new: Path | None = None,
+    root: Path | None = None,
+    assets: str = PRECALCULO_COURSE.assets,
+) -> int:
+    """Each new question's image under `assets` as WebP, quality 90, at most 1600 px a side
+    (AGENTS D6)."""
     from PIL import Image  # local: --check needs no Pillow
 
     new, root = new or NEW, root or ROOT
     written = 0
     for item in items:
         target = item.get("image_url")
-        if not target or item.get("retired") or not target.startswith("items/assets/precalculo/"):
+        if not target or item.get("retired") or not target.startswith(assets + "/"):
             continue
         origin = next(p for p in (new / "img").glob(f"{Path(target).stem}.*"))
         out = root / target
