@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Dos circunferencias son concéntricas. Una cuerda de la mayor mide $12$ y es tangente a la menor. ¿Cuál es el área del anillo entre ambas circunferencias?",
+      "options": [
+        "$36 \\pi$",
+        "$144 \\pi$",
+        "$12 \\pi$",
+        "$18 \\pi$"
+      ],
+      "correct_option": "$36 \\pi$",
+      "difficulty": 1400,
+      "distractores": {
+        "$144 \\pi$": "Usa la cuerda completa en lugar de su mitad en el triángulo rectángulo.",
+        "$12 \\pi$": "Usa la longitud de la cuerda como diferencia de cuadrados de los radios.",
+        "$18 \\pi$": "Divide entre dos el área del anillo como si se tratara de un semicírculo."
+      },
+      "solucion": "Sean R y r los radios. La perpendicular desde el centro biseca la cuerda y mide r, por la tangencia. El triángulo rectángulo formado cumple $R^2=r^2+6^2$. El área del anillo es $\\pi(R^2-r^2)=36\\pi$; no hace falta determinar cada radio.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Un rectángulo tiene su lado inferior sobre el eje $x$, sus dos vértices superiores en la parábola $y=12-x^2$ y lados verticales paralelos al eje $y$. ¿Cuál es su área máxima?",
+      "options": [
+        "$64$",
+        "$32$",
+        "$48 \\sqrt{3}$",
+        "$16$"
+      ],
+      "correct_option": "$32$",
+      "difficulty": 1550,
+      "distractores": {
+        "$48 \\sqrt{3}$": "Maximiza por separado ancho y altura aunque los vértices deben seguir sobre la parábola.",
+        "$16$": "Usa solo la mitad del ancho del rectángulo.",
+        "$64$": "Duplica también la altura al pasar del primer cuadrante al rectángulo completo."
+      },
+      "solucion": "Los vértices superiores son simétricos, $(x,12-x^2)$ y $(-x,12-x^2)$, con $0\\le x\\le\\sqrt{12}$. El área es $24x-2x^3$. La identidad $32-(24x-2x^3)=2(x-2)^2(x+4)\\ge0$ prueba que el máximo es 32, alcanzado con $x=2$ y altura 8.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Las diagonales de un cuadrilátero convexo son perpendiculares y miden $10$ y $14$. ¿Cuál es el área del cuadrilátero que une los puntos medios de sus cuatro lados?",
+      "options": [
+        "$\\frac{35}{2}$",
+        "$140$",
+        "$35$",
+        "$70$"
+      ],
+      "correct_option": "$35$",
+      "difficulty": 1300,
+      "distractores": {
+        "$70$": "Entrega el área del cuadrilátero original en lugar del de puntos medios.",
+        "$\\frac{35}{2}$": "Reduce el área por un cuarto como si todas las longitudes se hubieran dividido entre dos.",
+        "$140$": "Multiplica las diagonales completas y no aplica las dos reducciones de área necesarias."
+      },
+      "solucion": "Por el teorema del segmento medio, los lados del cuadrilátero de puntos medios son paralelos a las diagonales originales y miden sus mitades, 5 y 7. Como las diagonales son perpendiculares, ese cuadrilátero es un rectángulo. Su área es $5\\cdot7=35$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Un hexágono regular $ABCDEF$, nombrado en orden, tiene lado $4$. Para un punto interior cualquiera $P$, ¿cuánto vale la suma de las áreas de los triángulos $PAB$, $PCD$ y $PEF$?",
+      "options": [
+        "$24 \\sqrt{3}$",
+        "$6 \\sqrt{3}$",
+        "$12$",
+        "$12 \\sqrt{3}$"
+      ],
+      "correct_option": "$12 \\sqrt{3}$",
+      "difficulty": 1550,
+      "distractores": {
+        "$24 \\sqrt{3}$": "Suma los seis triángulos desde P y no solo los tres de bases alternas.",
+        "$6 \\sqrt{3}$": "Toma un cuarto del área del hexágono en lugar de la mitad.",
+        "$12$": "Toma la apotema igual al semilado y pierde el factor raíz de 3."
+      },
+      "solucion": "Las rectas que contienen los lados alternos AB, CD y EF forman un triángulo equilátero que contiene al hexágono. Si O es el centro, su distancia a cada una es la apotema $2\\sqrt3$. La suma de distancias desde cualquier punto interior de un equilátero a sus lados es constante; al evaluarla en O vale $6\\sqrt3$. Como las tres bases miden 4, la suma de áreas pedida es $(4/2)(6\\sqrt3)=12\\sqrt3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Un triángulo $ABC$ tiene área $84$. Se toman $D$ en $BC$, $E$ en $CA$ y $F$ en $AB$ con $BD:DC=CE:EA=AF:FB=1:2$. Las rectas $AD$, $BE$ y $CF$ forman un pequeño triángulo entre sus tres intersecciones. ¿Cuál es el área de ese triángulo?",
+      "options": [
+        "$12$",
+        "$28$",
+        "$21$",
+        "$\\frac{12}{7}$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 1700,
+      "distractores": {
+        "$28$": "Usa la razón de división de los lados como si fuera directamente una razón de áreas del triángulo central.",
+        "$21$": "Trata las tres cevianas como segmentos de puntos medios y obtiene un cuarto del área.",
+        "$\\frac{12}{7}$": "Eleva al cuadrado la razón un séptimo aunque esa ya es una razón de áreas."
+      },
+      "solucion": "Una transformación afín conserva razones de áreas y las razones sobre los lados. Usamos $A=(0,0)$, $B=(3,0)$, $C=(0,3)$: entonces $D=(2,1)$, $E=(0,2)$ y $F=(1,0)$. Las intersecciones de las tres cevianas son $(12/7,6/7)$, $(3/7,12/7)$ y $(6/7,3/7)$. La fórmula del determinante da área $9/14$, frente a $9/2$ del triángulo ABC: la razón es $1/7$. El área original buscada es $84/7=12$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "En el triángulo $ABC$, los puntos $D,E,F$ pertenecen respectivamente a $BC,CA,AB$, y las rectas $AD,BE,CF$ son concurrentes. Si $BD/DC=2/3$ y $CE/EA=4/5$, ¿cuánto vale $AF/FB$?",
+      "options": [
+        "$\\frac{5}{4}$",
+        "$\\frac{15}{8}$",
+        "$\\frac{8}{15}$",
+        "$\\frac{3}{2}$"
+      ],
+      "correct_option": "$\\frac{15}{8}$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\frac{8}{15}$": "Multiplica las dos razones conocidas pero no toma el recíproco que exige la concurrencia.",
+        "$\\frac{3}{2}$": "Usa solo el recíproco de la razón en BC y omite la razón en CA.",
+        "$\\frac{5}{4}$": "Usa solo el recíproco de la razón en CA y omite la razón en BC."
+      },
+      "solucion": "Por el teorema de Ceva, $(BD/DC)(CE/EA)(AF/FB)=1$. Sustituir las dos razones da $(2/3)(4/5)(AF/FB)=1$. Así $AF/FB=15/8$. La concurrencia enlaza las tres divisiones; no basta con comparar solo dos lados.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "El triángulo $ABC$ tiene área $90$. Los puntos $D$ en $AB$ y $E$ en $AC$ cumplen $AD:DB=2:1$ y $AE:EC=1:2$. Si $P=CD\\cap BE$, ¿cuál es el área de $BPC$?",
+      "options": [
+        "$\\frac{360}{7}$",
+        "$30$",
+        "$\\frac{180}{7}$",
+        "$\\frac{90}{7}$"
+      ],
+      "correct_option": "$\\frac{180}{7}$",
+      "difficulty": 1600,
+      "distractores": {
+        "$\\frac{90}{7}$": "Usa el peso correspondiente a C en lugar del correspondiente al vértice opuesto A.",
+        "$\\frac{360}{7}$": "Usa el peso correspondiente a B y obtiene el área opuesta a B.",
+        "$30$": "Supone que P es el baricentro y reparte el área total en tres partes iguales."
+      },
+      "solucion": "Escribimos P en coordenadas baricéntricas proporcionales a los pesos de A, B, C. La razón $AD:DB=2:1$ exige peso de B doble del de A; la razón $AE:EC=1:2$ exige peso de C igual a la mitad del de A. Los pesos son $2,4,1$, y el área opuesta a A es la fracción $2/(2+4+1)=2/7$. Por tanto $[BPC]=(2/7)90=180/7$. Estas coordenadas se deducen de las áreas que comparten altura sobre cada ceviana.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "En un triángulo $OCD$ de área $75$, $A$ pertenece a $OC$ y $B$ a $OD$, con $OA/OC=2/3$ y $OB/OD=3/5$. ¿Cuál es el área del cuadrilátero $ACDB$?",
+      "options": [
+        "$30$",
+        "$\\frac{125}{3}$",
+        "$48$",
+        "$45$"
+      ],
+      "correct_option": "$45$",
+      "difficulty": 1500,
+      "distractores": {
+        "$30$": "Entrega el área de OAB en lugar del cuadrilátero restante.",
+        "$\\frac{125}{3}$": "Eleva al cuadrado solo la primera razón, como si AB fuera paralela a CD.",
+        "$48$": "Eleva al cuadrado solo la segunda razón y supone la misma razón en el otro lado."
+      },
+      "solucion": "Los triángulos OAB y OCD tienen el mismo ángulo en O. La fórmula del área como medio producto de dos lados por el seno del ángulo incluido da $[OAB]/[OCD]=(OA/OC)(OB/OD)=(2/3)(3/5)=2/5$. Así $[OAB]=30$ y el cuadrilátero ocupa $75-30=45$. No hay que suponer paralelismo.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Una altura sobre la hipotenusa divide un triángulo rectángulo en dos triángulos rectángulos menores. Los radios de las circunferencias inscritas en esos dos triángulos son $2$ y $3$. ¿Cuál es el radio inscrito del triángulo original?",
+      "options": [
+        "$\\sqrt{13}$",
+        "$5$",
+        "$13$",
+        "$\\sqrt{5}$"
+      ],
+      "correct_option": "$\\sqrt{13}$",
+      "difficulty": 1500,
+      "distractores": {
+        "$5$": "Suma los radios aunque la descomposición conserva áreas y no longitudes.",
+        "$13$": "Obtiene el cuadrado del radio pero no extrae su raíz.",
+        "$\\sqrt{5}$": "Resta los cuadrados de los radios en vez de sumarlos."
+      },
+      "solucion": "Los tres triángulos son semejantes. Si a,b son los catetos originales y c su hipotenusa, las razones de semejanza de los menores respecto del original son $a/c$ y $b/c$. Si r es el radio original, los radios menores cumplen $r_1^2+r_2^2=r^2(a^2+b^2)/c^2=r^2$. Así $r=\\sqrt{2^2+3^2}=\\sqrt{13}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "En un triángulo $ABC$, $AB=10$, $AC=14$ y $BC=12$. La bisectriz exterior del ángulo A corta la recta BC en D, fuera del segmento BC. ¿Cuánto mide $BD$?",
+      "options": [
+        "$42$",
+        "$30$",
+        "$5$",
+        "$7$"
+      ],
+      "correct_option": "$30$",
+      "difficulty": 1450,
+      "distractores": {
+        "$5$": "Usa la bisectriz interior y divide el lado 12 en partes 5 y 7.",
+        "$7$": "Entrega la parte mayor de la división interior aunque D está fuera del segmento.",
+        "$42$": "Calcula CD, que supera en 12 a BD, y no la distancia pedida."
+      },
+      "solucion": "La bisectriz exterior cumple $BD/CD=AB/AC=5/7$. Como $AB<AC$, D queda del lado de B y $CD=BD+12$. Si $BD=t$, entonces $t/(t+12)=5/7$, de donde $7t=5t+60$ y $t=30$. El valor $CD=42$ confirma la razón.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Un triángulo $ABC$ inscrito en una circunferencia tiene ángulos $A=40^\\circ$ y $B=C=70^\\circ$. Las tangentes a la circunferencia en B y C se cortan en T. ¿Cuánto mide $\\angle BTC$, en grados?",
+      "options": [
+        "$40$",
+        "$140$",
+        "$100$",
+        "$80$"
+      ],
+      "correct_option": "$100$",
+      "difficulty": 1250,
+      "distractores": {
+        "$80$": "Entrega la medida del arco menor BC en lugar del ángulo entre tangentes.",
+        "$40$": "Copia el ángulo inscrito BAC sin relacionarlo con las tangentes.",
+        "$140$": "Duplica el ángulo B en lugar de usar el arco BC."
+      },
+      "solucion": "El arco menor BC interceptado por A mide $2\\cdot40^\\circ=80^\\circ$. Los radios a B y C son perpendiculares a las tangentes, así que el ángulo entre las dos tangentes es suplementario del ángulo central de ese arco. Por tanto $\\angle BTC=180^\\circ-80^\\circ=100^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Un cuadrilátero convexo cíclico $ABCD$ tiene ángulos interiores $A=80^\\circ$ y $B=110^\\circ$. Las bisectrices interiores de esos dos ángulos se cortan en P. ¿Cuánto mide $\\angle APB$, en grados?",
+      "options": [
+        "$95$",
+        "$40$",
+        "$70$",
+        "$85$"
+      ],
+      "correct_option": "$85$",
+      "difficulty": 1250,
+      "distractores": {
+        "$95$": "Suma las dos mitades en A y B pero no las resta de 180.",
+        "$40$": "Entrega la mitad del ángulo A y no el ángulo en P.",
+        "$70$": "Entrega el ángulo opuesto a B en el cuadrilátero en lugar del solicitado."
+      },
+      "solucion": "En el triángulo APB, el ángulo en A mide $40^\\circ$ y el de B mide $55^\\circ$, porque se usaron las bisectrices interiores. El ángulo restante mide $180^\\circ-40^\\circ-55^\\circ=85^\\circ$. La condición cíclica hace compatibles los otros dos ángulos, $100^\\circ$ y $70^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Desde un punto exterior T salen dos secantes con orden T,A,B y T,C,D. El ángulo entre ellas en T mide $30^\\circ$. El arco BD que queda entre los extremos lejanos de las secantes y no contiene A ni C mide $140^\\circ$. ¿Cuánto mide el ángulo inscrito ABC, en grados?",
+      "options": [
+        "$40$",
+        "$80$",
+        "$55$",
+        "$70$"
+      ],
+      "correct_option": "$40$",
+      "difficulty": 1450,
+      "distractores": {
+        "$80$": "Entrega el arco AC en lugar de la mitad interceptada por el ángulo inscrito.",
+        "$55$": "Resta el ángulo exterior una sola vez de 140 y luego divide entre dos.",
+        "$70$": "Usa el arco BD, que no es el interceptado por ABC."
+      },
+      "solucion": "El ángulo exterior de dos secantes es la mitad de la diferencia de los arcos lejano y cercano. Si el arco AC cercano mide u, entonces $30=(140-u)/2$, de donde $u=80^\\circ$. Como B no pertenece al arco cercano AC, el ángulo ABC intercepta ese arco y mide $u/2=40^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Un triángulo acutángulo $ABC$ tiene $\\angle A=50^\\circ$ y ortocentro H. El punto D es la reflexión de H respecto de la recta BC. ¿Cuánto mide $\\angle BDC$, en grados?",
+      "options": [
+        "$80$",
+        "$130$",
+        "$50$",
+        "$100$"
+      ],
+      "correct_option": "$130$",
+      "difficulty": 1500,
+      "distractores": {
+        "$50$": "Da el ángulo BAC sin notar que el punto reflejado está en el arco opuesto.",
+        "$100$": "Duplica el ángulo A y lo trata como ángulo inscrito.",
+        "$80$": "Resta dos veces el ángulo A de 180."
+      },
+      "solucion": "Las alturas satisfacen $BH\\perp AC$ y $CH\\perp AB$. En un triángulo acutángulo el ángulo interior BHC es $180^\\circ-A=130^\\circ$. La reflexión respecto de BC deja B y C fijos y lleva H a D, por lo que conserva ese ángulo: $\\angle BDC=130^\\circ$. Además A y D quedan en lados opuestos de BC y sus ángulos suman 180, así que D pertenece a la circunferencia circunscrita.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "El triángulo $ABC$ inscrito en una circunferencia tiene $A=35^\\circ$, $B=65^\\circ$ y $C=80^\\circ$. La bisectriz exterior de B vuelve a cortar la circunferencia en D. ¿Cuánto mide el ángulo BAD, en grados?",
+      "options": [
+        "$45$",
+        "$\\frac{115}{2}$",
+        "$\\frac{45}{2}$",
+        "$\\frac{65}{2}$"
+      ],
+      "correct_option": "$\\frac{45}{2}$",
+      "difficulty": 1550,
+      "distractores": {
+        "$\\frac{65}{2}$": "Divide entre dos el ángulo B interior y lo presenta como BAD.",
+        "$45$": "Obtiene el arco BD pero no lo divide entre dos.",
+        "$\\frac{115}{2}$": "Entrega la mitad del ángulo exterior en B en lugar del ángulo en A."
+      },
+      "solucion": "El arco AB que no contiene C mide $2C=160^\\circ$, y el arco BC que no contiene A mide $2A=70^\\circ$. La bisectriz exterior de B corta en D el punto medio del arco AC que contiene B; ese arco mide $160+70=230^\\circ$. Así el arco AD dentro de AB mide $115^\\circ$, y el arco DB mide $160-115=45^\\circ$. El ángulo BAD es su mitad: $22{,}5^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Un triángulo rectángulo tiene hipotenusa 10. Para uno de sus ángulos agudos $\\theta$ se cumple $\\tan\\theta+\\cot\\theta=5$. ¿Cuál es su área?",
+      "options": [
+        "$25$",
+        "$20$",
+        "$5$",
+        "$10$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 1400,
+      "distractores": {
+        "$25$": "Supone que los ángulos son de 45 grados y maximiza el área sin respetar la suma de tangentes.",
+        "$20$": "Multiplica los catetos pero no divide entre dos.",
+        "$5$": "Entrega la suma de tangente y cotangente en lugar del área."
+      },
+      "solucion": "Para un ángulo agudo, $\\tan\\theta+\\cot\\theta=(\\sin^2\\theta+\\cos^2\\theta)/(\\sin\\theta\\cos\\theta)=1/(\\sin\\theta\\cos\\theta)$. Por tanto $\\sin\\theta\\cos\\theta=1/5$. Los catetos son $10\\sin\\theta$ y $10\\cos\\theta$, de modo que el área es $50(1/5)=10$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Entre los triángulos $ABC$ con $BC=12$ y $\\angle A=30^\\circ$, ¿cuál es la mayor área posible?",
+      "options": [
+        "$36 \\sqrt{3} + 72$",
+        "$72 - 36 \\sqrt{3}$",
+        "$36 \\sqrt{3}$",
+        "$72 \\sqrt{3} + 144$"
+      ],
+      "correct_option": "$36 \\sqrt{3} + 72$",
+      "difficulty": 1550,
+      "distractores": {
+        "$72 - 36 \\sqrt{3}$": "Elige la altura del segmento circular opuesto, que corresponde al ángulo de 150 grados.",
+        "$36 \\sqrt{3}$": "Conserva solo la distancia del centro a BC y olvida sumar el radio a la altura máxima.",
+        "$72 \\sqrt{3} + 144$": "Usa base por altura sin dividir entre dos."
+      },
+      "solucion": "El radio circunscrito queda fijado por $BC=2R\\sin A$, así que $R=12$. La distancia del centro a la cuerda BC es $\\sqrt{12^2-6^2}=6\\sqrt3$. El vértice A recorre el arco mayor BC y su altura máxima sobre BC es $12+6\\sqrt3$, alcanzada sobre la mediatriz. El área máxima es $(12/2)(12+6\\sqrt3)=72+36\\sqrt3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Los ángulos de un triángulo satisfacen $\\cos A\\cos B\\cos C=1/8$. ¿Cuánto vale $\\cos^2A+\\cos^2B+\\cos^2C$?",
+      "options": [
+        "$\\frac{1}{8}$",
+        "$\\frac{3}{4}$",
+        "$1$",
+        "$\\frac{5}{4}$"
+      ],
+      "correct_option": "$\\frac{3}{4}$",
+      "difficulty": 1450,
+      "distractores": {
+        "$1$": "Aplica la identidad de seno y coseno de un solo ángulo a tres ángulos diferentes.",
+        "$\\frac{5}{4}$": "Suma dos veces el producto en lugar de restarlo de 1.",
+        "$\\frac{1}{8}$": "Confunde el producto dado con la suma de cuadrados pedida."
+      },
+      "solucion": "Para $A+B+C=\\pi$ se cumple $\\cos^2A+\\cos^2B+\\cos^2C+2\\cos A\\cos B\\cos C=1$. Se obtiene al usar $\\cos C=\\sin A\\sin B-\\cos A\\cos B$, elevar al cuadrado y reagrupar. La suma pedida es $1-2(1/8)=3/4$. Los datos son realizables con un triángulo equilátero.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "¿Cuál es el mayor valor de $\\sin x+\\sin(3x)$ para $0\\le x\\le\\pi/2$?",
+      "options": [
+        "$\\frac{4 \\sqrt{3}}{9}$",
+        "$\\sqrt{2}$",
+        "$\\frac{8 \\sqrt{3}}{9}$",
+        "$2$"
+      ],
+      "correct_option": "$\\frac{8 \\sqrt{3}}{9}$",
+      "difficulty": 1600,
+      "distractores": {
+        "$2$": "Maximiza cada seno por separado sin que ambos puedan ser 1 para el mismo x.",
+        "$\\frac{4 \\sqrt{3}}{9}$": "Usa la identidad con coeficiente 2 en lugar de 4.",
+        "$\\sqrt{2}$": "Evalúa en pi sobre 4 y supone que ese valor conocido es el máximo."
+      },
+      "solucion": "La identidad de ángulo triple da $\\sin x+\\sin3x=4t-4t^3$, donde $t=\\sin x\\in[0,1]$. Su derivada respecto de t es $4-12t^2$, positiva antes de $1/\\sqrt3$ y negativa después. En los extremos vale 0; en ese punto vale $4/\\sqrt3-4/(3\\sqrt3)=8\\sqrt3/9$, que es el máximo.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Tres vectores unitarios del plano tienen direcciones $0$, $\\theta$ y $2\\theta$ respecto de un mismo eje. Si su suma es el vector cero y $0<\\theta<180^\\circ$, ¿cuánto mide $\\theta$, en grados?",
+      "options": [
+        "$60$",
+        "$90$",
+        "$180$",
+        "$120$"
+      ],
+      "correct_option": "$120$",
+      "difficulty": 1450,
+      "distractores": {
+        "$60$": "Usa el ángulo interior de un triángulo equilátero en vez de las direcciones de vectores desde un mismo origen.",
+        "$90$": "Supone que dos direcciones perpendiculares bastan para cancelar tres vectores unitarios.",
+        "$180$": "Cancela dos vectores opuestos y olvida que el tercero sigue siendo no nulo."
+      },
+      "solucion": "Al expresar las componentes y agrupar, la suma es $(1+\\cos\\theta+\\cos2\\theta,\\sin\\theta+\\sin2\\theta)=(1+2\\cos\\theta)(\\cos\\theta,\\sin\\theta)$. El segundo factor es unitario, así que debe ser $1+2\\cos\\theta=0$. En el intervalo dado, $\\cos\\theta=-1/2$ corresponde solo a $120^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "¿Cuántas rectas reales son tangentes tanto a la parábola $y=x^2$ como a la circunferencia $x^2+y^2=1$?",
+      "options": [
+        "$2$",
+        "$4$",
+        "$1$",
+        "$0$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1650,
+      "distractores": {
+        "$4$": "Acepta también el valor negativo de la variable pendiente al cuadrado y le atribuye pendientes reales.",
+        "$1$": "Identifica las dos pendientes opuestas aunque producen rectas diferentes.",
+        "$0$": "Supone que la intersección de las dos curvas impide que tengan tangentes comunes."
+      },
+      "solucion": "Una tangente a la parábola tiene forma $y=mx-m^2/4$. Para ser tangente al círculo, su distancia al origen debe ser 1: $(m^2/4)^2=1+m^2$. Con $u=m^2\\ge0$ queda $u^2-16u-16=0$, cuyas raíces son $8\\pm4\\sqrt5$. Solo la mayor es no negativa y produce dos pendientes reales opuestas, por lo que hay dos rectas. La parábola no tiene tangentes verticales.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "Los focos de la elipse $x^2/25+y^2/9=1$ son $F_1=(-4,0)$ y $F_2=(4,0)$. Un punto P de la elipse cumple $PF_1=2PF_2$. ¿Cuál es su coordenada $x$?",
+      "options": [
+        "$\\frac{25}{6}$",
+        "$\\frac{25}{12}$",
+        "$- \\frac{25}{12}$",
+        "$\\frac{10}{3}$"
+      ],
+      "correct_option": "$\\frac{25}{12}$",
+      "difficulty": 1650,
+      "distractores": {
+        "$- \\frac{25}{12}$": "Intercambia los focos y hace que P quede más lejos del foco positivo.",
+        "$\\frac{10}{3}$": "Entrega la menor distancia focal en lugar de la coordenada x.",
+        "$\\frac{25}{6}$": "Usa diferencia de cuadrados igual a ocho x en lugar de dieciséis x."
+      },
+      "solucion": "Las distancias suman $2a=10$, así que $PF_2=10/3$ y $PF_1=20/3$. Por coordenadas, $PF_1^2-PF_2^2=(x+4)^2-(x-4)^2=16x$. La diferencia de cuadrados es $400/9-100/9=100/3$, y por tanto $x=25/12$. La ecuación de la elipse da $y^2=119/16>0$, así que los puntos pedidos existen.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "P es un punto de la rama del primer cuadrante de $x^2/9-y^2/16=1$. Por P se trazan las paralelas a las dos asíntotas. Junto con las propias asíntotas, forman un paralelogramo con vértices O, M, P y N, donde O es el origen. ¿Cuál es su área?",
+      "options": [
+        "$3$",
+        "$12$",
+        "$6$",
+        "$24$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1700,
+      "distractores": {
+        "$24$": "Usa solo el determinante de los vectores directores de las asíntotas y omite sus factores de escala.",
+        "$3$": "Calcula el área de uno de los dos triángulos del paralelogramo.",
+        "$12$": "Usa el producto de los semiejes sin el factor un medio impuesto por la ecuación."
+      },
+      "solucion": "Escribimos $P=u(3,4)+v(3,-4)$, con u,v positivos. Entonces $x^2/9-y^2/16=(u+v)^2-(u-v)^2=4uv=1$. Los lados desde O son $u(3,4)$ y $v(3,-4)$, cuyo determinante absoluto es $24uv=24/4=6$. El área es constante sobre la rama.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "En la parábola $y=x^2/4$, P es un punto distinto del vértice y F es su foco. La tangente en P corta la directriz en T. ¿Cuánto mide $\\angle PFT$, en grados?",
+      "options": [
+        "$45$",
+        "$60$",
+        "$0$",
+        "$90$"
+      ],
+      "correct_option": "$90$",
+      "difficulty": 1600,
+      "distractores": {
+        "$45$": "Confunde la propiedad de bisectriz de la tangente con un ángulo fijo de 45 grados.",
+        "$60$": "Supone sin datos que el triángulo focal es equilátero.",
+        "$0$": "Supone que foco, tangencia e intersección con la directriz están alineados."
+      },
+      "solucion": "El foco es $F=(0,1)$ y la directriz $y=-1$. Escribimos $P=(2t,t^2)$ con $t\\ne0$. Su tangente es $y=tx-t^2$, que corta la directriz en $T=((t^2-1)/t,-1)$. Los vectores $FP=(2t,t^2-1)$ y $FT=((t^2-1)/t,-2)$ tienen producto escalar $2(t^2-1)-2(t^2-1)=0$. Por tanto forman $90^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "Para cada real $t$ se define la circunferencia $(x-t)^2+y^2=t^2+4$. ¿Cuántos puntos reales pertenecen a todas las circunferencias de esta familia?",
+      "options": [
+        "$2$",
+        "$1$",
+        "$0$",
+        "$4$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1400,
+      "distractores": {
+        "$1$": "Supone que la recta de centros permite un solo punto común.",
+        "$0$": "Concluye que centros distintos impiden puntos comunes a toda la familia.",
+        "$4$": "Da dos signos independientes a x e y aunque x debe ser cero."
+      },
+      "solucion": "Al expandir se obtiene $x^2+y^2-2tx=4$. Si un punto pertenece a toda la familia, debe servir para $t=0$ y $t=1$; restar ambas ecuaciones obliga a $x=0$. Entonces $y^2=4$, de donde $y=2$ o $-2$. Ambos puntos verifican la ecuación para cualquier t, así que hay exactamente dos.",
+      "fuente": "propia"
+    }
+  ]
+}
