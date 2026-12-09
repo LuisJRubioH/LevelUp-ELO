@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "Una cadena binaria tiene longitud diez. Se llama cambio a una pareja de posiciones consecutivas con cifras distintas, sin unir la última con la primera. ¿Cuántas cadenas tienen exactamente tres cambios?",
+      "options": [
+        "$168$",
+        "$84$",
+        "$240$",
+        "$1024$"
+      ],
+      "correct_option": "$168$",
+      "difficulty": 1400,
+      "distractores": {
+        "$84$": "Fija la primera cifra en cero y omite las cadenas que empiezan en uno.",
+        "$240$": "Cuenta diez posiciones de cambio en vez de las nueve parejas consecutivas.",
+        "$1024$": "Cuenta todas las cadenas binarias sin exigir tres cambios."
+      },
+      "solucion": "Se elige la primera cifra de dos maneras. Después se eligen tres de las nueve separaciones entre posiciones: allí cambia la cifra y en las demás se conserva. Esto determina toda la cadena de forma única. El total es $2\\binom93=168$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "¿Cuántas ternas ordenadas de enteros no negativos $(x,y,z)$ satisfacen $x+y+z=12$, con $x$ par y $y\\le4$?",
+      "options": [
+        "$25$",
+        "$29$",
+        "$35$",
+        "$91$"
+      ],
+      "correct_option": "$29$",
+      "difficulty": 1450,
+      "distractores": {
+        "$35$": "Da siete opciones de x para cada y aunque algunas hacen negativo a z.",
+        "$91$": "Cuenta todas las ternas no negativas de suma 12 sin imponer las restricciones.",
+        "$25$": "Cuenta solo los cinco valores de x hasta 8 y omite los casos de frontera x igual a 10 o 12."
+      },
+      "solucion": "Para cada valor de y, z queda determinado por x. Si $y=0$ hay siete x pares de 0 a 12; si $y=1$ o 2 hay seis; si $y=3$ o 4 hay cinco. Los casos son disjuntos y suman $7+6+6+5+5=29$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "Cuatro fichas distintas se distribuyen entre tres cajas identificadas. ¿De cuántas maneras se puede hacer sin dejar ninguna caja vacía?",
+      "options": [
+        "$33$",
+        "$6$",
+        "$36$",
+        "$81$"
+      ],
+      "correct_option": "$36$",
+      "difficulty": 1400,
+      "distractores": {
+        "$81$": "Asigna libremente una caja a cada ficha sin excluir cajas vacías.",
+        "$33$": "Resta los casos con una caja vacía pero no repone los casos con dos vacías.",
+        "$6$": "Considera iguales las distribuciones que se obtienen intercambiando los nombres de las cajas."
+      },
+      "solucion": "Hay $3^4$ asignaciones. Para cada una de las tres cajas hay $2^4$ asignaciones que la dejan vacía. Al restarlas se eliminan dos veces los casos donde todo está en una sola caja, por lo que hay que sumar tres casos de vuelta. Quedan $3^4-3\\cdot2^4+3=36$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "¿Cuántos palíndromos decimales de seis cifras se forman usando solo las cifras de $1$ a $9$ y son divisibles por $3$? Se permiten cifras repetidas.",
+      "options": [
+        "$729$",
+        "$81$",
+        "$486$",
+        "$243$"
+      ],
+      "correct_option": "$243$",
+      "difficulty": 1350,
+      "distractores": {
+        "$729$": "Cuenta todos los palíndromos de seis cifras sin exigir divisibilidad por 3.",
+        "$81$": "Permite una sola cifra final libre para cada pareja inicial en lugar de las tres con el residuo adecuado.",
+        "$486$": "Cuenta dos veces cada palíndromo al leerlo desde los dos extremos."
+      },
+      "solucion": "La escritura es $abccba$, con suma de cifras $2(a+b+c)$. La divisibilidad por 3 exige $a+b+c\\equiv0\\pmod3$. Para cada una de las $9\\cdot9$ parejas a,b, entre 1 y 9 hay tres valores de c con el residuo requerido. El total es $81\\cdot3=243$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "¿Cuántas cadenas de longitud seis con letras A, B y C tienen distintas todas las letras vecinas y también tienen distinta la primera letra de la última?",
+      "options": [
+        "$66$",
+        "$96$",
+        "$32$",
+        "$22$"
+      ],
+      "correct_option": "$66$",
+      "difficulty": 1550,
+      "distractores": {
+        "$96$": "Prohíbe vecinos iguales pero no comprueba que primera y última sean distintas.",
+        "$32$": "Fija la primera letra y además omite la condición de cierre.",
+        "$22$": "Cuenta solo las cadenas válidas que empiezan con una letra específica."
+      },
+      "solucion": "Fijamos la primera letra. Sea S la cantidad de cadenas que terminan en esa misma letra y D la cantidad que termina en otra. Al agregar una letra distinta de la última, se cumple $S_{n+1}=D_n$ y $D_{n+1}=2S_n+D_n$, con $(S_1,D_1)=(1,0)$. Los pares sucesivos son $(0,2),(2,2),(2,6),(6,10),(10,22)$. Hay 22 cadenas válidas por cada primera letra, así que son $3\\cdot22=66$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "¿Cuántas cadenas distintas se obtienen al reordenar todas las letras de MATEMATICA sin que haya dos A consecutivas? Las letras iguales son indistinguibles.",
+      "options": [
+        "$1260$",
+        "$70560$",
+        "$151200$",
+        "$141120$"
+      ],
+      "correct_option": "$70560$",
+      "difficulty": 1450,
+      "distractores": {
+        "$151200$": "Cuenta todas las permutaciones del multiconjunto y no restringe la vecindad de las A.",
+        "$141120$": "Trata las dos M como distintas y duplica cada cadena válida.",
+        "$1260$": "Ordena solo las letras que no son A y olvida elegir huecos para las tres A."
+      },
+      "solucion": "Las siete letras que no son A son M,M,T,T,E,I,C, y se ordenan de $7!/(2!2!)=1260$ formas. Alrededor de ellas hay ocho huecos. Para evitar A consecutivas se eligen tres huecos diferentes de $\\binom83=56$ maneras. El total es $1260\\cdot56=70560$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "Ocho personas distintas ocupan los vértices de un octágono regular. Las distribuciones que solo difieren por rotación o reflexión se consideran iguales. ¿Cuántas dejan a Ana y Beto en vértices opuestos?",
+      "options": [
+        "$2520$",
+        "$180$",
+        "$360$",
+        "$720$"
+      ],
+      "correct_option": "$360$",
+      "difficulty": 1450,
+      "distractores": {
+        "$720$": "Elimina rotaciones pero no identifica las reflexiones.",
+        "$2520$": "Cuenta todas las distribuciones salvo rotaciones y reflexiones sin exigir posiciones opuestas.",
+        "$180$": "Divide dos veces por las reflexiones y elimina distribuciones adicionales."
+      },
+      "solucion": "Fijar la posición de Ana elimina las rotaciones y obliga a que Beto ocupe el vértice opuesto. Los otros seis se ordenan de $6!=720$ maneras. Cada reflexión que mantiene esas posiciones empareja dos órdenes distintos, pues las otras seis personas son diferentes. Al identificar las reflexiones queda $720/2=360$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "¿Cuántas selecciones de tres vértices de un octágono regular no contienen dos vértices vecinos?",
+      "options": [
+        "$20$",
+        "$56$",
+        "$10$",
+        "$16$"
+      ],
+      "correct_option": "$16$",
+      "difficulty": 1450,
+      "distractores": {
+        "$20$": "Trata los ocho vértices como una fila y olvida que los extremos de esa fila son vecinos.",
+        "$56$": "Elige tres vértices cualesquiera sin excluir las vecindades.",
+        "$10$": "Cuenta solo las selecciones que omiten un vértice fijo y descarta las que lo incluyen."
+      },
+      "solucion": "Nombramos un vértice V. Si no se elige, quedan siete posiciones en fila y las ternas sin vecinas son $\\binom53=10$. Si se elige V, no se eligen sus dos vecinos; de las cinco posiciones restantes en fila se escogen dos no vecinas, de $\\binom42=6$ maneras. Los casos suman $10+6=16$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "Ocho estudiantes distintos se dividen en dos grupos de cuatro, sin nombres ni orden entre los grupos. ¿De cuántas maneras pueden quedar Ana y Beto en el mismo grupo?",
+      "options": [
+        "$15$",
+        "$30$",
+        "$35$",
+        "$20$"
+      ],
+      "correct_option": "$15$",
+      "difficulty": 1250,
+      "distractores": {
+        "$30$": "Distingue cuál grupo es el primero aunque los grupos no tienen orden.",
+        "$35$": "Cuenta todas las particiones en dos grupos e ignora la condición de Ana y Beto.",
+        "$20$": "Cuenta las divisiones donde Ana y Beto quedan en grupos diferentes."
+      },
+      "solucion": "El grupo que contiene a Ana y Beto se completa eligiendo dos de los otros seis estudiantes, de $\\binom62=15$ maneras. El otro grupo queda determinado. No se divide entre dos porque el grupo con Ana y Beto ya se distingue de modo natural dentro de cada partición.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "Cinco tarjetas numeradas del $1$ al $5$ se colocan en cinco casillas numeradas. ¿Cuántas permutaciones no dejan ninguna tarjeta en su propia casilla y además no dejan la tarjeta 1 en la casilla 2?",
+      "options": [
+        "$22$",
+        "$33$",
+        "$44$",
+        "$11$"
+      ],
+      "correct_option": "$33$",
+      "difficulty": 1600,
+      "distractores": {
+        "$44$": "Cuenta todas las descolocaciones de cinco tarjetas sin prohibir la casilla 2 a la tarjeta 1.",
+        "$11$": "Cuenta justamente las descolocaciones prohibidas donde la tarjeta 1 va a la casilla 2.",
+        "$22$": "Divide las 44 descolocaciones por dos suponiendo que ocupar o no la casilla 2 es equiprobable."
+      },
+      "solucion": "Por inclusión y exclusión, las descolocaciones de cinco tarjetas son $5!-5\\cdot4!+10\\cdot3!-10\\cdot2!+5-1=44$. Si la tarjeta 1 está en la casilla 2, se ordenan las otras cuatro con prohibiciones solo para las tarjetas 3,4,5: hay $4!-3\\cdot3!+3\\cdot2!-1=11$. Se retiran esos casos: $44-11=33$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "Tres dados ordinarios muestran caras del $1$ al $6$. ¿Cuántos resultados ordenados de los tres dados tienen suma al menos $15$?",
+      "options": [
+        "$56$",
+        "$216$",
+        "$20$",
+        "$10$"
+      ],
+      "correct_option": "$20$",
+      "difficulty": 1400,
+      "distractores": {
+        "$10$": "Cuenta solo los resultados de suma exactamente 15 y no los de 16, 17 y 18.",
+        "$56$": "Permite déficit total hasta 5 en vez de hasta 3 al comparar con la suma máxima 18.",
+        "$216$": "Cuenta todos los resultados ordenados de los tres dados."
+      },
+      "solucion": "Si las caras son a,b,c, escribimos los déficits $u=6-a$, $v=6-b$, $w=6-c$. La condición es $u+v+w\\le3$. Cada déficit queda automáticamente entre 0 y 5. Al añadir un cuarto término no negativo que complete 3, las posibilidades son $\\binom63=20$. También las sumas 15,16,17,18 tienen 10,6,3,1 casos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "De $\\{1,2,\\ldots,12\\}$ se elige un subconjunto de siete elementos. ¿Cuántas elecciones contienen completa al menos una de las parejas $\\{1,2\\}$, $\\{3,4\\}$ o $\\{5,6\\}$?",
+      "options": [
+        "$756$",
+        "$588$",
+        "$198$",
+        "$594$"
+      ],
+      "correct_option": "$594$",
+      "difficulty": 1600,
+      "distractores": {
+        "$756$": "Suma los casos para cada pareja completa sin corregir las intersecciones.",
+        "$588$": "Resta las intersecciones de dos parejas pero no repone la intersección de las tres.",
+        "$198$": "Cuenta las elecciones que no contienen ninguna pareja completa."
+      },
+      "solucion": "Para cada pareja completa se eligen otros cinco elementos entre diez: $3\\binom{10}{5}$. Para cada dos parejas completas quedan tres por elegir entre ocho: se resta $3\\binom83$. Si las tres parejas están completas, solo falta un elemento de los otros seis y se suma $\\binom61$. El resultado es $756-168+6=594$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "¿Cuántas cadenas binarias de longitud siete contienen 111 en al menos tres posiciones consecutivas?",
+      "options": [
+        "$47$",
+        "$5$",
+        "$80$",
+        "$81$"
+      ],
+      "correct_option": "$47$",
+      "difficulty": 1450,
+      "distractores": {
+        "$5$": "Cuenta las cinco ubicaciones del bloque sin elegir las otras cifras.",
+        "$80$": "Suma las 16 cadenas por cada ubicación del bloque y cuenta varias veces las que tienen bloques superpuestos.",
+        "$81$": "Cuenta las cadenas que evitan el bloque en vez de las que lo contienen."
+      },
+      "solucion": "Sea $a_n$ la cantidad que evita 111. Una cadena válida termina en 0, en 01 o en 011; al retirar esa terminación quedan cadenas válidas más cortas. Así $a_n=a_{n-1}+a_{n-2}+a_{n-3}$ para $n\\ge3$, con $a_0=1,a_1=2,a_2=4$. Se obtiene $a_3=7,a_4=13,a_5=24,a_6=44,a_7=81$. De las $2^7=128$ cadenas, $128-81=47$ contienen el bloque.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "¿Cuántas ternas ordenadas de enteros positivos $(a,b,c)$ tienen suma $15$ y cumplen $a,b,c\\le7$?",
+      "options": [
+        "$63$",
+        "$28$",
+        "$91$",
+        "$70$"
+      ],
+      "correct_option": "$28$",
+      "difficulty": 1450,
+      "distractores": {
+        "$91$": "Cuenta todas las composiciones positivas de 15 en tres partes sin limitar las partes.",
+        "$70$": "Resta solo los casos donde a supera 7 y no aplica la misma restricción a b y c.",
+        "$63$": "Entrega las ternas prohibidas en lugar de las permitidas."
+      },
+      "solucion": "Hay $\\binom{14}{2}=91$ ternas positivas de suma 15. Si $a\\ge8$, restar 7 a a deja una terna positiva de suma 8, con $\\binom72=21$ posibilidades. Lo mismo vale para b y c. No pueden superar 7 dos variables a la vez porque la suma sería al menos 17. Quedan $91-3\\cdot21=28$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "¿Cuántos subconjuntos no vacíos de $\\{1,2,\\ldots,8\\}$ tienen suma de elementos divisible por $3$?",
+      "options": [
+        "$22$",
+        "$86$",
+        "$87$",
+        "$88$"
+      ],
+      "correct_option": "$87$",
+      "difficulty": 1550,
+      "distractores": {
+        "$88$": "Incluye el conjunto vacío, cuya suma es cero, aunque está excluido.",
+        "$22$": "No cuenta las cuatro maneras de incorporar o no los múltiplos de 3.",
+        "$86$": "Excluye también el conjunto completo aunque su suma 36 sí es divisible por 3."
+      },
+      "solucion": "Los residuos 1 corresponden a $\\{1,4,7\\}$ y los residuos 2 a $\\{2,5,8\\}$. Si se eligen j del primer grupo y k del segundo, la suma es múltiplo de 3 cuando $j\\equiv k\\pmod3$. Para $0\\le j,k\\le3$, esto permite j igual a k, y además $(0,3),(3,0)$. El conteo es $\\sum_{j=0}^3\\binom3j^2+2=20+2=22$. Los elementos 3 y 6 se eligen libremente de cuatro maneras: $88$ subconjuntos. Se retira el vacío y quedan 87.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "¿Cuál es la menor cantidad de puntos, no necesariamente distintos, que asegura que en cualquier ubicación de ellos en un cubo de lado $1$ haya dos a distancia no mayor que $\\sqrt3/2$?",
+      "options": [
+        "$8$",
+        "$5$",
+        "$17$",
+        "$9$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1450,
+      "distractores": {
+        "$8$": "Da el número de subcubos pero no añade el punto que fuerza una coincidencia.",
+        "$5$": "Divide solo la proyección en cuatro cuadrados e ignora la tercera coordenada.",
+        "$17$": "Usa dieciséis regiones innecesarias en lugar de los ocho subcubos de lado un medio."
+      },
+      "solucion": "Dividimos el cubo en ocho subcubos de lado $1/2$, asignando los bordes de forma que cada punto pertenezca a uno. Con nueve puntos, dos caen en el mismo subcubo y su distancia no supera su diagonal $\\sqrt3/2$. Ocho no bastan: los ocho vértices del cubo están a distancias mutuas de al menos 1, mayores que esa cota.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "¿Cuál es la menor cantidad de enteros distintos que se deben escoger de $1$ a $30$ para asegurar que uno de los escogidos sea exactamente el doble de otro escogido?",
+      "options": [
+        "$21$",
+        "$16$",
+        "$20$",
+        "$31$"
+      ],
+      "correct_option": "$21$",
+      "difficulty": 1650,
+      "distractores": {
+        "$16$": "Agrupa por parte impar y confunde que un número divida a otro con que sea exactamente su doble.",
+        "$20$": "Entrega el tamaño máximo de una selección que todavía evita la condición.",
+        "$31$": "Busca repetir un mismo valor en vez de forzar una razón igual a 2."
+      },
+      "solucion": "Se separan los números en cadenas según su parte impar: $1,2,4,8,16$; $3,6,12,24$; dos cadenas de longitud 3 que empiezan en 5 y 7; cuatro cadenas de longitud 2 que empiezan en 9,11,13,15; y siete cadenas de longitud 1. En una cadena de longitud L se pueden elegir como máximo $\\lceil L/2\\rceil$ sin tomar vecinos, pues vecinos son precisamente dobles. El máximo global es $3+2+2\\cdot2+4\\cdot1+7=20$, alcanzable eligiendo posiciones alternas en cada cadena. Veintiuno fuerza una pareja de dobles.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "¿Cuál es el menor entero $N$ que asegura que toda lista de $N$ números reales de $[0,1]$, no necesariamente distintos, contiene tres elementos cuya diferencia entre máximo y mínimo no supera $1/6$?",
+      "options": [
+        "$19$",
+        "$13$",
+        "$12$",
+        "$7$"
+      ],
+      "correct_option": "$13$",
+      "difficulty": 1500,
+      "distractores": {
+        "$12$": "Cuenta dos elementos por cada uno de los seis intervalos pero no añade el que fuerza el tercero.",
+        "$7$": "Garantiza dos elementos cercanos en lugar de los tres solicitados.",
+        "$19$": "Aplica la cota necesaria para forzar cuatro elementos en un intervalo en lugar de tres."
+      },
+      "solucion": "Dividimos $[0,1]$ en seis intervalos de longitud $1/6$, sin duplicar sus extremos compartidos. Con 13 elementos, uno contiene al menos tres, cuya amplitud no supera $1/6$. Doce no bastan: tomamos dos copias de cada número $0,1/5,2/5,3/5,4/5,1$. Cualquier tres elementos incluyen dos valores distintos, separados al menos $1/5>1/6$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "En una red de amistad entre diez personas, la amistad es recíproca y nadie es amigo de sí mismo. La red es conexa si cualquier par de personas se puede unir mediante una cadena de amistades. ¿Cuál es el menor número $k$ de amigos por persona que garantiza que toda red donde cada persona tenga al menos $k$ amigos sea conexa?",
+      "options": [
+        "$9$",
+        "$6$",
+        "$5$",
+        "$4$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1450,
+      "distractores": {
+        "$4$": "No considera el ejemplo de dos grupos separados de cinco personas todas amigas dentro de su grupo.",
+        "$9$": "Exige que todos sean amigos directos aunque bastan cadenas de amistades.",
+        "$6$": "Exige un amigo adicional a la cota que ya impide dos componentes separadas."
+      },
+      "solucion": "Si cada persona tiene al menos cinco amigos, cada componente conexa tiene al menos seis personas. No puede haber dos componentes de ese tamaño entre diez personas, así que la red es conexa. Con cuatro amigos no se garantiza: dos grupos separados de cinco, completos por dentro, dan cuatro amigos a cada persona y ninguna conexión entre grupos. Por tanto el mínimo es 5.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "Se colorea de rojo o azul cada segmento entre dos vértices de un polígono convexo de $n$ vértices, incluidos lados y diagonales. ¿Cuál es el menor $n$ que garantiza, para cualquier coloreado, un triángulo cuyos tres segmentos tengan el mismo color?",
+      "options": [
+        "$5$",
+        "$7$",
+        "$3$",
+        "$6$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1600,
+      "distractores": {
+        "$5$": "Supone que cinco vértices ya bastan e ignora el coloreado de pentágono con lados rojos y diagonales azules.",
+        "$7$": "Exige seis vecinos de un vértice aunque con cinco ya hay tres segmentos del mismo color.",
+        "$3$": "Solo exige que exista un triángulo y no que sus tres segmentos tengan el mismo color."
+      },
+      "solucion": "Con seis vértices, de uno salen cinco segmentos y al menos tres tienen el mismo color, digamos rojo. Si alguno de los segmentos entre esos tres extremos es rojo, forma un triángulo rojo con el vértice inicial; si ninguno lo es, los tres forman un triángulo azul. Cinco no bastan: en un pentágono se pintan lados rojos y diagonales azules, y cada color forma un ciclo de cinco sin triángulos. El mínimo es 6.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se lanzan dos dados ordinarios independientes. Sabiendo que al menos uno mostró $6$, ¿cuál es la probabilidad de que la suma sea al menos $10$?",
+      "options": [
+        "$\\frac{5}{11}$",
+        "$\\frac{5}{36}$",
+        "$\\frac{1}{2}$",
+        "$\\frac{6}{11}$"
+      ],
+      "correct_option": "$\\frac{5}{11}$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\frac{5}{36}$": "No condiciona el espacio muestral y conserva los 36 resultados originales.",
+        "$\\frac{1}{2}$": "Supone que un dado específico mostró 6 en lugar de permitir que sea cualquiera.",
+        "$\\frac{6}{11}$": "Cuenta dos veces el resultado 6,6 entre los casos favorables."
+      },
+      "solucion": "Los resultados ordenados con al menos un 6 son $6+6-1=11$. De ellos, los favorables son $(6,4),(6,5),(6,6),(4,6),(5,6)$, cinco en total. Todos eran equiprobables antes de condicionar y siguen siéndolo dentro del evento dado. La probabilidad es $5/11$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se elige al azar una de dos bolsas con igual probabilidad. La bolsa A contiene dos fichas rojas y una azul; la bolsa B contiene una roja y tres azules. Se extrae una ficha de la bolsa elegida y sale roja. ¿Cuál es la probabilidad de que se haya elegido la bolsa A?",
+      "options": [
+        "$\\frac{3}{7}$",
+        "$\\frac{8}{11}$",
+        "$\\frac{1}{2}$",
+        "$\\frac{2}{3}$"
+      ],
+      "correct_option": "$\\frac{8}{11}$",
+      "difficulty": 1600,
+      "distractores": {
+        "$\\frac{1}{2}$": "Conserva la probabilidad inicial de elegir bolsa A sin actualizarla con el color observado.",
+        "$\\frac{2}{3}$": "Usa la probabilidad de roja dentro de A como si fuera la probabilidad de A dado roja.",
+        "$\\frac{3}{7}$": "Mezcla todas las fichas de ambas bolsas y calcula la proporción total de rojas."
+      },
+      "solucion": "La probabilidad de elegir A y sacar roja es $(1/2)(2/3)=1/3$. La de elegir B y sacar roja es $(1/2)(1/4)=1/8$. Entre los resultados rojos, la fracción procedente de A es $(1/3)/(1/3+1/8)=(1/3)/(11/24)=8/11$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se elige al azar una permutación de los números del $1$ al $6$. Sabiendo que el $1$ quedó antes que el $2$, ¿cuál es la probabilidad de que no sean vecinos?",
+      "options": [
+        "$\\frac{1}{2}$",
+        "$\\frac{5}{6}$",
+        "$\\frac{2}{3}$",
+        "$\\frac{1}{3}$"
+      ],
+      "correct_option": "$\\frac{2}{3}$",
+      "difficulty": 1400,
+      "distractores": {
+        "$\\frac{1}{3}$": "Calcula el evento complementario en que los dos números sí son vecinos.",
+        "$\\frac{1}{2}$": "Responde la probabilidad de la condición 1 antes que 2 sin usar el evento pedido.",
+        "$\\frac{5}{6}$": "Excluye solo la mitad de los vecinos permitidos dentro del espacio condicionado."
+      },
+      "solucion": "Hay $6!/2=360$ órdenes con 1 antes que 2. Entre ellos, ser vecinos significa formar el bloque 12, que junto con los otros cuatro números se ordena de $5!=120$ formas. Los que no son vecinos son $360-120=240$. La probabilidad condicionada es $240/360=2/3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se elige uniformemente uno de los 64 subconjuntos de $\\{1,2,\\ldots,6\\}$. Sabiendo que no es vacío, ¿cuál es la probabilidad de que tenga una cantidad par de elementos?",
+      "options": [
+        "$\\frac{1}{2}$",
+        "$\\frac{32}{63}$",
+        "$\\frac{31}{64}$",
+        "$\\frac{31}{63}$"
+      ],
+      "correct_option": "$\\frac{31}{63}$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\frac{1}{2}$": "Usa la simetría par e impar sin retirar el conjunto vacío al condicionar.",
+        "$\\frac{32}{63}$": "Retira el vacío del total pero lo conserva entre los casos favorables.",
+        "$\\frac{31}{64}$": "Retira el vacío de los favorables pero conserva el denominador original."
+      },
+      "solucion": "Hay tantos subconjuntos de cardinalidad par como impar: cambiar la presencia del elemento 1 establece una correspondencia entre ambos grupos. Son 32 de cada tipo. Al excluir el vacío quedan 63 posibles y 31 de cardinalidad par. La probabilidad es $31/63$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se lanza una moneda equilibrada e independiente repetidamente hasta obtener la primera cara. ¿Cuál es la probabilidad de que esa primera cara aparezca en un lanzamiento de número par?",
+      "options": [
+        "$\\frac{1}{3}$",
+        "$\\frac{1}{2}$",
+        "$\\frac{1}{4}$",
+        "$\\frac{2}{3}$"
+      ],
+      "correct_option": "$\\frac{1}{3}$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\frac{1}{2}$": "Considera equiprobables las paridades del tiempo de espera sin analizar sus probabilidades.",
+        "$\\frac{1}{4}$": "Cuenta solo que la primera cara salga en el segundo lanzamiento.",
+        "$\\frac{2}{3}$": "Entrega la probabilidad del evento complementario, primera cara en posición impar."
+      },
+      "solucion": "Para que la primera cara aparezca en el lanzamiento $2k$ deben salir $2k-1$ sellos y una cara, con probabilidad $2^{-2k}$. Son eventos disjuntos, y su suma es la serie geométrica $1/4+1/16+1/64+\\cdots=(1/4)/(1-1/4)=1/3$. La probabilidad de no obtener nunca cara es cero.",
+      "fuente": "propia"
+    }
+  ]
+}
