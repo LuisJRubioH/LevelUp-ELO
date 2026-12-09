@@ -4139,6 +4139,356 @@
         "correct_option": "$x = 8$"
     },
     {
+        "id": "OLI10-PR-e72821ca0c",
+        "content": "Si $x+y=10$ y $x-y=4$, ¿cuánto vale $x^2-y^2$?",
+        "difficulty": 1000,
+        "topic": "Álgebra y funciones",
+        "subtopic": "ecuaciones y sistemas",
+        "options": [
+            "$40$",
+            "$58$",
+            "$14$",
+            "$16$"
+        ],
+        "correct_option": "$40$"
+    },
+    {
+        "id": "OLI10-PR-42b6eb1a8a",
+        "content": "Los números $a$, $b$ y $c$ cumplen $a+b=7$, $b+c=9$ y $a+c=10$. ¿Cuánto vale $a+b+c$?",
+        "difficulty": 1100,
+        "topic": "Álgebra y funciones",
+        "subtopic": "ecuaciones y sistemas",
+        "options": [
+            "$26$",
+            "$13$",
+            "$10$",
+            "$6$"
+        ],
+        "correct_option": "$13$"
+    },
+    {
+        "id": "OLI10-PR-d45bc8555f",
+        "content": "¿Cuántas soluciones reales tiene la ecuación $|x-2|+|x+3|=5$?",
+        "difficulty": 1550,
+        "topic": "Álgebra y funciones",
+        "subtopic": "ecuaciones y sistemas",
+        "options": [
+            "$2$",
+            "$1$",
+            "Infinitas",
+            "$0$"
+        ],
+        "correct_option": "Infinitas"
+    },
+    {
+        "id": "OLI10-PR-4eb1c5f78a",
+        "content": "¿Cuánto suman todas las soluciones reales de la ecuación $\\sqrt{x+7}=x-5$?",
+        "difficulty": 1400,
+        "topic": "Álgebra y funciones",
+        "subtopic": "ecuaciones y sistemas",
+        "options": [
+            "$11$",
+            "$2$",
+            "$18$",
+            "$9$"
+        ],
+        "correct_option": "$9$"
+    },
+    {
+        "id": "OLI10-PR-c5003abc33",
+        "content": "Un número de dos cifras es igual a $4$ veces la suma de sus cifras, y al invertir el orden de sus cifras aumenta en $27$. ¿Cuál es el número?",
+        "difficulty": 1200,
+        "topic": "Álgebra y funciones",
+        "subtopic": "ecuaciones y sistemas",
+        "options": [
+            "$36$",
+            "$63$",
+            "$24$",
+            "$14$"
+        ],
+        "correct_option": "$36$"
+    },
+    {
+        "id": "OLI10-PR-ee4c6b2831",
+        "content": "¿Cuántos números enteros $x$ cumplen $|2x-5|<7$?",
+        "difficulty": 1100,
+        "topic": "Álgebra y funciones",
+        "subtopic": "desigualdades",
+        "options": [
+            "$8$",
+            "$6$",
+            "$7$",
+            "$5$"
+        ],
+        "correct_option": "$6$"
+    },
+    {
+        "id": "OLI10-PR-80dae632b7",
+        "content": "¿Cuál es el menor valor que toma la expresión $x^2-6x+13$ cuando $x$ recorre los números reales?",
+        "difficulty": 1150,
+        "topic": "Álgebra y funciones",
+        "subtopic": "desigualdades",
+        "options": [
+            "$13$",
+            "$3$",
+            "$4$",
+            "$22$"
+        ],
+        "correct_option": "$4$"
+    },
+    {
+        "id": "OLI10-PR-6f7c92f300",
+        "content": "Los números reales $x$ e $y$ cumplen $2<x<5$ y $-3<y<1$. ¿Cuál es el mayor valor entero que puede tomar $x-y$?",
+        "difficulty": 1300,
+        "topic": "Álgebra y funciones",
+        "subtopic": "desigualdades",
+        "options": [
+            "$8$",
+            "$4$",
+            "$6$",
+            "$7$"
+        ],
+        "correct_option": "$7$"
+    },
+    {
+        "id": "OLI10-PR-365845eb02",
+        "content": "¿Cuántos enteros positivos $n$ cumplen $n^2-10n+21<0$?",
+        "difficulty": 1250,
+        "topic": "Álgebra y funciones",
+        "subtopic": "desigualdades",
+        "options": [
+            "$3$",
+            "$5$",
+            "$4$",
+            "$7$"
+        ],
+        "correct_option": "$3$"
+    },
+    {
+        "id": "OLI10-PR-1e4551ef4a",
+        "content": "Los números reales positivos $a$ y $b$ cumplen $a+b=10$. ¿Cuál es el mayor valor posible de $ab$?",
+        "difficulty": 1400,
+        "topic": "Álgebra y funciones",
+        "subtopic": "desigualdades",
+        "options": [
+            "$24$",
+            "$25$",
+            "$100$",
+            "$50$"
+        ],
+        "correct_option": "$25$"
+    },
+    {
+        "id": "OLI10-PR-7afc2e5fd8",
+        "content": "Sea $f(x)=2x+3$. ¿Para qué valor de $x$ se cumple $f(f(x))=21$?",
+        "difficulty": 1100,
+        "topic": "Álgebra y funciones",
+        "subtopic": "funciones y gráficas",
+        "options": [
+            "$9$",
+            "$45$",
+            "$3$",
+            "$93$"
+        ],
+        "correct_option": "$3$"
+    },
+    {
+        "id": "OLI10-PR-042f56f42c",
+        "content": "La parábola $y=x^2-4x+c$ tiene su vértice sobre el eje $x$. ¿Cuánto vale $c$?",
+        "difficulty": 1200,
+        "topic": "Álgebra y funciones",
+        "subtopic": "funciones y gráficas",
+        "options": [
+            "$-4$",
+            "$2$",
+            "$16$",
+            "$4$"
+        ],
+        "correct_option": "$4$"
+    },
+    {
+        "id": "OLI10-PR-af63766bfc",
+        "content": "Una función $f$ cumple $f(x+1)=x^2+3x$ para todo número real $x$. ¿Cuánto vale $f(5)$?",
+        "difficulty": 1400,
+        "topic": "Álgebra y funciones",
+        "subtopic": "funciones y gráficas",
+        "options": [
+            "$28$",
+            "$40$",
+            "$54$",
+            "$18$"
+        ],
+        "correct_option": "$28$"
+    },
+    {
+        "id": "OLI10-PR-269d82ed6f",
+        "content": "¿En cuántos puntos se cortan las gráficas de $y=|x|$ y $y=x^2-2$?",
+        "difficulty": 1450,
+        "topic": "Álgebra y funciones",
+        "subtopic": "funciones y gráficas",
+        "options": [
+            "$4$",
+            "$2$",
+            "$1$",
+            "$0$"
+        ],
+        "correct_option": "$2$"
+    },
+    {
+        "id": "OLI10-PR-ceb74fe87b",
+        "content": "Una función $f$ cumple $f(x)+2f(1-x)=x^2$ para todo número real $x$. ¿Cuánto vale $f(0)$?",
+        "difficulty": 1700,
+        "topic": "Álgebra y funciones",
+        "subtopic": "funciones y gráficas",
+        "options": [
+            "$0$",
+            "$\\frac{1}{3}$",
+            "$\\frac{2}{3}$",
+            "$-\\frac{1}{3}$"
+        ],
+        "correct_option": "$\\frac{2}{3}$"
+    },
+    {
+        "id": "OLI10-PR-20676596a8",
+        "content": "En una progresión aritmética, el tercer término es $11$ y el séptimo es $27$. ¿Cuál es el término número $20$?",
+        "difficulty": 1150,
+        "topic": "Álgebra y funciones",
+        "subtopic": "sucesiones y patrones",
+        "options": [
+            "$83$",
+            "$76$",
+            "$87$",
+            "$79$"
+        ],
+        "correct_option": "$79$"
+    },
+    {
+        "id": "OLI10-PR-2e4a550d62",
+        "content": "¿Cuánto vale la suma $1-2+3-4+5-6+\\cdots+99-100$?",
+        "difficulty": 1100,
+        "topic": "Álgebra y funciones",
+        "subtopic": "sucesiones y patrones",
+        "options": [
+            "$-50$",
+            "$50$",
+            "$5050$",
+            "$-100$"
+        ],
+        "correct_option": "$-50$"
+    },
+    {
+        "id": "OLI10-PR-df3e51b332",
+        "content": "Con palillos iguales se forman cuadrados en fila: la figura $1$ es un cuadrado ($4$ palillos), la figura $2$ son dos cuadrados pegados ($7$ palillos), la figura $3$ son tres ($10$ palillos), y así sucesivamente. ¿Cuántos palillos tiene la figura $50$?",
+        "difficulty": 1050,
+        "topic": "Álgebra y funciones",
+        "subtopic": "sucesiones y patrones",
+        "options": [
+            "$200$",
+            "$151$",
+            "$150$",
+            "$154$"
+        ],
+        "correct_option": "$151$"
+    },
+    {
+        "id": "OLI10-PR-beb10fafae",
+        "content": "Una sucesión cumple $a_1=2$ y $a_{n+1}=\\frac{1}{1-a_n}$ para todo $n\\ge1$. ¿Cuánto vale $a_{2026}$?",
+        "difficulty": 1500,
+        "topic": "Álgebra y funciones",
+        "subtopic": "sucesiones y patrones",
+        "options": [
+            "$-1$",
+            "$\\frac{1}{2}$",
+            "$2$",
+            "$-2$"
+        ],
+        "correct_option": "$2$"
+    },
+    {
+        "id": "OLI10-PR-ef71eaeb21",
+        "content": "¿Cuántos términos de la progresión $5,12,19,26,\\ldots$ son menores que $1000$?",
+        "difficulty": 1250,
+        "topic": "Álgebra y funciones",
+        "subtopic": "sucesiones y patrones",
+        "options": [
+            "$142$",
+            "$144$",
+            "$200$",
+            "$143$"
+        ],
+        "correct_option": "$143$"
+    },
+    {
+        "id": "OLI10-PR-4e12a2f724",
+        "content": "Si $x+\\frac{1}{x}=5$, ¿cuánto vale $x^2+\\frac{1}{x^2}$?",
+        "difficulty": 1300,
+        "topic": "Álgebra y funciones",
+        "subtopic": "expresiones y factorización",
+        "options": [
+            "$23$",
+            "$25$",
+            "$27$",
+            "$10$"
+        ],
+        "correct_option": "$23$"
+    },
+    {
+        "id": "OLI10-PR-7c5fba3b0b",
+        "content": "¿Cuánto vale $1001^2-999^2$?",
+        "difficulty": 1050,
+        "topic": "Álgebra y funciones",
+        "subtopic": "expresiones y factorización",
+        "options": [
+            "$4$",
+            "$4000$",
+            "$2000$",
+            "$2$"
+        ],
+        "correct_option": "$4000$"
+    },
+    {
+        "id": "OLI10-PR-ae2fe73e85",
+        "content": "Si $a+b=5$ y $ab=3$, ¿cuánto vale $a^3+b^3$?",
+        "difficulty": 1400,
+        "topic": "Álgebra y funciones",
+        "subtopic": "expresiones y factorización",
+        "options": [
+            "$125$",
+            "$116$",
+            "$80$",
+            "$170$"
+        ],
+        "correct_option": "$80$"
+    },
+    {
+        "id": "OLI10-PR-fc486e2ab2",
+        "content": "¿Cuál es el mayor número primo que divide a $2^8-1$?",
+        "difficulty": 1350,
+        "topic": "Álgebra y funciones",
+        "subtopic": "expresiones y factorización",
+        "options": [
+            "$255$",
+            "$15$",
+            "$5$",
+            "$17$"
+        ],
+        "correct_option": "$17$"
+    },
+    {
+        "id": "OLI10-PR-cc60308c07",
+        "content": "Los números reales $x$ e $y$ cumplen $x^2+y^2=13$ y $xy=6$. ¿Cuántos valores distintos puede tomar $x+y$?",
+        "difficulty": 1450,
+        "topic": "Álgebra y funciones",
+        "subtopic": "expresiones y factorización",
+        "options": [
+            "$2$",
+            "$1$",
+            "$4$",
+            "$0$"
+        ],
+        "correct_option": "$2$"
+    },
+    {
         "id": "OLI10-PR-f052f4e2c7",
         "content": "¿Cuántos números de tres cifras tienen todas sus cifras impares y distintas entre sí?",
         "difficulty": 1050,

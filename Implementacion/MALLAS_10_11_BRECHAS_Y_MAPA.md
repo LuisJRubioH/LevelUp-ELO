@@ -322,8 +322,9 @@ Proporción de demanda por tema, tomada de Saber 11 (§ 1.3): unas **34 % de int
    - ~~añadir a `OLYMPIAD_COLEGIO["11"]` sus dos temas~~ — entrega O11: `OLYMPIAD_TOPICS` presta a
      Olimpiada 11.° los 55 ítems de reales y funciones del curso de 11.°.
    - llevar a Olimpiada 10.° y 11.° las preguntas de práctica del encargo 04 — entrega OP: lote
-     por lote, por el generador de olimpiada; 10.°: Teoría de números (25), Conteo y probabilidad (25) y
-     Geometría (25) ya están; las dos últimas, escritas por el planeador a pedido del dueño.
+     por lote, por el generador de olimpiada; 10.°: Teoría de números (25), Conteo y probabilidad (25),
+     Geometría (25) y Álgebra y funciones (25) ya están; las tres últimas, escritas por el
+     planeador a pedido del dueño.
 3. Catálogo de **errores nombrados por subtema** (cada opción incorrecta es un error concreto,
    Implementacion/CABOS_SUELTOS.md D4) y plantillas de ítem para lo que el libro no trae.
 4. Ítems difíciles de olimpiada y de cónicas; revisión de todo lo que produzca el constructor.
