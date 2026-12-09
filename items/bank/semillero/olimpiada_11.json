@@ -5326,6 +5326,356 @@
         "correct_option": "$\\frac{6}{11}$"
     },
     {
+        "id": "OLI11-PR-61821d6870",
+        "content": "Un rectángulo tiene un vértice en el origen, dos lados sobre los ejes positivos y el vértice opuesto sobre la recta $\\dfrac x6+\\dfrac y4=1$. ¿Cuál es la mayor área que puede tener?",
+        "difficulty": 1350,
+        "topic": "Geometría",
+        "subtopic": "áreas y perímetros",
+        "options": [
+            "$6$",
+            "$12$",
+            "$24$",
+            "$\\frac{144}{25}$"
+        ],
+        "correct_option": "$6$"
+    },
+    {
+        "id": "OLI11-PR-3177047206",
+        "content": "Las tres medianas de un triángulo miden $9$, $12$ y $15$. ¿Cuál es el área del triángulo?",
+        "difficulty": 1550,
+        "topic": "Geometría",
+        "subtopic": "áreas y perímetros",
+        "options": [
+            "$54$",
+            "$72$",
+            "$108$",
+            "$\\frac{81}{2}$"
+        ],
+        "correct_option": "$72$"
+    },
+    {
+        "id": "OLI11-PR-9ad81559fd",
+        "content": "Dos lados de un triángulo miden $6$ y $8$, y el ángulo entre ellos puede ser cualquiera. ¿Cuál es la mayor área que puede tener el triángulo?",
+        "difficulty": 1150,
+        "topic": "Geometría",
+        "subtopic": "áreas y perímetros",
+        "options": [
+            "$48$",
+            "$12$",
+            "$24$",
+            "$12\\sqrt3$"
+        ],
+        "correct_option": "$24$"
+    },
+    {
+        "id": "OLI11-PR-57a3033afd",
+        "content": "Un octágono regular está inscrito en una circunferencia de radio $1$. ¿Cuál es su área?",
+        "difficulty": 1300,
+        "topic": "Geometría",
+        "subtopic": "áreas y perímetros",
+        "options": [
+            "$\\pi$",
+            "$4$",
+            "$2$",
+            "$2\\sqrt2$"
+        ],
+        "correct_option": "$2\\sqrt2$"
+    },
+    {
+        "id": "OLI11-PR-e3662367fe",
+        "content": "Se parte de un triángulo equilátero de área $1$. En cada paso, sobre el tercio central de cada lado de la figura se pega hacia afuera un triángulo equilátero de lado igual a ese tercio. Si se repite sin fin, ¿a qué valor se acerca el área de la figura?",
+        "difficulty": 1650,
+        "topic": "Geometría",
+        "subtopic": "áreas y perímetros",
+        "options": [
+            "$\\frac85$",
+            "$\\frac43$",
+            "$\\frac95$",
+            "Crece sin límite"
+        ],
+        "correct_option": "$\\frac85$"
+    },
+    {
+        "id": "OLI11-PR-ef4571b52c",
+        "content": "En el triángulo $ABC$, el punto $D$ está en $BC$ con $BD:DC=1:2$, y $E$ es el punto medio de $AD$. La recta $BE$ corta a $AC$ en $F$. ¿Cuánto vale $\\dfrac{AF}{FC}$?",
+        "difficulty": 1450,
+        "topic": "Geometría",
+        "subtopic": "semejanza y Tales",
+        "options": [
+            "$\\frac12$",
+            "$\\frac13$",
+            "$1$",
+            "$\\frac14$"
+        ],
+        "correct_option": "$\\frac13$"
+    },
+    {
+        "id": "OLI11-PR-c7949f1eb6",
+        "content": "Un triángulo rectángulo tiene catetos $3$ y $4$. Se inscribe un cuadrado con un lado sobre la hipotenusa y los otros dos vértices sobre los catetos. ¿Cuánto mide el lado del cuadrado?",
+        "difficulty": 1500,
+        "topic": "Geometría",
+        "subtopic": "semejanza y Tales",
+        "options": [
+            "$\\frac{12}7$",
+            "$\\frac{12}5$",
+            "$\\frac{60}{37}$",
+            "$\\frac52$"
+        ],
+        "correct_option": "$\\frac{60}{37}$"
+    },
+    {
+        "id": "OLI11-PR-4037197ffd",
+        "content": "Dos postes verticales de $6$ m y $3$ m están a $10$ m uno del otro. Se tiende un cable de la punta de cada poste al pie del otro. ¿A qué altura se cruzan los cables?",
+        "difficulty": 1200,
+        "topic": "Geometría",
+        "subtopic": "semejanza y Tales",
+        "options": [
+            "$\\frac92$",
+            "$\\frac32$",
+            "$18$",
+            "$2$"
+        ],
+        "correct_option": "$2$"
+    },
+    {
+        "id": "OLI11-PR-fdf64c6875",
+        "content": "Un trapecio tiene bases $4$ y $12$. Por el punto donde se cortan las diagonales se traza el segmento paralelo a las bases, con extremos en los lados no paralelos. ¿Cuánto mide?",
+        "difficulty": 1500,
+        "topic": "Geometría",
+        "subtopic": "semejanza y Tales",
+        "options": [
+            "$6$",
+            "$8$",
+            "$4\\sqrt3$",
+            "$3$"
+        ],
+        "correct_option": "$6$"
+    },
+    {
+        "id": "OLI11-PR-d1feff7826",
+        "content": "Por un punto interior de un triángulo se trazan las paralelas a los tres lados. Quedan tres triángulos pequeños, de áreas $4$, $9$ y $16$, y tres paralelogramos. ¿Cuál es el área del triángulo grande?",
+        "difficulty": 1450,
+        "topic": "Geometría",
+        "subtopic": "semejanza y Tales",
+        "options": [
+            "$29$",
+            "$81$",
+            "$52$",
+            "$841$"
+        ],
+        "correct_option": "$81$"
+    },
+    {
+        "id": "OLI11-PR-664c478bfe",
+        "content": "Desde un punto $P$ exterior a una circunferencia se traza una tangente $PT$ con $PT=6$, y una secante que corta a la circunferencia en $A$ y $B$, con $PA=4$ y $A$ entre $P$ y $B$. ¿Cuánto mide $PB$?",
+        "difficulty": 1250,
+        "topic": "Geometría",
+        "subtopic": "ángulos en la circunferencia",
+        "options": [
+            "$2$",
+            "$5$",
+            "$9$",
+            "$24$"
+        ],
+        "correct_option": "$9$"
+    },
+    {
+        "id": "OLI11-PR-60d2424304",
+        "content": "El triángulo equilátero $ABC$ está inscrito en una circunferencia, y $P$ es un punto del arco $BC$ que no contiene a $A$, con $PB=3$ y $PC=5$. ¿Cuánto mide $PA$?",
+        "difficulty": 1450,
+        "topic": "Geometría",
+        "subtopic": "ángulos en la circunferencia",
+        "options": [
+            "$4$",
+            "$\\sqrt{34}$",
+            "$2$",
+            "$8$"
+        ],
+        "correct_option": "$8$"
+    },
+    {
+        "id": "OLI11-PR-2bad1cbc7e",
+        "content": "$AB$ es un diámetro de una circunferencia y $C$ un punto de ella con $\\angle CAB=25^\\circ$. La tangente en $C$ corta a la prolongación de $AB$, más allá de $B$, en $P$. ¿Cuánto mide $\\angle CPA$?",
+        "difficulty": 1350,
+        "topic": "Geometría",
+        "subtopic": "ángulos en la circunferencia",
+        "options": [
+            "$40^\\circ$",
+            "$25^\\circ$",
+            "$65^\\circ$",
+            "$50^\\circ$"
+        ],
+        "correct_option": "$40^\\circ$"
+    },
+    {
+        "id": "OLI11-PR-f05c915fbf",
+        "content": "Un triángulo tiene lados $5$, $5$ y $6$. ¿Cuál es el radio de la circunferencia que pasa por sus tres vértices?",
+        "difficulty": 1400,
+        "topic": "Geometría",
+        "subtopic": "ángulos en la circunferencia",
+        "options": [
+            "$3$",
+            "$\\frac{25}8$",
+            "$4$",
+            "$\\frac{25}4$"
+        ],
+        "correct_option": "$\\frac{25}8$"
+    },
+    {
+        "id": "OLI11-PR-cc97637f9f",
+        "content": "Dos circunferencias de radios $4$ y $9$ son tangentes exteriormente. Una recta tangente a ambas y que no pasa entre ellas las toca en $A$ y en $B$. ¿Cuánto mide $AB$?",
+        "difficulty": 1300,
+        "topic": "Geometría",
+        "subtopic": "ángulos en la circunferencia",
+        "options": [
+            "$13$",
+            "$5$",
+            "$12$",
+            "$\\sqrt{97}$"
+        ],
+        "correct_option": "$12$"
+    },
+    {
+        "id": "OLI11-PR-c4387faf68",
+        "content": "¿Cuánto vale $\\operatorname{sen}15^\\circ\\cos15^\\circ$?",
+        "difficulty": 1300,
+        "topic": "Geometría",
+        "subtopic": "trigonometría aplicada",
+        "options": [
+            "$\\frac12$",
+            "$\\frac{\\sqrt3}4$",
+            "$\\frac{\\sqrt6-\\sqrt2}4$",
+            "$\\frac14$"
+        ],
+        "correct_option": "$\\frac14$"
+    },
+    {
+        "id": "OLI11-PR-68389aeb13",
+        "content": "¿Cuánto vale $\\tan75^\\circ$?",
+        "difficulty": 1350,
+        "topic": "Geometría",
+        "subtopic": "trigonometría aplicada",
+        "options": [
+            "$2+\\sqrt3$",
+            "$2-\\sqrt3$",
+            "$\\frac{3+\\sqrt3}3$",
+            "$\\sqrt3$"
+        ],
+        "correct_option": "$2+\\sqrt3$"
+    },
+    {
+        "id": "OLI11-PR-dfecad63f8",
+        "content": "Un cuadro de $2$ m de alto cuelga en una pared con su borde inferior $1$ m por encima de los ojos de una persona. ¿A qué distancia horizontal de la pared debe pararse para ver el cuadro con el mayor ángulo posible?",
+        "difficulty": 1600,
+        "topic": "Geometría",
+        "subtopic": "trigonometría aplicada",
+        "options": [
+            "$1$ m",
+            "$\\sqrt3$ m",
+            "$2$ m",
+            "$3$ m"
+        ],
+        "correct_option": "$\\sqrt3$ m"
+    },
+    {
+        "id": "OLI11-PR-8aa9569fd9",
+        "content": "¿Cuántos triángulos no congruentes entre sí cumplen $A=30^\\circ$, $a=7$ y $b=10$, donde $a$ es el lado opuesto al ángulo $A$ y $b$ el opuesto a $B$?",
+        "difficulty": 1400,
+        "topic": "Geometría",
+        "subtopic": "trigonometría aplicada",
+        "options": [
+            "$1$",
+            "$0$",
+            "$2$",
+            "Infinitos"
+        ],
+        "correct_option": "$2$"
+    },
+    {
+        "id": "OLI11-PR-98401f9b62",
+        "content": "En un triángulo $ABC$, $\\tan A=\\frac12$ y $\\tan B=\\frac13$. ¿Cuánto vale $\\tan C$?",
+        "difficulty": 1450,
+        "topic": "Geometría",
+        "subtopic": "trigonometría aplicada",
+        "options": [
+            "$1$",
+            "$\\frac56$",
+            "$\\frac16$",
+            "$-1$"
+        ],
+        "correct_option": "$-1$"
+    },
+    {
+        "id": "OLI11-PR-4aef42c101",
+        "content": "Los números reales $x$, $y$ cumplen $3x+4y=20$. ¿Cuál es el menor valor posible de $x^2+y^2$?",
+        "difficulty": 1350,
+        "topic": "Geometría",
+        "subtopic": "geometría analítica y cónicas",
+        "options": [
+            "$16$",
+            "$4$",
+            "$\\frac{400}9$",
+            "$20$"
+        ],
+        "correct_option": "$16$"
+    },
+    {
+        "id": "OLI11-PR-a704abfee9",
+        "content": "Las asíntotas de una hipérbola con focos sobre el eje $x$ son las rectas $y=\\pm2x$. ¿Cuál es su excentricidad?",
+        "difficulty": 1450,
+        "topic": "Geometría",
+        "subtopic": "geometría analítica y cónicas",
+        "options": [
+            "$\\frac{\\sqrt5}2$",
+            "$\\sqrt5$",
+            "$2$",
+            "$\\sqrt3$"
+        ],
+        "correct_option": "$\\sqrt5$"
+    },
+    {
+        "id": "OLI11-PR-54fad336a0",
+        "content": "Sean $A=(0,0)$ y $B=(3,0)$. Los puntos $P$ del plano con $PA=2\\,PB$ forman una circunferencia. ¿Cuál es su radio?",
+        "difficulty": 1500,
+        "topic": "Geometría",
+        "subtopic": "geometría analítica y cónicas",
+        "options": [
+            "$\\frac32$",
+            "$1$",
+            "$2$",
+            "$4$"
+        ],
+        "correct_option": "$2$"
+    },
+    {
+        "id": "OLI11-PR-79a59e2320",
+        "content": "En un cubo, desde un mismo vértice salen las diagonales de dos caras distintas. ¿Qué ángulo forman?",
+        "difficulty": 1350,
+        "topic": "Geometría",
+        "subtopic": "geometría analítica y cónicas",
+        "options": [
+            "$90^\\circ$",
+            "$45^\\circ$",
+            "$30^\\circ$",
+            "$60^\\circ$"
+        ],
+        "correct_option": "$60^\\circ$"
+    },
+    {
+        "id": "OLI11-PR-2ff5e51cf1",
+        "content": "¿Cuál es la menor distancia entre un punto de la parábola $y=x^2$ y un punto de la recta $y=x-1$?",
+        "difficulty": 1550,
+        "topic": "Geometría",
+        "subtopic": "geometría analítica y cónicas",
+        "options": [
+            "$\\frac{3\\sqrt2}8$",
+            "$\\frac34$",
+            "$\\frac{\\sqrt2}2$",
+            "$1$"
+        ],
+        "correct_option": "$\\frac{3\\sqrt2}8$"
+    },
+    {
         "id": "OLI11-PR-f94e28bdc9",
         "content": "¿Para cuántos enteros $n$ con $1\\le n\\le100$ es $n^3-n$ divisible por $24$?",
         "difficulty": 1200,
