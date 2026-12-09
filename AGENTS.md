@@ -811,8 +811,12 @@ básica; 8 Álgebra básica + EPA8; 9 Álgebra básica; 10–11 Trigonometría y
 Álgebra básica; 11 also Precálculo y cálculo, only its topics «Números reales y desigualdades» and
 «Funciones» — `OLYMPIAD_TOPICS`, spec 008 O11), copied
 under `OLI<g>-<source id>`, then the course's own items (its tests' unseen questions, usually
-`"reserved": true`) from `items/source/olimpiada/olimpiada_<g>.json`, ids prefixed `OLI<g>-`. After
-editing a source bank, the table or an own item: run the generator, then
+`"reserved": true`) from `items/source/olimpiada/olimpiada_<g>.json`, ids prefixed `OLI<g>-`, then
+the practice questions of 10.° and 11.° (spec 008 OP) from the builder's batches in
+`items/source/olimpiada_semillero/` (format: `Implementacion/encargos/ENCARGO_04_olimpiada_10_11.md`),
+not reserved, id `OLI<g>-PR-<hash of topic, statement, options>`, images as WebP under
+`items/assets/olimpiada/`; a question carrying `duda` waits outside the bank. After
+editing a source bank, the table, an own item or a batch: run the generator, then
 `python scripts/update_id_manifest.py`; CI runs `--check`. An id that stops being produced is
 written back retired (FR-011). Their lessons are Álgebra básica's route with its progress (spec 003
 OL, `lesson_course`).

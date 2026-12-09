@@ -70,7 +70,11 @@ def test_spec008_o_each_bank_is_its_grades_sources_copied():
             for item in copied_items(grade, course, _items(course))
             if item.get("reserved") is not True
         ]
-        bank = {item["id"]: item for item in _items(f"olimpiada_{grade}")}
+        bank = {
+            item["id"]: item
+            for item in _items(f"olimpiada_{grade}")
+            if not item["id"].startswith(copy_id(grade, "PR-"))  # its practice (spec 008 OP)
+        }
 
         assert len(bank) == len(expected), grade
         for item in expected:
