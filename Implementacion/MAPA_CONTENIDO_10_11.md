@@ -1,6 +1,6 @@
 # Mapa de contenido 10.° y 11.° — v1 (spec)
 
-Fecha: 2026-12-09 · Estado: **borrador para revisión del dueño** · Parte de
+Fecha: 2026-12-09 · Estado: **aprobado por el dueño (2026-12-09)**, con los supuestos de § 6 · Parte de
 [`MALLAS_10_11_BRECHAS_Y_MAPA.md`](MALLAS_10_11_BRECHAS_Y_MAPA.md) § 5 (el mapa v0: niveles, temas y
 subtemas cerrados), que sigue siendo la fuente de las decisiones ya tomadas. Este documento le
 agrega lo que el v0 no tenía y que hace falta para trabajar por orden:
@@ -12,7 +12,7 @@ agrega lo que el v0 no tenía y que hace falta para trabajar por orden:
 4. la **cobertura medida hoy** en el banco y la **meta por subtema**, de donde sale la lista de
    brechas que alimenta los hilos de preguntas.
 
-Los supuestos que el dueño tiene que confirmar van marcados **[S1]**, **[S2]**… y reunidos en § 6.
+Los supuestos, aprobados con el mapa, van marcados **[S1]**, **[S2]**… y reunidos en § 6.
 
 ---
 
@@ -221,14 +221,14 @@ Tres frentes en paralelo, cada uno en su hilo, todos leyendo de este mapa:
 Aparte, y sin depender del mapa: **pruebas de funcionalidad** y **arreglos de diseño**, cada uno en
 su hilo.
 
-Orden sugerido para el primer ciclo: (1) el dueño aprueba este mapa; (2) se fusiona la pila de
+Orden del primer ciclo: (1) ~~el dueño aprueba este mapa~~ (2026-12-09); (2) se fusiona la pila de
 olimpiada en `main`; (3) un lote de Prioridad 1 por semana, empezando por T10.F3–F4 y
 C11.D1/C11.P2 (son la misma idea, razón de cambio, en dos grados); (4) las fichas de esos mismos
 subtemas, para que pregunta y contenido salgan juntos.
 
 ---
 
-## 6. Supuestos y preguntas para el dueño
+## 6. Supuestos (aprobados por el dueño, 2026-12-09)
 
 - **[S1]** El id de subtema vive en este documento, no en los ítems: el banco sigue guardando el
   nombre del subtema. Si más adelante el reporte de estudio necesita el id, se agrega por
@@ -239,6 +239,6 @@ subtemas, para que pregunta y contenido salgan juntos.
   mapa (trabajo corto, de decisión) y el constructor transcribe (trabajo largo, repetible). Hasta
   que lleguen, las brechas de Prioridad 1 se escriben con plantillas, como el encargo 03.
 - **[S4]** Estadística de 10.° y 11.° queda fuera de este mapa, como en MALLAS § 6 («después»),
-  aunque Saber 11 le da 35–40 %. ¿Se abre ya su mapa?
+  aunque Saber 11 le da 35–40 %; su mapa se abre aparte cuando el dueño lo pida.
 - **[S5]** Las «fichas» de contenido complementario son texto para el estudiante dentro de la app
-  (no PDF para el docente). ¿Es así?
+  (no PDF para el docente).
