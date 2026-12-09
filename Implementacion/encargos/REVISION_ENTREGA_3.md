@@ -33,10 +33,11 @@ pregunta entra tal cual; no hace falta tocarla.
 
 ## Lo que sigue
 
-**Conteo y probabilidad de 10.° ya está: no lo escribas.** El dueño me pidió escribirlo
-(`olimpiada_10_conteo_probabilidad_01.json`, 25 preguntas, cada clave calculada por conteo
-exhaustivo). Antes de tu próximo lote trae el cambio con `git pull`.
+**Conteo y probabilidad y Geometría de 10.° ya están: no los escribas.** El dueño me pidió
+escribirlos (`olimpiada_10_conteo_probabilidad_01.json` y `olimpiada_10_geometria_01.json`, 25
+preguntas cada uno, cada clave comprobada por conteo exhaustivo o con coordenadas). Antes de tu
+próximo lote trae el cambio con `git pull`.
 
-Sigue con **Geometría de 10.°**, luego Álgebra y funciones y Lógica de 10.°, y después 11.°.
+Sigue con **Álgebra y funciones de 10.°**, luego Lógica de 10.°, y después 11.°.
 Cuidado con repetir ideas que ya están: por ejemplo, el cajón de medias ya aparece en
 `probabilidad_semillero_11`.

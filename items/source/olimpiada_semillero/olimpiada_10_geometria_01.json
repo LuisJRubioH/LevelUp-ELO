@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "En un cuadrado de lado $10$ se unen los puntos medios de lados consecutivos y se obtiene un cuadrado nuevo. Con ese cuadrado se repite la construcción una vez más. ¿Cuál es el área del último cuadrado obtenido?",
+      "options": [
+        "$25$",
+        "$50$",
+        "$12{,}5$",
+        "$56{,}25$"
+      ],
+      "correct_option": "$25$",
+      "difficulty": 1050,
+      "distractores": {
+        "$50$": "Hace la construcción una sola vez",
+        "$12{,}5$": "Hace la construcción una vez de más",
+        "$56{,}25$": "Quita un cuarto del área en cada paso"
+      },
+      "solucion": "Al unir los puntos medios, el cuadrado nuevo deja fuera cuatro triángulos que, juntos, ocupan la mitad del cuadrado: cada paso divide el área entre $2$. De $100$ se pasa a $50$ y luego a $25$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "¿Cuál es el área de un triángulo cuyos lados miden $13$, $14$ y $15$?",
+      "options": [
+        "$91$",
+        "$84$",
+        "$105$",
+        "$168$"
+      ],
+      "correct_option": "$84$",
+      "difficulty": 1300,
+      "distractores": {
+        "$91$": "Lo trata como rectángulo con catetos trece y catorce",
+        "$105$": "Lo trata como rectángulo con catetos catorce y quince",
+        "$168$": "Olvida dividir entre dos base por altura"
+      },
+      "solucion": "Sobre la base $14$, la altura $h$ la divide en dos tramos $x$ y $14-x$ con $13^2-x^2=15^2-(14-x)^2$, de donde $x=5$ y $h=\\sqrt{169-25}=12$. El área es $\\frac{14\\cdot12}{2}=84$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "En un rectángulo $ABCD$ de lados $AB=8$ y $BC=6$ se elige un punto $P$ cualquiera en su interior. ¿Cuánto suman las áreas de los triángulos $PAB$ y $PCD$?",
+      "options": [
+        "$48$",
+        "$12$",
+        "$24$",
+        "$36$"
+      ],
+      "correct_option": "$24$",
+      "difficulty": 1100,
+      "distractores": {
+        "$48$": "Da el área de todo el rectángulo",
+        "$12$": "Da el área de uno solo de los triángulos con P en el centro",
+        "$36$": "Suma tres de los cuatro triángulos con P en el centro"
+      },
+      "solucion": "Los dos triángulos tienen bases $AB$ y $CD$, ambas de $8$, y sus alturas son las distancias de $P$ a esos dos lados, que suman $6$. La suma de áreas es $\\frac{8\\cdot h_1}{2}+\\frac{8\\cdot h_2}{2}=4\\cdot6=24$, sea cual sea $P$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "En un hexágono regular de lado $2$ se unen tres vértices no consecutivos, alternados. ¿Cuál es el área del triángulo que se forma?",
+      "options": [
+        "$2\\sqrt{3}$",
+        "$6\\sqrt{3}$",
+        "$\\sqrt{3}$",
+        "$3\\sqrt{3}$"
+      ],
+      "correct_option": "$3\\sqrt{3}$",
+      "difficulty": 1450,
+      "distractores": {
+        "$2\\sqrt{3}$": "Toma un tercio del área del hexágono",
+        "$6\\sqrt{3}$": "Da el área de todo el hexágono",
+        "$\\sqrt{3}$": "Usa un triángulo equilátero de lado dos"
+      },
+      "solucion": "El hexágono se divide en seis triángulos equiláteros de lado $2$, de área $\\sqrt{3}$ cada uno: su área es $6\\sqrt{3}$. El triángulo de vértices alternos deja fuera tres triángulos iguales, cada uno con la mitad del área de un rombo de dos triángulos equiláteros, es decir $\\sqrt{3}$. Queda $6\\sqrt{3}-3\\sqrt{3}=3\\sqrt{3}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Tres circunferencias de radio $1$ son tangentes exteriormente dos a dos. ¿Cuál es el área de la región curva que queda encerrada entre las tres?",
+      "options": [
+        "$\\sqrt{3}-\\frac{\\pi}{2}$",
+        "$\\sqrt{3}$",
+        "$\\frac{\\pi}{2}$",
+        "$\\sqrt{3}-\\frac{\\pi}{6}$"
+      ],
+      "correct_option": "$\\sqrt{3}-\\frac{\\pi}{2}$",
+      "difficulty": 1650,
+      "distractores": {
+        "$\\sqrt{3}$": "Da el área del triángulo de los centros",
+        "$\\frac{\\pi}{2}$": "Da el área de los tres sectores circulares",
+        "$\\sqrt{3}-\\frac{\\pi}{6}$": "Resta un solo sector en lugar de tres"
+      },
+      "solucion": "Los centros forman un triángulo equilátero de lado $2$, de área $\\sqrt{3}$. Dentro de él, cada círculo ocupa un sector de $60^\\circ$, de área $\\frac{\\pi}{6}$. La región buscada es el triángulo sin los tres sectores: $\\sqrt{3}-3\\cdot\\frac{\\pi}{6}=\\sqrt{3}-\\frac{\\pi}{2}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "En el triángulo $ABC$, el lado $AB$ mide $12$. Una recta paralela a $BC$ corta a $AB$ en $D$, con $AD=8$, y a $AC$ en $E$. Si el área del triángulo $ADE$ es $32$, ¿cuál es el área del triángulo $ABC$?",
+      "options": [
+        "$48$",
+        "$72$",
+        "$40$",
+        "$108$"
+      ],
+      "correct_option": "$72$",
+      "difficulty": 1350,
+      "distractores": {
+        "$48$": "Multiplica el área por la razón de los lados",
+        "$40$": "Calcula el área del trapecio que queda",
+        "$108$": "Eleva la razón de semejanza al cubo"
+      },
+      "solucion": "Los triángulos $ADE$ y $ABC$ son semejantes con razón $\\frac{8}{12}=\\frac{2}{3}$, así que sus áreas están en razón $\\left(\\frac{2}{3}\\right)^2=\\frac{4}{9}$. El área de $ABC$ es $32\\cdot\\frac{9}{4}=72$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Una persona de $1{,}6$ m de estatura está a $6$ m de la base de un farol de $4{,}8$ m de altura. ¿Cuánto mide su sombra?",
+      "options": [
+        "$2$ m",
+        "$9$ m",
+        "$3$ m",
+        "$18$ m"
+      ],
+      "correct_option": "$3$ m",
+      "difficulty": 1300,
+      "distractores": {
+        "$2$ m": "Usa la distancia al farol como base del triángulo grande",
+        "$9$ m": "Da la distancia del farol a la punta de la sombra",
+        "$18$ m": "Invierte la razón entre las dos alturas"
+      },
+      "solucion": "Si la sombra mide $s$, el triángulo de la persona y el del farol comparten la punta de la sombra y son semejantes: $\\frac{1{,}6}{s}=\\frac{4{,}8}{6+s}$. Entonces $4{,}8s=9{,}6+1{,}6s$, de donde $s=3$ m.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "En un triángulo rectángulo, la altura trazada sobre la hipotenusa la divide en dos segmentos de $4$ y $9$. ¿Cuánto mide esa altura?",
+      "options": [
+        "$\\frac{13}{2}$",
+        "$13$",
+        "$5$",
+        "$6$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1250,
+      "distractores": {
+        "$\\frac{13}{2}$": "Promedia los dos segmentos de la hipotenusa",
+        "$13$": "Da la longitud de toda la hipotenusa",
+        "$5$": "Resta los dos segmentos de la hipotenusa"
+      },
+      "solucion": "La altura forma dos triángulos rectángulos semejantes entre sí: $\\frac{h}{4}=\\frac{9}{h}$. Así $h^2=36$ y $h=6$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "En un trapecio de bases $6$ y $14$, las diagonales se cortan en $P$. El triángulo formado por $P$ y la base menor tiene área $9$. ¿Cuál es el área del trapecio?",
+      "options": [
+        "$100$",
+        "$58$",
+        "$79$",
+        "$49$"
+      ],
+      "correct_option": "$100$",
+      "difficulty": 1700,
+      "distractores": {
+        "$58$": "Suma los dos triángulos de las bases y olvida los laterales",
+        "$79$": "Cuenta solo uno de los dos triángulos laterales",
+        "$49$": "Da el área del triángulo de la base mayor"
+      },
+      "solucion": "Los triángulos de $P$ con las bases son semejantes con razón $\\frac{14}{6}=\\frac{7}{3}$: el de la base mayor tiene área $9\\cdot\\frac{49}{9}=49$. Cada triángulo lateral comparte altura con uno de base y su base está en razón $\\frac{7}{3}$: área $9\\cdot\\frac{7}{3}=21$. El trapecio mide $9+49+21+21=100$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "En el triángulo $ABC$, $AB=6$, $AC=9$ y $BC=10$. La bisectriz del ángulo $A$ corta a $BC$ en $D$. ¿Cuánto mide $BD$?",
+      "options": [
+        "$5$",
+        "$4$",
+        "$6$",
+        "$\\frac{20}{3}$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1400,
+      "distractores": {
+        "$5$": "Supone que la bisectriz pasa por el punto medio",
+        "$6$": "Asocia cada tramo con el lado que no le corresponde",
+        "$\\frac{20}{3}$": "Toma la razón entre BD y BC igual a AB sobre AC"
+      },
+      "solucion": "La bisectriz divide el lado opuesto en la razón de los lados adyacentes: $\\frac{BD}{DC}=\\frac{AB}{AC}=\\frac{6}{9}=\\frac{2}{3}$. Como $BD+DC=10$, $BD=10\\cdot\\frac{2}{5}=4$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "El cuadrilátero $ABCD$ está inscrito en una circunferencia, con $\\angle A=70^\\circ$ y $\\angle B=105^\\circ$. ¿Cuánto mide $\\angle C$?",
+      "options": [
+        "$70^\\circ$",
+        "$105^\\circ$",
+        "$110^\\circ$",
+        "$75^\\circ$"
+      ],
+      "correct_option": "$110^\\circ$",
+      "difficulty": 1050,
+      "distractores": {
+        "$70^\\circ$": "Cree que los ángulos opuestos son iguales",
+        "$105^\\circ$": "Copia el ángulo del vértice vecino",
+        "$75^\\circ$": "Calcula el ángulo D en lugar del C"
+      },
+      "solucion": "En un cuadrilátero inscrito los ángulos opuestos suman $180^\\circ$, porque abarcan entre los dos toda la circunferencia. Como $C$ es opuesto a $A$, $\\angle C=180^\\circ-70^\\circ=110^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Los puntos $A$, $B$ y $C$ están en una circunferencia de centro $O$, con $\\angle AOB=140^\\circ$ y $C$ sobre el arco mayor $AB$. ¿Cuánto mide $\\angle ACB$?",
+      "options": [
+        "$140^\\circ$",
+        "$110^\\circ$",
+        "$40^\\circ$",
+        "$70^\\circ$"
+      ],
+      "correct_option": "$70^\\circ$",
+      "difficulty": 1100,
+      "distractores": {
+        "$140^\\circ$": "Iguala el ángulo inscrito al ángulo central",
+        "$110^\\circ$": "Pone el punto C sobre el arco menor",
+        "$40^\\circ$": "Resta el ángulo central de ciento ochenta"
+      },
+      "solucion": "Un ángulo inscrito mide la mitad del ángulo central que abarca el mismo arco. Con $C$ en el arco mayor, $\\angle ACB$ abarca el arco menor $AB$, de $140^\\circ$: mide $70^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Las cuerdas $AB$ y $CD$ de una circunferencia se cortan en un punto interior $P$. El arco $AC$ que no contiene a $B$ ni a $D$ mide $80^\\circ$, y el arco $BD$ que no contiene a $A$ ni a $C$ mide $40^\\circ$. ¿Cuánto mide $\\angle APC$?",
+      "options": [
+        "$60^\\circ$",
+        "$120^\\circ$",
+        "$20^\\circ$",
+        "$80^\\circ$"
+      ],
+      "correct_option": "$60^\\circ$",
+      "difficulty": 1350,
+      "distractores": {
+        "$120^\\circ$": "Suma los dos arcos sin dividir entre dos",
+        "$20^\\circ$": "Usa la semidiferencia, como para un punto exterior",
+        "$80^\\circ$": "Iguala el ángulo al arco que tiene enfrente"
+      },
+      "solucion": "Trazando $AD$, el ángulo $APC$ es exterior al triángulo $APD$: $\\angle APC=\\angle ADC+\\angle DAB$. Esos ángulos inscritos miden la mitad de los arcos $AC$ y $BD$: $40^\\circ+20^\\circ=60^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Desde un punto $P$ exterior a una circunferencia de centro $O$ se trazan las tangentes $PA$ y $PB$, con $\\angle APB=50^\\circ$. ¿Cuánto mide el arco menor $AB$?",
+      "options": [
+        "$50^\\circ$",
+        "$130^\\circ$",
+        "$100^\\circ$",
+        "$65^\\circ$"
+      ],
+      "correct_option": "$130^\\circ$",
+      "difficulty": 1250,
+      "distractores": {
+        "$50^\\circ$": "Iguala el arco al ángulo entre las tangentes",
+        "$100^\\circ$": "Duplica el ángulo entre las tangentes",
+        "$65^\\circ$": "Da la mitad del arco, como un ángulo inscrito"
+      },
+      "solucion": "Los radios $OA$ y $OB$ son perpendiculares a las tangentes, así que en el cuadrilátero $OAPB$ hay dos ángulos rectos: $\\angle AOB=360^\\circ-90^\\circ-90^\\circ-50^\\circ=130^\\circ$, y el arco menor $AB$ mide lo mismo que su ángulo central.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Un triángulo $ABC$ está inscrito en una circunferencia de radio $5$, y su lado $BC$ mide $8$. ¿Cuánto vale $\\operatorname{sen} A$?",
+      "options": [
+        "$\\frac{3}{5}$",
+        "$\\frac{5}{8}$",
+        "$\\frac{4}{5}$",
+        "$\\frac{1}{2}$"
+      ],
+      "correct_option": "$\\frac{4}{5}$",
+      "difficulty": 1500,
+      "distractores": {
+        "$\\frac{3}{5}$": "Calcula el coseno en lugar del seno",
+        "$\\frac{5}{8}$": "Invierte la razón entre el radio y el lado",
+        "$\\frac{1}{2}$": "Supone que el ángulo A mide treinta grados"
+      },
+      "solucion": "Todos los ángulos inscritos que abarcan la cuerda $BC$ tienen el mismo seno. Si se toma $A'$ diametralmente opuesto a $B$, el triángulo $A'BC$ es rectángulo en $C$ y $\\operatorname{sen} A'=\\frac{BC}{2R}=\\frac{8}{10}=\\frac{4}{5}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Desde lo alto de un faro de $30$ m, el ángulo de depresión hacia un bote es de $30^\\circ$. ¿A qué distancia horizontal de la base del faro está el bote?",
+      "options": [
+        "$10\\sqrt{3}$ m",
+        "$60$ m",
+        "$30$ m",
+        "$30\\sqrt{3}$ m"
+      ],
+      "correct_option": "$30\\sqrt{3}$ m",
+      "difficulty": 1100,
+      "distractores": {
+        "$10\\sqrt{3}$ m": "Usa la tangente del ángulo al revés",
+        "$60$ m": "Da la distancia en línea recta hasta el bote",
+        "$30$ m": "Supone que la distancia es igual a la altura"
+      },
+      "solucion": "El ángulo de depresión es igual al ángulo de elevación desde el bote. En el triángulo rectángulo, $\\tan30^\\circ=\\frac{30}{d}$, así que $d=\\frac{30}{\\tan30^\\circ}=30\\sqrt{3}$ m.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Desde un punto del suelo, la cima de una torre se ve con un ángulo de elevación de $30^\\circ$. Al avanzar $20$ m en línea recta hacia la torre, el ángulo es de $60^\\circ$. ¿Cuál es la altura de la torre?",
+      "options": [
+        "$10\\sqrt{3}$ m",
+        "$20\\sqrt{3}$ m",
+        "$10$ m",
+        "$20$ m"
+      ],
+      "correct_option": "$10\\sqrt{3}$ m",
+      "difficulty": 1400,
+      "distractores": {
+        "$20\\sqrt{3}$ m": "Supone que el segundo punto está a veinte metros",
+        "$10$ m": "Da la distancia del segundo punto a la torre",
+        "$20$ m": "Toma el avance como la altura de la torre"
+      },
+      "solucion": "El triángulo formado por los dos puntos y la cima tiene ángulos de $30^\\circ$ en el primer punto y de $180^\\circ-60^\\circ=120^\\circ$ en el segundo, así que el de la cima mide $30^\\circ$: es isósceles y la distancia del segundo punto a la cima es $20$. La altura es $20\\operatorname{sen}60^\\circ=10\\sqrt{3}$ m.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Dos lados de un triángulo miden $8$ y $10$, y el ángulo entre ellos es de $150^\\circ$. ¿Cuál es el área del triángulo?",
+      "options": [
+        "$40$",
+        "$20$",
+        "$20\\sqrt{3}$",
+        "$80$"
+      ],
+      "correct_option": "$20$",
+      "difficulty": 1250,
+      "distractores": {
+        "$40$": "Toma el ángulo como si fuera recto",
+        "$20\\sqrt{3}$": "Usa el coseno de treinta grados en lugar del seno",
+        "$80$": "Multiplica los dos lados y no hace nada más"
+      },
+      "solucion": "El área es $\\frac{1}{2}\\cdot8\\cdot10\\cdot\\operatorname{sen}150^\\circ$. Como $\\operatorname{sen}150^\\circ=\\operatorname{sen}30^\\circ=\\frac{1}{2}$, el área es $40\\cdot\\frac{1}{2}=20$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Un avión vuela en línea recta a $1000$ m de altura y se aleja de un observador en tierra. El observador lo ve primero con un ángulo de elevación de $45^\\circ$ y, $10$ segundos después, de $30^\\circ$. ¿A qué velocidad vuela el avión, en metros por segundo?",
+      "options": [
+        "$100\\sqrt{3}$",
+        "$100$",
+        "$100(\\sqrt{3}-1)$",
+        "$100(\\sqrt{3}+1)$"
+      ],
+      "correct_option": "$100(\\sqrt{3}-1)$",
+      "difficulty": 1500,
+      "distractores": {
+        "$100\\sqrt{3}$": "Usa la distancia horizontal final como recorrido",
+        "$100$": "Usa la distancia horizontal inicial como recorrido",
+        "$100(\\sqrt{3}+1)$": "Suma las dos distancias horizontales"
+      },
+      "solucion": "Las distancias horizontales del observador al avión son $\\frac{1000}{\\tan45^\\circ}=1000$ y $\\frac{1000}{\\tan30^\\circ}=1000\\sqrt{3}$. En $10$ s el avión recorre su diferencia, $1000(\\sqrt{3}-1)$ m: su velocidad es $100(\\sqrt{3}-1)$ m/s.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Los lados de un triángulo miden $5$, $7$ y $8$. ¿Cuánto mide el ángulo opuesto al lado de $7$?",
+      "options": [
+        "$120^\\circ$",
+        "$90^\\circ$",
+        "$30^\\circ$",
+        "$60^\\circ$"
+      ],
+      "correct_option": "$60^\\circ$",
+      "difficulty": 1350,
+      "distractores": {
+        "$120^\\circ$": "Cambia el signo del coseno al despejar",
+        "$90^\\circ$": "Supone que el triángulo es rectángulo",
+        "$30^\\circ$": "Toma el ángulo cuyo seno es un medio"
+      },
+      "solucion": "Por el teorema del coseno, $7^2=5^2+8^2-2\\cdot5\\cdot8\\cos\\theta$, es decir $49=89-80\\cos\\theta$. Entonces $\\cos\\theta=\\frac{1}{2}$ y $\\theta=60^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "¿Cuántos puntos de coordenadas enteras están sobre la circunferencia $x^2+y^2=25$?",
+      "options": [
+        "$12$",
+        "$4$",
+        "$8$",
+        "$10$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 1300,
+      "distractores": {
+        "$4$": "Cuenta solo los puntos sobre los ejes",
+        "$8$": "Olvida los puntos que están sobre los ejes",
+        "$10$": "Olvida los dos puntos sobre el eje vertical"
+      },
+      "solucion": "Hay que escribir $25$ como suma de dos cuadrados: $25=0+25=9+16$. La primera da $(\\pm5,0)$ y $(0,\\pm5)$, cuatro puntos; la segunda $(\\pm3,\\pm4)$ y $(\\pm4,\\pm3)$, ocho puntos. En total, $12$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "La recta $y=x+k$ es tangente a la circunferencia $x^2+y^2=8$. ¿Cuál es el valor positivo de $k$?",
+      "options": [
+        "$2\\sqrt{2}$",
+        "$4$",
+        "$8$",
+        "$2$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1450,
+      "distractores": {
+        "$2\\sqrt{2}$": "Iguala k al radio de la circunferencia",
+        "$8$": "Iguala k al cuadrado del radio",
+        "$2$": "Divide el radio entre la raíz de dos"
+      },
+      "solucion": "La recta $x-y+k=0$ es tangente si su distancia al centro es el radio: $\\frac{|k|}{\\sqrt{2}}=\\sqrt{8}=2\\sqrt{2}$, de donde $|k|=4$. También: al sustituir queda $2x^2+2kx+k^2-8=0$, con discriminante $64-4k^2=0$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "Un punto $P$ de la parábola $y^2=8x$ está a distancia $7$ de su foco. ¿Cuál es la abscisa de $P$?",
+      "options": [
+        "$7$",
+        "$9$",
+        "$5$",
+        "$3$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1400,
+      "distractores": {
+        "$7$": "Toma la distancia al foco como la abscisa",
+        "$9$": "Suma la distancia focal en lugar de restarla",
+        "$3$": "Resta el doble de la distancia focal"
+      },
+      "solucion": "En $y^2=8x$, $4p=8$: el foco es $(2,0)$ y la directriz $x=-2$. Todo punto de la parábola está a la misma distancia del foco que de la directriz, y esa distancia es $x+2$. De $x+2=7$ sale $x=5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "Sean $F_1$ y $F_2$ los focos de la elipse $\\frac{x^2}{25}+\\frac{y^2}{9}=1$ y $P$ un punto cualquiera de la elipse que no está sobre el eje $x$. ¿Cuál es el perímetro del triángulo $PF_1F_2$?",
+      "options": [
+        "$10$",
+        "$16$",
+        "$14$",
+        "$18$"
+      ],
+      "correct_option": "$18$",
+      "difficulty": 1500,
+      "distractores": {
+        "$10$": "Da solo la suma de las distancias a los focos",
+        "$16$": "Toma la distancia focal igual al semieje menor",
+        "$14$": "Suma una sola vez la distancia del centro al foco"
+      },
+      "solucion": "Con $a=5$ y $b=3$, $c=\\sqrt{25-9}=4$: los focos son $(\\pm4,0)$ y $F_1F_2=8$. Por la definición de elipse, $PF_1+PF_2=2a=10$. El perímetro es $10+8=18$, sea cual sea $P$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "¿Cuántos puntos tienen en común la circunferencia $x^2+y^2=4$ y la hipérbola $xy=1$?",
+      "options": [
+        "$4$",
+        "$2$",
+        "$0$",
+        "$8$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1550,
+      "distractores": {
+        "$2$": "Cuenta solo los puntos del primer cuadrante",
+        "$0$": "Supone que las dos curvas no se cortan",
+        "$8$": "Cuenta dos valores de y por cada valor de x"
+      },
+      "solucion": "Con $y=\\frac{1}{x}$, queda $x^2+\\frac{1}{x^2}=4$, o $x^4-4x^2+1=0$. Entonces $x^2=2\\pm\\sqrt{3}$, dos valores positivos, y cada uno da dos valores de $x$. Cada $x$ determina un único $y=\\frac{1}{x}$: son $4$ puntos, dos en el primer cuadrante y dos en el tercero.",
+      "fuente": "propia"
+    }
+  ]
+}
