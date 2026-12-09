@@ -9,7 +9,8 @@ Estándares Básicos de Competencias (MEN, 2006): sixth–seventh, eighth–nint
 2026-12-01). An item id never changes course (FR-011), so every item is a copy with its own id,
 `OLI<g>-<source id>`, written by `scripts/build_olympiad_bank.py`; the course's own items — the
 unseen questions of its tests, usually `"reserved": true` (FR-035) — come from
-`items/source/olimpiada/olimpiada_<g>.json`. Pure: no I/O.
+`items/source/olimpiada/olimpiada_<g>.json`. A Colegio course may lend only some of its topics
+(`OLYMPIAD_TOPICS`, spec 008 O11). Pure: no I/O.
 """
 
 from __future__ import annotations
@@ -29,7 +30,14 @@ OLYMPIAD_COLEGIO: dict[str, tuple[str, ...]] = {
     "8": ("algebra_basica", "evaluar_para_avanzar_8"),
     "9": ("algebra_basica",),
     "10": ("trigonometria", "algebra_basica"),
-    "11": ("trigonometria", "algebra_basica"),
+    "11": ("trigonometria", "algebra_basica", "precalculo_calculo"),
+}
+
+# A Colegio course that lends a grade only some of its topics (spec 008 O11, owner 2026-12-08):
+# Olimpiada 11.° takes from «Precálculo y cálculo» its reals and its functions; limits and
+# derivatives are for the school year. A course not listed lends every topic.
+OLYMPIAD_TOPICS: dict[tuple[str, str], tuple[str, ...]] = {
+    ("11", "precalculo_calculo"): ("Números reales y desigualdades", "Funciones"),
 }
 
 # What a copy carries, in this order: the source's statement, answer, rating keys and image.
@@ -72,6 +80,15 @@ def source_courses(grade: str, semillero_subjects) -> list[str]:
     `semillero_subjects`), then its Colegio courses."""
     semillero = [f"{subject}_semillero_{grade}" for subject in semillero_subjects]
     return semillero + list(OLYMPIAD_COLEGIO[grade])
+
+
+def copied_items(grade: str, course: str, items: list[dict]) -> list[dict]:
+    """The items of `course` the grade's bank copies: all of them, or those of the topics
+    `OLYMPIAD_TOPICS` lists for (grade, course)."""
+    topics = OLYMPIAD_TOPICS.get((grade, course))
+    if topics is None:
+        return list(items)
+    return [item for item in items if item.get("topic") in topics]
 
 
 def _copy(grade: str, item: dict, retired: bool) -> dict:
