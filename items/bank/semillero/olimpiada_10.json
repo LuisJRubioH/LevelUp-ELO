@@ -4139,6 +4139,356 @@
         "correct_option": "$x = 8$"
     },
     {
+        "id": "OLI10-PR-f052f4e2c7",
+        "content": "¿Cuántos números de tres cifras tienen todas sus cifras impares y distintas entre sí?",
+        "difficulty": 1050,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio de la suma y del producto",
+        "options": [
+            "$60$",
+            "$125$",
+            "$10$",
+            "$48$"
+        ],
+        "correct_option": "$60$"
+    },
+    {
+        "id": "OLI10-PR-cc794e57ff",
+        "content": "¿Cuántos números de una, dos o tres cifras se pueden escribir usando solo las cifras $1$, $2$ y $3$, que pueden repetirse?",
+        "difficulty": 1000,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio de la suma y del producto",
+        "options": [
+            "$27$",
+            "$39$",
+            "$15$",
+            "$729$"
+        ],
+        "correct_option": "$39$"
+    },
+    {
+        "id": "OLI10-PR-8bdbe1167f",
+        "content": "¿Cuántos enteros del $1$ al $999$, incluidos ambos, no tienen la cifra $7$ en su escritura?",
+        "difficulty": 1300,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio de la suma y del producto",
+        "options": [
+            "$729$",
+            "$271$",
+            "$728$",
+            "$648$"
+        ],
+        "correct_option": "$728$"
+    },
+    {
+        "id": "OLI10-PR-6fc027e35c",
+        "content": "¿Cuántos números de cuatro cifras tienen una suma de cifras par?",
+        "difficulty": 1350,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio de la suma y del producto",
+        "options": [
+            "$5000$",
+            "$500$",
+            "$9000$",
+            "$4500$"
+        ],
+        "correct_option": "$4500$"
+    },
+    {
+        "id": "OLI10-PR-33b79e40d9",
+        "content": "¿Cuántas parejas ordenadas $(A,B)$ de subconjuntos de $\\{1,2,3,4,5\\}$ cumplen que $A$ está contenido en $B$ (pueden ser iguales)?",
+        "difficulty": 1600,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio de la suma y del producto",
+        "options": [
+            "$243$",
+            "$1024$",
+            "$32$",
+            "$211$"
+        ],
+        "correct_option": "$243$"
+    },
+    {
+        "id": "OLI10-PR-1c4fb2a29f",
+        "content": "¿Cuántas palabras distintas, con o sin sentido, se forman reordenando todas las letras de CARACAS?",
+        "difficulty": 1150,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "permutaciones y combinaciones",
+        "options": [
+            "$5040$",
+            "$420$",
+            "$2520$",
+            "$840$"
+        ],
+        "correct_option": "$420$"
+    },
+    {
+        "id": "OLI10-PR-d050d6a0cf",
+        "content": "Seis amigos, entre ellos Ana y Beto, se sientan alrededor de una mesa redonda. Dos disposiciones que solo difieren por una rotación se consideran iguales. ¿De cuántas maneras pueden sentarse si Ana y Beto no deben quedar juntos?",
+        "difficulty": 1450,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "permutaciones y combinaciones",
+        "options": [
+            "$480$",
+            "$48$",
+            "$72$",
+            "$120$"
+        ],
+        "correct_option": "$72$"
+    },
+    {
+        "id": "OLI10-PR-f72e79fa46",
+        "content": "En una cuadrícula, una hormiga va del punto $(0,0)$ al punto $(5,3)$ moviéndose solo una unidad a la derecha o una unidad hacia arriba en cada paso. ¿Cuántos caminos distintos pasan por el punto $(2,1)$?",
+        "difficulty": 1350,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "permutaciones y combinaciones",
+        "options": [
+            "$56$",
+            "$13$",
+            "$26$",
+            "$30$"
+        ],
+        "correct_option": "$30$"
+    },
+    {
+        "id": "OLI10-PR-ce27e17e14",
+        "content": "En un octágono convexo se trazan todas sus diagonales, y no hay tres que pasen por un mismo punto interior. ¿Cuántos puntos de corte entre diagonales quedan en el interior del octágono?",
+        "difficulty": 1700,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "permutaciones y combinaciones",
+        "options": [
+            "$70$",
+            "$20$",
+            "$190$",
+            "$28$"
+        ],
+        "correct_option": "$70$"
+    },
+    {
+        "id": "OLI10-PR-62118194af",
+        "content": "¿De cuántas maneras se pueden repartir $10$ caramelos idénticos entre $4$ niños de modo que cada niño reciba al menos un caramelo?",
+        "difficulty": 1550,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "permutaciones y combinaciones",
+        "options": [
+            "$286$",
+            "$84$",
+            "$120$",
+            "$210$"
+        ],
+        "correct_option": "$84$"
+    },
+    {
+        "id": "OLI10-PR-85be82b01c",
+        "content": "¿Cuántos números de cuatro cifras tienen al menos una cifra repetida?",
+        "difficulty": 1300,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "complemento y conteo por casos",
+        "options": [
+            "$4536$",
+            "$3960$",
+            "$4464$",
+            "$4960$"
+        ],
+        "correct_option": "$4464$"
+    },
+    {
+        "id": "OLI10-PR-631b98b2a4",
+        "content": "Se lanzan tres dados distinguibles. ¿En cuántos de los resultados posibles aparece al menos un $6$?",
+        "difficulty": 1150,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "complemento y conteo por casos",
+        "options": [
+            "$108$",
+            "$75$",
+            "$125$",
+            "$91$"
+        ],
+        "correct_option": "$91$"
+    },
+    {
+        "id": "OLI10-PR-c5681eee59",
+        "content": "¿Cuántos subconjuntos de $\\{1,2,3,\\ldots,10\\}$ contienen al menos un número par?",
+        "difficulty": 1200,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "complemento y conteo por casos",
+        "options": [
+            "$992$",
+            "$31$",
+            "$32$",
+            "$1023$"
+        ],
+        "correct_option": "$992$"
+    },
+    {
+        "id": "OLI10-PR-691556f3eb",
+        "content": "¿Cuántos triángulos no congruentes entre sí tienen lados de longitud entera y perímetro $12$?",
+        "difficulty": 1450,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "complemento y conteo por casos",
+        "options": [
+            "$6$",
+            "$3$",
+            "$10$",
+            "$2$"
+        ],
+        "correct_option": "$3$"
+    },
+    {
+        "id": "OLI10-PR-08d6fb1c43",
+        "content": "¿Cuántos números de tres cifras tienen exactamente dos cifras iguales?",
+        "difficulty": 1400,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "complemento y conteo por casos",
+        "options": [
+            "$252$",
+            "$270$",
+            "$243$",
+            "$648$"
+        ],
+        "correct_option": "$243$"
+    },
+    {
+        "id": "OLI10-PR-53786a98cc",
+        "content": "En un cajón oscuro hay $10$ medias rojas, $8$ azules y $1$ verde. ¿Cuántas medias hay que sacar, como mínimo, para asegurar que tres sean del mismo color?",
+        "difficulty": 1250,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio del palomar",
+        "options": [
+            "$7$",
+            "$9$",
+            "$12$",
+            "$6$"
+        ],
+        "correct_option": "$6$"
+    },
+    {
+        "id": "OLI10-PR-f3ded9bb04",
+        "content": "¿Cuántos números distintos hay que elegir, como mínimo, del conjunto $\\{1,2,\\ldots,20\\}$ para asegurar que dos de ellos sumen $21$?",
+        "difficulty": 1300,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio del palomar",
+        "options": [
+            "$11$",
+            "$10$",
+            "$20$",
+            "$12$"
+        ],
+        "correct_option": "$11$"
+    },
+    {
+        "id": "OLI10-PR-0184655212",
+        "content": "¿Cuál es la menor cantidad de enteros que hay que elegir para asegurar que la diferencia de dos de ellos sea divisible por $7$?",
+        "difficulty": 1150,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio del palomar",
+        "options": [
+            "$7$",
+            "$8$",
+            "$14$",
+            "$15$"
+        ],
+        "correct_option": "$8$"
+    },
+    {
+        "id": "OLI10-PR-33c0547f88",
+        "content": "¿Cuántos números distintos hay que elegir, como mínimo, del conjunto $\\{1,2,\\ldots,100\\}$ para asegurar que uno de ellos divida a otro?",
+        "difficulty": 1800,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio del palomar",
+        "options": [
+            "$50$",
+            "$26$",
+            "$51$",
+            "$8$"
+        ],
+        "correct_option": "$51$"
+    },
+    {
+        "id": "OLI10-PR-322d4a4783",
+        "content": "¿Cuál es el menor número de personas que debe tener un grupo para asegurar que al menos cuatro de ellas cumplan años en el mismo mes?",
+        "difficulty": 1200,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio del palomar",
+        "options": [
+            "$48$",
+            "$36$",
+            "$13$",
+            "$37$"
+        ],
+        "correct_option": "$37$"
+    },
+    {
+        "id": "OLI10-PR-41857f83f9",
+        "content": "Se lanzan dos dados. ¿Cuál es la probabilidad de que el producto de los resultados sea par?",
+        "difficulty": 1100,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "probabilidad clásica",
+        "options": [
+            "$\\frac{3}{4}$",
+            "$\\frac{1}{2}$",
+            "$\\frac{1}{4}$",
+            "$\\frac{2}{3}$"
+        ],
+        "correct_option": "$\\frac{3}{4}$"
+    },
+    {
+        "id": "OLI10-PR-76a9845bd7",
+        "content": "Se eligen al azar dos vértices distintos de un cubo. ¿Cuál es la probabilidad de que estén unidos por una arista del cubo?",
+        "difficulty": 1350,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "probabilidad clásica",
+        "options": [
+            "$\\frac{3}{14}$",
+            "$\\frac{3}{7}$",
+            "$\\frac{3}{8}$",
+            "$\\frac{6}{7}$"
+        ],
+        "correct_option": "$\\frac{3}{7}$"
+    },
+    {
+        "id": "OLI10-PR-27b6d19ed7",
+        "content": "Se eligen al azar tres vértices distintos de un hexágono regular. ¿Cuál es la probabilidad de que formen un triángulo equilátero?",
+        "difficulty": 1400,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "probabilidad clásica",
+        "options": [
+            "$\\frac{1}{20}$",
+            "$\\frac{1}{3}$",
+            "$\\frac{1}{10}$",
+            "$\\frac{2}{5}$"
+        ],
+        "correct_option": "$\\frac{1}{10}$"
+    },
+    {
+        "id": "OLI10-PR-3b39304603",
+        "content": "Se ordenan al azar en una fila las letras A, B, C, D y E. ¿Cuál es la probabilidad de que la A quede en algún lugar a la izquierda de la B, no necesariamente junto a ella?",
+        "difficulty": 1450,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "probabilidad clásica",
+        "options": [
+            "$\\frac{1}{5}$",
+            "$\\frac{2}{5}$",
+            "$\\frac{1}{20}$",
+            "$\\frac{1}{2}$"
+        ],
+        "correct_option": "$\\frac{1}{2}$"
+    },
+    {
+        "id": "OLI10-PR-624948b48f",
+        "content": "Se elige al azar uno de los divisores positivos de $72$. ¿Cuál es la probabilidad de que sea un cuadrado perfecto?",
+        "difficulty": 1500,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "probabilidad clásica",
+        "options": [
+            "$\\frac{1}{3}$",
+            "$\\frac{1}{4}$",
+            "$\\frac{1}{18}$",
+            "$\\frac{1}{6}$"
+        ],
+        "correct_option": "$\\frac{1}{3}$"
+    },
+    {
         "id": "OLI10-PR-a5d26d73d3",
         "content": "¿Cuál es el menor entero positivo $n$ tal que $n-1$ es divisible por $2$, $n-2$ por $3$, $n-3$ por $4$, $n-4$ por $5$ y $n-5$ por $6$?",
         "difficulty": 1100,

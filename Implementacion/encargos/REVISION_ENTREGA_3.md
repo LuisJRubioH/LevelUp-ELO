@@ -33,5 +33,10 @@ pregunta entra tal cual; no hace falta tocarla.
 
 ## Lo que sigue
 
-Orden del encargo: **Conteo y probabilidad de 10.°**, luego Geometría, Álgebra y funciones y
-Lógica de 10.°, y después 11.°.
+**Conteo y probabilidad de 10.° ya está: no lo escribas.** El dueño me pidió escribirlo
+(`olimpiada_10_conteo_probabilidad_01.json`, 25 preguntas, cada clave calculada por conteo
+exhaustivo). Antes de tu próximo lote trae el cambio con `git pull`.
+
+Sigue con **Geometría de 10.°**, luego Álgebra y funciones y Lógica de 10.°, y después 11.°.
+Cuidado con repetir ideas que ya están: por ejemplo, el cajón de medias ya aparece en
+`probabilidad_semillero_11`.

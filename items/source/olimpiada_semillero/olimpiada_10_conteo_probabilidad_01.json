@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "¿Cuántos números de tres cifras tienen todas sus cifras impares y distintas entre sí?",
+      "options": [
+        "$60$",
+        "$125$",
+        "$10$",
+        "$48$"
+      ],
+      "correct_option": "$60$",
+      "difficulty": 1050,
+      "distractores": {
+        "$125$": "Permite repetir las cifras impares en las tres posiciones",
+        "$10$": "Cuenta los conjuntos de tres cifras sin importar el orden",
+        "$48$": "Cuenta las cifras pares distintas en lugar de las impares"
+      },
+      "solucion": "Hay cinco cifras impares: $1,3,5,7,9$. La primera posición admite $5$, la segunda las $4$ que quedan y la tercera $3$. Por el principio del producto son $5\\cdot4\\cdot3=60$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "¿Cuántos números de una, dos o tres cifras se pueden escribir usando solo las cifras $1$, $2$ y $3$, que pueden repetirse?",
+      "options": [
+        "$27$",
+        "$39$",
+        "$15$",
+        "$729$"
+      ],
+      "correct_option": "$39$",
+      "difficulty": 1000,
+      "distractores": {
+        "$27$": "Cuenta solo los números de tres cifras",
+        "$15$": "No permite repetir cifras en un mismo número",
+        "$729$": "Multiplica los casos de cada longitud en lugar de sumarlos"
+      },
+      "solucion": "Los números de cada longitud se cuentan por separado: con una cifra hay $3$, con dos $3^2=9$ y con tres $3^3=27$. Los casos no se superponen, así que se suman: $3+9+27=39$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "¿Cuántos enteros del $1$ al $999$, incluidos ambos, no tienen la cifra $7$ en su escritura?",
+      "options": [
+        "$729$",
+        "$271$",
+        "$728$",
+        "$648$"
+      ],
+      "correct_option": "$728$",
+      "difficulty": 1300,
+      "distractores": {
+        "$729$": "Cuenta también la cadena 000, que no es un entero del intervalo",
+        "$271$": "Cuenta los números que sí tienen alguna cifra siete",
+        "$648$": "Cuenta solo los números de exactamente tres cifras"
+      },
+      "solucion": "Escribimos cada número con tres cifras, rellenando con ceros a la izquierda: del $000$ al $999$. Cada posición admite $9$ cifras distintas de $7$, lo que da $9^3=729$ cadenas. Una de ellas es $000$, que no está en el intervalo: quedan $728$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "¿Cuántos números de cuatro cifras tienen una suma de cifras par?",
+      "options": [
+        "$5000$",
+        "$500$",
+        "$9000$",
+        "$4500$"
+      ],
+      "correct_option": "$4500$",
+      "difficulty": 1350,
+      "distractores": {
+        "$5000$": "Cuenta las cadenas de 0000 a 9999 y toma la mitad",
+        "$500$": "Exige que todas las cifras sean pares",
+        "$9000$": "Olvida la condición sobre la suma de las cifras"
+      },
+      "solucion": "Fijadas las tres primeras cifras ($9\\cdot10\\cdot10=900$ maneras), la suma parcial es par o impar, y en cada caso exactamente $5$ de las $10$ últimas cifras dejan la suma total par. Por el principio del producto son $900\\cdot5=4500$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "¿Cuántas parejas ordenadas $(A,B)$ de subconjuntos de $\\{1,2,3,4,5\\}$ cumplen que $A$ está contenido en $B$ (pueden ser iguales)?",
+      "options": [
+        "$243$",
+        "$1024$",
+        "$32$",
+        "$211$"
+      ],
+      "correct_option": "$243$",
+      "difficulty": 1600,
+      "distractores": {
+        "$1024$": "Cuenta todas las parejas de subconjuntos sin la condición",
+        "$32$": "Cuenta solo las maneras de elegir el conjunto B",
+        "$211$": "Excluye las parejas en que A es igual a B"
+      },
+      "solucion": "Cada elemento decide su lugar de forma independiente: está en $A$ (y por tanto en $B$), está en $B$ pero no en $A$, o no está en $B$. Son $3$ opciones para cada uno de los $5$ elementos: $3^5=243$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "¿Cuántas palabras distintas, con o sin sentido, se forman reordenando todas las letras de CARACAS?",
+      "options": [
+        "$5040$",
+        "$420$",
+        "$2520$",
+        "$840$"
+      ],
+      "correct_option": "$420$",
+      "difficulty": 1150,
+      "distractores": {
+        "$5040$": "No descuenta las letras repetidas de la palabra",
+        "$2520$": "Solo descuenta la repetición de la letra C",
+        "$840$": "Solo descuenta la repetición de la letra A"
+      },
+      "solucion": "CARACAS tiene $7$ letras: tres A, dos C, una R y una S. Las $7!$ ordenaciones cuentan cada palabra tantas veces como formas de permutar las A entre sí ($3!$) y las C entre sí ($2!$): $\\frac{7!}{3!\\,2!}=\\frac{5040}{12}=420$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "Seis amigos, entre ellos Ana y Beto, se sientan alrededor de una mesa redonda. Dos disposiciones que solo difieren por una rotación se consideran iguales. ¿De cuántas maneras pueden sentarse si Ana y Beto no deben quedar juntos?",
+      "options": [
+        "$480$",
+        "$48$",
+        "$72$",
+        "$120$"
+      ],
+      "correct_option": "$72$",
+      "difficulty": 1450,
+      "distractores": {
+        "$480$": "Cuenta las filas en lugar de las disposiciones en círculo",
+        "$48$": "Cuenta las disposiciones en que Ana y Beto quedan juntos",
+        "$120$": "Olvida la condición de que no queden juntos"
+      },
+      "solucion": "Sin condición hay $5!=120$ disposiciones en círculo (se fija a Ana y se ordena el resto). Si Ana y Beto van juntos, se tratan como un bloque que puede ir en $2$ órdenes: $2\\cdot4!=48$. Por complemento, quedan $120-48=72$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "En una cuadrícula, una hormiga va del punto $(0,0)$ al punto $(5,3)$ moviéndose solo una unidad a la derecha o una unidad hacia arriba en cada paso. ¿Cuántos caminos distintos pasan por el punto $(2,1)$?",
+      "options": [
+        "$56$",
+        "$13$",
+        "$26$",
+        "$30$"
+      ],
+      "correct_option": "$30$",
+      "difficulty": 1350,
+      "distractores": {
+        "$56$": "Cuenta todos los caminos sin exigir el punto intermedio",
+        "$13$": "Suma los caminos de cada tramo en vez de multiplicarlos",
+        "$26$": "Cuenta los caminos que evitan el punto intermedio"
+      },
+      "solucion": "Hasta $(2,1)$ hay $3$ pasos, de los cuales $1$ es hacia arriba: $\\binom{3}{1}=3$ caminos. De $(2,1)$ a $(5,3)$ hay $5$ pasos con $2$ hacia arriba: $\\binom{5}{2}=10$. Cada primer tramo se combina con cada segundo: $3\\cdot10=30$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "En un octágono convexo se trazan todas sus diagonales, y no hay tres que pasen por un mismo punto interior. ¿Cuántos puntos de corte entre diagonales quedan en el interior del octágono?",
+      "options": [
+        "$70$",
+        "$20$",
+        "$190$",
+        "$28$"
+      ],
+      "correct_option": "$70$",
+      "difficulty": 1700,
+      "distractores": {
+        "$20$": "Cuenta las diagonales en lugar de sus cortes",
+        "$190$": "Cuenta todos los pares de diagonales, se crucen o no",
+        "$28$": "Cuenta los pares de vértices del octágono"
+      },
+      "solucion": "Cuatro vértices del octágono forman un cuadrilátero convexo, cuyas dos diagonales se cortan en exactamente un punto interior; y cada punto de corte viene de un único grupo de cuatro vértices. Por eso hay tantos cortes como grupos de cuatro vértices: $\\binom{8}{4}=70$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "¿De cuántas maneras se pueden repartir $10$ caramelos idénticos entre $4$ niños de modo que cada niño reciba al menos un caramelo?",
+      "options": [
+        "$286$",
+        "$84$",
+        "$120$",
+        "$210$"
+      ],
+      "correct_option": "$84$",
+      "difficulty": 1550,
+      "distractores": {
+        "$286$": "Permite que algún niño se quede sin caramelos",
+        "$120$": "Elige tres separadores entre diez lugares en vez de nueve",
+        "$210$": "Elige cuatro caramelos entre diez como si fueran distintos"
+      },
+      "solucion": "Se ponen los $10$ caramelos en fila: quedan $9$ huecos entre ellos. Repartir con todos positivos equivale a elegir $3$ de esos huecos para cortar la fila en $4$ partes no vacías: $\\binom{9}{3}=84$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "¿Cuántos números de cuatro cifras tienen al menos una cifra repetida?",
+      "options": [
+        "$4536$",
+        "$3960$",
+        "$4464$",
+        "$4960$"
+      ],
+      "correct_option": "$4464$",
+      "difficulty": 1300,
+      "distractores": {
+        "$4536$": "Cuenta los números con las cuatro cifras distintas",
+        "$3960$": "Resta también las cadenas distintas que empiezan con cero",
+        "$4960$": "Cuenta además las cadenas que empiezan con cero"
+      },
+      "solucion": "Es más fácil contar lo contrario. Con las cuatro cifras distintas hay $9\\cdot9\\cdot8\\cdot7=4536$ números (la primera no es cero). De los $9000$ números de cuatro cifras quedan $9000-4536=4464$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "Se lanzan tres dados distinguibles. ¿En cuántos de los resultados posibles aparece al menos un $6$?",
+      "options": [
+        "$108$",
+        "$75$",
+        "$125$",
+        "$91$"
+      ],
+      "correct_option": "$91$",
+      "difficulty": 1150,
+      "distractores": {
+        "$108$": "Suma los casos de cada dado sin descontar los repetidos",
+        "$75$": "Cuenta solo los resultados con exactamente un seis",
+        "$125$": "Cuenta los resultados en los que no aparece ningún seis"
+      },
+      "solucion": "Hay $6^3=216$ resultados. En $5^3=125$ de ellos ningún dado muestra $6$. Por complemento, en $216-125=91$ aparece al menos un $6$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "¿Cuántos subconjuntos de $\\{1,2,3,\\ldots,10\\}$ contienen al menos un número par?",
+      "options": [
+        "$992$",
+        "$31$",
+        "$32$",
+        "$1023$"
+      ],
+      "correct_option": "$992$",
+      "difficulty": 1200,
+      "distractores": {
+        "$31$": "Cuenta los subconjuntos no vacíos formados solo por pares",
+        "$32$": "Cuenta los subconjuntos que no tienen ningún par",
+        "$1023$": "Solo excluye el subconjunto vacío"
+      },
+      "solucion": "Hay $2^{10}=1024$ subconjuntos. Los que no tienen pares están formados solo por los $5$ impares: son $2^5=32$, incluido el vacío. Por complemento, $1024-32=992$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "¿Cuántos triángulos no congruentes entre sí tienen lados de longitud entera y perímetro $12$?",
+      "options": [
+        "$6$",
+        "$3$",
+        "$10$",
+        "$2$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1450,
+      "distractores": {
+        "$6$": "Incluye los tríos en que un lado iguala la suma de los otros",
+        "$10$": "Cuenta como distintos los órdenes de un mismo trío de lados",
+        "$2$": "Olvida el caso del triángulo equilátero"
+      },
+      "solucion": "Con lados $a\\le b\\le c$ y $a+b+c=12$, la desigualdad triangular $a+b>c$ equivale a $c<6$; como $c$ es el mayor, $c\\ge4$. Si $c=5$: $(2,5,5)$ y $(3,4,5)$. Si $c=4$: $(4,4,4)$. Son $3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "¿Cuántos números de tres cifras tienen exactamente dos cifras iguales?",
+      "options": [
+        "$252$",
+        "$270$",
+        "$243$",
+        "$648$"
+      ],
+      "correct_option": "$243$",
+      "difficulty": 1400,
+      "distractores": {
+        "$252$": "Olvida restar los números con las tres cifras iguales",
+        "$270$": "Admite el cero como primera cifra al contar",
+        "$648$": "Cuenta los números con las tres cifras distintas"
+      },
+      "solucion": "De los $900$ números de tres cifras, $9\\cdot9\\cdot8=648$ tienen las tres cifras distintas y $9$ las tienen todas iguales ($111,\\ldots,999$). Los demás tienen exactamente dos iguales: $900-648-9=243$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "En un cajón oscuro hay $10$ medias rojas, $8$ azules y $1$ verde. ¿Cuántas medias hay que sacar, como mínimo, para asegurar que tres sean del mismo color?",
+      "options": [
+        "$7$",
+        "$9$",
+        "$12$",
+        "$6$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1250,
+      "distractores": {
+        "$7$": "Aplica la fórmula sin notar que hay una sola verde",
+        "$9$": "Toma tres medias por cada uno de los colores",
+        "$12$": "Busca asegurar tres medias rojas en particular"
+      },
+      "solucion": "En el peor caso se sacan dos rojas, dos azules y la única verde: $5$ medias sin tres del mismo color. La sexta es roja o azul y completa tres de ese color. Con $5$ no basta: el mínimo es $6$. La cuenta habitual, $3\\cdot2+1=7$, supone dos medias de cada color.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "¿Cuántos números distintos hay que elegir, como mínimo, del conjunto $\\{1,2,\\ldots,20\\}$ para asegurar que dos de ellos sumen $21$?",
+      "options": [
+        "$11$",
+        "$10$",
+        "$20$",
+        "$12$"
+      ],
+      "correct_option": "$11$",
+      "difficulty": 1300,
+      "distractores": {
+        "$10$": "Toma el número de parejas que suman veintiuno",
+        "$20$": "Cree que hay que tomar casi todos los números",
+        "$12$": "Suma una unidad de más al peor caso"
+      },
+      "solucion": "Los números se agrupan en $10$ parejas que suman $21$: $\\{1,20\\},\\{2,19\\},\\ldots,\\{10,11\\}$. Con $10$ números, uno de cada pareja, ninguna suma da $21$. Con $11$, dos caen en la misma pareja y suman $21$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "¿Cuál es la menor cantidad de enteros que hay que elegir para asegurar que la diferencia de dos de ellos sea divisible por $7$?",
+      "options": [
+        "$7$",
+        "$8$",
+        "$14$",
+        "$15$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 1150,
+      "distractores": {
+        "$7$": "Toma el número de residuos como respuesta",
+        "$14$": "Busca dos enteros por cada residuo posible",
+        "$15$": "Piensa en dos vueltas completas de residuos"
+      },
+      "solucion": "Dos enteros tienen diferencia divisible por $7$ si dejan el mismo residuo al dividir entre $7$. Hay $7$ residuos posibles: con $7$ enteros pueden ser todos distintos ($0,1,\\ldots,6$), pero con $8$ dos comparten residuo.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "¿Cuántos números distintos hay que elegir, como mínimo, del conjunto $\\{1,2,\\ldots,100\\}$ para asegurar que uno de ellos divida a otro?",
+      "options": [
+        "$50$",
+        "$26$",
+        "$51$",
+        "$8$"
+      ],
+      "correct_option": "$51$",
+      "difficulty": 1800,
+      "distractores": {
+        "$50$": "Toma el tamaño del peor caso como respuesta",
+        "$26$": "Piensa solo en la mitad de los números impares",
+        "$8$": "Cuenta las potencias de dos menores que cien"
+      },
+      "solucion": "Cada número se escribe como $2^k m$ con $m$ impar. Hay $50$ impares $m$, y los números con el mismo $m$ forman una cadena en la que cada uno divide al siguiente. Con $51$ números, dos caen en la misma cadena. Con $50$ no basta: en $\\{51,\\ldots,100\\}$ ninguno divide a otro.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "¿Cuál es el menor número de personas que debe tener un grupo para asegurar que al menos cuatro de ellas cumplan años en el mismo mes?",
+      "options": [
+        "$48$",
+        "$36$",
+        "$13$",
+        "$37$"
+      ],
+      "correct_option": "$37$",
+      "difficulty": 1200,
+      "distractores": {
+        "$48$": "Multiplica cuatro personas por los doce meses",
+        "$36$": "Toma el peor caso como respuesta",
+        "$13$": "Asegura solo dos personas en el mismo mes"
+      },
+      "solucion": "En el peor caso cada mes tiene $3$ cumpleaños: $3\\cdot12=36$ personas sin que ningún mes llegue a $4$. Una persona más tiene que caer en un mes que ya tiene $3$: el mínimo es $37$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se lanzan dos dados. ¿Cuál es la probabilidad de que el producto de los resultados sea par?",
+      "options": [
+        "$\\frac{3}{4}$",
+        "$\\frac{1}{2}$",
+        "$\\frac{1}{4}$",
+        "$\\frac{2}{3}$"
+      ],
+      "correct_option": "$\\frac{3}{4}$",
+      "difficulty": 1100,
+      "distractores": {
+        "$\\frac{1}{2}$": "Supone que par e impar son igual de probables",
+        "$\\frac{1}{4}$": "Calcula la probabilidad de que el producto sea impar",
+        "$\\frac{2}{3}$": "Trata los tres casos de paridad como igual de probables"
+      },
+      "solucion": "El producto es impar solo si los dos dados son impares: $\\frac{3}{6}\\cdot\\frac{3}{6}=\\frac{1}{4}$. Por complemento, la probabilidad de que sea par es $1-\\frac{1}{4}=\\frac{3}{4}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se eligen al azar dos vértices distintos de un cubo. ¿Cuál es la probabilidad de que estén unidos por una arista del cubo?",
+      "options": [
+        "$\\frac{3}{14}$",
+        "$\\frac{3}{7}$",
+        "$\\frac{3}{8}$",
+        "$\\frac{6}{7}$"
+      ],
+      "correct_option": "$\\frac{3}{7}$",
+      "difficulty": 1350,
+      "distractores": {
+        "$\\frac{3}{14}$": "Usa parejas ordenadas solo en el denominador",
+        "$\\frac{3}{8}$": "Divide las aristas de un vértice entre los vértices",
+        "$\\frac{6}{7}$": "Cuenta también las diagonales de las caras"
+      },
+      "solucion": "Hay $\\binom{8}{2}=28$ parejas de vértices, todas igual de probables, y $12$ de ellas son aristas. La probabilidad es $\\frac{12}{28}=\\frac{3}{7}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se eligen al azar tres vértices distintos de un hexágono regular. ¿Cuál es la probabilidad de que formen un triángulo equilátero?",
+      "options": [
+        "$\\frac{1}{20}$",
+        "$\\frac{1}{3}$",
+        "$\\frac{1}{10}$",
+        "$\\frac{2}{5}$"
+      ],
+      "correct_option": "$\\frac{1}{10}$",
+      "difficulty": 1400,
+      "distractores": {
+        "$\\frac{1}{20}$": "Cuenta solo uno de los dos triángulos equiláteros",
+        "$\\frac{1}{3}$": "Divide los dos triángulos entre los seis vértices",
+        "$\\frac{2}{5}$": "Cuenta también los triángulos isósceles"
+      },
+      "solucion": "Hay $\\binom{6}{3}=20$ tríos de vértices, igual de probables. Solo forman triángulo equilátero los dos que toman vértices alternos: $\\{1,3,5\\}$ y $\\{2,4,6\\}$. La probabilidad es $\\frac{2}{20}=\\frac{1}{10}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se ordenan al azar en una fila las letras A, B, C, D y E. ¿Cuál es la probabilidad de que la A quede en algún lugar a la izquierda de la B, no necesariamente junto a ella?",
+      "options": [
+        "$\\frac{1}{5}$",
+        "$\\frac{2}{5}$",
+        "$\\frac{1}{20}$",
+        "$\\frac{1}{2}$"
+      ],
+      "correct_option": "$\\frac{1}{2}$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\frac{1}{5}$": "Cuenta solo las filas con la A justo antes de la B",
+        "$\\frac{2}{5}$": "Cuenta las filas en que la A y la B quedan juntas",
+        "$\\frac{1}{20}$": "Exige que la A y la B ocupen los dos primeros lugares"
+      },
+      "solucion": "Intercambiar la A y la B convierte cada fila con la A a la izquierda en una con la A a la derecha, y viceversa. Las dos clases tienen el mismo número de filas, así que la probabilidad es $\\frac{1}{2}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se elige al azar uno de los divisores positivos de $72$. ¿Cuál es la probabilidad de que sea un cuadrado perfecto?",
+      "options": [
+        "$\\frac{1}{3}$",
+        "$\\frac{1}{4}$",
+        "$\\frac{1}{18}$",
+        "$\\frac{1}{6}$"
+      ],
+      "correct_option": "$\\frac{1}{3}$",
+      "difficulty": 1500,
+      "distractores": {
+        "$\\frac{1}{4}$": "Olvida que el uno es un cuadrado perfecto",
+        "$\\frac{1}{18}$": "Divide entre setenta y dos en vez de los divisores",
+        "$\\frac{1}{6}$": "Cuenta solo los cuadrados de números primos"
+      },
+      "solucion": "Como $72=2^3\\cdot3^2$, tiene $(3+1)(2+1)=12$ divisores. Un divisor $2^a3^b$ es cuadrado si $a$ y $b$ son pares: $a\\in\\{0,2\\}$, $b\\in\\{0,2\\}$, es decir $1,4,9,36$. La probabilidad es $\\frac{4}{12}=\\frac{1}{3}$.",
+      "fuente": "propia"
+    }
+  ]
+}
