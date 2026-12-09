@@ -323,8 +323,8 @@ Proporción de demanda por tema, tomada de Saber 11 (§ 1.3): unas **34 % de int
      Olimpiada 11.° los 55 ítems de reales y funciones del curso de 11.°.
    - llevar a Olimpiada 10.° y 11.° las preguntas de práctica del encargo 04 — entrega OP: lote
      por lote, por el generador de olimpiada; 10.°: Teoría de números (25), Conteo y probabilidad (25),
-     Geometría (25) y Álgebra y funciones (25) ya están; las tres últimas, escritas por el
-     planeador a pedido del dueño.
+     Geometría (25), Álgebra y funciones (25) y Lógica y razonamiento (15) ya están: 10.° está
+     completo; las cuatro últimas, escritas por el planeador a pedido del dueño. Falta 11.°.
 3. Catálogo de **errores nombrados por subtema** (cada opción incorrecta es un error concreto,
    Implementacion/CABOS_SUELTOS.md D4) y plantillas de ítem para lo que el libro no trae.
 4. Ítems difíciles de olimpiada y de cónicas; revisión de todo lo que produzca el constructor.
