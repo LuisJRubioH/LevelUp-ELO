@@ -4976,6 +4976,356 @@
         ]
     },
     {
+        "id": "OLI11-PR-c624196073",
+        "content": "¿Cuántas funciones $f:\\{1,2,3,4\\}\\to\\{1,2,3\\}$ cumplen $f(1)\\ne f(2)$?",
+        "difficulty": 1150,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio de la suma y del producto",
+        "options": [
+            "$54$",
+            "$81$",
+            "$24$",
+            "$18$"
+        ],
+        "correct_option": "$54$"
+    },
+    {
+        "id": "OLI11-PR-44e7047666",
+        "content": "Se lanza una moneda $8$ veces y se anota la sucesión de caras (C) y sellos (S). ¿Cuántas de las $256$ sucesiones posibles no tienen dos caras seguidas?",
+        "difficulty": 1450,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio de la suma y del producto",
+        "options": [
+            "$34$",
+            "$55$",
+            "$89$",
+            "$128$"
+        ],
+        "correct_option": "$55$"
+    },
+    {
+        "id": "OLI11-PR-36ca89760c",
+        "content": "Un club tiene $6$ mujeres y $5$ hombres. Se elige un presidente y un secretario, que deben ser de distinto sexo. ¿De cuántas maneras se puede hacer?",
+        "difficulty": 1050,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio de la suma y del producto",
+        "options": [
+            "$30$",
+            "$110$",
+            "$60$",
+            "$11$"
+        ],
+        "correct_option": "$60$"
+    },
+    {
+        "id": "OLI11-PR-d943805cc6",
+        "content": "¿Cuántos enteros $n$ con $1\\le n\\le1000$ se escriben en base $3$ sin usar la cifra $2$?",
+        "difficulty": 1500,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio de la suma y del producto",
+        "options": [
+            "$63$",
+            "$127$",
+            "$42$",
+            "$105$"
+        ],
+        "correct_option": "$105$"
+    },
+    {
+        "id": "OLI11-PR-a7e935d810",
+        "content": "¿Cuántos cuadrados de cualquier tamaño, con lados sobre las líneas de la cuadrícula, hay en un tablero de $6\\times6$ casillas?",
+        "difficulty": 1200,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio de la suma y del producto",
+        "options": [
+            "$91$",
+            "$36$",
+            "$37$",
+            "$441$"
+        ],
+        "correct_option": "$91$"
+    },
+    {
+        "id": "OLI11-PR-0f7932c5d0",
+        "content": "¿Cuántos números de cinco cifras tienen sus cifras en orden estrictamente creciente de izquierda a derecha?",
+        "difficulty": 1250,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "permutaciones y combinaciones",
+        "options": [
+            "$252$",
+            "$126$",
+            "$15120$",
+            "$120$"
+        ],
+        "correct_option": "$126$"
+    },
+    {
+        "id": "OLI11-PR-908be5327d",
+        "content": "Cinco cartas distintas se meten al azar en sus cinco sobres, una por sobre. ¿De cuántas maneras puede ocurrir que ninguna carta quede en su propio sobre?",
+        "difficulty": 1450,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "permutaciones y combinaciones",
+        "options": [
+            "$120$",
+            "$119$",
+            "$44$",
+            "$76$"
+        ],
+        "correct_option": "$44$"
+    },
+    {
+        "id": "OLI11-PR-bb0f4a789f",
+        "content": "¿Cuál es el coeficiente de $x^3$ en el desarrollo de $\\left(x+\\dfrac2x\\right)^9$?",
+        "difficulty": 1400,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "permutaciones y combinaciones",
+        "options": [
+            "$84$",
+            "$168$",
+            "$5376$",
+            "$672$"
+        ],
+        "correct_option": "$672$"
+    },
+    {
+        "id": "OLI11-PR-38588c1e10",
+        "content": "¿Cuántos subconjuntos de tres elementos de $\\{1,2,\\ldots,10\\}$ no contienen dos números consecutivos?",
+        "difficulty": 1500,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "permutaciones y combinaciones",
+        "options": [
+            "$56$",
+            "$120$",
+            "$64$",
+            "$84$"
+        ],
+        "correct_option": "$56$"
+    },
+    {
+        "id": "OLI11-PR-131249b5d3",
+        "content": "En un torneo, cada equipo juega exactamente una vez contra cada uno de los demás, y en total se jugaron $66$ partidos. ¿Cuántos equipos había?",
+        "difficulty": 1100,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "permutaciones y combinaciones",
+        "options": [
+            "$11$",
+            "$12$",
+            "$33$",
+            "$66$"
+        ],
+        "correct_option": "$12$"
+    },
+    {
+        "id": "OLI11-PR-85edf80d55",
+        "content": "¿Cuántos enteros del $1$ al $1000$ no son divisibles por $2$, ni por $3$, ni por $5$?",
+        "difficulty": 1300,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "complemento y conteo por casos",
+        "options": [
+            "$267$",
+            "$734$",
+            "$266$",
+            "$33$"
+        ],
+        "correct_option": "$266$"
+    },
+    {
+        "id": "OLI11-PR-fb5ccc8226",
+        "content": "¿De cuántas maneras se pueden repartir $5$ libros distintos entre $3$ niños de modo que cada niño reciba al menos un libro?",
+        "difficulty": 1500,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "complemento y conteo por casos",
+        "options": [
+            "$243$",
+            "$147$",
+            "$90$",
+            "$150$"
+        ],
+        "correct_option": "$150$"
+    },
+    {
+        "id": "OLI11-PR-7736839919",
+        "content": "¿Cuántos enteros del $1$ al $600$ no son cuadrados perfectos ni cubos perfectos?",
+        "difficulty": 1250,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "complemento y conteo por casos",
+        "options": [
+            "$570$",
+            "$568$",
+            "$576$",
+            "$592$"
+        ],
+        "correct_option": "$570$"
+    },
+    {
+        "id": "OLI11-PR-443f21ebb4",
+        "content": "Se lanzan cuatro dados distinguibles. ¿En cuántos de los $1296$ resultados el mayor número obtenido es exactamente $5$?",
+        "difficulty": 1400,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "complemento y conteo por casos",
+        "options": [
+            "$625$",
+            "$369$",
+            "$500$",
+            "$671$"
+        ],
+        "correct_option": "$369$"
+    },
+    {
+        "id": "OLI11-PR-ea82be09ca",
+        "content": "¿Cuántos triángulos (de área positiva) tienen sus tres vértices entre los $9$ puntos de una cuadrícula de $3\\times3$?",
+        "difficulty": 1450,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "complemento y conteo por casos",
+        "options": [
+            "$84$",
+            "$78$",
+            "$76$",
+            "$82$"
+        ],
+        "correct_option": "$76$"
+    },
+    {
+        "id": "OLI11-PR-3f043e8c25",
+        "content": "¿Cuántos puntos de coordenadas enteras hay que tomar en el plano, como mínimo, para asegurar que el punto medio de dos de ellos también tenga coordenadas enteras?",
+        "difficulty": 1350,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio del palomar",
+        "options": [
+            "$3$",
+            "$4$",
+            "$9$",
+            "$5$"
+        ],
+        "correct_option": "$5$"
+    },
+    {
+        "id": "OLI11-PR-4b86dc71c0",
+        "content": "En una reunión de $10$ personas, cada una cuenta cuántos amigos tiene entre las otras nueve (la amistad es mutua). ¿Cuál es la mayor cantidad de valores distintos que puede haber entre esas $10$ cuentas?",
+        "difficulty": 1450,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio del palomar",
+        "options": [
+            "$9$",
+            "$10$",
+            "$8$",
+            "$5$"
+        ],
+        "correct_option": "$9$"
+    },
+    {
+        "id": "OLI11-PR-9af11c205a",
+        "content": "¿Cuántos números reales del intervalo $[0,1]$ hay que elegir, como mínimo, para asegurar que dos de ellos estén a distancia menor o igual que $\\dfrac1{10}$?",
+        "difficulty": 1350,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio del palomar",
+        "options": [
+            "$12$",
+            "$11$",
+            "$10$",
+            "$9$"
+        ],
+        "correct_option": "$11$"
+    },
+    {
+        "id": "OLI11-PR-c472d998b8",
+        "content": "¿Cuál es el menor $m$ tal que toda sucesión de $m$ números reales distintos tiene una subsucesión creciente de $4$ términos o una decreciente de $4$ términos?",
+        "difficulty": 1600,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio del palomar",
+        "options": [
+            "$9$",
+            "$16$",
+            "$10$",
+            "$7$"
+        ],
+        "correct_option": "$10$"
+    },
+    {
+        "id": "OLI11-PR-c4b4afce56",
+        "content": "¿Cuántos enteros hay que elegir, como mínimo, para asegurar que la suma o la diferencia de dos de ellos sea múltiplo de $10$?",
+        "difficulty": 1350,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio del palomar",
+        "options": [
+            "$11$",
+            "$6$",
+            "$5$",
+            "$7$"
+        ],
+        "correct_option": "$7$"
+    },
+    {
+        "id": "OLI11-PR-f46139d192",
+        "content": "Una familia tiene dos hijos, y se sabe que al menos uno es niña. Si niño y niña son igualmente probables, ¿cuál es la probabilidad de que los dos sean niñas?",
+        "difficulty": 1300,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "probabilidad clásica",
+        "options": [
+            "$\\frac{1}{3}$",
+            "$\\frac{1}{2}$",
+            "$\\frac{1}{4}$",
+            "$\\frac{2}{3}$"
+        ],
+        "correct_option": "$\\frac{1}{3}$"
+    },
+    {
+        "id": "OLI11-PR-10654dc8e3",
+        "content": "La urna A tiene $3$ bolas blancas y $2$ negras; la urna B, $1$ blanca y $4$ negras. Se elige una urna al azar y de ella se saca una bola, que resulta blanca. ¿Cuál es la probabilidad de que viniera de la urna A?",
+        "difficulty": 1450,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "probabilidad clásica",
+        "options": [
+            "$\\frac{3}{5}$",
+            "$\\frac{3}{4}$",
+            "$\\frac{3}{10}$",
+            "$\\frac{1}{2}$"
+        ],
+        "correct_option": "$\\frac{3}{4}$"
+    },
+    {
+        "id": "OLI11-PR-20377c96ac",
+        "content": "Se hacen dos cortes al azar, independientes y uniformes, en un palo de longitud $1$, y queda partido en tres trozos. ¿Cuál es la probabilidad de que con los tres trozos se pueda formar un triángulo?",
+        "difficulty": 1500,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "probabilidad clásica",
+        "options": [
+            "$\\frac{1}{2}$",
+            "$\\frac{3}{4}$",
+            "$\\frac{1}{4}$",
+            "$\\frac{1}{3}$"
+        ],
+        "correct_option": "$\\frac{1}{4}$"
+    },
+    {
+        "id": "OLI11-PR-453780aa00",
+        "content": "Se lanzan dos dados distinguibles y se sabe que al menos uno muestra un $3$. ¿Cuál es la probabilidad de que la suma sea $7$?",
+        "difficulty": 1350,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "probabilidad clásica",
+        "options": [
+            "$\\frac{1}{6}$",
+            "$\\frac{1}{18}$",
+            "$\\frac{1}{11}$",
+            "$\\frac{2}{11}$"
+        ],
+        "correct_option": "$\\frac{2}{11}$"
+    },
+    {
+        "id": "OLI11-PR-de77e69da1",
+        "content": "Ana y Beto lanzan un dado por turnos, empezando Ana, y gana el primero que saque un $6$. ¿Cuál es la probabilidad de que gane Ana?",
+        "difficulty": 1500,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "probabilidad clásica",
+        "options": [
+            "$\\frac{6}{11}$",
+            "$\\frac{1}{2}$",
+            "$\\frac{1}{6}$",
+            "$\\frac{5}{11}$"
+        ],
+        "correct_option": "$\\frac{6}{11}$"
+    },
+    {
         "id": "OLI11-PR-f94e28bdc9",
         "content": "¿Para cuántos enteros $n$ con $1\\le n\\le100$ es $n^3-n$ divisible por $24$?",
         "difficulty": 1200,
