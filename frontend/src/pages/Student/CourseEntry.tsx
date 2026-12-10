@@ -18,6 +18,7 @@ import {
 import { usePracticeStore } from "../../stores/practiceStore";
 import { ConcoursEntry } from "./ConcoursEntry";
 import { MathText } from "../../components/Math/MathContent";
+import { displayFractions } from "../../components/Math/displayFractions";
 import { QuestionImage } from "../../components/Question/QuestionImage";
 import "./CourseEntry.css";
 
@@ -154,7 +155,7 @@ function Diagnostic({
                 >
                   <span className="dx-key">{KEYS[i] ?? i + 1}</span>
                   <span>
-                    <MathText text={opt} />
+                    <MathText text={displayFractions(opt)} />
                   </span>
                 </button>
               ))}
