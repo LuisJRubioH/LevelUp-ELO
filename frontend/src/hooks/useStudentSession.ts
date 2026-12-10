@@ -34,6 +34,7 @@ export function useStudentSession() {
         course_id: store.courseId,
         ...(store.block ? { block: store.block } : {}),
         ...(store.topic ? { topic: store.topic } : {}),
+        ...(store.topic && store.subtopic ? { subtopic: store.subtopic } : {}),
         session_correct_ids: store.sessionCorrectIds,
         session_wrong_timestamps: store.sessionWrongTimestamps,
         session_questions_count: store.sessionQuestionsCount,

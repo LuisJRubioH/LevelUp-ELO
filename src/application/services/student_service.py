@@ -64,12 +64,15 @@ class StudentService:
         session_wrong_timestamps=None,
         session_questions_count=0,
         block=None,
+        subtopic_filter=None,
     ):
         """Choose the next practice item of `course_id` (FR-016–019).
 
         `block` narrows the pool to a thematic block (concursos); `topic_filter` to one topic
         (practice from the map) when that topic has items. The selection rating is the topic's
-        rating with a filter, otherwise the course rating (spec 001, FR-029a).
+        rating with a filter, otherwise the course rating (spec 001, FR-029a). `subtopic_filter`
+        narrows a topic's pool to one subtopic while it has items (spec 008 FR-095, a step of the
+        10.° and 11.° route); the rating stays the topic's.
         """
         session_correct_ids = session_correct_ids or set()
         session_wrong_timestamps = session_wrong_timestamps or {}
@@ -81,6 +84,10 @@ class StudentService:
             by_topic = [i for i in pool if i.get("topic") == topic_filter]
             if by_topic:
                 pool = by_topic
+                if subtopic_filter:
+                    by_subtopic = [i for i in pool if i.get("subtopic") == subtopic_filter]
+                    if by_subtopic:
+                        pool = by_subtopic
 
         answered_ids = set(self.repository.get_answered_item_ids(student_id))
         current_elo = self.ratings.selection_rating(student_id, course_id, topic_filter)

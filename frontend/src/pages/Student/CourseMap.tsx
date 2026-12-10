@@ -15,6 +15,7 @@ import { useQuery } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
 import { studentApi, type MapNode } from "../../api/student";
 import { usePracticeStore } from "../../stores/practiceStore";
+import { RouteMap } from "./RouteMap";
 import "./CourseMap.css";
 
 // geometría del lienzo (igual que el prototipo, sin banners de unidad)
@@ -135,9 +136,29 @@ export function CourseMap() {
     };
   }, [data]);
 
+  // Spec 008 FR-096: 10.° y 11.° recorren la ruta del mapa de contenido; sus nodos por tema
+  // quedan abajo como práctica opcional, igual que la práctica adaptativa de 8.°.
+  const route = data?.route ?? [];
+  const hasRoute = route.length > 0;
+  // En la ruta, temas y fichas siguen el orden del mapa (no la dificultad media).
+  const topicOrder = (topic: string) => {
+    const i = route.findIndex((step) => step.topic === topic);
+    return i < 0 ? route.length : i;
+  };
+  const byRoute = (a: MapNode, b: MapNode) => topicOrder(a.topic) - topicOrder(b.topic);
+  const practiceNodes = hasRoute ? [...(data?.nodes ?? [])].sort(byRoute) : side;
+
   // Spec 008 FR-086: las fichas de cada tema, leídas de la respuesta del API (no del relleno
   // de desarrollo, que copia nodos).
-  const fichaGroups = (data?.nodes ?? []).filter((n) => n.fichas && n.fichas.length > 0);
+  const fichaGroups = (data?.nodes ?? [])
+    .filter((n) => n.fichas && n.fichas.length > 0)
+    .sort((a, b) => {
+      const order = (topic: string) => {
+        const i = (data?.route ?? []).findIndex((step) => step.topic === topic);
+        return i < 0 ? Infinity : i;
+      };
+      return order(a.topic) - order(b.topic) || 0;
+    });
 
   const nodeLabel = (node: MapNode) =>
     node.label_key ? t(node.label_key) : cleanLabel(node.label || node.topic, data?.course_name ?? "");
@@ -173,7 +194,7 @@ export function CourseMap() {
         </div>
       </div>
     );
-  if (laid.length === 0)
+  if (laid.length === 0 && !hasRoute)
     return (
       <div className="lue-map">
         <div className="lm-state">
@@ -184,8 +205,9 @@ export function CourseMap() {
       </div>
     );
 
-  const total = laid.length;
-  const pct = Math.round((completedCount / total) * 100);
+  const done = hasRoute ? route.filter((s) => s.state === "completed").length : completedCount;
+  const total = hasRoute ? route.length : laid.length;
+  const pct = Math.round((done / total) * 100);
 
   return (
     <div className="lue-map">
@@ -200,7 +222,7 @@ export function CourseMap() {
         </div>
         <div className="lm-prog">
           <div className="lm-prog-top">
-            <span>{t("courseMap.progress", { done: completedCount, total })}</span>
+            <span>{t(hasRoute ? "courseMap.route.progress" : "courseMap.progress", { done, total })}</span>
             <b>{pct}%</b>
           </div>
           <div className="lm-bar-track">
@@ -209,7 +231,10 @@ export function CourseMap() {
         </div>
       </header>
 
-      {/* columna central: sendero */}
+      {/* columna central: sendero (la ruta del mapa en 10.° y 11.°, spec 008 FR-096) */}
+      {hasRoute ? (
+        <RouteMap steps={route} courseId={courseId} preview={!!data.preview} />
+      ) : (
       <div className="lm-stage">
         <div className="lm-canvas" style={{ height }}>
           {/* sendero de piedras: cinta tenue debajo + perlas coloreadas por avance */}
@@ -264,6 +289,7 @@ export function CourseMap() {
           </div>
         </div>
       </div>
+      )}
 
       {/* Spec 008 FR-086: fichas de repaso por tema (10.° y 11.°) */}
       {fichaGroups.length > 0 && (
@@ -302,14 +328,14 @@ export function CourseMap() {
       )}
 
       {/* Práctica adaptativa ELO: refuerzo opcional, separado del sendero guiado */}
-      {side.length > 0 && (
-        <section className="lm-practice" aria-label={t("courseMap.practice.title")}>
+      {practiceNodes.length > 0 && !data.preview && (
+        <section className="lm-practice" aria-label={t(hasRoute ? "courseMap.route.practiceTitle" : "courseMap.practice.title")}>
           <header className="lm-practice-head">
-            <h2>{t("courseMap.practice.title")}</h2>
-            <p>{t("courseMap.practice.subtitle")}</p>
+            <h2>{t(hasRoute ? "courseMap.route.practiceTitle" : "courseMap.practice.title")}</h2>
+            <p>{t(hasRoute ? "courseMap.route.practiceSubtitle" : "courseMap.practice.subtitle")}</p>
           </header>
           <div className="lm-practice-grid">
-            {side.map((n) => (
+            {practiceNodes.map((n) => (
               <button
                 key={n.label || n.topic}
                 className={`lm-practice-card ${n.state}`}

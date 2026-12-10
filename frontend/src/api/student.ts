@@ -283,11 +283,31 @@ export interface MapNode {
   state: "completed" | "current" | "available" | "blocked";
   fichas?: FichaRef[]; // spec 008 FR-086: the cards of this topic's subtopics
 }
+/** Spec 008 FR-094: a step of the 10.° and 11.° route — a subtopic or an entry lesson. */
+export interface RouteStep {
+  step_id: string; // the map's id: a key, never shown
+  kind: "subtopic" | "lesson";
+  unit: string; // N1 … N4
+  unit_title: string;
+  title: string;
+  topic: string;
+  subtopic: string;
+  objective: string;
+  prerequisites: string[];
+  item_count: number;
+  answers: number;
+  correct: number;
+  state: "completed" | "current" | "available";
+  ficha?: FichaRef | null;
+  lesson?: FichaRef | null;
+}
 export interface CourseMap {
   course_id: string;
   course_name: string;
   diagnostic_done: boolean;
   nodes: MapNode[];
+  /** Spec 008 FR-094: the 10.° and 11.° courses walk the map's route; others carry none. */
+  route?: RouteStep[];
   /** Spec 003 L1: a teacher's or admin's read-only view. */
   preview?: boolean;
 }
@@ -620,6 +640,7 @@ export const studentApi = {
   nextQuestion: (body: {
     course_id: string;
     topic?: string;
+    subtopic?: string; // spec 008 FR-095: a step of the 10.° and 11.° route
     block?: string;
     session_correct_ids?: string[];
     session_wrong_timestamps?: Record<string, number>;
