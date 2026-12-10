@@ -47,8 +47,9 @@ html.light .lue-ficha {
   padding: 10px 12px; border-radius: 10px; font-style: italic;
   background: color-mix(in srgb, var(--zone-trap) 8%, transparent);
 }
-.lue-ficha .fv-quote span { color: var(--zone-trap); font-style: normal; font-weight: 700; }
+.lue-ficha .fv-quote .fv-x { color: var(--zone-trap); font-style: normal; font-weight: 700; }
 
-.lue-ficha .fv-list { margin: 0 0 10px; padding-left: 1.4em; display: flex; flex-direction: column; gap: 6px; }
+.lue-ficha .fv-list { margin: 0 0 10px; padding-left: 1.4em; list-style: disc; display: flex; flex-direction: column; gap: 6px; }
+.lue-ficha .fv-ol { list-style: decimal; }
 .lue-ficha .fv-ol li::marker { color: var(--accent-2); font-weight: 700; }
 .lue-ficha .fv-math { overflow-x: auto; margin: 4px 0 12px; text-align: center; }

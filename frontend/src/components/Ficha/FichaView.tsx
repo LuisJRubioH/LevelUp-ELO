@@ -81,7 +81,7 @@ export function FichaView({ ficha, compact = false }: { ficha: Ficha; compact?: 
 
       <section className="fv-section fv-error">
         <h3><span className="fv-step">3</span>{t("ficha.error")}: {ficha.error.title}</h3>
-        <p className="fv-quote"><span aria-hidden="true">✗</span> <InlineText text={ficha.error.quote} /></p>
+        <p className="fv-quote"><span className="fv-x" aria-hidden="true">✗</span> <InlineText text={ficha.error.quote} /></p>
         <Blocks blocks={ficha.error.body} />
       </section>
     </article>
