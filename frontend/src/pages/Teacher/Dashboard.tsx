@@ -704,7 +704,7 @@ export function TeacherDashboard() {
     placeholderData: (previous) => previous, // keep the screen while another window loads
   });
 
-  const students = data?.students ?? [];
+  const students = useMemo(() => data?.students ?? [], [data]);
   const groups = data?.groups ?? [];
   const summary = data?.summary;
   // The whole set, or one group's figures; a student in two of the teacher's groups is in both.

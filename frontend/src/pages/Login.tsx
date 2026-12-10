@@ -158,15 +158,10 @@ export function Login() {
   const [level, setLevel] = useState<DesignLevel>("secundaria");
   const [grade, setGrade] = useState("9");
 
-  const [error, setError] = useState("");
+  // Spec 004 FR-047 (P7): a session that ended because the account expired says so here.
+  const [error, setError] = useState(() => takeAccessNotice() ?? "");
   const [info, setInfo] = useState("");
   const [loading, setLoading] = useState(false);
-
-  // Spec 004 FR-047 (P7): a session that ended because the account expired says so here.
-  useEffect(() => {
-    const notice = takeAccessNotice();
-    if (notice) setError(notice);
-  }, []);
 
   // login
   const [loginUser, setLoginUser] = useState("");

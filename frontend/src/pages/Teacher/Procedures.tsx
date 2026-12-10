@@ -8,7 +8,7 @@
  * Los "pasos/rúbrica" del diseño eran mock y no existen en la data real.
  */
 
-import { useEffect, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
 import { teacherApi, type GradeResult, type PendingProcedure } from "../../api/teacher";
 import { ApiError } from "../../api/client";
@@ -109,11 +109,14 @@ function ProcedureDetail({
   const [score, setScore] = useState<number | null>(null);
   const [feedback, setFeedback] = useState("");
 
-  // resetear al cambiar de envío (o de ronda de revisión)
-  useEffect(() => {
+  // resetear al cambiar de ronda de revisión (un envío nuevo ya remonta: el padre usa su id
+  // como key). Solo la nota y el comentario: el aviso de que el estudiante reenvió se queda.
+  const [roundShown, setRoundShown] = useState(proc.review_round);
+  if (proc.review_round !== roundShown) {
+    setRoundShown(proc.review_round);
     setScore(null);
     setFeedback("");
-  }, [proc.submission_id, proc.review_round]);
+  }
 
   const gradeMutation = useMutation({
     // Spec 001 FR-024g: the review round travels with the grade, so a retry cannot grade twice.
@@ -276,7 +279,7 @@ function ProcedureDetail({
 
 /* ── root ────────────────────────────────────────────────────────────────── */
 export function TeacherProcedures() {
-  const [selectedId, setSelectedId] = useState<number | null>(null);
+  const [pickedId, setSelectedId] = useState<number | null>(null);
   // Spec 001 FR-024f: what the last grading applied to the rating — never the computed delta.
   const [lastGraded, setLastGraded] = useState<string | null>(null);
   const onGraded = (result: GradeResult, studentName: string) =>
@@ -290,19 +293,14 @@ export function TeacherProcedures() {
     refetchInterval: 30_000,
   });
 
-  // auto-seleccionar el primero / mantener selección válida
-  useEffect(() => {
-    if (procedures.length === 0) {
-      setSelectedId(null);
-    } else if (selectedId == null || !procedures.some((p) => p.submission_id === selectedId)) {
-      setSelectedId(procedures[0].submission_id);
-    }
-  }, [procedures, selectedId]);
-
+  // auto-seleccionar el primero / mantener selección válida: if the chosen submission left the
+  // list (graded, or never chosen), the first one is shown.
   const selected = useMemo(
-    () => procedures.find((p) => p.submission_id === selectedId) ?? null,
-    [procedures, selectedId]
+    () =>
+      procedures.find((p) => p.submission_id === pickedId) ?? procedures[0] ?? null,
+    [procedures, pickedId]
   );
+  const selectedId = selected?.submission_id ?? null;
 
   if (isLoading) {
     return (

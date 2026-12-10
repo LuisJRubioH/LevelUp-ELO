@@ -270,13 +270,14 @@ export function Home() {
   const chatBodyRef = useRef<HTMLDivElement>(null);
   const chatTimer = useRef<number | null>(null);
 
-  // reinicia el chat al cambiar de idioma (como el landing original)
-  useEffect(() => {
+  // reinicia el chat al cambiar de idioma (como el landing original), durante el render
+  const [chatLang, setChatLang] = useState<string | null>(null);
+  if (chatLang !== lang) {
+    setChatLang(lang);
     setChatMsgs([{ who: "bot", html: t(CHAT_GREETING) }]);
     setUsedPrompts(new Set());
     setTyping(false);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [lang]);
+  }
 
   useEffect(() => {
     const el = chatBodyRef.current;

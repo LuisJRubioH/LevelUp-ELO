@@ -11,7 +11,7 @@ type MathFormulaProps = {
 };
 
 /** Corrige escapes duplicados frecuentes al atravesar JSON, sin alterar saltos LaTeX. */
-export function normalizeLatex(source: string): string {
+function normalizeLatex(source: string): string {
   let value = source.trim();
   if (value.startsWith("$$") && value.endsWith("$$")) value = value.slice(2, -2);
   else if (value.startsWith("$") && value.endsWith("$")) value = value.slice(1, -1);
