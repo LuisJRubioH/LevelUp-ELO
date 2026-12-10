@@ -365,6 +365,7 @@ class DiagnosticQuestion(BaseModel):
     topic: str | None = None
     difficulty: int = 1000
     options: list[str] = Field(default_factory=list)
+    image_url: str | None = None
 
 
 class DiagnosticStatusResponse(BaseModel):

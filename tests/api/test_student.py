@@ -1123,3 +1123,24 @@ def test_algebra_nodes_appear_in_the_map_blocked_until_prealgebra_is_done(
 
     # Sin el MCM completado, todo el módulo de Álgebra está cerrado.
     assert all(node["state"] == "blocked" for node in alg_nodes)
+
+
+def test_diagnostic_questions_carry_their_figure(api_client, student_headers):
+    """A diagnostic question shows the item's figure: every item of this course has one, and its
+    statement refers to it («la región sombreada»), so without it the question cannot be answered.
+    """
+    from api.dependencies import get_repository
+
+    course_id = "geometria_semillero_11"
+    _enrol_directly(api_client, student_headers, course_id)
+    figures = {
+        it["id"]: it.get("image_url")
+        for it in get_repository().get_items_from_db(course_id=course_id)
+    }
+    response = api_client.get(f"/api/student/diagnostic/{course_id}", headers=student_headers)
+    assert response.status_code == 200
+    questions = response.json()["questions"]
+    assert questions
+    for q in questions:
+        assert figures[q["id"]]
+        assert q["image_url"] == figures[q["id"]]

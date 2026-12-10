@@ -175,6 +175,7 @@ export interface DiagnosticQuestion {
   topic: string | null;
   difficulty: number;
   options: string[];
+  image_url?: string | null;
 }
 export interface DiagnosticTheme {
   topic: string;
