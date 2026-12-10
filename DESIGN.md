@@ -138,6 +138,12 @@ momentos puntuales (avatar de KatIA, insignias) para no saturar la lectura.
 para el nombre de KatIA, badges de rango y micro-etiquetas de una o dos palabras. Usarlo en
 un párrafo es ilegible y rompe la jerarquía.
 
+**La Regla del Pixel sin Mayúsculas Forzadas** (dueño, 2026-12-10). Press Start 2P dibuja
+las mayúsculas con tilde encogidas para que quepan en su celda de 8 px: «DIAGNÓSTICO» se lee
+«DIAGNóSTICO» y la tilde de «CATÁLOGO» casi no se ve. Con `--font-pixel` nunca se usa
+`text-transform: uppercase` ni se escribe el texto en mayúsculas sostenidas: va en tipo
+oración («Tu catálogo», «Motor ELO · Estudiante»), donde las tildes sí se ven.
+
 ## 4. Elevation
 
 Sistema plano por diseño: las superficies están en reposo sin sombra. La separación entre

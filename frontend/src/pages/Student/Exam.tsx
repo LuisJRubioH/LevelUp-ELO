@@ -15,6 +15,7 @@ import { studentApi } from "../../api/student";
 import { api, ApiError } from "../../api/client";
 import { QuestionImage } from "../../components/Question/QuestionImage";
 import { MathText } from "../../components/Math/MathContent";
+import { displayFractions } from "../../components/Math/displayFractions";
 import { PageHeader } from "../../components/ui/PageHeader";
 import "./StudentContent.css";
 
@@ -1356,7 +1357,7 @@ export function Exam() {
                           : "border-slate-600 bg-slate-800/60 text-slate-300 hover:border-slate-500 hover:bg-slate-700/60",
                       ].join(" ")}
                     >
-                      <MathText text={opt} />
+                      <MathText text={displayFractions(opt)} />
                     </button>
                   );
                 })}

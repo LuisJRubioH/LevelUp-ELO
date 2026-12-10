@@ -287,3 +287,55 @@ def test_spec008_pc_the_report_reads_each_topic():
     assert {topic: pensamiento_of(topic) for topic in PRECALCULO_TOPICS} == {
         topic: VARIACIONAL for topic in PRECALCULO_TOPICS
     }
+
+
+def test_spec008_rc_rate_of_change_reaches_the_maps_goals_in_11():
+    """FR-082, US16-AS1: «tasa media e instantánea» (C11.D1) and «gráfica a partir de la derivada»
+    (C11.P2) reach the content map's goals: each its live items, at least two of difficulty
+    ≥ 1100, and at most half of its new questions routine."""
+    bank = json.loads(script.BANK.read_text(encoding="utf-8"))
+    goals = {"tasa media e instantánea": 8, "gráfica a partir de la derivada": 7}
+    for subtopic, goal in goals.items():
+        live = [i for i in bank if i.get("subtopic") == subtopic and not i.get("retired")]
+        assert len(live) >= goal, subtopic
+        assert sum(1 for i in live if i["difficulty"] >= 1100) >= 2, subtopic
+        new = [i for i in live if i.get("tags") and i["id"].startswith("PC11-")]
+        assert new, subtopic
+        assert sum(1 for i in new if i["tags"] == ["Rutina"]) * 2 <= len(new), subtopic
+
+
+def test_spec008_el_exponential_and_sequences_reach_the_maps_goals():
+    """FR-083, US17-AS1: «exponencial y logarítmica» (C11.F5) and «sucesiones y aproximación»
+    (C11.L1), empty before, reach the content map's goals: each its live items, at least three of
+    difficulty ≥ 1100, every one with a demand tag and at most half of them routine."""
+    bank = json.loads(script.BANK.read_text(encoding="utf-8"))
+    goals = {"exponencial y logarítmica": 6, "sucesiones y aproximación": 6}
+    for subtopic, goal in goals.items():
+        live = [i for i in bank if i.get("subtopic") == subtopic and not i.get("retired")]
+        assert len(live) >= goal, subtopic
+        assert sum(1 for i in live if i["difficulty"] >= 1100) >= 3, subtopic
+        assert all(i["id"].startswith("PC11-") and len(i["tags"]) == 1 for i in live), subtopic
+        assert sum(1 for i in live if i["tags"] == ["Rutina"]) * 2 <= len(live), subtopic
+
+
+def test_spec008_pe_polar_and_error_reach_the_maps_goals():
+    """FR-084, US18-AS1: «coordenadas polares» (C11.F6) and «error y precisión» (C11.L2), empty
+    before, reach the content map's goals with at least three items of difficulty ≥ 1100, every
+    one with a demand tag and at most half routine; and every inherited subtopic of «Funciones»
+    and «Límites y continuidad» now holds at least one live item of difficulty ≥ 1100."""
+    bank = json.loads(script.BANK.read_text(encoding="utf-8"))
+    goals = {"coordenadas polares": 6, "error y precisión": 6}
+    for subtopic, goal in goals.items():
+        live = [i for i in bank if i.get("subtopic") == subtopic and not i.get("retired")]
+        assert len(live) >= goal, subtopic
+        assert sum(1 for i in live if i["difficulty"] >= 1100) >= 3, subtopic
+        assert all(i["id"].startswith("PC11-") and len(i["tags"]) == 1 for i in live), subtopic
+        assert sum(1 for i in live if i["tags"] == ["Rutina"]) * 2 <= len(live), subtopic
+    inherited = (
+        "dominio y rango", "clasificación y propiedades", "transformaciones de gráficas",
+        "composición e inversa", "cálculo de límites", "límites al infinito y asíntotas",
+        "continuidad",
+    )  # fmt: skip
+    for subtopic in inherited:
+        live = [i for i in bank if i.get("subtopic") == subtopic and not i.get("retired")]
+        assert any(i["difficulty"] >= 1100 for i in live), subtopic

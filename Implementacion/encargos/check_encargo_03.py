@@ -20,6 +20,16 @@ FILES = {
     "oblicuangulos": "Triángulos oblicuángulos",
     "conicas": "Geometría analítica y cónicas",
     "reales": "Números reales y desigualdades",
+    "periodicas": "Funciones trigonométricas",
+    "derivada": "La derivada",
+    "derivada_graficas": "Aplicaciones de la derivada",
+    "funciones": "Funciones",
+    "limites": "Límites y continuidad",
+    # Encargo 06 (prioridad 2 del mapa): sus propios archivos; las metas están en check_encargo_06.
+    "angulos": "Ángulos y su medida",
+    "trigonometricas": "Funciones trigonométricas",
+    "identidades": "Identidades y ecuaciones trigonométricas",
+    "transformaciones": "Funciones",
 }
 QUOTAS = {
     "Triángulos oblicuángulos": {"ley del seno": 7, "ley del coseno": 7, "área de un triángulo": 6},
@@ -29,6 +39,22 @@ QUOTAS = {
     },
     "Números reales y desigualdades": {
         "sistemas numéricos": 6, "intervalos": 7, "valor absoluto": 8, "inecuaciones": 9,
+    },
+    # Primer ciclo del mapa (MAPA_CONTENIDO_10_11.md § 4): razón de cambio en 10.° y 11.°.
+    "Funciones trigonométricas": {"modelación de fenómenos periódicos": 8, "razón de cambio": 7},
+    "La derivada": {"tasa media e instantánea": 7},
+    "Aplicaciones de la derivada": {"gráfica a partir de la derivada": 7},
+    # Segundo ciclo del mapa: subtemas en cero de 11.° (exponencial y logarítmica, sucesiones).
+    # Tercer ciclo: polares y error y precisión, más un ítem difícil (≥ 1100) en cada subtema
+    # heredado de Funciones y de Límites que no tenía ninguno.
+    "Funciones": {
+        "exponencial y logarítmica": 7, "coordenadas polares": 7, "dominio y rango": 1,
+        "clasificación y propiedades": 1, "transformaciones de gráficas": 1,
+        "composición e inversa": 1,
+    },
+    "Límites y continuidad": {
+        "sucesiones y aproximación": 6, "error y precisión": 7, "cálculo de límites": 1,
+        "límites al infinito y asíntotas": 1, "continuidad": 1,
     },
 }  # fmt: skip
 DEMANDS = ("rutina", "interpretacion", "modelacion", "argumentacion")
@@ -114,13 +140,10 @@ def coverage(items_by_topic: dict, final: bool, errors: list[str]) -> list[str]:
     return lines
 
 
-def main(argv: list[str]) -> int:
-    final = "--final" in argv
-    errors: list[str] = []
-    if not OUT.is_dir():
-        print(f"Falta la carpeta {OUT.relative_to(ROOT)}")
-        return 1
-    by_topic: dict[str, list[dict]] = {}
+def read_all(errors: list[str]) -> list[tuple[str, str, dict]]:
+    """Revisa la forma de cada pregunta de la carpeta y devuelve (archivo, tema, pregunta) de las
+    que se pudieron leer, en orden. Anota en `errors` lo que falle, con un enunciado repetido."""
+    read: list[tuple[str, str, dict]] = []
     seen: dict[str, str] = {}
     for path in sorted(OUT.glob("*.json")):
         slug, _, number = path.stem.rpartition("_")
@@ -138,7 +161,19 @@ def main(argv: list[str]) -> int:
                 if key in seen:
                     errors.append(f"{where}: mismo enunciado que {seen[key]}")
                 seen.setdefault(key, where)
-                by_topic.setdefault(topic, []).append(item)
+                read.append((path.name, topic, item))
+    return read
+
+
+def main(argv: list[str]) -> int:
+    final = "--final" in argv
+    errors: list[str] = []
+    if not OUT.is_dir():
+        print(f"Falta la carpeta {OUT.relative_to(ROOT)}")
+        return 1
+    by_topic: dict[str, list[dict]] = {}
+    for _, topic, item in read_all(errors):
+        by_topic.setdefault(topic, []).append(item)
     lines = coverage(by_topic, final, errors)
     total = sum(len(v) for v in by_topic.values())
     state = "completo" if final else "parcial: con --final se exigen las metas"

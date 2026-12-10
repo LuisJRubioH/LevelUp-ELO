@@ -2777,6 +2777,261 @@
         ]
     },
     {
+        "id": "OLI11-TG10-db67b89033",
+        "content": "La válvula de una rueda de bicicleta de radio $35$ cm está tocando el suelo en $t=0$, y la rueda da una vuelta cada $0{,}5$ s. ¿Qué función da la altura $h$ de la válvula sobre el suelo, en cm, a los $t$ segundos?",
+        "difficulty": 1000,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "modelación de fenómenos periódicos",
+        "options": [
+            "$h(t)=35-35\\cos(0{,}5\\,t)$",
+            "$h(t)=35-35\\cos(4\\pi t)$",
+            "$h(t)=35+35\\cos(4\\pi t)$",
+            "$h(t)=-35\\cos(4\\pi t)$"
+        ],
+        "correct_option": "$h(t)=35-35\\cos(4\\pi t)$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-5038503a7e",
+        "content": "En un puerto, la profundidad del agua varía de forma periódica entre $3$ m en la bajamar y $11$ m en la pleamar. Si se modela con $D(t)=a\\cos(bt)+d$, ¿cuáles son la amplitud $a$ y la línea media $d$?",
+        "difficulty": 750,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "modelación de fenómenos periódicos",
+        "options": [
+            "$a=8$ m y $d=7$ m",
+            "$a=11$ m y $d=7$ m",
+            "$a=4$ m y $d=7$ m",
+            "$a=4$ m y $d=0$ m"
+        ],
+        "correct_option": "$a=4$ m y $d=7$ m",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-64cef9fbc1",
+        "content": "Una masa colgada de un resorte oscila y su posición, en cm, es $x(t)=5\\cos(4\\pi t)$, con $t$ en segundos. ¿Cuánto tarda en hacer una oscilación completa?",
+        "difficulty": 800,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "modelación de fenómenos periódicos",
+        "options": [
+            "$4\\pi$ s",
+            "$2$ s",
+            "$8\\pi^2$ s",
+            "$0{,}5$ s"
+        ],
+        "correct_option": "$0{,}5$ s",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-7bb91e79bf",
+        "content": "La temperatura de una ciudad, en °C, a las $h$ horas desde la medianoche, se modela con $T(h)=18+6\\,\\text{sen}\\!\\left(\\dfrac{\\pi(h-9)}{12}\\right)$. Según el modelo, ¿a qué hora se alcanza la temperatura máxima?",
+        "difficulty": 1050,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "modelación de fenómenos periódicos",
+        "options": [
+            "A las 15 h (3 p. m.)",
+            "A las 9 h (9 a. m.)",
+            "A las 21 h (9 p. m.)",
+            "A las 6 h (6 a. m.)"
+        ],
+        "correct_option": "A las 15 h (3 p. m.)",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-3e9c354136",
+        "content": "La punta de un aspa de molino de viento sube de $2$ m a $42$ m sobre el suelo y vuelve a bajar; da una vuelta cada $10$ s y en $t=0$ está en el punto más bajo. Luisa propone $h(t)=22-20\\cos\\!\\left(\\dfrac{t}{10}\\right)$. ¿Tiene razón?",
+        "difficulty": 1150,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "modelación de fenómenos periódicos",
+        "options": [
+            "Sí: la amplitud $20$ y la línea media $22$ son correctas, y el $10$ del periodo va dividiendo a $t$.",
+            "No: con $b=\\tfrac{1}{10}$ el periodo sería $20\\pi$ s; para que sea $10$ s hace falta $b=\\tfrac{\\pi}{5}$.",
+            "No: la amplitud debería ser $40$, la diferencia entre la altura mayor y la menor.",
+            "No: como empieza abajo, la función debería ser $22-20\\,\\text{sen}\\!\\left(\\dfrac{t}{10}\\right)$."
+        ],
+        "correct_option": "No: con $b=\\tfrac{1}{10}$ el periodo sería $20\\pi$ s; para que sea $10$ s hace falta $b=\\tfrac{\\pi}{5}$.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-6eaf6ff28a",
+        "content": "Una rueda hidráulica de radio $3$ m tiene su eje a $1$ m sobre el nivel del agua y da una vuelta cada $12$ s. Un punto $P$ del borde está en lo más alto en $t=0$, así que su altura sobre el agua es $h(t)=1+3\\cos\\!\\left(\\dfrac{\\pi t}{6}\\right)$. En cada vuelta, ¿cuánto tiempo pasa $P$ bajo el agua?",
+        "difficulty": 1350,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "modelación de fenómenos periódicos",
+        "options": [
+            "Unos $7{,}3$ s",
+            "Unos $2{,}4$ s",
+            "Unos $4{,}7$ s",
+            "$4$ s"
+        ],
+        "correct_option": "Unos $4{,}7$ s",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-565966b9c5",
+        "content": "Las horas de luz de una ciudad del hemisferio norte en el día $d$ del año se modelan con $L(d)=12+2{,}4\\,\\text{sen}\\!\\left(\\dfrac{2\\pi(d-80)}{365}\\right)$. Según el modelo, ¿cuál es el día más largo del año?",
+        "difficulty": 1100,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "modelación de fenómenos periódicos",
+        "options": [
+            "El día $80$",
+            "El día $354$",
+            "El día $11$",
+            "El día $171$"
+        ],
+        "correct_option": "El día $171$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-f07dc79941",
+        "content": "En una bahía, la marea alta llega a $5$ m a las $0$ h, la marea baja es de $1$ m y el ciclo se repite cada $12$ h. ¿Qué función da la altura del agua $y$, en metros, a las $t$ horas?",
+        "difficulty": 900,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "modelación de fenómenos periódicos",
+        "options": [
+            "$y=3+2\\cos\\!\\left(\\dfrac{\\pi t}{6}\\right)$",
+            "$y=3+2\\,\\text{sen}\\!\\left(\\dfrac{\\pi t}{6}\\right)$",
+            "$y=3+2\\cos(12t)$",
+            "$y=3+4\\cos\\!\\left(\\dfrac{\\pi t}{6}\\right)$"
+        ],
+        "correct_option": "$y=3+2\\cos\\!\\left(\\dfrac{\\pi t}{6}\\right)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-6546fab930",
+        "content": "La tabla da la altura de una cabina de una noria en sus primeros minutos.\n\n| $t$ (min) | $0$ | $1$ | $2$ | $3$ | $4$ |\n|---|---|---|---|---|---|\n| $h$ (m) | $2$ | $7{,}9$ | $22$ | $36{,}1$ | $42$ |\n\n¿Cuál es la tasa de cambio promedio de la altura entre $t=1$ y $t=3$ min?",
+        "difficulty": 750,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "razón de cambio",
+        "options": [
+            "$28{,}2$ m/min",
+            "$14{,}1$ m/min",
+            "$0{,}07$ min/m",
+            "$22$ m/min"
+        ],
+        "correct_option": "$14{,}1$ m/min",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-a3151df7b4",
+        "content": "La misma noria da una vuelta cada $8$ min; una cabina está a $2$ m del suelo en $t=0$ y vuelve a estar a $2$ m en $t=8$. Juan calcula la tasa de cambio promedio de la altura en $[0,8]$, obtiene $0$ m/min y concluye que la cabina no se movió. ¿Qué se le responde?",
+        "difficulty": 1000,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "razón de cambio",
+        "options": [
+            "Tiene razón: si la tasa promedio es $0$, la altura no cambió en ningún momento del intervalo.",
+            "Se equivocó en la cuenta: la tasa promedio es $\\dfrac{80}{8}=10$ m/min, porque la cabina recorrió $80$ m de altura.",
+            "La tasa promedio sí es $0$, pero solo dice que la altura final es igual a la inicial; en el camino la cabina subió $40$ m y bajó $40$ m.",
+            "Se equivocó en la cuenta: la tasa promedio es $\\dfrac{42}{8}$ m/min, porque la altura máxima es $42$ m."
+        ],
+        "correct_option": "La tasa promedio sí es $0$, pero solo dice que la altura final es igual a la inicial; en el camino la cabina subió $40$ m y bajó $40$ m.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-a888a814af",
+        "content": "Con el modelo de temperatura $T(h)=18+6\\,\\text{sen}\\!\\left(\\dfrac{\\pi(h-9)}{12}\\right)$ (en °C, $h$ en horas), se calcula $T(8{,}75)\\approx 17{,}61$ y $T(9{,}25)\\approx 18{,}39$. ¿Cuál es la mejor estimación de qué tan rápido sube la temperatura a las 9 h?",
+        "difficulty": 950,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "razón de cambio",
+        "options": [
+            "Unos $0{,}78$ °C por hora",
+            "Unos $18$ °C por hora",
+            "Unos $0{,}64$ h por °C",
+            "Unos $1{,}56$ °C por hora"
+        ],
+        "correct_option": "Unos $1{,}56$ °C por hora",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-170bcfa934",
+        "content": "La tabla da la temperatura de la misma ciudad a lo largo del día.\n\n| hora | $9$ | $12$ | $15$ | $18$ | $21$ |\n|---|---|---|---|---|---|\n| $T$ (°C) | $18$ | $22{,}24$ | $24$ | $22{,}24$ | $18$ |\n\n¿Cuál es la tasa de cambio promedio de la temperatura entre las 12 h y las 21 h?",
+        "difficulty": 850,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "razón de cambio",
+        "options": [
+            "Unos $-0{,}47$ °C/h",
+            "Unos $0{,}47$ °C/h",
+            "$-4{,}24$ °C/h",
+            "Unos $-2{,}12$ h/°C"
+        ],
+        "correct_option": "Unos $-0{,}47$ °C/h",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-4754f83239",
+        "content": "Una rueda gira siempre con la misma velocidad angular. Sara dice: «como gira a ritmo constante, la altura de un punto del borde cambia a ritmo constante; la tasa promedio de la altura es la misma en cualquier intervalo de $1$ s». ¿Qué se le responde?",
+        "difficulty": 1200,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "razón de cambio",
+        "options": [
+            "Tiene razón: si el ángulo crece a ritmo constante, la altura también.",
+            "No: la altura sigue una sinusoide; cambia más rápido cuando el punto pasa a la altura del eje y casi nada cerca de lo más alto y lo más bajo.",
+            "No: la altura cambia más rápido en lo más alto, porque ahí la altura es mayor.",
+            "No: la altura cambia más rápido en lo más alto y lo más bajo, y casi nada a la altura del eje."
+        ],
+        "correct_option": "No: la altura sigue una sinusoide; cambia más rápido cuando el punto pasa a la altura del eje y casi nada cerca de lo más alto y lo más bajo.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-6597c956bb",
+        "content": "Un punto del borde de una rueda de radio $0{,}5$ m que da $2$ vueltas por segundo tiene altura $h(t)=0{,}5\\,\\text{sen}(4\\pi t)$ respecto del eje ($t$ en s). Usa el intervalo $[0;\\,0{,}01]$ para estimar qué tan rápido cambia la altura en $t=0$.",
+        "difficulty": 1250,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "razón de cambio",
+        "options": [
+            "Unos $0{,}063$ m/s",
+            "Unos $0{,}16$ s/m",
+            "Unos $6{,}27$ m/s",
+            "Unos $0{,}11$ m/s"
+        ],
+        "correct_option": "Unos $6{,}27$ m/s",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-12940be4cb",
+        "content": "La posición de una masa en un resorte es $y(t)=-10\\cos(\\pi t)$ cm, con $t$ en segundos: en $t=0$ está abajo, en $t=1$ arriba. Sin hacer cuentas largas, ¿en qué instante del primer segundo cambia su posición más rápido?",
+        "difficulty": 1100,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "razón de cambio",
+        "options": [
+            "En $t=1$ s, cuando está en lo más alto",
+            "En $t=0$ s, cuando arranca desde abajo",
+            "En todos por igual: el resorte oscila a ritmo constante",
+            "En $t=0{,}5$ s, cuando pasa por $y=0$"
+        ],
+        "correct_option": "En $t=0{,}5$ s, cuando pasa por $y=0$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
         "id": "OLI11-alb1",
         "content": "Resuelve para $x$: $2x + 3 = 11$",
         "difficulty": 600,
@@ -4464,6 +4719,312 @@
             "$\\mathbb{R} \\setminus \\{-3, 3\\}$"
         ],
         "correct_option": "$(-\\infty, -3) \\cup (3, \\infty)$"
+    },
+    {
+        "id": "OLI11-PC11-b4ea0b6110",
+        "content": "Resuelve $2^{x+3}=\\tfrac{1}{8}$.",
+        "difficulty": 800,
+        "topic": "Funciones",
+        "subtopic": "exponencial y logarítmica",
+        "options": [
+            "$x=-6$",
+            "$x=0$",
+            "$x=-3$",
+            "$x=-\\tfrac{47}{16}$"
+        ],
+        "correct_option": "$x=-6$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-a0755d72b7",
+        "content": "La población de un pueblo, $t$ años después de 2020, se modela con $P(t)=1200\\cdot(1{,}05)^t$. ¿Qué dice el modelo?",
+        "difficulty": 850,
+        "topic": "Funciones",
+        "subtopic": "exponencial y logarítmica",
+        "options": [
+            "Cada año la población aumenta en $60$ personas.",
+            "Cada año la población crece un $105\\,\\%$.",
+            "En 2020 el pueblo tenía $1260$ habitantes.",
+            "Cada año la población es un $5\\,\\%$ mayor que la del año anterior."
+        ],
+        "correct_option": "Cada año la población es un $5\\,\\%$ mayor que la del año anterior.",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-fda9a77925",
+        "content": "A un paciente se le aplican $400$ mg de un medicamento y su cuerpo elimina el $20\\,\\%$ de lo que queda cada hora. ¿Qué función da los miligramos que quedan a las $t$ horas?",
+        "difficulty": 1000,
+        "topic": "Funciones",
+        "subtopic": "exponencial y logarítmica",
+        "options": [
+            "$A(t)=400\\cdot(0{,}8)^t$",
+            "$A(t)=400\\cdot(0{,}2)^t$",
+            "$A(t)=400-80t$",
+            "$A(t)=400\\cdot(1{,}2)^{-t}$"
+        ],
+        "correct_option": "$A(t)=400\\cdot(0{,}8)^t$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-f2c3e35441",
+        "content": "Camila resolvió $\\log_2 x+\\log_2(x-2)=3$ así: $\\log_2\\big(x(x-2)\\big)=3$, luego $x(x-2)=8$, y obtuvo $x=4$ o $x=-2$. ¿Qué se le responde?",
+        "difficulty": 1150,
+        "topic": "Funciones",
+        "subtopic": "exponencial y logarítmica",
+        "options": [
+            "Ninguna: de $\\log_2\\big(x(x-2)\\big)=3$ sale $x(x-2)=6$.",
+            "Solo $x=4$ es solución: con $x=-2$, $\\log_2(-2)$ no existe.",
+            "Las dos son soluciones: ambas cumplen $x(x-2)=8$.",
+            "Ninguna: $\\log_2 x+\\log_2(x-2)=\\log_2(2x-2)$, así que $2x-2=8$ y $x=5$."
+        ],
+        "correct_option": "Solo $x=4$ es solución: con $x=-2$, $\\log_2(-2)$ no existe.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-9e9603c22f",
+        "content": "Un isótopo radiactivo tiene una vida media de $8$ días. Si hoy hay $200$ g, ¿cuánto queda dentro de $20$ días?",
+        "difficulty": 1200,
+        "topic": "Funciones",
+        "subtopic": "exponencial y logarítmica",
+        "options": [
+            "$\\approx 35{,}4$ g",
+            "$\\approx 151{,}6$ g",
+            "$50$ g",
+            "$\\approx 0{,}0002$ g"
+        ],
+        "correct_option": "$\\approx 35{,}4$ g",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-0800392c6b",
+        "content": "Un ahorro crece un $10\\,\\%$ anual compuesto. Sofía dice: «en $7$ años se duplica». ¿Qué se le responde?",
+        "difficulty": 1300,
+        "topic": "Funciones",
+        "subtopic": "exponencial y logarítmica",
+        "options": [
+            "No: $t=\\dfrac{\\log 2}{\\log 1{,}1}=\\log\\dfrac{2}{1{,}1}\\approx 0{,}26$ años.",
+            "Sí, y de sobra: en $7$ años se multiplica por $1{,}1\\cdot 7=7{,}7$.",
+            "Casi: en $7$ años se multiplica por $1{,}1^7\\approx 1{,}95$; se duplica cuando $t=\\dfrac{\\log 2}{\\log 1{,}1}\\approx 7{,}3$ años.",
+            "No: $10\\,\\%$ durante $7$ años es $70\\,\\%$; para duplicarse hacen falta $10$ años."
+        ],
+        "correct_option": "Casi: en $7$ años se multiplica por $1{,}1^7\\approx 1{,}95$; se duplica cuando $t=\\dfrac{\\log 2}{\\log 1{,}1}\\approx 7{,}3$ años.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-bd2505ec43",
+        "content": "El pH de una solución es $\\text{pH}=-\\log[\\text{H}^+]$. La solución A tiene pH $3$ y la B, pH $5$. ¿Qué afirmación es correcta?",
+        "difficulty": 1100,
+        "topic": "Funciones",
+        "subtopic": "exponencial y logarítmica",
+        "options": [
+            "La concentración de $\\text{H}^+$ de A es $2$ veces la de B.",
+            "La concentración de $\\text{H}^+$ de B es $\\tfrac53$ veces la de A.",
+            "La concentración de $\\text{H}^+$ de A es $100$ veces la de B.",
+            "La concentración de $\\text{H}^+$ de B es $100$ veces la de A."
+        ],
+        "correct_option": "La concentración de $\\text{H}^+$ de A es $100$ veces la de B.",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-1e3a311ca7",
+        "content": "El punto $P$ tiene coordenadas polares $(r,\\theta)=\\left(4,\\ \\tfrac{\\pi}{3}\\right)$. ¿Cuáles son sus coordenadas cartesianas?",
+        "difficulty": 700,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "$\\left(2\\sqrt3,\\ 2\\right)$",
+            "$\\left(2,\\ 2\\sqrt3\\right)$",
+            "$\\left(\\tfrac12,\\ \\tfrac{\\sqrt3}{2}\\right)$",
+            "$\\left(2,\\ 4\\sqrt3\\right)$"
+        ],
+        "correct_option": "$\\left(2,\\ 2\\sqrt3\\right)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-eebd7623a7",
+        "content": "Escribe el punto cartesiano $(-3,\\ 3)$ en coordenadas polares con $r>0$ y $0\\le\\theta<2\\pi$.",
+        "difficulty": 800,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "$\\left(3\\sqrt2,\\ -\\tfrac{\\pi}{4}\\right)$",
+            "$\\left(6,\\ \\tfrac{3\\pi}{4}\\right)$",
+            "$\\left(3\\sqrt2,\\ \\tfrac{3\\pi}{4}\\right)$",
+            "$\\left(18,\\ \\tfrac{3\\pi}{4}\\right)$"
+        ],
+        "correct_option": "$\\left(3\\sqrt2,\\ \\tfrac{3\\pi}{4}\\right)$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-dfb1b8d75f",
+        "content": "¿Cuál de estas parejas polares **no** representa el mismo punto que $\\left(2,\\ \\tfrac{\\pi}{6}\\right)$?",
+        "difficulty": 1000,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "$\\left(2,\\ \\tfrac{13\\pi}{6}\\right)$",
+            "$\\left(-2,\\ \\tfrac{7\\pi}{6}\\right)$",
+            "$\\left(2,\\ -\\tfrac{11\\pi}{6}\\right)$",
+            "$\\left(-2,\\ \\tfrac{\\pi}{6}\\right)$"
+        ],
+        "correct_option": "$\\left(-2,\\ \\tfrac{\\pi}{6}\\right)$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-41944f3928",
+        "content": "Un radar en el origen detecta un avión a $50$ km, en la dirección que forma $210^\\circ$ con el eje $x$ positivo (medidos en sentido antihorario). Con el eje $x$ hacia el este y el eje $y$ hacia el norte, ¿dónde está el avión, en km?",
+        "difficulty": 1150,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "$\\left(-25\\sqrt3,\\ -25\\right)$",
+            "$\\left(-25,\\ -25\\sqrt3\\right)$",
+            "$\\left(25\\sqrt3,\\ 25\\right)$",
+            "$\\left(-25\\sqrt3,\\ 25\\right)$"
+        ],
+        "correct_option": "$\\left(-25\\sqrt3,\\ -25\\right)$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-0a99f665fc",
+        "content": "¿Qué curva describe la ecuación polar $r=4\\cos\\theta$?",
+        "difficulty": 1200,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "Una circunferencia de centro el origen y radio $4$, porque $r$ vale como mucho $4$.",
+            "Una circunferencia de centro $(2,0)$ y radio $2$, porque multiplicando por $r$ queda $x^2+y^2=4x$.",
+            "La recta $x=4$, porque $x=r\\cos\\theta$.",
+            "Una circunferencia de centro $(4,0)$ y radio $4$, porque $r$ es máximo en $\\theta=0$."
+        ],
+        "correct_option": "Una circunferencia de centro $(2,0)$ y radio $2$, porque multiplicando por $r$ queda $x^2+y^2=4x$.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-ce9eceebab",
+        "content": "¿Qué curva describe la ecuación polar $r=\\dfrac{6}{2\\cos\\theta+3\\sin\\theta}$?",
+        "difficulty": 1300,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "La recta $3x+2y=6$.",
+            "La elipse $2x^2+3y^2=6$.",
+            "La recta $2x+3y=6$.",
+            "Ninguna recta: en polares solo $\\theta=\\text{constante}$ da rectas."
+        ],
+        "correct_option": "La recta $2x+3y=6$.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-91d42df407",
+        "content": "Modela la Tierra como una esfera de radio $6400$ km con centro en el origen y eje $z$ hacia el polo norte. En coordenadas esféricas, el ángulo $\\varphi$ se mide desde el eje $z$ positivo. Una ciudad está a $60^\\circ$ de latitud norte. ¿A qué distancia del plano del ecuador está (su coordenada $z$)?",
+        "difficulty": 1150,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "$3200$ km",
+            "$6400$ km",
+            "$6400\\cdot\\tfrac{60}{90}\\approx4267$ km",
+            "$3200\\sqrt3\\approx5543$ km"
+        ],
+        "correct_option": "$3200\\sqrt3\\approx5543$ km",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-73a3c71b9e",
+        "content": "¿Cuál es el dominio de $f(x)=\\dfrac{\\sqrt{x+3}}{x^2-4}$?",
+        "difficulty": 1150,
+        "topic": "Funciones",
+        "subtopic": "dominio y rango",
+        "options": [
+            "$[-3,\\infty)$",
+            "$[-3,2)\\cup(2,\\infty)$",
+            "$[-3,-2)\\cup(-2,2)\\cup(2,\\infty)$",
+            "$(-3,-2)\\cup(-2,2)\\cup(2,\\infty)$"
+        ],
+        "correct_option": "$[-3,-2)\\cup(-2,2)\\cup(2,\\infty)$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-ff20ddce0c",
+        "content": "Sea $f(x)=x\\,|x|$. ¿Qué afirmación es correcta?",
+        "difficulty": 1150,
+        "topic": "Funciones",
+        "subtopic": "clasificación y propiedades",
+        "options": [
+            "Es impar y creciente en todo $\\mathbb{R}$.",
+            "Es par, porque $|x|$ es par.",
+            "Es impar, pero decrece para $x<0$, porque allí vale $-x^2$.",
+            "No es par ni impar, porque tiene valor absoluto."
+        ],
+        "correct_option": "Es impar y creciente en todo $\\mathbb{R}$.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-561034241f",
+        "content": "La gráfica de $f$ tiene un máximo en el punto $(1,\\ 4)$. ¿Qué le pasa a ese punto en la gráfica de $g(x)=-2\\,f(x-3)+1$?",
+        "difficulty": 1100,
+        "topic": "Funciones",
+        "subtopic": "transformaciones de gráficas",
+        "options": [
+            "Pasa a $(-2,\\ -7)$ y se vuelve un mínimo.",
+            "Pasa a $(4,\\ -10)$ y se vuelve un mínimo.",
+            "Pasa a $(4,\\ -7)$ y sigue siendo un máximo.",
+            "Pasa a $(4,\\ -7)$ y se vuelve un mínimo."
+        ],
+        "correct_option": "Pasa a $(4,\\ -7)$ y se vuelve un mínimo.",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-45d9ac66ff",
+        "content": "Sea $f(x)=\\dfrac{2x+1}{x-3}$, con $x\\ne3$. ¿Cuál es su inversa y para qué valores está definida?",
+        "difficulty": 1200,
+        "topic": "Funciones",
+        "subtopic": "composición e inversa",
+        "options": [
+            "$f^{-1}(x)=\\dfrac{x-3}{2x+1}$, para $x\\ne-\\tfrac12$",
+            "$f^{-1}(x)=\\dfrac{3x+1}{x-2}$, para $x\\ne2$",
+            "$f^{-1}(x)=\\dfrac{3x+1}{x-2}$, para $x\\ne3$",
+            "$f^{-1}(x)=\\dfrac{3x-1}{x+2}$, para $x\\ne-2$"
+        ],
+        "correct_option": "$f^{-1}(x)=\\dfrac{3x+1}{x-2}$, para $x\\ne2$",
+        "tags": [
+            "Argumentación"
+        ]
     },
     {
         "id": "OLI11-PC11-df0cea448a",

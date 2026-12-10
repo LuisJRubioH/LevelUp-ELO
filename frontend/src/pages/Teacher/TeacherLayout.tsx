@@ -82,7 +82,7 @@ export function TeacherLayout({ children }: { children: ReactNode }) {
             <img className="brand-logo brand-logo-dark" src="/oulad-logo-dark.png" alt="Oulad" />
             <img className="brand-logo brand-logo-light" src="/oulad-logo-light.png" alt="Oulad" />
           </Link>
-          <span className="tag">MOTOR ELO · CONSOLA DOCENTE</span>
+          <span className="tag">Motor ELO · Consola docente</span>
         </div>
 
         <nav className="tc-nav">

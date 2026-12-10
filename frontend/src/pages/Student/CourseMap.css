@@ -55,7 +55,7 @@ html.light .lue-map {
 .lue-map .lm-iconbtn:hover { background: var(--surface-3); border-color: var(--accent-2); }
 .lue-map .lm-iconbtn:active { transform: scale(.94); }
 .lue-map .lm-title { display: flex; flex-direction: column; gap: 4px; margin-right: auto; min-width: 0; }
-.lue-map .lm-kicker { font-family: var(--font-pixel); font-size: 7.5px; letter-spacing: .07em; color: var(--accent-2); text-transform: uppercase; }
+.lue-map .lm-kicker { font-family: var(--font-pixel); font-size: 7.5px; letter-spacing: .07em; color: var(--accent-2); }
 .lue-map .lm-h { font-family: var(--font-display); font-weight: 700; font-size: 24px; letter-spacing: -.025em; line-height: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .lue-map .lm-prog { width: 220px; flex: none; }
 .lue-map .lm-prog-top { display: flex; justify-content: space-between; font-size: 12px; color: var(--dim); margin-bottom: 7px; }
@@ -184,6 +184,21 @@ html.light .lue-map .lm-stage::before { background-image: url("/map-path-light.w
   background: var(--surface-3); border-radius: 9px;
 }
 .lue-map .lm-practice-label { font-size: 13px; line-height: 1.3; }
+
+/* Spec 008 FC: fichas de repaso, agrupadas por tema bajo el sendero */
+.lue-map .lm-fichas-topic + .lm-fichas-topic { margin-top: 18px; }
+.lue-map .lm-fichas-topic h3 { font-size: 13px; font-weight: 600; color: var(--dim); margin: 0 0 10px; }
+.lue-map .lm-ficha-ic {
+  flex: none; width: 34px; height: 34px; border-radius: 9px; display: grid; place-items: center;
+  background: var(--surface-3); color: var(--accent-2);
+}
+.lue-map .lm-ficha-ic svg { width: 18px; height: 18px; }
+/* Spec 008 LE: una lección de entrada va primero en su tema y se distingue por la etiqueta */
+.lue-map .lm-leccion-card .lm-ficha-ic { background: color-mix(in srgb, var(--accent-2) 18%, transparent); }
+.lue-map .lm-leccion-tag {
+  display: block; font-size: 10.5px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase;
+  color: var(--accent-2); margin-bottom: 2px;
+}
 
 /* ============================================================ RESPONSIVE */
 @media (max-width: 700px) {

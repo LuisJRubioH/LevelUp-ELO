@@ -5983,7 +5983,7 @@ class SQLiteRepository:
         Only items in circulation: every serving path reads here, so a retired item is never
         served (spec 008 FR-030, O-IL1); history reads use get_item_by_id and joins. A reserved
         item is left out too unless `include_reserved` — only a teacher's template asks for it
-        (spec 008 FR-035)."""
+        (spec 008 FR-035). `subtopic` finds the item's ficha (spec 008 FC)."""
         open_only = "" if include_reserved else " AND reserved_at IS NULL"
         conn = self.get_connection()
         cursor = conn.cursor()
@@ -5991,25 +5991,25 @@ class SQLiteRepository:
 
         if course_id and block:
             cursor.execute(
-                "SELECT id, topic, content, options, correct_option, difficulty, rating_deviation, image_url, tags FROM items WHERE course_id = ? AND block = ?"
+                "SELECT id, topic, content, options, correct_option, difficulty, rating_deviation, image_url, tags, subtopic FROM items WHERE course_id = ? AND block = ?"
                 " AND retired_at IS NULL" + open_only,
                 (course_id, block),
             )
         elif course_id:
             cursor.execute(
-                "SELECT id, topic, content, options, correct_option, difficulty, rating_deviation, image_url, tags FROM items WHERE course_id = ?"
+                "SELECT id, topic, content, options, correct_option, difficulty, rating_deviation, image_url, tags, subtopic FROM items WHERE course_id = ?"
                 " AND retired_at IS NULL" + open_only,
                 (course_id,),
             )
         elif topic and topic != "Todos":
             cursor.execute(
-                "SELECT id, topic, content, options, correct_option, difficulty, rating_deviation, image_url, tags FROM items WHERE topic = ?"
+                "SELECT id, topic, content, options, correct_option, difficulty, rating_deviation, image_url, tags, subtopic FROM items WHERE topic = ?"
                 " AND retired_at IS NULL" + open_only,
                 (topic,),
             )
         else:
             cursor.execute(
-                "SELECT id, topic, content, options, correct_option, difficulty, rating_deviation, image_url, tags FROM items"
+                "SELECT id, topic, content, options, correct_option, difficulty, rating_deviation, image_url, tags, subtopic FROM items"
                 " WHERE retired_at IS NULL" + open_only
             )
 
@@ -6029,6 +6029,7 @@ class SQLiteRepository:
                     "rating_deviation": r[6],
                     "image_url": r[7],
                     "tags": json.loads(r[8]) if r[8] else [],
+                    "subtopic": r[9],
                 }
             )
         return items
