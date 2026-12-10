@@ -20,7 +20,8 @@ const variantClasses: Record<Variant, string> = {
   primary:
     "bg-violet-600 hover:bg-violet-500 text-white shadow-[0_10px_24px_-14px_rgba(109,40,217,0.9)]",
   secondary: "border border-slate-600 bg-slate-800 hover:bg-slate-700 text-slate-100",
-  danger: "bg-red-600 hover:bg-red-500 text-white",
+  // Peligro sin bloque rojo lleno: el rojo es de estado, no de superficie (QA 2026-12-09 #11).
+  danger: "border border-red-500/45 bg-red-500/10 hover:bg-red-500/20 text-red-400",
   ghost: "border border-transparent bg-transparent hover:border-slate-700 hover:bg-slate-800 text-slate-300",
 };
 
