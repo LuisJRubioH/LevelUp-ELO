@@ -55,7 +55,7 @@ from api.exam_submission import (
     session_open_questions,
 )
 from api.classification import admitted_to
-from api.fichas import ficha_for, fichas
+from api.fichas import ficha_for, fichas, lessons
 from api.katia_record import classify_closed
 from api.rate_limit import limiter
 from api.config import settings
@@ -85,6 +85,7 @@ from api.schemas.student import (
     ExamTemplateSummary,
     FichaRef,
     FichaResponse,
+    LessonResponse,
     ItemResponse,
     LeagueStatsResponse,
     LessonDetailResponse,
@@ -257,6 +258,11 @@ def _course_fichas(items: list[dict]) -> dict[str, list[FichaRef]]:
         if ficha
     }
     by_topic: dict[str, list[FichaRef]] = {}
+    # Spec 008 FR-091: a topic's entry lessons come first, when the course has live items of it.
+    topics = {it.get("topic") for it in items}
+    for _, lesson in sorted(lessons().items()):
+        if lesson.topic in topics:
+            by_topic.setdefault(lesson.topic, []).append(FichaRef(**lesson.ref()))
     for fid in sorted(found):
         by_topic.setdefault(found[fid].topic, []).append(FichaRef(**found[fid].ref()))
     return by_topic
@@ -275,6 +281,19 @@ def ficha_detail(course_id: str, ficha_id: str, user: CurrentUser, repo: RepoDep
     ):
         raise HTTPException(status_code=404, detail="Ficha no encontrada")
     return FichaResponse(course_id=course_id, **ficha.public())
+
+
+@router.get("/lecciones/{course_id}/{lesson_id}", response_model=LessonResponse)
+def lesson_detail(course_id: str, lesson_id: str, user: CurrentUser, repo: RepoDep):
+    """Spec 008 FR-092: an entry lesson without a rating, to whoever may open the course's map;
+    404 when the course has no live item of the lesson's topic. Text only: nothing is stored."""
+    _path_access(repo, user, course_id)
+    lesson = lessons().get(lesson_id)
+    if lesson is None or not any(
+        it.get("topic") == lesson.topic for it in repo.get_items_from_db(course_id=course_id)
+    ):
+        raise HTTPException(status_code=404, detail="Lección no encontrada")
+    return LessonResponse(course_id=course_id, **lesson.public())
 
 
 # ── Respuestas ─────────────────────────────────────────────────────────────────

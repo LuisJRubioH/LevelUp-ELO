@@ -8,6 +8,10 @@ structure the student's screen draws, and checks it against the map's closed lis
 
 What reaches the student never carries an internal code: neither the map's ids (`T10.F2`) nor the
 error's catalogue tag, which stays in the file for the authors (FR-087).
+
+Delivery LE: the same folder holds the map's two entry lessons without a rating (C11.R0, C11.L0,
+map assumption [S6]). A lesson says where it goes with «**Va en:** «Curso» → Tema» instead of
+«Para practicar», and its sections are free: `parse_lesson` reads them in order (FR-090).
 """
 
 from __future__ import annotations
@@ -15,7 +19,7 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass, field
 
-from src.domain.bank.mapa_10_11 import map_problem
+from src.domain.bank.mapa_10_11 import MAPS, map_problem
 
 # The course a ficha's «Para practicar» names, by its display name.
 COURSE_BY_NAME = {
@@ -28,6 +32,10 @@ _FILE = re.compile(r"^((?:T10|C11)\.[A-Z]\d+)_[a-z0-9_]+\.md$")
 # A map id the text cites in passing, «(T10.F2)» or «(C11.F4)»: an internal code.
 _CITED_ID = re.compile(r"\s*\((?:T10|C11)\.[A-Z]\d+\)")
 _PRACTICE = re.compile(r"«(?P<course>[^»]+)»\s*→\s*(?P<topic>[^→]+?)\s*→\s*\*(?P<sub>[^*]+)\*")
+_LESSON_MARK = "**Va en:**"
+_PLACE = re.compile(r"^«(?P<course>[^»]+)»\s*→\s*(?P<topic>[^→]+?)\.?$")
+# A catalogue tag a lesson names in passing for its authors: «(`etiqueta`)».
+_INLINE_TAG = re.compile(r"\s*\(`[a-z0-9_]+`\)")
 _ERROR_TAG = re.compile(r"^`(?P<tag>[a-z0-9_]+)`\s*[—-]\s*(?P<quote>.+)$", re.S)
 
 
@@ -83,26 +91,45 @@ def blocks(markdown: str) -> list[dict]:
     A block is `{"kind": "p" | "math" | "ul" | "ol", "text": …}` for a paragraph or a
     formula and `{"kind": …, "items": […]}` for a list. Inline marks (`**`, `*`, `$`) stay in
     the text: the screen draws them.
+
+    A table (delivery LE) is `{"kind": "table", "header": […], "rows": [[…], …]}`: its first row is
+    the header and the `|---|` row under it is dropped.
     """
     out: list[dict] = []
     para: list[str] = []
     items: list[str] | None = None
+    table: list[list[str]] | None = None
     kind = ""
 
     def flush() -> None:
-        nonlocal para, items
+        nonlocal para, items, table
         if para:
             out.append({"kind": "p", "text": _clean(" ".join(para))})
             para = []
         if items is not None:
             out.append({"kind": kind, "items": [_clean(i) for i in items]})
             items = None
+        if table is not None:
+            out.append({"kind": "table", "header": table[0], "rows": table[1:]})
+            table = None
 
     for raw in markdown.splitlines():
         line = raw.strip()
         if not line:
             flush()
             continue
+        if line.startswith("|") and line.endswith("|") and len(line) > 1:
+            if table is None:
+                flush()
+                table = []
+            # `\|` is a bar inside a cell, not a border.
+            raw_cells = line.replace("\\|", "\0")[1:-1].split("|")
+            cells = [_clean(c.replace("\0", "|")) for c in raw_cells]
+            if not all(re.fullmatch(r":?-{3,}:?", c) for c in cells):
+                table.append(cells)
+            continue
+        if table is not None:
+            flush()
         if line.startswith("$$") and line.endswith("$$") and len(line) > 4:
             flush()
             out.append({"kind": "math", "text": line[2:-2].strip()})
@@ -198,14 +225,119 @@ def parse_ficha(text: str, file_name: str = "") -> Ficha:
     )
 
 
+@dataclass
+class Lesson:
+    """Delivery LE: an entry lesson without a rating, placed at the start of a topic (FR-090)."""
+
+    id: str
+    title: str
+    course_id: str
+    topic: str
+    purpose: str
+    prerequisites: str
+    intro: list[dict]
+    sections: list[dict]
+
+    def public(self) -> dict:
+        """What the student's screen receives: no catalogue tag, no map id (FR-092)."""
+        return {
+            "id": self.id,
+            "title": self.title,
+            "topic": self.topic,
+            "purpose": self.purpose,
+            "prerequisites": self.prerequisites,
+            "intro": self.intro,
+            "sections": self.sections,
+        }
+
+    def ref(self) -> dict:
+        return {"id": self.id, "title": self.title, "subtopic": "", "kind": "lesson"}
+
+
+def is_lesson(text: str) -> bool:
+    """A file of the folder is a lesson when its opening (before any `##`) says where it goes."""
+    return _LESSON_MARK in re.split(r"^##\s+", text, maxsplit=1, flags=re.M)[0]
+
+
+def _lesson_blocks(markdown: str) -> list[dict]:
+    """A lesson's blocks with the tags it names for its authors, «(`etiqueta`)», taken out."""
+    found = blocks(_INLINE_TAG.sub("", markdown))
+    if "`" in repr(found):
+        raise FichaError("una etiqueta en una lección va entre paréntesis: «(`etiqueta`)»")
+    return found
+
+
+def parse_lesson(text: str, file_name: str = "") -> Lesson:
+    """Reads one entry lesson (README § «Formato de una lección de entrada»); FichaError when it
+    does not follow it."""
+    lines = text.strip().splitlines()
+    head = re.match(r"^#\s+(\S+)\s+·\s+(.+)$", lines[0])
+    if not head or not _ID.match(head.group(1)):
+        raise FichaError("la primera línea debe ser «# <id> · <título>»")
+    lid, title = head.group(1), head.group(2).strip()
+    if file_name:
+        named = _FILE.match(file_name)
+        if not named or named.group(1) != lid:
+            raise FichaError(f"el archivo {file_name} no lleva el id {lid}")
+
+    parts = re.split(r"^##\s+", "\n".join(lines[1:]), flags=re.M)
+    intro = parts[0]
+    purpose, intro = _lead(intro, "Para qué")
+    prerequisites, intro = _lead(intro, "Antes de empezar")
+    place_text, intro = _lead(intro, "Va en")
+    place = _PLACE.match(place_text)
+    if not place:
+        raise FichaError("«Va en» debe decir «Curso» → Tema")
+    course_id = COURSE_BY_NAME.get(place.group("course").strip())
+    if course_id is None:
+        raise FichaError(f"curso desconocido en «Va en»: {place.group('course')!r}")
+    topic = _clean(place.group("topic"))
+    if topic not in MAPS[course_id][1]:
+        raise FichaError(f"tema {topic!r} no está en el mapa de {MAPS[course_id][0]}")
+
+    sections = []
+    for part in parts[1:]:
+        heading, _, body = part.partition("\n")
+        sections.append({"title": _clean(heading), "blocks": _lesson_blocks(body)})
+    if not sections:
+        raise FichaError("una lección necesita al menos una sección «## …»")
+
+    return Lesson(
+        id=lid,
+        title=title,
+        course_id=course_id,
+        topic=topic,
+        purpose=_INLINE_TAG.sub("", purpose),
+        prerequisites=_INLINE_TAG.sub("", prerequisites),
+        intro=_lesson_blocks(intro),
+        sections=sections,
+    )
+
+
+def load_lessons(files: dict[str, str]) -> dict[str, Lesson]:
+    """Every entry lesson of the folder (file name → text) by id; FichaError on a bad one."""
+    lessons: dict[str, Lesson] = {}
+    for name in sorted(files):
+        if name == "README.md" or not name.endswith(".md") or not is_lesson(files[name]):
+            continue
+        try:
+            lesson = parse_lesson(files[name], name)
+        except FichaError as exc:
+            raise FichaError(f"{name}: {exc}") from exc
+        if lesson.id in lessons:
+            raise FichaError(f"{name}: el id {lesson.id} ya es de otra lección")
+        lessons[lesson.id] = lesson
+    return lessons
+
+
 def load_fichas(files: dict[str, str]) -> dict[str, Ficha]:
     """Every ficha of the folder (file name → text) by id. FichaError on a bad one, or on two
     for one subtopic. The folder's README is not a ficha."""
     fichas: dict[str, Ficha] = {}
     seen: dict[tuple[str, str, str], str] = {}
     for name in sorted(files):
-        if name == "README.md" or not name.endswith(".md"):
-            continue
+        if name == "README.md" or not name.endswith(".md") or is_lesson(files[name]):
+            continue  # a lesson is read by load_lessons (delivery LE)
         try:
             ficha = parse_ficha(files[name], name)
         except FichaError as exc:

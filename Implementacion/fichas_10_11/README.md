@@ -16,6 +16,19 @@ aquí para que el dueño lo apruebe antes de llevarlo a la app.
 | C11.F6 | coordenadas polares | [C11.F6_coordenadas_polares.md](C11.F6_coordenadas_polares.md) | en la app (FC); el dueño revisa el texto |
 | C11.L2 | error y precisión | [C11.L2_error_y_precision.md](C11.L2_error_y_precision.md) | en la app (FC); el dueño revisa el texto |
 
+### Lecciones de entrada (apartados sin calificación)
+
+Dos apartados del mapa no son subtemas del banco sino lecciones cortas de entrada, sin rating propio
+(supuesto **[S6]** del mapa). Se escriben aquí, con el mismo encabezado que una ficha, y llegan a la
+app por el mismo camino (spec 008, entrega LE): en el mapa del curso salen primero en la lista de su
+tema, con la etiqueta «Lección de entrada», y abren en una pantalla propia. No ofrecen «Repasa la
+ficha» en la práctica.
+
+| Id | Apartado | Lección | Va antes de | Estado |
+|---|---|---|---|---|
+| C11.R0 | repaso de expresiones algebraicas | [C11.R0_repaso_expresiones_algebraicas.md](C11.R0_repaso_expresiones_algebraicas.md) | inecuaciones (C11.R4) | en la app (LE); el dueño revisa el texto |
+| C11.L0 | exploración de lo infinitesimal | [C11.L0_exploracion_de_lo_infinitesimal.md](C11.L0_exploracion_de_lo_infinitesimal.md) | sucesiones y límites (C11.L1, C11.L3) | en la app (LE); el dueño revisa el texto |
+
 ## Formato de una ficha
 
 - **Para qué**: el objetivo del mapa, dicho al estudiante.
@@ -41,3 +54,22 @@ el id del título debe ser el del archivo, «Para practicar» debe nombrar curso
 las listas cerradas del mapa, la etiqueta del error debe estar en el catálogo y no puede haber dos
 fichas del mismo subtema. Al estudiante no le llegan la etiqueta del error ni los ids del mapa
 citados entre paréntesis.
+
+## Formato de una lección de entrada (spec 008 LE)
+
+- Primera línea `# <id> · <título>`, con el id del nombre del archivo, como en una ficha.
+- **Para qué** y **Antes de empezar**, como en una ficha.
+- **Va en:** «Curso» → Tema — lo que la hace lección y no ficha: el tema de las listas cerradas del
+  mapa bajo el que sale. Va en el bloque de arriba, antes de la primera sección.
+- Otros párrafos de entrada (una nota en cursiva, «Cómo usar esta lección») se muestran tal cual.
+- Secciones libres `## <título>`, en el orden en que se leen. Admiten párrafos, listas, fórmulas
+  `$$…$$` en una línea y tablas Markdown.
+- Una etiqueta de error, si se nombra para los autores, va solo entre paréntesis: «(`etiqueta`)».
+  La app la quita; cualquier otra comilla invertida hace fallar CI. Tampoco se citan códigos de
+  nodo (O01, G03) en el texto: se nombra el lugar como lo nombra la ruta.
+- No hay preguntas calificadas: la práctica de C11.R0 es la ruta de «Álgebra básica» (*La obra de
+  la pirámide*, ALG-N1 O01–O04; *La sala de los troqueles*, ALG-N2 P01–P04; *El almacén de la
+  caravana*, ALG-N3 G01–G05) y las preguntas que salen de C11.L0 viven en el subtema *sucesiones y
+  aproximación* (C11.L1).
+
+CI (`tests/unit/domain/test_spec008_le_lecciones.py`) falla si una lección no sigue este formato.

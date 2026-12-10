@@ -33,6 +33,7 @@ class FichaRef(BaseModel):
     id: str
     title: str
     subtopic: str
+    kind: str = "ficha"  # spec 008 FR-091: «lesson» for an entry lesson (no subtopic)
 
 
 class ItemResponse(BaseModel):
@@ -428,9 +429,11 @@ class MapNode(BaseModel):
 class FichaBlock(BaseModel):
     """A paragraph or display formula (`text`) or a list (`items`) of a ficha (spec 008 FC)."""
 
-    kind: str  # p | math | ul | ol
+    kind: str  # p | math | ul | ol | table
     text: str | None = None
     items: list[str] | None = None
+    header: list[str] | None = None  # table (delivery LE)
+    rows: list[list[str]] | None = None
 
 
 class FichaErrorSection(BaseModel):
@@ -452,6 +455,24 @@ class FichaResponse(BaseModel):
     idea: list[FichaBlock]
     example: list[FichaBlock]
     error: FichaErrorSection
+
+
+class LessonSection(BaseModel):
+    title: str
+    blocks: list[FichaBlock]
+
+
+class LessonResponse(BaseModel):
+    """Spec 008 FR-092: an entry lesson without a rating — never a catalogue tag."""
+
+    id: str
+    course_id: str
+    title: str
+    topic: str
+    purpose: str
+    prerequisites: str
+    intro: list[FichaBlock]
+    sections: list[LessonSection]
 
 
 class CourseMapResponse(BaseModel):

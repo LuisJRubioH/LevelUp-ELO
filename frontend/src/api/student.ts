@@ -22,13 +22,29 @@ export interface FichaRef {
   id: string;
   title: string;
   subtopic: string;
+  /** Spec 008 FR-091: «lesson» for an entry lesson without a rating (no subtopic). */
+  kind?: "ficha" | "lesson";
 }
 
 /** A paragraph or display formula (`text`) or a list (`items`); inline `**`, `*`, `$` kept. */
 export interface FichaBlock {
-  kind: "p" | "math" | "ul" | "ol";
+  kind: "p" | "math" | "ul" | "ol" | "table";
   text?: string | null;
   items?: string[] | null;
+  header?: string[] | null; // table (spec 008 LE)
+  rows?: string[][] | null;
+}
+
+/** Spec 008 FR-092: an entry lesson without a rating — free sections, in order. */
+export interface Leccion {
+  id: string;
+  course_id: string;
+  title: string;
+  topic: string;
+  purpose: string;
+  prerequisites: string;
+  intro: FichaBlock[];
+  sections: { title: string; blocks: FichaBlock[] }[];
 }
 
 /** Spec 008 FR-087: a content card — explanation, worked example, typical mistake. */
@@ -664,6 +680,10 @@ export const studentApi = {
   courseMap: (course_id: string) =>
     api.get<CourseMap>(`/api/student/map/${encodeURIComponent(course_id)}`),
 
+  leccion: (course_id: string, lesson_id: string) =>
+    api.get<Leccion>(
+      `/api/student/lecciones/${encodeURIComponent(course_id)}/${encodeURIComponent(lesson_id)}`,
+    ),
   ficha: (course_id: string, ficha_id: string) =>
     api.get<Ficha>(
       `/api/student/fichas/${encodeURIComponent(course_id)}/${encodeURIComponent(ficha_id)}`,

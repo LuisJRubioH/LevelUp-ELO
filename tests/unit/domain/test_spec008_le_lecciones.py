@@ -1,0 +1,129 @@
+"""Spec 008 delivery LE (FR-090, FR-092): the map's entry lessons without a rating, read and checked.
+
+The two lessons of `Implementacion/fichas_10_11/` (C11.R0, C11.L0) share the cards' folder and
+header but say where they go with «Va en» and keep free sections; the cards' reader skips them.
+"""
+
+import json
+import re
+
+import pytest
+
+from api.fichas import FICHAS_DIR, read_folder
+from src.domain.bank.fichas import (
+    FichaError,
+    blocks,
+    is_lesson,
+    load_fichas,
+    load_lessons,
+    parse_lesson,
+)
+
+_GOOD = """# C11.R0 · Repaso corto
+
+*Lección de entrada.*
+
+**Para qué.** Vas a repasar.
+
+**Antes de empezar.** La distributiva (C11.R1).
+
+**Va en:** «Precálculo y cálculo» → Números reales y desigualdades
+
+**Cómo usar esta lección.** Dos paradas.
+
+## 1 · Semejantes
+
+**Error típico** (`combina_no_semejantes`): «$3x^2+4x=7x^3$».
+
+| Paso | Queda |
+|---|---|
+| 1 | $\\tfrac12$ |
+
+## Soluciones
+
+- (1a) $6a$
+"""
+
+
+def test_spec008_le_a_lesson_is_read_into_its_sections():
+    """FR-090: header, place on the map, intro and free sections in order."""
+    lesson = parse_lesson(_GOOD, "C11.R0_repaso.md")
+    assert (lesson.id, lesson.title) == ("C11.R0", "Repaso corto")
+    assert (lesson.course_id, lesson.topic) == (
+        "precalculo_calculo",
+        "Números reales y desigualdades",
+    )
+    assert lesson.purpose == "Vas a repasar."
+    assert [b["text"] for b in lesson.intro] == [
+        "*Lección de entrada.*",
+        "**Cómo usar esta lección.** Dos paradas.",
+    ]
+    assert [s["title"] for s in lesson.sections] == ["1 · Semejantes", "Soluciones"]
+    assert lesson.sections[0]["blocks"][1] == {
+        "kind": "table",
+        "header": ["Paso", "Queda"],
+        "rows": [["1", "$\\tfrac12$"]],
+    }
+    assert lesson.ref() == {
+        "id": "C11.R0",
+        "title": "Repaso corto",
+        "subtopic": "",
+        "kind": "lesson",
+    }
+
+
+def test_spec008_le_the_student_never_receives_an_internal_code():
+    """FR-092: the tags a lesson names for its authors and the map ids it cites stay out."""
+    public = parse_lesson(_GOOD).public()
+    text = json.dumps(public, ensure_ascii=False)
+    assert "combina_no_semejantes" not in text and "`" not in text
+    assert public["prerequisites"] == "La distributiva."
+    assert public["sections"][0]["blocks"][0]["text"] == "**Error típico**: «$3x^2+4x=7x^3$»."
+    assert not re.search(r"\((?:T10|C11)\.[A-Z]\d+\)", text)
+
+
+@pytest.mark.parametrize(
+    "change, problem",
+    [
+        (("**Para qué.** Vas a repasar.\n", ""), "Para qué"),
+        (("→ Números reales y desigualdades", "→ Números"), "no está en el mapa"),
+        (("«Precálculo y cálculo»", "«Cálculo»"), "curso desconocido"),
+        (("**Va en:** «Precálculo y cálculo» →", "**Va en:** «Precálculo y cálculo»,"), "Curso"),
+        (("(`combina_no_semejantes`):", "`combina_no_semejantes`:"), "entre paréntesis"),
+        (("# C11.R0 ·", "# R0 ·"), "primera línea"),
+    ],
+)
+def test_spec008_le_a_lesson_off_the_format_is_refused(change, problem):
+    """FR-090: a missing header, a place off the map or a bare tag is an error."""
+    with pytest.raises(FichaError, match=problem):
+        parse_lesson(_GOOD.replace(*change))
+
+
+def test_spec008_le_lessons_and_fichas_share_the_folder_apart():
+    """FR-090: «Va en» makes a file a lesson; the cards' reader skips it and the lessons' reader
+    skips the cards."""
+    with pytest.raises(FichaError, match="no lleva el id"):
+        parse_lesson(_GOOD, "C11.L0_otro.md")
+    assert is_lesson(_GOOD) and not is_lesson("# C11.F5 · x\n\n## La idea\n\n**Va en:** nada")
+    files = {"C11.R0_repaso.md": _GOOD, "README.md": "# no"}
+    assert list(load_lessons(files)) == ["C11.R0"] and load_fichas(files) == {}
+
+
+def test_spec008_le_blocks_read_a_table():
+    """FR-092: a table keeps its header and rows; a `\\|` is a bar inside a cell."""
+    assert blocks("antes\n| a | b |\n|:---|---:|\n| $\\|x\\|$ | 2 |\ndespués") == [
+        {"kind": "p", "text": "antes"},
+        {"kind": "table", "header": ["a", "b"], "rows": [["$|x|$", "2"]]},
+        {"kind": "p", "text": "después"},
+    ]
+
+
+def test_spec008_le_every_committed_lesson_follows_the_format():
+    """FR-090: the folder's two entry lessons load where the map puts them."""
+    lessons = load_lessons(read_folder(FICHAS_DIR))
+    assert {k: v.topic for k, v in lessons.items()} == {
+        "C11.R0": "Números reales y desigualdades",
+        "C11.L0": "Límites y continuidad",
+    }
+    for lesson in lessons.values():
+        assert lesson.sections and all(s["blocks"] for s in lesson.sections), lesson.id
