@@ -1,0 +1,786 @@
+{
+  "date": "2026-12-10",
+  "branch": "codex/008-constructor-delivery-2",
+  "scope": "Second Saber 11 source batch only: 60 original questions and 10 native mathematical PNG figures. Published bank, manifest, accepted first batch, application, checkers and tests are unchanged.",
+  "state": "Verified source submission; planner review and published-bank integration pending.",
+  "items": 60,
+  "cumulative_source_items": 120,
+  "by_category": {
+    "Álgebra y cálculo": 21,
+    "Estadística": 21,
+    "Geometría": 18
+  },
+  "by_competence": {
+    "interpretacion": 20,
+    "formulacion": 25,
+    "argumentacion": 15
+  },
+  "difficulty_1400_to_1700": 20,
+  "difficulty_at_least_1600": 6,
+  "argumentation_review": "All 15 argumentation items ask the learner to assess another person's claim or procedure. All 60 statements and their distractors were read; units, domains, strict boundaries, rounding and stated modeling assumptions were checked.",
+  "subtopic_coverage": [
+    {
+      "subtopic": "combinaciones y permutaciones",
+      "before": 2,
+      "after": 4
+    },
+    {
+      "subtopic": "congruencia y semejanza",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "subtopic": "conjuntos: unión, intersección y contenencia",
+      "before": 1,
+      "after": 4
+    },
+    {
+      "subtopic": "conteos con principios de suma y multiplicación",
+      "before": 1,
+      "after": 4
+    },
+    {
+      "subtopic": "coordenadas cartesianas",
+      "before": 1,
+      "after": 4
+    },
+    {
+      "subtopic": "coordenadas polares y tridimensionales",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "subtopic": "desigualdad triangular",
+      "before": 1,
+      "after": 3
+    },
+    {
+      "subtopic": "estimación del error",
+      "before": 2,
+      "after": 4
+    },
+    {
+      "subtopic": "expresiones algebraicas",
+      "before": 3,
+      "after": 6
+    },
+    {
+      "subtopic": "figuras planas y sus medidas",
+      "before": 2,
+      "after": 4
+    },
+    {
+      "subtopic": "fracciones, razones, decimales y porcentajes",
+      "before": 4,
+      "after": 8
+    },
+    {
+      "subtopic": "funciones y sus gráficas",
+      "before": 4,
+      "after": 8
+    },
+    {
+      "subtopic": "paralelismo y perpendicularidad",
+      "before": 1,
+      "after": 4
+    },
+    {
+      "subtopic": "población, muestra e inferencia",
+      "before": 3,
+      "after": 5
+    },
+    {
+      "subtopic": "polígonos y pirámides",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "subtopic": "probabilidad",
+      "before": 2,
+      "after": 5
+    },
+    {
+      "subtopic": "promedio y rango",
+      "before": 4,
+      "after": 5
+    },
+    {
+      "subtopic": "propiedades de las operaciones y notación científica",
+      "before": 2,
+      "after": 5
+    },
+    {
+      "subtopic": "relaciones lineales y razones de cambio",
+      "before": 4,
+      "after": 8
+    },
+    {
+      "subtopic": "representación de datos en tablas y gráficas",
+      "before": 1,
+      "after": 4
+    },
+    {
+      "subtopic": "sucesiones y límites",
+      "before": 4,
+      "after": 7
+    },
+    {
+      "subtopic": "sólidos y sus medidas",
+      "before": 2,
+      "after": 4
+    },
+    {
+      "subtopic": "teoremas de Pitágoras y Tales",
+      "before": 2,
+      "after": 4
+    },
+    {
+      "subtopic": "transformaciones en el plano",
+      "before": 3,
+      "after": 4
+    },
+    {
+      "subtopic": "varianza, percentiles, mediana y correlación",
+      "before": 5,
+      "after": 7
+    }
+  ],
+  "files": [
+    {
+      "path": "items/source/saber11/algebra_calculo_02.json",
+      "items": 21,
+      "sha256": "0659b7ff299694de2a8860cd22d22b152ef033c1cc00bc4f2625a216565ade9c"
+    },
+    {
+      "path": "items/source/saber11/estadistica_02.json",
+      "items": 21,
+      "sha256": "ebf6786afab71a6dc16b45069ece92a6289e5e5a94bb590a96dd324618634142"
+    },
+    {
+      "path": "items/source/saber11/geometria_02.json",
+      "items": 18,
+      "sha256": "958af165c2d6fb9113f8c3201110c05635019b2762d511d904724719d243cf99"
+    }
+  ],
+  "figures": [
+    {
+      "path": "items/source/saber11/img/algebra_calculo_02_03.png",
+      "sha256": "342ad4d40683a4392eae3b3f303ef9e89f69fa0f6097f2f3aa83b35e969d33e7",
+      "visual_review": "passed",
+      "inspection": "The segment passes through (0,30), (5,20), (10,10); units are minutes and kg. Its time range ends at 10, matching the extrapolation critique."
+    },
+    {
+      "path": "items/source/saber11/img/algebra_calculo_02_04.png",
+      "sha256": "01a35ea2b1b34e8b4e911f16824a78f081e980e9bdc7a02256bb67d7b631771a",
+      "visual_review": "passed",
+      "inspection": "Three steps are (0,2], (2,5], (5,8], with open left and closed right endpoints. Vertical values are explicitly thousands of pesos."
+    },
+    {
+      "path": "items/source/saber11/img/algebra_calculo_02_16.png",
+      "sha256": "2c62a8e63353cd9aaf37e5506d3ead861e0c08a05df356c83e0fd91b61f5452b",
+      "visual_review": "passed",
+      "inspection": "The parabola has zeros 0 and 6, vertex (3,9), and crosses the dashed 8 m line at 2 and 4 seconds."
+    },
+    {
+      "path": "items/source/saber11/img/estadistica_02_01.png",
+      "sha256": "edb6de448269cab1377073b8ac36c00e36059dbd6b1bcd741b4d18eb9fd8bb32",
+      "visual_review": "passed",
+      "inspection": "Bars start at zero and show January 80, February 100, March 120, April 150; labels and totals match both linked questions."
+    },
+    {
+      "path": "items/source/saber11/img/estadistica_02_05.png",
+      "sha256": "21a9d0d3f663b255a1ab2a7bc4c4ecdd19d25c54717dd5df2e84afe47243db64",
+      "visual_review": "passed",
+      "inspection": "Contiguous equal-width bins [0,10), [10,20), [20,30), [30,40) have counts 5,9,12,4, totaling 30."
+    },
+    {
+      "path": "items/source/saber11/img/estadistica_02_17.png",
+      "sha256": "5cc45df8993d4fb7183659dbf9e290258fcf9e98da0d532bc9404021e31bc0b1",
+      "visual_review": "passed",
+      "inspection": "The intentionally truncated vertical axis starts at 90; March and April values are explicitly labeled 100 and 110. Visible bar heights double as stated."
+    },
+    {
+      "path": "items/source/saber11/img/geometria_02_01.png",
+      "sha256": "d7ea479f2b0abb3d610de15f9c23a1cac011c510d9ae521e03933e7c8d2cdf35",
+      "visual_review": "passed",
+      "inspection": "The square grid places A at (-2,1) and B at (2,4); no diagonal path is suggested."
+    },
+    {
+      "path": "items/source/saber11/img/geometria_02_02.png",
+      "sha256": "35ce682ce873e9ba9b8b45acfe366292f9e0111ee54ed898c415e99e1cf6fff9",
+      "visual_review": "passed",
+      "inspection": "The two marked angles are on the same side inside the parallel lines; the lower angle is 65 degrees and the upper angle is its 115-degree supplement."
+    },
+    {
+      "path": "items/source/saber11/img/geometria_02_06.png",
+      "sha256": "61f16c7beefd7b280c41520650bfb4d668aae96b0cc06520bea2aaef1fffda5e",
+      "visual_review": "passed",
+      "inspection": "The outer rectangle is 10 by 8 m, with a 4 by 3 m upper-right cutout. Dashed lines distinguish the removed portion."
+    },
+    {
+      "path": "items/source/saber11/img/geometria_02_13.png",
+      "sha256": "b597f18e8c4ce79874ff5249788502bd458916ac05197da746893ea5cf127c5e",
+      "visual_review": "passed",
+      "inspection": "Concentric boundaries depict inner radius 6 m and annulus width 2 m, with distinct garden and walkway labels."
+    }
+  ],
+  "mathematics": {
+    "verified": 60,
+    "method": "Independent exact rational/symbolic calculations, finite enumeration of codes and committees, feasible integer optimization, domain checks, interval endpoint checks, and counterexample sequences. Numeric and symbolic answer choices were also checked for equivalent correct values; semantic and interval distractors were read separately.",
+    "items": [
+      {
+        "file": "estadistica_02.json",
+        "item": 1,
+        "method": "month_growth",
+        "result": "Marzo",
+        "solution": "January has 80 loans; 1.5 times 80 is 120, reached in March.",
+        "verified": true
+      },
+      {
+        "file": "estadistica_02.json",
+        "item": 2,
+        "method": "sets_none",
+        "result": "25",
+        "solution": "Inclusion-exclusion gives union 60+25-10=75, leaving 25 outside.",
+        "verified": true
+      },
+      {
+        "file": "estadistica_02.json",
+        "item": 3,
+        "method": "product",
+        "result": "12",
+        "solution": "The three independent selections multiply; there are 12 versions.",
+        "verified": true
+      },
+      {
+        "file": "estadistica_02.json",
+        "item": 4,
+        "method": "closed_error",
+        "result": "(243, 247, '[', ']')",
+        "solution": "The absolute error bound gives 245-2 <= weight <= 245+2.",
+        "verified": true
+      },
+      {
+        "file": "estadistica_02.json",
+        "item": 5,
+        "method": "median_class",
+        "result": "(20, 30, '[', ')')",
+        "solution": "Cumulative counts are 5,14,26,30; positions 15 and 16 both lie in [20,30), so their average does too.",
+        "verified": true
+      },
+      {
+        "file": "estadistica_02.json",
+        "item": 6,
+        "method": "literal",
+        "result": "Un barrio.",
+        "solution": "The first-stage sampling units are neighborhoods; dwellings are selected only in the second stage.",
+        "verified": true
+      },
+      {
+        "file": "estadistica_02.json",
+        "item": 7,
+        "method": "conditional_count",
+        "result": "2/3",
+        "solution": "Conditioning on rejection leaves 18 equiprobable pieces, 12 defective: 12/18=2/3.",
+        "verified": true
+      },
+      {
+        "file": "estadistica_02.json",
+        "item": 8,
+        "method": "share",
+        "result": "4/15",
+        "solution": "The total is 450; March accounts for 120/450=4/15. An increase relative to January is not a share of the total.",
+        "verified": true
+      },
+      {
+        "file": "estadistica_02.json",
+        "item": 9,
+        "method": "sets_intersection",
+        "result": "20",
+        "solution": "The union has 90-15=75 people; intersection is 50+45-75=20.",
+        "verified": true
+      },
+      {
+        "file": "estadistica_02.json",
+        "item": 10,
+        "method": "even_code",
+        "result": "2296",
+        "solution": "Last digit zero: 9*8*7=504. Last digit one of 2,4,6,8: 4*8*8*7=1792. Sum 2296; the leading-digit count depends on whether the last digit is zero.",
+        "verified": true
+      },
+      {
+        "file": "estadistica_02.json",
+        "item": 11,
+        "method": "rounding_interval",
+        "result": "(491/20, 493/20, '[', ')')",
+        "solution": "Nearest-tenth rounding with upward ties maps [24.55,24.65) to 24.6; the lower tie is included and the upper tie excluded.",
+        "verified": true
+      },
+      {
+        "file": "estadistica_02.json",
+        "item": 12,
+        "method": "defect_bayes",
+        "result": "5/8",
+        "solution": "Per 10000 pieces, A contributes 120 defects and B 200. The conditional fraction is 200/320=5/8, not B production share or its defect rate.",
+        "verified": true
+      },
+      {
+        "file": "estadistica_02.json",
+        "item": 13,
+        "method": "committee_at_least_one",
+        "result": "36",
+        "solution": "All committees number C(8,3)=56; those without experience number C(6,3)=20. The difference is 36; exactly one experienced accounts for only 30.",
+        "verified": true
+      },
+      {
+        "file": "estadistica_02.json",
+        "item": 14,
+        "method": "pooled_variance",
+        "result": "29",
+        "solution": "Combined mean is 25. Each group contributes within variance 4 and squared mean offset 25; pooled population variance is 4+25=29.",
+        "verified": true
+      },
+      {
+        "file": "estadistica_02.json",
+        "item": 15,
+        "method": "stratified_estimate",
+        "result": "460",
+        "solution": "Center estimate: 600*(18/60)=180. Periphery: 400*(42/60)=280. Total 460. Equal sample sizes do not imply equal population weights.",
+        "verified": true
+      },
+      {
+        "file": "estadistica_02.json",
+        "item": 16,
+        "method": "independent_detection",
+        "result": "98",
+        "solution": "Both miss with probability 0.1*0.2=0.02, so at least one detects with probability 0.98.",
+        "verified": true
+      },
+      {
+        "file": "estadistica_02.json",
+        "item": 17,
+        "method": "relative_increase",
+        "result": "10",
+        "solution": "Increase relative to the original count is (110-100)/100=10%. Baseline truncation makes displayed heights 10 and 20 without doubling counts.",
+        "verified": true
+      },
+      {
+        "file": "estadistica_02.json",
+        "item": 18,
+        "method": "sets_intersection",
+        "result": "50",
+        "solution": "Union is 120-30=90; inclusion-exclusion yields 80+60-90=50. The second step used the entire population instead of the union.",
+        "verified": true
+      },
+      {
+        "file": "estadistica_02.json",
+        "item": 19,
+        "method": "product",
+        "result": "2600",
+        "solution": "Every letter can accompany every ordered pair of digits, including repeated pairs. Product 26*10*10=2600; adding counts does not count combinations.",
+        "verified": true
+      },
+      {
+        "file": "estadistica_02.json",
+        "item": 20,
+        "method": "committee_at_least",
+        "result": "105",
+        "solution": "Allowed compositions are (2,2), (3,1), (4,0). Counts are 60,40,5, totaling 105; the submitted product only counts the first.",
+        "verified": true
+      },
+      {
+        "file": "estadistica_02.json",
+        "item": 21,
+        "method": "weighted_mean",
+        "result": "16",
+        "solution": "Total elapsed repair time is 6*10+4*25=160 minutes over 10 repairs, hence 16 minutes. Equal weighting would only be justified for equal group sizes.",
+        "verified": true
+      },
+      {
+        "file": "algebra_calculo_02.json",
+        "item": 1,
+        "method": "rate_change",
+        "result": "(1, 50)",
+        "solution": "The difference is 3-2=1 percentage point, while the relative change is (3-2)/2=50%. These are different scales.",
+        "verified": true
+      },
+      {
+        "file": "algebra_calculo_02.json",
+        "item": 2,
+        "method": "scientific_value",
+        "result": "9/125000",
+        "solution": "Moving the decimal point five places right gives 7.2, so the compensating power is 10^-5. None of the other values equals 0.000072.",
+        "verified": true
+      },
+      {
+        "file": "algebra_calculo_02.json",
+        "item": 3,
+        "method": "slope_meaning",
+        "result": "Cada minuto quedan $2$ kg menos de material sin procesar.",
+        "solution": "The slope is (10-30)/(10-0)=-2 kg per minute, so unprocessed mass decreases by 2 kg each minute on the displayed interval.",
+        "verified": true
+      },
+      {
+        "file": "algebra_calculo_02.json",
+        "item": 4,
+        "method": "step_value",
+        "result": "10000",
+        "solution": "The first tariff interval is 0 < x <= 2, including the endpoint at 2 kg; its price is 10000 pesos.",
+        "verified": true
+      },
+      {
+        "file": "algebra_calculo_02.json",
+        "item": 5,
+        "method": "geometric_limit",
+        "result": "El residuo se acerca a 0, aunque sigue siendo positivo en cada ciclo finito.",
+        "solution": "A positive geometric sequence with ratio 3/4 tends to zero without reaching or crossing zero at a finite index.",
+        "verified": true
+      },
+      {
+        "file": "algebra_calculo_02.json",
+        "item": 6,
+        "method": "polynomial",
+        "result": "x**2 - 16",
+        "solution": "Expanding the two binomials cancels the linear terms and leaves x^2-16.",
+        "verified": true
+      },
+      {
+        "file": "algebra_calculo_02.json",
+        "item": 7,
+        "method": "quotient",
+        "result": "3000",
+        "solution": "Divide the counts: (3.6/1.2)*10^(6-3)=3*10^3 readings per file.",
+        "verified": true
+      },
+      {
+        "file": "algebra_calculo_02.json",
+        "item": 8,
+        "method": "discount_tax_shipping",
+        "result": "93680",
+        "solution": "Only the product is discounted and taxed: 80000*0.9*1.19+8000=93680. Adding percentage points or applying both rates to shipping changes the base.",
+        "verified": true
+      },
+      {
+        "file": "algebra_calculo_02.json",
+        "item": 9,
+        "method": "throughput",
+        "result": "45",
+        "solution": "The time is 150 seconds, so the volume is 3*10^5*150=45*10^6 bytes=45 MB. Minutes must first be converted to seconds.",
+        "verified": true
+      },
+      {
+        "file": "algebra_calculo_02.json",
+        "item": 10,
+        "method": "tiered_budget",
+        "result": "14",
+        "solution": "For d>3, 4000+1200(d-3)<=18000 gives d<=14+2/3. The greatest allowed integer is 14; rounding up would exceed the budget.",
+        "verified": true
+      },
+      {
+        "file": "algebra_calculo_02.json",
+        "item": 11,
+        "method": "inner_border",
+        "result": "3",
+        "solution": "The remaining sides are 24-2x and 18-2x. Their product equals 216, giving x=3 or 18; only 3 satisfies 0<x<9 and leaves a genuine inner rectangle.",
+        "verified": true
+      },
+      {
+        "file": "algebra_calculo_02.json",
+        "item": 12,
+        "method": "first_exponential_time",
+        "result": "6",
+        "solution": "At t=5 there are 1200*sqrt(2)<2000 cells; at t=6 there are 2400. The model is increasing, hence 6 is the first integer hour above the threshold.",
+        "verified": true
+      },
+      {
+        "file": "algebra_calculo_02.json",
+        "item": 13,
+        "method": "geometric_sum",
+        "result": "53680",
+        "solution": "The deposits are 10000,12000,14400,17280. Their sum is 53680; fixed increments of 2000 would incorrectly turn geometric growth into arithmetic growth.",
+        "verified": true
+      },
+      {
+        "file": "algebra_calculo_02.json",
+        "item": 14,
+        "method": "dilution",
+        "result": "12",
+        "solution": "Concentrate volume stays at 8*0.05=0.4 liters. Final volume must be 0.4/0.02=20 liters, so 20-8=12 liters of water are added.",
+        "verified": true
+      },
+      {
+        "file": "algebra_calculo_02.json",
+        "item": 15,
+        "method": "integer_profit",
+        "result": "275000",
+        "solution": "Constraints are 3x+y<=18 and x+y<=8. The objective max 40000x+25000y reaches 275000 at (5,3). Other boundary choices or all-one-product strategies are smaller or infeasible.",
+        "verified": true
+      },
+      {
+        "file": "algebra_calculo_02.json",
+        "item": 16,
+        "method": "quadratic_level_interval",
+        "result": "(2, 4, '[', ']')",
+        "solution": "Solve -t^2+6t>=8, or (t-2)(t-4)<=0. Intersecting with the flight domain gives the inclusive interval [2,4].",
+        "verified": true
+      },
+      {
+        "file": "algebra_calculo_02.json",
+        "item": 17,
+        "method": "successive_discounts",
+        "result": "63000",
+        "solution": "The first step is correct. The second percentage applies to 70000, not to 100000, so the extra discount is 7000 and the final price 63000.",
+        "verified": true
+      },
+      {
+        "file": "algebra_calculo_02.json",
+        "item": 18,
+        "method": "extrapolation_claim",
+        "result": "La cuenta da 6 kg solo si la misma tasa se mantiene después del minuto 10; la gráfica por sí sola no lo garantiza.",
+        "solution": "Linear extrapolation predicts 30-2*12=6, but the observations do not constrain operation after minute 10. An explicit constant-rate assumption is needed.",
+        "verified": true
+      },
+      {
+        "file": "algebra_calculo_02.json",
+        "item": 19,
+        "method": "rational_identity",
+        "result": "x",
+        "solution": "Only whole common factors may cancel: numerator=x(x+3), denominator=x+3, so the quotient is x on the stated domain.",
+        "verified": true
+      },
+      {
+        "file": "algebra_calculo_02.json",
+        "item": 20,
+        "method": "log_equation_roots",
+        "result": "[3 - sqrt(2), sqrt(2) + 3]",
+        "solution": "The logarithmic domain is 1<x<5. Since 0<sqrt(2)<2, both 3-sqrt(2) and 3+sqrt(2) lie strictly inside it. Their argument product is 2, hence the logarithmic sum is 1. Discarding by the written minus sign is invalid.",
+        "verified": true
+      },
+      {
+        "file": "algebra_calculo_02.json",
+        "item": 21,
+        "method": "nonunique_sequence",
+        "result": "El 16 es compatible con duplicar cada término, pero los cuatro datos no determinan una única regla para el quinto.",
+        "solution": "Both a_n=2^(n-1) and a_n=2^(n-1)+(n-1)(n-2)(n-3)(n-4) match the first four terms but give fifth terms 16 and 40. A stated generating rule is needed for necessity.",
+        "verified": true
+      },
+      {
+        "file": "geometria_02.json",
+        "item": 1,
+        "method": "grid_distance",
+        "result": "1750",
+        "solution": "The coordinate changes are 4 and 3 blocks. Any orthogonal route needs at least 7 blocks; a monotone route attains 7*250=1750 m.",
+        "verified": true
+      },
+      {
+        "file": "geometria_02.json",
+        "item": 2,
+        "method": "supplement",
+        "result": "115",
+        "solution": "Same-side interior angles for parallel lines are supplementary, so alpha=180-65=115 degrees.",
+        "verified": true
+      },
+      {
+        "file": "geometria_02.json",
+        "item": 3,
+        "method": "cylinder_lateral",
+        "result": "48*pi",
+        "solution": "Unrolling the lateral surface gives a rectangle of width 2*pi*3 and height 8: area 48*pi cm^2. The bases are excluded.",
+        "verified": true
+      },
+      {
+        "file": "geometria_02.json",
+        "item": 4,
+        "method": "vertical_then_ground",
+        "result": "17",
+        "solution": "The vertical leg is 12 m and the ground leg is sqrt(3^2+4^2)=5 m. The route has two legs totaling 17, not the direct spatial diagonal 13.",
+        "verified": true
+      },
+      {
+        "file": "geometria_02.json",
+        "item": 5,
+        "method": "perimeter_ratio",
+        "result": "3/2",
+        "solution": "Equal corresponding angles give similarity, with length ratio 9/6=3/2. Every side and hence the perimeter has that ratio; squaring applies to areas.",
+        "verified": true
+      },
+      {
+        "file": "geometria_02.json",
+        "item": 6,
+        "method": "difference_rectangles",
+        "result": "68",
+        "solution": "The room is the large rectangle minus the removed corner rectangle: 80-12=68 square meters.",
+        "verified": true
+      },
+      {
+        "file": "geometria_02.json",
+        "item": 7,
+        "method": "axis_equidistant",
+        "result": "(1, 0)",
+        "solution": "Equating squared distances on y=0 gives (x+3)^2+4=(x-5)^2+4, hence x=1. The midpoint (1,2) is equidistant but not on the horizontal axis.",
+        "verified": true
+      },
+      {
+        "file": "geometria_02.json",
+        "item": 8,
+        "method": "perpendicular_line",
+        "result": "(-1/2, 9/2)",
+        "solution": "Parallelism preserves slope 2; a perpendicular line has slope -1/2. Passing through (1,4) gives intercept 4+1/2=9/2.",
+        "verified": true
+      },
+      {
+        "file": "geometria_02.json",
+        "item": 9,
+        "method": "integer_triangle_perimeter",
+        "result": "4",
+        "solution": "Triangle inequality requires 3<x<13. Perimeter 13+x in [20,24) requires 7<=x<11. The allowed integers are 7,8,9,10: four values.",
+        "verified": true
+      },
+      {
+        "file": "geometria_02.json",
+        "item": 10,
+        "method": "cylinder_transfer",
+        "result": "80/3",
+        "solution": "The transferred volume is 0.75*pi*20^2*80. Divide by the new base area pi*30^2 to obtain 80/3 cm. Radius scaling must be squared and the fill fraction retained.",
+        "verified": true
+      },
+      {
+        "file": "geometria_02.json",
+        "item": 11,
+        "method": "pyramid_truncation",
+        "result": "416",
+        "solution": "Original volume is 12^2*9/3=432. The removed pyramid has linear ratio 3/9=1/3 and volume ratio 1/27, so its volume is 16. The remaining frustum has volume 416.",
+        "verified": true
+      },
+      {
+        "file": "geometria_02.json",
+        "item": 12,
+        "method": "space_diagonal",
+        "result": "sqrt(109)",
+        "solution": "The floor diagonal is 10; combining it perpendicularly with height 3 gives sqrt(100+9)=sqrt(109). Adding all edges would measure a different path.",
+        "verified": true
+      },
+      {
+        "file": "geometria_02.json",
+        "item": 13,
+        "method": "annulus_cost",
+        "result": "1758400",
+        "solution": "The outer radius is 8, so walkway area is 3.14*(8^2-6^2)=87.92 m^2. Multiplying by 20000 yields 1758400 pesos.",
+        "verified": true
+      },
+      {
+        "file": "geometria_02.json",
+        "item": 14,
+        "method": "midpoint",
+        "result": "(-1, 5)",
+        "solution": "Midpoint is ((-4+2)/2,(3+7)/2)=(-1,5); the submitted formula gives half the displacement vector.",
+        "verified": true
+      },
+      {
+        "file": "geometria_02.json",
+        "item": 15,
+        "method": "perpendicular_line",
+        "result": "(-3/2, 17/2)",
+        "solution": "Perpendicular slopes multiply to -1, so m=-3/2. Passing through (3,4) gives b=4+9/2=17/2; the first step was already wrong.",
+        "verified": true
+      },
+      {
+        "file": "geometria_02.json",
+        "item": 16,
+        "method": "triangle_interval",
+        "result": "(3, 17)",
+        "solution": "The third side must exceed |10-7|=3 and be less than 17, strictly. At x=1 the shorter two sides sum to 8<10; at boundary values the triangle is degenerate.",
+        "verified": true
+      },
+      {
+        "file": "geometria_02.json",
+        "item": 17,
+        "method": "space_diagonal",
+        "result": "7",
+        "solution": "The first step measured two edges instead of the floor diagonal. Correct spatial length is sqrt(2^2+3^2+6^2)=sqrt(49)=7.",
+        "verified": true
+      },
+      {
+        "file": "geometria_02.json",
+        "item": 18,
+        "method": "area_scale",
+        "result": "6",
+        "solution": "For a diagonal linear transformation, area scales by the absolute determinant 2*3=6. Taking only one axis or adding the factors is incorrect.",
+        "verified": true
+      }
+    ]
+  },
+  "rendering": {
+    "katex_expressions": 330,
+    "mode": "throwOnError=true, strict=error",
+    "result": "passed",
+    "figure_inspection": "All 10 mathematical figures were inspected together in a contact sheet; values, units, geometry, endpoint markers, labels and visibility passed."
+  },
+  "original_generator": {
+    "original_file_sha256": {
+      "scripts/build_saber11_bank.py": "69cbda6e2f226d6d14e7a9368f9b68c7ac31167d73fbc0eae8a30586c08631fd",
+      "src/domain/bank/saber11.py": "be332179e7357ea0073fea059a145b391415c094fbf3cd14eae539deb4e5e753",
+      "src/domain/bank/rules.py": "d24ad94ff17da9a413bff2b4a1b83aefeadb1b6398536993d783c4e64d9710d4",
+      "items/id_manifest.json": "9b9e22bb3c9265fba62294da3909c7db36b3ed8272df6276ae4fa44696324c14",
+      "items/bank/saber11_matematicas.json": "f7c7be2fe2f8991ed2022272414e6f08e74b83534edfeb50f98b172a7c7de98b"
+    },
+    "stages": [
+      {
+        "after": "estadistica_02.json",
+        "items": 81,
+        "check_output": "saber11_matematicas.json: 81 preguntas, salida del generador",
+        "passed": true
+      },
+      {
+        "after": "algebra_calculo_02.json",
+        "items": 102,
+        "check_output": "saber11_matematicas.json: 102 preguntas, salida del generador",
+        "passed": true
+      },
+      {
+        "after": "geometria_02.json",
+        "items": 120,
+        "check_output": "saber11_matematicas.json: 120 preguntas, salida del generador",
+        "passed": true
+      }
+    ]
+  },
+  "integration_rehearsal": "Unmodified original generator and domain files were copied byte-for-byte into an isolated directory. It generated and checked cumulative banks of 81, 102 and 120 questions, including WebP conversion. No published repository bank or manifest was written.",
+  "checks": {
+    "validate_bank": "passed: 3503 published items, 3503 unique IDs; 250 existing sparse-topic warnings",
+    "epa8_generator_check": "passed",
+    "olympiad_generator_check": "passed for all six grades",
+    "saber11_repository_check": "expected failure pending planner integration: published bank has 60 questions; the 10 new source figures have no published WebPs. Source validation has zero problems and zero waiting questions. The isolated 120-item generated bank passes --check.",
+    "black": "passed: 443 files unchanged",
+    "flake8": "passed: E9,F63,F7,F82",
+    "full_pytest": {
+      "passed": 2746,
+      "skipped": 685,
+      "failed": 3,
+      "seconds": 1255.33,
+      "failures": [
+        {
+          "test": "tests/integration/test_spec006_lt_load_rehearsal.py::test_spec006_lt_prepare_builds_the_rehearsal_through_the_api[sqlite]",
+          "reason": "Calendar mismatch: recorded 2026-12-12 versus expected 2026-12-11. A focused rerun passed."
+        },
+        {
+          "test": "tests/integration/test_spec006_lt_load_rehearsal.py::test_spec006_lt_the_local_mode_runs_on_its_own_server",
+          "reason": "Local health p95 3.046 s exceeds 1.0 s; all three students submitted. The same performance failure existed before this source batch."
+        },
+        {
+          "test": "tests/unit/scripts/test_spec008_s11_bank.py::test_spec008_s11_the_committed_bank_is_the_generators_output",
+          "reason": "Expected source-only delivery drift: 120 source questions versus 60 published questions. Planner integration is outside constructor scope."
+        }
+      ]
+    },
+    "focused_pytest": {
+      "command": "python -m pytest tests/unit/scripts/test_spec008_s11_bank.py tests/integration/test_spec006_lt_load_rehearsal.py -k \"not committed_bank and not local_mode\" -q",
+      "passed": 10,
+      "skipped": 2,
+      "deselected": 2,
+      "seconds": 18.09,
+      "result": "All selected checks passed, including the calendar-sensitive rehearsal preparation test."
+    }
+  },
+  "planner_next_step": "Review the source batch, then regenerate the published Saber 11 bank and WebPs and update the ID manifest through the planner workflow before merging. No production deployment or migration was performed."
+}
