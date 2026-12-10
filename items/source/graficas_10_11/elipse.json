@@ -1,0 +1,249 @@
+{
+  "grado": 10,
+  "subtema": "elipse",
+  "feedback": {
+    "default": "Localiza el centro y toma raíces de los denominadores: a mide horizontalmente y b verticalmente, aunque el eje mayor sea vertical.",
+    "g01_error_1": "En esta herramienta a siempre va horizontal: bajo x aparece 4, de donde a es 2.",
+    "g01_error_2": "El denominador 4 es el cuadrado del semieje; usa su raíz 2.",
+    "g02_error_1": "Tras normalizar, el semieje horizontal es raíz de 16 y el vertical raíz de 4.",
+    "g02_error_2": "El centro anula x más 2 e y menos 1: es $(-2,1)$.",
+    "g03_error_1": "El denominador mayor está bajo y, por eso el semieje vertical es 3.",
+    "g03_error_2": "Al leer los cuadrados, invierte los signos interiores para las coordenadas del centro.",
+    "g04_error_1": "La anchura viene del denominador 16 bajo x; el denominador 1 bajo y da altura menor.",
+    "g04_error_2": "El centro se encuentra donde x menos 1 e y menos 2 valen cero."
+  },
+  "items": [
+    {
+      "id": "G01",
+      "kind": "graph",
+      "tipo": "estandar",
+      "prompt": "Atrapa la elipse $\\dfrac{(x-1)^2}{4}+(y+1)^2=1$.",
+      "hints": {
+        "n1": "El término sin denominador tiene denominador 1.",
+        "n2": "Los tamaños que se mueven son semiejes, no sus cuadrados.",
+        "n3": "El centro es $(1,-1)$; el semieje horizontal es 2 y el vertical 1."
+      },
+      "graph": {
+        "variant": "conic",
+        "view": {
+          "x": [
+            -6,
+            6
+          ],
+          "y": [
+            -5,
+            5
+          ],
+          "step": [
+            1,
+            1
+          ]
+        },
+        "conic": "ellipse"
+      },
+      "reference": [
+        1,
+        -1,
+        2,
+        1
+      ],
+      "tolerance": 0.2,
+      "named_errors": [
+        {
+          "answer": [
+            1,
+            -1,
+            1,
+            2
+          ],
+          "misconception": "intercambia_semiejes_elipse",
+          "feedback": "g01_error_1"
+        },
+        {
+          "answer": [
+            1,
+            -1,
+            4,
+            1
+          ],
+          "misconception": "semieje_es_el_denominador_elipse",
+          "feedback": "g01_error_2"
+        }
+      ]
+    },
+    {
+      "id": "G02",
+      "kind": "graph",
+      "tipo": "estandar",
+      "prompt": "Primero normaliza $(x+2)^2+4(y-1)^2=16$ y luego representa su elipse.",
+      "hints": {
+        "n1": "Para leer los semiejes deja el lado derecho en 1.",
+        "n2": "Divide toda la ecuación entre 16.",
+        "n3": "Quedan denominadores 16 bajo x y 4 bajo y; el centro es $(-2,1)$."
+      },
+      "graph": {
+        "variant": "conic",
+        "view": {
+          "x": [
+            -6,
+            6
+          ],
+          "y": [
+            -5,
+            5
+          ],
+          "step": [
+            1,
+            1
+          ]
+        },
+        "conic": "ellipse"
+      },
+      "reference": [
+        -2,
+        1,
+        4,
+        2
+      ],
+      "tolerance": 0.2,
+      "named_errors": [
+        {
+          "answer": [
+            -2,
+            1,
+            2,
+            4
+          ],
+          "misconception": "intercambia_semiejes_elipse",
+          "feedback": "g02_error_1"
+        },
+        {
+          "answer": [
+            2,
+            -1,
+            4,
+            2
+          ],
+          "misconception": "centro_con_el_signo_de_la_ecuacion",
+          "feedback": "g02_error_2"
+        }
+      ]
+    },
+    {
+      "id": "G03",
+      "kind": "graph",
+      "tipo": "estandar",
+      "prompt": "Representa $\\dfrac{(x-2)^2}{4}+\\dfrac{(y+1)^2}{9}=1$. Recuerda que a nombra el semieje horizontal.",
+      "hints": {
+        "n1": "El eje mayor puede ser vertical; eso no cambia el nombre horizontal del control a.",
+        "n2": "Compara cada variable con su propio denominador.",
+        "n3": "a vale 2 y b vale 3; el centro es $(2,-1)$."
+      },
+      "graph": {
+        "variant": "conic",
+        "view": {
+          "x": [
+            -6,
+            6
+          ],
+          "y": [
+            -5,
+            5
+          ],
+          "step": [
+            1,
+            1
+          ]
+        },
+        "conic": "ellipse"
+      },
+      "reference": [
+        2,
+        -1,
+        2,
+        3
+      ],
+      "tolerance": 0.2,
+      "named_errors": [
+        {
+          "answer": [
+            2,
+            -1,
+            3,
+            2
+          ],
+          "misconception": "intercambia_semiejes_elipse",
+          "feedback": "g03_error_1"
+        },
+        {
+          "answer": [
+            -2,
+            1,
+            2,
+            3
+          ],
+          "misconception": "centro_con_el_signo_de_la_ecuacion",
+          "feedback": "g03_error_2"
+        }
+      ]
+    },
+    {
+      "id": "G04",
+      "kind": "graph",
+      "tipo": "estandar",
+      "prompt": "La curva $4(x-1)^2+64(y-2)^2=64$ es una elipse. Ajusta centro y semiejes.",
+      "hints": {
+        "n1": "Divide por 64 antes de comparar los tamaños.",
+        "n2": "El coeficiente mayor delante de un cuadrado produce un semieje menor.",
+        "n3": "La forma normal tiene denominadores 16 y 1; el centro es $(1,2)$."
+      },
+      "graph": {
+        "variant": "conic",
+        "view": {
+          "x": [
+            -6,
+            6
+          ],
+          "y": [
+            -4,
+            8
+          ],
+          "step": [
+            1,
+            1
+          ]
+        },
+        "conic": "ellipse"
+      },
+      "reference": [
+        1,
+        2,
+        4,
+        1
+      ],
+      "tolerance": 0.2,
+      "named_errors": [
+        {
+          "answer": [
+            1,
+            2,
+            1,
+            4
+          ],
+          "misconception": "intercambia_semiejes_elipse",
+          "feedback": "g04_error_1"
+        },
+        {
+          "answer": [
+            -1,
+            -2,
+            4,
+            1
+          ],
+          "misconception": "centro_con_el_signo_de_la_ecuacion",
+          "feedback": "g04_error_2"
+        }
+      ]
+    }
+  ]
+}

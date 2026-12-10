@@ -1,0 +1,253 @@
+{
+  "grado": 10,
+  "subtema": "hipérbola",
+  "feedback": {
+    "default": "El término positivo indica hacia dónde abren las ramas; a sigue siendo horizontal y b vertical. Revisa vértices y pendientes de las asíntotas b sobre a.",
+    "g01_error_1": "Esa altura produce pendientes de magnitud 2; las correctas tienen magnitud b/a igual a un medio.",
+    "g01_error_2": "El denominador 4 da semieje horizontal 2, no 4.",
+    "g02_error_1": "La distancia vertical al vértice es la raíz de 4, es decir 2.",
+    "g02_error_2": "El centro es donde x más 1 e y menos 1 se anulan.",
+    "g03_error_1": "Usaste pendientes de magnitud un medio: la razón vertical sobre horizontal debe ser 2.",
+    "g03_error_2": "Invierte los signos interiores al localizar el centro $(-2,1)$.",
+    "g04_error_1": "Para anular los cuadrados se usa x igual a 1 e y igual a menos 1.",
+    "g04_error_2": "El control horizontal debe medir 2 y el vertical 3, siguiendo sus propias variables."
+  },
+  "items": [
+    {
+      "id": "G01",
+      "kind": "graph",
+      "tipo": "estandar",
+      "prompt": "Atrapa la hipérbola $\\dfrac{(x-1)^2}{4}-(y+1)^2=1$ y compara sus asíntotas con las ramas.",
+      "hints": {
+        "n1": "El cuadrado de x tiene signo positivo: las ramas abren horizontalmente.",
+        "n2": "Los semiejes son raíces de los denominadores.",
+        "n3": "a es 2 y b es 1; las asíntotas tienen pendientes más y menos un medio."
+      },
+      "graph": {
+        "variant": "conic",
+        "view": {
+          "x": [
+            -6,
+            6
+          ],
+          "y": [
+            -5,
+            5
+          ],
+          "step": [
+            1,
+            1
+          ]
+        },
+        "conic": "hyperbola",
+        "orientation": "horizontal"
+      },
+      "reference": [
+        1,
+        -1,
+        2,
+        1
+      ],
+      "tolerance": 0.2,
+      "named_errors": [
+        {
+          "answer": [
+            1,
+            -1,
+            2,
+            4
+          ],
+          "misconception": "asintotas_invertidas_hiperbola",
+          "feedback": "g01_error_1"
+        },
+        {
+          "answer": [
+            1,
+            -1,
+            4,
+            1
+          ],
+          "misconception": "semieje_es_el_denominador_hiperbola",
+          "feedback": "g01_error_2"
+        }
+      ]
+    },
+    {
+      "id": "G02",
+      "kind": "graph",
+      "tipo": "estandar",
+      "prompt": "Representa $\\dfrac{(y-1)^2}{4}-(x+1)^2=1$ con eje transverso vertical.",
+      "hints": {
+        "n1": "El signo positivo está en el término de y.",
+        "n2": "Aunque abra verticalmente, el control a es horizontal.",
+        "n3": "Centro $(-1,1)$; a vale 1 y b vale 2."
+      },
+      "graph": {
+        "variant": "conic",
+        "view": {
+          "x": [
+            -6,
+            6
+          ],
+          "y": [
+            -5,
+            5
+          ],
+          "step": [
+            1,
+            1
+          ]
+        },
+        "conic": "hyperbola",
+        "orientation": "vertical"
+      },
+      "reference": [
+        -1,
+        1,
+        1,
+        2
+      ],
+      "tolerance": 0.2,
+      "named_errors": [
+        {
+          "answer": [
+            -1,
+            1,
+            1,
+            4
+          ],
+          "misconception": "semieje_es_el_denominador_hiperbola",
+          "feedback": "g02_error_1"
+        },
+        {
+          "answer": [
+            1,
+            -1,
+            1,
+            2
+          ],
+          "misconception": "centro_con_el_signo_de_la_ecuacion",
+          "feedback": "g02_error_2"
+        }
+      ]
+    },
+    {
+      "id": "G03",
+      "kind": "graph",
+      "tipo": "estandar",
+      "prompt": "Ajusta $(x+2)^2-\\dfrac{(y-1)^2}{4}=1$. Verifica el centro y la inclinación de sus asíntotas.",
+      "hints": {
+        "n1": "El denominador horizontal implícito es 1.",
+        "n2": "Las asíntotas tienen pendientes más y menos b sobre a.",
+        "n3": "a es 1 y b es 2; las pendientes tienen magnitud 2."
+      },
+      "graph": {
+        "variant": "conic",
+        "view": {
+          "x": [
+            -5,
+            5
+          ],
+          "y": [
+            -3,
+            3
+          ],
+          "step": [
+            1,
+            0.5
+          ]
+        },
+        "conic": "hyperbola",
+        "orientation": "horizontal"
+      },
+      "reference": [
+        -2,
+        1,
+        1,
+        2
+      ],
+      "tolerance": 0.2,
+      "named_errors": [
+        {
+          "answer": [
+            -2,
+            1,
+            1,
+            0.5
+          ],
+          "misconception": "asintotas_invertidas_hiperbola",
+          "feedback": "g03_error_1"
+        },
+        {
+          "answer": [
+            2,
+            -1,
+            1,
+            2
+          ],
+          "misconception": "centro_con_el_signo_de_la_ecuacion",
+          "feedback": "g03_error_2"
+        }
+      ]
+    },
+    {
+      "id": "G04",
+      "kind": "graph",
+      "tipo": "estandar",
+      "prompt": "Construye $\\dfrac{(y+1)^2}{9}-\\dfrac{(x-1)^2}{4}=1$.",
+      "hints": {
+        "n1": "Las ramas abren arriba y abajo porque el término positivo es el de y.",
+        "n2": "Lee el tamaño horizontal bajo x, aunque se escriba después.",
+        "n3": "El centro es $(1,-1)$; a es 2 y b es 3."
+      },
+      "graph": {
+        "variant": "conic",
+        "view": {
+          "x": [
+            -6,
+            6
+          ],
+          "y": [
+            -5,
+            5
+          ],
+          "step": [
+            1,
+            1
+          ]
+        },
+        "conic": "hyperbola",
+        "orientation": "vertical"
+      },
+      "reference": [
+        1,
+        -1,
+        2,
+        3
+      ],
+      "tolerance": 0.2,
+      "named_errors": [
+        {
+          "answer": [
+            -1,
+            1,
+            2,
+            3
+          ],
+          "misconception": "centro_con_el_signo_de_la_ecuacion",
+          "feedback": "g04_error_1"
+        },
+        {
+          "answer": [
+            1,
+            -1,
+            3,
+            2
+          ],
+          "misconception": "intercambia_semiejes_hiperbola",
+          "feedback": "g04_error_2"
+        }
+      ]
+    }
+  ]
+}
