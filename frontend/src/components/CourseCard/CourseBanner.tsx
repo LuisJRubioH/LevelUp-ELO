@@ -27,6 +27,12 @@ const BANNER_RULES: Array<{ test: RegExp; file: string }> = [
   { test: /trigonometr/i, file: "trigonometria.png" },
   { test: /dian/i, file: "DIAN.png" },
   { test: /sena/i, file: "SENA.png" },
+  // Cursos de colegio y de concurso que mostraban solo su inicial (QA 2026-12-09 #9).
+  // Arte de scripts/make_course_banners.py.
+  { test: /precalculo|precalculus/i, file: "precalculo.png" },
+  { test: /saber\s*11/i, file: "saber11.png" },
+  { test: /evaluar\s*para\s*avanzar|evaluate\s*to\s*advance/i, file: "evaluar_para_avanzar_8.png" },
+  { test: /olimpiada|olympiad/i, file: "olimpiada.png" },
 ];
 
 // Strip diacritics so "Geometría" / "Lógica" / "Álgebra" match plain ASCII keywords.
