@@ -287,3 +287,18 @@ def test_spec008_pc_the_report_reads_each_topic():
     assert {topic: pensamiento_of(topic) for topic in PRECALCULO_TOPICS} == {
         topic: VARIACIONAL for topic in PRECALCULO_TOPICS
     }
+
+
+def test_spec008_rc_rate_of_change_reaches_the_maps_goals_in_11():
+    """FR-082, US16-AS1: «tasa media e instantánea» (C11.D1) and «gráfica a partir de la derivada»
+    (C11.P2) reach the content map's goals: each its live items, at least two of difficulty
+    ≥ 1100, and at most half of its new questions routine."""
+    bank = json.loads(script.BANK.read_text(encoding="utf-8"))
+    goals = {"tasa media e instantánea": 8, "gráfica a partir de la derivada": 7}
+    for subtopic, goal in goals.items():
+        live = [i for i in bank if i.get("subtopic") == subtopic and not i.get("retired")]
+        assert len(live) >= goal, subtopic
+        assert sum(1 for i in live if i["difficulty"] >= 1100) >= 2, subtopic
+        new = [i for i in live if i.get("tags") and i["id"].startswith("PC11-")]
+        assert new, subtopic
+        assert sum(1 for i in new if i["tags"] == ["Rutina"]) * 2 <= len(new), subtopic
