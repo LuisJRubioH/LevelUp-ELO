@@ -1,0 +1,239 @@
+{
+  "grado": 10,
+  "subtema": "circunferencia",
+  "feedback": {
+    "default": "Completa ambos cuadrados: sus signos localizan el centro, y la raíz del término constante resultante da el radio.",
+    "g01_error_1": "En el cuadrado x menos 1 el centro tiene x positiva; el signo interior se invierte.",
+    "g01_error_2": "El lado derecho es el radio al cuadrado: la raíz de 4 es 2.",
+    "g02_error_1": "Los signos escritos dentro de los cuadrados son los opuestos de las coordenadas del centro.",
+    "g02_error_2": "El término lineal es el doble del desplazamiento dentro del cuadrado: usa las mitades 3 y menos 2.",
+    "g03_error_1": "Para anular x más 2 se necesita x igual a menos 2; lo mismo ocurre con y menos 1.",
+    "g03_error_2": "El 4 representa una distancia al cuadrado, no una longitud de radio.",
+    "g04_error_1": "Sumar extremos no basta para el centro: hay que promediar las dos coordenadas.",
+    "g04_error_2": "El segmento de extremo a extremo mide el diámetro, el doble del radio."
+  },
+  "items": [
+    {
+      "id": "G01",
+      "kind": "graph",
+      "tipo": "estandar",
+      "prompt": "Atrapa la circunferencia $x^2+y^2-2x+2y=2$: coloca su centro y ajusta el radio.",
+      "hints": {
+        "n1": "Completa los cuadrados de x y de y por separado.",
+        "n2": "Añadir uno por cada cuadrado convierte el lado derecho en 4.",
+        "n3": "Queda $(x-1)^2+(y+1)^2=4$: radio 2."
+      },
+      "graph": {
+        "variant": "conic",
+        "view": {
+          "x": [
+            -6,
+            6
+          ],
+          "y": [
+            -5,
+            5
+          ],
+          "step": [
+            1,
+            1
+          ]
+        },
+        "conic": "circle"
+      },
+      "reference": [
+        1,
+        -1,
+        2
+      ],
+      "tolerance": 0.2,
+      "named_errors": [
+        {
+          "answer": [
+            -1,
+            1,
+            2
+          ],
+          "misconception": "centro_con_el_signo_de_la_ecuacion",
+          "feedback": "g01_error_1"
+        },
+        {
+          "answer": [
+            1,
+            -1,
+            4
+          ],
+          "misconception": "radio_es_el_lado_derecho",
+          "feedback": "g01_error_2"
+        }
+      ]
+    },
+    {
+      "id": "G02",
+      "kind": "graph",
+      "tipo": "estandar",
+      "prompt": "Marca únicamente el centro de $x^2+y^2+6x-4y=12$.",
+      "hints": {
+        "n1": "El centro se obtiene de las dos expresiones cuadráticas.",
+        "n2": "Completa $x^2+6x$ como $(x+3)^2-9$.",
+        "n3": "Los cuadrados son $(x+3)^2$ y $(y-2)^2$: invierte los signos interiores."
+      },
+      "graph": {
+        "variant": "point",
+        "view": {
+          "x": [
+            -6,
+            6
+          ],
+          "y": [
+            -5,
+            5
+          ],
+          "step": [
+            1,
+            1
+          ]
+        },
+        "handles": [
+          {
+            "id": "C",
+            "label": "Centro"
+          }
+        ]
+      },
+      "reference": [
+        -3,
+        2
+      ],
+      "tolerance": 0.2,
+      "named_errors": [
+        {
+          "answer": [
+            3,
+            -2
+          ],
+          "misconception": "centro_con_el_signo_de_la_ecuacion",
+          "feedback": "g02_error_1"
+        },
+        {
+          "answer": [
+            -6,
+            4
+          ],
+          "misconception": "completar_cuadrado_no_toma_la_mitad",
+          "feedback": "g02_error_2"
+        }
+      ]
+    },
+    {
+      "id": "G03",
+      "kind": "graph",
+      "tipo": "estandar",
+      "prompt": "Representa $(x+2)^2+(y-1)^2=4$ y comprueba que pasa por $(0,1)$.",
+      "hints": {
+        "n1": "El centro hace cero los dos términos dentro de los cuadrados.",
+        "n2": "El radio es la distancia del centro al punto indicado.",
+        "n3": "El centro es menos 2,1 y el radio es 2."
+      },
+      "graph": {
+        "variant": "conic",
+        "view": {
+          "x": [
+            -6,
+            6
+          ],
+          "y": [
+            -5,
+            5
+          ],
+          "step": [
+            1,
+            1
+          ]
+        },
+        "conic": "circle"
+      },
+      "reference": [
+        -2,
+        1,
+        2
+      ],
+      "tolerance": 0.2,
+      "named_errors": [
+        {
+          "answer": [
+            2,
+            -1,
+            2
+          ],
+          "misconception": "centro_con_el_signo_de_la_ecuacion",
+          "feedback": "g03_error_1"
+        },
+        {
+          "answer": [
+            -2,
+            1,
+            4
+          ],
+          "misconception": "radio_es_el_lado_derecho",
+          "feedback": "g03_error_2"
+        }
+      ]
+    },
+    {
+      "id": "G04",
+      "kind": "graph",
+      "tipo": "estandar",
+      "prompt": "El diámetro de una circunferencia tiene extremos $(-4,2)$ y $(0,2)$. Construye la circunferencia.",
+      "hints": {
+        "n1": "El centro queda a mitad del diámetro.",
+        "n2": "La distancia entre extremos es 4; el radio usa solo la mitad.",
+        "n3": "Coloca el centro en menos 2,2 y un radio de 2."
+      },
+      "graph": {
+        "variant": "conic",
+        "view": {
+          "x": [
+            -6,
+            6
+          ],
+          "y": [
+            -5,
+            5
+          ],
+          "step": [
+            1,
+            1
+          ]
+        },
+        "conic": "circle"
+      },
+      "reference": [
+        -2,
+        2,
+        2
+      ],
+      "tolerance": 0.2,
+      "named_errors": [
+        {
+          "answer": [
+            -4,
+            4,
+            2
+          ],
+          "misconception": "punto_medio_olvida_dividir",
+          "feedback": "g04_error_1"
+        },
+        {
+          "answer": [
+            -2,
+            2,
+            4
+          ],
+          "misconception": "usa_diametro_como_radio_circunferencia",
+          "feedback": "g04_error_2"
+        }
+      ]
+    }
+  ]
+}
