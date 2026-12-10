@@ -1,0 +1,336 @@
+{
+  "grado": 10,
+  "subtema": "la recta",
+  "feedback": {
+    "default": "Distingue pendiente y corte: comprueba cuánto cambia y por cada paso en x y, para el corte horizontal, impón y igual a cero.",
+    "g01_error_1": "El término menos 4 indica la altura cuando x es cero; no es el corte horizontal.",
+    "g01_error_2": "La pendiente es positiva: para subir desde menos 4 hasta cero hay que avanzar hacia x positiva.",
+    "g02_error_1": "Cambiar solo el signo no basta: la pendiente perpendicular es el recíproco negativo.",
+    "g02_error_2": "El recíproco debe llevar signo negativo para que el producto de pendientes sea menos 1.",
+    "g03_error_1": "El punto medio usa sumas de coordenadas; las diferencias describen un desplazamiento.",
+    "g03_error_2": "Después de sumar las dos coordenadas hay que dividir cada suma entre 2.",
+    "g04_error_1": "Dividiste el avance horizontal entre el vertical; la pendiente usa el orden contrario.",
+    "g04_error_2": "Las restas deben mantener el mismo orden de puntos arriba y abajo para conservar el signo."
+  },
+  "items": [
+    {
+      "id": "G01",
+      "kind": "graph",
+      "tipo": "estandar",
+      "prompt": "Marca los cortes con los dos ejes de la recta $y=2x-4$. Puedes poner los dos puntos en cualquier orden.",
+      "hints": {
+        "n1": "Un corte con un eje tiene la otra coordenada igual a cero.",
+        "n2": "Para el corte horizontal resuelve cero igual a 2x menos 4.",
+        "n3": "Los cortes son uno sobre el eje horizontal en 2 y otro sobre el vertical en menos 4."
+      },
+      "graph": {
+        "variant": "point",
+        "view": {
+          "x": [
+            -5,
+            5
+          ],
+          "y": [
+            -5,
+            5
+          ],
+          "step": [
+            1,
+            1
+          ]
+        },
+        "handles": [
+          {
+            "id": "A",
+            "label": "Primer corte"
+          },
+          {
+            "id": "B",
+            "label": "Segundo corte"
+          }
+        ],
+        "any_order": true
+      },
+      "reference": [
+        2,
+        0,
+        0,
+        -4
+      ],
+      "tolerance": 0.2,
+      "named_errors": [
+        {
+          "answer": [
+            -4,
+            0,
+            0,
+            2
+          ],
+          "misconception": "corte_con_y_leido_como_corte_con_x",
+          "feedback": "g01_error_1"
+        },
+        {
+          "answer": [
+            -2,
+            0,
+            0,
+            -4
+          ],
+          "misconception": "pendiente_resta_cruzada",
+          "feedback": "g01_error_2"
+        }
+      ]
+    },
+    {
+      "id": "G02",
+      "kind": "graph",
+      "tipo": "estandar",
+      "prompt": "Ajusta la recta perpendicular a $y=2x+1$ que pasa por $(0,3)$.",
+      "hints": {
+        "n1": "La nueva pendiente debe multiplicar a 2 para dar menos 1.",
+        "n2": "Pasar por x igual a cero fija directamente el corte vertical.",
+        "n3": "La pendiente es menos un medio y el corte es 3."
+      },
+      "graph": {
+        "variant": "curve",
+        "view": {
+          "x": [
+            -5,
+            5
+          ],
+          "y": [
+            -2,
+            6
+          ],
+          "step": [
+            1,
+            1
+          ]
+        },
+        "family": "linear",
+        "params": [
+          {
+            "name": "m",
+            "label": "Pendiente",
+            "range": [
+              -3,
+              3
+            ],
+            "step": 0.5,
+            "start": 0
+          },
+          {
+            "name": "b",
+            "label": "Corte con el eje vertical",
+            "range": [
+              -5,
+              5
+            ],
+            "step": 0.5,
+            "start": 0
+          }
+        ],
+        "data": [
+          [
+            -4,
+            5.0
+          ],
+          [
+            -2,
+            4.0
+          ],
+          [
+            0,
+            3.0
+          ],
+          [
+            2,
+            2.0
+          ],
+          [
+            4,
+            1.0
+          ]
+        ],
+        "display_tolerance": 0.12
+      },
+      "reference": [
+        -0.5,
+        3
+      ],
+      "tolerance": 0.12,
+      "named_errors": [
+        {
+          "answer": [
+            -2,
+            3
+          ],
+          "misconception": "perpendicular_solo_cambia_el_signo",
+          "feedback": "g02_error_1"
+        },
+        {
+          "answer": [
+            0.5,
+            3
+          ],
+          "misconception": "perpendicular_solo_invierte",
+          "feedback": "g02_error_2"
+        }
+      ]
+    },
+    {
+      "id": "G03",
+      "kind": "graph",
+      "tipo": "estandar",
+      "prompt": "Ubica el punto medio del segmento que une $(-4,2)$ con $(2,6)$.",
+      "hints": {
+        "n1": "Cada coordenada del punto medio queda entre las coordenadas correspondientes de los extremos.",
+        "n2": "Promedia las dos x y después las dos y.",
+        "n3": "La x queda en menos 1 y la y en 4."
+      },
+      "graph": {
+        "variant": "point",
+        "view": {
+          "x": [
+            -5,
+            5
+          ],
+          "y": [
+            -2,
+            10
+          ],
+          "step": [
+            1,
+            1
+          ]
+        },
+        "handles": [
+          {
+            "id": "M",
+            "label": "Punto medio"
+          }
+        ]
+      },
+      "reference": [
+        -1,
+        4
+      ],
+      "tolerance": 0.2,
+      "named_errors": [
+        {
+          "answer": [
+            3,
+            2
+          ],
+          "misconception": "punto_medio_resta_las_coordenadas",
+          "feedback": "g03_error_1"
+        },
+        {
+          "answer": [
+            -2,
+            8
+          ],
+          "misconception": "punto_medio_olvida_dividir",
+          "feedback": "g03_error_2"
+        }
+      ]
+    },
+    {
+      "id": "G04",
+      "kind": "graph",
+      "tipo": "estandar",
+      "prompt": "Ajusta la recta que pasa por $(-2,-1)$ y $(2,1)$; los puntos adicionales sirven para comprobarla.",
+      "hints": {
+        "n1": "Calcula el cambio vertical y el horizontal entre los dos datos.",
+        "n2": "La pendiente es cambio en y dividido entre cambio en x.",
+        "n3": "Sube 2 mientras avanza 4: pendiente un medio y corte cero."
+      },
+      "graph": {
+        "variant": "curve",
+        "view": {
+          "x": [
+            -5,
+            5
+          ],
+          "y": [
+            -5,
+            5
+          ],
+          "step": [
+            1,
+            1
+          ]
+        },
+        "family": "linear",
+        "params": [
+          {
+            "name": "m",
+            "label": "Pendiente",
+            "range": [
+              -3,
+              3
+            ],
+            "step": 0.5,
+            "start": 0
+          },
+          {
+            "name": "b",
+            "label": "Corte con el eje vertical",
+            "range": [
+              -5,
+              5
+            ],
+            "step": 0.5,
+            "start": 0
+          }
+        ],
+        "data": [
+          [
+            -4,
+            -2.0
+          ],
+          [
+            -2,
+            -1.0
+          ],
+          [
+            0,
+            0.0
+          ],
+          [
+            2,
+            1.0
+          ],
+          [
+            4,
+            2.0
+          ]
+        ],
+        "display_tolerance": 0.12
+      },
+      "reference": [
+        0.5,
+        0
+      ],
+      "tolerance": 0.12,
+      "named_errors": [
+        {
+          "answer": [
+            2,
+            0
+          ],
+          "misconception": "pendiente_invertida",
+          "feedback": "g04_error_1"
+        },
+        {
+          "answer": [
+            -0.5,
+            0
+          ],
+          "misconception": "pendiente_resta_cruzada",
+          "feedback": "g04_error_2"
+        }
+      ]
+    }
+  ]
+}
