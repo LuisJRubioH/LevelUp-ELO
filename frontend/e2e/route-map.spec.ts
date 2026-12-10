@@ -86,7 +86,9 @@ test.describe("Mapa de 10.° y 11.° — la ruta del mapa de contenido", () => {
     const trail = page.locator(".map-nodes");
     await expect(trail.locator("button.node")).toHaveCount(3);
     await expect(trail.locator("button.node.blocked")).toHaveCount(0);
-    await expect(page.locator(".here-flag")).toHaveCount(1);
+    // «¡Aquí!» va en la etiqueta del paso actual, no flotando sobre la del paso anterior
+    await expect(page.locator(".here-flag")).toHaveCount(0);
+    await expect(trail.locator(".node-anchor", { has: page.locator(".here-tag") })).toContainText("Intervalos");
     await expect(page.locator(".lm-prog-top")).toContainText("1 de 3 pasos");
     await expect(trail).not.toContainText("C11.");
 
@@ -108,5 +110,29 @@ test.describe("Mapa de 10.° y 11.° — la ruta del mapa de contenido", () => {
       topic: "Funciones",
       subtopic: "coordenadas polares",
     });
+  });
+
+  test("«Terminé la lección» marca la lección leída y vuelve al mapa (spec 008 FR-097)", async ({ page }) => {
+    await mockStudentApi(page);
+    await json(page, "**/api/student/lecciones/precalculo_calculo/C11.R0", {
+      id: "C11.R0",
+      course_id: "precalculo_calculo",
+      title: "Repaso de expresiones algebraicas",
+      topic: "Números reales y desigualdades",
+      purpose: "Vas a repasar.",
+      prerequisites: "Álgebra básica.",
+      intro: [],
+      sections: [{ title: "Semejantes", blocks: [{ kind: "p", text: "Se suman los semejantes." }] }],
+    });
+    let marked = 0;
+    await page.route("**/api/student/lecciones/precalculo_calculo/C11.R0/leida", async (route) => {
+      marked += 1;
+      await route.fulfill({ status: 204, body: "" });
+    });
+    await injectAuth(page);
+    await page.goto("/student/course/precalculo_calculo/leccion/C11.R0");
+    await page.getByRole("button", { name: "Terminé la lección" }).click();
+    await expect(page).toHaveURL(/\/student\/course\/precalculo_calculo\/map$/);
+    expect(marked).toBe(1);
   });
 });

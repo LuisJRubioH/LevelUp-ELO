@@ -6,4 +6,4 @@
 }
 .ficha-page .fp-back:hover { color: inherit; }
 .ficha-page .fp-state { text-align: center; padding: 48px 0; color: var(--color-slate-400); }
-.ficha-page .fp-actions { max-width: 720px; margin: 20px auto 0; display: flex; justify-content: flex-end; }
+.ficha-page .fp-actions { max-width: 720px; margin: 20px auto 0; display: flex; flex-wrap: wrap; gap: 10px; justify-content: flex-end; }

@@ -91,8 +91,8 @@ def test_spec008_rm_the_map_carries_the_route(repo, client, routed_course):
 
 
 def test_spec008_rm_answers_complete_a_step(repo, client, routed_course):
-    """FR-094, US21-AS2: 5 valid answers with 70 % right complete a subtopic step and the lesson
-    before it; the current step moves on; fewer answers leave it as it was."""
+    """FR-094, US21-AS2: 5 valid answers with 70 % right complete a subtopic step; fewer leave it
+    as it was; answers never complete the entry lesson before it."""
     course_id, items = routed_course
     student = make_student(repo)
     enroll(repo, student, course_id)
@@ -100,14 +100,41 @@ def test_spec008_rm_answers_complete_a_step(repo, client, routed_course):
 
     answer(repo, student, sistemas[0], correct=True)
     route = _route(client, repo, student, course_id)
-    assert [s["state"] for s in route[:3]] == ["completed", "current", "available"]
+    assert [s["state"] for s in route[:3]] == ["current", "available", "available"]
     assert route[1]["answers"] == 1 and route[1]["correct"] == 1
 
     for n, correct in enumerate([True, True, False, True]):
         answer(repo, student, sistemas[n % 2], correct=correct)
     route = _route(client, repo, student, course_id)
     assert route[1]["answers"] == 5 and route[1]["correct"] == 4
-    assert [s["state"] for s in route[:3]] == ["completed", "completed", "current"]
+    assert [s["state"] for s in route[:3]] == ["current", "completed", "available"]
+
+
+def test_spec008_rm_a_lesson_marked_read_completes_its_step(repo, client, routed_course):
+    """FR-097, US21-AS5: the student marks an entry lesson read — its step is done and the next
+    step is current; twice is the same; a teacher's preview and a student not enrolled store
+    nothing; a lesson the course has no topic of is 404."""
+    course_id, _ = routed_course
+    student = make_student(repo)
+    enroll(repo, student, course_id)
+    url = f"/api/student/lecciones/{course_id}/C11.R0/leida"
+    for _ in range(2):
+        res = client.post(url, headers=headers_for(repo, student))
+        assert res.status_code == 204, res.text
+    route = _route(client, repo, student, course_id)
+    assert [s["state"] for s in route[:2]] == ["completed", "current"]
+    assert route[3]["state"] == "available"  # the other lesson is not read
+
+    teacher = make_teacher(repo)
+    sql(repo, "UPDATE users SET approved = 1 WHERE id = ?", (teacher,))
+    make_group(repo, teacher, course_id)
+    assert client.post(url, headers=headers_for(repo, teacher)).status_code == 403
+    assert client.post(url, headers=headers_for(repo, make_student(repo))).status_code == 403
+
+    plain, _ = make_course(repo, ["Otro tema"], items_per_topic=2)
+    enroll(repo, student, plain)
+    other = f"/api/student/lecciones/{plain}/C11.R0/leida"
+    assert client.post(other, headers=headers_for(repo, student)).status_code == 404
 
 
 def test_spec008_rm_practice_narrows_to_a_subtopic(repo, client, routed_course):

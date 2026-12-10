@@ -2,12 +2,13 @@
  * pages/Student/Leccion.tsx — una lección de entrada sin calificación (spec 008 FR-092)
  * ====================================================================================
  * Los apartados C11.R0 (repaso algebraico) y C11.L0 (lo infinitesimal) del mapa de 11.°:
- * texto con secciones libres, en orden, abierto desde el mapa del curso como una ficha. No
- * guarda nada ni mueve el ELO. Reusa los bloques y estilos de la ficha (FichaView).
+ * texto con secciones libres, en orden, abierto desde el mapa del curso como una ficha. No mueve
+ * el ELO. Al final, «Terminé la lección» (o «Practicar») la marca leída: su paso de la ruta del
+ * mapa queda hecho (spec 008 FR-097). Reusa los bloques y estilos de la ficha (FichaView).
  */
 
 import { useNavigate, useParams } from "react-router-dom";
-import { useQuery } from "@tanstack/react-query";
+import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
 import { studentApi } from "../../api/student";
 import { Blocks, InlineText } from "../../components/Ficha/FichaView";
@@ -29,6 +30,16 @@ export function Leccion() {
     staleTime: Infinity, // texto fijo: no cambia mientras la app está abierta
   });
   const toMap = () => navigate(`/student/course/${courseId}/map`);
+  const queryClient = useQueryClient();
+  // Spec 008 FR-097: marcar la lección leída; el mapa se vuelve a pedir para ver el paso hecho.
+  const markRead = async () => {
+    try {
+      await studentApi.leccionLeida(courseId, lessonId);
+    } catch {
+      /* sin conexión: la lección se leyó igual; el paso queda pendiente */
+    }
+    await queryClient.invalidateQueries({ queryKey: ["course-map", courseId] });
+  };
 
   return (
     <div className="ficha-page">
@@ -66,7 +77,17 @@ export function Leccion() {
           {isStudent && (
             <div className="fp-actions">
               <Button
-                onClick={() => {
+                onClick={async () => {
+                  await markRead();
+                  toMap();
+                }}
+              >
+                {t("leccion.finished")}
+              </Button>
+              <Button
+                variant="secondary"
+                onClick={async () => {
+                  await markRead();
                   startSession(courseId, undefined, data.topic);
                   navigate("/student");
                 }}

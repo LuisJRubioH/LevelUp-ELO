@@ -1393,6 +1393,7 @@ const en: TranslationKeys = {
     loading: "Loading the lesson…",
     errorTitle: "The lesson could not be loaded",
     mapTag: "Warm-up lesson",
+    finished: "I finished the lesson",
   },
 
   error: {

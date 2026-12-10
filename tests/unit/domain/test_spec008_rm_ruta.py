@@ -135,8 +135,9 @@ def _live(steps, *subtopics):
 
 
 def test_spec008_rm_step_states_follow_the_answers():
-    """FR-094: only steps with live items show; a subtopic is done with 5 answers and 70 % right;
-    a lesson once a later step has answers; the first step not done is current; none blocked."""
+    """FR-094, FR-097: only steps with live items show; a subtopic is done with 5 answers and 70 %
+    right; a lesson only once marked read, never by answers of a later step; the first step not
+    done is current; none blocked."""
     steps = _steps()
     live = _live(steps, "sistemas numéricos", "intervalos", "valor absoluto")
     lessons = {"C11.R0": ("Números reales y desigualdades", "Repaso de expresiones")}
@@ -151,11 +152,18 @@ def test_spec008_rm_step_states_follow_the_answers():
 
     answers = {(topic, "sistemas numéricos"): (DONE_ANSWERS, 4)}
     walked = route_steps(steps, live=live, answers=answers, lessons=lessons)
-    assert [r["state"] for r in walked] == ["completed", "completed", "current", "available"]
+    assert [r["state"] for r in walked] == ["current", "completed", "available", "available"]
     assert walked[1]["answers"] == DONE_ANSWERS and walked[1]["correct"] == 4
+    read = route_steps(steps, live=live, answers=answers, lessons=lessons, read_lessons={"C11.R0"})
+    assert [r["state"] for r in read] == ["completed", "completed", "current", "available"]
 
     weak = {(topic, "sistemas numéricos"): (DONE_ANSWERS, 3)}  # 60 %: not yet
-    assert [r["state"] for r in route_steps(steps, live=live, answers=weak, lessons=lessons)] == [
+    assert [
+        r["state"]
+        for r in route_steps(
+            steps, live=live, answers=weak, lessons=lessons, read_lessons={"C11.R0"}
+        )
+    ] == [
         "completed",
         "current",
         "available",
