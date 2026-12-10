@@ -13,6 +13,8 @@ aquí para que el dueño lo apruebe antes de llevarlo a la app.
 | C11.P2 | gráfica a partir de la derivada | [C11.P2_grafica_a_partir_de_la_derivada.md](C11.P2_grafica_a_partir_de_la_derivada.md) | borrador, espera al dueño |
 | C11.F5 | exponencial y logarítmica | [C11.F5_exponencial_y_logaritmica.md](C11.F5_exponencial_y_logaritmica.md) | borrador, espera al dueño |
 | C11.L1 | sucesiones y aproximación | [C11.L1_sucesiones_y_aproximacion.md](C11.L1_sucesiones_y_aproximacion.md) | borrador, espera al dueño |
+| C11.F6 | coordenadas polares | [C11.F6_coordenadas_polares.md](C11.F6_coordenadas_polares.md) | borrador, espera al dueño |
+| C11.L2 | error y precisión | [C11.L2_error_y_precision.md](C11.L2_error_y_precision.md) | borrador, espera al dueño |
 
 ## Formato de una ficha
 
