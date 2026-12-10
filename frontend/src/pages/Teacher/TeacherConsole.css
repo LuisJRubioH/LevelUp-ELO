@@ -218,6 +218,11 @@ html.light .lue-tc .tc-brand .brand-logo-dark { display: none; }
 .lue-tc .stu-group .gd { width: 8px; height: 8px; border-radius: 3px; flex: none; }
 .lue-tc .stu-elo { display: flex; align-items: center; gap: 9px; }
 .lue-tc .stu-elo .e { font-family: var(--font-display); font-weight: 800; font-size: 16px; letter-spacing: -.02em; }
+/* Sin rating todavía: el estado en letra de etiqueta, una línea (QA 2026-12-09 #12). */
+.lue-tc .stu-elo .e.pending, .lue-tc .pelo.pending, .lue-tc .rl-elo.pending {
+  font-family: var(--font-body); font-weight: 500; font-size: 12.5px; letter-spacing: 0;
+  color: var(--dim); white-space: nowrap;
+}
 .lue-tc .rank-badge { font-family: var(--font-pixel); font-size: 7px; letter-spacing: .03em; padding: 4px 7px; border-radius: 6px; white-space: nowrap; }
 .lue-tc .acc-cell { display: flex; flex-direction: column; gap: 5px; }
 .lue-tc .acc-cell .av { display: flex; justify-content: space-between; font-size: 12.5px; }

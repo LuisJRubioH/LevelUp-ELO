@@ -48,6 +48,11 @@ html.light .lue-tc .sp-page::before, html.light .lue-tc .sp-page-wide::before { 
 .lue-tc .sp-stat .v { font-family: var(--font-display); font-weight: 800; font-size: 26px; color: var(--text); letter-spacing: -.02em; }
 .lue-tc .sp-stat .v.gold { color: var(--gold); }
 .lue-tc .sp-stat .v.accent { color: var(--accent); }
+/* Sin rating todavía: el estado ocupa la altura de la cifra, en letra de etiqueta. */
+.lue-tc .sp-stat .v.pending {
+  font-family: var(--font-body); font-weight: 600; font-size: 14px; letter-spacing: 0;
+  color: var(--dim); line-height: 39px;
+}
 .lue-tc .sp-stat .l { font-size: 11.5px; color: var(--mute); margin-top: 4px; }
 
 .lue-tc .sp-row { display: flex; align-items: center; gap: 12px; border-radius: var(--radius-sm); padding: 9px 13px; background: var(--surface); border: 1px solid var(--border); }
