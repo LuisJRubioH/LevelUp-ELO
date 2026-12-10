@@ -23,6 +23,32 @@ const en: TranslationKeys = {
     import: "Import students",
   },
 
+  // ── Console shell (student and teacher) ──────────────────────────────────────
+  shell: {
+    studentPractice: "Practice",
+    studentCourses: "Subjects",
+    studentProgress: "Progress",
+    studentLeague: "League",
+    studentExams: "Exams",
+    studentProcedure: "Procedure",
+    studentMap: "Map",
+    teacherGroups: "Groups",
+    teacherProcedures: "Procedures",
+    teacherExams: "Exams",
+    teacherExport: "Export data",
+    closeMenu: "Close menu",
+    aiKey: "Key",
+    aiKeyOwn: "Yours",
+    aiKeySystem: "System's",
+    aiKeyPlaceholder: "Your API key (optional)",
+    roleStudent: "Student",
+    roleTeacher: "Teacher",
+    lightMode: "☀️ Light mode",
+    darkMode: "🌙 Dark mode",
+    myName: "My name",
+    changePassword: "Change password",
+  },
+
   // ── Login ────────────────────────────────────────────────────────────────────
   login: {
     title: "Sign in",
