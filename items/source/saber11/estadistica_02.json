@@ -1,0 +1,388 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Estadística",
+      "subtopic": "representación de datos en tablas y gráficas",
+      "content": "La gráfica muestra los préstamos mensuales de una biblioteca durante enero, febrero, marzo y abril. ¿En qué mes hubo un $50\\,\\%$ más de préstamos que en enero?",
+      "options": [
+        "Marzo",
+        "Febrero",
+        "Abril",
+        "Enero"
+      ],
+      "correct_option": "Marzo",
+      "difficulty": 950,
+      "competencia": "interpretacion",
+      "contexto": "comunitario",
+      "generico": true,
+      "fuente": "propia",
+      "image": "estadistica_02_01.png",
+      "grupo": "estadistica_02_g01"
+    },
+    {
+      "grade": 11,
+      "topic": "Estadística",
+      "subtopic": "conjuntos: unión, intersección y contenencia",
+      "content": "De 100 estudiantes, 60 usan bus, 25 usan bicicleta y 10 usan ambos medios al menos una vez por semana. ¿Cuántos no usan ninguno de esos dos medios?",
+      "options": [
+        "$10$",
+        "$25$",
+        "$15$",
+        "$35$"
+      ],
+      "correct_option": "$25$",
+      "difficulty": 1000,
+      "competencia": "interpretacion",
+      "contexto": "comunitario",
+      "generico": true,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Estadística",
+      "subtopic": "conteos con principios de suma y multiplicación",
+      "content": "Un taller ofrece camisetas en 2 cortes, con 3 estampados y en 2 tallas. Cada pedido lleva exactamente una opción de cada tipo, y todas las combinaciones se pueden fabricar. ¿Qué expresión representa la cantidad de versiones diferentes?",
+      "options": [
+        "$(2+3)\\cdot2$",
+        "$2\\cdot3+2$",
+        "$2\\cdot3\\cdot2$",
+        "$2+3+2$"
+      ],
+      "correct_option": "$2\\cdot3\\cdot2$",
+      "difficulty": 850,
+      "competencia": "interpretacion",
+      "contexto": "laboral",
+      "generico": true,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Estadística",
+      "subtopic": "estimación del error",
+      "content": "Una balanza indica 245 g y su error absoluto máximo es 2 g. ¿Qué intervalo contiene todos los pesos reales compatibles con esa medición?",
+      "options": [
+        "$[245,247]$ g",
+        "$[243,245]$ g",
+        "$[241,249]$ g",
+        "$[243,247]$ g"
+      ],
+      "correct_option": "$[243,247]$ g",
+      "difficulty": 1000,
+      "competencia": "interpretacion",
+      "contexto": "laboral",
+      "generico": false,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Estadística",
+      "subtopic": "varianza, percentiles, mediana y correlación",
+      "content": "El histograma agrupa los tiempos, en minutos, de 30 entregas. Los intervalos incluyen su extremo izquierdo y excluyen el derecho. ¿En cuál intervalo se encuentra la mediana?",
+      "options": [
+        "$[20,30)$",
+        "$[0,10)$",
+        "$[10,20)$",
+        "$[30,40)$"
+      ],
+      "correct_option": "$[20,30)$",
+      "difficulty": 1100,
+      "competencia": "interpretacion",
+      "contexto": "laboral",
+      "generico": false,
+      "fuente": "propia",
+      "image": "estadistica_02_05.png"
+    },
+    {
+      "grade": 11,
+      "topic": "Estadística",
+      "subtopic": "población, muestra e inferencia",
+      "content": "Para estudiar las viviendas de un municipio, primero se seleccionan al azar 30 barrios. Después, en cada barrio elegido, se seleccionan al azar 10 viviendas. ¿Cuál es la unidad que se selecciona en la primera etapa?",
+      "options": [
+        "El conjunto de 300 viviendas.",
+        "Un barrio.",
+        "Una vivienda.",
+        "Un habitante."
+      ],
+      "correct_option": "Un barrio.",
+      "difficulty": 1050,
+      "competencia": "interpretacion",
+      "contexto": "comunitario",
+      "generico": true,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Estadística",
+      "subtopic": "probabilidad",
+      "content": "Un control automático revisó 120 piezas: rechazó 18, de las cuales 12 tenían defecto; aceptó 102, de las cuales 3 tenían defecto. Se elige al azar una de las piezas rechazadas. ¿Cuál es la probabilidad de que tenga defecto?",
+      "options": [
+        "$\\frac{1}{8}$",
+        "$\\frac{4}{5}$",
+        "$\\frac{2}{3}$",
+        "$\\frac{1}{10}$"
+      ],
+      "correct_option": "$\\frac{2}{3}$",
+      "difficulty": 1150,
+      "competencia": "interpretacion",
+      "contexto": "laboral",
+      "generico": true,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Estadística",
+      "subtopic": "representación de datos en tablas y gráficas",
+      "content": "La gráfica muestra los préstamos mensuales de una biblioteca durante enero, febrero, marzo y abril. ¿Qué fracción del total de préstamos de los cuatro meses corresponde a marzo?",
+      "options": [
+        "$\\frac{1}{2}$",
+        "$\\frac{2}{5}$",
+        "$\\frac{1}{4}$",
+        "$\\frac{4}{15}$"
+      ],
+      "correct_option": "$\\frac{4}{15}$",
+      "difficulty": 1150,
+      "competencia": "formulacion",
+      "contexto": "comunitario",
+      "generico": true,
+      "fuente": "propia",
+      "image": "estadistica_02_01.png",
+      "grupo": "estadistica_02_g01"
+    },
+    {
+      "grade": 11,
+      "topic": "Estadística",
+      "subtopic": "conjuntos: unión, intersección y contenencia",
+      "content": "Una cooperativa tiene 90 socios: 50 participan en huerta, 45 en reciclaje y 15 en ninguna de las dos actividades. ¿Cuántos participan en ambas?",
+      "options": [
+        "$20$",
+        "$5$",
+        "$15$",
+        "$75$"
+      ],
+      "correct_option": "$20$",
+      "difficulty": 1200,
+      "competencia": "formulacion",
+      "contexto": "comunitario",
+      "generico": true,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Estadística",
+      "subtopic": "conteos con principios de suma y multiplicación",
+      "content": "Una máquina asigna identificadores de cuatro cifras. La primera no puede ser 0, la última debe ser par y no se repite ninguna cifra. ¿Cuántos identificadores distintos puede asignar?",
+      "options": [
+        "$4500$",
+        "$2296$",
+        "$2520$",
+        "$2240$"
+      ],
+      "correct_option": "$2296$",
+      "difficulty": 1450,
+      "competencia": "formulacion",
+      "contexto": "laboral",
+      "generico": true,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Estadística",
+      "subtopic": "estimación del error",
+      "content": "Un medidor redondea longitudes a una cifra decimal; cuando hay empate, elige el valor mayor. Si muestra $24{,}6$ cm, ¿qué intervalo describe las longitudes que pueden haber producido esa lectura?",
+      "options": [
+        "$[24{,}6;24{,}7)$ cm",
+        "$(24{,}55;24{,}65]$ cm",
+        "$[24{,}55;24{,}65)$ cm",
+        "$[24{,}5;24{,}7]$ cm"
+      ],
+      "correct_option": "$[24{,}55;24{,}65)$ cm",
+      "difficulty": 1350,
+      "competencia": "formulacion",
+      "contexto": "laboral",
+      "generico": false,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Estadística",
+      "subtopic": "probabilidad",
+      "content": "Una fábrica produce el $60\\,\\%$ de sus piezas en la línea A y el $40\\,\\%$ en B. Tienen defecto el $2\\,\\%$ de las piezas de A y el $5\\,\\%$ de las de B. Se elige al azar una pieza entre todas las defectuosas. ¿Cuál es la probabilidad de que provenga de B?",
+      "options": [
+        "$\\frac{2}{5}$",
+        "$\\frac{1}{20}$",
+        "$\\frac{1}{50}$",
+        "$\\frac{5}{8}$"
+      ],
+      "correct_option": "$\\frac{5}{8}$",
+      "difficulty": 1600,
+      "competencia": "formulacion",
+      "contexto": "laboral",
+      "generico": true,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Estadística",
+      "subtopic": "combinaciones y permutaciones",
+      "content": "De ocho voluntarios, dos tienen experiencia y seis no. Se elegirá un comité de tres, sin cargos, que incluya al menos una persona con experiencia. ¿Cuántos comités distintos cumplen la condición?",
+      "options": [
+        "$36$",
+        "$56$",
+        "$30$",
+        "$6$"
+      ],
+      "correct_option": "$36$",
+      "difficulty": 1350,
+      "competencia": "formulacion",
+      "contexto": "comunitario",
+      "generico": false,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Estadística",
+      "subtopic": "varianza, percentiles, mediana y correlación",
+      "content": "Dos rutas registraron 10 entregas cada una. En la primera el tiempo medio fue 20 min y en la segunda 30 min. En ambas, la varianza fue $4$ min$^2$, definida como el promedio de los cuadrados de las diferencias respecto a su propia media. ¿Cuál es la varianza de los 20 tiempos juntos?",
+      "options": [
+        "$33$ min$^2$",
+        "$29$ min$^2$",
+        "$4$ min$^2$",
+        "$25$ min$^2$"
+      ],
+      "correct_option": "$29$ min$^2$",
+      "difficulty": 1550,
+      "competencia": "formulacion",
+      "contexto": "laboral",
+      "generico": false,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Estadística",
+      "subtopic": "población, muestra e inferencia",
+      "content": "Un municipio tiene 600 hogares en el centro y 400 en la periferia. Se encuestan al azar 60 de cada zona: 18 del centro y 42 de la periferia separan residuos. Si se extrapola por separado la proporción de cada zona, ¿cuántos hogares del municipio se estima que separan residuos?",
+      "options": [
+        "$300$",
+        "$700$",
+        "$460$",
+        "$500$"
+      ],
+      "correct_option": "$460$",
+      "difficulty": 1450,
+      "competencia": "formulacion",
+      "contexto": "comunitario",
+      "generico": true,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Estadística",
+      "subtopic": "probabilidad",
+      "content": "Dos sensores independientes detectan una falla con probabilidades del $90\\,\\%$ y del $80\\,\\%$, respectivamente. El sistema avisa si al menos uno la detecta. Cuando ocurre una falla, ¿cuál es la probabilidad de que el sistema avise?",
+      "options": [
+        "$72\\,\\%$",
+        "$85\\,\\%$",
+        "$100\\,\\%$",
+        "$98\\,\\%$"
+      ],
+      "correct_option": "$98\\,\\%$",
+      "difficulty": 1250,
+      "competencia": "formulacion",
+      "contexto": "laboral",
+      "generico": true,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Estadística",
+      "subtopic": "representación de datos en tablas y gráficas",
+      "content": "Un centro cultural registró 100 visitas en marzo y 110 en abril. La gráfica inicia el eje vertical en 90. Un estudiante concluye: «La barra de abril mide el doble, así que las visitas aumentaron $100\\,\\%$». ¿Qué evaluación es correcta?",
+      "options": [
+        "$10\\,\\%$ fue el aumento real; comparar longitudes desde un eje recortado no equivale a comparar las cantidades.",
+        "$100\\,\\%$ fue el aumento; basta comparar las longitudes visibles de las barras.",
+        "$110\\,\\%$ fue el aumento, porque esa es la cantidad registrada en abril.",
+        "$20\\,\\%$ fue el aumento, porque la barra pasó de altura 10 a altura 20."
+      ],
+      "correct_option": "$10\\,\\%$ fue el aumento real; comparar longitudes desde un eje recortado no equivale a comparar las cantidades.",
+      "difficulty": 1250,
+      "competencia": "argumentacion",
+      "contexto": "comunitario",
+      "generico": true,
+      "fuente": "propia",
+      "image": "estadistica_02_17.png"
+    },
+    {
+      "grade": 11,
+      "topic": "Estadística",
+      "subtopic": "conjuntos: unión, intersección y contenencia",
+      "content": "De 120 familias, 80 tienen internet, 60 tienen computador y 30 no tienen ninguno. Un estudiante calcula: paso 1, $80+60=140$; paso 2, $140-120=20$, y dice que 20 tienen ambos. ¿Cuál revisión es correcta?",
+      "options": [
+        "$140$ tienen ambos; el paso 2 no se necesita.",
+        "$50$ tienen ambos; en el paso 2 se debe restar $90$, que es el número de familias con al menos uno.",
+        "$20$ tienen ambos; los dos pasos usan correctamente la población total.",
+        "$15$ tienen ambos; se debe dividir el número sin ninguno entre dos."
+      ],
+      "correct_option": "$50$ tienen ambos; en el paso 2 se debe restar $90$, que es el número de familias con al menos uno.",
+      "difficulty": 1300,
+      "competencia": "argumentacion",
+      "contexto": "comunitario",
+      "generico": true,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Estadística",
+      "subtopic": "conteos con principios de suma y multiplicación",
+      "content": "Una etiqueta lleva una de 26 letras permitidas por el sistema, seguida de dos cifras del 0 al 9. Se permite repetir cifras. Un empleado suma $26+10+10=46$ y afirma que ese es el número de etiquetas. ¿Qué argumento corrige su procedimiento?",
+      "options": [
+        "$2340$ etiquetas: se debe usar $26\\cdot10\\cdot9$, aunque se permita repetir cifras.",
+        "$520$ etiquetas: las dos posiciones numéricas forman un solo grupo de 20 opciones.",
+        "$2600$ etiquetas: las tres elecciones se combinan y deben multiplicarse como $26\\cdot10\\cdot10$.",
+        "$46$ etiquetas: como son tres tipos de símbolos se suman sus cantidades."
+      ],
+      "correct_option": "$2600$ etiquetas: las tres elecciones se combinan y deben multiplicarse como $26\\cdot10\\cdot10$.",
+      "difficulty": 1250,
+      "competencia": "argumentacion",
+      "contexto": "laboral",
+      "generico": true,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Estadística",
+      "subtopic": "combinaciones y permutaciones",
+      "content": "De cinco mujeres y cuatro hombres se elige un comité de cuatro personas, sin cargos, con al menos dos mujeres. Una estudiante calcula $\\binom52\\binom42=60$ y dice que contó todos los comités permitidos. ¿Cuál evaluación es correcta?",
+      "options": [
+        "$60$ comités: al menos dos mujeres obliga a escoger exactamente dos.",
+        "$100$ comités: basta agregar el caso de tres mujeres, pues cuatro mujeres no está permitido.",
+        "$120$ comités: hay que duplicar los 60 para intercambiar mujeres y hombres.",
+        "$105$ comités: a los 60 se agregan 40 con tres mujeres y uno de los hombres, y 5 con cuatro mujeres."
+      ],
+      "correct_option": "$105$ comités: a los 60 se agregan 40 con tres mujeres y uno de los hombres, y 5 con cuatro mujeres.",
+      "difficulty": 1650,
+      "competencia": "argumentacion",
+      "contexto": "comunitario",
+      "generico": false,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Estadística",
+      "subtopic": "promedio y rango",
+      "content": "Un taller hizo seis reparaciones con tiempo promedio de 10 min y cuatro con promedio de 25 min. El supervisor dice que el promedio de las diez fue $(10+25)/2=17{,}5$ min. ¿Cuál revisión es correcta?",
+      "options": [
+        "$16$ min: se deben ponderar los dos promedios por seis y cuatro reparaciones.",
+        "$17{,}5$ min: todo promedio de dos promedios se obtiene sumando y dividiendo entre dos.",
+        "$35$ min: deben sumarse los promedios sin dividir.",
+        "$19$ min: se debe ponderar el promedio 10 por cuatro y el promedio 25 por seis."
+      ],
+      "correct_option": "$16$ min: se deben ponderar los dos promedios por seis y cuatro reparaciones.",
+      "difficulty": 1400,
+      "competencia": "argumentacion",
+      "contexto": "laboral",
+      "generico": true,
+      "fuente": "propia"
+    }
+  ]
+}
