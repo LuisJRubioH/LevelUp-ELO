@@ -15,6 +15,8 @@ from pydantic import BaseModel, Field
 class NextQuestionRequest(BaseModel):
     course_id: str = Field(..., description="Curso activo del estudiante")
     topic: str | None = Field(default=None, description="Tópico específico (opcional)")
+    # Spec 008 FR-095: a step of the 10.° and 11.° route narrows practice to its subtopic.
+    subtopic: str | None = Field(default=None, description="Subtema del tópico (opcional)")
     block: str | None = Field(default=None, description="Bloque temático (DIAN/SENA)")
     session_correct_ids: list[str] = Field(
         default_factory=list,
@@ -475,11 +477,33 @@ class LessonResponse(BaseModel):
     sections: list[LessonSection]
 
 
+class RouteStep(BaseModel):
+    """Spec 008 FR-094: a step of the 10.° and 11.° route — a subtopic or an entry lesson."""
+
+    step_id: str  # the map's id, used as a key only: the screen never shows it
+    kind: str  # subtopic | lesson
+    unit: str  # N1 … N4
+    unit_title: str
+    title: str
+    topic: str
+    subtopic: str = ""
+    objective: str
+    prerequisites: list[str] = []
+    item_count: int = 0
+    answers: int = 0
+    correct: int = 0
+    state: str  # completed | current | available
+    ficha: FichaRef | None = None  # a subtopic's card
+    lesson: FichaRef | None = None  # a lesson step's lesson
+
+
 class CourseMapResponse(BaseModel):
     course_id: str
     course_name: str = ""
     diagnostic_done: bool
     nodes: list[MapNode]
+    # Spec 008 FR-094: the 10.° and 11.° courses walk the map's route; others carry none.
+    route: list[RouteStep] = []
     # Spec 003 L1: a teacher of the course (or an admin) reads the path without progress.
     preview: bool = False
 

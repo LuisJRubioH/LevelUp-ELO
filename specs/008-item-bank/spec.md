@@ -71,6 +71,12 @@ wrong item can be taken out of circulation without losing anyone's history.
   (delivery FC)
 - `frontend/src/pages/Student/Leccion.tsx` — an entry lesson's own screen, opened from the course
   map (delivery LE)
+- `src/domain/bank/ruta_10_11.py` — the route of the 10.° and 11.° map: its steps, read from
+  `Implementacion/MAPA_CONTENIDO_10_11.md` § 3, and each step's state (delivery RM)
+- `api/ruta.py` — reads the map's route once per process (delivery RM)
+- `frontend/src/pages/Student/CourseMap.tsx`, `frontend/src/pages/Student/RouteMap.tsx` — the
+  trail of the 10.° and 11.° courses, by unit, and a step's sheet (delivery RM; shared with
+  spec 003)
 - `src/domain/bank/precalculo.py` — the 11.° course «Precálculo y cálculo»: its sources, ids,
   tags and how its bank is composed (delivery PC)
 - `scripts/build_precalculo_bank.py` — the 11.° course's generator and its `--check` (delivery PC)
@@ -115,6 +121,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **PE** | The content map's third cycle: 11.°'s last empty subtopics of priority 1, «coordenadas polares» (C11.F6) and «error y precisión» (C11.L2) — new questions reaching each map goal with at least three items of difficulty ≥ 1100 and at most half routine — and one new item of difficulty ≥ 1100 in each inherited subtopic of «Funciones» and «Límites y continuidad» that had none; written by the planner, every key checked by computation; no change to a generator (Olimpiada 11.° copies the «Funciones» ones, O11) | closed |
 | **FC** | The content cards of the 10.° and 11.° map (`Implementacion/fichas_10_11/`: short explanation, worked example, typical error of one subtopic) reach the student: the course map lists each topic's cards, a card opens in a screen of its own, and a practice item answered wrong offers its subtopic's card; read from the files, checked against the map's closed lists, never storing anything | closed |
 | **LE** | The map's two entry lessons without a rating (C11.R0, repaso de expresiones algebraicas; C11.L0, exploración de lo infinitesimal; map assumption [S6]) reach the student through FC's path: written in the cards' folder with «Va en» in place of «Para practicar», listed first among their topic's cards on the course map and opened in a screen of their own; no rating, no practice notice, no new subtopic | closed |
+| **RM** | The 10.° and 11.° courses walk the content map's route on the trail, as 8.° walks its lessons (owner, 2026-12-10): one step per subtopic and entry lesson in the order of `MAPA_CONTENIDO_10_11.md` § 3, a banner per unit, nothing locked, a step done with 5 answers and 70 % right; a subtopic step opens a sheet whose practice narrows to its subtopic; read from the map, never stored | closed |
 | **IM** | The olympiad's unseen questions imported by the admin from the committee's JSON file and images, without a change to the repository: each in the olympiad course of its grade, reserved; reviewed before anything is stored; stored in one transaction, the same file twice storing nothing; additive `items.imported_at`, `items.imported_by` and `imported_item_images` (both engines, `SCHEMA_VERSION` 18) | closed |
 
 ## Clarifications
@@ -390,6 +397,36 @@ request that completes a delivery marks it closed and fills all its rows.
   check them against that catalogue.
 - Tables: a card or lesson may hold a Markdown table, read as a block of its own (C11.P2's table
   was drawn as one paragraph before).
+
+### Session 2026-12-10 (delivery RM)
+
+- What does the student walk in 10.° and 11.°? → the map's own order (owner, 2026-12-10: «no
+  tenemos un mapa para transitar así como el que está en octavo»). The 8.° course walks its
+  lesson route on the trail; the 10.° and 11.° courses showed a trail of five or six topics sorted
+  by mean difficulty, with no sequence (QA report of 2026-12-09). Now their trail is the map's
+  route: one step per subtopic in the order of § 3, the entry lessons where § 3 puts them, grouped
+  by the map's units (N1 … N4), the same trail component as 8.°.
+- Where does the route come from? → `Implementacion/MAPA_CONTENIDO_10_11.md` § 3, read once per
+  process, as the cards are: the map is the one list of subtopics (§ 0) and its ids stay out of
+  the bank and out of the student's view ([S1]). CI checks that the route and the closed lists
+  (`mapa_10_11.py`) hold the same subtopics.
+- Is the route locked by prerequisites? → no (assumption, owner away; the pull request marks it):
+  the walk is free, as practice does not depend on a route (spec 001; spec 003 N4). The trail
+  marks where to go next and a step's sheet names its prerequisites as advice.
+- When is a step done? → a subtopic when the student has at least 5 valid answers of it with at
+  least 70 % right (assumption: the rating is per topic, so a subtopic has none; these are the
+  study report's counts, FR-042). An entry lesson stores nothing (FR-092), so it counts as done
+  once the student has answered any item of a later step of the route.
+- What does a step open? → a subtopic opens a sheet: what the student will be able to do (the
+  map's objective, without DBA or ids), the prerequisites, their answers so far, «Practicar» —
+  practice of that subtopic, rated under its topic as before — and «Leer la ficha» when it has
+  one. An entry lesson opens its screen.
+- Which steps appear? → a subtopic with live items in the course; an entry lesson when the course
+  has live items of its topic (FR-091). A subtopic still without items waits off the trail.
+- The topic nodes do not leave: under the trail, as in 8.°, they are the optional adaptive
+  practice by topic, with their rating; the «Fichas de repaso» section stays.
+- Olimpiada 10.° and 11.° keep their map as it was: their bank mixes topics of several courses and
+  has no route of its own.
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -749,6 +786,30 @@ lesson.
    its sections in order without any catalogue tag; a student not enrolled gets 403, and a lesson
    whose topic the course has no live item of, 404.
 
+### User Story 21 - A trail to walk in 10.° and 11.° (Priority: P1) — RM
+
+**Why this priority**: the owner saw the 8.° course's trail and found nothing like it in 10.° and
+11.°: their map was a handful of topics with no order, so a student did not know where to start
+or what comes next.
+
+**Independent Test**: a course with the route of 11.° and live items of some of its subtopics;
+open its map, answer items of one subtopic and open it again.
+
+**Acceptance Scenarios**:
+
+1. **US21-AS1** — **Given** a course with the 10.° or 11.° route, **When** an enrolled student
+   opens its map, **Then** the route lists, in the map's order and by unit, the subtopics the
+   course has live items of and the entry lessons of its topics, with no map id; the first step
+   not done is the current one and none is locked.
+2. **US21-AS2** — **Given** a subtopic of that route, **When** the student has 5 valid answers of
+   it with at least 70 % right, **Then** its step is done, an entry lesson before it is done too,
+   and the current step moves to the next one; fewer answers leave it as it was.
+3. **US21-AS3** — **Given** a subtopic step, **When** the student practises it, **Then** every
+   item served is of that subtopic while it has any, and the answer moves the topic's rating as
+   before.
+4. **US21-AS4** — **Given** a course without a route (8.°, an olympiad), **When** its map is
+   opened, **Then** it carries no route and draws as before.
+
 ### Edge Cases
 
 - **An exam already started with an item retired since**: the item is graded as it was served;
@@ -1082,6 +1143,30 @@ lesson.
   nor a map id cited in the text. A card's or lesson's Markdown table shall reach the screen as a
   table block (header and rows).
 
+**The route of the 10.° and 11.° map (RM)**
+
+- **FR-093** [CHANGE]: The route of a mapped course shall be read from
+  `Implementacion/MAPA_CONTENIDO_10_11.md` § 3: each table row of the course's section is a step,
+  in the document's order, under the unit (`**N<k> · <title>**`) above it — a subtopic row names
+  a subtopic of the course's closed lists; an «Apartado» row is an entry lesson. CI shall fail
+  when a subtopic of the closed lists is missing from the route, appears twice, or a row names
+  one that is not on them, or a prerequisite names no step of the map.
+- **FR-094** [CHANGE]: The course map of `trigonometria` and `precalculo_calculo` shall carry the
+  route: per step, its kind, unit, topic, subtopic (empty for a lesson), title, objective without
+  DBA notes or map ids, the titles of its prerequisite steps, the student's valid answers and
+  right answers of it, its card or its lesson, and its state — `completed`, `current` (the first
+  step not completed) or `available`; never `blocked`. A subtopic step is completed with at least
+  5 valid answers and at least 70 % right; a lesson step when any later step has an answer. Only
+  subtopics with live items and lessons of topics with live items are steps. A teacher's or
+  admin's preview carries the route with every step available. Any other course carries no route.
+- **FR-095** [CHANGE]: Practice shall accept a subtopic beside the topic: the pool narrows to the
+  topic's items of that subtopic while it has any; the selection rating and the rated topic stay
+  the topic's (spec 001 FR-029a).
+- **FR-096** [CHANGE]: The map screen shall draw a course's route on the trail, with a banner per
+  unit and the topic nodes as the optional practice below; a subtopic step opens a sheet with its
+  objective, prerequisites, answers, «Practicar» and, when it has one, «Leer la ficha»; a lesson
+  step opens the lesson.
+
 **Unseen questions imported by the admin (IM)**
 
 - **FR-050** [CHANGE]: The system shall let the admin import a JSON file — a list of questions, or
@@ -1125,6 +1210,8 @@ lesson.
 - **Imported question**: an unseen question the admin imported (IM): reserved, in its grade's
   olympiad course, kept in the database only, with who imported it and when.
 - **Subtopic**: the fine label of an item, for study reports only (T).
+- **Route step** (RM): a subtopic or an entry lesson of the 10.° and 11.° map, in the map's
+  order and unit, with the student's answers of it and its state; read from the map, never stored.
 - **Difficulty change record**: one row per recalibration change — item, previous and new
   difficulty, source, time (L).
 
@@ -1174,8 +1261,9 @@ Decided by the owner on 2026-10-20 (second round); see § Clarifications.
   question committee, adjustment 8); O gives them a place, IM lets the admin load them, and both
   only serve them.
 - Approving a card's or lesson's text (FC, LE): they are shown as their authors commit them; the
-  owner reviews them in the pull request. Eleven-block lessons and a lesson route for 10.° and
-  11.° (LE uses the cards' path instead).
+  owner reviews them in the pull request. Eleven-block lessons for 10.° and 11.° (LE uses the
+  cards' path instead; RM's route walks the map's subtopics, not lessons). Locking a step of the
+  route by its prerequisites (RM): the walk is free until the owner decides otherwise.
 - Editing an imported question in place (IM): a correction is retired and imported again, so the
   question students saw keeps its text in their history.
 
@@ -1299,3 +1387,11 @@ closes their delivery.
 | FR-092 | LE | `tests/integration/test_spec008_fc_fichas_api.py::test_spec008_le_a_lesson_opens_for_who_may_open_the_map`<br>`tests/unit/domain/test_spec008_le_lecciones.py::test_spec008_le_the_student_never_receives_an_internal_code`<br>`tests/unit/domain/test_spec008_le_lecciones.py::test_spec008_le_blocks_read_a_table` |
 | US20-AS1 | LE | `tests/integration/test_spec008_fc_fichas_api.py::test_spec008_le_the_map_lists_a_topics_lesson_first` |
 | US20-AS2 | LE | `tests/integration/test_spec008_fc_fichas_api.py::test_spec008_le_a_lesson_opens_for_who_may_open_the_map` |
+| FR-093 | RM | `tests/unit/domain/test_spec008_rm_ruta.py::test_spec008_rm_the_route_is_read_in_the_maps_order`<br>`tests/unit/domain/test_spec008_rm_ruta.py::test_spec008_rm_a_route_off_the_closed_lists_is_refused`<br>`tests/unit/domain/test_spec008_rm_ruta.py::test_spec008_rm_the_committed_map_holds_every_subtopic_once` |
+| FR-094 | RM | `tests/unit/domain/test_spec008_rm_ruta.py::test_spec008_rm_step_states_follow_the_answers`<br>`tests/unit/domain/test_spec008_rm_ruta.py::test_spec008_rm_the_student_never_receives_an_internal_code`<br>`tests/integration/test_spec008_rm_ruta_api.py::test_spec008_rm_the_map_carries_the_route` |
+| FR-095 | RM | `tests/integration/test_spec008_rm_ruta_api.py::test_spec008_rm_practice_narrows_to_a_subtopic` |
+| FR-096 | RM | `frontend/e2e/route-map.spec.ts › dibuja la ruta de 11.° por unidades y abre la hoja de un paso (spec 008 FR-096)` |
+| US21-AS1 | RM | `tests/integration/test_spec008_rm_ruta_api.py::test_spec008_rm_the_map_carries_the_route` |
+| US21-AS2 | RM | `tests/integration/test_spec008_rm_ruta_api.py::test_spec008_rm_answers_complete_a_step` |
+| US21-AS3 | RM | `tests/integration/test_spec008_rm_ruta_api.py::test_spec008_rm_practice_narrows_to_a_subtopic` |
+| US21-AS4 | RM | `tests/integration/test_spec008_rm_ruta_api.py::test_spec008_rm_the_map_carries_the_route` |

@@ -13,6 +13,7 @@ interface PracticeState {
   courseId: string | null;
   block: string | null; // bloque temático activo (concursos)
   topic: string | null; // tópico activo (refuerzo desde el mapa)
+  subtopic: string | null; // spec 008 FR-095: subtema de un paso de la ruta 10.°–11.°
   currentItem: Item | null;
   preview: AnswerPreview | null; // from /next-question (spec 001, FR-030)
   sessionCorrectIds: string[];
@@ -34,7 +35,7 @@ interface PracticeState {
   phase: "loading" | "question" | "feedback" | "empty" | "error";
 
   // Acciones
-  startSession: (courseId: string, block?: string, topic?: string) => void;
+  startSession: (courseId: string, block?: string, topic?: string, subtopic?: string) => void;
   setCurrentItem: (item: Item, preview?: AnswerPreview | null) => void;
   recordAnswer: (
     itemId: string,
@@ -53,6 +54,7 @@ export const usePracticeStore = create<PracticeState>()((set) => ({
   courseId: null,
   block: null,
   topic: null,
+  subtopic: null,
   currentItem: null,
   preview: null,
   sessionCorrectIds: [],
@@ -63,11 +65,12 @@ export const usePracticeStore = create<PracticeState>()((set) => ({
   isLoading: false,
   phase: "loading",
 
-  startSession: (courseId, block, topic) =>
+  startSession: (courseId, block, topic, subtopic) =>
     set({
       courseId,
       block: block ?? null,
       topic: topic ?? null,
+      subtopic: subtopic ?? null,
       currentItem: null,
   preview: null,
       sessionCorrectIds: [],
@@ -120,6 +123,7 @@ export const usePracticeStore = create<PracticeState>()((set) => ({
       courseId: null,
       block: null,
       topic: null,
+      subtopic: null,
       currentItem: null,
   preview: null,
       sessionCorrectIds: [],

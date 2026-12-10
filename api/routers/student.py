@@ -56,6 +56,7 @@ from api.exam_submission import (
 )
 from api.classification import admitted_to
 from api.fichas import ficha_for, fichas, lessons
+from api.ruta import every_step, route_of
 from api.katia_record import classify_closed
 from api.rate_limit import limiter
 from api.config import settings
@@ -73,6 +74,7 @@ from api.schemas.student import (
     DiagnosticSubmitRequest,
     EnrollByCodeRequest,
     MapNode,
+    RouteStep,
     EnrollRequest,
     ExamStartRequest,
     ExamOpenPhotoResponse,
@@ -103,6 +105,7 @@ from api.schemas.student import (
 from src.application.services.rating_read_service import RatingReadService
 from src.application.services.student_service import NoTeacherForCourse, StudentService
 from src.application.services.study_report_service import StudyReportService
+from src.domain.bank.ruta_10_11 import route_steps
 from src.domain.elo.model import diagnostic_baseline
 from src.domain.exams.attempts import attempts_left, may_start, rules_or_default
 from src.domain.exams.draw import draw_items, draw_open_questions
@@ -218,6 +221,7 @@ def next_question(
         student_id=user["user_id"],
         course_id=body.course_id,
         topic_filter=body.topic,  # práctica desde el mapa filtra por este tópico
+        subtopic_filter=body.subtopic,  # spec 008 FR-095: un paso de la ruta 10.°–11.°
         session_correct_ids=set(body.session_correct_ids),
         session_wrong_timestamps=body.session_wrong_timestamps,
         session_questions_count=body.session_questions_count,
@@ -2032,6 +2036,7 @@ def course_map(course_id: str, user: CurrentUser, repo: RepoDep):
             course_name=course_name,
             diagnostic_done=False,
             nodes=nodes,
+            route=_course_route(repo, None, course_id),
             preview=True,
         )
     items = repo.get_items_from_db(course_id=course_id)
@@ -2126,5 +2131,51 @@ def course_map(course_id: str, user: CurrentUser, repo: RepoDep):
         course_name=course_name,
         diagnostic_done=diagnostic_done,
         nodes=nodes,
+        route=_course_route(repo, user["user_id"], course_id, items),
     )
+
+
+def _course_route(repo, user_id, course_id: str, items: list[dict] | None = None) -> list:
+    """Spec 008 FR-094: the 10.° and 11.° route with the student's answers; `user_id` None is a
+    teacher's or admin's preview (every step available). Empty for a course without a route."""
+    steps = route_of(course_id)
+    if not steps:
+        return []
+    if items is None:
+        items = repo.get_items_from_db(course_id=course_id)
+    live: dict[tuple[str, str], int] = {}
+    for it in items:
+        key = (it.get("topic") or "", it.get("subtopic") or "")
+        live[key] = live.get(key, 0) + 1
+    answers = (
+        {
+            (r["topic"], r["subtopic"]): (int(r["attempts"]), int(r["correct"] or 0))
+            for r in repo.get_subtopic_attempts(user_id)
+            if r["course_id"] == course_id
+        }
+        if user_id is not None
+        else {}
+    )
+    mapped = steps[0].course_id
+    entry = {lid: lesson for lid, lesson in lessons().items() if lesson.course_id == mapped}
+    rows = route_steps(
+        steps,
+        live=live,
+        answers=answers,
+        lessons={lid: (lesson.topic, lesson.title) for lid, lesson in entry.items()},
+        every_step=every_step(),
+        preview=user_id is None,
+    )
+    out = []
+    for row in rows:
+        ficha = _ficha_ref(row["topic"], row["subtopic"]) if row["kind"] == "subtopic" else None
+        lesson = entry[row["step_id"]] if row["kind"] == "lesson" else None
+        out.append(
+            RouteStep(
+                **row,
+                ficha=ficha,
+                lesson=FichaRef(**lesson.ref()) if lesson else None,
+            )
+        )
+    return out
 
