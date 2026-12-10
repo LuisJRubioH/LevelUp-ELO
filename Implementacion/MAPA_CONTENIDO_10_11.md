@@ -149,12 +149,12 @@ ruta ya nombra.
 
 | Id | Subtema | Objetivo: el estudiante… | Prerreq. | Hay | Meta | Dif. | Falta |
 |---|---|---|---|---|---|---|---|
-| C11.F1 | dominio y rango | halla dominio y rango desde la expresión y desde la gráfica, como intervalos (DBA 7) | C11.R4 | 12 | 7 | 0 | 0 |
-| C11.F2 | clasificación y propiedades | reconoce familias de funciones, paridad, crecimiento e intersecciones (DBA 7) | C11.F1 | 7 | 7 | 0 | 0 |
-| C11.F3 | transformaciones de gráficas | relaciona y = a·f(b(x − h)) + k con la gráfica de f (DBA 7) | C11.F2, T10.F2 | 1 | 7 | 0 | **6** |
-| C11.F4 | composición e inversa | compone funciones, halla la inversa y su dominio | C11.F1 | 5 | 7 | 0 | 2 |
-| C11.F5 | exponencial y logarítmica | modela crecimiento y decaimiento y resuelve ecuaciones exponenciales y logarítmicas (DBA 7) | C11.F4 | 0 | 6 | 0 | **6** |
-| C11.F6 | coordenadas polares | pasa puntos y curvas sencillas entre coordenadas cartesianas y polares; noción de esféricas (DBA 6) | T10.F1, T10.G3 | 0 | 6 | 0 | **6** |
+| C11.F1 | dominio y rango | halla dominio y rango desde la expresión y desde la gráfica, como intervalos (DBA 7) | C11.R4 | 13 | 7 | 1 | 0 ³ |
+| C11.F2 | clasificación y propiedades | reconoce familias de funciones, paridad, crecimiento e intersecciones (DBA 7) | C11.F1 | 8 | 7 | 1 | 0 ³ |
+| C11.F3 | transformaciones de gráficas | relaciona y = a·f(b(x − h)) + k con la gráfica de f (DBA 7) | C11.F2, T10.F2 | 2 | 7 | 1 | **5** ³ |
+| C11.F4 | composición e inversa | compone funciones, halla la inversa y su dominio | C11.F1 | 6 | 7 | 1 | 1 ³ |
+| C11.F5 | exponencial y logarítmica | modela crecimiento y decaimiento y resuelve ecuaciones exponenciales y logarítmicas (DBA 7) | C11.F4 | 7 | 6 | 4 | 0 ² |
+| C11.F6 | coordenadas polares | pasa puntos y curvas sencillas entre coordenadas cartesianas y polares; noción de esféricas (DBA 6) | T10.F1, T10.G3 | 7 | 6 | 4 | 0 ³ |
 
 **N3 · Sucesiones, límites y continuidad** (periodo 3; DBA 4, Estándares)
 
@@ -171,11 +171,11 @@ Encaja con la escena del nivel (Newton en Woolsthorpe y las «últimas razones»
 
 | Id | Subtema | Objetivo: el estudiante… | Prerreq. | Hay | Meta | Dif. | Falta |
 |---|---|---|---|---|---|---|---|
-| C11.L1 | sucesiones y aproximación | describe el término general de una sucesión y decide hacia dónde tiende (Saber 11) | C11.F2, C11.L0 | 0 | 6 | 0 | **6** |
-| C11.L2 | error y precisión | distingue precisión y exactitud y acota el error de una aproximación o medición (DBA 4) | C11.L1 | 0 | 6 | 0 | **6** |
-| C11.L3 | cálculo de límites | calcula límites con tablas, gráficas y álgebra (factorizar, racionalizar) | C11.L1 | 10 | 6 | 0 | 0 |
-| C11.L4 | límites al infinito y asíntotas | calcula límites al infinito y halla asíntotas | C11.L3 | 6 | 6 | 0 | 0 |
-| C11.L5 | continuidad | decide si una función es continua en un punto y clasifica la discontinuidad | C11.L3 | 7 | 6 | 0 | 0 |
+| C11.L1 | sucesiones y aproximación | describe el término general de una sucesión y decide hacia dónde tiende (Saber 11) | C11.F2, C11.L0 | 6 | 6 | 3 | 0 ² |
+| C11.L2 | error y precisión | distingue precisión y exactitud y acota el error de una aproximación o medición (DBA 4) | C11.L1 | 7 | 6 | 4 | 0 ³ |
+| C11.L3 | cálculo de límites | calcula límites con tablas, gráficas y álgebra (factorizar, racionalizar) | C11.L1 | 11 | 6 | 1 | 0 ³ |
+| C11.L4 | límites al infinito y asíntotas | calcula límites al infinito y halla asíntotas | C11.L3 | 7 | 6 | 1 | 0 ³ |
+| C11.L5 | continuidad | decide si una función es continua en un punto y clasifica la discontinuidad | C11.L3 | 8 | 6 | 1 | 0 ³ |
 
 **N4 · La derivada** (periodo 4; DBA 3, 5, 7, 8)
 
@@ -199,6 +199,13 @@ Funciones). Pendiente en 11.°: Geometría (#211), Álgebra y funciones, Lógica
 
 ¹ Primer ciclo (razón de cambio) entregado el 2026-12-09: 29 preguntas nuevas y una ficha por
 subtema ([`fichas_10_11/`](fichas_10_11/README.md)); espera revisión del dueño en su PR.
+
+² Segundo ciclo (exponencial y logarítmica, sucesiones) entregado el 2026-12-10: 13 preguntas
+nuevas y una ficha por subtema; espera revisión del dueño en su PR.
+
+³ Tercer ciclo (coordenadas polares, error y precisión) entregado el 2026-12-10: 14 preguntas
+nuevas y una ficha por subtema, más una pregunta de dificultad ≥ 1100 en cada subtema heredado de
+N2 y N3 que no tenía ninguna (7); espera revisión del dueño en su PR.
 
 ---
 
@@ -224,7 +231,7 @@ T10.F2, T10.F5, T10.I3, T10.I4, T10.I5, C11.F3 (55 en total).
 
 - Etiquetar con demanda los 104 heredados de 10.° y los 101 de 11.° (tarea del constructor, reglas
   fijas; el planeador decide las dudas).
-- Ítems ≥ 1100 donde no hay ninguno: todo N1–N3 de 10.° salvo oblicuángulos, y C11.F, C11.L, C11.D4–D5.
+- Ítems ≥ 1100 donde no hay ninguno: todo N1–N3 de 10.° salvo oblicuángulos, y C11.D4–D5 (C11.F y C11.L ya tienen al menos uno por subtema desde el tercer ciclo ³).
 - Subtemas con exceso de rutina: T10.A1 (11, todas conversiones), T10.F1 (23, casi todas «calcula
   sen 210°»), T10.R2 (16). No se borran; no se les agrega más.
 

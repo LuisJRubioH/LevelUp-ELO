@@ -4721,6 +4721,312 @@
         "correct_option": "$(-\\infty, -3) \\cup (3, \\infty)$"
     },
     {
+        "id": "OLI11-PC11-b4ea0b6110",
+        "content": "Resuelve $2^{x+3}=\\tfrac{1}{8}$.",
+        "difficulty": 800,
+        "topic": "Funciones",
+        "subtopic": "exponencial y logarítmica",
+        "options": [
+            "$x=-6$",
+            "$x=0$",
+            "$x=-3$",
+            "$x=-\\tfrac{47}{16}$"
+        ],
+        "correct_option": "$x=-6$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-a0755d72b7",
+        "content": "La población de un pueblo, $t$ años después de 2020, se modela con $P(t)=1200\\cdot(1{,}05)^t$. ¿Qué dice el modelo?",
+        "difficulty": 850,
+        "topic": "Funciones",
+        "subtopic": "exponencial y logarítmica",
+        "options": [
+            "Cada año la población aumenta en $60$ personas.",
+            "Cada año la población crece un $105\\,\\%$.",
+            "En 2020 el pueblo tenía $1260$ habitantes.",
+            "Cada año la población es un $5\\,\\%$ mayor que la del año anterior."
+        ],
+        "correct_option": "Cada año la población es un $5\\,\\%$ mayor que la del año anterior.",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-fda9a77925",
+        "content": "A un paciente se le aplican $400$ mg de un medicamento y su cuerpo elimina el $20\\,\\%$ de lo que queda cada hora. ¿Qué función da los miligramos que quedan a las $t$ horas?",
+        "difficulty": 1000,
+        "topic": "Funciones",
+        "subtopic": "exponencial y logarítmica",
+        "options": [
+            "$A(t)=400\\cdot(0{,}8)^t$",
+            "$A(t)=400\\cdot(0{,}2)^t$",
+            "$A(t)=400-80t$",
+            "$A(t)=400\\cdot(1{,}2)^{-t}$"
+        ],
+        "correct_option": "$A(t)=400\\cdot(0{,}8)^t$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-f2c3e35441",
+        "content": "Camila resolvió $\\log_2 x+\\log_2(x-2)=3$ así: $\\log_2\\big(x(x-2)\\big)=3$, luego $x(x-2)=8$, y obtuvo $x=4$ o $x=-2$. ¿Qué se le responde?",
+        "difficulty": 1150,
+        "topic": "Funciones",
+        "subtopic": "exponencial y logarítmica",
+        "options": [
+            "Ninguna: de $\\log_2\\big(x(x-2)\\big)=3$ sale $x(x-2)=6$.",
+            "Solo $x=4$ es solución: con $x=-2$, $\\log_2(-2)$ no existe.",
+            "Las dos son soluciones: ambas cumplen $x(x-2)=8$.",
+            "Ninguna: $\\log_2 x+\\log_2(x-2)=\\log_2(2x-2)$, así que $2x-2=8$ y $x=5$."
+        ],
+        "correct_option": "Solo $x=4$ es solución: con $x=-2$, $\\log_2(-2)$ no existe.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-9e9603c22f",
+        "content": "Un isótopo radiactivo tiene una vida media de $8$ días. Si hoy hay $200$ g, ¿cuánto queda dentro de $20$ días?",
+        "difficulty": 1200,
+        "topic": "Funciones",
+        "subtopic": "exponencial y logarítmica",
+        "options": [
+            "$\\approx 35{,}4$ g",
+            "$\\approx 151{,}6$ g",
+            "$50$ g",
+            "$\\approx 0{,}0002$ g"
+        ],
+        "correct_option": "$\\approx 35{,}4$ g",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-0800392c6b",
+        "content": "Un ahorro crece un $10\\,\\%$ anual compuesto. Sofía dice: «en $7$ años se duplica». ¿Qué se le responde?",
+        "difficulty": 1300,
+        "topic": "Funciones",
+        "subtopic": "exponencial y logarítmica",
+        "options": [
+            "No: $t=\\dfrac{\\log 2}{\\log 1{,}1}=\\log\\dfrac{2}{1{,}1}\\approx 0{,}26$ años.",
+            "Sí, y de sobra: en $7$ años se multiplica por $1{,}1\\cdot 7=7{,}7$.",
+            "Casi: en $7$ años se multiplica por $1{,}1^7\\approx 1{,}95$; se duplica cuando $t=\\dfrac{\\log 2}{\\log 1{,}1}\\approx 7{,}3$ años.",
+            "No: $10\\,\\%$ durante $7$ años es $70\\,\\%$; para duplicarse hacen falta $10$ años."
+        ],
+        "correct_option": "Casi: en $7$ años se multiplica por $1{,}1^7\\approx 1{,}95$; se duplica cuando $t=\\dfrac{\\log 2}{\\log 1{,}1}\\approx 7{,}3$ años.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-bd2505ec43",
+        "content": "El pH de una solución es $\\text{pH}=-\\log[\\text{H}^+]$. La solución A tiene pH $3$ y la B, pH $5$. ¿Qué afirmación es correcta?",
+        "difficulty": 1100,
+        "topic": "Funciones",
+        "subtopic": "exponencial y logarítmica",
+        "options": [
+            "La concentración de $\\text{H}^+$ de A es $2$ veces la de B.",
+            "La concentración de $\\text{H}^+$ de B es $\\tfrac53$ veces la de A.",
+            "La concentración de $\\text{H}^+$ de A es $100$ veces la de B.",
+            "La concentración de $\\text{H}^+$ de B es $100$ veces la de A."
+        ],
+        "correct_option": "La concentración de $\\text{H}^+$ de A es $100$ veces la de B.",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-1e3a311ca7",
+        "content": "El punto $P$ tiene coordenadas polares $(r,\\theta)=\\left(4,\\ \\tfrac{\\pi}{3}\\right)$. ¿Cuáles son sus coordenadas cartesianas?",
+        "difficulty": 700,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "$\\left(2\\sqrt3,\\ 2\\right)$",
+            "$\\left(2,\\ 2\\sqrt3\\right)$",
+            "$\\left(\\tfrac12,\\ \\tfrac{\\sqrt3}{2}\\right)$",
+            "$\\left(2,\\ 4\\sqrt3\\right)$"
+        ],
+        "correct_option": "$\\left(2,\\ 2\\sqrt3\\right)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-eebd7623a7",
+        "content": "Escribe el punto cartesiano $(-3,\\ 3)$ en coordenadas polares con $r>0$ y $0\\le\\theta<2\\pi$.",
+        "difficulty": 800,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "$\\left(3\\sqrt2,\\ -\\tfrac{\\pi}{4}\\right)$",
+            "$\\left(6,\\ \\tfrac{3\\pi}{4}\\right)$",
+            "$\\left(3\\sqrt2,\\ \\tfrac{3\\pi}{4}\\right)$",
+            "$\\left(18,\\ \\tfrac{3\\pi}{4}\\right)$"
+        ],
+        "correct_option": "$\\left(3\\sqrt2,\\ \\tfrac{3\\pi}{4}\\right)$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-dfb1b8d75f",
+        "content": "¿Cuál de estas parejas polares **no** representa el mismo punto que $\\left(2,\\ \\tfrac{\\pi}{6}\\right)$?",
+        "difficulty": 1000,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "$\\left(2,\\ \\tfrac{13\\pi}{6}\\right)$",
+            "$\\left(-2,\\ \\tfrac{7\\pi}{6}\\right)$",
+            "$\\left(2,\\ -\\tfrac{11\\pi}{6}\\right)$",
+            "$\\left(-2,\\ \\tfrac{\\pi}{6}\\right)$"
+        ],
+        "correct_option": "$\\left(-2,\\ \\tfrac{\\pi}{6}\\right)$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-41944f3928",
+        "content": "Un radar en el origen detecta un avión a $50$ km, en la dirección que forma $210^\\circ$ con el eje $x$ positivo (medidos en sentido antihorario). Con el eje $x$ hacia el este y el eje $y$ hacia el norte, ¿dónde está el avión, en km?",
+        "difficulty": 1150,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "$\\left(-25\\sqrt3,\\ -25\\right)$",
+            "$\\left(-25,\\ -25\\sqrt3\\right)$",
+            "$\\left(25\\sqrt3,\\ 25\\right)$",
+            "$\\left(-25\\sqrt3,\\ 25\\right)$"
+        ],
+        "correct_option": "$\\left(-25\\sqrt3,\\ -25\\right)$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-0a99f665fc",
+        "content": "¿Qué curva describe la ecuación polar $r=4\\cos\\theta$?",
+        "difficulty": 1200,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "Una circunferencia de centro el origen y radio $4$, porque $r$ vale como mucho $4$.",
+            "Una circunferencia de centro $(2,0)$ y radio $2$, porque multiplicando por $r$ queda $x^2+y^2=4x$.",
+            "La recta $x=4$, porque $x=r\\cos\\theta$.",
+            "Una circunferencia de centro $(4,0)$ y radio $4$, porque $r$ es máximo en $\\theta=0$."
+        ],
+        "correct_option": "Una circunferencia de centro $(2,0)$ y radio $2$, porque multiplicando por $r$ queda $x^2+y^2=4x$.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-ce9eceebab",
+        "content": "¿Qué curva describe la ecuación polar $r=\\dfrac{6}{2\\cos\\theta+3\\sin\\theta}$?",
+        "difficulty": 1300,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "La recta $3x+2y=6$.",
+            "La elipse $2x^2+3y^2=6$.",
+            "La recta $2x+3y=6$.",
+            "Ninguna recta: en polares solo $\\theta=\\text{constante}$ da rectas."
+        ],
+        "correct_option": "La recta $2x+3y=6$.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-91d42df407",
+        "content": "Modela la Tierra como una esfera de radio $6400$ km con centro en el origen y eje $z$ hacia el polo norte. En coordenadas esféricas, el ángulo $\\varphi$ se mide desde el eje $z$ positivo. Una ciudad está a $60^\\circ$ de latitud norte. ¿A qué distancia del plano del ecuador está (su coordenada $z$)?",
+        "difficulty": 1150,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "$3200$ km",
+            "$6400$ km",
+            "$6400\\cdot\\tfrac{60}{90}\\approx4267$ km",
+            "$3200\\sqrt3\\approx5543$ km"
+        ],
+        "correct_option": "$3200\\sqrt3\\approx5543$ km",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-73a3c71b9e",
+        "content": "¿Cuál es el dominio de $f(x)=\\dfrac{\\sqrt{x+3}}{x^2-4}$?",
+        "difficulty": 1150,
+        "topic": "Funciones",
+        "subtopic": "dominio y rango",
+        "options": [
+            "$[-3,\\infty)$",
+            "$[-3,2)\\cup(2,\\infty)$",
+            "$[-3,-2)\\cup(-2,2)\\cup(2,\\infty)$",
+            "$(-3,-2)\\cup(-2,2)\\cup(2,\\infty)$"
+        ],
+        "correct_option": "$[-3,-2)\\cup(-2,2)\\cup(2,\\infty)$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-ff20ddce0c",
+        "content": "Sea $f(x)=x\\,|x|$. ¿Qué afirmación es correcta?",
+        "difficulty": 1150,
+        "topic": "Funciones",
+        "subtopic": "clasificación y propiedades",
+        "options": [
+            "Es impar y creciente en todo $\\mathbb{R}$.",
+            "Es par, porque $|x|$ es par.",
+            "Es impar, pero decrece para $x<0$, porque allí vale $-x^2$.",
+            "No es par ni impar, porque tiene valor absoluto."
+        ],
+        "correct_option": "Es impar y creciente en todo $\\mathbb{R}$.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-561034241f",
+        "content": "La gráfica de $f$ tiene un máximo en el punto $(1,\\ 4)$. ¿Qué le pasa a ese punto en la gráfica de $g(x)=-2\\,f(x-3)+1$?",
+        "difficulty": 1100,
+        "topic": "Funciones",
+        "subtopic": "transformaciones de gráficas",
+        "options": [
+            "Pasa a $(-2,\\ -7)$ y se vuelve un mínimo.",
+            "Pasa a $(4,\\ -10)$ y se vuelve un mínimo.",
+            "Pasa a $(4,\\ -7)$ y sigue siendo un máximo.",
+            "Pasa a $(4,\\ -7)$ y se vuelve un mínimo."
+        ],
+        "correct_option": "Pasa a $(4,\\ -7)$ y se vuelve un mínimo.",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-45d9ac66ff",
+        "content": "Sea $f(x)=\\dfrac{2x+1}{x-3}$, con $x\\ne3$. ¿Cuál es su inversa y para qué valores está definida?",
+        "difficulty": 1200,
+        "topic": "Funciones",
+        "subtopic": "composición e inversa",
+        "options": [
+            "$f^{-1}(x)=\\dfrac{x-3}{2x+1}$, para $x\\ne-\\tfrac12$",
+            "$f^{-1}(x)=\\dfrac{3x+1}{x-2}$, para $x\\ne2$",
+            "$f^{-1}(x)=\\dfrac{3x+1}{x-2}$, para $x\\ne3$",
+            "$f^{-1}(x)=\\dfrac{3x-1}{x+2}$, para $x\\ne-2$"
+        ],
+        "correct_option": "$f^{-1}(x)=\\dfrac{3x+1}{x-2}$, para $x\\ne2$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
         "id": "OLI11-PC11-df0cea448a",
         "content": "Una tabla contiene, en este orden, $\\sqrt{64}$, $0{,}\\overline{12}$ y $\\pi$. ¿Cómo se clasifican como racionales o irracionales?",
         "difficulty": 750,

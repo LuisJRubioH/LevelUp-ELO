@@ -594,6 +594,505 @@
      }
     ]
    }
+  },
+  "Funciones": {
+   "nivel": "N2",
+   "grado": "11",
+   "subtemas": {
+    "exponencial y logarítmica": [
+     {
+      "etiqueta": "exp_multiplica_base_por_exponente",
+      "error": "Lee la potencia a^x como el producto a·x.",
+      "ejemplo": "2^x = 32 → 2x = 32 → x = 16"
+     },
+     {
+      "etiqueta": "exp_exponente_negativo_mal_leido",
+      "error": "Toma a^(−n) como a^n o como −a^n.",
+      "ejemplo": "1/8 = 2^3, o 2^(−3) = −8"
+     },
+     {
+      "etiqueta": "porcentaje_compuesto_como_lineal",
+      "error": "Suma cada periodo el mismo porcentaje del valor inicial, como si el crecimiento fuera lineal.",
+      "ejemplo": "5 % anual de 1200 → +60 cada año"
+     },
+     {
+      "etiqueta": "factor_leido_como_tasa",
+      "error": "Lee el factor de crecimiento 1 + r como la tasa.",
+      "ejemplo": "1,05^t → crece 105 % al año"
+     },
+     {
+      "etiqueta": "valor_inicial_con_un_periodo",
+      "error": "Da el valor tras un periodo como valor inicial.",
+      "ejemplo": "P(t) = 1200·1,05^t → inicia en 1260"
+     },
+     {
+      "etiqueta": "decaimiento_usa_factor_de_perdida",
+      "error": "Usa como base la fracción que se pierde en vez de la que queda.",
+      "ejemplo": "pierde 20 % → 0,2^t"
+     },
+     {
+      "etiqueta": "decaimiento_divide_entre_uno_mas_tasa",
+      "error": "Modela una pérdida de r dividiendo entre 1 + r.",
+      "ejemplo": "pierde 20 % → (1,2)^(−t)"
+     },
+     {
+      "etiqueta": "vida_media_exponente_invertido",
+      "error": "Pone T/t en el exponente en vez de t/T.",
+      "ejemplo": "(1/2)^(8/20)"
+     },
+     {
+      "etiqueta": "vida_media_cuenta_solo_periodos_completos",
+      "error": "Cuenta solo las vidas medias completas y redondea el exponente.",
+      "ejemplo": "20 días con T = 8 → 2 mitades"
+     },
+     {
+      "etiqueta": "vida_media_usa_t_como_numero_de_periodos",
+      "error": "Usa el tiempo como número de vidas medias sin dividir entre T.",
+      "ejemplo": "(1/2)^20"
+     },
+     {
+      "etiqueta": "log_suma_de_logs_como_log_de_suma",
+      "error": "Escribe log a + log b como log(a + b).",
+      "ejemplo": "log₂ x + log₂(x − 2) = log₂(2x − 2)"
+     },
+     {
+      "etiqueta": "log_cociente_de_logs_como_log_del_cociente",
+      "error": "Escribe log a / log b como log(a/b).",
+      "ejemplo": "log 2 / log 1,1 = log(2/1,1)"
+     },
+     {
+      "etiqueta": "log_no_verifica_dominio",
+      "error": "No descarta las soluciones que dejan negativo o cero el argumento de un logaritmo.",
+      "ejemplo": "acepta x = −2 en log₂ x"
+     },
+     {
+      "etiqueta": "log_signo_menos_ignorado",
+      "error": "Olvida el signo de una fórmula como pH = −log[H⁺] y compara al revés.",
+      "ejemplo": "pH mayor → más ácido"
+     },
+     {
+      "etiqueta": "escala_log_leida_como_lineal",
+      "error": "Lee una diferencia en escala logarítmica como una diferencia o un cociente de los valores.",
+      "ejemplo": "pH 3 y 5 → 2 veces"
+     },
+     {
+      "etiqueta": "escala_log_compara_por_cociente",
+      "error": "Divide los logaritmos para comparar las cantidades.",
+      "ejemplo": "5/3 veces más"
+     }
+    ],
+    "coordenadas polares": [
+     {
+      "etiqueta": "polar_seno_coseno_intercambiados",
+      "error": "Usa x = r·sen θ e y = r·cos θ (cambia el seno por el coseno).",
+      "ejemplo": "(4, π/3) → (4·sen 60°, 4·cos 60°) = (2√3, 2)"
+     },
+     {
+      "etiqueta": "polar_olvida_multiplicar_por_r",
+      "error": "Da (cos θ, sen θ) sin multiplicar por r.",
+      "ejemplo": "(4, π/3) → (1/2, √3/2)"
+     },
+     {
+      "etiqueta": "polar_valor_notable_errado",
+      "error": "Usa un valor notable equivocado del seno o el coseno.",
+      "ejemplo": "sen 60° = √3"
+     },
+     {
+      "etiqueta": "polar_angulo_sin_cuadrante",
+      "error": "Toma θ = arctan(y/x) o el ángulo de referencia sin ubicar el cuadrante.",
+      "ejemplo": "(−3, 3) → θ = arctan(−1) = −π/4"
+     },
+     {
+      "etiqueta": "polar_r_suma_coordenadas",
+      "error": "Calcula r como |x| + |y| en lugar de √(x² + y²).",
+      "ejemplo": "(−3, 3) → r = 6"
+     },
+     {
+      "etiqueta": "polar_olvida_raiz",
+      "error": "Calcula r² = x² + y² y lo da como r.",
+      "ejemplo": "(−3, 3) → r = 18"
+     },
+     {
+      "etiqueta": "polar_unica_representacion",
+      "error": "Cree que un punto tiene una sola pareja (r, θ): ángulos que difieren en 2π le parecen puntos distintos.",
+      "ejemplo": "(2, 13π/6) ≠ (2, π/6)"
+     },
+     {
+      "etiqueta": "polar_r_negativo_mal_ubicado",
+      "error": "Con r < 0 no ubica el punto en la dirección θ + π.",
+      "ejemplo": "(−2, 7π/6) está en la dirección 7π/6"
+     },
+     {
+      "etiqueta": "polar_angulo_negativo_mal_leido",
+      "error": "Lee un ángulo negativo como si fuera un punto distinto de su equivalente positivo.",
+      "ejemplo": "−11π/6 no es π/6"
+     },
+     {
+      "etiqueta": "polar_signo_en_una_sola_coordenada",
+      "error": "Ajusta por cuadrante el signo de una sola coordenada.",
+      "ejemplo": "210° → (−25√3, 25)"
+     },
+     {
+      "etiqueta": "polar_r_como_radio_constante",
+      "error": "Lee r = f(θ) como una circunferencia centrada en el origen de radio el máximo de r.",
+      "ejemplo": "r = 4 cos θ → x² + y² = 16"
+     },
+     {
+      "etiqueta": "polar_sustitucion_incompleta",
+      "error": "Reemplaza r cos θ por x sin tener r cos θ en la ecuación.",
+      "ejemplo": "r = 4 cos θ → x = 4"
+     },
+     {
+      "etiqueta": "polar_diametro_como_radio",
+      "error": "Toma el diámetro de la circunferencia como su radio.",
+      "ejemplo": "r = 4 cos θ → centro (4, 0), radio 4"
+     },
+     {
+      "etiqueta": "polar_cambia_cos_por_x",
+      "error": "Sustituye cos θ por x y sen θ por y, sin el factor r.",
+      "ejemplo": "r(2 cos θ + 3 sen θ) = 6 → 2x² + 3y² = 6"
+     },
+     {
+      "etiqueta": "polar_rectas_solo_theta_constante",
+      "error": "Cree que solo θ = constante da rectas en polares.",
+      "ejemplo": "r = 6/(2 cos θ + 3 sen θ) no es recta"
+     },
+     {
+      "etiqueta": "polar_esfericas_confunde_angulos",
+      "error": "En esféricas toma la latitud (desde el ecuador) como el ángulo φ (desde el eje z).",
+      "ejemplo": "latitud 60° → z = ρ cos 60°"
+     },
+     {
+      "etiqueta": "polar_esfericas_rho_como_altura",
+      "error": "Toma ρ, la distancia al origen, como la altura z.",
+      "ejemplo": "ρ = 6400 → z = 6400"
+     },
+     {
+      "etiqueta": "polar_angulo_proporcional",
+      "error": "Cree que la coordenada crece en proporción al ángulo.",
+      "ejemplo": "z = 6400 · 60/90"
+     }
+    ],
+    "dominio y rango": [
+     {
+      "etiqueta": "dom_olvida_denominador",
+      "error": "Solo mira la raíz y no excluye los ceros del denominador.",
+      "ejemplo": "√(x+3)/(x²−4) → [−3, ∞)"
+     },
+     {
+      "etiqueta": "dom_olvida_raiz_negativa",
+      "error": "Al resolver x² = c toma solo la raíz positiva.",
+      "ejemplo": "x² − 4 ≠ 0 → x ≠ 2"
+     },
+     {
+      "etiqueta": "dom_excluye_cero_de_la_raiz",
+      "error": "Excluye el punto donde el radicando vale 0, aunque √0 existe.",
+      "ejemplo": "x + 3 > 0 en lugar de ≥ 0"
+     }
+    ],
+    "clasificación y propiedades": [
+     {
+      "etiqueta": "prop_paridad_de_un_factor",
+      "error": "Decide la paridad del producto por la de uno solo de sus factores.",
+      "ejemplo": "x·|x| es par porque |x| lo es"
+     },
+     {
+      "etiqueta": "prop_crecimiento_por_signo_de_la_formula",
+      "error": "Cree que un signo menos en la fórmula significa que decrece.",
+      "ejemplo": "−x² en x < 0 decrece"
+     },
+     {
+      "etiqueta": "prop_valor_absoluto_rompe_simetria",
+      "error": "Cree que una función con valor absoluto no puede ser par ni impar.",
+      "ejemplo": "x·|x| no es par ni impar"
+     }
+    ],
+    "transformaciones de gráficas": [
+     {
+      "etiqueta": "transf_horizontal_al_reves",
+      "error": "Lee f(x − h) como un corrimiento hacia la izquierda.",
+      "ejemplo": "f(x − 3): 3 a la izquierda"
+     },
+     {
+      "etiqueta": "transf_suma_antes_de_estirar",
+      "error": "Suma k antes de multiplicar por a.",
+      "ejemplo": "−2·(4 + 1) = −10"
+     },
+     {
+      "etiqueta": "transf_reflexion_conserva_extremo",
+      "error": "Cree que tras multiplicar por un a negativo un máximo sigue siendo máximo.",
+      "ejemplo": "−2f: el máximo sigue siendo máximo"
+     }
+    ],
+    "composición e inversa": [
+     {
+      "etiqueta": "inv_reciproco_como_inversa",
+      "error": "Confunde f⁻¹ con 1/f.",
+      "ejemplo": "f⁻¹ = (x − 3)/(2x + 1)"
+     },
+     {
+      "etiqueta": "inv_dominio_copiado_de_f",
+      "error": "Da a la inversa el dominio de f en lugar de su rango.",
+      "ejemplo": "f⁻¹ definida para x ≠ 3"
+     },
+     {
+      "etiqueta": "inv_despeje_con_signo_errado",
+      "error": "Al despejar pasa un término sin cambiarle el signo.",
+      "ejemplo": "xy − 2x = 3y + 1 → x = (3y − 1)/(y + 2)"
+     }
+    ]
+   }
+  },
+  "Límites y continuidad": {
+   "nivel": "N3",
+   "grado": "11",
+   "subtemas": {
+    "sucesiones y aproximación": [
+     {
+      "etiqueta": "sucesion_termino_general_desfasado",
+      "error": "Corre el índice: el término general da el término siguiente o el anterior.",
+      "ejemplo": "3, 7, 11 → 4n + 3; h₅ = 2·0,6⁴"
+     },
+     {
+      "etiqueta": "sucesion_suma_la_diferencia_a_n",
+      "error": "Escribe n + d en vez de a₁ + d(n − 1).",
+      "ejemplo": "diferencia 4 → n + 4"
+     },
+     {
+      "etiqueta": "sucesion_aritmetica_como_geometrica",
+      "error": "Trata una sucesión que suma una diferencia como si multiplicara por una razón.",
+      "ejemplo": "3, 7, 11 → 3·4^(n−1)"
+     },
+     {
+      "etiqueta": "sucesion_multiplica_razon_por_n",
+      "error": "Multiplica la razón por n en vez de elevarla a n.",
+      "ejemplo": "2·0,6·5"
+     },
+     {
+      "etiqueta": "sucesion_usa_la_razon_de_perdida",
+      "error": "Usa como razón la fracción que se pierde en cada paso.",
+      "ejemplo": "sube 60 % → 0,4ⁿ"
+     },
+     {
+      "etiqueta": "sucesion_tiende_al_ultimo_termino_calculado",
+      "error": "Da como límite el último término de la tabla.",
+      "ejemplo": "tiende a 1,997"
+     },
+     {
+      "etiqueta": "sucesion_crece_entonces_diverge",
+      "error": "Concluye que una sucesión creciente crece sin límite.",
+      "ejemplo": "1,7; 1,97; 1,997 → ∞"
+     },
+     {
+      "etiqueta": "sucesion_infinito_entre_infinito_es_uno",
+      "error": "Toma el cociente de dos expresiones que crecen como 1.",
+      "ejemplo": "(2n − 1)/(n + 1) → 1"
+     },
+     {
+      "etiqueta": "sucesion_alterna_entonces_no_converge",
+      "error": "Cree que una sucesión que alterna de signo no puede tener límite.",
+      "ejemplo": "(−1)ⁿ/n no tiende a nada"
+     },
+     {
+      "etiqueta": "sucesion_ignora_el_denominador",
+      "error": "Mira solo una parte del término general y descarta la otra.",
+      "ejemplo": "(−1)ⁿ/n oscila entre 1 y −1"
+     },
+     {
+      "etiqueta": "sucesion_muy_pequeno_es_cero",
+      "error": "Confunde «muy pequeño» con «cero»: cree que los términos llegan a valer el límite.",
+      "ejemplo": "para n grande 1/n = 0"
+     },
+     {
+      "etiqueta": "sucesion_confunde_acercarse_con_llegar",
+      "error": "Cree que estar cerca del límite exige llegar a él.",
+      "ejemplo": "nunca llega a 3 → nunca está a menos de 0,001"
+     },
+     {
+      "etiqueta": "sucesion_09_periodico_menor_que_1",
+      "error": "Cree que 0,999… es menor que 1 por una diferencia «0,000…1».",
+      "ejemplo": "1 − 0,999… = 0,000…1"
+     },
+     {
+      "etiqueta": "sucesion_cree_que_hay_un_real_siguiente",
+      "error": "Cree que hay un real inmediatamente anterior o posterior a otro (ignora la densidad).",
+      "ejemplo": "0,999… es el real anterior a 1"
+     },
+     {
+      "etiqueta": "sucesion_aproximacion_como_igualdad",
+      "error": "Justifica una igualdad exacta con un redondeo.",
+      "ejemplo": "0,999… = 1 porque se redondea"
+     },
+     {
+      "etiqueta": "aproximacion_olvida_la_potencia",
+      "error": "Al acotar el error, despeja sin la potencia de n.",
+      "ejemplo": "1/n² < 0,001 → n > 1000"
+     },
+     {
+      "etiqueta": "aproximacion_redondea_hacia_abajo",
+      "error": "Toma el entero anterior a la cota, que no la cumple.",
+      "ejemplo": "n² > 1000 → n = 31"
+     }
+    ],
+    "error y precisión": [
+     {
+      "etiqueta": "error_relativo_sin_dividir",
+      "error": "Da el error absoluto como si fuera el relativo.",
+      "ejemplo": "0,04 m → 0,04 %"
+     },
+     {
+      "etiqueta": "error_porcentaje_sin_por_cien",
+      "error": "Escribe el error relativo decimal con el signo %, sin multiplicar por 100.",
+      "ejemplo": "0,016 → 0,016 %"
+     },
+     {
+      "etiqueta": "error_coma_desplazada",
+      "error": "Corre la coma decimal un lugar al pasar a porcentaje.",
+      "ejemplo": "0,016 → 16 %"
+     },
+     {
+      "etiqueta": "error_precision_es_exactitud",
+      "error": "Cree que medidas muy parecidas entre sí son por eso exactas.",
+      "ejemplo": "9,52; 9,53; 9,52 → exacta"
+     },
+     {
+      "etiqueta": "error_exactitud_es_precision",
+      "error": "Llama precisión a la cercanía del promedio al valor real.",
+      "ejemplo": "promedio 9,81 → precisa"
+     },
+     {
+      "etiqueta": "error_exacto_exige_valor_igual",
+      "error": "Cree que una medida es exacta solo si coincide con el valor real.",
+      "ejemplo": "exacta solo si da 9,78"
+     },
+     {
+      "etiqueta": "error_cota_de_redondeo_doble",
+      "error": "Cree que redondear a la décima deja un error de una décima.",
+      "ejemplo": "12,4 → entre 12,3 y 12,5"
+     },
+     {
+      "etiqueta": "error_redondeo_como_truncar",
+      "error": "Trata el redondeo como cortar cifras.",
+      "ejemplo": "12,4 → entre 12,4 y 12,5"
+     },
+     {
+      "etiqueta": "error_redondeo_es_valor_exacto",
+      "error": "Toma un valor redondeado como exacto.",
+      "ejemplo": "12,4 → exactamente 12,4"
+     },
+     {
+      "etiqueta": "error_multiplica_errores_en_producto",
+      "error": "En un producto multiplica las cotas de error entre sí.",
+      "ejemplo": "0,1 · 0,1 = 0,01"
+     },
+     {
+      "etiqueta": "error_suma_errores_en_producto",
+      "error": "En un producto suma las cotas absolutas como en una suma.",
+      "ejemplo": "0,1 + 0,1 = 0,2"
+     },
+     {
+      "etiqueta": "error_cota_caso_favorable",
+      "error": "Para acotar toma el caso más favorable en lugar del peor.",
+      "ejemplo": "40 − 38,71 = 1,29"
+     },
+     {
+      "etiqueta": "error_resta_errores_en_resta",
+      "error": "En una resta resta también las cotas de error.",
+      "ejemplo": "(125 ± 2) − (118 ± 2) = 7 ± 0"
+     },
+     {
+      "etiqueta": "error_resultado_hereda_un_error",
+      "error": "Cree que el resultado conserva la cota de una de las medidas.",
+      "ejemplo": "7 ± 2"
+     },
+     {
+      "etiqueta": "error_relativo_se_conserva",
+      "error": "Cree que el error relativo no cambia al operar.",
+      "ejemplo": "4/7 < 2 %"
+     },
+     {
+      "etiqueta": "error_redondea_n_hacia_abajo",
+      "error": "Al despejar n de una desigualdad redondea hacia abajo y no alcanza la tolerancia.",
+      "ejemplo": "2^k > 100 → k = 6"
+     },
+     {
+      "etiqueta": "error_reduccion_lineal",
+      "error": "Cree que cada paso quita una cantidad fija en lugar de dividir.",
+      "ejemplo": "1 → 0,01 en 100 pasos"
+     },
+     {
+      "etiqueta": "error_pasos_como_decimales",
+      "error": "Iguala el número de pasos al número de cifras decimales pedidas.",
+      "ejemplo": "0,01 → 2 pasos"
+     },
+     {
+      "etiqueta": "error_mas_cifras_mas_exacto",
+      "error": "Cree que más cifras en la pantalla dan un resultado más exacto.",
+      "ejemplo": "31,4159265 cm"
+     },
+     {
+      "etiqueta": "error_precision_la_da_la_constante",
+      "error": "Cree que la precisión del resultado la fija la constante y no la medida.",
+      "ejemplo": "π tiene muchas cifras → 31,42"
+     },
+     {
+      "etiqueta": "error_redondeo_excesivo",
+      "error": "Redondea mucho más de lo que pide la cota de error.",
+      "ejemplo": "31,4 ± 0,16 → 30"
+     }
+    ],
+    "cálculo de límites": [
+     {
+      "etiqueta": "lim_cero_sobre_cero_no_existe",
+      "error": "Concluye que el límite no existe porque al sustituir da 0/0.",
+      "ejemplo": "(√x − 2)/(x − 4) en 4 → no existe"
+     },
+     {
+      "etiqueta": "lim_numerador_cero_es_cero",
+      "error": "Ve el numerador en 0 y concluye que el límite es 0.",
+      "ejemplo": "√4 − 2 = 0 → límite 0"
+     },
+     {
+      "etiqueta": "lim_simplifica_mal_la_raiz",
+      "error": "Al simplificar con raíces pierde un factor.",
+      "ejemplo": "1/(√x + 2) → 1/2"
+     }
+    ],
+    "límites al infinito y asíntotas": [
+     {
+      "etiqueta": "asint_no_simplifica_hueco",
+      "error": "Toma como asíntota vertical un cero del denominador que se cancela (un hueco).",
+      "ejemplo": "x(x+3)/((x−3)(x+3)) → AV x = −3"
+     },
+     {
+      "etiqueta": "asint_horizontal_grados_mal",
+      "error": "Con grados iguales da y = 0 como asíntota horizontal.",
+      "ejemplo": "(x² + 3x)/(x² − 9) → y = 0"
+     },
+     {
+      "etiqueta": "asint_oblicua_sin_diferencia_de_grado",
+      "error": "Busca una oblicua aunque los grados sean iguales.",
+      "ejemplo": "→ y = x + 3"
+     }
+    ],
+    "continuidad": [
+     {
+      "etiqueta": "cont_despeje_con_signo_errado",
+      "error": "Al igualar los trozos pasa un término sin cambiar el signo.",
+      "ejemplo": "2a + 1 = 4 − a → a = 3"
+     },
+     {
+      "etiqueta": "cont_trozos_de_distinto_tipo",
+      "error": "Cree que trozos de familias distintas no pueden empalmar.",
+      "ejemplo": "recta y parábola → nunca continua"
+     },
+     {
+      "etiqueta": "cont_trozos_continuos_basta",
+      "error": "Cree que si cada trozo es continuo la función lo es.",
+      "ejemplo": "cualquier a"
+     }
+    ]
+   }
   }
  },
  "genericos": [
