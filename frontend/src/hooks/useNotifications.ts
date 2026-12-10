@@ -34,6 +34,8 @@ export function useNotifications({ room, onEvent, enabled = true }: UseNotificat
   // Stable ref for onEvent — avoids recreating connect on every parent render
   const onEventRef = useRef(onEvent);
   useEffect(() => { onEventRef.current = onEvent; }, [onEvent]);
+  // The retry timer calls the latest `connect` through this ref: `connect` cannot name itself.
+  const connectRef = useRef<() => void>(() => {});
 
   const connect = useCallback(() => {
     if (!accessToken || !enabled) return;
@@ -76,13 +78,14 @@ export function useNotifications({ room, onEvent, enabled = true }: UseNotificat
       // Exponential backoff: 2s, 4s, 8s, 16s, 32s, 60s cap
       const delay = Math.min(BASE_DELAY_MS * Math.pow(2, retryCountRef.current), 60000);
       retryCountRef.current += 1;
-      retryTimerRef.current = setTimeout(() => connect(), delay);
+      retryTimerRef.current = setTimeout(() => connectRef.current(), delay);
     };
 
     ws.onerror = () => ws.close();
   }, [accessToken, room, enabled]); // onEvent removed — use ref instead
 
   useEffect(() => {
+    connectRef.current = connect;
     retryCountRef.current = 0;
     connect();
     return () => {

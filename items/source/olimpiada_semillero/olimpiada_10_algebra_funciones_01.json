@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Si $x+y=10$ y $x-y=4$, ¿cuánto vale $x^2-y^2$?",
+      "options": [
+        "$40$",
+        "$58$",
+        "$14$",
+        "$16$"
+      ],
+      "correct_option": "$40$",
+      "difficulty": 1000,
+      "distractores": {
+        "$58$": "Calcula la suma de los cuadrados en lugar de su diferencia",
+        "$14$": "Suma los dos datos del enunciado",
+        "$16$": "Eleva al cuadrado la diferencia dada"
+      },
+      "solucion": "No hace falta hallar $x$ ni $y$: $x^2-y^2=(x+y)(x-y)=10\\cdot4=40$. (Con $x=7$ e $y=3$ se comprueba: $49-9=40$.)",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Los números $a$, $b$ y $c$ cumplen $a+b=7$, $b+c=9$ y $a+c=10$. ¿Cuánto vale $a+b+c$?",
+      "options": [
+        "$26$",
+        "$13$",
+        "$10$",
+        "$6$"
+      ],
+      "correct_option": "$13$",
+      "difficulty": 1100,
+      "distractores": {
+        "$26$": "Suma las tres ecuaciones y no divide entre dos",
+        "$10$": "Toma la mayor de las tres sumas",
+        "$6$": "Da el valor de c en lugar de la suma"
+      },
+      "solucion": "Al sumar las tres ecuaciones, cada letra aparece dos veces: $2(a+b+c)=7+9+10=26$, así que $a+b+c=13$. (De ahí $c=13-7=6$, $a=4$, $b=3$.)",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "¿Cuántas soluciones reales tiene la ecuación $|x-2|+|x+3|=5$?",
+      "options": [
+        "$2$",
+        "$1$",
+        "Infinitas",
+        "$0$"
+      ],
+      "correct_option": "Infinitas",
+      "difficulty": 1550,
+      "distractores": {
+        "$2$": "Resuelve solo los casos de los dos extremos",
+        "$1$": "Se queda con la primera solución que encuentra",
+        "$0$": "Supone que una suma de valores absolutos no da cinco"
+      },
+      "solucion": "$|x-2|+|x+3|$ es la suma de las distancias de $x$ a $2$ y a $-3$, puntos que están a distancia $5$. Para todo $x$ entre $-3$ y $2$ esas distancias suman exactamente $5$; fuera del intervalo suman más. Todo el intervalo $[-3,2]$ es solución: son infinitas.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "¿Cuánto suman todas las soluciones reales de la ecuación $\\sqrt{x+7}=x-5$?",
+      "options": [
+        "$11$",
+        "$2$",
+        "$18$",
+        "$9$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1400,
+      "distractores": {
+        "$11$": "Suma las dos raíces de la ecuación elevada al cuadrado",
+        "$2$": "Conserva la raíz que no cumple la ecuación original",
+        "$18$": "Multiplica las raíces en lugar de sumarlas"
+      },
+      "solucion": "Elevando al cuadrado: $x+7=x^2-10x+25$, es decir $x^2-11x+18=0$, con raíces $2$ y $9$. Pero la raíz cuadrada no es negativa, así que $x-5\\ge0$: el $2$ no sirve ($\\sqrt{9}=3\\ne-3$) y queda solo $x=9$ ($\\sqrt{16}=4=9-5$). La suma es $9$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Un número de dos cifras es igual a $4$ veces la suma de sus cifras, y al invertir el orden de sus cifras aumenta en $27$. ¿Cuál es el número?",
+      "options": [
+        "$36$",
+        "$63$",
+        "$24$",
+        "$14$"
+      ],
+      "correct_option": "$36$",
+      "difficulty": 1200,
+      "distractores": {
+        "$63$": "Da el número con las cifras ya invertidas",
+        "$24$": "Cumple solo la primera condición",
+        "$14$": "Cumple solo la segunda condición"
+      },
+      "solucion": "Si las cifras son $a$ y $b$: $10a+b=4(a+b)$ da $b=2a$, y $(10b+a)-(10a+b)=9(b-a)=27$ da $b-a=3$. Entonces $a=3$, $b=6$ y el número es $36$; invertido, $63=36+27$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "¿Cuántos números enteros $x$ cumplen $|2x-5|<7$?",
+      "options": [
+        "$8$",
+        "$6$",
+        "$7$",
+        "$5$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1100,
+      "distractores": {
+        "$8$": "Incluye los dos extremos del intervalo",
+        "$7$": "Incluye uno de los extremos del intervalo",
+        "$5$": "Deja fuera el cero al contar"
+      },
+      "solucion": "$|2x-5|<7$ equivale a $-7<2x-5<7$, es decir $-2<2x<12$ y $-1<x<6$. Los enteros son $0,1,2,3,4,5$: son $6$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "¿Cuál es el menor valor que toma la expresión $x^2-6x+13$ cuando $x$ recorre los números reales?",
+      "options": [
+        "$13$",
+        "$3$",
+        "$4$",
+        "$22$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1150,
+      "distractores": {
+        "$13$": "Da el valor de la expresión en cero",
+        "$3$": "Da el valor de x donde está el mínimo",
+        "$22$": "Suma el cuadrado al completar en vez de restarlo"
+      },
+      "solucion": "Completando el cuadrado, $x^2-6x+13=(x-3)^2+4$. Como $(x-3)^2\\ge0$, la expresión vale al menos $4$, y vale exactamente $4$ en $x=3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Los números reales $x$ e $y$ cumplen $2<x<5$ y $-3<y<1$. ¿Cuál es el mayor valor entero que puede tomar $x-y$?",
+      "options": [
+        "$8$",
+        "$4$",
+        "$6$",
+        "$7$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1300,
+      "distractores": {
+        "$8$": "Toma el extremo que la desigualdad estricta excluye",
+        "$4$": "Resta entre sí los dos extremos superiores",
+        "$6$": "Suma los dos extremos superiores"
+      },
+      "solucion": "Para que $x-y$ sea grande, $x$ grande e $y$ pequeño: $x-y<5-(-3)=8$, sin alcanzar el $8$ porque las desigualdades son estrictas. El $7$ sí se alcanza, por ejemplo con $x=4{,}5$ e $y=-2{,}5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "¿Cuántos enteros positivos $n$ cumplen $n^2-10n+21<0$?",
+      "options": [
+        "$3$",
+        "$5$",
+        "$4$",
+        "$7$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1250,
+      "distractores": {
+        "$5$": "Incluye las dos raíces del polinomio",
+        "$4$": "Incluye una de las dos raíces",
+        "$7$": "Cuenta todos los enteros desde uno hasta la raíz mayor"
+      },
+      "solucion": "$n^2-10n+21=(n-3)(n-7)$, que es negativo solo cuando $n$ está estrictamente entre $3$ y $7$. Los enteros son $4,5,6$: son $3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Los números reales positivos $a$ y $b$ cumplen $a+b=10$. ¿Cuál es el mayor valor posible de $ab$?",
+      "options": [
+        "$24$",
+        "$25$",
+        "$100$",
+        "$50$"
+      ],
+      "correct_option": "$25$",
+      "difficulty": 1400,
+      "distractores": {
+        "$24$": "Prueba solo con dos enteros distintos",
+        "$100$": "Eleva la suma al cuadrado",
+        "$50$": "Toma la mitad del cuadrado de la suma"
+      },
+      "solucion": "Con $a=5+t$ y $b=5-t$, el producto es $ab=25-t^2\\le25$, y vale $25$ cuando $t=0$, es decir $a=b=5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Sea $f(x)=2x+3$. ¿Para qué valor de $x$ se cumple $f(f(x))=21$?",
+      "options": [
+        "$9$",
+        "$45$",
+        "$3$",
+        "$93$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1100,
+      "distractores": {
+        "$9$": "Resuelve f(x) igual a veintiuno una sola vez",
+        "$45$": "Evalúa la función en veintiuno",
+        "$93$": "Calcula f(f(21)) en lugar de despejar"
+      },
+      "solucion": "$f(f(x))=2(2x+3)+3=4x+9$. De $4x+9=21$ sale $x=3$. Comprobación: $f(3)=9$ y $f(9)=21$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "La parábola $y=x^2-4x+c$ tiene su vértice sobre el eje $x$. ¿Cuánto vale $c$?",
+      "options": [
+        "$-4$",
+        "$2$",
+        "$16$",
+        "$4$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1200,
+      "distractores": {
+        "$-4$": "Cambia el signo al despejar c",
+        "$2$": "Da la abscisa del vértice",
+        "$16$": "Eleva al cuadrado el coeficiente de x sin dividirlo"
+      },
+      "solucion": "El vértice está en $x=\\frac{4}{2}=2$, y allí $y=4-8+c=c-4$. Estar sobre el eje $x$ significa $c-4=0$: $c=4$. Entonces $y=(x-2)^2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Una función $f$ cumple $f(x+1)=x^2+3x$ para todo número real $x$. ¿Cuánto vale $f(5)$?",
+      "options": [
+        "$28$",
+        "$40$",
+        "$54$",
+        "$18$"
+      ],
+      "correct_option": "$28$",
+      "difficulty": 1400,
+      "distractores": {
+        "$40$": "Sustituye x por cinco directamente",
+        "$54$": "Suma uno al argumento en lugar de restarlo",
+        "$18$": "Resta dos al argumento en lugar de uno"
+      },
+      "solucion": "Para obtener $f(5)$ se necesita $x+1=5$, es decir $x=4$: $f(5)=4^2+3\\cdot4=28$. (En general $f(t)=(t-1)^2+3(t-1)=t^2+t-2$, y $f(5)=25+5-2=28$.)",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "¿En cuántos puntos se cortan las gráficas de $y=|x|$ y $y=x^2-2$?",
+      "options": [
+        "$4$",
+        "$2$",
+        "$1$",
+        "$0$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1450,
+      "distractores": {
+        "$4$": "Cuenta las dos raíces de cada caso del valor absoluto",
+        "$1$": "Analiza solo los valores positivos de x",
+        "$0$": "Supone que la parábola queda siempre por debajo"
+      },
+      "solucion": "Para $x\\ge0$: $x=x^2-2$, o $x^2-x-2=0$, con raíces $2$ y $-1$; solo $x=2$ cumple $x\\ge0$. Para $x<0$, por simetría, solo $x=-2$. Las gráficas se cortan en $(2,2)$ y $(-2,2)$: dos puntos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Una función $f$ cumple $f(x)+2f(1-x)=x^2$ para todo número real $x$. ¿Cuánto vale $f(0)$?",
+      "options": [
+        "$0$",
+        "$\\frac{1}{3}$",
+        "$\\frac{2}{3}$",
+        "$-\\frac{1}{3}$"
+      ],
+      "correct_option": "$\\frac{2}{3}$",
+      "difficulty": 1700,
+      "distractores": {
+        "$0$": "Supone que f(0) es cero porque x al cuadrado lo es",
+        "$\\frac{1}{3}$": "Toma f(1) con el signo cambiado",
+        "$-\\frac{1}{3}$": "Da el valor de f(1) en lugar de f(0)"
+      },
+      "solucion": "Con $x=0$: $f(0)+2f(1)=0$. Con $x=1$: $f(1)+2f(0)=1$. De la primera, $f(0)=-2f(1)$; en la segunda, $f(1)-4f(1)=1$, así que $f(1)=-\\frac{1}{3}$ y $f(0)=\\frac{2}{3}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "En una progresión aritmética, el tercer término es $11$ y el séptimo es $27$. ¿Cuál es el término número $20$?",
+      "options": [
+        "$83$",
+        "$76$",
+        "$87$",
+        "$79$"
+      ],
+      "correct_option": "$79$",
+      "difficulty": 1150,
+      "distractores": {
+        "$83$": "Usa veinte diferencias en lugar de diecinueve",
+        "$76$": "Multiplica la diferencia y olvida el primer término",
+        "$87$": "Suma diecinueve diferencias al tercer término"
+      },
+      "solucion": "Del tercero al séptimo hay $4$ pasos: $4d=27-11=16$, así que $d=4$ y el primer término es $11-2\\cdot4=3$. El término $20$ es $3+19\\cdot4=79$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "¿Cuánto vale la suma $1-2+3-4+5-6+\\cdots+99-100$?",
+      "options": [
+        "$-50$",
+        "$50$",
+        "$5050$",
+        "$-100$"
+      ],
+      "correct_option": "$-50$",
+      "difficulty": 1100,
+      "distractores": {
+        "$50$": "Obtiene el valor correcto con el signo cambiado",
+        "$5050$": "Suma todos los números sin tener en cuenta los signos",
+        "$-100$": "Cuenta cien parejas en lugar de cincuenta"
+      },
+      "solucion": "Agrupando de dos en dos: $(1-2)+(3-4)+\\cdots+(99-100)$ son $50$ paréntesis que valen $-1$ cada uno. La suma es $-50$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Con palillos iguales se forman cuadrados en fila: la figura $1$ es un cuadrado ($4$ palillos), la figura $2$ son dos cuadrados pegados ($7$ palillos), la figura $3$ son tres ($10$ palillos), y así sucesivamente. ¿Cuántos palillos tiene la figura $50$?",
+      "options": [
+        "$200$",
+        "$151$",
+        "$150$",
+        "$154$"
+      ],
+      "correct_option": "$151$",
+      "difficulty": 1050,
+      "distractores": {
+        "$200$": "Cuenta cuatro palillos por cada cuadrado",
+        "$150$": "Olvida el primer palillo de la fila",
+        "$154$": "Aplica la regla a la figura siguiente"
+      },
+      "solucion": "El primer cuadrado necesita $4$ palillos y cada cuadrado nuevo comparte un lado con el anterior, así que agrega $3$. La figura $n$ tiene $3n+1$ palillos: la $50$ tiene $151$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Una sucesión cumple $a_1=2$ y $a_{n+1}=\\frac{1}{1-a_n}$ para todo $n\\ge1$. ¿Cuánto vale $a_{2026}$?",
+      "options": [
+        "$-1$",
+        "$\\frac{1}{2}$",
+        "$2$",
+        "$-2$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1500,
+      "distractores": {
+        "$-1$": "Se equivoca de lugar dentro del ciclo de tres",
+        "$\\frac{1}{2}$": "Toma el último término del ciclo",
+        "$-2$": "Cree que el término cambia de signo en cada paso"
+      },
+      "solucion": "Los primeros términos son $a_1=2$, $a_2=\\frac{1}{1-2}=-1$, $a_3=\\frac{1}{1+1}=\\frac{1}{2}$ y $a_4=\\frac{1}{1-1/2}=2$: la sucesión se repite cada $3$ términos. Como $2026=3\\cdot675+1$, $a_{2026}=a_1=2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "¿Cuántos términos de la progresión $5,12,19,26,\\ldots$ son menores que $1000$?",
+      "options": [
+        "$142$",
+        "$144$",
+        "$200$",
+        "$143$"
+      ],
+      "correct_option": "$143$",
+      "difficulty": 1250,
+      "distractores": {
+        "$142$": "Divide mil entre la diferencia y trunca",
+        "$144$": "Redondea hacia arriba la cantidad de términos",
+        "$200$": "Divide mil entre el primer término"
+      },
+      "solucion": "El término $n$ es $5+7(n-1)=7n-2$. Hay que pedir $7n-2<1000$, es decir $n<\\frac{1002}{7}\\approx143{,}1$. El término $143$ es $999$ y el $144$ ya es $1006$: son $143$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "Si $x+\\frac{1}{x}=5$, ¿cuánto vale $x^2+\\frac{1}{x^2}$?",
+      "options": [
+        "$23$",
+        "$25$",
+        "$27$",
+        "$10$"
+      ],
+      "correct_option": "$23$",
+      "difficulty": 1300,
+      "distractores": {
+        "$25$": "Eleva al cuadrado sin el término doble",
+        "$27$": "Suma el término doble en lugar de restarlo",
+        "$10$": "Multiplica el dato por dos"
+      },
+      "solucion": "Elevando al cuadrado: $\\left(x+\\frac{1}{x}\\right)^2=x^2+2+\\frac{1}{x^2}=25$. El término del medio vale $2$ porque $x\\cdot\\frac{1}{x}=1$; por tanto $x^2+\\frac{1}{x^2}=23$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "¿Cuánto vale $1001^2-999^2$?",
+      "options": [
+        "$4$",
+        "$4000$",
+        "$2000$",
+        "$2$"
+      ],
+      "correct_option": "$4000$",
+      "difficulty": 1050,
+      "distractores": {
+        "$4$": "Resta las bases y eleva al cuadrado",
+        "$2000$": "Multiplica la diferencia de las bases por mil",
+        "$2$": "Resta solo las bases"
+      },
+      "solucion": "Por diferencia de cuadrados, $1001^2-999^2=(1001-999)(1001+999)=2\\cdot2000=4000$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "Si $a+b=5$ y $ab=3$, ¿cuánto vale $a^3+b^3$?",
+      "options": [
+        "$125$",
+        "$116$",
+        "$80$",
+        "$170$"
+      ],
+      "correct_option": "$80$",
+      "difficulty": 1400,
+      "distractores": {
+        "$125$": "Eleva la suma al cubo",
+        "$116$": "Resta tres veces el producto sin multiplicar por la suma",
+        "$170$": "Suma el término de corrección en lugar de restarlo"
+      },
+      "solucion": "Como $(a+b)^3=a^3+b^3+3ab(a+b)$, se tiene $a^3+b^3=(a+b)^3-3ab(a+b)=125-3\\cdot3\\cdot5=80$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "¿Cuál es el mayor número primo que divide a $2^8-1$?",
+      "options": [
+        "$255$",
+        "$15$",
+        "$5$",
+        "$17$"
+      ],
+      "correct_option": "$17$",
+      "difficulty": 1350,
+      "distractores": {
+        "$255$": "Da el número completo sin factorizarlo",
+        "$15$": "Toma el factor dos a la cuarta menos uno como primo",
+        "$5$": "Factoriza solo dos a la cuarta menos uno"
+      },
+      "solucion": "Por diferencia de cuadrados, $2^8-1=(2^4-1)(2^4+1)=15\\cdot17=3\\cdot5\\cdot17$. El mayor primo es $17$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "Los números reales $x$ e $y$ cumplen $x^2+y^2=13$ y $xy=6$. ¿Cuántos valores distintos puede tomar $x+y$?",
+      "options": [
+        "$2$",
+        "$1$",
+        "$4$",
+        "$0$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1450,
+      "distractores": {
+        "$1$": "Olvida la raíz cuadrada negativa",
+        "$4$": "Cuenta las parejas de números en lugar de las sumas",
+        "$0$": "Cree que el sistema no tiene solución"
+      },
+      "solucion": "$(x+y)^2=x^2+y^2+2xy=13+12=25$, así que $x+y=5$ o $x+y=-5$. Los dos ocurren: $(2,3)$ y $(-2,-3)$ cumplen el sistema. Son $2$ valores; las cuatro parejas $(2,3),(3,2),(-2,-3),(-3,-2)$ dan solo esas dos sumas.",
+      "fuente": "propia"
+    }
+  ]
+}

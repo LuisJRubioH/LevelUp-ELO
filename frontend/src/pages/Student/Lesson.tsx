@@ -11,7 +11,8 @@ import {
 } from "../../api/student";
 import { Button } from "../../components/ui/Button";
 import { MathFormula } from "../../components/Math/MathContent";
-import { ElevenBlockLesson, isElevenBlock } from "./lessons/blocks/ElevenBlockLesson";
+import { ElevenBlockLesson } from "./lessons/blocks/ElevenBlockLesson";
+import { isElevenBlock } from "./lessons/blocks/isElevenBlock";
 import { ClosingDiagnosticLesson } from "./lessons/ClosingDiagnosticLesson";
 import { LevelTwoLesson } from "./lessons/LevelTwoLesson";
 import { LevelThreeLesson } from "./lessons/LevelThreeLesson";
