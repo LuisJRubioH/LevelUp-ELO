@@ -5,7 +5,7 @@
  * La dibujan la pantalla propia de la ficha (desde el mapa) y la práctica, en línea, tras
  * una respuesta fallada (FR-087). Solo texto: no guarda nada.
  *
- * El servidor manda bloques (párrafo, fórmula, lista) con las marcas en línea del autor:
+ * El servidor manda bloques (párrafo, fórmula, lista, tabla) con las marcas en línea del autor:
  * `**negrita**`, `*cursiva*` y `$…$`. La matemática va siempre por MathText / MathFormula (D5).
  */
 
@@ -35,10 +35,33 @@ export function InlineText({ text }: { text: string }) {
   );
 }
 
-function Blocks({ blocks }: { blocks: FichaBlock[] }) {
+export function Blocks({ blocks }: { blocks: FichaBlock[] }) {
   return (
     <>
       {blocks.map((b, i) => {
+        if (b.kind === "table")
+          return (
+            <div key={i} className="fv-table-wrap">
+              <table className="fv-table">
+                <thead>
+                  <tr>
+                    {(b.header ?? []).map((h, k) => (
+                      <th key={k} scope="col"><InlineText text={h} /></th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {(b.rows ?? []).map((row, r) => (
+                    <tr key={r}>
+                      {row.map((cell, k) => (
+                        <td key={k}><InlineText text={cell} /></td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          );
         if (b.kind === "math") return <div key={i} className="fv-math"><MathFormula math={b.text ?? ""} display /></div>;
         if (b.kind === "ul" || b.kind === "ol") {
           const List = b.kind;

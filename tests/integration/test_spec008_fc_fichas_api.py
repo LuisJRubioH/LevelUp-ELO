@@ -34,7 +34,12 @@ def test_spec008_fc_the_map_lists_a_topics_fichas(repo, client):
     assert res.status_code == 200, res.text
     fichas = {n["topic"]: n["fichas"] for n in res.json()["nodes"]}
     assert fichas[_TOPIC] == [
-        {"id": "C11.F5", "title": "Exponencial y logarítmica", "subtopic": _SUBTOPIC}
+        {
+            "id": "C11.F5",
+            "title": "Exponencial y logarítmica",
+            "subtopic": _SUBTOPIC,
+            "kind": "ficha",
+        }
     ]
     assert fichas["Otro tema"] == []
 
@@ -90,5 +95,60 @@ def test_spec008_fc_a_practice_item_names_its_ficha(repo, client):
         "id": "C11.F5",
         "title": "Exponencial y logarítmica",
         "subtopic": _SUBTOPIC,
+        "kind": "ficha",
     }
     assert seen.get(without, None) is None
+
+
+# ── Spec 008 delivery LE (FR-091, FR-092): the entry lessons without a rating ─────────────
+
+_LESSON_TOPIC = "Límites y continuidad"
+
+
+def test_spec008_le_the_map_lists_a_topics_lesson_first(repo, client):
+    """FR-091, US20-AS1: a topic the course has live items of names its entry lesson first; a
+    topic with none names none."""
+    course_id, items = make_course(repo, [_LESSON_TOPIC, _TOPIC], items_per_topic=2)
+    sql(repo, "UPDATE items SET subtopic = ? WHERE id = ?", (_SUBTOPIC, items[_TOPIC][0]))
+    student = make_student(repo)
+    enroll(repo, student, course_id)
+    res = client.get(f"/api/student/map/{course_id}", headers=headers_for(repo, student))
+    assert res.status_code == 200, res.text
+    fichas = {n["topic"]: n["fichas"] for n in res.json()["nodes"]}
+    assert fichas[_LESSON_TOPIC] == [
+        {
+            "id": "C11.L0",
+            "title": "Exploración de lo infinitesimal",
+            "subtopic": "",
+            "kind": "lesson",
+        }
+    ]
+    assert [f["kind"] for f in fichas[_TOPIC]] == ["ficha"]
+
+
+def test_spec008_le_a_lesson_opens_for_who_may_open_the_map(repo, client):
+    """FR-092, US20-AS2: an enrolled student reads its sections, with no catalogue tag; a student
+    not enrolled gets 403; a lesson whose topic the course has no live item of, 404."""
+    course_id, items = make_course(repo, [_LESSON_TOPIC], items_per_topic=2)
+    student = make_student(repo)
+    enroll(repo, student, course_id)
+    url = f"/api/student/lecciones/{course_id}/C11.L0"
+
+    res = client.get(url, headers=headers_for(repo, student))
+    assert res.status_code == 200, res.text
+    body = res.json()
+    assert body["course_id"] == course_id and body["topic"] == _LESSON_TOPIC
+    assert len(body["sections"]) >= 4 and body["intro"]
+    assert any(b["kind"] == "table" for s in body["sections"] for b in s["blocks"])
+    assert "sucesion_muy_pequeno_es_cero" not in res.text
+
+    outsider = make_student(repo)
+    assert client.get(url, headers=headers_for(repo, outsider)).status_code == 403
+    other = f"/api/student/lecciones/{course_id}/C11.R0"
+    assert client.get(other, headers=headers_for(repo, student)).status_code == 404
+    assert (
+        client.get(
+            f"/api/student/lecciones/{course_id}/C11.F5", headers=headers_for(repo, student)
+        ).status_code
+        == 404
+    )

@@ -53,3 +53,11 @@ html.light .lue-ficha {
 .lue-ficha .fv-ol { list-style: decimal; }
 .lue-ficha .fv-ol li::marker { color: var(--accent-2); font-weight: 700; }
 .lue-ficha .fv-math { overflow-x: auto; margin: 4px 0 12px; text-align: center; }
+
+/* Tablas (spec 008 LE): se desplazan solas en el celular, sin romper la ficha */
+.lue-ficha .fv-table-wrap { overflow-x: auto; margin: 4px 0 12px; }
+.lue-ficha .fv-table { border-collapse: collapse; width: 100%; font-size: .94em; font-variant-numeric: tabular-nums; }
+.lue-ficha .fv-table th,
+.lue-ficha .fv-table td { padding: 7px 10px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+.lue-ficha .fv-table th { color: var(--accent-2); font-weight: 600; border-bottom-color: color-mix(in srgb, var(--accent-2) 35%, transparent); }
+.lue-ficha .fv-intro { color: var(--dim); }

@@ -1344,6 +1344,14 @@ const es = {
     hide: "Ocultar la ficha",
   },
 
+  leccion: {
+    kicker: "Lección de entrada",
+    noRating: "No cuenta para tu ELO",
+    loading: "Cargando la lección…",
+    errorTitle: "No se pudo cargar la lección",
+    mapTag: "Lección de entrada",
+  },
+
   // ── Errores generales ─────────────────────────────────────────────────────────
   error: {
     generic: "Algo salió mal.",

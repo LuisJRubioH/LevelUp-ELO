@@ -279,15 +279,20 @@ export function CourseMap() {
                 {(n.fichas ?? []).map((f) => (
                   <button
                     key={f.id}
-                    className="lm-practice-card lm-ficha-card"
+                    className={`lm-practice-card lm-ficha-card${f.kind === "lesson" ? " lm-leccion-card" : ""}`}
                     onClick={() =>
-                      navigate(`/student/course/${courseId}/ficha/${encodeURIComponent(f.id)}`)
+                      navigate(
+                        `/student/course/${courseId}/${f.kind === "lesson" ? "leccion" : "ficha"}/${encodeURIComponent(f.id)}`,
+                      )
                     }
                   >
                     <span className="lm-ficha-ic" aria-hidden="true">
                       <Book />
                     </span>
-                    <span className="lm-practice-label">{f.title}</span>
+                    <span className="lm-practice-label">
+                      {f.kind === "lesson" && <small className="lm-leccion-tag">{t("leccion.mapTag")}</small>}
+                      {f.title}
+                    </span>
                   </button>
                 ))}
               </div>

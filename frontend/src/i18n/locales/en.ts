@@ -1342,6 +1342,14 @@ const en: TranslationKeys = {
   },
 
   // ── General errors ────────────────────────────────────────────────────────────
+  leccion: {
+    kicker: "Warm-up lesson",
+    noRating: "Does not count for your ELO",
+    loading: "Loading the lesson…",
+    errorTitle: "The lesson could not be loaded",
+    mapTag: "Warm-up lesson",
+  },
+
   error: {
     generic: "Something went wrong.",
     reload: "Reload page",
