@@ -1,0 +1,386 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Álgebra y cálculo",
+      "subtopic": "fracciones, razones, decimales y porcentajes",
+      "content": "Una tasa de ahorro pasa del $2\\,\\%$ al $3\\,\\%$. ¿Qué descripción distingue correctamente el cambio en puntos porcentuales y el cambio relativo respecto a la tasa inicial?",
+      "options": [
+        "Subió $1$ punto porcentual, equivalente a un aumento relativo del $50\\,\\%$.",
+        "Subió $1$ punto porcentual, equivalente a un aumento relativo del $1\\,\\%$.",
+        "Subió $3$ puntos porcentuales, equivalente a un aumento relativo del $150\\,\\%$.",
+        "Se multiplicó por $3$, porque la tasa final es $3\\,\\%$."
+      ],
+      "correct_option": "Subió $1$ punto porcentual, equivalente a un aumento relativo del $50\\,\\%$.",
+      "difficulty": 1150,
+      "competencia": "interpretacion",
+      "contexto": "personal",
+      "generico": true,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y cálculo",
+      "subtopic": "propiedades de las operaciones y notación científica",
+      "content": "Un informe registra una masa de $0{,}000072$ kg. ¿Cuál es su escritura en notación científica normalizada, con coeficiente entre 1 y 10?",
+      "options": [
+        "$7{,}2\\times10^{-6}$ kg",
+        "$7{,}2\\times10^{-5}$ kg",
+        "$7{,}2\\times10^5$ kg",
+        "$72\\times10^{-5}$ kg"
+      ],
+      "correct_option": "$7{,}2\\times10^{-5}$ kg",
+      "difficulty": 950,
+      "competencia": "interpretacion",
+      "contexto": "laboral",
+      "generico": true,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y cálculo",
+      "subtopic": "relaciones lineales y razones de cambio",
+      "content": "La gráfica muestra la masa de material que aún no ha procesado una máquina durante sus primeros 10 minutos. ¿Qué significa la pendiente del tramo dibujado?",
+      "options": [
+        "Cada minuto quedan $30$ kg menos de material.",
+        "La máquina procesa $10$ kg cada minuto.",
+        "Cada minuto quedan $2$ kg menos de material sin procesar.",
+        "La máquina comenzó con $2$ kg de material."
+      ],
+      "correct_option": "Cada minuto quedan $2$ kg menos de material sin procesar.",
+      "difficulty": 1100,
+      "competencia": "interpretacion",
+      "contexto": "laboral",
+      "generico": true,
+      "fuente": "propia",
+      "image": "algebra_calculo_02_03.png"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y cálculo",
+      "subtopic": "funciones y sus gráficas",
+      "content": "La gráfica muestra la tarifa de envío según la masa del paquete. Los círculos llenos incluyen el extremo y los vacíos lo excluyen. ¿Cuánto cuesta enviar un paquete de exactamente 2 kg?",
+      "options": [
+        "$16000$ pesos",
+        "$25000$ pesos",
+        "$0$ pesos",
+        "$10000$ pesos"
+      ],
+      "correct_option": "$10000$ pesos",
+      "difficulty": 1050,
+      "competencia": "interpretacion",
+      "contexto": "personal",
+      "generico": false,
+      "fuente": "propia",
+      "image": "algebra_calculo_02_04.png"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y cálculo",
+      "subtopic": "sucesiones y límites",
+      "content": "El residuo de un proceso de limpieza se modela después del ciclo n por $r_n=80(3/4)^n$ gramos, para enteros $n\\ge0$. Según este modelo, ¿qué ocurre al aumentar n sin límite?",
+      "options": [
+        "El residuo se acerca a 0, aunque sigue siendo positivo en cada ciclo finito.",
+        "El residuo se acerca a 80 gramos.",
+        "El residuo se vuelve negativo después de suficientes ciclos.",
+        "El residuo permanece en 20 gramos desde el primer ciclo."
+      ],
+      "correct_option": "El residuo se acerca a 0, aunque sigue siendo positivo en cada ciclo finito.",
+      "difficulty": 1300,
+      "competencia": "interpretacion",
+      "contexto": "laboral",
+      "generico": false,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y cálculo",
+      "subtopic": "expresiones algebraicas",
+      "content": "¿Cuál expresión es equivalente a $(x+4)(x-4)$ para todo real x?",
+      "options": [
+        "$x^2-4$",
+        "$x^2-16$",
+        "$x^2+16$",
+        "$x^2-8x+16$"
+      ],
+      "correct_option": "$x^2-16$",
+      "difficulty": 1000,
+      "competencia": "interpretacion",
+      "contexto": "matematico",
+      "generico": false,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y cálculo",
+      "subtopic": "propiedades de las operaciones y notación científica",
+      "content": "Un sistema distribuye uniformemente $3{,}6\\times10^6$ lecturas entre $1{,}2\\times10^3$ archivos. ¿Cuántas lecturas quedan en cada archivo?",
+      "options": [
+        "$3\\times10^2$",
+        "$4{,}32\\times10^9$",
+        "$3\\times10^3$",
+        "$3\\times10^9$"
+      ],
+      "correct_option": "$3\\times10^3$",
+      "difficulty": 1100,
+      "competencia": "interpretacion",
+      "contexto": "laboral",
+      "generico": true,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y cálculo",
+      "subtopic": "fracciones, razones, decimales y porcentajes",
+      "content": "Un producto cuesta 80000 pesos antes de impuestos. Una oferta descuenta el $10\\,\\%$ de ese precio y luego agrega un impuesto del $19\\,\\%$ sobre el precio ya descontado. Finalmente se cobran 8000 pesos de envío, sin descuento ni impuesto sobre el envío. ¿Cuál es el total?",
+      "options": [
+        "$103200$ pesos",
+        "$95200$ pesos",
+        "$94248$ pesos",
+        "$93680$ pesos"
+      ],
+      "correct_option": "$93680$ pesos",
+      "difficulty": 1300,
+      "competencia": "formulacion",
+      "contexto": "personal",
+      "generico": true,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y cálculo",
+      "subtopic": "propiedades de las operaciones y notación científica",
+      "content": "Un equipo transmite $3\\times10^5$ bytes por segundo durante $2{,}5$ minutos, sin interrupción. Si $1$ MB equivale a $10^6$ bytes, ¿cuántos MB transmite?",
+      "options": [
+        "$45$ MB",
+        "$\\frac{3}{4}$ MB",
+        "$\\frac{9}{2}$ MB",
+        "$360$ MB"
+      ],
+      "correct_option": "$45$ MB",
+      "difficulty": 1150,
+      "competencia": "formulacion",
+      "contexto": "laboral",
+      "generico": true,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y cálculo",
+      "subtopic": "relaciones lineales y razones de cambio",
+      "content": "Un transporte cobra 4000 pesos e incluye los primeros 3 km. Después cobra 1200 pesos por cada kilómetro adicional. Si el recorrido se elige en kilómetros enteros y hay un presupuesto de 18000 pesos, ¿cuál es la mayor distancia que se puede pagar?",
+      "options": [
+        "$18$ km",
+        "$14$ km",
+        "$15$ km",
+        "$11$ km"
+      ],
+      "correct_option": "$14$ km",
+      "difficulty": 1350,
+      "competencia": "formulacion",
+      "contexto": "personal",
+      "generico": true,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y cálculo",
+      "subtopic": "expresiones algebraicas",
+      "content": "Un patio rectangular mide 24 m por 18 m. Se deja un corredor interior de ancho uniforme x a lo largo de los cuatro lados y el jardín central debe tener área de 216 m$^2$. ¿Cuál debe ser el ancho del corredor?",
+      "options": [
+        "$6$ m",
+        "$9$ m",
+        "$3$ m",
+        "$18$ m"
+      ],
+      "correct_option": "$3$ m",
+      "difficulty": 1450,
+      "competencia": "formulacion",
+      "contexto": "comunitario",
+      "generico": false,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y cálculo",
+      "subtopic": "funciones y sus gráficas",
+      "content": "Un cultivo inicia con 300 células y el modelo de crecimiento es $N(t)=300\\cdot2^{t/2}$, con t en horas. ¿Cuál es la primera hora entera en que el modelo supera las 2000 células? Puede usarse $\\sqrt2\\approx1{,}41$.",
+      "options": [
+        "$3$ horas",
+        "$5$ horas",
+        "$7$ horas",
+        "$6$ horas"
+      ],
+      "correct_option": "$6$ horas",
+      "difficulty": 1400,
+      "competencia": "formulacion",
+      "contexto": "laboral",
+      "generico": false,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y cálculo",
+      "subtopic": "sucesiones y límites",
+      "content": "Una persona ahorra 10000 pesos la primera semana y cada semana siguiente ahorra un $20\\,\\%$ más que la semana anterior. ¿Cuánto ahorra en total durante las primeras cuatro semanas?",
+      "options": [
+        "$53680$ pesos",
+        "$17280$ pesos",
+        "$40000$ pesos",
+        "$52000$ pesos"
+      ],
+      "correct_option": "$53680$ pesos",
+      "difficulty": 1350,
+      "competencia": "formulacion",
+      "contexto": "personal",
+      "generico": false,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y cálculo",
+      "subtopic": "fracciones, razones, decimales y porcentajes",
+      "content": "Hay 8 litros de una solución que contiene $5\\,\\%$ de concentrado en volumen. Se agrega agua pura hasta que la concentración sea $2\\,\\%$, suponiendo que los volúmenes se suman y no hay pérdidas. ¿Cuántos litros de agua se agregan?",
+      "options": [
+        "$3$ litros",
+        "$12$ litros",
+        "$20$ litros",
+        "$8$ litros"
+      ],
+      "correct_option": "$12$ litros",
+      "difficulty": 1200,
+      "competencia": "formulacion",
+      "contexto": "laboral",
+      "generico": true,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y cálculo",
+      "subtopic": "relaciones lineales y razones de cambio",
+      "content": "Un taller fabrica mesas y sillas. Cada mesa usa 3 horas de corte y 2 de armado; cada silla usa 1 de corte y 2 de armado. Hay 18 horas de corte y 16 de armado disponibles. La utilidad es 40000 pesos por mesa y 25000 por silla. Si solo se fabrican cantidades enteras no negativas, ¿cuál es la utilidad máxima?",
+      "options": [
+        "$260000$ pesos",
+        "$200000$ pesos",
+        "$275000$ pesos",
+        "$320000$ pesos"
+      ],
+      "correct_option": "$275000$ pesos",
+      "difficulty": 1600,
+      "competencia": "formulacion",
+      "contexto": "laboral",
+      "generico": true,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y cálculo",
+      "subtopic": "funciones y sus gráficas",
+      "content": "La altura de una pelota se modela por $h(t)=-t^2+6t$ metros, para $0\\le t\\le6$ segundos. La gráfica incluye la altura de 8 m como referencia. ¿En qué intervalo la pelota está al menos a 8 m?",
+      "options": [
+        "$[0,2]\\cup[4,6]$ segundos",
+        "$[0,6]$ segundos",
+        "$\\{3\\}$ segundos",
+        "$[2,4]$ segundos"
+      ],
+      "correct_option": "$[2,4]$ segundos",
+      "difficulty": 1450,
+      "competencia": "formulacion",
+      "contexto": "matematico",
+      "generico": false,
+      "fuente": "propia",
+      "image": "algebra_calculo_02_16.png"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y cálculo",
+      "subtopic": "fracciones, razones, decimales y porcentajes",
+      "content": "Una chaqueta cuesta 100000 pesos y recibe un descuento del $30\\,\\%$ y después otro del $10\\,\\%$ sobre el precio ya rebajado. Un vendedor hace: paso 1, $100000-30000=70000$; paso 2, $70000-10000=60000$. ¿Qué revisión es correcta?",
+      "options": [
+        "$63000$ pesos; en el paso 2 se debe descontar el $10\\,\\%$ de 70000, es decir, 7000.",
+        "$60000$ pesos; los descuentos se suman porque ambos son porcentajes.",
+        "$70000$ pesos; un segundo descuento no puede aplicarse a un precio rebajado.",
+        "$80000$ pesos; hay que promediar 30 y 10 y aplicar un único descuento del $20\\,\\%$."
+      ],
+      "correct_option": "$63000$ pesos; en el paso 2 se debe descontar el $10\\,\\%$ de 70000, es decir, 7000.",
+      "difficulty": 1300,
+      "competencia": "argumentacion",
+      "contexto": "personal",
+      "generico": true,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y cálculo",
+      "subtopic": "relaciones lineales y razones de cambio",
+      "content": "La gráfica registra solo los primeros 10 minutos de una máquina: la masa sin procesar baja de 30 kg a 10 kg en línea recta. Un operario prolonga la recta y afirma: «Con certeza quedarán 6 kg en el minuto 12». ¿Cuál evaluación es correcta?",
+      "options": [
+        "La afirmación es segura porque cualquier tasa variable después del minuto 10 produce también 6 kg.",
+        "La cuenta da 6 kg solo si la misma tasa se mantiene después del minuto 10; la gráfica por sí sola no lo garantiza.",
+        "La gráfica obliga a que queden 6 kg, porque dos puntos determinan cualquier evolución futura.",
+        "Es imposible usar un modelo lineal fuera de los tiempos observados, aun declarando una hipótesis de continuidad del proceso."
+      ],
+      "correct_option": "La cuenta da 6 kg solo si la misma tasa se mantiene después del minuto 10; la gráfica por sí sola no lo garantiza.",
+      "difficulty": 1300,
+      "competencia": "argumentacion",
+      "contexto": "laboral",
+      "generico": true,
+      "fuente": "propia",
+      "image": "algebra_calculo_02_03.png"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y cálculo",
+      "subtopic": "expresiones algebraicas",
+      "content": "Para $x\\ne-3$, un estudiante simplifica $\\dfrac{x^2+3x}{x+3}$ cancelando la x del denominador y escribe $(x+3)/3$. ¿Cuál corrección es válida?",
+      "options": [
+        "$x+3$; basta retirar una x del numerador y del denominador.",
+        "$x^2+3x$; el denominador puede descartarse para x distinto de menos 3.",
+        "$x$; primero se factoriza el numerador como $x(x+3)$ y luego se cancela el factor común $x+3$.",
+        "$(x+3)/3$; se pueden cancelar términos aunque estén unidos por suma."
+      ],
+      "correct_option": "$x$; primero se factoriza el numerador como $x(x+3)$ y luego se cancela el factor común $x+3$.",
+      "difficulty": 1300,
+      "competencia": "argumentacion",
+      "contexto": "matematico",
+      "generico": false,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y cálculo",
+      "subtopic": "funciones y sus gráficas",
+      "content": "Para resolver $\\log_2(x-1)+\\log_2(5-x)=1$, una estudiante obtiene $(x-1)(5-x)=2$ y luego $x=3\\pm\\sqrt2$. Descarta $3-\\sqrt2$ porque «una resta produce una solución negativa». ¿Cuál revisión es correcta?",
+      "options": [
+        "Solo $3+\\sqrt2$ es válido, porque cualquier raíz escrita con signo menos es negativa.",
+        "Solo $3-\\sqrt2$ es válido, porque $3+\\sqrt2$ supera 5.",
+        "$1$ y $5$ son válidos, porque son los extremos del dominio.",
+        "$3-\\sqrt2$ y $3+\\sqrt2$ son válidos: ambos pertenecen a $(1,5)$ y sus dos argumentos logarítmicos son positivos."
+      ],
+      "correct_option": "$3-\\sqrt2$ y $3+\\sqrt2$ son válidos: ambos pertenecen a $(1,5)$ y sus dos argumentos logarítmicos son positivos.",
+      "difficulty": 1650,
+      "competencia": "argumentacion",
+      "contexto": "matematico",
+      "generico": false,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y cálculo",
+      "subtopic": "sucesiones y límites",
+      "content": "Solo se conocen los primeros cuatro términos de una sucesión: $1,2,4,8$. Un estudiante dice: «El quinto necesariamente es 16, porque ya hay suficientes datos para establecer una única regla». ¿Qué evaluación es correcta?",
+      "options": [
+        "El 16 es compatible con duplicar cada término, pero los cuatro datos no determinan una única regla para el quinto.",
+        "El 16 es obligatorio: cuatro términos siempre determinan cualquier sucesión.",
+        "El quinto necesariamente es 12 porque se debe sumar 4 al último dato.",
+        "Ningún quinto término real es posible, porque los incrementos iniciales son distintos."
+      ],
+      "correct_option": "El 16 es compatible con duplicar cada término, pero los cuatro datos no determinan una única regla para el quinto.",
+      "difficulty": 1450,
+      "competencia": "argumentacion",
+      "contexto": "matematico",
+      "generico": false,
+      "fuente": "propia"
+    }
+  ]
+}
