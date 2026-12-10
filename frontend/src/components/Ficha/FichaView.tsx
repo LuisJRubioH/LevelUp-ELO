@@ -1,0 +1,112 @@
+/**
+ * components/Ficha/FichaView.tsx — una ficha de contenido (spec 008 FC, FR-087)
+ * =============================================================================
+ * Explicación corta, ejemplo resuelto y error típico de un subtema del mapa de 10.° y 11.°.
+ * La dibujan la pantalla propia de la ficha (desde el mapa) y la práctica, en línea, tras
+ * una respuesta fallada (FR-088). Solo texto: no guarda nada.
+ *
+ * El servidor manda bloques (párrafo, fórmula, lista, tabla) con las marcas en línea del autor:
+ * `**negrita**`, `*cursiva*` y `$…$`. La matemática va siempre por MathText / MathFormula (D5).
+ */
+
+import { Fragment, type ReactNode } from "react";
+import { useTranslation } from "react-i18next";
+import type { Ficha, FichaBlock } from "../../api/student";
+import { MathFormula, MathText } from "../Math/MathContent";
+import "./FichaView.css";
+
+// `**…**` y `*…*` fuera de la matemática; un `$…$` nunca se parte.
+const MARKS = /(\$[^$]+\$|\*\*[^*]+\*\*|\*[^*\s][^*]*\*)/g;
+
+/** Texto con negrita, cursiva y matemática en línea. */
+export function InlineText({ text }: { text: string }) {
+  const parts = text.split(MARKS).filter(Boolean);
+  return (
+    <>
+      {parts.map((part, i): ReactNode => {
+        if (part.startsWith("$")) return <MathText key={i} text={part} />;
+        if (part.startsWith("**") && part.endsWith("**"))
+          return <strong key={i}><InlineText text={part.slice(2, -2)} /></strong>;
+        if (part.startsWith("*") && part.endsWith("*") && part.length > 2)
+          return <em key={i}><InlineText text={part.slice(1, -1)} /></em>;
+        return <Fragment key={i}>{part}</Fragment>;
+      })}
+    </>
+  );
+}
+
+export function Blocks({ blocks }: { blocks: FichaBlock[] }) {
+  return (
+    <>
+      {blocks.map((b, i) => {
+        if (b.kind === "table")
+          return (
+            <div key={i} className="fv-table-wrap">
+              <table className="fv-table">
+                <thead>
+                  <tr>
+                    {(b.header ?? []).map((h, k) => (
+                      <th key={k} scope="col"><InlineText text={h} /></th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {(b.rows ?? []).map((row, r) => (
+                    <tr key={r}>
+                      {row.map((cell, k) => (
+                        <td key={k}><InlineText text={cell} /></td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          );
+        if (b.kind === "math") return <div key={i} className="fv-math"><MathFormula math={b.text ?? ""} display /></div>;
+        if (b.kind === "ul" || b.kind === "ol") {
+          const List = b.kind;
+          return (
+            <List key={i} className={`fv-list fv-${b.kind}`}>
+              {(b.items ?? []).map((item, k) => (
+                <li key={k}><InlineText text={item} /></li>
+              ))}
+            </List>
+          );
+        }
+        return <p key={i}><InlineText text={b.text ?? ""} /></p>;
+      })}
+    </>
+  );
+}
+
+export function FichaView({ ficha, compact = false }: { ficha: Ficha; compact?: boolean }) {
+  const { t } = useTranslation();
+  return (
+    <article className={`lue-ficha${compact ? " compact" : ""}`} aria-labelledby={`ficha-${ficha.id}`}>
+      <header className="fv-head">
+        <span className="fv-kicker">{t("ficha.kicker")} · {ficha.topic}</span>
+        <h2 id={`ficha-${ficha.id}`}>{ficha.title}</h2>
+        <p className="fv-purpose"><InlineText text={ficha.purpose} /></p>
+        <p className="fv-before">
+          <b>{t("ficha.before")}.</b> <InlineText text={ficha.prerequisites} />
+        </p>
+      </header>
+
+      <section className="fv-section fv-idea">
+        <h3><span className="fv-step">1</span>{t("ficha.idea")}</h3>
+        <Blocks blocks={ficha.idea} />
+      </section>
+
+      <section className="fv-section fv-example">
+        <h3><span className="fv-step">2</span>{t("ficha.example")}</h3>
+        <Blocks blocks={ficha.example} />
+      </section>
+
+      <section className="fv-section fv-error">
+        <h3><span className="fv-step">3</span>{t("ficha.error")}: {ficha.error.title}</h3>
+        <p className="fv-quote"><span className="fv-x" aria-hidden="true">✗</span> <InlineText text={ficha.error.quote} /></p>
+        <Blocks blocks={ficha.error.body} />
+      </section>
+    </article>
+  );
+}

@@ -32,14 +32,18 @@ interface RankBadgeProps {
 export function RankBadge({ displayRating, rankLabel, deltaElo }: RankBadgeProps) {
   const { t } = useTranslation();
   const [showDelta, setShowDelta] = useState(false);
+  // A new delta shows itself during render; the effect only hides it 3 s later.
+  const [shownDelta, setShownDelta] = useState<number | undefined>(undefined);
+  if (deltaElo !== shownDelta) {
+    setShownDelta(deltaElo);
+    setShowDelta(deltaElo !== undefined && deltaElo !== 0);
+  }
 
   useEffect(() => {
-    if (deltaElo !== undefined && deltaElo !== 0) {
-      setShowDelta(true);
-      const timer = setTimeout(() => setShowDelta(false), 3000);
-      return () => clearTimeout(timer);
-    }
-  }, [deltaElo]);
+    if (!showDelta) return;
+    const timer = setTimeout(() => setShowDelta(false), 3000);
+    return () => clearTimeout(timer);
+  }, [showDelta, deltaElo]);
 
   return (
     <div className="flex items-center gap-2">

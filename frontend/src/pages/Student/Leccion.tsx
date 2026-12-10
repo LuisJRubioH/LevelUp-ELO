@@ -1,0 +1,82 @@
+/**
+ * pages/Student/Leccion.tsx — una lección de entrada sin calificación (spec 008 FR-092)
+ * ====================================================================================
+ * Los apartados C11.R0 (repaso algebraico) y C11.L0 (lo infinitesimal) del mapa de 11.°:
+ * texto con secciones libres, en orden, abierto desde el mapa del curso como una ficha. No
+ * guarda nada ni mueve el ELO. Reusa los bloques y estilos de la ficha (FichaView).
+ */
+
+import { useNavigate, useParams } from "react-router-dom";
+import { useQuery } from "@tanstack/react-query";
+import { useTranslation } from "react-i18next";
+import { studentApi } from "../../api/student";
+import { Blocks, InlineText } from "../../components/Ficha/FichaView";
+import { Button } from "../../components/ui/Button";
+import { usePracticeStore } from "../../stores/practiceStore";
+import { useAuthStore } from "../../stores/authStore";
+import "./Ficha.css";
+
+export function Leccion() {
+  const { courseId = "", lessonId = "" } = useParams();
+  const navigate = useNavigate();
+  const { t } = useTranslation();
+  const startSession = usePracticeStore((s) => s.startSession);
+  const isStudent = useAuthStore((s) => s.user?.role) === "student";
+  const { data, isLoading, isError } = useQuery({
+    queryKey: ["leccion", courseId, lessonId],
+    queryFn: () => studentApi.leccion(courseId, lessonId),
+    enabled: !!courseId && !!lessonId,
+    staleTime: Infinity, // texto fijo: no cambia mientras la app está abierta
+  });
+  const toMap = () => navigate(`/student/course/${courseId}/map`);
+
+  return (
+    <div className="ficha-page">
+      <button className="fp-back" onClick={toMap}>
+        ← {t("ficha.backToMap")}
+      </button>
+      {isLoading && <p className="fp-state">{t("leccion.loading")}</p>}
+      {(isError || (!isLoading && !data)) && (
+        <div className="fp-state">
+          <h2>{t("leccion.errorTitle")}</h2>
+          <p>{t("ficha.errorBody")}</p>
+        </div>
+      )}
+      {data && (
+        <>
+          <article className="lue-ficha" aria-labelledby={`leccion-${data.id}`}>
+            <header className="fv-head">
+              <span className="fv-kicker">
+                {t("leccion.kicker")} · {data.topic} · {t("leccion.noRating")}
+              </span>
+              <h2 id={`leccion-${data.id}`}>{data.title}</h2>
+              <p className="fv-purpose"><InlineText text={data.purpose} /></p>
+              <p className="fv-before">
+                <b>{t("ficha.before")}.</b> <InlineText text={data.prerequisites} />
+              </p>
+              <div className="fv-intro"><Blocks blocks={data.intro} /></div>
+            </header>
+            {data.sections.map((section, i) => (
+              <section key={i} className="fv-section">
+                <h3><InlineText text={section.title} /></h3>
+                <Blocks blocks={section.blocks} />
+              </section>
+            ))}
+          </article>
+          {isStudent && (
+            <div className="fp-actions">
+              <Button
+                onClick={() => {
+                  startSession(courseId, undefined, data.topic);
+                  navigate("/student");
+                }}
+              >
+                {t("ficha.practiceTopic", { topic: data.topic })}
+              </Button>
+            </div>
+          )}
+        </>
+      )}
+    </div>
+  );
+}

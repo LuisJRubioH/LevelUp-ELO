@@ -195,8 +195,28 @@ def test_spec008_tg_the_olympiads_copy_the_new_questions():
         for i in json.loads(script.BANK.read_text(encoding="utf-8"))
         if i["id"].startswith("TG10-")
     ]
-    assert len(new) == 60
+    assert len(new) == 75  # encargo 03 (60) and the first cycle of the content map (RC, 15)
     for grade in ("10", "11"):
         path = ROOT / "items" / "bank" / "semillero" / f"olimpiada_{grade}.json"
         ids = {i["id"] for i in json.loads(path.read_text(encoding="utf-8"))}
         assert {f"OLI{grade}-{ident}" for ident in new} <= ids, grade
+
+
+def _rate_of_change_goals(bank: list[dict], goals: dict[str, int], prefix: str) -> None:
+    """FR-082: each subtopic of the content map's first cycle holds its goal of live items, at
+    least two of difficulty ≥ 1100, and at most half of its new questions are routine."""
+    for subtopic, goal in goals.items():
+        live = [i for i in bank if i.get("subtopic") == subtopic and not i.get("retired")]
+        assert len(live) >= goal, subtopic
+        assert sum(1 for i in live if i["difficulty"] >= 1100) >= 2, subtopic
+        new = [i for i in live if i["id"].startswith(prefix)]
+        assert new and all(len(i["tags"]) == 1 for i in new), subtopic
+        assert sum(1 for i in new if i["tags"] == ["Rutina"]) * 2 <= len(new), subtopic
+
+
+def test_spec008_rc_rate_of_change_reaches_the_maps_goals_in_10():
+    """FR-082, US16-AS1: «modelación de fenómenos periódicos» (T10.F3) and «razón de cambio»
+    (T10.F4) reach the content map's goals."""
+    bank = json.loads(script.BANK.read_text(encoding="utf-8"))
+    goals = {"modelación de fenómenos periódicos": 8, "razón de cambio": 7}
+    _rate_of_change_goals(bank, goals, "TG10-")

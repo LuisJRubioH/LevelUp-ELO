@@ -173,8 +173,9 @@ function StudentsView({
                   {s.group_name ?? "Sin grupo"}
                 </div>
                 <div className="stu-elo">
-                  <span className="e">{fmtRating(s.display_rating)}</span>
-                  <RankPill label={rk} />
+                  {/* Sin rating: el estado una sola vez, en letra de etiqueta (QA 2026-12-09 #12). */}
+                  <span className={s.display_rating == null ? "e pending" : "e"}>{fmtRating(s.display_rating)}</span>
+                  {s.display_rating != null && <RankPill label={rk} />}
                 </div>
                 <div className="acc-cell">
                   <div className="av">
@@ -248,8 +249,8 @@ function RankingView({ ranked, basis }: { ranked: Ranked[]; basis: ConsoleBasis 
                     {initials(s.name)}
                   </div>
                   <div className="pname">{s.name}</div>
-                  <div className="pelo">{fmtRating(s.display_rating)}</div>
-                  <RankPill label={rk} />
+                  <div className={s.display_rating == null ? "pelo pending" : "pelo"}>{fmtRating(s.display_rating)}</div>
+                  {s.display_rating != null && <RankPill label={rk} />}
                 </div>
               );
             })}
@@ -265,7 +266,7 @@ function RankingView({ ranked, basis }: { ranked: Ranked[]; basis: ConsoleBasis 
                     <span style={{ color: "var(--mute)", fontSize: 12 }}>· {s.group_name ?? "Sin grupo"}</span>
                   </div>
                 </div>
-                <div className="rl-elo">{fmtRating(s.display_rating)}</div>
+                <div className={s.display_rating == null ? "rl-elo pending" : "rl-elo"}>{fmtRating(s.display_rating)}</div>
               </div>
             ))}
           </div>
@@ -704,7 +705,7 @@ export function TeacherDashboard() {
     placeholderData: (previous) => previous, // keep the screen while another window loads
   });
 
-  const students = data?.students ?? [];
+  const students = useMemo(() => data?.students ?? [], [data]);
   const groups = data?.groups ?? [];
   const summary = data?.summary;
   // The whole set, or one group's figures; a student in two of the teacher's groups is in both.

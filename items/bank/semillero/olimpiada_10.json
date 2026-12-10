@@ -2800,6 +2800,261 @@
         ]
     },
     {
+        "id": "OLI10-TG10-db67b89033",
+        "content": "La válvula de una rueda de bicicleta de radio $35$ cm está tocando el suelo en $t=0$, y la rueda da una vuelta cada $0{,}5$ s. ¿Qué función da la altura $h$ de la válvula sobre el suelo, en cm, a los $t$ segundos?",
+        "difficulty": 1000,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "modelación de fenómenos periódicos",
+        "options": [
+            "$h(t)=35-35\\cos(0{,}5\\,t)$",
+            "$h(t)=35-35\\cos(4\\pi t)$",
+            "$h(t)=35+35\\cos(4\\pi t)$",
+            "$h(t)=-35\\cos(4\\pi t)$"
+        ],
+        "correct_option": "$h(t)=35-35\\cos(4\\pi t)$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-5038503a7e",
+        "content": "En un puerto, la profundidad del agua varía de forma periódica entre $3$ m en la bajamar y $11$ m en la pleamar. Si se modela con $D(t)=a\\cos(bt)+d$, ¿cuáles son la amplitud $a$ y la línea media $d$?",
+        "difficulty": 750,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "modelación de fenómenos periódicos",
+        "options": [
+            "$a=8$ m y $d=7$ m",
+            "$a=11$ m y $d=7$ m",
+            "$a=4$ m y $d=7$ m",
+            "$a=4$ m y $d=0$ m"
+        ],
+        "correct_option": "$a=4$ m y $d=7$ m",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-64cef9fbc1",
+        "content": "Una masa colgada de un resorte oscila y su posición, en cm, es $x(t)=5\\cos(4\\pi t)$, con $t$ en segundos. ¿Cuánto tarda en hacer una oscilación completa?",
+        "difficulty": 800,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "modelación de fenómenos periódicos",
+        "options": [
+            "$4\\pi$ s",
+            "$2$ s",
+            "$8\\pi^2$ s",
+            "$0{,}5$ s"
+        ],
+        "correct_option": "$0{,}5$ s",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-7bb91e79bf",
+        "content": "La temperatura de una ciudad, en °C, a las $h$ horas desde la medianoche, se modela con $T(h)=18+6\\,\\text{sen}\\!\\left(\\dfrac{\\pi(h-9)}{12}\\right)$. Según el modelo, ¿a qué hora se alcanza la temperatura máxima?",
+        "difficulty": 1050,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "modelación de fenómenos periódicos",
+        "options": [
+            "A las 15 h (3 p. m.)",
+            "A las 9 h (9 a. m.)",
+            "A las 21 h (9 p. m.)",
+            "A las 6 h (6 a. m.)"
+        ],
+        "correct_option": "A las 15 h (3 p. m.)",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-3e9c354136",
+        "content": "La punta de un aspa de molino de viento sube de $2$ m a $42$ m sobre el suelo y vuelve a bajar; da una vuelta cada $10$ s y en $t=0$ está en el punto más bajo. Luisa propone $h(t)=22-20\\cos\\!\\left(\\dfrac{t}{10}\\right)$. ¿Tiene razón?",
+        "difficulty": 1150,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "modelación de fenómenos periódicos",
+        "options": [
+            "Sí: la amplitud $20$ y la línea media $22$ son correctas, y el $10$ del periodo va dividiendo a $t$.",
+            "No: con $b=\\tfrac{1}{10}$ el periodo sería $20\\pi$ s; para que sea $10$ s hace falta $b=\\tfrac{\\pi}{5}$.",
+            "No: la amplitud debería ser $40$, la diferencia entre la altura mayor y la menor.",
+            "No: como empieza abajo, la función debería ser $22-20\\,\\text{sen}\\!\\left(\\dfrac{t}{10}\\right)$."
+        ],
+        "correct_option": "No: con $b=\\tfrac{1}{10}$ el periodo sería $20\\pi$ s; para que sea $10$ s hace falta $b=\\tfrac{\\pi}{5}$.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-6eaf6ff28a",
+        "content": "Una rueda hidráulica de radio $3$ m tiene su eje a $1$ m sobre el nivel del agua y da una vuelta cada $12$ s. Un punto $P$ del borde está en lo más alto en $t=0$, así que su altura sobre el agua es $h(t)=1+3\\cos\\!\\left(\\dfrac{\\pi t}{6}\\right)$. En cada vuelta, ¿cuánto tiempo pasa $P$ bajo el agua?",
+        "difficulty": 1350,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "modelación de fenómenos periódicos",
+        "options": [
+            "Unos $7{,}3$ s",
+            "Unos $2{,}4$ s",
+            "Unos $4{,}7$ s",
+            "$4$ s"
+        ],
+        "correct_option": "Unos $4{,}7$ s",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-565966b9c5",
+        "content": "Las horas de luz de una ciudad del hemisferio norte en el día $d$ del año se modelan con $L(d)=12+2{,}4\\,\\text{sen}\\!\\left(\\dfrac{2\\pi(d-80)}{365}\\right)$. Según el modelo, ¿cuál es el día más largo del año?",
+        "difficulty": 1100,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "modelación de fenómenos periódicos",
+        "options": [
+            "El día $80$",
+            "El día $354$",
+            "El día $11$",
+            "El día $171$"
+        ],
+        "correct_option": "El día $171$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-f07dc79941",
+        "content": "En una bahía, la marea alta llega a $5$ m a las $0$ h, la marea baja es de $1$ m y el ciclo se repite cada $12$ h. ¿Qué función da la altura del agua $y$, en metros, a las $t$ horas?",
+        "difficulty": 900,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "modelación de fenómenos periódicos",
+        "options": [
+            "$y=3+2\\cos\\!\\left(\\dfrac{\\pi t}{6}\\right)$",
+            "$y=3+2\\,\\text{sen}\\!\\left(\\dfrac{\\pi t}{6}\\right)$",
+            "$y=3+2\\cos(12t)$",
+            "$y=3+4\\cos\\!\\left(\\dfrac{\\pi t}{6}\\right)$"
+        ],
+        "correct_option": "$y=3+2\\cos\\!\\left(\\dfrac{\\pi t}{6}\\right)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-6546fab930",
+        "content": "La tabla da la altura de una cabina de una noria en sus primeros minutos.\n\n| $t$ (min) | $0$ | $1$ | $2$ | $3$ | $4$ |\n|---|---|---|---|---|---|\n| $h$ (m) | $2$ | $7{,}9$ | $22$ | $36{,}1$ | $42$ |\n\n¿Cuál es la tasa de cambio promedio de la altura entre $t=1$ y $t=3$ min?",
+        "difficulty": 750,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "razón de cambio",
+        "options": [
+            "$28{,}2$ m/min",
+            "$14{,}1$ m/min",
+            "$0{,}07$ min/m",
+            "$22$ m/min"
+        ],
+        "correct_option": "$14{,}1$ m/min",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-a3151df7b4",
+        "content": "La misma noria da una vuelta cada $8$ min; una cabina está a $2$ m del suelo en $t=0$ y vuelve a estar a $2$ m en $t=8$. Juan calcula la tasa de cambio promedio de la altura en $[0,8]$, obtiene $0$ m/min y concluye que la cabina no se movió. ¿Qué se le responde?",
+        "difficulty": 1000,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "razón de cambio",
+        "options": [
+            "Tiene razón: si la tasa promedio es $0$, la altura no cambió en ningún momento del intervalo.",
+            "Se equivocó en la cuenta: la tasa promedio es $\\dfrac{80}{8}=10$ m/min, porque la cabina recorrió $80$ m de altura.",
+            "La tasa promedio sí es $0$, pero solo dice que la altura final es igual a la inicial; en el camino la cabina subió $40$ m y bajó $40$ m.",
+            "Se equivocó en la cuenta: la tasa promedio es $\\dfrac{42}{8}$ m/min, porque la altura máxima es $42$ m."
+        ],
+        "correct_option": "La tasa promedio sí es $0$, pero solo dice que la altura final es igual a la inicial; en el camino la cabina subió $40$ m y bajó $40$ m.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-a888a814af",
+        "content": "Con el modelo de temperatura $T(h)=18+6\\,\\text{sen}\\!\\left(\\dfrac{\\pi(h-9)}{12}\\right)$ (en °C, $h$ en horas), se calcula $T(8{,}75)\\approx 17{,}61$ y $T(9{,}25)\\approx 18{,}39$. ¿Cuál es la mejor estimación de qué tan rápido sube la temperatura a las 9 h?",
+        "difficulty": 950,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "razón de cambio",
+        "options": [
+            "Unos $0{,}78$ °C por hora",
+            "Unos $18$ °C por hora",
+            "Unos $0{,}64$ h por °C",
+            "Unos $1{,}56$ °C por hora"
+        ],
+        "correct_option": "Unos $1{,}56$ °C por hora",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-170bcfa934",
+        "content": "La tabla da la temperatura de la misma ciudad a lo largo del día.\n\n| hora | $9$ | $12$ | $15$ | $18$ | $21$ |\n|---|---|---|---|---|---|\n| $T$ (°C) | $18$ | $22{,}24$ | $24$ | $22{,}24$ | $18$ |\n\n¿Cuál es la tasa de cambio promedio de la temperatura entre las 12 h y las 21 h?",
+        "difficulty": 850,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "razón de cambio",
+        "options": [
+            "Unos $-0{,}47$ °C/h",
+            "Unos $0{,}47$ °C/h",
+            "$-4{,}24$ °C/h",
+            "Unos $-2{,}12$ h/°C"
+        ],
+        "correct_option": "Unos $-0{,}47$ °C/h",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-4754f83239",
+        "content": "Una rueda gira siempre con la misma velocidad angular. Sara dice: «como gira a ritmo constante, la altura de un punto del borde cambia a ritmo constante; la tasa promedio de la altura es la misma en cualquier intervalo de $1$ s». ¿Qué se le responde?",
+        "difficulty": 1200,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "razón de cambio",
+        "options": [
+            "Tiene razón: si el ángulo crece a ritmo constante, la altura también.",
+            "No: la altura sigue una sinusoide; cambia más rápido cuando el punto pasa a la altura del eje y casi nada cerca de lo más alto y lo más bajo.",
+            "No: la altura cambia más rápido en lo más alto, porque ahí la altura es mayor.",
+            "No: la altura cambia más rápido en lo más alto y lo más bajo, y casi nada a la altura del eje."
+        ],
+        "correct_option": "No: la altura sigue una sinusoide; cambia más rápido cuando el punto pasa a la altura del eje y casi nada cerca de lo más alto y lo más bajo.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-6597c956bb",
+        "content": "Un punto del borde de una rueda de radio $0{,}5$ m que da $2$ vueltas por segundo tiene altura $h(t)=0{,}5\\,\\text{sen}(4\\pi t)$ respecto del eje ($t$ en s). Usa el intervalo $[0;\\,0{,}01]$ para estimar qué tan rápido cambia la altura en $t=0$.",
+        "difficulty": 1250,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "razón de cambio",
+        "options": [
+            "Unos $0{,}063$ m/s",
+            "Unos $0{,}16$ s/m",
+            "Unos $6{,}27$ m/s",
+            "Unos $0{,}11$ m/s"
+        ],
+        "correct_option": "Unos $6{,}27$ m/s",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-12940be4cb",
+        "content": "La posición de una masa en un resorte es $y(t)=-10\\cos(\\pi t)$ cm, con $t$ en segundos: en $t=0$ está abajo, en $t=1$ arriba. Sin hacer cuentas largas, ¿en qué instante del primer segundo cambia su posición más rápido?",
+        "difficulty": 1100,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "razón de cambio",
+        "options": [
+            "En $t=1$ s, cuando está en lo más alto",
+            "En $t=0$ s, cuando arranca desde abajo",
+            "En todos por igual: el resorte oscila a ritmo constante",
+            "En $t=0{,}5$ s, cuando pasa por $y=0$"
+        ],
+        "correct_option": "En $t=0{,}5$ s, cuando pasa por $y=0$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
         "id": "OLI10-alb1",
         "content": "Resuelve para $x$: $2x + 3 = 11$",
         "difficulty": 600,
@@ -4139,6 +4394,356 @@
         "correct_option": "$x = 8$"
     },
     {
+        "id": "OLI10-PR-e72821ca0c",
+        "content": "Si $x+y=10$ y $x-y=4$, ¿cuánto vale $x^2-y^2$?",
+        "difficulty": 1000,
+        "topic": "Álgebra y funciones",
+        "subtopic": "ecuaciones y sistemas",
+        "options": [
+            "$40$",
+            "$58$",
+            "$14$",
+            "$16$"
+        ],
+        "correct_option": "$40$"
+    },
+    {
+        "id": "OLI10-PR-42b6eb1a8a",
+        "content": "Los números $a$, $b$ y $c$ cumplen $a+b=7$, $b+c=9$ y $a+c=10$. ¿Cuánto vale $a+b+c$?",
+        "difficulty": 1100,
+        "topic": "Álgebra y funciones",
+        "subtopic": "ecuaciones y sistemas",
+        "options": [
+            "$26$",
+            "$13$",
+            "$10$",
+            "$6$"
+        ],
+        "correct_option": "$13$"
+    },
+    {
+        "id": "OLI10-PR-d45bc8555f",
+        "content": "¿Cuántas soluciones reales tiene la ecuación $|x-2|+|x+3|=5$?",
+        "difficulty": 1550,
+        "topic": "Álgebra y funciones",
+        "subtopic": "ecuaciones y sistemas",
+        "options": [
+            "$2$",
+            "$1$",
+            "Infinitas",
+            "$0$"
+        ],
+        "correct_option": "Infinitas"
+    },
+    {
+        "id": "OLI10-PR-4eb1c5f78a",
+        "content": "¿Cuánto suman todas las soluciones reales de la ecuación $\\sqrt{x+7}=x-5$?",
+        "difficulty": 1400,
+        "topic": "Álgebra y funciones",
+        "subtopic": "ecuaciones y sistemas",
+        "options": [
+            "$11$",
+            "$2$",
+            "$18$",
+            "$9$"
+        ],
+        "correct_option": "$9$"
+    },
+    {
+        "id": "OLI10-PR-c5003abc33",
+        "content": "Un número de dos cifras es igual a $4$ veces la suma de sus cifras, y al invertir el orden de sus cifras aumenta en $27$. ¿Cuál es el número?",
+        "difficulty": 1200,
+        "topic": "Álgebra y funciones",
+        "subtopic": "ecuaciones y sistemas",
+        "options": [
+            "$36$",
+            "$63$",
+            "$24$",
+            "$14$"
+        ],
+        "correct_option": "$36$"
+    },
+    {
+        "id": "OLI10-PR-ee4c6b2831",
+        "content": "¿Cuántos números enteros $x$ cumplen $|2x-5|<7$?",
+        "difficulty": 1100,
+        "topic": "Álgebra y funciones",
+        "subtopic": "desigualdades",
+        "options": [
+            "$8$",
+            "$6$",
+            "$7$",
+            "$5$"
+        ],
+        "correct_option": "$6$"
+    },
+    {
+        "id": "OLI10-PR-80dae632b7",
+        "content": "¿Cuál es el menor valor que toma la expresión $x^2-6x+13$ cuando $x$ recorre los números reales?",
+        "difficulty": 1150,
+        "topic": "Álgebra y funciones",
+        "subtopic": "desigualdades",
+        "options": [
+            "$13$",
+            "$3$",
+            "$4$",
+            "$22$"
+        ],
+        "correct_option": "$4$"
+    },
+    {
+        "id": "OLI10-PR-6f7c92f300",
+        "content": "Los números reales $x$ e $y$ cumplen $2<x<5$ y $-3<y<1$. ¿Cuál es el mayor valor entero que puede tomar $x-y$?",
+        "difficulty": 1300,
+        "topic": "Álgebra y funciones",
+        "subtopic": "desigualdades",
+        "options": [
+            "$8$",
+            "$4$",
+            "$6$",
+            "$7$"
+        ],
+        "correct_option": "$7$"
+    },
+    {
+        "id": "OLI10-PR-365845eb02",
+        "content": "¿Cuántos enteros positivos $n$ cumplen $n^2-10n+21<0$?",
+        "difficulty": 1250,
+        "topic": "Álgebra y funciones",
+        "subtopic": "desigualdades",
+        "options": [
+            "$3$",
+            "$5$",
+            "$4$",
+            "$7$"
+        ],
+        "correct_option": "$3$"
+    },
+    {
+        "id": "OLI10-PR-1e4551ef4a",
+        "content": "Los números reales positivos $a$ y $b$ cumplen $a+b=10$. ¿Cuál es el mayor valor posible de $ab$?",
+        "difficulty": 1400,
+        "topic": "Álgebra y funciones",
+        "subtopic": "desigualdades",
+        "options": [
+            "$24$",
+            "$25$",
+            "$100$",
+            "$50$"
+        ],
+        "correct_option": "$25$"
+    },
+    {
+        "id": "OLI10-PR-7afc2e5fd8",
+        "content": "Sea $f(x)=2x+3$. ¿Para qué valor de $x$ se cumple $f(f(x))=21$?",
+        "difficulty": 1100,
+        "topic": "Álgebra y funciones",
+        "subtopic": "funciones y gráficas",
+        "options": [
+            "$9$",
+            "$45$",
+            "$3$",
+            "$93$"
+        ],
+        "correct_option": "$3$"
+    },
+    {
+        "id": "OLI10-PR-042f56f42c",
+        "content": "La parábola $y=x^2-4x+c$ tiene su vértice sobre el eje $x$. ¿Cuánto vale $c$?",
+        "difficulty": 1200,
+        "topic": "Álgebra y funciones",
+        "subtopic": "funciones y gráficas",
+        "options": [
+            "$-4$",
+            "$2$",
+            "$16$",
+            "$4$"
+        ],
+        "correct_option": "$4$"
+    },
+    {
+        "id": "OLI10-PR-af63766bfc",
+        "content": "Una función $f$ cumple $f(x+1)=x^2+3x$ para todo número real $x$. ¿Cuánto vale $f(5)$?",
+        "difficulty": 1400,
+        "topic": "Álgebra y funciones",
+        "subtopic": "funciones y gráficas",
+        "options": [
+            "$28$",
+            "$40$",
+            "$54$",
+            "$18$"
+        ],
+        "correct_option": "$28$"
+    },
+    {
+        "id": "OLI10-PR-269d82ed6f",
+        "content": "¿En cuántos puntos se cortan las gráficas de $y=|x|$ y $y=x^2-2$?",
+        "difficulty": 1450,
+        "topic": "Álgebra y funciones",
+        "subtopic": "funciones y gráficas",
+        "options": [
+            "$4$",
+            "$2$",
+            "$1$",
+            "$0$"
+        ],
+        "correct_option": "$2$"
+    },
+    {
+        "id": "OLI10-PR-ceb74fe87b",
+        "content": "Una función $f$ cumple $f(x)+2f(1-x)=x^2$ para todo número real $x$. ¿Cuánto vale $f(0)$?",
+        "difficulty": 1700,
+        "topic": "Álgebra y funciones",
+        "subtopic": "funciones y gráficas",
+        "options": [
+            "$0$",
+            "$\\frac{1}{3}$",
+            "$\\frac{2}{3}$",
+            "$-\\frac{1}{3}$"
+        ],
+        "correct_option": "$\\frac{2}{3}$"
+    },
+    {
+        "id": "OLI10-PR-20676596a8",
+        "content": "En una progresión aritmética, el tercer término es $11$ y el séptimo es $27$. ¿Cuál es el término número $20$?",
+        "difficulty": 1150,
+        "topic": "Álgebra y funciones",
+        "subtopic": "sucesiones y patrones",
+        "options": [
+            "$83$",
+            "$76$",
+            "$87$",
+            "$79$"
+        ],
+        "correct_option": "$79$"
+    },
+    {
+        "id": "OLI10-PR-2e4a550d62",
+        "content": "¿Cuánto vale la suma $1-2+3-4+5-6+\\cdots+99-100$?",
+        "difficulty": 1100,
+        "topic": "Álgebra y funciones",
+        "subtopic": "sucesiones y patrones",
+        "options": [
+            "$-50$",
+            "$50$",
+            "$5050$",
+            "$-100$"
+        ],
+        "correct_option": "$-50$"
+    },
+    {
+        "id": "OLI10-PR-df3e51b332",
+        "content": "Con palillos iguales se forman cuadrados en fila: la figura $1$ es un cuadrado ($4$ palillos), la figura $2$ son dos cuadrados pegados ($7$ palillos), la figura $3$ son tres ($10$ palillos), y así sucesivamente. ¿Cuántos palillos tiene la figura $50$?",
+        "difficulty": 1050,
+        "topic": "Álgebra y funciones",
+        "subtopic": "sucesiones y patrones",
+        "options": [
+            "$200$",
+            "$151$",
+            "$150$",
+            "$154$"
+        ],
+        "correct_option": "$151$"
+    },
+    {
+        "id": "OLI10-PR-beb10fafae",
+        "content": "Una sucesión cumple $a_1=2$ y $a_{n+1}=\\frac{1}{1-a_n}$ para todo $n\\ge1$. ¿Cuánto vale $a_{2026}$?",
+        "difficulty": 1500,
+        "topic": "Álgebra y funciones",
+        "subtopic": "sucesiones y patrones",
+        "options": [
+            "$-1$",
+            "$\\frac{1}{2}$",
+            "$2$",
+            "$-2$"
+        ],
+        "correct_option": "$2$"
+    },
+    {
+        "id": "OLI10-PR-ef71eaeb21",
+        "content": "¿Cuántos términos de la progresión $5,12,19,26,\\ldots$ son menores que $1000$?",
+        "difficulty": 1250,
+        "topic": "Álgebra y funciones",
+        "subtopic": "sucesiones y patrones",
+        "options": [
+            "$142$",
+            "$144$",
+            "$200$",
+            "$143$"
+        ],
+        "correct_option": "$143$"
+    },
+    {
+        "id": "OLI10-PR-4e12a2f724",
+        "content": "Si $x+\\frac{1}{x}=5$, ¿cuánto vale $x^2+\\frac{1}{x^2}$?",
+        "difficulty": 1300,
+        "topic": "Álgebra y funciones",
+        "subtopic": "expresiones y factorización",
+        "options": [
+            "$23$",
+            "$25$",
+            "$27$",
+            "$10$"
+        ],
+        "correct_option": "$23$"
+    },
+    {
+        "id": "OLI10-PR-7c5fba3b0b",
+        "content": "¿Cuánto vale $1001^2-999^2$?",
+        "difficulty": 1050,
+        "topic": "Álgebra y funciones",
+        "subtopic": "expresiones y factorización",
+        "options": [
+            "$4$",
+            "$4000$",
+            "$2000$",
+            "$2$"
+        ],
+        "correct_option": "$4000$"
+    },
+    {
+        "id": "OLI10-PR-ae2fe73e85",
+        "content": "Si $a+b=5$ y $ab=3$, ¿cuánto vale $a^3+b^3$?",
+        "difficulty": 1400,
+        "topic": "Álgebra y funciones",
+        "subtopic": "expresiones y factorización",
+        "options": [
+            "$125$",
+            "$116$",
+            "$80$",
+            "$170$"
+        ],
+        "correct_option": "$80$"
+    },
+    {
+        "id": "OLI10-PR-fc486e2ab2",
+        "content": "¿Cuál es el mayor número primo que divide a $2^8-1$?",
+        "difficulty": 1350,
+        "topic": "Álgebra y funciones",
+        "subtopic": "expresiones y factorización",
+        "options": [
+            "$255$",
+            "$15$",
+            "$5$",
+            "$17$"
+        ],
+        "correct_option": "$17$"
+    },
+    {
+        "id": "OLI10-PR-cc60308c07",
+        "content": "Los números reales $x$ e $y$ cumplen $x^2+y^2=13$ y $xy=6$. ¿Cuántos valores distintos puede tomar $x+y$?",
+        "difficulty": 1450,
+        "topic": "Álgebra y funciones",
+        "subtopic": "expresiones y factorización",
+        "options": [
+            "$2$",
+            "$1$",
+            "$4$",
+            "$0$"
+        ],
+        "correct_option": "$2$"
+    },
+    {
         "id": "OLI10-PR-f052f4e2c7",
         "content": "¿Cuántos números de tres cifras tienen todas sus cifras impares y distintas entre sí?",
         "difficulty": 1050,
@@ -4837,6 +5442,216 @@
             "$8$"
         ],
         "correct_option": "$4$"
+    },
+    {
+        "id": "OLI10-PR-7261c3aca3",
+        "content": "En una isla, los caballeros siempre dicen la verdad y los mentirosos siempre mienten. A dice: «B es mentiroso». B dice: «A y yo somos del mismo tipo». ¿Qué son A y B?",
+        "difficulty": 1200,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "proposiciones y verdad",
+        "options": [
+            "A es caballero y B es mentiroso",
+            "A es mentiroso y B es caballero",
+            "A es caballero y B es caballero",
+            "A es mentiroso y B es mentiroso"
+        ],
+        "correct_option": "A es caballero y B es mentiroso"
+    },
+    {
+        "id": "OLI10-PR-1becf3e8c4",
+        "content": "¿Cuál es la negación de la afirmación «Todos los estudiantes del grupo aprobaron algún examen»?",
+        "difficulty": 1350,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "proposiciones y verdad",
+        "options": [
+            "Ningún estudiante del grupo aprobó algún examen",
+            "Algún estudiante del grupo no aprobó ningún examen",
+            "Todos los estudiantes del grupo reprobaron algún examen",
+            "Algún estudiante del grupo reprobó algún examen"
+        ],
+        "correct_option": "Algún estudiante del grupo no aprobó ningún examen"
+    },
+    {
+        "id": "OLI10-PR-5441053920",
+        "content": "Una hoja tiene cinco afirmaciones numeradas. La afirmación $k$ dice: «Exactamente $k$ afirmaciones de esta hoja son falsas», para $k=1,2,3,4,5$. ¿Cuántas de las cinco afirmaciones son verdaderas?",
+        "difficulty": 1450,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "proposiciones y verdad",
+        "options": [
+            "$0$",
+            "$4$",
+            "$1$",
+            "$5$"
+        ],
+        "correct_option": "$1$"
+    },
+    {
+        "id": "OLI10-PR-068b69cfae",
+        "content": "Cada tarjeta tiene una letra en una cara y un número en la otra. Sobre la mesa se ven cuatro caras: A, K, 4 y 7. Hay que comprobar la regla «si una tarjeta tiene una vocal, en la otra cara tiene un número par». ¿Qué tarjetas hay que voltear, y solo esas?",
+        "difficulty": 1300,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "proposiciones y verdad",
+        "options": [
+            "A y 4",
+            "Solo A",
+            "A, 4 y 7",
+            "A y 7"
+        ],
+        "correct_option": "A y 7"
+    },
+    {
+        "id": "OLI10-PR-422c3ee782",
+        "content": "En la pizarra están los números $1,2,3,\\ldots,10$. En cada paso se borran dos de ellos, $a$ y $b$, y se escribe $|a-b|$. Se repite hasta que queda un solo número. ¿Cuál de estos puede ser el número final?",
+        "difficulty": 1400,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "invariantes",
+        "options": [
+            "$1$",
+            "$0$",
+            "$2$",
+            "$10$"
+        ],
+        "correct_option": "$1$"
+    },
+    {
+        "id": "OLI10-PR-b2695fb5f5",
+        "content": "A un tablero de ajedrez de $8\\times8$ se le quitan dos casillas de esquinas opuestas. ¿Cuántas fichas de dominó de $2\\times1$, como máximo, se pueden colocar sobre las $62$ casillas que quedan, sin superponerse ni salirse?",
+        "difficulty": 1600,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "invariantes",
+        "options": [
+            "$31$",
+            "$30$",
+            "$32$",
+            "$29$"
+        ],
+        "correct_option": "$30$"
+    },
+    {
+        "id": "OLI10-PR-4b8dcd2edf",
+        "content": "Una rana empieza en el $0$ de la recta numérica y da saltos de $1$ o de $3$ unidades, hacia la derecha o hacia la izquierda. ¿En cuál de estas posiciones puede estar después de exactamente $25$ saltos?",
+        "difficulty": 1250,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "invariantes",
+        "options": [
+            "$10$",
+            "$0$",
+            "$7$",
+            "$77$"
+        ],
+        "correct_option": "$7$"
+    },
+    {
+        "id": "OLI10-PR-cf6dc17d57",
+        "content": "Sobre una mesa hay $7$ vasos boca arriba. En cada movimiento se voltean exactamente $4$ vasos, cualesquiera. ¿Cuál es el menor número de movimientos para dejar los $7$ boca abajo?",
+        "difficulty": 1450,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "invariantes",
+        "options": [
+            "$2$",
+            "$4$",
+            "$7$",
+            "Es imposible"
+        ],
+        "correct_option": "Es imposible"
+    },
+    {
+        "id": "OLI10-PR-acb4302ba5",
+        "content": "Delante de cada uno de los números $1,2,3,\\ldots,10$ se escribe un signo $+$ o $-$, y se calcula la suma. ¿Cuál es el menor valor no negativo que puede tener esa suma?",
+        "difficulty": 1300,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "casos y paridad",
+        "options": [
+            "$1$",
+            "$0$",
+            "$2$",
+            "$55$"
+        ],
+        "correct_option": "$1$"
+    },
+    {
+        "id": "OLI10-PR-834bc0c35d",
+        "content": "¿Cuántos números de dos cifras son iguales al doble del producto de sus cifras?",
+        "difficulty": 1350,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "casos y paridad",
+        "options": [
+            "$0$",
+            "$1$",
+            "$2$",
+            "$3$"
+        ],
+        "correct_option": "$1$"
+    },
+    {
+        "id": "OLI10-PR-5c4f2ed653",
+        "content": "En una reunión, algunas parejas de personas se dan la mano (cada pareja a lo sumo una vez). ¿Cuál de estas afirmaciones es cierta siempre, sea cual sea la reunión?",
+        "difficulty": 1450,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "casos y paridad",
+        "options": [
+            "El número total de apretones es par",
+            "Todas las personas dieron la misma cantidad de apretones",
+            "El número de personas que dieron una cantidad impar de apretones es par",
+            "El número de personas que dieron una cantidad par de apretones es par"
+        ],
+        "correct_option": "El número de personas que dieron una cantidad impar de apretones es par"
+    },
+    {
+        "id": "OLI10-PR-e626425772",
+        "content": "Ana, Beto, Carla y Dani hacen una fila. Ana no está ni de primera ni de última; Beto está justo detrás de Carla; y Dani está en algún lugar delante de Ana. ¿Quién está de último?",
+        "difficulty": 1150,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "orden y posición",
+        "options": [
+            "Ana",
+            "Carla",
+            "Dani",
+            "Beto"
+        ],
+        "correct_option": "Beto"
+    },
+    {
+        "id": "OLI10-PR-dd4ca9352f",
+        "content": "En una carrera de cinco corredores no hubo empates. Pablo llegó antes que Quique, Rosa llegó justo después de Pablo, Sara llegó de tercera y Tomás no llegó de último. ¿Quién llegó de último?",
+        "difficulty": 1250,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "orden y posición",
+        "options": [
+            "Quique",
+            "Rosa",
+            "Tomás",
+            "Pablo"
+        ],
+        "correct_option": "Quique"
+    },
+    {
+        "id": "OLI10-PR-386e453719",
+        "content": "En un año que no es bisiesto, el $1$ de enero es lunes. ¿Qué día de la semana es el $31$ de diciembre de ese año?",
+        "difficulty": 1100,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "orden y posición",
+        "options": [
+            "Martes",
+            "Lunes",
+            "Domingo",
+            "Miércoles"
+        ],
+        "correct_option": "Lunes"
+    },
+    {
+        "id": "OLI10-PR-291eceda62",
+        "content": "En una fila de $20$ personas, Juan es el séptimo contando desde adelante y María es la quinta contando desde atrás. ¿Cuántas personas hay entre Juan y María?",
+        "difficulty": 1050,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "orden y posición",
+        "options": [
+            "$9$",
+            "$7$",
+            "$8$",
+            "$12$"
+        ],
+        "correct_option": "$8$"
     },
     {
         "id": "OLI10-PR-a5d26d73d3",

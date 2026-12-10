@@ -270,13 +270,14 @@ export function Home() {
   const chatBodyRef = useRef<HTMLDivElement>(null);
   const chatTimer = useRef<number | null>(null);
 
-  // reinicia el chat al cambiar de idioma (como el landing original)
-  useEffect(() => {
+  // reinicia el chat al cambiar de idioma (como el landing original), durante el render
+  const [chatLang, setChatLang] = useState<string | null>(null);
+  if (chatLang !== lang) {
+    setChatLang(lang);
     setChatMsgs([{ who: "bot", html: t(CHAT_GREETING) }]);
     setUsedPrompts(new Set());
     setTyping(false);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [lang]);
+  }
 
   useEffect(() => {
     const el = chatBodyRef.current;
@@ -456,12 +457,12 @@ export function Home() {
       <div className="marquee" aria-hidden="true">
         <div className="marquee-track">
           <span>
-            ÁLGEBRA · CÁLCULO · GEOMETRÍA · TRIGONOMETRÍA · PROBABILIDAD · ARITMÉTICA · LÓGICA ·
-            COMBINATORIA · ÁLGEBRA LINEAL ·{" "}
+            Álgebra · Cálculo · Geometría · Trigonometría · Probabilidad · Aritmética · Lógica ·
+            Combinatoria · Álgebra lineal ·{" "}
           </span>
           <span>
-            ÁLGEBRA · CÁLCULO · GEOMETRÍA · TRIGONOMETRÍA · PROBABILIDAD · ARITMÉTICA · LÓGICA ·
-            COMBINATORIA · ÁLGEBRA LINEAL ·{" "}
+            Álgebra · Cálculo · Geometría · Trigonometría · Probabilidad · Aritmética · Lógica ·
+            Combinatoria · Álgebra lineal ·{" "}
           </span>
         </div>
       </div>
@@ -794,7 +795,7 @@ export function Home() {
             </div>
             <div className="teach-visual" style={{ position: "relative", zIndex: 1 }}>
               <div className="tv-head">
-                <span className="pixel">{t({ es: "ELO POR TÓPICO", en: "ELO BY TOPIC" })}</span>
+                <span className="pixel">{t({ es: "ELO por tópico", en: "ELO by topic" })}</span>
                 <span className="pixel" style={{ color: "var(--accent-2)" }}>
                   9° A
                 </span>

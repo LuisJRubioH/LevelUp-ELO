@@ -18,6 +18,7 @@ import {
 import { usePracticeStore } from "../../stores/practiceStore";
 import { ConcoursEntry } from "./ConcoursEntry";
 import { MathText } from "../../components/Math/MathContent";
+import { displayFractions } from "../../components/Math/displayFractions";
 import { QuestionImage } from "../../components/Question/QuestionImage";
 import "./CourseEntry.css";
 
@@ -154,7 +155,7 @@ function Diagnostic({
                 >
                   <span className="dx-key">{KEYS[i] ?? i + 1}</span>
                   <span>
-                    <MathText text={opt} />
+                    <MathText text={displayFractions(opt)} />
                   </span>
                 </button>
               ))}
@@ -224,7 +225,7 @@ function CourseHub({
                 {current?.display_rating != null ? current.display_rating.toLocaleString("es-CO") : "—"}
               </div>
               <div className="el">
-                {current?.status === "pending_diagnostic" ? "DIAGNÓSTICO PENDIENTE" : "TU ELO EN EL CURSO"}
+                {current?.status === "pending_diagnostic" ? "Diagnóstico pendiente" : "Tu ELO en el curso"}
               </div>
             </div>
             <div className="dx-result-meta">

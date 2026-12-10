@@ -58,7 +58,7 @@ html.light .course-drawer {
 
 /* ---------- Continuar ---------- */
 .course-drawer .rail-cont { display: flex; flex-direction: column; gap: 13px; }
-.course-drawer .rc-kicker { font-family: var(--font-pixel); font-size: 8px; letter-spacing: .06em; color: var(--accent-2); text-transform: uppercase; }
+.course-drawer .rc-kicker { font-family: var(--font-pixel); font-size: 8px; letter-spacing: .06em; color: var(--accent-2); }
 .course-drawer .rc-card { display: flex; align-items: center; gap: 13px; background: var(--surface-2); border: 1px solid var(--border-strong); border-radius: 16px; padding: 14px; }
 .course-drawer .rc-ic { flex: none; width: 46px; height: 46px; border-radius: 13px; display: grid; place-items: center; color: #fff; background: linear-gradient(160deg, var(--accent-soft), var(--accent)); }
 .course-drawer .rc-ic svg { width: 23px; height: 23px; }
@@ -90,7 +90,7 @@ html.light .course-drawer {
 /* ---------- Chat de KatIA ---------- */
 .course-drawer .rail-chat { display: flex; flex-direction: column; gap: 10px; }
 .course-drawer .rail-chat-head { display: flex; align-items: center; justify-content: space-between; }
-.course-drawer .rch-nm { display: inline-flex; align-items: center; gap: 7px; font-family: var(--font-pixel); font-size: 8px; color: var(--accent-2); text-transform: uppercase; letter-spacing: .04em; }
+.course-drawer .rch-nm { display: inline-flex; align-items: center; gap: 7px; font-family: var(--font-pixel); font-size: 8px; color: var(--accent-2); letter-spacing: .04em; }
 .course-drawer .rch-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent-2); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-2) 28%, transparent); }
 .course-drawer .rail-chat-close {
   width: 28px; height: 28px; flex: none; border-radius: 8px; cursor: pointer;
@@ -102,7 +102,7 @@ html.light .course-drawer {
 
 /* ---------- Lista de lecciones ---------- */
 .course-drawer .rail-units { display: flex; flex-direction: column; gap: 4px; }
-.course-drawer .ru-title { font-family: var(--font-pixel); font-size: 8px; letter-spacing: .06em; color: var(--mute); text-transform: uppercase; margin-bottom: 6px; }
+.course-drawer .ru-title { font-family: var(--font-pixel); font-size: 8px; letter-spacing: .06em; color: var(--mute); margin-bottom: 6px; }
 .course-drawer .ru-item {
   display: flex; align-items: center; gap: 11px; width: 100%; text-align: left; cursor: pointer;
   background: none; border: 1px solid transparent; border-radius: 10px; padding: 8px 9px; transition: background .15s, border-color .15s;

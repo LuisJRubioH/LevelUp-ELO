@@ -11,6 +11,7 @@
 
 import { useTranslation } from "react-i18next";
 import { MathText } from "../Math/MathContent";
+import { displayFractions } from "../Math/displayFractions";
 
 interface AnswerOptionsProps {
   options: string[];
@@ -82,7 +83,7 @@ export function AnswerOptions({
             >
               {label}
             </span>
-            <MathText text={option} />
+            <MathText text={displayFractions(option)} />
             {answered && isSelected && (
               <span
                 className={`ml-2 ${isCorrect ? "text-green-400" : "text-red-400"}`}

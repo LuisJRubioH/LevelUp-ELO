@@ -1,5 +1,5 @@
 {
- "_nota": "Catálogo de errores nombrados por subtema para el encargo 03 (planeador, 2026-12-08). Etiquetas con el formato de AGENTS.md V2-R18: síntoma_operación. Los genéricos son hábitos de proceso y valen en cualquier subtema.",
+ "_nota": "Catálogo de errores nombrados por subtema para el encargo 03 (planeador, 2026-12-08). Etiquetas con el formato de AGENTS.md V2-R18: síntoma_operación. Los genéricos son hábitos de proceso y valen en cualquier subtema. Encargo 06 (planeador, 2026-12-10): agrega Ángulos y su medida, Identidades y ecuaciones trigonométricas, gráficas y transformaciones y funciones inversas en Funciones trigonométricas, y tres errores en transformaciones de gráficas (11.°).",
  "temas": {
   "Triángulos oblicuángulos": {
    "nivel": "N1",
@@ -360,6 +360,969 @@
       "etiqueta": "incluye_el_cero_del_denominador",
       "error": "Incluye en la solución el valor que anula el denominador.",
       "ejemplo": "(x + 1)/(x − 2) ≥ 0 incluye x = 2"
+     }
+    ]
+   }
+  },
+  "Funciones trigonométricas": {
+   "nivel": "N2",
+   "grado": "10",
+   "subtemas": {
+    "modelación de fenómenos periódicos": [
+     {
+      "etiqueta": "b_leido_como_periodo",
+      "error": "Pone el periodo (o el número de ciclos) donde va el coeficiente b, sin pasar por b = 2π/T.",
+      "ejemplo": "periodo 12 h → cos(12t)"
+     },
+     {
+      "etiqueta": "periodo_multiplica_por_b",
+      "error": "Calcula el periodo como 2π·b en vez de 2π/b.",
+      "ejemplo": "cos(4πt) → T = 8π²"
+     },
+     {
+      "etiqueta": "periodo_y_frecuencia_confundidos",
+      "error": "Da la frecuencia (ciclos por unidad) cuando se pide el periodo, o al revés.",
+      "ejemplo": "T = 0,5 s → responde 2 s"
+     },
+     {
+      "etiqueta": "amplitud_es_la_diferencia_completa",
+      "error": "Toma como amplitud la diferencia entre el máximo y el mínimo, sin dividir entre 2.",
+      "ejemplo": "entre 3 y 11 → a = 8"
+     },
+     {
+      "etiqueta": "amplitud_es_el_maximo",
+      "error": "Toma el valor máximo como amplitud.",
+      "ejemplo": "entre 3 y 11 → a = 11"
+     },
+     {
+      "etiqueta": "linea_media_omitida",
+      "error": "Olvida el desplazamiento vertical d y centra el modelo en 0.",
+      "ejemplo": "altura entre 0 y 70 → 35 cos(bt)"
+     },
+     {
+      "etiqueta": "arranque_en_el_punto_equivocado",
+      "error": "Elige seno, coseno o −coseno sin mirar dónde está el fenómeno en t = 0.",
+      "ejemplo": "empieza en el mínimo → +cos"
+     },
+     {
+      "etiqueta": "desfase_leido_como_maximo",
+      "error": "Lee el desfase de sen(b(t − c)) como el instante del máximo, cuando ahí la función pasa por la línea media.",
+      "ejemplo": "sen(π(h − 9)/12) → máximo a las 9"
+     },
+     {
+      "etiqueta": "desfase_con_signo_contrario",
+      "error": "Traslada el modelo en el sentido opuesto al desfase.",
+      "ejemplo": "sen(π(h − 9)/12) → corre 9 h a la izquierda"
+     },
+     {
+      "etiqueta": "maximo_y_minimo_confundidos",
+      "error": "Da el instante del mínimo cuando se pide el del máximo, o al revés.",
+      "ejemplo": "día más largo → día 354"
+     },
+     {
+      "etiqueta": "complemento_del_intervalo",
+      "error": "Da la parte del periodo en que la condición no se cumple.",
+      "ejemplo": "tiempo bajo el agua → tiempo fuera"
+     },
+     {
+      "etiqueta": "solo_una_raiz_en_el_periodo",
+      "error": "Usa una sola solución de la ecuación trigonométrica en el periodo y pierde la otra.",
+      "ejemplo": "cos θ = −1/3 → solo θ ≈ 1,91"
+     },
+     {
+      "etiqueta": "tiempo_proporcional_a_la_altura",
+      "error": "Reparte el tiempo en proporción a la altura, como si la altura cambiara a ritmo constante.",
+      "ejemplo": "un tercio del radio bajo el agua → un tercio de la vuelta"
+     }
+    ],
+    "razón de cambio": [
+     {
+      "etiqueta": "tasa_es_el_cambio_total",
+      "error": "Da el cambio Δy sin dividir entre el tiempo transcurrido.",
+      "ejemplo": "de 7,9 a 36,1 en 2 min → 28,2"
+     },
+     {
+      "etiqueta": "tasa_invertida",
+      "error": "Divide el cambio de tiempo entre el cambio de la cantidad.",
+      "ejemplo": "Δt/Δh en min/m"
+     },
+     {
+      "etiqueta": "tasa_es_el_valor_de_la_funcion",
+      "error": "Toma el valor de la cantidad en un punto como su ritmo de cambio.",
+      "ejemplo": "en t = 2 la altura es 22 → sube a 22 m/min"
+     },
+     {
+      "etiqueta": "tasa_resta_en_orden_cruzado",
+      "error": "Resta los valores en un orden y los tiempos en el otro, y cambia el signo.",
+      "ejemplo": "(T(12) − T(21))/(21 − 12)"
+     },
+     {
+      "etiqueta": "tasa_media_cero_es_quieto",
+      "error": "Cree que una tasa promedio 0 significa que la cantidad no cambió en todo el intervalo.",
+      "ejemplo": "una vuelta completa → la cabina no se movió"
+     },
+     {
+      "etiqueta": "tasa_con_el_recorrido_total",
+      "error": "Usa la distancia total recorrida (subidas más bajadas) en vez del cambio neto.",
+      "ejemplo": "sube 40 y baja 40 → 80/8"
+     },
+     {
+      "etiqueta": "ritmo_angular_constante_es_tasa_constante",
+      "error": "Cree que si el ángulo crece a ritmo constante, la altura también cambia a ritmo constante.",
+      "ejemplo": "rueda uniforme → altura lineal"
+     },
+     {
+      "etiqueta": "tasa_maxima_y_nula_intercambiadas",
+      "error": "Ubica el cambio más rápido en los extremos de la oscilación y el más lento en la línea media.",
+      "ejemplo": "el péndulo va más rápido arriba"
+     }
+    ],
+    "gráficas y transformaciones": [
+     {
+      "etiqueta": "confunde_periodo_con_frecuencia_seno",
+      "error": "Toma el coeficiente b de y = a·sen(bx + c) + d como el periodo (el periodo es 2π/|b|).",
+      "ejemplo": "y = sen 4x → periodo 4"
+     },
+     {
+      "etiqueta": "periodo_con_pi_en_vez_de_2pi_sinusoide",
+      "error": "Calcula el periodo de un seno o un coseno como π/|b|, la regla de la tangente.",
+      "ejemplo": "y = cos 4x → periodo π/4"
+     },
+     {
+      "etiqueta": "intercambia_amplitud_y_nivel_sinusoide",
+      "error": "Toma d como la amplitud y a como el desplazamiento vertical.",
+      "ejemplo": "y = 3 sen x + 2 → amplitud 2"
+     },
+     {
+      "etiqueta": "desfase_sin_dividir_entre_b",
+      "error": "Toma c como el desfase de sen(bx + c) sin dividir entre b.",
+      "ejemplo": "y = sen(2x − π) → desfase π (es π/2)"
+     },
+     {
+      "etiqueta": "traslada_al_lado_contrario_sinusoide",
+      "error": "Lee sen(x − c) con c > 0 como un corrimiento a la izquierda.",
+      "ejemplo": "y = sen(x − π/3) → π/3 a la izquierda"
+     },
+     {
+      "etiqueta": "rango_sin_sumar_el_nivel_sinusoide",
+      "error": "Da el rango [−|a|, |a|] y olvida sumar d.",
+      "ejemplo": "y = 2 sen x + 3 → [−2, 2]"
+     },
+     {
+      "etiqueta": "amplitud_con_signo_sinusoide",
+      "error": "Da una amplitud negativa cuando a < 0.",
+      "ejemplo": "y = −3 cos x → amplitud −3"
+     }
+    ],
+    "funciones inversas": [
+     {
+      "etiqueta": "inversa_leida_como_reciproco",
+      "error": "Lee sen⁻¹ x como 1/sen x.",
+      "ejemplo": "sen⁻¹(1/2) → 2"
+     },
+     {
+      "etiqueta": "inversa_fuera_del_rango_principal",
+      "error": "Da un ángulo fuera del rango principal: [−π/2, π/2] para arcsen y arctan, [0, π] para arccos.",
+      "ejemplo": "arcsen(−1/2) = 7π/6"
+     },
+     {
+      "etiqueta": "arccos_de_negativo_como_negativo",
+      "error": "Cree que arccos(−x) = −arccos x, como en el arcoseno.",
+      "ejemplo": "arccos(−1/2) = −π/3 (es 2π/3)"
+     },
+     {
+      "etiqueta": "inversa_de_la_compuesta_siempre_cancela",
+      "error": "Cree que arcsen(sen x) = x para todo x, aunque x esté fuera del rango principal.",
+      "ejemplo": "arcsen(sen 5π/6) = 5π/6 (es π/6)"
+     },
+     {
+      "etiqueta": "arcsen_y_arccos_intercambiados",
+      "error": "Da el ángulo del seno cuando se pide el del coseno, o al revés.",
+      "ejemplo": "arccos(1/2) = π/6"
+     }
+    ]
+   }
+  },
+  "La derivada": {
+   "nivel": "N4",
+   "grado": "11",
+   "subtemas": {
+    "tasa media e instantánea": [
+     {
+      "etiqueta": "tasa_media_sin_dividir",
+      "error": "Da el cambio f(b) − f(a) sin dividir entre b − a.",
+      "ejemplo": "de 4,9 a 44,1 → 39,2 m/s"
+     },
+     {
+      "etiqueta": "tasa_media_invertida",
+      "error": "Divide el cambio de la variable entre el cambio de la función.",
+      "ejemplo": "(b − a)/(f(b) − f(a))"
+     },
+     {
+      "etiqueta": "tasa_media_promedia_valores",
+      "error": "Promedia los valores de la función en vez de dividir su cambio entre el del tiempo.",
+      "ejemplo": "(f(1) + f(3))/2"
+     },
+     {
+      "etiqueta": "tasa_media_resta_en_orden_cruzado",
+      "error": "Resta f(a) − f(b) sobre b − a y cambia el signo.",
+      "ejemplo": "(350 − 290)/4 = 15"
+     },
+     {
+      "etiqueta": "instantanea_como_media_de_un_intervalo",
+      "error": "Da la tasa media de un intervalo fijo como la tasa instantánea.",
+      "ejemplo": "v(3) ≈ media en [3; 3,1]"
+     },
+     {
+      "etiqueta": "instantanea_es_el_valor_de_la_funcion",
+      "error": "Da f(a) como la tasa instantánea en a.",
+      "ejemplo": "v(3) = s(3) = 44,1"
+     },
+     {
+      "etiqueta": "cociente_con_h_cero",
+      "error": "Pone h = 0 en el cociente y concluye que la tasa es 0 o que no existe.",
+      "ejemplo": "en un instante Δt = 0 → v = 0"
+     },
+     {
+      "etiqueta": "secante_confundida_con_tangente",
+      "error": "Lee la pendiente de una secante como la tasa instantánea en uno de sus extremos.",
+      "ejemplo": "pendiente de PQ = velocidad en P"
+     },
+     {
+      "etiqueta": "media_tomada_como_constante",
+      "error": "Cree que la tasa instantánea es igual a la media en todo el intervalo.",
+      "ejemplo": "120 km en 2 h → siempre a 60"
+     },
+     {
+      "etiqueta": "media_asignada_al_punto_medio",
+      "error": "Cree que la tasa instantánea en el punto medio del intervalo es la media.",
+      "ejemplo": "a la hora iba a 60 km/h"
+     },
+     {
+      "etiqueta": "media_tomada_como_maximo",
+      "error": "Toma la tasa media como cota superior de la tasa instantánea.",
+      "ejemplo": "nunca pasó de 60 km/h"
+     }
+    ]
+   }
+  },
+  "Aplicaciones de la derivada": {
+   "nivel": "N4",
+   "grado": "11",
+   "subtemas": {
+    "gráfica a partir de la derivada": [
+     {
+      "etiqueta": "lee_f_prima_como_f",
+      "error": "Lee la gráfica o la fórmula de f′ como si fuera la de f.",
+      "ejemplo": "f′ es mínima en 0,5 → f es mínima en 0,5"
+     },
+     {
+      "etiqueta": "maximo_y_minimo_invertidos",
+      "error": "Llama mínimo al punto donde f′ pasa de + a −, o máximo donde pasa de − a +.",
+      "ejemplo": "f′ = (x − 1)(x − 4) → máximo en 4"
+     },
+     {
+      "etiqueta": "extremo_donde_f_prima_es_extrema",
+      "error": "Ubica un extremo de f donde f′ es máxima o mínima (eso es un punto de inflexión).",
+      "ejemplo": "f′ = sen x → máximo de f en π/2"
+     },
+     {
+      "etiqueta": "cero_sin_cambio_de_signo_es_extremo",
+      "error": "Llama extremo a un cero de f′ en el que f′ no cambia de signo.",
+      "ejemplo": "f′ = (x + 1)²(2 − x) → extremo en −1"
+     },
+     {
+      "etiqueta": "todo_cero_de_f_prima_es_el_mismo_extremo",
+      "error": "Da a todos los ceros de f′ el mismo tipo de extremo, sin mirar el cambio de signo.",
+      "ejemplo": "ceros en −2 y 3 → dos mínimos"
+     },
+     {
+      "etiqueta": "signo_de_f_prima_invertido",
+      "error": "Asocia crecimiento de f con f′ < 0 y decrecimiento con f′ > 0.",
+      "ejemplo": "f crece → f′ negativa"
+     },
+     {
+      "etiqueta": "concavidad_leida_como_crecimiento",
+      "error": "Lee la concavidad de f como el signo de f′.",
+      "ejemplo": "f cóncava hacia abajo → f′ < 0"
+     },
+     {
+      "etiqueta": "signo_de_f_prima_ignorado",
+      "error": "Supone que f crece en todo el intervalo, sin mirar dónde f′ es negativa.",
+      "ejemplo": "r(t) = 6t − t² en [0, 8] → máximo en 8"
+     },
+     {
+      "etiqueta": "f_negativa_donde_f_prima_negativa",
+      "error": "Confunde el signo de f′ con el signo de f.",
+      "ejemplo": "f′ < 0 en (π, 2π) → f < 0 ahí"
+     }
+    ]
+   }
+  },
+  "Funciones": {
+   "nivel": "N2",
+   "grado": "11",
+   "subtemas": {
+    "exponencial y logarítmica": [
+     {
+      "etiqueta": "exp_multiplica_base_por_exponente",
+      "error": "Lee la potencia a^x como el producto a·x.",
+      "ejemplo": "2^x = 32 → 2x = 32 → x = 16"
+     },
+     {
+      "etiqueta": "exp_exponente_negativo_mal_leido",
+      "error": "Toma a^(−n) como a^n o como −a^n.",
+      "ejemplo": "1/8 = 2^3, o 2^(−3) = −8"
+     },
+     {
+      "etiqueta": "porcentaje_compuesto_como_lineal",
+      "error": "Suma cada periodo el mismo porcentaje del valor inicial, como si el crecimiento fuera lineal.",
+      "ejemplo": "5 % anual de 1200 → +60 cada año"
+     },
+     {
+      "etiqueta": "factor_leido_como_tasa",
+      "error": "Lee el factor de crecimiento 1 + r como la tasa.",
+      "ejemplo": "1,05^t → crece 105 % al año"
+     },
+     {
+      "etiqueta": "valor_inicial_con_un_periodo",
+      "error": "Da el valor tras un periodo como valor inicial.",
+      "ejemplo": "P(t) = 1200·1,05^t → inicia en 1260"
+     },
+     {
+      "etiqueta": "decaimiento_usa_factor_de_perdida",
+      "error": "Usa como base la fracción que se pierde en vez de la que queda.",
+      "ejemplo": "pierde 20 % → 0,2^t"
+     },
+     {
+      "etiqueta": "decaimiento_divide_entre_uno_mas_tasa",
+      "error": "Modela una pérdida de r dividiendo entre 1 + r.",
+      "ejemplo": "pierde 20 % → (1,2)^(−t)"
+     },
+     {
+      "etiqueta": "vida_media_exponente_invertido",
+      "error": "Pone T/t en el exponente en vez de t/T.",
+      "ejemplo": "(1/2)^(8/20)"
+     },
+     {
+      "etiqueta": "vida_media_cuenta_solo_periodos_completos",
+      "error": "Cuenta solo las vidas medias completas y redondea el exponente.",
+      "ejemplo": "20 días con T = 8 → 2 mitades"
+     },
+     {
+      "etiqueta": "vida_media_usa_t_como_numero_de_periodos",
+      "error": "Usa el tiempo como número de vidas medias sin dividir entre T.",
+      "ejemplo": "(1/2)^20"
+     },
+     {
+      "etiqueta": "log_suma_de_logs_como_log_de_suma",
+      "error": "Escribe log a + log b como log(a + b).",
+      "ejemplo": "log₂ x + log₂(x − 2) = log₂(2x − 2)"
+     },
+     {
+      "etiqueta": "log_cociente_de_logs_como_log_del_cociente",
+      "error": "Escribe log a / log b como log(a/b).",
+      "ejemplo": "log 2 / log 1,1 = log(2/1,1)"
+     },
+     {
+      "etiqueta": "log_no_verifica_dominio",
+      "error": "No descarta las soluciones que dejan negativo o cero el argumento de un logaritmo.",
+      "ejemplo": "acepta x = −2 en log₂ x"
+     },
+     {
+      "etiqueta": "log_signo_menos_ignorado",
+      "error": "Olvida el signo de una fórmula como pH = −log[H⁺] y compara al revés.",
+      "ejemplo": "pH mayor → más ácido"
+     },
+     {
+      "etiqueta": "escala_log_leida_como_lineal",
+      "error": "Lee una diferencia en escala logarítmica como una diferencia o un cociente de los valores.",
+      "ejemplo": "pH 3 y 5 → 2 veces"
+     },
+     {
+      "etiqueta": "escala_log_compara_por_cociente",
+      "error": "Divide los logaritmos para comparar las cantidades.",
+      "ejemplo": "5/3 veces más"
+     }
+    ],
+    "coordenadas polares": [
+     {
+      "etiqueta": "polar_seno_coseno_intercambiados",
+      "error": "Usa x = r·sen θ e y = r·cos θ (cambia el seno por el coseno).",
+      "ejemplo": "(4, π/3) → (4·sen 60°, 4·cos 60°) = (2√3, 2)"
+     },
+     {
+      "etiqueta": "polar_olvida_multiplicar_por_r",
+      "error": "Da (cos θ, sen θ) sin multiplicar por r.",
+      "ejemplo": "(4, π/3) → (1/2, √3/2)"
+     },
+     {
+      "etiqueta": "polar_valor_notable_errado",
+      "error": "Usa un valor notable equivocado del seno o el coseno.",
+      "ejemplo": "sen 60° = √3"
+     },
+     {
+      "etiqueta": "polar_angulo_sin_cuadrante",
+      "error": "Toma θ = arctan(y/x) o el ángulo de referencia sin ubicar el cuadrante.",
+      "ejemplo": "(−3, 3) → θ = arctan(−1) = −π/4"
+     },
+     {
+      "etiqueta": "polar_r_suma_coordenadas",
+      "error": "Calcula r como |x| + |y| en lugar de √(x² + y²).",
+      "ejemplo": "(−3, 3) → r = 6"
+     },
+     {
+      "etiqueta": "polar_olvida_raiz",
+      "error": "Calcula r² = x² + y² y lo da como r.",
+      "ejemplo": "(−3, 3) → r = 18"
+     },
+     {
+      "etiqueta": "polar_unica_representacion",
+      "error": "Cree que un punto tiene una sola pareja (r, θ): ángulos que difieren en 2π le parecen puntos distintos.",
+      "ejemplo": "(2, 13π/6) ≠ (2, π/6)"
+     },
+     {
+      "etiqueta": "polar_r_negativo_mal_ubicado",
+      "error": "Con r < 0 no ubica el punto en la dirección θ + π.",
+      "ejemplo": "(−2, 7π/6) está en la dirección 7π/6"
+     },
+     {
+      "etiqueta": "polar_angulo_negativo_mal_leido",
+      "error": "Lee un ángulo negativo como si fuera un punto distinto de su equivalente positivo.",
+      "ejemplo": "−11π/6 no es π/6"
+     },
+     {
+      "etiqueta": "polar_signo_en_una_sola_coordenada",
+      "error": "Ajusta por cuadrante el signo de una sola coordenada.",
+      "ejemplo": "210° → (−25√3, 25)"
+     },
+     {
+      "etiqueta": "polar_r_como_radio_constante",
+      "error": "Lee r = f(θ) como una circunferencia centrada en el origen de radio el máximo de r.",
+      "ejemplo": "r = 4 cos θ → x² + y² = 16"
+     },
+     {
+      "etiqueta": "polar_sustitucion_incompleta",
+      "error": "Reemplaza r cos θ por x sin tener r cos θ en la ecuación.",
+      "ejemplo": "r = 4 cos θ → x = 4"
+     },
+     {
+      "etiqueta": "polar_diametro_como_radio",
+      "error": "Toma el diámetro de la circunferencia como su radio.",
+      "ejemplo": "r = 4 cos θ → centro (4, 0), radio 4"
+     },
+     {
+      "etiqueta": "polar_cambia_cos_por_x",
+      "error": "Sustituye cos θ por x y sen θ por y, sin el factor r.",
+      "ejemplo": "r(2 cos θ + 3 sen θ) = 6 → 2x² + 3y² = 6"
+     },
+     {
+      "etiqueta": "polar_rectas_solo_theta_constante",
+      "error": "Cree que solo θ = constante da rectas en polares.",
+      "ejemplo": "r = 6/(2 cos θ + 3 sen θ) no es recta"
+     },
+     {
+      "etiqueta": "polar_esfericas_confunde_angulos",
+      "error": "En esféricas toma la latitud (desde el ecuador) como el ángulo φ (desde el eje z).",
+      "ejemplo": "latitud 60° → z = ρ cos 60°"
+     },
+     {
+      "etiqueta": "polar_esfericas_rho_como_altura",
+      "error": "Toma ρ, la distancia al origen, como la altura z.",
+      "ejemplo": "ρ = 6400 → z = 6400"
+     },
+     {
+      "etiqueta": "polar_angulo_proporcional",
+      "error": "Cree que la coordenada crece en proporción al ángulo.",
+      "ejemplo": "z = 6400 · 60/90"
+     }
+    ],
+    "dominio y rango": [
+     {
+      "etiqueta": "dom_olvida_denominador",
+      "error": "Solo mira la raíz y no excluye los ceros del denominador.",
+      "ejemplo": "√(x+3)/(x²−4) → [−3, ∞)"
+     },
+     {
+      "etiqueta": "dom_olvida_raiz_negativa",
+      "error": "Al resolver x² = c toma solo la raíz positiva.",
+      "ejemplo": "x² − 4 ≠ 0 → x ≠ 2"
+     },
+     {
+      "etiqueta": "dom_excluye_cero_de_la_raiz",
+      "error": "Excluye el punto donde el radicando vale 0, aunque √0 existe.",
+      "ejemplo": "x + 3 > 0 en lugar de ≥ 0"
+     }
+    ],
+    "clasificación y propiedades": [
+     {
+      "etiqueta": "prop_paridad_de_un_factor",
+      "error": "Decide la paridad del producto por la de uno solo de sus factores.",
+      "ejemplo": "x·|x| es par porque |x| lo es"
+     },
+     {
+      "etiqueta": "prop_crecimiento_por_signo_de_la_formula",
+      "error": "Cree que un signo menos en la fórmula significa que decrece.",
+      "ejemplo": "−x² en x < 0 decrece"
+     },
+     {
+      "etiqueta": "prop_valor_absoluto_rompe_simetria",
+      "error": "Cree que una función con valor absoluto no puede ser par ni impar.",
+      "ejemplo": "x·|x| no es par ni impar"
+     }
+    ],
+    "transformaciones de gráficas": [
+     {
+      "etiqueta": "transf_horizontal_al_reves",
+      "error": "Lee f(x − h) como un corrimiento hacia la izquierda.",
+      "ejemplo": "f(x − 3): 3 a la izquierda"
+     },
+     {
+      "etiqueta": "transf_suma_antes_de_estirar",
+      "error": "Suma k antes de multiplicar por a.",
+      "ejemplo": "−2·(4 + 1) = −10"
+     },
+     {
+      "etiqueta": "transf_reflexion_conserva_extremo",
+      "error": "Cree que tras multiplicar por un a negativo un máximo sigue siendo máximo.",
+      "ejemplo": "−2f: el máximo sigue siendo máximo"
+     },
+     {
+      "etiqueta": "transf_estiramiento_horizontal_al_reves",
+      "error": "Lee f(bx) con b > 1 como un estiramiento horizontal por b (es una compresión por 1/b).",
+      "ejemplo": "f(2x): el doble de ancha"
+     },
+     {
+      "etiqueta": "transf_reflexion_sobre_el_eje_equivocado",
+      "error": "Lee −f(x) como reflexión sobre el eje y, o f(−x) sobre el eje x.",
+      "ejemplo": "−f(x): se refleja sobre el eje y"
+     },
+     {
+      "etiqueta": "transf_corrimiento_sin_factorizar_b",
+      "error": "En f(bx − c) toma c, y no c/b, como corrimiento horizontal.",
+      "ejemplo": "f(2x − 6): 6 a la derecha (son 3)"
+     }
+    ],
+    "composición e inversa": [
+     {
+      "etiqueta": "inv_reciproco_como_inversa",
+      "error": "Confunde f⁻¹ con 1/f.",
+      "ejemplo": "f⁻¹ = (x − 3)/(2x + 1)"
+     },
+     {
+      "etiqueta": "inv_dominio_copiado_de_f",
+      "error": "Da a la inversa el dominio de f en lugar de su rango.",
+      "ejemplo": "f⁻¹ definida para x ≠ 3"
+     },
+     {
+      "etiqueta": "inv_despeje_con_signo_errado",
+      "error": "Al despejar pasa un término sin cambiarle el signo.",
+      "ejemplo": "xy − 2x = 3y + 1 → x = (3y − 1)/(y + 2)"
+     }
+    ]
+   }
+  },
+  "Límites y continuidad": {
+   "nivel": "N3",
+   "grado": "11",
+   "subtemas": {
+    "sucesiones y aproximación": [
+     {
+      "etiqueta": "sucesion_termino_general_desfasado",
+      "error": "Corre el índice: el término general da el término siguiente o el anterior.",
+      "ejemplo": "3, 7, 11 → 4n + 3; h₅ = 2·0,6⁴"
+     },
+     {
+      "etiqueta": "sucesion_suma_la_diferencia_a_n",
+      "error": "Escribe n + d en vez de a₁ + d(n − 1).",
+      "ejemplo": "diferencia 4 → n + 4"
+     },
+     {
+      "etiqueta": "sucesion_aritmetica_como_geometrica",
+      "error": "Trata una sucesión que suma una diferencia como si multiplicara por una razón.",
+      "ejemplo": "3, 7, 11 → 3·4^(n−1)"
+     },
+     {
+      "etiqueta": "sucesion_multiplica_razon_por_n",
+      "error": "Multiplica la razón por n en vez de elevarla a n.",
+      "ejemplo": "2·0,6·5"
+     },
+     {
+      "etiqueta": "sucesion_usa_la_razon_de_perdida",
+      "error": "Usa como razón la fracción que se pierde en cada paso.",
+      "ejemplo": "sube 60 % → 0,4ⁿ"
+     },
+     {
+      "etiqueta": "sucesion_tiende_al_ultimo_termino_calculado",
+      "error": "Da como límite el último término de la tabla.",
+      "ejemplo": "tiende a 1,997"
+     },
+     {
+      "etiqueta": "sucesion_crece_entonces_diverge",
+      "error": "Concluye que una sucesión creciente crece sin límite.",
+      "ejemplo": "1,7; 1,97; 1,997 → ∞"
+     },
+     {
+      "etiqueta": "sucesion_infinito_entre_infinito_es_uno",
+      "error": "Toma el cociente de dos expresiones que crecen como 1.",
+      "ejemplo": "(2n − 1)/(n + 1) → 1"
+     },
+     {
+      "etiqueta": "sucesion_alterna_entonces_no_converge",
+      "error": "Cree que una sucesión que alterna de signo no puede tener límite.",
+      "ejemplo": "(−1)ⁿ/n no tiende a nada"
+     },
+     {
+      "etiqueta": "sucesion_ignora_el_denominador",
+      "error": "Mira solo una parte del término general y descarta la otra.",
+      "ejemplo": "(−1)ⁿ/n oscila entre 1 y −1"
+     },
+     {
+      "etiqueta": "sucesion_muy_pequeno_es_cero",
+      "error": "Confunde «muy pequeño» con «cero»: cree que los términos llegan a valer el límite.",
+      "ejemplo": "para n grande 1/n = 0"
+     },
+     {
+      "etiqueta": "sucesion_confunde_acercarse_con_llegar",
+      "error": "Cree que estar cerca del límite exige llegar a él.",
+      "ejemplo": "nunca llega a 3 → nunca está a menos de 0,001"
+     },
+     {
+      "etiqueta": "sucesion_09_periodico_menor_que_1",
+      "error": "Cree que 0,999… es menor que 1 por una diferencia «0,000…1».",
+      "ejemplo": "1 − 0,999… = 0,000…1"
+     },
+     {
+      "etiqueta": "sucesion_cree_que_hay_un_real_siguiente",
+      "error": "Cree que hay un real inmediatamente anterior o posterior a otro (ignora la densidad).",
+      "ejemplo": "0,999… es el real anterior a 1"
+     },
+     {
+      "etiqueta": "sucesion_aproximacion_como_igualdad",
+      "error": "Justifica una igualdad exacta con un redondeo.",
+      "ejemplo": "0,999… = 1 porque se redondea"
+     },
+     {
+      "etiqueta": "aproximacion_olvida_la_potencia",
+      "error": "Al acotar el error, despeja sin la potencia de n.",
+      "ejemplo": "1/n² < 0,001 → n > 1000"
+     },
+     {
+      "etiqueta": "aproximacion_redondea_hacia_abajo",
+      "error": "Toma el entero anterior a la cota, que no la cumple.",
+      "ejemplo": "n² > 1000 → n = 31"
+     }
+    ],
+    "error y precisión": [
+     {
+      "etiqueta": "error_relativo_sin_dividir",
+      "error": "Da el error absoluto como si fuera el relativo.",
+      "ejemplo": "0,04 m → 0,04 %"
+     },
+     {
+      "etiqueta": "error_porcentaje_sin_por_cien",
+      "error": "Escribe el error relativo decimal con el signo %, sin multiplicar por 100.",
+      "ejemplo": "0,016 → 0,016 %"
+     },
+     {
+      "etiqueta": "error_coma_desplazada",
+      "error": "Corre la coma decimal un lugar al pasar a porcentaje.",
+      "ejemplo": "0,016 → 16 %"
+     },
+     {
+      "etiqueta": "error_precision_es_exactitud",
+      "error": "Cree que medidas muy parecidas entre sí son por eso exactas.",
+      "ejemplo": "9,52; 9,53; 9,52 → exacta"
+     },
+     {
+      "etiqueta": "error_exactitud_es_precision",
+      "error": "Llama precisión a la cercanía del promedio al valor real.",
+      "ejemplo": "promedio 9,81 → precisa"
+     },
+     {
+      "etiqueta": "error_exacto_exige_valor_igual",
+      "error": "Cree que una medida es exacta solo si coincide con el valor real.",
+      "ejemplo": "exacta solo si da 9,78"
+     },
+     {
+      "etiqueta": "error_cota_de_redondeo_doble",
+      "error": "Cree que redondear a la décima deja un error de una décima.",
+      "ejemplo": "12,4 → entre 12,3 y 12,5"
+     },
+     {
+      "etiqueta": "error_redondeo_como_truncar",
+      "error": "Trata el redondeo como cortar cifras.",
+      "ejemplo": "12,4 → entre 12,4 y 12,5"
+     },
+     {
+      "etiqueta": "error_redondeo_es_valor_exacto",
+      "error": "Toma un valor redondeado como exacto.",
+      "ejemplo": "12,4 → exactamente 12,4"
+     },
+     {
+      "etiqueta": "error_multiplica_errores_en_producto",
+      "error": "En un producto multiplica las cotas de error entre sí.",
+      "ejemplo": "0,1 · 0,1 = 0,01"
+     },
+     {
+      "etiqueta": "error_suma_errores_en_producto",
+      "error": "En un producto suma las cotas absolutas como en una suma.",
+      "ejemplo": "0,1 + 0,1 = 0,2"
+     },
+     {
+      "etiqueta": "error_cota_caso_favorable",
+      "error": "Para acotar toma el caso más favorable en lugar del peor.",
+      "ejemplo": "40 − 38,71 = 1,29"
+     },
+     {
+      "etiqueta": "error_resta_errores_en_resta",
+      "error": "En una resta resta también las cotas de error.",
+      "ejemplo": "(125 ± 2) − (118 ± 2) = 7 ± 0"
+     },
+     {
+      "etiqueta": "error_resultado_hereda_un_error",
+      "error": "Cree que el resultado conserva la cota de una de las medidas.",
+      "ejemplo": "7 ± 2"
+     },
+     {
+      "etiqueta": "error_relativo_se_conserva",
+      "error": "Cree que el error relativo no cambia al operar.",
+      "ejemplo": "4/7 < 2 %"
+     },
+     {
+      "etiqueta": "error_redondea_n_hacia_abajo",
+      "error": "Al despejar n de una desigualdad redondea hacia abajo y no alcanza la tolerancia.",
+      "ejemplo": "2^k > 100 → k = 6"
+     },
+     {
+      "etiqueta": "error_reduccion_lineal",
+      "error": "Cree que cada paso quita una cantidad fija en lugar de dividir.",
+      "ejemplo": "1 → 0,01 en 100 pasos"
+     },
+     {
+      "etiqueta": "error_pasos_como_decimales",
+      "error": "Iguala el número de pasos al número de cifras decimales pedidas.",
+      "ejemplo": "0,01 → 2 pasos"
+     },
+     {
+      "etiqueta": "error_mas_cifras_mas_exacto",
+      "error": "Cree que más cifras en la pantalla dan un resultado más exacto.",
+      "ejemplo": "31,4159265 cm"
+     },
+     {
+      "etiqueta": "error_precision_la_da_la_constante",
+      "error": "Cree que la precisión del resultado la fija la constante y no la medida.",
+      "ejemplo": "π tiene muchas cifras → 31,42"
+     },
+     {
+      "etiqueta": "error_redondeo_excesivo",
+      "error": "Redondea mucho más de lo que pide la cota de error.",
+      "ejemplo": "31,4 ± 0,16 → 30"
+     }
+    ],
+    "cálculo de límites": [
+     {
+      "etiqueta": "lim_cero_sobre_cero_no_existe",
+      "error": "Concluye que el límite no existe porque al sustituir da 0/0.",
+      "ejemplo": "(√x − 2)/(x − 4) en 4 → no existe"
+     },
+     {
+      "etiqueta": "lim_numerador_cero_es_cero",
+      "error": "Ve el numerador en 0 y concluye que el límite es 0.",
+      "ejemplo": "√4 − 2 = 0 → límite 0"
+     },
+     {
+      "etiqueta": "lim_simplifica_mal_la_raiz",
+      "error": "Al simplificar con raíces pierde un factor.",
+      "ejemplo": "1/(√x + 2) → 1/2"
+     }
+    ],
+    "límites al infinito y asíntotas": [
+     {
+      "etiqueta": "asint_no_simplifica_hueco",
+      "error": "Toma como asíntota vertical un cero del denominador que se cancela (un hueco).",
+      "ejemplo": "x(x+3)/((x−3)(x+3)) → AV x = −3"
+     },
+     {
+      "etiqueta": "asint_horizontal_grados_mal",
+      "error": "Con grados iguales da y = 0 como asíntota horizontal.",
+      "ejemplo": "(x² + 3x)/(x² − 9) → y = 0"
+     },
+     {
+      "etiqueta": "asint_oblicua_sin_diferencia_de_grado",
+      "error": "Busca una oblicua aunque los grados sean iguales.",
+      "ejemplo": "→ y = x + 3"
+     }
+    ],
+    "continuidad": [
+     {
+      "etiqueta": "cont_despeje_con_signo_errado",
+      "error": "Al igualar los trozos pasa un término sin cambiar el signo.",
+      "ejemplo": "2a + 1 = 4 − a → a = 3"
+     },
+     {
+      "etiqueta": "cont_trozos_de_distinto_tipo",
+      "error": "Cree que trozos de familias distintas no pueden empalmar.",
+      "ejemplo": "recta y parábola → nunca continua"
+     },
+     {
+      "etiqueta": "cont_trozos_continuos_basta",
+      "error": "Cree que si cada trozo es continuo la función lo es.",
+      "ejemplo": "cualquier a"
+     }
+    ]
+   }
+  },
+  "Ángulos y su medida": {
+   "nivel": "N1",
+   "grado": "10",
+   "subtemas": {
+    "arco y sector": [
+     {
+      "etiqueta": "arco_con_angulo_en_grados",
+      "error": "Usa el ángulo en grados en s = rθ o en A = ½r²θ, sin pasarlo a radianes.",
+      "ejemplo": "r = 2, θ = 60° → s = 120"
+     },
+     {
+      "etiqueta": "sector_olvida_el_medio",
+      "error": "Calcula el área del sector como r²θ, sin el factor ½.",
+      "ejemplo": "r = 3, θ = π/3 → A = 3π"
+     },
+     {
+      "etiqueta": "sector_con_radio_sin_cuadrado",
+      "error": "Usa r en vez de r² en el área del sector.",
+      "ejemplo": "r = 3, θ = π/3 → A = π/2"
+     },
+     {
+      "etiqueta": "arco_confundido_con_area_sector",
+      "error": "Da la longitud del arco cuando se pide el área del sector, o al revés.",
+      "ejemplo": "se pide el área y da rθ"
+     }
+    ],
+    "ángulo de referencia y coterminales": [
+     {
+      "etiqueta": "referencia_medida_desde_el_eje_y",
+      "error": "Mide el ángulo de referencia hasta el eje y y no hasta el eje x.",
+      "ejemplo": "120° → 30°"
+     },
+     {
+      "etiqueta": "referencia_con_la_regla_de_otro_cuadrante",
+      "error": "Aplica la resta de otro cuadrante (180° − θ, θ − 180° o 360° − θ) sin mirar dónde cae el ángulo.",
+      "ejemplo": "300° → 300° − 180° = 120°"
+     },
+     {
+      "etiqueta": "coterminal_suma_media_vuelta",
+      "error": "Suma o resta media vuelta (180° o π) en vez de una vuelta entera.",
+      "ejemplo": "50° → 230°; π/3 → 4π/3"
+     },
+     {
+      "etiqueta": "coterminal_no_reduce_todas_las_vueltas",
+      "error": "Quita una sola vuelta a un ángulo de varias vueltas y no llega al intervalo pedido.",
+      "ejemplo": "800° → 440° como coterminal en [0°, 360°)"
+     }
+    ],
+    "velocidad angular": [
+     {
+      "etiqueta": "velocidad_lineal_sin_el_radio",
+      "error": "Toma la velocidad angular como si fuera la lineal, sin multiplicar por el radio.",
+      "ejemplo": "ω = 4 rad/s, r = 0,5 m → v = 4 m/s"
+     },
+     {
+      "etiqueta": "velocidad_lineal_divide_por_el_radio",
+      "error": "Divide entre el radio donde va multiplicar (v = ω/r, o ω = v·r).",
+      "ejemplo": "ω = 4 rad/s, r = 0,5 m → v = 8 m/s"
+     },
+     {
+      "etiqueta": "rpm_sin_pasar_a_radianes",
+      "error": "Usa las revoluciones como si fueran radianes: olvida el factor 2π.",
+      "ejemplo": "30 rpm → ω = 30 rad/min"
+     },
+     {
+      "etiqueta": "poleas_con_la_misma_velocidad_angular",
+      "error": "Cree que dos poleas unidas por una banda (o dos engranajes en contacto) giran con la misma velocidad angular; lo que comparten es la velocidad lineal del borde.",
+      "ejemplo": "poleas de radio 10 y 5 cm: si una va a 20 rpm, la otra también"
+     }
+    ]
+   }
+  },
+  "Identidades y ecuaciones trigonométricas": {
+   "nivel": "N3",
+   "grado": "10",
+   "subtemas": {
+    "suma y diferencia de ángulos": [
+     {
+      "etiqueta": "razon_de_suma_se_distribuye",
+      "error": "Reparte la razón sobre la suma: sen(A + B) = sen A + sen B.",
+      "ejemplo": "sen 75° = sen 45° + sen 30°"
+     },
+     {
+      "etiqueta": "coseno_de_suma_con_signo_mas",
+      "error": "Pone + en cos(A + B) = cos A·cos B − sen A·sen B (o − en la diferencia).",
+      "ejemplo": "cos(A + B) = cos A·cos B + sen A·sen B"
+     },
+     {
+      "etiqueta": "seno_de_suma_con_productos_de_coseno",
+      "error": "Escribe el seno de la suma con la forma del coseno.",
+      "ejemplo": "sen(A + B) = cos A·cos B − sen A·sen B"
+     },
+     {
+      "etiqueta": "tangente_de_suma_signo_del_denominador",
+      "error": "Pone 1 + tan A·tan B en el denominador de tan(A + B).",
+      "ejemplo": "tan(A + B) = (tan A + tan B)/(1 + tan A·tan B)"
+     }
+    ],
+    "ángulo doble y medio": [
+     {
+      "etiqueta": "angulo_doble_es_el_doble_de_la_razon",
+      "error": "Cree que la razón del ángulo doble es el doble de la razón.",
+      "ejemplo": "sen 60° = 2·sen 30° = 1"
+     },
+     {
+      "etiqueta": "coseno_doble_con_suma_de_cuadrados",
+      "error": "Escribe cos 2x = cos²x + sen²x.",
+      "ejemplo": "cos 2x = 1"
+     },
+     {
+      "etiqueta": "angulo_medio_es_la_mitad_de_la_razon",
+      "error": "Cree que la razón del ángulo medio es la mitad de la razón.",
+      "ejemplo": "sen 15° = ½·sen 30°"
+     },
+     {
+      "etiqueta": "angulo_medio_signo_sin_mirar_el_cuadrante",
+      "error": "Toma el signo + de la raíz sin mirar en qué cuadrante cae x/2.",
+      "ejemplo": "x/2 en el II cuadrante y cos(x/2) = +√((1 + cos x)/2)"
+     },
+     {
+      "etiqueta": "angulo_medio_formulas_intercambiadas",
+      "error": "Usa (1 + cos x)/2 para el seno del ángulo medio y (1 − cos x)/2 para el coseno.",
+      "ejemplo": "sen²(x/2) = (1 + cos x)/2"
+     }
+    ],
+    "verificación de identidades": [
+     {
+      "etiqueta": "cuadrado_de_suma_sin_doble_producto",
+      "error": "Eleva al cuadrado una suma sin el doble producto.",
+      "ejemplo": "(sen x + cos x)² = sen²x + cos²x = 1"
+     },
+     {
+      "etiqueta": "simplifica_un_termino_de_una_suma",
+      "error": "Cancela un término de una suma como si fuera un factor.",
+      "ejemplo": "(sen x + cos x)/sen x = cos x"
+     },
+     {
+      "etiqueta": "pitagorica_con_la_reciproca_equivocada",
+      "error": "Usa la identidad pitagórica con la recíproca que no va.",
+      "ejemplo": "1 + tan²x = csc²x"
+     },
+     {
+      "etiqueta": "opera_los_dos_lados_como_ecuacion",
+      "error": "Da por demostrada una identidad tras operar los dos lados como en una ecuación (elevar al cuadrado, multiplicar en cruz) y llegar a algo cierto.",
+      "ejemplo": "de sen x = √(1 − cos²x), al cuadrado: sen²x = 1 − cos²x; «queda demostrada para todo x»"
+     },
+     {
+      "etiqueta": "un_valor_que_cumple_prueba_la_identidad",
+      "error": "Toma un valor de x en que la igualdad se cumple como prueba de que es identidad.",
+      "ejemplo": "vale en x = 0, luego es identidad"
      }
     ]
    }

@@ -1,0 +1,142 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Límites y continuidad",
+      "subtopic": "sucesiones y aproximación",
+      "content": "¿Cuál es el término general de la sucesión $3,\\ 7,\\ 11,\\ 15,\\ \\dots$ (con $n=1,2,3,\\dots$)?",
+      "options": [
+        "$a_n=3\\cdot 4^{\\,n-1}$",
+        "$a_n=4n-1$",
+        "$a_n=4n+3$",
+        "$a_n=n+4$"
+      ],
+      "correct_option": "$a_n=4n-1$",
+      "difficulty": 750,
+      "demanda": "rutina",
+      "distractores": {
+        "$a_n=4n+3$": "sucesion_termino_general_desfasado",
+        "$a_n=n+4$": "sucesion_suma_la_diferencia_a_n",
+        "$a_n=3\\cdot 4^{\\,n-1}$": "sucesion_aritmetica_como_geometrica"
+      },
+      "solucion": "Cada término suma $4$ al anterior: $a_n=3+4(n-1)=4n-1$. Comprobación: $a_1=3$, $a_2=7$, $a_4=15$. $4n+3$ empieza en $7$; $3\\cdot4^{n-1}$ da $3, 12, 48$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Límites y continuidad",
+      "subtopic": "sucesiones y aproximación",
+      "content": "Para $a_n=\\dfrac{2n-1}{n+1}$ se calcularon algunos términos.\n\n| $n$ | $1$ | $10$ | $100$ | $1000$ |\n|---|---|---|---|---|\n| $a_n$ | $0{,}5$ | $1{,}727$ | $1{,}970$ | $1{,}997$ |\n\n¿Hacia qué valor tiende $a_n$?",
+      "options": [
+        "$1{,}997$",
+        "A ningún número: crece siempre, así que crece sin límite.",
+        "$1$",
+        "$2$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 850,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$1{,}997$": "sucesion_tiende_al_ultimo_termino_calculado",
+        "A ningún número: crece siempre, así que crece sin límite.": "sucesion_crece_entonces_diverge",
+        "$1$": "sucesion_infinito_entre_infinito_es_uno"
+      },
+      "solucion": "Los términos crecen pero cada vez menos: $1{,}727$, $1{,}970$, $1{,}997$… se acercan a $2$. Dividiendo entre $n$: $a_n=\\dfrac{2-1/n}{1+1/n}$, y como $1/n$ se acerca a $0$, $a_n$ se acerca a $\\tfrac21=2$. $1{,}997$ es solo el último término calculado; que crezca no impide que se acerque a un número.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Límites y continuidad",
+      "subtopic": "sucesiones y aproximación",
+      "content": "Una pelota se suelta desde $2$ m de altura y, en cada rebote, sube el $60\\,\\%$ de la altura anterior. ¿Qué altura alcanza después del quinto rebote?",
+      "options": [
+        "$\\approx 0{,}156$ m",
+        "$\\approx 0{,}259$ m",
+        "$\\approx 0{,}020$ m",
+        "$6$ m"
+      ],
+      "correct_option": "$\\approx 0{,}156$ m",
+      "difficulty": 1000,
+      "demanda": "modelacion",
+      "distractores": {
+        "$\\approx 0{,}259$ m": "sucesion_termino_general_desfasado",
+        "$\\approx 0{,}020$ m": "sucesion_usa_la_razon_de_perdida",
+        "$6$ m": "sucesion_multiplica_razon_por_n"
+      },
+      "solucion": "Después del rebote $n$ la altura es $h_n=2\\cdot 0{,}6^n$ (una sucesión geométrica de razón $0{,}6$). $h_5=2\\cdot 0{,}6^5=2\\cdot 0{,}07776\\approx 0{,}156$ m. $0{,}259$ m es $h_4$; $0{,}020$ m usa $0{,}4$, la parte que se pierde.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Límites y continuidad",
+      "subtopic": "sucesiones y aproximación",
+      "content": "Juan dice: «$0{,}999\\ldots$ (con nueves sin fin) es menor que $1$, porque siempre le falta un poquito». ¿Qué se le responde?",
+      "options": [
+        "Son iguales, porque $0{,}999\\ldots$ se redondea a $1$.",
+        "Son iguales: $0{,}9;\\ 0{,}99;\\ 0{,}999;\\ \\dots$ tiende a $1$, y $0{,}999\\ldots$ es ese límite; su distancia a $1$ es menor que cualquier número positivo, así que es $0$.",
+        "Tiene razón: la diferencia con $1$ es $0{,}000\\ldots 1$.",
+        "Tiene razón: $0{,}999\\ldots$ es el número real más grande que es menor que $1$."
+      ],
+      "correct_option": "Son iguales: $0{,}9;\\ 0{,}99;\\ 0{,}999;\\ \\dots$ tiende a $1$, y $0{,}999\\ldots$ es ese límite; su distancia a $1$ es menor que cualquier número positivo, así que es $0$.",
+      "difficulty": 1150,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: la diferencia con $1$ es $0{,}000\\ldots 1$.": "sucesion_09_periodico_menor_que_1",
+        "Tiene razón: $0{,}999\\ldots$ es el número real más grande que es menor que $1$.": "sucesion_cree_que_hay_un_real_siguiente",
+        "Son iguales, porque $0{,}999\\ldots$ se redondea a $1$.": "sucesion_aproximacion_como_igualdad"
+      },
+      "solucion": "$1-0{,}9=0{,}1$, $1-0{,}99=0{,}01$, $1-0{,}999=0{,}001$: la distancia a $1$ se hace menor que cualquier número positivo que se elija. Un número fijo menor que $1$ tendría una distancia fija, así que $0{,}999\\ldots=1$ exactamente, no por redondeo. Tampoco existe «el real más grande menor que $1$»: entre dos reales distintos siempre hay otro (densidad), y «$0{,}000\\ldots1$» no es un número: no hay un último nueve.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Límites y continuidad",
+      "subtopic": "sucesiones y aproximación",
+      "content": "Para la sucesión $a_n=\\dfrac{(-1)^n}{n}$, Ana afirma: «no tiende a ningún número, porque sus términos cambian de signo». ¿Qué se le responde?",
+      "options": [
+        "Tiene razón: una sucesión que alterna de signo nunca tiene límite.",
+        "No tiene razón: tiende a $1$ y a $-1$ a la vez, uno por cada signo.",
+        "No tiene razón: tiende a $0$, porque para $n$ muy grande sus términos valen $0$.",
+        "No tiene razón: tiende a $0$, porque aunque alterna de signo, su distancia a $0$, $\\tfrac1n$, se hace tan pequeña como se quiera."
+      ],
+      "correct_option": "No tiene razón: tiende a $0$, porque aunque alterna de signo, su distancia a $0$, $\\tfrac1n$, se hace tan pequeña como se quiera.",
+      "difficulty": 1250,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: una sucesión que alterna de signo nunca tiene límite.": "sucesion_alterna_entonces_no_converge",
+        "No tiene razón: tiende a $1$ y a $-1$ a la vez, uno por cada signo.": "sucesion_ignora_el_denominador",
+        "No tiene razón: tiende a $0$, porque para $n$ muy grande sus términos valen $0$.": "sucesion_muy_pequeno_es_cero"
+      },
+      "solucion": "Los términos son $-1,\\ \\tfrac12,\\ -\\tfrac13,\\ \\tfrac14,\\dots$: saltan de un lado al otro de $0$, pero $|a_n|=\\tfrac1n$ es menor que $0{,}01$ desde $n=101$, menor que $0{,}0001$ desde $n=10\\,001$, y así: tiende a $0$. Ningún término vale $0$; se acercan sin llegar. $(-1)^n$ sola sí oscila entre $1$ y $-1$, pero aquí se divide entre $n$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Límites y continuidad",
+      "subtopic": "sucesiones y aproximación",
+      "content": "La sucesión $a_n=3+\\dfrac{1}{n^2}$ tiende a $3$. ¿Desde qué valor de $n$ todos sus términos están a menos de $0{,}001$ de $3$?",
+      "options": [
+        "Desde $n=32$",
+        "Desde $n=1000$",
+        "Desde $n=31$",
+        "Desde ninguno: los términos nunca llegan a $3$."
+      ],
+      "correct_option": "Desde $n=32$",
+      "difficulty": 1200,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Desde $n=1000$": "aproximacion_olvida_la_potencia",
+        "Desde $n=31$": "aproximacion_redondea_hacia_abajo",
+        "Desde ninguno: los términos nunca llegan a $3$.": "sucesion_confunde_acercarse_con_llegar"
+      },
+      "solucion": "La distancia a $3$ es $a_n-3=\\dfrac{1}{n^2}$. Se pide $\\dfrac{1}{n^2}<0{,}001$, es decir, $n^2>1000$. $31^2=961$ no basta y $32^2=1024$ sí, y para $n$ mayores la distancia es aún menor: desde $n=32$. Que nunca lleguen a $3$ no importa: se pide estar cerca, no llegar.",
+      "fuente": "propia"
+    }
+  ]
+}

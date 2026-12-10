@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Un rectángulo tiene un vértice en el origen, dos lados sobre los ejes positivos y el vértice opuesto sobre la recta $\\dfrac x6+\\dfrac y4=1$. ¿Cuál es la mayor área que puede tener?",
+      "options": [
+        "$6$",
+        "$12$",
+        "$24$",
+        "$\\frac{144}{25}$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1350,
+      "distractores": {
+        "$12$": "Da el área del triángulo bajo la recta",
+        "$24$": "Multiplica los dos cortes con los ejes",
+        "$\\frac{144}{25}$": "Supone que el rectángulo óptimo es un cuadrado"
+      },
+      "solucion": "Con el vértice en $(x,y)$, el área es $xy$ y $\\dfrac x6+\\dfrac y4=1$. Por la desigualdad entre medias, $1=\\dfrac x6+\\dfrac y4\\ge2\\sqrt{\\dfrac{xy}{24}}$, así que $xy\\le6$, con igualdad cuando $\\dfrac x6=\\dfrac y4=\\dfrac12$: $x=3$, $y=2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Las tres medianas de un triángulo miden $9$, $12$ y $15$. ¿Cuál es el área del triángulo?",
+      "options": [
+        "$54$",
+        "$72$",
+        "$108$",
+        "$\\frac{81}{2}$"
+      ],
+      "correct_option": "$72$",
+      "difficulty": 1550,
+      "distractores": {
+        "$54$": "Da el área del triángulo de las medianas",
+        "$108$": "Duplica el área del triángulo de las medianas",
+        "$\\frac{81}{2}$": "Invierte la razón cuatro tercios"
+      },
+      "solucion": "Un triángulo con lados iguales a las medianas tiene área $\\frac34$ de la del triángulo original. Aquí ese triángulo es rectángulo ($9^2+12^2=15^2$), de área $\\frac{9\\cdot12}2=54$. Entonces el área pedida es $\\frac43\\cdot54=72$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Dos lados de un triángulo miden $6$ y $8$, y el ángulo entre ellos puede ser cualquiera. ¿Cuál es la mayor área que puede tener el triángulo?",
+      "options": [
+        "$48$",
+        "$12$",
+        "$24$",
+        "$12\\sqrt3$"
+      ],
+      "correct_option": "$24$",
+      "difficulty": 1150,
+      "distractores": {
+        "$48$": "Multiplica los lados sin dividir entre dos",
+        "$12$": "Usa un ángulo de treinta grados",
+        "$12\\sqrt3$": "Supone que el ángulo óptimo es de sesenta grados"
+      },
+      "solucion": "El área es $\\frac12\\cdot6\\cdot8\\operatorname{sen}\\theta=24\\operatorname{sen}\\theta$, y $\\operatorname{sen}\\theta\\le1$, con igualdad en $\\theta=90^\\circ$. La mayor área es $24$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Un octágono regular está inscrito en una circunferencia de radio $1$. ¿Cuál es su área?",
+      "options": [
+        "$\\pi$",
+        "$4$",
+        "$2$",
+        "$2\\sqrt2$"
+      ],
+      "correct_option": "$2\\sqrt2$",
+      "difficulty": 1300,
+      "distractores": {
+        "$\\pi$": "Da el área del círculo",
+        "$4$": "Da el área del cuadrado circunscrito",
+        "$2$": "Da el área del cuadrado inscrito"
+      },
+      "solucion": "Desde el centro, el octágono se parte en $8$ triángulos con dos lados de longitud $1$ y ángulo de $45^\\circ$ entre ellos. Cada uno tiene área $\\frac12\\operatorname{sen}45^\\circ=\\frac{\\sqrt2}4$, y en total $8\\cdot\\frac{\\sqrt2}4=2\\sqrt2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Se parte de un triángulo equilátero de área $1$. En cada paso, sobre el tercio central de cada lado de la figura se pega hacia afuera un triángulo equilátero de lado igual a ese tercio. Si se repite sin fin, ¿a qué valor se acerca el área de la figura?",
+      "options": [
+        "$\\frac85$",
+        "$\\frac43$",
+        "$\\frac95$",
+        "Crece sin límite"
+      ],
+      "correct_option": "$\\frac85$",
+      "difficulty": 1650,
+      "distractores": {
+        "$\\frac43$": "Solo suma el primer paso",
+        "$\\frac95$": "Empieza la serie geométrica en el triángulo inicial",
+        "Crece sin límite": "Confunde el área con el perímetro"
+      },
+      "solucion": "En el paso $k$ se pegan $3\\cdot4^{k-1}$ triángulos, cada uno de área $\\frac1{9^k}$. El área añadida es $\\sum_{k\\ge1}\\frac{3\\cdot4^{k-1}}{9^k}=\\frac13\\sum_{j\\ge0}\\left(\\frac49\\right)^j=\\frac13\\cdot\\frac95=\\frac35$, y el área total tiende a $1+\\frac35=\\frac85$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "En el triángulo $ABC$, el punto $D$ está en $BC$ con $BD:DC=1:2$, y $E$ es el punto medio de $AD$. La recta $BE$ corta a $AC$ en $F$. ¿Cuánto vale $\\dfrac{AF}{FC}$?",
+      "options": [
+        "$\\frac12$",
+        "$\\frac13$",
+        "$1$",
+        "$\\frac14$"
+      ],
+      "correct_option": "$\\frac13$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\frac12$": "Copia la razón de BD a DC",
+        "$1$": "Supone que F es el punto medio",
+        "$\\frac14$": "Da la razón de AF a todo el lado"
+      },
+      "solucion": "Se ponen masas: $2$ en $B$ y $1$ en $C$ para equilibrar en $D$ ($BD:DC=1:2$), que recibe $3$. Como $E$ es punto medio de $AD$, $A$ recibe también $3$. Sobre $AC$, $F$ equilibra $3$ en $A$ y $1$ en $C$: $AF:FC=1:3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Un triángulo rectángulo tiene catetos $3$ y $4$. Se inscribe un cuadrado con un lado sobre la hipotenusa y los otros dos vértices sobre los catetos. ¿Cuánto mide el lado del cuadrado?",
+      "options": [
+        "$\\frac{12}7$",
+        "$\\frac{12}5$",
+        "$\\frac{60}{37}$",
+        "$\\frac52$"
+      ],
+      "correct_option": "$\\frac{60}{37}$",
+      "difficulty": 1500,
+      "distractores": {
+        "$\\frac{12}7$": "Pone el cuadrado en el ángulo recto",
+        "$\\frac{12}5$": "Da la altura sobre la hipotenusa",
+        "$\\frac52$": "Toma la mitad de la hipotenusa"
+      },
+      "solucion": "La altura sobre la hipotenusa es $h=\\frac{12}5$. El lado opuesto del cuadrado corta un triángulo semejante al original, de altura $h-s$ y base $s$: $\\dfrac s5=\\dfrac{h-s}h$. Despejando, $s=\\dfrac{5h}{5+h}=\\dfrac{12}{37/5}=\\dfrac{60}{37}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Dos postes verticales de $6$ m y $3$ m están a $10$ m uno del otro. Se tiende un cable de la punta de cada poste al pie del otro. ¿A qué altura se cruzan los cables?",
+      "options": [
+        "$\\frac92$",
+        "$\\frac32$",
+        "$18$",
+        "$2$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1200,
+      "distractores": {
+        "$\\frac92$": "Promedia las alturas de los postes",
+        "$\\frac32$": "Toma la mitad del poste menor",
+        "$18$": "Multiplica las alturas sin dividir"
+      },
+      "solucion": "Si el cruce está a altura $x$ y a distancias $d_1$ y $d_2$ de los postes, por semejanza $\\dfrac x6=\\dfrac{d_2}{10}$ y $\\dfrac x3=\\dfrac{d_1}{10}$. Sumando, $x\\left(\\dfrac16+\\dfrac13\\right)=1$, y $x=2$. No depende de la distancia entre los postes.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Un trapecio tiene bases $4$ y $12$. Por el punto donde se cortan las diagonales se traza el segmento paralelo a las bases, con extremos en los lados no paralelos. ¿Cuánto mide?",
+      "options": [
+        "$6$",
+        "$8$",
+        "$4\\sqrt3$",
+        "$3$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1500,
+      "distractores": {
+        "$8$": "Promedia las dos bases",
+        "$4\\sqrt3$": "Usa la media geométrica de las bases",
+        "$3$": "Toma solo un lado de la diagonal"
+      },
+      "solucion": "Las diagonales parten el segmento en dos mitades iguales. Por semejanza con la base mayor, cada mitad mide $12\\cdot\\frac4{4+12}=3$, porque el corte de las diagonales las divide en razón $4:12$. El segmento mide $6$: es la media armónica de las bases, $\\frac{2\\cdot4\\cdot12}{16}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Por un punto interior de un triángulo se trazan las paralelas a los tres lados. Quedan tres triángulos pequeños, de áreas $4$, $9$ y $16$, y tres paralelogramos. ¿Cuál es el área del triángulo grande?",
+      "options": [
+        "$29$",
+        "$81$",
+        "$52$",
+        "$841$"
+      ],
+      "correct_option": "$81$",
+      "difficulty": 1450,
+      "distractores": {
+        "$29$": "Suma solo los tres triángulos pequeños",
+        "$52$": "Cuenta solo los tres paralelogramos",
+        "$841$": "Eleva al cuadrado la suma de las áreas"
+      },
+      "solucion": "Cada triángulo pequeño es semejante al grande, con razón $\\frac{\\sqrt{a_i}}{\\sqrt S}$. Sus lados sobre un mismo lado del triángulo grande lo cubren junto con los paralelogramos, y las razones suman $1$: $\\sqrt S=2+3+4=9$, así que $S=81$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Desde un punto $P$ exterior a una circunferencia se traza una tangente $PT$ con $PT=6$, y una secante que corta a la circunferencia en $A$ y $B$, con $PA=4$ y $A$ entre $P$ y $B$. ¿Cuánto mide $PB$?",
+      "options": [
+        "$2$",
+        "$5$",
+        "$9$",
+        "$24$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1250,
+      "distractores": {
+        "$2$": "Resta PA de la tangente",
+        "$5$": "Promedia PA y la tangente",
+        "$24$": "Multiplica PT por PA sin despejar"
+      },
+      "solucion": "Por la potencia del punto, $PT^2=PA\\cdot PB$: $36=4\\cdot PB$, y $PB=9$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "El triángulo equilátero $ABC$ está inscrito en una circunferencia, y $P$ es un punto del arco $BC$ que no contiene a $A$, con $PB=3$ y $PC=5$. ¿Cuánto mide $PA$?",
+      "options": [
+        "$4$",
+        "$\\sqrt{34}$",
+        "$2$",
+        "$8$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 1450,
+      "distractores": {
+        "$4$": "Promedia las dos distancias",
+        "$\\sqrt{34}$": "Aplica Pitágoras a las dos distancias",
+        "$2$": "Resta las dos distancias"
+      },
+      "solucion": "$ABPC$ es un cuadrilátero inscrito, y el teorema de Ptolomeo dice $PA\\cdot BC=PB\\cdot AC+PC\\cdot AB$. Como $AB=BC=CA$, se simplifica: $PA=PB+PC=8$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "$AB$ es un diámetro de una circunferencia y $C$ un punto de ella con $\\angle CAB=25^\\circ$. La tangente en $C$ corta a la prolongación de $AB$, más allá de $B$, en $P$. ¿Cuánto mide $\\angle CPA$?",
+      "options": [
+        "$40^\\circ$",
+        "$25^\\circ$",
+        "$65^\\circ$",
+        "$50^\\circ$"
+      ],
+      "correct_option": "$40^\\circ$",
+      "difficulty": 1350,
+      "distractores": {
+        "$25^\\circ$": "Copia el ángulo dado",
+        "$65^\\circ$": "Da el ángulo ABC",
+        "$50^\\circ$": "Duplica el ángulo inscrito"
+      },
+      "solucion": "Como $AB$ es diámetro, $\\angle ACB=90^\\circ$ y $\\angle ABC=65^\\circ$. El ángulo entre la tangente y la cuerda $CB$ es igual al inscrito $\\angle CAB=25^\\circ$. En el triángulo $CBP$, $\\angle CBP=180^\\circ-65^\\circ=115^\\circ$, y $\\angle CPB=180^\\circ-115^\\circ-25^\\circ=40^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Un triángulo tiene lados $5$, $5$ y $6$. ¿Cuál es el radio de la circunferencia que pasa por sus tres vértices?",
+      "options": [
+        "$3$",
+        "$\\frac{25}8$",
+        "$4$",
+        "$\\frac{25}4$"
+      ],
+      "correct_option": "$\\frac{25}8$",
+      "difficulty": 1400,
+      "distractores": {
+        "$3$": "Supone que el lado mayor es un diámetro",
+        "$4$": "Toma la altura sobre la base como radio",
+        "$\\frac{25}4$": "Olvida dividir entre dos"
+      },
+      "solucion": "La altura sobre el lado $6$ mide $4$ y el área es $12$. Con $R=\\dfrac{abc}{4K}$: $R=\\dfrac{5\\cdot5\\cdot6}{48}=\\dfrac{25}8$. También: el centro está sobre la altura, a distancia $4-R$ de la base, y $R^2=3^2+(4-R)^2$ da $R=\\frac{25}8$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Dos circunferencias de radios $4$ y $9$ son tangentes exteriormente. Una recta tangente a ambas y que no pasa entre ellas las toca en $A$ y en $B$. ¿Cuánto mide $AB$?",
+      "options": [
+        "$13$",
+        "$5$",
+        "$12$",
+        "$\\sqrt{97}$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 1300,
+      "distractores": {
+        "$13$": "Suma los dos radios",
+        "$5$": "Resta los dos radios",
+        "$\\sqrt{97}$": "Aplica Pitágoras a los radios"
+      },
+      "solucion": "Los centros distan $4+9=13$. Los radios a $A$ y $B$ son perpendiculares a la tangente; trazando la paralela a $AB$ por el centro menor queda un triángulo rectángulo de hipotenusa $13$ y cateto $9-4=5$. Entonces $AB=\\sqrt{13^2-5^2}=12$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "¿Cuánto vale $\\operatorname{sen}15^\\circ\\cos15^\\circ$?",
+      "options": [
+        "$\\frac12$",
+        "$\\frac{\\sqrt3}4$",
+        "$\\frac{\\sqrt6-\\sqrt2}4$",
+        "$\\frac14$"
+      ],
+      "correct_option": "$\\frac14$",
+      "difficulty": 1300,
+      "distractores": {
+        "$\\frac12$": "Olvida dividir el seno del doble entre dos",
+        "$\\frac{\\sqrt3}4$": "Usa el coseno de treinta grados",
+        "$\\frac{\\sqrt6-\\sqrt2}4$": "Calcula solo el seno de quince grados"
+      },
+      "solucion": "Como $\\operatorname{sen}2\\theta=2\\operatorname{sen}\\theta\\cos\\theta$, se tiene $\\operatorname{sen}15^\\circ\\cos15^\\circ=\\frac12\\operatorname{sen}30^\\circ=\\frac14$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "¿Cuánto vale $\\tan75^\\circ$?",
+      "options": [
+        "$2+\\sqrt3$",
+        "$2-\\sqrt3$",
+        "$\\frac{3+\\sqrt3}3$",
+        "$\\sqrt3$"
+      ],
+      "correct_option": "$2+\\sqrt3$",
+      "difficulty": 1350,
+      "distractores": {
+        "$2-\\sqrt3$": "Da la tangente de quince grados",
+        "$\\frac{3+\\sqrt3}3$": "Suma las tangentes de cuarenta y cinco y treinta",
+        "$\\sqrt3$": "Usa la tangente de sesenta grados"
+      },
+      "solucion": "Con $75^\\circ=45^\\circ+30^\\circ$: $\\tan75^\\circ=\\dfrac{1+\\frac1{\\sqrt3}}{1-\\frac1{\\sqrt3}}=\\dfrac{\\sqrt3+1}{\\sqrt3-1}=\\dfrac{(\\sqrt3+1)^2}2=2+\\sqrt3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Un cuadro de $2$ m de alto cuelga en una pared con su borde inferior $1$ m por encima de los ojos de una persona. ¿A qué distancia horizontal de la pared debe pararse para ver el cuadro con el mayor ángulo posible?",
+      "options": [
+        "$1$ m",
+        "$\\sqrt3$ m",
+        "$2$ m",
+        "$3$ m"
+      ],
+      "correct_option": "$\\sqrt3$ m",
+      "difficulty": 1600,
+      "distractores": {
+        "$1$ m": "Iguala la distancia a la altura del borde inferior",
+        "$2$ m": "Iguala la distancia a la altura del cuadro",
+        "$3$ m": "Multiplica las alturas sin sacar la raíz"
+      },
+      "solucion": "A distancia $x$, el ángulo es $\\theta=\\arctan\\frac3x-\\arctan\\frac1x$, y $\\tan\\theta=\\dfrac{\\frac3x-\\frac1x}{1+\\frac3{x^2}}=\\dfrac2{x+\\frac3x}$. Es máximo cuando $x+\\frac3x$ es mínimo, y por la desigualdad entre medias eso pasa en $x=\\sqrt3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "¿Cuántos triángulos no congruentes entre sí cumplen $A=30^\\circ$, $a=7$ y $b=10$, donde $a$ es el lado opuesto al ángulo $A$ y $b$ el opuesto a $B$?",
+      "options": [
+        "$1$",
+        "$0$",
+        "$2$",
+        "Infinitos"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1400,
+      "distractores": {
+        "$1$": "Olvida el caso ambiguo del seno",
+        "$0$": "Cree que el lado opuesto debe ser mayor",
+        "Infinitos": "Cree que faltan datos para fijarlo"
+      },
+      "solucion": "Por el teorema del seno, $\\operatorname{sen}B=\\dfrac{10\\operatorname{sen}30^\\circ}7=\\dfrac57<1$. Hay dos ángulos con ese seno, uno agudo y otro obtuso, y ambos suman con $A$ menos de $180^\\circ$. Son dos triángulos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "En un triángulo $ABC$, $\\tan A=\\frac12$ y $\\tan B=\\frac13$. ¿Cuánto vale $\\tan C$?",
+      "options": [
+        "$1$",
+        "$\\frac56$",
+        "$\\frac16$",
+        "$-1$"
+      ],
+      "correct_option": "$-1$",
+      "difficulty": 1450,
+      "distractores": {
+        "$1$": "Olvida el signo del suplemento",
+        "$\\frac56$": "Suma las dos tangentes",
+        "$\\frac16$": "Multiplica las dos tangentes"
+      },
+      "solucion": "$\\tan(A+B)=\\dfrac{\\frac12+\\frac13}{1-\\frac16}=1$, así que $A+B=45^\\circ$ y $C=135^\\circ$. Entonces $\\tan C=-\\tan(A+B)=-1$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "Los números reales $x$, $y$ cumplen $3x+4y=20$. ¿Cuál es el menor valor posible de $x^2+y^2$?",
+      "options": [
+        "$16$",
+        "$4$",
+        "$\\frac{400}9$",
+        "$20$"
+      ],
+      "correct_option": "$16$",
+      "difficulty": 1350,
+      "distractores": {
+        "$4$": "Da la distancia en vez de su cuadrado",
+        "$\\frac{400}9$": "Prueba solo el punto sobre el eje",
+        "$20$": "Iguala la expresión al término independiente"
+      },
+      "solucion": "$x^2+y^2$ es el cuadrado de la distancia del origen al punto $(x,y)$ de la recta. La menor distancia del origen a la recta es $\\dfrac{20}{\\sqrt{3^2+4^2}}=4$, así que el mínimo es $16$, en $\\left(\\frac{12}5,\\frac{16}5\\right)$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "Las asíntotas de una hipérbola con focos sobre el eje $x$ son las rectas $y=\\pm2x$. ¿Cuál es su excentricidad?",
+      "options": [
+        "$\\frac{\\sqrt5}2$",
+        "$\\sqrt5$",
+        "$2$",
+        "$\\sqrt3$"
+      ],
+      "correct_option": "$\\sqrt5$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\frac{\\sqrt5}2$": "Invierte la razón entre los semiejes",
+        "$2$": "Toma la pendiente como excentricidad",
+        "$\\sqrt3$": "Resta en vez de sumar"
+      },
+      "solucion": "Para $\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1$ las asíntotas son $y=\\pm\\dfrac bax$, así que $b=2a$. Entonces $c^2=a^2+b^2=5a^2$ y $e=\\dfrac ca=\\sqrt5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "Sean $A=(0,0)$ y $B=(3,0)$. Los puntos $P$ del plano con $PA=2\\,PB$ forman una circunferencia. ¿Cuál es su radio?",
+      "options": [
+        "$\\frac32$",
+        "$1$",
+        "$2$",
+        "$4$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1500,
+      "distractores": {
+        "$\\frac32$": "Toma la mitad del segmento AB",
+        "$1$": "Toma la distancia de B al punto más cercano",
+        "$4$": "Da la abscisa del centro"
+      },
+      "solucion": "$x^2+y^2=4\\left((x-3)^2+y^2\\right)$ se simplifica a $x^2+y^2-8x+12=0$, es decir $(x-4)^2+y^2=4$: centro $(4,0)$ y radio $2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "En un cubo, desde un mismo vértice salen las diagonales de dos caras distintas. ¿Qué ángulo forman?",
+      "options": [
+        "$90^\\circ$",
+        "$45^\\circ$",
+        "$30^\\circ$",
+        "$60^\\circ$"
+      ],
+      "correct_option": "$60^\\circ$",
+      "difficulty": 1350,
+      "distractores": {
+        "$90^\\circ$": "Supone que son perpendiculares como las aristas",
+        "$45^\\circ$": "Da el ángulo entre la diagonal y una arista",
+        "$30^\\circ$": "Usa el seno en vez del coseno"
+      },
+      "solucion": "Con el vértice en el origen y aristas $1$, las diagonales son $(1,1,0)$ y $(1,0,1)$. Su producto punto es $1$ y cada una mide $\\sqrt2$: $\\cos\\theta=\\frac12$, $\\theta=60^\\circ$. También: los extremos y el vértice forman un triángulo equilátero de lado $\\sqrt2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "¿Cuál es la menor distancia entre un punto de la parábola $y=x^2$ y un punto de la recta $y=x-1$?",
+      "options": [
+        "$\\frac{3\\sqrt2}8$",
+        "$\\frac34$",
+        "$\\frac{\\sqrt2}2$",
+        "$1$"
+      ],
+      "correct_option": "$\\frac{3\\sqrt2}8$",
+      "difficulty": 1550,
+      "distractores": {
+        "$\\frac34$": "Mide la distancia vertical en vez de la perpendicular",
+        "$\\frac{\\sqrt2}2$": "Mide desde el vértice de la parábola",
+        "$1$": "Mide la distancia vertical desde el vértice"
+      },
+      "solucion": "El punto más cercano de la parábola es donde su tangente es paralela a la recta: $2x=1$, en $\\left(\\frac12,\\frac14\\right)$. Su distancia a $x-y-1=0$ es $\\dfrac{\\left|\\frac12-\\frac14-1\\right|}{\\sqrt2}=\\dfrac{3/4}{\\sqrt2}=\\dfrac{3\\sqrt2}8$.",
+      "fuente": "propia"
+    }
+  ]
+}

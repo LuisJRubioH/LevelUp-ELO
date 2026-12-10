@@ -11,6 +11,7 @@ import { Link } from "react-router-dom";
 import { motion, animate } from "framer-motion";
 import { useTranslation } from "react-i18next";
 import { MathText } from "../../components/Math/MathContent";
+import { displayFractions } from "../../components/Math/displayFractions";
 import { QuestionImage } from "../../components/Question/QuestionImage";
 import { studentApi } from "../../api/student";
 import { usePvpMatch } from "../../hooks/usePvpMatch";
@@ -314,7 +315,7 @@ export function League() {
                           disabled={!!picked || timeLeft === 0 || reconnecting}
                         >
                           <span className="dx-key">{KEYS[i] ?? i + 1}</span>
-                          <span><MathText text={opt} /></span>
+                          <span><MathText text={displayFractions(opt)} /></span>
                         </button>
                       );
                     })}

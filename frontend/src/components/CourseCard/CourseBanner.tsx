@@ -12,6 +12,8 @@ type Props = {
 // Orden importa: los más específicos primero (e.g., "Álgebra Lineal" antes
 // que "Álgebra" genérica, "Cálculo Integral" antes que "Cálculo Diferencial").
 const BANNER_RULES: Array<{ test: RegExp; file: string }> = [
+  // «Trigonometría y Geometría Analítica» contiene «geometr»: va antes que Geometría.
+  { test: /trigonometr/i, file: "trigonometria.png" },
   { test: /geometr|geometry/i, file: "geometria.png" },
   { test: /aritm|arithm/i, file: "aritmetica.png" },
   { test: /algebra\s*lineal|linear\s*algebra/i, file: "algebra_lineal.png" },
@@ -24,9 +26,14 @@ const BANNER_RULES: Array<{ test: RegExp; file: string }> = [
   { test: /varias\s*variables|multivariable|multivariate/i, file: "calculo_varias_variables.png" },
   { test: /calculo.*diferencial|calculus/i, file: "calculo_diferencial.png" },
   { test: /ecuaciones\s*diferenciales|differential\s*equations/i, file: "ecuaciones_diferenciales.png" },
-  { test: /trigonometr/i, file: "trigonometria.png" },
   { test: /dian/i, file: "DIAN.png" },
   { test: /sena/i, file: "SENA.png" },
+  // Cursos de colegio y de concurso que mostraban solo su inicial (QA 2026-12-09 #9).
+  // Arte de scripts/make_course_banners.py.
+  { test: /precalculo|precalculus/i, file: "precalculo.png" },
+  { test: /saber\s*11/i, file: "saber11.png" },
+  { test: /evaluar\s*para\s*avanzar|evaluate\s*to\s*advance/i, file: "evaluar_para_avanzar_8.png" },
+  { test: /olimpiada|olympiad/i, file: "olimpiada.png" },
 ];
 
 // Strip diacritics so "Geometría" / "Lógica" / "Álgebra" match plain ASCII keywords.
