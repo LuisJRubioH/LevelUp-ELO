@@ -594,6 +594,187 @@
      }
     ]
    }
+  },
+  "Funciones": {
+   "nivel": "N2",
+   "grado": "11",
+   "subtemas": {
+    "exponencial y logarítmica": [
+     {
+      "etiqueta": "exp_multiplica_base_por_exponente",
+      "error": "Lee la potencia a^x como el producto a·x.",
+      "ejemplo": "2^x = 32 → 2x = 32 → x = 16"
+     },
+     {
+      "etiqueta": "exp_exponente_negativo_mal_leido",
+      "error": "Toma a^(−n) como a^n o como −a^n.",
+      "ejemplo": "1/8 = 2^3, o 2^(−3) = −8"
+     },
+     {
+      "etiqueta": "porcentaje_compuesto_como_lineal",
+      "error": "Suma cada periodo el mismo porcentaje del valor inicial, como si el crecimiento fuera lineal.",
+      "ejemplo": "5 % anual de 1200 → +60 cada año"
+     },
+     {
+      "etiqueta": "factor_leido_como_tasa",
+      "error": "Lee el factor de crecimiento 1 + r como la tasa.",
+      "ejemplo": "1,05^t → crece 105 % al año"
+     },
+     {
+      "etiqueta": "valor_inicial_con_un_periodo",
+      "error": "Da el valor tras un periodo como valor inicial.",
+      "ejemplo": "P(t) = 1200·1,05^t → inicia en 1260"
+     },
+     {
+      "etiqueta": "decaimiento_usa_factor_de_perdida",
+      "error": "Usa como base la fracción que se pierde en vez de la que queda.",
+      "ejemplo": "pierde 20 % → 0,2^t"
+     },
+     {
+      "etiqueta": "decaimiento_divide_entre_uno_mas_tasa",
+      "error": "Modela una pérdida de r dividiendo entre 1 + r.",
+      "ejemplo": "pierde 20 % → (1,2)^(−t)"
+     },
+     {
+      "etiqueta": "vida_media_exponente_invertido",
+      "error": "Pone T/t en el exponente en vez de t/T.",
+      "ejemplo": "(1/2)^(8/20)"
+     },
+     {
+      "etiqueta": "vida_media_cuenta_solo_periodos_completos",
+      "error": "Cuenta solo las vidas medias completas y redondea el exponente.",
+      "ejemplo": "20 días con T = 8 → 2 mitades"
+     },
+     {
+      "etiqueta": "vida_media_usa_t_como_numero_de_periodos",
+      "error": "Usa el tiempo como número de vidas medias sin dividir entre T.",
+      "ejemplo": "(1/2)^20"
+     },
+     {
+      "etiqueta": "log_suma_de_logs_como_log_de_suma",
+      "error": "Escribe log a + log b como log(a + b).",
+      "ejemplo": "log₂ x + log₂(x − 2) = log₂(2x − 2)"
+     },
+     {
+      "etiqueta": "log_cociente_de_logs_como_log_del_cociente",
+      "error": "Escribe log a / log b como log(a/b).",
+      "ejemplo": "log 2 / log 1,1 = log(2/1,1)"
+     },
+     {
+      "etiqueta": "log_no_verifica_dominio",
+      "error": "No descarta las soluciones que dejan negativo o cero el argumento de un logaritmo.",
+      "ejemplo": "acepta x = −2 en log₂ x"
+     },
+     {
+      "etiqueta": "log_signo_menos_ignorado",
+      "error": "Olvida el signo de una fórmula como pH = −log[H⁺] y compara al revés.",
+      "ejemplo": "pH mayor → más ácido"
+     },
+     {
+      "etiqueta": "escala_log_leida_como_lineal",
+      "error": "Lee una diferencia en escala logarítmica como una diferencia o un cociente de los valores.",
+      "ejemplo": "pH 3 y 5 → 2 veces"
+     },
+     {
+      "etiqueta": "escala_log_compara_por_cociente",
+      "error": "Divide los logaritmos para comparar las cantidades.",
+      "ejemplo": "5/3 veces más"
+     }
+    ]
+   }
+  },
+  "Límites y continuidad": {
+   "nivel": "N3",
+   "grado": "11",
+   "subtemas": {
+    "sucesiones y aproximación": [
+     {
+      "etiqueta": "sucesion_termino_general_desfasado",
+      "error": "Corre el índice: el término general da el término siguiente o el anterior.",
+      "ejemplo": "3, 7, 11 → 4n + 3; h₅ = 2·0,6⁴"
+     },
+     {
+      "etiqueta": "sucesion_suma_la_diferencia_a_n",
+      "error": "Escribe n + d en vez de a₁ + d(n − 1).",
+      "ejemplo": "diferencia 4 → n + 4"
+     },
+     {
+      "etiqueta": "sucesion_aritmetica_como_geometrica",
+      "error": "Trata una sucesión que suma una diferencia como si multiplicara por una razón.",
+      "ejemplo": "3, 7, 11 → 3·4^(n−1)"
+     },
+     {
+      "etiqueta": "sucesion_multiplica_razon_por_n",
+      "error": "Multiplica la razón por n en vez de elevarla a n.",
+      "ejemplo": "2·0,6·5"
+     },
+     {
+      "etiqueta": "sucesion_usa_la_razon_de_perdida",
+      "error": "Usa como razón la fracción que se pierde en cada paso.",
+      "ejemplo": "sube 60 % → 0,4ⁿ"
+     },
+     {
+      "etiqueta": "sucesion_tiende_al_ultimo_termino_calculado",
+      "error": "Da como límite el último término de la tabla.",
+      "ejemplo": "tiende a 1,997"
+     },
+     {
+      "etiqueta": "sucesion_crece_entonces_diverge",
+      "error": "Concluye que una sucesión creciente crece sin límite.",
+      "ejemplo": "1,7; 1,97; 1,997 → ∞"
+     },
+     {
+      "etiqueta": "sucesion_infinito_entre_infinito_es_uno",
+      "error": "Toma el cociente de dos expresiones que crecen como 1.",
+      "ejemplo": "(2n − 1)/(n + 1) → 1"
+     },
+     {
+      "etiqueta": "sucesion_alterna_entonces_no_converge",
+      "error": "Cree que una sucesión que alterna de signo no puede tener límite.",
+      "ejemplo": "(−1)ⁿ/n no tiende a nada"
+     },
+     {
+      "etiqueta": "sucesion_ignora_el_denominador",
+      "error": "Mira solo una parte del término general y descarta la otra.",
+      "ejemplo": "(−1)ⁿ/n oscila entre 1 y −1"
+     },
+     {
+      "etiqueta": "sucesion_muy_pequeno_es_cero",
+      "error": "Confunde «muy pequeño» con «cero»: cree que los términos llegan a valer el límite.",
+      "ejemplo": "para n grande 1/n = 0"
+     },
+     {
+      "etiqueta": "sucesion_confunde_acercarse_con_llegar",
+      "error": "Cree que estar cerca del límite exige llegar a él.",
+      "ejemplo": "nunca llega a 3 → nunca está a menos de 0,001"
+     },
+     {
+      "etiqueta": "sucesion_09_periodico_menor_que_1",
+      "error": "Cree que 0,999… es menor que 1 por una diferencia «0,000…1».",
+      "ejemplo": "1 − 0,999… = 0,000…1"
+     },
+     {
+      "etiqueta": "sucesion_cree_que_hay_un_real_siguiente",
+      "error": "Cree que hay un real inmediatamente anterior o posterior a otro (ignora la densidad).",
+      "ejemplo": "0,999… es el real anterior a 1"
+     },
+     {
+      "etiqueta": "sucesion_aproximacion_como_igualdad",
+      "error": "Justifica una igualdad exacta con un redondeo.",
+      "ejemplo": "0,999… = 1 porque se redondea"
+     },
+     {
+      "etiqueta": "aproximacion_olvida_la_potencia",
+      "error": "Al acotar el error, despeja sin la potencia de n.",
+      "ejemplo": "1/n² < 0,001 → n > 1000"
+     },
+     {
+      "etiqueta": "aproximacion_redondea_hacia_abajo",
+      "error": "Toma el entero anterior a la cota, que no la cumple.",
+      "ejemplo": "n² > 1000 → n = 31"
+     }
+    ]
+   }
   }
  },
  "genericos": [

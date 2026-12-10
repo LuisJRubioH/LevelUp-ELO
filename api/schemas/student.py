@@ -27,6 +27,14 @@ class NextQuestionRequest(BaseModel):
     session_questions_count: int = Field(default=0, ge=0)
 
 
+class FichaRef(BaseModel):
+    """Spec 008 FC (FR-085, FR-087): a content card named where it can be opened."""
+
+    id: str
+    title: str
+    subtopic: str
+
+
 class ItemResponse(BaseModel):
     id: str
     content: str
@@ -35,6 +43,7 @@ class ItemResponse(BaseModel):
     options: list[str]
     image_url: str | None = None
     tags: list[str] = []
+    ficha: FichaRef | None = None  # spec 008 FR-087: the card of the item's subtopic
 
 
 class AnswerPreview(BaseModel):
@@ -413,6 +422,36 @@ class MapNode(BaseModel):
     approximate: bool = False  # the topic rating is a reconciled baseline (FR-034a)
     item_count: int
     state: str  # completed | current | available | blocked
+    fichas: list[FichaRef] = []  # spec 008 FR-085: the cards of this topic's subtopics
+
+
+class FichaBlock(BaseModel):
+    """A paragraph or display formula (`text`) or a list (`items`) of a ficha (spec 008 FC)."""
+
+    kind: str  # p | math | ul | ol
+    text: str | None = None
+    items: list[str] | None = None
+
+
+class FichaErrorSection(BaseModel):
+    title: str
+    quote: str
+    body: list[FichaBlock]
+
+
+class FichaResponse(BaseModel):
+    """Spec 008 FR-086: a content card for the student — never its error's catalogue tag."""
+
+    id: str
+    course_id: str
+    title: str
+    topic: str
+    subtopic: str
+    purpose: str
+    prerequisites: str
+    idea: list[FichaBlock]
+    example: list[FichaBlock]
+    error: FichaErrorSection
 
 
 class CourseMapResponse(BaseModel):

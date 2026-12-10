@@ -1,0 +1,165 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "exponencial y logarítmica",
+      "content": "Resuelve $2^{x+3}=\\tfrac{1}{8}$.",
+      "options": [
+        "$x=-6$",
+        "$x=0$",
+        "$x=-3$",
+        "$x=-\\tfrac{47}{16}$"
+      ],
+      "correct_option": "$x=-6$",
+      "difficulty": 800,
+      "demanda": "rutina",
+      "distractores": {
+        "$x=0$": "exp_exponente_negativo_mal_leido",
+        "$x=-3$": "habito_se_detiene_en_un_paso_intermedio",
+        "$x=-\\tfrac{47}{16}$": "exp_multiplica_base_por_exponente"
+      },
+      "solucion": "$\\tfrac18=\\tfrac{1}{2^3}=2^{-3}$, así que $2^{x+3}=2^{-3}$ y, como la base es la misma, $x+3=-3$: $x=-6$. $-3$ es el valor de $x+3$, no de $x$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "exponencial y logarítmica",
+      "content": "La población de un pueblo, $t$ años después de 2020, se modela con $P(t)=1200\\cdot(1{,}05)^t$. ¿Qué dice el modelo?",
+      "options": [
+        "Cada año la población aumenta en $60$ personas.",
+        "Cada año la población crece un $105\\,\\%$.",
+        "En 2020 el pueblo tenía $1260$ habitantes.",
+        "Cada año la población es un $5\\,\\%$ mayor que la del año anterior."
+      ],
+      "correct_option": "Cada año la población es un $5\\,\\%$ mayor que la del año anterior.",
+      "difficulty": 850,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Cada año la población aumenta en $60$ personas.": "porcentaje_compuesto_como_lineal",
+        "Cada año la población crece un $105\\,\\%$.": "factor_leido_como_tasa",
+        "En 2020 el pueblo tenía $1260$ habitantes.": "valor_inicial_con_un_periodo"
+      },
+      "solucion": "El factor $1{,}05=1+0{,}05$ multiplica la población de cada año: crece un $5\\,\\%$ sobre la del año anterior, así que cada año suma más personas ($60$ solo el primer año). En $t=0$ (2020) hay $P(0)=1200$; $1260$ es $P(1)$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "exponencial y logarítmica",
+      "content": "A un paciente se le aplican $400$ mg de un medicamento y su cuerpo elimina el $20\\,\\%$ de lo que queda cada hora. ¿Qué función da los miligramos que quedan a las $t$ horas?",
+      "options": [
+        "$A(t)=400\\cdot(0{,}8)^t$",
+        "$A(t)=400\\cdot(0{,}2)^t$",
+        "$A(t)=400-80t$",
+        "$A(t)=400\\cdot(1{,}2)^{-t}$"
+      ],
+      "correct_option": "$A(t)=400\\cdot(0{,}8)^t$",
+      "difficulty": 1000,
+      "demanda": "modelacion",
+      "distractores": {
+        "$A(t)=400\\cdot(0{,}2)^t$": "decaimiento_usa_factor_de_perdida",
+        "$A(t)=400-80t$": "porcentaje_compuesto_como_lineal",
+        "$A(t)=400\\cdot(1{,}2)^{-t}$": "decaimiento_divide_entre_uno_mas_tasa"
+      },
+      "solucion": "Si se elimina el $20\\,\\%$, queda el $80\\,\\%$: cada hora se multiplica por $0{,}8$. Tras $t$ horas, $A(t)=400\\cdot 0{,}8^t$. $400-80t$ quita siempre $80$ mg (el $20\\,\\%$ de lo inicial) y llegaría a $0$ en $5$ h; $(1{,}2)^{-t}$ da $333{,}3$ mg en la primera hora, no $320$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "exponencial y logarítmica",
+      "content": "Camila resolvió $\\log_2 x+\\log_2(x-2)=3$ así: $\\log_2\\big(x(x-2)\\big)=3$, luego $x(x-2)=8$, y obtuvo $x=4$ o $x=-2$. ¿Qué se le responde?",
+      "options": [
+        "Ninguna: de $\\log_2\\big(x(x-2)\\big)=3$ sale $x(x-2)=6$.",
+        "Solo $x=4$ es solución: con $x=-2$, $\\log_2(-2)$ no existe.",
+        "Las dos son soluciones: ambas cumplen $x(x-2)=8$.",
+        "Ninguna: $\\log_2 x+\\log_2(x-2)=\\log_2(2x-2)$, así que $2x-2=8$ y $x=5$."
+      ],
+      "correct_option": "Solo $x=4$ es solución: con $x=-2$, $\\log_2(-2)$ no existe.",
+      "difficulty": 1150,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Las dos son soluciones: ambas cumplen $x(x-2)=8$.": "log_no_verifica_dominio",
+        "Ninguna: $\\log_2 x+\\log_2(x-2)=\\log_2(2x-2)$, así que $2x-2=8$ y $x=5$.": "log_suma_de_logs_como_log_de_suma",
+        "Ninguna: de $\\log_2\\big(x(x-2)\\big)=3$ sale $x(x-2)=6$.": "exp_multiplica_base_por_exponente"
+      },
+      "solucion": "Los pasos son correctos: $\\log_2 a+\\log_2 b=\\log_2(ab)$ y $\\log_2 y=3$ significa $y=2^3=8$. De $x^2-2x-8=0$, $(x-4)(x+2)=0$. Pero el logaritmo solo existe para argumentos positivos: $x=-2$ da $\\log_2(-2)$, así que se descarta. Con $x=4$: $\\log_2 4+\\log_2 2=2+1=3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "exponencial y logarítmica",
+      "content": "Un isótopo radiactivo tiene una vida media de $8$ días. Si hoy hay $200$ g, ¿cuánto queda dentro de $20$ días?",
+      "options": [
+        "$\\approx 35{,}4$ g",
+        "$\\approx 151{,}6$ g",
+        "$50$ g",
+        "$\\approx 0{,}0002$ g"
+      ],
+      "correct_option": "$\\approx 35{,}4$ g",
+      "difficulty": 1200,
+      "demanda": "modelacion",
+      "distractores": {
+        "$\\approx 151{,}6$ g": "vida_media_exponente_invertido",
+        "$50$ g": "vida_media_cuenta_solo_periodos_completos",
+        "$\\approx 0{,}0002$ g": "vida_media_usa_t_como_numero_de_periodos"
+      },
+      "solucion": "Cada $8$ días la cantidad se reduce a la mitad: $A(t)=200\\cdot\\left(\\tfrac12\\right)^{t/8}$. En $t=20$ pasan $20/8=2{,}5$ vidas medias: $A(20)=200\\cdot 0{,}5^{2{,}5}\\approx 35{,}4$ g. $50$ g serían solo $2$ vidas medias (16 días).",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "exponencial y logarítmica",
+      "content": "Un ahorro crece un $10\\,\\%$ anual compuesto. Sofía dice: «en $7$ años se duplica». ¿Qué se le responde?",
+      "options": [
+        "No: $t=\\dfrac{\\log 2}{\\log 1{,}1}=\\log\\dfrac{2}{1{,}1}\\approx 0{,}26$ años.",
+        "Sí, y de sobra: en $7$ años se multiplica por $1{,}1\\cdot 7=7{,}7$.",
+        "Casi: en $7$ años se multiplica por $1{,}1^7\\approx 1{,}95$; se duplica cuando $t=\\dfrac{\\log 2}{\\log 1{,}1}\\approx 7{,}3$ años.",
+        "No: $10\\,\\%$ durante $7$ años es $70\\,\\%$; para duplicarse hacen falta $10$ años."
+      ],
+      "correct_option": "Casi: en $7$ años se multiplica por $1{,}1^7\\approx 1{,}95$; se duplica cuando $t=\\dfrac{\\log 2}{\\log 1{,}1}\\approx 7{,}3$ años.",
+      "difficulty": 1300,
+      "demanda": "argumentacion",
+      "distractores": {
+        "No: $10\\,\\%$ durante $7$ años es $70\\,\\%$; para duplicarse hacen falta $10$ años.": "porcentaje_compuesto_como_lineal",
+        "No: $t=\\dfrac{\\log 2}{\\log 1{,}1}=\\log\\dfrac{2}{1{,}1}\\approx 0{,}26$ años.": "log_cociente_de_logs_como_log_del_cociente",
+        "Sí, y de sobra: en $7$ años se multiplica por $1{,}1\\cdot 7=7{,}7$.": "exp_multiplica_base_por_exponente"
+      },
+      "solucion": "El capital se multiplica por $1{,}1$ cada año: $C(t)=C_0\\cdot 1{,}1^t$. $1{,}1^7\\approx 1{,}949$, todavía no el doble. De $1{,}1^t=2$: $t=\\log 2/\\log 1{,}1\\approx 7{,}27$ años, entre el año $7$ y el $8$. El interés compuesto duplica antes de $10$ años porque cada año gana intereses sobre los intereses.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "exponencial y logarítmica",
+      "content": "El pH de una solución es $\\text{pH}=-\\log[\\text{H}^+]$. La solución A tiene pH $3$ y la B, pH $5$. ¿Qué afirmación es correcta?",
+      "options": [
+        "La concentración de $\\text{H}^+$ de A es $2$ veces la de B.",
+        "La concentración de $\\text{H}^+$ de B es $\\tfrac53$ veces la de A.",
+        "La concentración de $\\text{H}^+$ de A es $100$ veces la de B.",
+        "La concentración de $\\text{H}^+$ de B es $100$ veces la de A."
+      ],
+      "correct_option": "La concentración de $\\text{H}^+$ de A es $100$ veces la de B.",
+      "difficulty": 1100,
+      "demanda": "interpretacion",
+      "distractores": {
+        "La concentración de $\\text{H}^+$ de B es $100$ veces la de A.": "log_signo_menos_ignorado",
+        "La concentración de $\\text{H}^+$ de A es $2$ veces la de B.": "escala_log_leida_como_lineal",
+        "La concentración de $\\text{H}^+$ de B es $\\tfrac53$ veces la de A.": "escala_log_compara_por_cociente"
+      },
+      "solucion": "$[\\text{H}^+]=10^{-\\text{pH}}$: A tiene $10^{-3}$ y B, $10^{-5}$. $\\dfrac{10^{-3}}{10^{-5}}=10^{2}=100$: A es $100$ veces más ácida. Por el signo menos, a menor pH, mayor concentración; y cada unidad de pH es un factor $10$, no una diferencia fija.",
+      "fuente": "propia"
+    }
+  ]
+}

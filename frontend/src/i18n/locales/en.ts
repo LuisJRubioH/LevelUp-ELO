@@ -1322,6 +1322,25 @@ const en: TranslationKeys = {
     current: "EN",
   },
 
+  // ── Content cards (spec 008 FC) ──────────────────────────────────────────────
+  ficha: {
+    kicker: "Card",
+    purpose: "What for",
+    before: "Before you start",
+    idea: "The idea",
+    example: "Worked example",
+    error: "Typical mistake",
+    loading: "Loading the card…",
+    errorTitle: "The card could not be loaded",
+    errorBody: "Check your connection and try again.",
+    backToMap: "Back to the map",
+    practiceTopic: "Practise {{topic}}",
+    mapTitle: "Review cards",
+    mapSubtitle: "A short explanation, a worked example and the most common mistake of each subtopic. Read them whenever you like: they do not change your rating.",
+    review: "Review the card: {{title}}",
+    hide: "Hide the card",
+  },
+
   // ── General errors ────────────────────────────────────────────────────────────
   error: {
     generic: "Something went wrong.",

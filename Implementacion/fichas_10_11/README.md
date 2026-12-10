@@ -7,10 +7,12 @@ aquí para que el dueño lo apruebe antes de llevarlo a la app.
 
 | Id | Subtema | Ficha | Estado |
 |---|---|---|---|
-| T10.F3 | modelación de fenómenos periódicos | [T10.F3_modelacion_fenomenos_periodicos.md](T10.F3_modelacion_fenomenos_periodicos.md) | borrador, espera al dueño |
-| T10.F4 | razón de cambio | [T10.F4_razon_de_cambio.md](T10.F4_razon_de_cambio.md) | borrador, espera al dueño |
-| C11.D1 | tasa media e instantánea | [C11.D1_tasa_media_e_instantanea.md](C11.D1_tasa_media_e_instantanea.md) | borrador, espera al dueño |
-| C11.P2 | gráfica a partir de la derivada | [C11.P2_grafica_a_partir_de_la_derivada.md](C11.P2_grafica_a_partir_de_la_derivada.md) | borrador, espera al dueño |
+| T10.F3 | modelación de fenómenos periódicos | [T10.F3_modelacion_fenomenos_periodicos.md](T10.F3_modelacion_fenomenos_periodicos.md) | en la app (FC); el dueño revisa el texto |
+| T10.F4 | razón de cambio | [T10.F4_razon_de_cambio.md](T10.F4_razon_de_cambio.md) | en la app (FC); el dueño revisa el texto |
+| C11.D1 | tasa media e instantánea | [C11.D1_tasa_media_e_instantanea.md](C11.D1_tasa_media_e_instantanea.md) | en la app (FC); el dueño revisa el texto |
+| C11.P2 | gráfica a partir de la derivada | [C11.P2_grafica_a_partir_de_la_derivada.md](C11.P2_grafica_a_partir_de_la_derivada.md) | en la app (FC); el dueño revisa el texto |
+| C11.F5 | exponencial y logarítmica | [C11.F5_exponencial_y_logaritmica.md](C11.F5_exponencial_y_logaritmica.md) | en la app (FC); el dueño revisa el texto |
+| C11.L1 | sucesiones y aproximación | [C11.L1_sucesiones_y_aproximacion.md](C11.L1_sucesiones_y_aproximacion.md) | en la app (FC); el dueño revisa el texto |
 
 ### Lecciones de entrada (apartados sin calificación)
 
@@ -35,15 +37,16 @@ muestren por el mismo camino que las fichas.
   (`Implementacion/encargos/catalogo_errores_10_11.json`), un ejemplo del error y su corrección.
 - **Para practicar**: el subtema del banco donde están sus preguntas.
 
-Las fichas no se guardan todavía en la app: falta decidir cómo se muestran (una pantalla antes de la
-práctica del subtema, o un bloque de la lección cuando existan las de 10.° y 11.°). Esa decisión es
-del dueño y es una entrega aparte.
+## Cómo llegan a la app (spec 008 FC)
 
-## Formato de una lección de entrada
+La API lee esta carpeta al arrancar (`api/fichas.py`, formato en `src/domain/bank/fichas.py`): una
+ficha nueva o corregida se ve al desplegar, sin migración. El estudiante la encuentra en el mapa del
+curso, bajo el sendero, agrupada por tema, y en la práctica, tras fallar una pregunta de su subtema
+(«Repasa la ficha»). Un curso la muestra si tiene preguntas vivas de ese tema y subtema (Olimpiada
+11.° también, por las de «Funciones»).
 
-Mismo encabezado que una ficha (**Para qué**, **Antes de empezar**) y el mismo cierre (**Para
-practicar**), pero en lugar de una sola idea tiene **cuatro paradas** cortas. En C11.R0 cada parada
-trae regla, ejemplo resuelto, error típico (con la etiqueta de la ruta de «Álgebra básica») y un
-*Comprueba*; en C11.L0, algo que calcular antes de leer la conclusión. Las soluciones van al final.
-No hay preguntas calificadas: la práctica de C11.R0 es la ruta de «Álgebra básica» y las preguntas
-que salen de C11.L0 viven en el subtema *sucesiones y aproximación* (C11.L1).
+CI (`tests/unit/domain/test_spec008_fc_fichas.py`) falla si una ficha no sigue el formato de arriba:
+el id del título debe ser el del archivo, «Para practicar» debe nombrar curso → tema → *subtema* de
+las listas cerradas del mapa, la etiqueta del error debe estar en el catálogo y no puede haber dos
+fichas del mismo subtema. Al estudiante no le llegan la etiqueta del error ni los ids del mapa
+citados entre paréntesis.

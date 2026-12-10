@@ -1325,6 +1325,25 @@ const es = {
     current: "ES",
   },
 
+  // ── Fichas de contenido (spec 008 FC) ────────────────────────────────────────
+  ficha: {
+    kicker: "Ficha",
+    purpose: "Para qué",
+    before: "Antes de empezar",
+    idea: "La idea",
+    example: "Ejemplo resuelto",
+    error: "Error típico",
+    loading: "Cargando la ficha…",
+    errorTitle: "No se pudo cargar la ficha",
+    errorBody: "Revisa tu conexión e inténtalo de nuevo.",
+    backToMap: "Volver al mapa",
+    practiceTopic: "Practicar {{topic}}",
+    mapTitle: "Fichas de repaso",
+    mapSubtitle: "Una explicación corta, un ejemplo resuelto y el error más común de cada subtema. Léelas cuando quieras: no cambian tu ELO.",
+    review: "Repasa la ficha: {{title}}",
+    hide: "Ocultar la ficha",
+  },
+
   // ── Errores generales ─────────────────────────────────────────────────────────
   error: {
     generic: "Algo salió mal.",

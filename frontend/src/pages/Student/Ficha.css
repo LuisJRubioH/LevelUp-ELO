@@ -1,0 +1,9 @@
+/* Pantalla de una ficha (spec 008 FC): columna de lectura, móvil primero (D4). */
+.ficha-page { max-width: 760px; margin: 0 auto; padding: 20px 16px 56px; }
+.ficha-page .fp-back {
+  background: none; border: 0; padding: 6px 0; margin-bottom: 12px;
+  color: var(--color-slate-400); cursor: pointer; font-size: 14px;
+}
+.ficha-page .fp-back:hover { color: inherit; }
+.ficha-page .fp-state { text-align: center; padding: 48px 0; color: var(--color-slate-400); }
+.ficha-page .fp-actions { max-width: 720px; margin: 20px auto 0; display: flex; justify-content: flex-end; }
