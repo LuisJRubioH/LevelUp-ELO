@@ -1,0 +1,557 @@
+{
+  "grado": 10,
+  "subtema": "gráficas y transformaciones",
+  "feedback": {
+    "default": "Compara altura máxima y mínima para la amplitud y el nivel medio; después mide la distancia entre dos repeticiones para hallar B.",
+    "g01_error_1": "Invertiste la frecuencia: un período de π requiere B igual a 2, no un medio.",
+    "g01_error_2": "El nivel medio está debajo del eje: el desplazamiento vertical debe ser negativo.",
+    "g02_error_1": "Restar π/2 dentro del coseno mueve su máximo hacia la derecha.",
+    "g02_error_2": "El 3 multiplica al coseno; el 1 se suma a toda la oscilación.",
+    "g03_error_1": "La amplitud con signo es negativa: la onda baja tras el cruce inicial.",
+    "g03_error_2": "La unidad se suma después de reflejar: el nivel medio es 1.",
+    "g04_error_1": "El signo más dentro del paréntesis corresponde a un desplazamiento hacia la izquierda.",
+    "g04_error_2": "Una B mayor comprime horizontalmente la onda: aquí B debe ser 2."
+  },
+  "items": [
+    {
+      "id": "G01",
+      "kind": "graph",
+      "tipo": "estandar",
+      "prompt": "Ajusta una senoide de amplitud $2$, nivel medio $-1$ y período $\\pi$ que cruce su nivel medio subiendo en $x=0$.",
+      "hints": {
+        "n1": "El nivel medio no es la amplitud.",
+        "n2": "El período se relaciona con B por $T=2\\pi/B$.",
+        "n3": "Prueba A igual a 2 y D igual a menos 1; el período exige B igual a 2."
+      },
+      "graph": {
+        "variant": "curve",
+        "view": {
+          "x": [
+            0,
+            "2pi"
+          ],
+          "y": [
+            -4,
+            5
+          ],
+          "step": [
+            "pi/4",
+            1
+          ]
+        },
+        "family": "sine",
+        "params": [
+          {
+            "name": "A",
+            "label": "Amplitud con signo",
+            "range": [
+              -5,
+              5
+            ],
+            "step": 0.5,
+            "start": 1
+          },
+          {
+            "name": "B",
+            "label": "Frecuencia angular",
+            "range": [
+              0.5,
+              3
+            ],
+            "step": 0.5,
+            "start": 1
+          },
+          {
+            "name": "C",
+            "label": "Desplazamiento horizontal",
+            "range": [
+              "-pi",
+              "pi"
+            ],
+            "step": "pi/4",
+            "start": 0
+          },
+          {
+            "name": "D",
+            "label": "Nivel medio",
+            "range": [
+              -5,
+              5
+            ],
+            "step": 0.5,
+            "start": 0
+          }
+        ],
+        "data": [
+          [
+            0.0,
+            -1.0
+          ],
+          [
+            0.7853981633974483,
+            1.0
+          ],
+          [
+            1.5707963267948966,
+            -0.9999999999999998
+          ],
+          [
+            2.356194490192345,
+            -3.0
+          ],
+          [
+            3.141592653589793,
+            -1.0000000000000004
+          ],
+          [
+            3.9269908169872414,
+            1.0
+          ],
+          [
+            4.71238898038469,
+            -0.9999999999999992
+          ]
+        ],
+        "display_tolerance": 0.12
+      },
+      "reference": [
+        2,
+        2,
+        0,
+        -1
+      ],
+      "tolerance": 0.12,
+      "named_errors": [
+        {
+          "answer": [
+            2,
+            0.5,
+            0,
+            -1
+          ],
+          "misconception": "confunde_periodo_con_frecuencia_seno",
+          "feedback": "g01_error_1"
+        },
+        {
+          "answer": [
+            2,
+            2,
+            0,
+            1
+          ],
+          "misconception": "cambia_signo_nivel_seno",
+          "feedback": "g01_error_2"
+        }
+      ]
+    },
+    {
+      "id": "G02",
+      "kind": "graph",
+      "tipo": "estandar",
+      "prompt": "Representa $y=3\\cos(x-\\pi/2)+1$ ajustando los cuatro controles.",
+      "hints": {
+        "n1": "Lee por separado el tamaño de la oscilación y su altura central.",
+        "n2": "El desplazamiento se resta dentro del argumento.",
+        "n3": "La gráfica se mueve π/2 a la derecha y una unidad arriba."
+      },
+      "graph": {
+        "variant": "curve",
+        "view": {
+          "x": [
+            0,
+            "2pi"
+          ],
+          "y": [
+            -4,
+            5
+          ],
+          "step": [
+            "pi/4",
+            1
+          ]
+        },
+        "family": "cosine",
+        "params": [
+          {
+            "name": "A",
+            "label": "Amplitud con signo",
+            "range": [
+              -5,
+              5
+            ],
+            "step": 0.5,
+            "start": 1
+          },
+          {
+            "name": "B",
+            "label": "Frecuencia angular",
+            "range": [
+              0.5,
+              3
+            ],
+            "step": 0.5,
+            "start": 1
+          },
+          {
+            "name": "C",
+            "label": "Desplazamiento horizontal",
+            "range": [
+              "-pi",
+              "pi"
+            ],
+            "step": "pi/4",
+            "start": 0
+          },
+          {
+            "name": "D",
+            "label": "Nivel medio",
+            "range": [
+              -5,
+              5
+            ],
+            "step": 0.5,
+            "start": 0
+          }
+        ],
+        "data": [
+          [
+            0.0,
+            1.0000000000000002
+          ],
+          [
+            0.7853981633974483,
+            3.121320343559643
+          ],
+          [
+            1.5707963267948966,
+            4.0
+          ],
+          [
+            2.356194490192345,
+            3.121320343559643
+          ],
+          [
+            3.141592653589793,
+            1.0000000000000002
+          ],
+          [
+            3.9269908169872414,
+            -1.1213203435596424
+          ],
+          [
+            4.71238898038469,
+            -2.0
+          ],
+          [
+            5.497787143782138,
+            -1.1213203435596428
+          ],
+          [
+            6.283185307179586,
+            0.9999999999999994
+          ]
+        ],
+        "display_tolerance": 0.12
+      },
+      "reference": [
+        3,
+        1,
+        1.5707963267948966,
+        1
+      ],
+      "tolerance": 0.12,
+      "named_errors": [
+        {
+          "answer": [
+            3,
+            1,
+            -1.5707963267948966,
+            1
+          ],
+          "misconception": "traslada_al_lado_contrario_coseno",
+          "feedback": "g02_error_1"
+        },
+        {
+          "answer": [
+            1,
+            1,
+            1.5707963267948966,
+            3
+          ],
+          "misconception": "intercambia_amplitud_y_nivel_coseno",
+          "feedback": "g02_error_2"
+        }
+      ]
+    },
+    {
+      "id": "G03",
+      "kind": "graph",
+      "tipo": "estandar",
+      "prompt": "Representa la reflexión y traslación $y=-2\\sin x+1$.",
+      "hints": {
+        "n1": "El signo delante del seno cambia el sentido del primer movimiento.",
+        "n2": "En x igual a cero el seno vale cero; mira qué queda.",
+        "n3": "El cruce inicial tiene altura 1 y la onda debe empezar bajando."
+      },
+      "graph": {
+        "variant": "curve",
+        "view": {
+          "x": [
+            0,
+            "2pi"
+          ],
+          "y": [
+            -4,
+            5
+          ],
+          "step": [
+            "pi/4",
+            1
+          ]
+        },
+        "family": "sine",
+        "params": [
+          {
+            "name": "A",
+            "label": "Amplitud con signo",
+            "range": [
+              -5,
+              5
+            ],
+            "step": 0.5,
+            "start": 1
+          },
+          {
+            "name": "B",
+            "label": "Frecuencia angular",
+            "range": [
+              0.5,
+              3
+            ],
+            "step": 0.5,
+            "start": 1
+          },
+          {
+            "name": "C",
+            "label": "Desplazamiento horizontal",
+            "range": [
+              "-pi",
+              "pi"
+            ],
+            "step": "pi/4",
+            "start": 0
+          },
+          {
+            "name": "D",
+            "label": "Nivel medio",
+            "range": [
+              -5,
+              5
+            ],
+            "step": 0.5,
+            "start": 0
+          }
+        ],
+        "data": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.7853981633974483,
+            -0.41421356237309515
+          ],
+          [
+            1.5707963267948966,
+            -1.0
+          ],
+          [
+            2.356194490192345,
+            -0.41421356237309515
+          ],
+          [
+            3.141592653589793,
+            0.9999999999999998
+          ],
+          [
+            3.9269908169872414,
+            2.414213562373095
+          ],
+          [
+            4.71238898038469,
+            3.0
+          ],
+          [
+            5.497787143782138,
+            2.4142135623730954
+          ],
+          [
+            6.283185307179586,
+            1.0000000000000004
+          ]
+        ],
+        "display_tolerance": 0.12
+      },
+      "reference": [
+        -2,
+        1,
+        0,
+        1
+      ],
+      "tolerance": 0.12,
+      "named_errors": [
+        {
+          "answer": [
+            2,
+            1,
+            0,
+            1
+          ],
+          "misconception": "omite_reflexion_vertical_seno",
+          "feedback": "g03_error_1"
+        },
+        {
+          "answer": [
+            -2,
+            1,
+            0,
+            -1
+          ],
+          "misconception": "cambia_signo_nivel_seno",
+          "feedback": "g03_error_2"
+        }
+      ]
+    },
+    {
+      "id": "G04",
+      "kind": "graph",
+      "tipo": "estandar",
+      "prompt": "Ajusta $y=\\cos(2(x+\\pi/4))-1$ y comprueba su período con las mediciones.",
+      "hints": {
+        "n1": "La multiplicación por 2 actúa sobre todo el paréntesis.",
+        "n2": "Escribe x más π/4 como x menos una cantidad.",
+        "n3": "C debe ser menos π/4; el factor 2 reduce el período a π."
+      },
+      "graph": {
+        "variant": "curve",
+        "view": {
+          "x": [
+            0,
+            "2pi"
+          ],
+          "y": [
+            -4,
+            5
+          ],
+          "step": [
+            "pi/4",
+            1
+          ]
+        },
+        "family": "cosine",
+        "params": [
+          {
+            "name": "A",
+            "label": "Amplitud con signo",
+            "range": [
+              -5,
+              5
+            ],
+            "step": 0.5,
+            "start": 1
+          },
+          {
+            "name": "B",
+            "label": "Frecuencia angular",
+            "range": [
+              0.5,
+              3
+            ],
+            "step": 0.5,
+            "start": 1
+          },
+          {
+            "name": "C",
+            "label": "Desplazamiento horizontal",
+            "range": [
+              "-pi",
+              "pi"
+            ],
+            "step": "pi/4",
+            "start": 0
+          },
+          {
+            "name": "D",
+            "label": "Nivel medio",
+            "range": [
+              -5,
+              5
+            ],
+            "step": 0.5,
+            "start": 0
+          }
+        ],
+        "data": [
+          [
+            0.0,
+            -0.9999999999999999
+          ],
+          [
+            0.7853981633974483,
+            -2.0
+          ],
+          [
+            1.5707963267948966,
+            -1.0000000000000002
+          ],
+          [
+            2.356194490192345,
+            0.0
+          ],
+          [
+            3.141592653589793,
+            -0.9999999999999997
+          ],
+          [
+            3.9269908169872414,
+            -2.0
+          ],
+          [
+            4.71238898038469,
+            -1.0000000000000004
+          ]
+        ],
+        "display_tolerance": 0.12
+      },
+      "reference": [
+        1,
+        2,
+        -0.7853981633974483,
+        -1
+      ],
+      "tolerance": 0.12,
+      "named_errors": [
+        {
+          "answer": [
+            1,
+            2,
+            0.7853981633974483,
+            -1
+          ],
+          "misconception": "traslada_al_lado_contrario_coseno",
+          "feedback": "g04_error_1"
+        },
+        {
+          "answer": [
+            1,
+            0.5,
+            -0.7853981633974483,
+            -1
+          ],
+          "misconception": "invierte_frecuencia_coseno",
+          "feedback": "g04_error_2"
+        }
+      ]
+    }
+  ]
+}
