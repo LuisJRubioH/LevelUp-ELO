@@ -1,0 +1,166 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Aplicaciones de la derivada",
+      "subtopic": "gráfica a partir de la derivada",
+      "content": "La derivada de una función $f$ es $f'(x)=(x-1)(x-4)$. ¿En qué valor de $x$ tiene $f$ un máximo local?",
+      "options": [
+        "En $x=4$",
+        "En $x=2{,}5$",
+        "En ninguno: $f'$ es una parábola que abre hacia arriba, así que $f$ solo tiene mínimo",
+        "En $x=1$"
+      ],
+      "correct_option": "En $x=1$",
+      "difficulty": 800,
+      "demanda": "rutina",
+      "distractores": {
+        "En $x=4$": "maximo_y_minimo_invertidos",
+        "En $x=2{,}5$": "extremo_donde_f_prima_es_extrema",
+        "En ninguno: $f'$ es una parábola que abre hacia arriba, así que $f$ solo tiene mínimo": "lee_f_prima_como_f"
+      },
+      "solucion": "$f'>0$ si $x<1$, $f'<0$ si $1<x<4$ y $f'>0$ si $x>4$. En $x=1$, $f$ pasa de crecer a decrecer: máximo local. En $x=4$ hay un mínimo; en $x=2{,}5$, donde $f'$ es mínima, $f$ cambia de concavidad.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Aplicaciones de la derivada",
+      "subtopic": "gráfica a partir de la derivada",
+      "content": "La figura muestra la gráfica de la **derivada** $f'$ de una función $f$; $f'$ corta el eje $x$ en $x=-2$ y en $x=3$, y su punto más bajo está en $x=0{,}5$. ¿Dónde tiene $f$ un mínimo local?",
+      "options": [
+        "En $x=3$",
+        "En $x=-2$",
+        "En $x=0{,}5$",
+        "En $x=-2$ y en $x=3$"
+      ],
+      "correct_option": "En $x=3$",
+      "difficulty": 850,
+      "demanda": "interpretacion",
+      "distractores": {
+        "En $x=-2$": "maximo_y_minimo_invertidos",
+        "En $x=0{,}5$": "lee_f_prima_como_f",
+        "En $x=-2$ y en $x=3$": "todo_cero_de_f_prima_es_el_mismo_extremo"
+      },
+      "solucion": "En $x=3$ la gráfica de $f'$ pasa de estar bajo el eje a estar sobre él: $f$ pasa de decrecer a crecer, así que tiene un mínimo. En $x=-2$ pasa de positiva a negativa: máximo. El punto más bajo de la gráfica de $f'$ no es un mínimo de $f$; ahí cambia la concavidad de $f$.",
+      "fuente": "propia",
+      "image": "derivada_graficas_01_02.png"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Aplicaciones de la derivada",
+      "subtopic": "gráfica a partir de la derivada",
+      "content": "La derivada de $f$ es $f'(x)=(x+1)^2(2-x)$. ¿Qué extremos locales tiene $f$?",
+      "options": [
+        "Dos: un mínimo en $x=-1$ y un máximo en $x=2$.",
+        "Solo uno: un máximo en $x=2$.",
+        "Solo uno: un mínimo en $x=2$.",
+        "Dos: un máximo en $x=-1$ y otro en $x=2$."
+      ],
+      "correct_option": "Solo uno: un máximo en $x=2$.",
+      "difficulty": 1050,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Dos: un mínimo en $x=-1$ y un máximo en $x=2$.": "cero_sin_cambio_de_signo_es_extremo",
+        "Solo uno: un mínimo en $x=2$.": "maximo_y_minimo_invertidos",
+        "Dos: un máximo en $x=-1$ y otro en $x=2$.": "todo_cero_de_f_prima_es_el_mismo_extremo"
+      },
+      "solucion": "$(x+1)^2\\geq 0$, así que el signo de $f'$ es el de $2-x$: positivo antes de $2$ (salvo $f'(-1)=0$) y negativo después. En $x=-1$ la derivada se anula pero no cambia de signo: $f$ sigue creciendo, no hay extremo. En $x=2$ pasa de $+$ a $-$: máximo.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Aplicaciones de la derivada",
+      "subtopic": "gráfica a partir de la derivada",
+      "content": "La derivada de $f$ es $f'(x)=x^2-4$. Camila dice: «$f'$ alcanza su valor más pequeño, $-4$, en $x=0$; por eso $f$ tiene un mínimo en $x=0$». ¿Qué se le responde?",
+      "options": [
+        "Tiene razón: donde $f'$ es mínima, $f$ también lo es.",
+        "No: el mínimo de $f$ está en $x=-2$, donde $f'$ se anula primero.",
+        "No: en $x=0$ la función $f$ está decreciendo ($f'(0)<0$) y cambia de concavidad; su mínimo local está en $x=2$.",
+        "No: en $x=0$ hay un máximo de $f$, porque ahí $f'$ pasa de bajar a subir."
+      ],
+      "correct_option": "No: en $x=0$ la función $f$ está decreciendo ($f'(0)<0$) y cambia de concavidad; su mínimo local está en $x=2$.",
+      "difficulty": 1150,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: donde $f'$ es mínima, $f$ también lo es.": "lee_f_prima_como_f",
+        "No: el mínimo de $f$ está en $x=-2$, donde $f'$ se anula primero.": "maximo_y_minimo_invertidos",
+        "No: en $x=0$ hay un máximo de $f$, porque ahí $f'$ pasa de bajar a subir.": "extremo_donde_f_prima_es_extrema"
+      },
+      "solucion": "$f'=(x-2)(x+2)$: positiva si $x<-2$, negativa entre $-2$ y $2$, positiva si $x>2$. Así $f$ tiene un máximo en $x=-2$ y un mínimo en $x=2$. En $x=0$, $f'$ es mínima: es un punto de inflexión de $f$, no un extremo.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Aplicaciones de la derivada",
+      "subtopic": "gráfica a partir de la derivada",
+      "content": "Una función $f$ crece en $(-\\infty,-1)$, decrece en $(-1,3)$ y crece en $(3,\\infty)$; es cóncava hacia abajo en $(-\\infty,1)$ y hacia arriba en $(1,\\infty)$. ¿Cuál descripción corresponde a la gráfica de $f'$?",
+      "options": [
+        "$f'$ es negativa en $(-\\infty,-1)$ y $(3,\\infty)$, positiva en $(-1,3)$, y tiene su punto más alto en $x=1$.",
+        "$f'$ tiene, como $f$, un máximo local en $x=-1$ y un mínimo local en $x=3$.",
+        "$f'$ es negativa en $(-\\infty,1)$ y positiva en $(1,\\infty)$.",
+        "$f'$ es positiva en $(-\\infty,-1)$ y $(3,\\infty)$, negativa en $(-1,3)$, y tiene su punto más bajo en $x=1$."
+      ],
+      "correct_option": "$f'$ es positiva en $(-\\infty,-1)$ y $(3,\\infty)$, negativa en $(-1,3)$, y tiene su punto más bajo en $x=1$.",
+      "difficulty": 1100,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$f'$ es negativa en $(-\\infty,-1)$ y $(3,\\infty)$, positiva en $(-1,3)$, y tiene su punto más alto en $x=1$.": "signo_de_f_prima_invertido",
+        "$f'$ tiene, como $f$, un máximo local en $x=-1$ y un mínimo local en $x=3$.": "lee_f_prima_como_f",
+        "$f'$ es negativa en $(-\\infty,1)$ y positiva en $(1,\\infty)$.": "concavidad_leida_como_crecimiento"
+      },
+      "solucion": "Donde $f$ crece, $f'>0$; donde decrece, $f'<0$. Donde $f$ es cóncava hacia abajo, $f'$ decrece, y donde es cóncava hacia arriba, $f'$ crece: por eso $f'$ tiene su punto más bajo en $x=1$, el punto de inflexión de $f$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Aplicaciones de la derivada",
+      "subtopic": "gráfica a partir de la derivada",
+      "content": "El agua de un embalse cambia a razón de $r(t)=6t-t^2$ miles de m³ por día, durante $0\\leq t\\leq 8$ días ($V'(t)=r(t)$, donde $V$ es el volumen). ¿En qué día de ese periodo es máximo el volumen del embalse?",
+      "options": [
+        "En $t=6$",
+        "En $t=3$",
+        "En $t=8$",
+        "En $t=0$"
+      ],
+      "correct_option": "En $t=6$",
+      "difficulty": 1250,
+      "demanda": "modelacion",
+      "distractores": {
+        "En $t=3$": "extremo_donde_f_prima_es_extrema",
+        "En $t=8$": "signo_de_f_prima_ignorado",
+        "En $t=0$": "todo_cero_de_f_prima_es_el_mismo_extremo"
+      },
+      "solucion": "$r(t)=t(6-t)$ es positiva en $(0,6)$: el embalse se llena; y negativa en $(6,8)$: se vacía. El volumen deja de subir y empieza a bajar en $t=6$, su máximo. En $t=3$ entra agua lo más rápido, pero el volumen sigue subiendo.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Aplicaciones de la derivada",
+      "subtopic": "gráfica a partir de la derivada",
+      "content": "La derivada de una función $f$ es $f'(x)=\\text{sen}\\,x$ en $[0,2\\pi]$. ¿Cuál afirmación sobre $f$ es correcta?",
+      "options": [
+        "$f$ tiene un máximo local en $x=\\tfrac{\\pi}{2}$, donde $f'$ alcanza su valor máximo.",
+        "$f$ tiene un máximo local en $x=\\pi$ y es cóncava hacia abajo en $\\left(\\tfrac{\\pi}{2},\\tfrac{3\\pi}{2}\\right)$.",
+        "$f$ tiene un mínimo local en $x=\\pi$, porque ahí $f'$ pasa de positiva a negativa.",
+        "$f$ es negativa en $(\\pi,2\\pi)$, porque ahí $f'$ es negativa."
+      ],
+      "correct_option": "$f$ tiene un máximo local en $x=\\pi$ y es cóncava hacia abajo en $\\left(\\tfrac{\\pi}{2},\\tfrac{3\\pi}{2}\\right)$.",
+      "difficulty": 1350,
+      "demanda": "argumentacion",
+      "distractores": {
+        "$f$ tiene un máximo local en $x=\\tfrac{\\pi}{2}$, donde $f'$ alcanza su valor máximo.": "extremo_donde_f_prima_es_extrema",
+        "$f$ tiene un mínimo local en $x=\\pi$, porque ahí $f'$ pasa de positiva a negativa.": "maximo_y_minimo_invertidos",
+        "$f$ es negativa en $(\\pi,2\\pi)$, porque ahí $f'$ es negativa.": "f_negativa_donde_f_prima_negativa"
+      },
+      "solucion": "$\\text{sen}\\,x>0$ en $(0,\\pi)$ y $<0$ en $(\\pi,2\\pi)$: $f$ crece y luego decrece, máximo en $\\pi$. $f'$ decrece en $(\\tfrac{\\pi}{2},\\tfrac{3\\pi}{2})$, así que ahí $f$ es cóncava hacia abajo. El signo de $f'$ dice si $f$ sube o baja, no si $f$ es positiva.",
+      "fuente": "propia"
+    }
+  ]
+}

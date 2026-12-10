@@ -2487,5 +2487,260 @@
         "tags": [
             "Argumentación"
         ]
+    },
+    {
+        "id": "TG10-db67b89033",
+        "content": "La válvula de una rueda de bicicleta de radio $35$ cm está tocando el suelo en $t=0$, y la rueda da una vuelta cada $0{,}5$ s. ¿Qué función da la altura $h$ de la válvula sobre el suelo, en cm, a los $t$ segundos?",
+        "difficulty": 1000,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "modelación de fenómenos periódicos",
+        "options": [
+            "$h(t)=35-35\\cos(0{,}5\\,t)$",
+            "$h(t)=35-35\\cos(4\\pi t)$",
+            "$h(t)=35+35\\cos(4\\pi t)$",
+            "$h(t)=-35\\cos(4\\pi t)$"
+        ],
+        "correct_option": "$h(t)=35-35\\cos(4\\pi t)$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "TG10-5038503a7e",
+        "content": "En un puerto, la profundidad del agua varía de forma periódica entre $3$ m en la bajamar y $11$ m en la pleamar. Si se modela con $D(t)=a\\cos(bt)+d$, ¿cuáles son la amplitud $a$ y la línea media $d$?",
+        "difficulty": 750,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "modelación de fenómenos periódicos",
+        "options": [
+            "$a=8$ m y $d=7$ m",
+            "$a=11$ m y $d=7$ m",
+            "$a=4$ m y $d=7$ m",
+            "$a=4$ m y $d=0$ m"
+        ],
+        "correct_option": "$a=4$ m y $d=7$ m",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "TG10-64cef9fbc1",
+        "content": "Una masa colgada de un resorte oscila y su posición, en cm, es $x(t)=5\\cos(4\\pi t)$, con $t$ en segundos. ¿Cuánto tarda en hacer una oscilación completa?",
+        "difficulty": 800,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "modelación de fenómenos periódicos",
+        "options": [
+            "$4\\pi$ s",
+            "$2$ s",
+            "$8\\pi^2$ s",
+            "$0{,}5$ s"
+        ],
+        "correct_option": "$0{,}5$ s",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "TG10-7bb91e79bf",
+        "content": "La temperatura de una ciudad, en °C, a las $h$ horas desde la medianoche, se modela con $T(h)=18+6\\,\\text{sen}\\!\\left(\\dfrac{\\pi(h-9)}{12}\\right)$. Según el modelo, ¿a qué hora se alcanza la temperatura máxima?",
+        "difficulty": 1050,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "modelación de fenómenos periódicos",
+        "options": [
+            "A las 15 h (3 p. m.)",
+            "A las 9 h (9 a. m.)",
+            "A las 21 h (9 p. m.)",
+            "A las 6 h (6 a. m.)"
+        ],
+        "correct_option": "A las 15 h (3 p. m.)",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "TG10-3e9c354136",
+        "content": "La punta de un aspa de molino de viento sube de $2$ m a $42$ m sobre el suelo y vuelve a bajar; da una vuelta cada $10$ s y en $t=0$ está en el punto más bajo. Luisa propone $h(t)=22-20\\cos\\!\\left(\\dfrac{t}{10}\\right)$. ¿Tiene razón?",
+        "difficulty": 1150,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "modelación de fenómenos periódicos",
+        "options": [
+            "Sí: la amplitud $20$ y la línea media $22$ son correctas, y el $10$ del periodo va dividiendo a $t$.",
+            "No: con $b=\\tfrac{1}{10}$ el periodo sería $20\\pi$ s; para que sea $10$ s hace falta $b=\\tfrac{\\pi}{5}$.",
+            "No: la amplitud debería ser $40$, la diferencia entre la altura mayor y la menor.",
+            "No: como empieza abajo, la función debería ser $22-20\\,\\text{sen}\\!\\left(\\dfrac{t}{10}\\right)$."
+        ],
+        "correct_option": "No: con $b=\\tfrac{1}{10}$ el periodo sería $20\\pi$ s; para que sea $10$ s hace falta $b=\\tfrac{\\pi}{5}$.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "TG10-6eaf6ff28a",
+        "content": "Una rueda hidráulica de radio $3$ m tiene su eje a $1$ m sobre el nivel del agua y da una vuelta cada $12$ s. Un punto $P$ del borde está en lo más alto en $t=0$, así que su altura sobre el agua es $h(t)=1+3\\cos\\!\\left(\\dfrac{\\pi t}{6}\\right)$. En cada vuelta, ¿cuánto tiempo pasa $P$ bajo el agua?",
+        "difficulty": 1350,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "modelación de fenómenos periódicos",
+        "options": [
+            "Unos $7{,}3$ s",
+            "Unos $2{,}4$ s",
+            "Unos $4{,}7$ s",
+            "$4$ s"
+        ],
+        "correct_option": "Unos $4{,}7$ s",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "TG10-565966b9c5",
+        "content": "Las horas de luz de una ciudad del hemisferio norte en el día $d$ del año se modelan con $L(d)=12+2{,}4\\,\\text{sen}\\!\\left(\\dfrac{2\\pi(d-80)}{365}\\right)$. Según el modelo, ¿cuál es el día más largo del año?",
+        "difficulty": 1100,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "modelación de fenómenos periódicos",
+        "options": [
+            "El día $80$",
+            "El día $354$",
+            "El día $11$",
+            "El día $171$"
+        ],
+        "correct_option": "El día $171$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "TG10-f07dc79941",
+        "content": "En una bahía, la marea alta llega a $5$ m a las $0$ h, la marea baja es de $1$ m y el ciclo se repite cada $12$ h. ¿Qué función da la altura del agua $y$, en metros, a las $t$ horas?",
+        "difficulty": 900,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "modelación de fenómenos periódicos",
+        "options": [
+            "$y=3+2\\cos\\!\\left(\\dfrac{\\pi t}{6}\\right)$",
+            "$y=3+2\\,\\text{sen}\\!\\left(\\dfrac{\\pi t}{6}\\right)$",
+            "$y=3+2\\cos(12t)$",
+            "$y=3+4\\cos\\!\\left(\\dfrac{\\pi t}{6}\\right)$"
+        ],
+        "correct_option": "$y=3+2\\cos\\!\\left(\\dfrac{\\pi t}{6}\\right)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "TG10-6546fab930",
+        "content": "La tabla da la altura de una cabina de una noria en sus primeros minutos.\n\n| $t$ (min) | $0$ | $1$ | $2$ | $3$ | $4$ |\n|---|---|---|---|---|---|\n| $h$ (m) | $2$ | $7{,}9$ | $22$ | $36{,}1$ | $42$ |\n\n¿Cuál es la tasa de cambio promedio de la altura entre $t=1$ y $t=3$ min?",
+        "difficulty": 750,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "razón de cambio",
+        "options": [
+            "$28{,}2$ m/min",
+            "$14{,}1$ m/min",
+            "$0{,}07$ min/m",
+            "$22$ m/min"
+        ],
+        "correct_option": "$14{,}1$ m/min",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "TG10-a3151df7b4",
+        "content": "La misma noria da una vuelta cada $8$ min; una cabina está a $2$ m del suelo en $t=0$ y vuelve a estar a $2$ m en $t=8$. Juan calcula la tasa de cambio promedio de la altura en $[0,8]$, obtiene $0$ m/min y concluye que la cabina no se movió. ¿Qué se le responde?",
+        "difficulty": 1000,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "razón de cambio",
+        "options": [
+            "Tiene razón: si la tasa promedio es $0$, la altura no cambió en ningún momento del intervalo.",
+            "Se equivocó en la cuenta: la tasa promedio es $\\dfrac{80}{8}=10$ m/min, porque la cabina recorrió $80$ m de altura.",
+            "La tasa promedio sí es $0$, pero solo dice que la altura final es igual a la inicial; en el camino la cabina subió $40$ m y bajó $40$ m.",
+            "Se equivocó en la cuenta: la tasa promedio es $\\dfrac{42}{8}$ m/min, porque la altura máxima es $42$ m."
+        ],
+        "correct_option": "La tasa promedio sí es $0$, pero solo dice que la altura final es igual a la inicial; en el camino la cabina subió $40$ m y bajó $40$ m.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "TG10-a888a814af",
+        "content": "Con el modelo de temperatura $T(h)=18+6\\,\\text{sen}\\!\\left(\\dfrac{\\pi(h-9)}{12}\\right)$ (en °C, $h$ en horas), se calcula $T(8{,}75)\\approx 17{,}61$ y $T(9{,}25)\\approx 18{,}39$. ¿Cuál es la mejor estimación de qué tan rápido sube la temperatura a las 9 h?",
+        "difficulty": 950,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "razón de cambio",
+        "options": [
+            "Unos $0{,}78$ °C por hora",
+            "Unos $18$ °C por hora",
+            "Unos $0{,}64$ h por °C",
+            "Unos $1{,}56$ °C por hora"
+        ],
+        "correct_option": "Unos $1{,}56$ °C por hora",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "TG10-170bcfa934",
+        "content": "La tabla da la temperatura de la misma ciudad a lo largo del día.\n\n| hora | $9$ | $12$ | $15$ | $18$ | $21$ |\n|---|---|---|---|---|---|\n| $T$ (°C) | $18$ | $22{,}24$ | $24$ | $22{,}24$ | $18$ |\n\n¿Cuál es la tasa de cambio promedio de la temperatura entre las 12 h y las 21 h?",
+        "difficulty": 850,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "razón de cambio",
+        "options": [
+            "Unos $-0{,}47$ °C/h",
+            "Unos $0{,}47$ °C/h",
+            "$-4{,}24$ °C/h",
+            "Unos $-2{,}12$ h/°C"
+        ],
+        "correct_option": "Unos $-0{,}47$ °C/h",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "TG10-4754f83239",
+        "content": "Una rueda gira siempre con la misma velocidad angular. Sara dice: «como gira a ritmo constante, la altura de un punto del borde cambia a ritmo constante; la tasa promedio de la altura es la misma en cualquier intervalo de $1$ s». ¿Qué se le responde?",
+        "difficulty": 1200,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "razón de cambio",
+        "options": [
+            "Tiene razón: si el ángulo crece a ritmo constante, la altura también.",
+            "No: la altura sigue una sinusoide; cambia más rápido cuando el punto pasa a la altura del eje y casi nada cerca de lo más alto y lo más bajo.",
+            "No: la altura cambia más rápido en lo más alto, porque ahí la altura es mayor.",
+            "No: la altura cambia más rápido en lo más alto y lo más bajo, y casi nada a la altura del eje."
+        ],
+        "correct_option": "No: la altura sigue una sinusoide; cambia más rápido cuando el punto pasa a la altura del eje y casi nada cerca de lo más alto y lo más bajo.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "TG10-6597c956bb",
+        "content": "Un punto del borde de una rueda de radio $0{,}5$ m que da $2$ vueltas por segundo tiene altura $h(t)=0{,}5\\,\\text{sen}(4\\pi t)$ respecto del eje ($t$ en s). Usa el intervalo $[0;\\,0{,}01]$ para estimar qué tan rápido cambia la altura en $t=0$.",
+        "difficulty": 1250,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "razón de cambio",
+        "options": [
+            "Unos $0{,}063$ m/s",
+            "Unos $0{,}16$ s/m",
+            "Unos $6{,}27$ m/s",
+            "Unos $0{,}11$ m/s"
+        ],
+        "correct_option": "Unos $6{,}27$ m/s",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "TG10-12940be4cb",
+        "content": "La posición de una masa en un resorte es $y(t)=-10\\cos(\\pi t)$ cm, con $t$ en segundos: en $t=0$ está abajo, en $t=1$ arriba. Sin hacer cuentas largas, ¿en qué instante del primer segundo cambia su posición más rápido?",
+        "difficulty": 1100,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "razón de cambio",
+        "options": [
+            "En $t=1$ s, cuando está en lo más alto",
+            "En $t=0$ s, cuando arranca desde abajo",
+            "En todos por igual: el resorte oscila a ritmo constante",
+            "En $t=0{,}5$ s, cuando pasa por $y=0$"
+        ],
+        "correct_option": "En $t=0{,}5$ s, cuando pasa por $y=0$",
+        "tags": [
+            "Interpretación"
+        ]
     }
 ]

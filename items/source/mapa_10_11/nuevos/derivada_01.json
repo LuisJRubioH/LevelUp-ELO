@@ -1,0 +1,165 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "La derivada",
+      "subtopic": "tasa media e instantánea",
+      "content": "Una piedra se deja caer desde un puente; a los $t$ segundos ha caído $s(t)=4{,}9t^2$ metros. ¿Cuál es su velocidad media entre $t=1$ s y $t=3$ s?",
+      "options": [
+        "$19{,}6$ m/s",
+        "$39{,}2$ m/s",
+        "$0{,}05$ s/m",
+        "$24{,}5$ m/s"
+      ],
+      "correct_option": "$19{,}6$ m/s",
+      "difficulty": 750,
+      "demanda": "rutina",
+      "distractores": {
+        "$39{,}2$ m/s": "tasa_media_sin_dividir",
+        "$0{,}05$ s/m": "tasa_media_invertida",
+        "$24{,}5$ m/s": "tasa_media_promedia_valores"
+      },
+      "solucion": "$s(1)=4{,}9$ m y $s(3)=44{,}1$ m. Velocidad media $=\\dfrac{44{,}1-4{,}9}{3-1}=\\dfrac{39{,}2}{2}=19{,}6$ m/s.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "La derivada",
+      "subtopic": "tasa media e instantánea",
+      "content": "Para la misma piedra, $s(t)=4{,}9t^2$, se calculó la velocidad media en intervalos $[3,\\,3+h]$ cada vez más cortos.\n\n| $h$ (s) | $0{,}1$ | $0{,}01$ | $0{,}001$ |\n|---|---|---|---|\n| velocidad media (m/s) | $29{,}89$ | $29{,}449$ | $29{,}4049$ |\n\n¿Cuál es la velocidad instantánea en $t=3$ s?",
+      "options": [
+        "$29{,}89$ m/s",
+        "$29{,}4$ m/s",
+        "$44{,}1$ m/s",
+        "$0$ m/s"
+      ],
+      "correct_option": "$29{,}4$ m/s",
+      "difficulty": 900,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$29{,}89$ m/s": "instantanea_como_media_de_un_intervalo",
+        "$44{,}1$ m/s": "instantanea_es_el_valor_de_la_funcion",
+        "$0$ m/s": "cociente_con_h_cero"
+      },
+      "solucion": "Las velocidades medias se acercan a $29{,}4$ a medida que $h$ se acerca a $0$: $29{,}89$, $29{,}449$, $29{,}4049$… Ese valor límite es la velocidad instantánea. $44{,}1$ m es la posición $s(3)$, no una velocidad.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "La derivada",
+      "subtopic": "tasa media e instantánea",
+      "content": "$V(t)$ es el volumen de agua, en litros, de un tanque a los $t$ minutos. Se sabe que $V(10)=350$ y $V(14)=290$. ¿Qué dice la tasa media de $V$ en $[10,14]$?",
+      "options": [
+        "Vale $-60$ L/min: el tanque pierde $60$ L por minuto.",
+        "Vale $15$ L/min: en promedio, el tanque gana $15$ L por minuto.",
+        "Vale $-15$ L/min: en promedio, el tanque pierde $15$ L por minuto.",
+        "Vale $-0{,}067$ min/L: tarda $0{,}067$ min en perder cada litro."
+      ],
+      "correct_option": "Vale $-15$ L/min: en promedio, el tanque pierde $15$ L por minuto.",
+      "difficulty": 800,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Vale $-60$ L/min: el tanque pierde $60$ L por minuto.": "tasa_media_sin_dividir",
+        "Vale $15$ L/min: en promedio, el tanque gana $15$ L por minuto.": "tasa_media_resta_en_orden_cruzado",
+        "Vale $-0{,}067$ min/L: tarda $0{,}067$ min en perder cada litro.": "tasa_media_invertida"
+      },
+      "solucion": "$\\dfrac{V(14)-V(10)}{14-10}=\\dfrac{290-350}{4}=-15$ L/min. El signo negativo indica que el volumen baja; las unidades son litros por minuto. $-60$ L es el cambio total en los $4$ minutos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "La derivada",
+      "subtopic": "tasa media e instantánea",
+      "content": "Un móvil tiene posición $s(t)=t^3$ (metros, $t$ en segundos). Pedro dice: «la velocidad en $t=2$ no se puede calcular: en un instante no pasa tiempo y el cociente queda $\\tfrac{0}{0}$». ¿Qué se le responde?",
+      "options": [
+        "Tiene razón en parte: como en un instante no pasa tiempo, la velocidad en $t=2$ es $0$ m/s.",
+        "Sí se puede: es $s(2)=8$ m/s.",
+        "Sí se puede: es la velocidad media entre $t=2$ y $t=3$, $19$ m/s.",
+        "Sí se puede: es el valor al que se acercan las velocidades medias en $[2,\\,2+h]$ cuando $h$ se acerca a $0$, y vale $12$ m/s."
+      ],
+      "correct_option": "Sí se puede: es el valor al que se acercan las velocidades medias en $[2,\\,2+h]$ cuando $h$ se acerca a $0$, y vale $12$ m/s.",
+      "difficulty": 1100,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón en parte: como en un instante no pasa tiempo, la velocidad en $t=2$ es $0$ m/s.": "cociente_con_h_cero",
+        "Sí se puede: es $s(2)=8$ m/s.": "instantanea_es_el_valor_de_la_funcion",
+        "Sí se puede: es la velocidad media entre $t=2$ y $t=3$, $19$ m/s.": "instantanea_como_media_de_un_intervalo"
+      },
+      "solucion": "$\\dfrac{(2+h)^3-8}{h}=12+6h+h^2$ si $h\\neq 0$. No se pone $h=0$ en el cociente: se mira a qué se acerca cuando $h$ se acerca a $0$, que es $12$. Por eso la velocidad instantánea en $t=2$ es $12$ m/s.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "La derivada",
+      "subtopic": "tasa media e instantánea",
+      "content": "Un cultivo tiene $N(t)=500\\cdot 3^{t}$ bacterias a las $t$ horas. Usa la tasa media en $[2;\\,2{,}01]$ para estimar a qué ritmo crece el cultivo justo en $t=2$ h.",
+      "options": [
+        "Unas $4970$ bacterias por hora",
+        "$4500$ bacterias por hora",
+        "$9000$ bacterias por hora",
+        "Unas $50$ bacterias por hora"
+      ],
+      "correct_option": "Unas $4970$ bacterias por hora",
+      "difficulty": 1200,
+      "demanda": "modelacion",
+      "distractores": {
+        "$4500$ bacterias por hora": "instantanea_es_el_valor_de_la_funcion",
+        "$9000$ bacterias por hora": "instantanea_como_media_de_un_intervalo",
+        "Unas $50$ bacterias por hora": "tasa_media_sin_dividir"
+      },
+      "solucion": "$N(2)=4500$ y $N(2{,}01)=4500\\cdot 3^{0{,}01}\\approx 4549{,}7$. Tasa media $\\approx \\dfrac{49{,}7}{0{,}01}\\approx 4970$ bacterias/h (el valor exacto es $4500\\ln 3\\approx 4944$). $9000$ es la tasa media de toda la tercera hora, no la de ese instante.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "La derivada",
+      "subtopic": "tasa media e instantánea",
+      "content": "En la gráfica de la posición $s(t)$ de un ciclista se marcan los puntos $P=(t_1,\\,s(t_1))$ y $Q=(t_2,\\,s(t_2))$ y se traza la recta secante $PQ$. ¿Qué representa la pendiente de esa recta?",
+      "options": [
+        "La velocidad instantánea del ciclista en $t_1$",
+        "La velocidad media del ciclista entre $t_1$ y $t_2$",
+        "La distancia que recorrió el ciclista entre $t_1$ y $t_2$",
+        "La posición del ciclista en el instante intermedio entre $t_1$ y $t_2$"
+      ],
+      "correct_option": "La velocidad media del ciclista entre $t_1$ y $t_2$",
+      "difficulty": 950,
+      "demanda": "interpretacion",
+      "distractores": {
+        "La velocidad instantánea del ciclista en $t_1$": "secante_confundida_con_tangente",
+        "La distancia que recorrió el ciclista entre $t_1$ y $t_2$": "tasa_media_sin_dividir",
+        "La posición del ciclista en el instante intermedio entre $t_1$ y $t_2$": "tasa_media_promedia_valores"
+      },
+      "solucion": "La pendiente de $PQ$ es $\\dfrac{s(t_2)-s(t_1)}{t_2-t_1}$: cambio de posición entre tiempo transcurrido, es decir, la velocidad media. La velocidad en $t_1$ es la pendiente de la recta tangente en $P$, a la que se acercan las secantes cuando $Q$ se acerca a $P$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "La derivada",
+      "subtopic": "tasa media e instantánea",
+      "content": "Un carro recorre $120$ km en $2$ h, y su posición cambia de forma suave (sin saltos ni esquinas en la gráfica). ¿Cuál de estas afirmaciones es necesariamente cierta?",
+      "options": [
+        "Su velocidad fue $60$ km/h en todo momento.",
+        "A la hora de haber salido iba a $60$ km/h.",
+        "En algún instante del viaje su velocidad fue exactamente $60$ km/h.",
+        "Nunca pasó de $60$ km/h."
+      ],
+      "correct_option": "En algún instante del viaje su velocidad fue exactamente $60$ km/h.",
+      "difficulty": 1300,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Su velocidad fue $60$ km/h en todo momento.": "media_tomada_como_constante",
+        "A la hora de haber salido iba a $60$ km/h.": "media_asignada_al_punto_medio",
+        "Nunca pasó de $60$ km/h.": "media_tomada_como_maximo"
+      },
+      "solucion": "La velocidad media es $120/2=60$ km/h. Si el carro siempre hubiera ido a más de $60$ km/h habría recorrido más de $120$ km, y si siempre a menos, menos; como la velocidad cambia sin saltos, en algún instante valió $60$ km/h (teorema del valor medio). Las demás afirmaciones pueden fallar: pudo arrancar despacio y acelerar.",
+      "fuente": "propia"
+    }
+  ]
+}
