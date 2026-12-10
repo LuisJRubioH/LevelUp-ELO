@@ -106,7 +106,7 @@ html.light .lue-home::after { opacity: .02; }
 .lue-home .kicker {
   font-family: var(--font-pixel);
   font-size: 10px; line-height: 1.6; letter-spacing: 0.03em;
-  color: var(--accent-2); text-transform: uppercase;
+  color: var(--accent-2);
   display: inline-flex; align-items: center; gap: 10px;
 }
 .lue-home .kicker::before { content: ""; width: 20px; height: 2px; background: var(--accent-2); display: inline-block; }

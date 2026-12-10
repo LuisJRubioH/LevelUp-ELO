@@ -207,7 +207,7 @@ html.light .lue-tc .tc-brand .brand-logo-dark { display: none; }
 .lue-tc .stu-row { display: grid; grid-template-columns: 2.2fr 1.3fr 1.2fr 1.2fr 1.1fr 36px; align-items: center; gap: 14px; padding: 13px 20px; border-bottom: 1px solid var(--border); transition: background .15s; }
 .lue-tc .stu-row:last-child { border-bottom: none; }
 .lue-tc .stu-row.head { padding-top: 11px; padding-bottom: 11px; background: var(--surface); }
-.lue-tc .stu-row.head > * { font-family: var(--font-pixel); font-size: 7.5px; letter-spacing: .05em; color: var(--mute); text-transform: uppercase; }
+.lue-tc .stu-row.head > * { font-family: var(--font-pixel); font-size: 7.5px; letter-spacing: .05em; color: var(--mute); }
 .lue-tc .stu-row:not(.head):hover { background: var(--surface); }
 .lue-tc .stu-id { display: flex; align-items: center; gap: 12px; min-width: 0; }
 .lue-tc .stu-id .av { width: 38px; height: 38px; border-radius: 10px; flex: none; display: grid; place-items: center; font-family: var(--font-display); font-weight: 700; font-size: 14px; color: #fff; }
@@ -326,7 +326,7 @@ html.light .lue-tc .tc-brand .brand-logo-dark { display: none; }
   html.light .lue-tc .tc-mobbar .brand-logo-dark { display: none; }
   .lue-tc .tc-mobbar-menu {
     display: inline-flex; align-items: center; gap: 8px; cursor: pointer;
-    font-family: var(--font-pixel); font-size: 8px; letter-spacing: .06em; text-transform: uppercase;
+    font-family: var(--font-pixel); font-size: 8px; letter-spacing: .06em;
     color: var(--text); background: var(--surface-2); border: 1px solid var(--border);
     border-radius: 999px; padding: 9px 14px;
   }
@@ -630,7 +630,7 @@ html.light .lue-tc .tc-brand .brand-logo-dark { display: none; }
 .lue-tc .pd-who b { display: block; font-family: var(--font-display); font-weight: 600; font-size: 16px; }
 .lue-tc .pd-who span { font-size: 12px; color: var(--mute); }
 .lue-tc .pd-body { padding: 22px 24px; }
-.lue-tc .pd-lbl { display: block; font-family: var(--font-pixel); font-size: 7.5px; letter-spacing: .06em; color: var(--mute); text-transform: uppercase; margin-bottom: 11px; }
+.lue-tc .pd-lbl { display: block; font-family: var(--font-pixel); font-size: 7.5px; letter-spacing: .06em; color: var(--mute); margin-bottom: 11px; }
 .lue-tc .pd-problem { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 15px 17px; margin-bottom: 22px; }
 .lue-tc .pd-problem p { font-size: 15px; font-weight: 500; color: var(--text); line-height: 1.5; }
 .lue-tc .pd-image { width: 100%; border-radius: 12px; border: 1px solid var(--border-strong); background: var(--canvas); max-height: 420px; object-fit: contain; margin-bottom: 22px; }
@@ -689,7 +689,7 @@ html.light .lue-tc .tc-brand .brand-logo-dark { display: none; }
 }
 
 /* ============================================================ EXPORTAR */
-.lue-tc .xp-lbl { display: block; font-family: var(--font-pixel); font-size: 7.5px; letter-spacing: .06em; color: var(--mute); text-transform: uppercase; margin-bottom: 12px; }
+.lue-tc .xp-lbl { display: block; font-family: var(--font-pixel); font-size: 7.5px; letter-spacing: .06em; color: var(--mute); margin-bottom: 12px; }
 .lue-tc .xp-card { background: var(--surface-2); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px 22px; box-shadow: 0 18px 44px -34px rgba(0,0,0,.7); }
 .lue-tc .xp-card + .xp-card { margin-top: 18px; }
 .lue-tc .xp-card h4 { font-family: var(--font-display); font-weight: 700; font-size: 14.5px; margin: 0 0 4px; }
@@ -769,7 +769,7 @@ html.light .lue-tc .tc-brand .brand-logo-dark { display: none; }
 .lue-tc .ex-item:hover { border-color: var(--border-strong); }
 .lue-tc .ex-item.on { border-color: color-mix(in srgb, var(--accent) 55%, transparent); background: color-mix(in srgb, var(--accent) 9%, var(--surface)); }
 .lue-tc .ex-item-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 6px; }
-.lue-tc .ex-item-meta { font-family: var(--font-pixel); font-size: 7px; letter-spacing: .04em; color: var(--mute); text-transform: uppercase; }
+.lue-tc .ex-item-meta { font-family: var(--font-pixel); font-size: 7px; letter-spacing: .04em; color: var(--mute); }
 .lue-tc .ex-item-order { font-family: var(--font-display); font-weight: 800; font-size: 12px; color: var(--accent-soft); }
 .lue-tc .ex-item p { font-size: 12.5px; color: var(--dim); line-height: 1.4; margin: 0; max-height: 4.2em; overflow: hidden; }
 
