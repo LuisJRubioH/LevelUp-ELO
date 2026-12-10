@@ -112,6 +112,8 @@ const es = {
     hideChat: "Ocultar chat KatIA",
     question: "Pregunta",
     topicEloLabel: "ELO en este tema",
+    eloNotCounted:
+      "Esta respuesta no cuenta para tu ELO: llegó en menos de 3 segundos o después de 10 minutos. Tómate tu tiempo para leer la pregunta.",
     topicEloNote: "El ELO global del header promedia todos los temas; aquí ves solo el de este tema.",
     feedbackCorrect: "✅ ¡Correcto!",
     feedbackWrong: "❌ Incorrecto",

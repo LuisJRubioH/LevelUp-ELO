@@ -27,6 +27,8 @@ interface PracticeState {
     eloBefore: number;
     eloAfter: number;
     deltaElo: number;
+    /** false: no contó para el ELO (respuesta muy rápida o muy lenta). */
+    eloValid: boolean;
   } | null;
 
   // Estado UI
@@ -43,6 +45,7 @@ interface PracticeState {
     eloBefore: number,
     eloAfter: number,
     deltaElo: number,
+    eloValid?: boolean,
   ) => void;
   setLoading: (loading: boolean) => void;
   setPhase: (phase: PracticeState["phase"]) => void;
@@ -87,7 +90,7 @@ export const usePracticeStore = create<PracticeState>()((set) => ({
       lastAnswer: null,
     }),
 
-  recordAnswer: (itemId, isCorrect, selectedOption, eloBefore, eloAfter, deltaElo) =>
+  recordAnswer: (itemId, isCorrect, selectedOption, eloBefore, eloAfter, deltaElo, eloValid = true) =>
     set((state) => {
       const count = state.sessionQuestionsCount + 1;
       const newCorrectIds = isCorrect
@@ -107,6 +110,7 @@ export const usePracticeStore = create<PracticeState>()((set) => ({
           eloBefore,
           eloAfter,
           deltaElo,
+          eloValid,
         },
         phase: "feedback",
       };

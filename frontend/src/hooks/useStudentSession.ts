@@ -82,6 +82,7 @@ export function useStudentSession() {
           res.elo_before,
           res.elo_after,
           res.delta_elo,
+          res.elo_valid,
         );
       } catch (err) {
         console.error("Error al enviar respuesta:", err);

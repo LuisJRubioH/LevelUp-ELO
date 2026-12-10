@@ -114,6 +114,8 @@ const en: TranslationKeys = {
     hideChat: "Hide KatIA chat",
     question: "Question",
     topicEloLabel: "ELO in this topic",
+    eloNotCounted:
+      "This answer doesn't count toward your ELO: it came in under 3 seconds or after 10 minutes. Take your time to read the question.",
     topicEloNote: "The global ELO in the header averages every topic; this only shows this topic's ELO.",
     feedbackCorrect: "✅ Correct!",
     feedbackWrong: "❌ Incorrect",

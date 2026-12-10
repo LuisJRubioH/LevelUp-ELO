@@ -311,10 +311,23 @@ export function Practice() {
             <p className="text-sm font-medium">
               {lastAnswer.isCorrect ? t("practice.feedbackCorrect") : t("practice.feedbackWrong")}
             </p>
+            {lastAnswer.eloValid === false && (
+              <p className="text-xs text-amber-300 mt-1" data-testid="elo-not-counted">
+                {t("practice.eloNotCounted")}
+              </p>
+            )}
             <p className="text-xs text-slate-400 mt-1">
               {t("practice.topicEloLabel")} ({currentItem.topic}):{" "}
               {Math.round(lastAnswer.eloBefore)} →{" "}
-              <span className={lastAnswer.deltaElo >= 0 ? "text-green-400" : "text-red-400"}>
+              <span
+                className={
+                  lastAnswer.deltaElo === 0
+                    ? "text-slate-300"
+                    : lastAnswer.deltaElo > 0
+                      ? "text-green-400"
+                      : "text-red-400"
+                }
+              >
                 {Math.round(lastAnswer.eloAfter)}
               </span>{" "}
               ({lastAnswer.deltaElo >= 0 ? "+" : ""}
