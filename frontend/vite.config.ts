@@ -68,7 +68,6 @@ export default defineConfig({
   server: {
     port: 5173,
     proxy: {
-      "/items": { target: "http://localhost:8000", changeOrigin: true },
       // Proxy todas las peticiones /api/* a FastAPI en dev
       // ws: true → reenvía también el upgrade WebSocket (liga PvP)
       "/api": {
