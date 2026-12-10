@@ -40,6 +40,11 @@ html.light .lue-dx {
   --glow-a: rgba(139,92,246,.18); --glow-b: rgba(45,212,191,.16);
 }
 .lue-dx * { box-sizing: border-box; }
+/* Dentro del shell (.lue-tc) la página ya tiene fondo, rejilla y halos de ancho completo:
+   el lienzo y los halos propios de .lue-dx dibujaban un rectángulo de bordes duros dentro
+   del área con margen (QA 2026-12-09 #16). Ahí .lue-dx es transparente y usa los del shell. */
+.lue-tc .lue-dx { background: transparent; min-height: 0; }
+.lue-tc .lue-dx::before { display: none; }
 .lue-dx::before {
   content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none;
   background-image:
