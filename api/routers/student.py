@@ -244,13 +244,13 @@ def next_question(
 
 
 def _ficha_ref(topic: str | None, subtopic: str | None) -> FichaRef | None:
-    """Spec 008 FR-087: the card of an item's subtopic, if it has one."""
+    """Spec 008 FR-088: the card of an item's subtopic, if it has one."""
     ficha = ficha_for(topic, subtopic)
     return FichaRef(**ficha.ref()) if ficha else None
 
 
 def _course_fichas(items: list[dict]) -> dict[str, list[FichaRef]]:
-    """Spec 008 FR-085: topic → the cards of the subtopics this course has live items of, in the
+    """Spec 008 FR-086: topic → the cards of the subtopics this course has live items of, in the
     order of their ids."""
     found = {
         ficha.id: ficha
@@ -270,7 +270,7 @@ def _course_fichas(items: list[dict]) -> dict[str, list[FichaRef]]:
 
 @router.get("/fichas/{course_id}/{ficha_id}", response_model=FichaResponse)
 def ficha_detail(course_id: str, ficha_id: str, user: CurrentUser, repo: RepoDep):
-    """Spec 008 FR-086: a content card, to whoever may open the course's map (spec 003 L1: an
+    """Spec 008 FR-087: a content card, to whoever may open the course's map (spec 003 L1: an
     enrolled student; a teacher of the course or an admin, read only). It is text: nothing is
     stored. 404 when the course has no live item of the card's subtopic."""
     _path_access(repo, user, course_id)
@@ -2082,7 +2082,7 @@ def course_map(course_id: str, user: CurrentUser, repo: RepoDep):
             raw.append({"topic": topic, "label": topic, "elo": elo, "rd": rd, "item_count": len(diffs)})
 
     raw = raw[:30]  # tope de nodos para no saturar el mapa
-    # Spec 008 FR-085: each topic's cards ride on its first node.
+    # Spec 008 FR-086: each topic's cards ride on its first node.
     course_fichas = _course_fichas(items)
     first_of_topic = {n["topic"]: i for i, n in reversed(list(enumerate(raw)))}
 

@@ -28,7 +28,7 @@ class NextQuestionRequest(BaseModel):
 
 
 class FichaRef(BaseModel):
-    """Spec 008 FC (FR-085, FR-087): a content card named where it can be opened."""
+    """Spec 008 FC (FR-086, FR-088): a content card named where it can be opened."""
 
     id: str
     title: str
@@ -44,7 +44,7 @@ class ItemResponse(BaseModel):
     options: list[str]
     image_url: str | None = None
     tags: list[str] = []
-    ficha: FichaRef | None = None  # spec 008 FR-087: the card of the item's subtopic
+    ficha: FichaRef | None = None  # spec 008 FR-088: the card of the item's subtopic
 
 
 class AnswerPreview(BaseModel):
@@ -423,7 +423,7 @@ class MapNode(BaseModel):
     approximate: bool = False  # the topic rating is a reconciled baseline (FR-034a)
     item_count: int
     state: str  # completed | current | available | blocked
-    fichas: list[FichaRef] = []  # spec 008 FR-085: the cards of this topic's subtopics
+    fichas: list[FichaRef] = []  # spec 008 FR-086: the cards of this topic's subtopics
 
 
 class FichaBlock(BaseModel):
@@ -443,7 +443,7 @@ class FichaErrorSection(BaseModel):
 
 
 class FichaResponse(BaseModel):
-    """Spec 008 FR-086: a content card for the student — never its error's catalogue tag."""
+    """Spec 008 FR-087: a content card for the student — never its error's catalogue tag."""
 
     id: str
     course_id: str

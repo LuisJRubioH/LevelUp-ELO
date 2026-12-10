@@ -135,7 +135,7 @@ export function CourseMap() {
     };
   }, [data]);
 
-  // Spec 008 FR-085: las fichas de cada tema, leídas de la respuesta del API (no del relleno
+  // Spec 008 FR-086: las fichas de cada tema, leídas de la respuesta del API (no del relleno
   // de desarrollo, que copia nodos).
   const fichaGroups = (data?.nodes ?? []).filter((n) => n.fichas && n.fichas.length > 0);
 
@@ -265,7 +265,7 @@ export function CourseMap() {
         </div>
       </div>
 
-      {/* Spec 008 FR-085: fichas de repaso por tema (10.° y 11.°) */}
+      {/* Spec 008 FR-086: fichas de repaso por tema (10.° y 11.°) */}
       {fichaGroups.length > 0 && (
         <section className="lm-practice lm-fichas" aria-label={t("ficha.mapTitle")}>
           <header className="lm-practice-head">
