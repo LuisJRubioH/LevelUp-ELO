@@ -30,9 +30,10 @@ import {
   PolyaClosing,
   TrapExample,
   WorkedExample,
-  useLessonItems,
   type LessonItem,
 } from "./LessonBlocks";
+import { useLessonItems } from "./useLessonItems";
+import { isElevenBlock } from "./isElevenBlock";
 import "./lessonBlocks.css";
 
 type Props = {
@@ -125,12 +126,6 @@ function StaircaseExplorer({
       </aside>
     </section>
   );
-}
-
-/** Un nodo se pinta aquí si su contenido lo declara. */
-// eslint-disable-next-line @typescript-eslint/no-explicit-any
-export function isElevenBlock(content: any): boolean {
-  return content?.kind === "eleven_block_node";
 }
 
 export function ElevenBlockLesson({

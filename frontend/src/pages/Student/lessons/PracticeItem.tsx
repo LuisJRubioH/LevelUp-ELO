@@ -5,21 +5,8 @@ import { MathFormula } from "../../../components/Math/MathContent";
 import { Button } from "../../../components/ui/Button";
 import "./PracticeItem.css";
 
-export type AnswerMap = Record<string, string>;
-export type FeedbackMap = Record<string, string>;
-
-type RestoredResponse = {
-  is_expected: boolean | null;
-  selected_option: string;
-};
-
-export function restoredAnswers(responses: Record<string, RestoredResponse>): AnswerMap {
-  return Object.fromEntries(
-    Object.entries(responses)
-      .filter(([, response]) => response.is_expected)
-      .map(([id, response]) => [id, response.selected_option]),
-  );
-}
+export type { AnswerMap, FeedbackMap } from "./restoredAnswers";
+import type { AnswerMap, FeedbackMap } from "./restoredAnswers";
 
 /** Item de práctica compartido por los rompe-hielo/hubs de N2/N3/N4 y la
  * práctica mixta de N4 (numeric/single_select/multi_select + historia+imagen

@@ -3,7 +3,8 @@ import { useMutation } from "@tanstack/react-query";
 import { useNavigate } from "react-router-dom";
 import { studentApi, type LessonDetail, type LessonInteractionResult } from "../../../api/student";
 import { Button } from "../../../components/ui/Button";
-import { PracticeItem, restoredAnswers, type AnswerMap, type FeedbackMap } from "./PracticeItem";
+import { PracticeItem } from "./PracticeItem";
+import { restoredAnswers, type AnswerMap, type FeedbackMap } from "./restoredAnswers";
 import "./LevelTwoLesson.css";
 import { HubDestinationArt } from "./HubDestinationArt";
 

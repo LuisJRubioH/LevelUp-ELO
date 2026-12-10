@@ -46,7 +46,7 @@ export function Practice() {
   const [deltaElo, setDeltaElo] = useState<number | undefined>(undefined);
   const [showChat, setShowChat] = useState(false);
   // Racha de respuestas correctas consecutivas
-  const [_consecutiveCorrect, setConsecutiveCorrect] = useState(0);
+  const [consecutiveCorrect, setConsecutiveCorrect] = useState(0);
   const [streakToast, setStreakToast] = useState<number | null>(null);
 
   // Timer por pregunta — se resetea al cargar la nueva pregunta
@@ -77,17 +77,18 @@ export function Practice() {
     }
   }, [courseId, phase, loadNextQuestion]);
 
-  // Resetear estado local al cargar nueva pregunta
-  useEffect(() => {
-    if (phase === "question") {
-      timer.reset();
-      timer.start();
-      setSelectedOption(null);
-      setSubmitted(false);
-      setSubmitting(false);
-      setShowChat(false);
-    }
-  }, [currentItem?.id]); // eslint-disable-line react-hooks/exhaustive-deps
+  // Resetear estado local al cargar nueva pregunta. Se ajusta durante el render (no en un
+  // efecto) para que la pregunta nueva nunca se pinte con la opción o el chat de la anterior.
+  const [resetForItemId, setResetForItemId] = useState<string | null>(null);
+  if (phase === "question" && currentItem && currentItem.id !== resetForItemId) {
+    setResetForItemId(currentItem.id);
+    timer.reset();
+    timer.start();
+    setSelectedOption(null);
+    setSubmitted(false);
+    setSubmitting(false);
+    setShowChat(false);
+  }
 
   const handleSelectOption = (option: string) => {
     // Solo permite cambiar opción si no se ha enviado aún
@@ -118,26 +119,25 @@ export function Practice() {
   // El header (RankBadge) muestra ELO global, así que lo refrescamos desde
   // /stats en lugar de pisarlo con el del tópico (causaba la inconsistencia
   // entre sidebar 1022 vs feedback 1009).
-  useEffect(() => {
-    if (lastAnswer) {
-      setDeltaElo(lastAnswer.deltaElo);
-      setSubmitting(false);
-
-      studentApi.stats()
-        .then((s) => {
-          setDisplayRating(s.display_rating ?? null);
-          setRankLabel(s.rank_label ?? null);
-        })
-        .catch(() => {/* silencioso — siguiente respuesta volverá a intentar */});
-
-      setConsecutiveCorrect((prev) => {
-        const next = lastAnswer.isCorrect ? prev + 1 : 0;
-        if (lastAnswer.isCorrect && STREAK_MILESTONES.includes(next)) {
-          setStreakToast(next);
-        }
-        return next;
-      });
+  const [handledAnswer, setHandledAnswer] = useState<typeof lastAnswer>(null);
+  if (lastAnswer && lastAnswer !== handledAnswer) {
+    setHandledAnswer(lastAnswer);
+    setDeltaElo(lastAnswer.deltaElo);
+    setSubmitting(false);
+    const next = lastAnswer.isCorrect ? consecutiveCorrect + 1 : 0;
+    setConsecutiveCorrect(next);
+    if (lastAnswer.isCorrect && STREAK_MILESTONES.includes(next)) {
+      setStreakToast(next);
     }
+  }
+  useEffect(() => {
+    if (!lastAnswer) return;
+    studentApi.stats()
+      .then((s) => {
+        setDisplayRating(s.display_rating ?? null);
+        setRankLabel(s.rank_label ?? null);
+      })
+      .catch(() => {/* silencioso — siguiente respuesta volverá a intentar */});
   }, [lastAnswer]);
 
   const dismissStreakToast = useCallback(() => setStreakToast(null), []);

@@ -219,7 +219,8 @@ export function TeacherExams() {
   const [courses, setCourses] = useState<Course[]>([]);
   const [filterCourse, setFilterCourse] = useState<string>("");
   const [templates, setTemplates] = useState<ExamTemplate[]>([]);
-  const [loading, setLoading] = useState(false);
+  // The course whose templates arrived last: the list is loading until it is the chosen one.
+  const [templatesFor, setTemplatesFor] = useState<string | null>(null);
   const [error, setError] = useState("");
 
   const [editing, setEditing] = useState<ExamTemplate | null>(null);
@@ -239,8 +240,9 @@ export function TeacherExams() {
   const [formItemIds, setFormItemIds] = useState<string[]>([]);
   // Spec 006 FR-060: open questions, each with the reference solution the AI grades against.
   const [formOpen, setFormOpen] = useState<OpenQuestionInput[]>([]);
-  const [catalog, setCatalog] = useState<ItemCatalogEntry[]>([]);
-  const [catalogLoading, setCatalogLoading] = useState(false);
+  const [catalogFetched, setCatalog] = useState<ItemCatalogEntry[]>([]);
+  // As with the templates: the catalog is loading until the form's course is the one that arrived.
+  const [catalogFor, setCatalogFor] = useState<string | null>(null);
   const [filterTopic, setFilterTopic] = useState("");
   const [saving, setSaving] = useState(false);
 
@@ -276,30 +278,40 @@ export function TeacherExams() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
+  const loading = !!filterCourse && templatesFor !== filterCourse;
   useEffect(() => {
     if (!filterCourse) return;
-    setLoading(true);
-    setError("");
+    let alive = true;
     teacherApi
       .examTemplates(filterCourse)
-      .then(setTemplates)
-      .catch(() => setError("No se pudieron cargar los exámenes."))
-      .finally(() => setLoading(false));
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+      .then((list) => {
+        if (!alive) return;
+        setTemplates(list);
+        setError("");
+      })
+      .catch(() => alive && setError("No se pudieron cargar los exámenes."))
+      .finally(() => alive && setTemplatesFor(filterCourse));
+    return () => {
+      alive = false;
+    };
   }, [filterCourse]);
 
+  const catalog = useMemo(
+    () => (formCourseId ? catalogFetched : []),
+    [formCourseId, catalogFetched]
+  );
+  const catalogLoading = !!formCourseId && catalogFor !== formCourseId;
   useEffect(() => {
-    if (!formCourseId) {
-      setCatalog([]);
-      return;
-    }
-    setCatalogLoading(true);
+    if (!formCourseId) return;
+    let alive = true;
     teacherApi
       .itemsCatalog(formCourseId)
-      .then(setCatalog)
-      .catch(() => setError("No se pudo cargar el catálogo de preguntas."))
-      .finally(() => setCatalogLoading(false));
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+      .then((list) => alive && setCatalog(list))
+      .catch(() => alive && setError("No se pudo cargar el catálogo de preguntas."))
+      .finally(() => alive && setCatalogFor(formCourseId));
+    return () => {
+      alive = false;
+    };
   }, [formCourseId]);
 
   const topics = useMemo(() => {

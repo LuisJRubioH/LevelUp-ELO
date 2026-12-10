@@ -8,7 +8,8 @@ import {
 } from "../../../api/student";
 import { MathFormula } from "../../../components/Math/MathContent";
 import { Button } from "../../../components/ui/Button";
-import { PracticeItem, restoredAnswers, type AnswerMap, type FeedbackMap } from "./PracticeItem";
+import { PracticeItem } from "./PracticeItem";
+import { restoredAnswers, type AnswerMap, type FeedbackMap } from "./restoredAnswers";
 import "./LevelFourLesson.css";
 import { HubDestinationArt } from "./HubDestinationArt";
 // ponytail: reutiliza .set-*/.n2-*/.trigger-feedback del Nivel 2 (CSS global) en vez de duplicarlas
