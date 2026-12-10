@@ -14,6 +14,51 @@ export interface Item {
   options: string[];
   image_url?: string;
   tags?: string[];
+  ficha?: FichaRef | null; // spec 008 FR-088: the card of the item's subtopic
+}
+
+/** Spec 008 FC: a content card named where it can be opened (map node, practice item). */
+export interface FichaRef {
+  id: string;
+  title: string;
+  subtopic: string;
+  /** Spec 008 FR-091: «lesson» for an entry lesson without a rating (no subtopic). */
+  kind?: "ficha" | "lesson";
+}
+
+/** A paragraph or display formula (`text`) or a list (`items`); inline `**`, `*`, `$` kept. */
+export interface FichaBlock {
+  kind: "p" | "math" | "ul" | "ol" | "table";
+  text?: string | null;
+  items?: string[] | null;
+  header?: string[] | null; // table (spec 008 LE)
+  rows?: string[][] | null;
+}
+
+/** Spec 008 FR-092: an entry lesson without a rating — free sections, in order. */
+export interface Leccion {
+  id: string;
+  course_id: string;
+  title: string;
+  topic: string;
+  purpose: string;
+  prerequisites: string;
+  intro: FichaBlock[];
+  sections: { title: string; blocks: FichaBlock[] }[];
+}
+
+/** Spec 008 FR-087: a content card — explanation, worked example, typical mistake. */
+export interface Ficha {
+  id: string;
+  course_id: string;
+  title: string;
+  topic: string;
+  subtopic: string;
+  purpose: string;
+  prerequisites: string;
+  idea: FichaBlock[];
+  example: FichaBlock[];
+  error: { title: string; quote: string; body: FichaBlock[] };
 }
 
 /** The change the engine will apply for each outcome (spec 001, FR-030). */
@@ -236,6 +281,7 @@ export interface MapNode {
   approximate?: boolean; // reconciled baseline (FR-034a)
   item_count: number;
   state: "completed" | "current" | "available" | "blocked";
+  fichas?: FichaRef[]; // spec 008 FR-086: the cards of this topic's subtopics
 }
 export interface CourseMap {
   course_id: string;
@@ -633,6 +679,15 @@ export const studentApi = {
 
   courseMap: (course_id: string) =>
     api.get<CourseMap>(`/api/student/map/${encodeURIComponent(course_id)}`),
+
+  leccion: (course_id: string, lesson_id: string) =>
+    api.get<Leccion>(
+      `/api/student/lecciones/${encodeURIComponent(course_id)}/${encodeURIComponent(lesson_id)}`,
+    ),
+  ficha: (course_id: string, ficha_id: string) =>
+    api.get<Ficha>(
+      `/api/student/fichas/${encodeURIComponent(course_id)}/${encodeURIComponent(ficha_id)}`,
+    ),
 
   lesson: (course_id: string, node_id: string) =>
     api.get<LessonDetail>(

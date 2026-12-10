@@ -1,0 +1,63 @@
+/* ============================================================
+   Ficha de contenido (spec 008 FC). Tokens propios, como .lue-map y
+   .lesson-page; tema claro vía html.light. El rojo de la trampa
+   (--zone-trap) es solo del error típico, como en las lecciones.
+   ============================================================ */
+.lue-ficha {
+  --text: #f3f4f8; --dim: #a9b0c0; --surface-2: #16161f; --surface-3: #1d1d29;
+  --border: rgba(255,255,255,.08); --accent-2: #2dd4bf;
+  --font-display: "Poppins", "Inter", sans-serif;
+  max-width: 720px; margin: 0 auto; color: var(--text);
+  display: flex; flex-direction: column; gap: 18px;
+  line-height: 1.6; font-size: 15px;
+}
+html.light .lue-ficha {
+  --text: #10162a; --dim: #4a5568; --surface-2: #f7f9fc; --surface-3: #eef1f8;
+  --border: rgba(15,23,42,.10); --accent-2: #0f8f82;
+}
+.lue-ficha.compact { font-size: 14px; gap: 14px; }
+.lue-ficha p { margin: 0 0 10px; }
+.lue-ficha p:last-child { margin-bottom: 0; }
+
+.lue-ficha .fv-kicker { font-size: 12px; letter-spacing: .04em; color: var(--accent-2); font-weight: 600; }
+.lue-ficha .fv-head h2 { font-family: var(--font-display); font-weight: 700; font-size: 24px; margin: 4px 0 8px; line-height: 1.25; }
+.lue-ficha.compact .fv-head h2 { font-size: 19px; }
+.lue-ficha .fv-purpose { font-size: 1.07em; }
+.lue-ficha .fv-before { color: var(--dim); font-size: .93em; }
+
+.lue-ficha .fv-section {
+  padding: 16px 18px; border-radius: 14px;
+  background: var(--surface-2); border: 1px solid var(--border);
+}
+.lue-ficha .fv-section h3 {
+  display: flex; align-items: center; gap: 10px;
+  font-family: var(--font-display); font-weight: 700; font-size: 16px; margin: 0 0 12px;
+}
+/* numeral tabular en disco: el orden de lectura es parte de la ficha */
+.lue-ficha .fv-step {
+  flex: none; width: 26px; height: 26px; border-radius: 50%;
+  display: inline-grid; place-items: center;
+  font-size: 13px; font-variant-numeric: tabular-nums;
+  background: color-mix(in srgb, var(--accent-2) 18%, transparent); color: var(--accent-2);
+}
+.lue-ficha .fv-example { border-left: 3px solid var(--accent-2); }
+.lue-ficha .fv-error { border-color: color-mix(in srgb, var(--zone-trap) 45%, transparent); }
+.lue-ficha .fv-error .fv-step { background: color-mix(in srgb, var(--zone-trap) 16%, transparent); color: var(--zone-trap); }
+.lue-ficha .fv-quote {
+  padding: 10px 12px; border-radius: 10px; font-style: italic;
+  background: color-mix(in srgb, var(--zone-trap) 8%, transparent);
+}
+.lue-ficha .fv-quote .fv-x { color: var(--zone-trap); font-style: normal; font-weight: 700; }
+
+.lue-ficha .fv-list { margin: 0 0 10px; padding-left: 1.4em; list-style: disc; display: flex; flex-direction: column; gap: 6px; }
+.lue-ficha .fv-ol { list-style: decimal; }
+.lue-ficha .fv-ol li::marker { color: var(--accent-2); font-weight: 700; }
+.lue-ficha .fv-math { overflow-x: auto; margin: 4px 0 12px; text-align: center; }
+
+/* Tablas (spec 008 LE): se desplazan solas en el celular, sin romper la ficha */
+.lue-ficha .fv-table-wrap { overflow-x: auto; margin: 4px 0 12px; }
+.lue-ficha .fv-table { border-collapse: collapse; width: 100%; font-size: .94em; font-variant-numeric: tabular-nums; }
+.lue-ficha .fv-table th,
+.lue-ficha .fv-table td { padding: 7px 10px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+.lue-ficha .fv-table th { color: var(--accent-2); font-weight: 600; border-bottom-color: color-mix(in srgb, var(--accent-2) 35%, transparent); }
+.lue-ficha .fv-intro { color: var(--dim); }

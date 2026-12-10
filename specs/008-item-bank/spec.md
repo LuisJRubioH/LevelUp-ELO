@@ -62,6 +62,15 @@ wrong item can be taken out of circulation without losing anyone's history.
   subtopics, ids, tags and how its bank is composed (delivery S11)
 - `scripts/build_saber11_bank.py` — the Saber 11 bank's generator and its `--check` (delivery S11)
 - `src/domain/bank/mapa_10_11.py` — the closed lists of the 10.° and 11.° map (deliveries RG, PC)
+- `src/domain/bank/fichas.py` — a content card of the 10.° and 11.° map: its format and checks
+  (delivery FC)
+- `api/fichas.py` — reads the cards of `Implementacion/fichas_10_11/` once per process (delivery FC)
+- `frontend/src/components/Ficha/` — a card as the student reads it, and «Repasa la ficha» in
+  practice (delivery FC)
+- `frontend/src/pages/Student/Ficha.tsx` — a card's own screen, opened from the course map
+  (delivery FC)
+- `frontend/src/pages/Student/Leccion.tsx` — an entry lesson's own screen, opened from the course
+  map (delivery LE)
 - `src/domain/bank/precalculo.py` — the 11.° course «Precálculo y cálculo»: its sources, ids,
   tags and how its bank is composed (delivery PC)
 - `scripts/build_precalculo_bank.py` — the 11.° course's generator and its `--check` (delivery PC)
@@ -104,6 +113,8 @@ request that completes a delivery marks it closed and fills all its rows.
 | **RC** | The content map's first cycle (MAPA_CONTENIDO_10_11.md § 4–5): rate of change in 10.° and 11.° — new questions for the four empty subtopics «modelación de fenómenos periódicos» and «razón de cambio» (10.°), «tasa media e instantánea» and «gráfica a partir de la derivada» (11.°), each reaching its map goal with at least two items of difficulty ≥ 1100 and at most half of the new ones routine; written by the planner, every key checked by computation; no change to a generator | closed |
 | **EL** | The content map's second cycle: two of 11.°'s empty subtopics, «exponencial y logarítmica» (C11.F5) and «sucesiones y aproximación» (C11.L1) — new questions reaching each map goal with at least three items of difficulty ≥ 1100 and at most half routine; written by the planner, every key checked by computation; no change to a generator (Olimpiada 11.° copies the «Funciones» ones, O11) | closed |
 | **PE** | The content map's third cycle: 11.°'s last empty subtopics of priority 1, «coordenadas polares» (C11.F6) and «error y precisión» (C11.L2) — new questions reaching each map goal with at least three items of difficulty ≥ 1100 and at most half routine — and one new item of difficulty ≥ 1100 in each inherited subtopic of «Funciones» and «Límites y continuidad» that had none; written by the planner, every key checked by computation; no change to a generator (Olimpiada 11.° copies the «Funciones» ones, O11) | closed |
+| **FC** | The content cards of the 10.° and 11.° map (`Implementacion/fichas_10_11/`: short explanation, worked example, typical error of one subtopic) reach the student: the course map lists each topic's cards, a card opens in a screen of its own, and a practice item answered wrong offers its subtopic's card; read from the files, checked against the map's closed lists, never storing anything | closed |
+| **LE** | The map's two entry lessons without a rating (C11.R0, repaso de expresiones algebraicas; C11.L0, exploración de lo infinitesimal; map assumption [S6]) reach the student through FC's path: written in the cards' folder with «Va en» in place of «Para practicar», listed first among their topic's cards on the course map and opened in a screen of their own; no rating, no practice notice, no new subtopic | closed |
 | **IM** | The olympiad's unseen questions imported by the admin from the committee's JSON file and images, without a change to the repository: each in the olympiad course of its grade, reserved; reviewed before anything is stored; stored in one transaction, the same file twice storing nothing; additive `items.imported_at`, `items.imported_by` and `imported_item_images` (both engines, `SCHEMA_VERSION` 18) | closed |
 
 ## Clarifications
@@ -343,6 +354,42 @@ request that completes a delivery marks it closed and fills all its rows.
   C11.L3–L5, with a demand tag; the inherited items keep theirs untouched.
 - Same path as EL: new files `funciones_02` and `limites_02`; the error catalogue gains the nine
   subtopics' errors and the checker their quotas; FR-077 and FR-072 unchanged.
+
+### Session 2026-12-10 (delivery FC)
+
+- Where does the student see a card? → on the course map and after a wrong answer (owner,
+  2026-12-10, option «Mapa + aviso al fallar»): under the map's trail, each topic lists the cards
+  of its subtopics, each opening a screen of its own; in practice, an item of a subtopic with a
+  card offers «Repasa la ficha» after a wrong answer, opened in place so the session goes on.
+  Rejected: a screen before a topic's practice (practice is per topic and cards per subtopic) and
+  the map alone.
+- Where do the cards live? → where their authors write them, `Implementacion/fichas_10_11/`, in
+  the README's format; the API reads them once per process. No table and no migration: a card is
+  text, and its id stays out of the bank (map assumption [S1]).
+- Which course shows a card? → any whose live items carry its topic and subtopic, so Olimpiada 11.°
+  shows the «Funciones» cards it copies (O11).
+- What is left out of the student's view? → internal codes: the error's catalogue tag and the
+  map ids a card cites in passing («(T10.F2)»).
+- The lessons without a rating of the map (C11.R0, C11.L0) can use the same format later; they
+  name no practice subtopic, so they wait for their own place on the map (delivery LE).
+
+### Session 2026-12-10 (delivery LE)
+
+- How do the entry lessons reach the student? → by FC's path (coordinator's note, owner away; the
+  pull request marks it as an assumption): the same folder and header, a line «**Va en:** «Curso» →
+  Tema» instead of «Para practicar», listed on the course map first among their topic's cards with
+  a «Lección de entrada» tag, and a screen of their own. Rejected: eleven-block nodes (V2-R11),
+  because «Precálculo y cálculo» has no lesson route and building one is a far larger delivery.
+- Do they offer «Repasa la ficha» in practice? → no: they name no subtopic and the map calls them
+  lessons, not review (map assumption [S6]).
+- Which course shows a lesson? → any with live items of its topic, so Olimpiada 11.° shows C11.R0
+  too («Números reales y desigualdades», O11).
+- Tags: a lesson names an error's tag for its authors only in parentheses, «(`etiqueta`)», which
+  the reader removes; any other backtick is an error, so no tag reaches the student. C11.R0's tags
+  are the Álgebra básica route's focal misconceptions, not the 10.°–11.° catalogue's, so CI does not
+  check them against that catalogue.
+- Tables: a card or lesson may hold a Markdown table, read as a block of its own (C11.P2's table
+  was drawn as one paragraph before).
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -664,6 +711,44 @@ difficulties and their demand tags.
    «cálculo de límites», «límites al infinito y asíntotas» and «continuidad» holds at least one
    live item of difficulty ≥ 1100.
 
+### User Story 19 - A card to read before and after a mistake (Priority: P1) — FC
+
+**Why this priority**: the map's «contenido complementario» front: six cards were written and no
+student could see them.
+
+**Independent Test**: a course whose items carry a mapped subtopic with a card; open its map, the
+card and a practice item of that subtopic.
+
+**Acceptance Scenarios**:
+
+1. **US19-AS1** — **Given** a course with live items of a subtopic that has a card, **When** an
+   enrolled student opens its map, **Then** the topic's node names the card; a topic with none
+   names none.
+2. **US19-AS2** — **Given** that card, **When** an enrolled student or the course's teacher opens
+   it, **Then** they read its sections without the catalogue tag; a student not enrolled gets 403,
+   and a card whose subtopic the course has no live item of, 404.
+3. **US19-AS3** — **Given** a practice item of that subtopic, **When** it is served, **Then** it
+   names its card, which the screen offers after a wrong answer; an item of another subtopic names
+   none.
+
+### User Story 20 - A short lesson before inequalities and before limits (Priority: P2) — LE
+
+**Why this priority**: the owner added two entry lessons to the approved map (2026-12-09): a brief
+review of algebraic expressions before inequalities and an exploration of the infinitesimal before
+limits. They carry no rating, so the bank alone could not show them.
+
+**Independent Test**: a course with live items of «Límites y continuidad»; open its map and the
+lesson.
+
+**Acceptance Scenarios**:
+
+1. **US20-AS1** — **Given** a course with live items of a topic that has an entry lesson, **When**
+   an enrolled student opens its map, **Then** the topic names the lesson first, marked as a
+   lesson; a topic with none names none.
+2. **US20-AS2** — **Given** that lesson, **When** an enrolled student opens it, **Then** they read
+   its sections in order without any catalogue tag; a student not enrolled gets 403, and a lesson
+   whose topic the course has no live item of, 404.
+
 ### Edge Cases
 
 - **An exam already started with an item retired since**: the item is graded as it was served;
@@ -959,6 +1044,44 @@ difficulties and their demand tags.
   a new question (`PC11-` with a demand tag), at most half «Rutina»; and every other subtopic of
   «Funciones» and «Límites y continuidad» shall hold at least one live item of difficulty ≥ 1100.
 
+**Content cards of the 10.° and 11.° map (FC)**
+
+- **FR-085** [CHANGE]: Each file `Implementacion/fichas_10_11/<id>_<slug>.md` other than the README
+  shall be a card: first line `# <id> · <title>` with a map id (`T10.xx`, `C11.xx`) matching the
+  file name, «Para qué», «Antes de empezar», the sections «La idea», «Ejemplo resuelto» and
+  «Error típico: <title>» opening with its catalogue tag and an example of the error, and «Para
+  practicar» naming a course, topic and subtopic on the map's closed lists; at most one card per
+  subtopic. CI shall fail on a card that breaks any of these or whose tag is not in
+  `catalogo_errores_10_11.json`.
+- **FR-086** [CHANGE]: The course map shall list, on the first node of each topic, the cards of the
+  subtopics the course has live items of (id, title, subtopic), and the student's map screen shall
+  show them under the trail, grouped by topic, each opening the card's screen.
+- **FR-087** [CHANGE]: `GET /api/student/fichas/{course_id}/{ficha_id}` shall serve a card's
+  sections to whoever may open the course's map (spec 003 FR-010, FR-011), 403 to anyone else and
+  404 when the course has no live item of the card's subtopic; it shall store nothing and send
+  neither the error's catalogue tag nor a map id cited in the text.
+- **FR-088** [CHANGE]: A practice item whose topic and subtopic have a card shall carry its id,
+  title and subtopic, and after a wrong answer the practice screen shall offer «Repasa la ficha»,
+  opening the card in place.
+
+**Entry lessons without a rating (LE)**
+
+- **FR-090** [CHANGE]: A file of `Implementacion/fichas_10_11/` whose opening says «**Va en:**
+  «Curso» → Tema» shall be an entry lesson, not a card: first line `# <id> · <title>` with a map
+  id matching the file name, «Para qué», «Antes de empezar», «Va en» naming a course and a topic on
+  the map's closed lists, and at least one section `## <title>`, read in order. FR-085's checks
+  shall skip it. CI shall fail on a lesson that breaks any of these or names a catalogue tag other
+  than in parentheses.
+- **FR-091** [CHANGE]: The course map shall list a topic's entry lessons first among the cards of
+  FR-086 when the course has live items of that topic, each marked `kind: "lesson"` with an empty
+  subtopic (cards carry `kind: "ficha"`), and the map screen shall mark them «Lección de entrada» and
+  open the lesson's screen. A lesson offers nothing in practice.
+- **FR-092** [CHANGE]: `GET /api/student/lecciones/{course_id}/{lesson_id}` shall serve a lesson's
+  header, intro and sections to whoever may open the course's map, 403 to anyone else and 404 when
+  the course has no live item of its topic; it shall store nothing and send neither a catalogue tag
+  nor a map id cited in the text. A card's or lesson's Markdown table shall reach the screen as a
+  table block (header and rows).
+
 **Unseen questions imported by the admin (IM)**
 
 - **FR-050** [CHANGE]: The system shall let the admin import a JSON file — a list of questions, or
@@ -1050,6 +1173,9 @@ Decided by the owner on 2026-10-20 (second round); see § Clarifications.
 - Writing the olympiad's unseen questions and choosing which items enter a test (the olympiad's
   question committee, adjustment 8); O gives them a place, IM lets the admin load them, and both
   only serve them.
+- Approving a card's or lesson's text (FC, LE): they are shown as their authors commit them; the
+  owner reviews them in the pull request. Eleven-block lessons and a lesson route for 10.° and
+  11.° (LE uses the cards' path instead).
 - Editing an imported question in place (IM): a correction is retired and imported again, so the
   question students saw keeps its text in their history.
 
@@ -1161,3 +1287,15 @@ closes their delivery.
 | FR-084 | PE | `tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pe_polar_and_error_reach_the_maps_goals` |
 | US18-AS1 | PE | `tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pe_polar_and_error_reach_the_maps_goals` |
 | FR-081 | OP | `tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_a_published_practice_item_never_leaves`<br>`tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_the_script_writes_the_images_and_checks_them` |
+| FR-085 | FC | `tests/unit/domain/test_spec008_fc_fichas.py::test_spec008_fc_a_ficha_is_read_into_its_sections`<br>`tests/unit/domain/test_spec008_fc_fichas.py::test_spec008_fc_a_ficha_off_the_format_is_refused`<br>`tests/unit/domain/test_spec008_fc_fichas.py::test_spec008_fc_the_file_name_carries_the_id_and_a_subtopic_has_one_ficha`<br>`tests/unit/domain/test_spec008_fc_fichas.py::test_spec008_fc_blocks_keep_paragraphs_lists_and_formulas_apart`<br>`tests/unit/domain/test_spec008_fc_fichas.py::test_spec008_fc_every_committed_ficha_follows_the_format` |
+| FR-086 | FC | `tests/integration/test_spec008_fc_fichas_api.py::test_spec008_fc_the_map_lists_a_topics_fichas` |
+| FR-087 | FC | `tests/integration/test_spec008_fc_fichas_api.py::test_spec008_fc_a_ficha_opens_for_who_may_open_the_map`<br>`tests/unit/domain/test_spec008_fc_fichas.py::test_spec008_fc_the_student_never_receives_an_internal_code` |
+| FR-088 | FC | `tests/integration/test_spec008_fc_fichas_api.py::test_spec008_fc_a_practice_item_names_its_ficha` |
+| US19-AS1 | FC | `tests/integration/test_spec008_fc_fichas_api.py::test_spec008_fc_the_map_lists_a_topics_fichas` |
+| US19-AS2 | FC | `tests/integration/test_spec008_fc_fichas_api.py::test_spec008_fc_a_ficha_opens_for_who_may_open_the_map` |
+| US19-AS3 | FC | `tests/integration/test_spec008_fc_fichas_api.py::test_spec008_fc_a_practice_item_names_its_ficha` |
+| FR-090 | LE | `tests/unit/domain/test_spec008_le_lecciones.py::test_spec008_le_a_lesson_is_read_into_its_sections`<br>`tests/unit/domain/test_spec008_le_lecciones.py::test_spec008_le_a_lesson_off_the_format_is_refused`<br>`tests/unit/domain/test_spec008_le_lecciones.py::test_spec008_le_lessons_and_fichas_share_the_folder_apart`<br>`tests/unit/domain/test_spec008_le_lecciones.py::test_spec008_le_every_committed_lesson_follows_the_format` |
+| FR-091 | LE | `tests/integration/test_spec008_fc_fichas_api.py::test_spec008_le_the_map_lists_a_topics_lesson_first` |
+| FR-092 | LE | `tests/integration/test_spec008_fc_fichas_api.py::test_spec008_le_a_lesson_opens_for_who_may_open_the_map`<br>`tests/unit/domain/test_spec008_le_lecciones.py::test_spec008_le_the_student_never_receives_an_internal_code`<br>`tests/unit/domain/test_spec008_le_lecciones.py::test_spec008_le_blocks_read_a_table` |
+| US20-AS1 | LE | `tests/integration/test_spec008_fc_fichas_api.py::test_spec008_le_the_map_lists_a_topics_lesson_first` |
+| US20-AS2 | LE | `tests/integration/test_spec008_fc_fichas_api.py::test_spec008_le_a_lesson_opens_for_who_may_open_the_map` |

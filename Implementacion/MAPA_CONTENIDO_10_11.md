@@ -132,7 +132,7 @@ Medido sobre `items/bank/trigonometria.json` (164 ítems) y `items/bank/precalcu
 muy básico, antes de inecuaciones: lo justo para despejar y factorizar sin tropezar. Es un
 **apartado de lección**, no un subtema del banco: no tiene rating propio ni meta de ítems. Su
 práctica sale del curso «Álgebra básica», que ya tiene estos temas, y sus errores son los que esa
-ruta ya nombra.
+ruta ya nombra. Lección: [`fichas_10_11/C11.R0_repaso_expresiones_algebraicas.md`](fichas_10_11/C11.R0_repaso_expresiones_algebraicas.md).
 
 | Id | Apartado | Objetivo: el estudiante… | Viene de (Álgebra básica) | Lo usa |
 |---|---|---|---|---|
@@ -163,7 +163,7 @@ calcular límites: qué significa «acercarse sin llegar» y «tan pequeño como
 **apartado de lección**, exploratorio y sin rating propio; las preguntas que salgan de él se
 guardan en el subtema C11.L1 (sucesiones y aproximación), que es donde el banco ya lo admite.
 Encaja con la escena del nivel (Newton en Woolsthorpe y las «últimas razones»,
-`CATALOGO_ACTIVIDADES_10_11.md`).
+`CATALOGO_ACTIVIDADES_10_11.md`). Lección: [`fichas_10_11/C11.L0_exploracion_de_lo_infinitesimal.md`](fichas_10_11/C11.L0_exploracion_de_lo_infinitesimal.md).
 
 | Id | Apartado | Objetivo: el estudiante… | Prerreq. | Lo usa |
 |---|---|---|---|---|

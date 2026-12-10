@@ -10,13 +10,17 @@ esta carpeta, sin editar) dice `OK`.
 |---|---|---|---|
 | 01 | [Asignar nivel, tema y subtema a los 223 ítems de 10.° y 11.°](ENCARGO_01_asignar_temas_10_11.md) | **aceptado** 2026-12-09 ([revisión](REVISION_ENTREGA_1.md)) | `check_encargo_01.py` |
 | 02 | [Preguntas de preparación Saber 11](ENCARGO_02_saber11_matematicas.md) | lotes 1 y 2 **aceptados** (120 preguntas, ya en el banco; revisiones [1](REVISION_ENTREGA_1.md) y [4](REVISION_ENTREGA_4.md)); siguen lotes | `python scripts/build_saber11_bank.py` |
-| 03 | [Preguntas nuevas para los tres temas que le faltan al banco de 10.° y 11.°](ENCARGO_03_temas_que_faltan_10_11.md) | reales **aceptado** (30/30); **siguen** oblicuángulos y cónicas | `check_encargo_03.py` |
-| 04 | [Olimpiada 10.° y 11.°: lo propio de la olimpiada](ENCARGO_04_olimpiada_10_11.md) | después del 03, o en paralelo | `check_encargo_04.py` |
+| 03 | [Preguntas nuevas para los tres temas que le faltan al banco de 10.° y 11.°](ENCARGO_03_temas_que_faltan_10_11.md) | **aceptado** (reales, oblicuángulos y cónicas, ya en el banco; [revisión](REVISION_ENTREGA_2.md)) | `check_encargo_03.py` |
+| 04 | [Olimpiada 10.° y 11.°: lo propio de la olimpiada](ENCARGO_04_olimpiada_10_11.md) | **terminado** ([revisión](REVISION_ENTREGA_3.md)) | `check_encargo_04.py` |
 | 05 | [Preguntas de gráfica para las lecciones de 10.° y 11.°](ENCARGO_05_graficas_10_11.md) | **aceptado** 2026-12-10 (44/44, [revisión](REVISION_ENTREGA_4.md)); esperan en su carpeta a las lecciones | `check_encargo_05.py` |
+| 06 | [Preguntas para los subtemas casi vacíos de 10.° y 11.° (prioridad 2 del mapa)](ENCARGO_06_prioridad_2_del_mapa_10_11.md) | **siguiente**: 51 preguntas en nueve subtemas | `check_encargo_06.py` |
+| 07 | [Etiquetar la demanda de los ítems heredados de 10.° y 11.°](ENCARGO_07_demanda_de_los_heredados_10_11.md) | **abierto**, en paralelo con el 06 | `check_encargo_07.py` |
 
-El 03 va primero porque el banco de 10.° y 11.° es lo que el planeador reagrupa ahora (spec 008):
-cónicas está en cero. El 04 es la prioridad del dueño para la olimpiada; el 05 usa la gráfica
-interactiva recién terminada.
+El 06 va primero: son los subtemas que el mapa marca como prioridad 2 (procedimientos con cero o
+casi cero preguntas: arco y sector, coterminales, velocidad angular, gráficas e inversas
+trigonométricas, suma y diferencia, ángulo doble, verificación de identidades y, en 11.°,
+transformaciones de gráficas). El 07 es corto y de reglas fijas, como el 01: sirve para cambiar
+de tipo de trabajo entre lotes.
 
 ## Cómo entregar
 

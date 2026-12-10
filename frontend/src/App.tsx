@@ -48,6 +48,12 @@ const CourseMap = lazy(() =>
 const Lesson = lazy(() =>
   import("./pages/Student/Lesson").then((m) => ({ default: m.Lesson }))
 );
+const Ficha = lazy(() =>
+  import("./pages/Student/Ficha").then((m) => ({ default: m.Ficha }))
+);
+const Leccion = lazy(() =>
+  import("./pages/Student/Leccion").then((m) => ({ default: m.Leccion }))
+);
 const StudentLayout = lazy(() =>
   import("./pages/Student/StudentLayout").then((m) => ({ default: m.StudentLayout }))
 );
@@ -279,6 +285,14 @@ export default function App() {
               <Route
                 path="/student/course/:courseId/lesson/:nodeId"
                 element={<PathRoute><Lesson /></PathRoute>}
+              />
+              <Route
+                path="/student/course/:courseId/ficha/:fichaId"
+                element={<PathRoute><Ficha /></PathRoute>}
+              />
+              <Route
+                path="/student/course/:courseId/leccion/:lessonId"
+                element={<PathRoute><Leccion /></PathRoute>}
               />
               <Route
                 path="/student/league"
