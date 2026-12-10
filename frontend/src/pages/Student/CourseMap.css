@@ -202,12 +202,12 @@ html.light .lue-map .lm-stage::before { background-image: url("/map-path-light.w
 
 /* ============================================================ RUTA 10.° Y 11.°
    Spec 008 RM (FR-096): la ruta del mapa de contenido sobre el mismo sendero. Un cartel por
-   unidad ocupa casilla y media del sendero (GAP), con sitio para la bandera del paso siguiente. */
+   unidad ocupa una casilla del sendero (GAP). «¡Aquí!» va en la etiqueta del paso actual. */
 .lue-map .lm-route-note {
   position: relative; z-index: 4; max-width: 340px; margin: 10px auto 0; padding: 0 16px;
   text-align: center; font-size: 12.5px; line-height: 1.4; color: var(--dim);
 }
-/* el cartel queda bajo los nodos y sus banderas */
+/* el cartel queda bajo los nodos */
 .lue-map .map-nodes .node-anchor { z-index: 2; }
 .lue-map .lm-unit {
   position: absolute; left: 50%; transform: translate(-50%, -50%); z-index: 1;
@@ -219,6 +219,11 @@ html.light .lue-map .lm-stage::before { background-image: url("/map-path-light.w
 }
 .lue-map .lm-unit-k { display: block; font-family: var(--font-pixel); font-size: 8px; letter-spacing: .04em; color: var(--accent-2); margin-bottom: 6px; }
 .lue-map .lm-unit-t { display: block; font-family: var(--font-display); font-weight: 700; font-size: 15px; line-height: 1.2; text-wrap: balance; }
+.lue-map .here-tag {
+  display: inline-block; margin-bottom: 6px; padding: 5px 8px; border-radius: 7px;
+  font-family: var(--font-pixel); font-size: 8px; letter-spacing: .02em; color: #fff;
+  background: var(--accent); box-shadow: 0 8px 18px -8px var(--glow-a);
+}
 /* una lección de entrada se distingue por su disco teal aunque esté disponible */
 .lue-map .node.lesson.available .disc { color: var(--accent-2); border-color: color-mix(in srgb, var(--accent-2) 55%, transparent); }
 

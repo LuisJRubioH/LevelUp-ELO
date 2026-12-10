@@ -121,7 +121,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **PE** | The content map's third cycle: 11.°'s last empty subtopics of priority 1, «coordenadas polares» (C11.F6) and «error y precisión» (C11.L2) — new questions reaching each map goal with at least three items of difficulty ≥ 1100 and at most half routine — and one new item of difficulty ≥ 1100 in each inherited subtopic of «Funciones» and «Límites y continuidad» that had none; written by the planner, every key checked by computation; no change to a generator (Olimpiada 11.° copies the «Funciones» ones, O11) | closed |
 | **FC** | The content cards of the 10.° and 11.° map (`Implementacion/fichas_10_11/`: short explanation, worked example, typical error of one subtopic) reach the student: the course map lists each topic's cards, a card opens in a screen of its own, and a practice item answered wrong offers its subtopic's card; read from the files, checked against the map's closed lists, never storing anything | closed |
 | **LE** | The map's two entry lessons without a rating (C11.R0, repaso de expresiones algebraicas; C11.L0, exploración de lo infinitesimal; map assumption [S6]) reach the student through FC's path: written in the cards' folder with «Va en» in place of «Para practicar», listed first among their topic's cards on the course map and opened in a screen of their own; no rating, no practice notice, no new subtopic | closed |
-| **RM** | The 10.° and 11.° courses walk the content map's route on the trail, as 8.° walks its lessons (owner, 2026-12-10): one step per subtopic and entry lesson in the order of `MAPA_CONTENIDO_10_11.md` § 3, a banner per unit, nothing locked, a step done with 5 answers and 70 % right; a subtopic step opens a sheet whose practice narrows to its subtopic; read from the map, never stored | closed |
+| **RM** | The 10.° and 11.° courses walk the content map's route on the trail, as 8.° walks its lessons (owner, 2026-12-10): one step per subtopic and entry lesson in the order of `MAPA_CONTENIDO_10_11.md` § 3, a banner per unit, nothing locked, a subtopic step done with 5 answers and 70 % right and a lesson step once marked read; a subtopic step opens a sheet whose practice narrows to its subtopic; read from the map, never stored | closed |
 | **IM** | The olympiad's unseen questions imported by the admin from the committee's JSON file and images, without a change to the repository: each in the olympiad course of its grade, reserved; reviewed before anything is stored; stored in one transaction, the same file twice storing nothing; additive `items.imported_at`, `items.imported_by` and `imported_item_images` (both engines, `SCHEMA_VERSION` 18) | closed |
 
 ## Clarifications
@@ -415,8 +415,12 @@ request that completes a delivery marks it closed and fills all its rows.
   marks where to go next and a step's sheet names its prerequisites as advice.
 - When is a step done? → a subtopic when the student has at least 5 valid answers of it with at
   least 70 % right (assumption: the rating is per topic, so a subtopic has none; these are the
-  study report's counts, FR-042). An entry lesson stores nothing (FR-092), so it counts as done
-  once the student has answered any item of a later step of the route.
+  study report's counts, FR-042). An entry lesson is done once the student marks it read with
+  «Terminé la lección» (or «Practicar») at its end (FR-097). First version counted it done once a
+  later step had answers; the app test of 2026-12-10 found that a lesson never opened then showed
+  as done, so the student's own mark replaced it.
+- Where does «¡Aquí!» go? → in the label of the current step, not as a balloon over its node:
+  the balloon covered the last line of the previous step's label (app test of 2026-12-10).
 - What does a step open? → a subtopic opens a sheet: what the student will be able to do (the
   map's objective, without DBA or ids), the prerequisites, their answers so far, «Practicar» —
   practice of that subtopic, rated under its topic as before — and «Leer la ficha» when it has
@@ -802,13 +806,16 @@ open its map, answer items of one subtopic and open it again.
    course has live items of and the entry lessons of its topics, with no map id; the first step
    not done is the current one and none is locked.
 2. **US21-AS2** — **Given** a subtopic of that route, **When** the student has 5 valid answers of
-   it with at least 70 % right, **Then** its step is done, an entry lesson before it is done too,
-   and the current step moves to the next one; fewer answers leave it as it was.
+   it with at least 70 % right, **Then** its step is done; fewer answers leave it as it was, and
+   answers never complete an entry lesson.
 3. **US21-AS3** — **Given** a subtopic step, **When** the student practises it, **Then** every
    item served is of that subtopic while it has any, and the answer moves the topic's rating as
    before.
 4. **US21-AS4** — **Given** a course without a route (8.°, an olympiad), **When** its map is
    opened, **Then** it carries no route and draws as before.
+5. **US21-AS5** — **Given** an entry lesson of the route, **When** the student finishes it with
+   «Terminé la lección» or «Practicar», **Then** its step is done and the next step not done is
+   current; a teacher's preview stores nothing.
 
 ### Edge Cases
 
@@ -1156,7 +1163,7 @@ open its map, answer items of one subtopic and open it again.
   DBA notes or map ids, the titles of its prerequisite steps, the student's valid answers and
   right answers of it, its card or its lesson, and its state — `completed`, `current` (the first
   step not completed) or `available`; never `blocked`. A subtopic step is completed with at least
-  5 valid answers and at least 70 % right; a lesson step when any later step has an answer. Only
+  5 valid answers and at least 70 % right; a lesson step when the student marked it read (FR-097). Only
   subtopics with live items and lessons of topics with live items are steps. A teacher's or
   admin's preview carries the route with every step available. Any other course carries no route.
 - **FR-095** [CHANGE]: Practice shall accept a subtopic beside the topic: the pool narrows to the
@@ -1165,7 +1172,12 @@ open its map, answer items of one subtopic and open it again.
 - **FR-096** [CHANGE]: The map screen shall draw a course's route on the trail, with a banner per
   unit and the topic nodes as the optional practice below; a subtopic step opens a sheet with its
   objective, prerequisites, answers, «Practicar» and, when it has one, «Leer la ficha»; a lesson
-  step opens the lesson.
+  step opens the lesson. «¡Aquí!» goes in the current step's label.
+- **FR-097** [CHANGE]: `POST /api/student/lecciones/{course_id}/{lesson_id}/leida` shall record
+  that the student read an entry lesson (lesson progress `completed`, idempotent, no rating), 403
+  to a teacher's or admin's preview and to anyone who may not open the map, 404 as FR-092; the
+  lesson screen shall send it from «Terminé la lección» and «Practicar» at its end. Opening the
+  lesson still stores nothing (FR-092).
 
 **Unseen questions imported by the admin (IM)**
 
@@ -1395,3 +1407,5 @@ closes their delivery.
 | US21-AS2 | RM | `tests/integration/test_spec008_rm_ruta_api.py::test_spec008_rm_answers_complete_a_step` |
 | US21-AS3 | RM | `tests/integration/test_spec008_rm_ruta_api.py::test_spec008_rm_practice_narrows_to_a_subtopic` |
 | US21-AS4 | RM | `tests/integration/test_spec008_rm_ruta_api.py::test_spec008_rm_the_map_carries_the_route` |
+| FR-097 | RM | `tests/integration/test_spec008_rm_ruta_api.py::test_spec008_rm_a_lesson_marked_read_completes_its_step`<br>`tests/unit/domain/test_spec008_rm_ruta.py::test_spec008_rm_step_states_follow_the_answers`<br>`frontend/e2e/route-map.spec.ts › «Terminé la lección» marca la lección leída y vuelve al mapa (spec 008 FR-097)` |
+| US21-AS5 | RM | `tests/integration/test_spec008_rm_ruta_api.py::test_spec008_rm_a_lesson_marked_read_completes_its_step` |

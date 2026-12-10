@@ -290,7 +290,8 @@ def ficha_detail(course_id: str, ficha_id: str, user: CurrentUser, repo: RepoDep
 @router.get("/lecciones/{course_id}/{lesson_id}", response_model=LessonResponse)
 def lesson_detail(course_id: str, lesson_id: str, user: CurrentUser, repo: RepoDep):
     """Spec 008 FR-092: an entry lesson without a rating, to whoever may open the course's map;
-    404 when the course has no live item of the lesson's topic. Text only: nothing is stored."""
+    404 when the course has no live item of the lesson's topic. Reading it stores nothing; the
+    student marks it read with FR-097."""
     _path_access(repo, user, course_id)
     lesson = lessons().get(lesson_id)
     if lesson is None or not any(
@@ -298,6 +299,19 @@ def lesson_detail(course_id: str, lesson_id: str, user: CurrentUser, repo: RepoD
     ):
         raise HTTPException(status_code=404, detail="Lección no encontrada")
     return LessonResponse(course_id=course_id, **lesson.public())
+
+
+@router.post("/lecciones/{course_id}/{lesson_id}/leida", status_code=status.HTTP_204_NO_CONTENT)
+def lesson_read(course_id: str, lesson_id: str, user: CurrentUser, repo: RepoDep):
+    """Spec 008 FR-097: the student finished reading an entry lesson — its step of the route is
+    done. Idempotent; never touches a rating. A teacher's or admin's preview stores nothing."""
+    _refuse_preview(_path_access(repo, user, course_id))
+    lesson = lessons().get(lesson_id)
+    if lesson is None or not any(
+        it.get("topic") == lesson.topic for it in repo.get_items_from_db(course_id=course_id)
+    ):
+        raise HTTPException(status_code=404, detail="Lección no encontrada")
+    repo.record_lesson_event(user["user_id"], course_id, lesson_id, "node_completed")
 
 
 # ── Respuestas ─────────────────────────────────────────────────────────────────
@@ -2158,11 +2172,22 @@ def _course_route(repo, user_id, course_id: str, items: list[dict] | None = None
     )
     mapped = steps[0].course_id
     entry = {lid: lesson for lid, lesson in lessons().items() if lesson.course_id == mapped}
+    # Spec 008 FR-097: the entry lessons the student marked read in this course.
+    read = (
+        {
+            lid
+            for lid, state in repo.get_lesson_states(user_id, course_id).items()
+            if lid in entry and state == "completed"
+        }
+        if user_id is not None
+        else set()
+    )
     rows = route_steps(
         steps,
         live=live,
         answers=answers,
         lessons={lid: (lesson.topic, lesson.title) for lid, lesson in entry.items()},
+        read_lessons=read,
         every_step=every_step(),
         preview=user_id is None,
     )

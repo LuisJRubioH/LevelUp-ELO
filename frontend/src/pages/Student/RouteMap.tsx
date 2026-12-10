@@ -23,8 +23,6 @@ const LANE_SEQ = ["C", "R", "C", "L"];
 const TOP = 86;
 const GAP = 92;
 const BOTTOM = 120;
-// Un cartel de unidad ocupa casilla y media: deja sitio a la bandera «¡Aquí!» del paso siguiente.
-const UNIT_SLOTS = 1.5;
 // El paso se completa con estas respuestas (spec 008 FR-094; el servidor decide el estado).
 const DONE_ANSWERS = 5;
 
@@ -119,7 +117,7 @@ export function RouteMap({
           title: step.unit_title,
           n: units,
         });
-        slot += UNIT_SLOTS;
+        slot += 1;
       }
       const lane = LANE_SEQ[i % LANE_SEQ.length];
       out.push({
@@ -213,9 +211,6 @@ export function RouteMap({
                   className={`node-anchor ${slot.lane === "R" ? "lbl-left" : "lbl-right"}`}
                   style={{ left: slot.x, top: slot.y }}
                 >
-                  {slot.step.state === "current" && (
-                    <span className="here-flag">{t("courseMap.here")}</span>
-                  )}
                   <button
                     className={`node ${slot.step.state}${slot.step.kind === "lesson" ? " lesson" : ""}`}
                     onClick={() => openStep(slot.step)}
@@ -238,6 +233,11 @@ export function RouteMap({
                     </span>
                   </button>
                   <span className="node-label">
+                    {/* «¡Aquí!» va con la etiqueta del paso, no flotando encima del nodo:
+                        así no tapa la etiqueta del paso anterior (QA 10 dic). */}
+                    {slot.step.state === "current" && (
+                      <span className="here-tag">{t("courseMap.here")}</span>
+                    )}
                     <span className="nl-idx">
                       {String(slot.i + 1).padStart(2, "0")}
                       {slot.step.kind === "lesson" &&
