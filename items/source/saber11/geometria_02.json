@@ -1,0 +1,332 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "coordenadas cartesianas",
+      "content": "En el plano de la figura cada unidad representa 250 m. Se camina desde A hasta B solo por calles horizontales o verticales, sin diagonales. ¿Cuál es la menor distancia que se puede recorrer?",
+      "options": [
+        "$1750$ m",
+        "$1250$ m",
+        "$750$ m",
+        "$1000$ m"
+      ],
+      "correct_option": "$1750$ m",
+      "difficulty": 1100,
+      "competencia": "interpretacion",
+      "contexto": "comunitario",
+      "generico": true,
+      "fuente": "propia",
+      "image": "geometria_02_01.png"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "paralelismo y perpendicularidad",
+      "content": "En la figura, $r\\parallel s$. Los ángulos marcados $65^\\circ$ y $\\alpha$ son interiores del mismo lado de la transversal. ¿Cuánto mide $\\alpha$?",
+      "options": [
+        "$130^\\circ$",
+        "$115^\\circ$",
+        "$65^\\circ$",
+        "$25^\\circ$"
+      ],
+      "correct_option": "$115^\\circ$",
+      "difficulty": 1050,
+      "competencia": "interpretacion",
+      "contexto": "matematico",
+      "generico": true,
+      "fuente": "propia",
+      "image": "geometria_02_02.png"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "sólidos y sus medidas",
+      "content": "Un envase cilíndrico tiene radio de 3 cm y altura de 8 cm. Una etiqueta cubre exactamente su superficie lateral, sin cubrir las dos bases ni superponerse. ¿Qué área tiene la etiqueta?",
+      "options": [
+        "$66 \\pi$ cm$^2$",
+        "$24 \\pi$ cm$^2$",
+        "$48 \\pi$ cm$^2$",
+        "$18 \\pi$ cm$^2$"
+      ],
+      "correct_option": "$48 \\pi$ cm$^2$",
+      "difficulty": 1100,
+      "competencia": "interpretacion",
+      "contexto": "laboral",
+      "generico": true,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "coordenadas polares y tridimensionales",
+      "content": "Una pieza está en $P=(3,4,12)$ m de una bodega, donde z mide altura. Se baja verticalmente hasta el suelo y después se lleva en línea recta por el suelo al origen $(0,0,0)$. ¿Qué distancia total recorre por esa ruta?",
+      "options": [
+        "$13$ m",
+        "$12$ m",
+        "$5$ m",
+        "$17$ m"
+      ],
+      "correct_option": "$17$ m",
+      "difficulty": 1150,
+      "competencia": "interpretacion",
+      "contexto": "laboral",
+      "generico": false,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "congruencia y semejanza",
+      "content": "Dos triángulos tienen ángulos correspondientes de $40^\\circ$, $60^\\circ$ y $80^\\circ$. Un lado del primero mide 6 cm y su correspondiente del segundo 9 cm. ¿Cuál es la razón entre el perímetro del segundo y el del primero?",
+      "options": [
+        "$\\frac{3}{2}$",
+        "$1$",
+        "$\\frac{9}{4}$",
+        "$\\frac{2}{3}$"
+      ],
+      "correct_option": "$\\frac{3}{2}$",
+      "difficulty": 1100,
+      "competencia": "interpretacion",
+      "contexto": "matematico",
+      "generico": false,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "figuras planas y sus medidas",
+      "content": "El plano de una sala tiene forma de L: a un rectángulo de 10 m por 8 m se le retira en la esquina superior derecha un rectángulo de 4 m por 3 m, como muestra la figura. ¿Qué expresión calcula el área de la sala?",
+      "options": [
+        "$10\\cdot8-4-3$",
+        "$10\\cdot8-4\\cdot3$",
+        "$(10-4)(8-3)$",
+        "$10\\cdot8+4\\cdot3$"
+      ],
+      "correct_option": "$10\\cdot8-4\\cdot3$",
+      "difficulty": 1100,
+      "competencia": "interpretacion",
+      "contexto": "comunitario",
+      "generico": true,
+      "fuente": "propia",
+      "image": "geometria_02_06.png"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "coordenadas cartesianas",
+      "content": "En un plano, la escuela está en $(-3,2)$ y la biblioteca en $(5,2)$. Se instalará un poste sobre el eje horizontal, a la misma distancia de los dos edificios. ¿Dónde debe quedar?",
+      "options": [
+        "$(4,0)$",
+        "$(1,2)$",
+        "$(1,0)$",
+        "$(-1,0)$"
+      ],
+      "correct_option": "$(1,0)$",
+      "difficulty": 1300,
+      "competencia": "formulacion",
+      "contexto": "comunitario",
+      "generico": true,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "paralelismo y perpendicularidad",
+      "content": "Una calle r sigue la recta $y=2x-3$. Otra calle s es paralela a r. Se diseña una tercera t perpendicular a s y que pase por $(1,4)$. ¿Cuál ecuación representa t?",
+      "options": [
+        "$y=-2x+6$",
+        "$y=\\frac12x+\\frac72$",
+        "$y=2x+2$",
+        "$y=-\\frac12x+\\frac92$"
+      ],
+      "correct_option": "$y=-\\frac12x+\\frac92$",
+      "difficulty": 1450,
+      "competencia": "formulacion",
+      "contexto": "comunitario",
+      "generico": true,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "desigualdad triangular",
+      "content": "Un artesano forma marcos triangulares con varillas de 5 cm, 8 cm y x cm, donde x es entero positivo. El perímetro debe ser al menos 20 cm y menor que 24 cm. ¿Cuántos valores de x sirven?",
+      "options": [
+        "$4$",
+        "$5$",
+        "$9$",
+        "$3$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1400,
+      "competencia": "formulacion",
+      "contexto": "laboral",
+      "generico": true,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "sólidos y sus medidas",
+      "content": "Un tanque cilíndrico de radio interior 20 cm y altura interior 80 cm está lleno de agua al $75\\,\\%$ de su capacidad. Se pasa toda el agua, sin pérdidas, a otro cilindro de radio interior 30 cm. ¿Qué altura alcanza el agua en el segundo?",
+      "options": [
+        "$\\frac{320}{9}$ cm",
+        "$\\frac{80}{3}$ cm",
+        "$40$ cm",
+        "$60$ cm"
+      ],
+      "correct_option": "$\\frac{80}{3}$ cm",
+      "difficulty": 1600,
+      "competencia": "formulacion",
+      "contexto": "laboral",
+      "generico": true,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "polígonos y pirámides",
+      "content": "Una maqueta sólida tiene forma de pirámide de base cuadrada, con lado de base 12 cm y altura 9 cm. Se corta con un plano paralelo a la base a 3 cm del vértice, medidos sobre la altura, y se retira la pirámide pequeña superior. ¿Qué volumen queda?",
+      "options": [
+        "$384$ cm$^3$",
+        "$16$ cm$^3$",
+        "$416$ cm$^3$",
+        "$288$ cm$^3$"
+      ],
+      "correct_option": "$416$ cm$^3$",
+      "difficulty": 1550,
+      "competencia": "formulacion",
+      "contexto": "laboral",
+      "generico": false,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "teoremas de Pitágoras y Tales",
+      "content": "Un salón rectangular mide 6 m por 8 m y tiene altura de 3 m. Un cable recto une una esquina del piso con la esquina opuesta del techo. ¿Cuál es la longitud mínima del cable, sin añadir sobrantes?",
+      "options": [
+        "$17$ m",
+        "$10$ m",
+        "$13$ m",
+        "$\\sqrt{109}$ m"
+      ],
+      "correct_option": "$\\sqrt{109}$ m",
+      "difficulty": 1400,
+      "competencia": "formulacion",
+      "contexto": "laboral",
+      "generico": false,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "figuras planas y sus medidas",
+      "content": "Un jardín circular de radio 6 m tendrá un andador exterior de ancho uniforme 2 m, como en la figura. Cubrir el andador cuesta 20000 pesos por metro cuadrado. Usando $\\pi\\approx3{,}14$, ¿cuál es el costo total de cubrir solo el andador?",
+      "options": [
+        "$1758400$ pesos",
+        "$4019200$ pesos",
+        "$2260800$ pesos",
+        "$251200$ pesos"
+      ],
+      "correct_option": "$1758400$ pesos",
+      "difficulty": 1400,
+      "competencia": "formulacion",
+      "contexto": "comunitario",
+      "generico": true,
+      "fuente": "propia",
+      "image": "geometria_02_13.png"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "coordenadas cartesianas",
+      "content": "Para hallar el punto medio entre $A=(-4,3)$ y $B=(2,7)$, un estudiante calcula $((2-(-4))/2,(7-3)/2)=(3,2)$. ¿Cuál corrección es válida?",
+      "options": [
+        "$(-1,2)$; solo debe promediarse x y en y se mantiene la diferencia.",
+        "$(-1,5)$; el punto medio promedia las coordenadas de los extremos, no sus diferencias.",
+        "$(3,2)$; dividir entre dos cualquier desplazamiento produce el punto medio.",
+        "$(-2,10)$; basta sumar las coordenadas sin dividir."
+      ],
+      "correct_option": "$(-1,5)$; el punto medio promedia las coordenadas de los extremos, no sus diferencias.",
+      "difficulty": 1150,
+      "competencia": "argumentacion",
+      "contexto": "matematico",
+      "generico": true,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "paralelismo y perpendicularidad",
+      "content": "Para trazar una recta perpendicular a $y=(2/3)x-1$ por $(3,4)$, un técnico hace: paso 1, cambia solo el signo de la pendiente y obtiene $-2/3$; paso 2, calcula $b=6$. ¿Cuál revisión corrige el primer error y la ecuación final?",
+      "options": [
+        "$m=2/3$ y $b=2$; se debe conservar la pendiente para que sean perpendiculares.",
+        "$m=3/2$ y $b=-1/2$; basta invertir la pendiente sin cambiar su signo.",
+        "$m=-3/2$ y $b=17/2$; el primer error está en usar solo el cambio de signo.",
+        "$m=-2/3$ y $b=6$; ambos pasos son correctos."
+      ],
+      "correct_option": "$m=-3/2$ y $b=17/2$; el primer error está en usar solo el cambio de signo.",
+      "difficulty": 1450,
+      "competencia": "argumentacion",
+      "contexto": "laboral",
+      "generico": true,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "desigualdad triangular",
+      "content": "Para un triángulo con lados 7,10,x, un estudiante escribe $7-10<x<7+10$, es decir $-3<x<17$, y acepta $x=1$. ¿Qué revisión es correcta?",
+      "options": [
+        "$-3<x<17$; basta restar los lados en cualquier orden.",
+        "$3\\le x\\le17$; los extremos también forman un triángulo no degenerado.",
+        "$0<x<17$; la positividad del tercer lado es la única condición inferior.",
+        "$3<x<17$; el límite inferior es la diferencia absoluta, y un lado 1 no permite cerrar el triángulo."
+      ],
+      "correct_option": "$3<x<17$; el límite inferior es la diferencia absoluta, y un lado 1 no permite cerrar el triángulo.",
+      "difficulty": 1350,
+      "competencia": "argumentacion",
+      "contexto": "matematico",
+      "generico": true,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "teoremas de Pitágoras y Tales",
+      "content": "Una caja rectangular mide 2 m por 3 m por 6 m. Para medir su diagonal espacial, un estudiante hace: paso 1, diagonal de la base $=2+3=5$; paso 2, diagonal espacial $=\\sqrt{5^2+6^2}=\\sqrt{61}$. ¿Qué revisión es correcta?",
+      "options": [
+        "$7$ m; el primer paso debe dar $\\sqrt{2^2+3^2}=\\sqrt{13}$, y después se combina perpendicularmente con 6.",
+        "$\\sqrt{61}$ m; ambos pasos aplican correctamente Pitágoras.",
+        "$\\sqrt{13}$ m; al medir la diagonal espacial no se usa la altura.",
+        "$11$ m; se deben sumar las tres dimensiones para obtener la distancia recta."
+      ],
+      "correct_option": "$7$ m; el primer paso debe dar $\\sqrt{2^2+3^2}=\\sqrt{13}$, y después se combina perpendicularmente con 6.",
+      "difficulty": 1650,
+      "competencia": "argumentacion",
+      "contexto": "laboral",
+      "generico": false,
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "transformaciones en el plano",
+      "content": "Una imagen del plano se transforma mediante $T(x,y)=(2x,3y)$. Un estudiante afirma que el área se duplica porque la coordenada horizontal se multiplica por 2. ¿Cuál evaluación es correcta?",
+      "options": [
+        "El área se multiplica por $5$, al sumar los dos factores de escala.",
+        "El área se multiplica por $6$, porque cada longitud horizontal se duplica y cada vertical se triplica.",
+        "El área se multiplica por $2$; basta considerar el cambio horizontal.",
+        "El área se multiplica por $3$; basta considerar el cambio vertical."
+      ],
+      "correct_option": "El área se multiplica por $6$, porque cada longitud horizontal se duplica y cada vertical se triplica.",
+      "difficulty": 1300,
+      "competencia": "argumentacion",
+      "contexto": "personal",
+      "generico": false,
+      "fuente": "propia"
+    }
+  ]
+}
