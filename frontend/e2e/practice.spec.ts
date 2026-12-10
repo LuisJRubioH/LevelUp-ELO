@@ -71,4 +71,28 @@ test.describe("Sala de Práctica", () => {
 
     await expect(page).toHaveURL("/student/courses");
   });
+
+  test("la negrita del enunciado y de las opciones se dibuja, sin asteriscos", async ({ page }) => {
+    await page.route("**/api/student/next-question", (route) =>
+      route.fulfill({
+        json: {
+          item: {
+            id: "bold-item",
+            content: "¿Cuál de estas parejas **no** representa el mismo punto que $(2, \\tfrac{\\pi}{6})$?",
+            difficulty: 1000,
+            topic: "Funciones",
+            options: ["**I.** la primera", "$2 \\cdot 3$", "c", "d"],
+            tags: [],
+          },
+          status: "ok",
+        },
+      }),
+    );
+    await page.getByRole("button", { name: /Practicar/ }).first().click();
+    await page.getByRole("button", { name: /Ir a practicar/ }).click();
+    await expect(page.locator("strong", { hasText: /^no$/ })).toBeVisible();
+    await expect(page.locator("strong", { hasText: /^I\.$/ })).toBeVisible();
+    await expect(page.getByText("**")).toHaveCount(0);
+    await expect(page.locator(".katex").first()).toBeVisible();
+  });
 });
