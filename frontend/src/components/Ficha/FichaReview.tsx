@@ -1,6 +1,6 @@
 /**
  * components/Ficha/FichaReview.tsx — «Repasa la ficha» tras una respuesta fallada
- * (spec 008 FR-087)
+ * (spec 008 FR-088)
  * ===========================================================================
  * Se abre en línea, dentro de la práctica, para no perder la sesión. Con `key` = id del ítem
  * se cierra sola al pasar a la siguiente pregunta.

@@ -352,7 +352,7 @@ export function Practice() {
             </div>
           </div>
 
-          {/* Spec 008 FR-087: la ficha del subtema, tras una respuesta fallada */}
+          {/* Spec 008 FR-088: la ficha del subtema, tras una respuesta fallada */}
           {!lastAnswer.isCorrect && currentItem.ficha && courseId && (
             <FichaReview key={currentItem.id} courseId={courseId} ficha={currentItem.ficha} />
           )}

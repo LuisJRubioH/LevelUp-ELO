@@ -14,7 +14,7 @@ export interface Item {
   options: string[];
   image_url?: string;
   tags?: string[];
-  ficha?: FichaRef | null; // spec 008 FR-087: the card of the item's subtopic
+  ficha?: FichaRef | null; // spec 008 FR-088: the card of the item's subtopic
 }
 
 /** Spec 008 FC: a content card named where it can be opened (map node, practice item). */
@@ -31,7 +31,7 @@ export interface FichaBlock {
   items?: string[] | null;
 }
 
-/** Spec 008 FR-086: a content card — explanation, worked example, typical mistake. */
+/** Spec 008 FR-087: a content card — explanation, worked example, typical mistake. */
 export interface Ficha {
   id: string;
   course_id: string;
@@ -265,7 +265,7 @@ export interface MapNode {
   approximate?: boolean; // reconciled baseline (FR-034a)
   item_count: number;
   state: "completed" | "current" | "available" | "blocked";
-  fichas?: FichaRef[]; // spec 008 FR-085: the cards of this topic's subtopics
+  fichas?: FichaRef[]; // spec 008 FR-086: the cards of this topic's subtopics
 }
 export interface CourseMap {
   course_id: string;

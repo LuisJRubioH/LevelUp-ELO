@@ -1,9 +1,9 @@
 /**
- * components/Ficha/FichaView.tsx — una ficha de contenido (spec 008 FC, FR-086)
+ * components/Ficha/FichaView.tsx — una ficha de contenido (spec 008 FC, FR-087)
  * =============================================================================
  * Explicación corta, ejemplo resuelto y error típico de un subtema del mapa de 10.° y 11.°.
  * La dibujan la pantalla propia de la ficha (desde el mapa) y la práctica, en línea, tras
- * una respuesta fallada (FR-087). Solo texto: no guarda nada.
+ * una respuesta fallada (FR-088). Solo texto: no guarda nada.
  *
  * El servidor manda bloques (párrafo, fórmula, lista) con las marcas en línea del autor:
  * `**negrita**`, `*cursiva*` y `$…$`. La matemática va siempre por MathText / MathFormula (D5).

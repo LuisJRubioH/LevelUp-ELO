@@ -1,4 +1,4 @@
-"""Spec 008 delivery FC (FR-085 … FR-087): the content cards reach the student, on both engines.
+"""Spec 008 delivery FC (FR-086 … FR-088): the content cards reach the student, on both engines.
 
 Each test builds its own course whose items carry a mapped (topic, subtopic), so nothing depends
 on the committed bank's draw: the map lists the topic's cards, the card opens for whoever may
@@ -25,7 +25,7 @@ def _course_with_the_subtopic(repo):
 
 
 def test_spec008_fc_the_map_lists_a_topics_fichas(repo, client):
-    """FR-085, US18-AS1: the topic's node names the card of a subtopic the course has live items
+    """FR-086, US19-AS1: the topic's node names the card of a subtopic the course has live items
     of; a topic with none names none."""
     course_id, _ = _course_with_the_subtopic(repo)
     student = make_student(repo)
@@ -40,7 +40,7 @@ def test_spec008_fc_the_map_lists_a_topics_fichas(repo, client):
 
 
 def test_spec008_fc_a_ficha_opens_for_who_may_open_the_map(repo, client):
-    """FR-086, US18-AS2: an enrolled student and the course's teacher read it, with no catalogue
+    """FR-087, US19-AS2: an enrolled student and the course's teacher read it, with no catalogue
     tag; a student not enrolled gets 403; a card the course has no item of, 404."""
     course_id, items = _course_with_the_subtopic(repo)
     student = make_student(repo)
@@ -69,7 +69,7 @@ def test_spec008_fc_a_ficha_opens_for_who_may_open_the_map(repo, client):
 
 
 def test_spec008_fc_a_practice_item_names_its_ficha(repo, client):
-    """FR-087, US18-AS3: an item of the subtopic carries its card; another item carries none."""
+    """FR-088, US19-AS3: an item of the subtopic carries its card; another item carries none."""
     course_id, items = _course_with_the_subtopic(repo)
     student = make_student(repo)
     enroll(repo, student, course_id)

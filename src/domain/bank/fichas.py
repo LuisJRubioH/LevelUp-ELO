@@ -7,7 +7,7 @@ structure the student's screen draws, and checks it against the map's closed lis
 (`mapa_10_11.py`). Pure: `api/fichas.py` reads the folder.
 
 What reaches the student never carries an internal code: neither the map's ids (`T10.F2`) nor the
-error's catalogue tag, which stays in the file for the authors (FR-086).
+error's catalogue tag, which stays in the file for the authors (FR-087).
 """
 
 from __future__ import annotations
@@ -48,7 +48,7 @@ class Ficha:
     error_tag: str = field(repr=False)
 
     def public(self) -> dict:
-        """What the student's screen receives: every section, no catalogue tag (FR-086)."""
+        """What the student's screen receives: every section, no catalogue tag (FR-087)."""
         return {
             "id": self.id,
             "title": self.title,
@@ -70,7 +70,7 @@ class Ficha:
 
 
 class FichaError(ValueError):
-    """A ficha that does not follow the format (FR-084)."""
+    """A ficha that does not follow the format (FR-085)."""
 
 
 def _clean(text: str) -> str:

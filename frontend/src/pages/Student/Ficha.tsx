@@ -1,5 +1,5 @@
 /**
- * pages/Student/Ficha.tsx — la ficha de un subtema, abierta desde el mapa (spec 008 FR-085)
+ * pages/Student/Ficha.tsx — la ficha de un subtema, abierta desde el mapa (spec 008 FR-086)
  * ======================================================================================
  * Vive en el shell del estudiante, como el mapa y las lecciones. Desde aquí se vuelve al
  * mapa o se practica el tema de la ficha.

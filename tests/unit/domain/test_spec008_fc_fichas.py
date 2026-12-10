@@ -1,4 +1,4 @@
-"""Spec 008 delivery FC (FR-084): the content cards of the 10.° and 11.° map, read and checked.
+"""Spec 008 delivery FC (FR-085): the content cards of the 10.° and 11.° map, read and checked.
 
 Every ficha of `Implementacion/fichas_10_11/` must follow the folder README's format, name a
 subtopic on the map's closed lists and a tag of the error catalogue; what the student receives
@@ -52,7 +52,7 @@ $$y=y_0 b^t$$
 
 
 def test_spec008_fc_a_ficha_is_read_into_its_sections():
-    """FR-084: title, purpose, prerequisites, idea, example, error and practice target."""
+    """FR-085: title, purpose, prerequisites, idea, example, error and practice target."""
     ficha = parse_ficha(_GOOD, "C11.F5_exponencial_y_logaritmica.md")
     assert (ficha.id, ficha.title) == ("C11.F5", "Exponencial y logarítmica")
     assert (ficha.course_id, ficha.topic, ficha.subtopic) == (
@@ -71,7 +71,7 @@ def test_spec008_fc_a_ficha_is_read_into_its_sections():
 
 
 def test_spec008_fc_the_student_never_receives_an_internal_code():
-    """FR-086: no catalogue tag and no map id in what the screen receives."""
+    """FR-087: no catalogue tag and no map id in what the screen receives."""
     public = parse_ficha(_GOOD).public()
     text = json.dumps(public, ensure_ascii=False)
     assert "porcentaje_compuesto_como_lineal" not in text
@@ -93,13 +93,13 @@ def test_spec008_fc_the_student_never_receives_an_internal_code():
     ],
 )
 def test_spec008_fc_a_ficha_off_the_format_is_refused(change, problem):
-    """FR-084: a missing section, tag or practice target, or one off the map, is an error."""
+    """FR-085: a missing section, tag or practice target, or one off the map, is an error."""
     with pytest.raises(FichaError, match=problem):
         parse_ficha(_GOOD.replace(*change))
 
 
 def test_spec008_fc_the_file_name_carries_the_id_and_a_subtopic_has_one_ficha():
-    """FR-084: `<id>_<slug>.md`, one ficha per subtopic; the README is not a ficha."""
+    """FR-085: `<id>_<slug>.md`, one ficha per subtopic; the README is not a ficha."""
     with pytest.raises(FichaError, match="no lleva el id"):
         parse_ficha(_GOOD, "C11.F6_exponencial.md")
     twice = {"C11.F5_a.md": _GOOD, "C11.F7_b.md": _GOOD.replace("C11.F5", "C11.F7")}
@@ -119,7 +119,7 @@ def test_spec008_fc_blocks_keep_paragraphs_lists_and_formulas_apart():
 
 
 def test_spec008_fc_every_committed_ficha_follows_the_format():
-    """FR-084: the folder's fichas load, each with a tag of the error catalogue."""
+    """FR-085: the folder's fichas load, each with a tag of the error catalogue."""
     fichas = load_fichas(read_folder(FICHAS_DIR))
     assert {"T10.F3", "T10.F4", "C11.D1", "C11.P2"} <= set(fichas)
     catalogue = _CATALOGUE.read_text(encoding="utf-8")
