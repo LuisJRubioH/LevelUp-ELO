@@ -1,0 +1,319 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "¿Cuál de estas afirmaciones es lógicamente equivalente a «Si llueve, entonces la calle se moja»?",
+      "options": [
+        "«Si la calle no se moja, entonces no llueve»",
+        "«Si la calle se moja, entonces llueve»",
+        "«Si no llueve, entonces la calle no se moja»",
+        "«Llueve y la calle no se moja»"
+      ],
+      "correct_option": "«Si la calle no se moja, entonces no llueve»",
+      "difficulty": 1150,
+      "distractores": {
+        "«Si la calle se moja, entonces llueve»": "Confunde la recíproca con la contrarrecíproca",
+        "«Si no llueve, entonces la calle no se moja»": "Niega las dos partes sin invertirlas",
+        "«Llueve y la calle no se moja»": "Escribe la negación de la implicación"
+      },
+      "solucion": "Una implicación «si $p$, entonces $q$» solo es falsa cuando $p$ es verdadera y $q$ falsa. La contrarrecíproca, «si no $q$, entonces no $p$», es falsa exactamente en el mismo caso. La recíproca y la contraria pueden fallar cuando la original no falla: si la calle se moja sin llover.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "De tres sospechosos, exactamente uno rompió la vasija, y exactamente uno de los tres dice la verdad. A dice: «Yo no fui». B dice: «Fue A». C dice: «Yo no fui». ¿Quién rompió la vasija?",
+      "options": [
+        "A",
+        "C",
+        "B",
+        "No se puede saber"
+      ],
+      "correct_option": "C",
+      "difficulty": 1300,
+      "distractores": {
+        "A": "Le cree a B sin comprobar el resto",
+        "B": "Supone que quien acusa es el culpable",
+        "No se puede saber": "Supone que faltan datos para decidir"
+      },
+      "solucion": "Se prueban los tres casos. Si fue A, dicen la verdad B y C: dos. Si fue B, dicen la verdad A y C: dos. Si fue C, solo dice la verdad A. Como exactamente uno dice la verdad, fue C.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "Seis personas están sentadas alrededor de una mesa redonda; cada una es caballero (siempre dice la verdad) o mentiroso (siempre miente). Cada una dice: «Mis dos vecinos son mentirosos». ¿Cuántos caballeros puede haber en la mesa?",
+      "options": [
+        "Solo $3$",
+        "Solo $2$",
+        "$2$ o $3$",
+        "$0$, $2$ o $3$"
+      ],
+      "correct_option": "$2$ o $3$",
+      "difficulty": 1500,
+      "distractores": {
+        "Solo $3$": "Solo prueba la disposición alternada",
+        "Solo $2$": "Descarta la disposición alternada",
+        "$0$, $2$ o $3$": "Acepta que todos sean mentirosos"
+      },
+      "solucion": "Un caballero tiene a sus dos vecinos mentirosos, y un mentiroso tiene al menos un vecino caballero. No pueden ser todos mentirosos: sus frases serían ciertas. Entre dos caballeros seguidos hay uno o dos mentirosos, así que hay $3$ caballeros (alternados) o $2$ (opuestos, con dos mentirosos en cada lado).",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "Para un número real $x$, ¿qué clase de condición es «$x^2>4$» para que se cumpla «$x>2$»?",
+      "options": [
+        "Suficiente, pero no necesaria",
+        "Necesaria y suficiente",
+        "Ni necesaria ni suficiente",
+        "Necesaria, pero no suficiente"
+      ],
+      "correct_option": "Necesaria, pero no suficiente",
+      "difficulty": 1350,
+      "distractores": {
+        "Suficiente, pero no necesaria": "Invierte el sentido de la implicación",
+        "Necesaria y suficiente": "Olvida los valores negativos de x",
+        "Ni necesaria ni suficiente": "Descarta las dos implicaciones por un contraejemplo"
+      },
+      "solucion": "Si $x>2$, entonces $x^2>4$: la condición es necesaria. Pero $x=-3$ cumple $x^2>4$ y no cumple $x>2$: no es suficiente.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "En la pizarra están los números $1,2,3,\\ldots,20$. En cada paso se borran dos números $a$ y $b$ y se escribe $a+b+ab$. Al final queda un solo número. ¿Cuál es?",
+      "options": [
+        "$21!-1$",
+        "$20!$",
+        "$21!$",
+        "$210$"
+      ],
+      "correct_option": "$21!-1$",
+      "difficulty": 1550,
+      "distractores": {
+        "$20!$": "Multiplica los números de la pizarra",
+        "$21!$": "Olvida restar uno al final",
+        "$210$": "Suma los números de la pizarra"
+      },
+      "solucion": "Como $a+b+ab+1=(a+1)(b+1)$, el producto de los números «más uno» no cambia. Al principio es $2\\cdot3\\cdots21=21!$. Al final, con un solo número $N$, vale $N+1$. Entonces $N=21!-1$, sin importar el orden.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "En una circunferencia están escritos, en orden, los números $1,0,1,0,0,0$. En cada paso se suma $1$ a dos números vecinos. ¿Se puede lograr que los seis números sean iguales?",
+      "options": [
+        "Sí, en dos pasos",
+        "No, nunca",
+        "Sí, en cuatro pasos",
+        "Solo si también se puede restar"
+      ],
+      "correct_option": "No, nunca",
+      "difficulty": 1450,
+      "distractores": {
+        "Sí, en dos pasos": "Cree que basta subir los ceros por parejas",
+        "Sí, en cuatro pasos": "Cuenta un paso por cada cero",
+        "Solo si también se puede restar": "Cree que restar rompe el invariante"
+      },
+      "solucion": "La suma alternada $a_1-a_2+a_3-a_4+a_5-a_6$ no cambia: dos vecinos tienen signos opuestos. Al principio vale $1+1=2$, y con seis números iguales valdría $0$. Nunca se logra; sumar o restar a dos vecinos conserva lo mismo.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "En una mesa hay $2026$ fichas. Dos jugadores se turnan para quitar $1$, $2$ o $3$ fichas, y gana quien quite la última. Con juego perfecto, ¿qué pasa?",
+      "options": [
+        "Gana el primero, quitando $1$ ficha al inicio",
+        "Gana el primero, quitando $3$ fichas al inicio",
+        "Gana el primero, quitando $2$ fichas al inicio",
+        "Gana el segundo"
+      ],
+      "correct_option": "Gana el primero, quitando $2$ fichas al inicio",
+      "difficulty": 1300,
+      "distractores": {
+        "Gana el primero, quitando $1$ ficha al inicio": "Deja un número que no es múltiplo de cuatro",
+        "Gana el primero, quitando $3$ fichas al inicio": "Quita el máximo sin mirar el residuo",
+        "Gana el segundo": "Cree que con un número par gana el segundo"
+      },
+      "solucion": "Quien deja un múltiplo de $4$ gana: si el rival quita $k$, él quita $4-k$, y vuelve a dejar un múltiplo de $4$ hasta llegar a $0$. Como $2026=4\\cdot506+2$, el primero quita $2$ y deja $2024$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "Hay tres montones de $3$, $4$ y $5$ fichas. Dos jugadores se turnan; en cada turno se quitan cuantas fichas se quiera, al menos una, de un solo montón, y gana quien quite la última. ¿Cuántas de las jugadas posibles del primer jugador en su primer turno le aseguran ganar?",
+      "options": [
+        "$0$",
+        "$3$",
+        "$12$",
+        "$1$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1650,
+      "distractores": {
+        "$0$": "Cree que el primer jugador pierde",
+        "$3$": "Cree que sirve cualquier montón",
+        "$12$": "Cuenta todas las jugadas posibles"
+      },
+      "solucion": "Las posiciones perdedoras para quien mueve son aquellas cuyos tamaños, escritos en base $2$, dan suma sin acarreo (XOR) $0$. Aquí $3\\oplus4\\oplus5=2\\ne0$. Para dejar XOR $0$ hay que cambiar un montón $h$ por $h\\oplus2$, que debe ser menor: solo el $3$, que pasa a $1$. Hay una sola jugada ganadora: quitar $2$ del montón de $3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "¿Cuántas parejas de enteros $(x,y)$ cumplen $x^2-y^2=2026$?",
+      "options": [
+        "$0$",
+        "$4$",
+        "$8$",
+        "$2$"
+      ],
+      "correct_option": "$0$",
+      "difficulty": 1350,
+      "distractores": {
+        "$4$": "Cuenta las factorizaciones sin revisar la paridad",
+        "$8$": "Cuenta todos los signos sin revisar la paridad",
+        "$2$": "Cuenta solo las factorizaciones positivas"
+      },
+      "solucion": "$x^2-y^2=(x-y)(x+y)$, y los dos factores tienen la misma paridad, porque suman $2x$. Si ambos son impares, el producto es impar; si ambos son pares, es múltiplo de $4$. Pero $2026=2\\cdot1013$ es par y no es múltiplo de $4$: no hay ninguna pareja.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "¿Para cuántas ordenaciones $(a_1,a_2,\\ldots,a_7)$ de los números $1,2,\\ldots,7$ es impar el producto $(a_1-1)(a_2-2)\\cdots(a_7-7)$?",
+      "options": [
+        "$144$",
+        "$0$",
+        "$5040$",
+        "$2520$"
+      ],
+      "correct_option": "$0$",
+      "difficulty": 1500,
+      "distractores": {
+        "$144$": "Empareja pares con impares sin contar las posiciones",
+        "$5040$": "Olvida la condición sobre el producto",
+        "$2520$": "Supone que la mitad de los productos son impares"
+      },
+      "solucion": "Para que el producto sea impar, cada $a_i-i$ debe ser impar: $a_i$ y $i$ de distinta paridad. Las posiciones impares son $4$ ($1,3,5,7$) y necesitarían $4$ valores pares, pero solo hay $3$ ($2,4,6$). Ninguna ordenación sirve.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "El león miente los lunes, martes y miércoles, y dice la verdad los demás días. El unicornio miente los jueves, viernes y sábados, y dice la verdad los demás días. Hoy los dos dicen: «Ayer fue uno de los días en que miento». ¿Qué día es hoy?",
+      "options": [
+        "Lunes",
+        "Domingo",
+        "Jueves",
+        "Miércoles"
+      ],
+      "correct_option": "Jueves",
+      "difficulty": 1300,
+      "distractores": {
+        "Lunes": "Solo revisa la frase del león",
+        "Domingo": "Supone que los dos dicen la verdad",
+        "Miércoles": "Confunde el día de hoy con el de ayer"
+      },
+      "solucion": "Se revisa día por día. Para el león la frase es coherente el lunes (miente, y el domingo no mintió) y el jueves (dice la verdad, y el miércoles mintió). Para el unicornio, el jueves (miente, y el miércoles no mintió) y el domingo (dice la verdad, y el sábado mintió). El único día común es el jueves.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "¿Cuál es el menor $n$ tal que, si cada número de $1,2,\\ldots,n$ se pinta de rojo o de azul, siempre hay tres números del mismo color en progresión aritmética?",
+      "options": [
+        "$5$",
+        "$8$",
+        "$3$",
+        "$9$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1600,
+      "distractores": {
+        "$5$": "Aplica el palomar sin exigir la progresión",
+        "$8$": "Da el mayor n que todavía se puede evitar",
+        "$3$": "Supone que tres números siempre bastan"
+      },
+      "solucion": "Con $n=8$ se puede evitar: rojo $1,2,5,6$ y azul $3,4,7,8$. Con $n=9$ no: se revisan los casos según los colores de $4$, $5$ y $6$, y siempre aparece una progresión de un solo color (también lo confirma revisar los $512$ coloreos).",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "orden y posición",
+      "content": "Cinco libros (rojo, azul, verde, amarillo y blanco) están en fila en un estante. El amarillo está en el centro; el verde, justo a la derecha del amarillo; el blanco, en un extremo; el rojo, en algún lugar a la izquierda del azul; y el azul no está junto al amarillo. ¿Qué libro está en el extremo derecho?",
+      "options": [
+        "El azul",
+        "El blanco",
+        "El verde",
+        "El rojo"
+      ],
+      "correct_option": "El azul",
+      "difficulty": 1150,
+      "distractores": {
+        "El blanco": "Pone el blanco a la derecha sin probar",
+        "El verde": "Coloca el verde en el extremo",
+        "El rojo": "Invierte la izquierda y la derecha"
+      },
+      "solucion": "El amarillo es el tercero y el verde el cuarto. Quedan los lugares $1$, $2$ y $5$ para rojo, azul y blanco. El azul no puede ser el segundo (junto al amarillo), y el rojo va a su izquierda, así que el azul es el quinto, el rojo el segundo y el blanco el primero.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "orden y posición",
+      "content": "Ana, Beto y Carlos ocuparon los tres primeros puestos de una carrera, sin empates. De estas tres afirmaciones, exactamente una es verdadera: «Ana fue primera», «Beto no fue primero», «Carlos no fue tercero». ¿Quién fue tercero?",
+      "options": [
+        "Carlos",
+        "Ana",
+        "Beto",
+        "No se puede saber"
+      ],
+      "correct_option": "Ana",
+      "difficulty": 1350,
+      "distractores": {
+        "Carlos": "Toma la tercera afirmación como la falsa",
+        "Beto": "Cree la segunda afirmación sin revisar las demás",
+        "No se puede saber": "Supone que hay varias ordenaciones posibles"
+      },
+      "solucion": "Si Ana fue primera, también sería cierto que Beto no fue primero: dos verdades. Si Carlos fue primero, serían ciertas la segunda y la tercera. Entonces Beto fue primero, y la única verdadera debe ser «Carlos no fue tercero»: Carlos segundo y Ana tercera.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "orden y posición",
+      "content": "Seis personas, $A$, $B$, $C$, $D$, $E$ y $F$, se sientan en seis sillas equidistantes alrededor de una mesa redonda. $B$ está frente a $A$; $C$ está junto a $A$; siguiendo el sentido de las agujas del reloj, $E$ va justo después de $B$ y $F$ justo después de $A$; y $D$ no está junto a $C$. ¿Quién está frente a $C$?",
+      "options": [
+        "$E$",
+        "$B$",
+        "$D$",
+        "$F$"
+      ],
+      "correct_option": "$D$",
+      "difficulty": 1400,
+      "distractores": {
+        "$E$": "Toma a un vecino de C en vez del opuesto",
+        "$B$": "Da quién está frente a A",
+        "$F$": "Da quién está frente a E"
+      },
+      "solucion": "Numerando las sillas en sentido horario con $A$ en la $0$: $B$ en la $3$, $E$ en la $4$ y $F$ en la $1$. $C$, junto a $A$, solo puede ir en la $5$. Queda la silla $2$ para $D$, que no es vecina de la $5$. Frente a la silla $5$ está la $2$: $D$.",
+      "fuente": "propia"
+    }
+  ]
+}

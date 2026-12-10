@@ -33,11 +33,17 @@ pregunta entra tal cual; no hace falta tocarla.
 
 ## Lo que sigue
 
-**Conteo y probabilidad y Geometría de 10.° ya están: no los escribas.** El dueño me pidió
-escribirlos (`olimpiada_10_conteo_probabilidad_01.json` y `olimpiada_10_geometria_01.json`, 25
-preguntas cada uno, cada clave comprobada por conteo exhaustivo o con coordenadas). Antes de tu
-próximo lote trae el cambio con `git pull`.
+**10.° está completo: no escribas más preguntas de 10.°.** El dueño me pidió escribir Conteo y
+probabilidad, Geometría, Álgebra y funciones y Lógica y razonamiento
+(`olimpiada_10_conteo_probabilidad_01.json`, `olimpiada_10_geometria_01.json`,
+`olimpiada_10_algebra_funciones_01.json`, 25 preguntas cada uno, y `olimpiada_10_logica_01.json`,
+15), cada clave comprobada por cálculo exacto, conteo exhaustivo o coordenadas. Trae el cambio
+con `git pull`.
 
-Sigue con **Álgebra y funciones de 10.°**, luego Lógica de 10.°, y después 11.°.
-Cuidado con repetir ideas que ya están: por ejemplo, el cajón de medias ya aparece en
-`probabilidad_semillero_11`.
+**11.° también está completo** (`olimpiada_11_teoria_numeros_01.json`,
+`olimpiada_11_conteo_probabilidad_01.json`, `olimpiada_11_geometria_01.json`,
+`olimpiada_11_algebra_funciones_01.json`, 25 preguntas cada uno, y `olimpiada_11_logica_01.json`,
+15; también míos a pedido del dueño).
+
+**El encargo 04 está terminado**: 230 preguntas, y `check_encargo_04.py --final` pasa. No
+escribas más lotes de este encargo; espera el siguiente encargo del dueño.

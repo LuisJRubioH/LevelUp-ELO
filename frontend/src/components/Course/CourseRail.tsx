@@ -73,7 +73,7 @@ export function CourseRail({ courseId, currentNodeId }: { courseId: string; curr
     enabled: !!courseId,
   });
 
-  const nodes = data?.nodes ?? [];
+  const nodes = useMemo(() => data?.nodes ?? [], [data]);
   const nodeLabel = (n: MapNode) =>
     n.label_key ? t(n.label_key) : cleanLabel(n.label || n.topic, data?.course_name ?? "");
 
