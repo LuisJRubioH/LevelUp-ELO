@@ -79,6 +79,8 @@ export interface AnswerResponse {
   elo_after: number;
   rd_after: number;
   delta_elo: number;
+  /** false: la respuesta llegó fuera de 3–600 s y no movió ningún rating (spec 001 FR-009). */
+  elo_valid: boolean;
   cog_data: Record<string, unknown>;
 }
 
