@@ -21,6 +21,7 @@ import { useTimer } from "../../hooks/useTimer";
 import { usePracticeStore } from "../../stores/practiceStore";
 import { useSettingsStore } from "../../stores/settingsStore";
 import { ProcedureSection } from "../../components/Procedure/ProcedureSection";
+import { FichaReview } from "../../components/Ficha/FichaReview";
 import "./StudentContent.css";
 
 /** Estima delta ELO antes de enviar (K=24, fórmula ELO clásica). */
@@ -348,6 +349,11 @@ export function Practice() {
               </Button>
             </div>
           </div>
+
+          {/* Spec 008 FR-087: la ficha del subtema, tras una respuesta fallada */}
+          {!lastAnswer.isCorrect && currentItem.ficha && courseId && (
+            <FichaReview key={currentItem.id} courseId={courseId} ficha={currentItem.ficha} />
+          )}
 
           {/* Chat socrático */}
           {showChat && (

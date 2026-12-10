@@ -55,6 +55,7 @@ from api.exam_submission import (
     session_open_questions,
 )
 from api.classification import admitted_to
+from api.fichas import ficha_for, fichas
 from api.katia_record import classify_closed
 from api.rate_limit import limiter
 from api.config import settings
@@ -82,6 +83,8 @@ from api.schemas.student import (
     ExamSubmitRequest,
     ExamSubmitResponse,
     ExamTemplateSummary,
+    FichaRef,
+    FichaResponse,
     ItemResponse,
     LeagueStatsResponse,
     LessonDetailResponse,
@@ -233,9 +236,45 @@ def next_question(
             options=item["options"],
             image_url=item.get("image_url"),
             tags=item.get("tags") or [],
+            ficha=_ficha_ref(item.get("topic"), item.get("subtopic")),
         ),
         status=status_str,
     )
+
+
+def _ficha_ref(topic: str | None, subtopic: str | None) -> FichaRef | None:
+    """Spec 008 FR-087: the card of an item's subtopic, if it has one."""
+    ficha = ficha_for(topic, subtopic)
+    return FichaRef(**ficha.ref()) if ficha else None
+
+
+def _course_fichas(items: list[dict]) -> dict[str, list[FichaRef]]:
+    """Spec 008 FR-085: topic → the cards of the subtopics this course has live items of, in the
+    order of their ids."""
+    found = {
+        ficha.id: ficha
+        for ficha in (ficha_for(it.get("topic"), it.get("subtopic")) for it in items)
+        if ficha
+    }
+    by_topic: dict[str, list[FichaRef]] = {}
+    for fid in sorted(found):
+        by_topic.setdefault(found[fid].topic, []).append(FichaRef(**found[fid].ref()))
+    return by_topic
+
+
+@router.get("/fichas/{course_id}/{ficha_id}", response_model=FichaResponse)
+def ficha_detail(course_id: str, ficha_id: str, user: CurrentUser, repo: RepoDep):
+    """Spec 008 FR-086: a content card, to whoever may open the course's map (spec 003 L1: an
+    enrolled student; a teacher of the course or an admin, read only). It is text: nothing is
+    stored. 404 when the course has no live item of the card's subtopic."""
+    _path_access(repo, user, course_id)
+    ficha = fichas().get(ficha_id)
+    if ficha is None or not any(
+        it.get("topic") == ficha.topic and it.get("subtopic") == ficha.subtopic
+        for it in repo.get_items_from_db(course_id=course_id)
+    ):
+        raise HTTPException(status_code=404, detail="Ficha no encontrada")
+    return FichaResponse(course_id=course_id, **ficha.public())
 
 
 # ── Respuestas ─────────────────────────────────────────────────────────────────
@@ -2024,6 +2063,9 @@ def course_map(course_id: str, user: CurrentUser, repo: RepoDep):
             raw.append({"topic": topic, "label": topic, "elo": elo, "rd": rd, "item_count": len(diffs)})
 
     raw = raw[:30]  # tope de nodos para no saturar el mapa
+    # Spec 008 FR-085: each topic's cards ride on its first node.
+    course_fichas = _course_fichas(items)
+    first_of_topic = {n["topic"]: i for i, n in reversed(list(enumerate(raw)))}
 
     curriculum: list[MapNode] = []
     if lesson_course(course_id):
@@ -2054,6 +2096,7 @@ def course_map(course_id: str, user: CurrentUser, repo: RepoDep):
                 if i == current_idx
                 else "available"
             ),
+            fichas=course_fichas.get(n["topic"], []) if first_of_topic[n["topic"]] == i else [],
         )
         for i, n in enumerate(raw)
     ]
