@@ -324,8 +324,9 @@ export function Practice() {
             </p>
           </div>
 
-          {/* KatIA + controles */}
-          <div className="flex items-start gap-3">
+          {/* KatIA + controles. En el celular los botones van arriba y a todo el ancho, y la
+              burbuja de KatIA debajo: en fila, los botones se salían de la pantalla. */}
+          <div className="flex flex-col-reverse gap-3 sm:flex-row sm:items-start">
             <KatIAAvatar
               state={lastAnswer.isCorrect ? "correct" : "error"}
               message={
@@ -335,10 +336,11 @@ export function Practice() {
               }
               size="sm"
             />
-            <div className="flex-1 flex flex-col gap-2">
+            <div className="flex min-w-0 flex-col gap-2 sm:flex-1">
               <Button
                 variant="secondary"
                 size="sm"
+                className="whitespace-normal"
                 onClick={() => setShowChat((v) => !v)}
               >
                 {showChat ? t("practice.hideChat") : t("practice.katiaHelp")}
