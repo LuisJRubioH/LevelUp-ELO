@@ -90,6 +90,24 @@ function Katex({ math, display = false, ariaLabel, className = "" }: MathFormula
   );
 }
 
+// `**…**` en la prosa (nunca dentro de la matemática): el énfasis de un enunciado como
+// «¿cuál **no** representa…?» o la regla de una lección. Sin él, el estudiante veía los
+// asteriscos en crudo. Solo negrita: un `*` suelto puede ser un producto.
+const BOLD = /(\*\*[^*\n]+?\*\*)/g;
+
+function withBold(text: string) {
+  if (!text.includes("**")) return text;
+  return text
+    .split(BOLD)
+    .map((part, i) =>
+      part.length > 4 && part.startsWith("**") && part.endsWith("**") ? (
+        <strong key={i}>{part.slice(2, -2)}</strong>
+      ) : (
+        <Fragment key={i}>{part}</Fragment>
+      ),
+    );
+}
+
 type MathTextProps = {
   text: string;
   className?: string;
@@ -119,7 +137,7 @@ export function MathText({ text, className = "" }: MathTextProps) {
         }
 
         return math === null ? (
-          <Fragment key={index}>{token}</Fragment>
+          <Fragment key={index}>{withBold(token)}</Fragment>
         ) : (
           // Katex y no MathFormula: el token ya viene sin delimitadores y
           // delegar de vuelta sería recursión infinita.
