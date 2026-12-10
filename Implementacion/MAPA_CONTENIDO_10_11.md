@@ -153,7 +153,7 @@ ruta ya nombra.
 | C11.F2 | clasificación y propiedades | reconoce familias de funciones, paridad, crecimiento e intersecciones (DBA 7) | C11.F1 | 7 | 7 | 0 | 0 |
 | C11.F3 | transformaciones de gráficas | relaciona y = a·f(b(x − h)) + k con la gráfica de f (DBA 7) | C11.F2, T10.F2 | 1 | 7 | 0 | **6** |
 | C11.F4 | composición e inversa | compone funciones, halla la inversa y su dominio | C11.F1 | 5 | 7 | 0 | 2 |
-| C11.F5 | exponencial y logarítmica | modela crecimiento y decaimiento y resuelve ecuaciones exponenciales y logarítmicas (DBA 7) | C11.F4 | 0 | 6 | 0 | **6** |
+| C11.F5 | exponencial y logarítmica | modela crecimiento y decaimiento y resuelve ecuaciones exponenciales y logarítmicas (DBA 7) | C11.F4 | 7 | 6 | 4 | 0 ² |
 | C11.F6 | coordenadas polares | pasa puntos y curvas sencillas entre coordenadas cartesianas y polares; noción de esféricas (DBA 6) | T10.F1, T10.G3 | 0 | 6 | 0 | **6** |
 
 **N3 · Sucesiones, límites y continuidad** (periodo 3; DBA 4, Estándares)
@@ -171,7 +171,7 @@ Encaja con la escena del nivel (Newton en Woolsthorpe y las «últimas razones»
 
 | Id | Subtema | Objetivo: el estudiante… | Prerreq. | Hay | Meta | Dif. | Falta |
 |---|---|---|---|---|---|---|---|
-| C11.L1 | sucesiones y aproximación | describe el término general de una sucesión y decide hacia dónde tiende (Saber 11) | C11.F2, C11.L0 | 0 | 6 | 0 | **6** |
+| C11.L1 | sucesiones y aproximación | describe el término general de una sucesión y decide hacia dónde tiende (Saber 11) | C11.F2, C11.L0 | 6 | 6 | 3 | 0 ² |
 | C11.L2 | error y precisión | distingue precisión y exactitud y acota el error de una aproximación o medición (DBA 4) | C11.L1 | 0 | 6 | 0 | **6** |
 | C11.L3 | cálculo de límites | calcula límites con tablas, gráficas y álgebra (factorizar, racionalizar) | C11.L1 | 10 | 6 | 0 | 0 |
 | C11.L4 | límites al infinito y asíntotas | calcula límites al infinito y halla asíntotas | C11.L3 | 6 | 6 | 0 | 0 |
@@ -199,6 +199,9 @@ Funciones). Pendiente en 11.°: Geometría (#211), Álgebra y funciones, Lógica
 
 ¹ Primer ciclo (razón de cambio) entregado el 2026-12-09: 29 preguntas nuevas y una ficha por
 subtema ([`fichas_10_11/`](fichas_10_11/README.md)); espera revisión del dueño en su PR.
+
+² Segundo ciclo (exponencial y logarítmica, sucesiones) entregado el 2026-12-10: 13 preguntas
+nuevas y una ficha por subtema; espera revisión del dueño en su PR.
 
 ---
 

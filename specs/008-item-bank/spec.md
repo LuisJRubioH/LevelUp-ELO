@@ -102,6 +102,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **TG** | The 10.° course's bank written by a generator CI checks byte for byte: its items from before, kept verbatim as its base, then the builder's new 10.° questions of encargo 03 — 20 oblique triangles and 40 of analytic geometry and conics, each key reviewed by the planner — with an id from the question itself and their figures as WebP; Olimpiada 10.° and 11.° copy them | closed |
 | **OP** | The olympiad's own practice questions (encargo 04: number theory, counting and probability, geometry, algebra and functions, logic) enter Olimpiada 10.° and 11.° through the olympiad generator, batch by batch, each key reviewed by the planner: not reserved, with an id from the question itself, on the encargo's closed lists, a question with a doubt waiting outside; first batches for 10.°, 25 questions each of number theory, counting and probability, and geometry | closed |
 | **RC** | The content map's first cycle (MAPA_CONTENIDO_10_11.md § 4–5): rate of change in 10.° and 11.° — new questions for the four empty subtopics «modelación de fenómenos periódicos» and «razón de cambio» (10.°), «tasa media e instantánea» and «gráfica a partir de la derivada» (11.°), each reaching its map goal with at least two items of difficulty ≥ 1100 and at most half of the new ones routine; written by the planner, every key checked by computation; no change to a generator | closed |
+| **EL** | The content map's second cycle: two of 11.°'s empty subtopics, «exponencial y logarítmica» (C11.F5) and «sucesiones y aproximación» (C11.L1) — new questions reaching each map goal with at least three items of difficulty ≥ 1100 and at most half routine; written by the planner, every key checked by computation; no change to a generator (Olimpiada 11.° copies the «Funciones» ones, O11) | closed |
 | **IM** | The olympiad's unseen questions imported by the admin from the committee's JSON file and images, without a change to the repository: each in the olympiad course of its grade, reserved; reviewed before anything is stored; stored in one transaction, the same file twice storing nothing; additive `items.imported_at`, `items.imported_by` and `imported_item_images` (both engines, `SCHEMA_VERSION` 18) | closed |
 
 ## Clarifications
@@ -301,6 +302,16 @@ request that completes a delivery marks it closed and fills all its rows.
   subtopics, and encargo 03's checker their files and quotas, so the builder can write the next
   batches against the same lists.
 - One figure (the graph of a derivative), drawn from its formula.
+
+### Session 2026-12-10 (delivery EL)
+
+- Which questions? → the next subtopics of the map's priority 1 (§ 4) still at zero: C11.F5
+  «exponencial y logarítmica» (7 questions, goal 6) and C11.L1 «sucesiones y aproximación» (6, goal
+  6). C11.L1 also takes the questions of the exploratory section C11.L0, as the map says.
+- How hard? → at least three items ≥ 1100 per subtopic (the coordinator's 3–4, above the map's
+  two), at most half routine, and encargo 03's shares per topic (each difficulty band a fifth).
+- Same path as RC: encargo 03's files (`funciones_01`, `limites_01`), the error catalogue and the
+  checker gain the two topics, FR-077 and FR-072 unchanged.
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -591,6 +602,20 @@ their difficulties and their demand tags.
    counted, **Then** each holds at least its map goal of live items, at least two of difficulty
    ≥ 1100, and its new questions carry a demand tag, at most half of them «Rutina».
 
+### User Story 17 - Exponential functions and sequences in 11.° (Priority: P1) — EL
+
+**Why this priority**: the content map's second cycle; Saber 11 asks for both and the bank had no
+item of either.
+
+**Independent Test**: count the live items of the two subtopics in the committed bank, their
+difficulties and their demand tags.
+
+**Acceptance Scenarios**:
+
+1. **US17-AS1** — **Given** the committed bank, **When** «exponencial y logarítmica» and
+   «sucesiones y aproximación» are counted, **Then** each holds at least its map goal of live
+   items, at least three of difficulty ≥ 1100, all with a demand tag, at most half «Rutina».
+
 ### Edge Cases
 
 - **An exam already started with an item retired since**: the item is graded as it was served;
@@ -873,6 +898,12 @@ their difficulties and their demand tags.
   of the four shall hold at least two live items of difficulty ≥ 1100, and of its new questions
   (`TG10-` or `PC11-` with a demand tag) at most half shall be «Rutina».
 
+**Exponential functions and sequences, the content map's second cycle (EL)**
+
+- **FR-083** [CHANGE]: In `precalculo_calculo`, «exponencial y logarítmica» and «sucesiones y
+  aproximación» shall each hold at least 6 live items (the map's goals), at least three of
+  difficulty ≥ 1100, every one a new question (`PC11-` with a demand tag), at most half «Rutina».
+
 **Unseen questions imported by the admin (IM)**
 
 - **FR-050** [CHANGE]: The system shall let the admin import a JSON file — a list of questions, or
@@ -1070,4 +1101,6 @@ closes their delivery.
 | FR-080 | OP | `tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_a_practice_question_is_checked`<br>`tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_the_committed_banks_hold_every_reviewed_question`<br>`tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_the_report_reads_each_practice_topic` |
 | FR-082 | RC | `tests/unit/scripts/test_spec008_tg_bank.py::test_spec008_rc_rate_of_change_reaches_the_maps_goals_in_10`<br>`tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_rc_rate_of_change_reaches_the_maps_goals_in_11` |
 | US16-AS1 | RC | `tests/unit/scripts/test_spec008_tg_bank.py::test_spec008_rc_rate_of_change_reaches_the_maps_goals_in_10`<br>`tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_rc_rate_of_change_reaches_the_maps_goals_in_11` |
+| FR-083 | EL | `tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_el_exponential_and_sequences_reach_the_maps_goals` |
+| US17-AS1 | EL | `tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_el_exponential_and_sequences_reach_the_maps_goals` |
 | FR-081 | OP | `tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_a_published_practice_item_never_leaves`<br>`tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_the_script_writes_the_images_and_checks_them` |

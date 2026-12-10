@@ -23,6 +23,8 @@ FILES = {
     "periodicas": "Funciones trigonométricas",
     "derivada": "La derivada",
     "derivada_graficas": "Aplicaciones de la derivada",
+    "funciones": "Funciones",
+    "limites": "Límites y continuidad",
 }
 QUOTAS = {
     "Triángulos oblicuángulos": {"ley del seno": 7, "ley del coseno": 7, "área de un triángulo": 6},
@@ -37,6 +39,9 @@ QUOTAS = {
     "Funciones trigonométricas": {"modelación de fenómenos periódicos": 8, "razón de cambio": 7},
     "La derivada": {"tasa media e instantánea": 7},
     "Aplicaciones de la derivada": {"gráfica a partir de la derivada": 7},
+    # Segundo ciclo del mapa: subtemas en cero de 11.° (exponencial y logarítmica, sucesiones).
+    "Funciones": {"exponencial y logarítmica": 7},
+    "Límites y continuidad": {"sucesiones y aproximación": 6},
 }  # fmt: skip
 DEMANDS = ("rutina", "interpretacion", "modelacion", "argumentacion")
 GENERIC = {g["etiqueta"] for g in CATALOG["genericos"]}
