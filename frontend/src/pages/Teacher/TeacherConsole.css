@@ -354,6 +354,12 @@ html.light .lue-tc .tc-brand .brand-logo-dark { display: none; }
   .lue-tc .stu-row { grid-template-columns: 1.6fr 1fr 36px; }
   .lue-tc .stu-row .stu-group, .lue-tc .stu-row .acc-cell { display: none; }
   .lue-tc .stu-row.head > *:nth-child(2), .lue-tc .stu-row.head > *:nth-child(4) { display: none; }
+  /* Pestañas a lo ancho: tres columnas iguales que caben en 375 px (QA 2026-12-09 #10). */
+  .lue-tc .view-tabs { width: 100%; }
+  .lue-tc .view-tabs button {
+    flex: 1 1 0; min-width: 0; justify-content: center; text-align: center;
+    padding: 9px 8px; font-size: 13px; line-height: 1.2; white-space: normal;
+  }
 }
 
 /* ============================================================ DRAWER DE PERFIL */
