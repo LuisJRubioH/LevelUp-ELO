@@ -75,6 +75,9 @@ export default defineConfig({
         changeOrigin: true,
         ws: true,
       },
+      // Figuras de las preguntas (api/main.py monta /items/images y /items/assets). En
+      // producción las pide VITE_API_URL; en local, sin esto, salían rotas.
+      "/items/": { target: "http://localhost:8000", changeOrigin: true },
     },
   },
 });
