@@ -25,6 +25,8 @@ const en: TranslationKeys = {
 
   // ── Console shell (student and teacher) ──────────────────────────────────────
   shell: {
+    studentTag: "ELO engine · Student",
+    teacherTag: "ELO engine · Teacher console",
     studentPractice: "Practice",
     studentCourses: "Subjects",
     studentProgress: "Progress",
