@@ -1,0 +1,292 @@
+{
+  "grado": 11,
+  "subtema": "gráfica a partir de la derivada",
+  "feedback": {
+    "default": "Cada altura que dibujas representa una pendiente de la curva original: positiva donde sube, negativa donde baja y cero en una tangente horizontal.",
+    "g01_error_1": "Esas son alturas de f; aquí cada punto debe mostrar la pendiente de f.",
+    "g01_error_2": "La traslación horizontal permanece dentro de 2 por x más 1; no es simplemente 2x.",
+    "g02_error_1": "Los valores de f no son las pendientes; en sus extremos la derivada debe ser cero.",
+    "g02_error_2": "Al derivar x al cubo aparece el factor 3: la expresión es 3x al cuadrado menos 3.",
+    "g03_error_1": "Esas alturas forman el seno original; sus extremos tienen pendiente cero.",
+    "g03_error_2": "La escala 2 multiplica también la derivada: la pendiente central debe ser 2.",
+    "g04_error_1": "Algunos valores pueden coincidir por casualidad; necesitas la pendiente en cada abscisa.",
+    "g04_error_2": "La derivada de x al cubo es 3x al cuadrado: falta ese factor 3."
+  },
+  "items": [
+    {
+      "id": "G01",
+      "kind": "graph",
+      "tipo": "estandar",
+      "prompt": "Dibuja los valores de la derivada de $f(x)=(x+1)^2+2$ en las abscisas marcadas.",
+      "hints": {
+        "n1": "La derivada cruza el eje donde está el vértice de la parábola original.",
+        "n2": "Derivar da $2(x+1)$.",
+        "n3": "Las pendientes de izquierda a derecha son menos 4,menos 2,0,2,4."
+      },
+      "graph": {
+        "variant": "derivative",
+        "view": {
+          "x": [
+            -4,
+            2
+          ],
+          "y": [
+            -6,
+            6
+          ],
+          "step": [
+            1,
+            1
+          ]
+        },
+        "family": "quadratic",
+        "fixed": [
+          1,
+          -1,
+          2
+        ],
+        "xs": [
+          -3,
+          -2,
+          -1,
+          0,
+          1
+        ]
+      },
+      "reference": [
+        -4,
+        -2,
+        0,
+        2,
+        4
+      ],
+      "tolerance": 0.25,
+      "named_errors": [
+        {
+          "answer": [
+            6,
+            3,
+            2,
+            3,
+            6
+          ],
+          "misconception": "dibuja_la_funcion_no_su_derivada",
+          "feedback": "g01_error_1"
+        },
+        {
+          "answer": [
+            -6,
+            -4,
+            -2,
+            0,
+            2
+          ],
+          "misconception": "omite_traslacion_en_derivada_cuadratica",
+          "feedback": "g01_error_2"
+        }
+      ]
+    },
+    {
+      "id": "G02",
+      "kind": "graph",
+      "tipo": "estandar",
+      "prompt": "Dibuja $f\\prime$ para $f(x)=x^3-3x$ en $x=-1,0,1$.",
+      "hints": {
+        "n1": "La curva tiene tangentes horizontales en menos 1 y 1.",
+        "n2": "La derivada es $3x^2-3$.",
+        "n3": "Las alturas que representan pendientes son 0,menos 3,0."
+      },
+      "graph": {
+        "variant": "derivative",
+        "view": {
+          "x": [
+            -2,
+            2
+          ],
+          "y": [
+            -4,
+            4
+          ],
+          "step": [
+            1,
+            1
+          ]
+        },
+        "family": "cubic",
+        "fixed": [
+          1,
+          0,
+          -3,
+          0
+        ],
+        "xs": [
+          -1,
+          0,
+          1
+        ]
+      },
+      "reference": [
+        0,
+        -3,
+        0
+      ],
+      "tolerance": 0.25,
+      "named_errors": [
+        {
+          "answer": [
+            2,
+            0,
+            -2
+          ],
+          "misconception": "dibuja_la_funcion_no_su_derivada",
+          "feedback": "g02_error_1"
+        },
+        {
+          "answer": [
+            -2,
+            -3,
+            -2
+          ],
+          "misconception": "omite_exponente_en_derivada_cubica",
+          "feedback": "g02_error_2"
+        }
+      ]
+    },
+    {
+      "id": "G03",
+      "kind": "graph",
+      "tipo": "estandar",
+      "prompt": "Marca las pendientes de $f(x)=2\\sin x$ en $x=-\\pi/2,0,\\pi/2$.",
+      "hints": {
+        "n1": "En los extremos de la onda la tangente es horizontal.",
+        "n2": "La derivada del seno es el coseno y conserva la escala 2.",
+        "n3": "Las pendientes son cero en los dos extremos marcados y 2 en el centro."
+      },
+      "graph": {
+        "variant": "derivative",
+        "view": {
+          "x": [
+            "-pi",
+            "pi"
+          ],
+          "y": [
+            -3,
+            3
+          ],
+          "step": [
+            "pi/2",
+            1
+          ]
+        },
+        "family": "sine",
+        "fixed": [
+          2,
+          1,
+          0,
+          0
+        ],
+        "xs": [
+          -1.5707963267948966,
+          0,
+          1.5707963267948966
+        ]
+      },
+      "reference": [
+        0,
+        2,
+        0
+      ],
+      "tolerance": 0.25,
+      "named_errors": [
+        {
+          "answer": [
+            -2,
+            0,
+            2
+          ],
+          "misconception": "dibuja_la_funcion_no_su_derivada",
+          "feedback": "g03_error_1"
+        },
+        {
+          "answer": [
+            0,
+            1,
+            0
+          ],
+          "misconception": "omite_amplitud_en_derivada_seno",
+          "feedback": "g03_error_2"
+        }
+      ]
+    },
+    {
+      "id": "G04",
+      "kind": "graph",
+      "tipo": "estandar",
+      "prompt": "Construye las alturas de $f\\prime$ para $f(x)=x^3-x^2+1$ en las cuatro abscisas marcadas.",
+      "hints": {
+        "n1": "El término constante no contribuye a la pendiente.",
+        "n2": "Deriva cada potencia con su exponente: $f\\prime(x)=3x^2-2x$.",
+        "n3": "En menos 1,0,1,2 las pendientes son 5,0,1,8."
+      },
+      "graph": {
+        "variant": "derivative",
+        "view": {
+          "x": [
+            -2,
+            3
+          ],
+          "y": [
+            -2,
+            10
+          ],
+          "step": [
+            1,
+            1
+          ]
+        },
+        "family": "cubic",
+        "fixed": [
+          1,
+          -1,
+          0,
+          1
+        ],
+        "xs": [
+          -1,
+          0,
+          1,
+          2
+        ]
+      },
+      "reference": [
+        5,
+        0,
+        1,
+        8
+      ],
+      "tolerance": 0.25,
+      "named_errors": [
+        {
+          "answer": [
+            -1,
+            1,
+            1,
+            5
+          ],
+          "misconception": "dibuja_la_funcion_no_su_derivada",
+          "feedback": "g04_error_1"
+        },
+        {
+          "answer": [
+            3,
+            0,
+            -1,
+            0
+          ],
+          "misconception": "omite_exponente_en_derivada_cubica",
+          "feedback": "g04_error_2"
+        }
+      ]
+    }
+  ]
+}
