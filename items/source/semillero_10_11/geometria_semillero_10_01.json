@@ -1,0 +1,256 @@
+{
+  "items": [
+    {
+      "topic": "Triángulos y semejanza",
+      "subtopic": "teorema de Pitágoras",
+      "content": "Los catetos de un triángulo rectángulo miden 9 cm y 12 cm. ¿Cuánto mide la hipotenusa?",
+      "options": [
+        "15 cm",
+        "21 cm",
+        "225 cm",
+        "$\\sqrt{63}$ cm"
+      ],
+      "correct_option": "15 cm",
+      "difficulty": 650,
+      "demanda": "rutina",
+      "distractores": {
+        "21 cm": "suma los catetos",
+        "225 cm": "olvida sacar la raíz",
+        "$\\sqrt{63}$ cm": "resta los cuadrados"
+      },
+      "solucion": "Por Pitágoras, $h^2=9^2+12^2=81+144=225$, así que $h=15$ cm.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Triángulos y semejanza",
+      "subtopic": "ángulos",
+      "content": "En un triángulo, un ángulo mide el doble de otro y el tercero mide 60°. ¿Cuánto mide el ángulo mayor?",
+      "options": [
+        "120°",
+        "80°",
+        "40°",
+        "60°"
+      ],
+      "correct_option": "80°",
+      "difficulty": 800,
+      "demanda": "rutina",
+      "distractores": {
+        "40°": "da el ángulo menor",
+        "60°": "toma el ángulo dado como el mayor",
+        "120°": "no reparte la suma restante"
+      },
+      "solucion": "$x+2x+60=180$, $x=40$: los ángulos son 40°, 80° y 60°.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Triángulos y semejanza",
+      "subtopic": "semejanza y Tales",
+      "content": "Un poste de 4 m proyecta una sombra de 3 m. A la misma hora, un edificio proyecta una sombra de 18 m. ¿Cuánto mide el edificio?",
+      "options": [
+        "19 m",
+        "72 m",
+        "24 m",
+        "13,5 m"
+      ],
+      "correct_option": "24 m",
+      "difficulty": 900,
+      "demanda": "modelacion",
+      "distractores": {
+        "13,5 m": "invierte la razón altura/sombra",
+        "19 m": "suma la diferencia en lugar de usar la razón",
+        "72 m": "multiplica la altura por la sombra"
+      },
+      "solucion": "Los triángulos son semejantes: $\\frac h{18}=\\frac43$, $h=24$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Triángulos y semejanza",
+      "subtopic": "teorema de Pitágoras",
+      "content": "Un triángulo tiene lados de 7, 8 y 12. ¿Qué tipo de triángulo es y por qué?",
+      "options": [
+        "Rectángulo, porque $7+8>12$",
+        "Acutángulo, porque $7^2+8^2>12$",
+        "No existe, porque $7+8<12$",
+        "Obtusángulo, porque $7^2+8^2<12^2$"
+      ],
+      "correct_option": "Obtusángulo, porque $7^2+8^2<12^2$",
+      "difficulty": 1000,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Rectángulo, porque $7+8>12$": "confunde la desigualdad triangular con Pitágoras",
+        "Acutángulo, porque $7^2+8^2>12$": "compara con el lado sin elevarlo",
+        "No existe, porque $7+8<12$": "aplica mal la desigualdad triangular"
+      },
+      "solucion": "$49+64=113<144$: el ángulo opuesto al lado 12 es obtuso (si fuera igual sería recto). Existe porque $7+8>12$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Triángulos y semejanza",
+      "subtopic": "semejanza y Tales",
+      "content": "En el triángulo $ABC$, el segmento $DE$ es paralelo a $BC$, con $D$ en $AB$ y $E$ en $AC$. Si $AD=4$, $DB=6$ y $DE=6$, ¿cuánto mide $BC$?",
+      "options": [
+        "15",
+        "9",
+        "10",
+        "12"
+      ],
+      "correct_option": "15",
+      "difficulty": 1100,
+      "demanda": "interpretacion",
+      "distractores": {
+        "9": "usa $DB$ en lugar de $AB$ en la razón",
+        "10": "toma $BC$ igual a $AB$",
+        "12": "suma $DE$ y $DB$"
+      },
+      "solucion": "$ADE\\sim ABC$: $\\frac{AD}{AB}=\\frac{DE}{BC}$, $\\frac4{10}=\\frac6{BC}$, $BC=15$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Triángulos y semejanza",
+      "subtopic": "teorema de Pitágoras",
+      "content": "En un triángulo rectángulo, la altura trazada sobre la hipotenusa la divide en dos segmentos de 4 cm y 9 cm. ¿Cuánto mide esa altura?",
+      "options": [
+        "36 cm",
+        "6 cm",
+        "6,5 cm",
+        "13 cm"
+      ],
+      "correct_option": "6 cm",
+      "difficulty": 1250,
+      "demanda": "interpretacion",
+      "distractores": {
+        "6,5 cm": "promedia los segmentos",
+        "13 cm": "suma los segmentos",
+        "36 cm": "olvida sacar la raíz"
+      },
+      "solucion": "Los dos triángulos pequeños son semejantes: $\\frac h4=\\frac9h$, $h^2=36$, $h=6$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Áreas y circunferencia",
+      "subtopic": "circunferencia y círculo",
+      "content": "¿Cuál es el área de un círculo de 10 cm de diámetro?",
+      "options": [
+        "$10\\pi\\text{ cm}^2$",
+        "$5\\pi\\text{ cm}^2$",
+        "$25\\pi\\text{ cm}^2$",
+        "$100\\pi\\text{ cm}^2$"
+      ],
+      "correct_option": "$25\\pi\\text{ cm}^2$",
+      "difficulty": 700,
+      "demanda": "rutina",
+      "distractores": {
+        "$100\\pi\\text{ cm}^2$": "usa el diámetro como radio",
+        "$10\\pi\\text{ cm}^2$": "calcula la longitud de la circunferencia",
+        "$5\\pi\\text{ cm}^2$": "no eleva el radio al cuadrado"
+      },
+      "solucion": "El radio es la mitad del diámetro, $r=5$ cm; $A=\\pi r^2=25\\pi$ cm².",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Áreas y circunferencia",
+      "subtopic": "áreas de polígonos",
+      "content": "Si se duplica la medida del lado de un cuadrado, ¿qué le pasa a su área?",
+      "options": [
+        "Se duplica",
+        "Se multiplica por 8",
+        "Aumenta en 4 unidades cuadradas",
+        "Se multiplica por 4"
+      ],
+      "correct_option": "Se multiplica por 4",
+      "difficulty": 850,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Se duplica": "cree que el área crece como el lado",
+        "Se multiplica por 8": "usa el cubo, como en un volumen",
+        "Aumenta en 4 unidades cuadradas": "piensa el cambio como suma"
+      },
+      "solucion": "Si el lado pasa de $\\ell$ a $2\\ell$, el área pasa de $\\ell^2$ a $(2\\ell)^2=4\\ell^2$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Áreas y circunferencia",
+      "subtopic": "áreas de polígonos",
+      "content": "Un piso rectangular de 6 m por 4 m se cubre con baldosas cuadradas de 40 cm de lado. ¿Cuántas baldosas se necesitan, sin desperdicio?",
+      "options": [
+        "150",
+        "60",
+        "50",
+        "1,5"
+      ],
+      "correct_option": "150",
+      "difficulty": 1000,
+      "demanda": "modelacion",
+      "distractores": {
+        "60": "divide el área entre el lado de la baldosa",
+        "50": "cubre el perímetro en lugar del área",
+        "1,5": "no convierte los centímetros a metros"
+      },
+      "solucion": "$\\frac{600}{40}\\cdot\\frac{400}{40}=15\\cdot10=150$ baldosas (o $24\\text{ m}^2/0{,}16\\text{ m}^2$).",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Áreas y circunferencia",
+      "subtopic": "circunferencia y círculo",
+      "content": "¿Por qué todo ángulo inscrito en una semicircunferencia (con los extremos del diámetro) es recto?",
+      "options": [
+        "Porque el triángulo que se forma es isósceles",
+        "Porque un ángulo inscrito mide la mitad del arco que abarca, y ese arco mide 180°",
+        "Porque todos los ángulos inscritos miden 90°",
+        "Porque el diámetro mide el doble del radio"
+      ],
+      "correct_option": "Porque un ángulo inscrito mide la mitad del arco que abarca, y ese arco mide 180°",
+      "difficulty": 1150,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Porque todos los ángulos inscritos miden 90°": "generaliza un caso particular",
+        "Porque el diámetro mide el doble del radio": "da un dato cierto que no lo justifica",
+        "Porque el triángulo que se forma es isósceles": "supone una simetría que no siempre hay"
+      },
+      "solucion": "El ángulo inscrito vale la mitad del central que abarca el mismo arco; el diámetro abarca un arco de 180°, así que el inscrito mide 90°.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Áreas y circunferencia",
+      "subtopic": "circunferencia y círculo",
+      "content": "Una rueda de bicicleta mide 70 cm de diámetro. ¿Cuántas vueltas da, aproximadamente, para recorrer 1 km?",
+      "options": [
+        "1429",
+        "4,5",
+        "455",
+        "909"
+      ],
+      "correct_option": "455",
+      "difficulty": 1250,
+      "demanda": "modelacion",
+      "distractores": {
+        "909": "usa el radio en lugar del diámetro",
+        "1429": "olvida el factor $\\pi$",
+        "4,5": "no convierte el kilómetro a centímetros"
+      },
+      "solucion": "Cada vuelta avanza $70\\pi\\approx219{,}9$ cm; $100\\,000/219{,}9\\approx455$ vueltas.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Áreas y circunferencia",
+      "subtopic": "áreas de polígonos",
+      "content": "Desde un punto $P$ interior a un cuadrado $ABCD$ de lado 10 se forman los triángulos $PAB$ y $PCD$. ¿Cuánto suman sus áreas?",
+      "options": [
+        "Depende de $P$: si se acerca a $AB$, la suma cambia",
+        "100, porque los dos triángulos cubren el cuadrado",
+        "25, porque cada triángulo es un cuarto del cuadrado",
+        "50, esté donde esté $P$: sus alturas sobre $AB$ y $CD$ suman 10"
+      ],
+      "correct_option": "50, esté donde esté $P$: sus alturas sobre $AB$ y $CD$ suman 10",
+      "difficulty": 1400,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Depende de $P$: si se acerca a $AB$, la suma cambia": "no ve que lo que pierde un triángulo lo gana el otro",
+        "100, porque los dos triángulos cubren el cuadrado": "olvida los triángulos $PBC$ y $PDA$",
+        "25, porque cada triángulo es un cuarto del cuadrado": "toma el caso del centro como general"
+      },
+      "solucion": "Áreas $\\frac{10h_1}2+\\frac{10h_2}2=5(h_1+h_2)=5\\cdot10=50$, porque las distancias de $P$ a dos lados opuestos suman el lado.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "items": [
+    {
+      "topic": "Divisibilidad y primos",
+      "subtopic": "criterios de divisibilidad",
+      "content": "¿Cuál de estos números es divisible por 3 y por 4 a la vez?",
+      "options": [
+        "1236",
+        "1326",
+        "1324",
+        "1234"
+      ],
+      "correct_option": "1236",
+      "difficulty": 650,
+      "demanda": "rutina",
+      "distractores": {
+        "1326": "revisa solo el criterio del 3",
+        "1324": "revisa solo el criterio del 4",
+        "1234": "confunde «divisible por 4» con «par»"
+      },
+      "solucion": "1236: sus cifras suman 12 (múltiplo de 3) y termina en 36, múltiplo de 4. 1326 termina en 26 y 1324 suma 10.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Divisibilidad y primos",
+      "subtopic": "MCD y MCM",
+      "content": "¿Cuál es el máximo común divisor de 84 y 126?",
+      "options": [
+        "14",
+        "42",
+        "6",
+        "252"
+      ],
+      "correct_option": "42",
+      "difficulty": 800,
+      "demanda": "rutina",
+      "distractores": {
+        "6": "omite el factor primo común 7",
+        "252": "calcula el mínimo común múltiplo",
+        "14": "omite el factor primo común 3"
+      },
+      "solucion": "$84=2^2\\cdot3\\cdot7$, $126=2\\cdot3^2\\cdot7$; los factores comunes con su menor exponente: $2\\cdot3\\cdot7=42$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Divisibilidad y primos",
+      "subtopic": "MCD y MCM",
+      "content": "Dos rutas de bus salen juntas de la terminal a las 6:00. Una pasa cada 12 minutos y la otra cada 18 minutos. ¿Cada cuántos minutos vuelven a coincidir en la terminal?",
+      "options": [
+        "216",
+        "30",
+        "36",
+        "6"
+      ],
+      "correct_option": "36",
+      "difficulty": 900,
+      "demanda": "modelacion",
+      "distractores": {
+        "6": "calcula el máximo común divisor",
+        "216": "multiplica los dos tiempos",
+        "30": "suma los dos tiempos"
+      },
+      "solucion": "Coinciden en los múltiplos comunes de 12 y 18; el menor es $\\mathrm{mcm}(12,18)=36$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Divisibilidad y primos",
+      "subtopic": "divisores y primos",
+      "content": "Un número natural tiene exactamente 3 divisores positivos. ¿Qué se puede asegurar de él?",
+      "options": [
+        "Es un número primo",
+        "Es impar",
+        "Es múltiplo de 3",
+        "Es el cuadrado de un número primo"
+      ],
+      "correct_option": "Es el cuadrado de un número primo",
+      "difficulty": 1000,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Es un número primo": "olvida que un primo tiene solo dos divisores",
+        "Es impar": "generaliza desde ejemplos como 9 y 25 y olvida el 4",
+        "Es múltiplo de 3": "asocia la cantidad de divisores con el divisor 3"
+      },
+      "solucion": "Si $n=p_1^{e_1}\\cdots p_k^{e_k}$, tiene $(e_1+1)\\cdots(e_k+1)$ divisores. Para que sea 3 (primo) debe ser $n=p^2$: sus divisores son $1,p,p^2$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Divisibilidad y primos",
+      "subtopic": "divisores y primos",
+      "content": "Para contar los divisores de $360=2^3\\cdot3^2\\cdot5$ se calcula $(3+1)(2+1)(1+1)=24$. ¿Qué cuenta cada factor de la forma $(e+1)$?",
+      "options": [
+        "Las potencias de ese primo, de $p^0$ a $p^e$, que puede llevar un divisor",
+        "El exponente del primo más el divisor 1, que se cuenta aparte",
+        "Cuántos divisores primos tiene el número",
+        "Cuántas veces se puede dividir el número entre ese primo"
+      ],
+      "correct_option": "Las potencias de ese primo, de $p^0$ a $p^e$, que puede llevar un divisor",
+      "difficulty": 1150,
+      "demanda": "interpretacion",
+      "distractores": {
+        "El exponente del primo más el divisor 1, que se cuenta aparte": "cree que el «+1» es el divisor 1",
+        "Cuántos divisores primos tiene el número": "confunde divisores primos con divisores",
+        "Cuántas veces se puede dividir el número entre ese primo": "olvida el caso de exponente 0"
+      },
+      "solucion": "Un divisor de 360 es $2^a3^b5^c$ con $0\\le a\\le3$, $0\\le b\\le2$, $0\\le c\\le1$: 4, 3 y 2 elecciones, $4\\cdot3\\cdot2=24$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Divisibilidad y primos",
+      "subtopic": "criterios de divisibilidad",
+      "content": "El número de cuatro cifras $\\overline{7a2b}$ es divisible por 36. ¿Cuántas parejas de cifras $(a,b)$ lo cumplen?",
+      "options": [
+        "1",
+        "4",
+        "3",
+        "6"
+      ],
+      "correct_option": "4",
+      "difficulty": 1300,
+      "demanda": "argumentacion",
+      "distractores": {
+        "3": "olvida el caso $a+b=0$",
+        "6": "usa el criterio del 2 en lugar del 4",
+        "1": "se detiene en la primera pareja que encuentra"
+      },
+      "solucion": "$36=4\\cdot9$. Por 4: $\\overline{2b}\\in\\{20,24,28\\}$, $b\\in\\{0,4,8\\}$. Por 9: $9+a+b$ múltiplo de 9, $a+b\\in\\{0,9,18\\}$. Parejas: $(0,0),(9,0),(5,4),(1,8)$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Fracciones, porcentajes y proporciones",
+      "subtopic": "porcentajes",
+      "content": "¿Cuánto es el 15 % de 240?",
+      "options": [
+        "3,6",
+        "225",
+        "36",
+        "16"
+      ],
+      "correct_option": "36",
+      "difficulty": 700,
+      "demanda": "rutina",
+      "distractores": {
+        "16": "divide 240 entre 15",
+        "3,6": "corre mal la coma al dividir entre 100",
+        "225": "resta 15 a 240"
+      },
+      "solucion": "El 15 % es $\\frac{15}{100}$ de la cantidad: $0{,}15\\cdot 240=36$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Fracciones, porcentajes y proporciones",
+      "subtopic": "porcentajes",
+      "content": "El precio de un artículo sube un 20 % y luego baja un 20 %. Comparado con el precio inicial, el precio final es…",
+      "options": [
+        "igual",
+        "un 4 % mayor",
+        "un 20 % menor",
+        "un 4 % menor"
+      ],
+      "correct_option": "un 4 % menor",
+      "difficulty": 850,
+      "demanda": "interpretacion",
+      "distractores": {
+        "igual": "cree que los dos porcentajes se cancelan",
+        "un 4 % mayor": "acierta la cantidad y se equivoca en el sentido",
+        "un 20 % menor": "cuenta solo el último cambio"
+      },
+      "solucion": "$p\\cdot1{,}2\\cdot0{,}8=0{,}96p$: el 20 % de la bajada se calcula sobre un precio mayor.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Fracciones, porcentajes y proporciones",
+      "subtopic": "proporcionalidad",
+      "content": "Seis personas pintan una cerca en 10 días. Trabajando al mismo ritmo, ¿en cuántos días la pintan 15 personas?",
+      "options": [
+        "4",
+        "25",
+        "19",
+        "1"
+      ],
+      "correct_option": "4",
+      "difficulty": 950,
+      "demanda": "modelacion",
+      "distractores": {
+        "25": "usa proporcionalidad directa",
+        "19": "suma la diferencia de personas a los días",
+        "1": "resta la diferencia de personas a los días"
+      },
+      "solucion": "El trabajo es $6\\cdot10=60$ días-persona; con 15 personas, $60/15=4$ días.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Fracciones, porcentajes y proporciones",
+      "subtopic": "fracciones",
+      "content": "En un salón, $\\frac25$ de los estudiantes son mujeres y, de ellas, $\\frac34$ usan gafas. Si 12 mujeres usan gafas, ¿cuántos estudiantes hay en el salón?",
+      "options": [
+        "9",
+        "40",
+        "16",
+        "30"
+      ],
+      "correct_option": "40",
+      "difficulty": 1100,
+      "demanda": "interpretacion",
+      "distractores": {
+        "16": "da el número de mujeres",
+        "30": "divide 12 entre $\\frac25$ y olvida $\\frac34$",
+        "9": "multiplica 12 por $\\frac34$"
+      },
+      "solucion": "$\\frac34$ de las mujeres son 12, así que hay 16 mujeres; $\\frac25$ del salón son 16, así que hay $16\\cdot\\frac52=40$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Fracciones, porcentajes y proporciones",
+      "subtopic": "porcentajes",
+      "content": "Una tienda ofrece «3×2» (lleva 3, paga 2) y otra un 35 % de descuento, con el mismo precio por unidad. Para quien compra exactamente 3 unidades, ¿cuál afirmación es correcta?",
+      "options": [
+        "Da igual, porque los dos descuentan un tercio",
+        "Conviene el 3×2, porque una unidad gratis vale más que un 35 %",
+        "Conviene el 35 %, porque el 3×2 equivale a un descuento de $33\\frac13$ %",
+        "Conviene el 3×2, porque equivale a un 50 % de descuento"
+      ],
+      "correct_option": "Conviene el 35 %, porque el 3×2 equivale a un descuento de $33\\frac13$ %",
+      "difficulty": 1250,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Conviene el 3×2, porque equivale a un 50 % de descuento": "compara la unidad gratis con las pagadas y no con el total",
+        "Da igual, porque los dos descuentan un tercio": "redondea 35 % a un tercio",
+        "Conviene el 3×2, porque una unidad gratis vale más que un 35 %": "compara una unidad con un porcentaje del total"
+      },
+      "solucion": "En el 3×2 se paga $\\frac23$ del total: un descuento de $\\frac13\\approx33{,}3\\,\\%<35\\,\\%$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Fracciones, porcentajes y proporciones",
+      "subtopic": "proporcionalidad",
+      "content": "Un ciclista va de un pueblo a otro a 20 km/h y regresa por el mismo camino a 30 km/h. ¿Cuál es su rapidez media en el viaje completo?",
+      "options": [
+        "25 km/h",
+        "50 km/h",
+        "10 km/h",
+        "24 km/h"
+      ],
+      "correct_option": "24 km/h",
+      "difficulty": 1350,
+      "demanda": "modelacion",
+      "distractores": {
+        "25 km/h": "promedia las dos rapideces",
+        "50 km/h": "suma las rapideces",
+        "10 km/h": "resta las rapideces"
+      },
+      "solucion": "Con una distancia $d$: tiempo $\\frac d{20}+\\frac d{30}=\\frac d{12}$; rapidez media $\\frac{2d}{d/12}=24$ km/h.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    }
+  ]
+}

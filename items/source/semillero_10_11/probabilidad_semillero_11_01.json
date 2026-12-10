@@ -1,0 +1,256 @@
+{
+  "items": [
+    {
+      "topic": "Probabilidad condicional",
+      "subtopic": "probabilidad condicional",
+      "content": "Se lanza un dado. Si se sabe que salió un número par, ¿cuál es la probabilidad de que sea 6?",
+      "options": [
+        "$\\frac13$",
+        "$\\frac16$",
+        "$\\frac12$",
+        "$\\frac1{12}$"
+      ],
+      "correct_option": "$\\frac13$",
+      "difficulty": 700,
+      "demanda": "rutina",
+      "distractores": {
+        "$\\frac16$": "ignora la información de que salió par",
+        "$\\frac12$": "toma la probabilidad de ser par",
+        "$\\frac1{12}$": "multiplica en lugar de condicionar"
+      },
+      "solucion": "Los casos posibles son 2, 4 y 6; uno es favorable: $\\frac13$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Probabilidad condicional",
+      "subtopic": "probabilidad condicional",
+      "content": "En un colegio hay 100 estudiantes de 10.° y 11.°: 30 de 11.° usan bus, 20 de 11.° no lo usan, 25 de 10.° usan bus y 25 de 10.° no. Se escoge al azar un estudiante que usa bus. ¿Cuál es la probabilidad de que sea de 11.°?",
+      "options": [
+        "$\\frac{11}{20}$",
+        "$\\frac6{11}$",
+        "$\\frac3{10}$",
+        "$\\frac35$"
+      ],
+      "correct_option": "$\\frac6{11}$",
+      "difficulty": 850,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$\\frac3{10}$": "divide entre todos los estudiantes",
+        "$\\frac35$": "divide entre los estudiantes de 11.°",
+        "$\\frac{11}{20}$": "da la probabilidad de usar bus"
+      },
+      "solucion": "Usan bus $30+25=55$; de ellos 30 son de 11.°: $\\frac{30}{55}=\\frac6{11}$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Probabilidad condicional",
+      "subtopic": "independencia",
+      "content": "Un semáforo está en verde el 40 % del tiempo. Un bus pasa por dos semáforos que funcionan de forma independiente. ¿Cuál es la probabilidad de que encuentre los dos en verde?",
+      "options": [
+        "0,4",
+        "0,36",
+        "0,16",
+        "0,8"
+      ],
+      "correct_option": "0,16",
+      "difficulty": 950,
+      "demanda": "modelacion",
+      "distractores": {
+        "0,8": "suma las probabilidades",
+        "0,4": "cuenta un solo semáforo",
+        "0,36": "calcula los dos en rojo"
+      },
+      "solucion": "Independientes: $0{,}4\\cdot0{,}4=0{,}16$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Probabilidad condicional",
+      "subtopic": "independencia",
+      "content": "Una familia tiene dos hijos y se sabe que al menos uno es niña. ¿Cuál es la probabilidad de que los dos sean niñas?",
+      "options": [
+        "$\\frac12$, porque el otro hijo es niña o niño",
+        "$\\frac14$, porque de cuatro casos solo uno tiene dos niñas",
+        "$\\frac23$, porque dos de los tres casos tienen una niña",
+        "$\\frac13$, porque de los tres casos igual de probables con al menos una niña, solo uno tiene dos niñas"
+      ],
+      "correct_option": "$\\frac13$, porque de los tres casos igual de probables con al menos una niña, solo uno tiene dos niñas",
+      "difficulty": 1100,
+      "demanda": "argumentacion",
+      "distractores": {
+        "$\\frac12$, porque el otro hijo es niña o niño": "no sabe cuál de los dos es la niña conocida",
+        "$\\frac14$, porque de cuatro casos solo uno tiene dos niñas": "no descarta el caso sin niñas",
+        "$\\frac23$, porque dos de los tres casos tienen una niña": "cuenta los casos contrarios"
+      },
+      "solucion": "Casos (mayor, menor): NN, NV, VN, VV. Con al menos una niña quedan NN, NV, VN; solo NN tiene dos: $\\frac13$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Probabilidad condicional",
+      "subtopic": "probabilidad condicional",
+      "content": "Una enfermedad afecta al 1 % de la población. Una prueba sale positiva en el 90 % de los enfermos y también, por error, en el 10 % de los sanos. Una persona da positivo. ¿Cuál es, aproximadamente, la probabilidad de que esté enferma?",
+      "options": [
+        "8 %",
+        "90 %",
+        "10 %",
+        "1 %"
+      ],
+      "correct_option": "8 %",
+      "difficulty": 1300,
+      "demanda": "interpretacion",
+      "distractores": {
+        "90 %": "confunde la probabilidad de positivo dado enfermo con la de enfermo dado positivo",
+        "10 %": "toma la tasa de falsos positivos",
+        "1 %": "ignora el resultado de la prueba"
+      },
+      "solucion": "De 1000 personas: 10 enfermas (9 positivas) y 990 sanas (99 positivas). $\\frac9{108}\\approx0{,}083$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Probabilidad condicional",
+      "subtopic": "independencia",
+      "content": "Se lanza un dado dos veces. Sean $A$: «el primero es par» y $B$: «la suma es 7». ¿Son independientes $A$ y $B$?",
+      "options": [
+        "Sí, porque se refieren a lanzamientos distintos",
+        "Sí, porque $P(A\\cap B)=\\frac1{12}=P(A)\\,P(B)$",
+        "No, porque la suma depende del primer lanzamiento",
+        "No, porque $A$ y $B$ pueden ocurrir a la vez"
+      ],
+      "correct_option": "Sí, porque $P(A\\cap B)=\\frac1{12}=P(A)\\,P(B)$",
+      "difficulty": 1400,
+      "demanda": "argumentacion",
+      "distractores": {
+        "No, porque la suma depende del primer lanzamiento": "juzga por intuición sin calcular",
+        "No, porque $A$ y $B$ pueden ocurrir a la vez": "confunde independientes con excluyentes",
+        "Sí, porque se refieren a lanzamientos distintos": "da una razón falsa: $B$ usa los dos lanzamientos"
+      },
+      "solucion": "$P(A)=\\frac12$, $P(B)=\\frac16$, $A\\cap B=\\{(2,5),(4,3),(6,1)\\}$: $\\frac3{36}=\\frac1{12}=\\frac12\\cdot\\frac16$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Esperanza y distribución binomial",
+      "subtopic": "valor esperado",
+      "content": "En un juego se lanza un dado: si sale 6 ganas \\$5000 y si no, pierdes \\$1000. ¿Cuál es tu ganancia esperada por juego?",
+      "options": [
+        "\\$833",
+        "\\$5000",
+        "\\$0",
+        "\\$4000"
+      ],
+      "correct_option": "\\$0",
+      "difficulty": 750,
+      "demanda": "modelacion",
+      "distractores": {
+        "\\$4000": "resta la pérdida al premio sin ponderar",
+        "\\$833": "pondera solo el premio",
+        "\\$5000": "da el premio"
+      },
+      "solucion": "$E=\\frac16\\cdot5000+\\frac56\\cdot(-1000)=\\frac{5000-5000}6=0$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Esperanza y distribución binomial",
+      "subtopic": "distribución binomial",
+      "content": "Se lanza una moneda 4 veces. ¿Cuál es la probabilidad de obtener exactamente 2 caras?",
+      "options": [
+        "$\\frac12$",
+        "$\\frac1{16}$",
+        "$\\frac14$",
+        "$\\frac38$"
+      ],
+      "correct_option": "$\\frac38$",
+      "difficulty": 800,
+      "demanda": "rutina",
+      "distractores": {
+        "$\\frac12$": "supone que la mitad de caras es lo más seguro",
+        "$\\frac1{16}$": "cuenta una sola secuencia",
+        "$\\frac14$": "toma $\\left(\\frac12\\right)^2$ sin las demás"
+      },
+      "solucion": "$\\binom42\\left(\\frac12\\right)^4=\\frac6{16}=\\frac38$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Esperanza y distribución binomial",
+      "subtopic": "valor esperado",
+      "content": "Una aseguradora calcula que la ganancia esperada de cada póliza es de \\$12 000. ¿Qué significa?",
+      "options": [
+        "Que, en promedio sobre muchas pólizas, gana cerca de \\$12 000 por cada una",
+        "Que gana exactamente \\$12 000 con cada póliza",
+        "Que \\$12 000 es la ganancia más probable de una póliza",
+        "Que ninguna póliza le hace perder dinero"
+      ],
+      "correct_option": "Que, en promedio sobre muchas pólizas, gana cerca de \\$12 000 por cada una",
+      "difficulty": 950,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Que gana exactamente \\$12 000 con cada póliza": "lee la esperanza como un valor seguro",
+        "Que \\$12 000 es la ganancia más probable de una póliza": "confunde esperanza con moda",
+        "Que ninguna póliza le hace perder dinero": "cree que una esperanza positiva excluye pérdidas"
+      },
+      "solucion": "La esperanza es un promedio a la larga: con algunas pólizas pierde y con otras gana, y en promedio gana unos \\$12 000.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Esperanza y distribución binomial",
+      "subtopic": "distribución binomial",
+      "content": "Una jugadora de baloncesto encesta el 80 % de sus tiros libres, de forma independiente. Lanza 3. ¿Cuál es la probabilidad de que enceste exactamente 2?",
+      "options": [
+        "0,512",
+        "0,384",
+        "0,128",
+        "0,64"
+      ],
+      "correct_option": "0,384",
+      "difficulty": 1100,
+      "demanda": "modelacion",
+      "distractores": {
+        "0,128": "olvida las 3 posiciones del fallo",
+        "0,64": "no cuenta el fallo",
+        "0,512": "calcula encestar los 3"
+      },
+      "solucion": "$\\binom32(0{,}8)^2(0{,}2)=3\\cdot0{,}64\\cdot0{,}2=0{,}384$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Esperanza y distribución binomial",
+      "subtopic": "valor esperado",
+      "content": "Un juego cuesta \\$2000. Se lanzan dos monedas: con dos caras recibes \\$6000, con una sola cara \\$2000 y sin caras nada. ¿Es justo el juego?",
+      "options": [
+        "Sí: con una cara recuperas lo pagado",
+        "No: el jugador pierde en promedio \\$500 por juego",
+        "No: el jugador gana en promedio \\$500 por juego, así que lo favorece",
+        "No: favorece a la casa, porque la mitad de las veces solo recuperas lo pagado"
+      ],
+      "correct_option": "No: el jugador gana en promedio \\$500 por juego, así que lo favorece",
+      "difficulty": 1300,
+      "demanda": "argumentacion",
+      "distractores": {
+        "No: favorece a la casa, porque la mitad de las veces solo recuperas lo pagado": "no pondera el premio mayor",
+        "Sí: con una cara recuperas lo pagado": "mira un solo caso",
+        "No: el jugador pierde en promedio \\$500 por juego": "acierta la cantidad y no el sentido"
+      },
+      "solucion": "Recibe en promedio $\\frac14\\cdot6000+\\frac12\\cdot2000+\\frac14\\cdot0=2500$; paga 2000: ganancia esperada $+500$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Esperanza y distribución binomial",
+      "subtopic": "distribución binomial",
+      "content": "¿Cuál es el menor número de lanzamientos de un dado para que la probabilidad de obtener al menos un 6 supere $\\frac12$?",
+      "options": [
+        "3",
+        "6",
+        "12",
+        "4"
+      ],
+      "correct_option": "4",
+      "difficulty": 1400,
+      "demanda": "rutina",
+      "distractores": {
+        "3": "cree que $\\frac n6$ es la probabilidad y busca $\\frac n6\\ge\\frac12$",
+        "6": "cree que en 6 lanzamientos sale seguro un 6",
+        "12": "duplica 6"
+      },
+      "solucion": "$1-\\left(\\frac56\\right)^n>\\frac12$: $n=3$ da $0{,}42$ y $n=4$ da $0{,}52$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    }
+  ]
+}

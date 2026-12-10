@@ -1,0 +1,256 @@
+{
+  "items": [
+    {
+      "topic": "Residuos y cifras",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Cuál es el residuo de dividir 2027 entre 9?",
+      "options": [
+        "2",
+        "11",
+        "7",
+        "225"
+      ],
+      "correct_option": "2",
+      "difficulty": 700,
+      "demanda": "rutina",
+      "distractores": {
+        "11": "suma las cifras y no reduce la suma",
+        "7": "toma la última cifra",
+        "225": "da el cociente"
+      },
+      "solucion": "Un número y la suma de sus cifras dejan el mismo residuo entre 9: $2+0+2+7=11$ y $11=9+2$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Residuos y cifras",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "En un tablero de seis focos, encendido vale 1 y apagado 0, y la fila se lee como un número en base 2. Los focos muestran 1 0 0 1 0 1. ¿Qué número representan?",
+      "options": [
+        "74",
+        "37",
+        "41",
+        "3"
+      ],
+      "correct_option": "37",
+      "difficulty": 850,
+      "demanda": "interpretacion",
+      "distractores": {
+        "41": "lee la fila de derecha a izquierda",
+        "3": "cuenta los focos encendidos",
+        "74": "empieza las potencias en $2^1$"
+      },
+      "solucion": "$1\\cdot2^5+0\\cdot2^4+0\\cdot2^3+1\\cdot2^2+0\\cdot2+1=32+4+1=37$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Residuos y cifras",
+      "subtopic": "residuos y congruencias",
+      "content": "Hoy es lunes. ¿Qué día de la semana será dentro de 100 días?",
+      "options": [
+        "jueves",
+        "sábado",
+        "miércoles",
+        "martes"
+      ],
+      "correct_option": "miércoles",
+      "difficulty": 950,
+      "demanda": "interpretacion",
+      "distractores": {
+        "martes": "cuenta un día de menos",
+        "jueves": "cuenta también el día de hoy",
+        "sábado": "cuenta los dos días hacia atrás"
+      },
+      "solucion": "$100=7\\cdot14+2$: tras 14 semanas completas vuelve a ser lunes, y 2 días después es miércoles.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Residuos y cifras",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Por qué la última cifra de $7^{2027}$ es 3?",
+      "options": [
+        "Porque toda potencia impar de 7 termina en 3",
+        "Porque 2027 deja residuo 7 al dividir entre 10, igual que la base",
+        "Porque las últimas cifras se repiten cada 7 potencias, como la base",
+        "Porque las últimas cifras de $7^n$ se repiten 7, 9, 3, 1 y 2027 deja residuo 3 al dividir entre 4"
+      ],
+      "correct_option": "Porque las últimas cifras de $7^n$ se repiten 7, 9, 3, 1 y 2027 deja residuo 3 al dividir entre 4",
+      "difficulty": 1050,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Porque toda potencia impar de 7 termina en 3": "generaliza sin probar: $7^1$ termina en 7",
+        "Porque 2027 deja residuo 7 al dividir entre 10, igual que la base": "usa el módulo 10 en el exponente",
+        "Porque las últimas cifras se repiten cada 7 potencias, como la base": "confunde el periodo del ciclo con la base"
+      },
+      "solucion": "$7^1,7^2,7^3,7^4$ terminan en 7, 9, 3, 1 y el ciclo se repite cada 4. $2027=4\\cdot506+3$, así que termina como $7^3$: en 3.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Residuos y cifras",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "Un número de dos cifras es 4 veces la suma de sus cifras. Si se invierte el orden de sus cifras, el número aumenta en 27. ¿Cuál es el número?",
+      "options": [
+        "36",
+        "63",
+        "24",
+        "9"
+      ],
+      "correct_option": "36",
+      "difficulty": 1150,
+      "demanda": "modelacion",
+      "distractores": {
+        "63": "da el número con las cifras invertidas",
+        "24": "cumple solo la primera condición",
+        "9": "da la suma de las cifras"
+      },
+      "solucion": "$10a+b=4(a+b)$ da $b=2a$; $(10b+a)-(10a+b)=9(b-a)=27$ da $b-a=3$. Así $a=3$, $b=6$: 36.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Residuos y cifras",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Cuál es el residuo de dividir $2^{100}$ entre 7?",
+      "options": [
+        "0",
+        "2",
+        "1",
+        "4"
+      ],
+      "correct_option": "2",
+      "difficulty": 1300,
+      "demanda": "rutina",
+      "distractores": {
+        "1": "cree que 100 es múltiplo de 3",
+        "4": "toma el residuo de $2^2$ en lugar de $2^1$",
+        "0": "supone que una potencia grande es múltiplo de 7"
+      },
+      "solucion": "$2^3=8\\equiv1\\pmod 7$ y $100=3\\cdot33+1$: $2^{100}=(2^3)^{33}\\cdot2\\equiv2$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Potencias, raíces y números reales",
+      "subtopic": "potencias y radicales",
+      "content": "¿Cuánto es $\\sqrt{50}+\\sqrt{18}$?",
+      "options": [
+        "$15\\sqrt2$",
+        "$8\\sqrt4$",
+        "$8\\sqrt2$",
+        "$\\sqrt{68}$"
+      ],
+      "correct_option": "$8\\sqrt2$",
+      "difficulty": 650,
+      "demanda": "rutina",
+      "distractores": {
+        "$\\sqrt{68}$": "suma los radicandos",
+        "$15\\sqrt2$": "multiplica los coeficientes en lugar de sumarlos",
+        "$8\\sqrt4$": "suma también los radicales simplificados"
+      },
+      "solucion": "$\\sqrt{50}=5\\sqrt2$ y $\\sqrt{18}=3\\sqrt2$; son semejantes: $8\\sqrt2$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Potencias, raíces y números reales",
+      "subtopic": "racionales e irracionales",
+      "content": "¿Cuál de estos números es irracional?",
+      "options": [
+        "$\\sqrt2\\cdot\\sqrt8$",
+        "$0{,}\\overline{12}$",
+        "$\\frac{22}{7}$",
+        "$\\sqrt{12}$"
+      ],
+      "correct_option": "$\\sqrt{12}$",
+      "difficulty": 800,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$\\sqrt2\\cdot\\sqrt8$": "cree que el producto de dos irracionales es irracional",
+        "$0{,}\\overline{12}$": "cree que un decimal periódico infinito es irracional",
+        "$\\frac{22}{7}$": "lo confunde con $\\pi$"
+      },
+      "solucion": "$\\sqrt{12}=2\\sqrt3$, irracional. $\\sqrt2\\sqrt8=\\sqrt{16}=4$; $0{,}\\overline{12}=\\frac{12}{99}$; $\\frac{22}7$ es racional.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Potencias, raíces y números reales",
+      "subtopic": "racionales e irracionales",
+      "content": "¿Cuál afirmación es verdadera para todos los casos?",
+      "options": [
+        "La suma de un racional y un irracional es irracional",
+        "La suma de dos irracionales es irracional",
+        "El producto de dos irracionales es irracional",
+        "Todo número con infinitas cifras decimales es irracional"
+      ],
+      "correct_option": "La suma de un racional y un irracional es irracional",
+      "difficulty": 1000,
+      "demanda": "argumentacion",
+      "distractores": {
+        "La suma de dos irracionales es irracional": "no prueba con $\\sqrt2+(-\\sqrt2)=0$",
+        "El producto de dos irracionales es irracional": "no prueba con $\\sqrt2\\cdot\\sqrt2=2$",
+        "Todo número con infinitas cifras decimales es irracional": "olvida los decimales periódicos"
+      },
+      "solucion": "Si $q+x=r$ con $q,r$ racionales, entonces $x=r-q$ sería racional. Los otros tres tienen contraejemplos.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Potencias, raíces y números reales",
+      "subtopic": "potencias y radicales",
+      "content": "Al doblar una hoja rectangular por la mitad de su lado largo, cada mitad tiene la misma forma que la hoja original (la misma razón entre lado largo y lado corto). ¿Cuál es esa razón?",
+      "options": [
+        "$\\frac32$",
+        "$\\sqrt2$",
+        "$2$",
+        "$\\frac12$"
+      ],
+      "correct_option": "$\\sqrt2$",
+      "difficulty": 1100,
+      "demanda": "modelacion",
+      "distractores": {
+        "$2$": "cree que doblar a la mitad duplica la razón",
+        "$\\frac12$": "toma la razón del doblez",
+        "$\\frac32$": "redondea la medida de una hoja real a 1,5"
+      },
+      "solucion": "Con lados $x>y$: la mitad mide $y$ por $\\frac x2$, y $\\frac xy=\\frac y{x/2}$ da $x^2=2y^2$, $\\frac xy=\\sqrt2$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Potencias, raíces y números reales",
+      "subtopic": "potencias y radicales",
+      "content": "En la escala de decibeles, cada aumento de 10 dB multiplica por 10 la intensidad del sonido. ¿Cuántas veces es más intenso un sonido de 80 dB que uno de 50 dB?",
+      "options": [
+        "1,6 veces",
+        "300 veces",
+        "1000 veces",
+        "30 veces"
+      ],
+      "correct_option": "1000 veces",
+      "difficulty": 1200,
+      "demanda": "modelacion",
+      "distractores": {
+        "30 veces": "resta los decibeles",
+        "1,6 veces": "divide los decibeles",
+        "300 veces": "multiplica 10 por la diferencia de decibeles"
+      },
+      "solucion": "$80-50=30$ dB son tres aumentos de 10 dB: $10\\cdot10\\cdot10=1000$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Potencias, raíces y números reales",
+      "subtopic": "racionales e irracionales",
+      "content": "Para probar que $\\sqrt2$ es irracional se supone $\\sqrt2=\\frac pq$, fracción irreducible. ¿Cuál paso lleva a la contradicción?",
+      "options": [
+        "De $p^2=2q^2$ sale $p=2q$, así que $\\sqrt2=2$",
+        "Como $\\frac pq$ es irreducible, $p$ y $q$ son primos",
+        "Como 2 es primo, la fracción $\\frac pq$ no puede existir",
+        "De $p^2=2q^2$, $p$ es par; con $p=2k$ queda $q^2=2k^2$ y $q$ también es par, pero la fracción era irreducible"
+      ],
+      "correct_option": "De $p^2=2q^2$, $p$ es par; con $p=2k$ queda $q^2=2k^2$ y $q$ también es par, pero la fracción era irreducible",
+      "difficulty": 1450,
+      "demanda": "argumentacion",
+      "distractores": {
+        "De $p^2=2q^2$ sale $p=2q$, así que $\\sqrt2=2$": "saca la raíz solo a un lado",
+        "Como $\\frac pq$ es irreducible, $p$ y $q$ son primos": "confunde «primos entre sí» con «primos»",
+        "Como 2 es primo, la fracción $\\frac pq$ no puede existir": "da la conclusión sin pasos"
+      },
+      "solucion": "$2q^2=p^2$ hace par a $p^2$, luego a $p$; escribiendo $p=2k$: $q^2=2k^2$, y $q$ es par. Ambos pares contradice que la fracción sea irreducible.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    }
+  ]
+}

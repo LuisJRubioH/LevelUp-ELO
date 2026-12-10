@@ -74,5 +74,209 @@
             "[Específica: Semejanza y Congruencia]"
         ],
         "image_url": "items/images/decimo_q20_paralelogramo_ADEF.png"
+    },
+    {
+        "id": "SEM10-7e5979645e",
+        "content": "Los catetos de un triángulo rectángulo miden 9 cm y 12 cm. ¿Cuánto mide la hipotenusa?",
+        "difficulty": 650,
+        "topic": "Triángulos y semejanza",
+        "subtopic": "teorema de Pitágoras",
+        "options": [
+            "15 cm",
+            "21 cm",
+            "225 cm",
+            "$\\sqrt{63}$ cm"
+        ],
+        "correct_option": "15 cm",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "SEM10-e1d23aadc0",
+        "content": "En un triángulo, un ángulo mide el doble de otro y el tercero mide 60°. ¿Cuánto mide el ángulo mayor?",
+        "difficulty": 800,
+        "topic": "Triángulos y semejanza",
+        "subtopic": "ángulos",
+        "options": [
+            "120°",
+            "80°",
+            "40°",
+            "60°"
+        ],
+        "correct_option": "80°",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "SEM10-0e19dd86ab",
+        "content": "Un poste de 4 m proyecta una sombra de 3 m. A la misma hora, un edificio proyecta una sombra de 18 m. ¿Cuánto mide el edificio?",
+        "difficulty": 900,
+        "topic": "Triángulos y semejanza",
+        "subtopic": "semejanza y Tales",
+        "options": [
+            "19 m",
+            "72 m",
+            "24 m",
+            "13,5 m"
+        ],
+        "correct_option": "24 m",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "SEM10-17f2cfb55f",
+        "content": "Un triángulo tiene lados de 7, 8 y 12. ¿Qué tipo de triángulo es y por qué?",
+        "difficulty": 1000,
+        "topic": "Triángulos y semejanza",
+        "subtopic": "teorema de Pitágoras",
+        "options": [
+            "Rectángulo, porque $7+8>12$",
+            "Acutángulo, porque $7^2+8^2>12$",
+            "No existe, porque $7+8<12$",
+            "Obtusángulo, porque $7^2+8^2<12^2$"
+        ],
+        "correct_option": "Obtusángulo, porque $7^2+8^2<12^2$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "SEM10-aa71f7be6d",
+        "content": "En el triángulo $ABC$, el segmento $DE$ es paralelo a $BC$, con $D$ en $AB$ y $E$ en $AC$. Si $AD=4$, $DB=6$ y $DE=6$, ¿cuánto mide $BC$?",
+        "difficulty": 1100,
+        "topic": "Triángulos y semejanza",
+        "subtopic": "semejanza y Tales",
+        "options": [
+            "15",
+            "9",
+            "10",
+            "12"
+        ],
+        "correct_option": "15",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "SEM10-b7ba89ba84",
+        "content": "En un triángulo rectángulo, la altura trazada sobre la hipotenusa la divide en dos segmentos de 4 cm y 9 cm. ¿Cuánto mide esa altura?",
+        "difficulty": 1250,
+        "topic": "Triángulos y semejanza",
+        "subtopic": "teorema de Pitágoras",
+        "options": [
+            "36 cm",
+            "6 cm",
+            "6,5 cm",
+            "13 cm"
+        ],
+        "correct_option": "6 cm",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "SEM10-31defa99c4",
+        "content": "¿Cuál es el área de un círculo de 10 cm de diámetro?",
+        "difficulty": 700,
+        "topic": "Áreas y circunferencia",
+        "subtopic": "circunferencia y círculo",
+        "options": [
+            "$10\\pi\\text{ cm}^2$",
+            "$5\\pi\\text{ cm}^2$",
+            "$25\\pi\\text{ cm}^2$",
+            "$100\\pi\\text{ cm}^2$"
+        ],
+        "correct_option": "$25\\pi\\text{ cm}^2$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "SEM10-5578b2b16b",
+        "content": "Si se duplica la medida del lado de un cuadrado, ¿qué le pasa a su área?",
+        "difficulty": 850,
+        "topic": "Áreas y circunferencia",
+        "subtopic": "áreas de polígonos",
+        "options": [
+            "Se duplica",
+            "Se multiplica por 8",
+            "Aumenta en 4 unidades cuadradas",
+            "Se multiplica por 4"
+        ],
+        "correct_option": "Se multiplica por 4",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "SEM10-e1cd8032a9",
+        "content": "Un piso rectangular de 6 m por 4 m se cubre con baldosas cuadradas de 40 cm de lado. ¿Cuántas baldosas se necesitan, sin desperdicio?",
+        "difficulty": 1000,
+        "topic": "Áreas y circunferencia",
+        "subtopic": "áreas de polígonos",
+        "options": [
+            "150",
+            "60",
+            "50",
+            "1,5"
+        ],
+        "correct_option": "150",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "SEM10-7b60fd9f80",
+        "content": "¿Por qué todo ángulo inscrito en una semicircunferencia (con los extremos del diámetro) es recto?",
+        "difficulty": 1150,
+        "topic": "Áreas y circunferencia",
+        "subtopic": "circunferencia y círculo",
+        "options": [
+            "Porque el triángulo que se forma es isósceles",
+            "Porque un ángulo inscrito mide la mitad del arco que abarca, y ese arco mide 180°",
+            "Porque todos los ángulos inscritos miden 90°",
+            "Porque el diámetro mide el doble del radio"
+        ],
+        "correct_option": "Porque un ángulo inscrito mide la mitad del arco que abarca, y ese arco mide 180°",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "SEM10-702065e398",
+        "content": "Una rueda de bicicleta mide 70 cm de diámetro. ¿Cuántas vueltas da, aproximadamente, para recorrer 1 km?",
+        "difficulty": 1250,
+        "topic": "Áreas y circunferencia",
+        "subtopic": "circunferencia y círculo",
+        "options": [
+            "1429",
+            "4,5",
+            "455",
+            "909"
+        ],
+        "correct_option": "455",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "SEM10-438bf0fbee",
+        "content": "Desde un punto $P$ interior a un cuadrado $ABCD$ de lado 10 se forman los triángulos $PAB$ y $PCD$. ¿Cuánto suman sus áreas?",
+        "difficulty": 1400,
+        "topic": "Áreas y circunferencia",
+        "subtopic": "áreas de polígonos",
+        "options": [
+            "Depende de $P$: si se acerca a $AB$, la suma cambia",
+            "100, porque los dos triángulos cubren el cuadrado",
+            "25, porque cada triángulo es un cuarto del cuadrado",
+            "50, esté donde esté $P$: sus alturas sobre $AB$ y $CD$ suman 10"
+        ],
+        "correct_option": "50, esté donde esté $P$: sus alturas sobre $AB$ y $CD$ suman 10",
+        "tags": [
+            "Argumentación"
+        ]
     }
 ]

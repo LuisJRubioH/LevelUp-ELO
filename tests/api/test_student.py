@@ -1126,9 +1126,9 @@ def test_algebra_nodes_appear_in_the_map_blocked_until_prealgebra_is_done(
 
 
 def test_diagnostic_questions_carry_their_figure(api_client, student_headers):
-    """A diagnostic question shows the item's figure: every item of this course has one, and its
-    statement refers to it («la región sombreada»), so without it the question cannot be answered.
-    """
+    """A diagnostic question shows the item's figure: the course's older items each have one, and
+    their statements refer to it («la región sombreada»), so without it the question cannot be
+    answered. The new questions of spec 008 SM have none, and none is invented for them."""
     from api.dependencies import get_repository
 
     course_id = "geometria_semillero_11"
@@ -1141,6 +1141,9 @@ def test_diagnostic_questions_carry_their_figure(api_client, student_headers):
     assert response.status_code == 200
     questions = response.json()["questions"]
     assert questions
+    assert sum(1 for f in figures.values() if f) == 4  # gs_11_01 … gs_11_04
     for q in questions:
-        assert figures[q["id"]]
-        assert q["image_url"] == figures[q["id"]]
+        if figures[q["id"]]:
+            assert q["image_url"] == figures[q["id"]]
+        else:
+            assert not q.get("image_url")

@@ -55,6 +55,11 @@ jobs:
       - name: Banco de Trigonometría y Geometría Analítica igual a su generador
         run: python scripts/build_trigonometria_bank.py --check
 
+      # Spec 008 FR-094 (delivery SM): the new questions of Semillero 10.° and 11.° are their
+      # generator's output.
+      - name: Bancos Semillero 10.° y 11.° iguales a su generador
+        run: python scripts/build_semillero_bank.py --check
+
       # Spec 008 FR-011 (D4, O-V5): the id manifest only grows. Skipped when the base has no
       # manifest (the pull request that introduces it).
       - name: Manifiesto de ids solo crece
@@ -73,7 +78,7 @@ jobs:
         run: pip install "pytest>=9.0,<10.0"
 
       - name: Pruebas de contenido del banco
-        run: python -m pytest tests/unit/infrastructure/test_bank_content.py tests/unit/domain/test_spec008_rg_regroup.py tests/unit/scripts/test_spec008_pc_bank.py tests/unit/scripts/test_spec008_tg_bank.py tests/unit/scripts/test_spec008_op_bank.py tests/unit/scripts/test_validate_bank.py tests/unit/scripts/test_build_epa8_bank.py tests/unit/scripts/test_build_olympiad_bank.py tests/unit/scripts/test_id_manifest.py tests/unit/domain/test_spec008_v_bank_rules.py tests/unit/domain/test_spec008_c_catalogue.py tests/unit/domain/test_spec008_o_olympiad.py -q
+        run: python -m pytest tests/unit/infrastructure/test_bank_content.py tests/unit/domain/test_spec008_rg_regroup.py tests/unit/scripts/test_spec008_pc_bank.py tests/unit/scripts/test_spec008_tg_bank.py tests/unit/scripts/test_spec008_op_bank.py tests/unit/scripts/test_spec008_sm_bank.py tests/unit/scripts/test_validate_bank.py tests/unit/scripts/test_build_epa8_bank.py tests/unit/scripts/test_build_olympiad_bank.py tests/unit/scripts/test_id_manifest.py tests/unit/domain/test_spec008_v_bank_rules.py tests/unit/domain/test_spec008_c_catalogue.py tests/unit/domain/test_spec008_o_olympiad.py -q
 
   # ── Job 2: Linting y formateo ─────────────────────────────────────────
   lint:

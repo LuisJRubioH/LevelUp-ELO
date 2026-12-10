@@ -55,5 +55,209 @@
             "[Específica: Conteo y Combinatoria]"
         ],
         "image_url": ""
+    },
+    {
+        "id": "SEM10-a6706b86d5",
+        "content": "Un menú tiene 3 entradas, 4 platos fuertes y 2 postres. Un almuerzo lleva uno de cada clase. ¿Cuántos almuerzos distintos hay?",
+        "difficulty": 650,
+        "topic": "Principios de conteo",
+        "subtopic": "principio de multiplicación",
+        "options": [
+            "24",
+            "9",
+            "12",
+            "64"
+        ],
+        "correct_option": "24",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "SEM10-faa04a71f8",
+        "content": "Un candado tiene 3 ruedas con los dígitos del 0 al 9. Alguien que olvidó la clave prueba una combinación por segundo. En el peor caso, ¿cuánto tarda en abrirlo?",
+        "difficulty": 800,
+        "topic": "Principios de conteo",
+        "subtopic": "principio de multiplicación",
+        "options": [
+            "27 segundos",
+            "1000 segundos (casi 17 minutos)",
+            "720 segundos",
+            "30 segundos"
+        ],
+        "correct_option": "1000 segundos (casi 17 minutos)",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "SEM10-9ab905a157",
+        "content": "Las placas de taxi de una ciudad tienen 3 letras (de 26) seguidas de 3 dígitos, y se pueden repetir. ¿Cuántas placas distintas hay?",
+        "difficulty": 950,
+        "topic": "Principios de conteo",
+        "subtopic": "principio de multiplicación",
+        "options": [
+            "$11\\,232\\,000$",
+            "$2\\,176\\,782\\,336$",
+            "$17\\,576\\,000$",
+            "$18\\,576$"
+        ],
+        "correct_option": "$17\\,576\\,000$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "SEM10-869063fb57",
+        "content": "¿Cuántos números de tres cifras tienen sus tres cifras distintas?",
+        "difficulty": 1000,
+        "topic": "Principios de conteo",
+        "subtopic": "principio de multiplicación",
+        "options": [
+            "720",
+            "504",
+            "900",
+            "648"
+        ],
+        "correct_option": "648",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "SEM10-e498f73aed",
+        "content": "Para contar los números del 1 al 100 que son múltiplos de 2 o de 5, Pedro suma $50+20=70$. ¿Qué corrige su conteo?",
+        "difficulty": 1150,
+        "topic": "Principios de conteo",
+        "subtopic": "principio de suma y casos",
+        "options": [
+            "Restar los 10 múltiplos de 10, que contó dos veces: son 60",
+            "Sumar los 10 múltiplos de 10, que faltaban: son 80",
+            "Nada: 70 es correcto, porque son dos listas distintas",
+            "Restar dos veces los múltiplos de 10: son 50"
+        ],
+        "correct_option": "Restar los 10 múltiplos de 10, que contó dos veces: son 60",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "SEM10-58f52bd070",
+        "content": "¿Cuántos divisores positivos de $2^4\\cdot3^3$ son múltiplos de 6?",
+        "difficulty": 1300,
+        "topic": "Principios de conteo",
+        "subtopic": "principio de multiplicación",
+        "options": [
+            "7",
+            "12",
+            "20",
+            "6"
+        ],
+        "correct_option": "12",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "SEM10-657788a6a1",
+        "content": "¿De cuántas maneras se pueden ordenar 5 libros distintos en un estante?",
+        "difficulty": 700,
+        "topic": "Permutaciones y combinaciones",
+        "subtopic": "permutaciones",
+        "options": [
+            "5",
+            "15",
+            "120",
+            "25"
+        ],
+        "correct_option": "120",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "SEM10-e6f9afbfbb",
+        "content": "En una reunión de 8 personas, cada una saluda de mano a cada una de las demás una sola vez. ¿Cuántos saludos hay?",
+        "difficulty": 850,
+        "topic": "Permutaciones y combinaciones",
+        "subtopic": "combinaciones",
+        "options": [
+            "56",
+            "64",
+            "7",
+            "28"
+        ],
+        "correct_option": "28",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "SEM10-d3a46e9b73",
+        "content": "¿Por qué $\\binom{10}{3}=\\binom{10}{7}$?",
+        "difficulty": 1000,
+        "topic": "Permutaciones y combinaciones",
+        "subtopic": "combinaciones",
+        "options": [
+            "Escoger los 3 que entran a un grupo es lo mismo que escoger los 7 que se quedan por fuera",
+            "Porque $3!=7!$",
+            "Porque en las combinaciones el orden no importa",
+            "Porque $\\binom{n}{k}$ vale lo mismo para cualquier $k$"
+        ],
+        "correct_option": "Escoger los 3 que entran a un grupo es lo mismo que escoger los 7 que se quedan por fuera",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "SEM10-f7a931e455",
+        "content": "Para un comité de 4 personas hay 6 hombres y 5 mujeres disponibles. El comité debe tener exactamente 2 mujeres. ¿Cuántos comités se pueden formar?",
+        "difficulty": 1150,
+        "topic": "Permutaciones y combinaciones",
+        "subtopic": "combinaciones",
+        "options": [
+            "600",
+            "150",
+            "330",
+            "25"
+        ],
+        "correct_option": "150",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "SEM10-2af8ac9c73",
+        "content": "Para contar las ordenaciones de las letras de CASAS, Sofía calcula $5!=120$. ¿Qué le falta?",
+        "difficulty": 1250,
+        "topic": "Permutaciones y combinaciones",
+        "subtopic": "permutaciones",
+        "options": [
+            "Nada: cada letra queda en una posición distinta",
+            "Dividir solo entre $2!$: 60",
+            "Dividir entre $2!\\cdot2!$, porque cambiar entre sí las dos A o las dos S da la misma palabra: 30",
+            "Dividir entre 5, porque hay 5 letras: 24"
+        ],
+        "correct_option": "Dividir entre $2!\\cdot2!$, porque cambiar entre sí las dos A o las dos S da la misma palabra: 30",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "SEM10-b453220a90",
+        "content": "Seis amigos se sientan en una fila de 6 sillas. Ana y Beto quieren estar juntos. ¿De cuántas maneras pueden sentarse?",
+        "difficulty": 1400,
+        "topic": "Permutaciones y combinaciones",
+        "subtopic": "permutaciones",
+        "options": [
+            "120",
+            "720",
+            "480",
+            "240"
+        ],
+        "correct_option": "240",
+        "tags": [
+            "Modelación"
+        ]
     }
 ]

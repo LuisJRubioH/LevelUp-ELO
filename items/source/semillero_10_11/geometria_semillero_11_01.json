@@ -1,0 +1,256 @@
+{
+  "items": [
+    {
+      "topic": "Trigonometría en figuras",
+      "subtopic": "razones trigonométricas",
+      "content": "En un triángulo rectángulo, el cateto opuesto al ángulo $\\theta$ mide 5 y la hipotenusa 13. ¿Cuánto vale $\\cos\\theta$?",
+      "options": [
+        "$\\frac{12}{13}$",
+        "$\\frac5{13}$",
+        "$\\frac5{12}$",
+        "$\\frac{13}{12}$"
+      ],
+      "correct_option": "$\\frac{12}{13}$",
+      "difficulty": 700,
+      "demanda": "rutina",
+      "distractores": {
+        "$\\frac5{13}$": "calcula el seno",
+        "$\\frac5{12}$": "calcula la tangente",
+        "$\\frac{13}{12}$": "invierte la razón"
+      },
+      "solucion": "El cateto adyacente mide $\\sqrt{169-25}=12$; $\\cos\\theta=\\frac{12}{13}$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Trigonometría en figuras",
+      "subtopic": "razones trigonométricas",
+      "content": "En la circunferencia unitaria, el punto que corresponde al ángulo $\\theta$ es $(-0{,}6;\\ 0{,}8)$. ¿Cuánto vale $\\tan\\theta$?",
+      "options": [
+        "$0{,}8$",
+        "$-\\frac43$",
+        "$-\\frac34$",
+        "$\\frac43$"
+      ],
+      "correct_option": "$-\\frac43$",
+      "difficulty": 850,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$-\\frac34$": "divide $x$ entre $y$",
+        "$\\frac43$": "olvida el signo de la abscisa",
+        "$0{,}8$": "da el seno"
+      },
+      "solucion": "$\\cos\\theta=-0{,}6$, $\\sin\\theta=0{,}8$: $\\tan\\theta=\\frac{0{,}8}{-0{,}6}=-\\frac43$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Trigonometría en figuras",
+      "subtopic": "razones trigonométricas",
+      "content": "Una rampa debe subir 1,2 m con una inclinación de 10° respecto al piso ($\\sin10^\\circ\\approx0{,}174$, $\\cos10^\\circ\\approx0{,}985$). ¿Cuánto mide, aproximadamente, la rampa?",
+      "options": [
+        "1,22 m",
+        "12 m",
+        "6,9 m",
+        "0,21 m"
+      ],
+      "correct_option": "6,9 m",
+      "difficulty": 1000,
+      "demanda": "modelacion",
+      "distractores": {
+        "0,21 m": "multiplica la altura por el seno",
+        "1,22 m": "divide entre el coseno",
+        "12 m": "toma 10° como 0,1"
+      },
+      "solucion": "La altura es el cateto opuesto y la rampa la hipotenusa: $L=\\frac{1{,}2}{\\sin10^\\circ}\\approx\\frac{1{,}2}{0{,}174}\\approx6{,}9$ m.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Trigonometría en figuras",
+      "subtopic": "ley del seno y del coseno",
+      "content": "En un triángulo, $a=7$, $b=8$ y el ángulo entre ellos es $C=60^\\circ$. ¿Qué ley conviene usar para hallar $c$ y cuánto vale?",
+      "options": [
+        "La del coseno: $c=\\sqrt{169}=13$",
+        "Pitágoras: $c=\\sqrt{113}$",
+        "La del coseno: $c=\\sqrt{113-112}=1$",
+        "La del coseno: $c=\\sqrt{57}$"
+      ],
+      "correct_option": "La del coseno: $c=\\sqrt{57}$",
+      "difficulty": 1100,
+      "demanda": "argumentacion",
+      "distractores": {
+        "La del coseno: $c=\\sqrt{169}=13$": "suma el término $2ab\\cos C$ en lugar de restarlo",
+        "Pitágoras: $c=\\sqrt{113}$": "aplica Pitágoras sin ángulo recto",
+        "La del coseno: $c=\\sqrt{113-112}=1$": "olvida el factor $\\cos60^\\circ$"
+      },
+      "solucion": "Se conocen dos lados y el ángulo entre ellos: $c^2=49+64-2\\cdot7\\cdot8\\cdot\\frac12=57$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Trigonometría en figuras",
+      "subtopic": "ley del seno y del coseno",
+      "content": "Un terreno triangular tiene dos lados de 6 m y 10 m que forman un ángulo de 30°. ¿Cuál es su área?",
+      "options": [
+        "$15\\text{ m}^2$",
+        "$30\\text{ m}^2$",
+        "$60\\text{ m}^2$",
+        "$15\\sqrt3\\text{ m}^2$"
+      ],
+      "correct_option": "$15\\text{ m}^2$",
+      "difficulty": 1150,
+      "demanda": "modelacion",
+      "distractores": {
+        "$30\\text{ m}^2$": "olvida el $\\frac12$ de la fórmula",
+        "$60\\text{ m}^2$": "multiplica los lados como en un rectángulo",
+        "$15\\sqrt3\\text{ m}^2$": "usa el coseno en lugar del seno"
+      },
+      "solucion": "$A=\\frac12ab\\sin C=\\frac12\\cdot6\\cdot10\\cdot\\frac12=15$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Trigonometría en figuras",
+      "subtopic": "ley del seno y del coseno",
+      "content": "En un triángulo $ABC$ se sabe que $a=6$, $b=8$ y $A=30^\\circ$. ¿Cuántos triángulos distintos cumplen estos datos?",
+      "options": [
+        "Uno, porque el ángulo opuesto al lado mayor debe ser agudo",
+        "Dos, porque $\\sin B=\\frac23$ da un $B$ agudo y uno obtuso, y los dos caben con $A=30^\\circ$",
+        "Uno, porque la ley del seno da un solo valor de $B$",
+        "Ninguno, porque $a<b$"
+      ],
+      "correct_option": "Dos, porque $\\sin B=\\frac23$ da un $B$ agudo y uno obtuso, y los dos caben con $A=30^\\circ$",
+      "difficulty": 1350,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Uno, porque la ley del seno da un solo valor de $B$": "olvida el ángulo suplementario",
+        "Ninguno, porque $a<b$": "cree que el lado dado debe ser el mayor",
+        "Uno, porque el ángulo opuesto al lado mayor debe ser agudo": "descarta el obtuso sin comprobar"
+      },
+      "solucion": "$\\sin B=\\frac{8\\sin30^\\circ}6=\\frac23$: $B\\approx41{,}8^\\circ$ o $B\\approx138{,}2^\\circ$; en ambos $A+B<180^\\circ$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Geometría analítica",
+      "subtopic": "circunferencia y distancias",
+      "content": "¿Cuál es la distancia entre los puntos $(1,2)$ y $(4,6)$?",
+      "options": [
+        "$25$",
+        "$\\sqrt{89}$",
+        "$5$",
+        "$7$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 650,
+      "demanda": "rutina",
+      "distractores": {
+        "$7$": "suma las diferencias sin Pitágoras",
+        "$25$": "olvida sacar la raíz",
+        "$\\sqrt{89}$": "suma las coordenadas en lugar de restarlas"
+      },
+      "solucion": "$\\sqrt{(4-1)^2+(6-2)^2}=\\sqrt{9+16}=5$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Geometría analítica",
+      "subtopic": "rectas",
+      "content": "¿Cuál afirmación describe correctamente la recta $y=-2x+5$?",
+      "options": [
+        "Corta el eje $x$ en 5",
+        "Sube 2 unidades por cada unidad que avanza a la derecha",
+        "Corta el eje $y$ en $-2$",
+        "Corta el eje $y$ en 5 y baja 2 unidades por cada unidad que avanza a la derecha"
+      ],
+      "correct_option": "Corta el eje $y$ en 5 y baja 2 unidades por cada unidad que avanza a la derecha",
+      "difficulty": 800,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Corta el eje $x$ en 5": "confunde los cortes con los ejes",
+        "Sube 2 unidades por cada unidad que avanza a la derecha": "ignora el signo de la pendiente",
+        "Corta el eje $y$ en $-2$": "toma la pendiente como corte"
+      },
+      "solucion": "En $y=mx+b$, $b=5$ es el corte con el eje $y$ y $m=-2$ dice que baja 2 por cada unidad.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Geometría analítica",
+      "subtopic": "rectas",
+      "content": "Un plan de celular cobra \\$20 000 fijos más \\$500 por minuto; otro cobra \\$800 por minuto sin cargo fijo. ¿Desde cuántos minutos (enteros) es más barato el primer plan?",
+      "options": [
+        "67",
+        "40",
+        "25",
+        "66"
+      ],
+      "correct_option": "67",
+      "difficulty": 950,
+      "demanda": "modelacion",
+      "distractores": {
+        "40": "divide el cargo fijo entre la tarifa del primer plan",
+        "25": "divide el cargo fijo entre la tarifa del segundo plan",
+        "66": "redondea hacia abajo"
+      },
+      "solucion": "$20000+500m<800m$ si $300m>20000$, $m>66{,}7$: desde 67 minutos.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Geometría analítica",
+      "subtopic": "rectas",
+      "content": "¿Son perpendiculares las rectas $2x+3y=6$ y $3x-2y=1$?",
+      "options": [
+        "No, porque $2\\cdot3+3\\cdot(-2)\\neq-1$",
+        "Sí, porque sus pendientes $-\\frac23$ y $\\frac32$ multiplicadas dan $-1$",
+        "No, porque sus pendientes no son iguales",
+        "Sí, porque los coeficientes 2 y 3 aparecen intercambiados"
+      ],
+      "correct_option": "Sí, porque sus pendientes $-\\frac23$ y $\\frac32$ multiplicadas dan $-1$",
+      "difficulty": 1100,
+      "demanda": "argumentacion",
+      "distractores": {
+        "No, porque sus pendientes no son iguales": "confunde perpendicular con paralela",
+        "Sí, porque los coeficientes 2 y 3 aparecen intercambiados": "usa una señal que no basta sin el signo",
+        "No, porque $2\\cdot3+3\\cdot(-2)\\neq-1$": "aplica la condición $-1$ a los coeficientes"
+      },
+      "solucion": "$y=-\\frac23x+2$ y $y=\\frac32x-\\frac12$: $-\\frac23\\cdot\\frac32=-1$. (Con $3x+2y=1$ los coeficientes también se intercambian y no lo son.)",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Geometría analítica",
+      "subtopic": "circunferencia y distancias",
+      "content": "¿Cuáles son el centro y el radio de la circunferencia $x^2+y^2-6x+4y-12=0$?",
+      "options": [
+        "Centro $(3,-2)$ y radio 25",
+        "Centro $(3,-2)$ y radio $\\sqrt{12}$",
+        "Centro $(3,-2)$ y radio 5",
+        "Centro $(-3,2)$ y radio 5"
+      ],
+      "correct_option": "Centro $(3,-2)$ y radio 5",
+      "difficulty": 1250,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Centro $(-3,2)$ y radio 5": "toma los coeficientes sin cambiar el signo",
+        "Centro $(3,-2)$ y radio 25": "olvida sacar la raíz",
+        "Centro $(3,-2)$ y radio $\\sqrt{12}$": "no suma los cuadrados completados"
+      },
+      "solucion": "Completando cuadrados: $(x-3)^2+(y+2)^2=12+9+4=25$; centro $(3,-2)$, radio 5.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Geometría analítica",
+      "subtopic": "circunferencia y distancias",
+      "content": "¿Cuánto mide el segmento tangente trazado desde el punto $(8,1)$ a la circunferencia $(x-2)^2+(y-1)^2=9$?",
+      "options": [
+        "$6$",
+        "$3$",
+        "$\\sqrt{45}$",
+        "$3\\sqrt3$"
+      ],
+      "correct_option": "$3\\sqrt3$",
+      "difficulty": 1400,
+      "demanda": "rutina",
+      "distractores": {
+        "$6$": "da la distancia al centro",
+        "$3$": "resta el radio a la distancia",
+        "$\\sqrt{45}$": "suma los cuadrados en lugar de restarlos"
+      },
+      "solucion": "El radio es perpendicular a la tangente: $t^2=d^2-r^2=36-9=27$, $t=3\\sqrt3$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    }
+  ]
+}

@@ -81,6 +81,10 @@ wrong item can be taken out of circulation without losing anyone's history.
   closed lists, checks, ids and images (delivery OP)
 - `scripts/build_trigonometria_bank.py` — the 10.° course's generator and its `--check` (delivery
   TG)
+- `src/domain/bank/semillero_10_11.py` — the Semillero courses of 10.° and 11.°: their closed topic
+  lists, the new questions' checks, ids and goals, and how a bank is composed (delivery SM)
+- `scripts/build_semillero_bank.py` — the Semillero 10.° and 11.° generator and its `--check`
+  (delivery SM)
 - `items/source/mapa_10_11/trigonometria_base.json` — the 10.° course's items from before TG, where
   a correction to one of them is made (delivery TG)
 - `items/topic_regroups.json` — the recorded regroups, the one exception to FR-011 (delivery RG)
@@ -115,6 +119,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **PE** | The content map's third cycle: 11.°'s last empty subtopics of priority 1, «coordenadas polares» (C11.F6) and «error y precisión» (C11.L2) — new questions reaching each map goal with at least three items of difficulty ≥ 1100 and at most half routine — and one new item of difficulty ≥ 1100 in each inherited subtopic of «Funciones» and «Límites y continuidad» that had none; written by the planner, every key checked by computation; no change to a generator (Olimpiada 11.° copies the «Funciones» ones, O11) | closed |
 | **FC** | The content cards of the 10.° and 11.° map (`Implementacion/fichas_10_11/`: short explanation, worked example, typical error of one subtopic) reach the student: the course map lists each topic's cards, a card opens in a screen of its own, and a practice item answered wrong offers its subtopic's card; read from the files, checked against the map's closed lists, never storing anything | closed |
 | **LE** | The map's two entry lessons without a rating (C11.R0, repaso de expresiones algebraicas; C11.L0, exploración de lo infinitesimal; map assumption [S6]) reach the student through FC's path: written in the cards' folder with «Va en» in place of «Para practicar», listed first among their topic's cards on the course map and opened in a screen of their own; no rating, no practice notice, no new subtopic | closed |
+| **SM** | The twelve Semillero courses of 10.° and 11.° (one per subject, 1–4 items each) filled: at least 12 new questions per course written by the planner on closed topic lists of two coarse topics per course, in the map's template (demand, named errors, solution), every key checked by computation; the hand-written items kept first and as written, the new ones a generator's output with id `SEM<g>-<hash>` that CI checks byte for byte; Olimpiada 10.° and 11.° copy them; nothing of the olympiad's own practice (OP) | closed |
 | **IM** | The olympiad's unseen questions imported by the admin from the committee's JSON file and images, without a change to the repository: each in the olympiad course of its grade, reserved; reviewed before anything is stored; stored in one transaction, the same file twice storing nothing; additive `items.imported_at`, `items.imported_by` and `imported_item_images` (both engines, `SCHEMA_VERSION` 18) | closed |
 
 ## Clarifications
@@ -354,6 +359,27 @@ request that completes a delivery marks it closed and fills all its rows.
   C11.L3–L5, with a demand tag; the inherited items keep theirs untouched.
 - Same path as EL: new files `funciones_02` and `limites_02`; the error catalogue gains the nine
   subtopics' errors and the checker their quotas; FR-077 and FR-072 unchanged.
+
+### Session 2026-12-10 (delivery SM)
+
+- What is Semillero here? → the block of the semillero matemático (spec 001 FR-028k): one course
+  per subject of `SEMILLERO_SUBJECTS` and grade, for a semillero student of that grade only. In 10.°
+  and 11.° the twelve courses held 1–4 items each (MALLAS § 4), so no topic could hold a rating. The
+  owner approved filling them (2026-12-10).
+- What goes in, and what not? → enrichment problems of each subject at the grade's level (DBA and
+  standards of 10.°–11.°), from accessible to demanding, in school contexts. Not the olympiad's own
+  practice of encargo 04 (decision of delivery OP: it goes to the olympiad course, which already
+  copies these banks), and not the 10.° trigonometry of encargo 06 (PR #234). No statement may
+  repeat one already written anywhere in the bank or its sources.
+- How many? → assumption of the planner, for the owner to review: 12 new questions per course
+  (144), two coarse topics per course of 6 each, so each new topic reaches the five items a rating
+  needs (FR-043), with check_encargo_03 --final's shares: each difficulty band (< 900, 900–1199,
+  ≥ 1200) at least a fifth, interpretation and argumentation at least 20 % each, modelling at least
+  10 %, at most half routine.
+- The old items? → they keep their ids and fine topics (FR-011): no regroup. They stay in the bank,
+  first and as written, and are corrected there; only the `SEM<g>-` items are the generator's.
+- Named errors without a catalogue: `catalogo_errores_10_11.json` covers the Colegio map, not these
+  subjects, so each wrong option names its error in free text (three different per question).
 
 ### Session 2026-12-10 (delivery FC)
 
@@ -749,6 +775,24 @@ lesson.
    its sections in order without any catalogue tag; a student not enrolled gets 403, and a lesson
    whose topic the course has no live item of, 404.
 
+### User Story 21 - Semillero 10.° and 11.° with enough to practise (Priority: P1) — SM
+
+**Why this priority**: a semillero student of 10.° or 11.° opened a subject and found one to four
+questions, each its own topic; no rating could settle and the olympiad course of the grade copied
+almost nothing of its own.
+
+**Independent Test**: run the generator on the committed sources and banks and count, per course,
+the new questions, their topics, difficulty bands and demands; check the olympiads' copies.
+
+**Acceptance Scenarios**:
+
+1. **US21-AS1** — **Given** the sources of `items/source/semillero_10_11/`, **When** the generator
+   runs, **Then** each of the twelve Semillero banks of 10.° and 11.° holds its hand-written items
+   first, as written, then at least 12 new questions `SEM<g>-…` on its closed topics, each new
+   topic with at least five live items, and the goals of FR-095 met.
+2. **US21-AS2** — **Given** the new banks, **When** the olympiad generator runs, **Then**
+   Olimpiada 10.° and 11.° hold a copy of each new question of their grade.
+
 ### Edge Cases
 
 - **An exam already started with an item retired since**: the item is graded as it was served;
@@ -1082,6 +1126,30 @@ lesson.
   nor a map id cited in the text. A card's or lesson's Markdown table shall reach the screen as a
   table block (header and rows).
 
+**The Semillero courses of 10.° and 11.° (SM)**
+
+- **FR-093** [CHANGE]: Each file `items/source/semillero_10_11/<subject>_semillero_<g>_<nn>.json`
+  (g = 10, 11) shall hold new questions of the course its name gives, each with a topic and subtopic
+  on that course's closed lists (`src/domain/bank/semillero_10_11.py`), a statement, four distinct
+  options, a key among them, an integer difficulty (FR-010), a demand (rutina, interpretacion,
+  modelacion, argumentacion), the three wrong options as keys of `distractores` each naming a
+  different error, a solution of at least 30 characters and a source; a question breaking any of
+  these stops the generator, naming it by file and position, and one carrying `duda` waits outside
+  the bank.
+- **FR-094** [CHANGE]: Each Semillero bank of 10.° and 11.° shall be `scripts/build_semillero_bank.py`'s
+  output: its items whose id is not `SEM<g>-` first, as written; then each new question of its
+  sources, in file-name order, with id `SEM<g>-<hash of topic, statement and options>`, its topic,
+  subtopic and demand as a readable tag, and without its solution, named errors or source; then
+  each published `SEM<g>-` id no source yields any more, retired, as the bank last held it
+  (FR-011). CI shall run `--check`, which fails on any byte of difference.
+- **FR-095** [CHANGE]: Each of the twelve courses shall have at least 12 live new questions; among
+  them each difficulty band (< 900, 900–1199, ≥ 1200) at least a fifth, «interpretacion» and
+  «argumentacion» at least 20 % each, «modelacion» at least 10 % and «rutina» at most half; and each
+  topic of its closed list at least five live items.
+- **FR-096** [CHANGE]: No new question shall repeat (statement compared without accents, case,
+  spaces or `$`) another new question, an item of any bank, or a question of any source — the
+  olympiad's own practice questions included.
+
 **Unseen questions imported by the admin (IM)**
 
 - **FR-050** [CHANGE]: The system shall let the admin import a JSON file — a list of questions, or
@@ -1299,3 +1367,9 @@ closes their delivery.
 | FR-092 | LE | `tests/integration/test_spec008_fc_fichas_api.py::test_spec008_le_a_lesson_opens_for_who_may_open_the_map`<br>`tests/unit/domain/test_spec008_le_lecciones.py::test_spec008_le_the_student_never_receives_an_internal_code`<br>`tests/unit/domain/test_spec008_le_lecciones.py::test_spec008_le_blocks_read_a_table` |
 | US20-AS1 | LE | `tests/integration/test_spec008_fc_fichas_api.py::test_spec008_le_the_map_lists_a_topics_lesson_first` |
 | US20-AS2 | LE | `tests/integration/test_spec008_fc_fichas_api.py::test_spec008_le_a_lesson_opens_for_who_may_open_the_map` |
+| FR-093 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_a_question_off_the_lists_or_the_template_is_refused` |
+| FR-094 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_hand_items_first_then_the_new_questions`<br>`tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_a_published_question_never_leaves_the_bank`<br>`tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_the_committed_banks_are_the_generators_output` |
+| FR-095 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_each_course_reaches_its_goals` |
+| FR-096 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_no_new_question_repeats_one_already_written` |
+| US21-AS1 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_hand_items_first_then_the_new_questions`<br>`tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_each_course_reaches_its_goals` |
+| US21-AS2 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_the_olympiads_copy_the_new_questions` |

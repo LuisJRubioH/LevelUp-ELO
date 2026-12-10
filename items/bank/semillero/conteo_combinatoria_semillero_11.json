@@ -52,5 +52,209 @@
             "[Específica: Conteo y Combinatoria]"
         ],
         "image_url": ""
+    },
+    {
+        "id": "SEM11-c86dc61977",
+        "content": "¿Cuánto vale $\\binom72$?",
+        "difficulty": 700,
+        "topic": "Combinaciones y binomio",
+        "subtopic": "combinaciones",
+        "options": [
+            "21",
+            "42",
+            "14",
+            "9"
+        ],
+        "correct_option": "21",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "SEM11-70694a0ada",
+        "content": "La fila 5 del triángulo de Pascal (contando desde la fila 0) es 1, 5, 10, 10, 5, 1. ¿Cuál es el coeficiente de $x^3$ en $(1+x)^5$?",
+        "difficulty": 850,
+        "topic": "Combinaciones y binomio",
+        "subtopic": "binomio de Newton y triángulo de Pascal",
+        "options": [
+            "1",
+            "10",
+            "5",
+            "3"
+        ],
+        "correct_option": "10",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "SEM11-4a83d09c8c",
+        "content": "En un examen de 10 preguntas cada estudiante debe escoger 8 para responder. ¿De cuántas maneras puede escogerlas?",
+        "difficulty": 950,
+        "topic": "Combinaciones y binomio",
+        "subtopic": "combinaciones",
+        "options": [
+            "90",
+            "$1\\,814\\,400$",
+            "45",
+            "80"
+        ],
+        "correct_option": "45",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "SEM11-998325f4cb",
+        "content": "¿Cuánto suman los coeficientes del desarrollo de $(2x-1)^6$ y por qué?",
+        "difficulty": 1100,
+        "topic": "Combinaciones y binomio",
+        "subtopic": "binomio de Newton y triángulo de Pascal",
+        "options": [
+            "$64$, porque los coeficientes de $(a+b)^6$ suman $2^6$",
+            "$729$, porque es $(2+1)^6$",
+            "$0$, porque los signos se alternan y se cancelan",
+            "$1$, porque se obtiene al reemplazar $x=1$: $(2-1)^6$"
+        ],
+        "correct_option": "$1$, porque se obtiene al reemplazar $x=1$: $(2-1)^6$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "SEM11-f3a52df6e4",
+        "content": "¿Cuál es el coeficiente de $x^2$ en el desarrollo de $(x+2)^5$?",
+        "difficulty": 1200,
+        "topic": "Combinaciones y binomio",
+        "subtopic": "binomio de Newton y triángulo de Pascal",
+        "options": [
+            "80",
+            "40",
+            "10",
+            "20"
+        ],
+        "correct_option": "80",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "SEM11-39e8db83a0",
+        "content": "Hay 10 puntos en el plano: 4 de ellos están sobre una misma recta y no hay otros tres alineados. ¿Cuántos triángulos tienen sus tres vértices entre esos puntos?",
+        "difficulty": 1350,
+        "topic": "Combinaciones y binomio",
+        "subtopic": "combinaciones",
+        "options": [
+            "114",
+            "116",
+            "120",
+            "720"
+        ],
+        "correct_option": "116",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "SEM11-5f8119b6e5",
+        "content": "Se lanza una moneda 5 veces y se anota la secuencia. ¿En cuántas secuencias sale al menos una cara?",
+        "difficulty": 750,
+        "topic": "Complemento y conteo por casos",
+        "subtopic": "complemento y casos",
+        "options": [
+            "5",
+            "16",
+            "31",
+            "32"
+        ],
+        "correct_option": "31",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "SEM11-48ddb9a2f9",
+        "content": "Para ir de la esquina A a la esquina B se caminan 3 cuadras al este y 2 al norte, en cualquier orden. ¿Cuántos caminos más cortos hay?",
+        "difficulty": 900,
+        "topic": "Complemento y conteo por casos",
+        "subtopic": "caminos y repartos",
+        "options": [
+            "6",
+            "5",
+            "120",
+            "10"
+        ],
+        "correct_option": "10",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "SEM11-b71814c5df",
+        "content": "Una heladería arma conos de tres bolas de sabores distintos, escogidos entre 5, y el orden de abajo hacia arriba cuenta. La bola de arriba debe ser de fresa o de mora. ¿Cuántos conos se pueden armar?",
+        "difficulty": 1000,
+        "topic": "Complemento y conteo por casos",
+        "subtopic": "complemento y casos",
+        "options": [
+            "24",
+            "60",
+            "30",
+            "50"
+        ],
+        "correct_option": "24",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "SEM11-d81cc6f633",
+        "content": "Para contar las claves de 4 dígitos con al menos un 7, Laura calcula $4\\cdot10^3=4000$: elige dónde va el 7 y deja libres las demás. ¿Qué está mal?",
+        "difficulty": 1150,
+        "topic": "Complemento y conteo por casos",
+        "subtopic": "complemento y casos",
+        "options": [
+            "Debió contar $9^4=6561$",
+            "Cuenta varias veces las claves con más de un 7; lo correcto es $10^4-9^4=3439$",
+            "Nada: 4000 es correcto",
+            "Falta multiplicar por $4!$, porque hay que ordenar los dígitos"
+        ],
+        "correct_option": "Cuenta varias veces las claves con más de un 7; lo correcto es $10^4-9^4=3439$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "SEM11-41666733e6",
+        "content": "¿De cuántas maneras se pueden repartir 7 caramelos iguales entre 3 niños, si a alguno le puede tocar ninguno?",
+        "difficulty": 1300,
+        "topic": "Complemento y conteo por casos",
+        "subtopic": "caminos y repartos",
+        "options": [
+            "15",
+            "2187",
+            "36",
+            "21"
+        ],
+        "correct_option": "36",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "SEM11-817ba13214",
+        "content": "¿Cuántos subconjuntos de $\\{1,2,\\dots,10\\}$, incluido el vacío, no tienen dos números consecutivos, y por qué?",
+        "difficulty": 1450,
+        "topic": "Complemento y conteo por casos",
+        "subtopic": "complemento y casos",
+        "options": [
+            "512: cada número salvo el último se escoge libremente",
+            "89: $a_n=a_{n-1}+a_{n-2}$ con $a_1=1$, $a_2=2$",
+            "143: se descuenta el conjunto vacío",
+            "144: si $a_n$ los cuenta en $\\{1,\\dots,n\\}$, entonces $a_n=a_{n-1}+a_{n-2}$ (sin el $n$, o con él y sin el $n-1$)"
+        ],
+        "correct_option": "144: si $a_n$ los cuenta en $\\{1,\\dots,n\\}$, entonces $a_n=a_{n-1}+a_{n-2}$ (sin el $n$, o con él y sin el $n-1$)",
+        "tags": [
+            "Argumentación"
+        ]
     }
 ]
