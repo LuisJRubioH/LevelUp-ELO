@@ -135,6 +135,10 @@ export function CourseMap() {
     };
   }, [data]);
 
+  // Spec 008 FR-086: las fichas de cada tema, leídas de la respuesta del API (no del relleno
+  // de desarrollo, que copia nodos).
+  const fichaGroups = (data?.nodes ?? []).filter((n) => n.fichas && n.fichas.length > 0);
+
   const nodeLabel = (node: MapNode) =>
     node.label_key ? t(node.label_key) : cleanLabel(node.label || node.topic, data?.course_name ?? "");
 
@@ -260,6 +264,37 @@ export function CourseMap() {
           </div>
         </div>
       </div>
+
+      {/* Spec 008 FR-086: fichas de repaso por tema (10.° y 11.°) */}
+      {fichaGroups.length > 0 && (
+        <section className="lm-practice lm-fichas" aria-label={t("ficha.mapTitle")}>
+          <header className="lm-practice-head">
+            <h2>{t("ficha.mapTitle")}</h2>
+            <p>{t("ficha.mapSubtitle")}</p>
+          </header>
+          {fichaGroups.map((n) => (
+            <div key={n.topic} className="lm-fichas-topic">
+              <h3>{n.topic}</h3>
+              <div className="lm-practice-grid">
+                {(n.fichas ?? []).map((f) => (
+                  <button
+                    key={f.id}
+                    className="lm-practice-card lm-ficha-card"
+                    onClick={() =>
+                      navigate(`/student/course/${courseId}/ficha/${encodeURIComponent(f.id)}`)
+                    }
+                  >
+                    <span className="lm-ficha-ic" aria-hidden="true">
+                      <Book />
+                    </span>
+                    <span className="lm-practice-label">{f.title}</span>
+                  </button>
+                ))}
+              </div>
+            </div>
+          ))}
+        </section>
+      )}
 
       {/* Práctica adaptativa ELO: refuerzo opcional, separado del sendero guiado */}
       {side.length > 0 && (

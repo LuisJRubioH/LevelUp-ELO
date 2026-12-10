@@ -7,14 +7,14 @@ aquí para que el dueño lo apruebe antes de llevarlo a la app.
 
 | Id | Subtema | Ficha | Estado |
 |---|---|---|---|
-| T10.F3 | modelación de fenómenos periódicos | [T10.F3_modelacion_fenomenos_periodicos.md](T10.F3_modelacion_fenomenos_periodicos.md) | borrador, espera al dueño |
-| T10.F4 | razón de cambio | [T10.F4_razon_de_cambio.md](T10.F4_razon_de_cambio.md) | borrador, espera al dueño |
-| C11.D1 | tasa media e instantánea | [C11.D1_tasa_media_e_instantanea.md](C11.D1_tasa_media_e_instantanea.md) | borrador, espera al dueño |
-| C11.P2 | gráfica a partir de la derivada | [C11.P2_grafica_a_partir_de_la_derivada.md](C11.P2_grafica_a_partir_de_la_derivada.md) | borrador, espera al dueño |
-| C11.F5 | exponencial y logarítmica | [C11.F5_exponencial_y_logaritmica.md](C11.F5_exponencial_y_logaritmica.md) | borrador, espera al dueño |
-| C11.L1 | sucesiones y aproximación | [C11.L1_sucesiones_y_aproximacion.md](C11.L1_sucesiones_y_aproximacion.md) | borrador, espera al dueño |
-| C11.F6 | coordenadas polares | [C11.F6_coordenadas_polares.md](C11.F6_coordenadas_polares.md) | borrador, espera al dueño |
-| C11.L2 | error y precisión | [C11.L2_error_y_precision.md](C11.L2_error_y_precision.md) | borrador, espera al dueño |
+| T10.F3 | modelación de fenómenos periódicos | [T10.F3_modelacion_fenomenos_periodicos.md](T10.F3_modelacion_fenomenos_periodicos.md) | en la app (FC); el dueño revisa el texto |
+| T10.F4 | razón de cambio | [T10.F4_razon_de_cambio.md](T10.F4_razon_de_cambio.md) | en la app (FC); el dueño revisa el texto |
+| C11.D1 | tasa media e instantánea | [C11.D1_tasa_media_e_instantanea.md](C11.D1_tasa_media_e_instantanea.md) | en la app (FC); el dueño revisa el texto |
+| C11.P2 | gráfica a partir de la derivada | [C11.P2_grafica_a_partir_de_la_derivada.md](C11.P2_grafica_a_partir_de_la_derivada.md) | en la app (FC); el dueño revisa el texto |
+| C11.F5 | exponencial y logarítmica | [C11.F5_exponencial_y_logaritmica.md](C11.F5_exponencial_y_logaritmica.md) | en la app (FC); el dueño revisa el texto |
+| C11.L1 | sucesiones y aproximación | [C11.L1_sucesiones_y_aproximacion.md](C11.L1_sucesiones_y_aproximacion.md) | en la app (FC); el dueño revisa el texto |
+| C11.F6 | coordenadas polares | [C11.F6_coordenadas_polares.md](C11.F6_coordenadas_polares.md) | en la app (FC); el dueño revisa el texto |
+| C11.L2 | error y precisión | [C11.L2_error_y_precision.md](C11.L2_error_y_precision.md) | en la app (FC); el dueño revisa el texto |
 
 ## Formato de una ficha
 
@@ -28,6 +28,16 @@ aquí para que el dueño lo apruebe antes de llevarlo a la app.
   (`Implementacion/encargos/catalogo_errores_10_11.json`), un ejemplo del error y su corrección.
 - **Para practicar**: el subtema del banco donde están sus preguntas.
 
-Las fichas no se guardan todavía en la app: falta decidir cómo se muestran (una pantalla antes de la
-práctica del subtema, o un bloque de la lección cuando existan las de 10.° y 11.°). Esa decisión es
-del dueño y es una entrega aparte.
+## Cómo llegan a la app (spec 008 FC)
+
+La API lee esta carpeta al arrancar (`api/fichas.py`, formato en `src/domain/bank/fichas.py`): una
+ficha nueva o corregida se ve al desplegar, sin migración. El estudiante la encuentra en el mapa del
+curso, bajo el sendero, agrupada por tema, y en la práctica, tras fallar una pregunta de su subtema
+(«Repasa la ficha»). Un curso la muestra si tiene preguntas vivas de ese tema y subtema (Olimpiada
+11.° también, por las de «Funciones»).
+
+CI (`tests/unit/domain/test_spec008_fc_fichas.py`) falla si una ficha no sigue el formato de arriba:
+el id del título debe ser el del archivo, «Para practicar» debe nombrar curso → tema → *subtema* de
+las listas cerradas del mapa, la etiqueta del error debe estar en el catálogo y no puede haber dos
+fichas del mismo subtema. Al estudiante no le llegan la etiqueta del error ni los ids del mapa
+citados entre paréntesis.
