@@ -226,7 +226,9 @@ export function Practice() {
         tags={currentItem.tags}
         imageUrl={currentItem.image_url}
         timerFormatted={timer.formatted}
-        questionNumber={sessionQuestionsCount + 1}
+        // QA #17: al responder, recordAnswer ya sumó la pregunta al contador;
+        // en «feedback» la pregunta en pantalla es la última contada.
+        questionNumber={phase === "feedback" ? sessionQuestionsCount : sessionQuestionsCount + 1}
       />
 
       {/* Opciones */}
