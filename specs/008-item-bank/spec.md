@@ -101,6 +101,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **O11** | Olimpiada 11.° takes from «Precálculo y cálculo» its topics «Números reales y desigualdades» and «Funciones» — limits and derivatives stay for the school year (owner, 2026-12-08); a Colegio course can lend an olympiad grade only some of its topics | closed |
 | **TG** | The 10.° course's bank written by a generator CI checks byte for byte: its items from before, kept verbatim as its base, then the builder's new 10.° questions of encargo 03 — 20 oblique triangles and 40 of analytic geometry and conics, each key reviewed by the planner — with an id from the question itself and their figures as WebP; Olimpiada 10.° and 11.° copy them | closed |
 | **OP** | The olympiad's own practice questions (encargo 04: number theory, counting and probability, geometry, algebra and functions, logic) enter Olimpiada 10.° and 11.° through the olympiad generator, batch by batch, each key reviewed by the planner: not reserved, with an id from the question itself, on the encargo's closed lists, a question with a doubt waiting outside; both grades complete: in each, 25 questions each of number theory, counting and probability, geometry, and algebra and functions, and 15 of logic | closed |
+| **RC** | The content map's first cycle (MAPA_CONTENIDO_10_11.md § 4–5): rate of change in 10.° and 11.° — new questions for the four empty subtopics «modelación de fenómenos periódicos» and «razón de cambio» (10.°), «tasa media e instantánea» and «gráfica a partir de la derivada» (11.°), each reaching its map goal with at least two items of difficulty ≥ 1100 and at most half of the new ones routine; written by the planner, every key checked by computation; no change to a generator | closed |
 | **IM** | The olympiad's unseen questions imported by the admin from the committee's JSON file and images, without a change to the repository: each in the olympiad course of its grade, reserved; reviewed before anything is stored; stored in one transaction, the same file twice storing nothing; additive `items.imported_at`, `items.imported_by` and `imported_item_images` (both engines, `SCHEMA_VERSION` 18) | closed |
 
 ## Clarifications
@@ -305,6 +306,20 @@ request that completes a delivery marks it closed and fills all its rows.
 - The tenth batch, 15 logic and reasoning questions for 11.°, is the planner's too, at the owner's
   request, each key checked by exhaustive search. It completes encargo 04: 230 questions,
   `check_encargo_04.py --final` passes.
+
+### Session 2026-12-09 (delivery RC)
+
+- Which questions? → the first cycle the owner approved with the content map
+  (`Implementacion/MAPA_CONTENIDO_10_11.md` § 5, step 3): T10.F3 and T10.F4 of 10.°, C11.D1 and
+  C11.P2 of 11.°, as many as § 4's «Falta» column says (8 + 7 + 7 + 7 = 29), with the map's goal per
+  subtopic: at least two items ≥ 1100 and at most half routine (MALLAS § 6).
+- Who writes them? → the planner, at the owner's request (2026-12-09), in encargo 03's format and
+  files (`items/source/mapa_10_11/nuevos/`), each key computed and asserted by a script. They enter
+  through FR-077 and FR-072 with no change to either generator.
+- Their named errors? → the error catalogue (`catalogo_errores_10_11.json`) gains the four
+  subtopics, and encargo 03's checker their files and quotas, so the builder can write the next
+  batches against the same lists.
+- One figure (the graph of a derivative), drawn from its formula.
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -581,6 +596,20 @@ hand.
 2. **US15-AS2** — **Given** a question with a doubt, **When** the generator runs, **Then** it is
    listed and left out of the bank.
 
+### User Story 16 - Rate of change in 10.° and 11.° (Priority: P1) — RC
+
+**Why this priority**: the content map's first cycle; four subtopics a DBA asks for had no item
+(C11.D1 one), and 11.°'s derivative topics had no hard item for a strong student.
+
+**Independent Test**: count the live items of each of the four subtopics in the committed banks,
+their difficulties and their demand tags.
+
+**Acceptance Scenarios**:
+
+1. **US16-AS1** — **Given** the committed banks, **When** the four subtopics of the first cycle are
+   counted, **Then** each holds at least its map goal of live items, at least two of difficulty
+   ≥ 1100, and its new questions carry a demand tag, at most half of them «Rutina».
+
 ### Edge Cases
 
 - **An exam already started with an item retired since**: the item is graded as it was served;
@@ -855,6 +884,14 @@ hand.
   retired, as the bank last held it (FR-011); one the bank does not hold either shall stop the
   build.
 
+**Rate of change, the content map's first cycle (RC)**
+
+- **FR-082** [CHANGE]: In `trigonometria`, «modelación de fenómenos periódicos» shall hold at
+  least 8 live items and «razón de cambio» at least 7; in `precalculo_calculo`, «tasa media e
+  instantánea» at least 8 and «gráfica a partir de la derivada» at least 7 (the map's goals). Each
+  of the four shall hold at least two live items of difficulty ≥ 1100, and of its new questions
+  (`TG10-` or `PC11-` with a demand tag) at most half shall be «Rutina».
+
 **Unseen questions imported by the admin (IM)**
 
 - **FR-050** [CHANGE]: The system shall let the admin import a JSON file — a list of questions, or
@@ -1050,4 +1087,6 @@ closes their delivery.
 | US15-AS2 | OP | `tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_a_doubt_waits_outside_the_bank`<br>`tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_the_script_writes_the_images_and_checks_them` |
 | FR-079 | OP | `tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_a_practice_question_enters_its_grades_olympiad`<br>`tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_the_id_follows_the_question_not_its_place`<br>`tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_a_practice_question_is_checked`<br>`tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_a_repeated_question_or_a_bad_file_name_is_a_problem`<br>`tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_a_doubt_waits_outside_the_bank`<br>`tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_the_script_writes_the_images_and_checks_them`<br>`tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_the_committed_banks_hold_every_reviewed_question`<br>`tests/unit/scripts/test_build_olympiad_bank.py::test_spec008_o_the_committed_olympiad_banks_pass_the_check` |
 | FR-080 | OP | `tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_a_practice_question_is_checked`<br>`tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_the_committed_banks_hold_every_reviewed_question`<br>`tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_the_report_reads_each_practice_topic` |
+| FR-082 | RC | `tests/unit/scripts/test_spec008_tg_bank.py::test_spec008_rc_rate_of_change_reaches_the_maps_goals_in_10`<br>`tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_rc_rate_of_change_reaches_the_maps_goals_in_11` |
+| US16-AS1 | RC | `tests/unit/scripts/test_spec008_tg_bank.py::test_spec008_rc_rate_of_change_reaches_the_maps_goals_in_10`<br>`tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_rc_rate_of_change_reaches_the_maps_goals_in_11` |
 | FR-081 | OP | `tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_a_published_practice_item_never_leaves`<br>`tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_the_script_writes_the_images_and_checks_them` |

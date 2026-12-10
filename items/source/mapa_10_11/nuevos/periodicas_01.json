@@ -1,0 +1,349 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Funciones trigonométricas",
+      "subtopic": "modelación de fenómenos periódicos",
+      "content": "La válvula de una rueda de bicicleta de radio $35$ cm está tocando el suelo en $t=0$, y la rueda da una vuelta cada $0{,}5$ s. ¿Qué función da la altura $h$ de la válvula sobre el suelo, en cm, a los $t$ segundos?",
+      "options": [
+        "$h(t)=35-35\\cos(0{,}5\\,t)$",
+        "$h(t)=35-35\\cos(4\\pi t)$",
+        "$h(t)=35+35\\cos(4\\pi t)$",
+        "$h(t)=-35\\cos(4\\pi t)$"
+      ],
+      "correct_option": "$h(t)=35-35\\cos(4\\pi t)$",
+      "difficulty": 1000,
+      "demanda": "modelacion",
+      "distractores": {
+        "$h(t)=35-35\\cos(0{,}5\\,t)$": "b_leido_como_periodo",
+        "$h(t)=35+35\\cos(4\\pi t)$": "arranque_en_el_punto_equivocado",
+        "$h(t)=-35\\cos(4\\pi t)$": "linea_media_omitida"
+      },
+      "solucion": "La línea media está a $35$ cm (el eje) y la amplitud es $35$ cm. El periodo es $0{,}5$ s, así que $b=2\\pi/0{,}5=4\\pi$. En $t=0$ la válvula está en el punto más bajo, lo que da $-\\cos$: $h(t)=35-35\\cos(4\\pi t)$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Funciones trigonométricas",
+      "subtopic": "modelación de fenómenos periódicos",
+      "content": "En un puerto, la profundidad del agua varía de forma periódica entre $3$ m en la bajamar y $11$ m en la pleamar. Si se modela con $D(t)=a\\cos(bt)+d$, ¿cuáles son la amplitud $a$ y la línea media $d$?",
+      "options": [
+        "$a=8$ m y $d=7$ m",
+        "$a=11$ m y $d=7$ m",
+        "$a=4$ m y $d=7$ m",
+        "$a=4$ m y $d=0$ m"
+      ],
+      "correct_option": "$a=4$ m y $d=7$ m",
+      "difficulty": 750,
+      "demanda": "rutina",
+      "distractores": {
+        "$a=8$ m y $d=7$ m": "amplitud_es_la_diferencia_completa",
+        "$a=11$ m y $d=7$ m": "amplitud_es_el_maximo",
+        "$a=4$ m y $d=0$ m": "linea_media_omitida"
+      },
+      "solucion": "La línea media es el promedio del máximo y el mínimo: $d=(11+3)/2=7$ m. La amplitud es la mitad de la diferencia: $a=(11-3)/2=4$ m.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Funciones trigonométricas",
+      "subtopic": "modelación de fenómenos periódicos",
+      "content": "Una masa colgada de un resorte oscila y su posición, en cm, es $x(t)=5\\cos(4\\pi t)$, con $t$ en segundos. ¿Cuánto tarda en hacer una oscilación completa?",
+      "options": [
+        "$4\\pi$ s",
+        "$2$ s",
+        "$8\\pi^2$ s",
+        "$0{,}5$ s"
+      ],
+      "correct_option": "$0{,}5$ s",
+      "difficulty": 800,
+      "demanda": "rutina",
+      "distractores": {
+        "$4\\pi$ s": "b_leido_como_periodo",
+        "$2$ s": "periodo_y_frecuencia_confundidos",
+        "$8\\pi^2$ s": "periodo_multiplica_por_b"
+      },
+      "solucion": "El periodo de $\\cos(bt)$ es $2\\pi/b$; aquí $2\\pi/(4\\pi)=0{,}5$ s. El número $2$ es la frecuencia (oscilaciones por segundo), no el tiempo de una oscilación.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Funciones trigonométricas",
+      "subtopic": "modelación de fenómenos periódicos",
+      "content": "La temperatura de una ciudad, en °C, a las $h$ horas desde la medianoche, se modela con $T(h)=18+6\\,\\text{sen}\\!\\left(\\dfrac{\\pi(h-9)}{12}\\right)$. Según el modelo, ¿a qué hora se alcanza la temperatura máxima?",
+      "options": [
+        "A las 15 h (3 p. m.)",
+        "A las 9 h (9 a. m.)",
+        "A las 21 h (9 p. m.)",
+        "A las 6 h (6 a. m.)"
+      ],
+      "correct_option": "A las 15 h (3 p. m.)",
+      "difficulty": 1050,
+      "demanda": "interpretacion",
+      "distractores": {
+        "A las 9 h (9 a. m.)": "desfase_leido_como_maximo",
+        "A las 21 h (9 p. m.)": "desfase_con_signo_contrario",
+        "A las 6 h (6 a. m.)": "habito_se_detiene_en_un_paso_intermedio"
+      },
+      "solucion": "El seno es máximo cuando su argumento vale $\\pi/2$: $\\pi(h-9)/12=\\pi/2$, de donde $h-9=6$ y $h=15$. En $h=9$ la temperatura está en la línea media ($18$ °C) y subiendo, no en su máximo.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Funciones trigonométricas",
+      "subtopic": "modelación de fenómenos periódicos",
+      "content": "La punta de un aspa de molino de viento sube de $2$ m a $42$ m sobre el suelo y vuelve a bajar; da una vuelta cada $10$ s y en $t=0$ está en el punto más bajo. Luisa propone $h(t)=22-20\\cos\\!\\left(\\dfrac{t}{10}\\right)$. ¿Tiene razón?",
+      "options": [
+        "Sí: la amplitud $20$ y la línea media $22$ son correctas, y el $10$ del periodo va dividiendo a $t$.",
+        "No: con $b=\\tfrac{1}{10}$ el periodo sería $20\\pi$ s; para que sea $10$ s hace falta $b=\\tfrac{\\pi}{5}$.",
+        "No: la amplitud debería ser $40$, la diferencia entre la altura mayor y la menor.",
+        "No: como empieza abajo, la función debería ser $22-20\\,\\text{sen}\\!\\left(\\dfrac{t}{10}\\right)$."
+      ],
+      "correct_option": "No: con $b=\\tfrac{1}{10}$ el periodo sería $20\\pi$ s; para que sea $10$ s hace falta $b=\\tfrac{\\pi}{5}$.",
+      "difficulty": 1150,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Sí: la amplitud $20$ y la línea media $22$ son correctas, y el $10$ del periodo va dividiendo a $t$.": "b_leido_como_periodo",
+        "No: la amplitud debería ser $40$, la diferencia entre la altura mayor y la menor.": "amplitud_es_la_diferencia_completa",
+        "No: como empieza abajo, la función debería ser $22-20\\,\\text{sen}\\!\\left(\\dfrac{t}{10}\\right)$.": "arranque_en_el_punto_equivocado"
+      },
+      "solucion": "Amplitud $(42-2)/2=20$ y línea media $(42+2)/2=22$ están bien, y $-\\cos$ arranca en el mínimo. Pero el periodo de $\\cos(bt)$ es $2\\pi/b$: con $b=1/10$ da $20\\pi\\approx 63$ s. Para $10$ s, $b=2\\pi/10=\\pi/5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Funciones trigonométricas",
+      "subtopic": "modelación de fenómenos periódicos",
+      "content": "Una rueda hidráulica de radio $3$ m tiene su eje a $1$ m sobre el nivel del agua y da una vuelta cada $12$ s. Un punto $P$ del borde está en lo más alto en $t=0$, así que su altura sobre el agua es $h(t)=1+3\\cos\\!\\left(\\dfrac{\\pi t}{6}\\right)$. En cada vuelta, ¿cuánto tiempo pasa $P$ bajo el agua?",
+      "options": [
+        "Unos $7{,}3$ s",
+        "Unos $2{,}4$ s",
+        "Unos $4{,}7$ s",
+        "$4$ s"
+      ],
+      "correct_option": "Unos $4{,}7$ s",
+      "difficulty": 1350,
+      "demanda": "modelacion",
+      "distractores": {
+        "Unos $7{,}3$ s": "complemento_del_intervalo",
+        "Unos $2{,}4$ s": "solo_una_raiz_en_el_periodo",
+        "$4$ s": "tiempo_proporcional_a_la_altura"
+      },
+      "solucion": "$P$ está bajo el agua cuando $h(t)<0$, es decir, $\\cos(\\pi t/6)<-\\tfrac13$. En una vuelta, $\\pi t/6$ va de $\\arccos(-\\tfrac13)\\approx 1{,}911$ a $2\\pi-1{,}911\\approx 4{,}373$ rad: un ángulo de $2{,}462$ rad, que equivale a $2{,}462\\cdot 6/\\pi\\approx 4{,}7$ s.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Funciones trigonométricas",
+      "subtopic": "modelación de fenómenos periódicos",
+      "content": "Las horas de luz de una ciudad del hemisferio norte en el día $d$ del año se modelan con $L(d)=12+2{,}4\\,\\text{sen}\\!\\left(\\dfrac{2\\pi(d-80)}{365}\\right)$. Según el modelo, ¿cuál es el día más largo del año?",
+      "options": [
+        "El día $80$",
+        "El día $354$",
+        "El día $11$",
+        "El día $171$"
+      ],
+      "correct_option": "El día $171$",
+      "difficulty": 1100,
+      "demanda": "interpretacion",
+      "distractores": {
+        "El día $80$": "desfase_leido_como_maximo",
+        "El día $354$": "maximo_y_minimo_confundidos",
+        "El día $11$": "desfase_con_signo_contrario"
+      },
+      "solucion": "El seno es máximo cuando su argumento vale $\\pi/2$: $2\\pi(d-80)/365=\\pi/2$, de donde $d-80=365/4\\approx 91{,}25$ y $d\\approx 171$ (hacia el 20 de junio). El día $80$ es un equinoccio: $12$ h de luz.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Funciones trigonométricas",
+      "subtopic": "modelación de fenómenos periódicos",
+      "content": "En una bahía, la marea alta llega a $5$ m a las $0$ h, la marea baja es de $1$ m y el ciclo se repite cada $12$ h. ¿Qué función da la altura del agua $y$, en metros, a las $t$ horas?",
+      "options": [
+        "$y=3+2\\cos\\!\\left(\\dfrac{\\pi t}{6}\\right)$",
+        "$y=3+2\\,\\text{sen}\\!\\left(\\dfrac{\\pi t}{6}\\right)$",
+        "$y=3+2\\cos(12t)$",
+        "$y=3+4\\cos\\!\\left(\\dfrac{\\pi t}{6}\\right)$"
+      ],
+      "correct_option": "$y=3+2\\cos\\!\\left(\\dfrac{\\pi t}{6}\\right)$",
+      "difficulty": 900,
+      "demanda": "rutina",
+      "distractores": {
+        "$y=3+2\\,\\text{sen}\\!\\left(\\dfrac{\\pi t}{6}\\right)$": "arranque_en_el_punto_equivocado",
+        "$y=3+2\\cos(12t)$": "b_leido_como_periodo",
+        "$y=3+4\\cos\\!\\left(\\dfrac{\\pi t}{6}\\right)$": "amplitud_es_la_diferencia_completa"
+      },
+      "solucion": "Línea media $(5+1)/2=3$, amplitud $(5-1)/2=2$, $b=2\\pi/12=\\pi/6$. En $t=0$ está en el máximo, que es como arranca el coseno.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Funciones trigonométricas",
+      "subtopic": "razón de cambio",
+      "content": "La tabla da la altura de una cabina de una noria en sus primeros minutos.\n\n| $t$ (min) | $0$ | $1$ | $2$ | $3$ | $4$ |\n|---|---|---|---|---|---|\n| $h$ (m) | $2$ | $7{,}9$ | $22$ | $36{,}1$ | $42$ |\n\n¿Cuál es la tasa de cambio promedio de la altura entre $t=1$ y $t=3$ min?",
+      "options": [
+        "$28{,}2$ m/min",
+        "$14{,}1$ m/min",
+        "$0{,}07$ min/m",
+        "$22$ m/min"
+      ],
+      "correct_option": "$14{,}1$ m/min",
+      "difficulty": 750,
+      "demanda": "rutina",
+      "distractores": {
+        "$28{,}2$ m/min": "tasa_es_el_cambio_total",
+        "$0{,}07$ min/m": "tasa_invertida",
+        "$22$ m/min": "tasa_es_el_valor_de_la_funcion"
+      },
+      "solucion": "Tasa promedio $=\\dfrac{h(3)-h(1)}{3-1}=\\dfrac{36{,}1-7{,}9}{2}=14{,}1$ m/min: en promedio la cabina sube $14{,}1$ m cada minuto en ese tramo.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Funciones trigonométricas",
+      "subtopic": "razón de cambio",
+      "content": "La misma noria da una vuelta cada $8$ min; una cabina está a $2$ m del suelo en $t=0$ y vuelve a estar a $2$ m en $t=8$. Juan calcula la tasa de cambio promedio de la altura en $[0,8]$, obtiene $0$ m/min y concluye que la cabina no se movió. ¿Qué se le responde?",
+      "options": [
+        "Tiene razón: si la tasa promedio es $0$, la altura no cambió en ningún momento del intervalo.",
+        "Se equivocó en la cuenta: la tasa promedio es $\\dfrac{80}{8}=10$ m/min, porque la cabina recorrió $80$ m de altura.",
+        "La tasa promedio sí es $0$, pero solo dice que la altura final es igual a la inicial; en el camino la cabina subió $40$ m y bajó $40$ m.",
+        "Se equivocó en la cuenta: la tasa promedio es $\\dfrac{42}{8}$ m/min, porque la altura máxima es $42$ m."
+      ],
+      "correct_option": "La tasa promedio sí es $0$, pero solo dice que la altura final es igual a la inicial; en el camino la cabina subió $40$ m y bajó $40$ m.",
+      "difficulty": 1000,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: si la tasa promedio es $0$, la altura no cambió en ningún momento del intervalo.": "tasa_media_cero_es_quieto",
+        "Se equivocó en la cuenta: la tasa promedio es $\\dfrac{80}{8}=10$ m/min, porque la cabina recorrió $80$ m de altura.": "tasa_con_el_recorrido_total",
+        "Se equivocó en la cuenta: la tasa promedio es $\\dfrac{42}{8}$ m/min, porque la altura máxima es $42$ m.": "tasa_es_el_valor_de_la_funcion"
+      },
+      "solucion": "$\\dfrac{h(8)-h(0)}{8-0}=\\dfrac{2-2}{8}=0$. La tasa promedio compara solo los extremos del intervalo: no ve que la cabina subió hasta $42$ m y volvió a bajar.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Funciones trigonométricas",
+      "subtopic": "razón de cambio",
+      "content": "Con el modelo de temperatura $T(h)=18+6\\,\\text{sen}\\!\\left(\\dfrac{\\pi(h-9)}{12}\\right)$ (en °C, $h$ en horas), se calcula $T(8{,}75)\\approx 17{,}61$ y $T(9{,}25)\\approx 18{,}39$. ¿Cuál es la mejor estimación de qué tan rápido sube la temperatura a las 9 h?",
+      "options": [
+        "Unos $0{,}78$ °C por hora",
+        "Unos $18$ °C por hora",
+        "Unos $0{,}64$ h por °C",
+        "Unos $1{,}56$ °C por hora"
+      ],
+      "correct_option": "Unos $1{,}56$ °C por hora",
+      "difficulty": 950,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Unos $0{,}78$ °C por hora": "tasa_es_el_cambio_total",
+        "Unos $18$ °C por hora": "tasa_es_el_valor_de_la_funcion",
+        "Unos $0{,}64$ h por °C": "tasa_invertida"
+      },
+      "solucion": "Alrededor de $h=9$ se usa un intervalo pequeño que lo rodea: $\\dfrac{18{,}39-17{,}61}{9{,}25-8{,}75}=\\dfrac{0{,}78}{0{,}5}=1{,}56$ °C/h. $0{,}78$ °C es el cambio en media hora, no el ritmo por hora.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Funciones trigonométricas",
+      "subtopic": "razón de cambio",
+      "content": "La tabla da la temperatura de la misma ciudad a lo largo del día.\n\n| hora | $9$ | $12$ | $15$ | $18$ | $21$ |\n|---|---|---|---|---|---|\n| $T$ (°C) | $18$ | $22{,}24$ | $24$ | $22{,}24$ | $18$ |\n\n¿Cuál es la tasa de cambio promedio de la temperatura entre las 12 h y las 21 h?",
+      "options": [
+        "Unos $-0{,}47$ °C/h",
+        "Unos $0{,}47$ °C/h",
+        "$-4{,}24$ °C/h",
+        "Unos $-2{,}12$ h/°C"
+      ],
+      "correct_option": "Unos $-0{,}47$ °C/h",
+      "difficulty": 850,
+      "demanda": "rutina",
+      "distractores": {
+        "Unos $0{,}47$ °C/h": "tasa_resta_en_orden_cruzado",
+        "$-4{,}24$ °C/h": "tasa_es_el_cambio_total",
+        "Unos $-2{,}12$ h/°C": "tasa_invertida"
+      },
+      "solucion": "$\\dfrac{T(21)-T(12)}{21-12}=\\dfrac{18-22{,}24}{9}\\approx -0{,}47$ °C/h. El signo negativo dice que, en promedio, la temperatura baja en ese tramo.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Funciones trigonométricas",
+      "subtopic": "razón de cambio",
+      "content": "Una rueda gira siempre con la misma velocidad angular. Sara dice: «como gira a ritmo constante, la altura de un punto del borde cambia a ritmo constante; la tasa promedio de la altura es la misma en cualquier intervalo de $1$ s». ¿Qué se le responde?",
+      "options": [
+        "Tiene razón: si el ángulo crece a ritmo constante, la altura también.",
+        "No: la altura sigue una sinusoide; cambia más rápido cuando el punto pasa a la altura del eje y casi nada cerca de lo más alto y lo más bajo.",
+        "No: la altura cambia más rápido en lo más alto, porque ahí la altura es mayor.",
+        "No: la altura cambia más rápido en lo más alto y lo más bajo, y casi nada a la altura del eje."
+      ],
+      "correct_option": "No: la altura sigue una sinusoide; cambia más rápido cuando el punto pasa a la altura del eje y casi nada cerca de lo más alto y lo más bajo.",
+      "difficulty": 1200,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: si el ángulo crece a ritmo constante, la altura también.": "ritmo_angular_constante_es_tasa_constante",
+        "No: la altura cambia más rápido en lo más alto, porque ahí la altura es mayor.": "tasa_es_el_valor_de_la_funcion",
+        "No: la altura cambia más rápido en lo más alto y lo más bajo, y casi nada a la altura del eje.": "tasa_maxima_y_nula_intercambiadas"
+      },
+      "solucion": "La altura es $h=d+r\\,\\text{sen}(\\omega t)$. Cerca de lo más alto y lo más bajo, el punto se mueve casi horizontalmente y la altura casi no cambia; a la altura del eje se mueve en vertical y la altura cambia lo más rápido. El ángulo crece a ritmo constante; la altura no.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Funciones trigonométricas",
+      "subtopic": "razón de cambio",
+      "content": "Un punto del borde de una rueda de radio $0{,}5$ m que da $2$ vueltas por segundo tiene altura $h(t)=0{,}5\\,\\text{sen}(4\\pi t)$ respecto del eje ($t$ en s). Usa el intervalo $[0;\\,0{,}01]$ para estimar qué tan rápido cambia la altura en $t=0$.",
+      "options": [
+        "Unos $0{,}063$ m/s",
+        "Unos $0{,}16$ s/m",
+        "Unos $6{,}27$ m/s",
+        "Unos $0{,}11$ m/s"
+      ],
+      "correct_option": "Unos $6{,}27$ m/s",
+      "difficulty": 1250,
+      "demanda": "modelacion",
+      "distractores": {
+        "Unos $0{,}063$ m/s": "tasa_es_el_cambio_total",
+        "Unos $0{,}16$ s/m": "tasa_invertida",
+        "Unos $0{,}11$ m/s": "habito_cambia_de_unidad_sin_convertir"
+      },
+      "solucion": "$h(0{,}01)=0{,}5\\,\\text{sen}(0{,}04\\pi)\\approx 0{,}0627$ m (calculadora en radianes) y $h(0)=0$. Tasa $\\approx 0{,}0627/0{,}01\\approx 6{,}27$ m/s, casi la rapidez del borde, $2\\pi\\cdot 0{,}5\\cdot 2\\approx 6{,}28$ m/s: en $t=0$ el punto sube en vertical.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Funciones trigonométricas",
+      "subtopic": "razón de cambio",
+      "content": "La posición de una masa en un resorte es $y(t)=-10\\cos(\\pi t)$ cm, con $t$ en segundos: en $t=0$ está abajo, en $t=1$ arriba. Sin hacer cuentas largas, ¿en qué instante del primer segundo cambia su posición más rápido?",
+      "options": [
+        "En $t=1$ s, cuando está en lo más alto",
+        "En $t=0$ s, cuando arranca desde abajo",
+        "En todos por igual: el resorte oscila a ritmo constante",
+        "En $t=0{,}5$ s, cuando pasa por $y=0$"
+      ],
+      "correct_option": "En $t=0{,}5$ s, cuando pasa por $y=0$",
+      "difficulty": 1100,
+      "demanda": "interpretacion",
+      "distractores": {
+        "En $t=1$ s, cuando está en lo más alto": "tasa_es_el_valor_de_la_funcion",
+        "En $t=0$ s, cuando arranca desde abajo": "tasa_maxima_y_nula_intercambiadas",
+        "En todos por igual: el resorte oscila a ritmo constante": "ritmo_angular_constante_es_tasa_constante"
+      },
+      "solucion": "En los extremos ($t=0$ y $t=1$) la masa se detiene para cambiar de sentido: ahí su posición casi no cambia. Va más rápido al pasar por la posición de equilibrio, $y=0$, en $t=0{,}5$ s, donde la gráfica del coseno es más empinada.",
+      "fuente": "propia"
+    }
+  ]
+}
