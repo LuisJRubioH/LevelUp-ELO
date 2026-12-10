@@ -137,12 +137,11 @@ export function Layout({ children }: LayoutProps) {
   });
 
   // Plantillas de examen pendientes (estudiantes) — polling cada 60s
-  const [pendingExamsCount, setPendingExamsCount] = useState(0);
+  const [pendingExamsFetched, setPendingExamsCount] = useState(0);
+  // Only a student has pending exams: any other role shows none, whatever was fetched before.
+  const pendingExamsCount = user?.role === "student" ? pendingExamsFetched : 0;
   useEffect(() => {
-    if (user?.role !== "student") {
-      setPendingExamsCount(0);
-      return;
-    }
+    if (user?.role !== "student") return;
     let alive = true;
     const refresh = async () => {
       try {

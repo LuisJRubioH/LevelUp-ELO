@@ -14,15 +14,7 @@ import type { ProcedureSubmissionRow } from "../../api/student";
 import { PageHeader } from "../../components/ui/PageHeader";
 import "./StudentContent.css";
 
-export type StatusKind = "pending" | "ai_reviewed" | "validated" | "unknown";
-
-export function classifyStatus(s: string): StatusKind {
-  const v = s.toLowerCase();
-  if (v === "validated_by_teacher" || v === "graded" || v === "validated") return "validated";
-  if (v === "pending_teacher_validation" || v === "ai_reviewed") return "ai_reviewed";
-  if (v === "pending") return "pending";
-  return "unknown";
-}
+import { classifyStatus, type StatusKind } from "./feedbackStatus";
 
 const STATUS_LABEL_KEY: Record<StatusKind, string> = {
   pending: "feedback.statusPending",

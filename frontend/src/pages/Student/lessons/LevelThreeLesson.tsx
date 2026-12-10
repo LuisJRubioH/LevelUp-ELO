@@ -5,7 +5,8 @@ import { useNavigate } from "react-router-dom";
 import { studentApi, type LessonDetail, type LessonInteractionResult } from "../../../api/student";
 import { MathFormula } from "../../../components/Math/MathContent";
 import { Button } from "../../../components/ui/Button";
-import { PracticeItem, restoredAnswers, type AnswerMap, type FeedbackMap } from "./PracticeItem";
+import { PracticeItem } from "./PracticeItem";
+import { restoredAnswers, type AnswerMap, type FeedbackMap } from "./restoredAnswers";
 import "./LevelThreeLesson.css";
 import { HubDestinationArt } from "./HubDestinationArt";
 // ponytail: reutiliza las clases .set-* y .n2-closure/.n2-examples del Nivel 2 (CSS global) en vez de duplicarlas

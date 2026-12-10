@@ -39,7 +39,7 @@ export function ReportProblemButton() {
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [open]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [open]);
 
   const trimmed = text.trim();
   const valid = trimmed.length >= MIN_LENGTH && trimmed.length <= MAX_LENGTH;

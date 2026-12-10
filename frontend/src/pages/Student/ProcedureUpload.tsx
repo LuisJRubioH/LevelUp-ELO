@@ -15,7 +15,8 @@ import { Button } from "../../components/ui/Button";
 import { studentApi, type ProcedureReview, type ProcedureSubmitResult } from "../../api/student";
 import { apiClient } from "../../api/client";
 import { GROQ_ONLY, isGroqKey, useSettingsStore } from "../../stores/settingsStore";
-import { ValidatedCard, PendingCard, classifyStatus } from "./Feedback";
+import { ValidatedCard, PendingCard } from "./Feedback";
+import { classifyStatus } from "./feedbackStatus";
 import { PageHeader } from "../../components/ui/PageHeader";
 import "./StudentContent.css";
 
