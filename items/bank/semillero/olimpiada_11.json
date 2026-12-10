@@ -4840,6 +4840,193 @@
         ]
     },
     {
+        "id": "OLI11-PC11-1e3a311ca7",
+        "content": "El punto $P$ tiene coordenadas polares $(r,\\theta)=\\left(4,\\ \\tfrac{\\pi}{3}\\right)$. ¿Cuáles son sus coordenadas cartesianas?",
+        "difficulty": 700,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "$\\left(2\\sqrt3,\\ 2\\right)$",
+            "$\\left(2,\\ 2\\sqrt3\\right)$",
+            "$\\left(\\tfrac12,\\ \\tfrac{\\sqrt3}{2}\\right)$",
+            "$\\left(2,\\ 4\\sqrt3\\right)$"
+        ],
+        "correct_option": "$\\left(2,\\ 2\\sqrt3\\right)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-eebd7623a7",
+        "content": "Escribe el punto cartesiano $(-3,\\ 3)$ en coordenadas polares con $r>0$ y $0\\le\\theta<2\\pi$.",
+        "difficulty": 800,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "$\\left(3\\sqrt2,\\ -\\tfrac{\\pi}{4}\\right)$",
+            "$\\left(6,\\ \\tfrac{3\\pi}{4}\\right)$",
+            "$\\left(3\\sqrt2,\\ \\tfrac{3\\pi}{4}\\right)$",
+            "$\\left(18,\\ \\tfrac{3\\pi}{4}\\right)$"
+        ],
+        "correct_option": "$\\left(3\\sqrt2,\\ \\tfrac{3\\pi}{4}\\right)$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-dfb1b8d75f",
+        "content": "¿Cuál de estas parejas polares **no** representa el mismo punto que $\\left(2,\\ \\tfrac{\\pi}{6}\\right)$?",
+        "difficulty": 1000,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "$\\left(2,\\ \\tfrac{13\\pi}{6}\\right)$",
+            "$\\left(-2,\\ \\tfrac{7\\pi}{6}\\right)$",
+            "$\\left(2,\\ -\\tfrac{11\\pi}{6}\\right)$",
+            "$\\left(-2,\\ \\tfrac{\\pi}{6}\\right)$"
+        ],
+        "correct_option": "$\\left(-2,\\ \\tfrac{\\pi}{6}\\right)$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-41944f3928",
+        "content": "Un radar en el origen detecta un avión a $50$ km, en la dirección que forma $210^\\circ$ con el eje $x$ positivo (medidos en sentido antihorario). Con el eje $x$ hacia el este y el eje $y$ hacia el norte, ¿dónde está el avión, en km?",
+        "difficulty": 1150,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "$\\left(-25\\sqrt3,\\ -25\\right)$",
+            "$\\left(-25,\\ -25\\sqrt3\\right)$",
+            "$\\left(25\\sqrt3,\\ 25\\right)$",
+            "$\\left(-25\\sqrt3,\\ 25\\right)$"
+        ],
+        "correct_option": "$\\left(-25\\sqrt3,\\ -25\\right)$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-0a99f665fc",
+        "content": "¿Qué curva describe la ecuación polar $r=4\\cos\\theta$?",
+        "difficulty": 1200,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "Una circunferencia de centro el origen y radio $4$, porque $r$ vale como mucho $4$.",
+            "Una circunferencia de centro $(2,0)$ y radio $2$, porque multiplicando por $r$ queda $x^2+y^2=4x$.",
+            "La recta $x=4$, porque $x=r\\cos\\theta$.",
+            "Una circunferencia de centro $(4,0)$ y radio $4$, porque $r$ es máximo en $\\theta=0$."
+        ],
+        "correct_option": "Una circunferencia de centro $(2,0)$ y radio $2$, porque multiplicando por $r$ queda $x^2+y^2=4x$.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-ce9eceebab",
+        "content": "¿Qué curva describe la ecuación polar $r=\\dfrac{6}{2\\cos\\theta+3\\sin\\theta}$?",
+        "difficulty": 1300,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "La recta $3x+2y=6$.",
+            "La elipse $2x^2+3y^2=6$.",
+            "La recta $2x+3y=6$.",
+            "Ninguna recta: en polares solo $\\theta=\\text{constante}$ da rectas."
+        ],
+        "correct_option": "La recta $2x+3y=6$.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-91d42df407",
+        "content": "Modela la Tierra como una esfera de radio $6400$ km con centro en el origen y eje $z$ hacia el polo norte. En coordenadas esféricas, el ángulo $\\varphi$ se mide desde el eje $z$ positivo. Una ciudad está a $60^\\circ$ de latitud norte. ¿A qué distancia del plano del ecuador está (su coordenada $z$)?",
+        "difficulty": 1150,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "$3200$ km",
+            "$6400$ km",
+            "$6400\\cdot\\tfrac{60}{90}\\approx4267$ km",
+            "$3200\\sqrt3\\approx5543$ km"
+        ],
+        "correct_option": "$3200\\sqrt3\\approx5543$ km",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-73a3c71b9e",
+        "content": "¿Cuál es el dominio de $f(x)=\\dfrac{\\sqrt{x+3}}{x^2-4}$?",
+        "difficulty": 1150,
+        "topic": "Funciones",
+        "subtopic": "dominio y rango",
+        "options": [
+            "$[-3,\\infty)$",
+            "$[-3,2)\\cup(2,\\infty)$",
+            "$[-3,-2)\\cup(-2,2)\\cup(2,\\infty)$",
+            "$(-3,-2)\\cup(-2,2)\\cup(2,\\infty)$"
+        ],
+        "correct_option": "$[-3,-2)\\cup(-2,2)\\cup(2,\\infty)$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-ff20ddce0c",
+        "content": "Sea $f(x)=x\\,|x|$. ¿Qué afirmación es correcta?",
+        "difficulty": 1150,
+        "topic": "Funciones",
+        "subtopic": "clasificación y propiedades",
+        "options": [
+            "Es impar y creciente en todo $\\mathbb{R}$.",
+            "Es par, porque $|x|$ es par.",
+            "Es impar, pero decrece para $x<0$, porque allí vale $-x^2$.",
+            "No es par ni impar, porque tiene valor absoluto."
+        ],
+        "correct_option": "Es impar y creciente en todo $\\mathbb{R}$.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-561034241f",
+        "content": "La gráfica de $f$ tiene un máximo en el punto $(1,\\ 4)$. ¿Qué le pasa a ese punto en la gráfica de $g(x)=-2\\,f(x-3)+1$?",
+        "difficulty": 1100,
+        "topic": "Funciones",
+        "subtopic": "transformaciones de gráficas",
+        "options": [
+            "Pasa a $(-2,\\ -7)$ y se vuelve un mínimo.",
+            "Pasa a $(4,\\ -10)$ y se vuelve un mínimo.",
+            "Pasa a $(4,\\ -7)$ y sigue siendo un máximo.",
+            "Pasa a $(4,\\ -7)$ y se vuelve un mínimo."
+        ],
+        "correct_option": "Pasa a $(4,\\ -7)$ y se vuelve un mínimo.",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-45d9ac66ff",
+        "content": "Sea $f(x)=\\dfrac{2x+1}{x-3}$, con $x\\ne3$. ¿Cuál es su inversa y para qué valores está definida?",
+        "difficulty": 1200,
+        "topic": "Funciones",
+        "subtopic": "composición e inversa",
+        "options": [
+            "$f^{-1}(x)=\\dfrac{x-3}{2x+1}$, para $x\\ne-\\tfrac12$",
+            "$f^{-1}(x)=\\dfrac{3x+1}{x-2}$, para $x\\ne2$",
+            "$f^{-1}(x)=\\dfrac{3x+1}{x-2}$, para $x\\ne3$",
+            "$f^{-1}(x)=\\dfrac{3x-1}{x+2}$, para $x\\ne-2$"
+        ],
+        "correct_option": "$f^{-1}(x)=\\dfrac{3x+1}{x-2}$, para $x\\ne2$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
         "id": "OLI11-PC11-df0cea448a",
         "content": "Una tabla contiene, en este orden, $\\sqrt{64}$, $0{,}\\overline{12}$ y $\\pi$. ¿Cómo se clasifican como racionales o irracionales?",
         "difficulty": 750,

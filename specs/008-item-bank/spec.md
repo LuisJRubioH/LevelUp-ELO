@@ -110,6 +110,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **OP** | The olympiad's own practice questions (encargo 04: number theory, counting and probability, geometry, algebra and functions, logic) enter Olimpiada 10.° and 11.° through the olympiad generator, batch by batch, each key reviewed by the planner: not reserved, with an id from the question itself, on the encargo's closed lists, a question with a doubt waiting outside; both grades complete: in each, 25 questions each of number theory, counting and probability, geometry, and algebra and functions, and 15 of logic | closed |
 | **RC** | The content map's first cycle (MAPA_CONTENIDO_10_11.md § 4–5): rate of change in 10.° and 11.° — new questions for the four empty subtopics «modelación de fenómenos periódicos» and «razón de cambio» (10.°), «tasa media e instantánea» and «gráfica a partir de la derivada» (11.°), each reaching its map goal with at least two items of difficulty ≥ 1100 and at most half of the new ones routine; written by the planner, every key checked by computation; no change to a generator | closed |
 | **EL** | The content map's second cycle: two of 11.°'s empty subtopics, «exponencial y logarítmica» (C11.F5) and «sucesiones y aproximación» (C11.L1) — new questions reaching each map goal with at least three items of difficulty ≥ 1100 and at most half routine; written by the planner, every key checked by computation; no change to a generator (Olimpiada 11.° copies the «Funciones» ones, O11) | closed |
+| **PE** | The content map's third cycle: 11.°'s last empty subtopics of priority 1, «coordenadas polares» (C11.F6) and «error y precisión» (C11.L2) — new questions reaching each map goal with at least three items of difficulty ≥ 1100 and at most half routine — and one new item of difficulty ≥ 1100 in each inherited subtopic of «Funciones» and «Límites y continuidad» that had none; written by the planner, every key checked by computation; no change to a generator (Olimpiada 11.° copies the «Funciones» ones, O11) | closed |
 | **FC** | The content cards of the 10.° and 11.° map (`Implementacion/fichas_10_11/`: short explanation, worked example, typical error of one subtopic) reach the student: the course map lists each topic's cards, a card opens in a screen of its own, and a practice item answered wrong offers its subtopic's card; read from the files, checked against the map's closed lists, never storing anything | closed |
 | **IM** | The olympiad's unseen questions imported by the admin from the committee's JSON file and images, without a change to the repository: each in the olympiad course of its grade, reserved; reviewed before anything is stored; stored in one transaction, the same file twice storing nothing; additive `items.imported_at`, `items.imported_by` and `imported_item_images` (both engines, `SCHEMA_VERSION` 18) | closed |
 
@@ -339,6 +340,17 @@ request that completes a delivery marks it closed and fills all its rows.
   two), at most half routine, and encargo 03's shares per topic (each difficulty band a fifth).
 - Same path as RC: encargo 03's files (`funciones_01`, `limites_01`), the error catalogue and the
   checker gain the two topics, FR-077 and FR-072 unchanged.
+
+### Session 2026-12-10 (delivery PE)
+
+- Which questions? → the last subtopics of the map's priority 1 (§ 4) still at zero: C11.F6
+  «coordenadas polares» (7 questions, goal 6, with the map's notion of spherical coordinates) and
+  C11.L2 «error y precisión» (7, goal 6).
+- And the inherited ones? → the coordinator asked, if it fitted, for hard items in the «Funciones»
+  and «Límites» subtopics that had none (map § 4, priority 3): one item ≥ 1100 each in C11.F1–F4 and
+  C11.L3–L5, with a demand tag; the inherited items keep theirs untouched.
+- Same path as EL: new files `funciones_02` and `limites_02`; the error catalogue gains the nine
+  subtopics' errors and the checker their quotas; FR-077 and FR-072 unchanged.
 
 ### Session 2026-12-10 (delivery FC)
 
@@ -661,6 +673,23 @@ difficulties and their demand tags.
    «sucesiones y aproximación» are counted, **Then** each holds at least its map goal of live
    items, at least three of difficulty ≥ 1100, all with a demand tag, at most half «Rutina».
 
+### User Story 18 - Polar coordinates, error and precision, and hard items in 11.° (Priority: P1) — PE
+
+**Why this priority**: the content map's third cycle closes its priority 1 in 11.°; DBA 4 and 6 ask
+for both subtopics, and the bank had no item of either nor a hard item in seven inherited ones.
+
+**Independent Test**: count the live items of the nine subtopics in the committed bank, their
+difficulties and their demand tags.
+
+**Acceptance Scenarios**:
+
+1. **US18-AS1** — **Given** the committed bank, **When** «coordenadas polares» and «error y
+   precisión» are counted, **Then** each holds at least its map goal of live items, at least three
+   of difficulty ≥ 1100, all with a demand tag, at most half «Rutina»; and each of «dominio y
+   rango», «clasificación y propiedades», «transformaciones de gráficas», «composición e inversa»,
+   «cálculo de límites», «límites al infinito y asíntotas» and «continuidad» holds at least one
+   live item of difficulty ≥ 1100.
+
 ### User Story 19 - A card to read before and after a mistake (Priority: P1) — FC
 
 **Why this priority**: the map's «contenido complementario» front: six cards were written and no
@@ -969,6 +998,13 @@ card and a practice item of that subtopic.
   aproximación» shall each hold at least 6 live items (the map's goals), at least three of
   difficulty ≥ 1100, every one a new question (`PC11-` with a demand tag), at most half «Rutina».
 
+**Polar coordinates and error and precision, the content map's third cycle (PE)**
+
+- **FR-084** [CHANGE]: In `precalculo_calculo`, «coordenadas polares» and «error y precisión» shall
+  each hold at least 6 live items (the map's goals), at least three of difficulty ≥ 1100, every one
+  a new question (`PC11-` with a demand tag), at most half «Rutina»; and every other subtopic of
+  «Funciones» and «Límites y continuidad» shall hold at least one live item of difficulty ≥ 1100.
+
 **Content cards of the 10.° and 11.° map (FC)**
 
 - **FR-085** [CHANGE]: Each file `Implementacion/fichas_10_11/<id>_<slug>.md` other than the README
@@ -1190,6 +1226,8 @@ closes their delivery.
 | US16-AS1 | RC | `tests/unit/scripts/test_spec008_tg_bank.py::test_spec008_rc_rate_of_change_reaches_the_maps_goals_in_10`<br>`tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_rc_rate_of_change_reaches_the_maps_goals_in_11` |
 | FR-083 | EL | `tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_el_exponential_and_sequences_reach_the_maps_goals` |
 | US17-AS1 | EL | `tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_el_exponential_and_sequences_reach_the_maps_goals` |
+| FR-084 | PE | `tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pe_polar_and_error_reach_the_maps_goals` |
+| US18-AS1 | PE | `tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pe_polar_and_error_reach_the_maps_goals` |
 | FR-081 | OP | `tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_a_published_practice_item_never_leaves`<br>`tests/unit/scripts/test_spec008_op_bank.py::test_spec008_op_the_script_writes_the_images_and_checks_them` |
 | FR-085 | FC | `tests/unit/domain/test_spec008_fc_fichas.py::test_spec008_fc_a_ficha_is_read_into_its_sections`<br>`tests/unit/domain/test_spec008_fc_fichas.py::test_spec008_fc_a_ficha_off_the_format_is_refused`<br>`tests/unit/domain/test_spec008_fc_fichas.py::test_spec008_fc_the_file_name_carries_the_id_and_a_subtopic_has_one_ficha`<br>`tests/unit/domain/test_spec008_fc_fichas.py::test_spec008_fc_blocks_keep_paragraphs_lists_and_formulas_apart`<br>`tests/unit/domain/test_spec008_fc_fichas.py::test_spec008_fc_every_committed_ficha_follows_the_format` |
 | FR-086 | FC | `tests/integration/test_spec008_fc_fichas_api.py::test_spec008_fc_the_map_lists_a_topics_fichas` |
