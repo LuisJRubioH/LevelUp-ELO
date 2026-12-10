@@ -1,4 +1,4 @@
-"""Spec 008 delivery SM (FR-093 … FR-096): the new questions of the Semillero courses of 10.° and
+"""Spec 008 delivery SM (FR-098 … FR-101): the new questions of the Semillero courses of 10.° and
 11.°, their generator and their goals."""
 
 from __future__ import annotations
@@ -67,7 +67,7 @@ def _sources() -> dict[str, list[dict]]:
 
 
 def test_spec008_sm_hand_items_first_then_the_new_questions():
-    """FR-094, US21-AS1: the hand-written items stay first, as written; each new question follows
+    """FR-099, US22-AS1: the hand-written items stay first, as written; each new question follows
     as `SEM<g>-<hash>` with its topic, subtopic and demand tag, without its solution."""
     hand = [_hand("as_10_01"), _hand("as_10_02", retired=True)]
     bank, problems, waiting = compose(
@@ -88,7 +88,7 @@ def test_spec008_sm_hand_items_first_then_the_new_questions():
 
 
 def test_spec008_sm_a_question_off_the_lists_or_the_template_is_refused():
-    """FR-093: the closed lists, the four options, the three named errors, the solution; a
+    """FR-098: the closed lists, the four options, the three named errors, the solution; a
     question with a doubt waits outside the bank; a source file outside the name rule is not read.
     """
     cases = {
@@ -116,7 +116,7 @@ def test_spec008_sm_a_question_off_the_lists_or_the_template_is_refused():
 
 
 def test_spec008_sm_a_published_question_never_leaves_the_bank():
-    """FR-094 (FR-011): a published SEM id no source yields any more stays, retired, as it was; one
+    """FR-099 (FR-011): a published SEM id no source yields any more stays, retired, as it was; one
     the bank does not hold either is a problem."""
     first, _, _ = compose(COURSE, [], [("algebra_semillero_10_01.json", [_question()])], [])
     ident = first[0]["id"]
@@ -127,7 +127,7 @@ def test_spec008_sm_a_published_question_never_leaves_the_bank():
 
 
 def test_spec008_sm_the_committed_banks_are_the_generators_output():
-    """FR-094: every Semillero bank of 10.° and 11.° is, byte for byte, what the generator writes."""
+    """FR-099: every Semillero bank of 10.° and 11.° is, byte for byte, what the generator writes."""
     texts, problems, waiting, _goals = script.build()
     assert problems == [] and waiting == []
     assert set(texts) == set(TOPICS)
@@ -136,7 +136,7 @@ def test_spec008_sm_the_committed_banks_are_the_generators_output():
 
 
 def test_spec008_sm_each_course_reaches_its_goals():
-    """FR-095, US21-AS1: each of the twelve courses has at least 12 new questions — every
+    """FR-100, US22-AS1: each of the twelve courses has at least 12 new questions — every
     difficulty band at least a fifth, interpretation and argumentation at least 20 %, modelling at
     least 10 %, at most half routine — and each new topic at least five live items."""
     sources = _sources()
@@ -150,7 +150,7 @@ def test_spec008_sm_each_course_reaches_its_goals():
 
 
 def test_spec008_sm_no_new_question_repeats_one_already_written():
-    """FR-096: no new question repeats a statement of any bank or source — the olympiad's own
+    """FR-101: no new question repeats a statement of any bank or source — the olympiad's own
     practice questions (encargo 04) included — nor another new question."""
     ours = [_norm(q["content"]) for qs in _sources().values() for q in qs]
     assert len(ours) == len(set(ours))
@@ -174,7 +174,7 @@ def test_spec008_sm_no_new_question_repeats_one_already_written():
 
 
 def test_spec008_sm_the_olympiads_copy_the_new_questions():
-    """US21-AS2 (FR-038): Olimpiada 10.° and 11.° hold a copy of each new question of their grade."""
+    """US22-AS2 (FR-038): Olimpiada 10.° and 11.° hold a copy of each new question of their grade."""
     for grade in ("10", "11"):
         olympiad = json.loads(
             (script.BANKS / f"olimpiada_{grade}.json").read_text(encoding="utf-8")

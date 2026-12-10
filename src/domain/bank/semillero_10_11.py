@@ -1,4 +1,4 @@
-"""Spec 008 delivery SM (FR-093 … FR-096): the planner's new questions for the Semillero courses of
+"""Spec 008 delivery SM (FR-098 … FR-101): the planner's new questions for the Semillero courses of
 10.° and 11.°.
 
 The twelve Semillero courses of 10.° and 11.° (`<subject>_semillero_<g>`, one per subject of
@@ -91,7 +91,7 @@ TOPICS: dict[str, dict[str, tuple[str, ...]]] = {
     },
 }  # fmt: skip
 
-# The goals each course's new questions reach (FR-095), the rules of check_encargo_03 --final.
+# The goals each course's new questions reach (FR-100), the rules of check_encargo_03 --final.
 MIN_NEW = 12
 MIN_PER_TOPIC = 5
 SHARES = {"interpretacion": 0.2, "argumentacion": 0.2, "modelacion": 0.1}
@@ -261,7 +261,7 @@ def band(difficulty: int) -> int:
 
 
 def goal_problems(course: str, questions: list[dict]) -> list[str]:
-    """What a course's live new questions (source form) still miss of FR-095's goals."""
+    """What a course's live new questions (source form) still miss of FR-100's goals."""
     live = [q for q in questions if not q.get("retired") and not q.get("duda")]
     n = len(live)
     problems = []

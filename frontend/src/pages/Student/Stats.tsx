@@ -142,7 +142,10 @@ export function Stats() {
       {/* Resumen top */}
       <div className="sp-stat-grid">
         <div className="sp-card sp-stat">
-          <div className="v">{stats.display_rating ?? t("rating.pending")}</div>
+          {/* Sin rating: el estado en letra de etiqueta, no en tamaño de cifra (QA 2026-12-09 #13). */}
+          <div className={stats.display_rating == null ? "v pending" : "v"}>
+            {stats.display_rating ?? t("rating.pending")}
+          </div>
           <div className="l">{t("stats.globalElo")}</div>
         </div>
         <div className="sp-card sp-stat">
@@ -179,7 +182,9 @@ export function Stats() {
                 </span>
                 <span className="val">
                   {c.display_rating ?? t("rating.pending")}
-                  {c.rank_label && <span className="sp-mute text-xs"> · {c.rank_label}</span>}
+                  {c.display_rating != null && c.rank_label && (
+                    <span className="sp-mute text-xs"> · {c.rank_label}</span>
+                  )}
                 </span>
               </div>
             ))}

@@ -2,7 +2,7 @@
 
 ## Phase 1 — Tests first
 
-- [x] T001 [FR-093, FR-094, FR-095, FR-096, US21-AS1, US21-AS2] `tests/unit/scripts/test_spec008_sm_bank.py`:
+- [x] T001 [FR-098, FR-099, FR-100, FR-101, US22-AS1, US22-AS2] `tests/unit/scripts/test_spec008_sm_bank.py`:
   hand items first and verbatim, a new question's id and tag, the template's checks, a doubt
   waiting, a published id staying, the committed banks as the generator's output, the goals per
   course, no repeated statement, the olympiads' copies.

@@ -72,7 +72,7 @@ python scripts/build_olympiad_bank.py --check   # if items/ changed (spec 008 FR
 python scripts/build_saber11_bank.py --check    # if items/ changed (spec 008 FR-064)
 python scripts/build_precalculo_bank.py --check  # if items/ changed (spec 008 FR-072)
 python scripts/build_trigonometria_bank.py --check  # if items/ changed (spec 008 FR-076)
-python scripts/build_semillero_bank.py --check   # if items/ changed (spec 008 FR-094)
+python scripts/build_semillero_bank.py --check   # if items/ changed (spec 008 FR-099)
 cd frontend && pnpm run build            # if frontend/ changed
 python scripts/check_traceability.py     # if specs/ or a test it cites changed (--run: also runs them)
 black --check --line-length=100 src/ tests/ scripts/

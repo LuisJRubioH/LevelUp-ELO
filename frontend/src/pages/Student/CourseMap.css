@@ -55,7 +55,7 @@ html.light .lue-map {
 .lue-map .lm-iconbtn:hover { background: var(--surface-3); border-color: var(--accent-2); }
 .lue-map .lm-iconbtn:active { transform: scale(.94); }
 .lue-map .lm-title { display: flex; flex-direction: column; gap: 4px; margin-right: auto; min-width: 0; }
-.lue-map .lm-kicker { font-family: var(--font-pixel); font-size: 7.5px; letter-spacing: .07em; color: var(--accent-2); text-transform: uppercase; }
+.lue-map .lm-kicker { font-family: var(--font-pixel); font-size: 7.5px; letter-spacing: .07em; color: var(--accent-2); }
 .lue-map .lm-h { font-family: var(--font-display); font-weight: 700; font-size: 24px; letter-spacing: -.025em; line-height: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .lue-map .lm-prog { width: 220px; flex: none; }
 .lue-map .lm-prog-top { display: flex; justify-content: space-between; font-size: 12px; color: var(--dim); margin-bottom: 7px; }
@@ -199,6 +199,63 @@ html.light .lue-map .lm-stage::before { background-image: url("/map-path-light.w
   display: block; font-size: 10.5px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase;
   color: var(--accent-2); margin-bottom: 2px;
 }
+
+/* ============================================================ RUTA 10.° Y 11.°
+   Spec 008 RM (FR-096): la ruta del mapa de contenido sobre el mismo sendero. Un cartel por
+   unidad ocupa casilla y media del sendero (GAP), con sitio para la bandera del paso siguiente. */
+.lue-map .lm-route-note {
+  position: relative; z-index: 4; max-width: 340px; margin: 10px auto 0; padding: 0 16px;
+  text-align: center; font-size: 12.5px; line-height: 1.4; color: var(--dim);
+}
+/* el cartel queda bajo los nodos y sus banderas */
+.lue-map .map-nodes .node-anchor { z-index: 2; }
+.lue-map .lm-unit {
+  position: absolute; left: 50%; transform: translate(-50%, -50%); z-index: 1;
+  width: min(300px, calc(100% - 32px)); padding: 10px 16px; border-radius: 14px; text-align: center;
+  background: color-mix(in srgb, var(--surface) 92%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent-2) 45%, var(--border-strong));
+  box-shadow: 0 12px 28px -16px rgba(0,0,0,.6), inset 0 -3px 0 color-mix(in srgb, var(--accent-2) 30%, transparent);
+  backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+}
+.lue-map .lm-unit-k { display: block; font-family: var(--font-pixel); font-size: 8px; letter-spacing: .04em; color: var(--accent-2); margin-bottom: 6px; }
+.lue-map .lm-unit-t { display: block; font-family: var(--font-display); font-weight: 700; font-size: 15px; line-height: 1.2; text-wrap: balance; }
+/* una lección de entrada se distingue por su disco teal aunque esté disponible */
+.lue-map .node.lesson.available .disc { color: var(--accent-2); border-color: color-mix(in srgb, var(--accent-2) 55%, transparent); }
+
+/* hoja de un paso: abajo en el celular, centrada en pantallas anchas */
+.lue-map.lm-sheet-layer { display: block; min-height: 0; }
+.lm-sheet-scrim {
+  position: fixed; inset: 0; z-index: 1000; display: flex; align-items: flex-end; justify-content: center;
+  background: rgba(5,5,10,.55);
+}
+.lue-map .lm-sheet {
+  width: min(520px, 100%); max-height: 86vh; overflow-y: auto;
+  padding: 22px 22px calc(22px + env(safe-area-inset-bottom)); border-radius: 22px 22px 0 0;
+  background: var(--surface); border: 1px solid var(--border-strong); border-bottom: none;
+  box-shadow: 0 -18px 40px -20px rgba(0,0,0,.7); color: var(--text);
+}
+@media (min-width: 701px) { .lm-sheet-scrim { align-items: center; } .lue-map .lm-sheet { border-radius: 22px; border-bottom: 1px solid var(--border-strong); } }
+.lue-map .lm-sheet-k { font-family: var(--font-display); font-weight: 600; font-size: 13px; color: var(--accent-2); }
+.lue-map .lm-sheet h2 { font-family: var(--font-display); font-weight: 700; font-size: 22px; letter-spacing: -.02em; margin: 10px 0 14px; }
+.lue-map .lm-sheet h3 { font-size: 12px; font-weight: 600; color: var(--mute); margin: 14px 0 4px; letter-spacing: .02em; }
+.lue-map .lm-sheet p { margin: 0; font-size: 14.5px; line-height: 1.5; color: var(--dim); }
+.lue-map .lm-sheet .lm-sheet-stat {
+  margin-top: 16px; padding: 12px 14px; border-radius: 12px; background: var(--surface-2);
+  border: 1px solid var(--border); color: var(--text); font-size: 14px;
+}
+.lue-map .lm-sheet-stat.completed { border-color: color-mix(in srgb, var(--accent-2) 55%, var(--border)); }
+.lue-map .lm-sheet-stat small { display: block; margin-top: 4px; font-size: 12px; color: var(--mute); }
+.lue-map .lm-sheet-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.lue-map .lm-sheet-btn {
+  flex: 1 1 140px; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 46px; padding: 0 16px; border-radius: 12px; cursor: pointer;
+  font-family: var(--font-display); font-weight: 700; font-size: 15px;
+  background: var(--surface-3); color: var(--text); border: 1px solid var(--border-strong);
+}
+.lue-map .lm-sheet-btn svg { width: 18px; height: 18px; }
+.lue-map .lm-sheet-btn.primary { background: var(--accent-2); color: #06201c; border-color: transparent; }
+.lue-map .lm-sheet-btn.ghost { flex-basis: 100%; background: transparent; border-color: transparent; color: var(--dim); min-height: 38px; }
+.lue-map .lm-sheet-btn:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 2px; }
 
 /* ============================================================ RESPONSIVE */
 @media (max-width: 700px) {

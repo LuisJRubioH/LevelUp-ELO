@@ -1,0 +1,200 @@
+"""Spec 008 delivery RM (FR-093, FR-094): the route of the 10.° and 11.° map, read and walked.
+
+The route is the map's own order (`Implementacion/MAPA_CONTENIDO_10_11.md` § 3); a step's state
+comes from the student's answers of its subtopic, and nothing is ever locked.
+"""
+
+import re
+
+import pytest
+
+from api.ruta import MAP_FILE, routes
+from src.domain.bank.mapa_10_11 import MAPS, PRECALCULO, TRIGONOMETRIA
+from src.domain.bank.ruta_10_11 import (
+    DONE_ANSWERS,
+    RouteError,
+    clean_objective,
+    parse_route,
+    route_steps,
+)
+
+
+def _map(rows_10: str, rows_11: str) -> str:
+    """A small map with the same shape as § 3 (every closed subtopic, to pass the checks)."""
+    return f"""# Mapa
+
+## 2. Convenciones
+
+| Id | Subtema | Objetivo | Prerreq. | Hay |
+|---|---|---|---|---|
+| T10.Z9 | no es de § 3 | nada | — | 0 |
+
+## 3. El mapa
+
+### 10.° — Trigonometría y Geometría Analítica
+
+**N1 · Primera unidad** (periodo 1)
+
+| Id | Subtema | Objetivo: el estudiante… | Prerreq. | Hay |
+|---|---|---|---|---|
+{rows_10}
+
+### 11.° — Precálculo y cálculo
+
+**N1 · Reales** (periodo 1)
+
+| Id | Apartado | Objetivo: el estudiante… | Viene de | Lo usa |
+|---|---|---|---|---|
+| C11.R0 | repaso | reduce términos (DBA 1) | ALG-N1 (O01–O04) | C11.R4 |
+
+| Id | Subtema | Objetivo: el estudiante… | Prerreq. | Hay |
+|---|---|---|---|---|
+{rows_11}
+
+### Olimpiada 10.° y 11.°
+
+## 4. Brechas
+
+| Subtema | Falta |
+|---|---|
+| T10.F3 modelación · T10.F4 | 8 |
+"""
+
+
+def _rows(course: str, prefix: str, skip: str = "", extra: str = "") -> str:
+    rows = []
+    n = 0
+    for subtopics in MAPS[course][1].values():
+        for sub in subtopics:
+            if sub == skip:
+                continue
+            n += 1
+            prereq = f"{prefix}.X{n - 1}" if n > 1 else "ALG proporciones"
+            rows.append(f"| {prefix}.X{n} | {sub} | hace algo con {sub} (DBA 4) | {prereq} | 1 |")
+    return "\n".join(rows + ([extra] if extra else []))
+
+
+def _good() -> str:
+    return _map(_rows(TRIGONOMETRIA, "T10"), _rows(PRECALCULO, "C11"))
+
+
+def test_spec008_rm_the_route_is_read_in_the_maps_order():
+    """FR-093: each row of § 3 is a step in the document's order, under its unit; an «Apartado»
+    row is a lesson; tables outside § 3 are not read."""
+    route = parse_route(_good())
+    trig = route[TRIGONOMETRIA]
+    closed = [sub for subs in MAPS[TRIGONOMETRIA][1].values() for sub in subs]
+    assert [s.subtopic for s in trig] == closed
+    assert {s.unit for s in trig} == {"N1"} and trig[0].unit_title == "Primera unidad"
+    assert all(s.kind == "subtopic" for s in trig)
+    assert trig[1].prerequisites == ("T10.X1",) and trig[0].prerequisites == ()
+    pre = route[PRECALCULO]
+    assert pre[0].kind == "lesson" and pre[0].id == "C11.R0" and pre[0].subtopic == ""
+    assert pre[1].topic == "Números reales y desigualdades"
+    assert "T10.Z9" not in {s.id for steps in route.values() for s in steps}
+
+
+def test_spec008_rm_a_route_off_the_closed_lists_is_refused():
+    """FR-093: a missing, repeated or unknown subtopic, or a prerequisite that is no step, fails."""
+    with pytest.raises(RouteError, match="faltan"):
+        parse_route(_map(_rows(TRIGONOMETRIA, "T10", skip="elipse"), _rows(PRECALCULO, "C11")))
+    twice = "| T10.X99 | elipse | otra vez | — | 1 |"
+    with pytest.raises(RouteError, match="repetidos"):
+        parse_route(_map(_rows(TRIGONOMETRIA, "T10", extra=twice), _rows(PRECALCULO, "C11")))
+    unknown = "| T10.X98 | trigonometría esférica | nada | — | 0 |"
+    with pytest.raises(RouteError, match="listas cerradas"):
+        parse_route(_map(_rows(TRIGONOMETRIA, "T10", extra=unknown), _rows(PRECALCULO, "C11")))
+    orphan = "| T10.X97 | elipse | nada | T10.Q1 | 0 |"
+    with pytest.raises(RouteError, match="prerrequisitos|repetidos"):
+        parse_route(_map(_rows(TRIGONOMETRIA, "T10", extra=orphan), _rows(PRECALCULO, "C11")))
+
+
+def test_spec008_rm_the_committed_map_holds_every_subtopic_once():
+    """FR-093: the committed map reads; each course walks every subtopic of its closed lists once,
+    and 11.° has its two entry lessons, before inequalities and before limits."""
+    route = parse_route(MAP_FILE.read_text(encoding="utf-8"))
+    assert route == routes()
+    for course, steps in route.items():
+        closed = {sub for subs in MAPS[course][1].values() for sub in subs}
+        named = [s.subtopic for s in steps if s.kind == "subtopic"]
+        assert sorted(named) == sorted(closed)
+        assert {s.unit for s in steps} == {"N1", "N2", "N3", "N4"}
+    ids = [s.id for s in route[PRECALCULO]]
+    assert ids.index("C11.R0") < ids.index("C11.R4")
+    assert ids.index("C11.L0") < ids.index("C11.L1")
+
+
+def _steps():
+    return parse_route(_good())[PRECALCULO]
+
+
+def _live(steps, *subtopics):
+    return {
+        (s.topic, s.subtopic): 3 for s in steps if s.kind == "subtopic" and s.subtopic in subtopics
+    }
+
+
+def test_spec008_rm_step_states_follow_the_answers():
+    """FR-094: only steps with live items show; a subtopic is done with 5 answers and 70 % right;
+    a lesson once a later step has answers; the first step not done is current; none blocked."""
+    steps = _steps()
+    live = _live(steps, "sistemas numéricos", "intervalos", "valor absoluto")
+    lessons = {"C11.R0": ("Números reales y desigualdades", "Repaso de expresiones")}
+    topic = "Números reales y desigualdades"
+
+    fresh = route_steps(steps, live=live, answers={}, lessons=lessons)
+    assert [r["kind"] for r in fresh] == ["lesson", "subtopic", "subtopic", "subtopic"]
+    assert [r["state"] for r in fresh] == ["current", "available", "available", "available"]
+    assert (
+        fresh[0]["title"] == "Repaso de expresiones" and fresh[1]["title"] == "Sistemas numéricos"
+    )
+
+    answers = {(topic, "sistemas numéricos"): (DONE_ANSWERS, 4)}
+    walked = route_steps(steps, live=live, answers=answers, lessons=lessons)
+    assert [r["state"] for r in walked] == ["completed", "completed", "current", "available"]
+    assert walked[1]["answers"] == DONE_ANSWERS and walked[1]["correct"] == 4
+
+    weak = {(topic, "sistemas numéricos"): (DONE_ANSWERS, 3)}  # 60 %: not yet
+    assert [r["state"] for r in route_steps(steps, live=live, answers=weak, lessons=lessons)] == [
+        "completed",
+        "current",
+        "available",
+        "available",
+    ]
+    preview = route_steps(steps, live=live, answers=answers, lessons=lessons, preview=True)
+    assert {r["state"] for r in preview} == {"available"}
+
+    # a lesson whose topic has no live item, and a subtopic without items, wait off the trail
+    only_limits = {("Límites y continuidad", "continuidad"): 2}
+    rows = route_steps(steps, live=only_limits, answers={}, lessons=lessons)
+    assert [r["subtopic"] for r in rows] == ["continuidad"]
+
+
+def test_spec008_rm_the_student_never_receives_an_internal_code():
+    """FR-094: objectives lose DBA notes and map ids; prerequisites are titles, never ids."""
+    assert clean_objective("halla el dominio (DBA 7) como en T10.F2 (C11.F4)") == (
+        "Halla el dominio como en"
+    )
+    route = routes()
+    from api.ruta import every_step
+
+    for course, steps in route.items():
+        live = {(s.topic, s.subtopic): 1 for s in steps if s.kind == "subtopic"}
+        rows = route_steps(steps, live=live, answers={}, lessons={}, every_step=every_step())
+        for row in rows:
+            shown = " ".join([row["title"], row["objective"], *row["prerequisites"]])
+            assert not re.search(r"(?:T10|C11)\.[A-Z]\d+|DBA", shown), shown
+    pre = {
+        r["subtopic"]: r
+        for r in route_steps(
+            route[PRECALCULO],
+            live={(s.topic, s.subtopic): 1 for s in route[PRECALCULO] if s.kind == "subtopic"},
+            answers={},
+            lessons={},
+            every_step=every_step(),
+        )
+    }
+    assert pre["transformaciones de gráficas"]["prerequisites"] == [
+        "Clasificación y propiedades",
+        "Gráficas y transformaciones (10.°)",
+    ]

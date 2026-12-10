@@ -457,12 +457,12 @@ export function Home() {
       <div className="marquee" aria-hidden="true">
         <div className="marquee-track">
           <span>
-            ÁLGEBRA · CÁLCULO · GEOMETRÍA · TRIGONOMETRÍA · PROBABILIDAD · ARITMÉTICA · LÓGICA ·
-            COMBINATORIA · ÁLGEBRA LINEAL ·{" "}
+            Álgebra · Cálculo · Geometría · Trigonometría · Probabilidad · Aritmética · Lógica ·
+            Combinatoria · Álgebra lineal ·{" "}
           </span>
           <span>
-            ÁLGEBRA · CÁLCULO · GEOMETRÍA · TRIGONOMETRÍA · PROBABILIDAD · ARITMÉTICA · LÓGICA ·
-            COMBINATORIA · ÁLGEBRA LINEAL ·{" "}
+            Álgebra · Cálculo · Geometría · Trigonometría · Probabilidad · Aritmética · Lógica ·
+            Combinatoria · Álgebra lineal ·{" "}
           </span>
         </div>
       </div>
@@ -795,7 +795,7 @@ export function Home() {
             </div>
             <div className="teach-visual" style={{ position: "relative", zIndex: 1 }}>
               <div className="tv-head">
-                <span className="pixel">{t({ es: "ELO POR TÓPICO", en: "ELO BY TOPIC" })}</span>
+                <span className="pixel">{t({ es: "ELO por tópico", en: "ELO by topic" })}</span>
                 <span className="pixel" style={{ color: "var(--accent-2)" }}>
                   9° A
                 </span>

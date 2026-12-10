@@ -21,6 +21,32 @@ const es = {
     import: "Importar estudiantes",
   },
 
+  // ── Shell de las consolas (estudiante y docente) ─────────────────────────────
+  shell: {
+    studentPractice: "Practicar",
+    studentCourses: "Materias",
+    studentProgress: "Progreso",
+    studentLeague: "Liga",
+    studentExams: "Exámenes",
+    studentProcedure: "Procedimiento",
+    studentMap: "Mapa",
+    teacherGroups: "Grupos",
+    teacherProcedures: "Procedimientos",
+    teacherExams: "Exámenes",
+    teacherExport: "Exportar datos",
+    closeMenu: "Cerrar menú",
+    aiKey: "Key",
+    aiKeyOwn: "Tuya",
+    aiKeySystem: "Del sistema",
+    aiKeyPlaceholder: "Tu API key (opcional)",
+    roleStudent: "Estudiante",
+    roleTeacher: "Docente",
+    lightMode: "☀️ Modo claro",
+    darkMode: "🌙 Modo oscuro",
+    myName: "Mi nombre",
+    changePassword: "Cambiar contraseña",
+  },
+
   // ── Login ────────────────────────────────────────────────────────────────────
   login: {
     title: "Iniciar sesión",
@@ -225,6 +251,25 @@ const es = {
       wakingKatia: "Despertando a KatIA…",
       noQuestion: "KatIA no encontró una pregunta de este curso para guiarte.",
       lessonsTitle: "Lecciones",
+    },
+    // Spec 008 RM (FR-096): la ruta de 10.° y 11.°, en el orden del mapa de contenido.
+    route: {
+      progress: "{{done}} de {{total}} pasos",
+      unit: "Unidad {{n}}",
+      lessonTag: "Lección",
+      sheetAria: "Detalle del paso",
+      goal: "Lo que vas a lograr",
+      before: "Conviene haber visto antes",
+      answers: "Respuestas: {{answers}} · correctas: {{correct}}.",
+      noAnswers: "Aún no has practicado este subtema.",
+      doneRule: "Se completa con {{n}} respuestas y al menos 70 % correctas.",
+      done: "¡Paso completado! Puedes seguir practicándolo cuando quieras.",
+      practice: "Practicar",
+      readCard: "Leer la ficha",
+      close: "Cerrar",
+      free: "Puedes recorrer los pasos en el orden que quieras; la ruta te sugiere el siguiente.",
+      practiceTitle: "Práctica por tema",
+      practiceSubtitle: "Refuerzo opcional por tema completo, con tu ELO de cada tema.",
     },
   },
 

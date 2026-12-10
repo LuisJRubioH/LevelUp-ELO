@@ -116,7 +116,7 @@ html.light .lue-auth .auth-logo-dark { display: none; }
 .lue-auth .auth-form > .social-row { margin-top: 11px; }
 .lue-auth .auth-form > .auth-switch { margin-top: 16px; }
 .lue-auth .auth-eyebrow {
-  font-family: var(--font-pixel); font-size: 9px; letter-spacing: .04em; text-transform: uppercase;
+  font-family: var(--font-pixel); font-size: 9px; letter-spacing: .04em;
   color: var(--accent-2); display: inline-flex; align-items: center; gap: 9px; margin-bottom: 14px;
 }
 .lue-auth .auth-eyebrow::before { content: ""; width: 18px; height: 2px; background: var(--accent-2); }

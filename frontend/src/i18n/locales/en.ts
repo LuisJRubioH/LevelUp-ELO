@@ -23,6 +23,32 @@ const en: TranslationKeys = {
     import: "Import students",
   },
 
+  // ── Console shell (student and teacher) ──────────────────────────────────────
+  shell: {
+    studentPractice: "Practice",
+    studentCourses: "Subjects",
+    studentProgress: "Progress",
+    studentLeague: "League",
+    studentExams: "Exams",
+    studentProcedure: "Procedure",
+    studentMap: "Map",
+    teacherGroups: "Groups",
+    teacherProcedures: "Procedures",
+    teacherExams: "Exams",
+    teacherExport: "Export data",
+    closeMenu: "Close menu",
+    aiKey: "Key",
+    aiKeyOwn: "Yours",
+    aiKeySystem: "System's",
+    aiKeyPlaceholder: "Your API key (optional)",
+    roleStudent: "Student",
+    roleTeacher: "Teacher",
+    lightMode: "☀️ Light mode",
+    darkMode: "🌙 Dark mode",
+    myName: "My name",
+    changePassword: "Change password",
+  },
+
   // ── Login ────────────────────────────────────────────────────────────────────
   login: {
     title: "Sign in",
@@ -227,6 +253,25 @@ const en: TranslationKeys = {
       wakingKatia: "Waking KatIA up…",
       noQuestion: "KatIA couldn't find a question from this course to guide you.",
       lessonsTitle: "Lessons",
+    },
+    // Spec 008 RM (FR-096): the 10.° and 11.° route, in the content map's order.
+    route: {
+      progress: "{{done}} of {{total}} steps",
+      unit: "Unit {{n}}",
+      lessonTag: "Lesson",
+      sheetAria: "Step details",
+      goal: "What you will be able to do",
+      before: "Good to have seen first",
+      answers: "Answers: {{answers}} · right: {{correct}}.",
+      noAnswers: "You have not practised this subtopic yet.",
+      doneRule: "Done with {{n}} answers and at least 70 % right.",
+      done: "Step done! You can keep practising it whenever you like.",
+      practice: "Practise",
+      readCard: "Read the card",
+      close: "Close",
+      free: "Walk the steps in any order you like; the route suggests the next one.",
+      practiceTitle: "Practice by topic",
+      practiceSubtitle: "Optional practice of a whole topic, with your rating in each.",
     },
   },
 

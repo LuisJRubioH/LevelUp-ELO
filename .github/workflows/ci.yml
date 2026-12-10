@@ -55,7 +55,7 @@ jobs:
       - name: Banco de Trigonometría y Geometría Analítica igual a su generador
         run: python scripts/build_trigonometria_bank.py --check
 
-      # Spec 008 FR-094 (delivery SM): the new questions of Semillero 10.° and 11.° are their
+      # Spec 008 FR-099 (delivery SM): the new questions of Semillero 10.° and 11.° are their
       # generator's output.
       - name: Bancos Semillero 10.° y 11.° iguales a su generador
         run: python scripts/build_semillero_bank.py --check

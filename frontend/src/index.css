@@ -1,4 +1,5 @@
-/* Fuente pixel-art para KatIA y badges de rango */
+/* Fuente pixel-art para KatIA y badges de rango. Sus mayúsculas con tilde salen encogidas:
+   con --font-pixel, texto en tipo oración y nunca text-transform: uppercase (DESIGN.md § 3). */
 @import url("https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap");
 
 @import "tailwindcss";

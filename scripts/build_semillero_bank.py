@@ -1,5 +1,5 @@
 """Arma las preguntas nuevas de los cursos Semillero de 10.° y 11.° (spec 008 entrega SM,
-FR-093 … FR-096).
+FR-098 … FR-101).
 
 Cada curso `items/bank/semillero/<materia>_semillero_<g>.json` (g = 10, 11) guarda primero sus
 ítems escritos a mano, tal cual (se corrigen ahí), y después las preguntas nuevas de
@@ -97,7 +97,7 @@ def main() -> int:
             print(
                 f"ERROR  {course}.json no es la salida del generador: regenera con "
                 "`python scripts/build_semillero_bank.py`; los ítems SEM no se editan a mano "
-                "(spec 008 FR-094)"
+                "(spec 008 FR-099)"
             )
         if not stale:
             total = sum(len(json.loads(t)) for t in texts.values())

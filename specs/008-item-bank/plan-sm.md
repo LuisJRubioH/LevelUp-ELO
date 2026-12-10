@@ -12,7 +12,7 @@ generator's output, as TG and PC did, so a later batch needs no hand edit.
 
 | Principle | SM |
 |---|---|
-| Tests first (I) | every FR and US21 scenario has a test (`tests/unit/scripts/test_spec008_sm_bank.py`) |
+| Tests first (I) | every FR and US22 scenario has a test (`tests/unit/scripts/test_spec008_sm_bank.py`) |
 | Ratings (I, R15) | new items and new topics only: no stored rating moves; the 33 old items keep ids, topics and history |
 | Layers (II, R2) | composition and goals are domain (`semillero_10_11.py`, pure); the script reads and writes files |
 | Dual database (IV, R1) | no repository or schema change |
@@ -30,7 +30,7 @@ generator's output, as TG and PC did, so a later batch needs no hand edit.
   there; the generator rewrites only the `SEM<g>-` part. Twelve base files would add a second place
   to correct an item for no gain.
 - **The script** (`scripts/build_semillero_bank.py`): writes the twelve banks, prints the goals of
-  FR-095 still missed; `--check` in CI. Then the olympiad generator copies the new items to
+  FR-100 still missed; `--check` in CI. Then the olympiad generator copies the new items to
   Olimpiada 10.° and 11.° (FR-038) and `update_id_manifest.py` records the ids.
 
 ## Content

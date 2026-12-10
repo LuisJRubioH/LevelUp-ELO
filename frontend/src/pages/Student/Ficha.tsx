@@ -48,7 +48,7 @@ export function Ficha() {
             <div className="fp-actions">
               <Button
                 onClick={() => {
-                  startSession(courseId, undefined, data.topic);
+                  startSession(courseId, undefined, data.topic, data.subtopic);
                   navigate("/student");
                 }}
               >
