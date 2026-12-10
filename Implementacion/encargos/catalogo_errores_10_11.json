@@ -1,5 +1,5 @@
 {
- "_nota": "Catálogo de errores nombrados por subtema para el encargo 03 (planeador, 2026-12-08). Etiquetas con el formato de AGENTS.md V2-R18: síntoma_operación. Los genéricos son hábitos de proceso y valen en cualquier subtema.",
+ "_nota": "Catálogo de errores nombrados por subtema para el encargo 03 (planeador, 2026-12-08). Etiquetas con el formato de AGENTS.md V2-R18: síntoma_operación. Los genéricos son hábitos de proceso y valen en cualquier subtema. Encargo 06 (planeador, 2026-12-10): agrega Ángulos y su medida, Identidades y ecuaciones trigonométricas, gráficas y transformaciones y funciones inversas en Funciones trigonométricas, y tres errores en transformaciones de gráficas (11.°).",
  "temas": {
   "Triángulos oblicuángulos": {
    "nivel": "N1",
@@ -476,6 +476,70 @@
       "error": "Ubica el cambio más rápido en los extremos de la oscilación y el más lento en la línea media.",
       "ejemplo": "el péndulo va más rápido arriba"
      }
+    ],
+    "gráficas y transformaciones": [
+     {
+      "etiqueta": "confunde_periodo_con_frecuencia_seno",
+      "error": "Toma el coeficiente b de y = a·sen(bx + c) + d como el periodo (el periodo es 2π/|b|).",
+      "ejemplo": "y = sen 4x → periodo 4"
+     },
+     {
+      "etiqueta": "periodo_con_pi_en_vez_de_2pi_sinusoide",
+      "error": "Calcula el periodo de un seno o un coseno como π/|b|, la regla de la tangente.",
+      "ejemplo": "y = cos 4x → periodo π/4"
+     },
+     {
+      "etiqueta": "intercambia_amplitud_y_nivel_sinusoide",
+      "error": "Toma d como la amplitud y a como el desplazamiento vertical.",
+      "ejemplo": "y = 3 sen x + 2 → amplitud 2"
+     },
+     {
+      "etiqueta": "desfase_sin_dividir_entre_b",
+      "error": "Toma c como el desfase de sen(bx + c) sin dividir entre b.",
+      "ejemplo": "y = sen(2x − π) → desfase π (es π/2)"
+     },
+     {
+      "etiqueta": "traslada_al_lado_contrario_sinusoide",
+      "error": "Lee sen(x − c) con c > 0 como un corrimiento a la izquierda.",
+      "ejemplo": "y = sen(x − π/3) → π/3 a la izquierda"
+     },
+     {
+      "etiqueta": "rango_sin_sumar_el_nivel_sinusoide",
+      "error": "Da el rango [−|a|, |a|] y olvida sumar d.",
+      "ejemplo": "y = 2 sen x + 3 → [−2, 2]"
+     },
+     {
+      "etiqueta": "amplitud_con_signo_sinusoide",
+      "error": "Da una amplitud negativa cuando a < 0.",
+      "ejemplo": "y = −3 cos x → amplitud −3"
+     }
+    ],
+    "funciones inversas": [
+     {
+      "etiqueta": "inversa_leida_como_reciproco",
+      "error": "Lee sen⁻¹ x como 1/sen x.",
+      "ejemplo": "sen⁻¹(1/2) → 2"
+     },
+     {
+      "etiqueta": "inversa_fuera_del_rango_principal",
+      "error": "Da un ángulo fuera del rango principal: [−π/2, π/2] para arcsen y arctan, [0, π] para arccos.",
+      "ejemplo": "arcsen(−1/2) = 7π/6"
+     },
+     {
+      "etiqueta": "arccos_de_negativo_como_negativo",
+      "error": "Cree que arccos(−x) = −arccos x, como en el arcoseno.",
+      "ejemplo": "arccos(−1/2) = −π/3 (es 2π/3)"
+     },
+     {
+      "etiqueta": "inversa_de_la_compuesta_siempre_cancela",
+      "error": "Cree que arcsen(sen x) = x para todo x, aunque x esté fuera del rango principal.",
+      "ejemplo": "arcsen(sen 5π/6) = 5π/6 (es π/6)"
+     },
+     {
+      "etiqueta": "arcsen_y_arccos_intercambiados",
+      "error": "Da el ángulo del seno cuando se pide el del coseno, o al revés.",
+      "ejemplo": "arccos(1/2) = π/6"
+     }
     ]
    }
   },
@@ -822,6 +886,21 @@
       "etiqueta": "transf_reflexion_conserva_extremo",
       "error": "Cree que tras multiplicar por un a negativo un máximo sigue siendo máximo.",
       "ejemplo": "−2f: el máximo sigue siendo máximo"
+     },
+     {
+      "etiqueta": "transf_estiramiento_horizontal_al_reves",
+      "error": "Lee f(bx) con b > 1 como un estiramiento horizontal por b (es una compresión por 1/b).",
+      "ejemplo": "f(2x): el doble de ancha"
+     },
+     {
+      "etiqueta": "transf_reflexion_sobre_el_eje_equivocado",
+      "error": "Lee −f(x) como reflexión sobre el eje y, o f(−x) sobre el eje x.",
+      "ejemplo": "−f(x): se refleja sobre el eje y"
+     },
+     {
+      "etiqueta": "transf_corrimiento_sin_factorizar_b",
+      "error": "En f(bx − c) toma c, y no c/b, como corrimiento horizontal.",
+      "ejemplo": "f(2x − 6): 6 a la derecha (son 3)"
      }
     ],
     "composición e inversa": [
@@ -1090,6 +1169,160 @@
       "etiqueta": "cont_trozos_continuos_basta",
       "error": "Cree que si cada trozo es continuo la función lo es.",
       "ejemplo": "cualquier a"
+     }
+    ]
+   }
+  },
+  "Ángulos y su medida": {
+   "nivel": "N1",
+   "grado": "10",
+   "subtemas": {
+    "arco y sector": [
+     {
+      "etiqueta": "arco_con_angulo_en_grados",
+      "error": "Usa el ángulo en grados en s = rθ o en A = ½r²θ, sin pasarlo a radianes.",
+      "ejemplo": "r = 2, θ = 60° → s = 120"
+     },
+     {
+      "etiqueta": "sector_olvida_el_medio",
+      "error": "Calcula el área del sector como r²θ, sin el factor ½.",
+      "ejemplo": "r = 3, θ = π/3 → A = 3π"
+     },
+     {
+      "etiqueta": "sector_con_radio_sin_cuadrado",
+      "error": "Usa r en vez de r² en el área del sector.",
+      "ejemplo": "r = 3, θ = π/3 → A = π/2"
+     },
+     {
+      "etiqueta": "arco_confundido_con_area_sector",
+      "error": "Da la longitud del arco cuando se pide el área del sector, o al revés.",
+      "ejemplo": "se pide el área y da rθ"
+     }
+    ],
+    "ángulo de referencia y coterminales": [
+     {
+      "etiqueta": "referencia_medida_desde_el_eje_y",
+      "error": "Mide el ángulo de referencia hasta el eje y y no hasta el eje x.",
+      "ejemplo": "120° → 30°"
+     },
+     {
+      "etiqueta": "referencia_con_la_regla_de_otro_cuadrante",
+      "error": "Aplica la resta de otro cuadrante (180° − θ, θ − 180° o 360° − θ) sin mirar dónde cae el ángulo.",
+      "ejemplo": "300° → 300° − 180° = 120°"
+     },
+     {
+      "etiqueta": "coterminal_suma_media_vuelta",
+      "error": "Suma o resta media vuelta (180° o π) en vez de una vuelta entera.",
+      "ejemplo": "50° → 230°; π/3 → 4π/3"
+     },
+     {
+      "etiqueta": "coterminal_no_reduce_todas_las_vueltas",
+      "error": "Quita una sola vuelta a un ángulo de varias vueltas y no llega al intervalo pedido.",
+      "ejemplo": "800° → 440° como coterminal en [0°, 360°)"
+     }
+    ],
+    "velocidad angular": [
+     {
+      "etiqueta": "velocidad_lineal_sin_el_radio",
+      "error": "Toma la velocidad angular como si fuera la lineal, sin multiplicar por el radio.",
+      "ejemplo": "ω = 4 rad/s, r = 0,5 m → v = 4 m/s"
+     },
+     {
+      "etiqueta": "velocidad_lineal_divide_por_el_radio",
+      "error": "Divide entre el radio donde va multiplicar (v = ω/r, o ω = v·r).",
+      "ejemplo": "ω = 4 rad/s, r = 0,5 m → v = 8 m/s"
+     },
+     {
+      "etiqueta": "rpm_sin_pasar_a_radianes",
+      "error": "Usa las revoluciones como si fueran radianes: olvida el factor 2π.",
+      "ejemplo": "30 rpm → ω = 30 rad/min"
+     },
+     {
+      "etiqueta": "poleas_con_la_misma_velocidad_angular",
+      "error": "Cree que dos poleas unidas por una banda (o dos engranajes en contacto) giran con la misma velocidad angular; lo que comparten es la velocidad lineal del borde.",
+      "ejemplo": "poleas de radio 10 y 5 cm: si una va a 20 rpm, la otra también"
+     }
+    ]
+   }
+  },
+  "Identidades y ecuaciones trigonométricas": {
+   "nivel": "N3",
+   "grado": "10",
+   "subtemas": {
+    "suma y diferencia de ángulos": [
+     {
+      "etiqueta": "razon_de_suma_se_distribuye",
+      "error": "Reparte la razón sobre la suma: sen(A + B) = sen A + sen B.",
+      "ejemplo": "sen 75° = sen 45° + sen 30°"
+     },
+     {
+      "etiqueta": "coseno_de_suma_con_signo_mas",
+      "error": "Pone + en cos(A + B) = cos A·cos B − sen A·sen B (o − en la diferencia).",
+      "ejemplo": "cos(A + B) = cos A·cos B + sen A·sen B"
+     },
+     {
+      "etiqueta": "seno_de_suma_con_productos_de_coseno",
+      "error": "Escribe el seno de la suma con la forma del coseno.",
+      "ejemplo": "sen(A + B) = cos A·cos B − sen A·sen B"
+     },
+     {
+      "etiqueta": "tangente_de_suma_signo_del_denominador",
+      "error": "Pone 1 + tan A·tan B en el denominador de tan(A + B).",
+      "ejemplo": "tan(A + B) = (tan A + tan B)/(1 + tan A·tan B)"
+     }
+    ],
+    "ángulo doble y medio": [
+     {
+      "etiqueta": "angulo_doble_es_el_doble_de_la_razon",
+      "error": "Cree que la razón del ángulo doble es el doble de la razón.",
+      "ejemplo": "sen 60° = 2·sen 30° = 1"
+     },
+     {
+      "etiqueta": "coseno_doble_con_suma_de_cuadrados",
+      "error": "Escribe cos 2x = cos²x + sen²x.",
+      "ejemplo": "cos 2x = 1"
+     },
+     {
+      "etiqueta": "angulo_medio_es_la_mitad_de_la_razon",
+      "error": "Cree que la razón del ángulo medio es la mitad de la razón.",
+      "ejemplo": "sen 15° = ½·sen 30°"
+     },
+     {
+      "etiqueta": "angulo_medio_signo_sin_mirar_el_cuadrante",
+      "error": "Toma el signo + de la raíz sin mirar en qué cuadrante cae x/2.",
+      "ejemplo": "x/2 en el II cuadrante y cos(x/2) = +√((1 + cos x)/2)"
+     },
+     {
+      "etiqueta": "angulo_medio_formulas_intercambiadas",
+      "error": "Usa (1 + cos x)/2 para el seno del ángulo medio y (1 − cos x)/2 para el coseno.",
+      "ejemplo": "sen²(x/2) = (1 + cos x)/2"
+     }
+    ],
+    "verificación de identidades": [
+     {
+      "etiqueta": "cuadrado_de_suma_sin_doble_producto",
+      "error": "Eleva al cuadrado una suma sin el doble producto.",
+      "ejemplo": "(sen x + cos x)² = sen²x + cos²x = 1"
+     },
+     {
+      "etiqueta": "simplifica_un_termino_de_una_suma",
+      "error": "Cancela un término de una suma como si fuera un factor.",
+      "ejemplo": "(sen x + cos x)/sen x = cos x"
+     },
+     {
+      "etiqueta": "pitagorica_con_la_reciproca_equivocada",
+      "error": "Usa la identidad pitagórica con la recíproca que no va.",
+      "ejemplo": "1 + tan²x = csc²x"
+     },
+     {
+      "etiqueta": "opera_los_dos_lados_como_ecuacion",
+      "error": "Da por demostrada una identidad tras operar los dos lados como en una ecuación (elevar al cuadrado, multiplicar en cruz) y llegar a algo cierto.",
+      "ejemplo": "de sen x = √(1 − cos²x), al cuadrado: sen²x = 1 − cos²x; «queda demostrada para todo x»"
+     },
+     {
+      "etiqueta": "un_valor_que_cumple_prueba_la_identidad",
+      "error": "Toma un valor de x en que la igualdad se cumple como prueba de que es identidad.",
+      "ejemplo": "vale en x = 0, luego es identidad"
      }
     ]
    }
