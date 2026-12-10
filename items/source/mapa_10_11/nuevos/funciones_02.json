@@ -1,0 +1,257 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "coordenadas polares",
+      "content": "El punto $P$ tiene coordenadas polares $(r,\\theta)=\\left(4,\\ \\tfrac{\\pi}{3}\\right)$. ¿Cuáles son sus coordenadas cartesianas?",
+      "options": [
+        "$\\left(2\\sqrt3,\\ 2\\right)$",
+        "$\\left(2,\\ 2\\sqrt3\\right)$",
+        "$\\left(\\tfrac12,\\ \\tfrac{\\sqrt3}{2}\\right)$",
+        "$\\left(2,\\ 4\\sqrt3\\right)$"
+      ],
+      "correct_option": "$\\left(2,\\ 2\\sqrt3\\right)$",
+      "difficulty": 700,
+      "demanda": "rutina",
+      "distractores": {
+        "$\\left(2\\sqrt3,\\ 2\\right)$": "polar_seno_coseno_intercambiados",
+        "$\\left(\\tfrac12,\\ \\tfrac{\\sqrt3}{2}\\right)$": "polar_olvida_multiplicar_por_r",
+        "$\\left(2,\\ 4\\sqrt3\\right)$": "polar_valor_notable_errado"
+      },
+      "solucion": "$x=r\\cos\\theta=4\\cdot\\tfrac12=2$ y $y=r\\sin\\theta=4\\cdot\\tfrac{\\sqrt3}{2}=2\\sqrt3$. Comprobación: $2^2+(2\\sqrt3)^2=4+12=16=4^2$. $\\left(\\tfrac12,\\tfrac{\\sqrt3}{2}\\right)$ son el coseno y el seno sin multiplicar por $r$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "coordenadas polares",
+      "content": "Escribe el punto cartesiano $(-3,\\ 3)$ en coordenadas polares con $r>0$ y $0\\le\\theta<2\\pi$.",
+      "options": [
+        "$\\left(3\\sqrt2,\\ -\\tfrac{\\pi}{4}\\right)$",
+        "$\\left(6,\\ \\tfrac{3\\pi}{4}\\right)$",
+        "$\\left(3\\sqrt2,\\ \\tfrac{3\\pi}{4}\\right)$",
+        "$\\left(18,\\ \\tfrac{3\\pi}{4}\\right)$"
+      ],
+      "correct_option": "$\\left(3\\sqrt2,\\ \\tfrac{3\\pi}{4}\\right)$",
+      "difficulty": 800,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$\\left(3\\sqrt2,\\ -\\tfrac{\\pi}{4}\\right)$": "polar_angulo_sin_cuadrante",
+        "$\\left(6,\\ \\tfrac{3\\pi}{4}\\right)$": "polar_r_suma_coordenadas",
+        "$\\left(18,\\ \\tfrac{3\\pi}{4}\\right)$": "polar_olvida_raiz"
+      },
+      "solucion": "$r=\\sqrt{(-3)^2+3^2}=\\sqrt{18}=3\\sqrt2$. El punto está en el segundo cuadrante, así que $\\theta=\\pi-\\tfrac{\\pi}{4}=\\tfrac{3\\pi}{4}$. La calculadora da $\\arctan\\!\\left(\\tfrac{3}{-3}\\right)=-\\tfrac{\\pi}{4}$, que señala el cuarto cuadrante (y además no cumple $0\\le\\theta<2\\pi$).",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "coordenadas polares",
+      "content": "¿Cuál de estas parejas polares **no** representa el mismo punto que $\\left(2,\\ \\tfrac{\\pi}{6}\\right)$?",
+      "options": [
+        "$\\left(2,\\ \\tfrac{13\\pi}{6}\\right)$",
+        "$\\left(-2,\\ \\tfrac{7\\pi}{6}\\right)$",
+        "$\\left(2,\\ -\\tfrac{11\\pi}{6}\\right)$",
+        "$\\left(-2,\\ \\tfrac{\\pi}{6}\\right)$"
+      ],
+      "correct_option": "$\\left(-2,\\ \\tfrac{\\pi}{6}\\right)$",
+      "difficulty": 1000,
+      "demanda": "argumentacion",
+      "distractores": {
+        "$\\left(2,\\ \\tfrac{13\\pi}{6}\\right)$": "polar_unica_representacion",
+        "$\\left(-2,\\ \\tfrac{7\\pi}{6}\\right)$": "polar_r_negativo_mal_ubicado",
+        "$\\left(2,\\ -\\tfrac{11\\pi}{6}\\right)$": "polar_angulo_negativo_mal_leido"
+      },
+      "solucion": "Sumar o restar $2\\pi$ al ángulo da el mismo punto: $\\tfrac{13\\pi}{6}=\\tfrac{\\pi}{6}+2\\pi$ y $-\\tfrac{11\\pi}{6}=\\tfrac{\\pi}{6}-2\\pi$. Con $r<0$ el punto se ubica en la dirección opuesta, $\\theta+\\pi$: $\\left(-2,\\tfrac{7\\pi}{6}\\right)$ cae en la dirección $\\tfrac{7\\pi}{6}+\\pi\\equiv\\tfrac{\\pi}{6}$, el mismo punto. En cambio $\\left(-2,\\tfrac{\\pi}{6}\\right)$ cae en la dirección $\\tfrac{7\\pi}{6}$: es el punto opuesto, $\\left(-\\sqrt3,-1\\right)$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "coordenadas polares",
+      "content": "Un radar en el origen detecta un avión a $50$ km, en la dirección que forma $210^\\circ$ con el eje $x$ positivo (medidos en sentido antihorario). Con el eje $x$ hacia el este y el eje $y$ hacia el norte, ¿dónde está el avión, en km?",
+      "options": [
+        "$\\left(-25\\sqrt3,\\ -25\\right)$",
+        "$\\left(-25,\\ -25\\sqrt3\\right)$",
+        "$\\left(25\\sqrt3,\\ 25\\right)$",
+        "$\\left(-25\\sqrt3,\\ 25\\right)$"
+      ],
+      "correct_option": "$\\left(-25\\sqrt3,\\ -25\\right)$",
+      "difficulty": 1150,
+      "demanda": "modelacion",
+      "distractores": {
+        "$\\left(-25,\\ -25\\sqrt3\\right)$": "polar_seno_coseno_intercambiados",
+        "$\\left(25\\sqrt3,\\ 25\\right)$": "polar_angulo_sin_cuadrante",
+        "$\\left(-25\\sqrt3,\\ 25\\right)$": "polar_signo_en_una_sola_coordenada"
+      },
+      "solucion": "$x=50\\cos210^\\circ=50\\cdot\\left(-\\tfrac{\\sqrt3}{2}\\right)=-25\\sqrt3\\approx-43{,}3$ y $y=50\\sin210^\\circ=50\\cdot\\left(-\\tfrac12\\right)=-25$. $210^\\circ$ está en el tercer cuadrante (suroeste): las dos coordenadas son negativas. Usar solo el ángulo de referencia $30^\\circ$ deja el avión al noreste.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "coordenadas polares",
+      "content": "¿Qué curva describe la ecuación polar $r=4\\cos\\theta$?",
+      "options": [
+        "Una circunferencia de centro el origen y radio $4$, porque $r$ vale como mucho $4$.",
+        "Una circunferencia de centro $(2,0)$ y radio $2$, porque multiplicando por $r$ queda $x^2+y^2=4x$.",
+        "La recta $x=4$, porque $x=r\\cos\\theta$.",
+        "Una circunferencia de centro $(4,0)$ y radio $4$, porque $r$ es máximo en $\\theta=0$."
+      ],
+      "correct_option": "Una circunferencia de centro $(2,0)$ y radio $2$, porque multiplicando por $r$ queda $x^2+y^2=4x$.",
+      "difficulty": 1200,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Una circunferencia de centro el origen y radio $4$, porque $r$ vale como mucho $4$.": "polar_r_como_radio_constante",
+        "La recta $x=4$, porque $x=r\\cos\\theta$.": "polar_sustitucion_incompleta",
+        "Una circunferencia de centro $(4,0)$ y radio $4$, porque $r$ es máximo en $\\theta=0$.": "polar_diametro_como_radio"
+      },
+      "solucion": "Multiplicando por $r$: $r^2=4r\\cos\\theta$, es decir, $x^2+y^2=4x$. Completando el cuadrado: $(x-2)^2+y^2=4$, circunferencia de centro $(2,0)$ y radio $2$; pasa por el origen ($\\theta=\\tfrac{\\pi}{2}$) y por $(4,0)$ ($\\theta=0$): $4$ es el diámetro, no el radio. Para leer $x=4$ habría que tener $r\\cos\\theta=4$, no $r=4\\cos\\theta$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "coordenadas polares",
+      "content": "¿Qué curva describe la ecuación polar $r=\\dfrac{6}{2\\cos\\theta+3\\sin\\theta}$?",
+      "options": [
+        "La recta $3x+2y=6$.",
+        "La elipse $2x^2+3y^2=6$.",
+        "La recta $2x+3y=6$.",
+        "Ninguna recta: en polares solo $\\theta=\\text{constante}$ da rectas."
+      ],
+      "correct_option": "La recta $2x+3y=6$.",
+      "difficulty": 1300,
+      "demanda": "argumentacion",
+      "distractores": {
+        "La recta $3x+2y=6$.": "polar_seno_coseno_intercambiados",
+        "La elipse $2x^2+3y^2=6$.": "polar_cambia_cos_por_x",
+        "Ninguna recta: en polares solo $\\theta=\\text{constante}$ da rectas.": "polar_rectas_solo_theta_constante"
+      },
+      "solucion": "Se despeja: $2r\\cos\\theta+3r\\sin\\theta=6$, y como $x=r\\cos\\theta$, $y=r\\sin\\theta$, queda $2x+3y=6$: la recta que corta los ejes en $(3,0)$ y $(0,2)$. Comprobación: con $\\theta=0$, $r=3$, el punto $(3,0)$. $\\theta=\\text{constante}$ da solo las rectas que pasan por el origen; esta no pasa.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "coordenadas polares",
+      "content": "Modela la Tierra como una esfera de radio $6400$ km con centro en el origen y eje $z$ hacia el polo norte. En coordenadas esféricas, el ángulo $\\varphi$ se mide desde el eje $z$ positivo. Una ciudad está a $60^\\circ$ de latitud norte. ¿A qué distancia del plano del ecuador está (su coordenada $z$)?",
+      "options": [
+        "$3200$ km",
+        "$6400$ km",
+        "$6400\\cdot\\tfrac{60}{90}\\approx4267$ km",
+        "$3200\\sqrt3\\approx5543$ km"
+      ],
+      "correct_option": "$3200\\sqrt3\\approx5543$ km",
+      "difficulty": 1150,
+      "demanda": "modelacion",
+      "distractores": {
+        "$3200$ km": "polar_esfericas_confunde_angulos",
+        "$6400$ km": "polar_esfericas_rho_como_altura",
+        "$6400\\cdot\\tfrac{60}{90}\\approx4267$ km": "polar_angulo_proporcional"
+      },
+      "solucion": "La latitud se mide desde el ecuador; $\\varphi$, desde el polo: $\\varphi=90^\\circ-60^\\circ=30^\\circ$. Entonces $z=\\rho\\cos\\varphi=6400\\cos30^\\circ=3200\\sqrt3\\approx5543$ km (igual a $6400\\sin60^\\circ$). $3200=6400\\cos60^\\circ$ usa la latitud como si fuera $\\varphi$; $z$ no crece en proporción al ángulo.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "dominio y rango",
+      "content": "¿Cuál es el dominio de $f(x)=\\dfrac{\\sqrt{x+3}}{x^2-4}$?",
+      "options": [
+        "$[-3,\\infty)$",
+        "$[-3,2)\\cup(2,\\infty)$",
+        "$[-3,-2)\\cup(-2,2)\\cup(2,\\infty)$",
+        "$(-3,-2)\\cup(-2,2)\\cup(2,\\infty)$"
+      ],
+      "correct_option": "$[-3,-2)\\cup(-2,2)\\cup(2,\\infty)$",
+      "difficulty": 1150,
+      "demanda": "argumentacion",
+      "distractores": {
+        "$[-3,\\infty)$": "dom_olvida_denominador",
+        "$[-3,2)\\cup(2,\\infty)$": "dom_olvida_raiz_negativa",
+        "$(-3,-2)\\cup(-2,2)\\cup(2,\\infty)$": "dom_excluye_cero_de_la_raiz"
+      },
+      "solucion": "La raíz pide $x+3\\ge0$, o sea $x\\ge-3$ ($x=-3$ sí entra: $\\sqrt0=0$ y el denominador vale $5$). El denominador no puede ser $0$: $x^2-4=0$ en $x=2$ y en $x=-2$, y $-2\\ge-3$, así que también se excluye. Dominio: $[-3,-2)\\cup(-2,2)\\cup(2,\\infty)$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "clasificación y propiedades",
+      "content": "Sea $f(x)=x\\,|x|$. ¿Qué afirmación es correcta?",
+      "options": [
+        "Es impar y creciente en todo $\\mathbb{R}$.",
+        "Es par, porque $|x|$ es par.",
+        "Es impar, pero decrece para $x<0$, porque allí vale $-x^2$.",
+        "No es par ni impar, porque tiene valor absoluto."
+      ],
+      "correct_option": "Es impar y creciente en todo $\\mathbb{R}$.",
+      "difficulty": 1150,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Es par, porque $|x|$ es par.": "prop_paridad_de_un_factor",
+        "Es impar, pero decrece para $x<0$, porque allí vale $-x^2$.": "prop_crecimiento_por_signo_de_la_formula",
+        "No es par ni impar, porque tiene valor absoluto.": "prop_valor_absoluto_rompe_simetria"
+      },
+      "solucion": "$f(-x)=(-x)\\,|-x|=-x\\,|x|=-f(x)$: es impar (el producto de una impar, $x$, por una par, $|x|$). Para $x\\ge0$, $f(x)=x^2$, que crece; para $x<0$, $f(x)=-x^2$, que también crece (de $-4$ en $x=-2$ a $-1$ en $x=-1$). Que la fórmula tenga signo menos no dice que decrezca.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "transformaciones de gráficas",
+      "content": "La gráfica de $f$ tiene un máximo en el punto $(1,\\ 4)$. ¿Qué le pasa a ese punto en la gráfica de $g(x)=-2\\,f(x-3)+1$?",
+      "options": [
+        "Pasa a $(-2,\\ -7)$ y se vuelve un mínimo.",
+        "Pasa a $(4,\\ -10)$ y se vuelve un mínimo.",
+        "Pasa a $(4,\\ -7)$ y sigue siendo un máximo.",
+        "Pasa a $(4,\\ -7)$ y se vuelve un mínimo."
+      ],
+      "correct_option": "Pasa a $(4,\\ -7)$ y se vuelve un mínimo.",
+      "difficulty": 1100,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Pasa a $(-2,\\ -7)$ y se vuelve un mínimo.": "transf_horizontal_al_reves",
+        "Pasa a $(4,\\ -10)$ y se vuelve un mínimo.": "transf_suma_antes_de_estirar",
+        "Pasa a $(4,\\ -7)$ y sigue siendo un máximo.": "transf_reflexion_conserva_extremo"
+      },
+      "solucion": "$x-3=1$ da $x=4$: la gráfica se corre $3$ a la derecha. La altura: $g(4)=-2\\cdot f(1)+1=-2\\cdot4+1=-7$ (primero se multiplica, luego se suma). El factor $-2$ refleja la gráfica respecto al eje $x$: lo que era el punto más alto queda como el más bajo cerca de allí, un mínimo.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "composición e inversa",
+      "content": "Sea $f(x)=\\dfrac{2x+1}{x-3}$, con $x\\ne3$. ¿Cuál es su inversa y para qué valores está definida?",
+      "options": [
+        "$f^{-1}(x)=\\dfrac{x-3}{2x+1}$, para $x\\ne-\\tfrac12$",
+        "$f^{-1}(x)=\\dfrac{3x+1}{x-2}$, para $x\\ne2$",
+        "$f^{-1}(x)=\\dfrac{3x+1}{x-2}$, para $x\\ne3$",
+        "$f^{-1}(x)=\\dfrac{3x-1}{x+2}$, para $x\\ne-2$"
+      ],
+      "correct_option": "$f^{-1}(x)=\\dfrac{3x+1}{x-2}$, para $x\\ne2$",
+      "difficulty": 1200,
+      "demanda": "argumentacion",
+      "distractores": {
+        "$f^{-1}(x)=\\dfrac{x-3}{2x+1}$, para $x\\ne-\\tfrac12$": "inv_reciproco_como_inversa",
+        "$f^{-1}(x)=\\dfrac{3x+1}{x-2}$, para $x\\ne3$": "inv_dominio_copiado_de_f",
+        "$f^{-1}(x)=\\dfrac{3x-1}{x+2}$, para $x\\ne-2$": "inv_despeje_con_signo_errado"
+      },
+      "solucion": "De $y=\\dfrac{2x+1}{x-3}$: $y(x-3)=2x+1$, $xy-2x=3y+1$, $x=\\dfrac{3y+1}{y-2}$. Así $f^{-1}(x)=\\dfrac{3x+1}{x-2}$. Su dominio es el rango de $f$: $f$ nunca vale $2$ (asíntota horizontal $y=2$), luego $x\\ne2$. Comprobación: $f(0)=-\\tfrac13$ y $f^{-1}\\!\\left(-\\tfrac13\\right)=\\dfrac{0}{-7/3}=0$. $\\dfrac{x-3}{2x+1}$ es $\\dfrac1{f}$, no la inversa.",
+      "fuente": "propia"
+    }
+  ]
+}
