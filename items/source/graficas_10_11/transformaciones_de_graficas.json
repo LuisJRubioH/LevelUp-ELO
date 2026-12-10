@@ -1,0 +1,483 @@
+{
+  "grado": 11,
+  "subtema": "transformaciones de gráficas",
+  "feedback": {
+    "default": "Busca primero un punto característico y después revisa si la curva se reflejó o se estiró; dentro de un paréntesis el desplazamiento horizontal lleva signo contrario.",
+    "g01_error_1": "La apertura debe ser negativa: el vértice es un máximo.",
+    "g01_error_2": "Restar 1 dentro del cuadrado desplaza el vértice a x positiva.",
+    "g02_error_1": "El vértice debe quedar en x igual a menos 1, no en 1.",
+    "g02_error_2": "La altura respecto del vértice se duplica: a debe ser 2.",
+    "g03_error_1": "Sumar 1 a x cúbica solo traslada verticalmente; falta expandir el desplazamiento horizontal.",
+    "g03_error_2": "Esos coeficientes corresponden a x más 1 dentro del cubo, no a x menos 1.",
+    "g04_error_1": "El coeficiente de x cúbica debe cambiar de positivo a negativo.",
+    "g04_error_2": "Los términos 2x más 1 se añaden después de reflejar y conservan su signo."
+  },
+  "items": [
+    {
+      "id": "G01",
+      "kind": "graph",
+      "tipo": "estandar",
+      "prompt": "Representa $y=-(x-1)^2+2$ a partir de la parábola básica.",
+      "hints": {
+        "n1": "El signo negativo refleja la curva y cambia la apertura.",
+        "n2": "El paréntesis determina la coordenada horizontal del vértice.",
+        "n3": "El vértice está en 1,2 y la parábola abre hacia abajo."
+      },
+      "graph": {
+        "variant": "curve",
+        "view": {
+          "x": [
+            -3,
+            5
+          ],
+          "y": [
+            -4,
+            4
+          ],
+          "step": [
+            1,
+            1
+          ]
+        },
+        "family": "quadratic",
+        "params": [
+          {
+            "name": "a",
+            "label": "Apertura con signo",
+            "range": [
+              -3,
+              3
+            ],
+            "step": 0.5,
+            "start": 1
+          },
+          {
+            "name": "h",
+            "label": "Desplazamiento horizontal",
+            "range": [
+              -3,
+              3
+            ],
+            "step": 0.5,
+            "start": 0
+          },
+          {
+            "name": "k",
+            "label": "Desplazamiento vertical",
+            "range": [
+              -4,
+              4
+            ],
+            "step": 0.5,
+            "start": 0
+          }
+        ],
+        "data": [
+          [
+            -1,
+            -2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            -2
+          ]
+        ],
+        "display_tolerance": 0.12
+      },
+      "reference": [
+        -1,
+        1,
+        2
+      ],
+      "tolerance": 0.12,
+      "named_errors": [
+        {
+          "answer": [
+            1,
+            1,
+            2
+          ],
+          "misconception": "omite_reflexion_vertical_cuadratica",
+          "feedback": "g01_error_1"
+        },
+        {
+          "answer": [
+            -1,
+            -1,
+            2
+          ],
+          "misconception": "invierte_traslacion_horizontal_cuadratica",
+          "feedback": "g01_error_2"
+        }
+      ]
+    },
+    {
+      "id": "G02",
+      "kind": "graph",
+      "tipo": "estandar",
+      "prompt": "Aplica un estiramiento vertical de factor $2$ a $y=x^2$, desplázala una unidad a la izquierda y dos hacia abajo.",
+      "hints": {
+        "n1": "Empieza con la forma a por x menos h al cuadrado más k.",
+        "n2": "Mover a la izquierda exige sumar 1 dentro del cuadrado.",
+        "n3": "Los controles deben corresponder a $2(x+1)^2-2$."
+      },
+      "graph": {
+        "variant": "curve",
+        "view": {
+          "x": [
+            -4,
+            4
+          ],
+          "y": [
+            -3,
+            7
+          ],
+          "step": [
+            1,
+            1
+          ]
+        },
+        "family": "quadratic",
+        "params": [
+          {
+            "name": "a",
+            "label": "Apertura con signo",
+            "range": [
+              -3,
+              3
+            ],
+            "step": 0.5,
+            "start": 1
+          },
+          {
+            "name": "h",
+            "label": "Desplazamiento horizontal",
+            "range": [
+              -3,
+              3
+            ],
+            "step": 0.5,
+            "start": 0
+          },
+          {
+            "name": "k",
+            "label": "Desplazamiento vertical",
+            "range": [
+              -4,
+              4
+            ],
+            "step": 0.5,
+            "start": 0
+          }
+        ],
+        "data": [
+          [
+            -3,
+            6
+          ],
+          [
+            -2,
+            0
+          ],
+          [
+            -1,
+            -2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            6
+          ]
+        ],
+        "display_tolerance": 0.12
+      },
+      "reference": [
+        2,
+        -1,
+        -2
+      ],
+      "tolerance": 0.12,
+      "named_errors": [
+        {
+          "answer": [
+            2,
+            1,
+            -2
+          ],
+          "misconception": "invierte_traslacion_horizontal_cuadratica",
+          "feedback": "g02_error_1"
+        },
+        {
+          "answer": [
+            1,
+            -1,
+            -2
+          ],
+          "misconception": "omite_estiramiento_vertical_cuadratica",
+          "feedback": "g02_error_2"
+        }
+      ]
+    },
+    {
+      "id": "G03",
+      "kind": "graph",
+      "tipo": "estandar",
+      "prompt": "Usa los controles de coeficientes para dibujar la cúbica $y=(x-1)^3+1$. Primero expande la expresión.",
+      "hints": {
+        "n1": "El desplazamiento horizontal afecta a todos los términos de la expansión.",
+        "n2": "Expande el cubo antes de sumar la unidad final.",
+        "n3": "Los coeficientes de $x^3,x^2,x$ son 1,menos 3,3; los términos constantes se cancelan."
+      },
+      "graph": {
+        "variant": "curve",
+        "view": {
+          "x": [
+            -2,
+            4
+          ],
+          "y": [
+            -8,
+            10
+          ],
+          "step": [
+            1,
+            2
+          ]
+        },
+        "family": "cubic",
+        "params": [
+          {
+            "name": "a",
+            "label": "Coeficiente cúbico",
+            "range": [
+              -2,
+              2
+            ],
+            "step": 0.5,
+            "start": 1
+          },
+          {
+            "name": "b",
+            "label": "Coeficiente cuadrático",
+            "range": [
+              -5,
+              5
+            ],
+            "step": 1,
+            "start": 0
+          },
+          {
+            "name": "c",
+            "label": "Coeficiente lineal",
+            "range": [
+              -5,
+              5
+            ],
+            "step": 1,
+            "start": 0
+          },
+          {
+            "name": "d",
+            "label": "Término constante",
+            "range": [
+              -5,
+              5
+            ],
+            "step": 1,
+            "start": 0
+          }
+        ],
+        "data": [
+          [
+            -1,
+            -7
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            9
+          ]
+        ],
+        "display_tolerance": 0.12
+      },
+      "reference": [
+        1,
+        -3,
+        3,
+        0
+      ],
+      "tolerance": 0.12,
+      "named_errors": [
+        {
+          "answer": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "misconception": "omite_desplazamiento_horizontal_cubica",
+          "feedback": "g03_error_1"
+        },
+        {
+          "answer": [
+            1,
+            3,
+            3,
+            2
+          ],
+          "misconception": "invierte_traslacion_horizontal_cubica",
+          "feedback": "g03_error_2"
+        }
+      ]
+    },
+    {
+      "id": "G04",
+      "kind": "graph",
+      "tipo": "estandar",
+      "prompt": "Refleja $y=x^3$ respecto del eje horizontal y después suma $2x+1$. Ajusta la cúbica resultante.",
+      "hints": {
+        "n1": "La reflexión se hace antes de añadir los nuevos términos.",
+        "n2": "Solo el término cúbico original cambia de signo.",
+        "n3": "La expresión final es $-x^3+2x+1$."
+      },
+      "graph": {
+        "variant": "curve",
+        "view": {
+          "x": [
+            -3,
+            3
+          ],
+          "y": [
+            -5,
+            7
+          ],
+          "step": [
+            1,
+            1
+          ]
+        },
+        "family": "cubic",
+        "params": [
+          {
+            "name": "a",
+            "label": "Coeficiente cúbico",
+            "range": [
+              -2,
+              2
+            ],
+            "step": 0.5,
+            "start": 1
+          },
+          {
+            "name": "b",
+            "label": "Coeficiente cuadrático",
+            "range": [
+              -5,
+              5
+            ],
+            "step": 1,
+            "start": 0
+          },
+          {
+            "name": "c",
+            "label": "Coeficiente lineal",
+            "range": [
+              -5,
+              5
+            ],
+            "step": 1,
+            "start": 0
+          },
+          {
+            "name": "d",
+            "label": "Término constante",
+            "range": [
+              -5,
+              5
+            ],
+            "step": 1,
+            "start": 0
+          }
+        ],
+        "data": [
+          [
+            -2,
+            5
+          ],
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            -3
+          ]
+        ],
+        "display_tolerance": 0.12
+      },
+      "reference": [
+        -1,
+        0,
+        2,
+        1
+      ],
+      "tolerance": 0.12,
+      "named_errors": [
+        {
+          "answer": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "misconception": "omite_reflexion_vertical_cubica",
+          "feedback": "g04_error_1"
+        },
+        {
+          "answer": [
+            -1,
+            0,
+            -2,
+            -1
+          ],
+          "misconception": "refleja_terminos_anadidos_cubica",
+          "feedback": "g04_error_2"
+        }
+      ]
+    }
+  ]
+}
