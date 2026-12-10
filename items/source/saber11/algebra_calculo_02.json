@@ -53,7 +53,8 @@
       "contexto": "laboral",
       "generico": true,
       "fuente": "propia",
-      "image": "algebra_calculo_02_03.png"
+      "image": "algebra_calculo_02_03.png",
+      "grupo": "algebra_calculo_02_g01"
     },
     {
       "grade": 11,
@@ -326,18 +327,19 @@
       "contexto": "laboral",
       "generico": true,
       "fuente": "propia",
-      "image": "algebra_calculo_02_03.png"
+      "image": "algebra_calculo_02_03.png",
+      "grupo": "algebra_calculo_02_g01"
     },
     {
       "grade": 11,
       "topic": "Álgebra y cálculo",
       "subtopic": "expresiones algebraicas",
-      "content": "Para $x\\ne-3$, un estudiante simplifica $\\dfrac{x^2+3x}{x+3}$ cancelando la x del denominador y escribe $(x+3)/3$. ¿Cuál corrección es válida?",
+      "content": "Para $x\\ne-3$, un estudiante simplifica $\\dfrac{x^2+3x}{x+3}$ tachando la $x$ de $x^2$ con la $x$ del denominador, y escribe $\\dfrac{x+3x}{3}=\\dfrac{4x}{3}$. ¿Cuál corrección es válida?",
       "options": [
         "$x+3$; basta retirar una x del numerador y del denominador.",
         "$x^2+3x$; el denominador puede descartarse para x distinto de menos 3.",
         "$x$; primero se factoriza el numerador como $x(x+3)$ y luego se cancela el factor común $x+3$.",
-        "$(x+3)/3$; se pueden cancelar términos aunque estén unidos por suma."
+        "$\\dfrac{4x}{3}$; se pueden cancelar términos aunque estén unidos por suma."
       ],
       "correct_option": "$x$; primero se factoriza el numerador como $x(x+3)$ y luego se cancela el factor común $x+3$.",
       "difficulty": 1300,

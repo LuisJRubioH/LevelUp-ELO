@@ -21,7 +21,7 @@
       "hints": {
         "n1": "La derivada cruza el eje donde está el vértice de la parábola original.",
         "n2": "Derivar da $2(x+1)$.",
-        "n3": "Las pendientes de izquierda a derecha son menos 4,menos 2,0,2,4."
+        "n3": "Las pendientes de izquierda a derecha son $-4$, $-2$, $0$, $2$ y $4$."
       },
       "graph": {
         "variant": "derivative",
@@ -90,11 +90,11 @@
       "id": "G02",
       "kind": "graph",
       "tipo": "estandar",
-      "prompt": "Dibuja $f\\prime$ para $f(x)=x^3-3x$ en $x=-1,0,1$.",
+      "prompt": "Dibuja $f'$ para $f(x)=x^3-3x$ en $x=-1,0,1$.",
       "hints": {
         "n1": "La curva tiene tangentes horizontales en menos 1 y 1.",
         "n2": "La derivada es $3x^2-3$.",
-        "n3": "Las alturas que representan pendientes son 0,menos 3,0."
+        "n3": "Las alturas que representan pendientes son $0$, $-3$ y $0$."
       },
       "graph": {
         "variant": "derivative",
@@ -222,11 +222,11 @@
       "id": "G04",
       "kind": "graph",
       "tipo": "estandar",
-      "prompt": "Construye las alturas de $f\\prime$ para $f(x)=x^3-x^2+1$ en las cuatro abscisas marcadas.",
+      "prompt": "Construye las alturas de $f'$ para $f(x)=x^3-x^2+1$ en las cuatro abscisas marcadas.",
       "hints": {
         "n1": "El término constante no contribuye a la pendiente.",
-        "n2": "Deriva cada potencia con su exponente: $f\\prime(x)=3x^2-2x$.",
-        "n3": "En menos 1,0,1,2 las pendientes son 5,0,1,8."
+        "n2": "Deriva cada potencia con su exponente: $f'(x)=3x^2-2x$.",
+        "n3": "En $x=-1,0,1,2$ las pendientes son $5$, $0$, $1$ y $8$."
       },
       "graph": {
         "variant": "derivative",

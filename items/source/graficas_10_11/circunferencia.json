@@ -133,7 +133,7 @@
       "hints": {
         "n1": "El centro hace cero los dos términos dentro de los cuadrados.",
         "n2": "El radio es la distancia del centro al punto indicado.",
-        "n3": "El centro es menos 2,1 y el radio es 2."
+        "n3": "El centro es $(-2,1)$ y el radio es 2."
       },
       "graph": {
         "variant": "conic",
@@ -188,7 +188,7 @@
       "hints": {
         "n1": "El centro queda a mitad del diámetro.",
         "n2": "La distancia entre extremos es 4; el radio usa solo la mitad.",
-        "n3": "Coloca el centro en menos 2,2 y un radio de 2."
+        "n3": "Coloca el centro en $(-2,2)$ y un radio de 2."
       },
       "graph": {
         "variant": "conic",

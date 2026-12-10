@@ -131,7 +131,7 @@
       "hints": {
         "n1": "El logaritmo solo está definido para x positiva.",
         "n2": "Al llegar a x igual a uno, el logaritmo vale cero.",
-        "n3": "La curva pasa por 1,1 y por 2,2, con base 2."
+        "n3": "La curva pasa por $(1,1)$ y por $(2,2)$, con base 2."
       },
       "graph": {
         "variant": "curve",

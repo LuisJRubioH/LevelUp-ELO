@@ -401,6 +401,409 @@
         ]
     },
     {
+        "id": "S11-0e8e1bc908",
+        "content": "Una tasa de ahorro pasa del $2\\,\\%$ al $3\\,\\%$. ¿Qué descripción distingue correctamente el cambio en puntos porcentuales y el cambio relativo respecto a la tasa inicial?",
+        "difficulty": 1150,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "Subió $1$ punto porcentual, equivalente a un aumento relativo del $50\\,\\%$.",
+            "Subió $1$ punto porcentual, equivalente a un aumento relativo del $1\\,\\%$.",
+            "Subió $3$ puntos porcentuales, equivalente a un aumento relativo del $150\\,\\%$.",
+            "Se multiplicó por $3$, porque la tasa final es $3\\,\\%$."
+        ],
+        "correct_option": "Subió $1$ punto porcentual, equivalente a un aumento relativo del $50\\,\\%$.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-aaddf6e198",
+        "content": "Un informe registra una masa de $0{,}000072$ kg. ¿Cuál es su escritura en notación científica normalizada, con coeficiente entre 1 y 10?",
+        "difficulty": 950,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "propiedades de las operaciones y notación científica",
+        "options": [
+            "$7{,}2\\times10^{-6}$ kg",
+            "$7{,}2\\times10^{-5}$ kg",
+            "$7{,}2\\times10^5$ kg",
+            "$72\\times10^{-5}$ kg"
+        ],
+        "correct_option": "$7{,}2\\times10^{-5}$ kg",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-6e5c01a1cd",
+        "content": "La gráfica muestra la masa de material que aún no ha procesado una máquina durante sus primeros 10 minutos. ¿Qué significa la pendiente del tramo dibujado?",
+        "difficulty": 1100,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "Cada minuto quedan $30$ kg menos de material.",
+            "La máquina procesa $10$ kg cada minuto.",
+            "Cada minuto quedan $2$ kg menos de material sin procesar.",
+            "La máquina comenzó con $2$ kg de material."
+        ],
+        "correct_option": "Cada minuto quedan $2$ kg menos de material sin procesar.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_02_03.webp"
+    },
+    {
+        "id": "S11-fd27683a22",
+        "content": "La gráfica muestra la tarifa de envío según la masa del paquete. Los círculos llenos incluyen el extremo y los vacíos lo excluyen. ¿Cuánto cuesta enviar un paquete de exactamente 2 kg?",
+        "difficulty": 1050,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "$16000$ pesos",
+            "$25000$ pesos",
+            "$0$ pesos",
+            "$10000$ pesos"
+        ],
+        "correct_option": "$10000$ pesos",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto personal",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_02_04.webp"
+    },
+    {
+        "id": "S11-6968f2778e",
+        "content": "El residuo de un proceso de limpieza se modela después del ciclo n por $r_n=80(3/4)^n$ gramos, para enteros $n\\ge0$. Según este modelo, ¿qué ocurre al aumentar n sin límite?",
+        "difficulty": 1300,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "sucesiones y límites",
+        "options": [
+            "El residuo se acerca a 0, aunque sigue siendo positivo en cada ciclo finito.",
+            "El residuo se acerca a 80 gramos.",
+            "El residuo se vuelve negativo después de suficientes ciclos.",
+            "El residuo permanece en 20 gramos desde el primer ciclo."
+        ],
+        "correct_option": "El residuo se acerca a 0, aunque sigue siendo positivo en cada ciclo finito.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto laboral",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-4ae00d0358",
+        "content": "¿Cuál expresión es equivalente a $(x+4)(x-4)$ para todo real x?",
+        "difficulty": 1000,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "$x^2-4$",
+            "$x^2-16$",
+            "$x^2+16$",
+            "$x^2-8x+16$"
+        ],
+        "correct_option": "$x^2-16$",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-4ca9af6698",
+        "content": "Un sistema distribuye uniformemente $3{,}6\\times10^6$ lecturas entre $1{,}2\\times10^3$ archivos. ¿Cuántas lecturas quedan en cada archivo?",
+        "difficulty": 1100,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "propiedades de las operaciones y notación científica",
+        "options": [
+            "$3\\times10^2$",
+            "$4{,}32\\times10^9$",
+            "$3\\times10^3$",
+            "$3\\times10^9$"
+        ],
+        "correct_option": "$3\\times10^3$",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-6276f74bca",
+        "content": "Un producto cuesta 80000 pesos antes de impuestos. Una oferta descuenta el $10\\,\\%$ de ese precio y luego agrega un impuesto del $19\\,\\%$ sobre el precio ya descontado. Finalmente se cobran 8000 pesos de envío, sin descuento ni impuesto sobre el envío. ¿Cuál es el total?",
+        "difficulty": 1300,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "$103200$ pesos",
+            "$95200$ pesos",
+            "$94248$ pesos",
+            "$93680$ pesos"
+        ],
+        "correct_option": "$93680$ pesos",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-92aa080592",
+        "content": "Un equipo transmite $3\\times10^5$ bytes por segundo durante $2{,}5$ minutos, sin interrupción. Si $1$ MB equivale a $10^6$ bytes, ¿cuántos MB transmite?",
+        "difficulty": 1150,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "propiedades de las operaciones y notación científica",
+        "options": [
+            "$45$ MB",
+            "$\\frac{3}{4}$ MB",
+            "$\\frac{9}{2}$ MB",
+            "$360$ MB"
+        ],
+        "correct_option": "$45$ MB",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-597e89a398",
+        "content": "Un transporte cobra 4000 pesos e incluye los primeros 3 km. Después cobra 1200 pesos por cada kilómetro adicional. Si el recorrido se elige en kilómetros enteros y hay un presupuesto de 18000 pesos, ¿cuál es la mayor distancia que se puede pagar?",
+        "difficulty": 1350,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "$18$ km",
+            "$14$ km",
+            "$15$ km",
+            "$11$ km"
+        ],
+        "correct_option": "$14$ km",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-831530ca35",
+        "content": "Un patio rectangular mide 24 m por 18 m. Se deja un corredor interior de ancho uniforme x a lo largo de los cuatro lados y el jardín central debe tener área de 216 m$^2$. ¿Cuál debe ser el ancho del corredor?",
+        "difficulty": 1450,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "$6$ m",
+            "$9$ m",
+            "$3$ m",
+            "$18$ m"
+        ],
+        "correct_option": "$3$ m",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-0711de4cc1",
+        "content": "Un cultivo inicia con 300 células y el modelo de crecimiento es $N(t)=300\\cdot2^{t/2}$, con t en horas. ¿Cuál es la primera hora entera en que el modelo supera las 2000 células? Puede usarse $\\sqrt2\\approx1{,}41$.",
+        "difficulty": 1400,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "$3$ horas",
+            "$5$ horas",
+            "$7$ horas",
+            "$6$ horas"
+        ],
+        "correct_option": "$6$ horas",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-05f0a0825e",
+        "content": "Una persona ahorra 10000 pesos la primera semana y cada semana siguiente ahorra un $20\\,\\%$ más que la semana anterior. ¿Cuánto ahorra en total durante las primeras cuatro semanas?",
+        "difficulty": 1350,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "sucesiones y límites",
+        "options": [
+            "$53680$ pesos",
+            "$17280$ pesos",
+            "$40000$ pesos",
+            "$52000$ pesos"
+        ],
+        "correct_option": "$53680$ pesos",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-84a14283e2",
+        "content": "Hay 8 litros de una solución que contiene $5\\,\\%$ de concentrado en volumen. Se agrega agua pura hasta que la concentración sea $2\\,\\%$, suponiendo que los volúmenes se suman y no hay pérdidas. ¿Cuántos litros de agua se agregan?",
+        "difficulty": 1200,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "$3$ litros",
+            "$12$ litros",
+            "$20$ litros",
+            "$8$ litros"
+        ],
+        "correct_option": "$12$ litros",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-cf0be6a794",
+        "content": "Un taller fabrica mesas y sillas. Cada mesa usa 3 horas de corte y 2 de armado; cada silla usa 1 de corte y 2 de armado. Hay 18 horas de corte y 16 de armado disponibles. La utilidad es 40000 pesos por mesa y 25000 por silla. Si solo se fabrican cantidades enteras no negativas, ¿cuál es la utilidad máxima?",
+        "difficulty": 1600,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "$260000$ pesos",
+            "$200000$ pesos",
+            "$275000$ pesos",
+            "$320000$ pesos"
+        ],
+        "correct_option": "$275000$ pesos",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-50c5247de6",
+        "content": "La altura de una pelota se modela por $h(t)=-t^2+6t$ metros, para $0\\le t\\le6$ segundos. La gráfica incluye la altura de 8 m como referencia. ¿En qué intervalo la pelota está al menos a 8 m?",
+        "difficulty": 1450,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "$[0,2]\\cup[4,6]$ segundos",
+            "$[0,6]$ segundos",
+            "$\\{3\\}$ segundos",
+            "$[2,4]$ segundos"
+        ],
+        "correct_option": "$[2,4]$ segundos",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_02_16.webp"
+    },
+    {
+        "id": "S11-fb854c3ad3",
+        "content": "Una chaqueta cuesta 100000 pesos y recibe un descuento del $30\\,\\%$ y después otro del $10\\,\\%$ sobre el precio ya rebajado. Un vendedor hace: paso 1, $100000-30000=70000$; paso 2, $70000-10000=60000$. ¿Qué revisión es correcta?",
+        "difficulty": 1300,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "$63000$ pesos; en el paso 2 se debe descontar el $10\\,\\%$ de 70000, es decir, 7000.",
+            "$60000$ pesos; los descuentos se suman porque ambos son porcentajes.",
+            "$70000$ pesos; un segundo descuento no puede aplicarse a un precio rebajado.",
+            "$80000$ pesos; hay que promediar 30 y 10 y aplicar un único descuento del $20\\,\\%$."
+        ],
+        "correct_option": "$63000$ pesos; en el paso 2 se debe descontar el $10\\,\\%$ de 70000, es decir, 7000.",
+        "tags": [
+            "Argumentación",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-b9780faece",
+        "content": "La gráfica registra solo los primeros 10 minutos de una máquina: la masa sin procesar baja de 30 kg a 10 kg en línea recta. Un operario prolonga la recta y afirma: «Con certeza quedarán 6 kg en el minuto 12». ¿Cuál evaluación es correcta?",
+        "difficulty": 1300,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "La afirmación es segura porque cualquier tasa variable después del minuto 10 produce también 6 kg.",
+            "La cuenta da 6 kg solo si la misma tasa se mantiene después del minuto 10; la gráfica por sí sola no lo garantiza.",
+            "La gráfica obliga a que queden 6 kg, porque dos puntos determinan cualquier evolución futura.",
+            "Es imposible usar un modelo lineal fuera de los tiempos observados, aun declarando una hipótesis de continuidad del proceso."
+        ],
+        "correct_option": "La cuenta da 6 kg solo si la misma tasa se mantiene después del minuto 10; la gráfica por sí sola no lo garantiza.",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_02_03.webp"
+    },
+    {
+        "id": "S11-8f2e14f9c1",
+        "content": "Para $x\\ne-3$, un estudiante simplifica $\\dfrac{x^2+3x}{x+3}$ tachando la $x$ de $x^2$ con la $x$ del denominador, y escribe $\\dfrac{x+3x}{3}=\\dfrac{4x}{3}$. ¿Cuál corrección es válida?",
+        "difficulty": 1300,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "$x+3$; basta retirar una x del numerador y del denominador.",
+            "$x^2+3x$; el denominador puede descartarse para x distinto de menos 3.",
+            "$x$; primero se factoriza el numerador como $x(x+3)$ y luego se cancela el factor común $x+3$.",
+            "$\\dfrac{4x}{3}$; se pueden cancelar términos aunque estén unidos por suma."
+        ],
+        "correct_option": "$x$; primero se factoriza el numerador como $x(x+3)$ y luego se cancela el factor común $x+3$.",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-b93227cd82",
+        "content": "Para resolver $\\log_2(x-1)+\\log_2(5-x)=1$, una estudiante obtiene $(x-1)(5-x)=2$ y luego $x=3\\pm\\sqrt2$. Descarta $3-\\sqrt2$ porque «una resta produce una solución negativa». ¿Cuál revisión es correcta?",
+        "difficulty": 1650,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "Solo $3+\\sqrt2$ es válido, porque cualquier raíz escrita con signo menos es negativa.",
+            "Solo $3-\\sqrt2$ es válido, porque $3+\\sqrt2$ supera 5.",
+            "$1$ y $5$ son válidos, porque son los extremos del dominio.",
+            "$3-\\sqrt2$ y $3+\\sqrt2$ son válidos: ambos pertenecen a $(1,5)$ y sus dos argumentos logarítmicos son positivos."
+        ],
+        "correct_option": "$3-\\sqrt2$ y $3+\\sqrt2$ son válidos: ambos pertenecen a $(1,5)$ y sus dos argumentos logarítmicos son positivos.",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-af3e8924ac",
+        "content": "Solo se conocen los primeros cuatro términos de una sucesión: $1,2,4,8$. Un estudiante dice: «El quinto necesariamente es 16, porque ya hay suficientes datos para establecer una única regla». ¿Qué evaluación es correcta?",
+        "difficulty": 1450,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "sucesiones y límites",
+        "options": [
+            "El 16 es compatible con duplicar cada término, pero los cuatro datos no determinan una única regla para el quinto.",
+            "El 16 es obligatorio: cuatro términos siempre determinan cualquier sucesión.",
+            "El quinto necesariamente es 12 porque se debe sumar 4 al último dato.",
+            "Ningún quinto término real es posible, porque los incrementos iniciales son distintos."
+        ],
+        "correct_option": "El 16 es compatible con duplicar cada término, pero los cuatro datos no determinan una única regla para el quinto.",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
         "id": "S11-b9d420101d",
         "content": "La gráfica muestra los kilogramos de material reciclable recogidos por un barrio durante cuatro días. ¿Cuántos kilogramos más se recogieron el jueves que el martes?",
         "difficulty": 800,
@@ -802,6 +1205,409 @@
         ]
     },
     {
+        "id": "S11-5fc80b1e50",
+        "content": "La gráfica muestra los préstamos mensuales de una biblioteca durante enero, febrero, marzo y abril. ¿En qué mes hubo un $50\\,\\%$ más de préstamos que en enero?",
+        "difficulty": 950,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "Marzo",
+            "Febrero",
+            "Abril",
+            "Enero"
+        ],
+        "correct_option": "Marzo",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_02_01.webp"
+    },
+    {
+        "id": "S11-1a4589de9c",
+        "content": "De 100 estudiantes, 60 usan bus, 25 usan bicicleta y 10 usan ambos medios al menos una vez por semana. ¿Cuántos no usan ninguno de esos dos medios?",
+        "difficulty": 1000,
+        "topic": "Estadística",
+        "subtopic": "conjuntos: unión, intersección y contenencia",
+        "options": [
+            "$10$",
+            "$25$",
+            "$15$",
+            "$35$"
+        ],
+        "correct_option": "$25$",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-255cedb116",
+        "content": "Un taller ofrece camisetas en 2 cortes, con 3 estampados y en 2 tallas. Cada pedido lleva exactamente una opción de cada tipo, y todas las combinaciones se pueden fabricar. ¿Qué expresión representa la cantidad de versiones diferentes?",
+        "difficulty": 850,
+        "topic": "Estadística",
+        "subtopic": "conteos con principios de suma y multiplicación",
+        "options": [
+            "$(2+3)\\cdot2$",
+            "$2\\cdot3+2$",
+            "$2\\cdot3\\cdot2$",
+            "$2+3+2$"
+        ],
+        "correct_option": "$2\\cdot3\\cdot2$",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-aa4f188e20",
+        "content": "Una balanza indica 245 g y su error absoluto máximo es 2 g. ¿Qué intervalo contiene todos los pesos reales compatibles con esa medición?",
+        "difficulty": 1000,
+        "topic": "Estadística",
+        "subtopic": "estimación del error",
+        "options": [
+            "$[245,247]$ g",
+            "$[243,245]$ g",
+            "$[241,249]$ g",
+            "$[243,247]$ g"
+        ],
+        "correct_option": "$[243,247]$ g",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto laboral",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-97fdd72722",
+        "content": "El histograma agrupa los tiempos, en minutos, de 30 entregas. Los intervalos incluyen su extremo izquierdo y excluyen el derecho. ¿En cuál intervalo se encuentra la mediana?",
+        "difficulty": 1100,
+        "topic": "Estadística",
+        "subtopic": "varianza, percentiles, mediana y correlación",
+        "options": [
+            "$[20,30)$",
+            "$[0,10)$",
+            "$[10,20)$",
+            "$[30,40)$"
+        ],
+        "correct_option": "$[20,30)$",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto laboral",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_02_05.webp"
+    },
+    {
+        "id": "S11-f5617fb792",
+        "content": "Para estudiar las viviendas de un municipio, primero se seleccionan al azar 30 barrios. Después, en cada barrio elegido, se seleccionan al azar 10 viviendas. ¿Cuál es la unidad que se selecciona en la primera etapa?",
+        "difficulty": 1050,
+        "topic": "Estadística",
+        "subtopic": "población, muestra e inferencia",
+        "options": [
+            "El conjunto de 300 viviendas.",
+            "Un barrio.",
+            "Una vivienda.",
+            "Un habitante."
+        ],
+        "correct_option": "Un barrio.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-558ae33b7f",
+        "content": "Un control automático revisó 120 piezas: rechazó 18, de las cuales 12 tenían defecto; aceptó 102, de las cuales 3 tenían defecto. Se elige al azar una de las piezas rechazadas. ¿Cuál es la probabilidad de que tenga defecto?",
+        "difficulty": 1150,
+        "topic": "Estadística",
+        "subtopic": "probabilidad",
+        "options": [
+            "$\\frac{1}{8}$",
+            "$\\frac{4}{5}$",
+            "$\\frac{2}{3}$",
+            "$\\frac{1}{10}$"
+        ],
+        "correct_option": "$\\frac{2}{3}$",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-45627d12bc",
+        "content": "La gráfica muestra los préstamos mensuales de una biblioteca durante enero, febrero, marzo y abril. ¿Qué fracción del total de préstamos de los cuatro meses corresponde a marzo?",
+        "difficulty": 1150,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "$\\frac{1}{2}$",
+            "$\\frac{2}{5}$",
+            "$\\frac{1}{4}$",
+            "$\\frac{4}{15}$"
+        ],
+        "correct_option": "$\\frac{4}{15}$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_02_01.webp"
+    },
+    {
+        "id": "S11-9a4acb1ae0",
+        "content": "Una cooperativa tiene 90 socios: 50 participan en huerta, 45 en reciclaje y 15 en ninguna de las dos actividades. ¿Cuántos participan en ambas?",
+        "difficulty": 1200,
+        "topic": "Estadística",
+        "subtopic": "conjuntos: unión, intersección y contenencia",
+        "options": [
+            "$20$",
+            "$5$",
+            "$15$",
+            "$75$"
+        ],
+        "correct_option": "$20$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-0d11e125dd",
+        "content": "Una máquina asigna identificadores de cuatro cifras. La primera no puede ser 0, la última debe ser par y no se repite ninguna cifra. ¿Cuántos identificadores distintos puede asignar?",
+        "difficulty": 1450,
+        "topic": "Estadística",
+        "subtopic": "conteos con principios de suma y multiplicación",
+        "options": [
+            "$4500$",
+            "$2296$",
+            "$2520$",
+            "$2240$"
+        ],
+        "correct_option": "$2296$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-e679a49dc1",
+        "content": "Un medidor redondea longitudes a una cifra decimal; cuando hay empate, elige el valor mayor. Si muestra $24{,}6$ cm, ¿qué intervalo describe las longitudes que pueden haber producido esa lectura?",
+        "difficulty": 1350,
+        "topic": "Estadística",
+        "subtopic": "estimación del error",
+        "options": [
+            "$[24{,}6;24{,}7)$ cm",
+            "$(24{,}55;24{,}65]$ cm",
+            "$[24{,}55;24{,}65)$ cm",
+            "$[24{,}5;24{,}7]$ cm"
+        ],
+        "correct_option": "$[24{,}55;24{,}65)$ cm",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-f7a3d28520",
+        "content": "Una fábrica produce el $60\\,\\%$ de sus piezas en la línea A y el $40\\,\\%$ en B. Tienen defecto el $2\\,\\%$ de las piezas de A y el $5\\,\\%$ de las de B. Se elige al azar una pieza entre todas las defectuosas. ¿Cuál es la probabilidad de que provenga de B?",
+        "difficulty": 1600,
+        "topic": "Estadística",
+        "subtopic": "probabilidad",
+        "options": [
+            "$\\frac{2}{5}$",
+            "$\\frac{1}{20}$",
+            "$\\frac{1}{50}$",
+            "$\\frac{5}{8}$"
+        ],
+        "correct_option": "$\\frac{5}{8}$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-f3ad74c141",
+        "content": "De ocho voluntarios, dos tienen experiencia y seis no. Se elegirá un comité de tres, sin cargos, que incluya al menos una persona con experiencia. ¿Cuántos comités distintos cumplen la condición?",
+        "difficulty": 1350,
+        "topic": "Estadística",
+        "subtopic": "combinaciones y permutaciones",
+        "options": [
+            "$36$",
+            "$56$",
+            "$30$",
+            "$6$"
+        ],
+        "correct_option": "$36$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-9a194d7398",
+        "content": "Dos rutas registraron 10 entregas cada una. En la primera el tiempo medio fue 20 min y en la segunda 30 min. En ambas, la varianza fue $4$ min$^2$, definida como el promedio de los cuadrados de las diferencias respecto a su propia media. ¿Cuál es la varianza de los 20 tiempos juntos?",
+        "difficulty": 1550,
+        "topic": "Estadística",
+        "subtopic": "varianza, percentiles, mediana y correlación",
+        "options": [
+            "$33$ min$^2$",
+            "$29$ min$^2$",
+            "$4$ min$^2$",
+            "$25$ min$^2$"
+        ],
+        "correct_option": "$29$ min$^2$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-f1c7d0815c",
+        "content": "Un municipio tiene 600 hogares en el centro y 400 en la periferia. Se encuestan al azar 60 de cada zona: 18 del centro y 42 de la periferia separan residuos. Si se extrapola por separado la proporción de cada zona, ¿cuántos hogares del municipio se estima que separan residuos?",
+        "difficulty": 1450,
+        "topic": "Estadística",
+        "subtopic": "población, muestra e inferencia",
+        "options": [
+            "$300$",
+            "$700$",
+            "$460$",
+            "$500$"
+        ],
+        "correct_option": "$460$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-f13d0ef71d",
+        "content": "Dos sensores independientes detectan una falla con probabilidades del $90\\,\\%$ y del $80\\,\\%$, respectivamente. El sistema avisa si al menos uno la detecta. Cuando ocurre una falla, ¿cuál es la probabilidad de que el sistema avise?",
+        "difficulty": 1250,
+        "topic": "Estadística",
+        "subtopic": "probabilidad",
+        "options": [
+            "$72\\,\\%$",
+            "$85\\,\\%$",
+            "$100\\,\\%$",
+            "$98\\,\\%$"
+        ],
+        "correct_option": "$98\\,\\%$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-20baa5c34a",
+        "content": "Un centro cultural registró 100 visitas en marzo y 110 en abril. La gráfica inicia el eje vertical en 90. Un estudiante concluye: «La barra de abril mide el doble, así que las visitas aumentaron $100\\,\\%$». ¿Qué evaluación es correcta?",
+        "difficulty": 1250,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "$10\\,\\%$ fue el aumento real; comparar longitudes desde un eje recortado no equivale a comparar las cantidades.",
+            "$100\\,\\%$ fue el aumento; basta comparar las longitudes visibles de las barras.",
+            "$110\\,\\%$ fue el aumento, porque esa es la cantidad registrada en abril.",
+            "$20\\,\\%$ fue el aumento, porque la barra pasó de altura 10 a altura 20."
+        ],
+        "correct_option": "$10\\,\\%$ fue el aumento real; comparar longitudes desde un eje recortado no equivale a comparar las cantidades.",
+        "tags": [
+            "Argumentación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_02_17.webp"
+    },
+    {
+        "id": "S11-86cfc00573",
+        "content": "De 120 familias, 80 tienen internet, 60 tienen computador y 30 no tienen ninguno. Un estudiante calcula: paso 1, $80+60=140$; paso 2, $140-120=20$, y dice que 20 tienen ambos. ¿Cuál revisión es correcta?",
+        "difficulty": 1300,
+        "topic": "Estadística",
+        "subtopic": "conjuntos: unión, intersección y contenencia",
+        "options": [
+            "$140$ tienen ambos; el paso 2 no se necesita.",
+            "$50$ tienen ambos; en el paso 2 se debe restar $90$, que es el número de familias con al menos uno.",
+            "$20$ tienen ambos; los dos pasos usan correctamente la población total.",
+            "$15$ tienen ambos; se debe dividir el número sin ninguno entre dos."
+        ],
+        "correct_option": "$50$ tienen ambos; en el paso 2 se debe restar $90$, que es el número de familias con al menos uno.",
+        "tags": [
+            "Argumentación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-fc31704fba",
+        "content": "Una etiqueta lleva una de 26 letras permitidas por el sistema, seguida de dos cifras del 0 al 9. Se permite repetir cifras. Un empleado suma $26+10+10=46$ y afirma que ese es el número de etiquetas. ¿Qué argumento corrige su procedimiento?",
+        "difficulty": 1250,
+        "topic": "Estadística",
+        "subtopic": "conteos con principios de suma y multiplicación",
+        "options": [
+            "$2340$ etiquetas: se debe usar $26\\cdot10\\cdot9$, aunque se permita repetir cifras.",
+            "$520$ etiquetas: las dos posiciones numéricas forman un solo grupo de 20 opciones.",
+            "$2600$ etiquetas: las tres elecciones se combinan y deben multiplicarse como $26\\cdot10\\cdot10$.",
+            "$46$ etiquetas: como son tres tipos de símbolos se suman sus cantidades."
+        ],
+        "correct_option": "$2600$ etiquetas: las tres elecciones se combinan y deben multiplicarse como $26\\cdot10\\cdot10$.",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-73d474d6fd",
+        "content": "De cinco mujeres y cuatro hombres se elige un comité de cuatro personas, sin cargos, con al menos dos mujeres. Una estudiante calcula $\\binom52\\binom42=60$ y dice que contó todos los comités permitidos. ¿Cuál evaluación es correcta?",
+        "difficulty": 1650,
+        "topic": "Estadística",
+        "subtopic": "combinaciones y permutaciones",
+        "options": [
+            "$60$ comités: al menos dos mujeres obliga a escoger exactamente dos.",
+            "$100$ comités: basta agregar el caso de tres mujeres, pues cuatro mujeres no está permitido.",
+            "$120$ comités: hay que duplicar los 60 para intercambiar mujeres y hombres.",
+            "$105$ comités: a los 60 se agregan 40 con tres mujeres y uno de los hombres, y 5 con cuatro mujeres."
+        ],
+        "correct_option": "$105$ comités: a los 60 se agregan 40 con tres mujeres y uno de los hombres, y 5 con cuatro mujeres.",
+        "tags": [
+            "Argumentación",
+            "Contexto comunitario",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-c39a287351",
+        "content": "Un taller hizo seis reparaciones con tiempo promedio de 10 min y cuatro con promedio de 25 min. El supervisor dice que el promedio de las diez fue $(10+25)/2=17{,}5$ min. ¿Cuál revisión es correcta?",
+        "difficulty": 1400,
+        "topic": "Estadística",
+        "subtopic": "promedio y rango",
+        "options": [
+            "$16$ min: se deben ponderar los dos promedios por seis y cuatro reparaciones.",
+            "$17{,}5$ min: todo promedio de dos promedios se obtiene sumando y dividiendo entre dos.",
+            "$35$ min: deben sumarse los promedios sin dividir.",
+            "$19$ min: se debe ponderar el promedio 10 por cuatro y el promedio 25 por seis."
+        ],
+        "correct_option": "$16$ min: se deben ponderar los dos promedios por seis y cuatro reparaciones.",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
         "id": "S11-83ce98257b",
         "content": "En el plano de un barrio, la biblioteca está en $(2,1)$ y el puesto de salud en $(2,6)$. Cada unidad representa una cuadra. ¿Cuál es la distancia en línea recta entre ambos lugares?",
         "difficulty": 800,
@@ -1144,5 +1950,351 @@
             "Contenido no genérico"
         ],
         "image_url": "items/assets/saber11/geometria_01_18.webp"
+    },
+    {
+        "id": "S11-51e27a17b7",
+        "content": "En el plano de la figura cada unidad representa 250 m. Se camina desde A hasta B solo por calles horizontales o verticales, sin diagonales. ¿Cuál es la menor distancia que se puede recorrer?",
+        "difficulty": 1100,
+        "topic": "Geometría",
+        "subtopic": "coordenadas cartesianas",
+        "options": [
+            "$1750$ m",
+            "$1250$ m",
+            "$750$ m",
+            "$1000$ m"
+        ],
+        "correct_option": "$1750$ m",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_02_01.webp"
+    },
+    {
+        "id": "S11-a06dd46362",
+        "content": "En la figura, $r\\parallel s$. Los ángulos marcados $65^\\circ$ y $\\alpha$ son interiores del mismo lado de la transversal. ¿Cuánto mide $\\alpha$?",
+        "difficulty": 1050,
+        "topic": "Geometría",
+        "subtopic": "paralelismo y perpendicularidad",
+        "options": [
+            "$130^\\circ$",
+            "$115^\\circ$",
+            "$65^\\circ$",
+            "$25^\\circ$"
+        ],
+        "correct_option": "$115^\\circ$",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_02_02.webp"
+    },
+    {
+        "id": "S11-f51f981f9e",
+        "content": "Un envase cilíndrico tiene radio de 3 cm y altura de 8 cm. Una etiqueta cubre exactamente su superficie lateral, sin cubrir las dos bases ni superponerse. ¿Qué área tiene la etiqueta?",
+        "difficulty": 1100,
+        "topic": "Geometría",
+        "subtopic": "sólidos y sus medidas",
+        "options": [
+            "$66 \\pi$ cm$^2$",
+            "$24 \\pi$ cm$^2$",
+            "$48 \\pi$ cm$^2$",
+            "$18 \\pi$ cm$^2$"
+        ],
+        "correct_option": "$48 \\pi$ cm$^2$",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-bcbc410f87",
+        "content": "Una pieza está en $P=(3,4,12)$ m de una bodega, donde z mide altura. Se baja verticalmente hasta el suelo y después se lleva en línea recta por el suelo al origen $(0,0,0)$. ¿Qué distancia total recorre por esa ruta?",
+        "difficulty": 1150,
+        "topic": "Geometría",
+        "subtopic": "coordenadas polares y tridimensionales",
+        "options": [
+            "$13$ m",
+            "$12$ m",
+            "$5$ m",
+            "$17$ m"
+        ],
+        "correct_option": "$17$ m",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto laboral",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-ae7cfb09ea",
+        "content": "Dos triángulos tienen ángulos correspondientes de $40^\\circ$, $60^\\circ$ y $80^\\circ$. Un lado del primero mide 6 cm y su correspondiente del segundo 9 cm. ¿Cuál es la razón entre el perímetro del segundo y el del primero?",
+        "difficulty": 1100,
+        "topic": "Geometría",
+        "subtopic": "congruencia y semejanza",
+        "options": [
+            "$\\frac{3}{2}$",
+            "$1$",
+            "$\\frac{9}{4}$",
+            "$\\frac{2}{3}$"
+        ],
+        "correct_option": "$\\frac{3}{2}$",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-137f967023",
+        "content": "El plano de una sala tiene forma de L: a un rectángulo de 10 m por 8 m se le retira en la esquina superior derecha un rectángulo de 4 m por 3 m, como muestra la figura. ¿Qué expresión calcula el área de la sala?",
+        "difficulty": 1100,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "$10\\cdot8-4-3$",
+            "$10\\cdot8-4\\cdot3$",
+            "$(10-4)(8-3)$",
+            "$10\\cdot8+4\\cdot3$"
+        ],
+        "correct_option": "$10\\cdot8-4\\cdot3$",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_02_06.webp"
+    },
+    {
+        "id": "S11-c2f8cca02b",
+        "content": "En un plano, la escuela está en $(-3,2)$ y la biblioteca en $(5,2)$. Se instalará un poste sobre el eje horizontal, a la misma distancia de los dos edificios. ¿Dónde debe quedar?",
+        "difficulty": 1300,
+        "topic": "Geometría",
+        "subtopic": "coordenadas cartesianas",
+        "options": [
+            "$(4,0)$",
+            "$(1,2)$",
+            "$(1,0)$",
+            "$(-1,0)$"
+        ],
+        "correct_option": "$(1,0)$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-076d0c9a00",
+        "content": "Una calle r sigue la recta $y=2x-3$. Otra calle s es paralela a r. Se diseña una tercera t perpendicular a s y que pase por $(1,4)$. ¿Cuál ecuación representa t?",
+        "difficulty": 1450,
+        "topic": "Geometría",
+        "subtopic": "paralelismo y perpendicularidad",
+        "options": [
+            "$y=-2x+6$",
+            "$y=\\frac12x+\\frac72$",
+            "$y=2x+2$",
+            "$y=-\\frac12x+\\frac92$"
+        ],
+        "correct_option": "$y=-\\frac12x+\\frac92$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-7f06f5f3a0",
+        "content": "Un artesano forma marcos triangulares con varillas de 5 cm, 8 cm y x cm, donde x es entero positivo. El perímetro debe ser al menos 20 cm y menor que 24 cm. ¿Cuántos valores de x sirven?",
+        "difficulty": 1400,
+        "topic": "Geometría",
+        "subtopic": "desigualdad triangular",
+        "options": [
+            "$4$",
+            "$5$",
+            "$9$",
+            "$3$"
+        ],
+        "correct_option": "$4$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-5219203f51",
+        "content": "Un tanque cilíndrico de radio interior 20 cm y altura interior 80 cm está lleno de agua al $75\\,\\%$ de su capacidad. Se pasa toda el agua, sin pérdidas, a otro cilindro de radio interior 30 cm. ¿Qué altura alcanza el agua en el segundo?",
+        "difficulty": 1600,
+        "topic": "Geometría",
+        "subtopic": "sólidos y sus medidas",
+        "options": [
+            "$\\frac{320}{9}$ cm",
+            "$\\frac{80}{3}$ cm",
+            "$40$ cm",
+            "$60$ cm"
+        ],
+        "correct_option": "$\\frac{80}{3}$ cm",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-4031f9c93c",
+        "content": "Una maqueta sólida tiene forma de pirámide de base cuadrada, con lado de base 12 cm y altura 9 cm. Se corta con un plano paralelo a la base a 3 cm del vértice, medidos sobre la altura, y se retira la pirámide pequeña superior. ¿Qué volumen queda?",
+        "difficulty": 1550,
+        "topic": "Geometría",
+        "subtopic": "polígonos y pirámides",
+        "options": [
+            "$384$ cm$^3$",
+            "$16$ cm$^3$",
+            "$416$ cm$^3$",
+            "$288$ cm$^3$"
+        ],
+        "correct_option": "$416$ cm$^3$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-fd99052875",
+        "content": "Un salón rectangular mide 6 m por 8 m y tiene altura de 3 m. Un cable recto une una esquina del piso con la esquina opuesta del techo. ¿Cuál es la longitud mínima del cable, sin añadir sobrantes?",
+        "difficulty": 1400,
+        "topic": "Geometría",
+        "subtopic": "teoremas de Pitágoras y Tales",
+        "options": [
+            "$17$ m",
+            "$10$ m",
+            "$13$ m",
+            "$\\sqrt{109}$ m"
+        ],
+        "correct_option": "$\\sqrt{109}$ m",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-287fb5f2ee",
+        "content": "Un jardín circular de radio 6 m tendrá un andador exterior de ancho uniforme 2 m, como en la figura. Cubrir el andador cuesta 20000 pesos por metro cuadrado. Usando $\\pi\\approx3{,}14$, ¿cuál es el costo total de cubrir solo el andador?",
+        "difficulty": 1400,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "$1758400$ pesos",
+            "$4019200$ pesos",
+            "$2260800$ pesos",
+            "$251200$ pesos"
+        ],
+        "correct_option": "$1758400$ pesos",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_02_13.webp"
+    },
+    {
+        "id": "S11-dae1fe500d",
+        "content": "Para hallar el punto medio entre $A=(-4,3)$ y $B=(2,7)$, un estudiante calcula $((2-(-4))/2,(7-3)/2)=(3,2)$. ¿Cuál corrección es válida?",
+        "difficulty": 1150,
+        "topic": "Geometría",
+        "subtopic": "coordenadas cartesianas",
+        "options": [
+            "$(-1,2)$; solo debe promediarse x y en y se mantiene la diferencia.",
+            "$(-1,5)$; el punto medio promedia las coordenadas de los extremos, no sus diferencias.",
+            "$(3,2)$; dividir entre dos cualquier desplazamiento produce el punto medio.",
+            "$(-2,10)$; basta sumar las coordenadas sin dividir."
+        ],
+        "correct_option": "$(-1,5)$; el punto medio promedia las coordenadas de los extremos, no sus diferencias.",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-44fdd2d8c2",
+        "content": "Para trazar una recta perpendicular a $y=(2/3)x-1$ por $(3,4)$, un técnico hace: paso 1, cambia solo el signo de la pendiente y obtiene $-2/3$; paso 2, calcula $b=6$. ¿Cuál revisión corrige el primer error y la ecuación final?",
+        "difficulty": 1450,
+        "topic": "Geometría",
+        "subtopic": "paralelismo y perpendicularidad",
+        "options": [
+            "$m=2/3$ y $b=2$; se debe conservar la pendiente para que sean perpendiculares.",
+            "$m=3/2$ y $b=-1/2$; basta invertir la pendiente sin cambiar su signo.",
+            "$m=-3/2$ y $b=17/2$; el primer error está en usar solo el cambio de signo.",
+            "$m=-2/3$ y $b=6$; ambos pasos son correctos."
+        ],
+        "correct_option": "$m=-3/2$ y $b=17/2$; el primer error está en usar solo el cambio de signo.",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-5bb9f7ba15",
+        "content": "Para un triángulo con lados 7,10,x, un estudiante escribe $7-10<x<7+10$, es decir $-3<x<17$, y acepta $x=1$. ¿Qué revisión es correcta?",
+        "difficulty": 1350,
+        "topic": "Geometría",
+        "subtopic": "desigualdad triangular",
+        "options": [
+            "$-3<x<17$; basta restar los lados en cualquier orden.",
+            "$3\\le x\\le17$; los extremos también forman un triángulo no degenerado.",
+            "$0<x<17$; la positividad del tercer lado es la única condición inferior.",
+            "$3<x<17$; el límite inferior es la diferencia absoluta, y un lado 1 no permite cerrar el triángulo."
+        ],
+        "correct_option": "$3<x<17$; el límite inferior es la diferencia absoluta, y un lado 1 no permite cerrar el triángulo.",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-5a1675f14e",
+        "content": "Una caja rectangular mide 2 m por 3 m por 6 m. Para medir su diagonal espacial, un estudiante hace: paso 1, diagonal de la base $=2+3=5$; paso 2, diagonal espacial $=\\sqrt{5^2+6^2}=\\sqrt{61}$. ¿Qué revisión es correcta?",
+        "difficulty": 1650,
+        "topic": "Geometría",
+        "subtopic": "teoremas de Pitágoras y Tales",
+        "options": [
+            "$7$ m; el primer paso debe dar $\\sqrt{2^2+3^2}=\\sqrt{13}$, y después se combina perpendicularmente con 6.",
+            "$\\sqrt{61}$ m; ambos pasos aplican correctamente Pitágoras.",
+            "$\\sqrt{13}$ m; al medir la diagonal espacial no se usa la altura.",
+            "$11$ m; se deben sumar las tres dimensiones para obtener la distancia recta."
+        ],
+        "correct_option": "$7$ m; el primer paso debe dar $\\sqrt{2^2+3^2}=\\sqrt{13}$, y después se combina perpendicularmente con 6.",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-3f587db773",
+        "content": "Una imagen del plano se transforma mediante $T(x,y)=(2x,3y)$. Un estudiante afirma que el área se duplica porque la coordenada horizontal se multiplica por 2. ¿Cuál evaluación es correcta?",
+        "difficulty": 1300,
+        "topic": "Geometría",
+        "subtopic": "transformaciones en el plano",
+        "options": [
+            "El área se multiplica por $5$, al sumar los dos factores de escala.",
+            "El área se multiplica por $6$, porque cada longitud horizontal se duplica y cada vertical se triplica.",
+            "El área se multiplica por $2$; basta considerar el cambio horizontal.",
+            "El área se multiplica por $3$; basta considerar el cambio vertical."
+        ],
+        "correct_option": "El área se multiplica por $6$, porque cada longitud horizontal se duplica y cada vertical se triplica.",
+        "tags": [
+            "Argumentación",
+            "Contexto personal",
+            "Contenido no genérico"
+        ]
     }
 ]

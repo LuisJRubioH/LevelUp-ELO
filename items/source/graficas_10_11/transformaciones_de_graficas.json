@@ -241,7 +241,7 @@
       "hints": {
         "n1": "El desplazamiento horizontal afecta a todos los términos de la expansión.",
         "n2": "Expande el cubo antes de sumar la unidad final.",
-        "n3": "Los coeficientes de $x^3,x^2,x$ son 1,menos 3,3; los términos constantes se cancelan."
+        "n3": "Los coeficientes de $x^3,x^2,x$ son $1$, $-3$ y $3$; los términos constantes se cancelan."
       },
       "graph": {
         "variant": "curve",

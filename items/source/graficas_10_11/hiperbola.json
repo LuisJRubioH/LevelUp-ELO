@@ -8,7 +8,7 @@
     "g02_error_1": "La distancia vertical al vértice es la raíz de 4, es decir 2.",
     "g02_error_2": "El centro es donde x más 1 e y menos 1 se anulan.",
     "g03_error_1": "Usaste pendientes de magnitud un medio: la razón vertical sobre horizontal debe ser 2.",
-    "g03_error_2": "Invierte los signos interiores al localizar el centro menos 2,1.",
+    "g03_error_2": "Invierte los signos interiores al localizar el centro $(-2,1)$.",
     "g04_error_1": "Para anular los cuadrados se usa x igual a 1 e y igual a menos 1.",
     "g04_error_2": "El control horizontal debe medir 2 y el vertical 3, siguiendo sus propias variables."
   },
@@ -80,7 +80,7 @@
       "hints": {
         "n1": "El signo positivo está en el término de y.",
         "n2": "Aunque abra verticalmente, el control a es horizontal.",
-        "n3": "Centro menos 1,1; a vale 1 y b vale 2."
+        "n3": "Centro $(-1,1)$; a vale 1 y b vale 2."
       },
       "graph": {
         "variant": "conic",
@@ -198,7 +198,7 @@
       "hints": {
         "n1": "Las ramas abren arriba y abajo porque el término positivo es el de y.",
         "n2": "Lee el tamaño horizontal bajo x, aunque se escriba después.",
-        "n3": "El centro es 1,menos 1; a es 2 y b es 3."
+        "n3": "El centro es $(1,-1)$; a es 2 y b es 3."
       },
       "graph": {
         "variant": "conic",

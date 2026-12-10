@@ -4,7 +4,7 @@
   "feedback": {
     "default": "Distingue pendiente y corte: comprueba cuánto cambia y por cada paso en x y, para el corte horizontal, impón y igual a cero.",
     "g01_error_1": "El término menos 4 indica la altura cuando x es cero; no es el corte horizontal.",
-    "g01_error_2": "La pendiente es positiva: para subir desde menos 4 hasta cero hay que avanzar hacia x positiva.",
+    "g01_error_2": "Al despejar $2x-4=0$, el 4 pasa sumando: $2x=4$, así que el corte horizontal está en $x=2$.",
     "g02_error_1": "Cambiar solo el signo no basta: la pendiente perpendicular es el recíproco negativo.",
     "g02_error_2": "El recíproco debe llevar signo negativo para que el producto de pendientes sea menos 1.",
     "g03_error_1": "El punto medio usa sumas de coordenadas; las diferencias describen un desplazamiento.",
@@ -76,7 +76,7 @@
             0,
             -4
           ],
-          "misconception": "pendiente_resta_cruzada",
+          "misconception": "despeja_corte_con_signo_errado_recta",
           "feedback": "g01_error_2"
         }
       ]
