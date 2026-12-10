@@ -87,7 +87,7 @@ const es = {
 
   // ── Consola de administración (shell) ───────────────────────────────────────
   adminShell: {
-    tag: "MOTOR ELO · ADMINISTRACIÓN",
+    tag: "Motor ELO · Administración",
     role: "Administrador",
     closeMenu: "Cerrar menú",
     aiKey: "Key",

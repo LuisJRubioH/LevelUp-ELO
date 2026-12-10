@@ -89,7 +89,7 @@ const en: TranslationKeys = {
 
   // ── Admin console (shell) ───────────────────────────────────────────────────
   adminShell: {
-    tag: "ELO ENGINE · ADMINISTRATION",
+    tag: "ELO engine · Administration",
     role: "Administrator",
     closeMenu: "Close menu",
     aiKey: "Key",
