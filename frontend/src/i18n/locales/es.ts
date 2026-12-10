@@ -21,6 +21,32 @@ const es = {
     import: "Importar estudiantes",
   },
 
+  // ── Shell de las consolas (estudiante y docente) ─────────────────────────────
+  shell: {
+    studentPractice: "Practicar",
+    studentCourses: "Materias",
+    studentProgress: "Progreso",
+    studentLeague: "Liga",
+    studentExams: "Exámenes",
+    studentProcedure: "Procedimiento",
+    studentMap: "Mapa",
+    teacherGroups: "Grupos",
+    teacherProcedures: "Procedimientos",
+    teacherExams: "Exámenes",
+    teacherExport: "Exportar datos",
+    closeMenu: "Cerrar menú",
+    aiKey: "Key",
+    aiKeyOwn: "Tuya",
+    aiKeySystem: "Del sistema",
+    aiKeyPlaceholder: "Tu API key (opcional)",
+    roleStudent: "Estudiante",
+    roleTeacher: "Docente",
+    lightMode: "☀️ Modo claro",
+    darkMode: "🌙 Modo oscuro",
+    myName: "Mi nombre",
+    changePassword: "Cambiar contraseña",
+  },
+
   // ── Login ────────────────────────────────────────────────────────────────────
   login: {
     title: "Iniciar sesión",

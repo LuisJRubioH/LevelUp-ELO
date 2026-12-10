@@ -26,13 +26,13 @@ import { MobileBar } from "../../components/Layout/MobileBar";
 import "../Teacher/TeacherConsole.css";
 
 const NAV = [
-  { path: "/student", label: "Practicar", ic: "🎯" },
-  { path: "/student/courses", label: "Materias", ic: "📚" },
-  { path: "/student/stats", label: "Progreso", ic: "📈" },
-  { path: "/student/league", label: "Liga", ic: "⚔️" },
-  { path: "/student/exam", label: "Exámenes", ic: "📋" },
-  { path: "/student/procedure", label: "Procedimiento", ic: "✍️" },
-  { path: "/student/feedback", label: "KatIA", ic: "💬" },
+  { path: "/student", label: "shell.studentPractice", ic: "🎯" },
+  { path: "/student/courses", label: "shell.studentCourses", ic: "📚" },
+  { path: "/student/stats", label: "shell.studentProgress", ic: "📈" },
+  { path: "/student/league", label: "shell.studentLeague", ic: "⚔️" },
+  { path: "/student/exam", label: "shell.studentExams", ic: "📋" },
+  { path: "/student/procedure", label: "shell.studentProcedure", ic: "✍️" },
+  { path: "/student/feedback", label: "KatIA", ic: "💬", raw: true },
 ];
 const MOB = [NAV[0], NAV[1], NAV[2], NAV[3], NAV[6]];
 
@@ -41,7 +41,8 @@ function initials(n: string) {
 }
 
 export function StudentLayout({ children }: { children: ReactNode }) {
-  const { i18n } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const navLabel = (n: { label: string; raw?: boolean }) => (n.raw ? n.label : t(n.label));
   const navigate = useNavigate();
   const location = useLocation();
   const user = useAuthStore((s) => s.user);
@@ -85,7 +86,7 @@ export function StudentLayout({ children }: { children: ReactNode }) {
           ref={closeRef}
           type="button"
           className="tc-side-close"
-          aria-label="Cerrar menú"
+          aria-label={t("shell.closeMenu")}
           onClick={() => setMenuOpen(false)}
         >
           ✕
@@ -102,7 +103,7 @@ export function StudentLayout({ children }: { children: ReactNode }) {
           {NAV.map((n) => (
             <Link key={n.path} to={n.path} className={"nav-item" + (location.pathname === n.path ? " on" : "")}>
               <span className="ic">{n.ic}</span>
-              {n.label}
+              {navLabel(n)}
             </Link>
           ))}
           {courseId && (
@@ -111,27 +112,27 @@ export function StudentLayout({ children }: { children: ReactNode }) {
               className={"nav-item" + (onMap ? " on" : "")}
             >
               <span className="ic">🗺️</span>
-              Mapa
+              {t("shell.studentMap")}
             </Link>
           )}
 
           <div className={"tc-ai" + (aiOpen ? " open" : "")} style={{ marginTop: "auto" }}>
             <button className="head" onClick={() => setAiOpen((o) => !o)} aria-expanded={aiOpen}>
               <span className={"dot " + (apiKey ? "ok" : "off")} />
-              API de IA · KatIA
+              {t("layout.aiConfig")} · KatIA
               <span className="chev">▾</span>
             </button>
             <div className="body">
               <div className="row">
-                <span>Key</span>
-                <b>{apiKey ? "Tuya" : "Del sistema"}</b>
+                <span>{t("shell.aiKey")}</span>
+                <b>{apiKey ? t("shell.aiKeyOwn") : t("shell.aiKeySystem")}</b>
               </div>
               <input
                 className="ai-input"
                 type="password"
                 value={apiKey}
                 onChange={(e) => setApiKey(e.target.value)}
-                placeholder="Tu API key (opcional)"
+                placeholder={t("shell.aiKeyPlaceholder")}
               />
             </div>
           </div>
@@ -143,7 +144,7 @@ export function StudentLayout({ children }: { children: ReactNode }) {
             <div className="meta">
               <b>{ownName}</b>
               <span>
-                <span className="role">Estudiante</span>
+                <span className="role">{t("shell.roleStudent")}</span>
                 {user?.education_level ? ` · ${user.education_level}` : ""}
               </span>
             </div>
@@ -153,7 +154,7 @@ export function StudentLayout({ children }: { children: ReactNode }) {
           </div>
           <div className="tc-toggles">
             <button className="tc-tog" onClick={toggleTheme}>
-              {theme === "light" ? "🌙 Modo oscuro" : "☀️ Modo claro"}
+              {theme === "light" ? t("shell.darkMode") : t("shell.lightMode")}
             </button>
             <button className="tc-tog" onClick={() => i18n.changeLanguage(lang === "es" ? "en" : "es")}>
               🌐 {lang.toUpperCase()}
@@ -161,14 +162,14 @@ export function StudentLayout({ children }: { children: ReactNode }) {
           </div>
           {/* Spec 004 FR-025: el estudiante cambia su nombre visible. */}
           <button className="tc-logout" onClick={() => navigate("/mi-nombre")}>
-            Mi nombre
+            {t("shell.myName")}
           </button>
           {/* Spec 004 FR-026: el propio usuario cambia su contraseña. */}
           <button className="tc-logout" onClick={() => navigate("/cambiar-contrasena")}>
-            Cambiar contraseña
+            {t("shell.changePassword")}
           </button>
           <button className="tc-logout" onClick={handleLogout}>
-            Cerrar sesión →
+            {t("layout.logout")}
           </button>
         </div>
       </aside>
@@ -186,7 +187,7 @@ export function StudentLayout({ children }: { children: ReactNode }) {
             <span className="ic" aria-hidden="true">
               {n.ic}
             </span>
-            <span>{n.label}</span>
+            <span>{navLabel(n)}</span>
           </Link>
         ))}
       </nav>

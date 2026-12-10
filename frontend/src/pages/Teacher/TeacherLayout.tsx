@@ -25,11 +25,11 @@ import { MobileBar } from "../../components/Layout/MobileBar";
 import "./TeacherConsole.css";
 
 const NAV = [
-  { path: "/teacher", label: "Dashboard", ic: "▦" },
-  { path: "/teacher/groups", label: "Grupos", ic: "👥" },
-  { path: "/teacher/procedures", label: "Procedimientos", ic: "📝" },
-  { path: "/teacher/exams", label: "Exámenes", ic: "📋" },
-  { path: "/teacher/export", label: "Exportar datos", ic: "📤" },
+  { path: "/teacher", label: "nav.dashboard", ic: "▦" },
+  { path: "/teacher/groups", label: "shell.teacherGroups", ic: "👥" },
+  { path: "/teacher/procedures", label: "shell.teacherProcedures", ic: "📝" },
+  { path: "/teacher/exams", label: "shell.teacherExams", ic: "📋" },
+  { path: "/teacher/export", label: "shell.teacherExport", ic: "📤" },
 ];
 
 function initials(name: string): string {
@@ -37,7 +37,7 @@ function initials(name: string): string {
 }
 
 export function TeacherLayout({ children }: { children: ReactNode }) {
-  const { i18n } = useTranslation();
+  const { t, i18n } = useTranslation();
   const navigate = useNavigate();
   const location = useLocation();
   const user = useAuthStore((s) => s.user);
@@ -72,7 +72,7 @@ export function TeacherLayout({ children }: { children: ReactNode }) {
           ref={closeRef}
           type="button"
           className="tc-side-close"
-          aria-label="Cerrar menú"
+          aria-label={t("shell.closeMenu")}
           onClick={() => setMenuOpen(false)}
         >
           ✕
@@ -91,7 +91,7 @@ export function TeacherLayout({ children }: { children: ReactNode }) {
             return (
               <Link key={n.path} to={n.path} className={"nav-item" + (active ? " on" : "")}>
                 <span className="ic">{n.ic}</span>
-                {n.label}
+                {t(n.label)}
               </Link>
             );
           })}
@@ -99,20 +99,20 @@ export function TeacherLayout({ children }: { children: ReactNode }) {
           <div className={"tc-ai" + (aiOpen ? " open" : "")} style={{ marginTop: "auto" }}>
             <button className="head" onClick={() => setAiOpen((o) => !o)} aria-expanded={aiOpen}>
               <span className={"dot " + (apiKey ? "ok" : "off")} />
-              API de IA · KatIA
+              {t("layout.aiConfig")} · KatIA
               <span className="chev">▾</span>
             </button>
             <div className="body">
               <div className="row">
-                <span>Key</span>
-                <b>{apiKey ? "Tuya" : "Del sistema"}</b>
+                <span>{t("shell.aiKey")}</span>
+                <b>{apiKey ? t("shell.aiKeyOwn") : t("shell.aiKeySystem")}</b>
               </div>
               <input
                 className="ai-input"
                 type="password"
                 value={apiKey}
                 onChange={(e) => setApiKey(e.target.value)}
-                placeholder="Tu API key (opcional)"
+                placeholder={t("shell.aiKeyPlaceholder")}
               />
             </div>
           </div>
@@ -124,14 +124,14 @@ export function TeacherLayout({ children }: { children: ReactNode }) {
             <div className="meta">
               <b>{user?.display_name || user?.username}</b>
               <span>
-                <span className="role">Docente</span>
+                <span className="role">{t("shell.roleTeacher")}</span>
                 {user?.education_level ? ` · ${user.education_level}` : ""}
               </span>
             </div>
           </div>
           <div className="tc-toggles">
             <button className="tc-tog" onClick={toggleTheme}>
-              {theme === "light" ? "🌙 Modo oscuro" : "☀️ Modo claro"}
+              {theme === "light" ? t("shell.darkMode") : t("shell.lightMode")}
             </button>
             <button className="tc-tog" onClick={toggleLang}>
               🌐 {lang.toUpperCase()}
@@ -139,10 +139,10 @@ export function TeacherLayout({ children }: { children: ReactNode }) {
           </div>
           {/* Spec 004 FR-026: el propio usuario cambia su contraseña. */}
           <button className="tc-logout" onClick={() => navigate("/cambiar-contrasena")}>
-            Cambiar contraseña
+            {t("shell.changePassword")}
           </button>
           <button className="tc-logout" onClick={handleLogout}>
-            Cerrar sesión →
+            {t("layout.logout")}
           </button>
         </div>
       </aside>
