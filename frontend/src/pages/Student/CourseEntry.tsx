@@ -224,7 +224,7 @@ function CourseHub({
                 {current?.display_rating != null ? current.display_rating.toLocaleString("es-CO") : "—"}
               </div>
               <div className="el">
-                {current?.status === "pending_diagnostic" ? "DIAGNÓSTICO PENDIENTE" : "TU ELO EN EL CURSO"}
+                {current?.status === "pending_diagnostic" ? "Diagnóstico pendiente" : "Tu ELO en el curso"}
               </div>
             </div>
             <div className="dx-result-meta">

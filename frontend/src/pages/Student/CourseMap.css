@@ -55,7 +55,7 @@ html.light .lue-map {
 .lue-map .lm-iconbtn:hover { background: var(--surface-3); border-color: var(--accent-2); }
 .lue-map .lm-iconbtn:active { transform: scale(.94); }
 .lue-map .lm-title { display: flex; flex-direction: column; gap: 4px; margin-right: auto; min-width: 0; }
-.lue-map .lm-kicker { font-family: var(--font-pixel); font-size: 7.5px; letter-spacing: .07em; color: var(--accent-2); text-transform: uppercase; }
+.lue-map .lm-kicker { font-family: var(--font-pixel); font-size: 7.5px; letter-spacing: .07em; color: var(--accent-2); }
 .lue-map .lm-h { font-family: var(--font-display); font-weight: 700; font-size: 24px; letter-spacing: -.025em; line-height: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .lue-map .lm-prog { width: 220px; flex: none; }
 .lue-map .lm-prog-top { display: flex; justify-content: space-between; font-size: 12px; color: var(--dim); margin-bottom: 7px; }

@@ -95,7 +95,7 @@ export function StudentLayout({ children }: { children: ReactNode }) {
             <img className="brand-logo brand-logo-dark" src="/oulad-logo-dark.png" alt="Oulad" />
             <img className="brand-logo brand-logo-light" src="/oulad-logo-light.png" alt="Oulad" />
           </Link>
-          <span className="tag">MOTOR ELO · ESTUDIANTE</span>
+          <span className="tag">Motor ELO · Estudiante</span>
         </div>
 
         <nav className="tc-nav">
