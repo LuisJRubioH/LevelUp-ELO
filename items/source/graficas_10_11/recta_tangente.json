@@ -1,0 +1,259 @@
+{
+  "grado": 11,
+  "subtema": "definición y recta tangente",
+  "feedback": {
+    "default": "La pendiente se mide por el cambio vertical por unidad horizontal cerca del punto; no es la altura del punto ni la pendiente de una secante lejana.",
+    "g01_error_1": "El cero es la altura f de 2; la pendiente mide cómo cambia la altura.",
+    "g01_error_2": "Esa es la pendiente entre x igual a 2 y 3; la tangente usa un cambio cada vez más pequeño.",
+    "g02_error_1": "La altura inicial es 1, pero la curva baja con pendiente menos 3.",
+    "g02_error_2": "La pendiente hasta x igual a 1 es una secante; en x igual a cero la pendiente local es menos 3.",
+    "g03_error_1": "Falta multiplicar por la derivada del argumento 2x, que es 2.",
+    "g03_error_2": "El 1 es el nivel medio y no mide la inclinación de la onda.",
+    "g04_error_1": "El punto tiene altura 1; su pendiente es 2 por la escala del logaritmo.",
+    "g04_error_2": "El logaritmo natural es creciente en su dominio: la pendiente debe ser positiva."
+  },
+  "items": [
+    {
+      "id": "G01",
+      "kind": "graph",
+      "tipo": "estandar",
+      "prompt": "Gira la recta hasta hacerla tangente a $f(x)=(x-1)^2-1$ en $x=2$.",
+      "hints": {
+        "n1": "Distingue la altura de la curva de su inclinación.",
+        "n2": "La derivada de un cuadrado trasladado es dos veces x menos 1.",
+        "n3": "En x igual a 2, la pendiente es 2."
+      },
+      "graph": {
+        "variant": "tangent",
+        "view": {
+          "x": [
+            -2,
+            4
+          ],
+          "y": [
+            -4,
+            6
+          ],
+          "step": [
+            1,
+            1
+          ]
+        },
+        "family": "quadratic",
+        "fixed": [
+          1,
+          1,
+          -1
+        ],
+        "at": 2,
+        "slope_step": 0.5,
+        "slope_range": [
+          -8,
+          8
+        ]
+      },
+      "reference": [
+        2
+      ],
+      "tolerance": 0.2,
+      "named_errors": [
+        {
+          "answer": [
+            0
+          ],
+          "misconception": "usa_ordenada_como_pendiente_tangente",
+          "feedback": "g01_error_1"
+        },
+        {
+          "answer": [
+            3
+          ],
+          "misconception": "usa_la_secante_como_tangente",
+          "feedback": "g01_error_2"
+        }
+      ]
+    },
+    {
+      "id": "G02",
+      "kind": "graph",
+      "tipo": "estandar",
+      "prompt": "Ajusta la tangente a $f(x)=x^3-3x+1$ en $x=0$.",
+      "hints": {
+        "n1": "La curva puede tener altura positiva mientras desciende.",
+        "n2": "Deriva cada término: el 1 no contribuye a la pendiente.",
+        "n3": "La derivada es $3x^2-3$, que vale menos 3 en cero."
+      },
+      "graph": {
+        "variant": "tangent",
+        "view": {
+          "x": [
+            -2,
+            3
+          ],
+          "y": [
+            -4,
+            6
+          ],
+          "step": [
+            1,
+            1
+          ]
+        },
+        "family": "cubic",
+        "fixed": [
+          1,
+          0,
+          -3,
+          1
+        ],
+        "at": 0,
+        "slope_step": 0.5,
+        "slope_range": [
+          -8,
+          8
+        ]
+      },
+      "reference": [
+        -3
+      ],
+      "tolerance": 0.2,
+      "named_errors": [
+        {
+          "answer": [
+            1
+          ],
+          "misconception": "usa_ordenada_como_pendiente_tangente",
+          "feedback": "g02_error_1"
+        },
+        {
+          "answer": [
+            -2
+          ],
+          "misconception": "usa_la_secante_como_tangente",
+          "feedback": "g02_error_2"
+        }
+      ]
+    },
+    {
+      "id": "G03",
+      "kind": "graph",
+      "tipo": "estandar",
+      "prompt": "Encuentra la tangente a $f(x)=2\\sin(2x)+1$ en $x=0$.",
+      "hints": {
+        "n1": "La frecuencia angular también influye en qué tan rápido cambia la altura.",
+        "n2": "Aplica la regla de la cadena al seno de 2x.",
+        "n3": "La derivada es $4\\cos(2x)$: en cero vale 4."
+      },
+      "graph": {
+        "variant": "tangent",
+        "view": {
+          "x": [
+            "-pi/2",
+            "pi/2"
+          ],
+          "y": [
+            -3,
+            5
+          ],
+          "step": [
+            "pi/4",
+            1
+          ]
+        },
+        "family": "sine",
+        "fixed": [
+          2,
+          2,
+          0,
+          1
+        ],
+        "at": 0,
+        "slope_step": 0.5,
+        "slope_range": [
+          -8,
+          8
+        ]
+      },
+      "reference": [
+        4
+      ],
+      "tolerance": 0.2,
+      "named_errors": [
+        {
+          "answer": [
+            2
+          ],
+          "misconception": "omite_factor_interno_derivada_seno",
+          "feedback": "g03_error_1"
+        },
+        {
+          "answer": [
+            1
+          ],
+          "misconception": "usa_ordenada_como_pendiente_tangente",
+          "feedback": "g03_error_2"
+        }
+      ]
+    },
+    {
+      "id": "G04",
+      "kind": "graph",
+      "tipo": "estandar",
+      "prompt": "Gira la tangente a $f(x)=2\\ln x+1$ en $x=1$.",
+      "hints": {
+        "n1": "El logaritmo natural tiene derivada uno sobre x.",
+        "n2": "La escala 2 también multiplica la derivada; el 1 constante desaparece.",
+        "n3": "La pendiente en x igual a 1 es 2 y debe ser positiva."
+      },
+      "graph": {
+        "variant": "tangent",
+        "view": {
+          "x": [
+            0,
+            6
+          ],
+          "y": [
+            -3,
+            5
+          ],
+          "step": [
+            1,
+            1
+          ]
+        },
+        "family": "logarithmic",
+        "fixed": [
+          2,
+          2.718281828459045,
+          1
+        ],
+        "at": 1,
+        "slope_step": 0.5,
+        "slope_range": [
+          -8,
+          8
+        ]
+      },
+      "reference": [
+        2
+      ],
+      "tolerance": 0.2,
+      "named_errors": [
+        {
+          "answer": [
+            1
+          ],
+          "misconception": "usa_ordenada_como_pendiente_tangente",
+          "feedback": "g04_error_1"
+        },
+        {
+          "answer": [
+            -2
+          ],
+          "misconception": "invierte_signo_derivada_logaritmo",
+          "feedback": "g04_error_2"
+        }
+      ]
+    }
+  ]
+}
