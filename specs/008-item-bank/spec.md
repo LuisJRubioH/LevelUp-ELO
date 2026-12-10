@@ -100,7 +100,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **PC** | The 11.° Colegio course «Precálculo y cálculo» (owner, 2026-12-09, D3): its bank written by a generator CI checks byte for byte, from the `calculo_diferencial` items the builder assigned to 11.° — copied under their own ids with the map's topic and subtopic, so `calculo_diferencial` stays a Universidad course — and the new 11.° questions of encargo 03, with an id from the question itself; every item on the 11.° map's closed lists | closed |
 | **O11** | Olimpiada 11.° takes from «Precálculo y cálculo» its topics «Números reales y desigualdades» and «Funciones» — limits and derivatives stay for the school year (owner, 2026-12-08); a Colegio course can lend an olympiad grade only some of its topics | closed |
 | **TG** | The 10.° course's bank written by a generator CI checks byte for byte: its items from before, kept verbatim as its base, then the builder's new 10.° questions of encargo 03 — 20 oblique triangles and 40 of analytic geometry and conics, each key reviewed by the planner — with an id from the question itself and their figures as WebP; Olimpiada 10.° and 11.° copy them | closed |
-| **OP** | The olympiad's own practice questions (encargo 04: number theory, counting and probability, geometry, algebra and functions, logic) enter Olimpiada 10.° and 11.° through the olympiad generator, batch by batch, each key reviewed by the planner: not reserved, with an id from the question itself, on the encargo's closed lists, a question with a doubt waiting outside; first batches for 10.°, 25 questions each of number theory, counting and probability, and geometry | closed |
+| **OP** | The olympiad's own practice questions (encargo 04: number theory, counting and probability, geometry, algebra and functions, logic) enter Olimpiada 10.° and 11.° through the olympiad generator, batch by batch, each key reviewed by the planner: not reserved, with an id from the question itself, on the encargo's closed lists, a question with a doubt waiting outside; both grades complete: in each, 25 questions each of number theory, counting and probability, geometry, and algebra and functions, and 15 of logic | closed |
 | **RC** | The content map's first cycle (MAPA_CONTENIDO_10_11.md § 4–5): rate of change in 10.° and 11.° — new questions for the four empty subtopics «modelación de fenómenos periódicos» and «razón de cambio» (10.°), «tasa media e instantánea» and «gráfica a partir de la derivada» (11.°), each reaching its map goal with at least two items of difficulty ≥ 1100 and at most half of the new ones routine; written by the planner, every key checked by computation; no change to a generator | closed |
 | **EL** | The content map's second cycle: two of 11.°'s empty subtopics, «exponencial y logarítmica» (C11.F5) and «sucesiones y aproximación» (C11.L1) — new questions reaching each map goal with at least three items of difficulty ≥ 1100 and at most half routine; written by the planner, every key checked by computation; no change to a generator (Olimpiada 11.° copies the «Funciones» ones, O11) | closed |
 | **PE** | The content map's third cycle: 11.°'s last empty subtopics of priority 1, «coordenadas polares» (C11.F6) and «error y precisión» (C11.L2) — new questions reaching each map goal with at least three items of difficulty ≥ 1100 and at most half routine — and one new item of difficulty ≥ 1100 in each inherited subtopic of «Funciones» and «Límites y continuidad» that had none; written by the planner, every key checked by computation; no change to a generator (Olimpiada 11.° copies the «Funciones» ones, O11) | closed |
@@ -287,8 +287,27 @@ request that completes a delivery marks it closed and fills all its rows.
   the owner's request (2026-12-09), each key computed by exhaustive count; the builder goes on
   with Geometría. It needs no change to the generator.
 - The third batch, 25 geometry questions for 10.°, is likewise the planner's, at the owner's
-  request, each key checked with coordinates; text only, no figure. The builder goes on with
-  Álgebra y funciones.
+  request, each key checked with coordinates; text only, no figure.
+- The fourth batch, 25 algebra and functions questions for 10.°, is the planner's too, at the
+  owner's request, each key computed exactly or by search.
+- The fifth batch, 15 logic and reasoning questions for 10.°, is the planner's too, at the owner's
+  request, each key checked by exhaustive search over every case. It completes 10.°.
+- The sixth batch, the first for 11.°, 25 number theory questions, is the planner's too, at the
+  owner's request, each key computed exactly or by search; it leans on 11.° ideas (sequences,
+  Wilson's theorem, a function's period, Pell's equation).
+- The seventh batch, 25 counting and probability questions for 11.°, is the planner's too, at the
+  owner's request, each key checked by exhaustive count or an exact sum; it leans on 11.° ideas
+  (recurrences, the binomial theorem, conditional probability, a geometric probability).
+- The eighth batch, 25 geometry questions for 11.°, is the planner's too, at the owner's request,
+  each key checked with coordinates; it leans on 11.° ideas (optimising with means, a series of
+  areas, Ptolemy's theorem, addition formulas, a locus, eccentricity).
+- The ninth batch, 25 algebra and functions questions for 11.°, is the planner's too, at the
+  owner's request, each key computed exactly (sympy) or by search; it leans on 11.° ideas
+  (logarithms and exponentials, inequalities between means, a functional equation, series,
+  recurrences, Vieta's relations).
+- The tenth batch, 15 logic and reasoning questions for 11.°, is the planner's too, at the owner's
+  request, each key checked by exhaustive search. It completes encargo 04: 230 questions,
+  `check_encargo_04.py --final` passes.
 
 ### Session 2026-12-09 (delivery RC)
 

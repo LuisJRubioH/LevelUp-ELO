@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "¿Cuáles son las soluciones reales de $\\log_2x+\\log_2(x-2)=3$?",
+      "options": [
+        "Solo $x=4$",
+        "$x=4$ y $x=-2$",
+        "Solo $x=5$",
+        "No tiene solución"
+      ],
+      "correct_option": "Solo $x=4$",
+      "difficulty": 1250,
+      "distractores": {
+        "$x=4$ y $x=-2$": "Acepta una solución fuera del dominio",
+        "Solo $x=5$": "Suma los argumentos en vez de multiplicarlos",
+        "No tiene solución": "Descarta las dos raíces por el dominio"
+      },
+      "solucion": "Para que existan los logaritmos, $x>2$. Entonces $\\log_2\\big(x(x-2)\\big)=3$, es decir $x^2-2x-8=0$, con raíces $4$ y $-2$. Solo $x=4$ cumple $x>2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "¿Cuánto suman las soluciones reales de $4^x-3\\cdot2^x+2=0$?",
+      "options": [
+        "$3$",
+        "$1$",
+        "$0$",
+        "$2$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1400,
+      "distractores": {
+        "$3$": "Suma los valores de dos a la x",
+        "$0$": "Da el producto de las soluciones",
+        "$2$": "Cuenta las soluciones en vez de sumarlas"
+      },
+      "solucion": "Con $t=2^x>0$ la ecuación es $t^2-3t+2=0$: $t=1$ o $t=2$. Entonces $x=0$ o $x=1$, que suman $1$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Las raíces de $x^3-6x^2+11x-6=0$ son $a$, $b$ y $c$. ¿Cuánto vale $a^2+b^2+c^2$?",
+      "options": [
+        "$36$",
+        "$25$",
+        "$14$",
+        "$58$"
+      ],
+      "correct_option": "$14$",
+      "difficulty": 1350,
+      "distractores": {
+        "$36$": "Eleva al cuadrado la suma de las raíces",
+        "$25$": "Resta la suma de productos una sola vez",
+        "$58$": "Suma el doble de los productos en vez de restarlo"
+      },
+      "solucion": "Por las relaciones de Vieta, $a+b+c=6$ y $ab+bc+ca=11$. Entonces $a^2+b^2+c^2=(a+b+c)^2-2(ab+bc+ca)=36-22=14$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Los números reales $x$ e $y$ cumplen $2^x\\cdot3^y=12$ y $3^x\\cdot2^y=18$. ¿Cuánto vale $x$?",
+      "options": [
+        "$3$",
+        "$1$",
+        "$\\frac32$",
+        "$2$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1450,
+      "distractores": {
+        "$3$": "Da la suma de x e y",
+        "$1$": "Da el valor de y",
+        "$\\frac32$": "Reparte la suma por igual"
+      },
+      "solucion": "Multiplicando, $6^{x+y}=216=6^3$: $x+y=3$. Dividiendo la primera entre la segunda, $\\left(\\frac23\\right)^{x-y}=\\frac{12}{18}=\\frac23$: $x-y=1$. Entonces $x=2$ e $y=1$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "¿Cuántas soluciones reales tiene la ecuación $x^2-4\\lfloor x\\rfloor+3=0$, donde $\\lfloor x\\rfloor$ es la parte entera de $x$?",
+      "options": [
+        "$3$",
+        "$2$",
+        "$6$",
+        "$4$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1600,
+      "distractores": {
+        "$2$": "Trata la parte entera como si fuera x",
+        "$6$": "Cuenta también las raíces negativas",
+        "$4$": "Acepta un candidato sin revisar su intervalo"
+      },
+      "solucion": "Si $\\lfloor x\\rfloor=k$, entonces $x^2=4k-3$ y $k\\le x<k+1$. Hace falta $k^2\\le4k-3$, es decir $1\\le k\\le3$. Con $k=1$: $x=1$; con $k=2$: $x=\\sqrt5\\approx2{,}24$; con $k=3$: $x=3$. Las tres están en su intervalo: son $3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "¿Cuál es el menor valor de $x+\\dfrac9x$ para $x>0$?",
+      "options": [
+        "$10$",
+        "$6$",
+        "$9$",
+        "$3$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1200,
+      "distractores": {
+        "$10$": "Prueba solo con x igual a uno",
+        "$9$": "Toma el numerador de la fracción",
+        "$3$": "Da el valor de x donde se alcanza"
+      },
+      "solucion": "Por la desigualdad entre medias, $x+\\dfrac9x\\ge2\\sqrt{x\\cdot\\dfrac9x}=6$, con igualdad cuando $x=\\dfrac9x$, es decir $x=3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Los números positivos $a$, $b$, $c$ cumplen $a+b+c=1$. ¿Cuál es el menor valor posible de $\\dfrac1a+\\dfrac1b+\\dfrac1c$?",
+      "options": [
+        "$3$",
+        "$1$",
+        "$9$",
+        "$27$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1450,
+      "distractores": {
+        "$3$": "Supone que el mínimo es la cantidad de términos",
+        "$1$": "Toma el inverso de la suma",
+        "$27$": "Eleva la cantidad de términos al cubo"
+      },
+      "solucion": "Por la desigualdad entre la media aritmética y la armónica, $(a+b+c)\\left(\\dfrac1a+\\dfrac1b+\\dfrac1c\\right)\\ge9$, así que la suma es al menos $9$. Se alcanza con $a=b=c=\\frac13$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "¿Cuántos enteros $x$ cumplen $\\log_{1/2}(x-1)>-2$?",
+      "options": [
+        "Infinitos",
+        "$5$",
+        "$4$",
+        "$3$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1400,
+      "distractores": {
+        "Infinitos": "Olvida que la base es menor que uno",
+        "$5$": "Incluye los dos extremos del intervalo",
+        "$4$": "Incluye el extremo x igual a cinco"
+      },
+      "solucion": "El logaritmo exige $x-1>0$. Como la base $\\frac12$ es menor que $1$, el logaritmo decrece y $\\log_{1/2}(x-1)>-2$ equivale a $x-1<\\left(\\frac12\\right)^{-2}=4$. Así $1<x<5$: los enteros $2,3,4$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Los números reales $x$, $y$ cumplen $x^2+y^2=1$. ¿Cuál es el mayor valor posible de $3x+4y$?",
+      "options": [
+        "$5$",
+        "$7$",
+        "$25$",
+        "$\\frac7{\\sqrt2}$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1450,
+      "distractores": {
+        "$7$": "Suma los dos coeficientes",
+        "$25$": "Da el cuadrado del máximo",
+        "$\\frac7{\\sqrt2}$": "Supone que el máximo está en x igual a y"
+      },
+      "solucion": "Por la desigualdad de Cauchy–Schwarz, $3x+4y\\le\\sqrt{3^2+4^2}\\sqrt{x^2+y^2}=5$, con igualdad en $(x,y)=\\left(\\frac35,\\frac45\\right)$. También: con $x=\\cos t$, $y=\\operatorname{sen} t$, $3\\cos t+4\\operatorname{sen} t$ tiene amplitud $5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "¿Cuántos enteros positivos $n$ cumplen $2^n<n^2$?",
+      "options": [
+        "$0$",
+        "$1$",
+        "$3$",
+        "Infinitos"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1400,
+      "distractores": {
+        "$0$": "Cree que la exponencial siempre es mayor",
+        "$3$": "Cuenta también los casos de igualdad",
+        "Infinitos": "Cree que el cuadrado crece más rápido"
+      },
+      "solucion": "Probando: $n=1$: $2>1$; $n=2$: $4=4$; $n=3$: $8<9$; $n=4$: $16=16$. Desde $n=5$, si $2^n>n^2$ entonces $2^{n+1}>2n^2>(n+1)^2$, porque $n^2>2n+1$. Solo $n=3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Sea $f(x)=\\dfrac{2x+1}{x-3}$. ¿Cuánto vale $f^{-1}(1)$?",
+      "options": [
+        "$-\\frac32$",
+        "$-\\frac23$",
+        "$-4$",
+        "$4$"
+      ],
+      "correct_option": "$-4$",
+      "difficulty": 1250,
+      "distractores": {
+        "$-\\frac32$": "Calcula f de uno en vez de la inversa",
+        "$-\\frac23$": "Toma el recíproco de f de uno",
+        "$4$": "Pierde un signo al despejar"
+      },
+      "solucion": "$f^{-1}(1)$ es el número $y$ con $f(y)=1$: $2y+1=y-3$, así que $y=-4$. Se comprueba: $f(-4)=\\dfrac{-7}{-7}=1$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Una función $f$ definida para los reales positivos cumple $f(xy)=f(x)+f(y)$ para todos $x,y>0$, y $f(2)=3$. ¿Cuánto vale $f\\left(\\frac18\\right)$?",
+      "options": [
+        "$9$",
+        "$\\frac1{27}$",
+        "$-24$",
+        "$-9$"
+      ],
+      "correct_option": "$-9$",
+      "difficulty": 1450,
+      "distractores": {
+        "$9$": "Olvida el signo del exponente",
+        "$\\frac1{27}$": "Trata f como una función potencia",
+        "$-24$": "Multiplica en vez de sumar"
+      },
+      "solucion": "Con $x=y=1$: $f(1)=2f(1)$, así que $f(1)=0$. Además $f(8)=f(2)+f(4)=3f(2)=9$, y $0=f(1)=f\\left(8\\cdot\\frac18\\right)=9+f\\left(\\frac18\\right)$. Entonces $f\\left(\\frac18\\right)=-9$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "¿Cuántas soluciones reales tiene la ecuación $2^x=x^2$?",
+      "options": [
+        "$3$",
+        "$2$",
+        "$1$",
+        "$4$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1500,
+      "distractores": {
+        "$2$": "Solo encuentra las soluciones enteras",
+        "$1$": "Solo ve la solución negativa",
+        "$4$": "Cuenta dos soluciones negativas"
+      },
+      "solucion": "$x=2$ y $x=4$ son soluciones. Para $x<0$, $2^x$ crece de $0$ a $1$ y $x^2$ decrece de infinito a $0$: se cortan una vez, entre $-1$ y $0$. Para $x>4$ la exponencial ya va por encima. Son $3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "¿Cuántos enteros positivos están en el dominio de $f(x)=\\log\\left(x^2-5x+6\\right)+\\sqrt{5-x}$?",
+      "options": [
+        "$5$",
+        "$3$",
+        "$2$",
+        "Infinitos"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1350,
+      "distractores": {
+        "$5$": "Ignora la condición del logaritmo",
+        "$2$": "Excluye también el extremo cinco",
+        "Infinitos": "Olvida la condición de la raíz"
+      },
+      "solucion": "El logaritmo pide $x^2-5x+6=(x-2)(x-3)>0$: $x<2$ o $x>3$. La raíz pide $x\\le5$. Los enteros positivos que cumplen ambas son $1$, $4$ y $5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Sea $f(x)=x^2-2$. ¿Cuántas soluciones reales tiene la ecuación $f(f(x))=x$?",
+      "options": [
+        "$2$",
+        "$3$",
+        "$4$",
+        "$1$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1550,
+      "distractores": {
+        "$2$": "Solo cuenta los puntos fijos de f",
+        "$3$": "Pierde una raíz del ciclo de período dos",
+        "$1$": "Solo encuentra la solución positiva mayor"
+      },
+      "solucion": "Las soluciones de $f(x)=x$ también lo son: $x^2-x-2=0$, con $x=2$ y $x=-1$. Dividiendo $f(f(x))-x=x^4-4x^2-x+2$ entre $x^2-x-2$ queda $x^2+x-1$, con dos raíces reales más, $\\frac{-1\\pm\\sqrt5}2$. En total $4$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "¿Cuánto vale $\\dfrac1{1\\cdot2}+\\dfrac1{2\\cdot3}+\\dfrac1{3\\cdot4}+\\cdots+\\dfrac1{99\\cdot100}$?",
+      "options": [
+        "$1$",
+        "$\\frac1{100}$",
+        "$\\frac{98}{99}$",
+        "$\\frac{99}{100}$"
+      ],
+      "correct_option": "$\\frac{99}{100}$",
+      "difficulty": 1250,
+      "distractores": {
+        "$1$": "Suma la serie hasta el infinito",
+        "$\\frac1{100}$": "Se queda con el último término",
+        "$\\frac{98}{99}$": "Corta la cancelación un término antes"
+      },
+      "solucion": "Como $\\dfrac1{k(k+1)}=\\dfrac1k-\\dfrac1{k+1}$, la suma se cancela en cadena: $1-\\dfrac1{100}=\\dfrac{99}{100}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "¿A qué valor se acerca la suma $\\dfrac12+\\dfrac24+\\dfrac38+\\dfrac4{16}+\\cdots+\\dfrac n{2^n}+\\cdots$?",
+      "options": [
+        "$2$",
+        "$1$",
+        "$4$",
+        "Crece sin límite"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1550,
+      "distractores": {
+        "$1$": "Usa la suma geométrica sin el factor n",
+        "$4$": "Usa la fórmula de los coeficientes n más uno",
+        "Crece sin límite": "Cree que el factor n hace divergir la serie"
+      },
+      "solucion": "Sea $S$ la suma. Entonces $S-\\frac S2=\\frac12+\\frac14+\\frac18+\\cdots=1$, porque los términos con el mismo denominador se restan: $\\frac n{2^n}-\\frac{n-1}{2^n}=\\frac1{2^n}$. Así $\\frac S2=1$ y $S=2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Una sucesión cumple $a_1=1$ y $a_{n+1}=2a_n+1$. ¿Cuánto vale $a_{10}$?",
+      "options": [
+        "$1024$",
+        "$1023$",
+        "$511$",
+        "$19$"
+      ],
+      "correct_option": "$1023$",
+      "difficulty": 1250,
+      "distractores": {
+        "$1024$": "Olvida restar uno a la potencia",
+        "$511$": "Corre el índice de la potencia en uno",
+        "$19$": "Suma dos en vez de duplicar"
+      },
+      "solucion": "Sumando $1$: $a_{n+1}+1=2(a_n+1)$, así que $a_n+1$ se duplica en cada paso y vale $2^n$. Entonces $a_{10}=2^{10}-1=1023$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "La suma de los primeros $n$ términos de una sucesión es $n^2+2n$ para todo $n$. ¿Cuál es el término número $20$?",
+      "options": [
+        "$440$",
+        "$42$",
+        "$41$",
+        "$39$"
+      ],
+      "correct_option": "$41$",
+      "difficulty": 1350,
+      "distractores": {
+        "$440$": "Da la suma en vez del término",
+        "$42$": "Toma el término como el doble de n más dos",
+        "$39$": "Resta las sumas con el índice corrido"
+      },
+      "solucion": "El término $20$ es la suma de los primeros $20$ menos la de los primeros $19$: $(400+40)-(361+38)=440-399=41$. En general $a_n=2n+1$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Tres números en progresión aritmética suman $15$. Si al primero se le suma $1$, al segundo $4$ y al tercero $19$, quedan en progresión geométrica. ¿Cuál puede ser la razón de esa progresión geométrica?",
+      "options": [
+        "Solo $3$",
+        "Solo $\\frac13$",
+        "$3$ o $-3$",
+        "$3$ o $\\frac13$"
+      ],
+      "correct_option": "$3$ o $\\frac13$",
+      "difficulty": 1550,
+      "distractores": {
+        "Solo $3$": "Descarta la diferencia negativa",
+        "Solo $\\frac13$": "Descarta la diferencia positiva",
+        "$3$ o $-3$": "Cambia el signo de la razón en vez de invertirla"
+      },
+      "solucion": "Los números son $5-d$, $5$, $5+d$, y quedan $6-d$, $9$, $24+d$. En progresión geométrica, $81=(6-d)(24+d)$, es decir $d^2+18d-63=0$: $d=3$ o $d=-21$. Dan $3,9,27$ (razón $3$) y $27,9,3$ (razón $\\frac13$).",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "¿Cuál de estos números es igual a $\\sqrt{7+4\\sqrt3}$?",
+      "options": [
+        "$2+\\sqrt3$",
+        "$2-\\sqrt3$",
+        "$1+2\\sqrt3$",
+        "$4+\\sqrt3$"
+      ],
+      "correct_option": "$2+\\sqrt3$",
+      "difficulty": 1300,
+      "distractores": {
+        "$2-\\sqrt3$": "Toma el signo equivocado en el doble producto",
+        "$1+2\\sqrt3$": "Intercambia los papeles de los dos números",
+        "$4+\\sqrt3$": "Toma los coeficientes sin sacar raíz"
+      },
+      "solucion": "Se busca $(a+b\\sqrt3)^2=a^2+3b^2+2ab\\sqrt3=7+4\\sqrt3$: $ab=2$ y $a^2+3b^2=7$, que se cumplen con $a=2$, $b=1$. Como $2+\\sqrt3>0$, es la raíz: $(2+\\sqrt3)^2=7+4\\sqrt3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "¿Cuál de estos polinomios es un factor de $x^4+x^2+1$?",
+      "options": [
+        "$x^2+1$",
+        "$x^2+x+1$",
+        "$x+1$",
+        "$x^2+2$"
+      ],
+      "correct_option": "$x^2+x+1$",
+      "difficulty": 1450,
+      "distractores": {
+        "$x^2+1$": "Cree que los términos pares forman un factor",
+        "$x+1$": "Prueba una raíz que no lo es",
+        "$x^2+2$": "Completa el cuadrado sin restar lo añadido"
+      },
+      "solucion": "Sumando y restando $x^2$: $x^4+x^2+1=(x^4+2x^2+1)-x^2=(x^2+1)^2-x^2=(x^2+x+1)(x^2-x+1)$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "¿Cuánto vale el producto $\\log_23\\cdot\\log_34\\cdot\\log_45\\cdots\\log_{31}32$?",
+      "options": [
+        "$32$",
+        "$30$",
+        "$5$",
+        "$1$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1350,
+      "distractores": {
+        "$32$": "Da el último argumento del producto",
+        "$30$": "Cuenta los factores del producto",
+        "$1$": "Cree que cada factor vale uno"
+      },
+      "solucion": "Por el cambio de base, $\\log_k(k+1)=\\dfrac{\\ln(k+1)}{\\ln k}$, y el producto se cancela en cadena: queda $\\dfrac{\\ln32}{\\ln2}=\\log_232=5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "Los números reales no nulos $a$, $b$, $c$ cumplen $a+b+c=0$. ¿Cuánto vale $\\dfrac{a^3+b^3+c^3}{abc}$?",
+      "options": [
+        "$0$",
+        "$1$",
+        "$-3$",
+        "$3$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1350,
+      "distractores": {
+        "$0$": "Cree que una suma nula anula los cubos",
+        "$1$": "Supone que los cubos suman el producto",
+        "$-3$": "Pierde el signo de la identidad"
+      },
+      "solucion": "Se cumple $a^3+b^3+c^3-3abc=(a+b+c)(a^2+b^2+c^2-ab-bc-ca)$. Con $a+b+c=0$ queda $a^3+b^3+c^3=3abc$, y el cociente es $3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "¿Cuál es el residuo de dividir $x^{2026}+x^{2025}$ entre $x^2-1$?",
+      "options": [
+        "$x+1$",
+        "$2$",
+        "$0$",
+        "$x-1$"
+      ],
+      "correct_option": "$x+1$",
+      "difficulty": 1500,
+      "distractores": {
+        "$2$": "Evalúa solo en x igual a uno",
+        "$0$": "Evalúa solo en x igual a menos uno",
+        "$x-1$": "Pierde el signo al reducir la potencia impar"
+      },
+      "solucion": "El residuo es $ax+b$, y coincide con el polinomio en $x=1$ y $x=-1$, raíces de $x^2-1$. En $x=1$: $a+b=2$; en $x=-1$: $-a+b=1-1=0$. Entonces $a=b=1$: el residuo es $x+1$.",
+      "fuente": "propia"
+    }
+  ]
+}

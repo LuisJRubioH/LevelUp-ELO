@@ -242,6 +242,8 @@ function ExamSetup({
   const [mode, setMode] = useState<"standard" | "template">("standard");
   const [selectedTemplate, setSelectedTemplate] = useState<number | null>(null);
   const [pendingDraft, setPendingDraft] = useState<ExamDraft | null>(() => readDraft());
+  // When this screen opened: the pending draft's "saved N minutes ago" counts from here.
+  const [openedAt] = useState(() => Date.now());
 
   const { data: courses = [], isLoading } = useQuery({
     queryKey: ["courses"],
@@ -284,7 +286,7 @@ function ExamSetup({
             {(() => {
               const mins = Math.max(
                 0,
-                Math.round((Date.now() - pendingDraft.savedAt) / 60000),
+                Math.round((openedAt - pendingDraft.savedAt) / 60000),
               );
               const time = mins === 0 ? t("exam.timeNow") : t("exam.timeAgo", { mins });
               return t("exam.pendingMeta", {
@@ -617,10 +619,11 @@ export function Exam() {
   const [saveState, setSaveState] = useState<"idle" | "saving" | "saved" | "offline">("idle");
   const textTimers = useRef<Record<string, ReturnType<typeof setTimeout>>>({});
 
-  const itemStartTime = useRef<number>(Date.now());
+  // Both clocks are set when the exam starts or a draft resumes (handleStart, resume).
+  const itemStartTime = useRef<number>(0);
   const itemTimes = useRef<Record<string, number>>({});
   const submitRef = useRef<(() => void) | null>(null);
-  const startedAtRef = useRef<number>(Date.now());
+  const startedAtRef = useRef<number>(0);
   const timeLimitSecondsRef = useRef<number>(0);
 
   const handleStart = useCallback(

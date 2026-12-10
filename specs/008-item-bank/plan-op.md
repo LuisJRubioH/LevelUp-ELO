@@ -44,7 +44,19 @@ carries its named error.
 unchanged. Second batch (planner, at the owner's request): «Conteo y probabilidad» 25, five per
 subtopic, ten at 1400 or more; `olimpiada_10`: 309 → 334. Third batch (planner, at the owner's
 request): «Geometría» 25, five per subtopic, eleven at 1400 or more, each key checked with
-coordinates; `olimpiada_10`: 334 → 359.
+coordinates; `olimpiada_10`: 334 → 359. Fourth batch (planner, at the owner's request): «Álgebra y
+funciones» 25, five per subtopic, nine at 1400 or more; `olimpiada_10`: 359 → 384. Fifth batch
+(planner, at the owner's request): «Lógica y razonamiento» 15 (4, 4, 3, 4 per subtopic), five at
+1400 or more, each key checked by exhaustive search; `olimpiada_10`: 384 → 399. 10.° is complete.
+Sixth batch, the first for 11.° (planner, at the owner's request): «Teoría de números» 25 (5, 4, 4,
+4, 4, 4 per subtopic), thirteen at 1400 or more; `olimpiada_11`: 338 → 363. Seventh batch (planner,
+at the owner's request): «Conteo y probabilidad» 25 for 11.°, five per subtopic, thirteen at 1400
+or more; `olimpiada_11`: 363 → 388. Eighth batch (planner, at the owner's request): «Geometría» 25
+for 11.°, five per subtopic, fourteen at 1400 or more; `olimpiada_11`: 388 → 413. Ninth batch
+(planner, at the owner's request): «Álgebra y funciones» 25 for 11.°, five per subtopic, fourteen
+at 1400 or more; `olimpiada_11`: 413 → 438. Tenth batch (planner, at the owner's request): «Lógica y
+razonamiento» 15 for 11.° (4, 4, 4, 3 per subtopic), seven at 1400 or more; `olimpiada_11`: 438 →
+453. Encargo 04 is complete: 230 questions, 115 per grade; `check_encargo_04.py --final` passes.
 
 ## Risks and rollout
 
