@@ -165,7 +165,7 @@ un ejemplo está mal, dilo en `duda`; no edites el catálogo.
 |  | `rango_sin_sumar_el_nivel_sinusoide` | Da el rango [−\|a\|, \|a\|] y olvida sumar d. | y = 2 sen x + 3 → [−2, 2] |
 |  | `amplitud_con_signo_sinusoide` | Da una amplitud negativa cuando a < 0. | y = −3 cos x → amplitud −3 |
 | funciones inversas | `inversa_leida_como_reciproco` | Lee sen⁻¹ x como 1/sen x. | sen⁻¹(1/2) → 2 |
-|  | `inversa_fuera_del_rango_principal` | Da un ángulo fuera del rango principal: [−π/2, π/2] para arcsen y arctan, [0, π] para arccos. | arcsen(−1/2) = 7π/6 |
+|  | `inversa_fuera_del_rango_principal` | Da un ángulo fuera del rango principal: [−π/2, π/2] para arcsen, (−π/2, π/2) para arctan y [0, π] para arccos. | arcsen(−1/2) = 7π/6 |
 |  | `arccos_de_negativo_como_negativo` | Cree que arccos(−x) = −arccos x, como en el arcoseno. | arccos(−1/2) = −π/3 (es 2π/3) |
 |  | `inversa_de_la_compuesta_siempre_cancela` | Cree que arcsen(sen x) = x para todo x, aunque x esté fuera del rango principal. | arcsen(sen 5π/6) = 5π/6 (es π/6) |
 |  | `arcsen_y_arccos_intercambiados` | Da el ángulo del seno cuando se pide el del coseno, o al revés. | arccos(1/2) = π/6 |

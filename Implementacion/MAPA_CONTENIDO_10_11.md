@@ -79,9 +79,9 @@ Medido sobre `items/bank/trigonometria.json` (164 ítems) y `items/bank/precalcu
 | Id | Subtema | Objetivo: el estudiante… | Prerreq. | Hay | Meta | Dif. | Falta |
 |---|---|---|---|---|---|---|---|
 | T10.A1 | grados y radianes | convierte entre grados y radianes y ubica un ángulo en posición normal (DBA 4) | ALG proporciones | 11 | 7 | 0 | 0 |
-| T10.A2 | arco y sector | calcula longitud de arco y área de sector desde el radio y el ángulo en radianes (DBA 4) | T10.A1 | 1 | 6 | 0 | **5** |
-| T10.A3 | ángulo de referencia y coterminales | halla el ángulo de referencia y ángulos coterminales de cualquier ángulo (DBA 4) | T10.A1 | 0 | 6 | 0 | **6** |
-| T10.A4 | velocidad angular | relaciona velocidad angular y lineal (v = ωr) con sus unidades en ruedas y engranajes (DBA 3, 4) | T10.A2 | 0 | 6 | 0 | **6** |
+| T10.A2 | arco y sector | calcula longitud de arco y área de sector desde el radio y el ángulo en radianes (DBA 4) | T10.A1 | 6 | 6 | 3 | 0 ⁴ |
+| T10.A3 | ángulo de referencia y coterminales | halla el ángulo de referencia y ángulos coterminales de cualquier ángulo (DBA 4) | T10.A1 | 6 | 6 | 3 | 0 ⁴ |
+| T10.A4 | velocidad angular | relaciona velocidad angular y lineal (v = ωr) con sus unidades en ruedas y engranajes (DBA 3, 4) | T10.A2 | 6 | 6 | 3 | 0 ⁴ |
 | T10.R1 | teorema de Pitágoras | halla un lado de un triángulo rectángulo y decide si tres medidas lo forman | ALG radicales | 7 | 7 | 0 | 0 |
 | T10.R2 | razones trigonométricas | define y calcula las seis razones, con valores exactos de 30°, 45° y 60° (DBA 4) | T10.R1 | 16 | 8 | 0 | 0 |
 | T10.R3 | ángulos de elevación y depresión | plantea y resuelve una situación de medición indirecta con un triángulo rectángulo (DBA 4) | T10.R2 | 8 | 8 | 2 | 0 |
@@ -95,10 +95,10 @@ Medido sobre `items/bank/trigonometria.json` (164 ítems) y `items/bank/precalcu
 | Id | Subtema | Objetivo: el estudiante… | Prerreq. | Hay | Meta | Dif. | Falta |
 |---|---|---|---|---|---|---|---|
 | T10.F1 | círculo unitario y signos | da el valor exacto y el signo de una razón de cualquier ángulo desde el círculo unitario (DBA 4) | T10.A3, T10.R2 | 23 | 8 | 0 | 0 |
-| T10.F2 | gráficas y transformaciones | lee y escribe amplitud, periodo, desfase y desplazamiento vertical de y = a·sen(bx + c) + d; dominio y rango como intervalos (DBA 4, 2) | T10.F1 | 3 | 10 | 0 | **7** |
+| T10.F2 | gráficas y transformaciones | lee y escribe amplitud, periodo, desfase y desplazamiento vertical de y = a·sen(bx + c) + d; dominio y rango como intervalos (DBA 4, 2) | T10.F1 | 10 | 10 | 4 | 0 ⁴ |
 | T10.F3 | modelación de fenómenos periódicos | plantea una función sinusoidal para una rueda, un péndulo o una marea y la usa para predecir (DBA 4) | T10.F2 | 8 | 8 | 3 | 0 ¹ |
 | T10.F4 | razón de cambio | estima la tasa de cambio promedio y alrededor de un punto en una tabla o gráfica periódica, con unidades; sin derivadas (DBA 3, 6, 7) | T10.F2 | 7 | 7 | 3 | 0 ¹ |
-| T10.F5 | funciones inversas | calcula arcsen, arccos y arctan y explica por qué se restringe el dominio | T10.F2 | 0 | 7 | 0 | **7** |
+| T10.F5 | funciones inversas | calcula arcsen, arccos y arctan y explica por qué se restringe el dominio | T10.F2 | 7 | 7 | 4 | 0 ⁴ |
 
 **N3 · Identidades y ecuaciones trigonométricas** (periodo 3; DBA 4)
 
@@ -106,9 +106,9 @@ Medido sobre `items/bank/trigonometria.json` (164 ítems) y `items/bank/precalcu
 |---|---|---|---|---|---|---|---|
 | T10.I1 | identidades fundamentales | usa las identidades pitagóricas, recíprocas y de cociente para simplificar | T10.F1 | 10 | 6 | 0 | 0 |
 | T10.I2 | reducción al primer cuadrante | reduce una razón de cualquier ángulo a una del primer cuadrante con su signo | T10.F1 | 7 | 5 | 0 | 0 |
-| T10.I3 | suma y diferencia de ángulos | aplica sen(A ± B), cos(A ± B), tan(A ± B) para valores exactos y simplificaciones | T10.I1 | 1 | 6 | 1 | **5** |
-| T10.I4 | ángulo doble y medio | aplica las fórmulas de ángulo doble y medio, eligiendo el signo por el cuadrante | T10.I3 | 2 | 6 | 0 | **4** |
-| T10.I5 | verificación de identidades | demuestra una identidad y encuentra el paso falso de una demostración ajena | T10.I1 | 0 | 6 | 0 | **6** |
+| T10.I3 | suma y diferencia de ángulos | aplica sen(A ± B), cos(A ± B), tan(A ± B) para valores exactos y simplificaciones | T10.I1 | 6 | 6 | 3 | 0 ⁴ |
+| T10.I4 | ángulo doble y medio | aplica las fórmulas de ángulo doble y medio, eligiendo el signo por el cuadrante | T10.I3 | 6 | 6 | 2 | 0 ⁴ |
+| T10.I5 | verificación de identidades | demuestra una identidad y encuentra el paso falso de una demostración ajena | T10.I1 | 6 | 6 | 3 | 0 ⁴ |
 | T10.I6 | ecuaciones trigonométricas | resuelve ecuaciones en un intervalo y en general, sin perder ni ganar soluciones | T10.I1, T10.F5 | 4 | 6 | 0 | 2 |
 
 **N4 · Geometría analítica y cónicas** (periodo 4; DBA 5)
@@ -151,7 +151,7 @@ ruta ya nombra. Lección: [`fichas_10_11/C11.R0_repaso_expresiones_algebraicas.m
 |---|---|---|---|---|---|---|---|
 | C11.F1 | dominio y rango | halla dominio y rango desde la expresión y desde la gráfica, como intervalos (DBA 7) | C11.R4 | 13 | 7 | 1 | 0 ³ |
 | C11.F2 | clasificación y propiedades | reconoce familias de funciones, paridad, crecimiento e intersecciones (DBA 7) | C11.F1 | 8 | 7 | 1 | 0 ³ |
-| C11.F3 | transformaciones de gráficas | relaciona y = a·f(b(x − h)) + k con la gráfica de f (DBA 7) | C11.F2, T10.F2 | 2 | 7 | 1 | **5** ³ |
+| C11.F3 | transformaciones de gráficas | relaciona y = a·f(b(x − h)) + k con la gráfica de f (DBA 7) | C11.F2, T10.F2 | 7 | 7 | 4 | 0 ³ ⁴ |
 | C11.F4 | composición e inversa | compone funciones, halla la inversa y su dominio | C11.F1 | 6 | 7 | 1 | 1 ³ |
 | C11.F5 | exponencial y logarítmica | modela crecimiento y decaimiento y resuelve ecuaciones exponenciales y logarítmicas (DBA 7) | C11.F4 | 7 | 6 | 4 | 0 ² |
 | C11.F6 | coordenadas polares | pasa puntos y curvas sencillas entre coordenadas cartesianas y polares; noción de esféricas (DBA 6) | T10.F1, T10.G3 | 7 | 6 | 4 | 0 ³ |
@@ -207,6 +207,9 @@ nuevas y una ficha por subtema; espera revisión del dueño en su PR.
 nuevas y una ficha por subtema, más una pregunta de dificultad ≥ 1100 en cada subtema heredado de
 N2 y N3 que no tenía ninguna (7); espera revisión del dueño en su PR.
 
+⁴ Encargo 06 del constructor (prioridad 2) revisado y llevado al banco el 2026-12-11: 51 preguntas
+nuevas en estos nueve subtemas ([revisión](encargos/REVISION_ENTREGA_6.md)).
+
 ---
 
 ## 4. Brechas, en orden de prioridad
@@ -225,7 +228,7 @@ completo):
 | C11.D1 tasa media e instantánea · C11.P2 gráfica desde f′ | 7 + 7 | DBA 5 de 11.°, el punto débil de la malla (C1) |
 
 **Prioridad 2 — subtemas vacíos o casi vacíos de procedimiento**: T10.A2, T10.A3, T10.A4,
-T10.F2, T10.F5, T10.I3, T10.I4, T10.I5, C11.F3 (55 en total).
+T10.F2, T10.F5, T10.I3, T10.I4, T10.I5, C11.F3 (55 en total); **cubierta** con el encargo 06 (51 preguntas, en el banco el 2026-12-11).
 
 **Prioridad 3 — calidad de lo que ya hay**:
 

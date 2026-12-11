@@ -230,7 +230,7 @@
     "$\\dfrac{\\sin x+\\cos x}{\\sin x}=1+\\cot x$": "simplifica_un_termino_de_una_suma",
     "$1+\\tan^2x=\\sec^2x$": "pitagorica_con_la_reciproca_equivocada"
    },
-   "solucion": "La raíz es $|\\sin x|$, no siempre sin x: x=−π/6 refuta la primera igualdad. Las otras tres son identidades; negarles el doble producto, dividir una suma cancelando un término o cambiar la recíproca produciría las elecciones incorrectas.",
+   "solucion": "La raíz es $|\\sin x|$, no siempre sin x: x=−π/6 refuta esa igualdad. Las otras tres son identidades; negarles el doble producto, dividir una suma cancelando un término o cambiar la recíproca produciría las elecciones incorrectas.",
    "fuente": "propia"
   },
   {

@@ -325,8 +325,7 @@
     "$-1$; debe tomarse el recíproco del valor −1.": "inversa_leida_como_reciproco"
    },
    "solucion": "$\\tan(3\\pi/4)=-1$. El ángulo de $(-\\pi/2,\\pi/2)$ con tangente −1 es $-\\pi/4$; la restricción principal impide devolver 3π/4.",
-   "fuente": "propia",
-   "duda": "El catálogo describe el rango de arctan como [−π/2,π/2], pero debe ser el intervalo abierto (−π/2,π/2). La clave −π/4 y los distractores de este ítem están comprobados; la observación es sobre la descripción del catálogo, que el constructor no debe editar."
+   "fuente": "propia"
   }
  ]
 }

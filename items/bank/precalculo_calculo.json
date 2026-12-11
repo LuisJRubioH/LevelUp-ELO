@@ -1115,7 +1115,7 @@
             "$-\\frac{3}{4}$ m/s",
             "$-\\frac{4}{3}$ m/s",
             "$-1$ m/s",
-            "$-\\frac{6}{8}$ m/s"
+            "$-\\frac{3}{5}$ m/s"
         ],
         "correct_option": "$-\\frac{3}{4}$ m/s"
     },
@@ -2739,5 +2739,93 @@
         "tags": [
             "Modelación"
         ]
+    },
+    {
+        "id": "PC11-2bb86661b2",
+        "content": "La tabla contiene puntos de una función f. Para $g(x)=-2f(x-3)+1$, ¿qué punto de g corresponde a la fila donde la entrada de f es 1?",
+        "difficulty": 800,
+        "topic": "Funciones",
+        "subtopic": "transformaciones de gráficas",
+        "options": [
+            "$\\left(4,-7\\right)$",
+            "$\\left(-2,-7\\right)$",
+            "$\\left(4,-10\\right)$",
+            "$\\left(2,9\\right)$"
+        ],
+        "correct_option": "$\\left(4,-7\\right)$",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/precalculo/transformaciones_01_01.webp"
+    },
+    {
+        "id": "PC11-21426bc62d",
+        "content": "El punto $(6,-2)$ pertenece a la gráfica de f. Si $g(x)=f(2x-6)+4$, ¿cuál es el punto correspondiente de g?",
+        "difficulty": 950,
+        "topic": "Funciones",
+        "subtopic": "transformaciones de gráficas",
+        "options": [
+            "$\\left(15,2\\right)$",
+            "$\\left(6,2\\right)$",
+            "$\\left(9,2\\right)$",
+            "$\\left(0,2\\right)$"
+        ],
+        "correct_option": "$\\left(6,2\\right)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "PC11-bd49aaeee9",
+        "content": "En un sistema de dibujo, un perfil de referencia tiene altura f(x). Se quiere duplicar todas sus distancias horizontales respecto al eje y, triplicar sus alturas respecto al eje x y, después, subir todo 2 unidades. ¿Qué fórmula modela el perfil nuevo?",
+        "difficulty": 1250,
+        "topic": "Funciones",
+        "subtopic": "transformaciones de gráficas",
+        "options": [
+            "$g(x)=3f(2x)+2$",
+            "$g(x)=3(f(x/2)+2)$",
+            "$g(x)=3f(x/2)+2$",
+            "$g(x)=3f(x/2)$"
+        ],
+        "correct_option": "$g(x)=3f(x/2)+2$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "PC11-9f76211f4d",
+        "content": "La gráfica muestra un máximo local de f en $(2,4)$. Para $g(x)=-2f(x-3)+1$, un alumno afirma que el punto transformado sigue siendo máximo. ¿Cuál revisión es correcta?",
+        "difficulty": 1100,
+        "topic": "Funciones",
+        "subtopic": "transformaciones de gráficas",
+        "options": [
+            "Es un máximo local en $(5,-7)$: una transformación conserva siempre el tipo de extremo.",
+            "Es un mínimo local en $(-1,-7)$: x−3 desplaza hacia la izquierda.",
+            "Es un mínimo local en $(5,-10)$: primero se suma 1 y después se multiplica por −2.",
+            "Es un mínimo local en $(5,-7)$: el factor negativo invierte el tipo de extremo."
+        ],
+        "correct_option": "Es un mínimo local en $(5,-7)$: el factor negativo invierte el tipo de extremo.",
+        "tags": [
+            "Argumentación"
+        ],
+        "image_url": "items/assets/precalculo/transformaciones_01_04.webp"
+    },
+    {
+        "id": "PC11-7bb7bfe302",
+        "content": "La gráfica define una función f por segmentos y marca el vértice $(1,4)$. Para $g(x)=f(-2x+4)-1$, ¿a qué punto de g corresponde ese vértice?",
+        "difficulty": 1350,
+        "topic": "Funciones",
+        "subtopic": "transformaciones de gráficas",
+        "options": [
+            "$\\left(\\frac{3}{2},3\\right)$",
+            "$\\left(0,3\\right)$",
+            "$\\left(- \\frac{9}{2},3\\right)$",
+            "$\\left(\\frac{5}{2},-5\\right)$"
+        ],
+        "correct_option": "$\\left(\\frac{3}{2},3\\right)$",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/precalculo/transformaciones_01_05.webp"
     }
 ]
