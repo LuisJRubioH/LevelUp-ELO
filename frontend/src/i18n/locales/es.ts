@@ -111,6 +111,23 @@ const es = {
     moreThan9: "más de 9",
   },
 
+  // ── Consola de administración (shell) ───────────────────────────────────────
+  adminShell: {
+    tag: "Motor ELO · Administración",
+    role: "Administrador",
+    closeMenu: "Cerrar menú",
+    aiKey: "Key",
+    aiKeyOwn: "Tuya",
+    aiKeySystem: "Del sistema",
+    aiKeyPlaceholder: "Tu API key (opcional)",
+    lightMode: "☀️ Modo claro",
+    darkMode: "🌙 Modo oscuro",
+    changePassword: "Cambiar contraseña",
+    noEmailTitle: "Sin correo de recuperación",
+    noEmailBody: "Agrégalo para no perder el acceso.",
+    addEmail: "Agregar correo",
+  },
+
   // ── Práctica ─────────────────────────────────────────────────────────────────
   practice: {
     title: "Sala de Práctica",

@@ -26,6 +26,7 @@ import type {
   SameInstitutionConflict,
 } from "../../api/teacher";
 import { Button } from "../../components/ui/Button";
+import { DateField } from "./DateField";
 
 const GRADES = [6, 7, 8, 9, 10, 11];
 
@@ -556,14 +557,13 @@ function AccessBatch() {
       </fieldset>
       <label className="block text-xs text-slate-400">
         {t("adminGroups.accessDay")}
-        <input
-          type="date"
+        <DateField
           value={day}
-          onChange={(e) => {
-            setDay(e.target.value);
+          onChange={(iso) => {
+            setDay(iso);
             reset();
           }}
-          className="mt-1 block bg-slate-900 border border-slate-600 rounded-lg px-3 py-1.5 text-sm text-slate-200 tabular-nums"
+          className="mt-1 bg-slate-900 border border-slate-600 rounded-lg px-3 py-1.5 text-sm text-slate-200 tabular-nums"
         />
       </label>
       <label className="flex items-center gap-2 text-sm text-slate-300">

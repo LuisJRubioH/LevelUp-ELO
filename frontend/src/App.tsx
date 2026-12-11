@@ -54,6 +54,10 @@ const Ficha = lazy(() =>
 const Leccion = lazy(() =>
   import("./pages/Student/Leccion").then((m) => ({ default: m.Leccion }))
 );
+// Shell de la administración (QA 2026-12-09 #11): el diseño de la consola.
+const AdminLayout = lazy(() =>
+  import("./pages/Admin/AdminLayout").then((m) => ({ default: m.AdminLayout }))
+);
 const StudentLayout = lazy(() =>
   import("./pages/Student/StudentLayout").then((m) => ({ default: m.StudentLayout }))
 );
@@ -222,7 +226,7 @@ function ObserverRoute({ children }: { children: React.ReactNode }) {
 function AdminRoute({ children }: { children: React.ReactNode }) {
   return (
     <RequireRole role="admin">
-      <Layout>{children}</Layout>
+      <AdminLayout>{children}</AdminLayout>
     </RequireRole>
   );
 }
