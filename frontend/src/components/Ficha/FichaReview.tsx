@@ -24,7 +24,13 @@ export function FichaReview({ courseId, ficha }: { courseId: string; ficha: Fich
   });
   return (
     <div className="space-y-3">
-      <Button variant="secondary" size="sm" onClick={() => setOpen((v) => !v)} aria-expanded={open}>
+      <Button
+        variant="secondary"
+        size="sm"
+        className="w-full whitespace-normal text-center"
+        onClick={() => setOpen((v) => !v)}
+        aria-expanded={open}
+      >
         {open ? t("ficha.hide") : t("ficha.review", { title: ficha.title })}
       </Button>
       {open && isLoading && <p className="text-sm text-slate-400">{t("ficha.loading")}</p>}

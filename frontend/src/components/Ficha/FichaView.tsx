@@ -15,8 +15,9 @@ import type { Ficha, FichaBlock } from "../../api/student";
 import { MathFormula, MathText } from "../Math/MathContent";
 import "./FichaView.css";
 
-// `**…**` y `*…*` fuera de la matemática; un `$…$` nunca se parte.
-const MARKS = /(\$[^$]+\$|\*\*[^*]+\*\*|\*[^*\s][^*]*\*)/g;
+// `**…**` y `*…*` fuera de la matemática; un `$…$` nunca se parte. Un `\$` es el signo de
+// pesos, no un delimitador: `$\$1000$` es una sola fórmula (Estadística E10.C3, E11.P3).
+const MARKS = /((?<!\\)\$(?:\\\$|[^$])+?(?<!\\)\$|\*\*[^*]+\*\*|\*[^*\s][^*]*\*)/g;
 
 /** Texto con negrita, cursiva y matemática en línea. */
 export function InlineText({ text }: { text: string }) {
