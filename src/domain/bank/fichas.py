@@ -9,7 +9,7 @@ structure the student's screen draws, and checks it against the map's closed lis
 What reaches the student never carries an internal code: neither the map's ids (`T10.F2`) nor the
 error's catalogue tag, which stays in the file for the authors (FR-087).
 
-Delivery LE: the same folder holds the map's two entry lessons without a rating (C11.R0, C11.L0,
+Delivery LE: the same folder holds the map's entry lessons without a rating (one per topic since EN;
 map assumption [S6]). A lesson says where it goes with «**Va en:** «Curso» → Tema» instead of
 «Para practicar», and its sections are free: `parse_lesson` reads them in order (FR-090).
 """
