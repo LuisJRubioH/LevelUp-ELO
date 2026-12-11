@@ -72,6 +72,12 @@ La asignación ítem → subtema, hecha a mano por el planeador, está en
 
 **N1 · Población, muestra y lectura de datos** (periodo 1; DBA 8 de 10.°)
 
+*Apartado de entrada — preguntarle a unos pocos* (lecciones de entrada de Estadística, 2026-12-11). Lección corta sin rating, como las de 10.° y 11.°. Lección: [`fichas_10_11/E10.M0_preguntarle_a_unos_pocos.md`](fichas_10_11/E10.M0_preguntarle_a_unos_pocos.md).
+
+| Id | Apartado | Objetivo: el estudiante… | Prerreq. | Lo usa |
+|---|---|---|---|---|
+| E10.M0 | preguntarle a unos pocos | ve por qué una muestra bien escogida sirve más que una enorme y sesgada (Literary Digest, 1936), distingue población y muestra, clasifica variables y lee una tabla de frecuencias y un gráfico sin dejarse engañar | ALG porcentajes | E10.M1, E10.M2, E10.M3, E10.M4 |
+
 | Id | Subtema | Objetivo: el estudiante… | Prerreq. | Copiable | Meta | Dif. | Falta |
 |---|---|---|---|---|---|---|---|
 | E10.M1 | población, muestra y variables | distingue población y muestra, parámetro y estadístico, y clasifica una variable (cualitativa, cuantitativa discreta o continua) (DBA 8) | ALG | 0 | 6 | 0 | 6 |
@@ -81,6 +87,12 @@ La asignación ítem → subtema, hecha a mano por el planeador, está en
 
 **N2 · Medidas de tendencia central** (periodo 2; DBA 9 de 10.°)
 
+*Apartado de entrada — el hombre promedio* (lecciones de entrada de Estadística, 2026-12-11). Lección corta sin rating, como las de 10.° y 11.°. Lección: [`fichas_10_11/E10.C0_el_hombre_promedio.md`](fichas_10_11/E10.C0_el_hombre_promedio.md).
+
+| Id | Apartado | Objetivo: el estudiante… | Prerreq. | Lo usa |
+|---|---|---|---|---|
+| E10.C0 | el hombre promedio | ve qué quiere decir el centro de unos datos (Quetelet, 1835), halla media, mediana y moda, saca una media ponderada y escoge la medida que resume mejor cuando hay un dato atípico | E10.M3 | E10.C1, E10.C2, E10.C3 |
+
 | Id | Subtema | Objetivo: el estudiante… | Prerreq. | Copiable | Meta | Dif. | Falta |
 |---|---|---|---|---|---|---|---|
 | E10.C1 | media, mediana y moda | calcula media, mediana y moda en datos sueltos y en tablas de frecuencia (DBA 9) | E10.M3 | 2 | 6 | 0 | 4 |
@@ -89,6 +101,12 @@ La asignación ítem → subtema, hecha a mano por el planeador, está en
 
 **N3 · Posición y dispersión** (periodo 3; DBA 9 de 10.°)
 
+*Apartado de entrada — el mismo promedio, otra historia* (lecciones de entrada de Estadística, 2026-12-11). Lección corta sin rating, como las de 10.° y 11.°. Lección: [`fichas_10_11/E10.D0_el_mismo_promedio_otra_historia.md`](fichas_10_11/E10.D0_el_mismo_promedio_otra_historia.md).
+
+| Id | Apartado | Objetivo: el estudiante… | Prerreq. | Lo usa |
+|---|---|---|---|---|
+| E10.D0 | el mismo promedio, otra historia | ve que dos grupos con la misma media pueden ser muy distintos, halla cuartiles y lee un diagrama de caja (Tukey), calcula una desviación estándar y compara con centro y dispersión | E10.C1 | E10.D1, E10.D2, E10.D3 |
+
 | Id | Subtema | Objetivo: el estudiante… | Prerreq. | Copiable | Meta | Dif. | Falta |
 |---|---|---|---|---|---|---|---|
 | E10.D1 | cuartiles, percentiles y diagrama de caja | halla cuartiles y percentiles, lee un diagrama de caja e interpreta «estar en el percentil 75» (DBA 9; Saber 11) | E10.C1 | 2 | 6 | 2 | 4 |
@@ -96,6 +114,12 @@ La asignación ítem → subtema, hecha a mano por el planeador, está en
 | E10.D3 | comparar distribuciones | compara dos grupos complementando una medida de centro con una de dispersión, y decide cuál es más homogéneo (DBA 9) | E10.D1, E10.D2 | 0 | 6 | 0 | 6 |
 
 **N4 · Probabilidad y experimentos aleatorios** (periodo 4; DBA 10 de 10.°)
+
+*Apartado de entrada — la apuesta del caballero* (lecciones de entrada de Estadística, 2026-12-11). Lección corta sin rating, como las de 10.° y 11.°. Lección: [`fichas_10_11/E10.P0_la_apuesta_del_caballero.md`](fichas_10_11/E10.P0_la_apuesta_del_caballero.md).
+
+| Id | Apartado | Objetivo: el estudiante… | Prerreq. | Lo usa |
+|---|---|---|---|---|
+| E10.P0 | la apuesta del caballero | usa la regla de Laplace, estima una probabilidad con la frecuencia de un experimento, cuenta con el principio multiplicativo y resuelve con el complemento la apuesta de De Méré (Pascal y Fermat, 1654) | E10.M1 | E10.P1, E10.P2, E10.P3, E10.P4 |
 
 | Id | Subtema | Objetivo: el estudiante… | Prerreq. | Copiable | Meta | Dif. | Falta |
 |---|---|---|---|---|---|---|---|
@@ -108,6 +132,12 @@ La asignación ítem → subtema, hecha a mano por el planeador, está en
 
 **N1 · Diseño de estudios y estimación** (periodo 1; DBA 9 de 11.°, Saber 11)
 
+*Apartado de entrada — el barco de los limones* (lecciones de entrada de Estadística, 2026-12-11). Lección corta sin rating, como las de 10.° y 11.°. Lección: [`fichas_10_11/E11.E0_el_barco_de_los_limones.md`](fichas_10_11/E11.E0_el_barco_de_los_limones.md).
+
+| Id | Apartado | Objetivo: el estudiante… | Prerreq. | Lo usa |
+|---|---|---|---|---|
+| E11.E0 | el barco de los limones | distingue observar de experimentar (Lind, 1747), estima un total desde una muestra, interpreta un margen de error y decide si una diferencia cabe en él | E10.M2, E10.D2 | E11.E1, E11.E2, E11.E3 |
+
 | Id | Subtema | Objetivo: el estudiante… | Prerreq. | Copiable | Meta | Dif. | Falta |
 |---|---|---|---|---|---|---|---|
 | E11.E1 | diseño de un estudio | plantea la pregunta, las variables y el plan de recolección, y distingue estudio observacional de experimento (DBA 9) | E10.M2 | 0 | 6 | 0 | 6 |
@@ -115,6 +145,12 @@ La asignación ítem → subtema, hecha a mano por el planeador, está en
 | E11.E3 | validez de las conclusiones | decide si una conclusión de un estudio o sondeo es válida: diferencia dentro del margen, muestra no representativa (Saber 11) | E11.E1, E11.E2 | 1 | 6 | 1 | 5 |
 
 **N2 · Técnicas de conteo** (periodo 2; Estándares, Saber 11)
+
+*Apartado de entrada — contar sin hacer la lista* (lecciones de entrada de Estadística, 2026-12-11). Lección corta sin rating, como las de 10.° y 11.°. Lección: [`fichas_10_11/E11.T0_contar_sin_hacer_la_lista.md`](fichas_10_11/E11.T0_contar_sin_hacer_la_lista.md).
+
+| Id | Apartado | Objetivo: el estudiante… | Prerreq. | Lo usa |
+|---|---|---|---|---|
+| E11.T0 | contar sin hacer la lista | ve de dónde salen las permutaciones y las combinaciones (Leibniz, 1666), distingue con y sin reemplazo y cuenta casos para hallar una probabilidad | E10.P3, E10.P1 | E11.T1, E11.T2, E11.T3, E11.T4 |
 
 | Id | Subtema | Objetivo: el estudiante… | Prerreq. | Copiable | Meta | Dif. | Falta |
 |---|---|---|---|---|---|---|---|
@@ -125,6 +161,12 @@ La asignación ítem → subtema, hecha a mano por el planeador, está en
 
 **N3 · Probabilidad condicional y variable aleatoria** (periodo 3; DBA 10 de 11.°)
 
+*Apartado de entrada — lo que cambia al saber algo* (lecciones de entrada de Estadística, 2026-12-11). Lección corta sin rating, como las de 10.° y 11.°. Lección: [`fichas_10_11/E11.P0_lo_que_cambia_al_saber_algo.md`](fichas_10_11/E11.P0_lo_que_cambia_al_saber_algo.md).
+
+| Id | Apartado | Objetivo: el estudiante… | Prerreq. | Lo usa |
+|---|---|---|---|---|
+| E11.P0 | lo que cambia al saber algo | lee una probabilidad condicional en una tabla (Bayes, 1763), decide si dos eventos son independientes, calcula un valor esperado y usa la binomial y la regla 68–95–99,7 | E10.P4, E11.T2 | E11.P1, E11.P2, E11.P3, E11.P4 |
+
 | Id | Subtema | Objetivo: el estudiante… | Prerreq. | Copiable | Meta | Dif. | Falta |
 |---|---|---|---|---|---|---|---|
 | E11.P1 | probabilidad condicional | calcula P(A\|B) desde tablas de doble entrada y árboles, incluida la probabilidad total (DBA 10) | E10.P4 | 2 + 7 | 6 | 4 | 1 |
@@ -133,6 +175,12 @@ La asignación ítem → subtema, hecha a mano por el planeador, está en
 | E11.P4 | binomial y noción de normal | usa la distribución binomial y la regla 68–95–99,7 de la normal para estimar probabilidades (Estándares: normalidad) | E11.P3, E11.T2 | 0 + 9 | 6 | 0 | 3 |
 
 **N4 · Correlación y regresión** (periodo 4; DBA 9 de 11.°)
+
+*Apartado de entrada — los hijos de padres altos* (lecciones de entrada de Estadística, 2026-12-11). Lección corta sin rating, como las de 10.° y 11.°. Lección: [`fichas_10_11/E11.R0_los_hijos_de_padres_altos.md`](fichas_10_11/E11.R0_los_hijos_de_padres_altos.md).
+
+| Id | Apartado | Objetivo: el estudiante… | Prerreq. | Lo usa |
+|---|---|---|---|---|
+| E11.R0 | los hijos de padres altos | describe un diagrama de dispersión (Galton, 1886), compara dispersiones con el coeficiente de variación, interpreta el signo y el tamaño de r y predice con una recta sin extrapolar ni confundir correlación con causa | E10.M3, E10.D2 | E11.R1, E11.R2, E11.R3, E11.R4 |
 
 | Id | Subtema | Objetivo: el estudiante… | Prerreq. | Copiable | Meta | Dif. | Falta |
 |---|---|---|---|---|---|---|---|

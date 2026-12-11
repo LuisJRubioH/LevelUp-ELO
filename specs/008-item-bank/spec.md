@@ -133,6 +133,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **EN** | Every topic of the 10.° and 11.° maps opens with an entry lesson (owner, 2026-12-11: «escribir las lecciones de 10.° y 11.°»): nine more lessons in LE's format — six of 10.° and three of 11.° (Funciones, La derivada, Aplicaciones de la derivada) — each an «Apartado» row of `MAPA_CONTENIDO_10_11.md` § 3 right before its topic's first subtopic; text only, no code change | closed |
 | **IM** | The olympiad's unseen questions imported by the admin from the committee's JSON file and images, without a change to the repository: each in the olympiad course of its grade, reserved; reviewed before anything is stored; stored in one transaction, the same file twice storing nothing; additive `items.imported_at`, `items.imported_by` and `imported_item_images` (both engines, `SCHEMA_VERSION` 18) | closed |
 | **ES** | Two Colegio courses, «Estadística 10.°» and «Estadística 11.°», on the closed lists of `Implementacion/MAPA_ESTADISTICA_10_11.md` (8 topics, 29 subtopics): 107 items of `saber11_matematicas` and `probabilidad` copied under `ES<g>-<source id>` (the sources keep theirs) and 132 new questions written by the planner in the map's template, every numeric key checked by computation; both banks a generator's output that CI checks byte for byte; one demand tag per item, at most half routine per subtopic; one ficha per subtopic; the trail walks the statistics map's route | closed |
+| **EE** | Every topic of the two statistics courses opens with an entry lesson too (owner, 2026-12-11, through the coordinator: the statistics lessons, as EN wrote 10.° and 11.°'s): eight lessons in LE's format — E10.M0, C0, D0, P0 and E11.E0, T0, P0, R0 — each an «Apartado» row of `MAPA_ESTADISTICA_10_11.md` § 3 right before its topic's first subtopic; FR-102 extended to both courses; text and one test only, no code change | closed |
 
 ## Clarifications
 
@@ -442,6 +443,18 @@ request that completes a delivery marks it closed and fills all its rows.
   check them against that catalogue.
 - Tables: a card or lesson may hold a Markdown table, read as a block of its own (C11.P2's table
   was drawn as one paragraph before).
+
+### Session 2026-12-11 (delivery EE)
+
+- Why now? → the statistics courses (ES) walked their trail with no entry lesson
+  (REVISION_ESTADISTICA_1, assumption 4: their map had no «Apartado» rows). The owner asked for
+  them right after EN, through the coordinator.
+- Same shape as EN (assumption, already accepted there): one lesson per topic, ids `<letter>0`
+  (E10.M0, C0, D0, P0; E11.E0, T0, P0, R0), a historical scene, four stops with something to
+  compute, a closing table, the subtopic cards' catalogue errors, the answers at the end.
+- Where? → an «Apartado» table in `MAPA_ESTADISTICA_10_11.md` § 3 right before each unit's
+  subtopic table (one topic per unit). The route and lesson readers already took `E10`/`E11` ids
+  and the statistics map: no code changes; FR-102's test now walks the four courses.
 
 ### Session 2026-12-11 (delivery EN)
 
@@ -1307,10 +1320,11 @@ subtopic, their demand tags and difficulty; check each subtopic's ficha.
 
 **Entry lessons for every topic (EN)**
 
-- **FR-102** [CHANGE]: Each topic of the closed lists of `trigonometria` and `precalculo_calculo`
-  shall have exactly one entry lesson (FR-090) whose «Va en» names it, and § 3 of
-  `MAPA_CONTENIDO_10_11.md` shall carry an «Apartado» step for each lesson, and none without one,
-  right before the topic's first subtopic step. CI shall fail otherwise.
+- **FR-102** [CHANGE]: Each topic of the closed lists of `trigonometria`, `precalculo_calculo`,
+  `estadistica_10` and `estadistica_11` shall have exactly one entry lesson (FR-090) whose «Va en»
+  names it, and § 3 of its map (`MAPA_CONTENIDO_10_11.md`, or `MAPA_ESTADISTICA_10_11.md` for the
+  statistics courses since delivery EE) shall carry an «Apartado» step for each lesson, and none
+  without one, right before the topic's first subtopic step. CI shall fail otherwise.
 
 **Unseen questions imported by the admin (IM)**
 
