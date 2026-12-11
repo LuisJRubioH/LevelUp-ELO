@@ -1,0 +1,235 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Identidades y ecuaciones trigonométricas",
+      "subtopic": "identidades fundamentales",
+      "content": "¿Cuál de estas igualdades NO es una identidad? (Pruébalas con algunos valores de $x$ donde estén definidas).",
+      "options": [
+        "$\\tan x \\cos x = \\sin x$",
+        "$\\sqrt{1 - \\cos^2 x} = |\\sin x|$",
+        "$\\sin^2(3x) + \\cos^2(3x) = 1$",
+        "$(1 - \\cos x)(1 + \\cos x) = \\sin x$"
+      ],
+      "correct_option": "$(1 - \\cos x)(1 + \\cos x) = \\sin x$",
+      "difficulty": 1150,
+      "demanda": "argumentacion",
+      "distractores": {
+        "$\\tan x \\cos x = \\sin x$": "cociente_tangente_invertido",
+        "$\\sqrt{1 - \\cos^2 x} = |\\sin x|$": "pitagorica_raiz_sin_mirar_el_signo",
+        "$\\sin^2(3x) + \\cos^2(3x) = 1$": "cuadrado_de_la_razon_por_dentro"
+      },
+      "solucion": "(1 − cos x)(1 + cos x) = 1 − cos²x = sen²x, no sen x: vale en x = π/2 (1 = 1), pero en x = π/6 da 1/4 ≠ 1/2, así que solo se cumple para algunos valores. Las otras tres son identidades: con tan x = cos x/sen x la primera parecería falsa; sin el valor absoluto la segunda fallaría en el III y el IV cuadrante; leer sen²(3x) como sen(9x²) esconde que es la pitagórica con ángulo 3x.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Identidades y ecuaciones trigonométricas",
+      "subtopic": "identidades fundamentales",
+      "content": "Se sabe que $\\cos x = \\dfrac{5}{13}$. ¿Qué hace falta para conocer $\\sin x$?",
+      "options": [
+        "Saber en qué cuadrante está $x$: $\\sin x$ puede ser $\\dfrac{12}{13}$ o $-\\dfrac{12}{13}$",
+        "Nada: $\\sin x = \\sqrt{1 - \\dfrac{25}{169}} = \\dfrac{12}{13}$",
+        "Nada: $\\sin x = 1 - \\dfrac{5}{13} = \\dfrac{8}{13}$",
+        "Conocer $x$ exacto: $\\sin^2 x + \\cos^2 x = 1$ solo se cumple para algunos ángulos"
+      ],
+      "correct_option": "Saber en qué cuadrante está $x$: $\\sin x$ puede ser $\\dfrac{12}{13}$ o $-\\dfrac{12}{13}$",
+      "difficulty": 1000,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Nada: $\\sin x = \\sqrt{1 - \\dfrac{25}{169}} = \\dfrac{12}{13}$": "pitagorica_raiz_sin_mirar_el_signo",
+        "Nada: $\\sin x = 1 - \\dfrac{5}{13} = \\dfrac{8}{13}$": "pitagorica_sin_cuadrados",
+        "Conocer $x$ exacto: $\\sin^2 x + \\cos^2 x = 1$ solo se cumple para algunos ángulos": "identidad_confundida_con_ecuacion"
+      },
+      "solucion": "sen²x = 1 − 25/169 = 144/169 vale para todo x, así que |sen x| = 12/13; el signo depende del cuadrante: con cos x > 0, x puede estar en el I (sen > 0) o en el IV (sen < 0). Tomar solo la raíz positiva supone el I cuadrante; 1 − 5/13 olvida los cuadrados; la pitagórica es una identidad, no una ecuación.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Identidades y ecuaciones trigonométricas",
+      "subtopic": "identidades fundamentales",
+      "content": "Un programa calculó $E(x) = \\sec x - \\sin x \\tan x$ en tres valores y obtuvo esta tabla:\n\n| $x$ | $0$ | $\\dfrac{\\pi}{3}$ | $\\dfrac{2\\pi}{3}$ |\n|---|---|---|---|\n| $E(x)$ | $1$ | $\\dfrac{1}{2}$ | $-\\dfrac{1}{2}$ |\n\n¿A qué expresión más simple es igual $E(x)$ donde está definida?",
+      "options": [
+        "$\\sin x \\tan x$",
+        "$\\cos x$",
+        "$1$",
+        "$\\sqrt{1 - \\sin^2 x}$"
+      ],
+      "correct_option": "$\\cos x$",
+      "difficulty": 1150,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$\\sin x \\tan x$": "cociente_tangente_invertido",
+        "$1$": "pitagorica_sin_cuadrados",
+        "$\\sqrt{1 - \\sin^2 x}$": "pitagorica_raiz_sin_mirar_el_signo"
+      },
+      "solucion": "E = 1/cos x − sen²x/cos x = (1 − sen²x)/cos x = cos²x/cos x = cos x, y la tabla coincide (1, 1/2, −1/2). Con tan x = cos x/sen x queda 1/cos x − cos x = sen x tan x, que vale 0 en x = 0; escribir 1 − sen x… = cos x sin cuadrados da 1, que no da 1/2; √(1 − sen²x) = |cos x| daría +1/2 en 2π/3.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Identidades y ecuaciones trigonométricas",
+      "subtopic": "reducción al primer cuadrante",
+      "content": "El punto del círculo unitario que corresponde a $35°$ es, aproximadamente, $(0{,}82;\\ 0{,}57)$. ¿Cuál es, aproximadamente, el punto que corresponde a $125°$?",
+      "options": [
+        "$(-0{,}82;\\ 0{,}57)$",
+        "$(0{,}57;\\ 0{,}82)$",
+        "$(-0{,}57;\\ 0{,}82)$",
+        "$(0{,}57;\\ -0{,}82)$"
+      ],
+      "correct_option": "$(-0{,}57;\\ 0{,}82)$",
+      "difficulty": 1150,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$(-0{,}82;\\ 0{,}57)$": "reduccion_resta_90_sin_cofuncion",
+        "$(0{,}57;\\ 0{,}82)$": "reduccion_sin_el_signo",
+        "$(0{,}57;\\ -0{,}82)$": "reduccion_signo_de_la_razon_nueva"
+      },
+      "solucion": "125° = 90° + 35°: cos 125° = −sen 35° ≈ −0,57 y sen 125° = cos 35° ≈ 0,82 (II cuadrante: x < 0, y > 0). Restar 90° sin cambiar de razón da (−0,82; 0,57); cambiar de razón sin signo, (0,57; 0,82); tomar el signo de la razón de llegada en el II cuadrante (sen +, cos −) da (0,57; −0,82).",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Identidades y ecuaciones trigonométricas",
+      "subtopic": "reducción al primer cuadrante",
+      "content": "Luis dice: «$\\cos(-120°) = \\dfrac{1}{2}$, porque el ángulo negativo le cambia el signo a $\\cos 120° = -\\dfrac{1}{2}$». ¿Qué se puede afirmar?",
+      "options": [
+        "Tiene razón: con un ángulo negativo cambia el signo de cualquier razón",
+        "Se equivoca: $\\cos(-120°) = -\\cos 30° = -\\dfrac{\\sqrt{3}}{2}$, porque $120° - 90° = 30°$",
+        "El resultado es correcto, pero porque $\\cos 120° = \\cos 60° = \\dfrac{1}{2}$, no por el signo del ángulo",
+        "Se equivoca: el coseno es par, así que $\\cos(-120°) = \\cos 120° = -\\dfrac{1}{2}$"
+      ],
+      "correct_option": "Se equivoca: el coseno es par, así que $\\cos(-120°) = \\cos 120° = -\\dfrac{1}{2}$",
+      "difficulty": 1100,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: con un ángulo negativo cambia el signo de cualquier razón": "reduccion_angulo_negativo_cambia_todo_signo",
+        "Se equivoca: $\\cos(-120°) = -\\cos 30° = -\\dfrac{\\sqrt{3}}{2}$, porque $120° - 90° = 30°$": "reduccion_resta_90_sin_cofuncion",
+        "El resultado es correcto, pero porque $\\cos 120° = \\cos 60° = \\dfrac{1}{2}$, no por el signo del ángulo": "reduccion_sin_el_signo"
+      },
+      "solucion": "−120° y 120° son simétricos respecto del eje x: tienen la misma abscisa, así que cos(−120°) = cos 120° = −cos 60° = −1/2 (III cuadrante). Solo el seno y la tangente cambian de signo con −x. Restar 90° sin pasar a seno da −√3/2; cos 120° = cos 60° olvida el signo del II cuadrante.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Identidades y ecuaciones trigonométricas",
+      "subtopic": "reducción al primer cuadrante",
+      "content": "¿Cuál de estas igualdades es FALSA?",
+      "options": [
+        "$\\sin 150° = \\sin 60°$",
+        "$\\cos(-40°) = \\cos 40°$",
+        "$\\sin 210° = -\\sin 30°$",
+        "$\\cos 100° = -\\sin 10°$"
+      ],
+      "correct_option": "$\\sin 150° = \\sin 60°$",
+      "difficulty": 1000,
+      "demanda": "argumentacion",
+      "distractores": {
+        "$\\cos(-40°) = \\cos 40°$": "reduccion_angulo_negativo_cambia_todo_signo",
+        "$\\sin 210° = -\\sin 30°$": "reduccion_sin_el_signo",
+        "$\\cos 100° = -\\sin 10°$": "reduccion_cambia_de_razon_sin_cofuncion"
+      },
+      "solucion": "sen 150° = sen(180° − 30°) = sen 30° = 1/2, y sen 60° = √3/2: es falsa (restar 90° sin cambiar a coseno). Las otras son ciertas: el coseno es par; 210° está en el III cuadrante, donde el seno es negativo; cos(90° + 10°) = −sen 10°. Quien cambie el signo del coseno con −40°, olvide el signo en 210° o no cambie de razón con 90° + x las verá falsas.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Identidades y ecuaciones trigonométricas",
+      "subtopic": "ecuaciones trigonométricas",
+      "content": "Para resolver $\\sin x + \\cos x = 1$ en $[0, 2\\pi)$, Paula eleva al cuadrado: $1 + 2\\sin x\\cos x = 1$, o sea $\\sin 2x = 0$, y responde $x = 0,\\ \\dfrac{\\pi}{2},\\ \\pi,\\ \\dfrac{3\\pi}{2}$. ¿Qué se puede afirmar?",
+      "options": [
+        "Está bien: los cuatro valores cumplen $\\sin 2x = 0$",
+        "Le sobran $\\pi$ y $\\dfrac{3\\pi}{2}$: al elevar al cuadrado aparecieron valores que no cumplen la ecuación original",
+        "Le sobran tres: $\\sin 2x = 0$ da $2x = 0$, así que la única solución es $x = 0$",
+        "Le sobran $\\pi$ y $\\dfrac{3\\pi}{2}$, pero no por elevar al cuadrado: con $2x$ solo hay que buscar $2x$ en $[0, 2\\pi)$, y eso da $x = 0$ y $x = \\dfrac{\\pi}{2}$"
+      ],
+      "correct_option": "Le sobran $\\pi$ y $\\dfrac{3\\pi}{2}$: al elevar al cuadrado aparecieron valores que no cumplen la ecuación original",
+      "difficulty": 1250,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Está bien: los cuatro valores cumplen $\\sin 2x = 0$": "ecuacion_trig_al_cuadrado_sin_comprobar",
+        "Le sobran tres: $\\sin 2x = 0$ da $2x = 0$, así que la única solución es $x = 0$": "ecuacion_trig_una_sola_solucion",
+        "Le sobran $\\pi$ y $\\dfrac{3\\pi}{2}$, pero no por elevar al cuadrado: con $2x$ solo hay que buscar $2x$ en $[0, 2\\pi)$, y eso da $x = 0$ y $x = \\dfrac{\\pi}{2}$": "ecuacion_trig_angulo_multiple_sin_ampliar"
+      },
+      "solucion": "Elevar al cuadrado puede agregar soluciones: hay que comprobar en la ecuación original. x = 0: 0 + 1 = 1 ✓; π/2: 1 + 0 = 1 ✓; π: 0 − 1 = −1 ✗; 3π/2: −1 + 0 = −1 ✗. Quedan 0 y π/2. Con x en [0, 2π), 2x recorre [0, 4π): por eso salen cuatro candidatos, y no se pierde ninguno; descartar por no ampliar llega a la misma lista por una razón falsa.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Identidades y ecuaciones trigonométricas",
+      "subtopic": "ecuaciones trigonométricas",
+      "content": "Para resolver $2\\sin x\\cos x = \\sin x$ en $[0, 2\\pi)$, Camilo divide entre $\\sin x$: $2\\cos x = 1$, $\\cos x = \\dfrac{1}{2}$, y responde $x = \\dfrac{\\pi}{3}$. ¿Qué se puede afirmar?",
+      "options": [
+        "Le falta solo $x = \\dfrac{5\\pi}{3}$, la otra solución de $\\cos x = \\dfrac{1}{2}$",
+        "Le faltan solo $x = 0$ y $x = \\pi$, que perdió al dividir entre $\\sin x$",
+        "Le faltan tres soluciones: $x = \\dfrac{5\\pi}{3}$, y $x = 0$ y $x = \\pi$, que perdió al dividir entre $\\sin x$",
+        "Está bien: comprobó que $x = \\dfrac{\\pi}{3}$ cumple la ecuación"
+      ],
+      "correct_option": "Le faltan tres soluciones: $x = \\dfrac{5\\pi}{3}$, y $x = 0$ y $x = \\pi$, que perdió al dividir entre $\\sin x$",
+      "difficulty": 1150,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Le falta solo $x = \\dfrac{5\\pi}{3}$, la otra solución de $\\cos x = \\dfrac{1}{2}$": "ecuacion_trig_divide_entre_la_razon",
+        "Le faltan solo $x = 0$ y $x = \\pi$, que perdió al dividir entre $\\sin x$": "ecuacion_trig_una_sola_solucion",
+        "Está bien: comprobó que $x = \\dfrac{\\pi}{3}$ cumple la ecuación": "habito_se_detiene_en_un_paso_intermedio"
+      },
+      "solucion": "sen x (2 cos x − 1) = 0: sen x = 0 da x = 0 y x = π; cos x = 1/2 da x = π/3 y x = 5π/3. Son cuatro. Dividir entre sen x pierde 0 y π; dar solo el valor de la calculadora pierde 5π/3; comprobar una solución no muestra que sea la única.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Identidades y ecuaciones trigonométricas",
+      "subtopic": "ecuaciones trigonométricas",
+      "content": "La figura muestra la gráfica de $y = \\sin 2x$ y la recta $y = \\dfrac{1}{2}$ en $[0, 2\\pi]$. ¿Cuántas soluciones tiene $\\sin 2x = \\dfrac{1}{2}$ en $[0, 2\\pi)$, y cuáles son?",
+      "options": [
+        "Dos: $\\dfrac{\\pi}{12}$ y $\\dfrac{5\\pi}{12}$",
+        "Una: $\\dfrac{\\pi}{12}$",
+        "Dos: $\\dfrac{\\pi}{6}$ y $\\dfrac{5\\pi}{6}$",
+        "Cuatro: $\\dfrac{\\pi}{12}$, $\\dfrac{5\\pi}{12}$, $\\dfrac{13\\pi}{12}$ y $\\dfrac{17\\pi}{12}$"
+      ],
+      "correct_option": "Cuatro: $\\dfrac{\\pi}{12}$, $\\dfrac{5\\pi}{12}$, $\\dfrac{13\\pi}{12}$ y $\\dfrac{17\\pi}{12}$",
+      "difficulty": 1150,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Dos: $\\dfrac{\\pi}{12}$ y $\\dfrac{5\\pi}{12}$": "ecuacion_trig_angulo_multiple_sin_ampliar",
+        "Una: $\\dfrac{\\pi}{12}$": "ecuacion_trig_una_sola_solucion",
+        "Dos: $\\dfrac{\\pi}{6}$ y $\\dfrac{5\\pi}{6}$": "habito_se_detiene_en_un_paso_intermedio"
+      },
+      "solucion": "La recta corta la gráfica cuatro veces: sen 2x tiene periodo π y da dos vueltas en [0, 2π). 2x = π/6, 5π/6, 13π/6, 17π/6 (2x en [0, 4π)), luego x = π/12, 5π/12, 13π/12, 17π/12. Buscar 2x solo en [0, 2π) da dos; la calculadora da una; π/6 y 5π/6 son valores de 2x, sin dividir entre 2.",
+      "fuente": "propia",
+      "image": "calidad_identidades_01_09.png"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Identidades y ecuaciones trigonométricas",
+      "subtopic": "ecuaciones trigonométricas",
+      "content": "En un puerto, la profundidad del agua sube y baja con la marea entre $3$ m y $7$ m. A la medianoche ($t = 0$) es marea baja, y el ciclo se repite cada $12$ horas. Suponiendo que la profundidad varía de forma sinusoidal, ¿a qué horas de las primeras $24$ horas la profundidad es de $6$ m?",
+      "options": [
+        "A las $4$, $8$, $16$ y $20$ horas",
+        "A las $4$ y a las $8$ horas",
+        "Solo a las $4$ horas",
+        "A las $2{,}1$ y a las $4{,}2$ horas"
+      ],
+      "correct_option": "A las $4$, $8$, $16$ y $20$ horas",
+      "difficulty": 1200,
+      "demanda": "modelacion",
+      "distractores": {
+        "A las $4$ y a las $8$ horas": "ecuacion_trig_angulo_multiple_sin_ampliar",
+        "Solo a las $4$ horas": "ecuacion_trig_una_sola_solucion",
+        "A las $2{,}1$ y a las $4{,}2$ horas": "habito_se_detiene_en_un_paso_intermedio"
+      },
+      "solucion": "Centro 5 m, amplitud 2 m, periodo 12 h, mínimo en t = 0: h(t) = 5 − 2 cos(πt/6). h = 6 da cos(πt/6) = −1/2, πt/6 = 2π/3, 4π/3, 8π/3, 10π/3 (t en [0, 24) da πt/6 en [0, 4π)), t = 4, 8, 16, 20. Mirar solo un ciclo da 4 y 8; la calculadora sola, 4; 2,1 y 4,2 son los ángulos 2π/3 y 4π/3 tomados como horas.",
+      "fuente": "propia"
+    }
+  ]
+}

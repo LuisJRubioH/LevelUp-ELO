@@ -29,8 +29,8 @@ heredados son casi todos rutina, sin preguntas de interpretación ni de argument
 
 | # | Encargo | Estado | Verificador |
 |---|---|---|---|
-| 08 | [Preguntas difíciles y que no son rutina en los subtemas heredados de 10.° (prioridad 3)](ENCARGO_08_dificiles_y_no_rutina_10.md) | **siguiente** (tras el 06): 28 preguntas en nueve subtemas | `check_encargo_08.py` |
-| 09 | [Preguntas que no son rutina en los subtemas heredados de 11.° (prioridad 3)](ENCARGO_09_dificiles_y_no_rutina_11.md) | **siguiente**, en paralelo con el 08: 30 preguntas en trece subtemas | `check_encargo_09.py` |
+| 08 | [Preguntas difíciles y que no son rutina en los subtemas heredados de 10.° (prioridad 3)](ENCARGO_08_dificiles_y_no_rutina_10.md) | **hecho** 2026-12-11 por el planeador (el constructor se quedó sin tokens): 28 preguntas, en el banco ([revisión](REVISION_ENTREGA_7.md)) | `check_encargo_08.py` |
+| 09 | [Preguntas que no son rutina en los subtemas heredados de 11.° (prioridad 3)](ENCARGO_09_dificiles_y_no_rutina_11.md) | **hecho** 2026-12-11 por el planeador: 30 preguntas, en el banco ([revisión](REVISION_ENTREGA_7.md)) | `check_encargo_09.py` |
 
 ## Cómo entregar
 

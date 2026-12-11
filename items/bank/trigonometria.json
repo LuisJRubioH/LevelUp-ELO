@@ -1752,6 +1752,487 @@
         ]
     },
     {
+        "id": "TG10-8b6cf27afb",
+        "content": "Sin calculadora y con $\\pi \\approx 3{,}14$: ¿cuál de estos ángulos en posición normal tiene su lado terminal en el II cuadrante?",
+        "difficulty": 1150,
+        "topic": "Ángulos y su medida",
+        "subtopic": "grados y radianes",
+        "options": [
+            "$100$ rad",
+            "$2$ rad",
+            "$\\dfrac{3\\pi}{8}$ rad",
+            "$4$ rad"
+        ],
+        "correct_option": "$2$ rad",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "TG10-91cbd35460",
+        "content": "Pedro dice: «Un radián es un ángulo pequeño, parecido a un grado; por eso un ángulo de $3$ rad en posición normal está en el I cuadrante». ¿Qué se puede afirmar?",
+        "difficulty": 1100,
+        "topic": "Ángulos y su medida",
+        "subtopic": "grados y radianes",
+        "options": [
+            "Tiene razón: $3$ rad son unos $3°$, en el I cuadrante",
+            "Tiene razón: $3$ rad $= 3\\cdot\\dfrac{\\pi}{180} \\approx 0{,}05°$, en el I cuadrante",
+            "Se equivoca: $1$ rad $\\approx 57{,}3°$, así que $3$ rad $\\approx 172°$ y está en el II cuadrante",
+            "Se equivoca: $3$ rad $= 3\\cdot\\dfrac{360°}{\\pi} \\approx 344°$, en el IV cuadrante"
+        ],
+        "correct_option": "Se equivoca: $1$ rad $\\approx 57{,}3°$, así que $3$ rad $\\approx 172°$ y está en el II cuadrante",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "TG10-0bb4216993",
+        "content": "Un aspersor de jardín gira $\\dfrac{5}{12}$ de vuelta y se detiene. ¿Qué ángulo barrió, en radianes?",
+        "difficulty": 950,
+        "topic": "Ángulos y su medida",
+        "subtopic": "grados y radianes",
+        "options": [
+            "$\\dfrac{5\\pi}{12}$",
+            "$\\dfrac{27\\,000}{\\pi}$",
+            "$150$",
+            "$\\dfrac{5\\pi}{6}$"
+        ],
+        "correct_option": "$\\dfrac{5\\pi}{6}$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "TG10-b726e75492",
+        "content": "¿Cuál de estas igualdades NO es una identidad? (Pruébalas con algunos valores de $x$ donde estén definidas).",
+        "difficulty": 1150,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "identidades fundamentales",
+        "options": [
+            "$\\tan x \\cos x = \\sin x$",
+            "$\\sqrt{1 - \\cos^2 x} = |\\sin x|$",
+            "$\\sin^2(3x) + \\cos^2(3x) = 1$",
+            "$(1 - \\cos x)(1 + \\cos x) = \\sin x$"
+        ],
+        "correct_option": "$(1 - \\cos x)(1 + \\cos x) = \\sin x$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "TG10-f263e64d33",
+        "content": "Se sabe que $\\cos x = \\dfrac{5}{13}$. ¿Qué hace falta para conocer $\\sin x$?",
+        "difficulty": 1000,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "identidades fundamentales",
+        "options": [
+            "Saber en qué cuadrante está $x$: $\\sin x$ puede ser $\\dfrac{12}{13}$ o $-\\dfrac{12}{13}$",
+            "Nada: $\\sin x = \\sqrt{1 - \\dfrac{25}{169}} = \\dfrac{12}{13}$",
+            "Nada: $\\sin x = 1 - \\dfrac{5}{13} = \\dfrac{8}{13}$",
+            "Conocer $x$ exacto: $\\sin^2 x + \\cos^2 x = 1$ solo se cumple para algunos ángulos"
+        ],
+        "correct_option": "Saber en qué cuadrante está $x$: $\\sin x$ puede ser $\\dfrac{12}{13}$ o $-\\dfrac{12}{13}$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "TG10-b1066458a9",
+        "content": "Un programa calculó $E(x) = \\sec x - \\sin x \\tan x$ en tres valores y obtuvo esta tabla:\n\n| $x$ | $0$ | $\\dfrac{\\pi}{3}$ | $\\dfrac{2\\pi}{3}$ |\n|---|---|---|---|\n| $E(x)$ | $1$ | $\\dfrac{1}{2}$ | $-\\dfrac{1}{2}$ |\n\n¿A qué expresión más simple es igual $E(x)$ donde está definida?",
+        "difficulty": 1150,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "identidades fundamentales",
+        "options": [
+            "$\\sin x \\tan x$",
+            "$\\cos x$",
+            "$1$",
+            "$\\sqrt{1 - \\sin^2 x}$"
+        ],
+        "correct_option": "$\\cos x$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "TG10-a70804d13e",
+        "content": "El punto del círculo unitario que corresponde a $35°$ es, aproximadamente, $(0{,}82;\\ 0{,}57)$. ¿Cuál es, aproximadamente, el punto que corresponde a $125°$?",
+        "difficulty": 1150,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "reducción al primer cuadrante",
+        "options": [
+            "$(-0{,}82;\\ 0{,}57)$",
+            "$(0{,}57;\\ 0{,}82)$",
+            "$(-0{,}57;\\ 0{,}82)$",
+            "$(0{,}57;\\ -0{,}82)$"
+        ],
+        "correct_option": "$(-0{,}57;\\ 0{,}82)$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "TG10-85cbab5c04",
+        "content": "Luis dice: «$\\cos(-120°) = \\dfrac{1}{2}$, porque el ángulo negativo le cambia el signo a $\\cos 120° = -\\dfrac{1}{2}$». ¿Qué se puede afirmar?",
+        "difficulty": 1100,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "reducción al primer cuadrante",
+        "options": [
+            "Tiene razón: con un ángulo negativo cambia el signo de cualquier razón",
+            "Se equivoca: $\\cos(-120°) = -\\cos 30° = -\\dfrac{\\sqrt{3}}{2}$, porque $120° - 90° = 30°$",
+            "El resultado es correcto, pero porque $\\cos 120° = \\cos 60° = \\dfrac{1}{2}$, no por el signo del ángulo",
+            "Se equivoca: el coseno es par, así que $\\cos(-120°) = \\cos 120° = -\\dfrac{1}{2}$"
+        ],
+        "correct_option": "Se equivoca: el coseno es par, así que $\\cos(-120°) = \\cos 120° = -\\dfrac{1}{2}$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "TG10-7f6ab115e3",
+        "content": "¿Cuál de estas igualdades es FALSA?",
+        "difficulty": 1000,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "reducción al primer cuadrante",
+        "options": [
+            "$\\sin 150° = \\sin 60°$",
+            "$\\cos(-40°) = \\cos 40°$",
+            "$\\sin 210° = -\\sin 30°$",
+            "$\\cos 100° = -\\sin 10°$"
+        ],
+        "correct_option": "$\\sin 150° = \\sin 60°$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "TG10-2878a4fa64",
+        "content": "Para resolver $\\sin x + \\cos x = 1$ en $[0, 2\\pi)$, Paula eleva al cuadrado: $1 + 2\\sin x\\cos x = 1$, o sea $\\sin 2x = 0$, y responde $x = 0,\\ \\dfrac{\\pi}{2},\\ \\pi,\\ \\dfrac{3\\pi}{2}$. ¿Qué se puede afirmar?",
+        "difficulty": 1250,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "ecuaciones trigonométricas",
+        "options": [
+            "Está bien: los cuatro valores cumplen $\\sin 2x = 0$",
+            "Le sobran $\\pi$ y $\\dfrac{3\\pi}{2}$: al elevar al cuadrado aparecieron valores que no cumplen la ecuación original",
+            "Le sobran tres: $\\sin 2x = 0$ da $2x = 0$, así que la única solución es $x = 0$",
+            "Le sobran $\\pi$ y $\\dfrac{3\\pi}{2}$, pero no por elevar al cuadrado: con $2x$ solo hay que buscar $2x$ en $[0, 2\\pi)$, y eso da $x = 0$ y $x = \\dfrac{\\pi}{2}$"
+        ],
+        "correct_option": "Le sobran $\\pi$ y $\\dfrac{3\\pi}{2}$: al elevar al cuadrado aparecieron valores que no cumplen la ecuación original",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "TG10-1305ed9a2b",
+        "content": "Para resolver $2\\sin x\\cos x = \\sin x$ en $[0, 2\\pi)$, Camilo divide entre $\\sin x$: $2\\cos x = 1$, $\\cos x = \\dfrac{1}{2}$, y responde $x = \\dfrac{\\pi}{3}$. ¿Qué se puede afirmar?",
+        "difficulty": 1150,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "ecuaciones trigonométricas",
+        "options": [
+            "Le falta solo $x = \\dfrac{5\\pi}{3}$, la otra solución de $\\cos x = \\dfrac{1}{2}$",
+            "Le faltan solo $x = 0$ y $x = \\pi$, que perdió al dividir entre $\\sin x$",
+            "Le faltan tres soluciones: $x = \\dfrac{5\\pi}{3}$, y $x = 0$ y $x = \\pi$, que perdió al dividir entre $\\sin x$",
+            "Está bien: comprobó que $x = \\dfrac{\\pi}{3}$ cumple la ecuación"
+        ],
+        "correct_option": "Le faltan tres soluciones: $x = \\dfrac{5\\pi}{3}$, y $x = 0$ y $x = \\pi$, que perdió al dividir entre $\\sin x$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "TG10-863d7e57c6",
+        "content": "La figura muestra la gráfica de $y = \\sin 2x$ y la recta $y = \\dfrac{1}{2}$ en $[0, 2\\pi]$. ¿Cuántas soluciones tiene $\\sin 2x = \\dfrac{1}{2}$ en $[0, 2\\pi)$, y cuáles son?",
+        "difficulty": 1150,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "ecuaciones trigonométricas",
+        "options": [
+            "Dos: $\\dfrac{\\pi}{12}$ y $\\dfrac{5\\pi}{12}$",
+            "Una: $\\dfrac{\\pi}{12}$",
+            "Dos: $\\dfrac{\\pi}{6}$ y $\\dfrac{5\\pi}{6}$",
+            "Cuatro: $\\dfrac{\\pi}{12}$, $\\dfrac{5\\pi}{12}$, $\\dfrac{13\\pi}{12}$ y $\\dfrac{17\\pi}{12}$"
+        ],
+        "correct_option": "Cuatro: $\\dfrac{\\pi}{12}$, $\\dfrac{5\\pi}{12}$, $\\dfrac{13\\pi}{12}$ y $\\dfrac{17\\pi}{12}$",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/trigonometria/calidad_identidades_01_09.webp"
+    },
+    {
+        "id": "TG10-bef9971bd1",
+        "content": "En un puerto, la profundidad del agua sube y baja con la marea entre $3$ m y $7$ m. A la medianoche ($t = 0$) es marea baja, y el ciclo se repite cada $12$ horas. Suponiendo que la profundidad varía de forma sinusoidal, ¿a qué horas de las primeras $24$ horas la profundidad es de $6$ m?",
+        "difficulty": 1200,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "ecuaciones trigonométricas",
+        "options": [
+            "A las $4$, $8$, $16$ y $20$ horas",
+            "A las $4$ y a las $8$ horas",
+            "Solo a las $4$ horas",
+            "A las $2{,}1$ y a las $4{,}2$ horas"
+        ],
+        "correct_option": "A las $4$, $8$, $16$ y $20$ horas",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "TG10-2df3f0a7e3",
+        "content": "¿Cuál de estas ternas de medidas NO forma un triángulo rectángulo, con la razón correcta?",
+        "difficulty": 1100,
+        "topic": "Triángulo rectángulo",
+        "subtopic": "teorema de Pitágoras",
+        "options": [
+            "$8$, $15$ y $16$, porque $8^2 + 15^2 = 289$ y $16^2 = 256$",
+            "$13$, $5$ y $12$, porque $13^2 + 5^2 = 194$ y $12^2 = 144$",
+            "$6$, $8$ y $10$, porque $6 + 8 = 14$ y no $10$",
+            "$1$, $\\sqrt{3}$ y $2$, porque $1^2 + (\\sqrt{3})^2 = 4$ y no $2$"
+        ],
+        "correct_option": "$8$, $15$ y $16$, porque $8^2 + 15^2 = 289$ y $16^2 = 256$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "TG10-5f97093278",
+        "content": "La figura muestra un poste vertical $PQ$ sostenido por dos cables tensos, $PA$ y $PB$, anclados en el suelo a uno y otro lado del poste. ¿Cuánto mide el cable $PB$?",
+        "difficulty": 1150,
+        "topic": "Triángulo rectángulo",
+        "subtopic": "teorema de Pitágoras",
+        "options": [
+            "$19$ m",
+            "$17$ m",
+            "$23$ m",
+            "$8$ m"
+        ],
+        "correct_option": "$17$ m",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/trigonometria/calidad_rectangulo_01_02.webp"
+    },
+    {
+        "id": "TG10-44d68ea8a1",
+        "content": "Ana tiene un triángulo con lados de $7$ cm y $9$ cm que forman un ángulo de $100°$. Calcula el tercer lado así: $\\sqrt{7^2 + 9^2} = \\sqrt{130} \\approx 11{,}4$ cm. ¿Qué se puede afirmar?",
+        "difficulty": 1000,
+        "topic": "Triángulo rectángulo",
+        "subtopic": "teorema de Pitágoras",
+        "options": [
+            "Tiene razón: el tercer lado mide $\\sqrt{130}$ cm",
+            "Se equivoca: el tercer lado mide $\\sqrt{9^2 - 7^2} = \\sqrt{32}$ cm",
+            "Se equivoca: el triángulo no es rectángulo; como el ángulo entre esos lados mide más de $90°$, el tercer lado mide más de $\\sqrt{130}$ cm",
+            "Se equivoca: el tercer lado mide $7 + 9 = 16$ cm"
+        ],
+        "correct_option": "Se equivoca: el triángulo no es rectángulo; como el ángulo entre esos lados mide más de $90°$, el tercer lado mide más de $\\sqrt{130}$ cm",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "TG10-2a211fd059",
+        "content": "¿Puede el seno de un ángulo agudo de un triángulo rectángulo valer $1{,}2$?",
+        "difficulty": 1100,
+        "topic": "Triángulo rectángulo",
+        "subtopic": "razones trigonométricas",
+        "options": [
+            "Sí: con hipotenusa $6$ y cateto opuesto $5$, $\\sin\\theta = \\dfrac{6}{5} = 1{,}2$",
+            "Sí: basta agrandar el triángulo, porque al crecer los lados crece el seno",
+            "Sí: si $\\cos\\theta = \\dfrac{5}{6}$, entonces $\\sin\\theta = \\dfrac{1}{\\cos\\theta} = 1{,}2$",
+            "No: el seno es cateto sobre hipotenusa, y la hipotenusa es el lado mayor, así que el seno de un ángulo agudo está entre $0$ y $1$"
+        ],
+        "correct_option": "No: el seno es cateto sobre hipotenusa, y la hipotenusa es el lado mayor, así que el seno de un ángulo agudo está entre $0$ y $1$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "TG10-66ed62b647",
+        "content": "En el triángulo rectángulo $PQR$ de la figura, el ángulo recto está en $P$. Se dibuja otro triángulo con los lados el triple de largos y los mismos ángulos. ¿Cuánto vale $\\sin Q$ en el triángulo nuevo?",
+        "difficulty": 1150,
+        "topic": "Triángulo rectángulo",
+        "subtopic": "razones trigonométricas",
+        "options": [
+            "$\\dfrac{15}{17}$",
+            "$\\dfrac{8}{17}$",
+            "$\\dfrac{17}{15}$",
+            "$\\dfrac{45}{17}$"
+        ],
+        "correct_option": "$\\dfrac{15}{17}$",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/trigonometria/calidad_rectangulo_01_05.webp"
+    },
+    {
+        "id": "TG10-c8b5797a8b",
+        "content": "Marta afirma: «En un triángulo rectángulo con un ángulo de $60°$, el cateto opuesto a ese ángulo mide la mitad de la hipotenusa». ¿Qué se puede afirmar?",
+        "difficulty": 1000,
+        "topic": "Triángulo rectángulo",
+        "subtopic": "razones trigonométricas",
+        "options": [
+            "Tiene razón: $\\sin 60° = \\dfrac{1}{2}$",
+            "Se equivoca: el opuesto a $60°$ mide $\\dfrac{\\sqrt{3}}{2}$ de la hipotenusa; la mitad es el cateto opuesto a $30°$",
+            "Tiene razón solo si la hipotenusa mide $2$; en un triángulo más grande la razón cambia",
+            "No se puede saber: el opuesto a $60°$ es $\\sqrt{3}$ veces el opuesto a $30°$, pero falta la medida de un lado"
+        ],
+        "correct_option": "Se equivoca: el opuesto a $60°$ mide $\\dfrac{\\sqrt{3}}{2}$ de la hipotenusa; la mitad es el cateto opuesto a $30°$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "TG10-cf14754b4f",
+        "content": "Desde lo alto de un edificio de $30$ m, Juan ve un auto estacionado con un ángulo de depresión de $25°$. Calcula la distancia del auto a la base del edificio así: $d = 30\\tan 25° \\approx 14$ m. ¿Qué se puede afirmar?",
+        "difficulty": 1050,
+        "topic": "Triángulo rectángulo",
+        "subtopic": "ángulos de elevación y depresión",
+        "options": [
+            "Tiene razón: $d \\approx 14$ m",
+            "Se equivoca: $d = \\dfrac{30}{\\sin 25°} \\approx 71$ m",
+            "Se equivoca: el ángulo de $25°$ también está en el auto (son alternos internos), así que $\\tan 25° = \\dfrac{30}{d}$ y $d \\approx 64$ m",
+            "Se equivoca: en el auto el ángulo es $65°$, así que $d = \\dfrac{30}{\\tan 65°} \\approx 14$ m"
+        ],
+        "correct_option": "Se equivoca: el ángulo de $25°$ también está en el auto (son alternos internos), así que $\\tan 25° = \\dfrac{30}{d}$ y $d \\approx 64$ m",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "TG10-057cdf2f0e",
+        "content": "Desde la azotea del edificio $A$, de $40$ m de altura, se ve la azotea del edificio $B$ con un ángulo de elevación de $30°$, y la base de $B$ con un ángulo de depresión de $50°$ (la figura no está a escala). ¿Qué altura tiene $B$, aproximadamente?",
+        "difficulty": 1150,
+        "topic": "Triángulo rectángulo",
+        "subtopic": "ángulos de elevación y depresión",
+        "options": [
+            "$67{,}5$ m",
+            "$98{,}1$ m",
+            "$19{,}4$ m",
+            "$59{,}4$ m"
+        ],
+        "correct_option": "$59{,}4$ m",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/trigonometria/calidad_rectangulo_01_08.webp"
+    },
+    {
+        "id": "TG10-3617db0894",
+        "content": "Lina eleva una cometa. Sostiene el hilo a $1{,}5$ m del suelo; el hilo está tenso, mide $60$ m y forma un ángulo de $50°$ con la horizontal. ¿A qué altura del suelo está la cometa, aproximadamente?",
+        "difficulty": 950,
+        "topic": "Triángulo rectángulo",
+        "subtopic": "ángulos de elevación y depresión",
+        "options": [
+            "$47{,}5$ m",
+            "$46{,}0$ m",
+            "$40{,}1$ m",
+            "$73{,}0$ m"
+        ],
+        "correct_option": "$47{,}5$ m",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "TG10-c83bf6aebc",
+        "content": "Cuatro estudiantes resolvieron un triángulo rectángulo de hipotenusa $10$ con un ángulo agudo de $35°$. Sin calculadora, ¿cuál es la única solución que puede ser correcta?",
+        "difficulty": 1100,
+        "topic": "Triángulo rectángulo",
+        "subtopic": "resolución de triángulos rectángulos",
+        "options": [
+            "Cateto opuesto a $35°$: $17{,}43$; el otro cateto: $12{,}21$; el otro ángulo: $55°$",
+            "Cateto opuesto a $35°$: $5{,}74$; el otro cateto: $8{,}19$; el otro ángulo: $55°$",
+            "Cateto opuesto a $35°$: $5{,}74$; el otro cateto: $8{,}19$; el otro ángulo: $145°$",
+            "Cateto opuesto a $35°$: $-4{,}28$; el otro cateto: $-9{,}04$; el otro ángulo: $55°$"
+        ],
+        "correct_option": "Cateto opuesto a $35°$: $5{,}74$; el otro cateto: $8{,}19$; el otro ángulo: $55°$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "TG10-3cc0e6404e",
+        "content": "En un triángulo rectángulo los catetos miden $3$ y $7$. Tomás halla el ángulo $\\theta$ opuesto al cateto $3$ con $\\tan\\theta = \\dfrac{3}{7} \\approx 0{,}4$, obtiene $\\theta \\approx 21{,}8°$ y luego la hipotenusa: $\\dfrac{3}{\\sin 21{,}8°} \\approx 8{,}08$. Con Pitágoras la hipotenusa es $\\sqrt{58} \\approx 7{,}62$. ¿Qué se puede afirmar?",
+        "difficulty": 1200,
+        "topic": "Triángulo rectángulo",
+        "subtopic": "resolución de triángulos rectángulos",
+        "options": [
+            "Está bien: la diferencia con $7{,}62$ se debe solo a redondear el resultado final",
+            "Su error está en dividir: la hipotenusa es $3\\sin 21{,}8° \\approx 1{,}11$",
+            "Su error es redondear $\\tan\\theta$ a $0{,}4$: el ángulo es $\\theta \\approx 23{,}2°$ y con él la hipotenusa sale $\\approx 7{,}62$",
+            "Su error está en el ángulo: $\\theta$ es el opuesto a $7$, $\\theta \\approx 68{,}2°$, y la hipotenusa es $\\dfrac{3}{\\sin 68{,}2°} \\approx 3{,}23$"
+        ],
+        "correct_option": "Su error es redondear $\\tan\\theta$ a $0{,}4$: el ángulo es $\\theta \\approx 23{,}2°$ y con él la hipotenusa sale $\\approx 7{,}62$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "TG10-6abf7218d8",
+        "content": "La figura muestra el frente de un techo a dos aguas: la viga horizontal mide $8$ m y cada lado inclinado forma $30°$ con la viga. ¿Cuánto mide cada lado inclinado, aproximadamente?",
+        "difficulty": 1000,
+        "topic": "Triángulo rectángulo",
+        "subtopic": "resolución de triángulos rectángulos",
+        "options": [
+            "$3{,}46$ m",
+            "$25{,}9$ m",
+            "$4{,}44$ m",
+            "$4{,}62$ m"
+        ],
+        "correct_option": "$4{,}62$ m",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/trigonometria/calidad_rectangulo_01_12.webp"
+    },
+    {
+        "id": "TG10-07b9a29be8",
+        "content": "El lado terminal del ángulo $\\theta$ corta el círculo unitario en el punto $P(-0{,}6;\\ 0{,}8)$. ¿Cuánto vale $\\tan(\\theta + 360°)$?",
+        "difficulty": 1150,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
+        "options": [
+            "$-\\dfrac{4}{3}$",
+            "$-\\dfrac{3}{4}$",
+            "$\\dfrac{4}{3}$",
+            "No se puede saber sin calcular primero $\\theta$"
+        ],
+        "correct_option": "$-\\dfrac{4}{3}$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "TG10-e9e04f8092",
+        "content": "Andrés dice: «Si $\\theta$ está en el III cuadrante y $\\sin\\theta = -\\dfrac{1}{3}$, entonces $\\cos(\\theta + 720°) = \\dfrac{2\\sqrt{2}}{3}$». ¿Qué se puede afirmar?",
+        "difficulty": 1200,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
+        "options": [
+            "Tiene razón: $\\cos^2\\theta = \\dfrac{8}{9}$ y su raíz es $\\dfrac{2\\sqrt{2}}{3}$",
+            "Se equivoca: $\\cos(\\theta + 720°) = \\cos\\theta = -\\dfrac{2\\sqrt{2}}{3}$, porque en el III cuadrante el coseno es negativo",
+            "Se equivoca: $\\theta + 720°$ es otro ángulo, dos vueltas más allá, y no se puede saber su coseno",
+            "Se equivoca: $\\cos(\\theta + 720°) = -\\dfrac{1}{3}$, porque el coseno es la segunda coordenada del punto"
+        ],
+        "correct_option": "Se equivoca: $\\cos(\\theta + 720°) = \\cos\\theta = -\\dfrac{2\\sqrt{2}}{3}$, porque en el III cuadrante el coseno es negativo",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "TG10-83823e726d",
+        "content": "El lado terminal de un ángulo $\\theta$ corta el círculo unitario en un punto que está por debajo del eje $x$ y cuya abscisa es $0{,}28$. ¿Cuánto vale $\\sin\\theta$?",
+        "difficulty": 1000,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
+        "options": [
+            "$0{,}96$",
+            "$0{,}28$",
+            "$-0{,}96$",
+            "$-0{,}9216$"
+        ],
+        "correct_option": "$-0{,}96$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
         "id": "TG10-c81440aedb",
         "content": "Los extremos de un segmento son $A=(-4,2)$ y $B=(8,6)$, con coordenadas en centímetros. ¿Cuáles son las coordenadas de su punto medio al expresarlas en metros?",
         "difficulty": 750,

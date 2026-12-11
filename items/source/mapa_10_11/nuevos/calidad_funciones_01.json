@@ -1,0 +1,144 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "dominio y rango",
+      "content": "La figura muestra la gráfica de $f(x) = 1 + \\sqrt{9 - x^2}$. ¿Cuáles son su dominio y su rango?",
+      "options": [
+        "Dominio $[-3, 3]$ y rango $[-3, 3]$",
+        "Dominio $(-\\infty, 3]$ y rango $[1, 4]$",
+        "Dominio $(-3, 3)$ y rango $(1, 4]$",
+        "Dominio $[-3, 3]$ y rango $[1, 4]$"
+      ],
+      "correct_option": "Dominio $[-3, 3]$ y rango $[1, 4]$",
+      "difficulty": 950,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Dominio $[-3, 3]$ y rango $[-3, 3]$": "rango_copiado_del_dominio",
+        "Dominio $(-\\infty, 3]$ y rango $[1, 4]$": "dom_olvida_raiz_negativa",
+        "Dominio $(-3, 3)$ y rango $(1, 4]$": "dom_excluye_cero_de_la_raiz"
+      },
+      "solucion": "La gráfica va de x = −3 a x = 3, con los extremos llenos (√0 = 0 existe): dominio [−3, 3]. Su altura va de 1 (en los extremos) a 4 (en x = 0): rango [1, 4]. Leer el eje x para el rango da [−3, 3]; resolver 9 − x² ≥ 0 solo con x ≤ 3 da (−∞, 3]; quitar los puntos donde el radicando es 0 abre los intervalos.",
+      "fuente": "propia",
+      "image": "calidad_funciones_01_01.png"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "dominio y rango",
+      "content": "Camila dice: «El rango de $g(x) = \\dfrac{4}{x^2 + 1}$ es $\\mathbb{R}$, porque el denominador nunca es cero». ¿Qué se puede afirmar?",
+      "options": [
+        "Tiene razón: si $g$ se puede calcular para todo $x$, toma todos los valores",
+        "Tiene razón: el rango es el conjunto de los $x$ donde se puede calcular $g$",
+        "Se equivoca: eso dice que el dominio es $\\mathbb{R}$; como $x^2 + 1 \\geq 1$, $g$ toma los valores de $(0, 4]$",
+        "Se equivoca: como $x^2 + 1 \\geq 1$, el rango es $[1, \\infty)$"
+      ],
+      "correct_option": "Se equivoca: eso dice que el dominio es $\\mathbb{R}$; como $x^2 + 1 \\geq 1$, $g$ toma los valores de $(0, 4]$",
+      "difficulty": 1150,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: si $g$ se puede calcular para todo $x$, toma todos los valores": "rango_todos_los_reales_sin_mirar",
+        "Tiene razón: el rango es el conjunto de los $x$ donde se puede calcular $g$": "rango_copiado_del_dominio",
+        "Se equivoca: como $x^2 + 1 \\geq 1$, el rango es $[1, \\infty)$": "habito_se_detiene_en_un_paso_intermedio"
+      },
+      "solucion": "El denominador nunca se anula, así que el dominio es ℝ. Para el rango: x² + 1 ≥ 1, luego 0 < 4/(x² + 1) ≤ 4; vale 4 en x = 0 y se acerca a 0 sin tocarlo cuando |x| crece: rango (0, 4]. [1, ∞) es el rango del denominador, un paso antes de dividir.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "clasificación y propiedades",
+      "content": "La figura muestra la gráfica de $f(x) = x^3 - 3x$. ¿Qué afirmación es correcta?",
+      "options": [
+        "No es una función, porque una recta horizontal corta su gráfica tres veces",
+        "Es impar y no es inyectiva",
+        "Es par, porque $f(-\\sqrt{3}) = f(\\sqrt{3}) = 0$",
+        "Es decreciente, porque su fórmula tiene el término $-3x$"
+      ],
+      "correct_option": "Es impar y no es inyectiva",
+      "difficulty": 1050,
+      "demanda": "interpretacion",
+      "distractores": {
+        "No es una función, porque una recta horizontal corta su gráfica tres veces": "prop_funcion_confundida_con_inyectiva",
+        "Es par, porque $f(-\\sqrt{3}) = f(\\sqrt{3}) = 0$": "prop_paridad_con_un_solo_valor",
+        "Es decreciente, porque su fórmula tiene el término $-3x$": "prop_crecimiento_por_signo_de_la_formula"
+      },
+      "solucion": "La gráfica es simétrica respecto del origen (f(−x) = −x³ + 3x = −f(x)): impar. La recta y = 0 la corta en −√3, 0 y √3: no es inyectiva; cada recta vertical la corta una vez: sí es función. Un solo par de valores no prueba la paridad (f(−1) = 2 ≠ −2 = f(1)), y la gráfica crece fuera de [−1, 1].",
+      "fuente": "propia",
+      "image": "calidad_funciones_01_03.png"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "clasificación y propiedades",
+      "content": "Juan comprueba que $g(x) = x(x^2 + x - 1)$ cumple $g(1) = g(-1)$, y concluye que $g$ es par. ¿Qué se puede afirmar?",
+      "options": [
+        "Se equivoca: un valor no basta; $g(2) = 10$ y $g(-2) = -2$, así que $g$ no es par (ni impar)",
+        "Tiene razón: si $g(-a) = g(a)$ para un valor $a$, la función es par",
+        "Se equivoca: $g$ es impar, porque es $x$ por otra función y $x$ es impar",
+        "Tiene razón, y por eso $g$ no es una función: toma el mismo valor en $1$ y en $-1$"
+      ],
+      "correct_option": "Se equivoca: un valor no basta; $g(2) = 10$ y $g(-2) = -2$, así que $g$ no es par (ni impar)",
+      "difficulty": 1150,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: si $g(-a) = g(a)$ para un valor $a$, la función es par": "prop_paridad_con_un_solo_valor",
+        "Se equivoca: $g$ es impar, porque es $x$ por otra función y $x$ es impar": "prop_paridad_de_un_factor",
+        "Tiene razón, y por eso $g$ no es una función: toma el mismo valor en $1$ y en $-1$": "prop_funcion_confundida_con_inyectiva"
+      },
+      "solucion": "g(1) = 1 y g(−1) = (−1)(1 − 1 − 1) = 1: coinciden, pero ser par pide g(−x) = g(x) para todo x. g(2) = 2·5 = 10 y g(−2) = −2·1 = −2: no es par, y como g(−2) ≠ −g(2), tampoco impar. La paridad del producto depende de los dos factores; tomar el mismo valor dos veces es no ser inyectiva, no dejar de ser función.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "composición e inversa",
+      "content": "Las funciones $f$ y $g$ están dadas por la tabla:\n\n| $x$ | $1$ | $2$ | $3$ | $4$ | $5$ |\n|---|---|---|---|---|---|\n| $f(x)$ | $3$ | $5$ | $1$ | $2$ | $4$ |\n| $g(x)$ | $2$ | $4$ | $5$ | $1$ | $3$ |\n\n¿Cuánto vale $f(g(2)) + f^{-1}(5)$?",
+      "options": [
+        "$5$",
+        "$\\dfrac{9}{4}$",
+        "$6$",
+        "$4$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1100,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$5$": "comp_orden_invertido",
+        "$\\dfrac{9}{4}$": "inv_reciproco_como_inversa",
+        "$6$": "habito_se_detiene_en_un_paso_intermedio"
+      },
+      "solucion": "g(2) = 4 y f(4) = 2, luego f(g(2)) = 2. f⁻¹(5) es el x con f(x) = 5: x = 2. Suma: 4. g(f(2)) = g(5) = 3 da 5; 1/f(5) = 1/4 da 9/4; quedarse en g(2) = 4 da 6.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "composición e inversa",
+      "content": "Lucas dice: «$h(x) = x^2$ tiene inversa en todo $\\mathbb{R}$: es $h^{-1}(x) = \\sqrt{x}$». ¿Qué se puede afirmar?",
+      "options": [
+        "Tiene razón: toda función tiene inversa; basta despejar $x$",
+        "Se equivoca: la inversa de $x^2$ es $\\dfrac{1}{x^2}$",
+        "Se equivoca: $h(-3) = h(3) = 9$, así que $h$ no es inyectiva en $\\mathbb{R}$; restringida a $[0, \\infty)$ sí tiene inversa, $\\sqrt{x}$",
+        "Tiene razón, y el dominio de $h^{-1}$ es $\\mathbb{R}$, el mismo de $h$"
+      ],
+      "correct_option": "Se equivoca: $h(-3) = h(3) = 9$, así que $h$ no es inyectiva en $\\mathbb{R}$; restringida a $[0, \\infty)$ sí tiene inversa, $\\sqrt{x}$",
+      "difficulty": 1000,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: toda función tiene inversa; basta despejar $x$": "inv_existe_sin_restringir",
+        "Se equivoca: la inversa de $x^2$ es $\\dfrac{1}{x^2}$": "inv_reciproco_como_inversa",
+        "Tiene razón, y el dominio de $h^{-1}$ es $\\mathbb{R}$, el mismo de $h$": "inv_dominio_copiado_de_f"
+      },
+      "solucion": "Para tener inversa, cada valor debe venir de un solo x. En ℝ, 9 viene de 3 y de −3, y √9 = 3 no devuelve −3. En [0, ∞) x² es inyectiva y su inversa es √x, con dominio [0, ∞), el rango de h. 1/x² es la recíproca, no la inversa.",
+      "fuente": "propia"
+    }
+  ]
+}

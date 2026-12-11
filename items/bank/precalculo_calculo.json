@@ -1414,6 +1414,526 @@
         "correct_option": "$4$"
     },
     {
+        "id": "PC11-a8edbe563d",
+        "content": "La figura muestra la gráfica de $f'$, la derivada de una función $f$ (no la de $f$). ¿En qué valores de $x$ tiene $f$ un máximo o un mínimo local?",
+        "difficulty": 1150,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "crecimiento y concavidad",
+        "options": [
+            "Solo en $x = 3$, un mínimo",
+            "En $x = 0$ y en $x = 3$",
+            "En ninguno: $f'$ es positiva, así que $f$ siempre crece",
+            "En $x = 2$, un mínimo, donde la gráfica tiene su punto más bajo"
+        ],
+        "correct_option": "Solo en $x = 3$, un mínimo",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/precalculo/calidad_aplicaciones_01_01.webp"
+    },
+    {
+        "id": "PC11-8ca79d680b",
+        "content": "Para $f(x) = x^3 - 3x^2 + 3x$, Diana calcula $f'(1) = 0$ y concluye que $f$ tiene un máximo o un mínimo en $x = 1$. ¿Qué se puede afirmar?",
+        "difficulty": 1000,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "crecimiento y concavidad",
+        "options": [
+            "Tiene razón: todo punto donde $f' = 0$ es un máximo o un mínimo",
+            "Tiene razón: como $f' \\geq 0$, $f$ es cóncava hacia arriba y en $1$ hay un mínimo",
+            "Se equivoca: el extremo está en $x = 0$, donde $f$ pasa de negativa a positiva",
+            "Se equivoca: $f'(x) = 3(x - 1)^2$ no cambia de signo en $1$; $f$ crece a los dos lados y no hay extremo"
+        ],
+        "correct_option": "Se equivoca: $f'(x) = 3(x - 1)^2$ no cambia de signo en $1$; $f$ crece a los dos lados y no hay extremo",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "PC11-3bde59a671",
+        "content": "Un noticiero informa: «el número total de casos sigue aumentando, pero cada día aumenta menos que el día anterior». Si $C(t)$ es el total de casos en el día $t$, ¿qué dice la noticia sobre $C$?",
+        "difficulty": 950,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "crecimiento y concavidad",
+        "options": [
+            "$C'(t) > 0$ y $C''(t) > 0$",
+            "$C(t) > 0$ y $C'(t) < 0$",
+            "$C'(t) > 0$ y $C''(t) < 0$",
+            "$C'(t) > 0$, y de $C''(t)$ no se puede decir nada"
+        ],
+        "correct_option": "$C'(t) > 0$ y $C''(t) < 0$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "PC11-c137049317",
+        "content": "Para hallar el valor máximo de $f(x) = x^3 - 12x$ en $[-3, 5]$, Lina hace: $f'(x) = 3x^2 - 12 = 0$, $x = \\pm 2$; $f''(-2) = -12 < 0$, así que el máximo es $f(-2) = 16$. ¿Qué se puede afirmar?",
+        "difficulty": 1050,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "extremos y optimización",
+        "options": [
+            "Tiene razón: $f''(-2) < 0$ garantiza que $f(-2)$ es el mayor valor de $f$",
+            "Se equivoca: en $x = -2$ hay un máximo local, pero en el extremo $x = 5$, $f(5) = 65$; el máximo en $[-3, 5]$ es $65$",
+            "Tiene razón: $f(-2) = 16$ es mayor que $f(2) = -16$, el otro punto crítico",
+            "Se equivoca: lo que se pide es el valor de $x$, así que la respuesta es $-2$"
+        ],
+        "correct_option": "Se equivoca: en $x = -2$ hay un máximo local, pero en el extremo $x = 5$, $f(5) = 65$; el máximo en $[-3, 5]$ es $65$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "PC11-90c7ce2eff",
+        "content": "De una lámina cuadrada de $20$ cm de lado se recortan cuadrados de lado $x$ en las esquinas y se doblan los bordes para formar una caja sin tapa, de volumen $V(x) = x(20 - 2x)^2$. La figura muestra la gráfica de $V$ para $0 \\leq x \\leq 15$. ¿Cuál es el mayor volumen que puede tener la caja, aproximadamente?",
+        "difficulty": 950,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "extremos y optimización",
+        "options": [
+            "$593$ cm$^3$",
+            "$1500$ cm$^3$",
+            "$3{,}3$ cm",
+            "$178$ cm$^2$"
+        ],
+        "correct_option": "$593$ cm$^3$",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/precalculo/calidad_aplicaciones_01_05.webp"
+    },
+    {
+        "id": "PC11-6c3424e815",
+        "content": "Un objeto se mueve en línea recta con posición $s(t) = 10 - t^2$ (en metros, $t$ en segundos). Sara dice: «En $t = 3$ s la aceleración es negativa, así que el objeto está frenando». ¿Qué se puede afirmar?",
+        "difficulty": 950,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "movimiento y razón de cambio",
+        "options": [
+            "Tiene razón: aceleración negativa significa que frena",
+            "Se equivoca: en $t = 3$ s la aceleración es $-6$ m/s$^2$, pero sí está frenando",
+            "Tiene razón: en $t = 3$ s la velocidad es $s(3) = 1$ m/s, positiva, y con aceleración negativa frena",
+            "Se equivoca: en $t = 3$ s, $v = -6$ m/s y $a = -2$ m/s$^2$ tienen el mismo signo, así que su rapidez aumenta"
+        ],
+        "correct_option": "Se equivoca: en $t = 3$ s, $v = -6$ m/s y $a = -2$ m/s$^2$ tienen el mismo signo, así que su rapidez aumenta",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "PC11-5cb21af61e",
+        "content": "La figura muestra la velocidad $v(t)$ de un carrito que se mueve en línea recta durante $4$ segundos. ¿Qué afirmación es correcta?",
+        "difficulty": 1000,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "movimiento y razón de cambio",
+        "options": [
+            "Entre $t = 0$ y $t = 4$ s recorre $0$ m, porque termina donde empezó",
+            "Entre $t = 2$ y $t = 4$ s va frenando, porque su velocidad es negativa",
+            "Entre $t = 0$ y $t = 4$ s recorre $8$ m, aunque termina en el punto de partida",
+            "En $t = 2$ s está de vuelta en el punto de partida, porque la gráfica corta el eje"
+        ],
+        "correct_option": "Entre $t = 0$ y $t = 4$ s recorre $8$ m, aunque termina en el punto de partida",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/precalculo/calidad_aplicaciones_01_07.webp"
+    },
+    {
+        "id": "PC11-481ed6cfc8",
+        "content": "La figura muestra la gráfica de $f$ y su recta tangente en $x = 2$, que pasa por los puntos marcados $(2, 3)$ y $(4, 4)$. ¿Qué valen $f(2)$ y $f'(2)$?",
+        "difficulty": 1000,
+        "topic": "La derivada",
+        "subtopic": "definición y recta tangente",
+        "options": [
+            "$f(2) = 3$ y $f'(2) = 3$",
+            "$f(2) = 3$ y $f'(2) = 2$",
+            "$f(2) = 3$ y $f'(2) = 1$",
+            "$f(2) = 3$ y $f'(2) = \\dfrac{1}{2}$"
+        ],
+        "correct_option": "$f(2) = 3$ y $f'(2) = \\dfrac{1}{2}$",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/precalculo/calidad_derivada_01_01.webp"
+    },
+    {
+        "id": "PC11-e33b0dd911",
+        "content": "Sofía dice: «La recta $y = 3x - 2$ no puede ser la tangente a $y = x^3$ en $x = 1$, porque vuelve a cortar la curva en $x = -2$». ¿Qué se puede afirmar?",
+        "difficulty": 1050,
+        "topic": "La derivada",
+        "subtopic": "definición y recta tangente",
+        "options": [
+            "Tiene razón: una recta tangente toca la curva en un solo punto",
+            "Tiene razón: la tangente en $x = 1$ es $y = x$, con pendiente $f(1) = 1$",
+            "Se equivoca: la tangente en $x = 1$ pasa por $(1, 1)$ con pendiente $3$, y es $y = 3x - 2$; que vuelva a cortar la curva lejos de ese punto no impide que sea tangente",
+            "Tiene razón: la tangente en $x = 1$ es $y = 3x^2(x - 1) + 1$"
+        ],
+        "correct_option": "Se equivoca: la tangente en $x = 1$ pasa por $(1, 1)$ con pendiente $3$, y es $y = 3x - 2$; que vuelva a cortar la curva lejos de ese punto no impide que sea tangente",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "PC11-9e9d9f5d66",
+        "content": "Sea $f(x) = x^2$ si $x \\leq 1$ y $f(x) = 3x - 2$ si $x > 1$. Andrés dice: «$f$ es continua en $x = 1$, así que es derivable allí y tiene una tangente única en $(1, 1)$». ¿Qué se puede afirmar?",
+        "difficulty": 1200,
+        "topic": "La derivada",
+        "subtopic": "definición y recta tangente",
+        "options": [
+            "Tiene razón: toda función continua en un punto es derivable allí",
+            "Se equivoca: es continua en $1$, pero la pendiente por la izquierda es $2$ y por la derecha $3$; como no coinciden, $f$ no es derivable en $1$",
+            "Tiene razón: la tangente es $y = x$, con pendiente $f(1) = 1$",
+            "Tiene razón: por la izquierda la pendiente es $2$, así que la tangente es $y = 2x - 1$"
+        ],
+        "correct_option": "Se equivoca: es continua en $1$, pero la pendiente por la izquierda es $2$ y por la derecha $3$; como no coinciden, $f$ no es derivable en $1$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "PC11-1d5b8b09ff",
+        "content": "La tabla da valores de $f$, $g$ y sus derivadas en $x = 2$:\n\n| $f(2)$ | $f'(2)$ | $g(2)$ | $g'(2)$ |\n|---|---|---|---|\n| $3$ | $-1$ | $4$ | $5$ |\n\n¿Cuánto vale $\\left(\\dfrac{f}{g}\\right)'(2)$?",
+        "difficulty": 1100,
+        "topic": "La derivada",
+        "subtopic": "reglas de derivación",
+        "options": [
+            "$-\\dfrac{19}{16}$",
+            "$-\\dfrac{1}{5}$",
+            "$\\dfrac{19}{16}$",
+            "$-19$"
+        ],
+        "correct_option": "$-\\dfrac{19}{16}$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "PC11-601738c57a",
+        "content": "Juan dice: «La derivada de $y = \\dfrac{1}{x^3}$ es $y' = \\dfrac{1}{3x^2}$». ¿Qué se puede afirmar?",
+        "difficulty": 1000,
+        "topic": "La derivada",
+        "subtopic": "reglas de derivación",
+        "options": [
+            "Tiene razón: se deriva el denominador y se deja la fracción",
+            "Se equivoca: $y' = x^{-4}$",
+            "Se equivoca: $y' = 0$, porque la derivada del numerador es $0$",
+            "Se equivoca: $\\dfrac{1}{x^3} = x^{-3}$, así que $y' = -3x^{-4} = -\\dfrac{3}{x^4}$"
+        ],
+        "correct_option": "Se equivoca: $\\dfrac{1}{x^3} = x^{-3}$, así que $y' = -3x^{-4} = -\\dfrac{3}{x^4}$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "PC11-e693a7fa3e",
+        "content": "La tabla da valores de $f$, $g$ y sus derivadas:\n\n| $x$ | $1$ | $2$ | $3$ |\n|---|---|---|---|\n| $g(x)$ | $3$ | $1$ | $2$ |\n| $g'(x)$ | $2$ | $4$ | $-1$ |\n| $f'(x)$ | $5$ | $-2$ | $3$ |\n\n¿Cuánto vale $(f \\circ g)'(1)$?",
+        "difficulty": 1150,
+        "topic": "La derivada",
+        "subtopic": "regla de la cadena",
+        "options": [
+            "$10$",
+            "$3$",
+            "$6$",
+            "$5$"
+        ],
+        "correct_option": "$6$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "PC11-d8a26e1eb2",
+        "content": "Ana deriva $y = \\sin^2(3x)$ y obtiene $y' = 2\\sin(3x)\\cos(3x)$. ¿Qué se puede afirmar?",
+        "difficulty": 1200,
+        "topic": "La derivada",
+        "subtopic": "regla de la cadena",
+        "options": [
+            "Está bien: ya derivó el cuadrado y el seno",
+            "Le falta un factor $3$, la derivada de $3x$: $y' = 6\\sin(3x)\\cos(3x)$",
+            "Se equivoca: $y' = 2\\cos(3x)\\cdot 3 = 6\\cos(3x)$",
+            "Se equivoca: $y' = 2\\sin(3x) + \\cos(3x) + 3$"
+        ],
+        "correct_option": "Le falta un factor $3$, la derivada de $3x$: $y' = 6\\sin(3x)\\cos(3x)$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "PC11-2970dc1cee",
+        "content": "La figura muestra la gráfica de $y = \\ln(x^2 + 3)$ y su recta tangente en $x = 1$. ¿Cuál es la pendiente de esa tangente?",
+        "difficulty": 1000,
+        "topic": "La derivada",
+        "subtopic": "derivadas de funciones trascendentes",
+        "options": [
+            "$\\dfrac{1}{2}$",
+            "$\\dfrac{1}{4}$",
+            "$\\ln 4 \\approx 1{,}39$",
+            "$2$"
+        ],
+        "correct_option": "$\\dfrac{1}{2}$",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/precalculo/calidad_derivada_01_08.webp"
+    },
+    {
+        "id": "PC11-3e67973ee8",
+        "content": "Carlos dice: «La derivada de $\\tan x$ es $\\sec x$; por eso la tangente a $y = \\tan x$ en $x = \\dfrac{\\pi}{4}$ tiene pendiente $\\sqrt{2}$». ¿Qué se puede afirmar?",
+        "difficulty": 1150,
+        "topic": "La derivada",
+        "subtopic": "derivadas de funciones trascendentes",
+        "options": [
+            "Tiene razón",
+            "Se equivoca: con la regla del cociente y $(\\cos x)' = \\sin x$ queda $\\dfrac{\\cos^2 x - \\sin^2 x}{\\cos^2 x}$, que en $\\dfrac{\\pi}{4}$ vale $0$",
+            "Se equivoca: $(\\tan x)' = \\sec^2 x$, y con $\\dfrac{\\pi}{4} \\approx 45$ la pendiente es $\\sec^2 45 \\approx 3{,}6$",
+            "Se equivoca: $(\\tan x)' = \\sec^2 x$, que en $\\dfrac{\\pi}{4}$ vale $2$"
+        ],
+        "correct_option": "Se equivoca: $(\\tan x)' = \\sec^2 x$, que en $\\dfrac{\\pi}{4}$ vale $2$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "PC11-99f5e8658e",
+        "content": "Valeria dice: «Si $y = \\ln(\\cos x)$, entonces $y' = \\dfrac{1}{\\cos x}$». ¿Qué se puede afirmar?",
+        "difficulty": 1150,
+        "topic": "La derivada",
+        "subtopic": "derivadas de funciones trascendentes",
+        "options": [
+            "Tiene razón: la derivada de $\\ln u$ es $\\dfrac{1}{u}$",
+            "Se equivoca: $y' = \\dfrac{\\sin x}{\\cos x} = \\tan x$",
+            "Se equivoca: falta multiplicar por $(\\cos x)' = -\\sin x$; $y' = -\\dfrac{\\sin x}{\\cos x} = -\\tan x$",
+            "Se equivoca: $y' = \\ln(\\cos x)\\cdot(-\\sin x)$"
+        ],
+        "correct_option": "Se equivoca: falta multiplicar por $(\\cos x)' = -\\sin x$; $y' = -\\dfrac{\\sin x}{\\cos x} = -\\tan x$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "PC11-d9e568db54",
+        "content": "En la atmósfera baja, la temperatura disminuye $6{,}5$ °C por cada kilómetro de altura. Un globo meteorológico sube a razón de $0{,}4$ km por minuto. ¿A qué ritmo cambia la temperatura que mide el globo?",
+        "difficulty": 1050,
+        "topic": "La derivada",
+        "subtopic": "regla de la cadena",
+        "options": [
+            "$-6{,}1$ °C por minuto",
+            "$-2{,}6$ °C por minuto",
+            "$-6{,}5$ °C por minuto",
+            "$-16{,}25$ °C por minuto"
+        ],
+        "correct_option": "$-2{,}6$ °C por minuto",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "PC11-0ce19d572f",
+        "content": "La figura muestra la gráfica de $f(x) = 1 + \\sqrt{9 - x^2}$. ¿Cuáles son su dominio y su rango?",
+        "difficulty": 950,
+        "topic": "Funciones",
+        "subtopic": "dominio y rango",
+        "options": [
+            "Dominio $[-3, 3]$ y rango $[-3, 3]$",
+            "Dominio $(-\\infty, 3]$ y rango $[1, 4]$",
+            "Dominio $(-3, 3)$ y rango $(1, 4]$",
+            "Dominio $[-3, 3]$ y rango $[1, 4]$"
+        ],
+        "correct_option": "Dominio $[-3, 3]$ y rango $[1, 4]$",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/precalculo/calidad_funciones_01_01.webp"
+    },
+    {
+        "id": "PC11-880dee8431",
+        "content": "Camila dice: «El rango de $g(x) = \\dfrac{4}{x^2 + 1}$ es $\\mathbb{R}$, porque el denominador nunca es cero». ¿Qué se puede afirmar?",
+        "difficulty": 1150,
+        "topic": "Funciones",
+        "subtopic": "dominio y rango",
+        "options": [
+            "Tiene razón: si $g$ se puede calcular para todo $x$, toma todos los valores",
+            "Tiene razón: el rango es el conjunto de los $x$ donde se puede calcular $g$",
+            "Se equivoca: eso dice que el dominio es $\\mathbb{R}$; como $x^2 + 1 \\geq 1$, $g$ toma los valores de $(0, 4]$",
+            "Se equivoca: como $x^2 + 1 \\geq 1$, el rango es $[1, \\infty)$"
+        ],
+        "correct_option": "Se equivoca: eso dice que el dominio es $\\mathbb{R}$; como $x^2 + 1 \\geq 1$, $g$ toma los valores de $(0, 4]$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "PC11-0767a6a5bf",
+        "content": "La figura muestra la gráfica de $f(x) = x^3 - 3x$. ¿Qué afirmación es correcta?",
+        "difficulty": 1050,
+        "topic": "Funciones",
+        "subtopic": "clasificación y propiedades",
+        "options": [
+            "No es una función, porque una recta horizontal corta su gráfica tres veces",
+            "Es impar y no es inyectiva",
+            "Es par, porque $f(-\\sqrt{3}) = f(\\sqrt{3}) = 0$",
+            "Es decreciente, porque su fórmula tiene el término $-3x$"
+        ],
+        "correct_option": "Es impar y no es inyectiva",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/precalculo/calidad_funciones_01_03.webp"
+    },
+    {
+        "id": "PC11-c22962f59b",
+        "content": "Juan comprueba que $g(x) = x(x^2 + x - 1)$ cumple $g(1) = g(-1)$, y concluye que $g$ es par. ¿Qué se puede afirmar?",
+        "difficulty": 1150,
+        "topic": "Funciones",
+        "subtopic": "clasificación y propiedades",
+        "options": [
+            "Se equivoca: un valor no basta; $g(2) = 10$ y $g(-2) = -2$, así que $g$ no es par (ni impar)",
+            "Tiene razón: si $g(-a) = g(a)$ para un valor $a$, la función es par",
+            "Se equivoca: $g$ es impar, porque es $x$ por otra función y $x$ es impar",
+            "Tiene razón, y por eso $g$ no es una función: toma el mismo valor en $1$ y en $-1$"
+        ],
+        "correct_option": "Se equivoca: un valor no basta; $g(2) = 10$ y $g(-2) = -2$, así que $g$ no es par (ni impar)",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "PC11-acf561ba79",
+        "content": "Las funciones $f$ y $g$ están dadas por la tabla:\n\n| $x$ | $1$ | $2$ | $3$ | $4$ | $5$ |\n|---|---|---|---|---|---|\n| $f(x)$ | $3$ | $5$ | $1$ | $2$ | $4$ |\n| $g(x)$ | $2$ | $4$ | $5$ | $1$ | $3$ |\n\n¿Cuánto vale $f(g(2)) + f^{-1}(5)$?",
+        "difficulty": 1100,
+        "topic": "Funciones",
+        "subtopic": "composición e inversa",
+        "options": [
+            "$5$",
+            "$\\dfrac{9}{4}$",
+            "$6$",
+            "$4$"
+        ],
+        "correct_option": "$4$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "PC11-56f55cdcb9",
+        "content": "Lucas dice: «$h(x) = x^2$ tiene inversa en todo $\\mathbb{R}$: es $h^{-1}(x) = \\sqrt{x}$». ¿Qué se puede afirmar?",
+        "difficulty": 1000,
+        "topic": "Funciones",
+        "subtopic": "composición e inversa",
+        "options": [
+            "Tiene razón: toda función tiene inversa; basta despejar $x$",
+            "Se equivoca: la inversa de $x^2$ es $\\dfrac{1}{x^2}$",
+            "Se equivoca: $h(-3) = h(3) = 9$, así que $h$ no es inyectiva en $\\mathbb{R}$; restringida a $[0, \\infty)$ sí tiene inversa, $\\sqrt{x}$",
+            "Tiene razón, y el dominio de $h^{-1}$ es $\\mathbb{R}$, el mismo de $h$"
+        ],
+        "correct_option": "Se equivoca: $h(-3) = h(3) = 9$, así que $h$ no es inyectiva en $\\mathbb{R}$; restringida a $[0, \\infty)$ sí tiene inversa, $\\sqrt{x}$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "PC11-a5e4e7cd92",
+        "content": "La figura muestra la gráfica de $f(x) = \\dfrac{x^2 - x - 2}{x - 2}$ para $x \\neq 2$, con $f(2) = 1$. ¿Qué valen $\\lim\\limits_{x \\to 2} f(x)$ y $f(2)$?",
+        "difficulty": 1100,
+        "topic": "Límites y continuidad",
+        "subtopic": "cálculo de límites",
+        "options": [
+            "$\\lim\\limits_{x \\to 2} f(x) = 1$ y $f(2) = 1$",
+            "$\\lim\\limits_{x \\to 2} f(x) = 3$ y $f(2) = 1$",
+            "El límite no existe, porque al sustituir $x = 2$ queda $\\dfrac{0}{0}$; y $f(2) = 1$",
+            "$\\lim\\limits_{x \\to 2} f(x) = 0$, porque el numerador vale $0$ en $x = 2$; y $f(2) = 1$"
+        ],
+        "correct_option": "$\\lim\\limits_{x \\to 2} f(x) = 3$ y $f(2) = 1$",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/precalculo/calidad_limites_01_01.webp"
+    },
+    {
+        "id": "PC11-01457200f9",
+        "content": "Para $f(x) = \\dfrac{2|x|}{x} - \\dfrac{x}{2}$, Ana arma esta tabla y concluye que $\\lim\\limits_{x \\to 0} f(x) = 2$:\n\n| $x$ | $0{,}1$ | $0{,}01$ | $0{,}001$ |\n|---|---|---|---|\n| $f(x)$ | $1{,}95$ | $1{,}995$ | $1{,}9995$ |\n\n¿Qué se puede afirmar?",
+        "difficulty": 1050,
+        "topic": "Límites y continuidad",
+        "subtopic": "cálculo de límites",
+        "options": [
+            "Se equivoca: solo miró $x > 0$; por la izquierda $f$ se acerca a $-2$, así que el límite no existe porque los límites laterales son distintos",
+            "Tiene razón: los valores de la tabla se acercan a $2$",
+            "Se equivoca: el límite es $0$, porque en $x = 0$ el numerador $2|x|$ vale $0$",
+            "Se equivoca: el límite no existe, porque al sustituir $x = 0$ en $\\dfrac{2|x|}{x}$ queda $\\dfrac{0}{0}$"
+        ],
+        "correct_option": "Se equivoca: solo miró $x > 0$; por la izquierda $f$ se acerca a $-2$, así que el límite no existe porque los límites laterales son distintos",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "PC11-54e45c648c",
+        "content": "Pedro escribe: «$\\lim\\limits_{x \\to \\infty}\\left(\\sqrt{x^2 + 6x} - x\\right) = 0$, porque $\\infty - \\infty = 0$». ¿Qué se puede afirmar?",
+        "difficulty": 1100,
+        "topic": "Límites y continuidad",
+        "subtopic": "límites al infinito y asíntotas",
+        "options": [
+            "Tiene razón: los dos términos crecen sin límite y se restan",
+            "Se equivoca en la razón, pero no en el resultado: racionalizando queda $\\dfrac{6x}{\\sqrt{x^2 + 6x} + x}$, y con grados iguales el límite es $0$",
+            "Se equivoca: racionalizando queda $\\dfrac{6x}{\\sqrt{x^2 + 6x} + x}$, y como $6x \\to \\infty$ el límite es $\\infty$",
+            "Se equivoca: $\\infty - \\infty$ no es un número; racionalizando queda $\\dfrac{6x}{\\sqrt{x^2 + 6x} + x}$, que tiende a $3$"
+        ],
+        "correct_option": "Se equivoca: $\\infty - \\infty$ no es un número; racionalizando queda $\\dfrac{6x}{\\sqrt{x^2 + 6x} + x}$, que tiende a $3$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "PC11-a36a85b550",
+        "content": "La figura muestra la gráfica de $f(x) = \\dfrac{2x^2 + x}{x^2 + 1}$ y la recta $y = 2$. ¿Qué afirmación es correcta?",
+        "difficulty": 1000,
+        "topic": "Límites y continuidad",
+        "subtopic": "límites al infinito y asíntotas",
+        "options": [
+            "$y = 2$ no es asíntota, porque la gráfica la corta",
+            "La asíntota horizontal es $y = 0$, porque el numerador y el denominador tienen el mismo grado",
+            "$y = 2$ es asíntota horizontal de $f$, y la gráfica la corta en $x = 2$",
+            "No tiene asíntota horizontal sino oblicua, $y = 2x + 1$, que sale de dividir el numerador entre $x$"
+        ],
+        "correct_option": "$y = 2$ es asíntota horizontal de $f$, y la gráfica la corta en $x = 2$",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/precalculo/calidad_limites_01_04.webp"
+    },
+    {
+        "id": "PC11-731ba2b447",
+        "content": "La figura muestra la gráfica de una función $f$. ¿En cuál de los puntos $x = -2$, $x = 1$ y $x = 3$ es $f$ continua?",
+        "difficulty": 1100,
+        "topic": "Límites y continuidad",
+        "subtopic": "continuidad",
+        "options": [
+            "En $x = 1$, porque allí existe el límite",
+            "Solo en $x = 3$",
+            "En $x = -2$, porque $f(-2)$ está definida (el punto lleno)",
+            "En los tres, porque cada trozo de la gráfica es una línea sin cortes"
+        ],
+        "correct_option": "Solo en $x = 3$",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/precalculo/calidad_limites_01_05.webp"
+    },
+    {
+        "id": "PC11-a1c7144b25",
+        "content": "Sea $f(x) = \\dfrac{x^2 - x - 6}{x - 3}$ si $x \\neq 3$, y $f(3) = 2$. Mateo dice: «$f$ es continua en $x = 3$, porque el límite en $3$ existe». ¿Qué se puede afirmar?",
+        "difficulty": 1000,
+        "topic": "Límites y continuidad",
+        "subtopic": "continuidad",
+        "options": [
+            "Se equivoca: el límite existe y vale $5$, pero $f(3) = 2$; como no coinciden, hay una discontinuidad evitable",
+            "Tiene razón: si existe el límite en un punto, la función es continua allí",
+            "Tiene razón: $f(3)$ está definida, así que $f$ es continua en $3$",
+            "Tiene razón: los dos trozos de $f$ son continuos, así que $f$ también"
+        ],
+        "correct_option": "Se equivoca: el límite existe y vale $5$, pero $f(3) = 2$; como no coinciden, hay una discontinuidad evitable",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
         "id": "PC11-fb6e214868",
         "content": "Una piedra se deja caer desde un puente; a los $t$ segundos ha caído $s(t)=4{,}9t^2$ metros. ¿Cuál es su velocidad media entre $t=1$ s y $t=3$ s?",
         "difficulty": 750,

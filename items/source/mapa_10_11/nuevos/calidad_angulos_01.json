@@ -1,0 +1,73 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Ángulos y su medida",
+      "subtopic": "grados y radianes",
+      "content": "Sin calculadora y con $\\pi \\approx 3{,}14$: ¿cuál de estos ángulos en posición normal tiene su lado terminal en el II cuadrante?",
+      "options": [
+        "$100$ rad",
+        "$2$ rad",
+        "$\\dfrac{3\\pi}{8}$ rad",
+        "$4$ rad"
+      ],
+      "correct_option": "$2$ rad",
+      "difficulty": 1150,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$100$ rad": "radianes_cuadrante_leyendo_el_numero_como_grados",
+        "$\\dfrac{3\\pi}{8}$ rad": "radianes_pi_vale_360",
+        "$4$ rad": "habito_se_detiene_en_un_paso_intermedio"
+      },
+      "solucion": "El II cuadrante va de π/2 ≈ 1,57 a π ≈ 3,14 rad, y 1,57 < 2 < 3,14. 3π/8 rad = 67,5° (I cuadrante; tomar π como 360° daría 135°). 4 rad ≈ 229° está pasado π (III; ver solo que 4 > π/2 lleva al II). 100 rad ≈ 5729,6° = 15 vueltas + 329,6° (IV); leer 100 como grados lo pondría en el II.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Ángulos y su medida",
+      "subtopic": "grados y radianes",
+      "content": "Pedro dice: «Un radián es un ángulo pequeño, parecido a un grado; por eso un ángulo de $3$ rad en posición normal está en el I cuadrante». ¿Qué se puede afirmar?",
+      "options": [
+        "Tiene razón: $3$ rad son unos $3°$, en el I cuadrante",
+        "Tiene razón: $3$ rad $= 3\\cdot\\dfrac{\\pi}{180} \\approx 0{,}05°$, en el I cuadrante",
+        "Se equivoca: $1$ rad $\\approx 57{,}3°$, así que $3$ rad $\\approx 172°$ y está en el II cuadrante",
+        "Se equivoca: $3$ rad $= 3\\cdot\\dfrac{360°}{\\pi} \\approx 344°$, en el IV cuadrante"
+      ],
+      "correct_option": "Se equivoca: $1$ rad $\\approx 57{,}3°$, así que $3$ rad $\\approx 172°$ y está en el II cuadrante",
+      "difficulty": 1100,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: $3$ rad son unos $3°$, en el I cuadrante": "radianes_un_radian_como_un_grado",
+        "Tiene razón: $3$ rad $= 3\\cdot\\dfrac{\\pi}{180} \\approx 0{,}05°$, en el I cuadrante": "radianes_multiplica_por_180_sobre_pi_al_reves",
+        "Se equivoca: $3$ rad $= 3\\cdot\\dfrac{360°}{\\pi} \\approx 344°$, en el IV cuadrante": "radianes_pi_vale_360"
+      },
+      "solucion": "Media vuelta son π rad = 180°, así que 1 rad = 180°/π ≈ 57,3° y 3 rad ≈ 171,9°, entre 90° y 180°: II cuadrante. Multiplicar por π/180 es pasar de grados a radianes, no al revés; tomar π como 360° duplica la medida.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Ángulos y su medida",
+      "subtopic": "grados y radianes",
+      "content": "Un aspersor de jardín gira $\\dfrac{5}{12}$ de vuelta y se detiene. ¿Qué ángulo barrió, en radianes?",
+      "options": [
+        "$\\dfrac{5\\pi}{12}$",
+        "$\\dfrac{27\\,000}{\\pi}$",
+        "$150$",
+        "$\\dfrac{5\\pi}{6}$"
+      ],
+      "correct_option": "$\\dfrac{5\\pi}{6}$",
+      "difficulty": 950,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$\\dfrac{5\\pi}{12}$": "radianes_pi_vale_360",
+        "$\\dfrac{27\\,000}{\\pi}$": "radianes_multiplica_por_180_sobre_pi_al_reves",
+        "$150$": "habito_cambia_de_unidad_sin_convertir"
+      },
+      "solucion": "Una vuelta son 2π rad, así que 5/12 de vuelta son (5/12)·2π = 5π/6 (o 150° · π/180). Tomar π como la vuelta entera da 5π/12; multiplicar 150° por 180/π da 27000/π; dejar 150 es dar los grados como radianes.",
+      "fuente": "propia"
+    }
+  ]
+}
