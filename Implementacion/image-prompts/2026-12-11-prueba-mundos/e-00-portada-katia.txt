@@ -1,0 +1,57 @@
+Referencia adjunta: referencias/katia-primer-plano-enteros.png
+
+refined educational pixel art, high-quality narrative 16/32-bit style, with visible pixel
+clusters, clean pixelated edges, block shading and subtle dithering; NO hyperrealistic digital
+painting or smooth illustration. Keep the visual language of the existing assets: KatIA readable
+in the foreground/mid-ground, contained scene, few secondary characters, clear teaching objects
+on a table, deck or bench, night-blue shadows, warm lamp or sun light, small teal accents on
+KatIA's ocular and on brass instruments. Horizontal 16:9 composition for a dark interface, with
+KatIA on one third of the frame so the image can be cropped into a wide strip without losing
+her.
+
+KatIA canonical identity: an adult cyborg cat, serene and
+Socratic, not a childlike mascot: white face with a rounded adult muzzle, calm and observant
+expression, visible green almond-shaped eye on the viewer's RIGHT, teal mechanical ocular with
+grey plates on the viewer's LEFT, asymmetric orange/black marking on the forehead and ear,
+ear piercings. Her anatomical LEFT arm (viewer's right in a frontal view) is mechanical all the
+way through the wrist, hand and articulated fingers; her anatomical RIGHT arm is white fur.
+Never end a mechanical forearm in a fur hand; never mirror the face to fix the arms.
+
+Wardrobe: a record-keeper's dress that fits the 17th to 19th centuries
+without pinning a decade — a long dark-grey wool coat, ivory shirt, a muted plum scarf (the
+continuity accent), ink-stained fingertips on the fur hand, half-moon spectacles pushed up on
+the forehead. The coat's left sleeve is cut away so the mechanical arm is fully visible. Ears
+uncovered; no wig, no top hat.
+
+World rules: anthropomorphic animals only (bipedal cats): clerks, a nurse, a
+gardener, a printer's apprentice. **No historical person is portrayed** (no Pascal, Fermat,
+Graunt, Quetelet, Nightingale or Galton); their work is told through objects. No crowds, no
+sick or dying patients shown.
+
+**Text:** no legible text, number or letter in any language. Tables and charts show
+unreadable marks; dice show pips, which are not text.
+
+**Hard rule, style negatives:** as in `08`. Also: no casino, no gambling glamour (the dice are
+an experiment), no modern charts or computers.
+
+**Hard rule:** describe the SITUATION, never the SOLUTION. No image shows a computed result or
+objects arranged so that the exercise can be solved by counting in the picture.
+
+**Style negatives:** no pirate-movie look, no treasure chests, no galleon battle, no tourist
+sunset panorama, no saturated neon, no hard sci-fi, no anime/chibi, no realistic humans, no
+smooth digital painting, no turning KatIA into a fully metal cat.
+
+Scene: The main room of an old city records office, by warm lamplight. Tall shelves of bound weekly
+bills and ledgers fill the background. In the foreground, a long table holds, from left to
+right: a ledger open on a page of unreadable tally marks, a small wooden urn with coloured
+balls spilling from it, two dice, and at the far right a wooden board with rows of pins and
+small balls gathered in columns at the bottom, forming a rough bell. KatIA stands at the
+left third behind the table, in a long dark-grey coat with a muted plum scarf, spectacles
+pushed up on her forehead and her mechanical left arm bare; she drops one ball into the top
+of the pin board with her metal fingers and follows it with her teal ocular. A black clerk cat
+with sleeve protectors writes at a high desk in the background. No people, no legible text or
+numbers.
+
+Output framing: one landscape PNG, 1536 by 1024 pixels (3:2), full scene. The attached original image is identity reference only; preserve her face, ocular and green eye on their specified sides. Change clothing to this world; do not copy the reference background or its writing. Keep the adult cat at the left third with her face and complete mechanical hand in the central horizontal band. Clearly articulated metal fingers, no fur mechanical hand. No legible glyphs, letters or digits anywhere.
+
+Intentos: 1

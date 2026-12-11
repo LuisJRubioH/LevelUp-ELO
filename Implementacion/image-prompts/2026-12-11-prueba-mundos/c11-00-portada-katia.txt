@@ -1,0 +1,60 @@
+Referencia adjunta: referencias/katia-primer-plano-enteros.png
+
+refined educational pixel art, high-quality narrative 16/32-bit style, with visible pixel
+clusters, clean pixelated edges, block shading and subtle dithering; NO hyperrealistic digital
+painting or smooth illustration. Keep the visual language of the existing assets: KatIA readable
+in the foreground/mid-ground, contained scene, few secondary characters, clear teaching objects
+on a table, deck or bench, night-blue shadows, warm lamp or sun light, small teal accents on
+KatIA's ocular and on brass instruments. Horizontal 16:9 composition for a dark interface, with
+KatIA on one third of the frame so the image can be cropped into a wide strip without losing
+her.
+
+KatIA canonical identity: an adult cyborg cat, serene and
+Socratic, not a childlike mascot: white face with a rounded adult muzzle, calm and observant
+expression, visible green almond-shaped eye on the viewer's RIGHT, teal mechanical ocular with
+grey plates on the viewer's LEFT, asymmetric orange/black marking on the forehead and ear,
+ear piercings. Her anatomical LEFT arm (viewer's right in a frontal view) is mechanical all the
+way through the wrist, hand and articulated fingers; her anatomical RIGHT arm is white fur.
+Never end a mechanical forearm in a fur hand; never mirror the face to fix the arms.
+
+Wardrobe: late-17th-century dress — a knee-length dark-green wool coat
+(*casaca*) with large turned-back cuffs, an ivory linen shirt with a simple cravat, a waistcoat
+in muted plum (the continuity accent). The coat's left sleeve ends above the elbow so the
+mechanical arm is fully visible. Ears uncovered; no wig, no hat.
+
+World rules: anthropomorphic animals only (bipedal cats in period clothes): a farm
+helper, an instrument maker's apprentice. **No historical person is portrayed** (no Newton, no
+Leibniz, no Bernoulli as a character); their work is told through objects. No crowds.
+
+**Text:** no legible text, number or letter in any language — with one allowed exception, the
+mathematical sign written in C11.L0 below, which is the point of that image.
+
+**Hard rule, style negatives:** as in `08` (situation, never solution; no realistic humans, no
+smooth digital painting, no sci-fi, no anime/chibi). Also: no apple falling on a head, no
+cartoon "eureka" moment.
+
+**Hard rule:** describe the SITUATION, never the SOLUTION. No image shows a computed result or
+objects arranged so that the exercise can be solved by counting in the picture.
+
+**Style negatives:** no pirate-movie look, no treasure chests, no galleon battle, no tourist
+sunset panorama, no saturated neon, no hard sci-fi, no anime/chibi, no realistic humans, no
+smooth digital painting, no turning KatIA into a fully metal cat.
+
+Scene: A late-17th-century study at dawn, seen from a slightly raised point. Two writing desks
+stand back to back in the middle of the room, clearly different: on the left, an English
+desk with a glass prism on a stand throwing a small rainbow, a quill and loose sheets
+covered with unreadable dots over letters; on the right, a German desk with a brass
+calculating machine of stepped drums and a crank, and sheets with unreadable tall
+S-shaped marks. Between the two desks stands a large slate on an easel with a single smooth
+curve and a short straight line just touching it at one point. KatIA stands in front of the
+slate on the left third of the frame, in a dark-green knee-length coat with turned-back cuffs,
+a muted plum waistcoat and ivory shirt, her mechanical left arm bare from above the elbow;
+she holds a ruler against the slate with her articulated metal fingers, her teal ocular lit,
+looking from one desk to the other. Dawn light from a tall window on the right, deep blue
+shadow on the left. No people, no legible text or numbers.
+
+Output framing: one landscape PNG, 1536 by 1024 pixels (3:2), full scene. The attached original image is identity reference only; preserve her face, ocular and green eye on their specified sides. Change clothing to this world; do not copy the reference background or its writing. Keep the adult cat at the left third with her face and complete mechanical hand in the central horizontal band. Clearly articulated metal fingers, no fur mechanical hand. No legible glyphs, letters or digits anywhere.
+
+Strict cover-specific correction: this is C11-00, not C11.L0, so NO mathematical symbol or readable letter is allowed. On the right-hand desk, render only tiny broken non-alphabetic ink squiggles, not literal S letters, integral signs, digits or formulas. Preserve the contrast of English prism and German stepped-drum machine. The slate contains only one curve and one tangent, without labels. Preserve original adult KatIA identity, with mechanical hand at viewer RIGHT and ocular at viewer LEFT.
+
+Intentos: 2

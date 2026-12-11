@@ -1,0 +1,67 @@
+Referencia adjunta: referencias/katia-primer-plano-enteros.png
+
+refined educational pixel art, high-quality narrative 16/32-bit style, with visible pixel
+clusters, clean pixelated edges, block shading and subtle dithering; NO hyperrealistic digital
+painting or smooth illustration. Keep the visual language of the existing assets: KatIA readable
+in the foreground/mid-ground, contained scene, few secondary characters, clear teaching objects
+on a table, deck or bench, night-blue shadows, warm lamp or sun light, small teal accents on
+KatIA's ocular and on brass instruments. Horizontal 16:9 composition for a dark interface, with
+KatIA on one third of the frame so the image can be cropped into a wide strip without losing
+her.
+
+KatIA canonical identity: an adult cyborg cat, serene and
+Socratic, not a childlike mascot: white face with a rounded adult muzzle, calm and observant
+expression, visible green almond-shaped eye on the viewer's RIGHT, teal mechanical ocular with
+grey plates on the viewer's LEFT, asymmetric orange/black marking on the forehead and ear,
+ear piercings. Her anatomical LEFT arm (viewer's right in a frontal view) is mechanical all the
+way through the wrist, hand and articulated fingers; her anatomical RIGHT arm is white fur.
+Never end a mechanical forearm in a fur hand; never mirror the face to fix the arms.
+
+Wardrobe: a 16th-century sea pilot's outfit — a plain dark-blue wool doublet,
+an ivory linen shirt, a short travelling cape with a muted plum lining (the continuity accent),
+a leather belt with a small pouch. The doublet's left sleeve is cut open or rolled so the
+mechanical arm stays fully visible. Ears uncovered. No armour, no helmet, no sword.
+
+World rules: anthropomorphic animals only, never humans: pilot apprentices,
+sailors, an astronomer's assistant — bipedal cats with varied coats in period work clothes.
+**No historical person is portrayed** (no Tycho, no Kepler, no Galileo as a character): their
+presence is told through objects (a mural quadrant, a sheaf of observation tables, an orbit
+drawing). No crowds.
+
+**Darién, not conquest (owner, 2026-12-11).** The first unit is about exploring and measuring
+a coast, the Darién coast where Santa María la Antigua del Darién was founded in 1510. Show sea,
+coast, jungle on the horizon and measurement; never soldiers, weapons, flags planted on land,
+chains, captives or a battle. No local people are drawn: the catalogue allows them only with
+sources a teacher has checked.
+
+**Period objects are allowed only because there is an image** (catalogue § 2, rule 2): the
+astrolabe, the cross-staff (*ballestilla*), the quadrant. Draw each clearly enough to be named
+in the lesson.
+
+**Text:** no legible text, number or letter in any language, anywhere in the image. Charts and
+tables show unreadable ink marks only.
+
+**Hard rule:** describe the SITUATION, never the SOLUTION. No image shows a computed result or
+objects arranged so that the exercise can be solved by counting in the picture.
+
+**Style negatives:** no pirate-movie look, no treasure chests, no galleon battle, no tourist
+sunset panorama, no saturated neon, no hard sci-fi, no anime/chibi, no realistic humans, no
+smooth digital painting, no turning KatIA into a fully metal cat.
+
+Scene: Interior of the chart room of a pilots' school in Seville in the early 1500s, late
+afternoon. A long oak table fills the lower half of the frame. On it lies a large hand-drawn
+sea chart of a tropical coast with a deep gulf, criss-crossed by compass lines and with no
+legible names; a brass astrolabe, a wooden cross-staff, a pair of dividers and a small hourglass
+rest on the chart. KatIA stands on the left third, behind the table, in a dark-blue wool
+doublet, ivory linen shirt and a short cape lined in muted plum, the left sleeve rolled so
+her mechanical arm shows; with the articulated metal fingers of her mechanical hand she holds
+the astrolabe up against the window light, looking through its sight, her teal ocular lit. A
+tabby apprentice cat in a linen shirt leans on the table, watching. Through a tall arched
+window on the right, a river port with two caravels at anchor and a warm, low sun. On a shelf
+in the shadowy background, a celestial globe and rolled charts hint at the astronomers to come.
+Warm sun from the right, night-blue shadow on the left. No legible text, number or letter
+anywhere; the chart's coastline has no labels.
+
+Output framing: one landscape PNG, 1536 by 1024 pixels (3:2), full scene. The attached original image is identity reference only; preserve her face, ocular and green eye on their specified sides. Change clothing to this world; do not copy the reference background or its writing. Keep the adult cat at the left third with her face and complete mechanical hand in the central horizontal band. Clearly articulated metal fingers, no fur mechanical hand. No legible glyphs, letters or digits anywhere.
+
+Intentos: 1
