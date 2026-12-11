@@ -48,6 +48,8 @@ COURSES: dict[str, tuple[str, str]] = {
     "evaluar_para_avanzar_8": ("Colegio", "Evaluar para Avanzar — Matemáticas 8.°"),
     "saber11_matematicas": ("Colegio", "Saber 11 — Matemáticas"),  # spec 008 S11 (FR-065)
     "precalculo_calculo": ("Colegio", "Precálculo y cálculo"),  # spec 008 PC (FR-071)
+    "estadistica_10": ("Colegio", "Estadística 10.°"),  # spec 008 ES (FR-103)
+    "estadistica_11": ("Colegio", "Estadística 11.°"),  # spec 008 ES (FR-103)
     # ── Concursos (preparación para concursos públicos) ───────────────────────
     "DIAN": ("Concursos", "Concurso DIAN — Gestor I"),
     "SENA": ("Concursos", "Concurso SENA — Profesional 10"),

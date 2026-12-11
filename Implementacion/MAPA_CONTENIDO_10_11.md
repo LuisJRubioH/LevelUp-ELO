@@ -45,7 +45,8 @@ Medido sobre `items/bank/trigonometria.json` (164 ítems) y `items/bank/precalcu
   estudiante con rating alto se queda sin preguntas en esos temas (el selector busca en ± 250).
 - **11 subtemas en cero** y 6 con uno a tres ítems (§ 4).
 - **Olimpiada 11.°**: Teoría de números y Conteo y probabilidad entregados; Geometría en el PR #211
-  (abierto); faltan Álgebra y funciones y Lógica y razonamiento.
+  (abierto); faltan Álgebra y funciones y Lógica y razonamiento. *(Actualizado el 2026-12-11: los
+  cinco temas están en `main` con su meta, 115 preguntas; ver § 4, Prioridad 4.)*
 - **Lecciones**: la ruta guiada (`src/domain/learning/`) solo tiene Álgebra básica. 10.° y 11.° no
   tienen ninguna lección todavía; el catálogo de actividades y la narrativa ya están
   ([`CATALOGO_ACTIVIDADES_10_11.md`](CATALOGO_ACTIVIDADES_10_11.md)).
@@ -258,7 +259,8 @@ Encaja con la escena del nivel (Newton en Woolsthorpe y las «últimas razones»
 
 Sin cambios frente a MALLAS § 5: cinco temas propios por grado (meta 25, 25, 25, 25 y 15) más los
 temas que prestan los cursos (10.°: Trigonometría y Álgebra básica; 11.°: además Reales y
-Funciones). Pendiente en 11.°: Geometría (#211), Álgebra y funciones, Lógica y razonamiento.
+Funciones). En 11.° los cinco temas propios ya tienen su meta (25, 25, 25, 25 y 15; encargo 04
+completo, 2026-12-11).
 
 ¹ Primer ciclo (razón de cambio) entregado el 2026-12-09: 29 preguntas nuevas y una ficha por
 subtema ([`fichas_10_11/`](fichas_10_11/README.md)); espera revisión del dueño en su PR.
@@ -301,7 +303,11 @@ T10.F2, T10.F5, T10.I3, T10.I4, T10.I5, C11.F3 (55 en total); **cubierta** con e
 - Subtemas con exceso de rutina: T10.A1 (11, todas conversiones), T10.F1 (23, casi todas «calcula
   sen 210°»), T10.R2 (16). No se borran; no se les agrega más.
 
-**Prioridad 4 — completar la olimpiada de 11.°** (sigue el plan OP).
+**Prioridad 4 — completar la olimpiada de 11.°** (sigue el plan OP); **cubierta**: el encargo 04
+terminó con los cinco temas de 11.° en el banco (Teoría de números 25, Conteo y probabilidad 25,
+Geometría 25, Álgebra y funciones 25, Lógica y razonamiento 15; `check_encargo_04.py --final`
+pasa; verificado el 2026-12-11). Esas 115 preguntas, como las 115 de 10.°, no llevan etiqueta de
+demanda.
 
 ---
 
@@ -336,7 +342,8 @@ subtemas, para que pregunta y contenido salgan juntos.
   mapa (trabajo corto, de decisión) y el constructor transcribe (trabajo largo, repetible). Hasta
   que lleguen, las brechas de Prioridad 1 se escriben con plantillas, como el encargo 03.
 - **[S4]** Estadística de 10.° y 11.° queda fuera de este mapa, como en MALLAS § 6 («después»),
-  aunque Saber 11 le da 35–40 %; su mapa se abre aparte cuando el dueño lo pida.
+  aunque Saber 11 le da 35–40 %; su mapa se abre aparte cuando el dueño lo pida. Pedido el 2026-12-11:
+  [`MAPA_ESTADISTICA_10_11.md`](MAPA_ESTADISTICA_10_11.md) (borrador).
 - **[S6]** Los dos apartados que el dueño agregó (C11.R0, repaso de álgebra; C11.L0, lo
   infinitesimal) son de lección, no subtemas del banco: no cambian la lista cerrada de
   `src/domain/bank/mapa_10_11.py` ni piden enmienda a la spec 008. Si más adelante se quiere que

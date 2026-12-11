@@ -1,0 +1,396 @@
+{
+  "_nota": "Spec 008 ES: preguntas nuevas del mapa de Estadística (planeador, 2026-12-11). Subtemas: E10.M1, E10.M2, E10.M3, E10.M4",
+  "items": [
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Población, muestra y lectura de datos",
+      "subtopic": "población, muestra y variables",
+      "content": "En una encuesta se pregunta a cada estudiante cuántos hermanos tiene. ¿Qué tipo de variable es «número de hermanos»?",
+      "options": [
+        "Cuantitativa discreta",
+        "Cualitativa ordinal",
+        "Cualitativa nominal",
+        "Cuantitativa continua"
+      ],
+      "correct_option": "Cuantitativa discreta",
+      "difficulty": 750,
+      "demanda": "rutina",
+      "distractores": {
+        "Cuantitativa continua": "variable_discreta_como_continua",
+        "Cualitativa ordinal": "variable_cuantitativa_como_cualitativa",
+        "Cualitativa nominal": "variable_cuantitativa_como_cualitativa"
+      },
+      "solucion": "Es un número que se cuenta (0, 1, 2, …) y no toma valores intermedios: cuantitativa discreta. No es una cualidad ni una medida continua.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Población, muestra y lectura de datos",
+      "subtopic": "población, muestra y variables",
+      "content": "Para conocer el medio de transporte de los $900$ estudiantes de un colegio, se encuesta a $120$ de ellos. ¿Cuál es la población y cuál la muestra?",
+      "options": [
+        "Población: los $120$ encuestados; muestra: los $900$ estudiantes",
+        "Población: los medios de transporte; muestra: los $120$ encuestados",
+        "Población: los $120$ encuestados; muestra: los que usan bus",
+        "Población: los $900$ estudiantes; muestra: los $120$ encuestados"
+      ],
+      "correct_option": "Población: los $900$ estudiantes; muestra: los $120$ encuestados",
+      "difficulty": 850,
+      "demanda": "rutina",
+      "distractores": {
+        "Población: los $120$ encuestados; muestra: los $900$ estudiantes": "poblacion_muestra_invertidas",
+        "Población: los medios de transporte; muestra: los $120$ encuestados": "poblacion_como_variable",
+        "Población: los $120$ encuestados; muestra: los que usan bus": "poblacion_como_los_encuestados"
+      },
+      "solucion": "La población es todo el grupo sobre el que se quiere concluir (los 900); la muestra es la parte que se observa (los 120). El medio de transporte es la variable.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Población, muestra y lectura de datos",
+      "subtopic": "población, muestra y variables",
+      "content": "De los $120$ estudiantes encuestados en un colegio de $900$, el $38\\,\\%$ usa bus. ¿Ese $38\\,\\%$ es un parámetro o un estadístico?",
+      "options": [
+        "Un parámetro, porque es un porcentaje",
+        "Un parámetro: es exactamente el porcentaje de los $900$ estudiantes",
+        "Ninguno de los dos: un porcentaje no es una medida estadística",
+        "Un estadístico: describe la muestra y sirve para estimar el porcentaje de todo el colegio"
+      ],
+      "correct_option": "Un estadístico: describe la muestra y sirve para estimar el porcentaje de todo el colegio",
+      "difficulty": 1000,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Un parámetro, porque es un porcentaje": "parametro_estadistico_confundidos",
+        "Un parámetro: es exactamente el porcentaje de los $900$ estudiantes": "muestra_como_poblacion_exacta",
+        "Ninguno de los dos: un porcentaje no es una medida estadística": "porcentaje_no_es_estadistico"
+      },
+      "solucion": "Un parámetro describe la población; un estadístico, la muestra. El 38 % se calculó con los 120 encuestados, así que es un estadístico, y el porcentaje real del colegio puede ser algo distinto.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Población, muestra y lectura de datos",
+      "subtopic": "población, muestra y variables",
+      "content": "Un estudio registra, para cada estudiante, sus horas de sueño, su grado (de sexto a once), su peso en kilogramos y si desayuna o no. ¿Qué clasificación es correcta?",
+      "options": [
+        "Horas de sueño: cuantitativa continua; grado: cualitativa nominal; peso: cuantitativa continua; desayuna: cualitativa ordinal",
+        "Horas de sueño: cuantitativa continua; grado: cualitativa ordinal; peso: cuantitativa continua; desayuna: cualitativa nominal",
+        "Horas de sueño: cuantitativa discreta; grado: cualitativa ordinal; peso: cuantitativa continua; desayuna: cualitativa nominal",
+        "Horas de sueño: cuantitativa continua; grado: cuantitativa discreta; peso: cuantitativa continua; desayuna: cuantitativa discreta"
+      ],
+      "correct_option": "Horas de sueño: cuantitativa continua; grado: cualitativa ordinal; peso: cuantitativa continua; desayuna: cualitativa nominal",
+      "difficulty": 1100,
+      "demanda": "modelacion",
+      "distractores": {
+        "Horas de sueño: cuantitativa discreta; grado: cualitativa ordinal; peso: cuantitativa continua; desayuna: cualitativa nominal": "variable_continua_como_discreta",
+        "Horas de sueño: cuantitativa continua; grado: cualitativa nominal; peso: cuantitativa continua; desayuna: cualitativa ordinal": "variable_ordinal_como_nominal",
+        "Horas de sueño: cuantitativa continua; grado: cuantitativa discreta; peso: cuantitativa continua; desayuna: cuantitativa discreta": "variable_codigo_numerico_como_cuantitativa"
+      },
+      "solucion": "Sueño y peso se miden y admiten cualquier valor intermedio: continuas. El grado es una categoría con orden (sexto antes que séptimo): ordinal; sumar o promediar grados no tiene sentido. Desayunar sí/no es una categoría sin orden: nominal.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Población, muestra y lectura de datos",
+      "subtopic": "población, muestra y variables",
+      "content": "Para estimar la estatura promedio de los estudiantes de un colegio se mide solo a los integrantes del equipo de baloncesto. Juan dice que ese promedio es un parámetro de la población. ¿Qué es correcto?",
+      "options": [
+        "Juan se equivoca en dos cosas: el promedio de una muestra es un estadístico, y esta muestra no representa al colegio, porque los basquetbolistas suelen ser más altos",
+        "Juan tiene razón si el equipo tiene más de $30$ jugadores",
+        "Juan tiene razón: es un parámetro porque se midió a estudiantes del colegio",
+        "Juan se equivoca solo en el nombre: es un estadístico, pero la muestra sirve para estimar"
+      ],
+      "correct_option": "Juan se equivoca en dos cosas: el promedio de una muestra es un estadístico, y esta muestra no representa al colegio, porque los basquetbolistas suelen ser más altos",
+      "difficulty": 1150,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Juan tiene razón: es un parámetro porque se midió a estudiantes del colegio": "parametro_estadistico_confundidos",
+        "Juan se equivoca solo en el nombre: es un estadístico, pero la muestra sirve para estimar": "muestra_sesgada_no_detectada",
+        "Juan tiene razón si el equipo tiene más de $30$ jugadores": "tamano_compensa_sesgo"
+      },
+      "solucion": "Lo calculado con una muestra es un estadístico. Además, elegir solo basquetbolistas sesga la estimación hacia arriba; un equipo más grande no corrige ese sesgo.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Población, muestra y lectura de datos",
+      "subtopic": "población, muestra y variables",
+      "content": "Se registra el tiempo que tarda cada estudiante en llegar al colegio, anotado en minutos enteros. Un compañero dice que la variable es discreta porque solo aparecen números enteros. ¿Qué es correcto?",
+      "options": [
+        "Es cualitativa, porque los tiempos se agrupan por minutos",
+        "Es discreta, porque se puede contar cuántos estudiantes llegan en cada minuto",
+        "Es discreta, porque en la tabla solo hay números enteros",
+        "Es continua: el tiempo puede tomar cualquier valor, y anotarlo en minutos enteros es solo redondear la medida"
+      ],
+      "correct_option": "Es continua: el tiempo puede tomar cualquier valor, y anotarlo en minutos enteros es solo redondear la medida",
+      "difficulty": 1150,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Es discreta, porque en la tabla solo hay números enteros": "variable_continua_como_discreta",
+        "Es cualitativa, porque los tiempos se agrupan por minutos": "variable_cuantitativa_como_cualitativa",
+        "Es discreta, porque se puede contar cuántos estudiantes llegan en cada minuto": "variable_confunde_dato_con_frecuencia"
+      },
+      "solucion": "Lo que decide el tipo es la magnitud, no cómo se anota: entre 12 y 13 minutos hay infinitos tiempos posibles. Contar estudiantes por minuto es una frecuencia, no la variable.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Población, muestra y lectura de datos",
+      "subtopic": "métodos de muestreo",
+      "content": "De una lista numerada de $600$ estudiantes se elige al estudiante $7$ y luego uno de cada $20$: el $27$, el $47$, el $67$… ¿Qué tipo de muestreo es?",
+      "options": [
+        "Por conglomerados",
+        "Aleatorio simple",
+        "Estratificado",
+        "Sistemático"
+      ],
+      "correct_option": "Sistemático",
+      "difficulty": 900,
+      "demanda": "rutina",
+      "distractores": {
+        "Aleatorio simple": "muestreo_sistematico_como_simple",
+        "Estratificado": "muestreo_confunde_con_estratificado",
+        "Por conglomerados": "muestreo_confunde_con_conglomerados"
+      },
+      "solucion": "Se toma un arranque y luego un elemento a intervalos fijos (cada 20): muestreo sistemático. En el aleatorio simple cada grupo de estudiantes tiene la misma probabilidad de salir; no hay estratos ni grupos completos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Población, muestra y lectura de datos",
+      "subtopic": "métodos de muestreo",
+      "content": "Un colegio tiene $300$ estudiantes de primaria y $200$ de bachillerato. Se quiere una muestra estratificada proporcional de $50$ estudiantes. ¿Cuántos se eligen de cada nivel?",
+      "options": [
+        "$30$ de primaria y $20$ de bachillerato",
+        "$25$ de primaria y $25$ de bachillerato",
+        "$50$ de primaria y $50$ de bachillerato",
+        "$6$ de primaria y $4$ de bachillerato"
+      ],
+      "correct_option": "$30$ de primaria y $20$ de bachillerato",
+      "difficulty": 1100,
+      "demanda": "modelacion",
+      "distractores": {
+        "$25$ de primaria y $25$ de bachillerato": "estratificado_reparte_por_igual",
+        "$6$ de primaria y $4$ de bachillerato": "estratificado_divide_al_reves",
+        "$50$ de primaria y $50$ de bachillerato": "estratificado_toma_n_por_estrato"
+      },
+      "solucion": "Primaria es 300/500 = 60 % del colegio: 0,6 · 50 = 30; bachillerato, 40 %: 20. Repartir por igual no es proporcional; 300/50 = 6 no es una cantidad de estudiantes; la muestra total es 50.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Población, muestra y lectura de datos",
+      "subtopic": "métodos de muestreo",
+      "content": "Una emisora pide a sus oyentes que llamen para opinar sobre una ley. Llaman $900$ personas y el $80\\,\\%$ está en contra. La emisora concluye que el $80\\,\\%$ del país rechaza la ley. ¿Qué es correcto?",
+      "options": [
+        "No se puede concluir eso: quienes llaman se eligen solos y suelen tener opiniones más fuertes; la muestra no es aleatoria",
+        "Se puede concluir, porque $900$ personas es una muestra grande",
+        "No se puede, porque la muestra debería ser el $80\\,\\%$ del país",
+        "Se puede, si se repite la encuesta otro día y da lo mismo"
+      ],
+      "correct_option": "No se puede concluir eso: quienes llaman se eligen solos y suelen tener opiniones más fuertes; la muestra no es aleatoria",
+      "difficulty": 1200,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Se puede concluir, porque $900$ personas es una muestra grande": "tamano_compensa_sesgo",
+        "No se puede, porque la muestra debería ser el $80\\,\\%$ del país": "muestra_debe_ser_gran_porcentaje",
+        "Se puede, si se repite la encuesta otro día y da lo mismo": "repetir_corrige_sesgo"
+      },
+      "solucion": "Es una muestra autoseleccionada: solo responden oyentes de esa emisora con ganas de llamar. Más llamadas o repetir el método no quitan el sesgo; una buena muestra no necesita ser una gran parte del país, sino aleatoria.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Población, muestra y lectura de datos",
+      "subtopic": "métodos de muestreo",
+      "content": "Para encuestar a las familias de una ciudad, se eligen al azar $10$ barrios y se encuesta a todas las familias de esos barrios. ¿Qué tipo de muestreo es?",
+      "options": [
+        "Sistemático",
+        "Por conglomerados",
+        "Aleatorio simple",
+        "Estratificado"
+      ],
+      "correct_option": "Por conglomerados",
+      "difficulty": 1150,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Estratificado": "conglomerado_como_estratificado",
+        "Sistemático": "muestreo_sistematico_como_simple",
+        "Aleatorio simple": "conglomerado_como_simple"
+      },
+      "solucion": "Se sortean grupos completos (barrios) y se observa a todos dentro de ellos: conglomerados. En el estratificado se toma una muestra de cada estrato; aquí muchos barrios no aparecen.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Población, muestra y lectura de datos",
+      "subtopic": "tablas de frecuencia y gráficos",
+      "content": "En $30$ hogares se contó el número de mascotas: $8$ hogares tienen $0$, $12$ tienen $1$, $6$ tienen $2$ y $4$ tienen $3$. ¿Cuál es la frecuencia relativa acumulada hasta $1$ mascota?",
+      "options": [
+        "$20\\,\\%$",
+        "$\\approx 66{,}7\\,\\%$",
+        "$\\approx 26{,}7\\,\\%$",
+        "$40\\,\\%$"
+      ],
+      "correct_option": "$\\approx 66{,}7\\,\\%$",
+      "difficulty": 850,
+      "demanda": "rutina",
+      "distractores": {
+        "$40\\,\\%$": "frecuencia_relativa_sin_acumular",
+        "$20\\,\\%$": "frecuencia_absoluta_por_relativa",
+        "$\\approx 26{,}7\\,\\%$": "frecuencia_acumula_solo_la_primera"
+      },
+      "solucion": "Hogares con 0 o 1 mascota: 8 + 12 = 20; 20/30 ≈ 0,667 = 66,7 %. 40 % es 12/30, sin acumular; 20 es la frecuencia absoluta acumulada, no un porcentaje; 26,7 % es solo la primera fila.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Población, muestra y lectura de datos",
+      "subtopic": "tablas de frecuencia y gráficos",
+      "content": "Un colegio quiere mostrar cómo se reparte su presupuesto entre cinco rubros que suman el $100\\,\\%$. ¿Qué gráfico es el más adecuado?",
+      "options": [
+        "Un gráfico de líneas, porque los rubros van uno tras otro",
+        "Un histograma, porque los datos son porcentajes",
+        "Un diagrama de dispersión, porque hay cinco rubros",
+        "Un diagrama circular, porque muestra las partes de un total"
+      ],
+      "correct_option": "Un diagrama circular, porque muestra las partes de un total",
+      "difficulty": 1000,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Un histograma, porque los datos son porcentajes": "grafico_histograma_para_categorias",
+        "Un diagrama de dispersión, porque hay cinco rubros": "grafico_dispersion_sin_dos_variables",
+        "Un gráfico de líneas, porque los rubros van uno tras otro": "grafico_lineas_sin_orden"
+      },
+      "solucion": "Cinco categorías que forman un todo: el circular (o unas barras) muestra la parte de cada una. El histograma es para una variable cuantitativa agrupada en intervalos; la dispersión, para dos variables; las líneas, para un orden como el tiempo.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Población, muestra y lectura de datos",
+      "subtopic": "tablas de frecuencia y gráficos",
+      "content": "Una tabla agrupa las edades de $20$ personas: $[10,\\ 15)$: $6$; $[15,\\ 20)$: $10$; $[20,\\ 25)$: $4$. Sara dice: «Hay $10$ personas de $15$ años». ¿Qué es correcto?",
+      "options": [
+        "Tiene razón: el intervalo empieza en $15$",
+        "Se equivoca: esas $10$ personas tienen $17{,}5$ años, la marca de clase",
+        "Se equivoca: hay $16$ personas de $15$ años, sumando los dos primeros intervalos",
+        "Se equivoca: $10$ personas tienen entre $15$ y menos de $20$ años; la tabla no dice cuántas tienen exactamente $15$"
+      ],
+      "correct_option": "Se equivoca: $10$ personas tienen entre $15$ y menos de $20$ años; la tabla no dice cuántas tienen exactamente $15$",
+      "difficulty": 1150,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: el intervalo empieza en $15$": "intervalo_como_su_extremo",
+        "Se equivoca: esas $10$ personas tienen $17{,}5$ años, la marca de clase": "marca_de_clase_como_dato_real",
+        "Se equivoca: hay $16$ personas de $15$ años, sumando los dos primeros intervalos": "frecuencia_acumula_sin_pedirlo"
+      },
+      "solucion": "Al agrupar se pierde el dato individual: la frecuencia 10 es de todo el intervalo [15, 20). La marca de clase (17,5) representa al intervalo en los cálculos, pero no es la edad de nadie.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Población, muestra y lectura de datos",
+      "subtopic": "lectura crítica de estudios y gráficos",
+      "content": "Un gráfico de barras compara las ventas de dos tiendas: A vendió $98$ millones y B $100$ millones. El eje vertical empieza en $95$ y la barra de B se ve casi el doble de alta que la de A. ¿Qué es correcto?",
+      "options": [
+        "No se puede leer nada, porque el eje no empieza en cero",
+        "La diferencia real es de unos $2$ millones (cerca del $2\\,\\%$); el eje que empieza en $95$ la exagera",
+        "B vendió $2$ veces más que A",
+        "B vendió casi el doble que A"
+      ],
+      "correct_option": "La diferencia real es de unos $2$ millones (cerca del $2\\,\\%$); el eje que empieza en $95$ la exagera",
+      "difficulty": 950,
+      "demanda": "interpretacion",
+      "distractores": {
+        "B vendió casi el doble que A": "grafico_eje_truncado_exagera",
+        "B vendió $2$ veces más que A": "lee_diferencia_como_razon",
+        "No se puede leer nada, porque el eje no empieza en cero": "descarta_por_un_caso"
+      },
+      "solucion": "Las alturas visibles son 98 − 95 = 3 y 100 − 95 = 5, pero las ventas son 98 y 100: B vendió 2/98 ≈ 2 % más. Los valores se pueden leer; lo que engaña es la proporción de las barras.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Población, muestra y lectura de datos",
+      "subtopic": "lectura crítica de estudios y gráficos",
+      "content": "Un anuncio dice: «$9$ de cada $10$ odontólogos recomiendan la crema X». La letra pequeña aclara que se consultó a $10$ odontólogos elegidos por la marca. ¿Qué es correcto?",
+      "options": [
+        "No es confiable, porque debería decir $90$ de cada $100$",
+        "Es confiable, porque el $90\\,\\%$ es un porcentaje muy alto",
+        "Es confiable, porque los odontólogos son expertos",
+        "La afirmación no es confiable: la muestra es de solo $10$ odontólogos escogidos por la marca, ni grande ni aleatoria"
+      ],
+      "correct_option": "La afirmación no es confiable: la muestra es de solo $10$ odontólogos escogidos por la marca, ni grande ni aleatoria",
+      "difficulty": 1100,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Es confiable, porque el $90\\,\\%$ es un porcentaje muy alto": "porcentaje_alto_como_prueba",
+        "Es confiable, porque los odontólogos son expertos": "autoridad_compensa_muestra",
+        "No es confiable, porque debería decir $90$ de cada $100$": "cree_que_cambiar_escala_cambia_evidencia"
+      },
+      "solucion": "Un porcentaje alto no dice nada si la muestra es pequeña y la eligió quien gana con el resultado. Que sean expertos no corrige la selección, y 9 de 10 es lo mismo que 90 de 100.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Población, muestra y lectura de datos",
+      "subtopic": "lectura crítica de estudios y gráficos",
+      "content": "Un titular dice: «Los accidentes de moto en el pueblo subieron un $50\\,\\%$». El año pasado hubo $4$ y este año $6$. ¿Qué es correcto?",
+      "options": [
+        "Es falso: el aumento es del $2\\,\\%$",
+        "Es un cambio enorme: la mitad de las motos del pueblo se accidentó",
+        "Es falso: de $4$ a $6$ el aumento es del $33\\,\\%$",
+        "El aumento es real, pero de solo $2$ accidentes; un porcentaje sobre una base tan pequeña hace ver el cambio enorme"
+      ],
+      "correct_option": "El aumento es real, pero de solo $2$ accidentes; un porcentaje sobre una base tan pequeña hace ver el cambio enorme",
+      "difficulty": 1150,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Es un cambio enorme: la mitad de las motos del pueblo se accidentó": "porcentaje_sobre_el_total_equivocado",
+        "Es falso: de $4$ a $6$ el aumento es del $33\\,\\%$": "porcentaje_cambio_divide_por_el_final",
+        "Es falso: el aumento es del $2\\,\\%$": "porcentaje_confunde_diferencia_con_porcentaje"
+      },
+      "solucion": "De 4 a 6 hay 2 más: 2/4 = 50 %, así que el titular calcula bien. Pero 2 casos pueden ser azar; el 50 % es del número de accidentes, no de las motos. 2/6 divide por el valor final.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Población, muestra y lectura de datos",
+      "subtopic": "lectura crítica de estudios y gráficos",
+      "content": "Una encuesta aleatoria entre los estudiantes de un colegio de Medellín encuentra que el $70\\,\\%$ prefiere clases presenciales. Un periódico titula: «El $70\\,\\%$ de los estudiantes colombianos prefiere clases presenciales». ¿Qué es correcto?",
+      "options": [
+        "El titular generaliza de más: la muestra representa a ese colegio, no a los estudiantes del país",
+        "El titular es incorrecto, porque el $70\\,\\%$ debería ser de $70$ estudiantes",
+        "El titular es correcto, porque la muestra fue aleatoria",
+        "El titular es correcto si se encuestó a más de $100$ estudiantes"
+      ],
+      "correct_option": "El titular generaliza de más: la muestra representa a ese colegio, no a los estudiantes del país",
+      "difficulty": 1200,
+      "demanda": "argumentacion",
+      "distractores": {
+        "El titular es correcto, porque la muestra fue aleatoria": "aleatorio_dentro_de_otra_poblacion",
+        "El titular es correcto si se encuestó a más de $100$ estudiantes": "tamano_compensa_sesgo",
+        "El titular es incorrecto, porque el $70\\,\\%$ debería ser de $70$ estudiantes": "porcentaje_como_cantidad"
+      },
+      "solucion": "Una muestra aleatoria permite concluir sobre la población de la que se sacó: ese colegio. Para hablar del país habría que muestrear estudiantes de todo el país; encuestar más en el mismo colegio no lo arregla.",
+      "fuente": "propia"
+    }
+  ]
+}
