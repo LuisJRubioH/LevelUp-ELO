@@ -16,6 +16,12 @@ import { PageHeader } from "../../components/ui/PageHeader";
 import { useAuthStore } from "../../stores/authStore";
 import "./StudentContent.css";
 
+// «Álgebra» junto a «Aritmética», no al final, y «6°» antes de «10°» (QA 11 dic, estudiante con
+// los 51 cursos): el servidor ordena por el texto tal cual.
+const collator = new Intl.Collator("es", { numeric: true, sensitivity: "base" });
+const byBlockThenName = (a: Course, b: Course) =>
+  collator.compare(a.block, b.block) || collator.compare(a.name, b.name);
+
 export function Courses() {
   const { t } = useTranslation();
   const qc = useQueryClient();
@@ -71,7 +77,9 @@ export function Courses() {
   const enrolled = courses.filter((c) => c.enrolled);
   // Explorar offers the catalogue only; an invited course lives under Mis matrículas (FR-028l).
   const catalogue = courses.filter((c) => c.in_catalogue !== false);
-  const displayed: Course[] = tab === "enrolled" ? enrolled : catalogue;
+  const displayed: Course[] = [...(tab === "enrolled" ? enrolled : catalogue)].sort(
+    byBlockThenName,
+  );
 
   return (
     <div className="sp-page-wide">

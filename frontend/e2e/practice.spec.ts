@@ -9,7 +9,12 @@ test.describe("Sala de Práctica", () => {
   });
 
   async function openPractice(page: import("@playwright/test").Page) {
-    await page.getByRole("button", { name: /Practicar/ }).first().click();
+    // La lista va en orden alfabético («Álgebra Lineal» antes que «Cálculo»): se elige por nombre.
+    await page
+      .getByRole("article")
+      .filter({ hasText: "Cálculo Diferencial" })
+      .getByRole("button", { name: /Practicar/ })
+      .click();
     await expect(page).toHaveURL(/\/student\/course\/calculo$/);
     await page.getByRole("button", { name: /Ir a practicar/ }).click();
     await expect(page).toHaveURL("/student");
@@ -88,7 +93,12 @@ test.describe("Sala de Práctica", () => {
         },
       }),
     );
-    await page.getByRole("button", { name: /Practicar/ }).first().click();
+    // La lista va en orden alfabético («Álgebra Lineal» antes que «Cálculo»): se elige por nombre.
+    await page
+      .getByRole("article")
+      .filter({ hasText: "Cálculo Diferencial" })
+      .getByRole("button", { name: /Practicar/ })
+      .click();
     await page.getByRole("button", { name: /Ir a practicar/ }).click();
     await expect(page.locator("strong", { hasText: /^no$/ })).toBeVisible();
     await expect(page.locator("strong", { hasText: /^I\.$/ })).toBeVisible();
@@ -112,7 +122,12 @@ test.describe("Sala de Práctica", () => {
         },
       }),
     );
-    await page.getByRole("button", { name: /Practicar/ }).first().click();
+    // La lista va en orden alfabético («Álgebra Lineal» antes que «Cálculo»): se elige por nombre.
+    await page
+      .getByRole("article")
+      .filter({ hasText: "Cálculo Diferencial" })
+      .getByRole("button", { name: /Practicar/ })
+      .click();
     await page.getByRole("button", { name: /Ir a practicar/ }).click();
     await expect(page.getByText(/ganas \$5000/)).toBeVisible();
     await expect(page.getByRole("button", { name: /^Opción A/ })).toContainText("$833");
