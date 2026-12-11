@@ -18,7 +18,13 @@ from __future__ import annotations
 
 from src.domain.bank import nuevos_10_11
 from src.domain.bank.mapa_10_11 import PRECALCULO, map_problem
-from src.domain.bank.nuevos_10_11 import PRECALCULO_COURSE, add_new_questions, keep_published
+from src.domain.bank.nuevos_10_11 import (
+    PRECALCULO_COURSE,
+    add_new_questions,
+    inherited_demand,
+    keep_published,
+    tag_inherited,
+)
 
 COURSE_ID = PRECALCULO
 COURSE_NAME = "Precálculo y cálculo"
@@ -93,13 +99,15 @@ def compose(
     images: set[str],
     published: list[str],
     previous: dict[str, dict],
+    demand_rows: list | None = None,
 ) -> tuple[list[dict], list[str], list[str]]:
     """The course's bank, its problems and the new questions waiting on a doubt.
 
     `source_items` is `calculo_diferencial`'s bank; `rows` the encargo-01 assignment; `batches`
     `(file name, questions)` of `nuevos/`, in file-name order — a question of another grade is
     not this course's and is skipped; `published` the ids the id manifest binds to the course;
-    `previous` the bank as it stands, by id."""
+    `previous` the bank as it stands, by id; `demand_rows` the encargo-07 demand of the copied
+    items (by their `PC11-` id), which tags each copy — None leaves the copies untagged."""
     bank: list[dict] = []
     assigned, problems = assignment(rows)
     by_id = {item["id"]: item for item in source_items}
@@ -111,6 +119,10 @@ def compose(
         topic, subtopic = assigned[source["id"]]
         bank.append(copy_item(source, topic, subtopic, source.get("retired") is True))
 
+    if demand_rows is not None:
+        demand, found = inherited_demand(demand_rows, COURSE_ID)
+        bank, untagged = tag_inherited(bank, demand)
+        problems += found + untagged
     seen: dict[str, str] = {item["id"]: SOURCE_COURSE for item in bank}
     new, found, waiting = add_new_questions(PRECALCULO_COURSE, batches, images, seen)
     kept, lost = keep_published(published, seen, previous)

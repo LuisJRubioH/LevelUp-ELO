@@ -11,7 +11,10 @@
             "$7$",
             "$\\sqrt{7}$"
         ],
-        "correct_option": "$5$"
+        "correct_option": "$5$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig2",
@@ -25,7 +28,10 @@
             "$1$",
             "$\\dfrac{\\sqrt{2}}{2}$"
         ],
-        "correct_option": "$\\dfrac{1}{2}$"
+        "correct_option": "$\\dfrac{1}{2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig3",
@@ -39,7 +45,10 @@
             "$8$",
             "$\\sqrt{136}$"
         ],
-        "correct_option": "$8$"
+        "correct_option": "$8$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig4",
@@ -53,7 +62,10 @@
             "$15$",
             "$17$"
         ],
-        "correct_option": "$13$"
+        "correct_option": "$13$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig5",
@@ -67,7 +79,10 @@
             "$\\dfrac{\\sqrt{2}}{2}$",
             "$1$"
         ],
-        "correct_option": "$\\dfrac{1}{2}$"
+        "correct_option": "$\\dfrac{1}{2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig6",
@@ -81,7 +96,10 @@
             "$1$",
             "$\\sqrt{3}$"
         ],
-        "correct_option": "$1$"
+        "correct_option": "$1$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig7",
@@ -95,7 +113,10 @@
             "$\\dfrac{1}{5}$",
             "$\\dfrac{3}{4}$"
         ],
-        "correct_option": "$\\dfrac{4}{5}$"
+        "correct_option": "$\\dfrac{4}{5}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig8",
@@ -109,7 +130,10 @@
             "$10$ m",
             "$17.32$ m"
         ],
-        "correct_option": "$5.77$ m"
+        "correct_option": "$5.77$ m",
+        "tags": [
+            "Modelación"
+        ]
     },
     {
         "id": "trig9",
@@ -123,7 +147,10 @@
             "$\\dfrac{4\\pi}{3}$",
             "$\\dfrac{5\\pi}{3}$"
         ],
-        "correct_option": "$\\dfrac{2\\pi}{3}$"
+        "correct_option": "$\\dfrac{2\\pi}{3}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig10",
@@ -137,7 +164,10 @@
             "$1$",
             "$\\sqrt{2}$"
         ],
-        "correct_option": "$1$"
+        "correct_option": "$1$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig11",
@@ -151,7 +181,10 @@
             "$\\sin(x)\\cos(x)$",
             "$\\tan(x)$"
         ],
-        "correct_option": "$1$"
+        "correct_option": "$1$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig12",
@@ -165,7 +198,10 @@
             "$60°$",
             "$90°$"
         ],
-        "correct_option": "$60°$"
+        "correct_option": "$60°$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig13",
@@ -179,7 +215,10 @@
             "$\\sqrt{3}$",
             "$2$"
         ],
-        "correct_option": "$1$"
+        "correct_option": "$1$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig14",
@@ -193,7 +232,10 @@
             "$\\dfrac{\\sqrt{3}}{2}$",
             "$\\dfrac{2\\sqrt{3}}{3}$"
         ],
-        "correct_option": "$2$"
+        "correct_option": "$2$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig15",
@@ -207,7 +249,10 @@
             "$\\dfrac{\\sqrt{3}}{2}$",
             "$-\\dfrac{\\sqrt{3}}{2}$"
         ],
-        "correct_option": "$\\dfrac{1}{2}$"
+        "correct_option": "$\\dfrac{1}{2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig16",
@@ -221,7 +266,10 @@
             "$60°$",
             "$90°$"
         ],
-        "correct_option": "$45°$"
+        "correct_option": "$45°$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig17",
@@ -235,7 +283,10 @@
             "$60°$",
             "$90°$"
         ],
-        "correct_option": "$45°$"
+        "correct_option": "$45°$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig18",
@@ -249,7 +300,10 @@
             "$60°$",
             "$75°$"
         ],
-        "correct_option": "$45°$"
+        "correct_option": "$45°$",
+        "tags": [
+            "Modelación"
+        ]
     },
     {
         "id": "trig19",
@@ -263,7 +317,10 @@
             "$\\sqrt{2}$",
             "$\\dfrac{1}{2}$"
         ],
-        "correct_option": "$2$"
+        "correct_option": "$2$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig20",
@@ -277,7 +334,10 @@
             "Cero",
             "No está definido"
         ],
-        "correct_option": "Negativo"
+        "correct_option": "Negativo",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig21",
@@ -291,7 +351,10 @@
             "$60°$",
             "$90°$"
         ],
-        "correct_option": "$60°$"
+        "correct_option": "$60°$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig22",
@@ -305,7 +368,10 @@
             "$5$ m",
             "$10$ m"
         ],
-        "correct_option": "$4.33$ m"
+        "correct_option": "$4.33$ m",
+        "tags": [
+            "Modelación"
+        ]
     },
     {
         "id": "trig23",
@@ -319,7 +385,10 @@
             "$270°$",
             "$360°$"
         ],
-        "correct_option": "$270°$"
+        "correct_option": "$270°$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig24",
@@ -333,7 +402,10 @@
             "$-1$",
             "$\\dfrac{1}{2}$"
         ],
-        "correct_option": "$-1$"
+        "correct_option": "$-1$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig25",
@@ -347,7 +419,10 @@
             "$\\sec(x)$",
             "$\\csc(x)$"
         ],
-        "correct_option": "$\\sin(x)$"
+        "correct_option": "$\\sin(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig26",
@@ -361,7 +436,10 @@
             "$\\dfrac{13}{12}$",
             "$\\dfrac{5}{13}$"
         ],
-        "correct_option": "$\\dfrac{12}{5}$"
+        "correct_option": "$\\dfrac{12}{5}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig27",
@@ -375,7 +453,10 @@
             "$\\dfrac{\\pi}{3}$ cm",
             "$\\dfrac{8\\pi}{3}$ cm"
         ],
-        "correct_option": "$\\dfrac{4\\pi}{3}$ cm"
+        "correct_option": "$\\dfrac{4\\pi}{3}$ cm",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig28",
@@ -389,7 +470,10 @@
             "$-1$",
             "$\\dfrac{1}{2}$"
         ],
-        "correct_option": "$-1$"
+        "correct_option": "$-1$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig29",
@@ -403,7 +487,10 @@
             "$10$",
             "$\\dfrac{10}{\\sqrt{3}}$"
         ],
-        "correct_option": "$5$"
+        "correct_option": "$5$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig30",
@@ -417,7 +504,10 @@
             "$\\cos(x)$",
             "$-\\cos(x)$"
         ],
-        "correct_option": "$\\sin(x)$"
+        "correct_option": "$\\sin(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig31",
@@ -431,7 +521,10 @@
             "$\\sqrt{3}$",
             "$\\dfrac{\\sqrt{3}}{3}$"
         ],
-        "correct_option": "$1$"
+        "correct_option": "$1$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig32",
@@ -445,7 +538,10 @@
             "$\\dfrac{1}{2}$",
             "$-\\dfrac{1}{2}$"
         ],
-        "correct_option": "$\\dfrac{\\sqrt{3}}{2}$"
+        "correct_option": "$\\dfrac{\\sqrt{3}}{2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig33",
@@ -459,7 +555,10 @@
             "$707$ m",
             "$1000$ m"
         ],
-        "correct_option": "$500$ m"
+        "correct_option": "$500$ m",
+        "tags": [
+            "Modelación"
+        ]
     },
     {
         "id": "trig34",
@@ -473,7 +572,10 @@
             "$150°$",
             "$165°$"
         ],
-        "correct_option": "$150°$"
+        "correct_option": "$150°$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig35",
@@ -487,7 +589,10 @@
             "$\\dfrac{\\pi}{2}$",
             "$4\\pi$"
         ],
-        "correct_option": "$\\pi$"
+        "correct_option": "$\\pi$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig36",
@@ -501,7 +606,10 @@
             "$\\sec(x)$",
             "$\\csc(x)$"
         ],
-        "correct_option": "$\\tan(x)$"
+        "correct_option": "$\\tan(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig37",
@@ -515,7 +623,10 @@
             "$\\dfrac{\\sqrt{3}}{2}$",
             "$-\\dfrac{\\sqrt{3}}{2}$"
         ],
-        "correct_option": "$-\\dfrac{1}{2}$"
+        "correct_option": "$-\\dfrac{1}{2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig38",
@@ -529,7 +640,10 @@
             "$\\dfrac{3}{4}$",
             "$\\dfrac{5}{3}$"
         ],
-        "correct_option": "$\\dfrac{3}{5}$"
+        "correct_option": "$\\dfrac{3}{5}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig39",
@@ -543,7 +657,10 @@
             "$60°$",
             "$75°$"
         ],
-        "correct_option": "$30°$"
+        "correct_option": "$30°$",
+        "tags": [
+            "Modelación"
+        ]
     },
     {
         "id": "trig40",
@@ -557,7 +674,10 @@
             "$\\sin(x)$",
             "$-\\sin(x)$"
         ],
-        "correct_option": "$-\\cos(x)$"
+        "correct_option": "$-\\cos(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig41",
@@ -571,7 +691,10 @@
             "$\\dfrac{\\sqrt{2}}{2}$",
             "$1$"
         ],
-        "correct_option": "$\\dfrac{\\sqrt{3}}{2}$"
+        "correct_option": "$\\dfrac{\\sqrt{3}}{2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig42",
@@ -585,7 +708,10 @@
             "$\\dfrac{1}{3}$",
             "$\\pi$"
         ],
-        "correct_option": "$3$"
+        "correct_option": "$3$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig43",
@@ -599,7 +725,10 @@
             "$\\dfrac{\\pi}{6}$ y $\\dfrac{11\\pi}{6}$",
             "$\\dfrac{\\pi}{3}$ y $\\dfrac{5\\pi}{3}$"
         ],
-        "correct_option": "$\\dfrac{\\pi}{4}$ y $\\dfrac{7\\pi}{4}$"
+        "correct_option": "$\\dfrac{\\pi}{4}$ y $\\dfrac{7\\pi}{4}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig44",
@@ -613,7 +742,10 @@
             "$\\dfrac{4}{9}$",
             "$\\dfrac{5}{9}$"
         ],
-        "correct_option": "$\\dfrac{2}{3}$"
+        "correct_option": "$\\dfrac{2}{3}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig45",
@@ -627,7 +759,10 @@
             "$\\dfrac{4\\pi}{3}$",
             "$\\dfrac{5\\pi}{3}$"
         ],
-        "correct_option": "$\\dfrac{7\\pi}{6}$"
+        "correct_option": "$\\dfrac{7\\pi}{6}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig46",
@@ -641,7 +776,10 @@
             "$\\dfrac{1}{\\sqrt{3}}$",
             "$-\\dfrac{1}{\\sqrt{3}}$"
         ],
-        "correct_option": "$-\\sqrt{3}$"
+        "correct_option": "$-\\sqrt{3}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig47",
@@ -655,7 +793,10 @@
             "$-\\sin(x)$",
             "$-\\cos(x)$"
         ],
-        "correct_option": "$\\cos(x)$"
+        "correct_option": "$\\cos(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig48",
@@ -669,7 +810,10 @@
             "$7$ km",
             "$\\sqrt{289}$ km"
         ],
-        "correct_option": "$17$ km"
+        "correct_option": "$17$ km",
+        "tags": [
+            "Modelación"
+        ]
     },
     {
         "id": "trig49",
@@ -683,7 +827,10 @@
             "$\\sqrt{2}$",
             "$\\dfrac{1}{2}$"
         ],
-        "correct_option": "$2$"
+        "correct_option": "$2$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig50",
@@ -697,7 +844,10 @@
             "$\\dfrac{4}{3}$",
             "$-\\dfrac{4}{3}$"
         ],
-        "correct_option": "$-\\dfrac{3}{5}$"
+        "correct_option": "$-\\dfrac{3}{5}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig51",
@@ -711,7 +861,10 @@
             "$\\sqrt{3}$",
             "$\\sqrt{10}$"
         ],
-        "correct_option": "$2$"
+        "correct_option": "$2$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig52",
@@ -725,7 +878,10 @@
             "$\\cot(x)$",
             "$-\\cot(x)$"
         ],
-        "correct_option": "$-\\tan(x)$"
+        "correct_option": "$-\\tan(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig53",
@@ -739,7 +895,10 @@
             "$\\dfrac{1}{2}$",
             "$-\\dfrac{1}{2}$"
         ],
-        "correct_option": "$-\\dfrac{\\sqrt{2}}{2}$"
+        "correct_option": "$-\\dfrac{\\sqrt{2}}{2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig54",
@@ -753,7 +912,10 @@
             "$2000$ m",
             "$500$ m"
         ],
-        "correct_option": "$517.6$ m"
+        "correct_option": "$517.6$ m",
+        "tags": [
+            "Modelación"
+        ]
     },
     {
         "id": "trig55",
@@ -767,7 +929,10 @@
             "$330°$",
             "$345°$"
         ],
-        "correct_option": "$330°$"
+        "correct_option": "$330°$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig56",
@@ -781,7 +946,10 @@
             "$\\tan^2(x)$",
             "$\\sec^2(x)$"
         ],
-        "correct_option": "$\\cos^2(x)$"
+        "correct_option": "$\\cos^2(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig57",
@@ -795,7 +963,10 @@
             "$2$",
             "$\\dfrac{2\\sqrt{3}}{3}$"
         ],
-        "correct_option": "$\\sqrt{2}$"
+        "correct_option": "$\\sqrt{2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig58",
@@ -809,7 +980,10 @@
             "$\\dfrac{\\sqrt{3}}{2}$",
             "$-\\dfrac{\\sqrt{3}}{2}$"
         ],
-        "correct_option": "$-\\dfrac{1}{2}$"
+        "correct_option": "$-\\dfrac{1}{2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig59",
@@ -823,7 +997,10 @@
             "$1$ km",
             "$12$ km"
         ],
-        "correct_option": "$5$ km"
+        "correct_option": "$5$ km",
+        "tags": [
+            "Modelación"
+        ]
     },
     {
         "id": "trig60",
@@ -837,7 +1014,10 @@
             "$\\dfrac{\\sqrt{3}}{2}$",
             "$-\\dfrac{\\sqrt{3}}{2}$"
         ],
-        "correct_option": "$-\\dfrac{1}{2}$"
+        "correct_option": "$-\\dfrac{1}{2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig61",
@@ -851,7 +1031,10 @@
             "$\\dfrac{5\\pi}{3}$ y $\\dfrac{11\\pi}{6}$",
             "$\\dfrac{\\pi}{3}$ y $\\dfrac{2\\pi}{3}$"
         ],
-        "correct_option": "$\\dfrac{4\\pi}{3}$ y $\\dfrac{5\\pi}{3}$"
+        "correct_option": "$\\dfrac{4\\pi}{3}$ y $\\dfrac{5\\pi}{3}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig62",
@@ -865,7 +1048,10 @@
             "$12.86$",
             "$14.34$"
         ],
-        "correct_option": "$13.47$"
+        "correct_option": "$13.47$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig63",
@@ -879,7 +1065,10 @@
             "$\\cos(x)$",
             "$-\\cos(x)$"
         ],
-        "correct_option": "$\\sin(x)$"
+        "correct_option": "$\\sin(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig64",
@@ -893,7 +1082,10 @@
             "$[0, 1]$",
             "$(-\\infty, \\infty)$"
         ],
-        "correct_option": "$[-1, 1]$"
+        "correct_option": "$[-1, 1]$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig65",
@@ -907,7 +1099,10 @@
             "$\\dfrac{\\sqrt{3}}{2}$",
             "$1$"
         ],
-        "correct_option": "$\\dfrac{1}{\\sqrt{3}}$"
+        "correct_option": "$\\dfrac{1}{\\sqrt{3}}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig66",
@@ -921,7 +1116,10 @@
             "$-\\dfrac{1}{2}$",
             "$\\dfrac{1}{2}$"
         ],
-        "correct_option": "$-\\dfrac{\\sqrt{2}}{2}$"
+        "correct_option": "$-\\dfrac{\\sqrt{2}}{2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig67",
@@ -935,7 +1133,10 @@
             "$10$ m",
             "$20$ m"
         ],
-        "correct_option": "$5$ m"
+        "correct_option": "$5$ m",
+        "tags": [
+            "Modelación"
+        ]
     },
     {
         "id": "trig68",
@@ -949,7 +1150,10 @@
             "$\\dfrac{7\\pi}{4}$",
             "$\\dfrac{11\\pi}{6}$"
         ],
-        "correct_option": "$\\dfrac{5\\pi}{3}$"
+        "correct_option": "$\\dfrac{5\\pi}{3}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig69",
@@ -963,7 +1167,10 @@
             "$1$",
             "$\\tan(2x)$"
         ],
-        "correct_option": "$\\cos(2x)$"
+        "correct_option": "$\\cos(2x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig70",
@@ -977,7 +1184,10 @@
             "$\\dfrac{1}{2}$",
             "$-\\dfrac{1}{2}$"
         ],
-        "correct_option": "$-\\dfrac{\\sqrt{2}}{2}$"
+        "correct_option": "$-\\dfrac{\\sqrt{2}}{2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig71",
@@ -991,7 +1201,10 @@
             "$45°$",
             "$90°$"
         ],
-        "correct_option": "$78.46°$"
+        "correct_option": "$78.46°$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig72",
@@ -1005,7 +1218,10 @@
             "$\\cos(x)$",
             "$-\\cos(x)$"
         ],
-        "correct_option": "$-\\sin(x)$"
+        "correct_option": "$-\\sin(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig73",
@@ -1019,7 +1235,10 @@
             "$\\sqrt{3}$",
             "$-\\sqrt{3}$"
         ],
-        "correct_option": "$1$"
+        "correct_option": "$1$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig74",
@@ -1033,7 +1252,10 @@
             "$\\dfrac{\\sqrt{3}}{2}$",
             "$\\dfrac{2\\sqrt{3}}{3}$"
         ],
-        "correct_option": "$\\dfrac{1}{2}$"
+        "correct_option": "$\\dfrac{1}{2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig75",
@@ -1047,7 +1269,10 @@
             "$56.44°$",
             "$60°$"
         ],
-        "correct_option": "$56.44°$"
+        "correct_option": "$56.44°$",
+        "tags": [
+            "Modelación"
+        ]
     },
     {
         "id": "trig76",
@@ -1061,7 +1286,10 @@
             "$330°$",
             "$345°$"
         ],
-        "correct_option": "$315°$"
+        "correct_option": "$315°$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig77",
@@ -1075,7 +1303,10 @@
             "$\\tan(x)$",
             "$\\cot(x)$"
         ],
-        "correct_option": "$\\sec(x)$"
+        "correct_option": "$\\sec(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig78",
@@ -1089,7 +1320,10 @@
             "$-\\dfrac{\\sqrt{3}}{2}$",
             "$\\dfrac{\\sqrt{3}}{2}$"
         ],
-        "correct_option": "$-\\dfrac{1}{2}$"
+        "correct_option": "$-\\dfrac{1}{2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig79",
@@ -1103,7 +1337,10 @@
             "$\\dfrac{\\pi}{4}$ y $\\dfrac{5\\pi}{4}$",
             "$\\dfrac{2\\pi}{3}$ y $\\dfrac{5\\pi}{3}$"
         ],
-        "correct_option": "$\\dfrac{\\pi}{3}$ y $\\dfrac{4\\pi}{3}$"
+        "correct_option": "$\\dfrac{\\pi}{3}$ y $\\dfrac{4\\pi}{3}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig80",
@@ -1117,7 +1354,10 @@
             "$45°$",
             "$60°$"
         ],
-        "correct_option": "$53.13°$"
+        "correct_option": "$53.13°$",
+        "tags": [
+            "Modelación"
+        ]
     },
     {
         "id": "trig81",
@@ -1131,7 +1371,10 @@
             "$\\cos^2(x) - \\sin^2(x)$",
             "$2\\cos^2(x) - 1$"
         ],
-        "correct_option": "$2\\sin(x)\\cos(x)$"
+        "correct_option": "$2\\sin(x)\\cos(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig82",
@@ -1145,7 +1388,10 @@
             "$2$",
             "$\\dfrac{1}{2}$"
         ],
-        "correct_option": "$\\dfrac{2\\sqrt{3}}{3}$"
+        "correct_option": "$\\dfrac{2\\sqrt{3}}{3}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig83",
@@ -1159,7 +1405,10 @@
             "$-\\sqrt{3}$",
             "$\\sqrt{3}$"
         ],
-        "correct_option": "$-\\dfrac{1}{\\sqrt{3}}$"
+        "correct_option": "$-\\dfrac{1}{\\sqrt{3}}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig84",
@@ -1173,7 +1422,10 @@
             "$86.6$ m",
             "$500$ m"
         ],
-        "correct_option": "$88.16$ m"
+        "correct_option": "$88.16$ m",
+        "tags": [
+            "Modelación"
+        ]
     },
     {
         "id": "trig85",
@@ -1187,7 +1439,10 @@
             "$45°$",
             "$90°$"
         ],
-        "correct_option": "$75°$"
+        "correct_option": "$75°$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig86",
@@ -1201,7 +1456,10 @@
             "$\\tan(x)$",
             "$\\sec(x)$"
         ],
-        "correct_option": "$\\cos(x)$"
+        "correct_option": "$\\cos(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig87",
@@ -1215,7 +1473,10 @@
             "$-\\sqrt{3}$",
             "$\\sqrt{3}$"
         ],
-        "correct_option": "$-\\dfrac{1}{\\sqrt{3}}$"
+        "correct_option": "$-\\dfrac{1}{\\sqrt{3}}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig88",
@@ -1229,7 +1490,10 @@
             "$6.45$",
             "$8.34$"
         ],
-        "correct_option": "$7.82$"
+        "correct_option": "$7.82$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig89",
@@ -1243,7 +1507,10 @@
             "$-\\cos(x)$",
             "$\\cos(x)$"
         ],
-        "correct_option": "$-\\sin(x)$"
+        "correct_option": "$-\\sin(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig90",
@@ -1257,7 +1524,10 @@
             "$-\\dfrac{2\\sqrt{3}}{3}$",
             "$\\dfrac{2\\sqrt{3}}{3}$"
         ],
-        "correct_option": "$-\\sqrt{2}$"
+        "correct_option": "$-\\sqrt{2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig91",
@@ -1271,7 +1541,10 @@
             "$\\dfrac{\\pi}{4}, \\dfrac{3\\pi}{4}, \\dfrac{5\\pi}{4}, \\dfrac{7\\pi}{4}$",
             "$\\dfrac{\\pi}{2}, \\pi, \\dfrac{3\\pi}{2}, 2\\pi$"
         ],
-        "correct_option": "$\\dfrac{\\pi}{6}, \\dfrac{5\\pi}{6}, \\dfrac{7\\pi}{6}, \\dfrac{11\\pi}{6}$"
+        "correct_option": "$\\dfrac{\\pi}{6}, \\dfrac{5\\pi}{6}, \\dfrac{7\\pi}{6}, \\dfrac{11\\pi}{6}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig92",
@@ -1300,7 +1573,10 @@
             "$30°$",
             "$210°$"
         ],
-        "correct_option": "$390°$"
+        "correct_option": "$390°$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig94",
@@ -1314,7 +1590,10 @@
             "$\\sin(x)\\cos(x)$",
             "$1$"
         ],
-        "correct_option": "$\\tan(x)$"
+        "correct_option": "$\\tan(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig95",
@@ -1328,7 +1607,10 @@
             "$\\dfrac{1}{2}$",
             "$-\\dfrac{1}{2}$"
         ],
-        "correct_option": "$\\dfrac{\\sqrt{3}}{2}$"
+        "correct_option": "$\\dfrac{\\sqrt{3}}{2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig96",
@@ -1342,7 +1624,10 @@
             "$-\\sqrt{3}$",
             "$\\sqrt{3}$"
         ],
-        "correct_option": "$-\\dfrac{1}{\\sqrt{3}}$"
+        "correct_option": "$-\\dfrac{1}{\\sqrt{3}}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig97",
@@ -1356,7 +1641,10 @@
             "$\\dfrac{\\sqrt{3}}{2}$",
             "$\\dfrac{1}{\\sqrt{3}}$"
         ],
-        "correct_option": "$\\dfrac{1}{2}$"
+        "correct_option": "$\\dfrac{1}{2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig98",
@@ -1370,7 +1658,10 @@
             "$14.34$ m",
             "$12.56$ m"
         ],
-        "correct_option": "$18.67$ m"
+        "correct_option": "$18.67$ m",
+        "tags": [
+            "Modelación"
+        ]
     },
     {
         "id": "trig99",
@@ -1384,7 +1675,10 @@
             "$3\\sin(x) - \\sin^3(x)$",
             "$\\sin^3(x) - 3\\sin(x)$"
         ],
-        "correct_option": "$3\\sin(x) - 4\\sin^3(x)$"
+        "correct_option": "$3\\sin(x) - 4\\sin^3(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig100",
@@ -1398,7 +1692,10 @@
             "$73.40°$",
             "$41.12°$"
         ],
-        "correct_option": "$48.19°$"
+        "correct_option": "$48.19°$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig101",
@@ -1412,7 +1709,10 @@
             "$270°$",
             "$225°$"
         ],
-        "correct_option": "$255°$"
+        "correct_option": "$255°$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig102",
@@ -1426,7 +1726,10 @@
             "$\\sin(x)$",
             "$\\tan(x)$"
         ],
-        "correct_option": "$\\csc(x)$"
+        "correct_option": "$\\csc(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig103",
@@ -1440,7 +1743,10 @@
             "$-\\sqrt{3}$",
             "$\\sqrt{3}$"
         ],
-        "correct_option": "$-\\dfrac{1}{\\sqrt{3}}$"
+        "correct_option": "$-\\dfrac{1}{\\sqrt{3}}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "trig104",
@@ -1454,7 +1760,10 @@
             "$70.0$ m",
             "$36.4$ m"
         ],
-        "correct_option": "$75.8$ m"
+        "correct_option": "$75.8$ m",
+        "tags": [
+            "Modelación"
+        ]
     },
     {
         "id": "TG10-9b83ceeeaa",

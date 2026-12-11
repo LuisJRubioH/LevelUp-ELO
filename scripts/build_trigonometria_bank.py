@@ -4,7 +4,9 @@ FR-076 … FR-078).
 `items/bank/trigonometria.json` sale de dos fuentes, y no se edita a mano:
 
 - su base, `items/source/mapa_10_11/trigonometria_base.json`: los ítems que el curso tenía antes
-  de TG, con sus ids, tal cual. Una corrección a uno de ellos se hace ahí;
+  de TG, con sus ids, tal cual, más su demanda (encargo 07,
+  `items/source/mapa_10_11/demanda_existentes.json`) como etiqueta. Una corrección a uno de ellos
+  se hace ahí;
 - las preguntas nuevas de 10.° de `items/source/mapa_10_11/nuevos/*.json` (encargo 03), con id
   `TG10-<hash de tema, enunciado y opciones>`. Una pregunta con `duda` espera fuera del banco; las
   de 11.° son de «Precálculo y cálculo».
@@ -34,6 +36,7 @@ from src.domain.bank.trigonometria import COURSE_ID, compose  # noqa: E402
 
 NEW = ROOT / "items" / "source" / "mapa_10_11" / "nuevos"
 BASE = ROOT / "items" / "source" / "mapa_10_11" / "trigonometria_base.json"
+DEMAND = ROOT / "items" / "source" / "mapa_10_11" / "demanda_existentes.json"
 BANK = ROOT / "items" / "bank" / f"{COURSE_ID}.json"
 MANIFEST = ROOT / "items" / "id_manifest.json"
 
@@ -43,6 +46,7 @@ def build(
     base: Path | None = None,
     bank: Path | None = None,
     manifest: Path | None = None,
+    demand: Path | None = None,
 ):
     """The bank's text, its problems and the new questions waiting on a doubt."""
     new, base, bank, manifest = new or NEW, base or BASE, bank or BANK, manifest or MANIFEST
@@ -53,7 +57,9 @@ def build(
         if course == COURSE_ID
     ]
     previous = {i["id"]: i for i in _read(bank)}
-    items, problems, waiting = compose(_read(base), _batches(new), images, published, previous)
+    items, problems, waiting = compose(
+        _read(base), _batches(new), images, published, previous, _read(demand or DEMAND)
+    )
     return json.dumps(items, ensure_ascii=False, indent=4) + "\n", problems, waiting
 
 

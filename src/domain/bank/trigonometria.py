@@ -12,7 +12,13 @@ id no source yields any more stays in the bank, retired, as it was (FR-011). Pur
 from __future__ import annotations
 
 from src.domain.bank.mapa_10_11 import TRIGONOMETRIA
-from src.domain.bank.nuevos_10_11 import TRIGONOMETRIA_COURSE, add_new_questions, keep_published
+from src.domain.bank.nuevos_10_11 import (
+    TRIGONOMETRIA_COURSE,
+    add_new_questions,
+    inherited_demand,
+    keep_published,
+    tag_inherited,
+)
 
 COURSE_ID = TRIGONOMETRIA
 ID_PREFIX = TRIGONOMETRIA_COURSE.prefix
@@ -24,6 +30,7 @@ def compose(
     images: set[str],
     published: list[str],
     previous: dict[str, dict],
+    demand_rows: list | None = None,
 ) -> tuple[list[dict], list[str], list[str]]:
     """The course's bank, its problems and the new questions waiting on a doubt.
 
@@ -46,6 +53,10 @@ def compose(
             continue
         seen[ident] = "base"
         bank.append(dict(item))
+    if demand_rows is not None:
+        demand, found = inherited_demand(demand_rows, COURSE_ID)
+        bank, untagged = tag_inherited(bank, demand)
+        problems += found + untagged
     new, found, waiting = add_new_questions(TRIGONOMETRIA_COURSE, batches, images, seen)
     kept, lost = keep_published(published, seen, previous)
     return bank + new + kept, problems + found + lost, waiting

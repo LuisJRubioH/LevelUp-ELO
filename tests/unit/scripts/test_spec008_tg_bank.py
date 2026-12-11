@@ -131,9 +131,15 @@ def test_spec008_tg_the_script_writes_and_checks_the_bank(tmp_path, monkeypatch,
     manifest = tmp_path / "id_manifest.json"
     manifest.write_text("{}", encoding="utf-8")
     bank = tmp_path / f"{COURSE_ID}.json"
+    demand = tmp_path / "demanda_existentes.json"
+    demand.write_text(
+        json.dumps([{"id": "trig1", "banco": COURSE_ID, "demanda": "rutina", "duda": None}]),
+        encoding="utf-8",
+    )
     for name, value in {
         "NEW": new,
         "BASE": base,
+        "DEMAND": demand,
         "BANK": bank,
         "MANIFEST": manifest,
         "ROOT": tmp_path,
@@ -165,7 +171,7 @@ def test_spec008_tg_the_committed_bank_is_the_generators_output():
     assert script.BANK.read_text(encoding="utf-8") == text
     bank = json.loads(text)
     base = json.loads(script.BASE.read_text(encoding="utf-8"))
-    assert bank[: len(base)] == base
+    assert [{k: v for k, v in i.items() if k != "tags"} for i in bank[: len(base)]] == base
     manifest = json.loads((ROOT / "items" / "id_manifest.json").read_text(encoding="utf-8"))
     for item in bank:
         assert manifest[item["id"]][:2] == [COURSE_ID, item["topic"]], item["id"]
@@ -221,3 +227,52 @@ def test_spec008_rc_rate_of_change_reaches_the_maps_goals_in_10():
     bank = json.loads(script.BANK.read_text(encoding="utf-8"))
     goals = {"modelación de fenómenos periódicos": 8, "razón de cambio": 7}
     _rate_of_change_goals(bank, goals, "TG10-")
+
+
+def test_spec008_tg_the_base_carries_its_demand_as_a_tag():
+    """Encargo 07: each base item carries the demand the planner decided as its one tag, written
+    as a new question's (before the image); a live base item with no demand, a demand still
+    carrying a doubt, or one for an id the base does not hold stops the build; a retired item may
+    lack it."""
+    rows = [
+        {"id": "trig1", "banco": COURSE_ID, "demanda": "modelacion", "duda": None},
+        {"id": "trig2", "banco": COURSE_ID, "demanda": "rutina", "duda": None},
+        {"id": "PC11-q1", "banco": "precalculo_calculo", "demanda": "rutina", "duda": None},
+    ]
+    base = [_base("trig1", image_url="a.webp"), _base("trig2"), _base("trig3", retired=True)]
+    bank, problems, _ = compose(base, [], set(), [], {}, rows)
+    assert problems == []
+    assert bank[0]["tags"] == ["Modelación"] and list(bank[0])[-2:] == ["tags", "image_url"]
+    assert bank[1]["tags"] == ["Rutina"] and "tags" not in bank[2]
+    _, problems, _ = compose([_base("trig1"), _base("trig4")], [], set(), [], {}, rows)
+    assert problems == [
+        "trig4: le falta la demanda en demanda_existentes.json",
+        "demanda trig2: no está en el banco",
+    ]
+    doubt = [{"id": "trig1", "banco": COURSE_ID, "demanda": "rutina", "duda": "¿mod?"}]
+    _, problems, _ = compose([_base("trig1")], [], set(), [], {}, doubt)
+    assert problems[0] == "demanda trig1: tiene duda; la decide el planeador"
+    wrong = [{"id": "trig1", "banco": COURSE_ID, "demanda": "calculo", "duda": None}]
+    _, problems, _ = compose([_base("trig1")], [], set(), [], {}, wrong)
+    assert problems[0].startswith("demanda trig1: debe ser una de")
+
+
+def test_spec008_tg_and_pc_every_live_item_carries_one_demand():
+    """Encargo 07 (REVISION_ENTREGA_5): in both 10.°–11.° banks every live item carries exactly
+    one demand tag, so a report can count them; the 204 inherited items carry the planner's
+    decisions — 183 routine, 20 modelling, 1 argumentation."""
+    from src.domain.bank.nuevos_10_11 import DEMAND_TAGS
+
+    rows = json.loads(script.DEMAND.read_text(encoding="utf-8"))
+    decided = {r["id"]: DEMAND_TAGS[r["demanda"]] for r in rows}
+    inherited: dict[str, int] = {}
+    for course in (COURSE_ID, "precalculo_calculo"):
+        items = json.loads((ROOT / "items" / "bank" / f"{course}.json").read_text("utf-8"))
+        for item in items:
+            if item["id"] in decided:
+                assert item["tags"] == [decided[item["id"]]], item["id"]
+                inherited[item["tags"][0]] = inherited.get(item["tags"][0], 0) + 1
+            elif not item.get("retired"):
+                assert len(item.get("tags", [])) == 1, item["id"]
+                assert item["tags"][0] in DEMAND_TAGS.values(), item["id"]
+    assert inherited == {"Rutina": 183, "Modelación": 20, "Argumentación": 1}

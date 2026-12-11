@@ -169,6 +169,56 @@ def add_new_questions(
     return items, problems, waiting
 
 
+def inherited_demand(rows: list, bank: str) -> tuple[dict[str, str], list[str]]:
+    """`{id: demand}` of the inherited items of `bank` (encargo 07,
+    `items/source/mapa_10_11/demanda_existentes.json`, with the planner's decisions of
+    REVISION_ENTREGA_5) and the problems found. A row still carrying a doubt is a problem: only
+    the planner decides it."""
+    demand: dict[str, str] = {}
+    problems: list[str] = []
+    for row in rows:
+        if not isinstance(row, dict) or row.get("banco") != bank:
+            continue
+        ident = str(row.get("id", ""))
+        if row.get("duda"):
+            problems.append(f"demanda {ident}: tiene duda; la decide el planeador")
+        elif row.get("demanda") not in DEMAND_TAGS:
+            problems.append(f"demanda {ident}: debe ser una de {', '.join(DEMAND_TAGS)}")
+        elif ident in demand:
+            problems.append(f"demanda {ident}: id duplicado")
+        else:
+            demand[ident] = row["demanda"]
+    return demand, problems
+
+
+def tag_inherited(items: list[dict], demand: dict[str, str]) -> tuple[list[dict], list[str]]:
+    """The inherited items with their demand as their tag, as a new question carries it (before
+    the image), and the problems found: an item in the bank with no demand — a retired one may
+    lack it — or a demand for an id the bank does not hold."""
+    tagged: list[dict] = []
+    problems: list[str] = []
+    for item in items:
+        level = demand.get(item["id"])
+        if level is None:
+            if not item.get("retired"):
+                problems.append(f"{item['id']}: le falta la demanda en demanda_existentes.json")
+            tagged.append(item)
+            continue
+        out: dict = {}
+        for key, value in item.items():
+            if key == "tags":
+                continue
+            if key in ("image_url", "retired") and "tags" not in out:
+                out["tags"] = [DEMAND_TAGS[level]]
+            out[key] = value
+        out.setdefault("tags", [DEMAND_TAGS[level]])
+        tagged.append(out)
+    held = {item["id"] for item in items}
+    for ident in sorted(set(demand) - held):
+        problems.append(f"demanda {ident}: no está en el banco")
+    return tagged, problems
+
+
 def keep_published(
     published: list[str], seen: dict[str, str], previous: dict[str, dict]
 ) -> tuple[list[dict], list[str]]:

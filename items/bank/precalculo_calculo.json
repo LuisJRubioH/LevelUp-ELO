@@ -11,7 +11,10 @@
             "$3x$",
             "$0$"
         ],
-        "correct_option": "$3x^2$"
+        "correct_option": "$3x^2$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q22",
@@ -25,7 +28,10 @@
             "$\\sin(x)$",
             "-$\\sin(x)$"
         ],
-        "correct_option": "$\\cos(x)$"
+        "correct_option": "$\\cos(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q23",
@@ -39,7 +45,10 @@
             "$x e^{x-1}$",
             "$\\ln(x)$"
         ],
-        "correct_option": "$e^x$"
+        "correct_option": "$e^x$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q24",
@@ -53,7 +62,10 @@
             "$\\frac{1}{x^2}$",
             "$x$"
         ],
-        "correct_option": "$\\frac{1}{x}$"
+        "correct_option": "$\\frac{1}{x}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q25",
@@ -67,7 +79,10 @@
             "$f g' + f' g$",
             "$f''(x) g(x) + f(x) g''(x)$"
         ],
-        "correct_option": "$f' g + f g'$"
+        "correct_option": "$f' g + f g'$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q26",
@@ -81,7 +96,10 @@
             "$\\sec(x)\\tan(x)$",
             "$1+\\tan^2(x)$"
         ],
-        "correct_option": "$\\sec^2(x)$"
+        "correct_option": "$\\sec^2(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q29",
@@ -95,7 +113,10 @@
             "$2a+h$",
             "$a$"
         ],
-        "correct_option": "$2a$"
+        "correct_option": "$2a$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q30",
@@ -109,7 +130,10 @@
             "$y=x-1$",
             "$y=2x$"
         ],
-        "correct_option": "$y=2x-1$"
+        "correct_option": "$y=2x-1$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q32",
@@ -123,7 +147,10 @@
             "x=0 y x=-1",
             "x=1 y x=0"
         ],
-        "correct_option": "x=1 y x=-1"
+        "correct_option": "x=1 y x=-1",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q35",
@@ -137,7 +164,10 @@
             "0",
             "1"
         ],
-        "correct_option": "2"
+        "correct_option": "2",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q37",
@@ -151,7 +181,10 @@
             "0",
             "5"
         ],
-        "correct_option": "4"
+        "correct_option": "4",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q39",
@@ -165,7 +198,10 @@
             "Solo la derivada por la izquierda existe",
             "Solo la derivada por la derecha existe"
         ],
-        "correct_option": "No"
+        "correct_option": "No",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q41",
@@ -179,7 +215,10 @@
             "$f(x) = x$",
             "$f(x) = \\sin(x)$"
         ],
-        "correct_option": "$f(x) = x^2$"
+        "correct_option": "$f(x) = x^2$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q42",
@@ -193,7 +232,10 @@
             "$f(x) = |x|$",
             "$f(x) = \\cos(x)$"
         ],
-        "correct_option": "$f(x) = x^3$"
+        "correct_option": "$f(x) = x^3$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q43",
@@ -207,7 +249,10 @@
             "$2x^2$",
             "$4x^2 + 1$"
         ],
-        "correct_option": "$2x^2 + 1$"
+        "correct_option": "$2x^2 + 1$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q44",
@@ -221,7 +266,10 @@
             "$4x^2 + 4x + 1$",
             "$2x^2$"
         ],
-        "correct_option": "$(2x+1)^2$"
+        "correct_option": "$(2x+1)^2$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q45",
@@ -235,7 +283,10 @@
             "Polinómica",
             "Racional"
         ],
-        "correct_option": "Algebraica irracional"
+        "correct_option": "Algebraica irracional",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q46",
@@ -249,7 +300,10 @@
             "$f^{-1}(x) = 3x + 2$",
             "$f^{-1}(x) = \\frac{x}{3} + 2$"
         ],
-        "correct_option": "$f^{-1}(x) = \\frac{x+2}{3}$"
+        "correct_option": "$f^{-1}(x) = \\frac{x+2}{3}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q47",
@@ -263,7 +317,10 @@
             "$x = -2$",
             "No tiene"
         ],
-        "correct_option": "$x = 2$"
+        "correct_option": "$x = 2$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q48",
@@ -277,7 +334,10 @@
             "Potencia",
             "Polinómica"
         ],
-        "correct_option": "Exponencial"
+        "correct_option": "Exponencial",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q49",
@@ -291,7 +351,10 @@
             "$5$",
             "$8$"
         ],
-        "correct_option": "$4$"
+        "correct_option": "$4$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q50",
@@ -305,7 +368,10 @@
             "Diferenciable en todo punto",
             "Biyectiva"
         ],
-        "correct_option": "Escalonada"
+        "correct_option": "Escalonada",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q51",
@@ -319,7 +385,10 @@
             "$\\ln(x) \\cdot e^x$",
             "$e^x + \\ln(x)$"
         ],
-        "correct_option": "$x$"
+        "correct_option": "$x$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q52",
@@ -333,7 +402,10 @@
             "Toda recta horizontal corta la gráfica al menos una vez",
             "$f$ es continua"
         ],
-        "correct_option": "$f(a) = f(b) \\Rightarrow a = b$"
+        "correct_option": "$f(a) = f(b) \\Rightarrow a = b$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q53",
@@ -347,7 +419,10 @@
             "$(-3, 1)$",
             "$(3, -1)$"
         ],
-        "correct_option": "$(3, 1)$"
+        "correct_option": "$(3, 1)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q54",
@@ -361,7 +436,10 @@
             "$y = 0$",
             "No tiene"
         ],
-        "correct_option": "$y = 2$"
+        "correct_option": "$y = 2$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q55",
@@ -375,7 +453,10 @@
             "$x^2$",
             "$1$"
         ],
-        "correct_option": "$x + 1$"
+        "correct_option": "$x + 1$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q56",
@@ -389,7 +470,10 @@
             "$(-\\infty, 3]$",
             "$\\mathbb{R}$"
         ],
-        "correct_option": "$[3, \\infty)$"
+        "correct_option": "$[3, \\infty)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q57",
@@ -403,7 +487,10 @@
             "$(0, \\infty)$",
             "$\\mathbb{R}$"
         ],
-        "correct_option": "$(1, \\infty)$"
+        "correct_option": "$(1, \\infty)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q58",
@@ -417,7 +504,10 @@
             "$(0, \\infty)$",
             "$(-\\infty, 0]$"
         ],
-        "correct_option": "$[0, \\infty)$"
+        "correct_option": "$[0, \\infty)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q59",
@@ -431,7 +521,10 @@
             "$\\mathbb{R}$",
             "$(-2, 2)$"
         ],
-        "correct_option": "$\\mathbb{R} \\setminus \\{-2, 2\\}$"
+        "correct_option": "$\\mathbb{R} \\setminus \\{-2, 2\\}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q60",
@@ -445,7 +538,10 @@
             "$[0, \\infty)$",
             "$[1, \\infty)$"
         ],
-        "correct_option": "$(0, \\infty)$"
+        "correct_option": "$(0, \\infty)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q61",
@@ -459,7 +555,10 @@
             "$[0, 2]$",
             "$\\mathbb{R}$"
         ],
-        "correct_option": "$[-2, 2]$"
+        "correct_option": "$[-2, 2]$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q62",
@@ -473,7 +572,10 @@
             "$\\mathbb{R}$",
             "$(-1, 1)$"
         ],
-        "correct_option": "$[-1, 1]$"
+        "correct_option": "$[-1, 1]$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q63",
@@ -487,7 +589,10 @@
             "$[0, \\pi]$",
             "$(-\\infty, 1]$"
         ],
-        "correct_option": "$[-1, 1]$"
+        "correct_option": "$[-1, 1]$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q64",
@@ -501,7 +606,10 @@
             "$\\mathbb{R}$",
             "$[0, \\pi]$"
         ],
-        "correct_option": "$\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$"
+        "correct_option": "$\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q65",
@@ -515,7 +623,10 @@
             "$[0, \\infty)$",
             "$\\mathbb{R} \\setminus \\{1\\}$"
         ],
-        "correct_option": "$[0, 1) \\cup (1, \\infty)$"
+        "correct_option": "$[0, 1) \\cup (1, \\infty)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q66",
@@ -529,7 +640,10 @@
             "$\\mathbb{R}$",
             "$(3, \\infty)$"
         ],
-        "correct_option": "$[3, \\infty)$"
+        "correct_option": "$[3, \\infty)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q67",
@@ -543,7 +657,10 @@
             "$(3, \\infty)$",
             "$\\mathbb{R} \\setminus \\{-3, 3\\}$"
         ],
-        "correct_option": "$(-\\infty, -3) \\cup (3, \\infty)$"
+        "correct_option": "$(-\\infty, -3) \\cup (3, \\infty)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q68",
@@ -557,7 +674,10 @@
             "$5$",
             "$8$"
         ],
-        "correct_option": "$7$"
+        "correct_option": "$7$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q69",
@@ -571,7 +691,10 @@
             "$\\infty$",
             "No existe"
         ],
-        "correct_option": "$1$"
+        "correct_option": "$1$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q70",
@@ -585,7 +708,10 @@
             "$\\infty$",
             "$0$"
         ],
-        "correct_option": "$3$"
+        "correct_option": "$3$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q71",
@@ -599,7 +725,10 @@
             "$\\infty$",
             "No existe"
         ],
-        "correct_option": "$1$"
+        "correct_option": "$1$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q72",
@@ -613,7 +742,10 @@
             "$\\infty$",
             "$0$"
         ],
-        "correct_option": "$e$"
+        "correct_option": "$e$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q73",
@@ -627,7 +759,10 @@
             "$1$",
             "$\\infty$"
         ],
-        "correct_option": "$-\\infty$"
+        "correct_option": "$-\\infty$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q74",
@@ -641,7 +776,10 @@
             "$0$",
             "$\\infty$"
         ],
-        "correct_option": "$1$"
+        "correct_option": "$1$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q75",
@@ -655,7 +793,10 @@
             "$0$",
             "$\\infty$"
         ],
-        "correct_option": "$\\frac{1}{2}$"
+        "correct_option": "$\\frac{1}{2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q76",
@@ -669,7 +810,10 @@
             "$0$",
             "$9$"
         ],
-        "correct_option": "$6$"
+        "correct_option": "$6$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q77",
@@ -683,7 +827,10 @@
             "$\\infty$",
             "$0$"
         ],
-        "correct_option": "$\\frac{5}{2}$"
+        "correct_option": "$\\frac{5}{2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-cd_q78",
@@ -697,7 +844,10 @@
             "$0$",
             "$\\frac{1}{3}$"
         ],
-        "correct_option": "$3$"
+        "correct_option": "$3$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q81",
@@ -711,7 +861,10 @@
             "$L - M$",
             "$\\frac{M}{L}$"
         ],
-        "correct_option": "$\\frac{L}{M}$"
+        "correct_option": "$\\frac{L}{M}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q83",
@@ -725,7 +878,10 @@
             "$-1$",
             "$0$"
         ],
-        "correct_option": "No existe"
+        "correct_option": "No existe",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q84",
@@ -739,7 +895,10 @@
             "$\\infty$",
             "$1$"
         ],
-        "correct_option": "$0$"
+        "correct_option": "$0$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q86",
@@ -753,7 +912,10 @@
             "$f$ es diferenciable en $a$",
             "$f(a) > 0$"
         ],
-        "correct_option": "$\\lim_{x \\to a} f(x) = f(a)$"
+        "correct_option": "$\\lim_{x \\to a} f(x) = f(a)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q87",
@@ -767,7 +929,10 @@
             "Esencial",
             "No tiene discontinuidad"
         ],
-        "correct_option": "Removible"
+        "correct_option": "Removible",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q88",
@@ -781,7 +946,10 @@
             "$f$ tiene un máximo en $(a,b)$",
             "$f$ es diferenciable en $(a,b)$"
         ],
-        "correct_option": "Existe $c \\in (a,b)$ tal que $f(c) = N$"
+        "correct_option": "Existe $c \\in (a,b)$ tal que $f(c) = N$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q89",
@@ -795,7 +963,10 @@
             "Solo por la izquierda",
             "Solo por la derecha"
         ],
-        "correct_option": "Sí"
+        "correct_option": "Sí",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q90",
@@ -809,7 +980,10 @@
             "Acotada globalmente",
             "Derivable de todo orden"
         ],
-        "correct_option": "Continua en ese punto"
+        "correct_option": "Continua en ese punto",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q91",
@@ -823,7 +997,10 @@
             "Solo para polinomios",
             "Solo en intervalos abiertos"
         ],
-        "correct_option": "No"
+        "correct_option": "No",
+        "tags": [
+            "Argumentación"
+        ]
     },
     {
         "id": "PC11-q92",
@@ -837,7 +1014,10 @@
             "$(0, \\infty)$",
             "Ningún punto"
         ],
-        "correct_option": "$\\mathbb{R} \\setminus \\{0\\}$"
+        "correct_option": "$\\mathbb{R} \\setminus \\{0\\}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q93",
@@ -851,7 +1031,10 @@
             "Discontinua en $x = a$",
             "No se puede determinar"
         ],
-        "correct_option": "Continua en $x = a$"
+        "correct_option": "Continua en $x = a$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q94",
@@ -865,7 +1048,10 @@
             "$-\\cos(x)$",
             "$\\sec^2(x)$"
         ],
-        "correct_option": "$-\\sin(x)$"
+        "correct_option": "$-\\sin(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q95",
@@ -879,7 +1065,10 @@
             "$-\\sec^2(x)$",
             "$\\tan^2(x)$"
         ],
-        "correct_option": "$-\\csc^2(x)$"
+        "correct_option": "$-\\csc^2(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q96",
@@ -893,7 +1082,10 @@
             "$-\\csc(x)\\cot(x)$",
             "$\\tan(x)$"
         ],
-        "correct_option": "$\\sec(x)\\tan(x)$"
+        "correct_option": "$\\sec(x)\\tan(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q97",
@@ -907,7 +1099,10 @@
             "$-\\sec(x)\\tan(x)$",
             "$\\csc^2(x)$"
         ],
-        "correct_option": "$-\\csc(x)\\cot(x)$"
+        "correct_option": "$-\\csc(x)\\cot(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q98",
@@ -921,7 +1116,10 @@
             "$\\frac{f'}{g'}$",
             "$\\frac{fg' - f'g}{g^2}$"
         ],
-        "correct_option": "$\\frac{f'g - fg'}{g^2}$"
+        "correct_option": "$\\frac{f'g - fg'}{g^2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q99",
@@ -935,7 +1133,10 @@
             "$3x^2\\cos(3x^2)$",
             "$6x\\sin(3x^2)$"
         ],
-        "correct_option": "$6x\\cos(3x^2)$"
+        "correct_option": "$6x\\cos(3x^2)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q100",
@@ -949,7 +1150,10 @@
             "$5xe^{5x}$",
             "$e^{5x+1}$"
         ],
-        "correct_option": "$5e^{5x}$"
+        "correct_option": "$5e^{5x}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q101",
@@ -963,7 +1167,10 @@
             "$\\frac{2x}{x^2}$",
             "$\\ln(2x)$"
         ],
-        "correct_option": "$\\frac{2x}{x^2+1}$"
+        "correct_option": "$\\frac{2x}{x^2+1}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q102",
@@ -977,7 +1184,10 @@
             "$10x(2x+1)^4$",
             "$(2x+1)^4$"
         ],
-        "correct_option": "$10(2x+1)^4$"
+        "correct_option": "$10(2x+1)^4$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q104",
@@ -991,7 +1201,10 @@
             "$\\frac{2x}{\\sqrt{x^2+4}}$",
             "$\\sqrt{2x}$"
         ],
-        "correct_option": "$\\frac{x}{\\sqrt{x^2+4}}$"
+        "correct_option": "$\\frac{x}{\\sqrt{x^2+4}}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q105",
@@ -1005,7 +1218,10 @@
             "$e^x$",
             "$(x-1)e^x$"
         ],
-        "correct_option": "$(1+x)e^x$"
+        "correct_option": "$(1+x)e^x$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q107",
@@ -1019,7 +1235,10 @@
             "$\\frac{\\ln(10)}{x}$",
             "$\\frac{10}{x}$"
         ],
-        "correct_option": "$\\frac{1}{x \\ln(10)}$"
+        "correct_option": "$\\frac{1}{x \\ln(10)}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q110",
@@ -1033,7 +1252,10 @@
             "$4x^3$",
             "$24$"
         ],
-        "correct_option": "$24x$"
+        "correct_option": "$24x$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q111",
@@ -1047,7 +1269,10 @@
             "$\\frac{\\cos(x) - \\sin(x)}{x}$",
             "$\\cos(x) \\cdot \\ln(x)$"
         ],
-        "correct_option": "$\\frac{x\\cos(x) - \\sin(x)}{x^2}$"
+        "correct_option": "$\\frac{x\\cos(x) - \\sin(x)}{x^2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q112",
@@ -1061,7 +1286,10 @@
             "$x^2 e^{x^2}$",
             "$2e^{x^2}$"
         ],
-        "correct_option": "$2xe^{x^2}$"
+        "correct_option": "$2xe^{x^2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q114",
@@ -1075,7 +1303,10 @@
             "$\\frac{2}{5\\pi}$ cm/s",
             "$\\frac{1}{5\\pi}$ cm/s"
         ],
-        "correct_option": "$\\frac{1}{10\\pi}$ cm/s"
+        "correct_option": "$\\frac{1}{10\\pi}$ cm/s",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q115",
@@ -1089,7 +1320,10 @@
             "$8$",
             "$9$"
         ],
-        "correct_option": "$10$"
+        "correct_option": "$10$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q116",
@@ -1103,7 +1337,10 @@
             "$6t$",
             "$3t - 6$"
         ],
-        "correct_option": "$6t - 12$"
+        "correct_option": "$6t - 12$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q117",
@@ -1117,7 +1354,10 @@
             "$-1$ m/s",
             "$-\\frac{3}{5}$ m/s"
         ],
-        "correct_option": "$-\\frac{3}{4}$ m/s"
+        "correct_option": "$-\\frac{3}{4}$ m/s",
+        "tags": [
+            "Modelación"
+        ]
     },
     {
         "id": "PC11-q118",
@@ -1131,7 +1371,10 @@
             "$\\frac{6}{\\pi}$ cm/s",
             "$\\pi$ cm/s"
         ],
-        "correct_option": "$\\frac{1}{\\pi}$ cm/s"
+        "correct_option": "$\\frac{1}{\\pi}$ cm/s",
+        "tags": [
+            "Modelación"
+        ]
     },
     {
         "id": "PC11-q119",
@@ -1145,7 +1388,10 @@
             "$26$",
             "$27$"
         ],
-        "correct_option": "$13$"
+        "correct_option": "$13$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q120",
@@ -1159,7 +1405,10 @@
             "$\\frac{5}{\\pi}$ cm/s",
             "$\\frac{1}{4\\pi}$ cm/s"
         ],
-        "correct_option": "$\\frac{5}{4\\pi}$ cm/s"
+        "correct_option": "$\\frac{5}{4\\pi}$ cm/s",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q121",
@@ -1173,7 +1422,10 @@
             "$500$",
             "$20$"
         ],
-        "correct_option": "$12$"
+        "correct_option": "$12$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q122",
@@ -1187,7 +1439,10 @@
             "La longitud de arco",
             "La concavidad"
         ],
-        "correct_option": "La pendiente de la recta tangente a la curva"
+        "correct_option": "La pendiente de la recta tangente a la curva",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q123",
@@ -1201,7 +1456,10 @@
             "$200$ km/h",
             "$70$ km/h"
         ],
-        "correct_option": "$100$ km/h"
+        "correct_option": "$100$ km/h",
+        "tags": [
+            "Modelación"
+        ]
     },
     {
         "id": "PC11-q125",
@@ -1215,7 +1473,10 @@
             "$1$",
             "$-\\pi$"
         ],
-        "correct_option": "$0$"
+        "correct_option": "$0$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q126",
@@ -1229,7 +1490,10 @@
             "$1$ y $19$",
             "$8$ y $12$"
         ],
-        "correct_option": "$10$ y $10$"
+        "correct_option": "$10$ y $10$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q127",
@@ -1243,7 +1507,10 @@
             "$8 \\times 12$",
             "$20 \\times 0$"
         ],
-        "correct_option": "$10 \\times 10$"
+        "correct_option": "$10 \\times 10$",
+        "tags": [
+            "Modelación"
+        ]
     },
     {
         "id": "PC11-q128",
@@ -1257,7 +1524,10 @@
             "$(4, 2)$",
             "$(3, \\sqrt{3})$"
         ],
-        "correct_option": "$\\left(\\frac{5}{2}, \\sqrt{\\frac{5}{2}}\\right)$"
+        "correct_option": "$\\left(\\frac{5}{2}, \\sqrt{\\frac{5}{2}}\\right)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q129",
@@ -1271,7 +1541,10 @@
             "Un punto de inflexión",
             "No se puede determinar"
         ],
-        "correct_option": "Un mínimo local"
+        "correct_option": "Un mínimo local",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q130",
@@ -1285,7 +1558,10 @@
             "$0$",
             "$6$"
         ],
-        "correct_option": "$4$"
+        "correct_option": "$4$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q131",
@@ -1299,7 +1575,10 @@
             "$25 \\times 150$",
             "$40 \\times 120$"
         ],
-        "correct_option": "$50 \\times 100$"
+        "correct_option": "$50 \\times 100$",
+        "tags": [
+            "Modelación"
+        ]
     },
     {
         "id": "PC11-q132",
@@ -1313,7 +1592,10 @@
             "$f$ alcanza un extremo",
             "$f$ es discontinua"
         ],
-        "correct_option": "$f$ cambia de concavidad"
+        "correct_option": "$f$ cambia de concavidad",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q133",
@@ -1327,7 +1609,10 @@
             "$x = 0$",
             "$x = 2$"
         ],
-        "correct_option": "$f''(x) = 0$, es decir $x = 1$"
+        "correct_option": "$f''(x) = 0$, es decir $x = 1$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q134",
@@ -1341,7 +1626,10 @@
             "$4$",
             "$1$"
         ],
-        "correct_option": "$2$"
+        "correct_option": "$2$",
+        "tags": [
+            "Modelación"
+        ]
     },
     {
         "id": "PC11-q135",
@@ -1355,7 +1643,10 @@
             "Constante",
             "Cóncava hacia arriba"
         ],
-        "correct_option": "Creciente en ese intervalo"
+        "correct_option": "Creciente en ese intervalo",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q136",
@@ -1369,7 +1660,10 @@
             "Creciente",
             "Decreciente"
         ],
-        "correct_option": "Cóncava hacia abajo"
+        "correct_option": "Cóncava hacia abajo",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q137",
@@ -1383,7 +1677,10 @@
             "$10$ cm",
             "$\\frac{10}{\\pi}$ cm"
         ],
-        "correct_option": "$\\left(\\frac{500}{\\pi}\\right)^{1/3}$ cm"
+        "correct_option": "$\\left(\\frac{500}{\\pi}\\right)^{1/3}$ cm",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q138",
@@ -1397,7 +1694,10 @@
             "$(0, \\infty)$",
             "$(-\\infty, 0)$"
         ],
-        "correct_option": "$(-\\infty, -2) \\cup (2, \\infty)$"
+        "correct_option": "$(-\\infty, -2) \\cup (2, \\infty)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-q140",
@@ -1411,7 +1711,10 @@
             "$5$",
             "$8$"
         ],
-        "correct_option": "$4$"
+        "correct_option": "$4$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "PC11-fb6e214868",

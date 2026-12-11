@@ -1523,7 +1523,10 @@
             "$7$",
             "$\\sqrt{7}$"
         ],
-        "correct_option": "$5$"
+        "correct_option": "$5$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig2",
@@ -1537,7 +1540,10 @@
             "$1$",
             "$\\dfrac{\\sqrt{2}}{2}$"
         ],
-        "correct_option": "$\\dfrac{1}{2}$"
+        "correct_option": "$\\dfrac{1}{2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig3",
@@ -1551,7 +1557,10 @@
             "$8$",
             "$\\sqrt{136}$"
         ],
-        "correct_option": "$8$"
+        "correct_option": "$8$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig4",
@@ -1565,7 +1574,10 @@
             "$15$",
             "$17$"
         ],
-        "correct_option": "$13$"
+        "correct_option": "$13$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig5",
@@ -1579,7 +1591,10 @@
             "$\\dfrac{\\sqrt{2}}{2}$",
             "$1$"
         ],
-        "correct_option": "$\\dfrac{1}{2}$"
+        "correct_option": "$\\dfrac{1}{2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig6",
@@ -1593,7 +1608,10 @@
             "$1$",
             "$\\sqrt{3}$"
         ],
-        "correct_option": "$1$"
+        "correct_option": "$1$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig7",
@@ -1607,7 +1625,10 @@
             "$\\dfrac{1}{5}$",
             "$\\dfrac{3}{4}$"
         ],
-        "correct_option": "$\\dfrac{4}{5}$"
+        "correct_option": "$\\dfrac{4}{5}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig8",
@@ -1621,7 +1642,10 @@
             "$10$ m",
             "$17.32$ m"
         ],
-        "correct_option": "$5.77$ m"
+        "correct_option": "$5.77$ m",
+        "tags": [
+            "Modelación"
+        ]
     },
     {
         "id": "OLI11-trig9",
@@ -1635,7 +1659,10 @@
             "$\\dfrac{4\\pi}{3}$",
             "$\\dfrac{5\\pi}{3}$"
         ],
-        "correct_option": "$\\dfrac{2\\pi}{3}$"
+        "correct_option": "$\\dfrac{2\\pi}{3}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig10",
@@ -1649,7 +1676,10 @@
             "$1$",
             "$\\sqrt{2}$"
         ],
-        "correct_option": "$1$"
+        "correct_option": "$1$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig11",
@@ -1663,7 +1693,10 @@
             "$\\sin(x)\\cos(x)$",
             "$\\tan(x)$"
         ],
-        "correct_option": "$1$"
+        "correct_option": "$1$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig12",
@@ -1677,7 +1710,10 @@
             "$60°$",
             "$90°$"
         ],
-        "correct_option": "$60°$"
+        "correct_option": "$60°$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig13",
@@ -1691,7 +1727,10 @@
             "$\\sqrt{3}$",
             "$2$"
         ],
-        "correct_option": "$1$"
+        "correct_option": "$1$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig14",
@@ -1705,7 +1744,10 @@
             "$\\dfrac{\\sqrt{3}}{2}$",
             "$\\dfrac{2\\sqrt{3}}{3}$"
         ],
-        "correct_option": "$2$"
+        "correct_option": "$2$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig15",
@@ -1719,7 +1761,10 @@
             "$\\dfrac{\\sqrt{3}}{2}$",
             "$-\\dfrac{\\sqrt{3}}{2}$"
         ],
-        "correct_option": "$\\dfrac{1}{2}$"
+        "correct_option": "$\\dfrac{1}{2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig16",
@@ -1733,7 +1778,10 @@
             "$60°$",
             "$90°$"
         ],
-        "correct_option": "$45°$"
+        "correct_option": "$45°$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig17",
@@ -1747,7 +1795,10 @@
             "$60°$",
             "$90°$"
         ],
-        "correct_option": "$45°$"
+        "correct_option": "$45°$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig18",
@@ -1761,7 +1812,10 @@
             "$60°$",
             "$75°$"
         ],
-        "correct_option": "$45°$"
+        "correct_option": "$45°$",
+        "tags": [
+            "Modelación"
+        ]
     },
     {
         "id": "OLI11-trig19",
@@ -1775,7 +1829,10 @@
             "$\\sqrt{2}$",
             "$\\dfrac{1}{2}$"
         ],
-        "correct_option": "$2$"
+        "correct_option": "$2$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig20",
@@ -1789,7 +1846,10 @@
             "Cero",
             "No está definido"
         ],
-        "correct_option": "Negativo"
+        "correct_option": "Negativo",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig21",
@@ -1803,7 +1863,10 @@
             "$60°$",
             "$90°$"
         ],
-        "correct_option": "$60°$"
+        "correct_option": "$60°$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig22",
@@ -1817,7 +1880,10 @@
             "$5$ m",
             "$10$ m"
         ],
-        "correct_option": "$4.33$ m"
+        "correct_option": "$4.33$ m",
+        "tags": [
+            "Modelación"
+        ]
     },
     {
         "id": "OLI11-trig23",
@@ -1831,7 +1897,10 @@
             "$270°$",
             "$360°$"
         ],
-        "correct_option": "$270°$"
+        "correct_option": "$270°$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig24",
@@ -1845,7 +1914,10 @@
             "$-1$",
             "$\\dfrac{1}{2}$"
         ],
-        "correct_option": "$-1$"
+        "correct_option": "$-1$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig25",
@@ -1859,7 +1931,10 @@
             "$\\sec(x)$",
             "$\\csc(x)$"
         ],
-        "correct_option": "$\\sin(x)$"
+        "correct_option": "$\\sin(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig26",
@@ -1873,7 +1948,10 @@
             "$\\dfrac{13}{12}$",
             "$\\dfrac{5}{13}$"
         ],
-        "correct_option": "$\\dfrac{12}{5}$"
+        "correct_option": "$\\dfrac{12}{5}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig27",
@@ -1887,7 +1965,10 @@
             "$\\dfrac{\\pi}{3}$ cm",
             "$\\dfrac{8\\pi}{3}$ cm"
         ],
-        "correct_option": "$\\dfrac{4\\pi}{3}$ cm"
+        "correct_option": "$\\dfrac{4\\pi}{3}$ cm",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig28",
@@ -1901,7 +1982,10 @@
             "$-1$",
             "$\\dfrac{1}{2}$"
         ],
-        "correct_option": "$-1$"
+        "correct_option": "$-1$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig29",
@@ -1915,7 +1999,10 @@
             "$10$",
             "$\\dfrac{10}{\\sqrt{3}}$"
         ],
-        "correct_option": "$5$"
+        "correct_option": "$5$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig30",
@@ -1929,7 +2016,10 @@
             "$\\cos(x)$",
             "$-\\cos(x)$"
         ],
-        "correct_option": "$\\sin(x)$"
+        "correct_option": "$\\sin(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig31",
@@ -1943,7 +2033,10 @@
             "$\\sqrt{3}$",
             "$\\dfrac{\\sqrt{3}}{3}$"
         ],
-        "correct_option": "$1$"
+        "correct_option": "$1$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig32",
@@ -1957,7 +2050,10 @@
             "$\\dfrac{1}{2}$",
             "$-\\dfrac{1}{2}$"
         ],
-        "correct_option": "$\\dfrac{\\sqrt{3}}{2}$"
+        "correct_option": "$\\dfrac{\\sqrt{3}}{2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig33",
@@ -1971,7 +2067,10 @@
             "$707$ m",
             "$1000$ m"
         ],
-        "correct_option": "$500$ m"
+        "correct_option": "$500$ m",
+        "tags": [
+            "Modelación"
+        ]
     },
     {
         "id": "OLI11-trig34",
@@ -1985,7 +2084,10 @@
             "$150°$",
             "$165°$"
         ],
-        "correct_option": "$150°$"
+        "correct_option": "$150°$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig35",
@@ -1999,7 +2101,10 @@
             "$\\dfrac{\\pi}{2}$",
             "$4\\pi$"
         ],
-        "correct_option": "$\\pi$"
+        "correct_option": "$\\pi$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig36",
@@ -2013,7 +2118,10 @@
             "$\\sec(x)$",
             "$\\csc(x)$"
         ],
-        "correct_option": "$\\tan(x)$"
+        "correct_option": "$\\tan(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig37",
@@ -2027,7 +2135,10 @@
             "$\\dfrac{\\sqrt{3}}{2}$",
             "$-\\dfrac{\\sqrt{3}}{2}$"
         ],
-        "correct_option": "$-\\dfrac{1}{2}$"
+        "correct_option": "$-\\dfrac{1}{2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig38",
@@ -2041,7 +2152,10 @@
             "$\\dfrac{3}{4}$",
             "$\\dfrac{5}{3}$"
         ],
-        "correct_option": "$\\dfrac{3}{5}$"
+        "correct_option": "$\\dfrac{3}{5}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig39",
@@ -2055,7 +2169,10 @@
             "$60°$",
             "$75°$"
         ],
-        "correct_option": "$30°$"
+        "correct_option": "$30°$",
+        "tags": [
+            "Modelación"
+        ]
     },
     {
         "id": "OLI11-trig40",
@@ -2069,7 +2186,10 @@
             "$\\sin(x)$",
             "$-\\sin(x)$"
         ],
-        "correct_option": "$-\\cos(x)$"
+        "correct_option": "$-\\cos(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig41",
@@ -2083,7 +2203,10 @@
             "$\\dfrac{\\sqrt{2}}{2}$",
             "$1$"
         ],
-        "correct_option": "$\\dfrac{\\sqrt{3}}{2}$"
+        "correct_option": "$\\dfrac{\\sqrt{3}}{2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig42",
@@ -2097,7 +2220,10 @@
             "$\\dfrac{1}{3}$",
             "$\\pi$"
         ],
-        "correct_option": "$3$"
+        "correct_option": "$3$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig43",
@@ -2111,7 +2237,10 @@
             "$\\dfrac{\\pi}{6}$ y $\\dfrac{11\\pi}{6}$",
             "$\\dfrac{\\pi}{3}$ y $\\dfrac{5\\pi}{3}$"
         ],
-        "correct_option": "$\\dfrac{\\pi}{4}$ y $\\dfrac{7\\pi}{4}$"
+        "correct_option": "$\\dfrac{\\pi}{4}$ y $\\dfrac{7\\pi}{4}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig44",
@@ -2125,7 +2254,10 @@
             "$\\dfrac{4}{9}$",
             "$\\dfrac{5}{9}$"
         ],
-        "correct_option": "$\\dfrac{2}{3}$"
+        "correct_option": "$\\dfrac{2}{3}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig45",
@@ -2139,7 +2271,10 @@
             "$\\dfrac{4\\pi}{3}$",
             "$\\dfrac{5\\pi}{3}$"
         ],
-        "correct_option": "$\\dfrac{7\\pi}{6}$"
+        "correct_option": "$\\dfrac{7\\pi}{6}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig46",
@@ -2153,7 +2288,10 @@
             "$\\dfrac{1}{\\sqrt{3}}$",
             "$-\\dfrac{1}{\\sqrt{3}}$"
         ],
-        "correct_option": "$-\\sqrt{3}$"
+        "correct_option": "$-\\sqrt{3}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig47",
@@ -2167,7 +2305,10 @@
             "$-\\sin(x)$",
             "$-\\cos(x)$"
         ],
-        "correct_option": "$\\cos(x)$"
+        "correct_option": "$\\cos(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig48",
@@ -2181,7 +2322,10 @@
             "$7$ km",
             "$\\sqrt{289}$ km"
         ],
-        "correct_option": "$17$ km"
+        "correct_option": "$17$ km",
+        "tags": [
+            "Modelación"
+        ]
     },
     {
         "id": "OLI11-trig49",
@@ -2195,7 +2339,10 @@
             "$\\sqrt{2}$",
             "$\\dfrac{1}{2}$"
         ],
-        "correct_option": "$2$"
+        "correct_option": "$2$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig50",
@@ -2209,7 +2356,10 @@
             "$\\dfrac{4}{3}$",
             "$-\\dfrac{4}{3}$"
         ],
-        "correct_option": "$-\\dfrac{3}{5}$"
+        "correct_option": "$-\\dfrac{3}{5}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig51",
@@ -2223,7 +2373,10 @@
             "$\\sqrt{3}$",
             "$\\sqrt{10}$"
         ],
-        "correct_option": "$2$"
+        "correct_option": "$2$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig52",
@@ -2237,7 +2390,10 @@
             "$\\cot(x)$",
             "$-\\cot(x)$"
         ],
-        "correct_option": "$-\\tan(x)$"
+        "correct_option": "$-\\tan(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig53",
@@ -2251,7 +2407,10 @@
             "$\\dfrac{1}{2}$",
             "$-\\dfrac{1}{2}$"
         ],
-        "correct_option": "$-\\dfrac{\\sqrt{2}}{2}$"
+        "correct_option": "$-\\dfrac{\\sqrt{2}}{2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig54",
@@ -2265,7 +2424,10 @@
             "$2000$ m",
             "$500$ m"
         ],
-        "correct_option": "$517.6$ m"
+        "correct_option": "$517.6$ m",
+        "tags": [
+            "Modelación"
+        ]
     },
     {
         "id": "OLI11-trig55",
@@ -2279,7 +2441,10 @@
             "$330°$",
             "$345°$"
         ],
-        "correct_option": "$330°$"
+        "correct_option": "$330°$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig56",
@@ -2293,7 +2458,10 @@
             "$\\tan^2(x)$",
             "$\\sec^2(x)$"
         ],
-        "correct_option": "$\\cos^2(x)$"
+        "correct_option": "$\\cos^2(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig57",
@@ -2307,7 +2475,10 @@
             "$2$",
             "$\\dfrac{2\\sqrt{3}}{3}$"
         ],
-        "correct_option": "$\\sqrt{2}$"
+        "correct_option": "$\\sqrt{2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig58",
@@ -2321,7 +2492,10 @@
             "$\\dfrac{\\sqrt{3}}{2}$",
             "$-\\dfrac{\\sqrt{3}}{2}$"
         ],
-        "correct_option": "$-\\dfrac{1}{2}$"
+        "correct_option": "$-\\dfrac{1}{2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig59",
@@ -2335,7 +2509,10 @@
             "$1$ km",
             "$12$ km"
         ],
-        "correct_option": "$5$ km"
+        "correct_option": "$5$ km",
+        "tags": [
+            "Modelación"
+        ]
     },
     {
         "id": "OLI11-trig60",
@@ -2349,7 +2526,10 @@
             "$\\dfrac{\\sqrt{3}}{2}$",
             "$-\\dfrac{\\sqrt{3}}{2}$"
         ],
-        "correct_option": "$-\\dfrac{1}{2}$"
+        "correct_option": "$-\\dfrac{1}{2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig61",
@@ -2363,7 +2543,10 @@
             "$\\dfrac{5\\pi}{3}$ y $\\dfrac{11\\pi}{6}$",
             "$\\dfrac{\\pi}{3}$ y $\\dfrac{2\\pi}{3}$"
         ],
-        "correct_option": "$\\dfrac{4\\pi}{3}$ y $\\dfrac{5\\pi}{3}$"
+        "correct_option": "$\\dfrac{4\\pi}{3}$ y $\\dfrac{5\\pi}{3}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig62",
@@ -2377,7 +2560,10 @@
             "$12.86$",
             "$14.34$"
         ],
-        "correct_option": "$13.47$"
+        "correct_option": "$13.47$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig63",
@@ -2391,7 +2577,10 @@
             "$\\cos(x)$",
             "$-\\cos(x)$"
         ],
-        "correct_option": "$\\sin(x)$"
+        "correct_option": "$\\sin(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig64",
@@ -2405,7 +2594,10 @@
             "$[0, 1]$",
             "$(-\\infty, \\infty)$"
         ],
-        "correct_option": "$[-1, 1]$"
+        "correct_option": "$[-1, 1]$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig65",
@@ -2419,7 +2611,10 @@
             "$\\dfrac{\\sqrt{3}}{2}$",
             "$1$"
         ],
-        "correct_option": "$\\dfrac{1}{\\sqrt{3}}$"
+        "correct_option": "$\\dfrac{1}{\\sqrt{3}}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig66",
@@ -2433,7 +2628,10 @@
             "$-\\dfrac{1}{2}$",
             "$\\dfrac{1}{2}$"
         ],
-        "correct_option": "$-\\dfrac{\\sqrt{2}}{2}$"
+        "correct_option": "$-\\dfrac{\\sqrt{2}}{2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig67",
@@ -2447,7 +2645,10 @@
             "$10$ m",
             "$20$ m"
         ],
-        "correct_option": "$5$ m"
+        "correct_option": "$5$ m",
+        "tags": [
+            "Modelación"
+        ]
     },
     {
         "id": "OLI11-trig68",
@@ -2461,7 +2662,10 @@
             "$\\dfrac{7\\pi}{4}$",
             "$\\dfrac{11\\pi}{6}$"
         ],
-        "correct_option": "$\\dfrac{5\\pi}{3}$"
+        "correct_option": "$\\dfrac{5\\pi}{3}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig69",
@@ -2475,7 +2679,10 @@
             "$1$",
             "$\\tan(2x)$"
         ],
-        "correct_option": "$\\cos(2x)$"
+        "correct_option": "$\\cos(2x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig70",
@@ -2489,7 +2696,10 @@
             "$\\dfrac{1}{2}$",
             "$-\\dfrac{1}{2}$"
         ],
-        "correct_option": "$-\\dfrac{\\sqrt{2}}{2}$"
+        "correct_option": "$-\\dfrac{\\sqrt{2}}{2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig71",
@@ -2503,7 +2713,10 @@
             "$45°$",
             "$90°$"
         ],
-        "correct_option": "$78.46°$"
+        "correct_option": "$78.46°$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig72",
@@ -2517,7 +2730,10 @@
             "$\\cos(x)$",
             "$-\\cos(x)$"
         ],
-        "correct_option": "$-\\sin(x)$"
+        "correct_option": "$-\\sin(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig73",
@@ -2531,7 +2747,10 @@
             "$\\sqrt{3}$",
             "$-\\sqrt{3}$"
         ],
-        "correct_option": "$1$"
+        "correct_option": "$1$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig74",
@@ -2545,7 +2764,10 @@
             "$\\dfrac{\\sqrt{3}}{2}$",
             "$\\dfrac{2\\sqrt{3}}{3}$"
         ],
-        "correct_option": "$\\dfrac{1}{2}$"
+        "correct_option": "$\\dfrac{1}{2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig75",
@@ -2559,7 +2781,10 @@
             "$56.44°$",
             "$60°$"
         ],
-        "correct_option": "$56.44°$"
+        "correct_option": "$56.44°$",
+        "tags": [
+            "Modelación"
+        ]
     },
     {
         "id": "OLI11-trig76",
@@ -2573,7 +2798,10 @@
             "$330°$",
             "$345°$"
         ],
-        "correct_option": "$315°$"
+        "correct_option": "$315°$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig77",
@@ -2587,7 +2815,10 @@
             "$\\tan(x)$",
             "$\\cot(x)$"
         ],
-        "correct_option": "$\\sec(x)$"
+        "correct_option": "$\\sec(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig78",
@@ -2601,7 +2832,10 @@
             "$-\\dfrac{\\sqrt{3}}{2}$",
             "$\\dfrac{\\sqrt{3}}{2}$"
         ],
-        "correct_option": "$-\\dfrac{1}{2}$"
+        "correct_option": "$-\\dfrac{1}{2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig79",
@@ -2615,7 +2849,10 @@
             "$\\dfrac{\\pi}{4}$ y $\\dfrac{5\\pi}{4}$",
             "$\\dfrac{2\\pi}{3}$ y $\\dfrac{5\\pi}{3}$"
         ],
-        "correct_option": "$\\dfrac{\\pi}{3}$ y $\\dfrac{4\\pi}{3}$"
+        "correct_option": "$\\dfrac{\\pi}{3}$ y $\\dfrac{4\\pi}{3}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig80",
@@ -2629,7 +2866,10 @@
             "$45°$",
             "$60°$"
         ],
-        "correct_option": "$53.13°$"
+        "correct_option": "$53.13°$",
+        "tags": [
+            "Modelación"
+        ]
     },
     {
         "id": "OLI11-trig81",
@@ -2643,7 +2883,10 @@
             "$\\cos^2(x) - \\sin^2(x)$",
             "$2\\cos^2(x) - 1$"
         ],
-        "correct_option": "$2\\sin(x)\\cos(x)$"
+        "correct_option": "$2\\sin(x)\\cos(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig82",
@@ -2657,7 +2900,10 @@
             "$2$",
             "$\\dfrac{1}{2}$"
         ],
-        "correct_option": "$\\dfrac{2\\sqrt{3}}{3}$"
+        "correct_option": "$\\dfrac{2\\sqrt{3}}{3}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig83",
@@ -2671,7 +2917,10 @@
             "$-\\sqrt{3}$",
             "$\\sqrt{3}$"
         ],
-        "correct_option": "$-\\dfrac{1}{\\sqrt{3}}$"
+        "correct_option": "$-\\dfrac{1}{\\sqrt{3}}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig84",
@@ -2685,7 +2934,10 @@
             "$86.6$ m",
             "$500$ m"
         ],
-        "correct_option": "$88.16$ m"
+        "correct_option": "$88.16$ m",
+        "tags": [
+            "Modelación"
+        ]
     },
     {
         "id": "OLI11-trig85",
@@ -2699,7 +2951,10 @@
             "$45°$",
             "$90°$"
         ],
-        "correct_option": "$75°$"
+        "correct_option": "$75°$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig86",
@@ -2713,7 +2968,10 @@
             "$\\tan(x)$",
             "$\\sec(x)$"
         ],
-        "correct_option": "$\\cos(x)$"
+        "correct_option": "$\\cos(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig87",
@@ -2727,7 +2985,10 @@
             "$-\\sqrt{3}$",
             "$\\sqrt{3}$"
         ],
-        "correct_option": "$-\\dfrac{1}{\\sqrt{3}}$"
+        "correct_option": "$-\\dfrac{1}{\\sqrt{3}}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig88",
@@ -2741,7 +3002,10 @@
             "$6.45$",
             "$8.34$"
         ],
-        "correct_option": "$7.82$"
+        "correct_option": "$7.82$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig89",
@@ -2755,7 +3019,10 @@
             "$-\\cos(x)$",
             "$\\cos(x)$"
         ],
-        "correct_option": "$-\\sin(x)$"
+        "correct_option": "$-\\sin(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig90",
@@ -2769,7 +3036,10 @@
             "$-\\dfrac{2\\sqrt{3}}{3}$",
             "$\\dfrac{2\\sqrt{3}}{3}$"
         ],
-        "correct_option": "$-\\sqrt{2}$"
+        "correct_option": "$-\\sqrt{2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig91",
@@ -2783,7 +3053,10 @@
             "$\\dfrac{\\pi}{4}, \\dfrac{3\\pi}{4}, \\dfrac{5\\pi}{4}, \\dfrac{7\\pi}{4}$",
             "$\\dfrac{\\pi}{2}, \\pi, \\dfrac{3\\pi}{2}, 2\\pi$"
         ],
-        "correct_option": "$\\dfrac{\\pi}{6}, \\dfrac{5\\pi}{6}, \\dfrac{7\\pi}{6}, \\dfrac{11\\pi}{6}$"
+        "correct_option": "$\\dfrac{\\pi}{6}, \\dfrac{5\\pi}{6}, \\dfrac{7\\pi}{6}, \\dfrac{11\\pi}{6}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig92",
@@ -2812,7 +3085,10 @@
             "$30°$",
             "$210°$"
         ],
-        "correct_option": "$390°$"
+        "correct_option": "$390°$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig94",
@@ -2826,7 +3102,10 @@
             "$\\sin(x)\\cos(x)$",
             "$1$"
         ],
-        "correct_option": "$\\tan(x)$"
+        "correct_option": "$\\tan(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig95",
@@ -2840,7 +3119,10 @@
             "$\\dfrac{1}{2}$",
             "$-\\dfrac{1}{2}$"
         ],
-        "correct_option": "$\\dfrac{\\sqrt{3}}{2}$"
+        "correct_option": "$\\dfrac{\\sqrt{3}}{2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig96",
@@ -2854,7 +3136,10 @@
             "$-\\sqrt{3}$",
             "$\\sqrt{3}$"
         ],
-        "correct_option": "$-\\dfrac{1}{\\sqrt{3}}$"
+        "correct_option": "$-\\dfrac{1}{\\sqrt{3}}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig97",
@@ -2868,7 +3153,10 @@
             "$\\dfrac{\\sqrt{3}}{2}$",
             "$\\dfrac{1}{\\sqrt{3}}$"
         ],
-        "correct_option": "$\\dfrac{1}{2}$"
+        "correct_option": "$\\dfrac{1}{2}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig98",
@@ -2882,7 +3170,10 @@
             "$14.34$ m",
             "$12.56$ m"
         ],
-        "correct_option": "$18.67$ m"
+        "correct_option": "$18.67$ m",
+        "tags": [
+            "Modelación"
+        ]
     },
     {
         "id": "OLI11-trig99",
@@ -2896,7 +3187,10 @@
             "$3\\sin(x) - \\sin^3(x)$",
             "$\\sin^3(x) - 3\\sin(x)$"
         ],
-        "correct_option": "$3\\sin(x) - 4\\sin^3(x)$"
+        "correct_option": "$3\\sin(x) - 4\\sin^3(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig100",
@@ -2910,7 +3204,10 @@
             "$73.40°$",
             "$41.12°$"
         ],
-        "correct_option": "$48.19°$"
+        "correct_option": "$48.19°$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig101",
@@ -2924,7 +3221,10 @@
             "$270°$",
             "$225°$"
         ],
-        "correct_option": "$255°$"
+        "correct_option": "$255°$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig102",
@@ -2938,7 +3238,10 @@
             "$\\sin(x)$",
             "$\\tan(x)$"
         ],
-        "correct_option": "$\\csc(x)$"
+        "correct_option": "$\\csc(x)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig103",
@@ -2952,7 +3255,10 @@
             "$-\\sqrt{3}$",
             "$\\sqrt{3}$"
         ],
-        "correct_option": "$-\\dfrac{1}{\\sqrt{3}}$"
+        "correct_option": "$-\\dfrac{1}{\\sqrt{3}}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-trig104",
@@ -2966,7 +3272,10 @@
             "$70.0$ m",
             "$36.4$ m"
         ],
-        "correct_option": "$75.8$ m"
+        "correct_option": "$75.8$ m",
+        "tags": [
+            "Modelación"
+        ]
     },
     {
         "id": "OLI11-TG10-9b83ceeeaa",
@@ -6402,7 +6711,10 @@
             "$f(x) = x$",
             "$f(x) = \\sin(x)$"
         ],
-        "correct_option": "$f(x) = x^2$"
+        "correct_option": "$f(x) = x^2$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-PC11-cd_q42",
@@ -6416,7 +6728,10 @@
             "$f(x) = |x|$",
             "$f(x) = \\cos(x)$"
         ],
-        "correct_option": "$f(x) = x^3$"
+        "correct_option": "$f(x) = x^3$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-PC11-cd_q43",
@@ -6430,7 +6745,10 @@
             "$2x^2$",
             "$4x^2 + 1$"
         ],
-        "correct_option": "$2x^2 + 1$"
+        "correct_option": "$2x^2 + 1$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-PC11-cd_q44",
@@ -6444,7 +6762,10 @@
             "$4x^2 + 4x + 1$",
             "$2x^2$"
         ],
-        "correct_option": "$(2x+1)^2$"
+        "correct_option": "$(2x+1)^2$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-PC11-cd_q45",
@@ -6458,7 +6779,10 @@
             "Polinómica",
             "Racional"
         ],
-        "correct_option": "Algebraica irracional"
+        "correct_option": "Algebraica irracional",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-PC11-cd_q46",
@@ -6472,7 +6796,10 @@
             "$f^{-1}(x) = 3x + 2$",
             "$f^{-1}(x) = \\frac{x}{3} + 2$"
         ],
-        "correct_option": "$f^{-1}(x) = \\frac{x+2}{3}$"
+        "correct_option": "$f^{-1}(x) = \\frac{x+2}{3}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-PC11-cd_q48",
@@ -6486,7 +6813,10 @@
             "Potencia",
             "Polinómica"
         ],
-        "correct_option": "Exponencial"
+        "correct_option": "Exponencial",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-PC11-cd_q49",
@@ -6500,7 +6830,10 @@
             "$5$",
             "$8$"
         ],
-        "correct_option": "$4$"
+        "correct_option": "$4$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-PC11-cd_q50",
@@ -6514,7 +6847,10 @@
             "Diferenciable en todo punto",
             "Biyectiva"
         ],
-        "correct_option": "Escalonada"
+        "correct_option": "Escalonada",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-PC11-cd_q51",
@@ -6528,7 +6864,10 @@
             "$\\ln(x) \\cdot e^x$",
             "$e^x + \\ln(x)$"
         ],
-        "correct_option": "$x$"
+        "correct_option": "$x$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-PC11-cd_q52",
@@ -6542,7 +6881,10 @@
             "Toda recta horizontal corta la gráfica al menos una vez",
             "$f$ es continua"
         ],
-        "correct_option": "$f(a) = f(b) \\Rightarrow a = b$"
+        "correct_option": "$f(a) = f(b) \\Rightarrow a = b$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-PC11-cd_q53",
@@ -6556,7 +6898,10 @@
             "$(-3, 1)$",
             "$(3, -1)$"
         ],
-        "correct_option": "$(3, 1)$"
+        "correct_option": "$(3, 1)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-PC11-cd_q55",
@@ -6570,7 +6915,10 @@
             "$x^2$",
             "$1$"
         ],
-        "correct_option": "$x + 1$"
+        "correct_option": "$x + 1$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-PC11-cd_q56",
@@ -6584,7 +6932,10 @@
             "$(-\\infty, 3]$",
             "$\\mathbb{R}$"
         ],
-        "correct_option": "$[3, \\infty)$"
+        "correct_option": "$[3, \\infty)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-PC11-cd_q57",
@@ -6598,7 +6949,10 @@
             "$(0, \\infty)$",
             "$\\mathbb{R}$"
         ],
-        "correct_option": "$(1, \\infty)$"
+        "correct_option": "$(1, \\infty)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-PC11-cd_q58",
@@ -6612,7 +6966,10 @@
             "$(0, \\infty)$",
             "$(-\\infty, 0]$"
         ],
-        "correct_option": "$[0, \\infty)$"
+        "correct_option": "$[0, \\infty)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-PC11-cd_q59",
@@ -6626,7 +6983,10 @@
             "$\\mathbb{R}$",
             "$(-2, 2)$"
         ],
-        "correct_option": "$\\mathbb{R} \\setminus \\{-2, 2\\}$"
+        "correct_option": "$\\mathbb{R} \\setminus \\{-2, 2\\}$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-PC11-cd_q60",
@@ -6640,7 +7000,10 @@
             "$[0, \\infty)$",
             "$[1, \\infty)$"
         ],
-        "correct_option": "$(0, \\infty)$"
+        "correct_option": "$(0, \\infty)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-PC11-cd_q61",
@@ -6654,7 +7017,10 @@
             "$[0, 2]$",
             "$\\mathbb{R}$"
         ],
-        "correct_option": "$[-2, 2]$"
+        "correct_option": "$[-2, 2]$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-PC11-cd_q62",
@@ -6668,7 +7034,10 @@
             "$\\mathbb{R}$",
             "$(-1, 1)$"
         ],
-        "correct_option": "$[-1, 1]$"
+        "correct_option": "$[-1, 1]$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-PC11-cd_q63",
@@ -6682,7 +7051,10 @@
             "$[0, \\pi]$",
             "$(-\\infty, 1]$"
         ],
-        "correct_option": "$[-1, 1]$"
+        "correct_option": "$[-1, 1]$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-PC11-cd_q64",
@@ -6696,7 +7068,10 @@
             "$\\mathbb{R}$",
             "$[0, \\pi]$"
         ],
-        "correct_option": "$\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$"
+        "correct_option": "$\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-PC11-cd_q65",
@@ -6710,7 +7085,10 @@
             "$[0, \\infty)$",
             "$\\mathbb{R} \\setminus \\{1\\}$"
         ],
-        "correct_option": "$[0, 1) \\cup (1, \\infty)$"
+        "correct_option": "$[0, 1) \\cup (1, \\infty)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-PC11-cd_q66",
@@ -6724,7 +7102,10 @@
             "$\\mathbb{R}$",
             "$(3, \\infty)$"
         ],
-        "correct_option": "$[3, \\infty)$"
+        "correct_option": "$[3, \\infty)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-PC11-cd_q67",
@@ -6738,7 +7119,10 @@
             "$(3, \\infty)$",
             "$\\mathbb{R} \\setminus \\{-3, 3\\}$"
         ],
-        "correct_option": "$(-\\infty, -3) \\cup (3, \\infty)$"
+        "correct_option": "$(-\\infty, -3) \\cup (3, \\infty)$",
+        "tags": [
+            "Rutina"
+        ]
     },
     {
         "id": "OLI11-PC11-b4ea0b6110",
