@@ -34,6 +34,9 @@ const BANNER_RULES: Array<{ test: RegExp; file: string }> = [
   { test: /saber\s*11/i, file: "saber11.png" },
   { test: /evaluar\s*para\s*avanzar|evaluate\s*to\s*advance/i, file: "evaluar_para_avanzar_8.png" },
   { test: /olimpiada|olympiad/i, file: "olimpiada.png" },
+  // Estadística 10.° y 11.° (spec 008 ES): una por grado, antes de cualquier regla genérica.
+  { test: /estadistica\s*10|statistics\s*10/i, file: "estadistica_10.png" },
+  { test: /estadistica\s*11|statistics\s*11/i, file: "estadistica_11.png" },
 ];
 
 // Strip diacritics so "Geometría" / "Lógica" / "Álgebra" match plain ASCII keywords.
