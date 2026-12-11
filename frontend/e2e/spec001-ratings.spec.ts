@@ -232,6 +232,8 @@ test.describe("Spec 001 · calificaciones en pantalla", () => {
           themes: [
             { topic: "Límites", correct: 0, total: 2, ratio: 0, status: "gap", elo: 920, outcome: c.outcomes[0] },
             { topic: "Derivadas", correct: 2, total: 2, ratio: 1, status: "strong", elo: 1068, outcome: c.outcomes[1] },
+            // FR-020d: one question is not enough to call the topic a gap.
+            { topic: "Integrales", correct: 0, total: 1, ratio: 0, status: "insufficient", elo: 980, outcome: c.outcomes[1] },
           ],
           correct_total: 2,
           answered: 4,
@@ -255,6 +257,10 @@ test.describe("Spec 001 · calificaciones en pantalla", () => {
       const limites = page.locator(".dx-theme").filter({ hasText: "Límites" });
       await expect(limites.locator(".dx-tag")).toHaveText("Brecha");
       await expect(limites.locator(".dx-outcome")).toHaveText(c.outcomes[0] === "kept" ? "Conservado" : "Inicializado");
+      // FR-020d (US3-AS9): a one-question topic reads «Pocos datos», with the note, never «Brecha».
+      const integrales = page.locator(".dx-theme").filter({ hasText: "Integrales" });
+      await expect(integrales.locator(".dx-tag")).toHaveText("Pocos datos");
+      await expect(page.locator(".dx-themes-note")).toContainText("una sola pregunta");
     });
   }
 });

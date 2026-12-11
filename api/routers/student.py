@@ -1640,6 +1640,18 @@ def exam_history(user: CurrentUser, repo: RepoDep):
 
 _DIAG_N = 10  # longitud estándar del diagnóstico
 
+# Spec 001 FR-020d: con menos preguntas de un tema el diagnóstico no lo califica (ni fortaleza ni
+# brecha): un solo acierto o fallo no basta para decir nada del tema.
+_DIAG_MIN_PER_TOPIC = 2
+
+
+def _diagnostic_status(correct: int, total: int) -> str:
+    """La fuerza de un tema en el diagnóstico (FR-020b), o «insufficient» (FR-020d)."""
+    if total < _DIAG_MIN_PER_TOPIC:
+        return "insufficient"
+    ratio = correct / total
+    return "strong" if ratio >= 0.67 else "mid" if ratio >= 0.34 else "gap"
+
 
 _DIAG_LEAGUES = [
     {"name": "Diamante", "min": 1320, "color": "#7dd3fc", "rank": "Avanzado"},
@@ -1741,7 +1753,7 @@ def diagnostic_submit(
         if initialized:
             repo.set_topic_rating_baseline(user["user_id"], course_id, topic, elo)
         ratio = t["correct"] / t["total"] if t["total"] else 0.0
-        status = "strong" if ratio >= 0.67 else "mid" if ratio >= 0.34 else "gap"
+        status = _diagnostic_status(t["correct"], t["total"])
         themes.append(
             {
                 "topic": topic,
@@ -1788,8 +1800,16 @@ def _diagnostic_result_view(repo, user_id: int, course_id: str, result: dict) ->
     """A diagnostic result as the screen shows it (spec 001 FR-020a–c, FR-031a): the course's
     current rating as the one figure, and that diagnostic's per-topic breakdown with each topic's
     initialized/kept mark and the outcome of them all. A result stored before the mark existed
-    has none (`outcome` and `outcome_summary` None)."""
-    themes = [{**theme, "outcome": theme.get("outcome")} for theme in result.get("themes", [])]
+    has none (`outcome` and `outcome_summary` None). The strength is read again from the topic's
+    correct and total answers, so a result stored before FR-020d shows it too."""
+    themes = [
+        {
+            **theme,
+            "status": _diagnostic_status(theme.get("correct", 0), theme.get("total", 0)),
+            "outcome": theme.get("outcome"),
+        }
+        for theme in result.get("themes", [])
+    ]
     outcomes = {theme["outcome"] for theme in themes}
     if not themes or None in outcomes:
         summary = None

@@ -181,8 +181,14 @@ function Diagnostic({
 }
 
 /* ── bifurcación / resultado ─────────────────────────────────────────────── */
-// Spec 001 FR-020b: the diagnostic's own breakdown — strengths, intermediate, gaps.
-const STATUS_LABEL: Record<string, string> = { strong: "Fortaleza", mid: "Intermedio", gap: "Brecha" };
+// Spec 001 FR-020b: the diagnostic's own breakdown — strengths, intermediate, gaps; FR-020d: a topic
+// with fewer than two questions is not rated.
+const STATUS_LABEL: Record<string, string> = {
+  strong: "Fortaleza",
+  mid: "Intermedio",
+  gap: "Brecha",
+  insufficient: "Pocos datos",
+};
 // Spec 001 FR-020c: what this diagnostic did to each topic, and the message of the outcome.
 const OUTCOME_LABEL: Record<string, string> = { initialized: "Inicializado", kept: "Conservado" };
 const OUTCOME_MESSAGE: Record<string, string> = {
@@ -256,6 +262,12 @@ function CourseHub({
                 <span className={"dx-tag " + t.status}>{STATUS_LABEL[t.status] ?? t.status}</span>
               </div>
             ))}
+            {result.themes.some((t) => t.status === "insufficient") && (
+              <p className="dx-themes-note">
+                «Pocos datos»: el diagnóstico tuvo una sola pregunta de ese tema, y con una no basta para saber si
+                es una fortaleza o algo por reforzar. La práctica lo irá midiendo.
+              </p>
+            )}
           </div>
 
           <div className="dx-choices">
