@@ -1,5 +1,5 @@
 {
- "_nota": "Catálogo de errores nombrados por subtema para el encargo 03 (planeador, 2026-12-08). Etiquetas con el formato de AGENTS.md V2-R18: síntoma_operación. Los genéricos son hábitos de proceso y valen en cualquier subtema. Encargo 06 (planeador, 2026-12-10): agrega Ángulos y su medida, Identidades y ecuaciones trigonométricas, gráficas y transformaciones y funciones inversas en Funciones trigonométricas, y tres errores en transformaciones de gráficas (11.°).",
+ "_nota": "Catálogo de errores nombrados por subtema para el encargo 03 (planeador, 2026-12-08). Etiquetas con el formato de AGENTS.md V2-R18: síntoma_operación. Los genéricos son hábitos de proceso y valen en cualquier subtema. Encargo 06 (planeador, 2026-12-10): agrega Ángulos y su medida, Identidades y ecuaciones trigonométricas, gráficas y transformaciones y funciones inversas en Funciones trigonométricas, y tres errores en transformaciones de gráficas (11.°). Fichas de repaso (planeador, 2026-12-11): agrega los subtemas que tenían preguntas pero no etiquetas (grados y radianes, Triángulo rectángulo, círculo unitario y signos, identidades fundamentales, reducción al primer cuadrante, ecuaciones trigonométricas, y La derivada y Aplicaciones de la derivada de 11.° salvo C11.D1 y C11.P2) para que cada ficha cite el error de su subtema.",
  "temas": {
   "Triángulos oblicuángulos": {
    "nivel": "N1",
@@ -540,6 +540,23 @@
       "error": "Da el ángulo del seno cuando se pide el del coseno, o al revés.",
       "ejemplo": "arccos(1/2) = π/6"
      }
+    ],
+    "círculo unitario y signos": [
+     {
+      "etiqueta": "signo_de_otro_cuadrante",
+      "error": "Da el signo de la razón como si el ángulo estuviera en otro cuadrante.",
+      "ejemplo": "cos 150° = +√3/2"
+     },
+     {
+      "etiqueta": "seno_y_coseno_intercambiados_circulo",
+      "error": "Lee el seno en la coordenada x y el coseno en la coordenada y.",
+      "ejemplo": "sen 0° = 1"
+     },
+     {
+      "etiqueta": "cuadrante_contado_desde_el_eje_y",
+      "error": "Cuenta los cuadrantes desde otro eje o en sentido horario.",
+      "ejemplo": "200° en el segundo cuadrante"
+     }
     ]
    }
   },
@@ -603,6 +620,79 @@
       "error": "Toma la tasa media como cota superior de la tasa instantánea.",
       "ejemplo": "nunca pasó de 60 km/h"
      }
+    ],
+    "definición y recta tangente": [
+     {
+      "etiqueta": "tangente_usa_f_de_a_como_pendiente",
+      "error": "Usa f(a) como pendiente de la recta tangente.",
+      "ejemplo": "f(x) = x³, a = 2 → y − 8 = 8(x − 2)"
+     },
+     {
+      "etiqueta": "tangente_deja_x_en_la_pendiente",
+      "error": "Deja f′(x) con la variable en la ecuación de la recta, sin evaluarla en a.",
+      "ejemplo": "y − 4 = 2x(x − 2)"
+     },
+     {
+      "etiqueta": "definicion_olvida_f_de_a",
+      "error": "En el cociente de la definición escribe f(a + h)/h, sin restar f(a).",
+      "ejemplo": "(a + h)²/h"
+     }
+    ],
+    "reglas de derivación": [
+     {
+      "etiqueta": "producto_derivada_de_factores",
+      "error": "Deriva un producto multiplicando las derivadas: (fg)′ = f′g′.",
+      "ejemplo": "(x²·x³)′ = 2x·3x²"
+     },
+     {
+      "etiqueta": "cociente_resta_en_orden_cruzado",
+      "error": "En la regla del cociente resta en el orden contrario: (fg′ − f′g)/g².",
+      "ejemplo": "(x/(x+1))′ = −1/(x+1)²"
+     },
+     {
+      "etiqueta": "potencia_no_baja_el_exponente",
+      "error": "Resta 1 al exponente sin multiplicar por él.",
+      "ejemplo": "(x⁵)′ = x⁴"
+     },
+     {
+      "etiqueta": "constante_sumada_no_se_anula",
+      "error": "Deriva una constante sumada como si fuera 1 o la deja igual.",
+      "ejemplo": "(x² + 7)′ = 2x + 7"
+     }
+    ],
+    "regla de la cadena": [
+     {
+      "etiqueta": "cadena_olvida_la_derivada_interna",
+      "error": "Deriva la función de afuera y no multiplica por la derivada de la de adentro.",
+      "ejemplo": "((3x − 1)⁴)′ = 4(3x − 1)³"
+     },
+     {
+      "etiqueta": "cadena_deriva_tambien_el_interior_de_afuera",
+      "error": "Cambia también el interior al derivar la función de afuera.",
+      "ejemplo": "sen(x²)′ = cos(2x)·2x"
+     },
+     {
+      "etiqueta": "cadena_suma_en_vez_de_multiplicar",
+      "error": "Suma la derivada interna en vez de multiplicarla.",
+      "ejemplo": "e^{4x}′ = e^{4x} + 4"
+     }
+    ],
+    "derivadas de funciones trascendentes": [
+     {
+      "etiqueta": "derivada_coseno_sin_signo",
+      "error": "Da sen x como derivada de cos x, sin el signo menos.",
+      "ejemplo": "(cos x)′ = sen x"
+     },
+     {
+      "etiqueta": "derivada_exponencial_como_potencia",
+      "error": "Deriva aˣ o eˣ como una potencia: x·aˣ⁻¹.",
+      "ejemplo": "(2ˣ)′ = x·2ˣ⁻¹"
+     },
+     {
+      "etiqueta": "derivada_ln_como_ln",
+      "error": "Da ln x o 1/ln x como derivada de ln x.",
+      "ejemplo": "(ln x)′ = 1/ln x"
+     }
     ]
    }
   },
@@ -655,6 +745,57 @@
       "etiqueta": "f_negativa_donde_f_prima_negativa",
       "error": "Confunde el signo de f′ con el signo de f.",
       "ejemplo": "f′ < 0 en (π, 2π) → f < 0 ahí"
+     }
+    ],
+    "crecimiento y concavidad": [
+     {
+      "etiqueta": "concavidad_con_el_signo_de_f_prima",
+      "error": "Decide la concavidad con el signo de f′ en vez del de f″.",
+      "ejemplo": "f′ > 0 → cóncava hacia arriba"
+     },
+     {
+      "etiqueta": "inflexion_donde_f_segunda_cero_sin_cambio",
+      "error": "Llama inflexión a todo cero de f″, aunque f″ no cambie de signo.",
+      "ejemplo": "f(x) = x⁴: inflexión en 0"
+     },
+     {
+      "etiqueta": "intervalos_sin_probar_cada_tramo",
+      "error": "Decide el signo de f′ en todos los tramos con un solo valor de prueba.",
+      "ejemplo": "f′(x) = x² − 9, prueba en 0 → decrece siempre"
+     }
+    ],
+    "extremos y optimización": [
+     {
+      "etiqueta": "optimo_olvida_los_extremos_del_intervalo",
+      "error": "Busca el máximo absoluto solo en los puntos críticos y no evalúa los extremos del intervalo.",
+      "ejemplo": "x³ − 3x en [0, 3] → máx. en x = 0"
+     },
+     {
+      "etiqueta": "optimo_responde_la_variable_no_lo_pedido",
+      "error": "Da el valor de x cuando se pide el área, el costo o las dimensiones.",
+      "ejemplo": "responde x = 5 cuando se pide el área máxima"
+     },
+     {
+      "etiqueta": "optimo_no_usa_la_restriccion",
+      "error": "Deriva la función objetivo con dos variables sin usar la restricción.",
+      "ejemplo": "A = xy → A′ = y"
+     }
+    ],
+    "movimiento y razón de cambio": [
+     {
+      "etiqueta": "velocidad_es_la_posicion",
+      "error": "Da la posición s(t) como velocidad.",
+      "ejemplo": "s(t) = t² + 1, v(2) = 5"
+     },
+     {
+      "etiqueta": "aceleracion_es_la_velocidad",
+      "error": "Da la velocidad como aceleración (deriva una sola vez).",
+      "ejemplo": "s(t) = t³ → a(t) = 3t²"
+     },
+     {
+      "etiqueta": "relacionadas_sustituye_antes_de_derivar",
+      "error": "Reemplaza el valor del instante antes de derivar, y la tasa sale 0.",
+      "ejemplo": "A = πr² con r = 3 → A′ = 0"
      }
     ]
    }
@@ -1242,6 +1383,23 @@
       "error": "Cree que dos poleas unidas por una banda (o dos engranajes en contacto) giran con la misma velocidad angular; lo que comparten es la velocidad lineal del borde.",
       "ejemplo": "poleas de radio 10 y 5 cm: si una va a 20 rpm, la otra también"
      }
+    ],
+    "grados y radianes": [
+     {
+      "etiqueta": "radianes_multiplica_por_180_sobre_pi_al_reves",
+      "error": "Pasa de grados a radianes multiplicando por 180/π en vez de π/180.",
+      "ejemplo": "135° → 135·180/π"
+     },
+     {
+      "etiqueta": "radianes_pi_vale_360",
+      "error": "Toma π radianes como una vuelta completa (360°) y no como media vuelta.",
+      "ejemplo": "π/3 rad → 120°"
+     },
+     {
+      "etiqueta": "radianes_sin_simplificar_la_fraccion",
+      "error": "Deja la medida en radianes sin simplificar y la lee como otro ángulo.",
+      "ejemplo": "150° → 150π/180, leído como 150π"
+     }
     ]
    }
   },
@@ -1323,6 +1481,136 @@
       "etiqueta": "un_valor_que_cumple_prueba_la_identidad",
       "error": "Toma un valor de x en que la igualdad se cumple como prueba de que es identidad.",
       "ejemplo": "vale en x = 0, luego es identidad"
+     }
+    ],
+    "identidades fundamentales": [
+     {
+      "etiqueta": "pitagorica_sin_cuadrados",
+      "error": "Escribe sen x + cos x = 1, sin los cuadrados.",
+      "ejemplo": "1 − cos x = sen x"
+     },
+     {
+      "etiqueta": "cociente_tangente_invertido",
+      "error": "Escribe tan x = cos x / sen x.",
+      "ejemplo": "tan x · sen x = cos x"
+     },
+     {
+      "etiqueta": "cuadrado_de_la_razon_por_dentro",
+      "error": "Lee sen²x como sen(x²).",
+      "ejemplo": "sen²(30°) = sen(900°)"
+     }
+    ],
+    "reducción al primer cuadrante": [
+     {
+      "etiqueta": "reduccion_sin_el_signo",
+      "error": "Reduce al ángulo de referencia y olvida el signo del cuadrante.",
+      "ejemplo": "cos 120° = cos 60° = 1/2"
+     },
+     {
+      "etiqueta": "reduccion_cambia_de_razon_sin_cofuncion",
+      "error": "Cambia seno por coseno con π ± x, o no lo cambia con π/2 ± x.",
+      "ejemplo": "sen(π − x) = cos x"
+     },
+     {
+      "etiqueta": "reduccion_signo_de_la_razon_nueva",
+      "error": "Toma el signo de la razón de llegada y no de la razón original en el cuadrante.",
+      "ejemplo": "cos(π/2 + x) = sen x"
+     }
+    ],
+    "ecuaciones trigonométricas": [
+     {
+      "etiqueta": "ecuacion_trig_una_sola_solucion",
+      "error": "Da solo el valor de la calculadora y pierde la otra solución del periodo.",
+      "ejemplo": "sen x = 1/2 en [0, 2π) → x = π/6"
+     },
+     {
+      "etiqueta": "ecuacion_trig_divide_entre_la_razon",
+      "error": "Divide entre una razón y pierde las soluciones donde esa razón vale 0.",
+      "ejemplo": "sen x cos x = sen x → cos x = 1"
+     },
+     {
+      "etiqueta": "ecuacion_trig_angulo_multiple_sin_ampliar",
+      "error": "Con 2x o 3x no amplía el intervalo y pierde soluciones.",
+      "ejemplo": "cos 2x = 0 en [0, 2π) → solo π/4 y 3π/4"
+     }
+    ]
+   }
+  },
+  "Triángulo rectángulo": {
+   "nivel": "N1",
+   "grado": "10",
+   "subtemas": {
+    "teorema de Pitágoras": [
+     {
+      "etiqueta": "pitagoras_suma_lados_sin_cuadrado",
+      "error": "Suma los catetos sin elevarlos al cuadrado: c = a + b.",
+      "ejemplo": "a = 6, b = 8 → c = 14"
+     },
+     {
+      "etiqueta": "pitagoras_cateto_sumando_cuadrados",
+      "error": "Para hallar un cateto suma los cuadrados en vez de restarlos.",
+      "ejemplo": "c = 13, a = 5 → b = √194"
+     },
+     {
+      "etiqueta": "pitagoras_olvida_la_raiz",
+      "error": "Da c² como si fuera la hipotenusa.",
+      "ejemplo": "a = 6, b = 8 → c = 100"
+     },
+     {
+      "etiqueta": "pitagoras_hipotenusa_no_es_el_lado_mayor",
+      "error": "Pone como hipotenusa un lado que no es el opuesto al ángulo recto.",
+      "ejemplo": "lados 7, 24, 25: 7² = 24² + 25²"
+     }
+    ],
+    "razones trigonométricas": [
+     {
+      "etiqueta": "razon_opuesto_adyacente_intercambiados",
+      "error": "Cambia el cateto opuesto por el adyacente: sen θ = adyacente/hipotenusa.",
+      "ejemplo": "cat. op. 5, ady. 12, hip. 13 → sen θ = 12/13"
+     },
+     {
+      "etiqueta": "razon_reciproca_confundida",
+      "error": "Confunde una razón con su recíproca: sec con 1/sen, csc con 1/cos.",
+      "ejemplo": "sec 60° = 1/sen 60°"
+     },
+     {
+      "etiqueta": "razon_valor_notable_cruzado",
+      "error": "Cruza los valores notables de 30° y 60°.",
+      "ejemplo": "sen 30° = √3/2"
+     }
+    ],
+    "ángulos de elevación y depresión": [
+     {
+      "etiqueta": "elevacion_medida_desde_la_vertical",
+      "error": "Mide el ángulo de elevación o depresión desde la vertical y no desde la horizontal.",
+      "ejemplo": "70° de elevación usado como 20° en el triángulo"
+     },
+     {
+      "etiqueta": "elevacion_razon_equivocada",
+      "error": "Usa seno o coseno donde los datos piden tangente (o al revés).",
+      "ejemplo": "altura = distancia horizontal · sen θ"
+     },
+     {
+      "etiqueta": "elevacion_olvida_la_altura_del_observador",
+      "error": "Olvida sumar la altura de los ojos del observador.",
+      "ejemplo": "da solo el cateto calculado como altura del edificio"
+     }
+    ],
+    "resolución de triángulos rectángulos": [
+     {
+      "etiqueta": "resolucion_divide_donde_multiplica",
+      "error": "Despeja mal un lado de la razón: divide donde debe multiplicar.",
+      "ejemplo": "sen 25° = x/9 → x = 9/sen 25°"
+     },
+     {
+      "etiqueta": "resolucion_calculadora_en_radianes",
+      "error": "Calcula la razón de un ángulo en grados con la calculadora en radianes.",
+      "ejemplo": "sen 40 en radianes ≈ 0,745"
+     },
+     {
+      "etiqueta": "resolucion_angulos_no_suman_90",
+      "error": "Halla el otro ángulo agudo restando de 180° o sin restar.",
+      "ejemplo": "uno de 35° → el otro 145°"
      }
     ]
    }
