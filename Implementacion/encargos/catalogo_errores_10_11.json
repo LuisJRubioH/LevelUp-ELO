@@ -2512,6 +2512,71 @@
       "etiqueta": "cuenta_un_sector_por_color",
       "error": "Cuenta un sector por color.",
       "ejemplo": "Se equivoca: $P(\\text{rojo}) = \\dfrac{1}{8}$, un sector"
+     },
+     {
+      "etiqueta": "cuenta_un_solo_caso_favorable",
+      "error": "Cuenta un solo caso favorable.",
+      "ejemplo": "Ana se equivoca: solo hay una forma de sumar $7$, $P = \\frac{1}{36}$"
+     },
+     {
+      "etiqueta": "usa_el_valor_como_numero_de_casos",
+      "error": "Usa el valor como numero de casos.",
+      "ejemplo": "Ana se equivoca: $P = \\frac{7}{36}$, porque la suma es $7$"
+     },
+     {
+      "etiqueta": "razon_como_probabilidad",
+      "error": "Razon como probabilidad.",
+      "ejemplo": "$\\frac{1}{3}$"
+     },
+     {
+      "etiqueta": "complemento_en_vez_del_evento",
+      "error": "Complemento en vez del evento.",
+      "ejemplo": "$\\frac{3}{4}$"
+     },
+     {
+      "etiqueta": "complemento_mal_calculado",
+      "error": "Complemento mal calculado.",
+      "ejemplo": "La probabilidad de obtener al menos una cara es $\\frac{1}{2}$"
+     },
+     {
+      "etiqueta": "cuenta_caras_como_casos_posibles",
+      "error": "Cuenta caras como casos posibles.",
+      "ejemplo": "Obtener exactamente dos caras tiene probabilidad $\\frac{2}{3}$"
+     },
+     {
+      "etiqueta": "suma_en_vez_de_multiplicar",
+      "error": "Suma en vez de multiplicar.",
+      "ejemplo": "No: $P(\\text{par}) = \\frac{1}{2} + \\frac{1}{2} = 1$, Luis siempre gana"
+     },
+     {
+      "etiqueta": "cuenta_mal_los_casos_posibles",
+      "error": "Cuenta mal los casos posibles.",
+      "ejemplo": "$\\frac{1}{11}$"
+     },
+     {
+      "etiqueta": "cuenta_un_caso_favorable_de_mas",
+      "error": "Cuenta un caso favorable de mas.",
+      "ejemplo": "$\\frac{1}{9}$"
+     },
+     {
+      "etiqueta": "multiplica_en_vez_de_contar",
+      "error": "Multiplica en vez de contar.",
+      "ejemplo": "$\\frac{1}{81}$"
+     },
+     {
+      "etiqueta": "borde_del_intervalo_mal_contado",
+      "error": "Borde del intervalo mal contado.",
+      "ejemplo": "Sale un número menor que $5$"
+     },
+     {
+      "etiqueta": "mitad_como_probabilidad_por_defecto",
+      "error": "Mitad como probabilidad por defecto.",
+      "ejemplo": "Sale un número par"
+     },
+     {
+      "etiqueta": "cuenta_casos_de_menos",
+      "error": "Cuenta casos de menos.",
+      "ejemplo": "Sale el $6$ o el $7$"
      }
     ],
     "probabilidad frecuencial y simulación": [
@@ -2563,6 +2628,26 @@
       "etiqueta": "suma_sin_restar_interseccion",
       "error": "Sumar sin restar la intersección.",
       "ejemplo": "$30$ juegan fútbol y $18$ baloncesto, así que $48$ practican algún deporte"
+     },
+     {
+      "etiqueta": "resta_dos_veces_la_interseccion",
+      "error": "Resta dos veces la interseccion.",
+      "ejemplo": "Debió restar $7$ dos veces: $P = \\frac{19}{40}$"
+     },
+     {
+      "etiqueta": "union_como_interseccion",
+      "error": "Union como interseccion.",
+      "ejemplo": "Debió contar solo a los de ambos: $P = \\frac{7}{40}$"
+     },
+     {
+      "etiqueta": "complemento_de_la_interseccion",
+      "error": "Complemento de la interseccion.",
+      "ejemplo": "$0{,}88$"
+     },
+     {
+      "etiqueta": "da_la_union_y_no_su_complemento",
+      "error": "Da la union y no su complemento.",
+      "ejemplo": "$0{,}58$"
      }
     ]
    }
@@ -2788,6 +2873,76 @@
       "etiqueta": "complemento_mal_aplicado",
       "error": "Complemento mal aplicado.",
       "ejemplo": "Carla se equivoca: son $5! - 4! = 96$"
+     },
+     {
+      "etiqueta": "circular_como_lineal",
+      "error": "Circular como lineal.",
+      "ejemplo": "$120$"
+     },
+     {
+      "etiqueta": "divide_por_reflexion_sin_que_se_pida",
+      "error": "Divide por reflexion sin que se pida.",
+      "ejemplo": "$60$"
+     },
+     {
+      "etiqueta": "multiplica_en_vez_de_factorial",
+      "error": "Multiplica en vez de factorial.",
+      "ejemplo": "$25$"
+     },
+     {
+      "etiqueta": "permutacion_como_combinacion",
+      "error": "Permutacion como combinacion.",
+      "ejemplo": "Sí: son $10$"
+     },
+     {
+      "etiqueta": "permite_repeticion_sin_que_se_pida",
+      "error": "Permite repeticion sin que se pida.",
+      "ejemplo": "No: son $5^3 = 125$"
+     },
+     {
+      "etiqueta": "usa_todos_los_elementos",
+      "error": "Usa todos los elementos.",
+      "ejemplo": "No: son $5! = 120$"
+     },
+     {
+      "etiqueta": "divide_por_repetidos_que_no_hay",
+      "error": "Divide por repetidos que no hay.",
+      "ejemplo": "Las ordenaciones de las letras de la palabra CAMINO"
+     },
+     {
+      "etiqueta": "confunde_formula_de_combinacion",
+      "error": "Confunde formula de combinacion.",
+      "ejemplo": "Las formas de elegir $2$ personas de $6$ para un comité"
+     },
+     {
+      "etiqueta": "reparto_como_permutacion",
+      "error": "Reparto como permutacion.",
+      "ejemplo": "Las formas de repartir $6$ libros distintos entre $2$ personas"
+     },
+     {
+      "etiqueta": "permite_cero_inicial",
+      "error": "Permite cero inicial.",
+      "ejemplo": "$120$"
+     },
+     {
+      "etiqueta": "olvida_el_cero",
+      "error": "Olvida el cero.",
+      "ejemplo": "$24$"
+     },
+     {
+      "etiqueta": "olvida_ordenar_los_bloques",
+      "error": "Olvida ordenar los bloques.",
+      "ejemplo": "$144$"
+     },
+     {
+      "etiqueta": "ignora_la_condicion",
+      "error": "Ignora la condicion.",
+      "ejemplo": "$5040$"
+     },
+     {
+      "etiqueta": "multiplica_las_cantidades",
+      "error": "Multiplica las cantidades.",
+      "ejemplo": "$12$"
      }
     ],
     "combinaciones": [
@@ -2805,6 +2960,66 @@
       "etiqueta": "combinacion_con_repeticion_indebida",
       "error": "Combinacion con repeticion indebida.",
       "ejemplo": "Lucía se equivoca: son $8^3 = 512$"
+     },
+     {
+      "etiqueta": "justifica_con_coincidencia_numerica",
+      "error": "Justifica con coincidencia numerica.",
+      "ejemplo": "Porque $3 + 7 = 10$ y la fórmula suma los índices"
+     },
+     {
+      "etiqueta": "confunde_simetria_con_orden",
+      "error": "Confunde simetria con orden.",
+      "ejemplo": "Porque el orden no importa, así que se puede cambiar $3$ por $7$"
+     },
+     {
+      "etiqueta": "olvida_un_caso_del_al_menos",
+      "error": "Olvida un caso del al menos.",
+      "ejemplo": "$100$"
+     },
+     {
+      "etiqueta": "al_menos_como_exactamente",
+      "error": "Al menos como exactamente.",
+      "ejemplo": "$15$"
+     },
+     {
+      "etiqueta": "ignora_la_condicion",
+      "error": "Ignora la condicion.",
+      "ejemplo": "$330$"
+     },
+     {
+      "etiqueta": "modelo_mal_identificado",
+      "error": "Modelo mal identificado.",
+      "ejemplo": "Porque se eligen $3$ casillas entre $8$ de la cuadrícula"
+     },
+     {
+      "etiqueta": "cuenta_opciones_por_paso",
+      "error": "Cuenta opciones por paso.",
+      "ejemplo": "Porque cada subida tiene $2$ opciones: $2^3$"
+     },
+     {
+      "etiqueta": "ordena_pasos_identicos",
+      "error": "Ordena pasos identicos.",
+      "ejemplo": "Porque los $5$ pasos a la derecha se pueden ordenar entre sí"
+     },
+     {
+      "etiqueta": "incluye_saludarse_a_si_mismo",
+      "error": "Incluye saludarse a si mismo.",
+      "ejemplo": "$144$"
+     },
+     {
+      "etiqueta": "cuenta_dos_por_persona",
+      "error": "Cuenta dos por persona.",
+      "ejemplo": "$24$"
+     },
+     {
+      "etiqueta": "permite_repeticion_sin_que_se_pida",
+      "error": "Permite repeticion sin que se pida.",
+      "ejemplo": "Ninguno: son $8^3 = 512$"
+     },
+     {
+      "etiqueta": "divide_entre_k_y_no_k_factorial",
+      "error": "Divide entre k y no k factorial.",
+      "ejemplo": "Ninguno: son $336 / 3 = 112$"
      }
     ],
     "con y sin reemplazo": [
@@ -2959,6 +3174,16 @@
       "etiqueta": "condicional_como_interseccion",
       "error": "Condicional como interseccion.",
       "ejemplo": "No: $P(\\text{gafas} \\mid \\text{hombre}) = \\dfrac{60}{300} = 0{,}2$, distinta de $0{,}4$"
+     },
+     {
+      "etiqueta": "suma_en_vez_de_multiplicar",
+      "error": "Suma en vez de multiplicar.",
+      "ejemplo": "No, porque $0{,}4 + 0{,}25 \\neq 0{,}1$"
+     },
+     {
+      "etiqueta": "ignora_que_los_datos_bastan",
+      "error": "Ignora que los datos bastan.",
+      "ejemplo": "No se puede saber sin conocer $P(A \\mid B)$"
      }
     ],
     "variable aleatoria y valor esperado": [
@@ -3006,6 +3231,46 @@
       "etiqueta": "equiprobabilidad_sin_razon",
       "error": "Equiprobabilidad sin razon.",
       "ejemplo": "No lo es: los cuatro valores deberían tener la misma probabilidad"
+     },
+     {
+      "etiqueta": "esperanza_como_resultado_seguro",
+      "error": "Esperanza como resultado seguro.",
+      "ejemplo": "Que cada comprador pierde exactamente $\\$1000$"
+     },
+     {
+      "etiqueta": "ignora_el_signo_de_la_esperanza",
+      "error": "Ignora el signo de la esperanza.",
+      "ejemplo": "Que la rifa es justa, porque se puede ganar"
+     },
+     {
+      "etiqueta": "promedia_valores_sin_pesos",
+      "error": "Promedia valores sin pesos.",
+      "ejemplo": "$3$ pesos"
+     },
+     {
+      "etiqueta": "olvida_las_perdidas",
+      "error": "Olvida las perdidas.",
+      "ejemplo": "$\\frac{8}{3}$ de peso"
+     },
+     {
+      "etiqueta": "invierte_ganancias_y_perdidas",
+      "error": "Invierte ganancias y perdidas.",
+      "ejemplo": "$-\\frac{2}{3}$ de peso"
+     },
+     {
+      "etiqueta": "compara_montos_sin_probabilidades",
+      "error": "Compara montos sin probabilidades.",
+      "ejemplo": "Pierde, porque $\\$20$ millones es mucho más que $\\$300\\,000$"
+     },
+     {
+      "etiqueta": "ignora_el_pago_esperado",
+      "error": "Ignora el pago esperado.",
+      "ejemplo": "Gana $\\$300\\,000$ por póliza, porque casi nunca paga"
+     },
+     {
+      "etiqueta": "calcula_mal_el_producto",
+      "error": "Calcula mal el producto.",
+      "ejemplo": "No gana ni pierde, porque $0{,}01 \\cdot 20$ millones $= \\$300\\,000$"
      }
     ],
     "binomial y noción de normal": [
@@ -3048,6 +3313,81 @@
       "etiqueta": "regla_olvida_dividir_colas",
       "error": "Regla olvida dividir colas.",
       "ejemplo": "Se equivoca en la segunda: por encima de $90$ queda el $5\\,\\%$"
+     },
+     {
+      "etiqueta": "usa_la_regla_simetrica",
+      "error": "Usa la regla simetrica.",
+      "ejemplo": "$95\\,\\%$"
+     },
+     {
+      "etiqueta": "toma_un_solo_sigma",
+      "error": "Toma un solo sigma.",
+      "ejemplo": "$68\\,\\%$"
+     },
+     {
+      "etiqueta": "resta_en_vez_de_sumar_areas",
+      "error": "Resta en vez de sumar areas.",
+      "ejemplo": "$13{,}5\\,\\%$"
+     },
+     {
+      "etiqueta": "moda_como_probabilidad_alta",
+      "error": "Moda como probabilidad alta.",
+      "ejemplo": "Carla tiene razón en las dos cosas"
+     },
+     {
+      "etiqueta": "extremos_como_mas_probables",
+      "error": "Extremos como mas probables.",
+      "ejemplo": "Lo más probable es acertar $0$ o $10$"
+     },
+     {
+      "etiqueta": "espacio_muestral_no_equiprobable",
+      "error": "Espacio muestral no equiprobable.",
+      "ejemplo": "Todos los resultados de $0$ a $10$ son igual de probables"
+     },
+     {
+      "etiqueta": "al_menos_como_exactamente",
+      "error": "Al menos como exactamente.",
+      "ejemplo": "$0{,}384$"
+     },
+     {
+      "etiqueta": "toma_p_como_respuesta",
+      "error": "Toma p como respuesta.",
+      "ejemplo": "$0{,}800$"
+     },
+     {
+      "etiqueta": "geometrica_como_binomial",
+      "error": "Geometrica como binomial.",
+      "ejemplo": "El número de lanzamientos de una moneda hasta obtener la primera cara"
+     },
+     {
+      "etiqueta": "sin_reemplazo_como_independiente",
+      "error": "Sin reemplazo como independiente.",
+      "ejemplo": "El número de bolas rojas al sacar $5$ sin reemplazo de una urna con $4$ rojas y $6$ azules"
+     },
+     {
+      "etiqueta": "continua_como_conteo",
+      "error": "Continua como conteo.",
+      "ejemplo": "La estatura de un estudiante elegido al azar"
+     },
+     {
+      "etiqueta": "usa_las_dos_colas",
+      "error": "Usa las dos colas.",
+      "ejemplo": "El $5\\,\\%$ sacó más que Pedro"
+     },
+     {
+      "etiqueta": "invierte_la_cola",
+      "error": "Invierte la cola.",
+      "ejemplo": "El $97{,}5\\,\\%$ sacó más que Pedro"
+     },
+     {
+      "etiqueta": "puntos_como_porcentaje",
+      "error": "Puntos como porcentaje.",
+      "ejemplo": "El $20\\,\\%$ sacó más que Pedro, porque está $20$ puntos arriba"
+     },
+     {
+      "etiqueta": "olvida_los_fracasos",
+      "error": "Olvida los fracasos.",
+      "ejemplo": "$0{,}36$"
      }
     ]
    }

@@ -110,3 +110,15 @@ def test_spec008_es_every_subtopic_has_its_ficha():
         for topic, subtopics in MAPS[course.course][1].items():
             for subtopic in subtopics:
                 assert (course.course, topic, subtopic) in covered, (topic, subtopic)
+
+
+@pytest.mark.parametrize("course", [c.course for c in COURSES])
+def test_spec008_es_no_subtopic_is_mostly_routine(course):
+    """FR-110: in every subtopic at most half of the live items carry the routine tag."""
+    count, routine = Counter(), Counter()
+    for item in _bank(course):
+        if not item.get("retired"):
+            count[item["subtopic"]] += 1
+            routine[item["subtopic"]] += DEMAND_TAGS["rutina"] in item["tags"]
+    for subtopic, n in count.items():
+        assert 2 * routine[subtopic] <= n, (subtopic, routine[subtopic], n)

@@ -1076,6 +1076,142 @@
         ]
     },
     {
+        "id": "ES10-49711f1ae5",
+        "content": "Se lanzan dos dados y se suman los puntos. Ana razona: «las sumas posibles son $11$ (de $2$ a $12$), así que la probabilidad de que la suma sea $7$ es $\\frac{1}{11}$». ¿Qué es correcto?",
+        "difficulty": 1000,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "espacio muestral y probabilidad clásica",
+        "options": [
+            "Ana tiene razón: $P = \\frac{1}{11}$",
+            "Ana se equivoca: $P = \\frac{7}{36}$, porque la suma es $7$",
+            "Ana se equivoca: solo hay una forma de sumar $7$, $P = \\frac{1}{36}$",
+            "Ana se equivoca: las $11$ sumas no son igual de probables; $P = \\frac{6}{36} = \\frac{1}{6}$"
+        ],
+        "correct_option": "Ana se equivoca: las $11$ sumas no son igual de probables; $P = \\frac{6}{36} = \\frac{1}{6}$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-b12b75a591",
+        "content": "En una urna solo hay bolas rojas y azules, y hay el triple de azules que de rojas. Si se saca una bola al azar, ¿cuál es la probabilidad de que sea roja?",
+        "difficulty": 950,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "espacio muestral y probabilidad clásica",
+        "options": [
+            "$\\frac{1}{4}$",
+            "$\\frac{3}{4}$",
+            "$\\frac{1}{2}$",
+            "$\\frac{1}{3}$"
+        ],
+        "correct_option": "$\\frac{1}{4}$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES10-fed2ebd918",
+        "content": "Se lanzan tres monedas. ¿Cuál afirmación es verdadera?",
+        "difficulty": 1050,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "espacio muestral y probabilidad clásica",
+        "options": [
+            "Los resultados «0, 1, 2 o 3 caras» tienen probabilidad $\\frac{1}{4}$ cada uno",
+            "Obtener exactamente dos caras tiene probabilidad $\\frac{2}{3}$",
+            "Obtener exactamente dos caras ($\\frac{3}{8}$) es más probable que obtener tres caras ($\\frac{1}{8}$)",
+            "La probabilidad de obtener al menos una cara es $\\frac{1}{2}$"
+        ],
+        "correct_option": "Obtener exactamente dos caras ($\\frac{3}{8}$) es más probable que obtener tres caras ($\\frac{1}{8}$)",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES10-4287c180cc",
+        "content": "Luis y Marta lanzan dos dados y multiplican los puntos: Luis gana si el producto es par y Marta si es impar. Luis dice que el juego es justo porque entre $1$ y $6$ hay tantos pares como impares. ¿Es justo?",
+        "difficulty": 1150,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "espacio muestral y probabilidad clásica",
+        "options": [
+            "No: el producto es impar solo si ambos dados son impares, $P = \\frac{9}{36} = \\frac{1}{4}$; Luis gana con $\\frac{3}{4}$",
+            "No: Marta gana con probabilidad $\\frac{3}{4}$",
+            "No: $P(\\text{par}) = \\frac{1}{2} + \\frac{1}{2} = 1$, Luis siempre gana",
+            "Sí: cada uno gana con probabilidad $\\frac{1}{2}$"
+        ],
+        "correct_option": "No: el producto es impar solo si ambos dados son impares, $P = \\frac{9}{36} = \\frac{1}{4}$; Luis gana con $\\frac{3}{4}$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-e08d550675",
+        "content": "Se escoge al azar un número entero de dos cifras (de $10$ a $99$). ¿Cuál es la probabilidad de que sus dos cifras sean iguales?",
+        "difficulty": 1100,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "espacio muestral y probabilidad clásica",
+        "options": [
+            "$\\frac{1}{81}$",
+            "$\\frac{1}{10}$",
+            "$\\frac{1}{11}$",
+            "$\\frac{1}{9}$"
+        ],
+        "correct_option": "$\\frac{1}{10}$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES10-2d23c8bc31",
+        "content": "Una ruleta tiene $8$ sectores iguales numerados del $1$ al $8$. ¿Qué evento tiene la misma probabilidad que «sale un número mayor que $5$»?",
+        "difficulty": 900,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "espacio muestral y probabilidad clásica",
+        "options": [
+            "Sale un número menor que $5$",
+            "Sale un número par",
+            "Sale el $6$ o el $7$",
+            "Sale un número impar menor que $6$"
+        ],
+        "correct_option": "Sale un número impar menor que $6$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES10-6ef982a3dd",
+        "content": "En un curso de $40$ estudiantes, $18$ juegan fútbol, $15$ juegan baloncesto y $7$ juegan ambos. Un estudiante calcula $P(\\text{fútbol o baloncesto}) = \\frac{33}{40}$. ¿Qué es correcto?",
+        "difficulty": 1100,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "unión, complemento y diagramas de Venn",
+        "options": [
+            "Cuenta dos veces a los $7$ que juegan ambos; $P = \\frac{26}{40}$",
+            "Debió contar solo a los de ambos: $P = \\frac{7}{40}$",
+            "Debió restar $7$ dos veces: $P = \\frac{19}{40}$",
+            "No hay error: $P = \\frac{33}{40}$"
+        ],
+        "correct_option": "Cuenta dos veces a los $7$ que juegan ambos; $P = \\frac{26}{40}$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-52d2aeadf1",
+        "content": "La probabilidad de que llueva el sábado es $0{,}3$, la de que llueva el domingo es $0{,}4$ y la de que llueva los dos días es $0{,}12$. ¿Cuál es la probabilidad de que no llueva ningún día del fin de semana?",
+        "difficulty": 1150,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "unión, complemento y diagramas de Venn",
+        "options": [
+            "$0{,}58$",
+            "$0{,}88$",
+            "$0{,}42$",
+            "$0{,}30$"
+        ],
+        "correct_option": "$0{,}42$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
         "id": "ES10-93e54df089",
         "content": "Los datos ordenados son $3,\\ 5,\\ 7,\\ 8,\\ 9,\\ 11,\\ 12,\\ 15$. Con el método de las mitades (Q1 es la mediana de la mitad inferior y Q3 la de la mitad superior), ¿cuáles son el primer y el tercer cuartil?",
         "difficulty": 850,

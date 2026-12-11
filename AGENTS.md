@@ -817,7 +817,8 @@ regenerating: `python scripts/build_olympiad_bank.py` (the olympiads copy these 
 them by hand: the copies listed in `items/source/estadistica_10_11/copias.json` (items of
 `saber11_matematicas` and `probabilidad`, id `ES<g>-<source id>`; the source courses keep theirs)
 and the new questions of `items/source/estadistica_10_11/nuevos/*.json` (id `ES<g>-<hash>`). Every
-item carries one demand tag. Their fichas are `E10.xx`/`E11.xx` in `Implementacion/fichas_10_11/`.
+item carries one demand tag, at most half routine per subtopic. Their fichas are `E10.xx`/`E11.xx`
+in `Implementacion/fichas_10_11/`; their trail reads the statistics map's § 3 (`api/ruta.py`).
 Blocks: `Universidad` · `Colegio` · `Concursos` · `Semillero`.
 
 **Olympiad courses** (spec 008 O, 2027 municipal olympiad): «Olimpiada 6.°» … «Olimpiada 11.°»,

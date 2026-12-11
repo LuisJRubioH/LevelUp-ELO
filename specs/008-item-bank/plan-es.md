@@ -4,7 +4,7 @@
 
 The 10.° and 11.° curricula keep statistics apart (map [S4]); no course held it. ES opens two
 Colegio courses on the closed lists of `Implementacion/MAPA_ESTADISTICA_10_11.md`, copies the 107
-fitting items of `saber11_matematicas` and `probabilidad`, writes the 103 the map lists as missing,
+fitting items of `saber11_matematicas` and `probabilidad`, writes the 103 the map lists as missing plus 29 non-routine ones,
 and adds one ficha per subtopic. Both banks are a generator's output, as TG, PC and SM.
 
 ## Constitution Check (1.2.0)
@@ -28,4 +28,7 @@ and adds one ficha per subtopic. Both banks are a generator's output, as TG, PC 
   `items/assets/estadistica/`.
 - **Fichas**: `fichas.py` accepts the ids E10/E11 and the two course names; the errors join the
   catalogue `catalogo_errores_10_11.json`.
-- **No route**: the trail reads `MAPA_CONTENIDO_10_11.md` only; the generic course map serves.
+- **Route** (FR-109): `parse_route(text, STATISTICS_SECTIONS)` reads the statistics map's § 3,
+  same shape as the other map's; `api/ruta.py` merges both maps and lists the two courses in
+  `ROUTE_COURSES`. No screen change: the course map draws the trail whenever the API sends one.
+- **Routine** (FR-110): 29 more new questions, none routine, where the copies passed half.

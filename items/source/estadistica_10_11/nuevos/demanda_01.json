@@ -1,0 +1,672 @@
+{
+  "_nota": "Spec 008 ES: preguntas nuevas del mapa de Estadística (planeador, 2026-12-11). Subtemas: E10.P1, E10.P4, E11.P2, E11.P3, E11.P4, E11.T1, E11.T2",
+  "items": [
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Probabilidad y experimentos aleatorios",
+      "subtopic": "espacio muestral y probabilidad clásica",
+      "content": "Se lanzan dos dados y se suman los puntos. Ana razona: «las sumas posibles son $11$ (de $2$ a $12$), así que la probabilidad de que la suma sea $7$ es $\\frac{1}{11}$». ¿Qué es correcto?",
+      "options": [
+        "Ana tiene razón: $P = \\frac{1}{11}$",
+        "Ana se equivoca: $P = \\frac{7}{36}$, porque la suma es $7$",
+        "Ana se equivoca: solo hay una forma de sumar $7$, $P = \\frac{1}{36}$",
+        "Ana se equivoca: las $11$ sumas no son igual de probables; $P = \\frac{6}{36} = \\frac{1}{6}$"
+      ],
+      "correct_option": "Ana se equivoca: las $11$ sumas no son igual de probables; $P = \\frac{6}{36} = \\frac{1}{6}$",
+      "difficulty": 1000,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Ana tiene razón: $P = \\frac{1}{11}$": "espacio_muestral_no_equiprobable",
+        "Ana se equivoca: solo hay una forma de sumar $7$, $P = \\frac{1}{36}$": "cuenta_un_solo_caso_favorable",
+        "Ana se equivoca: $P = \\frac{7}{36}$, porque la suma es $7$": "usa_el_valor_como_numero_de_casos"
+      },
+      "solucion": "Los 36 pares (dado 1, dado 2) son igual de probables; la suma 7 sale con (1,6),(2,5),(3,4),(4,3),(5,2),(6,1): 6/36 = 1/6. Las 11 sumas no son equiprobables (2 sale de una sola forma).",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Probabilidad y experimentos aleatorios",
+      "subtopic": "espacio muestral y probabilidad clásica",
+      "content": "En una urna solo hay bolas rojas y azules, y hay el triple de azules que de rojas. Si se saca una bola al azar, ¿cuál es la probabilidad de que sea roja?",
+      "options": [
+        "$\\frac{1}{4}$",
+        "$\\frac{3}{4}$",
+        "$\\frac{1}{2}$",
+        "$\\frac{1}{3}$"
+      ],
+      "correct_option": "$\\frac{1}{4}$",
+      "difficulty": 950,
+      "demanda": "modelacion",
+      "distractores": {
+        "$\\frac{1}{3}$": "razon_como_probabilidad",
+        "$\\frac{3}{4}$": "complemento_en_vez_del_evento",
+        "$\\frac{1}{2}$": "espacio_muestral_no_equiprobable"
+      },
+      "solucion": "Si hay r rojas hay 3r azules: 4r bolas en total, P(roja) = r/4r = 1/4. La razón 1 : 3 no es la probabilidad 1/3.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Probabilidad y experimentos aleatorios",
+      "subtopic": "espacio muestral y probabilidad clásica",
+      "content": "Se lanzan tres monedas. ¿Cuál afirmación es verdadera?",
+      "options": [
+        "Los resultados «0, 1, 2 o 3 caras» tienen probabilidad $\\frac{1}{4}$ cada uno",
+        "Obtener exactamente dos caras tiene probabilidad $\\frac{2}{3}$",
+        "Obtener exactamente dos caras ($\\frac{3}{8}$) es más probable que obtener tres caras ($\\frac{1}{8}$)",
+        "La probabilidad de obtener al menos una cara es $\\frac{1}{2}$"
+      ],
+      "correct_option": "Obtener exactamente dos caras ($\\frac{3}{8}$) es más probable que obtener tres caras ($\\frac{1}{8}$)",
+      "difficulty": 1050,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Los resultados «0, 1, 2 o 3 caras» tienen probabilidad $\\frac{1}{4}$ cada uno": "espacio_muestral_no_equiprobable",
+        "La probabilidad de obtener al menos una cara es $\\frac{1}{2}$": "complemento_mal_calculado",
+        "Obtener exactamente dos caras tiene probabilidad $\\frac{2}{3}$": "cuenta_caras_como_casos_posibles"
+      },
+      "solucion": "El espacio muestral tiene 8 resultados igual de probables. Dos caras: CCS, CSC, SCC → 3/8; tres caras: CCC → 1/8. Al menos una cara: 1 − 1/8 = 7/8.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Probabilidad y experimentos aleatorios",
+      "subtopic": "espacio muestral y probabilidad clásica",
+      "content": "Luis y Marta lanzan dos dados y multiplican los puntos: Luis gana si el producto es par y Marta si es impar. Luis dice que el juego es justo porque entre $1$ y $6$ hay tantos pares como impares. ¿Es justo?",
+      "options": [
+        "No: el producto es impar solo si ambos dados son impares, $P = \\frac{9}{36} = \\frac{1}{4}$; Luis gana con $\\frac{3}{4}$",
+        "No: Marta gana con probabilidad $\\frac{3}{4}$",
+        "No: $P(\\text{par}) = \\frac{1}{2} + \\frac{1}{2} = 1$, Luis siempre gana",
+        "Sí: cada uno gana con probabilidad $\\frac{1}{2}$"
+      ],
+      "correct_option": "No: el producto es impar solo si ambos dados son impares, $P = \\frac{9}{36} = \\frac{1}{4}$; Luis gana con $\\frac{3}{4}$",
+      "difficulty": 1150,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Sí: cada uno gana con probabilidad $\\frac{1}{2}$": "espacio_muestral_no_equiprobable",
+        "No: Marta gana con probabilidad $\\frac{3}{4}$": "complemento_en_vez_del_evento",
+        "No: $P(\\text{par}) = \\frac{1}{2} + \\frac{1}{2} = 1$, Luis siempre gana": "suma_en_vez_de_multiplicar"
+      },
+      "solucion": "Producto impar ⇔ los dos dados impares: 3·3 = 9 de 36 pares, P = 1/4. Producto par: 27/36 = 3/4. Que haya tres pares y tres impares en cada dado no hace equiprobables los productos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Probabilidad y experimentos aleatorios",
+      "subtopic": "espacio muestral y probabilidad clásica",
+      "content": "Se escoge al azar un número entero de dos cifras (de $10$ a $99$). ¿Cuál es la probabilidad de que sus dos cifras sean iguales?",
+      "options": [
+        "$\\frac{1}{81}$",
+        "$\\frac{1}{10}$",
+        "$\\frac{1}{11}$",
+        "$\\frac{1}{9}$"
+      ],
+      "correct_option": "$\\frac{1}{10}$",
+      "difficulty": 1100,
+      "demanda": "modelacion",
+      "distractores": {
+        "$\\frac{1}{11}$": "cuenta_mal_los_casos_posibles",
+        "$\\frac{1}{9}$": "cuenta_un_caso_favorable_de_mas",
+        "$\\frac{1}{81}$": "multiplica_en_vez_de_contar"
+      },
+      "solucion": "De 10 a 99 hay 90 números; con cifras iguales: 11, 22, …, 99, que son 9. P = 9/90 = 1/10. Contar 99 posibles da 1/11; contar el 00 da 10/90 = 1/9.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Probabilidad y experimentos aleatorios",
+      "subtopic": "espacio muestral y probabilidad clásica",
+      "content": "Una ruleta tiene $8$ sectores iguales numerados del $1$ al $8$. ¿Qué evento tiene la misma probabilidad que «sale un número mayor que $5$»?",
+      "options": [
+        "Sale un número menor que $5$",
+        "Sale un número par",
+        "Sale el $6$ o el $7$",
+        "Sale un número impar menor que $6$"
+      ],
+      "correct_option": "Sale un número impar menor que $6$",
+      "difficulty": 900,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Sale un número menor que $5$": "borde_del_intervalo_mal_contado",
+        "Sale un número par": "mitad_como_probabilidad_por_defecto",
+        "Sale el $6$ o el $7$": "cuenta_casos_de_menos"
+      },
+      "solucion": "Mayor que 5: {6, 7, 8}, P = 3/8. Impar menor que 6: {1, 3, 5}, también 3/8. Menor que 5 tiene 4 casos, par tiene 4, y «6 o 7» tiene 2.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Probabilidad y experimentos aleatorios",
+      "subtopic": "unión, complemento y diagramas de Venn",
+      "content": "En un curso de $40$ estudiantes, $18$ juegan fútbol, $15$ juegan baloncesto y $7$ juegan ambos. Un estudiante calcula $P(\\text{fútbol o baloncesto}) = \\frac{33}{40}$. ¿Qué es correcto?",
+      "options": [
+        "Cuenta dos veces a los $7$ que juegan ambos; $P = \\frac{26}{40}$",
+        "Debió contar solo a los de ambos: $P = \\frac{7}{40}$",
+        "Debió restar $7$ dos veces: $P = \\frac{19}{40}$",
+        "No hay error: $P = \\frac{33}{40}$"
+      ],
+      "correct_option": "Cuenta dos veces a los $7$ que juegan ambos; $P = \\frac{26}{40}$",
+      "difficulty": 1100,
+      "demanda": "argumentacion",
+      "distractores": {
+        "No hay error: $P = \\frac{33}{40}$": "suma_sin_restar_interseccion",
+        "Debió restar $7$ dos veces: $P = \\frac{19}{40}$": "resta_dos_veces_la_interseccion",
+        "Debió contar solo a los de ambos: $P = \\frac{7}{40}$": "union_como_interseccion"
+      },
+      "solucion": "18 + 15 cuenta dos veces a los 7 de ambos deportes: n(F∪B) = 18 + 15 − 7 = 26, P = 26/40.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Probabilidad y experimentos aleatorios",
+      "subtopic": "unión, complemento y diagramas de Venn",
+      "content": "La probabilidad de que llueva el sábado es $0{,}3$, la de que llueva el domingo es $0{,}4$ y la de que llueva los dos días es $0{,}12$. ¿Cuál es la probabilidad de que no llueva ningún día del fin de semana?",
+      "options": [
+        "$0{,}58$",
+        "$0{,}88$",
+        "$0{,}42$",
+        "$0{,}30$"
+      ],
+      "correct_option": "$0{,}42$",
+      "difficulty": 1150,
+      "demanda": "modelacion",
+      "distractores": {
+        "$0{,}88$": "complemento_de_la_interseccion",
+        "$0{,}30$": "suma_sin_restar_interseccion",
+        "$0{,}58$": "da_la_union_y_no_su_complemento"
+      },
+      "solucion": "P(llueve algún día) = 0,3 + 0,4 − 0,12 = 0,58; ningún día es su complemento: 1 − 0,58 = 0,42.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Técnicas de conteo",
+      "subtopic": "permutaciones",
+      "content": "¿De cuántas maneras pueden sentarse $5$ personas alrededor de una mesa redonda, si dos arreglos que se obtienen girando la mesa se consideran el mismo?",
+      "options": [
+        "$60$",
+        "$24$",
+        "$25$",
+        "$120$"
+      ],
+      "correct_option": "$24$",
+      "difficulty": 1150,
+      "demanda": "modelacion",
+      "distractores": {
+        "$120$": "circular_como_lineal",
+        "$60$": "divide_por_reflexion_sin_que_se_pida",
+        "$25$": "multiplica_en_vez_de_factorial"
+      },
+      "solucion": "En fila serían 5! = 120; cada arreglo circular aparece 5 veces (una por giro): 120/5 = 4! = 24.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Técnicas de conteo",
+      "subtopic": "permutaciones",
+      "content": "Para contar las «palabras» de $3$ letras distintas que se forman con las letras $A, B, C, D, E$, Sofía calcula $\\binom{5}{3} = 10$. ¿Es correcto?",
+      "options": [
+        "Sí: son $10$",
+        "No: el orden importa ($ABC \\neq CBA$), son $5 \\cdot 4 \\cdot 3 = 60$",
+        "No: son $5! = 120$",
+        "No: son $5^3 = 125$"
+      ],
+      "correct_option": "No: el orden importa ($ABC \\neq CBA$), son $5 \\cdot 4 \\cdot 3 = 60$",
+      "difficulty": 1000,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Sí: son $10$": "permutacion_como_combinacion",
+        "No: son $5^3 = 125$": "permite_repeticion_sin_que_se_pida",
+        "No: son $5! = 120$": "usa_todos_los_elementos"
+      },
+      "solucion": "Una palabra es una ordenación: 5 opciones para la primera letra, 4 para la segunda, 3 para la tercera: 60. C(5,3) cuenta grupos sin orden; cada grupo da 3! = 6 palabras.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Técnicas de conteo",
+      "subtopic": "permutaciones",
+      "content": "¿Cuál de estas situaciones se cuenta con $\\dfrac{6!}{2!\\,2!}$?",
+      "options": [
+        "Las ordenaciones de las letras de la palabra TATUAR",
+        "Las formas de elegir $2$ personas de $6$ para un comité",
+        "Las formas de repartir $6$ libros distintos entre $2$ personas",
+        "Las ordenaciones de las letras de la palabra CAMINO"
+      ],
+      "correct_option": "Las ordenaciones de las letras de la palabra TATUAR",
+      "difficulty": 1100,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Las ordenaciones de las letras de la palabra CAMINO": "divide_por_repetidos_que_no_hay",
+        "Las formas de elegir $2$ personas de $6$ para un comité": "confunde_formula_de_combinacion",
+        "Las formas de repartir $6$ libros distintos entre $2$ personas": "reparto_como_permutacion"
+      },
+      "solucion": "TATUAR tiene 6 letras con la T dos veces y la A dos veces: 6!/(2!·2!) = 180. CAMINO no repite letras (6!), el comité es 6!/(2!·4!) y el reparto es 2⁶.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Técnicas de conteo",
+      "subtopic": "permutaciones",
+      "content": "¿Cuántos números de $4$ cifras distintas se pueden formar con los dígitos $0, 1, 2, 3, 4$? (Un número no empieza por $0$.)",
+      "options": [
+        "$120$",
+        "$96$",
+        "$24$",
+        "$625$"
+      ],
+      "correct_option": "$96$",
+      "difficulty": 1150,
+      "demanda": "modelacion",
+      "distractores": {
+        "$120$": "permite_cero_inicial",
+        "$625$": "permite_repeticion_sin_que_se_pida",
+        "$24$": "olvida_el_cero"
+      },
+      "solucion": "Primera cifra: 4 opciones (no 0); luego quedan 4, 3 y 2: 4·4·3·2 = 96. Sin la restricción serían 5·4·3·2 = 120.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Técnicas de conteo",
+      "subtopic": "permutaciones",
+      "content": "En una carrera de $8$ corredores, Juan dice que hay $8 \\cdot 7 \\cdot 6 = 336$ podios posibles (oro, plata y bronce) y Pedro dice que hay $56$. ¿Quién tiene razón?",
+      "options": [
+        "Ninguno: son $8^3 = 512$",
+        "Pedro: en un podio el orden no importa",
+        "Juan: el podio distingue oro, plata y bronce; $56$ cuenta grupos de tres sin orden",
+        "Ninguno: son $8! = 40\\,320$"
+      ],
+      "correct_option": "Juan: el podio distingue oro, plata y bronce; $56$ cuenta grupos de tres sin orden",
+      "difficulty": 950,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Pedro: en un podio el orden no importa": "permutacion_como_combinacion",
+        "Ninguno: son $8^3 = 512$": "permite_repeticion_sin_que_se_pida",
+        "Ninguno: son $8! = 40\\,320$": "usa_todos_los_elementos"
+      },
+      "solucion": "Oro: 8 opciones, plata: 7, bronce: 6 → 336. Pedro calcula C(8,3) = 56, que ignora quién queda en cada puesto.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Técnicas de conteo",
+      "subtopic": "permutaciones",
+      "content": "Se colocan en un estante $4$ libros distintos de matemáticas y $3$ libros distintos de historia, de modo que los de cada materia queden juntos. ¿De cuántas maneras se puede hacer?",
+      "options": [
+        "$144$",
+        "$12$",
+        "$288$",
+        "$5040$"
+      ],
+      "correct_option": "$288$",
+      "difficulty": 1200,
+      "demanda": "modelacion",
+      "distractores": {
+        "$144$": "olvida_ordenar_los_bloques",
+        "$5040$": "ignora_la_condicion",
+        "$12$": "multiplica_las_cantidades"
+      },
+      "solucion": "Los dos bloques se ordenan de 2! formas; dentro de cada bloque, 4! y 3!: 2·24·6 = 288. Sin la condición serían 7! = 5040.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Técnicas de conteo",
+      "subtopic": "combinaciones",
+      "content": "Sin hacer cuentas, ¿por qué $\\binom{10}{3} = \\binom{10}{7}$?",
+      "options": [
+        "No son iguales: $\\binom{10}{3} = 120$ y $\\binom{10}{7} = 720$",
+        "Porque elegir los $3$ que entran es lo mismo que elegir los $7$ que quedan fuera",
+        "Porque el orden no importa, así que se puede cambiar $3$ por $7$",
+        "Porque $3 + 7 = 10$ y la fórmula suma los índices"
+      ],
+      "correct_option": "Porque elegir los $3$ que entran es lo mismo que elegir los $7$ que quedan fuera",
+      "difficulty": 1000,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Porque $3 + 7 = 10$ y la fórmula suma los índices": "justifica_con_coincidencia_numerica",
+        "Porque el orden no importa, así que se puede cambiar $3$ por $7$": "confunde_simetria_con_orden",
+        "No son iguales: $\\binom{10}{3} = 120$ y $\\binom{10}{7} = 720$": "combinacion_cuenta_el_orden"
+      },
+      "solucion": "Cada grupo de 3 elegidos determina el grupo de 7 no elegidos y viceversa: hay tantos de uno como del otro, 120. 720 = 10·9·8 cuenta ordenaciones.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Técnicas de conteo",
+      "subtopic": "combinaciones",
+      "content": "Se elige un comité de $4$ personas entre $6$ mujeres y $5$ hombres, con al menos $3$ mujeres. ¿Cuántos comités hay?",
+      "options": [
+        "$330$",
+        "$15$",
+        "$115$",
+        "$100$"
+      ],
+      "correct_option": "$115$",
+      "difficulty": 1200,
+      "demanda": "modelacion",
+      "distractores": {
+        "$100$": "olvida_un_caso_del_al_menos",
+        "$15$": "al_menos_como_exactamente",
+        "$330$": "ignora_la_condicion"
+      },
+      "solucion": "Exactamente 3 mujeres: C(6,3)·C(5,1) = 20·5 = 100; 4 mujeres: C(6,4) = 15. Total 115. Sin condición, C(11,4) = 330.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Técnicas de conteo",
+      "subtopic": "combinaciones",
+      "content": "Para ir de la esquina $A$ a la esquina $B$ de una cuadrícula hay que dar $5$ pasos a la derecha y $3$ hacia arriba, en cualquier orden. ¿Por qué el número de caminos es $\\binom{8}{3}$?",
+      "options": [
+        "Porque los $5$ pasos a la derecha se pueden ordenar entre sí",
+        "Porque cada camino queda determinado por cuáles $3$ de los $8$ pasos son hacia arriba",
+        "Porque cada subida tiene $2$ opciones: $2^3$",
+        "Porque se eligen $3$ casillas entre $8$ de la cuadrícula"
+      ],
+      "correct_option": "Porque cada camino queda determinado por cuáles $3$ de los $8$ pasos son hacia arriba",
+      "difficulty": 1100,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Porque se eligen $3$ casillas entre $8$ de la cuadrícula": "modelo_mal_identificado",
+        "Porque cada subida tiene $2$ opciones: $2^3$": "cuenta_opciones_por_paso",
+        "Porque los $5$ pasos a la derecha se pueden ordenar entre sí": "ordena_pasos_identicos"
+      },
+      "solucion": "Un camino es una sucesión de 8 pasos con 3 «arriba» y 5 «derecha»; basta decir en qué posiciones van las subidas: C(8,3) = 56. Los pasos a la derecha son idénticos entre sí.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Técnicas de conteo",
+      "subtopic": "combinaciones",
+      "content": "En una reunión de $12$ personas, cada una saluda de mano una vez a cada una de las demás. ¿Cuántos saludos hay?",
+      "options": [
+        "$132$",
+        "$144$",
+        "$24$",
+        "$66$"
+      ],
+      "correct_option": "$66$",
+      "difficulty": 950,
+      "demanda": "modelacion",
+      "distractores": {
+        "$132$": "combinacion_cuenta_el_orden",
+        "$144$": "incluye_saludarse_a_si_mismo",
+        "$24$": "cuenta_dos_por_persona"
+      },
+      "solucion": "Un saludo es un par sin orden de personas: C(12,2) = 12·11/2 = 66. 12·11 = 132 cuenta cada saludo dos veces.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Técnicas de conteo",
+      "subtopic": "combinaciones",
+      "content": "Para una pizza se escogen $3$ ingredientes distintos entre $8$. Ana calcula $8 \\cdot 7 \\cdot 6 = 336$ pizzas y Beto calcula $336 / 6 = 56$. ¿Quién tiene razón?",
+      "options": [
+        "Ninguno: son $336 / 3 = 112$",
+        "Beto: cada pizza aparece $3! = 6$ veces en el conteo de Ana",
+        "Ana: cada orden de los ingredientes da una pizza distinta",
+        "Ninguno: son $8^3 = 512$"
+      ],
+      "correct_option": "Beto: cada pizza aparece $3! = 6$ veces en el conteo de Ana",
+      "difficulty": 1050,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Ana: cada orden de los ingredientes da una pizza distinta": "combinacion_cuenta_el_orden",
+        "Ninguno: son $8^3 = 512$": "permite_repeticion_sin_que_se_pida",
+        "Ninguno: son $336 / 3 = 112$": "divide_entre_k_y_no_k_factorial"
+      },
+      "solucion": "Ana cuenta ordenaciones; los mismos 3 ingredientes en otro orden son la misma pizza, y cada grupo se cuenta 3! = 6 veces: 336/6 = C(8,3) = 56.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Probabilidad condicional y variable aleatoria",
+      "subtopic": "independencia",
+      "content": "En un colegio, la probabilidad de que un estudiante practique deporte es $0{,}4$, la de que use gafas es $0{,}25$ y la de que practique deporte y use gafas es $0{,}1$. ¿Son independientes «practica deporte» y «usa gafas»?",
+      "options": [
+        "No, porque $0{,}4 + 0{,}25 \\neq 0{,}1$",
+        "Sí, porque $P(A \\cap B) = P(A) \\cdot P(B) = 0{,}1$",
+        "No, porque hay estudiantes que cumplen ambos (no son excluyentes)",
+        "No se puede saber sin conocer $P(A \\mid B)$"
+      ],
+      "correct_option": "Sí, porque $P(A \\cap B) = P(A) \\cdot P(B) = 0{,}1$",
+      "difficulty": 1100,
+      "demanda": "argumentacion",
+      "distractores": {
+        "No, porque hay estudiantes que cumplen ambos (no son excluyentes)": "independientes_como_excluyentes",
+        "No, porque $0{,}4 + 0{,}25 \\neq 0{,}1$": "suma_en_vez_de_multiplicar",
+        "No se puede saber sin conocer $P(A \\mid B)$": "ignora_que_los_datos_bastan"
+      },
+      "solucion": "0,4 · 0,25 = 0,1 = P(A∩B), así que son independientes; equivalentemente P(A|B) = 0,1/0,25 = 0,4 = P(A). Que compartan estudiantes es lo esperable en eventos independientes.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Probabilidad condicional y variable aleatoria",
+      "subtopic": "variable aleatoria y valor esperado",
+      "content": "Un boleto de rifa cuesta $\\$2000$ y da probabilidad $\\frac{1}{500}$ de ganar $\\$500\\,000$. La ganancia esperada por boleto es $-\\$1000$. ¿Qué significa?",
+      "options": [
+        "Que la rifa es justa, porque se puede ganar",
+        "Que, en promedio sobre muchos boletos, se pierden $\\$1000$ por boleto",
+        "Que cada comprador pierde exactamente $\\$1000$",
+        "Que el resultado más probable es perder $\\$1000$"
+      ],
+      "correct_option": "Que, en promedio sobre muchos boletos, se pierden $\\$1000$ por boleto",
+      "difficulty": 1050,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Que cada comprador pierde exactamente $\\$1000$": "esperanza_como_resultado_seguro",
+        "Que el resultado más probable es perder $\\$1000$": "esperanza_como_moda",
+        "Que la rifa es justa, porque se puede ganar": "ignora_el_signo_de_la_esperanza"
+      },
+      "solucion": "E = 500 000·(1/500) − 2000 = 1000 − 2000 = −1000. Ningún comprador pierde 1000: pierde 2000 (lo más probable) o gana 498 000; −1000 es el promedio a la larga.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Probabilidad condicional y variable aleatoria",
+      "subtopic": "variable aleatoria y valor esperado",
+      "content": "En un juego se lanza un dado: si sale $6$ ganas $\\$10$, si sale $4$ o $5$ ganas $\\$3$, y si sale $1$, $2$ o $3$ pagas $\\$4$. ¿Cuál es la ganancia esperada por jugada?",
+      "options": [
+        "$-\\frac{2}{3}$ de peso",
+        "$\\frac{8}{3}$ de peso",
+        "$3$ pesos",
+        "$\\frac{2}{3}$ de peso"
+      ],
+      "correct_option": "$\\frac{2}{3}$ de peso",
+      "difficulty": 1150,
+      "demanda": "modelacion",
+      "distractores": {
+        "$3$ pesos": "promedia_valores_sin_pesos",
+        "$\\frac{8}{3}$ de peso": "olvida_las_perdidas",
+        "$-\\frac{2}{3}$ de peso": "invierte_ganancias_y_perdidas"
+      },
+      "solucion": "E = 10·(1/6) + 3·(2/6) − 4·(3/6) = (10 + 6 − 12)/6 = 4/6 = 2/3. Promediar 10, 3 y −4 sin pesos da 3.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Probabilidad condicional y variable aleatoria",
+      "subtopic": "variable aleatoria y valor esperado",
+      "content": "Una aseguradora cobra $\\$300\\,000$ por una póliza que paga $\\$20$ millones con probabilidad $0{,}01$. ¿Qué afirmación es correcta?",
+      "options": [
+        "Gana $\\$300\\,000$ por póliza, porque casi nunca paga",
+        "Gana en promedio $\\$100\\,000$ por póliza, aunque pierda con algunos clientes",
+        "Pierde, porque $\\$20$ millones es mucho más que $\\$300\\,000$",
+        "No gana ni pierde, porque $0{,}01 \\cdot 20$ millones $= \\$300\\,000$"
+      ],
+      "correct_option": "Gana en promedio $\\$100\\,000$ por póliza, aunque pierda con algunos clientes",
+      "difficulty": 1100,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Pierde, porque $\\$20$ millones es mucho más que $\\$300\\,000$": "compara_montos_sin_probabilidades",
+        "Gana $\\$300\\,000$ por póliza, porque casi nunca paga": "ignora_el_pago_esperado",
+        "No gana ni pierde, porque $0{,}01 \\cdot 20$ millones $= \\$300\\,000$": "calcula_mal_el_producto"
+      },
+      "solucion": "Pago esperado: 0,01 · 20 000 000 = 200 000. Ganancia esperada por póliza: 300 000 − 200 000 = 100 000. Con el cliente que cobra pierde 19,7 millones.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Probabilidad condicional y variable aleatoria",
+      "subtopic": "binomial y noción de normal",
+      "content": "Las estaturas de un grupo siguen aproximadamente una distribución normal con media $160$ cm y desviación estándar $8$ cm. Según la regla $68$–$95$–$99{,}7$, ¿qué porcentaje del grupo mide entre $152$ y $176$ cm?",
+      "options": [
+        "$68\\,\\%$",
+        "$13{,}5\\,\\%$",
+        "$81{,}5\\,\\%$",
+        "$95\\,\\%$"
+      ],
+      "correct_option": "$81{,}5\\,\\%$",
+      "difficulty": 1200,
+      "demanda": "modelacion",
+      "distractores": {
+        "$95\\,\\%$": "usa_la_regla_simetrica",
+        "$68\\,\\%$": "toma_un_solo_sigma",
+        "$13{,}5\\,\\%$": "resta_en_vez_de_sumar_areas"
+      },
+      "solucion": "152 = 160 − 8 (una desviación abajo) y 176 = 160 + 2·8 (dos arriba). De −1σ a la media: 68/2 = 34 %; de la media a +2σ: 95/2 = 47,5 %. Total 81,5 %.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Probabilidad condicional y variable aleatoria",
+      "subtopic": "binomial y noción de normal",
+      "content": "Un examen de $10$ preguntas de verdadero o falso se responde al azar. Carla dice: «lo más probable es acertar exactamente $5$, y eso pasa más de la mitad de las veces». ¿Qué es correcto?",
+      "options": [
+        "Lo más probable es acertar $5$, pero solo ocurre cerca del $25\\,\\%$ de las veces",
+        "Lo más probable es acertar $0$ o $10$",
+        "Todos los resultados de $0$ a $10$ son igual de probables",
+        "Carla tiene razón en las dos cosas"
+      ],
+      "correct_option": "Lo más probable es acertar $5$, pero solo ocurre cerca del $25\\,\\%$ de las veces",
+      "difficulty": 1100,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Carla tiene razón en las dos cosas": "moda_como_probabilidad_alta",
+        "Lo más probable es acertar $0$ o $10$": "extremos_como_mas_probables",
+        "Todos los resultados de $0$ a $10$ son igual de probables": "espacio_muestral_no_equiprobable"
+      },
+      "solucion": "P(X = 5) = C(10,5)/2¹⁰ = 252/1024 ≈ 0,246: es el valor más probable, pero lejos de la mitad. P(0) = P(10) = 1/1024.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Probabilidad condicional y variable aleatoria",
+      "subtopic": "binomial y noción de normal",
+      "content": "Un tirador acierta el $80\\,\\%$ de sus tiros, de forma independiente. ¿Cuál es la probabilidad de que acierte al menos $2$ de $3$ tiros?",
+      "options": [
+        "$0{,}896$",
+        "$0{,}800$",
+        "$0{,}640$",
+        "$0{,}384$"
+      ],
+      "correct_option": "$0{,}896$",
+      "difficulty": 1200,
+      "demanda": "modelacion",
+      "distractores": {
+        "$0{,}384$": "al_menos_como_exactamente",
+        "$0{,}640$": "binomial_olvida_combinatorio",
+        "$0{,}800$": "toma_p_como_respuesta"
+      },
+      "solucion": "P(2) = 3·0,8²·0,2 = 0,384; P(3) = 0,8³ = 0,512. Al menos 2: 0,896. Sin el factor 3: 0,128 + 0,512 = 0,640.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Probabilidad condicional y variable aleatoria",
+      "subtopic": "binomial y noción de normal",
+      "content": "¿Cuál de estas cantidades sigue una distribución binomial?",
+      "options": [
+        "El número de lanzamientos de una moneda hasta obtener la primera cara",
+        "La estatura de un estudiante elegido al azar",
+        "El número de bolas rojas al sacar $5$ sin reemplazo de una urna con $4$ rojas y $6$ azules",
+        "El número de caras al lanzar una moneda $20$ veces"
+      ],
+      "correct_option": "El número de caras al lanzar una moneda $20$ veces",
+      "difficulty": 1000,
+      "demanda": "interpretacion",
+      "distractores": {
+        "El número de lanzamientos de una moneda hasta obtener la primera cara": "geometrica_como_binomial",
+        "El número de bolas rojas al sacar $5$ sin reemplazo de una urna con $4$ rojas y $6$ azules": "sin_reemplazo_como_independiente",
+        "La estatura de un estudiante elegido al azar": "continua_como_conteo"
+      },
+      "solucion": "Binomial: número fijo de ensayos independientes con la misma probabilidad de éxito. Contar hasta la primera cara no fija los ensayos; sin reemplazo la probabilidad cambia en cada extracción; la estatura es continua.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Probabilidad condicional y variable aleatoria",
+      "subtopic": "binomial y noción de normal",
+      "content": "Las notas de un examen son aproximadamente normales con media $70$ y desviación estándar $10$. Pedro sacó $90$. ¿Qué afirmación es correcta?",
+      "options": [
+        "El $5\\,\\%$ sacó más que Pedro",
+        "Cerca del $2{,}5\\,\\%$ sacó más que Pedro",
+        "El $20\\,\\%$ sacó más que Pedro, porque está $20$ puntos arriba",
+        "El $97{,}5\\,\\%$ sacó más que Pedro"
+      ],
+      "correct_option": "Cerca del $2{,}5\\,\\%$ sacó más que Pedro",
+      "difficulty": 1150,
+      "demanda": "interpretacion",
+      "distractores": {
+        "El $5\\,\\%$ sacó más que Pedro": "usa_las_dos_colas",
+        "El $97{,}5\\,\\%$ sacó más que Pedro": "invierte_la_cola",
+        "El $20\\,\\%$ sacó más que Pedro, porque está $20$ puntos arriba": "puntos_como_porcentaje"
+      },
+      "solucion": "90 = 70 + 2·10. Entre −2σ y +2σ queda el 95 %; el 5 % restante se reparte en dos colas iguales, y por encima de +2σ queda 2,5 %.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Probabilidad condicional y variable aleatoria",
+      "subtopic": "binomial y noción de normal",
+      "content": "Un tratamiento cura al $60\\,\\%$ de los pacientes, de forma independiente. Si se trata a $4$ pacientes, ¿cuál es la probabilidad de que se curen exactamente $2$?",
+      "options": [
+        "$0{,}3456$",
+        "$0{,}36$",
+        "$0{,}5$",
+        "$0{,}0576$"
+      ],
+      "correct_option": "$0{,}3456$",
+      "difficulty": 1100,
+      "demanda": "modelacion",
+      "distractores": {
+        "$0{,}0576$": "binomial_olvida_combinatorio",
+        "$0{,}5$": "proporcion_como_probabilidad",
+        "$0{,}36$": "olvida_los_fracasos"
+      },
+      "solucion": "P(X = 2) = C(4,2)·0,6²·0,4² = 6·0,36·0,16 = 0,3456. Sin el C(4,2) = 6 queda 0,0576.",
+      "fuente": "propia"
+    }
+  ]
+}

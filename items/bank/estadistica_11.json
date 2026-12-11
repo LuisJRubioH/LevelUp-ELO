@@ -1737,6 +1737,363 @@
         ]
     },
     {
+        "id": "ES11-f4cc777e3a",
+        "content": "¿De cuántas maneras pueden sentarse $5$ personas alrededor de una mesa redonda, si dos arreglos que se obtienen girando la mesa se consideran el mismo?",
+        "difficulty": 1150,
+        "topic": "Técnicas de conteo",
+        "subtopic": "permutaciones",
+        "options": [
+            "$60$",
+            "$24$",
+            "$25$",
+            "$120$"
+        ],
+        "correct_option": "$24$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-93ff9a64c8",
+        "content": "Para contar las «palabras» de $3$ letras distintas que se forman con las letras $A, B, C, D, E$, Sofía calcula $\\binom{5}{3} = 10$. ¿Es correcto?",
+        "difficulty": 1000,
+        "topic": "Técnicas de conteo",
+        "subtopic": "permutaciones",
+        "options": [
+            "Sí: son $10$",
+            "No: el orden importa ($ABC \\neq CBA$), son $5 \\cdot 4 \\cdot 3 = 60$",
+            "No: son $5! = 120$",
+            "No: son $5^3 = 125$"
+        ],
+        "correct_option": "No: el orden importa ($ABC \\neq CBA$), son $5 \\cdot 4 \\cdot 3 = 60$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-7afe75c74f",
+        "content": "¿Cuál de estas situaciones se cuenta con $\\dfrac{6!}{2!\\,2!}$?",
+        "difficulty": 1100,
+        "topic": "Técnicas de conteo",
+        "subtopic": "permutaciones",
+        "options": [
+            "Las ordenaciones de las letras de la palabra TATUAR",
+            "Las formas de elegir $2$ personas de $6$ para un comité",
+            "Las formas de repartir $6$ libros distintos entre $2$ personas",
+            "Las ordenaciones de las letras de la palabra CAMINO"
+        ],
+        "correct_option": "Las ordenaciones de las letras de la palabra TATUAR",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES11-6a10ddf81e",
+        "content": "¿Cuántos números de $4$ cifras distintas se pueden formar con los dígitos $0, 1, 2, 3, 4$? (Un número no empieza por $0$.)",
+        "difficulty": 1150,
+        "topic": "Técnicas de conteo",
+        "subtopic": "permutaciones",
+        "options": [
+            "$120$",
+            "$96$",
+            "$24$",
+            "$625$"
+        ],
+        "correct_option": "$96$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-980abf86f6",
+        "content": "En una carrera de $8$ corredores, Juan dice que hay $8 \\cdot 7 \\cdot 6 = 336$ podios posibles (oro, plata y bronce) y Pedro dice que hay $56$. ¿Quién tiene razón?",
+        "difficulty": 950,
+        "topic": "Técnicas de conteo",
+        "subtopic": "permutaciones",
+        "options": [
+            "Ninguno: son $8^3 = 512$",
+            "Pedro: en un podio el orden no importa",
+            "Juan: el podio distingue oro, plata y bronce; $56$ cuenta grupos de tres sin orden",
+            "Ninguno: son $8! = 40\\,320$"
+        ],
+        "correct_option": "Juan: el podio distingue oro, plata y bronce; $56$ cuenta grupos de tres sin orden",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-3c10d847ce",
+        "content": "Se colocan en un estante $4$ libros distintos de matemáticas y $3$ libros distintos de historia, de modo que los de cada materia queden juntos. ¿De cuántas maneras se puede hacer?",
+        "difficulty": 1200,
+        "topic": "Técnicas de conteo",
+        "subtopic": "permutaciones",
+        "options": [
+            "$144$",
+            "$12$",
+            "$288$",
+            "$5040$"
+        ],
+        "correct_option": "$288$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-ea98d3cefa",
+        "content": "Sin hacer cuentas, ¿por qué $\\binom{10}{3} = \\binom{10}{7}$?",
+        "difficulty": 1000,
+        "topic": "Técnicas de conteo",
+        "subtopic": "combinaciones",
+        "options": [
+            "No son iguales: $\\binom{10}{3} = 120$ y $\\binom{10}{7} = 720$",
+            "Porque elegir los $3$ que entran es lo mismo que elegir los $7$ que quedan fuera",
+            "Porque el orden no importa, así que se puede cambiar $3$ por $7$",
+            "Porque $3 + 7 = 10$ y la fórmula suma los índices"
+        ],
+        "correct_option": "Porque elegir los $3$ que entran es lo mismo que elegir los $7$ que quedan fuera",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-4a58ded7e6",
+        "content": "Se elige un comité de $4$ personas entre $6$ mujeres y $5$ hombres, con al menos $3$ mujeres. ¿Cuántos comités hay?",
+        "difficulty": 1200,
+        "topic": "Técnicas de conteo",
+        "subtopic": "combinaciones",
+        "options": [
+            "$330$",
+            "$15$",
+            "$115$",
+            "$100$"
+        ],
+        "correct_option": "$115$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-13919193e7",
+        "content": "Para ir de la esquina $A$ a la esquina $B$ de una cuadrícula hay que dar $5$ pasos a la derecha y $3$ hacia arriba, en cualquier orden. ¿Por qué el número de caminos es $\\binom{8}{3}$?",
+        "difficulty": 1100,
+        "topic": "Técnicas de conteo",
+        "subtopic": "combinaciones",
+        "options": [
+            "Porque los $5$ pasos a la derecha se pueden ordenar entre sí",
+            "Porque cada camino queda determinado por cuáles $3$ de los $8$ pasos son hacia arriba",
+            "Porque cada subida tiene $2$ opciones: $2^3$",
+            "Porque se eligen $3$ casillas entre $8$ de la cuadrícula"
+        ],
+        "correct_option": "Porque cada camino queda determinado por cuáles $3$ de los $8$ pasos son hacia arriba",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES11-79429fc04a",
+        "content": "En una reunión de $12$ personas, cada una saluda de mano una vez a cada una de las demás. ¿Cuántos saludos hay?",
+        "difficulty": 950,
+        "topic": "Técnicas de conteo",
+        "subtopic": "combinaciones",
+        "options": [
+            "$132$",
+            "$144$",
+            "$24$",
+            "$66$"
+        ],
+        "correct_option": "$66$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-0e7cc14d68",
+        "content": "Para una pizza se escogen $3$ ingredientes distintos entre $8$. Ana calcula $8 \\cdot 7 \\cdot 6 = 336$ pizzas y Beto calcula $336 / 6 = 56$. ¿Quién tiene razón?",
+        "difficulty": 1050,
+        "topic": "Técnicas de conteo",
+        "subtopic": "combinaciones",
+        "options": [
+            "Ninguno: son $336 / 3 = 112$",
+            "Beto: cada pizza aparece $3! = 6$ veces en el conteo de Ana",
+            "Ana: cada orden de los ingredientes da una pizza distinta",
+            "Ninguno: son $8^3 = 512$"
+        ],
+        "correct_option": "Beto: cada pizza aparece $3! = 6$ veces en el conteo de Ana",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-d0c8012567",
+        "content": "En un colegio, la probabilidad de que un estudiante practique deporte es $0{,}4$, la de que use gafas es $0{,}25$ y la de que practique deporte y use gafas es $0{,}1$. ¿Son independientes «practica deporte» y «usa gafas»?",
+        "difficulty": 1100,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "independencia",
+        "options": [
+            "No, porque $0{,}4 + 0{,}25 \\neq 0{,}1$",
+            "Sí, porque $P(A \\cap B) = P(A) \\cdot P(B) = 0{,}1$",
+            "No, porque hay estudiantes que cumplen ambos (no son excluyentes)",
+            "No se puede saber sin conocer $P(A \\mid B)$"
+        ],
+        "correct_option": "Sí, porque $P(A \\cap B) = P(A) \\cdot P(B) = 0{,}1$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-078a05490c",
+        "content": "Un boleto de rifa cuesta $\\$2000$ y da probabilidad $\\frac{1}{500}$ de ganar $\\$500\\,000$. La ganancia esperada por boleto es $-\\$1000$. ¿Qué significa?",
+        "difficulty": 1050,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "variable aleatoria y valor esperado",
+        "options": [
+            "Que la rifa es justa, porque se puede ganar",
+            "Que, en promedio sobre muchos boletos, se pierden $\\$1000$ por boleto",
+            "Que cada comprador pierde exactamente $\\$1000$",
+            "Que el resultado más probable es perder $\\$1000$"
+        ],
+        "correct_option": "Que, en promedio sobre muchos boletos, se pierden $\\$1000$ por boleto",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES11-d49824b8a5",
+        "content": "En un juego se lanza un dado: si sale $6$ ganas $\\$10$, si sale $4$ o $5$ ganas $\\$3$, y si sale $1$, $2$ o $3$ pagas $\\$4$. ¿Cuál es la ganancia esperada por jugada?",
+        "difficulty": 1150,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "variable aleatoria y valor esperado",
+        "options": [
+            "$-\\frac{2}{3}$ de peso",
+            "$\\frac{8}{3}$ de peso",
+            "$3$ pesos",
+            "$\\frac{2}{3}$ de peso"
+        ],
+        "correct_option": "$\\frac{2}{3}$ de peso",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-024895c95e",
+        "content": "Una aseguradora cobra $\\$300\\,000$ por una póliza que paga $\\$20$ millones con probabilidad $0{,}01$. ¿Qué afirmación es correcta?",
+        "difficulty": 1100,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "variable aleatoria y valor esperado",
+        "options": [
+            "Gana $\\$300\\,000$ por póliza, porque casi nunca paga",
+            "Gana en promedio $\\$100\\,000$ por póliza, aunque pierda con algunos clientes",
+            "Pierde, porque $\\$20$ millones es mucho más que $\\$300\\,000$",
+            "No gana ni pierde, porque $0{,}01 \\cdot 20$ millones $= \\$300\\,000$"
+        ],
+        "correct_option": "Gana en promedio $\\$100\\,000$ por póliza, aunque pierda con algunos clientes",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-976440520e",
+        "content": "Las estaturas de un grupo siguen aproximadamente una distribución normal con media $160$ cm y desviación estándar $8$ cm. Según la regla $68$–$95$–$99{,}7$, ¿qué porcentaje del grupo mide entre $152$ y $176$ cm?",
+        "difficulty": 1200,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "binomial y noción de normal",
+        "options": [
+            "$68\\,\\%$",
+            "$13{,}5\\,\\%$",
+            "$81{,}5\\,\\%$",
+            "$95\\,\\%$"
+        ],
+        "correct_option": "$81{,}5\\,\\%$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-afb5fb83f9",
+        "content": "Un examen de $10$ preguntas de verdadero o falso se responde al azar. Carla dice: «lo más probable es acertar exactamente $5$, y eso pasa más de la mitad de las veces». ¿Qué es correcto?",
+        "difficulty": 1100,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "binomial y noción de normal",
+        "options": [
+            "Lo más probable es acertar $5$, pero solo ocurre cerca del $25\\,\\%$ de las veces",
+            "Lo más probable es acertar $0$ o $10$",
+            "Todos los resultados de $0$ a $10$ son igual de probables",
+            "Carla tiene razón en las dos cosas"
+        ],
+        "correct_option": "Lo más probable es acertar $5$, pero solo ocurre cerca del $25\\,\\%$ de las veces",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-eef72c1eb3",
+        "content": "Un tirador acierta el $80\\,\\%$ de sus tiros, de forma independiente. ¿Cuál es la probabilidad de que acierte al menos $2$ de $3$ tiros?",
+        "difficulty": 1200,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "binomial y noción de normal",
+        "options": [
+            "$0{,}896$",
+            "$0{,}800$",
+            "$0{,}640$",
+            "$0{,}384$"
+        ],
+        "correct_option": "$0{,}896$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-db29bb3744",
+        "content": "¿Cuál de estas cantidades sigue una distribución binomial?",
+        "difficulty": 1000,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "binomial y noción de normal",
+        "options": [
+            "El número de lanzamientos de una moneda hasta obtener la primera cara",
+            "La estatura de un estudiante elegido al azar",
+            "El número de bolas rojas al sacar $5$ sin reemplazo de una urna con $4$ rojas y $6$ azules",
+            "El número de caras al lanzar una moneda $20$ veces"
+        ],
+        "correct_option": "El número de caras al lanzar una moneda $20$ veces",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES11-314179c17d",
+        "content": "Las notas de un examen son aproximadamente normales con media $70$ y desviación estándar $10$. Pedro sacó $90$. ¿Qué afirmación es correcta?",
+        "difficulty": 1150,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "binomial y noción de normal",
+        "options": [
+            "El $5\\,\\%$ sacó más que Pedro",
+            "Cerca del $2{,}5\\,\\%$ sacó más que Pedro",
+            "El $20\\,\\%$ sacó más que Pedro, porque está $20$ puntos arriba",
+            "El $97{,}5\\,\\%$ sacó más que Pedro"
+        ],
+        "correct_option": "Cerca del $2{,}5\\,\\%$ sacó más que Pedro",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES11-21573d75c7",
+        "content": "Un tratamiento cura al $60\\,\\%$ de los pacientes, de forma independiente. Si se trata a $4$ pacientes, ¿cuál es la probabilidad de que se curen exactamente $2$?",
+        "difficulty": 1100,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "binomial y noción de normal",
+        "options": [
+            "$0{,}3456$",
+            "$0{,}36$",
+            "$0{,}5$",
+            "$0{,}0576$"
+        ],
+        "correct_option": "$0{,}3456$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
         "id": "ES11-02e729943d",
         "content": "Se compara la nota final de los estudiantes que decidieron asistir a tutorías con la de quienes no asistieron. ¿Qué tipo de estudio es?",
         "difficulty": 850,

@@ -127,8 +127,8 @@ La asignación ítem → subtema, hecha a mano por el planeador, está en
 
 | Id | Subtema | Objetivo: el estudiante… | Prerreq. | Copiable | Meta | Dif. | Falta |
 |---|---|---|---|---|---|---|---|
-| E11.P1 | probabilidad condicional | calcula P(A|B) desde tablas de doble entrada y árboles, incluida la probabilidad total (DBA 10) | E10.P4 | 2 + 7 | 6 | 4 | 1 |
-| E11.P2 | independencia | decide si dos eventos son independientes comprobando P(A|B) = P(A) y no la confunde con «excluyentes» (DBA 10) | E11.P1 | 1 + 4 | 6 | 1 | 2 |
+| E11.P1 | probabilidad condicional | calcula P(A\|B) desde tablas de doble entrada y árboles, incluida la probabilidad total (DBA 10) | E10.P4 | 2 + 7 | 6 | 4 | 1 |
+| E11.P2 | independencia | decide si dos eventos son independientes comprobando P(A\|B) = P(A) y no la confunde con «excluyentes» (DBA 10) | E11.P1 | 1 + 4 | 6 | 1 | 2 |
 | E11.P3 | variable aleatoria y valor esperado | arma la distribución de una variable discreta y calcula e interpreta su valor esperado (Estándares) | E11.P1 | 0 + 6 | 6 | 0 | 3 |
 | E11.P4 | binomial y noción de normal | usa la distribución binomial y la regla 68–95–99,7 de la normal para estimar probabilidades (Estándares: normalidad) | E11.P3, E11.T2 | 0 + 9 | 6 | 0 | 3 |
 
@@ -149,7 +149,8 @@ La asignación ítem → subtema, hecha a mano por el planeador, está en
 ## 4. Brechas, en orden de prioridad
 
 > **Entregado 2026-12-11** (spec 008 ES): paso 0 y prioridades 1–3 — 107 copiados y 103
-> preguntas nuevas, una ficha por subtema. Supuestos en
+> preguntas nuevas, más 29 sin rutina para que ningún subtema pase de la mitad de rutina; una
+> ficha por subtema; el sendero de los dos cursos lee la tabla de § 3. Supuestos en
 > [`REVISION_ESTADISTICA_1.md`](encargos/REVISION_ESTADISTICA_1.md).
 
 **Paso 0 — los cursos** (antes de la primera pregunta): entrega nueva de la spec 008 que crea
@@ -209,8 +210,9 @@ de `probabilidad` son `rutina`.
 - **[E1]** *(confirmado por la dueña, 2026-12-11)* Dos cursos, uno por grado, como las hojas de la malla, y no uno solo «Estadística y
   probabilidad». Así un docente asigna el de su grado, igual que Trigonometría (10.°) y Precálculo
   y cálculo (11.°).
-- **[E2]** Ids `E10.xx`/`E11.xx` en un documento aparte. Si después la ruta del mapa debe mostrar
-  estos cursos, sus tablas ya tienen la misma forma que las de `MAPA_CONTENIDO_10_11.md` § 3.
+- **[E2]** Ids `E10.xx`/`E11.xx` en un documento aparte. El sendero de los dos cursos lee las
+  tablas de § 3 (spec 008 FR-109): cambiar su forma, o escribir una `|` sin escapar dentro de una
+  celda (`P(A\|B)`), rompe CI.
 - **[E3]** *(aplicado sin confirmar; ver REVISION_ESTADISTICA_1 § Supuestos 1–2)* Se copian al
   curso nuevo los 107 del inventario. Los de `probabilidad` (rutina) cuentan
   como máximo la mitad de la meta del subtema; los de Saber 11 cuentan enteros.
