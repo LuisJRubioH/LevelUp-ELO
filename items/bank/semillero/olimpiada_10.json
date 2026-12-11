@@ -2992,6 +2992,301 @@
         "correct_option": "$75.8$ m"
     },
     {
+        "id": "OLI10-TG10-9b83ceeeaa",
+        "content": "En una circunferencia de radio $45$ cm, un ángulo central mide $\\pi/90$ rad. ¿Cuánto mide el arco que abarca?",
+        "difficulty": 800,
+        "topic": "Ángulos y su medida",
+        "subtopic": "arco y sector",
+        "options": [
+            "$\\frac{\\pi}{2}$ cm",
+            "$90$ cm",
+            "$\\frac{45 \\pi}{4}$ cm",
+            "$\\frac{\\pi}{90}$ cm"
+        ],
+        "correct_option": "$\\frac{\\pi}{2}$ cm",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-2e0ae00e4f",
+        "content": "La figura representa un sector circular. El segmento marcado es su radio y el ángulo está en radianes. ¿Cuál es el área sombreada?",
+        "difficulty": 850,
+        "topic": "Ángulos y su medida",
+        "subtopic": "arco y sector",
+        "options": [
+            "$6 \\pi$ cm$^2$",
+            "$3 \\pi$ cm$^2$",
+            "$\\pi$ cm$^2$",
+            "$2 \\pi$ cm$^2$"
+        ],
+        "correct_option": "$3 \\pi$ cm$^2$",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/trigonometria/angulos_01_02.webp"
+    },
+    {
+        "id": "OLI10-TG10-3615ae896f",
+        "content": "Un limpiaparabrisas de $0{,}4$ m de largo gira alrededor de uno de sus extremos y barre $3\\pi/4$ rad. Se idealiza como un segmento y se cuenta toda la región barrida. ¿Qué área limpia?",
+        "difficulty": 1150,
+        "topic": "Ángulos y su medida",
+        "subtopic": "arco y sector",
+        "options": [
+            "$\\frac{3 \\pi}{25}$ m$^2$",
+            "$\\frac{3 \\pi}{20}$ m$^2$",
+            "$\\frac{3 \\pi}{50}$ m$^2$",
+            "$\\frac{3 \\pi}{10}$ m$^2$"
+        ],
+        "correct_option": "$\\frac{3 \\pi}{50}$ m$^2$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-a3c408fcca",
+        "content": "Un abanico abierto se modela como un sector de radio $4$ cm y ángulo $\\pi/2$ rad. Una estudiante calcula $4(\\pi/2)=2\\pi$ y lo presenta como el área. ¿Qué corrección es válida?",
+        "difficulty": 1250,
+        "topic": "Ángulos y su medida",
+        "subtopic": "arco y sector",
+        "options": [
+            "$2 \\pi$ cm$^2$; multiplicar radio por ángulo ya da el área.",
+            "$8 \\pi$ cm$^2$; basta usar $r^2\\theta$.",
+            "$\\pi$ cm$^2$; se usa $\\tfrac12 r\\theta$.",
+            "$4 \\pi$ cm$^2$; debe usar $\\tfrac12 r^2\\theta$, pues calculó una longitud."
+        ],
+        "correct_option": "$4 \\pi$ cm$^2$; debe usar $\\tfrac12 r^2\\theta$, pues calculó una longitud.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-87fbe523bc",
+        "content": "La tabla contiene las medidas de tres paneles con forma de sector circular. ¿Cuál es el área del panel C?",
+        "difficulty": 1300,
+        "topic": "Ángulos y su medida",
+        "subtopic": "arco y sector",
+        "options": [
+            "$10 \\pi$ m$^2$",
+            "$20 \\pi$ m$^2$",
+            "$2 \\pi$ m$^2$",
+            "$4 \\pi$ m$^2$"
+        ],
+        "correct_option": "$10 \\pi$ m$^2$",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/trigonometria/angulos_01_05.webp"
+    },
+    {
+        "id": "OLI10-TG10-aea8256d92",
+        "content": "¿Cuál es el ángulo de referencia de $570^\\circ$?",
+        "difficulty": 800,
+        "topic": "Ángulos y su medida",
+        "subtopic": "ángulo de referencia y coterminales",
+        "options": [
+            "$60^\\circ$",
+            "$30^\\circ$",
+            "$150^\\circ$",
+            "$210^\\circ$"
+        ],
+        "correct_option": "$30^\\circ$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-01e4c18dc6",
+        "content": "La figura muestra el lado terminal de un ángulo en posición normal. La flecha indica un giro antihorario de $230^\\circ$ desde el semieje x positivo. ¿Cuál es su ángulo de referencia?",
+        "difficulty": 950,
+        "topic": "Ángulos y su medida",
+        "subtopic": "ángulo de referencia y coterminales",
+        "options": [
+            "$40^\\circ$",
+            "$130^\\circ$",
+            "$50^\\circ$",
+            "$230^\\circ$"
+        ],
+        "correct_option": "$50^\\circ$",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/trigonometria/angulos_01_07.webp"
+    },
+    {
+        "id": "OLI10-TG10-7e6e84a8ee",
+        "content": "Una plataforma fotográfica apunta inicialmente a $25^\\circ$ respecto al este y gira $1030^\\circ$ en sentido antihorario. ¿Qué ángulo del intervalo $[0^\\circ,360^\\circ)$ representa su orientación final?",
+        "difficulty": 1200,
+        "topic": "Ángulos y su medida",
+        "subtopic": "ángulo de referencia y coterminales",
+        "options": [
+            "$155^\\circ$",
+            "$695^\\circ$",
+            "$310^\\circ$",
+            "$335^\\circ$"
+        ],
+        "correct_option": "$335^\\circ$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-93f581928f",
+        "content": "La tabla registra orientaciones acumuladas, todas en posición normal. ¿Cuál es el ángulo de referencia del registro B?",
+        "difficulty": 850,
+        "topic": "Ángulos y su medida",
+        "subtopic": "ángulo de referencia y coterminales",
+        "options": [
+            "$\\frac{\\pi}{3}$ rad",
+            "$\\frac{\\pi}{6}$ rad",
+            "$\\frac{4 \\pi}{3}$ rad",
+            "$\\frac{2 \\pi}{3}$ rad"
+        ],
+        "correct_option": "$\\frac{\\pi}{3}$ rad",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/trigonometria/angulos_01_09.webp"
+    },
+    {
+        "id": "OLI10-TG10-cb8904ec19",
+        "content": "Para representar $845^\\circ$ en $[0^\\circ,360^\\circ)$, una estudiante resta una vuelta y obtiene $485^\\circ$. Afirma que ya terminó porque el ángulo es coterminal. ¿Qué respuesta corrige su conclusión?",
+        "difficulty": 1100,
+        "topic": "Ángulos y su medida",
+        "subtopic": "ángulo de referencia y coterminales",
+        "options": [
+            "$485^\\circ$; ser coterminal basta aunque no esté en el intervalo.",
+            "$125^\\circ$; debe restar otra vuelta para entrar al intervalo pedido.",
+            "$305^\\circ$; debe quitar media vuelta a 485°.",
+            "$55^\\circ$; el ángulo de referencia es la orientación solicitada."
+        ],
+        "correct_option": "$125^\\circ$; debe restar otra vuelta para entrar al intervalo pedido.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-8dbee3596e",
+        "content": "Luis afirma que $-17\\pi/6$ es coterminal con $\\pi/6$ porque tienen el mismo ángulo de referencia. ¿Cuál comparación es correcta? En cada opción se da primero el representante en $[0,2\\pi)$ y luego su referencia.",
+        "difficulty": 1300,
+        "topic": "Ángulos y su medida",
+        "subtopic": "ángulo de referencia y coterminales",
+        "options": [
+            "$\\pi/6\\ ;\\ \\pi/6$; sumar medias vueltas conserva siempre el lado terminal.",
+            "$7\\pi/6\\ ;\\ \\pi/3$; la referencia se mide hasta el eje y.",
+            "$7\\pi/6\\ ;\\ \\pi/6$; compartir referencia no implica compartir lado terminal.",
+            "$7\\pi/6\\ ;\\ 5\\pi/6$; para ese cuadrante se resta la orientación de 2π."
+        ],
+        "correct_option": "$7\\pi/6\\ ;\\ \\pi/6$; compartir referencia no implica compartir lado terminal.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-ec236465c4",
+        "content": "Un punto gira a $24$ revoluciones por minuto, a $1/4$ m del centro. Usa $v=\\omega r$ y expresa en m/s su rapidez lineal.",
+        "difficulty": 800,
+        "topic": "Ángulos y su medida",
+        "subtopic": "velocidad angular",
+        "options": [
+            "$\\frac{4 \\pi}{5}$ m/s",
+            "$\\frac{16 \\pi}{5}$ m/s",
+            "$\\frac{1}{10}$ m/s",
+            "$\\frac{\\pi}{5}$ m/s"
+        ],
+        "correct_option": "$\\frac{\\pi}{5}$ m/s",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-999efb1e1b",
+        "content": "La gráfica muestra la posición angular de un rotor cuyo radio es $0{,}2$ m. ¿Cuál es la rapidez lineal de su borde?",
+        "difficulty": 850,
+        "topic": "Ángulos y su medida",
+        "subtopic": "velocidad angular",
+        "options": [
+            "$\\frac{3}{5}$ m/s",
+            "$3$ m/s",
+            "$15$ m/s",
+            "$8$ m/s"
+        ],
+        "correct_option": "$\\frac{3}{5}$ m/s",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/trigonometria/angulos_01_13.webp"
+    },
+    {
+        "id": "OLI10-TG10-c5e7185cca",
+        "content": "Dos poleas se unen con una banda que no resbala. La conductora tiene radio $0{,}12$ m y gira a $5$ rad/s; la otra tiene radio $0{,}30$ m. ¿Cuál es la rapidez angular de la segunda?",
+        "difficulty": 1200,
+        "topic": "Ángulos y su medida",
+        "subtopic": "velocidad angular",
+        "options": [
+            "$5$ rad/s",
+            "$2$ rad/s",
+            "$\\frac{9}{50}$ rad/s",
+            "$\\frac{3}{5}$ rad/s"
+        ],
+        "correct_option": "$2$ rad/s",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-c6e1806814",
+        "content": "La tabla contiene datos de tres piezas que giran uniformemente. ¿Cuál es la rapidez lineal del borde de la pieza B?",
+        "difficulty": 950,
+        "topic": "Ángulos y su medida",
+        "subtopic": "velocidad angular",
+        "options": [
+            "$\\frac{9}{10}$ m/s",
+            "$6 \\pi$ m/s",
+            "$\\frac{9 \\pi}{5}$ m/s",
+            "$20 \\pi$ m/s"
+        ],
+        "correct_option": "$\\frac{9 \\pi}{5}$ m/s",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/trigonometria/angulos_01_15.webp"
+    },
+    {
+        "id": "OLI10-TG10-6a61a40da5",
+        "content": "El minutero de un reloj mide $0{,}18$ m. Un alumno calcula la rapidez de su punta usando una vuelta cada 60 segundos. ¿Cuál resultado corrige ese dato y la rapidez?",
+        "difficulty": 1100,
+        "topic": "Ángulos y su medida",
+        "subtopic": "velocidad angular",
+        "options": [
+            "$\\frac{3 \\pi}{500}$ m/s; una vuelta del minutero tarda 60 s.",
+            "$\\frac{1}{20000}$ m/s; basta dividir una vuelta entre 3600 y multiplicar por 0,18.",
+            "$\\frac{\\pi}{1800}$ m/s; la rapidez lineal coincide con 2π/3600.",
+            "$\\frac{\\pi}{10000}$ m/s; una vuelta del minutero tarda 3600 s."
+        ],
+        "correct_option": "$\\frac{\\pi}{10000}$ m/s; una vuelta del minutero tarda 3600 s.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-a9544b166f",
+        "content": "Dos engranajes en contacto tienen radios de 4 cm y 10 cm, sin deslizamiento. El pequeño gira a 30 rpm. Un técnico dice que el grande también debe girar a 30 rpm. ¿Cuál rapidez, en magnitud, corrige su afirmación?",
+        "difficulty": 1300,
+        "topic": "Ángulos y su medida",
+        "subtopic": "velocidad angular",
+        "options": [
+            "$12$ rpm; los bordes comparten rapidez lineal, no rapidez angular.",
+            "$30$ rpm; el contacto obliga a igualar las rpm.",
+            "$75$ rpm; se usa la relación incorrecta v = ω/r y se invierte para la otra pieza.",
+            "$\\frac{2}{5}$ rpm; basta dar la razón entre los radios."
+        ],
+        "correct_option": "$12$ rpm; los bordes comparten rapidez lineal, no rapidez angular.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
         "id": "OLI10-TG10-c81440aedb",
         "content": "Los extremos de un segmento son $A=(-4,2)$ y $B=(8,6)$, con coordenadas en centímetros. ¿Cuáles son las coordenadas de su punto medio al expresarlas en metros?",
         "difficulty": 750,
@@ -3680,6 +3975,264 @@
         ]
     },
     {
+        "id": "OLI10-TG10-4853d19919",
+        "content": "Calcula el valor exacto de $\\cos(165^\\circ)$ usando una suma de ángulos.",
+        "difficulty": 850,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "suma y diferencia de ángulos",
+        "options": [
+            "$- \\frac{\\sqrt{6}}{4} - \\frac{\\sqrt{2}}{4}$",
+            "$- \\frac{\\sqrt{2}}{4} + \\frac{\\sqrt{6}}{4}$",
+            "$- \\frac{1}{2} + \\frac{\\sqrt{2}}{2}$",
+            "$- \\frac{\\sqrt{2}}{4}$"
+        ],
+        "correct_option": "$- \\frac{\\sqrt{6}}{4} - \\frac{\\sqrt{2}}{4}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-ce56f75bde",
+        "content": "La tabla da razones de dos ángulos agudos A y B. ¿Cuál es el valor de $\\sin(A+B)$?",
+        "difficulty": 950,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "suma y diferencia de ángulos",
+        "options": [
+            "$\\frac{64}{65}$",
+            "$\\frac{56}{65}$",
+            "$\\frac{33}{65}$",
+            "$\\frac{36}{65}$"
+        ],
+        "correct_option": "$\\frac{56}{65}$",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/trigonometria/identidades_01_02.webp"
+    },
+    {
+        "id": "OLI10-TG10-a1a1912c8b",
+        "content": "La figura muestra dos rayos a $30^\\circ$ y $45^\\circ$ del semieje horizontal positivo. ¿Cuál es el coseno del ángulo pequeño θ comprendido entre ellos?",
+        "difficulty": 1250,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "suma y diferencia de ángulos",
+        "options": [
+            "$- \\frac{\\sqrt{2}}{4} + \\frac{\\sqrt{6}}{4}$",
+            "$- \\frac{\\sqrt{3}}{2} + \\frac{\\sqrt{2}}{2}$",
+            "$\\frac{\\sqrt{2}}{4} + \\frac{\\sqrt{6}}{4}$",
+            "$\\frac{\\sqrt{6}}{4}$"
+        ],
+        "correct_option": "$\\frac{\\sqrt{2}}{4} + \\frac{\\sqrt{6}}{4}$",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/trigonometria/identidades_01_03.webp"
+    },
+    {
+        "id": "OLI10-TG10-2c9e947652",
+        "content": "Un primer riel forma $45^\\circ$ con la horizontal. Un acoplamiento eleva el segundo riel otros $30^\\circ$ respecto al primero, en el mismo plano vertical. Un tramo del segundo tiene proyección horizontal de 2 m. ¿Cuál es su desnivel?",
+        "difficulty": 1200,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "suma y diferencia de ángulos",
+        "options": [
+            "$\\frac{2 \\sqrt{3}}{3} + 2$ m",
+            "$2$ m",
+            "$\\sqrt{3} + 2$ m",
+            "$2 \\sqrt{3} + 4$ m"
+        ],
+        "correct_option": "$2 \\sqrt{3} + 4$ m",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-02be7e38cb",
+        "content": "Un estudiante calcula $\\cos(120^\\circ+30^\\circ)$ sumando los productos $\\cos120^\\circ\\cos30^\\circ+\\sin120^\\circ\\sin30^\\circ$ y obtiene 0. ¿Qué resultado corrige el signo de su fórmula?",
+        "difficulty": 800,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "suma y diferencia de ángulos",
+        "options": [
+            "$- \\frac{\\sqrt{3}}{2}$; en el coseno de una suma los productos se restan.",
+            "$0$; los productos deben sumarse.",
+            "$- \\frac{1}{2} + \\frac{\\sqrt{3}}{2}$; basta sumar los dos cosenos.",
+            "$- \\frac{\\sqrt{3}}{4}$; basta conservar el primer producto."
+        ],
+        "correct_option": "$- \\frac{\\sqrt{3}}{2}$; en el coseno de una suma los productos se restan.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-12d8fa57a3",
+        "content": "Si $\\sin\\alpha=5/13$ y α es agudo, ¿qué pareja da, en ese orden, $\\sin(2\\alpha)$ y $\\cos(2\\alpha)$?",
+        "difficulty": 850,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "ángulo doble y medio",
+        "options": [
+            "$\\left(\\frac{10}{13},\\frac{119}{169}\\right)$",
+            "$\\left(\\frac{120}{169},\\frac{119}{169}\\right)$",
+            "$\\left(\\frac{120}{169},1\\right)$",
+            "$\\left(\\frac{60}{169},\\frac{119}{169}\\right)$"
+        ],
+        "correct_option": "$\\left(\\frac{120}{169},\\frac{119}{169}\\right)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-a31a739bb6",
+        "content": "La tabla da información sobre β. ¿Cuál es el valor de $\\sin(\\beta/2)$?",
+        "difficulty": 1000,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "ángulo doble y medio",
+        "options": [
+            "$\\frac{4}{5}$",
+            "$\\frac{12}{25}$",
+            "$\\frac{3}{5}$",
+            "$\\frac{9}{25}$"
+        ],
+        "correct_option": "$\\frac{3}{5}$",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/trigonometria/identidades_01_07.webp"
+    },
+    {
+        "id": "OLI10-TG10-032b78b90c",
+        "content": "Dos brazos rígidos de una estructura miden 5 m cada uno y parten del mismo pivote. Forman un ángulo agudo β con $\\cos\\beta=7/25$. Un tirante une sus extremos libres. Al trazar la bisectriz se forman dos triángulos rectángulos iguales. ¿Cuánto mide el tirante?",
+        "difficulty": 1300,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "ángulo doble y medio",
+        "options": [
+            "$\\frac{24}{5}$ m",
+            "$8$ m",
+            "$3$ m",
+            "$6$ m"
+        ],
+        "correct_option": "$6$ m",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-4ec46ac073",
+        "content": "Un alumno sabe que $\\cos\\gamma=-7/25$ y $\\pi<\\gamma<3\\pi/2$. Usa la fórmula del ángulo medio y entrega $\\cos(\\gamma/2)=3/5$ por tomar siempre la raíz positiva. ¿Cuál corrección es válida?",
+        "difficulty": 1150,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "ángulo doble y medio",
+        "options": [
+            "$- \\frac{3}{5}$; γ/2 está en el segundo cuadrante.",
+            "$\\frac{3}{5}$; una raíz en la fórmula obliga a un coseno positivo.",
+            "$- \\frac{4}{5}$; el coseno usa la fórmula con 1−cos γ.",
+            "$- \\frac{7}{50}$; el coseno del medio ángulo es la mitad del coseno."
+        ],
+        "correct_option": "$- \\frac{3}{5}$; γ/2 está en el segundo cuadrante.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-1f5125fcad",
+        "content": "Para valores de x con seno y coseno distintos de 0, ¿cuál de estas igualdades NO es una identidad?",
+        "difficulty": 800,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "verificación de identidades",
+        "options": [
+            "$(\\sin x+\\cos x)^2=1+2\\sin x\\cos x$",
+            "$\\sin x=\\sqrt{1-\\cos^2x}$",
+            "$\\dfrac{\\sin x+\\cos x}{\\sin x}=1+\\cot x$",
+            "$1+\\tan^2x=\\sec^2x$"
+        ],
+        "correct_option": "$\\sin x=\\sqrt{1-\\cos^2x}$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-b4e1526ab4",
+        "content": "Con $\\sin x\\cos x\\ne0$, se transforma $E=(\\sin x+\\cos x)^2/\\sin^2x$. Paso 1: $E=(1+\\cot x)^2$. Paso 2: $E=1+2\\cot x+\\cot^2x$. Paso 3: $E=\\csc^2x+2\\cot x$. Paso 4: $E=\\sec^2x+2\\cot x$. ¿Dónde aparece el primer error?",
+        "difficulty": 950,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "verificación de identidades",
+        "options": [
+            "El paso 1: al cancelar el término seno, el cociente debería quedar solo $\\cos^2x$.",
+            "El paso 2: el cuadrado debería quedar $1+\\cot^2x$, sin término doble.",
+            "El paso 4: se cambia $\\csc^2x$ por $\\sec^2x$ sin una identidad que lo permita.",
+            "El paso 3: $1+\\cot^2x$ es $\\sec^2x$, no $\\csc^2x$."
+        ],
+        "correct_option": "El paso 4: se cambia $\\csc^2x$ por $\\sec^2x$ sin una identidad que lo permita.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-f321140bb8",
+        "content": "Para probar $\\sin x=\\sqrt{1-\\cos^2x}$ para todo x, una alumna eleva ambos lados al cuadrado, obtiene $\\sin^2x=1-\\cos^2x$ y dice que la identidad quedó demostrada. ¿Cuál evaluación es correcta?",
+        "difficulty": 1200,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "verificación de identidades",
+        "options": [
+            "Sí: operar los dos lados y llegar a una igualdad cierta siempre demuestra la igualdad inicial.",
+            "Sí: además funciona en $x=\\pi/6$, y un valor basta para probar una identidad.",
+            "No: la identidad pitagórica correcta sería $\\sin^2x+\\cos^2x=\\sec^2x$.",
+            "No: elevar al cuadrado pierde el signo; en $x=7\\pi/6$ los dos lados originales tienen signos opuestos."
+        ],
+        "correct_option": "No: elevar al cuadrado pierde el signo; en $x=7\\pi/6$ los dos lados originales tienen signos opuestos.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-8b6b3ab8f8",
+        "content": "En el dominio donde seno y coseno no se anulan, ¿cuál de las siguientes igualdades falla como identidad?",
+        "difficulty": 1250,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "verificación de identidades",
+        "options": [
+            "$(1+\\tan x)^2=1+\\tan^2x$",
+            "$(\\sin x+\\cos x)^2=1+2\\sin x\\cos x$",
+            "$\\dfrac{\\sin x+\\cos x}{\\cos x}=\\tan x+1$",
+            "$1+\\cot^2x=\\csc^2x$"
+        ],
+        "correct_option": "$(1+\\tan x)^2=1+\\tan^2x$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-0fdd2919d2",
+        "content": "Una igualdad trigonométrica se cumple para un valor permitido de x. ¿Cuál afirmación describe una manera lógicamente válida de decidir que NO es una identidad?",
+        "difficulty": 1000,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "verificación de identidades",
+        "options": [
+            "El primer valor que la cumple ya prueba que es identidad para todo x.",
+            "Encontrar otro valor de su dominio en el que los miembros sean distintos: un solo contraejemplo basta para refutarla.",
+            "Elevar los dos miembros al cuadrado y llegar a algo cierto siempre prueba la igualdad original.",
+            "Si aparece una fracción, cancelar un sumando común es tan válido como cancelar un factor común."
+        ],
+        "correct_option": "Encontrar otro valor de su dominio en el que los miembros sean distintos: un solo contraejemplo basta para refutarla.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-8863a0f9d5",
+        "content": "Con $\\sin x\\ne0$, se parte de $E=(\\sin x+\\cos x)/\\sin x$. Paso 1: $E=1+\\cot x$. Paso 2: $E^2=1+2\\cot x+\\cot^2x$. Paso 3: $E^2=\\csc^2x+2\\cot x$. Paso 4: $E=\\sqrt{\\csc^2x+2\\cot x}$. ¿Cuál es el primer paso que no vale para todo x del dominio?",
+        "difficulty": 1400,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "verificación de identidades",
+        "options": [
+            "El paso 1: cancelar el seno como término de una suma debería dejar solamente $\\cos x$.",
+            "El paso 2: elevar $1+\\cot x$ al cuadrado no produce el término $2\\cot x$.",
+            "El paso 4: la raíz principal da $|E|$ y se pierde el caso E negativo.",
+            "El paso 3: la recíproca que reemplaza $1+\\cot^2x$ es $\\sec^2x$."
+        ],
+        "correct_option": "El paso 4: la raíz principal da $|E|$ y se pierde el caso E negativo.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
         "id": "OLI10-TG10-b5b434cc5b",
         "content": "En un triángulo, los lados $a$, $b$ y $c$ son opuestos a $A$, $B$ y $C$. Si $A=30^\\circ$, $B=70^\\circ$ y $a=10$, ¿qué expresión da la longitud de $c$?",
         "difficulty": 800,
@@ -4276,6 +4829,249 @@
         "correct_option": "En $t=0{,}5$ s, cuando pasa por $y=0$",
         "tags": [
             "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-92c5c64c97",
+        "content": "¿Cuál es la amplitud de $y=-3\\sin(2x-\\pi)+1$?",
+        "difficulty": 800,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "gráficas y transformaciones",
+        "options": [
+            "$3$",
+            "$-3$",
+            "$1$",
+            "$\\pi$"
+        ],
+        "correct_option": "$3$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-da016fcd32",
+        "content": "La gráfica representa una sinusoide y el eje horizontal está en segundos. ¿Cuál es su periodo fundamental?",
+        "difficulty": 850,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "gráficas y transformaciones",
+        "options": [
+            "$\\frac{\\pi}{2}$ s",
+            "$4$ s",
+            "$2$ s",
+            "$1$ s"
+        ],
+        "correct_option": "$4$ s",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/trigonometria/trigonometricas_01_02.webp"
+    },
+    {
+        "id": "OLI10-TG10-e92beb0095",
+        "content": "La tabla recorre un ciclo completo de una altura sinusoidal; los extremos registrados son su mínimo y su máximo. ¿Cuál es el rango de la altura?",
+        "difficulty": 950,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "gráficas y transformaciones",
+        "options": [
+            "$[-2,2]$ m",
+            "$[-1,5]$ m",
+            "$[1,5]$ m",
+            "$[1,3]$ m"
+        ],
+        "correct_option": "$[1,5]$ m",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/trigonometria/trigonometricas_01_03.webp"
+    },
+    {
+        "id": "OLI10-TG10-e39517cdb7",
+        "content": "Un elevador vertical oscila entre 2 m y 10 m de altura y completa un ciclo cada 8 s. En t=0 está a 6 m y empieza a subir. ¿Qué modelo representa su altura h(t)?",
+        "difficulty": 1200,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "gráficas y transformaciones",
+        "options": [
+            "$h(t)=6\\sin(\\pi t/4)+4$",
+            "$h(t)=4\\sin(\\pi t/8)+6$",
+            "$h(t)=4\\sin(8t)+6$",
+            "$h(t)=4\\sin(\\pi t/4)+6$"
+        ],
+        "correct_option": "$h(t)=4\\sin(\\pi t/4)+6$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-8365c44089",
+        "content": "Luis dice que $y=\\sin(4x)$ tiene periodo 4 porque ese es el número que multiplica a x. ¿Qué periodo corrige su lectura?",
+        "difficulty": 1100,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "gráficas y transformaciones",
+        "options": [
+            "$\\frac{\\pi}{2}$; se necesita que 4x aumente 2π.",
+            "$4$; el coeficiente siempre coincide con el periodo.",
+            "$\\frac{\\pi}{4}$; se divide π entre el coeficiente.",
+            "$\\frac{\\pi}{8}$; el primer máximo ya completa un ciclo."
+        ],
+        "correct_option": "$\\frac{\\pi}{2}$; se necesita que 4x aumente 2π.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-9770354e83",
+        "content": "La curva dibujada se obtiene trasladando horizontalmente $y=\\sin(2x)$. Entre los desplazamientos equivalentes, ¿cuál tiene la menor distancia al origen?",
+        "difficulty": 1300,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "gráficas y transformaciones",
+        "options": [
+            "$\\frac{\\pi}{3}$ hacia la derecha.",
+            "$\\frac{\\pi}{6}$ hacia la derecha.",
+            "$\\frac{\\pi}{6}$ hacia la izquierda.",
+            "$\\frac{5 \\pi}{12}$ hacia la derecha."
+        ],
+        "correct_option": "$\\frac{\\pi}{6}$ hacia la derecha.",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/trigonometria/trigonometricas_01_06.webp"
+    },
+    {
+        "id": "OLI10-TG10-43c94b20da",
+        "content": "Para $y=-2\\sin x+5$, una alumna escribe «amplitud −2 y rango [−2,2]». ¿Cuál revisión corrige ambas lecturas?",
+        "difficulty": 1250,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "gráficas y transformaciones",
+        "options": [
+            "$-2\\ ;\\ [3,7]$; el signo del coeficiente debe conservarse en la amplitud.",
+            "$2\\ ;\\ [-2,2]$; el desplazamiento vertical no altera el rango.",
+            "$2\\ ;\\ [3,7]$; la amplitud es positiva y el rango incorpora el nivel medio.",
+            "$5\\ ;\\ [-7,3]$; el nivel medio es −2 y la amplitud es 5."
+        ],
+        "correct_option": "$2\\ ;\\ [3,7]$; la amplitud es positiva y el rango incorpora el nivel medio.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-317797db38",
+        "content": "¿Cuál es el valor principal de $\\arcsin(1/2)$, en radianes?",
+        "difficulty": 800,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "funciones inversas",
+        "options": [
+            "$2$",
+            "$\\frac{5 \\pi}{6}$",
+            "$\\frac{\\pi}{3}$",
+            "$\\frac{\\pi}{6}$"
+        ],
+        "correct_option": "$\\frac{\\pi}{6}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-1ebf6874fb",
+        "content": "La figura muestra el coseno restringido a $[0,\\pi]$ y la línea horizontal $y=-1/2$. Leyendo su intersección, ¿cuál es $\\arccos(-1/2)$?",
+        "difficulty": 850,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "funciones inversas",
+        "options": [
+            "$\\frac{2 \\pi}{3}$",
+            "$- \\frac{\\pi}{3}$",
+            "$\\frac{4 \\pi}{3}$",
+            "$- \\frac{\\pi}{6}$"
+        ],
+        "correct_option": "$\\frac{2 \\pi}{3}$",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/trigonometria/trigonometricas_01_09.webp"
+    },
+    {
+        "id": "OLI10-TG10-7e1b00c980",
+        "content": "La tabla pertenece al seno restringido a $[-\\pi/2,\\pi/2]$. ¿Qué valor de $\\arcsin(-1/2)$ se lee al invertir la relación?",
+        "difficulty": 1000,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "funciones inversas",
+        "options": [
+            "$\\frac{7 \\pi}{6}$",
+            "$- \\frac{\\pi}{6}$",
+            "$\\frac{2 \\pi}{3}$",
+            "$-2$"
+        ],
+        "correct_option": "$- \\frac{\\pi}{6}$",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/trigonometria/trigonometricas_01_10.webp"
+    },
+    {
+        "id": "OLI10-TG10-d1a87cb664",
+        "content": "Una rampa recta mide 10 m de largo y salva una altura de 6 m. ¿Qué expresión da su ángulo agudo con el suelo, en radianes?",
+        "difficulty": 1200,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "funciones inversas",
+        "options": [
+            "$\\arccos(3/5)$",
+            "$\\pi-\\arcsin(3/5)$",
+            "$\\arcsin(3/5)$",
+            "$\\frac{5}{3}$"
+        ],
+        "correct_option": "$\\arcsin(3/5)$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-513a400d77",
+        "content": "Una estudiante simplifica $\\arcsin(\\sin(5\\pi/6))$ como $5\\pi/6$, diciendo que las funciones siempre se cancelan. ¿Qué resultado revisa su afirmación?",
+        "difficulty": 1100,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "funciones inversas",
+        "options": [
+            "$\\frac{5 \\pi}{6}$; la composición siempre devuelve cualquier entrada.",
+            "$\\frac{\\pi}{3}$; debe usarse el ángulo del arccoseno de 1/2.",
+            "$2$; la notación inversa pide el recíproco del seno.",
+            "$\\frac{\\pi}{6}$; es el ángulo del rango principal con ese seno."
+        ],
+        "correct_option": "$\\frac{\\pi}{6}$; es el ángulo del rango principal con ese seno.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-54926999a3",
+        "content": "Un compañero dice que para obtener la función arcoseno basta con recordar que el seno toma valores entre −1 y 1, sin restringir sus entradas. ¿Qué argumento completa correctamente la construcción?",
+        "difficulty": 1300,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "funciones inversas",
+        "options": [
+            "Restringir el dominio del seno a $[-\\pi/2,\\pi/2]$, donde es uno a uno, y conservar su rango $[-1,1]$.",
+            "No hay que restringir el dominio, porque la función inversa es simplemente $1/\\sin x$.",
+            "Restringir el dominio del seno a $[0,\\pi]$, usando sin cambios el intervalo principal del arccoseno.",
+            "Usar $[0,2\\pi]$, porque $\\arcsin(\\sin x)=x$ para cualquier ángulo de una vuelta."
+        ],
+        "correct_option": "Restringir el dominio del seno a $[-\\pi/2,\\pi/2]$, donde es uno a uno, y conservar su rango $[-1,1]$.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-6d678ea2f1",
+        "content": "Para hallar $\\arctan(\\tan(3\\pi/4))$, un alumno cancela las funciones y entrega $3\\pi/4$. ¿Cuál es el valor principal correcto?",
+        "difficulty": 1250,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "funciones inversas",
+        "options": [
+            "$\\frac{3 \\pi}{4}$; las funciones se cancelan sin restricción.",
+            "$- \\frac{\\pi}{4}$; tiene tangente −1 y está entre −π/2 y π/2.",
+            "$\\frac{7 \\pi}{4}$; basta elegir cualquier ángulo con tangente −1.",
+            "$-1$; debe tomarse el recíproco del valor −1."
+        ],
+        "correct_option": "$- \\frac{\\pi}{4}$; tiene tangente −1 y está entre −π/2 y π/2.",
+        "tags": [
+            "Argumentación"
         ]
     },
     {

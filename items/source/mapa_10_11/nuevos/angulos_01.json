@@ -1,0 +1,401 @@
+{
+ "items": [
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Ángulos y su medida",
+   "subtopic": "arco y sector",
+   "content": "En una circunferencia de radio $45$ cm, un ángulo central mide $\\pi/90$ rad. ¿Cuánto mide el arco que abarca?",
+   "options": [
+    "$\\frac{\\pi}{2}$ cm",
+    "$90$ cm",
+    "$\\frac{45 \\pi}{4}$ cm",
+    "$\\frac{\\pi}{90}$ cm"
+   ],
+   "correct_option": "$\\frac{\\pi}{2}$ cm",
+   "difficulty": 800,
+   "demanda": "rutina",
+   "distractores": {
+    "$90$ cm": "arco_con_angulo_en_grados",
+    "$\\frac{45 \\pi}{4}$ cm": "arco_confundido_con_area_sector",
+    "$\\frac{\\pi}{90}$ cm": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "La longitud es $s=r\\theta=45\\cdot\\pi/90=\\pi/2$ cm. El área sería otra magnitud.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Ángulos y su medida",
+   "subtopic": "arco y sector",
+   "content": "La figura representa un sector circular. El segmento marcado es su radio y el ángulo está en radianes. ¿Cuál es el área sombreada?",
+   "options": [
+    "$6 \\pi$ cm$^2$",
+    "$3 \\pi$ cm$^2$",
+    "$\\pi$ cm$^2$",
+    "$2 \\pi$ cm$^2$"
+   ],
+   "correct_option": "$3 \\pi$ cm$^2$",
+   "difficulty": 850,
+   "demanda": "interpretacion",
+   "distractores": {
+    "$6 \\pi$ cm$^2$": "sector_olvida_el_medio",
+    "$\\pi$ cm$^2$": "sector_con_radio_sin_cuadrado",
+    "$2 \\pi$ cm$^2$": "arco_confundido_con_area_sector"
+   },
+   "solucion": "Se leen $r=3$ cm y $\\theta=2\\pi/3$ rad. El área es $\\tfrac12r^2\\theta=3\\pi$ cm².",
+   "fuente": "propia",
+   "image": "angulos_01_02.png"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Ángulos y su medida",
+   "subtopic": "arco y sector",
+   "content": "Un limpiaparabrisas de $0{,}4$ m de largo gira alrededor de uno de sus extremos y barre $3\\pi/4$ rad. Se idealiza como un segmento y se cuenta toda la región barrida. ¿Qué área limpia?",
+   "options": [
+    "$\\frac{3 \\pi}{25}$ m$^2$",
+    "$\\frac{3 \\pi}{20}$ m$^2$",
+    "$\\frac{3 \\pi}{50}$ m$^2$",
+    "$\\frac{3 \\pi}{10}$ m$^2$"
+   ],
+   "correct_option": "$\\frac{3 \\pi}{50}$ m$^2$",
+   "difficulty": 1150,
+   "demanda": "modelacion",
+   "distractores": {
+    "$\\frac{3 \\pi}{25}$ m$^2$": "sector_olvida_el_medio",
+    "$\\frac{3 \\pi}{20}$ m$^2$": "sector_con_radio_sin_cuadrado",
+    "$\\frac{3 \\pi}{10}$ m$^2$": "arco_confundido_con_area_sector"
+   },
+   "solucion": "La zona barrida es un sector de radio $2/5$ m: $A=\\tfrac12(2/5)^2(3\\pi/4)=3\\pi/50$ m².",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Ángulos y su medida",
+   "subtopic": "arco y sector",
+   "content": "Un abanico abierto se modela como un sector de radio $4$ cm y ángulo $\\pi/2$ rad. Una estudiante calcula $4(\\pi/2)=2\\pi$ y lo presenta como el área. ¿Qué corrección es válida?",
+   "options": [
+    "$2 \\pi$ cm$^2$; multiplicar radio por ángulo ya da el área.",
+    "$8 \\pi$ cm$^2$; basta usar $r^2\\theta$.",
+    "$\\pi$ cm$^2$; se usa $\\tfrac12 r\\theta$.",
+    "$4 \\pi$ cm$^2$; debe usar $\\tfrac12 r^2\\theta$, pues calculó una longitud."
+   ],
+   "correct_option": "$4 \\pi$ cm$^2$; debe usar $\\tfrac12 r^2\\theta$, pues calculó una longitud.",
+   "difficulty": 1250,
+   "demanda": "argumentacion",
+   "distractores": {
+    "$2 \\pi$ cm$^2$; multiplicar radio por ángulo ya da el área.": "arco_confundido_con_area_sector",
+    "$8 \\pi$ cm$^2$; basta usar $r^2\\theta$.": "sector_olvida_el_medio",
+    "$\\pi$ cm$^2$; se usa $\\tfrac12 r\\theta$.": "sector_con_radio_sin_cuadrado"
+   },
+   "solucion": "El producto $r\\theta$ es longitud de arco. El área es $\\tfrac12\\cdot16\\cdot\\pi/2=4\\pi$ cm².",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Ángulos y su medida",
+   "subtopic": "arco y sector",
+   "content": "La tabla contiene las medidas de tres paneles con forma de sector circular. ¿Cuál es el área del panel C?",
+   "options": [
+    "$10 \\pi$ m$^2$",
+    "$20 \\pi$ m$^2$",
+    "$2 \\pi$ m$^2$",
+    "$4 \\pi$ m$^2$"
+   ],
+   "correct_option": "$10 \\pi$ m$^2$",
+   "difficulty": 1300,
+   "demanda": "interpretacion",
+   "distractores": {
+    "$20 \\pi$ m$^2$": "sector_olvida_el_medio",
+    "$2 \\pi$ m$^2$": "sector_con_radio_sin_cuadrado",
+    "$4 \\pi$ m$^2$": "arco_confundido_con_area_sector"
+   },
+   "solucion": "En la fila C se leen $r=5$ y $\\theta=4\\pi/5$. Por tanto $A=\\tfrac12\\cdot25\\cdot4\\pi/5=10\\pi$ m².",
+   "fuente": "propia",
+   "image": "angulos_01_05.png"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Ángulos y su medida",
+   "subtopic": "ángulo de referencia y coterminales",
+   "content": "¿Cuál es el ángulo de referencia de $570^\\circ$?",
+   "options": [
+    "$60^\\circ$",
+    "$30^\\circ$",
+    "$150^\\circ$",
+    "$210^\\circ$"
+   ],
+   "correct_option": "$30^\\circ$",
+   "difficulty": 800,
+   "demanda": "rutina",
+   "distractores": {
+    "$60^\\circ$": "referencia_medida_desde_el_eje_y",
+    "$150^\\circ$": "referencia_con_la_regla_de_otro_cuadrante",
+    "$210^\\circ$": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "Al quitar una vuelta queda $210^\\circ$, en el tercer cuadrante. Su distancia angular al eje x es $210^\\circ-180^\\circ=30^\\circ$.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Ángulos y su medida",
+   "subtopic": "ángulo de referencia y coterminales",
+   "content": "La figura muestra el lado terminal de un ángulo en posición normal. La flecha indica un giro antihorario de $230^\\circ$ desde el semieje x positivo. ¿Cuál es su ángulo de referencia?",
+   "options": [
+    "$40^\\circ$",
+    "$130^\\circ$",
+    "$50^\\circ$",
+    "$230^\\circ$"
+   ],
+   "correct_option": "$50^\\circ$",
+   "difficulty": 950,
+   "demanda": "interpretacion",
+   "distractores": {
+    "$40^\\circ$": "referencia_medida_desde_el_eje_y",
+    "$130^\\circ$": "referencia_con_la_regla_de_otro_cuadrante",
+    "$230^\\circ$": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "El lado terminal está en el tercer cuadrante; el ángulo hasta el semieje x negativo es $230^\\circ-180^\\circ=50^\\circ$.",
+   "fuente": "propia",
+   "image": "angulos_01_07.png"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Ángulos y su medida",
+   "subtopic": "ángulo de referencia y coterminales",
+   "content": "Una plataforma fotográfica apunta inicialmente a $25^\\circ$ respecto al este y gira $1030^\\circ$ en sentido antihorario. ¿Qué ángulo del intervalo $[0^\\circ,360^\\circ)$ representa su orientación final?",
+   "options": [
+    "$155^\\circ$",
+    "$695^\\circ$",
+    "$310^\\circ$",
+    "$335^\\circ$"
+   ],
+   "correct_option": "$335^\\circ$",
+   "difficulty": 1200,
+   "demanda": "modelacion",
+   "distractores": {
+    "$155^\\circ$": "coterminal_suma_media_vuelta",
+    "$695^\\circ$": "coterminal_no_reduce_todas_las_vueltas",
+    "$310^\\circ$": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "La posición acumulada es $25^\\circ+1030^\\circ=1055^\\circ$. Al restar dos vueltas queda $335^\\circ$; reducir módulo $180^\\circ$ confundiría direcciones opuestas.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Ángulos y su medida",
+   "subtopic": "ángulo de referencia y coterminales",
+   "content": "La tabla registra orientaciones acumuladas, todas en posición normal. ¿Cuál es el ángulo de referencia del registro B?",
+   "options": [
+    "$\\frac{\\pi}{3}$ rad",
+    "$\\frac{\\pi}{6}$ rad",
+    "$\\frac{4 \\pi}{3}$ rad",
+    "$\\frac{2 \\pi}{3}$ rad"
+   ],
+   "correct_option": "$\\frac{\\pi}{3}$ rad",
+   "difficulty": 850,
+   "demanda": "interpretacion",
+   "distractores": {
+    "$\\frac{\\pi}{6}$ rad": "referencia_medida_desde_el_eje_y",
+    "$\\frac{4 \\pi}{3}$ rad": "referencia_con_la_regla_de_otro_cuadrante",
+    "$\\frac{2 \\pi}{3}$ rad": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "$26\\pi/3-4(2\\pi)=2\\pi/3$. Está en el segundo cuadrante: el ángulo de referencia es $\\pi-2\\pi/3=\\pi/3$.",
+   "fuente": "propia",
+   "image": "angulos_01_09.png"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Ángulos y su medida",
+   "subtopic": "ángulo de referencia y coterminales",
+   "content": "Para representar $845^\\circ$ en $[0^\\circ,360^\\circ)$, una estudiante resta una vuelta y obtiene $485^\\circ$. Afirma que ya terminó porque el ángulo es coterminal. ¿Qué respuesta corrige su conclusión?",
+   "options": [
+    "$485^\\circ$; ser coterminal basta aunque no esté en el intervalo.",
+    "$125^\\circ$; debe restar otra vuelta para entrar al intervalo pedido.",
+    "$305^\\circ$; debe quitar media vuelta a 485°.",
+    "$55^\\circ$; el ángulo de referencia es la orientación solicitada."
+   ],
+   "correct_option": "$125^\\circ$; debe restar otra vuelta para entrar al intervalo pedido.",
+   "difficulty": 1100,
+   "demanda": "argumentacion",
+   "distractores": {
+    "$485^\\circ$; ser coterminal basta aunque no esté en el intervalo.": "coterminal_no_reduce_todas_las_vueltas",
+    "$305^\\circ$; debe quitar media vuelta a 485°.": "coterminal_suma_media_vuelta",
+    "$55^\\circ$; el ángulo de referencia es la orientación solicitada.": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "$485^\\circ$ es coterminal, pero queda fuera del intervalo. Otra resta de $360^\\circ$ da $125^\\circ$; $55^\\circ$ es solo su referencia.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Ángulos y su medida",
+   "subtopic": "ángulo de referencia y coterminales",
+   "content": "Luis afirma que $-17\\pi/6$ es coterminal con $\\pi/6$ porque tienen el mismo ángulo de referencia. ¿Cuál comparación es correcta? En cada opción se da primero el representante en $[0,2\\pi)$ y luego su referencia.",
+   "options": [
+    "$\\pi/6\\ ;\\ \\pi/6$; sumar medias vueltas conserva siempre el lado terminal.",
+    "$7\\pi/6\\ ;\\ \\pi/3$; la referencia se mide hasta el eje y.",
+    "$7\\pi/6\\ ;\\ \\pi/6$; compartir referencia no implica compartir lado terminal.",
+    "$7\\pi/6\\ ;\\ 5\\pi/6$; para ese cuadrante se resta la orientación de 2π."
+   ],
+   "correct_option": "$7\\pi/6\\ ;\\ \\pi/6$; compartir referencia no implica compartir lado terminal.",
+   "difficulty": 1300,
+   "demanda": "argumentacion",
+   "distractores": {
+    "$\\pi/6\\ ;\\ \\pi/6$; sumar medias vueltas conserva siempre el lado terminal.": "coterminal_suma_media_vuelta",
+    "$7\\pi/6\\ ;\\ \\pi/3$; la referencia se mide hasta el eje y.": "referencia_medida_desde_el_eje_y",
+    "$7\\pi/6\\ ;\\ 5\\pi/6$; para ese cuadrante se resta la orientación de 2π.": "referencia_con_la_regla_de_otro_cuadrante"
+   },
+   "solucion": "Al sumar $4\\pi$ se obtiene $7\\pi/6$, en el tercer cuadrante. La referencia es $7\\pi/6-\\pi=\\pi/6$, pero $7\\pi/6$ y $\\pi/6$ apuntan en sentidos opuestos.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Ángulos y su medida",
+   "subtopic": "velocidad angular",
+   "content": "Un punto gira a $24$ revoluciones por minuto, a $1/4$ m del centro. Usa $v=\\omega r$ y expresa en m/s su rapidez lineal.",
+   "options": [
+    "$\\frac{4 \\pi}{5}$ m/s",
+    "$\\frac{16 \\pi}{5}$ m/s",
+    "$\\frac{1}{10}$ m/s",
+    "$\\frac{\\pi}{5}$ m/s"
+   ],
+   "correct_option": "$\\frac{\\pi}{5}$ m/s",
+   "difficulty": 800,
+   "demanda": "rutina",
+   "distractores": {
+    "$\\frac{4 \\pi}{5}$ m/s": "velocidad_lineal_sin_el_radio",
+    "$\\frac{16 \\pi}{5}$ m/s": "velocidad_lineal_divide_por_el_radio",
+    "$\\frac{1}{10}$ m/s": "rpm_sin_pasar_a_radianes"
+   },
+   "solucion": "$\\omega=24(2\\pi)/60=4\\pi/5$ rad/s. Entonces $v=(4\\pi/5)(1/4)=\\pi/5$ m/s.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Ángulos y su medida",
+   "subtopic": "velocidad angular",
+   "content": "La gráfica muestra la posición angular de un rotor cuyo radio es $0{,}2$ m. ¿Cuál es la rapidez lineal de su borde?",
+   "options": [
+    "$\\frac{3}{5}$ m/s",
+    "$3$ m/s",
+    "$15$ m/s",
+    "$8$ m/s"
+   ],
+   "correct_option": "$\\frac{3}{5}$ m/s",
+   "difficulty": 850,
+   "demanda": "interpretacion",
+   "distractores": {
+    "$3$ m/s": "velocidad_lineal_sin_el_radio",
+    "$15$ m/s": "velocidad_lineal_divide_por_el_radio",
+    "$8$ m/s": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "La pendiente es $(14-2)/(4-0)=3$ rad/s, no la posición angular 8 rad en t=2. La rapidez del borde es $3(0{,}2)=0{,}6$ m/s.",
+   "fuente": "propia",
+   "image": "angulos_01_13.png"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Ángulos y su medida",
+   "subtopic": "velocidad angular",
+   "content": "Dos poleas se unen con una banda que no resbala. La conductora tiene radio $0{,}12$ m y gira a $5$ rad/s; la otra tiene radio $0{,}30$ m. ¿Cuál es la rapidez angular de la segunda?",
+   "options": [
+    "$5$ rad/s",
+    "$2$ rad/s",
+    "$\\frac{9}{50}$ rad/s",
+    "$\\frac{3}{5}$ rad/s"
+   ],
+   "correct_option": "$2$ rad/s",
+   "difficulty": 1200,
+   "demanda": "modelacion",
+   "distractores": {
+    "$5$ rad/s": "poleas_con_la_misma_velocidad_angular",
+    "$\\frac{9}{50}$ rad/s": "velocidad_lineal_divide_por_el_radio",
+    "$\\frac{3}{5}$ rad/s": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "La banda comparte rapidez lineal: $v=5(0{,}12)=0{,}6$ m/s. Por tanto $\\omega_2=0{,}6/0{,}30=2$ rad/s; multiplicar v por el segundo radio daría el error 0,18.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Ángulos y su medida",
+   "subtopic": "velocidad angular",
+   "content": "La tabla contiene datos de tres piezas que giran uniformemente. ¿Cuál es la rapidez lineal del borde de la pieza B?",
+   "options": [
+    "$\\frac{9}{10}$ m/s",
+    "$6 \\pi$ m/s",
+    "$\\frac{9 \\pi}{5}$ m/s",
+    "$20 \\pi$ m/s"
+   ],
+   "correct_option": "$\\frac{9 \\pi}{5}$ m/s",
+   "difficulty": 950,
+   "demanda": "interpretacion",
+   "distractores": {
+    "$\\frac{9}{10}$ m/s": "rpm_sin_pasar_a_radianes",
+    "$6 \\pi$ m/s": "velocidad_lineal_sin_el_radio",
+    "$20 \\pi$ m/s": "velocidad_lineal_divide_por_el_radio"
+   },
+   "solucion": "B da 3 vueltas por segundo, es decir $6\\pi$ rad/s. Con radio $0{,}3$ m, $v=6\\pi(0{,}3)=9\\pi/5$ m/s.",
+   "fuente": "propia",
+   "image": "angulos_01_15.png"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Ángulos y su medida",
+   "subtopic": "velocidad angular",
+   "content": "El minutero de un reloj mide $0{,}18$ m. Un alumno calcula la rapidez de su punta usando una vuelta cada 60 segundos. ¿Cuál resultado corrige ese dato y la rapidez?",
+   "options": [
+    "$\\frac{3 \\pi}{500}$ m/s; una vuelta del minutero tarda 60 s.",
+    "$\\frac{1}{20000}$ m/s; basta dividir una vuelta entre 3600 y multiplicar por 0,18.",
+    "$\\frac{\\pi}{1800}$ m/s; la rapidez lineal coincide con 2π/3600.",
+    "$\\frac{\\pi}{10000}$ m/s; una vuelta del minutero tarda 3600 s."
+   ],
+   "correct_option": "$\\frac{\\pi}{10000}$ m/s; una vuelta del minutero tarda 3600 s.",
+   "difficulty": 1100,
+   "demanda": "argumentacion",
+   "distractores": {
+    "$\\frac{3 \\pi}{500}$ m/s; una vuelta del minutero tarda 60 s.": "habito_cambia_de_unidad_sin_convertir",
+    "$\\frac{1}{20000}$ m/s; basta dividir una vuelta entre 3600 y multiplicar por 0,18.": "rpm_sin_pasar_a_radianes",
+    "$\\frac{\\pi}{1800}$ m/s; la rapidez lineal coincide con 2π/3600.": "velocidad_lineal_sin_el_radio"
+   },
+   "solucion": "El minutero completa una vuelta en una hora. $v=(2\\pi/3600)(0{,}18)=\\pi/10000$ m/s; una vuelta por minuto corresponde al segundero.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Ángulos y su medida",
+   "subtopic": "velocidad angular",
+   "content": "Dos engranajes en contacto tienen radios de 4 cm y 10 cm, sin deslizamiento. El pequeño gira a 30 rpm. Un técnico dice que el grande también debe girar a 30 rpm. ¿Cuál rapidez, en magnitud, corrige su afirmación?",
+   "options": [
+    "$12$ rpm; los bordes comparten rapidez lineal, no rapidez angular.",
+    "$30$ rpm; el contacto obliga a igualar las rpm.",
+    "$75$ rpm; se usa la relación incorrecta v = ω/r y se invierte para la otra pieza.",
+    "$\\frac{2}{5}$ rpm; basta dar la razón entre los radios."
+   ],
+   "correct_option": "$12$ rpm; los bordes comparten rapidez lineal, no rapidez angular.",
+   "difficulty": 1300,
+   "demanda": "argumentacion",
+   "distractores": {
+    "$30$ rpm; el contacto obliga a igualar las rpm.": "poleas_con_la_misma_velocidad_angular",
+    "$75$ rpm; se usa la relación incorrecta v = ω/r y se invierte para la otra pieza.": "velocidad_lineal_divide_por_el_radio",
+    "$\\frac{2}{5}$ rpm; basta dar la razón entre los radios.": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "Sin deslizamiento $\\omega_1r_1=\\omega_2r_2$. La razón de radios es $4/10$, y la rapidez del grande es $30(4/10)=12$ rpm.",
+   "fuente": "propia"
+  }
+ ]
+}

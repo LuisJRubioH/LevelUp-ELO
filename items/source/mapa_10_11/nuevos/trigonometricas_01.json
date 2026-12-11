@@ -1,0 +1,331 @@
+{
+ "items": [
+  {
+   "grade": 10,
+   "nivel": "N2",
+   "topic": "Funciones trigonométricas",
+   "subtopic": "gráficas y transformaciones",
+   "content": "¿Cuál es la amplitud de $y=-3\\sin(2x-\\pi)+1$?",
+   "options": [
+    "$3$",
+    "$-3$",
+    "$1$",
+    "$\\pi$"
+   ],
+   "correct_option": "$3$",
+   "difficulty": 800,
+   "demanda": "rutina",
+   "distractores": {
+    "$-3$": "amplitud_con_signo_sinusoide",
+    "$1$": "intercambia_amplitud_y_nivel_sinusoide",
+    "$\\pi$": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "La amplitud es el valor absoluto del coeficiente: $|-3|=3$. El nivel medio es 1 y el periodo es π.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N2",
+   "topic": "Funciones trigonométricas",
+   "subtopic": "gráficas y transformaciones",
+   "content": "La gráfica representa una sinusoide y el eje horizontal está en segundos. ¿Cuál es su periodo fundamental?",
+   "options": [
+    "$\\frac{\\pi}{2}$ s",
+    "$4$ s",
+    "$2$ s",
+    "$1$ s"
+   ],
+   "correct_option": "$4$ s",
+   "difficulty": 850,
+   "demanda": "interpretacion",
+   "distractores": {
+    "$\\frac{\\pi}{2}$ s": "confunde_periodo_con_frecuencia_seno",
+    "$2$ s": "periodo_con_pi_en_vez_de_2pi_sinusoide",
+    "$1$ s": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "Los mínimos consecutivos están en t=0 y t=4, y la curva vuelve a la misma fase cada 4 s. El coeficiente angular sería $2\\pi/4=\\pi/2$, que no es el periodo.",
+   "fuente": "propia",
+   "image": "trigonometricas_01_02.png"
+  },
+  {
+   "grade": 10,
+   "nivel": "N2",
+   "topic": "Funciones trigonométricas",
+   "subtopic": "gráficas y transformaciones",
+   "content": "La tabla recorre un ciclo completo de una altura sinusoidal; los extremos registrados son su mínimo y su máximo. ¿Cuál es el rango de la altura?",
+   "options": [
+    "$[-2,2]$ m",
+    "$[-1,5]$ m",
+    "$[1,5]$ m",
+    "$[1,3]$ m"
+   ],
+   "correct_option": "$[1,5]$ m",
+   "difficulty": 950,
+   "demanda": "interpretacion",
+   "distractores": {
+    "$[-2,2]$ m": "rango_sin_sumar_el_nivel_sinusoide",
+    "$[-1,5]$ m": "intercambia_amplitud_y_nivel_sinusoide",
+    "$[1,3]$ m": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "El mínimo es 1 y el máximo 5, ambos alcanzados: el rango es [1,5]. La amplitud es 2 y el nivel medio 3; quedarse con los dos primeros datos pierde el máximo.",
+   "fuente": "propia",
+   "image": "trigonometricas_01_03.png"
+  },
+  {
+   "grade": 10,
+   "nivel": "N2",
+   "topic": "Funciones trigonométricas",
+   "subtopic": "gráficas y transformaciones",
+   "content": "Un elevador vertical oscila entre 2 m y 10 m de altura y completa un ciclo cada 8 s. En t=0 está a 6 m y empieza a subir. ¿Qué modelo representa su altura h(t)?",
+   "options": [
+    "$h(t)=6\\sin(\\pi t/4)+4$",
+    "$h(t)=4\\sin(\\pi t/8)+6$",
+    "$h(t)=4\\sin(8t)+6$",
+    "$h(t)=4\\sin(\\pi t/4)+6$"
+   ],
+   "correct_option": "$h(t)=4\\sin(\\pi t/4)+6$",
+   "difficulty": 1200,
+   "demanda": "modelacion",
+   "distractores": {
+    "$h(t)=6\\sin(\\pi t/4)+4$": "intercambia_amplitud_y_nivel_sinusoide",
+    "$h(t)=4\\sin(\\pi t/8)+6$": "periodo_con_pi_en_vez_de_2pi_sinusoide",
+    "$h(t)=4\\sin(8t)+6$": "confunde_periodo_con_frecuencia_seno"
+   },
+   "solucion": "La amplitud es $(10-2)/2=4$, el nivel medio 6 y $b=2\\pi/8=\\pi/4$. El seno positivo empieza en la línea media y sube.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N2",
+   "topic": "Funciones trigonométricas",
+   "subtopic": "gráficas y transformaciones",
+   "content": "Luis dice que $y=\\sin(4x)$ tiene periodo 4 porque ese es el número que multiplica a x. ¿Qué periodo corrige su lectura?",
+   "options": [
+    "$\\frac{\\pi}{2}$; se necesita que 4x aumente 2π.",
+    "$4$; el coeficiente siempre coincide con el periodo.",
+    "$\\frac{\\pi}{4}$; se divide π entre el coeficiente.",
+    "$\\frac{\\pi}{8}$; el primer máximo ya completa un ciclo."
+   ],
+   "correct_option": "$\\frac{\\pi}{2}$; se necesita que 4x aumente 2π.",
+   "difficulty": 1100,
+   "demanda": "argumentacion",
+   "distractores": {
+    "$4$; el coeficiente siempre coincide con el periodo.": "confunde_periodo_con_frecuencia_seno",
+    "$\\frac{\\pi}{4}$; se divide π entre el coeficiente.": "periodo_con_pi_en_vez_de_2pi_sinusoide",
+    "$\\frac{\\pi}{8}$; el primer máximo ya completa un ciclo.": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "Un ciclo requiere $4T=2\\pi$, de donde $T=\\pi/2$. El primer máximo ocurre en $\\pi/8$ y es solo un cuarto de ciclo.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N2",
+   "topic": "Funciones trigonométricas",
+   "subtopic": "gráficas y transformaciones",
+   "content": "La curva dibujada se obtiene trasladando horizontalmente $y=\\sin(2x)$. Entre los desplazamientos equivalentes, ¿cuál tiene la menor distancia al origen?",
+   "options": [
+    "$\\frac{\\pi}{3}$ hacia la derecha.",
+    "$\\frac{\\pi}{6}$ hacia la derecha.",
+    "$\\frac{\\pi}{6}$ hacia la izquierda.",
+    "$\\frac{5 \\pi}{12}$ hacia la derecha."
+   ],
+   "correct_option": "$\\frac{\\pi}{6}$ hacia la derecha.",
+   "difficulty": 1300,
+   "demanda": "interpretacion",
+   "distractores": {
+    "$\\frac{\\pi}{3}$ hacia la derecha.": "desfase_sin_dividir_entre_b",
+    "$\\frac{\\pi}{6}$ hacia la izquierda.": "traslada_al_lado_contrario_sinusoide",
+    "$\\frac{5 \\pi}{12}$ hacia la derecha.": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "El cruce ascendente que en la función base ocurre en 0 aparece en $\\pi/6$: la curva es $\\sin(2(x-\\pi/6))$. El máximo $5\\pi/12$ no señala el comienzo del ciclo.",
+   "fuente": "propia",
+   "image": "trigonometricas_01_06.png"
+  },
+  {
+   "grade": 10,
+   "nivel": "N2",
+   "topic": "Funciones trigonométricas",
+   "subtopic": "gráficas y transformaciones",
+   "content": "Para $y=-2\\sin x+5$, una alumna escribe «amplitud −2 y rango [−2,2]». ¿Cuál revisión corrige ambas lecturas?",
+   "options": [
+    "$-2\\ ;\\ [3,7]$; el signo del coeficiente debe conservarse en la amplitud.",
+    "$2\\ ;\\ [-2,2]$; el desplazamiento vertical no altera el rango.",
+    "$2\\ ;\\ [3,7]$; la amplitud es positiva y el rango incorpora el nivel medio.",
+    "$5\\ ;\\ [-7,3]$; el nivel medio es −2 y la amplitud es 5."
+   ],
+   "correct_option": "$2\\ ;\\ [3,7]$; la amplitud es positiva y el rango incorpora el nivel medio.",
+   "difficulty": 1250,
+   "demanda": "argumentacion",
+   "distractores": {
+    "$-2\\ ;\\ [3,7]$; el signo del coeficiente debe conservarse en la amplitud.": "amplitud_con_signo_sinusoide",
+    "$2\\ ;\\ [-2,2]$; el desplazamiento vertical no altera el rango.": "rango_sin_sumar_el_nivel_sinusoide",
+    "$5\\ ;\\ [-7,3]$; el nivel medio es −2 y la amplitud es 5.": "intercambia_amplitud_y_nivel_sinusoide"
+   },
+   "solucion": "La amplitud es $|-2|=2$ y el nivel medio es 5. Así $5-2\\le y\\le5+2$, es decir [3,7].",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N2",
+   "topic": "Funciones trigonométricas",
+   "subtopic": "funciones inversas",
+   "content": "¿Cuál es el valor principal de $\\arcsin(1/2)$, en radianes?",
+   "options": [
+    "$2$",
+    "$\\frac{5 \\pi}{6}$",
+    "$\\frac{\\pi}{3}$",
+    "$\\frac{\\pi}{6}$"
+   ],
+   "correct_option": "$\\frac{\\pi}{6}$",
+   "difficulty": 800,
+   "demanda": "rutina",
+   "distractores": {
+    "$2$": "inversa_leida_como_reciproco",
+    "$\\frac{5 \\pi}{6}$": "inversa_fuera_del_rango_principal",
+    "$\\frac{\\pi}{3}$": "arcsen_y_arccos_intercambiados"
+   },
+   "solucion": "El ángulo $\\pi/6$ pertenece a $[-\\pi/2,\\pi/2]$ y su seno es 1/2; $5\\pi/6$ tiene el mismo seno, pero no es el valor principal.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N2",
+   "topic": "Funciones trigonométricas",
+   "subtopic": "funciones inversas",
+   "content": "La figura muestra el coseno restringido a $[0,\\pi]$ y la línea horizontal $y=-1/2$. Leyendo su intersección, ¿cuál es $\\arccos(-1/2)$?",
+   "options": [
+    "$\\frac{2 \\pi}{3}$",
+    "$- \\frac{\\pi}{3}$",
+    "$\\frac{4 \\pi}{3}$",
+    "$- \\frac{\\pi}{6}$"
+   ],
+   "correct_option": "$\\frac{2 \\pi}{3}$",
+   "difficulty": 850,
+   "demanda": "interpretacion",
+   "distractores": {
+    "$- \\frac{\\pi}{3}$": "arccos_de_negativo_como_negativo",
+    "$\\frac{4 \\pi}{3}$": "inversa_fuera_del_rango_principal",
+    "$- \\frac{\\pi}{6}$": "arcsen_y_arccos_intercambiados"
+   },
+   "solucion": "La intersección en el intervalo permitido está en $2\\pi/3$. La salida del arccoseno pertenece a [0,π], por lo que no es un ángulo negativo.",
+   "fuente": "propia",
+   "image": "trigonometricas_01_09.png"
+  },
+  {
+   "grade": 10,
+   "nivel": "N2",
+   "topic": "Funciones trigonométricas",
+   "subtopic": "funciones inversas",
+   "content": "La tabla pertenece al seno restringido a $[-\\pi/2,\\pi/2]$. ¿Qué valor de $\\arcsin(-1/2)$ se lee al invertir la relación?",
+   "options": [
+    "$\\frac{7 \\pi}{6}$",
+    "$- \\frac{\\pi}{6}$",
+    "$\\frac{2 \\pi}{3}$",
+    "$-2$"
+   ],
+   "correct_option": "$- \\frac{\\pi}{6}$",
+   "difficulty": 1000,
+   "demanda": "interpretacion",
+   "distractores": {
+    "$\\frac{7 \\pi}{6}$": "inversa_fuera_del_rango_principal",
+    "$\\frac{2 \\pi}{3}$": "arcsen_y_arccos_intercambiados",
+    "$-2$": "inversa_leida_como_reciproco"
+   },
+   "solucion": "En la tabla, el seno −1/2 corresponde a $-\\pi/6$. Al invertir se intercambian entrada y salida; no se toma el recíproco de −1/2.",
+   "fuente": "propia",
+   "image": "trigonometricas_01_10.png"
+  },
+  {
+   "grade": 10,
+   "nivel": "N2",
+   "topic": "Funciones trigonométricas",
+   "subtopic": "funciones inversas",
+   "content": "Una rampa recta mide 10 m de largo y salva una altura de 6 m. ¿Qué expresión da su ángulo agudo con el suelo, en radianes?",
+   "options": [
+    "$\\arccos(3/5)$",
+    "$\\pi-\\arcsin(3/5)$",
+    "$\\arcsin(3/5)$",
+    "$\\frac{5}{3}$"
+   ],
+   "correct_option": "$\\arcsin(3/5)$",
+   "difficulty": 1200,
+   "demanda": "modelacion",
+   "distractores": {
+    "$\\arccos(3/5)$": "arcsen_y_arccos_intercambiados",
+    "$\\pi-\\arcsin(3/5)$": "inversa_fuera_del_rango_principal",
+    "$\\frac{5}{3}$": "inversa_leida_como_reciproco"
+   },
+   "solucion": "La rampa es la hipotenusa y la altura el cateto opuesto: $\\sin\\theta=6/10=3/5$. Como θ es agudo, $\\theta=\\arcsin(3/5)$.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N2",
+   "topic": "Funciones trigonométricas",
+   "subtopic": "funciones inversas",
+   "content": "Una estudiante simplifica $\\arcsin(\\sin(5\\pi/6))$ como $5\\pi/6$, diciendo que las funciones siempre se cancelan. ¿Qué resultado revisa su afirmación?",
+   "options": [
+    "$\\frac{5 \\pi}{6}$; la composición siempre devuelve cualquier entrada.",
+    "$\\frac{\\pi}{3}$; debe usarse el ángulo del arccoseno de 1/2.",
+    "$2$; la notación inversa pide el recíproco del seno.",
+    "$\\frac{\\pi}{6}$; es el ángulo del rango principal con ese seno."
+   ],
+   "correct_option": "$\\frac{\\pi}{6}$; es el ángulo del rango principal con ese seno.",
+   "difficulty": 1100,
+   "demanda": "argumentacion",
+   "distractores": {
+    "$\\frac{5 \\pi}{6}$; la composición siempre devuelve cualquier entrada.": "inversa_de_la_compuesta_siempre_cancela",
+    "$\\frac{\\pi}{3}$; debe usarse el ángulo del arccoseno de 1/2.": "arcsen_y_arccos_intercambiados",
+    "$2$; la notación inversa pide el recíproco del seno.": "inversa_leida_como_reciproco"
+   },
+   "solucion": "$\\sin(5\\pi/6)=1/2$, y el único ángulo de $[-\\pi/2,\\pi/2]$ con ese seno es $\\pi/6$.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N2",
+   "topic": "Funciones trigonométricas",
+   "subtopic": "funciones inversas",
+   "content": "Un compañero dice que para obtener la función arcoseno basta con recordar que el seno toma valores entre −1 y 1, sin restringir sus entradas. ¿Qué argumento completa correctamente la construcción?",
+   "options": [
+    "Restringir el dominio del seno a $[-\\pi/2,\\pi/2]$, donde es uno a uno, y conservar su rango $[-1,1]$.",
+    "No hay que restringir el dominio, porque la función inversa es simplemente $1/\\sin x$.",
+    "Restringir el dominio del seno a $[0,\\pi]$, usando sin cambios el intervalo principal del arccoseno.",
+    "Usar $[0,2\\pi]$, porque $\\arcsin(\\sin x)=x$ para cualquier ángulo de una vuelta."
+   ],
+   "correct_option": "Restringir el dominio del seno a $[-\\pi/2,\\pi/2]$, donde es uno a uno, y conservar su rango $[-1,1]$.",
+   "difficulty": 1300,
+   "demanda": "argumentacion",
+   "distractores": {
+    "No hay que restringir el dominio, porque la función inversa es simplemente $1/\\sin x$.": "inversa_leida_como_reciproco",
+    "Restringir el dominio del seno a $[0,\\pi]$, usando sin cambios el intervalo principal del arccoseno.": "arcsen_y_arccos_intercambiados",
+    "Usar $[0,2\\pi]$, porque $\\arcsin(\\sin x)=x$ para cualquier ángulo de una vuelta.": "inversa_de_la_compuesta_siempre_cancela"
+   },
+   "solucion": "En $[-\\pi/2,\\pi/2]$ el seno es estrictamente creciente y recorre todo [−1,1]. En los otros intervalos propuestos repite valores, así que no tiene inversa como función.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N2",
+   "topic": "Funciones trigonométricas",
+   "subtopic": "funciones inversas",
+   "content": "Para hallar $\\arctan(\\tan(3\\pi/4))$, un alumno cancela las funciones y entrega $3\\pi/4$. ¿Cuál es el valor principal correcto?",
+   "options": [
+    "$\\frac{3 \\pi}{4}$; las funciones se cancelan sin restricción.",
+    "$- \\frac{\\pi}{4}$; tiene tangente −1 y está entre −π/2 y π/2.",
+    "$\\frac{7 \\pi}{4}$; basta elegir cualquier ángulo con tangente −1.",
+    "$-1$; debe tomarse el recíproco del valor −1."
+   ],
+   "correct_option": "$- \\frac{\\pi}{4}$; tiene tangente −1 y está entre −π/2 y π/2.",
+   "difficulty": 1250,
+   "demanda": "argumentacion",
+   "distractores": {
+    "$\\frac{3 \\pi}{4}$; las funciones se cancelan sin restricción.": "inversa_de_la_compuesta_siempre_cancela",
+    "$\\frac{7 \\pi}{4}$; basta elegir cualquier ángulo con tangente −1.": "inversa_fuera_del_rango_principal",
+    "$-1$; debe tomarse el recíproco del valor −1.": "inversa_leida_como_reciproco"
+   },
+   "solucion": "$\\tan(3\\pi/4)=-1$. El ángulo de $(-\\pi/2,\\pi/2)$ con tangente −1 es $-\\pi/4$; la restricción principal impide devolver 3π/4.",
+   "fuente": "propia"
+  }
+ ]
+}

@@ -522,7 +522,7 @@
      },
      {
       "etiqueta": "inversa_fuera_del_rango_principal",
-      "error": "Da un ángulo fuera del rango principal: [−π/2, π/2] para arcsen y arctan, [0, π] para arccos.",
+      "error": "Da un ángulo fuera del rango principal: [−π/2, π/2] para arcsen, (−π/2, π/2) para arctan y [0, π] para arccos.",
       "ejemplo": "arcsen(−1/2) = 7π/6"
      },
      {

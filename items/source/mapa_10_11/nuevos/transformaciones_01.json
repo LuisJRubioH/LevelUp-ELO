@@ -1,0 +1,122 @@
+{
+ "items": [
+  {
+   "grade": 11,
+   "nivel": "N2",
+   "topic": "Funciones",
+   "subtopic": "transformaciones de gráficas",
+   "content": "La tabla contiene puntos de una función f. Para $g(x)=-2f(x-3)+1$, ¿qué punto de g corresponde a la fila donde la entrada de f es 1?",
+   "options": [
+    "$\\left(4,-7\\right)$",
+    "$\\left(-2,-7\\right)$",
+    "$\\left(4,-10\\right)$",
+    "$\\left(2,9\\right)$"
+   ],
+   "correct_option": "$\\left(4,-7\\right)$",
+   "difficulty": 800,
+   "demanda": "interpretacion",
+   "distractores": {
+    "$\\left(-2,-7\\right)$": "transf_horizontal_al_reves",
+    "$\\left(4,-10\\right)$": "transf_suma_antes_de_estirar",
+    "$\\left(2,9\\right)$": "transf_reflexion_sobre_el_eje_equivocado"
+   },
+   "solucion": "Se lee f(1)=4. La nueva entrada satisface x−3=1, así x=4, y la nueva salida es −2·4+1=−7.",
+   "fuente": "propia",
+   "image": "transformaciones_01_01.png"
+  },
+  {
+   "grade": 11,
+   "nivel": "N2",
+   "topic": "Funciones",
+   "subtopic": "transformaciones de gráficas",
+   "content": "El punto $(6,-2)$ pertenece a la gráfica de f. Si $g(x)=f(2x-6)+4$, ¿cuál es el punto correspondiente de g?",
+   "options": [
+    "$\\left(15,2\\right)$",
+    "$\\left(6,2\\right)$",
+    "$\\left(9,2\\right)$",
+    "$\\left(0,2\\right)$"
+   ],
+   "correct_option": "$\\left(6,2\\right)$",
+   "difficulty": 950,
+   "demanda": "rutina",
+   "distractores": {
+    "$\\left(15,2\\right)$": "transf_estiramiento_horizontal_al_reves",
+    "$\\left(9,2\\right)$": "transf_corrimiento_sin_factorizar_b",
+    "$\\left(0,2\\right)$": "transf_horizontal_al_reves"
+   },
+   "solucion": "Para usar f(6) debe cumplirse 2x−6=6, luego x=6. La salida es −2+4=2. Factorizar 2(x−3) muestra que el corrimiento es 3, no 6.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "nivel": "N2",
+   "topic": "Funciones",
+   "subtopic": "transformaciones de gráficas",
+   "content": "En un sistema de dibujo, un perfil de referencia tiene altura f(x). Se quiere duplicar todas sus distancias horizontales respecto al eje y, triplicar sus alturas respecto al eje x y, después, subir todo 2 unidades. ¿Qué fórmula modela el perfil nuevo?",
+   "options": [
+    "$g(x)=3f(2x)+2$",
+    "$g(x)=3(f(x/2)+2)$",
+    "$g(x)=3f(x/2)+2$",
+    "$g(x)=3f(x/2)$"
+   ],
+   "correct_option": "$g(x)=3f(x/2)+2$",
+   "difficulty": 1250,
+   "demanda": "modelacion",
+   "distractores": {
+    "$g(x)=3f(2x)+2$": "transf_estiramiento_horizontal_al_reves",
+    "$g(x)=3(f(x/2)+2)$": "transf_suma_antes_de_estirar",
+    "$g(x)=3f(x/2)$": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "Duplicar el ancho requiere que la entrada de f sea x/2. Triplicar la altura da 3f(x/2), y el desplazamiento final suma 2: g(x)=3f(x/2)+2.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 11,
+   "nivel": "N2",
+   "topic": "Funciones",
+   "subtopic": "transformaciones de gráficas",
+   "content": "La gráfica muestra un máximo local de f en $(2,4)$. Para $g(x)=-2f(x-3)+1$, un alumno afirma que el punto transformado sigue siendo máximo. ¿Cuál revisión es correcta?",
+   "options": [
+    "Es un máximo local en $(5,-7)$: una transformación conserva siempre el tipo de extremo.",
+    "Es un mínimo local en $(-1,-7)$: x−3 desplaza hacia la izquierda.",
+    "Es un mínimo local en $(5,-10)$: primero se suma 1 y después se multiplica por −2.",
+    "Es un mínimo local en $(5,-7)$: el factor negativo invierte el tipo de extremo."
+   ],
+   "correct_option": "Es un mínimo local en $(5,-7)$: el factor negativo invierte el tipo de extremo.",
+   "difficulty": 1100,
+   "demanda": "argumentacion",
+   "distractores": {
+    "Es un máximo local en $(5,-7)$: una transformación conserva siempre el tipo de extremo.": "transf_reflexion_conserva_extremo",
+    "Es un mínimo local en $(-1,-7)$: x−3 desplaza hacia la izquierda.": "transf_horizontal_al_reves",
+    "Es un mínimo local en $(5,-10)$: primero se suma 1 y después se multiplica por −2.": "transf_suma_antes_de_estirar"
+   },
+   "solucion": "El punto se mueve a x=2+3=5 y a y=−2·4+1=−7. Multiplicar por un número negativo convierte un máximo local en mínimo local.",
+   "fuente": "propia",
+   "image": "transformaciones_01_04.png"
+  },
+  {
+   "grade": 11,
+   "nivel": "N2",
+   "topic": "Funciones",
+   "subtopic": "transformaciones de gráficas",
+   "content": "La gráfica define una función f por segmentos y marca el vértice $(1,4)$. Para $g(x)=f(-2x+4)-1$, ¿a qué punto de g corresponde ese vértice?",
+   "options": [
+    "$\\left(\\frac{3}{2},3\\right)$",
+    "$\\left(0,3\\right)$",
+    "$\\left(- \\frac{9}{2},3\\right)$",
+    "$\\left(\\frac{5}{2},-5\\right)$"
+   ],
+   "correct_option": "$\\left(\\frac{3}{2},3\\right)$",
+   "difficulty": 1350,
+   "demanda": "interpretacion",
+   "distractores": {
+    "$\\left(0,3\\right)$": "transf_estiramiento_horizontal_al_reves",
+    "$\\left(- \\frac{9}{2},3\\right)$": "transf_corrimiento_sin_factorizar_b",
+    "$\\left(\\frac{5}{2},-5\\right)$": "transf_reflexion_sobre_el_eje_equivocado"
+   },
+   "solucion": "La nueva entrada debe satisfacer −2x+4=1, por lo que x=3/2. La salida es f(1)−1=3. El signo negativo dentro de f refleja horizontalmente, no verticalmente.",
+   "fuente": "propia",
+   "image": "transformaciones_01_05.png"
+  }
+ ]
+}

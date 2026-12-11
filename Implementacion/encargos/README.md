@@ -16,7 +16,7 @@ esta carpeta, sin editar) dice `OK`.
 | 06 | [Preguntas para los subtemas casi vacíos de 10.° y 11.° (prioridad 2 del mapa)](ENCARGO_06_prioridad_2_del_mapa_10_11.md) | **siguiente**: 51 preguntas en nueve subtemas | `check_encargo_06.py` |
 | 07 | [Etiquetar la demanda de los ítems heredados de 10.° y 11.°](ENCARGO_07_demanda_de_los_heredados_10_11.md) | **aceptado** 2026-12-11 (204/204, las 14 dudas decididas; [revisión](REVISION_ENTREGA_5.md)); falta llevar la demanda al banco | `check_encargo_07.py` |
 
-El 06 va primero: son los subtemas que el mapa marca como prioridad 2 (procedimientos con cero o
+El 06 fue primero (**aceptado** 2026-12-11, 51/51 ya en el banco; [revisión](REVISION_ENTREGA_6.md)): son los subtemas que el mapa marca como prioridad 2 (procedimientos con cero o
 casi cero preguntas: arco y sector, coterminales, velocidad angular, gráficas e inversas
 trigonométricas, suma y diferencia, ángulo doble, verificación de identidades y, en 11.°,
 transformaciones de gráficas). El 07 es corto y de reglas fijas, como el 01: sirve para cambiar
