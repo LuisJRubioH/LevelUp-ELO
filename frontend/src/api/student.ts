@@ -28,11 +28,13 @@ export interface FichaRef {
 
 /** A paragraph or display formula (`text`) or a list (`items`); inline `**`, `*`, `$` kept. */
 export interface FichaBlock {
-  kind: "p" | "math" | "ul" | "ol" | "table";
+  kind: "p" | "math" | "ul" | "ol" | "table" | "image";
   text?: string | null;
   items?: string[] | null;
   header?: string[] | null; // table (spec 008 LE)
   rows?: string[][] | null;
+  src?: string | null; // image (spec 008 LI): the lesson art's URL path
+  alt?: string | null;
 }
 
 /** Spec 008 FR-092: an entry lesson without a rating — free sections, in order. */

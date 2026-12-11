@@ -134,6 +134,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **IM** | The olympiad's unseen questions imported by the admin from the committee's JSON file and images, without a change to the repository: each in the olympiad course of its grade, reserved; reviewed before anything is stored; stored in one transaction, the same file twice storing nothing; additive `items.imported_at`, `items.imported_by` and `imported_item_images` (both engines, `SCHEMA_VERSION` 18) | closed |
 | **ES** | Two Colegio courses, «Estadística 10.°» and «Estadística 11.°», on the closed lists of `Implementacion/MAPA_ESTADISTICA_10_11.md` (8 topics, 29 subtopics): 107 items of `saber11_matematicas` and `probabilidad` copied under `ES<g>-<source id>` (the sources keep theirs) and 132 new questions written by the planner in the map's template, every numeric key checked by computation; both banks a generator's output that CI checks byte for byte; one demand tag per item, at most half routine per subtopic; one ficha per subtopic; the trail walks the statistics map's route | closed |
 | **EE** | Every topic of the two statistics courses opens with an entry lesson too (owner, 2026-12-11, through the coordinator: the statistics lessons, as EN wrote 10.° and 11.°'s): eight lessons in LE's format — E10.M0, C0, D0, P0 and E11.E0, T0, P0, R0 — each an «Apartado» row of `MAPA_ESTADISTICA_10_11.md` § 3 right before its topic's first subtopic; FR-102 extended to both courses; text and one test only, no code change | closed |
+| **LI** | Every entry lesson of 10.° and 11.° (map and statistics) carries a slot for KatIA's picture at its head (owner, 2026-12-11: «¿dejaste los espacios para las imágenes de KatIA?»): a lesson may hold a picture line, read as an image block; the API leaves out a picture whose WebP is not in `frontend/public/` yet; nine new prompts for the map's new lessons, the statistics lessons reuse their unit's image | closed |
 
 ## Clarifications
 
@@ -455,6 +456,19 @@ request that completes a delivery marks it closed and fills all its rows.
 - Where? → an «Apartado» table in `MAPA_ESTADISTICA_10_11.md` § 3 right before each unit's
   subtopic table (one topic per unit). The route and lesson readers already took `E10`/`E11` ids
   and the statistics map: no code changes; FR-102's test now walks the four courses.
+
+### Session 2026-12-11 (delivery LI)
+
+- Where does KatIA go in a lesson? → at its head, under the first italic line (assumption, owner
+  asked only for the slots): the image plan already named a lesson header, and «La escena» is not
+  in every lesson (C11.R0 has none).
+- Which picture? → C11.R0 and C11.L0 had prompts (`09-pc11-newton-leibniz.md`); the nine map
+  lessons of EN get one prompt each in `08-…` and `09-…`, in the world of their unit; the eight
+  statistics lessons reuse their unit's image (`10-estadistica.md`), whose scenes are the lessons'
+  own (assumption: nine images more than the approved phase 1, none more for statistics).
+- What does the student see before the art exists? → nothing: the API leaves the block out until
+  the WebP is in `frontend/public/leccion/…`, so a deploy never shows a broken picture and the art
+  appears with the deploy that adds it, with no edit to the lesson.
 
 ### Session 2026-12-11 (delivery EN)
 
@@ -1378,6 +1392,15 @@ subtopic, their demand tags and difficulty; check each subtopic's ficha.
 - **FR-110** [CHANGE]: In every subtopic at most half of the live items shall carry the routine
   demand tag.
 
+**KatIA's picture in the entry lessons (LI)**
+
+- **FR-111** [CHANGE]: A card's or lesson's line `![alt](/leccion/<folder>/<file>.webp)`, alone on
+  its line, shall be an image block (`kind: "image"`, `src`, `alt`) drawn by the lesson's screen; a
+  lesson line that starts `![` and is not one shall fail CI. Every entry lesson shall carry exactly
+  one, in its opening, whose file name a prompt of `Implementacion/image-prompts/` names.
+- **FR-112** [CHANGE]: The API shall leave out of a lesson every image block whose file is not in
+  `frontend/public/`.
+
 ### Key Entities
 
 - **Bank item**: one entry of `items/bank/**.json`; its course is its file name.
@@ -1592,6 +1615,8 @@ closes their delivery.
 | US23-AS2 | ES | `tests/unit/scripts/test_spec008_es_bank.py::test_spec008_es_every_subtopic_has_its_ficha` |
 | FR-109 | ES | `tests/unit/domain/test_spec008_es_ruta.py::test_spec008_es_the_statistics_map_holds_every_subtopic_once`<br>`tests/unit/domain/test_spec008_es_ruta.py::test_spec008_es_a_statistics_step_carries_no_note_or_map_id`<br>`tests/unit/domain/test_spec008_es_ruta.py::test_spec008_es_every_statistics_step_is_shown_with_the_real_bank` |
 | FR-110 | ES | `tests/unit/scripts/test_spec008_es_bank.py::test_spec008_es_no_subtopic_is_mostly_routine` |
+| FR-111 | LI | `tests/unit/domain/test_spec008_le_lecciones.py::test_spec008_li_a_picture_line_is_an_image_block`<br>`tests/unit/domain/test_spec008_le_lecciones.py::test_spec008_li_every_lesson_opens_with_a_prompted_picture` |
+| FR-112 | LI | `tests/unit/domain/test_spec008_le_lecciones.py::test_spec008_li_a_picture_not_drawn_yet_is_left_out` |
 | US23-AS3 | ES | `tests/unit/domain/test_spec008_es_ruta.py::test_spec008_es_every_statistics_step_is_shown_with_the_real_bank` |
 | FR-098 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_a_question_off_the_lists_or_the_template_is_refused` |
 | FR-099 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_hand_items_first_then_the_new_questions`<br>`tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_a_published_question_never_leaves_the_bank`<br>`tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_the_committed_banks_are_the_generators_output` |

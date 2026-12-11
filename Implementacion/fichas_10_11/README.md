@@ -137,6 +137,12 @@ citados entre paréntesis.
 - **Para qué** y **Antes de empezar**, como en una ficha.
 - **Va en:** «Curso» → Tema — lo que la hace lección y no ficha: el tema de las listas cerradas del
   mapa bajo el que sale. Va en el bloque de arriba, antes de la primera sección.
+- **La imagen de KatIA** (spec 008 LI): una línea sola, justo debajo de la primera línea en cursiva,
+  `![lo que se ve](/leccion/<carpeta>/<archivo>.webp)`, con el archivo que nombra un prompt de
+  `Implementacion/image-prompts/` (08 para 10.°, 09 para 11.°, 10 para Estadística). Mientras el
+  WebP no esté en `frontend/public/leccion/…`, la app no muestra nada en ese lugar; cuando se agrega
+  la imagen (PNG + `scripts/optimize_images.py`), aparece sin tocar la lección. CI exige una por
+  lección.
 - Otros párrafos de entrada (una nota en cursiva, «Cómo usar esta lección») se muestran tal cual.
 - Secciones libres `## <título>`, en el orden en que se leen. Admiten párrafos, listas, fórmulas
   `$$…$$` en una línea y tablas Markdown.

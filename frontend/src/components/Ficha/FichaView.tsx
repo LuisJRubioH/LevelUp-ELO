@@ -63,6 +63,12 @@ export function Blocks({ blocks }: { blocks: FichaBlock[] }) {
               </table>
             </div>
           );
+        if (b.kind === "image" && b.src)
+          return (
+            <figure key={i} className="fv-figure">
+              <img src={b.src} alt={b.alt ?? ""} loading="lazy" />
+            </figure>
+          );
         if (b.kind === "math") return <div key={i} className="fv-math"><MathFormula math={b.text ?? ""} display /></div>;
         if (b.kind === "ul" || b.kind === "ol") {
           const List = b.kind;

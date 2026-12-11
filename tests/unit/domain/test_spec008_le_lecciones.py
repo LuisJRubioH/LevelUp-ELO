@@ -6,10 +6,11 @@ header but say where they go with «Va en» and keep free sections; the cards' r
 
 import json
 import re
+from pathlib import Path
 
 import pytest
 
-from api.fichas import FICHAS_DIR, read_folder
+from api.fichas import FICHAS_DIR, drop_missing_pictures, read_folder
 from api.ruta import MAP_FILE, STATISTICS_MAP_FILE
 from src.domain.bank.fichas import (
     FichaError,
@@ -175,3 +176,45 @@ def test_spec008_le_every_topic_opens_with_its_entry_lesson():
             at = [s.id for s in steps].index(lesson.id)
             first = next(s for s in steps if s.kind == "subtopic" and s.topic == lesson.topic)
             assert steps[at + 1] is first, (lesson.id, first.id)
+
+
+_PROMPTS = Path(__file__).resolve().parents[3] / "Implementacion" / "image-prompts"
+
+
+def test_spec008_li_a_picture_line_is_an_image_block():
+    """FR-111: a picture alone on its line is an image block; a broken one in a lesson fails."""
+    assert blocks("![KatIA mide](/leccion/08-trig10/t10-a0-x-katia.webp)\ntexto") == [
+        {"kind": "image", "src": "/leccion/08-trig10/t10-a0-x-katia.webp", "alt": "KatIA mide"},
+        {"kind": "p", "text": "texto"},
+    ]
+    broken = _GOOD.replace(
+        "*Lección de entrada.*", "*Lección de entrada.*\n\n![KatIA](/leccion/x/y.png)"
+    )
+    with pytest.raises(FichaError, match="imagen"):
+        parse_lesson(broken)
+
+
+def test_spec008_li_every_lesson_opens_with_a_prompted_picture():
+    """FR-111: each entry lesson has one picture, in its opening, and a prompt names its file."""
+    prompts = " ".join(p.read_text(encoding="utf-8") for p in _PROMPTS.glob("*.md"))
+    for lesson in load_lessons(read_folder(FICHAS_DIR)).values():
+        pictures = [b for b in lesson.intro if b["kind"] == "image"]
+        later = [b for s in lesson.sections for b in s["blocks"] if b["kind"] == "image"]
+        assert len(pictures) == 1 and not later, lesson.id
+        stem = pictures[0]["src"].rsplit("/", 1)[1].removesuffix(".webp")
+        assert f"`{stem}.png`" in prompts, (lesson.id, stem)
+
+
+def test_spec008_li_a_picture_not_drawn_yet_is_left_out(tmp_path):
+    """FR-112: the API drops a picture whose WebP is not served, and keeps one that is."""
+    text = _GOOD.replace(
+        "*Lección de entrada.*",
+        "*Lección de entrada.*\n\n![KatIA](/leccion/09-pc11/a-katia.webp)\n\n"
+        "![KatIA](/leccion/09-pc11/b-katia.webp)",
+    )
+    (tmp_path / "leccion" / "09-pc11").mkdir(parents=True)
+    (tmp_path / "leccion" / "09-pc11" / "a-katia.webp").write_bytes(b"RIFF")
+    lesson = drop_missing_pictures(parse_lesson(text), tmp_path)
+    assert [b.get("src") for b in lesson.intro if b["kind"] == "image"] == [
+        "/leccion/09-pc11/a-katia.webp"
+    ]
