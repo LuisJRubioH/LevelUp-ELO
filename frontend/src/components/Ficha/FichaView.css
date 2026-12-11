@@ -60,4 +60,11 @@ html.light .lue-ficha {
 .lue-ficha .fv-table th,
 .lue-ficha .fv-table td { padding: 7px 10px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
 .lue-ficha .fv-table th { color: var(--accent-2); font-weight: 600; border-bottom-color: color-mix(in srgb, var(--accent-2) 35%, transparent); }
+/* En el celular las tablas de las lecciones (4 o 5 columnas) pasaban de los 282 px del hueco
+   por pocos píxeles (prueba del 11 dic): celdas más justas y letra un poco menor. */
+@media (max-width: 480px) {
+  .lue-ficha .fv-table { font-size: .86em; }
+  .lue-ficha .fv-table th,
+  .lue-ficha .fv-table td { padding: 6px 5px; }
+}
 .lue-ficha .fv-intro { color: var(--dim); }
