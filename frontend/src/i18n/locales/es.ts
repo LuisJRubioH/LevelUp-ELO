@@ -23,6 +23,8 @@ const es = {
 
   // ── Shell de las consolas (estudiante y docente) ─────────────────────────────
   shell: {
+    studentTag: "Motor ELO · Estudiante",
+    teacherTag: "Motor ELO · Consola docente",
     studentPractice: "Practicar",
     studentCourses: "Materias",
     studentProgress: "Progreso",
