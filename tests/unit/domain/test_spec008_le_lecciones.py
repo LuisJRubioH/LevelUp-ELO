@@ -19,7 +19,7 @@ from src.domain.bank.fichas import (
     load_lessons,
     parse_lesson,
 )
-from src.domain.bank.mapa_10_11 import MAPS
+from src.domain.bank.mapa_10_11 import MAPS, PRECALCULO, TRIGONOMETRIA
 from src.domain.bank.ruta_10_11 import parse_route
 
 _GOOD = """# C11.R0 · Repaso corto
@@ -147,7 +147,10 @@ def test_spec008_le_every_topic_opens_with_its_entry_lesson():
     subtopic."""
     lessons = load_lessons(read_folder(FICHAS_DIR))
     route = parse_route(MAP_FILE.read_text(encoding="utf-8"))
-    for course, (_grade, topics) in MAPS.items():
+    # Only the 10.° and 11.° map (MAP_FILE): Estadística has its own map, with no entry lessons
+    # (REVISION_ESTADISTICA_1, supuesto 4), though MAPS lists its courses since spec 008 ES.
+    for course in (TRIGONOMETRIA, PRECALCULO):
+        _grade, topics = MAPS[course]
         own = [lesson for lesson in lessons.values() if lesson.course_id == course]
         assert sorted(lesson.topic for lesson in own) == sorted(topics), course
         steps = route[course]
