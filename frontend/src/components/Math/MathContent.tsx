@@ -137,7 +137,8 @@ export function MathText({ text, className = "" }: MathTextProps) {
         }
 
         return math === null ? (
-          <Fragment key={index}>{withBold(token)}</Fragment>
+          // Fuera de la matemática, «\$» es el signo de pesos escrito con escape.
+          <Fragment key={index}>{withBold(token.replace(/\\\$/g, "$"))}</Fragment>
         ) : (
           // Katex y no MathFormula: el token ya viene sin delimitadores y
           // delegar de vuelta sería recursión infinita.
