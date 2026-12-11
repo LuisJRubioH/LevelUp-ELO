@@ -1,5 +1,5 @@
 {
- "_nota": "Catálogo de errores nombrados por subtema para el encargo 03 (planeador, 2026-12-08). Etiquetas con el formato de AGENTS.md V2-R18: síntoma_operación. Los genéricos son hábitos de proceso y valen en cualquier subtema. Encargo 06 (planeador, 2026-12-10): agrega Ángulos y su medida, Identidades y ecuaciones trigonométricas, gráficas y transformaciones y funciones inversas en Funciones trigonométricas, y tres errores en transformaciones de gráficas (11.°). Fichas de repaso (planeador, 2026-12-11): agrega los subtemas que tenían preguntas pero no etiquetas (grados y radianes, Triángulo rectángulo, círculo unitario y signos, identidades fundamentales, reducción al primer cuadrante, ecuaciones trigonométricas, y La derivada y Aplicaciones de la derivada de 11.° salvo C11.D1 y C11.P2) para que cada ficha cite el error de su subtema. Encargos 08 y 09 (planeador, 2026-12-11): agrega dos errores de razonamiento (de interpretación o de argumentación) en cada subtema heredado que esos encargos piden, para que las preguntas que juzgan una afirmación tengan con qué nombrar sus distractores. Estadística 10.° y 11.° (planeador, spec 008 ES, 2026-12-11): agrega los ocho temas de los cursos estadistica_10 y estadistica_11; la etiqueta de cada ficha va primero con su error; las demás salen de los distractores de las preguntas nuevas, con la descripción escrita a partir de la etiqueta (supuesto por revisar) y como ejemplo la opción que la usa.",
+ "_nota": "Catálogo de errores nombrados por subtema para el encargo 03 (planeador, 2026-12-08). Etiquetas con el formato de AGENTS.md V2-R18: síntoma_operación. Los genéricos son hábitos de proceso y valen en cualquier subtema. Encargo 06 (planeador, 2026-12-10): agrega Ángulos y su medida, Identidades y ecuaciones trigonométricas, gráficas y transformaciones y funciones inversas en Funciones trigonométricas, y tres errores en transformaciones de gráficas (11.°). Fichas de repaso (planeador, 2026-12-11): agrega los subtemas que tenían preguntas pero no etiquetas (grados y radianes, Triángulo rectángulo, círculo unitario y signos, identidades fundamentales, reducción al primer cuadrante, ecuaciones trigonométricas, y La derivada y Aplicaciones de la derivada de 11.° salvo C11.D1 y C11.P2) para que cada ficha cite el error de su subtema. Encargos 08 y 09 (planeador, 2026-12-11): agrega dos errores de razonamiento (de interpretación o de argumentación) en cada subtema heredado que esos encargos piden, para que las preguntas que juzgan una afirmación tengan con qué nombrar sus distractores. Estadística 10.° y 11.° (planeador, spec 008 ES, 2026-12-11): agrega los ocho temas de los cursos estadistica_10 y estadistica_11; la etiqueta de cada ficha va primero con su error; las demás salen de los distractores de las preguntas nuevas, con la descripción escrita a partir de la etiqueta (supuesto por revisar) y como ejemplo la opción que la usa. Lectura de gráficas (2026-12-11, aprobado por la dueña): `lee_f_prima_como_f`, que ya estaba en gráfica a partir de la derivada, se agrega también a crecimiento y concavidad, donde la segunda lectura del encargo 09 encontró una opción con ese error y sin etiqueta que le correspondiera.",
  "temas": {
   "Triángulos oblicuángulos": {
    "nivel": "N1",
@@ -822,6 +822,11 @@
       "etiqueta": "critico_siempre_es_extremo",
       "error": "Cree que todo punto con f′ = 0 es un máximo o un mínimo.",
       "ejemplo": "x³ tiene un mínimo en 0"
+     },
+     {
+      "etiqueta": "lee_f_prima_como_f",
+      "error": "Lee la gráfica o la fórmula de f′ como si fuera la de f.",
+      "ejemplo": "toma el punto más bajo de la gráfica de f′ como el mínimo de f"
      }
     ],
     "extremos y optimización": [
