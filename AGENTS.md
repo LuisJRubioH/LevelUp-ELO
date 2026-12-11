@@ -1032,6 +1032,7 @@ fails or does not answer in time is a 502/503 with a fixed message — never exc
 | `estudiante_universidad_1..2` | `test1234` | Universidad (`is_test_user=1`) |
 | `estudiante_semillero_1` | `test1234` | Semillero grade 9 (`is_test_user=1`) |
 | `estudiante_semillero_2` | `test1234` | Semillero grade 11 (`is_test_user=1`) |
+| `estudiante_todo` | chosen when created | Colegio, enrolled in every Colegio and Semillero course, olympiads included (`is_test_user=1`); not seeded: `python scripts/create_all_courses_student.py` (`--sqlite data/elo_database.db` locally) |
 
 ---
 
