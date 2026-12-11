@@ -9,6 +9,8 @@ aquí para que el dueño lo apruebe antes de llevarlo a la app.
 |---|---|---|---|
 | T10.A1 | grados y radianes | [T10.A1_grados_y_radianes.md](T10.A1_grados_y_radianes.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
 | T10.A2 | arco y sector | [T10.A2_arco_y_sector.md](T10.A2_arco_y_sector.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| T10.A3 | ángulo de referencia y coterminales | [T10.A3_angulo_de_referencia_y_coterminales.md](T10.A3_angulo_de_referencia_y_coterminales.md) | nueva (2026-12-11, tras el encargo 06); el dueño revisa el texto |
+| T10.A4 | velocidad angular | [T10.A4_velocidad_angular.md](T10.A4_velocidad_angular.md) | nueva (2026-12-11, tras el encargo 06); el dueño revisa el texto |
 | T10.R2 | razones trigonométricas | [T10.R2_razones_trigonometricas.md](T10.R2_razones_trigonometricas.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
 | T10.R1 | teorema de Pitágoras | [T10.R1_teorema_de_pitagoras.md](T10.R1_teorema_de_pitagoras.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
 | T10.R3 | ángulos de elevación y depresión | [T10.R3_angulos_de_elevacion_y_depresion.md](T10.R3_angulos_de_elevacion_y_depresion.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
@@ -20,10 +22,12 @@ aquí para que el dueño lo apruebe antes de llevarlo a la app.
 | T10.F2 | gráficas y transformaciones | [T10.F2_graficas_y_transformaciones.md](T10.F2_graficas_y_transformaciones.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
 | T10.F3 | modelación de fenómenos periódicos | [T10.F3_modelacion_fenomenos_periodicos.md](T10.F3_modelacion_fenomenos_periodicos.md) | en la app (FC); el dueño revisa el texto |
 | T10.F4 | razón de cambio | [T10.F4_razon_de_cambio.md](T10.F4_razon_de_cambio.md) | en la app (FC); el dueño revisa el texto |
+| T10.F5 | funciones inversas | [T10.F5_funciones_inversas.md](T10.F5_funciones_inversas.md) | nueva (2026-12-11, tras el encargo 06); el dueño revisa el texto |
 | T10.I1 | identidades fundamentales | [T10.I1_identidades_fundamentales.md](T10.I1_identidades_fundamentales.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
 | T10.I2 | reducción al primer cuadrante | [T10.I2_reduccion_al_primer_cuadrante.md](T10.I2_reduccion_al_primer_cuadrante.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
 | T10.I3 | suma y diferencia de ángulos | [T10.I3_suma_y_diferencia_de_angulos.md](T10.I3_suma_y_diferencia_de_angulos.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
 | T10.I4 | ángulo doble y medio | [T10.I4_angulo_doble_y_medio.md](T10.I4_angulo_doble_y_medio.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| T10.I5 | verificación de identidades | [T10.I5_verificacion_de_identidades.md](T10.I5_verificacion_de_identidades.md) | nueva (2026-12-11, tras el encargo 06); el dueño revisa el texto |
 | T10.I6 | ecuaciones trigonométricas | [T10.I6_ecuaciones_trigonometricas.md](T10.I6_ecuaciones_trigonometricas.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
 | T10.G1 | distancia y punto medio | [T10.G1_distancia_y_punto_medio.md](T10.G1_distancia_y_punto_medio.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
 | T10.G2 | la recta | [T10.G2_la_recta.md](T10.G2_la_recta.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
@@ -58,7 +62,7 @@ aquí para que el dueño lo apruebe antes de llevarlo a la app.
 | C11.P3 | extremos y optimización | [C11.P3_extremos_y_optimizacion.md](C11.P3_extremos_y_optimizacion.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
 | C11.P4 | movimiento y razón de cambio | [C11.P4_movimiento_y_razon_de_cambio.md](C11.P4_movimiento_y_razon_de_cambio.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
 
-Subtemas del mapa sin ficha todavía porque aún no tienen preguntas en el banco (llegan con el Encargo 06): T10.A3 ángulo de referencia y coterminales, T10.A4 velocidad angular, T10.F5 funciones inversas y T10.I5 verificación de identidades. Sus etiquetas de error ya están en el catálogo.
+Con T10.A3, T10.A4, T10.F5 y T10.I5 (2026-12-11), todos los subtemas del mapa que tienen preguntas en el banco tienen ficha.
 
 ### Lecciones de entrada (apartados sin calificación)
 

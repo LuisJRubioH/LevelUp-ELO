@@ -1,0 +1,73 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Funciones trigonométricas",
+      "subtopic": "círculo unitario y signos",
+      "content": "El lado terminal del ángulo $\\theta$ corta el círculo unitario en el punto $P(-0{,}6;\\ 0{,}8)$. ¿Cuánto vale $\\tan(\\theta + 360°)$?",
+      "options": [
+        "$-\\dfrac{4}{3}$",
+        "$-\\dfrac{3}{4}$",
+        "$\\dfrac{4}{3}$",
+        "No se puede saber sin calcular primero $\\theta$"
+      ],
+      "correct_option": "$-\\dfrac{4}{3}$",
+      "difficulty": 1150,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$-\\dfrac{3}{4}$": "seno_y_coseno_intercambiados_circulo",
+        "$\\dfrac{4}{3}$": "signo_de_otro_cuadrante",
+        "No se puede saber sin calcular primero $\\theta$": "circulo_no_reduce_las_vueltas"
+      },
+      "solucion": "θ + 360° es coterminal con θ: tiene el mismo punto P. tan = y/x = 0,8/(−0,6) = −4/3 (II cuadrante, tangente negativa). x/y = −3/4 cambia seno por coseno; 4/3 tiene el signo de otro cuadrante; no hace falta θ, basta el punto.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Funciones trigonométricas",
+      "subtopic": "círculo unitario y signos",
+      "content": "Andrés dice: «Si $\\theta$ está en el III cuadrante y $\\sin\\theta = -\\dfrac{1}{3}$, entonces $\\cos(\\theta + 720°) = \\dfrac{2\\sqrt{2}}{3}$». ¿Qué se puede afirmar?",
+      "options": [
+        "Tiene razón: $\\cos^2\\theta = \\dfrac{8}{9}$ y su raíz es $\\dfrac{2\\sqrt{2}}{3}$",
+        "Se equivoca: $\\cos(\\theta + 720°) = \\cos\\theta = -\\dfrac{2\\sqrt{2}}{3}$, porque en el III cuadrante el coseno es negativo",
+        "Se equivoca: $\\theta + 720°$ es otro ángulo, dos vueltas más allá, y no se puede saber su coseno",
+        "Se equivoca: $\\cos(\\theta + 720°) = -\\dfrac{1}{3}$, porque el coseno es la segunda coordenada del punto"
+      ],
+      "correct_option": "Se equivoca: $\\cos(\\theta + 720°) = \\cos\\theta = -\\dfrac{2\\sqrt{2}}{3}$, porque en el III cuadrante el coseno es negativo",
+      "difficulty": 1200,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: $\\cos^2\\theta = \\dfrac{8}{9}$ y su raíz es $\\dfrac{2\\sqrt{2}}{3}$": "signo_de_otro_cuadrante",
+        "Se equivoca: $\\theta + 720°$ es otro ángulo, dos vueltas más allá, y no se puede saber su coseno": "circulo_no_reduce_las_vueltas",
+        "Se equivoca: $\\cos(\\theta + 720°) = -\\dfrac{1}{3}$, porque el coseno es la segunda coordenada del punto": "seno_y_coseno_intercambiados_circulo"
+      },
+      "solucion": "Sumar 720° son dos vueltas: el punto del círculo es el mismo y cos(θ + 720°) = cos θ. cos²θ = 1 − 1/9 = 8/9, |cos θ| = 2√2/3, y en el III cuadrante x < 0: cos θ = −2√2/3. Andrés toma la raíz positiva, como si θ estuviera en el I o el IV cuadrante; −1/3 es el seno.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Funciones trigonométricas",
+      "subtopic": "círculo unitario y signos",
+      "content": "El lado terminal de un ángulo $\\theta$ corta el círculo unitario en un punto que está por debajo del eje $x$ y cuya abscisa es $0{,}28$. ¿Cuánto vale $\\sin\\theta$?",
+      "options": [
+        "$0{,}96$",
+        "$0{,}28$",
+        "$-0{,}96$",
+        "$-0{,}9216$"
+      ],
+      "correct_option": "$-0{,}96$",
+      "difficulty": 1000,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$0{,}96$": "signo_de_otro_cuadrante",
+        "$0{,}28$": "seno_y_coseno_intercambiados_circulo",
+        "$-0{,}9216$": "habito_se_detiene_en_un_paso_intermedio"
+      },
+      "solucion": "El punto es (cos θ, sen θ) con cos θ = 0,28; por debajo del eje x, sen θ < 0 (IV cuadrante). sen²θ = 1 − 0,0784 = 0,9216 y sen θ = −√0,9216 = −0,96. 0,96 olvida que el punto está abajo; 0,28 es la abscisa, el coseno; −0,9216 es sen²θ, sin sacar la raíz.",
+      "fuente": "propia"
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Aplicaciones de la derivada",
+      "subtopic": "crecimiento y concavidad",
+      "content": "La figura muestra la gráfica de $f'$, la derivada de una función $f$ (no la de $f$). ¿En qué valores de $x$ tiene $f$ un máximo o un mínimo local?",
+      "options": [
+        "Solo en $x = 3$, un mínimo",
+        "En $x = 0$ y en $x = 3$",
+        "En ninguno: $f'$ es positiva, así que $f$ siempre crece",
+        "En $x = 2$, un mínimo, donde la gráfica tiene su punto más bajo"
+      ],
+      "correct_option": "Solo en $x = 3$, un mínimo",
+      "difficulty": 1150,
+      "demanda": "interpretacion",
+      "distractores": {
+        "En $x = 0$ y en $x = 3$": "critico_siempre_es_extremo",
+        "En ninguno: $f'$ es positiva, así que $f$ siempre crece": "intervalos_sin_probar_cada_tramo",
+        "En $x = 2$, un mínimo, donde la gráfica tiene su punto más bajo": "crece_confundido_con_positiva"
+      },
+      "solucion": "f′ se anula en 0 y en 3. En 0 la toca sin cambiar de signo (negativa a los dos lados): f sigue decreciendo, no hay extremo. En 3 pasa de negativa a positiva: f deja de decrecer y empieza a crecer, mínimo. Un cero de f′ sin cambio de signo no es extremo; probar un solo valor (x = 4) no da el signo en todos los tramos; el punto más bajo de la gráfica de f′ es donde f′ es mínima, no f.",
+      "fuente": "propia",
+      "image": "calidad_aplicaciones_01_01.png"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Aplicaciones de la derivada",
+      "subtopic": "crecimiento y concavidad",
+      "content": "Para $f(x) = x^3 - 3x^2 + 3x$, Diana calcula $f'(1) = 0$ y concluye que $f$ tiene un máximo o un mínimo en $x = 1$. ¿Qué se puede afirmar?",
+      "options": [
+        "Tiene razón: todo punto donde $f' = 0$ es un máximo o un mínimo",
+        "Tiene razón: como $f' \\geq 0$, $f$ es cóncava hacia arriba y en $1$ hay un mínimo",
+        "Se equivoca: el extremo está en $x = 0$, donde $f$ pasa de negativa a positiva",
+        "Se equivoca: $f'(x) = 3(x - 1)^2$ no cambia de signo en $1$; $f$ crece a los dos lados y no hay extremo"
+      ],
+      "correct_option": "Se equivoca: $f'(x) = 3(x - 1)^2$ no cambia de signo en $1$; $f$ crece a los dos lados y no hay extremo",
+      "difficulty": 1000,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: todo punto donde $f' = 0$ es un máximo o un mínimo": "critico_siempre_es_extremo",
+        "Tiene razón: como $f' \\geq 0$, $f$ es cóncava hacia arriba y en $1$ hay un mínimo": "concavidad_con_el_signo_de_f_prima",
+        "Se equivoca: el extremo está en $x = 0$, donde $f$ pasa de negativa a positiva": "crece_confundido_con_positiva"
+      },
+      "solucion": "f′(x) = 3x² − 6x + 3 = 3(x − 1)² ≥ 0: positiva a los dos lados de 1, así que f crece antes y después; en 1 hay un punto de inflexión con tangente horizontal. La concavidad la da f″, no f′; que f cambie de signo en 0 dice dónde corta el eje, no dónde cambia de crecer a decrecer.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Aplicaciones de la derivada",
+      "subtopic": "crecimiento y concavidad",
+      "content": "Un noticiero informa: «el número total de casos sigue aumentando, pero cada día aumenta menos que el día anterior». Si $C(t)$ es el total de casos en el día $t$, ¿qué dice la noticia sobre $C$?",
+      "options": [
+        "$C'(t) > 0$ y $C''(t) > 0$",
+        "$C(t) > 0$ y $C'(t) < 0$",
+        "$C'(t) > 0$ y $C''(t) < 0$",
+        "$C'(t) > 0$, y de $C''(t)$ no se puede decir nada"
+      ],
+      "correct_option": "$C'(t) > 0$ y $C''(t) < 0$",
+      "difficulty": 950,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$C'(t) > 0$ y $C''(t) > 0$": "concavidad_con_el_signo_de_f_prima",
+        "$C(t) > 0$ y $C'(t) < 0$": "crece_confundido_con_positiva",
+        "$C'(t) > 0$, y de $C''(t)$ no se puede decir nada": "habito_se_detiene_en_un_paso_intermedio"
+      },
+      "solucion": "«Sigue aumentando»: C crece, C′ > 0. «Cada día aumenta menos»: la tasa C′ disminuye, C″ < 0 (cóncava hacia abajo). Tomar la concavidad del signo de C′ da C″ > 0; leer «aumenta» como C > 0 y «menos» como C′ < 0 confunde valor con ritmo; la segunda frase sí habla de C″.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Aplicaciones de la derivada",
+      "subtopic": "extremos y optimización",
+      "content": "Para hallar el valor máximo de $f(x) = x^3 - 12x$ en $[-3, 5]$, Lina hace: $f'(x) = 3x^2 - 12 = 0$, $x = \\pm 2$; $f''(-2) = -12 < 0$, así que el máximo es $f(-2) = 16$. ¿Qué se puede afirmar?",
+      "options": [
+        "Tiene razón: $f''(-2) < 0$ garantiza que $f(-2)$ es el mayor valor de $f$",
+        "Se equivoca: en $x = -2$ hay un máximo local, pero en el extremo $x = 5$, $f(5) = 65$; el máximo en $[-3, 5]$ es $65$",
+        "Tiene razón: $f(-2) = 16$ es mayor que $f(2) = -16$, el otro punto crítico",
+        "Se equivoca: lo que se pide es el valor de $x$, así que la respuesta es $-2$"
+      ],
+      "correct_option": "Se equivoca: en $x = -2$ hay un máximo local, pero en el extremo $x = 5$, $f(5) = 65$; el máximo en $[-3, 5]$ es $65$",
+      "difficulty": 1050,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: $f''(-2) < 0$ garantiza que $f(-2)$ es el mayor valor de $f$": "optimo_local_tomado_como_absoluto",
+        "Tiene razón: $f(-2) = 16$ es mayor que $f(2) = -16$, el otro punto crítico": "optimo_olvida_los_extremos_del_intervalo",
+        "Se equivoca: lo que se pide es el valor de $x$, así que la respuesta es $-2$": "optimo_responde_la_variable_no_lo_pedido"
+      },
+      "solucion": "En un intervalo cerrado el máximo está en un crítico o en un extremo: f(−3) = 9, f(−2) = 16, f(2) = −16, f(5) = 125 − 60 = 65. El máximo es 65, en x = 5. El criterio de f″ solo asegura un máximo local; comparar solo los críticos olvida los extremos; se pide el valor máximo de f, no x.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Aplicaciones de la derivada",
+      "subtopic": "extremos y optimización",
+      "content": "De una lámina cuadrada de $20$ cm de lado se recortan cuadrados de lado $x$ en las esquinas y se doblan los bordes para formar una caja sin tapa, de volumen $V(x) = x(20 - 2x)^2$. La figura muestra la gráfica de $V$ para $0 \\leq x \\leq 15$. ¿Cuál es el mayor volumen que puede tener la caja, aproximadamente?",
+      "options": [
+        "$593$ cm$^3$",
+        "$1500$ cm$^3$",
+        "$3{,}3$ cm",
+        "$178$ cm$^2$"
+      ],
+      "correct_option": "$593$ cm$^3$",
+      "difficulty": 950,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$1500$ cm$^3$": "optimo_fuera_del_dominio_fisico",
+        "$3{,}3$ cm": "optimo_responde_la_variable_no_lo_pedido",
+        "$178$ cm$^2$": "habito_se_detiene_en_un_paso_intermedio"
+      },
+      "solucion": "Solo tiene sentido 0 < x < 10 (si no, 20 − 2x ≤ 0 y no hay base). V′ = (20 − 2x)(20 − 6x) = 0 da x = 10/3; V(10/3) = (10/3)(40/3)² = 16000/27 ≈ 593 cm³, el pico de la gráfica en ese tramo. 1500 = V(15) usa una x imposible; 3,3 cm es x, no el volumen; 178 cm² es el área de la base (40/3)², sin multiplicar por la altura.",
+      "fuente": "propia",
+      "image": "calidad_aplicaciones_01_05.png"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Aplicaciones de la derivada",
+      "subtopic": "movimiento y razón de cambio",
+      "content": "Un objeto se mueve en línea recta con posición $s(t) = 10 - t^2$ (en metros, $t$ en segundos). Sara dice: «En $t = 3$ s la aceleración es negativa, así que el objeto está frenando». ¿Qué se puede afirmar?",
+      "options": [
+        "Tiene razón: aceleración negativa significa que frena",
+        "Se equivoca: en $t = 3$ s la aceleración es $-6$ m/s$^2$, pero sí está frenando",
+        "Tiene razón: en $t = 3$ s la velocidad es $s(3) = 1$ m/s, positiva, y con aceleración negativa frena",
+        "Se equivoca: en $t = 3$ s, $v = -6$ m/s y $a = -2$ m/s$^2$ tienen el mismo signo, así que su rapidez aumenta"
+      ],
+      "correct_option": "Se equivoca: en $t = 3$ s, $v = -6$ m/s y $a = -2$ m/s$^2$ tienen el mismo signo, así que su rapidez aumenta",
+      "difficulty": 950,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: aceleración negativa significa que frena": "velocidad_negativa_es_frenar",
+        "Se equivoca: en $t = 3$ s la aceleración es $-6$ m/s$^2$, pero sí está frenando": "aceleracion_es_la_velocidad",
+        "Tiene razón: en $t = 3$ s la velocidad es $s(3) = 1$ m/s, positiva, y con aceleración negativa frena": "velocidad_es_la_posicion"
+      },
+      "solucion": "v(t) = s′(t) = −2t, a(t) = −2. En t = 3: v = −6 m/s (va hacia atrás) y a = −2: la velocidad se hace cada vez más negativa, |v| crece, acelera. Frena cuando v y a tienen signos contrarios. −6 es v(3), no a(3); s(3) = 1 m es la posición, no la velocidad.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Aplicaciones de la derivada",
+      "subtopic": "movimiento y razón de cambio",
+      "content": "La figura muestra la velocidad $v(t)$ de un carrito que se mueve en línea recta durante $4$ segundos. ¿Qué afirmación es correcta?",
+      "options": [
+        "Entre $t = 0$ y $t = 4$ s recorre $0$ m, porque termina donde empezó",
+        "Entre $t = 2$ y $t = 4$ s va frenando, porque su velocidad es negativa",
+        "Entre $t = 0$ y $t = 4$ s recorre $8$ m, aunque termina en el punto de partida",
+        "En $t = 2$ s está de vuelta en el punto de partida, porque la gráfica corta el eje"
+      ],
+      "correct_option": "Entre $t = 0$ y $t = 4$ s recorre $8$ m, aunque termina en el punto de partida",
+      "difficulty": 1000,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Entre $t = 0$ y $t = 4$ s recorre $0$ m, porque termina donde empezó": "distancia_igual_a_desplazamiento",
+        "Entre $t = 2$ y $t = 4$ s va frenando, porque su velocidad es negativa": "velocidad_negativa_es_frenar",
+        "En $t = 2$ s está de vuelta en el punto de partida, porque la gráfica corta el eje": "velocidad_es_la_posicion"
+      },
+      "solucion": "De 0 a 2 s va hacia adelante (v > 0) y recorre el área del triángulo, ½·2·4 = 4 m; de 2 a 4 s vuelve (v < 0) otros 4 m. Distancia 8 m, desplazamiento 0. Entre 2 y 4 s la rapidez |v| sube de 0 a 4: acelera hacia atrás. En t = 2 s se detiene a 4 m del inicio; v = 0 no es posición 0.",
+      "fuente": "propia",
+      "image": "calidad_aplicaciones_01_07.png"
+    }
+  ]
+}

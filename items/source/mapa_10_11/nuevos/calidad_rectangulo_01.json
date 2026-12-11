@@ -1,0 +1,284 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Triángulo rectángulo",
+      "subtopic": "teorema de Pitágoras",
+      "content": "¿Cuál de estas ternas de medidas NO forma un triángulo rectángulo, con la razón correcta?",
+      "options": [
+        "$8$, $15$ y $16$, porque $8^2 + 15^2 = 289$ y $16^2 = 256$",
+        "$13$, $5$ y $12$, porque $13^2 + 5^2 = 194$ y $12^2 = 144$",
+        "$6$, $8$ y $10$, porque $6 + 8 = 14$ y no $10$",
+        "$1$, $\\sqrt{3}$ y $2$, porque $1^2 + (\\sqrt{3})^2 = 4$ y no $2$"
+      ],
+      "correct_option": "$8$, $15$ y $16$, porque $8^2 + 15^2 = 289$ y $16^2 = 256$",
+      "difficulty": 1100,
+      "demanda": "argumentacion",
+      "distractores": {
+        "$13$, $5$ y $12$, porque $13^2 + 5^2 = 194$ y $12^2 = 144$": "pitagoras_reciproco_sin_comparar_el_mayor",
+        "$6$, $8$ y $10$, porque $6 + 8 = 14$ y no $10$": "pitagoras_suma_lados_sin_cuadrado",
+        "$1$, $\\sqrt{3}$ y $2$, porque $1^2 + (\\sqrt{3})^2 = 4$ y no $2$": "pitagoras_olvida_la_raiz"
+      },
+      "solucion": "Se compara el cuadrado del lado mayor con la suma de los otros dos: 8² + 15² = 289 ≠ 256 = 16², así que 8, 15, 16 no forma uno. 5² + 12² = 169 = 13², 6² + 8² = 100 = 10² y 1 + 3 = 4 = 2²: los otros tres sí; sus razones ponen como hipotenusa un lado que no es el mayor, suman sin cuadrados o comparan con 2 en vez de 2².",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Triángulo rectángulo",
+      "subtopic": "teorema de Pitágoras",
+      "content": "La figura muestra un poste vertical $PQ$ sostenido por dos cables tensos, $PA$ y $PB$, anclados en el suelo a uno y otro lado del poste. ¿Cuánto mide el cable $PB$?",
+      "options": [
+        "$19$ m",
+        "$17$ m",
+        "$23$ m",
+        "$8$ m"
+      ],
+      "correct_option": "$17$ m",
+      "difficulty": 1150,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$19$ m": "pitagoras_cateto_sumando_cuadrados",
+        "$23$ m": "pitagoras_suma_lados_sin_cuadrado",
+        "$8$ m": "habito_se_detiene_en_un_paso_intermedio"
+      },
+      "solucion": "En el triángulo PQA: PQ² = 10² − 6² = 64, PQ = 8 m. En PQB: PB² = 8² + 15² = 289, PB = 17 m. Sumar los cuadrados para el cateto da PQ² = 136 y PB = √(136 + 225) = 19; sumar sin cuadrados da 8 + 15 = 23; 8 m es la altura del poste, el paso intermedio.",
+      "fuente": "propia",
+      "image": "calidad_rectangulo_01_02.png"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Triángulo rectángulo",
+      "subtopic": "teorema de Pitágoras",
+      "content": "Ana tiene un triángulo con lados de $7$ cm y $9$ cm que forman un ángulo de $100°$. Calcula el tercer lado así: $\\sqrt{7^2 + 9^2} = \\sqrt{130} \\approx 11{,}4$ cm. ¿Qué se puede afirmar?",
+      "options": [
+        "Tiene razón: el tercer lado mide $\\sqrt{130}$ cm",
+        "Se equivoca: el tercer lado mide $\\sqrt{9^2 - 7^2} = \\sqrt{32}$ cm",
+        "Se equivoca: el triángulo no es rectángulo; como el ángulo entre esos lados mide más de $90°$, el tercer lado mide más de $\\sqrt{130}$ cm",
+        "Se equivoca: el tercer lado mide $7 + 9 = 16$ cm"
+      ],
+      "correct_option": "Se equivoca: el triángulo no es rectángulo; como el ángulo entre esos lados mide más de $90°$, el tercer lado mide más de $\\sqrt{130}$ cm",
+      "difficulty": 1000,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: el tercer lado mide $\\sqrt{130}$ cm": "pitagoras_en_triangulo_no_rectangulo",
+        "Se equivoca: el tercer lado mide $\\sqrt{9^2 - 7^2} = \\sqrt{32}$ cm": "pitagoras_hipotenusa_no_es_el_lado_mayor",
+        "Se equivoca: el tercer lado mide $7 + 9 = 16$ cm": "pitagoras_suma_lados_sin_cuadrado"
+      },
+      "solucion": "a² + b² = c² vale solo si el ángulo entre a y b es recto. Con 100° el lado opuesto es más largo que con 90° (por la ley del coseno, c² = 130 − 126·cos 100° ≈ 151,9, c ≈ 12,3 cm). Tomar 9 como hipotenusa da √32; sumar los lados da 16, que además no cumple la desigualdad triangular.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Triángulo rectángulo",
+      "subtopic": "razones trigonométricas",
+      "content": "¿Puede el seno de un ángulo agudo de un triángulo rectángulo valer $1{,}2$?",
+      "options": [
+        "Sí: con hipotenusa $6$ y cateto opuesto $5$, $\\sin\\theta = \\dfrac{6}{5} = 1{,}2$",
+        "Sí: basta agrandar el triángulo, porque al crecer los lados crece el seno",
+        "Sí: si $\\cos\\theta = \\dfrac{5}{6}$, entonces $\\sin\\theta = \\dfrac{1}{\\cos\\theta} = 1{,}2$",
+        "No: el seno es cateto sobre hipotenusa, y la hipotenusa es el lado mayor, así que el seno de un ángulo agudo está entre $0$ y $1$"
+      ],
+      "correct_option": "No: el seno es cateto sobre hipotenusa, y la hipotenusa es el lado mayor, así que el seno de un ángulo agudo está entre $0$ y $1$",
+      "difficulty": 1100,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Sí: con hipotenusa $6$ y cateto opuesto $5$, $\\sin\\theta = \\dfrac{6}{5} = 1{,}2$": "razon_seno_mayor_que_uno",
+        "Sí: basta agrandar el triángulo, porque al crecer los lados crece el seno": "razon_depende_del_tamano",
+        "Sí: si $\\cos\\theta = \\dfrac{5}{6}$, entonces $\\sin\\theta = \\dfrac{1}{\\cos\\theta} = 1{,}2$": "razon_reciproca_confundida"
+      },
+      "solucion": "sen θ = opuesto/hipotenusa y el cateto opuesto es menor que la hipotenusa, luego 0 < sen θ < 1. 6/5 es hipotenusa sobre cateto (la cosecante); en triángulos semejantes la razón no cambia; 1/cos θ es la secante, no el seno.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Triángulo rectángulo",
+      "subtopic": "razones trigonométricas",
+      "content": "En el triángulo rectángulo $PQR$ de la figura, el ángulo recto está en $P$. Se dibuja otro triángulo con los lados el triple de largos y los mismos ángulos. ¿Cuánto vale $\\sin Q$ en el triángulo nuevo?",
+      "options": [
+        "$\\dfrac{15}{17}$",
+        "$\\dfrac{8}{17}$",
+        "$\\dfrac{17}{15}$",
+        "$\\dfrac{45}{17}$"
+      ],
+      "correct_option": "$\\dfrac{15}{17}$",
+      "difficulty": 1150,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$\\dfrac{8}{17}$": "razon_opuesto_adyacente_intercambiados",
+        "$\\dfrac{17}{15}$": "razon_seno_mayor_que_uno",
+        "$\\dfrac{45}{17}$": "razon_depende_del_tamano"
+      },
+      "solucion": "El lado opuesto a Q es PR = 15 y la hipotenusa (opuesta al ángulo recto en P) es QR = 17: sen Q = 15/17. Al triplicar los lados queda 45/51 = 15/17, la misma razón. 8/17 usa el cateto adyacente PQ; 17/15 divide la hipotenusa entre el cateto; 45/17 triplica solo el numerador.",
+      "fuente": "propia",
+      "image": "calidad_rectangulo_01_05.png"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Triángulo rectángulo",
+      "subtopic": "razones trigonométricas",
+      "content": "Marta afirma: «En un triángulo rectángulo con un ángulo de $60°$, el cateto opuesto a ese ángulo mide la mitad de la hipotenusa». ¿Qué se puede afirmar?",
+      "options": [
+        "Tiene razón: $\\sin 60° = \\dfrac{1}{2}$",
+        "Se equivoca: el opuesto a $60°$ mide $\\dfrac{\\sqrt{3}}{2}$ de la hipotenusa; la mitad es el cateto opuesto a $30°$",
+        "Tiene razón solo si la hipotenusa mide $2$; en un triángulo más grande la razón cambia",
+        "No se puede saber: el opuesto a $60°$ es $\\sqrt{3}$ veces el opuesto a $30°$, pero falta la medida de un lado"
+      ],
+      "correct_option": "Se equivoca: el opuesto a $60°$ mide $\\dfrac{\\sqrt{3}}{2}$ de la hipotenusa; la mitad es el cateto opuesto a $30°$",
+      "difficulty": 1000,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: $\\sin 60° = \\dfrac{1}{2}$": "razon_valor_notable_cruzado",
+        "Tiene razón solo si la hipotenusa mide $2$; en un triángulo más grande la razón cambia": "razon_depende_del_tamano",
+        "No se puede saber: el opuesto a $60°$ es $\\sqrt{3}$ veces el opuesto a $30°$, pero falta la medida de un lado": "habito_se_detiene_en_un_paso_intermedio"
+      },
+      "solucion": "Opuesto a 60° = hipotenusa · sen 60° = (√3/2)·hipotenusa ≈ 0,87·hipotenusa, en cualquier tamaño. El que mide la mitad es el opuesto a 30° (sen 30° = 1/2). Saber que un cateto es √3 veces el otro ya permite comparar con la hipotenusa: no falta ningún lado.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Triángulo rectángulo",
+      "subtopic": "ángulos de elevación y depresión",
+      "content": "Desde lo alto de un edificio de $30$ m, Juan ve un auto estacionado con un ángulo de depresión de $25°$. Calcula la distancia del auto a la base del edificio así: $d = 30\\tan 25° \\approx 14$ m. ¿Qué se puede afirmar?",
+      "options": [
+        "Tiene razón: $d \\approx 14$ m",
+        "Se equivoca: $d = \\dfrac{30}{\\sin 25°} \\approx 71$ m",
+        "Se equivoca: el ángulo de $25°$ también está en el auto (son alternos internos), así que $\\tan 25° = \\dfrac{30}{d}$ y $d \\approx 64$ m",
+        "Se equivoca: en el auto el ángulo es $65°$, así que $d = \\dfrac{30}{\\tan 65°} \\approx 14$ m"
+      ],
+      "correct_option": "Se equivoca: el ángulo de $25°$ también está en el auto (son alternos internos), así que $\\tan 25° = \\dfrac{30}{d}$ y $d \\approx 64$ m",
+      "difficulty": 1050,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: $d \\approx 14$ m": "elevacion_medida_desde_la_vertical",
+        "Se equivoca: $d = \\dfrac{30}{\\sin 25°} \\approx 71$ m": "elevacion_razon_equivocada",
+        "Se equivoca: en el auto el ángulo es $65°$, así que $d = \\dfrac{30}{\\tan 65°} \\approx 14$ m": "elevacion_y_depresion_complementarias"
+      },
+      "solucion": "La depresión se mide desde la horizontal de Juan; por ser paralela al suelo, el ángulo de elevación desde el auto también es 25°. Ahí tan 25° = 30/d, d = 30/tan 25° ≈ 64,3 m. 30·tan 25° toma el ángulo como si se midiera desde el edificio (la vertical); 30/sen 25° ≈ 71 m es la línea de visión; los dos ángulos no suman 90°, son iguales.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Triángulo rectángulo",
+      "subtopic": "ángulos de elevación y depresión",
+      "content": "Desde la azotea del edificio $A$, de $40$ m de altura, se ve la azotea del edificio $B$ con un ángulo de elevación de $30°$, y la base de $B$ con un ángulo de depresión de $50°$ (la figura no está a escala). ¿Qué altura tiene $B$, aproximadamente?",
+      "options": [
+        "$67{,}5$ m",
+        "$98{,}1$ m",
+        "$19{,}4$ m",
+        "$59{,}4$ m"
+      ],
+      "correct_option": "$59{,}4$ m",
+      "difficulty": 1150,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$67{,}5$ m": "elevacion_y_depresion_complementarias",
+        "$98{,}1$ m": "elevacion_medida_desde_la_vertical",
+        "$19{,}4$ m": "elevacion_olvida_la_altura_del_observador"
+      },
+      "solucion": "Con la depresión: tan 50° = 40/d, d = 40/tan 50° ≈ 33,56 m entre los edificios. Con la elevación: lo que B sobresale de A es d·tan 30° ≈ 19,38 m. B mide 40 + 19,38 ≈ 59,4 m. Usar 40° (el complemento de 50°) da d ≈ 47,67 y 67,5 m; medir los 30° desde la vertical da d/tan 30° ≈ 58,13 y 98,1 m; 19,4 m es solo la parte por encima de A.",
+      "fuente": "propia",
+      "image": "calidad_rectangulo_01_08.png"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Triángulo rectángulo",
+      "subtopic": "ángulos de elevación y depresión",
+      "content": "Lina eleva una cometa. Sostiene el hilo a $1{,}5$ m del suelo; el hilo está tenso, mide $60$ m y forma un ángulo de $50°$ con la horizontal. ¿A qué altura del suelo está la cometa, aproximadamente?",
+      "options": [
+        "$47{,}5$ m",
+        "$46{,}0$ m",
+        "$40{,}1$ m",
+        "$73{,}0$ m"
+      ],
+      "correct_option": "$47{,}5$ m",
+      "difficulty": 950,
+      "demanda": "modelacion",
+      "distractores": {
+        "$46{,}0$ m": "elevacion_olvida_la_altura_del_observador",
+        "$40{,}1$ m": "elevacion_razon_equivocada",
+        "$73{,}0$ m": "elevacion_linea_de_vision_como_horizontal"
+      },
+      "solucion": "El hilo es la hipotenusa: la altura sobre la mano es 60·sen 50° ≈ 45,96 m, y desde el suelo 45,96 + 1,5 ≈ 47,5 m. Sin la mano, 46,0 m; con coseno, 60·cos 50° + 1,5 ≈ 40,1 m; tomar los 60 m como distancia horizontal da 60·tan 50° + 1,5 ≈ 73,0 m.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Triángulo rectángulo",
+      "subtopic": "resolución de triángulos rectángulos",
+      "content": "Cuatro estudiantes resolvieron un triángulo rectángulo de hipotenusa $10$ con un ángulo agudo de $35°$. Sin calculadora, ¿cuál es la única solución que puede ser correcta?",
+      "options": [
+        "Cateto opuesto a $35°$: $17{,}43$; el otro cateto: $12{,}21$; el otro ángulo: $55°$",
+        "Cateto opuesto a $35°$: $5{,}74$; el otro cateto: $8{,}19$; el otro ángulo: $55°$",
+        "Cateto opuesto a $35°$: $5{,}74$; el otro cateto: $8{,}19$; el otro ángulo: $145°$",
+        "Cateto opuesto a $35°$: $-4{,}28$; el otro cateto: $-9{,}04$; el otro ángulo: $55°$"
+      ],
+      "correct_option": "Cateto opuesto a $35°$: $5{,}74$; el otro cateto: $8{,}19$; el otro ángulo: $55°$",
+      "difficulty": 1100,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Cateto opuesto a $35°$: $17{,}43$; el otro cateto: $12{,}21$; el otro ángulo: $55°$": "resolucion_divide_donde_multiplica",
+        "Cateto opuesto a $35°$: $5{,}74$; el otro cateto: $8{,}19$; el otro ángulo: $145°$": "resolucion_angulos_no_suman_90",
+        "Cateto opuesto a $35°$: $-4{,}28$; el otro cateto: $-9{,}04$; el otro ángulo: $55°$": "resolucion_calculadora_en_radianes"
+      },
+      "solucion": "Los catetos deben ser positivos y menores que la hipotenusa, los agudos sumar 90°, y el cateto opuesto al ángulo menor ser el menor: solo la de 5,74; 8,19 y 55° cumple (10·sen 35° ≈ 5,74; 10·cos 35° ≈ 8,19). 10/sen 35° y 10/cos 35° dan catetos mayores que la hipotenusa; 180° − 35° = 145° no es agudo; sen y cos de 35 rad dan −0,43 y −0,90.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Triángulo rectángulo",
+      "subtopic": "resolución de triángulos rectángulos",
+      "content": "En un triángulo rectángulo los catetos miden $3$ y $7$. Tomás halla el ángulo $\\theta$ opuesto al cateto $3$ con $\\tan\\theta = \\dfrac{3}{7} \\approx 0{,}4$, obtiene $\\theta \\approx 21{,}8°$ y luego la hipotenusa: $\\dfrac{3}{\\sin 21{,}8°} \\approx 8{,}08$. Con Pitágoras la hipotenusa es $\\sqrt{58} \\approx 7{,}62$. ¿Qué se puede afirmar?",
+      "options": [
+        "Está bien: la diferencia con $7{,}62$ se debe solo a redondear el resultado final",
+        "Su error está en dividir: la hipotenusa es $3\\sin 21{,}8° \\approx 1{,}11$",
+        "Su error es redondear $\\tan\\theta$ a $0{,}4$: el ángulo es $\\theta \\approx 23{,}2°$ y con él la hipotenusa sale $\\approx 7{,}62$",
+        "Su error está en el ángulo: $\\theta$ es el opuesto a $7$, $\\theta \\approx 68{,}2°$, y la hipotenusa es $\\dfrac{3}{\\sin 68{,}2°} \\approx 3{,}23$"
+      ],
+      "correct_option": "Su error es redondear $\\tan\\theta$ a $0{,}4$: el ángulo es $\\theta \\approx 23{,}2°$ y con él la hipotenusa sale $\\approx 7{,}62$",
+      "difficulty": 1200,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Está bien: la diferencia con $7{,}62$ se debe solo a redondear el resultado final": "resolucion_redondea_antes_de_tiempo",
+        "Su error está en dividir: la hipotenusa es $3\\sin 21{,}8° \\approx 1{,}11$": "resolucion_divide_donde_multiplica",
+        "Su error está en el ángulo: $\\theta$ es el opuesto a $7$, $\\theta \\approx 68{,}2°$, y la hipotenusa es $\\dfrac{3}{\\sin 68{,}2°} \\approx 3{,}23$": "resolucion_acepta_un_resultado_imposible"
+      },
+      "solucion": "3/7 = 0,4286…; redondeado a 0,4 el ángulo baja a 21,8° y la hipotenusa sube a 8,08. Con 0,4286, θ ≈ 23,2° y 3/sen 23,2° ≈ 7,62 = √58. Una diferencia de 0,46 no es redondeo final. 3·sen 21,8° ≈ 1,11 y 3,23 son hipotenusas menores que el cateto 7: imposibles.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Triángulo rectángulo",
+      "subtopic": "resolución de triángulos rectángulos",
+      "content": "La figura muestra el frente de un techo a dos aguas: la viga horizontal mide $8$ m y cada lado inclinado forma $30°$ con la viga. ¿Cuánto mide cada lado inclinado, aproximadamente?",
+      "options": [
+        "$3{,}46$ m",
+        "$25{,}9$ m",
+        "$4{,}44$ m",
+        "$4{,}62$ m"
+      ],
+      "correct_option": "$4{,}62$ m",
+      "difficulty": 1000,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$3{,}46$ m": "resolucion_divide_donde_multiplica",
+        "$25{,}9$ m": "resolucion_calculadora_en_radianes",
+        "$4{,}44$ m": "resolucion_redondea_antes_de_tiempo"
+      },
+      "solucion": "La altura desde el vértice parte la viga en dos de 4 m y forma dos triángulos rectángulos con hipotenusa el lado inclinado: cos 30° = 4/L, L = 4/cos 30° ≈ 4,62 m. 4·cos 30° ≈ 3,46 multiplica donde se divide (y sale menor que el cateto); con cos(30 rad) ≈ 0,154 sale 25,9; con cos 30° ≈ 0,9 sale 4,44.",
+      "fuente": "propia",
+      "image": "calidad_rectangulo_01_12.png"
+    }
+  ]
+}

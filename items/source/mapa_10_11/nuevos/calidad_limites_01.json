@@ -1,0 +1,145 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Límites y continuidad",
+      "subtopic": "cálculo de límites",
+      "content": "La figura muestra la gráfica de $f(x) = \\dfrac{x^2 - x - 2}{x - 2}$ para $x \\neq 2$, con $f(2) = 1$. ¿Qué valen $\\lim\\limits_{x \\to 2} f(x)$ y $f(2)$?",
+      "options": [
+        "$\\lim\\limits_{x \\to 2} f(x) = 1$ y $f(2) = 1$",
+        "$\\lim\\limits_{x \\to 2} f(x) = 3$ y $f(2) = 1$",
+        "El límite no existe, porque al sustituir $x = 2$ queda $\\dfrac{0}{0}$; y $f(2) = 1$",
+        "$\\lim\\limits_{x \\to 2} f(x) = 0$, porque el numerador vale $0$ en $x = 2$; y $f(2) = 1$"
+      ],
+      "correct_option": "$\\lim\\limits_{x \\to 2} f(x) = 3$ y $f(2) = 1$",
+      "difficulty": 1100,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$\\lim\\limits_{x \\to 2} f(x) = 1$ y $f(2) = 1$": "lim_es_el_valor_en_el_punto",
+        "El límite no existe, porque al sustituir $x = 2$ queda $\\dfrac{0}{0}$; y $f(2) = 1$": "lim_cero_sobre_cero_no_existe",
+        "$\\lim\\limits_{x \\to 2} f(x) = 0$, porque el numerador vale $0$ en $x = 2$; y $f(2) = 1$": "lim_numerador_cero_es_cero"
+      },
+      "solucion": "Cerca de 2 la gráfica es la recta y = x + 1, que se acerca a 3 (el hueco): (x − 2)(x + 1)/(x − 2) = x + 1 → 3. El punto lleno dice f(2) = 1. El límite no mira f(2); 0/0 pide simplificar, no dice que no exista; un numerador 0 sobre un denominador 0 no da 0.",
+      "fuente": "propia",
+      "image": "calidad_limites_01_01.png"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Límites y continuidad",
+      "subtopic": "cálculo de límites",
+      "content": "Para $f(x) = \\dfrac{2|x|}{x} - \\dfrac{x}{2}$, Ana arma esta tabla y concluye que $\\lim\\limits_{x \\to 0} f(x) = 2$:\n\n| $x$ | $0{,}1$ | $0{,}01$ | $0{,}001$ |\n|---|---|---|---|\n| $f(x)$ | $1{,}95$ | $1{,}995$ | $1{,}9995$ |\n\n¿Qué se puede afirmar?",
+      "options": [
+        "Se equivoca: solo miró $x > 0$; por la izquierda $f$ se acerca a $-2$, así que el límite no existe porque los límites laterales son distintos",
+        "Tiene razón: los valores de la tabla se acercan a $2$",
+        "Se equivoca: el límite es $0$, porque en $x = 0$ el numerador $2|x|$ vale $0$",
+        "Se equivoca: el límite no existe, porque al sustituir $x = 0$ en $\\dfrac{2|x|}{x}$ queda $\\dfrac{0}{0}$"
+      ],
+      "correct_option": "Se equivoca: solo miró $x > 0$; por la izquierda $f$ se acerca a $-2$, así que el límite no existe porque los límites laterales son distintos",
+      "difficulty": 1050,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: los valores de la tabla se acercan a $2$": "lim_mira_un_solo_lado",
+        "Se equivoca: el límite es $0$, porque en $x = 0$ el numerador $2|x|$ vale $0$": "lim_numerador_cero_es_cero",
+        "Se equivoca: el límite no existe, porque al sustituir $x = 0$ en $\\dfrac{2|x|}{x}$ queda $\\dfrac{0}{0}$": "lim_cero_sobre_cero_no_existe"
+      },
+      "solucion": "Para x > 0, 2|x|/x = 2 y f(x) = 2 − x/2 → 2; para x < 0, 2|x|/x = −2 y f(x) = −2 − x/2 → −2. Los laterales son distintos: el límite no existe. La tabla solo tiene x > 0. Un 0/0 no basta para decir que no existe (x²/x → 0 también da 0/0).",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Límites y continuidad",
+      "subtopic": "límites al infinito y asíntotas",
+      "content": "Pedro escribe: «$\\lim\\limits_{x \\to \\infty}\\left(\\sqrt{x^2 + 6x} - x\\right) = 0$, porque $\\infty - \\infty = 0$». ¿Qué se puede afirmar?",
+      "options": [
+        "Tiene razón: los dos términos crecen sin límite y se restan",
+        "Se equivoca en la razón, pero no en el resultado: racionalizando queda $\\dfrac{6x}{\\sqrt{x^2 + 6x} + x}$, y con grados iguales el límite es $0$",
+        "Se equivoca: racionalizando queda $\\dfrac{6x}{\\sqrt{x^2 + 6x} + x}$, y como $6x \\to \\infty$ el límite es $\\infty$",
+        "Se equivoca: $\\infty - \\infty$ no es un número; racionalizando queda $\\dfrac{6x}{\\sqrt{x^2 + 6x} + x}$, que tiende a $3$"
+      ],
+      "correct_option": "Se equivoca: $\\infty - \\infty$ no es un número; racionalizando queda $\\dfrac{6x}{\\sqrt{x^2 + 6x} + x}$, que tiende a $3$",
+      "difficulty": 1100,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: los dos términos crecen sin límite y se restan": "asint_opera_infinito_como_numero",
+        "Se equivoca en la razón, pero no en el resultado: racionalizando queda $\\dfrac{6x}{\\sqrt{x^2 + 6x} + x}$, y con grados iguales el límite es $0$": "asint_horizontal_grados_mal",
+        "Se equivoca: racionalizando queda $\\dfrac{6x}{\\sqrt{x^2 + 6x} + x}$, y como $6x \\to \\infty$ el límite es $\\infty$": "habito_se_detiene_en_un_paso_intermedio"
+      },
+      "solucion": "(√(x² + 6x) − x)·(√(x² + 6x) + x)/(√(x² + 6x) + x) = 6x/(√(x² + 6x) + x); dividiendo entre x: 6/(√(1 + 6/x) + 1) → 6/2 = 3. Con grados iguales el límite es el cociente de los coeficientes principales (6/2), no 0; mirar solo el numerador olvida que el denominador también crece.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Límites y continuidad",
+      "subtopic": "límites al infinito y asíntotas",
+      "content": "La figura muestra la gráfica de $f(x) = \\dfrac{2x^2 + x}{x^2 + 1}$ y la recta $y = 2$. ¿Qué afirmación es correcta?",
+      "options": [
+        "$y = 2$ no es asíntota, porque la gráfica la corta",
+        "La asíntota horizontal es $y = 0$, porque el numerador y el denominador tienen el mismo grado",
+        "$y = 2$ es asíntota horizontal de $f$, y la gráfica la corta en $x = 2$",
+        "No tiene asíntota horizontal sino oblicua, $y = 2x + 1$, que sale de dividir el numerador entre $x$"
+      ],
+      "correct_option": "$y = 2$ es asíntota horizontal de $f$, y la gráfica la corta en $x = 2$",
+      "difficulty": 1000,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$y = 2$ no es asíntota, porque la gráfica la corta": "asint_la_grafica_no_cruza_la_horizontal",
+        "La asíntota horizontal es $y = 0$, porque el numerador y el denominador tienen el mismo grado": "asint_horizontal_grados_mal",
+        "No tiene asíntota horizontal sino oblicua, $y = 2x + 1$, que sale de dividir el numerador entre $x$": "asint_oblicua_sin_diferencia_de_grado"
+      },
+      "solucion": "Con grados iguales, f → 2/1 = 2 cuando x → ±∞: y = 2 es asíntota horizontal, y la gráfica se le pega por los dos lados. f(x) = 2 da 2x² + x = 2x² + 2, x = 2: la corta ahí (punto marcado). Una asíntota horizontal describe x → ±∞; la gráfica puede cortarla. La oblicua solo aparece si el grado de arriba supera en 1 al de abajo.",
+      "fuente": "propia",
+      "image": "calidad_limites_01_04.png"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Límites y continuidad",
+      "subtopic": "continuidad",
+      "content": "La figura muestra la gráfica de una función $f$. ¿En cuál de los puntos $x = -2$, $x = 1$ y $x = 3$ es $f$ continua?",
+      "options": [
+        "En $x = 1$, porque allí existe el límite",
+        "Solo en $x = 3$",
+        "En $x = -2$, porque $f(-2)$ está definida (el punto lleno)",
+        "En los tres, porque cada trozo de la gráfica es una línea sin cortes"
+      ],
+      "correct_option": "Solo en $x = 3$",
+      "difficulty": 1100,
+      "demanda": "interpretacion",
+      "distractores": {
+        "En $x = 1$, porque allí existe el límite": "cont_basta_que_exista_el_limite",
+        "En $x = -2$, porque $f(-2)$ está definida (el punto lleno)": "cont_definida_es_continua",
+        "En los tres, porque cada trozo de la gráfica es una línea sin cortes": "cont_trozos_continuos_basta"
+      },
+      "solucion": "En x = 3 el límite (2) existe y es f(3) = 2: continua, aunque haya una esquina. En x = 1 el límite es 0 pero f(1) = 2 (evitable). En x = −2 f(−2) = 2 existe, pero por la derecha f se acerca a −3: salto. Que cada trozo sea continuo no dice nada de los puntos donde se unen.",
+      "fuente": "propia",
+      "image": "calidad_limites_01_05.png"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Límites y continuidad",
+      "subtopic": "continuidad",
+      "content": "Sea $f(x) = \\dfrac{x^2 - x - 6}{x - 3}$ si $x \\neq 3$, y $f(3) = 2$. Mateo dice: «$f$ es continua en $x = 3$, porque el límite en $3$ existe». ¿Qué se puede afirmar?",
+      "options": [
+        "Se equivoca: el límite existe y vale $5$, pero $f(3) = 2$; como no coinciden, hay una discontinuidad evitable",
+        "Tiene razón: si existe el límite en un punto, la función es continua allí",
+        "Tiene razón: $f(3)$ está definida, así que $f$ es continua en $3$",
+        "Tiene razón: los dos trozos de $f$ son continuos, así que $f$ también"
+      ],
+      "correct_option": "Se equivoca: el límite existe y vale $5$, pero $f(3) = 2$; como no coinciden, hay una discontinuidad evitable",
+      "difficulty": 1000,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: si existe el límite en un punto, la función es continua allí": "cont_basta_que_exista_el_limite",
+        "Tiene razón: $f(3)$ está definida, así que $f$ es continua en $3$": "cont_definida_es_continua",
+        "Tiene razón: los dos trozos de $f$ son continuos, así que $f$ también": "cont_trozos_continuos_basta"
+      },
+      "solucion": "(x² − x − 6)/(x − 3) = (x − 3)(x + 2)/(x − 3) = x + 2 → 5 cuando x → 3. Ser continua en 3 pide que f(3) exista, que exista el límite y que sean iguales: 5 ≠ 2. Redefiniendo f(3) = 5 sería continua.",
+      "fuente": "propia"
+    }
+  ]
+}

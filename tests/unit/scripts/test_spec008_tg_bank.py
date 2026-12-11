@@ -195,8 +195,8 @@ def test_spec008_tg_the_olympiads_copy_the_new_questions():
         for i in json.loads(script.BANK.read_text(encoding="utf-8"))
         if i["id"].startswith("TG10-")
     ]
-    # encargo 03 (60), the first cycle of the content map (RC, 15) and encargo 06 (46)
-    assert len(new) == 121
+    # encargo 03 (60), the first cycle of the content map (RC, 15), encargo 06 (46) and 08 (28)
+    assert len(new) == 149
     for grade in ("10", "11"):
         path = ROOT / "items" / "bank" / "semillero" / f"olimpiada_{grade}.json"
         ids = {i["id"] for i in json.loads(path.read_text(encoding="utf-8"))}

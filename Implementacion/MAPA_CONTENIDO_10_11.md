@@ -230,7 +230,7 @@ completo):
 **Prioridad 2 — subtemas vacíos o casi vacíos de procedimiento**: T10.A2, T10.A3, T10.A4,
 T10.F2, T10.F5, T10.I3, T10.I4, T10.I5, C11.F3 (55 en total); **cubierta** con el encargo 06 (51 preguntas, en el banco el 2026-12-11).
 
-**Prioridad 3 — calidad de lo que ya hay**:
+**Prioridad 3 — calidad de lo que ya hay**: la parte de preguntas, **cubierta** con los encargos 08 y 09 (58 preguntas sin rutina, de 900 o más, con al menos una de interpretación y una de argumentación por subtema y 2 de 1100 o más en cada subtema heredado; en el banco el 2026-12-11, [revisión](encargos/REVISION_ENTREGA_7.md)).
 
 - Etiquetar con demanda los 104 heredados de 10.° y los 101 de 11.° (tarea del constructor, reglas
   fijas; el planeador decide las dudas).
