@@ -25,6 +25,8 @@ const en: TranslationKeys = {
 
   // ── Console shell (student and teacher) ──────────────────────────────────────
   shell: {
+    studentTag: "ELO engine · Student",
+    teacherTag: "ELO engine · Teacher console",
     studentPractice: "Practice",
     studentCourses: "Subjects",
     studentProgress: "Progress",
@@ -111,6 +113,23 @@ const en: TranslationKeys = {
     examPending: "pending exam(s)",
     moreThan99: "more than 99",
     moreThan9: "more than 9",
+  },
+
+  // ── Admin console (shell) ───────────────────────────────────────────────────
+  adminShell: {
+    tag: "ELO engine · Administration",
+    role: "Administrator",
+    closeMenu: "Close menu",
+    aiKey: "Key",
+    aiKeyOwn: "Yours",
+    aiKeySystem: "System's",
+    aiKeyPlaceholder: "Your API key (optional)",
+    lightMode: "☀️ Light mode",
+    darkMode: "🌙 Dark mode",
+    changePassword: "Change password",
+    noEmailTitle: "No recovery email",
+    noEmailBody: "Add one so you don't lose access.",
+    addEmail: "Add email",
   },
 
   // ── Practice ─────────────────────────────────────────────────────────────────

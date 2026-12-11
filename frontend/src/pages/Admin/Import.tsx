@@ -27,6 +27,7 @@ import type {
 } from "../../api/teacher";
 import { ApiError } from "../../api/client";
 import { Button } from "../../components/ui/Button";
+import { DateField } from "./DateField";
 
 const FIELD =
   "bg-slate-900 border border-slate-600 rounded-lg px-3 py-1.5 text-sm text-slate-200 focus:outline-none focus:border-violet-500";
@@ -508,12 +509,11 @@ export function AdminImport() {
                 ) : null}
                 <label className="text-xs text-slate-400 flex flex-col gap-1">
                   {t("adminImport.batchLastDay")}
-                  <input
+                  <DateField
                     aria-label={t("adminImport.batchLastDay")}
-                    type="date"
                     value={batch.access_until ?? ""}
-                    onChange={(e) => {
-                      setBatch((b) => ({ ...b, access_until: e.target.value }));
+                    onChange={(iso) => {
+                      setBatch((b) => ({ ...b, access_until: iso }));
                       invalidate();
                     }}
                     className={FIELD}

@@ -13,6 +13,7 @@ import { useTranslation } from "react-i18next";
 import { adminApi } from "../../api/teacher";
 import type { AdminUser, CreateStudentBody, TemporaryPassword } from "../../api/teacher";
 import { Button } from "../../components/ui/Button";
+import { DateField } from "./DateField";
 
 function RoleBadge({ role }: { role: string }) {
   const colors: Record<string, string> = {
@@ -316,7 +317,11 @@ function CreateStudentSection({ onIssued }: { onIssued: (p: TemporaryPassword & 
         )}
         <label className="text-xs text-slate-400 flex flex-col gap-1">
           {t("adminUsers.createStudentLastDay")}
-          <input type="date" value={form.access_until} onChange={set("access_until")} className={FIELD} />
+          <DateField
+            value={form.access_until}
+            onChange={(iso) => set("access_until")({ target: { value: iso } })}
+            className={FIELD}
+          />
         </label>
       </div>
       <div className="flex items-center gap-3">
@@ -357,12 +362,11 @@ function LastDayCell({ user, uid }: { user: AdminUser; uid: number }) {
           save.mutate(draft || null);
         }}
       >
-        <input
-          type="date"
+        <DateField
           aria-label={t("adminUsers.lastDayLabel")}
           value={draft}
-          onChange={(e) => setDraft(e.target.value)}
-          className="bg-slate-900 border border-slate-600 rounded px-2 py-0.5 text-xs text-slate-200 focus:outline-none focus:border-violet-500"
+          onChange={setDraft}
+          className="bg-slate-900 border border-slate-600 rounded px-2 py-0.5 text-xs text-slate-200"
         />
         <Button size="sm" type="submit" loading={save.isPending}>
           {t("adminUsers.saveLastDay")}

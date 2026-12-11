@@ -54,6 +54,210 @@
         "image_url": ""
     },
     {
+        "id": "OLI10-SEM10-f8b56750bb",
+        "content": "El costo, en pesos, de sacar $n$ fotocopias en una papelería es $C=150n+2000$. ¿Qué significa el número $2000$?",
+        "difficulty": 700,
+        "topic": "Ecuaciones y sistemas",
+        "subtopic": "ecuaciones lineales y cuadráticas",
+        "options": [
+            "Un cobro fijo que se paga aunque no se saque ninguna copia",
+            "El precio de cada fotocopia",
+            "El número máximo de copias que se pueden sacar",
+            "El costo de sacar 150 copias"
+        ],
+        "correct_option": "Un cobro fijo que se paga aunque no se saque ninguna copia",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-47710e4326",
+        "content": "En una función de teatro se vendieron 120 boletas: las de adulto a \\$15 000 y las de niño a \\$9 000. Se recaudaron \\$1 380 000. ¿Cuántas boletas de niño se vendieron?",
+        "difficulty": 800,
+        "topic": "Ecuaciones y sistemas",
+        "subtopic": "sistemas de ecuaciones",
+        "options": [
+            "60",
+            "70",
+            "50",
+            "92"
+        ],
+        "correct_option": "70",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-37c8d5ad22",
+        "content": "La gráfica de $y=x^2-6x+k$ toca el eje $x$ en un solo punto. ¿Cuánto vale $k$?",
+        "difficulty": 850,
+        "topic": "Ecuaciones y sistemas",
+        "subtopic": "ecuaciones lineales y cuadráticas",
+        "options": [
+            "$6$",
+            "$3$",
+            "$9$",
+            "$36$"
+        ],
+        "correct_option": "$9$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-5780e4c92d",
+        "content": "Ana afirma: «el sistema $2x+3y=5$, $4x+6y=k$ tiene infinitas soluciones para cualquier valor de $k$». ¿Cuál afirmación es correcta?",
+        "difficulty": 1000,
+        "topic": "Ecuaciones y sistemas",
+        "subtopic": "sistemas de ecuaciones",
+        "options": [
+            "Ana tiene razón, porque las dos rectas son paralelas",
+            "Con $k=10$ no tiene solución y con otro valor tiene una sola",
+            "Tiene solución única, porque hay dos ecuaciones y dos incógnitas",
+            "Solo con $k=10$ tiene infinitas soluciones; con otro $k$ no tiene ninguna"
+        ],
+        "correct_option": "Solo con $k=10$ tiene infinitas soluciones; con otro $k$ no tiene ninguna",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-06d65c8038",
+        "content": "Las soluciones de $x^2+bx+c=0$ son $2$ y $-5$. ¿Cuánto vale $b+c$?",
+        "difficulty": 1150,
+        "topic": "Ecuaciones y sistemas",
+        "subtopic": "ecuaciones lineales y cuadráticas",
+        "options": [
+            "$-7$",
+            "$-13$",
+            "$13$",
+            "$-3$"
+        ],
+        "correct_option": "$-7$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-bb1fa24aab",
+        "content": "Dos llaves juntas llenan un tanque en 6 horas. La primera, sola, tarda 5 horas menos que la segunda sola. ¿Cuántas horas tarda la primera sola?",
+        "difficulty": 1250,
+        "topic": "Ecuaciones y sistemas",
+        "subtopic": "ecuaciones lineales y cuadráticas",
+        "options": [
+            "12",
+            "10",
+            "15",
+            "3"
+        ],
+        "correct_option": "10",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-399a4b7676",
+        "content": "¿Cuál es el desarrollo de $(2x-3)^2$?",
+        "difficulty": 650,
+        "topic": "Expresiones y desigualdades",
+        "subtopic": "productos notables y factorización",
+        "options": [
+            "$2x^2-12x+9$",
+            "$4x^2-6x+9$",
+            "$4x^2-12x+9$",
+            "$4x^2-9$"
+        ],
+        "correct_option": "$4x^2-12x+9$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-dd0a56a2c6",
+        "content": "¿Para qué valores de $x$ se cumple $-2x+5>11$?",
+        "difficulty": 800,
+        "topic": "Expresiones y desigualdades",
+        "subtopic": "desigualdades y optimización",
+        "options": [
+            "$x>-3$",
+            "$x<3$",
+            "$x>3$",
+            "$x<-3$"
+        ],
+        "correct_option": "$x<-3$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-a5d2fda4e5",
+        "content": "¿Cuál razonamiento muestra, sin hacer multiplicaciones largas, que $1001^2-999^2=4000$?",
+        "difficulty": 950,
+        "topic": "Expresiones y desigualdades",
+        "subtopic": "productos notables y factorización",
+        "options": [
+            "Es $(1001-999)(1001+999)=2\\cdot 2000$, por diferencia de cuadrados",
+            "Es $(1001-999)^2\\cdot 1000=4\\cdot 1000$",
+            "Es $2\\cdot 1001-2\\cdot 999$, porque elevar al cuadrado es duplicar",
+            "Es $\\frac{(1001+999)^2}{1000}=4000$"
+        ],
+        "correct_option": "Es $(1001-999)(1001+999)=2\\cdot 2000$, por diferencia de cuadrados",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-b3096071d0",
+        "content": "¿Cuál es el menor valor que puede tomar $x^2-8x+20$ cuando $x$ recorre los números reales?",
+        "difficulty": 1100,
+        "topic": "Expresiones y desigualdades",
+        "subtopic": "desigualdades y optimización",
+        "options": [
+            "$-4$",
+            "$4$",
+            "$20$",
+            "$0$"
+        ],
+        "correct_option": "$4$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-3284154915",
+        "content": "Los reales positivos $a$ y $b$ cumplen $a+b=10$. ¿Cuál es el mayor valor posible de $ab$ y por qué?",
+        "difficulty": 1300,
+        "topic": "Expresiones y desigualdades",
+        "subtopic": "desigualdades y optimización",
+        "options": [
+            "No tiene máximo, porque $a$ puede crecer sin límite",
+            "$24$, porque $a$ y $b$ deben ser enteros distintos",
+            "$25$, porque $ab=25-\\frac{(a-b)^2}{4}$ y ese cuadrado es al menos $0$",
+            "$100$, porque $ab\\le(a+b)^2$"
+        ],
+        "correct_option": "$25$, porque $ab=25-\\frac{(a-b)^2}{4}$ y ese cuadrado es al menos $0$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-deeb78230a",
+        "content": "Con 60 m de malla se quiere cercar un corral rectangular junto a un muro: el muro hace de un lado largo y no se cerca. ¿Cuál es el área máxima que se puede encerrar?",
+        "difficulty": 1400,
+        "topic": "Expresiones y desigualdades",
+        "subtopic": "desigualdades y optimización",
+        "options": [
+            "$225\\text{ m}^2$",
+            "$900\\text{ m}^2$",
+            "$400\\text{ m}^2$",
+            "$450\\text{ m}^2$"
+        ],
+        "correct_option": "$450\\text{ m}^2$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
         "id": "OLI10-ars_10_01",
         "content": "Si $m,n$ son enteros positivos, $x=10^n+10^{n-1}+\\cdots+10+1$ y $y=10^m+10^{m-1}+\\cdots+10+1$. La suma de los dígitos de $x+y$ es:",
         "difficulty": 1300,
@@ -70,6 +274,210 @@
             "[Específica: Teoría de Números]"
         ],
         "image_url": ""
+    },
+    {
+        "id": "OLI10-SEM10-4977d28109",
+        "content": "¿Cuál de estos números es divisible por 3 y por 4 a la vez?",
+        "difficulty": 650,
+        "topic": "Divisibilidad y primos",
+        "subtopic": "criterios de divisibilidad",
+        "options": [
+            "1236",
+            "1326",
+            "1324",
+            "1234"
+        ],
+        "correct_option": "1236",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-9832b614ff",
+        "content": "¿Cuál es el máximo común divisor de 84 y 126?",
+        "difficulty": 800,
+        "topic": "Divisibilidad y primos",
+        "subtopic": "MCD y MCM",
+        "options": [
+            "14",
+            "42",
+            "6",
+            "252"
+        ],
+        "correct_option": "42",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-0abed6d45f",
+        "content": "Dos rutas de bus salen juntas de la terminal a las 6:00. Una pasa cada 12 minutos y la otra cada 18 minutos. ¿Cada cuántos minutos vuelven a coincidir en la terminal?",
+        "difficulty": 900,
+        "topic": "Divisibilidad y primos",
+        "subtopic": "MCD y MCM",
+        "options": [
+            "216",
+            "30",
+            "36",
+            "6"
+        ],
+        "correct_option": "36",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-d2521c7014",
+        "content": "Un número natural tiene exactamente 3 divisores positivos. ¿Qué se puede asegurar de él?",
+        "difficulty": 1000,
+        "topic": "Divisibilidad y primos",
+        "subtopic": "divisores y primos",
+        "options": [
+            "Es un número primo",
+            "Es impar",
+            "Es múltiplo de 3",
+            "Es el cuadrado de un número primo"
+        ],
+        "correct_option": "Es el cuadrado de un número primo",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-082ee9a8db",
+        "content": "Para contar los divisores de $360=2^3\\cdot3^2\\cdot5$ se calcula $(3+1)(2+1)(1+1)=24$. ¿Qué cuenta cada factor de la forma $(e+1)$?",
+        "difficulty": 1150,
+        "topic": "Divisibilidad y primos",
+        "subtopic": "divisores y primos",
+        "options": [
+            "Las potencias de ese primo, de $p^0$ a $p^e$, que puede llevar un divisor",
+            "El exponente del primo más el divisor 1, que se cuenta aparte",
+            "Cuántos divisores primos tiene el número",
+            "Cuántas veces se puede dividir el número entre ese primo"
+        ],
+        "correct_option": "Las potencias de ese primo, de $p^0$ a $p^e$, que puede llevar un divisor",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-a62fb2bdc1",
+        "content": "El número de cuatro cifras $\\overline{7a2b}$ es divisible por 36. ¿Cuántas parejas de cifras $(a,b)$ lo cumplen?",
+        "difficulty": 1300,
+        "topic": "Divisibilidad y primos",
+        "subtopic": "criterios de divisibilidad",
+        "options": [
+            "1",
+            "4",
+            "3",
+            "6"
+        ],
+        "correct_option": "4",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-a7fbf2c878",
+        "content": "¿Cuánto es el 15 % de 240?",
+        "difficulty": 700,
+        "topic": "Fracciones, porcentajes y proporciones",
+        "subtopic": "porcentajes",
+        "options": [
+            "3,6",
+            "225",
+            "36",
+            "16"
+        ],
+        "correct_option": "36",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-14afc886c7",
+        "content": "El precio de un artículo sube un 20 % y luego baja un 20 %. Comparado con el precio inicial, el precio final es…",
+        "difficulty": 850,
+        "topic": "Fracciones, porcentajes y proporciones",
+        "subtopic": "porcentajes",
+        "options": [
+            "igual",
+            "un 4 % mayor",
+            "un 20 % menor",
+            "un 4 % menor"
+        ],
+        "correct_option": "un 4 % menor",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-883b14bb77",
+        "content": "Seis personas pintan una cerca en 10 días. Trabajando al mismo ritmo, ¿en cuántos días la pintan 15 personas?",
+        "difficulty": 950,
+        "topic": "Fracciones, porcentajes y proporciones",
+        "subtopic": "proporcionalidad",
+        "options": [
+            "4",
+            "25",
+            "19",
+            "1"
+        ],
+        "correct_option": "4",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-5226d6ef27",
+        "content": "En un salón, $\\frac25$ de los estudiantes son mujeres y, de ellas, $\\frac34$ usan gafas. Si 12 mujeres usan gafas, ¿cuántos estudiantes hay en el salón?",
+        "difficulty": 1100,
+        "topic": "Fracciones, porcentajes y proporciones",
+        "subtopic": "fracciones",
+        "options": [
+            "9",
+            "40",
+            "16",
+            "30"
+        ],
+        "correct_option": "40",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-efd82e62d7",
+        "content": "Una tienda ofrece «3×2» (lleva 3, paga 2) y otra un 35 % de descuento, con el mismo precio por unidad. Para quien compra exactamente 3 unidades, ¿cuál afirmación es correcta?",
+        "difficulty": 1250,
+        "topic": "Fracciones, porcentajes y proporciones",
+        "subtopic": "porcentajes",
+        "options": [
+            "Da igual, porque los dos descuentan un tercio",
+            "Conviene el 3×2, porque una unidad gratis vale más que un 35 %",
+            "Conviene el 35 %, porque el 3×2 equivale a un descuento de $33\\frac13$ %",
+            "Conviene el 3×2, porque equivale a un 50 % de descuento"
+        ],
+        "correct_option": "Conviene el 35 %, porque el 3×2 equivale a un descuento de $33\\frac13$ %",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-82f74235bf",
+        "content": "Un ciclista va de un pueblo a otro a 20 km/h y regresa por el mismo camino a 30 km/h. ¿Cuál es su rapidez media en el viaje completo?",
+        "difficulty": 1350,
+        "topic": "Fracciones, porcentajes y proporciones",
+        "subtopic": "proporcionalidad",
+        "options": [
+            "25 km/h",
+            "50 km/h",
+            "10 km/h",
+            "24 km/h"
+        ],
+        "correct_option": "24 km/h",
+        "tags": [
+            "Modelación"
+        ]
     },
     {
         "id": "OLI10-ccs_10_01",
@@ -127,6 +535,210 @@
             "[Específica: Conteo y Combinatoria]"
         ],
         "image_url": ""
+    },
+    {
+        "id": "OLI10-SEM10-a6706b86d5",
+        "content": "Un menú tiene 3 entradas, 4 platos fuertes y 2 postres. Un almuerzo lleva uno de cada clase. ¿Cuántos almuerzos distintos hay?",
+        "difficulty": 650,
+        "topic": "Principios de conteo",
+        "subtopic": "principio de multiplicación",
+        "options": [
+            "24",
+            "9",
+            "12",
+            "64"
+        ],
+        "correct_option": "24",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-faa04a71f8",
+        "content": "Un candado tiene 3 ruedas con los dígitos del 0 al 9. Alguien que olvidó la clave prueba una combinación por segundo. En el peor caso, ¿cuánto tarda en abrirlo?",
+        "difficulty": 800,
+        "topic": "Principios de conteo",
+        "subtopic": "principio de multiplicación",
+        "options": [
+            "27 segundos",
+            "1000 segundos (casi 17 minutos)",
+            "720 segundos",
+            "30 segundos"
+        ],
+        "correct_option": "1000 segundos (casi 17 minutos)",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-9ab905a157",
+        "content": "Las placas de taxi de una ciudad tienen 3 letras (de 26) seguidas de 3 dígitos, y se pueden repetir. ¿Cuántas placas distintas hay?",
+        "difficulty": 950,
+        "topic": "Principios de conteo",
+        "subtopic": "principio de multiplicación",
+        "options": [
+            "$11\\,232\\,000$",
+            "$2\\,176\\,782\\,336$",
+            "$17\\,576\\,000$",
+            "$18\\,576$"
+        ],
+        "correct_option": "$17\\,576\\,000$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-869063fb57",
+        "content": "¿Cuántos números de tres cifras tienen sus tres cifras distintas?",
+        "difficulty": 1000,
+        "topic": "Principios de conteo",
+        "subtopic": "principio de multiplicación",
+        "options": [
+            "720",
+            "504",
+            "900",
+            "648"
+        ],
+        "correct_option": "648",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-e498f73aed",
+        "content": "Para contar los números del 1 al 100 que son múltiplos de 2 o de 5, Pedro suma $50+20=70$. ¿Qué corrige su conteo?",
+        "difficulty": 1150,
+        "topic": "Principios de conteo",
+        "subtopic": "principio de suma y casos",
+        "options": [
+            "Restar los 10 múltiplos de 10, que contó dos veces: son 60",
+            "Sumar los 10 múltiplos de 10, que faltaban: son 80",
+            "Nada: 70 es correcto, porque son dos listas distintas",
+            "Restar dos veces los múltiplos de 10: son 50"
+        ],
+        "correct_option": "Restar los 10 múltiplos de 10, que contó dos veces: son 60",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-58f52bd070",
+        "content": "¿Cuántos divisores positivos de $2^4\\cdot3^3$ son múltiplos de 6?",
+        "difficulty": 1300,
+        "topic": "Principios de conteo",
+        "subtopic": "principio de multiplicación",
+        "options": [
+            "7",
+            "12",
+            "20",
+            "6"
+        ],
+        "correct_option": "12",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-657788a6a1",
+        "content": "¿De cuántas maneras se pueden ordenar 5 libros distintos en un estante?",
+        "difficulty": 700,
+        "topic": "Permutaciones y combinaciones",
+        "subtopic": "permutaciones",
+        "options": [
+            "5",
+            "15",
+            "120",
+            "25"
+        ],
+        "correct_option": "120",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-e6f9afbfbb",
+        "content": "En una reunión de 8 personas, cada una saluda de mano a cada una de las demás una sola vez. ¿Cuántos saludos hay?",
+        "difficulty": 850,
+        "topic": "Permutaciones y combinaciones",
+        "subtopic": "combinaciones",
+        "options": [
+            "56",
+            "64",
+            "7",
+            "28"
+        ],
+        "correct_option": "28",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-d3a46e9b73",
+        "content": "¿Por qué $\\binom{10}{3}=\\binom{10}{7}$?",
+        "difficulty": 1000,
+        "topic": "Permutaciones y combinaciones",
+        "subtopic": "combinaciones",
+        "options": [
+            "Escoger los 3 que entran a un grupo es lo mismo que escoger los 7 que se quedan por fuera",
+            "Porque $3!=7!$",
+            "Porque en las combinaciones el orden no importa",
+            "Porque $\\binom{n}{k}$ vale lo mismo para cualquier $k$"
+        ],
+        "correct_option": "Escoger los 3 que entran a un grupo es lo mismo que escoger los 7 que se quedan por fuera",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-f7a931e455",
+        "content": "Para un comité de 4 personas hay 6 hombres y 5 mujeres disponibles. El comité debe tener exactamente 2 mujeres. ¿Cuántos comités se pueden formar?",
+        "difficulty": 1150,
+        "topic": "Permutaciones y combinaciones",
+        "subtopic": "combinaciones",
+        "options": [
+            "600",
+            "150",
+            "330",
+            "25"
+        ],
+        "correct_option": "150",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-2af8ac9c73",
+        "content": "Para contar las ordenaciones de las letras de CASAS, Sofía calcula $5!=120$. ¿Qué le falta?",
+        "difficulty": 1250,
+        "topic": "Permutaciones y combinaciones",
+        "subtopic": "permutaciones",
+        "options": [
+            "Nada: cada letra queda en una posición distinta",
+            "Dividir solo entre $2!$: 60",
+            "Dividir entre $2!\\cdot2!$, porque cambiar entre sí las dos A o las dos S da la misma palabra: 30",
+            "Dividir entre 5, porque hay 5 letras: 24"
+        ],
+        "correct_option": "Dividir entre $2!\\cdot2!$, porque cambiar entre sí las dos A o las dos S da la misma palabra: 30",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-b453220a90",
+        "content": "Seis amigos se sientan en una fila de 6 sillas. Ana y Beto quieren estar juntos. ¿De cuántas maneras pueden sentarse?",
+        "difficulty": 1400,
+        "topic": "Permutaciones y combinaciones",
+        "subtopic": "permutaciones",
+        "options": [
+            "120",
+            "720",
+            "480",
+            "240"
+        ],
+        "correct_option": "240",
+        "tags": [
+            "Modelación"
+        ]
     },
     {
         "id": "OLI10-gs_10_01",
@@ -199,6 +811,210 @@
             "[Específica: Semejanza y Congruencia]"
         ],
         "image_url": "items/images/decimo_q20_paralelogramo_ADEF.png"
+    },
+    {
+        "id": "OLI10-SEM10-7e5979645e",
+        "content": "Los catetos de un triángulo rectángulo miden 9 cm y 12 cm. ¿Cuánto mide la hipotenusa?",
+        "difficulty": 650,
+        "topic": "Triángulos y semejanza",
+        "subtopic": "teorema de Pitágoras",
+        "options": [
+            "15 cm",
+            "21 cm",
+            "225 cm",
+            "$\\sqrt{63}$ cm"
+        ],
+        "correct_option": "15 cm",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-e1d23aadc0",
+        "content": "En un triángulo, un ángulo mide el doble de otro y el tercero mide 60°. ¿Cuánto mide el ángulo mayor?",
+        "difficulty": 800,
+        "topic": "Triángulos y semejanza",
+        "subtopic": "ángulos",
+        "options": [
+            "120°",
+            "80°",
+            "40°",
+            "60°"
+        ],
+        "correct_option": "80°",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-0e19dd86ab",
+        "content": "Un poste de 4 m proyecta una sombra de 3 m. A la misma hora, un edificio proyecta una sombra de 18 m. ¿Cuánto mide el edificio?",
+        "difficulty": 900,
+        "topic": "Triángulos y semejanza",
+        "subtopic": "semejanza y Tales",
+        "options": [
+            "19 m",
+            "72 m",
+            "24 m",
+            "13,5 m"
+        ],
+        "correct_option": "24 m",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-17f2cfb55f",
+        "content": "Un triángulo tiene lados de 7, 8 y 12. ¿Qué tipo de triángulo es y por qué?",
+        "difficulty": 1000,
+        "topic": "Triángulos y semejanza",
+        "subtopic": "teorema de Pitágoras",
+        "options": [
+            "Rectángulo, porque $7+8>12$",
+            "Acutángulo, porque $7^2+8^2>12$",
+            "No existe, porque $7+8<12$",
+            "Obtusángulo, porque $7^2+8^2<12^2$"
+        ],
+        "correct_option": "Obtusángulo, porque $7^2+8^2<12^2$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-aa71f7be6d",
+        "content": "En el triángulo $ABC$, el segmento $DE$ es paralelo a $BC$, con $D$ en $AB$ y $E$ en $AC$. Si $AD=4$, $DB=6$ y $DE=6$, ¿cuánto mide $BC$?",
+        "difficulty": 1100,
+        "topic": "Triángulos y semejanza",
+        "subtopic": "semejanza y Tales",
+        "options": [
+            "15",
+            "9",
+            "10",
+            "12"
+        ],
+        "correct_option": "15",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-b7ba89ba84",
+        "content": "En un triángulo rectángulo, la altura trazada sobre la hipotenusa la divide en dos segmentos de 4 cm y 9 cm. ¿Cuánto mide esa altura?",
+        "difficulty": 1250,
+        "topic": "Triángulos y semejanza",
+        "subtopic": "teorema de Pitágoras",
+        "options": [
+            "36 cm",
+            "6 cm",
+            "6,5 cm",
+            "13 cm"
+        ],
+        "correct_option": "6 cm",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-31defa99c4",
+        "content": "¿Cuál es el área de un círculo de 10 cm de diámetro?",
+        "difficulty": 700,
+        "topic": "Áreas y circunferencia",
+        "subtopic": "circunferencia y círculo",
+        "options": [
+            "$10\\pi\\text{ cm}^2$",
+            "$5\\pi\\text{ cm}^2$",
+            "$25\\pi\\text{ cm}^2$",
+            "$100\\pi\\text{ cm}^2$"
+        ],
+        "correct_option": "$25\\pi\\text{ cm}^2$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-5578b2b16b",
+        "content": "Si se duplica la medida del lado de un cuadrado, ¿qué le pasa a su área?",
+        "difficulty": 850,
+        "topic": "Áreas y circunferencia",
+        "subtopic": "áreas de polígonos",
+        "options": [
+            "Se duplica",
+            "Se multiplica por 8",
+            "Aumenta en 4 unidades cuadradas",
+            "Se multiplica por 4"
+        ],
+        "correct_option": "Se multiplica por 4",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-e1cd8032a9",
+        "content": "Un piso rectangular de 6 m por 4 m se cubre con baldosas cuadradas de 40 cm de lado. ¿Cuántas baldosas se necesitan, sin desperdicio?",
+        "difficulty": 1000,
+        "topic": "Áreas y circunferencia",
+        "subtopic": "áreas de polígonos",
+        "options": [
+            "150",
+            "60",
+            "50",
+            "1,5"
+        ],
+        "correct_option": "150",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-7b60fd9f80",
+        "content": "¿Por qué todo ángulo inscrito en una semicircunferencia (con los extremos del diámetro) es recto?",
+        "difficulty": 1150,
+        "topic": "Áreas y circunferencia",
+        "subtopic": "circunferencia y círculo",
+        "options": [
+            "Porque el triángulo que se forma es isósceles",
+            "Porque un ángulo inscrito mide la mitad del arco que abarca, y ese arco mide 180°",
+            "Porque todos los ángulos inscritos miden 90°",
+            "Porque el diámetro mide el doble del radio"
+        ],
+        "correct_option": "Porque un ángulo inscrito mide la mitad del arco que abarca, y ese arco mide 180°",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-702065e398",
+        "content": "Una rueda de bicicleta mide 70 cm de diámetro. ¿Cuántas vueltas da, aproximadamente, para recorrer 1 km?",
+        "difficulty": 1250,
+        "topic": "Áreas y circunferencia",
+        "subtopic": "circunferencia y círculo",
+        "options": [
+            "1429",
+            "4,5",
+            "455",
+            "909"
+        ],
+        "correct_option": "455",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-438bf0fbee",
+        "content": "Desde un punto $P$ interior a un cuadrado $ABCD$ de lado 10 se forman los triángulos $PAB$ y $PCD$. ¿Cuánto suman sus áreas?",
+        "difficulty": 1400,
+        "topic": "Áreas y circunferencia",
+        "subtopic": "áreas de polígonos",
+        "options": [
+            "Depende de $P$: si se acerca a $AB$, la suma cambia",
+            "100, porque los dos triángulos cubren el cuadrado",
+            "25, porque cada triángulo es un cuarto del cuadrado",
+            "50, esté donde esté $P$: sus alturas sobre $AB$ y $CD$ suman 10"
+        ],
+        "correct_option": "50, esté donde esté $P$: sus alturas sobre $AB$ y $CD$ suman 10",
+        "tags": [
+            "Argumentación"
+        ]
     },
     {
         "id": "OLI10-ls_10_01",
@@ -274,6 +1090,210 @@
         "image_url": ""
     },
     {
+        "id": "OLI10-SEM10-e619f5183a",
+        "content": "Si $p$ es verdadera y $q$ es falsa, ¿cuál proposición es verdadera?",
+        "difficulty": 650,
+        "topic": "Proposiciones y deducción",
+        "subtopic": "conectivos y tablas de verdad",
+        "options": [
+            "$p\\lor q$",
+            "$p\\land q$",
+            "$p\\to q$",
+            "$\\lnot p$"
+        ],
+        "correct_option": "$p\\lor q$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-10b9895b46",
+        "content": "¿Cuál es la negación de «Todos los estudiantes aprobaron»?",
+        "difficulty": 800,
+        "topic": "Proposiciones y deducción",
+        "subtopic": "deducción y negación",
+        "options": [
+            "Algunos estudiantes aprobaron",
+            "Al menos un estudiante no aprobó",
+            "Ningún estudiante aprobó",
+            "Todos los estudiantes reprobaron"
+        ],
+        "correct_option": "Al menos un estudiante no aprobó",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-7d85e2e31a",
+        "content": "«Si llueve, la calle se moja». Hoy la calle está mojada. ¿Qué se puede concluir con certeza?",
+        "difficulty": 950,
+        "topic": "Proposiciones y deducción",
+        "subtopic": "deducción y negación",
+        "options": [
+            "Que no llovió",
+            "Que si la calle se moja, llueve",
+            "Nada sobre la lluvia: la calle pudo mojarse por otra causa",
+            "Que llovió"
+        ],
+        "correct_option": "Nada sobre la lluvia: la calle pudo mojarse por otra causa",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-29d8b10adf",
+        "content": "En una isla los caballeros siempre dicen la verdad y los bribones siempre mienten. Ana dice: «Beto y yo somos bribones». ¿Qué son Ana y Beto?",
+        "difficulty": 1100,
+        "topic": "Proposiciones y deducción",
+        "subtopic": "veraces y mentirosos",
+        "options": [
+            "Los dos son bribones",
+            "Ana es caballero y Beto bribón",
+            "No se puede saber",
+            "Ana es bribona y Beto es caballero"
+        ],
+        "correct_option": "Ana es bribona y Beto es caballero",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-a5ca6487b5",
+        "content": "Se sabe que $p\\to q$ es falsa. ¿Cuál es el valor de verdad de $\\lnot p\\lor q$?",
+        "difficulty": 1150,
+        "topic": "Proposiciones y deducción",
+        "subtopic": "conectivos y tablas de verdad",
+        "options": [
+            "Falsa",
+            "Verdadera",
+            "Verdadera solo si $q$ es verdadera",
+            "No se puede saber sin conocer $p$"
+        ],
+        "correct_option": "Falsa",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-cb232541bb",
+        "content": "Ana, Bea y Cami tienen cada una una mascota distinta: un perro, un gato y un pez. Ana no tiene el perro, y quien tiene el gato no es ni Bea ni Ana. ¿Quién tiene el perro?",
+        "difficulty": 900,
+        "topic": "Proposiciones y deducción",
+        "subtopic": "deducción y negación",
+        "options": [
+            "No se puede saber",
+            "Bea",
+            "Ana",
+            "Cami"
+        ],
+        "correct_option": "Bea",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-7a1128dbaa",
+        "content": "¿Qué número sigue en la sucesión 2, 6, 12, 20, 30, …?",
+        "difficulty": 700,
+        "topic": "Patrones y razonamiento",
+        "subtopic": "patrones y sucesiones",
+        "options": [
+            "36",
+            "50",
+            "42",
+            "40"
+        ],
+        "correct_option": "42",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-4d7e0b023f",
+        "content": "Con fósforos se arma una fila de triángulos pegados: 1 triángulo usa 3 fósforos, 2 usan 5 y 3 usan 7. ¿Cuántos fósforos se necesitan para 20 triángulos?",
+        "difficulty": 850,
+        "topic": "Patrones y razonamiento",
+        "subtopic": "patrones y sucesiones",
+        "options": [
+            "60",
+            "40",
+            "43",
+            "41"
+        ],
+        "correct_option": "41",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-4209906768",
+        "content": "Un reloj se adelanta 3 minutos cada hora. Se pone en hora a las 8:00 a. m. ¿Qué hora marca cuando en realidad son las 4:00 p. m. del mismo día?",
+        "difficulty": 1000,
+        "topic": "Patrones y razonamiento",
+        "subtopic": "razonamiento con condiciones",
+        "options": [
+            "4:24 p. m.",
+            "4:03 p. m.",
+            "3:36 p. m.",
+            "4:48 p. m."
+        ],
+        "correct_option": "4:24 p. m.",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-6e6a7ea645",
+        "content": "Hay 9 monedas iguales a la vista; una es más pesada. Con una balanza de dos platillos, ¿cuál es el menor número de pesadas que garantiza encontrarla?",
+        "difficulty": 1250,
+        "topic": "Patrones y razonamiento",
+        "subtopic": "razonamiento con condiciones",
+        "options": [
+            "1: basta pesar 4 contra 4",
+            "2: se arman tres grupos de 3 y cada pesada deja un solo grupo posible",
+            "3: cada pesada descarta la mitad",
+            "4: se comparan las monedas de dos en dos"
+        ],
+        "correct_option": "2: se arman tres grupos de 3 y cada pesada deja un solo grupo posible",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-8ff028f7c8",
+        "content": "¿Cuál es la cifra de las unidades de $1!+2!+3!+\\cdots+100!$ y por qué?",
+        "difficulty": 1300,
+        "topic": "Patrones y razonamiento",
+        "subtopic": "patrones y sucesiones",
+        "options": [
+            "1, porque hay 100 sumandos",
+            "9, porque desde $4!$ todos terminan en 0 y $1+2+6=9$",
+            "3, porque desde $5!$ todos terminan en 0 y $1+2+6+24=33$",
+            "0, porque casi todos los sumandos terminan en 0"
+        ],
+        "correct_option": "3, porque desde $5!$ todos terminan en 0 y $1+2+6+24=33$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-f8154773e2",
+        "content": "Cinco amigos, A, B, C, D y E, hacen fila. C está de primero; A no está en ningún extremo; B está justo detrás de A; D no está junto a C; E está delante de A, y D está detrás de B. ¿Quién está de último?",
+        "difficulty": 1250,
+        "topic": "Patrones y razonamiento",
+        "subtopic": "razonamiento con condiciones",
+        "options": [
+            "B",
+            "E",
+            "A",
+            "D"
+        ],
+        "correct_option": "D",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
         "id": "OLI10-ps_10_01",
         "content": "Un diagrama de barras muestra los resultados de un examen calificado de 0 a 5. Las frecuencias son: nota 1→2 estudiantes, nota 2→4, nota 3→7, nota 4→5, nota 5→2. ¿Cuál fue la nota promedio?",
         "difficulty": 1200,
@@ -309,6 +1329,210 @@
             "[General: Pensamiento Lateral]"
         ],
         "image_url": ""
+    },
+    {
+        "id": "OLI10-SEM10-3ddaa0e44a",
+        "content": "Se lanza un dado de seis caras. ¿Cuál es la probabilidad de obtener un número mayor que 4?",
+        "difficulty": 650,
+        "topic": "Probabilidad clásica",
+        "subtopic": "espacio muestral y eventos",
+        "options": [
+            "$\\frac13$",
+            "$\\frac12$",
+            "$\\frac23$",
+            "$\\frac16$"
+        ],
+        "correct_option": "$\\frac13$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-c3330d9b8a",
+        "content": "Un pronóstico dice «probabilidad de lluvia: 70 %». ¿Cuál interpretación es la correcta?",
+        "difficulty": 800,
+        "topic": "Probabilidad clásica",
+        "subtopic": "complemento y regla de la suma",
+        "options": [
+            "Lloverá seguro, porque es más del 50 %",
+            "En días con condiciones como las de mañana, llueve en cerca de 7 de cada 10",
+            "Lloverá durante el 70 % del día",
+            "Lloverá en el 70 % del territorio"
+        ],
+        "correct_option": "En días con condiciones como las de mañana, llueve en cerca de 7 de cada 10",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-3e353670f1",
+        "content": "Se lanzan dos dados. ¿Cuál es la probabilidad de que la suma sea 7?",
+        "difficulty": 900,
+        "topic": "Probabilidad clásica",
+        "subtopic": "espacio muestral y eventos",
+        "options": [
+            "$\\frac1{12}$",
+            "$\\frac7{36}$",
+            "$\\frac16$",
+            "$\\frac1{11}$"
+        ],
+        "correct_option": "$\\frac16$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-ca0ea9c962",
+        "content": "Mateo dice que la probabilidad de obtener al menos una cara en 3 lanzamientos de una moneda es $\\frac38$, porque hay 3 lanzamientos. ¿Qué es lo correcto?",
+        "difficulty": 1050,
+        "topic": "Probabilidad clásica",
+        "subtopic": "complemento y regla de la suma",
+        "options": [
+            "Es $\\frac12$, porque cada lanzamiento es independiente",
+            "Es $\\frac34$: de los resultados 0, 1, 2 o 3 caras, tres tienen cara",
+            "Mateo tiene razón: $\\frac38$",
+            "Es $1-\\frac18=\\frac78$: el único caso sin caras es sello, sello, sello"
+        ],
+        "correct_option": "Es $1-\\frac18=\\frac78$: el único caso sin caras es sello, sello, sello",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-21264a85cd",
+        "content": "En una bolsa hay 4 dulces de fresa y 6 de menta. Carla saca dos sin mirar, uno tras otro, sin devolver el primero. ¿Cuál es la probabilidad de que los dos sean de fresa?",
+        "difficulty": 1150,
+        "topic": "Probabilidad clásica",
+        "subtopic": "espacio muestral y eventos",
+        "options": [
+            "$\\frac2{15}$",
+            "$\\frac4{25}$",
+            "$\\frac{11}{15}$",
+            "$\\frac25$"
+        ],
+        "correct_option": "$\\frac2{15}$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-3225847280",
+        "content": "Se eligen al azar dos vértices distintos de un hexágono regular. ¿Cuál es la probabilidad de que el segmento que los une sea una diagonal y no un lado?",
+        "difficulty": 1300,
+        "topic": "Probabilidad clásica",
+        "subtopic": "complemento y regla de la suma",
+        "options": [
+            "$\\frac32$",
+            "$\\frac35$",
+            "$\\frac25$",
+            "$\\frac12$"
+        ],
+        "correct_option": "$\\frac35$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-c7b323f566",
+        "content": "¿Cuál es la mediana de los datos 7, 2, 9, 4, 5, 8?",
+        "difficulty": 700,
+        "topic": "Estadística descriptiva",
+        "subtopic": "medidas de tendencia central",
+        "options": [
+            "5,8",
+            "5",
+            "6",
+            "6,5"
+        ],
+        "correct_option": "6",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-91ad3ff1b9",
+        "content": "Un equipo marcó 2, 0, 3, 1 y 4 goles en sus cinco partidos, en ese orden. Un periodista dice que «el equipo mejoró partido a partido». ¿Es correcto?",
+        "difficulty": 850,
+        "topic": "Estadística descriptiva",
+        "subtopic": "gráficos y tablas",
+        "options": [
+            "Sí, porque en el último partido marcó más que en el primero",
+            "Sí, porque marcó 2 goles por partido en promedio",
+            "No, porque el promedio es menor que 3",
+            "No: los goles bajaron del partido 1 al 2 y del 3 al 4"
+        ],
+        "correct_option": "No: los goles bajaron del partido 1 al 2 y del 3 al 4",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-769442f6aa",
+        "content": "El promedio de las 4 primeras notas de Laura es 3,5. ¿Qué nota necesita en la quinta para que su promedio sea 3,8?",
+        "difficulty": 1000,
+        "topic": "Estadística descriptiva",
+        "subtopic": "medidas de tendencia central",
+        "options": [
+            "5,0",
+            "3,8",
+            "4,1",
+            "0,3"
+        ],
+        "correct_option": "5,0",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-1cc5981e77",
+        "content": "En una empresa, 9 empleados ganan \\$2 millones al mes y el gerente gana \\$20 millones. ¿Qué medida describe mejor el salario típico y por qué?",
+        "difficulty": 1150,
+        "topic": "Estadística descriptiva",
+        "subtopic": "medidas de tendencia central",
+        "options": [
+            "El rango, \\$18 millones, porque es el salario más común",
+            "La mediana, \\$2 millones, porque el salario del gerente sube la media a \\$3,8 millones",
+            "La media, \\$3,8 millones, porque usa todos los datos",
+            "La media entre 2 y 20, \\$11 millones"
+        ],
+        "correct_option": "La mediana, \\$2 millones, porque el salario del gerente sube la media a \\$3,8 millones",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-6d971041df",
+        "content": "En una encuesta a 200 estudiantes, el 30 % prefiere fútbol, el 25 % baloncesto y el resto se reparte por igual entre voleibol y natación. En un diagrama circular, ¿cuántos grados ocupa natación?",
+        "difficulty": 1200,
+        "topic": "Estadística descriptiva",
+        "subtopic": "gráficos y tablas",
+        "options": [
+            "162°",
+            "45°",
+            "81°",
+            "22,5°"
+        ],
+        "correct_option": "81°",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI10-SEM10-af987d043f",
+        "content": "Cinco números enteros positivos tienen media 6, mediana 7 y una única moda, 8. ¿Cuál es el mayor valor que puede tener el menor de los cinco?",
+        "difficulty": 1400,
+        "topic": "Estadística descriptiva",
+        "subtopic": "medidas de tendencia central",
+        "options": [
+            "1",
+            "3,5",
+            "7",
+            "3"
+        ],
+        "correct_option": "3",
+        "tags": [
+            "Argumentación"
+        ]
     },
     {
         "id": "OLI10-trig1",

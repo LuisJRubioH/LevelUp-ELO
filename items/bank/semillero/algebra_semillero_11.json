@@ -52,5 +52,209 @@
             "[Específica: Factorización y Simplificación]"
         ],
         "image_url": ""
+    },
+    {
+        "id": "SEM11-e45da68907",
+        "content": "Si $f(x)=2x+3$ y $g(x)=x^2$, ¿cuánto vale $(g\\circ f)(1)$?",
+        "difficulty": 700,
+        "topic": "Funciones",
+        "subtopic": "composición e inversa",
+        "options": [
+            "$25$",
+            "$5$",
+            "$6$",
+            "$13$"
+        ],
+        "correct_option": "$25$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "SEM11-4e860fce80",
+        "content": "La gráfica de una función invertible $f$ pasa por el punto $(2,5)$. ¿Por cuál punto pasa con seguridad la gráfica de $f^{-1}$?",
+        "difficulty": 850,
+        "topic": "Funciones",
+        "subtopic": "composición e inversa",
+        "options": [
+            "$(-2,5)$",
+            "$(5,2)$",
+            "$(-2,-5)$",
+            "$\\left(2,\\frac15\\right)$"
+        ],
+        "correct_option": "$(5,2)$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "SEM11-18ec05bc23",
+        "content": "Una función cumple $f(1)=4$, $f(2)=1$, $f(3)=3$ y $f(4)=2$. ¿Cuánto vale $f^{-1}\\!\\left(f^{-1}(2)\\right)$?",
+        "difficulty": 1000,
+        "topic": "Funciones",
+        "subtopic": "composición e inversa",
+        "options": [
+            "$2$",
+            "$\\frac12$",
+            "$1$",
+            "$4$"
+        ],
+        "correct_option": "$1$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "SEM11-a6dd7813ff",
+        "content": "Una función cumple $f(x+y)=f(x)+f(y)$ para todos los reales $x,y$, y $f(1)=3$. ¿Cuál argumento da correctamente $f(0)$?",
+        "difficulty": 1250,
+        "topic": "Funciones",
+        "subtopic": "ecuaciones funcionales",
+        "options": [
+            "$f(0)=f(1)-1=2$, porque $f$ crece de uno en uno",
+            "$f(0)=1$, porque toda función cumple $f(0)=1$",
+            "$f(0)=3$, porque $f$ es constante",
+            "Con $x=y=0$: $f(0)=2f(0)$, luego $f(0)=0$"
+        ],
+        "correct_option": "Con $x=y=0$: $f(0)=2f(0)$, luego $f(0)=0$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "SEM11-592ea913ef",
+        "content": "La temperatura en grados Fahrenheit es $F=\\frac95C+32$, con $C$ en grados Celsius. Un termómetro marca 77 °F. ¿Cuántos grados Celsius son?",
+        "difficulty": 1150,
+        "topic": "Funciones",
+        "subtopic": "composición e inversa",
+        "options": [
+            "25 °C",
+            "45 °C",
+            "170,6 °C",
+            "81 °C"
+        ],
+        "correct_option": "25 °C",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "SEM11-3fa09e5a05",
+        "content": "Una función cumple $f(x)+2f(1-x)=x$ para todo real $x$. ¿Cuánto vale $f(0)$?",
+        "difficulty": 1350,
+        "topic": "Funciones",
+        "subtopic": "ecuaciones funcionales",
+        "options": [
+            "$\\frac13$",
+            "$\\frac23$",
+            "$0$",
+            "$-\\frac13$"
+        ],
+        "correct_option": "$\\frac23$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "SEM11-78893b13c3",
+        "content": "¿Cuánto vale $\\log_2 32$?",
+        "difficulty": 650,
+        "topic": "Exponentes, logaritmos y sucesiones",
+        "subtopic": "exponentes y logaritmos",
+        "options": [
+            "$64$",
+            "$\\frac15$",
+            "$5$",
+            "$16$"
+        ],
+        "correct_option": "$5$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "SEM11-a6c02224c5",
+        "content": "Para armar una fila de $n$ cuadrados con palillos se usan $a_n=3n+1$ palillos. ¿Qué indica el número 3?",
+        "difficulty": 700,
+        "topic": "Exponentes, logaritmos y sucesiones",
+        "subtopic": "sucesiones y series",
+        "options": [
+            "El primer cuadrado usa 3 palillos",
+            "Cada lado de un cuadrado lleva 3 palillos",
+            "La fila tiene 3 cuadrados",
+            "Cada cuadrado nuevo agrega 3 palillos"
+        ],
+        "correct_option": "Cada cuadrado nuevo agrega 3 palillos",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "SEM11-e750643bbd",
+        "content": "Un cultivo de bacterias se duplica cada 3 horas. Si empieza con 500 bacterias, ¿después de cuántas horas tendrá 16 000?",
+        "difficulty": 1000,
+        "topic": "Exponentes, logaritmos y sucesiones",
+        "subtopic": "exponentes y logaritmos",
+        "options": [
+            "15 horas",
+            "5 horas",
+            "96 horas",
+            "32 horas"
+        ],
+        "correct_option": "15 horas",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "SEM11-6a1e36599c",
+        "content": "Juan afirma que $\\log(a+b)=\\log a+\\log b$ para todos $a,b>0$. ¿Cuál caso lo refuta?",
+        "difficulty": 1100,
+        "topic": "Exponentes, logaritmos y sucesiones",
+        "subtopic": "exponentes y logaritmos",
+        "options": [
+            "Ninguno: es la propiedad del logaritmo de un producto",
+            "$a=b=1$: $\\log 2\\neq\\log 1+\\log 1=0$",
+            "$a=b=2$: $\\log 4$ frente a $\\log 2+\\log 2$",
+            "$a=1$, $b=0$: $\\log 1$ frente a $\\log 1+\\log 0$"
+        ],
+        "correct_option": "$a=b=1$: $\\log 2\\neq\\log 1+\\log 1=0$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "SEM11-95d656b07f",
+        "content": "¿Cuánto vale $1+3+5+\\cdots+99$ y cuál razonamiento lo justifica?",
+        "difficulty": 1300,
+        "topic": "Exponentes, logaritmos y sucesiones",
+        "subtopic": "sucesiones y series",
+        "options": [
+            "$2550$: es $50\\cdot 51$",
+            "$5000$: son 50 términos y el último es 100",
+            "$2500$: son 50 impares y la suma de los $n$ primeros impares es $n^2$",
+            "$4950$: es la suma de 1 a 99"
+        ],
+        "correct_option": "$2500$: son 50 impares y la suma de los $n$ primeros impares es $n^2$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "SEM11-d5c77dacb5",
+        "content": "Un préstamo de \\$1 000 000 crece un 2 % mensual compuesto y no se hacen pagos. ¿Cuál expresión da la deuda a los 12 meses y cuál es su valor aproximado?",
+        "difficulty": 1450,
+        "topic": "Exponentes, logaritmos y sucesiones",
+        "subtopic": "exponentes y logaritmos",
+        "options": [
+            "$1\\,000\\,000\\cdot(1+0{,}02\\cdot 12)=\\$1\\,240\\,000$",
+            "$1\\,000\\,000\\cdot 1{,}2^{12}\\approx\\$8\\,916\\,100$",
+            "$1\\,000\\,000\\cdot 0{,}02^{12}\\approx\\$0$",
+            "$1\\,000\\,000\\cdot 1{,}02^{12}\\approx\\$1\\,268\\,242$"
+        ],
+        "correct_option": "$1\\,000\\,000\\cdot 1{,}02^{12}\\approx\\$1\\,268\\,242$",
+        "tags": [
+            "Modelación"
+        ]
     }
 ]
