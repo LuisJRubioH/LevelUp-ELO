@@ -1,5 +1,5 @@
 {
- "_nota": "Catálogo de errores nombrados por subtema para el encargo 03 (planeador, 2026-12-08). Etiquetas con el formato de AGENTS.md V2-R18: síntoma_operación. Los genéricos son hábitos de proceso y valen en cualquier subtema. Encargo 06 (planeador, 2026-12-10): agrega Ángulos y su medida, Identidades y ecuaciones trigonométricas, gráficas y transformaciones y funciones inversas en Funciones trigonométricas, y tres errores en transformaciones de gráficas (11.°). Fichas de repaso (planeador, 2026-12-11): agrega los subtemas que tenían preguntas pero no etiquetas (grados y radianes, Triángulo rectángulo, círculo unitario y signos, identidades fundamentales, reducción al primer cuadrante, ecuaciones trigonométricas, y La derivada y Aplicaciones de la derivada de 11.° salvo C11.D1 y C11.P2) para que cada ficha cite el error de su subtema.",
+ "_nota": "Catálogo de errores nombrados por subtema para el encargo 03 (planeador, 2026-12-08). Etiquetas con el formato de AGENTS.md V2-R18: síntoma_operación. Los genéricos son hábitos de proceso y valen en cualquier subtema. Encargo 06 (planeador, 2026-12-10): agrega Ángulos y su medida, Identidades y ecuaciones trigonométricas, gráficas y transformaciones y funciones inversas en Funciones trigonométricas, y tres errores en transformaciones de gráficas (11.°). Fichas de repaso (planeador, 2026-12-11): agrega los subtemas que tenían preguntas pero no etiquetas (grados y radianes, Triángulo rectángulo, círculo unitario y signos, identidades fundamentales, reducción al primer cuadrante, ecuaciones trigonométricas, y La derivada y Aplicaciones de la derivada de 11.° salvo C11.D1 y C11.P2) para que cada ficha cite el error de su subtema. Encargos 08 y 09 (planeador, 2026-12-11): agrega dos errores de razonamiento (de interpretación o de argumentación) en cada subtema heredado que esos encargos piden, para que las preguntas que juzgan una afirmación tengan con qué nombrar sus distractores.",
  "temas": {
   "Triángulos oblicuángulos": {
    "nivel": "N1",
@@ -556,6 +556,16 @@
       "etiqueta": "cuadrante_contado_desde_el_eje_y",
       "error": "Cuenta los cuadrantes desde otro eje o en sentido horario.",
       "ejemplo": "200° en el segundo cuadrante"
+     },
+     {
+      "etiqueta": "circulo_razon_fuera_de_menos_uno_y_uno",
+      "error": "Acepta un seno o un coseno fuera de [−1, 1], o una coordenada del círculo unitario mayor que 1.",
+      "ejemplo": "sen x = 3/2"
+     },
+     {
+      "etiqueta": "circulo_no_reduce_las_vueltas",
+      "error": "Cree que la razón de un ángulo mayor que 360° (o negativo) es distinta de la de su coterminal.",
+      "ejemplo": "sen 390° ≠ sen 30°"
      }
     ]
    }
@@ -636,6 +646,16 @@
       "etiqueta": "definicion_olvida_f_de_a",
       "error": "En el cociente de la definición escribe f(a + h)/h, sin restar f(a).",
       "ejemplo": "(a + h)²/h"
+     },
+     {
+      "etiqueta": "tangente_corta_la_curva_una_sola_vez",
+      "error": "Cree que la recta tangente no puede volver a cortar la curva, o que toda recta que la corta una vez es tangente.",
+      "ejemplo": "la tangente a x³ en x = 1 corta en x = −2 → no es tangente"
+     },
+     {
+      "etiqueta": "derivable_si_es_continua",
+      "error": "Cree que una función continua en a es derivable en a.",
+      "ejemplo": "|x| es derivable en 0"
      }
     ],
     "reglas de derivación": [
@@ -658,6 +678,16 @@
       "etiqueta": "constante_sumada_no_se_anula",
       "error": "Deriva una constante sumada como si fuera 1 o la deja igual.",
       "ejemplo": "(x² + 7)′ = 2x + 7"
+     },
+     {
+      "etiqueta": "cociente_deriva_arriba_y_abajo",
+      "error": "Deriva un cociente dividiendo las derivadas: (f/g)′ = f′/g′.",
+      "ejemplo": "(x²/(x + 1))′ = 2x"
+     },
+     {
+      "etiqueta": "potencia_sin_reescribir_raiz_o_fraccion",
+      "error": "Deriva √x o 1/xⁿ sin pasarlos a potencia y se equivoca de exponente.",
+      "ejemplo": "(1/x²)′ = 1/(2x)"
      }
     ],
     "regla de la cadena": [
@@ -675,6 +705,16 @@
       "etiqueta": "cadena_suma_en_vez_de_multiplicar",
       "error": "Suma la derivada interna en vez de multiplicarla.",
       "ejemplo": "e^{4x}′ = e^{4x} + 4"
+     },
+     {
+      "etiqueta": "cadena_olvida_una_capa",
+      "error": "Con tres funciones anidadas multiplica solo por una de las derivadas internas.",
+      "ejemplo": "(sen²(3x))′ = 2 sen(3x)·cos(3x)"
+     },
+     {
+      "etiqueta": "cadena_evalua_en_el_punto_equivocado",
+      "error": "Con una tabla de valores evalúa f′ en x y no en g(x).",
+      "ejemplo": "(f∘g)′(1) = f′(1)·g′(1)"
      }
     ],
     "derivadas de funciones trascendentes": [
@@ -692,6 +732,16 @@
       "etiqueta": "derivada_ln_como_ln",
       "error": "Da ln x o 1/ln x como derivada de ln x.",
       "ejemplo": "(ln x)′ = 1/ln x"
+     },
+     {
+      "etiqueta": "derivada_ln_de_compuesta_sin_u_prima",
+      "error": "Deriva ln u como 1/u sin multiplicar por u′.",
+      "ejemplo": "(ln(x² + 1))′ = 1/(x² + 1)"
+     },
+     {
+      "etiqueta": "derivada_tangente_como_secante",
+      "error": "Da sec x (o sec x·tan x) como derivada de tan x.",
+      "ejemplo": "(tan x)′ = sec x"
      }
     ]
    }
@@ -762,6 +812,16 @@
       "etiqueta": "intervalos_sin_probar_cada_tramo",
       "error": "Decide el signo de f′ en todos los tramos con un solo valor de prueba.",
       "ejemplo": "f′(x) = x² − 9, prueba en 0 → decrece siempre"
+     },
+     {
+      "etiqueta": "crece_confundido_con_positiva",
+      "error": "Lee «f crece» donde f es positiva, o «f′ > 0» donde la gráfica de f está sobre el eje x.",
+      "ejemplo": "f > 0 en (1, 4) → f′ > 0 en (1, 4)"
+     },
+     {
+      "etiqueta": "critico_siempre_es_extremo",
+      "error": "Cree que todo punto con f′ = 0 es un máximo o un mínimo.",
+      "ejemplo": "x³ tiene un mínimo en 0"
      }
     ],
     "extremos y optimización": [
@@ -779,6 +839,16 @@
       "etiqueta": "optimo_no_usa_la_restriccion",
       "error": "Deriva la función objetivo con dos variables sin usar la restricción.",
       "ejemplo": "A = xy → A′ = y"
+     },
+     {
+      "etiqueta": "optimo_local_tomado_como_absoluto",
+      "error": "Toma un máximo o un mínimo local como el absoluto del intervalo.",
+      "ejemplo": "x³ − 3x en [−2, 3] → máx. absoluto en x = −1"
+     },
+     {
+      "etiqueta": "optimo_fuera_del_dominio_fisico",
+      "error": "Acepta una medida negativa o imposible para el problema (un lado negativo, un corte mayor que la lámina).",
+      "ejemplo": "x = −2 cm de corte"
      }
     ],
     "movimiento y razón de cambio": [
@@ -796,6 +866,16 @@
       "etiqueta": "relacionadas_sustituye_antes_de_derivar",
       "error": "Reemplaza el valor del instante antes de derivar, y la tasa sale 0.",
       "ejemplo": "A = πr² con r = 3 → A′ = 0"
+     },
+     {
+      "etiqueta": "velocidad_negativa_es_frenar",
+      "error": "Lee una velocidad negativa como «va frenando» (indica el sentido), o una aceleración negativa como frenado siempre.",
+      "ejemplo": "v(3) = −4 m/s → frena"
+     },
+     {
+      "etiqueta": "distancia_igual_a_desplazamiento",
+      "error": "Da el desplazamiento s(b) − s(a) como distancia recorrida cuando el móvil cambia de sentido.",
+      "ejemplo": "sube 5 m y baja 5 m → recorrió 0 m"
      }
     ]
    }
@@ -993,6 +1073,16 @@
       "etiqueta": "dom_excluye_cero_de_la_raiz",
       "error": "Excluye el punto donde el radicando vale 0, aunque √0 existe.",
       "ejemplo": "x + 3 > 0 en lugar de ≥ 0"
+     },
+     {
+      "etiqueta": "rango_copiado_del_dominio",
+      "error": "Da el dominio como rango, o lee la gráfica sobre el eje equivocado.",
+      "ejemplo": "rango de √(x − 1) → [1, ∞)"
+     },
+     {
+      "etiqueta": "rango_todos_los_reales_sin_mirar",
+      "error": "Da todos los reales como rango porque la expresión está definida para todo x.",
+      "ejemplo": "x² + 1 → rango ℝ"
      }
     ],
     "clasificación y propiedades": [
@@ -1010,6 +1100,16 @@
       "etiqueta": "prop_valor_absoluto_rompe_simetria",
       "error": "Cree que una función con valor absoluto no puede ser par ni impar.",
       "ejemplo": "x·|x| no es par ni impar"
+     },
+     {
+      "etiqueta": "prop_paridad_con_un_solo_valor",
+      "error": "Decide la paridad comprobando f(−a) = f(a) en un solo valor de a.",
+      "ejemplo": "f(1) = f(−1) → f es par"
+     },
+     {
+      "etiqueta": "prop_funcion_confundida_con_inyectiva",
+      "error": "Confunde ser función (prueba de la recta vertical) con ser inyectiva (recta horizontal).",
+      "ejemplo": "x² es inyectiva porque cada x tiene una sola imagen"
      }
     ],
     "transformaciones de gráficas": [
@@ -1059,6 +1159,16 @@
       "etiqueta": "inv_despeje_con_signo_errado",
       "error": "Al despejar pasa un término sin cambiarle el signo.",
       "ejemplo": "xy − 2x = 3y + 1 → x = (3y − 1)/(y + 2)"
+     },
+     {
+      "etiqueta": "comp_orden_invertido",
+      "error": "Calcula g(f(x)) cuando se pide f(g(x)), o cree que componer conmuta.",
+      "ejemplo": "f(x) = x + 1, g(x) = x² → f(g(x)) = (x + 1)²"
+     },
+     {
+      "etiqueta": "inv_existe_sin_restringir",
+      "error": "Cree que toda función tiene inversa sin restringir el dominio a donde es inyectiva.",
+      "ejemplo": "x² tiene inversa √x en todo ℝ"
      }
     ]
    }
@@ -1276,6 +1386,16 @@
       "etiqueta": "lim_simplifica_mal_la_raiz",
       "error": "Al simplificar con raíces pierde un factor.",
       "ejemplo": "1/(√x + 2) → 1/2"
+     },
+     {
+      "etiqueta": "lim_es_el_valor_en_el_punto",
+      "error": "Cree que el límite en a es siempre f(a), o que no existe si f(a) no está definida.",
+      "ejemplo": "f con un hueco en x = 2 → el límite no existe"
+     },
+     {
+      "etiqueta": "lim_mira_un_solo_lado",
+      "error": "Decide el límite con valores de un solo lado de a, en una tabla o una gráfica.",
+      "ejemplo": "solo x = 1,9; 1,99; 1,999 → límite 3"
      }
     ],
     "límites al infinito y asíntotas": [
@@ -1293,6 +1413,16 @@
       "etiqueta": "asint_oblicua_sin_diferencia_de_grado",
       "error": "Busca una oblicua aunque los grados sean iguales.",
       "ejemplo": "→ y = x + 3"
+     },
+     {
+      "etiqueta": "asint_la_grafica_no_cruza_la_horizontal",
+      "error": "Cree que la gráfica nunca corta su asíntota horizontal.",
+      "ejemplo": "(x)/(x² + 1) no puede valer 0"
+     },
+     {
+      "etiqueta": "asint_opera_infinito_como_numero",
+      "error": "Opera ∞ como un número: ∞ − ∞ = 0 o ∞/∞ = 1.",
+      "ejemplo": "√(x² + x) − x → 0"
      }
     ],
     "continuidad": [
@@ -1310,6 +1440,16 @@
       "etiqueta": "cont_trozos_continuos_basta",
       "error": "Cree que si cada trozo es continuo la función lo es.",
       "ejemplo": "cualquier a"
+     },
+     {
+      "etiqueta": "cont_definida_es_continua",
+      "error": "Cree que si f(a) existe la función es continua en a.",
+      "ejemplo": "f(2) = 5 → continua en 2"
+     },
+     {
+      "etiqueta": "cont_basta_que_exista_el_limite",
+      "error": "Cree que si existe el límite en a la función es continua, sin compararlo con f(a).",
+      "ejemplo": "límite 4 y f(2) = 5 → continua"
      }
     ]
    }
@@ -1399,6 +1539,16 @@
       "etiqueta": "radianes_sin_simplificar_la_fraccion",
       "error": "Deja la medida en radianes sin simplificar y la lee como otro ángulo.",
       "ejemplo": "150° → 150π/180, leído como 150π"
+     },
+     {
+      "etiqueta": "radianes_un_radian_como_un_grado",
+      "error": "Cree que un radián es un ángulo pequeño, parecido a un grado (mide unos 57,3°).",
+      "ejemplo": "2 rad es un ángulo casi nulo"
+     },
+     {
+      "etiqueta": "radianes_cuadrante_leyendo_el_numero_como_grados",
+      "error": "Ubica un ángulo dado en radianes leyendo su número como si fueran grados.",
+      "ejemplo": "3 rad en el primer cuadrante (está en el segundo)"
      }
     ]
    }
@@ -1498,6 +1648,16 @@
       "etiqueta": "cuadrado_de_la_razon_por_dentro",
       "error": "Lee sen²x como sen(x²).",
       "ejemplo": "sen²(30°) = sen(900°)"
+     },
+     {
+      "etiqueta": "identidad_confundida_con_ecuacion",
+      "error": "Toma una igualdad que se cumple para algunos valores como identidad, o una identidad como ecuación con pocas soluciones.",
+      "ejemplo": "sen x = cos x es una identidad"
+     },
+     {
+      "etiqueta": "pitagorica_raiz_sin_mirar_el_signo",
+      "error": "Despeja sen x = √(1 − cos²x) (o el coseno) con signo + sin mirar el cuadrante.",
+      "ejemplo": "x en el III cuadrante → sen x = +√(1 − cos²x)"
      }
     ],
     "reducción al primer cuadrante": [
@@ -1515,6 +1675,16 @@
       "etiqueta": "reduccion_signo_de_la_razon_nueva",
       "error": "Toma el signo de la razón de llegada y no de la razón original en el cuadrante.",
       "ejemplo": "cos(π/2 + x) = sen x"
+     },
+     {
+      "etiqueta": "reduccion_angulo_negativo_cambia_todo_signo",
+      "error": "Con un ángulo negativo cambia el signo de toda razón, también del coseno, que es par.",
+      "ejemplo": "cos(−60°) = −1/2"
+     },
+     {
+      "etiqueta": "reduccion_resta_90_sin_cofuncion",
+      "error": "Reduce restando 90° (o π/2) pero conserva la misma razón.",
+      "ejemplo": "sen 150° = sen 60°"
      }
     ],
     "ecuaciones trigonométricas": [
@@ -1532,6 +1702,16 @@
       "etiqueta": "ecuacion_trig_angulo_multiple_sin_ampliar",
       "error": "Con 2x o 3x no amplía el intervalo y pierde soluciones.",
       "ejemplo": "cos 2x = 0 en [0, 2π) → solo π/4 y 3π/4"
+     },
+     {
+      "etiqueta": "ecuacion_trig_al_cuadrado_sin_comprobar",
+      "error": "Eleva al cuadrado los dos lados y no descarta las soluciones que no cumplen la ecuación original.",
+      "ejemplo": "sen x = cos x − 1 → acepta x = π/2"
+     },
+     {
+      "etiqueta": "ecuacion_trig_razon_fuera_de_rango",
+      "error": "Da solución a una ecuación que pide un seno o coseno fuera de [−1, 1].",
+      "ejemplo": "sen x = 2 → x = arcsen 2"
      }
     ]
    }
@@ -1560,6 +1740,16 @@
       "etiqueta": "pitagoras_hipotenusa_no_es_el_lado_mayor",
       "error": "Pone como hipotenusa un lado que no es el opuesto al ángulo recto.",
       "ejemplo": "lados 7, 24, 25: 7² = 24² + 25²"
+     },
+     {
+      "etiqueta": "pitagoras_reciproco_sin_comparar_el_mayor",
+      "error": "Decide si tres medidas forman un triángulo rectángulo sin comparar el cuadrado del lado mayor con la suma de los cuadrados de los otros dos.",
+      "ejemplo": "5, 12 y 13 → prueba 5² + 13² = 12² y concluye que no"
+     },
+     {
+      "etiqueta": "pitagoras_en_triangulo_no_rectangulo",
+      "error": "Aplica a² + b² = c² a un triángulo que no es rectángulo.",
+      "ejemplo": "lados 4 y 5 con un ángulo de 70° entre ellos → tercer lado √41"
      }
     ],
     "razones trigonométricas": [
@@ -1577,6 +1767,16 @@
       "etiqueta": "razon_valor_notable_cruzado",
       "error": "Cruza los valores notables de 30° y 60°.",
       "ejemplo": "sen 30° = √3/2"
+     },
+     {
+      "etiqueta": "razon_depende_del_tamano",
+      "error": "Cree que la razón de un ángulo cambia si el triángulo se agranda o se achica (en triángulos semejantes las razones son iguales).",
+      "ejemplo": "al duplicar los lados, sen θ se duplica"
+     },
+     {
+      "etiqueta": "razon_seno_mayor_que_uno",
+      "error": "Acepta un seno o un coseno mayor que 1 en un triángulo rectángulo: divide la hipotenusa entre un cateto.",
+      "ejemplo": "sen θ = 13/5"
      }
     ],
     "ángulos de elevación y depresión": [
@@ -1594,6 +1794,16 @@
       "etiqueta": "elevacion_olvida_la_altura_del_observador",
       "error": "Olvida sumar la altura de los ojos del observador.",
       "ejemplo": "da solo el cateto calculado como altura del edificio"
+     },
+     {
+      "etiqueta": "elevacion_y_depresion_complementarias",
+      "error": "Cree que el ángulo de depresión desde A hacia B y el de elevación desde B hacia A suman 90°; son alternos internos, iguales.",
+      "ejemplo": "depresión de 30° → elevación de 60°"
+     },
+     {
+      "etiqueta": "elevacion_linea_de_vision_como_horizontal",
+      "error": "Usa la distancia en línea recta (la línea de visión) como si fuera la distancia horizontal.",
+      "ejemplo": "cable de 50 m a 40° → distancia horizontal 50 m"
      }
     ],
     "resolución de triángulos rectángulos": [
@@ -1611,6 +1821,16 @@
       "etiqueta": "resolucion_angulos_no_suman_90",
       "error": "Halla el otro ángulo agudo restando de 180° o sin restar.",
       "ejemplo": "uno de 35° → el otro 145°"
+     },
+     {
+      "etiqueta": "resolucion_acepta_un_resultado_imposible",
+      "error": "Acepta una solución imposible: un cateto mayor que la hipotenusa o un ángulo agudo de 90° o más.",
+      "ejemplo": "cateto de 15 cm con hipotenusa de 12 cm"
+     },
+     {
+      "etiqueta": "resolucion_redondea_antes_de_tiempo",
+      "error": "Redondea un resultado intermedio y arrastra el error hasta la respuesta.",
+      "ejemplo": "tan 40° ≈ 0,8 → el lado sale 4 % corto"
      }
     ]
    }

@@ -22,6 +22,16 @@ trigonométricas, suma y diferencia, ángulo doble, verificación de identidades
 transformaciones de gráficas). El 07 es corto y de reglas fijas, como el 01: sirve para cambiar
 de tipo de trabajo entre lotes.
 
+El 08 y el 09 son la prioridad 3 del mapa («calidad de lo que ya hay»): el 07 mostró que los
+heredados son casi todos rutina, sin preguntas de interpretación ni de argumentación, y que en
+10.° ninguno pasa de 880. Piden solo preguntas que no son rutina, de 900 o más, y hasta dos de
+1100 o más por subtema.
+
+| # | Encargo | Estado | Verificador |
+|---|---|---|---|
+| 08 | [Preguntas difíciles y que no son rutina en los subtemas heredados de 10.° (prioridad 3)](ENCARGO_08_dificiles_y_no_rutina_10.md) | **siguiente** (tras el 06): 28 preguntas en nueve subtemas | `check_encargo_08.py` |
+| 09 | [Preguntas que no son rutina en los subtemas heredados de 11.° (prioridad 3)](ENCARGO_09_dificiles_y_no_rutina_11.md) | **siguiente**, en paralelo con el 08: 30 preguntas en trece subtemas | `check_encargo_09.py` |
+
 ## Cómo entregar
 
 1. Trabaja en tu rama, nunca en `main`, en el repositorio `LuisJRubioH/LevelUp-ELO`.
