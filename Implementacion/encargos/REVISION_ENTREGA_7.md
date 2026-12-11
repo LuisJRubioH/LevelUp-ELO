@@ -74,5 +74,5 @@ manifiesto de `main` dan OK. Suite completa: 2871 pasan, 0 fallan, con un conteo
 
 ## Lo que falta (planeador)
 
-- Las fichas de T10.A3, T10.A4, T10.F5 y T10.I5 (ya tienen preguntas).
+- ~~Las fichas de T10.A3, T10.A4, T10.F5 y T10.I5~~: en este mismo PR.
 - La demanda del 07 como etiqueta en el banco.
