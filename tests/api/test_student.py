@@ -646,6 +646,8 @@ class TestExamMode:
 def test_welcome_lesson_progress_flow(api_client, student_headers):
     node_id = "PREALG-N1-B01-BIENVENIDA"
     base = f"/api/student/lessons/algebra_basica/{node_id}"
+    # Its own enrolment: run alone (or with -k), no earlier test has enrolled the student.
+    _enrol_directly(api_client, student_headers, "algebra_basica")
 
     detail = api_client.get(base, headers=student_headers)
     assert detail.status_code == 200

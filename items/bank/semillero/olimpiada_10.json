@@ -3647,6 +3647,142 @@
         ]
     },
     {
+        "id": "OLI10-TG10-572a1a88d7",
+        "content": "En un parque, medido en metros, un poste está en $A=(-1,4)$. La fuente, en $M=(3,-1)$, queda exactamente a mitad de camino entre ese poste y un segundo poste $B$. ¿Dónde está $B$ y cuánto mide un cable recto de $A$ a $B$?",
+        "difficulty": 1000,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "distancia y punto medio",
+        "options": [
+            "$B=(7,-6)$; cable de $2\\sqrt{41}\\approx12{,}8$ m.",
+            "$B=(7,-6)$; cable de $18$ m.",
+            "$B=(7,-6)$; cable de $164$ m.",
+            "$B=(5,2)$; cable de $2\\sqrt{10}\\approx6{,}3$ m."
+        ],
+        "correct_option": "$B=(7,-6)$; cable de $2\\sqrt{41}\\approx12{,}8$ m.",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-7c7b0e68b5",
+        "content": "Pedro dice que el triángulo de vértices $A=(-2,1)$, $B=(2,4)$ y $C=(5,0)$ es equilátero porque $AB=BC$. ¿Qué afirmación lo clasifica bien?",
+        "difficulty": 1150,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "distancia y punto medio",
+        "options": [
+            "Es rectángulo e isósceles: $AB=BC=5$ y $AB^2+BC^2=50=AC^2$.",
+            "Es isósceles y no rectángulo: $AB=BC=7$ y $AC=8$.",
+            "Los tres puntos están alineados: $AB+BC=25+25=50=AC$.",
+            "Pedro tiene razón: como $AB=BC=5$, también $AC=5$."
+        ],
+        "correct_option": "Es rectángulo e isósceles: $AB=BC=5$ y $AB^2+BC^2=50=AC^2$.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-3244ee495f",
+        "content": "Una hipérbola tiene centro en el origen, vértices en $(\\pm3,0)$ y focos en $(\\pm5,0)$. ¿Cuál es su ecuación?",
+        "difficulty": 900,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "hipérbola",
+        "options": [
+            "$\\dfrac{x^2}{9}-\\dfrac{y^2}{16}=1$",
+            "$\\dfrac{y^2}{16}-\\dfrac{x^2}{9}=1$",
+            "$\\dfrac{x^2}{25}-\\dfrac{y^2}{16}=1$",
+            "$\\dfrac{x^2}{3}-\\dfrac{y^2}{4}=1$"
+        ],
+        "correct_option": "$\\dfrac{x^2}{9}-\\dfrac{y^2}{16}=1$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-85dfad666b",
+        "content": "Dos estaciones de radio están en $A=(-5,0)$ y $B=(5,0)$, en kilómetros. Por la diferencia de tiempos de sus señales, un barco sabe que está $6$ km más lejos de $A$ que de $B$. ¿Sobre qué curva (en la rama más cercana a $B$) está el barco?",
+        "difficulty": 1250,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "hipérbola",
+        "options": [
+            "$\\dfrac{x^2}{9}-\\dfrac{y^2}{16}=1$",
+            "$\\dfrac{x^2}{36}-\\dfrac{y^2}{11}=1$",
+            "$\\dfrac{x^2}{16}-\\dfrac{y^2}{9}=1$",
+            "$\\dfrac{x^2}{3}-\\dfrac{y^2}{4}=1$"
+        ],
+        "correct_option": "$\\dfrac{x^2}{9}-\\dfrac{y^2}{16}=1$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-eacd90ad2d",
+        "content": "¿Cuál de estas ecuaciones tiene como gráfica una elipse?",
+        "difficulty": 900,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "reconocer la cónica",
+        "options": [
+            "$4x^2+y^2=16$",
+            "$x^2-4y^2=16$",
+            "$y=4x^2+16$",
+            "$4x^2+y^2=-16$"
+        ],
+        "correct_option": "$4x^2+y^2=16$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-032b71ea08",
+        "content": "Tomás dice que $4x^2+y^2-8x+4y+8=0$ es una elipse de centro $(1,-2)$, porque $x^2$ e $y^2$ tienen coeficientes positivos y distintos. ¿Qué afirmación es correcta?",
+        "difficulty": 1200,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "reconocer la cónica",
+        "options": [
+            "Es un solo punto, $(1,-2)$: al completar cuadrados queda $4(x-1)^2+(y+2)^2=0$.",
+            "Es una circunferencia de centro $(1,-2)$.",
+            "Tomás tiene razón: es una elipse de centro $(1,-2)$.",
+            "No tiene puntos reales: queda $4(x-1)^2+(y+2)^2=-8$."
+        ],
+        "correct_option": "Es un solo punto, $(1,-2)$: al completar cuadrados queda $4(x-1)^2+(y+2)^2=0$.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-f6be507d00",
+        "content": "El punto $A=(4,1)$ se refleja sobre el eje $x$ y después se gira $90^\\circ$ en sentido antihorario alrededor del origen. ¿Dónde queda?",
+        "difficulty": 950,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "transformaciones en el plano",
+        "options": [
+            "$\\left(1,4\\right)$",
+            "$\\left(-1,-4\\right)$",
+            "$\\left(-1,4\\right)$",
+            "$\\left(4,-1\\right)$"
+        ],
+        "correct_option": "$\\left(1,4\\right)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI10-TG10-6ad2f92098",
+        "content": "La circunferencia $(x-2)^2+(y+1)^2=9$ se traslada con el vector $(-3,4)$ y después se le aplica una homotecia de centro en el origen y razón $2$. ¿Qué ecuación tiene la figura final?",
+        "difficulty": 1150,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "transformaciones en el plano",
+        "options": [
+            "$(x+2)^2+(y-6)^2=36$",
+            "$(x-10)^2+(y+10)^2=36$",
+            "$(x-1)^2+(y-5)^2=25$",
+            "$(x+1)^2+(y-3)^2=9$"
+        ],
+        "correct_option": "$(x+2)^2+(y-6)^2=36$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
         "id": "OLI10-TG10-b726e75492",
         "content": "¿Cuál de estas igualdades NO es una identidad? (Pruébalas con algunos valores de $x$ donde estén definidas).",
         "difficulty": 1150,
