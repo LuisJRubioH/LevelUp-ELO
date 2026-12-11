@@ -18,13 +18,14 @@ Termina donde empieza 11.°: *Kepler describió las órbitas; Newton explicó po
 
 | Nivel | Escena | La matemática que se usaba |
 |---|---|---|
-| N1 · Ángulos y triángulos | La escuela de pilotos (Sevilla, la Casa de Contratación, fundada en 1503) y la llegada al golfo de Urabá (1510) | medir la altura del sol para saber la latitud; la distancia a la costa con dos observaciones |
+| N1 · Ángulos y triángulos | La escuela de pilotos (Sevilla, la Casa de Contratación, fundada en 1503) y la exploración de la costa del Darién, donde en 1510 se funda Santa María la Antigua del Darién | medir la altura del sol para saber la latitud; la distancia a la costa con dos observaciones |
 | N2 · Funciones trigonométricas | Los diarios de navegación | la altura del sol al mediodía a lo largo del año y las mareas: fenómenos que se repiten |
 | N3 · Identidades y ecuaciones | El observatorio de Tycho Brahe en la isla de Hven (1576–1597) | **multiplicar números enormes con una identidad** (prostaféresis: cos A · cos B = ½[cos(A − B) + cos(A + B)]), antes de que existieran los logaritmos |
 | N4 · Cónicas | Kepler con los datos de Tycho (Praga, publicado en 1609) | la órbita de Marte es una **elipse**; la punta de la sombra de un palo dibuja una **hipérbola** en un día; la bala de cañón traza una **parábola** (Galileo, 1638) |
 
-Cuidados: Urabá en 1510 es también la llegada de la conquista; el foco es **la medición y el mar**,
-no la conquista. Si se incluye a los pueblos del golfo (gunadule, emberá, zenú), que sea con fuentes
+Cuidados: 1510 es también la llegada de la conquista; el foco es **la exploración, la medición y el
+mar**, no la conquista, y sin insistir en el nombre de Urabá (dueña, 2026-12-11: se cuenta como la
+exploración de la costa del Darién). Si se incluye a los pueblos de la región (gunadule, emberá, zenú), que sea con fuentes
 que revise un docente; no se inventan saberes. Las palabras del oficio (astrolabio, ballestilla,
 cuadrante) solo con imagen y explicadas en la misma frase.
 

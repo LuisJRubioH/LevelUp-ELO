@@ -59,3 +59,12 @@ python -I Implementacion/encargos/check_encargo_03.py
 
 Sin `--final` revisa la forma de lo que haya, aunque sea un lote; con `--final` exige además las
 metas del encargo. Imprime `OK` o un error por línea, con el archivo y el número de la pregunta.
+
+## Encargos de imágenes (en Codex)
+
+Estos no son preguntas: se hacen con la herramienta de imágenes de Codex, adjuntando siempre la
+referencia de identidad de KatIA. Los prompts viven en `Implementacion/image-prompts/`.
+
+| # | Encargo | Estado | Verificador |
+|---|---|---|---|
+| 11 | [Una imagen de prueba de KatIA por mundo nuevo (10.°, 11.° y Estadística)](ENCARGO_11_imagen_de_prueba_katia_10_11.md) | **siguiente**: 3 portadas. Con ellas la dueña aprueba el vestuario y el parecido antes de las 23 de la fase 1 | `check_encargo_11.py` |

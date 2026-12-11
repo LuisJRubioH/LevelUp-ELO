@@ -14,6 +14,12 @@ student's route**. The prompt number matches the art folder number in
 | 05 | ALG-N1 · The Papyrus of the Four Houses (Kemet) | [05-alg-n1-kemet.md](05-alg-n1-kemet.md) · [pasteable](05-alg-n1-kemet-PEGABLE.md) | `leccion/05-alg-n1-kemet/` | 17 | 0 required (+16 optional) |
 | 06 | ALG-N2 · The Stamping-Die Room (Baghdad) | [06-alg-n2-n3-bagdad.md](06-alg-n2-n3-bagdad.md) | `leccion/06-alg-n2-troqueles/` | 5 | 0 required (+4 optional) |
 | 07 | ALG-N3 · The Caravan Warehouse (Baghdad) | [06-alg-n2-n3-bagdad.md](06-alg-n2-n3-bagdad.md) | `leccion/07-alg-n3-caravana/` | 5 | 0 required (+5 optional) |
+| 08 | Trigonometry 10th · From the pilots to Kepler (1500–1610) | [08-trig10-pilotos-kepler.md](08-trig10-pilotos-kepler.md) | `leccion/08-trig10/` | 0 | 5 |
+| 09 | Precalculus and calculus 11th · Newton and Leibniz (1665–1700) | [09-pc11-newton-leibniz.md](09-pc11-newton-leibniz.md) | `leccion/09-pc11/` | 0 | 7 |
+| 10 | Statistics 10th and 11th · From the bills of mortality to Galton | [10-estadistica.md](10-estadistica.md) | `leccion/10-estadistica/` | 0 | 9 |
+| 11 | Two new reactions (all courses): thinking, review the card | [11-reacciones.md](11-reacciones.md) | `katia/` | 0 | 2 |
+
+**2026-12-11:** phase 1 of the 10th/11th grade and Statistics art approved by the owner (23 images, rows 08–11). The test image of each new world comes first: builder's assignment 11 (`Implementacion/encargos/ENCARGO_11_imagen_de_prueba_katia_10_11.md`).
 
 **Verified 2026-09-20: all 27 required Kemet/Baghdad images are saved and referenced.**
 The 15 N2 replacements are also complete (2026-09-20), preserving existing served paths.

@@ -88,6 +88,22 @@ BANNERS = [
         stars="#ffe066",
         mountains=("#ffd23f", "#e0a800", "#9c6b00"),
     ),
+    Banner(
+        "estadistica_10.png",
+        ["Estadística", "grado 10"],
+        r"$\bar{x}=\dfrac{\sum x_i}{n}$",
+        sky="#06262b",
+        stars="#c7f9f1",
+        mountains=("#5eead4", "#14b8a6", "#0f766e"),
+    ),
+    Banner(
+        "estadistica_11.png",
+        ["Estadística", "grado 11"],
+        r"$P(A\mid B)=\dfrac{P(A\cap B)}{P(B)}$",
+        sky="#2b1a06",
+        stars="#fde9c7",
+        mountains=("#fbbf24", "#d97706", "#92400e"),
+    ),
 ]
 
 # Accented capitals the font squashes: drawn as base letter + accent mark.
