@@ -40,6 +40,8 @@ FILES = {
     "calidad_limites": "Límites y continuidad",
     "calidad_derivada": "La derivada",
     "calidad_aplicaciones": "Aplicaciones de la derivada",
+    # Pasos de cónicas que no llegaban a las 5 preguntas de un paso (prueba del 11 dic 2026).
+    "calidad_conicas": "Geometría analítica y cónicas",
 }
 QUOTAS = {
     "Triángulos oblicuángulos": {"ley del seno": 7, "ley del coseno": 7, "área de un triángulo": 6},
