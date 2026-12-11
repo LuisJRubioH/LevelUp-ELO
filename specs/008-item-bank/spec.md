@@ -127,6 +127,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **LE** | The map's two entry lessons without a rating (C11.R0, repaso de expresiones algebraicas; C11.L0, exploración de lo infinitesimal; map assumption [S6]) reach the student through FC's path: written in the cards' folder with «Va en» in place of «Para practicar», listed first among their topic's cards on the course map and opened in a screen of their own; no rating, no practice notice, no new subtopic | closed |
 | **RM** | The 10.° and 11.° courses walk the content map's route on the trail, as 8.° walks its lessons (owner, 2026-12-10): one step per subtopic and entry lesson in the order of `MAPA_CONTENIDO_10_11.md` § 3, a banner per unit, nothing locked, a subtopic step done with 5 answers and 70 % right and a lesson step once marked read; a subtopic step opens a sheet whose practice narrows to its subtopic; read from the map, never stored | closed |
 | **SM** | The twelve Semillero courses of 10.° and 11.° (one per subject, 1–4 items each) filled: at least 12 new questions per course written by the planner on closed topic lists of two coarse topics per course, in the map's template (demand, named errors, solution), every key checked by computation; the hand-written items kept first and as written, the new ones a generator's output with id `SEM<g>-<hash>` that CI checks byte for byte; Olimpiada 10.° and 11.° copy them; nothing of the olympiad's own practice (OP) | closed |
+| **EN** | Every topic of the 10.° and 11.° maps opens with an entry lesson (owner, 2026-12-11: «escribir las lecciones de 10.° y 11.°»): nine more lessons in LE's format — six of 10.° and three of 11.° (Funciones, La derivada, Aplicaciones de la derivada) — each an «Apartado» row of `MAPA_CONTENIDO_10_11.md` § 3 right before its topic's first subtopic; text only, no code change | closed |
 | **IM** | The olympiad's unseen questions imported by the admin from the committee's JSON file and images, without a change to the repository: each in the olympiad course of its grade, reserved; reviewed before anything is stored; stored in one transaction, the same file twice storing nothing; additive `items.imported_at`, `items.imported_by` and `imported_item_images` (both engines, `SCHEMA_VERSION` 18) | closed |
 
 ## Clarifications
@@ -423,6 +424,25 @@ request that completes a delivery marks it closed and fills all its rows.
   check them against that catalogue.
 - Tables: a card or lesson may hold a Markdown table, read as a block of its own (C11.P2's table
   was drawn as one paragraph before).
+
+### Session 2026-12-11 (delivery EN)
+
+- Which lessons were missing? → every topic but «Números reales y desigualdades» (C11.R0) and
+  «Límites y continuidad» (C11.L0): a subtopic step offered practice and a card, never a lesson.
+  The owner chose «escribir las lecciones de 10.° y 11.°» and left; the pull request marks what
+  follows as assumptions.
+- One lesson per subtopic or per topic? → per topic (assumption): a card already explains each
+  subtopic, and LE places a lesson at the start of a topic («Va en» names a topic, FR-091). Nine
+  new lessons: T10.A0, R0, O0, F0, I0, G0 and C11.F0, D0, P0, ids `<letter>0` as C11.R0 and C11.L0.
+- Shape? → C11.L0's: a historical scene, four or five stops with something to compute before the
+  conclusion, a closing table that names where each idea is practised, the subtopic's catalogue
+  errors in parentheses, and the answers at the end. Numbers are not those of a bank question.
+- Where on the trail? → an «Apartado» table right before the topic's first subtopic; the units
+  with three topics (10.° N1) and two (11.° N4) split their subtopic table so the lesson sits
+  between them. The route reader already reads several tables per unit: no code changes.
+- The 44 graphs of `items/source/graficas_10_11/` stay out (assumption): they are graded graph
+  items, and a lesson's blocks are text, tables and formulas; drawing a graph in a lesson is a
+  screen change of its own.
 
 ### Session 2026-12-10 (delivery RM)
 
@@ -1247,6 +1267,13 @@ the new questions, their topics, difficulty bands and demands; check the olympia
   spaces or `$`) another new question, an item of any bank, or a question of any source — the
   olympiad's own practice questions included.
 
+**Entry lessons for every topic (EN)**
+
+- **FR-102** [CHANGE]: Each topic of the closed lists of `trigonometria` and `precalculo_calculo`
+  shall have exactly one entry lesson (FR-090) whose «Va en» names it, and § 3 of
+  `MAPA_CONTENIDO_10_11.md` shall carry an «Apartado» step for each lesson, and none without one,
+  right before the topic's first subtopic step. CI shall fail otherwise.
+
 **Unseen questions imported by the admin (IM)**
 
 - **FR-050** [CHANGE]: The system shall let the admin import a JSON file — a list of questions, or
@@ -1483,3 +1510,4 @@ closes their delivery.
 | FR-101 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_no_new_question_repeats_one_already_written` |
 | US22-AS1 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_hand_items_first_then_the_new_questions`<br>`tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_each_course_reaches_its_goals` |
 | US22-AS2 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_the_olympiads_copy_the_new_questions` |
+| FR-102 | EN | `tests/unit/domain/test_spec008_le_lecciones.py::test_spec008_le_every_topic_opens_with_its_entry_lesson`<br>`tests/unit/domain/test_spec008_le_lecciones.py::test_spec008_le_every_committed_lesson_follows_the_format` |

@@ -1,6 +1,6 @@
 """Spec 008 delivery LE (FR-090, FR-092): the map's entry lessons without a rating, read and checked.
 
-The two lessons of `Implementacion/fichas_10_11/` (C11.R0, C11.L0) share the cards' folder and
+The entry lessons of `Implementacion/fichas_10_11/` (one per topic of the map, FR-102) share the cards' folder and
 header but say where they go with «Va en» and keep free sections; the cards' reader skips them.
 """
 
@@ -10,6 +10,7 @@ import re
 import pytest
 
 from api.fichas import FICHAS_DIR, read_folder
+from api.ruta import MAP_FILE
 from src.domain.bank.fichas import (
     FichaError,
     blocks,
@@ -18,6 +19,8 @@ from src.domain.bank.fichas import (
     load_lessons,
     parse_lesson,
 )
+from src.domain.bank.mapa_10_11 import MAPS
+from src.domain.bank.ruta_10_11 import parse_route
 
 _GOOD = """# C11.R0 · Repaso corto
 
@@ -119,11 +122,37 @@ def test_spec008_le_blocks_read_a_table():
 
 
 def test_spec008_le_every_committed_lesson_follows_the_format():
-    """FR-090: the folder's two entry lessons load where the map puts them."""
+    """FR-090: the folder's entry lessons load where the map puts them."""
     lessons = load_lessons(read_folder(FICHAS_DIR))
     assert {k: v.topic for k, v in lessons.items()} == {
+        "T10.A0": "Ángulos y su medida",
+        "T10.R0": "Triángulo rectángulo",
+        "T10.O0": "Triángulos oblicuángulos",
+        "T10.F0": "Funciones trigonométricas",
+        "T10.I0": "Identidades y ecuaciones trigonométricas",
+        "T10.G0": "Geometría analítica y cónicas",
         "C11.R0": "Números reales y desigualdades",
+        "C11.F0": "Funciones",
         "C11.L0": "Límites y continuidad",
+        "C11.D0": "La derivada",
+        "C11.P0": "Aplicaciones de la derivada",
     }
     for lesson in lessons.values():
         assert lesson.sections and all(s["blocks"] for s in lesson.sections), lesson.id
+
+
+def test_spec008_le_every_topic_opens_with_its_entry_lesson():
+    """FR-102: each topic of the 10.° and 11.° maps has one entry lesson, in its own course; the
+    route carries a step for each lesson and no step without one, right before the topic's first
+    subtopic."""
+    lessons = load_lessons(read_folder(FICHAS_DIR))
+    route = parse_route(MAP_FILE.read_text(encoding="utf-8"))
+    for course, (_grade, topics) in MAPS.items():
+        own = [lesson for lesson in lessons.values() if lesson.course_id == course]
+        assert sorted(lesson.topic for lesson in own) == sorted(topics), course
+        steps = route[course]
+        assert {s.id for s in steps if s.kind == "lesson"} == {lesson.id for lesson in own}
+        for lesson in own:
+            at = [s.id for s in steps].index(lesson.id)
+            first = next(s for s in steps if s.kind == "subtopic" and s.topic == lesson.topic)
+            assert steps[at + 1] is first, (lesson.id, first.id)

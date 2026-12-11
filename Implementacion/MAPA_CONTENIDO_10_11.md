@@ -76,21 +76,51 @@ Medido sobre `items/bank/trigonometria.json` (164 ítems) y `items/bank/precalcu
 
 **N1 · Ángulos y resolución de triángulos** (periodo 1; DBA 1, 2, 4)
 
+*Apartado de entrada — medir la Tierra con un ángulo* (lecciones de entrada, 2026-12-11). Lección corta sin rating, como C11.R0 y C11.L0. Lección: [`fichas_10_11/T10.A0_medir_la_tierra_con_un_angulo.md`](fichas_10_11/T10.A0_medir_la_tierra_con_un_angulo.md).
+
+| Id | Apartado | Objetivo: el estudiante… | Prerreq. | Lo usa |
+|---|---|---|---|---|
+| T10.A0 | la vuelta y el radián | mide un ángulo como fracción de vuelta, en grados y en radianes, y lo usa para un arco (Eratóstenes) y una rueda | ALG proporciones | T10.A1, T10.A2, T10.A3, T10.A4 |
+
 | Id | Subtema | Objetivo: el estudiante… | Prerreq. | Hay | Meta | Dif. | Falta |
 |---|---|---|---|---|---|---|---|
 | T10.A1 | grados y radianes | convierte entre grados y radianes y ubica un ángulo en posición normal (DBA 4) | ALG proporciones | 11 | 7 | 0 | 0 |
 | T10.A2 | arco y sector | calcula longitud de arco y área de sector desde el radio y el ángulo en radianes (DBA 4) | T10.A1 | 6 | 6 | 3 | 0 ⁴ |
 | T10.A3 | ángulo de referencia y coterminales | halla el ángulo de referencia y ángulos coterminales de cualquier ángulo (DBA 4) | T10.A1 | 6 | 6 | 3 | 0 ⁴ |
 | T10.A4 | velocidad angular | relaciona velocidad angular y lineal (v = ωr) con sus unidades en ruedas y engranajes (DBA 3, 4) | T10.A2 | 6 | 6 | 3 | 0 ⁴ |
+
+*Apartado de entrada — medir lo que no se alcanza* (lecciones de entrada, 2026-12-11). Lección corta sin rating, como C11.R0 y C11.L0. Lección: [`fichas_10_11/T10.R0_medir_lo_que_no_se_alcanza.md`](fichas_10_11/T10.R0_medir_lo_que_no_se_alcanza.md).
+
+| Id | Apartado | Objetivo: el estudiante… | Prerreq. | Lo usa |
+|---|---|---|---|---|
+| T10.R0 | medir lo que no se alcanza | usa triángulos semejantes para ver que el cociente entre lados depende solo del ángulo, comprueba un ángulo recto con Pitágoras y mide una altura con un ángulo de elevación | T10.A1 | T10.R1, T10.R2, T10.R3, T10.R4 |
+
+| Id | Subtema | Objetivo: el estudiante… | Prerreq. | Hay | Meta | Dif. | Falta |
+|---|---|---|---|---|---|---|---|
 | T10.R1 | teorema de Pitágoras | halla un lado de un triángulo rectángulo y decide si tres medidas lo forman | ALG radicales | 7 | 7 | 0 | 0 |
 | T10.R2 | razones trigonométricas | define y calcula las seis razones, con valores exactos de 30°, 45° y 60° (DBA 4) | T10.R1 | 16 | 8 | 0 | 0 |
 | T10.R3 | ángulos de elevación y depresión | plantea y resuelve una situación de medición indirecta con un triángulo rectángulo (DBA 4) | T10.R2 | 8 | 8 | 2 | 0 |
 | T10.R4 | resolución de triángulos rectángulos | halla todos los lados y ángulos con dos datos y juzga si la solución es razonable | T10.R2 | 6 | 7 | 0 | 1 |
+
+*Apartado de entrada — cuando no hay ángulo recto* (lecciones de entrada, 2026-12-11). Lección corta sin rating, como C11.R0 y C11.L0. Lección: [`fichas_10_11/T10.O0_cuando_no_hay_angulo_recto.md`](fichas_10_11/T10.O0_cuando_no_hay_angulo_recto.md).
+
+| Id | Apartado | Objetivo: el estudiante… | Prerreq. | Lo usa |
+|---|---|---|---|---|
+| T10.O0 | cuando no hay ángulo recto | parte un triángulo oblicuángulo con una altura, ve de dónde salen la ley del seno, la del coseno y el área ½ab·sen C, y elige cuál usar según los datos | T10.R2 | T10.O1, T10.O2, T10.O3 |
+
+| Id | Subtema | Objetivo: el estudiante… | Prerreq. | Hay | Meta | Dif. | Falta |
+|---|---|---|---|---|---|---|---|
 | T10.O1 | ley del seno | resuelve triángulos con ley del seno y reconoce el caso ambiguo (LLA) | T10.R4 | 8 | 9 | 5 | 1 |
 | T10.O2 | ley del coseno | resuelve triángulos con ley del coseno y elige entre seno y coseno según los datos | T10.R4 | 11 | 9 | 3 | 0 |
 | T10.O3 | área de un triángulo | calcula el área con ½ab·sen C o Herón | T10.O1 | 6 | 7 | 3 | 1 |
 
 **N2 · Funciones trigonométricas y fenómenos periódicos** (periodo 2; DBA 2, 3, 4, 6, 7)
+
+*Apartado de entrada — la rueda que se vuelve onda* (lecciones de entrada, 2026-12-11). Lección corta sin rating, como C11.R0 y C11.L0. Lección: [`fichas_10_11/T10.F0_la_rueda_que_se_vuelve_onda.md`](fichas_10_11/T10.F0_la_rueda_que_se_vuelve_onda.md).
+
+| Id | Apartado | Objetivo: el estudiante… | Prerreq. | Lo usa |
+|---|---|---|---|---|
+| T10.F0 | la rueda que se vuelve onda | pasa de una noria al círculo unitario y a la gráfica del seno, lee línea media, amplitud y periodo, ve que la altura no cambia a ritmo constante y que «¿cuándo está a tal altura?» tiene muchas respuestas | T10.R2, T10.A1 | T10.F1, T10.F2, T10.F3, T10.F4, T10.F5 |
 
 | Id | Subtema | Objetivo: el estudiante… | Prerreq. | Hay | Meta | Dif. | Falta |
 |---|---|---|---|---|---|---|---|
@@ -102,6 +132,12 @@ Medido sobre `items/bank/trigonometria.json` (164 ítems) y `items/bank/precalcu
 
 **N3 · Identidades y ecuaciones trigonométricas** (periodo 3; DBA 4)
 
+*Apartado de entrada — igualdades que valen siempre* (lecciones de entrada, 2026-12-11). Lección corta sin rating, como C11.R0 y C11.L0. Lección: [`fichas_10_11/T10.I0_igualdades_que_valen_siempre.md`](fichas_10_11/T10.I0_igualdades_que_valen_siempre.md).
+
+| Id | Apartado | Objetivo: el estudiante… | Prerreq. | Lo usa |
+|---|---|---|---|---|
+| T10.I0 | identidad o ecuación | distingue una identidad de una ecuación, saca sen² x + cos² x = 1 del círculo, reduce un ángulo por simetría y encuentra todas las soluciones de sen x = ½ | T10.F1 | T10.I1, T10.I2, T10.I3, T10.I6 |
+
 | Id | Subtema | Objetivo: el estudiante… | Prerreq. | Hay | Meta | Dif. | Falta |
 |---|---|---|---|---|---|---|---|
 | T10.I1 | identidades fundamentales | usa las identidades pitagóricas, recíprocas y de cociente para simplificar | T10.F1 | 10 | 6 | 0 | 0 |
@@ -112,6 +148,12 @@ Medido sobre `items/bank/trigonometria.json` (164 ítems) y `items/bank/precalcu
 | T10.I6 | ecuaciones trigonométricas | resuelve ecuaciones en un intervalo y en general, sin perder ni ganar soluciones | T10.I1, T10.F5 | 4 | 6 | 0 | 2 |
 
 **N4 · Geometría analítica y cónicas** (periodo 4; DBA 5)
+
+*Apartado de entrada — curvas que son ecuaciones* (lecciones de entrada, 2026-12-11). Lección corta sin rating, como C11.R0 y C11.L0. Lección: [`fichas_10_11/T10.G0_curvas_que_son_ecuaciones.md`](fichas_10_11/T10.G0_curvas_que_son_ecuaciones.md).
+
+| Id | Apartado | Objetivo: el estudiante… | Prerreq. | Lo usa |
+|---|---|---|---|---|
+| T10.G0 | curvas que son ecuaciones | ve una curva como los puntos que cumplen una condición: distancia con Pitágoras, circunferencia, parábola (foco y directriz) y elipse e hipérbola (suma y diferencia de distancias) | T10.R1 | T10.G1, T10.G3, T10.G4, T10.G5, T10.G6 |
 
 | Id | Subtema | Objetivo: el estudiante… | Prerreq. | Hay | Meta | Dif. | Falta |
 |---|---|---|---|---|---|---|---|
@@ -147,6 +189,12 @@ ruta ya nombra. Lección: [`fichas_10_11/C11.R0_repaso_expresiones_algebraicas.m
 
 **N2 · Funciones y modelos** (periodo 2; DBA 6, 7)
 
+*Apartado de entrada — máquinas de entrada y salida* (lecciones de entrada, 2026-12-11). Lección corta sin rating, como C11.R0 y C11.L0. Lección: [`fichas_10_11/C11.F0_maquinas_de_entrada_y_salida.md`](fichas_10_11/C11.F0_maquinas_de_entrada_y_salida.md).
+
+| Id | Apartado | Objetivo: el estudiante… | Prerreq. | Lo usa |
+|---|---|---|---|---|
+| C11.F0 | máquinas de entrada y salida | decide si una relación es función, qué entradas tienen sentido, si una tabla crece sumando o multiplicando, y mueve, compone y deshace una función | C11.R2, C11.R4 | C11.F1, C11.F2, C11.F3, C11.F4 |
+
 | Id | Subtema | Objetivo: el estudiante… | Prerreq. | Hay | Meta | Dif. | Falta |
 |---|---|---|---|---|---|---|---|
 | C11.F1 | dominio y rango | halla dominio y rango desde la expresión y desde la gráfica, como intervalos (DBA 7) | C11.R4 | 13 | 7 | 1 | 0 ³ |
@@ -179,6 +227,12 @@ Encaja con la escena del nivel (Newton en Woolsthorpe y las «últimas razones»
 
 **N4 · La derivada** (periodo 4; DBA 3, 5, 7, 8)
 
+*Apartado de entrada — la velocidad de un instante* (lecciones de entrada, 2026-12-11). Lección corta sin rating, como C11.R0 y C11.L0. Lección: [`fichas_10_11/C11.D0_la_velocidad_de_un_instante.md`](fichas_10_11/C11.D0_la_velocidad_de_un_instante.md).
+
+| Id | Apartado | Objetivo: el estudiante… | Prerreq. | Lo usa |
+|---|---|---|---|---|
+| C11.D0 | la velocidad de un instante | pasa de la velocidad media a la instantánea de una piedra que cae, ve que la velocidad es una función nueva (la derivada), que una curva con lupa parece su tangente y que aparece la regla de la potencia | C11.L0, C11.L3, T10.F4 | C11.D1, C11.D2, C11.D3 |
+
 | Id | Subtema | Objetivo: el estudiante… | Prerreq. | Hay | Meta | Dif. | Falta |
 |---|---|---|---|---|---|---|---|
 | C11.D1 | tasa media e instantánea | pasa de la tasa media a la instantánea en tablas y gráficas, con unidades (DBA 3, 5) | T10.F4, C11.L3 | 8 | 8 | 3 | 0 ¹ |
@@ -186,6 +240,15 @@ Encaja con la escena del nivel (Newton en Woolsthorpe y las «últimas razones»
 | C11.D3 | reglas de derivación | aplica las reglas de potencia, suma, producto y cociente (DBA 8) | C11.D2 | 7 | 8 | 1 | 1 |
 | C11.D4 | regla de la cadena | deriva composiciones (DBA 8) | C11.D3, C11.F4 | 6 | 8 | 0 | 2 |
 | C11.D5 | derivadas de funciones trascendentes | deriva funciones trigonométricas, exponenciales y logarítmicas (DBA 8) | C11.D4, C11.F5 | 9 | 8 | 0 | 0 |
+
+*Apartado de entrada — lo que la pendiente dice de la forma* (lecciones de entrada, 2026-12-11). Lección corta sin rating, como C11.R0 y C11.L0. Lección: [`fichas_10_11/C11.P0_lo_que_la_pendiente_dice_de_la_forma.md`](fichas_10_11/C11.P0_lo_que_la_pendiente_dice_de_la_forma.md).
+
+| Id | Apartado | Objetivo: el estudiante… | Prerreq. | Lo usa |
+|---|---|---|---|---|
+| C11.P0 | lo que la pendiente dice de la forma | lee en el signo de f′ dónde una función sube, baja y tiene su máximo (la caja más grande), en f″ cómo se curva, y ve que f′ = 0 es solo un candidato | C11.D3 | C11.P1, C11.P2, C11.P3 |
+
+| Id | Subtema | Objetivo: el estudiante… | Prerreq. | Hay | Meta | Dif. | Falta |
+|---|---|---|---|---|---|---|---|
 | C11.P1 | crecimiento y concavidad | usa el signo de f′ y f″ para describir la forma de f (DBA 7) | C11.D3 | 5 | 8 | 1 | 3 |
 | C11.P2 | gráfica a partir de la derivada | reconoce la gráfica de f desde la de f′ y al revés (DBA 5, 7) | C11.P1 | 7 | 7 | 4 | 0 ¹ |
 | C11.P3 | extremos y optimización | plantea y resuelve un problema de máximos y mínimos y juzga la solución (DBA 3) | C11.P1 | 11 | 8 | 8 | 0 |

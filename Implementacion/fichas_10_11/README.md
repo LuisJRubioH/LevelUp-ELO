@@ -66,16 +66,30 @@ Con T10.A3, T10.A4, T10.F5 y T10.I5 (2026-12-11), todos los subtemas del mapa qu
 
 ### Lecciones de entrada (apartados sin calificación)
 
-Dos apartados del mapa no son subtemas del banco sino lecciones cortas de entrada, sin rating propio
-(supuesto **[S6]** del mapa). Se escriben aquí, con el mismo encabezado que una ficha, y llegan a la
-app por el mismo camino (spec 008, entrega LE): en el mapa del curso salen primero en la lista de su
-tema, con la etiqueta «Lección de entrada», y abren en una pantalla propia. No ofrecen «Repasa la
-ficha» en la práctica.
+Cada tema del mapa abre con una lección corta de entrada, sin rating propio (supuesto **[S6]** del
+mapa; spec 008 LE y EN). No es un subtema del banco: se escribe aquí, con el mismo encabezado que una
+ficha, y llega a la app por el mismo camino. En el sendero del mapa es el paso que va justo antes del
+primer subtema de su tema (una fila «Apartado» de `MAPA_CONTENIDO_10_11.md` § 3), y en «Fichas de
+repaso» sale primera en la lista de su tema, con la etiqueta «Lección de entrada». No ofrece
+«Repasa la ficha» en la práctica. CI exige una lección por tema, y su paso en la ruta (FR-102).
 
-| Id | Apartado | Lección | Va antes de | Estado |
+| Id | Tema | Lección | Va antes de | Estado |
 |---|---|---|---|---|
-| C11.R0 | repaso de expresiones algebraicas | [C11.R0_repaso_expresiones_algebraicas.md](C11.R0_repaso_expresiones_algebraicas.md) | inecuaciones (C11.R4) | en la app (LE); el dueño revisa el texto |
-| C11.L0 | exploración de lo infinitesimal | [C11.L0_exploracion_de_lo_infinitesimal.md](C11.L0_exploracion_de_lo_infinitesimal.md) | sucesiones y límites (C11.L1, C11.L3) | en la app (LE); el dueño revisa el texto |
+| T10.A0 | Ángulos y su medida | [T10.A0_medir_la_tierra_con_un_angulo.md](T10.A0_medir_la_tierra_con_un_angulo.md) | grados y radianes (T10.A1) | nueva (2026-12-11); el dueño revisa el texto |
+| T10.R0 | Triángulo rectángulo | [T10.R0_medir_lo_que_no_se_alcanza.md](T10.R0_medir_lo_que_no_se_alcanza.md) | teorema de Pitágoras (T10.R1) | nueva (2026-12-11); el dueño revisa el texto |
+| T10.O0 | Triángulos oblicuángulos | [T10.O0_cuando_no_hay_angulo_recto.md](T10.O0_cuando_no_hay_angulo_recto.md) | ley del seno (T10.O1) | nueva (2026-12-11); el dueño revisa el texto |
+| T10.F0 | Funciones trigonométricas | [T10.F0_la_rueda_que_se_vuelve_onda.md](T10.F0_la_rueda_que_se_vuelve_onda.md) | círculo unitario y signos (T10.F1) | nueva (2026-12-11); el dueño revisa el texto |
+| T10.I0 | Identidades y ecuaciones trigonométricas | [T10.I0_igualdades_que_valen_siempre.md](T10.I0_igualdades_que_valen_siempre.md) | identidades fundamentales (T10.I1) | nueva (2026-12-11); el dueño revisa el texto |
+| T10.G0 | Geometría analítica y cónicas | [T10.G0_curvas_que_son_ecuaciones.md](T10.G0_curvas_que_son_ecuaciones.md) | distancia y punto medio (T10.G1) | nueva (2026-12-11); el dueño revisa el texto |
+| C11.R0 | Números reales y desigualdades | [C11.R0_repaso_expresiones_algebraicas.md](C11.R0_repaso_expresiones_algebraicas.md) | sistemas numéricos (C11.R1); la usa inecuaciones (C11.R4) | en la app (LE); el dueño revisa el texto |
+| C11.F0 | Funciones | [C11.F0_maquinas_de_entrada_y_salida.md](C11.F0_maquinas_de_entrada_y_salida.md) | dominio y rango (C11.F1) | nueva (2026-12-11); el dueño revisa el texto |
+| C11.L0 | Límites y continuidad | [C11.L0_exploracion_de_lo_infinitesimal.md](C11.L0_exploracion_de_lo_infinitesimal.md) | sucesiones y límites (C11.L1, C11.L3) | en la app (LE); el dueño revisa el texto |
+| C11.D0 | La derivada | [C11.D0_la_velocidad_de_un_instante.md](C11.D0_la_velocidad_de_un_instante.md) | tasa media e instantánea (C11.D1) | nueva (2026-12-11); el dueño revisa el texto |
+| C11.P0 | Aplicaciones de la derivada | [C11.P0_lo_que_la_pendiente_dice_de_la_forma.md](C11.P0_lo_que_la_pendiente_dice_de_la_forma.md) | crecimiento y concavidad (C11.P1) | nueva (2026-12-11); el dueño revisa el texto |
+
+Las nueve nuevas siguen la forma de C11.L0: una escena histórica corta, cuatro o cinco paradas con
+algo que calcular antes de leer la conclusión, un cierre que dice dónde se practica cada idea, los
+errores típicos del catálogo y las respuestas al final.
 
 ## Formato de una ficha
 
@@ -115,6 +129,8 @@ citados entre paréntesis.
 - Una etiqueta de error, si se nombra para los autores, va solo entre paréntesis: «(`etiqueta`)».
   La app la quita; cualquier otra comilla invertida hace fallar CI. Tampoco se citan códigos de
   nodo (O01, G03) en el texto: se nombra el lugar como lo nombra la ruta.
+- Antes de empezar: si cita más de un id, cada uno va en su propio paréntesis, «(C11.R2) e
+  inecuaciones (C11.R4)»; un paréntesis con dos ids no se quita y le llegaría al estudiante.
 - No hay preguntas calificadas: la práctica de C11.R0 es la ruta de «Álgebra básica» (*La obra de
   la pirámide*, ALG-N1 O01–O04; *La sala de los troqueles*, ALG-N2 P01–P04; *El almacén de la
   caravana*, ALG-N3 G01–G05) y las preguntas que salen de C11.L0 viven en el subtema *sucesiones y
