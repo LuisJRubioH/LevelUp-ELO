@@ -220,9 +220,15 @@ def test_spec008_pc_the_script_writes_and_checks_the_bank(tmp_path, monkeypatch,
 
     paths = _sandbox(tmp_path, [_question(image="reales_01_01.png")], image="reales_01_01.png")
     new, assignment, source_bank, bank, manifest = paths
+    demand = tmp_path / "demanda_existentes.json"
+    demand.write_text(
+        json.dumps([{"id": "PC11-q1", "banco": COURSE_ID, "demanda": "rutina", "duda": None}]),
+        encoding="utf-8",
+    )
     for name, value in {
         "NEW": new,
         "ASSIGNMENT": assignment,
+        "DEMAND": demand,
         "SOURCE_BANK": source_bank,
         "BANK": bank,
         "MANIFEST": manifest,
@@ -235,6 +241,7 @@ def test_spec008_pc_the_script_writes_and_checks_the_bank(tmp_path, monkeypatch,
     assert script.main() == 0
     items = json.loads(bank.read_text(encoding="utf-8"))
     assert [i["id"] for i in items][0] == "PC11-q1" and len(items) == 2
+    assert items[0]["tags"] == ["Rutina"]
     webp = tmp_path / items[1]["image_url"]
     assert items[1]["image_url"].startswith("items/assets/precalculo/") and webp.suffix == ".webp"
     with Image.open(webp) as picture:

@@ -4,7 +4,8 @@
 
 - los ítems de `calculo_diferencial` que el encargo 01 asignó a 11.°
   (`items/source/mapa_10_11/asignacion_existentes.json`), copiados como `PC11-<id de origen>` con
-  el tema y el subtema asignados (y las decisiones del planeador, `src/domain/bank/precalculo.py`);
+  el tema y el subtema asignados (y las decisiones del planeador, `src/domain/bank/precalculo.py`),
+  con su demanda (encargo 07, `items/source/mapa_10_11/demanda_existentes.json`) como etiqueta;
 - las preguntas nuevas de 11.° de `items/source/mapa_10_11/nuevos/*.json` (encargo 03), con id
   `PC11-<hash de tema, enunciado y opciones>`. Una pregunta con `duda` espera fuera del banco; las
   de 10.° no son de este curso.
@@ -33,6 +34,7 @@ from src.domain.bank.precalculo import COURSE_ID, SOURCE_COURSE, compose  # noqa
 MAP_SOURCE = ROOT / "items" / "source" / "mapa_10_11"
 NEW = MAP_SOURCE / "nuevos"
 ASSIGNMENT = MAP_SOURCE / "asignacion_existentes.json"
+DEMAND = MAP_SOURCE / "demanda_existentes.json"
 SOURCE_BANK = ROOT / "items" / "bank" / f"{SOURCE_COURSE}.json"
 BANK = ROOT / "items" / "bank" / f"{COURSE_ID}.json"
 MANIFEST = ROOT / "items" / "id_manifest.json"
@@ -58,6 +60,7 @@ def build(
     source_bank: Path | None = None,
     bank: Path | None = None,
     manifest: Path | None = None,
+    demand: Path | None = None,
 ):
     """The bank's text, its problems and the new questions waiting on a doubt."""
     new = new or NEW
@@ -73,7 +76,13 @@ def build(
     ]
     previous = {i["id"]: i for i in _read(bank)}
     items, problems, waiting = compose(
-        _read(source_bank), _read(assignment), _batches(new), images, published, previous
+        _read(source_bank),
+        _read(assignment),
+        _batches(new),
+        images,
+        published,
+        previous,
+        _read(demand or DEMAND),
     )
     return json.dumps(items, ensure_ascii=False, indent=4) + "\n", problems, waiting
 
