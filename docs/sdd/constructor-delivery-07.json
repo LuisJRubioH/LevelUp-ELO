@@ -1,0 +1,411 @@
+{
+  "date": "2026-12-10",
+  "branch": "codex/008-constructor-demand",
+  "base_commit": "597fbe52aa23a6e4f1a118a32577b87dd8367b9e",
+  "state": "Source-only classification proposal for planner review; no published demand tags applied.",
+  "task": "Classify the 205 inherited grade-10/11 map-course records by demand, as explicitly assigned to the constructor in Implementacion/MAPA_CONTENIDO_10_11.md §4, Priority 3.",
+  "planner_updates_found": {
+    "review_blob_sha256": {
+      "Implementacion/encargos/REVISION_ENTREGA_2.md": "f82ee78fe8c1f4447a80b7e939388f983845e85d7d4f0883babb2fb22870174f",
+      "Implementacion/encargos/REVISION_ENTREGA_3.md": "90f7885af887e6319f486dc1fcf391db5f723703cb3192744c9e9de016ae96bc"
+    },
+    "review_2": "The planner accepted assignment, oblique triangles and conics and integrated those school questions. The author must hash Git blob bytes rather than checkout bytes when claiming original-checker provenance.",
+    "review_3": "Encargo 04 is closed at 230 questions, with both grades completed by the planner. Do not author additional olympiad batches.",
+    "next_work_selected": "All five numbered tasks already have source deliveries in this chat. The current approved map explicitly leaves legacy demand classification to the constructor. No books or separate book-transcription assignment were found."
+  },
+  "scope": "A new sidecar under items/source/mapa_10_11 and this review record only. Accepted source batches, assignment, banks, manifest, checkers, map, specifications, application and tests are unchanged. The data is not a committee import file.",
+  "earlier_submission_status": {
+    "accepted": "Encargos 01 and 03 accepted; encargo 04 closed by the planner with the practice sources already in main.",
+    "awaiting_integration": "The second Saber 11 batch (60 questions, 10 figures) and encargo 05 (44 interactive graph source questions) remain on codex/008-constructor-delivery-2 and are absent from this main snapshot.",
+    "branch_separation": "Nine olympiad source files on the earlier constructor branch differ from the planner versions in main. Do not merge that branch wholesale to import this classification or the pending Saber 11/graph work; preserve the planner's closed encargo-04 sources. This dedicated branch starts directly from the reviewed main commit."
+  },
+  "classification_policy": [
+    "Use the four existing labels: rutina (apply a procedure), interpretacion (read a representation or situation), modelacion (formulate a model from a context), argumentacion (validate a claim or reasoning).",
+    "Classify the requested student action, not the topic, difficulty, verb or presence of a real-world object alone.",
+    "A supplied position/cost formula followed by differentiation remains routine execution; constructing an unstated geometric relation or objective is proposed as modeling.",
+    "Routine definition/theorem recall is not automatically argumentation. A claim explicitly asking for a truth verdict can require argumentation even when the current choices expose only the verdict.",
+    "Do not force the suggested Icfes proportions onto inherited items. Conceptual recall versus interpretation and mathematical modeling boundaries remain flagged for the planner instead of silently changing the definitions."
+  ],
+  "inventory": {
+    "records": 205,
+    "active_records": 204,
+    "retired_records": 1,
+    "proposed": {
+      "rutina": 175,
+      "modelacion": 24,
+      "interpretacion": 5,
+      "argumentacion": 1
+    },
+    "unflagged": 191,
+    "unflagged_by_demand": {
+      "rutina": 170,
+      "modelacion": 20,
+      "argumentacion": 1
+    },
+    "planner_doubts": 14,
+    "negative_fixtures_rejected": [
+      "missing row",
+      "duplicate row",
+      "foreign id",
+      "unknown demand",
+      "changed statement hash",
+      "changed options hash",
+      "retired item reactivated",
+      "missing planner alternative"
+    ],
+    "payload_sha256": "a767e4fb560e45fefe78f2625a9ae31e517c5ba12bc0d69e9e94484b0b2796b3",
+    "payload_sha256_convention": "Raw staged Git blob bytes (LF), independent of the Windows checkout line endings.",
+    "output": "OK: 205 inherited records, exact source joins and fingerprints; 14 planner doubts retained (local consistency check)"
+  },
+  "excluded_records": "The original assignment has 224 records: 205 map-course inherited records plus 19 university-only calculus records, which are excluded. The 153 new questions already present in the two map-course banks are also outside this legacy-label task.",
+  "by_course": [
+    {
+      "course": "trigonometria",
+      "records": 104,
+      "active_records": 103,
+      "proposed_demands": {
+        "rutina": 89,
+        "modelacion": 15
+      },
+      "planner_doubts": 4
+    },
+    {
+      "course": "precalculo_calculo",
+      "records": 101,
+      "active_records": 101,
+      "proposed_demands": {
+        "rutina": 86,
+        "interpretacion": 5,
+        "argumentacion": 1,
+        "modelacion": 9
+      },
+      "planner_doubts": 10
+    }
+  ],
+  "active_inherited_by_topic": [
+    {
+      "course": "precalculo_calculo",
+      "topic": "Aplicaciones de la derivada",
+      "active_inherited_records": 25,
+      "proposed_demands": {
+        "rutina": 13,
+        "modelacion": 9,
+        "interpretacion": 3
+      }
+    },
+    {
+      "course": "precalculo_calculo",
+      "topic": "Funciones",
+      "active_inherited_records": 25,
+      "proposed_demands": {
+        "rutina": 24,
+        "interpretacion": 1
+      }
+    },
+    {
+      "course": "precalculo_calculo",
+      "topic": "La derivada",
+      "active_inherited_records": 28,
+      "proposed_demands": {
+        "rutina": 27,
+        "interpretacion": 1
+      }
+    },
+    {
+      "course": "precalculo_calculo",
+      "topic": "Límites y continuidad",
+      "active_inherited_records": 23,
+      "proposed_demands": {
+        "rutina": 22,
+        "argumentacion": 1
+      }
+    },
+    {
+      "course": "trigonometria",
+      "topic": "Funciones trigonométricas",
+      "active_inherited_records": 26,
+      "proposed_demands": {
+        "rutina": 26
+      }
+    },
+    {
+      "course": "trigonometria",
+      "topic": "Identidades y ecuaciones trigonométricas",
+      "active_inherited_records": 24,
+      "proposed_demands": {
+        "rutina": 24
+      }
+    },
+    {
+      "course": "trigonometria",
+      "topic": "Triángulo rectángulo",
+      "active_inherited_records": 36,
+      "proposed_demands": {
+        "rutina": 22,
+        "modelacion": 14
+      }
+    },
+    {
+      "course": "trigonometria",
+      "topic": "Triángulos oblicuángulos",
+      "active_inherited_records": 5,
+      "proposed_demands": {
+        "rutina": 5
+      }
+    },
+    {
+      "course": "trigonometria",
+      "topic": "Ángulos y su medida",
+      "active_inherited_records": 12,
+      "proposed_demands": {
+        "rutina": 12
+      }
+    }
+  ],
+  "retired_item": "trig92 remains in the historical 205-record inventory and is explicitly retired; do not count it when computing active content proportions. There are 204 active inherited records.",
+  "planner_doubts": [
+    {
+      "id": "trig35",
+      "course": "trigonometria",
+      "proposed": "rutina",
+      "alternative": "interpretacion",
+      "reason": "The period can be treated as reading information from a symbolic representation rather than as applying T=2π/|b|. Recommend rutina because no plotted data or explanation is requested."
+    },
+    {
+      "id": "trig42",
+      "course": "trigonometria",
+      "proposed": "rutina",
+      "alternative": "interpretacion",
+      "reason": "The amplitude is read directly from a formula, so symbolic interpretation is also defensible. Recommend rutina because this is direct coefficient recognition."
+    },
+    {
+      "id": "trig64",
+      "course": "trigonometria",
+      "proposed": "rutina",
+      "alternative": "interpretacion",
+      "reason": "Recognizing the cosine range can be considered interpreting a function representation. Recommend rutina because no plotted or contextual data is supplied."
+    },
+    {
+      "id": "trig84",
+      "course": "trigonometria",
+      "proposed": "modelacion",
+      "alternative": "rutina",
+      "reason": "The statement does not explicitly say whether 500 m is horizontal distance or line of sight. Recommend modelacion for the required setup, but the geometry needs planner review."
+    },
+    {
+      "id": "PC11-q39",
+      "course": "precalculo_calculo",
+      "proposed": "rutina",
+      "alternative": "argumentacion",
+      "reason": "The yes/no wording could be counted as validating a claim. Recommend rutina: it gives a function and point, and asks for the result of a standard differentiability check, with no proposed reasoning."
+    },
+    {
+      "id": "PC11-cd_q53",
+      "course": "precalculo_calculo",
+      "proposed": "interpretacion",
+      "alternative": "rutina",
+      "reason": "Reading a vertex from an expression may be simple rule recall rather than interpretation. Recommend interpretacion because it translates an algebraic representation into geometric information."
+    },
+    {
+      "id": "PC11-q89",
+      "course": "precalculo_calculo",
+      "proposed": "rutina",
+      "alternative": "argumentacion",
+      "reason": "The yes/no wording could be counted as validating a claim. Recommend rutina: evaluating the two branches at the join is a standard continuity check, with no reasoning to assess."
+    },
+    {
+      "id": "PC11-q120",
+      "course": "precalculo_calculo",
+      "proposed": "modelacion",
+      "alternative": "rutina",
+      "reason": "Both geometric relations are supplied. Recommend modelacion because they still have to be combined into the one-variable relation V(h) before a rate can be computed."
+    },
+    {
+      "id": "PC11-q122",
+      "course": "precalculo_calculo",
+      "proposed": "interpretacion",
+      "alternative": "rutina",
+      "reason": "The geometric derivative meaning may be classified as recalled definition. Recommend interpretacion for the explicit transition from symbol to geometric meaning."
+    },
+    {
+      "id": "PC11-q126",
+      "course": "precalculo_calculo",
+      "proposed": "modelacion",
+      "alternative": "rutina",
+      "reason": "This is a familiar mathematical optimization problem without a real-world setting. Recommend modelacion because the one-variable objective is not supplied and must be constructed."
+    },
+    {
+      "id": "PC11-q128",
+      "course": "precalculo_calculo",
+      "proposed": "modelacion",
+      "alternative": "rutina",
+      "reason": "The setting is purely mathematical, but the squared-distance objective is not supplied. Recommend modelacion for that construction; rutina is possible if a narrower context definition is intended."
+    },
+    {
+      "id": "PC11-q132",
+      "course": "precalculo_calculo",
+      "proposed": "interpretacion",
+      "alternative": "rutina",
+      "reason": "The inflection-point meaning may be classified as recalled definition. Recommend interpretacion for its geometric meaning; no plotted graph is present."
+    },
+    {
+      "id": "PC11-q135",
+      "course": "precalculo_calculo",
+      "proposed": "interpretacion",
+      "alternative": "rutina",
+      "reason": "The derivative-sign consequence can be recalled as a theorem. Recommend interpretacion because it translates a symbolic sign into qualitative function behavior."
+    },
+    {
+      "id": "PC11-q136",
+      "course": "precalculo_calculo",
+      "proposed": "interpretacion",
+      "alternative": "rutina",
+      "reason": "The second-derivative sign consequence can be recalled as a theorem. Recommend interpretacion because it translates a symbolic sign into graph shape."
+    }
+  ],
+  "content_followups": [
+    {
+      "id": "trig84",
+      "scope": "Existing source ambiguity; no question edited.",
+      "finding": "The statement gives a 500 m distance to a lighthouse without specifying horizontal distance versus line of sight. The demand proposal remains modeling, with duda."
+    },
+    {
+      "id": "PC11-q117",
+      "source_id": "q117",
+      "scope": "Existing published distractor defect found while reading options; no question edited.",
+      "finding": "The options -3/4 m/s and -6/8 m/s are equivalent, so the item has two correct numeric options. Cross products both equal -24. Planner correction/retirement workflow required."
+    }
+  ],
+  "validation": {
+    "dedicated_planner_checker": "None exists for legacy demand labels. The reported local consistency check verifies inventory, joins, exact statement/option fingerprints, retired state, four-label vocabulary, source Git-blob hashes and explicit alternatives for doubts. Pedagogical acceptance remains the planner's task.",
+    "manual_review": "All 205 statements were read. Context/setup items and conceptual/yes-no cases were reviewed separately; relevant multiple-choice options were inspected to distinguish recall, interpretation and claim validation. This is a demand review, not a new complete mathematical-key audit.",
+    "negative_checks": "Eight altered payloads were rejected: missing/duplicate/foreign IDs, unknown demand, changed statement/option fingerprints, removed retired status and missing doubt alternative.",
+    "existing_checks": [
+      {
+        "command": "python -I Implementacion/encargos/check_encargo_01.py",
+        "exit_code": 1,
+        "tail": [
+          "fila 218 (q134): se espera cd_q59 de calculo_diferencial en esta posición",
+          "fila 219 (q135): se espera cd_q60 de calculo_diferencial en esta posición",
+          "fila 220 (q136): se espera cd_q61 de calculo_diferencial en esta posición",
+          "fila 221 (q137): se espera cd_q62 de calculo_diferencial en esta posición",
+          "fila 222 (q138): se espera cd_q63 de calculo_diferencial en esta posición",
+          "fila 223 (q139): se espera cd_q64 de calculo_diferencial en esta posición",
+          "fila 223 (q139): grado 'universidad'; se espera '11'",
+          "fila 224 (q140): se espera cd_q65 de calculo_diferencial en esta posición"
+        ]
+      },
+      {
+        "command": "python scripts/validate_bank.py",
+        "exit_code": 0,
+        "tail": [
+          "   • [probabilidad_semillero_8.json]: el tema 'Probabilidad' tiene 1 ítem(s); con menos de 5 su rating descansa en pocas respuestas (FR-043)",
+          "   • [probabilidad_semillero_8.json]: el tema 'Probabilidad sin reposición' tiene 1 ítem(s); con menos de 5 su rating descansa en pocas respuestas (FR-043)",
+          "   • [probabilidad_semillero_9.json]: el tema 'Estadística' tiene 1 ítem(s); con menos de 5 su rating descansa en pocas respuestas (FR-043)",
+          "   • [probabilidad_semillero_9.json]: el tema 'Probabilidad' tiene 1 ítem(s); con menos de 5 su rating descansa en pocas respuestas (FR-043)",
+          "   • [probabilidad_semillero_9.json]: el tema 'Probabilidad combinatoria' tiene 1 ítem(s); con menos de 5 su rating descansa en pocas respuestas (FR-043)",
+          "   • [probabilidad_semillero_9.json]: el tema 'Probabilidad con dados' tiene 1 ítem(s); con menos de 5 su rating descansa en pocas respuestas (FR-043)",
+          "",
+          "  Validación EXITOSA. El banco está íntegro y listo."
+        ]
+      },
+      {
+        "command": "python scripts/build_epa8_bank.py --check",
+        "exit_code": 0,
+        "tail": [
+          "60 ítems OK · 43 con figura reconstruida",
+          "evaluar_para_avanzar_8.json es la salida del generador"
+        ]
+      },
+      {
+        "command": "python scripts/build_olympiad_bank.py --check",
+        "exit_code": 0,
+        "tail": [
+          "olimpiada_6.json: 186 preguntas, salida del generador",
+          "olimpiada_7.json: 218 preguntas, salida del generador",
+          "olimpiada_8.json: 393 preguntas, salida del generador",
+          "olimpiada_9.json: 167 preguntas, salida del generador",
+          "olimpiada_10.json: 414 preguntas, salida del generador",
+          "olimpiada_11.json: 486 preguntas, salida del generador"
+        ]
+      },
+      {
+        "command": "python scripts/build_saber11_bank.py --check",
+        "exit_code": 0,
+        "tail": [
+          "saber11_matematicas.json: 60 preguntas, salida del generador"
+        ]
+      },
+      {
+        "command": "python scripts/build_precalculo_bank.py --check",
+        "exit_code": 0,
+        "tail": [
+          "precalculo_calculo.json: 179 preguntas, salida del generador"
+        ]
+      },
+      {
+        "command": "python scripts/build_trigonometria_bank.py --check",
+        "exit_code": 0,
+        "tail": [
+          "trigonometria.json: 179 preguntas, salida del generador"
+        ]
+      },
+      {
+        "command": "python -m black --check --line-length=100 src/ tests/ scripts/",
+        "exit_code": 0,
+        "tail": [
+          "All done! ✨ 🍰 ✨",
+          "456 files would be left unchanged."
+        ]
+      },
+      {
+        "command": "python -m flake8 src/ api/ tests/ scripts/ --max-line-length=100 --select=E9,F63,F7,F82",
+        "exit_code": 0,
+        "tail": []
+      }
+    ],
+    "original_assignment_checker": {
+      "unchanged_main_checker_result": {
+        "exit_code": 1,
+        "same_output_as_worktree": true,
+        "first_error": "224 filas; se esperan 299"
+      },
+      "legacy_base_rehearsal": {
+        "exit_code": 0,
+        "output": "OK: 224 filas, 0 con duda",
+        "scope": "Unmodified original checker and assignment, current calculus source, and the accepted 104-item trigonometry base in an isolated snapshot. This validates the old assignment only, not demand labels."
+      },
+      "checker_sha256_git_blob": "8042928b8bc41db3ae25eec988431f530f6f8d477365b1b9887f25478dafc516"
+    },
+    "full_pytest": {
+      "state": "finished",
+      "summary": "1 failed, 2818 passed, 688 skipped, 133 warnings in 785.17s (0:13:05) ====",
+      "failing_tests": [
+        "FAILED tests/integration/test_spec006_lt_load_rehearsal.py::test_spec006_lt_the_local_mode_runs_on_its_own_server"
+      ],
+      "counts": {
+        "failed": 1,
+        "passed": 2818,
+        "skipped": 688,
+        "warnings": 133
+      },
+      "local_load_failure": {
+        "health_p95_seconds": 2.545,
+        "threshold_seconds": 1.0,
+        "context": "The same local performance test already failed during the previous source delivery. No runtime code, timing threshold or test was changed for this classification task."
+      }
+    },
+    "initial_restricted_run": "Interrupted after diagnosing PermissionError [WinError 5] on os.makedirs(data/uploads/procedures). The isolated worktree needed local test-file write access. The full suite was restarted with that access; no implementation or test was changed.",
+    "focused_api_retry": {
+      "command": "python -m pytest tests/integration/test_spec001_b7_api.py -q",
+      "passed": 6,
+      "skipped": 6,
+      "seconds": 10.09,
+      "result": "All selected SQLite cases pass after allowing local test-file writes; PostgreSQL cases require the optional disposable local test database."
+    },
+    "integration": "All five original bank generators pass --check after adding the sidecar: EPA8, olympiad, Saber 11, precalculus and trigonometry. The sidecar is not consumed as a new question batch.",
+    "formatting": "Black and flake8 pass; no Python implementation file was changed."
+  },
+  "planner_next_step": "Review the 14 marked cases, settle each demand label, then decide the specification/generator integration that publishes demand tags. Keep the retired item out of active proportions and address the existing q117 equivalent-answer defect through the published-item correction workflow.",
+  "delivery": "One source commit on the dedicated branch, with no pull request, merge, deployment or production migration."
+}
