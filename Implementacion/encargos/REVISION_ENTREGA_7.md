@@ -58,6 +58,44 @@ enunciado.
 5. **Contextos**: noria ya estaba en `periodicas_01`, así que la ecuación con modelo va con la
    marea de un puerto.
 
+## Segunda lectura (otro hilo, 2026-12-11)
+
+Las 58 preguntas se resolvieron de nuevo **sin mirar la clave** (las figuras, leídas en la imagen)
+y se compararon después: **58 de 58 coinciden con la clave**. Se releyeron además todas las
+opciones de las 30 de argumentación: en cada una hay una sola afirmación verdadera.
+
+**Supuesto 1 (conclusión correcta, razón falsa): se mantienen las dos opciones.** En identidades
+#7 la opción D afirma «no por elevar al cuadrado» y que 2x solo se busca en [0, 2π): las dos cosas
+son falsas, y la clave B dice la razón verdadera. En límites #2 la D concluye «no existe» porque
+«queda 0/0», que no basta (x²/x también da 0/0 y su límite existe). Las dos son incorrectas sin
+discusión; lo que piden es leer la razón, que es justo lo que mide una de argumentación. Límites
+#2 está en 1050, por debajo de los 1100 que nombra el encargo para esta forma; se deja así.
+
+**Supuesto 2 (etiquetas):**
+- Identidades #1, opción «sen²(3x) + cos²(3x) = 1»: **cambiada** a
+  `identidad_confundida_con_ecuacion`. Quien la marca como «no identidad» lo más probable es que
+  crea que la pitagórica solo vale con ángulo x, es decir, que la toma por una igualdad que se
+  cumple para algunos valores. La solución se ajustó a esa lectura.
+- Límites #4, `asint_oblicua_sin_diferencia_de_grado`: **se queda**. El catálogo la define como
+  «busca una oblicua aunque los grados sean iguales», que es exactamente lo que dice la opción.
+- Aplicaciones #1, `crece_confundido_con_positiva`: **se queda, con la reserva**. Es la más
+  cercana del subtema, pero el error de la opción (tomar el punto más bajo de f′ como mínimo de f)
+  es «lee la gráfica de f′ como la de f», que el catálogo no tiene. Agregarla es decisión del
+  dueño, porque el catálogo es cerrado.
+
+**Otras correcciones (solo texto de la solución, ninguna clave ni opción cambió):**
+- Rectángulo #10: decía «solo la primera cumple», pero la correcta no es la primera de la lista
+  (y la app puede barajar). Ahora nombra la opción por sus valores.
+- Identidades #3: la explicación de la opción «1» estaba cortada; ahora dice el error completo
+  (1 − sen²x = cos x, sin el cuadrado del coseno, da cos x/cos x = 1).
+
+**Para mirar (sin cambio):** en aplicaciones #5 la gráfica llega hasta x = 15, donde V = 1500 es el
+punto más alto; la trampa es a propósito (`optimo_fuera_del_dominio_fisico`) y el enunciado no dice
+que x < 10: hay que deducirlo de la lámina. Es exigente para 950.
+
+Los bancos no cambian (las soluciones y las etiquetas no van al banco): los generadores con
+`--check`, `validate_bank.py` y `check_encargo_08/03 --final` siguen en OK.
+
 ## Cómo entró al banco
 
 ```bash

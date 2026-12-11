@@ -230,7 +230,7 @@
         "Cateto opuesto a $35°$: $5{,}74$; el otro cateto: $8{,}19$; el otro ángulo: $145°$": "resolucion_angulos_no_suman_90",
         "Cateto opuesto a $35°$: $-4{,}28$; el otro cateto: $-9{,}04$; el otro ángulo: $55°$": "resolucion_calculadora_en_radianes"
       },
-      "solucion": "Los catetos deben ser positivos y menores que la hipotenusa, los agudos sumar 90°, y el cateto opuesto al ángulo menor ser el menor: solo la primera cumple (10·sen 35° ≈ 5,74; 10·cos 35° ≈ 8,19). 10/sen 35° y 10/cos 35° dan catetos mayores que la hipotenusa; 180° − 35° = 145° no es agudo; sen y cos de 35 rad dan −0,43 y −0,90.",
+      "solucion": "Los catetos deben ser positivos y menores que la hipotenusa, los agudos sumar 90°, y el cateto opuesto al ángulo menor ser el menor: solo la de 5,74; 8,19 y 55° cumple (10·sen 35° ≈ 5,74; 10·cos 35° ≈ 8,19). 10/sen 35° y 10/cos 35° dan catetos mayores que la hipotenusa; 180° − 35° = 145° no es agudo; sen y cos de 35 rad dan −0,43 y −0,90.",
       "fuente": "propia"
     },
     {

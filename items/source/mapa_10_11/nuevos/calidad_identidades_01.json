@@ -18,9 +18,9 @@
       "distractores": {
         "$\\tan x \\cos x = \\sin x$": "cociente_tangente_invertido",
         "$\\sqrt{1 - \\cos^2 x} = |\\sin x|$": "pitagorica_raiz_sin_mirar_el_signo",
-        "$\\sin^2(3x) + \\cos^2(3x) = 1$": "cuadrado_de_la_razon_por_dentro"
+        "$\\sin^2(3x) + \\cos^2(3x) = 1$": "identidad_confundida_con_ecuacion"
       },
-      "solucion": "(1 − cos x)(1 + cos x) = 1 − cos²x = sen²x, no sen x: vale en x = π/2 (1 = 1), pero en x = π/6 da 1/4 ≠ 1/2, así que solo se cumple para algunos valores. Las otras tres son identidades: con tan x = cos x/sen x la primera parecería falsa; sin el valor absoluto la segunda fallaría en el III y el IV cuadrante; leer sen²(3x) como sen(9x²) esconde que es la pitagórica con ángulo 3x.",
+      "solucion": "(1 − cos x)(1 + cos x) = 1 − cos²x = sen²x, no sen x: vale en x = π/2 (1 = 1), pero en x = π/6 da 1/4 ≠ 1/2, así que solo se cumple para algunos valores. Las otras tres son identidades: con tan x = cos x/sen x la primera parecería falsa; sin el valor absoluto la segunda fallaría en el III y el IV cuadrante; la tercera es la pitagórica con ángulo 3x: vale para cualquier ángulo, no solo para x.",
       "fuente": "propia"
     },
     {
@@ -66,7 +66,7 @@
         "$1$": "pitagorica_sin_cuadrados",
         "$\\sqrt{1 - \\sin^2 x}$": "pitagorica_raiz_sin_mirar_el_signo"
       },
-      "solucion": "E = 1/cos x − sen²x/cos x = (1 − sen²x)/cos x = cos²x/cos x = cos x, y la tabla coincide (1, 1/2, −1/2). Con tan x = cos x/sen x queda 1/cos x − cos x = sen x tan x, que vale 0 en x = 0; escribir 1 − sen x… = cos x sin cuadrados da 1, que no da 1/2; √(1 − sen²x) = |cos x| daría +1/2 en 2π/3.",
+      "solucion": "E = 1/cos x − sen²x/cos x = (1 − sen²x)/cos x = cos²x/cos x = cos x, y la tabla coincide (1, 1/2, −1/2). Con tan x = cos x/sen x queda 1/cos x − cos x = sen x tan x, que vale 0 en x = 0; escribir 1 − sen²x = cos x (sin el cuadrado del coseno) da cos x/cos x = 1, que en π/3 no da 1/2; √(1 − sen²x) = |cos x| daría +1/2 en 2π/3.",
       "fuente": "propia"
     },
     {
