@@ -1,5 +1,5 @@
 {
- "_nota": "Spec 008 ES: ítems de saber11_matematicas y probabilidad que el planeador asignó (2026-12-11) a un subtema del mapa de Estadística (Implementacion/MAPA_ESTADISTICA_10_11.md). scripts/build_estadistica_bank.py los copia como ES10-/ES11- + id de origen. Demanda: la competencia de Saber 11 (Interpretación → interpretacion, Argumentación → argumentacion; Formulación → modelacion si el modelo no está escrito, rutina si es un cálculo directo); los de probabilidad son rutina salvo los dos problemas de Bayes en contexto.",
+ "_nota": "Spec 008 ES: ítems de saber11_matematicas y probabilidad que el planeador asignó (2026-12-11) a un subtema del mapa de Estadística (Implementacion/MAPA_ESTADISTICA_10_11.md). scripts/build_estadistica_bank.py los copia como ES10-/ES11- + id de origen. Demanda: la competencia de Saber 11 (Interpretación → interpretacion, Argumentación → argumentacion; Formulación → modelacion si el modelo no está escrito, rutina si es un cálculo directo); los de probabilidad son rutina salvo los dos problemas de Bayes en contexto. Una fila puede llevar \"ajustes\" (content, options, correct_option, difficulty) con su \"motivo\": la copia los toma y el curso de origen no cambia (revisión de copias, 2026-12-11). Las copias de probabilidad barajan sus opciones con semilla de su id.",
  "items": {
   "S11-0291f25048": {
    "curso": "saber11_matematicas",
@@ -34,7 +34,8 @@
   "S11-2839f03559": {
    "curso": "saber11_matematicas",
    "id_mapa": "E10.D2",
-   "demanda": "interpretacion"
+   "demanda": "rutina",
+   "motivo": "demanda: restar el mayor y el menor es un cálculo directo (rutina), no interpretación"
   },
   "S11-45627d12bc": {
    "curso": "saber11_matematicas",
@@ -113,7 +114,7 @@
   },
   "S11-9a194d7398": {
    "curso": "saber11_matematicas",
-   "id_mapa": "E11.R2",
+   "id_mapa": "E10.D2",
    "demanda": "modelacion"
   },
   "S11-9a4acb1ae0": {
@@ -127,11 +128,6 @@
    "demanda": "argumentacion"
   },
   "S11-a7fecf5f93": {
-   "curso": "saber11_matematicas",
-   "id_mapa": "E11.E2",
-   "demanda": "interpretacion"
-  },
-  "S11-aa4f188e20": {
    "curso": "saber11_matematicas",
    "id_mapa": "E11.E2",
    "demanda": "interpretacion"
@@ -163,17 +159,12 @@
   },
   "S11-dc9ec61605": {
    "curso": "saber11_matematicas",
-   "id_mapa": "E10.M2",
+   "id_mapa": "E10.M1",
    "demanda": "interpretacion"
   },
   "S11-e5210a9252": {
    "curso": "saber11_matematicas",
    "id_mapa": "E11.T4",
-   "demanda": "modelacion"
-  },
-  "S11-e679a49dc1": {
-   "curso": "saber11_matematicas",
-   "id_mapa": "E11.E2",
    "demanda": "modelacion"
   },
   "S11-edc9ffb363": {
@@ -224,7 +215,16 @@
   "qpb11": {
    "curso": "probabilidad",
    "id_mapa": "E10.P4",
-   "demanda": "rutina"
+   "demanda": "rutina",
+   "ajustes": {
+    "options": [
+     "$P(A) + P(B)$",
+     "$P(A) \\cdot P(B)$",
+     "$1 - P(A) - P(B)$",
+     "$P(A) - P(B)$"
+    ]
+   },
+   "motivo": "la opción $P(A)+P(B)-P(A\\cap B)$ también era correcta (si son excluyentes, $P(A\\cap B)=0$)"
   },
   "qpb12": {
    "curso": "probabilidad",
@@ -234,12 +234,34 @@
   "qpb13": {
    "curso": "probabilidad",
    "id_mapa": "E10.P4",
-   "demanda": "rutina"
+   "demanda": "rutina",
+   "ajustes": {
+    "content": "Si $P(A) = 0{,}3$ y $P(B) = 0{,}4$ y $A$, $B$ son mutuamente excluyentes, entonces $P(A \\cup B) =$",
+    "options": [
+     "$0{,}7$",
+     "$0{,}12$",
+     "$0{,}58$",
+     "$1$"
+    ],
+    "correct_option": "$0{,}7$"
+   },
+   "motivo": "coma decimal"
   },
   "qpb14": {
    "curso": "probabilidad",
    "id_mapa": "E10.P4",
-   "demanda": "rutina"
+   "demanda": "rutina",
+   "ajustes": {
+    "content": "Si $P(A) = 0{,}5$, $P(B) = 0{,}4$ y $P(A \\cap B) = 0{,}2$, entonces $P(A \\cup B) =$",
+    "options": [
+     "$0{,}7$",
+     "$0{,}9$",
+     "$0{,}2$",
+     "$0{,}5$"
+    ],
+    "correct_option": "$0{,}7$"
+   },
+   "motivo": "coma decimal"
   },
   "qpb15": {
    "curso": "probabilidad",
@@ -309,7 +331,17 @@
   "qpb27": {
    "curso": "probabilidad",
    "id_mapa": "E11.T1",
-   "demanda": "rutina"
+   "demanda": "rutina",
+   "ajustes": {
+    "options": [
+     "$\\frac{11!}{4!\\,4!\\,2!}$",
+     "$11!$",
+     "$\\frac{11!}{4!}$",
+     "$\\frac{11!}{2!\\,4!}$"
+    ],
+    "correct_option": "$\\frac{11!}{4!\\,4!\\,2!}$"
+   },
+   "motivo": "la clave era la única opción en número y las otras en fórmula (delataba la clave)"
   },
   "qpb28": {
    "curso": "probabilidad",
@@ -319,12 +351,25 @@
   "qpb29": {
    "curso": "probabilidad",
    "id_mapa": "E11.T1",
-   "demanda": "rutina"
+   "demanda": "rutina",
+   "ajustes": {
+    "content": "¿De cuántas formas se pueden repartir 5 libros distintos en 3 estantes si solo importa en qué estante queda cada libro (no el orden dentro del estante)?"
+   },
+   "motivo": "clave equivocada: si importa el orden en cada estante son $2520$ formas, no $3^5$; se pide solo a qué estante va cada libro"
   },
   "qpb3": {
    "curso": "probabilidad",
    "id_mapa": "E10.P1",
-   "demanda": "rutina"
+   "demanda": "rutina",
+   "ajustes": {
+    "options": [
+     "$1$",
+     "$\\infty$",
+     "$100$",
+     "$0{,}5$"
+    ]
+   },
+   "motivo": "coma decimal"
   },
   "qpb31": {
    "curso": "probabilidad",
@@ -334,7 +379,18 @@
   "qpb32": {
    "curso": "probabilidad",
    "id_mapa": "E11.P1",
-   "demanda": "rutina"
+   "demanda": "rutina",
+   "ajustes": {
+    "content": "Si $P(A) = 0{,}7$, $P(B) = 0{,}5$ y $P(A \\cap B) = 0{,}3$, entonces $P(A|B) =$",
+    "options": [
+     "$0{,}6$",
+     "$0{,}7$",
+     "$0{,}3$",
+     "$0{,}5$"
+    ],
+    "correct_option": "$0{,}6$"
+   },
+   "motivo": "con $P(A)=0{,}6$ quien confunde $P(A|B)$ con $P(A)$ acertaba; coma decimal"
   },
   "qpb33": {
    "curso": "probabilidad",
@@ -349,7 +405,18 @@
   "qpb35": {
    "curso": "probabilidad",
    "id_mapa": "E11.P2",
-   "demanda": "rutina"
+   "demanda": "rutina",
+   "ajustes": {
+    "content": "Si $A$ y $B$ son independientes con $P(A) = 0{,}4$ y $P(B) = 0{,}3$, entonces $P(A \\cap B) =$",
+    "options": [
+     "$0{,}12$",
+     "$0{,}7$",
+     "$0{,}58$",
+     "$0{,}1$"
+    ],
+    "correct_option": "$0{,}12$"
+   },
+   "motivo": "coma decimal"
   },
   "qpb36": {
    "curso": "probabilidad",
@@ -359,7 +426,19 @@
   "qpb37": {
    "curso": "probabilidad",
    "id_mapa": "E11.P2",
-   "demanda": "rutina"
+   "demanda": "argumentacion",
+   "ajustes": {
+    "content": "Dos eventos $A$ y $B$, con $P(A) > 0$ y $P(B) > 0$, son mutuamente excluyentes. ¿Pueden ser independientes?",
+    "options": [
+     "No: si ocurre $A$, ya no puede ocurrir $B$, así que $P(B|A) = 0 \\neq P(B)$.",
+     "Sí: excluyentes e independientes significan lo mismo.",
+     "Sí, siempre que $P(A) = P(B)$.",
+     "Solo si $P(A) + P(B) = 1$."
+    ],
+    "correct_option": "No: si ocurre $A$, ya no puede ocurrir $B$, así que $P(B|A) = 0 \\neq P(B)$.",
+    "difficulty": 1000
+   },
+   "motivo": "redacción ambigua y distractores sin sentido; ahora pide la razón"
   },
   "qpb38": {
    "curso": "probabilidad",
@@ -379,22 +458,64 @@
   "qpb40": {
    "curso": "probabilidad",
    "id_mapa": "E11.P1",
-   "demanda": "modelacion"
+   "demanda": "modelacion",
+   "ajustes": {
+    "content": "Una enfermedad afecta al $1\\,\\%$ de la población. Un examen da positivo en el $99\\,\\%$ de los enfermos y da negativo en el $95\\,\\%$ de los sanos. Si una persona da positivo, ¿cuál es, aproximadamente, la probabilidad de que esté enferma?",
+    "options": [
+     "$\\approx 16{,}7\\,\\%$",
+     "$\\approx 99\\,\\%$",
+     "$\\approx 95\\,\\%$",
+     "$\\approx 50\\,\\%$"
+    ],
+    "correct_option": "$\\approx 16{,}7\\,\\%$",
+    "difficulty": 1450
+   },
+   "motivo": "«sensibilidad» y «especificidad» no son de 11.°; coma decimal; 1200 era bajo para un Bayes en contexto (el de Saber 11 está en 1600)"
   },
   "qpb41": {
    "curso": "probabilidad",
    "id_mapa": "E11.P1",
-   "demanda": "modelacion"
+   "demanda": "modelacion",
+   "ajustes": {
+    "content": "Tres fábricas producen el $30\\,\\%$, el $45\\,\\%$ y el $25\\,\\%$ de los productos. Sus tasas de defectos son $2\\,\\%$, $3\\,\\%$ y $2\\,\\%$, respectivamente. Si se elige al azar un producto defectuoso, ¿cuál es la probabilidad de que venga de la fábrica 2?",
+    "options": [
+     "$\\approx 55{,}1\\,\\%$",
+     "$45\\,\\%$",
+     "$3\\,\\%$",
+     "$\\approx 33{,}3\\,\\%$"
+    ],
+    "correct_option": "$\\approx 55{,}1\\,\\%$",
+    "difficulty": 1350
+   },
+   "motivo": "la opción correcta era la única con la cuenta escrita (delataba la clave); coma decimal"
   },
   "qpb42": {
    "curso": "probabilidad",
    "id_mapa": "E11.T3",
-   "demanda": "rutina"
+   "demanda": "rutina",
+   "ajustes": {
+    "options": [
+     "$\\frac{5}{14}$",
+     "$\\frac{25}{64}$",
+     "$\\frac{5}{16}$",
+     "$\\frac{1}{4}$"
+    ]
+   },
+   "motivo": "la opción $\\frac{10}{28}$ es igual a la clave $\\frac{5}{14}$: había dos respuestas correctas"
   },
   "qpb43": {
    "curso": "probabilidad",
    "id_mapa": "E11.T3",
-   "demanda": "rutina"
+   "demanda": "rutina",
+   "ajustes": {
+    "options": [
+     "$\\frac{25}{64}$",
+     "$\\frac{5}{14}$",
+     "$\\frac{5}{8}$",
+     "$\\frac{15}{64}$"
+    ]
+   },
+   "motivo": "dos distractores valían lo mismo ($\\frac{5}{8} = \\frac{10}{16}$)"
   },
   "qpb44": {
    "curso": "probabilidad",
@@ -436,16 +557,6 @@
    "id_mapa": "E11.P3",
    "demanda": "rutina"
   },
-  "qpb51": {
-   "curso": "probabilidad",
-   "id_mapa": "E11.P3",
-   "demanda": "rutina"
-  },
-  "qpb53": {
-   "curso": "probabilidad",
-   "id_mapa": "E11.P3",
-   "demanda": "rutina"
-  },
   "qpb54": {
    "curso": "probabilidad",
    "id_mapa": "E11.P3",
@@ -454,7 +565,16 @@
   "qpb58": {
    "curso": "probabilidad",
    "id_mapa": "E11.P4",
-   "demanda": "rutina"
+   "demanda": "rutina",
+   "ajustes": {
+    "options": [
+     "$\\binom{n}{k} p^k (1-p)^{n-k}$",
+     "$\\frac{n!}{k!} p^k$",
+     "$p^k (1-p)^{n-k}$",
+     "$\\binom{n}{k} p^{n-k} (1-p)^{k}$"
+    ]
+   },
+   "motivo": "el distractor usaba $q$ sin definirla"
   },
   "qpb59": {
    "curso": "probabilidad",
@@ -479,12 +599,27 @@
   "qpb79": {
    "curso": "probabilidad",
    "id_mapa": "E11.P4",
-   "demanda": "rutina"
+   "demanda": "rutina",
+   "ajustes": {
+    "content": "La gráfica de una distribución normal tiene forma de:"
+   },
+   "motivo": "«función de densidad» no es vocabulario de 11.°"
   },
   "qpb8": {
    "curso": "probabilidad",
    "id_mapa": "E10.P2",
-   "demanda": "rutina"
+   "demanda": "rutina",
+   "ajustes": {
+    "content": "En el enfoque frecuencial, ¿con qué se estima la probabilidad de un evento $A$ si el experimento se repite $n$ veces y $A$ ocurre $n_A$ veces?",
+    "options": [
+     "Con la frecuencia relativa $\\frac{n_A}{n}$, cuando $n$ es grande",
+     "Con $\\frac{1}{n}$",
+     "Con $\\frac{n}{n_A}$",
+     "Con el producto $n_A \\cdot n$"
+    ],
+    "correct_option": "Con la frecuencia relativa $\\frac{n_A}{n}$, cuando $n$ es grande"
+   },
+   "motivo": "10.° no ha visto límites: la frecuencia relativa se dice con palabras"
   },
   "qpb80": {
    "curso": "probabilidad",
@@ -494,22 +629,47 @@
   "qpb83": {
    "curso": "probabilidad",
    "id_mapa": "E11.P4",
-   "demanda": "rutina"
+   "demanda": "rutina",
+   "ajustes": {
+    "options": [
+     "$68\\,\\%$",
+     "$95\\,\\%$",
+     "$99{,}7\\,\\%$",
+     "$50\\,\\%$"
+    ],
+    "correct_option": "$68\\,\\%$"
+   },
+   "motivo": "coma decimal"
   },
   "qpb84": {
    "curso": "probabilidad",
    "id_mapa": "E11.P4",
-   "demanda": "rutina"
+   "demanda": "rutina",
+   "ajustes": {
+    "options": [
+     "$95\\,\\%$",
+     "$68\\,\\%$",
+     "$99{,}7\\,\\%$",
+     "$90\\,\\%$"
+    ],
+    "correct_option": "$95\\,\\%$"
+   },
+   "motivo": "coma decimal"
   },
   "qpb85": {
    "curso": "probabilidad",
    "id_mapa": "E11.P4",
-   "demanda": "rutina"
-  },
-  "qpb89": {
-   "curso": "probabilidad",
-   "id_mapa": "E11.R3",
-   "demanda": "rutina"
+   "demanda": "rutina",
+   "ajustes": {
+    "options": [
+     "$99{,}7\\,\\%$",
+     "$95\\,\\%$",
+     "$68\\,\\%$",
+     "$100\\,\\%$"
+    ],
+    "correct_option": "$99{,}7\\,\\%$"
+   },
+   "motivo": "coma decimal"
   },
   "qpb9": {
    "curso": "probabilidad",

@@ -56,7 +56,7 @@
         "content": "Un colegio tiene $900$ estudiantes. Para estudiar sus hábitos de transporte se eligen al azar $90$ de la lista completa y se les encuesta. ¿Cuál es la muestra del estudio?",
         "difficulty": 850,
         "topic": "Población, muestra y lectura de datos",
-        "subtopic": "métodos de muestreo",
+        "subtopic": "población, muestra y variables",
         "options": [
             "Los $900$ estudiantes del colegio.",
             "Los medios de transporte disponibles.",
@@ -82,7 +82,7 @@
         ],
         "correct_option": "$7$ minutos",
         "tags": [
-            "Interpretación"
+            "Rutina"
         ]
     },
     {
@@ -361,6 +361,23 @@
         ]
     },
     {
+        "id": "ES10-S11-9a194d7398",
+        "content": "Dos rutas registraron 10 entregas cada una. En la primera el tiempo medio fue 20 min y en la segunda 30 min. En ambas, la varianza fue $4$ min$^2$, definida como el promedio de los cuadrados de las diferencias respecto a su propia media. ¿Cuál es la varianza de los 20 tiempos juntos?",
+        "difficulty": 1550,
+        "topic": "Posición y dispersión",
+        "subtopic": "rango, varianza y desviación estándar",
+        "options": [
+            "$33$ min$^2$",
+            "$29$ min$^2$",
+            "$4$ min$^2$",
+            "$25$ min$^2$"
+        ],
+        "correct_option": "$29$ min$^2$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
         "id": "ES10-S11-20baa5c34a",
         "content": "Un centro cultural registró 100 visitas en marzo y 110 en abril. La gráfica inicia el eje vertical en 90. Un estudiante concluye: «La barra de abril mide el doble, así que las visitas aumentaron $100\\,\\%$». ¿Qué evaluación es correcta?",
         "difficulty": 1250,
@@ -437,9 +454,9 @@
         "subtopic": "espacio muestral y probabilidad clásica",
         "options": [
             "$\\frac{1}{6}$",
-            "$\\frac{1}{4}$",
+            "$\\frac{1}{2}$",
             "$\\frac{1}{3}$",
-            "$\\frac{1}{2}$"
+            "$\\frac{1}{4}$"
         ],
         "correct_option": "$\\frac{1}{6}$",
         "tags": [
@@ -453,9 +470,9 @@
         "topic": "Probabilidad y experimentos aleatorios",
         "subtopic": "espacio muestral y probabilidad clásica",
         "options": [
-            "$\\frac{1}{2}$",
             "$\\frac{1}{3}$",
             "$1$",
+            "$\\frac{1}{2}$",
             "$0$"
         ],
         "correct_option": "$\\frac{1}{2}$",
@@ -470,10 +487,10 @@
         "topic": "Probabilidad y experimentos aleatorios",
         "subtopic": "espacio muestral y probabilidad clásica",
         "options": [
-            "$1$",
             "$\\infty$",
+            "$0{,}5$",
             "$100$",
-            "$0.5$"
+            "$1$"
         ],
         "correct_option": "$1$",
         "tags": [
@@ -487,10 +504,10 @@
         "topic": "Probabilidad y experimentos aleatorios",
         "subtopic": "espacio muestral y probabilidad clásica",
         "options": [
-            "$1$",
-            "$0$",
             "$\\frac{1}{2}$",
-            "Depende del experimento"
+            "Depende del experimento",
+            "$1$",
+            "$0$"
         ],
         "correct_option": "$1$",
         "tags": [
@@ -504,9 +521,9 @@
         "topic": "Probabilidad y experimentos aleatorios",
         "subtopic": "espacio muestral y probabilidad clásica",
         "options": [
+            "$\\frac{1}{2}$",
             "$0$",
             "$1$",
-            "$\\frac{1}{2}$",
             "Indefinida"
         ],
         "correct_option": "$0$",
@@ -521,10 +538,10 @@
         "topic": "Probabilidad y experimentos aleatorios",
         "subtopic": "unión, complemento y diagramas de Venn",
         "options": [
-            "$1 - P(A)$",
             "$P(A)$",
+            "$P(A) - 1$",
             "$\\frac{1}{P(A)}$",
-            "$P(A) - 1$"
+            "$1 - P(A)$"
         ],
         "correct_option": "$1 - P(A)$",
         "tags": [
@@ -538,10 +555,10 @@
         "topic": "Probabilidad y experimentos aleatorios",
         "subtopic": "espacio muestral y probabilidad clásica",
         "options": [
-            "$\\frac{\\text{casos favorables}}{\\text{casos posibles}}$",
             "$\\frac{\\text{casos posibles}}{\\text{casos favorables}}$",
-            "$\\text{casos favorables} \\times \\text{casos posibles}$",
-            "$1 - \\frac{\\text{casos favorables}}{\\text{casos posibles}}$"
+            "$\\frac{\\text{casos favorables}}{\\text{casos posibles}}$",
+            "$1 - \\frac{\\text{casos favorables}}{\\text{casos posibles}}$",
+            "$\\text{casos favorables} \\times \\text{casos posibles}$"
         ],
         "correct_option": "$\\frac{\\text{casos favorables}}{\\text{casos posibles}}$",
         "tags": [
@@ -550,17 +567,17 @@
     },
     {
         "id": "ES10-qpb8",
-        "content": "En el enfoque frecuentista, $P(A) =$",
+        "content": "En el enfoque frecuencial, ¿con qué se estima la probabilidad de un evento $A$ si el experimento se repite $n$ veces y $A$ ocurre $n_A$ veces?",
         "difficulty": 700,
         "topic": "Probabilidad y experimentos aleatorios",
         "subtopic": "probabilidad frecuencial y simulación",
         "options": [
-            "$\\lim_{n \\to \\infty} \\frac{n_A}{n}$",
-            "$\\frac{1}{n}$",
-            "$\\frac{n}{n_A}$",
-            "$n_A \\cdot n$"
+            "Con $\\frac{n}{n_A}$",
+            "Con la frecuencia relativa $\\frac{n_A}{n}$, cuando $n$ es grande",
+            "Con el producto $n_A \\cdot n$",
+            "Con $\\frac{1}{n}$"
         ],
-        "correct_option": "$\\lim_{n \\to \\infty} \\frac{n_A}{n}$",
+        "correct_option": "Con la frecuencia relativa $\\frac{n_A}{n}$, cuando $n$ es grande",
         "tags": [
             "Rutina"
         ]
@@ -572,9 +589,9 @@
         "topic": "Probabilidad y experimentos aleatorios",
         "subtopic": "probabilidad frecuencial y simulación",
         "options": [
+            "Uno",
             "La probabilidad teórica",
             "Cero",
-            "Uno",
             "La media aritmética"
         ],
         "correct_option": "La probabilidad teórica",
@@ -590,9 +607,9 @@
         "subtopic": "unión, complemento y diagramas de Venn",
         "options": [
             "$P(A) + P(B)$",
+            "$P(A) - P(B)$",
             "$P(A) \\cdot P(B)$",
-            "$P(A) + P(B) - P(A \\cap B)$",
-            "$P(A) - P(B)$"
+            "$1 - P(A) - P(B)$"
         ],
         "correct_option": "$P(A) + P(B)$",
         "tags": [
@@ -607,9 +624,9 @@
         "subtopic": "unión, complemento y diagramas de Venn",
         "options": [
             "$P(A) + P(B) - P(A \\cap B)$",
-            "$P(A) + P(B)$",
             "$P(A) \\cdot P(B)$",
-            "$P(A) + P(B) + P(A \\cap B)$"
+            "$P(A) + P(B) + P(A \\cap B)$",
+            "$P(A) + P(B)$"
         ],
         "correct_option": "$P(A) + P(B) - P(A \\cap B)$",
         "tags": [
@@ -618,34 +635,34 @@
     },
     {
         "id": "ES10-qpb13",
-        "content": "Si $P(A) = 0.3$ y $P(B) = 0.4$ y $A$, $B$ son mutuamente excluyentes, entonces $P(A \\cup B) =$",
+        "content": "Si $P(A) = 0{,}3$ y $P(B) = 0{,}4$ y $A$, $B$ son mutuamente excluyentes, entonces $P(A \\cup B) =$",
         "difficulty": 700,
         "topic": "Probabilidad y experimentos aleatorios",
         "subtopic": "unión, complemento y diagramas de Venn",
         "options": [
-            "$0.7$",
-            "$0.12$",
-            "$0.58$",
-            "$1$"
+            "$0{,}12$",
+            "$1$",
+            "$0{,}58$",
+            "$0{,}7$"
         ],
-        "correct_option": "$0.7$",
+        "correct_option": "$0{,}7$",
         "tags": [
             "Rutina"
         ]
     },
     {
         "id": "ES10-qpb14",
-        "content": "Si $P(A) = 0.5$, $P(B) = 0.4$, $P(A \\cap B) = 0.2$, entonces $P(A \\cup B) =$",
+        "content": "Si $P(A) = 0{,}5$, $P(B) = 0{,}4$ y $P(A \\cap B) = 0{,}2$, entonces $P(A \\cup B) =$",
         "difficulty": 780,
         "topic": "Probabilidad y experimentos aleatorios",
         "subtopic": "unión, complemento y diagramas de Venn",
         "options": [
-            "$0.7$",
-            "$0.9$",
-            "$0.2$",
-            "$0.5$"
+            "$0{,}7$",
+            "$0{,}2$",
+            "$0{,}5$",
+            "$0{,}9$"
         ],
-        "correct_option": "$0.7$",
+        "correct_option": "$0{,}7$",
         "tags": [
             "Rutina"
         ]
@@ -674,10 +691,10 @@
         "topic": "Probabilidad y experimentos aleatorios",
         "subtopic": "conteo básico",
         "options": [
+            "$720$",
             "$120$",
-            "$25$",
             "$60$",
-            "$720$"
+            "$25$"
         ],
         "correct_option": "$120$",
         "tags": [
@@ -691,8 +708,8 @@
         "topic": "Probabilidad y experimentos aleatorios",
         "subtopic": "espacio muestral y probabilidad clásica",
         "options": [
-            "$\\frac{1}{6}$",
             "$\\frac{1}{12}$",
+            "$\\frac{1}{6}$",
             "$\\frac{7}{36}$",
             "$\\frac{1}{7}$"
         ],
@@ -708,9 +725,9 @@
         "topic": "Probabilidad y experimentos aleatorios",
         "subtopic": "espacio muestral y probabilidad clásica",
         "options": [
-            "$36$",
-            "$12$",
             "$6$",
+            "$12$",
+            "$36$",
             "$24$"
         ],
         "correct_option": "$36$",
@@ -725,10 +742,10 @@
         "topic": "Probabilidad y experimentos aleatorios",
         "subtopic": "espacio muestral y probabilidad clásica",
         "options": [
-            "$\\frac{1}{13}$",
             "$\\frac{1}{52}$",
-            "$\\frac{4}{13}$",
-            "$\\frac{1}{4}$"
+            "$\\frac{1}{4}$",
+            "$\\frac{1}{13}$",
+            "$\\frac{4}{13}$"
         ],
         "correct_option": "$\\frac{1}{13}$",
         "tags": [
@@ -742,10 +759,10 @@
         "topic": "Probabilidad y experimentos aleatorios",
         "subtopic": "unión, complemento y diagramas de Venn",
         "options": [
-            "$1 - \\left(\\frac{5}{6}\\right)^4$",
-            "$4 \\cdot \\frac{1}{6}$",
             "$\\left(\\frac{1}{6}\\right)^4$",
-            "$\\frac{4}{6}$"
+            "$\\frac{4}{6}$",
+            "$1 - \\left(\\frac{5}{6}\\right)^4$",
+            "$4 \\cdot \\frac{1}{6}$"
         ],
         "correct_option": "$1 - \\left(\\frac{5}{6}\\right)^4$",
         "tags": [
