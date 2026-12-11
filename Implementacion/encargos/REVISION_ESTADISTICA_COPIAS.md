@@ -56,10 +56,11 @@ quitadas y la que cambió de curso quedan retiradas en 11.° con su id (FR-011).
 Todo subtema sigue con ≥ 3 ítems, ≥ 2 de 1100 o más y como máximo la mitad de rutina (los tests lo
 exigen).
 
-## Para el curso «Probabilidad» (no se tocó)
+## Curso «Probabilidad» (corregido después)
 
-Los errores de qpb29, qpb11, qpb42 y qpb43 siguen en `items/bank/probabilidad.json`, y allí todas
-las preguntas tienen la clave en la opción A. Conviene corregirlos en ese curso aparte.
+Los errores de qpb29, qpb11, qpb42 y qpb43 se corrigieron también en `items/bank/probabilidad.json`,
+y sus 100 preguntas tienen ahora las opciones en un orden sacado de su id (antes la clave era
+siempre la A). Las copias de esos cuatro ya no necesitan `ajustes`.
 
 ## Revisadas sin cambios
 

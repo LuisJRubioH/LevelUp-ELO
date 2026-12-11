@@ -31,9 +31,9 @@ ESTADISTICA_10_COURSE = MapCourse(ESTADISTICA_10, "10", "ES10-", "items/assets/e
 ESTADISTICA_11_COURSE = MapCourse(ESTADISTICA_11, "11", "ES11-", "items/assets/estadistica")
 COURSES = (ESTADISTICA_10_COURSE, ESTADISTICA_11_COURSE)
 SOURCE_COURSES = ("saber11_matematicas", "probabilidad")
-# `probabilidad` writes its right answer first in every item, and practice shows the options as
-# stored: its copies take their options in an order drawn from the copy's id (stable, never «A»
-# for all). Saber 11 already varies the place of its key.
+# Practice shows the options as stored, and `probabilidad` (and the options a row's `ajustes`
+# rewrite) used to put the right answer first: its copies take their options in an order drawn from
+# the copy's id (stable, never «A» for all). Saber 11 already varies the place of its key.
 SHUFFLED_SOURCES = ("probabilidad",)
 
 # The map's ids: one letter per topic, in the map's order; the number is the subtopic's place.

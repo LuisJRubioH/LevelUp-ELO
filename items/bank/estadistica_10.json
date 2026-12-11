@@ -453,8 +453,8 @@
         "topic": "Probabilidad y experimentos aleatorios",
         "subtopic": "espacio muestral y probabilidad clásica",
         "options": [
-            "$\\frac{1}{6}$",
             "$\\frac{1}{2}$",
+            "$\\frac{1}{6}$",
             "$\\frac{1}{3}$",
             "$\\frac{1}{4}$"
         ],
@@ -504,9 +504,9 @@
         "topic": "Probabilidad y experimentos aleatorios",
         "subtopic": "espacio muestral y probabilidad clásica",
         "options": [
-            "$\\frac{1}{2}$",
-            "Depende del experimento",
             "$1$",
+            "Depende del experimento",
+            "$\\frac{1}{2}$",
             "$0$"
         ],
         "correct_option": "$1$",
@@ -521,9 +521,9 @@
         "topic": "Probabilidad y experimentos aleatorios",
         "subtopic": "espacio muestral y probabilidad clásica",
         "options": [
-            "$\\frac{1}{2}$",
             "$0$",
             "$1$",
+            "$\\frac{1}{2}$",
             "Indefinida"
         ],
         "correct_option": "$0$",
@@ -538,10 +538,10 @@
         "topic": "Probabilidad y experimentos aleatorios",
         "subtopic": "unión, complemento y diagramas de Venn",
         "options": [
-            "$P(A)$",
+            "$1 - P(A)$",
             "$P(A) - 1$",
             "$\\frac{1}{P(A)}$",
-            "$1 - P(A)$"
+            "$P(A)$"
         ],
         "correct_option": "$1 - P(A)$",
         "tags": [
@@ -555,10 +555,10 @@
         "topic": "Probabilidad y experimentos aleatorios",
         "subtopic": "espacio muestral y probabilidad clásica",
         "options": [
-            "$\\frac{\\text{casos posibles}}{\\text{casos favorables}}$",
-            "$\\frac{\\text{casos favorables}}{\\text{casos posibles}}$",
+            "$\\text{casos favorables} \\times \\text{casos posibles}$",
             "$1 - \\frac{\\text{casos favorables}}{\\text{casos posibles}}$",
-            "$\\text{casos favorables} \\times \\text{casos posibles}$"
+            "$\\frac{\\text{casos favorables}}{\\text{casos posibles}}$",
+            "$\\frac{\\text{casos posibles}}{\\text{casos favorables}}$"
         ],
         "correct_option": "$\\frac{\\text{casos favorables}}{\\text{casos posibles}}$",
         "tags": [
@@ -589,10 +589,10 @@
         "topic": "Probabilidad y experimentos aleatorios",
         "subtopic": "probabilidad frecuencial y simulación",
         "options": [
-            "Uno",
-            "La probabilidad teórica",
             "Cero",
-            "La media aritmética"
+            "La probabilidad teórica",
+            "La media aritmética",
+            "Uno"
         ],
         "correct_option": "La probabilidad teórica",
         "tags": [
@@ -606,10 +606,10 @@
         "topic": "Probabilidad y experimentos aleatorios",
         "subtopic": "unión, complemento y diagramas de Venn",
         "options": [
-            "$P(A) + P(B)$",
-            "$P(A) - P(B)$",
+            "$1 - P(A) - P(B)$",
             "$P(A) \\cdot P(B)$",
-            "$1 - P(A) - P(B)$"
+            "$P(A) + P(B)$",
+            "$P(A) - P(B)$"
         ],
         "correct_option": "$P(A) + P(B)$",
         "tags": [
@@ -623,10 +623,10 @@
         "topic": "Probabilidad y experimentos aleatorios",
         "subtopic": "unión, complemento y diagramas de Venn",
         "options": [
-            "$P(A) + P(B) - P(A \\cap B)$",
-            "$P(A) \\cdot P(B)$",
             "$P(A) + P(B) + P(A \\cap B)$",
-            "$P(A) + P(B)$"
+            "$P(A) + P(B)$",
+            "$P(A) + P(B) - P(A \\cap B)$",
+            "$P(A) \\cdot P(B)$"
         ],
         "correct_option": "$P(A) + P(B) - P(A \\cap B)$",
         "tags": [
@@ -674,10 +674,10 @@
         "topic": "Probabilidad y experimentos aleatorios",
         "subtopic": "conteo básico",
         "options": [
-            "$n_1 \\cdot n_2 \\cdots n_k$",
-            "$n_1 + n_2 + \\cdots + n_k$",
             "$n_1^k$",
-            "$k \\cdot n_1$"
+            "$n_1 \\cdot n_2 \\cdots n_k$",
+            "$k \\cdot n_1$",
+            "$n_1 + n_2 + \\cdots + n_k$"
         ],
         "correct_option": "$n_1 \\cdot n_2 \\cdots n_k$",
         "tags": [
@@ -691,10 +691,10 @@
         "topic": "Probabilidad y experimentos aleatorios",
         "subtopic": "conteo básico",
         "options": [
-            "$720$",
-            "$120$",
             "$60$",
-            "$25$"
+            "$25$",
+            "$120$",
+            "$720$"
         ],
         "correct_option": "$120$",
         "tags": [
@@ -708,10 +708,10 @@
         "topic": "Probabilidad y experimentos aleatorios",
         "subtopic": "espacio muestral y probabilidad clásica",
         "options": [
-            "$\\frac{1}{12}$",
-            "$\\frac{1}{6}$",
+            "$\\frac{1}{7}$",
             "$\\frac{7}{36}$",
-            "$\\frac{1}{7}$"
+            "$\\frac{1}{6}$",
+            "$\\frac{1}{12}$"
         ],
         "correct_option": "$\\frac{1}{6}$",
         "tags": [
@@ -725,8 +725,8 @@
         "topic": "Probabilidad y experimentos aleatorios",
         "subtopic": "espacio muestral y probabilidad clásica",
         "options": [
-            "$6$",
             "$12$",
+            "$6$",
             "$36$",
             "$24$"
         ],
@@ -742,10 +742,10 @@
         "topic": "Probabilidad y experimentos aleatorios",
         "subtopic": "espacio muestral y probabilidad clásica",
         "options": [
+            "$\\frac{4}{13}$",
             "$\\frac{1}{52}$",
             "$\\frac{1}{4}$",
-            "$\\frac{1}{13}$",
-            "$\\frac{4}{13}$"
+            "$\\frac{1}{13}$"
         ],
         "correct_option": "$\\frac{1}{13}$",
         "tags": [
@@ -759,10 +759,10 @@
         "topic": "Probabilidad y experimentos aleatorios",
         "subtopic": "unión, complemento y diagramas de Venn",
         "options": [
+            "$4 \\cdot \\frac{1}{6}$",
             "$\\left(\\frac{1}{6}\\right)^4$",
             "$\\frac{4}{6}$",
-            "$1 - \\left(\\frac{5}{6}\\right)^4$",
-            "$4 \\cdot \\frac{1}{6}$"
+            "$1 - \\left(\\frac{5}{6}\\right)^4$"
         ],
         "correct_option": "$1 - \\left(\\frac{5}{6}\\right)^4$",
         "tags": [
