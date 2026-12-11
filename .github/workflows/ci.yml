@@ -60,6 +60,11 @@ jobs:
       - name: Bancos Semillero 10.° y 11.° iguales a su generador
         run: python scripts/build_semillero_bank.py --check
 
+      # Spec 008 FR-104 (delivery ES): the banks of Estadística 10.° and 11.° are their
+      # generator's output.
+      - name: Bancos de Estadística 10.° y 11.° iguales a su generador
+        run: python scripts/build_estadistica_bank.py --check
+
       # Spec 008 FR-011 (D4, O-V5): the id manifest only grows. Skipped when the base has no
       # manifest (the pull request that introduces it).
       - name: Manifiesto de ids solo crece

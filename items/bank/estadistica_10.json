@@ -1,0 +1,1758 @@
+[
+    {
+        "id": "ES10-S11-b9d420101d",
+        "content": "La gráfica muestra los kilogramos de material reciclable recogidos por un barrio durante cuatro días. ¿Cuántos kilogramos más se recogieron el jueves que el martes?",
+        "difficulty": 800,
+        "topic": "Población, muestra y lectura de datos",
+        "subtopic": "tablas de frecuencia y gráficos",
+        "options": [
+            "$7$ kg",
+            "$10$ kg",
+            "$13$ kg",
+            "$43$ kg"
+        ],
+        "correct_option": "$7$ kg",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/saber11/estadistica_01_01.webp"
+    },
+    {
+        "id": "ES10-S11-bdccfc6e0b",
+        "content": "Diez personas registran los libros leídos en un mes: tres leyeron $2$ libros, cinco leyeron $4$ y dos leyeron $6$. ¿Cuál es la mediana del número de libros leídos?",
+        "difficulty": 1000,
+        "topic": "Medidas de tendencia central",
+        "subtopic": "media, mediana y moda",
+        "options": [
+            "$5$",
+            "$4$",
+            "$3$",
+            "$3{,}8$"
+        ],
+        "correct_option": "$4$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES10-S11-71e68a6822",
+        "content": "En una lista de cien tiempos de recorrido ordenados de menor a mayor, el dato que ocupa la posición $75$ es $42$ minutos. ¿Qué afirmación se deduce necesariamente?",
+        "difficulty": 1100,
+        "topic": "Posición y dispersión",
+        "subtopic": "cuartiles, percentiles y diagrama de caja",
+        "options": [
+            "Por lo menos $75$ recorridos duraron más de $42$ minutos.",
+            "Todos los recorridos duraron menos de $42$ minutos.",
+            "Por lo menos $75$ recorridos duraron como máximo $42$ minutos.",
+            "Exactamente $75$ recorridos duraron $42$ minutos."
+        ],
+        "correct_option": "Por lo menos $75$ recorridos duraron como máximo $42$ minutos.",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES10-S11-dc9ec61605",
+        "content": "Un colegio tiene $900$ estudiantes. Para estudiar sus hábitos de transporte se eligen al azar $90$ de la lista completa y se les encuesta. ¿Cuál es la muestra del estudio?",
+        "difficulty": 850,
+        "topic": "Población, muestra y lectura de datos",
+        "subtopic": "métodos de muestreo",
+        "options": [
+            "Los $900$ estudiantes del colegio.",
+            "Los medios de transporte disponibles.",
+            "Los $810$ estudiantes no encuestados.",
+            "Los $90$ estudiantes encuestados."
+        ],
+        "correct_option": "Los $90$ estudiantes encuestados.",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES10-S11-2839f03559",
+        "content": "Los tiempos, en minutos, de cinco entregas fueron $12$, $15$, $11$, $18$ y $14$. ¿Cuál es el rango de estos tiempos?",
+        "difficulty": 800,
+        "topic": "Posición y dispersión",
+        "subtopic": "rango, varianza y desviación estándar",
+        "options": [
+            "$6$ minutos",
+            "$18$ minutos",
+            "$7$ minutos",
+            "$14$ minutos"
+        ],
+        "correct_option": "$7$ minutos",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES10-S11-4e5aed33a9",
+        "content": "Cuatro notas tienen promedio $3{,}8$. Para que el promedio de las cinco notas sea $4{,}0$, ¿qué nota se necesita en la quinta evaluación?",
+        "difficulty": 1050,
+        "topic": "Medidas de tendencia central",
+        "subtopic": "media, mediana y moda",
+        "options": [
+            "$4{,}2$",
+            "$4{,}0$",
+            "$3{,}8$",
+            "$4{,}8$"
+        ],
+        "correct_option": "$4{,}8$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES10-S11-9806bc80e7",
+        "content": "Un restaurante permite armar un menú con una de tres sopas y uno de cuatro platos principales. También ofrece dos menús especiales que no llevan sopa ni se combinan con las otras opciones. ¿Cuántos menús distintos se pueden elegir?",
+        "difficulty": 900,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "conteo básico",
+        "options": [
+            "$14$",
+            "$9$",
+            "$12$",
+            "$24$"
+        ],
+        "correct_option": "$14$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-S11-0291f25048",
+        "content": "De $40$ familias, $22$ tienen bicicleta, $17$ motocicleta y $9$ ambas. ¿Cuántas no tienen ninguno de esos dos vehículos?",
+        "difficulty": 1100,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "unión, complemento y diagramas de Venn",
+        "options": [
+            "$10$",
+            "$1$",
+            "$9$",
+            "$30$"
+        ],
+        "correct_option": "$10$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES10-S11-7090ea17db",
+        "content": "Los errores de medición de cuatro piezas, en milímetros, son $1$, $1$, $3$ y $3$. Se define la varianza como el promedio de los cuadrados de las diferencias respecto a la media de estos cuatro datos. ¿Cuál es la varianza?",
+        "difficulty": 1300,
+        "topic": "Posición y dispersión",
+        "subtopic": "rango, varianza y desviación estándar",
+        "options": [
+            "$0$ mm$^2$",
+            "$1$ mm$^2$",
+            "$2$ mm$^2$",
+            "$4$ mm$^2$"
+        ],
+        "correct_option": "$1$ mm$^2$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-S11-7b6cb002ab",
+        "content": "Un taller registró un promedio de $18$ minutos por reparación en $12$ reparaciones y otro promedio de $24$ minutos en $8$ reparaciones. ¿Cuál es el promedio de tiempo de las $20$ reparaciones juntas?",
+        "difficulty": 1250,
+        "topic": "Medidas de tendencia central",
+        "subtopic": "media ponderada y datos agrupados",
+        "options": [
+            "$21$ minutos",
+            "$42$ minutos",
+            "$21{,}6$ minutos",
+            "$20{,}4$ minutos"
+        ],
+        "correct_option": "$20{,}4$ minutos",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES10-S11-6b65cb72fb",
+        "content": "Para estimar cuántos habitantes de una ciudad usan bicicleta, se encuesta únicamente a quienes llegan a un cicloparqueadero. Se afirma que el porcentaje obtenido representa a toda la ciudad. ¿Cuál es la objeción más pertinente?",
+        "difficulty": 1200,
+        "topic": "Población, muestra y lectura de datos",
+        "subtopic": "lectura crítica de estudios y gráficos",
+        "options": [
+            "La selección favorece a usuarios de bicicleta y puede sesgar la estimación.",
+            "Una encuesta nunca puede aportar información sobre una ciudad.",
+            "Es obligatorio encuestar exactamente a la mitad de los habitantes.",
+            "Todo porcentaje calculado con datos reales representa a la población."
+        ],
+        "correct_option": "La selección favorece a usuarios de bicicleta y puede sesgar la estimación.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-S11-1f35d7b88a",
+        "content": "Cinco trabajadores reciben al día $60$, $60$, $60$, $60$ y $300$ miles de pesos. El empleador afirma: «Como el promedio es $108$ mil, la mayoría recibe al menos $108$ mil». ¿Qué evaluación es correcta?",
+        "difficulty": 1250,
+        "topic": "Medidas de tendencia central",
+        "subtopic": "carácter relativo de las medidas",
+        "options": [
+            "Es verdadera: todo pago debe ser mayor o igual que el promedio.",
+            "Es falsa: el promedio de los pagos es $60$ mil pesos.",
+            "Es falsa: cuatro de los cinco pagos están por debajo del promedio.",
+            "Es verdadera: el promedio siempre coincide con el pago más frecuente."
+        ],
+        "correct_option": "Es falsa: cuatro de los cinco pagos están por debajo del promedio.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-S11-a46cd2cb17",
+        "content": "Una moneda equilibrada ha caído en cara en cuatro lanzamientos independientes. Una persona dice que la probabilidad de sello en el siguiente es mayor que $\\dfrac{1}{2}$. ¿Cuál razón permite evaluar su afirmación?",
+        "difficulty": 1100,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "probabilidad frecuencial y simulación",
+        "options": [
+            "Es verdadera: los resultados obligan a compensar las caras.",
+            "Es verdadera: después de cuatro caras la probabilidad de sello es $1$.",
+            "Es falsa: después de cuatro caras la probabilidad de sello es $0$.",
+            "Es falsa: la independencia mantiene la probabilidad de sello en $\\dfrac{1}{2}$."
+        ],
+        "correct_option": "Es falsa: la independencia mantiene la probabilidad de sello en $\\dfrac{1}{2}$.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-S11-5fc80b1e50",
+        "content": "La gráfica muestra los préstamos mensuales de una biblioteca durante enero, febrero, marzo y abril. ¿En qué mes hubo un $50\\,\\%$ más de préstamos que en enero?",
+        "difficulty": 950,
+        "topic": "Población, muestra y lectura de datos",
+        "subtopic": "tablas de frecuencia y gráficos",
+        "options": [
+            "Marzo",
+            "Febrero",
+            "Abril",
+            "Enero"
+        ],
+        "correct_option": "Marzo",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/saber11/estadistica_02_01.webp"
+    },
+    {
+        "id": "ES10-S11-1a4589de9c",
+        "content": "De 100 estudiantes, 60 usan bus, 25 usan bicicleta y 10 usan ambos medios al menos una vez por semana. ¿Cuántos no usan ninguno de esos dos medios?",
+        "difficulty": 1000,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "unión, complemento y diagramas de Venn",
+        "options": [
+            "$10$",
+            "$25$",
+            "$15$",
+            "$35$"
+        ],
+        "correct_option": "$25$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES10-S11-255cedb116",
+        "content": "Un taller ofrece camisetas en 2 cortes, con 3 estampados y en 2 tallas. Cada pedido lleva exactamente una opción de cada tipo, y todas las combinaciones se pueden fabricar. ¿Qué expresión representa la cantidad de versiones diferentes?",
+        "difficulty": 850,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "conteo básico",
+        "options": [
+            "$(2+3)\\cdot2$",
+            "$2\\cdot3+2$",
+            "$2\\cdot3\\cdot2$",
+            "$2+3+2$"
+        ],
+        "correct_option": "$2\\cdot3\\cdot2$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES10-S11-97fdd72722",
+        "content": "El histograma agrupa los tiempos, en minutos, de 30 entregas. Los intervalos incluyen su extremo izquierdo y excluyen el derecho. ¿En cuál intervalo se encuentra la mediana?",
+        "difficulty": 1100,
+        "topic": "Posición y dispersión",
+        "subtopic": "cuartiles, percentiles y diagrama de caja",
+        "options": [
+            "$[20,30)$",
+            "$[0,10)$",
+            "$[10,20)$",
+            "$[30,40)$"
+        ],
+        "correct_option": "$[20,30)$",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/saber11/estadistica_02_05.webp"
+    },
+    {
+        "id": "ES10-S11-f5617fb792",
+        "content": "Para estudiar las viviendas de un municipio, primero se seleccionan al azar 30 barrios. Después, en cada barrio elegido, se seleccionan al azar 10 viviendas. ¿Cuál es la unidad que se selecciona en la primera etapa?",
+        "difficulty": 1050,
+        "topic": "Población, muestra y lectura de datos",
+        "subtopic": "métodos de muestreo",
+        "options": [
+            "El conjunto de 300 viviendas.",
+            "Un barrio.",
+            "Una vivienda.",
+            "Un habitante."
+        ],
+        "correct_option": "Un barrio.",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES10-S11-45627d12bc",
+        "content": "La gráfica muestra los préstamos mensuales de una biblioteca durante enero, febrero, marzo y abril. ¿Qué fracción del total de préstamos de los cuatro meses corresponde a marzo?",
+        "difficulty": 1150,
+        "topic": "Población, muestra y lectura de datos",
+        "subtopic": "tablas de frecuencia y gráficos",
+        "options": [
+            "$\\frac{1}{2}$",
+            "$\\frac{2}{5}$",
+            "$\\frac{1}{4}$",
+            "$\\frac{4}{15}$"
+        ],
+        "correct_option": "$\\frac{4}{15}$",
+        "tags": [
+            "Modelación"
+        ],
+        "image_url": "items/assets/saber11/estadistica_02_01.webp"
+    },
+    {
+        "id": "ES10-S11-9a4acb1ae0",
+        "content": "Una cooperativa tiene 90 socios: 50 participan en huerta, 45 en reciclaje y 15 en ninguna de las dos actividades. ¿Cuántos participan en ambas?",
+        "difficulty": 1200,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "unión, complemento y diagramas de Venn",
+        "options": [
+            "$20$",
+            "$5$",
+            "$15$",
+            "$75$"
+        ],
+        "correct_option": "$20$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES10-S11-0d11e125dd",
+        "content": "Una máquina asigna identificadores de cuatro cifras. La primera no puede ser 0, la última debe ser par y no se repite ninguna cifra. ¿Cuántos identificadores distintos puede asignar?",
+        "difficulty": 1450,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "conteo básico",
+        "options": [
+            "$4500$",
+            "$2296$",
+            "$2520$",
+            "$2240$"
+        ],
+        "correct_option": "$2296$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES10-S11-20baa5c34a",
+        "content": "Un centro cultural registró 100 visitas en marzo y 110 en abril. La gráfica inicia el eje vertical en 90. Un estudiante concluye: «La barra de abril mide el doble, así que las visitas aumentaron $100\\,\\%$». ¿Qué evaluación es correcta?",
+        "difficulty": 1250,
+        "topic": "Población, muestra y lectura de datos",
+        "subtopic": "lectura crítica de estudios y gráficos",
+        "options": [
+            "$10\\,\\%$ fue el aumento real; comparar longitudes desde un eje recortado no equivale a comparar las cantidades.",
+            "$100\\,\\%$ fue el aumento; basta comparar las longitudes visibles de las barras.",
+            "$110\\,\\%$ fue el aumento, porque esa es la cantidad registrada en abril.",
+            "$20\\,\\%$ fue el aumento, porque la barra pasó de altura 10 a altura 20."
+        ],
+        "correct_option": "$10\\,\\%$ fue el aumento real; comparar longitudes desde un eje recortado no equivale a comparar las cantidades.",
+        "tags": [
+            "Argumentación"
+        ],
+        "image_url": "items/assets/saber11/estadistica_02_17.webp"
+    },
+    {
+        "id": "ES10-S11-86cfc00573",
+        "content": "De 120 familias, 80 tienen internet, 60 tienen computador y 30 no tienen ninguno. Un estudiante calcula: paso 1, $80+60=140$; paso 2, $140-120=20$, y dice que 20 tienen ambos. ¿Cuál revisión es correcta?",
+        "difficulty": 1300,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "unión, complemento y diagramas de Venn",
+        "options": [
+            "$140$ tienen ambos; el paso 2 no se necesita.",
+            "$50$ tienen ambos; en el paso 2 se debe restar $90$, que es el número de familias con al menos uno.",
+            "$20$ tienen ambos; los dos pasos usan correctamente la población total.",
+            "$15$ tienen ambos; se debe dividir el número sin ninguno entre dos."
+        ],
+        "correct_option": "$50$ tienen ambos; en el paso 2 se debe restar $90$, que es el número de familias con al menos uno.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-S11-fc31704fba",
+        "content": "Una etiqueta lleva una de 26 letras permitidas por el sistema, seguida de dos cifras del 0 al 9. Se permite repetir cifras. Un empleado suma $26+10+10=46$ y afirma que ese es el número de etiquetas. ¿Qué argumento corrige su procedimiento?",
+        "difficulty": 1250,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "conteo básico",
+        "options": [
+            "$2340$ etiquetas: se debe usar $26\\cdot10\\cdot9$, aunque se permita repetir cifras.",
+            "$520$ etiquetas: las dos posiciones numéricas forman un solo grupo de 20 opciones.",
+            "$2600$ etiquetas: las tres elecciones se combinan y deben multiplicarse como $26\\cdot10\\cdot10$.",
+            "$46$ etiquetas: como son tres tipos de símbolos se suman sus cantidades."
+        ],
+        "correct_option": "$2600$ etiquetas: las tres elecciones se combinan y deben multiplicarse como $26\\cdot10\\cdot10$.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-S11-c39a287351",
+        "content": "Un taller hizo seis reparaciones con tiempo promedio de 10 min y cuatro con promedio de 25 min. El supervisor dice que el promedio de las diez fue $(10+25)/2=17{,}5$ min. ¿Cuál revisión es correcta?",
+        "difficulty": 1400,
+        "topic": "Medidas de tendencia central",
+        "subtopic": "media ponderada y datos agrupados",
+        "options": [
+            "$16$ min: se deben ponderar los dos promedios por seis y cuatro reparaciones.",
+            "$17{,}5$ min: todo promedio de dos promedios se obtiene sumando y dividiendo entre dos.",
+            "$35$ min: deben sumarse los promedios sin dividir.",
+            "$19$ min: se debe ponderar el promedio 10 por cuatro y el promedio 25 por seis."
+        ],
+        "correct_option": "$16$ min: se deben ponderar los dos promedios por seis y cuatro reparaciones.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-qpb1",
+        "content": "Si se lanza un dado justo, la probabilidad de obtener un 4 es:",
+        "difficulty": 600,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "espacio muestral y probabilidad clásica",
+        "options": [
+            "$\\frac{1}{6}$",
+            "$\\frac{1}{4}$",
+            "$\\frac{1}{3}$",
+            "$\\frac{1}{2}$"
+        ],
+        "correct_option": "$\\frac{1}{6}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-qpb2",
+        "content": "Si se lanza una moneda justa, la probabilidad de obtener cara es:",
+        "difficulty": 600,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "espacio muestral y probabilidad clásica",
+        "options": [
+            "$\\frac{1}{2}$",
+            "$\\frac{1}{3}$",
+            "$1$",
+            "$0$"
+        ],
+        "correct_option": "$\\frac{1}{2}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-qpb3",
+        "content": "Para cualquier evento $A$, $0 \\leq P(A) \\leq$:",
+        "difficulty": 600,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "espacio muestral y probabilidad clásica",
+        "options": [
+            "$1$",
+            "$\\infty$",
+            "$100$",
+            "$0.5$"
+        ],
+        "correct_option": "$1$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-qpb4",
+        "content": "La probabilidad del espacio muestral $\\Omega$ es:",
+        "difficulty": 620,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "espacio muestral y probabilidad clásica",
+        "options": [
+            "$1$",
+            "$0$",
+            "$\\frac{1}{2}$",
+            "Depende del experimento"
+        ],
+        "correct_option": "$1$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-qpb5",
+        "content": "La probabilidad del evento vacío $\\emptyset$ es:",
+        "difficulty": 620,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "espacio muestral y probabilidad clásica",
+        "options": [
+            "$0$",
+            "$1$",
+            "$\\frac{1}{2}$",
+            "Indefinida"
+        ],
+        "correct_option": "$0$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-qpb6",
+        "content": "$P(A^c) =$",
+        "difficulty": 650,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "unión, complemento y diagramas de Venn",
+        "options": [
+            "$1 - P(A)$",
+            "$P(A)$",
+            "$\\frac{1}{P(A)}$",
+            "$P(A) - 1$"
+        ],
+        "correct_option": "$1 - P(A)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-qpb7",
+        "content": "En el enfoque clásico (Laplace), $P(A) =$",
+        "difficulty": 650,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "espacio muestral y probabilidad clásica",
+        "options": [
+            "$\\frac{\\text{casos favorables}}{\\text{casos posibles}}$",
+            "$\\frac{\\text{casos posibles}}{\\text{casos favorables}}$",
+            "$\\text{casos favorables} \\times \\text{casos posibles}$",
+            "$1 - \\frac{\\text{casos favorables}}{\\text{casos posibles}}$"
+        ],
+        "correct_option": "$\\frac{\\text{casos favorables}}{\\text{casos posibles}}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-qpb8",
+        "content": "En el enfoque frecuentista, $P(A) =$",
+        "difficulty": 700,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "probabilidad frecuencial y simulación",
+        "options": [
+            "$\\lim_{n \\to \\infty} \\frac{n_A}{n}$",
+            "$\\frac{1}{n}$",
+            "$\\frac{n}{n_A}$",
+            "$n_A \\cdot n$"
+        ],
+        "correct_option": "$\\lim_{n \\to \\infty} \\frac{n_A}{n}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-qpb9",
+        "content": "La ley de los grandes números establece que, al repetir un experimento muchas veces, la frecuencia relativa se acerca a:",
+        "difficulty": 750,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "probabilidad frecuencial y simulación",
+        "options": [
+            "La probabilidad teórica",
+            "Cero",
+            "Uno",
+            "La media aritmética"
+        ],
+        "correct_option": "La probabilidad teórica",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-qpb11",
+        "content": "Si $A$ y $B$ son mutuamente excluyentes, entonces $P(A \\cup B) =$",
+        "difficulty": 700,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "unión, complemento y diagramas de Venn",
+        "options": [
+            "$P(A) + P(B)$",
+            "$P(A) \\cdot P(B)$",
+            "$P(A) + P(B) - P(A \\cap B)$",
+            "$P(A) - P(B)$"
+        ],
+        "correct_option": "$P(A) + P(B)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-qpb12",
+        "content": "La regla general de la adición es: $P(A \\cup B) =$",
+        "difficulty": 750,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "unión, complemento y diagramas de Venn",
+        "options": [
+            "$P(A) + P(B) - P(A \\cap B)$",
+            "$P(A) + P(B)$",
+            "$P(A) \\cdot P(B)$",
+            "$P(A) + P(B) + P(A \\cap B)$"
+        ],
+        "correct_option": "$P(A) + P(B) - P(A \\cap B)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-qpb13",
+        "content": "Si $P(A) = 0.3$ y $P(B) = 0.4$ y $A$, $B$ son mutuamente excluyentes, entonces $P(A \\cup B) =$",
+        "difficulty": 700,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "unión, complemento y diagramas de Venn",
+        "options": [
+            "$0.7$",
+            "$0.12$",
+            "$0.58$",
+            "$1$"
+        ],
+        "correct_option": "$0.7$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-qpb14",
+        "content": "Si $P(A) = 0.5$, $P(B) = 0.4$, $P(A \\cap B) = 0.2$, entonces $P(A \\cup B) =$",
+        "difficulty": 780,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "unión, complemento y diagramas de Venn",
+        "options": [
+            "$0.7$",
+            "$0.9$",
+            "$0.2$",
+            "$0.5$"
+        ],
+        "correct_option": "$0.7$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-qpb15",
+        "content": "El principio fundamental del conteo establece que si una tarea se realiza en $k$ etapas con $n_1, n_2, \\ldots, n_k$ opciones, el total de formas es:",
+        "difficulty": 650,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "conteo básico",
+        "options": [
+            "$n_1 \\cdot n_2 \\cdots n_k$",
+            "$n_1 + n_2 + \\cdots + n_k$",
+            "$n_1^k$",
+            "$k \\cdot n_1$"
+        ],
+        "correct_option": "$n_1 \\cdot n_2 \\cdots n_k$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-qpb17",
+        "content": "$5! =$",
+        "difficulty": 600,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "conteo básico",
+        "options": [
+            "$120$",
+            "$25$",
+            "$60$",
+            "$720$"
+        ],
+        "correct_option": "$120$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-qpb44",
+        "content": "Se lanzan 2 dados. La probabilidad de que la suma sea 7 es:",
+        "difficulty": 750,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "espacio muestral y probabilidad clásica",
+        "options": [
+            "$\\frac{1}{6}$",
+            "$\\frac{1}{12}$",
+            "$\\frac{7}{36}$",
+            "$\\frac{1}{7}$"
+        ],
+        "correct_option": "$\\frac{1}{6}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-qpb45",
+        "content": "Se lanzan 2 dados. El número total de resultados posibles es:",
+        "difficulty": 620,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "espacio muestral y probabilidad clásica",
+        "options": [
+            "$36$",
+            "$12$",
+            "$6$",
+            "$24$"
+        ],
+        "correct_option": "$36$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-qpb46",
+        "content": "De una baraja estándar de 52 cartas, la probabilidad de sacar un as es:",
+        "difficulty": 650,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "espacio muestral y probabilidad clásica",
+        "options": [
+            "$\\frac{1}{13}$",
+            "$\\frac{1}{52}$",
+            "$\\frac{4}{13}$",
+            "$\\frac{1}{4}$"
+        ],
+        "correct_option": "$\\frac{1}{13}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-qpb47",
+        "content": "La probabilidad de obtener al menos un 6 en 4 lanzamientos de un dado es:",
+        "difficulty": 900,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "unión, complemento y diagramas de Venn",
+        "options": [
+            "$1 - \\left(\\frac{5}{6}\\right)^4$",
+            "$4 \\cdot \\frac{1}{6}$",
+            "$\\left(\\frac{1}{6}\\right)^4$",
+            "$\\frac{4}{6}$"
+        ],
+        "correct_option": "$1 - \\left(\\frac{5}{6}\\right)^4$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-ffadd41bf0",
+        "content": "Las notas de Camila en cinco evaluaciones fueron $2{,}0;\\ 4{,}5;\\ 3{,}0;\\ 4{,}5;\\ 3{,}5$. ¿Cuáles son la media, la mediana y la moda?",
+        "difficulty": 800,
+        "topic": "Medidas de tendencia central",
+        "subtopic": "media, mediana y moda",
+        "options": [
+            "Media $3{,}5$; mediana $3{,}5$; moda $2$",
+            "Media $3{,}5$; mediana $3{,}0$; moda $4{,}5$",
+            "Media $\\approx 4{,}4$; mediana $3{,}5$; moda $4{,}5$",
+            "Media $3{,}5$; mediana $3{,}5$; moda $4{,}5$"
+        ],
+        "correct_option": "Media $3{,}5$; mediana $3{,}5$; moda $4{,}5$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-0175539b64",
+        "content": "En una encuesta a $20$ familias sobre el número de hijos: $5$ familias tienen $1$ hijo, $8$ tienen $2$, $3$ tienen $3$ y $4$ tienen $4$. ¿Cuál es la mediana del número de hijos?",
+        "difficulty": 950,
+        "topic": "Medidas de tendencia central",
+        "subtopic": "media, mediana y moda",
+        "options": [
+            "$2{,}3$",
+            "$2$",
+            "$2{,}5$",
+            "$8$"
+        ],
+        "correct_option": "$2$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-1ca8d2bb60",
+        "content": "Los datos $5,\\ 7,\\ 8,\\ 12,\\ 20$ tienen mediana $8$. Si se agrega el dato $30$, ¿cuál es la nueva mediana?",
+        "difficulty": 1100,
+        "topic": "Medidas de tendencia central",
+        "subtopic": "media, mediana y moda",
+        "options": [
+            "$12$",
+            "$8$",
+            "$10$",
+            "$\\approx 13{,}7$"
+        ],
+        "correct_option": "$10$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-b50d809630",
+        "content": "Un estudiante dice que la moda de los datos $2,\\ 3,\\ 3,\\ 5,\\ 5,\\ 7$ es $4$, porque está entre los dos valores más repetidos. ¿Qué es correcto?",
+        "difficulty": 1100,
+        "topic": "Medidas de tendencia central",
+        "subtopic": "media, mediana y moda",
+        "options": [
+            "Tiene razón: cuando hay dos modas se promedian",
+            "Se equivoca: la moda es $2$, las veces que se repiten",
+            "Se equivoca: no hay moda, porque dos valores empatan",
+            "Se equivoca: los datos tienen dos modas, $3$ y $5$; la moda siempre es un valor que aparece en los datos"
+        ],
+        "correct_option": "Se equivoca: los datos tienen dos modas, $3$ y $5$; la moda siempre es un valor que aparece en los datos",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-a1cd2ea0e1",
+        "content": "La nota final se calcula así: parciales $40\\,\\%$, trabajos $25\\,\\%$ y examen $35\\,\\%$. Si un estudiante sacó $3{,}5$ en parciales, $4{,}2$ en trabajos y $3{,}0$ en el examen, ¿cuál es su nota final?",
+        "difficulty": 900,
+        "topic": "Medidas de tendencia central",
+        "subtopic": "media ponderada y datos agrupados",
+        "options": [
+            "$\\approx 3{,}6$",
+            "$350$",
+            "$3{,}5$",
+            "$\\approx 3{,}57$"
+        ],
+        "correct_option": "$3{,}5$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-87cbdd49b0",
+        "content": "Los tiempos de $20$ estudiantes se agruparon así: $[0,\\ 10)$ min: $4$; $[10,\\ 20)$ min: $10$; $[20,\\ 30)$ min: $6$. Usando la marca de clase de cada intervalo, ¿cuál es la media estimada?",
+        "difficulty": 1000,
+        "topic": "Medidas de tendencia central",
+        "subtopic": "media ponderada y datos agrupados",
+        "options": [
+            "$320$ min",
+            "$16$ min",
+            "$\\approx 6{,}7$ min",
+            "$15$ min"
+        ],
+        "correct_option": "$16$ min",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-d860eb168d",
+        "content": "Los tiempos de $20$ estudiantes se agruparon así: $[0,\\ 10)$ min: $4$; $[10,\\ 20)$ min: $9$; $[20,\\ 30)$ min: $7$. ¿En qué intervalo está la mediana y cuánto vale si se estima con $L + \\dfrac{n/2 - F}{f}\\cdot w$ ($L$: límite inferior del intervalo, $F$: frecuencia acumulada antes de él, $f$: su frecuencia, $w$: su ancho)?",
+        "difficulty": 1150,
+        "topic": "Medidas de tendencia central",
+        "subtopic": "media ponderada y datos agrupados",
+        "options": [
+            "En $[10,\\ 20)$; vale $15$ min, la marca de clase",
+            "En $[10,\\ 20)$; vale $\\approx 16{,}7$ min",
+            "En $[10,\\ 20)$; vale $\\approx 21{,}1$ min",
+            "En $[20,\\ 30)$; vale $25$ min"
+        ],
+        "correct_option": "En $[10,\\ 20)$; vale $\\approx 16{,}7$ min",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-616079de77",
+        "content": "La nota de Mateo se calcula con el examen al $60\\,\\%$ y el taller al $40\\,\\%$. Dice que le conviene más subir un punto en el taller que en el examen. ¿Qué es correcto?",
+        "difficulty": 1150,
+        "topic": "Medidas de tendencia central",
+        "subtopic": "media ponderada y datos agrupados",
+        "options": [
+            "Se equivoca: un punto más en el examen sube la nota final $0{,}6$, y en el taller solo $0{,}4$",
+            "Da igual: en los dos casos la nota final sube un punto",
+            "Tiene razón: un punto más en el taller sube la nota final $0{,}6$",
+            "Da igual: en los dos casos sube $0{,}5$, porque son dos notas"
+        ],
+        "correct_option": "Se equivoca: un punto más en el examen sube la nota final $0{,}6$, y en el taller solo $0{,}4$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-9b5b43c93a",
+        "content": "A un conjunto de datos se le agrega un valor mucho mayor que todos los demás. ¿Qué medida de tendencia central cambia más?",
+        "difficulty": 900,
+        "topic": "Medidas de tendencia central",
+        "subtopic": "carácter relativo de las medidas",
+        "options": [
+            "Las dos cambian lo mismo",
+            "La media; la mediana cambia poco o nada",
+            "La mediana, porque cambia el dato del centro",
+            "Ninguna: un solo dato no cambia el centro"
+        ],
+        "correct_option": "La media; la mediana cambia poco o nada",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES10-208761f512",
+        "content": "Una tienda de zapatos quiere decidir de qué talla pedir más pares. ¿Qué medida le sirve?",
+        "difficulty": 1100,
+        "topic": "Medidas de tendencia central",
+        "subtopic": "carácter relativo de las medidas",
+        "options": [
+            "El rango de las tallas vendidas",
+            "La mediana de las tallas vendidas",
+            "La media de las tallas vendidas",
+            "La moda de las tallas vendidas: la talla que más se vende"
+        ],
+        "correct_option": "La moda de las tallas vendidas: la talla que más se vende",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES10-2cd72a7825",
+        "content": "Unas notas de $0$ a $5$ tienen media $3{,}4$ y mediana $3{,}5$. Se pasan a una escala de $0$ a $100$ multiplicando cada nota por $20$. ¿Cuáles son la nueva media y la nueva mediana?",
+        "difficulty": 1000,
+        "topic": "Medidas de tendencia central",
+        "subtopic": "carácter relativo de las medidas",
+        "options": [
+            "$68$ y $3{,}5$",
+            "$68$ y $70$",
+            "$23{,}4$ y $23{,}5$",
+            "$3{,}4$ y $3{,}5$"
+        ],
+        "correct_option": "$68$ y $70$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-e52d8a1ce1",
+        "content": "La estatura media de un curso es $165$ cm. Pedro dice: «Entonces la mitad del curso mide más de $165$ cm». ¿Qué es correcto?",
+        "difficulty": 1200,
+        "topic": "Medidas de tendencia central",
+        "subtopic": "carácter relativo de las medidas",
+        "options": [
+            "Tiene razón si el curso tiene un número par de estudiantes",
+            "No necesariamente: eso lo dice la mediana; la media y la mediana coinciden solo cuando los datos son simétricos",
+            "Tiene razón: la media siempre parte los datos en dos mitades",
+            "Se equivoca: la mitad del curso mide exactamente $165$ cm"
+        ],
+        "correct_option": "No necesariamente: eso lo dice la mediana; la media y la mediana coinciden solo cuando los datos son simétricos",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-b41051b8a4",
+        "content": "Los tiempos de espera en un banco tienen media $18$ minutos y mediana $9$ minutos. ¿Qué indica esta diferencia?",
+        "difficulty": 1150,
+        "topic": "Medidas de tendencia central",
+        "subtopic": "carácter relativo de las medidas",
+        "options": [
+            "Que la mitad de los clientes esperó más de $18$ minutos",
+            "Que la mayoría de los clientes espera $18$ minutos",
+            "Que hay un error: la media y la mediana deben ser iguales",
+            "Que hay algunas esperas muy largas que suben la media: la distribución está sesgada a la derecha"
+        ],
+        "correct_option": "Que hay algunas esperas muy largas que suben la media: la distribución está sesgada a la derecha",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES10-548fc2980a",
+        "content": "Se lanzan dos monedas. Juan dice: «Hay tres resultados posibles: dos caras, dos sellos o una de cada una; por eso $P(\\text{una de cada una}) = \\dfrac{1}{3}$». ¿Qué es correcto?",
+        "difficulty": 1100,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "espacio muestral y probabilidad clásica",
+        "options": [
+            "Se equivoca: $P = \\dfrac{1}{4}$, porque «una de cada una» es un solo resultado",
+            "Tiene razón: hay tres resultados posibles",
+            "Se equivoca: los resultados igualmente probables son CC, CS, SC y SS, así que $P(\\text{una de cada una}) = \\dfrac{2}{4} = \\dfrac{1}{2}$",
+            "Se equivoca: $P = \\dfrac{2}{3}$"
+        ],
+        "correct_option": "Se equivoca: los resultados igualmente probables son CC, CS, SC y SS, así que $P(\\text{una de cada una}) = \\dfrac{2}{4} = \\dfrac{1}{2}$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-a3737d09db",
+        "content": "Se saca al azar una ficha de una bolsa con fichas numeradas del $1$ al $20$. ¿Cuál es la probabilidad de que el número sea múltiplo de $3$ o de $5$?",
+        "difficulty": 1150,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "espacio muestral y probabilidad clásica",
+        "options": [
+            "$\\dfrac{1}{20}$",
+            "$\\dfrac{1}{2}$",
+            "$\\dfrac{2}{5}$",
+            "$\\dfrac{9}{20}$"
+        ],
+        "correct_option": "$\\dfrac{9}{20}$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES10-fb10a4e354",
+        "content": "Una ruleta tiene $8$ sectores iguales: $3$ rojos, $4$ azules y $1$ verde. Ana dice que, como hay tres colores, la probabilidad de rojo es $\\dfrac{1}{3}$. ¿Qué es correcto?",
+        "difficulty": 1050,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "espacio muestral y probabilidad clásica",
+        "options": [
+            "Tiene razón: hay tres colores posibles",
+            "Se equivoca: $P(\\text{rojo}) = \\dfrac{1}{8}$, un sector",
+            "Se equivoca: $P(\\text{rojo}) = \\dfrac{3}{5}$, rojos contra los demás",
+            "Se equivoca: los resultados igualmente probables son los $8$ sectores, así que $P(\\text{rojo}) = \\dfrac{3}{8}$"
+        ],
+        "correct_option": "Se equivoca: los resultados igualmente probables son los $8$ sectores, así que $P(\\text{rojo}) = \\dfrac{3}{8}$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-ed5f57781e",
+        "content": "Se lanzó una tachuela $500$ veces y cayó con la punta hacia arriba $310$ veces. ¿Cuál es la mejor estimación de la probabilidad de que caiga con la punta hacia arriba?",
+        "difficulty": 950,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "probabilidad frecuencial y simulación",
+        "options": [
+            "Aproximadamente $0{,}38$",
+            "$310$",
+            "$0{,}5$, porque hay dos formas de caer",
+            "Aproximadamente $0{,}62$"
+        ],
+        "correct_option": "Aproximadamente $0{,}62$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES10-cc270c9c3d",
+        "content": "Al lanzar una moneda $10$ veces salieron $7$ caras. Si se lanza $1000$ veces más, ¿qué es lo más razonable esperar?",
+        "difficulty": 1150,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "probabilidad frecuencial y simulación",
+        "options": [
+            "Que siga saliendo cerca del $70\\,\\%$ de caras",
+            "Que salgan exactamente $500$ caras",
+            "Que salgan más sellos para compensar las caras de antes",
+            "Que la proporción de caras quede más cerca de $0{,}5$ que en los primeros $10$ lanzamientos"
+        ],
+        "correct_option": "Que la proporción de caras quede más cerca de $0{,}5$ que en los primeros $10$ lanzamientos",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-726ab47616",
+        "content": "Para estimar la probabilidad de que en una familia con $3$ hijos haya al menos $2$ mujeres, se simula lanzando $3$ monedas (cara = mujer) $200$ veces. En $104$ lanzamientos salieron $2$ o más caras. ¿Qué es correcto?",
+        "difficulty": 1100,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "probabilidad frecuencial y simulación",
+        "options": [
+            "La estimación es $\\approx 0{,}52$, y el valor teórico es $\\dfrac{1}{2}$",
+            "La estimación es $\\approx 0{,}52$, y el valor teórico es $\\dfrac{3}{8}$",
+            "La estimación es $104$, y el valor teórico es $\\dfrac{1}{2}$",
+            "La estimación es $\\approx 0{,}48$, y el valor teórico es $\\dfrac{1}{2}$"
+        ],
+        "correct_option": "La estimación es $\\approx 0{,}52$, y el valor teórico es $\\dfrac{1}{2}$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES10-49711f1ae5",
+        "content": "Se lanzan dos dados y se suman los puntos. Ana razona: «las sumas posibles son $11$ (de $2$ a $12$), así que la probabilidad de que la suma sea $7$ es $\\frac{1}{11}$». ¿Qué es correcto?",
+        "difficulty": 1000,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "espacio muestral y probabilidad clásica",
+        "options": [
+            "Ana tiene razón: $P = \\frac{1}{11}$",
+            "Ana se equivoca: $P = \\frac{7}{36}$, porque la suma es $7$",
+            "Ana se equivoca: solo hay una forma de sumar $7$, $P = \\frac{1}{36}$",
+            "Ana se equivoca: las $11$ sumas no son igual de probables; $P = \\frac{6}{36} = \\frac{1}{6}$"
+        ],
+        "correct_option": "Ana se equivoca: las $11$ sumas no son igual de probables; $P = \\frac{6}{36} = \\frac{1}{6}$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-b12b75a591",
+        "content": "En una urna solo hay bolas rojas y azules, y hay el triple de azules que de rojas. Si se saca una bola al azar, ¿cuál es la probabilidad de que sea roja?",
+        "difficulty": 950,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "espacio muestral y probabilidad clásica",
+        "options": [
+            "$\\frac{1}{4}$",
+            "$\\frac{3}{4}$",
+            "$\\frac{1}{2}$",
+            "$\\frac{1}{3}$"
+        ],
+        "correct_option": "$\\frac{1}{4}$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES10-fed2ebd918",
+        "content": "Se lanzan tres monedas. ¿Cuál afirmación es verdadera?",
+        "difficulty": 1050,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "espacio muestral y probabilidad clásica",
+        "options": [
+            "Los resultados «0, 1, 2 o 3 caras» tienen probabilidad $\\frac{1}{4}$ cada uno",
+            "Obtener exactamente dos caras tiene probabilidad $\\frac{2}{3}$",
+            "Obtener exactamente dos caras ($\\frac{3}{8}$) es más probable que obtener tres caras ($\\frac{1}{8}$)",
+            "La probabilidad de obtener al menos una cara es $\\frac{1}{2}$"
+        ],
+        "correct_option": "Obtener exactamente dos caras ($\\frac{3}{8}$) es más probable que obtener tres caras ($\\frac{1}{8}$)",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES10-4287c180cc",
+        "content": "Luis y Marta lanzan dos dados y multiplican los puntos: Luis gana si el producto es par y Marta si es impar. Luis dice que el juego es justo porque entre $1$ y $6$ hay tantos pares como impares. ¿Es justo?",
+        "difficulty": 1150,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "espacio muestral y probabilidad clásica",
+        "options": [
+            "No: el producto es impar solo si ambos dados son impares, $P = \\frac{9}{36} = \\frac{1}{4}$; Luis gana con $\\frac{3}{4}$",
+            "No: Marta gana con probabilidad $\\frac{3}{4}$",
+            "No: $P(\\text{par}) = \\frac{1}{2} + \\frac{1}{2} = 1$, Luis siempre gana",
+            "Sí: cada uno gana con probabilidad $\\frac{1}{2}$"
+        ],
+        "correct_option": "No: el producto es impar solo si ambos dados son impares, $P = \\frac{9}{36} = \\frac{1}{4}$; Luis gana con $\\frac{3}{4}$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-e08d550675",
+        "content": "Se escoge al azar un número entero de dos cifras (de $10$ a $99$). ¿Cuál es la probabilidad de que sus dos cifras sean iguales?",
+        "difficulty": 1100,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "espacio muestral y probabilidad clásica",
+        "options": [
+            "$\\frac{1}{81}$",
+            "$\\frac{1}{10}$",
+            "$\\frac{1}{11}$",
+            "$\\frac{1}{9}$"
+        ],
+        "correct_option": "$\\frac{1}{10}$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES10-2d23c8bc31",
+        "content": "Una ruleta tiene $8$ sectores iguales numerados del $1$ al $8$. ¿Qué evento tiene la misma probabilidad que «sale un número mayor que $5$»?",
+        "difficulty": 900,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "espacio muestral y probabilidad clásica",
+        "options": [
+            "Sale un número menor que $5$",
+            "Sale un número par",
+            "Sale el $6$ o el $7$",
+            "Sale un número impar menor que $6$"
+        ],
+        "correct_option": "Sale un número impar menor que $6$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES10-6ef982a3dd",
+        "content": "En un curso de $40$ estudiantes, $18$ juegan fútbol, $15$ juegan baloncesto y $7$ juegan ambos. Un estudiante calcula $P(\\text{fútbol o baloncesto}) = \\frac{33}{40}$. ¿Qué es correcto?",
+        "difficulty": 1100,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "unión, complemento y diagramas de Venn",
+        "options": [
+            "Cuenta dos veces a los $7$ que juegan ambos; $P = \\frac{26}{40}$",
+            "Debió contar solo a los de ambos: $P = \\frac{7}{40}$",
+            "Debió restar $7$ dos veces: $P = \\frac{19}{40}$",
+            "No hay error: $P = \\frac{33}{40}$"
+        ],
+        "correct_option": "Cuenta dos veces a los $7$ que juegan ambos; $P = \\frac{26}{40}$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-52d2aeadf1",
+        "content": "La probabilidad de que llueva el sábado es $0{,}3$, la de que llueva el domingo es $0{,}4$ y la de que llueva los dos días es $0{,}12$. ¿Cuál es la probabilidad de que no llueva ningún día del fin de semana?",
+        "difficulty": 1150,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "unión, complemento y diagramas de Venn",
+        "options": [
+            "$0{,}58$",
+            "$0{,}88$",
+            "$0{,}42$",
+            "$0{,}30$"
+        ],
+        "correct_option": "$0{,}42$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES10-93e54df089",
+        "content": "Los datos ordenados son $3,\\ 5,\\ 7,\\ 8,\\ 9,\\ 11,\\ 12,\\ 15$. Con el método de las mitades (Q1 es la mediana de la mitad inferior y Q3 la de la mitad superior), ¿cuáles son el primer y el tercer cuartil?",
+        "difficulty": 850,
+        "topic": "Posición y dispersión",
+        "subtopic": "cuartiles, percentiles y diagrama de caja",
+        "options": [
+            "$Q_1 = 6$ y $Q_3 = 11{,}5$",
+            "$Q_1 = 2{,}5$ y $Q_3 = 6{,}5$",
+            "$Q_1 = 8{,}5$ y $Q_3 = 8{,}5$",
+            "$Q_1 = 5$ y $Q_3 = 12$"
+        ],
+        "correct_option": "$Q_1 = 6$ y $Q_3 = 11{,}5$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-f3618035dc",
+        "content": "Un diagrama de caja resume los tiempos, en minutos, que tardaron $40$ estudiantes en una prueba: mínimo $12$, $Q_1 = 18$, mediana $22$, $Q_3 = 30$ y máximo $45$. ¿Qué afirmación es correcta?",
+        "difficulty": 1000,
+        "topic": "Posición y dispersión",
+        "subtopic": "cuartiles, percentiles y diagrama de caja",
+        "options": [
+            "El tiempo promedio fue de $22$ minutos",
+            "La mitad de los estudiantes tardó entre $18$ y $45$ minutos",
+            "Entre $22$ y $30$ minutos hay más estudiantes que entre $18$ y $22$, porque ese tramo de la caja es más largo",
+            "Cerca de $10$ estudiantes tardaron $30$ minutos o más"
+        ],
+        "correct_option": "Cerca de $10$ estudiantes tardaron $30$ minutos o más",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES10-c9615ce947",
+        "content": "Laura obtuvo $62$ puntos en una prueba y quedó en el percentil $85$. Su amigo dice: «Entonces respondió bien el $85\\,\\%$ de las preguntas». ¿Qué es correcto?",
+        "difficulty": 1150,
+        "topic": "Posición y dispersión",
+        "subtopic": "cuartiles, percentiles y diagrama de caja",
+        "options": [
+            "Se equivoca: el percentil $85$ indica que cerca del $85\\,\\%$ de los estudiantes obtuvo $62$ puntos o menos",
+            "Se equivoca: significa que le faltaron $15$ puntos para el máximo",
+            "Tiene razón: el percentil es el porcentaje de preguntas acertadas",
+            "Se equivoca: significa que $85$ estudiantes sacaron menos que ella"
+        ],
+        "correct_option": "Se equivoca: el percentil $85$ indica que cerca del $85\\,\\%$ de los estudiantes obtuvo $62$ puntos o menos",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-d4641c4e85",
+        "content": "En una lista de $200$ tiempos ordenados de menor a mayor, el percentil $90$ queda entre los datos de las posiciones $180$ y $181$, que valen $41$ y $43$ minutos. Si se toma el promedio de esos dos datos, ¿cuánto vale $P_{90}$ y cuántos tiempos son mayores que él?",
+        "difficulty": 1100,
+        "topic": "Posición y dispersión",
+        "subtopic": "cuartiles, percentiles y diagrama de caja",
+        "options": [
+            "$P_{90} = 41$ min; $20$ tiempos son mayores",
+            "$P_{90} = 42$ min; $10$ tiempos son mayores",
+            "$P_{90} = 42$ min; $20$ tiempos son mayores",
+            "$P_{90} = 42$ min; $180$ tiempos son mayores"
+        ],
+        "correct_option": "$P_{90} = 42$ min; $20$ tiempos son mayores",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-84cdc4b5e4",
+        "content": "Para los datos $4,\\ 6,\\ 8,\\ 10,\\ 12$, la varianza se define como el promedio de los cuadrados de las diferencias respecto a la media. ¿Cuál es la varianza?",
+        "difficulty": 900,
+        "topic": "Posición y dispersión",
+        "subtopic": "rango, varianza y desviación estándar",
+        "options": [
+            "$0$",
+            "$40$",
+            "$8$",
+            "$10$"
+        ],
+        "correct_option": "$8$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-310f2765c9",
+        "content": "Dos sensores midieron la temperatura de un cuarto durante cinco días. Los dos tienen media $20\\,^{\\circ}\\mathrm{C}$; la desviación estándar del sensor A es $0{,}5\\,^{\\circ}\\mathrm{C}$ y la del B es $2\\,^{\\circ}\\mathrm{C}$. ¿Qué significa esto?",
+        "difficulty": 1000,
+        "topic": "Posición y dispersión",
+        "subtopic": "rango, varianza y desviación estándar",
+        "options": [
+            "El sensor B se equivocó exactamente $2\\,^{\\circ}\\mathrm{C}$ cada día",
+            "El sensor B marca temperaturas más altas que el A",
+            "Todas las lecturas del A están entre $19{,}5$ y $20{,}5\\,^{\\circ}\\mathrm{C}$",
+            "Las lecturas del sensor B se alejan más de $20\\,^{\\circ}\\mathrm{C}$, en promedio, que las del A"
+        ],
+        "correct_option": "Las lecturas del sensor B se alejan más de $20\\,^{\\circ}\\mathrm{C}$, en promedio, que las del A",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES10-78b6cc7462",
+        "content": "En una prueba, la media del curso fue $62$ puntos y la desviación estándar $8$. El profesor suma $5$ puntos de bonificación a cada estudiante. Tomás dice que ahora la desviación estándar es $13$. ¿Qué es correcto?",
+        "difficulty": 1150,
+        "topic": "Posición y dispersión",
+        "subtopic": "rango, varianza y desviación estándar",
+        "options": [
+            "La media pasa a $67$ y la desviación a $13$, como dice Tomás",
+            "La media pasa a $67$ y la desviación sigue en $8$: sumar lo mismo a todos corre los datos sin separarlos",
+            "La media pasa a $67$ y la desviación a $40$, porque se multiplica por $5$",
+            "La media sigue en $62$ y la desviación en $8$: si a todos se les suma lo mismo, nada cambia"
+        ],
+        "correct_option": "La media pasa a $67$ y la desviación sigue en $8$: sumar lo mismo a todos corre los datos sin separarlos",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-8c0084cc2a",
+        "content": "Una máquina llena bolsas de $500$ g. Cuatro bolsas pesaron $498,\\ 503,\\ 501$ y $498$ g. Con la desviación estándar como raíz del promedio de los cuadrados de las diferencias respecto a la media, ¿cuáles son el rango y la desviación estándar?",
+        "difficulty": 1200,
+        "topic": "Posición y dispersión",
+        "subtopic": "rango, varianza y desviación estándar",
+        "options": [
+            "Rango $5$ g; desviación $2$ g",
+            "Rango $2{,}5$ g; desviación $\\approx 2{,}1$ g",
+            "Rango $5$ g; desviación $4{,}5$ g",
+            "Rango $5$ g; desviación $\\approx 2{,}1$ g"
+        ],
+        "correct_option": "Rango $5$ g; desviación $\\approx 2{,}1$ g",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-1af3c29467",
+        "content": "Valentina dice: «Si dos grupos de datos tienen el mismo rango, tienen la misma dispersión». Grupo A: $2,\\ 10,\\ 10,\\ 10,\\ 10,\\ 10,\\ 18$. Grupo B: $2,\\ 2,\\ 2,\\ 10,\\ 18,\\ 18,\\ 18$. ¿Qué es correcto?",
+        "difficulty": 1250,
+        "topic": "Posición y dispersión",
+        "subtopic": "rango, varianza y desviación estándar",
+        "options": [
+            "Se equivoca: A está más disperso, porque tiene más datos repetidos",
+            "Se equivoca: los dos tienen rango $16$, pero en B casi todos los datos están lejos de la media y en A casi todos están en ella; la desviación estándar de B es mayor",
+            "Tiene razón: además los dos tienen media $10$, así que se comportan igual",
+            "Tiene razón: el rango mide toda la dispersión de los datos"
+        ],
+        "correct_option": "Se equivoca: los dos tienen rango $16$, pero en B casi todos los datos están lejos de la media y en A casi todos están en ella; la desviación estándar de B es mayor",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-7258276cc5",
+        "content": "Dos cursos tienen la misma media en Matemáticas, $3{,}6$. La desviación estándar de 10A es $0{,}3$ y la de 10B es $1{,}1$. ¿Qué afirmación es correcta?",
+        "difficulty": 900,
+        "topic": "Posición y dispersión",
+        "subtopic": "comparar distribuciones",
+        "options": [
+            "Los dos cursos tienen notas iguales, porque la media es la misma",
+            "En 10A nadie sacó menos de $3{,}3$",
+            "10B tiene mejores notas que 10A",
+            "Las notas de 10A son más parecidas entre sí que las de 10B"
+        ],
+        "correct_option": "Las notas de 10A son más parecidas entre sí que las de 10B",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES10-cd80d1eac0",
+        "content": "Un entrenador debe elegir al jugador más constante. Puntos en seis partidos: Juan $10,\\ 12,\\ 11,\\ 13,\\ 12,\\ 14$; Pedro $2,\\ 25,\\ 6,\\ 20,\\ 4,\\ 15$. Los dos promedian $12$ puntos. ¿A quién debe elegir y por qué?",
+        "difficulty": 1100,
+        "topic": "Posición y dispersión",
+        "subtopic": "comparar distribuciones",
+        "options": [
+            "A Juan: con la misma media, sus puntos varían mucho menos (desviación $\\approx 1{,}3$ contra $\\approx 8{,}6$)",
+            "A cualquiera de los dos: tienen la misma media",
+            "A Pedro, porque un rango mayor indica más constancia",
+            "A Pedro, porque llegó a anotar $25$ puntos"
+        ],
+        "correct_option": "A Juan: con la misma media, sus puntos varían mucho menos (desviación $\\approx 1{,}3$ contra $\\approx 8{,}6$)",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES10-6fd949eba3",
+        "content": "Para ir a una cita que exige llegar en $30$ minutos o menos hay dos rutas. Ruta A: mediana $25$ min, $Q_3 = 27$ min, máximo $31$ min. Ruta B: mediana $22$ min, $Q_3 = 32$ min, máximo $45$ min. ¿Cuál conviene y por qué?",
+        "difficulty": 1200,
+        "topic": "Posición y dispersión",
+        "subtopic": "comparar distribuciones",
+        "options": [
+            "La A: aunque su mediana es mayor, cerca del $75\\,\\%$ de sus viajes dura $27$ min o menos; en la B más del $25\\,\\%$ pasa de $30$ min",
+            "La B, porque como varía más, a veces es muy rápida",
+            "Cualquiera, porque las dos a veces pasan de $30$ minutos",
+            "La B, porque su mediana es menor"
+        ],
+        "correct_option": "La A: aunque su mediana es mayor, cerca del $75\\,\\%$ de sus viajes dura $27$ min o menos; en la B más del $25\\,\\%$ pasa de $30$ min",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-7cea9b28b2",
+        "content": "Grupo P: $5,\\ 5,\\ 5,\\ 5$. Grupo Q: $4,\\ 5,\\ 5,\\ 6$. Con la desviación estándar como raíz del promedio de los cuadrados de las diferencias respecto a la media, ¿cuál grupo tiene mayor desviación y cuánto vale la del Q?",
+        "difficulty": 950,
+        "topic": "Posición y dispersión",
+        "subtopic": "comparar distribuciones",
+        "options": [
+            "El Q; su desviación es $\\approx 0{,}71$",
+            "El Q; su desviación es $2$",
+            "Ninguno: tienen la misma media, así que la misma desviación",
+            "El Q; su desviación es $0{,}5$"
+        ],
+        "correct_option": "El Q; su desviación es $\\approx 0{,}71$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-f8abaefa53",
+        "content": "Dos grupos de datos tienen la misma mediana, $50$. El rango intercuartílico ($Q_3 - Q_1$) del primero es $10$ y el del segundo es $30$. ¿Qué se puede afirmar?",
+        "difficulty": 1000,
+        "topic": "Posición y dispersión",
+        "subtopic": "comparar distribuciones",
+        "options": [
+            "Los datos del primero van de $40$ a $60$",
+            "El primero tiene $10$ datos dentro de la caja y el segundo $30$",
+            "La mitad central de los datos ocupa un intervalo de ancho $10$ en el primero y de $30$ en el segundo: el segundo está más disperso en el centro",
+            "Los datos del segundo grupo son tres veces mayores"
+        ],
+        "correct_option": "La mitad central de los datos ocupa un intervalo de ancho $10$ en el primero y de $30$ en el segundo: el segundo está más disperso en el centro",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES10-6a877c4595",
+        "content": "Ana sacó $70$ en Matemáticas (media del curso $60$, desviación estándar $5$) y $80$ en Lectura (media $70$, desviación $20$). Dice que le fue mejor en Lectura porque sacó más. ¿Qué es correcto?",
+        "difficulty": 1300,
+        "topic": "Posición y dispersión",
+        "subtopic": "comparar distribuciones",
+        "options": [
+            "En Lectura, porque $80$ es mayor que $70$",
+            "En Lectura, porque una desviación grande favorece a quien está arriba",
+            "Le fue relativamente mejor en Matemáticas: está $2$ desviaciones por encima de la media, y en Lectura solo $0{,}5$",
+            "Igual en las dos: en ambas sacó $10$ puntos más que la media"
+        ],
+        "correct_option": "Le fue relativamente mejor en Matemáticas: está $2$ desviaciones por encima de la media, y en Lectura solo $0{,}5$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-9a78d2e1e2",
+        "content": "En una encuesta se pregunta a cada estudiante cuántos hermanos tiene. ¿Qué tipo de variable es «número de hermanos»?",
+        "difficulty": 750,
+        "topic": "Población, muestra y lectura de datos",
+        "subtopic": "población, muestra y variables",
+        "options": [
+            "Cuantitativa discreta",
+            "Cualitativa ordinal",
+            "Cualitativa nominal",
+            "Cuantitativa continua"
+        ],
+        "correct_option": "Cuantitativa discreta",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-e29767fb15",
+        "content": "Para conocer el medio de transporte de los $900$ estudiantes de un colegio, se encuesta a $120$ de ellos. ¿Cuál es la población y cuál la muestra?",
+        "difficulty": 850,
+        "topic": "Población, muestra y lectura de datos",
+        "subtopic": "población, muestra y variables",
+        "options": [
+            "Población: los $120$ encuestados; muestra: los $900$ estudiantes",
+            "Población: los medios de transporte; muestra: los $120$ encuestados",
+            "Población: los $120$ encuestados; muestra: los que usan bus",
+            "Población: los $900$ estudiantes; muestra: los $120$ encuestados"
+        ],
+        "correct_option": "Población: los $900$ estudiantes; muestra: los $120$ encuestados",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-63e343d801",
+        "content": "De los $120$ estudiantes encuestados en un colegio de $900$, el $38\\,\\%$ usa bus. ¿Ese $38\\,\\%$ es un parámetro o un estadístico?",
+        "difficulty": 1000,
+        "topic": "Población, muestra y lectura de datos",
+        "subtopic": "población, muestra y variables",
+        "options": [
+            "Un parámetro, porque es un porcentaje",
+            "Un parámetro: es exactamente el porcentaje de los $900$ estudiantes",
+            "Ninguno de los dos: un porcentaje no es una medida estadística",
+            "Un estadístico: describe la muestra y sirve para estimar el porcentaje de todo el colegio"
+        ],
+        "correct_option": "Un estadístico: describe la muestra y sirve para estimar el porcentaje de todo el colegio",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES10-e37e0cb745",
+        "content": "Un estudio registra, para cada estudiante, sus horas de sueño, su grado (de sexto a once), su peso en kilogramos y si desayuna o no. ¿Qué clasificación es correcta?",
+        "difficulty": 1100,
+        "topic": "Población, muestra y lectura de datos",
+        "subtopic": "población, muestra y variables",
+        "options": [
+            "Horas de sueño: cuantitativa continua; grado: cualitativa nominal; peso: cuantitativa continua; desayuna: cualitativa ordinal",
+            "Horas de sueño: cuantitativa continua; grado: cualitativa ordinal; peso: cuantitativa continua; desayuna: cualitativa nominal",
+            "Horas de sueño: cuantitativa discreta; grado: cualitativa ordinal; peso: cuantitativa continua; desayuna: cualitativa nominal",
+            "Horas de sueño: cuantitativa continua; grado: cuantitativa discreta; peso: cuantitativa continua; desayuna: cuantitativa discreta"
+        ],
+        "correct_option": "Horas de sueño: cuantitativa continua; grado: cualitativa ordinal; peso: cuantitativa continua; desayuna: cualitativa nominal",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES10-ff372e12cc",
+        "content": "Para estimar la estatura promedio de los estudiantes de un colegio se mide solo a los integrantes del equipo de baloncesto. Juan dice que ese promedio es un parámetro de la población. ¿Qué es correcto?",
+        "difficulty": 1150,
+        "topic": "Población, muestra y lectura de datos",
+        "subtopic": "población, muestra y variables",
+        "options": [
+            "Juan se equivoca en dos cosas: el promedio de una muestra es un estadístico, y esta muestra no representa al colegio, porque los basquetbolistas suelen ser más altos",
+            "Juan tiene razón si el equipo tiene más de $30$ jugadores",
+            "Juan tiene razón: es un parámetro porque se midió a estudiantes del colegio",
+            "Juan se equivoca solo en el nombre: es un estadístico, pero la muestra sirve para estimar"
+        ],
+        "correct_option": "Juan se equivoca en dos cosas: el promedio de una muestra es un estadístico, y esta muestra no representa al colegio, porque los basquetbolistas suelen ser más altos",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-2e9b637def",
+        "content": "Se registra el tiempo que tarda cada estudiante en llegar al colegio, anotado en minutos enteros. Un compañero dice que la variable es discreta porque solo aparecen números enteros. ¿Qué es correcto?",
+        "difficulty": 1150,
+        "topic": "Población, muestra y lectura de datos",
+        "subtopic": "población, muestra y variables",
+        "options": [
+            "Es cualitativa, porque los tiempos se agrupan por minutos",
+            "Es discreta, porque se puede contar cuántos estudiantes llegan en cada minuto",
+            "Es discreta, porque en la tabla solo hay números enteros",
+            "Es continua: el tiempo puede tomar cualquier valor, y anotarlo en minutos enteros es solo redondear la medida"
+        ],
+        "correct_option": "Es continua: el tiempo puede tomar cualquier valor, y anotarlo en minutos enteros es solo redondear la medida",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-dc17285b67",
+        "content": "De una lista numerada de $600$ estudiantes se elige al estudiante $7$ y luego uno de cada $20$: el $27$, el $47$, el $67$… ¿Qué tipo de muestreo es?",
+        "difficulty": 900,
+        "topic": "Población, muestra y lectura de datos",
+        "subtopic": "métodos de muestreo",
+        "options": [
+            "Por conglomerados",
+            "Aleatorio simple",
+            "Estratificado",
+            "Sistemático"
+        ],
+        "correct_option": "Sistemático",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-762d0fe0ca",
+        "content": "Un colegio tiene $300$ estudiantes de primaria y $200$ de bachillerato. Se quiere una muestra estratificada proporcional de $50$ estudiantes. ¿Cuántos se eligen de cada nivel?",
+        "difficulty": 1100,
+        "topic": "Población, muestra y lectura de datos",
+        "subtopic": "métodos de muestreo",
+        "options": [
+            "$30$ de primaria y $20$ de bachillerato",
+            "$25$ de primaria y $25$ de bachillerato",
+            "$50$ de primaria y $50$ de bachillerato",
+            "$6$ de primaria y $4$ de bachillerato"
+        ],
+        "correct_option": "$30$ de primaria y $20$ de bachillerato",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES10-bf87b764a0",
+        "content": "Una emisora pide a sus oyentes que llamen para opinar sobre una ley. Llaman $900$ personas y el $80\\,\\%$ está en contra. La emisora concluye que el $80\\,\\%$ del país rechaza la ley. ¿Qué es correcto?",
+        "difficulty": 1200,
+        "topic": "Población, muestra y lectura de datos",
+        "subtopic": "métodos de muestreo",
+        "options": [
+            "No se puede concluir eso: quienes llaman se eligen solos y suelen tener opiniones más fuertes; la muestra no es aleatoria",
+            "Se puede concluir, porque $900$ personas es una muestra grande",
+            "No se puede, porque la muestra debería ser el $80\\,\\%$ del país",
+            "Se puede, si se repite la encuesta otro día y da lo mismo"
+        ],
+        "correct_option": "No se puede concluir eso: quienes llaman se eligen solos y suelen tener opiniones más fuertes; la muestra no es aleatoria",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-df818ffe42",
+        "content": "Para encuestar a las familias de una ciudad, se eligen al azar $10$ barrios y se encuesta a todas las familias de esos barrios. ¿Qué tipo de muestreo es?",
+        "difficulty": 1150,
+        "topic": "Población, muestra y lectura de datos",
+        "subtopic": "métodos de muestreo",
+        "options": [
+            "Sistemático",
+            "Por conglomerados",
+            "Aleatorio simple",
+            "Estratificado"
+        ],
+        "correct_option": "Por conglomerados",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES10-b9d2d4b582",
+        "content": "En $30$ hogares se contó el número de mascotas: $8$ hogares tienen $0$, $12$ tienen $1$, $6$ tienen $2$ y $4$ tienen $3$. ¿Cuál es la frecuencia relativa acumulada hasta $1$ mascota?",
+        "difficulty": 850,
+        "topic": "Población, muestra y lectura de datos",
+        "subtopic": "tablas de frecuencia y gráficos",
+        "options": [
+            "$20\\,\\%$",
+            "$\\approx 66{,}7\\,\\%$",
+            "$\\approx 26{,}7\\,\\%$",
+            "$40\\,\\%$"
+        ],
+        "correct_option": "$\\approx 66{,}7\\,\\%$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-44c00455e0",
+        "content": "Un colegio quiere mostrar cómo se reparte su presupuesto entre cinco rubros que suman el $100\\,\\%$. ¿Qué gráfico es el más adecuado?",
+        "difficulty": 1000,
+        "topic": "Población, muestra y lectura de datos",
+        "subtopic": "tablas de frecuencia y gráficos",
+        "options": [
+            "Un gráfico de líneas, porque los rubros van uno tras otro",
+            "Un histograma, porque los datos son porcentajes",
+            "Un diagrama de dispersión, porque hay cinco rubros",
+            "Un diagrama circular, porque muestra las partes de un total"
+        ],
+        "correct_option": "Un diagrama circular, porque muestra las partes de un total",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES10-c2c7585656",
+        "content": "Una tabla agrupa las edades de $20$ personas: $[10,\\ 15)$: $6$; $[15,\\ 20)$: $10$; $[20,\\ 25)$: $4$. Sara dice: «Hay $10$ personas de $15$ años». ¿Qué es correcto?",
+        "difficulty": 1150,
+        "topic": "Población, muestra y lectura de datos",
+        "subtopic": "tablas de frecuencia y gráficos",
+        "options": [
+            "Tiene razón: el intervalo empieza en $15$",
+            "Se equivoca: esas $10$ personas tienen $17{,}5$ años, la marca de clase",
+            "Se equivoca: hay $16$ personas de $15$ años, sumando los dos primeros intervalos",
+            "Se equivoca: $10$ personas tienen entre $15$ y menos de $20$ años; la tabla no dice cuántas tienen exactamente $15$"
+        ],
+        "correct_option": "Se equivoca: $10$ personas tienen entre $15$ y menos de $20$ años; la tabla no dice cuántas tienen exactamente $15$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-4bdd403cd0",
+        "content": "Un gráfico de barras compara las ventas de dos tiendas: A vendió $98$ millones y B $100$ millones. El eje vertical empieza en $95$ y la barra de B se ve casi el doble de alta que la de A. ¿Qué es correcto?",
+        "difficulty": 950,
+        "topic": "Población, muestra y lectura de datos",
+        "subtopic": "lectura crítica de estudios y gráficos",
+        "options": [
+            "No se puede leer nada, porque el eje no empieza en cero",
+            "La diferencia real es de unos $2$ millones (cerca del $2\\,\\%$); el eje que empieza en $95$ la exagera",
+            "B vendió $2$ veces más que A",
+            "B vendió casi el doble que A"
+        ],
+        "correct_option": "La diferencia real es de unos $2$ millones (cerca del $2\\,\\%$); el eje que empieza en $95$ la exagera",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES10-b5a273c841",
+        "content": "Un anuncio dice: «$9$ de cada $10$ odontólogos recomiendan la crema X». La letra pequeña aclara que se consultó a $10$ odontólogos elegidos por la marca. ¿Qué es correcto?",
+        "difficulty": 1100,
+        "topic": "Población, muestra y lectura de datos",
+        "subtopic": "lectura crítica de estudios y gráficos",
+        "options": [
+            "No es confiable, porque debería decir $90$ de cada $100$",
+            "Es confiable, porque el $90\\,\\%$ es un porcentaje muy alto",
+            "Es confiable, porque los odontólogos son expertos",
+            "La afirmación no es confiable: la muestra es de solo $10$ odontólogos escogidos por la marca, ni grande ni aleatoria"
+        ],
+        "correct_option": "La afirmación no es confiable: la muestra es de solo $10$ odontólogos escogidos por la marca, ni grande ni aleatoria",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-29c4d53585",
+        "content": "Un titular dice: «Los accidentes de moto en el pueblo subieron un $50\\,\\%$». El año pasado hubo $4$ y este año $6$. ¿Qué es correcto?",
+        "difficulty": 1150,
+        "topic": "Población, muestra y lectura de datos",
+        "subtopic": "lectura crítica de estudios y gráficos",
+        "options": [
+            "Es falso: el aumento es del $2\\,\\%$",
+            "Es un cambio enorme: la mitad de las motos del pueblo se accidentó",
+            "Es falso: de $4$ a $6$ el aumento es del $33\\,\\%$",
+            "El aumento es real, pero de solo $2$ accidentes; un porcentaje sobre una base tan pequeña hace ver el cambio enorme"
+        ],
+        "correct_option": "El aumento es real, pero de solo $2$ accidentes; un porcentaje sobre una base tan pequeña hace ver el cambio enorme",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-3f22200465",
+        "content": "Una encuesta aleatoria entre los estudiantes de un colegio de Medellín encuentra que el $70\\,\\%$ prefiere clases presenciales. Un periódico titula: «El $70\\,\\%$ de los estudiantes colombianos prefiere clases presenciales». ¿Qué es correcto?",
+        "difficulty": 1200,
+        "topic": "Población, muestra y lectura de datos",
+        "subtopic": "lectura crítica de estudios y gráficos",
+        "options": [
+            "El titular generaliza de más: la muestra representa a ese colegio, no a los estudiantes del país",
+            "El titular es incorrecto, porque el $70\\,\\%$ debería ser de $70$ estudiantes",
+            "El titular es correcto, porque la muestra fue aleatoria",
+            "El titular es correcto si se encuestó a más de $100$ estudiantes"
+        ],
+        "correct_option": "El titular generaliza de más: la muestra representa a ese colegio, no a los estudiantes del país",
+        "tags": [
+            "Argumentación"
+        ]
+    }
+]

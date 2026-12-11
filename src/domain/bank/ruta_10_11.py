@@ -15,20 +15,30 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass, field
 
-from src.domain.bank.mapa_10_11 import MAPS, PRECALCULO, TRIGONOMETRIA
+from src.domain.bank.mapa_10_11 import (
+    ESTADISTICA_10,
+    ESTADISTICA_11,
+    MAPS,
+    PRECALCULO,
+    TRIGONOMETRIA,
+)
 
 # The section of § 3 that holds each course's tables.
 _SECTIONS = {"### 10.°": TRIGONOMETRIA, "### 11.°": PRECALCULO}
-_ID = re.compile(r"^(?P<prefix>T10|C11)\.(?P<letter>[A-Z])(?P<num>\d+)$")
+# Spec 008 ES (FR-109): the statistics map (`MAPA_ESTADISTICA_10_11.md`) has the same § 3.
+STATISTICS_SECTIONS = {"### 10.°": ESTADISTICA_10, "### 11.°": ESTADISTICA_11}
+_ID = re.compile(r"^(?P<prefix>T10|C11|E10|E11)\.(?P<letter>[A-Z])(?P<num>\d+)$")
 _UNIT = re.compile(r"^\*\*(?P<code>N\d+)\s*·\s*(?P<title>[^*]+)\*\*")
 _CELL_SPLIT = re.compile(r"(?<!\\)\|")
-_ROW = re.compile(r"^\|\s*(?P<id>(?:T10|C11)\.[A-Z]\d+)\s*\|")
+_ROW = re.compile(r"^\|\s*(?P<id>(?:T10|C11|E10|E11)\.[A-Z]\d+)\s*\|")
 # «T10.G4–G6»: a range of the same topic letter.
-_RANGE = re.compile(r"(?P<prefix>T10|C11)\.(?P<letter>[A-Z])(?P<a>\d+)\s*[–-]\s*[A-Z]?(?P<b>\d+)")
-_ANY_ID = re.compile(r"(?:T10|C11)\.[A-Z]\d+")
-# A note the student does not need: «(DBA 4)», «(DBA 3, 6, 7)», «(Saber 11)».
-_NOTE = re.compile(r"\s*\((?:DBA[^)]*|Saber 11[^)]*)\)")
-_CITED_ID = re.compile(r"\s*\(?(?:T10|C11)\.[A-Z]\d+\)?")
+_RANGE = re.compile(
+    r"(?P<prefix>T10|C11|E10|E11)\.(?P<letter>[A-Z])(?P<a>\d+)\s*[–-]\s*[A-Z]?(?P<b>\d+)"
+)
+_ANY_ID = re.compile(r"(?:T10|C11|E10|E11)\.[A-Z]\d+")
+# A note the student does not need: «(DBA 4)», «(DBA 3, 6, 7)», «(Saber 11)», «(Estándares)».
+_NOTE = re.compile(r"\s*\((?:DBA[^)]*|Saber 11[^)]*|Estándares[^)]*)\)")
+_CITED_ID = re.compile(r"\s*\(?(?:T10|C11|E10|E11)\.[A-Z]\d+\)?")
 
 # A subtopic step is done with this many valid answers and this share right (FR-094).
 DONE_ANSWERS = 5
@@ -78,10 +88,14 @@ def _topic_of(course_id: str, subtopic: str) -> str | None:
     return None
 
 
-def parse_route(text: str) -> dict[str, list[Step]]:
+def parse_route(text: str, sections: dict[str, str] | None = None) -> dict[str, list[Step]]:
     """Course id → its steps in the map's order. Raises RouteError when a row names a subtopic off
-    the closed lists, a subtopic is missing or repeated, or a prerequisite names no step."""
-    routes: dict[str, list[Step]] = {course: [] for course in _SECTIONS.values()}
+    the closed lists, a subtopic is missing or repeated, or a prerequisite names no step.
+
+    `sections` maps a § 3 heading to its course: the 10.°–11.° map's by default,
+    `STATISTICS_SECTIONS` for the statistics map."""
+    sections = sections or _SECTIONS
+    routes: dict[str, list[Step]] = {course: [] for course in sections.values()}
     course = unit = unit_title = None
     lesson_table = False
     in_map = False
@@ -93,7 +107,7 @@ def parse_route(text: str) -> dict[str, list[Step]]:
         if not in_map:
             continue
         if line.startswith("### "):
-            course = next((c for head, c in _SECTIONS.items() if line.startswith(head)), None)
+            course = next((c for head, c in sections.items() if line.startswith(head)), None)
             unit = unit_title = None
             continue
         if course is None:

@@ -33,13 +33,20 @@ def test_spec008_fc_the_map_lists_a_topics_fichas(repo, client):
     res = client.get(f"/api/student/map/{course_id}", headers=headers_for(repo, student))
     assert res.status_code == 200, res.text
     fichas = {n["topic"]: n["fichas"] for n in res.json()["nodes"]}
+    # the topic's entry lesson (FR-091) goes first, then its cards
     assert fichas[_TOPIC] == [
+        {
+            "id": "C11.F0",
+            "title": "Máquinas de entrada y salida",
+            "subtopic": "",
+            "kind": "lesson",
+        },
         {
             "id": "C11.F5",
             "title": "Exponencial y logarítmica",
             "subtopic": _SUBTOPIC,
             "kind": "ficha",
-        }
+        },
     ]
     assert fichas["Otro tema"] == []
 
@@ -123,7 +130,7 @@ def test_spec008_le_the_map_lists_a_topics_lesson_first(repo, client):
             "kind": "lesson",
         }
     ]
-    assert [f["kind"] for f in fichas[_TOPIC]] == ["ficha"]
+    assert [f["kind"] for f in fichas[_TOPIC]] == ["lesson", "ficha"]
 
 
 def test_spec008_le_a_lesson_opens_for_who_may_open_the_map(repo, client):

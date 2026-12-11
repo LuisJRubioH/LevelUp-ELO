@@ -1,0 +1,2317 @@
+[
+    {
+        "id": "ES11-S11-a7fecf5f93",
+        "content": "Una encuesta estima un apoyo del $52\\,\\%$ a una propuesta, con margen de error de $3$ puntos porcentuales. Al sumar y restar ese margen a la estimación, ¿qué intervalo se obtiene?",
+        "difficulty": 1100,
+        "topic": "Diseño de estudios y estimación",
+        "subtopic": "estimación y margen de error",
+        "options": [
+            "Del $49\\,\\%$ al $55\\,\\%$.",
+            "Del $50{,}44\\,\\%$ al $53{,}56\\,\\%$.",
+            "Del $3\\,\\%$ al $52\\,\\%$.",
+            "Del $52\\,\\%$ al $55\\,\\%$."
+        ],
+        "correct_option": "Del $49\\,\\%$ al $55\\,\\%$.",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES11-S11-bee5c51a41",
+        "content": "La gráfica relaciona las horas de uso de cinco baterías y su carga restante. ¿Qué describe mejor la asociación observada?",
+        "difficulty": 1000,
+        "topic": "Correlación y regresión",
+        "subtopic": "diagramas de dispersión",
+        "options": [
+            "No se observa ninguna asociación.",
+            "A más horas de uso, menor carga restante.",
+            "A más horas de uso, mayor carga restante.",
+            "La carga permanece constante."
+        ],
+        "correct_option": "A más horas de uso, menor carga restante.",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/saber11/estadistica_01_06.webp"
+    },
+    {
+        "id": "ES11-S11-e5210a9252",
+        "content": "Una caja contiene cuatro pilas nuevas y dos usadas, indistinguibles al tacto. Se sacan dos pilas al azar sin devolver la primera. ¿Cuál es la probabilidad de que ambas sean nuevas?",
+        "difficulty": 1250,
+        "topic": "Técnicas de conteo",
+        "subtopic": "probabilidad con conteo",
+        "options": [
+            "$\\dfrac{1}{3}$",
+            "$\\dfrac{2}{5}$",
+            "$\\dfrac{4}{9}$",
+            "$\\dfrac{2}{3}$"
+        ],
+        "correct_option": "$\\dfrac{2}{5}$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-S11-72c409977c",
+        "content": "De siete voluntarios se elige un comité de tres personas, sin cargos distintos. ¿Cuántos comités diferentes pueden formarse?",
+        "difficulty": 1200,
+        "topic": "Técnicas de conteo",
+        "subtopic": "combinaciones",
+        "options": [
+            "$21$",
+            "$343$",
+            "$35$",
+            "$210$"
+        ],
+        "correct_option": "$35$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-S11-edc9ffb363",
+        "content": "En una competencia con seis finalistas, ¿de cuántas maneras se pueden asignar oro, plata y bronce si cada finalista recibe como máximo una medalla?",
+        "difficulty": 1150,
+        "topic": "Técnicas de conteo",
+        "subtopic": "permutaciones",
+        "options": [
+            "$20$",
+            "$18$",
+            "$216$",
+            "$120$"
+        ],
+        "correct_option": "$120$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-S11-8179829059",
+        "content": "En una muestra aleatoria de $200$ hogares de un municipio, $70$ separan residuos. Al aplicar esa proporción a los $1\\,800$ hogares del municipio, ¿cuántos se estima que separan residuos?",
+        "difficulty": 1100,
+        "topic": "Diseño de estudios y estimación",
+        "subtopic": "estimación y margen de error",
+        "options": [
+            "$1\\,260$ hogares",
+            "$70$ hogares",
+            "$630$ hogares",
+            "$700$ hogares"
+        ],
+        "correct_option": "$630$ hogares",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-S11-ab6172772f",
+        "content": "En varios barrios, durante los días más calurosos aumentan tanto la venta de helados como el uso de piscinas. Un estudiante concluye que comprar helado causa que las personas usen piscinas. ¿Por qué no está justificada la conclusión?",
+        "difficulty": 1250,
+        "topic": "Correlación y regresión",
+        "subtopic": "recta de regresión y causalidad",
+        "options": [
+            "La conclusión solo falla porque las ventas no se expresan en porcentajes.",
+            "La asociación puede explicarse por la temperatura y no demuestra causalidad.",
+            "Dos cantidades que aumentan juntas nunca están relacionadas.",
+            "La causalidad se demuestra siempre con dos variables que aumentan."
+        ],
+        "correct_option": "La asociación puede explicarse por la temperatura y no demuestra causalidad.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-S11-55a2985c37",
+        "content": "Dos sondeos independientes estiman el apoyo a una propuesta: $48\\,\\%$ y $51\\,\\%$, cada uno con margen de $3$ puntos porcentuales. Se afirma que esos resultados por sí solos prueban un aumento real. ¿Qué limita esa conclusión?",
+        "difficulty": 1500,
+        "topic": "Diseño de estudios y estimación",
+        "subtopic": "validez de las conclusiones",
+        "options": [
+            "Los intervalos de $45\\,\\%$ a $51\\,\\%$ y de $48\\,\\%$ a $54\\,\\%$ se superponen; los valores centrales no bastan para probar el aumento.",
+            "Los márgenes iguales obligan a que los porcentajes verdaderos sean idénticos.",
+            "Todo cambio de $3$ puntos porcentuales se debe necesariamente a un error.",
+            "El segundo sondeo prueba que exactamente el $51\\,\\%$ de la población apoya la propuesta."
+        ],
+        "correct_option": "Los intervalos de $45\\,\\%$ a $51\\,\\%$ y de $48\\,\\%$ a $54\\,\\%$ se superponen; los valores centrales no bastan para probar el aumento.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-S11-aa4f188e20",
+        "content": "Una balanza indica 245 g y su error absoluto máximo es 2 g. ¿Qué intervalo contiene todos los pesos reales compatibles con esa medición?",
+        "difficulty": 1000,
+        "topic": "Diseño de estudios y estimación",
+        "subtopic": "estimación y margen de error",
+        "options": [
+            "$[245,247]$ g",
+            "$[243,245]$ g",
+            "$[241,249]$ g",
+            "$[243,247]$ g"
+        ],
+        "correct_option": "$[243,247]$ g",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES11-S11-558ae33b7f",
+        "content": "Un control automático revisó 120 piezas: rechazó 18, de las cuales 12 tenían defecto; aceptó 102, de las cuales 3 tenían defecto. Se elige al azar una de las piezas rechazadas. ¿Cuál es la probabilidad de que tenga defecto?",
+        "difficulty": 1150,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "probabilidad condicional",
+        "options": [
+            "$\\frac{1}{8}$",
+            "$\\frac{4}{5}$",
+            "$\\frac{2}{3}$",
+            "$\\frac{1}{10}$"
+        ],
+        "correct_option": "$\\frac{2}{3}$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES11-S11-e679a49dc1",
+        "content": "Un medidor redondea longitudes a una cifra decimal; cuando hay empate, elige el valor mayor. Si muestra $24{,}6$ cm, ¿qué intervalo describe las longitudes que pueden haber producido esa lectura?",
+        "difficulty": 1350,
+        "topic": "Diseño de estudios y estimación",
+        "subtopic": "estimación y margen de error",
+        "options": [
+            "$[24{,}6;24{,}7)$ cm",
+            "$(24{,}55;24{,}65]$ cm",
+            "$[24{,}55;24{,}65)$ cm",
+            "$[24{,}5;24{,}7]$ cm"
+        ],
+        "correct_option": "$[24{,}55;24{,}65)$ cm",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-S11-f7a3d28520",
+        "content": "Una fábrica produce el $60\\,\\%$ de sus piezas en la línea A y el $40\\,\\%$ en B. Tienen defecto el $2\\,\\%$ de las piezas de A y el $5\\,\\%$ de las de B. Se elige al azar una pieza entre todas las defectuosas. ¿Cuál es la probabilidad de que provenga de B?",
+        "difficulty": 1600,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "probabilidad condicional",
+        "options": [
+            "$\\frac{2}{5}$",
+            "$\\frac{1}{20}$",
+            "$\\frac{1}{50}$",
+            "$\\frac{5}{8}$"
+        ],
+        "correct_option": "$\\frac{5}{8}$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-S11-f3ad74c141",
+        "content": "De ocho voluntarios, dos tienen experiencia y seis no. Se elegirá un comité de tres, sin cargos, que incluya al menos una persona con experiencia. ¿Cuántos comités distintos cumplen la condición?",
+        "difficulty": 1350,
+        "topic": "Técnicas de conteo",
+        "subtopic": "combinaciones",
+        "options": [
+            "$36$",
+            "$56$",
+            "$30$",
+            "$6$"
+        ],
+        "correct_option": "$36$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-S11-9a194d7398",
+        "content": "Dos rutas registraron 10 entregas cada una. En la primera el tiempo medio fue 20 min y en la segunda 30 min. En ambas, la varianza fue $4$ min$^2$, definida como el promedio de los cuadrados de las diferencias respecto a su propia media. ¿Cuál es la varianza de los 20 tiempos juntos?",
+        "difficulty": 1550,
+        "topic": "Correlación y regresión",
+        "subtopic": "coeficiente de variación",
+        "options": [
+            "$33$ min$^2$",
+            "$29$ min$^2$",
+            "$4$ min$^2$",
+            "$25$ min$^2$"
+        ],
+        "correct_option": "$29$ min$^2$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-S11-f1c7d0815c",
+        "content": "Un municipio tiene 600 hogares en el centro y 400 en la periferia. Se encuestan al azar 60 de cada zona: 18 del centro y 42 de la periferia separan residuos. Si se extrapola por separado la proporción de cada zona, ¿cuántos hogares del municipio se estima que separan residuos?",
+        "difficulty": 1450,
+        "topic": "Diseño de estudios y estimación",
+        "subtopic": "estimación y margen de error",
+        "options": [
+            "$300$",
+            "$700$",
+            "$460$",
+            "$500$"
+        ],
+        "correct_option": "$460$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-S11-f13d0ef71d",
+        "content": "Dos sensores independientes detectan una falla con probabilidades del $90\\,\\%$ y del $80\\,\\%$, respectivamente. El sistema avisa si al menos uno la detecta. Cuando ocurre una falla, ¿cuál es la probabilidad de que el sistema avise?",
+        "difficulty": 1250,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "independencia",
+        "options": [
+            "$72\\,\\%$",
+            "$85\\,\\%$",
+            "$100\\,\\%$",
+            "$98\\,\\%$"
+        ],
+        "correct_option": "$98\\,\\%$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-S11-73d474d6fd",
+        "content": "De cinco mujeres y cuatro hombres se elige un comité de cuatro personas, sin cargos, con al menos dos mujeres. Una estudiante calcula $\\binom52\\binom42=60$ y dice que contó todos los comités permitidos. ¿Cuál evaluación es correcta?",
+        "difficulty": 1650,
+        "topic": "Técnicas de conteo",
+        "subtopic": "combinaciones",
+        "options": [
+            "$60$ comités: al menos dos mujeres obliga a escoger exactamente dos.",
+            "$100$ comités: basta agregar el caso de tres mujeres, pues cuatro mujeres no está permitido.",
+            "$120$ comités: hay que duplicar los 60 para intercambiar mujeres y hombres.",
+            "$105$ comités: a los 60 se agregan 40 con tres mujeres y uno de los hombres, y 5 con cuatro mujeres."
+        ],
+        "correct_option": "$105$ comités: a los 60 se agregan 40 con tres mujeres y uno de los hombres, y 5 con cuatro mujeres.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-qpb16",
+        "content": "El número de permutaciones de $n$ objetos distintos es:",
+        "difficulty": 700,
+        "topic": "Técnicas de conteo",
+        "subtopic": "permutaciones",
+        "options": [
+            "$n!$",
+            "$n^2$",
+            "$2^n$",
+            "$\\frac{n!}{2}$"
+        ],
+        "correct_option": "$n!$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb18",
+        "content": "El número de permutaciones de $n$ objetos tomados de $r$ en $r$ es $P(n,r) =$",
+        "difficulty": 750,
+        "topic": "Técnicas de conteo",
+        "subtopic": "permutaciones",
+        "options": [
+            "$\\frac{n!}{(n-r)!}$",
+            "$\\frac{n!}{r!}$",
+            "$\\frac{n!}{r!(n-r)!}$",
+            "$n^r$"
+        ],
+        "correct_option": "$\\frac{n!}{(n-r)!}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb19",
+        "content": "$P(8, 3) =$",
+        "difficulty": 720,
+        "topic": "Técnicas de conteo",
+        "subtopic": "permutaciones",
+        "options": [
+            "$336$",
+            "$56$",
+            "$512$",
+            "$6720$"
+        ],
+        "correct_option": "$336$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb20",
+        "content": "El número de combinaciones de $n$ objetos tomados de $r$ en $r$ es $\\binom{n}{r} =$",
+        "difficulty": 750,
+        "topic": "Técnicas de conteo",
+        "subtopic": "combinaciones",
+        "options": [
+            "$\\frac{n!}{r!(n-r)!}$",
+            "$\\frac{n!}{(n-r)!}$",
+            "$n^r$",
+            "$\\frac{n!}{r!}$"
+        ],
+        "correct_option": "$\\frac{n!}{r!(n-r)!}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb21",
+        "content": "$\\binom{10}{3} =$",
+        "difficulty": 700,
+        "topic": "Técnicas de conteo",
+        "subtopic": "combinaciones",
+        "options": [
+            "$120$",
+            "$720$",
+            "$210$",
+            "$30$"
+        ],
+        "correct_option": "$120$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb22",
+        "content": "$\\binom{n}{0} =$",
+        "difficulty": 650,
+        "topic": "Técnicas de conteo",
+        "subtopic": "combinaciones",
+        "options": [
+            "$1$",
+            "$0$",
+            "$n$",
+            "$n!$"
+        ],
+        "correct_option": "$1$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb23",
+        "content": "$\\binom{n}{n} =$",
+        "difficulty": 650,
+        "topic": "Técnicas de conteo",
+        "subtopic": "combinaciones",
+        "options": [
+            "$1$",
+            "$n$",
+            "$0$",
+            "$n!$"
+        ],
+        "correct_option": "$1$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb24",
+        "content": "$\\binom{n}{r} = \\binom{n}{?}$ (propiedad de simetría):",
+        "difficulty": 700,
+        "topic": "Técnicas de conteo",
+        "subtopic": "combinaciones",
+        "options": [
+            "$n - r$",
+            "$r$",
+            "$n$",
+            "$r - 1$"
+        ],
+        "correct_option": "$n - r$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb25",
+        "content": "El número de permutaciones de $n$ objetos donde hay $n_1$ iguales, $n_2$ iguales, etc. es:",
+        "difficulty": 850,
+        "topic": "Técnicas de conteo",
+        "subtopic": "permutaciones",
+        "options": [
+            "$\\frac{n!}{n_1! \\cdot n_2! \\cdots n_k!}$",
+            "$n!$",
+            "$\\frac{n!}{k!}$",
+            "$n_1! \\cdot n_2! \\cdots n_k!$"
+        ],
+        "correct_option": "$\\frac{n!}{n_1! \\cdot n_2! \\cdots n_k!}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb26",
+        "content": "¿De cuántas formas se pueden sentar 6 personas en una mesa circular?",
+        "difficulty": 850,
+        "topic": "Técnicas de conteo",
+        "subtopic": "permutaciones",
+        "options": [
+            "$120$",
+            "$720$",
+            "$60$",
+            "$24$"
+        ],
+        "correct_option": "$120$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb27",
+        "content": "¿Cuántas palabras distintas se pueden formar con las letras de MISSISSIPPI?",
+        "difficulty": 950,
+        "topic": "Técnicas de conteo",
+        "subtopic": "permutaciones",
+        "options": [
+            "$34650$",
+            "$11!$",
+            "$\\frac{11!}{4!}$",
+            "$\\frac{11!}{2!4!}$"
+        ],
+        "correct_option": "$34650$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb28",
+        "content": "De un comité de 10 personas, ¿de cuántas formas se puede elegir un subcomité de 4?",
+        "difficulty": 750,
+        "topic": "Técnicas de conteo",
+        "subtopic": "combinaciones",
+        "options": [
+            "$210$",
+            "$5040$",
+            "$40$",
+            "$120$"
+        ],
+        "correct_option": "$210$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb29",
+        "content": "¿De cuántas formas se pueden distribuir 5 libros distintos en 3 estantes (importa el orden en cada estante)?",
+        "difficulty": 1000,
+        "topic": "Técnicas de conteo",
+        "subtopic": "permutaciones",
+        "options": [
+            "$3^5 = 243$",
+            "$5^3 = 125$",
+            "$\\binom{5}{3} = 10$",
+            "$5! = 120$"
+        ],
+        "correct_option": "$3^5 = 243$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb31",
+        "content": "$P(A | B) =$",
+        "difficulty": 750,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "probabilidad condicional",
+        "options": [
+            "$\\frac{P(A \\cap B)}{P(B)}$",
+            "$\\frac{P(A)}{P(B)}$",
+            "$P(A) \\cdot P(B)$",
+            "$\\frac{P(B)}{P(A)}$"
+        ],
+        "correct_option": "$\\frac{P(A \\cap B)}{P(B)}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb32",
+        "content": "Si $P(A) = 0.6$, $P(B) = 0.5$ y $P(A \\cap B) = 0.3$, entonces $P(A|B) =$",
+        "difficulty": 800,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "probabilidad condicional",
+        "options": [
+            "$0.6$",
+            "$0.5$",
+            "$0.3$",
+            "$0.75$"
+        ],
+        "correct_option": "$0.6$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb33",
+        "content": "La regla de la multiplicación establece: $P(A \\cap B) =$",
+        "difficulty": 780,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "probabilidad condicional",
+        "options": [
+            "$P(A|B) \\cdot P(B)$",
+            "$P(A) + P(B)$",
+            "$P(A) \\cdot P(B)$ siempre",
+            "$P(A|B) + P(B|A)$"
+        ],
+        "correct_option": "$P(A|B) \\cdot P(B)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb34",
+        "content": "Dos eventos $A$ y $B$ son independientes si y solo si:",
+        "difficulty": 800,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "independencia",
+        "options": [
+            "$P(A \\cap B) = P(A) \\cdot P(B)$",
+            "$P(A \\cup B) = P(A) + P(B)$",
+            "$P(A|B) = P(B)$",
+            "$P(A \\cap B) = 0$"
+        ],
+        "correct_option": "$P(A \\cap B) = P(A) \\cdot P(B)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb35",
+        "content": "Si $A$ y $B$ son independientes con $P(A) = 0.4$ y $P(B) = 0.3$, entonces $P(A \\cap B) =$",
+        "difficulty": 750,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "independencia",
+        "options": [
+            "$0.12$",
+            "$0.7$",
+            "$0.58$",
+            "$0.1$"
+        ],
+        "correct_option": "$0.12$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb36",
+        "content": "Si $A$ y $B$ son independientes, entonces $P(A|B) =$",
+        "difficulty": 780,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "independencia",
+        "options": [
+            "$P(A)$",
+            "$P(B)$",
+            "$P(A \\cap B)$",
+            "$0$"
+        ],
+        "correct_option": "$P(A)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb37",
+        "content": "¿Son mutuamente excluyentes e independientes la misma cosa?",
+        "difficulty": 850,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "independencia",
+        "options": [
+            "No",
+            "Sí",
+            "Solo si $P(A) = P(B)$",
+            "Solo si $P(A) > 0$"
+        ],
+        "correct_option": "No",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb38",
+        "content": "El Teorema de Probabilidad Total establece: si $\\{B_1, \\ldots, B_n\\}$ es una partición, $P(A) =$",
+        "difficulty": 900,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "probabilidad condicional",
+        "options": [
+            "$\\sum_{i=1}^{n} P(A|B_i) P(B_i)$",
+            "$\\sum_{i=1}^{n} P(B_i|A) P(A)$",
+            "$\\sum_{i=1}^{n} P(A) P(B_i)$",
+            "$\\prod_{i=1}^{n} P(A|B_i)$"
+        ],
+        "correct_option": "$\\sum_{i=1}^{n} P(A|B_i) P(B_i)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb39",
+        "content": "El Teorema de Bayes establece: $P(B_j | A) =$",
+        "difficulty": 950,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "probabilidad condicional",
+        "options": [
+            "$\\frac{P(A|B_j) P(B_j)}{\\sum_{i} P(A|B_i) P(B_i)}$",
+            "$\\frac{P(A) P(B_j)}{P(A|B_j)}$",
+            "$P(A|B_j) \\cdot P(A)$",
+            "$\\frac{P(B_j)}{P(A)}$"
+        ],
+        "correct_option": "$\\frac{P(A|B_j) P(B_j)}{\\sum_{i} P(A|B_i) P(B_i)}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb40",
+        "content": "Una enfermedad afecta al 1% de la población. Un test tiene sensibilidad 99% y especificidad 95%. Si una persona da positivo, la probabilidad de estar enferma es (aprox.):",
+        "difficulty": 1200,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "probabilidad condicional",
+        "options": [
+            "$\\approx 16.7\\%$",
+            "$\\approx 99\\%$",
+            "$\\approx 95\\%$",
+            "$\\approx 50\\%$"
+        ],
+        "correct_option": "$\\approx 16.7\\%$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-qpb41",
+        "content": "Tres fábricas producen el 30%, 45% y 25% de los productos. Las tasas de defectos son 2%, 3% y 2% respectivamente. Si se elige un producto defectuoso, la probabilidad de que venga de la fábrica 2 (Bayes) es:",
+        "difficulty": 1150,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "probabilidad condicional",
+        "options": [
+            "$\\frac{0.0135}{0.0245} \\approx 55.1\\%$",
+            "$45\\%$",
+            "$3\\%$",
+            "$\\frac{1}{3}$"
+        ],
+        "correct_option": "$\\frac{0.0135}{0.0245} \\approx 55.1\\%$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-qpb42",
+        "content": "En una urna hay 5 bolas rojas y 3 azules. Se extraen 2 sin reemplazo. $P(\\text{ambas rojas}) =$",
+        "difficulty": 800,
+        "topic": "Técnicas de conteo",
+        "subtopic": "con y sin reemplazo",
+        "options": [
+            "$\\frac{5}{14}$",
+            "$\\frac{25}{64}$",
+            "$\\frac{10}{28}$",
+            "$\\frac{1}{4}$"
+        ],
+        "correct_option": "$\\frac{5}{14}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb43",
+        "content": "En una urna hay 5 bolas rojas y 3 azules. Se extraen 2 con reemplazo. $P(\\text{ambas rojas}) =$",
+        "difficulty": 780,
+        "topic": "Técnicas de conteo",
+        "subtopic": "con y sin reemplazo",
+        "options": [
+            "$\\frac{25}{64}$",
+            "$\\frac{5}{14}$",
+            "$\\frac{5}{8}$",
+            "$\\frac{10}{16}$"
+        ],
+        "correct_option": "$\\frac{25}{64}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb48",
+        "content": "¿Cuántas manos de 5 cartas se pueden formar de una baraja de 52?",
+        "difficulty": 800,
+        "topic": "Técnicas de conteo",
+        "subtopic": "combinaciones",
+        "options": [
+            "$\\binom{52}{5} = 2598960$",
+            "$52^5$",
+            "$52 \\cdot 5$",
+            "$P(52,5)$"
+        ],
+        "correct_option": "$\\binom{52}{5} = 2598960$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb49",
+        "content": "Una variable aleatoria discreta $X$ satisface $\\sum_x P(X=x) =$",
+        "difficulty": 700,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "variable aleatoria y valor esperado",
+        "options": [
+            "$1$",
+            "$0$",
+            "$E[X]$",
+            "$\\infty$"
+        ],
+        "correct_option": "$1$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb50",
+        "content": "La esperanza (valor esperado) de $X$ discreta es $E[X] =$",
+        "difficulty": 750,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "variable aleatoria y valor esperado",
+        "options": [
+            "$\\sum_x x \\cdot P(X=x)$",
+            "$\\sum_x P(X=x)$",
+            "$\\sum_x x^2 P(X=x)$",
+            "$\\max(x) \\cdot P(X=x)$"
+        ],
+        "correct_option": "$\\sum_x x \\cdot P(X=x)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb51",
+        "content": "La varianza de $X$ se define como $\\text{Var}(X) =$",
+        "difficulty": 800,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "variable aleatoria y valor esperado",
+        "options": [
+            "$E[(X - \\mu)^2]$",
+            "$E[X] - \\mu$",
+            "$(E[X])^2$",
+            "$E[X^2]$"
+        ],
+        "correct_option": "$E[(X - \\mu)^2]$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb53",
+        "content": "La desviación estándar de $X$ es:",
+        "difficulty": 700,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "variable aleatoria y valor esperado",
+        "options": [
+            "$\\sqrt{\\text{Var}(X)}$",
+            "$\\text{Var}(X)$",
+            "$(\\text{Var}(X))^2$",
+            "$E[X]$"
+        ],
+        "correct_option": "$\\sqrt{\\text{Var}(X)}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb54",
+        "content": "$E[aX + b] =$",
+        "difficulty": 800,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "variable aleatoria y valor esperado",
+        "options": [
+            "$aE[X] + b$",
+            "$a^2 E[X] + b$",
+            "$aE[X]$",
+            "$E[X] + b$"
+        ],
+        "correct_option": "$aE[X] + b$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb58",
+        "content": "Si $X \\sim \\text{Binomial}(n, p)$, entonces $P(X = k) =$",
+        "difficulty": 850,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "binomial y noción de normal",
+        "options": [
+            "$\\binom{n}{k} p^k (1-p)^{n-k}$",
+            "$\\frac{n!}{k!} p^k$",
+            "$p^k (1-p)^{n-k}$",
+            "$\\binom{n}{k} p^k q^k$"
+        ],
+        "correct_option": "$\\binom{n}{k} p^k (1-p)^{n-k}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb59",
+        "content": "Si $X \\sim \\text{Binomial}(n, p)$, entonces $E[X] =$",
+        "difficulty": 800,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "binomial y noción de normal",
+        "options": [
+            "$np$",
+            "$np(1-p)$",
+            "$\\frac{n}{p}$",
+            "$p^n$"
+        ],
+        "correct_option": "$np$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb61",
+        "content": "Se lanza una moneda justa 10 veces. La probabilidad de obtener exactamente 3 caras es:",
+        "difficulty": 900,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "binomial y noción de normal",
+        "options": [
+            "$\\binom{10}{3} \\left(\\frac{1}{2}\\right)^{10}$",
+            "$\\frac{3}{10}$",
+            "$\\left(\\frac{1}{2}\\right)^3$",
+            "$\\binom{10}{3} \\left(\\frac{1}{2}\\right)^{3}$"
+        ],
+        "correct_option": "$\\binom{10}{3} \\left(\\frac{1}{2}\\right)^{10}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb79",
+        "content": "Si $X \\sim N(\\mu, \\sigma^2)$, la función de densidad tiene forma de:",
+        "difficulty": 700,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "binomial y noción de normal",
+        "options": [
+            "Campana simétrica",
+            "Línea recta",
+            "Escalón",
+            "Exponencial decreciente"
+        ],
+        "correct_option": "Campana simétrica",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb80",
+        "content": "Si $X \\sim N(\\mu, \\sigma^2)$, entonces $E[X] =$",
+        "difficulty": 700,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "binomial y noción de normal",
+        "options": [
+            "$\\mu$",
+            "$\\sigma$",
+            "$\\mu + \\sigma$",
+            "$\\sigma^2$"
+        ],
+        "correct_option": "$\\mu$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb83",
+        "content": "Para $Z \\sim N(0,1)$, $P(-1 \\leq Z \\leq 1) \\approx$",
+        "difficulty": 800,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "binomial y noción de normal",
+        "options": [
+            "$68\\%$",
+            "$95\\%$",
+            "$99.7\\%$",
+            "$50\\%$"
+        ],
+        "correct_option": "$68\\%$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb84",
+        "content": "Para $Z \\sim N(0,1)$, $P(-2 \\leq Z \\leq 2) \\approx$",
+        "difficulty": 800,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "binomial y noción de normal",
+        "options": [
+            "$95\\%$",
+            "$68\\%$",
+            "$99.7\\%$",
+            "$90\\%$"
+        ],
+        "correct_option": "$95\\%$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb85",
+        "content": "Para $Z \\sim N(0,1)$, $P(-3 \\leq Z \\leq 3) \\approx$",
+        "difficulty": 800,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "binomial y noción de normal",
+        "options": [
+            "$99.7\\%$",
+            "$95\\%$",
+            "$68\\%$",
+            "$100\\%$"
+        ],
+        "correct_option": "$99.7\\%$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb89",
+        "content": "La covarianza $\\text{Cov}(X,Y) =$",
+        "difficulty": 950,
+        "topic": "Correlación y regresión",
+        "subtopic": "covarianza y correlación",
+        "options": [
+            "$E[XY] - E[X]E[Y]$",
+            "$E[X]E[Y]$",
+            "$E[(X-Y)^2]$",
+            "$E[X+Y] - E[X]$"
+        ],
+        "correct_option": "$E[XY] - E[X]E[Y]$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb91",
+        "content": "El coeficiente de correlación $\\rho(X,Y)$ se define como:",
+        "difficulty": 950,
+        "topic": "Correlación y regresión",
+        "subtopic": "covarianza y correlación",
+        "options": [
+            "$\\frac{\\text{Cov}(X,Y)}{\\sigma_X \\sigma_Y}$",
+            "$\\frac{\\text{Var}(X)}{\\text{Var}(Y)}$",
+            "$\\text{Cov}(X,Y) \\cdot \\sigma_X$",
+            "$\\frac{E[XY]}{E[X]}$"
+        ],
+        "correct_option": "$\\frac{\\text{Cov}(X,Y)}{\\sigma_X \\sigma_Y}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb92",
+        "content": "El rango del coeficiente de correlación $\\rho$ es:",
+        "difficulty": 850,
+        "topic": "Correlación y regresión",
+        "subtopic": "covarianza y correlación",
+        "options": [
+            "$[-1, 1]$",
+            "$[0, 1]$",
+            "$(-\\infty, \\infty)$",
+            "$[0, \\infty)$"
+        ],
+        "correct_option": "$[-1, 1]$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb97",
+        "content": "En el problema del cumpleaños, la probabilidad de que al menos 2 de 23 personas compartan cumpleaños es aproximadamente:",
+        "difficulty": 1000,
+        "topic": "Técnicas de conteo",
+        "subtopic": "probabilidad con conteo",
+        "options": [
+            "$\\approx 50\\%$",
+            "$\\approx 23\\%$",
+            "$\\approx 6\\%$",
+            "$\\approx 90\\%$"
+        ],
+        "correct_option": "$\\approx 50\\%$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb99",
+        "content": "Si se lanzan 100 monedas justas, el número esperado de caras es:",
+        "difficulty": 700,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "variable aleatoria y valor esperado",
+        "options": [
+            "$50$",
+            "$100$",
+            "$25$",
+            "$75$"
+        ],
+        "correct_option": "$50$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-qpb100",
+        "content": "Si $X \\sim \\text{Binomial}(100, 0.5)$, entonces $\\sigma =$",
+        "difficulty": 900,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "binomial y noción de normal",
+        "options": [
+            "$5$",
+            "$25$",
+            "$50$",
+            "$10$"
+        ],
+        "correct_option": "$5$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-99e950ed17",
+        "content": "¿Cuántas claves distintas de $4$ dígitos se pueden formar usando una vez cada uno de los dígitos $1,\\ 1,\\ 2,\\ 3$?",
+        "difficulty": 1100,
+        "topic": "Técnicas de conteo",
+        "subtopic": "permutaciones",
+        "options": [
+            "$6$",
+            "$4$",
+            "$24$",
+            "$12$"
+        ],
+        "correct_option": "$12$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-a3b2684f4f",
+        "content": "Para sentar a $5$ personas en una fila con la condición de que Ana y Beto queden juntos, Carla calcula $4! \\cdot 2 = 48$ maneras. ¿Qué es correcto?",
+        "difficulty": 1200,
+        "topic": "Técnicas de conteo",
+        "subtopic": "permutaciones",
+        "options": [
+            "Carla se equivoca: son $5! - 4! = 96$",
+            "Carla tiene razón: Ana y Beto forman un bloque, hay $4!$ órdenes de $4$ elementos y el bloque tiene $2$ órdenes internos",
+            "Carla se equivoca: son $5! = 120$",
+            "Carla se equivoca: son $4! = 24$, porque el bloque no se reordena"
+        ],
+        "correct_option": "Carla tiene razón: Ana y Beto forman un bloque, hay $4!$ órdenes de $4$ elementos y el bloque tiene $2$ órdenes internos",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-e1a5e7217e",
+        "content": "Para elegir un comité de $3$ personas, sin cargos, entre $8$ candidatos, Lucía calcula $8 \\cdot 7 \\cdot 6 = 336$. ¿Qué es correcto?",
+        "difficulty": 1150,
+        "topic": "Técnicas de conteo",
+        "subtopic": "combinaciones",
+        "options": [
+            "Lucía tiene razón",
+            "Lucía se equivoca: son $8^3 = 512$",
+            "Lucía se equivoca: son $8 \\cdot 3 = 24$",
+            "Lucía se equivoca: en un comité sin cargos el orden no importa; hay que dividir entre $3! = 6$, y son $56$"
+        ],
+        "correct_option": "Lucía se equivoca: en un comité sin cargos el orden no importa; hay que dividir entre $3! = 6$, y son $56$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-3d38a1657a",
+        "content": "Se forman contraseñas de $3$ letras con las letras A, B, C, D y E. ¿Cuántas hay si se permite repetir letras y cuántas si no?",
+        "difficulty": 950,
+        "topic": "Técnicas de conteo",
+        "subtopic": "con y sin reemplazo",
+        "options": [
+            "Con repetición $125$; sin repetición $10$",
+            "Con repetición $60$; sin repetición $125$",
+            "Con repetición $15$; sin repetición $10$",
+            "Con repetición $125$; sin repetición $60$"
+        ],
+        "correct_option": "Con repetición $125$; sin repetición $60$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-88115884a2",
+        "content": "Una urna tiene $4$ bolas rojas y $6$ azules. Se sacan $2$ bolas. ¿Cuál es la probabilidad de que las dos sean rojas sin reemplazo y con reemplazo?",
+        "difficulty": 1100,
+        "topic": "Técnicas de conteo",
+        "subtopic": "con y sin reemplazo",
+        "options": [
+            "Sin reemplazo $\\dfrac{2}{15}$; con reemplazo $\\dfrac{4}{25}$",
+            "Las dos son $\\dfrac{4}{25}$",
+            "Sin reemplazo $\\dfrac{7}{10}$; con reemplazo $\\dfrac{4}{5}$",
+            "Sin reemplazo $\\dfrac{4}{25}$; con reemplazo $\\dfrac{2}{15}$"
+        ],
+        "correct_option": "Sin reemplazo $\\dfrac{2}{15}$; con reemplazo $\\dfrac{4}{25}$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-e9ef87e3f1",
+        "content": "En una rifa de $100$ boletas se sacan $3$ premios, uno tras otro y sin devolver las boletas. Antes del sorteo, Tomás dice que la probabilidad de que su boleta gane el segundo premio es $\\dfrac{1}{99}$, porque para entonces ya habrá salido una. ¿Qué es correcto?",
+        "difficulty": 1250,
+        "topic": "Técnicas de conteo",
+        "subtopic": "con y sin reemplazo",
+        "options": [
+            "Se equivoca: antes del sorteo su boleta tiene la misma probabilidad de salir en cualquier lugar, $\\dfrac{1}{100}$ para el segundo premio",
+            "Se equivoca: es $\\dfrac{2}{100}$, porque es el segundo premio",
+            "Se equivoca: es $\\dfrac{3}{100}$",
+            "Tiene razón"
+        ],
+        "correct_option": "Se equivoca: antes del sorteo su boleta tiene la misma probabilidad de salir en cualquier lugar, $\\dfrac{1}{100}$ para el segundo premio",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-5b05de3467",
+        "content": "¿En cuál de estas situaciones las extracciones son con reemplazo?",
+        "difficulty": 1000,
+        "topic": "Técnicas de conteo",
+        "subtopic": "con y sin reemplazo",
+        "options": [
+            "Se lanza un dado tres veces y se anota cada resultado",
+            "Se sacan $2$ bolas de una urna una tras otra, sin devolverlas",
+            "Se reparten $5$ cartas de una baraja a un jugador",
+            "Se eligen $3$ estudiantes distintos para un comité"
+        ],
+        "correct_option": "Se lanza un dado tres veces y se anota cada resultado",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES11-be89e30764",
+        "content": "De $5$ estudiantes, entre ellos Ana, se eligen al azar $2$ para representar al curso. ¿Cuál es la probabilidad de que Ana quede elegida?",
+        "difficulty": 1050,
+        "topic": "Técnicas de conteo",
+        "subtopic": "probabilidad con conteo",
+        "options": [
+            "$\\dfrac{1}{2}$",
+            "$\\dfrac{1}{5}$",
+            "$\\dfrac{1}{10}$",
+            "$\\dfrac{2}{5}$"
+        ],
+        "correct_option": "$\\dfrac{2}{5}$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-434df3c47f",
+        "content": "En un sorteo se escogen al azar $3$ números distintos del $1$ al $10$, sin importar el orden. Si una persona marca $3$ números, ¿cuál es la probabilidad de acertar los tres?",
+        "difficulty": 1150,
+        "topic": "Técnicas de conteo",
+        "subtopic": "probabilidad con conteo",
+        "options": [
+            "$\\dfrac{1}{120}$",
+            "$\\dfrac{1}{1000}$",
+            "$\\dfrac{3}{10}$",
+            "$\\dfrac{1}{720}$"
+        ],
+        "correct_option": "$\\dfrac{1}{120}$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-6bd285dce7",
+        "content": "Se lanzan $3$ monedas. Ana dice: «La probabilidad de obtener al menos una cara es $\\dfrac{3}{8}$, porque hay $3$ resultados con una cara». ¿Qué es correcto?",
+        "difficulty": 1200,
+        "topic": "Técnicas de conteo",
+        "subtopic": "probabilidad con conteo",
+        "options": [
+            "Se equivoca: es $1 - \\dfrac{3}{8} = \\dfrac{5}{8}$",
+            "Se equivoca: «al menos una cara» es todo salvo SSS, así que la probabilidad es $\\dfrac{7}{8}$",
+            "Tiene razón",
+            "Se equivoca: es $\\dfrac{1}{2}$"
+        ],
+        "correct_option": "Se equivoca: «al menos una cara» es todo salvo SSS, así que la probabilidad es $\\dfrac{7}{8}$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-6461de9799",
+        "content": "Se sacan al azar $2$ cartas, sin devolverlas, de una baraja española de $40$ cartas ($10$ de cada palo). ¿Cuál es la probabilidad de que las dos sean de oros?",
+        "difficulty": 1100,
+        "topic": "Técnicas de conteo",
+        "subtopic": "probabilidad con conteo",
+        "options": [
+            "$\\dfrac{1}{2}$",
+            "$\\dfrac{3}{52}$",
+            "$\\dfrac{1}{4}$",
+            "$\\dfrac{1}{16}$"
+        ],
+        "correct_option": "$\\dfrac{3}{52}$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-baa1934e8e",
+        "content": "De $200$ estudiantes, $80$ hacen deporte: $70$ de ellos aprobaron y $10$ no. De los $120$ que no hacen deporte, $80$ aprobaron y $40$ no. Si se elige al azar un estudiante que hace deporte, ¿cuál es la probabilidad de que haya aprobado?",
+        "difficulty": 1050,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "probabilidad condicional",
+        "options": [
+            "$\\dfrac{7}{20}$",
+            "$\\dfrac{7}{8}$",
+            "$\\dfrac{7}{15}$",
+            "$\\dfrac{3}{4}$"
+        ],
+        "correct_option": "$\\dfrac{7}{8}$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES11-da796b977a",
+        "content": "Para dos eventos se sabe que $P(A) = 0{,}5$, $P(B) = 0{,}4$ y $P(A \\cap B) = 0{,}2$. ¿Qué es correcto?",
+        "difficulty": 1150,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "independencia",
+        "options": [
+            "No son ni lo uno ni lo otro, porque sus probabilidades deberían sumar $1$",
+            "Son dependientes, porque $P(A \\cap B)$ no es cero",
+            "Son independientes, porque $0{,}5 \\cdot 0{,}4 = 0{,}2$, pero no son excluyentes, porque pueden ocurrir juntos",
+            "Son excluyentes, porque son independientes"
+        ],
+        "correct_option": "Son independientes, porque $0{,}5 \\cdot 0{,}4 = 0{,}2$, pero no son excluyentes, porque pueden ocurrir juntos",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-5948cd64af",
+        "content": "En un grupo de $300$ personas hay $150$ hombres y $150$ mujeres; usan gafas $60$ hombres y $60$ mujeres. ¿Usar gafas es independiente del sexo en este grupo?",
+        "difficulty": 1050,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "independencia",
+        "options": [
+            "Sí, porque hombres y mujeres son grupos que no se mezclan",
+            "No: $P(\\text{gafas} \\mid \\text{hombre}) = \\dfrac{60}{300} = 0{,}2$, distinta de $0{,}4$",
+            "Sí: $P(\\text{gafas} \\mid \\text{hombre}) = \\dfrac{60}{150} = 0{,}4$, igual que $P(\\text{gafas}) = \\dfrac{120}{300}$",
+            "No: hay $60$ hombres con gafas, y no cero"
+        ],
+        "correct_option": "Sí: $P(\\text{gafas} \\mid \\text{hombre}) = \\dfrac{60}{150} = 0{,}4$, igual que $P(\\text{gafas}) = \\dfrac{120}{300}$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES11-bd53e9faf1",
+        "content": "Una boleta de rifa cuesta $\\$2000$ y el premio es de $\\$100\\,000$, con probabilidad $\\dfrac{1}{100}$ de ganar. ¿Cuál es la ganancia esperada al comprar una boleta?",
+        "difficulty": 1100,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "variable aleatoria y valor esperado",
+        "options": [
+            "$\\$1000$",
+            "$-\\$1000$",
+            "$-\\$2000$",
+            "$\\$98\\,000$"
+        ],
+        "correct_option": "$-\\$1000$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-d4336346f1",
+        "content": "En un barrio, el número de hijos por familia tiene valor esperado $2{,}3$. ¿Qué significa?",
+        "difficulty": 1150,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "variable aleatoria y valor esperado",
+        "options": [
+            "Que la mayoría de las familias tiene $2{,}3$ hijos",
+            "Que una familia elegida al azar tiene con seguridad $2$ o $3$ hijos",
+            "Nada: un valor esperado tiene que ser un número entero",
+            "Que, en promedio, las familias del barrio tienen $2{,}3$ hijos, aunque ninguna tenga exactamente $2{,}3$"
+        ],
+        "correct_option": "Que, en promedio, las familias del barrio tienen $2{,}3$ hijos, aunque ninguna tenga exactamente $2{,}3$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES11-f47bf683fc",
+        "content": "Una tabla asigna a $X = 0,\\ 1,\\ 2,\\ 3$ las probabilidades $0{,}2;\\ 0{,}3;\\ 0{,}4;\\ 0{,}2$. Un estudiante dice que es una distribución de probabilidad válida. ¿Qué es correcto?",
+        "difficulty": 1200,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "variable aleatoria y valor esperado",
+        "options": [
+            "Lo es: todas las probabilidades están entre $0$ y $1$",
+            "No lo es: los cuatro valores deberían tener la misma probabilidad",
+            "Lo es: se puede calcular $E[X] = 1{,}7$",
+            "No lo es: las probabilidades suman $1{,}1$, y deben sumar $1$"
+        ],
+        "correct_option": "No lo es: las probabilidades suman $1{,}1$, y deben sumar $1$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-f081f244f0",
+        "content": "Un examen tiene $4$ preguntas de $4$ opciones cada una, y un estudiante responde todas al azar. ¿Cuál es la probabilidad de que acierte exactamente $2$?",
+        "difficulty": 1100,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "binomial y noción de normal",
+        "options": [
+            "$\\dfrac{9}{256}$",
+            "$\\dfrac{1}{16}$",
+            "$\\dfrac{27}{128}$",
+            "$\\dfrac{1}{2}$"
+        ],
+        "correct_option": "$\\dfrac{27}{128}$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-3690f6050a",
+        "content": "Las estaturas de un grupo grande siguen aproximadamente una distribución normal con media $165$ cm y desviación estándar $7$ cm. ¿Qué porcentaje del grupo mide entre $151$ y $179$ cm?",
+        "difficulty": 1150,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "binomial y noción de normal",
+        "options": [
+            "Cerca del $99{,}7\\,\\%$",
+            "Cerca del $50\\,\\%$",
+            "Cerca del $95\\,\\%$",
+            "Cerca del $68\\,\\%$"
+        ],
+        "correct_option": "Cerca del $95\\,\\%$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES11-a788b28c02",
+        "content": "Los puntajes de una prueba siguen aproximadamente una normal con media $70$ y desviación estándar $10$. Mario afirma: «Un puntaje de $95$ es tan raro como uno de $45$, y por encima de $90$ queda cerca del $2{,}5\\,\\%$». ¿Qué es correcto?",
+        "difficulty": 1250,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "binomial y noción de normal",
+        "options": [
+            "Se equivoca en la segunda: por encima de $90$ queda el $32\\,\\%$",
+            "Se equivoca en la primera: $95$ es más raro porque es mayor",
+            "Se equivoca en la segunda: por encima de $90$ queda el $5\\,\\%$",
+            "Tiene razón en las dos: $95$ y $45$ están a $2{,}5$ desviaciones de la media, y por encima de dos desviaciones queda la mitad del $5\\,\\%$"
+        ],
+        "correct_option": "Tiene razón en las dos: $95$ y $45$ están a $2{,}5$ desviaciones de la media, y por encima de dos desviaciones queda la mitad del $5\\,\\%$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-0ac7a3254a",
+        "content": "La gráfica muestra las horas de estudio en la semana y el puntaje en una prueba de $12$ estudiantes. ¿Qué describe mejor la relación?",
+        "difficulty": 850,
+        "topic": "Correlación y regresión",
+        "subtopic": "diagramas de dispersión",
+        "options": [
+            "A más horas de estudio, menor puntaje: asociación negativa",
+            "A más horas de estudio, el puntaje tiende a ser mayor: asociación positiva",
+            "No hay relación, porque algunos puntos no siguen la tendencia",
+            "Cada hora de estudio sube el puntaje exactamente $10$ puntos"
+        ],
+        "correct_option": "A más horas de estudio, el puntaje tiende a ser mayor: asociación positiva",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/estadistica/correlacion_01_01.webp"
+    },
+    {
+        "id": "ES11-e12afff888",
+        "content": "La gráfica muestra el fertilizante aplicado a $12$ parcelas y su producción. ¿Qué describe mejor la relación?",
+        "difficulty": 1000,
+        "topic": "Correlación y regresión",
+        "subtopic": "diagramas de dispersión",
+        "options": [
+            "Asociación negativa: más fertilizante, menos producción",
+            "No hay relación, porque los puntos no forman una recta",
+            "Asociación positiva: más fertilizante, siempre más producción",
+            "Hay relación, pero no lineal: la producción sube hasta unos $60$ kg de fertilizante y después baja"
+        ],
+        "correct_option": "Hay relación, pero no lineal: la producción sube hasta unos $60$ kg de fertilizante y después baja",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/estadistica/correlacion_01_02.webp"
+    },
+    {
+        "id": "ES11-4dfb5f405c",
+        "content": "En un diagrama de dispersión de edad (años) y estatura (cm) de $20$ niños de $6$ a $12$ años, todos los puntos siguen una tendencia creciente salvo uno: $(8,\\ 190)$. ¿Qué es lo más razonable?",
+        "difficulty": 1100,
+        "topic": "Correlación y regresión",
+        "subtopic": "diagramas de dispersión",
+        "options": [
+            "Revisar ese dato: $190$ cm a los $8$ años es casi imposible, y es probable que sea un error de registro",
+            "Borrarlo sin revisar, porque arruina la tendencia",
+            "No concluir nada: con un dato raro el diagrama no sirve",
+            "Concluir que la estatura no depende de la edad"
+        ],
+        "correct_option": "Revisar ese dato: $190$ cm a los $8$ años es casi imposible, y es probable que sea un error de registro",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-497109dc66",
+        "content": "Se registran varios viajes en carro que empiezan con el tanque lleno: en el eje $x$, los kilómetros recorridos; en el eje $y$, la gasolina que queda en el tanque al final. ¿Qué asociación se espera en el diagrama de dispersión?",
+        "difficulty": 950,
+        "topic": "Correlación y regresión",
+        "subtopic": "diagramas de dispersión",
+        "options": [
+            "Negativa y perfecta: todos los puntos sobre una recta, porque cada carro gasta lo mismo por kilómetro",
+            "Negativa: a más kilómetros recorridos, menos gasolina queda",
+            "Ninguna, porque el tanque se llena antes de cada viaje",
+            "Positiva, porque los dos números crecen durante el viaje"
+        ],
+        "correct_option": "Negativa: a más kilómetros recorridos, menos gasolina queda",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-db53be1b6b",
+        "content": "¿En cuál de estas descripciones de un diagrama de dispersión es más fuerte la asociación lineal?",
+        "difficulty": 1150,
+        "topic": "Correlación y regresión",
+        "subtopic": "diagramas de dispersión",
+        "options": [
+            "Los puntos están muy cerca de una recta que baja",
+            "Los puntos están muy cerca de una recta horizontal",
+            "Los puntos forman una curva en forma de U",
+            "Los puntos están muy dispersos alrededor de una recta que sube con mucha pendiente"
+        ],
+        "correct_option": "Los puntos están muy cerca de una recta que baja",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES11-60a5328155",
+        "content": "Un conjunto de datos tiene media $50$ y desviación estándar $5$. ¿Cuál es su coeficiente de variación?",
+        "difficulty": 900,
+        "topic": "Correlación y regresión",
+        "subtopic": "coeficiente de variación",
+        "options": [
+            "$45\\,\\%$",
+            "$10\\,\\%$",
+            "$1000\\,\\%$",
+            "$250\\,\\%$"
+        ],
+        "correct_option": "$10\\,\\%$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-8414edd5bd",
+        "content": "El peso de un grupo de elefantes tiene media $5000$ kg y desviación estándar $400$ kg; el de un grupo de ratones, media $20$ g y desviación $4$ g. ¿Qué grupo tiene pesos relativamente más variables?",
+        "difficulty": 1100,
+        "topic": "Correlación y regresión",
+        "subtopic": "coeficiente de variación",
+        "options": [
+            "Los ratones: su coeficiente de variación es $20\\,\\%$ y el de los elefantes $8\\,\\%$",
+            "No se pueden comparar, porque están en unidades distintas",
+            "Los elefantes: su coeficiente es $1250\\,\\%$ y el de los ratones $500\\,\\%$",
+            "Los elefantes: su desviación, $400$, es mucho mayor que $4$"
+        ],
+        "correct_option": "Los ratones: su coeficiente de variación es $20\\,\\%$ y el de los elefantes $8\\,\\%$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-163851b794",
+        "content": "Carlos dice: «Un coeficiente de variación de $5\\,\\%$ en unas notas de $0$ a $100$ y uno de $5\\,\\%$ en estaturas en centímetros significan lo mismo: en los dos casos la desviación estándar es $5$». ¿Qué es correcto?",
+        "difficulty": 1200,
+        "topic": "Correlación y regresión",
+        "subtopic": "coeficiente de variación",
+        "options": [
+            "Tiene razón: un coeficiente de $5\\,\\%$ siempre corresponde a una desviación de $5$",
+            "Se equivoca: el coeficiente de las estaturas se expresa en centímetros",
+            "Se equivoca: un coeficiente de $5\\,\\%$ indica que el $5\\,\\%$ de los datos se aleja de la media",
+            "Se equivoca: el coeficiente es relativo; en cada caso la desviación es el $5\\,\\%$ de su propia media, que puede ser distinta"
+        ],
+        "correct_option": "Se equivoca: el coeficiente es relativo; en cada caso la desviación es el $5\\,\\%$ de su propia media, que puede ser distinta",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-a388ea194a",
+        "content": "La máquina A llena botellas de $250$ ml con desviación estándar $5$ ml; la B, de $1000$ ml con desviación $12$ ml. ¿Cuáles son sus coeficientes de variación y cuál es relativamente más precisa?",
+        "difficulty": 1000,
+        "topic": "Correlación y regresión",
+        "subtopic": "coeficiente de variación",
+        "options": [
+            "A: $50\\,\\%$ y B: $\\approx 83\\,\\%$; la A es más precisa",
+            "A: $2\\,\\%$ y B: $1{,}2\\,\\%$; la A es más precisa porque su desviación es menor",
+            "A: $2\\,\\%$ y B: $1{,}2\\,\\%$; la B es relativamente más precisa",
+            "A: $0{,}02\\,\\%$ y B: $0{,}012\\,\\%$; la B es más precisa"
+        ],
+        "correct_option": "A: $2\\,\\%$ y B: $1{,}2\\,\\%$; la B es relativamente más precisa",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-3856c497bf",
+        "content": "El rendimiento mensual del fondo X tiene media $2\\,\\%$ y desviación $1\\,\\%$; el del fondo Y, media $4\\,\\%$ y desviación $3\\,\\%$. ¿Cuál tiene menos variación por cada unidad de rendimiento?",
+        "difficulty": 1150,
+        "topic": "Correlación y regresión",
+        "subtopic": "coeficiente de variación",
+        "options": [
+            "Ninguno: en los dos la desviación es menor que la media",
+            "X: su desviación es el $50\\,\\%$ de su media; en Y es el $75\\,\\%$",
+            "X, porque su desviación es $1$ y la de Y es $3$",
+            "Y, porque rinde más"
+        ],
+        "correct_option": "X: su desviación es el $50\\,\\%$ de su media; en Y es el $75\\,\\%$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES11-13b5eedc5b",
+        "content": "Entre las horas diarias de videojuego y el promedio de notas de un grupo de estudiantes, el coeficiente de correlación es $r = -0{,}92$. ¿Qué significa?",
+        "difficulty": 1000,
+        "topic": "Correlación y regresión",
+        "subtopic": "covarianza y correlación",
+        "options": [
+            "Asociación débil, porque el coeficiente es negativo",
+            "Por cada hora de videojuego, el promedio baja $0{,}92$",
+            "Asociación lineal negativa fuerte: a más horas de videojuego, el promedio tiende a ser menor",
+            "Los videojuegos hacen que baje el promedio"
+        ],
+        "correct_option": "Asociación lineal negativa fuerte: a más horas de videojuego, el promedio tiende a ser menor",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES11-6fa888c8f5",
+        "content": "Cuatro estudios dan estos coeficientes de correlación: $0{,}3$; $-0{,}8$; $0{,}6$ y $-0{,}1$. ¿Cuál indica la asociación lineal más fuerte?",
+        "difficulty": 1100,
+        "topic": "Correlación y regresión",
+        "subtopic": "covarianza y correlación",
+        "options": [
+            "$0{,}6$, porque es el mayor de los positivos",
+            "Ninguno: una asociación es fuerte solo si $r = 1$",
+            "$-0{,}1$, porque es el más cercano a cero",
+            "$-0{,}8$"
+        ],
+        "correct_option": "$-0{,}8$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES11-79df603ae6",
+        "content": "Un estudiante toma $x = -2,\\ -1,\\ 0,\\ 1,\\ 2$ y $y = x^2$, calcula el coeficiente de correlación y obtiene $r = 0$. Concluye: «$x$ e $y$ no tienen ninguna relación». ¿Qué es correcto?",
+        "difficulty": 1200,
+        "topic": "Correlación y regresión",
+        "subtopic": "covarianza y correlación",
+        "options": [
+            "Tiene razón: $r = 0$ significa que no hay ninguna relación",
+            "Se equivoca: $r = 0$ solo dice que no hay relación lineal; aquí $y$ está determinada por $x$ y los puntos forman una parábola",
+            "Se equivoca: como $y$ depende de $x$, $r$ debe valer $1$",
+            "Tiene razón, y además $r = 0$ muestra que los datos están mal tomados"
+        ],
+        "correct_option": "Se equivoca: $r = 0$ solo dice que no hay relación lineal; aquí $y$ está determinada por $x$ y los puntos forman una parábola",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-da61420862",
+        "content": "Para las horas de estudio $x = 1,\\ 2,\\ 3,\\ 4$ y las notas $y = 2,\\ 4,\\ 5,\\ 7$, Pablo calcula la covarianza (promedio de los productos de las diferencias respecto a las medias) y obtiene $2$. Dice: «La correlación es débil, porque $2$ es un número pequeño». ¿Qué es correcto?",
+        "difficulty": 1300,
+        "topic": "Correlación y regresión",
+        "subtopic": "covarianza y correlación",
+        "options": [
+            "Se equivoca: la covarianza depende de las unidades; al dividirla entre las desviaciones ($\\approx 1{,}12$ y $\\approx 1{,}80$) da $r \\approx 0{,}99$, una correlación casi perfecta",
+            "Se equivoca: la correlación es $2$, muy fuerte",
+            "Tiene razón: una covarianza menor que $5$ indica correlación débil",
+            "Tiene razón: la correlación es $2/4 = 0{,}5$, moderada"
+        ],
+        "correct_option": "Se equivoca: la covarianza depende de las unidades; al dividirla entre las desviaciones ($\\approx 1{,}12$ y $\\approx 1{,}80$) da $r \\approx 0{,}99$, una correlación casi perfecta",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-a37a3798d1",
+        "content": "La recta de ajuste entre las horas de estudio ($x$) y la nota ($y$) de un curso es $y = 2{,}1 + 0{,}4x$. ¿Qué nota predice para $5$ horas de estudio?",
+        "difficulty": 900,
+        "topic": "Correlación y regresión",
+        "subtopic": "recta de regresión y causalidad",
+        "options": [
+            "$10{,}9$",
+            "$2{,}0$",
+            "$2{,}5$",
+            "$4{,}1$"
+        ],
+        "correct_option": "$4{,}1$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-35c56ab00e",
+        "content": "El arriendo mensual $y$ (en miles de pesos) de apartamentos de un barrio se ajusta con la recta $y = 200 + 12x$, donde $x$ es el área en m². ¿Qué significa el $12$?",
+        "difficulty": 1000,
+        "topic": "Correlación y regresión",
+        "subtopic": "recta de regresión y causalidad",
+        "options": [
+            "Un apartamento de $0$ m² cuesta $12$ mil pesos",
+            "Por cada m² adicional, el arriendo predicho aumenta $12$ mil pesos",
+            "Todo apartamento del barrio cuesta exactamente $200 + 12x$",
+            "Por cada $12$ m², el arriendo sube mil pesos"
+        ],
+        "correct_option": "Por cada m² adicional, el arriendo predicho aumenta $12$ mil pesos",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES11-3ad36eefb6",
+        "content": "Con datos de niños de $2$ a $10$ años se obtuvo la recta estatura (cm) $= 80 + 6 \\cdot$ edad (años). Alguien la usa para predecir la estatura a los $40$ años: $320$ cm. ¿Qué es correcto?",
+        "difficulty": 1150,
+        "topic": "Correlación y regresión",
+        "subtopic": "recta de regresión y causalidad",
+        "options": [
+            "Es razonable: una recta de ajuste sirve para cualquier edad",
+            "No es razonable: la recta se ajustó entre $2$ y $10$ años, y la estatura deja de crecer; extrapolar tan lejos no vale",
+            "No es razonable: la predicción correcta es $80 + 6 = 86$ cm",
+            "Es razonable si el coeficiente de correlación de los datos está cerca de $1$"
+        ],
+        "correct_option": "No es razonable: la recta se ajustó entre $2$ y $10$ años, y la estatura deja de crecer; extrapolar tan lejos no vale",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-6db3250c5c",
+        "content": "En los municipios de una región, el número de bibliotecas y el número de delitos al año tienen un coeficiente de correlación $r = 0{,}85$. Un concejal propone cerrar bibliotecas para bajar los delitos. ¿Qué es correcto?",
+        "difficulty": 1250,
+        "topic": "Correlación y regresión",
+        "subtopic": "recta de regresión y causalidad",
+        "options": [
+            "La propuesta no se sigue, porque $r = 0{,}85$ es una correlación débil",
+            "Tiene sentido: $r = 0{,}85$ prueba que las bibliotecas causan delitos",
+            "La propuesta no se sigue de los datos: las dos cantidades crecen con la población del municipio, y una tercera variable puede explicar la correlación",
+            "Tiene sentido si además la recta de ajuste tiene pendiente positiva"
+        ],
+        "correct_option": "La propuesta no se sigue de los datos: las dos cantidades crecen con la población del municipio, y una tercera variable puede explicar la correlación",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-9e10f0f09e",
+        "content": "Entre dos variables se sabe: $r = 0{,}8$; la media de $x$ es $10$ y su desviación $2$; la media de $y$ es $50$ y su desviación $5$. La pendiente de la recta de regresión es $b = r \\cdot \\dfrac{s_y}{s_x}$ y la recta pasa por el punto de las medias. ¿Cuál es la recta?",
+        "difficulty": 1200,
+        "topic": "Correlación y regresión",
+        "subtopic": "recta de regresión y causalidad",
+        "options": [
+            "$y = 30 + 2x$",
+            "$y = 46{,}8 + 0{,}32x$",
+            "$y = 50 + 2x$",
+            "$y = 42 + 0{,}8x$"
+        ],
+        "correct_option": "$y = 30 + 2x$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-f4cc777e3a",
+        "content": "¿De cuántas maneras pueden sentarse $5$ personas alrededor de una mesa redonda, si dos arreglos que se obtienen girando la mesa se consideran el mismo?",
+        "difficulty": 1150,
+        "topic": "Técnicas de conteo",
+        "subtopic": "permutaciones",
+        "options": [
+            "$60$",
+            "$24$",
+            "$25$",
+            "$120$"
+        ],
+        "correct_option": "$24$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-93ff9a64c8",
+        "content": "Para contar las «palabras» de $3$ letras distintas que se forman con las letras $A, B, C, D, E$, Sofía calcula $\\binom{5}{3} = 10$. ¿Es correcto?",
+        "difficulty": 1000,
+        "topic": "Técnicas de conteo",
+        "subtopic": "permutaciones",
+        "options": [
+            "Sí: son $10$",
+            "No: el orden importa ($ABC \\neq CBA$), son $5 \\cdot 4 \\cdot 3 = 60$",
+            "No: son $5! = 120$",
+            "No: son $5^3 = 125$"
+        ],
+        "correct_option": "No: el orden importa ($ABC \\neq CBA$), son $5 \\cdot 4 \\cdot 3 = 60$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-7afe75c74f",
+        "content": "¿Cuál de estas situaciones se cuenta con $\\dfrac{6!}{2!\\,2!}$?",
+        "difficulty": 1100,
+        "topic": "Técnicas de conteo",
+        "subtopic": "permutaciones",
+        "options": [
+            "Las ordenaciones de las letras de la palabra TATUAR",
+            "Las formas de elegir $2$ personas de $6$ para un comité",
+            "Las formas de repartir $6$ libros distintos entre $2$ personas",
+            "Las ordenaciones de las letras de la palabra CAMINO"
+        ],
+        "correct_option": "Las ordenaciones de las letras de la palabra TATUAR",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES11-6a10ddf81e",
+        "content": "¿Cuántos números de $4$ cifras distintas se pueden formar con los dígitos $0, 1, 2, 3, 4$? (Un número no empieza por $0$.)",
+        "difficulty": 1150,
+        "topic": "Técnicas de conteo",
+        "subtopic": "permutaciones",
+        "options": [
+            "$120$",
+            "$96$",
+            "$24$",
+            "$625$"
+        ],
+        "correct_option": "$96$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-980abf86f6",
+        "content": "En una carrera de $8$ corredores, Juan dice que hay $8 \\cdot 7 \\cdot 6 = 336$ podios posibles (oro, plata y bronce) y Pedro dice que hay $56$. ¿Quién tiene razón?",
+        "difficulty": 950,
+        "topic": "Técnicas de conteo",
+        "subtopic": "permutaciones",
+        "options": [
+            "Ninguno: son $8^3 = 512$",
+            "Pedro: en un podio el orden no importa",
+            "Juan: el podio distingue oro, plata y bronce; $56$ cuenta grupos de tres sin orden",
+            "Ninguno: son $8! = 40\\,320$"
+        ],
+        "correct_option": "Juan: el podio distingue oro, plata y bronce; $56$ cuenta grupos de tres sin orden",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-3c10d847ce",
+        "content": "Se colocan en un estante $4$ libros distintos de matemáticas y $3$ libros distintos de historia, de modo que los de cada materia queden juntos. ¿De cuántas maneras se puede hacer?",
+        "difficulty": 1200,
+        "topic": "Técnicas de conteo",
+        "subtopic": "permutaciones",
+        "options": [
+            "$144$",
+            "$12$",
+            "$288$",
+            "$5040$"
+        ],
+        "correct_option": "$288$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-ea98d3cefa",
+        "content": "Sin hacer cuentas, ¿por qué $\\binom{10}{3} = \\binom{10}{7}$?",
+        "difficulty": 1000,
+        "topic": "Técnicas de conteo",
+        "subtopic": "combinaciones",
+        "options": [
+            "No son iguales: $\\binom{10}{3} = 120$ y $\\binom{10}{7} = 720$",
+            "Porque elegir los $3$ que entran es lo mismo que elegir los $7$ que quedan fuera",
+            "Porque el orden no importa, así que se puede cambiar $3$ por $7$",
+            "Porque $3 + 7 = 10$ y la fórmula suma los índices"
+        ],
+        "correct_option": "Porque elegir los $3$ que entran es lo mismo que elegir los $7$ que quedan fuera",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-4a58ded7e6",
+        "content": "Se elige un comité de $4$ personas entre $6$ mujeres y $5$ hombres, con al menos $3$ mujeres. ¿Cuántos comités hay?",
+        "difficulty": 1200,
+        "topic": "Técnicas de conteo",
+        "subtopic": "combinaciones",
+        "options": [
+            "$330$",
+            "$15$",
+            "$115$",
+            "$100$"
+        ],
+        "correct_option": "$115$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-13919193e7",
+        "content": "Para ir de la esquina $A$ a la esquina $B$ de una cuadrícula hay que dar $5$ pasos a la derecha y $3$ hacia arriba, en cualquier orden. ¿Por qué el número de caminos es $\\binom{8}{3}$?",
+        "difficulty": 1100,
+        "topic": "Técnicas de conteo",
+        "subtopic": "combinaciones",
+        "options": [
+            "Porque los $5$ pasos a la derecha se pueden ordenar entre sí",
+            "Porque cada camino queda determinado por cuáles $3$ de los $8$ pasos son hacia arriba",
+            "Porque cada subida tiene $2$ opciones: $2^3$",
+            "Porque se eligen $3$ casillas entre $8$ de la cuadrícula"
+        ],
+        "correct_option": "Porque cada camino queda determinado por cuáles $3$ de los $8$ pasos son hacia arriba",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES11-79429fc04a",
+        "content": "En una reunión de $12$ personas, cada una saluda de mano una vez a cada una de las demás. ¿Cuántos saludos hay?",
+        "difficulty": 950,
+        "topic": "Técnicas de conteo",
+        "subtopic": "combinaciones",
+        "options": [
+            "$132$",
+            "$144$",
+            "$24$",
+            "$66$"
+        ],
+        "correct_option": "$66$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-0e7cc14d68",
+        "content": "Para una pizza se escogen $3$ ingredientes distintos entre $8$. Ana calcula $8 \\cdot 7 \\cdot 6 = 336$ pizzas y Beto calcula $336 / 6 = 56$. ¿Quién tiene razón?",
+        "difficulty": 1050,
+        "topic": "Técnicas de conteo",
+        "subtopic": "combinaciones",
+        "options": [
+            "Ninguno: son $336 / 3 = 112$",
+            "Beto: cada pizza aparece $3! = 6$ veces en el conteo de Ana",
+            "Ana: cada orden de los ingredientes da una pizza distinta",
+            "Ninguno: son $8^3 = 512$"
+        ],
+        "correct_option": "Beto: cada pizza aparece $3! = 6$ veces en el conteo de Ana",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-d0c8012567",
+        "content": "En un colegio, la probabilidad de que un estudiante practique deporte es $0{,}4$, la de que use gafas es $0{,}25$ y la de que practique deporte y use gafas es $0{,}1$. ¿Son independientes «practica deporte» y «usa gafas»?",
+        "difficulty": 1100,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "independencia",
+        "options": [
+            "No, porque $0{,}4 + 0{,}25 \\neq 0{,}1$",
+            "Sí, porque $P(A \\cap B) = P(A) \\cdot P(B) = 0{,}1$",
+            "No, porque hay estudiantes que cumplen ambos (no son excluyentes)",
+            "No se puede saber sin conocer $P(A \\mid B)$"
+        ],
+        "correct_option": "Sí, porque $P(A \\cap B) = P(A) \\cdot P(B) = 0{,}1$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-078a05490c",
+        "content": "Un boleto de rifa cuesta $\\$2000$ y da probabilidad $\\frac{1}{500}$ de ganar $\\$500\\,000$. La ganancia esperada por boleto es $-\\$1000$. ¿Qué significa?",
+        "difficulty": 1050,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "variable aleatoria y valor esperado",
+        "options": [
+            "Que la rifa es justa, porque se puede ganar",
+            "Que, en promedio sobre muchos boletos, se pierden $\\$1000$ por boleto",
+            "Que cada comprador pierde exactamente $\\$1000$",
+            "Que el resultado más probable es perder $\\$1000$"
+        ],
+        "correct_option": "Que, en promedio sobre muchos boletos, se pierden $\\$1000$ por boleto",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES11-d49824b8a5",
+        "content": "En un juego se lanza un dado: si sale $6$ ganas $\\$10$, si sale $4$ o $5$ ganas $\\$3$, y si sale $1$, $2$ o $3$ pagas $\\$4$. ¿Cuál es la ganancia esperada por jugada?",
+        "difficulty": 1150,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "variable aleatoria y valor esperado",
+        "options": [
+            "$-\\frac{2}{3}$ de peso",
+            "$\\frac{8}{3}$ de peso",
+            "$3$ pesos",
+            "$\\frac{2}{3}$ de peso"
+        ],
+        "correct_option": "$\\frac{2}{3}$ de peso",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-024895c95e",
+        "content": "Una aseguradora cobra $\\$300\\,000$ por una póliza que paga $\\$20$ millones con probabilidad $0{,}01$. ¿Qué afirmación es correcta?",
+        "difficulty": 1100,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "variable aleatoria y valor esperado",
+        "options": [
+            "Gana $\\$300\\,000$ por póliza, porque casi nunca paga",
+            "Gana en promedio $\\$100\\,000$ por póliza, aunque pierda con algunos clientes",
+            "Pierde, porque $\\$20$ millones es mucho más que $\\$300\\,000$",
+            "No gana ni pierde, porque $0{,}01 \\cdot 20$ millones $= \\$300\\,000$"
+        ],
+        "correct_option": "Gana en promedio $\\$100\\,000$ por póliza, aunque pierda con algunos clientes",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-976440520e",
+        "content": "Las estaturas de un grupo siguen aproximadamente una distribución normal con media $160$ cm y desviación estándar $8$ cm. Según la regla $68$–$95$–$99{,}7$, ¿qué porcentaje del grupo mide entre $152$ y $176$ cm?",
+        "difficulty": 1200,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "binomial y noción de normal",
+        "options": [
+            "$68\\,\\%$",
+            "$13{,}5\\,\\%$",
+            "$81{,}5\\,\\%$",
+            "$95\\,\\%$"
+        ],
+        "correct_option": "$81{,}5\\,\\%$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-afb5fb83f9",
+        "content": "Un examen de $10$ preguntas de verdadero o falso se responde al azar. Carla dice: «lo más probable es acertar exactamente $5$, y eso pasa más de la mitad de las veces». ¿Qué es correcto?",
+        "difficulty": 1100,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "binomial y noción de normal",
+        "options": [
+            "Lo más probable es acertar $5$, pero solo ocurre cerca del $25\\,\\%$ de las veces",
+            "Lo más probable es acertar $0$ o $10$",
+            "Todos los resultados de $0$ a $10$ son igual de probables",
+            "Carla tiene razón en las dos cosas"
+        ],
+        "correct_option": "Lo más probable es acertar $5$, pero solo ocurre cerca del $25\\,\\%$ de las veces",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-eef72c1eb3",
+        "content": "Un tirador acierta el $80\\,\\%$ de sus tiros, de forma independiente. ¿Cuál es la probabilidad de que acierte al menos $2$ de $3$ tiros?",
+        "difficulty": 1200,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "binomial y noción de normal",
+        "options": [
+            "$0{,}896$",
+            "$0{,}800$",
+            "$0{,}640$",
+            "$0{,}384$"
+        ],
+        "correct_option": "$0{,}896$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-db29bb3744",
+        "content": "¿Cuál de estas cantidades sigue una distribución binomial?",
+        "difficulty": 1000,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "binomial y noción de normal",
+        "options": [
+            "El número de lanzamientos de una moneda hasta obtener la primera cara",
+            "La estatura de un estudiante elegido al azar",
+            "El número de bolas rojas al sacar $5$ sin reemplazo de una urna con $4$ rojas y $6$ azules",
+            "El número de caras al lanzar una moneda $20$ veces"
+        ],
+        "correct_option": "El número de caras al lanzar una moneda $20$ veces",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES11-314179c17d",
+        "content": "Las notas de un examen son aproximadamente normales con media $70$ y desviación estándar $10$. Pedro sacó $90$. ¿Qué afirmación es correcta?",
+        "difficulty": 1150,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "binomial y noción de normal",
+        "options": [
+            "El $5\\,\\%$ sacó más que Pedro",
+            "Cerca del $2{,}5\\,\\%$ sacó más que Pedro",
+            "El $20\\,\\%$ sacó más que Pedro, porque está $20$ puntos arriba",
+            "El $97{,}5\\,\\%$ sacó más que Pedro"
+        ],
+        "correct_option": "Cerca del $2{,}5\\,\\%$ sacó más que Pedro",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES11-21573d75c7",
+        "content": "Un tratamiento cura al $60\\,\\%$ de los pacientes, de forma independiente. Si se trata a $4$ pacientes, ¿cuál es la probabilidad de que se curen exactamente $2$?",
+        "difficulty": 1100,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "binomial y noción de normal",
+        "options": [
+            "$0{,}3456$",
+            "$0{,}36$",
+            "$0{,}5$",
+            "$0{,}0576$"
+        ],
+        "correct_option": "$0{,}3456$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-02e729943d",
+        "content": "Se compara la nota final de los estudiantes que decidieron asistir a tutorías con la de quienes no asistieron. ¿Qué tipo de estudio es?",
+        "difficulty": 850,
+        "topic": "Diseño de estudios y estimación",
+        "subtopic": "diseño de un estudio",
+        "options": [
+            "Un experimento, porque se comparan dos grupos",
+            "Un censo, porque se mide a todos los estudiantes",
+            "Observacional: el investigador no decide quién asiste a tutorías",
+            "Un experimento, porque se miden notas"
+        ],
+        "correct_option": "Observacional: el investigador no decide quién asiste a tutorías",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-6aa2dab2c4",
+        "content": "¿Cuál de estas es una pregunta estadística, es decir, una que se responde con datos que varían?",
+        "difficulty": 1000,
+        "topic": "Diseño de estudios y estimación",
+        "subtopic": "diseño de un estudio",
+        "options": [
+            "¿Cuántas horas tiene un día?",
+            "¿Cuántas horas duermen entre semana los estudiantes de 11.°?",
+            "¿Es bueno dormir?",
+            "¿Cuántas horas durmió Ana anoche?"
+        ],
+        "correct_option": "¿Cuántas horas duermen entre semana los estudiantes de 11.°?",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES11-e609ad1d6e",
+        "content": "Se quiere saber si un nuevo método de lectura mejora la comprensión. ¿Qué diseño permite concluir sobre el efecto del método?",
+        "difficulty": 1100,
+        "topic": "Diseño de estudios y estimación",
+        "subtopic": "diseño de un estudio",
+        "options": [
+            "Aplicar el método nuevo al curso con mejores notas, para que se vea mejor el efecto",
+            "Aplicar el método a quienes se ofrezcan como voluntarios y compararlos con los demás",
+            "Aplicar el método nuevo a todos y ver si mejoran",
+            "Asignar al azar a cada estudiante al método nuevo o al tradicional y comparar al final los resultados de los dos grupos"
+        ],
+        "correct_option": "Asignar al azar a cada estudiante al método nuevo o al tradicional y comparar al final los resultados de los dos grupos",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-1453ed567f",
+        "content": "Un estudio observacional encuentra que quienes van al trabajo en bicicleta tienen mejor salud. Los autores concluyen que la bicicleta causa la buena salud. ¿Qué es correcto?",
+        "difficulty": 1200,
+        "topic": "Diseño de estudios y estimación",
+        "subtopic": "diseño de un estudio",
+        "options": [
+            "Se sigue si las personas del estudio se eligieron al azar",
+            "Se sigue, porque la diferencia de salud es grande",
+            "No se sigue: las personas sanas tienen más probabilidad de elegir la bicicleta; sin asignar al azar no se puede separar la causa",
+            "No se sigue, porque la salud no se puede medir"
+        ],
+        "correct_option": "No se sigue: las personas sanas tienen más probabilidad de elegir la bicicleta; sin asignar al azar no se puede separar la causa",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-10f687501e",
+        "content": "Se quiere estudiar si el uso del celular afecta el sueño de los estudiantes. ¿Cuál forma de medir «uso del celular» es la más adecuada?",
+        "difficulty": 1150,
+        "topic": "Diseño de estudios y estimación",
+        "subtopic": "diseño de un estudio",
+        "options": [
+            "Preguntar la marca del celular de cada estudiante",
+            "Contar cuántos celulares hay en la casa de cada estudiante",
+            "Los minutos de pantalla que registra el celular de cada estudiante durante una semana",
+            "Preguntar «¿usas mucho el celular?», con respuesta sí o no"
+        ],
+        "correct_option": "Los minutos de pantalla que registra el celular de cada estudiante durante una semana",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-0a4ba6472f",
+        "content": "¿Cuál de estas preguntas de encuesta está redactada sin inducir la respuesta?",
+        "difficulty": 1150,
+        "topic": "Diseño de estudios y estimación",
+        "subtopic": "diseño de un estudio",
+        "options": [
+            "¿Usas la biblioteca y la sala de cómputo?",
+            "¿No crees que la biblioteca debería abrir más horas?",
+            "¿Con qué frecuencia usas la biblioteca del colegio?",
+            "¿Usas la biblioteca, como hacen los buenos estudiantes?"
+        ],
+        "correct_option": "¿Con qué frecuencia usas la biblioteca del colegio?",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-8c1b180106",
+        "content": "Una encuesta estima que el $45\\,\\%$ de los votantes apoya una propuesta, con un margen de error de $4$ puntos porcentuales y $95\\,\\%$ de confianza. ¿Qué intervalo se reporta para el apoyo en toda la población?",
+        "difficulty": 1000,
+        "topic": "Diseño de estudios y estimación",
+        "subtopic": "estimación y margen de error",
+        "options": [
+            "Exactamente el $45\\,\\%$",
+            "Entre el $45\\,\\%$ y el $49\\,\\%$",
+            "Entre el $43\\,\\%$ y el $47\\,\\%$",
+            "Entre el $41\\,\\%$ y el $49\\,\\%$"
+        ],
+        "correct_option": "Entre el $41\\,\\%$ y el $49\\,\\%$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES11-f7a5d6330a",
+        "content": "Una regla aproximada para encuestas dice que el margen de error de un porcentaje es $\\dfrac{1}{\\sqrt{n}}$, con $n$ el número de encuestados. ¿Cuántas personas hay que encuestar para un margen de $2$ puntos porcentuales?",
+        "difficulty": 1200,
+        "topic": "Diseño de estudios y estimación",
+        "subtopic": "estimación y margen de error",
+        "options": [
+            "$2500$",
+            "$50$",
+            "$1250$",
+            "$25$"
+        ],
+        "correct_option": "$2500$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-3fd579fed3",
+        "content": "Un sondeo da $48\\,\\%$ al candidato A y $45\\,\\%$ al B, cada uno con margen de error de $3$ puntos. Un titular dice: «A va ganando». ¿Qué es correcto?",
+        "difficulty": 1000,
+        "topic": "Diseño de estudios y estimación",
+        "subtopic": "validez de las conclusiones",
+        "options": [
+            "El titular es correcto, porque $48$ es mayor que $45$",
+            "Están empatados exactamente",
+            "No se puede asegurar: los intervalos, de $45$ a $51$ y de $42$ a $48$, se superponen; la diferencia está dentro del margen",
+            "Va ganando B, porque con el margen puede llegar a $48$"
+        ],
+        "correct_option": "No se puede asegurar: los intervalos, de $45$ a $51$ y de $42$ a $48$, se superponen; la diferencia está dentro del margen",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-c4e10c496a",
+        "content": "Una aplicación de salud encuesta a sus usuarios y el $85\\,\\%$ dice que hace ejercicio cada semana. La empresa concluye que el $85\\,\\%$ de los colombianos hace ejercicio. ¿Qué es correcto?",
+        "difficulty": 1100,
+        "topic": "Diseño de estudios y estimación",
+        "subtopic": "validez de las conclusiones",
+        "options": [
+            "No se sigue: los usuarios de una aplicación de salud no representan a todos los colombianos",
+            "No se sigue: para saber algo habría que preguntar a todos los colombianos",
+            "Se sigue, porque el $85\\,\\%$ es una mayoría clara",
+            "Se sigue, si la aplicación tiene millones de usuarios"
+        ],
+        "correct_option": "No se sigue: los usuarios de una aplicación de salud no representan a todos los colombianos",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-d148432dfe",
+        "content": "Un estudio reporta un intervalo con $95\\,\\%$ de confianza para el promedio de horas de lectura semanal. ¿Qué significa ese $95\\,\\%$?",
+        "difficulty": 1200,
+        "topic": "Diseño de estudios y estimación",
+        "subtopic": "validez de las conclusiones",
+        "options": [
+            "Que si se repitiera el muestreo muchas veces, cerca del $95\\,\\%$ de los intervalos construidos así contendría el promedio real",
+            "Que el promedio real es el centro del intervalo con probabilidad $95\\,\\%$",
+            "Que el $5\\,\\%$ de las respuestas de la encuesta están mal",
+            "Que el $95\\,\\%$ de los encuestados lee una cantidad de horas dentro del intervalo"
+        ],
+        "correct_option": "Que si se repitiera el muestreo muchas veces, cerca del $95\\,\\%$ de los intervalos construidos así contendría el promedio real",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES11-470667d515",
+        "content": "En dos colegios se toma una muestra de $50$ estudiantes. El promedio de horas de lectura semanal es $3{,}1$ en el primero y $3{,}4$ en el segundo, cada uno con margen de error de $0{,}5$ horas. ¿Qué se puede concluir?",
+        "difficulty": 1250,
+        "topic": "Diseño de estudios y estimación",
+        "subtopic": "validez de las conclusiones",
+        "options": [
+            "Que en el segundo colegio se lee más, porque $3{,}4$ es mayor que $3{,}1$",
+            "Que no se pueden comparar, porque las dos muestras tienen el mismo tamaño",
+            "Que en el segundo colegio se lee un $0{,}3\\,\\%$ más",
+            "Que no hay evidencia de una diferencia: los intervalos, de $2{,}6$ a $3{,}6$ y de $2{,}9$ a $3{,}9$, se superponen mucho"
+        ],
+        "correct_option": "Que no hay evidencia de una diferencia: los intervalos, de $2{,}6$ a $3{,}6$ y de $2{,}9$ a $3{,}9$, se superponen mucho",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-743565f4ed",
+        "content": "Un estudio con $2000$ adultos encontró que, en promedio, quienes duermen menos de $6$ horas rinden menos en el trabajo. Laura duerme $5$ horas y es la mejor de su oficina, así que dice que el estudio está mal. ¿Qué es correcto?",
+        "difficulty": 1300,
+        "topic": "Diseño de estudios y estimación",
+        "subtopic": "validez de las conclusiones",
+        "options": [
+            "Laura debe rendir menos de lo que cree, porque el estudio lo prueba para cada persona",
+            "El estudio está mal porque $2000$ personas son muy pocas",
+            "El estudio describe una tendencia del grupo, no lo que le pasa a cada persona; un caso que no la sigue no la refuta",
+            "Laura tiene razón: un contraejemplo invalida el estudio"
+        ],
+        "correct_option": "El estudio describe una tendencia del grupo, no lo que le pasa a cada persona; un caso que no la sigue no la refuta",
+        "tags": [
+            "Argumentación"
+        ]
+    }
+]

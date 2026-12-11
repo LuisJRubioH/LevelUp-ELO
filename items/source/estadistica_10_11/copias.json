@@ -1,0 +1,540 @@
+{
+ "_nota": "Spec 008 ES: ítems de saber11_matematicas y probabilidad que el planeador asignó (2026-12-11) a un subtema del mapa de Estadística (Implementacion/MAPA_ESTADISTICA_10_11.md). scripts/build_estadistica_bank.py los copia como ES10-/ES11- + id de origen. Demanda: la competencia de Saber 11 (Interpretación → interpretacion, Argumentación → argumentacion; Formulación → modelacion si el modelo no está escrito, rutina si es un cálculo directo); los de probabilidad son rutina salvo los dos problemas de Bayes en contexto.",
+ "items": {
+  "S11-0291f25048": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E10.P4",
+   "demanda": "modelacion"
+  },
+  "S11-0d11e125dd": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E10.P3",
+   "demanda": "modelacion"
+  },
+  "S11-1a4589de9c": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E10.P4",
+   "demanda": "interpretacion"
+  },
+  "S11-1f35d7b88a": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E10.C3",
+   "demanda": "argumentacion"
+  },
+  "S11-20baa5c34a": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E10.M4",
+   "demanda": "argumentacion"
+  },
+  "S11-255cedb116": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E10.P3",
+   "demanda": "interpretacion"
+  },
+  "S11-2839f03559": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E10.D2",
+   "demanda": "interpretacion"
+  },
+  "S11-45627d12bc": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E10.M3",
+   "demanda": "modelacion"
+  },
+  "S11-4e5aed33a9": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E10.C1",
+   "demanda": "modelacion"
+  },
+  "S11-558ae33b7f": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E11.P1",
+   "demanda": "interpretacion"
+  },
+  "S11-55a2985c37": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E11.E3",
+   "demanda": "argumentacion"
+  },
+  "S11-5fc80b1e50": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E10.M3",
+   "demanda": "interpretacion"
+  },
+  "S11-6b65cb72fb": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E10.M4",
+   "demanda": "argumentacion"
+  },
+  "S11-7090ea17db": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E10.D2",
+   "demanda": "rutina"
+  },
+  "S11-71e68a6822": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E10.D1",
+   "demanda": "interpretacion"
+  },
+  "S11-72c409977c": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E11.T2",
+   "demanda": "rutina"
+  },
+  "S11-73d474d6fd": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E11.T2",
+   "demanda": "argumentacion"
+  },
+  "S11-7b6cb002ab": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E10.C2",
+   "demanda": "modelacion"
+  },
+  "S11-8179829059": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E11.E2",
+   "demanda": "modelacion"
+  },
+  "S11-86cfc00573": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E10.P4",
+   "demanda": "argumentacion"
+  },
+  "S11-97fdd72722": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E10.D1",
+   "demanda": "interpretacion"
+  },
+  "S11-9806bc80e7": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E10.P3",
+   "demanda": "rutina"
+  },
+  "S11-9a194d7398": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E11.R2",
+   "demanda": "modelacion"
+  },
+  "S11-9a4acb1ae0": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E10.P4",
+   "demanda": "modelacion"
+  },
+  "S11-a46cd2cb17": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E10.P2",
+   "demanda": "argumentacion"
+  },
+  "S11-a7fecf5f93": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E11.E2",
+   "demanda": "interpretacion"
+  },
+  "S11-aa4f188e20": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E11.E2",
+   "demanda": "interpretacion"
+  },
+  "S11-ab6172772f": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E11.R4",
+   "demanda": "argumentacion"
+  },
+  "S11-b9d420101d": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E10.M3",
+   "demanda": "interpretacion"
+  },
+  "S11-bdccfc6e0b": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E10.C1",
+   "demanda": "interpretacion"
+  },
+  "S11-bee5c51a41": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E11.R1",
+   "demanda": "interpretacion"
+  },
+  "S11-c39a287351": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E10.C2",
+   "demanda": "argumentacion"
+  },
+  "S11-dc9ec61605": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E10.M2",
+   "demanda": "interpretacion"
+  },
+  "S11-e5210a9252": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E11.T4",
+   "demanda": "modelacion"
+  },
+  "S11-e679a49dc1": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E11.E2",
+   "demanda": "modelacion"
+  },
+  "S11-edc9ffb363": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E11.T1",
+   "demanda": "rutina"
+  },
+  "S11-f13d0ef71d": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E11.P2",
+   "demanda": "modelacion"
+  },
+  "S11-f1c7d0815c": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E11.E2",
+   "demanda": "modelacion"
+  },
+  "S11-f3ad74c141": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E11.T2",
+   "demanda": "modelacion"
+  },
+  "S11-f5617fb792": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E10.M2",
+   "demanda": "interpretacion"
+  },
+  "S11-f7a3d28520": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E11.P1",
+   "demanda": "modelacion"
+  },
+  "S11-fc31704fba": {
+   "curso": "saber11_matematicas",
+   "id_mapa": "E10.P3",
+   "demanda": "argumentacion"
+  },
+  "qpb1": {
+   "curso": "probabilidad",
+   "id_mapa": "E10.P1",
+   "demanda": "rutina"
+  },
+  "qpb100": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.P4",
+   "demanda": "rutina"
+  },
+  "qpb11": {
+   "curso": "probabilidad",
+   "id_mapa": "E10.P4",
+   "demanda": "rutina"
+  },
+  "qpb12": {
+   "curso": "probabilidad",
+   "id_mapa": "E10.P4",
+   "demanda": "rutina"
+  },
+  "qpb13": {
+   "curso": "probabilidad",
+   "id_mapa": "E10.P4",
+   "demanda": "rutina"
+  },
+  "qpb14": {
+   "curso": "probabilidad",
+   "id_mapa": "E10.P4",
+   "demanda": "rutina"
+  },
+  "qpb15": {
+   "curso": "probabilidad",
+   "id_mapa": "E10.P3",
+   "demanda": "rutina"
+  },
+  "qpb16": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.T1",
+   "demanda": "rutina"
+  },
+  "qpb17": {
+   "curso": "probabilidad",
+   "id_mapa": "E10.P3",
+   "demanda": "rutina"
+  },
+  "qpb18": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.T1",
+   "demanda": "rutina"
+  },
+  "qpb19": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.T1",
+   "demanda": "rutina"
+  },
+  "qpb2": {
+   "curso": "probabilidad",
+   "id_mapa": "E10.P1",
+   "demanda": "rutina"
+  },
+  "qpb20": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.T2",
+   "demanda": "rutina"
+  },
+  "qpb21": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.T2",
+   "demanda": "rutina"
+  },
+  "qpb22": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.T2",
+   "demanda": "rutina"
+  },
+  "qpb23": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.T2",
+   "demanda": "rutina"
+  },
+  "qpb24": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.T2",
+   "demanda": "rutina"
+  },
+  "qpb25": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.T1",
+   "demanda": "rutina"
+  },
+  "qpb26": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.T1",
+   "demanda": "rutina"
+  },
+  "qpb27": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.T1",
+   "demanda": "rutina"
+  },
+  "qpb28": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.T2",
+   "demanda": "rutina"
+  },
+  "qpb29": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.T1",
+   "demanda": "rutina"
+  },
+  "qpb3": {
+   "curso": "probabilidad",
+   "id_mapa": "E10.P1",
+   "demanda": "rutina"
+  },
+  "qpb31": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.P1",
+   "demanda": "rutina"
+  },
+  "qpb32": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.P1",
+   "demanda": "rutina"
+  },
+  "qpb33": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.P1",
+   "demanda": "rutina"
+  },
+  "qpb34": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.P2",
+   "demanda": "rutina"
+  },
+  "qpb35": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.P2",
+   "demanda": "rutina"
+  },
+  "qpb36": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.P2",
+   "demanda": "rutina"
+  },
+  "qpb37": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.P2",
+   "demanda": "rutina"
+  },
+  "qpb38": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.P1",
+   "demanda": "rutina"
+  },
+  "qpb39": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.P1",
+   "demanda": "rutina"
+  },
+  "qpb4": {
+   "curso": "probabilidad",
+   "id_mapa": "E10.P1",
+   "demanda": "rutina"
+  },
+  "qpb40": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.P1",
+   "demanda": "modelacion"
+  },
+  "qpb41": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.P1",
+   "demanda": "modelacion"
+  },
+  "qpb42": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.T3",
+   "demanda": "rutina"
+  },
+  "qpb43": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.T3",
+   "demanda": "rutina"
+  },
+  "qpb44": {
+   "curso": "probabilidad",
+   "id_mapa": "E10.P1",
+   "demanda": "rutina"
+  },
+  "qpb45": {
+   "curso": "probabilidad",
+   "id_mapa": "E10.P1",
+   "demanda": "rutina"
+  },
+  "qpb46": {
+   "curso": "probabilidad",
+   "id_mapa": "E10.P1",
+   "demanda": "rutina"
+  },
+  "qpb47": {
+   "curso": "probabilidad",
+   "id_mapa": "E10.P4",
+   "demanda": "rutina"
+  },
+  "qpb48": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.T2",
+   "demanda": "rutina"
+  },
+  "qpb49": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.P3",
+   "demanda": "rutina"
+  },
+  "qpb5": {
+   "curso": "probabilidad",
+   "id_mapa": "E10.P1",
+   "demanda": "rutina"
+  },
+  "qpb50": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.P3",
+   "demanda": "rutina"
+  },
+  "qpb51": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.P3",
+   "demanda": "rutina"
+  },
+  "qpb53": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.P3",
+   "demanda": "rutina"
+  },
+  "qpb54": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.P3",
+   "demanda": "rutina"
+  },
+  "qpb58": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.P4",
+   "demanda": "rutina"
+  },
+  "qpb59": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.P4",
+   "demanda": "rutina"
+  },
+  "qpb6": {
+   "curso": "probabilidad",
+   "id_mapa": "E10.P4",
+   "demanda": "rutina"
+  },
+  "qpb61": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.P4",
+   "demanda": "rutina"
+  },
+  "qpb7": {
+   "curso": "probabilidad",
+   "id_mapa": "E10.P1",
+   "demanda": "rutina"
+  },
+  "qpb79": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.P4",
+   "demanda": "rutina"
+  },
+  "qpb8": {
+   "curso": "probabilidad",
+   "id_mapa": "E10.P2",
+   "demanda": "rutina"
+  },
+  "qpb80": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.P4",
+   "demanda": "rutina"
+  },
+  "qpb83": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.P4",
+   "demanda": "rutina"
+  },
+  "qpb84": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.P4",
+   "demanda": "rutina"
+  },
+  "qpb85": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.P4",
+   "demanda": "rutina"
+  },
+  "qpb89": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.R3",
+   "demanda": "rutina"
+  },
+  "qpb9": {
+   "curso": "probabilidad",
+   "id_mapa": "E10.P2",
+   "demanda": "rutina"
+  },
+  "qpb91": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.R3",
+   "demanda": "rutina"
+  },
+  "qpb92": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.R3",
+   "demanda": "rutina"
+  },
+  "qpb97": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.T4",
+   "demanda": "rutina"
+  },
+  "qpb99": {
+   "curso": "probabilidad",
+   "id_mapa": "E11.P3",
+   "demanda": "rutina"
+  }
+ }
+}

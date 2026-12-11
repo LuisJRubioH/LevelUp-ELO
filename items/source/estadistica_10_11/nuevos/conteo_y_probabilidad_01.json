@@ -1,0 +1,465 @@
+{
+  "_nota": "Spec 008 ES: preguntas nuevas del mapa de Estadística (planeador, 2026-12-11). Subtemas: E11.P1, E11.P2, E11.P3, E11.P4, E11.T1, E11.T2, E11.T3, E11.T4",
+  "items": [
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Técnicas de conteo",
+      "subtopic": "permutaciones",
+      "content": "¿Cuántas claves distintas de $4$ dígitos se pueden formar usando una vez cada uno de los dígitos $1,\\ 1,\\ 2,\\ 3$?",
+      "options": [
+        "$6$",
+        "$4$",
+        "$24$",
+        "$12$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 1100,
+      "demanda": "modelacion",
+      "distractores": {
+        "$24$": "permutacion_ignora_repetidos",
+        "$6$": "permutacion_divide_de_mas",
+        "$4$": "cuenta_elementos_no_ordenaciones"
+      },
+      "solucion": "Si los cuatro dígitos fueran distintos habría 4! = 24 órdenes, pero intercambiar los dos 1 da la misma clave: 24/2! = 12. Dividir entre 2! · 2! = 4 trata como repetido un dígito que no lo es.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Técnicas de conteo",
+      "subtopic": "permutaciones",
+      "content": "Para sentar a $5$ personas en una fila con la condición de que Ana y Beto queden juntos, Carla calcula $4! \\cdot 2 = 48$ maneras. ¿Qué es correcto?",
+      "options": [
+        "Carla se equivoca: son $5! - 4! = 96$",
+        "Carla tiene razón: Ana y Beto forman un bloque, hay $4!$ órdenes de $4$ elementos y el bloque tiene $2$ órdenes internos",
+        "Carla se equivoca: son $5! = 120$",
+        "Carla se equivoca: son $4! = 24$, porque el bloque no se reordena"
+      ],
+      "correct_option": "Carla tiene razón: Ana y Beto forman un bloque, hay $4!$ órdenes de $4$ elementos y el bloque tiene $2$ órdenes internos",
+      "difficulty": 1200,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Carla se equivoca: son $5! = 120$": "permutacion_ignora_la_restriccion",
+        "Carla se equivoca: son $4! = 24$, porque el bloque no se reordena": "bloque_sin_orden_interno",
+        "Carla se equivoca: son $5! - 4! = 96$": "complemento_mal_aplicado"
+      },
+      "solucion": "El bloque AB cuenta como un solo elemento junto a los otros 3: 4! = 24 órdenes; dentro del bloque puede ir AB o BA: 24 · 2 = 48. 120 ignora la condición.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Técnicas de conteo",
+      "subtopic": "combinaciones",
+      "content": "Para elegir un comité de $3$ personas, sin cargos, entre $8$ candidatos, Lucía calcula $8 \\cdot 7 \\cdot 6 = 336$. ¿Qué es correcto?",
+      "options": [
+        "Lucía tiene razón",
+        "Lucía se equivoca: son $8^3 = 512$",
+        "Lucía se equivoca: son $8 \\cdot 3 = 24$",
+        "Lucía se equivoca: en un comité sin cargos el orden no importa; hay que dividir entre $3! = 6$, y son $56$"
+      ],
+      "correct_option": "Lucía se equivoca: en un comité sin cargos el orden no importa; hay que dividir entre $3! = 6$, y son $56$",
+      "difficulty": 1150,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Lucía tiene razón": "combinacion_cuenta_el_orden",
+        "Lucía se equivoca: son $8 \\cdot 3 = 24$": "combinacion_multiplica_n_por_r",
+        "Lucía se equivoca: son $8^3 = 512$": "combinacion_con_repeticion_indebida"
+      },
+      "solucion": "8 · 7 · 6 cuenta listas ordenadas: cada comité aparece 3! = 6 veces (ABC, ACB, …). 336/6 = 56 = C(8, 3). 8³ permitiría repetir personas.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Técnicas de conteo",
+      "subtopic": "con y sin reemplazo",
+      "content": "Se forman contraseñas de $3$ letras con las letras A, B, C, D y E. ¿Cuántas hay si se permite repetir letras y cuántas si no?",
+      "options": [
+        "Con repetición $125$; sin repetición $10$",
+        "Con repetición $60$; sin repetición $125$",
+        "Con repetición $15$; sin repetición $10$",
+        "Con repetición $125$; sin repetición $60$"
+      ],
+      "correct_option": "Con repetición $125$; sin repetición $60$",
+      "difficulty": 950,
+      "demanda": "modelacion",
+      "distractores": {
+        "Con repetición $60$; sin repetición $125$": "reemplazo_invertido",
+        "Con repetición $15$; sin repetición $10$": "conteo_multiplica_en_vez_de_potenciar",
+        "Con repetición $125$; sin repetición $10$": "sin_reemplazo_como_combinacion"
+      },
+      "solucion": "Con repetición cada lugar tiene 5 opciones: 5³ = 125. Sin repetición: 5 · 4 · 3 = 60. 10 es C(5, 3), que ignora el orden, y en una contraseña el orden importa.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Técnicas de conteo",
+      "subtopic": "con y sin reemplazo",
+      "content": "Una urna tiene $4$ bolas rojas y $6$ azules. Se sacan $2$ bolas. ¿Cuál es la probabilidad de que las dos sean rojas sin reemplazo y con reemplazo?",
+      "options": [
+        "Sin reemplazo $\\dfrac{2}{15}$; con reemplazo $\\dfrac{4}{25}$",
+        "Las dos son $\\dfrac{4}{25}$",
+        "Sin reemplazo $\\dfrac{7}{10}$; con reemplazo $\\dfrac{4}{5}$",
+        "Sin reemplazo $\\dfrac{4}{25}$; con reemplazo $\\dfrac{2}{15}$"
+      ],
+      "correct_option": "Sin reemplazo $\\dfrac{2}{15}$; con reemplazo $\\dfrac{4}{25}$",
+      "difficulty": 1100,
+      "demanda": "modelacion",
+      "distractores": {
+        "Las dos son $\\dfrac{4}{25}$": "sin_reemplazo_no_cambia_la_urna",
+        "Sin reemplazo $\\dfrac{4}{25}$; con reemplazo $\\dfrac{2}{15}$": "reemplazo_invertido",
+        "Sin reemplazo $\\dfrac{7}{10}$; con reemplazo $\\dfrac{4}{5}$": "suma_en_vez_de_multiplicar"
+      },
+      "solucion": "Sin reemplazo: 4/10 · 3/9 = 12/90 = 2/15. Con reemplazo la urna no cambia: 4/10 · 4/10 = 16/100 = 4/25. Sumar probabilidades es para «o», no para «y».",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Técnicas de conteo",
+      "subtopic": "con y sin reemplazo",
+      "content": "En una rifa de $100$ boletas se sacan $3$ premios, uno tras otro y sin devolver las boletas. Antes del sorteo, Tomás dice que la probabilidad de que su boleta gane el segundo premio es $\\dfrac{1}{99}$, porque para entonces ya habrá salido una. ¿Qué es correcto?",
+      "options": [
+        "Se equivoca: antes del sorteo su boleta tiene la misma probabilidad de salir en cualquier lugar, $\\dfrac{1}{100}$ para el segundo premio",
+        "Se equivoca: es $\\dfrac{2}{100}$, porque es el segundo premio",
+        "Se equivoca: es $\\dfrac{3}{100}$",
+        "Tiene razón"
+      ],
+      "correct_option": "Se equivoca: antes del sorteo su boleta tiene la misma probabilidad de salir en cualquier lugar, $\\dfrac{1}{100}$ para el segundo premio",
+      "difficulty": 1250,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón": "condiciona_sin_informacion",
+        "Se equivoca: es $\\dfrac{2}{100}$, porque es el segundo premio": "probabilidad_crece_con_la_posicion",
+        "Se equivoca: es $\\dfrac{3}{100}$": "confunde_evento_con_otro"
+      },
+      "solucion": "Para ganar el segundo, su boleta no debe salir primero (99/100) y luego salir (1/99): 99/100 · 1/99 = 1/100. 1/99 supone que ya se sabe que no ganó el primero. 3/100 es ganar algún premio.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Técnicas de conteo",
+      "subtopic": "con y sin reemplazo",
+      "content": "¿En cuál de estas situaciones las extracciones son con reemplazo?",
+      "options": [
+        "Se lanza un dado tres veces y se anota cada resultado",
+        "Se sacan $2$ bolas de una urna una tras otra, sin devolverlas",
+        "Se reparten $5$ cartas de una baraja a un jugador",
+        "Se eligen $3$ estudiantes distintos para un comité"
+      ],
+      "correct_option": "Se lanza un dado tres veces y se anota cada resultado",
+      "difficulty": 1000,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Se reparten $5$ cartas de una baraja a un jugador": "sin_reemplazo_no_reconocido",
+        "Se eligen $3$ estudiantes distintos para un comité": "sin_reemplazo_no_reconocido",
+        "Se sacan $2$ bolas de una urna una tras otra, sin devolverlas": "sin_reemplazo_no_reconocido"
+      },
+      "solucion": "Con reemplazo, cada extracción tiene las mismas opciones que la anterior: un dado siempre tiene sus seis caras. Una carta repartida, un estudiante elegido o una bola sacada ya no vuelven a estar disponibles.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Técnicas de conteo",
+      "subtopic": "probabilidad con conteo",
+      "content": "De $5$ estudiantes, entre ellos Ana, se eligen al azar $2$ para representar al curso. ¿Cuál es la probabilidad de que Ana quede elegida?",
+      "options": [
+        "$\\dfrac{1}{2}$",
+        "$\\dfrac{1}{5}$",
+        "$\\dfrac{1}{10}$",
+        "$\\dfrac{2}{5}$"
+      ],
+      "correct_option": "$\\dfrac{2}{5}$",
+      "difficulty": 1050,
+      "demanda": "modelacion",
+      "distractores": {
+        "$\\dfrac{1}{5}$": "ignora_que_se_eligen_varios",
+        "$\\dfrac{1}{10}$": "cuenta_una_sola_pareja",
+        "$\\dfrac{1}{2}$": "espacio_muestral_no_equiprobable"
+      },
+      "solucion": "Hay C(5, 2) = 10 parejas posibles; las que incluyen a Ana son 4 (Ana con cada uno de los otros): 4/10 = 2/5. 1/5 sería si se eligiera uno solo; «sale o no sale» no son resultados igual de probables.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Técnicas de conteo",
+      "subtopic": "probabilidad con conteo",
+      "content": "En un sorteo se escogen al azar $3$ números distintos del $1$ al $10$, sin importar el orden. Si una persona marca $3$ números, ¿cuál es la probabilidad de acertar los tres?",
+      "options": [
+        "$\\dfrac{1}{120}$",
+        "$\\dfrac{1}{1000}$",
+        "$\\dfrac{3}{10}$",
+        "$\\dfrac{1}{720}$"
+      ],
+      "correct_option": "$\\dfrac{1}{120}$",
+      "difficulty": 1150,
+      "demanda": "modelacion",
+      "distractores": {
+        "$\\dfrac{1}{720}$": "combinacion_cuenta_el_orden",
+        "$\\dfrac{3}{10}$": "suma_probabilidades_de_cada_numero",
+        "$\\dfrac{1}{1000}$": "combinacion_con_repeticion_indebida"
+      },
+      "solucion": "Los resultados posibles son C(10, 3) = 120 grupos de tres, y solo uno es el marcado. 720 = 10 · 9 · 8 cuenta el orden, que aquí no importa; 1000 permitiría repetir números.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Técnicas de conteo",
+      "subtopic": "probabilidad con conteo",
+      "content": "Se lanzan $3$ monedas. Ana dice: «La probabilidad de obtener al menos una cara es $\\dfrac{3}{8}$, porque hay $3$ resultados con una cara». ¿Qué es correcto?",
+      "options": [
+        "Se equivoca: es $1 - \\dfrac{3}{8} = \\dfrac{5}{8}$",
+        "Se equivoca: «al menos una cara» es todo salvo SSS, así que la probabilidad es $\\dfrac{7}{8}$",
+        "Tiene razón",
+        "Se equivoca: es $\\dfrac{1}{2}$"
+      ],
+      "correct_option": "Se equivoca: «al menos una cara» es todo salvo SSS, así que la probabilidad es $\\dfrac{7}{8}$",
+      "difficulty": 1200,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón": "al_menos_como_exactamente_uno",
+        "Se equivoca: es $\\dfrac{1}{2}$": "equiprobabilidad_sin_razon",
+        "Se equivoca: es $1 - \\dfrac{3}{8} = \\dfrac{5}{8}$": "complemento_mal_aplicado"
+      },
+      "solucion": "«Al menos una» incluye una, dos o tres caras. Lo contrario es «ninguna cara»: solo SSS, 1 de 8. Por eso 1 − 1/8 = 7/8. Los 3 resultados con exactamente una cara son solo una parte.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Técnicas de conteo",
+      "subtopic": "probabilidad con conteo",
+      "content": "Se sacan al azar $2$ cartas, sin devolverlas, de una baraja española de $40$ cartas ($10$ de cada palo). ¿Cuál es la probabilidad de que las dos sean de oros?",
+      "options": [
+        "$\\dfrac{1}{2}$",
+        "$\\dfrac{3}{52}$",
+        "$\\dfrac{1}{4}$",
+        "$\\dfrac{1}{16}$"
+      ],
+      "correct_option": "$\\dfrac{3}{52}$",
+      "difficulty": 1100,
+      "demanda": "modelacion",
+      "distractores": {
+        "$\\dfrac{1}{16}$": "con_reemplazo_indebido",
+        "$\\dfrac{1}{2}$": "suma_en_vez_de_multiplicar",
+        "$\\dfrac{1}{4}$": "ignora_la_segunda_extraccion"
+      },
+      "solucion": "Parejas de oros: C(10, 2) = 45; parejas posibles: C(40, 2) = 780; 45/780 = 3/52. También 10/40 · 9/39 = 90/1560 = 3/52. 1/16 devuelve la carta; 1/4 mira solo la primera.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Probabilidad condicional y variable aleatoria",
+      "subtopic": "probabilidad condicional",
+      "content": "De $200$ estudiantes, $80$ hacen deporte: $70$ de ellos aprobaron y $10$ no. De los $120$ que no hacen deporte, $80$ aprobaron y $40$ no. Si se elige al azar un estudiante que hace deporte, ¿cuál es la probabilidad de que haya aprobado?",
+      "options": [
+        "$\\dfrac{7}{20}$",
+        "$\\dfrac{7}{8}$",
+        "$\\dfrac{7}{15}$",
+        "$\\dfrac{3}{4}$"
+      ],
+      "correct_option": "$\\dfrac{7}{8}$",
+      "difficulty": 1050,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$\\dfrac{7}{20}$": "condicional_como_interseccion",
+        "$\\dfrac{7}{15}$": "condicional_invertida",
+        "$\\dfrac{3}{4}$": "ignora_la_condicion"
+      },
+      "solucion": "La condición reduce el grupo a los 80 que hacen deporte: 70/80 = 7/8. 70/200 es la probabilidad de hacer deporte y aprobar; 70/150 es la de hacer deporte entre los que aprobaron; 150/200 ignora el deporte.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Probabilidad condicional y variable aleatoria",
+      "subtopic": "independencia",
+      "content": "Para dos eventos se sabe que $P(A) = 0{,}5$, $P(B) = 0{,}4$ y $P(A \\cap B) = 0{,}2$. ¿Qué es correcto?",
+      "options": [
+        "No son ni lo uno ni lo otro, porque sus probabilidades deberían sumar $1$",
+        "Son dependientes, porque $P(A \\cap B)$ no es cero",
+        "Son independientes, porque $0{,}5 \\cdot 0{,}4 = 0{,}2$, pero no son excluyentes, porque pueden ocurrir juntos",
+        "Son excluyentes, porque son independientes"
+      ],
+      "correct_option": "Son independientes, porque $0{,}5 \\cdot 0{,}4 = 0{,}2$, pero no son excluyentes, porque pueden ocurrir juntos",
+      "difficulty": 1150,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Son excluyentes, porque son independientes": "independientes_como_excluyentes",
+        "No son ni lo uno ni lo otro, porque sus probabilidades deberían sumar $1$": "independencia_como_complemento",
+        "Son dependientes, porque $P(A \\cap B)$ no es cero": "interseccion_no_nula_como_dependencia"
+      },
+      "solucion": "Independientes significa P(A ∩ B) = P(A) · P(B): 0,2 = 0,2. Excluyentes significa P(A ∩ B) = 0, y aquí es 0,2. Dos eventos con probabilidad positiva no pueden ser las dos cosas a la vez.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Probabilidad condicional y variable aleatoria",
+      "subtopic": "independencia",
+      "content": "En un grupo de $300$ personas hay $150$ hombres y $150$ mujeres; usan gafas $60$ hombres y $60$ mujeres. ¿Usar gafas es independiente del sexo en este grupo?",
+      "options": [
+        "Sí, porque hombres y mujeres son grupos que no se mezclan",
+        "No: $P(\\text{gafas} \\mid \\text{hombre}) = \\dfrac{60}{300} = 0{,}2$, distinta de $0{,}4$",
+        "Sí: $P(\\text{gafas} \\mid \\text{hombre}) = \\dfrac{60}{150} = 0{,}4$, igual que $P(\\text{gafas}) = \\dfrac{120}{300}$",
+        "No: hay $60$ hombres con gafas, y no cero"
+      ],
+      "correct_option": "Sí: $P(\\text{gafas} \\mid \\text{hombre}) = \\dfrac{60}{150} = 0{,}4$, igual que $P(\\text{gafas}) = \\dfrac{120}{300}$",
+      "difficulty": 1050,
+      "demanda": "interpretacion",
+      "distractores": {
+        "No: hay $60$ hombres con gafas, y no cero": "interseccion_no_nula_como_dependencia",
+        "No: $P(\\text{gafas} \\mid \\text{hombre}) = \\dfrac{60}{300} = 0{,}2$, distinta de $0{,}4$": "condicional_como_interseccion",
+        "Sí, porque hombres y mujeres son grupos que no se mezclan": "independientes_como_excluyentes"
+      },
+      "solucion": "Se comprueba con la condicional: saber que es hombre no cambia la probabilidad de usar gafas (0,4 en los dos casos). 60/300 es la probabilidad de ser hombre y usar gafas.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Probabilidad condicional y variable aleatoria",
+      "subtopic": "variable aleatoria y valor esperado",
+      "content": "Una boleta de rifa cuesta $\\$2000$ y el premio es de $\\$100\\,000$, con probabilidad $\\dfrac{1}{100}$ de ganar. ¿Cuál es la ganancia esperada al comprar una boleta?",
+      "options": [
+        "$\\$1000$",
+        "$-\\$1000$",
+        "$-\\$2000$",
+        "$\\$98\\,000$"
+      ],
+      "correct_option": "$-\\$1000$",
+      "difficulty": 1100,
+      "demanda": "modelacion",
+      "distractores": {
+        "$\\$98\\,000$": "ganancia_esperada_toma_el_premio_neto",
+        "$\\$1000$": "ganancia_esperada_olvida_el_costo",
+        "$-\\$2000$": "ganancia_esperada_ignora_el_premio"
+      },
+      "solucion": "Se gana 98 000 con probabilidad 0,01 y se pierden 2000 con probabilidad 0,99: 980 − 1980 = −1000. Igual: 100 000/100 − 2000. A la larga se pierden 1000 pesos por boleta.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Probabilidad condicional y variable aleatoria",
+      "subtopic": "variable aleatoria y valor esperado",
+      "content": "En un barrio, el número de hijos por familia tiene valor esperado $2{,}3$. ¿Qué significa?",
+      "options": [
+        "Que la mayoría de las familias tiene $2{,}3$ hijos",
+        "Que una familia elegida al azar tiene con seguridad $2$ o $3$ hijos",
+        "Nada: un valor esperado tiene que ser un número entero",
+        "Que, en promedio, las familias del barrio tienen $2{,}3$ hijos, aunque ninguna tenga exactamente $2{,}3$"
+      ],
+      "correct_option": "Que, en promedio, las familias del barrio tienen $2{,}3$ hijos, aunque ninguna tenga exactamente $2{,}3$",
+      "difficulty": 1150,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Que la mayoría de las familias tiene $2{,}3$ hijos": "esperanza_como_moda",
+        "Que una familia elegida al azar tiene con seguridad $2$ o $3$ hijos": "esperanza_como_valor_seguro",
+        "Nada: un valor esperado tiene que ser un número entero": "esperanza_debe_ser_un_valor_posible"
+      },
+      "solucion": "El valor esperado es el promedio a largo plazo de la variable, y puede no ser un valor posible. No es el valor más frecuente ni garantiza nada sobre una familia.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Probabilidad condicional y variable aleatoria",
+      "subtopic": "variable aleatoria y valor esperado",
+      "content": "Una tabla asigna a $X = 0,\\ 1,\\ 2,\\ 3$ las probabilidades $0{,}2;\\ 0{,}3;\\ 0{,}4;\\ 0{,}2$. Un estudiante dice que es una distribución de probabilidad válida. ¿Qué es correcto?",
+      "options": [
+        "Lo es: todas las probabilidades están entre $0$ y $1$",
+        "No lo es: los cuatro valores deberían tener la misma probabilidad",
+        "Lo es: se puede calcular $E[X] = 1{,}7$",
+        "No lo es: las probabilidades suman $1{,}1$, y deben sumar $1$"
+      ],
+      "correct_option": "No lo es: las probabilidades suman $1{,}1$, y deben sumar $1$",
+      "difficulty": 1200,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Lo es: todas las probabilidades están entre $0$ y $1$": "distribucion_solo_revisa_rango",
+        "Lo es: se puede calcular $E[X] = 1{,}7$": "distribucion_por_esperanza_calculable",
+        "No lo es: los cuatro valores deberían tener la misma probabilidad": "equiprobabilidad_sin_razon"
+      },
+      "solucion": "Una distribución necesita dos cosas: cada probabilidad entre 0 y 1, y que todas sumen 1. Aquí suman 0,2 + 0,3 + 0,4 + 0,2 = 1,1. Que la cuenta de E[X] salga no prueba nada; no tienen que ser iguales.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Probabilidad condicional y variable aleatoria",
+      "subtopic": "binomial y noción de normal",
+      "content": "Un examen tiene $4$ preguntas de $4$ opciones cada una, y un estudiante responde todas al azar. ¿Cuál es la probabilidad de que acierte exactamente $2$?",
+      "options": [
+        "$\\dfrac{9}{256}$",
+        "$\\dfrac{1}{16}$",
+        "$\\dfrac{27}{128}$",
+        "$\\dfrac{1}{2}$"
+      ],
+      "correct_option": "$\\dfrac{27}{128}$",
+      "difficulty": 1100,
+      "demanda": "modelacion",
+      "distractores": {
+        "$\\dfrac{9}{256}$": "binomial_olvida_combinatorio",
+        "$\\dfrac{1}{2}$": "proporcion_como_probabilidad",
+        "$\\dfrac{1}{16}$": "binomial_olvida_los_fracasos"
+      },
+      "solucion": "Binomial con n = 4 y p = 1/4: C(4, 2) · (1/4)² · (3/4)² = 6 · 1/16 · 9/16 = 54/256 = 27/128. Sin el 6 se cuenta un solo orden; (1/4)² olvida que las otras dos deben fallar.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Probabilidad condicional y variable aleatoria",
+      "subtopic": "binomial y noción de normal",
+      "content": "Las estaturas de un grupo grande siguen aproximadamente una distribución normal con media $165$ cm y desviación estándar $7$ cm. ¿Qué porcentaje del grupo mide entre $151$ y $179$ cm?",
+      "options": [
+        "Cerca del $99{,}7\\,\\%$",
+        "Cerca del $50\\,\\%$",
+        "Cerca del $95\\,\\%$",
+        "Cerca del $68\\,\\%$"
+      ],
+      "correct_option": "Cerca del $95\\,\\%$",
+      "difficulty": 1150,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Cerca del $68\\,\\%$": "regla_confunde_una_y_dos_desviaciones",
+        "Cerca del $99{,}7\\,\\%$": "regla_confunde_dos_y_tres_desviaciones",
+        "Cerca del $50\\,\\%$": "normal_como_mitad"
+      },
+      "solucion": "151 = 165 − 14 y 179 = 165 + 14: dos desviaciones a cada lado. La regla 68–95–99,7 dice que ahí queda cerca del 95 %.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Probabilidad condicional y variable aleatoria",
+      "subtopic": "binomial y noción de normal",
+      "content": "Los puntajes de una prueba siguen aproximadamente una normal con media $70$ y desviación estándar $10$. Mario afirma: «Un puntaje de $95$ es tan raro como uno de $45$, y por encima de $90$ queda cerca del $2{,}5\\,\\%$». ¿Qué es correcto?",
+      "options": [
+        "Se equivoca en la segunda: por encima de $90$ queda el $32\\,\\%$",
+        "Se equivoca en la primera: $95$ es más raro porque es mayor",
+        "Se equivoca en la segunda: por encima de $90$ queda el $5\\,\\%$",
+        "Tiene razón en las dos: $95$ y $45$ están a $2{,}5$ desviaciones de la media, y por encima de dos desviaciones queda la mitad del $5\\,\\%$"
+      ],
+      "correct_option": "Tiene razón en las dos: $95$ y $45$ están a $2{,}5$ desviaciones de la media, y por encima de dos desviaciones queda la mitad del $5\\,\\%$",
+      "difficulty": 1250,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Se equivoca en la primera: $95$ es más raro porque es mayor": "normal_no_simetrica",
+        "Se equivoca en la segunda: por encima de $90$ queda el $5\\,\\%$": "regla_olvida_dividir_colas",
+        "Se equivoca en la segunda: por encima de $90$ queda el $32\\,\\%$": "regla_confunde_una_y_dos_desviaciones"
+      },
+      "solucion": "La normal es simétrica: igual distancia a la media, igual rareza. Entre 50 y 90 queda cerca del 95 %; el 5 % restante se reparte en las dos colas, 2,5 % arriba.",
+      "fuente": "propia"
+    }
+  ]
+}

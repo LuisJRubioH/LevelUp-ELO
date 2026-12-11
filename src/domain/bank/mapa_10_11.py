@@ -95,10 +95,68 @@ PRECALCULO_TOPICS: dict[str, tuple[str, ...]] = {
     ),
 }
 
+ESTADISTICA_10 = "estadistica_10"
+ESTADISTICA_11 = "estadistica_11"
+
+# The two Colegio statistics courses (spec 008 ES; Implementacion/MAPA_ESTADISTICA_10_11.md § 3):
+# one topic per level, N1 … N4, as the school's statistics sheets have one term each.
+ESTADISTICA_10_TOPICS: dict[str, tuple[str, ...]] = {
+    "Población, muestra y lectura de datos": (
+        "población, muestra y variables",
+        "métodos de muestreo",
+        "tablas de frecuencia y gráficos",
+        "lectura crítica de estudios y gráficos",
+    ),
+    "Medidas de tendencia central": (
+        "media, mediana y moda",
+        "media ponderada y datos agrupados",
+        "carácter relativo de las medidas",
+    ),
+    "Posición y dispersión": (
+        "cuartiles, percentiles y diagrama de caja",
+        "rango, varianza y desviación estándar",
+        "comparar distribuciones",
+    ),
+    "Probabilidad y experimentos aleatorios": (
+        "espacio muestral y probabilidad clásica",
+        "probabilidad frecuencial y simulación",
+        "conteo básico",
+        "unión, complemento y diagramas de Venn",
+    ),
+}
+
+ESTADISTICA_11_TOPICS: dict[str, tuple[str, ...]] = {
+    "Diseño de estudios y estimación": (
+        "diseño de un estudio",
+        "estimación y margen de error",
+        "validez de las conclusiones",
+    ),
+    "Técnicas de conteo": (
+        "permutaciones",
+        "combinaciones",
+        "con y sin reemplazo",
+        "probabilidad con conteo",
+    ),
+    "Probabilidad condicional y variable aleatoria": (
+        "probabilidad condicional",
+        "independencia",
+        "variable aleatoria y valor esperado",
+        "binomial y noción de normal",
+    ),
+    "Correlación y regresión": (
+        "diagramas de dispersión",
+        "coeficiente de variación",
+        "covarianza y correlación",
+        "recta de regresión y causalidad",
+    ),
+}
+
 # Each mapped course: its grade and its closed lists.
 MAPS: dict[str, tuple[str, dict[str, tuple[str, ...]]]] = {
     TRIGONOMETRIA: ("10.°", TRIGONOMETRIA_TOPICS),
     PRECALCULO: ("11.°", PRECALCULO_TOPICS),
+    ESTADISTICA_10: ("Estadística 10.°", ESTADISTICA_10_TOPICS),
+    ESTADISTICA_11: ("Estadística 11.°", ESTADISTICA_11_TOPICS),
 }
 
 

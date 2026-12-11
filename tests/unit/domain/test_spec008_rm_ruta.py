@@ -113,7 +113,7 @@ def test_spec008_rm_the_committed_map_holds_every_subtopic_once():
     """FR-093: the committed map reads; each course walks every subtopic of its closed lists once,
     and 11.° has its two entry lessons, before inequalities and before limits."""
     route = parse_route(MAP_FILE.read_text(encoding="utf-8"))
-    assert route == routes()
+    assert route == {course: routes()[course] for course in route}
     for course, steps in route.items():
         closed = {sub for subs in MAPS[course][1].values() for sub in subs}
         named = [s.subtopic for s in steps if s.kind == "subtopic"]

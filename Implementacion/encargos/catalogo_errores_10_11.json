@@ -1,5 +1,5 @@
 {
- "_nota": "Catálogo de errores nombrados por subtema para el encargo 03 (planeador, 2026-12-08). Etiquetas con el formato de AGENTS.md V2-R18: síntoma_operación. Los genéricos son hábitos de proceso y valen en cualquier subtema. Encargo 06 (planeador, 2026-12-10): agrega Ángulos y su medida, Identidades y ecuaciones trigonométricas, gráficas y transformaciones y funciones inversas en Funciones trigonométricas, y tres errores en transformaciones de gráficas (11.°). Fichas de repaso (planeador, 2026-12-11): agrega los subtemas que tenían preguntas pero no etiquetas (grados y radianes, Triángulo rectángulo, círculo unitario y signos, identidades fundamentales, reducción al primer cuadrante, ecuaciones trigonométricas, y La derivada y Aplicaciones de la derivada de 11.° salvo C11.D1 y C11.P2) para que cada ficha cite el error de su subtema. Encargos 08 y 09 (planeador, 2026-12-11): agrega dos errores de razonamiento (de interpretación o de argumentación) en cada subtema heredado que esos encargos piden, para que las preguntas que juzgan una afirmación tengan con qué nombrar sus distractores.",
+ "_nota": "Catálogo de errores nombrados por subtema para el encargo 03 (planeador, 2026-12-08). Etiquetas con el formato de AGENTS.md V2-R18: síntoma_operación. Los genéricos son hábitos de proceso y valen en cualquier subtema. Encargo 06 (planeador, 2026-12-10): agrega Ángulos y su medida, Identidades y ecuaciones trigonométricas, gráficas y transformaciones y funciones inversas en Funciones trigonométricas, y tres errores en transformaciones de gráficas (11.°). Fichas de repaso (planeador, 2026-12-11): agrega los subtemas que tenían preguntas pero no etiquetas (grados y radianes, Triángulo rectángulo, círculo unitario y signos, identidades fundamentales, reducción al primer cuadrante, ecuaciones trigonométricas, y La derivada y Aplicaciones de la derivada de 11.° salvo C11.D1 y C11.P2) para que cada ficha cite el error de su subtema. Encargos 08 y 09 (planeador, 2026-12-11): agrega dos errores de razonamiento (de interpretación o de argumentación) en cada subtema heredado que esos encargos piden, para que las preguntas que juzgan una afirmación tengan con qué nombrar sus distractores. Estadística 10.° y 11.° (planeador, spec 008 ES, 2026-12-11): agrega los ocho temas de los cursos estadistica_10 y estadistica_11; la etiqueta de cada ficha va primero con su error; las demás salen de los distractores de las preguntas nuevas, con la descripción escrita a partir de la etiqueta (supuesto por revisar) y como ejemplo la opción que la usa.",
  "temas": {
   "Triángulos oblicuángulos": {
    "nivel": "N1",
@@ -1831,6 +1831,1842 @@
       "etiqueta": "resolucion_redondea_antes_de_tiempo",
       "error": "Redondea un resultado intermedio y arrastra el error hasta la respuesta.",
       "ejemplo": "tan 40° ≈ 0,8 → el lado sale 4 % corto"
+     }
+    ]
+   }
+  },
+  "Población, muestra y lectura de datos": {
+   "nivel": "N1",
+   "grado": "10",
+   "subtemas": {
+    "población, muestra y variables": [
+     {
+      "etiqueta": "poblacion_muestra_invertidas",
+      "error": "Llamar población a los encuestados.",
+      "ejemplo": "La población son los $250$ pacientes, porque son los que respondieron"
+     },
+     {
+      "etiqueta": "variable_discreta_como_continua",
+      "error": "Variable discreta como continua.",
+      "ejemplo": "Cuantitativa continua"
+     },
+     {
+      "etiqueta": "variable_cuantitativa_como_cualitativa",
+      "error": "Variable cuantitativa como cualitativa.",
+      "ejemplo": "Cualitativa ordinal"
+     },
+     {
+      "etiqueta": "poblacion_como_variable",
+      "error": "Poblacion como variable.",
+      "ejemplo": "Población: los medios de transporte; muestra: los $120$ encuestados"
+     },
+     {
+      "etiqueta": "poblacion_como_los_encuestados",
+      "error": "Poblacion como los encuestados.",
+      "ejemplo": "Población: los $120$ encuestados; muestra: los que usan bus"
+     },
+     {
+      "etiqueta": "parametro_estadistico_confundidos",
+      "error": "Parametro estadistico confundidos.",
+      "ejemplo": "Un parámetro, porque es un porcentaje"
+     },
+     {
+      "etiqueta": "muestra_como_poblacion_exacta",
+      "error": "Muestra como poblacion exacta.",
+      "ejemplo": "Un parámetro: es exactamente el porcentaje de los $900$ estudiantes"
+     },
+     {
+      "etiqueta": "porcentaje_no_es_estadistico",
+      "error": "Porcentaje no es estadistico.",
+      "ejemplo": "Ninguno de los dos: un porcentaje no es una medida estadística"
+     },
+     {
+      "etiqueta": "variable_continua_como_discreta",
+      "error": "Variable continua como discreta.",
+      "ejemplo": "Horas de sueño: cuantitativa discreta; grado: cualitativa ordinal; peso: cuantitativa continua; desayuna: cualitativa nominal"
+     },
+     {
+      "etiqueta": "variable_ordinal_como_nominal",
+      "error": "Variable ordinal como nominal.",
+      "ejemplo": "Horas de sueño: cuantitativa continua; grado: cualitativa nominal; peso: cuantitativa continua; desayuna: cualitativa ordinal"
+     },
+     {
+      "etiqueta": "variable_codigo_numerico_como_cuantitativa",
+      "error": "Variable codigo numerico como cuantitativa.",
+      "ejemplo": "Horas de sueño: cuantitativa continua; grado: cuantitativa discreta; peso: cuantitativa continua; desayuna: cuantitativa discreta"
+     },
+     {
+      "etiqueta": "muestra_sesgada_no_detectada",
+      "error": "Muestra sesgada no detectada.",
+      "ejemplo": "Juan se equivoca solo en el nombre: es un estadístico, pero la muestra sirve para estimar"
+     },
+     {
+      "etiqueta": "tamano_compensa_sesgo",
+      "error": "Tamano compensa sesgo.",
+      "ejemplo": "Juan tiene razón si el equipo tiene más de $30$ jugadores"
+     },
+     {
+      "etiqueta": "variable_confunde_dato_con_frecuencia",
+      "error": "Variable confunde dato con frecuencia.",
+      "ejemplo": "Es discreta, porque se puede contar cuántos estudiantes llegan en cada minuto"
+     }
+    ],
+    "métodos de muestreo": [
+     {
+      "etiqueta": "tamano_compensa_sesgo",
+      "error": "Creer que una muestra grande corrige el sesgo.",
+      "ejemplo": "Respondieron $5000$ personas en la página del canal; con tantas, el resultado vale para todo el país"
+     },
+     {
+      "etiqueta": "muestreo_sistematico_como_simple",
+      "error": "Muestreo sistematico como simple.",
+      "ejemplo": "Aleatorio simple"
+     },
+     {
+      "etiqueta": "muestreo_confunde_con_estratificado",
+      "error": "Muestreo confunde con estratificado.",
+      "ejemplo": "Estratificado"
+     },
+     {
+      "etiqueta": "muestreo_confunde_con_conglomerados",
+      "error": "Muestreo confunde con conglomerados.",
+      "ejemplo": "Por conglomerados"
+     },
+     {
+      "etiqueta": "estratificado_reparte_por_igual",
+      "error": "Estratificado reparte por igual.",
+      "ejemplo": "$25$ de primaria y $25$ de bachillerato"
+     },
+     {
+      "etiqueta": "estratificado_divide_al_reves",
+      "error": "Estratificado divide al reves.",
+      "ejemplo": "$6$ de primaria y $4$ de bachillerato"
+     },
+     {
+      "etiqueta": "estratificado_toma_n_por_estrato",
+      "error": "Estratificado toma n por estrato.",
+      "ejemplo": "$50$ de primaria y $50$ de bachillerato"
+     },
+     {
+      "etiqueta": "muestra_debe_ser_gran_porcentaje",
+      "error": "Muestra debe ser gran porcentaje.",
+      "ejemplo": "No se puede, porque la muestra debería ser el $80\\,\\%$ del país"
+     },
+     {
+      "etiqueta": "repetir_corrige_sesgo",
+      "error": "Repetir corrige sesgo.",
+      "ejemplo": "Se puede, si se repite la encuesta otro día y da lo mismo"
+     },
+     {
+      "etiqueta": "conglomerado_como_estratificado",
+      "error": "Conglomerado como estratificado.",
+      "ejemplo": "Estratificado"
+     },
+     {
+      "etiqueta": "conglomerado_como_simple",
+      "error": "Conglomerado como simple.",
+      "ejemplo": "Aleatorio simple"
+     }
+    ],
+    "tablas de frecuencia y gráficos": [
+     {
+      "etiqueta": "intervalo_como_su_extremo",
+      "error": "Leer un intervalo como su extremo.",
+      "ejemplo": "En $[20,\\ 30)$ hay $7$ datos, así que $7$ personas tienen $20$ años"
+     },
+     {
+      "etiqueta": "frecuencia_relativa_sin_acumular",
+      "error": "Frecuencia relativa sin acumular.",
+      "ejemplo": "$40\\,\\%$"
+     },
+     {
+      "etiqueta": "frecuencia_absoluta_por_relativa",
+      "error": "Frecuencia absoluta por relativa.",
+      "ejemplo": "$20\\,\\%$"
+     },
+     {
+      "etiqueta": "frecuencia_acumula_solo_la_primera",
+      "error": "Frecuencia acumula solo la primera.",
+      "ejemplo": "$\\approx 26{,}7\\,\\%$"
+     },
+     {
+      "etiqueta": "grafico_histograma_para_categorias",
+      "error": "Grafico histograma para categorias.",
+      "ejemplo": "Un histograma, porque los datos son porcentajes"
+     },
+     {
+      "etiqueta": "grafico_dispersion_sin_dos_variables",
+      "error": "Grafico dispersion sin dos variables.",
+      "ejemplo": "Un diagrama de dispersión, porque hay cinco rubros"
+     },
+     {
+      "etiqueta": "grafico_lineas_sin_orden",
+      "error": "Grafico lineas sin orden.",
+      "ejemplo": "Un gráfico de líneas, porque los rubros van uno tras otro"
+     },
+     {
+      "etiqueta": "marca_de_clase_como_dato_real",
+      "error": "Marca de clase como dato real.",
+      "ejemplo": "Se equivoca: esas $10$ personas tienen $17{,}5$ años, la marca de clase"
+     },
+     {
+      "etiqueta": "frecuencia_acumula_sin_pedirlo",
+      "error": "Frecuencia acumula sin pedirlo.",
+      "ejemplo": "Se equivoca: hay $16$ personas de $15$ años, sumando los dos primeros intervalos"
+     }
+    ],
+    "lectura crítica de estudios y gráficos": [
+     {
+      "etiqueta": "grafico_eje_truncado_exagera",
+      "error": "Leer las alturas de un eje truncado.",
+      "ejemplo": "En la gráfica, la barra de abril es el doble de la de marzo: las ventas se duplicaron"
+     },
+     {
+      "etiqueta": "lee_diferencia_como_razon",
+      "error": "Lee diferencia como razon.",
+      "ejemplo": "B vendió $2$ veces más que A"
+     },
+     {
+      "etiqueta": "descarta_por_un_caso",
+      "error": "Descarta por un caso.",
+      "ejemplo": "No se puede leer nada, porque el eje no empieza en cero"
+     },
+     {
+      "etiqueta": "porcentaje_alto_como_prueba",
+      "error": "Porcentaje alto como prueba.",
+      "ejemplo": "Es confiable, porque el $90\\,\\%$ es un porcentaje muy alto"
+     },
+     {
+      "etiqueta": "autoridad_compensa_muestra",
+      "error": "Autoridad compensa muestra.",
+      "ejemplo": "Es confiable, porque los odontólogos son expertos"
+     },
+     {
+      "etiqueta": "cree_que_cambiar_escala_cambia_evidencia",
+      "error": "Cree que cambiar escala cambia evidencia.",
+      "ejemplo": "No es confiable, porque debería decir $90$ de cada $100$"
+     },
+     {
+      "etiqueta": "porcentaje_sobre_el_total_equivocado",
+      "error": "Porcentaje sobre el total equivocado.",
+      "ejemplo": "Es un cambio enorme: la mitad de las motos del pueblo se accidentó"
+     },
+     {
+      "etiqueta": "porcentaje_cambio_divide_por_el_final",
+      "error": "Porcentaje cambio divide por el final.",
+      "ejemplo": "Es falso: de $4$ a $6$ el aumento es del $33\\,\\%$"
+     },
+     {
+      "etiqueta": "porcentaje_confunde_diferencia_con_porcentaje",
+      "error": "Porcentaje confunde diferencia con porcentaje.",
+      "ejemplo": "Es falso: el aumento es del $2\\,\\%$"
+     },
+     {
+      "etiqueta": "aleatorio_dentro_de_otra_poblacion",
+      "error": "Aleatorio dentro de otra poblacion.",
+      "ejemplo": "El titular es correcto, porque la muestra fue aleatoria"
+     },
+     {
+      "etiqueta": "tamano_compensa_sesgo",
+      "error": "Tamano compensa sesgo.",
+      "ejemplo": "El titular es correcto si se encuestó a más de $100$ estudiantes"
+     },
+     {
+      "etiqueta": "porcentaje_como_cantidad",
+      "error": "Porcentaje como cantidad.",
+      "ejemplo": "El titular es incorrecto, porque el $70\\,\\%$ debería ser de $70$ estudiantes"
+     }
+    ]
+   }
+  },
+  "Medidas de tendencia central": {
+   "nivel": "N2",
+   "grado": "10",
+   "subtemas": {
+    "media, mediana y moda": [
+     {
+      "etiqueta": "mediana_sin_ordenar",
+      "error": "Tomar la mediana sin ordenar.",
+      "ejemplo": "La mediana de $12,\\ 5,\\ 20,\\ 5,\\ 9,\\ 15$ es $\\dfrac{20+5}{2}$, los dos del medio"
+     },
+     {
+      "etiqueta": "moda_como_frecuencia",
+      "error": "Moda como frecuencia.",
+      "ejemplo": "Media $3{,}5$; mediana $3{,}5$; moda $2$"
+     },
+     {
+      "etiqueta": "media_divide_por_n_menos_1",
+      "error": "Media divide por n menos 1.",
+      "ejemplo": "Media $\\approx 4{,}4$; mediana $3{,}5$; moda $4{,}5$"
+     },
+     {
+      "etiqueta": "mediana_promedia_valores_de_la_tabla",
+      "error": "Mediana promedia valores de la tabla.",
+      "ejemplo": "$2{,}5$"
+     },
+     {
+      "etiqueta": "mediana_da_una_frecuencia",
+      "error": "Mediana da una frecuencia.",
+      "ejemplo": "$8$"
+     },
+     {
+      "etiqueta": "mediana_calcula_la_media",
+      "error": "Mediana calcula la media.",
+      "ejemplo": "$2{,}3$"
+     },
+     {
+      "etiqueta": "mediana_no_cambia_con_dato_nuevo",
+      "error": "Mediana no cambia con dato nuevo.",
+      "ejemplo": "$8$"
+     },
+     {
+      "etiqueta": "mediana_elige_dato_vecino",
+      "error": "Mediana elige dato vecino.",
+      "ejemplo": "$12$"
+     },
+     {
+      "etiqueta": "moda_promedia_las_modas",
+      "error": "Moda promedia las modas.",
+      "ejemplo": "Tiene razón: cuando hay dos modas se promedian"
+     },
+     {
+      "etiqueta": "moda_inexistente_con_empate",
+      "error": "Moda inexistente con empate.",
+      "ejemplo": "Se equivoca: no hay moda, porque dos valores empatan"
+     }
+    ],
+    "media ponderada y datos agrupados": [
+     {
+      "etiqueta": "media_ponderada_sin_pesos",
+      "error": "Promediar sin tener en cuenta los pesos.",
+      "ejemplo": "El examen vale $60\\,\\%$ y el taller $40\\,\\%$; saqué $3$ y $5$, así que mi nota es $\\frac{3+5}{2} = 4$"
+     },
+     {
+      "etiqueta": "ponderada_olvida_dividir_por_100",
+      "error": "Ponderada olvida dividir por 100.",
+      "ejemplo": "$350$"
+     },
+     {
+      "etiqueta": "ponderada_cruza_pesos",
+      "error": "Ponderada cruza pesos.",
+      "ejemplo": "$\\approx 3{,}6$"
+     },
+     {
+      "etiqueta": "agrupados_promedia_marcas",
+      "error": "Agrupados promedia marcas.",
+      "ejemplo": "$15$ min"
+     },
+     {
+      "etiqueta": "agrupados_promedia_frecuencias",
+      "error": "Agrupados promedia frecuencias.",
+      "ejemplo": "$\\approx 6{,}7$ min"
+     },
+     {
+      "etiqueta": "agrupados_olvida_dividir",
+      "error": "Agrupados olvida dividir.",
+      "ejemplo": "$320$ min"
+     },
+     {
+      "etiqueta": "mediana_agrupada_usa_marca",
+      "error": "Mediana agrupada usa marca.",
+      "ejemplo": "En $[10,\\ 20)$; vale $15$ min, la marca de clase"
+     },
+     {
+      "etiqueta": "mediana_agrupada_olvida_restar_acumulada",
+      "error": "Mediana agrupada olvida restar acumulada.",
+      "ejemplo": "En $[10,\\ 20)$; vale $\\approx 21{,}1$ min"
+     },
+     {
+      "etiqueta": "mediana_agrupada_toma_el_ultimo",
+      "error": "Mediana agrupada toma el ultimo.",
+      "ejemplo": "En $[20,\\ 30)$; vale $25$ min"
+     },
+     {
+      "etiqueta": "ponderada_ignora_pesos",
+      "error": "Ponderada ignora pesos.",
+      "ejemplo": "Da igual: en los dos casos la nota final sube un punto"
+     }
+    ],
+    "carácter relativo de las medidas": [
+     {
+      "etiqueta": "media_como_mediana",
+      "error": "Creer que la media parte los datos en dos mitades.",
+      "ejemplo": "La media de los salarios es $2{,}5$ millones, así que la mitad gana más de $2{,}5$ millones"
+     },
+     {
+      "etiqueta": "mediana_sensible_a_atipicos",
+      "error": "Mediana sensible a atipicos.",
+      "ejemplo": "La mediana, porque cambia el dato del centro"
+     },
+     {
+      "etiqueta": "centro_iguales_ante_atipicos",
+      "error": "Centro iguales ante atipicos.",
+      "ejemplo": "Las dos cambian lo mismo"
+     },
+     {
+      "etiqueta": "atipico_no_afecta_media",
+      "error": "Atipico no afecta media.",
+      "ejemplo": "Ninguna: un solo dato no cambia el centro"
+     },
+     {
+      "etiqueta": "media_para_decision_de_categoria",
+      "error": "Media para decision de categoria.",
+      "ejemplo": "La media de las tallas vendidas"
+     },
+     {
+      "etiqueta": "mediana_para_decision_de_categoria",
+      "error": "Mediana para decision de categoria.",
+      "ejemplo": "La mediana de las tallas vendidas"
+     },
+     {
+      "etiqueta": "dispersion_como_centro",
+      "error": "Dispersion como centro.",
+      "ejemplo": "El rango de las tallas vendidas"
+     },
+     {
+      "etiqueta": "transformacion_suma_en_vez_de_multiplicar",
+      "error": "Transformacion suma en vez de multiplicar.",
+      "ejemplo": "$23{,}4$ y $23{,}5$"
+     },
+     {
+      "etiqueta": "transformacion_solo_la_media",
+      "error": "Transformacion solo la media.",
+      "ejemplo": "$68$ y $3{,}5$"
+     },
+     {
+      "etiqueta": "transformacion_no_mueve_el_centro",
+      "error": "Transformacion no mueve el centro.",
+      "ejemplo": "$3{,}4$ y $3{,}5$"
+     },
+     {
+      "etiqueta": "media_como_moda",
+      "error": "Media como moda.",
+      "ejemplo": "Se equivoca: la mitad del curso mide exactamente $165$ cm"
+     },
+     {
+      "etiqueta": "paridad_decide_mediana",
+      "error": "Paridad decide mediana.",
+      "ejemplo": "Tiene razón si el curso tiene un número par de estudiantes"
+     },
+     {
+      "etiqueta": "media_como_valor_mas_comun",
+      "error": "Media como valor mas comun.",
+      "ejemplo": "Que la mayoría de los clientes espera $18$ minutos"
+     },
+     {
+      "etiqueta": "media_igual_mediana_siempre",
+      "error": "Media igual mediana siempre.",
+      "ejemplo": "Que hay un error: la media y la mediana deben ser iguales"
+     }
+    ]
+   }
+  },
+  "Posición y dispersión": {
+   "nivel": "N3",
+   "grado": "10",
+   "subtemas": {
+    "cuartiles, percentiles y diagrama de caja": [
+     {
+      "etiqueta": "percentil_como_porcentaje_de_aciertos",
+      "error": "Leer el percentil como porcentaje de aciertos.",
+      "ejemplo": "Quedé en el percentil $70$: respondí bien el $70\\,\\%$ de la prueba"
+     },
+     {
+      "etiqueta": "cuartil_elige_dato_vecino",
+      "error": "Cuartil elige dato vecino.",
+      "ejemplo": "$Q_1 = 5$ y $Q_3 = 12$"
+     },
+     {
+      "etiqueta": "cuartil_confunde_con_mediana",
+      "error": "Cuartil confunde con mediana.",
+      "ejemplo": "$Q_1 = 8{,}5$ y $Q_3 = 8{,}5$"
+     },
+     {
+      "etiqueta": "cuartil_da_la_posicion_no_el_valor",
+      "error": "Cuartil da la posicion no el valor.",
+      "ejemplo": "$Q_1 = 2{,}5$ y $Q_3 = 6{,}5$"
+     },
+     {
+      "etiqueta": "caja_mitad_mal_ubicada",
+      "error": "Caja mitad mal ubicada.",
+      "ejemplo": "La mitad de los estudiantes tardó entre $18$ y $45$ minutos"
+     },
+     {
+      "etiqueta": "caja_mediana_como_media",
+      "error": "Caja mediana como media.",
+      "ejemplo": "El tiempo promedio fue de $22$ minutos"
+     },
+     {
+      "etiqueta": "caja_longitud_como_cantidad",
+      "error": "Caja longitud como cantidad.",
+      "ejemplo": "Entre $22$ y $30$ minutos hay más estudiantes que entre $18$ y $22$, porque ese tramo de la caja es más largo"
+     },
+     {
+      "etiqueta": "percentil_como_cantidad_de_personas",
+      "error": "Percentil como cantidad de personas.",
+      "ejemplo": "Se equivoca: significa que $85$ estudiantes sacaron menos que ella"
+     },
+     {
+      "etiqueta": "percentil_como_puntos_faltantes",
+      "error": "Percentil como puntos faltantes.",
+      "ejemplo": "Se equivoca: significa que le faltaron $15$ puntos para el máximo"
+     },
+     {
+      "etiqueta": "percentil_cuenta_los_de_abajo",
+      "error": "Percentil cuenta los de abajo.",
+      "ejemplo": "$P_{90} = 42$ min; $180$ tiempos son mayores"
+     },
+     {
+      "etiqueta": "percentil_resta_de_100_datos",
+      "error": "Percentil resta de 100 datos.",
+      "ejemplo": "$P_{90} = 42$ min; $10$ tiempos son mayores"
+     }
+    ],
+    "rango, varianza y desviación estándar": [
+     {
+      "etiqueta": "desviacion_olvida_la_raiz",
+      "error": "Olvidar la raíz.",
+      "ejemplo": "La varianza es $6{,}5$, así que los datos se alejan $6{,}5$ de la media"
+     },
+     {
+      "etiqueta": "varianza_divide_por_n_menos_1",
+      "error": "Varianza divide por n menos 1.",
+      "ejemplo": "$10$"
+     },
+     {
+      "etiqueta": "varianza_olvida_dividir",
+      "error": "Varianza olvida dividir.",
+      "ejemplo": "$40$"
+     },
+     {
+      "etiqueta": "varianza_suma_desviaciones_sin_cuadrar",
+      "error": "Varianza suma desviaciones sin cuadrar.",
+      "ejemplo": "$0$"
+     },
+     {
+      "etiqueta": "dispersion_como_nivel",
+      "error": "Dispersion como nivel.",
+      "ejemplo": "El sensor B marca temperaturas más altas que el A"
+     },
+     {
+      "etiqueta": "desviacion_como_error_fijo",
+      "error": "Desviacion como error fijo.",
+      "ejemplo": "El sensor B se equivocó exactamente $2\\,^{\\circ}\\mathrm{C}$ cada día"
+     },
+     {
+      "etiqueta": "desviacion_como_cota_maxima",
+      "error": "Desviacion como cota maxima.",
+      "ejemplo": "Todas las lecturas del A están entre $19{,}5$ y $20{,}5\\,^{\\circ}\\mathrm{C}$"
+     },
+     {
+      "etiqueta": "transformacion_suma_mueve_la_dispersion",
+      "error": "Transformacion suma mueve la dispersion.",
+      "ejemplo": "La media pasa a $67$ y la desviación a $13$, como dice Tomás"
+     },
+     {
+      "etiqueta": "transformacion_suma_no_mueve_el_centro",
+      "error": "Transformacion suma no mueve el centro.",
+      "ejemplo": "La media sigue en $62$ y la desviación en $8$: si a todos se les suma lo mismo, nada cambia"
+     },
+     {
+      "etiqueta": "transformacion_confunde_suma_con_producto",
+      "error": "Transformacion confunde suma con producto.",
+      "ejemplo": "La media pasa a $67$ y la desviación a $40$, porque se multiplica por $5$"
+     },
+     {
+      "etiqueta": "desviacion_usa_valor_absoluto_medio",
+      "error": "Desviacion usa valor absoluto medio.",
+      "ejemplo": "Rango $5$ g; desviación $2$ g"
+     },
+     {
+      "etiqueta": "rango_divide_entre_dos",
+      "error": "Rango divide entre dos.",
+      "ejemplo": "Rango $2{,}5$ g; desviación $\\approx 2{,}1$ g"
+     },
+     {
+      "etiqueta": "rango_como_unica_medida_de_dispersion",
+      "error": "Rango como unica medida de dispersion.",
+      "ejemplo": "Tiene razón: el rango mide toda la dispersión de los datos"
+     },
+     {
+      "etiqueta": "dispersion_confunde_repeticion_con_variabilidad",
+      "error": "Dispersion confunde repeticion con variabilidad.",
+      "ejemplo": "Se equivoca: A está más disperso, porque tiene más datos repetidos"
+     },
+     {
+      "etiqueta": "misma_media_misma_distribucion",
+      "error": "Misma media misma distribucion.",
+      "ejemplo": "Tiene razón: además los dos tienen media $10$, así que se comportan igual"
+     }
+    ],
+    "comparar distribuciones": [
+     {
+      "etiqueta": "compara_valores_sin_escala",
+      "error": "Comparar valores sin mirar la escala.",
+      "ejemplo": "Saqué $80$ en Física y $70$ en Química: me fue mejor en Física"
+     },
+     {
+      "etiqueta": "dispersion_como_nivel",
+      "error": "Dispersion como nivel.",
+      "ejemplo": "10B tiene mejores notas que 10A"
+     },
+     {
+      "etiqueta": "misma_media_misma_distribucion",
+      "error": "Misma media misma distribucion.",
+      "ejemplo": "Los dos cursos tienen notas iguales, porque la media es la misma"
+     },
+     {
+      "etiqueta": "desviacion_como_cota_maxima",
+      "error": "Desviacion como cota maxima.",
+      "ejemplo": "En 10A nadie sacó menos de $3{,}3$"
+     },
+     {
+      "etiqueta": "compara_por_el_maximo",
+      "error": "Compara por el maximo.",
+      "ejemplo": "A Pedro, porque llegó a anotar $25$ puntos"
+     },
+     {
+      "etiqueta": "dispersion_mayor_como_mas_constante",
+      "error": "Dispersion mayor como mas constante.",
+      "ejemplo": "A Pedro, porque un rango mayor indica más constancia"
+     },
+     {
+      "etiqueta": "compara_solo_el_centro",
+      "error": "Compara solo el centro.",
+      "ejemplo": "La B, porque su mediana es menor"
+     },
+     {
+      "etiqueta": "dispersion_mayor_como_ventaja",
+      "error": "Dispersion mayor como ventaja.",
+      "ejemplo": "La B, porque como varía más, a veces es muy rápida"
+     },
+     {
+      "etiqueta": "descarta_por_un_caso",
+      "error": "Descarta por un caso.",
+      "ejemplo": "Cualquiera, porque las dos a veces pasan de $30$ minutos"
+     },
+     {
+      "etiqueta": "desviacion_olvida_la_raiz",
+      "error": "Desviacion olvida la raiz.",
+      "ejemplo": "El Q; su desviación es $0{,}5$"
+     },
+     {
+      "etiqueta": "varianza_olvida_dividir",
+      "error": "Varianza olvida dividir.",
+      "ejemplo": "El Q; su desviación es $2$"
+     },
+     {
+      "etiqueta": "caja_longitud_como_cantidad",
+      "error": "Caja longitud como cantidad.",
+      "ejemplo": "El primero tiene $10$ datos dentro de la caja y el segundo $30$"
+     },
+     {
+      "etiqueta": "ric_como_rango_total",
+      "error": "Ric como rango total.",
+      "ejemplo": "Los datos del primero van de $40$ a $60$"
+     },
+     {
+      "etiqueta": "compara_diferencia_sin_dispersion",
+      "error": "Compara diferencia sin dispersion.",
+      "ejemplo": "Igual en las dos: en ambas sacó $10$ puntos más que la media"
+     }
+    ]
+   }
+  },
+  "Probabilidad y experimentos aleatorios": {
+   "nivel": "N4",
+   "grado": "10",
+   "subtemas": {
+    "espacio muestral y probabilidad clásica": [
+     {
+      "etiqueta": "espacio_muestral_no_equiprobable",
+      "error": "Contar resultados que no son igual de probables.",
+      "ejemplo": "Al lanzar dos monedas hay tres resultados: dos caras, dos sellos o una de cada; cada uno tiene probabilidad $\\frac{1}{3}$"
+     },
+     {
+      "etiqueta": "cuenta_un_orden_solo",
+      "error": "Cuenta un orden solo.",
+      "ejemplo": "Se equivoca: $P = \\dfrac{1}{4}$, porque «una de cada una» es un solo resultado"
+     },
+     {
+      "etiqueta": "favorables_sobre_desfavorables",
+      "error": "Favorables sobre desfavorables.",
+      "ejemplo": "Se equivoca: $P = \\dfrac{2}{3}$"
+     },
+     {
+      "etiqueta": "suma_sin_restar_interseccion",
+      "error": "Suma sin restar interseccion.",
+      "ejemplo": "$\\dfrac{1}{2}$"
+     },
+     {
+      "etiqueta": "toma_solo_la_interseccion",
+      "error": "Toma solo la interseccion.",
+      "ejemplo": "$\\dfrac{1}{20}$"
+     },
+     {
+      "etiqueta": "resta_interseccion_dos_veces",
+      "error": "Resta interseccion dos veces.",
+      "ejemplo": "$\\dfrac{2}{5}$"
+     },
+     {
+      "etiqueta": "cuenta_un_sector_por_color",
+      "error": "Cuenta un sector por color.",
+      "ejemplo": "Se equivoca: $P(\\text{rojo}) = \\dfrac{1}{8}$, un sector"
+     },
+     {
+      "etiqueta": "cuenta_un_solo_caso_favorable",
+      "error": "Cuenta un solo caso favorable.",
+      "ejemplo": "Ana se equivoca: solo hay una forma de sumar $7$, $P = \\frac{1}{36}$"
+     },
+     {
+      "etiqueta": "usa_el_valor_como_numero_de_casos",
+      "error": "Usa el valor como numero de casos.",
+      "ejemplo": "Ana se equivoca: $P = \\frac{7}{36}$, porque la suma es $7$"
+     },
+     {
+      "etiqueta": "razon_como_probabilidad",
+      "error": "Razon como probabilidad.",
+      "ejemplo": "$\\frac{1}{3}$"
+     },
+     {
+      "etiqueta": "complemento_en_vez_del_evento",
+      "error": "Complemento en vez del evento.",
+      "ejemplo": "$\\frac{3}{4}$"
+     },
+     {
+      "etiqueta": "complemento_mal_calculado",
+      "error": "Complemento mal calculado.",
+      "ejemplo": "La probabilidad de obtener al menos una cara es $\\frac{1}{2}$"
+     },
+     {
+      "etiqueta": "cuenta_caras_como_casos_posibles",
+      "error": "Cuenta caras como casos posibles.",
+      "ejemplo": "Obtener exactamente dos caras tiene probabilidad $\\frac{2}{3}$"
+     },
+     {
+      "etiqueta": "suma_en_vez_de_multiplicar",
+      "error": "Suma en vez de multiplicar.",
+      "ejemplo": "No: $P(\\text{par}) = \\frac{1}{2} + \\frac{1}{2} = 1$, Luis siempre gana"
+     },
+     {
+      "etiqueta": "cuenta_mal_los_casos_posibles",
+      "error": "Cuenta mal los casos posibles.",
+      "ejemplo": "$\\frac{1}{11}$"
+     },
+     {
+      "etiqueta": "cuenta_un_caso_favorable_de_mas",
+      "error": "Cuenta un caso favorable de mas.",
+      "ejemplo": "$\\frac{1}{9}$"
+     },
+     {
+      "etiqueta": "multiplica_en_vez_de_contar",
+      "error": "Multiplica en vez de contar.",
+      "ejemplo": "$\\frac{1}{81}$"
+     },
+     {
+      "etiqueta": "borde_del_intervalo_mal_contado",
+      "error": "Borde del intervalo mal contado.",
+      "ejemplo": "Sale un número menor que $5$"
+     },
+     {
+      "etiqueta": "mitad_como_probabilidad_por_defecto",
+      "error": "Mitad como probabilidad por defecto.",
+      "ejemplo": "Sale un número par"
+     },
+     {
+      "etiqueta": "cuenta_casos_de_menos",
+      "error": "Cuenta casos de menos.",
+      "ejemplo": "Sale el $6$ o el $7$"
+     }
+    ],
+    "probabilidad frecuencial y simulación": [
+     {
+      "etiqueta": "falacia_del_jugador",
+      "error": "Esperar que el azar compense.",
+      "ejemplo": "Ya salieron cinco caras seguidas; en el próximo lanzamiento es casi seguro que salga sello"
+     },
+     {
+      "etiqueta": "equiprobabilidad_sin_razon",
+      "error": "Equiprobabilidad sin razon.",
+      "ejemplo": "$0{,}5$, porque hay dos formas de caer"
+     },
+     {
+      "etiqueta": "frecuencia_absoluta_como_probabilidad",
+      "error": "Frecuencia absoluta como probabilidad.",
+      "ejemplo": "$310$"
+     },
+     {
+      "etiqueta": "frecuencia_del_complemento",
+      "error": "Frecuencia del complemento.",
+      "ejemplo": "Aproximadamente $0{,}38$"
+     },
+     {
+      "etiqueta": "muestra_pequena_como_tendencia",
+      "error": "Muestra pequena como tendencia.",
+      "ejemplo": "Que siga saliendo cerca del $70\\,\\%$ de caras"
+     },
+     {
+      "etiqueta": "ley_grandes_numeros_como_exactitud",
+      "error": "Ley grandes numeros como exactitud.",
+      "ejemplo": "Que salgan exactamente $500$ caras"
+     },
+     {
+      "etiqueta": "cuenta_solo_exactamente_dos",
+      "error": "Cuenta solo exactamente dos.",
+      "ejemplo": "La estimación es $\\approx 0{,}52$, y el valor teórico es $\\dfrac{3}{8}$"
+     }
+    ],
+    "conteo básico": [
+     {
+      "etiqueta": "suma_en_vez_de_multiplicar",
+      "error": "Sumar cuando hay que multiplicar.",
+      "ejemplo": "Hay $3$ camisas y $4$ pantalones, así que hay $3 + 4 = 7$ formas de vestirse"
+     },
+     {
+      "etiqueta": "conteo_cuenta_dos_veces_el_mismo_caso",
+      "error": "Cuenta como distintos dos resultados que son el mismo (o como iguales dos distintos) al listar o al dibujar el árbol.",
+      "ejemplo": "Dos monedas iguales lanzadas a la vez: cuenta cara-sello y sello-cara como uno solo, y dice que hay 3 resultados"
+     },
+     {
+      "etiqueta": "conteo_olvida_la_restriccion",
+      "error": "Aplica el principio multiplicativo sin descontar lo que la condición prohíbe (que no se repita, que no empiece por cero…).",
+      "ejemplo": "Números de tres cifras distintas: $10 \\cdot 10 \\cdot 10 = 1000$"
+     },
+     {
+      "etiqueta": "conteo_eleva_al_reves",
+      "error": "Con elecciones repetidas, pone el número de opciones como exponente y el número de elecciones como base.",
+      "ejemplo": "$4$ preguntas de verdadero o falso: $4^2 = 16$ en vez de $2^4 = 16$ (o $3$ preguntas de 4 opciones: $3^4$ en vez de $4^3$)"
+     },
+     {
+      "etiqueta": "conteo_arbol_suma_ramas",
+      "error": "En un diagrama de árbol cuenta las ramas de todos los niveles sumadas, en vez de los caminos completos.",
+      "ejemplo": "Árbol de 2 ramas y luego 3: dice que hay $2 + 3 \\cdot 2 = 8$ resultados en vez de $6$"
+     }
+    ],
+    "unión, complemento y diagramas de Venn": [
+     {
+      "etiqueta": "suma_sin_restar_interseccion",
+      "error": "Sumar sin restar la intersección.",
+      "ejemplo": "$30$ juegan fútbol y $18$ baloncesto, así que $48$ practican algún deporte"
+     },
+     {
+      "etiqueta": "resta_dos_veces_la_interseccion",
+      "error": "Resta dos veces la interseccion.",
+      "ejemplo": "Debió restar $7$ dos veces: $P = \\frac{19}{40}$"
+     },
+     {
+      "etiqueta": "union_como_interseccion",
+      "error": "Union como interseccion.",
+      "ejemplo": "Debió contar solo a los de ambos: $P = \\frac{7}{40}$"
+     },
+     {
+      "etiqueta": "complemento_de_la_interseccion",
+      "error": "Complemento de la interseccion.",
+      "ejemplo": "$0{,}88$"
+     },
+     {
+      "etiqueta": "da_la_union_y_no_su_complemento",
+      "error": "Da la union y no su complemento.",
+      "ejemplo": "$0{,}58$"
+     }
+    ]
+   }
+  },
+  "Diseño de estudios y estimación": {
+   "nivel": "N1",
+   "grado": "11",
+   "subtemas": {
+    "diseño de un estudio": [
+     {
+      "etiqueta": "observacional_como_experimento",
+      "error": "Tomar un estudio observacional por un experimento.",
+      "ejemplo": "Comparamos a los que eligieron dormir siesta con los que no: es un experimento, porque hay dos grupos"
+     },
+     {
+      "etiqueta": "confunde_censo_con_estudio",
+      "error": "Confunde censo con estudio.",
+      "ejemplo": "Un censo, porque se mide a todos los estudiantes"
+     },
+     {
+      "etiqueta": "pregunta_de_un_solo_dato",
+      "error": "Pregunta de un solo dato.",
+      "ejemplo": "¿Cuántas horas durmió Ana anoche?"
+     },
+     {
+      "etiqueta": "pregunta_sin_variabilidad",
+      "error": "Pregunta sin variabilidad.",
+      "ejemplo": "¿Cuántas horas tiene un día?"
+     },
+     {
+      "etiqueta": "pregunta_sin_variable_medible",
+      "error": "Pregunta sin variable medible.",
+      "ejemplo": "¿Es bueno dormir?"
+     },
+     {
+      "etiqueta": "autoseleccion_en_experimento",
+      "error": "Autoseleccion en experimento.",
+      "ejemplo": "Aplicar el método a quienes se ofrezcan como voluntarios y compararlos con los demás"
+     },
+     {
+      "etiqueta": "experimento_sin_grupo_control",
+      "error": "Experimento sin grupo control.",
+      "ejemplo": "Aplicar el método nuevo a todos y ver si mejoran"
+     },
+     {
+      "etiqueta": "asignacion_sesgada",
+      "error": "Asignacion sesgada.",
+      "ejemplo": "Aplicar el método nuevo al curso con mejores notas, para que se vea mejor el efecto"
+     },
+     {
+      "etiqueta": "diferencia_grande_como_causa",
+      "error": "Diferencia grande como causa.",
+      "ejemplo": "Se sigue, porque la diferencia de salud es grande"
+     },
+     {
+      "etiqueta": "muestra_aleatoria_como_asignacion_aleatoria",
+      "error": "Muestra aleatoria como asignacion aleatoria.",
+      "ejemplo": "Se sigue si las personas del estudio se eligieron al azar"
+     },
+     {
+      "etiqueta": "descarta_variable",
+      "error": "Descarta variable.",
+      "ejemplo": "No se sigue, porque la salud no se puede medir"
+     },
+     {
+      "etiqueta": "variable_mal_definida",
+      "error": "Variable mal definida.",
+      "ejemplo": "Preguntar «¿usas mucho el celular?», con respuesta sí o no"
+     },
+     {
+      "etiqueta": "variable_no_mide_lo_pedido",
+      "error": "Variable no mide lo pedido.",
+      "ejemplo": "Contar cuántos celulares hay en la casa de cada estudiante"
+     },
+     {
+      "etiqueta": "pregunta_sugestiva",
+      "error": "Pregunta sugestiva.",
+      "ejemplo": "¿No crees que la biblioteca debería abrir más horas?"
+     },
+     {
+      "etiqueta": "pregunta_doble",
+      "error": "Pregunta doble.",
+      "ejemplo": "¿Usas la biblioteca y la sala de cómputo?"
+     }
+    ],
+    "estimación y margen de error": [
+     {
+      "etiqueta": "margen_ignorado",
+      "error": "Ignorar el margen de error.",
+      "ejemplo": "La encuesta da $47\\,\\%$ a favor: exactamente el $47\\,\\%$ de la ciudad está a favor"
+     },
+     {
+      "etiqueta": "margen_dividido_entre_dos",
+      "error": "Margen dividido entre dos.",
+      "ejemplo": "Entre el $43\\,\\%$ y el $47\\,\\%$"
+     },
+     {
+      "etiqueta": "margen_toma_solo_un_extremo",
+      "error": "Margen toma solo un extremo.",
+      "ejemplo": "Entre el $45\\,\\%$ y el $49\\,\\%$"
+     },
+     {
+      "etiqueta": "margen_olvida_elevar_al_cuadrado",
+      "error": "Margen olvida elevar al cuadrado.",
+      "ejemplo": "$50$"
+     },
+     {
+      "etiqueta": "margen_porcentaje_mal_convertido",
+      "error": "Margen porcentaje mal convertido.",
+      "ejemplo": "$25$"
+     },
+     {
+      "etiqueta": "margen_reparte_entre_dos",
+      "error": "Margen reparte entre dos.",
+      "ejemplo": "$1250$"
+     }
+    ],
+    "validez de las conclusiones": [
+     {
+      "etiqueta": "margen_ignorado",
+      "error": "Tomar una diferencia dentro del margen como ventaja.",
+      "ejemplo": "A tiene $48\\,\\%$ y B $46\\,\\%$, con margen de $3$: A va ganando"
+     },
+     {
+      "etiqueta": "margen_toma_solo_un_extremo",
+      "error": "Margen toma solo un extremo.",
+      "ejemplo": "Va ganando B, porque con el margen puede llegar a $48$"
+     },
+     {
+      "etiqueta": "superposicion_como_empate_exacto",
+      "error": "Superposicion como empate exacto.",
+      "ejemplo": "Están empatados exactamente"
+     },
+     {
+      "etiqueta": "tamano_compensa_sesgo",
+      "error": "Tamano compensa sesgo.",
+      "ejemplo": "Se sigue, si la aplicación tiene millones de usuarios"
+     },
+     {
+      "etiqueta": "exige_censo",
+      "error": "Exige censo.",
+      "ejemplo": "No se sigue: para saber algo habría que preguntar a todos los colombianos"
+     },
+     {
+      "etiqueta": "porcentaje_alto_como_prueba",
+      "error": "Porcentaje alto como prueba.",
+      "ejemplo": "Se sigue, porque el $85\\,\\%$ es una mayoría clara"
+     },
+     {
+      "etiqueta": "confianza_como_porcentaje_de_datos",
+      "error": "Confianza como porcentaje de datos.",
+      "ejemplo": "Que el $95\\,\\%$ de los encuestados lee una cantidad de horas dentro del intervalo"
+     },
+     {
+      "etiqueta": "confianza_como_error_de_respuesta",
+      "error": "Confianza como error de respuesta.",
+      "ejemplo": "Que el $5\\,\\%$ de las respuestas de la encuesta están mal"
+     },
+     {
+      "etiqueta": "confianza_como_probabilidad_del_centro",
+      "error": "Confianza como probabilidad del centro.",
+      "ejemplo": "Que el promedio real es el centro del intervalo con probabilidad $95\\,\\%$"
+     },
+     {
+      "etiqueta": "diferencia_como_porcentaje",
+      "error": "Diferencia como porcentaje.",
+      "ejemplo": "Que en el segundo colegio se lee un $0{,}3\\,\\%$ más"
+     },
+     {
+      "etiqueta": "comparacion_exige_tamanos_distintos",
+      "error": "Comparacion exige tamanos distintos.",
+      "ejemplo": "Que no se pueden comparar, porque las dos muestras tienen el mismo tamaño"
+     },
+     {
+      "etiqueta": "contraejemplo_refuta_tendencia",
+      "error": "Contraejemplo refuta tendencia.",
+      "ejemplo": "Laura tiene razón: un contraejemplo invalida el estudio"
+     },
+     {
+      "etiqueta": "tamano_insuficiente_sin_razon",
+      "error": "Tamano insuficiente sin razon.",
+      "ejemplo": "El estudio está mal porque $2000$ personas son muy pocas"
+     },
+     {
+      "etiqueta": "tendencia_aplicada_a_cada_individuo",
+      "error": "Tendencia aplicada a cada individuo.",
+      "ejemplo": "Laura debe rendir menos de lo que cree, porque el estudio lo prueba para cada persona"
+     }
+    ]
+   }
+  },
+  "Técnicas de conteo": {
+   "nivel": "N2",
+   "grado": "11",
+   "subtemas": {
+    "permutaciones": [
+     {
+      "etiqueta": "permutacion_ignora_repetidos",
+      "error": "Olvidar los repetidos.",
+      "ejemplo": "Con las letras de OSO se forman $3! = 6$ palabras"
+     },
+     {
+      "etiqueta": "permutacion_divide_de_mas",
+      "error": "Permutacion divide de mas.",
+      "ejemplo": "$6$"
+     },
+     {
+      "etiqueta": "cuenta_elementos_no_ordenaciones",
+      "error": "Cuenta elementos no ordenaciones.",
+      "ejemplo": "$4$"
+     },
+     {
+      "etiqueta": "permutacion_ignora_la_restriccion",
+      "error": "Permutacion ignora la restriccion.",
+      "ejemplo": "Carla se equivoca: son $5! = 120$"
+     },
+     {
+      "etiqueta": "bloque_sin_orden_interno",
+      "error": "Bloque sin orden interno.",
+      "ejemplo": "Carla se equivoca: son $4! = 24$, porque el bloque no se reordena"
+     },
+     {
+      "etiqueta": "complemento_mal_aplicado",
+      "error": "Complemento mal aplicado.",
+      "ejemplo": "Carla se equivoca: son $5! - 4! = 96$"
+     },
+     {
+      "etiqueta": "circular_como_lineal",
+      "error": "Circular como lineal.",
+      "ejemplo": "$120$"
+     },
+     {
+      "etiqueta": "divide_por_reflexion_sin_que_se_pida",
+      "error": "Divide por reflexion sin que se pida.",
+      "ejemplo": "$60$"
+     },
+     {
+      "etiqueta": "multiplica_en_vez_de_factorial",
+      "error": "Multiplica en vez de factorial.",
+      "ejemplo": "$25$"
+     },
+     {
+      "etiqueta": "permutacion_como_combinacion",
+      "error": "Permutacion como combinacion.",
+      "ejemplo": "Sí: son $10$"
+     },
+     {
+      "etiqueta": "permite_repeticion_sin_que_se_pida",
+      "error": "Permite repeticion sin que se pida.",
+      "ejemplo": "No: son $5^3 = 125$"
+     },
+     {
+      "etiqueta": "usa_todos_los_elementos",
+      "error": "Usa todos los elementos.",
+      "ejemplo": "No: son $5! = 120$"
+     },
+     {
+      "etiqueta": "divide_por_repetidos_que_no_hay",
+      "error": "Divide por repetidos que no hay.",
+      "ejemplo": "Las ordenaciones de las letras de la palabra CAMINO"
+     },
+     {
+      "etiqueta": "confunde_formula_de_combinacion",
+      "error": "Confunde formula de combinacion.",
+      "ejemplo": "Las formas de elegir $2$ personas de $6$ para un comité"
+     },
+     {
+      "etiqueta": "reparto_como_permutacion",
+      "error": "Reparto como permutacion.",
+      "ejemplo": "Las formas de repartir $6$ libros distintos entre $2$ personas"
+     },
+     {
+      "etiqueta": "permite_cero_inicial",
+      "error": "Permite cero inicial.",
+      "ejemplo": "$120$"
+     },
+     {
+      "etiqueta": "olvida_el_cero",
+      "error": "Olvida el cero.",
+      "ejemplo": "$24$"
+     },
+     {
+      "etiqueta": "olvida_ordenar_los_bloques",
+      "error": "Olvida ordenar los bloques.",
+      "ejemplo": "$144$"
+     },
+     {
+      "etiqueta": "ignora_la_condicion",
+      "error": "Ignora la condicion.",
+      "ejemplo": "$5040$"
+     },
+     {
+      "etiqueta": "multiplica_las_cantidades",
+      "error": "Multiplica las cantidades.",
+      "ejemplo": "$12$"
+     }
+    ],
+    "combinaciones": [
+     {
+      "etiqueta": "combinacion_cuenta_el_orden",
+      "error": "Contar el orden cuando no importa.",
+      "ejemplo": "Para elegir $2$ delegados entre $10$ hay $10 \\cdot 9 = 90$ formas"
+     },
+     {
+      "etiqueta": "combinacion_multiplica_n_por_r",
+      "error": "Combinacion multiplica n por r.",
+      "ejemplo": "Lucía se equivoca: son $8 \\cdot 3 = 24$"
+     },
+     {
+      "etiqueta": "combinacion_con_repeticion_indebida",
+      "error": "Combinacion con repeticion indebida.",
+      "ejemplo": "Lucía se equivoca: son $8^3 = 512$"
+     },
+     {
+      "etiqueta": "justifica_con_coincidencia_numerica",
+      "error": "Justifica con coincidencia numerica.",
+      "ejemplo": "Porque $3 + 7 = 10$ y la fórmula suma los índices"
+     },
+     {
+      "etiqueta": "confunde_simetria_con_orden",
+      "error": "Confunde simetria con orden.",
+      "ejemplo": "Porque el orden no importa, así que se puede cambiar $3$ por $7$"
+     },
+     {
+      "etiqueta": "olvida_un_caso_del_al_menos",
+      "error": "Olvida un caso del al menos.",
+      "ejemplo": "$100$"
+     },
+     {
+      "etiqueta": "al_menos_como_exactamente",
+      "error": "Al menos como exactamente.",
+      "ejemplo": "$15$"
+     },
+     {
+      "etiqueta": "ignora_la_condicion",
+      "error": "Ignora la condicion.",
+      "ejemplo": "$330$"
+     },
+     {
+      "etiqueta": "modelo_mal_identificado",
+      "error": "Modelo mal identificado.",
+      "ejemplo": "Porque se eligen $3$ casillas entre $8$ de la cuadrícula"
+     },
+     {
+      "etiqueta": "cuenta_opciones_por_paso",
+      "error": "Cuenta opciones por paso.",
+      "ejemplo": "Porque cada subida tiene $2$ opciones: $2^3$"
+     },
+     {
+      "etiqueta": "ordena_pasos_identicos",
+      "error": "Ordena pasos identicos.",
+      "ejemplo": "Porque los $5$ pasos a la derecha se pueden ordenar entre sí"
+     },
+     {
+      "etiqueta": "incluye_saludarse_a_si_mismo",
+      "error": "Incluye saludarse a si mismo.",
+      "ejemplo": "$144$"
+     },
+     {
+      "etiqueta": "cuenta_dos_por_persona",
+      "error": "Cuenta dos por persona.",
+      "ejemplo": "$24$"
+     },
+     {
+      "etiqueta": "permite_repeticion_sin_que_se_pida",
+      "error": "Permite repeticion sin que se pida.",
+      "ejemplo": "Ninguno: son $8^3 = 512$"
+     },
+     {
+      "etiqueta": "divide_entre_k_y_no_k_factorial",
+      "error": "Divide entre k y no k factorial.",
+      "ejemplo": "Ninguno: son $336 / 3 = 112$"
+     }
+    ],
+    "con y sin reemplazo": [
+     {
+      "etiqueta": "sin_reemplazo_no_cambia_la_urna",
+      "error": "No actualizar la urna.",
+      "ejemplo": "Sin devolver la primera bola, la probabilidad de dos rojas es $\\frac{4}{10} \\cdot \\frac{4}{10}$"
+     },
+     {
+      "etiqueta": "reemplazo_invertido",
+      "error": "Reemplazo invertido.",
+      "ejemplo": "Con repetición $60$; sin repetición $125$"
+     },
+     {
+      "etiqueta": "conteo_multiplica_en_vez_de_potenciar",
+      "error": "Conteo multiplica en vez de potenciar.",
+      "ejemplo": "Con repetición $15$; sin repetición $10$"
+     },
+     {
+      "etiqueta": "sin_reemplazo_como_combinacion",
+      "error": "Sin reemplazo como combinacion.",
+      "ejemplo": "Con repetición $125$; sin repetición $10$"
+     },
+     {
+      "etiqueta": "suma_en_vez_de_multiplicar",
+      "error": "Suma en vez de multiplicar.",
+      "ejemplo": "Sin reemplazo $\\dfrac{7}{10}$; con reemplazo $\\dfrac{4}{5}$"
+     },
+     {
+      "etiqueta": "condiciona_sin_informacion",
+      "error": "Condiciona sin informacion.",
+      "ejemplo": "Tiene razón"
+     },
+     {
+      "etiqueta": "probabilidad_crece_con_la_posicion",
+      "error": "Probabilidad crece con la posicion.",
+      "ejemplo": "Se equivoca: es $\\dfrac{2}{100}$, porque es el segundo premio"
+     },
+     {
+      "etiqueta": "confunde_evento_con_otro",
+      "error": "Confunde evento con otro.",
+      "ejemplo": "Se equivoca: es $\\dfrac{3}{100}$"
+     },
+     {
+      "etiqueta": "sin_reemplazo_no_reconocido",
+      "error": "Sin reemplazo no reconocido.",
+      "ejemplo": "Se reparten $5$ cartas de una baraja a un jugador"
+     }
+    ],
+    "probabilidad con conteo": [
+     {
+      "etiqueta": "al_menos_como_exactamente_uno",
+      "error": "Confundir «al menos uno» con «exactamente uno».",
+      "ejemplo": "La probabilidad de al menos una cara en $2$ lanzamientos es $\\frac{2}{4}$: CS y SC"
+     },
+     {
+      "etiqueta": "ignora_que_se_eligen_varios",
+      "error": "Ignora que se eligen varios.",
+      "ejemplo": "$\\dfrac{1}{5}$"
+     },
+     {
+      "etiqueta": "cuenta_una_sola_pareja",
+      "error": "Cuenta una sola pareja.",
+      "ejemplo": "$\\dfrac{1}{10}$"
+     },
+     {
+      "etiqueta": "espacio_muestral_no_equiprobable",
+      "error": "Espacio muestral no equiprobable.",
+      "ejemplo": "$\\dfrac{1}{2}$"
+     },
+     {
+      "etiqueta": "combinacion_cuenta_el_orden",
+      "error": "Combinacion cuenta el orden.",
+      "ejemplo": "$\\dfrac{1}{720}$"
+     },
+     {
+      "etiqueta": "suma_probabilidades_de_cada_numero",
+      "error": "Suma probabilidades de cada numero.",
+      "ejemplo": "$\\dfrac{3}{10}$"
+     },
+     {
+      "etiqueta": "combinacion_con_repeticion_indebida",
+      "error": "Combinacion con repeticion indebida.",
+      "ejemplo": "$\\dfrac{1}{1000}$"
+     },
+     {
+      "etiqueta": "equiprobabilidad_sin_razon",
+      "error": "Equiprobabilidad sin razon.",
+      "ejemplo": "Se equivoca: es $\\dfrac{1}{2}$"
+     },
+     {
+      "etiqueta": "complemento_mal_aplicado",
+      "error": "Complemento mal aplicado.",
+      "ejemplo": "Se equivoca: es $1 - \\dfrac{3}{8} = \\dfrac{5}{8}$"
+     },
+     {
+      "etiqueta": "con_reemplazo_indebido",
+      "error": "Con reemplazo indebido.",
+      "ejemplo": "$\\dfrac{1}{16}$"
+     },
+     {
+      "etiqueta": "suma_en_vez_de_multiplicar",
+      "error": "Suma en vez de multiplicar.",
+      "ejemplo": "$\\dfrac{1}{2}$"
+     },
+     {
+      "etiqueta": "ignora_la_segunda_extraccion",
+      "error": "Ignora la segunda extraccion.",
+      "ejemplo": "$\\dfrac{1}{4}$"
+     }
+    ]
+   }
+  },
+  "Probabilidad condicional y variable aleatoria": {
+   "nivel": "N3",
+   "grado": "11",
+   "subtemas": {
+    "probabilidad condicional": [
+     {
+      "etiqueta": "condicional_invertida",
+      "error": "Invertir la condición.",
+      "ejemplo": "El $20\\,\\%$ de los envíos de B llega tarde, así que si uno llegó tarde, la probabilidad de que sea de B es $0{,}2$"
+     },
+     {
+      "etiqueta": "condicional_como_interseccion",
+      "error": "Condicional como interseccion.",
+      "ejemplo": "$\\dfrac{7}{20}$"
+     },
+     {
+      "etiqueta": "ignora_la_condicion",
+      "error": "Ignora la condicion.",
+      "ejemplo": "$\\dfrac{3}{4}$"
+     }
+    ],
+    "independencia": [
+     {
+      "etiqueta": "independientes_como_excluyentes",
+      "error": "Confundir independientes con excluyentes.",
+      "ejemplo": "Sacar un as y sacar un oro son excluyentes, porque son independientes"
+     },
+     {
+      "etiqueta": "independencia_como_complemento",
+      "error": "Independencia como complemento.",
+      "ejemplo": "No son ni lo uno ni lo otro, porque sus probabilidades deberían sumar $1$"
+     },
+     {
+      "etiqueta": "interseccion_no_nula_como_dependencia",
+      "error": "Interseccion no nula como dependencia.",
+      "ejemplo": "Son dependientes, porque $P(A \\cap B)$ no es cero"
+     },
+     {
+      "etiqueta": "condicional_como_interseccion",
+      "error": "Condicional como interseccion.",
+      "ejemplo": "No: $P(\\text{gafas} \\mid \\text{hombre}) = \\dfrac{60}{300} = 0{,}2$, distinta de $0{,}4$"
+     },
+     {
+      "etiqueta": "suma_en_vez_de_multiplicar",
+      "error": "Suma en vez de multiplicar.",
+      "ejemplo": "No, porque $0{,}4 + 0{,}25 \\neq 0{,}1$"
+     },
+     {
+      "etiqueta": "ignora_que_los_datos_bastan",
+      "error": "Ignora que los datos bastan.",
+      "ejemplo": "No se puede saber sin conocer $P(A \\mid B)$"
+     }
+    ],
+    "variable aleatoria y valor esperado": [
+     {
+      "etiqueta": "esperanza_como_moda",
+      "error": "Leer el valor esperado como lo más frecuente.",
+      "ejemplo": "El número esperado de hijos es $2{,}3$, así que la mayoría de las familias tiene $2{,}3$ hijos"
+     },
+     {
+      "etiqueta": "ganancia_esperada_toma_el_premio_neto",
+      "error": "Ganancia esperada toma el premio neto.",
+      "ejemplo": "$\\$98\\,000$"
+     },
+     {
+      "etiqueta": "ganancia_esperada_olvida_el_costo",
+      "error": "Ganancia esperada olvida el costo.",
+      "ejemplo": "$\\$1000$"
+     },
+     {
+      "etiqueta": "ganancia_esperada_ignora_el_premio",
+      "error": "Ganancia esperada ignora el premio.",
+      "ejemplo": "$-\\$2000$"
+     },
+     {
+      "etiqueta": "esperanza_como_valor_seguro",
+      "error": "Esperanza como valor seguro.",
+      "ejemplo": "Que una familia elegida al azar tiene con seguridad $2$ o $3$ hijos"
+     },
+     {
+      "etiqueta": "esperanza_debe_ser_un_valor_posible",
+      "error": "Esperanza debe ser un valor posible.",
+      "ejemplo": "Nada: un valor esperado tiene que ser un número entero"
+     },
+     {
+      "etiqueta": "distribucion_solo_revisa_rango",
+      "error": "Distribucion solo revisa rango.",
+      "ejemplo": "Lo es: todas las probabilidades están entre $0$ y $1$"
+     },
+     {
+      "etiqueta": "distribucion_por_esperanza_calculable",
+      "error": "Distribucion por esperanza calculable.",
+      "ejemplo": "Lo es: se puede calcular $E[X] = 1{,}7$"
+     },
+     {
+      "etiqueta": "equiprobabilidad_sin_razon",
+      "error": "Equiprobabilidad sin razon.",
+      "ejemplo": "No lo es: los cuatro valores deberían tener la misma probabilidad"
+     },
+     {
+      "etiqueta": "esperanza_como_resultado_seguro",
+      "error": "Esperanza como resultado seguro.",
+      "ejemplo": "Que cada comprador pierde exactamente $\\$1000$"
+     },
+     {
+      "etiqueta": "ignora_el_signo_de_la_esperanza",
+      "error": "Ignora el signo de la esperanza.",
+      "ejemplo": "Que la rifa es justa, porque se puede ganar"
+     },
+     {
+      "etiqueta": "promedia_valores_sin_pesos",
+      "error": "Promedia valores sin pesos.",
+      "ejemplo": "$3$ pesos"
+     },
+     {
+      "etiqueta": "olvida_las_perdidas",
+      "error": "Olvida las perdidas.",
+      "ejemplo": "$\\frac{8}{3}$ de peso"
+     },
+     {
+      "etiqueta": "invierte_ganancias_y_perdidas",
+      "error": "Invierte ganancias y perdidas.",
+      "ejemplo": "$-\\frac{2}{3}$ de peso"
+     },
+     {
+      "etiqueta": "compara_montos_sin_probabilidades",
+      "error": "Compara montos sin probabilidades.",
+      "ejemplo": "Pierde, porque $\\$20$ millones es mucho más que $\\$300\\,000$"
+     },
+     {
+      "etiqueta": "ignora_el_pago_esperado",
+      "error": "Ignora el pago esperado.",
+      "ejemplo": "Gana $\\$300\\,000$ por póliza, porque casi nunca paga"
+     },
+     {
+      "etiqueta": "calcula_mal_el_producto",
+      "error": "Calcula mal el producto.",
+      "ejemplo": "No gana ni pierde, porque $0{,}01 \\cdot 20$ millones $= \\$300\\,000$"
+     }
+    ],
+    "binomial y noción de normal": [
+     {
+      "etiqueta": "binomial_olvida_combinatorio",
+      "error": "Olvidar el combinatorio.",
+      "ejemplo": "La probabilidad de exactamente $2$ aciertos en $3$ tiros es $0{,}6^2 \\cdot 0{,}4 = 0{,}144$"
+     },
+     {
+      "etiqueta": "proporcion_como_probabilidad",
+      "error": "Proporcion como probabilidad.",
+      "ejemplo": "$\\dfrac{1}{2}$"
+     },
+     {
+      "etiqueta": "binomial_olvida_los_fracasos",
+      "error": "Binomial olvida los fracasos.",
+      "ejemplo": "$\\dfrac{1}{16}$"
+     },
+     {
+      "etiqueta": "regla_confunde_una_y_dos_desviaciones",
+      "error": "Regla confunde una y dos desviaciones.",
+      "ejemplo": "Cerca del $68\\,\\%$"
+     },
+     {
+      "etiqueta": "regla_confunde_dos_y_tres_desviaciones",
+      "error": "Regla confunde dos y tres desviaciones.",
+      "ejemplo": "Cerca del $99{,}7\\,\\%$"
+     },
+     {
+      "etiqueta": "normal_como_mitad",
+      "error": "Normal como mitad.",
+      "ejemplo": "Cerca del $50\\,\\%$"
+     },
+     {
+      "etiqueta": "normal_no_simetrica",
+      "error": "Normal no simetrica.",
+      "ejemplo": "Se equivoca en la primera: $95$ es más raro porque es mayor"
+     },
+     {
+      "etiqueta": "regla_olvida_dividir_colas",
+      "error": "Regla olvida dividir colas.",
+      "ejemplo": "Se equivoca en la segunda: por encima de $90$ queda el $5\\,\\%$"
+     },
+     {
+      "etiqueta": "usa_la_regla_simetrica",
+      "error": "Usa la regla simetrica.",
+      "ejemplo": "$95\\,\\%$"
+     },
+     {
+      "etiqueta": "toma_un_solo_sigma",
+      "error": "Toma un solo sigma.",
+      "ejemplo": "$68\\,\\%$"
+     },
+     {
+      "etiqueta": "resta_en_vez_de_sumar_areas",
+      "error": "Resta en vez de sumar areas.",
+      "ejemplo": "$13{,}5\\,\\%$"
+     },
+     {
+      "etiqueta": "moda_como_probabilidad_alta",
+      "error": "Moda como probabilidad alta.",
+      "ejemplo": "Carla tiene razón en las dos cosas"
+     },
+     {
+      "etiqueta": "extremos_como_mas_probables",
+      "error": "Extremos como mas probables.",
+      "ejemplo": "Lo más probable es acertar $0$ o $10$"
+     },
+     {
+      "etiqueta": "espacio_muestral_no_equiprobable",
+      "error": "Espacio muestral no equiprobable.",
+      "ejemplo": "Todos los resultados de $0$ a $10$ son igual de probables"
+     },
+     {
+      "etiqueta": "al_menos_como_exactamente",
+      "error": "Al menos como exactamente.",
+      "ejemplo": "$0{,}384$"
+     },
+     {
+      "etiqueta": "toma_p_como_respuesta",
+      "error": "Toma p como respuesta.",
+      "ejemplo": "$0{,}800$"
+     },
+     {
+      "etiqueta": "geometrica_como_binomial",
+      "error": "Geometrica como binomial.",
+      "ejemplo": "El número de lanzamientos de una moneda hasta obtener la primera cara"
+     },
+     {
+      "etiqueta": "sin_reemplazo_como_independiente",
+      "error": "Sin reemplazo como independiente.",
+      "ejemplo": "El número de bolas rojas al sacar $5$ sin reemplazo de una urna con $4$ rojas y $6$ azules"
+     },
+     {
+      "etiqueta": "continua_como_conteo",
+      "error": "Continua como conteo.",
+      "ejemplo": "La estatura de un estudiante elegido al azar"
+     },
+     {
+      "etiqueta": "usa_las_dos_colas",
+      "error": "Usa las dos colas.",
+      "ejemplo": "El $5\\,\\%$ sacó más que Pedro"
+     },
+     {
+      "etiqueta": "invierte_la_cola",
+      "error": "Invierte la cola.",
+      "ejemplo": "El $97{,}5\\,\\%$ sacó más que Pedro"
+     },
+     {
+      "etiqueta": "puntos_como_porcentaje",
+      "error": "Puntos como porcentaje.",
+      "ejemplo": "El $20\\,\\%$ sacó más que Pedro, porque está $20$ puntos arriba"
+     },
+     {
+      "etiqueta": "olvida_los_fracasos",
+      "error": "Olvida los fracasos.",
+      "ejemplo": "$0{,}36$"
+     }
+    ]
+   }
+  },
+  "Correlación y regresión": {
+   "nivel": "N4",
+   "grado": "11",
+   "subtemas": {
+    "diagramas de dispersión": [
+     {
+      "etiqueta": "asociacion_no_lineal_como_nula",
+      "error": "Llamar «sin relación» a una relación no lineal.",
+      "ejemplo": "Los puntos forman un arco, no una recta: no hay relación"
+     },
+     {
+      "etiqueta": "asociacion_lee_el_signo_al_reves",
+      "error": "Asociacion lee el signo al reves.",
+      "ejemplo": "A más horas de estudio, menor puntaje: asociación negativa"
+     },
+     {
+      "etiqueta": "asociacion_exige_puntos_alineados",
+      "error": "Asociacion exige puntos alineados.",
+      "ejemplo": "No hay relación, porque algunos puntos no siguen la tendencia"
+     },
+     {
+      "etiqueta": "asociacion_como_regla_exacta",
+      "error": "Asociacion como regla exacta.",
+      "ejemplo": "Cada hora de estudio sube el puntaje exactamente $10$ puntos"
+     },
+     {
+      "etiqueta": "asociacion_mira_solo_un_tramo",
+      "error": "Asociacion mira solo un tramo.",
+      "ejemplo": "Asociación positiva: más fertilizante, siempre más producción"
+     },
+     {
+      "etiqueta": "atipico_se_borra_sin_revisar",
+      "error": "Atipico se borra sin revisar.",
+      "ejemplo": "Borrarlo sin revisar, porque arruina la tendencia"
+     },
+     {
+      "etiqueta": "atipico_cambia_la_conclusion",
+      "error": "Atipico cambia la conclusion.",
+      "ejemplo": "Concluir que la estatura no depende de la edad"
+     },
+     {
+      "etiqueta": "descarta_por_un_caso",
+      "error": "Descarta por un caso.",
+      "ejemplo": "No concluir nada: con un dato raro el diagrama no sirve"
+     },
+     {
+      "etiqueta": "asociacion_no_ve_la_dependencia",
+      "error": "Asociacion no ve la dependencia.",
+      "ejemplo": "Ninguna, porque el tanque se llena antes de cada viaje"
+     },
+     {
+      "etiqueta": "asociacion_fuerza_como_pendiente",
+      "error": "Asociacion fuerza como pendiente.",
+      "ejemplo": "Los puntos están muy dispersos alrededor de una recta que sube con mucha pendiente"
+     },
+     {
+      "etiqueta": "asociacion_no_lineal_como_lineal",
+      "error": "Asociacion no lineal como lineal.",
+      "ejemplo": "Los puntos forman una curva en forma de U"
+     },
+     {
+      "etiqueta": "asociacion_horizontal_como_fuerte",
+      "error": "Asociacion horizontal como fuerte.",
+      "ejemplo": "Los puntos están muy cerca de una recta horizontal"
+     }
+    ],
+    "coeficiente de variación": [
+     {
+      "etiqueta": "compara_desviaciones_con_medias_distintas",
+      "error": "Comparar desviaciones de grupos con medias distintas.",
+      "ejemplo": "La máquina grande tiene desviación $12$ ml y la pequeña $5$ ml: la pequeña es más precisa"
+     },
+     {
+      "etiqueta": "cv_multiplica_en_vez_de_dividir",
+      "error": "Cv multiplica en vez de dividir.",
+      "ejemplo": "$250\\,\\%$"
+     },
+     {
+      "etiqueta": "cv_invierte_el_cociente",
+      "error": "Cv invierte el cociente.",
+      "ejemplo": "$1000\\,\\%$"
+     },
+     {
+      "etiqueta": "cv_resta_en_vez_de_dividir",
+      "error": "Cv resta en vez de dividir.",
+      "ejemplo": "$45\\,\\%$"
+     },
+     {
+      "etiqueta": "cv_cree_que_necesita_misma_unidad",
+      "error": "Cv cree que necesita misma unidad.",
+      "ejemplo": "No se pueden comparar, porque están en unidades distintas"
+     },
+     {
+      "etiqueta": "cv_como_desviacion_absoluta",
+      "error": "Cv como desviacion absoluta.",
+      "ejemplo": "Tiene razón: un coeficiente de $5\\,\\%$ siempre corresponde a una desviación de $5$"
+     },
+     {
+      "etiqueta": "cv_le_pone_unidades",
+      "error": "Cv le pone unidades.",
+      "ejemplo": "Se equivoca: el coeficiente de las estaturas se expresa en centímetros"
+     },
+     {
+      "etiqueta": "cv_como_porcentaje_de_datos",
+      "error": "Cv como porcentaje de datos.",
+      "ejemplo": "Se equivoca: un coeficiente de $5\\,\\%$ indica que el $5\\,\\%$ de los datos se aleja de la media"
+     },
+     {
+      "etiqueta": "cv_confunde_decimal_con_porcentaje",
+      "error": "Cv confunde decimal con porcentaje.",
+      "ejemplo": "A: $0{,}02\\,\\%$ y B: $0{,}012\\,\\%$; la B es más precisa"
+     },
+     {
+      "etiqueta": "compara_solo_el_centro",
+      "error": "Compara solo el centro.",
+      "ejemplo": "Y, porque rinde más"
+     },
+     {
+      "etiqueta": "cv_menor_que_uno_como_igual",
+      "error": "Cv menor que uno como igual.",
+      "ejemplo": "Ninguno: en los dos la desviación es menor que la media"
+     }
+    ],
+    "covarianza y correlación": [
+     {
+      "etiqueta": "correlacion_signo_como_fuerza",
+      "error": "Leer el signo como la fuerza.",
+      "ejemplo": "$r = -0{,}9$ es una correlación débil, porque es negativa"
+     },
+     {
+      "etiqueta": "correlacion_como_pendiente",
+      "error": "Correlacion como pendiente.",
+      "ejemplo": "Por cada hora de videojuego, el promedio baja $0{,}92$"
+     },
+     {
+      "etiqueta": "correlacion_como_causalidad",
+      "error": "Correlacion como causalidad.",
+      "ejemplo": "Los videojuegos hacen que baje el promedio"
+     },
+     {
+      "etiqueta": "correlacion_cero_como_fuerte",
+      "error": "Correlacion cero como fuerte.",
+      "ejemplo": "$-0{,}1$, porque es el más cercano a cero"
+     },
+     {
+      "etiqueta": "correlacion_exige_uno",
+      "error": "Correlacion exige uno.",
+      "ejemplo": "Ninguno: una asociación es fuerte solo si $r = 1$"
+     },
+     {
+      "etiqueta": "correlacion_cero_como_sin_relacion",
+      "error": "Correlacion cero como sin relacion.",
+      "ejemplo": "Tiene razón: $r = 0$ significa que no hay ninguna relación"
+     },
+     {
+      "etiqueta": "correlacion_dependencia_como_r_uno",
+      "error": "Correlacion dependencia como r uno.",
+      "ejemplo": "Se equivoca: como $y$ depende de $x$, $r$ debe valer $1$"
+     },
+     {
+      "etiqueta": "correlacion_cero_como_error",
+      "error": "Correlacion cero como error.",
+      "ejemplo": "Tiene razón, y además $r = 0$ muestra que los datos están mal tomados"
+     },
+     {
+      "etiqueta": "covarianza_como_fuerza",
+      "error": "Covarianza como fuerza.",
+      "ejemplo": "Tiene razón: una covarianza menor que $5$ indica correlación débil"
+     },
+     {
+      "etiqueta": "correlacion_sin_dividir_por_desviaciones",
+      "error": "Correlacion sin dividir por desviaciones.",
+      "ejemplo": "Se equivoca: la correlación es $2$, muy fuerte"
+     },
+     {
+      "etiqueta": "correlacion_divide_por_n",
+      "error": "Correlacion divide por n.",
+      "ejemplo": "Tiene razón: la correlación es $2/4 = 0{,}5$, moderada"
+     }
+    ],
+    "recta de regresión y causalidad": [
+     {
+      "etiqueta": "correlacion_como_causalidad",
+      "error": "Tomar una correlación por una causa.",
+      "ejemplo": "Las ventas de helado y los ahogamientos suben juntos: los helados causan ahogamientos"
+     },
+     {
+      "etiqueta": "regresion_suma_x_sin_pendiente",
+      "error": "Regresion suma x sin pendiente.",
+      "ejemplo": "$2{,}5$"
+     },
+     {
+      "etiqueta": "regresion_intercambia_coeficientes",
+      "error": "Regresion intercambia coeficientes.",
+      "ejemplo": "$10{,}9$"
+     },
+     {
+      "etiqueta": "regresion_olvida_el_intercepto",
+      "error": "Regresion olvida el intercepto.",
+      "ejemplo": "$2{,}0$"
+     },
+     {
+      "etiqueta": "regresion_confunde_pendiente_e_intercepto",
+      "error": "Regresion confunde pendiente e intercepto.",
+      "ejemplo": "Un apartamento de $0$ m² cuesta $12$ mil pesos"
+     },
+     {
+      "etiqueta": "regresion_como_regla_exacta",
+      "error": "Regresion como regla exacta.",
+      "ejemplo": "Todo apartamento del barrio cuesta exactamente $200 + 12x$"
+     },
+     {
+      "etiqueta": "regresion_invierte_la_pendiente",
+      "error": "Regresion invierte la pendiente.",
+      "ejemplo": "Por cada $12$ m², el arriendo sube mil pesos"
+     },
+     {
+      "etiqueta": "regresion_extrapola_sin_limite",
+      "error": "Regresion extrapola sin limite.",
+      "ejemplo": "Es razonable: una recta de ajuste sirve para cualquier edad"
+     },
+     {
+      "etiqueta": "regresion_olvida_multiplicar",
+      "error": "Regresion olvida multiplicar.",
+      "ejemplo": "No es razonable: la predicción correcta es $80 + 6 = 86$ cm"
+     },
+     {
+      "etiqueta": "correlacion_alta_justifica_extrapolar",
+      "error": "Correlacion alta justifica extrapolar.",
+      "ejemplo": "Es razonable si el coeficiente de correlación de los datos está cerca de $1$"
+     },
+     {
+      "etiqueta": "correlacion_fuerza_mal_leida",
+      "error": "Correlacion fuerza mal leida.",
+      "ejemplo": "La propuesta no se sigue, porque $r = 0{,}85$ es una correlación débil"
+     },
+     {
+      "etiqueta": "pendiente_como_prueba_de_causa",
+      "error": "Pendiente como prueba de causa.",
+      "ejemplo": "Tiene sentido si además la recta de ajuste tiene pendiente positiva"
+     },
+     {
+      "etiqueta": "regresion_usa_media_como_intercepto",
+      "error": "Regresion usa media como intercepto.",
+      "ejemplo": "$y = 50 + 2x$"
+     },
+     {
+      "etiqueta": "regresion_usa_r_como_pendiente",
+      "error": "Regresion usa r como pendiente.",
+      "ejemplo": "$y = 42 + 0{,}8x$"
+     },
+     {
+      "etiqueta": "regresion_invierte_las_desviaciones",
+      "error": "Regresion invierte las desviaciones.",
+      "ejemplo": "$y = 46{,}8 + 0{,}32x$"
      }
     ]
    }

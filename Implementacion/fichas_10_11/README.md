@@ -66,16 +66,30 @@ Con T10.A3, T10.A4, T10.F5 y T10.I5 (2026-12-11), todos los subtemas del mapa qu
 
 ### Lecciones de entrada (apartados sin calificación)
 
-Dos apartados del mapa no son subtemas del banco sino lecciones cortas de entrada, sin rating propio
-(supuesto **[S6]** del mapa). Se escriben aquí, con el mismo encabezado que una ficha, y llegan a la
-app por el mismo camino (spec 008, entrega LE): en el mapa del curso salen primero en la lista de su
-tema, con la etiqueta «Lección de entrada», y abren en una pantalla propia. No ofrecen «Repasa la
-ficha» en la práctica.
+Cada tema del mapa abre con una lección corta de entrada, sin rating propio (supuesto **[S6]** del
+mapa; spec 008 LE y EN). No es un subtema del banco: se escribe aquí, con el mismo encabezado que una
+ficha, y llega a la app por el mismo camino. En el sendero del mapa es el paso que va justo antes del
+primer subtema de su tema (una fila «Apartado» de `MAPA_CONTENIDO_10_11.md` § 3), y en «Fichas de
+repaso» sale primera en la lista de su tema, con la etiqueta «Lección de entrada». No ofrece
+«Repasa la ficha» en la práctica. CI exige una lección por tema, y su paso en la ruta (FR-102).
 
-| Id | Apartado | Lección | Va antes de | Estado |
+| Id | Tema | Lección | Va antes de | Estado |
 |---|---|---|---|---|
-| C11.R0 | repaso de expresiones algebraicas | [C11.R0_repaso_expresiones_algebraicas.md](C11.R0_repaso_expresiones_algebraicas.md) | inecuaciones (C11.R4) | en la app (LE); el dueño revisa el texto |
-| C11.L0 | exploración de lo infinitesimal | [C11.L0_exploracion_de_lo_infinitesimal.md](C11.L0_exploracion_de_lo_infinitesimal.md) | sucesiones y límites (C11.L1, C11.L3) | en la app (LE); el dueño revisa el texto |
+| T10.A0 | Ángulos y su medida | [T10.A0_medir_la_tierra_con_un_angulo.md](T10.A0_medir_la_tierra_con_un_angulo.md) | grados y radianes (T10.A1) | nueva (2026-12-11); el dueño revisa el texto |
+| T10.R0 | Triángulo rectángulo | [T10.R0_medir_lo_que_no_se_alcanza.md](T10.R0_medir_lo_que_no_se_alcanza.md) | teorema de Pitágoras (T10.R1) | nueva (2026-12-11); el dueño revisa el texto |
+| T10.O0 | Triángulos oblicuángulos | [T10.O0_cuando_no_hay_angulo_recto.md](T10.O0_cuando_no_hay_angulo_recto.md) | ley del seno (T10.O1) | nueva (2026-12-11); el dueño revisa el texto |
+| T10.F0 | Funciones trigonométricas | [T10.F0_la_rueda_que_se_vuelve_onda.md](T10.F0_la_rueda_que_se_vuelve_onda.md) | círculo unitario y signos (T10.F1) | nueva (2026-12-11); el dueño revisa el texto |
+| T10.I0 | Identidades y ecuaciones trigonométricas | [T10.I0_igualdades_que_valen_siempre.md](T10.I0_igualdades_que_valen_siempre.md) | identidades fundamentales (T10.I1) | nueva (2026-12-11); el dueño revisa el texto |
+| T10.G0 | Geometría analítica y cónicas | [T10.G0_curvas_que_son_ecuaciones.md](T10.G0_curvas_que_son_ecuaciones.md) | distancia y punto medio (T10.G1) | nueva (2026-12-11); el dueño revisa el texto |
+| C11.R0 | Números reales y desigualdades | [C11.R0_repaso_expresiones_algebraicas.md](C11.R0_repaso_expresiones_algebraicas.md) | sistemas numéricos (C11.R1); la usa inecuaciones (C11.R4) | en la app (LE); el dueño revisa el texto |
+| C11.F0 | Funciones | [C11.F0_maquinas_de_entrada_y_salida.md](C11.F0_maquinas_de_entrada_y_salida.md) | dominio y rango (C11.F1) | nueva (2026-12-11); el dueño revisa el texto |
+| C11.L0 | Límites y continuidad | [C11.L0_exploracion_de_lo_infinitesimal.md](C11.L0_exploracion_de_lo_infinitesimal.md) | sucesiones y límites (C11.L1, C11.L3) | en la app (LE); el dueño revisa el texto |
+| C11.D0 | La derivada | [C11.D0_la_velocidad_de_un_instante.md](C11.D0_la_velocidad_de_un_instante.md) | tasa media e instantánea (C11.D1) | nueva (2026-12-11); el dueño revisa el texto |
+| C11.P0 | Aplicaciones de la derivada | [C11.P0_lo_que_la_pendiente_dice_de_la_forma.md](C11.P0_lo_que_la_pendiente_dice_de_la_forma.md) | crecimiento y concavidad (C11.P1) | nueva (2026-12-11); el dueño revisa el texto |
+
+Las nueve nuevas siguen la forma de C11.L0: una escena histórica corta, cuatro o cinco paradas con
+algo que calcular antes de leer la conclusión, un cierre que dice dónde se practica cada idea, los
+errores típicos del catálogo y las respuestas al final.
 
 ## Formato de una ficha
 
@@ -115,9 +129,48 @@ citados entre paréntesis.
 - Una etiqueta de error, si se nombra para los autores, va solo entre paréntesis: «(`etiqueta`)».
   La app la quita; cualquier otra comilla invertida hace fallar CI. Tampoco se citan códigos de
   nodo (O01, G03) en el texto: se nombra el lugar como lo nombra la ruta.
+- Antes de empezar: si cita más de un id, cada uno va en su propio paréntesis, «(C11.R2) e
+  inecuaciones (C11.R4)»; un paréntesis con dos ids no se quita y le llegaría al estudiante.
 - No hay preguntas calificadas: la práctica de C11.R0 es la ruta de «Álgebra básica» (*La obra de
   la pirámide*, ALG-N1 O01–O04; *La sala de los troqueles*, ALG-N2 P01–P04; *El almacén de la
   caravana*, ALG-N3 G01–G05) y las preguntas que salen de C11.L0 viven en el subtema *sucesiones y
   aproximación* (C11.L1).
 
 CI (`tests/unit/domain/test_spec008_le_lecciones.py`) falla si una lección no sigue este formato.
+
+## Fichas de Estadística 10.° y 11.° (spec 008 ES)
+
+Una por subtema de `Implementacion/MAPA_ESTADISTICA_10_11.md`. Ids `E10.xx` (curso «Estadística 10.°») y
+`E11.xx` (curso «Estadística 11.°»); mismo formato y misma prueba de CI que las de arriba.
+
+| Id | Subtema | Ficha | Estado |
+|---|---|---|---|
+| E10.C1 | media, mediana y moda | [E10.C1_media_mediana_y_moda.md](E10.C1_media_mediana_y_moda.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E10.C2 | media ponderada y datos agrupados | [E10.C2_media_ponderada_y_datos_agrupados.md](E10.C2_media_ponderada_y_datos_agrupados.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E10.C3 | carácter relativo de las medidas | [E10.C3_caracter_relativo_de_las_medidas.md](E10.C3_caracter_relativo_de_las_medidas.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E10.D1 | cuartiles, percentiles y diagrama de caja | [E10.D1_cuartiles_percentiles_y_diagrama_de_caja.md](E10.D1_cuartiles_percentiles_y_diagrama_de_caja.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E10.D2 | rango, varianza y desviación estándar | [E10.D2_rango_varianza_y_desviacion_estandar.md](E10.D2_rango_varianza_y_desviacion_estandar.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E10.D3 | comparar distribuciones | [E10.D3_comparar_distribuciones.md](E10.D3_comparar_distribuciones.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E10.M1 | población, muestra y variables | [E10.M1_poblacion_muestra_y_variables.md](E10.M1_poblacion_muestra_y_variables.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E10.M2 | métodos de muestreo | [E10.M2_metodos_de_muestreo.md](E10.M2_metodos_de_muestreo.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E10.M3 | tablas de frecuencia y gráficos | [E10.M3_tablas_de_frecuencia_y_graficos.md](E10.M3_tablas_de_frecuencia_y_graficos.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E10.M4 | lectura crítica de estudios y gráficos | [E10.M4_lectura_critica_de_estudios_y_graficos.md](E10.M4_lectura_critica_de_estudios_y_graficos.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E10.P1 | espacio muestral y probabilidad clásica | [E10.P1_espacio_muestral_y_probabilidad_clasica.md](E10.P1_espacio_muestral_y_probabilidad_clasica.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E10.P2 | probabilidad frecuencial y simulación | [E10.P2_probabilidad_frecuencial_y_simulacion.md](E10.P2_probabilidad_frecuencial_y_simulacion.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E10.P3 | conteo básico | [E10.P3_conteo_basico.md](E10.P3_conteo_basico.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E10.P4 | unión, complemento y diagramas de Venn | [E10.P4_union_complemento_y_diagramas_de_venn.md](E10.P4_union_complemento_y_diagramas_de_venn.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E11.E1 | diseño de un estudio | [E11.E1_diseno_de_un_estudio.md](E11.E1_diseno_de_un_estudio.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E11.E2 | estimación y margen de error | [E11.E2_estimacion_y_margen_de_error.md](E11.E2_estimacion_y_margen_de_error.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E11.E3 | validez de las conclusiones | [E11.E3_validez_de_las_conclusiones.md](E11.E3_validez_de_las_conclusiones.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E11.P1 | probabilidad condicional | [E11.P1_probabilidad_condicional.md](E11.P1_probabilidad_condicional.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E11.P2 | independencia | [E11.P2_independencia.md](E11.P2_independencia.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E11.P3 | variable aleatoria y valor esperado | [E11.P3_variable_aleatoria_y_valor_esperado.md](E11.P3_variable_aleatoria_y_valor_esperado.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E11.P4 | binomial y noción de normal | [E11.P4_binomial_y_nocion_de_normal.md](E11.P4_binomial_y_nocion_de_normal.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E11.R1 | diagramas de dispersión | [E11.R1_diagramas_de_dispersion.md](E11.R1_diagramas_de_dispersion.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E11.R2 | coeficiente de variación | [E11.R2_coeficiente_de_variacion.md](E11.R2_coeficiente_de_variacion.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E11.R3 | covarianza y correlación | [E11.R3_covarianza_y_correlacion.md](E11.R3_covarianza_y_correlacion.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E11.R4 | recta de regresión y causalidad | [E11.R4_recta_de_regresion_y_causalidad.md](E11.R4_recta_de_regresion_y_causalidad.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E11.T1 | permutaciones | [E11.T1_permutaciones.md](E11.T1_permutaciones.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E11.T2 | combinaciones | [E11.T2_combinaciones.md](E11.T2_combinaciones.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E11.T3 | con y sin reemplazo | [E11.T3_con_y_sin_reemplazo.md](E11.T3_con_y_sin_reemplazo.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E11.T4 | probabilidad con conteo | [E11.T4_probabilidad_con_conteo.md](E11.T4_probabilidad_con_conteo.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |

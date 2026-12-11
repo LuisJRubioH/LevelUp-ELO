@@ -38,8 +38,8 @@ def test_spec008_c_every_bank_course_has_a_block_and_a_name():
 
     paths = _bank_paths()
     # the 49 of C, the six olympiad courses (delivery O, FR-037), Saber 11 (delivery S11) and
-    # the 11.° course (delivery PC, FR-071)
-    assert len(paths) == 57
+    # the 11.° course (delivery PC, FR-071) and the two statistics courses (delivery ES, FR-103)
+    assert len(paths) == 59
     for path in paths:
         entry = course_entry(Path(path).stem, path)
         assert entry is not None, path

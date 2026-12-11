@@ -9,7 +9,7 @@ structure the student's screen draws, and checks it against the map's closed lis
 What reaches the student never carries an internal code: neither the map's ids (`T10.F2`) nor the
 error's catalogue tag, which stays in the file for the authors (FR-087).
 
-Delivery LE: the same folder holds the map's two entry lessons without a rating (C11.R0, C11.L0,
+Delivery LE: the same folder holds the map's entry lessons without a rating (one per topic since EN;
 map assumption [S6]). A lesson says where it goes with «**Va en:** «Curso» → Tema» instead of
 «Para practicar», and its sections are free: `parse_lesson` reads them in order (FR-090).
 """
@@ -25,12 +25,14 @@ from src.domain.bank.mapa_10_11 import MAPS, map_problem
 COURSE_BY_NAME = {
     "Trigonometría y Geometría Analítica": "trigonometria",
     "Precálculo y cálculo": "precalculo_calculo",
+    "Estadística 10.°": "estadistica_10",  # spec 008 ES (FR-108)
+    "Estadística 11.°": "estadistica_11",
 }
 
-_ID = re.compile(r"^(?:T10|C11)\.[A-Z]\d+$")
-_FILE = re.compile(r"^((?:T10|C11)\.[A-Z]\d+)_[a-z0-9_]+\.md$")
+_ID = re.compile(r"^(?:T10|C11|E10|E11)\.[A-Z]\d+$")
+_FILE = re.compile(r"^((?:T10|C11|E10|E11)\.[A-Z]\d+)_[a-z0-9_]+\.md$")
 # A map id the text cites in passing, «(T10.F2)» or «(C11.F4)»: an internal code.
-_CITED_ID = re.compile(r"\s*\((?:T10|C11)\.[A-Z]\d+\)")
+_CITED_ID = re.compile(r"\s*\((?:T10|C11|E10|E11)\.[A-Z]\d+\)")
 _PRACTICE = re.compile(r"«(?P<course>[^»]+)»\s*→\s*(?P<topic>[^→]+?)\s*→\s*\*(?P<sub>[^*]+)\*")
 _LESSON_MARK = "**Va en:**"
 _PLACE = re.compile(r"^«(?P<course>[^»]+)»\s*→\s*(?P<topic>[^→]+?)\.?$")
