@@ -30,6 +30,16 @@ FILES = {
     "trigonometricas": "Funciones trigonométricas",
     "identidades": "Identidades y ecuaciones trigonométricas",
     "transformaciones": "Funciones",
+    # Encargos 08 y 09 (prioridad 3 del mapa): preguntas difíciles y que no son rutina en los
+    # subtemas heredados; sus metas están en check_encargo_08 y check_encargo_09, no aquí.
+    "calidad_rectangulo": "Triángulo rectángulo",
+    "calidad_angulos": "Ángulos y su medida",
+    "calidad_trigonometricas": "Funciones trigonométricas",
+    "calidad_identidades": "Identidades y ecuaciones trigonométricas",
+    "calidad_funciones": "Funciones",
+    "calidad_limites": "Límites y continuidad",
+    "calidad_derivada": "La derivada",
+    "calidad_aplicaciones": "Aplicaciones de la derivada",
 }
 QUOTAS = {
     "Triángulos oblicuángulos": {"ley del seno": 7, "ley del coseno": 7, "área de un triángulo": 6},
@@ -57,6 +67,7 @@ QUOTAS = {
         "límites al infinito y asíntotas": 1, "continuidad": 1,
     },
 }  # fmt: skip
+QUALITY = "calidad_"  # prefijo de los archivos de los encargos 08 y 09
 DEMANDS = ("rutina", "interpretacion", "modelacion", "argumentacion")
 GENERIC = {g["etiqueta"] for g in CATALOG["genericos"]}
 KEYS = {
@@ -172,8 +183,9 @@ def main(argv: list[str]) -> int:
         print(f"Falta la carpeta {OUT.relative_to(ROOT)}")
         return 1
     by_topic: dict[str, list[dict]] = {}
-    for _, topic, item in read_all(errors):
-        by_topic.setdefault(topic, []).append(item)
+    for name, topic, item in read_all(errors):
+        if not name.startswith(QUALITY):  # las metas de los encargos 08 y 09 van aparte
+            by_topic.setdefault(topic, []).append(item)
     lines = coverage(by_topic, final, errors)
     total = sum(len(v) for v in by_topic.values())
     state = "completo" if final else "parcial: con --final se exigen las metas"

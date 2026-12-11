@@ -15,12 +15,19 @@ esta carpeta, sin editar) dice `OK`.
 | 05 | [Preguntas de gráfica para las lecciones de 10.° y 11.°](ENCARGO_05_graficas_10_11.md) | **aceptado** 2026-12-10 (44/44, [revisión](REVISION_ENTREGA_4.md)); esperan en su carpeta a las lecciones | `check_encargo_05.py` |
 | 06 | [Preguntas para los subtemas casi vacíos de 10.° y 11.° (prioridad 2 del mapa)](ENCARGO_06_prioridad_2_del_mapa_10_11.md) | **siguiente**: 51 preguntas en nueve subtemas | `check_encargo_06.py` |
 | 07 | [Etiquetar la demanda de los ítems heredados de 10.° y 11.°](ENCARGO_07_demanda_de_los_heredados_10_11.md) | **abierto**, en paralelo con el 06 | `check_encargo_07.py` |
+| 08 | [Preguntas difíciles y que no son rutina en los subtemas heredados de 10.° (prioridad 3)](ENCARGO_08_dificiles_y_no_rutina_10.md) | **después del 06**: 28 preguntas en nueve subtemas | `check_encargo_08.py` |
+| 09 | [Preguntas que no son rutina en los subtemas heredados de 11.° (prioridad 3)](ENCARGO_09_dificiles_y_no_rutina_11.md) | **después del 06**, en paralelo con el 08: 30 preguntas en trece subtemas | `check_encargo_09.py` |
 
 El 06 va primero: son los subtemas que el mapa marca como prioridad 2 (procedimientos con cero o
 casi cero preguntas: arco y sector, coterminales, velocidad angular, gráficas e inversas
 trigonométricas, suma y diferencia, ángulo doble, verificación de identidades y, en 11.°,
 transformaciones de gráficas). El 07 es corto y de reglas fijas, como el 01: sirve para cambiar
 de tipo de trabajo entre lotes.
+
+El 08 y el 09 son la prioridad 3 del mapa («calidad de lo que ya hay»): el 07 mostró que los
+heredados son casi todos rutina, sin preguntas de interpretación ni de argumentación, y que en
+10.° ninguno pasa de 880. Piden solo preguntas que no son rutina, de 900 o más, y hasta dos de
+1100 o más por subtema.
 
 ## Cómo entregar
 
