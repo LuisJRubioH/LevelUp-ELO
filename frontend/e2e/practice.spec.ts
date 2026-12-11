@@ -95,4 +95,28 @@ test.describe("Sala de Práctica", () => {
     await expect(page.getByText("**")).toHaveCount(0);
     await expect(page.locator(".katex").first()).toBeVisible();
   });
+
+  test("el signo de pesos escrito «\\$» fuera de la matemática sale sin la barra", async ({ page }) => {
+    await page.route("**/api/student/next-question", (route) =>
+      route.fulfill({
+        json: {
+          item: {
+            id: "pesos-item",
+            content: "Si sale 6 ganas \\$5000 y si no, pierdes $\\$1000$.",
+            difficulty: 1000,
+            topic: "Probabilidad",
+            options: ["\\$833", "\\$5000", "c", "d"],
+            tags: [],
+          },
+          status: "ok",
+        },
+      }),
+    );
+    await page.getByRole("button", { name: /Practicar/ }).first().click();
+    await page.getByRole("button", { name: /Ir a practicar/ }).click();
+    await expect(page.getByText(/ganas \$5000/)).toBeVisible();
+    await expect(page.getByRole("button", { name: /^Opción A/ })).toContainText("$833");
+    await expect(page.getByRole("button", { name: /^Opción A/ })).not.toContainText("\\$");
+    await expect(page.getByText(/ganas/)).not.toContainText("\\$", { useInnerText: true });
+  });
 });

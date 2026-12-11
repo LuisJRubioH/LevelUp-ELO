@@ -14,7 +14,7 @@ esta carpeta, sin editar) dice `OK`.
 | 04 | [Olimpiada 10.° y 11.°: lo propio de la olimpiada](ENCARGO_04_olimpiada_10_11.md) | **terminado** ([revisión](REVISION_ENTREGA_3.md)) | `check_encargo_04.py` |
 | 05 | [Preguntas de gráfica para las lecciones de 10.° y 11.°](ENCARGO_05_graficas_10_11.md) | **aceptado** 2026-12-10 (44/44, [revisión](REVISION_ENTREGA_4.md)); esperan en su carpeta a las lecciones | `check_encargo_05.py` |
 | 06 | [Preguntas para los subtemas casi vacíos de 10.° y 11.° (prioridad 2 del mapa)](ENCARGO_06_prioridad_2_del_mapa_10_11.md) | **siguiente**: 51 preguntas en nueve subtemas | `check_encargo_06.py` |
-| 07 | [Etiquetar la demanda de los ítems heredados de 10.° y 11.°](ENCARGO_07_demanda_de_los_heredados_10_11.md) | **abierto**, en paralelo con el 06 | `check_encargo_07.py` |
+| 07 | [Etiquetar la demanda de los ítems heredados de 10.° y 11.°](ENCARGO_07_demanda_de_los_heredados_10_11.md) | **aceptado** 2026-12-11 (204/204, las 14 dudas decididas; [revisión](REVISION_ENTREGA_5.md)); falta llevar la demanda al banco | `check_encargo_07.py` |
 
 El 06 fue primero (**aceptado** 2026-12-11, 51/51 ya en el banco; [revisión](REVISION_ENTREGA_6.md)): son los subtemas que el mapa marca como prioridad 2 (procedimientos con cero o
 casi cero preguntas: arco y sector, coterminales, velocidad angular, gráficas e inversas

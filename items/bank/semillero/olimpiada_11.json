@@ -2675,7 +2675,7 @@
     },
     {
         "id": "OLI11-trig84",
-        "content": "Un barco ve un faro con un ángulo de elevación de $10°$ desde una distancia de $500$ m. ¿Cuál es la altura del faro?",
+        "content": "Desde un barco que está a $500$ m de la base de un faro, se ve la parte más alta del faro con un ángulo de elevación de $10°$. ¿Cuál es la altura del faro?",
         "difficulty": 820,
         "topic": "Triángulo rectángulo",
         "subtopic": "ángulos de elevación y depresión",
