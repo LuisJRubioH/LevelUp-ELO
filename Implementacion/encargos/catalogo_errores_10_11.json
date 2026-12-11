@@ -2621,6 +2621,26 @@
       "etiqueta": "suma_en_vez_de_multiplicar",
       "error": "Sumar cuando hay que multiplicar.",
       "ejemplo": "Hay $3$ camisas y $4$ pantalones, así que hay $3 + 4 = 7$ formas de vestirse"
+     },
+     {
+      "etiqueta": "conteo_cuenta_dos_veces_el_mismo_caso",
+      "error": "Cuenta como distintos dos resultados que son el mismo (o como iguales dos distintos) al listar o al dibujar el árbol.",
+      "ejemplo": "Dos monedas iguales lanzadas a la vez: cuenta cara-sello y sello-cara como uno solo, y dice que hay 3 resultados"
+     },
+     {
+      "etiqueta": "conteo_olvida_la_restriccion",
+      "error": "Aplica el principio multiplicativo sin descontar lo que la condición prohíbe (que no se repita, que no empiece por cero…).",
+      "ejemplo": "Números de tres cifras distintas: $10 \\cdot 10 \\cdot 10 = 1000$"
+     },
+     {
+      "etiqueta": "conteo_eleva_al_reves",
+      "error": "Con elecciones repetidas, pone el número de opciones como exponente y el número de elecciones como base.",
+      "ejemplo": "$4$ preguntas de verdadero o falso: $4^2 = 16$ en vez de $2^4 = 16$ (o $3$ preguntas de 4 opciones: $3^4$ en vez de $4^3$)"
+     },
+     {
+      "etiqueta": "conteo_arbol_suma_ramas",
+      "error": "En un diagrama de árbol cuenta las ramas de todos los niveles sumadas, en vez de los caminos completos.",
+      "ejemplo": "Árbol de 2 ramas y luego 3: dice que hay $2 + 3 \\cdot 2 = 8$ resultados en vez de $6$"
      }
     ],
     "unión, complemento y diagramas de Venn": [
