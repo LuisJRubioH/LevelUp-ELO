@@ -1,0 +1,256 @@
+{
+  "items": [
+    {
+      "topic": "Probabilidad clásica",
+      "subtopic": "espacio muestral y eventos",
+      "content": "Se lanza un dado de seis caras. ¿Cuál es la probabilidad de obtener un número mayor que 4?",
+      "options": [
+        "$\\frac13$",
+        "$\\frac12$",
+        "$\\frac23$",
+        "$\\frac16$"
+      ],
+      "correct_option": "$\\frac13$",
+      "difficulty": 650,
+      "demanda": "rutina",
+      "distractores": {
+        "$\\frac12$": "supone que «mayor que 4» es la mitad de los casos",
+        "$\\frac23$": "cuenta los casos menores o iguales a 4",
+        "$\\frac16$": "cuenta un solo caso favorable"
+      },
+      "solucion": "Favorables: 5 y 6. $P=\\frac26=\\frac13$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Probabilidad clásica",
+      "subtopic": "complemento y regla de la suma",
+      "content": "Un pronóstico dice «probabilidad de lluvia: 70 %». ¿Cuál interpretación es la correcta?",
+      "options": [
+        "Lloverá seguro, porque es más del 50 %",
+        "En días con condiciones como las de mañana, llueve en cerca de 7 de cada 10",
+        "Lloverá durante el 70 % del día",
+        "Lloverá en el 70 % del territorio"
+      ],
+      "correct_option": "En días con condiciones como las de mañana, llueve en cerca de 7 de cada 10",
+      "difficulty": 800,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Lloverá durante el 70 % del día": "lee la probabilidad como una duración",
+        "Lloverá en el 70 % del territorio": "lee la probabilidad como una extensión",
+        "Lloverá seguro, porque es más del 50 %": "confunde «probable» con «seguro»"
+      },
+      "solucion": "Una probabilidad de 0,7 es una frecuencia esperada a la larga entre situaciones parecidas, no una certeza ni una proporción del día.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Probabilidad clásica",
+      "subtopic": "espacio muestral y eventos",
+      "content": "Se lanzan dos dados. ¿Cuál es la probabilidad de que la suma sea 7?",
+      "options": [
+        "$\\frac1{12}$",
+        "$\\frac7{36}$",
+        "$\\frac16$",
+        "$\\frac1{11}$"
+      ],
+      "correct_option": "$\\frac16$",
+      "difficulty": 900,
+      "demanda": "rutina",
+      "distractores": {
+        "$\\frac1{11}$": "toma las 11 sumas posibles como igual de probables",
+        "$\\frac1{12}$": "cuenta 3 parejas sin orden de 36",
+        "$\\frac7{36}$": "usa la suma como número de casos favorables"
+      },
+      "solucion": "Hay 36 parejas ordenadas; suman 7: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1). $\\frac6{36}=\\frac16$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Probabilidad clásica",
+      "subtopic": "complemento y regla de la suma",
+      "content": "Mateo dice que la probabilidad de obtener al menos una cara en 3 lanzamientos de una moneda es $\\frac38$, porque hay 3 lanzamientos. ¿Qué es lo correcto?",
+      "options": [
+        "Es $\\frac12$, porque cada lanzamiento es independiente",
+        "Es $\\frac34$: de los resultados 0, 1, 2 o 3 caras, tres tienen cara",
+        "Mateo tiene razón: $\\frac38$",
+        "Es $1-\\frac18=\\frac78$: el único caso sin caras es sello, sello, sello"
+      ],
+      "correct_option": "Es $1-\\frac18=\\frac78$: el único caso sin caras es sello, sello, sello",
+      "difficulty": 1050,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Es $\\frac12$, porque cada lanzamiento es independiente": "da la probabilidad de un solo lanzamiento",
+        "Es $\\frac34$: de los resultados 0, 1, 2 o 3 caras, tres tienen cara": "trata como igual de probables resultados que no lo son",
+        "Mateo tiene razón: $\\frac38$": "cuenta lanzamientos en lugar de casos"
+      },
+      "solucion": "Hay $2^3=8$ secuencias igual de probables y solo SSS no tiene cara: $P=1-\\frac18=\\frac78$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Probabilidad clásica",
+      "subtopic": "espacio muestral y eventos",
+      "content": "En una bolsa hay 4 dulces de fresa y 6 de menta. Carla saca dos sin mirar, uno tras otro, sin devolver el primero. ¿Cuál es la probabilidad de que los dos sean de fresa?",
+      "options": [
+        "$\\frac2{15}$",
+        "$\\frac4{25}$",
+        "$\\frac{11}{15}$",
+        "$\\frac25$"
+      ],
+      "correct_option": "$\\frac2{15}$",
+      "difficulty": 1150,
+      "demanda": "modelacion",
+      "distractores": {
+        "$\\frac4{25}$": "devuelve el primer dulce",
+        "$\\frac{11}{15}$": "suma las probabilidades en lugar de multiplicarlas",
+        "$\\frac25$": "cuenta solo la primera extracción"
+      },
+      "solucion": "$P=\\frac4{10}\\cdot\\frac39=\\frac{12}{90}=\\frac2{15}$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Probabilidad clásica",
+      "subtopic": "complemento y regla de la suma",
+      "content": "Se eligen al azar dos vértices distintos de un hexágono regular. ¿Cuál es la probabilidad de que el segmento que los une sea una diagonal y no un lado?",
+      "options": [
+        "$\\frac32$",
+        "$\\frac35$",
+        "$\\frac25$",
+        "$\\frac12$"
+      ],
+      "correct_option": "$\\frac35$",
+      "difficulty": 1300,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$\\frac25$": "da la probabilidad de un lado",
+        "$\\frac12$": "supone mitad lados y mitad diagonales",
+        "$\\frac32$": "divide las diagonales entre los lados"
+      },
+      "solucion": "Parejas de vértices: $\\binom62=15$; lados: 6; diagonales: 9. $P=\\frac9{15}=\\frac35$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Estadística descriptiva",
+      "subtopic": "medidas de tendencia central",
+      "content": "¿Cuál es la mediana de los datos 7, 2, 9, 4, 5, 8?",
+      "options": [
+        "5,8",
+        "5",
+        "6",
+        "6,5"
+      ],
+      "correct_option": "6",
+      "difficulty": 700,
+      "demanda": "rutina",
+      "distractores": {
+        "6,5": "toma los dos centrales sin ordenar los datos",
+        "5,8": "calcula la media",
+        "5": "toma uno solo de los dos datos centrales"
+      },
+      "solucion": "Ordenados: 2, 4, 5, 7, 8, 9. Los centrales son 5 y 7: mediana $\\frac{5+7}2=6$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Estadística descriptiva",
+      "subtopic": "gráficos y tablas",
+      "content": "Un equipo marcó 2, 0, 3, 1 y 4 goles en sus cinco partidos, en ese orden. Un periodista dice que «el equipo mejoró partido a partido». ¿Es correcto?",
+      "options": [
+        "Sí, porque en el último partido marcó más que en el primero",
+        "Sí, porque marcó 2 goles por partido en promedio",
+        "No, porque el promedio es menor que 3",
+        "No: los goles bajaron del partido 1 al 2 y del 3 al 4"
+      ],
+      "correct_option": "No: los goles bajaron del partido 1 al 2 y del 3 al 4",
+      "difficulty": 850,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Sí, porque en el último partido marcó más que en el primero": "compara solo los extremos",
+        "Sí, porque marcó 2 goles por partido en promedio": "usa el promedio para hablar de una tendencia",
+        "No, porque el promedio es menor que 3": "usa un criterio que no tiene que ver con mejorar"
+      },
+      "solucion": "«Mejorar partido a partido» pide que cada dato sea mayor que el anterior; 2 → 0 y 3 → 1 lo contradicen.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Estadística descriptiva",
+      "subtopic": "medidas de tendencia central",
+      "content": "El promedio de las 4 primeras notas de Laura es 3,5. ¿Qué nota necesita en la quinta para que su promedio sea 3,8?",
+      "options": [
+        "5,0",
+        "3,8",
+        "4,1",
+        "0,3"
+      ],
+      "correct_option": "5,0",
+      "difficulty": 1000,
+      "demanda": "modelacion",
+      "distractores": {
+        "3,8": "cree que basta sacar el promedio deseado",
+        "4,1": "suma una vez la diferencia de promedios",
+        "0,3": "da la diferencia de promedios"
+      },
+      "solucion": "Necesita una suma de $5\\cdot3{,}8=19$; ya tiene $4\\cdot3{,}5=14$: le falta un 5,0.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Estadística descriptiva",
+      "subtopic": "medidas de tendencia central",
+      "content": "En una empresa, 9 empleados ganan \\$2 millones al mes y el gerente gana \\$20 millones. ¿Qué medida describe mejor el salario típico y por qué?",
+      "options": [
+        "El rango, \\$18 millones, porque es el salario más común",
+        "La mediana, \\$2 millones, porque el salario del gerente sube la media a \\$3,8 millones",
+        "La media, \\$3,8 millones, porque usa todos los datos",
+        "La media entre 2 y 20, \\$11 millones"
+      ],
+      "correct_option": "La mediana, \\$2 millones, porque el salario del gerente sube la media a \\$3,8 millones",
+      "difficulty": 1150,
+      "demanda": "argumentacion",
+      "distractores": {
+        "La media, \\$3,8 millones, porque usa todos los datos": "no ve que un dato extremo arrastra la media",
+        "La media entre 2 y 20, \\$11 millones": "promedia los valores distintos sin sus frecuencias",
+        "El rango, \\$18 millones, porque es el salario más común": "confunde el rango con la moda"
+      },
+      "solucion": "Media $=\\frac{9\\cdot2+20}{10}=3{,}8$; 9 de 10 ganan 2. La mediana, 2, no se deja arrastrar por el dato extremo.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Estadística descriptiva",
+      "subtopic": "gráficos y tablas",
+      "content": "En una encuesta a 200 estudiantes, el 30 % prefiere fútbol, el 25 % baloncesto y el resto se reparte por igual entre voleibol y natación. En un diagrama circular, ¿cuántos grados ocupa natación?",
+      "options": [
+        "162°",
+        "45°",
+        "81°",
+        "22,5°"
+      ],
+      "correct_option": "81°",
+      "difficulty": 1200,
+      "demanda": "modelacion",
+      "distractores": {
+        "22,5°": "da el porcentaje como si fueran grados",
+        "162°": "no reparte el resto entre los dos deportes",
+        "45°": "da el porcentaje del resto como grados"
+      },
+      "solucion": "El resto es 45 %, la mitad 22,5 %; en el círculo, $0{,}225\\cdot360^\\circ=81^\\circ$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Estadística descriptiva",
+      "subtopic": "medidas de tendencia central",
+      "content": "Cinco números enteros positivos tienen media 6, mediana 7 y una única moda, 8. ¿Cuál es el mayor valor que puede tener el menor de los cinco?",
+      "options": [
+        "1",
+        "3,5",
+        "7",
+        "3"
+      ],
+      "correct_option": "3",
+      "difficulty": 1400,
+      "demanda": "argumentacion",
+      "distractores": {
+        "1": "da el menor valor posible en lugar del mayor",
+        "3,5": "olvida que los números son enteros y que repetirlo crearía otra moda",
+        "7": "toma la mediana"
+      },
+      "solucion": "Suman 30. Ordenados $a\\le b\\le7\\le d\\le e$ con moda 8: $d=e=8$, así que $a+b=7$ con $a<b$ (si $a=b$ habría dos modas). El mayor $a$ es 3: {3, 4, 7, 8, 8}.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    }
+  ]
+}

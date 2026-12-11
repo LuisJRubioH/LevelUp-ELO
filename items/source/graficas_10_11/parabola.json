@@ -1,0 +1,245 @@
+{
+  "grado": 10,
+  "subtema": "parábola",
+  "feedback": {
+    "default": "Ubica primero el vértice y después el foco: el coeficiente de la variable no cuadrada es 4p y su signo decide hacia dónde abre.",
+    "g01_error_1": "El vértice anula x menos 1 e y más 1: sus coordenadas llevan los signos opuestos.",
+    "g01_error_2": "El coeficiente 4 es cuatro veces la distancia focal; p vale 1.",
+    "g02_error_1": "El coeficiente negativo hace que el foco quede a la izquierda del vértice.",
+    "g02_error_2": "Divide el coeficiente menos 4 entre cuatro para obtener p.",
+    "g03_error_1": "Invierte los signos interiores de los dos desplazamientos al leer el vértice.",
+    "g03_error_2": "La parábola abre hacia abajo, por lo que el foco debe quedar debajo del vértice.",
+    "g04_error_1": "El 2 de la ecuación es 4p: la distancia focal es un medio.",
+    "g04_error_2": "El coeficiente positivo abre hacia la derecha, por lo que p debe ser positivo."
+  },
+  "items": [
+    {
+      "id": "G01",
+      "kind": "graph",
+      "tipo": "estandar",
+      "prompt": "Ubica el vértice y el foco de $(x-1)^2=4(y+1)$.",
+      "hints": {
+        "n1": "La variable cuadrada es x: el eje de apertura es vertical.",
+        "n2": "Compara con $(x-h)^2=4p(y-k)$.",
+        "n3": "El vértice es $(1,-1)$ y p es 1, así que el foco queda una unidad arriba."
+      },
+      "graph": {
+        "variant": "conic",
+        "view": {
+          "x": [
+            -6,
+            6
+          ],
+          "y": [
+            -5,
+            5
+          ],
+          "step": [
+            1,
+            1
+          ]
+        },
+        "conic": "parabola",
+        "orientation": "vertical",
+        "p_step": 0.5
+      },
+      "reference": [
+        1,
+        -1,
+        1
+      ],
+      "tolerance": 0.15,
+      "named_errors": [
+        {
+          "answer": [
+            -1,
+            1,
+            1
+          ],
+          "misconception": "vertice_con_el_signo_de_la_ecuacion",
+          "feedback": "g01_error_1"
+        },
+        {
+          "answer": [
+            1,
+            -1,
+            4
+          ],
+          "misconception": "confunde_p_con_4p_parabola",
+          "feedback": "g01_error_2"
+        }
+      ]
+    },
+    {
+      "id": "G02",
+      "kind": "graph",
+      "tipo": "estandar",
+      "prompt": "Atrapa la parábola $(y+1)^2=-4(x-2)$ colocando vértice y foco.",
+      "hints": {
+        "n1": "La variable cuadrada es y: el eje es horizontal.",
+        "n2": "El signo negativo indica hacia qué lado se aleja el foco del vértice.",
+        "n3": "El vértice es $(2,-1)$ y p vale menos 1: el foco va a la izquierda."
+      },
+      "graph": {
+        "variant": "conic",
+        "view": {
+          "x": [
+            -6,
+            6
+          ],
+          "y": [
+            -5,
+            5
+          ],
+          "step": [
+            1,
+            1
+          ]
+        },
+        "conic": "parabola",
+        "orientation": "horizontal",
+        "p_step": 0.5
+      },
+      "reference": [
+        2,
+        -1,
+        -1
+      ],
+      "tolerance": 0.15,
+      "named_errors": [
+        {
+          "answer": [
+            2,
+            -1,
+            1
+          ],
+          "misconception": "foco_del_lado_contrario_parabola",
+          "feedback": "g02_error_1"
+        },
+        {
+          "answer": [
+            2,
+            -1,
+            -4
+          ],
+          "misconception": "confunde_p_con_4p_parabola",
+          "feedback": "g02_error_2"
+        }
+      ]
+    },
+    {
+      "id": "G03",
+      "kind": "graph",
+      "tipo": "estandar",
+      "prompt": "Representa $x^2+4x+4=-8(y-2)$ y decide dónde debe estar el foco.",
+      "hints": {
+        "n1": "Reconoce un cuadrado completo en el lado izquierdo.",
+        "n2": "La ecuación se vuelve $(x+2)^2=-8(y-2)$.",
+        "n3": "El vértice está en $(-2,2)$ y p vale menos 2."
+      },
+      "graph": {
+        "variant": "conic",
+        "view": {
+          "x": [
+            -6,
+            6
+          ],
+          "y": [
+            -6,
+            6
+          ],
+          "step": [
+            1,
+            1
+          ]
+        },
+        "conic": "parabola",
+        "orientation": "vertical",
+        "p_step": 0.5
+      },
+      "reference": [
+        -2,
+        2,
+        -2
+      ],
+      "tolerance": 0.15,
+      "named_errors": [
+        {
+          "answer": [
+            2,
+            -2,
+            -2
+          ],
+          "misconception": "vertice_con_el_signo_de_la_ecuacion",
+          "feedback": "g03_error_1"
+        },
+        {
+          "answer": [
+            -2,
+            2,
+            2
+          ],
+          "misconception": "foco_del_lado_contrario_parabola",
+          "feedback": "g03_error_2"
+        }
+      ]
+    },
+    {
+      "id": "G04",
+      "kind": "graph",
+      "tipo": "estandar",
+      "prompt": "Construye $y^2-6y+9=2(x+1)$ usando el vértice y el foco.",
+      "hints": {
+        "n1": "Completa o reconoce el cuadrado de y.",
+        "n2": "Compara $(y-3)^2=2(x+1)$ con la forma horizontal.",
+        "n3": "El vértice es $(-1,3)$ y p es un medio."
+      },
+      "graph": {
+        "variant": "conic",
+        "view": {
+          "x": [
+            -3,
+            3
+          ],
+          "y": [
+            -1,
+            5
+          ],
+          "step": [
+            1,
+            1
+          ]
+        },
+        "conic": "parabola",
+        "orientation": "horizontal",
+        "p_step": 0.5
+      },
+      "reference": [
+        -1,
+        3,
+        0.5
+      ],
+      "tolerance": 0.15,
+      "named_errors": [
+        {
+          "answer": [
+            -1,
+            3,
+            2
+          ],
+          "misconception": "confunde_p_con_4p_parabola",
+          "feedback": "g04_error_1"
+        },
+        {
+          "answer": [
+            -1,
+            3,
+            -0.5
+          ],
+          "misconception": "foco_del_lado_contrario_parabola",
+          "feedback": "g04_error_2"
+        }
+      ]
+    }
+  ]
+}

@@ -7,14 +7,58 @@ aquí para que el dueño lo apruebe antes de llevarlo a la app.
 
 | Id | Subtema | Ficha | Estado |
 |---|---|---|---|
+| T10.A1 | grados y radianes | [T10.A1_grados_y_radianes.md](T10.A1_grados_y_radianes.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| T10.A2 | arco y sector | [T10.A2_arco_y_sector.md](T10.A2_arco_y_sector.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| T10.R2 | razones trigonométricas | [T10.R2_razones_trigonometricas.md](T10.R2_razones_trigonometricas.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| T10.R1 | teorema de Pitágoras | [T10.R1_teorema_de_pitagoras.md](T10.R1_teorema_de_pitagoras.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| T10.R3 | ángulos de elevación y depresión | [T10.R3_angulos_de_elevacion_y_depresion.md](T10.R3_angulos_de_elevacion_y_depresion.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| T10.R4 | resolución de triángulos rectángulos | [T10.R4_resolucion_de_triangulos_rectangulos.md](T10.R4_resolucion_de_triangulos_rectangulos.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| T10.O1 | ley del seno | [T10.O1_ley_del_seno.md](T10.O1_ley_del_seno.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| T10.O2 | ley del coseno | [T10.O2_ley_del_coseno.md](T10.O2_ley_del_coseno.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| T10.O3 | área de un triángulo | [T10.O3_area_de_un_triangulo.md](T10.O3_area_de_un_triangulo.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| T10.F1 | círculo unitario y signos | [T10.F1_circulo_unitario_y_signos.md](T10.F1_circulo_unitario_y_signos.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| T10.F2 | gráficas y transformaciones | [T10.F2_graficas_y_transformaciones.md](T10.F2_graficas_y_transformaciones.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
 | T10.F3 | modelación de fenómenos periódicos | [T10.F3_modelacion_fenomenos_periodicos.md](T10.F3_modelacion_fenomenos_periodicos.md) | en la app (FC); el dueño revisa el texto |
 | T10.F4 | razón de cambio | [T10.F4_razon_de_cambio.md](T10.F4_razon_de_cambio.md) | en la app (FC); el dueño revisa el texto |
-| C11.D1 | tasa media e instantánea | [C11.D1_tasa_media_e_instantanea.md](C11.D1_tasa_media_e_instantanea.md) | en la app (FC); el dueño revisa el texto |
-| C11.P2 | gráfica a partir de la derivada | [C11.P2_grafica_a_partir_de_la_derivada.md](C11.P2_grafica_a_partir_de_la_derivada.md) | en la app (FC); el dueño revisa el texto |
+| T10.I1 | identidades fundamentales | [T10.I1_identidades_fundamentales.md](T10.I1_identidades_fundamentales.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| T10.I2 | reducción al primer cuadrante | [T10.I2_reduccion_al_primer_cuadrante.md](T10.I2_reduccion_al_primer_cuadrante.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| T10.I3 | suma y diferencia de ángulos | [T10.I3_suma_y_diferencia_de_angulos.md](T10.I3_suma_y_diferencia_de_angulos.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| T10.I4 | ángulo doble y medio | [T10.I4_angulo_doble_y_medio.md](T10.I4_angulo_doble_y_medio.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| T10.I6 | ecuaciones trigonométricas | [T10.I6_ecuaciones_trigonometricas.md](T10.I6_ecuaciones_trigonometricas.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| T10.G1 | distancia y punto medio | [T10.G1_distancia_y_punto_medio.md](T10.G1_distancia_y_punto_medio.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| T10.G2 | la recta | [T10.G2_la_recta.md](T10.G2_la_recta.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| T10.G3 | circunferencia | [T10.G3_circunferencia.md](T10.G3_circunferencia.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| T10.G4 | parábola | [T10.G4_parabola.md](T10.G4_parabola.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| T10.G5 | elipse | [T10.G5_elipse.md](T10.G5_elipse.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| T10.G6 | hipérbola | [T10.G6_hiperbola.md](T10.G6_hiperbola.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| T10.G7 | reconocer la cónica | [T10.G7_reconocer_la_conica.md](T10.G7_reconocer_la_conica.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| T10.G8 | transformaciones en el plano | [T10.G8_transformaciones_en_el_plano.md](T10.G8_transformaciones_en_el_plano.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| C11.R1 | sistemas numéricos | [C11.R1_sistemas_numericos.md](C11.R1_sistemas_numericos.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| C11.R2 | intervalos | [C11.R2_intervalos.md](C11.R2_intervalos.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| C11.R3 | valor absoluto | [C11.R3_valor_absoluto.md](C11.R3_valor_absoluto.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| C11.R4 | inecuaciones | [C11.R4_inecuaciones.md](C11.R4_inecuaciones.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| C11.F1 | dominio y rango | [C11.F1_dominio_y_rango.md](C11.F1_dominio_y_rango.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| C11.F2 | clasificación y propiedades | [C11.F2_clasificacion_y_propiedades.md](C11.F2_clasificacion_y_propiedades.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| C11.F3 | transformaciones de gráficas | [C11.F3_transformaciones_de_graficas.md](C11.F3_transformaciones_de_graficas.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| C11.F4 | composición e inversa | [C11.F4_composicion_e_inversa.md](C11.F4_composicion_e_inversa.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
 | C11.F5 | exponencial y logarítmica | [C11.F5_exponencial_y_logaritmica.md](C11.F5_exponencial_y_logaritmica.md) | en la app (FC); el dueño revisa el texto |
-| C11.L1 | sucesiones y aproximación | [C11.L1_sucesiones_y_aproximacion.md](C11.L1_sucesiones_y_aproximacion.md) | en la app (FC); el dueño revisa el texto |
 | C11.F6 | coordenadas polares | [C11.F6_coordenadas_polares.md](C11.F6_coordenadas_polares.md) | en la app (FC); el dueño revisa el texto |
+| C11.L1 | sucesiones y aproximación | [C11.L1_sucesiones_y_aproximacion.md](C11.L1_sucesiones_y_aproximacion.md) | en la app (FC); el dueño revisa el texto |
 | C11.L2 | error y precisión | [C11.L2_error_y_precision.md](C11.L2_error_y_precision.md) | en la app (FC); el dueño revisa el texto |
+| C11.L3 | cálculo de límites | [C11.L3_calculo_de_limites.md](C11.L3_calculo_de_limites.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| C11.L4 | límites al infinito y asíntotas | [C11.L4_limites_al_infinito_y_asintotas.md](C11.L4_limites_al_infinito_y_asintotas.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| C11.L5 | continuidad | [C11.L5_continuidad.md](C11.L5_continuidad.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| C11.D1 | tasa media e instantánea | [C11.D1_tasa_media_e_instantanea.md](C11.D1_tasa_media_e_instantanea.md) | en la app (FC); el dueño revisa el texto |
+| C11.D2 | definición y recta tangente | [C11.D2_definicion_y_recta_tangente.md](C11.D2_definicion_y_recta_tangente.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| C11.D3 | reglas de derivación | [C11.D3_reglas_de_derivacion.md](C11.D3_reglas_de_derivacion.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| C11.D4 | regla de la cadena | [C11.D4_regla_de_la_cadena.md](C11.D4_regla_de_la_cadena.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| C11.D5 | derivadas de funciones trascendentes | [C11.D5_derivadas_de_funciones_trascendentes.md](C11.D5_derivadas_de_funciones_trascendentes.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| C11.P1 | crecimiento y concavidad | [C11.P1_crecimiento_y_concavidad.md](C11.P1_crecimiento_y_concavidad.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| C11.P2 | gráfica a partir de la derivada | [C11.P2_grafica_a_partir_de_la_derivada.md](C11.P2_grafica_a_partir_de_la_derivada.md) | en la app (FC); el dueño revisa el texto |
+| C11.P3 | extremos y optimización | [C11.P3_extremos_y_optimizacion.md](C11.P3_extremos_y_optimizacion.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+| C11.P4 | movimiento y razón de cambio | [C11.P4_movimiento_y_razon_de_cambio.md](C11.P4_movimiento_y_razon_de_cambio.md) | nueva (fichas de repaso, 2026-12-11); el dueño revisa el texto |
+
+Subtemas del mapa sin ficha todavía porque aún no tienen preguntas en el banco (llegan con el Encargo 06): T10.A3 ángulo de referencia y coterminales, T10.A4 velocidad angular, T10.F5 funciones inversas y T10.I5 verificación de identidades. Sus etiquetas de error ya están en el catálogo.
 
 ### Lecciones de entrada (apartados sin calificación)
 

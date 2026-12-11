@@ -34,5 +34,209 @@
             "[General: Inferencia y Deducción Lógica]"
         ],
         "image_url": ""
+    },
+    {
+        "id": "SEM11-a8e54864c5",
+        "content": "Si $A=\\{1,2,3,4\\}$ y $B=\\{3,4,5\\}$, ¿cuál es $A\\setminus B$?",
+        "difficulty": 650,
+        "topic": "Conjuntos y cuantificadores",
+        "subtopic": "operaciones con conjuntos",
+        "options": [
+            "$\\{1,2\\}$",
+            "$\\{5\\}$",
+            "$\\{3,4\\}$",
+            "$\\{1,2,5\\}$"
+        ],
+        "correct_option": "$\\{1,2\\}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "SEM11-0a1f624635",
+        "content": "En un curso de 40 estudiantes, 25 juegan fútbol, 18 juegan baloncesto y 7 no juegan ninguno de los dos. ¿Cuántos juegan ambos?",
+        "difficulty": 800,
+        "topic": "Conjuntos y cuantificadores",
+        "subtopic": "operaciones con conjuntos",
+        "options": [
+            "33",
+            "10",
+            "3",
+            "43"
+        ],
+        "correct_option": "10",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "SEM11-6ab16d2210",
+        "content": "¿Cuál es la negación de «Para todo real $x$ existe un real $y$ tal que $y>x$»?",
+        "difficulty": 900,
+        "topic": "Conjuntos y cuantificadores",
+        "subtopic": "cuantificadores y negación",
+        "options": [
+            "Existen $x$ y $y$ tales que $y\\le x$",
+            "Para todo $x$ y todo $y$, $y<x$",
+            "Existe un real $x$ tal que para todo real $y$, $y\\le x$",
+            "Para todo $x$ existe $y$ tal que $y\\le x$"
+        ],
+        "correct_option": "Existe un real $x$ tal que para todo real $y$, $y\\le x$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "SEM11-f05f24d027",
+        "content": "¿Cuál afirmación sobre los números enteros es verdadera?",
+        "difficulty": 1050,
+        "topic": "Conjuntos y cuantificadores",
+        "subtopic": "cuantificadores y negación",
+        "options": [
+            "Para todo entero $n$, $n^2>n$",
+            "Para todo entero $n$ existe un entero $m$ con $nm=1$",
+            "Existe un entero $n$ tal que $n^2=2$",
+            "Existe un entero $n$ tal que $n^2=n$"
+        ],
+        "correct_option": "Existe un entero $n$ tal que $n^2=n$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "SEM11-e0149a68cc",
+        "content": "Una heladería ofrece 5 sabores y cada cliente pide un grupo de al menos 2 sabores distintos (el orden no importa). ¿Cuántos pedidos distintos son posibles?",
+        "difficulty": 1200,
+        "topic": "Conjuntos y cuantificadores",
+        "subtopic": "operaciones con conjuntos",
+        "options": [
+            "26",
+            "32",
+            "10",
+            "31"
+        ],
+        "correct_option": "26",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "SEM11-5b33646920",
+        "content": "¿A cuál expresión es siempre igual $A\\setminus(B\\cup C)$?",
+        "difficulty": 1300,
+        "topic": "Conjuntos y cuantificadores",
+        "subtopic": "operaciones con conjuntos",
+        "options": [
+            "$A\\cap B\\cap C$",
+            "$(A\\setminus B)\\cap(A\\setminus C)$",
+            "$(A\\setminus B)\\cup(A\\setminus C)$",
+            "$(A\\setminus B)\\cup C$"
+        ],
+        "correct_option": "$(A\\setminus B)\\cap(A\\setminus C)$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "SEM11-cb4bdfcdbf",
+        "content": "Se suman 2027 números impares. ¿El resultado es par o impar?",
+        "difficulty": 700,
+        "topic": "Estrategia e invariantes",
+        "subtopic": "invariantes y paridad",
+        "options": [
+            "Depende de cuáles números sean",
+            "Par, porque 2027 es primo",
+            "Impar, porque se suman una cantidad impar de impares",
+            "Par, porque impar más impar es par"
+        ],
+        "correct_option": "Impar, porque se suman una cantidad impar de impares",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "SEM11-35c696ddb7",
+        "content": "Hay 10 fichas en la mesa. Por turnos, cada jugador quita 1 o 2 fichas, y gana quien quita la última. Si tú empiezas, ¿cuántas fichas debes quitar para asegurar la victoria?",
+        "difficulty": 850,
+        "topic": "Estrategia e invariantes",
+        "subtopic": "juegos y estrategia",
+        "options": [
+            "2, para dejar 8",
+            "No se puede asegurar la victoria",
+            "Cualquier cantidad, porque el juego es de azar",
+            "1, para dejar 9, un múltiplo de 3"
+        ],
+        "correct_option": "1, para dejar 9, un múltiplo de 3",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "SEM11-adb904dcd9",
+        "content": "Un ascensor solo tiene dos botones: «subir 7 pisos» y «bajar 5 pisos», y el edificio va del piso 0 al 11. Desde el piso 0, ¿cuál es el menor número de pulsaciones para llegar al piso 1?",
+        "difficulty": 1100,
+        "topic": "Estrategia e invariantes",
+        "subtopic": "invariantes y paridad",
+        "options": [
+            "7",
+            "3",
+            "No se puede llegar",
+            "12"
+        ],
+        "correct_option": "7",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "SEM11-74545f7dc4",
+        "content": "A un tablero de ajedrez de 8×8 se le quitan dos esquinas opuestas. ¿Se pueden cubrir las 62 casillas restantes con 31 fichas de dominó de 2×1?",
+        "difficulty": 1150,
+        "topic": "Estrategia e invariantes",
+        "subtopic": "invariantes y paridad",
+        "options": [
+            "Sí, porque cada fila sigue teniendo un número par de casillas",
+            "No: las esquinas opuestas son del mismo color, quedan 30 de un color y 32 del otro, y cada ficha cubre una de cada color",
+            "Sí, porque 62 es par",
+            "No, porque 62 no es múltiplo de 4"
+        ],
+        "correct_option": "No: las esquinas opuestas son del mismo color, quedan 30 de un color y 32 del otro, y cada ficha cubre una de cada color",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "SEM11-909dc0a338",
+        "content": "En la pizarra están los números 1, 2, …, 10. En cada paso se borran dos números $a$ y $b$ y se escribe $a+b-1$. Al final queda un solo número. ¿Cuál?",
+        "difficulty": 1300,
+        "topic": "Estrategia e invariantes",
+        "subtopic": "invariantes y paridad",
+        "options": [
+            "45",
+            "37",
+            "46",
+            "55"
+        ],
+        "correct_option": "46",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "SEM11-12679287ec",
+        "content": "Dos jugadores colocan por turnos monedas iguales sobre una mesa redonda, sin encimarlas. Pierde quien no pueda colocar una. ¿Quién puede asegurar la victoria y cómo?",
+        "difficulty": 1450,
+        "topic": "Estrategia e invariantes",
+        "subtopic": "juegos y estrategia",
+        "options": [
+            "El segundo: copia simétricamente cada jugada del primero",
+            "Ninguno: depende del tamaño de la mesa",
+            "El primero: pone siempre la moneda lo más lejos posible del centro",
+            "El primero: pone una moneda en el centro y luego copia cada jugada en el punto simétrico respecto al centro"
+        ],
+        "correct_option": "El primero: pone una moneda en el centro y luego copia cada jugada en el punto simétrico respecto al centro",
+        "tags": [
+            "Argumentación"
+        ]
     }
 ]

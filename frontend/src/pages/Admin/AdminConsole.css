@@ -1,0 +1,131 @@
+/* ============================================================
+   Administración con el diseño de la consola (QA 2026-12-09 #11).
+   Las páginas de admin están escritas con utilidades slate/violet
+   de Tailwind. Tailwind v4 las lee de variables CSS, así que aquí,
+   bajo .lue-admin, esas variables pasan a ser los tokens de la
+   consola (TeacherConsole.css): mismas superficies, bordes, textos
+   y acento que docente y estudiante, en tema oscuro y claro.
+   ============================================================ */
+
+.lue-tc.lue-admin {
+  --color-slate-950: var(--canvas);
+  --color-slate-900: var(--surface);      /* campos y fondos hundidos */
+  --color-slate-800: var(--surface-2);    /* tarjetas y paneles */
+  --color-slate-700: #262633;             /* bordes y separadores */
+  --color-slate-600: #34344a;             /* bordes de campos */
+  --color-slate-500: var(--mute);
+  --color-slate-400: var(--dim);
+  --color-slate-300: #c9cedb;
+  --color-slate-200: #e2e5ee;
+  --color-slate-100: var(--text);
+  --color-violet-600: var(--accent);
+  --color-violet-500: var(--accent-soft);
+  --color-violet-400: var(--accent-soft);
+}
+html.light .lue-tc.lue-admin {
+  --color-slate-700: #e3e7f0;
+  --color-slate-600: #cfd5e2;
+  --color-slate-300: #2d3648;
+  --color-slate-200: #1c2336;
+  /* Textos de estado pensados para fondo oscuro: en claro bajan a un tono legible. */
+  --color-amber-200: #92400e;
+  --color-amber-300: #92400e;
+  --color-amber-400: #b45309;
+  --color-red-300: #b91c1c;
+  --color-red-400: #b91c1c;
+  --color-green-300: #15803d;
+  --color-green-400: #15803d;
+  --color-emerald-300: #047857;
+  --color-emerald-400: #047857;
+}
+
+/* Contenido: el ancho y el ritmo de las demás consolas. */
+.lue-admin .adm-main > * { position: relative; z-index: 1; }
+.lue-admin .adm-main h1 {
+  font-family: var(--font-display); font-weight: 700; letter-spacing: -0.02em;
+}
+.lue-admin .adm-main h2,
+.lue-admin .adm-main h3 { font-family: var(--font-display); }
+
+/* Tarjetas: el radio y el borde sutil de .sp-card, sin sombra en reposo. */
+.lue-admin .adm-main .bg-slate-800.rounded-xl,
+.lue-admin .adm-main .bg-slate-800.rounded-lg {
+  border-color: var(--border);
+  border-radius: 14px;
+}
+
+/* Campos: superficie hundida, borde de la consola y foco violeta. */
+.lue-admin .adm-main :where(input:not([type="checkbox"], [type="radio"], [type="file"]), select, textarea) {
+  border-color: var(--border-strong);
+  border-radius: 10px;
+  color: var(--text);
+}
+.lue-admin .adm-main input::placeholder,
+.lue-admin .adm-main textarea::placeholder { color: var(--mute); }
+.lue-admin .adm-main :where(input, select, textarea):focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent);
+}
+.lue-admin .adm-main input[type="date"] { color-scheme: dark; }
+html.light .lue-admin .adm-main input[type="date"] { color-scheme: light; }
+
+/* Tablas: cabecera en etiqueta, filas con el separador de la consola. */
+.lue-admin .adm-main table thead th {
+  font-family: var(--font-body); font-weight: 600; font-size: 11.5px;
+  letter-spacing: 0.02em; color: var(--mute);
+}
+.lue-admin .adm-main table tbody tr { border-color: var(--border); }
+.lue-admin .adm-main table tbody tr:hover { background: color-mix(in srgb, var(--surface-3) 60%, transparent); }
+
+/* ============================================================ CORREO (pie del menú) */
+.lue-admin .adm-email-warn {
+  display: flex; flex-direction: column; gap: 2px; width: 100%; text-align: left; cursor: pointer;
+  font-size: 12px; color: var(--dim); line-height: 1.35;
+  background: color-mix(in srgb, var(--color-partial, #f59e0b) 9%, var(--surface-2));
+  border: 1px solid color-mix(in srgb, var(--color-partial, #f59e0b) 35%, var(--border));
+  border-left-width: 3px; border-radius: 10px; padding: 9px 11px;
+}
+.lue-admin .adm-email-warn b { color: var(--text); font-weight: 600; font-size: 12.5px; }
+.lue-admin .adm-email-warn .go { color: var(--accent-soft); font-weight: 600; margin-top: 3px; }
+.lue-admin .adm-email-warn:hover { border-color: color-mix(in srgb, var(--color-partial, #f59e0b) 55%, var(--border)); }
+.lue-admin .adm-email { display: flex; flex-direction: column; gap: 6px; }
+.lue-admin .adm-email .ai-input {
+  width: 100%; font-family: var(--font-body); font-size: 12px; color: var(--text);
+  background: var(--surface); border: 1px solid var(--border-strong); border-radius: 8px; padding: 8px 10px;
+}
+.lue-admin .adm-email-actions { display: flex; gap: 6px; }
+.lue-admin .adm-email-actions .on { background: var(--accent); border-color: var(--accent); color: #fff; }
+.lue-admin .adm-email-err { margin: 0; font-size: 11.5px; color: #f87171; }
+.lue-admin .adm-email-row { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--mute); min-width: 0; }
+.lue-admin .adm-email-row span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lue-admin .adm-email-row button { background: none; border: none; cursor: pointer; color: var(--accent-soft); font-size: 12px; padding: 0; }
+
+/* index.css hace `font: inherit` en controles, fuera de capa, y eso pisa text-sm/text-xs
+   de Tailwind: los botones y campos de admin salían a 16 px. Aquí recuperan su escala. */
+.lue-admin .adm-main :is(button, input, select, textarea) { font-size: 14px; line-height: 1.35; }
+.lue-admin .adm-main :is(button, input, select, textarea).text-xs { font-size: 12px; }
+.lue-admin .adm-main :is(button, input, select, textarea).text-\[11px\] { font-size: 11px; }
+.lue-admin .adm-main :is(button, input, select, textarea).text-base { font-size: 16px; }
+
+/* ============================================================ FECHA dd/mm/aaaa (DateField) */
+.lue-admin .adm-date {
+  display: inline-flex; align-items: center; gap: 4px; position: relative;
+  border-width: 1px; border-style: solid; border-color: var(--border-strong); border-radius: 10px;
+}
+.lue-admin .adm-date:focus-within {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent);
+}
+.lue-admin .adm-date[data-invalid] { border-color: #f87171; }
+.lue-admin .adm-main .adm-date input[type="text"] {
+  flex: 1; min-width: 9ch; width: 11ch; padding: 0; border: none; background: transparent;
+  color: inherit; font-variant-numeric: tabular-nums; box-shadow: none;
+}
+.lue-admin .adm-date-btn {
+  border: none; background: none; cursor: pointer; padding: 0 2px; line-height: 1; opacity: .75;
+}
+.lue-admin .adm-date-btn:hover { opacity: 1; }
+.lue-admin .adm-date-native {
+  position: absolute; right: 0; bottom: 0; width: 1px; height: 1px; opacity: 0; pointer-events: none; border: 0; padding: 0;
+}

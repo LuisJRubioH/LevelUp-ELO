@@ -1,0 +1,256 @@
+{
+  "items": [
+    {
+      "topic": "Principios de conteo",
+      "subtopic": "principio de multiplicación",
+      "content": "Un menú tiene 3 entradas, 4 platos fuertes y 2 postres. Un almuerzo lleva uno de cada clase. ¿Cuántos almuerzos distintos hay?",
+      "options": [
+        "24",
+        "9",
+        "12",
+        "64"
+      ],
+      "correct_option": "24",
+      "difficulty": 650,
+      "demanda": "rutina",
+      "distractores": {
+        "9": "suma las opciones",
+        "12": "olvida el postre",
+        "64": "eleva 4 a la 3"
+      },
+      "solucion": "Principio de multiplicación: $3\\cdot4\\cdot2=24$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Principios de conteo",
+      "subtopic": "principio de multiplicación",
+      "content": "Un candado tiene 3 ruedas con los dígitos del 0 al 9. Alguien que olvidó la clave prueba una combinación por segundo. En el peor caso, ¿cuánto tarda en abrirlo?",
+      "options": [
+        "27 segundos",
+        "1000 segundos (casi 17 minutos)",
+        "720 segundos",
+        "30 segundos"
+      ],
+      "correct_option": "1000 segundos (casi 17 minutos)",
+      "difficulty": 800,
+      "demanda": "interpretacion",
+      "distractores": {
+        "720 segundos": "supone que los dígitos no se repiten",
+        "30 segundos": "suma los dígitos de las tres ruedas",
+        "27 segundos": "eleva 3 a la 3"
+      },
+      "solucion": "Cada rueda tiene 10 posiciones: $10^3=1000$ claves; en el peor caso prueba todas.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Principios de conteo",
+      "subtopic": "principio de multiplicación",
+      "content": "Las placas de taxi de una ciudad tienen 3 letras (de 26) seguidas de 3 dígitos, y se pueden repetir. ¿Cuántas placas distintas hay?",
+      "options": [
+        "$11\\,232\\,000$",
+        "$2\\,176\\,782\\,336$",
+        "$17\\,576\\,000$",
+        "$18\\,576$"
+      ],
+      "correct_option": "$17\\,576\\,000$",
+      "difficulty": 950,
+      "demanda": "modelacion",
+      "distractores": {
+        "$18\\,576$": "suma $26^3$ y $10^3$ en lugar de multiplicar",
+        "$11\\,232\\,000$": "no permite repetir letras ni dígitos",
+        "$2\\,176\\,782\\,336$": "deja letras y dígitos en cualquier posición"
+      },
+      "solucion": "$26^3\\cdot10^3=17\\,576\\cdot1000=17\\,576\\,000$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Principios de conteo",
+      "subtopic": "principio de multiplicación",
+      "content": "¿Cuántos números de tres cifras tienen sus tres cifras distintas?",
+      "options": [
+        "720",
+        "504",
+        "900",
+        "648"
+      ],
+      "correct_option": "648",
+      "difficulty": 1000,
+      "demanda": "rutina",
+      "distractores": {
+        "720": "permite el 0 como primera cifra",
+        "504": "excluye el 0 de todas las posiciones",
+        "900": "cuenta todos los números de tres cifras"
+      },
+      "solucion": "Primera cifra: 9 opciones (no 0); segunda: 9 (incluye el 0, excluye la primera); tercera: 8. $9\\cdot9\\cdot8=648$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Principios de conteo",
+      "subtopic": "principio de suma y casos",
+      "content": "Para contar los números del 1 al 100 que son múltiplos de 2 o de 5, Pedro suma $50+20=70$. ¿Qué corrige su conteo?",
+      "options": [
+        "Restar los 10 múltiplos de 10, que contó dos veces: son 60",
+        "Sumar los 10 múltiplos de 10, que faltaban: son 80",
+        "Nada: 70 es correcto, porque son dos listas distintas",
+        "Restar dos veces los múltiplos de 10: son 50"
+      ],
+      "correct_option": "Restar los 10 múltiplos de 10, que contó dos veces: son 60",
+      "difficulty": 1150,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Sumar los 10 múltiplos de 10, que faltaban: son 80": "suma la intersección en lugar de restarla",
+        "Nada: 70 es correcto, porque son dos listas distintas": "supone que las dos listas no se cruzan",
+        "Restar dos veces los múltiplos de 10: son 50": "resta la intersección dos veces"
+      },
+      "solucion": "Inclusión y exclusión: $50+20-10=60$, porque los múltiplos de 10 están en las dos listas.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Principios de conteo",
+      "subtopic": "principio de multiplicación",
+      "content": "¿Cuántos divisores positivos de $2^4\\cdot3^3$ son múltiplos de 6?",
+      "options": [
+        "7",
+        "12",
+        "20",
+        "6"
+      ],
+      "correct_option": "12",
+      "difficulty": 1300,
+      "demanda": "interpretacion",
+      "distractores": {
+        "20": "cuenta todos los divisores",
+        "6": "quita una opción de más a cada exponente",
+        "7": "suma los exponentes"
+      },
+      "solucion": "Un divisor múltiplo de 6 es $2^a3^b$ con $1\\le a\\le4$ y $1\\le b\\le3$: $4\\cdot3=12$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Permutaciones y combinaciones",
+      "subtopic": "permutaciones",
+      "content": "¿De cuántas maneras se pueden ordenar 5 libros distintos en un estante?",
+      "options": [
+        "5",
+        "15",
+        "120",
+        "25"
+      ],
+      "correct_option": "120",
+      "difficulty": 700,
+      "demanda": "rutina",
+      "distractores": {
+        "25": "multiplica 5 por 5",
+        "5": "cuenta solo los libros",
+        "15": "suma $1+2+3+4+5$"
+      },
+      "solucion": "$5!=5\\cdot4\\cdot3\\cdot2\\cdot1=120$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Permutaciones y combinaciones",
+      "subtopic": "combinaciones",
+      "content": "En una reunión de 8 personas, cada una saluda de mano a cada una de las demás una sola vez. ¿Cuántos saludos hay?",
+      "options": [
+        "56",
+        "64",
+        "7",
+        "28"
+      ],
+      "correct_option": "28",
+      "difficulty": 850,
+      "demanda": "interpretacion",
+      "distractores": {
+        "56": "cuenta dos veces cada saludo",
+        "64": "cuenta $8\\cdot8$, incluido saludarse a sí mismo",
+        "7": "cuenta solo los saludos de una persona"
+      },
+      "solucion": "Un saludo es una pareja sin orden: $\\binom82=\\frac{8\\cdot7}2=28$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Permutaciones y combinaciones",
+      "subtopic": "combinaciones",
+      "content": "¿Por qué $\\binom{10}{3}=\\binom{10}{7}$?",
+      "options": [
+        "Escoger los 3 que entran a un grupo es lo mismo que escoger los 7 que se quedan por fuera",
+        "Porque $3!=7!$",
+        "Porque en las combinaciones el orden no importa",
+        "Porque $\\binom{n}{k}$ vale lo mismo para cualquier $k$"
+      ],
+      "correct_option": "Escoger los 3 que entran a un grupo es lo mismo que escoger los 7 que se quedan por fuera",
+      "difficulty": 1000,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Porque $3!=7!$": "afirma una igualdad de factoriales falsa",
+        "Porque en las combinaciones el orden no importa": "da una razón cierta que no explica la igualdad",
+        "Porque $\\binom{n}{k}$ vale lo mismo para cualquier $k$": "generaliza a todos los $k$"
+      },
+      "solucion": "Cada grupo de 3 deja fuera un grupo de 7 y al revés: hay tantos de uno como del otro, 120.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Permutaciones y combinaciones",
+      "subtopic": "combinaciones",
+      "content": "Para un comité de 4 personas hay 6 hombres y 5 mujeres disponibles. El comité debe tener exactamente 2 mujeres. ¿Cuántos comités se pueden formar?",
+      "options": [
+        "600",
+        "150",
+        "330",
+        "25"
+      ],
+      "correct_option": "150",
+      "difficulty": 1150,
+      "demanda": "modelacion",
+      "distractores": {
+        "330": "ignora la condición de las 2 mujeres",
+        "25": "suma las elecciones en lugar de multiplicarlas",
+        "600": "tiene en cuenta el orden dentro de cada pareja"
+      },
+      "solucion": "$\\binom52\\cdot\\binom62=10\\cdot15=150$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Permutaciones y combinaciones",
+      "subtopic": "permutaciones",
+      "content": "Para contar las ordenaciones de las letras de CASAS, Sofía calcula $5!=120$. ¿Qué le falta?",
+      "options": [
+        "Nada: cada letra queda en una posición distinta",
+        "Dividir solo entre $2!$: 60",
+        "Dividir entre $2!\\cdot2!$, porque cambiar entre sí las dos A o las dos S da la misma palabra: 30",
+        "Dividir entre 5, porque hay 5 letras: 24"
+      ],
+      "correct_option": "Dividir entre $2!\\cdot2!$, porque cambiar entre sí las dos A o las dos S da la misma palabra: 30",
+      "difficulty": 1250,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Dividir entre 5, porque hay 5 letras: 24": "divide entre el número de letras",
+        "Nada: cada letra queda en una posición distinta": "trata las letras repetidas como distintas",
+        "Dividir solo entre $2!$: 60": "descuenta una sola letra repetida"
+      },
+      "solucion": "Hay dos A y dos S: $\\frac{5!}{2!\\,2!}=\\frac{120}4=30$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Permutaciones y combinaciones",
+      "subtopic": "permutaciones",
+      "content": "Seis amigos se sientan en una fila de 6 sillas. Ana y Beto quieren estar juntos. ¿De cuántas maneras pueden sentarse?",
+      "options": [
+        "120",
+        "720",
+        "480",
+        "240"
+      ],
+      "correct_option": "240",
+      "difficulty": 1400,
+      "demanda": "modelacion",
+      "distractores": {
+        "120": "olvida que Ana y Beto pueden cambiar de lugar entre sí",
+        "720": "ignora la condición",
+        "480": "resta los casos juntos del total"
+      },
+      "solucion": "Se pega a Ana y Beto en un bloque: $5!$ órdenes del bloque y los otros 4, por $2$ órdenes dentro del bloque: $240$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    }
+  ]
+}

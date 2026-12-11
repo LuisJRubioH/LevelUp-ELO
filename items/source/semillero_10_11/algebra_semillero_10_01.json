@@ -1,0 +1,256 @@
+{
+  "items": [
+    {
+      "topic": "Ecuaciones y sistemas",
+      "subtopic": "ecuaciones lineales y cuadráticas",
+      "content": "El costo, en pesos, de sacar $n$ fotocopias en una papelería es $C=150n+2000$. ¿Qué significa el número $2000$?",
+      "options": [
+        "Un cobro fijo que se paga aunque no se saque ninguna copia",
+        "El precio de cada fotocopia",
+        "El número máximo de copias que se pueden sacar",
+        "El costo de sacar 150 copias"
+      ],
+      "correct_option": "Un cobro fijo que se paga aunque no se saque ninguna copia",
+      "difficulty": 700,
+      "demanda": "interpretacion",
+      "distractores": {
+        "El precio de cada fotocopia": "confunde el término independiente con la pendiente",
+        "El número máximo de copias que se pueden sacar": "lee la constante como una cantidad de copias",
+        "El costo de sacar 150 copias": "mezcla el coeficiente con el término independiente"
+      },
+      "solucion": "Con $n=0$ el costo es $C=2000$: es lo que se cobra aunque no haya copias. El 150 es lo que suma cada copia.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Ecuaciones y sistemas",
+      "subtopic": "sistemas de ecuaciones",
+      "content": "En una función de teatro se vendieron 120 boletas: las de adulto a \\$15 000 y las de niño a \\$9 000. Se recaudaron \\$1 380 000. ¿Cuántas boletas de niño se vendieron?",
+      "options": [
+        "60",
+        "70",
+        "50",
+        "92"
+      ],
+      "correct_option": "70",
+      "difficulty": 800,
+      "demanda": "modelacion",
+      "distractores": {
+        "50": "responde la otra incógnita (boletas de adulto)",
+        "92": "divide el recaudo entre el precio de adulto",
+        "60": "reparte las boletas por mitades sin usar el recaudo"
+      },
+      "solucion": "$a+n=120$ y $15a+9n=1380$ (en miles). Entonces $15a+9(120-a)=1380$, $6a=300$, $a=50$ y $n=70$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Ecuaciones y sistemas",
+      "subtopic": "ecuaciones lineales y cuadráticas",
+      "content": "La gráfica de $y=x^2-6x+k$ toca el eje $x$ en un solo punto. ¿Cuánto vale $k$?",
+      "options": [
+        "$6$",
+        "$3$",
+        "$9$",
+        "$36$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 850,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$36$": "iguala el discriminante a cero sin el factor 4",
+        "$6$": "toma $k$ igual al coeficiente de $x$",
+        "$3$": "toma la mitad del coeficiente sin elevarla al cuadrado"
+      },
+      "solucion": "Un solo corte con el eje $x$ significa una sola raíz: $\\Delta=36-4k=0$, luego $k=9$ y $y=(x-3)^2$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Ecuaciones y sistemas",
+      "subtopic": "sistemas de ecuaciones",
+      "content": "Ana afirma: «el sistema $2x+3y=5$, $4x+6y=k$ tiene infinitas soluciones para cualquier valor de $k$». ¿Cuál afirmación es correcta?",
+      "options": [
+        "Ana tiene razón, porque las dos rectas son paralelas",
+        "Con $k=10$ no tiene solución y con otro valor tiene una sola",
+        "Tiene solución única, porque hay dos ecuaciones y dos incógnitas",
+        "Solo con $k=10$ tiene infinitas soluciones; con otro $k$ no tiene ninguna"
+      ],
+      "correct_option": "Solo con $k=10$ tiene infinitas soluciones; con otro $k$ no tiene ninguna",
+      "difficulty": 1000,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Ana tiene razón, porque las dos rectas son paralelas": "confunde rectas paralelas con rectas que coinciden",
+        "Con $k=10$ no tiene solución y con otro valor tiene una sola": "invierte los casos de coincidencia y paralelismo",
+        "Tiene solución única, porque hay dos ecuaciones y dos incógnitas": "cuenta ecuaciones sin mirar si son independientes"
+      },
+      "solucion": "La segunda ecuación tiene los coeficientes de la primera por 2. Si $k=10$ es la misma recta (infinitas soluciones); si $k\\neq 10$ son paralelas distintas (ninguna).",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Ecuaciones y sistemas",
+      "subtopic": "ecuaciones lineales y cuadráticas",
+      "content": "Las soluciones de $x^2+bx+c=0$ son $2$ y $-5$. ¿Cuánto vale $b+c$?",
+      "options": [
+        "$-7$",
+        "$-13$",
+        "$13$",
+        "$-3$"
+      ],
+      "correct_option": "$-7$",
+      "difficulty": 1150,
+      "demanda": "rutina",
+      "distractores": {
+        "$-13$": "toma $b$ igual a la suma de las raíces, sin cambiar el signo",
+        "$13$": "cambia el signo del término independiente",
+        "$-3$": "da solo la suma de las raíces"
+      },
+      "solucion": "$(x-2)(x+5)=x^2+3x-10$, así que $b=3$, $c=-10$ y $b+c=-7$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Ecuaciones y sistemas",
+      "subtopic": "ecuaciones lineales y cuadráticas",
+      "content": "Dos llaves juntas llenan un tanque en 6 horas. La primera, sola, tarda 5 horas menos que la segunda sola. ¿Cuántas horas tarda la primera sola?",
+      "options": [
+        "12",
+        "10",
+        "15",
+        "3"
+      ],
+      "correct_option": "10",
+      "difficulty": 1250,
+      "demanda": "modelacion",
+      "distractores": {
+        "15": "da el tiempo de la segunda llave",
+        "3": "divide el tiempo conjunto entre dos",
+        "12": "duplica el tiempo conjunto"
+      },
+      "solucion": "Si la primera tarda $t$ horas: $\\frac1t+\\frac1{t+5}=\\frac16$, es decir $t^2-7t-30=0=(t-10)(t+3)$. Como $t>0$, $t=10$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Expresiones y desigualdades",
+      "subtopic": "productos notables y factorización",
+      "content": "¿Cuál es el desarrollo de $(2x-3)^2$?",
+      "options": [
+        "$2x^2-12x+9$",
+        "$4x^2-6x+9$",
+        "$4x^2-12x+9$",
+        "$4x^2-9$"
+      ],
+      "correct_option": "$4x^2-12x+9$",
+      "difficulty": 650,
+      "demanda": "rutina",
+      "distractores": {
+        "$4x^2-9$": "olvida el doble producto",
+        "$2x^2-12x+9$": "no eleva el coeficiente de $x$",
+        "$4x^2-6x+9$": "escribe el producto sin el factor 2"
+      },
+      "solucion": "$(a-b)^2=a^2-2ab+b^2$ con $a=2x$, $b=3$: $4x^2-12x+9$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Expresiones y desigualdades",
+      "subtopic": "desigualdades y optimización",
+      "content": "¿Para qué valores de $x$ se cumple $-2x+5>11$?",
+      "options": [
+        "$x>-3$",
+        "$x<3$",
+        "$x>3$",
+        "$x<-3$"
+      ],
+      "correct_option": "$x<-3$",
+      "difficulty": 800,
+      "demanda": "rutina",
+      "distractores": {
+        "$x>-3$": "no invierte la desigualdad al dividir entre un negativo",
+        "$x<3$": "pierde el signo al despejar",
+        "$x>3$": "pierde el signo y no invierte la desigualdad"
+      },
+      "solucion": "$-2x>6$; al dividir entre $-2$ la desigualdad se invierte: $x<-3$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Expresiones y desigualdades",
+      "subtopic": "productos notables y factorización",
+      "content": "¿Cuál razonamiento muestra, sin hacer multiplicaciones largas, que $1001^2-999^2=4000$?",
+      "options": [
+        "Es $(1001-999)(1001+999)=2\\cdot 2000$, por diferencia de cuadrados",
+        "Es $(1001-999)^2\\cdot 1000=4\\cdot 1000$",
+        "Es $2\\cdot 1001-2\\cdot 999$, porque elevar al cuadrado es duplicar",
+        "Es $\\frac{(1001+999)^2}{1000}=4000$"
+      ],
+      "correct_option": "Es $(1001-999)(1001+999)=2\\cdot 2000$, por diferencia de cuadrados",
+      "difficulty": 950,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Es $(1001-999)^2\\cdot 1000=4\\cdot 1000$": "cambia $(a-b)(a+b)$ por $(a-b)^2$",
+        "Es $2\\cdot 1001-2\\cdot 999$, porque elevar al cuadrado es duplicar": "confunde el cuadrado con el doble",
+        "Es $\\frac{(1001+999)^2}{1000}=4000$": "usa una igualdad que solo coincide por azar"
+      },
+      "solucion": "$a^2-b^2=(a-b)(a+b)$, con $a-b=2$ y $a+b=2000$: $4000$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Expresiones y desigualdades",
+      "subtopic": "desigualdades y optimización",
+      "content": "¿Cuál es el menor valor que puede tomar $x^2-8x+20$ cuando $x$ recorre los números reales?",
+      "options": [
+        "$-4$",
+        "$4$",
+        "$20$",
+        "$0$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1100,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$20$": "evalúa solo en $x=0$",
+        "$0$": "supone que la expresión puede anularse",
+        "$-4$": "toma el signo contrario de la constante al completar el cuadrado"
+      },
+      "solucion": "$x^2-8x+20=(x-4)^2+4\\ge 4$, con igualdad en $x=4$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Expresiones y desigualdades",
+      "subtopic": "desigualdades y optimización",
+      "content": "Los reales positivos $a$ y $b$ cumplen $a+b=10$. ¿Cuál es el mayor valor posible de $ab$ y por qué?",
+      "options": [
+        "No tiene máximo, porque $a$ puede crecer sin límite",
+        "$24$, porque $a$ y $b$ deben ser enteros distintos",
+        "$25$, porque $ab=25-\\frac{(a-b)^2}{4}$ y ese cuadrado es al menos $0$",
+        "$100$, porque $ab\\le(a+b)^2$"
+      ],
+      "correct_option": "$25$, porque $ab=25-\\frac{(a-b)^2}{4}$ y ese cuadrado es al menos $0$",
+      "difficulty": 1300,
+      "demanda": "argumentacion",
+      "distractores": {
+        "$100$, porque $ab\\le(a+b)^2$": "usa una cota que nunca se alcanza",
+        "No tiene máximo, porque $a$ puede crecer sin límite": "olvida la condición $a+b=10$",
+        "$24$, porque $a$ y $b$ deben ser enteros distintos": "añade condiciones que el enunciado no pone"
+      },
+      "solucion": "$(a+b)^2-(a-b)^2=4ab$, así que $ab=\\frac{100-(a-b)^2}{4}\\le 25$, con igualdad si $a=b=5$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Expresiones y desigualdades",
+      "subtopic": "desigualdades y optimización",
+      "content": "Con 60 m de malla se quiere cercar un corral rectangular junto a un muro: el muro hace de un lado largo y no se cerca. ¿Cuál es el área máxima que se puede encerrar?",
+      "options": [
+        "$225\\text{ m}^2$",
+        "$900\\text{ m}^2$",
+        "$400\\text{ m}^2$",
+        "$450\\text{ m}^2$"
+      ],
+      "correct_option": "$450\\text{ m}^2$",
+      "difficulty": 1400,
+      "demanda": "modelacion",
+      "distractores": {
+        "$225\\text{ m}^2$": "cerca los cuatro lados y forma un cuadrado",
+        "$900\\text{ m}^2$": "toma $30\times 30$ como si sobrara malla",
+        "$400\\text{ m}^2$": "reparte la malla en tres partes iguales"
+      },
+      "solucion": "Con lados $y$ (perpendiculares al muro) y $60-2y$: $A=y(60-2y)=-2(y-15)^2+450$, máxima en $y=15$: $15\\cdot 30=450$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    }
+  ]
+}

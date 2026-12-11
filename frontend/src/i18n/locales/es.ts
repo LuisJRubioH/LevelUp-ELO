@@ -23,6 +23,8 @@ const es = {
 
   // ── Shell de las consolas (estudiante y docente) ─────────────────────────────
   shell: {
+    studentTag: "Motor ELO · Estudiante",
+    teacherTag: "Motor ELO · Consola docente",
     studentPractice: "Practicar",
     studentCourses: "Materias",
     studentProgress: "Progreso",
@@ -111,6 +113,23 @@ const es = {
     moreThan9: "más de 9",
   },
 
+  // ── Consola de administración (shell) ───────────────────────────────────────
+  adminShell: {
+    tag: "Motor ELO · Administración",
+    role: "Administrador",
+    closeMenu: "Cerrar menú",
+    aiKey: "Key",
+    aiKeyOwn: "Tuya",
+    aiKeySystem: "Del sistema",
+    aiKeyPlaceholder: "Tu API key (opcional)",
+    lightMode: "☀️ Modo claro",
+    darkMode: "🌙 Modo oscuro",
+    changePassword: "Cambiar contraseña",
+    noEmailTitle: "Sin correo de recuperación",
+    noEmailBody: "Agrégalo para no perder el acceso.",
+    addEmail: "Agregar correo",
+  },
+
   // ── Práctica ─────────────────────────────────────────────────────────────────
   practice: {
     title: "Sala de Práctica",
@@ -138,6 +157,8 @@ const es = {
     hideChat: "Ocultar chat KatIA",
     question: "Pregunta",
     topicEloLabel: "ELO en este tema",
+    eloNotCounted:
+      "Esta respuesta no cuenta para tu ELO: llegó en menos de 3 segundos o después de 10 minutos. Tómate tu tiempo para leer la pregunta.",
     topicEloNote: "El ELO global del header promedia todos los temas; aquí ves solo el de este tema.",
     feedbackCorrect: "✅ ¡Correcto!",
     feedbackWrong: "❌ Incorrecto",

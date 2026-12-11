@@ -25,6 +25,8 @@ const en: TranslationKeys = {
 
   // ── Console shell (student and teacher) ──────────────────────────────────────
   shell: {
+    studentTag: "ELO engine · Student",
+    teacherTag: "ELO engine · Teacher console",
     studentPractice: "Practice",
     studentCourses: "Subjects",
     studentProgress: "Progress",
@@ -113,6 +115,23 @@ const en: TranslationKeys = {
     moreThan9: "more than 9",
   },
 
+  // ── Admin console (shell) ───────────────────────────────────────────────────
+  adminShell: {
+    tag: "ELO engine · Administration",
+    role: "Administrator",
+    closeMenu: "Close menu",
+    aiKey: "Key",
+    aiKeyOwn: "Yours",
+    aiKeySystem: "System's",
+    aiKeyPlaceholder: "Your API key (optional)",
+    lightMode: "☀️ Light mode",
+    darkMode: "🌙 Dark mode",
+    changePassword: "Change password",
+    noEmailTitle: "No recovery email",
+    noEmailBody: "Add one so you don't lose access.",
+    addEmail: "Add email",
+  },
+
   // ── Practice ─────────────────────────────────────────────────────────────────
   practice: {
     title: "Practice Room",
@@ -140,6 +159,8 @@ const en: TranslationKeys = {
     hideChat: "Hide KatIA chat",
     question: "Question",
     topicEloLabel: "ELO in this topic",
+    eloNotCounted:
+      "This answer doesn't count toward your ELO: it came in under 3 seconds or after 10 minutes. Take your time to read the question.",
     topicEloNote: "The global ELO in the header averages every topic; this only shows this topic's ELO.",
     feedbackCorrect: "✅ Correct!",
     feedbackWrong: "❌ Incorrect",

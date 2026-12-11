@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-09",
+  "branch": "codex/008-constructor-delivery-2",
+  "olympiad_delivery_commit": "1a8e6a874339c1efe4790272833662ae6016fef2",
+  "scope": "Complete encargo 05 as source JSON for future lessons. No application, published bank, spec, checker or test changes.",
+  "state": "Complete source submission; planner review and lesson integration pending",
+  "total_questions": 44,
+  "files": 11,
+  "named_errors": 88,
+  "hints": 132,
+  "by_grade": {
+    "10": 28,
+    "11": 16
+  },
+  "variants": {
+    "conic": 15,
+    "point": 3,
+    "curve": 13,
+    "model": 5,
+    "derivative": 4,
+    "tangent": 4
+  },
+  "coverage": [
+    {
+      "file": "items/source/graficas_10_11/circunferencia.json",
+      "grade": 10,
+      "subtopic": "circunferencia",
+      "count": 4,
+      "named_errors": 8,
+      "sha256": "897f32e4da42f5619faf4ed0ddafe8cb7a93e63915c25456716aa53d2f20f071"
+    },
+    {
+      "file": "items/source/graficas_10_11/elipse.json",
+      "grade": 10,
+      "subtopic": "elipse",
+      "count": 4,
+      "named_errors": 8,
+      "sha256": "584ee0edf4f99baafecd59b4c05eec195b3815b71d63d0301b1224241f755956"
+    },
+    {
+      "file": "items/source/graficas_10_11/exponencial_logaritmica.json",
+      "grade": 11,
+      "subtopic": "exponencial y logarítmica",
+      "count": 4,
+      "named_errors": 8,
+      "sha256": "b9c55df24c0bd8c9a2369a7b5a3edd89d95726354ed062583a7d5fd951f76073"
+    },
+    {
+      "file": "items/source/graficas_10_11/grafica_de_la_derivada.json",
+      "grade": 11,
+      "subtopic": "gráfica a partir de la derivada",
+      "count": 4,
+      "named_errors": 8,
+      "sha256": "9866dbf7f789e32288d8fce98197eb5cc1c53b8c598dd3476d31c1b89fa3ace9"
+    },
+    {
+      "file": "items/source/graficas_10_11/graficas_trigonometricas.json",
+      "grade": 10,
+      "subtopic": "gráficas y transformaciones",
+      "count": 4,
+      "named_errors": 8,
+      "sha256": "c0f4d6323d80fc8ed566d74415d5f6774cc8af452f4cfb9e91d6c95bf5c809d6"
+    },
+    {
+      "file": "items/source/graficas_10_11/hiperbola.json",
+      "grade": 10,
+      "subtopic": "hipérbola",
+      "count": 4,
+      "named_errors": 8,
+      "sha256": "22919739077bfed0b7d125c23ef0fe8d4c8c0e6fb6c0551e369a8df99bb04ead"
+    },
+    {
+      "file": "items/source/graficas_10_11/la_recta.json",
+      "grade": 10,
+      "subtopic": "la recta",
+      "count": 4,
+      "named_errors": 8,
+      "sha256": "1a412954a5c584b1598a8ceb77da178b5dfa1228bb7a0dcc493b426ef4c064ad"
+    },
+    {
+      "file": "items/source/graficas_10_11/modelacion_periodica.json",
+      "grade": 10,
+      "subtopic": "modelación de fenómenos periódicos",
+      "count": 4,
+      "named_errors": 8,
+      "sha256": "667c192fa91a29e86d0692837ca660dd216a1e225b2a637f9b15006b500a51b0"
+    },
+    {
+      "file": "items/source/graficas_10_11/parabola.json",
+      "grade": 10,
+      "subtopic": "parábola",
+      "count": 4,
+      "named_errors": 8,
+      "sha256": "8c537287548ca07001e4c2dc49d43c22ec7c56db1f5e95a1246cf12ec158f8e4"
+    },
+    {
+      "file": "items/source/graficas_10_11/recta_tangente.json",
+      "grade": 11,
+      "subtopic": "definición y recta tangente",
+      "count": 4,
+      "named_errors": 8,
+      "sha256": "ce10e78f083257a49bf58867172649af5d0c7438cdeee37176779711a7a4198d"
+    },
+    {
+      "file": "items/source/graficas_10_11/transformaciones_de_graficas.json",
+      "grade": 11,
+      "subtopic": "transformaciones de gráficas",
+      "count": 4,
+      "named_errors": 8,
+      "sha256": "970ae46591a940e85569b7a56efe1b65dfd7d72672eae84af26448a8e285898e"
+    }
+  ],
+  "original_checker": "OK (completo): 44 preguntas",
+  "original_checker_sha256": "6001e7cd080f01516c31b22b3ace5427377f69a917c7a8baaf1539e995d3c7de",
+  "unchanged_grading_engine_sha256": "1a736ad3ec3d0b94ed5c3aaf9fda851fd382518635903f5f6a4a166ee7385cdc",
+  "mathematical_verification": [
+    "All 44 references independently checked from equations, point geometry or symbolic derivatives, rather than only comparing the grading reference with itself.",
+    "Curve and model references checked against independently interpreted expressions and every measurement; model RMS residuals remain within their declared tolerances.",
+    "All 88 named answers round-trip through the actual answer formatter, parser and grader, are graded wrong, and return their intended misconception and feedback keys.",
+    "Every named answer lies on its controls grid; all named conic handles remain inside the view.",
+    "Initial values mirror frontend plane.ts and every initial state is graded wrong.",
+    "All allowed alternative sine/cosine frequencies and phases were checked using fitted amplitude/level candidates. Denser measurements prevent a different frequency from passing through sampled-point aliasing.",
+    "All views have no more than 12 divisions per axis; the last parabola view was tightened to separate its focus and vertex more clearly.",
+    "Strict KaTeX parses all 85 mathematical expressions in prompts, hints and feedback.",
+    "All 44 reference graphs visually inspected in 11 native mathematical preview sheets. This is a content preview, not a live browser interaction test.",
+    "Byte-identical copies of the original checker, common helper and grading engine pass on each cumulative four-question commit snapshot."
+  ],
+  "tests": {
+    "graph_regressions": {
+      "command": "ADMIN_PASSWORD=testadmin123 PYTHONUTF8=1 python -m pytest tests/unit/domain/test_spec003_g1_graph.py tests/unit/domain/test_spec003_g2_graph.py tests/integration/test_spec003_g1_graph.py tests/integration/test_spec003_g2_graph.py -q",
+      "passed": 69,
+      "skipped": 7,
+      "failed": 0
+    },
+    "bank_validation": "PASS; published banks unchanged",
+    "epa8_generator_check": "PASS",
+    "olympiad_generator_check": "PASS",
+    "saber11_generator_check": "PASS",
+    "black": "PASS; 443 unchanged files",
+    "flake8": "PASS; E9,F63,F7,F82",
+    "full_suite": {
+      "passed": 2748,
+      "skipped": 685,
+      "failed": 1,
+      "failure": "tests/integration/test_spec006_lt_load_rehearsal.py::test_spec006_lt_the_local_mode_runs_on_its_own_server",
+      "details": "The unchanged local load rehearsal reported health p95 2.581 s > 1.0 s; all 3 students submitted. Same failure documented in previous deliveries. No out-of-scope runtime or threshold changes."
+    },
+    "limitation": "The full application suite is not green. Source validators and graph-specific regression checks pass."
+  },
+  "untouched": [
+    "Implementacion/encargos/",
+    "src/",
+    "api/",
+    "frontend/",
+    "tests/",
+    "scripts/",
+    "items/bank/",
+    "items/id_manifest.json"
+  ],
+  "other_assignments": {
+    "encargo_04": "230 source questions complete, original --final checker passes",
+    "encargo_03": "90 source questions complete, original --final checker passes",
+    "saber11": "First 60-question batch already accepted; subsequent batches remain part of the planner queue."
+  }
+}

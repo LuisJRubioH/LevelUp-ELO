@@ -1,0 +1,256 @@
+{
+  "items": [
+    {
+      "topic": "Conjuntos y cuantificadores",
+      "subtopic": "operaciones con conjuntos",
+      "content": "Si $A=\\{1,2,3,4\\}$ y $B=\\{3,4,5\\}$, ¿cuál es $A\\setminus B$?",
+      "options": [
+        "$\\{1,2\\}$",
+        "$\\{5\\}$",
+        "$\\{3,4\\}$",
+        "$\\{1,2,5\\}$"
+      ],
+      "correct_option": "$\\{1,2\\}$",
+      "difficulty": 650,
+      "demanda": "rutina",
+      "distractores": {
+        "$\\{5\\}$": "calcula $B\\setminus A$",
+        "$\\{3,4\\}$": "calcula la intersección",
+        "$\\{1,2,5\\}$": "calcula la diferencia simétrica"
+      },
+      "solucion": "$A\\setminus B$ son los elementos de $A$ que no están en $B$: 1 y 2.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Conjuntos y cuantificadores",
+      "subtopic": "operaciones con conjuntos",
+      "content": "En un curso de 40 estudiantes, 25 juegan fútbol, 18 juegan baloncesto y 7 no juegan ninguno de los dos. ¿Cuántos juegan ambos?",
+      "options": [
+        "33",
+        "10",
+        "3",
+        "43"
+      ],
+      "correct_option": "10",
+      "difficulty": 800,
+      "demanda": "modelacion",
+      "distractores": {
+        "3": "olvida a los que no juegan nada",
+        "43": "suma los dos grupos",
+        "33": "da los que juegan al menos uno"
+      },
+      "solucion": "Juegan al menos uno $40-7=33$; por inclusión y exclusión, $25+18-x=33$, $x=10$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Conjuntos y cuantificadores",
+      "subtopic": "cuantificadores y negación",
+      "content": "¿Cuál es la negación de «Para todo real $x$ existe un real $y$ tal que $y>x$»?",
+      "options": [
+        "Existen $x$ y $y$ tales que $y\\le x$",
+        "Para todo $x$ y todo $y$, $y<x$",
+        "Existe un real $x$ tal que para todo real $y$, $y\\le x$",
+        "Para todo $x$ existe $y$ tal que $y\\le x$"
+      ],
+      "correct_option": "Existe un real $x$ tal que para todo real $y$, $y\\le x$",
+      "difficulty": 900,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Para todo $x$ existe $y$ tal que $y\\le x$": "niega solo la parte final",
+        "Existen $x$ y $y$ tales que $y\\le x$": "cambia los dos cuantificadores por «existe»",
+        "Para todo $x$ y todo $y$, $y<x$": "cambia los dos por «para todo» y niega mal"
+      },
+      "solucion": "$\\lnot\\forall x\\,\\exists y\\,(y>x)\\equiv\\exists x\\,\\forall y\\,(y\\le x)$: cada cuantificador cambia y se niega lo de adentro.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Conjuntos y cuantificadores",
+      "subtopic": "cuantificadores y negación",
+      "content": "¿Cuál afirmación sobre los números enteros es verdadera?",
+      "options": [
+        "Para todo entero $n$, $n^2>n$",
+        "Para todo entero $n$ existe un entero $m$ con $nm=1$",
+        "Existe un entero $n$ tal que $n^2=2$",
+        "Existe un entero $n$ tal que $n^2=n$"
+      ],
+      "correct_option": "Existe un entero $n$ tal que $n^2=n$",
+      "difficulty": 1050,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Para todo entero $n$, $n^2>n$": "no prueba con $n=0$ o $n=1$",
+        "Para todo entero $n$ existe un entero $m$ con $nm=1$": "supone inversos multiplicativos en los enteros",
+        "Existe un entero $n$ tal que $n^2=2$": "olvida que $\\sqrt2$ no es entero"
+      },
+      "solucion": "$n=0$ y $n=1$ cumplen $n^2=n$. Los otros fallan: $0^2=0$; $2m=1$ no tiene solución entera; $\\sqrt2\\notin\\mathbb Z$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Conjuntos y cuantificadores",
+      "subtopic": "operaciones con conjuntos",
+      "content": "Una heladería ofrece 5 sabores y cada cliente pide un grupo de al menos 2 sabores distintos (el orden no importa). ¿Cuántos pedidos distintos son posibles?",
+      "options": [
+        "26",
+        "32",
+        "10",
+        "31"
+      ],
+      "correct_option": "26",
+      "difficulty": 1200,
+      "demanda": "modelacion",
+      "distractores": {
+        "32": "cuenta todos los subconjuntos, incluidos el vacío y los de un sabor",
+        "10": "cuenta solo los pedidos de 2 sabores",
+        "31": "descuenta solo el vacío"
+      },
+      "solucion": "Subconjuntos de 5 sabores: $2^5=32$; se quitan el vacío y los 5 de un solo sabor: $32-1-5=26$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Conjuntos y cuantificadores",
+      "subtopic": "operaciones con conjuntos",
+      "content": "¿A cuál expresión es siempre igual $A\\setminus(B\\cup C)$?",
+      "options": [
+        "$A\\cap B\\cap C$",
+        "$(A\\setminus B)\\cap(A\\setminus C)$",
+        "$(A\\setminus B)\\cup(A\\setminus C)$",
+        "$(A\\setminus B)\\cup C$"
+      ],
+      "correct_option": "$(A\\setminus B)\\cap(A\\setminus C)$",
+      "difficulty": 1300,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$(A\\setminus B)\\cup(A\\setminus C)$": "cambia la unión por unión, sin aplicar De Morgan",
+        "$(A\\setminus B)\\cup C$": "reparte la diferencia solo sobre $B$",
+        "$A\\cap B\\cap C$": "confunde diferencia con intersección"
+      },
+      "solucion": "Un elemento está en $A\\setminus(B\\cup C)$ si está en $A$ y no está ni en $B$ ni en $C$: está en $A\\setminus B$ y en $A\\setminus C$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Estrategia e invariantes",
+      "subtopic": "invariantes y paridad",
+      "content": "Se suman 2027 números impares. ¿El resultado es par o impar?",
+      "options": [
+        "Depende de cuáles números sean",
+        "Par, porque 2027 es primo",
+        "Impar, porque se suman una cantidad impar de impares",
+        "Par, porque impar más impar es par"
+      ],
+      "correct_option": "Impar, porque se suman una cantidad impar de impares",
+      "difficulty": 700,
+      "demanda": "rutina",
+      "distractores": {
+        "Par, porque impar más impar es par": "aplica la regla de dos sumandos a todos",
+        "Depende de cuáles números sean": "no ve que la paridad solo depende de la cantidad",
+        "Par, porque 2027 es primo": "usa una propiedad que no tiene que ver"
+      },
+      "solucion": "Cada impar aporta un 1 a la paridad: la suma tiene la paridad de 2027, que es impar.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Estrategia e invariantes",
+      "subtopic": "juegos y estrategia",
+      "content": "Hay 10 fichas en la mesa. Por turnos, cada jugador quita 1 o 2 fichas, y gana quien quita la última. Si tú empiezas, ¿cuántas fichas debes quitar para asegurar la victoria?",
+      "options": [
+        "2, para dejar 8",
+        "No se puede asegurar la victoria",
+        "Cualquier cantidad, porque el juego es de azar",
+        "1, para dejar 9, un múltiplo de 3"
+      ],
+      "correct_option": "1, para dejar 9, un múltiplo de 3",
+      "difficulty": 850,
+      "demanda": "interpretacion",
+      "distractores": {
+        "2, para dejar 8": "deja un número desde el que el rival gana",
+        "No se puede asegurar la victoria": "no busca las posiciones perdedoras",
+        "Cualquier cantidad, porque el juego es de azar": "no ve que el juego tiene estrategia"
+      },
+      "solucion": "Quien deja un múltiplo de 3 gana: si el rival quita 1 tú quitas 2, y al revés. De 10 se pasa a 9 quitando 1.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Estrategia e invariantes",
+      "subtopic": "invariantes y paridad",
+      "content": "Un ascensor solo tiene dos botones: «subir 7 pisos» y «bajar 5 pisos», y el edificio va del piso 0 al 11. Desde el piso 0, ¿cuál es el menor número de pulsaciones para llegar al piso 1?",
+      "options": [
+        "7",
+        "3",
+        "No se puede llegar",
+        "12"
+      ],
+      "correct_option": "7",
+      "difficulty": 1100,
+      "demanda": "modelacion",
+      "distractores": {
+        "3": "cuenta solo las subidas",
+        "No se puede llegar": "no prueba combinaciones de subidas y bajadas",
+        "12": "suma los dos números de los botones"
+      },
+      "solucion": "Con $s$ subidas y $b$ bajadas, $7s-5b=1$; la solución más pequeña es $s=3$, $b=4$: 0, 7, 2, 9, 4, 11, 6, 1.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Estrategia e invariantes",
+      "subtopic": "invariantes y paridad",
+      "content": "A un tablero de ajedrez de 8×8 se le quitan dos esquinas opuestas. ¿Se pueden cubrir las 62 casillas restantes con 31 fichas de dominó de 2×1?",
+      "options": [
+        "Sí, porque cada fila sigue teniendo un número par de casillas",
+        "No: las esquinas opuestas son del mismo color, quedan 30 de un color y 32 del otro, y cada ficha cubre una de cada color",
+        "Sí, porque 62 es par",
+        "No, porque 62 no es múltiplo de 4"
+      ],
+      "correct_option": "No: las esquinas opuestas son del mismo color, quedan 30 de un color y 32 del otro, y cada ficha cubre una de cada color",
+      "difficulty": 1150,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Sí, porque 62 es par": "cree que basta con que el número de casillas sea par",
+        "No, porque 62 no es múltiplo de 4": "usa una condición que no tiene que ver",
+        "Sí, porque cada fila sigue teniendo un número par de casillas": "afirma algo falso: dos filas quedan con 7"
+      },
+      "solucion": "Cada dominó tapa una casilla blanca y una negra; 31 fichas taparían 31 y 31, pero quedan 30 y 32.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Estrategia e invariantes",
+      "subtopic": "invariantes y paridad",
+      "content": "En la pizarra están los números 1, 2, …, 10. En cada paso se borran dos números $a$ y $b$ y se escribe $a+b-1$. Al final queda un solo número. ¿Cuál?",
+      "options": [
+        "45",
+        "37",
+        "46",
+        "55"
+      ],
+      "correct_option": "46",
+      "difficulty": 1300,
+      "demanda": "rutina",
+      "distractores": {
+        "55": "no ve que la suma baja 1 en cada paso",
+        "45": "resta 10 pasos en lugar de 9",
+        "37": "resta 2 en cada paso"
+      },
+      "solucion": "La suma total baja exactamente 1 en cada paso. De 10 números a 1 hay 9 pasos: $55-9=46$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Estrategia e invariantes",
+      "subtopic": "juegos y estrategia",
+      "content": "Dos jugadores colocan por turnos monedas iguales sobre una mesa redonda, sin encimarlas. Pierde quien no pueda colocar una. ¿Quién puede asegurar la victoria y cómo?",
+      "options": [
+        "El segundo: copia simétricamente cada jugada del primero",
+        "Ninguno: depende del tamaño de la mesa",
+        "El primero: pone siempre la moneda lo más lejos posible del centro",
+        "El primero: pone una moneda en el centro y luego copia cada jugada en el punto simétrico respecto al centro"
+      ],
+      "correct_option": "El primero: pone una moneda en el centro y luego copia cada jugada en el punto simétrico respecto al centro",
+      "difficulty": 1450,
+      "demanda": "argumentacion",
+      "distractores": {
+        "El segundo: copia simétricamente cada jugada del primero": "no ve que la copia falla en el centro",
+        "Ninguno: depende del tamaño de la mesa": "no busca una estrategia general",
+        "El primero: pone siempre la moneda lo más lejos posible del centro": "describe una jugada sin argumento de que gana"
+      },
+      "solucion": "Tras la moneda central, si el rival puede colocar en un punto, el simétrico está libre (la mesa es simétrica y el centro ya está ocupado): el primero siempre tiene jugada.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    }
+  ]
+}

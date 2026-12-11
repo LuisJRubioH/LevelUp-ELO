@@ -35,7 +35,17 @@ interface Laid extends MapNode {
 }
 
 function shortTopic(t: string): string {
-  return t.length > 26 ? t.slice(0, 24) + "…" : t;
+  if (t.length <= 26) return t;
+  // «Tema · Intermedio»: se acorta el tema y el nivel queda entero; si no, dos pasos
+  // seguidos del mismo tema se ven iguales («Residuos y cifras · Inte…»).
+  const cut = t.lastIndexOf(" · ");
+  if (cut > 0) {
+    const level = t.slice(cut);
+    const room = Math.max(8, 25 - level.length);
+    const topic = t.slice(0, cut);
+    return (topic.length > room ? topic.slice(0, room - 1).replace(/[\s,;]+$/, "") + "…" : topic) + level;
+  }
+  return t.slice(0, 24) + "…";
 }
 
 /** Quita el prefijo redundante del nombre del curso ("Aritmética Básica · Fundamentos" → "Fundamentos"). */
