@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-10",
+  "base_commit": "981fbbdc34cc8b2acac69b067fe73912e87a7a9d",
+  "supersedes": "94d8cd2739faf63cc64c5db597fdb17a0c539eed: the earlier 205-record proposal predates the merged encargo-07 schema and ordered rules. This submission excludes retired trig92 and carries exactly the five prescribed fields.",
+  "records": 204,
+  "counts": {
+    "rutina": 172,
+    "modelacion": 25,
+    "argumentacion": 5,
+    "interpretacion": 2
+  },
+  "doubts": [
+    {
+      "id": "trig84",
+      "banco": "trigonometria",
+      "tema": "Triángulo rectángulo",
+      "demanda": "modelacion",
+      "duda": "ERROR: The 500 m distance is not explicitly identified as horizontal distance or line of sight; the two readings produce different heights. Demand remains modeling."
+    },
+    {
+      "id": "PC11-cd_q53",
+      "banco": "precalculo_calculo",
+      "tema": "Funciones",
+      "demanda": "interpretacion",
+      "duda": "Rule 3 supports reading the vertex from the supplied graph description/formula; rule 4 supports routine recognition of vertex form. Interpretation is proposed."
+    },
+    {
+      "id": "PC11-q90",
+      "banco": "precalculo_calculo",
+      "tema": "La derivada",
+      "demanda": "rutina",
+      "duda": "The prompt recalls the differentiability-implies-continuity theorem (rule 4), while its options are assertions (rule 1). Routine recall is proposed."
+    },
+    {
+      "id": "PC11-q93",
+      "banco": "precalculo_calculo",
+      "tema": "Límites y continuidad",
+      "demanda": "rutina",
+      "duda": "The prompt recalls closure of continuity under products (rule 4), while its options are assertions (rule 1). Routine recall is proposed."
+    },
+    {
+      "id": "PC11-q117",
+      "banco": "precalculo_calculo",
+      "tema": "Aplicaciones de la derivada",
+      "demanda": "modelacion",
+      "duda": "ERROR: Options -3/4 m/s and -6/8 m/s are equivalent, giving two correct options. Demand remains modeling."
+    },
+    {
+      "id": "PC11-q126",
+      "banco": "precalculo_calculo",
+      "tema": "Aplicaciones de la derivada",
+      "demanda": "modelacion",
+      "duda": "Constructing the constrained product objective supports modeling, but the context consists of abstract numbers rather than a physical object or measurement; routine optimization is also possible."
+    },
+    {
+      "id": "PC11-q135",
+      "banco": "precalculo_calculo",
+      "tema": "Aplicaciones de la derivada",
+      "demanda": "argumentacion",
+      "duda": "The options are assertions (rule 1), but the task can also be read as interpreting a positive derivative (rule 3) or recalling its theorem (rule 4). Argumentation is proposed by rule order."
+    },
+    {
+      "id": "PC11-q136",
+      "banco": "precalculo_calculo",
+      "tema": "Aplicaciones de la derivada",
+      "demanda": "argumentacion",
+      "duda": "The options are assertions (rule 1), but the task can also be read as interpreting a negative second derivative (rule 3) or recalling its theorem (rule 4). Argumentation is proposed by rule order."
+    }
+  ],
+  "content_errors": 2,
+  "rule_boundary_doubts": 6,
+  "changes_from_earlier_proposal": [
+    {
+      "id": "PC11-q39",
+      "before": "rutina",
+      "after": "argumentacion"
+    },
+    {
+      "id": "PC11-q89",
+      "before": "rutina",
+      "after": "argumentacion"
+    },
+    {
+      "id": "PC11-q114",
+      "before": "rutina",
+      "after": "modelacion"
+    },
+    {
+      "id": "PC11-q132",
+      "before": "interpretacion",
+      "after": "rutina"
+    },
+    {
+      "id": "PC11-q135",
+      "before": "interpretacion",
+      "after": "argumentacion"
+    },
+    {
+      "id": "PC11-q136",
+      "before": "interpretacion",
+      "after": "argumentacion"
+    },
+    {
+      "id": "PC11-q137",
+      "before": "rutina",
+      "after": "modelacion"
+    }
+  ],
+  "payload_sha256_lf": "d8f988fa403d27ae4f05c2b0a11c003ace7e3594165f190d1a2042a735c10ffa",
+  "branch": "codex/008-constructor-priority2",
+  "state": "Complete encargo-07 source submission; eight marked cases await planner review and no published demand tags were changed.",
+  "source": "items/source/mapa_10_11/demanda_existentes.json",
+  "format": "UTF-8, indent=1, LF; exactly id, banco, tema, demanda, duda in bank order. Retired trig92 is excluded.",
+  "rules": "Apply the four ordered rules in the merged encargo 07. The seven label changes from the earlier proposal reflect those rules; remaining conflicts and source errors stay in duda.",
+  "original_checker_sha256_git_blob": "e5408396f2aa6b13d8e6eb7421d7f94d1b11363ad7385600d5f09a1768b7a696",
+  "original_checker_output": "Triángulo rectángulo: rutina 22, interpretacion 0, modelacion 14, argumentacion 0\nÁngulos y su medida: rutina 12, interpretacion 0, modelacion 0, argumentacion 0\nFunciones trigonométricas: rutina 26, interpretacion 0, modelacion 0, argumentacion 0\nIdentidades y ecuaciones trigonométricas: rutina 24, interpretacion 0, modelacion 0, argumentacion 0\nTriángulos oblicuángulos: rutina 5, interpretacion 0, modelacion 0, argumentacion 0\nLa derivada: rutina 26, interpretacion 1, modelacion 0, argumentacion 1\nAplicaciones de la derivada: rutina 12, interpretacion 0, modelacion 11, argumentacion 2\nFunciones: rutina 24, interpretacion 1, modelacion 0, argumentacion 0\nLímites y continuidad: rutina 21, interpretacion 0, modelacion 0, argumentacion 2\nOK (completo): 204 de 204 ítems, 8 con duda",
+  "verification_context": "Combined final verification, including full pytest and all source checks, is recorded in constructor-delivery-09.json. The local sidecar and this submission supersede the earlier 205-record proposal on codex/008-constructor-demand.",
+  "planner_next_step": "Resolve the six rule-boundary cases and two ERROR findings, then integrate the approved labels through the planner workflow."
+}

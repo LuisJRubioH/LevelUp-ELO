@@ -1,0 +1,1430 @@
+[
+ {
+  "id": "trig1",
+  "banco": "trigonometria",
+  "tema": "Triángulo rectángulo",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig2",
+  "banco": "trigonometria",
+  "tema": "Triángulo rectángulo",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig3",
+  "banco": "trigonometria",
+  "tema": "Triángulo rectángulo",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig4",
+  "banco": "trigonometria",
+  "tema": "Triángulo rectángulo",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig5",
+  "banco": "trigonometria",
+  "tema": "Triángulo rectángulo",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig6",
+  "banco": "trigonometria",
+  "tema": "Triángulo rectángulo",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig7",
+  "banco": "trigonometria",
+  "tema": "Triángulo rectángulo",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig8",
+  "banco": "trigonometria",
+  "tema": "Triángulo rectángulo",
+  "demanda": "modelacion",
+  "duda": null
+ },
+ {
+  "id": "trig9",
+  "banco": "trigonometria",
+  "tema": "Ángulos y su medida",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig10",
+  "banco": "trigonometria",
+  "tema": "Funciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig11",
+  "banco": "trigonometria",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig12",
+  "banco": "trigonometria",
+  "tema": "Triángulo rectángulo",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig13",
+  "banco": "trigonometria",
+  "tema": "Triángulo rectángulo",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig14",
+  "banco": "trigonometria",
+  "tema": "Triángulo rectángulo",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig15",
+  "banco": "trigonometria",
+  "tema": "Funciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig16",
+  "banco": "trigonometria",
+  "tema": "Ángulos y su medida",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig17",
+  "banco": "trigonometria",
+  "tema": "Triángulo rectángulo",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig18",
+  "banco": "trigonometria",
+  "tema": "Triángulo rectángulo",
+  "demanda": "modelacion",
+  "duda": null
+ },
+ {
+  "id": "trig19",
+  "banco": "trigonometria",
+  "tema": "Triángulo rectángulo",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig20",
+  "banco": "trigonometria",
+  "tema": "Funciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig21",
+  "banco": "trigonometria",
+  "tema": "Triángulo rectángulo",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig22",
+  "banco": "trigonometria",
+  "tema": "Triángulo rectángulo",
+  "demanda": "modelacion",
+  "duda": null
+ },
+ {
+  "id": "trig23",
+  "banco": "trigonometria",
+  "tema": "Ángulos y su medida",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig24",
+  "banco": "trigonometria",
+  "tema": "Funciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig25",
+  "banco": "trigonometria",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig26",
+  "banco": "trigonometria",
+  "tema": "Triángulo rectángulo",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig27",
+  "banco": "trigonometria",
+  "tema": "Ángulos y su medida",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig28",
+  "banco": "trigonometria",
+  "tema": "Funciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig29",
+  "banco": "trigonometria",
+  "tema": "Triángulo rectángulo",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig30",
+  "banco": "trigonometria",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig31",
+  "banco": "trigonometria",
+  "tema": "Triángulo rectángulo",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig32",
+  "banco": "trigonometria",
+  "tema": "Funciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig33",
+  "banco": "trigonometria",
+  "tema": "Triángulo rectángulo",
+  "demanda": "modelacion",
+  "duda": null
+ },
+ {
+  "id": "trig34",
+  "banco": "trigonometria",
+  "tema": "Ángulos y su medida",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig35",
+  "banco": "trigonometria",
+  "tema": "Funciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig36",
+  "banco": "trigonometria",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig37",
+  "banco": "trigonometria",
+  "tema": "Funciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig38",
+  "banco": "trigonometria",
+  "tema": "Triángulo rectángulo",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig39",
+  "banco": "trigonometria",
+  "tema": "Triángulo rectángulo",
+  "demanda": "modelacion",
+  "duda": null
+ },
+ {
+  "id": "trig40",
+  "banco": "trigonometria",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig41",
+  "banco": "trigonometria",
+  "tema": "Triángulo rectángulo",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig42",
+  "banco": "trigonometria",
+  "tema": "Funciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig43",
+  "banco": "trigonometria",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig44",
+  "banco": "trigonometria",
+  "tema": "Triángulos oblicuángulos",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig45",
+  "banco": "trigonometria",
+  "tema": "Ángulos y su medida",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig46",
+  "banco": "trigonometria",
+  "tema": "Funciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig47",
+  "banco": "trigonometria",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig48",
+  "banco": "trigonometria",
+  "tema": "Triángulo rectángulo",
+  "demanda": "modelacion",
+  "duda": null
+ },
+ {
+  "id": "trig49",
+  "banco": "trigonometria",
+  "tema": "Triángulo rectángulo",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig50",
+  "banco": "trigonometria",
+  "tema": "Funciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig51",
+  "banco": "trigonometria",
+  "tema": "Triángulo rectángulo",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig52",
+  "banco": "trigonometria",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig53",
+  "banco": "trigonometria",
+  "tema": "Funciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig54",
+  "banco": "trigonometria",
+  "tema": "Triángulo rectángulo",
+  "demanda": "modelacion",
+  "duda": null
+ },
+ {
+  "id": "trig55",
+  "banco": "trigonometria",
+  "tema": "Ángulos y su medida",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig56",
+  "banco": "trigonometria",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig57",
+  "banco": "trigonometria",
+  "tema": "Triángulo rectángulo",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig58",
+  "banco": "trigonometria",
+  "tema": "Funciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig59",
+  "banco": "trigonometria",
+  "tema": "Triángulo rectángulo",
+  "demanda": "modelacion",
+  "duda": null
+ },
+ {
+  "id": "trig60",
+  "banco": "trigonometria",
+  "tema": "Funciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig61",
+  "banco": "trigonometria",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig62",
+  "banco": "trigonometria",
+  "tema": "Triángulos oblicuángulos",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig63",
+  "banco": "trigonometria",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig64",
+  "banco": "trigonometria",
+  "tema": "Funciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig65",
+  "banco": "trigonometria",
+  "tema": "Triángulo rectángulo",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig66",
+  "banco": "trigonometria",
+  "tema": "Funciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig67",
+  "banco": "trigonometria",
+  "tema": "Triángulo rectángulo",
+  "demanda": "modelacion",
+  "duda": null
+ },
+ {
+  "id": "trig68",
+  "banco": "trigonometria",
+  "tema": "Ángulos y su medida",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig69",
+  "banco": "trigonometria",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig70",
+  "banco": "trigonometria",
+  "tema": "Funciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig71",
+  "banco": "trigonometria",
+  "tema": "Triángulos oblicuángulos",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig72",
+  "banco": "trigonometria",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig73",
+  "banco": "trigonometria",
+  "tema": "Funciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig74",
+  "banco": "trigonometria",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig75",
+  "banco": "trigonometria",
+  "tema": "Triángulo rectángulo",
+  "demanda": "modelacion",
+  "duda": null
+ },
+ {
+  "id": "trig76",
+  "banco": "trigonometria",
+  "tema": "Ángulos y su medida",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig77",
+  "banco": "trigonometria",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig78",
+  "banco": "trigonometria",
+  "tema": "Funciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig79",
+  "banco": "trigonometria",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig80",
+  "banco": "trigonometria",
+  "tema": "Triángulo rectángulo",
+  "demanda": "modelacion",
+  "duda": null
+ },
+ {
+  "id": "trig81",
+  "banco": "trigonometria",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig82",
+  "banco": "trigonometria",
+  "tema": "Funciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig83",
+  "banco": "trigonometria",
+  "tema": "Funciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig84",
+  "banco": "trigonometria",
+  "tema": "Triángulo rectángulo",
+  "demanda": "modelacion",
+  "duda": "ERROR: The 500 m distance is not explicitly identified as horizontal distance or line of sight; the two readings produce different heights. Demand remains modeling."
+ },
+ {
+  "id": "trig85",
+  "banco": "trigonometria",
+  "tema": "Ángulos y su medida",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig86",
+  "banco": "trigonometria",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig87",
+  "banco": "trigonometria",
+  "tema": "Funciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig88",
+  "banco": "trigonometria",
+  "tema": "Triángulos oblicuángulos",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig89",
+  "banco": "trigonometria",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig90",
+  "banco": "trigonometria",
+  "tema": "Funciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig91",
+  "banco": "trigonometria",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig93",
+  "banco": "trigonometria",
+  "tema": "Ángulos y su medida",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig94",
+  "banco": "trigonometria",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig95",
+  "banco": "trigonometria",
+  "tema": "Funciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig96",
+  "banco": "trigonometria",
+  "tema": "Funciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig97",
+  "banco": "trigonometria",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig98",
+  "banco": "trigonometria",
+  "tema": "Triángulo rectángulo",
+  "demanda": "modelacion",
+  "duda": null
+ },
+ {
+  "id": "trig99",
+  "banco": "trigonometria",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig100",
+  "banco": "trigonometria",
+  "tema": "Triángulos oblicuángulos",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig101",
+  "banco": "trigonometria",
+  "tema": "Ángulos y su medida",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig102",
+  "banco": "trigonometria",
+  "tema": "Identidades y ecuaciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig103",
+  "banco": "trigonometria",
+  "tema": "Funciones trigonométricas",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "trig104",
+  "banco": "trigonometria",
+  "tema": "Triángulo rectángulo",
+  "demanda": "modelacion",
+  "duda": null
+ },
+ {
+  "id": "PC11-q21",
+  "banco": "precalculo_calculo",
+  "tema": "La derivada",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q22",
+  "banco": "precalculo_calculo",
+  "tema": "La derivada",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q23",
+  "banco": "precalculo_calculo",
+  "tema": "La derivada",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q24",
+  "banco": "precalculo_calculo",
+  "tema": "La derivada",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q25",
+  "banco": "precalculo_calculo",
+  "tema": "La derivada",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q26",
+  "banco": "precalculo_calculo",
+  "tema": "La derivada",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q29",
+  "banco": "precalculo_calculo",
+  "tema": "La derivada",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q30",
+  "banco": "precalculo_calculo",
+  "tema": "La derivada",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q32",
+  "banco": "precalculo_calculo",
+  "tema": "Aplicaciones de la derivada",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q35",
+  "banco": "precalculo_calculo",
+  "tema": "La derivada",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q37",
+  "banco": "precalculo_calculo",
+  "tema": "Aplicaciones de la derivada",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q39",
+  "banco": "precalculo_calculo",
+  "tema": "La derivada",
+  "demanda": "argumentacion",
+  "duda": null
+ },
+ {
+  "id": "PC11-cd_q41",
+  "banco": "precalculo_calculo",
+  "tema": "Funciones",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-cd_q42",
+  "banco": "precalculo_calculo",
+  "tema": "Funciones",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-cd_q43",
+  "banco": "precalculo_calculo",
+  "tema": "Funciones",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-cd_q44",
+  "banco": "precalculo_calculo",
+  "tema": "Funciones",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-cd_q45",
+  "banco": "precalculo_calculo",
+  "tema": "Funciones",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-cd_q46",
+  "banco": "precalculo_calculo",
+  "tema": "Funciones",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-cd_q47",
+  "banco": "precalculo_calculo",
+  "tema": "Límites y continuidad",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-cd_q48",
+  "banco": "precalculo_calculo",
+  "tema": "Funciones",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-cd_q49",
+  "banco": "precalculo_calculo",
+  "tema": "Funciones",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-cd_q50",
+  "banco": "precalculo_calculo",
+  "tema": "Funciones",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-cd_q51",
+  "banco": "precalculo_calculo",
+  "tema": "Funciones",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-cd_q52",
+  "banco": "precalculo_calculo",
+  "tema": "Funciones",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-cd_q53",
+  "banco": "precalculo_calculo",
+  "tema": "Funciones",
+  "demanda": "interpretacion",
+  "duda": "Rule 3 supports reading the vertex from the supplied graph description/formula; rule 4 supports routine recognition of vertex form. Interpretation is proposed."
+ },
+ {
+  "id": "PC11-cd_q54",
+  "banco": "precalculo_calculo",
+  "tema": "Límites y continuidad",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-cd_q55",
+  "banco": "precalculo_calculo",
+  "tema": "Funciones",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-cd_q56",
+  "banco": "precalculo_calculo",
+  "tema": "Funciones",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-cd_q57",
+  "banco": "precalculo_calculo",
+  "tema": "Funciones",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-cd_q58",
+  "banco": "precalculo_calculo",
+  "tema": "Funciones",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-cd_q59",
+  "banco": "precalculo_calculo",
+  "tema": "Funciones",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-cd_q60",
+  "banco": "precalculo_calculo",
+  "tema": "Funciones",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-cd_q61",
+  "banco": "precalculo_calculo",
+  "tema": "Funciones",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-cd_q62",
+  "banco": "precalculo_calculo",
+  "tema": "Funciones",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-cd_q63",
+  "banco": "precalculo_calculo",
+  "tema": "Funciones",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-cd_q64",
+  "banco": "precalculo_calculo",
+  "tema": "Funciones",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-cd_q65",
+  "banco": "precalculo_calculo",
+  "tema": "Funciones",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-cd_q66",
+  "banco": "precalculo_calculo",
+  "tema": "Funciones",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-cd_q67",
+  "banco": "precalculo_calculo",
+  "tema": "Funciones",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-cd_q68",
+  "banco": "precalculo_calculo",
+  "tema": "Límites y continuidad",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-cd_q69",
+  "banco": "precalculo_calculo",
+  "tema": "Límites y continuidad",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-cd_q70",
+  "banco": "precalculo_calculo",
+  "tema": "Límites y continuidad",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-cd_q71",
+  "banco": "precalculo_calculo",
+  "tema": "Límites y continuidad",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-cd_q72",
+  "banco": "precalculo_calculo",
+  "tema": "Límites y continuidad",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-cd_q73",
+  "banco": "precalculo_calculo",
+  "tema": "Límites y continuidad",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-cd_q74",
+  "banco": "precalculo_calculo",
+  "tema": "Límites y continuidad",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-cd_q75",
+  "banco": "precalculo_calculo",
+  "tema": "Límites y continuidad",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-cd_q76",
+  "banco": "precalculo_calculo",
+  "tema": "Límites y continuidad",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-cd_q77",
+  "banco": "precalculo_calculo",
+  "tema": "Límites y continuidad",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-cd_q78",
+  "banco": "precalculo_calculo",
+  "tema": "Límites y continuidad",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q81",
+  "banco": "precalculo_calculo",
+  "tema": "Límites y continuidad",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q83",
+  "banco": "precalculo_calculo",
+  "tema": "Límites y continuidad",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q84",
+  "banco": "precalculo_calculo",
+  "tema": "Límites y continuidad",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q86",
+  "banco": "precalculo_calculo",
+  "tema": "Límites y continuidad",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q87",
+  "banco": "precalculo_calculo",
+  "tema": "Límites y continuidad",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q88",
+  "banco": "precalculo_calculo",
+  "tema": "Límites y continuidad",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q89",
+  "banco": "precalculo_calculo",
+  "tema": "Límites y continuidad",
+  "demanda": "argumentacion",
+  "duda": null
+ },
+ {
+  "id": "PC11-q90",
+  "banco": "precalculo_calculo",
+  "tema": "La derivada",
+  "demanda": "rutina",
+  "duda": "The prompt recalls the differentiability-implies-continuity theorem (rule 4), while its options are assertions (rule 1). Routine recall is proposed."
+ },
+ {
+  "id": "PC11-q91",
+  "banco": "precalculo_calculo",
+  "tema": "Límites y continuidad",
+  "demanda": "argumentacion",
+  "duda": null
+ },
+ {
+  "id": "PC11-q92",
+  "banco": "precalculo_calculo",
+  "tema": "Límites y continuidad",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q93",
+  "banco": "precalculo_calculo",
+  "tema": "Límites y continuidad",
+  "demanda": "rutina",
+  "duda": "The prompt recalls closure of continuity under products (rule 4), while its options are assertions (rule 1). Routine recall is proposed."
+ },
+ {
+  "id": "PC11-q94",
+  "banco": "precalculo_calculo",
+  "tema": "La derivada",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q95",
+  "banco": "precalculo_calculo",
+  "tema": "La derivada",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q96",
+  "banco": "precalculo_calculo",
+  "tema": "La derivada",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q97",
+  "banco": "precalculo_calculo",
+  "tema": "La derivada",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q98",
+  "banco": "precalculo_calculo",
+  "tema": "La derivada",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q99",
+  "banco": "precalculo_calculo",
+  "tema": "La derivada",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q100",
+  "banco": "precalculo_calculo",
+  "tema": "La derivada",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q101",
+  "banco": "precalculo_calculo",
+  "tema": "La derivada",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q102",
+  "banco": "precalculo_calculo",
+  "tema": "La derivada",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q104",
+  "banco": "precalculo_calculo",
+  "tema": "La derivada",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q105",
+  "banco": "precalculo_calculo",
+  "tema": "La derivada",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q107",
+  "banco": "precalculo_calculo",
+  "tema": "La derivada",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q110",
+  "banco": "precalculo_calculo",
+  "tema": "La derivada",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q111",
+  "banco": "precalculo_calculo",
+  "tema": "La derivada",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q112",
+  "banco": "precalculo_calculo",
+  "tema": "La derivada",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q114",
+  "banco": "precalculo_calculo",
+  "tema": "Aplicaciones de la derivada",
+  "demanda": "modelacion",
+  "duda": null
+ },
+ {
+  "id": "PC11-q115",
+  "banco": "precalculo_calculo",
+  "tema": "Aplicaciones de la derivada",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q116",
+  "banco": "precalculo_calculo",
+  "tema": "Aplicaciones de la derivada",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q117",
+  "banco": "precalculo_calculo",
+  "tema": "Aplicaciones de la derivada",
+  "demanda": "modelacion",
+  "duda": "ERROR: Options -3/4 m/s and -6/8 m/s are equivalent, giving two correct options. Demand remains modeling."
+ },
+ {
+  "id": "PC11-q118",
+  "banco": "precalculo_calculo",
+  "tema": "Aplicaciones de la derivada",
+  "demanda": "modelacion",
+  "duda": null
+ },
+ {
+  "id": "PC11-q119",
+  "banco": "precalculo_calculo",
+  "tema": "La derivada",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q120",
+  "banco": "precalculo_calculo",
+  "tema": "Aplicaciones de la derivada",
+  "demanda": "modelacion",
+  "duda": null
+ },
+ {
+  "id": "PC11-q121",
+  "banco": "precalculo_calculo",
+  "tema": "Aplicaciones de la derivada",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q122",
+  "banco": "precalculo_calculo",
+  "tema": "La derivada",
+  "demanda": "interpretacion",
+  "duda": null
+ },
+ {
+  "id": "PC11-q123",
+  "banco": "precalculo_calculo",
+  "tema": "Aplicaciones de la derivada",
+  "demanda": "modelacion",
+  "duda": null
+ },
+ {
+  "id": "PC11-q125",
+  "banco": "precalculo_calculo",
+  "tema": "Aplicaciones de la derivada",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q126",
+  "banco": "precalculo_calculo",
+  "tema": "Aplicaciones de la derivada",
+  "demanda": "modelacion",
+  "duda": "Constructing the constrained product objective supports modeling, but the context consists of abstract numbers rather than a physical object or measurement; routine optimization is also possible."
+ },
+ {
+  "id": "PC11-q127",
+  "banco": "precalculo_calculo",
+  "tema": "Aplicaciones de la derivada",
+  "demanda": "modelacion",
+  "duda": null
+ },
+ {
+  "id": "PC11-q128",
+  "banco": "precalculo_calculo",
+  "tema": "Aplicaciones de la derivada",
+  "demanda": "modelacion",
+  "duda": null
+ },
+ {
+  "id": "PC11-q129",
+  "banco": "precalculo_calculo",
+  "tema": "Aplicaciones de la derivada",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q130",
+  "banco": "precalculo_calculo",
+  "tema": "Aplicaciones de la derivada",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q131",
+  "banco": "precalculo_calculo",
+  "tema": "Aplicaciones de la derivada",
+  "demanda": "modelacion",
+  "duda": null
+ },
+ {
+  "id": "PC11-q132",
+  "banco": "precalculo_calculo",
+  "tema": "Aplicaciones de la derivada",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q133",
+  "banco": "precalculo_calculo",
+  "tema": "Aplicaciones de la derivada",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q134",
+  "banco": "precalculo_calculo",
+  "tema": "Aplicaciones de la derivada",
+  "demanda": "modelacion",
+  "duda": null
+ },
+ {
+  "id": "PC11-q135",
+  "banco": "precalculo_calculo",
+  "tema": "Aplicaciones de la derivada",
+  "demanda": "argumentacion",
+  "duda": "The options are assertions (rule 1), but the task can also be read as interpreting a positive derivative (rule 3) or recalling its theorem (rule 4). Argumentation is proposed by rule order."
+ },
+ {
+  "id": "PC11-q136",
+  "banco": "precalculo_calculo",
+  "tema": "Aplicaciones de la derivada",
+  "demanda": "argumentacion",
+  "duda": "The options are assertions (rule 1), but the task can also be read as interpreting a negative second derivative (rule 3) or recalling its theorem (rule 4). Argumentation is proposed by rule order."
+ },
+ {
+  "id": "PC11-q137",
+  "banco": "precalculo_calculo",
+  "tema": "Aplicaciones de la derivada",
+  "demanda": "modelacion",
+  "duda": null
+ },
+ {
+  "id": "PC11-q138",
+  "banco": "precalculo_calculo",
+  "tema": "Aplicaciones de la derivada",
+  "demanda": "rutina",
+  "duda": null
+ },
+ {
+  "id": "PC11-q140",
+  "banco": "precalculo_calculo",
+  "tema": "Aplicaciones de la derivada",
+  "demanda": "rutina",
+  "duda": null
+ }
+]
