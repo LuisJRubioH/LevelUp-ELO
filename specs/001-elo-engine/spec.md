@@ -72,6 +72,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **INV** | Single-use invitations: the teacher generates tokens per group; each enrols one student; unused ones expire; reusable group codes stop working | closed |
 | **PM** | A procedure whose exercise is not in the bank records what was applied (0), not the computed delta (FR-024m, owner 2026-10-19) | closed |
 | **TCH** | No enrolment without a teacher: the catalogue enrols only in a course the teacher of the student's group reviews, recorded with that group (FR-028v, FR-028w, owner 2026-10-21) | closed |
+| **DXE** | Diagnostic evidence: a topic with fewer than two diagnostic questions is shown as «Pocos datos», not as a strength or a gap (FR-020d, assumption 2026-12-11 for owner review) | closed |
 
 ## Clarifications
 
@@ -367,6 +368,25 @@ group sees every procedure of that student, so the redesign would open this gap 
 - Q: Before or after the production switch? → A: before, because the gap comes with the redesign
   (owner, 2026-10-21).
 
+### Session 2026-12-11 (QA finding, assumption for owner review — delivery DXE)
+
+Found in the app test of 2026-12-11 (Álgebra Semillero 6.°): 6 of the 7 topics of the diagnostic
+came out «BRECHA» on a single wrong answer (0/1). The diagnostic has 10 questions spread over the
+course's topics, so most topics get one or two. One answer says little about a topic, and a red
+«Brecha» on it discourages a student who is starting.
+
+- Q: When is a topic rated in the diagnostic result? → A (assumption, owner to review): from two
+  questions of that topic on. With fewer, the topic is shown as «Pocos datos» («insufficient»),
+  neither strength nor gap, in a neutral colour, with a note that practice will measure it
+  (FR-020d). The same applies to 1/1: one right answer is not a strength either.
+- Q: Does the diagnostic ask more questions to reach two per topic? → A: no. Some Semillero 6.°–9.°
+  courses hold only 4–7 questions, and the diagnostic already takes all of them; asking more would
+  empty the bank before practice. The diagnostic's length and selection are unchanged.
+- Q: Does a one-question topic still get a starting rating? → A: yes, FR-020 is unchanged: one
+  answer moves it by at most 34 from 1000, which practice corrects quickly. Only the label changes.
+- Q: What about results stored before? → A: the label is read again from each topic's correct and
+  total answers whenever the result is shown, so an old 0/1 «Brecha» is shown as «Pocos datos».
+
 ## User Scenarios & Testing *(mandatory)*
 
 ### User Story 1 - A practice answer updates my rating correctly (Priority: P1)
@@ -467,6 +487,11 @@ without ever erasing progress they already made in practice.
 8. **US3-AS8** — **Given** practice in every diagnosed topic, **When** the student retakes the
    diagnostic, **Then** every topic is marked kept, no rating changes, and the message is «Tu
    valoración se mantiene. Este diagnóstico te ayuda a identificar qué reforzar».
+9. **US3-AS9** — **Given** a diagnostic with one question of a topic, **When** the student answers it
+   wrong (or right), **Then** the topic is shown as «Pocos datos», not as a gap (or a strength), and
+   its starting rating is still set by FR-020.
+10. **US3-AS10** — **Given** two or more questions of a topic, **When** the result is shown, **Then**
+   the topic is a strength, intermediate or gap by its share of right answers (FR-020b).
 
 ---
 
@@ -775,6 +800,8 @@ in the teacher's queue.
 ### Edge Cases
 
 - Response time exactly 3 s or exactly 600 s → valid (inclusive bounds).
+- A diagnostic result stored before FR-020d with «gap» on 0/1 → shown as «Pocos datos»; a stored
+  0/2 stays a gap (FR-020d).
 - Missing response time → treated as 30 s (valid).
 - An explicit response time of 0 s → invalid: recorded, nothing moves; not treated as missing
   (FR-008a).
@@ -947,6 +974,12 @@ practising one topic, or the derived course rating (FR-029a) when practising the
   outcome: all initialized «Esta es tu valoración inicial»; all kept «Tu valoración se mantiene.
   Este diagnóstico te ayuda a identificar qué reforzar»; some of each «Conservamos tu valoración
   en los temas que ya practicaste y establecimos la inicial en los restantes».
+- **FR-020d** [CHANGE]: When a diagnostic result is shown, the system shall show a topic with fewer
+  than two questions in that diagnostic as **insufficient** («Pocos datos») instead of a strength,
+  intermediate or gap, with a note that one question is not enough and practice will measure it,
+  reading it from the topic's correct and total answers also for a result stored before this
+  rule. The starting rating of FR-020 is unchanged. *(Today one wrong answer marks the topic
+  «Brecha» and one right answer «Fortaleza».)* Assumption 2026-12-11, for owner review.
 
 **Teacher-validated procedure (US4)**
 
@@ -1343,6 +1376,9 @@ items of that course, or the student's diagnostic for that course.
   them.
 - Unused rating code (`calculate_dynamic_k`, `update_elo`, the always-1.0 impact modifier) is
   removed when this area is refactored (constitution VII); it is not behaviour, so no FR covers it.
+- Delivery DXE: the minimum of two questions per topic (FR-020d) is an assumption taken while the
+  owner was away (2026-12-11). Changing it is one constant (`_DIAG_MIN_PER_TOPIC` in
+  `api/routers/student.py`) and the label text.
 - Delivery INV: an unused invitation expires after 30 days, the recommended default; the owner gave
   no period. Changing it is a server setting (`INVITATION_TTL_DAYS`), not a change of this spec.
 
@@ -1416,6 +1452,8 @@ match the scenarios' text.
 | US3-AS6 | B5 | `tests/integration/test_spec001_diagnostic_result.py::test_spec001_retaken_diagnostic_keeps_a_practised_topic_mixed`<br>`frontend/e2e/spec001-ratings.spec.ts › Diagnóstico: una sola cifra, la vigente, y el mensaje del resultado — conservados e inicializados (US3-AS6) (FR-020a–c, FR-031a)` |
 | US3-AS7 | B5 | `tests/integration/test_spec001_diagnostic_result.py::test_spec001_returning_to_the_course_shows_the_current_rating` |
 | US3-AS8 | B5 | `tests/integration/test_spec001_diagnostic_result.py::test_spec001_retaken_diagnostic_with_every_topic_practised_keeps_all`<br>`frontend/e2e/spec001-ratings.spec.ts › Diagnóstico: una sola cifra, la vigente, y el mensaje del resultado — todos conservados (US3-AS8) (FR-020a–c, FR-031a)` |
+| US3-AS9 | DXE | `tests/integration/test_spec001_diagnostic_evidence.py::test_spec001_one_question_is_not_a_gap_nor_a_strength`<br>`frontend/e2e/spec001-ratings.spec.ts › Diagnóstico: una sola cifra, la vigente, y el mensaje del resultado — conservados e inicializados (US3-AS6) (FR-020a–c, FR-031a)` |
+| US3-AS10 | DXE | `tests/integration/test_spec001_diagnostic_evidence.py::test_spec001_two_questions_are_rated` |
 | US4-AS1 | S1 | `tests/integration/test_spec001_repository_pins.py::test_spec001_validated_grade_adds_grade_minus_50_times_02`<br>`tests/integration/test_spec001_course_topic_store.py::test_spec001_procedure_grade_bumps_the_items_course_topic_once`<br>`tests/integration/test_spec001_course_topic_store.py::test_spec001_procedure_grade_creates_an_absent_row_and_floors_at_zero` |
 | US4-AS2 | S1 | `tests/integration/test_elo_single_source.py::test_a_validated_procedure_delta_is_applied_exactly_once` |
 | US4-AS3 | S1 | `tests/integration/test_spec001_repository_pins.py::test_spec001_ai_proposed_score_changes_no_rating` |
@@ -1500,6 +1538,7 @@ match the scenarios' text.
 | FR-020a | B5 | `tests/integration/test_spec001_diagnostic_result.py::test_spec001_first_diagnostic_is_all_initialized`<br>`tests/integration/test_spec001_diagnostic_result.py::test_spec001_retaken_diagnostic_keeps_a_practised_topic_mixed`<br>`tests/integration/test_spec001_diagnostic_result.py::test_spec001_returning_to_the_course_shows_the_current_rating`<br>`frontend/e2e/spec001-ratings.spec.ts › Diagnóstico: una sola cifra, la vigente, y el mensaje del resultado — conservados e inicializados (US3-AS6) (FR-020a–c, FR-031a)` |
 | FR-020b | B5 | `tests/integration/test_spec001_diagnostic_result.py::test_spec001_first_diagnostic_is_all_initialized`<br>`tests/integration/test_spec001_diagnostic_result.py::test_spec001_returning_to_the_course_shows_the_current_rating`<br>`frontend/e2e/spec001-ratings.spec.ts › Diagnóstico: una sola cifra, la vigente, y el mensaje del resultado — conservados e inicializados (US3-AS6) (FR-020a–c, FR-031a)` |
 | FR-020c | B5 | `tests/integration/test_spec001_diagnostic_result.py::test_spec001_first_diagnostic_is_all_initialized`<br>`tests/integration/test_spec001_diagnostic_result.py::test_spec001_retaken_diagnostic_keeps_a_practised_topic_mixed`<br>`tests/integration/test_spec001_diagnostic_result.py::test_spec001_retaken_diagnostic_with_every_topic_practised_keeps_all`<br>`tests/integration/test_spec001_diagnostic_result.py::test_spec001_a_result_stored_before_block_5_has_no_mark`<br>`frontend/e2e/spec001-ratings.spec.ts › Diagnóstico: una sola cifra, la vigente, y el mensaje del resultado — todos inicializados (US3-AS5) (FR-020a–c, FR-031a)`<br>`frontend/e2e/spec001-ratings.spec.ts › Diagnóstico: una sola cifra, la vigente, y el mensaje del resultado — conservados e inicializados (US3-AS6) (FR-020a–c, FR-031a)`<br>`frontend/e2e/spec001-ratings.spec.ts › Diagnóstico: una sola cifra, la vigente, y el mensaje del resultado — todos conservados (US3-AS8) (FR-020a–c, FR-031a)` |
+| FR-020d | DXE | `tests/integration/test_spec001_diagnostic_evidence.py::test_spec001_one_question_is_not_a_gap_nor_a_strength`<br>`tests/integration/test_spec001_diagnostic_evidence.py::test_spec001_two_questions_are_rated`<br>`tests/integration/test_spec001_diagnostic_evidence.py::test_spec001_a_stored_one_question_gap_is_shown_as_insufficient`<br>`frontend/e2e/spec001-ratings.spec.ts › Diagnóstico: una sola cifra, la vigente, y el mensaje del resultado — conservados e inicializados (US3-AS6) (FR-020a–c, FR-031a)` |
 | FR-022 | S1 | `tests/integration/test_spec001_repository_pins.py::test_spec001_validated_grade_adds_grade_minus_50_times_02`<br>`tests/integration/test_elo_single_source.py::test_a_validated_procedure_delta_is_applied_exactly_once`<br>`tests/integration/test_spec001_course_topic_store.py::test_spec001_procedure_grade_bumps_the_items_course_topic_once` |
 | FR-023 | S1 | `tests/integration/test_spec001_repository_pins.py::test_spec001_grade_out_of_range_changes_nothing`<br>`tests/api/test_procedure_grading.py::test_other_teacher_cannot_grade_or_view_submission`<br>`tests/api/test_procedure_grading.py::test_reassignment_between_lookup_and_update_prevents_grading` |
 | FR-024 | S1 | `tests/integration/test_spec001_repository_pins.py::test_spec001_ai_proposed_score_changes_no_rating` |

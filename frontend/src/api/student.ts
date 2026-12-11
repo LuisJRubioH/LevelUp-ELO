@@ -231,7 +231,8 @@ export interface DiagnosticTheme {
   correct: number;
   total: number;
   ratio: number;
-  status: "strong" | "mid" | "gap";
+  /** FR-020b; "insufficient" when the diagnostic had fewer than two questions of the topic (FR-020d). */
+  status: "strong" | "mid" | "gap" | "insufficient";
   /** The diagnostic's own value for the topic: a record, never shown (spec 001 FR-020a, FR-020b). */
   elo: number;
   /** What this diagnostic did to the topic; null for a result stored before the mark (FR-020c). */
