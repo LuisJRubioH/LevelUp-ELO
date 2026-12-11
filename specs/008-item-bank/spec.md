@@ -130,8 +130,8 @@ request that completes a delivery marks it closed and fills all its rows.
 | **LE** | The map's two entry lessons without a rating (C11.R0, repaso de expresiones algebraicas; C11.L0, exploración de lo infinitesimal; map assumption [S6]) reach the student through FC's path: written in the cards' folder with «Va en» in place of «Para practicar», listed first among their topic's cards on the course map and opened in a screen of their own; no rating, no practice notice, no new subtopic | closed |
 | **RM** | The 10.° and 11.° courses walk the content map's route on the trail, as 8.° walks its lessons (owner, 2026-12-10): one step per subtopic and entry lesson in the order of `MAPA_CONTENIDO_10_11.md` § 3, a banner per unit, nothing locked, a subtopic step done with 5 answers and 70 % right and a lesson step once marked read; a subtopic step opens a sheet whose practice narrows to its subtopic; read from the map, never stored | closed |
 | **SM** | The twelve Semillero courses of 10.° and 11.° (one per subject, 1–4 items each) filled: at least 12 new questions per course written by the planner on closed topic lists of two coarse topics per course, in the map's template (demand, named errors, solution), every key checked by computation; the hand-written items kept first and as written, the new ones a generator's output with id `SEM<g>-<hash>` that CI checks byte for byte; Olimpiada 10.° and 11.° copy them; nothing of the olympiad's own practice (OP) | closed |
-| **ES** | Two Colegio courses, «Estadística 10.°» and «Estadística 11.°», on the closed lists of `Implementacion/MAPA_ESTADISTICA_10_11.md` (8 topics, 29 subtopics): 107 items of `saber11_matematicas` and `probabilidad` copied under `ES<g>-<source id>` (the sources keep theirs) and 103 new questions written by the planner in the map's template, every numeric key checked by computation; both banks a generator's output that CI checks byte for byte; one demand tag per item; one ficha per subtopic | closed |
 | **IM** | The olympiad's unseen questions imported by the admin from the committee's JSON file and images, without a change to the repository: each in the olympiad course of its grade, reserved; reviewed before anything is stored; stored in one transaction, the same file twice storing nothing; additive `items.imported_at`, `items.imported_by` and `imported_item_images` (both engines, `SCHEMA_VERSION` 18) | closed |
+| **ES** | Two Colegio courses, «Estadística 10.°» and «Estadística 11.°», on the closed lists of `Implementacion/MAPA_ESTADISTICA_10_11.md` (8 topics, 29 subtopics): 107 items of `saber11_matematicas` and `probabilidad` copied under `ES<g>-<source id>` (the sources keep theirs) and 103 new questions written by the planner in the map's template, every numeric key checked by computation; both banks a generator's output that CI checks byte for byte; one demand tag per item; one ficha per subtopic | closed |
 
 ## Clarifications
 
@@ -1281,26 +1281,6 @@ subtopic, their demand tags and difficulty; check each subtopic's ficha.
   spaces or `$`) another new question, an item of any bank, or a question of any source — the
   olympiad's own practice questions included.
 
-**The statistics courses of 10.° and 11.° (ES)**
-
-- **FR-103** [CHANGE]: The catalogue shall hold `estadistica_10` («Estadística 10.°») and
-  `estadistica_11` («Estadística 11.°»), block Colegio, with the closed topic and subtopic lists of
-  `Implementacion/MAPA_ESTADISTICA_10_11.md` in `src/domain/bank/mapa_10_11.py`; every item of
-  their banks shall name a topic and subtopic of those lists.
-- **FR-104** [CHANGE]: Each bank shall be `scripts/build_estadistica_bank.py`'s output: the copies
-  of `items/source/estadistica_10_11/copias.json` in the source banks' order, then the new
-  questions of `items/source/estadistica_10_11/nuevos/*.json` in file-name order (id
-  `ES<g>-<hash>`, without solution or named errors), then each published id no source yields any
-  more, retired (FR-011). CI shall run `--check`, which fails on any byte of difference.
-- **FR-105** [CHANGE]: Every item shall carry exactly one demand tag (rutina, interpretación,
-  modelación, argumentación).
-- **FR-106** [CHANGE]: Every subtopic shall have at least three live items, two of them at
-  difficulty 1100 or more.
-- **FR-107** [CHANGE]: A copy shall be `ES<g>-` + its source id, with the subtopic's topic and the
-  source's statement, options, key, difficulty and image; the source courses keep their items.
-- **FR-108** [CHANGE]: Each subtopic of both courses shall have one ficha `E10.xx`/`E11.xx` in
-  `Implementacion/fichas_10_11/` (FC's format), its error in the error catalogue.
-
 **Unseen questions imported by the admin (IM)**
 
 - **FR-050** [CHANGE]: The system shall let the admin import a JSON file — a list of questions, or
@@ -1326,6 +1306,26 @@ subtopic, their demand tags and difficulty; check each subtopic's ficha.
   difficulty, image, whether retired — never their correct option, and shall retire one or serve it
   again (FR-030's meaning); a bank item cannot be retired this way, and the orphan repair (FR-034)
   shall not retire an imported question.
+
+**The statistics courses of 10.° and 11.° (ES)**
+
+- **FR-103** [CHANGE]: The catalogue shall hold `estadistica_10` («Estadística 10.°») and
+  `estadistica_11` («Estadística 11.°»), block Colegio, with the closed topic and subtopic lists of
+  `Implementacion/MAPA_ESTADISTICA_10_11.md` in `src/domain/bank/mapa_10_11.py`; every item of
+  their banks shall name a topic and subtopic of those lists.
+- **FR-104** [CHANGE]: Each bank shall be `scripts/build_estadistica_bank.py`'s output: the copies
+  of `items/source/estadistica_10_11/copias.json` in the source banks' order, then the new
+  questions of `items/source/estadistica_10_11/nuevos/*.json` in file-name order (id
+  `ES<g>-<hash>`, without solution or named errors), then each published id no source yields any
+  more, retired (FR-011). CI shall run `--check`, which fails on any byte of difference.
+- **FR-105** [CHANGE]: Every item shall carry exactly one demand tag (rutina, interpretación,
+  modelación, argumentación).
+- **FR-106** [CHANGE]: Every subtopic shall have at least three live items, two of them at
+  difficulty 1100 or more.
+- **FR-107** [CHANGE]: A copy shall be `ES<g>-` + its source id, with the subtopic's topic and the
+  source's statement, options, key, difficulty and image; the source courses keep their items.
+- **FR-108** [CHANGE]: Each subtopic of both courses shall have one ficha `E10.xx`/`E11.xx` in
+  `Implementacion/fichas_10_11/` (FC's format), its error in the error catalogue.
 
 ### Key Entities
 
@@ -1531,12 +1531,6 @@ closes their delivery.
 | US21-AS4 | RM | `tests/integration/test_spec008_rm_ruta_api.py::test_spec008_rm_the_map_carries_the_route` |
 | FR-097 | RM | `tests/integration/test_spec008_rm_ruta_api.py::test_spec008_rm_a_lesson_marked_read_completes_its_step`<br>`tests/unit/domain/test_spec008_rm_ruta.py::test_spec008_rm_step_states_follow_the_answers`<br>`frontend/e2e/route-map.spec.ts › «Terminé la lección» marca la lección leída y vuelve al mapa (spec 008 FR-097)` |
 | US21-AS5 | RM | `tests/integration/test_spec008_rm_ruta_api.py::test_spec008_rm_a_lesson_marked_read_completes_its_step` |
-| FR-098 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_a_question_off_the_lists_or_the_template_is_refused` |
-| FR-099 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_hand_items_first_then_the_new_questions`<br>`tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_a_published_question_never_leaves_the_bank`<br>`tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_the_committed_banks_are_the_generators_output` |
-| FR-100 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_each_course_reaches_its_goals` |
-| FR-101 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_no_new_question_repeats_one_already_written` |
-| US22-AS1 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_hand_items_first_then_the_new_questions`<br>`tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_each_course_reaches_its_goals` |
-| US22-AS2 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_the_olympiads_copy_the_new_questions` |
 | FR-103 | ES | `tests/unit/domain/test_spec008_c_catalogue.py::test_spec008_c_every_bank_course_has_a_block_and_a_name`<br>`tests/unit/scripts/test_spec008_es_bank.py::test_spec008_es_every_item_is_on_the_closed_lists_with_one_demand_tag`<br>`tests/integration/test_spec008_c_courses.py::test_spec008_c_synced_courses_keep_their_block_and_name` |
 | FR-104 | ES | `tests/unit/scripts/test_spec008_es_bank.py::test_spec008_es_the_banks_are_the_generators_output` |
 | FR-105 | ES | `tests/unit/scripts/test_spec008_es_bank.py::test_spec008_es_every_item_is_on_the_closed_lists_with_one_demand_tag` |
@@ -1545,3 +1539,9 @@ closes their delivery.
 | FR-108 | ES | `tests/unit/scripts/test_spec008_es_bank.py::test_spec008_es_every_subtopic_has_its_ficha` |
 | US23-AS1 | ES | `tests/unit/scripts/test_spec008_es_bank.py::test_spec008_es_the_banks_are_the_generators_output`<br>`tests/unit/scripts/test_spec008_es_bank.py::test_spec008_es_every_subtopic_has_items_and_two_hard_ones` |
 | US23-AS2 | ES | `tests/unit/scripts/test_spec008_es_bank.py::test_spec008_es_every_subtopic_has_its_ficha` |
+| FR-098 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_a_question_off_the_lists_or_the_template_is_refused` |
+| FR-099 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_hand_items_first_then_the_new_questions`<br>`tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_a_published_question_never_leaves_the_bank`<br>`tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_the_committed_banks_are_the_generators_output` |
+| FR-100 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_each_course_reaches_its_goals` |
+| FR-101 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_no_new_question_repeats_one_already_written` |
+| US22-AS1 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_hand_items_first_then_the_new_questions`<br>`tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_each_course_reaches_its_goals` |
+| US22-AS2 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_the_olympiads_copy_the_new_questions` |
