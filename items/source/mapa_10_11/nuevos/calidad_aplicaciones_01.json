@@ -18,7 +18,7 @@
       "distractores": {
         "En $x = 0$ y en $x = 3$": "critico_siempre_es_extremo",
         "En ninguno: $f'$ es positiva, así que $f$ siempre crece": "intervalos_sin_probar_cada_tramo",
-        "En $x = 2$, un mínimo, donde la gráfica tiene su punto más bajo": "crece_confundido_con_positiva"
+        "En $x = 2$, un mínimo, donde la gráfica tiene su punto más bajo": "lee_f_prima_como_f"
       },
       "solucion": "f′ se anula en 0 y en 3. En 0 la toca sin cambiar de signo (negativa a los dos lados): f sigue decreciendo, no hay extremo. En 3 pasa de negativa a positiva: f deja de decrecer y empieza a crecer, mínimo. Un cero de f′ sin cambio de signo no es extremo; probar un solo valor (x = 4) no da el signo en todos los tramos; el punto más bajo de la gráfica de f′ es donde f′ es mínima, no f.",
       "fuente": "propia",

@@ -82,6 +82,9 @@ discusión; lo que piden es leer la razón, que es justo lo que mide una de argu
   cercana del subtema, pero el error de la opción (tomar el punto más bajo de f′ como mínimo de f)
   es «lee la gráfica de f′ como la de f», que el catálogo no tiene. Agregarla es decisión del
   dueño, porque el catálogo es cerrado.
+  **Resuelto (2026-12-11):** la dueña aprobó el error; `lee_f_prima_como_f` (que ya existía en
+  *gráfica a partir de la derivada*) se agregó también a *crecimiento y concavidad* y la opción
+  «En x = 2, un mínimo, donde la gráfica tiene su punto más bajo» quedó con esa etiqueta.
 
 **Otras correcciones (solo texto de la solución, ninguna clave ni opción cambió):**
 - Rectángulo #10: decía «solo la primera cumple», pero la correcta no es la primera de la lista
