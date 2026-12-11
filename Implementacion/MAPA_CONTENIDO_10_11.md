@@ -279,7 +279,8 @@ subtemas, para que pregunta y contenido salgan juntos.
   mapa (trabajo corto, de decisión) y el constructor transcribe (trabajo largo, repetible). Hasta
   que lleguen, las brechas de Prioridad 1 se escriben con plantillas, como el encargo 03.
 - **[S4]** Estadística de 10.° y 11.° queda fuera de este mapa, como en MALLAS § 6 («después»),
-  aunque Saber 11 le da 35–40 %; su mapa se abre aparte cuando el dueño lo pida.
+  aunque Saber 11 le da 35–40 %; su mapa se abre aparte cuando el dueño lo pida. Pedido el 2026-12-11:
+  [`MAPA_ESTADISTICA_10_11.md`](MAPA_ESTADISTICA_10_11.md) (borrador).
 - **[S6]** Los dos apartados que el dueño agregó (C11.R0, repaso de álgebra; C11.L0, lo
   infinitesimal) son de lección, no subtemas del banco: no cambian la lista cerrada de
   `src/domain/bank/mapa_10_11.py` ni piden enmienda a la spec 008. Si más adelante se quiere que

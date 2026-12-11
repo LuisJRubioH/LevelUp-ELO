@@ -1,0 +1,433 @@
+{
+ "nota": "Inventario 2026-12-11: ítems ya en el banco que caben en un subtema del mapa de Estadística (asignación del planeador). No se copian todavía.",
+ "items": {
+  "S11-0291f25048": {
+   "id_mapa": "E10.P4",
+   "curso": "saber11_matematicas"
+  },
+  "S11-0d11e125dd": {
+   "id_mapa": "E10.P3",
+   "curso": "saber11_matematicas"
+  },
+  "S11-1a4589de9c": {
+   "id_mapa": "E10.P4",
+   "curso": "saber11_matematicas"
+  },
+  "S11-1f35d7b88a": {
+   "id_mapa": "E10.C3",
+   "curso": "saber11_matematicas"
+  },
+  "S11-20baa5c34a": {
+   "id_mapa": "E10.M4",
+   "curso": "saber11_matematicas"
+  },
+  "S11-255cedb116": {
+   "id_mapa": "E10.P3",
+   "curso": "saber11_matematicas"
+  },
+  "S11-2839f03559": {
+   "id_mapa": "E10.D2",
+   "curso": "saber11_matematicas"
+  },
+  "S11-45627d12bc": {
+   "id_mapa": "E10.M3",
+   "curso": "saber11_matematicas"
+  },
+  "S11-4e5aed33a9": {
+   "id_mapa": "E10.C1",
+   "curso": "saber11_matematicas"
+  },
+  "S11-558ae33b7f": {
+   "id_mapa": "E11.P1",
+   "curso": "saber11_matematicas"
+  },
+  "S11-55a2985c37": {
+   "id_mapa": "E11.E3",
+   "curso": "saber11_matematicas"
+  },
+  "S11-5fc80b1e50": {
+   "id_mapa": "E10.M3",
+   "curso": "saber11_matematicas"
+  },
+  "S11-6b65cb72fb": {
+   "id_mapa": "E10.M4",
+   "curso": "saber11_matematicas"
+  },
+  "S11-7090ea17db": {
+   "id_mapa": "E10.D2",
+   "curso": "saber11_matematicas"
+  },
+  "S11-71e68a6822": {
+   "id_mapa": "E10.D1",
+   "curso": "saber11_matematicas"
+  },
+  "S11-72c409977c": {
+   "id_mapa": "E11.T2",
+   "curso": "saber11_matematicas"
+  },
+  "S11-73d474d6fd": {
+   "id_mapa": "E11.T2",
+   "curso": "saber11_matematicas"
+  },
+  "S11-7b6cb002ab": {
+   "id_mapa": "E10.C2",
+   "curso": "saber11_matematicas"
+  },
+  "S11-8179829059": {
+   "id_mapa": "E11.E2",
+   "curso": "saber11_matematicas"
+  },
+  "S11-86cfc00573": {
+   "id_mapa": "E10.P4",
+   "curso": "saber11_matematicas"
+  },
+  "S11-97fdd72722": {
+   "id_mapa": "E10.D1",
+   "curso": "saber11_matematicas"
+  },
+  "S11-9806bc80e7": {
+   "id_mapa": "E10.P3",
+   "curso": "saber11_matematicas"
+  },
+  "S11-9a194d7398": {
+   "id_mapa": "E11.R2",
+   "curso": "saber11_matematicas"
+  },
+  "S11-9a4acb1ae0": {
+   "id_mapa": "E10.P4",
+   "curso": "saber11_matematicas"
+  },
+  "S11-a46cd2cb17": {
+   "id_mapa": "E10.P2",
+   "curso": "saber11_matematicas"
+  },
+  "S11-a7fecf5f93": {
+   "id_mapa": "E11.E2",
+   "curso": "saber11_matematicas"
+  },
+  "S11-aa4f188e20": {
+   "id_mapa": "E11.E2",
+   "curso": "saber11_matematicas"
+  },
+  "S11-ab6172772f": {
+   "id_mapa": "E11.R4",
+   "curso": "saber11_matematicas"
+  },
+  "S11-b9d420101d": {
+   "id_mapa": "E10.M3",
+   "curso": "saber11_matematicas"
+  },
+  "S11-bdccfc6e0b": {
+   "id_mapa": "E10.C1",
+   "curso": "saber11_matematicas"
+  },
+  "S11-bee5c51a41": {
+   "id_mapa": "E11.R1",
+   "curso": "saber11_matematicas"
+  },
+  "S11-c39a287351": {
+   "id_mapa": "E10.C2",
+   "curso": "saber11_matematicas"
+  },
+  "S11-dc9ec61605": {
+   "id_mapa": "E10.M2",
+   "curso": "saber11_matematicas"
+  },
+  "S11-e5210a9252": {
+   "id_mapa": "E11.T4",
+   "curso": "saber11_matematicas"
+  },
+  "S11-e679a49dc1": {
+   "id_mapa": "E11.E2",
+   "curso": "saber11_matematicas"
+  },
+  "S11-edc9ffb363": {
+   "id_mapa": "E11.T1",
+   "curso": "saber11_matematicas"
+  },
+  "S11-f13d0ef71d": {
+   "id_mapa": "E11.P2",
+   "curso": "saber11_matematicas"
+  },
+  "S11-f1c7d0815c": {
+   "id_mapa": "E11.E2",
+   "curso": "saber11_matematicas"
+  },
+  "S11-f3ad74c141": {
+   "id_mapa": "E11.T2",
+   "curso": "saber11_matematicas"
+  },
+  "S11-f5617fb792": {
+   "id_mapa": "E10.M2",
+   "curso": "saber11_matematicas"
+  },
+  "S11-f7a3d28520": {
+   "id_mapa": "E11.P1",
+   "curso": "saber11_matematicas"
+  },
+  "S11-fc31704fba": {
+   "id_mapa": "E10.P3",
+   "curso": "saber11_matematicas"
+  },
+  "qpb1": {
+   "id_mapa": "E10.P1",
+   "curso": "probabilidad"
+  },
+  "qpb100": {
+   "id_mapa": "E11.P4",
+   "curso": "probabilidad"
+  },
+  "qpb11": {
+   "id_mapa": "E10.P4",
+   "curso": "probabilidad"
+  },
+  "qpb12": {
+   "id_mapa": "E10.P4",
+   "curso": "probabilidad"
+  },
+  "qpb13": {
+   "id_mapa": "E10.P4",
+   "curso": "probabilidad"
+  },
+  "qpb14": {
+   "id_mapa": "E10.P4",
+   "curso": "probabilidad"
+  },
+  "qpb15": {
+   "id_mapa": "E10.P3",
+   "curso": "probabilidad"
+  },
+  "qpb16": {
+   "id_mapa": "E11.T1",
+   "curso": "probabilidad"
+  },
+  "qpb17": {
+   "id_mapa": "E10.P3",
+   "curso": "probabilidad"
+  },
+  "qpb18": {
+   "id_mapa": "E11.T1",
+   "curso": "probabilidad"
+  },
+  "qpb19": {
+   "id_mapa": "E11.T1",
+   "curso": "probabilidad"
+  },
+  "qpb2": {
+   "id_mapa": "E10.P1",
+   "curso": "probabilidad"
+  },
+  "qpb20": {
+   "id_mapa": "E11.T2",
+   "curso": "probabilidad"
+  },
+  "qpb21": {
+   "id_mapa": "E11.T2",
+   "curso": "probabilidad"
+  },
+  "qpb22": {
+   "id_mapa": "E11.T2",
+   "curso": "probabilidad"
+  },
+  "qpb23": {
+   "id_mapa": "E11.T2",
+   "curso": "probabilidad"
+  },
+  "qpb24": {
+   "id_mapa": "E11.T2",
+   "curso": "probabilidad"
+  },
+  "qpb25": {
+   "id_mapa": "E11.T1",
+   "curso": "probabilidad"
+  },
+  "qpb26": {
+   "id_mapa": "E11.T1",
+   "curso": "probabilidad"
+  },
+  "qpb27": {
+   "id_mapa": "E11.T1",
+   "curso": "probabilidad"
+  },
+  "qpb28": {
+   "id_mapa": "E11.T2",
+   "curso": "probabilidad"
+  },
+  "qpb29": {
+   "id_mapa": "E11.T1",
+   "curso": "probabilidad"
+  },
+  "qpb3": {
+   "id_mapa": "E10.P1",
+   "curso": "probabilidad"
+  },
+  "qpb31": {
+   "id_mapa": "E11.P1",
+   "curso": "probabilidad"
+  },
+  "qpb32": {
+   "id_mapa": "E11.P1",
+   "curso": "probabilidad"
+  },
+  "qpb33": {
+   "id_mapa": "E11.P1",
+   "curso": "probabilidad"
+  },
+  "qpb34": {
+   "id_mapa": "E11.P2",
+   "curso": "probabilidad"
+  },
+  "qpb35": {
+   "id_mapa": "E11.P2",
+   "curso": "probabilidad"
+  },
+  "qpb36": {
+   "id_mapa": "E11.P2",
+   "curso": "probabilidad"
+  },
+  "qpb37": {
+   "id_mapa": "E11.P2",
+   "curso": "probabilidad"
+  },
+  "qpb38": {
+   "id_mapa": "E11.P1",
+   "curso": "probabilidad"
+  },
+  "qpb39": {
+   "id_mapa": "E11.P1",
+   "curso": "probabilidad"
+  },
+  "qpb4": {
+   "id_mapa": "E10.P1",
+   "curso": "probabilidad"
+  },
+  "qpb40": {
+   "id_mapa": "E11.P1",
+   "curso": "probabilidad"
+  },
+  "qpb41": {
+   "id_mapa": "E11.P1",
+   "curso": "probabilidad"
+  },
+  "qpb42": {
+   "id_mapa": "E11.T3",
+   "curso": "probabilidad"
+  },
+  "qpb43": {
+   "id_mapa": "E11.T3",
+   "curso": "probabilidad"
+  },
+  "qpb44": {
+   "id_mapa": "E10.P1",
+   "curso": "probabilidad"
+  },
+  "qpb45": {
+   "id_mapa": "E10.P1",
+   "curso": "probabilidad"
+  },
+  "qpb46": {
+   "id_mapa": "E10.P1",
+   "curso": "probabilidad"
+  },
+  "qpb47": {
+   "id_mapa": "E10.P4",
+   "curso": "probabilidad"
+  },
+  "qpb48": {
+   "id_mapa": "E11.T2",
+   "curso": "probabilidad"
+  },
+  "qpb49": {
+   "id_mapa": "E11.P3",
+   "curso": "probabilidad"
+  },
+  "qpb5": {
+   "id_mapa": "E10.P1",
+   "curso": "probabilidad"
+  },
+  "qpb50": {
+   "id_mapa": "E11.P3",
+   "curso": "probabilidad"
+  },
+  "qpb51": {
+   "id_mapa": "E11.P3",
+   "curso": "probabilidad"
+  },
+  "qpb53": {
+   "id_mapa": "E11.P3",
+   "curso": "probabilidad"
+  },
+  "qpb54": {
+   "id_mapa": "E11.P3",
+   "curso": "probabilidad"
+  },
+  "qpb58": {
+   "id_mapa": "E11.P4",
+   "curso": "probabilidad"
+  },
+  "qpb59": {
+   "id_mapa": "E11.P4",
+   "curso": "probabilidad"
+  },
+  "qpb6": {
+   "id_mapa": "E10.P4",
+   "curso": "probabilidad"
+  },
+  "qpb61": {
+   "id_mapa": "E11.P4",
+   "curso": "probabilidad"
+  },
+  "qpb7": {
+   "id_mapa": "E10.P1",
+   "curso": "probabilidad"
+  },
+  "qpb79": {
+   "id_mapa": "E11.P4",
+   "curso": "probabilidad"
+  },
+  "qpb8": {
+   "id_mapa": "E10.P2",
+   "curso": "probabilidad"
+  },
+  "qpb80": {
+   "id_mapa": "E11.P4",
+   "curso": "probabilidad"
+  },
+  "qpb83": {
+   "id_mapa": "E11.P4",
+   "curso": "probabilidad"
+  },
+  "qpb84": {
+   "id_mapa": "E11.P4",
+   "curso": "probabilidad"
+  },
+  "qpb85": {
+   "id_mapa": "E11.P4",
+   "curso": "probabilidad"
+  },
+  "qpb89": {
+   "id_mapa": "E11.R3",
+   "curso": "probabilidad"
+  },
+  "qpb9": {
+   "id_mapa": "E10.P2",
+   "curso": "probabilidad"
+  },
+  "qpb91": {
+   "id_mapa": "E11.R3",
+   "curso": "probabilidad"
+  },
+  "qpb92": {
+   "id_mapa": "E11.R3",
+   "curso": "probabilidad"
+  },
+  "qpb97": {
+   "id_mapa": "E11.T4",
+   "curso": "probabilidad"
+  },
+  "qpb99": {
+   "id_mapa": "E11.P3",
+   "curso": "probabilidad"
+  }
+ }
+}
