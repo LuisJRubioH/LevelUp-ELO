@@ -73,6 +73,7 @@ python scripts/build_saber11_bank.py --check    # if items/ changed (spec 008 FR
 python scripts/build_precalculo_bank.py --check  # if items/ changed (spec 008 FR-072)
 python scripts/build_trigonometria_bank.py --check  # if items/ changed (spec 008 FR-076)
 python scripts/build_semillero_bank.py --check   # if items/ changed (spec 008 FR-099)
+python scripts/build_estadistica_bank.py --check  # if items/ changed (spec 008 FR-104)
 cd frontend && pnpm run build            # if frontend/ changed
 python scripts/check_traceability.py     # if specs/ or a test it cites changed (--run: also runs them)
 black --check --line-length=100 src/ tests/ scripts/
@@ -91,6 +92,7 @@ python scripts/build_saber11_bank.py --check
 python scripts/build_precalculo_bank.py --check
 python scripts/build_trigonometria_bank.py --check
 python scripts/build_semillero_bank.py --check
+python scripts/build_estadistica_bank.py --check
 Push-Location frontend; pnpm run build; Pop-Location
 ```
 
@@ -809,6 +811,13 @@ source), id `SEM<g>-<hash of topic, statement, options>`, which are `scripts/bui
 output — never edit a `SEM` item in the bank. A question carrying `duda` waits outside. After
 regenerating: `python scripts/build_olympiad_bank.py` (the olympiads copy these courses), then
 `python scripts/update_id_manifest.py`. The olympiad's own practice questions never go here (OP).
+**Estadística 10.° and 11.°** (spec 008 ES): `estadistica_10.json` and `estadistica_11.json`
+(block Colegio) follow `Implementacion/MAPA_ESTADISTICA_10_11.md` (closed lists in
+`src/domain/bank/mapa_10_11.py`). They are `scripts/build_estadistica_bank.py`'s output — never edit
+them by hand: the copies listed in `items/source/estadistica_10_11/copias.json` (items of
+`saber11_matematicas` and `probabilidad`, id `ES<g>-<source id>`; the source courses keep theirs)
+and the new questions of `items/source/estadistica_10_11/nuevos/*.json` (id `ES<g>-<hash>`). Every
+item carries one demand tag. Their fichas are `E10.xx`/`E11.xx` in `Implementacion/fichas_10_11/`.
 Blocks: `Universidad` · `Colegio` · `Concursos` · `Semillero`.
 
 **Olympiad courses** (spec 008 O, 2027 municipal olympiad): «Olimpiada 6.°» … «Olimpiada 11.°»,

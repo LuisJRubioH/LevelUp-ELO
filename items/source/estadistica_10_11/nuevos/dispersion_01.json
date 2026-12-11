@@ -1,0 +1,350 @@
+{
+  "_nota": "Spec 008 ES: preguntas nuevas del mapa de Estadística (planeador, 2026-12-11). Subtemas: E10.D1, E10.D2, E10.D3",
+  "items": [
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Posición y dispersión",
+      "subtopic": "cuartiles, percentiles y diagrama de caja",
+      "content": "Los datos ordenados son $3,\\ 5,\\ 7,\\ 8,\\ 9,\\ 11,\\ 12,\\ 15$. Con el método de las mitades (Q1 es la mediana de la mitad inferior y Q3 la de la mitad superior), ¿cuáles son el primer y el tercer cuartil?",
+      "options": [
+        "$Q_1 = 6$ y $Q_3 = 11{,}5$",
+        "$Q_1 = 2{,}5$ y $Q_3 = 6{,}5$",
+        "$Q_1 = 8{,}5$ y $Q_3 = 8{,}5$",
+        "$Q_1 = 5$ y $Q_3 = 12$"
+      ],
+      "correct_option": "$Q_1 = 6$ y $Q_3 = 11{,}5$",
+      "difficulty": 850,
+      "demanda": "rutina",
+      "distractores": {
+        "$Q_1 = 5$ y $Q_3 = 12$": "cuartil_elige_dato_vecino",
+        "$Q_1 = 8{,}5$ y $Q_3 = 8{,}5$": "cuartil_confunde_con_mediana",
+        "$Q_1 = 2{,}5$ y $Q_3 = 6{,}5$": "cuartil_da_la_posicion_no_el_valor"
+      },
+      "solucion": "Mitad inferior: 3, 5, 7, 8 → Q1 = (5 + 7)/2 = 6. Mitad superior: 9, 11, 12, 15 → Q3 = (11 + 12)/2 = 11,5. Tomar 5 y 12 es quedarse con un dato vecino sin promediar; 8,5 es la mediana de todos; 2,5 y 6,5 son las posiciones, no los valores.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Posición y dispersión",
+      "subtopic": "cuartiles, percentiles y diagrama de caja",
+      "content": "Un diagrama de caja resume los tiempos, en minutos, que tardaron $40$ estudiantes en una prueba: mínimo $12$, $Q_1 = 18$, mediana $22$, $Q_3 = 30$ y máximo $45$. ¿Qué afirmación es correcta?",
+      "options": [
+        "El tiempo promedio fue de $22$ minutos",
+        "La mitad de los estudiantes tardó entre $18$ y $45$ minutos",
+        "Entre $22$ y $30$ minutos hay más estudiantes que entre $18$ y $22$, porque ese tramo de la caja es más largo",
+        "Cerca de $10$ estudiantes tardaron $30$ minutos o más"
+      ],
+      "correct_option": "Cerca de $10$ estudiantes tardaron $30$ minutos o más",
+      "difficulty": 1000,
+      "demanda": "interpretacion",
+      "distractores": {
+        "La mitad de los estudiantes tardó entre $18$ y $45$ minutos": "caja_mitad_mal_ubicada",
+        "El tiempo promedio fue de $22$ minutos": "caja_mediana_como_media",
+        "Entre $22$ y $30$ minutos hay más estudiantes que entre $18$ y $22$, porque ese tramo de la caja es más largo": "caja_longitud_como_cantidad"
+      },
+      "solucion": "Por encima de Q3 queda cerca del 25 % de los datos: 0,25 · 40 = 10 estudiantes. De Q1 al máximo hay un 75 %, no la mitad; 22 es la mediana, no el promedio; cada tramo de la caja tiene cerca del 25 % de los datos, sea largo o corto.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Posición y dispersión",
+      "subtopic": "cuartiles, percentiles y diagrama de caja",
+      "content": "Laura obtuvo $62$ puntos en una prueba y quedó en el percentil $85$. Su amigo dice: «Entonces respondió bien el $85\\,\\%$ de las preguntas». ¿Qué es correcto?",
+      "options": [
+        "Se equivoca: el percentil $85$ indica que cerca del $85\\,\\%$ de los estudiantes obtuvo $62$ puntos o menos",
+        "Se equivoca: significa que le faltaron $15$ puntos para el máximo",
+        "Tiene razón: el percentil es el porcentaje de preguntas acertadas",
+        "Se equivoca: significa que $85$ estudiantes sacaron menos que ella"
+      ],
+      "correct_option": "Se equivoca: el percentil $85$ indica que cerca del $85\\,\\%$ de los estudiantes obtuvo $62$ puntos o menos",
+      "difficulty": 1150,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: el percentil es el porcentaje de preguntas acertadas": "percentil_como_porcentaje_de_aciertos",
+        "Se equivoca: significa que $85$ estudiantes sacaron menos que ella": "percentil_como_cantidad_de_personas",
+        "Se equivoca: significa que le faltaron $15$ puntos para el máximo": "percentil_como_puntos_faltantes"
+      },
+      "solucion": "Un percentil compara a Laura con los demás estudiantes, no con las preguntas: el 85 % del grupo quedó en 62 o menos. No es una cantidad de personas (no se sabe cuántos presentaron) ni una distancia en puntos al máximo.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Posición y dispersión",
+      "subtopic": "cuartiles, percentiles y diagrama de caja",
+      "content": "En una lista de $200$ tiempos ordenados de menor a mayor, el percentil $90$ queda entre los datos de las posiciones $180$ y $181$, que valen $41$ y $43$ minutos. Si se toma el promedio de esos dos datos, ¿cuánto vale $P_{90}$ y cuántos tiempos son mayores que él?",
+      "options": [
+        "$P_{90} = 41$ min; $20$ tiempos son mayores",
+        "$P_{90} = 42$ min; $10$ tiempos son mayores",
+        "$P_{90} = 42$ min; $20$ tiempos son mayores",
+        "$P_{90} = 42$ min; $180$ tiempos son mayores"
+      ],
+      "correct_option": "$P_{90} = 42$ min; $20$ tiempos son mayores",
+      "difficulty": 1100,
+      "demanda": "rutina",
+      "distractores": {
+        "$P_{90} = 42$ min; $180$ tiempos son mayores": "percentil_cuenta_los_de_abajo",
+        "$P_{90} = 41$ min; $20$ tiempos son mayores": "cuartil_elige_dato_vecino",
+        "$P_{90} = 42$ min; $10$ tiempos son mayores": "percentil_resta_de_100_datos"
+      },
+      "solucion": "P90 = (41 + 43)/2 = 42. Por encima quedan las posiciones 181 a 200: 20 tiempos (el 10 % de 200). 180 son los de abajo; 41 es un dato vecino sin promediar; 10 es 100 − 90, que sería correcto solo con 100 datos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Posición y dispersión",
+      "subtopic": "rango, varianza y desviación estándar",
+      "content": "Para los datos $4,\\ 6,\\ 8,\\ 10,\\ 12$, la varianza se define como el promedio de los cuadrados de las diferencias respecto a la media. ¿Cuál es la varianza?",
+      "options": [
+        "$0$",
+        "$40$",
+        "$8$",
+        "$10$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 900,
+      "demanda": "rutina",
+      "distractores": {
+        "$10$": "varianza_divide_por_n_menos_1",
+        "$40$": "varianza_olvida_dividir",
+        "$0$": "varianza_suma_desviaciones_sin_cuadrar"
+      },
+      "solucion": "Media 8; diferencias −4, −2, 0, 2, 4; cuadrados 16, 4, 0, 4, 16, suma 40; promedio 40/5 = 8. Dividir entre 4 da 10, que no es la definición dada; 40 es la suma sin dividir; sumar las diferencias sin elevarlas da 0.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Posición y dispersión",
+      "subtopic": "rango, varianza y desviación estándar",
+      "content": "Dos sensores midieron la temperatura de un cuarto durante cinco días. Los dos tienen media $20\\,^{\\circ}\\mathrm{C}$; la desviación estándar del sensor A es $0{,}5\\,^{\\circ}\\mathrm{C}$ y la del B es $2\\,^{\\circ}\\mathrm{C}$. ¿Qué significa esto?",
+      "options": [
+        "El sensor B se equivocó exactamente $2\\,^{\\circ}\\mathrm{C}$ cada día",
+        "El sensor B marca temperaturas más altas que el A",
+        "Todas las lecturas del A están entre $19{,}5$ y $20{,}5\\,^{\\circ}\\mathrm{C}$",
+        "Las lecturas del sensor B se alejan más de $20\\,^{\\circ}\\mathrm{C}$, en promedio, que las del A"
+      ],
+      "correct_option": "Las lecturas del sensor B se alejan más de $20\\,^{\\circ}\\mathrm{C}$, en promedio, que las del A",
+      "difficulty": 1000,
+      "demanda": "interpretacion",
+      "distractores": {
+        "El sensor B marca temperaturas más altas que el A": "dispersion_como_nivel",
+        "El sensor B se equivocó exactamente $2\\,^{\\circ}\\mathrm{C}$ cada día": "desviacion_como_error_fijo",
+        "Todas las lecturas del A están entre $19{,}5$ y $20{,}5\\,^{\\circ}\\mathrm{C}$": "desviacion_como_cota_maxima"
+      },
+      "solucion": "La desviación estándar mide cuánto se alejan los datos de su media, en promedio; con la misma media, B está más disperso. No dice que B marque más alto, ni que cada lectura se aleje lo mismo, ni pone un tope a los datos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Posición y dispersión",
+      "subtopic": "rango, varianza y desviación estándar",
+      "content": "En una prueba, la media del curso fue $62$ puntos y la desviación estándar $8$. El profesor suma $5$ puntos de bonificación a cada estudiante. Tomás dice que ahora la desviación estándar es $13$. ¿Qué es correcto?",
+      "options": [
+        "La media pasa a $67$ y la desviación a $13$, como dice Tomás",
+        "La media pasa a $67$ y la desviación sigue en $8$: sumar lo mismo a todos corre los datos sin separarlos",
+        "La media pasa a $67$ y la desviación a $40$, porque se multiplica por $5$",
+        "La media sigue en $62$ y la desviación en $8$: si a todos se les suma lo mismo, nada cambia"
+      ],
+      "correct_option": "La media pasa a $67$ y la desviación sigue en $8$: sumar lo mismo a todos corre los datos sin separarlos",
+      "difficulty": 1150,
+      "demanda": "argumentacion",
+      "distractores": {
+        "La media pasa a $67$ y la desviación a $13$, como dice Tomás": "transformacion_suma_mueve_la_dispersion",
+        "La media sigue en $62$ y la desviación en $8$: si a todos se les suma lo mismo, nada cambia": "transformacion_suma_no_mueve_el_centro",
+        "La media pasa a $67$ y la desviación a $40$, porque se multiplica por $5$": "transformacion_confunde_suma_con_producto"
+      },
+      "solucion": "Cada nota sube 5, así que la media sube 5; las distancias de cada nota a la nueva media son las mismas, y la desviación no cambia. Sumar no multiplica las distancias.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Posición y dispersión",
+      "subtopic": "rango, varianza y desviación estándar",
+      "content": "Una máquina llena bolsas de $500$ g. Cuatro bolsas pesaron $498,\\ 503,\\ 501$ y $498$ g. Con la desviación estándar como raíz del promedio de los cuadrados de las diferencias respecto a la media, ¿cuáles son el rango y la desviación estándar?",
+      "options": [
+        "Rango $5$ g; desviación $2$ g",
+        "Rango $2{,}5$ g; desviación $\\approx 2{,}1$ g",
+        "Rango $5$ g; desviación $4{,}5$ g",
+        "Rango $5$ g; desviación $\\approx 2{,}1$ g"
+      ],
+      "correct_option": "Rango $5$ g; desviación $\\approx 2{,}1$ g",
+      "difficulty": 1200,
+      "demanda": "rutina",
+      "distractores": {
+        "Rango $5$ g; desviación $4{,}5$ g": "desviacion_olvida_la_raiz",
+        "Rango $5$ g; desviación $2$ g": "desviacion_usa_valor_absoluto_medio",
+        "Rango $2{,}5$ g; desviación $\\approx 2{,}1$ g": "rango_divide_entre_dos"
+      },
+      "solucion": "Media 2000/4 = 500. Diferencias −2, 3, 1, −2; cuadrados 4, 9, 1, 4; promedio 18/4 = 4,5; raíz ≈ 2,12. Rango 503 − 498 = 5. 4,5 es la varianza; 2 es el promedio de las distancias sin elevar; el rango no se divide entre 2.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Posición y dispersión",
+      "subtopic": "rango, varianza y desviación estándar",
+      "content": "Valentina dice: «Si dos grupos de datos tienen el mismo rango, tienen la misma dispersión». Grupo A: $2,\\ 10,\\ 10,\\ 10,\\ 10,\\ 10,\\ 18$. Grupo B: $2,\\ 2,\\ 2,\\ 10,\\ 18,\\ 18,\\ 18$. ¿Qué es correcto?",
+      "options": [
+        "Se equivoca: A está más disperso, porque tiene más datos repetidos",
+        "Se equivoca: los dos tienen rango $16$, pero en B casi todos los datos están lejos de la media y en A casi todos están en ella; la desviación estándar de B es mayor",
+        "Tiene razón: además los dos tienen media $10$, así que se comportan igual",
+        "Tiene razón: el rango mide toda la dispersión de los datos"
+      ],
+      "correct_option": "Se equivoca: los dos tienen rango $16$, pero en B casi todos los datos están lejos de la media y en A casi todos están en ella; la desviación estándar de B es mayor",
+      "difficulty": 1250,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: el rango mide toda la dispersión de los datos": "rango_como_unica_medida_de_dispersion",
+        "Se equivoca: A está más disperso, porque tiene más datos repetidos": "dispersion_confunde_repeticion_con_variabilidad",
+        "Tiene razón: además los dos tienen media $10$, así que se comportan igual": "misma_media_misma_distribucion"
+      },
+      "solucion": "Ambos van de 2 a 18 (rango 16) y tienen media 10. En A la varianza es 128/7 ≈ 18,3 (desviación ≈ 4,3); en B es 384/7 ≈ 54,9 (≈ 7,4). El rango solo mira los extremos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Posición y dispersión",
+      "subtopic": "comparar distribuciones",
+      "content": "Dos cursos tienen la misma media en Matemáticas, $3{,}6$. La desviación estándar de 10A es $0{,}3$ y la de 10B es $1{,}1$. ¿Qué afirmación es correcta?",
+      "options": [
+        "Los dos cursos tienen notas iguales, porque la media es la misma",
+        "En 10A nadie sacó menos de $3{,}3$",
+        "10B tiene mejores notas que 10A",
+        "Las notas de 10A son más parecidas entre sí que las de 10B"
+      ],
+      "correct_option": "Las notas de 10A son más parecidas entre sí que las de 10B",
+      "difficulty": 900,
+      "demanda": "interpretacion",
+      "distractores": {
+        "10B tiene mejores notas que 10A": "dispersion_como_nivel",
+        "Los dos cursos tienen notas iguales, porque la media es la misma": "misma_media_misma_distribucion",
+        "En 10A nadie sacó menos de $3{,}3$": "desviacion_como_cota_maxima"
+      },
+      "solucion": "Con la misma media, la desviación menor de 10A dice que sus notas se agrupan más cerca de 3,6. La desviación no dice quién tiene mejores notas ni pone un mínimo.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Posición y dispersión",
+      "subtopic": "comparar distribuciones",
+      "content": "Un entrenador debe elegir al jugador más constante. Puntos en seis partidos: Juan $10,\\ 12,\\ 11,\\ 13,\\ 12,\\ 14$; Pedro $2,\\ 25,\\ 6,\\ 20,\\ 4,\\ 15$. Los dos promedian $12$ puntos. ¿A quién debe elegir y por qué?",
+      "options": [
+        "A Juan: con la misma media, sus puntos varían mucho menos (desviación $\\approx 1{,}3$ contra $\\approx 8{,}6$)",
+        "A cualquiera de los dos: tienen la misma media",
+        "A Pedro, porque un rango mayor indica más constancia",
+        "A Pedro, porque llegó a anotar $25$ puntos"
+      ],
+      "correct_option": "A Juan: con la misma media, sus puntos varían mucho menos (desviación $\\approx 1{,}3$ contra $\\approx 8{,}6$)",
+      "difficulty": 1100,
+      "demanda": "modelacion",
+      "distractores": {
+        "A Pedro, porque llegó a anotar $25$ puntos": "compara_por_el_maximo",
+        "A cualquiera de los dos: tienen la misma media": "misma_media_misma_distribucion",
+        "A Pedro, porque un rango mayor indica más constancia": "dispersion_mayor_como_mas_constante"
+      },
+      "solucion": "Juan: diferencias −2, 0, −1, 1, 0, 2, varianza 10/6, desviación ≈ 1,29. Pedro: −10, 13, −6, 8, −8, 3, varianza 442/6, desviación ≈ 8,58. Constancia es poca dispersión; el máximo y la media no la miden.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Posición y dispersión",
+      "subtopic": "comparar distribuciones",
+      "content": "Para ir a una cita que exige llegar en $30$ minutos o menos hay dos rutas. Ruta A: mediana $25$ min, $Q_3 = 27$ min, máximo $31$ min. Ruta B: mediana $22$ min, $Q_3 = 32$ min, máximo $45$ min. ¿Cuál conviene y por qué?",
+      "options": [
+        "La A: aunque su mediana es mayor, cerca del $75\\,\\%$ de sus viajes dura $27$ min o menos; en la B más del $25\\,\\%$ pasa de $30$ min",
+        "La B, porque como varía más, a veces es muy rápida",
+        "Cualquiera, porque las dos a veces pasan de $30$ minutos",
+        "La B, porque su mediana es menor"
+      ],
+      "correct_option": "La A: aunque su mediana es mayor, cerca del $75\\,\\%$ de sus viajes dura $27$ min o menos; en la B más del $25\\,\\%$ pasa de $30$ min",
+      "difficulty": 1200,
+      "demanda": "argumentacion",
+      "distractores": {
+        "La B, porque su mediana es menor": "compara_solo_el_centro",
+        "La B, porque como varía más, a veces es muy rápida": "dispersion_mayor_como_ventaja",
+        "Cualquiera, porque las dos a veces pasan de $30$ minutos": "descarta_por_un_caso"
+      },
+      "solucion": "Lo que importa es la proporción de viajes que pasan de 30 min. En A, Q3 = 27 y el máximo 31: casi todos llegan a tiempo. En B, Q3 = 32: al menos un 25 % llega tarde. La mediana sola no responde la pregunta.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Posición y dispersión",
+      "subtopic": "comparar distribuciones",
+      "content": "Grupo P: $5,\\ 5,\\ 5,\\ 5$. Grupo Q: $4,\\ 5,\\ 5,\\ 6$. Con la desviación estándar como raíz del promedio de los cuadrados de las diferencias respecto a la media, ¿cuál grupo tiene mayor desviación y cuánto vale la del Q?",
+      "options": [
+        "El Q; su desviación es $\\approx 0{,}71$",
+        "El Q; su desviación es $2$",
+        "Ninguno: tienen la misma media, así que la misma desviación",
+        "El Q; su desviación es $0{,}5$"
+      ],
+      "correct_option": "El Q; su desviación es $\\approx 0{,}71$",
+      "difficulty": 950,
+      "demanda": "rutina",
+      "distractores": {
+        "El Q; su desviación es $0{,}5$": "desviacion_olvida_la_raiz",
+        "Ninguno: tienen la misma media, así que la misma desviación": "misma_media_misma_distribucion",
+        "El Q; su desviación es $2$": "varianza_olvida_dividir"
+      },
+      "solucion": "P no varía: desviación 0. Q: media 5, diferencias −1, 0, 0, 1, cuadrados suman 2, promedio 0,5, raíz ≈ 0,71. 0,5 es la varianza; 2 es la suma sin dividir.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Posición y dispersión",
+      "subtopic": "comparar distribuciones",
+      "content": "Dos grupos de datos tienen la misma mediana, $50$. El rango intercuartílico ($Q_3 - Q_1$) del primero es $10$ y el del segundo es $30$. ¿Qué se puede afirmar?",
+      "options": [
+        "Los datos del primero van de $40$ a $60$",
+        "El primero tiene $10$ datos dentro de la caja y el segundo $30$",
+        "La mitad central de los datos ocupa un intervalo de ancho $10$ en el primero y de $30$ en el segundo: el segundo está más disperso en el centro",
+        "Los datos del segundo grupo son tres veces mayores"
+      ],
+      "correct_option": "La mitad central de los datos ocupa un intervalo de ancho $10$ en el primero y de $30$ en el segundo: el segundo está más disperso en el centro",
+      "difficulty": 1000,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Los datos del segundo grupo son tres veces mayores": "dispersion_como_nivel",
+        "El primero tiene $10$ datos dentro de la caja y el segundo $30$": "caja_longitud_como_cantidad",
+        "Los datos del primero van de $40$ a $60$": "ric_como_rango_total"
+      },
+      "solucion": "El rango intercuartílico es el ancho del 50 % central. Con la misma mediana, el segundo grupo tiene ese 50 % más extendido. No mide el tamaño de los datos, ni cuántos hay, ni los extremos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Posición y dispersión",
+      "subtopic": "comparar distribuciones",
+      "content": "Ana sacó $70$ en Matemáticas (media del curso $60$, desviación estándar $5$) y $80$ en Lectura (media $70$, desviación $20$). Dice que le fue mejor en Lectura porque sacó más. ¿Qué es correcto?",
+      "options": [
+        "En Lectura, porque $80$ es mayor que $70$",
+        "En Lectura, porque una desviación grande favorece a quien está arriba",
+        "Le fue relativamente mejor en Matemáticas: está $2$ desviaciones por encima de la media, y en Lectura solo $0{,}5$",
+        "Igual en las dos: en ambas sacó $10$ puntos más que la media"
+      ],
+      "correct_option": "Le fue relativamente mejor en Matemáticas: está $2$ desviaciones por encima de la media, y en Lectura solo $0{,}5$",
+      "difficulty": 1300,
+      "demanda": "argumentacion",
+      "distractores": {
+        "En Lectura, porque $80$ es mayor que $70$": "compara_valores_sin_escala",
+        "Igual en las dos: en ambas sacó $10$ puntos más que la media": "compara_diferencia_sin_dispersion",
+        "En Lectura, porque una desviación grande favorece a quien está arriba": "dispersion_mayor_como_ventaja"
+      },
+      "solucion": "Para comparar con su curso se mide la distancia a la media en desviaciones: (70 − 60)/5 = 2 y (80 − 70)/20 = 0,5. Los 10 puntos de ventaja pesan más donde el grupo varía poco.",
+      "fuente": "propia"
+    }
+  ]
+}

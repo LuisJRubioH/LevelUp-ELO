@@ -1,6 +1,8 @@
 # Mapa de contenido de Estadística 10.° y 11.° — v0 (spec, borrador)
 
-Fecha: 2026-12-11 · Estado: **borrador para revisión de la dueña**, con los supuestos de § 6 ·
+Fecha: 2026-12-11 · Estado: **borrador para revisión de la dueña**, con los supuestos de § 6; [E1]
+confirmado (dos cursos) y § 4 entregado el mismo día (spec 008 ES, revisión en
+[`encargos/REVISION_ESTADISTICA_1.md`](encargos/REVISION_ESTADISTICA_1.md)) ·
 Lo abre el supuesto [S4] de [`MAPA_CONTENIDO_10_11.md`](MAPA_CONTENIDO_10_11.md), que dejó
 Estadística fuera «hasta que el dueño lo pida» (pedido el 2026-12-11). Parte de
 [`MALLAS_10_11_BRECHAS_Y_MAPA.md`](MALLAS_10_11_BRECHAS_Y_MAPA.md): § 1 (DBA literales), § 2 (brechas
@@ -30,7 +32,7 @@ compara con las listas cerradas **[E2]**.
 
 Medido en `main` sobre `items/bank/saber11_matematicas.json` y `items/bank/probabilidad.json`.
 La asignación ítem → subtema, hecha a mano por el planeador, está en
-[`ESTADISTICA_10_11_INVENTARIO.json`](ESTADISTICA_10_11_INVENTARIO.json).
+[`items/source/estadistica_10_11/copias.json`](../items/source/estadistica_10_11/copias.json).
 
 - **107 ítems caben en algún subtema**: los 42 de «Estadística» de Saber 11 y 65 de los 100 de
   `probabilidad`. Los otros 35 de `probabilidad` son de universidad (distribuciones continuas,
@@ -146,6 +148,10 @@ La asignación ítem → subtema, hecha a mano por el planeador, está en
 
 ## 4. Brechas, en orden de prioridad
 
+> **Entregado 2026-12-11** (spec 008 ES): paso 0 y prioridades 1–3 — 107 copiados y 103
+> preguntas nuevas, una ficha por subtema. Supuestos en
+> [`REVISION_ESTADISTICA_1.md`](encargos/REVISION_ESTADISTICA_1.md).
+
 **Paso 0 — los cursos** (antes de la primera pregunta): entrega nueva de la spec 008 que crea
 `estadistica_10` y `estadistica_11` en el catálogo (bloque Colegio), con un generador que copia los
 107 ítems del inventario con id nuevo (como hizo PC con `calculo_diferencial`; Saber 11 y
@@ -200,12 +206,13 @@ de `probabilidad` son `rutina`.
 
 ## 6. Supuestos (para la dueña)
 
-- **[E1]** Dos cursos, uno por grado, como las hojas de la malla, y no uno solo «Estadística y
+- **[E1]** *(confirmado por la dueña, 2026-12-11)* Dos cursos, uno por grado, como las hojas de la malla, y no uno solo «Estadística y
   probabilidad». Así un docente asigna el de su grado, igual que Trigonometría (10.°) y Precálculo
   y cálculo (11.°).
 - **[E2]** Ids `E10.xx`/`E11.xx` en un documento aparte. Si después la ruta del mapa debe mostrar
   estos cursos, sus tablas ya tienen la misma forma que las de `MAPA_CONTENIDO_10_11.md` § 3.
-- **[E3]** Se copian al curso nuevo los 107 del inventario. Los de `probabilidad` (rutina) cuentan
+- **[E3]** *(aplicado sin confirmar; ver REVISION_ESTADISTICA_1 § Supuestos 1–2)* Se copian al
+  curso nuevo los 107 del inventario. Los de `probabilidad` (rutina) cuentan
   como máximo la mitad de la meta del subtema; los de Saber 11 cuentan enteros.
 - **[E4]** Meta 6 por subtema, 7 en E10.D2, E11.E2, E11.T2 y E11.R3 (los que Saber 11 nombra).
 - **[E5]** Olimpiada y Semillero no prestan ni reciben estadística: ya tienen su propio tema de

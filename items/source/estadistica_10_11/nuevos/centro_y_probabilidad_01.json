@@ -1,0 +1,442 @@
+{
+  "_nota": "Spec 008 ES: preguntas nuevas del mapa de Estadística (planeador, 2026-12-11). Subtemas: E10.C1, E10.C2, E10.C3, E10.P1, E10.P2",
+  "items": [
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Medidas de tendencia central",
+      "subtopic": "media, mediana y moda",
+      "content": "Las notas de Camila en cinco evaluaciones fueron $2{,}0;\\ 4{,}5;\\ 3{,}0;\\ 4{,}5;\\ 3{,}5$. ¿Cuáles son la media, la mediana y la moda?",
+      "options": [
+        "Media $3{,}5$; mediana $3{,}5$; moda $2$",
+        "Media $3{,}5$; mediana $3{,}0$; moda $4{,}5$",
+        "Media $\\approx 4{,}4$; mediana $3{,}5$; moda $4{,}5$",
+        "Media $3{,}5$; mediana $3{,}5$; moda $4{,}5$"
+      ],
+      "correct_option": "Media $3{,}5$; mediana $3{,}5$; moda $4{,}5$",
+      "difficulty": 800,
+      "demanda": "rutina",
+      "distractores": {
+        "Media $3{,}5$; mediana $3{,}0$; moda $4{,}5$": "mediana_sin_ordenar",
+        "Media $3{,}5$; mediana $3{,}5$; moda $2$": "moda_como_frecuencia",
+        "Media $\\approx 4{,}4$; mediana $3{,}5$; moda $4{,}5$": "media_divide_por_n_menos_1"
+      },
+      "solucion": "Suma 17,5 entre 5 = 3,5. Ordenadas: 2,0; 3,0; 3,5; 4,5; 4,5: mediana 3,5. La más repetida es 4,5. El 3,0 es el del medio sin ordenar; 2 es cuántas veces aparece la moda; 17,5/4 divide entre 4.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Medidas de tendencia central",
+      "subtopic": "media, mediana y moda",
+      "content": "En una encuesta a $20$ familias sobre el número de hijos: $5$ familias tienen $1$ hijo, $8$ tienen $2$, $3$ tienen $3$ y $4$ tienen $4$. ¿Cuál es la mediana del número de hijos?",
+      "options": [
+        "$2{,}3$",
+        "$2$",
+        "$2{,}5$",
+        "$8$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 950,
+      "demanda": "rutina",
+      "distractores": {
+        "$2{,}5$": "mediana_promedia_valores_de_la_tabla",
+        "$8$": "mediana_da_una_frecuencia",
+        "$2{,}3$": "mediana_calcula_la_media"
+      },
+      "solucion": "Con 20 datos ordenados, la mediana promedia los lugares 10 y 11. Acumulado: 5 familias con 1 hijo, 13 con 1 o 2: los lugares 10 y 11 valen 2. 2,5 promedia los valores 1 a 4 sin sus frecuencias; 8 es una frecuencia; 2,3 es la media.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Medidas de tendencia central",
+      "subtopic": "media, mediana y moda",
+      "content": "Los datos $5,\\ 7,\\ 8,\\ 12,\\ 20$ tienen mediana $8$. Si se agrega el dato $30$, ¿cuál es la nueva mediana?",
+      "options": [
+        "$12$",
+        "$8$",
+        "$10$",
+        "$\\approx 13{,}7$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 1100,
+      "demanda": "rutina",
+      "distractores": {
+        "$8$": "mediana_no_cambia_con_dato_nuevo",
+        "$12$": "mediana_elige_dato_vecino",
+        "$\\approx 13{,}7$": "mediana_calcula_la_media"
+      },
+      "solucion": "Ahora hay seis datos: 5, 7, 8, 12, 20, 30. La mediana promedia el tercero y el cuarto: (8 + 12)/2 = 10. Un dato nuevo sí mueve la mediana, aunque poco; 13,7 es la media.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Medidas de tendencia central",
+      "subtopic": "media, mediana y moda",
+      "content": "Un estudiante dice que la moda de los datos $2,\\ 3,\\ 3,\\ 5,\\ 5,\\ 7$ es $4$, porque está entre los dos valores más repetidos. ¿Qué es correcto?",
+      "options": [
+        "Tiene razón: cuando hay dos modas se promedian",
+        "Se equivoca: la moda es $2$, las veces que se repiten",
+        "Se equivoca: no hay moda, porque dos valores empatan",
+        "Se equivoca: los datos tienen dos modas, $3$ y $5$; la moda siempre es un valor que aparece en los datos"
+      ],
+      "correct_option": "Se equivoca: los datos tienen dos modas, $3$ y $5$; la moda siempre es un valor que aparece en los datos",
+      "difficulty": 1100,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: cuando hay dos modas se promedian": "moda_promedia_las_modas",
+        "Se equivoca: no hay moda, porque dos valores empatan": "moda_inexistente_con_empate",
+        "Se equivoca: la moda es $2$, las veces que se repiten": "moda_como_frecuencia"
+      },
+      "solucion": "3 y 5 aparecen dos veces cada uno, más que los demás: la distribución es bimodal. Las modas no se promedian (4 no aparece), un empate no borra la moda y 2 es su frecuencia.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Medidas de tendencia central",
+      "subtopic": "media ponderada y datos agrupados",
+      "content": "La nota final se calcula así: parciales $40\\,\\%$, trabajos $25\\,\\%$ y examen $35\\,\\%$. Si un estudiante sacó $3{,}5$ en parciales, $4{,}2$ en trabajos y $3{,}0$ en el examen, ¿cuál es su nota final?",
+      "options": [
+        "$\\approx 3{,}6$",
+        "$350$",
+        "$3{,}5$",
+        "$\\approx 3{,}57$"
+      ],
+      "correct_option": "$3{,}5$",
+      "difficulty": 900,
+      "demanda": "rutina",
+      "distractores": {
+        "$\\approx 3{,}57$": "media_ponderada_sin_pesos",
+        "$350$": "ponderada_olvida_dividir_por_100",
+        "$\\approx 3{,}6$": "ponderada_cruza_pesos"
+      },
+      "solucion": "0,40 · 3,5 + 0,25 · 4,2 + 0,35 · 3,0 = 1,4 + 1,05 + 1,05 = 3,5. Promediar las tres notas sin pesos da 3,57; 350 olvida que los pesos son porcentajes; 3,6 cambia los pesos de parciales y trabajos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Medidas de tendencia central",
+      "subtopic": "media ponderada y datos agrupados",
+      "content": "Los tiempos de $20$ estudiantes se agruparon así: $[0,\\ 10)$ min: $4$; $[10,\\ 20)$ min: $10$; $[20,\\ 30)$ min: $6$. Usando la marca de clase de cada intervalo, ¿cuál es la media estimada?",
+      "options": [
+        "$320$ min",
+        "$16$ min",
+        "$\\approx 6{,}7$ min",
+        "$15$ min"
+      ],
+      "correct_option": "$16$ min",
+      "difficulty": 1000,
+      "demanda": "rutina",
+      "distractores": {
+        "$15$ min": "agrupados_promedia_marcas",
+        "$\\approx 6{,}7$ min": "agrupados_promedia_frecuencias",
+        "$320$ min": "agrupados_olvida_dividir"
+      },
+      "solucion": "Marcas 5, 15 y 25: (5 · 4 + 15 · 10 + 25 · 6)/20 = (20 + 150 + 150)/20 = 16. 15 promedia las marcas sin frecuencias; 6,7 promedia las frecuencias; 320 es la suma sin dividir.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Medidas de tendencia central",
+      "subtopic": "media ponderada y datos agrupados",
+      "content": "Los tiempos de $20$ estudiantes se agruparon así: $[0,\\ 10)$ min: $4$; $[10,\\ 20)$ min: $9$; $[20,\\ 30)$ min: $7$. ¿En qué intervalo está la mediana y cuánto vale si se estima con $L + \\dfrac{n/2 - F}{f}\\cdot w$ ($L$: límite inferior del intervalo, $F$: frecuencia acumulada antes de él, $f$: su frecuencia, $w$: su ancho)?",
+      "options": [
+        "En $[10,\\ 20)$; vale $15$ min, la marca de clase",
+        "En $[10,\\ 20)$; vale $\\approx 16{,}7$ min",
+        "En $[10,\\ 20)$; vale $\\approx 21{,}1$ min",
+        "En $[20,\\ 30)$; vale $25$ min"
+      ],
+      "correct_option": "En $[10,\\ 20)$; vale $\\approx 16{,}7$ min",
+      "difficulty": 1150,
+      "demanda": "rutina",
+      "distractores": {
+        "En $[10,\\ 20)$; vale $15$ min, la marca de clase": "mediana_agrupada_usa_marca",
+        "En $[10,\\ 20)$; vale $\\approx 21{,}1$ min": "mediana_agrupada_olvida_restar_acumulada",
+        "En $[20,\\ 30)$; vale $25$ min": "mediana_agrupada_toma_el_ultimo"
+      },
+      "solucion": "n/2 = 10. Acumulado: 4 hasta 10 min y 13 hasta 20 min, así que el dato 10 está en [10, 20). 10 + (10 − 4)/9 · 10 ≈ 16,7. Sin restar los 4 de antes sale 10 + 10/9 · 10 ≈ 21,1.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Medidas de tendencia central",
+      "subtopic": "media ponderada y datos agrupados",
+      "content": "La nota de Mateo se calcula con el examen al $60\\,\\%$ y el taller al $40\\,\\%$. Dice que le conviene más subir un punto en el taller que en el examen. ¿Qué es correcto?",
+      "options": [
+        "Se equivoca: un punto más en el examen sube la nota final $0{,}6$, y en el taller solo $0{,}4$",
+        "Da igual: en los dos casos la nota final sube un punto",
+        "Tiene razón: un punto más en el taller sube la nota final $0{,}6$",
+        "Da igual: en los dos casos sube $0{,}5$, porque son dos notas"
+      ],
+      "correct_option": "Se equivoca: un punto más en el examen sube la nota final $0{,}6$, y en el taller solo $0{,}4$",
+      "difficulty": 1150,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: un punto más en el taller sube la nota final $0{,}6$": "ponderada_cruza_pesos",
+        "Da igual: en los dos casos la nota final sube un punto": "ponderada_ignora_pesos",
+        "Da igual: en los dos casos sube $0{,}5$, porque son dos notas": "media_ponderada_sin_pesos"
+      },
+      "solucion": "En una media ponderada cada punto de una nota aporta su peso: 0,6 en el examen y 0,4 en el taller. Solo en un promedio simple aportaría 0,5.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Medidas de tendencia central",
+      "subtopic": "carácter relativo de las medidas",
+      "content": "A un conjunto de datos se le agrega un valor mucho mayor que todos los demás. ¿Qué medida de tendencia central cambia más?",
+      "options": [
+        "Las dos cambian lo mismo",
+        "La media; la mediana cambia poco o nada",
+        "La mediana, porque cambia el dato del centro",
+        "Ninguna: un solo dato no cambia el centro"
+      ],
+      "correct_option": "La media; la mediana cambia poco o nada",
+      "difficulty": 900,
+      "demanda": "interpretacion",
+      "distractores": {
+        "La mediana, porque cambia el dato del centro": "mediana_sensible_a_atipicos",
+        "Las dos cambian lo mismo": "centro_iguales_ante_atipicos",
+        "Ninguna: un solo dato no cambia el centro": "atipico_no_afecta_media"
+      },
+      "solucion": "La media suma todos los valores, así que un dato enorme la arrastra. La mediana solo depende del orden: con un dato más se corre, como mucho, medio lugar.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Medidas de tendencia central",
+      "subtopic": "carácter relativo de las medidas",
+      "content": "Una tienda de zapatos quiere decidir de qué talla pedir más pares. ¿Qué medida le sirve?",
+      "options": [
+        "El rango de las tallas vendidas",
+        "La mediana de las tallas vendidas",
+        "La media de las tallas vendidas",
+        "La moda de las tallas vendidas: la talla que más se vende"
+      ],
+      "correct_option": "La moda de las tallas vendidas: la talla que más se vende",
+      "difficulty": 1100,
+      "demanda": "modelacion",
+      "distractores": {
+        "La media de las tallas vendidas": "media_para_decision_de_categoria",
+        "La mediana de las tallas vendidas": "mediana_para_decision_de_categoria",
+        "El rango de las tallas vendidas": "dispersion_como_centro"
+      },
+      "solucion": "Lo que se quiere es la talla con más demanda: eso es la moda. La media o la mediana pueden caer en una talla que casi nadie compra (o que no existe, como 37,4); el rango mide dispersión.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Medidas de tendencia central",
+      "subtopic": "carácter relativo de las medidas",
+      "content": "Unas notas de $0$ a $5$ tienen media $3{,}4$ y mediana $3{,}5$. Se pasan a una escala de $0$ a $100$ multiplicando cada nota por $20$. ¿Cuáles son la nueva media y la nueva mediana?",
+      "options": [
+        "$68$ y $3{,}5$",
+        "$68$ y $70$",
+        "$23{,}4$ y $23{,}5$",
+        "$3{,}4$ y $3{,}5$"
+      ],
+      "correct_option": "$68$ y $70$",
+      "difficulty": 1000,
+      "demanda": "rutina",
+      "distractores": {
+        "$23{,}4$ y $23{,}5$": "transformacion_suma_en_vez_de_multiplicar",
+        "$68$ y $3{,}5$": "transformacion_solo_la_media",
+        "$3{,}4$ y $3{,}5$": "transformacion_no_mueve_el_centro"
+      },
+      "solucion": "Multiplicar todos los datos por 20 multiplica la media y la mediana por 20: 68 y 70. Sumar 20 daría 23,4 y 23,5; la mediana también se transforma.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Medidas de tendencia central",
+      "subtopic": "carácter relativo de las medidas",
+      "content": "La estatura media de un curso es $165$ cm. Pedro dice: «Entonces la mitad del curso mide más de $165$ cm». ¿Qué es correcto?",
+      "options": [
+        "Tiene razón si el curso tiene un número par de estudiantes",
+        "No necesariamente: eso lo dice la mediana; la media y la mediana coinciden solo cuando los datos son simétricos",
+        "Tiene razón: la media siempre parte los datos en dos mitades",
+        "Se equivoca: la mitad del curso mide exactamente $165$ cm"
+      ],
+      "correct_option": "No necesariamente: eso lo dice la mediana; la media y la mediana coinciden solo cuando los datos son simétricos",
+      "difficulty": 1200,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: la media siempre parte los datos en dos mitades": "media_como_mediana",
+        "Se equivoca: la mitad del curso mide exactamente $165$ cm": "media_como_moda",
+        "Tiene razón si el curso tiene un número par de estudiantes": "paridad_decide_mediana"
+      },
+      "solucion": "La media es el punto de equilibrio de los valores, no el que deja la mitad a cada lado. Con unos pocos muy altos, la media puede quedar por encima de la mayoría.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Medidas de tendencia central",
+      "subtopic": "carácter relativo de las medidas",
+      "content": "Los tiempos de espera en un banco tienen media $18$ minutos y mediana $9$ minutos. ¿Qué indica esta diferencia?",
+      "options": [
+        "Que la mitad de los clientes esperó más de $18$ minutos",
+        "Que la mayoría de los clientes espera $18$ minutos",
+        "Que hay un error: la media y la mediana deben ser iguales",
+        "Que hay algunas esperas muy largas que suben la media: la distribución está sesgada a la derecha"
+      ],
+      "correct_option": "Que hay algunas esperas muy largas que suben la media: la distribución está sesgada a la derecha",
+      "difficulty": 1150,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Que la mayoría de los clientes espera $18$ minutos": "media_como_valor_mas_comun",
+        "Que hay un error: la media y la mediana deben ser iguales": "media_igual_mediana_siempre",
+        "Que la mitad de los clientes esperó más de $18$ minutos": "media_como_mediana"
+      },
+      "solucion": "La mitad espera 9 minutos o menos; para que la media sea 18 tiene que haber esperas mucho más largas. La media no es el valor más común ni divide en mitades.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Probabilidad y experimentos aleatorios",
+      "subtopic": "espacio muestral y probabilidad clásica",
+      "content": "Se lanzan dos monedas. Juan dice: «Hay tres resultados posibles: dos caras, dos sellos o una de cada una; por eso $P(\\text{una de cada una}) = \\dfrac{1}{3}$». ¿Qué es correcto?",
+      "options": [
+        "Se equivoca: $P = \\dfrac{1}{4}$, porque «una de cada una» es un solo resultado",
+        "Tiene razón: hay tres resultados posibles",
+        "Se equivoca: los resultados igualmente probables son CC, CS, SC y SS, así que $P(\\text{una de cada una}) = \\dfrac{2}{4} = \\dfrac{1}{2}$",
+        "Se equivoca: $P = \\dfrac{2}{3}$"
+      ],
+      "correct_option": "Se equivoca: los resultados igualmente probables son CC, CS, SC y SS, así que $P(\\text{una de cada una}) = \\dfrac{2}{4} = \\dfrac{1}{2}$",
+      "difficulty": 1100,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: hay tres resultados posibles": "espacio_muestral_no_equiprobable",
+        "Se equivoca: $P = \\dfrac{1}{4}$, porque «una de cada una» es un solo resultado": "cuenta_un_orden_solo",
+        "Se equivoca: $P = \\dfrac{2}{3}$": "favorables_sobre_desfavorables"
+      },
+      "solucion": "La regla de Laplace exige resultados igualmente probables. Distinguiendo las monedas hay 4: CS y SC son dos formas de «una de cada una». Por eso sale el doble de veces que dos caras.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Probabilidad y experimentos aleatorios",
+      "subtopic": "espacio muestral y probabilidad clásica",
+      "content": "Se saca al azar una ficha de una bolsa con fichas numeradas del $1$ al $20$. ¿Cuál es la probabilidad de que el número sea múltiplo de $3$ o de $5$?",
+      "options": [
+        "$\\dfrac{1}{20}$",
+        "$\\dfrac{1}{2}$",
+        "$\\dfrac{2}{5}$",
+        "$\\dfrac{9}{20}$"
+      ],
+      "correct_option": "$\\dfrac{9}{20}$",
+      "difficulty": 1150,
+      "demanda": "modelacion",
+      "distractores": {
+        "$\\dfrac{1}{2}$": "suma_sin_restar_interseccion",
+        "$\\dfrac{1}{20}$": "toma_solo_la_interseccion",
+        "$\\dfrac{2}{5}$": "resta_interseccion_dos_veces"
+      },
+      "solucion": "Múltiplos de 3: 3, 6, 9, 12, 15, 18 (6). De 5: 5, 10, 15, 20 (4). El 15 está en las dos listas: 6 + 4 − 1 = 9 casos favorables de 20. Sin restar el 15 salen 10; quitándolo de las dos, 8.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Probabilidad y experimentos aleatorios",
+      "subtopic": "espacio muestral y probabilidad clásica",
+      "content": "Una ruleta tiene $8$ sectores iguales: $3$ rojos, $4$ azules y $1$ verde. Ana dice que, como hay tres colores, la probabilidad de rojo es $\\dfrac{1}{3}$. ¿Qué es correcto?",
+      "options": [
+        "Tiene razón: hay tres colores posibles",
+        "Se equivoca: $P(\\text{rojo}) = \\dfrac{1}{8}$, un sector",
+        "Se equivoca: $P(\\text{rojo}) = \\dfrac{3}{5}$, rojos contra los demás",
+        "Se equivoca: los resultados igualmente probables son los $8$ sectores, así que $P(\\text{rojo}) = \\dfrac{3}{8}$"
+      ],
+      "correct_option": "Se equivoca: los resultados igualmente probables son los $8$ sectores, así que $P(\\text{rojo}) = \\dfrac{3}{8}$",
+      "difficulty": 1050,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: hay tres colores posibles": "espacio_muestral_no_equiprobable",
+        "Se equivoca: $P(\\text{rojo}) = \\dfrac{3}{5}$, rojos contra los demás": "favorables_sobre_desfavorables",
+        "Se equivoca: $P(\\text{rojo}) = \\dfrac{1}{8}$, un sector": "cuenta_un_sector_por_color"
+      },
+      "solucion": "Los colores no son igual de probables: el azul ocupa más ruleta que el verde. Contando sectores: 3 favorables de 8. 3/5 compara rojos con no rojos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Probabilidad y experimentos aleatorios",
+      "subtopic": "probabilidad frecuencial y simulación",
+      "content": "Se lanzó una tachuela $500$ veces y cayó con la punta hacia arriba $310$ veces. ¿Cuál es la mejor estimación de la probabilidad de que caiga con la punta hacia arriba?",
+      "options": [
+        "Aproximadamente $0{,}38$",
+        "$310$",
+        "$0{,}5$, porque hay dos formas de caer",
+        "Aproximadamente $0{,}62$"
+      ],
+      "correct_option": "Aproximadamente $0{,}62$",
+      "difficulty": 950,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$0{,}5$, porque hay dos formas de caer": "equiprobabilidad_sin_razon",
+        "$310$": "frecuencia_absoluta_como_probabilidad",
+        "Aproximadamente $0{,}38$": "frecuencia_del_complemento"
+      },
+      "solucion": "Sin un modelo de resultados iguales, la probabilidad se estima con la frecuencia relativa: 310/500 = 0,62. Dos formas de caer no son igual de probables en una tachuela; 0,38 es la otra posición.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Probabilidad y experimentos aleatorios",
+      "subtopic": "probabilidad frecuencial y simulación",
+      "content": "Al lanzar una moneda $10$ veces salieron $7$ caras. Si se lanza $1000$ veces más, ¿qué es lo más razonable esperar?",
+      "options": [
+        "Que siga saliendo cerca del $70\\,\\%$ de caras",
+        "Que salgan exactamente $500$ caras",
+        "Que salgan más sellos para compensar las caras de antes",
+        "Que la proporción de caras quede más cerca de $0{,}5$ que en los primeros $10$ lanzamientos"
+      ],
+      "correct_option": "Que la proporción de caras quede más cerca de $0{,}5$ que en los primeros $10$ lanzamientos",
+      "difficulty": 1150,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Que siga saliendo cerca del $70\\,\\%$ de caras": "muestra_pequena_como_tendencia",
+        "Que salgan más sellos para compensar las caras de antes": "falacia_del_jugador",
+        "Que salgan exactamente $500$ caras": "ley_grandes_numeros_como_exactitud"
+      },
+      "solucion": "Con pocos lanzamientos la frecuencia varía mucho; con muchos se estabiliza cerca de la probabilidad (ley de los grandes números). La moneda no recuerda lo anterior, y no tiene por qué dar exactamente la mitad.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Probabilidad y experimentos aleatorios",
+      "subtopic": "probabilidad frecuencial y simulación",
+      "content": "Para estimar la probabilidad de que en una familia con $3$ hijos haya al menos $2$ mujeres, se simula lanzando $3$ monedas (cara = mujer) $200$ veces. En $104$ lanzamientos salieron $2$ o más caras. ¿Qué es correcto?",
+      "options": [
+        "La estimación es $\\approx 0{,}52$, y el valor teórico es $\\dfrac{1}{2}$",
+        "La estimación es $\\approx 0{,}52$, y el valor teórico es $\\dfrac{3}{8}$",
+        "La estimación es $104$, y el valor teórico es $\\dfrac{1}{2}$",
+        "La estimación es $\\approx 0{,}48$, y el valor teórico es $\\dfrac{1}{2}$"
+      ],
+      "correct_option": "La estimación es $\\approx 0{,}52$, y el valor teórico es $\\dfrac{1}{2}$",
+      "difficulty": 1100,
+      "demanda": "modelacion",
+      "distractores": {
+        "La estimación es $104$, y el valor teórico es $\\dfrac{1}{2}$": "frecuencia_absoluta_como_probabilidad",
+        "La estimación es $\\approx 0{,}52$, y el valor teórico es $\\dfrac{3}{8}$": "cuenta_solo_exactamente_dos",
+        "La estimación es $\\approx 0{,}48$, y el valor teórico es $\\dfrac{1}{2}$": "frecuencia_del_complemento"
+      },
+      "solucion": "104/200 = 0,52. En teoría, de los 8 resultados CCC, CCS, CSC, SCC… cuatro tienen 2 o 3 caras: 4/8 = 1/2. 3/8 cuenta solo exactamente dos; 0,48 es la frecuencia de lo contrario.",
+      "fuente": "propia"
+    }
+  ]
+}

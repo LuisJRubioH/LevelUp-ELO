@@ -1,0 +1,304 @@
+{
+  "_nota": "Spec 008 ES: preguntas nuevas del mapa de Estadística (planeador, 2026-12-11). Subtemas: E11.E1, E11.E2, E11.E3",
+  "items": [
+    {
+      "grade": 11,
+      "nivel": "N1",
+      "topic": "Diseño de estudios y estimación",
+      "subtopic": "diseño de un estudio",
+      "content": "Se compara la nota final de los estudiantes que decidieron asistir a tutorías con la de quienes no asistieron. ¿Qué tipo de estudio es?",
+      "options": [
+        "Un experimento, porque se comparan dos grupos",
+        "Un censo, porque se mide a todos los estudiantes",
+        "Observacional: el investigador no decide quién asiste a tutorías",
+        "Un experimento, porque se miden notas"
+      ],
+      "correct_option": "Observacional: el investigador no decide quién asiste a tutorías",
+      "difficulty": 850,
+      "demanda": "rutina",
+      "distractores": {
+        "Un experimento, porque se comparan dos grupos": "observacional_como_experimento",
+        "Un experimento, porque se miden notas": "observacional_como_experimento",
+        "Un censo, porque se mide a todos los estudiantes": "confunde_censo_con_estudio"
+      },
+      "solucion": "En un experimento el investigador asigna el tratamiento; aquí cada estudiante eligió. Comparar grupos o medir no lo convierte en experimento.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N1",
+      "topic": "Diseño de estudios y estimación",
+      "subtopic": "diseño de un estudio",
+      "content": "¿Cuál de estas es una pregunta estadística, es decir, una que se responde con datos que varían?",
+      "options": [
+        "¿Cuántas horas tiene un día?",
+        "¿Cuántas horas duermen entre semana los estudiantes de 11.°?",
+        "¿Es bueno dormir?",
+        "¿Cuántas horas durmió Ana anoche?"
+      ],
+      "correct_option": "¿Cuántas horas duermen entre semana los estudiantes de 11.°?",
+      "difficulty": 1000,
+      "demanda": "interpretacion",
+      "distractores": {
+        "¿Cuántas horas durmió Ana anoche?": "pregunta_de_un_solo_dato",
+        "¿Cuántas horas tiene un día?": "pregunta_sin_variabilidad",
+        "¿Es bueno dormir?": "pregunta_sin_variable_medible"
+      },
+      "solucion": "Una pregunta estadística pide datos de muchos individuos que varían. Las horas de Ana son un solo dato; las horas del día no varían; «¿es bueno?» no dice qué medir.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N1",
+      "topic": "Diseño de estudios y estimación",
+      "subtopic": "diseño de un estudio",
+      "content": "Se quiere saber si un nuevo método de lectura mejora la comprensión. ¿Qué diseño permite concluir sobre el efecto del método?",
+      "options": [
+        "Aplicar el método nuevo al curso con mejores notas, para que se vea mejor el efecto",
+        "Aplicar el método a quienes se ofrezcan como voluntarios y compararlos con los demás",
+        "Aplicar el método nuevo a todos y ver si mejoran",
+        "Asignar al azar a cada estudiante al método nuevo o al tradicional y comparar al final los resultados de los dos grupos"
+      ],
+      "correct_option": "Asignar al azar a cada estudiante al método nuevo o al tradicional y comparar al final los resultados de los dos grupos",
+      "difficulty": 1100,
+      "demanda": "modelacion",
+      "distractores": {
+        "Aplicar el método a quienes se ofrezcan como voluntarios y compararlos con los demás": "autoseleccion_en_experimento",
+        "Aplicar el método nuevo a todos y ver si mejoran": "experimento_sin_grupo_control",
+        "Aplicar el método nuevo al curso con mejores notas, para que se vea mejor el efecto": "asignacion_sesgada"
+      },
+      "solucion": "Hace falta un grupo de comparación y que el azar decida quién recibe el método, para que los grupos sean parecidos en todo lo demás. Los voluntarios o el mejor curso ya son distintos de entrada; sin grupo control, la mejora puede venir de otra cosa.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N1",
+      "topic": "Diseño de estudios y estimación",
+      "subtopic": "diseño de un estudio",
+      "content": "Un estudio observacional encuentra que quienes van al trabajo en bicicleta tienen mejor salud. Los autores concluyen que la bicicleta causa la buena salud. ¿Qué es correcto?",
+      "options": [
+        "Se sigue si las personas del estudio se eligieron al azar",
+        "Se sigue, porque la diferencia de salud es grande",
+        "No se sigue: las personas sanas tienen más probabilidad de elegir la bicicleta; sin asignar al azar no se puede separar la causa",
+        "No se sigue, porque la salud no se puede medir"
+      ],
+      "correct_option": "No se sigue: las personas sanas tienen más probabilidad de elegir la bicicleta; sin asignar al azar no se puede separar la causa",
+      "difficulty": 1200,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Se sigue, porque la diferencia de salud es grande": "diferencia_grande_como_causa",
+        "Se sigue si las personas del estudio se eligieron al azar": "muestra_aleatoria_como_asignacion_aleatoria",
+        "No se sigue, porque la salud no se puede medir": "descarta_variable"
+      },
+      "solucion": "La relación puede ir al revés o deberse a otra variable (edad, dinero, hábitos). Elegir la muestra al azar permite generalizar, pero no asigna quién usa bicicleta: no prueba causa.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N1",
+      "topic": "Diseño de estudios y estimación",
+      "subtopic": "diseño de un estudio",
+      "content": "Se quiere estudiar si el uso del celular afecta el sueño de los estudiantes. ¿Cuál forma de medir «uso del celular» es la más adecuada?",
+      "options": [
+        "Preguntar la marca del celular de cada estudiante",
+        "Contar cuántos celulares hay en la casa de cada estudiante",
+        "Los minutos de pantalla que registra el celular de cada estudiante durante una semana",
+        "Preguntar «¿usas mucho el celular?», con respuesta sí o no"
+      ],
+      "correct_option": "Los minutos de pantalla que registra el celular de cada estudiante durante una semana",
+      "difficulty": 1150,
+      "demanda": "modelacion",
+      "distractores": {
+        "Preguntar «¿usas mucho el celular?», con respuesta sí o no": "variable_mal_definida",
+        "Contar cuántos celulares hay en la casa de cada estudiante": "variable_no_mide_lo_pedido",
+        "Preguntar la marca del celular de cada estudiante": "variable_no_mide_lo_pedido"
+      },
+      "solucion": "Una buena variable mide lo que se pregunta, de forma precisa y comparable: minutos de pantalla. «Mucho» cambia de persona a persona; los celulares de la casa o la marca no miden el uso.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N1",
+      "topic": "Diseño de estudios y estimación",
+      "subtopic": "diseño de un estudio",
+      "content": "¿Cuál de estas preguntas de encuesta está redactada sin inducir la respuesta?",
+      "options": [
+        "¿Usas la biblioteca y la sala de cómputo?",
+        "¿No crees que la biblioteca debería abrir más horas?",
+        "¿Con qué frecuencia usas la biblioteca del colegio?",
+        "¿Usas la biblioteca, como hacen los buenos estudiantes?"
+      ],
+      "correct_option": "¿Con qué frecuencia usas la biblioteca del colegio?",
+      "difficulty": 1150,
+      "demanda": "argumentacion",
+      "distractores": {
+        "¿No crees que la biblioteca debería abrir más horas?": "pregunta_sugestiva",
+        "¿Usas la biblioteca, como hacen los buenos estudiantes?": "pregunta_sugestiva",
+        "¿Usas la biblioteca y la sala de cómputo?": "pregunta_doble"
+      },
+      "solucion": "Una pregunta neutral no sugiere qué contestar ni junta dos cosas. «¿No crees…?» y «como hacen los buenos estudiantes» empujan a responder sí; la última mezcla dos lugares en una sola respuesta.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N1",
+      "topic": "Diseño de estudios y estimación",
+      "subtopic": "estimación y margen de error",
+      "content": "Una encuesta estima que el $45\\,\\%$ de los votantes apoya una propuesta, con un margen de error de $4$ puntos porcentuales y $95\\,\\%$ de confianza. ¿Qué intervalo se reporta para el apoyo en toda la población?",
+      "options": [
+        "Exactamente el $45\\,\\%$",
+        "Entre el $45\\,\\%$ y el $49\\,\\%$",
+        "Entre el $43\\,\\%$ y el $47\\,\\%$",
+        "Entre el $41\\,\\%$ y el $49\\,\\%$"
+      ],
+      "correct_option": "Entre el $41\\,\\%$ y el $49\\,\\%$",
+      "difficulty": 1000,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Exactamente el $45\\,\\%$": "margen_ignorado",
+        "Entre el $43\\,\\%$ y el $47\\,\\%$": "margen_dividido_entre_dos",
+        "Entre el $45\\,\\%$ y el $49\\,\\%$": "margen_toma_solo_un_extremo"
+      },
+      "solucion": "El intervalo es la estimación ± el margen: 45 − 4 = 41 y 45 + 4 = 49. El 45 % es solo el centro; el margen se aplica completo a cada lado.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N1",
+      "topic": "Diseño de estudios y estimación",
+      "subtopic": "estimación y margen de error",
+      "content": "Una regla aproximada para encuestas dice que el margen de error de un porcentaje es $\\dfrac{1}{\\sqrt{n}}$, con $n$ el número de encuestados. ¿Cuántas personas hay que encuestar para un margen de $2$ puntos porcentuales?",
+      "options": [
+        "$2500$",
+        "$50$",
+        "$1250$",
+        "$25$"
+      ],
+      "correct_option": "$2500$",
+      "difficulty": 1200,
+      "demanda": "rutina",
+      "distractores": {
+        "$50$": "margen_olvida_elevar_al_cuadrado",
+        "$25$": "margen_porcentaje_mal_convertido",
+        "$1250$": "margen_reparte_entre_dos"
+      },
+      "solucion": "2 puntos = 0,02. 1/√n = 0,02 → √n = 50 → n = 2500. 50 es √n; 25 sale de usar 0,2; 1250 divide el resultado entre 2.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N1",
+      "topic": "Diseño de estudios y estimación",
+      "subtopic": "validez de las conclusiones",
+      "content": "Un sondeo da $48\\,\\%$ al candidato A y $45\\,\\%$ al B, cada uno con margen de error de $3$ puntos. Un titular dice: «A va ganando». ¿Qué es correcto?",
+      "options": [
+        "El titular es correcto, porque $48$ es mayor que $45$",
+        "Están empatados exactamente",
+        "No se puede asegurar: los intervalos, de $45$ a $51$ y de $42$ a $48$, se superponen; la diferencia está dentro del margen",
+        "Va ganando B, porque con el margen puede llegar a $48$"
+      ],
+      "correct_option": "No se puede asegurar: los intervalos, de $45$ a $51$ y de $42$ a $48$, se superponen; la diferencia está dentro del margen",
+      "difficulty": 1000,
+      "demanda": "argumentacion",
+      "distractores": {
+        "El titular es correcto, porque $48$ es mayor que $45$": "margen_ignorado",
+        "Va ganando B, porque con el margen puede llegar a $48$": "margen_toma_solo_un_extremo",
+        "Están empatados exactamente": "superposicion_como_empate_exacto"
+      },
+      "solucion": "Con el margen, A puede estar entre 45 y 51 y B entre 42 y 48: los intervalos se cruzan, así que el sondeo no distingue quién va adelante. Tampoco dice que estén empatados.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N1",
+      "topic": "Diseño de estudios y estimación",
+      "subtopic": "validez de las conclusiones",
+      "content": "Una aplicación de salud encuesta a sus usuarios y el $85\\,\\%$ dice que hace ejercicio cada semana. La empresa concluye que el $85\\,\\%$ de los colombianos hace ejercicio. ¿Qué es correcto?",
+      "options": [
+        "No se sigue: los usuarios de una aplicación de salud no representan a todos los colombianos",
+        "No se sigue: para saber algo habría que preguntar a todos los colombianos",
+        "Se sigue, porque el $85\\,\\%$ es una mayoría clara",
+        "Se sigue, si la aplicación tiene millones de usuarios"
+      ],
+      "correct_option": "No se sigue: los usuarios de una aplicación de salud no representan a todos los colombianos",
+      "difficulty": 1100,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Se sigue, si la aplicación tiene millones de usuarios": "tamano_compensa_sesgo",
+        "No se sigue: para saber algo habría que preguntar a todos los colombianos": "exige_censo",
+        "Se sigue, porque el $85\\,\\%$ es una mayoría clara": "porcentaje_alto_como_prueba"
+      },
+      "solucion": "Quien usa una aplicación de salud probablemente se cuida más: la muestra está sesgada. Muchos usuarios no corrigen el sesgo, y no hace falta un censo: basta una muestra aleatoria del país.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N1",
+      "topic": "Diseño de estudios y estimación",
+      "subtopic": "validez de las conclusiones",
+      "content": "Un estudio reporta un intervalo con $95\\,\\%$ de confianza para el promedio de horas de lectura semanal. ¿Qué significa ese $95\\,\\%$?",
+      "options": [
+        "Que si se repitiera el muestreo muchas veces, cerca del $95\\,\\%$ de los intervalos construidos así contendría el promedio real",
+        "Que el promedio real es el centro del intervalo con probabilidad $95\\,\\%$",
+        "Que el $5\\,\\%$ de las respuestas de la encuesta están mal",
+        "Que el $95\\,\\%$ de los encuestados lee una cantidad de horas dentro del intervalo"
+      ],
+      "correct_option": "Que si se repitiera el muestreo muchas veces, cerca del $95\\,\\%$ de los intervalos construidos así contendría el promedio real",
+      "difficulty": 1200,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Que el $95\\,\\%$ de los encuestados lee una cantidad de horas dentro del intervalo": "confianza_como_porcentaje_de_datos",
+        "Que el $5\\,\\%$ de las respuestas de la encuesta están mal": "confianza_como_error_de_respuesta",
+        "Que el promedio real es el centro del intervalo con probabilidad $95\\,\\%$": "confianza_como_probabilidad_del_centro"
+      },
+      "solucion": "La confianza habla del método: de cada 100 muestras, unas 95 dan un intervalo que atrapa el valor real. No dice cuántos encuestados caen en el intervalo, ni que haya respuestas malas, ni que el centro sea el valor real.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N1",
+      "topic": "Diseño de estudios y estimación",
+      "subtopic": "validez de las conclusiones",
+      "content": "En dos colegios se toma una muestra de $50$ estudiantes. El promedio de horas de lectura semanal es $3{,}1$ en el primero y $3{,}4$ en el segundo, cada uno con margen de error de $0{,}5$ horas. ¿Qué se puede concluir?",
+      "options": [
+        "Que en el segundo colegio se lee más, porque $3{,}4$ es mayor que $3{,}1$",
+        "Que no se pueden comparar, porque las dos muestras tienen el mismo tamaño",
+        "Que en el segundo colegio se lee un $0{,}3\\,\\%$ más",
+        "Que no hay evidencia de una diferencia: los intervalos, de $2{,}6$ a $3{,}6$ y de $2{,}9$ a $3{,}9$, se superponen mucho"
+      ],
+      "correct_option": "Que no hay evidencia de una diferencia: los intervalos, de $2{,}6$ a $3{,}6$ y de $2{,}9$ a $3{,}9$, se superponen mucho",
+      "difficulty": 1250,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Que en el segundo colegio se lee más, porque $3{,}4$ es mayor que $3{,}1$": "margen_ignorado",
+        "Que en el segundo colegio se lee un $0{,}3\\,\\%$ más": "diferencia_como_porcentaje",
+        "Que no se pueden comparar, porque las dos muestras tienen el mismo tamaño": "comparacion_exige_tamanos_distintos"
+      },
+      "solucion": "La diferencia, 0,3 horas, es menor que el margen de cada estimación; los intervalos se cruzan y los dos promedios reales podrían ser iguales. 0,3 son horas, no un porcentaje; muestras del mismo tamaño sí se comparan.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N1",
+      "topic": "Diseño de estudios y estimación",
+      "subtopic": "validez de las conclusiones",
+      "content": "Un estudio con $2000$ adultos encontró que, en promedio, quienes duermen menos de $6$ horas rinden menos en el trabajo. Laura duerme $5$ horas y es la mejor de su oficina, así que dice que el estudio está mal. ¿Qué es correcto?",
+      "options": [
+        "Laura debe rendir menos de lo que cree, porque el estudio lo prueba para cada persona",
+        "El estudio está mal porque $2000$ personas son muy pocas",
+        "El estudio describe una tendencia del grupo, no lo que le pasa a cada persona; un caso que no la sigue no la refuta",
+        "Laura tiene razón: un contraejemplo invalida el estudio"
+      ],
+      "correct_option": "El estudio describe una tendencia del grupo, no lo que le pasa a cada persona; un caso que no la sigue no la refuta",
+      "difficulty": 1300,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Laura tiene razón: un contraejemplo invalida el estudio": "contraejemplo_refuta_tendencia",
+        "El estudio está mal porque $2000$ personas son muy pocas": "tamano_insuficiente_sin_razon",
+        "Laura debe rendir menos de lo que cree, porque el estudio lo prueba para cada persona": "tendencia_aplicada_a_cada_individuo"
+      },
+      "solucion": "Una conclusión estadística habla de promedios: dentro del grupo hay personas por encima y por debajo. Un caso individual no la contradice, y la tendencia no dicta lo que le pasa a cada uno. 2000 es una muestra grande.",
+      "fuente": "propia"
+    }
+  ]
+}

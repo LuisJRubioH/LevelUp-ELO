@@ -117,3 +117,40 @@ citados entre paréntesis.
   aproximación* (C11.L1).
 
 CI (`tests/unit/domain/test_spec008_le_lecciones.py`) falla si una lección no sigue este formato.
+
+## Fichas de Estadística 10.° y 11.° (spec 008 ES)
+
+Una por subtema de `Implementacion/MAPA_ESTADISTICA_10_11.md`. Ids `E10.xx` (curso «Estadística 10.°») y
+`E11.xx` (curso «Estadística 11.°»); mismo formato y misma prueba de CI que las de arriba.
+
+| Id | Subtema | Ficha | Estado |
+|---|---|---|---|
+| E10.C1 | media, mediana y moda | [E10.C1_media_mediana_y_moda.md](E10.C1_media_mediana_y_moda.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E10.C2 | media ponderada y datos agrupados | [E10.C2_media_ponderada_y_datos_agrupados.md](E10.C2_media_ponderada_y_datos_agrupados.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E10.C3 | carácter relativo de las medidas | [E10.C3_caracter_relativo_de_las_medidas.md](E10.C3_caracter_relativo_de_las_medidas.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E10.D1 | cuartiles, percentiles y diagrama de caja | [E10.D1_cuartiles_percentiles_y_diagrama_de_caja.md](E10.D1_cuartiles_percentiles_y_diagrama_de_caja.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E10.D2 | rango, varianza y desviación estándar | [E10.D2_rango_varianza_y_desviacion_estandar.md](E10.D2_rango_varianza_y_desviacion_estandar.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E10.D3 | comparar distribuciones | [E10.D3_comparar_distribuciones.md](E10.D3_comparar_distribuciones.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E10.M1 | población, muestra y variables | [E10.M1_poblacion_muestra_y_variables.md](E10.M1_poblacion_muestra_y_variables.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E10.M2 | métodos de muestreo | [E10.M2_metodos_de_muestreo.md](E10.M2_metodos_de_muestreo.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E10.M3 | tablas de frecuencia y gráficos | [E10.M3_tablas_de_frecuencia_y_graficos.md](E10.M3_tablas_de_frecuencia_y_graficos.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E10.M4 | lectura crítica de estudios y gráficos | [E10.M4_lectura_critica_de_estudios_y_graficos.md](E10.M4_lectura_critica_de_estudios_y_graficos.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E10.P1 | espacio muestral y probabilidad clásica | [E10.P1_espacio_muestral_y_probabilidad_clasica.md](E10.P1_espacio_muestral_y_probabilidad_clasica.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E10.P2 | probabilidad frecuencial y simulación | [E10.P2_probabilidad_frecuencial_y_simulacion.md](E10.P2_probabilidad_frecuencial_y_simulacion.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E10.P3 | conteo básico | [E10.P3_conteo_basico.md](E10.P3_conteo_basico.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E10.P4 | unión, complemento y diagramas de Venn | [E10.P4_union_complemento_y_diagramas_de_venn.md](E10.P4_union_complemento_y_diagramas_de_venn.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E11.E1 | diseño de un estudio | [E11.E1_diseno_de_un_estudio.md](E11.E1_diseno_de_un_estudio.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E11.E2 | estimación y margen de error | [E11.E2_estimacion_y_margen_de_error.md](E11.E2_estimacion_y_margen_de_error.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E11.E3 | validez de las conclusiones | [E11.E3_validez_de_las_conclusiones.md](E11.E3_validez_de_las_conclusiones.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E11.P1 | probabilidad condicional | [E11.P1_probabilidad_condicional.md](E11.P1_probabilidad_condicional.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E11.P2 | independencia | [E11.P2_independencia.md](E11.P2_independencia.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E11.P3 | variable aleatoria y valor esperado | [E11.P3_variable_aleatoria_y_valor_esperado.md](E11.P3_variable_aleatoria_y_valor_esperado.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E11.P4 | binomial y noción de normal | [E11.P4_binomial_y_nocion_de_normal.md](E11.P4_binomial_y_nocion_de_normal.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E11.R1 | diagramas de dispersión | [E11.R1_diagramas_de_dispersion.md](E11.R1_diagramas_de_dispersion.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E11.R2 | coeficiente de variación | [E11.R2_coeficiente_de_variacion.md](E11.R2_coeficiente_de_variacion.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E11.R3 | covarianza y correlación | [E11.R3_covarianza_y_correlacion.md](E11.R3_covarianza_y_correlacion.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E11.R4 | recta de regresión y causalidad | [E11.R4_recta_de_regresion_y_causalidad.md](E11.R4_recta_de_regresion_y_causalidad.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E11.T1 | permutaciones | [E11.T1_permutaciones.md](E11.T1_permutaciones.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E11.T2 | combinaciones | [E11.T2_combinaciones.md](E11.T2_combinaciones.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E11.T3 | con y sin reemplazo | [E11.T3_con_y_sin_reemplazo.md](E11.T3_con_y_sin_reemplazo.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |
+| E11.T4 | probabilidad con conteo | [E11.T4_probabilidad_con_conteo.md](E11.T4_probabilidad_con_conteo.md) | nueva (spec 008 ES, 2026-12-11); la dueña revisa el texto |

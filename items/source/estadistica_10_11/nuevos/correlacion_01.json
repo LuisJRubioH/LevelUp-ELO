@@ -1,0 +1,444 @@
+{
+  "_nota": "Spec 008 ES: preguntas nuevas del mapa de Estadística (planeador, 2026-12-11). Subtemas: E11.R1, E11.R2, E11.R3, E11.R4",
+  "items": [
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Correlación y regresión",
+      "subtopic": "diagramas de dispersión",
+      "content": "La gráfica muestra las horas de estudio en la semana y el puntaje en una prueba de $12$ estudiantes. ¿Qué describe mejor la relación?",
+      "options": [
+        "A más horas de estudio, menor puntaje: asociación negativa",
+        "A más horas de estudio, el puntaje tiende a ser mayor: asociación positiva",
+        "No hay relación, porque algunos puntos no siguen la tendencia",
+        "Cada hora de estudio sube el puntaje exactamente $10$ puntos"
+      ],
+      "correct_option": "A más horas de estudio, el puntaje tiende a ser mayor: asociación positiva",
+      "difficulty": 850,
+      "demanda": "interpretacion",
+      "distractores": {
+        "A más horas de estudio, menor puntaje: asociación negativa": "asociacion_lee_el_signo_al_reves",
+        "No hay relación, porque algunos puntos no siguen la tendencia": "asociacion_exige_puntos_alineados",
+        "Cada hora de estudio sube el puntaje exactamente $10$ puntos": "asociacion_como_regla_exacta"
+      },
+      "solucion": "La nube sube de izquierda a derecha: asociación positiva. Que haya puntos fuera de la tendencia no la anula, y una asociación no es una regla exacta.",
+      "fuente": "propia",
+      "image": "correlacion_01_01.png"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Correlación y regresión",
+      "subtopic": "diagramas de dispersión",
+      "content": "La gráfica muestra el fertilizante aplicado a $12$ parcelas y su producción. ¿Qué describe mejor la relación?",
+      "options": [
+        "Asociación negativa: más fertilizante, menos producción",
+        "No hay relación, porque los puntos no forman una recta",
+        "Asociación positiva: más fertilizante, siempre más producción",
+        "Hay relación, pero no lineal: la producción sube hasta unos $60$ kg de fertilizante y después baja"
+      ],
+      "correct_option": "Hay relación, pero no lineal: la producción sube hasta unos $60$ kg de fertilizante y después baja",
+      "difficulty": 1000,
+      "demanda": "interpretacion",
+      "distractores": {
+        "No hay relación, porque los puntos no forman una recta": "asociacion_no_lineal_como_nula",
+        "Asociación positiva: más fertilizante, siempre más producción": "asociacion_mira_solo_un_tramo",
+        "Asociación negativa: más fertilizante, menos producción": "asociacion_lee_el_signo_al_reves"
+      },
+      "solucion": "Los puntos forman un arco: crecen hasta cerca de 60 kg y luego decrecen. Una relación puede ser fuerte sin ser lineal; mirar solo un tramo da una conclusión falsa.",
+      "fuente": "propia",
+      "image": "correlacion_01_02.png"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Correlación y regresión",
+      "subtopic": "diagramas de dispersión",
+      "content": "En un diagrama de dispersión de edad (años) y estatura (cm) de $20$ niños de $6$ a $12$ años, todos los puntos siguen una tendencia creciente salvo uno: $(8,\\ 190)$. ¿Qué es lo más razonable?",
+      "options": [
+        "Revisar ese dato: $190$ cm a los $8$ años es casi imposible, y es probable que sea un error de registro",
+        "Borrarlo sin revisar, porque arruina la tendencia",
+        "No concluir nada: con un dato raro el diagrama no sirve",
+        "Concluir que la estatura no depende de la edad"
+      ],
+      "correct_option": "Revisar ese dato: $190$ cm a los $8$ años es casi imposible, y es probable que sea un error de registro",
+      "difficulty": 1100,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Borrarlo sin revisar, porque arruina la tendencia": "atipico_se_borra_sin_revisar",
+        "Concluir que la estatura no depende de la edad": "atipico_cambia_la_conclusion",
+        "No concluir nada: con un dato raro el diagrama no sirve": "descarta_por_un_caso"
+      },
+      "solucion": "Un dato atípico se revisa antes de decidir: puede ser un error (aquí casi seguro) o un caso real. No se borra a ciegas, ni cambia la conclusión de los otros 19, ni invalida el diagrama.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Correlación y regresión",
+      "subtopic": "diagramas de dispersión",
+      "content": "Se registran varios viajes en carro que empiezan con el tanque lleno: en el eje $x$, los kilómetros recorridos; en el eje $y$, la gasolina que queda en el tanque al final. ¿Qué asociación se espera en el diagrama de dispersión?",
+      "options": [
+        "Negativa y perfecta: todos los puntos sobre una recta, porque cada carro gasta lo mismo por kilómetro",
+        "Negativa: a más kilómetros recorridos, menos gasolina queda",
+        "Ninguna, porque el tanque se llena antes de cada viaje",
+        "Positiva, porque los dos números crecen durante el viaje"
+      ],
+      "correct_option": "Negativa: a más kilómetros recorridos, menos gasolina queda",
+      "difficulty": 950,
+      "demanda": "modelacion",
+      "distractores": {
+        "Positiva, porque los dos números crecen durante el viaje": "asociacion_lee_el_signo_al_reves",
+        "Ninguna, porque el tanque se llena antes de cada viaje": "asociacion_no_ve_la_dependencia",
+        "Negativa y perfecta: todos los puntos sobre una recta, porque cada carro gasta lo mismo por kilómetro": "asociacion_como_regla_exacta"
+      },
+      "solucion": "Lo que queda en el tanque disminuye con la distancia: asociación negativa. La gasolina gastada crece, pero no es la variable del eje y. No es perfecta: los carros y las vías consumen distinto.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Correlación y regresión",
+      "subtopic": "diagramas de dispersión",
+      "content": "¿En cuál de estas descripciones de un diagrama de dispersión es más fuerte la asociación lineal?",
+      "options": [
+        "Los puntos están muy cerca de una recta que baja",
+        "Los puntos están muy cerca de una recta horizontal",
+        "Los puntos forman una curva en forma de U",
+        "Los puntos están muy dispersos alrededor de una recta que sube con mucha pendiente"
+      ],
+      "correct_option": "Los puntos están muy cerca de una recta que baja",
+      "difficulty": 1150,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Los puntos están muy dispersos alrededor de una recta que sube con mucha pendiente": "asociacion_fuerza_como_pendiente",
+        "Los puntos forman una curva en forma de U": "asociacion_no_lineal_como_lineal",
+        "Los puntos están muy cerca de una recta horizontal": "asociacion_horizontal_como_fuerte"
+      },
+      "solucion": "La fuerza de la asociación lineal es qué tan cerca de una recta quedan los puntos, suba o baje, sin importar la pendiente. Una U no es lineal; una recta horizontal dice que y no cambia con x: no hay asociación.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Correlación y regresión",
+      "subtopic": "coeficiente de variación",
+      "content": "Un conjunto de datos tiene media $50$ y desviación estándar $5$. ¿Cuál es su coeficiente de variación?",
+      "options": [
+        "$45\\,\\%$",
+        "$10\\,\\%$",
+        "$1000\\,\\%$",
+        "$250\\,\\%$"
+      ],
+      "correct_option": "$10\\,\\%$",
+      "difficulty": 900,
+      "demanda": "rutina",
+      "distractores": {
+        "$250\\,\\%$": "cv_multiplica_en_vez_de_dividir",
+        "$1000\\,\\%$": "cv_invierte_el_cociente",
+        "$45\\,\\%$": "cv_resta_en_vez_de_dividir"
+      },
+      "solucion": "CV = desviación/media · 100 % = 5/50 · 100 % = 10 %. 250 es 50 · 5; 1000 % sale de 50/5; 45 es 50 − 5.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Correlación y regresión",
+      "subtopic": "coeficiente de variación",
+      "content": "El peso de un grupo de elefantes tiene media $5000$ kg y desviación estándar $400$ kg; el de un grupo de ratones, media $20$ g y desviación $4$ g. ¿Qué grupo tiene pesos relativamente más variables?",
+      "options": [
+        "Los ratones: su coeficiente de variación es $20\\,\\%$ y el de los elefantes $8\\,\\%$",
+        "No se pueden comparar, porque están en unidades distintas",
+        "Los elefantes: su coeficiente es $1250\\,\\%$ y el de los ratones $500\\,\\%$",
+        "Los elefantes: su desviación, $400$, es mucho mayor que $4$"
+      ],
+      "correct_option": "Los ratones: su coeficiente de variación es $20\\,\\%$ y el de los elefantes $8\\,\\%$",
+      "difficulty": 1100,
+      "demanda": "modelacion",
+      "distractores": {
+        "Los elefantes: su desviación, $400$, es mucho mayor que $4$": "compara_desviaciones_con_medias_distintas",
+        "No se pueden comparar, porque están en unidades distintas": "cv_cree_que_necesita_misma_unidad",
+        "Los elefantes: su coeficiente es $1250\\,\\%$ y el de los ratones $500\\,\\%$": "cv_invierte_el_cociente"
+      },
+      "solucion": "Con medias tan distintas se compara la dispersión relativa: 400/5000 = 8 % y 4/20 = 20 %. El CV no tiene unidades, por eso sirve justo aquí; 5000/400 y 20/4 invierten el cociente.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Correlación y regresión",
+      "subtopic": "coeficiente de variación",
+      "content": "Carlos dice: «Un coeficiente de variación de $5\\,\\%$ en unas notas de $0$ a $100$ y uno de $5\\,\\%$ en estaturas en centímetros significan lo mismo: en los dos casos la desviación estándar es $5$». ¿Qué es correcto?",
+      "options": [
+        "Tiene razón: un coeficiente de $5\\,\\%$ siempre corresponde a una desviación de $5$",
+        "Se equivoca: el coeficiente de las estaturas se expresa en centímetros",
+        "Se equivoca: un coeficiente de $5\\,\\%$ indica que el $5\\,\\%$ de los datos se aleja de la media",
+        "Se equivoca: el coeficiente es relativo; en cada caso la desviación es el $5\\,\\%$ de su propia media, que puede ser distinta"
+      ],
+      "correct_option": "Se equivoca: el coeficiente es relativo; en cada caso la desviación es el $5\\,\\%$ de su propia media, que puede ser distinta",
+      "difficulty": 1200,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: un coeficiente de $5\\,\\%$ siempre corresponde a una desviación de $5$": "cv_como_desviacion_absoluta",
+        "Se equivoca: el coeficiente de las estaturas se expresa en centímetros": "cv_le_pone_unidades",
+        "Se equivoca: un coeficiente de $5\\,\\%$ indica que el $5\\,\\%$ de los datos se aleja de la media": "cv_como_porcentaje_de_datos"
+      },
+      "solucion": "CV = desviación/media. Si la media de las notas es 60, la desviación es 3; si la media de las estaturas es 160 cm, es 8 cm. El CV no tiene unidades y no cuenta datos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Correlación y regresión",
+      "subtopic": "coeficiente de variación",
+      "content": "La máquina A llena botellas de $250$ ml con desviación estándar $5$ ml; la B, de $1000$ ml con desviación $12$ ml. ¿Cuáles son sus coeficientes de variación y cuál es relativamente más precisa?",
+      "options": [
+        "A: $50\\,\\%$ y B: $\\approx 83\\,\\%$; la A es más precisa",
+        "A: $2\\,\\%$ y B: $1{,}2\\,\\%$; la A es más precisa porque su desviación es menor",
+        "A: $2\\,\\%$ y B: $1{,}2\\,\\%$; la B es relativamente más precisa",
+        "A: $0{,}02\\,\\%$ y B: $0{,}012\\,\\%$; la B es más precisa"
+      ],
+      "correct_option": "A: $2\\,\\%$ y B: $1{,}2\\,\\%$; la B es relativamente más precisa",
+      "difficulty": 1000,
+      "demanda": "rutina",
+      "distractores": {
+        "A: $2\\,\\%$ y B: $1{,}2\\,\\%$; la A es más precisa porque su desviación es menor": "compara_desviaciones_con_medias_distintas",
+        "A: $50\\,\\%$ y B: $\\approx 83\\,\\%$; la A es más precisa": "cv_invierte_el_cociente",
+        "A: $0{,}02\\,\\%$ y B: $0{,}012\\,\\%$; la B es más precisa": "cv_confunde_decimal_con_porcentaje"
+      },
+      "solucion": "5/250 = 0,02 = 2 % y 12/1000 = 0,012 = 1,2 %. Menor CV, menor dispersión relativa: B. Comparar 5 con 12 ignora que las medias son distintas; 0,02 ya es 2 %.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Correlación y regresión",
+      "subtopic": "coeficiente de variación",
+      "content": "El rendimiento mensual del fondo X tiene media $2\\,\\%$ y desviación $1\\,\\%$; el del fondo Y, media $4\\,\\%$ y desviación $3\\,\\%$. ¿Cuál tiene menos variación por cada unidad de rendimiento?",
+      "options": [
+        "Ninguno: en los dos la desviación es menor que la media",
+        "X: su desviación es el $50\\,\\%$ de su media; en Y es el $75\\,\\%$",
+        "X, porque su desviación es $1$ y la de Y es $3$",
+        "Y, porque rinde más"
+      ],
+      "correct_option": "X: su desviación es el $50\\,\\%$ de su media; en Y es el $75\\,\\%$",
+      "difficulty": 1150,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Y, porque rinde más": "compara_solo_el_centro",
+        "X, porque su desviación es $1$ y la de Y es $3$": "compara_desviaciones_con_medias_distintas",
+        "Ninguno: en los dos la desviación es menor que la media": "cv_menor_que_uno_como_igual"
+      },
+      "solucion": "La pregunta es por la variación relativa: CV de X = 1/2 = 50 %, de Y = 3/4 = 75 %. Comparar 1 con 3 llega a X por una razón que no sirve (con otras medias fallaría).",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Correlación y regresión",
+      "subtopic": "covarianza y correlación",
+      "content": "Entre las horas diarias de videojuego y el promedio de notas de un grupo de estudiantes, el coeficiente de correlación es $r = -0{,}92$. ¿Qué significa?",
+      "options": [
+        "Asociación débil, porque el coeficiente es negativo",
+        "Por cada hora de videojuego, el promedio baja $0{,}92$",
+        "Asociación lineal negativa fuerte: a más horas de videojuego, el promedio tiende a ser menor",
+        "Los videojuegos hacen que baje el promedio"
+      ],
+      "correct_option": "Asociación lineal negativa fuerte: a más horas de videojuego, el promedio tiende a ser menor",
+      "difficulty": 1000,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Asociación débil, porque el coeficiente es negativo": "correlacion_signo_como_fuerza",
+        "Por cada hora de videojuego, el promedio baja $0{,}92$": "correlacion_como_pendiente",
+        "Los videojuegos hacen que baje el promedio": "correlacion_como_causalidad"
+      },
+      "solucion": "|r| cerca de 1 indica asociación lineal fuerte; el signo indica que va en sentido contrario. r no es la pendiente de la recta ni prueba causa.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Correlación y regresión",
+      "subtopic": "covarianza y correlación",
+      "content": "Cuatro estudios dan estos coeficientes de correlación: $0{,}3$; $-0{,}8$; $0{,}6$ y $-0{,}1$. ¿Cuál indica la asociación lineal más fuerte?",
+      "options": [
+        "$0{,}6$, porque es el mayor de los positivos",
+        "Ninguno: una asociación es fuerte solo si $r = 1$",
+        "$-0{,}1$, porque es el más cercano a cero",
+        "$-0{,}8$"
+      ],
+      "correct_option": "$-0{,}8$",
+      "difficulty": 1100,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$0{,}6$, porque es el mayor de los positivos": "correlacion_signo_como_fuerza",
+        "$-0{,}1$, porque es el más cercano a cero": "correlacion_cero_como_fuerte",
+        "Ninguno: una asociación es fuerte solo si $r = 1$": "correlacion_exige_uno"
+      },
+      "solucion": "La fuerza la da el valor absoluto: 0,3; 0,8; 0,6; 0,1. El mayor es 0,8, aunque sea negativo. Cerca de 0 es débil; no hace falta r = 1 para una asociación fuerte.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Correlación y regresión",
+      "subtopic": "covarianza y correlación",
+      "content": "Un estudiante toma $x = -2,\\ -1,\\ 0,\\ 1,\\ 2$ y $y = x^2$, calcula el coeficiente de correlación y obtiene $r = 0$. Concluye: «$x$ e $y$ no tienen ninguna relación». ¿Qué es correcto?",
+      "options": [
+        "Tiene razón: $r = 0$ significa que no hay ninguna relación",
+        "Se equivoca: $r = 0$ solo dice que no hay relación lineal; aquí $y$ está determinada por $x$ y los puntos forman una parábola",
+        "Se equivoca: como $y$ depende de $x$, $r$ debe valer $1$",
+        "Tiene razón, y además $r = 0$ muestra que los datos están mal tomados"
+      ],
+      "correct_option": "Se equivoca: $r = 0$ solo dice que no hay relación lineal; aquí $y$ está determinada por $x$ y los puntos forman una parábola",
+      "difficulty": 1200,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: $r = 0$ significa que no hay ninguna relación": "correlacion_cero_como_sin_relacion",
+        "Se equivoca: como $y$ depende de $x$, $r$ debe valer $1$": "correlacion_dependencia_como_r_uno",
+        "Tiene razón, y además $r = 0$ muestra que los datos están mal tomados": "correlacion_cero_como_error"
+      },
+      "solucion": "Con medias 0 y 2, la suma de productos de diferencias es (−2)(2) + (−1)(−1) + 0 + (1)(−1) + (2)(2) = 0, así que r = 0. Pero y = x² es una relación exacta, no lineal: r mide solo lo lineal.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Correlación y regresión",
+      "subtopic": "covarianza y correlación",
+      "content": "Para las horas de estudio $x = 1,\\ 2,\\ 3,\\ 4$ y las notas $y = 2,\\ 4,\\ 5,\\ 7$, Pablo calcula la covarianza (promedio de los productos de las diferencias respecto a las medias) y obtiene $2$. Dice: «La correlación es débil, porque $2$ es un número pequeño». ¿Qué es correcto?",
+      "options": [
+        "Se equivoca: la covarianza depende de las unidades; al dividirla entre las desviaciones ($\\approx 1{,}12$ y $\\approx 1{,}80$) da $r \\approx 0{,}99$, una correlación casi perfecta",
+        "Se equivoca: la correlación es $2$, muy fuerte",
+        "Tiene razón: una covarianza menor que $5$ indica correlación débil",
+        "Tiene razón: la correlación es $2/4 = 0{,}5$, moderada"
+      ],
+      "correct_option": "Se equivoca: la covarianza depende de las unidades; al dividirla entre las desviaciones ($\\approx 1{,}12$ y $\\approx 1{,}80$) da $r \\approx 0{,}99$, una correlación casi perfecta",
+      "difficulty": 1300,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: una covarianza menor que $5$ indica correlación débil": "covarianza_como_fuerza",
+        "Se equivoca: la correlación es $2$, muy fuerte": "correlacion_sin_dividir_por_desviaciones",
+        "Tiene razón: la correlación es $2/4 = 0{,}5$, moderada": "correlacion_divide_por_n"
+      },
+      "solucion": "Medias 2,5 y 4,5; productos 3,75 + 0,25 + 0,25 + 3,75 = 8; covarianza 8/4 = 2 (Pablo calculó bien). Desviaciones √1,25 ≈ 1,118 y √3,25 ≈ 1,803; r = 2/(1,118 · 1,803) ≈ 0,99. El tamaño de la covarianza no mide la fuerza.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Correlación y regresión",
+      "subtopic": "recta de regresión y causalidad",
+      "content": "La recta de ajuste entre las horas de estudio ($x$) y la nota ($y$) de un curso es $y = 2{,}1 + 0{,}4x$. ¿Qué nota predice para $5$ horas de estudio?",
+      "options": [
+        "$10{,}9$",
+        "$2{,}0$",
+        "$2{,}5$",
+        "$4{,}1$"
+      ],
+      "correct_option": "$4{,}1$",
+      "difficulty": 900,
+      "demanda": "rutina",
+      "distractores": {
+        "$2{,}5$": "regresion_suma_x_sin_pendiente",
+        "$10{,}9$": "regresion_intercambia_coeficientes",
+        "$2{,}0$": "regresion_olvida_el_intercepto"
+      },
+      "solucion": "y = 2,1 + 0,4 · 5 = 2,1 + 2 = 4,1. 2,5 suma la pendiente sin multiplicar; 10,9 es 0,4 + 2,1 · 5; 2,0 olvida el 2,1.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Correlación y regresión",
+      "subtopic": "recta de regresión y causalidad",
+      "content": "El arriendo mensual $y$ (en miles de pesos) de apartamentos de un barrio se ajusta con la recta $y = 200 + 12x$, donde $x$ es el área en m². ¿Qué significa el $12$?",
+      "options": [
+        "Un apartamento de $0$ m² cuesta $12$ mil pesos",
+        "Por cada m² adicional, el arriendo predicho aumenta $12$ mil pesos",
+        "Todo apartamento del barrio cuesta exactamente $200 + 12x$",
+        "Por cada $12$ m², el arriendo sube mil pesos"
+      ],
+      "correct_option": "Por cada m² adicional, el arriendo predicho aumenta $12$ mil pesos",
+      "difficulty": 1000,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Un apartamento de $0$ m² cuesta $12$ mil pesos": "regresion_confunde_pendiente_e_intercepto",
+        "Todo apartamento del barrio cuesta exactamente $200 + 12x$": "regresion_como_regla_exacta",
+        "Por cada $12$ m², el arriendo sube mil pesos": "regresion_invierte_la_pendiente"
+      },
+      "solucion": "La pendiente es el cambio predicho en y por cada unidad de x: 12 mil pesos por m². El 200 es el intercepto. La recta resume la tendencia; los arriendos reales se apartan de ella.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Correlación y regresión",
+      "subtopic": "recta de regresión y causalidad",
+      "content": "Con datos de niños de $2$ a $10$ años se obtuvo la recta estatura (cm) $= 80 + 6 \\cdot$ edad (años). Alguien la usa para predecir la estatura a los $40$ años: $320$ cm. ¿Qué es correcto?",
+      "options": [
+        "Es razonable: una recta de ajuste sirve para cualquier edad",
+        "No es razonable: la recta se ajustó entre $2$ y $10$ años, y la estatura deja de crecer; extrapolar tan lejos no vale",
+        "No es razonable: la predicción correcta es $80 + 6 = 86$ cm",
+        "Es razonable si el coeficiente de correlación de los datos está cerca de $1$"
+      ],
+      "correct_option": "No es razonable: la recta se ajustó entre $2$ y $10$ años, y la estatura deja de crecer; extrapolar tan lejos no vale",
+      "difficulty": 1150,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Es razonable: una recta de ajuste sirve para cualquier edad": "regresion_extrapola_sin_limite",
+        "No es razonable: la predicción correcta es $80 + 6 = 86$ cm": "regresion_olvida_multiplicar",
+        "Es razonable si el coeficiente de correlación de los datos está cerca de $1$": "correlacion_alta_justifica_extrapolar"
+      },
+      "solucion": "La recta describe la tendencia en el rango de los datos (2 a 10 años). Fuera de él no hay evidencia, y aquí se sabe que la estatura se estabiliza. Un r alto dentro del rango no autoriza a extrapolar.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Correlación y regresión",
+      "subtopic": "recta de regresión y causalidad",
+      "content": "En los municipios de una región, el número de bibliotecas y el número de delitos al año tienen un coeficiente de correlación $r = 0{,}85$. Un concejal propone cerrar bibliotecas para bajar los delitos. ¿Qué es correcto?",
+      "options": [
+        "La propuesta no se sigue, porque $r = 0{,}85$ es una correlación débil",
+        "Tiene sentido: $r = 0{,}85$ prueba que las bibliotecas causan delitos",
+        "La propuesta no se sigue de los datos: las dos cantidades crecen con la población del municipio, y una tercera variable puede explicar la correlación",
+        "Tiene sentido si además la recta de ajuste tiene pendiente positiva"
+      ],
+      "correct_option": "La propuesta no se sigue de los datos: las dos cantidades crecen con la población del municipio, y una tercera variable puede explicar la correlación",
+      "difficulty": 1250,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene sentido: $r = 0{,}85$ prueba que las bibliotecas causan delitos": "correlacion_como_causalidad",
+        "La propuesta no se sigue, porque $r = 0{,}85$ es una correlación débil": "correlacion_fuerza_mal_leida",
+        "Tiene sentido si además la recta de ajuste tiene pendiente positiva": "pendiente_como_prueba_de_causa"
+      },
+      "solucion": "Correlación no es causalidad. Los municipios más poblados tienen más bibliotecas y más delitos: la población explica ambas. 0,85 es fuerte, y la pendiente positiva solo repite el signo de r.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Correlación y regresión",
+      "subtopic": "recta de regresión y causalidad",
+      "content": "Entre dos variables se sabe: $r = 0{,}8$; la media de $x$ es $10$ y su desviación $2$; la media de $y$ es $50$ y su desviación $5$. La pendiente de la recta de regresión es $b = r \\cdot \\dfrac{s_y}{s_x}$ y la recta pasa por el punto de las medias. ¿Cuál es la recta?",
+      "options": [
+        "$y = 30 + 2x$",
+        "$y = 46{,}8 + 0{,}32x$",
+        "$y = 50 + 2x$",
+        "$y = 42 + 0{,}8x$"
+      ],
+      "correct_option": "$y = 30 + 2x$",
+      "difficulty": 1200,
+      "demanda": "rutina",
+      "distractores": {
+        "$y = 50 + 2x$": "regresion_usa_media_como_intercepto",
+        "$y = 42 + 0{,}8x$": "regresion_usa_r_como_pendiente",
+        "$y = 46{,}8 + 0{,}32x$": "regresion_invierte_las_desviaciones"
+      },
+      "solucion": "b = 0,8 · 5/2 = 2. Como pasa por (10, 50): a = 50 − 2 · 10 = 30. Usar 50 como intercepto olvida restar; 0,8 no es la pendiente; 0,8 · 2/5 = 0,32 invierte las desviaciones.",
+      "fuente": "propia"
+    }
+  ]
+}

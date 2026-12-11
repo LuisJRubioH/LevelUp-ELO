@@ -25,12 +25,14 @@ from src.domain.bank.mapa_10_11 import MAPS, map_problem
 COURSE_BY_NAME = {
     "Trigonometría y Geometría Analítica": "trigonometria",
     "Precálculo y cálculo": "precalculo_calculo",
+    "Estadística 10.°": "estadistica_10",  # spec 008 ES (FR-108)
+    "Estadística 11.°": "estadistica_11",
 }
 
-_ID = re.compile(r"^(?:T10|C11)\.[A-Z]\d+$")
-_FILE = re.compile(r"^((?:T10|C11)\.[A-Z]\d+)_[a-z0-9_]+\.md$")
+_ID = re.compile(r"^(?:T10|C11|E10|E11)\.[A-Z]\d+$")
+_FILE = re.compile(r"^((?:T10|C11|E10|E11)\.[A-Z]\d+)_[a-z0-9_]+\.md$")
 # A map id the text cites in passing, «(T10.F2)» or «(C11.F4)»: an internal code.
-_CITED_ID = re.compile(r"\s*\((?:T10|C11)\.[A-Z]\d+\)")
+_CITED_ID = re.compile(r"\s*\((?:T10|C11|E10|E11)\.[A-Z]\d+\)")
 _PRACTICE = re.compile(r"«(?P<course>[^»]+)»\s*→\s*(?P<topic>[^→]+?)\s*→\s*\*(?P<sub>[^*]+)\*")
 _LESSON_MARK = "**Va en:**"
 _PLACE = re.compile(r"^«(?P<course>[^»]+)»\s*→\s*(?P<topic>[^→]+?)\.?$")
