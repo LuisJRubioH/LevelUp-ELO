@@ -1,0 +1,1491 @@
+{
+  "date": "2026-12-10",
+  "branch": "codex/008-constructor-priority2",
+  "base_commit": "981fbbdc34cc8b2acac69b067fe73912e87a7a9d",
+  "state": "Complete 51-question source submission; planner review/publication pending. One mathematically verified item is held by a catalogue-description clarification.",
+  "authority": "Merged PR #234: Implementacion/encargos/ENCARGO_06_prioridad_2_del_mapa_10_11.md, closed catalogue and unmodified original checkers 06 and 03.",
+  "scope": "Only four new question batches, 17 native mathematical PNGs, the formal encargo-07 sidecar and review JSON. No published bank, ID manifest, checker, catalogue, implementation, specification, test or frontend file was edited.",
+  "questions": 51,
+  "grade_10": 46,
+  "grade_11": 5,
+  "figures": 17,
+  "distractors": 153,
+  "demands": {
+    "rutina": 8,
+    "interpretacion": 16,
+    "modelacion": 8,
+    "argumentacion": 19
+  },
+  "subtopics": [
+    {
+      "subtopic": "arco y sector",
+      "questions": 5,
+      "at_least_1100": 3,
+      "routine": 1
+    },
+    {
+      "subtopic": "funciones inversas",
+      "questions": 7,
+      "at_least_1100": 4,
+      "routine": 1
+    },
+    {
+      "subtopic": "gráficas y transformaciones",
+      "questions": 7,
+      "at_least_1100": 4,
+      "routine": 1
+    },
+    {
+      "subtopic": "suma y diferencia de ángulos",
+      "questions": 5,
+      "at_least_1100": 2,
+      "routine": 1
+    },
+    {
+      "subtopic": "transformaciones de gráficas",
+      "questions": 5,
+      "at_least_1100": 3,
+      "routine": 1
+    },
+    {
+      "subtopic": "velocidad angular",
+      "questions": 6,
+      "at_least_1100": 3,
+      "routine": 1
+    },
+    {
+      "subtopic": "verificación de identidades",
+      "questions": 6,
+      "at_least_1100": 3,
+      "routine": 0
+    },
+    {
+      "subtopic": "ángulo de referencia y coterminales",
+      "questions": 6,
+      "at_least_1100": 3,
+      "routine": 1
+    },
+    {
+      "subtopic": "ángulo doble y medio",
+      "questions": 4,
+      "at_least_1100": 2,
+      "routine": 1
+    }
+  ],
+  "files": [
+    {
+      "path": "items/source/mapa_10_11/nuevos/angulos_01.json",
+      "items": 17,
+      "sha256_lf": "026d690358656b89c384ed73f5cacba3cb86767656bde4181c08aca2b2324687",
+      "demands": {
+        "rutina": 3,
+        "interpretacion": 6,
+        "modelacion": 3,
+        "argumentacion": 5
+      },
+      "difficulty_bands": {
+        "below_900": 6,
+        "900_to_1199": 5,
+        "1200_plus": 6
+      },
+      "doubts": 0
+    },
+    {
+      "path": "items/source/mapa_10_11/nuevos/trigonometricas_01.json",
+      "items": 14,
+      "sha256_lf": "3fd125dfcf7257631629933626356a9e2b886289c940d6aedd1af345b1a16d4a",
+      "demands": {
+        "rutina": 2,
+        "interpretacion": 5,
+        "modelacion": 2,
+        "argumentacion": 5
+      },
+      "difficulty_bands": {
+        "below_900": 4,
+        "900_to_1199": 4,
+        "1200_plus": 6
+      },
+      "doubts": 1
+    },
+    {
+      "path": "items/source/mapa_10_11/nuevos/identidades_01.json",
+      "items": 15,
+      "sha256_lf": "f8fbca35c57031dc35e3a883ce06521643f6f5d396a5acc97d17c13fe8b4e91d",
+      "demands": {
+        "rutina": 2,
+        "interpretacion": 3,
+        "modelacion": 2,
+        "argumentacion": 8
+      },
+      "difficulty_bands": {
+        "below_900": 4,
+        "900_to_1199": 5,
+        "1200_plus": 6
+      },
+      "doubts": 0
+    },
+    {
+      "path": "items/source/mapa_10_11/nuevos/transformaciones_01.json",
+      "items": 5,
+      "sha256_lf": "444eb0c1a851505601a24b0d6fb7106a0b57decf0f5df189c66efc6817ee0284",
+      "demands": {
+        "interpretacion": 2,
+        "rutina": 1,
+        "modelacion": 1,
+        "argumentacion": 1
+      },
+      "difficulty_bands": {
+        "below_900": 1,
+        "900_to_1199": 2,
+        "1200_plus": 2
+      },
+      "doubts": 0
+    }
+  ],
+  "figure_reviews": [
+    {
+      "path": "items/source/mapa_10_11/nuevos/img/angulos_01_02.png",
+      "sha256": "e8daaecf981a6842acea95801588ebf048d3f57825ab6fdfa646516443d0ece0",
+      "specification": {
+        "file": "angulos_01_02.png",
+        "kind": "sector",
+        "r": 3,
+        "theta": "2*pi/3",
+        "angle_label": "$2\\pi/3$ rad"
+      },
+      "visual_review": "passed: values, axis units, principal domains, angular orientation, vertex coordinates and table labels checked in three contact sheets; the shortened revolutions/second header also inspected at native size."
+    },
+    {
+      "path": "items/source/mapa_10_11/nuevos/img/angulos_01_05.png",
+      "sha256": "8805c7d3b7b133bec91883c6bf7ac9653a7fcc4e9391b961bf9e7f38993a73c1",
+      "specification": {
+        "file": "angulos_01_05.png",
+        "kind": "table",
+        "headers": [
+          "Sector",
+          "Radio (m)",
+          "Ángulo (rad)"
+        ],
+        "rows": [
+          [
+            "A",
+            "3",
+            "$\\pi/2$"
+          ],
+          [
+            "B",
+            "4",
+            "$\\pi/3$"
+          ],
+          [
+            "C",
+            "5",
+            "$4\\pi/5$"
+          ]
+        ]
+      },
+      "visual_review": "passed: values, axis units, principal domains, angular orientation, vertex coordinates and table labels checked in three contact sheets; the shortened revolutions/second header also inspected at native size."
+    },
+    {
+      "path": "items/source/mapa_10_11/nuevos/img/angulos_01_07.png",
+      "sha256": "cfbcf55a6b253e8266794851548e9201e14a558094962df5a9ed2e29a8339a36",
+      "specification": {
+        "file": "angulos_01_07.png",
+        "kind": "reference_ray",
+        "degrees": 230
+      },
+      "visual_review": "passed: values, axis units, principal domains, angular orientation, vertex coordinates and table labels checked in three contact sheets; the shortened revolutions/second header also inspected at native size."
+    },
+    {
+      "path": "items/source/mapa_10_11/nuevos/img/angulos_01_09.png",
+      "sha256": "ee180c69d9a9da1000d8dac93c4cdcd117fbc1b608960a47b34794eb4ccf2801",
+      "specification": {
+        "file": "angulos_01_09.png",
+        "kind": "table",
+        "headers": [
+          "Registro",
+          "Ángulo (rad)"
+        ],
+        "rows": [
+          [
+            "A",
+            "$17\\pi/6$"
+          ],
+          [
+            "B",
+            "$26\\pi/3$"
+          ],
+          [
+            "C",
+            "$23\\pi/4$"
+          ]
+        ]
+      },
+      "visual_review": "passed: values, axis units, principal domains, angular orientation, vertex coordinates and table labels checked in three contact sheets; the shortened revolutions/second header also inspected at native size."
+    },
+    {
+      "path": "items/source/mapa_10_11/nuevos/img/angulos_01_13.png",
+      "sha256": "d9b83fb93983b0b91ced6ea2446fcd728fe80fc9a901eefdeb9d585365f2ed78",
+      "specification": {
+        "file": "angulos_01_13.png",
+        "kind": "angular_line",
+        "slope": 3,
+        "intercept": 2
+      },
+      "visual_review": "passed: values, axis units, principal domains, angular orientation, vertex coordinates and table labels checked in three contact sheets; the shortened revolutions/second header also inspected at native size."
+    },
+    {
+      "path": "items/source/mapa_10_11/nuevos/img/angulos_01_15.png",
+      "sha256": "45607f0b1ce1f1c84c0f128e209ef78c1220c36eea25f4e68687fbfe025ad683",
+      "specification": {
+        "file": "angulos_01_15.png",
+        "kind": "table",
+        "headers": [
+          "Pieza",
+          "Radio (m)",
+          "Vueltas/s"
+        ],
+        "rows": [
+          [
+            "A",
+            "0,2",
+            "2"
+          ],
+          [
+            "B",
+            "0,3",
+            "3"
+          ],
+          [
+            "C",
+            "0,4",
+            "1,5"
+          ]
+        ]
+      },
+      "visual_review": "passed: values, axis units, principal domains, angular orientation, vertex coordinates and table labels checked in three contact sheets; the shortened revolutions/second header also inspected at native size."
+    },
+    {
+      "path": "items/source/mapa_10_11/nuevos/img/trigonometricas_01_02.png",
+      "sha256": "0575283527c74bc805b13cc0ddc31a1b6329664da444c4acf854bfe2edc298b3",
+      "specification": {
+        "file": "trigonometricas_01_02.png",
+        "kind": "sinusoid",
+        "a": -2,
+        "b": "pi/2",
+        "c": 0,
+        "d": 3,
+        "x": [
+          0,
+          8
+        ],
+        "x_mode": "numbers"
+      },
+      "visual_review": "passed: values, axis units, principal domains, angular orientation, vertex coordinates and table labels checked in three contact sheets; the shortened revolutions/second header also inspected at native size."
+    },
+    {
+      "path": "items/source/mapa_10_11/nuevos/img/trigonometricas_01_03.png",
+      "sha256": "03d3b7378a04d2bcc4d583f78066660ab9d5e8fa4a5cd4c49417f6950f178c88",
+      "specification": {
+        "file": "trigonometricas_01_03.png",
+        "kind": "table",
+        "headers": [
+          "t (s)",
+          "Altura (m)"
+        ],
+        "rows": [
+          [
+            "0",
+            "1"
+          ],
+          [
+            "1",
+            "3"
+          ],
+          [
+            "2",
+            "5"
+          ],
+          [
+            "3",
+            "3"
+          ],
+          [
+            "4",
+            "1"
+          ]
+        ]
+      },
+      "visual_review": "passed: values, axis units, principal domains, angular orientation, vertex coordinates and table labels checked in three contact sheets; the shortened revolutions/second header also inspected at native size."
+    },
+    {
+      "path": "items/source/mapa_10_11/nuevos/img/trigonometricas_01_06.png",
+      "sha256": "9f4b20c0a8cf53546391d55044c5dd4839fe18df01bf6e94d3ec358fe3e034b1",
+      "specification": {
+        "file": "trigonometricas_01_06.png",
+        "kind": "sinusoid",
+        "a": 1,
+        "b": 2,
+        "c": "-pi/3",
+        "d": 0,
+        "x": [
+          "-pi/2",
+          "pi"
+        ],
+        "x_mode": "pi"
+      },
+      "visual_review": "passed: values, axis units, principal domains, angular orientation, vertex coordinates and table labels checked in three contact sheets; the shortened revolutions/second header also inspected at native size."
+    },
+    {
+      "path": "items/source/mapa_10_11/nuevos/img/trigonometricas_01_09.png",
+      "sha256": "03ee59000d243d46e2cd5f9d1c70f5f8809f376aa06e1aded346f99ef03f99e3",
+      "specification": {
+        "file": "trigonometricas_01_09.png",
+        "kind": "restricted_cos"
+      },
+      "visual_review": "passed: values, axis units, principal domains, angular orientation, vertex coordinates and table labels checked in three contact sheets; the shortened revolutions/second header also inspected at native size."
+    },
+    {
+      "path": "items/source/mapa_10_11/nuevos/img/trigonometricas_01_10.png",
+      "sha256": "72ec6e182f0a77d8105d2d42e48693f84fff4b2eea21ec2b302c6b0b3a98e9ac",
+      "specification": {
+        "file": "trigonometricas_01_10.png",
+        "kind": "table",
+        "headers": [
+          "$\\theta$ (rad)",
+          "$\\sin\\theta$"
+        ],
+        "rows": [
+          [
+            "$-\\pi/2$",
+            "-1"
+          ],
+          [
+            "$-\\pi/6$",
+            "$-1/2$"
+          ],
+          [
+            "0",
+            "0"
+          ],
+          [
+            "$\\pi/6$",
+            "$1/2$"
+          ],
+          [
+            "$\\pi/2$",
+            "1"
+          ]
+        ]
+      },
+      "visual_review": "passed: values, axis units, principal domains, angular orientation, vertex coordinates and table labels checked in three contact sheets; the shortened revolutions/second header also inspected at native size."
+    },
+    {
+      "path": "items/source/mapa_10_11/nuevos/img/identidades_01_02.png",
+      "sha256": "76d102d333d0bc7649553830a83d433490d5238ee641a9ae437f6b9ecd24b527",
+      "specification": {
+        "file": "identidades_01_02.png",
+        "kind": "table",
+        "headers": [
+          "Ángulo",
+          "Seno",
+          "Coseno"
+        ],
+        "rows": [
+          [
+            "A",
+            "$3/5$",
+            "$4/5$"
+          ],
+          [
+            "B",
+            "$5/13$",
+            "$12/13$"
+          ]
+        ]
+      },
+      "visual_review": "passed: values, axis units, principal domains, angular orientation, vertex coordinates and table labels checked in three contact sheets; the shortened revolutions/second header also inspected at native size."
+    },
+    {
+      "path": "items/source/mapa_10_11/nuevos/img/identidades_01_03.png",
+      "sha256": "be315a0ffdce7144af54b7e1e49e1c02ee94e9160a783939646b103e84eeed99",
+      "specification": {
+        "file": "identidades_01_03.png",
+        "kind": "two_rays",
+        "angles": [
+          30,
+          45
+        ]
+      },
+      "visual_review": "passed: values, axis units, principal domains, angular orientation, vertex coordinates and table labels checked in three contact sheets; the shortened revolutions/second header also inspected at native size."
+    },
+    {
+      "path": "items/source/mapa_10_11/nuevos/img/identidades_01_07.png",
+      "sha256": "cb3f3e80ba1cf7e541f90c25d2d4f63ea49f2c73bcb18b113d995e98e0c42ea3",
+      "specification": {
+        "file": "identidades_01_07.png",
+        "kind": "table",
+        "headers": [
+          "Dato",
+          "Valor"
+        ],
+        "rows": [
+          [
+            "$\\cos\\beta$",
+            "$7/25$"
+          ],
+          [
+            "Cuadrante de β",
+            "I"
+          ]
+        ]
+      },
+      "visual_review": "passed: values, axis units, principal domains, angular orientation, vertex coordinates and table labels checked in three contact sheets; the shortened revolutions/second header also inspected at native size."
+    },
+    {
+      "path": "items/source/mapa_10_11/nuevos/img/transformaciones_01_01.png",
+      "sha256": "82fc13a9c7fe6d84ac389bb8167f3c5881c73d09cfda62e00c0640d45452cf62",
+      "specification": {
+        "file": "transformaciones_01_01.png",
+        "kind": "table",
+        "headers": [
+          "x",
+          "f(x)"
+        ],
+        "rows": [
+          [
+            "-2",
+            "3"
+          ],
+          [
+            "0",
+            "-1"
+          ],
+          [
+            "1",
+            "4"
+          ],
+          [
+            "3",
+            "2"
+          ]
+        ]
+      },
+      "visual_review": "passed: values, axis units, principal domains, angular orientation, vertex coordinates and table labels checked in three contact sheets; the shortened revolutions/second header also inspected at native size."
+    },
+    {
+      "path": "items/source/mapa_10_11/nuevos/img/transformaciones_01_04.png",
+      "sha256": "6750d6e9998dc8b5388762f3017f6e17103c7afc17edfb7e2d3bf2ab0869d2e4",
+      "specification": {
+        "file": "transformaciones_01_04.png",
+        "kind": "polyline",
+        "points": [
+          [
+            -2,
+            0
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        "peak": [
+          2,
+          4
+        ]
+      },
+      "visual_review": "passed: values, axis units, principal domains, angular orientation, vertex coordinates and table labels checked in three contact sheets; the shortened revolutions/second header also inspected at native size."
+    },
+    {
+      "path": "items/source/mapa_10_11/nuevos/img/transformaciones_01_05.png",
+      "sha256": "bd62e7ff58f9ef7eee406faac34adbbecf8b5df8e66cdba2ada221e9c165d1d8",
+      "specification": {
+        "file": "transformaciones_01_05.png",
+        "kind": "polyline",
+        "points": [
+          [
+            -2,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "peak": [
+          1,
+          4
+        ]
+      },
+      "visual_review": "passed: values, axis units, principal domains, angular orientation, vertex coordinates and table labels checked in three contact sheets; the shortened revolutions/second header also inspected at native size."
+    }
+  ],
+  "mathematics": {
+    "questions": 51,
+    "computed_distractors": 132,
+    "semantic_distractors": 21,
+    "items": [
+      {
+        "file": "angulos_01.json",
+        "item": 1,
+        "kind": "arc",
+        "parameters": {
+          "r": 45,
+          "theta": "pi/90"
+        },
+        "verified": true,
+        "result": "pi/2",
+        "mode": "scalar",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "angulos_01.json",
+        "item": 2,
+        "kind": "sector",
+        "parameters": {
+          "r": 3,
+          "theta": "2*pi/3"
+        },
+        "verified": true,
+        "result": "3*pi",
+        "mode": "scalar",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "angulos_01.json",
+        "item": 3,
+        "kind": "sector",
+        "parameters": {
+          "r": "2/5",
+          "theta": "3*pi/4"
+        },
+        "verified": true,
+        "result": "3*pi/50",
+        "mode": "scalar",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "angulos_01.json",
+        "item": 4,
+        "kind": "sector",
+        "parameters": {
+          "r": 4,
+          "theta": "pi/2"
+        },
+        "verified": true,
+        "result": "4*pi",
+        "mode": "scalar",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "angulos_01.json",
+        "item": 5,
+        "kind": "sector",
+        "parameters": {
+          "r": 5,
+          "theta": "4*pi/5"
+        },
+        "verified": true,
+        "result": "10*pi",
+        "mode": "scalar",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "angulos_01.json",
+        "item": 6,
+        "kind": "reference_deg",
+        "parameters": {
+          "angle": 570
+        },
+        "verified": true,
+        "result": "30",
+        "mode": "scalar",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "angulos_01.json",
+        "item": 7,
+        "kind": "reference_deg",
+        "parameters": {
+          "angle": 230
+        },
+        "verified": true,
+        "result": "50",
+        "mode": "scalar",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "angulos_01.json",
+        "item": 8,
+        "kind": "orientation_deg",
+        "parameters": {
+          "start": 25,
+          "turn": 1030
+        },
+        "verified": true,
+        "result": "335",
+        "mode": "scalar",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "angulos_01.json",
+        "item": 9,
+        "kind": "reference_rad",
+        "parameters": {
+          "angle": "26*pi/3"
+        },
+        "verified": true,
+        "result": "pi/3",
+        "mode": "scalar",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "angulos_01.json",
+        "item": 10,
+        "kind": "orientation_deg",
+        "parameters": {
+          "start": 0,
+          "turn": 845
+        },
+        "verified": true,
+        "result": "125",
+        "mode": "scalar",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "angulos_01.json",
+        "item": 11,
+        "kind": "orientation_reference_rad",
+        "parameters": {
+          "angle": "-17*pi/6"
+        },
+        "verified": true,
+        "result": "(7*pi/6, pi/6)",
+        "mode": "pair",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "angulos_01.json",
+        "item": 12,
+        "kind": "rpm_linear",
+        "parameters": {
+          "rpm": 24,
+          "r": "1/4"
+        },
+        "verified": true,
+        "result": "pi/5",
+        "mode": "scalar",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "angulos_01.json",
+        "item": 13,
+        "kind": "linear_from_angular_graph",
+        "parameters": {
+          "points": [
+            [
+              0,
+              2
+            ],
+            [
+              4,
+              14
+            ]
+          ],
+          "r": "1/5"
+        },
+        "verified": true,
+        "result": "3/5",
+        "mode": "scalar",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "angulos_01.json",
+        "item": 14,
+        "kind": "pulley",
+        "parameters": {
+          "r1": "3/25",
+          "omega1": 5,
+          "r2": "3/10"
+        },
+        "verified": true,
+        "result": "2",
+        "mode": "scalar",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "angulos_01.json",
+        "item": 15,
+        "kind": "rps_linear",
+        "parameters": {
+          "rps": 3,
+          "r": "3/10"
+        },
+        "verified": true,
+        "result": "9*pi/5",
+        "mode": "scalar",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "angulos_01.json",
+        "item": 16,
+        "kind": "clock_linear",
+        "parameters": {
+          "r": "9/50",
+          "period": 3600
+        },
+        "verified": true,
+        "result": "pi/10000",
+        "mode": "scalar",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "angulos_01.json",
+        "item": 17,
+        "kind": "gears",
+        "parameters": {
+          "rpm1": 30,
+          "r1": 4,
+          "r2": 10
+        },
+        "verified": true,
+        "result": "12",
+        "mode": "scalar",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "trigonometricas_01.json",
+        "item": 1,
+        "kind": "amplitude",
+        "parameters": {
+          "a": -3
+        },
+        "verified": true,
+        "result": "3",
+        "mode": "scalar",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "trigonometricas_01.json",
+        "item": 2,
+        "kind": "period",
+        "parameters": {
+          "b": "pi/2"
+        },
+        "verified": true,
+        "result": "4",
+        "mode": "scalar",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "trigonometricas_01.json",
+        "item": 3,
+        "kind": "range",
+        "parameters": {
+          "min": 1,
+          "max": 5
+        },
+        "verified": true,
+        "result": "(1, 5)",
+        "mode": "range",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "trigonometricas_01.json",
+        "item": 4,
+        "kind": "sinusoidal_model",
+        "parameters": {
+          "a": 4,
+          "b": "pi/4",
+          "d": 6
+        },
+        "verified": true,
+        "result": "4*sin(pi*t/4) + 6",
+        "mode": "model",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "trigonometricas_01.json",
+        "item": 5,
+        "kind": "period",
+        "parameters": {
+          "b": 4
+        },
+        "verified": true,
+        "result": "pi/2",
+        "mode": "scalar",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "trigonometricas_01.json",
+        "item": 6,
+        "kind": "phase_shift",
+        "parameters": {
+          "b": 2,
+          "c": "-pi/3"
+        },
+        "verified": true,
+        "result": "pi/6",
+        "mode": "phase",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "trigonometricas_01.json",
+        "item": 7,
+        "kind": "amplitude_range",
+        "parameters": {
+          "a": -2,
+          "d": 5
+        },
+        "verified": true,
+        "result": "(2, 3, 7)",
+        "mode": "amplitude_range",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "trigonometricas_01.json",
+        "item": 8,
+        "kind": "asin",
+        "parameters": {
+          "value": "1/2"
+        },
+        "verified": true,
+        "result": "pi/6",
+        "mode": "scalar",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "trigonometricas_01.json",
+        "item": 9,
+        "kind": "acos",
+        "parameters": {
+          "value": "-1/2"
+        },
+        "verified": true,
+        "result": "2*pi/3",
+        "mode": "scalar",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "trigonometricas_01.json",
+        "item": 10,
+        "kind": "asin",
+        "parameters": {
+          "value": "-1/2"
+        },
+        "verified": true,
+        "result": "-pi/6",
+        "mode": "scalar",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "trigonometricas_01.json",
+        "item": 11,
+        "kind": "ramp_inverse",
+        "parameters": {
+          "height": 6,
+          "length": 10
+        },
+        "verified": true,
+        "result": "asin(3/5)",
+        "mode": "scalar",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "trigonometricas_01.json",
+        "item": 12,
+        "kind": "asin_sin",
+        "parameters": {
+          "angle": "5*pi/6"
+        },
+        "verified": true,
+        "result": "pi/6",
+        "mode": "scalar",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "trigonometricas_01.json",
+        "item": 13,
+        "kind": "asin_injective",
+        "parameters": {},
+        "verified": true,
+        "method": "Symbolic identities and explicit counterexamples; all three distractor claims manually checked against their named misconception."
+      },
+      {
+        "file": "trigonometricas_01.json",
+        "item": 14,
+        "kind": "atan_tan",
+        "parameters": {
+          "angle": "3*pi/4"
+        },
+        "verified": true,
+        "result": "-pi/4",
+        "mode": "scalar",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "identidades_01.json",
+        "item": 1,
+        "kind": "cos_sum",
+        "parameters": {
+          "A": "2*pi/3",
+          "B": "pi/4"
+        },
+        "verified": true,
+        "result": "-sqrt(6)/4 - sqrt(2)/4",
+        "mode": "scalar",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "identidades_01.json",
+        "item": 2,
+        "kind": "sin_sum_data",
+        "parameters": {
+          "sinA": "3/5",
+          "cosA": "4/5",
+          "sinB": "5/13",
+          "cosB": "12/13"
+        },
+        "verified": true,
+        "result": "56/65",
+        "mode": "scalar",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "identidades_01.json",
+        "item": 3,
+        "kind": "cos_difference",
+        "parameters": {
+          "A": "pi/4",
+          "B": "pi/6"
+        },
+        "verified": true,
+        "result": "sqrt(2)/4 + sqrt(6)/4",
+        "mode": "scalar",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "identidades_01.json",
+        "item": 4,
+        "kind": "rail_height",
+        "parameters": {
+          "A": "pi/4",
+          "B": "pi/6",
+          "run": 2
+        },
+        "verified": true,
+        "result": "2*sqrt(3) + 4",
+        "mode": "scalar",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "identidades_01.json",
+        "item": 5,
+        "kind": "cos_sum",
+        "parameters": {
+          "A": "2*pi/3",
+          "B": "pi/6"
+        },
+        "verified": true,
+        "result": "-sqrt(3)/2",
+        "mode": "scalar",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "identidades_01.json",
+        "item": 6,
+        "kind": "double_pair",
+        "parameters": {
+          "sin": "5/13",
+          "cos": "12/13"
+        },
+        "verified": true,
+        "result": "(120/169, 119/169)",
+        "mode": "point",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "identidades_01.json",
+        "item": 7,
+        "kind": "sin_half",
+        "parameters": {
+          "cos": "7/25",
+          "sign": 1
+        },
+        "verified": true,
+        "result": "3/5",
+        "mode": "scalar",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "identidades_01.json",
+        "item": 8,
+        "kind": "chord_half",
+        "parameters": {
+          "leg": 5,
+          "cos": "7/25"
+        },
+        "verified": true,
+        "result": "6",
+        "mode": "scalar",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "identidades_01.json",
+        "item": 9,
+        "kind": "cos_half",
+        "parameters": {
+          "cos": "-7/25",
+          "sign": -1
+        },
+        "verified": true,
+        "result": "-3/5",
+        "mode": "scalar",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "identidades_01.json",
+        "item": 10,
+        "kind": "identity_false_sqrt",
+        "parameters": {
+          "counterexample": "-pi/6"
+        },
+        "verified": true,
+        "method": "Symbolic identities and explicit counterexamples; all three distractor claims manually checked against their named misconception."
+      },
+      {
+        "file": "identidades_01.json",
+        "item": 11,
+        "kind": "identity_steps_reciprocal",
+        "parameters": {
+          "counterexample": "pi/6"
+        },
+        "verified": true,
+        "method": "Symbolic identities and explicit counterexamples; all three distractor claims manually checked against their named misconception."
+      },
+      {
+        "file": "identidades_01.json",
+        "item": 12,
+        "kind": "identity_square_loss",
+        "parameters": {
+          "counterexample": "7*pi/6"
+        },
+        "verified": true,
+        "method": "Symbolic identities and explicit counterexamples; all three distractor claims manually checked against their named misconception."
+      },
+      {
+        "file": "identidades_01.json",
+        "item": 13,
+        "kind": "identity_false_square",
+        "parameters": {
+          "counterexample": "pi/4"
+        },
+        "verified": true,
+        "method": "Symbolic identities and explicit counterexamples; all three distractor claims manually checked against their named misconception."
+      },
+      {
+        "file": "identidades_01.json",
+        "item": 14,
+        "kind": "counterexample_logic",
+        "parameters": {},
+        "verified": true,
+        "method": "Symbolic identities and explicit counterexamples; all three distractor claims manually checked against their named misconception."
+      },
+      {
+        "file": "identidades_01.json",
+        "item": 15,
+        "kind": "identity_root_loss",
+        "parameters": {
+          "counterexample": "5*pi/6"
+        },
+        "verified": true,
+        "method": "Symbolic identities and explicit counterexamples; all three distractor claims manually checked against their named misconception."
+      },
+      {
+        "file": "transformaciones_01.json",
+        "item": 1,
+        "kind": "point_transform",
+        "parameters": {
+          "u": 1,
+          "v": 4,
+          "b": 1,
+          "h": 3,
+          "a": -2,
+          "k": 1
+        },
+        "verified": true,
+        "result": "(4, -7)",
+        "mode": "point",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "transformaciones_01.json",
+        "item": 2,
+        "kind": "point_transform",
+        "parameters": {
+          "u": 6,
+          "v": -2,
+          "b": 2,
+          "h": 3,
+          "a": 1,
+          "k": 4
+        },
+        "verified": true,
+        "result": "(6, 2)",
+        "mode": "point",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "transformaciones_01.json",
+        "item": 3,
+        "kind": "function_transform_model",
+        "parameters": {
+          "a": 3,
+          "b": "1/2",
+          "h": 0,
+          "k": 2
+        },
+        "verified": true,
+        "result": "3*f(x/2) + 2",
+        "mode": "model",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "transformaciones_01.json",
+        "item": 4,
+        "kind": "extremum_transform",
+        "parameters": {
+          "u": 2,
+          "v": 4,
+          "b": 1,
+          "h": 3,
+          "a": -2,
+          "k": 1
+        },
+        "verified": true,
+        "result": "('min', (5, -7))",
+        "mode": "extremum",
+        "distractors": "All three reconstructed from their named error."
+      },
+      {
+        "file": "transformaciones_01.json",
+        "item": 5,
+        "kind": "point_transform",
+        "parameters": {
+          "u": 1,
+          "v": 4,
+          "b": -2,
+          "h": 2,
+          "a": 1,
+          "k": -1
+        },
+        "verified": true,
+        "result": "(3/2, 3)",
+        "mode": "point",
+        "distractors": "All three reconstructed from their named error."
+      }
+    ]
+  },
+  "rendering": {
+    "strict_katex_expressions": 397,
+    "result": "All content, option and solution math spans render with throwOnError=true and strict=error."
+  },
+  "catalogue_clarification": {
+    "file": "trigonometricas_01.json",
+    "item": 14,
+    "duda": "El catálogo describe el rango de arctan como [−π/2,π/2], pero debe ser el intervalo abierto (−π/2,π/2). La clave −π/4 y los distractores de este ítem están comprobados; la observación es sobre la descripción del catálogo, que el constructor no debe editar.",
+    "mathematics": "atan(tan(3π/4)) = −π/4 is independently verified; neither the key nor the distractors use a disputed boundary. The description must use the open principal range for arctan. The source note follows the instruction to flag catalogue errors rather than edit the closed catalogue.",
+    "integration_effect": "The original generator reports this one source item EN ESPERA. It publishes the other 50 new questions in the isolated rehearsal; resolving this note enables the remaining item."
+  },
+  "repository_checks": [
+    {
+      "command": "python -I Implementacion/encargos/check_encargo_06.py --final",
+      "exit_code": 0,
+      "tail": [
+        "Ángulos y su medida: 17/17; demanda rutina 3, interpretacion 6, modelacion 3, argumentacion 5; dificultad <900 6, 900–1199 5, ≥1200 6",
+        "Funciones trigonométricas: 14/14; demanda rutina 2, interpretacion 5, modelacion 2, argumentacion 5; dificultad <900 4, 900–1199 4, ≥1200 6",
+        "Identidades y ecuaciones trigonométricas: 15/15; demanda rutina 2, interpretacion 3, modelacion 2, argumentacion 8; dificultad <900 4, 900–1199 5, ≥1200 6",
+        "Funciones: 5/5; demanda rutina 1, interpretacion 2, modelacion 1, argumentacion 1; dificultad <900 1, 900–1199 2, ≥1200 2",
+        "OK (completo): 51 preguntas del encargo 06"
+      ]
+    },
+    {
+      "command": "python -I Implementacion/encargos/check_encargo_03.py --final",
+      "exit_code": 0,
+      "tail": [
+        "Funciones trigonométricas: 29/15; demanda rutina 7, interpretacion 9, modelacion 5, argumentacion 8; dificultad <900 8, 900–1199 12, ≥1200 9",
+        "La derivada: 7/7; demanda rutina 1, interpretacion 3, modelacion 1, argumentacion 2; dificultad <900 2, 900–1199 3, ≥1200 2",
+        "Aplicaciones de la derivada: 7/7; demanda rutina 1, interpretacion 3, modelacion 1, argumentacion 2; dificultad <900 2, 900–1199 3, ≥1200 2",
+        "Funciones: 23/18; demanda rutina 3, interpretacion 6, modelacion 5, argumentacion 9; dificultad <900 5, 900–1199 11, ≥1200 7",
+        "Límites y continuidad: 16/16; demanda rutina 4, interpretacion 4, modelacion 3, argumentacion 5; dificultad <900 4, 900–1199 6, ≥1200 6",
+        "OK (completo): 204 preguntas"
+      ]
+    },
+    {
+      "command": "python -I Implementacion/encargos/check_encargo_07.py --final",
+      "exit_code": 0,
+      "tail": [
+        "Triángulos oblicuángulos: rutina 5, interpretacion 0, modelacion 0, argumentacion 0",
+        "La derivada: rutina 26, interpretacion 1, modelacion 0, argumentacion 1",
+        "Aplicaciones de la derivada: rutina 12, interpretacion 0, modelacion 11, argumentacion 2",
+        "Funciones: rutina 24, interpretacion 1, modelacion 0, argumentacion 0",
+        "Límites y continuidad: rutina 21, interpretacion 0, modelacion 0, argumentacion 2",
+        "OK (completo): 204 de 204 ítems, 8 con duda"
+      ]
+    },
+    {
+      "command": "python scripts/validate_bank.py",
+      "exit_code": 0,
+      "tail": [
+        "   • [probabilidad_semillero_9.json]: el tema 'Estadística' tiene 1 ítem(s); con menos de 5 su rating descansa en pocas respuestas (FR-043)",
+        "   • [probabilidad_semillero_9.json]: el tema 'Probabilidad' tiene 1 ítem(s); con menos de 5 su rating descansa en pocas respuestas (FR-043)",
+        "   • [probabilidad_semillero_9.json]: el tema 'Probabilidad combinatoria' tiene 1 ítem(s); con menos de 5 su rating descansa en pocas respuestas (FR-043)",
+        "   • [probabilidad_semillero_9.json]: el tema 'Probabilidad con dados' tiene 1 ítem(s); con menos de 5 su rating descansa en pocas respuestas (FR-043)",
+        "",
+        "  Validación EXITOSA. El banco está íntegro y listo."
+      ]
+    },
+    {
+      "command": "python scripts/build_epa8_bank.py --check",
+      "exit_code": 0,
+      "tail": [
+        "60 ítems OK · 43 con figura reconstruida",
+        "evaluar_para_avanzar_8.json es la salida del generador"
+      ]
+    },
+    {
+      "command": "python scripts/build_olympiad_bank.py --check",
+      "exit_code": 0,
+      "tail": [
+        "olimpiada_6.json: 186 preguntas, salida del generador",
+        "olimpiada_7.json: 218 preguntas, salida del generador",
+        "olimpiada_8.json: 393 preguntas, salida del generador",
+        "olimpiada_9.json: 167 preguntas, salida del generador",
+        "olimpiada_10.json: 414 preguntas, salida del generador",
+        "olimpiada_11.json: 486 preguntas, salida del generador"
+      ]
+    },
+    {
+      "command": "python scripts/build_saber11_bank.py --check",
+      "exit_code": 0,
+      "tail": [
+        "saber11_matematicas.json: 60 preguntas, salida del generador"
+      ]
+    },
+    {
+      "command": "python scripts/build_precalculo_bank.py --check",
+      "exit_code": 1,
+      "tail": [
+        "ERROR  falta items/assets/precalculo/transformaciones_01_01.webp: regenera con `python scripts/build_precalculo_bank.py`",
+        "ERROR  falta items/assets/precalculo/transformaciones_01_04.webp: regenera con `python scripts/build_precalculo_bank.py`",
+        "ERROR  falta items/assets/precalculo/transformaciones_01_05.webp: regenera con `python scripts/build_precalculo_bank.py`"
+      ]
+    },
+    {
+      "command": "python scripts/build_trigonometria_bank.py --check",
+      "exit_code": 1,
+      "tail": [
+        "ERROR  falta items/assets/trigonometria/identidades_01_07.webp: regenera con `python scripts/build_trigonometria_bank.py`",
+        "ERROR  falta items/assets/trigonometria/trigonometricas_01_02.webp: regenera con `python scripts/build_trigonometria_bank.py`",
+        "ERROR  falta items/assets/trigonometria/trigonometricas_01_03.webp: regenera con `python scripts/build_trigonometria_bank.py`",
+        "ERROR  falta items/assets/trigonometria/trigonometricas_01_06.webp: regenera con `python scripts/build_trigonometria_bank.py`",
+        "ERROR  falta items/assets/trigonometria/trigonometricas_01_09.webp: regenera con `python scripts/build_trigonometria_bank.py`",
+        "ERROR  falta items/assets/trigonometria/trigonometricas_01_10.webp: regenera con `python scripts/build_trigonometria_bank.py`"
+      ]
+    },
+    {
+      "command": "python -m black --check --line-length=100 src/ tests/ scripts/",
+      "exit_code": 0,
+      "tail": [
+        "All done! ✨ 🍰 ✨",
+        "461 files would be left unchanged."
+      ]
+    },
+    {
+      "command": "python -m flake8 src/ api/ tests/ scripts/ --max-line-length=100 --select=E9,F63,F7,F82",
+      "exit_code": 0,
+      "tail": []
+    }
+  ],
+  "final_original_checker_results": {
+    "06": "OK (completo): 51 preguntas del encargo 06",
+    "03": "OK (completo): 204 preguntas",
+    "07": "OK (completo): 204 de 204 ítems, 8 con duda"
+  },
+  "isolated_integration_rehearsal": {
+    "scope": "Original scripts, domain and checkers copied from Git blobs into an isolated snapshot. Published repository banks and manifest were never written.",
+    "original_git_blob_sha256": {
+      "scripts/build_precalculo_bank.py": "7147caf832e4e51e2a1afe7f1bc4a17497de87ebf29ef69ec2e87f8f67fdd594",
+      "scripts/build_trigonometria_bank.py": "7a3c76bbe6d1a6011af2704bc3f5627062f6a07a67d8ecb1843ddee866283ea3",
+      "scripts/build_olympiad_bank.py": "edad3197074678d6d7f3e7c5549de8dfe6dc57ccb7ce4aac34c7eadecf46b45e",
+      "scripts/build_epa8_bank.py": "3e054c0cb73084da10b910cf04d5cbdafc6a86382b80734d2a1151559cf348b9",
+      "scripts/build_saber11_bank.py": "532f9aaedd0156c021d71d4d634be125f24df042bb2660ddfc4d174d58f812a5",
+      "scripts/update_id_manifest.py": "8f8700128409891fb9c11ab67b15b64af80ab159023f96221ae0bb49e5d46b43",
+      "scripts/validate_bank.py": "350dadd67271e1975f4e058ef8d48bc7182debcbaa67b96b896871070fbd3d18",
+      "Implementacion/encargos/ENCARGO_01_asignar_temas_10_11.md": "2ba19db26249a38c249101455b7696682ae63c8bb44ef2d5b07d7db38346f18c",
+      "Implementacion/encargos/ENCARGO_02_saber11_matematicas.md": "047f98b1641e586d99aa200954b6826c22ebe948867556727244e4c1d043dc0c",
+      "Implementacion/encargos/ENCARGO_03_temas_que_faltan_10_11.md": "f435f46bb005cbab4800fe65eb390204c650737f5947f4fa4b57cdb6c449c16d",
+      "Implementacion/encargos/ENCARGO_04_olimpiada_10_11.md": "50ca5e86a32fb0d92b5e3c6fae4a6a9241204851ee8f97d676e2b23a44593c95",
+      "Implementacion/encargos/ENCARGO_05_graficas_10_11.md": "a3a542da4025c47caf6ba786a1a906817fa32a5b3e6ed859127ed3d64679c25d",
+      "Implementacion/encargos/ENCARGO_06_prioridad_2_del_mapa_10_11.md": "f8b0bbe5556bb4208276284c7c5fa9a1b79e874ff9889e5da193492cc4d913f7",
+      "Implementacion/encargos/ENCARGO_07_demanda_de_los_heredados_10_11.md": "addac12d07ac540ae2c2fbad2709a591908eac5ede06eaf710a3e4a873586176",
+      "Implementacion/encargos/README.md": "e91ddf4cd14dfc8e8a80b584e3e76cd143341de83126e57ab84f3e8cfa12993c",
+      "Implementacion/encargos/REVISION_ENTREGA_1.md": "f0ae4f6f0004771fe61818eb871194a8699a7456596340b05cd0e12e53f186bf",
+      "Implementacion/encargos/REVISION_ENTREGA_2.md": "f82ee78fe8c1f4447a80b7e939388f983845e85d7d4f0883babb2fb22870174f",
+      "Implementacion/encargos/REVISION_ENTREGA_3.md": "90f7885af887e6319f486dc1fcf391db5f723703cb3192744c9e9de016ae96bc",
+      "Implementacion/encargos/_comun.py": "c50a4902c6856b7ba0ec153a5215a285c3d1d13d0d589586218ce4fce3325bd0",
+      "Implementacion/encargos/catalogo_errores_10_11.json": "95b6f177fce4788a3b7250c15d23247fbb0328712798900e7a270dae57f65f8f",
+      "Implementacion/encargos/check_encargo_01.py": "8042928b8bc41db3ae25eec988431f530f6f8d477365b1b9887f25478dafc516",
+      "Implementacion/encargos/check_encargo_03.py": "b7ce18e124f239cf3e0b384e8cb28ca100fa9d83388e3404f3a1d294071e7c26",
+      "Implementacion/encargos/check_encargo_04.py": "9abf01861ebd8eb8ba4e8655c334e1cdae715ac8e4cfb96b504f6157ecfb2789",
+      "Implementacion/encargos/check_encargo_05.py": "f3d3e1504ddd484d7a6b72e07340004e4afca95c81dbea3cfb7d4e2cdecacb31",
+      "Implementacion/encargos/check_encargo_06.py": "409bd99164b6a42d37e37d30a9593048bdc95b70f8d2b751d560e73d23a9b2d3",
+      "Implementacion/encargos/check_encargo_07.py": "e5408396f2aa6b13d8e6eb7421d7f94d1b11363ad7385600d5f09a1768b7a696"
+    },
+    "batch_stages": [
+      {
+        "file": "angulos_01.json",
+        "cumulative_items": 17,
+        "last_line": "OK (parcial: con --final se exigen las metas): 17 preguntas del encargo 06"
+      },
+      {
+        "file": "trigonometricas_01.json",
+        "cumulative_items": 31,
+        "last_line": "OK (parcial: con --final se exigen las metas): 31 preguntas del encargo 06"
+      },
+      {
+        "file": "identidades_01.json",
+        "cumulative_items": 46,
+        "last_line": "OK (parcial: con --final se exigen las metas): 46 preguntas del encargo 06"
+      },
+      {
+        "file": "transformaciones_01.json",
+        "cumulative_items": 51,
+        "last_line": "OK (parcial: con --final se exigen las metas): 51 preguntas del encargo 06"
+      }
+    ],
+    "bank_counts": {
+      "trigonometria": 224,
+      "precalculo_calculo": 184,
+      "olimpiada_10": 459,
+      "olimpiada_11": 536
+    },
+    "checks": [
+      {
+        "command": "python -I Implementacion/encargos/check_encargo_07.py --final",
+        "exit_code": 0,
+        "last_line": "OK (completo): 204 de 204 ítems, 8 con duda",
+        "waiting": []
+      },
+      {
+        "command": "python -I Implementacion/encargos/check_encargo_06.py --final",
+        "exit_code": 0,
+        "last_line": "OK (completo): 51 preguntas del encargo 06",
+        "waiting": []
+      },
+      {
+        "command": "python -I Implementacion/encargos/check_encargo_03.py --final",
+        "exit_code": 0,
+        "last_line": "OK (completo): 204 preguntas",
+        "waiting": []
+      },
+      {
+        "command": "python scripts/build_trigonometria_bank.py",
+        "exit_code": 0,
+        "last_line": "Escrito items\\bank\\trigonometria.json: 224 preguntas, 26 imágenes",
+        "waiting": [
+          "EN ESPERA  trigonometricas_01.json #14: El catálogo describe el rango de arctan como [−π/2,π/2], pero debe ser el intervalo abierto (−π/2,π/2). La clave −π/4 y los distractores de este ítem están comprobados; la observación es sobre la descripción del catálogo, que el constructor no debe editar."
+        ]
+      },
+      {
+        "command": "python scripts/build_trigonometria_bank.py --check",
+        "exit_code": 0,
+        "last_line": "trigonometria.json: 224 preguntas, salida del generador",
+        "waiting": [
+          "EN ESPERA  trigonometricas_01.json #14: El catálogo describe el rango de arctan como [−π/2,π/2], pero debe ser el intervalo abierto (−π/2,π/2). La clave −π/4 y los distractores de este ítem están comprobados; la observación es sobre la descripción del catálogo, que el constructor no debe editar."
+        ]
+      },
+      {
+        "command": "python scripts/build_precalculo_bank.py",
+        "exit_code": 0,
+        "last_line": "Escrito items\\bank\\precalculo_calculo.json: 184 preguntas, 4 imágenes",
+        "waiting": []
+      },
+      {
+        "command": "python scripts/build_precalculo_bank.py --check",
+        "exit_code": 0,
+        "last_line": "precalculo_calculo.json: 184 preguntas, salida del generador",
+        "waiting": []
+      },
+      {
+        "command": "python scripts/build_olympiad_bank.py",
+        "exit_code": 0,
+        "last_line": "Escrito items\\bank\\semillero\\olimpiada_11.json: 536 preguntas",
+        "waiting": []
+      },
+      {
+        "command": "python scripts/build_olympiad_bank.py --check",
+        "exit_code": 0,
+        "last_line": "olimpiada_11.json: 536 preguntas, salida del generador",
+        "waiting": []
+      },
+      {
+        "command": "python scripts/update_id_manifest.py",
+        "exit_code": 0,
+        "last_line": "items\\id_manifest.json: 4355 ids, 145 nuevos",
+        "waiting": []
+      },
+      {
+        "command": "python scripts/validate_bank.py",
+        "exit_code": 0,
+        "last_line": "  Validación EXITOSA. El banco está íntegro y listo.",
+        "waiting": []
+      },
+      {
+        "command": "python scripts/build_epa8_bank.py --check",
+        "exit_code": 0,
+        "last_line": "evaluar_para_avanzar_8.json es la salida del generador",
+        "waiting": []
+      },
+      {
+        "command": "python scripts/build_saber11_bank.py --check",
+        "exit_code": 0,
+        "last_line": "saber11_matematicas.json: 60 preguntas, salida del generador",
+        "waiting": []
+      }
+    ]
+  },
+  "rehearsal_notes": "Unmodified original generators build trigonometry, precalculus and all olympiad banks, convert images to WebP, update only the isolated ID manifest (145 new IDs across courses), and pass all five generator checks and validate_bank. Published repository files remain unchanged. Encargo-07 labels await planner integration.",
+  "full_pytest": {
+    "summary": "3 failed, 2847 passed, 693 skipped, 133 warnings in 1296.39s (0:21:36)",
+    "passed": 2847,
+    "skipped": 693,
+    "failed": 3,
+    "seconds": 1296.39,
+    "failing_tests": [
+      "FAILED tests/integration/test_spec006_lt_load_rehearsal.py::test_spec006_lt_the_local_mode_runs_on_its_own_server",
+      "FAILED tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_pc_the_committed_bank_is_the_generators_output",
+      "FAILED tests/unit/scripts/test_spec008_tg_bank.py::test_spec008_tg_the_committed_bank_is_the_generators_output"
+    ],
+    "local_load_failure": {
+      "health_p95_seconds": 3.081,
+      "threshold_seconds": 1.0,
+      "students_submitted": "3/3"
+    },
+    "expected_source_only_drift": "The precalculus and trigonometry committed-bank assertions compare the existing published banks to the expanded source. Regeneration in the isolated snapshot passes; the constructor is forbidden to write published banks or assets.",
+    "final_followup": "After the full-suite run, only the catalogue clarification in trigonometricas_01 #14 was added. Its key/options were unchanged. Final original source checkers and the complete isolated generation rehearsal were repeated on that metadata state."
+  },
+  "static_checks": {
+    "black": "passed: 461 files unchanged",
+    "flake8": "passed: E9,F63,F7,F82"
+  },
+  "planner_next_step": "Review each key/distractor and the 17 figures, resolve the arctan catalogue note and the eight legacy demand doubts, then integrate sources, WebPs and manifest with the original generators. No pull request, merge, deployment or production migration was performed."
+}
