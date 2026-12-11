@@ -10,7 +10,7 @@ import re
 import pytest
 
 from api.fichas import FICHAS_DIR, read_folder
-from api.ruta import MAP_FILE
+from api.ruta import MAP_FILE, STATISTICS_MAP_FILE
 from src.domain.bank.fichas import (
     FichaError,
     blocks,
@@ -19,8 +19,14 @@ from src.domain.bank.fichas import (
     load_lessons,
     parse_lesson,
 )
-from src.domain.bank.mapa_10_11 import MAPS, PRECALCULO, TRIGONOMETRIA
-from src.domain.bank.ruta_10_11 import parse_route
+from src.domain.bank.mapa_10_11 import (
+    ESTADISTICA_10,
+    ESTADISTICA_11,
+    MAPS,
+    PRECALCULO,
+    TRIGONOMETRIA,
+)
+from src.domain.bank.ruta_10_11 import STATISTICS_SECTIONS, parse_route
 
 _GOOD = """# C11.R0 · Repaso corto
 
@@ -136,20 +142,30 @@ def test_spec008_le_every_committed_lesson_follows_the_format():
         "C11.L0": "Límites y continuidad",
         "C11.D0": "La derivada",
         "C11.P0": "Aplicaciones de la derivada",
+        "E10.M0": "Población, muestra y lectura de datos",
+        "E10.C0": "Medidas de tendencia central",
+        "E10.D0": "Posición y dispersión",
+        "E10.P0": "Probabilidad y experimentos aleatorios",
+        "E11.E0": "Diseño de estudios y estimación",
+        "E11.T0": "Técnicas de conteo",
+        "E11.P0": "Probabilidad condicional y variable aleatoria",
+        "E11.R0": "Correlación y regresión",
     }
     for lesson in lessons.values():
         assert lesson.sections and all(s["blocks"] for s in lesson.sections), lesson.id
 
 
 def test_spec008_le_every_topic_opens_with_its_entry_lesson():
-    """FR-102: each topic of the 10.° and 11.° maps has one entry lesson, in its own course; the
-    route carries a step for each lesson and no step without one, right before the topic's first
-    subtopic."""
+    """FR-102: each topic of the 10.° and 11.° maps and of the statistics map has one entry lesson,
+    in its own course; the route carries a step for each lesson and no step without one, right
+    before the topic's first subtopic."""
     lessons = load_lessons(read_folder(FICHAS_DIR))
-    route = parse_route(MAP_FILE.read_text(encoding="utf-8"))
-    # Only the 10.° and 11.° map (MAP_FILE): Estadística has its own map, with no entry lessons
-    # (REVISION_ESTADISTICA_1, supuesto 4), though MAPS lists its courses since spec 008 ES.
-    for course in (TRIGONOMETRIA, PRECALCULO):
+    route = {
+        **parse_route(MAP_FILE.read_text(encoding="utf-8")),
+        # Delivery EE: Estadística 10.° and 11.° walk their own map, with their own lessons.
+        **parse_route(STATISTICS_MAP_FILE.read_text(encoding="utf-8"), STATISTICS_SECTIONS),
+    }
+    for course in (TRIGONOMETRIA, PRECALCULO, ESTADISTICA_10, ESTADISTICA_11):
         _grade, topics = MAPS[course]
         own = [lesson for lesson in lessons.values() if lesson.course_id == course]
         assert sorted(lesson.topic for lesson in own) == sorted(topics), course

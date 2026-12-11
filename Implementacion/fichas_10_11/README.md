@@ -91,6 +91,20 @@ Las nueve nuevas siguen la forma de C11.L0: una escena histórica corta, cuatro 
 algo que calcular antes de leer la conclusión, un cierre que dice dónde se practica cada idea, los
 errores típicos del catálogo y las respuestas al final.
 
+Las de Estadística 10.° y 11.° (spec 008 EE, 2026-12-11) van en el sendero de
+[`MAPA_ESTADISTICA_10_11.md`](../MAPA_ESTADISTICA_10_11.md) § 3, con la misma forma:
+
+| Id | Tema | Lección | Va antes de | Estado |
+|---|---|---|---|---|
+| E10.M0 | Población, muestra y lectura de datos | [E10.M0_preguntarle_a_unos_pocos.md](E10.M0_preguntarle_a_unos_pocos.md) | población, muestra y variables (E10.M1) | nueva (2026-12-11); la dueña revisa el texto |
+| E10.C0 | Medidas de tendencia central | [E10.C0_el_hombre_promedio.md](E10.C0_el_hombre_promedio.md) | media, mediana y moda (E10.C1) | nueva (2026-12-11); la dueña revisa el texto |
+| E10.D0 | Posición y dispersión | [E10.D0_el_mismo_promedio_otra_historia.md](E10.D0_el_mismo_promedio_otra_historia.md) | cuartiles, percentiles y diagrama de caja (E10.D1) | nueva (2026-12-11); la dueña revisa el texto |
+| E10.P0 | Probabilidad y experimentos aleatorios | [E10.P0_la_apuesta_del_caballero.md](E10.P0_la_apuesta_del_caballero.md) | espacio muestral y probabilidad clásica (E10.P1) | nueva (2026-12-11); la dueña revisa el texto |
+| E11.E0 | Diseño de estudios y estimación | [E11.E0_el_barco_de_los_limones.md](E11.E0_el_barco_de_los_limones.md) | diseño de un estudio (E11.E1) | nueva (2026-12-11); la dueña revisa el texto |
+| E11.T0 | Técnicas de conteo | [E11.T0_contar_sin_hacer_la_lista.md](E11.T0_contar_sin_hacer_la_lista.md) | permutaciones (E11.T1) | nueva (2026-12-11); la dueña revisa el texto |
+| E11.P0 | Probabilidad condicional y variable aleatoria | [E11.P0_lo_que_cambia_al_saber_algo.md](E11.P0_lo_que_cambia_al_saber_algo.md) | probabilidad condicional (E11.P1) | nueva (2026-12-11); la dueña revisa el texto |
+| E11.R0 | Correlación y regresión | [E11.R0_los_hijos_de_padres_altos.md](E11.R0_los_hijos_de_padres_altos.md) | diagramas de dispersión (E11.R1) | nueva (2026-12-11); la dueña revisa el texto |
+
 ## Formato de una ficha
 
 - **Para qué**: el objetivo del mapa, dicho al estudiante.
