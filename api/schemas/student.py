@@ -431,11 +431,13 @@ class MapNode(BaseModel):
 class FichaBlock(BaseModel):
     """A paragraph or display formula (`text`) or a list (`items`) of a ficha (spec 008 FC)."""
 
-    kind: str  # p | math | ul | ol | table
+    kind: str  # p | math | ul | ol | table | image
     text: str | None = None
     items: list[str] | None = None
     header: list[str] | None = None  # table (delivery LE)
     rows: list[list[str]] | None = None
+    src: str | None = None  # image (delivery LI): the served art's URL path
+    alt: str | None = None
 
 
 class FichaErrorSection(BaseModel):

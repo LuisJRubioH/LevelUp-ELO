@@ -13,6 +13,8 @@ from pathlib import Path
 from src.domain.bank.fichas import Ficha, Lesson, by_subtopic, load_fichas, load_lessons
 
 FICHAS_DIR = Path(__file__).resolve().parents[1] / "Implementacion" / "fichas_10_11"
+# The frontend's served art (`/leccion/...`), in the same checkout as the API.
+PUBLIC_DIR = Path(__file__).resolve().parents[1] / "frontend" / "public"
 
 
 def read_folder(folder: Path = FICHAS_DIR) -> dict[str, str]:
@@ -26,8 +28,24 @@ def fichas() -> dict[str, Ficha]:
 
 @lru_cache(maxsize=1)
 def lessons() -> dict[str, Lesson]:
-    """Delivery LE: the entry lessons without a rating of the same folder (FR-090)."""
-    return load_lessons(read_folder())
+    """Delivery LE: the entry lessons without a rating of the same folder (FR-090). Delivery LI:
+    a picture whose art is not drawn yet is left out, so the slot waits in the file (FR-112)."""
+    found = load_lessons(read_folder())
+    for lesson in found.values():
+        drop_missing_pictures(lesson)
+    return found
+
+
+def drop_missing_pictures(lesson: Lesson, public: Path = PUBLIC_DIR) -> Lesson:
+    """Removes, in place, the picture blocks whose file `public` does not hold."""
+
+    def served(block: dict) -> bool:
+        return block["kind"] != "image" or (public / block["src"].lstrip("/")).is_file()
+
+    lesson.intro = [b for b in lesson.intro if served(b)]
+    for section in lesson.sections:
+        section["blocks"] = [b for b in section["blocks"] if served(b)]
+    return lesson
 
 
 def ficha_for(topic: str | None, subtopic: str | None) -> Ficha | None:

@@ -63,6 +63,9 @@ grade amber — so the two courses can be told apart at a glance.
 
 ## Statistics 10th grade
 
+Each unit image also heads its unit's entry lesson (`Implementacion/fichas_10_11/E1?.?0_*.md`,
+added 2026-12-11): the lesson shows nothing until the WebP exists, so no extra image is needed.
+
 ### E10-N1 — Population, sample and reading data: the weekly bills
 `e10-n1-boletines-katia.png` · **16:9**
 

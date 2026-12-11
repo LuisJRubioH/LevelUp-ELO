@@ -133,3 +133,44 @@ cartoon "eureka" moment.
 > small they look like crumbs. On a small slate on the wall, the only writing in this set of
 > images, in clear chalk: «0,999…» and nothing else. KatIA, in the left third, looks from the
 > crumbs to the slate with her head slightly tilted, her teal ocular lit. Moonlit window behind.
+
+---
+
+## Entry lessons for the other topics — 3 more images
+
+Added 2026-12-11 (thread «Escribir las lecciones de 10.° y 11.°»): «Funciones», «La derivada» and
+«Aplicaciones de la derivada» open with an entry lesson too (`Implementacion/fichas_10_11/C11.*0_*.md`),
+whose «La escena» starts with the picture below. Same world and rules as above. The lesson shows
+nothing until the WebP exists in `frontend/public/leccion/09-pc11/`: the slot waits.
+
+## C11-F0 — Entry lesson «Máquinas de entrada y salida»: the converting machine
+`c11-f0-maquina-katia.png` · **16:9** · unit N2 palette
+
+> The instrument maker's workshop in London, 1690s, cream daylight. On the bench, a wooden box
+> with a funnel on top and a small chute at the bottom: brass tokens go in the funnel and come
+> out the chute changed into tokens of another shape, one by one, through visible gears. KatIA,
+> in the left third, drops a token into the funnel with her mechanical fingers and holds the
+> other kind of token, just out of the chute, in her fur hand. A second, smaller box sits next to
+> it, its chute aimed into the first one's funnel (two machines chained). The grey cat instrument
+> maker watches. No legible text or numbers.
+
+## C11-D0 — Entry lesson «La velocidad de un instante»: the falling ball and the sand-glass
+`c11-d0-caida-katia.png` · **16:9** · unit N4 palette
+
+> A tall stairwell of a stone house at first light. From the top landing, a small lead ball is
+> caught mid-fall in front of a wall marked with evenly spaced chalk ticks (no numbers), the gaps
+> it covers between ticks visibly growing as it falls. KatIA, in the left third on the bottom
+> step, looks up at the ball, holding a small sand-glass in her fur hand and a pendulum string in
+> her mechanical fingers to count beats. A sheet on the step beside her shows two dots on a
+> curve with a short line through them. No legible text or numbers.
+
+## C11-P0 — Entry lesson «Lo que la pendiente dice de la forma»: the box of greatest volume
+`c11-p0-caja-katia.png` · **16:9** · unit N4 palette
+
+> A study table in the morning. Several open boxes folded from square sheets of card stand in a
+> row, each made by cutting a different-sized square from the corners: one very flat and wide,
+> one tall and narrow, the ones in between in between; the cut-off corner squares lie in small
+> piles. KatIA, in the left third, pours dry beans from a scoop with her fur hand into one of the
+> middle boxes to compare how much it holds, while her mechanical hand lifts the flat one. A
+> hilltop with a path is drawn on a sheet pinned to the wall, a tiny flag at its summit. No
+> legible text or numbers.

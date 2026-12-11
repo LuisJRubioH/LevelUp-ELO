@@ -147,3 +147,74 @@ smooth digital painting, no turning KatIA into a fully metal cat.
 > with her mechanical fingers as if about to trace the oval, her teal ocular glowing. Stacks of
 > observation papers tied with ribbon in the background. No historical person, no legible text
 > or numbers, no finished labelled diagram.
+
+---
+
+## Entry lessons (one per topic) — 6 more images
+
+Added 2026-12-11 (thread «Escribir las lecciones de 10.° y 11.°»): each topic of the course opens
+with an entry lesson (`Implementacion/fichas_10_11/T10.*0_*.md`), and each lesson's «La escena»
+starts with the picture below. Same world, wardrobe, rules and palette as the unit above it. The
+lesson shows nothing until the WebP exists in `frontend/public/leccion/08-trig10/`: the slot waits.
+
+## T10-A0 — Entry lesson «Medir la Tierra con un ángulo»: the astrolabe and the well
+`t10-a0-astrolabio-katia.png` · **16:9** · unit N1 palette
+
+> The pilots' school courtyard in Seville at exactly noon, 1500s: the sun so high the shadows
+> are tiny. In the middle, a stone well; a vertical rod stands on its rim and casts a very short,
+> thin shadow. KatIA, in the left third, holds a brass astrolabe hanging from its ring in her fur
+> hand and lines up its sighting arm with her mechanical fingers, looking at the sun's angle. A
+> young tabby apprentice holds the end of a knotted measuring cord stretched across the paving.
+> A wheel of a cart leans against the wall (a hint of turning). No legible text or numbers.
+
+## T10-R0 — Entry lesson «Medir lo que no se alcanza»: the shadow and the tower
+`t10-r0-sombra-katia.png` · **16:9** · unit N1 palette
+
+> A harbour quay in the late afternoon, around 1510. A tall stone lighthouse tower on the right
+> throws a long shadow across the quay. In the foreground KatIA has planted a wooden staff
+> upright; its short shadow and the tower's long shadow point the same way. She kneels in the
+> left third, holding a wooden cross-staff to her eye with her mechanical hand, aiming at the top
+> of the tower. A grey sailor cat holds a knotted cord along the tower's shadow, a few knots
+> still uncounted. No legible text or numbers; no measurement written anywhere.
+
+## T10-O0 — Entry lesson «Cuando no hay ángulo recto»: triangulating the river
+`t10-o0-triangulacion-katia.png` · **16:9** · unit N1 palette
+
+> The bank of a wide jungle river on the Darién coast, morning, around 1510. On the near bank,
+> two wooden poles stand some distance apart with a taut cord between them (the base). Across the
+> river, a single tall ceiba tree. KatIA, in the left third, stands at one pole sighting the tree
+> along the arm of a brass quadrant held in her mechanical hand; a tabby apprentice at the other
+> pole sights the same tree. Three faint lines of string on the ground suggest the triangle
+> without closing it. No soldiers, weapons or flags; no people on the far bank. No legible text
+> or numbers.
+
+## T10-F0 — Entry lesson «La rueda que se vuelve onda»: the water wheel
+`t10-f0-noria-katia.png` · **16:9** · unit N2 palette
+
+> A large wooden water wheel (*noria*) turning beside a river mill at dusk, around 1550, lit by
+> a lantern. One bucket on its rim is painted with a band of plum so it can be followed. Beside
+> the wheel, a long plank on trestles; on it a strip of paper on which KatIA, in the left third,
+> draws a wavy line with a quill in her fur hand while her mechanical hand points at the painted
+> bucket, now halfway up the wheel. The wave on the paper is unfinished. Water droplets catch the
+> lantern light. No legible text or numbers.
+
+## T10-I0 — Entry lesson «Igualdades que valen siempre»: the table of chords
+`t10-i0-cuerdas-katia.png` · **16:9** · unit N3 palette
+
+> The island observatory's library at night, candlelit, late 1500s. On the table, a large
+> drawing of a circle with several chords and their arcs marked in coloured ink, and an old,
+> heavy book of tables open beside it (unreadable columns, a few marks circled). KatIA, in the
+> left third, lays a thin brass ruler across the circle as a new chord with her mechanical hand
+> and holds a pair of dividers in her fur hand, comparing two arcs that mirror each other across
+> the circle's diameter. The black-and-white assistant cat holds a second candle closer. No
+> historical person, no legible text or numbers.
+
+## T10-G0 — Entry lesson «Curvas que son ecuaciones»: the cone and the gardener's string
+`t10-g0-conicas-katia.png` · **16:9** · unit N4 palette
+
+> A walled garden behind the Prague study at night, lit by two lanterns, early 1600s. In the
+> soft soil, two wooden pegs with a loop of string around them: KatIA, in the left third, keeps
+> the string taut with a stick held in her mechanical hand and has traced half of an oval in the
+> soil. On a garden table on the right, a wooden cone sawn by three slanted cuts, its pieces set
+> apart so a circle, an oval and an open curve show at the cut faces. The red point of Mars in
+> the sky. No historical person, no legible text or numbers.

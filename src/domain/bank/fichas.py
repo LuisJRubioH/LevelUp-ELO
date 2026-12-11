@@ -38,6 +38,8 @@ _LESSON_MARK = "**Va en:**"
 _PLACE = re.compile(r"^«(?P<course>[^»]+)»\s*→\s*(?P<topic>[^→]+?)\.?$")
 # A catalogue tag a lesson names in passing for its authors: «(`etiqueta`)».
 _INLINE_TAG = re.compile(r"\s*\(`[a-z0-9_]+`\)")
+# A picture of the lesson art, alone on its line: «![KatIA mide la costa](/leccion/08-trig10/x.webp)».
+_IMAGE = re.compile(r"^!\[(?P<alt>[^\]]+)\]\((?P<src>/leccion/[a-z0-9_-]+/[a-z0-9_-]+\.webp)\)$")
 _ERROR_TAG = re.compile(r"^`(?P<tag>[a-z0-9_]+)`\s*[—-]\s*(?P<quote>.+)$", re.S)
 
 
@@ -96,6 +98,9 @@ def blocks(markdown: str) -> list[dict]:
 
     A table (delivery LE) is `{"kind": "table", "header": […], "rows": [[…], …]}`: its first row is
     the header and the `|---|` row under it is dropped.
+
+    A picture (delivery LI) is a line of its own, `![alt](/leccion/<folder>/<file>.webp)`, read as
+    `{"kind": "image", "src": …, "alt": …}`: the art the frontend serves, by its URL path.
     """
     out: list[dict] = []
     para: list[str] = []
@@ -132,6 +137,11 @@ def blocks(markdown: str) -> list[dict]:
             continue
         if table is not None:
             flush()
+        picture = _IMAGE.match(line)
+        if picture:
+            flush()
+            out.append({"kind": "image", "src": picture["src"], "alt": _clean(picture["alt"])})
+            continue
         if line.startswith("$$") and line.endswith("$$") and len(line) > 4:
             flush()
             out.append({"kind": "math", "text": line[2:-2].strip()})
@@ -264,6 +274,10 @@ def is_lesson(text: str) -> bool:
 def _lesson_blocks(markdown: str) -> list[dict]:
     """A lesson's blocks with the tags it names for its authors, «(`etiqueta`)», taken out."""
     found = blocks(_INLINE_TAG.sub("", markdown))
+    if any(b["kind"] == "p" and b["text"].startswith("![") for b in found):
+        raise FichaError(
+            "una imagen va sola en su línea: «![texto](/leccion/<carpeta>/<archivo>.webp)»"
+        )
     if "`" in repr(found):
         raise FichaError("una etiqueta en una lección va entre paréntesis: «(`etiqueta`)»")
     return found
