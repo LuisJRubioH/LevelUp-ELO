@@ -32,6 +32,14 @@ heredados son casi todos rutina, sin preguntas de interpretación ni de argument
 | 08 | [Preguntas difíciles y que no son rutina en los subtemas heredados de 10.° (prioridad 3)](ENCARGO_08_dificiles_y_no_rutina_10.md) | **hecho** 2026-12-11 por el planeador (el constructor se quedó sin tokens): 28 preguntas, en el banco ([revisión](REVISION_ENTREGA_7.md)) | `check_encargo_08.py` |
 | 09 | [Preguntas que no son rutina en los subtemas heredados de 11.° (prioridad 3)](ENCARGO_09_dificiles_y_no_rutina_11.md) | **hecho** 2026-12-11 por el planeador: 30 preguntas, en el banco ([revisión](REVISION_ENTREGA_7.md)) | `check_encargo_09.py` |
 
+El 10 vuelve a ser tuyo y es de Estadística, los dos cursos abiertos el 2026-12-11: 21 de sus 29
+subtemas tienen 6 o 7 preguntas y 15 no tienen casi ninguna por debajo de 900. Pide 3 más en cada
+uno, con preguntas de entrada donde faltan.
+
+| # | Encargo | Estado | Verificador |
+|---|---|---|---|
+| 10 | [Más preguntas, y de entrada, en los subtemas cortos de Estadística 10.° y 11.°](ENCARGO_10_profundidad_estadistica_10_11.md) | **siguiente**: 63 preguntas en 21 subtemas, dos lotes (10.° y 11.°) | `check_encargo_10.py` |
+
 ## Cómo entregar
 
 1. Trabaja en tu rama, nunca en `main`, en el repositorio `LuisJRubioH/LevelUp-ELO`.
