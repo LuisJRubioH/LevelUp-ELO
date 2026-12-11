@@ -1,0 +1,352 @@
+{
+ "items": [
+  {
+   "grade": 10,
+   "nivel": "N3",
+   "topic": "Identidades y ecuaciones trigonométricas",
+   "subtopic": "suma y diferencia de ángulos",
+   "content": "Calcula el valor exacto de $\\cos(165^\\circ)$ usando una suma de ángulos.",
+   "options": [
+    "$- \\frac{\\sqrt{6}}{4} - \\frac{\\sqrt{2}}{4}$",
+    "$- \\frac{\\sqrt{2}}{4} + \\frac{\\sqrt{6}}{4}$",
+    "$- \\frac{1}{2} + \\frac{\\sqrt{2}}{2}$",
+    "$- \\frac{\\sqrt{2}}{4}$"
+   ],
+   "correct_option": "$- \\frac{\\sqrt{6}}{4} - \\frac{\\sqrt{2}}{4}$",
+   "difficulty": 850,
+   "demanda": "rutina",
+   "distractores": {
+    "$- \\frac{\\sqrt{2}}{4} + \\frac{\\sqrt{6}}{4}$": "coseno_de_suma_con_signo_mas",
+    "$- \\frac{1}{2} + \\frac{\\sqrt{2}}{2}$": "razon_de_suma_se_distribuye",
+    "$- \\frac{\\sqrt{2}}{4}$": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "$165^\\circ=120^\\circ+45^\\circ$. Se obtiene $(-1/2)(\\sqrt2/2)-(\\sqrt3/2)(\\sqrt2/2)=-(\\sqrt6+\\sqrt2)/4$.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N3",
+   "topic": "Identidades y ecuaciones trigonométricas",
+   "subtopic": "suma y diferencia de ángulos",
+   "content": "La tabla da razones de dos ángulos agudos A y B. ¿Cuál es el valor de $\\sin(A+B)$?",
+   "options": [
+    "$\\frac{64}{65}$",
+    "$\\frac{56}{65}$",
+    "$\\frac{33}{65}$",
+    "$\\frac{36}{65}$"
+   ],
+   "correct_option": "$\\frac{56}{65}$",
+   "difficulty": 950,
+   "demanda": "interpretacion",
+   "distractores": {
+    "$\\frac{64}{65}$": "razon_de_suma_se_distribuye",
+    "$\\frac{33}{65}$": "seno_de_suma_con_productos_de_coseno",
+    "$\\frac{36}{65}$": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "La suma usa $\\sin A\\cos B+\\cos A\\sin B=(3/5)(12/13)+(4/5)(5/13)=56/65$.",
+   "fuente": "propia",
+   "image": "identidades_01_02.png"
+  },
+  {
+   "grade": 10,
+   "nivel": "N3",
+   "topic": "Identidades y ecuaciones trigonométricas",
+   "subtopic": "suma y diferencia de ángulos",
+   "content": "La figura muestra dos rayos a $30^\\circ$ y $45^\\circ$ del semieje horizontal positivo. ¿Cuál es el coseno del ángulo pequeño θ comprendido entre ellos?",
+   "options": [
+    "$- \\frac{\\sqrt{2}}{4} + \\frac{\\sqrt{6}}{4}$",
+    "$- \\frac{\\sqrt{3}}{2} + \\frac{\\sqrt{2}}{2}$",
+    "$\\frac{\\sqrt{2}}{4} + \\frac{\\sqrt{6}}{4}$",
+    "$\\frac{\\sqrt{6}}{4}$"
+   ],
+   "correct_option": "$\\frac{\\sqrt{2}}{4} + \\frac{\\sqrt{6}}{4}$",
+   "difficulty": 1250,
+   "demanda": "interpretacion",
+   "distractores": {
+    "$- \\frac{\\sqrt{2}}{4} + \\frac{\\sqrt{6}}{4}$": "coseno_de_suma_con_signo_mas",
+    "$- \\frac{\\sqrt{3}}{2} + \\frac{\\sqrt{2}}{2}$": "razon_de_suma_se_distribuye",
+    "$\\frac{\\sqrt{6}}{4}$": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "Se lee $\\theta=45^\\circ-30^\\circ$. Entonces $\\cos\\theta=\\cos45^\\circ\\cos30^\\circ+\\sin45^\\circ\\sin30^\\circ=(\\sqrt6+\\sqrt2)/4$.",
+   "fuente": "propia",
+   "image": "identidades_01_03.png"
+  },
+  {
+   "grade": 10,
+   "nivel": "N3",
+   "topic": "Identidades y ecuaciones trigonométricas",
+   "subtopic": "suma y diferencia de ángulos",
+   "content": "Un primer riel forma $45^\\circ$ con la horizontal. Un acoplamiento eleva el segundo riel otros $30^\\circ$ respecto al primero, en el mismo plano vertical. Un tramo del segundo tiene proyección horizontal de 2 m. ¿Cuál es su desnivel?",
+   "options": [
+    "$\\frac{2 \\sqrt{3}}{3} + 2$ m",
+    "$2$ m",
+    "$\\sqrt{3} + 2$ m",
+    "$2 \\sqrt{3} + 4$ m"
+   ],
+   "correct_option": "$2 \\sqrt{3} + 4$ m",
+   "difficulty": 1200,
+   "demanda": "modelacion",
+   "distractores": {
+    "$\\frac{2 \\sqrt{3}}{3} + 2$ m": "razon_de_suma_se_distribuye",
+    "$2$ m": "tangente_de_suma_signo_del_denominador",
+    "$\\sqrt{3} + 2$ m": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "El ángulo total es 75° y el desnivel es $2\\tan75^\\circ$. La fórmula de la suma da $\\tan75^\\circ=2+\\sqrt3$, luego el desnivel es $4+2\\sqrt3$ m.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N3",
+   "topic": "Identidades y ecuaciones trigonométricas",
+   "subtopic": "suma y diferencia de ángulos",
+   "content": "Un estudiante calcula $\\cos(120^\\circ+30^\\circ)$ sumando los productos $\\cos120^\\circ\\cos30^\\circ+\\sin120^\\circ\\sin30^\\circ$ y obtiene 0. ¿Qué resultado corrige el signo de su fórmula?",
+   "options": [
+    "$- \\frac{\\sqrt{3}}{2}$; en el coseno de una suma los productos se restan.",
+    "$0$; los productos deben sumarse.",
+    "$- \\frac{1}{2} + \\frac{\\sqrt{3}}{2}$; basta sumar los dos cosenos.",
+    "$- \\frac{\\sqrt{3}}{4}$; basta conservar el primer producto."
+   ],
+   "correct_option": "$- \\frac{\\sqrt{3}}{2}$; en el coseno de una suma los productos se restan.",
+   "difficulty": 800,
+   "demanda": "argumentacion",
+   "distractores": {
+    "$0$; los productos deben sumarse.": "coseno_de_suma_con_signo_mas",
+    "$- \\frac{1}{2} + \\frac{\\sqrt{3}}{2}$; basta sumar los dos cosenos.": "razon_de_suma_se_distribuye",
+    "$- \\frac{\\sqrt{3}}{4}$; basta conservar el primer producto.": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "$\\cos150^\\circ=(-1/2)(\\sqrt3/2)-(\\sqrt3/2)(1/2)=-\\sqrt3/2$. Cambiar la resta por suma produce 0.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N3",
+   "topic": "Identidades y ecuaciones trigonométricas",
+   "subtopic": "ángulo doble y medio",
+   "content": "Si $\\sin\\alpha=5/13$ y α es agudo, ¿qué pareja da, en ese orden, $\\sin(2\\alpha)$ y $\\cos(2\\alpha)$?",
+   "options": [
+    "$\\left(\\frac{10}{13},\\frac{119}{169}\\right)$",
+    "$\\left(\\frac{120}{169},\\frac{119}{169}\\right)$",
+    "$\\left(\\frac{120}{169},1\\right)$",
+    "$\\left(\\frac{60}{169},\\frac{119}{169}\\right)$"
+   ],
+   "correct_option": "$\\left(\\frac{120}{169},\\frac{119}{169}\\right)$",
+   "difficulty": 850,
+   "demanda": "rutina",
+   "distractores": {
+    "$\\left(\\frac{10}{13},\\frac{119}{169}\\right)$": "angulo_doble_es_el_doble_de_la_razon",
+    "$\\left(\\frac{120}{169},1\\right)$": "coseno_doble_con_suma_de_cuadrados",
+    "$\\left(\\frac{60}{169},\\frac{119}{169}\\right)$": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "El coseno de α es $12/13$. Por ello $\\sin2\\alpha=2(5/13)(12/13)=120/169$ y $\\cos2\\alpha=(12/13)^2-(5/13)^2=119/169$.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N3",
+   "topic": "Identidades y ecuaciones trigonométricas",
+   "subtopic": "ángulo doble y medio",
+   "content": "La tabla da información sobre β. ¿Cuál es el valor de $\\sin(\\beta/2)$?",
+   "options": [
+    "$\\frac{4}{5}$",
+    "$\\frac{12}{25}$",
+    "$\\frac{3}{5}$",
+    "$\\frac{9}{25}$"
+   ],
+   "correct_option": "$\\frac{3}{5}$",
+   "difficulty": 1000,
+   "demanda": "interpretacion",
+   "distractores": {
+    "$\\frac{4}{5}$": "angulo_medio_formulas_intercambiadas",
+    "$\\frac{12}{25}$": "angulo_medio_es_la_mitad_de_la_razon",
+    "$\\frac{9}{25}$": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "β/2 está en el primer cuadrante. $\\sin(\\beta/2)=\\sqrt{(1-7/25)/2}=3/5$; 9/25 es solo el valor antes de sacar raíz.",
+   "fuente": "propia",
+   "image": "identidades_01_07.png"
+  },
+  {
+   "grade": 10,
+   "nivel": "N3",
+   "topic": "Identidades y ecuaciones trigonométricas",
+   "subtopic": "ángulo doble y medio",
+   "content": "Dos brazos rígidos de una estructura miden 5 m cada uno y parten del mismo pivote. Forman un ángulo agudo β con $\\cos\\beta=7/25$. Un tirante une sus extremos libres. Al trazar la bisectriz se forman dos triángulos rectángulos iguales. ¿Cuánto mide el tirante?",
+   "options": [
+    "$\\frac{24}{5}$ m",
+    "$8$ m",
+    "$3$ m",
+    "$6$ m"
+   ],
+   "correct_option": "$6$ m",
+   "difficulty": 1300,
+   "demanda": "modelacion",
+   "distractores": {
+    "$\\frac{24}{5}$ m": "angulo_medio_es_la_mitad_de_la_razon",
+    "$8$ m": "angulo_medio_formulas_intercambiadas",
+    "$3$ m": "habito_se_detiene_en_un_paso_intermedio"
+   },
+   "solucion": "La mitad del tirante mide $5\\sin(\\beta/2)$. Como $\\sin(\\beta/2)=3/5$, cada mitad mide 3 m y el tirante completo 6 m.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N3",
+   "topic": "Identidades y ecuaciones trigonométricas",
+   "subtopic": "ángulo doble y medio",
+   "content": "Un alumno sabe que $\\cos\\gamma=-7/25$ y $\\pi<\\gamma<3\\pi/2$. Usa la fórmula del ángulo medio y entrega $\\cos(\\gamma/2)=3/5$ por tomar siempre la raíz positiva. ¿Cuál corrección es válida?",
+   "options": [
+    "$- \\frac{3}{5}$; γ/2 está en el segundo cuadrante.",
+    "$\\frac{3}{5}$; una raíz en la fórmula obliga a un coseno positivo.",
+    "$- \\frac{4}{5}$; el coseno usa la fórmula con 1−cos γ.",
+    "$- \\frac{7}{50}$; el coseno del medio ángulo es la mitad del coseno."
+   ],
+   "correct_option": "$- \\frac{3}{5}$; γ/2 está en el segundo cuadrante.",
+   "difficulty": 1150,
+   "demanda": "argumentacion",
+   "distractores": {
+    "$\\frac{3}{5}$; una raíz en la fórmula obliga a un coseno positivo.": "angulo_medio_signo_sin_mirar_el_cuadrante",
+    "$- \\frac{4}{5}$; el coseno usa la fórmula con 1−cos γ.": "angulo_medio_formulas_intercambiadas",
+    "$- \\frac{7}{50}$; el coseno del medio ángulo es la mitad del coseno.": "angulo_medio_es_la_mitad_de_la_razon"
+   },
+   "solucion": "$\\pi/2<\\gamma/2<3\\pi/4$, por lo que el coseno es negativo. Su magnitud es $\\sqrt{(1-7/25)/2}=3/5$.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N3",
+   "topic": "Identidades y ecuaciones trigonométricas",
+   "subtopic": "verificación de identidades",
+   "content": "Para valores de x con seno y coseno distintos de 0, ¿cuál de estas igualdades NO es una identidad?",
+   "options": [
+    "$(\\sin x+\\cos x)^2=1+2\\sin x\\cos x$",
+    "$\\sin x=\\sqrt{1-\\cos^2x}$",
+    "$\\dfrac{\\sin x+\\cos x}{\\sin x}=1+\\cot x$",
+    "$1+\\tan^2x=\\sec^2x$"
+   ],
+   "correct_option": "$\\sin x=\\sqrt{1-\\cos^2x}$",
+   "difficulty": 800,
+   "demanda": "argumentacion",
+   "distractores": {
+    "$(\\sin x+\\cos x)^2=1+2\\sin x\\cos x$": "cuadrado_de_suma_sin_doble_producto",
+    "$\\dfrac{\\sin x+\\cos x}{\\sin x}=1+\\cot x$": "simplifica_un_termino_de_una_suma",
+    "$1+\\tan^2x=\\sec^2x$": "pitagorica_con_la_reciproca_equivocada"
+   },
+   "solucion": "La raíz es $|\\sin x|$, no siempre sin x: x=−π/6 refuta la primera igualdad. Las otras tres son identidades; negarles el doble producto, dividir una suma cancelando un término o cambiar la recíproca produciría las elecciones incorrectas.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N3",
+   "topic": "Identidades y ecuaciones trigonométricas",
+   "subtopic": "verificación de identidades",
+   "content": "Con $\\sin x\\cos x\\ne0$, se transforma $E=(\\sin x+\\cos x)^2/\\sin^2x$. Paso 1: $E=(1+\\cot x)^2$. Paso 2: $E=1+2\\cot x+\\cot^2x$. Paso 3: $E=\\csc^2x+2\\cot x$. Paso 4: $E=\\sec^2x+2\\cot x$. ¿Dónde aparece el primer error?",
+   "options": [
+    "El paso 1: al cancelar el término seno, el cociente debería quedar solo $\\cos^2x$.",
+    "El paso 2: el cuadrado debería quedar $1+\\cot^2x$, sin término doble.",
+    "El paso 4: se cambia $\\csc^2x$ por $\\sec^2x$ sin una identidad que lo permita.",
+    "El paso 3: $1+\\cot^2x$ es $\\sec^2x$, no $\\csc^2x$."
+   ],
+   "correct_option": "El paso 4: se cambia $\\csc^2x$ por $\\sec^2x$ sin una identidad que lo permita.",
+   "difficulty": 950,
+   "demanda": "argumentacion",
+   "distractores": {
+    "El paso 1: al cancelar el término seno, el cociente debería quedar solo $\\cos^2x$.": "simplifica_un_termino_de_una_suma",
+    "El paso 2: el cuadrado debería quedar $1+\\cot^2x$, sin término doble.": "cuadrado_de_suma_sin_doble_producto",
+    "El paso 3: $1+\\cot^2x$ es $\\sec^2x$, no $\\csc^2x$.": "pitagorica_con_la_reciproca_equivocada"
+   },
+   "solucion": "Los pasos 1–3 son válidos en el dominio indicado. $1+\\cot^2x=\\csc^2x$, y no se puede reemplazar $\\csc^2x$ por $\\sec^2x$; por ejemplo $x=\\pi/6$ distingue ambas.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N3",
+   "topic": "Identidades y ecuaciones trigonométricas",
+   "subtopic": "verificación de identidades",
+   "content": "Para probar $\\sin x=\\sqrt{1-\\cos^2x}$ para todo x, una alumna eleva ambos lados al cuadrado, obtiene $\\sin^2x=1-\\cos^2x$ y dice que la identidad quedó demostrada. ¿Cuál evaluación es correcta?",
+   "options": [
+    "Sí: operar los dos lados y llegar a una igualdad cierta siempre demuestra la igualdad inicial.",
+    "Sí: además funciona en $x=\\pi/6$, y un valor basta para probar una identidad.",
+    "No: la identidad pitagórica correcta sería $\\sin^2x+\\cos^2x=\\sec^2x$.",
+    "No: elevar al cuadrado pierde el signo; en $x=7\\pi/6$ los dos lados originales tienen signos opuestos."
+   ],
+   "correct_option": "No: elevar al cuadrado pierde el signo; en $x=7\\pi/6$ los dos lados originales tienen signos opuestos.",
+   "difficulty": 1200,
+   "demanda": "argumentacion",
+   "distractores": {
+    "Sí: operar los dos lados y llegar a una igualdad cierta siempre demuestra la igualdad inicial.": "opera_los_dos_lados_como_ecuacion",
+    "Sí: además funciona en $x=\\pi/6$, y un valor basta para probar una identidad.": "un_valor_que_cumple_prueba_la_identidad",
+    "No: la identidad pitagórica correcta sería $\\sin^2x+\\cos^2x=\\sec^2x$.": "pitagorica_con_la_reciproca_equivocada"
+   },
+   "solucion": "En $x=7\\pi/6$, sin x=−1/2 y la raíz es 1/2. La igualdad de los cuadrados no garantiza la igualdad con signo; la identidad verdadera es sin²x+cos²x=1.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N3",
+   "topic": "Identidades y ecuaciones trigonométricas",
+   "subtopic": "verificación de identidades",
+   "content": "En el dominio donde seno y coseno no se anulan, ¿cuál de las siguientes igualdades falla como identidad?",
+   "options": [
+    "$(1+\\tan x)^2=1+\\tan^2x$",
+    "$(\\sin x+\\cos x)^2=1+2\\sin x\\cos x$",
+    "$\\dfrac{\\sin x+\\cos x}{\\cos x}=\\tan x+1$",
+    "$1+\\cot^2x=\\csc^2x$"
+   ],
+   "correct_option": "$(1+\\tan x)^2=1+\\tan^2x$",
+   "difficulty": 1250,
+   "demanda": "argumentacion",
+   "distractores": {
+    "$(\\sin x+\\cos x)^2=1+2\\sin x\\cos x$": "cuadrado_de_suma_sin_doble_producto",
+    "$\\dfrac{\\sin x+\\cos x}{\\cos x}=\\tan x+1$": "simplifica_un_termino_de_una_suma",
+    "$1+\\cot^2x=\\csc^2x$": "pitagorica_con_la_reciproca_equivocada"
+   },
+   "solucion": "En x=π/4 el primer miembro de la igualdad falsa vale 4 y el segundo 2: falta $2\\tan x$. Las otras igualdades se justifican por expansión, división de cada sumando e identidad pitagórica, respectivamente.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N3",
+   "topic": "Identidades y ecuaciones trigonométricas",
+   "subtopic": "verificación de identidades",
+   "content": "Una igualdad trigonométrica se cumple para un valor permitido de x. ¿Cuál afirmación describe una manera lógicamente válida de decidir que NO es una identidad?",
+   "options": [
+    "El primer valor que la cumple ya prueba que es identidad para todo x.",
+    "Encontrar otro valor de su dominio en el que los miembros sean distintos: un solo contraejemplo basta para refutarla.",
+    "Elevar los dos miembros al cuadrado y llegar a algo cierto siempre prueba la igualdad original.",
+    "Si aparece una fracción, cancelar un sumando común es tan válido como cancelar un factor común."
+   ],
+   "correct_option": "Encontrar otro valor de su dominio en el que los miembros sean distintos: un solo contraejemplo basta para refutarla.",
+   "difficulty": 1000,
+   "demanda": "argumentacion",
+   "distractores": {
+    "El primer valor que la cumple ya prueba que es identidad para todo x.": "un_valor_que_cumple_prueba_la_identidad",
+    "Elevar los dos miembros al cuadrado y llegar a algo cierto siempre prueba la igualdad original.": "opera_los_dos_lados_como_ecuacion",
+    "Si aparece una fracción, cancelar un sumando común es tan válido como cancelar un factor común.": "simplifica_un_termino_de_una_suma"
+   },
+   "solucion": "Una identidad afirma igualdad para todos los valores de su dominio: un contraejemplo la refuta. Por ejemplo cos(2x)=$\\cos x$ vale en 0 y falla en π; una coincidencia aislada no la demuestra.",
+   "fuente": "propia"
+  },
+  {
+   "grade": 10,
+   "nivel": "N3",
+   "topic": "Identidades y ecuaciones trigonométricas",
+   "subtopic": "verificación de identidades",
+   "content": "Con $\\sin x\\ne0$, se parte de $E=(\\sin x+\\cos x)/\\sin x$. Paso 1: $E=1+\\cot x$. Paso 2: $E^2=1+2\\cot x+\\cot^2x$. Paso 3: $E^2=\\csc^2x+2\\cot x$. Paso 4: $E=\\sqrt{\\csc^2x+2\\cot x}$. ¿Cuál es el primer paso que no vale para todo x del dominio?",
+   "options": [
+    "El paso 1: cancelar el seno como término de una suma debería dejar solamente $\\cos x$.",
+    "El paso 2: elevar $1+\\cot x$ al cuadrado no produce el término $2\\cot x$.",
+    "El paso 4: la raíz principal da $|E|$ y se pierde el caso E negativo.",
+    "El paso 3: la recíproca que reemplaza $1+\\cot^2x$ es $\\sec^2x$."
+   ],
+   "correct_option": "El paso 4: la raíz principal da $|E|$ y se pierde el caso E negativo.",
+   "difficulty": 1400,
+   "demanda": "argumentacion",
+   "distractores": {
+    "El paso 1: cancelar el seno como término de una suma debería dejar solamente $\\cos x$.": "simplifica_un_termino_de_una_suma",
+    "El paso 2: elevar $1+\\cot x$ al cuadrado no produce el término $2\\cot x$.": "cuadrado_de_suma_sin_doble_producto",
+    "El paso 3: la recíproca que reemplaza $1+\\cot^2x$ es $\\sec^2x$.": "pitagorica_con_la_reciproca_equivocada"
+   },
+   "solucion": "Los tres primeros pasos son verdaderos. En $x=5\\pi/6$, $E=1-\\sqrt3<0$; la raíz de E² es $|E|=\\sqrt3-1$, no E.",
+   "fuente": "propia"
+  }
+ ]
+}
