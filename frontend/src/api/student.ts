@@ -703,6 +703,13 @@ export const studentApi = {
   courseMap: (course_id: string) =>
     api.get<CourseMap>(`/api/student/map/${encodeURIComponent(course_id)}`),
 
+  /** Spec 008 FR-097: the student finished an entry lesson — its route step is done. */
+  leccionLeida: (course_id: string, lesson_id: string) =>
+    api.post<void>(
+      `/api/student/lecciones/${encodeURIComponent(course_id)}/${encodeURIComponent(lesson_id)}/leida`,
+      {},
+    ),
+
   leccion: (course_id: string, lesson_id: string) =>
     api.get<Leccion>(
       `/api/student/lecciones/${encodeURIComponent(course_id)}/${encodeURIComponent(lesson_id)}`,

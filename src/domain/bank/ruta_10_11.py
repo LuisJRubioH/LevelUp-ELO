@@ -175,6 +175,7 @@ def route_steps(
     live: dict[tuple[str, str], int],
     answers: dict[tuple[str, str], tuple[int, int]],
     lessons: dict[str, tuple[str, str]],
+    read_lessons: set[str] | frozenset[str] = frozenset(),
     every_step: list[Step] | None = None,
     preview: bool = False,
 ) -> list[dict]:
@@ -182,7 +183,7 @@ def route_steps(
 
     `live` counts the course's live items per (topic, subtopic); `answers` the student's valid
     (answers, right) per (topic, subtopic); `lessons` the entry lessons that exist, id →
-    (topic, title). A subtopic step needs live items; a lesson needs live items of its topic. The first
+    (topic, title); `read_lessons` those the student marked read (FR-097). A subtopic step needs live items; a lesson needs live items of its topic. The first
     step not done is `current`; nothing is locked. A preview shows every step `available`.
     """
     topics_live = {topic for (topic, _sub), n in live.items() if n > 0}
@@ -199,9 +200,6 @@ def route_steps(
         n, right = answers.get((step.topic, step.subtopic), (0, 0))
         return n >= DONE_ANSWERS and right / n >= DONE_SHARE
 
-    def touched(step: Step) -> bool:
-        return step.kind == "subtopic" and answers.get((step.topic, step.subtopic), (0, 0))[0] > 0
-
     done: list[bool] = []
     for i, (step, _topic) in enumerate(shown):
         if preview:
@@ -209,7 +207,7 @@ def route_steps(
         elif step.kind == "subtopic":
             done.append(done_subtopic(step))
         else:
-            done.append(any(touched(later) for later, _t in shown[i + 1 :]))
+            done.append(step.id in read_lessons)
 
     current = None if preview else next((i for i, d in enumerate(done) if not d), None)
     course = steps[0].course_id if steps else ""

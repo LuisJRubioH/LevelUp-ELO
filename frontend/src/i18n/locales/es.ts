@@ -1416,6 +1416,7 @@ const es = {
     loading: "Cargando la lección…",
     errorTitle: "No se pudo cargar la lección",
     mapTag: "Lección de entrada",
+    finished: "Terminé la lección",
   },
 
   // ── Errores generales ─────────────────────────────────────────────────────────
