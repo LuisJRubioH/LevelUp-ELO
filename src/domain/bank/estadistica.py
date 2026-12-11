@@ -17,6 +17,8 @@ I/O.
 
 from __future__ import annotations
 
+import random
+
 from src.domain.bank.mapa_10_11 import (
     ESTADISTICA_10,
     ESTADISTICA_10_TOPICS,
@@ -29,6 +31,10 @@ ESTADISTICA_10_COURSE = MapCourse(ESTADISTICA_10, "10", "ES10-", "items/assets/e
 ESTADISTICA_11_COURSE = MapCourse(ESTADISTICA_11, "11", "ES11-", "items/assets/estadistica")
 COURSES = (ESTADISTICA_10_COURSE, ESTADISTICA_11_COURSE)
 SOURCE_COURSES = ("saber11_matematicas", "probabilidad")
+# `probabilidad` writes its right answer first in every item, and practice shows the options as
+# stored: its copies take their options in an order drawn from the copy's id (stable, never «A»
+# for all). Saber 11 already varies the place of its key.
+SHUFFLED_SOURCES = ("probabilidad",)
 
 # The map's ids: one letter per topic, in the map's order; the number is the subtopic's place.
 _LETTERS = {
@@ -52,14 +58,32 @@ def subtopic_of(map_id: str) -> tuple[MapCourse, str, str] | None:
     return course, topic, topics[topic][place - 1]
 
 
-def copy_item(source: dict, course: MapCourse, topic: str, subtopic: str, demand: str) -> dict:
+# What a row of `copias.json` may change in its copy (`"ajustes"`), with the reason in `"motivo"`:
+# the source course keeps its item as it is (FR-107); only the copy reads differently.
+ADJUSTABLE = ("content", "options", "correct_option", "difficulty")
+
+
+def copy_item(
+    source: dict,
+    course: MapCourse,
+    topic: str,
+    subtopic: str,
+    demand: str,
+    adjustments: dict | None = None,
+    shuffle: bool = False,
+) -> dict:
+    source = {**source, **(adjustments or {})}
+    ident = f"{course.prefix}{source['id']}"
+    options = list(source["options"])
+    if shuffle:
+        random.Random(ident).shuffle(options)
     item = {
-        "id": f"{course.prefix}{source['id']}",
+        "id": ident,
         "content": source["content"],
         "difficulty": source["difficulty"],
         "topic": topic,
         "subtopic": subtopic,
-        "options": source["options"],
+        "options": options,
         "correct_option": source["correct_option"],
         "tags": [DEMAND_TAGS[demand]],
     }
@@ -96,11 +120,48 @@ def copies(
             if row.get("demanda") not in DEMAND_TAGS:
                 problems.append(f"copia {source['id']}: demanda {row.get('demanda')!r}")
                 continue
+            adjustments = row.get("ajustes") or {}
+            wrong = _wrong_adjustment(source, adjustments, row)
+            if wrong:
+                problems.append(f"copia {source['id']}: {wrong}")
+                continue
             course, topic, subtopic = place
-            out[course.course].append(copy_item(source, course, topic, subtopic, row["demanda"]))
+            out[course.course].append(
+                copy_item(
+                    source,
+                    course,
+                    topic,
+                    subtopic,
+                    row["demanda"],
+                    adjustments,
+                    shuffle=source_course in SHUFFLED_SOURCES,
+                )
+            )
     for ident in sorted(set(rows) - found):
         problems.append(f"copia {ident}: no está en {rows[ident].get('curso')!r}")
     return out, problems
+
+
+def _wrong_adjustment(source: dict, adjustments: dict, row: dict) -> str | None:
+    """Why a row's `ajustes` cannot apply, or None."""
+    if not isinstance(adjustments, dict):
+        return "ajustes no es un objeto"
+    if not adjustments:
+        return None
+    extra = set(adjustments) - set(ADJUSTABLE)
+    if extra:
+        return f"ajuste no permitido {sorted(extra)}"
+    if not str(row.get("motivo", "")).strip():
+        return "ajustes sin motivo"
+    merged = {**source, **adjustments}
+    options = merged["options"]
+    if not isinstance(options, list) or len(set(map(str, options))) != len(options):
+        return "opciones repetidas o no son una lista"
+    if merged["correct_option"] not in options:
+        return "la opción correcta no está entre las opciones"
+    if "difficulty" in adjustments and not isinstance(adjustments["difficulty"], int):
+        return "dificultad no entera"
+    return None
 
 
 def compose(

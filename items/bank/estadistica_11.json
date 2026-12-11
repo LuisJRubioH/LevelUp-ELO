@@ -137,23 +137,6 @@
         ]
     },
     {
-        "id": "ES11-S11-aa4f188e20",
-        "content": "Una balanza indica 245 g y su error absoluto máximo es 2 g. ¿Qué intervalo contiene todos los pesos reales compatibles con esa medición?",
-        "difficulty": 1000,
-        "topic": "Diseño de estudios y estimación",
-        "subtopic": "estimación y margen de error",
-        "options": [
-            "$[245,247]$ g",
-            "$[243,245]$ g",
-            "$[241,249]$ g",
-            "$[243,247]$ g"
-        ],
-        "correct_option": "$[243,247]$ g",
-        "tags": [
-            "Interpretación"
-        ]
-    },
-    {
         "id": "ES11-S11-558ae33b7f",
         "content": "Un control automático revisó 120 piezas: rechazó 18, de las cuales 12 tenían defecto; aceptó 102, de las cuales 3 tenían defecto. Se elige al azar una de las piezas rechazadas. ¿Cuál es la probabilidad de que tenga defecto?",
         "difficulty": 1150,
@@ -168,23 +151,6 @@
         "correct_option": "$\\frac{2}{3}$",
         "tags": [
             "Interpretación"
-        ]
-    },
-    {
-        "id": "ES11-S11-e679a49dc1",
-        "content": "Un medidor redondea longitudes a una cifra decimal; cuando hay empate, elige el valor mayor. Si muestra $24{,}6$ cm, ¿qué intervalo describe las longitudes que pueden haber producido esa lectura?",
-        "difficulty": 1350,
-        "topic": "Diseño de estudios y estimación",
-        "subtopic": "estimación y margen de error",
-        "options": [
-            "$[24{,}6;24{,}7)$ cm",
-            "$(24{,}55;24{,}65]$ cm",
-            "$[24{,}55;24{,}65)$ cm",
-            "$[24{,}5;24{,}7]$ cm"
-        ],
-        "correct_option": "$[24{,}55;24{,}65)$ cm",
-        "tags": [
-            "Modelación"
         ]
     },
     {
@@ -217,23 +183,6 @@
             "$6$"
         ],
         "correct_option": "$36$",
-        "tags": [
-            "Modelación"
-        ]
-    },
-    {
-        "id": "ES11-S11-9a194d7398",
-        "content": "Dos rutas registraron 10 entregas cada una. En la primera el tiempo medio fue 20 min y en la segunda 30 min. En ambas, la varianza fue $4$ min$^2$, definida como el promedio de los cuadrados de las diferencias respecto a su propia media. ¿Cuál es la varianza de los 20 tiempos juntos?",
-        "difficulty": 1550,
-        "topic": "Correlación y regresión",
-        "subtopic": "coeficiente de variación",
-        "options": [
-            "$33$ min$^2$",
-            "$29$ min$^2$",
-            "$4$ min$^2$",
-            "$25$ min$^2$"
-        ],
-        "correct_option": "$29$ min$^2$",
         "tags": [
             "Modelación"
         ]
@@ -297,8 +246,8 @@
         "subtopic": "permutaciones",
         "options": [
             "$n!$",
-            "$n^2$",
             "$2^n$",
+            "$n^2$",
             "$\\frac{n!}{2}$"
         ],
         "correct_option": "$n!$",
@@ -313,9 +262,9 @@
         "topic": "Técnicas de conteo",
         "subtopic": "permutaciones",
         "options": [
+            "$\\frac{n!}{r!(n-r)!}$",
             "$\\frac{n!}{(n-r)!}$",
             "$\\frac{n!}{r!}$",
-            "$\\frac{n!}{r!(n-r)!}$",
             "$n^r$"
         ],
         "correct_option": "$\\frac{n!}{(n-r)!}$",
@@ -331,9 +280,9 @@
         "subtopic": "permutaciones",
         "options": [
             "$336$",
-            "$56$",
+            "$6720$",
             "$512$",
-            "$6720$"
+            "$56$"
         ],
         "correct_option": "$336$",
         "tags": [
@@ -347,10 +296,10 @@
         "topic": "Técnicas de conteo",
         "subtopic": "combinaciones",
         "options": [
-            "$\\frac{n!}{r!(n-r)!}$",
+            "$\\frac{n!}{r!}$",
             "$\\frac{n!}{(n-r)!}$",
-            "$n^r$",
-            "$\\frac{n!}{r!}$"
+            "$\\frac{n!}{r!(n-r)!}$",
+            "$n^r$"
         ],
         "correct_option": "$\\frac{n!}{r!(n-r)!}$",
         "tags": [
@@ -364,10 +313,10 @@
         "topic": "Técnicas de conteo",
         "subtopic": "combinaciones",
         "options": [
-            "$120$",
             "$720$",
+            "$30$",
             "$210$",
-            "$30$"
+            "$120$"
         ],
         "correct_option": "$120$",
         "tags": [
@@ -381,10 +330,10 @@
         "topic": "Técnicas de conteo",
         "subtopic": "combinaciones",
         "options": [
-            "$1$",
             "$0$",
+            "$n!$",
             "$n$",
-            "$n!$"
+            "$1$"
         ],
         "correct_option": "$1$",
         "tags": [
@@ -399,9 +348,9 @@
         "subtopic": "combinaciones",
         "options": [
             "$1$",
-            "$n$",
             "$0$",
-            "$n!$"
+            "$n!$",
+            "$n$"
         ],
         "correct_option": "$1$",
         "tags": [
@@ -415,9 +364,9 @@
         "topic": "Técnicas de conteo",
         "subtopic": "combinaciones",
         "options": [
-            "$n - r$",
-            "$r$",
             "$n$",
+            "$r$",
+            "$n - r$",
             "$r - 1$"
         ],
         "correct_option": "$n - r$",
@@ -432,10 +381,10 @@
         "topic": "Técnicas de conteo",
         "subtopic": "permutaciones",
         "options": [
+            "$n_1! \\cdot n_2! \\cdots n_k!$",
             "$\\frac{n!}{n_1! \\cdot n_2! \\cdots n_k!}$",
-            "$n!$",
             "$\\frac{n!}{k!}$",
-            "$n_1! \\cdot n_2! \\cdots n_k!$"
+            "$n!$"
         ],
         "correct_option": "$\\frac{n!}{n_1! \\cdot n_2! \\cdots n_k!}$",
         "tags": [
@@ -450,8 +399,8 @@
         "subtopic": "permutaciones",
         "options": [
             "$120$",
-            "$720$",
             "$60$",
+            "$720$",
             "$24$"
         ],
         "correct_option": "$120$",
@@ -466,12 +415,12 @@
         "topic": "Técnicas de conteo",
         "subtopic": "permutaciones",
         "options": [
-            "$34650$",
-            "$11!$",
+            "$\\frac{11!}{2!\\,4!}$",
             "$\\frac{11!}{4!}$",
-            "$\\frac{11!}{2!4!}$"
+            "$\\frac{11!}{4!\\,4!\\,2!}$",
+            "$11!$"
         ],
-        "correct_option": "$34650$",
+        "correct_option": "$\\frac{11!}{4!\\,4!\\,2!}$",
         "tags": [
             "Rutina"
         ]
@@ -483,10 +432,10 @@
         "topic": "Técnicas de conteo",
         "subtopic": "combinaciones",
         "options": [
+            "$120$",
             "$210$",
             "$5040$",
-            "$40$",
-            "$120$"
+            "$40$"
         ],
         "correct_option": "$210$",
         "tags": [
@@ -495,15 +444,15 @@
     },
     {
         "id": "ES11-qpb29",
-        "content": "¿De cuántas formas se pueden distribuir 5 libros distintos en 3 estantes (importa el orden en cada estante)?",
+        "content": "¿De cuántas formas se pueden repartir 5 libros distintos en 3 estantes si solo importa en qué estante queda cada libro (no el orden dentro del estante)?",
         "difficulty": 1000,
         "topic": "Técnicas de conteo",
         "subtopic": "permutaciones",
         "options": [
-            "$3^5 = 243$",
-            "$5^3 = 125$",
             "$\\binom{5}{3} = 10$",
-            "$5! = 120$"
+            "$5! = 120$",
+            "$3^5 = 243$",
+            "$5^3 = 125$"
         ],
         "correct_option": "$3^5 = 243$",
         "tags": [
@@ -518,8 +467,8 @@
         "subtopic": "probabilidad condicional",
         "options": [
             "$\\frac{P(A \\cap B)}{P(B)}$",
-            "$\\frac{P(A)}{P(B)}$",
             "$P(A) \\cdot P(B)$",
+            "$\\frac{P(A)}{P(B)}$",
             "$\\frac{P(B)}{P(A)}$"
         ],
         "correct_option": "$\\frac{P(A \\cap B)}{P(B)}$",
@@ -529,17 +478,17 @@
     },
     {
         "id": "ES11-qpb32",
-        "content": "Si $P(A) = 0.6$, $P(B) = 0.5$ y $P(A \\cap B) = 0.3$, entonces $P(A|B) =$",
+        "content": "Si $P(A) = 0{,}7$, $P(B) = 0{,}5$ y $P(A \\cap B) = 0{,}3$, entonces $P(A|B) =$",
         "difficulty": 800,
         "topic": "Probabilidad condicional y variable aleatoria",
         "subtopic": "probabilidad condicional",
         "options": [
-            "$0.6$",
-            "$0.5$",
-            "$0.3$",
-            "$0.75$"
+            "$0{,}3$",
+            "$0{,}7$",
+            "$0{,}6$",
+            "$0{,}5$"
         ],
-        "correct_option": "$0.6$",
+        "correct_option": "$0{,}6$",
         "tags": [
             "Rutina"
         ]
@@ -552,9 +501,9 @@
         "subtopic": "probabilidad condicional",
         "options": [
             "$P(A|B) \\cdot P(B)$",
-            "$P(A) + P(B)$",
+            "$P(A|B) + P(B|A)$",
             "$P(A) \\cdot P(B)$ siempre",
-            "$P(A|B) + P(B|A)$"
+            "$P(A) + P(B)$"
         ],
         "correct_option": "$P(A|B) \\cdot P(B)$",
         "tags": [
@@ -568,9 +517,9 @@
         "topic": "Probabilidad condicional y variable aleatoria",
         "subtopic": "independencia",
         "options": [
-            "$P(A \\cap B) = P(A) \\cdot P(B)$",
-            "$P(A \\cup B) = P(A) + P(B)$",
             "$P(A|B) = P(B)$",
+            "$P(A \\cup B) = P(A) + P(B)$",
+            "$P(A \\cap B) = P(A) \\cdot P(B)$",
             "$P(A \\cap B) = 0$"
         ],
         "correct_option": "$P(A \\cap B) = P(A) \\cdot P(B)$",
@@ -580,17 +529,17 @@
     },
     {
         "id": "ES11-qpb35",
-        "content": "Si $A$ y $B$ son independientes con $P(A) = 0.4$ y $P(B) = 0.3$, entonces $P(A \\cap B) =$",
+        "content": "Si $A$ y $B$ son independientes con $P(A) = 0{,}4$ y $P(B) = 0{,}3$, entonces $P(A \\cap B) =$",
         "difficulty": 750,
         "topic": "Probabilidad condicional y variable aleatoria",
         "subtopic": "independencia",
         "options": [
-            "$0.12$",
-            "$0.7$",
-            "$0.58$",
-            "$0.1$"
+            "$0{,}7$",
+            "$0{,}58$",
+            "$0{,}12$",
+            "$0{,}1$"
         ],
-        "correct_option": "$0.12$",
+        "correct_option": "$0{,}12$",
         "tags": [
             "Rutina"
         ]
@@ -602,10 +551,10 @@
         "topic": "Probabilidad condicional y variable aleatoria",
         "subtopic": "independencia",
         "options": [
-            "$P(A)$",
-            "$P(B)$",
             "$P(A \\cap B)$",
-            "$0$"
+            "$P(B)$",
+            "$0$",
+            "$P(A)$"
         ],
         "correct_option": "$P(A)$",
         "tags": [
@@ -614,19 +563,19 @@
     },
     {
         "id": "ES11-qpb37",
-        "content": "¿Son mutuamente excluyentes e independientes la misma cosa?",
-        "difficulty": 850,
+        "content": "Dos eventos $A$ y $B$, con $P(A) > 0$ y $P(B) > 0$, son mutuamente excluyentes. ¿Pueden ser independientes?",
+        "difficulty": 1000,
         "topic": "Probabilidad condicional y variable aleatoria",
         "subtopic": "independencia",
         "options": [
-            "No",
-            "Sí",
-            "Solo si $P(A) = P(B)$",
-            "Solo si $P(A) > 0$"
+            "Sí, siempre que $P(A) = P(B)$.",
+            "No: si ocurre $A$, ya no puede ocurrir $B$, así que $P(B|A) = 0 \\neq P(B)$.",
+            "Solo si $P(A) + P(B) = 1$.",
+            "Sí: excluyentes e independientes significan lo mismo."
         ],
-        "correct_option": "No",
+        "correct_option": "No: si ocurre $A$, ya no puede ocurrir $B$, así que $P(B|A) = 0 \\neq P(B)$.",
         "tags": [
-            "Rutina"
+            "Argumentación"
         ]
     },
     {
@@ -637,9 +586,9 @@
         "subtopic": "probabilidad condicional",
         "options": [
             "$\\sum_{i=1}^{n} P(A|B_i) P(B_i)$",
-            "$\\sum_{i=1}^{n} P(B_i|A) P(A)$",
+            "$\\prod_{i=1}^{n} P(A|B_i)$",
             "$\\sum_{i=1}^{n} P(A) P(B_i)$",
-            "$\\prod_{i=1}^{n} P(A|B_i)$"
+            "$\\sum_{i=1}^{n} P(B_i|A) P(A)$"
         ],
         "correct_option": "$\\sum_{i=1}^{n} P(A|B_i) P(B_i)$",
         "tags": [
@@ -653,10 +602,10 @@
         "topic": "Probabilidad condicional y variable aleatoria",
         "subtopic": "probabilidad condicional",
         "options": [
+            "$\\frac{P(B_j)}{P(A)}$",
             "$\\frac{P(A|B_j) P(B_j)}{\\sum_{i} P(A|B_i) P(B_i)}$",
             "$\\frac{P(A) P(B_j)}{P(A|B_j)}$",
-            "$P(A|B_j) \\cdot P(A)$",
-            "$\\frac{P(B_j)}{P(A)}$"
+            "$P(A|B_j) \\cdot P(A)$"
         ],
         "correct_option": "$\\frac{P(A|B_j) P(B_j)}{\\sum_{i} P(A|B_i) P(B_i)}$",
         "tags": [
@@ -665,34 +614,34 @@
     },
     {
         "id": "ES11-qpb40",
-        "content": "Una enfermedad afecta al 1% de la población. Un test tiene sensibilidad 99% y especificidad 95%. Si una persona da positivo, la probabilidad de estar enferma es (aprox.):",
-        "difficulty": 1200,
+        "content": "Una enfermedad afecta al $1\\,\\%$ de la población. Un examen da positivo en el $99\\,\\%$ de los enfermos y da negativo en el $95\\,\\%$ de los sanos. Si una persona da positivo, ¿cuál es, aproximadamente, la probabilidad de que esté enferma?",
+        "difficulty": 1450,
         "topic": "Probabilidad condicional y variable aleatoria",
         "subtopic": "probabilidad condicional",
         "options": [
-            "$\\approx 16.7\\%$",
-            "$\\approx 99\\%$",
-            "$\\approx 95\\%$",
-            "$\\approx 50\\%$"
+            "$\\approx 50\\,\\%$",
+            "$\\approx 16{,}7\\,\\%$",
+            "$\\approx 95\\,\\%$",
+            "$\\approx 99\\,\\%$"
         ],
-        "correct_option": "$\\approx 16.7\\%$",
+        "correct_option": "$\\approx 16{,}7\\,\\%$",
         "tags": [
             "Modelación"
         ]
     },
     {
         "id": "ES11-qpb41",
-        "content": "Tres fábricas producen el 30%, 45% y 25% de los productos. Las tasas de defectos son 2%, 3% y 2% respectivamente. Si se elige un producto defectuoso, la probabilidad de que venga de la fábrica 2 (Bayes) es:",
-        "difficulty": 1150,
+        "content": "Tres fábricas producen el $30\\,\\%$, el $45\\,\\%$ y el $25\\,\\%$ de los productos. Sus tasas de defectos son $2\\,\\%$, $3\\,\\%$ y $2\\,\\%$, respectivamente. Si se elige al azar un producto defectuoso, ¿cuál es la probabilidad de que venga de la fábrica 2?",
+        "difficulty": 1350,
         "topic": "Probabilidad condicional y variable aleatoria",
         "subtopic": "probabilidad condicional",
         "options": [
-            "$\\frac{0.0135}{0.0245} \\approx 55.1\\%$",
-            "$45\\%$",
-            "$3\\%$",
-            "$\\frac{1}{3}$"
+            "$\\approx 55{,}1\\,\\%$",
+            "$\\approx 33{,}3\\,\\%$",
+            "$45\\,\\%$",
+            "$3\\,\\%$"
         ],
-        "correct_option": "$\\frac{0.0135}{0.0245} \\approx 55.1\\%$",
+        "correct_option": "$\\approx 55{,}1\\,\\%$",
         "tags": [
             "Modelación"
         ]
@@ -704,10 +653,10 @@
         "topic": "Técnicas de conteo",
         "subtopic": "con y sin reemplazo",
         "options": [
-            "$\\frac{5}{14}$",
+            "$\\frac{5}{16}$",
             "$\\frac{25}{64}$",
-            "$\\frac{10}{28}$",
-            "$\\frac{1}{4}$"
+            "$\\frac{1}{4}$",
+            "$\\frac{5}{14}$"
         ],
         "correct_option": "$\\frac{5}{14}$",
         "tags": [
@@ -721,10 +670,10 @@
         "topic": "Técnicas de conteo",
         "subtopic": "con y sin reemplazo",
         "options": [
-            "$\\frac{25}{64}$",
-            "$\\frac{5}{14}$",
             "$\\frac{5}{8}$",
-            "$\\frac{10}{16}$"
+            "$\\frac{5}{14}$",
+            "$\\frac{25}{64}$",
+            "$\\frac{15}{64}$"
         ],
         "correct_option": "$\\frac{25}{64}$",
         "tags": [
@@ -738,10 +687,10 @@
         "topic": "Técnicas de conteo",
         "subtopic": "combinaciones",
         "options": [
-            "$\\binom{52}{5} = 2598960$",
             "$52^5$",
-            "$52 \\cdot 5$",
-            "$P(52,5)$"
+            "$P(52,5)$",
+            "$\\binom{52}{5} = 2598960$",
+            "$52 \\cdot 5$"
         ],
         "correct_option": "$\\binom{52}{5} = 2598960$",
         "tags": [
@@ -755,10 +704,10 @@
         "topic": "Probabilidad condicional y variable aleatoria",
         "subtopic": "variable aleatoria y valor esperado",
         "options": [
+            "$\\infty$",
             "$1$",
             "$0$",
-            "$E[X]$",
-            "$\\infty$"
+            "$E[X]$"
         ],
         "correct_option": "$1$",
         "tags": [
@@ -772,46 +721,12 @@
         "topic": "Probabilidad condicional y variable aleatoria",
         "subtopic": "variable aleatoria y valor esperado",
         "options": [
+            "$\\max(x) \\cdot P(X=x)$",
             "$\\sum_x x \\cdot P(X=x)$",
             "$\\sum_x P(X=x)$",
-            "$\\sum_x x^2 P(X=x)$",
-            "$\\max(x) \\cdot P(X=x)$"
+            "$\\sum_x x^2 P(X=x)$"
         ],
         "correct_option": "$\\sum_x x \\cdot P(X=x)$",
-        "tags": [
-            "Rutina"
-        ]
-    },
-    {
-        "id": "ES11-qpb51",
-        "content": "La varianza de $X$ se define como $\\text{Var}(X) =$",
-        "difficulty": 800,
-        "topic": "Probabilidad condicional y variable aleatoria",
-        "subtopic": "variable aleatoria y valor esperado",
-        "options": [
-            "$E[(X - \\mu)^2]$",
-            "$E[X] - \\mu$",
-            "$(E[X])^2$",
-            "$E[X^2]$"
-        ],
-        "correct_option": "$E[(X - \\mu)^2]$",
-        "tags": [
-            "Rutina"
-        ]
-    },
-    {
-        "id": "ES11-qpb53",
-        "content": "La desviación estándar de $X$ es:",
-        "difficulty": 700,
-        "topic": "Probabilidad condicional y variable aleatoria",
-        "subtopic": "variable aleatoria y valor esperado",
-        "options": [
-            "$\\sqrt{\\text{Var}(X)}$",
-            "$\\text{Var}(X)$",
-            "$(\\text{Var}(X))^2$",
-            "$E[X]$"
-        ],
-        "correct_option": "$\\sqrt{\\text{Var}(X)}$",
         "tags": [
             "Rutina"
         ]
@@ -825,8 +740,8 @@
         "options": [
             "$aE[X] + b$",
             "$a^2 E[X] + b$",
-            "$aE[X]$",
-            "$E[X] + b$"
+            "$E[X] + b$",
+            "$aE[X]$"
         ],
         "correct_option": "$aE[X] + b$",
         "tags": [
@@ -841,9 +756,9 @@
         "subtopic": "binomial y noción de normal",
         "options": [
             "$\\binom{n}{k} p^k (1-p)^{n-k}$",
-            "$\\frac{n!}{k!} p^k$",
             "$p^k (1-p)^{n-k}$",
-            "$\\binom{n}{k} p^k q^k$"
+            "$\\frac{n!}{k!} p^k$",
+            "$\\binom{n}{k} p^{n-k} (1-p)^{k}$"
         ],
         "correct_option": "$\\binom{n}{k} p^k (1-p)^{n-k}$",
         "tags": [
@@ -857,10 +772,10 @@
         "topic": "Probabilidad condicional y variable aleatoria",
         "subtopic": "binomial y noción de normal",
         "options": [
-            "$np$",
-            "$np(1-p)$",
             "$\\frac{n}{p}$",
-            "$p^n$"
+            "$p^n$",
+            "$np(1-p)$",
+            "$np$"
         ],
         "correct_option": "$np$",
         "tags": [
@@ -874,10 +789,10 @@
         "topic": "Probabilidad condicional y variable aleatoria",
         "subtopic": "binomial y noción de normal",
         "options": [
+            "$\\binom{10}{3} \\left(\\frac{1}{2}\\right)^{3}$",
             "$\\binom{10}{3} \\left(\\frac{1}{2}\\right)^{10}$",
             "$\\frac{3}{10}$",
-            "$\\left(\\frac{1}{2}\\right)^3$",
-            "$\\binom{10}{3} \\left(\\frac{1}{2}\\right)^{3}$"
+            "$\\left(\\frac{1}{2}\\right)^3$"
         ],
         "correct_option": "$\\binom{10}{3} \\left(\\frac{1}{2}\\right)^{10}$",
         "tags": [
@@ -886,14 +801,14 @@
     },
     {
         "id": "ES11-qpb79",
-        "content": "Si $X \\sim N(\\mu, \\sigma^2)$, la función de densidad tiene forma de:",
+        "content": "La gráfica de una distribución normal tiene forma de:",
         "difficulty": 700,
         "topic": "Probabilidad condicional y variable aleatoria",
         "subtopic": "binomial y noción de normal",
         "options": [
-            "Campana simétrica",
             "Línea recta",
             "Escalón",
+            "Campana simétrica",
             "Exponencial decreciente"
         ],
         "correct_option": "Campana simétrica",
@@ -910,8 +825,8 @@
         "options": [
             "$\\mu$",
             "$\\sigma$",
-            "$\\mu + \\sigma$",
-            "$\\sigma^2$"
+            "$\\sigma^2$",
+            "$\\mu + \\sigma$"
         ],
         "correct_option": "$\\mu$",
         "tags": [
@@ -925,12 +840,12 @@
         "topic": "Probabilidad condicional y variable aleatoria",
         "subtopic": "binomial y noción de normal",
         "options": [
-            "$68\\%$",
-            "$95\\%$",
-            "$99.7\\%$",
-            "$50\\%$"
+            "$50\\,\\%$",
+            "$95\\,\\%$",
+            "$68\\,\\%$",
+            "$99{,}7\\,\\%$"
         ],
-        "correct_option": "$68\\%$",
+        "correct_option": "$68\\,\\%$",
         "tags": [
             "Rutina"
         ]
@@ -942,12 +857,12 @@
         "topic": "Probabilidad condicional y variable aleatoria",
         "subtopic": "binomial y noción de normal",
         "options": [
-            "$95\\%$",
-            "$68\\%$",
-            "$99.7\\%$",
-            "$90\\%$"
+            "$68\\,\\%$",
+            "$99{,}7\\,\\%$",
+            "$95\\,\\%$",
+            "$90\\,\\%$"
         ],
-        "correct_option": "$95\\%$",
+        "correct_option": "$95\\,\\%$",
         "tags": [
             "Rutina"
         ]
@@ -959,29 +874,12 @@
         "topic": "Probabilidad condicional y variable aleatoria",
         "subtopic": "binomial y noción de normal",
         "options": [
-            "$99.7\\%$",
-            "$95\\%$",
-            "$68\\%$",
-            "$100\\%$"
+            "$100\\,\\%$",
+            "$95\\,\\%$",
+            "$99{,}7\\,\\%$",
+            "$68\\,\\%$"
         ],
-        "correct_option": "$99.7\\%$",
-        "tags": [
-            "Rutina"
-        ]
-    },
-    {
-        "id": "ES11-qpb89",
-        "content": "La covarianza $\\text{Cov}(X,Y) =$",
-        "difficulty": 950,
-        "topic": "Correlación y regresión",
-        "subtopic": "covarianza y correlación",
-        "options": [
-            "$E[XY] - E[X]E[Y]$",
-            "$E[X]E[Y]$",
-            "$E[(X-Y)^2]$",
-            "$E[X+Y] - E[X]$"
-        ],
-        "correct_option": "$E[XY] - E[X]E[Y]$",
+        "correct_option": "$99{,}7\\,\\%$",
         "tags": [
             "Rutina"
         ]
@@ -993,9 +891,9 @@
         "topic": "Correlación y regresión",
         "subtopic": "covarianza y correlación",
         "options": [
-            "$\\frac{\\text{Cov}(X,Y)}{\\sigma_X \\sigma_Y}$",
-            "$\\frac{\\text{Var}(X)}{\\text{Var}(Y)}$",
             "$\\text{Cov}(X,Y) \\cdot \\sigma_X$",
+            "$\\frac{\\text{Var}(X)}{\\text{Var}(Y)}$",
+            "$\\frac{\\text{Cov}(X,Y)}{\\sigma_X \\sigma_Y}$",
             "$\\frac{E[XY]}{E[X]}$"
         ],
         "correct_option": "$\\frac{\\text{Cov}(X,Y)}{\\sigma_X \\sigma_Y}$",
@@ -1010,8 +908,8 @@
         "topic": "Correlación y regresión",
         "subtopic": "covarianza y correlación",
         "options": [
-            "$[-1, 1]$",
             "$[0, 1]$",
+            "$[-1, 1]$",
             "$(-\\infty, \\infty)$",
             "$[0, \\infty)$"
         ],
@@ -1027,9 +925,9 @@
         "topic": "Técnicas de conteo",
         "subtopic": "probabilidad con conteo",
         "options": [
-            "$\\approx 50\\%$",
-            "$\\approx 23\\%$",
             "$\\approx 6\\%$",
+            "$\\approx 23\\%$",
+            "$\\approx 50\\%$",
             "$\\approx 90\\%$"
         ],
         "correct_option": "$\\approx 50\\%$",
@@ -1045,9 +943,9 @@
         "subtopic": "variable aleatoria y valor esperado",
         "options": [
             "$50$",
-            "$100$",
+            "$75$",
             "$25$",
-            "$75$"
+            "$100$"
         ],
         "correct_option": "$50$",
         "tags": [
@@ -1061,10 +959,10 @@
         "topic": "Probabilidad condicional y variable aleatoria",
         "subtopic": "binomial y noción de normal",
         "options": [
-            "$5$",
             "$25$",
-            "$50$",
-            "$10$"
+            "$10$",
+            "$5$",
+            "$50$"
         ],
         "correct_option": "$5$",
         "tags": [
@@ -2313,5 +2211,113 @@
         "tags": [
             "Argumentación"
         ]
+    },
+    {
+        "id": "ES11-S11-9a194d7398",
+        "content": "Dos rutas registraron 10 entregas cada una. En la primera el tiempo medio fue 20 min y en la segunda 30 min. En ambas, la varianza fue $4$ min$^2$, definida como el promedio de los cuadrados de las diferencias respecto a su propia media. ¿Cuál es la varianza de los 20 tiempos juntos?",
+        "difficulty": 1550,
+        "topic": "Correlación y regresión",
+        "subtopic": "coeficiente de variación",
+        "options": [
+            "$33$ min$^2$",
+            "$29$ min$^2$",
+            "$4$ min$^2$",
+            "$25$ min$^2$"
+        ],
+        "correct_option": "$29$ min$^2$",
+        "tags": [
+            "Modelación"
+        ],
+        "retired": true
+    },
+    {
+        "id": "ES11-S11-aa4f188e20",
+        "content": "Una balanza indica 245 g y su error absoluto máximo es 2 g. ¿Qué intervalo contiene todos los pesos reales compatibles con esa medición?",
+        "difficulty": 1000,
+        "topic": "Diseño de estudios y estimación",
+        "subtopic": "estimación y margen de error",
+        "options": [
+            "$[245,247]$ g",
+            "$[243,245]$ g",
+            "$[241,249]$ g",
+            "$[243,247]$ g"
+        ],
+        "correct_option": "$[243,247]$ g",
+        "tags": [
+            "Interpretación"
+        ],
+        "retired": true
+    },
+    {
+        "id": "ES11-S11-e679a49dc1",
+        "content": "Un medidor redondea longitudes a una cifra decimal; cuando hay empate, elige el valor mayor. Si muestra $24{,}6$ cm, ¿qué intervalo describe las longitudes que pueden haber producido esa lectura?",
+        "difficulty": 1350,
+        "topic": "Diseño de estudios y estimación",
+        "subtopic": "estimación y margen de error",
+        "options": [
+            "$[24{,}6;24{,}7)$ cm",
+            "$(24{,}55;24{,}65]$ cm",
+            "$[24{,}55;24{,}65)$ cm",
+            "$[24{,}5;24{,}7]$ cm"
+        ],
+        "correct_option": "$[24{,}55;24{,}65)$ cm",
+        "tags": [
+            "Modelación"
+        ],
+        "retired": true
+    },
+    {
+        "id": "ES11-qpb51",
+        "content": "La varianza de $X$ se define como $\\text{Var}(X) =$",
+        "difficulty": 800,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "variable aleatoria y valor esperado",
+        "options": [
+            "$E[(X - \\mu)^2]$",
+            "$E[X] - \\mu$",
+            "$(E[X])^2$",
+            "$E[X^2]$"
+        ],
+        "correct_option": "$E[(X - \\mu)^2]$",
+        "tags": [
+            "Rutina"
+        ],
+        "retired": true
+    },
+    {
+        "id": "ES11-qpb53",
+        "content": "La desviación estándar de $X$ es:",
+        "difficulty": 700,
+        "topic": "Probabilidad condicional y variable aleatoria",
+        "subtopic": "variable aleatoria y valor esperado",
+        "options": [
+            "$\\sqrt{\\text{Var}(X)}$",
+            "$\\text{Var}(X)$",
+            "$(\\text{Var}(X))^2$",
+            "$E[X]$"
+        ],
+        "correct_option": "$\\sqrt{\\text{Var}(X)}$",
+        "tags": [
+            "Rutina"
+        ],
+        "retired": true
+    },
+    {
+        "id": "ES11-qpb89",
+        "content": "La covarianza $\\text{Cov}(X,Y) =$",
+        "difficulty": 950,
+        "topic": "Correlación y regresión",
+        "subtopic": "covarianza y correlación",
+        "options": [
+            "$E[XY] - E[X]E[Y]$",
+            "$E[X]E[Y]$",
+            "$E[(X-Y)^2]$",
+            "$E[X+Y] - E[X]$"
+        ],
+        "correct_option": "$E[XY] - E[X]E[Y]$",
+        "tags": [
+            "Rutina"
+        ],
+        "retired": true
     }
 ]

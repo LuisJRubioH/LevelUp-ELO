@@ -12,7 +12,7 @@ from pathlib import Path
 import pytest
 
 from scripts.build_estadistica_bank import build
-from src.domain.bank.estadistica import COURSES, copy_item, subtopic_of
+from src.domain.bank.estadistica import COURSES, copies, copy_item, subtopic_of
 from src.domain.bank.mapa_10_11 import MAPS
 from src.domain.bank.nuevos_10_11 import DEMAND_TAGS
 
@@ -67,7 +67,7 @@ def test_spec008_es_the_copies_keep_their_source_id_and_the_sources_keep_their_i
         assert f"{course.prefix}{source_id}" in ids
     sources = {i["id"] for c in ("saber11_matematicas", "probabilidad") for i in _bank(c)}
     assert set(COPIES["items"]) <= sources
-    assert len(COPIES["items"]) == 107
+    assert len(COPIES["items"]) == 102
 
 
 def test_spec008_es_a_map_id_names_one_subtopic():
@@ -122,3 +122,51 @@ def test_spec008_es_no_subtopic_is_mostly_routine(course):
             routine[item["subtopic"]] += DEMAND_TAGS["rutina"] in item["tags"]
     for subtopic, n in count.items():
         assert 2 * routine[subtopic] <= n, (subtopic, routine[subtopic], n)
+
+
+def test_spec008_es_a_copy_takes_its_rows_adjustments_and_the_source_keeps_its_text():
+    """Revisión de copias: `ajustes` change only the copy; a wrong adjustment is a problem."""
+    source = {
+        "id": "qpbx",
+        "content": "Si $P(A) = 0.3$",
+        "difficulty": 700,
+        "topic": "Probabilidad",
+        "options": ["$0.7$", "$0.1$"],
+        "correct_option": "$0.7$",
+    }
+    good = {
+        "curso": "probabilidad",
+        "id_mapa": "E10.P4",
+        "demanda": "rutina",
+        "motivo": "coma decimal",
+        "ajustes": {
+            "content": "Si $P(A) = 0{,}3$",
+            "options": ["$0{,}7$", "$0{,}1$"],
+            "correct_option": "$0{,}7$",
+        },
+    }
+    out, problems = copies({"probabilidad": [source]}, {"qpbx": good})
+    assert problems == []
+    (item,) = out["estadistica_10"]
+    assert item["content"] == "Si $P(A) = 0{,}3$"
+    assert sorted(item["options"]) == ["$0{,}1$", "$0{,}7$"]
+    assert item["correct_option"] == "$0{,}7$"
+    assert source["content"] == "Si $P(A) = 0.3$"
+    for wrong in (
+        {**good, "motivo": ""},
+        {**good, "ajustes": {"correct_option": "$9$"}},
+        {**good, "ajustes": {"topic": "x"}},
+        {**good, "ajustes": {"options": ["$1$", "$1$"], "correct_option": "$1$"}},
+    ):
+        assert copies({"probabilidad": [source]}, {"qpbx": wrong})[1], wrong
+
+
+def test_spec008_es_the_probability_copies_do_not_all_have_their_key_first():
+    """`probabilidad` writes its key first; its copies take an order drawn from the copy id."""
+    firsts = [
+        item["options"][0] == item["correct_option"]
+        for c in COURSES
+        for item in _bank(c.course)
+        if "-qpb" in item["id"] and not item.get("retired")
+    ]
+    assert firsts and sum(firsts) <= len(firsts) / 2
