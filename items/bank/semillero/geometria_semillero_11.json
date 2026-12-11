@@ -74,5 +74,209 @@
             "[Específica: Perímetros y Áreas]"
         ],
         "image_url": "items/images/undecimo_q13_tres_cuadrados.png"
+    },
+    {
+        "id": "SEM11-602ab51837",
+        "content": "En un triángulo rectángulo, el cateto opuesto al ángulo $\\theta$ mide 5 y la hipotenusa 13. ¿Cuánto vale $\\cos\\theta$?",
+        "difficulty": 700,
+        "topic": "Trigonometría en figuras",
+        "subtopic": "razones trigonométricas",
+        "options": [
+            "$\\frac{12}{13}$",
+            "$\\frac5{13}$",
+            "$\\frac5{12}$",
+            "$\\frac{13}{12}$"
+        ],
+        "correct_option": "$\\frac{12}{13}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "SEM11-50b4047e27",
+        "content": "En la circunferencia unitaria, el punto que corresponde al ángulo $\\theta$ es $(-0{,}6;\\ 0{,}8)$. ¿Cuánto vale $\\tan\\theta$?",
+        "difficulty": 850,
+        "topic": "Trigonometría en figuras",
+        "subtopic": "razones trigonométricas",
+        "options": [
+            "$0{,}8$",
+            "$-\\frac43$",
+            "$-\\frac34$",
+            "$\\frac43$"
+        ],
+        "correct_option": "$-\\frac43$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "SEM11-3c021ec997",
+        "content": "Una rampa debe subir 1,2 m con una inclinación de 10° respecto al piso ($\\sin10^\\circ\\approx0{,}174$, $\\cos10^\\circ\\approx0{,}985$). ¿Cuánto mide, aproximadamente, la rampa?",
+        "difficulty": 1000,
+        "topic": "Trigonometría en figuras",
+        "subtopic": "razones trigonométricas",
+        "options": [
+            "1,22 m",
+            "12 m",
+            "6,9 m",
+            "0,21 m"
+        ],
+        "correct_option": "6,9 m",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "SEM11-d4857a8b62",
+        "content": "En un triángulo, $a=7$, $b=8$ y el ángulo entre ellos es $C=60^\\circ$. ¿Qué ley conviene usar para hallar $c$ y cuánto vale?",
+        "difficulty": 1100,
+        "topic": "Trigonometría en figuras",
+        "subtopic": "ley del seno y del coseno",
+        "options": [
+            "La del coseno: $c=\\sqrt{169}=13$",
+            "Pitágoras: $c=\\sqrt{113}$",
+            "La del coseno: $c=\\sqrt{113-112}=1$",
+            "La del coseno: $c=\\sqrt{57}$"
+        ],
+        "correct_option": "La del coseno: $c=\\sqrt{57}$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "SEM11-5ef661b077",
+        "content": "Un terreno triangular tiene dos lados de 6 m y 10 m que forman un ángulo de 30°. ¿Cuál es su área?",
+        "difficulty": 1150,
+        "topic": "Trigonometría en figuras",
+        "subtopic": "ley del seno y del coseno",
+        "options": [
+            "$15\\text{ m}^2$",
+            "$30\\text{ m}^2$",
+            "$60\\text{ m}^2$",
+            "$15\\sqrt3\\text{ m}^2$"
+        ],
+        "correct_option": "$15\\text{ m}^2$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "SEM11-320d0c79f9",
+        "content": "En un triángulo $ABC$ se sabe que $a=6$, $b=8$ y $A=30^\\circ$. ¿Cuántos triángulos distintos cumplen estos datos?",
+        "difficulty": 1350,
+        "topic": "Trigonometría en figuras",
+        "subtopic": "ley del seno y del coseno",
+        "options": [
+            "Uno, porque el ángulo opuesto al lado mayor debe ser agudo",
+            "Dos, porque $\\sin B=\\frac23$ da un $B$ agudo y uno obtuso, y los dos caben con $A=30^\\circ$",
+            "Uno, porque la ley del seno da un solo valor de $B$",
+            "Ninguno, porque $a<b$"
+        ],
+        "correct_option": "Dos, porque $\\sin B=\\frac23$ da un $B$ agudo y uno obtuso, y los dos caben con $A=30^\\circ$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "SEM11-814b5ea54d",
+        "content": "¿Cuál es la distancia entre los puntos $(1,2)$ y $(4,6)$?",
+        "difficulty": 650,
+        "topic": "Geometría analítica",
+        "subtopic": "circunferencia y distancias",
+        "options": [
+            "$25$",
+            "$\\sqrt{89}$",
+            "$5$",
+            "$7$"
+        ],
+        "correct_option": "$5$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "SEM11-8dbd18f1d4",
+        "content": "¿Cuál afirmación describe correctamente la recta $y=-2x+5$?",
+        "difficulty": 800,
+        "topic": "Geometría analítica",
+        "subtopic": "rectas",
+        "options": [
+            "Corta el eje $x$ en 5",
+            "Sube 2 unidades por cada unidad que avanza a la derecha",
+            "Corta el eje $y$ en $-2$",
+            "Corta el eje $y$ en 5 y baja 2 unidades por cada unidad que avanza a la derecha"
+        ],
+        "correct_option": "Corta el eje $y$ en 5 y baja 2 unidades por cada unidad que avanza a la derecha",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "SEM11-971f2c8b3c",
+        "content": "Un plan de celular cobra \\$20 000 fijos más \\$500 por minuto; otro cobra \\$800 por minuto sin cargo fijo. ¿Desde cuántos minutos (enteros) es más barato el primer plan?",
+        "difficulty": 950,
+        "topic": "Geometría analítica",
+        "subtopic": "rectas",
+        "options": [
+            "67",
+            "40",
+            "25",
+            "66"
+        ],
+        "correct_option": "67",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "SEM11-8ba7f1daa1",
+        "content": "¿Son perpendiculares las rectas $2x+3y=6$ y $3x-2y=1$?",
+        "difficulty": 1100,
+        "topic": "Geometría analítica",
+        "subtopic": "rectas",
+        "options": [
+            "No, porque $2\\cdot3+3\\cdot(-2)\\neq-1$",
+            "Sí, porque sus pendientes $-\\frac23$ y $\\frac32$ multiplicadas dan $-1$",
+            "No, porque sus pendientes no son iguales",
+            "Sí, porque los coeficientes 2 y 3 aparecen intercambiados"
+        ],
+        "correct_option": "Sí, porque sus pendientes $-\\frac23$ y $\\frac32$ multiplicadas dan $-1$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "SEM11-845c22c65a",
+        "content": "¿Cuáles son el centro y el radio de la circunferencia $x^2+y^2-6x+4y-12=0$?",
+        "difficulty": 1250,
+        "topic": "Geometría analítica",
+        "subtopic": "circunferencia y distancias",
+        "options": [
+            "Centro $(3,-2)$ y radio 25",
+            "Centro $(3,-2)$ y radio $\\sqrt{12}$",
+            "Centro $(3,-2)$ y radio 5",
+            "Centro $(-3,2)$ y radio 5"
+        ],
+        "correct_option": "Centro $(3,-2)$ y radio 5",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "SEM11-ceae4123d0",
+        "content": "¿Cuánto mide el segmento tangente trazado desde el punto $(8,1)$ a la circunferencia $(x-2)^2+(y-1)^2=9$?",
+        "difficulty": 1400,
+        "topic": "Geometría analítica",
+        "subtopic": "circunferencia y distancias",
+        "options": [
+            "$6$",
+            "$3$",
+            "$\\sqrt{45}$",
+            "$3\\sqrt3$"
+        ],
+        "correct_option": "$3\\sqrt3$",
+        "tags": [
+            "Rutina"
+        ]
     }
 ]

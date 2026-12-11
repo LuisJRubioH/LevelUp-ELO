@@ -72,6 +72,7 @@ python scripts/build_olympiad_bank.py --check   # if items/ changed (spec 008 FR
 python scripts/build_saber11_bank.py --check    # if items/ changed (spec 008 FR-064)
 python scripts/build_precalculo_bank.py --check  # if items/ changed (spec 008 FR-072)
 python scripts/build_trigonometria_bank.py --check  # if items/ changed (spec 008 FR-076)
+python scripts/build_semillero_bank.py --check   # if items/ changed (spec 008 FR-099)
 cd frontend && pnpm run build            # if frontend/ changed
 python scripts/check_traceability.py     # if specs/ or a test it cites changed (--run: also runs them)
 black --check --line-length=100 src/ tests/ scripts/
@@ -89,6 +90,7 @@ python scripts/build_olympiad_bank.py --check
 python scripts/build_saber11_bank.py --check
 python scripts/build_precalculo_bank.py --check
 python scripts/build_trigonometria_bank.py --check
+python scripts/build_semillero_bank.py --check
 Push-Location frontend; pnpm run build; Pop-Location
 ```
 
@@ -799,6 +801,14 @@ its first item's topic) → `python scripts/update_id_manifest.py` →
 gives block «Semillero», grade g and the name «<label> Semillero <g>°». The validator fails on a
 course with no entry or no name, a semillero file outside that pattern, and a catalogue entry with
 no bank file (spec 008 FR-020, FR-021).
+**Semillero 10.° and 11.°** (spec 008 SM): each `<subject>_semillero_<10|11>.json` keeps its
+hand-written items first — **correct those in the bank** — and then the new questions of
+`items/source/semillero_10_11/<subject>_semillero_<g>_<nn>.json` (the map's template: closed topics
+and subtopics in `src/domain/bank/semillero_10_11.py`, demand, three named errors, solution,
+source), id `SEM<g>-<hash of topic, statement, options>`, which are `scripts/build_semillero_bank.py`'s
+output — never edit a `SEM` item in the bank. A question carrying `duda` waits outside. After
+regenerating: `python scripts/build_olympiad_bank.py` (the olympiads copy these courses), then
+`python scripts/update_id_manifest.py`. The olympiad's own practice questions never go here (OP).
 Blocks: `Universidad` · `Colegio` · `Concursos` · `Semillero`.
 
 **Olympiad courses** (spec 008 O, 2027 municipal olympiad): «Olimpiada 6.°» … «Olimpiada 11.°»,

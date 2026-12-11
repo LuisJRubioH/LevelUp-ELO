@@ -1,0 +1,256 @@
+{
+  "items": [
+    {
+      "topic": "Proposiciones y deducción",
+      "subtopic": "conectivos y tablas de verdad",
+      "content": "Si $p$ es verdadera y $q$ es falsa, ¿cuál proposición es verdadera?",
+      "options": [
+        "$p\\lor q$",
+        "$p\\land q$",
+        "$p\\to q$",
+        "$\\lnot p$"
+      ],
+      "correct_option": "$p\\lor q$",
+      "difficulty": 650,
+      "demanda": "rutina",
+      "distractores": {
+        "$p\\land q$": "cree que la conjunción pide solo una verdadera",
+        "$p\\to q$": "olvida que de verdadero a falso la implicación es falsa",
+        "$\\lnot p$": "niega una verdadera y la deja verdadera"
+      },
+      "solucion": "$p\\lor q$ es verdadera si al menos una lo es. $p\\land q$ y $p\\to q$ son falsas; $\\lnot p$ es falsa.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Proposiciones y deducción",
+      "subtopic": "deducción y negación",
+      "content": "¿Cuál es la negación de «Todos los estudiantes aprobaron»?",
+      "options": [
+        "Algunos estudiantes aprobaron",
+        "Al menos un estudiante no aprobó",
+        "Ningún estudiante aprobó",
+        "Todos los estudiantes reprobaron"
+      ],
+      "correct_option": "Al menos un estudiante no aprobó",
+      "difficulty": 800,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Ningún estudiante aprobó": "niega con «ninguno»",
+        "Todos los estudiantes reprobaron": "niega el predicado y deja el «todos»",
+        "Algunos estudiantes aprobaron": "no niega"
+      },
+      "solucion": "«Todos cumplen» es falso exactamente cuando hay al menos uno que no cumple.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Proposiciones y deducción",
+      "subtopic": "deducción y negación",
+      "content": "«Si llueve, la calle se moja». Hoy la calle está mojada. ¿Qué se puede concluir con certeza?",
+      "options": [
+        "Que no llovió",
+        "Que si la calle se moja, llueve",
+        "Nada sobre la lluvia: la calle pudo mojarse por otra causa",
+        "Que llovió"
+      ],
+      "correct_option": "Nada sobre la lluvia: la calle pudo mojarse por otra causa",
+      "difficulty": 950,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Que llovió": "afirma el consecuente",
+        "Que no llovió": "niega sin razón",
+        "Que si la calle se moja, llueve": "toma la recíproca como cierta"
+      },
+      "solucion": "$p\\to q$ y $q$ no obligan $p$: la implicación solo descarta el caso $p$ verdadera con $q$ falsa.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Proposiciones y deducción",
+      "subtopic": "veraces y mentirosos",
+      "content": "En una isla los caballeros siempre dicen la verdad y los bribones siempre mienten. Ana dice: «Beto y yo somos bribones». ¿Qué son Ana y Beto?",
+      "options": [
+        "Los dos son bribones",
+        "Ana es caballero y Beto bribón",
+        "No se puede saber",
+        "Ana es bribona y Beto es caballero"
+      ],
+      "correct_option": "Ana es bribona y Beto es caballero",
+      "difficulty": 1100,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Los dos son bribones": "le cree a Ana",
+        "Ana es caballero y Beto bribón": "no comprueba que un caballero no puede decir eso",
+        "No se puede saber": "no prueba los dos casos"
+      },
+      "solucion": "Si Ana fuera caballero, diría la verdad y sería bribona: imposible. Así que miente: no es cierto que ambos sean bribones, y como ella lo es, Beto es caballero.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Proposiciones y deducción",
+      "subtopic": "conectivos y tablas de verdad",
+      "content": "Se sabe que $p\\to q$ es falsa. ¿Cuál es el valor de verdad de $\\lnot p\\lor q$?",
+      "options": [
+        "Falsa",
+        "Verdadera",
+        "Verdadera solo si $q$ es verdadera",
+        "No se puede saber sin conocer $p$"
+      ],
+      "correct_option": "Falsa",
+      "difficulty": 1150,
+      "demanda": "rutina",
+      "distractores": {
+        "Verdadera": "no reconoce la equivalencia",
+        "Verdadera solo si $q$ es verdadera": "olvida que $q$ ya quedó determinada",
+        "No se puede saber sin conocer $p$": "no deduce $p$ de la implicación falsa"
+      },
+      "solucion": "$p\\to q$ falsa obliga $p$ verdadera y $q$ falsa; entonces $\\lnot p\\lor q$ es falsa. De hecho, son equivalentes.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Proposiciones y deducción",
+      "subtopic": "deducción y negación",
+      "content": "Ana, Bea y Cami tienen cada una una mascota distinta: un perro, un gato y un pez. Ana no tiene el perro, y quien tiene el gato no es ni Bea ni Ana. ¿Quién tiene el perro?",
+      "options": [
+        "No se puede saber",
+        "Bea",
+        "Ana",
+        "Cami"
+      ],
+      "correct_option": "Bea",
+      "difficulty": 900,
+      "demanda": "modelacion",
+      "distractores": {
+        "Ana": "ignora la primera pista",
+        "Cami": "no ve que Cami tiene el gato",
+        "No se puede saber": "no organiza las pistas en una tabla"
+      },
+      "solucion": "El gato es de Cami. Ana no tiene perro ni gato: tiene el pez. Queda el perro para Bea.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Patrones y razonamiento",
+      "subtopic": "patrones y sucesiones",
+      "content": "¿Qué número sigue en la sucesión 2, 6, 12, 20, 30, …?",
+      "options": [
+        "36",
+        "50",
+        "42",
+        "40"
+      ],
+      "correct_option": "42",
+      "difficulty": 700,
+      "demanda": "rutina",
+      "distractores": {
+        "40": "suma otra vez la última diferencia, 10",
+        "36": "suma 6, como al principio",
+        "50": "suma 20, la diferencia entre el primero y el último"
+      },
+      "solucion": "Las diferencias son 4, 6, 8, 10; la siguiente es 12: $30+12=42$. (Es $n(n+1)$.)",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Patrones y razonamiento",
+      "subtopic": "patrones y sucesiones",
+      "content": "Con fósforos se arma una fila de triángulos pegados: 1 triángulo usa 3 fósforos, 2 usan 5 y 3 usan 7. ¿Cuántos fósforos se necesitan para 20 triángulos?",
+      "options": [
+        "60",
+        "40",
+        "43",
+        "41"
+      ],
+      "correct_option": "41",
+      "difficulty": 850,
+      "demanda": "interpretacion",
+      "distractores": {
+        "60": "multiplica 3 por 20 sin ver los lados compartidos",
+        "40": "cuenta 2 por triángulo y olvida el primero",
+        "43": "suma un fósforo de más al primer término"
+      },
+      "solucion": "El primero usa 3 y cada uno nuevo agrega 2: $3+2\\cdot19=41=2\\cdot20+1$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Patrones y razonamiento",
+      "subtopic": "razonamiento con condiciones",
+      "content": "Un reloj se adelanta 3 minutos cada hora. Se pone en hora a las 8:00 a. m. ¿Qué hora marca cuando en realidad son las 4:00 p. m. del mismo día?",
+      "options": [
+        "4:24 p. m.",
+        "4:03 p. m.",
+        "3:36 p. m.",
+        "4:48 p. m."
+      ],
+      "correct_option": "4:24 p. m.",
+      "difficulty": 1000,
+      "demanda": "modelacion",
+      "distractores": {
+        "4:03 p. m.": "cuenta un solo adelanto",
+        "3:36 p. m.": "atrasa en lugar de adelantar",
+        "4:48 p. m.": "cuenta 16 horas en lugar de 8"
+      },
+      "solucion": "De 8:00 a. m. a 4:00 p. m. pasan 8 horas: $8\\cdot3=24$ minutos de adelanto.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Patrones y razonamiento",
+      "subtopic": "razonamiento con condiciones",
+      "content": "Hay 9 monedas iguales a la vista; una es más pesada. Con una balanza de dos platillos, ¿cuál es el menor número de pesadas que garantiza encontrarla?",
+      "options": [
+        "1: basta pesar 4 contra 4",
+        "2: se arman tres grupos de 3 y cada pesada deja un solo grupo posible",
+        "3: cada pesada descarta la mitad",
+        "4: se comparan las monedas de dos en dos"
+      ],
+      "correct_option": "2: se arman tres grupos de 3 y cada pesada deja un solo grupo posible",
+      "difficulty": 1250,
+      "demanda": "modelacion",
+      "distractores": {
+        "3: cada pesada descarta la mitad": "usa solo dos resultados por pesada y olvida el equilibrio",
+        "4: se comparan las monedas de dos en dos": "no agrupa las monedas",
+        "1: basta pesar 4 contra 4": "no garantiza el caso en que un platillo baja"
+      },
+      "solucion": "Cada pesada tiene 3 resultados (izquierda, derecha, equilibrio): 3 contra 3 deja un grupo de 3; luego 1 contra 1 deja una. Una pesada no basta: deja hasta 4 candidatas.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Patrones y razonamiento",
+      "subtopic": "patrones y sucesiones",
+      "content": "¿Cuál es la cifra de las unidades de $1!+2!+3!+\\cdots+100!$ y por qué?",
+      "options": [
+        "1, porque hay 100 sumandos",
+        "9, porque desde $4!$ todos terminan en 0 y $1+2+6=9$",
+        "3, porque desde $5!$ todos terminan en 0 y $1+2+6+24=33$",
+        "0, porque casi todos los sumandos terminan en 0"
+      ],
+      "correct_option": "3, porque desde $5!$ todos terminan en 0 y $1+2+6+24=33$",
+      "difficulty": 1300,
+      "demanda": "argumentacion",
+      "distractores": {
+        "0, porque casi todos los sumandos terminan en 0": "ignora los primeros sumandos",
+        "1, porque hay 100 sumandos": "cuenta los sumandos en lugar de sumarlos",
+        "9, porque desde $4!$ todos terminan en 0 y $1+2+6=9$": "cree que $4!$ termina en 0"
+      },
+      "solucion": "$n!$ es múltiplo de 10 desde $n=5$. Solo cuentan $1+2+6+24=33$: la cifra es 3.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Patrones y razonamiento",
+      "subtopic": "razonamiento con condiciones",
+      "content": "Cinco amigos, A, B, C, D y E, hacen fila. C está de primero; A no está en ningún extremo; B está justo detrás de A; D no está junto a C; E está delante de A, y D está detrás de B. ¿Quién está de último?",
+      "options": [
+        "B",
+        "E",
+        "A",
+        "D"
+      ],
+      "correct_option": "D",
+      "difficulty": 1250,
+      "demanda": "interpretacion",
+      "distractores": {
+        "B": "se queda con una ubicación que no cumple «D detrás de B»",
+        "E": "pone a E detrás de A",
+        "A": "olvida que A no puede estar en un extremo"
+      },
+      "solucion": "C=1. E va delante de A y no es 1, así que $A\\ge3$. Si A=4, B=5 y D no podría ir detrás de B. Luego A=3, B=4, E=2 y D=5: C, E, A, B, D.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    }
+  ]
+}

@@ -34,5 +34,209 @@
             "[Específica: Teoría de Números]"
         ],
         "image_url": ""
+    },
+    {
+        "id": "SEM11-5f7f860240",
+        "content": "¿Cuál es el residuo de dividir 2027 entre 9?",
+        "difficulty": 700,
+        "topic": "Residuos y cifras",
+        "subtopic": "residuos y congruencias",
+        "options": [
+            "2",
+            "11",
+            "7",
+            "225"
+        ],
+        "correct_option": "2",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "SEM11-35ede7bc56",
+        "content": "En un tablero de seis focos, encendido vale 1 y apagado 0, y la fila se lee como un número en base 2. Los focos muestran 1 0 0 1 0 1. ¿Qué número representan?",
+        "difficulty": 850,
+        "topic": "Residuos y cifras",
+        "subtopic": "cifras y sistemas de numeración",
+        "options": [
+            "74",
+            "37",
+            "41",
+            "3"
+        ],
+        "correct_option": "37",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "SEM11-339b59e040",
+        "content": "Hoy es lunes. ¿Qué día de la semana será dentro de 100 días?",
+        "difficulty": 950,
+        "topic": "Residuos y cifras",
+        "subtopic": "residuos y congruencias",
+        "options": [
+            "jueves",
+            "sábado",
+            "miércoles",
+            "martes"
+        ],
+        "correct_option": "miércoles",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "SEM11-f192da5809",
+        "content": "¿Por qué la última cifra de $7^{2027}$ es 3?",
+        "difficulty": 1050,
+        "topic": "Residuos y cifras",
+        "subtopic": "residuos y congruencias",
+        "options": [
+            "Porque toda potencia impar de 7 termina en 3",
+            "Porque 2027 deja residuo 7 al dividir entre 10, igual que la base",
+            "Porque las últimas cifras se repiten cada 7 potencias, como la base",
+            "Porque las últimas cifras de $7^n$ se repiten 7, 9, 3, 1 y 2027 deja residuo 3 al dividir entre 4"
+        ],
+        "correct_option": "Porque las últimas cifras de $7^n$ se repiten 7, 9, 3, 1 y 2027 deja residuo 3 al dividir entre 4",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "SEM11-e92fc9a288",
+        "content": "Un número de dos cifras es 4 veces la suma de sus cifras. Si se invierte el orden de sus cifras, el número aumenta en 27. ¿Cuál es el número?",
+        "difficulty": 1150,
+        "topic": "Residuos y cifras",
+        "subtopic": "cifras y sistemas de numeración",
+        "options": [
+            "36",
+            "63",
+            "24",
+            "9"
+        ],
+        "correct_option": "36",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "SEM11-59bf2e47fb",
+        "content": "¿Cuál es el residuo de dividir $2^{100}$ entre 7?",
+        "difficulty": 1300,
+        "topic": "Residuos y cifras",
+        "subtopic": "residuos y congruencias",
+        "options": [
+            "0",
+            "2",
+            "1",
+            "4"
+        ],
+        "correct_option": "2",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "SEM11-815d6d8a42",
+        "content": "¿Cuánto es $\\sqrt{50}+\\sqrt{18}$?",
+        "difficulty": 650,
+        "topic": "Potencias, raíces y números reales",
+        "subtopic": "potencias y radicales",
+        "options": [
+            "$15\\sqrt2$",
+            "$8\\sqrt4$",
+            "$8\\sqrt2$",
+            "$\\sqrt{68}$"
+        ],
+        "correct_option": "$8\\sqrt2$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "SEM11-45e3789016",
+        "content": "¿Cuál de estos números es irracional?",
+        "difficulty": 800,
+        "topic": "Potencias, raíces y números reales",
+        "subtopic": "racionales e irracionales",
+        "options": [
+            "$\\sqrt2\\cdot\\sqrt8$",
+            "$0{,}\\overline{12}$",
+            "$\\frac{22}{7}$",
+            "$\\sqrt{12}$"
+        ],
+        "correct_option": "$\\sqrt{12}$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "SEM11-35b92fce46",
+        "content": "¿Cuál afirmación es verdadera para todos los casos?",
+        "difficulty": 1000,
+        "topic": "Potencias, raíces y números reales",
+        "subtopic": "racionales e irracionales",
+        "options": [
+            "La suma de un racional y un irracional es irracional",
+            "La suma de dos irracionales es irracional",
+            "El producto de dos irracionales es irracional",
+            "Todo número con infinitas cifras decimales es irracional"
+        ],
+        "correct_option": "La suma de un racional y un irracional es irracional",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "SEM11-af804d0a21",
+        "content": "Al doblar una hoja rectangular por la mitad de su lado largo, cada mitad tiene la misma forma que la hoja original (la misma razón entre lado largo y lado corto). ¿Cuál es esa razón?",
+        "difficulty": 1100,
+        "topic": "Potencias, raíces y números reales",
+        "subtopic": "potencias y radicales",
+        "options": [
+            "$\\frac32$",
+            "$\\sqrt2$",
+            "$2$",
+            "$\\frac12$"
+        ],
+        "correct_option": "$\\sqrt2$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "SEM11-b680c15761",
+        "content": "En la escala de decibeles, cada aumento de 10 dB multiplica por 10 la intensidad del sonido. ¿Cuántas veces es más intenso un sonido de 80 dB que uno de 50 dB?",
+        "difficulty": 1200,
+        "topic": "Potencias, raíces y números reales",
+        "subtopic": "potencias y radicales",
+        "options": [
+            "1,6 veces",
+            "300 veces",
+            "1000 veces",
+            "30 veces"
+        ],
+        "correct_option": "1000 veces",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "SEM11-51a39520f4",
+        "content": "Para probar que $\\sqrt2$ es irracional se supone $\\sqrt2=\\frac pq$, fracción irreducible. ¿Cuál paso lleva a la contradicción?",
+        "difficulty": 1450,
+        "topic": "Potencias, raíces y números reales",
+        "subtopic": "racionales e irracionales",
+        "options": [
+            "De $p^2=2q^2$ sale $p=2q$, así que $\\sqrt2=2$",
+            "Como $\\frac pq$ es irreducible, $p$ y $q$ son primos",
+            "Como 2 es primo, la fracción $\\frac pq$ no puede existir",
+            "De $p^2=2q^2$, $p$ es par; con $p=2k$ queda $q^2=2k^2$ y $q$ también es par, pero la fracción era irreducible"
+        ],
+        "correct_option": "De $p^2=2q^2$, $p$ es par; con $p=2k$ queda $q^2=2k^2$ y $q$ también es par, pero la fracción era irreducible",
+        "tags": [
+            "Argumentación"
+        ]
     }
 ]

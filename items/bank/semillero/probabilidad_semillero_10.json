@@ -36,5 +36,209 @@
             "[General: Pensamiento Lateral]"
         ],
         "image_url": ""
+    },
+    {
+        "id": "SEM10-3ddaa0e44a",
+        "content": "Se lanza un dado de seis caras. ¿Cuál es la probabilidad de obtener un número mayor que 4?",
+        "difficulty": 650,
+        "topic": "Probabilidad clásica",
+        "subtopic": "espacio muestral y eventos",
+        "options": [
+            "$\\frac13$",
+            "$\\frac12$",
+            "$\\frac23$",
+            "$\\frac16$"
+        ],
+        "correct_option": "$\\frac13$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "SEM10-c3330d9b8a",
+        "content": "Un pronóstico dice «probabilidad de lluvia: 70 %». ¿Cuál interpretación es la correcta?",
+        "difficulty": 800,
+        "topic": "Probabilidad clásica",
+        "subtopic": "complemento y regla de la suma",
+        "options": [
+            "Lloverá seguro, porque es más del 50 %",
+            "En días con condiciones como las de mañana, llueve en cerca de 7 de cada 10",
+            "Lloverá durante el 70 % del día",
+            "Lloverá en el 70 % del territorio"
+        ],
+        "correct_option": "En días con condiciones como las de mañana, llueve en cerca de 7 de cada 10",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "SEM10-3e353670f1",
+        "content": "Se lanzan dos dados. ¿Cuál es la probabilidad de que la suma sea 7?",
+        "difficulty": 900,
+        "topic": "Probabilidad clásica",
+        "subtopic": "espacio muestral y eventos",
+        "options": [
+            "$\\frac1{12}$",
+            "$\\frac7{36}$",
+            "$\\frac16$",
+            "$\\frac1{11}$"
+        ],
+        "correct_option": "$\\frac16$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "SEM10-ca0ea9c962",
+        "content": "Mateo dice que la probabilidad de obtener al menos una cara en 3 lanzamientos de una moneda es $\\frac38$, porque hay 3 lanzamientos. ¿Qué es lo correcto?",
+        "difficulty": 1050,
+        "topic": "Probabilidad clásica",
+        "subtopic": "complemento y regla de la suma",
+        "options": [
+            "Es $\\frac12$, porque cada lanzamiento es independiente",
+            "Es $\\frac34$: de los resultados 0, 1, 2 o 3 caras, tres tienen cara",
+            "Mateo tiene razón: $\\frac38$",
+            "Es $1-\\frac18=\\frac78$: el único caso sin caras es sello, sello, sello"
+        ],
+        "correct_option": "Es $1-\\frac18=\\frac78$: el único caso sin caras es sello, sello, sello",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "SEM10-21264a85cd",
+        "content": "En una bolsa hay 4 dulces de fresa y 6 de menta. Carla saca dos sin mirar, uno tras otro, sin devolver el primero. ¿Cuál es la probabilidad de que los dos sean de fresa?",
+        "difficulty": 1150,
+        "topic": "Probabilidad clásica",
+        "subtopic": "espacio muestral y eventos",
+        "options": [
+            "$\\frac2{15}$",
+            "$\\frac4{25}$",
+            "$\\frac{11}{15}$",
+            "$\\frac25$"
+        ],
+        "correct_option": "$\\frac2{15}$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "SEM10-3225847280",
+        "content": "Se eligen al azar dos vértices distintos de un hexágono regular. ¿Cuál es la probabilidad de que el segmento que los une sea una diagonal y no un lado?",
+        "difficulty": 1300,
+        "topic": "Probabilidad clásica",
+        "subtopic": "complemento y regla de la suma",
+        "options": [
+            "$\\frac32$",
+            "$\\frac35$",
+            "$\\frac25$",
+            "$\\frac12$"
+        ],
+        "correct_option": "$\\frac35$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "SEM10-c7b323f566",
+        "content": "¿Cuál es la mediana de los datos 7, 2, 9, 4, 5, 8?",
+        "difficulty": 700,
+        "topic": "Estadística descriptiva",
+        "subtopic": "medidas de tendencia central",
+        "options": [
+            "5,8",
+            "5",
+            "6",
+            "6,5"
+        ],
+        "correct_option": "6",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "SEM10-91ad3ff1b9",
+        "content": "Un equipo marcó 2, 0, 3, 1 y 4 goles en sus cinco partidos, en ese orden. Un periodista dice que «el equipo mejoró partido a partido». ¿Es correcto?",
+        "difficulty": 850,
+        "topic": "Estadística descriptiva",
+        "subtopic": "gráficos y tablas",
+        "options": [
+            "Sí, porque en el último partido marcó más que en el primero",
+            "Sí, porque marcó 2 goles por partido en promedio",
+            "No, porque el promedio es menor que 3",
+            "No: los goles bajaron del partido 1 al 2 y del 3 al 4"
+        ],
+        "correct_option": "No: los goles bajaron del partido 1 al 2 y del 3 al 4",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "SEM10-769442f6aa",
+        "content": "El promedio de las 4 primeras notas de Laura es 3,5. ¿Qué nota necesita en la quinta para que su promedio sea 3,8?",
+        "difficulty": 1000,
+        "topic": "Estadística descriptiva",
+        "subtopic": "medidas de tendencia central",
+        "options": [
+            "5,0",
+            "3,8",
+            "4,1",
+            "0,3"
+        ],
+        "correct_option": "5,0",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "SEM10-1cc5981e77",
+        "content": "En una empresa, 9 empleados ganan \\$2 millones al mes y el gerente gana \\$20 millones. ¿Qué medida describe mejor el salario típico y por qué?",
+        "difficulty": 1150,
+        "topic": "Estadística descriptiva",
+        "subtopic": "medidas de tendencia central",
+        "options": [
+            "El rango, \\$18 millones, porque es el salario más común",
+            "La mediana, \\$2 millones, porque el salario del gerente sube la media a \\$3,8 millones",
+            "La media, \\$3,8 millones, porque usa todos los datos",
+            "La media entre 2 y 20, \\$11 millones"
+        ],
+        "correct_option": "La mediana, \\$2 millones, porque el salario del gerente sube la media a \\$3,8 millones",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "SEM10-6d971041df",
+        "content": "En una encuesta a 200 estudiantes, el 30 % prefiere fútbol, el 25 % baloncesto y el resto se reparte por igual entre voleibol y natación. En un diagrama circular, ¿cuántos grados ocupa natación?",
+        "difficulty": 1200,
+        "topic": "Estadística descriptiva",
+        "subtopic": "gráficos y tablas",
+        "options": [
+            "162°",
+            "45°",
+            "81°",
+            "22,5°"
+        ],
+        "correct_option": "81°",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "SEM10-af987d043f",
+        "content": "Cinco números enteros positivos tienen media 6, mediana 7 y una única moda, 8. ¿Cuál es el mayor valor que puede tener el menor de los cinco?",
+        "difficulty": 1400,
+        "topic": "Estadística descriptiva",
+        "subtopic": "medidas de tendencia central",
+        "options": [
+            "1",
+            "3,5",
+            "7",
+            "3"
+        ],
+        "correct_option": "3",
+        "tags": [
+            "Argumentación"
+        ]
     }
 ]

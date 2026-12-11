@@ -1,0 +1,256 @@
+{
+  "items": [
+    {
+      "topic": "Combinaciones y binomio",
+      "subtopic": "combinaciones",
+      "content": "¿Cuánto vale $\\binom72$?",
+      "options": [
+        "21",
+        "42",
+        "14",
+        "9"
+      ],
+      "correct_option": "21",
+      "difficulty": 700,
+      "demanda": "rutina",
+      "distractores": {
+        "42": "no divide entre $2!$",
+        "14": "multiplica 7 por 2",
+        "9": "suma 7 y 2"
+      },
+      "solucion": "$\\binom72=\\frac{7\\cdot6}{2}=21$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Combinaciones y binomio",
+      "subtopic": "binomio de Newton y triángulo de Pascal",
+      "content": "La fila 5 del triángulo de Pascal (contando desde la fila 0) es 1, 5, 10, 10, 5, 1. ¿Cuál es el coeficiente de $x^3$ en $(1+x)^5$?",
+      "options": [
+        "1",
+        "10",
+        "5",
+        "3"
+      ],
+      "correct_option": "10",
+      "difficulty": 850,
+      "demanda": "interpretacion",
+      "distractores": {
+        "5": "toma el segundo número de la fila",
+        "3": "lee el exponente como coeficiente",
+        "1": "toma el último número de la fila"
+      },
+      "solucion": "El coeficiente de $x^k$ en $(1+x)^5$ es el lugar $k$ de la fila (desde 0): $\\binom53=10$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Combinaciones y binomio",
+      "subtopic": "combinaciones",
+      "content": "En un examen de 10 preguntas cada estudiante debe escoger 8 para responder. ¿De cuántas maneras puede escogerlas?",
+      "options": [
+        "90",
+        "$1\\,814\\,400$",
+        "45",
+        "80"
+      ],
+      "correct_option": "45",
+      "difficulty": 950,
+      "demanda": "modelacion",
+      "distractores": {
+        "80": "multiplica 8 por 10",
+        "90": "cuenta en orden las 2 que deja",
+        "$1\\,814\\,400$": "cuenta en orden las 8 que escoge"
+      },
+      "solucion": "Escoger 8 de 10 es escoger las 2 que deja: $\\binom{10}{2}=45$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Combinaciones y binomio",
+      "subtopic": "binomio de Newton y triángulo de Pascal",
+      "content": "¿Cuánto suman los coeficientes del desarrollo de $(2x-1)^6$ y por qué?",
+      "options": [
+        "$64$, porque los coeficientes de $(a+b)^6$ suman $2^6$",
+        "$729$, porque es $(2+1)^6$",
+        "$0$, porque los signos se alternan y se cancelan",
+        "$1$, porque se obtiene al reemplazar $x=1$: $(2-1)^6$"
+      ],
+      "correct_option": "$1$, porque se obtiene al reemplazar $x=1$: $(2-1)^6$",
+      "difficulty": 1100,
+      "demanda": "argumentacion",
+      "distractores": {
+        "$64$, porque los coeficientes de $(a+b)^6$ suman $2^6$": "ignora los coeficientes 2 y $-1$",
+        "$729$, porque es $(2+1)^6$": "ignora el signo del $-1$",
+        "$0$, porque los signos se alternan y se cancelan": "supone que las cancelaciones son exactas"
+      },
+      "solucion": "Si $(2x-1)^6=\\sum a_kx^k$, con $x=1$ queda $\\sum a_k=(2-1)^6=1$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Combinaciones y binomio",
+      "subtopic": "binomio de Newton y triángulo de Pascal",
+      "content": "¿Cuál es el coeficiente de $x^2$ en el desarrollo de $(x+2)^5$?",
+      "options": [
+        "80",
+        "40",
+        "10",
+        "20"
+      ],
+      "correct_option": "80",
+      "difficulty": 1200,
+      "demanda": "rutina",
+      "distractores": {
+        "40": "usa la potencia equivocada de 2",
+        "10": "olvida la potencia de 2",
+        "20": "multiplica por 2 una sola vez"
+      },
+      "solucion": "El término con $x^2$ es $\\binom52x^2\\cdot2^3=10\\cdot8\\,x^2=80x^2$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Combinaciones y binomio",
+      "subtopic": "combinaciones",
+      "content": "Hay 10 puntos en el plano: 4 de ellos están sobre una misma recta y no hay otros tres alineados. ¿Cuántos triángulos tienen sus tres vértices entre esos puntos?",
+      "options": [
+        "114",
+        "116",
+        "120",
+        "720"
+      ],
+      "correct_option": "116",
+      "difficulty": 1350,
+      "demanda": "interpretacion",
+      "distractores": {
+        "120": "no descuenta los tríos alineados",
+        "720": "cuenta los vértices en orden",
+        "114": "descuenta parejas de la recta en lugar de tríos"
+      },
+      "solucion": "$\\binom{10}3=120$ tríos, menos los $\\binom43=4$ tríos alineados, que no forman triángulo: 116.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Complemento y conteo por casos",
+      "subtopic": "complemento y casos",
+      "content": "Se lanza una moneda 5 veces y se anota la secuencia. ¿En cuántas secuencias sale al menos una cara?",
+      "options": [
+        "5",
+        "16",
+        "31",
+        "32"
+      ],
+      "correct_option": "31",
+      "difficulty": 750,
+      "demanda": "rutina",
+      "distractores": {
+        "32": "no descuenta la secuencia sin caras",
+        "5": "cuenta los lanzamientos",
+        "16": "toma la mitad de los casos"
+      },
+      "solucion": "Complemento: $2^5=32$ secuencias, menos la única sin caras: 31.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Complemento y conteo por casos",
+      "subtopic": "caminos y repartos",
+      "content": "Para ir de la esquina A a la esquina B se caminan 3 cuadras al este y 2 al norte, en cualquier orden. ¿Cuántos caminos más cortos hay?",
+      "options": [
+        "6",
+        "5",
+        "120",
+        "10"
+      ],
+      "correct_option": "10",
+      "difficulty": 900,
+      "demanda": "interpretacion",
+      "distractores": {
+        "6": "multiplica 3 por 2",
+        "5": "suma las cuadras",
+        "120": "ordena las 5 cuadras como si fueran distintas"
+      },
+      "solucion": "Un camino es una palabra con 3 E y 2 N: $\\binom52=10$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Complemento y conteo por casos",
+      "subtopic": "complemento y casos",
+      "content": "Una heladería arma conos de tres bolas de sabores distintos, escogidos entre 5, y el orden de abajo hacia arriba cuenta. La bola de arriba debe ser de fresa o de mora. ¿Cuántos conos se pueden armar?",
+      "options": [
+        "24",
+        "60",
+        "30",
+        "50"
+      ],
+      "correct_option": "24",
+      "difficulty": 1000,
+      "demanda": "modelacion",
+      "distractores": {
+        "60": "ignora la condición de la bola de arriba",
+        "30": "toma la mitad del total",
+        "50": "permite repetir sabores"
+      },
+      "solucion": "Se empieza por la condición: arriba 2 opciones; luego 4 y 3 para las otras dos: $2\\cdot4\\cdot3=24$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Complemento y conteo por casos",
+      "subtopic": "complemento y casos",
+      "content": "Para contar las claves de 4 dígitos con al menos un 7, Laura calcula $4\\cdot10^3=4000$: elige dónde va el 7 y deja libres las demás. ¿Qué está mal?",
+      "options": [
+        "Debió contar $9^4=6561$",
+        "Cuenta varias veces las claves con más de un 7; lo correcto es $10^4-9^4=3439$",
+        "Nada: 4000 es correcto",
+        "Falta multiplicar por $4!$, porque hay que ordenar los dígitos"
+      ],
+      "correct_option": "Cuenta varias veces las claves con más de un 7; lo correcto es $10^4-9^4=3439$",
+      "difficulty": 1150,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Nada: 4000 es correcto": "no ve el conteo repetido",
+        "Falta multiplicar por $4!$, porque hay que ordenar los dígitos": "agrega un orden que ya estaba contado",
+        "Debió contar $9^4=6561$": "da el número de claves sin ningún 7"
+      },
+      "solucion": "La clave 7777 aparece 4 veces en su conteo. Por complemento: $10^4-9^4=10000-6561=3439$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Complemento y conteo por casos",
+      "subtopic": "caminos y repartos",
+      "content": "¿De cuántas maneras se pueden repartir 7 caramelos iguales entre 3 niños, si a alguno le puede tocar ninguno?",
+      "options": [
+        "15",
+        "2187",
+        "36",
+        "21"
+      ],
+      "correct_option": "36",
+      "difficulty": 1300,
+      "demanda": "modelacion",
+      "distractores": {
+        "21": "usa $\\binom72$ en lugar de $\\binom92$",
+        "15": "exige al menos un caramelo por niño",
+        "2187": "trata los caramelos como distintos"
+      },
+      "solucion": "Separadores: 7 caramelos y 2 barras en fila, $\\binom92=36$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    },
+    {
+      "topic": "Complemento y conteo por casos",
+      "subtopic": "complemento y casos",
+      "content": "¿Cuántos subconjuntos de $\\{1,2,\\dots,10\\}$, incluido el vacío, no tienen dos números consecutivos, y por qué?",
+      "options": [
+        "512: cada número salvo el último se escoge libremente",
+        "89: $a_n=a_{n-1}+a_{n-2}$ con $a_1=1$, $a_2=2$",
+        "143: se descuenta el conjunto vacío",
+        "144: si $a_n$ los cuenta en $\\{1,\\dots,n\\}$, entonces $a_n=a_{n-1}+a_{n-2}$ (sin el $n$, o con él y sin el $n-1$)"
+      ],
+      "correct_option": "144: si $a_n$ los cuenta en $\\{1,\\dots,n\\}$, entonces $a_n=a_{n-1}+a_{n-2}$ (sin el $n$, o con él y sin el $n-1$)",
+      "difficulty": 1450,
+      "demanda": "argumentacion",
+      "distractores": {
+        "512: cada número salvo el último se escoge libremente": "no aplica la condición de no consecutivos",
+        "89: $a_n=a_{n-1}+a_{n-2}$ con $a_1=1$, $a_2=2$": "arranca la recurrencia sin contar el vacío en $a_1$",
+        "143: se descuenta el conjunto vacío": "excluye el vacío, que el enunciado incluye"
+      },
+      "solucion": "$a_0=1$, $a_1=2$ y $a_n=a_{n-1}+a_{n-2}$: 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144. $a_{10}=144$.",
+      "fuente": "Original del planeador (spec 008 SM), 2026-12-10"
+    }
+  ]
+}

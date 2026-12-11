@@ -71,5 +71,209 @@
             "[General: Inferencia y Deducción Lógica]"
         ],
         "image_url": ""
+    },
+    {
+        "id": "SEM10-e619f5183a",
+        "content": "Si $p$ es verdadera y $q$ es falsa, ¿cuál proposición es verdadera?",
+        "difficulty": 650,
+        "topic": "Proposiciones y deducción",
+        "subtopic": "conectivos y tablas de verdad",
+        "options": [
+            "$p\\lor q$",
+            "$p\\land q$",
+            "$p\\to q$",
+            "$\\lnot p$"
+        ],
+        "correct_option": "$p\\lor q$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "SEM10-10b9895b46",
+        "content": "¿Cuál es la negación de «Todos los estudiantes aprobaron»?",
+        "difficulty": 800,
+        "topic": "Proposiciones y deducción",
+        "subtopic": "deducción y negación",
+        "options": [
+            "Algunos estudiantes aprobaron",
+            "Al menos un estudiante no aprobó",
+            "Ningún estudiante aprobó",
+            "Todos los estudiantes reprobaron"
+        ],
+        "correct_option": "Al menos un estudiante no aprobó",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "SEM10-7d85e2e31a",
+        "content": "«Si llueve, la calle se moja». Hoy la calle está mojada. ¿Qué se puede concluir con certeza?",
+        "difficulty": 950,
+        "topic": "Proposiciones y deducción",
+        "subtopic": "deducción y negación",
+        "options": [
+            "Que no llovió",
+            "Que si la calle se moja, llueve",
+            "Nada sobre la lluvia: la calle pudo mojarse por otra causa",
+            "Que llovió"
+        ],
+        "correct_option": "Nada sobre la lluvia: la calle pudo mojarse por otra causa",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "SEM10-29d8b10adf",
+        "content": "En una isla los caballeros siempre dicen la verdad y los bribones siempre mienten. Ana dice: «Beto y yo somos bribones». ¿Qué son Ana y Beto?",
+        "difficulty": 1100,
+        "topic": "Proposiciones y deducción",
+        "subtopic": "veraces y mentirosos",
+        "options": [
+            "Los dos son bribones",
+            "Ana es caballero y Beto bribón",
+            "No se puede saber",
+            "Ana es bribona y Beto es caballero"
+        ],
+        "correct_option": "Ana es bribona y Beto es caballero",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "SEM10-a5ca6487b5",
+        "content": "Se sabe que $p\\to q$ es falsa. ¿Cuál es el valor de verdad de $\\lnot p\\lor q$?",
+        "difficulty": 1150,
+        "topic": "Proposiciones y deducción",
+        "subtopic": "conectivos y tablas de verdad",
+        "options": [
+            "Falsa",
+            "Verdadera",
+            "Verdadera solo si $q$ es verdadera",
+            "No se puede saber sin conocer $p$"
+        ],
+        "correct_option": "Falsa",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "SEM10-cb232541bb",
+        "content": "Ana, Bea y Cami tienen cada una una mascota distinta: un perro, un gato y un pez. Ana no tiene el perro, y quien tiene el gato no es ni Bea ni Ana. ¿Quién tiene el perro?",
+        "difficulty": 900,
+        "topic": "Proposiciones y deducción",
+        "subtopic": "deducción y negación",
+        "options": [
+            "No se puede saber",
+            "Bea",
+            "Ana",
+            "Cami"
+        ],
+        "correct_option": "Bea",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "SEM10-7a1128dbaa",
+        "content": "¿Qué número sigue en la sucesión 2, 6, 12, 20, 30, …?",
+        "difficulty": 700,
+        "topic": "Patrones y razonamiento",
+        "subtopic": "patrones y sucesiones",
+        "options": [
+            "36",
+            "50",
+            "42",
+            "40"
+        ],
+        "correct_option": "42",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "SEM10-4d7e0b023f",
+        "content": "Con fósforos se arma una fila de triángulos pegados: 1 triángulo usa 3 fósforos, 2 usan 5 y 3 usan 7. ¿Cuántos fósforos se necesitan para 20 triángulos?",
+        "difficulty": 850,
+        "topic": "Patrones y razonamiento",
+        "subtopic": "patrones y sucesiones",
+        "options": [
+            "60",
+            "40",
+            "43",
+            "41"
+        ],
+        "correct_option": "41",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "SEM10-4209906768",
+        "content": "Un reloj se adelanta 3 minutos cada hora. Se pone en hora a las 8:00 a. m. ¿Qué hora marca cuando en realidad son las 4:00 p. m. del mismo día?",
+        "difficulty": 1000,
+        "topic": "Patrones y razonamiento",
+        "subtopic": "razonamiento con condiciones",
+        "options": [
+            "4:24 p. m.",
+            "4:03 p. m.",
+            "3:36 p. m.",
+            "4:48 p. m."
+        ],
+        "correct_option": "4:24 p. m.",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "SEM10-6e6a7ea645",
+        "content": "Hay 9 monedas iguales a la vista; una es más pesada. Con una balanza de dos platillos, ¿cuál es el menor número de pesadas que garantiza encontrarla?",
+        "difficulty": 1250,
+        "topic": "Patrones y razonamiento",
+        "subtopic": "razonamiento con condiciones",
+        "options": [
+            "1: basta pesar 4 contra 4",
+            "2: se arman tres grupos de 3 y cada pesada deja un solo grupo posible",
+            "3: cada pesada descarta la mitad",
+            "4: se comparan las monedas de dos en dos"
+        ],
+        "correct_option": "2: se arman tres grupos de 3 y cada pesada deja un solo grupo posible",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "SEM10-8ff028f7c8",
+        "content": "¿Cuál es la cifra de las unidades de $1!+2!+3!+\\cdots+100!$ y por qué?",
+        "difficulty": 1300,
+        "topic": "Patrones y razonamiento",
+        "subtopic": "patrones y sucesiones",
+        "options": [
+            "1, porque hay 100 sumandos",
+            "9, porque desde $4!$ todos terminan en 0 y $1+2+6=9$",
+            "3, porque desde $5!$ todos terminan en 0 y $1+2+6+24=33$",
+            "0, porque casi todos los sumandos terminan en 0"
+        ],
+        "correct_option": "3, porque desde $5!$ todos terminan en 0 y $1+2+6+24=33$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "SEM10-f8154773e2",
+        "content": "Cinco amigos, A, B, C, D y E, hacen fila. C está de primero; A no está en ningún extremo; B está justo detrás de A; D no está junto a C; E está delante de A, y D está detrás de B. ¿Quién está de último?",
+        "difficulty": 1250,
+        "topic": "Patrones y razonamiento",
+        "subtopic": "razonamiento con condiciones",
+        "options": [
+            "B",
+            "E",
+            "A",
+            "D"
+        ],
+        "correct_option": "D",
+        "tags": [
+            "Interpretación"
+        ]
     }
 ]
