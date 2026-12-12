@@ -1,0 +1,354 @@
+{
+  "date": "2026-12-12",
+  "phase_total": 23,
+  "approved_covers": {
+    "count": 3,
+    "commit": "5ee1aee65df398dbdd1fe0f79b7d8b7b06dbaa11",
+    "folder": "../2026-12-11-prueba-mundos",
+    "unchanged": true
+  },
+  "continuation_count": 20,
+  "by_group": {
+    "t10": 4,
+    "c11": 6,
+    "e": 8,
+    "reactions": 2
+  },
+  "generation": "Built-in image tool; original canonical identity attached every time, plus the approved world cover for scene generations. Native outputs copied without pixel editing.",
+  "source_prompt_commit": "5c6733827e5eb016f4858b7b93f34169dfee60e8",
+  "identity_reference": "../referencias/katia-primer-plano-enteros.png",
+  "owner_decisions": "Use approved women's period dresses, original face and ordinary standard build; no statistics spectacles. Shared reactions use original neutral white tunic and plum mantle.",
+  "corrections": {
+    "t10-n2-diarios-katia": "Wooden caravel cabin replaces inherited stone architecture.",
+    "t10-n4-orbita-katia": "Pins moved inside the oval; pencil tensions the string.",
+    "c11-n2-polares-katia": "Matching growing spirals replace circular arcs.",
+    "c11-n3-woolsthorpe-katia": "Polygons inscribed in the same circle.",
+    "c11-n4-tangente-katia": "Vertical ruler touches one ellipse boundary point rather than crossing it.",
+    "e10-n2-medidas-katia": "Readable tape digits removed in local edits."
+  },
+  "format_note": "18 landscapes are native 1672x941 or 1671x941; the two reaction masters are native 1254x1254. The reaction prompts request an 800x800 application rendition; the native masters are kept intact for review, and 800x800 export belongs to the later publication step.",
+  "scope": "Review materials only. No application wiring, served assets, source prompts, original checker, catalogue, bank, manifest, implementation or tests were changed. The nine later entry-lesson header prompts are outside this 23-image phase.",
+  "verification": "20/20 native PNGs, exact prompt sidecars, attempt counts, dimensions and file-size limits verified; three approved covers match Git blobs byte-for-byte. The original encargo-11 checker applies only to those three pilots.",
+  "images": [
+    {
+      "image": "t10-n1-darien-katia.png",
+      "prompt_file": "t10-n1-darien-katia.txt",
+      "group": "t10",
+      "source_prompt": "08-trig10-pilotos-kepler.md",
+      "section": "T10-N1 — Angles and triangles: measuring the Darién coast",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 2736535,
+      "sha256": "895b4ce4148c5926b6133303012b28b3ee99cdf157547d6b55ebd97c7b90e55b",
+      "exact_prompt_sha256": "b742f226124dd1c534478dfda14af0855d89b121ba8dd36454fc4913a3a78513",
+      "attempts": 1,
+      "visual_review": "Selected output visually inspected for adult feline identity, approved wardrobe and standard build, ocular/eye sides, fully mechanical hand, intended scene, text restrictions and framing."
+    },
+    {
+      "image": "t10-n2-diarios-katia.png",
+      "prompt_file": "t10-n2-diarios-katia.txt",
+      "group": "t10",
+      "source_prompt": "08-trig10-pilotos-kepler.md",
+      "section": "T10-N2 — Trigonometric functions and periodic phenomena: the logbooks",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 2645640,
+      "sha256": "62c1c573a8342ae4e14caf13e4d24319c1d36342b15c0620438cc510718a98a7",
+      "exact_prompt_sha256": "43ce11185a20b865785cedb9364fa94fa0aa14250a9a110f6d57cd4b0c71b827",
+      "attempts": 2,
+      "visual_review": "Selected output visually inspected for adult feline identity, approved wardrobe and standard build, ocular/eye sides, fully mechanical hand, intended scene, text restrictions and framing."
+    },
+    {
+      "image": "t10-n3-observatorio-katia.png",
+      "prompt_file": "t10-n3-observatorio-katia.txt",
+      "group": "t10",
+      "source_prompt": "08-trig10-pilotos-kepler.md",
+      "section": "T10-N3 — Identities and equations: the island observatory",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 2662490,
+      "sha256": "20a260e7556850a8a5111854305a31e6c8245e09e06013b09b7e06bf7cc43deb",
+      "exact_prompt_sha256": "b7ee6bd751e79f83a46eb2d00482d119577e5bf64404a25c2d9c7750bcdecb7d",
+      "attempts": 1,
+      "visual_review": "Selected output visually inspected for adult feline identity, approved wardrobe and standard build, ocular/eye sides, fully mechanical hand, intended scene, text restrictions and framing."
+    },
+    {
+      "image": "t10-n4-orbita-katia.png",
+      "prompt_file": "t10-n4-orbita-katia.txt",
+      "group": "t10",
+      "source_prompt": "08-trig10-pilotos-kepler.md",
+      "section": "T10-N4 — Conics: the orbit of Mars",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 2503515,
+      "sha256": "0eb3f555db008656afabb8b7568837233a676e28903d02364772b9da7df7bf0c",
+      "exact_prompt_sha256": "ae935bdeac659b34f6a3209aab4a3487a8a15252b8b294767b253df34584ba49",
+      "attempts": 2,
+      "visual_review": "Selected output visually inspected for adult feline identity, approved wardrobe and standard build, ocular/eye sides, fully mechanical hand, intended scene, text restrictions and framing."
+    },
+    {
+      "image": "c11-n1-maquina-katia.png",
+      "prompt_file": "c11-n1-maquina-katia.txt",
+      "group": "c11",
+      "source_prompt": "09-pc11-newton-leibniz.md",
+      "section": "C11-N1 — Real numbers and inequalities: the calculating machine",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 2557398,
+      "sha256": "be45dd066b1b2ff11e99d40c97f18b152625e6f730391f25a5efbced2dcea957",
+      "exact_prompt_sha256": "a63b499b59e5ad3bee3cf5e2bc24e108e0309f4070ddccf30b1c4e823c7a96df",
+      "attempts": 1,
+      "visual_review": "Selected output visually inspected for adult feline identity, approved wardrobe and standard build, ocular/eye sides, fully mechanical hand, intended scene, text restrictions and framing."
+    },
+    {
+      "image": "c11-n2-polares-katia.png",
+      "prompt_file": "c11-n2-polares-katia.txt",
+      "group": "c11",
+      "source_prompt": "09-pc11-newton-leibniz.md",
+      "section": "C11-N2 — Functions and models: one curve, two grids",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 2457800,
+      "sha256": "92fe84e5609fa871424875b7906d1184d2539806f7d386c960e766c277b97faf",
+      "exact_prompt_sha256": "92ff9e37aa77f02d989da3e7dfd5505b5f628968c83083b36983a59fc9b7c4b0",
+      "attempts": 2,
+      "visual_review": "Selected output visually inspected for adult feline identity, approved wardrobe and standard build, ocular/eye sides, fully mechanical hand, intended scene, text restrictions and framing."
+    },
+    {
+      "image": "c11-n3-woolsthorpe-katia.png",
+      "prompt_file": "c11-n3-woolsthorpe-katia.txt",
+      "group": "c11",
+      "source_prompt": "09-pc11-newton-leibniz.md",
+      "section": "C11-N3 — Sequences, limits and continuity: the farm during the plague",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 2649275,
+      "sha256": "8b2d7248190476af57cb63b31fc560d5f41e3b5d3b1703216f877aa45c9c1e25",
+      "exact_prompt_sha256": "1678cf9739a5ff18223492189ddd185cb3117d45fa1d5d9e6cea23bc4dc9cbec",
+      "attempts": 2,
+      "visual_review": "Selected output visually inspected for adult feline identity, approved wardrobe and standard build, ocular/eye sides, fully mechanical hand, intended scene, text restrictions and framing."
+    },
+    {
+      "image": "c11-n4-tangente-katia.png",
+      "prompt_file": "c11-n4-tangente-katia.txt",
+      "group": "c11",
+      "source_prompt": "09-pc11-newton-leibniz.md",
+      "section": "C11-N4 — The derivative: the tangent and the ellipse",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 2417328,
+      "sha256": "65c23fa8ce5ebf9da6ec4452aa94ee3d3b5bbdf393a7cc28744ee6120aed17a3",
+      "exact_prompt_sha256": "1451961c8c132a5657232b89109f748bd26a64b295bf780f105864589f487cbe",
+      "attempts": 2,
+      "visual_review": "Selected output visually inspected for adult feline identity, approved wardrobe and standard build, ocular/eye sides, fully mechanical hand, intended scene, text restrictions and framing."
+    },
+    {
+      "image": "c11-r0-baul-katia.png",
+      "prompt_file": "c11-r0-baul-katia.txt",
+      "group": "c11",
+      "source_prompt": "09-pc11-newton-leibniz.md",
+      "section": "C11-R0 — Entry lesson «Repaso de expresiones algebraicas»: the travel chest",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 2555174,
+      "sha256": "f17b6320539eeee96aad203324ffc93896378bc3bab28447fa89f7f989c44c06",
+      "exact_prompt_sha256": "f1076177fdd45bcc7df0d38d9509c264c018fdde9fa0e52fcfdcdc16f8e81520",
+      "attempts": 1,
+      "visual_review": "Selected output visually inspected for adult feline identity, approved wardrobe and standard build, ocular/eye sides, fully mechanical hand, intended scene, text restrictions and framing."
+    },
+    {
+      "image": "c11-l0-infinitesimal-katia.png",
+      "prompt_file": "c11-l0-infinitesimal-katia.txt",
+      "group": "c11",
+      "source_prompt": "09-pc11-newton-leibniz.md",
+      "section": "C11-L0 — Entry lesson «Lo infinitesimal»: halving without end",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 2484563,
+      "sha256": "46c76704b07ba8f6a511ee0110c420c092369f9fe17b19deef57ae401e73d6d9",
+      "exact_prompt_sha256": "9b2a9f0c9efd1d8b5f23ccc5bc5d4927d0e13753cd1c9c7fcc03d379edf58cc9",
+      "attempts": 1,
+      "visual_review": "Selected output visually inspected for adult feline identity, approved wardrobe and standard build, ocular/eye sides, fully mechanical hand, intended scene, text restrictions and framing."
+    },
+    {
+      "image": "e10-n1-boletines-katia.png",
+      "prompt_file": "e10-n1-boletines-katia.txt",
+      "group": "e",
+      "source_prompt": "10-estadistica.md",
+      "section": "E10-N1 — Population, sample and reading data: the weekly bills",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 2494841,
+      "sha256": "a03e001585d3973c5a5d4edc657b83201e1e8db4a6427b81784ed51256925faa",
+      "exact_prompt_sha256": "d5beac4fec772613f158614e9e2fe6c543725409535de68f9be3da9deee96e83",
+      "attempts": 1,
+      "visual_review": "Selected output visually inspected for adult feline identity, approved wardrobe and standard build, ocular/eye sides, fully mechanical hand, intended scene, text restrictions and framing."
+    },
+    {
+      "image": "e10-n2-medidas-katia.png",
+      "prompt_file": "e10-n2-medidas-katia.txt",
+      "group": "e",
+      "source_prompt": "10-estadistica.md",
+      "section": "E10-N2 — Measures of central tendency: measuring a regiment's coats",
+      "size": [
+        1671,
+        941
+      ],
+      "bytes": 2559303,
+      "sha256": "dc07e8e55f31036b8221e4b62d2c5a4c1af0faaf534ca8233606dc4b1246f626",
+      "exact_prompt_sha256": "75084d2f5a80ad09d3021fd3a3ce82221bde356d20af105b002e2ff9dddc2727",
+      "attempts": 3,
+      "visual_review": "Selected output visually inspected for adult feline identity, approved wardrobe and standard build, ocular/eye sides, fully mechanical hand, intended scene, text restrictions and framing."
+    },
+    {
+      "image": "e10-n3-errores-katia.png",
+      "prompt_file": "e10-n3-errores-katia.txt",
+      "group": "e",
+      "source_prompt": "10-estadistica.md",
+      "section": "E10-N3 — Position and spread: ten measurements of one star",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 2698288,
+      "sha256": "2ac3873b6dd2cbf07ae4925aeb65b59ce6750e1e83bbcbea7851682578e4eb3f",
+      "exact_prompt_sha256": "38e6aa7d604ae5c8b147972a585374396bd56ee621bcb7b276ed59b8cebcb3e9",
+      "attempts": 1,
+      "visual_review": "Selected output visually inspected for adult feline identity, approved wardrobe and standard build, ocular/eye sides, fully mechanical hand, intended scene, text restrictions and framing."
+    },
+    {
+      "image": "e10-n4-dados-katia.png",
+      "prompt_file": "e10-n4-dados-katia.txt",
+      "group": "e",
+      "source_prompt": "10-estadistica.md",
+      "section": "E10-N4 — Probability and random experiments: the interrupted game",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 2452425,
+      "sha256": "a2ee03ec8b874f394b689a03f993636a7a32e86d63672ff8d54167ce61d71290",
+      "exact_prompt_sha256": "25c7d872db479bdf1186bcc07e2da8579581ce1ee10104cd289128e9e25397f9",
+      "attempts": 1,
+      "visual_review": "Selected output visually inspected for adult feline identity, approved wardrobe and standard build, ocular/eye sides, fully mechanical hand, intended scene, text restrictions and framing."
+    },
+    {
+      "image": "e11-n1-hospital-katia.png",
+      "prompt_file": "e11-n1-hospital-katia.txt",
+      "group": "e",
+      "source_prompt": "10-estadistica.md",
+      "section": "E11-N1 — Designing studies and estimating: the hospital registers",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 2578721,
+      "sha256": "c2ee8e65819e8c7753c38c5f7fbef87973c9a2c9bedb915c0df9803f4085f427",
+      "exact_prompt_sha256": "c75156fbdd56b950564775ba1631fab2ef2aa2fda1c9551d5184bbf41666562c",
+      "attempts": 1,
+      "visual_review": "Selected output visually inspected for adult feline identity, approved wardrobe and standard build, ocular/eye sides, fully mechanical hand, intended scene, text restrictions and framing."
+    },
+    {
+      "image": "e11-n2-imprenta-katia.png",
+      "prompt_file": "e11-n2-imprenta-katia.txt",
+      "group": "e",
+      "source_prompt": "10-estadistica.md",
+      "section": "E11-N2 — Counting techniques: the printing house",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 2638163,
+      "sha256": "967485fee0b1b7837c2d00a41ee0d89717860faa6a4e7752d28914cd2a2cd688",
+      "exact_prompt_sha256": "f6f001d4e9fbf2a93a484388de3b98461bbc433788f7c8db8f6177e48ffeee25",
+      "attempts": 1,
+      "visual_review": "Selected output visually inspected for adult feline identity, approved wardrobe and standard build, ocular/eye sides, fully mechanical hand, intended scene, text restrictions and framing."
+    },
+    {
+      "image": "e11-n3-tablero-katia.png",
+      "prompt_file": "e11-n3-tablero-katia.txt",
+      "group": "e",
+      "source_prompt": "10-estadistica.md",
+      "section": "E11-N3 — Conditional probability and random variables: the pin board",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 2589213,
+      "sha256": "b1c3b027aa5f608a822939fbaa105860a3122d352723783877ce482862ff896b",
+      "exact_prompt_sha256": "4e056523b57d0b2560705a7fd4f00a19c539c3dfecd8fbe3cddf7a1af47d63fe",
+      "attempts": 1,
+      "visual_review": "Selected output visually inspected for adult feline identity, approved wardrobe and standard build, ocular/eye sides, fully mechanical hand, intended scene, text restrictions and framing."
+    },
+    {
+      "image": "e11-n4-estaturas-katia.png",
+      "prompt_file": "e11-n4-estaturas-katia.txt",
+      "group": "e",
+      "source_prompt": "10-estadistica.md",
+      "section": "E11-N4 — Correlation and regression: heights of parents and children",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 2826890,
+      "sha256": "779713bc17ba39914bc681ba9f9539530eb1bdc8e49df08004e2691c1b330f71",
+      "exact_prompt_sha256": "067c9ef57fdbd5e7ec1da172b55f9dcabbd0a01e87baf1d210fdd9a30f8582f9",
+      "attempts": 1,
+      "visual_review": "Selected output visually inspected for adult feline identity, approved wardrobe and standard build, ocular/eye sides, fully mechanical hand, intended scene, text restrictions and framing."
+    },
+    {
+      "image": "katia-pensando.png",
+      "prompt_file": "katia-pensando.txt",
+      "group": "reactions",
+      "source_prompt": "11-reacciones.md",
+      "section": "R-01 — Thinking",
+      "size": [
+        1254,
+        1254
+      ],
+      "bytes": 1678497,
+      "sha256": "fb22b7bf1588c5752399b7a6121c392f34d54fa5ab9258aece58bc454f012bf2",
+      "exact_prompt_sha256": "4fb541a49c1dd83944ac0c45ed93d8c42f3e97dbe60a220acdb66bdfa415422b",
+      "attempts": 1,
+      "visual_review": "Selected output visually inspected for adult feline identity, approved wardrobe and standard build, ocular/eye sides, fully mechanical hand, intended scene, text restrictions and framing."
+    },
+    {
+      "image": "katia-repasa-ficha.png",
+      "prompt_file": "katia-repasa-ficha.txt",
+      "group": "reactions",
+      "source_prompt": "11-reacciones.md",
+      "section": "R-02 — Review the card",
+      "size": [
+        1254,
+        1254
+      ],
+      "bytes": 1692188,
+      "sha256": "e27eab9f6950fa673cf99c48f746328aecc17dd596cec56aac9ece681f9aa5f4",
+      "exact_prompt_sha256": "0c090c2c9ba359f20daa1c3ad84654e0f42950596ecdd622d8d710503955bdb8",
+      "attempts": 1,
+      "visual_review": "Selected output visually inspected for adult feline identity, approved wardrobe and standard build, ocular/eye sides, fully mechanical hand, intended scene, text restrictions and framing."
+    }
+  ]
+}

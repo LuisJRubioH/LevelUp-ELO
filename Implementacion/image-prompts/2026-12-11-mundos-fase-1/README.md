@@ -19,7 +19,7 @@ This folder holds native PNG review assets and their exact prompts. No applicati
 | Trigonometry 10 | 4 | 4 |
 | Precalculus 11 | 6 | 6 |
 | Statistics 10/11 | 8 | 8 |
-| Shared reactions | 2 | 0 |
+| Shared reactions | 2 | 2 |
 
 ## First batch review
 
@@ -38,3 +38,9 @@ Four selected scenes show random sampling of bills, measuring coats, spread of s
 ## Statistics 11 batch review
 
 The hospital records, printing house, Galton board and height-correlation scenes were visually checked. The hospital chart has no labels; the type faces are blank; the falling ball and two-compartment tray accompany the pin board; the final scene shows a rising point cloud, a taut trend string and adult/kitten cats beside an unlabeled height rod. No historical person or human is portrayed. KatIA retains her approved grey dress, plum shawl, standard build and no spectacles. The eight statistics images are now saved with their exact prompts.
+
+## Final delivery
+
+All 20 continuation images are saved and visually reviewed: 18 scenes and two shared reactions, completing the 23-image approved phase together with the three unchanged pilots. `manifest.json` records file dimensions, checksums, exact-prompt hashes, attempt counts, correction notes and review scope. Every PNG has its exact prompt beside it.
+
+The reactions use the neutral original white tunic and plum mantle on a plain dark background. Their native square masters are 1254 by 1254 pixels; the requested 800 by 800 application exports remain part of the planner's later publication work. No images have been resized, cropped or wired into the application here. The original encargo-11 checker covers the three pilots only; the separate continuation audit verifies all 20 PNGs and sidecars and byte-for-byte preservation of the approved pilots.

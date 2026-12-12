@@ -1,0 +1,41 @@
+Referencia adjunta: referencias/katia-primer-plano-enteros.png
+
+refined educational pixel art, high-quality narrative 16/32-bit style, with visible pixel
+clusters, clean pixelated edges, block shading and subtle dithering; NO hyperrealistic digital
+painting or smooth illustration. Keep the visual language of the existing assets: KatIA readable
+in the foreground/mid-ground, contained scene, few secondary characters, clear teaching objects
+on a table, deck or bench, night-blue shadows, warm lamp or sun light, small teal accents on
+KatIA's ocular and on brass instruments. Horizontal 16:9 composition for a dark interface, with
+KatIA on one third of the frame so the image can be cropped into a wide strip without losing
+her.
+
+For this reaction ONLY, override the horizontal scene framing above: SQUARE 1:1, requested 800 by 800 pixels; chest-up portrait on plain #0A0A0F to #12121A, no scene, no props except the study card when requested.
+
+KatIA canonical block: an adult cyborg cat, serene and
+Socratic, not a childlike mascot: white face with a rounded adult muzzle, calm and observant
+expression, visible green almond-shaped eye on the viewer's RIGHT, teal mechanical ocular with
+grey plates on the viewer's LEFT, asymmetric orange/black marking on the forehead and ear,
+ear piercings. Her anatomical LEFT arm (viewer's right in a frontal view) is mechanical all the
+way through the wrist, hand and articulated fingers; her anatomical RIGHT arm is white fur.
+Never end a mechanical forearm in a fur hand; never mirror the face to fix the arms.
+
+Wardrobe (OWNER-APPROVED, overrides any older clothing mentions): Neutral original Greek women's white tunic with muted plum mantle, as in the canonical portrait. Ordinary medium adult feline proportions, unchanged original face and markings. No thinning or added weight, new accessories or spectacles. Mechanical arm visible.
+
+World rules: No scene, no other characters, no readable text or numbers. Near-black plain background, chest-up adult KatIA centred, original Greek wardrobe. The image is one static reaction.
+
+Hard rule:  describe the SITUATION, never the SOLUTION. No image shows a computed result or
+objects arranged so that the exercise can be solved by counting in the picture.
+
+**Style negatives:** no pirate-movie look, no treasure chests, no galleon battle, no tourist
+sunset panorama, no saturated neon, no hard sci-fi, no anime/chibi, no realistic humans, no
+smooth digital painting, no turning KatIA into a fully metal cat.
+
+Scene: KatIA from the chest up, three-quarter view, on a plain near-black background. She rests the
+chin on the knuckles of her fur hand, eyes half turned up and to the side; her teal ocular
+glows a little brighter, with a thin ring of light as if processing. Her mechanical hand is
+raised slightly, fingers apart. Calm, not puzzled or worried. No props, no thought bubble, no
+text.
+
+REFERENCE ROLES: Image 1 is the original canonical identity reference. Keep the original portrait identity and proportions; make the specified new reaction. Preserve side placement: ocular VIEWER LEFT, green eye VIEWER RIGHT; in a frontal view the fully mechanical arm and every metal finger are VIEWER RIGHT. The organic hand is white fur. No extra limbs, no fur hand at a mechanical wrist, no mirrored face. Adult cat scholar, calm and capable. No humans or historic portraits. No readable letters or digits anywhere.
+
+Intentos: 1
