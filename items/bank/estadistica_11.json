@@ -245,10 +245,10 @@
         "topic": "Técnicas de conteo",
         "subtopic": "permutaciones",
         "options": [
-            "$n!$",
             "$2^n$",
             "$n^2$",
-            "$\\frac{n!}{2}$"
+            "$\\frac{n!}{2}$",
+            "$n!$"
         ],
         "correct_option": "$n!$",
         "tags": [
@@ -262,9 +262,9 @@
         "topic": "Técnicas de conteo",
         "subtopic": "permutaciones",
         "options": [
-            "$\\frac{n!}{r!(n-r)!}$",
             "$\\frac{n!}{(n-r)!}$",
             "$\\frac{n!}{r!}$",
+            "$\\frac{n!}{r!(n-r)!}$",
             "$n^r$"
         ],
         "correct_option": "$\\frac{n!}{(n-r)!}$",
@@ -296,10 +296,10 @@
         "topic": "Técnicas de conteo",
         "subtopic": "combinaciones",
         "options": [
-            "$\\frac{n!}{r!}$",
+            "$n^r$",
             "$\\frac{n!}{(n-r)!}$",
-            "$\\frac{n!}{r!(n-r)!}$",
-            "$n^r$"
+            "$\\frac{n!}{r!}$",
+            "$\\frac{n!}{r!(n-r)!}$"
         ],
         "correct_option": "$\\frac{n!}{r!(n-r)!}$",
         "tags": [
@@ -313,10 +313,10 @@
         "topic": "Técnicas de conteo",
         "subtopic": "combinaciones",
         "options": [
-            "$720$",
-            "$30$",
             "$210$",
-            "$120$"
+            "$120$",
+            "$30$",
+            "$720$"
         ],
         "correct_option": "$120$",
         "tags": [
@@ -330,8 +330,8 @@
         "topic": "Técnicas de conteo",
         "subtopic": "combinaciones",
         "options": [
-            "$0$",
             "$n!$",
+            "$0$",
             "$n$",
             "$1$"
         ],
@@ -347,10 +347,10 @@
         "topic": "Técnicas de conteo",
         "subtopic": "combinaciones",
         "options": [
-            "$1$",
+            "$n$",
             "$0$",
-            "$n!$",
-            "$n$"
+            "$1$",
+            "$n!$"
         ],
         "correct_option": "$1$",
         "tags": [
@@ -364,10 +364,10 @@
         "topic": "Técnicas de conteo",
         "subtopic": "combinaciones",
         "options": [
+            "$r - 1$",
             "$n$",
             "$r$",
-            "$n - r$",
-            "$r - 1$"
+            "$n - r$"
         ],
         "correct_option": "$n - r$",
         "tags": [
@@ -381,10 +381,10 @@
         "topic": "Técnicas de conteo",
         "subtopic": "permutaciones",
         "options": [
-            "$n_1! \\cdot n_2! \\cdots n_k!$",
             "$\\frac{n!}{n_1! \\cdot n_2! \\cdots n_k!}$",
-            "$\\frac{n!}{k!}$",
-            "$n!$"
+            "$n!$",
+            "$n_1! \\cdot n_2! \\cdots n_k!$",
+            "$\\frac{n!}{k!}$"
         ],
         "correct_option": "$\\frac{n!}{n_1! \\cdot n_2! \\cdots n_k!}$",
         "tags": [
@@ -398,10 +398,10 @@
         "topic": "Técnicas de conteo",
         "subtopic": "permutaciones",
         "options": [
-            "$120$",
-            "$60$",
             "$720$",
-            "$24$"
+            "$24$",
+            "$120$",
+            "$60$"
         ],
         "correct_option": "$120$",
         "tags": [
@@ -432,10 +432,10 @@
         "topic": "Técnicas de conteo",
         "subtopic": "combinaciones",
         "options": [
-            "$120$",
             "$210$",
-            "$5040$",
-            "$40$"
+            "$120$",
+            "$40$",
+            "$5040$"
         ],
         "correct_option": "$210$",
         "tags": [
@@ -449,10 +449,10 @@
         "topic": "Técnicas de conteo",
         "subtopic": "permutaciones",
         "options": [
+            "$5^3 = 125$",
             "$\\binom{5}{3} = 10$",
             "$5! = 120$",
-            "$3^5 = 243$",
-            "$5^3 = 125$"
+            "$3^5 = 243$"
         ],
         "correct_option": "$3^5 = 243$",
         "tags": [
@@ -466,9 +466,9 @@
         "topic": "Probabilidad condicional y variable aleatoria",
         "subtopic": "probabilidad condicional",
         "options": [
-            "$\\frac{P(A \\cap B)}{P(B)}$",
             "$P(A) \\cdot P(B)$",
             "$\\frac{P(A)}{P(B)}$",
+            "$\\frac{P(A \\cap B)}{P(B)}$",
             "$\\frac{P(B)}{P(A)}$"
         ],
         "correct_option": "$\\frac{P(A \\cap B)}{P(B)}$",
@@ -501,9 +501,9 @@
         "subtopic": "probabilidad condicional",
         "options": [
             "$P(A|B) \\cdot P(B)$",
-            "$P(A|B) + P(B|A)$",
             "$P(A) \\cdot P(B)$ siempre",
-            "$P(A) + P(B)$"
+            "$P(A) + P(B)$",
+            "$P(A|B) + P(B|A)$"
         ],
         "correct_option": "$P(A|B) \\cdot P(B)$",
         "tags": [
@@ -517,10 +517,10 @@
         "topic": "Probabilidad condicional y variable aleatoria",
         "subtopic": "independencia",
         "options": [
+            "$P(A \\cap B) = 0$",
             "$P(A|B) = P(B)$",
             "$P(A \\cup B) = P(A) + P(B)$",
-            "$P(A \\cap B) = P(A) \\cdot P(B)$",
-            "$P(A \\cap B) = 0$"
+            "$P(A \\cap B) = P(A) \\cdot P(B)$"
         ],
         "correct_option": "$P(A \\cap B) = P(A) \\cdot P(B)$",
         "tags": [
@@ -551,10 +551,10 @@
         "topic": "Probabilidad condicional y variable aleatoria",
         "subtopic": "independencia",
         "options": [
-            "$P(A \\cap B)$",
-            "$P(B)$",
             "$0$",
-            "$P(A)$"
+            "$P(A)$",
+            "$P(B)$",
+            "$P(A \\cap B)$"
         ],
         "correct_option": "$P(A)$",
         "tags": [
@@ -586,9 +586,9 @@
         "subtopic": "probabilidad condicional",
         "options": [
             "$\\sum_{i=1}^{n} P(A|B_i) P(B_i)$",
+            "$\\sum_{i=1}^{n} P(B_i|A) P(A)$",
             "$\\prod_{i=1}^{n} P(A|B_i)$",
-            "$\\sum_{i=1}^{n} P(A) P(B_i)$",
-            "$\\sum_{i=1}^{n} P(B_i|A) P(A)$"
+            "$\\sum_{i=1}^{n} P(A) P(B_i)$"
         ],
         "correct_option": "$\\sum_{i=1}^{n} P(A|B_i) P(B_i)$",
         "tags": [
@@ -602,10 +602,10 @@
         "topic": "Probabilidad condicional y variable aleatoria",
         "subtopic": "probabilidad condicional",
         "options": [
-            "$\\frac{P(B_j)}{P(A)}$",
+            "$P(A|B_j) \\cdot P(A)$",
             "$\\frac{P(A|B_j) P(B_j)}{\\sum_{i} P(A|B_i) P(B_i)}$",
             "$\\frac{P(A) P(B_j)}{P(A|B_j)}$",
-            "$P(A|B_j) \\cdot P(A)$"
+            "$\\frac{P(B_j)}{P(A)}$"
         ],
         "correct_option": "$\\frac{P(A|B_j) P(B_j)}{\\sum_{i} P(A|B_i) P(B_i)}$",
         "tags": [
@@ -653,10 +653,10 @@
         "topic": "Técnicas de conteo",
         "subtopic": "con y sin reemplazo",
         "options": [
-            "$\\frac{5}{16}$",
-            "$\\frac{25}{64}$",
             "$\\frac{1}{4}$",
-            "$\\frac{5}{14}$"
+            "$\\frac{5}{16}$",
+            "$\\frac{5}{14}$",
+            "$\\frac{25}{64}$"
         ],
         "correct_option": "$\\frac{5}{14}$",
         "tags": [
@@ -670,10 +670,10 @@
         "topic": "Técnicas de conteo",
         "subtopic": "con y sin reemplazo",
         "options": [
-            "$\\frac{5}{8}$",
-            "$\\frac{5}{14}$",
             "$\\frac{25}{64}$",
-            "$\\frac{15}{64}$"
+            "$\\frac{5}{14}$",
+            "$\\frac{15}{64}$",
+            "$\\frac{5}{8}$"
         ],
         "correct_option": "$\\frac{25}{64}$",
         "tags": [
@@ -687,10 +687,10 @@
         "topic": "Técnicas de conteo",
         "subtopic": "combinaciones",
         "options": [
-            "$52^5$",
-            "$P(52,5)$",
             "$\\binom{52}{5} = 2598960$",
-            "$52 \\cdot 5$"
+            "$52 \\cdot 5$",
+            "$52^5$",
+            "$P(52,5)$"
         ],
         "correct_option": "$\\binom{52}{5} = 2598960$",
         "tags": [
@@ -706,8 +706,8 @@
         "options": [
             "$\\infty$",
             "$1$",
-            "$0$",
-            "$E[X]$"
+            "$E[X]$",
+            "$0$"
         ],
         "correct_option": "$1$",
         "tags": [
@@ -721,10 +721,10 @@
         "topic": "Probabilidad condicional y variable aleatoria",
         "subtopic": "variable aleatoria y valor esperado",
         "options": [
-            "$\\max(x) \\cdot P(X=x)$",
-            "$\\sum_x x \\cdot P(X=x)$",
+            "$\\sum_x x^2 P(X=x)$",
             "$\\sum_x P(X=x)$",
-            "$\\sum_x x^2 P(X=x)$"
+            "$\\max(x) \\cdot P(X=x)$",
+            "$\\sum_x x \\cdot P(X=x)$"
         ],
         "correct_option": "$\\sum_x x \\cdot P(X=x)$",
         "tags": [
@@ -738,10 +738,10 @@
         "topic": "Probabilidad condicional y variable aleatoria",
         "subtopic": "variable aleatoria y valor esperado",
         "options": [
-            "$aE[X] + b$",
-            "$a^2 E[X] + b$",
             "$E[X] + b$",
-            "$aE[X]$"
+            "$aE[X]$",
+            "$a^2 E[X] + b$",
+            "$aE[X] + b$"
         ],
         "correct_option": "$aE[X] + b$",
         "tags": [
@@ -772,8 +772,8 @@
         "topic": "Probabilidad condicional y variable aleatoria",
         "subtopic": "binomial y noción de normal",
         "options": [
-            "$\\frac{n}{p}$",
             "$p^n$",
+            "$\\frac{n}{p}$",
             "$np(1-p)$",
             "$np$"
         ],
@@ -789,10 +789,10 @@
         "topic": "Probabilidad condicional y variable aleatoria",
         "subtopic": "binomial y noción de normal",
         "options": [
-            "$\\binom{10}{3} \\left(\\frac{1}{2}\\right)^{3}$",
             "$\\binom{10}{3} \\left(\\frac{1}{2}\\right)^{10}$",
-            "$\\frac{3}{10}$",
-            "$\\left(\\frac{1}{2}\\right)^3$"
+            "$\\left(\\frac{1}{2}\\right)^3$",
+            "$\\binom{10}{3} \\left(\\frac{1}{2}\\right)^{3}$",
+            "$\\frac{3}{10}$"
         ],
         "correct_option": "$\\binom{10}{3} \\left(\\frac{1}{2}\\right)^{10}$",
         "tags": [
@@ -806,10 +806,10 @@
         "topic": "Probabilidad condicional y variable aleatoria",
         "subtopic": "binomial y noción de normal",
         "options": [
-            "Línea recta",
-            "Escalón",
             "Campana simétrica",
-            "Exponencial decreciente"
+            "Exponencial decreciente",
+            "Línea recta",
+            "Escalón"
         ],
         "correct_option": "Campana simétrica",
         "tags": [
@@ -823,9 +823,9 @@
         "topic": "Probabilidad condicional y variable aleatoria",
         "subtopic": "binomial y noción de normal",
         "options": [
-            "$\\mu$",
-            "$\\sigma$",
             "$\\sigma^2$",
+            "$\\sigma$",
+            "$\\mu$",
             "$\\mu + \\sigma$"
         ],
         "correct_option": "$\\mu$",
@@ -891,10 +891,10 @@
         "topic": "Correlación y regresión",
         "subtopic": "covarianza y correlación",
         "options": [
-            "$\\text{Cov}(X,Y) \\cdot \\sigma_X$",
+            "$\\frac{E[XY]}{E[X]}$",
             "$\\frac{\\text{Var}(X)}{\\text{Var}(Y)}$",
-            "$\\frac{\\text{Cov}(X,Y)}{\\sigma_X \\sigma_Y}$",
-            "$\\frac{E[XY]}{E[X]}$"
+            "$\\text{Cov}(X,Y) \\cdot \\sigma_X$",
+            "$\\frac{\\text{Cov}(X,Y)}{\\sigma_X \\sigma_Y}$"
         ],
         "correct_option": "$\\frac{\\text{Cov}(X,Y)}{\\sigma_X \\sigma_Y}$",
         "tags": [
@@ -908,9 +908,9 @@
         "topic": "Correlación y regresión",
         "subtopic": "covarianza y correlación",
         "options": [
-            "$[0, 1]$",
-            "$[-1, 1]$",
             "$(-\\infty, \\infty)$",
+            "$[-1, 1]$",
+            "$[0, 1]$",
             "$[0, \\infty)$"
         ],
         "correct_option": "$[-1, 1]$",
@@ -926,9 +926,9 @@
         "subtopic": "probabilidad con conteo",
         "options": [
             "$\\approx 6\\%$",
-            "$\\approx 23\\%$",
+            "$\\approx 90\\%$",
             "$\\approx 50\\%$",
-            "$\\approx 90\\%$"
+            "$\\approx 23\\%$"
         ],
         "correct_option": "$\\approx 50\\%$",
         "tags": [
@@ -942,9 +942,9 @@
         "topic": "Probabilidad condicional y variable aleatoria",
         "subtopic": "variable aleatoria y valor esperado",
         "options": [
-            "$50$",
-            "$75$",
             "$25$",
+            "$75$",
+            "$50$",
             "$100$"
         ],
         "correct_option": "$50$",
@@ -960,9 +960,9 @@
         "subtopic": "binomial y noción de normal",
         "options": [
             "$25$",
+            "$50$",
             "$10$",
-            "$5$",
-            "$50$"
+            "$5$"
         ],
         "correct_option": "$5$",
         "tags": [

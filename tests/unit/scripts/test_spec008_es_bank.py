@@ -170,3 +170,11 @@ def test_spec008_es_the_probability_copies_do_not_all_have_their_key_first():
         if "-qpb" in item["id"] and not item.get("retired")
     ]
     assert firsts and sum(firsts) <= len(firsts) / 2
+
+
+def test_spec008_es_the_probability_course_varies_the_place_of_its_key():
+    """The source course no longer puts every key in option A, and has one key per item."""
+    items = _bank("probabilidad")
+    assert sum(i["options"][0] == i["correct_option"] for i in items) <= len(items) / 2
+    for item in items:
+        assert item["options"].count(item["correct_option"]) == 1, item["id"]

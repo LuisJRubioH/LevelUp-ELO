@@ -215,16 +215,7 @@
   "qpb11": {
    "curso": "probabilidad",
    "id_mapa": "E10.P4",
-   "demanda": "rutina",
-   "ajustes": {
-    "options": [
-     "$P(A) + P(B)$",
-     "$P(A) \\cdot P(B)$",
-     "$1 - P(A) - P(B)$",
-     "$P(A) - P(B)$"
-    ]
-   },
-   "motivo": "la opción $P(A)+P(B)-P(A\\cap B)$ también era correcta (si son excluyentes, $P(A\\cap B)=0$)"
+   "demanda": "rutina"
   },
   "qpb12": {
    "curso": "probabilidad",
@@ -351,11 +342,7 @@
   "qpb29": {
    "curso": "probabilidad",
    "id_mapa": "E11.T1",
-   "demanda": "rutina",
-   "ajustes": {
-    "content": "¿De cuántas formas se pueden repartir 5 libros distintos en 3 estantes si solo importa en qué estante queda cada libro (no el orden dentro del estante)?"
-   },
-   "motivo": "clave equivocada: si importa el orden en cada estante son $2520$ formas, no $3^5$; se pide solo a qué estante va cada libro"
+   "demanda": "rutina"
   },
   "qpb3": {
    "curso": "probabilidad",
@@ -492,30 +479,12 @@
   "qpb42": {
    "curso": "probabilidad",
    "id_mapa": "E11.T3",
-   "demanda": "rutina",
-   "ajustes": {
-    "options": [
-     "$\\frac{5}{14}$",
-     "$\\frac{25}{64}$",
-     "$\\frac{5}{16}$",
-     "$\\frac{1}{4}$"
-    ]
-   },
-   "motivo": "la opción $\\frac{10}{28}$ es igual a la clave $\\frac{5}{14}$: había dos respuestas correctas"
+   "demanda": "rutina"
   },
   "qpb43": {
    "curso": "probabilidad",
    "id_mapa": "E11.T3",
-   "demanda": "rutina",
-   "ajustes": {
-    "options": [
-     "$\\frac{25}{64}$",
-     "$\\frac{5}{14}$",
-     "$\\frac{5}{8}$",
-     "$\\frac{15}{64}$"
-    ]
-   },
-   "motivo": "dos distractores valían lo mismo ($\\frac{5}{8} = \\frac{10}{16}$)"
+   "demanda": "rutina"
   },
   "qpb44": {
    "curso": "probabilidad",
