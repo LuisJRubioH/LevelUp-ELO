@@ -17,12 +17,7 @@ ear piercings. Her anatomical LEFT arm (viewer's right in a frontal view) is mec
 way through the wrist, hand and articulated fingers; her anatomical RIGHT arm is white fur.
 Never end a mechanical forearm in a fur hand; never mirror the face to fix the arms.
 
-Wardrobe: late-17th-century dress — a knee-length dark-green wool coat
-(*casaca*) with large turned-back cuffs, an ivory linen shirt with a simple cravat, a waistcoat
-in muted plum (the continuity accent). The coat's left sleeve ends above the elbow so the
-mechanical arm is fully visible. Ears uncovered; no wig, no hat.
-
-World rules: anthropomorphic animals only (bipedal cats in period clothes): a farm
+World rules:  anthropomorphic animals only (bipedal cats in period clothes): a farm
 helper, an instrument maker's apprentice. **No historical person is portrayed** (no Newton, no
 Leibniz, no Bernoulli as a character); their work is told through objects. No crowds.
 
@@ -40,25 +35,6 @@ objects arranged so that the exercise can be solved by counting in the picture.
 sunset panorama, no saturated neon, no hard sci-fi, no anime/chibi, no realistic humans, no
 smooth digital painting, no turning KatIA into a fully metal cat.
 
-Scene: A late-17th-century study at dawn, seen from a slightly raised point. Two writing desks
-stand back to back in the middle of the room, clearly different: on the left, an English
-desk with a glass prism on a stand throwing a small rainbow, a quill and loose sheets
-covered with unreadable dots over letters; on the right, a German desk with a brass
-calculating machine of stepped drums and a crank, and sheets with unreadable tall
-S-shaped marks. Between the two desks stands a large slate on an easel with a single smooth
-curve and a short straight line just touching it at one point. KatIA stands in front of the
-slate on the left third of the frame, in a dark-green knee-length coat with turned-back cuffs,
-a muted plum waistcoat and ivory shirt, her mechanical left arm bare from above the elbow;
-she holds a ruler against the slate with her articulated metal fingers, her teal ocular lit,
-looking from one desk to the other. Dawn light from a tall window on the right, deep blue
-shadow on the left. No people, no legible text or numbers.
+EDIT REQUEST: change only KatIA's garment fit/body proportions in Image 1. Reference roles: Image 1 is the approved FEMALE PERIOD DRESS version (keep that clothing and scene); Image 2 is the original canonical facial identity reference (keep identity); Image 3 is the ORIGINAL COVER and is the authority for her STANDARD BODY DIMENSIONS. Restore the EXACT original shoulder span, torso width, natural waist breadth, upper arm size and head-to-body scale seen in Image 3. Her body is an ordinary medium-build adult cat. Do not reinterpret this as adding weight, making a plump body, enlarging her abdomen or hips, or slimming her. Do not use a percentage increase. Copy the original build. Let the female dress sit naturally on those original dimensions, with a moderately defined, comfortable waist rather than a squeezed corset or a rounded belly. Preserve the approved dress pattern, neckline, sleeves, skirt, cape/scarf, colors and modest coverage from Image 1. Keep her facial features, head, cheeks, jaw and expression unchanged. Keep face and all other objects in exactly the same place. Restore only the torso silhouette toward Image 3. Mechanical ocular viewer LEFT, green eye viewer RIGHT, mechanical arm and articulated metal fingers viewer RIGHT. Preserve the scene, action, teaching instruments, other cats, pixel clusters, light and composition exactly. No humans, legible text, new jewelry or accessories. No spectacles anywhere on KatIA, especially the statistics cover.
 
-Output framing: one landscape PNG, 1536 by 1024 pixels (3:2), full scene. The attached original image is identity reference only; preserve her face, ocular and green eye on their specified sides. Change clothing to this world; do not copy the reference background or its writing. Keep the adult cat at the left third with her face and complete mechanical hand in the central horizontal band. Clearly articulated metal fingers, no fur mechanical hand. No legible glyphs, letters or digits anywhere.
-
-Strict cover-specific correction: this is C11-00, not C11.L0, so NO mathematical symbol or readable letter is allowed. On the right-hand desk, render only tiny broken non-alphabetic ink squiggles, not literal S letters, integral signs, digits or formulas. Preserve the contrast of English prism and German stepped-drum machine. The slate contains only one curve and one tangent, without labels. Preserve original adult KatIA identity, with mechanical hand at viewer RIGHT and ocular at viewer LEFT.
-
-USER-REQUESTED WARDROBE EDIT — Image 1 is the current cover to edit; Image 2 is the original KatIA identity reference. The user clarified that KatIA looks masculine because of her CLOTHING, not her facial features. Preserve her ORIGINAL face and body proportions from Image 1 exactly, including muzzle, jaw, green eye and eyelid, expression, markings and ear piercings; do NOT soften, reshape, beautify or feminize her face. Change the OUTFIT into clear women's historical clothing, replacing the masculine doublet/casaca/waistcoat/cravat outfit. Keep the same pose, hands, teaching action, objects, secondary cats, light, palette and exact scene composition; preserve the detailed visible-cluster pixel-art style. Her teal ocular stays on the viewer LEFT, green eye on the viewer RIGHT, and mechanical arm is viewer RIGHT all the way to the fully metal articulated fingers. Adapt the dress sleeve to leave that arm clearly exposed. The clothing is practical adult female scholar/traveler attire with a full skirt and identifiable period dress bodice, modest and nonsexualized. No new head accessories, no text, no human features, no human characters, no extra limbs. The specific wardrobe below overrides all earlier conflicting wardrobe directions.
-
-11TH-GRADE WOMEN'S WARDROBE, late 1600s: a dark-green wool mantua-style scholar's gown, clearly female in silhouette, with a shaped fitted bodice and long, full, draped skirt; muted plum underskirt visible at the front; an ivory chemise neckline with a modest folded linen kerchief, softly gathered organic-arm sleeve. Keep the metal arm and articulated fingers fully visible through an adapted opened left sleeve. Replace the man's knee-length green coat, waistcoat and cravat: no cravat, no masculine lapels/cuffs, no men's button-front coat, no trousers, no armor. Preserve original face, pose, ruler, slate, prism and calculating machine exactly.
-
-Intentos: 3
+Intentos: 4

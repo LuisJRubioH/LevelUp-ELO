@@ -17,12 +17,7 @@ ear piercings. Her anatomical LEFT arm (viewer's right in a frontal view) is mec
 way through the wrist, hand and articulated fingers; her anatomical RIGHT arm is white fur.
 Never end a mechanical forearm in a fur hand; never mirror the face to fix the arms.
 
-Wardrobe: a 16th-century sea pilot's outfit — a plain dark-blue wool doublet,
-an ivory linen shirt, a short travelling cape with a muted plum lining (the continuity accent),
-a leather belt with a small pouch. The doublet's left sleeve is cut open or rolled so the
-mechanical arm stays fully visible. Ears uncovered. No armour, no helmet, no sword.
-
-World rules: anthropomorphic animals only, never humans: pilot apprentices,
+World rules:  anthropomorphic animals only, never humans: pilot apprentices,
 sailors, an astronomer's assistant — bipedal cats with varied coats in period work clothes.
 **No historical person is portrayed** (no Tycho, no Kepler, no Galileo as a character): their
 presence is told through objects (a mural quadrant, a sheaf of observation tables, an orbit
@@ -48,24 +43,6 @@ objects arranged so that the exercise can be solved by counting in the picture.
 sunset panorama, no saturated neon, no hard sci-fi, no anime/chibi, no realistic humans, no
 smooth digital painting, no turning KatIA into a fully metal cat.
 
-Scene: Interior of the chart room of a pilots' school in Seville in the early 1500s, late
-afternoon. A long oak table fills the lower half of the frame. On it lies a large hand-drawn
-sea chart of a tropical coast with a deep gulf, criss-crossed by compass lines and with no
-legible names; a brass astrolabe, a wooden cross-staff, a pair of dividers and a small hourglass
-rest on the chart. KatIA stands on the left third, behind the table, in a dark-blue wool
-doublet, ivory linen shirt and a short cape lined in muted plum, the left sleeve rolled so
-her mechanical arm shows; with the articulated metal fingers of her mechanical hand she holds
-the astrolabe up against the window light, looking through its sight, her teal ocular lit. A
-tabby apprentice cat in a linen shirt leans on the table, watching. Through a tall arched
-window on the right, a river port with two caravels at anchor and a warm, low sun. On a shelf
-in the shadowy background, a celestial globe and rolled charts hint at the astronomers to come.
-Warm sun from the right, night-blue shadow on the left. No legible text, number or letter
-anywhere; the chart's coastline has no labels.
+EDIT REQUEST: change only KatIA's garment fit/body proportions in Image 1. Reference roles: Image 1 is the approved FEMALE PERIOD DRESS version (keep that clothing and scene); Image 2 is the original canonical facial identity reference (keep identity); Image 3 is the ORIGINAL COVER and is the authority for her STANDARD BODY DIMENSIONS. Restore the EXACT original shoulder span, torso width, natural waist breadth, upper arm size and head-to-body scale seen in Image 3. Her body is an ordinary medium-build adult cat. Do not reinterpret this as adding weight, making a plump body, enlarging her abdomen or hips, or slimming her. Do not use a percentage increase. Copy the original build. Let the female dress sit naturally on those original dimensions, with a moderately defined, comfortable waist rather than a squeezed corset or a rounded belly. Preserve the approved dress pattern, neckline, sleeves, skirt, cape/scarf, colors and modest coverage from Image 1. Keep her facial features, head, cheeks, jaw and expression unchanged. Keep face and all other objects in exactly the same place. Restore only the torso silhouette toward Image 3. Mechanical ocular viewer LEFT, green eye viewer RIGHT, mechanical arm and articulated metal fingers viewer RIGHT. Preserve the scene, action, teaching instruments, other cats, pixel clusters, light and composition exactly. No humans, legible text, new jewelry or accessories. No spectacles anywhere on KatIA, especially the statistics cover.
 
-Output framing: one landscape PNG, 1536 by 1024 pixels (3:2), full scene. The attached original image is identity reference only; preserve her face, ocular and green eye on their specified sides. Change clothing to this world; do not copy the reference background or its writing. Keep the adult cat at the left third with her face and complete mechanical hand in the central horizontal band. Clearly articulated metal fingers, no fur mechanical hand. No legible glyphs, letters or digits anywhere.
-
-USER-REQUESTED WARDROBE EDIT — Image 1 is the current cover to edit; Image 2 is the original KatIA identity reference. The user clarified that KatIA looks masculine because of her CLOTHING, not her facial features. Preserve her ORIGINAL face and body proportions from Image 1 exactly, including muzzle, jaw, green eye and eyelid, expression, markings and ear piercings; do NOT soften, reshape, beautify or feminize her face. Change the OUTFIT into clear women's historical clothing, replacing the masculine doublet/casaca/waistcoat/cravat outfit. Keep the same pose, hands, teaching action, objects, secondary cats, light, palette and exact scene composition; preserve the detailed visible-cluster pixel-art style. Her teal ocular stays on the viewer LEFT, green eye on the viewer RIGHT, and mechanical arm is viewer RIGHT all the way to the fully metal articulated fingers. Adapt the dress sleeve to leave that arm clearly exposed. The clothing is practical adult female scholar/traveler attire with a full skirt and identifiable period dress bodice, modest and nonsexualized. No new head accessories, no text, no human features, no human characters, no extra limbs. The specific wardrobe below overrides all earlier conflicting wardrobe directions.
-
-10TH-GRADE WOMEN'S WARDROBE, early 1500s Seville: a clearly feminine dark-blue wool kirtle, a fitted square-necked dress bodice over an ivory linen chemise with a gathered modest neckline, gently shaped waist, a visibly full long skirt with natural folds down to the floor, and the short travel cape with muted plum lining. The bodice and skirt must read as ONE women's period dress rather than a men's buttoned doublet or tunic. Keep a simple leather belt and small pouch if visible. Organic arm has a soft chemise sleeve; left dress sleeve is opened above the mechanical elbow. No rows of male military-style coat buttons, no male waistcoat, no trousers, no cravat, no makeup. The original feline FACE is unchanged.
-
-Intentos: 3
+Intentos: 4
