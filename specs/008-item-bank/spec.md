@@ -1397,7 +1397,9 @@ subtopic, their demand tags and difficulty; check each subtopic's ficha.
 - **FR-111** [CHANGE]: A card's or lesson's line `![alt](/leccion/<folder>/<file>.webp)`, alone on
   its line, shall be an image block (`kind: "image"`, `src`, `alt`) drawn by the lesson's screen; a
   lesson line that starts `![` and is not one shall fail CI. Every entry lesson shall carry exactly
-  one, in its opening, whose file name a prompt of `Implementacion/image-prompts/` names.
+  one, in its opening, whose file name a prompt of `Implementacion/image-prompts/` names. A diagram
+  (a file whose name has `-esquema-`, drawn from an SVG kept in `Implementacion/esquemas/` with the
+  same name) may also go in any section; the screen draws it smooth and no wider than 440 px.
 - **FR-112** [CHANGE]: The API shall leave out of a lesson every image block whose file is not in
   `frontend/public/`.
 

@@ -195,12 +195,20 @@ def test_spec008_li_a_picture_line_is_an_image_block():
 
 
 def test_spec008_li_every_lesson_opens_with_a_prompted_picture():
-    """FR-111: each entry lesson has one picture, in its opening, and a prompt names its file."""
+    """FR-111: each entry lesson has one picture, in its opening, and a prompt names its file;
+    a diagram («-esquema-» in its name, its drawing in Implementacion/esquemas/) may go anywhere."""
     prompts = " ".join(p.read_text(encoding="utf-8") for p in _PROMPTS.glob("*.md"))
+    sources = {p.stem for p in (FICHAS_DIR.parent / "esquemas").glob("*.svg")}
     for lesson in load_lessons(read_folder(FICHAS_DIR)).values():
-        pictures = [b for b in lesson.intro if b["kind"] == "image"]
-        later = [b for s in lesson.sections for b in s["blocks"] if b["kind"] == "image"]
+        everything = lesson.intro + [b for s in lesson.sections for b in s["blocks"]]
+        diagrams = [b for b in everything if b["kind"] == "image" and "-esquema-" in b["src"]]
+        pictures = [b for b in lesson.intro if b["kind"] == "image" and b not in diagrams]
+        later = [
+            b for s in lesson.sections for b in s["blocks"] if b["kind"] == "image" and b not in diagrams
+        ]
         assert len(pictures) == 1 and not later, lesson.id
+        for d in diagrams:
+            assert d["src"].rsplit("/", 1)[1].removesuffix(".webp") in sources, (lesson.id, d["src"])
         stem = pictures[0]["src"].rsplit("/", 1)[1].removesuffix(".webp")
         assert f"`{stem}.png`" in prompts, (lesson.id, stem)
 

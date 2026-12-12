@@ -61,6 +61,7 @@ html.light .lue-ficha {
   display: block; width: 100%; height: auto; border-radius: 12px;
   image-rendering: pixelated; border: 1px solid var(--border);
 }
+.lue-ficha .fv-diagram img { max-width: 440px; margin: 0 auto; image-rendering: auto; border: 0; }
 .lue-ficha .fv-table-wrap { overflow-x: auto; margin: 4px 0 12px; }
 .lue-ficha .fv-table { border-collapse: collapse; width: 100%; font-size: .94em; font-variant-numeric: tabular-nums; }
 .lue-ficha .fv-table th,
