@@ -31,7 +31,7 @@ const ONLY = arg("node", null);
 const ANSWER = Boolean(arg("answer", false));
 
 // Buttons that reveal more of a lesson without answering anything.
-const REVEAL = /^(Ver el siguiente paso|Fijar y ver dónde falla|Comparar con la versión correcta|Pedir una pista|Pista \d de 3|Empezar por comprender|Siguiente: )/;
+const REVEAL = /^(Ver el siguiente paso|Ver dónde falla|Comparar con la versión correcta|Pedir una pista|Pista \d de 3|Empezar por comprender|Siguiente: )/;
 // What a student can answer, each with its own feedback.
 const UNITS = "article.block-item, .block-abstraction, .block-bridge-blank";
 
