@@ -120,7 +120,10 @@ Cada uno tiene su test en
   la línea base contra la que se compara el post-diagnóstico. Corregirlo lo
   destruiría como medida.
 - **La última tarjeta de `worked_examples` es la trampa**: lleva `trap: True`,
-  `confidence_prompt`, `correct_version` y `explain_prompt`.
+  `confidence_prompt`, `correct_version` y `explain_prompt`. Desde el 2026-12-12 la app no
+  muestra el deslizador de confianza (ni en la trampa ni en las prácticas con
+  `confidence: "fija"`): el estudiante busca el error y lo revela con un botón.
+  `confidence_prompt` y `confidence` siguen en el contenido, sin uso.
 - **Exactamente una `self_explanation` focal** por nodo.
 - **Toda práctica trae escalera** `hints.n1/n2/n3`, y sus respuestas son
   alcanzables (`test_eleven_block_practice_answers_are_reachable`).

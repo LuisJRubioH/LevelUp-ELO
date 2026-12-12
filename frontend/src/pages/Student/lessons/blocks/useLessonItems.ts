@@ -16,7 +16,6 @@ export type LessonItem = {
   options?: ItemOption[];
   hints?: { n1: string; n2: string; n3: string };
   tipo?: string;
-  confidence?: string;
   /** Spec 003 G1: what is drawn and what moves; the server keeps the keys (FR-073). */
   graph?: GraphSpec;
 };
