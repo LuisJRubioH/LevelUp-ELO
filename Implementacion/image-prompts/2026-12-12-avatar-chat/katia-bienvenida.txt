@@ -1,5 +1,5 @@
 Referencia adjunta: referencias/katia-primer-plano-enteros.png
-Referencia de continuidad: 2026-12-11-mundos-fase-1/katia-repasa-ficha.png
+Imagen de edicion: 2026-12-12-avatar-chat/katia-bienvenida.png (commit e87eeb5)
 
 refined educational pixel art, high-quality narrative 16/32-bit style, with visible pixel
 clusters, clean pixelated edges, block shading and subtle dithering; NO hyperrealistic digital
@@ -18,17 +18,13 @@ ear piercings. Her anatomical LEFT arm (viewer's right in a frontal view) is mec
 way through the wrist, hand and articulated fingers; her anatomical RIGHT arm is white fur.
 Never end a mechanical forearm in a fur hand; never mirror the face to fix the arms.
 
-Asset: a NEW welcome avatar for KatIA's Socratic chat. Override the wide narrative composition in the base style: a SQUARE 1:1, chest-up portrait, centred, native high-resolution PNG.
+PRECISE OWNER-REQUESTED EDIT. Image 1 is the current welcome avatar, the EDIT TARGET. Image 2 is the original canonical KatIA portrait, used for IDENTITY ONLY. Its old mantle placement is superseded by the owner's explicit correction below. Do not mirror her face or arms to imitate it.
 
-Reference roles: Image 1 is the ORIGINAL canonical identity authority; attach and follow it. Image 2 is the new review-card reaction, used ONLY as continuity reference for the approved adult face, ordinary STANDARD body proportions, Greek female wardrobe and dark-background pixel-art finish. Create a new welcoming pose; do not retain its study card or pointing gesture.
+Move ONLY the muted-purple mantle so that it DOES NOT COVER KatIA's anatomical LEFT arm, which is the MECHANICAL arm on the VIEWER'S RIGHT in this frontal image. Drape the mantle from her anatomical RIGHT shoulder (VIEWER LEFT, organic-arm side) and across her back and torso. The cloth must stay completely clear of the mechanical left shoulder, shoulder joint, entire upper arm, elbow, forearm, wrist, palm and articulated metal fingers. No purple cloth, no tunic sleeve and no dangling fabric should overlap that arm. Reconstruct its uncovered segmented metal shoulder and upper-arm mechanism naturally, connecting to the same existing elbow, forearm and open welcoming palm. The white Greek tunic has an open sleeveless armhole on this mechanical side, with modest gold edging; keep the torso covered.
 
-KatIA looks directly toward the user with a serene, subtly warm closed-mouth smile and an attentive welcoming expression. Her articulated MECHANICAL hand is raised gently near the viewer's RIGHT shoulder, palm open in a relaxed invitation to talk; all fingers are fully metal through the wrist. Her organic white-fur hand remains relaxed low at the chest, without holding an object. She is an adult female cat scholar with the same natural standard build as the reference: do not slim her, increase her weight, narrow her waist or alter her face. Preserve the original adult rounded feline muzzle, natural green eye viewer RIGHT, plated teal ocular viewer LEFT, asymmetrical orange/black markings and ear piercings.
+Keep the existing welcome-avatar face EXACTLY: same adult feline muzzle, cheeks, natural green eye VIEWER RIGHT, grey-plated teal ocular VIEWER LEFT, asymmetric orange/black forehead markings, ears, piercings and serene closed-mouth smile. Keep the approved ordinary standard build, white tunic, original gold trim, both hand poses, dark anthracite background, soft warm light, camera, square framing and pixel-art clusters unchanged. Her organic hand remains a white-fur hand low at the chest; her raised mechanical palm remains an open invitation, all fingers metal. No new jewelry, no glasses, no other props, text, numbers, halo, blue background or accessories.
 
-Wardrobe: the original women's Greek white draped tunic and muted-plum mantle, with the same restrained existing gold trim as the reference. Keep the mechanical arm visible. No masculine coat, waistcoat or cravat; no new jewelry, glasses, headwear or other accessories.
-
-Background: simple solid very dark anthracite near #101216, with a soft warm amber side light on her white fur and cloth, a quiet teal ocular glow. No blue background, no scene, no furniture, no chalkboard, no papers, no study card, no objects, no text, letters, numbers, logos or watermark. Do not add a bright halo or neon effects. The warm lighting should be gentle and the background should blend into a dark application surface.
-
-Composition: full ears and whiskers safely inside the frame, a little breathing room above the ears, head and upper torso centred so her face stays clear in a small circular avatar crop. Keep the face readable as the focal point; the open palm is a secondary gesture, not an oversized foreground hand. Refined educational pixel art with visible pixel clusters and clean pixelated edges, block shading and subtle dithering, matching the existing KatIA art. No smooth digital painting, no hyperrealism, no anime/chibi, no human face, no extra limbs or fur hand attached to a metal arm.
+Output: one square native high-resolution PNG, no cropping. This is a clothing placement and mechanical-shoulder reveal edit only, not a redesign of her face, body or pose.
 
 
-Intentos: 1
+Intentos: 2
