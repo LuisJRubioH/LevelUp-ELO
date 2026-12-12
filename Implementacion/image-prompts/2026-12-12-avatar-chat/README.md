@@ -1,19 +1,25 @@
-# KatIA chat welcome avatar
+# KatIA chat welcome avatar — Greek lesson wardrobe
 
-Owner-requested replacement concept for the existing blue-background portrait used when KatIA chat opens. Generated with the built-in image tool on 2026-12-12, attaching the original canonical portrait and the new review-card reaction as an additional continuity reference.
+Owner-requested welcome-avatar concept, generated with the built-in image tool. The latest correction on 2026-12-12 explicitly asks to use the clothing of the existing Ancient Greek lessons rather than reinterpret the mantle placement.
 
-`katia-bienvenida.png` is the native square master. `katia-bienvenida.txt` contains the exact selected prompt and reference roles.
+## Selected references
 
-Visual review: original adult feline face and standard proportions, natural green eye on viewer right, teal plated ocular on viewer left, original asymmetric markings and piercings, white Greek tunic and muted plum mantle, fully metal arm/hand on viewer right, open welcoming palm, simple anthracite background with gentle warm light, no text or additional props. Both ears and whiskers remain inside the frame; the face is centred for an avatar crop.
+1. Original facial identity: `../referencias/katia-primer-plano-enteros.png`, always attached.
+2. Edit target: the preceding avatar at commit `7eacdb3`.
+3. Clothing construction: [the existing Greek Agora welcome lesson](../../../frontend/public/leccion/01-prealg-n1-agora/b01-bienvenida-v4.webp), attached as the wardrobe authority. Its KatIA is the figure on the right. The greenhouse and factory scenes were also inspected while finding the requested Greek outfit; the selected generation attaches the Agora welcome image.
 
-This delivery is review material. The served blue portrait `frontend/public/katia/katIA.webp` is unchanged. The planner can publish a WebP export at that existing served path after the owner reviews the new avatar; the existing UI already references that path. No frontend implementation, served asset or deployment was changed here.
+`katia-bienvenida.png` is the selected native square master. `katia-bienvenida.txt` contains the exact edit prompt and reference roles.
 
-Native size: 1254 × 1254 pixels. PNG bytes: 2180152. SHA-256: `6e7aed5633d11e48fbe7baa7690a6226f33477eef53ad4f24164117d102f9a8c`.
+## Owner's garment rule
 
-## Owner correction: the mantle leaves the mechanical arm uncovered
+The Greek tunic is **sleeveless**. The anatomical right arm (viewer left) is exposed white fur from shoulder to fingers; its gold bands are separate bracelets, not sleeves, cuffs, fabric or armor. The anatomical left arm (viewer right) remains visible articulated metal from shoulder to fingers. The purple mantle falls across the torso and behind the arms; it must not cover the mechanical arm or form a sleeve over either arm.
 
-On 2026-12-12 the owner clarified that the purple mantle must not cover KatIA's anatomical LEFT arm, the mechanical arm on the viewer's RIGHT in a frontal view. The selected avatar now carries the mantle over the anatomical RIGHT/organic shoulder (viewer LEFT), across the back and torso, leaving the mechanical shoulder, upper arm, elbow, forearm, wrist and articulated fingers visible. The face and limbs were not mirrored.
+The earlier instruction to simply move the mantle to the opposite shoulder did not satisfy the owner and is superseded by this direct Greek-clothing reference. Future Greek-avatar work should copy this garment construction, not the rejected sleeve-like avatar clothing. Preserve facial and mechanical laterality without mirroring the character.
 
-Carry this explicit owner rule into future images, even when the original identity reference shows a different mantle placement. The original remains the facial identity authority; its garment placement does not override this correction. This edit changes the welcome avatar only; it does not silently revise the earlier world scenes or reactions. The planner can apply the same rule when reviewing those assets for publication.
+## Review and publication
 
-The exact selected edit prompt and reference roles are saved beside the PNG. The source edit target is recoverable from commit `e87eeb5`. The corrected native output was visually inspected before copying, with no manual pixel editing.
+The selected output was visually inspected for the sleeveless tunic, bare organic arm and separate gold bracelets, uncovered mechanical arm and complete metal fingers, original adult feline face, standard build, ocular viewer left, green eye viewer right, markings and piercings, welcoming open palm, dark anthracite background and absence of text. No manual pixel editing was used.
+
+This remains review material. The served blue portrait `frontend/public/katia/katIA.webp` is unchanged; the planner can export and publish the approved replacement at that existing path. No other approved scene or reaction was silently modified.
+
+Native size: 1254 × 1254 pixels. PNG bytes: 1981965. SHA-256: `d8b363b866daf00a206f3d553c5b927571e43171878d670ea97a2e4aed96e13f`.

@@ -1,5 +1,6 @@
 Referencia adjunta: referencias/katia-primer-plano-enteros.png
-Imagen de edicion: 2026-12-12-avatar-chat/katia-bienvenida.png (commit e87eeb5)
+Imagen de edicion: 2026-12-12-avatar-chat/katia-bienvenida.png (commit 7eacdb3)
+Referencia de ropa: frontend/public/leccion/01-prealg-n1-agora/b01-bienvenida-v4.webp
 
 refined educational pixel art, high-quality narrative 16/32-bit style, with visible pixel
 clusters, clean pixelated edges, block shading and subtle dithering; NO hyperrealistic digital
@@ -18,13 +19,20 @@ ear piercings. Her anatomical LEFT arm (viewer's right in a frontal view) is mec
 way through the wrist, hand and articulated fingers; her anatomical RIGHT arm is white fur.
 Never end a mechanical forearm in a fur hand; never mirror the face to fix the arms.
 
-PRECISE OWNER-REQUESTED EDIT. Image 1 is the current welcome avatar, the EDIT TARGET. Image 2 is the original canonical KatIA portrait, used for IDENTITY ONLY. Its old mantle placement is superseded by the owner's explicit correction below. Do not mirror her face or arms to imitate it.
+CLOTHING-CORRECTION EDIT, USING THE EXISTING GREEK LESSON CLOTHING AS THE AUTHORITY.
+Image 1: current anthracite welcome avatar, EDIT TARGET. Preserve its face, expression, medium adult body build, two hand poses, background, light, square crop and pixel-art style.
+Image 2: ORIGINAL canonical KatIA portrait, facial identity authority. Its clothing is not the garment-construction authority here.
+Image 3: the EXISTING GREEK AGORA WELCOME LESSON image. Copy the CLOTHING CONSTRUCTION and bare arms of the KatIA at the right of that image. Do not copy its background, characters, props or pose. The owner explicitly requested the clothing used in these Greek lessons.
 
-Move ONLY the muted-purple mantle so that it DOES NOT COVER KatIA's anatomical LEFT arm, which is the MECHANICAL arm on the VIEWER'S RIGHT in this frontal image. Drape the mantle from her anatomical RIGHT shoulder (VIEWER LEFT, organic-arm side) and across her back and torso. The cloth must stay completely clear of the mechanical left shoulder, shoulder joint, entire upper arm, elbow, forearm, wrist, palm and articulated metal fingers. No purple cloth, no tunic sleeve and no dangling fabric should overlap that arm. Reconstruct its uncovered segmented metal shoulder and upper-arm mechanism naturally, connecting to the same existing elbow, forearm and open welcoming palm. The white Greek tunic has an open sleeveless armhole on this mechanical side, with modest gold edging; keep the torso covered.
+Rebuild the avatar's clothing to match the Greek lesson reference literally: a simple SLEEVELESS WHITE CHITON/TOGA with a restrained narrow gold neckline, deep open armholes, and a purple HIMATION draped across the TORSO and falling BEHIND the arms along the back. Both upper arms remain completely uncovered. The mantle may lie along the torso next to the shoulder, but MUST NOT wrap, cap, lie over, cross in front of, or hide either arm. Keep the purple fabric on the torso and back, not on the limbs.
 
-Keep the existing welcome-avatar face EXACTLY: same adult feline muzzle, cheeks, natural green eye VIEWER RIGHT, grey-plated teal ocular VIEWER LEFT, asymmetric orange/black forehead markings, ears, piercings and serene closed-mouth smile. Keep the approved ordinary standard build, white tunic, original gold trim, both hand poses, dark anthracite background, soft warm light, camera, square framing and pixel-art clusters unchanged. Her organic hand remains a white-fur hand low at the chest; her raised mechanical palm remains an open invitation, all fingers metal. No new jewelry, no glasses, no other props, text, numbers, halo, blue background or accessories.
+CRITICAL organic-arm correction: on the VIEWER LEFT, her anatomical RIGHT arm must be plainly WHITE FUR from the bare shoulder down through the elbow, forearm and hand. REMOVE the white fabric sleeve, sleeve cuff, large gold-edged sleeve shape, jeweled vertical shoulder strap and textile/armor-looking panel from this arm. Draw delicate short white FUR texture, not draped cloth on the arm. The gold bands seen in the Greek lesson are only THIN SEPARATE BRACELETS/ARMLETS worn on top of that bare fur; there are NO gold sleeves, gold shoulder armor, textile armor or gloves. Use the reference's simple gold armlet and wrist bracelet, with visible bare fur between them.
 
-Output: one square native high-resolution PNG, no cropping. This is a clothing placement and mechanical-shoulder reveal edit only, not a redesign of her face, body or pose.
+CRITICAL mechanical-arm correction: on the VIEWER RIGHT, her anatomical LEFT arm is fully segmented silver/grey METAL from its uncovered shoulder joint to the raised welcoming palm and articulated fingers. The purple mantle falls BEHIND this arm, never over its shoulder joint or upper-arm mechanism. No tunic sleeve or fabric covers the metal upper arm. Preserve the existing mechanical arm pose, length and complete metal hand.
+
+Keep the FACE and HEAD from Image 1 exactly unchanged: same adult feline muzzle, cheeks, green natural eye viewer RIGHT, teal plated ocular viewer LEFT, forehead/ear markings, piercings, proportions and slight closed-mouth smile. Do not mirror anything or alter her weight or waist. Keep the same anthracite background and gentle warm light; no scene, scenery, props, other characters, new accessories, text, numbers, watermark or blue background.
+
+The intended result is the ORIGINAL GREEK SLEEVELESS CLOTHING from Image 3 on this existing avatar, not a new costume design and not another attempt to shift a sleeved cloak to the other arm. Square native PNG, full ears and whiskers in frame.
 
 
-Intentos: 2
+Intentos: 3
