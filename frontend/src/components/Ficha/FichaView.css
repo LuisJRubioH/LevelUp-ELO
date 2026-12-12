@@ -79,3 +79,4 @@ html.light .lue-ficha {
    next line and the digits collide on a phone («3/36» over «1/36» in E10.P0). A little room above
    and below keeps consecutive lines apart (QA 12 dic 2026). */
 .lue-ficha .math-rendered:not(.math-display):has(.mfrac) { margin-block: 4px; }
+
