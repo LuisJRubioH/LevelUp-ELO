@@ -18,7 +18,7 @@ This folder holds native PNG review assets and their exact prompts. No applicati
 |---|---:|---:|
 | Trigonometry 10 | 4 | 4 |
 | Precalculus 11 | 6 | 6 |
-| Statistics 10/11 | 8 | 0 |
+| Statistics 10/11 | 8 | 4 |
 | Shared reactions | 2 | 0 |
 
 ## First batch review
@@ -30,3 +30,7 @@ Generation uses the built-in image tool. Native landscape outputs are preserved 
 ## Second batch review
 
 All six precalculus scenes were inspected. The two grids were regenerated to show matching growing spirals; the farmhouse sheet was regenerated with polygons inscribed in the same circle; the ruler was regenerated to touch the ellipse at one point rather than cross it. The only readable writing is the explicitly required `0,999…` on the infinitesimal lesson's slate. The chest carries a copper die and stamped copper, a tied bale, reed pen and papyrus. Identity, approved dress/build, hands and mechanical laterality were checked in every selected output.
+
+## Statistics 10 batch review
+
+Four selected scenes show random sampling of bills, measuring coats, spread of star measurements and an interrupted probability experiment. The measuring tape was locally corrected to remove a readable numeral; it now uses unlabeled straight graduations. The original identity, approved grey dress, plum shawl, medium build, absence of spectacles and mechanical fingers were checked in every scene. Dice use pips; other papers contain unreadable marks only. Every PNG has its exact selected prompt and attempt count.
