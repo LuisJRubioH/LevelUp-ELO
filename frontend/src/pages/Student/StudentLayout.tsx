@@ -9,14 +9,12 @@
  */
 
 import type { ReactNode } from "react";
-import { useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { useQueryClient } from "@tanstack/react-query";
 import { authApi } from "../../api/auth";
 import { useAuthStore } from "../../stores/authStore";
 import { useThemeStore } from "../../stores/themeStore";
-import { useSettingsStore } from "../../stores/settingsStore";
 import { usePracticeStore } from "../../stores/practiceStore";
 import { ReportProblemButton } from "../../components/ReportProblem/ReportProblemButton";
 import { CourseRail } from "../../components/Course/CourseRail";
@@ -51,9 +49,7 @@ export function StudentLayout({ children }: { children: ReactNode }) {
   const clearAuth = useAuthStore((s) => s.clearAuth);
   const queryClient = useQueryClient();
   const { theme, toggleTheme } = useThemeStore();
-  const { apiKey, setApiKey } = useSettingsStore();
   const courseId = usePracticeStore((s) => s.courseId);
-  const [aiOpen, setAiOpen] = useState(false);
   const { open: menuOpen, setOpen: setMenuOpen, closeRef, closeOnLink } = useSideDrawer();
 
   const lang = i18n.language?.startsWith("en") ? "en" : "es";
@@ -116,26 +112,6 @@ export function StudentLayout({ children }: { children: ReactNode }) {
             </Link>
           )}
 
-          <div className={"tc-ai" + (aiOpen ? " open" : "")} style={{ marginTop: "auto" }}>
-            <button className="head" onClick={() => setAiOpen((o) => !o)} aria-expanded={aiOpen}>
-              <span className={"dot " + (apiKey ? "ok" : "off")} />
-              {t("layout.aiConfig")} · KatIA
-              <span className="chev">▾</span>
-            </button>
-            <div className="body">
-              <div className="row">
-                <span>{t("shell.aiKey")}</span>
-                <b>{apiKey ? t("shell.aiKeyOwn") : t("shell.aiKeySystem")}</b>
-              </div>
-              <input
-                className="ai-input"
-                type="password"
-                value={apiKey}
-                onChange={(e) => setApiKey(e.target.value)}
-                placeholder={t("shell.aiKeyPlaceholder")}
-              />
-            </div>
-          </div>
         </nav>
 
         <div className="tc-foot">
