@@ -1,0 +1,281 @@
+{
+  "_nota": "Encargo 10 (profundidad de Estadística), escrito por el planeador el 2026-12-12 porque el constructor quedó solo con las imágenes de KatIA. Subtemas: lectura crítica de estudios y gráficos, métodos de muestreo, población, muestra y variables, tablas de frecuencia y gráficos",
+  "items": [
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Población, muestra y lectura de datos",
+      "subtopic": "población, muestra y variables",
+      "content": "Una cooperativa tiene $640$ fincas cafeteras asociadas. Para estimar la producción de café por hectárea, un técnico visita $40$ fincas elegidas al azar y mide la producción de cada una. ¿Cuáles son la población, la muestra y la variable?",
+      "options": [
+        "Población: las $640$ fincas; muestra: las $40$ visitadas; variable: la producción por hectárea",
+        "Población: las $40$ visitadas; muestra: las $640$ fincas; variable: la producción por hectárea",
+        "Población: la producción por hectárea; muestra: las $40$ visitadas; variable: las fincas",
+        "Población y muestra: las $40$ visitadas, porque son las únicas con datos; variable: la producción por hectárea"
+      ],
+      "correct_option": "Población: las $640$ fincas; muestra: las $40$ visitadas; variable: la producción por hectárea",
+      "difficulty": 900,
+      "demanda": "rutina",
+      "distractores": {
+        "Población: las $40$ visitadas; muestra: las $640$ fincas; variable: la producción por hectárea": "poblacion_muestra_invertidas",
+        "Población: la producción por hectárea; muestra: las $40$ visitadas; variable: las fincas": "poblacion_como_variable",
+        "Población y muestra: las $40$ visitadas, porque son las únicas con datos; variable: la producción por hectárea": "poblacion_como_los_encuestados"
+      },
+      "solucion": "La población es todo el grupo del que se quiere saber (las 640 fincas); la muestra, las 40 que se miden; la variable, lo que se mide en cada una (producción por hectárea).",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Población, muestra y lectura de datos",
+      "subtopic": "población, muestra y variables",
+      "content": "En una encuesta a los clientes de una droguería se anota el estrato de la vivienda de cada uno ($1$ a $6$). Andrés dice: «Es una variable cuantitativa, porque se escribe con números». ¿Qué es correcto?",
+      "options": [
+        "Andrés tiene razón: es cuantitativa discreta, porque solo toma valores enteros",
+        "Andrés se equivoca: el estrato es cualitativa ordinal; los números nombran categorías ordenadas",
+        "Andrés se equivoca: es cualitativa nominal, porque los estratos no tienen orden",
+        "Andrés tiene razón: es cuantitativa continua, porque puede valer cualquier número entre $1$ y $6$"
+      ],
+      "correct_option": "Andrés se equivoca: el estrato es cualitativa ordinal; los números nombran categorías ordenadas",
+      "difficulty": 1050,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Andrés tiene razón: es cuantitativa discreta, porque solo toma valores enteros": "variable_codigo_numerico_como_cuantitativa",
+        "Andrés se equivoca: es cualitativa nominal, porque los estratos no tienen orden": "variable_ordinal_como_nominal",
+        "Andrés tiene razón: es cuantitativa continua, porque puede valer cualquier número entre $1$ y $6$": "variable_discreta_como_continua"
+      },
+      "solucion": "El estrato es una categoría con orden (1 es menor que 6), pero no se suma ni se promedia como una cantidad: estrato 4 no es «dos veces» estrato 2. Es cualitativa ordinal.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Población, muestra y lectura de datos",
+      "subtopic": "población, muestra y variables",
+      "content": "Para conocer la satisfacción de los $2\\,400$ socios de un gimnasio, se deja una urna con encuestas en la recepción durante un mes. Responden $600$ socios y el $92\\,\\%$ dice estar satisfecho. El gerente afirma: «Con $600$ respuestas, el $92\\,\\%$ es casi exactamente el porcentaje de todos los socios». ¿Qué es correcto?",
+      "options": [
+        "Se sostiene: $600$ es la cuarta parte de los socios, y con tantas respuestas el sesgo se compensa",
+        "Se sostiene: el $92\\,\\%$ de la muestra es el porcentaje de todos los socios, porque los $600$ también son socios",
+        "No se sostiene: responden solo quienes quieren hacerlo, y la muestra puede estar sesgada; tener muchas respuestas no corrige eso",
+        "Se sostiene: por la recepción pasan todos los socios, así que cualquiera pudo responder y la muestra es representativa"
+      ],
+      "correct_option": "No se sostiene: responden solo quienes quieren hacerlo, y la muestra puede estar sesgada; tener muchas respuestas no corrige eso",
+      "difficulty": 1150,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Se sostiene: $600$ es la cuarta parte de los socios, y con tantas respuestas el sesgo se compensa": "tamano_compensa_sesgo",
+        "Se sostiene: el $92\\,\\%$ de la muestra es el porcentaje de todos los socios, porque los $600$ también son socios": "muestra_como_poblacion_exacta",
+        "Se sostiene: por la recepción pasan todos los socios, así que cualquiera pudo responder y la muestra es representativa": "muestra_sesgada_no_detectada"
+      },
+      "solucion": "Nadie eligió a los 600 al azar: respondieron los que quisieron (quizá los más contentos, o los más molestos). Una muestra autoseleccionada puede estar sesgada, y su tamaño no arregla el sesgo.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Población, muestra y lectura de datos",
+      "subtopic": "métodos de muestreo",
+      "content": "Un club de lectura tiene $45$ socios jóvenes y $15$ mayores. Para una encuesta de $12$ personas se escriben los $60$ nombres en papelitos, se revuelven en una bolsa y se sacan $12$. ¿Qué tipo de muestreo es?",
+      "options": [
+        "Estratificado, porque hay socios jóvenes y mayores",
+        "Por conglomerados, porque todos los papelitos están en una misma bolsa",
+        "No es un muestreo válido, porque se elige a menos de la mitad de los socios",
+        "Aleatorio simple"
+      ],
+      "correct_option": "Aleatorio simple",
+      "difficulty": 800,
+      "demanda": "rutina",
+      "distractores": {
+        "Estratificado, porque hay socios jóvenes y mayores": "muestreo_confunde_con_estratificado",
+        "Por conglomerados, porque todos los papelitos están en una misma bolsa": "muestreo_confunde_con_conglomerados",
+        "No es un muestreo válido, porque se elige a menos de la mitad de los socios": "muestra_debe_ser_gran_porcentaje"
+      },
+      "solucion": "Cada socio tiene la misma probabilidad de salir y no se separó por grupos ni se tomó un grupo completo: es aleatorio simple. El club tiene jóvenes y mayores, pero el sorteo no los separó.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Población, muestra y lectura de datos",
+      "subtopic": "métodos de muestreo",
+      "content": "Un hospital tiene $120$ médicos, $360$ enfermeros y $120$ administrativos. Se quiere encuestar a $40$ personas de modo que cada grupo quede representado en la misma proporción que en el hospital. ¿Cuántas personas de cada grupo hay que elegir?",
+      "options": [
+        "$8$ médicos, $24$ enfermeros y $8$ administrativos",
+        "$13$ médicos, $14$ enfermeros y $13$ administrativos, lo más parejo posible",
+        "$40$ médicos, $40$ enfermeros y $40$ administrativos",
+        "$3$ médicos, $9$ enfermeros y $3$ administrativos"
+      ],
+      "correct_option": "$8$ médicos, $24$ enfermeros y $8$ administrativos",
+      "difficulty": 1100,
+      "demanda": "modelacion",
+      "distractores": {
+        "$13$ médicos, $14$ enfermeros y $13$ administrativos, lo más parejo posible": "estratificado_reparte_por_igual",
+        "$40$ médicos, $40$ enfermeros y $40$ administrativos": "estratificado_toma_n_por_estrato",
+        "$3$ médicos, $9$ enfermeros y $3$ administrativos": "estratificado_divide_al_reves"
+      },
+      "solucion": "Son 600 personas y se encuesta a 40: la fracción es 40/600 = 1/15. Médicos 120/15 = 8; enfermeros 360/15 = 24; administrativos 8. El error de dividir cada grupo entre 40 da 3, 9 y 3.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Población, muestra y lectura de datos",
+      "subtopic": "métodos de muestreo",
+      "content": "Una marca de jugos pregunta en su página web: «¿Le gusta nuestro nuevo sabor?», y el $75\\,\\%$ responde que sí. Para estar segura, repite la encuesta en la misma página al mes siguiente y vuelve a salir cerca del $75\\,\\%$. Concluye que el sabor les gusta a tres de cada cuatro consumidores de jugo del país. ¿Qué es correcto?",
+      "options": [
+        "Se sostiene: dos encuestas que dan lo mismo confirman el resultado",
+        "No se sostiene: responden quienes visitan la página de la marca, y repetir la encuesta con el mismo método repite el mismo sesgo",
+        "Se sostiene si respondieron miles de personas: con tantos votos el sesgo desaparece",
+        "No se sostiene, pero solo porque había que preguntarle al menos a la mitad de los consumidores del país"
+      ],
+      "correct_option": "No se sostiene: responden quienes visitan la página de la marca, y repetir la encuesta con el mismo método repite el mismo sesgo",
+      "difficulty": 1200,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Se sostiene: dos encuestas que dan lo mismo confirman el resultado": "repetir_corrige_sesgo",
+        "Se sostiene si respondieron miles de personas: con tantos votos el sesgo desaparece": "tamano_compensa_sesgo",
+        "No se sostiene, pero solo porque había que preguntarle al menos a la mitad de los consumidores del país": "muestra_debe_ser_gran_porcentaje"
+      },
+      "solucion": "Quien entra a la página de una marca ya tiende a gustar de ella, y además decide si responde. Repetir el mismo procedimiento da el mismo sesgo dos veces; ni el tamaño ni la repetición lo corrigen. Tampoco hace falta preguntar a la mitad: basta una muestra aleatoria.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Población, muestra y lectura de datos",
+      "subtopic": "tablas de frecuencia y gráficos",
+      "content": "En una vereda se anotó cuántos días llovió en cada una de $20$ semanas: $0$ días en $3$ semanas; $1$ día en $5$; $2$ días en $7$; $3$ días en $4$; $4$ días en $1$. ¿Qué fracción de las semanas tuvo $2$ días de lluvia o menos?",
+      "options": [
+        "$0{,}35$",
+        "$15$",
+        "$0{,}75$",
+        "$0{,}40$"
+      ],
+      "correct_option": "$0{,}75$",
+      "difficulty": 900,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$0{,}35$": "frecuencia_relativa_sin_acumular",
+        "$15$": "frecuencia_absoluta_por_relativa",
+        "$0{,}40$": "habito_se_detiene_en_un_paso_intermedio"
+      },
+      "solucion": "Semanas con 0, 1 o 2 días: 3 + 5 + 7 = 15, de 20: 15/20 = 0,75. El 0,35 es solo la fila de 2 días (7/20); 15 es la frecuencia absoluta; 0,40 acumula solo hasta 1 día (8/20).",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Población, muestra y lectura de datos",
+      "subtopic": "tablas de frecuencia y gráficos",
+      "content": "Una tabla agrupa el peso, en gramos, de $40$ huevos de una granja: $[50,\\ 55)$: $6$; $[55,\\ 60)$: $14$; $[60,\\ 65)$: $15$; $[65,\\ 70)$: $5$. ¿Cuántos huevos pesan menos de $60$ g, y qué porcentaje del total son?",
+      "options": [
+        "$14$ huevos, el $35\\,\\%$",
+        "$20$ huevos, el $20\\,\\%$",
+        "$35$ huevos, el $87{,}5\\,\\%$",
+        "$20$ huevos, el $50\\,\\%$"
+      ],
+      "correct_option": "$20$ huevos, el $50\\,\\%$",
+      "difficulty": 1000,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$14$ huevos, el $35\\,\\%$": "frecuencia_relativa_sin_acumular",
+        "$20$ huevos, el $20\\,\\%$": "frecuencia_absoluta_por_relativa",
+        "$35$ huevos, el $87{,}5\\,\\%$": "intervalo_como_su_extremo"
+      },
+      "solucion": "Menos de 60 g son los dos primeros intervalos: 6 + 14 = 20 huevos, y 20/40 = 50 %. El intervalo [60, 65) empieza en 60, así que sus huevos pesan 60 g o más y no cuentan.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Población, muestra y lectura de datos",
+      "subtopic": "tablas de frecuencia y gráficos",
+      "content": "Un barrio quiere mostrar qué porcentaje de sus hogares cocina con gas, con electricidad y con leña. Juan propone un gráfico de líneas que una los tres porcentajes; Ana, un histograma. ¿Qué es correcto?",
+      "options": [
+        "Ninguno de los dos: son categorías sin orden ni intervalos; va un gráfico de barras o uno circular",
+        "Juan tiene razón: las líneas muestran cómo cambia el porcentaje de una cocina a la siguiente",
+        "Ana tiene razón: el histograma sirve para cualquier lista de porcentajes",
+        "Ninguno de los dos: va un diagrama de dispersión, porque hay porcentajes y tipos de cocina"
+      ],
+      "correct_option": "Ninguno de los dos: son categorías sin orden ni intervalos; va un gráfico de barras o uno circular",
+      "difficulty": 1100,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Juan tiene razón: las líneas muestran cómo cambia el porcentaje de una cocina a la siguiente": "grafico_lineas_sin_orden",
+        "Ana tiene razón: el histograma sirve para cualquier lista de porcentajes": "grafico_histograma_para_categorias",
+        "Ninguno de los dos: va un diagrama de dispersión, porque hay porcentajes y tipos de cocina": "grafico_dispersion_sin_dos_variables"
+      },
+      "solucion": "El tipo de cocina es una variable cualitativa sin orden: no hay «de una a la siguiente» que unir con líneas, ni intervalos numéricos para un histograma, ni dos variables numéricas para una dispersión. Barras o circular.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Población, muestra y lectura de datos",
+      "subtopic": "lectura crítica de estudios y gráficos",
+      "content": "Una papelería subió el precio de un cuaderno de $4\\,000$ a $5\\,000$ pesos. El aviso dice: «Subió solo un $20\\,\\%$». ¿Qué es correcto?",
+      "options": [
+        "El aviso acierta: $1\\,000$ sobre $5\\,000$ es el $20\\,\\%$",
+        "Subió un $25\\,\\%$: $1\\,000$ pesos sobre los $4\\,000$ que costaba antes",
+        "Subió un $1\\,\\%$: pasó de $4$ mil a $5$ mil, un mil más",
+        "Subió cerca de un $11\\,\\%$: $1\\,000$ sobre $9\\,000$, lo que suman los dos precios"
+      ],
+      "correct_option": "Subió un $25\\,\\%$: $1\\,000$ pesos sobre los $4\\,000$ que costaba antes",
+      "difficulty": 850,
+      "demanda": "argumentacion",
+      "distractores": {
+        "El aviso acierta: $1\\,000$ sobre $5\\,000$ es el $20\\,\\%$": "porcentaje_cambio_divide_por_el_final",
+        "Subió un $1\\,\\%$: pasó de $4$ mil a $5$ mil, un mil más": "porcentaje_confunde_diferencia_con_porcentaje",
+        "Subió cerca de un $11\\,\\%$: $1\\,000$ sobre $9\\,000$, lo que suman los dos precios": "porcentaje_sobre_el_total_equivocado"
+      },
+      "solucion": "El cambio porcentual se mide sobre el valor de partida: 1 000 / 4 000 = 0,25 = 25 %. Dividir por el precio final (5 000) da 20 % y hace ver la subida más pequeña.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Población, muestra y lectura de datos",
+      "subtopic": "lectura crítica de estudios y gráficos",
+      "content": "Un gráfico circular muestra cómo prefieren pasar el tiempo libre los $250$ socios de un club: deportes $40\\,\\%$, música $25\\,\\%$, lectura $20\\,\\%$ y otros $15\\,\\%$. ¿Qué es correcto?",
+      "options": [
+        "Deportes tiene $20$ socios más que lectura",
+        "Deportes tiene un $20\\,\\%$ más de socios que lectura",
+        "Deportes tiene $50$ socios más que lectura",
+        "Deportes tiene $100$ socios más que lectura"
+      ],
+      "correct_option": "Deportes tiene $50$ socios más que lectura",
+      "difficulty": 850,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Deportes tiene $20$ socios más que lectura": "porcentaje_como_cantidad",
+        "Deportes tiene un $20\\,\\%$ más de socios que lectura": "porcentaje_confunde_diferencia_con_porcentaje",
+        "Deportes tiene $100$ socios más que lectura": "habito_se_detiene_en_un_paso_intermedio"
+      },
+      "solucion": "Deportes: 40 % de 250 = 100 socios; lectura: 20 % de 250 = 50. La diferencia es 50 socios. Los 20 puntos de diferencia no son 20 socios, y tampoco un 20 % más: deportes tiene el doble, un 100 % más.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Población, muestra y lectura de datos",
+      "subtopic": "lectura crítica de estudios y gráficos",
+      "content": "Un estudio con $5\\,000$ usuarios de una aplicación de idiomas encontró que quienes la usan más de $30$ minutos al día hablan mejor inglés que los demás. La empresa anuncia: «Usar la aplicación $30$ minutos al día mejora tu inglés». ¿Qué es correcto?",
+      "options": [
+        "Lo muestra: con $5\\,000$ usuarios el resultado es confiable",
+        "Lo muestra, porque lo dice la empresa que hizo la aplicación y conoce sus datos",
+        "No lo muestra, porque un amigo la usa una hora diaria y todavía no habla inglés",
+        "El estudio no lo muestra: quienes ya saben más inglés pueden usarla más tiempo, y nadie fue asignado al azar a usarla o no"
+      ],
+      "correct_option": "El estudio no lo muestra: quienes ya saben más inglés pueden usarla más tiempo, y nadie fue asignado al azar a usarla o no",
+      "difficulty": 1200,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Lo muestra: con $5\\,000$ usuarios el resultado es confiable": "tamano_compensa_sesgo",
+        "Lo muestra, porque lo dice la empresa que hizo la aplicación y conoce sus datos": "autoridad_compensa_muestra",
+        "No lo muestra, porque un amigo la usa una hora diaria y todavía no habla inglés": "descarta_por_un_caso"
+      },
+      "solucion": "Es un estudio observacional: los usuarios eligieron cuánto usarla. La diferencia puede venir de que los que ya saben más la usan más. Muchos usuarios o la autoridad de la empresa no cambian eso, y un caso aislado tampoco refuta una tendencia.",
+      "fuente": "propia"
+    }
+  ]
+}

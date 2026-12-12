@@ -2213,6 +2213,465 @@
         ]
     },
     {
+        "id": "ES11-f97b96a56f",
+        "content": "Una bolsa tiene $6$ caramelos de limón y $4$ de fresa. Se saca uno, se come, y se saca otro. ¿Cuál es la probabilidad de que los dos sean de limón?",
+        "difficulty": 900,
+        "topic": "Técnicas de conteo",
+        "subtopic": "con y sin reemplazo",
+        "options": [
+            "$\\dfrac{9}{25}$",
+            "$\\dfrac{1}{3}$",
+            "$\\dfrac{11}{19}$",
+            "$\\dfrac{5}{9}$"
+        ],
+        "correct_option": "$\\dfrac{1}{3}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-3efa70d977",
+        "content": "En un curso de $25$ estudiantes se sortea un presidente y, entre los $24$ restantes, un tesorero. ¿Cuál es la probabilidad de que Ana quede de presidenta y Beto de tesorero?",
+        "difficulty": 1050,
+        "topic": "Técnicas de conteo",
+        "subtopic": "con y sin reemplazo",
+        "options": [
+            "$\\dfrac{1}{625}$",
+            "$\\dfrac{2}{25}$",
+            "$\\dfrac{1}{600}$",
+            "$\\dfrac{1}{300}$"
+        ],
+        "correct_option": "$\\dfrac{1}{600}$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-381b769bb6",
+        "content": "En una bolsa hay $3$ mangos maduros y $2$ verdes. Se sacan dos, uno tras otro y sin devolverlos. Sin mirar el primero, Juan dice que la probabilidad de que el segundo sea maduro es $\\tfrac{3}{5}$. Sara dice que eso depende del primero, así que no se puede saber. ¿Quién tiene razón?",
+        "difficulty": 1200,
+        "topic": "Técnicas de conteo",
+        "subtopic": "con y sin reemplazo",
+        "options": [
+            "Sara: mientras no se mire el primer mango, la probabilidad del segundo no se puede calcular",
+            "Ninguno: es $\\tfrac{2}{4}$, porque ya salió un mango maduro",
+            "Ninguno: el segundo tiene menos probabilidad de ser maduro que el primero, porque quedan menos mangos",
+            "Juan: sin saber cuál salió primero, $P(\\text{segundo maduro}) = \\tfrac{3}{5}\\cdot\\tfrac{2}{4} + \\tfrac{2}{5}\\cdot\\tfrac{3}{4} = \\tfrac{3}{5}$"
+        ],
+        "correct_option": "Juan: sin saber cuál salió primero, $P(\\text{segundo maduro}) = \\tfrac{3}{5}\\cdot\\tfrac{2}{4} + \\tfrac{2}{5}\\cdot\\tfrac{3}{4} = \\tfrac{3}{5}$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-4de3d187e1",
+        "content": "Pablo dice: «Al lanzar dos monedas, la probabilidad de sacar una cara y un sello es $\\tfrac{1}{3}$, porque hay tres resultados: dos caras, dos sellos o una de cada». ¿Qué es correcto?",
+        "difficulty": 840,
+        "topic": "Técnicas de conteo",
+        "subtopic": "probabilidad con conteo",
+        "options": [
+            "Se equivoca: los resultados igual de probables son $CC$, $CS$, $SC$ y $SS$; una cara y un sello sale en dos, así que es $\\tfrac{1}{2}$",
+            "Tiene razón: son tres resultados y cada uno tiene probabilidad $\\tfrac{1}{3}$",
+            "Se equivoca: es $\\tfrac{1}{4}$, porque de los cuatro resultados solo $CS$ tiene una cara y un sello",
+            "Se equivoca: es $\\tfrac{3}{4}$, porque en tres de los cuatro resultados hay una cara"
+        ],
+        "correct_option": "Se equivoca: los resultados igual de probables son $CC$, $CS$, $SC$ y $SS$; una cara y un sello sale en dos, así que es $\\tfrac{1}{2}$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-00fff0a391",
+        "content": "Se lanzan dos dados. ¿Cuál es la probabilidad de que la suma sea $4$?",
+        "difficulty": 880,
+        "topic": "Técnicas de conteo",
+        "subtopic": "probabilidad con conteo",
+        "options": [
+            "$\\dfrac{1}{11}$",
+            "$\\dfrac{1}{12}$",
+            "$\\dfrac{1}{18}$",
+            "$\\dfrac{1}{3}$"
+        ],
+        "correct_option": "$\\dfrac{1}{12}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-418306ec72",
+        "content": "Un comité de $2$ personas se elige al azar entre $3$ mujeres y $4$ hombres. ¿Cuál es la probabilidad de que en el comité haya al menos una mujer?",
+        "difficulty": 1150,
+        "topic": "Técnicas de conteo",
+        "subtopic": "probabilidad con conteo",
+        "options": [
+            "$\\dfrac{4}{7}$",
+            "$\\dfrac{2}{7}$",
+            "$\\dfrac{5}{7}$",
+            "$\\dfrac{5}{14}$"
+        ],
+        "correct_option": "$\\dfrac{5}{7}$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES11-aac57bea97",
+        "content": "Un kiosco anotó la temperatura del día ($^{\\circ}\\mathrm{C}$) y los refrescos vendidos durante seis días: $(18,\\ 20)$, $(21,\\ 26)$, $(24,\\ 31)$, $(26,\\ 37)$, $(29,\\ 42)$ y $(31,\\ 47)$. Si se dibujan estos puntos, ¿qué asociación muestran?",
+        "difficulty": 850,
+        "topic": "Correlación y regresión",
+        "subtopic": "diagramas de dispersión",
+        "options": [
+            "Negativa: la temperatura y las ventas van en sentidos contrarios",
+            "Ninguna, porque los puntos no quedan exactamente sobre una recta",
+            "Una regla exacta: cada grado más vende exactamente $2$ refrescos más",
+            "Positiva y casi lineal: los días más calurosos se vendieron más refrescos"
+        ],
+        "correct_option": "Positiva y casi lineal: los días más calurosos se vendieron más refrescos",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES11-c3fd6a873b",
+        "content": "En cinco matas de tomate se anotó el agua de riego semanal (L) y la cosecha (kg): $(1,\\ 2)$, $(2,\\ 4)$, $(3,\\ 5)$, $(4,\\ 4)$ y $(5,\\ 2)$. ¿Qué describe mejor la relación?",
+        "difficulty": 1100,
+        "topic": "Correlación y regresión",
+        "subtopic": "diagramas de dispersión",
+        "options": [
+            "Hay relación, pero no lineal: la cosecha sube hasta unos $3$ L y después baja",
+            "No hay relación, porque ninguna recta se ajusta bien a los puntos",
+            "Positiva: más agua da más cosecha, como se ve de $1$ a $3$ L",
+            "Lineal y creciente, como cualquier relación entre riego y cosecha"
+        ],
+        "correct_option": "Hay relación, pero no lineal: la cosecha sube hasta unos $3$ L y después baja",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES11-3e8a5a95af",
+        "content": "En una nube de $30$ puntos con los kilómetros que entrena cada corredor por semana ($x$) y su tiempo en una carrera de $10$ km ($y$), la tendencia es decreciente: más entrenamiento, menos tiempo. Pero el corredor que más entrena ($60$ km) hizo el peor tiempo: se torció un tobillo. Carlos dice: «Ese punto demuestra que entrenar no tiene que ver con el tiempo». ¿Qué es correcto?",
+        "difficulty": 1150,
+        "topic": "Correlación y regresión",
+        "subtopic": "diagramas de dispersión",
+        "options": [
+            "Carlos tiene razón: basta un caso que no cumpla para negar la relación",
+            "Un punto atípico con una causa conocida no borra la tendencia de los otros $29$; se revisa y se informa, pero no basta para descartarla",
+            "El punto se borra y no se dice nada, porque estorba en el gráfico",
+            "Si la relación existiera sería exacta, así que ese dato tiene que estar mal medido"
+        ],
+        "correct_option": "Un punto atípico con una causa conocida no borra la tendencia de los otros $29$; se revisa y se informa, pero no basta para descartarla",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-21a3b16df3",
+        "content": "Los tiempos de viaje de dos rutas de bus tienen la misma desviación estándar, $5$ minutos. La ruta corta tarda en promedio $10$ minutos y la larga $100$ minutos. ¿Cuál varía más en proporción a su duración?",
+        "difficulty": 800,
+        "topic": "Correlación y regresión",
+        "subtopic": "coeficiente de variación",
+        "options": [
+            "Varían igual: tienen la misma desviación estándar",
+            "La larga, porque $5 \\cdot 100 = 500$ es mayor que $5 \\cdot 10 = 50$",
+            "La corta: su coeficiente de variación es $50\\,\\%$, y el de la larga $5\\,\\%$",
+            "La larga, porque $100/5 = 20$ es mayor que $10/5 = 2$"
+        ],
+        "correct_option": "La corta: su coeficiente de variación es $50\\,\\%$, y el de la larga $5\\,\\%$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES11-96a0a5fb9d",
+        "content": "En un curso, la estatura tiene media $160$ cm y desviación estándar $8$ cm; el peso tiene media $55$ kg y desviación $11$ kg. ¿Cuál de las dos varía más en proporción a su media?",
+        "difficulty": 870,
+        "topic": "Correlación y regresión",
+        "subtopic": "coeficiente de variación",
+        "options": [
+            "No se pueden comparar, porque están en unidades distintas",
+            "La estatura, porque $160/8 = 20$ es mayor que $55/11 = 5$",
+            "La estatura, porque $160 - 8 = 152$ es mayor que $55 - 11 = 44$",
+            "El peso: su coeficiente de variación es $20\\,\\%$, y el de la estatura $5\\,\\%$"
+        ],
+        "correct_option": "El peso: su coeficiente de variación es $20\\,\\%$, y el de la estatura $5\\,\\%$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES11-a66240657c",
+        "content": "En una región, el maíz rinde en promedio $5\\,000$ kg/ha con desviación estándar de $500$ kg/ha, y el fríjol $800$ kg/ha con desviación de $160$ kg/ha. Un técnico dice: «Los coeficientes de variación son $0{,}1$ y $0{,}2$; como los dos son menores que $1$, los dos cultivos varían igual». ¿Qué es correcto?",
+        "difficulty": 1150,
+        "topic": "Correlación y regresión",
+        "subtopic": "coeficiente de variación",
+        "options": [
+            "Se equivoca: el fríjol varía el doble en proporción a su media ($20\\,\\%$ frente a $10\\,\\%$)",
+            "Tiene razón: un coeficiente menor que $1$ indica poca variación, y eso los iguala",
+            "Se equivoca: varía más el maíz, porque $500$ es mayor que $160$",
+            "Se equivoca: los coeficientes son $0{,}1\\,\\%$ y $0{,}2\\,\\%$, así que casi no varían"
+        ],
+        "correct_option": "Se equivoca: el fríjol varía el doble en proporción a su media ($20\\,\\%$ frente a $10\\,\\%$)",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-e9a4c8e17f",
+        "content": "En un club deportivo, la correlación entre los minutos de calentamiento antes de entrenar y el número de lesiones en la temporada es $r = -0{,}6$. ¿Qué significa?",
+        "difficulty": 850,
+        "topic": "Correlación y regresión",
+        "subtopic": "covarianza y correlación",
+        "options": [
+            "Que casi no hay relación, porque el número es negativo",
+            "Una asociación negativa moderada: quienes calientan más tienden a lesionarse menos, con muchas excepciones",
+            "Que cada minuto de calentamiento quita $0{,}6$ lesiones",
+            "Que está demostrado que calentar evita las lesiones"
+        ],
+        "correct_option": "Una asociación negativa moderada: quienes calientan más tienden a lesionarse menos, con muchas excepciones",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES11-790a14a985",
+        "content": "En un estudio de $20$ tiendas, la covarianza entre lo que gastan en publicidad (millones de pesos) y sus ventas (millones de pesos) es $12$. En otro estudio, la covarianza entre la temperatura ($^{\\circ}\\mathrm{C}$) y las sopas vendidas (unidades) es $-150$. Pedro dice: «La segunda relación es mucho más fuerte, porque $150$ es mayor que $12$». ¿Qué es correcto?",
+        "difficulty": 1200,
+        "topic": "Correlación y regresión",
+        "subtopic": "covarianza y correlación",
+        "options": [
+            "Pedro tiene razón: la covarianza más grande en valor absoluto indica la relación más fuerte",
+            "La primera es más fuerte, porque su covarianza es positiva",
+            "No se puede decir así: la covarianza depende de las unidades; para comparar la fuerza hay que dividirla entre las desviaciones y comparar los $r$",
+            "La segunda es más fuerte, y además muestra que el calor hace que cada tienda venda menos sopa"
+        ],
+        "correct_option": "No se puede decir así: la covarianza depende de las unidades; para comparar la fuerza hay que dividirla entre las desviaciones y comparar los $r$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-b798a23945",
+        "content": "Para $5$ pares de datos de dos variables, la covarianza (promedio de los productos de las diferencias con las medias) es $6$; la desviación estándar de $x$ es $2$ y la de $y$ es $5$. ¿Cuál es el coeficiente de correlación?",
+        "difficulty": 950,
+        "topic": "Correlación y regresión",
+        "subtopic": "covarianza y correlación",
+        "options": [
+            "$6$",
+            "$0{,}12$",
+            "$1{,}5$",
+            "$0{,}6$"
+        ],
+        "correct_option": "$0{,}6$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-a8fe140ce7",
+        "content": "La recta $y = 15 + 2x$ estima el tiempo de lavado $y$ (minutos) de una lavadora según los kilos de ropa $x$. ¿Qué tiempo estima para $6$ kg?",
+        "difficulty": 800,
+        "topic": "Correlación y regresión",
+        "subtopic": "recta de regresión y causalidad",
+        "options": [
+            "$27$ minutos",
+            "$21$ minutos",
+            "$12$ minutos",
+            "$92$ minutos"
+        ],
+        "correct_option": "$27$ minutos",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-17a5440dcd",
+        "content": "Con datos de $50$ casas de $1$ a $6$ habitantes, la recta del consumo de agua $y$ (m³ al mes) según el número de habitantes $x$ es $y = 4 + 3x$. ¿Qué es correcto?",
+        "difficulty": 860,
+        "topic": "Correlación y regresión",
+        "subtopic": "recta de regresión y causalidad",
+        "options": [
+            "Toda casa de $3$ habitantes consume exactamente $13$ m³",
+            "Una casa de $3$ habitantes consume en promedio unos $13$ m³; algunas consumen más y otras menos",
+            "Un edificio de $100$ habitantes consumirá con seguridad $304$ m³",
+            "Una casa vacía consume $3$ m³, y cada habitante suma $4$ m³"
+        ],
+        "correct_option": "Una casa de $3$ habitantes consume en promedio unos $13$ m³; algunas consumen más y otras menos",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES11-66e09f160e",
+        "content": "Entre los países del mundo, el número de televisores por cada $100$ habitantes y la esperanza de vida tienen una correlación de $r = 0{,}8$. Alguien propone regalar televisores para que la gente viva más. ¿Qué es correcto?",
+        "difficulty": 1200,
+        "topic": "Correlación y regresión",
+        "subtopic": "recta de regresión y causalidad",
+        "options": [
+            "Se sigue: con $r = 0{,}8$ la relación es casi segura",
+            "Se sigue, porque la recta de regresión tiene pendiente positiva",
+            "No se sigue: los países más ricos tienen más televisores y mejor salud; la correlación no muestra que una cosa cause la otra",
+            "No se sigue, pero solo porque $r = 0{,}8$ es una correlación débil"
+        ],
+        "correct_option": "No se sigue: los países más ricos tienen más televisores y mejor salud; la correlación no muestra que una cosa cause la otra",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-eb4b378178",
+        "content": "Para saber si una crema contra el acné funciona, $40$ voluntarios se reparten lanzando una moneda: $20$ usan la crema y $20$ una crema igual pero sin el ingrediente activo. ¿Qué tipo de estudio es?",
+        "difficulty": 820,
+        "topic": "Diseño de estudios y estimación",
+        "subtopic": "diseño de un estudio",
+        "options": [
+            "Un experimento: los investigadores asignan al azar quién usa cada crema",
+            "Un censo, porque se estudia a todos los voluntarios",
+            "Una muestra aleatoria de la población, porque se usó una moneda",
+            "No es un experimento, porque no hay un grupo con el que comparar"
+        ],
+        "correct_option": "Un experimento: los investigadores asignan al azar quién usa cada crema",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-6198a9b6cd",
+        "content": "Un colegio quiere medir cuánto practican música sus estudiantes. ¿Cuál de estas preguntas de encuesta mide una sola cosa, con un dato que se puede registrar?",
+        "difficulty": 950,
+        "topic": "Diseño de estudios y estimación",
+        "subtopic": "diseño de un estudio",
+        "options": [
+            "¿Te gustan las clases de música y de artes?",
+            "¿Cuántas horas a la semana practicas un instrumento o canto?",
+            "¿No crees que la música es lo mejor del colegio?",
+            "¿Eres musical?"
+        ],
+        "correct_option": "¿Cuántas horas a la semana practicas un instrumento o canto?",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-63c082a07d",
+        "content": "Un gimnasio quiere saber si una rutina nueva mejora la resistencia. Deja que cada socio elija: $30$ escogen la rutina nueva y $30$ siguen con la de siempre. A los dos meses, los de la rutina nueva mejoraron bastante más. ¿Qué es correcto?",
+        "difficulty": 1200,
+        "topic": "Diseño de estudios y estimación",
+        "subtopic": "diseño de un estudio",
+        "options": [
+            "La rutina funciona: hubo grupo de comparación y la diferencia fue grande",
+            "La rutina funciona, porque los $60$ socios son una muestra aleatoria del gimnasio",
+            "No se puede atribuir la mejora a la rutina: quienes la escogieron pueden ser los más motivados; había que asignarla al azar",
+            "No se puede saber nada, porque la resistencia no se puede medir"
+        ],
+        "correct_option": "No se puede atribuir la mejora a la rutina: quienes la escogieron pueden ser los más motivados; había que asignarla al azar",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-5b1513806f",
+        "content": "Dos encuestas estiman el mismo porcentaje: la A da $40\\,\\%$ con margen de error de $2$ puntos y la B da $40\\,\\%$ con margen de $6$ puntos. ¿Qué es correcto?",
+        "difficulty": 850,
+        "topic": "Diseño de estudios y estimación",
+        "subtopic": "estimación y margen de error",
+        "options": [
+            "Las dos dicen lo mismo: el porcentaje real es $40\\,\\%$",
+            "La A dice que el porcentaje real es a lo sumo $42\\,\\%$, y la B que es a lo sumo $46\\,\\%$",
+            "La A va de $39\\,\\%$ a $41\\,\\%$, porque el margen se reparte: $1$ punto a cada lado",
+            "La A es más precisa: su intervalo, de $38\\,\\%$ a $42\\,\\%$, es más estrecho que el de B, de $34\\,\\%$ a $46\\,\\%$"
+        ],
+        "correct_option": "La A es más precisa: su intervalo, de $38\\,\\%$ a $42\\,\\%$, es más estrecho que el de B, de $34\\,\\%$ a $46\\,\\%$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES11-82b532222d",
+        "content": "Una regla aproximada para encuestas dice que el margen de error de un porcentaje es $\\dfrac{1}{\\sqrt{n}}$, con $n$ el número de encuestados. ¿Qué margen da esta regla con $400$ encuestados?",
+        "difficulty": 880,
+        "topic": "Diseño de estudios y estimación",
+        "subtopic": "estimación y margen de error",
+        "options": [
+            "$5$ puntos porcentuales",
+            "$0{,}05$ puntos porcentuales",
+            "$0{,}25$ puntos porcentuales",
+            "$2{,}5$ puntos porcentuales"
+        ],
+        "correct_option": "$5$ puntos porcentuales",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES11-2e77f20295",
+        "content": "En una muestra aleatoria de $500$ de los $40\\,000$ votantes de un municipio, el $30\\,\\%$ apoya una consulta, con margen de error de $4$ puntos porcentuales. ¿Cuántos votantes del municipio la apoyan, probablemente?",
+        "difficulty": 1150,
+        "topic": "Diseño de estudios y estimación",
+        "subtopic": "estimación y margen de error",
+        "options": [
+            "Exactamente $12\\,000$",
+            "Entre $10\\,400$ y $13\\,600$",
+            "Entre $11\\,200$ y $12\\,800$",
+            "Entre $12\\,000$ y $13\\,600$"
+        ],
+        "correct_option": "Entre $10\\,400$ y $13\\,600$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES11-70b98ecd19",
+        "content": "Para saber qué opinan los $30\\,000$ habitantes de un pueblo sobre un parque, se encuestó al azar a $600$. Un vecino dice: «Eso no sirve; para saberlo habría que preguntarles a todos». ¿Qué es correcto?",
+        "difficulty": 850,
+        "topic": "Diseño de estudios y estimación",
+        "subtopic": "validez de las conclusiones",
+        "options": [
+            "El vecino tiene razón: solo preguntando a todos se puede saber algo",
+            "El vecino tiene razón: $600$ es menos del $5\\,\\%$ del pueblo, muy pocos",
+            "Una muestra al azar de $600$ sí permite estimar la opinión de todo el pueblo, con un margen de error",
+            "Sirve, y el porcentaje de la muestra es exactamente el de todo el pueblo"
+        ],
+        "correct_option": "Una muestra al azar de $600$ sí permite estimar la opinión de todo el pueblo, con un margen de error",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-a2dcef609d",
+        "content": "Un estudio con $3\\,000$ conductores encontró que, en promedio, quienes usan el celular mientras manejan tienen más accidentes. Pedro dice: «Mentira: mi tío usa el celular manejando y nunca ha chocado». ¿Qué es correcto?",
+        "difficulty": 860,
+        "topic": "Diseño de estudios y estimación",
+        "subtopic": "validez de las conclusiones",
+        "options": [
+            "Pedro tiene razón: un caso que no cumple basta para tumbar el estudio",
+            "El estudio dice que todo el que use el celular al manejar va a chocar, así que el tío chocará",
+            "El estudio no vale: $3\\,000$ conductores son muy pocos para concluir algo",
+            "Un caso no contradice una tendencia promedio: el estudio habla del grupo, no de cada conductor"
+        ],
+        "correct_option": "Un caso no contradice una tendencia promedio: el estudio habla del grupo, no de cada conductor",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES11-9a210ede1b",
+        "content": "Se probaron muestras de dos marcas de pilas. La duración media de la marca A fue $10{,}2$ horas, con margen de error de $0{,}3$ horas; la de la marca B, $9{,}4$ horas, con el mismo margen. ¿Qué se puede concluir?",
+        "difficulty": 1150,
+        "topic": "Diseño de estudios y estimación",
+        "subtopic": "validez de las conclusiones",
+        "options": [
+            "Que hay evidencia de que A dura más: sus intervalos (de $9{,}9$ a $10{,}5$ y de $9{,}1$ a $9{,}7$) no se cruzan",
+            "Nada: para saberlo habría que probar todas las pilas de las dos marcas",
+            "Que A dura exactamente $0{,}8$ horas más que B",
+            "Que podrían empatar: A puede durar $9{,}9$ horas y B también $9{,}9$ horas"
+        ],
+        "correct_option": "Que hay evidencia de que A dura más: sus intervalos (de $9{,}9$ a $10{,}5$ y de $9{,}1$ a $9{,}7$) no se cruzan",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
         "id": "ES11-S11-9a194d7398",
         "content": "Dos rutas registraron 10 entregas cada una. En la primera el tiempo medio fue 20 min y en la segunda 30 min. En ambas, la varianza fue $4$ min$^2$, definida como el promedio de los cuadrados de las diferencias respecto a su propia media. ¿Cuál es la varianza de los 20 tiempos juntos?",
         "difficulty": 1550,

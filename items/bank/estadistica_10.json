@@ -1771,5 +1771,617 @@
         "tags": [
             "Argumentación"
         ]
+    },
+    {
+        "id": "ES10-969beaad77",
+        "content": "En una semana, una cafetería vendió estas empanadas por día: $30,\\ 25,\\ 45,\\ 25,\\ 35,\\ 25,\\ 30$. ¿Cuál es la mediana?",
+        "difficulty": 750,
+        "topic": "Medidas de tendencia central",
+        "subtopic": "media, mediana y moda",
+        "options": [
+            "$30$",
+            "$25$",
+            "$3$",
+            "$\\approx 30{,}7$"
+        ],
+        "correct_option": "$30$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-b5e35380fe",
+        "content": "En $15$ partidos, un equipo de fútbol marcó $0$ goles en $4$ partidos, $1$ gol en $6$, $2$ goles en $3$ y $3$ goles en $2$. ¿Cuáles son la moda y la mediana de los goles por partido?",
+        "difficulty": 950,
+        "topic": "Medidas de tendencia central",
+        "subtopic": "media, mediana y moda",
+        "options": [
+            "Moda $6$; mediana $1$",
+            "Moda $1$; mediana $1$",
+            "Moda $1$; mediana $1{,}5$",
+            "Moda $1$; mediana $3{,}5$"
+        ],
+        "correct_option": "Moda $1$; mediana $1$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES10-462dcca33c",
+        "content": "Siete amigos anotaron cuántos kilómetros caminaron el domingo: $2,\\ 3,\\ 3,\\ 5,\\ 6,\\ 8$ y un dato que se borró. Se sabe que la media es $5$ y la mediana también es $5$. ¿Cuál es el dato borrado?",
+        "difficulty": 1150,
+        "topic": "Medidas de tendencia central",
+        "subtopic": "media, mediana y moda",
+        "options": [
+            "$3$",
+            "$27$",
+            "$8$",
+            "$5$"
+        ],
+        "correct_option": "$8$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES10-4af85070ed",
+        "content": "En una aplicación, $10$ personas le pusieron a un restaurante un promedio de $3$ estrellas y otras $30$ personas un promedio de $4$ estrellas. ¿Cuál es el promedio de las $40$ calificaciones?",
+        "difficulty": 780,
+        "topic": "Medidas de tendencia central",
+        "subtopic": "media ponderada y datos agrupados",
+        "options": [
+            "$3{,}5$ estrellas",
+            "$3{,}25$ estrellas",
+            "$150$ estrellas",
+            "$3{,}75$ estrellas"
+        ],
+        "correct_option": "$3{,}75$ estrellas",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-90f8e59a69",
+        "content": "Una tienda mezcla $3$ kg de café de $20\\,000$ pesos el kilo con $1$ kg de café de $40\\,000$ pesos el kilo. Si quiere que la mezcla le salga al mismo costo, ¿a cuánto le sale cada kilo de mezcla?",
+        "difficulty": 860,
+        "topic": "Medidas de tendencia central",
+        "subtopic": "media ponderada y datos agrupados",
+        "options": [
+            "$25\\,000$ pesos",
+            "$30\\,000$ pesos",
+            "$35\\,000$ pesos",
+            "$100\\,000$ pesos"
+        ],
+        "correct_option": "$25\\,000$ pesos",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES10-89ea854376",
+        "content": "En una materia, un quiz vale el $10\\,\\%$ y el examen final el $90\\,\\%$. Lina sacó $2{,}0$ en el quiz y $4{,}5$ en el examen. Dice: «Mi nota es $3{,}25$, el promedio de las dos». ¿Qué es correcto?",
+        "difficulty": 1100,
+        "topic": "Medidas de tendencia central",
+        "subtopic": "media ponderada y datos agrupados",
+        "options": [
+            "Tiene razón: su nota es $3{,}25$",
+            "Se equivoca: su nota es $0{,}1 \\cdot 2{,}0 + 0{,}9 \\cdot 4{,}5 = 4{,}25$",
+            "Se equivoca: su nota es $0{,}9 \\cdot 2{,}0 + 0{,}1 \\cdot 4{,}5 = 2{,}25$",
+            "Se equivoca: su nota es $10 \\cdot 2{,}0 + 90 \\cdot 4{,}5 = 425$"
+        ],
+        "correct_option": "Se equivoca: su nota es $0{,}1 \\cdot 2{,}0 + 0{,}9 \\cdot 4{,}5 = 4{,}25$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-668554bf7f",
+        "content": "Los precios de cinco casas de una cuadra, en millones de pesos, son $200,\\ 210,\\ 220,\\ 230$ y $1\\,140$. ¿Qué medida describe mejor el precio de una casa típica de la cuadra?",
+        "difficulty": 820,
+        "topic": "Medidas de tendencia central",
+        "subtopic": "carácter relativo de las medidas",
+        "options": [
+            "La media, $400$ millones, porque usa todos los datos",
+            "Cualquiera de las dos: la media y la mediana dan cerca de $220$ millones",
+            "La mediana, $220$ millones: la casa de $1\\,140$ sube mucho la media, que es $400$",
+            "Ninguna: la casa de $1\\,140$ también sube la mediana hasta $400$"
+        ],
+        "correct_option": "La mediana, $220$ millones: la casa de $1\\,140$ sube mucho la media, que es $400$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES10-9c7595da3c",
+        "content": "Un termómetro marcaba $2\\,^{\\circ}\\mathrm{C}$ menos de lo real. Las $30$ lecturas de un mes tenían media $14\\,^{\\circ}\\mathrm{C}$ y mediana $15\\,^{\\circ}\\mathrm{C}$. Si se suman $2\\,^{\\circ}\\mathrm{C}$ a cada lectura, ¿cómo quedan la media y la mediana?",
+        "difficulty": 850,
+        "topic": "Medidas de tendencia central",
+        "subtopic": "carácter relativo de las medidas",
+        "options": [
+            "Media $16\\,^{\\circ}\\mathrm{C}$ y mediana $15\\,^{\\circ}\\mathrm{C}$",
+            "Siguen en $14\\,^{\\circ}\\mathrm{C}$ y $15\\,^{\\circ}\\mathrm{C}$: corregir no cambia el centro",
+            "Media $16\\,^{\\circ}\\mathrm{C}$; la mediana sube solo si el número de lecturas es impar, así que con $30$ queda en $15\\,^{\\circ}\\mathrm{C}$",
+            "Media $16\\,^{\\circ}\\mathrm{C}$ y mediana $17\\,^{\\circ}\\mathrm{C}$"
+        ],
+        "correct_option": "Media $16\\,^{\\circ}\\mathrm{C}$ y mediana $17\\,^{\\circ}\\mathrm{C}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-8231e510e0",
+        "content": "En una ciudad, el número medio de personas por hogar es $3{,}2$. Un concejal dice: «El hogar más común en la ciudad tiene $3$ personas, porque $3{,}2$ redondeado es $3$». ¿Qué es correcto?",
+        "difficulty": 1150,
+        "topic": "Medidas de tendencia central",
+        "subtopic": "carácter relativo de las medidas",
+        "options": [
+            "No se sigue: la media no dice cuál es el valor más frecuente; eso lo dice la moda, que podría ser $2$ o $4$",
+            "Tiene razón: la media redondeada es el valor más común",
+            "No se sigue: lo único que dice la media es que la mitad de los hogares tiene más de $3{,}2$ personas",
+            "Tiene razón, porque en datos que se cuentan con enteros la media, la mediana y la moda coinciden"
+        ],
+        "correct_option": "No se sigue: la media no dice cuál es el valor más frecuente; eso lo dice la moda, que podría ser $2$ o $4$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-d330495511",
+        "content": "Un diagrama de caja resume las edades de los $80$ asistentes a un concierto: mínimo $15$, $Q_1 = 19$, mediana $23$, $Q_3 = 31$ y máximo $58$. ¿Qué parte de los asistentes tiene más de $31$ años?",
+        "difficulty": 850,
+        "topic": "Posición y dispersión",
+        "subtopic": "cuartiles, percentiles y diagrama de caja",
+        "options": [
+            "Más de la mitad, porque de $31$ a $58$ es el tramo más largo del diagrama",
+            "Una cuarta parte, unos $20$ asistentes",
+            "Tres cuartas partes, unos $60$ asistentes",
+            "La mitad, unos $40$, porque en $31$ termina la caja"
+        ],
+        "correct_option": "Una cuarta parte, unos $20$ asistentes",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES10-7d3c0cefb7",
+        "content": "En un concurso de ortografía con $50$ participantes, Iván quedó en el percentil $90$. Él dice: «Entonces $90$ participantes quedaron por debajo de mí». ¿Qué es correcto?",
+        "difficulty": 1100,
+        "topic": "Posición y dispersión",
+        "subtopic": "cuartiles, percentiles y diagrama de caja",
+        "options": [
+            "Tiene razón: el percentil dice cuántas personas quedaron debajo",
+            "Se equivoca: por encima de él quedaron $10$ participantes, porque $100 - 90 = 10$",
+            "Se equivoca: quedó por encima de cerca del $90\\,\\%$ de los participantes, unos $45$ de los $50$",
+            "Se equivoca: el percentil $90$ quiere decir que acertó el $90\\,\\%$ de las palabras"
+        ],
+        "correct_option": "Se equivoca: quedó por encima de cerca del $90\\,\\%$ de los participantes, unos $45$ de los $50$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-9e882001e3",
+        "content": "Los tiempos, en segundos, de $11$ nadadores ordenados son $28,\\ 29,\\ 31,\\ 31,\\ 32,\\ 34,\\ 35,\\ 37,\\ 38,\\ 40,\\ 45$. Con el método de las mitades (sin incluir la mediana en ninguna mitad), ¿cuál es el rango intercuartílico $Q_3 - Q_1$?",
+        "difficulty": 950,
+        "topic": "Posición y dispersión",
+        "subtopic": "cuartiles, percentiles y diagrama de caja",
+        "options": [
+            "$6$ s",
+            "$3$ s",
+            "$9$ s",
+            "$7$ s"
+        ],
+        "correct_option": "$7$ s",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-cc6618e078",
+        "content": "Los pesos de cuatro gatos son $3,\\ 4,\\ 6$ y $7$ kg. Con la desviación estándar como raíz del promedio de los cuadrados de las diferencias respecto a la media, ¿cuánto vale?",
+        "difficulty": 880,
+        "topic": "Posición y dispersión",
+        "subtopic": "rango, varianza y desviación estándar",
+        "options": [
+            "$\\sqrt{2{,}5} \\approx 1{,}58$ kg",
+            "$2{,}5$ kg",
+            "$1{,}5$ kg",
+            "$\\approx 1{,}83$ kg"
+        ],
+        "correct_option": "$\\sqrt{2{,}5} \\approx 1{,}58$ kg",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-39fc56dc28",
+        "content": "Una fábrica de galletas informa: peso medio $30$ g y desviación estándar $2$ g. ¿Qué es correcto?",
+        "difficulty": 950,
+        "topic": "Posición y dispersión",
+        "subtopic": "rango, varianza y desviación estándar",
+        "options": [
+            "Ninguna galleta pesa menos de $28$ g ni más de $32$ g",
+            "Los pesos se apartan de $30$ g unos $2$ g en promedio; algunas galletas pueden apartarse más",
+            "Todas las galletas pesan $30$ g y la balanza se equivoca siempre en $2$ g",
+            "La mayoría de las galletas pesa $32$ g, porque $30 + 2 = 32$"
+        ],
+        "correct_option": "Los pesos se apartan de $30$ g unos $2$ g en promedio; algunas galletas pueden apartarse más",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES10-94bfa737a9",
+        "content": "Ana estudió $2,\\ 4,\\ 6$ y $8$ horas en cuatro días. Para medir qué tanto varían, suma las diferencias con la media: $(-3) + (-1) + 1 + 3 = 0$, y concluye: «Mis horas no varían nada». ¿Qué es correcto?",
+        "difficulty": 1150,
+        "topic": "Posición y dispersión",
+        "subtopic": "rango, varianza y desviación estándar",
+        "options": [
+            "Tiene razón: si las diferencias suman $0$, todos los datos son iguales a la media",
+            "Se equivoca: la varianza es $20$, la suma de los cuadrados de las diferencias",
+            "Se equivoca: las diferencias con la media siempre suman $0$; elevadas al cuadrado y promediadas dan la varianza, $5$",
+            "Se equivoca: la dispersión es $3$, el rango dividido entre dos"
+        ],
+        "correct_option": "Se equivoca: las diferencias con la media siempre suman $0$; elevadas al cuadrado y promediadas dan la varianza, $5$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-ef87c1e0e8",
+        "content": "Los tiempos, en segundos, de dos atletas en cinco carreras de $100$ m fueron: Leo $13,\\ 13,\\ 14,\\ 15,\\ 15$ y Rafa $11,\\ 12,\\ 14,\\ 16,\\ 17$. Los dos tienen media $14$ s. ¿Quién es más parejo?",
+        "difficulty": 800,
+        "topic": "Posición y dispersión",
+        "subtopic": "comparar distribuciones",
+        "options": [
+            "Rafa, porque logró el mejor tiempo, $11$ s",
+            "Son igual de parejos: tienen la misma media",
+            "Rafa: sus tiempos están más separados, y eso lo hace más constante",
+            "Leo: sus tiempos están más cerca de $14$ s"
+        ],
+        "correct_option": "Leo: sus tiempos están más cerca de $14$ s",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES10-ccc7c1258d",
+        "content": "Dos máquinas llenan bolsas de $1\\,000$ g de arroz. La máquina A tiene media $1\\,001$ g y desviación estándar $5$ g; la B, media $1\\,000$ g y desviación $20$ g. ¿Cuál llena las bolsas de manera más pareja?",
+        "difficulty": 870,
+        "topic": "Posición y dispersión",
+        "subtopic": "comparar distribuciones",
+        "options": [
+            "La A: sus bolsas se apartan mucho menos de $1\\,000$ g, aunque su media sea $1$ g mayor",
+            "La B, porque su media es justo $1\\,000$ g",
+            "La B, porque una desviación mayor indica bolsas más llenas",
+            "La A, porque ninguna de sus bolsas se aparta más de $5$ g"
+        ],
+        "correct_option": "La A: sus bolsas se apartan mucho menos de $1\\,000$ g, aunque su media sea $1$ g mayor",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES10-9e5340d616",
+        "content": "Se sembraron dos variedades de maíz en $8$ parcelas cada una. Variedad A: mediana $5{,}2$ t/ha y rango intercuartílico $0{,}4$ t/ha. Variedad B: mediana $5{,}0$ t/ha y rango intercuartílico $1{,}6$ t/ha, con la parcela más productiva de todas ($7{,}1$ t/ha). Un agricultor dice: «Sembraré B, porque dio la mejor parcela». ¿Qué es correcto?",
+        "difficulty": 1150,
+        "topic": "Posición y dispersión",
+        "subtopic": "comparar distribuciones",
+        "options": [
+            "Tiene razón: B llegó a $7{,}1$ t/ha, más que cualquier parcela de A",
+            "Ese dato no basta: A rinde más en la parcela típica y varía mucho menos; el máximo de B es una sola parcela",
+            "Da igual: las dos medianas son casi iguales",
+            "Tiene razón: un rango intercuartílico mayor indica que B rinde más"
+        ],
+        "correct_option": "Ese dato no basta: A rinde más en la parcela típica y varía mucho menos; el máximo de B es una sola parcela",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-d6ca3ac715",
+        "content": "Una cooperativa tiene $640$ fincas cafeteras asociadas. Para estimar la producción de café por hectárea, un técnico visita $40$ fincas elegidas al azar y mide la producción de cada una. ¿Cuáles son la población, la muestra y la variable?",
+        "difficulty": 900,
+        "topic": "Población, muestra y lectura de datos",
+        "subtopic": "población, muestra y variables",
+        "options": [
+            "Población: las $640$ fincas; muestra: las $40$ visitadas; variable: la producción por hectárea",
+            "Población: las $40$ visitadas; muestra: las $640$ fincas; variable: la producción por hectárea",
+            "Población: la producción por hectárea; muestra: las $40$ visitadas; variable: las fincas",
+            "Población y muestra: las $40$ visitadas, porque son las únicas con datos; variable: la producción por hectárea"
+        ],
+        "correct_option": "Población: las $640$ fincas; muestra: las $40$ visitadas; variable: la producción por hectárea",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-016d3ee182",
+        "content": "En una encuesta a los clientes de una droguería se anota el estrato de la vivienda de cada uno ($1$ a $6$). Andrés dice: «Es una variable cuantitativa, porque se escribe con números». ¿Qué es correcto?",
+        "difficulty": 1050,
+        "topic": "Población, muestra y lectura de datos",
+        "subtopic": "población, muestra y variables",
+        "options": [
+            "Andrés tiene razón: es cuantitativa discreta, porque solo toma valores enteros",
+            "Andrés se equivoca: el estrato es cualitativa ordinal; los números nombran categorías ordenadas",
+            "Andrés se equivoca: es cualitativa nominal, porque los estratos no tienen orden",
+            "Andrés tiene razón: es cuantitativa continua, porque puede valer cualquier número entre $1$ y $6$"
+        ],
+        "correct_option": "Andrés se equivoca: el estrato es cualitativa ordinal; los números nombran categorías ordenadas",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-12b805a961",
+        "content": "Para conocer la satisfacción de los $2\\,400$ socios de un gimnasio, se deja una urna con encuestas en la recepción durante un mes. Responden $600$ socios y el $92\\,\\%$ dice estar satisfecho. El gerente afirma: «Con $600$ respuestas, el $92\\,\\%$ es casi exactamente el porcentaje de todos los socios». ¿Qué es correcto?",
+        "difficulty": 1150,
+        "topic": "Población, muestra y lectura de datos",
+        "subtopic": "población, muestra y variables",
+        "options": [
+            "Se sostiene: $600$ es la cuarta parte de los socios, y con tantas respuestas el sesgo se compensa",
+            "Se sostiene: el $92\\,\\%$ de la muestra es el porcentaje de todos los socios, porque los $600$ también son socios",
+            "No se sostiene: responden solo quienes quieren hacerlo, y la muestra puede estar sesgada; tener muchas respuestas no corrige eso",
+            "Se sostiene: por la recepción pasan todos los socios, así que cualquiera pudo responder y la muestra es representativa"
+        ],
+        "correct_option": "No se sostiene: responden solo quienes quieren hacerlo, y la muestra puede estar sesgada; tener muchas respuestas no corrige eso",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-46ab362651",
+        "content": "Un club de lectura tiene $45$ socios jóvenes y $15$ mayores. Para una encuesta de $12$ personas se escriben los $60$ nombres en papelitos, se revuelven en una bolsa y se sacan $12$. ¿Qué tipo de muestreo es?",
+        "difficulty": 800,
+        "topic": "Población, muestra y lectura de datos",
+        "subtopic": "métodos de muestreo",
+        "options": [
+            "Estratificado, porque hay socios jóvenes y mayores",
+            "Por conglomerados, porque todos los papelitos están en una misma bolsa",
+            "No es un muestreo válido, porque se elige a menos de la mitad de los socios",
+            "Aleatorio simple"
+        ],
+        "correct_option": "Aleatorio simple",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-3768caaf61",
+        "content": "Un hospital tiene $120$ médicos, $360$ enfermeros y $120$ administrativos. Se quiere encuestar a $40$ personas de modo que cada grupo quede representado en la misma proporción que en el hospital. ¿Cuántas personas de cada grupo hay que elegir?",
+        "difficulty": 1100,
+        "topic": "Población, muestra y lectura de datos",
+        "subtopic": "métodos de muestreo",
+        "options": [
+            "$8$ médicos, $24$ enfermeros y $8$ administrativos",
+            "$13$ médicos, $14$ enfermeros y $13$ administrativos, lo más parejo posible",
+            "$40$ médicos, $40$ enfermeros y $40$ administrativos",
+            "$3$ médicos, $9$ enfermeros y $3$ administrativos"
+        ],
+        "correct_option": "$8$ médicos, $24$ enfermeros y $8$ administrativos",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES10-219e68316a",
+        "content": "Una marca de jugos pregunta en su página web: «¿Le gusta nuestro nuevo sabor?», y el $75\\,\\%$ responde que sí. Para estar segura, repite la encuesta en la misma página al mes siguiente y vuelve a salir cerca del $75\\,\\%$. Concluye que el sabor les gusta a tres de cada cuatro consumidores de jugo del país. ¿Qué es correcto?",
+        "difficulty": 1200,
+        "topic": "Población, muestra y lectura de datos",
+        "subtopic": "métodos de muestreo",
+        "options": [
+            "Se sostiene: dos encuestas que dan lo mismo confirman el resultado",
+            "No se sostiene: responden quienes visitan la página de la marca, y repetir la encuesta con el mismo método repite el mismo sesgo",
+            "Se sostiene si respondieron miles de personas: con tantos votos el sesgo desaparece",
+            "No se sostiene, pero solo porque había que preguntarle al menos a la mitad de los consumidores del país"
+        ],
+        "correct_option": "No se sostiene: responden quienes visitan la página de la marca, y repetir la encuesta con el mismo método repite el mismo sesgo",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-9e044ef614",
+        "content": "En una vereda se anotó cuántos días llovió en cada una de $20$ semanas: $0$ días en $3$ semanas; $1$ día en $5$; $2$ días en $7$; $3$ días en $4$; $4$ días en $1$. ¿Qué fracción de las semanas tuvo $2$ días de lluvia o menos?",
+        "difficulty": 900,
+        "topic": "Población, muestra y lectura de datos",
+        "subtopic": "tablas de frecuencia y gráficos",
+        "options": [
+            "$0{,}35$",
+            "$15$",
+            "$0{,}75$",
+            "$0{,}40$"
+        ],
+        "correct_option": "$0{,}75$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES10-31530eca9c",
+        "content": "Una tabla agrupa el peso, en gramos, de $40$ huevos de una granja: $[50,\\ 55)$: $6$; $[55,\\ 60)$: $14$; $[60,\\ 65)$: $15$; $[65,\\ 70)$: $5$. ¿Cuántos huevos pesan menos de $60$ g, y qué porcentaje del total son?",
+        "difficulty": 1000,
+        "topic": "Población, muestra y lectura de datos",
+        "subtopic": "tablas de frecuencia y gráficos",
+        "options": [
+            "$14$ huevos, el $35\\,\\%$",
+            "$20$ huevos, el $20\\,\\%$",
+            "$35$ huevos, el $87{,}5\\,\\%$",
+            "$20$ huevos, el $50\\,\\%$"
+        ],
+        "correct_option": "$20$ huevos, el $50\\,\\%$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES10-4943567a7f",
+        "content": "Un barrio quiere mostrar qué porcentaje de sus hogares cocina con gas, con electricidad y con leña. Juan propone un gráfico de líneas que una los tres porcentajes; Ana, un histograma. ¿Qué es correcto?",
+        "difficulty": 1100,
+        "topic": "Población, muestra y lectura de datos",
+        "subtopic": "tablas de frecuencia y gráficos",
+        "options": [
+            "Ninguno de los dos: son categorías sin orden ni intervalos; va un gráfico de barras o uno circular",
+            "Juan tiene razón: las líneas muestran cómo cambia el porcentaje de una cocina a la siguiente",
+            "Ana tiene razón: el histograma sirve para cualquier lista de porcentajes",
+            "Ninguno de los dos: va un diagrama de dispersión, porque hay porcentajes y tipos de cocina"
+        ],
+        "correct_option": "Ninguno de los dos: son categorías sin orden ni intervalos; va un gráfico de barras o uno circular",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-cd4cd0beb9",
+        "content": "Una papelería subió el precio de un cuaderno de $4\\,000$ a $5\\,000$ pesos. El aviso dice: «Subió solo un $20\\,\\%$». ¿Qué es correcto?",
+        "difficulty": 850,
+        "topic": "Población, muestra y lectura de datos",
+        "subtopic": "lectura crítica de estudios y gráficos",
+        "options": [
+            "El aviso acierta: $1\\,000$ sobre $5\\,000$ es el $20\\,\\%$",
+            "Subió un $25\\,\\%$: $1\\,000$ pesos sobre los $4\\,000$ que costaba antes",
+            "Subió un $1\\,\\%$: pasó de $4$ mil a $5$ mil, un mil más",
+            "Subió cerca de un $11\\,\\%$: $1\\,000$ sobre $9\\,000$, lo que suman los dos precios"
+        ],
+        "correct_option": "Subió un $25\\,\\%$: $1\\,000$ pesos sobre los $4\\,000$ que costaba antes",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-1c438fbcdc",
+        "content": "Un gráfico circular muestra cómo prefieren pasar el tiempo libre los $250$ socios de un club: deportes $40\\,\\%$, música $25\\,\\%$, lectura $20\\,\\%$ y otros $15\\,\\%$. ¿Qué es correcto?",
+        "difficulty": 850,
+        "topic": "Población, muestra y lectura de datos",
+        "subtopic": "lectura crítica de estudios y gráficos",
+        "options": [
+            "Deportes tiene $20$ socios más que lectura",
+            "Deportes tiene un $20\\,\\%$ más de socios que lectura",
+            "Deportes tiene $50$ socios más que lectura",
+            "Deportes tiene $100$ socios más que lectura"
+        ],
+        "correct_option": "Deportes tiene $50$ socios más que lectura",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES10-db4032cf70",
+        "content": "Un estudio con $5\\,000$ usuarios de una aplicación de idiomas encontró que quienes la usan más de $30$ minutos al día hablan mejor inglés que los demás. La empresa anuncia: «Usar la aplicación $30$ minutos al día mejora tu inglés». ¿Qué es correcto?",
+        "difficulty": 1200,
+        "topic": "Población, muestra y lectura de datos",
+        "subtopic": "lectura crítica de estudios y gráficos",
+        "options": [
+            "Lo muestra: con $5\\,000$ usuarios el resultado es confiable",
+            "Lo muestra, porque lo dice la empresa que hizo la aplicación y conoce sus datos",
+            "No lo muestra, porque un amigo la usa una hora diaria y todavía no habla inglés",
+            "El estudio no lo muestra: quienes ya saben más inglés pueden usarla más tiempo, y nadie fue asignado al azar a usarla o no"
+        ],
+        "correct_option": "El estudio no lo muestra: quienes ya saben más inglés pueden usarla más tiempo, y nadie fue asignado al azar a usarla o no",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-f26cff3678",
+        "content": "En $200$ días de registro, el bus de una ruta llegó tarde $30$ días. Con esos datos, ¿cuál es la mejor estimación de la probabilidad de que mañana llegue a tiempo?",
+        "difficulty": 900,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "probabilidad frecuencial y simulación",
+        "options": [
+            "$170$",
+            "$0{,}15$",
+            "$0{,}85$",
+            "$0{,}5$, porque o llega a tiempo o no"
+        ],
+        "correct_option": "$0{,}85$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-d5894086be",
+        "content": "Se simuló $100$ veces el lanzamiento de dos dados y la suma fue $7$ en $14$ lanzamientos. La probabilidad teórica de sumar $7$ es $\\tfrac{1}{6} \\approx 0{,}17$. ¿Qué es correcto?",
+        "difficulty": 1100,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "probabilidad frecuencial y simulación",
+        "options": [
+            "La simulación está mal: con $100$ lanzamientos tenía que salir $7$ unas $17$ veces exactas",
+            "La probabilidad de sumar $7$ es $\\tfrac{1}{11}$, porque hay $11$ sumas posibles",
+            "En los próximos lanzamientos el $7$ va a salir más, para compensar",
+            "$0{,}14$ es una estimación razonable: con $100$ repeticiones es normal apartarse un poco de $0{,}17$"
+        ],
+        "correct_option": "$0{,}14$ es una estimación razonable: con $100$ repeticiones es normal apartarse un poco de $0{,}17$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "ES10-8eba2b7906",
+        "content": "Un jugador nuevo de baloncesto encestó $4$ de sus primeros $5$ tiros libres. Un veterano del mismo equipo ha encestado $700$ de $1\\,000$. ¿Cuál de las dos estimaciones de la probabilidad de encestar un tiro libre es más confiable?",
+        "difficulty": 1000,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "probabilidad frecuencial y simulación",
+        "options": [
+            "La del veterano, $0{,}7$: se basa en $1\\,000$ tiros; con $5$ tiros la frecuencia cambia mucho de una racha a otra",
+            "La del nuevo, $0{,}8$, porque es mayor",
+            "Las dos por igual: una frecuencia relativa es la probabilidad exacta",
+            "La del nuevo: encestó $4$, así que su probabilidad es $4$"
+        ],
+        "correct_option": "La del veterano, $0{,}7$: se basa en $1\\,000$ tiros; con $5$ tiros la frecuencia cambia mucho de una racha a otra",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "ES10-6fe0f0df94",
+        "content": "De la casa al parque hay $3$ caminos, y del parque a la biblioteca hay $4$. ¿Cuántas rutas distintas hay de la casa a la biblioteca pasando por el parque?",
+        "difficulty": 900,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "conteo básico",
+        "options": [
+            "$7$",
+            "$12$",
+            "$15$",
+            "$81$"
+        ],
+        "correct_option": "$12$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "ES10-64ba1c42dc",
+        "content": "Un candado tiene $3$ ruedas, cada una con los dígitos del $0$ al $9$, y la clave puede repetir dígitos. ¿Cuántas claves distintas hay?",
+        "difficulty": 950,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "conteo básico",
+        "options": [
+            "$30$",
+            "$59\\,049$",
+            "$1\\,000$",
+            "$\\approx 167$, porque $123$ y $321$ son la misma clave"
+        ],
+        "correct_option": "$1\\,000$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "ES10-c177398cfc",
+        "content": "Lucía dice que con las cifras $0,\\ 1,\\ 2,\\ 3$ y $4$ se pueden formar $5 \\cdot 4 \\cdot 3 = 60$ números de tres cifras distintas. ¿Qué es correcto?",
+        "difficulty": 1150,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "conteo básico",
+        "options": [
+            "Tiene razón: son $60$",
+            "Se equivoca: son $5 + 4 + 3 = 12$",
+            "Se equivoca: son $10$, porque $123$ y $321$ usan las mismas cifras",
+            "Se equivoca: los que empiezan por $0$ no son de tres cifras; son $4 \\cdot 4 \\cdot 3 = 48$"
+        ],
+        "correct_option": "Se equivoca: los que empiezan por $0$ no son de tres cifras; son $4 \\cdot 4 \\cdot 3 = 48$",
+        "tags": [
+            "Argumentación"
+        ]
     }
 ]

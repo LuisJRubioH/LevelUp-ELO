@@ -1,6 +1,11 @@
 # Encargos del constructor
 
 El planeador decide y revisa; el constructor hace el trabajo largo y repetible con reglas fijas.
+
+**Desde el 2026-12-12 al constructor le quedan solo las imágenes de KatIA (encargo 11, al final de
+esta página).** Lo decidió la dueña: las preguntas que faltan las escribe el planeador. Los
+encargos de preguntas de abajo quedan como registro.
+
 Cada encargo trae su verificador: una entrega se acepta solo si el verificador **original** (el de
 esta carpeta, sin editar) dice `OK`.
 
@@ -13,7 +18,7 @@ esta carpeta, sin editar) dice `OK`.
 | 03 | [Preguntas nuevas para los tres temas que le faltan al banco de 10.° y 11.°](ENCARGO_03_temas_que_faltan_10_11.md) | **aceptado** (reales, oblicuángulos y cónicas, ya en el banco; [revisión](REVISION_ENTREGA_2.md)) | `check_encargo_03.py` |
 | 04 | [Olimpiada 10.° y 11.°: lo propio de la olimpiada](ENCARGO_04_olimpiada_10_11.md) | **terminado** ([revisión](REVISION_ENTREGA_3.md)) | `check_encargo_04.py` |
 | 05 | [Preguntas de gráfica para las lecciones de 10.° y 11.°](ENCARGO_05_graficas_10_11.md) | **aceptado** 2026-12-10 (44/44, [revisión](REVISION_ENTREGA_4.md)); esperan en su carpeta a las lecciones | `check_encargo_05.py` |
-| 06 | [Preguntas para los subtemas casi vacíos de 10.° y 11.° (prioridad 2 del mapa)](ENCARGO_06_prioridad_2_del_mapa_10_11.md) | **siguiente**: 51 preguntas en nueve subtemas | `check_encargo_06.py` |
+| 06 | [Preguntas para los subtemas casi vacíos de 10.° y 11.° (prioridad 2 del mapa)](ENCARGO_06_prioridad_2_del_mapa_10_11.md) | **aceptado** 2026-12-11 (51/51, ya en el banco; [revisión](REVISION_ENTREGA_6.md)) | `check_encargo_06.py` |
 | 07 | [Etiquetar la demanda de los ítems heredados de 10.° y 11.°](ENCARGO_07_demanda_de_los_heredados_10_11.md) | **aceptado** 2026-12-11 (204/204, las 14 dudas decididas; [revisión](REVISION_ENTREGA_5.md)); en el banco como etiqueta desde el 2026-12-11 (los generadores de `trigonometria` y `precalculo_calculo` la leen de `demanda_existentes.json`) | `check_encargo_07.py` |
 
 El 06 fue primero (**aceptado** 2026-12-11, 51/51 ya en el banco; [revisión](REVISION_ENTREGA_6.md)): son los subtemas que el mapa marca como prioridad 2 (procedimientos con cero o
@@ -32,13 +37,14 @@ heredados son casi todos rutina, sin preguntas de interpretación ni de argument
 | 08 | [Preguntas difíciles y que no son rutina en los subtemas heredados de 10.° (prioridad 3)](ENCARGO_08_dificiles_y_no_rutina_10.md) | **hecho** 2026-12-11 por el planeador (el constructor se quedó sin tokens): 28 preguntas, en el banco ([revisión](REVISION_ENTREGA_7.md)) | `check_encargo_08.py` |
 | 09 | [Preguntas que no son rutina en los subtemas heredados de 11.° (prioridad 3)](ENCARGO_09_dificiles_y_no_rutina_11.md) | **hecho** 2026-12-11 por el planeador: 30 preguntas, en el banco ([revisión](REVISION_ENTREGA_7.md)) | `check_encargo_09.py` |
 
-El 10 vuelve a ser tuyo y es de Estadística, los dos cursos abiertos el 2026-12-11: 21 de sus 29
-subtemas tienen 6 o 7 preguntas y 15 no tienen casi ninguna por debajo de 900. Pide 3 más en cada
-uno, con preguntas de entrada donde faltan.
+El 10 es de Estadística, los dos cursos abiertos el 2026-12-11: 21 de sus 29 subtemas tenían 6 o 7
+preguntas y 15 casi ninguna por debajo de 900. Pide 3 más en cada uno, con preguntas de entrada
+donde faltan. Lo escribió el planeador el 2026-12-12 (el constructor no lo había empezado: no hay
+rama `codex/` con archivos `profundidad_`).
 
 | # | Encargo | Estado | Verificador |
 |---|---|---|---|
-| 10 | [Más preguntas, y de entrada, en los subtemas cortos de Estadística 10.° y 11.°](ENCARGO_10_profundidad_estadistica_10_11.md) | **siguiente**: 63 preguntas en 21 subtemas, dos lotes (10.° y 11.°) | `check_encargo_10.py` |
+| 10 | [Más preguntas, y de entrada, en los subtemas cortos de Estadística 10.° y 11.°](ENCARGO_10_profundidad_estadistica_10_11.md) | **hecho** 2026-12-12 por el planeador: 63 preguntas, en el banco ([revisión](REVISION_ENTREGA_8.md)) | `check_encargo_10.py` |
 
 ## Cómo entregar
 
@@ -68,7 +74,7 @@ python -I Implementacion/encargos/check_encargo_03.py
 Sin `--final` revisa la forma de lo que haya, aunque sea un lote; con `--final` exige además las
 metas del encargo. Imprime `OK` o un error por línea, con el archivo y el número de la pregunta.
 
-## Encargos de imágenes (en Codex)
+## Encargos de imágenes (en Codex): lo que le queda al constructor
 
 Estos no son preguntas: se hacen con la herramienta de imágenes de Codex, adjuntando siempre la
 referencia de identidad de KatIA. Los prompts viven en `Implementacion/image-prompts/`.

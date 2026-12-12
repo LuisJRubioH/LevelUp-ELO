@@ -1,0 +1,143 @@
+{
+  "_nota": "Encargo 10 (profundidad de Estadística), escrito por el planeador el 2026-12-12 porque el constructor quedó solo con las imágenes de KatIA. Subtemas: conteo básico, probabilidad frecuencial y simulación",
+  "items": [
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Probabilidad y experimentos aleatorios",
+      "subtopic": "probabilidad frecuencial y simulación",
+      "content": "En $200$ días de registro, el bus de una ruta llegó tarde $30$ días. Con esos datos, ¿cuál es la mejor estimación de la probabilidad de que mañana llegue a tiempo?",
+      "options": [
+        "$170$",
+        "$0{,}15$",
+        "$0{,}85$",
+        "$0{,}5$, porque o llega a tiempo o no"
+      ],
+      "correct_option": "$0{,}85$",
+      "difficulty": 900,
+      "demanda": "rutina",
+      "distractores": {
+        "$170$": "frecuencia_absoluta_como_probabilidad",
+        "$0{,}15$": "frecuencia_del_complemento",
+        "$0{,}5$, porque o llega a tiempo o no": "equiprobabilidad_sin_razon"
+      },
+      "solucion": "Llegó a tiempo 200 − 30 = 170 días: frecuencia relativa 170/200 = 0,85. 170 es la frecuencia absoluta; 0,15 es la de llegar tarde; dos resultados posibles no tienen por qué ser igual de probables.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Probabilidad y experimentos aleatorios",
+      "subtopic": "probabilidad frecuencial y simulación",
+      "content": "Se simuló $100$ veces el lanzamiento de dos dados y la suma fue $7$ en $14$ lanzamientos. La probabilidad teórica de sumar $7$ es $\\tfrac{1}{6} \\approx 0{,}17$. ¿Qué es correcto?",
+      "options": [
+        "La simulación está mal: con $100$ lanzamientos tenía que salir $7$ unas $17$ veces exactas",
+        "La probabilidad de sumar $7$ es $\\tfrac{1}{11}$, porque hay $11$ sumas posibles",
+        "En los próximos lanzamientos el $7$ va a salir más, para compensar",
+        "$0{,}14$ es una estimación razonable: con $100$ repeticiones es normal apartarse un poco de $0{,}17$"
+      ],
+      "correct_option": "$0{,}14$ es una estimación razonable: con $100$ repeticiones es normal apartarse un poco de $0{,}17$",
+      "difficulty": 1100,
+      "demanda": "argumentacion",
+      "distractores": {
+        "La simulación está mal: con $100$ lanzamientos tenía que salir $7$ unas $17$ veces exactas": "ley_grandes_numeros_como_exactitud",
+        "La probabilidad de sumar $7$ es $\\tfrac{1}{11}$, porque hay $11$ sumas posibles": "equiprobabilidad_sin_razon",
+        "En los próximos lanzamientos el $7$ va a salir más, para compensar": "falacia_del_jugador"
+      },
+      "solucion": "La frecuencia relativa se acerca a la probabilidad cuando hay muchas repeticiones, pero no la iguala en ninguna: 14 de 100 es razonable. Las 11 sumas (2 a 12) no son igual de probables (el 7 sale de 6 formas de 36), y los dados no recuerdan lo anterior.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Probabilidad y experimentos aleatorios",
+      "subtopic": "probabilidad frecuencial y simulación",
+      "content": "Un jugador nuevo de baloncesto encestó $4$ de sus primeros $5$ tiros libres. Un veterano del mismo equipo ha encestado $700$ de $1\\,000$. ¿Cuál de las dos estimaciones de la probabilidad de encestar un tiro libre es más confiable?",
+      "options": [
+        "La del veterano, $0{,}7$: se basa en $1\\,000$ tiros; con $5$ tiros la frecuencia cambia mucho de una racha a otra",
+        "La del nuevo, $0{,}8$, porque es mayor",
+        "Las dos por igual: una frecuencia relativa es la probabilidad exacta",
+        "La del nuevo: encestó $4$, así que su probabilidad es $4$"
+      ],
+      "correct_option": "La del veterano, $0{,}7$: se basa en $1\\,000$ tiros; con $5$ tiros la frecuencia cambia mucho de una racha a otra",
+      "difficulty": 1000,
+      "demanda": "interpretacion",
+      "distractores": {
+        "La del nuevo, $0{,}8$, porque es mayor": "muestra_pequena_como_tendencia",
+        "Las dos por igual: una frecuencia relativa es la probabilidad exacta": "ley_grandes_numeros_como_exactitud",
+        "La del nuevo: encestó $4$, así que su probabilidad es $4$": "frecuencia_absoluta_como_probabilidad"
+      },
+      "solucion": "Ambas son frecuencias relativas (4/5 = 0,8 y 700/1 000 = 0,7), pero con 5 tiros un solo acierto más o menos mueve la estimación 0,2. Con 1 000 tiros la frecuencia es mucho más estable.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Probabilidad y experimentos aleatorios",
+      "subtopic": "conteo básico",
+      "content": "De la casa al parque hay $3$ caminos, y del parque a la biblioteca hay $4$. ¿Cuántas rutas distintas hay de la casa a la biblioteca pasando por el parque?",
+      "options": [
+        "$7$",
+        "$12$",
+        "$15$",
+        "$81$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 900,
+      "demanda": "rutina",
+      "distractores": {
+        "$7$": "suma_en_vez_de_multiplicar",
+        "$15$": "conteo_arbol_suma_ramas",
+        "$81$": "conteo_eleva_al_reves"
+      },
+      "solucion": "Cada uno de los 3 caminos se puede seguir con cualquiera de los 4: 3 · 4 = 12. En un árbol, 15 suma las 3 ramas del primer nivel y las 12 del segundo; 81 es 3⁴.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Probabilidad y experimentos aleatorios",
+      "subtopic": "conteo básico",
+      "content": "Un candado tiene $3$ ruedas, cada una con los dígitos del $0$ al $9$, y la clave puede repetir dígitos. ¿Cuántas claves distintas hay?",
+      "options": [
+        "$30$",
+        "$59\\,049$",
+        "$1\\,000$",
+        "$\\approx 167$, porque $123$ y $321$ son la misma clave"
+      ],
+      "correct_option": "$1\\,000$",
+      "difficulty": 950,
+      "demanda": "modelacion",
+      "distractores": {
+        "$30$": "suma_en_vez_de_multiplicar",
+        "$59\\,049$": "conteo_eleva_al_reves",
+        "$\\approx 167$, porque $123$ y $321$ son la misma clave": "conteo_cuenta_dos_veces_el_mismo_caso"
+      },
+      "solucion": "Cada rueda tiene 10 opciones y se pueden repetir: 10 · 10 · 10 = 10³ = 1 000. 30 suma las ruedas; 3¹⁰ = 59 049 pone las elecciones de base; en un candado 123 y 321 son claves distintas.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Probabilidad y experimentos aleatorios",
+      "subtopic": "conteo básico",
+      "content": "Lucía dice que con las cifras $0,\\ 1,\\ 2,\\ 3$ y $4$ se pueden formar $5 \\cdot 4 \\cdot 3 = 60$ números de tres cifras distintas. ¿Qué es correcto?",
+      "options": [
+        "Tiene razón: son $60$",
+        "Se equivoca: son $5 + 4 + 3 = 12$",
+        "Se equivoca: son $10$, porque $123$ y $321$ usan las mismas cifras",
+        "Se equivoca: los que empiezan por $0$ no son de tres cifras; son $4 \\cdot 4 \\cdot 3 = 48$"
+      ],
+      "correct_option": "Se equivoca: los que empiezan por $0$ no son de tres cifras; son $4 \\cdot 4 \\cdot 3 = 48$",
+      "difficulty": 1150,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: son $60$": "conteo_olvida_la_restriccion",
+        "Se equivoca: son $5 + 4 + 3 = 12$": "suma_en_vez_de_multiplicar",
+        "Se equivoca: son $10$, porque $123$ y $321$ usan las mismas cifras": "conteo_cuenta_dos_veces_el_mismo_caso"
+      },
+      "solucion": "La primera cifra no puede ser 0: 4 opciones. La segunda, cualquiera de las 4 que quedan (ahora sí el 0): 4. La tercera, 3. Total 48. Los 60 de Lucía incluyen 12 «números» como 012. Y 123 y 321 son números distintos.",
+      "fuente": "propia"
+    }
+  ]
+}
