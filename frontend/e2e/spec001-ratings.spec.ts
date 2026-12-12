@@ -255,9 +255,11 @@ test.describe("Spec 001 · calificaciones en pantalla", () => {
       await expect(hub).not.toContainText("1068");
       await expect(hub).not.toContainText("Bronce");
       const limites = page.locator(".dx-theme").filter({ hasText: "Límites" });
-      await expect(limites.locator(".dx-tag")).toHaveText("Brecha");
-      await expect(limites.locator(".dx-outcome")).toHaveText(c.outcomes[0] === "kept" ? "Conservado" : "Inicializado");
-      // FR-020d (US3-AS9): a one-question topic reads «Pocos datos», with the note, never «Brecha».
+      await expect(limites.locator(".dx-tag")).toHaveText("Por reforzar");
+      // FR-020c: only a mixed outcome marks the kept topics; the message already says the rest.
+      if (c.summary === "mixed") await expect(limites.locator(".dx-outcome")).toHaveText("Ya practicado");
+      else await expect(page.locator(".dx-outcome")).toHaveCount(0);
+      // FR-020d (US3-AS9): a one-question topic reads «Pocos datos», with the note, never «Por reforzar».
       const integrales = page.locator(".dx-theme").filter({ hasText: "Integrales" });
       await expect(integrales.locator(".dx-tag")).toHaveText("Pocos datos");
       await expect(page.locator(".dx-themes-note")).toContainText("una sola pregunta");

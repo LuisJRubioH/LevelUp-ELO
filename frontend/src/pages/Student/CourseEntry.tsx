@@ -181,16 +181,17 @@ function Diagnostic({
 }
 
 /* ── bifurcación / resultado ─────────────────────────────────────────────── */
-// Spec 001 FR-020b: the diagnostic's own breakdown — strengths, intermediate, gaps; FR-020d: a topic
-// with fewer than two questions is not rated.
+// Spec 001 FR-020b: the diagnostic's own breakdown, in the student's words (owner, 2026-12-12);
+// FR-020d: a topic with fewer than two questions is not rated.
 const STATUS_LABEL: Record<string, string> = {
-  strong: "Fortaleza",
-  mid: "Intermedio",
-  gap: "Brecha",
+  strong: "Lo dominas",
+  mid: "Vas bien",
+  gap: "Por reforzar",
   insufficient: "Pocos datos",
 };
-// Spec 001 FR-020c: what this diagnostic did to each topic, and the message of the outcome.
-const OUTCOME_LABEL: Record<string, string> = { initialized: "Inicializado", kept: "Conservado" };
+// Spec 001 FR-020c: the message of the outcome; only a mixed outcome marks, per topic, the ones whose
+// rating was kept because the student had already practised them.
+const KEPT_MARK = "Ya practicado";
 const OUTCOME_MESSAGE: Record<string, string> = {
   initialized: "Esta es tu valoración inicial.",
   kept: "Tu valoración se mantiene. Este diagnóstico te ayuda a identificar qué reforzar.",
@@ -256,7 +257,9 @@ function CourseHub({
                   {t.topic}
                   <span>
                     {t.correct}/{t.total} correctas
-                    {t.outcome && <em className={"dx-outcome " + t.outcome}>{OUTCOME_LABEL[t.outcome]}</em>}
+                    {result.outcome_summary === "mixed" && t.outcome === "kept" && (
+                      <em className="dx-outcome kept">{KEPT_MARK}</em>
+                    )}
                   </span>
                 </div>
                 <span className={"dx-tag " + t.status}>{STATUS_LABEL[t.status] ?? t.status}</span>
