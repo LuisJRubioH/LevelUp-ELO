@@ -101,11 +101,11 @@
       "content": "Una fábrica de galletas informa: peso medio $30$ g y desviación estándar $2$ g. ¿Qué es correcto?",
       "options": [
         "Ninguna galleta pesa menos de $28$ g ni más de $32$ g",
-        "Los pesos se apartan de $30$ g unos $2$ g en promedio; algunas galletas pueden apartarse más",
+        "Lo típico es que un peso se aparte de $30$ g unos $2$ g; algunas galletas pueden apartarse más",
         "Todas las galletas pesan $30$ g y la balanza se equivoca siempre en $2$ g",
         "La mayoría de las galletas pesa $32$ g, porque $30 + 2 = 32$"
       ],
-      "correct_option": "Los pesos se apartan de $30$ g unos $2$ g en promedio; algunas galletas pueden apartarse más",
+      "correct_option": "Lo típico es que un peso se aparte de $30$ g unos $2$ g; algunas galletas pueden apartarse más",
       "difficulty": 950,
       "demanda": "interpretacion",
       "distractores": {
