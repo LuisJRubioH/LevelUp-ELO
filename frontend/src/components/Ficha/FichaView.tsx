@@ -19,13 +19,38 @@ import "./FichaView.css";
 // pesos, no un delimitador: `$\$1000$` es una sola fórmula (Estadística E10.C3, E11.P3).
 const MARKS = /((?<!\\)\$(?:\\\$|[^$])+?(?<!\\)\$|\*\*[^*]+\*\*|\*[^*\s][^*]*\*)/g;
 
+// Puntuación que toca una fórmula: la que la cierra («$x$.», «$x$»)…) y la que la abre («$x$»,
+// ($x$). Va dentro de la fórmula, como texto, para que KaTeX no la separe de ella: si no, en el
+// celular el punto o la comilla quedan solos en su propio renglón.
+const TRAIL = /^[.,;:)»]+/;
+const LEAD = /[«(]+$/;
+const asText = (punct: string) => (punct ? `\\text{${punct}}` : "");
+
 /** Texto con negrita, cursiva y matemática en línea. */
 export function InlineText({ text }: { text: string }) {
   const parts = text.split(MARKS).filter(Boolean);
+  const isMath = (p: string | undefined) => p !== undefined && p.startsWith("$");
+  parts.forEach((part, i) => {
+    if (!isMath(part)) return;
+    let lead = "";
+    let trail = "";
+    const next = parts[i + 1];
+    if (next !== undefined && !isMath(next) && !next.startsWith("*")) {
+      trail = next.match(TRAIL)?.[0] ?? "";
+      parts[i + 1] = next.slice(trail.length);
+    }
+    const prev = parts[i - 1];
+    if (prev !== undefined && !isMath(prev) && !prev.endsWith("*")) {
+      lead = prev.match(LEAD)?.[0] ?? "";
+      parts[i - 1] = prev.slice(0, prev.length - lead.length);
+    }
+    if (lead || trail) parts[i] = `$${asText(lead)}${part.slice(1, -1)}${asText(trail)}$`;
+  });
   return (
     <>
       {parts.map((part, i): ReactNode => {
-        if (part.startsWith("$")) return <MathText key={i} text={part} />;
+        if (!part) return null;
+        if (isMath(part)) return <MathText key={i} text={part} />;
         if (part.startsWith("**") && part.endsWith("**"))
           return <strong key={i}><InlineText text={part.slice(2, -2)} /></strong>;
         if (part.startsWith("*") && part.endsWith("*") && part.length > 2)
