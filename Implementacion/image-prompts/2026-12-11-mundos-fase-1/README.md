@@ -1,0 +1,28 @@
+# KatIA: approved-world continuation, phase 1
+
+The owner approved the three world-cover pilots at commit `5ee1aee` in this chat and requested the next images. The approved covers remain in `../2026-12-11-prueba-mundos/`; they supply wardrobe and ordinary medium-build continuity, alongside the original canonical identity reference attached to every generation.
+
+This folder holds native PNG review assets and their exact prompts. No application asset or wiring is changed. The planner can review and publish the selected art separately. The approved phase contains 23 images: three covers already delivered and the 20 additional assets listed below. The nine later entry-lesson header prompts are outside this first approved phase.
+
+## Owner's continuity decisions
+
+- Preserve the original adult feline face and standard body proportions: neither slimmed nor enlarged.
+- Women's period dresses in all three worlds; do not use the older masculine coat/doublet wardrobe.
+- No spectacles on the statistics character, including on the head.
+- Teal ocular at viewer left, natural green eye at viewer right, mechanical arm at viewer right in frontal views, fully mechanical through articulated fingers.
+- Always attach `referencias/katia-primer-plano-enteros.png`; a generated cover is an additional continuity reference, never the sole identity reference.
+
+## Delivery progress
+
+| Group | Planned | Saved |
+|---|---:|---:|
+| Trigonometry 10 | 4 | 4 |
+| Precalculus 11 | 6 | 0 |
+| Statistics 10/11 | 8 | 0 |
+| Shared reactions | 2 | 0 |
+
+## First batch review
+
+All four trigonometry scenes were visually inspected for identity, wardrobe, standard build, mechanical laterality/fingers, scene, readable text and header framing. The logbook cabin was regenerated to replace masonry with a wooden caravel cabin; the orbit was regenerated so the pins are inside the oval and the string is tensioned by a pencil. Exact selected prompts and attempt counts are beside each PNG. These are narrative illustrations, not scale diagrams for extracting measurements.
+
+Generation uses the built-in image tool. Native landscape outputs are preserved without cropping, resizing or pixel editing; PNG headers and sizes are verified before saving. The original encargo-11 checker still verifies only the three approved pilots, not these 20 continuation assets.
