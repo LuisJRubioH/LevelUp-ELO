@@ -2,7 +2,7 @@
 
 El planeador decide y revisa; el constructor hace el trabajo largo y repetible con reglas fijas.
 
-**Desde el 2026-12-12 al constructor le quedan solo las imágenes de KatIA (encargo 11, al final de
+**Desde el 2026-12-12 al constructor le quedan solo las imágenes (encargos 11 y 12, al final de
 esta página).** Lo decidió la dueña: las preguntas que faltan las escribe el planeador. Los
 encargos de preguntas de abajo quedan como registro.
 
@@ -82,3 +82,4 @@ referencia de identidad de KatIA. Los prompts viven en `Implementacion/image-pro
 | # | Encargo | Estado | Verificador |
 |---|---|---|---|
 | 11 | [Una imagen de prueba de KatIA por mundo nuevo (10.°, 11.° y Estadística)](ENCARGO_11_imagen_de_prueba_katia_10_11.md) | **siguiente**: 3 portadas. Con ellas la dueña aprueba el vestuario y el parecido antes de las 23 de la fase 1 | `check_encargo_11.py` |
+| 12 | [Fondos nuevos para el mapa del curso (uno por mundo y uno general)](ENCARGO_12_fondos_del_mapa.md) | **después del 11**: 8 fondos (4 × oscuro y claro), vistos desde arriba y con el centro tranquilo. Pedido por la dueña el 2026-12-12 | `check_encargo_12.py` |
