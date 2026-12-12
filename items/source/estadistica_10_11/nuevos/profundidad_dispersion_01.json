@@ -1,0 +1,212 @@
+{
+  "_nota": "Encargo 10 (profundidad de Estadística), escrito por el planeador el 2026-12-12 porque el constructor quedó solo con las imágenes de KatIA. Subtemas: comparar distribuciones, cuartiles, percentiles y diagrama de caja, rango, varianza y desviación estándar",
+  "items": [
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Posición y dispersión",
+      "subtopic": "cuartiles, percentiles y diagrama de caja",
+      "content": "Un diagrama de caja resume las edades de los $80$ asistentes a un concierto: mínimo $15$, $Q_1 = 19$, mediana $23$, $Q_3 = 31$ y máximo $58$. ¿Qué parte de los asistentes tiene más de $31$ años?",
+      "options": [
+        "Más de la mitad, porque de $31$ a $58$ es el tramo más largo del diagrama",
+        "Una cuarta parte, unos $20$ asistentes",
+        "Tres cuartas partes, unos $60$ asistentes",
+        "La mitad, unos $40$, porque en $31$ termina la caja"
+      ],
+      "correct_option": "Una cuarta parte, unos $20$ asistentes",
+      "difficulty": 850,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Más de la mitad, porque de $31$ a $58$ es el tramo más largo del diagrama": "caja_longitud_como_cantidad",
+        "Tres cuartas partes, unos $60$ asistentes": "percentil_cuenta_los_de_abajo",
+        "La mitad, unos $40$, porque en $31$ termina la caja": "caja_mitad_mal_ubicada"
+      },
+      "solucion": "Por encima de Q3 queda el 25 % de los datos: 80/4 = 20 asistentes. Que el bigote de 31 a 58 sea largo dice que esas edades están muy repartidas, no que haya más personas.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Posición y dispersión",
+      "subtopic": "cuartiles, percentiles y diagrama de caja",
+      "content": "En un concurso de ortografía con $50$ participantes, Iván quedó en el percentil $90$. Él dice: «Entonces $90$ participantes quedaron por debajo de mí». ¿Qué es correcto?",
+      "options": [
+        "Tiene razón: el percentil dice cuántas personas quedaron debajo",
+        "Se equivoca: por encima de él quedaron $10$ participantes, porque $100 - 90 = 10$",
+        "Se equivoca: quedó por encima de cerca del $90\\,\\%$ de los participantes, unos $45$ de los $50$",
+        "Se equivoca: el percentil $90$ quiere decir que acertó el $90\\,\\%$ de las palabras"
+      ],
+      "correct_option": "Se equivoca: quedó por encima de cerca del $90\\,\\%$ de los participantes, unos $45$ de los $50$",
+      "difficulty": 1100,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: el percentil dice cuántas personas quedaron debajo": "percentil_como_cantidad_de_personas",
+        "Se equivoca: por encima de él quedaron $10$ participantes, porque $100 - 90 = 10$": "percentil_resta_de_100_datos",
+        "Se equivoca: el percentil $90$ quiere decir que acertó el $90\\,\\%$ de las palabras": "percentil_como_porcentaje_de_aciertos"
+      },
+      "solucion": "El percentil es un porcentaje de los participantes, no una cantidad de personas: el 90 % de 50 es 45, y por encima quedan unos 5 (el 10 % de 50, no 10). Tampoco habla de aciertos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Posición y dispersión",
+      "subtopic": "cuartiles, percentiles y diagrama de caja",
+      "content": "Los tiempos, en segundos, de $11$ nadadores ordenados son $28,\\ 29,\\ 31,\\ 31,\\ 32,\\ 34,\\ 35,\\ 37,\\ 38,\\ 40,\\ 45$. Con el método de las mitades (sin incluir la mediana en ninguna mitad), ¿cuál es el rango intercuartílico $Q_3 - Q_1$?",
+      "options": [
+        "$6$ s",
+        "$3$ s",
+        "$9$ s",
+        "$7$ s"
+      ],
+      "correct_option": "$7$ s",
+      "difficulty": 950,
+      "demanda": "rutina",
+      "distractores": {
+        "$6$ s": "cuartil_da_la_posicion_no_el_valor",
+        "$3$ s": "cuartil_confunde_con_mediana",
+        "$9$ s": "cuartil_elige_dato_vecino"
+      },
+      "solucion": "Mediana: el 6.º dato, 34. Mitad inferior 28, 29, 31, 31, 32: Q1 = 31. Mitad superior 35, 37, 38, 40, 45: Q3 = 38. Q3 − Q1 = 7. Las posiciones 9 y 3 dan 6; 34 − 31 = 3 usa la mediana como Q3; 40 − 31 = 9 toma un dato vecino.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Posición y dispersión",
+      "subtopic": "rango, varianza y desviación estándar",
+      "content": "Los pesos de cuatro gatos son $3,\\ 4,\\ 6$ y $7$ kg. Con la desviación estándar como raíz del promedio de los cuadrados de las diferencias respecto a la media, ¿cuánto vale?",
+      "options": [
+        "$\\sqrt{2{,}5} \\approx 1{,}58$ kg",
+        "$2{,}5$ kg",
+        "$1{,}5$ kg",
+        "$\\approx 1{,}83$ kg"
+      ],
+      "correct_option": "$\\sqrt{2{,}5} \\approx 1{,}58$ kg",
+      "difficulty": 880,
+      "demanda": "rutina",
+      "distractores": {
+        "$2{,}5$ kg": "desviacion_olvida_la_raiz",
+        "$1{,}5$ kg": "desviacion_usa_valor_absoluto_medio",
+        "$\\approx 1{,}83$ kg": "varianza_divide_por_n_menos_1"
+      },
+      "solucion": "Media 20/4 = 5. Diferencias −2, −1, 1, 2; cuadrados 4, 1, 1, 4; promedio 10/4 = 2,5; raíz ≈ 1,58. Sin la raíz queda 2,5; el promedio de las diferencias sin signo es 6/4 = 1,5; dividir entre 3 da √(10/3) ≈ 1,83.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Posición y dispersión",
+      "subtopic": "rango, varianza y desviación estándar",
+      "content": "Una fábrica de galletas informa: peso medio $30$ g y desviación estándar $2$ g. ¿Qué es correcto?",
+      "options": [
+        "Ninguna galleta pesa menos de $28$ g ni más de $32$ g",
+        "Los pesos se apartan de $30$ g unos $2$ g en promedio; algunas galletas pueden apartarse más",
+        "Todas las galletas pesan $30$ g y la balanza se equivoca siempre en $2$ g",
+        "La mayoría de las galletas pesa $32$ g, porque $30 + 2 = 32$"
+      ],
+      "correct_option": "Los pesos se apartan de $30$ g unos $2$ g en promedio; algunas galletas pueden apartarse más",
+      "difficulty": 950,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Ninguna galleta pesa menos de $28$ g ni más de $32$ g": "desviacion_como_cota_maxima",
+        "Todas las galletas pesan $30$ g y la balanza se equivoca siempre en $2$ g": "desviacion_como_error_fijo",
+        "La mayoría de las galletas pesa $32$ g, porque $30 + 2 = 32$": "dispersion_como_nivel"
+      },
+      "solucion": "La desviación estándar mide cuánto se alejan los datos de la media, como una distancia típica. No es un tope (puede haber galletas a 3 o 4 g de 30), ni un error de la balanza, ni un nuevo centro.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Posición y dispersión",
+      "subtopic": "rango, varianza y desviación estándar",
+      "content": "Ana estudió $2,\\ 4,\\ 6$ y $8$ horas en cuatro días. Para medir qué tanto varían, suma las diferencias con la media: $(-3) + (-1) + 1 + 3 = 0$, y concluye: «Mis horas no varían nada». ¿Qué es correcto?",
+      "options": [
+        "Tiene razón: si las diferencias suman $0$, todos los datos son iguales a la media",
+        "Se equivoca: la varianza es $20$, la suma de los cuadrados de las diferencias",
+        "Se equivoca: las diferencias con la media siempre suman $0$; elevadas al cuadrado y promediadas dan la varianza, $5$",
+        "Se equivoca: la dispersión es $3$, el rango dividido entre dos"
+      ],
+      "correct_option": "Se equivoca: las diferencias con la media siempre suman $0$; elevadas al cuadrado y promediadas dan la varianza, $5$",
+      "difficulty": 1150,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: si las diferencias suman $0$, todos los datos son iguales a la media": "varianza_suma_desviaciones_sin_cuadrar",
+        "Se equivoca: la varianza es $20$, la suma de los cuadrados de las diferencias": "varianza_olvida_dividir",
+        "Se equivoca: la dispersión es $3$, el rango dividido entre dos": "rango_divide_entre_dos"
+      },
+      "solucion": "Media 5. Las diferencias positivas y negativas se cancelan siempre, varíen o no los datos. Cuadrados 9, 1, 1, 9: suman 20 y su promedio es 20/4 = 5. El rango es 6; su mitad no es una medida de dispersión.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Posición y dispersión",
+      "subtopic": "comparar distribuciones",
+      "content": "Los tiempos, en segundos, de dos atletas en cinco carreras de $100$ m fueron: Leo $13,\\ 13,\\ 14,\\ 15,\\ 15$ y Rafa $11,\\ 12,\\ 14,\\ 16,\\ 17$. Los dos tienen media $14$ s. ¿Quién es más parejo?",
+      "options": [
+        "Rafa, porque logró el mejor tiempo, $11$ s",
+        "Son igual de parejos: tienen la misma media",
+        "Rafa: sus tiempos están más separados, y eso lo hace más constante",
+        "Leo: sus tiempos están más cerca de $14$ s"
+      ],
+      "correct_option": "Leo: sus tiempos están más cerca de $14$ s",
+      "difficulty": 800,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Rafa, porque logró el mejor tiempo, $11$ s": "compara_por_el_maximo",
+        "Son igual de parejos: tienen la misma media": "misma_media_misma_distribucion",
+        "Rafa: sus tiempos están más separados, y eso lo hace más constante": "dispersion_mayor_como_mas_constante"
+      },
+      "solucion": "Leo se aparta de 14 a lo sumo 1 s; Rafa hasta 3 s. Con la misma media, el más parejo es el de menos dispersión: Leo. El mejor tiempo es un solo dato.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Posición y dispersión",
+      "subtopic": "comparar distribuciones",
+      "content": "Dos máquinas llenan bolsas de $1\\,000$ g de arroz. La máquina A tiene media $1\\,001$ g y desviación estándar $5$ g; la B, media $1\\,000$ g y desviación $20$ g. ¿Cuál llena las bolsas de manera más pareja?",
+      "options": [
+        "La A: sus bolsas se apartan mucho menos de $1\\,000$ g, aunque su media sea $1$ g mayor",
+        "La B, porque su media es justo $1\\,000$ g",
+        "La B, porque una desviación mayor indica bolsas más llenas",
+        "La A, porque ninguna de sus bolsas se aparta más de $5$ g"
+      ],
+      "correct_option": "La A: sus bolsas se apartan mucho menos de $1\\,000$ g, aunque su media sea $1$ g mayor",
+      "difficulty": 870,
+      "demanda": "interpretacion",
+      "distractores": {
+        "La B, porque su media es justo $1\\,000$ g": "compara_solo_el_centro",
+        "La B, porque una desviación mayor indica bolsas más llenas": "dispersion_como_nivel",
+        "La A, porque ninguna de sus bolsas se aparta más de $5$ g": "desviacion_como_cota_maxima"
+      },
+      "solucion": "Ser parejo es tener poca dispersión: 5 g contra 20 g. Un gramo de diferencia en la media importa poco frente a bolsas que en B suelen alejarse 20 g. La desviación no es un tope: alguna bolsa de A puede alejarse más de 5 g.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Posición y dispersión",
+      "subtopic": "comparar distribuciones",
+      "content": "Se sembraron dos variedades de maíz en $8$ parcelas cada una. Variedad A: mediana $5{,}2$ t/ha y rango intercuartílico $0{,}4$ t/ha. Variedad B: mediana $5{,}0$ t/ha y rango intercuartílico $1{,}6$ t/ha, con la parcela más productiva de todas ($7{,}1$ t/ha). Un agricultor dice: «Sembraré B, porque dio la mejor parcela». ¿Qué es correcto?",
+      "options": [
+        "Tiene razón: B llegó a $7{,}1$ t/ha, más que cualquier parcela de A",
+        "Ese dato no basta: A rinde más en la parcela típica y varía mucho menos; el máximo de B es una sola parcela",
+        "Da igual: las dos medianas son casi iguales",
+        "Tiene razón: un rango intercuartílico mayor indica que B rinde más"
+      ],
+      "correct_option": "Ese dato no basta: A rinde más en la parcela típica y varía mucho menos; el máximo de B es una sola parcela",
+      "difficulty": 1150,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: B llegó a $7{,}1$ t/ha, más que cualquier parcela de A": "compara_por_el_maximo",
+        "Da igual: las dos medianas son casi iguales": "compara_solo_el_centro",
+        "Tiene razón: un rango intercuartílico mayor indica que B rinde más": "dispersion_mayor_como_ventaja"
+      },
+      "solucion": "Para decidir importan el centro y la dispersión: A tiene mayor mediana (5,2 contra 5,0) y su mitad central cabe en 0,4 t/ha, contra 1,6 de B. B es menos segura: tan pronto da mucho como poco. Un máximo es un solo caso.",
+      "fuente": "propia"
+    }
+  ]
+}

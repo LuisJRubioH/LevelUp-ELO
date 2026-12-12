@@ -1,0 +1,212 @@
+{
+  "_nota": "Encargo 10 (profundidad de Estadística), escrito por el planeador el 2026-12-12 porque el constructor quedó solo con las imágenes de KatIA. Subtemas: carácter relativo de las medidas, media ponderada y datos agrupados, media, mediana y moda",
+  "items": [
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Medidas de tendencia central",
+      "subtopic": "media, mediana y moda",
+      "content": "En una semana, una cafetería vendió estas empanadas por día: $30,\\ 25,\\ 45,\\ 25,\\ 35,\\ 25,\\ 30$. ¿Cuál es la mediana?",
+      "options": [
+        "$30$",
+        "$25$",
+        "$3$",
+        "$\\approx 30{,}7$"
+      ],
+      "correct_option": "$30$",
+      "difficulty": 750,
+      "demanda": "rutina",
+      "distractores": {
+        "$25$": "mediana_sin_ordenar",
+        "$3$": "mediana_da_una_frecuencia",
+        "$\\approx 30{,}7$": "mediana_calcula_la_media"
+      },
+      "solucion": "Ordenados: 25, 25, 25, 30, 30, 35, 45. Son 7 datos: la mediana es el cuarto, 30. Sin ordenar, el cuarto es 25; 3 es cuántas veces aparece el 25; 215/7 ≈ 30,7 es la media.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Medidas de tendencia central",
+      "subtopic": "media, mediana y moda",
+      "content": "En $15$ partidos, un equipo de fútbol marcó $0$ goles en $4$ partidos, $1$ gol en $6$, $2$ goles en $3$ y $3$ goles en $2$. ¿Cuáles son la moda y la mediana de los goles por partido?",
+      "options": [
+        "Moda $6$; mediana $1$",
+        "Moda $1$; mediana $1$",
+        "Moda $1$; mediana $1{,}5$",
+        "Moda $1$; mediana $3{,}5$"
+      ],
+      "correct_option": "Moda $1$; mediana $1$",
+      "difficulty": 950,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Moda $6$; mediana $1$": "moda_como_frecuencia",
+        "Moda $1$; mediana $1{,}5$": "mediana_promedia_valores_de_la_tabla",
+        "Moda $1$; mediana $3{,}5$": "mediana_da_una_frecuencia"
+      },
+      "solucion": "El valor más repetido es 1 gol (6 partidos). Ordenados, el dato del medio es el 8.º: los 4 primeros son 0 y del 5.º al 10.º son 1, así que el 8.º es 1. El 1,5 promedia 0, 1, 2 y 3; el 3,5 es la mediana de las frecuencias.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Medidas de tendencia central",
+      "subtopic": "media, mediana y moda",
+      "content": "Siete amigos anotaron cuántos kilómetros caminaron el domingo: $2,\\ 3,\\ 3,\\ 5,\\ 6,\\ 8$ y un dato que se borró. Se sabe que la media es $5$ y la mediana también es $5$. ¿Cuál es el dato borrado?",
+      "options": [
+        "$3$",
+        "$27$",
+        "$8$",
+        "$5$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 1150,
+      "demanda": "modelacion",
+      "distractores": {
+        "$3$": "media_divide_por_n_menos_1",
+        "$27$": "habito_se_detiene_en_un_paso_intermedio",
+        "$5$": "mediana_calcula_la_media"
+      },
+      "solucion": "Si la media de 7 datos es 5, suman 35. Los seis conocidos suman 27: falta 35 − 27 = 8. Con el 8, ordenados: 2, 3, 3, 5, 6, 8, 8, y la mediana es 5 ✓. Con 6 datos (5 · 6 = 30) saldría 3; 27 es la suma de los conocidos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Medidas de tendencia central",
+      "subtopic": "media ponderada y datos agrupados",
+      "content": "En una aplicación, $10$ personas le pusieron a un restaurante un promedio de $3$ estrellas y otras $30$ personas un promedio de $4$ estrellas. ¿Cuál es el promedio de las $40$ calificaciones?",
+      "options": [
+        "$3{,}5$ estrellas",
+        "$3{,}25$ estrellas",
+        "$150$ estrellas",
+        "$3{,}75$ estrellas"
+      ],
+      "correct_option": "$3{,}75$ estrellas",
+      "difficulty": 780,
+      "demanda": "rutina",
+      "distractores": {
+        "$3{,}5$ estrellas": "media_ponderada_sin_pesos",
+        "$3{,}25$ estrellas": "ponderada_cruza_pesos",
+        "$150$ estrellas": "habito_se_detiene_en_un_paso_intermedio"
+      },
+      "solucion": "(10 · 3 + 30 · 4)/40 = 150/40 = 3,75: queda más cerca de 4 porque hay más calificaciones de 4. El 3,5 no pesa los grupos; 3,25 cruza los pesos (10 · 4 + 30 · 3); 150 es la suma sin dividir.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Medidas de tendencia central",
+      "subtopic": "media ponderada y datos agrupados",
+      "content": "Una tienda mezcla $3$ kg de café de $20\\,000$ pesos el kilo con $1$ kg de café de $40\\,000$ pesos el kilo. Si quiere que la mezcla le salga al mismo costo, ¿a cuánto le sale cada kilo de mezcla?",
+      "options": [
+        "$25\\,000$ pesos",
+        "$30\\,000$ pesos",
+        "$35\\,000$ pesos",
+        "$100\\,000$ pesos"
+      ],
+      "correct_option": "$25\\,000$ pesos",
+      "difficulty": 860,
+      "demanda": "modelacion",
+      "distractores": {
+        "$30\\,000$ pesos": "media_ponderada_sin_pesos",
+        "$35\\,000$ pesos": "ponderada_cruza_pesos",
+        "$100\\,000$ pesos": "habito_se_detiene_en_un_paso_intermedio"
+      },
+      "solucion": "La mezcla cuesta 3 · 20 000 + 1 · 40 000 = 100 000 pesos y pesa 4 kg: 100 000/4 = 25 000 por kilo. El promedio simple de los precios da 30 000; cruzar los pesos, 35 000; 100 000 es el costo total.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Medidas de tendencia central",
+      "subtopic": "media ponderada y datos agrupados",
+      "content": "En una materia, un quiz vale el $10\\,\\%$ y el examen final el $90\\,\\%$. Lina sacó $2{,}0$ en el quiz y $4{,}5$ en el examen. Dice: «Mi nota es $3{,}25$, el promedio de las dos». ¿Qué es correcto?",
+      "options": [
+        "Tiene razón: su nota es $3{,}25$",
+        "Se equivoca: su nota es $0{,}1 \\cdot 2{,}0 + 0{,}9 \\cdot 4{,}5 = 4{,}25$",
+        "Se equivoca: su nota es $0{,}9 \\cdot 2{,}0 + 0{,}1 \\cdot 4{,}5 = 2{,}25$",
+        "Se equivoca: su nota es $10 \\cdot 2{,}0 + 90 \\cdot 4{,}5 = 425$"
+      ],
+      "correct_option": "Se equivoca: su nota es $0{,}1 \\cdot 2{,}0 + 0{,}9 \\cdot 4{,}5 = 4{,}25$",
+      "difficulty": 1100,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: su nota es $3{,}25$": "media_ponderada_sin_pesos",
+        "Se equivoca: su nota es $0{,}9 \\cdot 2{,}0 + 0{,}1 \\cdot 4{,}5 = 2{,}25$": "ponderada_cruza_pesos",
+        "Se equivoca: su nota es $10 \\cdot 2{,}0 + 90 \\cdot 4{,}5 = 425$": "ponderada_olvida_dividir_por_100"
+      },
+      "solucion": "Cada nota pesa según su porcentaje: 0,1 · 2,0 + 0,9 · 4,5 = 0,2 + 4,05 = 4,25. El promedio simple da a las dos el mismo peso; cruzar los pesos da 2,25; sin dividir por 100 sale 425.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Medidas de tendencia central",
+      "subtopic": "carácter relativo de las medidas",
+      "content": "Los precios de cinco casas de una cuadra, en millones de pesos, son $200,\\ 210,\\ 220,\\ 230$ y $1\\,140$. ¿Qué medida describe mejor el precio de una casa típica de la cuadra?",
+      "options": [
+        "La media, $400$ millones, porque usa todos los datos",
+        "Cualquiera de las dos: la media y la mediana dan cerca de $220$ millones",
+        "La mediana, $220$ millones: la casa de $1\\,140$ sube mucho la media, que es $400$",
+        "Ninguna: la casa de $1\\,140$ también sube la mediana hasta $400$"
+      ],
+      "correct_option": "La mediana, $220$ millones: la casa de $1\\,140$ sube mucho la media, que es $400$",
+      "difficulty": 820,
+      "demanda": "interpretacion",
+      "distractores": {
+        "La media, $400$ millones, porque usa todos los datos": "atipico_no_afecta_media",
+        "Cualquiera de las dos: la media y la mediana dan cerca de $220$ millones": "centro_iguales_ante_atipicos",
+        "Ninguna: la casa de $1\\,140$ también sube la mediana hasta $400$": "mediana_sensible_a_atipicos"
+      },
+      "solucion": "Media: 2 000/5 = 400, más que cuatro de las cinco casas, por culpa de la de 1 140. Mediana: el dato del medio, 220, que no depende de cuán grande es el último.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Medidas de tendencia central",
+      "subtopic": "carácter relativo de las medidas",
+      "content": "Un termómetro marcaba $2\\,^{\\circ}\\mathrm{C}$ menos de lo real. Las $30$ lecturas de un mes tenían media $14\\,^{\\circ}\\mathrm{C}$ y mediana $15\\,^{\\circ}\\mathrm{C}$. Si se suman $2\\,^{\\circ}\\mathrm{C}$ a cada lectura, ¿cómo quedan la media y la mediana?",
+      "options": [
+        "Media $16\\,^{\\circ}\\mathrm{C}$ y mediana $15\\,^{\\circ}\\mathrm{C}$",
+        "Siguen en $14\\,^{\\circ}\\mathrm{C}$ y $15\\,^{\\circ}\\mathrm{C}$: corregir no cambia el centro",
+        "Media $16\\,^{\\circ}\\mathrm{C}$; la mediana sube solo si el número de lecturas es impar, así que con $30$ queda en $15\\,^{\\circ}\\mathrm{C}$",
+        "Media $16\\,^{\\circ}\\mathrm{C}$ y mediana $17\\,^{\\circ}\\mathrm{C}$"
+      ],
+      "correct_option": "Media $16\\,^{\\circ}\\mathrm{C}$ y mediana $17\\,^{\\circ}\\mathrm{C}$",
+      "difficulty": 850,
+      "demanda": "rutina",
+      "distractores": {
+        "Media $16\\,^{\\circ}\\mathrm{C}$ y mediana $15\\,^{\\circ}\\mathrm{C}$": "transformacion_solo_la_media",
+        "Siguen en $14\\,^{\\circ}\\mathrm{C}$ y $15\\,^{\\circ}\\mathrm{C}$: corregir no cambia el centro": "transformacion_no_mueve_el_centro",
+        "Media $16\\,^{\\circ}\\mathrm{C}$; la mediana sube solo si el número de lecturas es impar, así que con $30$ queda en $15\\,^{\\circ}\\mathrm{C}$": "paridad_decide_mediana"
+      },
+      "solucion": "Si a todos los datos se les suma 2, el orden no cambia y todo se corre 2: la media pasa a 16 y la mediana a 17, con 30 datos o con cualquier número de datos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Medidas de tendencia central",
+      "subtopic": "carácter relativo de las medidas",
+      "content": "En una ciudad, el número medio de personas por hogar es $3{,}2$. Un concejal dice: «El hogar más común en la ciudad tiene $3$ personas, porque $3{,}2$ redondeado es $3$». ¿Qué es correcto?",
+      "options": [
+        "No se sigue: la media no dice cuál es el valor más frecuente; eso lo dice la moda, que podría ser $2$ o $4$",
+        "Tiene razón: la media redondeada es el valor más común",
+        "No se sigue: lo único que dice la media es que la mitad de los hogares tiene más de $3{,}2$ personas",
+        "Tiene razón, porque en datos que se cuentan con enteros la media, la mediana y la moda coinciden"
+      ],
+      "correct_option": "No se sigue: la media no dice cuál es el valor más frecuente; eso lo dice la moda, que podría ser $2$ o $4$",
+      "difficulty": 1150,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: la media redondeada es el valor más común": "media_como_valor_mas_comun",
+        "No se sigue: lo único que dice la media es que la mitad de los hogares tiene más de $3{,}2$ personas": "media_como_mediana",
+        "Tiene razón, porque en datos que se cuentan con enteros la media, la mediana y la moda coinciden": "media_igual_mediana_siempre"
+      },
+      "solucion": "Por ejemplo, si el 40 % de los hogares tiene 2 personas y el 60 % tiene 4, la media es 0,4 · 2 + 0,6 · 4 = 3,2 y ningún hogar tiene 3. La media tampoco parte los datos en dos mitades: eso es la mediana.",
+      "fuente": "propia"
+    }
+  ]
+}

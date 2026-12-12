@@ -1,0 +1,281 @@
+{
+  "_nota": "Encargo 10 (profundidad de Estadística), escrito por el planeador el 2026-12-12 porque el constructor quedó solo con las imágenes de KatIA. Subtemas: coeficiente de variación, covarianza y correlación, diagramas de dispersión, recta de regresión y causalidad",
+  "items": [
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Correlación y regresión",
+      "subtopic": "diagramas de dispersión",
+      "content": "Un kiosco anotó la temperatura del día ($^{\\circ}\\mathrm{C}$) y los refrescos vendidos durante seis días: $(18,\\ 20)$, $(21,\\ 26)$, $(24,\\ 31)$, $(26,\\ 37)$, $(29,\\ 42)$ y $(31,\\ 47)$. Si se dibujan estos puntos, ¿qué asociación muestran?",
+      "options": [
+        "Negativa: la temperatura y las ventas van en sentidos contrarios",
+        "Ninguna, porque los puntos no quedan exactamente sobre una recta",
+        "Una regla exacta: cada grado más vende exactamente $2$ refrescos más",
+        "Positiva y casi lineal: los días más calurosos se vendieron más refrescos"
+      ],
+      "correct_option": "Positiva y casi lineal: los días más calurosos se vendieron más refrescos",
+      "difficulty": 850,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Negativa: la temperatura y las ventas van en sentidos contrarios": "asociacion_lee_el_signo_al_reves",
+        "Ninguna, porque los puntos no quedan exactamente sobre una recta": "asociacion_exige_puntos_alineados",
+        "Una regla exacta: cada grado más vende exactamente $2$ refrescos más": "asociacion_como_regla_exacta"
+      },
+      "solucion": "Cuando sube la temperatura suben las ventas, con aumentos parecidos (2 a 3 refrescos por grado): asociación positiva fuerte y casi lineal. No es una regla exacta: de 24 a 26 °C suben 6, de 26 a 29 °C suben 5.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Correlación y regresión",
+      "subtopic": "diagramas de dispersión",
+      "content": "En cinco matas de tomate se anotó el agua de riego semanal (L) y la cosecha (kg): $(1,\\ 2)$, $(2,\\ 4)$, $(3,\\ 5)$, $(4,\\ 4)$ y $(5,\\ 2)$. ¿Qué describe mejor la relación?",
+      "options": [
+        "Hay relación, pero no lineal: la cosecha sube hasta unos $3$ L y después baja",
+        "No hay relación, porque ninguna recta se ajusta bien a los puntos",
+        "Positiva: más agua da más cosecha, como se ve de $1$ a $3$ L",
+        "Lineal y creciente, como cualquier relación entre riego y cosecha"
+      ],
+      "correct_option": "Hay relación, pero no lineal: la cosecha sube hasta unos $3$ L y después baja",
+      "difficulty": 1100,
+      "demanda": "interpretacion",
+      "distractores": {
+        "No hay relación, porque ninguna recta se ajusta bien a los puntos": "asociacion_no_lineal_como_nula",
+        "Positiva: más agua da más cosecha, como se ve de $1$ a $3$ L": "asociacion_mira_solo_un_tramo",
+        "Lineal y creciente, como cualquier relación entre riego y cosecha": "asociacion_no_lineal_como_lineal"
+      },
+      "solucion": "Los puntos suben de 2 a 5 kg y bajan otra vez a 2 kg: forman una curva con la cima en 3 L (poca agua y demasiada agua dan poco). Hay una dependencia clara aunque no sea lineal; mirar solo de 1 a 3 L da una conclusión falsa.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Correlación y regresión",
+      "subtopic": "diagramas de dispersión",
+      "content": "En una nube de $30$ puntos con los kilómetros que entrena cada corredor por semana ($x$) y su tiempo en una carrera de $10$ km ($y$), la tendencia es decreciente: más entrenamiento, menos tiempo. Pero el corredor que más entrena ($60$ km) hizo el peor tiempo: se torció un tobillo. Carlos dice: «Ese punto demuestra que entrenar no tiene que ver con el tiempo». ¿Qué es correcto?",
+      "options": [
+        "Carlos tiene razón: basta un caso que no cumpla para negar la relación",
+        "Un punto atípico con una causa conocida no borra la tendencia de los otros $29$; se revisa y se informa, pero no basta para descartarla",
+        "El punto se borra y no se dice nada, porque estorba en el gráfico",
+        "Si la relación existiera sería exacta, así que ese dato tiene que estar mal medido"
+      ],
+      "correct_option": "Un punto atípico con una causa conocida no borra la tendencia de los otros $29$; se revisa y se informa, pero no basta para descartarla",
+      "difficulty": 1150,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Carlos tiene razón: basta un caso que no cumpla para negar la relación": "descarta_por_un_caso",
+        "El punto se borra y no se dice nada, porque estorba en el gráfico": "atipico_se_borra_sin_revisar",
+        "Si la relación existiera sería exacta, así que ese dato tiene que estar mal medido": "asociacion_como_regla_exacta"
+      },
+      "solucion": "Una asociación describe una tendencia del grupo, no una ley para cada corredor. El dato del tobillo es atípico y tiene explicación: se revisa y se reporta (incluso se puede analizar con y sin él), pero no anula lo que muestran los otros 29 puntos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Correlación y regresión",
+      "subtopic": "coeficiente de variación",
+      "content": "Los tiempos de viaje de dos rutas de bus tienen la misma desviación estándar, $5$ minutos. La ruta corta tarda en promedio $10$ minutos y la larga $100$ minutos. ¿Cuál varía más en proporción a su duración?",
+      "options": [
+        "Varían igual: tienen la misma desviación estándar",
+        "La larga, porque $5 \\cdot 100 = 500$ es mayor que $5 \\cdot 10 = 50$",
+        "La corta: su coeficiente de variación es $50\\,\\%$, y el de la larga $5\\,\\%$",
+        "La larga, porque $100/5 = 20$ es mayor que $10/5 = 2$"
+      ],
+      "correct_option": "La corta: su coeficiente de variación es $50\\,\\%$, y el de la larga $5\\,\\%$",
+      "difficulty": 800,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Varían igual: tienen la misma desviación estándar": "compara_desviaciones_con_medias_distintas",
+        "La larga, porque $5 \\cdot 100 = 500$ es mayor que $5 \\cdot 10 = 50$": "cv_multiplica_en_vez_de_dividir",
+        "La larga, porque $100/5 = 20$ es mayor que $10/5 = 2$": "cv_invierte_el_cociente"
+      },
+      "solucion": "CV = desviación/media: 5/10 = 0,5 = 50 % y 5/100 = 0,05 = 5 %. Cinco minutos de más o de menos pesan mucho en un viaje de 10 y poco en uno de 100.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Correlación y regresión",
+      "subtopic": "coeficiente de variación",
+      "content": "En un curso, la estatura tiene media $160$ cm y desviación estándar $8$ cm; el peso tiene media $55$ kg y desviación $11$ kg. ¿Cuál de las dos varía más en proporción a su media?",
+      "options": [
+        "No se pueden comparar, porque están en unidades distintas",
+        "La estatura, porque $160/8 = 20$ es mayor que $55/11 = 5$",
+        "La estatura, porque $160 - 8 = 152$ es mayor que $55 - 11 = 44$",
+        "El peso: su coeficiente de variación es $20\\,\\%$, y el de la estatura $5\\,\\%$"
+      ],
+      "correct_option": "El peso: su coeficiente de variación es $20\\,\\%$, y el de la estatura $5\\,\\%$",
+      "difficulty": 870,
+      "demanda": "interpretacion",
+      "distractores": {
+        "No se pueden comparar, porque están en unidades distintas": "cv_cree_que_necesita_misma_unidad",
+        "La estatura, porque $160/8 = 20$ es mayor que $55/11 = 5$": "cv_invierte_el_cociente",
+        "La estatura, porque $160 - 8 = 152$ es mayor que $55 - 11 = 44$": "cv_resta_en_vez_de_dividir"
+      },
+      "solucion": "CV estatura = 8/160 = 0,05 = 5 %; CV peso = 11/55 = 0,2 = 20 %. El CV no tiene unidades (cm/cm, kg/kg), por eso sirve justamente para comparar variables medidas en unidades distintas.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Correlación y regresión",
+      "subtopic": "coeficiente de variación",
+      "content": "En una región, el maíz rinde en promedio $5\\,000$ kg/ha con desviación estándar de $500$ kg/ha, y el fríjol $800$ kg/ha con desviación de $160$ kg/ha. Un técnico dice: «Los coeficientes de variación son $0{,}1$ y $0{,}2$; como los dos son menores que $1$, los dos cultivos varían igual». ¿Qué es correcto?",
+      "options": [
+        "Se equivoca: el fríjol varía el doble en proporción a su media ($20\\,\\%$ frente a $10\\,\\%$)",
+        "Tiene razón: un coeficiente menor que $1$ indica poca variación, y eso los iguala",
+        "Se equivoca: varía más el maíz, porque $500$ es mayor que $160$",
+        "Se equivoca: los coeficientes son $0{,}1\\,\\%$ y $0{,}2\\,\\%$, así que casi no varían"
+      ],
+      "correct_option": "Se equivoca: el fríjol varía el doble en proporción a su media ($20\\,\\%$ frente a $10\\,\\%$)",
+      "difficulty": 1150,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: un coeficiente menor que $1$ indica poca variación, y eso los iguala": "cv_menor_que_uno_como_igual",
+        "Se equivoca: varía más el maíz, porque $500$ es mayor que $160$": "compara_desviaciones_con_medias_distintas",
+        "Se equivoca: los coeficientes son $0{,}1\\,\\%$ y $0{,}2\\,\\%$, así que casi no varían": "cv_confunde_decimal_con_porcentaje"
+      },
+      "solucion": "CV maíz = 500/5 000 = 0,1 = 10 %; CV fríjol = 160/800 = 0,2 = 20 %. Que ambos sean menores que 1 no los hace iguales: uno es el doble del otro. 0,1 es 10 %, no 0,1 %.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Correlación y regresión",
+      "subtopic": "covarianza y correlación",
+      "content": "En un club deportivo, la correlación entre los minutos de calentamiento antes de entrenar y el número de lesiones en la temporada es $r = -0{,}6$. ¿Qué significa?",
+      "options": [
+        "Que casi no hay relación, porque el número es negativo",
+        "Una asociación negativa moderada: quienes calientan más tienden a lesionarse menos, con muchas excepciones",
+        "Que cada minuto de calentamiento quita $0{,}6$ lesiones",
+        "Que está demostrado que calentar evita las lesiones"
+      ],
+      "correct_option": "Una asociación negativa moderada: quienes calientan más tienden a lesionarse menos, con muchas excepciones",
+      "difficulty": 850,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Que casi no hay relación, porque el número es negativo": "correlacion_signo_como_fuerza",
+        "Que cada minuto de calentamiento quita $0{,}6$ lesiones": "correlacion_como_pendiente",
+        "Que está demostrado que calentar evita las lesiones": "correlacion_como_causalidad"
+      },
+      "solucion": "El signo dice la dirección (negativa: una sube, la otra tiende a bajar) y el valor absoluto, 0,6, la fuerza: moderada. r no es una pendiente ni prueba que una cosa cause la otra.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Correlación y regresión",
+      "subtopic": "covarianza y correlación",
+      "content": "En un estudio de $20$ tiendas, la covarianza entre lo que gastan en publicidad (millones de pesos) y sus ventas (millones de pesos) es $12$. En otro estudio, la covarianza entre la temperatura ($^{\\circ}\\mathrm{C}$) y las sopas vendidas (unidades) es $-150$. Pedro dice: «La segunda relación es mucho más fuerte, porque $150$ es mayor que $12$». ¿Qué es correcto?",
+      "options": [
+        "Pedro tiene razón: la covarianza más grande en valor absoluto indica la relación más fuerte",
+        "La primera es más fuerte, porque su covarianza es positiva",
+        "No se puede decir así: la covarianza depende de las unidades; para comparar la fuerza hay que dividirla entre las desviaciones y comparar los $r$",
+        "La segunda es más fuerte, y además muestra que el calor hace que cada tienda venda menos sopa"
+      ],
+      "correct_option": "No se puede decir así: la covarianza depende de las unidades; para comparar la fuerza hay que dividirla entre las desviaciones y comparar los $r$",
+      "difficulty": 1200,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Pedro tiene razón: la covarianza más grande en valor absoluto indica la relación más fuerte": "covarianza_como_fuerza",
+        "La primera es más fuerte, porque su covarianza es positiva": "correlacion_signo_como_fuerza",
+        "La segunda es más fuerte, y además muestra que el calor hace que cada tienda venda menos sopa": "correlacion_como_causalidad"
+      },
+      "solucion": "La covarianza cambia si se cambian las unidades (pasar millones a pesos la multiplica por un millón), así que su tamaño no mide la fuerza. r = Cov/(sₓ · s_y) no tiene unidades y va de −1 a 1: con él sí se comparan. El signo da la dirección, no la fuerza.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Correlación y regresión",
+      "subtopic": "covarianza y correlación",
+      "content": "Para $5$ pares de datos de dos variables, la covarianza (promedio de los productos de las diferencias con las medias) es $6$; la desviación estándar de $x$ es $2$ y la de $y$ es $5$. ¿Cuál es el coeficiente de correlación?",
+      "options": [
+        "$6$",
+        "$0{,}12$",
+        "$1{,}5$",
+        "$0{,}6$"
+      ],
+      "correct_option": "$0{,}6$",
+      "difficulty": 950,
+      "demanda": "rutina",
+      "distractores": {
+        "$6$": "correlacion_sin_dividir_por_desviaciones",
+        "$0{,}12$": "correlacion_divide_por_n",
+        "$1{,}5$": "correlacion_como_pendiente"
+      },
+      "solucion": "r = Cov/(sₓ · s_y) = 6/(2 · 5) = 0,6. 6 es la covarianza sin dividir; dividir además entre los 5 pares da 0,12; 6/2² = 1,5 es la pendiente de la recta, no r.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Correlación y regresión",
+      "subtopic": "recta de regresión y causalidad",
+      "content": "La recta $y = 15 + 2x$ estima el tiempo de lavado $y$ (minutos) de una lavadora según los kilos de ropa $x$. ¿Qué tiempo estima para $6$ kg?",
+      "options": [
+        "$27$ minutos",
+        "$21$ minutos",
+        "$12$ minutos",
+        "$92$ minutos"
+      ],
+      "correct_option": "$27$ minutos",
+      "difficulty": 800,
+      "demanda": "rutina",
+      "distractores": {
+        "$21$ minutos": "regresion_suma_x_sin_pendiente",
+        "$12$ minutos": "regresion_olvida_el_intercepto",
+        "$92$ minutos": "regresion_intercambia_coeficientes"
+      },
+      "solucion": "y = 15 + 2 · 6 = 27. Sumar 15 + 6 olvida la pendiente; 2 · 6 = 12 olvida el intercepto; 15 · 6 + 2 = 92 cambia los papeles de los coeficientes.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Correlación y regresión",
+      "subtopic": "recta de regresión y causalidad",
+      "content": "Con datos de $50$ casas de $1$ a $6$ habitantes, la recta del consumo de agua $y$ (m³ al mes) según el número de habitantes $x$ es $y = 4 + 3x$. ¿Qué es correcto?",
+      "options": [
+        "Toda casa de $3$ habitantes consume exactamente $13$ m³",
+        "Una casa de $3$ habitantes consume en promedio unos $13$ m³; algunas consumen más y otras menos",
+        "Un edificio de $100$ habitantes consumirá con seguridad $304$ m³",
+        "Una casa vacía consume $3$ m³, y cada habitante suma $4$ m³"
+      ],
+      "correct_option": "Una casa de $3$ habitantes consume en promedio unos $13$ m³; algunas consumen más y otras menos",
+      "difficulty": 860,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Toda casa de $3$ habitantes consume exactamente $13$ m³": "regresion_como_regla_exacta",
+        "Un edificio de $100$ habitantes consumirá con seguridad $304$ m³": "regresion_extrapola_sin_limite",
+        "Una casa vacía consume $3$ m³, y cada habitante suma $4$ m³": "regresion_confunde_pendiente_e_intercepto"
+      },
+      "solucion": "4 + 3 · 3 = 13 m³ es lo que la recta predice en promedio; las casas reales se reparten alrededor. La recta se hizo con 1 a 6 habitantes: usarla para 100 es extrapolar. El 4 es el intercepto y el 3 la pendiente.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Correlación y regresión",
+      "subtopic": "recta de regresión y causalidad",
+      "content": "Entre los países del mundo, el número de televisores por cada $100$ habitantes y la esperanza de vida tienen una correlación de $r = 0{,}8$. Alguien propone regalar televisores para que la gente viva más. ¿Qué es correcto?",
+      "options": [
+        "Se sigue: con $r = 0{,}8$ la relación es casi segura",
+        "Se sigue, porque la recta de regresión tiene pendiente positiva",
+        "No se sigue: los países más ricos tienen más televisores y mejor salud; la correlación no muestra que una cosa cause la otra",
+        "No se sigue, pero solo porque $r = 0{,}8$ es una correlación débil"
+      ],
+      "correct_option": "No se sigue: los países más ricos tienen más televisores y mejor salud; la correlación no muestra que una cosa cause la otra",
+      "difficulty": 1200,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Se sigue: con $r = 0{,}8$ la relación es casi segura": "correlacion_como_causalidad",
+        "Se sigue, porque la recta de regresión tiene pendiente positiva": "pendiente_como_prueba_de_causa",
+        "No se sigue, pero solo porque $r = 0{,}8$ es una correlación débil": "correlacion_fuerza_mal_leida"
+      },
+      "solucion": "Una tercera variable, la riqueza del país, explica las dos: más dinero da más televisores y mejores hospitales, agua y comida. r = 0,8 es una correlación fuerte, pero ni su tamaño ni la pendiente positiva prueban causa.",
+      "fuente": "propia"
+    }
+  ]
+}

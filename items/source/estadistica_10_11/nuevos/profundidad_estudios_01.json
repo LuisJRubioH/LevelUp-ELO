@@ -1,0 +1,212 @@
+{
+  "_nota": "Encargo 10 (profundidad de Estadística), escrito por el planeador el 2026-12-12 porque el constructor quedó solo con las imágenes de KatIA. Subtemas: diseño de un estudio, estimación y margen de error, validez de las conclusiones",
+  "items": [
+    {
+      "grade": 11,
+      "nivel": "N1",
+      "topic": "Diseño de estudios y estimación",
+      "subtopic": "diseño de un estudio",
+      "content": "Para saber si una crema contra el acné funciona, $40$ voluntarios se reparten lanzando una moneda: $20$ usan la crema y $20$ una crema igual pero sin el ingrediente activo. ¿Qué tipo de estudio es?",
+      "options": [
+        "Un experimento: los investigadores asignan al azar quién usa cada crema",
+        "Un censo, porque se estudia a todos los voluntarios",
+        "Una muestra aleatoria de la población, porque se usó una moneda",
+        "No es un experimento, porque no hay un grupo con el que comparar"
+      ],
+      "correct_option": "Un experimento: los investigadores asignan al azar quién usa cada crema",
+      "difficulty": 820,
+      "demanda": "rutina",
+      "distractores": {
+        "Un censo, porque se estudia a todos los voluntarios": "confunde_censo_con_estudio",
+        "Una muestra aleatoria de la población, porque se usó una moneda": "muestra_aleatoria_como_asignacion_aleatoria",
+        "No es un experimento, porque no hay un grupo con el que comparar": "experimento_sin_grupo_control"
+      },
+      "solucion": "Los investigadores deciden, al azar, qué tratamiento recibe cada voluntario: eso es un experimento. La moneda reparte a los voluntarios entre grupos (asignación aleatoria), no los elige de la población, y el grupo de la crema sin ingrediente es el grupo de control.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N1",
+      "topic": "Diseño de estudios y estimación",
+      "subtopic": "diseño de un estudio",
+      "content": "Un colegio quiere medir cuánto practican música sus estudiantes. ¿Cuál de estas preguntas de encuesta mide una sola cosa, con un dato que se puede registrar?",
+      "options": [
+        "¿Te gustan las clases de música y de artes?",
+        "¿Cuántas horas a la semana practicas un instrumento o canto?",
+        "¿No crees que la música es lo mejor del colegio?",
+        "¿Eres musical?"
+      ],
+      "correct_option": "¿Cuántas horas a la semana practicas un instrumento o canto?",
+      "difficulty": 950,
+      "demanda": "argumentacion",
+      "distractores": {
+        "¿Te gustan las clases de música y de artes?": "pregunta_doble",
+        "¿No crees que la música es lo mejor del colegio?": "pregunta_sugestiva",
+        "¿Eres musical?": "variable_mal_definida"
+      },
+      "solucion": "La pregunta de las horas mide una sola variable, con un número que se puede comparar. La de música y artes pregunta dos cosas a la vez; la de «lo mejor del colegio» empuja hacia el sí; «¿eres musical?» no dice qué se mide.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N1",
+      "topic": "Diseño de estudios y estimación",
+      "subtopic": "diseño de un estudio",
+      "content": "Un gimnasio quiere saber si una rutina nueva mejora la resistencia. Deja que cada socio elija: $30$ escogen la rutina nueva y $30$ siguen con la de siempre. A los dos meses, los de la rutina nueva mejoraron bastante más. ¿Qué es correcto?",
+      "options": [
+        "La rutina funciona: hubo grupo de comparación y la diferencia fue grande",
+        "La rutina funciona, porque los $60$ socios son una muestra aleatoria del gimnasio",
+        "No se puede atribuir la mejora a la rutina: quienes la escogieron pueden ser los más motivados; había que asignarla al azar",
+        "No se puede saber nada, porque la resistencia no se puede medir"
+      ],
+      "correct_option": "No se puede atribuir la mejora a la rutina: quienes la escogieron pueden ser los más motivados; había que asignarla al azar",
+      "difficulty": 1200,
+      "demanda": "argumentacion",
+      "distractores": {
+        "La rutina funciona: hubo grupo de comparación y la diferencia fue grande": "diferencia_grande_como_causa",
+        "La rutina funciona, porque los $60$ socios son una muestra aleatoria del gimnasio": "muestra_aleatoria_como_asignacion_aleatoria",
+        "No se puede saber nada, porque la resistencia no se puede medir": "descarta_variable"
+      },
+      "solucion": "Cada socio eligió su grupo (autoselección): los grupos pueden diferir en motivación o en estado físico desde el comienzo, y eso explicaría la diferencia. Para hablar de efecto hace falta repartirlos al azar. La resistencia sí se mide (minutos corriendo, por ejemplo).",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N1",
+      "topic": "Diseño de estudios y estimación",
+      "subtopic": "estimación y margen de error",
+      "content": "Dos encuestas estiman el mismo porcentaje: la A da $40\\,\\%$ con margen de error de $2$ puntos y la B da $40\\,\\%$ con margen de $6$ puntos. ¿Qué es correcto?",
+      "options": [
+        "Las dos dicen lo mismo: el porcentaje real es $40\\,\\%$",
+        "La A dice que el porcentaje real es a lo sumo $42\\,\\%$, y la B que es a lo sumo $46\\,\\%$",
+        "La A va de $39\\,\\%$ a $41\\,\\%$, porque el margen se reparte: $1$ punto a cada lado",
+        "La A es más precisa: su intervalo, de $38\\,\\%$ a $42\\,\\%$, es más estrecho que el de B, de $34\\,\\%$ a $46\\,\\%$"
+      ],
+      "correct_option": "La A es más precisa: su intervalo, de $38\\,\\%$ a $42\\,\\%$, es más estrecho que el de B, de $34\\,\\%$ a $46\\,\\%$",
+      "difficulty": 850,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Las dos dicen lo mismo: el porcentaje real es $40\\,\\%$": "margen_ignorado",
+        "La A dice que el porcentaje real es a lo sumo $42\\,\\%$, y la B que es a lo sumo $46\\,\\%$": "margen_toma_solo_un_extremo",
+        "La A va de $39\\,\\%$ a $41\\,\\%$, porque el margen se reparte: $1$ punto a cada lado": "margen_dividido_entre_dos"
+      },
+      "solucion": "El margen se suma y se resta completo: A va de 40 − 2 = 38 a 42 y B de 34 a 46. Las dos tienen el mismo centro, pero A acota más dónde está el valor real.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N1",
+      "topic": "Diseño de estudios y estimación",
+      "subtopic": "estimación y margen de error",
+      "content": "Una regla aproximada para encuestas dice que el margen de error de un porcentaje es $\\dfrac{1}{\\sqrt{n}}$, con $n$ el número de encuestados. ¿Qué margen da esta regla con $400$ encuestados?",
+      "options": [
+        "$5$ puntos porcentuales",
+        "$0{,}05$ puntos porcentuales",
+        "$0{,}25$ puntos porcentuales",
+        "$2{,}5$ puntos porcentuales"
+      ],
+      "correct_option": "$5$ puntos porcentuales",
+      "difficulty": 880,
+      "demanda": "rutina",
+      "distractores": {
+        "$0{,}05$ puntos porcentuales": "margen_porcentaje_mal_convertido",
+        "$0{,}25$ puntos porcentuales": "margen_olvida_elevar_al_cuadrado",
+        "$2{,}5$ puntos porcentuales": "margen_dividido_entre_dos"
+      },
+      "solucion": "√400 = 20 y 1/20 = 0,05, es decir 5 %: 5 puntos porcentuales. 0,05 es la misma cantidad sin pasarla a porcentaje; 1/400 = 0,25 % olvida la raíz; 2,5 parte el margen en dos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N1",
+      "topic": "Diseño de estudios y estimación",
+      "subtopic": "estimación y margen de error",
+      "content": "En una muestra aleatoria de $500$ de los $40\\,000$ votantes de un municipio, el $30\\,\\%$ apoya una consulta, con margen de error de $4$ puntos porcentuales. ¿Cuántos votantes del municipio la apoyan, probablemente?",
+      "options": [
+        "Exactamente $12\\,000$",
+        "Entre $10\\,400$ y $13\\,600$",
+        "Entre $11\\,200$ y $12\\,800$",
+        "Entre $12\\,000$ y $13\\,600$"
+      ],
+      "correct_option": "Entre $10\\,400$ y $13\\,600$",
+      "difficulty": 1150,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Exactamente $12\\,000$": "margen_ignorado",
+        "Entre $11\\,200$ y $12\\,800$": "margen_dividido_entre_dos",
+        "Entre $12\\,000$ y $13\\,600$": "margen_toma_solo_un_extremo"
+      },
+      "solucion": "El porcentaje del municipio está entre 30 − 4 = 26 % y 34 %. Sobre 40 000 votantes: 0,26 · 40 000 = 10 400 y 0,34 · 40 000 = 13 600. 12 000 ignora el margen; ±2 puntos da 11 200–12 800.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N1",
+      "topic": "Diseño de estudios y estimación",
+      "subtopic": "validez de las conclusiones",
+      "content": "Para saber qué opinan los $30\\,000$ habitantes de un pueblo sobre un parque, se encuestó al azar a $600$. Un vecino dice: «Eso no sirve; para saberlo habría que preguntarles a todos». ¿Qué es correcto?",
+      "options": [
+        "El vecino tiene razón: solo preguntando a todos se puede saber algo",
+        "El vecino tiene razón: $600$ es menos del $5\\,\\%$ del pueblo, muy pocos",
+        "Una muestra al azar de $600$ sí permite estimar la opinión de todo el pueblo, con un margen de error",
+        "Sirve, y el porcentaje de la muestra es exactamente el de todo el pueblo"
+      ],
+      "correct_option": "Una muestra al azar de $600$ sí permite estimar la opinión de todo el pueblo, con un margen de error",
+      "difficulty": 850,
+      "demanda": "argumentacion",
+      "distractores": {
+        "El vecino tiene razón: solo preguntando a todos se puede saber algo": "exige_censo",
+        "El vecino tiene razón: $600$ es menos del $5\\,\\%$ del pueblo, muy pocos": "tamano_insuficiente_sin_razon",
+        "Sirve, y el porcentaje de la muestra es exactamente el de todo el pueblo": "margen_ignorado"
+      },
+      "solucion": "Una muestra aleatoria representa a la población aunque sea una fracción pequeña; lo que la hace confiable es el azar y su tamaño absoluto, no el porcentaje del total. El resultado es una estimación con margen, no un valor exacto.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N1",
+      "topic": "Diseño de estudios y estimación",
+      "subtopic": "validez de las conclusiones",
+      "content": "Un estudio con $3\\,000$ conductores encontró que, en promedio, quienes usan el celular mientras manejan tienen más accidentes. Pedro dice: «Mentira: mi tío usa el celular manejando y nunca ha chocado». ¿Qué es correcto?",
+      "options": [
+        "Pedro tiene razón: un caso que no cumple basta para tumbar el estudio",
+        "El estudio dice que todo el que use el celular al manejar va a chocar, así que el tío chocará",
+        "El estudio no vale: $3\\,000$ conductores son muy pocos para concluir algo",
+        "Un caso no contradice una tendencia promedio: el estudio habla del grupo, no de cada conductor"
+      ],
+      "correct_option": "Un caso no contradice una tendencia promedio: el estudio habla del grupo, no de cada conductor",
+      "difficulty": 860,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Pedro tiene razón: un caso que no cumple basta para tumbar el estudio": "contraejemplo_refuta_tendencia",
+        "El estudio dice que todo el que use el celular al manejar va a chocar, así que el tío chocará": "tendencia_aplicada_a_cada_individuo",
+        "El estudio no vale: $3\\,000$ conductores son muy pocos para concluir algo": "tamano_insuficiente_sin_razon"
+      },
+      "solucion": "«En promedio, más accidentes» describe al grupo: deja lugar a conductores con celular que no chocan y a conductores sin celular que sí. Un tío no refuta la tendencia, y 3 000 personas no es poco.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N1",
+      "topic": "Diseño de estudios y estimación",
+      "subtopic": "validez de las conclusiones",
+      "content": "Se probaron muestras de dos marcas de pilas. La duración media de la marca A fue $10{,}2$ horas, con margen de error de $0{,}3$ horas; la de la marca B, $9{,}4$ horas, con el mismo margen. ¿Qué se puede concluir?",
+      "options": [
+        "Que hay evidencia de que A dura más: sus intervalos (de $9{,}9$ a $10{,}5$ y de $9{,}1$ a $9{,}7$) no se cruzan",
+        "Nada: para saberlo habría que probar todas las pilas de las dos marcas",
+        "Que A dura exactamente $0{,}8$ horas más que B",
+        "Que podrían empatar: A puede durar $9{,}9$ horas y B también $9{,}9$ horas"
+      ],
+      "correct_option": "Que hay evidencia de que A dura más: sus intervalos (de $9{,}9$ a $10{,}5$ y de $9{,}1$ a $9{,}7$) no se cruzan",
+      "difficulty": 1150,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Nada: para saberlo habría que probar todas las pilas de las dos marcas": "exige_censo",
+        "Que A dura exactamente $0{,}8$ horas más que B": "margen_ignorado",
+        "Que podrían empatar: A puede durar $9{,}9$ horas y B también $9{,}9$ horas": "margen_toma_solo_un_extremo"
+      },
+      "solucion": "A: 10,2 ± 0,3 → de 9,9 a 10,5. B: 9,4 ± 0,3 → de 9,1 a 9,7. Aun en el peor caso para A (9,9) queda por encima del mejor de B (9,7). La diferencia de 0,8 h es la de las muestras, no una cifra exacta; y 9,9 no está en el intervalo de B.",
+      "fuente": "propia"
+    }
+  ]
+}

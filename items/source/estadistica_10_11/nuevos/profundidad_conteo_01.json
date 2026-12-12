@@ -1,0 +1,143 @@
+{
+  "_nota": "Encargo 10 (profundidad de Estadística), escrito por el planeador el 2026-12-12 porque el constructor quedó solo con las imágenes de KatIA. Subtemas: con y sin reemplazo, probabilidad con conteo",
+  "items": [
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Técnicas de conteo",
+      "subtopic": "con y sin reemplazo",
+      "content": "Una bolsa tiene $6$ caramelos de limón y $4$ de fresa. Se saca uno, se come, y se saca otro. ¿Cuál es la probabilidad de que los dos sean de limón?",
+      "options": [
+        "$\\dfrac{9}{25}$",
+        "$\\dfrac{1}{3}$",
+        "$\\dfrac{11}{19}$",
+        "$\\dfrac{5}{9}$"
+      ],
+      "correct_option": "$\\dfrac{1}{3}$",
+      "difficulty": 900,
+      "demanda": "rutina",
+      "distractores": {
+        "$\\dfrac{9}{25}$": "sin_reemplazo_no_cambia_la_urna",
+        "$\\dfrac{11}{19}$": "suma_en_vez_de_multiplicar",
+        "$\\dfrac{5}{9}$": "habito_se_detiene_en_un_paso_intermedio"
+      },
+      "solucion": "El caramelo comido no vuelve: P = 6/10 · 5/9 = 30/90 = 1/3. Si la bolsa no cambiara sería (6/10)² = 9/25; (6 + 5)/(10 + 9) = 11/19 suma en vez de multiplicar; 5/9 es solo la segunda extracción.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Técnicas de conteo",
+      "subtopic": "con y sin reemplazo",
+      "content": "En un curso de $25$ estudiantes se sortea un presidente y, entre los $24$ restantes, un tesorero. ¿Cuál es la probabilidad de que Ana quede de presidenta y Beto de tesorero?",
+      "options": [
+        "$\\dfrac{1}{625}$",
+        "$\\dfrac{2}{25}$",
+        "$\\dfrac{1}{600}$",
+        "$\\dfrac{1}{300}$"
+      ],
+      "correct_option": "$\\dfrac{1}{600}$",
+      "difficulty": 1050,
+      "demanda": "modelacion",
+      "distractores": {
+        "$\\dfrac{1}{625}$": "sin_reemplazo_no_cambia_la_urna",
+        "$\\dfrac{2}{25}$": "suma_en_vez_de_multiplicar",
+        "$\\dfrac{1}{300}$": "sin_reemplazo_como_combinacion"
+      },
+      "solucion": "P(Ana presidenta) = 1/25; luego quedan 24: P(Beto tesorero) = 1/24. Producto: 1/600. Con 25 en las dos rondas saldría 1/625; 1/300 = 1/C(25, 2) olvida que los cargos son distintos (cuenta también Beto presidente y Ana tesorera).",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Técnicas de conteo",
+      "subtopic": "con y sin reemplazo",
+      "content": "En una bolsa hay $3$ mangos maduros y $2$ verdes. Se sacan dos, uno tras otro y sin devolverlos. Sin mirar el primero, Juan dice que la probabilidad de que el segundo sea maduro es $\\tfrac{3}{5}$. Sara dice que eso depende del primero, así que no se puede saber. ¿Quién tiene razón?",
+      "options": [
+        "Sara: mientras no se mire el primer mango, la probabilidad del segundo no se puede calcular",
+        "Ninguno: es $\\tfrac{2}{4}$, porque ya salió un mango maduro",
+        "Ninguno: el segundo tiene menos probabilidad de ser maduro que el primero, porque quedan menos mangos",
+        "Juan: sin saber cuál salió primero, $P(\\text{segundo maduro}) = \\tfrac{3}{5}\\cdot\\tfrac{2}{4} + \\tfrac{2}{5}\\cdot\\tfrac{3}{4} = \\tfrac{3}{5}$"
+      ],
+      "correct_option": "Juan: sin saber cuál salió primero, $P(\\text{segundo maduro}) = \\tfrac{3}{5}\\cdot\\tfrac{2}{4} + \\tfrac{2}{5}\\cdot\\tfrac{3}{4} = \\tfrac{3}{5}$",
+      "difficulty": 1200,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Sara: mientras no se mire el primer mango, la probabilidad del segundo no se puede calcular": "condiciona_sin_informacion",
+        "Ninguno: es $\\tfrac{2}{4}$, porque ya salió un mango maduro": "confunde_evento_con_otro",
+        "Ninguno: el segundo tiene menos probabilidad de ser maduro que el primero, porque quedan menos mangos": "probabilidad_crece_con_la_posicion"
+      },
+      "solucion": "Se suman los dos caminos: primero maduro y luego maduro, 3/5 · 2/4 = 6/20; primero verde y luego maduro, 2/5 · 3/4 = 6/20. Total 12/20 = 3/5, igual que el primero. 2/4 supone que el primero fue maduro, algo que nadie sabe.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Técnicas de conteo",
+      "subtopic": "probabilidad con conteo",
+      "content": "Pablo dice: «Al lanzar dos monedas, la probabilidad de sacar una cara y un sello es $\\tfrac{1}{3}$, porque hay tres resultados: dos caras, dos sellos o una de cada». ¿Qué es correcto?",
+      "options": [
+        "Se equivoca: los resultados igual de probables son $CC$, $CS$, $SC$ y $SS$; una cara y un sello sale en dos, así que es $\\tfrac{1}{2}$",
+        "Tiene razón: son tres resultados y cada uno tiene probabilidad $\\tfrac{1}{3}$",
+        "Se equivoca: es $\\tfrac{1}{4}$, porque de los cuatro resultados solo $CS$ tiene una cara y un sello",
+        "Se equivoca: es $\\tfrac{3}{4}$, porque en tres de los cuatro resultados hay una cara"
+      ],
+      "correct_option": "Se equivoca: los resultados igual de probables son $CC$, $CS$, $SC$ y $SS$; una cara y un sello sale en dos, así que es $\\tfrac{1}{2}$",
+      "difficulty": 840,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: son tres resultados y cada uno tiene probabilidad $\\tfrac{1}{3}$": "espacio_muestral_no_equiprobable",
+        "Se equivoca: es $\\tfrac{1}{4}$, porque de los cuatro resultados solo $CS$ tiene una cara y un sello": "cuenta_una_sola_pareja",
+        "Se equivoca: es $\\tfrac{3}{4}$, porque en tres de los cuatro resultados hay una cara": "al_menos_como_exactamente_uno"
+      },
+      "solucion": "Si las monedas se distinguen (primera y segunda), hay 4 resultados igual de probables: CC, CS, SC, SS. Una cara y un sello: CS y SC, 2 de 4 = 1/2. «Una de cada» junta dos resultados, por eso no vale 1/3. 3/4 es «al menos una cara».",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Técnicas de conteo",
+      "subtopic": "probabilidad con conteo",
+      "content": "Se lanzan dos dados. ¿Cuál es la probabilidad de que la suma sea $4$?",
+      "options": [
+        "$\\dfrac{1}{11}$",
+        "$\\dfrac{1}{12}$",
+        "$\\dfrac{1}{18}$",
+        "$\\dfrac{1}{3}$"
+      ],
+      "correct_option": "$\\dfrac{1}{12}$",
+      "difficulty": 880,
+      "demanda": "rutina",
+      "distractores": {
+        "$\\dfrac{1}{11}$": "equiprobabilidad_sin_razon",
+        "$\\dfrac{1}{18}$": "cuenta_una_sola_pareja",
+        "$\\dfrac{1}{3}$": "suma_probabilidades_de_cada_numero"
+      },
+      "solucion": "Hay 6 · 6 = 36 resultados igual de probables. Suman 4: (1, 3), (2, 2) y (3, 1): 3/36 = 1/12. Tomar las 11 sumas como igual de probables da 1/11; contar (1, 3) y (3, 1) como uno da 2/36 = 1/18; sumar 1/6 + 1/6 da 1/3.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Técnicas de conteo",
+      "subtopic": "probabilidad con conteo",
+      "content": "Un comité de $2$ personas se elige al azar entre $3$ mujeres y $4$ hombres. ¿Cuál es la probabilidad de que en el comité haya al menos una mujer?",
+      "options": [
+        "$\\dfrac{4}{7}$",
+        "$\\dfrac{2}{7}$",
+        "$\\dfrac{5}{7}$",
+        "$\\dfrac{5}{14}$"
+      ],
+      "correct_option": "$\\dfrac{5}{7}$",
+      "difficulty": 1150,
+      "demanda": "modelacion",
+      "distractores": {
+        "$\\dfrac{4}{7}$": "al_menos_como_exactamente_uno",
+        "$\\dfrac{2}{7}$": "complemento_mal_aplicado",
+        "$\\dfrac{5}{14}$": "combinacion_cuenta_el_orden"
+      },
+      "solucion": "Comités posibles: C(7, 2) = 21. Sin mujeres: C(4, 2) = 6. Al menos una: 21 − 6 = 15, y 15/21 = 5/7. Exactamente una: 3 · 4 = 12, 12/21 = 4/7; 6/21 = 2/7 es el complemento; 15/42 cuenta el orden solo en el denominador.",
+      "fuente": "propia"
+    }
+  ]
+}
