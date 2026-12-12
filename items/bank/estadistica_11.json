@@ -2536,18 +2536,18 @@
         ]
     },
     {
-        "id": "ES11-6198a9b6cd",
+        "id": "ES11-4f5708eb66",
         "content": "Un colegio quiere medir cuánto practican música sus estudiantes. ¿Cuál de estas preguntas de encuesta mide una sola cosa, con un dato que se puede registrar?",
         "difficulty": 950,
         "topic": "Diseño de estudios y estimación",
         "subtopic": "diseño de un estudio",
         "options": [
             "¿Te gustan las clases de música y de artes?",
-            "¿Cuántas horas a la semana practicas un instrumento o canto?",
+            "¿Cuántas horas a la semana practicas música (tocar un instrumento o cantar)?",
             "¿No crees que la música es lo mejor del colegio?",
             "¿Eres musical?"
         ],
-        "correct_option": "¿Cuántas horas a la semana practicas un instrumento o canto?",
+        "correct_option": "¿Cuántas horas a la semana practicas música (tocar un instrumento o cantar)?",
         "tags": [
             "Argumentación"
         ]
@@ -2670,6 +2670,24 @@
         "tags": [
             "Interpretación"
         ]
+    },
+    {
+        "id": "ES11-6198a9b6cd",
+        "content": "Un colegio quiere medir cuánto practican música sus estudiantes. ¿Cuál de estas preguntas de encuesta mide una sola cosa, con un dato que se puede registrar?",
+        "difficulty": 950,
+        "topic": "Diseño de estudios y estimación",
+        "subtopic": "diseño de un estudio",
+        "options": [
+            "¿Te gustan las clases de música y de artes?",
+            "¿Cuántas horas a la semana practicas un instrumento o canto?",
+            "¿No crees que la música es lo mejor del colegio?",
+            "¿Eres musical?"
+        ],
+        "correct_option": "¿Cuántas horas a la semana practicas un instrumento o canto?",
+        "tags": [
+            "Argumentación"
+        ],
+        "retired": true
     },
     {
         "id": "ES11-S11-9a194d7398",

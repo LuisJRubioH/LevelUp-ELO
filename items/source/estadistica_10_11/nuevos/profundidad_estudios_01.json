@@ -32,11 +32,11 @@
       "content": "Un colegio quiere medir cuánto practican música sus estudiantes. ¿Cuál de estas preguntas de encuesta mide una sola cosa, con un dato que se puede registrar?",
       "options": [
         "¿Te gustan las clases de música y de artes?",
-        "¿Cuántas horas a la semana practicas un instrumento o canto?",
+        "¿Cuántas horas a la semana practicas música (tocar un instrumento o cantar)?",
         "¿No crees que la música es lo mejor del colegio?",
         "¿Eres musical?"
       ],
-      "correct_option": "¿Cuántas horas a la semana practicas un instrumento o canto?",
+      "correct_option": "¿Cuántas horas a la semana practicas música (tocar un instrumento o cantar)?",
       "difficulty": 950,
       "demanda": "argumentacion",
       "distractores": {
