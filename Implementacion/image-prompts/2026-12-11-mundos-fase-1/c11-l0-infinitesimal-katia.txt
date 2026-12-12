@@ -1,0 +1,50 @@
+Referencia adjunta: referencias/katia-primer-plano-enteros.png
+
+refined educational pixel art, high-quality narrative 16/32-bit style, with visible pixel
+clusters, clean pixelated edges, block shading and subtle dithering; NO hyperrealistic digital
+painting or smooth illustration. Keep the visual language of the existing assets: KatIA readable
+in the foreground/mid-ground, contained scene, few secondary characters, clear teaching objects
+on a table, deck or bench, night-blue shadows, warm lamp or sun light, small teal accents on
+KatIA's ocular and on brass instruments. Horizontal 16:9 composition for a dark interface, with
+KatIA on one third of the frame so the image can be cropped into a wide strip without losing
+her.
+
+Landscape 16:9, native landscape PNG at least 1400 pixels wide; keep KatIA's face and action inside the central horizontal band for wide-header cropping.
+
+KatIA canonical block: an adult cyborg cat, serene and
+Socratic, not a childlike mascot: white face with a rounded adult muzzle, calm and observant
+expression, visible green almond-shaped eye on the viewer's RIGHT, teal mechanical ocular with
+grey plates on the viewer's LEFT, asymmetric orange/black marking on the forehead and ear,
+ear piercings. Her anatomical LEFT arm (viewer's right in a frontal view) is mechanical all the
+way through the wrist, hand and articulated fingers; her anatomical RIGHT arm is white fur.
+Never end a mechanical forearm in a fur hand; never mirror the face to fix the arms.
+
+Wardrobe (OWNER-APPROVED, overrides any older clothing mentions): Owner-approved women's late-1600s dark-green mantua-style scholarly dress, a naturally fitting bodice and long full draped skirt, muted plum underskirt, ivory chemise with a modest folded linen kerchief, soft organic-arm sleeve and adapted open mechanical-arm sleeve. Match the approved cover's ordinary medium adult build and original face exactly. Do not slim or enlarge her, pinch her waist, add curves, makeup or accessories. No masculine coat, waistcoat or cravat.
+
+World rules: anthropomorphic animals only (bipedal cats in period clothes): a farm
+helper, an instrument maker's apprentice. **No historical person is portrayed** (no Newton, no
+Leibniz, no Bernoulli as a character); their work is told through objects. No crowds.
+
+**Text:** no legible text, number or letter in any language — with one allowed exception, the
+mathematical sign written in C11.L0 below, which is the point of that image.
+
+**Hard rule, style negatives:** as in `08` (situation, never solution; no realistic humans, no
+smooth digital painting, no sci-fi, no anime/chibi). Also: no apple falling on a head, no
+cartoon "eureka" moment.
+
+Hard rule:  describe the SITUATION, never the SOLUTION. No image shows a computed result or
+objects arranged so that the exercise can be solved by counting in the picture.
+
+**Style negatives:** no pirate-movie look, no treasure chests, no galleon battle, no tourist
+sunset panorama, no saturated neon, no hard sci-fi, no anime/chibi, no realistic humans, no
+smooth digital painting, no turning KatIA into a fully metal cat.
+
+Scene: The farmhouse room of C11-N3 at night, lit by one candle. A long ribbon is stretched across
+the table and cut at its middle; one half is cut at its middle, and so on, the last pieces so
+small they look like crumbs. On a small slate on the wall, the only writing in this set of
+images, in clear chalk: «0,999…» and nothing else. KatIA, in the left third, looks from the
+crumbs to the slate with her head slightly tilted, her teal ocular lit. Moonlit window behind.
+
+REFERENCE ROLES: Image 1 is the original canonical identity reference. Image 2 is the OWNER-APPROVED world cover, for the exact female wardrobe, ordinary medium build, face and pixel-art continuity ONLY; create the NEW scene above, do not copy its background or pose. Preserve side placement: ocular VIEWER LEFT, green eye VIEWER RIGHT; in a frontal view the fully mechanical arm and every metal finger are VIEWER RIGHT. The organic hand is white fur. No extra limbs, no fur hand at a mechanical wrist, no mirrored face. Adult cat scholar, calm and capable. No humans or historic portraits. No readable letters or digits anywhere. EXCEPTION for this scene only: the slate must contain exactly «0,999…» and absolutely no other writing.
+
+Intentos: 1

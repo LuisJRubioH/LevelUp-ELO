@@ -17,7 +17,7 @@ This folder holds native PNG review assets and their exact prompts. No applicati
 | Group | Planned | Saved |
 |---|---:|---:|
 | Trigonometry 10 | 4 | 4 |
-| Precalculus 11 | 6 | 0 |
+| Precalculus 11 | 6 | 6 |
 | Statistics 10/11 | 8 | 0 |
 | Shared reactions | 2 | 0 |
 
@@ -26,3 +26,7 @@ This folder holds native PNG review assets and their exact prompts. No applicati
 All four trigonometry scenes were visually inspected for identity, wardrobe, standard build, mechanical laterality/fingers, scene, readable text and header framing. The logbook cabin was regenerated to replace masonry with a wooden caravel cabin; the orbit was regenerated so the pins are inside the oval and the string is tensioned by a pencil. Exact selected prompts and attempt counts are beside each PNG. These are narrative illustrations, not scale diagrams for extracting measurements.
 
 Generation uses the built-in image tool. Native landscape outputs are preserved without cropping, resizing or pixel editing; PNG headers and sizes are verified before saving. The original encargo-11 checker still verifies only the three approved pilots, not these 20 continuation assets.
+
+## Second batch review
+
+All six precalculus scenes were inspected. The two grids were regenerated to show matching growing spirals; the farmhouse sheet was regenerated with polygons inscribed in the same circle; the ruler was regenerated to touch the ellipse at one point rather than cross it. The only readable writing is the explicitly required `0,999…` on the infinitesimal lesson's slate. The chest carries a copper die and stamped copper, a tied bale, reed pen and papyrus. Identity, approved dress/build, hands and mechanical laterality were checked in every selected output.
