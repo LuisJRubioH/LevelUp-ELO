@@ -114,11 +114,11 @@ html.light .lue-dx {
 .lue-dx .dx-result-meta p { color: var(--dim); font-size: 13.5px; margin: 8px 0 0; line-height: 1.5; }
 .lue-dx .dx-themes { background: var(--surface-2); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px 20px; margin-bottom: 22px; }
 .lue-dx .dx-themes h3 { font-family: var(--font-display); font-weight: 700; font-size: 14px; margin: 0 0 14px; }
-.lue-dx .dx-theme { display: grid; grid-template-columns: 1fr 96px; align-items: center; gap: 12px; padding: 9px 0; border-bottom: 1px solid var(--border); }
+.lue-dx .dx-theme { display: grid; grid-template-columns: 1fr 112px; align-items: center; gap: 12px; padding: 9px 0; border-bottom: 1px solid var(--border); }
 .lue-dx .dx-theme:last-child { border: none; }
 .lue-dx .dx-theme .tl { font-size: 13.5px; color: var(--text); }
 .lue-dx .dx-theme .tl span { display: block; font-size: 11px; color: var(--mute); margin-top: 2px; }
-.lue-dx .dx-tag { font-size: 10.5px; font-weight: 700; padding: 4px 9px; border-radius: 999px; text-align: center; text-transform: uppercase; letter-spacing: .03em; }
+.lue-dx .dx-tag { font-size: 10.5px; font-weight: 700; padding: 4px 9px; border-radius: 999px; text-align: center; text-transform: uppercase; letter-spacing: .03em; white-space: nowrap; }
 .lue-dx .dx-tag.strong { color: #34d399; background: color-mix(in srgb, #34d399 14%, transparent); }
 .lue-dx .dx-tag.mid { color: var(--gold); background: color-mix(in srgb, var(--gold) 14%, transparent); }
 .lue-dx .dx-tag.gap { color: #f87171; background: color-mix(in srgb, #f87171 14%, transparent); }
@@ -146,5 +146,5 @@ html.light .lue-dx {
 
 @media (max-width: 560px) {
   .lue-dx .dx-choices { grid-template-columns: 1fr; }
-  .lue-dx .dx-theme { grid-template-columns: 1fr 80px; }
+  .lue-dx .dx-theme { grid-template-columns: 1fr 104px; }
 }

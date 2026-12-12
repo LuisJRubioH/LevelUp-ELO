@@ -7,3 +7,7 @@
 .ficha-page .fp-back:hover { color: inherit; }
 .ficha-page .fp-state { text-align: center; padding: 48px 0; color: var(--color-slate-400); }
 .ficha-page .fp-actions { max-width: 720px; margin: 20px auto 0; display: flex; flex-wrap: wrap; gap: 10px; justify-content: flex-end; }
+
+/* A «Practicar <tema>» with a long topic («Identidades y ecuaciones trigonométricas») must wrap
+   on a phone instead of running off the left edge (QA 12 dic 2026). */
+.ficha-page .fp-actions > button { white-space: normal; text-align: center; max-width: 100%; }
