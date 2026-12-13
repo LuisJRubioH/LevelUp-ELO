@@ -1204,6 +1204,65 @@
         ]
     },
     {
+        "id": "S11-07f968e3ed",
+        "content": "Un sistema de transporte masivo tiene varias estaciones ($E1$, $E2$, …) sobre una avenida. En condiciones normales, entre dos estaciones consecutivas, un bus se demora 4 minutos y en cada parada, 30 segundos. En la figura, los círculos sombreados representan las paradas de cada ruta ($R1$, $R2$, …).\n\nUn usuario que desea ir de $E1$ a $E10$ en el menor tiempo, determinó, con base en la figura, que la ruta que más le convenía tomar era $R2$ y estimó el tiempo que tardaría viajando en el bus así:\n\nI. Contó la cantidad de tramos entre estaciones consecutivas que había en su recorrido: 10.\n\nII. Multiplicó el número obtenido en I (10) por la cantidad de minutos (4) que tardará entre dos estaciones consecutivas: 40 minutos.\n\nIII. Al resultado anterior le sumó 30 segundos por la parada que hará en $E6$: 40,5 minutos.\n\nEste procedimiento es incorrecto en el(los) paso(s)",
+        "difficulty": 1300,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "propiedades de las operaciones y notación científica",
+        "options": [
+            "I solamente.",
+            "I y II solamente.",
+            "II solamente.",
+            "II y III solamente."
+        ],
+        "correct_option": "I solamente.",
+        "tags": [
+            "Argumentación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_04_01.webp"
+    },
+    {
+        "id": "S11-9f42f6205b",
+        "content": "Un asteroide pasa cerca de un planeta y la fuerza gravitacional que este produce afecta la trayectoria del asteroide, de forma que se describe mediante una parábola. Un astrónomo conoce las coordenadas de dos puntos, $M$ y $N$, por los cuales pasó el asteroide y elaboró esta gráfica.\n\nSi se necesita hallar los valores $a$, $b$ y $c$ que describen la ecuación de la parábola $y=ax^2+bx+c$, ¿qué información adicional se debe conocer?",
+        "difficulty": 1350,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "La coordenada $x$ del vértice de la parábola.",
+            "Un tercer punto de la parábola que se describe.",
+            "Si la parábola abre hacia arriba o hacia abajo.",
+            "Las distancias entre el planeta y los puntos $M$ y $N$."
+        ],
+        "correct_option": "Un tercer punto de la parábola que se describe.",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_04_02.webp"
+    },
+    {
+        "id": "S11-c2b8426ee8",
+        "content": "En un juego, el animador elige tres números positivos, $X$, $Z$ y $W$, y una vez elegidos debe proveerles a los participantes información que permita hallar los números, declarando ganador al jugador que primero los encuentre. En una ocasión, el animador les suministró como pistas a los participantes los valores $R=XZ$, $S=XW$ y $T=ZW$, información suficiente para hallar los valores de $X$, $Z$ y $W$. Una de las jugadoras quiere hallar $X$ primero; la forma de hallarlo es resolviendo",
+        "difficulty": 1500,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "$R+S$",
+            "$\\sqrt{RST}$",
+            "$\\dfrac{R+S-T}{2}$",
+            "$\\sqrt{\\dfrac{RS}{T}}$"
+        ],
+        "correct_option": "$\\sqrt{\\dfrac{RS}{T}}$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido no genérico"
+        ]
+    },
+    {
         "id": "S11-b9d420101d",
         "content": "La gráfica muestra los kilogramos de material reciclable recogidos por un barrio durante cuatro días. ¿Cuántos kilogramos más se recogieron el jueves que el martes?",
         "difficulty": 800,
@@ -2257,6 +2316,25 @@
         ]
     },
     {
+        "id": "S11-1f4c6bfe8e",
+        "content": "A partir de un conjunto de números $S$, cuyo promedio es 9 y desviación estándar 3, se construye un nuevo conjunto de números $T$, tomando cada elemento de $S$ y sumándole 4 unidades. Si, por ejemplo, 8 es un elemento de $S$, entonces el número $8+4=12$ es un elemento de $T$. Es correcto afirmar, entonces, que para los elementos del conjunto $T$ su promedio y su desviación estándar son, respectivamente,",
+        "difficulty": 1250,
+        "topic": "Estadística",
+        "subtopic": "varianza, percentiles, mediana y correlación",
+        "options": [
+            "9 y 3.",
+            "9 y 7.",
+            "13 y 3.",
+            "13 y 7."
+        ],
+        "correct_option": "13 y 3.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
         "id": "S11-83ce98257b",
         "content": "En el plano de un barrio, la biblioteca está en $(2,1)$ y el puesto de salud en $(2,6)$. Cada unidad representa una cuadra. ¿Cuál es la distancia en línea recta entre ambos lugares?",
         "difficulty": 800,
@@ -3201,5 +3279,45 @@
             "Contenido genérico"
         ],
         "image_url": "items/assets/saber11/geometria_03_13.webp"
+    },
+    {
+        "id": "S11-fb6193676a",
+        "content": "Un *octágono regular* es un polígono de ocho lados y ocho ángulos internos congruentes. La figura muestra un octágono regular inscrito en una circunferencia de radio 2.\n\nCon la expresión $x=\\dfrac{2\\operatorname{sen}45^\\circ}{\\operatorname{sen}67{,}5^\\circ}$ se puede calcular en el octágono de la figura, la medida del",
+        "difficulty": 1450,
+        "topic": "Geometría",
+        "subtopic": "polígonos y pirámides",
+        "options": [
+            "ángulo $OPQ$.",
+            "segmento $PQ$.",
+            "ángulo $QOP$.",
+            "segmento $OQ$."
+        ],
+        "correct_option": "segmento $PQ$.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_04_01.webp"
+    },
+    {
+        "id": "S11-dedbd6d4cb",
+        "content": "A un estudiante se le pide construir un triángulo isósceles dentro de una circunferencia. Para ello, el estudiante hace la construcción que se muestra en la figura, donde el punto $P$ es el centro de la circunferencia.\n\nCon base en la construcción, ¿qué condición es necesaria para que el triángulo sea isósceles?",
+        "difficulty": 1100,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "Que el lado $\\overline{RQ}$ mida diferente que los otros lados.",
+            "Que el $\\angle QPR$ sea un ángulo recto.",
+            "Que el $\\angle PQR$ sea un ángulo recto.",
+            "Que los lados $\\overline{PQ}$ y $\\overline{PR}$ sean radios de la circunferencia."
+        ],
+        "correct_option": "Que los lados $\\overline{PQ}$ y $\\overline{PR}$ sean radios de la circunferencia.",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_04_02.webp"
     }
 ]
