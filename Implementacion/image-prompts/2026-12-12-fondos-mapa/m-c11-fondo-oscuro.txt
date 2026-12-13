@@ -1,0 +1,22 @@
+refined educational pixel art, high-quality 16/32-bit style, visible pixel clusters, clean
+pixelated edges, block shading and subtle dithering; NO hyperrealistic painting or smooth
+illustration. Seamless-feeling top-down texture seen from directly above, portrait 2:3 frame.
+Calm, low-contrast centre (the middle 60 % of the width nearly empty, like a quiet surface), small
+decorative details only near the left and right edges. No path, no road, no line running down the
+middle. No characters, no people, no animals, no readable text, letters or numbers, no logos, no
+frame or border.
+
+for a dark interface: deep night-blue and charcoal base, details in muted
+tones, a few small teal (#2dd4bf) and soft violet (#a78bfa) glints, overall brightness low so white
+labels stay readable on top.
+
+The top of a scholar's writing desk of the 1680s seen from above: dark walnut wood grain, at the
+edges a quill and inkwell, a brass pocket watch, a small prism casting a thin rainbow, loose
+sheets with faint curves and tangent lines drawn on them (no letters or numbers). Centre: plain
+wood with soft grain.
+
+Native portrait PNG, 2:3 aspect ratio, at least 1024 pixels wide. Strict orthographic overhead view. Keep ALL objects within the outermost 20 percent on either side; the middle 60 percent is a continuous nearly empty low-contrast surface. Do not add a route, central decorative stripe, title, typography, signature, characters or frame. No numerals on instruments, watch faces or measuring tools. No perspective horizon or cast shadows implying upright buildings. Decoration should still make sense when this image is vertically mirrored by the app.
+
+Geometry correction: on every loose paper, show only a faint simple U-shaped parabola and ONE short horizontal tangent at its bottom vertex, touching the curve only at the vertex. No crossing secants, no axes, no dots, no X-shaped drawings. Small prism rainbows must remain in the outer side margins. A pocket watch has two tiny hands and NO numbers or ticks.
+
+Intentos: 2

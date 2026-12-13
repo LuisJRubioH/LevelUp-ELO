@@ -1,0 +1,20 @@
+refined educational pixel art, high-quality 16/32-bit style, visible pixel clusters, clean
+pixelated edges, block shading and subtle dithering; NO hyperrealistic painting or smooth
+illustration. Seamless-feeling top-down texture seen from directly above, portrait 2:3 frame.
+Calm, low-contrast centre (the middle 60 % of the width nearly empty, like a quiet surface), small
+decorative details only near the left and right edges. No path, no road, no line running down the
+middle. No characters, no people, no animals, no readable text, letters or numbers, no logos, no
+frame or border.
+
+for a dark interface: deep night-blue and charcoal base, details in muted
+tones, a few small teal (#2dd4bf) and soft violet (#a78bfa) glints, overall brightness low so white
+labels stay readable on top.
+
+A sea chart of the age of the sea pilots seen from above: a calm ocean surface with tiny pixel
+wave marks, faint rhumb lines radiating from a compass rose that is only partly visible at one
+edge, a small brass astrolabe and a ship's cross-staff lying at the edges as if on the chart,
+a few tiny islands and coastline fragments near the sides. Centre: open, quiet sea.
+
+Native portrait PNG, 2:3 aspect ratio, at least 1024 pixels wide. Strict orthographic overhead view. Keep ALL objects within the outermost 20 percent on either side; the middle 60 percent is a continuous nearly empty low-contrast surface. Do not add a route, central decorative stripe, title, typography, signature, characters or frame. No numerals on instruments, watch faces or measuring tools. No perspective horizon or cast shadows implying upright buildings. Decoration should still make sense when this image is vertically mirrored by the app. Compass rose only at an outer edge; its very faint short rhumb lines stay at that edge and never cross the calm centre. Instruments rest flat on the chart.
+
+Intentos: 1
