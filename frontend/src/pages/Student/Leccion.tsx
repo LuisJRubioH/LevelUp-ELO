@@ -58,7 +58,7 @@ export function Leccion() {
           <article className="lue-ficha" aria-labelledby={`leccion-${data.id}`}>
             <header className="fv-head">
               <span className="fv-kicker">
-                {t("leccion.kicker")} · {data.topic} · {t("leccion.noRating")}
+                {t("leccion.kicker")} · {data.topic}
               </span>
               <h2 id={`leccion-${data.id}`}>{data.title}</h2>
               <p className="fv-purpose"><InlineText text={data.purpose} /></p>
