@@ -22,6 +22,7 @@ from src.domain.bank.olympiad import (  # noqa: E402
     copy_id,
     source_courses,
 )
+from src.domain.bank.semillero_10_11 import borrowed_source  # noqa: E402  (FR-113)
 
 
 def _check(*args):
@@ -62,13 +63,16 @@ def test_spec008_o_a_hand_edited_olympiad_bank_fails_the_check(tmp_path):
 def test_spec008_o_each_bank_is_its_grades_sources_copied():
     """FR-038, US7-AS1, FR-075: every item of a grade's Semillero and Colegio courses (of the
     topics a course lends) that is not reserved, each under its `OLI<g>-` id with the same
-    statement, answer and topic."""
+    statement, answer and topic — a Semillero copy of a source item the grade already copies once
+    (FR-113) excepted."""
     for grade in OLYMPIAD_GRADES:
+        courses = source_courses(grade, SEMILLERO_SUBJECTS)
+        every = {i["id"] for course in courses for i in _items(course)}
         expected = [
             item
-            for course in source_courses(grade, SEMILLERO_SUBJECTS)
+            for course in courses
             for item in copied_items(grade, course, _items(course))
-            if item.get("reserved") is not True
+            if item.get("reserved") is not True and borrowed_source(item["id"]) not in every
         ]
         bank = {
             item["id"]: item

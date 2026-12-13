@@ -5,13 +5,17 @@ Cada curso `items/bank/semillero/<materia>_semillero_<g>.json` (g = 10, 11) guar
 ítems escritos a mano, tal cual (se corrigen ahí), y después las preguntas nuevas de
 `items/source/semillero_10_11/<materia>_semillero_<g>_<nn>.json`, con id `SEM<g>-<hash de tema,
 enunciado y opciones>`. Los ítems `SEM<g>-` no se editan en el banco: se edita la fuente y se
-regenera. Una pregunta con `duda` espera fuera.
+regenera. Una pregunta con `duda` espera fuera. Al final van las copias de los temas que el curso
+toma de un curso de Colegio (`BORROWED`, spec 008 FR-113: oblicuángulos y cónicas de
+`trigonometria` en Geometría Semillero 10.° y 11.°), con id `SEM<g>-<id de origen>`; se corrigen en
+su curso de origen.
 
     python scripts/build_semillero_bank.py           # escribe los doce bancos
     python scripts/build_semillero_bank.py --check   # no escribe: falla si un banco no es, byte a
                                                      # byte, lo que este script escribe
 
-Después de regenerar: `python scripts/build_olympiad_bank.py` (Olimpiada 10.° y 11.° copian estos
+Corre después de `build_trigonometria_bank.py`, que escribe lo que se copia. Después de regenerar:
+`python scripts/build_olympiad_bank.py` (Olimpiada 10.° y 11.° copian estos
 cursos) y `python scripts/update_id_manifest.py`.
 """
 
@@ -27,7 +31,9 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from src.domain.bank.semillero_10_11 import (  # noqa: E402
+    BORROWED,
     TOPICS,
+    borrowed_items,
     compose,
     goal_problems,
     prefix,
@@ -35,6 +41,7 @@ from src.domain.bank.semillero_10_11 import (  # noqa: E402
 )
 
 SOURCE = ROOT / "items" / "source" / "semillero_10_11"
+COLEGIO = ROOT / "items" / "bank"
 BANKS = ROOT / "items" / "bank" / "semillero"
 MANIFEST = ROOT / "items" / "id_manifest.json"
 
@@ -63,13 +70,16 @@ def build(source: Path | None = None, banks: Path | None = None, manifest: Path 
     texts: dict[str, str] = {}
     waiting: list[str] = []
     goals: list[str] = []
+    lenders = {c for pairs in BORROWED.values() for c, _t in pairs}
+    colegio = {c: json.loads((COLEGIO / f"{c}.json").read_text(encoding="utf-8")) for c in lenders}
     for course in TOPICS:
         path = banks / f"{course}.json"
         bank = json.loads(path.read_text(encoding="utf-8")) if path.is_file() else []
         published = [
             i for i, (c, _t) in ids.items() if c == course and i.startswith(prefix(course))
         ]
-        items, found, wait = compose(course, bank, batches[course], published)
+        copies = borrowed_items(course, colegio)
+        items, found, wait = compose(course, bank, batches[course], published, copies)
         texts[course] = json.dumps(items, ensure_ascii=False, indent=4) + "\n"
         problems += found
         waiting += wait

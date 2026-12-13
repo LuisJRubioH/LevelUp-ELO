@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import re
 
+from src.domain.bank.semillero_10_11 import borrowed_source
 from src.domain.entities import SEMILLERO_GRADES
 
 OLYMPIAD_GRADES = ("6", "7", "8", "9", "10", "11")
@@ -120,13 +121,17 @@ def compose(
     retired, rebuilt from its source (FR-011: an id never leaves the bank); one that cannot be
     rebuilt is a problem. `practice` are the course's practice questions (spec 008 OP), after its
     own items; a published practice id no batch yields stays, retired, as `previous` (the bank as
-    last written) holds it."""
+    last written) holds it. A Semillero item that copies an item of another source (spec 008
+    FR-113) is not copied again: the bank already holds that source item."""
     bank: list[dict] = []
     problems: list[str] = []
     prefix = copy_id(grade, "")
+    source_ids = {item["id"] for items in sources for item in items}
     for items in sources:
         for item in items:
             if item.get("reserved") is True:
+                continue
+            if borrowed_source(str(item.get("id", ""))) in source_ids:
                 continue
             bank.append(_copy(grade, item, item.get("retired") is True))
     for item in own:

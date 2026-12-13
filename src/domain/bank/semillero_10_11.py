@@ -91,6 +91,33 @@ TOPICS: dict[str, dict[str, tuple[str, ...]]] = {
     },
 }  # fmt: skip
 
+# Whole topics a Semillero course takes from a Colegio course (spec 008 SO, FR-113; owner,
+# 2026-12-13): each item of those topics enters as a copy with id `SEM<g>-<source id>`, after the
+# new questions; the source keeps its own. Olimpiada 10.° and 11.° already copy the Colegio course,
+# so they skip these copies (`olympiad.compose`).
+BORROWED: dict[str, tuple[tuple[str, str], ...]] = {
+    "geometria_semillero_10": (
+        ("trigonometria", "Triángulos oblicuángulos"),
+        ("trigonometria", "Geometría analítica y cónicas"),
+    ),
+    "geometria_semillero_11": (
+        ("trigonometria", "Triángulos oblicuángulos"),
+        ("trigonometria", "Geometría analítica y cónicas"),
+    ),
+}
+
+# What a borrowed copy carries, in this order (the source's statement, answer, rating keys, image).
+BORROWED_FIELDS = (
+    "content",
+    "difficulty",
+    "topic",
+    "subtopic",
+    "options",
+    "correct_option",
+    "tags",
+    "image_url",
+)
+
 # The goals each course's new questions reach (FR-100), the rules of check_encargo_03 --final.
 MIN_NEW = 12
 MIN_PER_TOPIC = 5
@@ -117,6 +144,42 @@ _FILE = re.compile(r"^(?P<course>[a-z_]+_semillero_(?P<grade>\d+))_(?P<nn>\d{2})
 def prefix(course: str) -> str:
     """The id prefix of a course's new questions: `SEM10-`, `SEM11-`."""
     return f"SEM{course.rsplit('_', 1)[1]}-"
+
+
+_HASH = re.compile(r"^[0-9a-f]{10}$")
+
+
+def borrowed_id(course: str, source_id: str) -> str:
+    """The id of a borrowed copy (FR-113): the course's prefix and the source item's id."""
+    return prefix(course) + source_id
+
+
+def borrowed_source(item_id: str) -> str | None:
+    """The source id a `SEM<g>-` id copies (FR-113), or None for a new question (a hash id) or an
+    id outside the prefix."""
+    match = re.match(r"^SEM(?:10|11)-(?P<rest>.+)$", item_id or "")
+    if not match or _HASH.match(match["rest"]):
+        return None
+    return match["rest"]
+
+
+def borrowed_items(course: str, colegio: dict[str, list[dict]]) -> list[dict]:
+    """The copies a course takes from its `BORROWED` topics, in the source's order; `colegio`
+    holds each lending course's bank. A reserved item is not copied; a retired one is copied
+    retired."""
+    copies: list[dict] = []
+    for source_course_id, topic in BORROWED.get(course, ()):
+        for item in colegio.get(source_course_id, []):
+            if item.get("topic") != topic or item.get("reserved") is True:
+                continue
+            copy = {"id": borrowed_id(course, item["id"])}
+            for field in BORROWED_FIELDS:
+                if field in item:
+                    copy[field] = item[field]
+            if item.get("retired") is True:
+                copy["retired"] = True
+            copies.append(copy)
+    return copies
 
 
 def source_course(file_name: str) -> str | None:
@@ -210,13 +273,15 @@ def compose(
     bank: list[dict],
     batches: list[tuple[str, list]],
     published: list[str],
+    borrowed: list[dict] = (),
 ) -> tuple[list[dict], list[str], list[str]]:
     """A course's bank, its problems and the questions waiting on a doubt.
 
     `bank` is the course's bank as it stands: its hand-written items (any id but the course's
     prefix) come first, as written; then each question of `batches` — `(file name, questions)` of
-    this course, in file-name order — as `SEM<g>-…`; then each `published` id of the prefix no
-    source yields any more, retired, as the bank last held it (FR-011)."""
+    this course, in file-name order — as `SEM<g>-…`; then the `borrowed` copies (FR-113); then each
+    `published` id of the prefix no source yields any more, retired, as the bank last held it
+    (FR-011)."""
     mark = prefix(course)
     hand = [dict(i) for i in bank if not str(i.get("id", "")).startswith(mark)]
     previous = {i["id"]: i for i in bank if str(i.get("id", "")).startswith(mark)}
@@ -240,6 +305,13 @@ def compose(
                 continue
             seen[item["id"]] = where
             new.append(item)
+    copies: list[dict] = []
+    for item in borrowed:
+        if item["id"] in seen:
+            problems.append(f"{item['id']}: id duplicado")
+            continue
+        seen[item["id"]] = "copia"
+        copies.append(dict(item))
     kept: list[dict] = []
     for ident in published:
         if not ident.startswith(mark) or ident in seen:
@@ -252,7 +324,7 @@ def compose(
             )
             continue
         kept.append({**old, "retired": True})
-    return hand + new + kept, problems, waiting
+    return hand + new + copies + kept, problems, waiting
 
 
 def band(difficulty: int) -> int:

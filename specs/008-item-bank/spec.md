@@ -135,6 +135,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **ES** | Two Colegio courses, «Estadística 10.°» and «Estadística 11.°», on the closed lists of `Implementacion/MAPA_ESTADISTICA_10_11.md` (8 topics, 29 subtopics): 107 items of `saber11_matematicas` and `probabilidad` copied under `ES<g>-<source id>` (the sources keep theirs) and 132 new questions written by the planner in the map's template, every numeric key checked by computation; both banks a generator's output that CI checks byte for byte; one demand tag per item, at most half routine per subtopic; one ficha per subtopic; the trail walks the statistics map's route | closed |
 | **EE** | Every topic of the two statistics courses opens with an entry lesson too (owner, 2026-12-11, through the coordinator: the statistics lessons, as EN wrote 10.° and 11.°'s): eight lessons in LE's format — E10.M0, C0, D0, P0 and E11.E0, T0, P0, R0 — each an «Apartado» row of `MAPA_ESTADISTICA_10_11.md` § 3 right before its topic's first subtopic; FR-102 extended to both courses; text and one test only, no code change | closed |
 | **LI** | Every entry lesson of 10.° and 11.° (map and statistics) carries a slot for KatIA's picture at its head (owner, 2026-12-11: «¿dejaste los espacios para las imágenes de KatIA?»): a lesson may hold a picture line, read as an image block; the API leaves out a picture whose WebP is not in `frontend/public/` yet; nine new prompts for the map's new lessons, the statistics lessons reuse their unit's image | closed |
+| **SO** | Geometría Semillero 10.° and 11.° carry the oblique triangles and the conics (owner, 2026-12-13: «agrega las preguntas al semillero y al grado»; the grade course and both olympiads already had them): every unreserved item of «Triángulos oblicuángulos» and «Geometría analítica y cónicas» of `trigonometria` copied under `SEM<g>-<source id>` by the Semillero generator, the source keeping its own; Olimpiada 10.° and 11.° skip these copies, since they already copy the source | closed |
 
 ## Clarifications
 
@@ -1332,6 +1333,13 @@ subtopic, their demand tags and difficulty; check each subtopic's ficha.
   spaces or `$`) another new question, an item of any bank, or a question of any source — the
   olympiad's own practice questions included.
 
+- **FR-113** [CHANGE]: Geometría Semillero 10.° and 11.° shall end, after their new questions, with
+  a copy of every item of `trigonometria` whose topic is «Triángulos oblicuángulos» or «Geometría
+  analítica y cónicas» and that is not reserved, with id `SEM<g>-<source id>`, the source's
+  statement, answer, difficulty, topic, subtopic, tags and image, retired when the source is
+  (`BORROWED` in `src/domain/bank/semillero_10_11.py`); an olympiad course shall not copy a
+  Semillero copy whose source item it already copies.
+
 **Entry lessons for every topic (EN)**
 
 - **FR-102** [CHANGE]: Each topic of the closed lists of `trigonometria`, `precalculo_calculo`,
@@ -1622,6 +1630,7 @@ closes their delivery.
 | FR-099 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_hand_items_first_then_the_new_questions`<br>`tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_a_published_question_never_leaves_the_bank`<br>`tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_the_committed_banks_are_the_generators_output` |
 | FR-100 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_each_course_reaches_its_goals` |
 | FR-101 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_no_new_question_repeats_one_already_written` |
+| FR-113 | SO | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_so_geometry_semillero_carries_oblique_triangles_and_conics`<br>`tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_so_a_borrowed_copy_follows_its_source`<br>`tests/unit/scripts/test_build_olympiad_bank.py::test_spec008_o_each_bank_is_its_grades_sources_copied` |
 | US22-AS1 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_hand_items_first_then_the_new_questions`<br>`tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_each_course_reaches_its_goals` |
 | US22-AS2 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_the_olympiads_copy_the_new_questions` |
 | FR-102 | EN | `tests/unit/domain/test_spec008_le_lecciones.py::test_spec008_le_every_topic_opens_with_its_entry_lesson`<br>`tests/unit/domain/test_spec008_le_lecciones.py::test_spec008_le_every_committed_lesson_follows_the_format` |
