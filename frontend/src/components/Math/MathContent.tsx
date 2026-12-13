@@ -22,6 +22,11 @@ function normalizeLatex(source: string): string {
     value = value.slice(2, -2);
   }
 
+  // «30°» escrito con el signo ° del teclado: KaTeX lo deja como un símbolo suelto y en
+  // pantalla queda separado del número («30 °»). Como exponente queda pegado, igual que
+  // `30^\circ`. Dentro de un \text{…} no se toca: ahí un exponente no es válido.
+  if (!/\\text\{[^}]*°/.test(value)) value = value.replace(/°/g, "{}^{\\circ}");
+
   return value
     .replace(/\\\\(?=[A-Za-z])/g, "\\")
     .replace(/\\(mathbb|mathbf|mathrm)([A-Z0-9])\b/g, "\\$1{$2}")

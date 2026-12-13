@@ -17,8 +17,11 @@ i18n
     interpolation: {
       escapeValue: false,
     },
+    // Sin idioma guardado, español: el contenido (lecciones, fichas, preguntas) solo
+    // existe en español, y un celular en inglés mostraba la barra inferior en inglés
+    // sobre una lección en español. El botón ES/EN del menú sigue cambiándolo.
     detection: {
-      order: ["localStorage", "navigator"],
+      order: ["localStorage"],
       caches: ["localStorage"],
       lookupLocalStorage: "levelup-lang",
     },
