@@ -1255,8 +1255,8 @@ const en: TranslationKeys = {
 
   // ── PvP League (survey 007 V14) ───────────────────────────────────────────
   league: {
-    eyebrow: "League · 1 vs 1",
-    title: "⚔️ PvP Arena",
+    eyebrow: "League",
+    title: "⚔️ 1v1 Duel",
     introBefore: "Challenge another student to a 10-question race. Each right answer scores a point; ",
     introStrong: "your ELO moves with the final result",
     introAfter: ".",
@@ -1264,7 +1264,7 @@ const en: TranslationKeys = {
     pickPlaceholder: "— select —",
     findOpponent: "Find an opponent →",
     pickFirst: "Choose a subject to find an opponent.",
-    connecting: "Connecting to the arena…",
+    connecting: "Connecting to the League…",
     searching: "Looking for an opponent…",
     searchingHint: "Waiting for another student to join the same subject.",
     cancel: "Cancel",
@@ -1317,7 +1317,7 @@ const en: TranslationKeys = {
       serverError: "There was a problem on the server. Try again.",
       lostMatch: "The connection to the match was lost.",
       noRival: "The search for a rival ended without finding anyone. Try again.",
-      cannotConnect: "We could not connect to the arena. Try again.",
+      cannotConnect: "We could not connect to the League. Try again.",
       accessExpired:
         "Your account's access period has ended. Your progress is saved. Contact the administrator if you need more access.",
       matchOver: "The match is over: you did not come back in time and it counted as abandoned.",

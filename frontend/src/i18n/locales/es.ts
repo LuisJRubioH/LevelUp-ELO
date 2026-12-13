@@ -1258,8 +1258,8 @@ const es = {
 
   // ── Liga PvP (estudio 007 V14) ───────────────────────────────────────────
   league: {
-    eyebrow: "Liga · 1 contra 1",
-    title: "⚔️ Arena PvP",
+    eyebrow: "Liga",
+    title: "⚔️ Duelo 1 contra 1",
     introBefore: "Reta a otro estudiante en una carrera de 10 preguntas. Cada acierto suma un punto; el ",
     introStrong: "ELO se mueve por el resultado final",
     introAfter: ".",
@@ -1267,7 +1267,7 @@ const es = {
     pickPlaceholder: "— selecciona —",
     findOpponent: "Buscar rival →",
     pickFirst: "Elige una materia para buscar rival.",
-    connecting: "Conectando a la arena…",
+    connecting: "Conectando con la Liga…",
     searching: "Buscando rival…",
     searchingHint: "Esperando que otro estudiante entre a la misma materia.",
     cancel: "Cancelar",
@@ -1320,7 +1320,7 @@ const es = {
       serverError: "Hubo un problema en el servidor. Intenta de nuevo.",
       lostMatch: "Se perdió la conexión con la partida.",
       noRival: "La búsqueda de rival terminó sin encontrar a nadie. Intenta de nuevo.",
-      cannotConnect: "No pudimos conectar con la arena. Intenta de nuevo.",
+      cannotConnect: "No pudimos conectar con la Liga. Intenta de nuevo.",
       accessExpired:
         "El período de acceso de tu cuenta terminó. Tu progreso está guardado. Contacta al administrador si necesitas ampliar el acceso.",
       matchOver: "La partida ya terminó: no volviste a tiempo y contó como abandono.",
