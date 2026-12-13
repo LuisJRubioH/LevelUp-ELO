@@ -49,7 +49,8 @@ export function Button({
         "transition-[transform,background-color,border-color,box-shadow] duration-150 cursor-pointer",
         "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-400",
         "active:translate-y-px active:scale-[0.99]",
-        "disabled:opacity-50 disabled:cursor-not-allowed",
+        // Apagado se ve apagado: gris y sin brillo, no el color del botón a media opacidad.
+        "disabled:cursor-not-allowed disabled:border-slate-700 disabled:bg-slate-800 disabled:text-slate-500 disabled:shadow-none disabled:hover:bg-slate-800",
         variantClasses[variant],
         sizeClasses[size],
         className,

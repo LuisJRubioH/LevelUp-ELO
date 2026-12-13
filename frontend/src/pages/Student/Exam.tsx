@@ -559,10 +559,17 @@ function ExamSetup({
             !selectedCourse ||
             (mode === "template" && !activeTemplate)
           }
-          className="w-full bg-violet-600 hover:bg-violet-700 disabled:opacity-40 disabled:cursor-not-allowed text-white font-medium py-2.5 rounded-xl text-sm transition-colors"
+          aria-describedby={!selectedCourse ? "exam-pick-first" : undefined}
+          className="w-full bg-violet-600 hover:bg-violet-700 disabled:bg-slate-800 disabled:text-slate-500 disabled:hover:bg-slate-800 disabled:cursor-not-allowed text-white font-medium py-2.5 rounded-xl text-sm transition-colors"
         >
           {t("exam.start")}
         </button>
+        {/* Un botón apagado sin razón parece roto: se dice qué falta. */}
+        {!selectedCourse && (
+          <p id="exam-pick-first" className="mt-2 text-center text-xs text-slate-400">
+            {t("exam.pickFirst")}
+          </p>
+        )}
       </div>
     </div>
   );

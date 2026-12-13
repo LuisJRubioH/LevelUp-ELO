@@ -137,9 +137,18 @@ export function League() {
                 </Link>
               )}
 
-              <button className="dx-btn pv-cta" disabled={!selectedCourse} onClick={() => connect()}>
+              <button
+                className="dx-btn pv-cta"
+                disabled={!selectedCourse}
+                aria-describedby={!selectedCourse ? "pv-pick-first" : undefined}
+                onClick={() => connect()}
+              >
                 {t("league.findOpponent")}
               </button>
+              {/* Un botón apagado sin razón parece roto: se dice qué falta. */}
+              {!selectedCourse && (
+                <p id="pv-pick-first" className="pv-hint">{t("league.pickFirst")}</p>
+              )}
 
               {exhibition?.open && (
                 <motion.div
