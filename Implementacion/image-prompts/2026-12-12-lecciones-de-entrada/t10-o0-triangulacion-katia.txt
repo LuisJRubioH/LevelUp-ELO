@@ -1,0 +1,72 @@
+Referencia adjunta: referencias/katia-primer-plano-enteros.png
+Referencia adjunta: 2026-12-11-prueba-mundos/t10-00-portada-katia.png
+
+refined educational pixel art, high-quality narrative 16/32-bit style, with visible pixel
+clusters, clean pixelated edges, block shading and subtle dithering; NO hyperrealistic digital
+painting or smooth illustration. Keep the visual language of the existing assets: KatIA readable
+in the foreground/mid-ground, contained scene, few secondary characters, clear teaching objects
+on a table, deck or bench, night-blue shadows, warm lamp or sun light, small teal accents on
+KatIA's ocular and on brass instruments. Horizontal 16:9 composition for a dark interface, with
+KatIA on one third of the frame so the image can be cropped into a wide strip without losing
+her.
+
+KatIA canonical block: an adult cyborg cat, serene and
+Socratic, not a childlike mascot: white face with a rounded adult muzzle, calm and observant
+expression, visible green almond-shaped eye on the viewer's RIGHT, teal mechanical ocular with
+grey plates on the viewer's LEFT, asymmetric orange/black marking on the forehead and ear,
+ear piercings. Her anatomical LEFT arm (viewer's right in a frontal view) is mechanical all the
+way through the wrist, hand and articulated fingers; her anatomical RIGHT arm is white fur.
+Never end a mechanical forearm in a fur hand; never mirror the face to fix the arms.
+
+Wardrobe (OWNER-APPROVED, overrides any older clothing mentions): Owner-approved women's early-1500s travelling dress: dark-blue wool kirtle, comfortable square-necked bodice over an ivory gathered linen chemise, long full skirt, short muted-plum-lined cape, simple belt and pouch. Keep exactly the character's ordinary medium-build proportions seen in the approved cover: no thinning, no weight gain, no constricted waist, no exaggerated curves. Dress sleeve adapted to expose the mechanical left arm. Preserve the original face; no new spectacles or accessories. NOT a man's doublet or coat.
+
+World rules: anthropomorphic animals only, never humans: pilot apprentices,
+sailors, an astronomer's assistant — bipedal cats with varied coats in period work clothes.
+**No historical person is portrayed** (no Tycho, no Kepler, no Galileo as a character): their
+presence is told through objects (a mural quadrant, a sheaf of observation tables, an orbit
+drawing). No crowds.
+
+**Darién, not conquest (owner, 2026-12-11).** The first unit is about exploring and measuring
+a coast, the Darién coast where Santa María la Antigua del Darién was founded in 1510. Show sea,
+coast, jungle on the horizon and measurement; never soldiers, weapons, flags planted on land,
+chains, captives or a battle. No local people are drawn: the catalogue allows them only with
+sources a teacher has checked.
+
+**Period objects are allowed only because there is an image** (catalogue § 2, rule 2): the
+astrolabe, the cross-staff (*ballestilla*), the quadrant. Draw each clearly enough to be named
+in the lesson.
+
+**Text:** no legible text, number or letter in any language, anywhere in the image. Charts and
+tables show unreadable ink marks only.
+
+**Hard rule:** describe the SITUATION, never the SOLUTION. No image shows a computed result or
+objects arranged so that the exercise can be solved by counting in the picture.
+
+**Style negatives:** no pirate-movie look, no treasure chests, no galleon battle, no tourist
+sunset panorama, no saturated neon, no hard sci-fi, no anime/chibi, no realistic humans, no
+smooth digital painting, no turning KatIA into a fully metal cat.
+
+Hard rule:  describe the SITUATION, never the SOLUTION. No image shows a computed result or
+objects arranged so that the exercise can be solved by counting in the picture.
+
+**Style negatives:** no pirate-movie look, no treasure chests, no galleon battle, no tourist
+sunset panorama, no saturated neon, no hard sci-fi, no anime/chibi, no realistic humans, no
+smooth digital painting, no turning KatIA into a fully metal cat.
+
+Scene: The bank of a wide jungle river on the Darién coast, morning, around 1510. On the near bank,
+two wooden poles stand some distance apart with a taut cord between them (the base). Across the
+river, a single tall ceiba tree. KatIA, in the left third, stands at one pole sighting the tree
+along the arm of a brass quadrant held in her mechanical hand; a tabby apprentice at the other
+pole sights the same tree. Three faint lines of string on the ground suggest the triangle
+without closing it. No soldiers, weapons or flags; no people on the far bank. No legible text
+or numbers.
+
+REFERENCE ROLES: Image 1 is the original canonical identity reference. Image 2 is the OWNER-APPROVED world cover, for the exact female wardrobe, ordinary medium build, face and pixel-art continuity ONLY; create the NEW scene above, do not copy its background or pose. Preserve side placement: ocular VIEWER LEFT, green eye VIEWER RIGHT; in a frontal view the fully mechanical arm and every metal finger are VIEWER RIGHT. The organic hand is white fur. No extra limbs, no fur hand at a mechanical wrist, no mirrored face. Adult cat scholar, calm and capable. No humans or historic portraits. No readable letters or digits anywhere.
+
+OWNER CORRECTION: preserve the approved cover's standard medium adult build exactly, neither thin nor overweight. The entire anatomical LEFT mechanical shoulder, upper arm, elbow, wrist, hand and articulated metal fingers must be visible and uncovered by any sleeve, cape or shawl. Place the muted-plum cape on the organic fur shoulder and behind the back; it must not cross or cover the mechanical arm. Keep the approved feminine period dress, not masculine clothing. No spectacles. These entry illustrations have NO exception for readable writing: no legible digits, letters or words anywhere. Native landscape PNG, at least 1400 pixels wide, aspect ratio 16:9. KatIA remains in the left third; keep her face, both hands and the teaching action readable in the central horizontal band for a wide-header crop.
+
+The two near-bank stations share the same single far-bank target tree. Do not draw a rope across the water, do not close a complete solved diagram, and do not invent a right-angle marker.
+
+Critical river correction: the water must contain NO gold lines, NO ropes, NO drawn sight rays, and NO complete triangle. The tree across the river has NO string attached to it. There is only ONE physical baseline rope between the TWO posts on the SAME near bank. Any extra faint short strings lie only on the dry ground beside those posts and stop well before the water; they never connect to the far tree. The two cats look toward the same tree using instruments, without visible sight-ray lines.
+
+Intentos: 2

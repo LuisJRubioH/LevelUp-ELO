@@ -1,0 +1,58 @@
+Referencia adjunta: referencias/katia-primer-plano-enteros.png
+Referencia adjunta: 2026-12-11-prueba-mundos/c11-00-portada-katia.png
+
+refined educational pixel art, high-quality narrative 16/32-bit style, with visible pixel
+clusters, clean pixelated edges, block shading and subtle dithering; NO hyperrealistic digital
+painting or smooth illustration. Keep the visual language of the existing assets: KatIA readable
+in the foreground/mid-ground, contained scene, few secondary characters, clear teaching objects
+on a table, deck or bench, night-blue shadows, warm lamp or sun light, small teal accents on
+KatIA's ocular and on brass instruments. Horizontal 16:9 composition for a dark interface, with
+KatIA on one third of the frame so the image can be cropped into a wide strip without losing
+her.
+
+KatIA canonical block: an adult cyborg cat, serene and
+Socratic, not a childlike mascot: white face with a rounded adult muzzle, calm and observant
+expression, visible green almond-shaped eye on the viewer's RIGHT, teal mechanical ocular with
+grey plates on the viewer's LEFT, asymmetric orange/black marking on the forehead and ear,
+ear piercings. Her anatomical LEFT arm (viewer's right in a frontal view) is mechanical all the
+way through the wrist, hand and articulated fingers; her anatomical RIGHT arm is white fur.
+Never end a mechanical forearm in a fur hand; never mirror the face to fix the arms.
+
+Wardrobe (OWNER-APPROVED, overrides any older clothing mentions): Owner-approved women's late-1600s dark-green mantua-style scholarly dress, a naturally fitting bodice and long full draped skirt, muted plum underskirt, ivory chemise with a modest folded linen kerchief, soft organic-arm sleeve and adapted open mechanical-arm sleeve. Match the approved cover's ordinary medium adult build and original face exactly. Do not slim or enlarge her, pinch her waist, add curves, makeup or accessories. No masculine coat, waistcoat or cravat.
+
+World rules: anthropomorphic animals only (bipedal cats in period clothes): a farm
+helper, an instrument maker's apprentice. **No historical person is portrayed** (no Newton, no
+Leibniz, no Bernoulli as a character); their work is told through objects. No crowds.
+
+**Text:** no legible text, number or letter in any language — with one allowed exception, the
+mathematical sign written in C11.L0 below, which is the point of that image.
+
+**Hard rule, style negatives:** as in `08` (situation, never solution; no realistic humans, no
+smooth digital painting, no sci-fi, no anime/chibi). Also: no apple falling on a head, no
+cartoon "eureka" moment.
+
+Hard rule:  describe the SITUATION, never the SOLUTION. No image shows a computed result or
+objects arranged so that the exercise can be solved by counting in the picture.
+
+**Style negatives:** no pirate-movie look, no treasure chests, no galleon battle, no tourist
+sunset panorama, no saturated neon, no hard sci-fi, no anime/chibi, no realistic humans, no
+smooth digital painting, no turning KatIA into a fully metal cat.
+
+Scene: The instrument maker's workshop in London, 1690s, cream daylight. On the bench, a wooden box
+with a funnel on top and a small chute at the bottom: brass tokens go in the funnel and come
+out the chute changed into tokens of another shape, one by one, through visible gears. KatIA,
+in the left third, drops a token into the funnel with her mechanical fingers and holds the
+other kind of token, just out of the chute, in her fur hand. A second, smaller box sits next to
+it, its chute aimed into the first one's funnel (two machines chained). The grey cat instrument
+maker watches. No legible text or numbers.
+
+REFERENCE ROLES: Image 1 is the original canonical identity reference. Image 2 is the OWNER-APPROVED world cover, for the exact female wardrobe, ordinary medium build, face and pixel-art continuity ONLY; create the NEW scene above, do not copy its background or pose. Preserve side placement: ocular VIEWER LEFT, green eye VIEWER RIGHT; in a frontal view the fully mechanical arm and every metal finger are VIEWER RIGHT. The organic hand is white fur. No extra limbs, no fur hand at a mechanical wrist, no mirrored face. Adult cat scholar, calm and capable. No humans or historic portraits. No readable letters or digits anywhere.
+
+OWNER CORRECTION: preserve the approved cover's standard medium adult build exactly, neither thin nor overweight. The entire anatomical LEFT mechanical shoulder, upper arm, elbow, wrist, hand and articulated metal fingers must be visible and uncovered by any sleeve, cape or shawl. Place the muted-plum cape on the organic fur shoulder and behind the back; it must not cross or cover the mechanical arm. Keep the approved feminine period dress, not masculine clothing. No spectacles. These entry illustrations have NO exception for readable writing: no legible digits, letters or words anywhere. Native landscape PNG, at least 1400 pixels wide, aspect ratio 16:9. KatIA remains in the left third; keep her face, both hands and the teaching action readable in the central horizontal band for a wide-header crop.
+
+Show the complete input-to-output sequence clearly: a small token goes in the top funnel and a visibly different-shaped token emerges from the lower chute. The smaller second machine feeds the larger machine. All tokens are unmarked; visible gear wheels imply a mechanism without exposing a solved formula.
+
+Machine-chain correction: place the SMALLER machine on a RAISED WOODEN SHELF on the RIGHT. Its output chute descends DOWN-LEFT directly into the TOP FUNNEL of the larger machine at centre. Tokens travel from small machine to larger machine, never the reverse. The larger machine's separate LOWER FRONT CHUTE delivers a square token into the white-fur hand. KatIA drops a round input token into the larger top funnel with the metal fingers. No extra linking axle or ambiguous elevated conveyor connecting the funnels.
+The mechanical arm's shoulder and entire upper arm are uncovered METAL: remove the left chemise sleeve completely, no white-fur patch, no puff sleeve, no fabric over that shoulder. Preserve the canonical face and the standard approved medium build.
+
+Intentos: 2
