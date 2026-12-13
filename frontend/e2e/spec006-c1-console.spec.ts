@@ -140,7 +140,7 @@ test.describe("Consola docente — cifras del servidor y ventanas", () => {
     await page.goto("/teacher");
 
     await page.getByRole("button", { name: /Ranking/ }).click();
-    await expect(page.getByText("Por la media de sus cursos contigo")).toBeVisible();
+    await expect(page.getByText("Por la media de sus materias contigo")).toBeVisible();
     await expect(page.locator(".pod.p1")).toContainText("Ana");
     await expect(page.locator(".pod.p1")).toContainText("1500");
 

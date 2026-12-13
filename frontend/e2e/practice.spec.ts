@@ -50,7 +50,7 @@ test.describe("Sala de Práctica", () => {
     await page.getByRole("button", { name: "Enviar respuesta" }).click();
 
     // El mock devuelve is_correct=true con delta_elo=16
-    await expect(page.getByText("ELO en este tema (Aritmética): 1000 → 1016 (+16.0)", { exact: true })).toBeVisible();
+    await expect(page.getByText("ELO en este tema (Aritmética): 1000 → 1016 (+16,0)", { exact: true })).toBeVisible();
     await expect(page.getByRole("button", { name: "Opción B — Correcto", exact: true })).toBeDisabled();
   });
 
@@ -66,13 +66,13 @@ test.describe("Sala de Práctica", () => {
     await page.reload();
 
     await page.getByRole("button", { name: "Mis matrículas" }).click();
-    await expect(page.getByText("No estás matriculado en ningún curso aún.")).toBeVisible();
+    await expect(page.getByText("No estás matriculado en ninguna materia aún.")).toBeVisible();
   });
 
   test("botón ← Cambiar curso vuelve al selector", async ({ page }) => {
     await openPractice(page);
 
-    await page.getByText("← Cambiar curso").click();
+    await page.getByText("← Cambiar materia").click();
 
     await expect(page).toHaveURL("/student/courses");
   });
