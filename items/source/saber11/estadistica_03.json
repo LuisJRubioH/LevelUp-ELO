@@ -1,0 +1,240 @@
+{
+ "items": [
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "promedio y rango",
+   "content": "Cuatro cursos, cada uno con igual número de estudiantes, presentan anualmente una prueba de matemáticas. La tabla muestra el puntaje promedio obtenido por cada curso.\n\n| Curso | I | II | III | IV |\n|---|---|---|---|---|\n| Promedio año anterior | 63 | 61 | 50 | 53 |\n| Promedio año actual | 65 | 45 | 53 | 54 |\n\nAl revisar los puntajes de la tabla, una persona afirma que hubo un aumento en el puntaje respecto al año anterior. Esta afirmación es",
+   "options": [
+    "Correcta, ya que el promedio de la mayoría de los cursos aumentó respecto al año anterior.",
+    "Incorrecta, ya que el promedio total en el año anterior es superior al promedio total en el año actual.",
+    "Correcta, ya que al observar todos los promedios, el mayor corresponde al curso I en el año actual.",
+    "Incorrecta, ya que se necesita el puntaje de cada estudiante para realizar la comparación."
+   ],
+   "correct_option": "Incorrecta, ya que el promedio total en el año anterior es superior al promedio total en el año actual.",
+   "difficulty": 1050,
+   "competencia": "argumentacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 1"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "promedio y rango",
+   "content": "Una escuela de natación cuenta con un total de 16 estudiantes. Para las clases se usan 2 piscinas con distinta profundidad. Por seguridad, las personas con una estatura inferior a 1,80 m se envían a la piscina menos profunda, y las demás, a la más profunda.\n\nUn día, el director de la escuela escucha que el promedio de estatura de las 16 personas es 1,70 m e insiste en aumentar la cantidad de alumnos para que el promedio sea 1,80 m, afirmando que de esta manera se logrará igualar la cantidad de personas en las dos piscinas. ¿Por qué es **errónea** la afirmación del director?",
+   "options": [
+    "Porque las 16 personas se encuentran actualmente en la piscina menos profunda. El director de la escuela debe aceptar otros 16 alumnos con una estatura superior a 1,80 m.",
+    "Porque con el promedio es imposible determinar la cantidad de personas en las piscinas. Es necesario utilizar otras medidas, como la estatura máxima o mínima de las personas, en lugar de esta.",
+    "Porque incrementar el promedio a 1,80 m es insuficiente. El director de la escuela debe aceptar más estudiantes con una altura de 1,80 m hasta que la cantidad de alumnos sea igual en ambas piscinas.",
+    "Porque aunque el promedio de estatura de las 16 personas sea inferior a 1,80 m, no significa que la cantidad de personas en las piscinas sea diferente."
+   ],
+   "correct_option": "Porque aunque el promedio de estatura de las 16 personas sea inferior a 1,80 m, no significa que la cantidad de personas en las piscinas sea diferente.",
+   "difficulty": 1300,
+   "competencia": "argumentacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 16"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "combinaciones y permutaciones",
+   "content": "El sistema de comunicaciones de un hotel utiliza los dígitos 2, 3, 4 y 5 para asignar un número de extensión telefónica de 4 dígitos diferentes a cada habitación. ¿Cuántas habitaciones del hotel pueden tener extensión telefónica?",
+   "options": [
+    "24",
+    "56",
+    "120",
+    "256"
+   ],
+   "correct_option": "24",
+   "difficulty": 1100,
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": false,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 25"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "representación de datos en tablas y gráficas",
+   "content": "A continuación, se muestran los resultados de una encuesta que indagó sobre el parque automotor del transporte intermunicipal en Colombia.\n\nSegún la información anterior, ¿cuál de las siguientes afirmaciones es verdadera?",
+   "options": [
+    "La mayor parte del parque automotor son automóviles, camionetas y camperos.",
+    "La mitad del parque automotor corresponde a automóviles, camionetas y camperos.",
+    "La mayor parte del parque automotor son buses, microbuses y busetas.",
+    "La mitad del parque automotor corresponde a buses, microbuses y busetas."
+   ],
+   "correct_option": "La mayor parte del parque automotor son buses, microbuses y busetas.",
+   "difficulty": 1050,
+   "image": "estadistica_03_04.png",
+   "competencia": "interpretacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 26"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "probabilidad",
+   "content": "En una institución educativa hay dos cursos en grado undécimo. El número de hombres y mujeres de cada curso se relaciona en la tabla:\n\n| | Curso 11A | Curso 11B | Total |\n|---|---|---|---|\n| Número de mujeres | 22 | 23 | 45 |\n| Número de hombres | 18 | 12 | 30 |\n| Total | 40 | 35 | 75 |\n\nLa probabilidad de escoger un estudiante de grado undécimo, de esta institución, que sea mujer es de $\\dfrac{3}{5}$. Si se sabe que uno de los valores de esta razón es el número total de mujeres, ¿cuál es el otro valor?",
+   "options": [
+    "El número total de estudiantes de grado undécimo.",
+    "El número total de hombres de grado undécimo.",
+    "El número total de mujeres del curso 11B.",
+    "El número total de hombres del curso 11A."
+   ],
+   "correct_option": "El número total de estudiantes de grado undécimo.",
+   "difficulty": 950,
+   "competencia": "interpretacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 28"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "probabilidad",
+   "content": "En la tabla se presentan las cartas que conforman una baraja de póquer.\n\nSi la probabilidad de escoger una carta que cumpla dos características determinadas es cero, ¿cuáles características podrían ser?",
+   "options": [
+    "Ser una carta negra y ser un número par.",
+    "Ser una carta roja y ser de picas.",
+    "Ser una carta de corazones y ser un número impar.",
+    "Ser una carta roja K y ser de diamantes."
+   ],
+   "correct_option": "Ser una carta roja y ser de picas.",
+   "difficulty": 1000,
+   "image": "estadistica_03_06.png",
+   "competencia": "interpretacion",
+   "contexto": "personal",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 30"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "representación de datos en tablas y gráficas",
+   "content": "En una fábrica se aplica una encuesta a los empleados para saber el medio de transporte que usan para llegar al trabajo, y luego decidir si se implementa un servicio de ruta. Los resultados mostraron, entre otras, estas tres conclusiones sobre un grupo de 100 empleados que viven cerca de la fábrica y que se desplazan únicamente en bus o a pie:\n\n- El $60\\,\\%$ del grupo son mujeres.\n- El $20\\,\\%$ de las mujeres se desplazan en bus.\n- El $40\\,\\%$ de los hombres se desplazan caminando.\n\n¿Cuál de las siguientes tablas representa correctamente la información obtenida de ese grupo?",
+   "options": [
+    "En bus: 40 hombres y 60 mujeres. Caminando: 60 hombres y 40 mujeres.",
+    "En bus: 34 hombres y 12 mujeres. Caminando: 16 hombres y 38 mujeres.",
+    "En bus: 0 hombres y 20 mujeres. Caminando: 40 hombres y 40 mujeres.",
+    "En bus: 24 hombres y 12 mujeres. Caminando: 16 hombres y 48 mujeres."
+   ],
+   "correct_option": "En bus: 24 hombres y 12 mujeres. Caminando: 16 hombres y 48 mujeres.",
+   "difficulty": 1250,
+   "competencia": "interpretacion",
+   "contexto": "laboral",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 33"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "probabilidad",
+   "content": "En una bolsa hay 3 bolas rojas, 3 negras y 12 blancas. Una persona afirma que al sacar una bola al azar, los tres colores tienen la misma probabilidad de salir. ¿Es verdadera esta afirmación?",
+   "options": [
+    "Sí, pues el número de bolas de cada color no importa.",
+    "No, pues no se sabe el número total de bolas en la bolsa.",
+    "No, pues hay más bolas de un color que de los otros dos.",
+    "Sí, pues las bolas están repartidas de igual manera."
+   ],
+   "correct_option": "No, pues hay más bolas de un color que de los otros dos.",
+   "difficulty": 850,
+   "competencia": "argumentacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 36"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "conjuntos: unión, intersección y contenencia",
+   "content": "Carolina administra una pizzería y registró en una tabla la información correspondiente a los pedidos realizados por los 110 clientes que entraron a la pizzería el domingo.\n\n| Pedido | Clientes |\n|---|---|\n| Clientes que eligieron bebida caliente | 20 |\n| Clientes que eligieron bebida fría | 40 |\n| Clientes que eligieron pizza | 100 |\n| Clientes que eligieron bebida caliente y bebida fría | 0 |\n\nCon la información de la tabla, ¿cuáles de los siguientes datos se pueden calcular?",
+   "options": [
+    "El total de clientes que eligieron pizza y también bebida caliente.",
+    "El total de clientes que eligieron pizza o bebida caliente.",
+    "El total de clientes que solo eligieron pizza.",
+    "El total de clientes que solo eligieron bebida fría."
+   ],
+   "correct_option": "El total de clientes que solo eligieron pizza.",
+   "difficulty": 1300,
+   "competencia": "interpretacion",
+   "contexto": "laboral",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 38"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "conteos con principios de suma y multiplicación",
+   "content": "Un sistema de información requiere que los usuarios ingresen una contraseña de solo tres caracteres de entre las 26 letras posibles, en minúscula o mayúscula y los 10 dígitos del 0 al 9. Un ingeniero propone las siguientes posibles restricciones para la contraseña:\n\n**Restricción $R1$:** utilizar tres dígitos cualesquiera.\n\n**Restricción $R2$:** utilizar tres dígitos distintos.\n\n**Restricción $R3$:** utilizar una letra mayúscula, luego una minúscula y al final un dígito.\n\n**Restricción $R4$:** utilizar una letra cualquiera, mayúscula o minúscula, y luego dos dígitos.\n\nSi se calcula el número de posibles contraseñas de acuerdo con cada una de las restricciones, ¿cuál es el orden de las restricciones, de menor a mayor, según el número de posibles contraseñas?",
+   "options": [
+    "$R1$, $R2$, $R4$ y $R3$.",
+    "$R1$, $R2$, $R3$ y $R4$.",
+    "$R2$, $R1$, $R4$ y $R3$.",
+    "$R2$, $R3$, $R1$ y $R4$."
+   ],
+   "correct_option": "$R2$, $R1$, $R4$ y $R3$.",
+   "difficulty": 1400,
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 39"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "combinaciones y permutaciones",
+   "content": "Un colegio necesita enviar 5 estudiantes como representantes a un foro sobre la contaminación del medio ambiente. Se decidió que 2 estudiantes sean de grado décimo y 3 de grado undécimo. En décimo hay 5 estudiantes preparados para el foro y en undécimo hay 4. ¿Cuántos grupos diferentes pueden formarse para enviar al foro?",
+   "options": [
+    "9",
+    "14",
+    "20",
+    "40"
+   ],
+   "correct_option": "40",
+   "difficulty": 1350,
+   "competencia": "formulacion",
+   "contexto": "comunitario",
+   "generico": false,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 45"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "probabilidad",
+   "content": "En una feria, un niño recibe como premio una consola de videojuegos si gana en cada uno de los siguientes juegos:\n\n**Juego 1.** Gana si al lanzar un dado obtiene un número par (la probabilidad de ganar es de $\\dfrac{1}{2}$).\n\n**Juego 2.** Gana si logra sacar la única pelota amarilla que hay en una bolsa que contiene 6 pelotas en total (la probabilidad de ganar es de $\\dfrac{1}{6}$).\n\nPara hallar la probabilidad de ganar la consola de videojuegos se proponen los siguientes procedimientos:\n\n**Procedimiento 1.** Sumar las probabilidades de ganar en los dos juegos.\n\n**Procedimiento 2.** Multiplicar las probabilidades de ganar en los dos juegos.\n\n**Procedimiento 3.** Restarle a 1 la probabilidad de perder en al menos uno de los dos juegos.\n\n**Procedimiento 4.** Restarle a 1 la probabilidad de perder exactamente en un juego.\n\n¿Cuáles de los anteriores procedimientos permiten hallar la probabilidad de ganar la consola de videojuegos?",
+   "options": [
+    "1 y 3.",
+    "1 y 4.",
+    "2 y 3.",
+    "2 y 4."
+   ],
+   "correct_option": "2 y 3.",
+   "difficulty": 1350,
+   "competencia": "argumentacion",
+   "contexto": "personal",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 46"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "probabilidad",
+   "content": "Entre los 16 estudiantes de un salón de clases se va a rifar una boleta para ingresar a un parque de diversiones. Cada estudiante debe escoger un número del 3 al 18. El sorteo se efectúa de la siguiente manera: se depositan 6 balotas en una urna, cada una numerada del 1 al 6; se extrae una balota, se mira el número y se vuelve a depositar en la urna. El experimento se repite dos veces más. La suma de los tres puntajes obtenidos determina el número ganador de la rifa. Si en la primera extracción del sorteo se obtuvo 2, ¿por qué es más probable que el estudiante que escogió el número 10 gane la rifa a que la gane el estudiante con el número 7?",
+   "options": [
+    "Porque al ser mayor el número escogido, es mayor la probabilidad de ganar.",
+    "Porque el primer estudiante tiene una posibilidad más de ganar que el segundo.",
+    "Porque es más probable seguir obteniendo números pares.",
+    "Porque es mayor la diferencia entre 10 y 18 que entre 2 y 7."
+   ],
+   "correct_option": "Porque el primer estudiante tiene una posibilidad más de ganar que el segundo.",
+   "difficulty": 1500,
+   "competencia": "argumentacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 48"
+  }
+ ]
+}
