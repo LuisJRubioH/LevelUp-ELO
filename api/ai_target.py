@@ -55,7 +55,7 @@ def ai_target(function: str, key: str) -> AITarget:
     return AITarget(provider, config["base_url"] or "", model, key, TIMEOUTS[function])
 
 
-NOT_ENROLLED = "No estás inscrito en este curso."
+NOT_ENROLLED = "No estás inscrito en esta materia."
 
 
 async def require_enrolled_in_item(repo, user_id: int, item: dict | None) -> None:

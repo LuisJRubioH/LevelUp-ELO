@@ -23,7 +23,7 @@ COURSE = "algebra_basica"
 WELCOME = "PREALG-N1-B01-BIENVENIDA"
 TRIGGER = "PREALG-N1-B02-PREGUNTA-DETONADORA"
 FIRST_N2 = "PREALG-N2-E01-SUMA-JUNTAR"  # deep in the path: locked for a new student
-NOT_ENROLLED = "No estás inscrito en este curso."
+NOT_ENROLLED = "No estás inscrito en esta materia."
 
 
 def _approved_teacher(repo):

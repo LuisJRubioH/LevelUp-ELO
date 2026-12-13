@@ -47,7 +47,7 @@ export function StatsSkeleton() {
 
 export function CoursesSkeleton() {
   return (
-    <div className="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3" aria-label="Cargando cursos">
+    <div className="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3" aria-label="Cargando materias">
       {Array.from({ length: 6 }).map((_, i) => (
         <div key={i} className="rounded-xl border border-slate-800 overflow-hidden">
           <Skeleton className="h-28 w-full rounded-none" />

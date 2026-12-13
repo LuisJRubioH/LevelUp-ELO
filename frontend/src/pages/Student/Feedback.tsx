@@ -15,6 +15,7 @@ import { PageHeader } from "../../components/ui/PageHeader";
 import "./StudentContent.css";
 
 import { classifyStatus, type StatusKind } from "./feedbackStatus";
+import { formatDecimal } from "../../lib/formatDecimal";
 
 const STATUS_LABEL_KEY: Record<StatusKind, string> = {
   pending: "feedback.statusPending",
@@ -106,7 +107,7 @@ export function ValidatedCard({ row, t }: { row: ProcedureSubmissionRow; t: TFun
               ) : (
                 <span className={delta >= 0 ? "text-emerald-400" : "text-rose-400"}>
                   {delta >= 0 ? "+" : ""}
-                  {delta.toFixed(1)}
+                  {formatDecimal(delta)}
                 </span>
               )}
             </span>

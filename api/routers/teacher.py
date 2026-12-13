@@ -442,7 +442,7 @@ def student_path(student_id: int, course_id: str, user: CurrentUser, repo: RepoD
     _require_teacher_student(repo, student_id, user)
     store = lesson_course(course_id)  # spec 003 OL (FR-066): an olympiad course shares it
     if store is None:
-        raise HTTPException(status_code=404, detail="Este curso no tiene ruta de aprendizaje")
+        raise HTTPException(status_code=404, detail="Esta materia no tiene ruta de aprendizaje")
     return {
         "student_id": student_id,
         "course_id": course_id,
@@ -815,7 +815,7 @@ def create_exam_template(body: ExamTemplateCreateRequest, user: CurrentUser, rep
     if invalid:
         raise HTTPException(
             status_code=status.HTTP_400_BAD_REQUEST,
-            detail=f"Items no encontrados en el curso: {invalid[:5]}",
+            detail=f"Ítems no encontrados en la materia: {invalid[:5]}",
         )
     if not valid_draw(body.draw_count, len(body.item_ids)):
         raise HTTPException(status_code=422, detail=_DRAW_TOO_LARGE)
@@ -861,7 +861,7 @@ def update_exam_template(
         if invalid:
             raise HTTPException(
                 status_code=status.HTTP_400_BAD_REQUEST,
-                detail=f"Items no encontrados en el curso: {invalid[:5]}",
+                detail=f"Ítems no encontrados en la materia: {invalid[:5]}",
             )
     open_questions = None
     if body.open_questions is not None:
@@ -1110,7 +1110,7 @@ def create_template_assignments(
     if other_course:
         raise HTTPException(
             status_code=status.HTTP_422_UNPROCESSABLE_ENTITY,
-            detail="Un examen se asigna solo a grupos de su curso; no se asignó a ninguno.",
+            detail="Un examen se asigna solo a grupos de su materia; no se asignó a ninguno.",
         )
     repo.assign_template_to_groups(
         template_id,

@@ -469,7 +469,7 @@ def test_spec001_a_group_without_course_is_refused_without_consuming(repo, clien
     refused = _redeem(client, repo, student, token)
 
     assert refused.status_code == 400, refused.text
-    assert refused.json()["detail"] == "El grupo no tiene un curso asignado."
+    assert refused.json()["detail"] == "El grupo no tiene una materia asignada."
     assert _used_by(repo, token) is None
 
 

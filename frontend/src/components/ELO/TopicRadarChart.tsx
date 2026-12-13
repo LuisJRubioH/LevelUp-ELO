@@ -34,7 +34,7 @@ export function TopicRadarChart({ topics }: TopicRadarChartProps) {
   if (topics.length < 3) {
     return (
       <div className="flex items-center justify-center h-48 text-slate-500 text-sm">
-        Necesitas al menos 3 tópicos para el radar. ¡Practica más cursos!
+        Necesitas al menos 3 tópicos para el radar. ¡Practica más materias!
       </div>
     );
   }

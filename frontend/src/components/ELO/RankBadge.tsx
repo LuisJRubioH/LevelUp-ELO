@@ -10,6 +10,7 @@
 import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { rankColor } from "./rankColors";
+import { formatDecimal } from "../../lib/formatDecimal";
 
 
 /** A rank pill for teacher screens: the API's label, or "pending" with no colour of a rank. */
@@ -59,7 +60,7 @@ export function RankBadge({ displayRating, rankLabel, deltaElo }: RankBadgeProps
           className={`text-sm font-bold animate-bounce ${deltaElo >= 0 ? "text-green-400" : "text-red-400"}`}
         >
           {deltaElo >= 0 ? "+" : ""}
-          {deltaElo.toFixed(1)}
+          {formatDecimal(deltaElo)}
         </span>
       )}
     </div>
