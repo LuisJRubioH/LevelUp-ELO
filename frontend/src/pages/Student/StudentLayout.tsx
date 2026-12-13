@@ -31,10 +31,9 @@ const NAV = [
   { path: "/student/stats", label: "shell.studentProgress", ic: "📈" },
   { path: "/student/league", label: "shell.studentLeague", ic: "⚔️" },
   { path: "/student/exam", label: "shell.studentExams", ic: "📋" },
-  { path: "/student/procedure", label: "shell.studentProcedure", ic: "✍️" },
   { path: "/student/feedback", label: "KatIA", ic: "💬", raw: true },
 ];
-const MOB = [NAV[0], NAV[1], NAV[2], NAV[3], NAV[6]];
+const MOB = [NAV[0], NAV[1], NAV[2], NAV[3], NAV[5]];
 
 function initials(n: string) {
   return n.slice(0, 2).toUpperCase();

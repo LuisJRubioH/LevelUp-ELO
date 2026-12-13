@@ -34,7 +34,6 @@ const studentNav: NavItem[] = [
   { path: "/student/stats", label: "nav.stats", icon: "📈" },
   { path: "/student/courses", label: "nav.courses", icon: "📚" },
   { path: "/student/exam", label: "nav.exam", icon: "📋" },
-  { path: "/student/procedure", label: "nav.procedure", icon: "✍️" },
   { path: "/student/feedback", label: "nav.feedback", icon: "💬" },
 ];
 
