@@ -1476,6 +1476,124 @@
         "image_url": "items/assets/saber11/algebra_calculo_06_07.webp"
     },
     {
+        "id": "S11-b5afb5cb28",
+        "content": "El gráfico representa la posición respecto al tiempo de un cuerpo durante 12 segundos. El movimiento se realiza en tres intervalos de 4 segundos cada uno.\n\nRespecto al movimiento realizado por el cuerpo en el intervalo de 4 a 8 segundos, podemos afirmar que",
+        "difficulty": 1000,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "el cuerpo parte de la posición 4 y recorre con velocidad constante 8 metros.",
+            "el cuerpo permanece en reposo, ya que mantiene la misma posición, mientras transcurren los 4 segundos.",
+            "el cuerpo cambia la dirección del movimiento y recorre 4 metros más en una superficie plana.",
+            "el cuerpo recorre 4 metros con velocidad constante en 8 segundos."
+        ],
+        "correct_option": "el cuerpo permanece en reposo, ya que mantiene la misma posición, mientras transcurren los 4 segundos.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_07_01.webp"
+    },
+    {
+        "id": "S11-61c4a17df1",
+        "content": "El gráfico representa la posición respecto al tiempo de un cuerpo durante 12 segundos. El movimiento se realiza en tres intervalos de 4 segundos cada uno.\n\nSegún la gráfica, se puede inferir que la velocidad del cuerpo en el transcurso de 8 a 12 segundos fue negativa, lo cual indica que",
+        "difficulty": 1150,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "el cuerpo disminuyó la velocidad que venía manteniendo en el intervalo de 4 a 8 segundos.",
+            "el cuerpo se devolvió seis metros más, desde el punto de partida.",
+            "el cuerpo redujo el espacio recorrido durante los cuatro segundos respecto a los intervalos anteriores.",
+            "el cuerpo recorrió la misma distancia, pero empleó más tiempo que en los intervalos anteriores."
+        ],
+        "correct_option": "el cuerpo se devolvió seis metros más, desde el punto de partida.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_07_02.webp"
+    },
+    {
+        "id": "S11-f4a1001071",
+        "content": "El gráfico representa la posición respecto al tiempo de un cuerpo durante 12 segundos. El movimiento se realiza en tres intervalos de 4 segundos cada uno.\n\nEn el intervalo de 12 a 16 segundos se produjo un movimiento representado por la función $f(t)=\\dfrac{3}{4}t-15$. La interpretación de este movimiento realizado por el cuerpo es",
+        "difficulty": 1300,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "el cuerpo recorrió tres metros durante los cuatro segundos.",
+            "el cuerpo incrementó su velocidad en 5 metros por cada segundo.",
+            "el cuerpo retrocedió 15 metros durante el intervalo de tiempo.",
+            "el cuerpo disminuyó su velocidad en dos metros durante los cuatro segundos."
+        ],
+        "correct_option": "el cuerpo recorrió tres metros durante los cuatro segundos.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_07_03.webp"
+    },
+    {
+        "id": "S11-34fc85d3c7",
+        "content": "La persona encargada de controlar los vuelos de helicópteros desde una torre de control usa gráficas en las que relaciona la velocidad y el tiempo de duración de los vuelos. La gráfica muestra la información correspondiente al vuelo de dos helicópteros que parten desde lugares diferentes.\n\nAl estudiar la variación de velocidad del helicóptero I en el intervalo de tiempo $\\left[0,\\ 1\\tfrac{1}{2}\\right]$, el controlador encontrará que",
+        "difficulty": 1250,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "la variación promedio de velocidad fue de 90 km/h, porque esta es la diferencia entre las velocidades final e inicial del helicóptero.",
+            "la variación promedio de la velocidad fue de 80 km/h, porque esta es la razón entre el cambio de velocidad y el tiempo transcurrido.",
+            "la variación promedio de la velocidad fue de 60 km/h, porque esta es la razón entre la diferencia de las velocidades final e inicial y el tiempo transcurrido.",
+            "la variación promedio de la velocidad fue de 120 km/h, porque esta es la diferencia entre los cambios de velocidad final o inicial."
+        ],
+        "correct_option": "la variación promedio de la velocidad fue de 60 km/h, porque esta es la razón entre la diferencia de las velocidades final e inicial y el tiempo transcurrido.",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_07_04.webp"
+    },
+    {
+        "id": "S11-abe8e77537",
+        "content": "Diego le cuenta a Andrés que ascendió una montaña de 4 km de altura en 2 horas a velocidad constante y que la descendió en una hora también a velocidad constante.\n\nDiego afirma que, para hacer el mismo recorrido en el mismo tiempo, si fuera a la misma velocidad tanto en el ascenso como en el descenso, esta sería de 3 km/h. Esta afirmación es",
+        "difficulty": 1300,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "falsa, puesto que si Diego hiciera el mismo recorrido a esta velocidad, emplearía un tiempo menor.",
+            "verdadera, ya que es el promedio de los datos que se obtienen de las velocidades de ascenso y descenso.",
+            "verdadera, porque para hallar esta velocidad es suficiente con considerar las velocidades empleadas tanto en el ascenso como en el descenso.",
+            "falsa, ya que caminando a esa velocidad Diego sí hubiese podido hacer el mismo recorrido."
+        ],
+        "correct_option": "falsa, puesto que si Diego hiciera el mismo recorrido a esta velocidad, emplearía un tiempo menor.",
+        "tags": [
+            "Argumentación",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-52ea57a0e9",
+        "content": "En 1980, 4.500 millones de habitantes poblaban la Tierra y se observaba un crecimiento de cerca del 2 % anual, encontrándose que la expresión que proporcionaba la información del número de millones de habitantes en la Tierra después de $t$ años a partir de ese año era\n\n$$H(t)=4\\,500\\,e^{0{,}02t}$$\n\nPara determinar el número de años que deben transcurrir desde 1980 para que la población sea el doble de la que había en ese año, se debe hallar el valor de $t$ que satisface la ecuación",
+        "difficulty": 1350,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "$2=e^{0{,}02(t-1980)}$",
+            "$2=e^{0{,}02t}$",
+            "$H(t)=9\\,000\\,e^{0{,}02t}$",
+            "$H(t)=4\\,500\\,e^{0{,}02(2t)}$"
+        ],
+        "correct_option": "$2=e^{0{,}02t}$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido no genérico"
+        ]
+    },
+    {
         "id": "S11-b9d420101d",
         "content": "La gráfica muestra los kilogramos de material reciclable recogidos por un barrio durante cuatro días. ¿Cuántos kilogramos más se recogieron el jueves que el martes?",
         "difficulty": 800,
@@ -2804,6 +2922,121 @@
         "image_url": "items/assets/saber11/estadistica_06_09.webp"
     },
     {
+        "id": "S11-926839533f",
+        "content": "A la casa que comparten cinco jóvenes ha llegado la factura de cobro del servicio de energía correspondiente al consumo del mes de septiembre. Entre la información que aparece en la factura se encuentra la siguiente:\n\n| Concepto | Valor |\n|---|---|\n| consumo promedio últimos seis meses en kWh | 104 |\n| consumo en (kWh) | 110 |\n| valor (/kWh) | 175,0952 |\n| costo de consumo | 19 260 |\n| menos subsidio | −7 704 |\n| valor neto por consumo | 11 556 |\n| ajuste decena | 4 |\n| total a pagar | 11 560 |\n\nUno de los jóvenes ha decidido mostrar a sus compañeros la gráfica de barras de la figura con la información de la factura. Otro de los jóvenes, al analizar la gráfica, hace la observación de que no debe presentarse así, puesto que",
+        "difficulty": 1300,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "en la gráfica se relaciona correctamente la información de la factura, sin embargo para facilitar la lectura sería más conveniente organizar las barras por tamaño.",
+            "la gráfica está mal construida porque la barra que indica subsidio no debería corresponder a un valor negativo ya que es un ahorro y no un gasto.",
+            "no es posible relacionar todos los datos de la factura en una gráfica como esta, porque la escala numérica no puede asociarse a pesos y kWh simultáneamente.",
+            "no es posible que la gráfica sea correcta porque el total a pagar no puede ser menor que el costo del consumo."
+        ],
+        "correct_option": "no es posible relacionar todos los datos de la factura en una gráfica como esta, porque la escala numérica no puede asociarse a pesos y kWh simultáneamente.",
+        "tags": [
+            "Argumentación",
+            "Contexto personal",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_07_01.webp"
+    },
+    {
+        "id": "S11-d974fc4b95",
+        "content": "A la casa que comparten cinco jóvenes ha llegado la factura de cobro del servicio de energía correspondiente al consumo del mes de septiembre. Entre la información que aparece en la factura se encuentra la siguiente:\n\n| Concepto | Valor |\n|---|---|\n| consumo promedio últimos seis meses en kWh | 104 |\n| consumo en (kWh) | 110 |\n| valor (/kWh) | 175,0952 |\n| costo de consumo | 19 260 |\n| menos subsidio | −7 704 |\n| valor neto por consumo | 11 556 |\n| ajuste decena | 4 |\n| total a pagar | 11 560 |\n\nLos jóvenes están preocupados porque el consumo promedio relacionado en la factura aumentó en 6 kWh respecto al relacionado en el mes de agosto. Discuten porque según ellos deben pagar 36 kWh más que en el mes de agosto. Esto no debería ser razón de discusión pues",
+        "difficulty": 1450,
+        "topic": "Estadística",
+        "subtopic": "promedio y rango",
+        "options": [
+            "el aumento en el consumo realmente fue de 6 kWh respecto al mes de marzo.",
+            "el dato proporcionado corresponde a un promedio y por tanto no es posible comparar el consumo de septiembre con el de ninguno de los seis meses anteriores.",
+            "el consumo sí aumentó en 36 kWh, pero respecto al consumo de abril y no al de agosto.",
+            "el consumo sí aumentó en 36 kWh, pero respecto al consumo de marzo y no al de agosto."
+        ],
+        "correct_option": "el consumo sí aumentó en 36 kWh, pero respecto al consumo de marzo y no al de agosto.",
+        "tags": [
+            "Argumentación",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-992a86242e",
+        "content": "Una empresa ha hecho un estudio para determinar qué tan conocido es el producto que ofrece. Para este estudio realizaron encuestas dividiendo la población encuestada en tres grupos. Los resultados fueron los siguientes:\n\n| Grupo | Total de personas encuestadas | Personas que conocen que existe el producto pero no lo usan | Personas que conocen y usan el producto |\n|---|---|---|---|\n| I | 200 | 110 | 70 |\n| II | 500 | 250 | 220 |\n| III | 150 | 120 | 20 |\n\nUna persona que lee esta información asegura que en el grupo III se conoce más el producto que en el grupo I. ¿Estaría usted de acuerdo con esto?",
+        "difficulty": 1250,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "No, porque la suma de la cantidad de personas que conocen que existe el producto y las que usan el producto es mayor en el grupo I que en el III.",
+            "Sí, porque la cantidad de personas que conocen que existe el producto pero no lo usan es mayor en el grupo III que en el grupo I.",
+            "No, porque la cantidad de personas que conocen el producto en el grupo I corresponde al 21 % del total, mientras que en el grupo III corresponde al 16 %.",
+            "Sí, porque la cantidad de personas que conocen el producto en el grupo III corresponde aproximadamente al 93 %, mientras que en el grupo I corresponde al 90 %."
+        ],
+        "correct_option": "Sí, porque la cantidad de personas que conocen el producto en el grupo III corresponde aproximadamente al 93 %, mientras que en el grupo I corresponde al 90 %.",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-b50f2d8617",
+        "content": "Una empresa ha hecho un estudio para determinar qué tan conocido es el producto que ofrece. Para este estudio realizaron encuestas dividiendo la población encuestada en tres grupos. Los resultados fueron los siguientes:\n\n| Grupo | Total de personas encuestadas | Personas que conocen que existe el producto pero no lo usan | Personas que conocen y usan el producto |\n|---|---|---|---|\n| I | 200 | 110 | 70 |\n| II | 500 | 250 | 220 |\n| III | 150 | 120 | 20 |\n\nSegún las expectativas de la empresa, se fijó que el producto permanecería en el mercado si el 60 % de la población hace uso de él. A partir de los resultados del estudio es más probable que",
+        "difficulty": 1300,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "el producto continúe en el mercado, porque en todos los grupos la cantidad de personas que no usan el producto es menor que la cantidad de los que lo usan.",
+            "el producto no continúe en el mercado, porque solo 31 de cada 85 personas encuestadas usan el producto.",
+            "el producto continúe en el mercado, porque solo 6 de cada 85 personas encuestadas no conocen el producto.",
+            "el producto no continúe en el mercado, porque el porcentaje de encuestados en el grupo III que usa el producto es aproximadamente el 2,3 % de los encuestados."
+        ],
+        "correct_option": "el producto no continúe en el mercado, porque solo 31 de cada 85 personas encuestadas usan el producto.",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-9e59ad69f1",
+        "content": "En una institución escolar, de un grupo de 10 estudiantes conformado por 6 hombres y 4 mujeres, se van a elegir por votación:\n\n- 1 personero\n- 1 representante al consejo directivo\n- 3 representantes al consejo estudiantil (para ocupar los cargos de presidente, secretario y tesorero)\n\nLa probabilidad de que los estudiantes elegidos sean 2 hombres y 3 mujeres es igual a la probabilidad de que los elegidos sean",
+        "difficulty": 1500,
+        "topic": "Estadística",
+        "subtopic": "combinaciones y permutaciones",
+        "options": [
+            "4 hombres y 1 mujer.",
+            "1 hombre y 4 mujeres.",
+            "3 hombres y 2 mujeres.",
+            "5 hombres y ninguna mujer."
+        ],
+        "correct_option": "4 hombres y 1 mujer.",
+        "tags": [
+            "Argumentación",
+            "Contexto comunitario",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-e2c6c0691c",
+        "content": "Al realizar el diseño de un edificio, el arquitecto propone que el ascensor sea panorámico, es decir, que tenga total visibilidad hacia el exterior desde sus caras laterales, excepto la trasera. El ascensor mide 150 cm de ancho, 90 cm de fondo y 210 cm de alto.\n\nLa capacidad del ascensor que se construye es de 560 kilogramos (kg). Si lo usan simultáneamente 6 adultos y 4 niños y el peso promedio de los adultos es 70 kg, el peso promedio máximo de los niños para que no se supere la capacidad del ascensor es",
+        "difficulty": 1050,
+        "topic": "Estadística",
+        "subtopic": "promedio y rango",
+        "options": [
+            "25 kg.",
+            "30 kg.",
+            "35 kg.",
+            "40 kg."
+        ],
+        "correct_option": "35 kg.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
         "id": "S11-83ce98257b",
         "content": "En el plano de un barrio, la biblioteca está en $(2,1)$ y el puesto de salud en $(2,6)$. Cada unidad representa una cuadra. ¿Cuál es la distancia en línea recta entre ambos lugares?",
         "difficulty": 800,
@@ -3867,5 +4100,161 @@
             "Contenido no genérico"
         ],
         "image_url": "items/assets/saber11/geometria_06_04.webp"
+    },
+    {
+        "id": "S11-0c8166851a",
+        "content": "En una industria construyen un tanque de forma cónica de radio 5 dm y altura 15 dm, para el almacenamiento de agua, pero por una falla en su construcción pierde agua a razón de 1 dm$^3$ por minuto. La figura 1 muestra la forma y las dimensiones del tanque; la figura 2, su sección transversal, en la que aparecen las medidas $x$, $r$ y $h$.\n\nAl cabo de $t$ minutos, $h(t)$ representa",
+        "difficulty": 1200,
+        "topic": "Geometría",
+        "subtopic": "sólidos y sus medidas",
+        "options": [
+            "la profundidad del agua en un instante $t$.",
+            "la altura del tanque en $t$ minutos.",
+            "el espacio desocupado en el tanque en un instante $t$.",
+            "el tiempo que tardó en desocuparse una parte del tanque."
+        ],
+        "correct_option": "la profundidad del agua en un instante $t$.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_07_01.webp"
+    },
+    {
+        "id": "S11-0524d9326f",
+        "content": "En un triángulo $ABC$, $a$, $b$ y $c$ son las longitudes de los lados opuestos a los vértices $A$, $B$ y $C$. Los siguientes teoremas relacionan lados y ángulos de un triángulo $ABC$ cualquiera.\n\n- Teorema del seno: $\\dfrac{\\operatorname{sen}A}{a}=\\dfrac{\\operatorname{sen}B}{b}=\\dfrac{\\operatorname{sen}C}{c}$\n- Teorema del coseno: $a^2=b^2+c^2-2bc\\cos A$, $b^2=a^2+c^2-2ac\\cos B$, $c^2=a^2+b^2-2ab\\cos C$\n\nEn el triángulo $ABC$, $AC=6$, $BC=6$ y $AB=8$. Es correcto afirmar que",
+        "difficulty": 1250,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "$4\\operatorname{sen}A=3\\operatorname{sen}C$",
+            "$\\operatorname{sen}B=\\operatorname{sen}C$",
+            "$3\\operatorname{sen}B=4\\operatorname{sen}C$",
+            "$6\\operatorname{sen}A=\\operatorname{sen}C$"
+        ],
+        "correct_option": "$4\\operatorname{sen}A=3\\operatorname{sen}C$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-b1d0023ac2",
+        "content": "En un triángulo $ABC$, $a$, $b$ y $c$ son las longitudes de los lados opuestos a los vértices $A$, $B$ y $C$. Los siguientes teoremas relacionan lados y ángulos de un triángulo $ABC$ cualquiera.\n\n- Teorema del seno: $\\dfrac{\\operatorname{sen}A}{a}=\\dfrac{\\operatorname{sen}B}{b}=\\dfrac{\\operatorname{sen}C}{c}$\n- Teorema del coseno: $a^2=b^2+c^2-2bc\\cos A$, $b^2=a^2+c^2-2ac\\cos B$, $c^2=a^2+b^2-2ab\\cos C$\n\nEn el triángulo $ABC$, $AB=8$, $BC=5$, el ángulo en $B$ mide $60^\\circ$, $b=AC$ y $\\alpha$ es el ángulo en $A$. Recuerde que $\\operatorname{sen}60^\\circ=\\dfrac{\\sqrt{3}}{2}$ y $\\cos60^\\circ=\\dfrac{1}{2}$.\n\nLos valores de $b$ y $\\operatorname{sen}\\alpha$ son",
+        "difficulty": 1400,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "$b=7$ y $\\operatorname{sen}\\alpha=\\dfrac{5\\sqrt{3}}{14}$",
+            "$b=7$ y $\\operatorname{sen}\\alpha=\\dfrac{5}{14}$",
+            "$b=7$ y $\\operatorname{sen}\\alpha=\\dfrac{5\\sqrt{3}}{10}$",
+            "$b=7$ y $\\operatorname{sen}\\alpha=\\dfrac{5}{10}$"
+        ],
+        "correct_option": "$b=7$ y $\\operatorname{sen}\\alpha=\\dfrac{5\\sqrt{3}}{14}$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-575585b414",
+        "content": "En un triángulo $ABC$, $a$, $b$ y $c$ son las longitudes de los lados opuestos a los vértices $A$, $B$ y $C$. Los siguientes teoremas relacionan lados y ángulos de un triángulo $ABC$ cualquiera.\n\n- Teorema del seno: $\\dfrac{\\operatorname{sen}A}{a}=\\dfrac{\\operatorname{sen}B}{b}=\\dfrac{\\operatorname{sen}C}{c}$\n- Teorema del coseno: $a^2=b^2+c^2-2bc\\cos A$, $b^2=a^2+c^2-2ac\\cos B$, $c^2=a^2+b^2-2ab\\cos C$\n\nSi en un triángulo $ABC$ se tiene que $\\cos A=0$, es posible que",
+        "difficulty": 1300,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "$a=b$",
+            "$b=c$",
+            "$c>a$",
+            "$b>a$"
+        ],
+        "correct_option": "$b=c$",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-6415d78dd7",
+        "content": "Dos triángulos $ABC$ y $A'B'C'$ son semejantes si se cumple uno cualquiera de los siguientes criterios:\n\n1. Los ángulos correspondientes son congruentes: $\\angle A\\cong\\angle A'$, $\\angle B\\cong\\angle B'$, $\\angle C\\cong\\angle C'$.\n2. Dos pares de lados correspondientes son proporcionales y los ángulos comprendidos son congruentes; por ejemplo, $\\dfrac{AB}{A'B'}=\\dfrac{AC}{A'C'}$ y $\\angle A\\cong\\angle A'$.\n3. Los lados correspondientes son proporcionales: $\\dfrac{AB}{A'B'}=\\dfrac{AC}{A'C'}=\\dfrac{BC}{B'C'}$.\n\nEn cada figura se muestra un par de triángulos. De los pares de triángulos, son semejantes los mostrados en las figuras",
+        "difficulty": 1350,
+        "topic": "Geometría",
+        "subtopic": "congruencia y semejanza",
+        "options": [
+            "1 y 2.",
+            "2 y 4.",
+            "1 y 3.",
+            "3 y 4."
+        ],
+        "correct_option": "2 y 4.",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_07_05.webp"
+    },
+    {
+        "id": "S11-745201343b",
+        "content": "Sea $ABC$ un triángulo, $D$ un punto de $\\overline{AB}$ y $E$ un punto de $\\overline{AC}$, como se muestra en la figura.\n\nSi $\\overline{DE}$ es paralelo a $\\overline{BC}$, se puede concluir que $\\dfrac{AB}{AD}=\\dfrac{BC}{DE}$, porque",
+        "difficulty": 1150,
+        "topic": "Geometría",
+        "subtopic": "congruencia y semejanza",
+        "options": [
+            "$\\angle AED=\\angle ABC$.",
+            "$AB=BC$ y $AD=DE$.",
+            "el triángulo $ADE$ es semejante al triángulo $ABC$.",
+            "el ángulo $ACB$ es congruente con el triángulo $BAC$."
+        ],
+        "correct_option": "el triángulo $ADE$ es semejante al triángulo $ABC$.",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_07_06.webp"
+    },
+    {
+        "id": "S11-5f952208c2",
+        "content": "Los triángulos sombreados que aparecen en cada figura son rectángulos. Sobre los lados de cada triángulo se han construido figuras planas semejantes.\n\nSi las áreas de los semicírculos 1 y 2 son respectivamente $\\dfrac{9}{2}\\pi$ cm$^2$ y $8\\pi$ cm$^2$, el diámetro del semicírculo 3 es",
+        "difficulty": 1350,
+        "topic": "Geometría",
+        "subtopic": "teoremas de Pitágoras y Tales",
+        "options": [
+            "6 cm.",
+            "8 cm.",
+            "9 cm.",
+            "10 cm."
+        ],
+        "correct_option": "10 cm.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_07_07.webp"
+    },
+    {
+        "id": "S11-96fd3dd662",
+        "content": "Si un prisma y una pirámide tienen la misma altura y las áreas de sus bases son iguales, siempre se cumple que el volumen del prisma es tres veces el volumen de la pirámide.\n\nRecuerde que: volumen del prisma $=$ área de la base $\\times$ altura; volumen de la pirámide $=\\dfrac{1}{3}$ área de la base $\\times$ altura.\n\nSi un prisma y una pirámide tienen alturas iguales, el área de sus bases es igual y el volumen del prisma es 810 cm$^3$, entonces el volumen de la pirámide es",
+        "difficulty": 950,
+        "topic": "Geometría",
+        "subtopic": "sólidos y sus medidas",
+        "options": [
+            "270 cm$^3$",
+            "810 cm$^3$",
+            "1.620 cm$^3$",
+            "2.430 cm$^3$"
+        ],
+        "correct_option": "270 cm$^3$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
     }
 ]

@@ -1,0 +1,119 @@
+{
+ "items": [
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "relaciones lineales y razones de cambio",
+   "content": "El gráfico representa la posición respecto al tiempo de un cuerpo durante 12 segundos. El movimiento se realiza en tres intervalos de 4 segundos cada uno.\n\nRespecto al movimiento realizado por el cuerpo en el intervalo de 4 a 8 segundos, podemos afirmar que",
+   "options": [
+    "el cuerpo parte de la posición 4 y recorre con velocidad constante 8 metros.",
+    "el cuerpo permanece en reposo, ya que mantiene la misma posición, mientras transcurren los 4 segundos.",
+    "el cuerpo cambia la dirección del movimiento y recorre 4 metros más en una superficie plana.",
+    "el cuerpo recorre 4 metros con velocidad constante en 8 segundos."
+   ],
+   "correct_option": "el cuerpo permanece en reposo, ya que mantiene la misma posición, mientras transcurren los 4 segundos.",
+   "difficulty": 1000,
+   "image": "algebra_calculo_07_01.png",
+   "competencia": "interpretacion",
+   "contexto": "matematico",
+   "generico": true,
+   "grupo": "algebra_calculo_07_g01",
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2010, pregunta 1"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "relaciones lineales y razones de cambio",
+   "content": "El gráfico representa la posición respecto al tiempo de un cuerpo durante 12 segundos. El movimiento se realiza en tres intervalos de 4 segundos cada uno.\n\nSegún la gráfica, se puede inferir que la velocidad del cuerpo en el transcurso de 8 a 12 segundos fue negativa, lo cual indica que",
+   "options": [
+    "el cuerpo disminuyó la velocidad que venía manteniendo en el intervalo de 4 a 8 segundos.",
+    "el cuerpo se devolvió seis metros más, desde el punto de partida.",
+    "el cuerpo redujo el espacio recorrido durante los cuatro segundos respecto a los intervalos anteriores.",
+    "el cuerpo recorrió la misma distancia, pero empleó más tiempo que en los intervalos anteriores."
+   ],
+   "correct_option": "el cuerpo se devolvió seis metros más, desde el punto de partida.",
+   "difficulty": 1150,
+   "image": "algebra_calculo_07_02.png",
+   "competencia": "interpretacion",
+   "contexto": "matematico",
+   "generico": true,
+   "grupo": "algebra_calculo_07_g01",
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2010, pregunta 2"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "relaciones lineales y razones de cambio",
+   "content": "El gráfico representa la posición respecto al tiempo de un cuerpo durante 12 segundos. El movimiento se realiza en tres intervalos de 4 segundos cada uno.\n\nEn el intervalo de 12 a 16 segundos se produjo un movimiento representado por la función $f(t)=\\dfrac{3}{4}t-15$. La interpretación de este movimiento realizado por el cuerpo es",
+   "options": [
+    "el cuerpo recorrió tres metros durante los cuatro segundos.",
+    "el cuerpo incrementó su velocidad en 5 metros por cada segundo.",
+    "el cuerpo retrocedió 15 metros durante el intervalo de tiempo.",
+    "el cuerpo disminuyó su velocidad en dos metros durante los cuatro segundos."
+   ],
+   "correct_option": "el cuerpo recorrió tres metros durante los cuatro segundos.",
+   "difficulty": 1300,
+   "image": "algebra_calculo_07_03.png",
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": true,
+   "grupo": "algebra_calculo_07_g01",
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2010, pregunta 3"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "relaciones lineales y razones de cambio",
+   "content": "La persona encargada de controlar los vuelos de helicópteros desde una torre de control usa gráficas en las que relaciona la velocidad y el tiempo de duración de los vuelos. La gráfica muestra la información correspondiente al vuelo de dos helicópteros que parten desde lugares diferentes.\n\nAl estudiar la variación de velocidad del helicóptero I en el intervalo de tiempo $\\left[0,\\ 1\\tfrac{1}{2}\\right]$, el controlador encontrará que",
+   "options": [
+    "la variación promedio de velocidad fue de 90 km/h, porque esta es la diferencia entre las velocidades final e inicial del helicóptero.",
+    "la variación promedio de la velocidad fue de 80 km/h, porque esta es la razón entre el cambio de velocidad y el tiempo transcurrido.",
+    "la variación promedio de la velocidad fue de 60 km/h, porque esta es la razón entre la diferencia de las velocidades final e inicial y el tiempo transcurrido.",
+    "la variación promedio de la velocidad fue de 120 km/h, porque esta es la diferencia entre los cambios de velocidad final o inicial."
+   ],
+   "correct_option": "la variación promedio de la velocidad fue de 60 km/h, porque esta es la razón entre la diferencia de las velocidades final e inicial y el tiempo transcurrido.",
+   "difficulty": 1250,
+   "image": "algebra_calculo_07_04.png",
+   "competencia": "argumentacion",
+   "contexto": "laboral",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2010, pregunta 4"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "relaciones lineales y razones de cambio",
+   "content": "Diego le cuenta a Andrés que ascendió una montaña de 4 km de altura en 2 horas a velocidad constante y que la descendió en una hora también a velocidad constante.\n\nDiego afirma que, para hacer el mismo recorrido en el mismo tiempo, si fuera a la misma velocidad tanto en el ascenso como en el descenso, esta sería de 3 km/h. Esta afirmación es",
+   "options": [
+    "falsa, puesto que si Diego hiciera el mismo recorrido a esta velocidad, emplearía un tiempo menor.",
+    "verdadera, ya que es el promedio de los datos que se obtienen de las velocidades de ascenso y descenso.",
+    "verdadera, porque para hallar esta velocidad es suficiente con considerar las velocidades empleadas tanto en el ascenso como en el descenso.",
+    "falsa, ya que caminando a esa velocidad Diego sí hubiese podido hacer el mismo recorrido."
+   ],
+   "correct_option": "falsa, puesto que si Diego hiciera el mismo recorrido a esta velocidad, emplearía un tiempo menor.",
+   "difficulty": 1300,
+   "competencia": "argumentacion",
+   "contexto": "personal",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2010, pregunta 6"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "funciones y sus gráficas",
+   "content": "En 1980, 4.500 millones de habitantes poblaban la Tierra y se observaba un crecimiento de cerca del 2 % anual, encontrándose que la expresión que proporcionaba la información del número de millones de habitantes en la Tierra después de $t$ años a partir de ese año era\n\n$$H(t)=4\\,500\\,e^{0{,}02t}$$\n\nPara determinar el número de años que deben transcurrir desde 1980 para que la población sea el doble de la que había en ese año, se debe hallar el valor de $t$ que satisface la ecuación",
+   "options": [
+    "$2=e^{0{,}02(t-1980)}$",
+    "$2=e^{0{,}02t}$",
+    "$H(t)=9\\,000\\,e^{0{,}02t}$",
+    "$H(t)=4\\,500\\,e^{0{,}02(2t)}$"
+   ],
+   "correct_option": "$2=e^{0{,}02t}$",
+   "difficulty": 1350,
+   "competencia": "formulacion",
+   "contexto": "comunitario",
+   "generico": false,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2010, pregunta 7"
+  }
+ ]
+}
