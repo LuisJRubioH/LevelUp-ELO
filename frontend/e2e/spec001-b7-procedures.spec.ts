@@ -65,7 +65,7 @@ test.describe("Bloque 7 — lo que ve el estudiante", () => {
     await expect(first.getByText("Copia detectada")).toHaveCount(0);
 
     const copy = page.locator("article").filter({ hasText: "calc_q2" });
-    await expect(copy.getByText("-3.0")).toBeVisible();
+    await expect(copy.getByText("-3,0")).toBeVisible();
     await expect(copy.getByText("Copia detectada")).toBeVisible();
   });
 

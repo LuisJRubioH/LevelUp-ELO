@@ -18,7 +18,7 @@ test.describe("Menú móvil del panel", () => {
     await page.setViewportSize(PHONE);
     await mockStudentApi(page);
     await page.route("**/api/auth/logout", (route) => route.fulfill({ json: { ok: true } }));
-    await page.route("**/api/student/procedures", (route) => route.fulfill({ json: { submissions: [] } }));
+    await page.route("**/api/student/exam/pending", (route) => route.fulfill({ json: [] }));
     await injectAuth(page);
     await page.goto("/student/stats");
 
