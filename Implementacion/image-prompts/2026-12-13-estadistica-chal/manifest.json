@@ -1,0 +1,404 @@
+{
+  "date": "2026-12-13",
+  "base_commit": "fdb3e90a",
+  "branch": "codex/katia-lessons-dec13",
+  "owner_instruction": "Complete plum shawl, tied by its own corners at centre front, physically lifted by the arm. Cloth may cover the shoulder and upper arm; no cut-out, half shawl or arm piercing fabric. Preserve original scenes and standard build.",
+  "statistics_corrections": [
+    {
+      "name": "e-00-portada-katia",
+      "source_scene_commit": "3e82c6f1ac8e02ba3a34cde82b28872bb3bace03",
+      "source_scene_path": "Implementacion/image-prompts/2026-12-11-prueba-mundos/e-00-portada-katia.png",
+      "native_path": "Implementacion/image-prompts/2026-12-13-estadistica-chal/e-00-portada-katia.png",
+      "native_sha256": "14e6535229d65cd7c059034061878ab6d316019e1cb280caffceffe63073b346",
+      "references": [
+        {
+          "role": "identity",
+          "source": "Implementacion/image-prompts/referencias/katia-primer-plano-enteros.png",
+          "sha256": "f616ae37e039ee1f1801fe1f4f0904a4515ad76182512741b83b9964ef3af6b0"
+        },
+        {
+          "role": "edit_target",
+          "source": "generation-intermediate/exec-d51dd7f1-abb1-4060-ab84-6b5080b69b42.png",
+          "sha256": "980cde08da2d065684661610fbfdab46cd4b8b28064cd82d56065d54ac3e337e"
+        }
+      ],
+      "prompt_path": "Implementacion/image-prompts/2026-12-13-estadistica-chal/e-00-portada-katia.txt",
+      "attempts": 3,
+      "width": 1672,
+      "height": 941,
+      "served_path": "frontend/public/leccion/10-estadistica/e-00-portada-katia.webp",
+      "previous_served_sha256": "a1928937d3394925ce7b1ca39a3d584aa988c127c5218e25a59d9c3ad8c12164",
+      "served_sha256": "f3db92c0556d360295f1e243900b90060b905f0df7fc028d8e0d9d53e09964fe",
+      "served_bytes": 375144,
+      "exact_prompt": "EDIT IMAGE 2 ONLY in the shawl around the RAISED ARM ON THE VIEWER'S RIGHT. Image 1 is the canonical KatIA identity reference. Image 2 controls the exact scene, face, standard adult medium build, charcoal dress, front cloth knot, raised mechanical hand holding a teal bead, board and bead arrangement, dice, background, lighting and visible pixel-art style. Preserve everything else.\n\nPRIMARY OWNER CORRECTION: the raised metal arm currently looks as if it pierces a hole in the shawl. FIX THE CLOTH PHYSICS. This is one COMPLETE, uncut, full-size plum patterned shawl with fringe, tied by its two corners in the existing knot at the centre front of the chest. Its fabric must lie ON TOP OF the mechanical shoulder AND upper arm, and BE LIFTED UP NATURALLY BY THAT RAISED ARM. Draw a continuous broad canopy of fabric supported by the upper surface of the raised biceps, rising from the shoulder toward the elbow. Draw natural tension folds from the centre-front knot and neck toward the elevated cloth over the arm, plus hanging folds falling downward under gravity. The uninterrupted lower hem and fringe ride over and drape around the OUTSIDE of the raised upper arm near the elbow; the visible forearm emerges from BELOW THE FREE LOWER EDGE of the shawl. There must be NO hole, sleeve opening, slit, circular collar or cloth ring around the upper arm, NO cut-out, NO bare mechanical shoulder poking through fabric, and NO fabric passing through metal.\n\nIt is CORRECT for the shawl to cover the mechanical shoulder and most of the upper arm. Do NOT expose those hidden parts. Anatomical/material identity remains mechanical underneath the fabric. The exposed elbow/forearm, wrist, hand and all articulated fingers stay metal and keep their exact raised pose; the other arm and hand stay white fur. Keep the entire original shawl pattern, same true front knot and two tails, full cloth around the back and organic shoulder. Do not shorten it into a one-sided panel, poncho with armholes, coat or sleeve. Use visible cloth-over-arm occlusion and one continuous free lower hem so its physical support is unmistakable.\n\nNo face change, body resizing, new accessories, new characters, changed teaching objects or writing. Preserve native horizontal 16:9 composition, at least 1400 pixels wide, refined educational pixel art with visible clusters and clean block shading. Local edit, not a new illustration.",
+      "exact_prompt_sha256": "38a3645cce3c3f80c7be965709ec2a04e64f9a7b50fe021e5fa5c04c78a80e41"
+    },
+    {
+      "name": "e10-n1-boletines-katia",
+      "source_scene_commit": "3e82c6f1ac8e02ba3a34cde82b28872bb3bace03",
+      "source_scene_path": "Implementacion/image-prompts/2026-12-11-mundos-fase-1/e10-n1-boletines-katia.png",
+      "native_path": "Implementacion/image-prompts/2026-12-13-estadistica-chal/e10-n1-boletines-katia.png",
+      "native_sha256": "654171b93dcaca6ddad17555c2b27be62743de6fef5df908b3d24a2533810a3a",
+      "references": [
+        {
+          "role": "identity",
+          "source": "Implementacion/image-prompts/referencias/katia-primer-plano-enteros.png",
+          "sha256": "f616ae37e039ee1f1801fe1f4f0904a4515ad76182512741b83b9964ef3af6b0"
+        },
+        {
+          "role": "edit_target",
+          "source": "Implementacion/image-prompts/2026-12-11-mundos-fase-1/e10-n1-boletines-katia.png",
+          "sha256": "a03e001585d3973c5a5d4edc657b83201e1e8db4a6427b81784ed51256925faa"
+        }
+      ],
+      "prompt_path": "Implementacion/image-prompts/2026-12-13-estadistica-chal/e10-n1-boletines-katia.txt",
+      "attempts": 3,
+      "width": 1672,
+      "height": 941,
+      "served_path": "frontend/public/leccion/10-estadistica/e10-n1-boletines-katia.webp",
+      "previous_served_sha256": "06d8ec7470b32ea17a5722979e69758c76b66e6c824e2793b42eaccb36790d04",
+      "served_sha256": "6c23c59d2cbc9e01337168c83e860476ff93dfa970d451fa9ea122dbd3fac9e3",
+      "served_bytes": 395966,
+      "exact_prompt": "EDIT IMAGE 2 locally. Image 1 is the canonical KatIA identity reference only. Image 2 is the ORIGINAL STATISTICS SCENE TO EDIT and controls its exact composition, face, standard medium adult build, dress, pose, actions, background, teaching objects and all diagrams.\n\nThe owner rejects the cut-off half-shawl. RESTORE ONE COMPLETE, full-size muted plum patterned cloth shawl, physically continuous across the upper back and naturally over BOTH shoulder tops. Bring its TWO front corners forward along both sides of the neck and upper chest, then TIE THEM TOGETHER IN A CLEAR, REAL CLOTH KNOT at the CENTRE FRONT of the upper chest, just below the ivory collar. Show coherent gathered fabric folds leading from BOTH shoulders to that central knot, with two short natural fabric tails beneath it. Keep the same patterned plum fabric and fringe. The broad remaining cloth falls naturally behind her back as a whole garment. The knot must actually be made of the two ends of the shawl: not a separate ribbon, brooch, pin, chain, clasp or random bow. No half garment, no chopped edge, no asymmetric missing fabric, no impossible cut-out around the shoulder, no isolated hanging panel.\n\nThe shawl may rest naturally on the shoulder tops; do not force a fully naked shoulder joint at the expense of the garment's construction. Gather the mechanical-side front edge inward toward the chest knot so that the raised mechanical upper arm emerges naturally beneath the edge and can move freely; elbow, forearm, wrist and all articulated metal fingers remain exposed and entirely mechanical. Her other arm and hand remain white fur. Keep both arms' poses unchanged. Teal ocular VIEWER LEFT and green eye VIEWER RIGHT, original orange/black marking and original ear piercings. No slimming, weight gain, changed face, new accessories, spectacles, writing or altered scene. Change only the shawl into this coherent complete front-knotted garment.\n\nPreserve the target's exact refined 16/32-bit educational pixel art, visible pixel clusters, lighting, patterns, object placements, props, tape marks, tally marks, dice faces, paper marks and background characters. Keep her original face, orange/black marking and ear piercings; teal mechanical ocular viewer LEFT, natural green eye viewer RIGHT (or the same closed eyelid if blinking in the target). The anatomical LEFT arm on viewer RIGHT is mechanical through wrist, hand and fingers; the other arm and hand are white fur. No body resizing, no face change, no new accessories or spectacles, no new writing or readable digits. Native landscape PNG 16:9, at least 1400 pixels wide. Change only the shawl into the complete physically coherent front-knotted garment.\n\nScene lock: the target shows KatIA BLINKING, placing an unlabelled printed slip in a WICKER BASKET with her WHITE FUR HAND, while her METAL HAND rests on the table beside a LARGE OPEN EMPTY RULED LEDGER. Preserve the many square cubbies full of mortality slips behind her and two printer cats at the right. There is NO Galton board, NO funnel, NO bead held aloft and NO raised arm in this scene. Do not import any other Statistics illustration.",
+      "exact_prompt_sha256": "8e68224c8c4bf883136acd36799927493f0e39683524316a057241aaf89cfb95"
+    },
+    {
+      "name": "e10-n2-medidas-katia",
+      "source_scene_commit": "3e82c6f1ac8e02ba3a34cde82b28872bb3bace03",
+      "source_scene_path": "Implementacion/image-prompts/2026-12-11-mundos-fase-1/e10-n2-medidas-katia.png",
+      "native_path": "Implementacion/image-prompts/2026-12-13-estadistica-chal/e10-n2-medidas-katia.png",
+      "native_sha256": "94e70208063e48b1ee611cc66f019516d4e6f1189480ab511c559976023c5011",
+      "references": [
+        {
+          "role": "identity",
+          "source": "Implementacion/image-prompts/referencias/katia-primer-plano-enteros.png",
+          "sha256": "f616ae37e039ee1f1801fe1f4f0904a4515ad76182512741b83b9964ef3af6b0"
+        },
+        {
+          "role": "edit_target",
+          "source": "Implementacion/image-prompts/2026-12-11-mundos-fase-1/e10-n2-medidas-katia.png",
+          "sha256": "dc07e8e55f31036b8221e4b62d2c5a4c1af0faaf534ca8233606dc4b1246f626"
+        }
+      ],
+      "prompt_path": "Implementacion/image-prompts/2026-12-13-estadistica-chal/e10-n2-medidas-katia.txt",
+      "attempts": 2,
+      "width": 1671,
+      "height": 941,
+      "served_path": "frontend/public/leccion/10-estadistica/e10-n2-medidas-katia.webp",
+      "previous_served_sha256": "1e4eb868b89f160acafc975e198b6d53e9ec062fcff1da02ff80aa5ff208b5c7",
+      "served_sha256": "64f30c81cbe29d4a16e252326b1e34be8080d4f916a004f7fbc5b63e59f6d9f5",
+      "served_bytes": 395248,
+      "exact_prompt": "EDIT IMAGE 2 LOCALLY, keeping its EXACT existing scene. Image 1 is canonical KatIA identity only, never a scene or outfit reference. Image 2 is the sole EDIT TARGET and controls the exact composition, face, original standard medium adult body, charcoal-grey dress, pose, hand actions, teaching objects, mathematical content, background, lighting and pixel-art style.\n\nOWNER'S LATEST WARDROBE CORRECTION: restore a COMPLETE, full-size, uncut plum patterned shawl draped naturally across BOTH shoulders and upper back. Bring its TWO front corners together and TIE THEM IN A REAL CLOTH KNOT at the CENTRE FRONT of the upper chest just below the ivory collar, with two short natural fabric tails. Show coherent gathered folds from BOTH shoulders toward the knot and a broad continuous garment around her back. Keep the same plum pattern and fringe. It must be a knot made from the shawl's own ends, not a separate bow, brooch, chain, pin or clasp.\n\nCRITICAL CLOTH PHYSICS: let the cloth rest ON TOP OF the mechanical shoulder and upper arm. Wherever that arm is raised, it LIFTS THE SHAWL naturally: a continuous canopy of fabric lies over and is supported by the upper surface of the biceps toward the elbow, with tension folds from the neck/front knot and hanging folds under gravity. The single uninterrupted lower hem and fringe drape over the arm and rise with it; the exposed forearm emerges FROM BELOW THE FREE LOWER EDGE. NO arm piercing the cloth, NO hole, armhole, sleeve, slit, circular cloth collar or ring, NO cut-out, NO naked shoulder socket poking through fabric, NO isolated half-shawl panel. It is CORRECT for the shawl to COVER the shoulder and much of the upper arm. Do not force those hidden parts to be visible. Keep the hand and wrist exposed as articulated metal and preserve the exact pose. On a lowered arm the shawl falls naturally over it, without an artificial hole.\n\nPreserve the original adult white cat face, calm expression and standard medium build exactly. Teal plated ocular VIEWER LEFT, natural green eye VIEWER RIGHT (same closed eyelid if blinking in target), asymmetric orange/black forehead/ear marking and original piercings. Never mirror her face or arms. Anatomical LEFT arm on viewer RIGHT stays mechanical through hand and fingers under the fabric; the other arm and hand stay white fur. No face change, body resizing, waist change, new accessories, spectacles, new props, changed diagrams or new writing. Refined educational 16/32-bit pixel art with visible clusters and clean block shading, native horizontal 16:9 PNG at least 1400 pixels wide. Change only the shawl and its physical drape. \n\nPreserve the tailor's workshop: KatIA measures the torso of the coat on the dress form with her raised metal hand; the white-fur hand rests on the table. Preserve the tape's plain tick marks and its position under the metal fingers, the coat rack, assistant and paper stacks. No added writing or numbers.",
+      "exact_prompt_sha256": "71b8c2c8b03b35750a5a874686f7ff2645703d439c94f305b37490605f96613b"
+    },
+    {
+      "name": "e10-n3-errores-katia",
+      "source_scene_commit": "3e82c6f1ac8e02ba3a34cde82b28872bb3bace03",
+      "source_scene_path": "Implementacion/image-prompts/2026-12-11-mundos-fase-1/e10-n3-errores-katia.png",
+      "native_path": "Implementacion/image-prompts/2026-12-13-estadistica-chal/e10-n3-errores-katia.png",
+      "native_sha256": "0d33219193991e174cdba4fcf5216cbc54a6cb43e6deda8781181c90dff57147",
+      "references": [
+        {
+          "role": "identity",
+          "source": "Implementacion/image-prompts/referencias/katia-primer-plano-enteros.png",
+          "sha256": "f616ae37e039ee1f1801fe1f4f0904a4515ad76182512741b83b9964ef3af6b0"
+        },
+        {
+          "role": "edit_target",
+          "source": "Implementacion/image-prompts/2026-12-11-mundos-fase-1/e10-n3-errores-katia.png",
+          "sha256": "2ac3873b6dd2cbf07ae4925aeb65b59ce6750e1e83bbcbea7851682578e4eb3f"
+        }
+      ],
+      "prompt_path": "Implementacion/image-prompts/2026-12-13-estadistica-chal/e10-n3-errores-katia.txt",
+      "attempts": 1,
+      "width": 1672,
+      "height": 941,
+      "served_path": "frontend/public/leccion/10-estadistica/e10-n3-errores-katia.webp",
+      "previous_served_sha256": "eee81575c916ea1250d39d642c44ef4238decbe9c0de9c2f353e617bf73f0837",
+      "served_sha256": "2ea39c93753ed42788b43f18f7a37652cdbe80319c12bd021e331a2754aaf42c",
+      "served_bytes": 403842,
+      "exact_prompt": "EDIT IMAGE 2 LOCALLY, keeping its EXACT existing scene. Image 1 is canonical KatIA identity only, never a scene or outfit reference. Image 2 is the sole EDIT TARGET and controls the exact composition, face, original standard medium adult body, charcoal-grey dress, pose, hand actions, teaching objects, mathematical content, background, lighting and pixel-art style.\n\nOWNER'S LATEST WARDROBE CORRECTION: restore a COMPLETE, full-size, uncut plum patterned shawl draped naturally across BOTH shoulders and upper back. Bring its TWO front corners together and TIE THEM IN A REAL CLOTH KNOT at the CENTRE FRONT of the upper chest just below the ivory collar, with two short natural fabric tails. Show coherent gathered folds from BOTH shoulders toward the knot and a broad continuous garment around her back. Keep the same plum pattern and fringe. It must be a knot made from the shawl's own ends, not a separate bow, brooch, chain, pin or clasp.\n\nCRITICAL CLOTH PHYSICS: let the cloth rest ON TOP OF the mechanical shoulder and upper arm. Wherever that arm is raised, it LIFTS THE SHAWL naturally: a continuous canopy of fabric lies over and is supported by the upper surface of the biceps toward the elbow, with tension folds from the neck/front knot and hanging folds under gravity. The single uninterrupted lower hem and fringe drape over the arm and rise with it; the exposed forearm emerges FROM BELOW THE FREE LOWER EDGE. NO arm piercing the cloth, NO hole, armhole, sleeve, slit, circular cloth collar or ring, NO cut-out, NO naked shoulder socket poking through fabric, NO isolated half-shawl panel. It is CORRECT for the shawl to COVER the shoulder and much of the upper arm. Do not force those hidden parts to be visible. Keep the hand and wrist exposed as articulated metal and preserve the exact pose. On a lowered arm the shawl falls naturally over it, without an artificial hole.\n\nPreserve the original adult white cat face, calm expression and standard medium build exactly. Teal plated ocular VIEWER LEFT, natural green eye VIEWER RIGHT (same closed eyelid if blinking in target), asymmetric orange/black forehead/ear marking and original piercings. Never mirror her face or arms. Anatomical LEFT arm on viewer RIGHT stays mechanical through hand and fingers under the fabric; the other arm and hand stay white fur. No face change, body resizing, waist change, new accessories, spectacles, new props, changed diagrams or new writing. Refined educational 16/32-bit pixel art with visible clusters and clean block shading, native horizontal 16:9 PNG at least 1400 pixels wide. Change only the shawl and its physical drape. \n\nPreserve the observatory and peg board: her metal fingers hold the red string at the top-left anchor, stretched horizontally across the board above the scattered pegs; organic hand rests on the desk. Preserve the telescope, spool and dividers, with no new axes or labels.",
+      "exact_prompt_sha256": "82e46fae8b7f6c2e6f47c205333eb256d38d4f04aeb96e5ee9af15e7f7a64244"
+    },
+    {
+      "name": "e10-n4-dados-katia",
+      "source_scene_commit": "3e82c6f1ac8e02ba3a34cde82b28872bb3bace03",
+      "source_scene_path": "Implementacion/image-prompts/2026-12-11-mundos-fase-1/e10-n4-dados-katia.png",
+      "native_path": "Implementacion/image-prompts/2026-12-13-estadistica-chal/e10-n4-dados-katia.png",
+      "native_sha256": "dcfffdd2c407a4ef67441bb5a000f65b32c7ed765538654802e40f5467389685",
+      "references": [
+        {
+          "role": "identity",
+          "source": "Implementacion/image-prompts/referencias/katia-primer-plano-enteros.png",
+          "sha256": "f616ae37e039ee1f1801fe1f4f0904a4515ad76182512741b83b9964ef3af6b0"
+        },
+        {
+          "role": "edit_target",
+          "source": "Implementacion/image-prompts/2026-12-11-mundos-fase-1/e10-n4-dados-katia.png",
+          "sha256": "a2ee03ec8b874f394b689a03f993636a7a32e86d63672ff8d54167ce61d71290"
+        }
+      ],
+      "prompt_path": "Implementacion/image-prompts/2026-12-13-estadistica-chal/e10-n4-dados-katia.txt",
+      "attempts": 1,
+      "width": 1672,
+      "height": 941,
+      "served_path": "frontend/public/leccion/10-estadistica/e10-n4-dados-katia.webp",
+      "previous_served_sha256": "d1903b251d5d17cea0b470ab3be464dccc7164e026935d967c2165ae246c7132",
+      "served_sha256": "abe3e8a3ad96515b43921eabbdc34cd231d5746b8a9140d398a59383ac733eda",
+      "served_bytes": 372228,
+      "exact_prompt": "EDIT IMAGE 2 LOCALLY, keeping its EXACT existing scene. Image 1 is canonical KatIA identity only, never a scene or outfit reference. Image 2 is the sole EDIT TARGET and controls the exact composition, face, original standard medium adult body, charcoal-grey dress, pose, hand actions, teaching objects, mathematical content, background, lighting and pixel-art style.\n\nOWNER'S LATEST WARDROBE CORRECTION: restore a COMPLETE, full-size, uncut plum patterned shawl draped naturally across BOTH shoulders and upper back. Bring its TWO front corners together and TIE THEM IN A REAL CLOTH KNOT at the CENTRE FRONT of the upper chest just below the ivory collar, with two short natural fabric tails. Show coherent gathered folds from BOTH shoulders toward the knot and a broad continuous garment around her back. Keep the same plum pattern and fringe. It must be a knot made from the shawl's own ends, not a separate bow, brooch, chain, pin or clasp.\n\nCRITICAL CLOTH PHYSICS: let the cloth rest ON TOP OF the mechanical shoulder and upper arm. Wherever that arm is raised, it LIFTS THE SHAWL naturally: a continuous canopy of fabric lies over and is supported by the upper surface of the biceps toward the elbow, with tension folds from the neck/front knot and hanging folds under gravity. The single uninterrupted lower hem and fringe drape over the arm and rise with it; the exposed forearm emerges FROM BELOW THE FREE LOWER EDGE. NO arm piercing the cloth, NO hole, armhole, sleeve, slit, circular cloth collar or ring, NO cut-out, NO naked shoulder socket poking through fabric, NO isolated half-shawl panel. It is CORRECT for the shawl to COVER the shoulder and much of the upper arm. Do not force those hidden parts to be visible. Keep the hand and wrist exposed as articulated metal and preserve the exact pose. On a lowered arm the shawl falls naturally over it, without an artificial hole.\n\nPreserve the original adult white cat face, calm expression and standard medium build exactly. Teal plated ocular VIEWER LEFT, natural green eye VIEWER RIGHT (same closed eyelid if blinking in target), asymmetric orange/black forehead/ear marking and original piercings. Never mirror her face or arms. Anatomical LEFT arm on viewer RIGHT stays mechanical through hand and fingers under the fabric; the other arm and hand stay white fur. No face change, body resizing, waist change, new accessories, spectacles, new props, changed diagrams or new writing. Refined educational 16/32-bit pixel art with visible clusters and clean block shading, native horizontal 16:9 PNG at least 1400 pixels wide. Change only the shawl and its physical drape. \n\nPreserve the probability scene: the metal hand is raised to her chin and the organic hand releases one die over the playing board. Keep the dice faces, board tokens, coins and letters exactly in their places; do not add a Galton board or other scene.",
+      "exact_prompt_sha256": "285d9b164ab4c30ebd6aa1bcc14a5e22a08096a26718b6ff11c2a2b2186732d4"
+    },
+    {
+      "name": "e11-n1-hospital-katia",
+      "source_scene_commit": "3e82c6f1ac8e02ba3a34cde82b28872bb3bace03",
+      "source_scene_path": "Implementacion/image-prompts/2026-12-11-mundos-fase-1/e11-n1-hospital-katia.png",
+      "native_path": "Implementacion/image-prompts/2026-12-13-estadistica-chal/e11-n1-hospital-katia.png",
+      "native_sha256": "24d81fffb39b0407db7c7affe5d50fba1f659b8b143160623eb6fc52ba444fd8",
+      "references": [
+        {
+          "role": "identity",
+          "source": "Implementacion/image-prompts/referencias/katia-primer-plano-enteros.png",
+          "sha256": "f616ae37e039ee1f1801fe1f4f0904a4515ad76182512741b83b9964ef3af6b0"
+        },
+        {
+          "role": "edit_target",
+          "source": "Implementacion/image-prompts/2026-12-11-mundos-fase-1/e11-n1-hospital-katia.png",
+          "sha256": "c2ee8e65819e8c7753c38c5f7fbef87973c9a2c9bedb915c0df9803f4085f427"
+        }
+      ],
+      "prompt_path": "Implementacion/image-prompts/2026-12-13-estadistica-chal/e11-n1-hospital-katia.txt",
+      "attempts": 1,
+      "width": 1672,
+      "height": 941,
+      "served_path": "frontend/public/leccion/10-estadistica/e11-n1-hospital-katia.webp",
+      "previous_served_sha256": "b936962dae73049898ab609711b269b2353298c9c0a952fcd9de84adb9824c23",
+      "served_sha256": "e316037b058f680ea2678204b605f18ca49fd20db5758c6160a4a7f3a2eb1f42",
+      "served_bytes": 361870,
+      "exact_prompt": "EDIT IMAGE 2 LOCALLY, keeping its EXACT existing scene. Image 1 is canonical KatIA identity only, never a scene or outfit reference. Image 2 is the sole EDIT TARGET and controls the exact composition, face, original standard medium adult body, charcoal-grey dress, pose, hand actions, teaching objects, mathematical content, background, lighting and pixel-art style.\n\nOWNER'S LATEST WARDROBE CORRECTION: restore a COMPLETE, full-size, uncut plum patterned shawl draped naturally across BOTH shoulders and upper back. Bring its TWO front corners together and TIE THEM IN A REAL CLOTH KNOT at the CENTRE FRONT of the upper chest just below the ivory collar, with two short natural fabric tails. Show coherent gathered folds from BOTH shoulders toward the knot and a broad continuous garment around her back. Keep the same plum pattern and fringe. It must be a knot made from the shawl's own ends, not a separate bow, brooch, chain, pin or clasp.\n\nCRITICAL CLOTH PHYSICS: let the cloth rest ON TOP OF the mechanical shoulder and upper arm. Wherever that arm is raised, it LIFTS THE SHAWL naturally: a continuous canopy of fabric lies over and is supported by the upper surface of the biceps toward the elbow, with tension folds from the neck/front knot and hanging folds under gravity. The single uninterrupted lower hem and fringe drape over the arm and rise with it; the exposed forearm emerges FROM BELOW THE FREE LOWER EDGE. NO arm piercing the cloth, NO hole, armhole, sleeve, slit, circular cloth collar or ring, NO cut-out, NO naked shoulder socket poking through fabric, NO isolated half-shawl panel. It is CORRECT for the shawl to COVER the shoulder and much of the upper arm. Do not force those hidden parts to be visible. Keep the hand and wrist exposed as articulated metal and preserve the exact pose. On a lowered arm the shawl falls naturally over it, without an artificial hole.\n\nPreserve the original adult white cat face, calm expression and standard medium build exactly. Teal plated ocular VIEWER LEFT, natural green eye VIEWER RIGHT (same closed eyelid if blinking in target), asymmetric orange/black forehead/ear marking and original piercings. Never mirror her face or arms. Anatomical LEFT arm on viewer RIGHT stays mechanical through hand and fingers under the fabric; the other arm and hand stay white fur. No face change, body resizing, waist change, new accessories, spectacles, new props, changed diagrams or new writing. Refined educational 16/32-bit pixel art with visible clusters and clean block shading, native horizontal 16:9 PNG at least 1400 pixels wide. Change only the shawl and its physical drape. \n\nPreserve the hospital study scene: metal hand points down at the same purple sector on the coloured circular chart, organic hand rests on the desk, nurse remains in the doorway. Keep all chart sectors, their sizes, the surrounding marks and background objects unchanged.",
+      "exact_prompt_sha256": "8fffda76297e460dbb5ee1c7f2158da7446efe8f19d50db6e469e3f9147afe17"
+    },
+    {
+      "name": "e11-n2-imprenta-katia",
+      "source_scene_commit": "3e82c6f1ac8e02ba3a34cde82b28872bb3bace03",
+      "source_scene_path": "Implementacion/image-prompts/2026-12-11-mundos-fase-1/e11-n2-imprenta-katia.png",
+      "native_path": "Implementacion/image-prompts/2026-12-13-estadistica-chal/e11-n2-imprenta-katia.png",
+      "native_sha256": "6e0397511b61bb15c68956259eb05a8454c9e2286bb659c935d2d7574b7c4ae5",
+      "references": [
+        {
+          "role": "identity",
+          "source": "Implementacion/image-prompts/referencias/katia-primer-plano-enteros.png",
+          "sha256": "f616ae37e039ee1f1801fe1f4f0904a4515ad76182512741b83b9964ef3af6b0"
+        },
+        {
+          "role": "edit_target",
+          "source": "Implementacion/image-prompts/2026-12-11-mundos-fase-1/e11-n2-imprenta-katia.png",
+          "sha256": "967485fee0b1b7837c2d00a41ee0d89717860faa6a4e7752d28914cd2a2cd688"
+        }
+      ],
+      "prompt_path": "Implementacion/image-prompts/2026-12-13-estadistica-chal/e11-n2-imprenta-katia.txt",
+      "attempts": 1,
+      "width": 1672,
+      "height": 941,
+      "served_path": "frontend/public/leccion/10-estadistica/e11-n2-imprenta-katia.webp",
+      "previous_served_sha256": "bfe6fb00705fd4874c2d42caa12317f8476a5b5de6314e5c49279af9208fcae9",
+      "served_sha256": "b52a722d65281c76eee4a18eb29f7ee9f94db4c87ac85bc2c853d6883b8211ee",
+      "served_bytes": 397520,
+      "exact_prompt": "EDIT IMAGE 2 LOCALLY, keeping its EXACT existing scene. Image 1 is canonical KatIA identity only, never a scene or outfit reference. Image 2 is the sole EDIT TARGET and controls the exact composition, face, original standard medium adult body, charcoal-grey dress, pose, hand actions, teaching objects, mathematical content, background, lighting and pixel-art style.\n\nOWNER'S LATEST WARDROBE CORRECTION: restore a COMPLETE, full-size, uncut plum patterned shawl draped naturally across BOTH shoulders and upper back. Bring its TWO front corners together and TIE THEM IN A REAL CLOTH KNOT at the CENTRE FRONT of the upper chest just below the ivory collar, with two short natural fabric tails. Show coherent gathered folds from BOTH shoulders toward the knot and a broad continuous garment around her back. Keep the same plum pattern and fringe. It must be a knot made from the shawl's own ends, not a separate bow, brooch, chain, pin or clasp.\n\nCRITICAL CLOTH PHYSICS: let the cloth rest ON TOP OF the mechanical shoulder and upper arm. Wherever that arm is raised, it LIFTS THE SHAWL naturally: a continuous canopy of fabric lies over and is supported by the upper surface of the biceps toward the elbow, with tension folds from the neck/front knot and hanging folds under gravity. The single uninterrupted lower hem and fringe drape over the arm and rise with it; the exposed forearm emerges FROM BELOW THE FREE LOWER EDGE. NO arm piercing the cloth, NO hole, armhole, sleeve, slit, circular cloth collar or ring, NO cut-out, NO naked shoulder socket poking through fabric, NO isolated half-shawl panel. It is CORRECT for the shawl to COVER the shoulder and much of the upper arm. Do not force those hidden parts to be visible. Keep the hand and wrist exposed as articulated metal and preserve the exact pose. On a lowered arm the shawl falls naturally over it, without an artificial hole.\n\nPreserve the original adult white cat face, calm expression and standard medium build exactly. Teal plated ocular VIEWER LEFT, natural green eye VIEWER RIGHT (same closed eyelid if blinking in target), asymmetric orange/black forehead/ear marking and original piercings. Never mirror her face or arms. Anatomical LEFT arm on viewer RIGHT stays mechanical through hand and fingers under the fabric; the other arm and hand stay white fur. No face change, body resizing, waist change, new accessories, spectacles, new props, changed diagrams or new writing. Refined educational 16/32-bit pixel art with visible clusters and clean block shading, native horizontal 16:9 PNG at least 1400 pixels wide. Change only the shawl and its physical drape. \n\nPreserve the printer's workshop scene: metal fingers insert one type block in the composing frame, the organic hand rests on the table. Keep type cases, all blocks, press, roller, dice and apprentice exactly as in image 2.",
+      "exact_prompt_sha256": "56e951e9d87dd3529d9459b5b23ae4c67f044634dcdda115efbbf2d38b699b5e"
+    },
+    {
+      "name": "e11-n3-tablero-katia",
+      "source_scene_commit": "3e82c6f1ac8e02ba3a34cde82b28872bb3bace03",
+      "source_scene_path": "Implementacion/image-prompts/2026-12-11-mundos-fase-1/e11-n3-tablero-katia.png",
+      "native_path": "Implementacion/image-prompts/2026-12-13-estadistica-chal/e11-n3-tablero-katia.png",
+      "native_sha256": "b3792e6d479344dc77b7c61da02fa27fefca9ade6f025821c00d013d2e625a11",
+      "references": [
+        {
+          "role": "identity",
+          "source": "Implementacion/image-prompts/referencias/katia-primer-plano-enteros.png",
+          "sha256": "f616ae37e039ee1f1801fe1f4f0904a4515ad76182512741b83b9964ef3af6b0"
+        },
+        {
+          "role": "edit_target",
+          "source": "Implementacion/image-prompts/2026-12-11-mundos-fase-1/e11-n3-tablero-katia.png",
+          "sha256": "b1c3b027aa5f608a822939fbaa105860a3122d352723783877ce482862ff896b"
+        }
+      ],
+      "prompt_path": "Implementacion/image-prompts/2026-12-13-estadistica-chal/e11-n3-tablero-katia.txt",
+      "attempts": 1,
+      "width": 1672,
+      "height": 941,
+      "served_path": "frontend/public/leccion/10-estadistica/e11-n3-tablero-katia.webp",
+      "previous_served_sha256": "032ae29d10607a9535ab3408eb2ed9b91e01a9225f93488f5710ed37c2ffc7ed",
+      "served_sha256": "6b7d2a7f2ea528fafbba400ab3976f6a96d7363a89d8534dfa97c1442b8790da",
+      "served_bytes": 392278,
+      "exact_prompt": "EDIT IMAGE 2 LOCALLY, keeping its EXACT existing scene. Image 1 is canonical KatIA identity only, never a scene or outfit reference. Image 2 is the sole EDIT TARGET and controls the exact composition, face, original standard medium adult body, charcoal-grey dress, pose, hand actions, teaching objects, mathematical content, background, lighting and pixel-art style.\n\nOWNER'S LATEST WARDROBE CORRECTION: restore a COMPLETE, full-size, uncut plum patterned shawl draped naturally across BOTH shoulders and upper back. Bring its TWO front corners together and TIE THEM IN A REAL CLOTH KNOT at the CENTRE FRONT of the upper chest just below the ivory collar, with two short natural fabric tails. Show coherent gathered folds from BOTH shoulders toward the knot and a broad continuous garment around her back. Keep the same plum pattern and fringe. It must be a knot made from the shawl's own ends, not a separate bow, brooch, chain, pin or clasp.\n\nCRITICAL CLOTH PHYSICS: let the cloth rest ON TOP OF the mechanical shoulder and upper arm. Wherever that arm is raised, it LIFTS THE SHAWL naturally: a continuous canopy of fabric lies over and is supported by the upper surface of the biceps toward the elbow, with tension folds from the neck/front knot and hanging folds under gravity. The single uninterrupted lower hem and fringe drape over the arm and rise with it; the exposed forearm emerges FROM BELOW THE FREE LOWER EDGE. NO arm piercing the cloth, NO hole, armhole, sleeve, slit, circular cloth collar or ring, NO cut-out, NO naked shoulder socket poking through fabric, NO isolated half-shawl panel. It is CORRECT for the shawl to COVER the shoulder and much of the upper arm. Do not force those hidden parts to be visible. Keep the hand and wrist exposed as articulated metal and preserve the exact pose. On a lowered arm the shawl falls naturally over it, without an artificial hole.\n\nPreserve the original adult white cat face, calm expression and standard medium build exactly. Teal plated ocular VIEWER LEFT, natural green eye VIEWER RIGHT (same closed eyelid if blinking in target), asymmetric orange/black forehead/ear marking and original piercings. Never mirror her face or arms. Anatomical LEFT arm on viewer RIGHT stays mechanical through hand and fingers under the fabric; the other arm and hand stay white fur. No face change, body resizing, waist change, new accessories, spectacles, new props, changed diagrams or new writing. Refined educational 16/32-bit pixel art with visible clusters and clean block shading, native horizontal 16:9 PNG at least 1400 pixels wide. Change only the shawl and its physical drape. \n\nPreserve the Galton-board lesson scene: KatIA opens the little gate above the board with her raised metal hand, and the white-fur hand rests on the desk. Keep the board's exact pegs, bottom compartment counts and coloured balls, the tally book, dice, bead tray and printers in the background.",
+      "exact_prompt_sha256": "c465f7e3014444ea0248142b761a08825805f35929fe65c632d40d76169f4f99"
+    },
+    {
+      "name": "e11-n4-estaturas-katia",
+      "source_scene_commit": "3e82c6f1ac8e02ba3a34cde82b28872bb3bace03",
+      "source_scene_path": "Implementacion/image-prompts/2026-12-11-mundos-fase-1/e11-n4-estaturas-katia.png",
+      "native_path": "Implementacion/image-prompts/2026-12-13-estadistica-chal/e11-n4-estaturas-katia.png",
+      "native_sha256": "b1d30e02b533a658d7ed704750defa8bde5ed2ee6c12a979ec35431f1fb39bbf",
+      "references": [
+        {
+          "role": "identity",
+          "source": "Implementacion/image-prompts/referencias/katia-primer-plano-enteros.png",
+          "sha256": "f616ae37e039ee1f1801fe1f4f0904a4515ad76182512741b83b9964ef3af6b0"
+        },
+        {
+          "role": "edit_target",
+          "source": "Implementacion/image-prompts/2026-12-11-mundos-fase-1/e11-n4-estaturas-katia.png",
+          "sha256": "779713bc17ba39914bc681ba9f9539530eb1bdc8e49df08004e2691c1b330f71"
+        }
+      ],
+      "prompt_path": "Implementacion/image-prompts/2026-12-13-estadistica-chal/e11-n4-estaturas-katia.txt",
+      "attempts": 1,
+      "width": 1672,
+      "height": 941,
+      "served_path": "frontend/public/leccion/10-estadistica/e11-n4-estaturas-katia.webp",
+      "previous_served_sha256": "73cf01c31d308811bf7bbf56e2c655350627051d9fa747a8e1355ae00d4e6d9f",
+      "served_sha256": "0a02ad90b3bfe4a21d18855dc89e5fbd15d425773328923e4b35fd2a77caba3c",
+      "served_bytes": 428090,
+      "exact_prompt": "EDIT IMAGE 2 LOCALLY, keeping its EXACT existing scene. Image 1 is canonical KatIA identity only, never a scene or outfit reference. Image 2 is the sole EDIT TARGET and controls the exact composition, face, original standard medium adult body, charcoal-grey dress, pose, hand actions, teaching objects, mathematical content, background, lighting and pixel-art style.\n\nOWNER'S LATEST WARDROBE CORRECTION: restore a COMPLETE, full-size, uncut plum patterned shawl draped naturally across BOTH shoulders and upper back. Bring its TWO front corners together and TIE THEM IN A REAL CLOTH KNOT at the CENTRE FRONT of the upper chest just below the ivory collar, with two short natural fabric tails. Show coherent gathered folds from BOTH shoulders toward the knot and a broad continuous garment around her back. Keep the same plum pattern and fringe. It must be a knot made from the shawl's own ends, not a separate bow, brooch, chain, pin or clasp.\n\nCRITICAL CLOTH PHYSICS: let the cloth rest ON TOP OF the mechanical shoulder and upper arm. Wherever that arm is raised, it LIFTS THE SHAWL naturally: a continuous canopy of fabric lies over and is supported by the upper surface of the biceps toward the elbow, with tension folds from the neck/front knot and hanging folds under gravity. The single uninterrupted lower hem and fringe drape over the arm and rise with it; the exposed forearm emerges FROM BELOW THE FREE LOWER EDGE. NO arm piercing the cloth, NO hole, armhole, sleeve, slit, circular cloth collar or ring, NO cut-out, NO naked shoulder socket poking through fabric, NO isolated half-shawl panel. It is CORRECT for the shawl to COVER the shoulder and much of the upper arm. Do not force those hidden parts to be visible. Keep the hand and wrist exposed as articulated metal and preserve the exact pose. On a lowered arm the shawl falls naturally over it, without an artificial hole.\n\nPreserve the original adult white cat face, calm expression and standard medium build exactly. Teal plated ocular VIEWER LEFT, natural green eye VIEWER RIGHT (same closed eyelid if blinking in target), asymmetric orange/black forehead/ear marking and original piercings. Never mirror her face or arms. Anatomical LEFT arm on viewer RIGHT stays mechanical through hand and fingers under the fabric; the other arm and hand stay white fur. No face change, body resizing, waist change, new accessories, spectacles, new props, changed diagrams or new writing. Refined educational 16/32-bit pixel art with visible clusters and clean block shading, native horizontal 16:9 PNG at least 1400 pixels wide. Change only the shawl and its physical drape. \n\nPreserve the heights/correlation scene: metal fingertips hold the left end of the ascending string on the scatter board; the organic hand rests on the book. Preserve every scatter point and string slope, the tall and short cats at the height gauge, jars, magnifier, dice and greenhouse background.",
+      "exact_prompt_sha256": "f5e8b2c4ea8a6828d06037c6eb2d207d2aea9bc3c46bd4e1dafc929b9d2c7035"
+    }
+  ],
+  "entry_lesson_exports": [
+    {
+      "name": "t10-a0-astrolabio-katia",
+      "source_branch": "codex/011-katia-pilots",
+      "source_commit": "3e82c6f1ac8e02ba3a34cde82b28872bb3bace03",
+      "source_path": "Implementacion/image-prompts/2026-12-12-lecciones-de-entrada/t10-a0-astrolabio-katia.png",
+      "source_sha256": "f21fcd59ebcef97b860d2b4d6d2266e85b724db8276867012064c134bc13eb77",
+      "served_path": "frontend/public/leccion/08-trig10/t10-a0-astrolabio-katia.webp",
+      "served_sha256": "1bad4c4d46038bab7a3859abb086a9f3cb725670ef632c00e047bab2eaa545e9",
+      "bytes": 423274,
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "name": "t10-r0-sombra-katia",
+      "source_branch": "codex/011-katia-pilots",
+      "source_commit": "3e82c6f1ac8e02ba3a34cde82b28872bb3bace03",
+      "source_path": "Implementacion/image-prompts/2026-12-12-lecciones-de-entrada/t10-r0-sombra-katia.png",
+      "source_sha256": "0ffd032390c5a9acb5672252690ac8bb55bf5b1cd7197fdb4fd9faa13c62f1ae",
+      "served_path": "frontend/public/leccion/08-trig10/t10-r0-sombra-katia.webp",
+      "served_sha256": "3858cabc28ca39ebb3d1151bb29f98745ab9686cc8415369db055c0b815db2a1",
+      "bytes": 488550,
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "name": "t10-o0-triangulacion-katia",
+      "source_branch": "codex/011-katia-pilots",
+      "source_commit": "3e82c6f1ac8e02ba3a34cde82b28872bb3bace03",
+      "source_path": "Implementacion/image-prompts/2026-12-12-lecciones-de-entrada/t10-o0-triangulacion-katia.png",
+      "source_sha256": "c3c590c9c2aa1f2354fe1b1f509f699c9029267d577cdfa43bb78bfa50d27bcd",
+      "served_path": "frontend/public/leccion/08-trig10/t10-o0-triangulacion-katia.webp",
+      "served_sha256": "850111bf9ed2670a59954270023f251e639b2f736314cc5742717f13ac39cd2a",
+      "bytes": 519938,
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "name": "t10-f0-noria-katia",
+      "source_branch": "codex/011-katia-pilots",
+      "source_commit": "3e82c6f1ac8e02ba3a34cde82b28872bb3bace03",
+      "source_path": "Implementacion/image-prompts/2026-12-12-lecciones-de-entrada/t10-f0-noria-katia.png",
+      "source_sha256": "cf7653f79c04b55220401453dde3decc7e09da7cda62b1ddc971a48f3bf42d13",
+      "served_path": "frontend/public/leccion/08-trig10/t10-f0-noria-katia.webp",
+      "served_sha256": "a36730e5b31db8ee7eeab75ab6d9e27106fb5588815a11994a237e3bfc8d5a6a",
+      "bytes": 443344,
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "name": "t10-i0-cuerdas-katia",
+      "source_branch": "codex/011-katia-pilots",
+      "source_commit": "3e82c6f1ac8e02ba3a34cde82b28872bb3bace03",
+      "source_path": "Implementacion/image-prompts/2026-12-12-lecciones-de-entrada/t10-i0-cuerdas-katia.png",
+      "source_sha256": "1942d19c602f4a6d06a43adef1d3f6090302e91084368af0e79c68fd2a5f2f52",
+      "served_path": "frontend/public/leccion/08-trig10/t10-i0-cuerdas-katia.webp",
+      "served_sha256": "cbc89c71b7f0c3c9beb7ada43ad7f04e64c9b2e369c6f941f2142475a25df9f2",
+      "bytes": 414414,
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "name": "t10-g0-conicas-katia",
+      "source_branch": "codex/011-katia-pilots",
+      "source_commit": "3e82c6f1ac8e02ba3a34cde82b28872bb3bace03",
+      "source_path": "Implementacion/image-prompts/2026-12-12-lecciones-de-entrada/t10-g0-conicas-katia.png",
+      "source_sha256": "81a6c388b418bcbb4ca8236c5748a1928c4123bfabc488029e46abebfda2374f",
+      "served_path": "frontend/public/leccion/08-trig10/t10-g0-conicas-katia.webp",
+      "served_sha256": "3d6c8d8b67ee4cf8b4796745c36e4dc47343e2875a1e85e1738d6dfea736da20",
+      "bytes": 459124,
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "name": "c11-r0-baul-katia",
+      "source_branch": "codex/011-katia-pilots",
+      "source_commit": "3e82c6f1ac8e02ba3a34cde82b28872bb3bace03",
+      "source_path": "Implementacion/image-prompts/2026-12-11-mundos-fase-1/c11-r0-baul-katia.png",
+      "source_sha256": "f17b6320539eeee96aad203324ffc93896378bc3bab28447fa89f7f989c44c06",
+      "served_path": "frontend/public/leccion/09-pc11/c11-r0-baul-katia.webp",
+      "served_sha256": "a27f7e59cbf2851e8fae1beefccd63999ea7a65fd7f739702964b77b5e127c6a",
+      "bytes": 399824,
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "name": "c11-f0-maquina-katia",
+      "source_branch": "codex/011-katia-pilots",
+      "source_commit": "3e82c6f1ac8e02ba3a34cde82b28872bb3bace03",
+      "source_path": "Implementacion/image-prompts/2026-12-12-lecciones-de-entrada/c11-f0-maquina-katia.png",
+      "source_sha256": "603c0215fd8a6df5e5d253a7a290454f6660594c277a5f5e56c706dde2fe5233",
+      "served_path": "frontend/public/leccion/09-pc11/c11-f0-maquina-katia.webp",
+      "served_sha256": "e1216e6dc4f9c0352535ba276424ffaf3c44b349cc7ad3de9b488d79fa6b645f",
+      "bytes": 433746,
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "name": "c11-l0-infinitesimal-katia",
+      "source_branch": "codex/011-katia-pilots",
+      "source_commit": "3e82c6f1ac8e02ba3a34cde82b28872bb3bace03",
+      "source_path": "Implementacion/image-prompts/2026-12-11-mundos-fase-1/c11-l0-infinitesimal-katia.png",
+      "source_sha256": "46c76704b07ba8f6a511ee0110c420c092369f9fe17b19deef57ae401e73d6d9",
+      "served_path": "frontend/public/leccion/09-pc11/c11-l0-infinitesimal-katia.webp",
+      "served_sha256": "c200a60b72d0cea15a008cad77ba8c88f5e126d93582d6f3f664f71803ff8612",
+      "bytes": 371954,
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "name": "c11-d0-caida-katia",
+      "source_branch": "codex/011-katia-pilots",
+      "source_commit": "3e82c6f1ac8e02ba3a34cde82b28872bb3bace03",
+      "source_path": "Implementacion/image-prompts/2026-12-12-lecciones-de-entrada/c11-d0-caida-katia.png",
+      "source_sha256": "31938ea06880bfce0b22da9c9864472c2187fb13132b87999538487c01f8d69a",
+      "served_path": "frontend/public/leccion/09-pc11/c11-d0-caida-katia.webp",
+      "served_sha256": "a2ef9f7951d04953722b7d792645f21a291b2ce47c0c068343f2cf96770a67fc",
+      "bytes": 326150,
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "name": "c11-p0-caja-katia",
+      "source_branch": "codex/011-katia-pilots",
+      "source_commit": "3e82c6f1ac8e02ba3a34cde82b28872bb3bace03",
+      "source_path": "Implementacion/image-prompts/2026-12-12-lecciones-de-entrada/c11-p0-caja-katia.png",
+      "source_sha256": "0d1b97c094a98ac26c04276c4ff200aa57192c56b4230bec237fa0ffb5fb9275",
+      "served_path": "frontend/public/leccion/09-pc11/c11-p0-caja-katia.webp",
+      "served_sha256": "6efee92ee08aa5a17c95846325060c7430481440a7e1880d65b2d4ad29c0ff66",
+      "bytes": 382076,
+      "width": 1672,
+      "height": 941
+    }
+  ],
+  "converter": "Unmodified scripts/optimize_images.py::convert, WebP quality 90, method 6, original dimensions preserved."
+}
