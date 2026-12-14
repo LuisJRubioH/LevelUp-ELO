@@ -1263,6 +1263,82 @@
         ]
     },
     {
+        "id": "S11-8a604f18e8",
+        "content": "Para adquirir un crédito por 6.000.000 pesos, Ángela solicita en una entidad financiera información sobre las modalidades de pago para crédito. Un asesor le da la siguiente información.\n\n| Modalidad | Número de cuotas por pagar | Valor cuota |\n|---|---|---|\n| I | 6 | Abono al crédito (valor crédito ÷ 6) + interés (5 % del saldo del crédito\\*) |\n| II | 12 | (Valor crédito + 20 % del valor del crédito) ÷ 12 |\n| III | 15 | Abono al crédito (valor crédito ÷ 15) + interés (1,5 % del saldo del crédito\\*) |\n\n\\*En cualquier modalidad, el saldo del crédito cada mes será igual a la diferencia entre el saldo del crédito del mes anterior y el abono al crédito realizado en el mes.\n\nDespués de analizar la información, Ángela afirma: *«Con la modalidad I, el valor de la cuota disminuirá 50.000 pesos en cada mes»*. La afirmación es correcta porque",
+        "difficulty": 1250,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "el interés total del crédito será 300.000 pesos y cada mes disminuirá 50.000 pesos.",
+            "cada mes se abonará al crédito 1.000.000 pesos y el interés disminuirá en 50.000 pesos.",
+            "cada mes aumentará el abono al crédito en 50.000 pesos, de manera que el interés disminuirá.",
+            "el abono al crédito disminuirá 50.000 pesos cada mes, al igual que el interés."
+        ],
+        "correct_option": "cada mes se abonará al crédito 1.000.000 pesos y el interés disminuirá en 50.000 pesos.",
+        "tags": [
+            "Argumentación",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-f34caafbf3",
+        "content": "Para adquirir un crédito por 6.000.000 pesos, Ángela solicita en una entidad financiera información sobre las modalidades de pago para crédito. Un asesor le da la siguiente información.\n\n| Modalidad | Número de cuotas por pagar | Valor cuota |\n|---|---|---|\n| I | 6 | Abono al crédito (valor crédito ÷ 6) + interés (5 % del saldo del crédito\\*) |\n| II | 12 | (Valor crédito + 20 % del valor del crédito) ÷ 12 |\n| III | 15 | Abono al crédito (valor crédito ÷ 15) + interés (1,5 % del saldo del crédito\\*) |\n\n\\*En cualquier modalidad, el saldo del crédito cada mes será igual a la diferencia entre el saldo del crédito del mes anterior y el abono al crédito realizado en el mes.\n\nEl interés total de un crédito es la cantidad de dinero que se paga adicional al valor del mismo. ¿Cuál(es) de los siguientes procesos podría utilizar la entidad, para calcular el interés total del crédito de Ángela, si se pagara con la modalidad II?\n\n**Proceso 1:** calcular el 20 % de 6.000.000 pesos.\n\n**Proceso 2:** calcular el 20 % de 6.000.000 pesos y multiplicarlo por 12.\n\n**Proceso 3:** calcular el valor de la cuota, multiplicarlo por 12 y al resultado restarle 6.000.000 pesos.",
+        "difficulty": 1300,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "1 solamente.",
+            "2 solamente.",
+            "1 y 3 solamente.",
+            "2 y 3 solamente."
+        ],
+        "correct_option": "1 y 3 solamente.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-9965165e8f",
+        "content": "El subsidio familiar de vivienda (SFV) es un aporte que entrega el Estado y que constituye un complemento del ahorro, para facilitarle la adquisición, construcción o mejoramiento de una solución de vivienda de interés social al ciudadano. A continuación se presenta la tabla de ingresos en salarios mínimos mensuales legales vigentes (SMMLV) y el subsidio al que tiene derecho, para cierto año.\n\n| Ingresos desde (SMMLV) | Ingresos hasta (SMMLV) | Valor desde (pesos) | Valor hasta (pesos) | Valor de SFV en SMMLV |\n|---|---|---|---|---|\n| 0 | 1 | 0 | 535.600 | 22 |\n| 1 | 1,5 | 535.601 | 803.400 | 21,5 |\n| 1,5 | 2 | 803.401 | 1.071.200 | 21 |\n| 2 | 2,25 | 1.071.201 | 1.205.100 | 19 |\n| 2,25 | 2,5 | 1.205.101 | 1.339.000 | 17 |\n| 2,5 | 2,75 | 1.339.001 | 1.472.900 | 15 |\n| 2,75 | 3 | 1.472.901 | 1.606.800 | 13 |\n| 3 | 3,5 | 1.606.801 | 1.874.600 | 9 |\n| 3,5 | 4 | 1.804.601 | 2.142.400 | 4 |\n\nCon el SFV más los ahorros con los que cuente el grupo familiar y el crédito que obtenga de una entidad financiera, se puede comprar la vivienda. Por tanto, el procedimiento correcto para estimar el valor del crédito que debe solicitarse al banco es:",
+        "difficulty": 1100,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "Valor del crédito = ingresos + ahorros + subsidio + valor de la vivienda.",
+            "Valor del crédito = valor de la vivienda − ahorros − subsidio.",
+            "Valor del crédito = ingresos + ahorros − subsidio + valor de la vivienda.",
+            "Valor del crédito = valor de la vivienda + subsidio − ahorros."
+        ],
+        "correct_option": "Valor del crédito = valor de la vivienda − ahorros − subsidio.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-3bd3e5a804",
+        "content": "El subsidio familiar de vivienda (SFV) es un aporte que entrega el Estado y que constituye un complemento del ahorro, para facilitarle la adquisición, construcción o mejoramiento de una solución de vivienda de interés social al ciudadano. A continuación se presenta la tabla de ingresos en salarios mínimos mensuales legales vigentes (SMMLV) y el subsidio al que tiene derecho, para cierto año.\n\n| Ingresos desde (SMMLV) | Ingresos hasta (SMMLV) | Valor desde (pesos) | Valor hasta (pesos) | Valor de SFV en SMMLV |\n|---|---|---|---|---|\n| 0 | 1 | 0 | 535.600 | 22 |\n| 1 | 1,5 | 535.601 | 803.400 | 21,5 |\n| 1,5 | 2 | 803.401 | 1.071.200 | 21 |\n| 2 | 2,25 | 1.071.201 | 1.205.100 | 19 |\n| 2,25 | 2,5 | 1.205.101 | 1.339.000 | 17 |\n| 2,5 | 2,75 | 1.339.001 | 1.472.900 | 15 |\n| 2,75 | 3 | 1.472.901 | 1.606.800 | 13 |\n| 3 | 3,5 | 1.606.801 | 1.874.600 | 9 |\n| 3,5 | 4 | 1.804.601 | 2.142.400 | 4 |\n\nUna familia con ingresos entre 0 y 1 SMMLV recibe un subsidio equivalente a",
+        "difficulty": 1150,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "1,4 veces el subsidio de una familia de ingresos entre 2 y 2,25 SMMLV.",
+            "1,8 veces el subsidio de una familia de ingresos entre 2,5 y 2,75 SMMLV.",
+            "3,5 veces el subsidio de una familia de ingresos entre 3 y 3,5 SMMLV.",
+            "5,5 veces el subsidio de una familia de ingresos entre 3,5 y 4 SMMLV."
+        ],
+        "correct_option": "5,5 veces el subsidio de una familia de ingresos entre 3,5 y 4 SMMLV.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
         "id": "S11-b9d420101d",
         "content": "La gráfica muestra los kilogramos de material reciclable recogidos por un barrio durante cuatro días. ¿Cuántos kilogramos más se recogieron el jueves que el martes?",
         "difficulty": 800,
@@ -2333,6 +2409,85 @@
             "Contexto matemático",
             "Contenido no genérico"
         ]
+    },
+    {
+        "id": "S11-8e831d1d36",
+        "content": "Una fábrica de lápices que realiza el control de calidad de sus productos, selecciona una muestra de 100 lápices. En la siguiente tabla se registra la longitud de los mismos:\n\n| Cantidad de lápices | Longitud (mm) |\n|---|---|\n| 8 | 149 |\n| 16 | 150 |\n| 65 | 151 |\n| 11 | 152 |\n\nCon base en la información presentada en la anterior tabla y teniendo en cuenta que el margen de error del control de calidad es del 3 %, el porcentaje correspondiente a los lápices producidos que miden 150 mm está entre",
+        "difficulty": 1350,
+        "topic": "Estadística",
+        "subtopic": "estimación del error",
+        "options": [
+            "el 8 % y el 16 %.",
+            "el 13 % y el 19 %.",
+            "el 15 % y el 18 %.",
+            "el 16 % y el 65 %."
+        ],
+        "correct_option": "el 13 % y el 19 %.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto laboral",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-9e06fae4e1",
+        "content": "En la gráfica se muestran los resultados de cinco jugadores de tenis. En Australia y Estados Unidos se juega en cancha dura, el Roland Garros en arcilla y el Wimbledon en césped. Cada uno de ellos se juega una vez al año y otorga 2.000 puntos al vencedor, mientras que otros torneos solo entregan como máximo 1.000 puntos al vencedor.\n\nSe desea saber cuál de los jugadores que aparecen en la gráfica consiguió un mayor porcentaje de victorias en las finales del Grand Slam y se concluyó que fue el jugador $C$. Esta conclusión es incorrecta porque",
+        "difficulty": 1300,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "el jugador $C$ no ganó Roland Garros antes de los 24 años.",
+            "el más efectivo es el jugador $A$ con 100 % de torneos ganados antes de los 24 años.",
+            "el más efectivo es el jugador $D$ con 77,8 % de efectividad en finales.",
+            "no supera los torneos ganados en cancha dura del jugador $A$."
+        ],
+        "correct_option": "el más efectivo es el jugador $D$ con 77,8 % de efectividad en finales.",
+        "tags": [
+            "Argumentación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_05_02.webp"
+    },
+    {
+        "id": "S11-24ee612306",
+        "content": "En la gráfica se muestran los resultados de cinco jugadores de tenis. En Australia y Estados Unidos se juega en cancha dura, el Roland Garros en arcilla y el Wimbledon en césped. Cada uno de ellos se juega una vez al año y otorga 2.000 puntos al vencedor, mientras que otros torneos solo entregan como máximo 1.000 puntos al vencedor.\n\nConsiderando solamente los torneos jugados en cancha dura, ¿cuál es el promedio de torneos ganados por los cinco jugadores?",
+        "difficulty": 1350,
+        "topic": "Estadística",
+        "subtopic": "promedio y rango",
+        "options": [
+            "1,2",
+            "2,0",
+            "2,6",
+            "4,4"
+        ],
+        "correct_option": "4,4",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_05_03.webp"
+    },
+    {
+        "id": "S11-7480204f0d",
+        "content": "El subsidio familiar de vivienda (SFV) es un aporte que entrega el Estado y que constituye un complemento del ahorro, para facilitarle la adquisición, construcción o mejoramiento de una solución de vivienda de interés social al ciudadano. A continuación se presenta la tabla de ingresos en salarios mínimos mensuales legales vigentes (SMMLV) y el subsidio al que tiene derecho, para cierto año.\n\n| Ingresos desde (SMMLV) | Ingresos hasta (SMMLV) | Valor desde (pesos) | Valor hasta (pesos) | Valor de SFV en SMMLV |\n|---|---|---|---|---|\n| 0 | 1 | 0 | 535.600 | 22 |\n| 1 | 1,5 | 535.601 | 803.400 | 21,5 |\n| 1,5 | 2 | 803.401 | 1.071.200 | 21 |\n| 2 | 2,25 | 1.071.201 | 1.205.100 | 19 |\n| 2,25 | 2,5 | 1.205.101 | 1.339.000 | 17 |\n| 2,5 | 2,75 | 1.339.001 | 1.472.900 | 15 |\n| 2,75 | 3 | 1.472.901 | 1.606.800 | 13 |\n| 3 | 3,5 | 1.606.801 | 1.874.600 | 9 |\n| 3,5 | 4 | 1.804.601 | 2.142.400 | 4 |\n\nUna persona que observa la información de la tabla elabora la gráfica que se presenta a continuación.\n\nLa gráfica presenta una inconsistencia porque",
+        "difficulty": 1350,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "los ingresos y el subsidio correspondientes se dan en miles de pesos, y no en SMMLV.",
+            "la correspondencia entre ingresos y subsidios es inversa, pero no disminuye de manera constante y continua.",
+            "faltan algunos valores de los subsidios presentados en la tabla.",
+            "los valores del subsidio deben ser ascendentes, pues a menores ingresos, mayor es el subsidio."
+        ],
+        "correct_option": "la correspondencia entre ingresos y subsidios es inversa, pero no disminuye de manera constante y continua.",
+        "tags": [
+            "Argumentación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_05_04.webp"
     },
     {
         "id": "S11-83ce98257b",
