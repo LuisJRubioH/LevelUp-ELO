@@ -1339,6 +1339,143 @@
         ]
     },
     {
+        "id": "S11-ba60ee5550",
+        "content": "En un experimento se toman dos muestras $E$ y $F$ de una misma población de bacterias en condiciones ambientales distintas.\n\nInicialmente, en la muestra $E$ hay 4.000 bacterias y en la muestra $F$ hay 500 bacterias. Las expresiones $2^{t}(4.000)$ y $2^{2t}(500)$ representan las cantidades de bacterias que hay en las muestras $E$ y $F$, respectivamente, cuando han transcurrido $t$ horas.\n\nLas muestras $E$ y $F$ tendrán la misma cantidad de bacterias para $t$ igual a",
+        "difficulty": 1350,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "1",
+            "3",
+            "4",
+            "8"
+        ],
+        "correct_option": "3",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-639f5eea4d",
+        "content": "En la secuencia de figuras que aparecen a continuación, se representan polígonos regulares de lado 6, cada uno de ellos inscrito en una circunferencia. En cada polígono se señala el apotema.\n\nSi se continúa la secuencia, y el número de lados del polígono aumenta indefinidamente, la razón entre el perímetro del polígono y su apotema tiende a:",
+        "difficulty": 1500,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "sucesiones y límites",
+        "options": [
+            "$\\pi$.",
+            "$2\\pi$.",
+            "$3\\pi$.",
+            "$6\\pi$."
+        ],
+        "correct_option": "$2\\pi$.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_06_02.webp"
+    },
+    {
+        "id": "S11-425b0b75da",
+        "content": "Se desea adquirir un terreno de forma cuadrada con un perímetro entre 4 y 20 metros. Si $x$ representa el lado del terreno, los valores que puede tomar $x$ para que el perímetro del terreno cumpla la condición dada son",
+        "difficulty": 1100,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "$4<x<20$",
+            "$0<x<16$",
+            "$2<x<10$",
+            "$1<x<5$"
+        ],
+        "correct_option": "$1<x<5$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-2157e24e89",
+        "content": "El conjunto de divisores de un número natural es finito. Este conjunto puede tener un número par o impar de divisores. El subconjunto de los números naturales en que **todos** sus elementos tienen un número impar de divisores es:",
+        "difficulty": 1450,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "propiedades de las operaciones y notación científica",
+        "options": [
+            "Triangulares: $\\{1, 3, 6, 10, 15, \\ldots\\}$",
+            "Cuadrados: $\\{1, 4, 9, 16, 25, \\ldots\\}$",
+            "Impares: $\\{1, 3, 5, 7, 9, \\ldots\\}$",
+            "Cubos: $\\{1, 8, 27, 64, 81, \\ldots\\}$"
+        ],
+        "correct_option": "Cuadrados: $\\{1, 4, 9, 16, 25, \\ldots\\}$",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-70406bca82",
+        "content": "Una pelota de caucho se deja caer desde determinada altura y rebota describiendo consecutivamente curvas parabólicas. En el primer rebote, cuando la pelota alcanza su altura máxima, 40 cm, se ha desplazado horizontalmente 30 cm respecto al punto de rebote. En el sistema de coordenadas cartesianas de la figura se representa el movimiento de la pelota en el primer rebote.\n\nLa ecuación que representa una parábola con vértice en $(h,k)$ y eje de simetría paralelo al eje $y$ es $y=n(x-h)^2+k$, donde $n$ es una constante real.\n\n¿Cuál de las siguientes ecuaciones describe el movimiento de la pelota en el primer rebote?",
+        "difficulty": 1450,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "$y=-\\dfrac{3}{160}(x+40)^2+30$",
+            "$y=-\\dfrac{2}{45}(x-30)^2-40$",
+            "$y=-\\dfrac{3}{160}(x-40)^2+30$",
+            "$y=-\\dfrac{2}{45}(x-30)^2+40$"
+        ],
+        "correct_option": "$y=-\\dfrac{2}{45}(x-30)^2+40$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_06_05.webp"
+    },
+    {
+        "id": "S11-f74f0cb54a",
+        "content": "La información del valor comercial de las acciones de dos empresas dedicadas a una misma actividad comercial, en la bolsa de valores durante 5 días de una misma semana, se presenta en la tabla (empresa 1) y en la gráfica (empresa 2).\n\n**Empresa 1**\n\n| Día | Valor de la acción (pesos) |\n|---|---|\n| 1 | 5.032 |\n| 2 | 6.103 |\n| 3 | 7.075 |\n| 4 | 8.084 |\n| 5 | 9.111 |\n\nSi se mantiene la tendencia en el comportamiento del valor de las acciones de estas empresas, ¿cuál es la diferencia esperada (aproximada) entre el valor de las acciones el día 6?",
+        "difficulty": 1300,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "1.500 pesos",
+            "1.000 pesos",
+            "2.000 pesos",
+            "2.500 pesos"
+        ],
+        "correct_option": "2.000 pesos",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_06_06.webp"
+    },
+    {
+        "id": "S11-74cbcf8359",
+        "content": "La ilustración muestra una secuencia de construcciones geométricas que se inicia con la construcción de la diagonal de un cuadrado de lado 1. En cada paso, a partir del 2, se construyó un rectángulo de altura 1 y base igual a la medida de la diagonal del rectángulo del paso anterior.\n\nSi se continúa la secuencia, el siguiente paso en el que la medida de la base del rectángulo corresponde a un número racional es",
+        "difficulty": 1300,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "sucesiones y límites",
+        "options": [
+            "6",
+            "7",
+            "8",
+            "9"
+        ],
+        "correct_option": "9",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_06_07.webp"
+    },
+    {
         "id": "S11-b9d420101d",
         "content": "La gráfica muestra los kilogramos de material reciclable recogidos por un barrio durante cuatro días. ¿Cuántos kilogramos más se recogieron el jueves que el martes?",
         "difficulty": 800,
@@ -2490,6 +2627,183 @@
         "image_url": "items/assets/saber11/estadistica_05_04.webp"
     },
     {
+        "id": "S11-f157eb4b77",
+        "content": "Si se lanza una caja de fósforos, esta puede caer en cualquiera de las posiciones de la figura.\n\nLa tabla, construida después de efectuar 100 lanzamientos, muestra la probabilidad de caída en cada posición.\n\n| Posición | Probabilidad estimada |\n|---|---|\n| 1 | $p(1)=0{,}65$ |\n| 2 | $p(2)=0{,}22$ |\n| 3 | $p(3)=0{,}13$ |\n\nDespués de otros cien lanzamientos más, se espera que",
+        "difficulty": 1000,
+        "topic": "Estadística",
+        "subtopic": "probabilidad",
+        "options": [
+            "más de la mitad de las posiciones de caída corresponda a las posiciones 2 y 3.",
+            "las tres posiciones tengan aproximadamente la misma probabilidad entre ellas.",
+            "más de la mitad de todas las posiciones de caída corresponda a la posición 1.",
+            "el número de veces que cae la caja en la posición 2 se aproxime al 50 %."
+        ],
+        "correct_option": "más de la mitad de todas las posiciones de caída corresponda a la posición 1.",
+        "tags": [
+            "Argumentación",
+            "Contexto personal",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_06_01.webp"
+    },
+    {
+        "id": "S11-7ed89dfeca",
+        "content": "La gráfica 1 muestra el rendimiento del *equipo K* en la penúltima temporada de un torneo de fútbol; y la tabla 1, el rendimiento de los cinco primeros equipos que participaron en la última temporada.\n\n**Tabla 1. Última temporada (cinco primeras posiciones)**\n\n| Equipo | Ganados | Empatados | Perdidos | Goles a favor | Goles en contra |\n|---|---|---|---|---|---|\n| I | 12 | 5 | 1 | 38 | 15 |\n| J | 13 | 2 | 3 | 37 | 19 |\n| K | 12 | 1 | 5 | 35 | 24 |\n| M | 10 | 2 | 6 | 32 | 27 |\n| N | 10 | 3 | 5 | 33 | 21 |\n\nRespecto al rendimiento del *equipo K*, en las dos temporadas, es correcto afirmar que",
+        "difficulty": 1100,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "perdió menos partidos en la penúltima temporada.",
+            "ganó más partidos en la última temporada.",
+            "anotó más goles en la penúltima temporada.",
+            "empató más partidos en la última temporada."
+        ],
+        "correct_option": "ganó más partidos en la última temporada.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_06_02.webp"
+    },
+    {
+        "id": "S11-d07f71c9a0",
+        "content": "En un informe se reportaron las tres marcas de motos más vendidas en Colombia, durante el primer semestre del 2009, así como su respectivo precio. Los resultados se presentan en la tabla y en la figura.\n\n| Marca | Precio (pesos) |\n|---|---|\n| Marca 1 | 2.490.000 |\n| Marca 2 | 2.990.000 |\n| Marca 3 | 4.090.000 |\n\nCon base en la información, puede afirmarse que entre estas tres marcas,",
+        "difficulty": 1100,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "la más vendida no fue la de menor precio.",
+            "la menos vendida fue la de mayor precio.",
+            "la menos vendida no fue la de mayor precio.",
+            "la menos vendida fue la de menor precio."
+        ],
+        "correct_option": "la menos vendida no fue la de mayor precio.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_06_03.webp"
+    },
+    {
+        "id": "S11-f5454bf6d9",
+        "content": "Se encuestó a un grupo de personas, de diferentes edades, sobre el dinero que gastaron en transporte público en el último mes. Las respuestas se registraron en la tabla.\n\n| Nombre | Edad | Dinero gastado (pesos) |\n|---|---|---|\n| Juana | 20 | 25.000 |\n| Steven | 23 | 28.000 |\n| Andrés | 24 | 31.000 |\n| Ana | 25 | 35.000 |\n| Camilo | 31 | 38.000 |\n| Sandra | 34 | 40.000 |\n| Anderson | 40 | 45.000 |\n\nDe acuerdo con la información de la tabla, la edad de estas personas y el dinero que gastaron en transporte público están correlacionados, porque",
+        "difficulty": 1150,
+        "topic": "Estadística",
+        "subtopic": "varianza, percentiles, mediana y correlación",
+        "options": [
+            "las personas menores de 30 años gastan menos dinero.",
+            "a mayor edad más dinero se invierte en transporte y viceversa.",
+            "a menor edad más dinero se invierte en transporte y viceversa.",
+            "las personas mayores de 30 años gastan más dinero."
+        ],
+        "correct_option": "a mayor edad más dinero se invierte en transporte y viceversa.",
+        "tags": [
+            "Argumentación",
+            "Contexto comunitario",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-1e58ab8067",
+        "content": "La tabla presenta el número de estudiantes admitidos en relación con la cantidad de inscritos en algunas universidades de una ciudad latinoamericana.\n\n| Universidad | Admitidos |\n|---|---|\n| Las Palmas | 1 de cada 30 |\n| Milenaria | 3 de cada 20 |\n| El Prado | 12 de cada 20 |\n| Kantiana | 13 de cada 30 |\n\n¿En cuál de las universidades mencionadas, un estudiante tiene mayor probabilidad de ser admitido?",
+        "difficulty": 1150,
+        "topic": "Estadística",
+        "subtopic": "probabilidad",
+        "options": [
+            "Milenaria.",
+            "Las Palmas.",
+            "El Prado.",
+            "Kantiana."
+        ],
+        "correct_option": "El Prado.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-1a267dc622",
+        "content": "En una empresa donde trabajan 4.200 hombres y 6.300 mujeres, se quiere realizar una encuesta sobre satisfacción laboral a una muestra de 300 personas.\n\n¿Cuál de las siguientes es una muestra representativa?",
+        "difficulty": 1100,
+        "topic": "Estadística",
+        "subtopic": "población, muestra e inferencia",
+        "options": [
+            "150 hombres y 150 mujeres elegidos al azar.",
+            "Los 300 primeros empleados que entren a trabajar en un día.",
+            "120 hombres y 180 mujeres elegidos al azar.",
+            "Los 300 trabajadores más antiguos."
+        ],
+        "correct_option": "120 hombres y 180 mujeres elegidos al azar.",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-17d8814c15",
+        "content": "Radio Nacional de Colombia creó una página web en conmemoración del bicentenario de la independencia de Colombia. La gráfica representa las causas por las cuales se visitó la página por los primeros 261 visitantes.\n\nDe acuerdo con la información anterior, es correcto afirmar que",
+        "difficulty": 1200,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "menos de 130 visitantes acudieron a la página para hacer tareas.",
+            "entre 15 y 25 visitantes acudieron a la página por casualidad o entretenerse.",
+            "aproximadamente 30 visitantes acudieron a la página por el interés hacia el tema.",
+            "más de 200 visitantes acudieron a la página para investigar o hacer tareas."
+        ],
+        "correct_option": "menos de 130 visitantes acudieron a la página para hacer tareas.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_06_07.webp"
+    },
+    {
+        "id": "S11-153a90a86b",
+        "content": "El siguiente gráfico muestra el tiempo promedio que esperaba un usuario del servicio de salud en Colombia, en el año 2007, para ser atendido en urgencias según el régimen de afiliación declarado.\n\nSegún esta información, es correcto establecer que no existía gran variación en los tiempos de espera para ser atendido en las diferentes situaciones, porque",
+        "difficulty": 1250,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "el tiempo de espera de un usuario no afiliado para ser atendido era menor que el tiempo de espera de un usuario adscrito a cualquier régimen.",
+            "los tiempos de espera de los usuarios eran cercanos al promedio.",
+            "el tiempo de espera de un usuario adscrito al régimen especial era mayor que el tiempo de espera de un usuario adscrito a cualquier régimen o no afiliado.",
+            "los tiempos de espera de los usuarios no eran superiores a 50 minutos."
+        ],
+        "correct_option": "los tiempos de espera de los usuarios eran cercanos al promedio.",
+        "tags": [
+            "Argumentación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_06_08.webp"
+    },
+    {
+        "id": "S11-bc34600387",
+        "content": "En una empresa se desea crear un fondo de empleados. La condición inicial es que todos deben aportar la misma cantidad de dinero mensualmente.\n\nLa gráfica representa la distribución salarial de los empleados que van a formar parte del fondo (salarios en pesos).\n\nAl observar la gráfica, alguien sugiere que el aporte mensual de cada empleado debe ser el promedio del salario mensual de los empleados que van a formar parte del fondo. El tesorero responde acertadamente que seguir esta sugerencia no es conveniente, porque",
+        "difficulty": 1250,
+        "topic": "Estadística",
+        "subtopic": "promedio y rango",
+        "options": [
+            "la mayoría de empleados no lograrían cubrirlo con su salario.",
+            "es un valor bajo respecto a los salarios de algunos empleados.",
+            "los empleados con menor salario tendrían que aportar gran parte de su sueldo.",
+            "este valor solo está al alcance de los empleados con mayor salario."
+        ],
+        "correct_option": "la mayoría de empleados no lograrían cubrirlo con su salario.",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_06_09.webp"
+    },
+    {
         "id": "S11-83ce98257b",
         "content": "En el plano de un barrio, la biblioteca está en $(2,1)$ y el puesto de salud en $(2,6)$. Cada unidad representa una cuadra. ¿Cuál es la distancia en línea recta entre ambos lugares?",
         "difficulty": 800,
@@ -3474,5 +3788,84 @@
             "Contenido genérico"
         ],
         "image_url": "items/assets/saber11/geometria_04_02.webp"
+    },
+    {
+        "id": "S11-3e3211bbea",
+        "content": "En el plano de tres lotes contiguos, $E$, $F$ y $G$, los frentes sobre la carrera primera miden 20 m, 50 m y 30 m, respectivamente. Las divisiones entre los lotes son segmentos paralelos y perpendiculares a la carrera primera. La suma de las medidas de los frentes sobre la carrera segunda es 120 m.\n\nLas medidas de los frentes de los lotes $E$, $F$, $G$ sobre la carrera segunda son, respectivamente,",
+        "difficulty": 1350,
+        "topic": "Geometría",
+        "subtopic": "teoremas de Pitágoras y Tales",
+        "options": [
+            "16 m, 41 m y 25 m.",
+            "24 m, 60 m y 36 m.",
+            "24 m, 64 m y 32 m.",
+            "40 m, 70 m y 50 m."
+        ],
+        "correct_option": "24 m, 60 m y 36 m.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-3f2cc41caa",
+        "content": "La gráfica de la figura muestra una sección de una cancha de béisbol; los vértices del triángulo $ABC$ están determinados por el *home*, el montículo del lanzador y la intersección de la línea de grama y la línea de *foul*.\n\nEl ángulo $BAC$ mide $45^\\circ$ y el ángulo $CBA$ mide $105^\\circ$.\n\n- $A$: *home*.\n- $B$: montículo del lanzador.\n- $C$: intersección de la línea de grama con la línea de *foul*.\n\nLa medida del ángulo $ACB$ es",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "$25^\\circ$.",
+            "$30^\\circ$.",
+            "$35^\\circ$.",
+            "$45^\\circ$."
+        ],
+        "correct_option": "$30^\\circ$.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_06_02.webp"
+    },
+    {
+        "id": "S11-b10f52218b",
+        "content": "La figura representa la vista frontal de una casa.\n\n$ADEC$ es un rectángulo, el ángulo $\\beta$ mide $120^\\circ$, y el ángulo $\\alpha$ mide $30^\\circ$ y es congruente con el ángulo $\\gamma$. El lado $AB$ mide 4 m.\n\nRecuerde: $\\operatorname{sen}30^\\circ=\\dfrac{1}{2}$, $\\cos30^\\circ=\\dfrac{\\sqrt{3}}{2}$, $\\operatorname{sen}120^\\circ=\\dfrac{\\sqrt{3}}{2}$, $\\cos120^\\circ=-\\dfrac{1}{2}$.\n\n¿Cuánto mide el ancho de la casa?",
+        "difficulty": 1450,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "2 m.",
+            "$2\\sqrt{3}$ m.",
+            "4 m.",
+            "$4\\sqrt{3}$ m."
+        ],
+        "correct_option": "$4\\sqrt{3}$ m.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_06_03.webp"
+    },
+    {
+        "id": "S11-2e478e6231",
+        "content": "Andrea construyó una cometa con cuatro triángulos de papel que cortó de dos rectángulos con las medidas que se señalan en los dibujos: un rectángulo de 40 cm por 30 cm, cuya diagonal mide 50 cm, del que salen los triángulos 1 y 2, y un rectángulo de 15 cm de alto cuya diagonal mide 25 cm, del que salen los triángulos 3 y 4. En la parte inferior de la figura se muestra la cometa armada.\n\nLa distancia entre los puntos $K$ y $S$ es",
+        "difficulty": 1400,
+        "topic": "Geometría",
+        "subtopic": "teoremas de Pitágoras y Tales",
+        "options": [
+            "40 cm.",
+            "55 cm.",
+            "60 cm.",
+            "75 cm."
+        ],
+        "correct_option": "60 cm.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_06_04.webp"
     }
 ]
