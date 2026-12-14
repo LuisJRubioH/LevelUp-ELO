@@ -32,6 +32,7 @@ from api.exam_record import build_record, record_file
 from api.exam_record import filename as record_filename
 from api.exam_submission import finish_ran_out
 from api.final_board import awards_board, live_board
+from src.domain.bank.catalogue import bank_only
 from src.domain.exams.board import CRITERIA as BOARD_CRITERIA
 from api.institution_report import FORMATS as REPORT_FORMATS
 from api.institution_report import institution_report, institutions_of, report_file
@@ -197,6 +198,11 @@ def get_groups(user: CurrentUser, repo: RepoDep):
 @router.post("/groups", status_code=status.HTTP_201_CREATED, response_model=GroupResponse)
 def create_group(body: CreateGroupRequest, user: CurrentUser, repo: RepoDep):
     """Crea un nuevo grupo para el docente."""
+    if bank_only(body.course_id):
+        raise HTTPException(
+            status_code=status.HTTP_400_BAD_REQUEST,
+            detail="Esta materia es solo un banco de preguntas; elige otra para el grupo.",
+        )
     svc = _svc(repo)
     ok, msg, group_id = svc.create_new_group(user["user_id"], body.course_id, body.group_name)
     if not ok:
@@ -1454,14 +1460,19 @@ def _open_export_rows(repo, teacher_id: int) -> list[dict]:
 def list_all_courses(repo: RepoDep, user: CurrentUser):
     """Lista todos los cursos del banco — para que el docente arme exámenes."""
     courses = repo.get_courses()
-    return [
-        {
-            "id": c["id"] if isinstance(c, dict) else c[0],
-            "name": c["name"] if isinstance(c, dict) else c[1],
-            "block": c["block"] if isinstance(c, dict) else c[2],
-        }
-        for c in courses
-    ]
+    rows = []
+    for c in courses:
+        course_id = c["id"] if isinstance(c, dict) else c[0]
+        rows.append(
+            {
+                "id": course_id,
+                "name": c["name"] if isinstance(c, dict) else c[1],
+                "block": c["block"] if isinstance(c, dict) else c[2],
+                # Exams may draw on it; a group may not be opened on it.
+                "bank_only": bank_only(course_id),
+            }
+        )
+    return rows
 
 
 @router.get("/items", response_model=list[ItemCatalogEntry])

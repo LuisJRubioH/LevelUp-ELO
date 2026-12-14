@@ -701,7 +701,7 @@ export function TeacherGroups() {
 
       {creating && (
         <CreateGroupModal
-          courses={allCourses}
+          courses={allCourses.filter((c) => !c.bank_only)}
           onClose={() => setCreating(false)}
           onCreate={(course_id, name) => createMutation.mutate({ course_id, name })}
           creating={createMutation.isPending}

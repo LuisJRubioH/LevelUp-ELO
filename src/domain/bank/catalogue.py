@@ -55,6 +55,17 @@ COURSES: dict[str, tuple[str, str]] = {
     "SENA": ("Concursos", "Concurso SENA — Profesional 10"),
 }
 
+# Courses that are only a question bank (user, 2026-12-14): their items feed the other banks — the
+# olympiad copies above all — and teachers' exams, but no student lists or enrols in them and no
+# teacher opens a group on them. Their bank file, course row and entry above stay.
+BANK_ONLY_COURSES = frozenset({"evaluar_para_avanzar_8"})
+
+
+def bank_only(course_id: str) -> bool:
+    """Whether a course is only a question bank (`BANK_ONLY_COURSES`)."""
+    return course_id in BANK_ONLY_COURSES
+
+
 # Semillero (Olimpiadas Matemáticas UdeA, grades 6–11): subject → the label its courses carry.
 SEMILLERO_SUBJECTS: dict[str, str] = {
     "algebra": "Álgebra",
