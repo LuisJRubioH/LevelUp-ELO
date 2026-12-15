@@ -14,11 +14,12 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from lib_esquemas import (  # noqa: E402
-    DIM, EARTH, F, GRID, INK, ROSE, SUN, TEAL, VIO, Ejes, Lienzo,
+    BG, DIM, EARTH, F, GRID, INK, ROSE, SUN, TEAL, VIO, Ejes, Lienzo,
 )
 
 OUT = Path(__file__).resolve().parent
 ESQUEMAS = {}
+BGLINE = BG
 
 
 def esquema(name):
@@ -362,6 +363,384 @@ def _():
     lz.texto(P[0] + 14, P[1] - 12, "palo", INK, F - 2, "start", 700)
     lz.texto(20, 34, "la cuerda tensa mide siempre 10 m", SUN, F - 3, "start", 700)
     return lz
+
+
+# ───────────────────────── C11.F0 · Máquinas de entrada y salida ─────────────────────────
+
+def maquina(lz, x, y, w, h, regla, color=VIO):
+    lz.rect(x, y, w, h, fill="#221d3a", stroke=color, sw=3, rx=14)
+    lz.texto(x + w / 2, y + h / 2 + 8, regla, INK, F - 1, "middle", 700)
+
+
+@esquema("c11-f0-esquema-maquina")
+def _():
+    lz = Lienzo(640, 470)
+    # la máquina del taxi
+    maquina(lz, 200, 40, 240, 90, "4 000 + 1 000·x")
+    lz.flecha(70, 85, 192, 85, TEAL, 4, 14)
+    lz.flecha(448, 85, 570, 85, SUN, 4, 14)
+    lz.texto(70, 66, "km", TEAL, F, "start", 700)
+    lz.texto(570, 66, "pesos", SUN, F, "end", 700)
+    lz.texto(320, 160, "una entrada, una sola salida", DIM, F - 3, "middle")
+    # dos diagramas de flechas
+    def lista(x, ys, textos, color):
+        for yy, t in zip(ys, textos):
+            lz.rect(x - 58, yy - 22, 116, 40, fill="#1d1d2a", stroke=color, sw=2, rx=10)
+            lz.texto(x, yy + 7, t, INK, F - 3, "middle", 600)
+    ys = (240, 300, 360)
+    # sí es función
+    lista(70, ys, ("Ana", "Luis", "Eva"), TEAL)
+    lista(240, (255, 345), ("1,60 m", "1,72 m"), SUN)
+    for a, b in ((240, 255), (300, 345), (360, 255)):
+        lz.flecha(130, a, 180, b, INK, 2.5, 10)
+    lz.texto(155, 425, "sí es función", TEAL, F - 2, "middle", 700)
+    # no es función
+    lista(400, (255, 345), ("1,60 m", "1,72 m"), SUN)
+    lista(570, ys, ("Ana", "Luis", "Eva"), TEAL)
+    for a, b in ((255, 240), (345, 300), (255, 360)):
+        lz.flecha(460, a, 510, b, ROSE if a == 255 else INK, 2.5, 10)
+    lz.texto(485, 425, "no es función", ROSE, F - 2, "middle", 700)
+    lz.texto(485, 455, "1,60 m tiene dos salidas", DIM, F - 5, "middle")
+    lz.linea(320, 210, 320, 440, GRID, 2)
+    return lz
+
+
+@esquema("c11-f0-esquema-familias")
+def _():
+    lz = Lienzo(660, 400)
+    datos = (("A", (3, 5, 7, 9, 11), "+2 cada vez", TEAL),
+             ("B", (0, 1, 4, 9, 16), "+1, +3, +5, +7", VIO),
+             ("C", (3, 6, 12, 24, 48), "×2 cada vez", SUN))
+    for i, (nombre, ys, nota, col) in enumerate(datos):
+        x0 = 30 + i * 210
+        top = max(ys)
+        ax = Ejes(lz, (x0 + 10, 70, 170, 230), (0, 4.4), (0, top * 1.08))
+        ax.dibujar()
+        pts = [ax.px(x, y) for x, y in enumerate(ys)]
+        lz.polilinea(pts, col, 2.5, dash="5 6")
+        for p in pts:
+            lz.punto(*p, col, 7)
+        lz.texto(x0 + 95, 46, nombre, col, F + 2, "middle", 800)
+        lz.texto(x0 + 95, 340, nota, col, F - 4, "middle", 700)
+    lz.texto(330, 384, "x = 0, 1, 2, 3, 4", DIM, F - 5, "middle")
+    return lz
+
+
+@esquema("c11-f0-esquema-mover")
+def _():
+    lz = Lienzo(560, 420)
+    ax = Ejes(lz, (40, 30, 480, 340), (-3, 8.5), (-1, 9))
+    cuadricula(lz, ax, (-3, 8), (-1, 9))
+    ax.dibujar()
+    ax.curva(lambda x: x * x, -3, 3, DIM, 3.5, dash="8 7")
+    ax.curva(lambda x: (x - 3) ** 2 + 1, 0, 6, TEAL, 4.5)
+    O, V = ax.px(0, 0), ax.px(3, 1)
+    lz.flecha(O[0] + 8, O[1] - 3, V[0] - 10, V[1] + 3, SUN, 3.5, 14)
+    lz.punto(*O, DIM, 7)
+    lz.punto(*V, TEAL, 8)
+    lz.texto(*ax.px(-2.7, 8.3), "x²", DIM, F, "start", 700)
+    lz.texto(*ax.px(8.3, 6), "(x − 3)² + 1", TEAL, F - 1, "end", 700)
+    lz.texto(V[0] + 22, V[1] + 10, "(3, 1)", TEAL, F - 3, "start", 700)
+    lz.texto(O[0] - 12, O[1] + 34, "(0, 0)", DIM, F - 3, "end", 700)
+    return lz
+
+
+@esquema("c11-f0-esquema-cadena")
+def _():
+    lz = Lienzo(660, 330)
+    y = 90
+    for x, t, col in ((50, "K", INK), (330, "C", TEAL), (610, "F", SUN)):
+        lz.circulo(x, y, 34, fill="#1d1d2a", stroke=col, w=3)
+        lz.texto(x, y + 9, t, col, F + 3, "middle", 800)
+    maquina(lz, 110, y - 32, 160, 64, "− 273,15", TEAL)
+    maquina(lz, 390, y - 32, 160, 64, "× 1,8 + 32", SUN)
+    lz.flecha(86, y, 106, y, INK, 3, 10)
+    lz.flecha(274, y, 294, y, INK, 3, 10)
+    lz.flecha(366, y, 386, y, INK, 3, 10)
+    lz.flecha(554, y, 574, y, INK, 3, 10)
+    lz.texto(330, 30, "componer: la salida de una entra en la otra", DIM, F - 4, "middle")
+    # la inversa
+    y2 = 240
+    lz.circulo(330, y2, 34, fill="#1d1d2a", stroke=TEAL, w=3)
+    lz.texto(330, y2 + 9, "C", TEAL, F + 3, "middle", 800)
+    lz.circulo(610, y2, 34, fill="#1d1d2a", stroke=SUN, w=3)
+    lz.texto(610, y2 + 9, "F", SUN, F + 3, "middle", 800)
+    maquina(lz, 390, y2 - 32, 160, 64, "− 32, ÷ 1,8", ROSE)
+    lz.flecha(574, y2, 554, y2, INK, 3, 10)
+    lz.flecha(386, y2, 366, y2, INK, 3, 10)
+    lz.texto(260, y2 - 8, "la inversa", ROSE, F - 1, "end", 700)
+    lz.texto(260, y2 + 22, "deshace al revés", DIM, F - 4, "end")
+    return lz
+
+
+# ───────────────────────── C11.L0 · Exploración de lo infinitesimal ─────────────────────────
+
+@esquema("c11-l0-esquema-chocolate")
+def _():
+    lz = Lienzo(560, 420)
+    x, y, w, h = 70, 40, 420, 320
+    cols = ["#6b4226", "#7f5030", "#93603a", "#a77044", "#bb804e", "#cf9058", "#e0a062"]
+    for i in range(10):
+        c = cols[min(i, len(cols) - 1)]
+        if i % 2 == 0:
+            lz.rect(x, y, w / 2, h, fill=c, stroke=BGLINE, sw=3)
+            if i == 0:
+                lz.texto(x + w / 4, y + h / 2 + 10, "½", INK, F + 10, "middle", 800)
+            x += w / 2
+            w /= 2
+        else:
+            lz.rect(x, y, w, h / 2, fill=c, stroke=BGLINE, sw=3)
+            if i == 1:
+                lz.texto(x + w / 2, y + h / 4 + 10, "¼", INK, F + 6, "middle", 800)
+            y += h / 2
+            h /= 2
+    lz.rect(70, 40, 420, 320, fill="none", stroke=INK, sw=3, rx=4)
+    lz.rect(x, y, w, h, fill="none", stroke=SUN, sw=2)
+    lz.texto(490, 395, "lo que queda nunca es cero", SUN, F - 3, "end", 700)
+    return lz
+
+
+@esquema("c11-l0-esquema-poligonos")
+def _():
+    lz = Lienzo(660, 330)
+    R = 90
+    for i, n in enumerate((6, 12, 24)):
+        cx, cy = 115 + i * 215, 150
+        pts = [(cx + R * math.cos(2 * math.pi * k / n + math.pi / 2),
+                cy - R * math.sin(2 * math.pi * k / n + math.pi / 2)) for k in range(n)]
+        lz.circulo(cx, cy, R, fill=ROSE, stroke="none", opacity=.55)
+        lz.poligono(pts, fill=EARTH, stroke=TEAL, w=2.5)
+        for p in (pts if n < 24 else []):
+            lz.linea(cx, cy, p[0], p[1], DIM, 1.2)
+        lz.circulo(cx, cy, R, stroke=INK, w=2.5)
+        lz.texto(cx, cy + R + 44, f"{n} lados", INK, F - 1, "middle", 700)
+    lz.texto(330, 34, "lo rojo se achica, pero no desaparece", ROSE, F - 3, "middle", 700)
+    return lz
+
+
+@esquema("c11-l0-esquema-secantes")
+def _():
+    lz = Lienzo(560, 460)
+    ax = Ejes(lz, (40, 30, 470, 380), (-0.4, 2.3), (-0.4, 4.6))
+    ax.dibujar()
+    ax.curva(lambda x: x * x, -0.4, 2.15, INK, 4)
+    P = ax.px(1, 1)
+    for h, col in ((1, ROSE), (0.5, SUN), (0.2, VIO)):
+        m = 2 + h
+        ax.curva(lambda x: 1 + m * (x - 1), 0.2, 2.2, col, 2.5)
+        Q = ax.px(1 + h, (1 + h) ** 2)
+        lz.punto(*Q, col, 7)
+    ax.curva(lambda x: 1 + 2 * (x - 1), 0.25, 2.2, TEAL, 3, dash="9 7")
+    lz.punto(*P, INK, 8)
+    lz.texto(P[0] + 16, P[1] + 24, "P", INK, F, "start", 800)
+    Q1 = ax.px(2, 4)
+    lz.texto(Q1[0] - 14, Q1[1] - 4, "Q", ROSE, F, "end", 800)
+    lz.texto(530, 440, "tangente", TEAL, F - 2, "end", 700)
+    lz.texto(130, 60, "Q se acerca a P:", DIM, F - 3)
+    lz.texto(130, 90, "h = 1; 0,5; 0,2…", DIM, F - 3)
+    a, b = ax.px(1, 0), ax.px(2, 0)
+    lz.linea(a[0], a[1] + 22, b[0], b[1] + 22, ROSE, 2)
+    lz.texto((a[0] + b[0]) / 2, a[1] + 50, "h", ROSE, F, "middle", 800)
+    return lz
+
+
+# ───────────────────────── C11.R0 · Repaso de expresiones algebraicas ─────────────────────────
+
+@esquema("c11-r0-esquema-semejantes")
+def _():
+    lz = Lienzo(640, 360)
+    S, T = 78, 26
+    for i in range(3):
+        lz.rect(40 + i * (S + 12), 90, S, S, fill="#1f4f4a", stroke=TEAL, sw=2.5, rx=4)
+        lz.texto(40 + i * (S + 12) + S / 2, 90 + S / 2 + 8, "x²", INK, F - 2, "middle", 700)
+    for i in range(4):
+        lz.rect(370 + i * (T + 12), 90, T, S, fill="#3a2f63", stroke=VIO, sw=2.5, rx=4)
+    lz.texto(370 + 2 * (T + 12) - 6, 90 + S + 36, "x  x  x  x", VIO, F - 4, "middle", 700)
+    lz.texto(40 + 1.5 * S + 12, 60, "3x²", TEAL, F + 2, "middle", 800)
+    lz.texto(370 + 2 * (T + 12) - 6, 60, "4x", VIO, F + 2, "middle", 800)
+    lz.texto(325, 140, "+", INK, F + 10, "middle", 700)
+    lz.texto(320, 260, "Formas distintas: no se juntan en una sola.", INK, F - 3, "middle", 600)
+    lz.texto(320, 296, "3x² + 4x se queda así.", SUN, F - 1, "middle", 700)
+    return lz
+
+
+@esquema("c11-r0-esquema-binomio")
+def _():
+    lz = Lienzo(520, 460)
+    x0, y0, a, b = 90, 60, 230, 110
+    lz.rect(x0, y0, a, a, fill="#1f4f4a", stroke=INK, sw=2.5)
+    lz.rect(x0 + a, y0, b, a, fill="#3a2f63", stroke=INK, sw=2.5)
+    lz.rect(x0, y0 + a, a, b, fill="#3a2f63", stroke=INK, sw=2.5)
+    lz.rect(x0 + a, y0 + a, b, b, fill="#4a3a12", stroke=INK, sw=2.5)
+    lz.texto(x0 + a / 2, y0 + a / 2 + 10, "a²", INK, F + 6, "middle", 800)
+    lz.texto(x0 + a + b / 2, y0 + a / 2 + 8, "ab", VIO, F + 2, "middle", 800)
+    lz.texto(x0 + a / 2, y0 + a + b / 2 + 8, "ab", VIO, F + 2, "middle", 800)
+    lz.texto(x0 + a + b / 2, y0 + a + b / 2 + 8, "b²", SUN, F + 2, "middle", 800)
+    lz.texto(x0 + a / 2, y0 - 16, "a", TEAL, F, "middle", 700)
+    lz.texto(x0 + a + b / 2, y0 - 16, "b", SUN, F, "middle", 700)
+    lz.texto(x0 - 16, y0 + a / 2 + 8, "a", TEAL, F, "end", 700)
+    lz.texto(x0 - 16, y0 + a + b / 2 + 8, "b", SUN, F, "end", 700)
+    lz.texto(260, 440, "(a + b)² tiene cuatro pedazos, no dos", DIM, F - 3, "middle")
+    return lz
+
+
+@esquema("c11-r0-esquema-diferencia")
+def _():
+    lz = Lienzo(720, 380)
+    a, b = 190, 70
+    x0, y0 = 40, 80
+    A, B = "#1f4f4a", "#3a2f63"
+    lz.rect(x0, y0, a - b, a, fill=A, stroke=INK, sw=2.5)
+    lz.rect(x0 + a - b, y0, b, a - b, fill=B, stroke=INK, sw=2.5)
+    lz.rect(x0 + a - b, y0 + a - b, b, b, fill=BG, stroke=ROSE, sw=2.5, opacity=1)
+    lz.texto(x0 + a - b / 2, y0 + a - b / 2 + 8, "b²", ROSE, F, "middle", 800)
+    lz.texto(x0 + a / 2, y0 - 16, "a", TEAL, F, "middle", 700)
+    lz.texto(x0 + a / 2, y0 + a + 44, "a² − b²", INK, F, "middle", 700)
+    lz.flecha(260, y0 + a / 2, 320, y0 + a / 2, SUN, 3.5, 14)
+    # la pieza grande se acuesta y la tira se pone al lado: (a + b) × (a − b)
+    rx, ry = 350, y0 + b
+    lz.rect(rx, ry, a, a - b, fill=A, stroke=INK, sw=2.5)
+    lz.rect(rx + a, ry, b, a - b, fill=B, stroke=INK, sw=2.5)
+    lz.rect(rx, ry, a + b, a - b, fill="none", stroke=SUN, sw=3.5)
+    lz.texto(rx + (a + b) / 2, ry - 16, "a + b", SUN, F, "middle", 700)
+    lz.texto(rx + a + b + 12, ry + (a - b) / 2 + 8, "a − b", SUN, F - 2, "start", 700)
+    lz.texto(rx + (a + b) / 2, y0 + a + 44, "(a + b)(a − b)", INK, F, "middle", 700)
+    lz.texto(360, 34, "se acuesta la pieza verde y la morada va al lado", DIM, F - 4, "middle")
+    return lz
+
+
+# ───────────────────────── C11.D0 · La velocidad de un instante ─────────────────────────
+
+@esquema("c11-d0-esquema-caida")
+def _():
+    lz = Lienzo(560, 470)
+    k, top = 7, 80
+    lz.rect(40, top - 44, 220, 24, fill="#3b4d6b", stroke="none")
+    lz.texto(150, top - 54, "puente", DIM, F - 4, "middle")
+    lz.linea(90, top, 90, top + 45 * k + 10, DIM, 2)
+    for m in range(0, 50, 10):
+        y = top + m * k
+        lz.linea(82, y, 98, y, DIM, 2)
+        lz.texto(74, y + 7, f"{m}", DIM, F - 5, "end")
+    lz.texto(74, top + 45 * k + 40, "m", DIM, F - 5, "end")
+    for t, col in ((0, DIM), (1, TEAL), (2, SUN), (3, ROSE)):
+        y = top + 5 * t * t * k
+        lz.circulo(200, y, 13, fill=col, stroke="none", opacity=.9)
+        lz.linea(120, y, 182, y, col, 1.5, dash="4 5")
+        lz.texto(230, y + 8, f"t = {t} s", col, F - 2, "start", 700)
+        lz.texto(340, y + 8, f"{5 * t * t} m", INK, F - 2, "start", 600)
+    lz.texto(530, 455, "cada segundo cae más que el anterior", DIM, F - 4, "end")
+    return lz
+
+
+@esquema("c11-d0-esquema-lupa")
+def _():
+    lz = Lienzo(680, 440)
+    ax = Ejes(lz, (40, 30, 330, 370), (-0.3, 4.4), (-1, 17))
+    ax.dibujar()
+    ax.curva(lambda x: x * x, -0.3, 4.1, INK, 4)
+    ax.curva(lambda x: 6 * x - 9, 1.6, 4.3, TEAL, 3, dash="9 7")
+    P = ax.px(3, 9)
+    lz.punto(*P, SUN, 7)
+    lz.circulo(*P, 34, stroke=SUN, w=3)
+    lz.texto(P[0] - 40, P[1] - 6, "(3, 9)", SUN, F - 3, "end", 700)
+    # lupa
+    cx, cy, R = 545, 200, 120
+    lz.linea(P[0] + 30, P[1] - 14, cx - R + 6, cy - 50, SUN, 2, dash="5 6")
+    lz.linea(P[0] + 30, P[1] + 14, cx - R + 6, cy + 50, SUN, 2, dash="5 6")
+    lz.raw(f"<defs><clipPath id='lupa'><circle cx='{cx}' cy='{cy}' r='{R}'/></clipPath></defs>")
+    lz.circulo(cx, cy, R, fill="#1a1a28", stroke="none")
+    lz.raw("<g clip-path='url(#lupa)'>")
+    z = Ejes(lz, (cx - R, cy - R, 2 * R, 2 * R), (2.8, 3.2), (7.8, 10.2))
+    z.curva(lambda x: x * x, 2.7, 3.3, INK, 5)
+    z.curva(lambda x: 6 * x - 9, 2.7, 3.3, TEAL, 3, dash="9 7")
+    lz.punto(*z.px(3, 9), SUN, 8)
+    lz.raw("</g>")
+    lz.circulo(cx, cy, R, stroke=SUN, w=4)
+    lz.texto(cx, cy + R + 36, "de cerca, casi iguales", DIM, F - 4, "middle")
+    lz.texto(*ax.px(3.7, 15.5), "x²", INK, F, "end", 700)
+    lz.texto(60, 420, "tangente", TEAL, F - 3, "start", 700)
+    return lz
+
+
+# ───────────────────────── C11.P0 · Lo que la pendiente dice de la forma ─────────────────────────
+
+@esquema("c11-p0-esquema-caja")
+def _():
+    lz = Lienzo(680, 420)
+    s, x0, y0 = 300, 40, 60
+    u = s / 18
+    c = 3.4 * u
+    lz.rect(x0, y0, s, s, fill="#6b4c2e", stroke=INK, sw=2.5)
+    for dx, dy in ((0, 0), (s - c, 0), (0, s - c), (s - c, s - c)):
+        lz.rect(x0 + dx, y0 + dy, c, c, fill=BG, stroke=ROSE, sw=2.5)
+    for v in (c, s - c):
+        lz.linea(x0 + v, y0 + c, x0 + v, y0 + s - c, SUN, 2, dash="6 6")
+        lz.linea(x0 + c, y0 + v, x0 + s - c, y0 + v, SUN, 2, dash="6 6")
+    lz.texto(x0 + s / 2, y0 - 16, "18 cm", INK, F - 2, "middle", 700)
+    lz.texto(x0 + c / 2, y0 + c / 2 + 8, "x", ROSE, F, "middle", 800)
+    lz.texto(x0 + s / 2, y0 + s / 2 + 8, "18 − 2x", INK, F - 2, "middle", 700)
+    lz.texto(x0 + s / 2, y0 + s + 34, "se dobla por las líneas", SUN, F - 4, "middle")
+    # caja
+    bx, by, w, h, d = 430, 210, 170, 70, 70
+    o = (d * 0.7, -d * 0.5)
+    front = [(bx, by), (bx + w, by), (bx + w, by + h), (bx, by + h)]
+    lz.poligono([(bx, by), (bx + o[0], by + o[1]), (bx + w + o[0], by + o[1]), (bx + w, by)],
+                fill="#3e2c1a", stroke=INK, w=2.5)
+    lz.poligono([(bx + w, by), (bx + w + o[0], by + o[1]), (bx + w + o[0], by + h + o[1]),
+                 (bx + w, by + h)], fill="#5a3f25", stroke=INK, w=2.5)
+    lz.poligono(front, fill="#6b4c2e", stroke=INK, w=2.5)
+    lz.texto(bx - 12, by + h / 2 + 8, "x", ROSE, F, "end", 800)
+    lz.texto(bx + w / 2, by + h + 34, "18 − 2x", INK, F - 2, "middle", 700)
+    lz.texto(bx + w / 2 + 30, by - 70, "caja sin tapa", DIM, F - 4, "middle")
+    return lz
+
+
+@esquema("c11-p0-esquema-volumen")
+def _():
+    lz = Lienzo(600, 420)
+    ax = Ejes(lz, (60, 30, 480, 320), (0, 9.4), (0, 500))
+    ax.dibujar(xlabel="x")
+    V = lambda x: x * (18 - 2 * x) ** 2  # noqa: E731
+    dV = lambda x: 12 * (x - 3) * (x - 9)  # noqa: E731
+    ax.curva(V, 0, 9, INK, 4)
+    for x0, col, txt, dy in ((1.2, TEAL, "V′ > 0", 40), (3, SUN, "V′ = 0", -24), (6, ROSE, "V′ < 0", -30)):
+        m = dV(x0)
+        a, b = ax.px(x0 - 0.7, V(x0) - 0.7 * m), ax.px(x0 + 0.7, V(x0) + 0.7 * m)
+        lz.linea(*a, *b, col, 4)
+        p = ax.px(x0, V(x0))
+        lz.punto(*p, col, 7)
+        lz.texto(p[0] + (30 if x0 != 3 else 0), p[1] + dy, txt, col, F - 1, "start" if x0 != 3 else "middle", 800)
+    for t, x in (("sube", 1.5), ("baja", 6.6)):
+        lz.texto(ax.px(x, 0)[0], ax.px(0, 0)[1] - 16, t, DIM, F - 3, "middle")
+    lz.texto(ax.px(0, 0)[0] - 10, ax.px(0, 480)[1] + 6, "V", DIM, F - 3, "end")
+    lz.texto(*ax.px(9, 0), "", DIM)
+    lz.texto(ax.px(9, 0)[0], ax.px(0, 0)[1] + 30, "9", DIM, F - 4, "middle")
+    lz.texto(ax.px(0, 0)[0], ax.px(0, 0)[1] + 30, "0", DIM, F - 4, "middle")
+    return lz
+
+
+@esquema("c11-p0-esquema-concavidad")
+def _():
+    lz = Lienzo(660, 400)
+    for i, (f, df, col, nombre, forma) in enumerate((
+        (lambda x: x * x, lambda x: 2 * x, TEAL, "acelera", "vaso"),
+        (lambda x: 4 - (2 - x) ** 2, lambda x: 2 * (2 - x), VIO, "frena", "cúpula"),
+    )):
+        x0 = 30 + i * 320
+        ax = Ejes(lz, (x0 + 20, 60, 250, 230), (0, 2.2), (0, 4.4))
+        ax.dibujar()
+        ax.curva(f, 0, 2, col, 4.5)
+        for t in (0.5, 1.5):
+            m = df(t)
+            a, b = ax.px(t - 0.35, f(t) - 0.35 * m), ax.px(t + 0.35, f(t) + 0.35 * m)
+            lz.linea(*a, *b, SUN, 3)
+            lz.punto(*ax.px(t, f(t)), SUN, 6)
+        lz.texto(x0 + 145, 40, nombre, col, F, "middle", 800)
+        lz.texto(x0 + 145, 330, forma, col, F - 1, "middle", 700)
+        lz.texto(x0 + 145, 362, "la pendiente " + ("aumenta" if i == 0 else "disminuye"), DIM, F - 4, "middle")
+    return lz
+
 
 
 def main(argv):
