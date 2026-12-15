@@ -204,11 +204,17 @@ def test_spec008_li_every_lesson_opens_with_a_prompted_picture():
         diagrams = [b for b in everything if b["kind"] == "image" and "-esquema-" in b["src"]]
         pictures = [b for b in lesson.intro if b["kind"] == "image" and b not in diagrams]
         later = [
-            b for s in lesson.sections for b in s["blocks"] if b["kind"] == "image" and b not in diagrams
+            b
+            for s in lesson.sections
+            for b in s["blocks"]
+            if b["kind"] == "image" and b not in diagrams
         ]
         assert len(pictures) == 1 and not later, lesson.id
         for d in diagrams:
-            assert d["src"].rsplit("/", 1)[1].removesuffix(".webp") in sources, (lesson.id, d["src"])
+            assert d["src"].rsplit("/", 1)[1].removesuffix(".webp") in sources, (
+                lesson.id,
+                d["src"],
+            )
         stem = pictures[0]["src"].rsplit("/", 1)[1].removesuffix(".webp")
         assert f"`{stem}.png`" in prompts, (lesson.id, stem)
 
