@@ -742,6 +742,396 @@ def _():
     return lz
 
 
+# ───────────────────────── Estadística: ayudas ─────────────────────────
+
+def barra_h(lz, x, y, w, h, color, label=None, size=F - 3):
+    lz.rect(x, y, w, h, fill=color, stroke="none", rx=4)
+    if label:
+        lz.texto(x + w / 2, y - 10, label, INK, size, "middle", 700)
+
+
+def intervalo(lz, x0, x1, y, color, label, centro=None):
+    lz.linea(x0, y, x1, y, color, 6)
+    lz.linea(x0, y - 12, x0, y + 12, color, 3)
+    lz.linea(x1, y - 12, x1, y + 12, color, 3)
+    if centro is not None:
+        lz.punto(centro, y, color, 8)
+    lz.texto(x0 - 14, y + 8, label, color, F - 1, "end", 800)
+
+
+# ───────────────────────── E10.M0 · Preguntarle a unos pocos ─────────────────────────
+
+@esquema("e10-m0-esquema-muestra")
+def _():
+    import random
+    rnd = random.Random(7)
+    lz = Lienzo(660, 380)
+    for p, (titulo, col, sesgo) in enumerate((("al azar", TEAL, False), ("solo madrugadores", ROSE, True))):
+        x0 = 30 + p * 330
+        pts = [(x0 + 22 + c * 25, 80 + r * 25) for r in range(10) for c in range(11)]
+        if sesgo:
+            elegidos = {i for i, (x, y) in enumerate(pts) if x < x0 + 22 + 3 * 25 and y < 80 + 3 * 25}
+        else:
+            elegidos = set(rnd.sample(range(len(pts)), 9))
+        for i, (x, y) in enumerate(pts):
+            if i in elegidos:
+                lz.circulo(x, y, 9, fill=col, stroke="none")
+            else:
+                lz.circulo(x, y, 6, fill="#3a3a4e", stroke="none")
+        lz.texto(x0 + 147, 48, titulo, col, F - 1, "middle", 800)
+    lz.texto(330, 350, "gris: la población · color: la muestra", DIM, F - 4, "middle")
+    return lz
+
+
+@esquema("e10-m0-esquema-eje")
+def _():
+    lz = Lienzo(660, 410)
+    for p, (base, titulo, col) in enumerate(((45, "el eje empieza en 45", ROSE), (0, "el eje empieza en 0", TEAL))):
+        x0 = 40 + p * 330
+        ax = Ejes(lz, (x0 + 40, 70, 220, 240), (0, 1), (base, 57))
+        lz.linea(x0 + 40, 310, x0 + 260, 310, DIM, 2.5)
+        lz.linea(x0 + 40, 310, x0 + 40, 66, DIM, 2.5)
+        for v in (base, 55) if base else (0, 25, 50):
+            _, y = ax.px(0, v)
+            lz.texto(x0 + 30, y + 7, f"{v}", DIM, F - 5, "end")
+        for i, v in enumerate((50, 55)):
+            _, y = ax.px(0, v)
+            barra_h(lz, x0 + 70 + i * 100, y, 64, 310 - y, col if i else "#5b6175", f"{v}")
+        lz.texto(x0 + 150, 385, titulo, col, F - 2, "middle", 800)
+        lz.texto(x0 + 102, 340, "antes", DIM, F - 4, "middle")
+        lz.texto(x0 + 202, 340, "después", DIM, F - 4, "middle")
+    lz.texto(330, 34, "los mismos datos, dos impresiones", DIM, F - 3, "middle")
+    return lz
+
+
+# ───────────────────────── E10.C0 · El hombre promedio ─────────────────────────
+
+@esquema("e10-c0-esquema-reparto")
+def _():
+    lz = Lienzo(660, 380)
+    S = 26
+    for p, (datos, titulo) in enumerate((((2, 4, 4, 5, 10), "lo que trajo cada uno"), ((5,) * 5, "repartidas por igual"))):
+        x0 = 40 + p * 330
+        base = 310
+        for i, n in enumerate(datos):
+            for k in range(n):
+                lz.rect(x0 + 12 + i * 52, base - (k + 1) * S, 40, S - 4, fill="#c9873c", stroke="none", rx=10)
+        if p == 1:
+            lz.linea(x0, base - 5 * S - 4, x0 + 270, base - 5 * S - 4, SUN, 3, dash="8 6")
+            lz.texto(x0 + 270, base - 5 * S - 16, "5 cada uno", SUN, F - 3, "end", 700)
+        lz.linea(x0, base, x0 + 270, base, DIM, 2)
+        lz.texto(x0 + 135, 350, titulo, INK, F - 3, "middle", 700)
+    lz.flecha(305, 200, 350, 200, SUN, 3.5, 14)
+    lz.texto(330, 30, "25 empanadas entre 5 amigos", DIM, F - 3, "middle")
+    return lz
+
+
+@esquema("e10-c0-esquema-atipico")
+def _():
+    lz = Lienzo(660, 330)
+    ax = Ejes(lz, (40, 100, 580, 120), (1, 12.5), (0, 1))
+    y = 210
+    lz.linea(40, y, 630, y, DIM, 2.5)
+    for v in (2, 4, 6, 8, 10, 12):
+        x, _ = ax.px(v, 0)
+        lz.linea(x, y - 8, x, y + 8, DIM, 2)
+        lz.texto(x, y + 36, f"{v}", DIM, F - 4, "middle")
+    for v, k in ((1.5, 0), (1.5, 1), (1.6, 2), (1.8, 0), (2.0, 0), (12, 0)):
+        x, _ = ax.px(v, 0)
+        lz.circulo(x, y - 18 - k * 22, 10, fill=INK if v < 12 else ROSE, stroke="none")
+    for v, t, col, dy in ((1.7, "mediana 1,7", TEAL, -120), (3.4, "media 3,4", SUN, -80)):
+        x, _ = ax.px(v, 0)
+        lz.poligono([(x, y + 12), (x - 11, y + 30), (x + 11, y + 30)], fill=col, stroke="none")
+        lz.linea(x, y + 4, x, y + dy + 10, col, 2, dash="5 5")
+        lz.texto(x + 8, y + dy, t, col, F - 2, "start", 700)
+    x12, _ = ax.px(12, 0)
+    lz.texto(x12, y - 44, "el dueño", ROSE, F - 3, "middle", 700)
+    lz.texto(330, 300, "salarios en millones de pesos", DIM, F - 4, "middle")
+    return lz
+
+
+# ───────────────────────── E10.D0 · El mismo promedio, otra historia ─────────────────────────
+
+@esquema("e10-d0-esquema-rutas")
+def _():
+    lz = Lienzo(660, 330)
+    ax = Ejes(lz, (110, 0, 520, 10), (0, 20), (0, 1))
+    for fila, (nombre, datos, col) in enumerate((("A", (9, 10, 10, 11, 10), TEAL), ("B", (2, 18, 5, 15, 10), VIO))):
+        y = 110 + fila * 110
+        lz.linea(110, y, 630, y, DIM, 2)
+        cuenta = {}
+        for v in datos:
+            k = cuenta.get(v, 0)
+            cuenta[v] = k + 1
+            x, _ = ax.px(v, 0)
+            lz.circulo(x, y - 14 - k * 22, 10, fill=col, stroke="none")
+        lz.texto(90, y - 6, nombre, col, F + 4, "end", 800)
+    xm, _ = ax.px(10, 0)
+    lz.linea(xm, 40, xm, 240, SUN, 2.5, dash="7 6")
+    lz.texto(xm, 34, "media 10", SUN, F - 3, "middle", 700)
+    for v in (0, 5, 10, 15, 20):
+        x, _ = ax.px(v, 0)
+        lz.texto(x, 262, f"{v}", DIM, F - 4, "middle")
+    lz.texto(370, 300, "minutos de espera", DIM, F - 4, "middle")
+    return lz
+
+
+@esquema("e10-d0-esquema-caja")
+def _():
+    lz = Lienzo(660, 300)
+    y, h = 130, 70
+    xs = (60, 170, 270, 400, 600)
+    lz.linea(xs[0], y, xs[1], y, INK, 3)
+    lz.linea(xs[3], y, xs[4], y, INK, 3)
+    for x in (xs[0], xs[4]):
+        lz.linea(x, y - 22, x, y + 22, INK, 3)
+    lz.rect(xs[1], y - h / 2, xs[3] - xs[1], h, fill=EARTH, stroke=TEAL, sw=3)
+    lz.linea(xs[2], y - h / 2, xs[2], y + h / 2, SUN, 4)
+    for x, t, col in zip(xs, ("mín", "Q₁", "mediana", "Q₃", "máx"), (DIM, TEAL, SUN, TEAL, DIM)):
+        lz.texto(x, y + h / 2 + 34, t, col, F - 2, "middle", 700)
+    for a, b in zip(xs, xs[1:]):
+        lz.texto((a + b) / 2, y - h / 2 - 16, "¼", INK, F, "middle", 700)
+    lz.texto(330, 280, "cada tramo guarda una cuarta parte de los datos", DIM, F - 4, "middle")
+    return lz
+
+
+# ───────────────────────── E10.P0 · La apuesta del caballero ─────────────────────────
+
+@esquema("e10-p0-esquema-dados")
+def _():
+    lz = Lienzo(520, 490)
+    s, x0, y0 = 58, 110, 90
+    for i in range(6):
+        lz.texto(x0 + i * s + s / 2, y0 - 14, f"{i + 1}", TEAL, F - 1, "middle", 800)
+        lz.texto(x0 - 16, y0 + i * s + s / 2 + 8, f"{i + 1}", VIO, F - 1, "end", 800)
+        for j in range(6):
+            siete = (i + 1) + (j + 1) == 7
+            lz.rect(x0 + j * s + 3, y0 + i * s + 3, s - 6, s - 6,
+                    fill=SUN if siete else "#24243a", stroke="none", rx=8, opacity=.9 if siete else 1)
+            if siete:
+                lz.texto(x0 + j * s + s / 2, y0 + i * s + s / 2 + 8, "7", BG, F - 1, "middle", 800)
+    lz.texto(x0 + 3 * s, 34, "dado 1", TEAL, F - 3, "middle", 700)
+    lz.texto(40, y0 + 3 * s, "dado 2", VIO, F - 3, "middle", 700)
+    lz.texto(x0 + 3 * s, y0 + 6 * s + 40, "36 casillas; la suma 7 ocupa 6", DIM, F - 3, "middle")
+    return lz
+
+
+@esquema("e10-p0-esquema-frecuencia")
+def _():
+    import random
+    rnd = random.Random(3)
+    lz = Lienzo(620, 420)
+    ax = Ejes(lz, (70, 40, 510, 280), (0, 3), (0, 1))
+    ax.dibujar()
+    xm, ym = ax.px(3, 0.5)
+    x0, _ = ax.px(0, 0.5)
+    lz.linea(x0, ym, xm, ym, SUN, 2.5, dash="8 6")
+    caras, pts = 0, []
+    for n in range(1, 1001):
+        caras += rnd.random() < 0.5
+        if n >= 3:
+            pts.append(ax.px(math.log10(n), caras / n))
+    lz.polilinea(pts, TEAL, 3)
+    for v, t in ((0, "1"), (1, "10"), (2, "100"), (3, "1 000")):
+        x, y = ax.px(v, 0)
+        lz.texto(x, y + 32, t, DIM, F - 4, "middle")
+    for v in (0, 0.5, 1):
+        x, y = ax.px(0, v)
+        lz.texto(x - 12, y + 8, f"{v}".replace(".", ","), DIM, F - 4, "end")
+    lz.texto(*ax.px(3, 0.56), "½", SUN, F + 2, "end", 800)
+    lz.texto(340, 402, "lanzamientos de una moneda: frecuencia de cara", DIM, F - 4, "middle")
+    return lz
+
+
+@esquema("e10-p0-esquema-venn")
+def _():
+    lz = Lienzo(600, 360)
+    lz.rect(30, 30, 540, 300, fill="none", stroke=DIM, sw=2, rx=12)
+    lz.circulo(235, 180, 120, fill=TEAL, stroke=TEAL, w=3, opacity=.25)
+    lz.circulo(375, 180, 120, fill=VIO, stroke=VIO, w=3, opacity=.25)
+    lz.texto(170, 186, "A", TEAL, F + 6, "middle", 800)
+    lz.texto(440, 186, "B", VIO, F + 6, "middle", 800)
+    lz.texto(305, 188, "A y B", INK, F - 2, "middle", 800)
+    lz.texto(305, 310, "A + B cuenta dos veces el centro", DIM, F - 4, "middle")
+    lz.texto(550, 66, "ni A ni B", DIM, F - 4, "end")
+    return lz
+
+
+# ───────────────────────── E11.E0 · El barco de los limones ─────────────────────────
+
+@esquema("e11-e0-esquema-estudios")
+def _():
+    import random
+    rnd = random.Random(11)
+    lz = Lienzo(660, 400)
+    # observar
+    lz.texto(165, 44, "observar", SUN, F, "middle", 800)
+    for r in range(4):
+        for c in range(4):
+            cafe = rnd.random() < 0.45
+            lz.circulo(80 + c * 56, 100 + r * 56, 14, fill=ROSE if cafe else "#5b6175", stroke="none")
+    lz.texto(165, 344, "cada uno escoge", DIM, F - 3, "middle")
+    lz.texto(165, 372, "si toma café", DIM, F - 3, "middle")
+    lz.linea(330, 60, 330, 370, GRID, 2)
+    # intervenir
+    lz.texto(495, 44, "intervenir", TEAL, F, "middle", 800)
+    lz.rect(450, 74, 90, 50, fill="#24243a", stroke=SUN, sw=2.5, rx=10)
+    lz.texto(495, 106, "sorteo", SUN, F - 3, "middle", 700)
+    lz.flecha(470, 128, 410, 170, INK, 2.5, 10)
+    lz.flecha(520, 128, 580, 170, INK, 2.5, 10)
+    for g, (gx, col, t) in enumerate(((400, TEAL, "tratamiento"), (590, "#5b6175", "control"))):
+        for r in range(3):
+            for c in range(2):
+                lz.circulo(gx - 22 + c * 44, 200 + r * 44, 14, fill=col, stroke="none")
+        lz.texto(gx, 344, t, TEAL if g == 0 else DIM, F - 3, "middle", 700)
+    lz.texto(495, 372, "el azar decide", DIM, F - 3, "middle")
+    return lz
+
+
+@esquema("e11-e0-esquema-margen")
+def _():
+    lz = Lienzo(620, 330)
+    ax = Ejes(lz, (130, 0, 440, 10), (40, 54), (0, 1))
+    for v in (40, 42, 44, 46, 48, 50, 52, 54):
+        x, _ = ax.px(v, 0)
+        lz.linea(x, 70, x, 250, GRID, 1.5)
+        lz.texto(x, 280, f"{v} %", DIM, F - 6, "middle")
+    for fila, (nombre, c, col) in enumerate((("A", 48, TEAL), ("B", 45, VIO))):
+        y = 120 + fila * 80
+        a, _ = ax.px(c - 3, 0)
+        b, _ = ax.px(c + 3, 0)
+        m, _ = ax.px(c, 0)
+        intervalo(lz, a, b, y, col, nombre, m)
+    a, _ = ax.px(45, 0)
+    b, _ = ax.px(48, 0)
+    lz.rect(a, 90, b - a, 150, fill=SUN, stroke="none", opacity=.15)
+    lz.texto((a + b) / 2, 60, "se cruzan", SUN, F - 2, "middle", 700)
+    lz.texto(310, 316, "cada encuesta ± 3 puntos", DIM, F - 4, "middle")
+    return lz
+
+
+# ───────────────────────── E11.P0 · Lo que cambia al saber algo ─────────────────────────
+
+@esquema("e11-p0-esquema-mosaico")
+def _():
+    lz = Lienzo(680, 420)
+    x0, y0, W, H = 50, 60, 480, 280
+    w1 = W * 80 / 200
+    for (x, w, ap, nombre, borde) in ((x0, w1, 60 / 80, "estudió (80)", SUN), (x0 + w1, W - w1, 30 / 120, "no estudió (120)", DIM)):
+        hap = H * ap
+        lz.rect(x, y0 + H - hap, w, hap, fill="#1f4f4a", stroke=BG, sw=3)
+        lz.rect(x, y0, w, H - hap, fill="#4a2531", stroke=BG, sw=3)
+        lz.texto(x + w / 2, y0 + H + 36, nombre, borde if borde == SUN else INK, F - 3, "middle", 700)
+    lz.rect(x0, y0, w1, H, fill="none", stroke=SUN, sw=4)
+    lz.texto(x0 + w1 / 2, y0 + H - H * 0.75 / 2 + 8, "60", INK, F + 2, "middle", 800)
+    lz.texto(x0 + w1 / 2, y0 + H * 0.25 / 2 + 8, "20", INK, F, "middle", 700)
+    lz.texto(x0 + w1 + (W - w1) / 2, y0 + H - H * 0.25 / 2 + 8, "30", INK, F, "middle", 700)
+    lz.texto(x0 + w1 + (W - w1) / 2, y0 + H * 0.75 / 2 + 8, "90", INK, F, "middle", 700)
+    lz.texto(x0 + W + 14, y0 + H - 30, "aprobó", TEAL, F - 4, "start", 700)
+    lz.texto(x0 + W + 14, y0 + 40, "no", ROSE, F - 4, "start", 700)
+    lz.texto(340, 36, "«sabiendo que estudió»: solo la parte de borde amarillo", DIM, F - 5, "middle")
+    return lz
+
+
+@esquema("e11-p0-esquema-normal")
+def _():
+    lz = Lienzo(660, 380)
+    ax = Ejes(lz, (40, 60, 580, 240), (-3.6, 3.6), (0, 0.42))
+    pdf = lambda z: math.exp(-z * z / 2) / math.sqrt(2 * math.pi)  # noqa: E731
+    for k, col, op in ((3, "#3a3a5a", 1), (2, VIO, .35), (1, TEAL, .45)):
+        pts = [ax.px(-k, 0)] + [ax.px(-k + 2 * k * i / 120, pdf(-k + 2 * k * i / 120)) for i in range(121)] + [ax.px(k, 0)]
+        lz.poligono(pts, fill=col, stroke="none", opacity=op)
+    ax.curva(pdf, -3.6, 3.6, INK, 3.5)
+    x0, yb = ax.px(-3.6, 0)
+    lz.linea(x0, yb, ax.px(3.6, 0)[0], yb, DIM, 2)
+    for z, t in ((-3, "−3"), (-2, "−2"), (-1, "−1"), (0, "media"), (1, "+1"), (2, "+2"), (3, "+3")):
+        x, _ = ax.px(z, 0)
+        lz.linea(x, yb, x, yb + 8, DIM, 2)
+        lz.texto(x, yb + 32, t, DIM, F - 5, "middle")
+    lz.texto(*ax.px(0, 0.18), "68 %", INK, F, "middle", 800)
+    lz.texto(*ax.px(-2.4, 0.3), "95 % entre ±2", VIO, F - 4, "middle", 700)
+    lz.texto(330, 368, "desviaciones desde la media", DIM, F - 5, "middle")
+    lz.texto(*ax.px(2.4, 0.3), "99,7 % entre ±3", DIM, F - 4, "middle")
+    return lz
+
+
+# ───────────────────────── E11.R0 · Los hijos de padres altos ─────────────────────────
+
+@esquema("e11-r0-esquema-nubes")
+def _():
+    import random
+    rnd = random.Random(5)
+    lz = Lienzo(660, 300)
+    for p, (t, f) in enumerate((("positiva", lambda x: x), ("negativa", lambda x: 1 - x), ("nula", lambda x: 0.5))):
+        x0 = 20 + p * 215
+        ax = Ejes(lz, (x0 + 20, 50, 170, 170), (0, 1.05), (0, 1.05))
+        ax.dibujar()
+        for _ in range(26):
+            x = rnd.uniform(0.05, 1)
+            y = f(x) + rnd.gauss(0, 0.09 if p < 2 else 0.25)
+            if 0 < y < 1.05:
+                lz.punto(*ax.px(x, y), (TEAL, ROSE, VIO)[p], 5.5)
+        lz.texto(x0 + 105, 270, t, (TEAL, ROSE, VIO)[p], F - 1, "middle", 800)
+    return lz
+
+
+@esquema("e11-r0-esquema-recta")
+def _():
+    lz = Lienzo(600, 420)
+    ax = Ejes(lz, (70, 40, 480, 300), (0, 8), (40, 105))
+    ax.dibujar()
+    a, b = ax.px(1, 40), ax.px(5, 105)
+    lz.rect(a[0], b[1], b[0] - a[0], a[1] - b[1], fill=TEAL, stroke="none", opacity=.08)
+    ax.curva(lambda x: 41.5 + 7.5 * x, 0.6, 5, SUN, 3.5)
+    ax.curva(lambda x: 41.5 + 7.5 * x, 5, 7, SUN, 3, dash="8 7")
+    for x, y in ((1, 50), (2, 55), (3, 65), (4, 70), (5, 80)):
+        lz.punto(*ax.px(x, y), TEAL, 8)
+    y100 = ax.px(0, 100)[1]
+    lz.linea(ax.px(0, 0)[0], y100, ax.px(8, 0)[0], y100, ROSE, 2, dash="5 6")
+    lz.texto(ax.px(0.2, 0)[0], y100 - 10, "puntaje máximo 100", ROSE, F - 5, "start", 700)
+    for v in (1, 3, 5, 7):
+        x, yb = ax.px(v, 40)
+        lz.texto(x, yb + 32, f"{v}", DIM, F - 4, "middle")
+    lz.texto(ax.px(3, 0)[0], ax.px(0, 42)[1] - 6, "dentro de los datos", TEAL, F - 5, "middle", 700)
+    lz.texto(ax.px(6.6, 0)[0], ax.px(0, 58)[1], "¿y aquí?", SUN, F - 2, "middle", 700)
+    lz.texto(300, 405, "horas de estudio", DIM, F - 4, "middle")
+    return lz
+
+
+# ───────────────────────── E11.T0 · Contar sin hacer la lista ─────────────────────────
+
+@esquema("e11-t0-esquema-podio")
+def _():
+    lz = Lienzo(620, 370)
+    base = 260
+    for x, h, t, n, col in ((90, 120, "plata", 7, "#c0c6d4"), (240, 170, "oro", 8, SUN), (390, 80, "bronce", 6, "#c98a4b")):
+        lz.rect(x, base - h, 140, h, fill="#24243a", stroke=col, sw=3, rx=6)
+        lz.texto(x + 70, base - h / 2 + 14, f"{n}", col, F + 14, "middle", 800)
+        lz.texto(x + 70, base + 34, t, col, F - 2, "middle", 700)
+    lz.texto(310, 40, "8 · 7 · 6 maneras de llenar el podio", INK, F - 1, "middle", 700)
+    lz.texto(310, 348, "cada puesto tiene un candidato menos", DIM, F - 4, "middle")
+    return lz
+
+
+@esquema("e11-t0-esquema-urna")
+def _():
+    lz = Lienzo(660, 380)
+
+    def urna(cx, bolas, titulo, col):
+        lz.raw(f"<path d='M{cx - 90},110 L{cx - 80},300 Q{cx},320 {cx + 80},300 L{cx + 90},110' "
+               f"fill='#1d1d2a' stroke='{DIM}' stroke-width='3'/>")
+        for i, c in enumerate(bolas):
+            lz.circulo(cx - 50 + (i % 3) * 50, 270 - (i // 3) * 50, 20, fill=c, stroke="none")
+        lz.texto(cx, 80, titulo, col, F - 2, "middle", 800)
+
+    R, A = ROSE, "#60a5fa"
+    urna(170, [R, R, R, A, A], "se devuelve", TEAL)
+    urna(490, [R, R, A, A], "no se devuelve", SUN)
+    lz.texto(330, 40, "la urna al sacar la segunda bola, si la primera fue roja", DIM, F - 5, "middle")
+    lz.texto(330, 360, "3 rojas y 2 azules al empezar", DIM, F - 4, "middle")
+    return lz
+
+
 
 def main(argv):
     names = [n for n in ESQUEMAS if not argv or any(n.startswith(a) for a in argv)]
