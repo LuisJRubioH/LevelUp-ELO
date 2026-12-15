@@ -23,7 +23,7 @@ const es = {
 
   // ── Shell de las consolas (estudiante y docente) ─────────────────────────────
   shell: {
-    studentTag: "Motor ELO · Estudiante",
+    studentTag: "Estudiante",
     teacherTag: "Motor ELO · Consola docente",
     studentPractice: "Practicar",
     studentCourses: "Materias",
@@ -159,7 +159,7 @@ const es = {
     topicEloLabel: "ELO en este tema",
     eloNotCounted:
       "Esta respuesta no cuenta para tu ELO: llegó en menos de 3 segundos o después de 10 minutos. Tómate tu tiempo para leer la pregunta.",
-    topicEloNote: "El ELO global del header promedia todos los temas; aquí ves solo el de este tema.",
+    topicEloNote: "El ELO global de arriba promedia todos los temas; aquí ves solo el de este tema.",
     feedbackCorrect: "✅ ¡Correcto!",
     feedbackWrong: "❌ Incorrecto",
     katiaCorrect: "¡Excelente! ¿Quieres explorar más con KatIA?",
@@ -169,7 +169,7 @@ const es = {
 
   // ── Estadísticas ──────────────────────────────────────────────────────────────
   stats: {
-    title: "Mis Estadísticas",
+    title: "Progreso",
     eyebrow: "Tu progreso",
     intro: "Tu ELO, tu racha y tu dominio por tema, en un vistazo.",
     globalElo: "ELO Global",
@@ -979,7 +979,7 @@ const es = {
     title: "Modo Examen",
     eyebrow: "Evaluación",
     intro: "Preguntas cronometradas, sin pistas. No afecta tu ELO.",
-    description: "Responde N preguntas con tiempo límite y curva de dificultad estándar (fácil → difícil). Sin pistas ni retroalimentación inmediata.",
+    description: "Responde las preguntas que elijas, con tiempo límite y curva de dificultad estándar (fácil → difícil). Sin pistas ni retroalimentación inmediata.",
     noEloWarning: "El examen no afecta tu ELO",
     noEloExplain: " — es una evaluación. El ELO se ajusta solo en la sala de práctica.",
     pendingTitle: "Tienes un examen pendiente",
@@ -1006,6 +1006,7 @@ const es = {
     summaryMode: "Modo",
     summaryCurve: "Estándar (curva 30/40/30)",
     start: "Iniciar examen →",
+    pickFirst: "Elige una materia para iniciar el examen.",
     preparing: "Preparando examen…",
     errorStart: "No se pudo iniciar el examen. Intenta de nuevo.",
     resumedNotice: "Retomaste este examen donde ibas. El tiempo siguió corriendo mientras no estabas.",
@@ -1265,6 +1266,7 @@ const es = {
     pickCourse: "Elige una materia",
     pickPlaceholder: "— selecciona —",
     findOpponent: "Buscar rival →",
+    pickFirst: "Elige una materia para buscar rival.",
     connecting: "Conectando a la arena…",
     searching: "Buscando rival…",
     searchingHint: "Esperando que otro estudiante entre a la misma materia.",

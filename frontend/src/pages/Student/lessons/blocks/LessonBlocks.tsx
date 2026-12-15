@@ -294,13 +294,13 @@ function ItemFeedback({
   item,
   engine,
   feedbackText,
-  showConfidenceBadge,
+  showTrapBadge,
   acknowledgeOnly = false,
 }: {
   item: LessonItem;
   engine: ItemEngine;
   feedbackText: (key: string) => string;
-  showConfidenceBadge?: boolean;
+  showTrapBadge?: boolean;
   /** Diagnóstico: se acusa recibo, no se corrige ni se muestra nota. */
   acknowledgeOnly?: boolean;
 }) {
@@ -325,7 +325,7 @@ function ItemFeedback({
       <span className="sr-only">{ok ? "Correcto. " : "Todavía no. "}</span>
       <MathText text={feedbackText(key)} />
       {ok && usedHints > 0 && <small>Resuelto con pista {usedHints}</small>}
-      {!ok && showConfidenceBadge && <small>Marcado como trampa: vuelve a leer el enunciado.</small>}
+      {!ok && showTrapBadge && <small>Marcado como trampa: vuelve a leer el enunciado.</small>}
     </div>
   );
 }
@@ -360,7 +360,6 @@ export function LessonItemCard({
           <MathText text={item.prompt} />
         </h3>
         {item.expr && <MathFormula math={item.expr} display />}
-        {isTrap && item.confidence === "fija" && <ConfidenceSlider itemId={item.id} />}
         {item.kind === "graph" && item.graph ? (
           <GraphField item={item} engine={engine} disabled={done} />
         ) : item.kind === "numeric" || item.kind === "text_exact" ? (
@@ -375,7 +374,7 @@ export function LessonItemCard({
           item={item}
           engine={engine}
           feedbackText={feedbackText}
-          showConfidenceBadge={isTrap}
+          showTrapBadge={isTrap}
           acknowledgeOnly={acknowledgeOnly}
         />
       </div>
@@ -562,36 +561,11 @@ export function WorkedExample({
   );
 }
 
-function ConfidenceSlider({ itemId }: { itemId: string }) {
-  const [value, setValue] = useState(50);
-  const [locked, setLocked] = useState(false);
-  return (
-    <div className="block-confidence">
-      <label htmlFor={`conf-${itemId}`}>¿Qué tan seguro estás de dónde falla?</label>
-      <input
-        id={`conf-${itemId}`}
-        type="range"
-        min={0}
-        max={100}
-        step={5}
-        value={value}
-        disabled={locked}
-        onChange={(e) => setValue(Number(e.target.value))}
-      />
-      <output aria-live="polite">{value}%</output>
-      {!locked && (
-        <Button variant="secondary" onClick={() => setLocked(true)}>
-          Fijar y continuar
-        </Button>
-      )}
-    </div>
-  );
-}
-
 /**
- * Tarjeta de trampa: calibración de confianza ANTES de revelar (hipercorrección,
- * Metcalfe 2017) → error señalizado → contraste con la versión correcta a un
- * toque (Durkin & Rittle-Johnson, 2012) → explica-y-corrige.
+ * Tarjeta de trampa: buscar el error antes de verlo → error señalizado →
+ * contraste con la versión correcta a un toque (Durkin & Rittle-Johnson, 2012)
+ * → explica-y-corrige. El deslizador de confianza se quitó el 2026-12-12: los
+ * estudiantes lo saltaban y solo agregaba fricción.
  */
 export function TrapExample({
   example,
@@ -601,7 +575,6 @@ export function TrapExample({
     title?: string;
     statement?: string;
     latex?: string;
-    confidence_prompt?: string;
     error_latex?: string;
     error_note?: string;
     correct_version?: {
@@ -614,8 +587,7 @@ export function TrapExample({
     solution?: string;
   };
 }) {
-  const [confidence, setConfidence] = useState(50);
-  const [calibrated, setCalibrated] = useState(false);
+  const [revealed, setRevealed] = useState(false);
   const [showContrast, setShowContrast] = useState(false);
   const [explanation, setExplanation] = useState("");
   const [explained, setExplained] = useState(false);
@@ -637,41 +609,20 @@ export function TrapExample({
       {example.statement && <p><MathText text={example.statement} /></p>}
       {example.latex && <MathFormula math={example.latex} display />}
 
-      {/* Paso 1 · calibración de confianza, obligatoria antes de revelar */}
-      <section className={stepClass(calibrated, !calibrated)}>
+      {/* Paso 1 · un momento para buscar el error antes de verlo */}
+      <section className={stepClass(revealed, !revealed)}>
         <h4>
-          <span aria-hidden="true">1</span> Antes de mirar: ¿cuánto crees saber dónde falla?
+          <span aria-hidden="true">1</span> Antes de mirar: ¿dónde crees que falla?
         </h4>
-        {/* QA Q5: the tester could not tell what the slider was for. */}
-        <p className="block-confidence-why">
-          Mueve la barra: 0 % si no tienes idea, 100 % si ya ves el error. No da puntos; al
-          revelar el error comparas tu intuición con lo que de verdad pasa.
-        </p>
-        <div className="block-confidence">
-          <label htmlFor="trap-confidence">
-            <MathText text={example.confidence_prompt ?? "¿Qué tan seguro estás de dónde falla?"} />
-          </label>
-          <input
-            id="trap-confidence"
-            type="range"
-            min={0}
-            max={100}
-            step={5}
-            value={confidence}
-            disabled={calibrated}
-            onChange={(e) => setConfidence(Number(e.target.value))}
-          />
-          <output aria-live="polite">{confidence}%</output>
-          {!calibrated && (
-            <Button variant="secondary" onClick={() => setCalibrated(true)}>
-              Fijar y ver dónde falla
-            </Button>
-          )}
-        </div>
+        {!revealed && (
+          <Button variant="secondary" onClick={() => setRevealed(true)}>
+            Ver dónde falla
+          </Button>
+        )}
       </section>
 
       {/* Paso 2 · el error señalizado + contraste con la versión correcta */}
-      {calibrated && (
+      {revealed && (
         <section className={stepClass(showContrast, !showContrast)}>
           <h4>
             <span aria-hidden="true">2</span> Aquí falla

@@ -270,21 +270,6 @@
 .block-trap header > span:first-child { font-size: 1.35rem; color: var(--zone-trap); line-height: 1; }
 .block-trap header > div > span:first-child { color: var(--zone-trap); }
 
-.block-confidence {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.6rem;
-  margin-top: 0.9rem;
-  padding: 0.8rem;
-  border-radius: 12px;
-  background: color-mix(in srgb, var(--color-slate-500) 10%, transparent);
-}
-
-.block-confidence label { flex-basis: 100%; font-size: 0.85rem; color: var(--color-slate-300); }
-.block-confidence input[type="range"] { flex: 1; min-width: 8rem; accent-color: var(--zone-color); }
-.block-confidence output { font-variant-numeric: tabular-nums; font-weight: 700; min-width: 3rem; }
-
 .block-trap-signal { margin-top: 0.9rem; }
 .block-trap-signal p { font-size: 0.9rem; }
 
@@ -345,7 +330,6 @@
 
 .block-thumbnails { display: flex; gap: 1.25rem; flex-wrap: wrap; margin: 0.9rem 0; }
 .block-multi-hint { margin: 0.35rem 0 0; font-size: 0.85rem; color: var(--color-slate-400); }
-.block-confidence-why { margin: 0.2rem 0 0.6rem; font-size: 0.85rem; color: var(--color-slate-400); }
 
 .block-polya-steps { margin: 0.9rem 0 0; padding: 0; list-style: none; display: grid; gap: 0.6rem; }
 .block-polya-steps li {

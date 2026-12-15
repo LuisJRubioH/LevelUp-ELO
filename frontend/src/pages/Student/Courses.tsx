@@ -95,7 +95,7 @@ export function Courses() {
           >
             {t.label}
             {t.id === "enrolled" && enrolled.length > 0 && (
-              <span className="ml-1.5 text-xs opacity-70">({enrolled.length})</span>
+              <span className="ml-1.5 text-xs opacity-70 hidden sm:inline">({enrolled.length})</span>
             )}
           </button>
         ))}

@@ -10,8 +10,12 @@ from pathlib import Path
 
 from scripts import build_semillero_bank as script
 from src.domain.bank.semillero_10_11 import (
+    BORROWED,
     MIN_PER_TOPIC,
     TOPICS,
+    borrowed_id,
+    borrowed_items,
+    borrowed_source,
     compose,
     goal_problems,
     new_id,
@@ -183,5 +187,66 @@ def test_spec008_sm_the_olympiads_copy_the_new_questions():
         for course in (c for c in TOPICS if c.endswith(f"_{grade}")):
             bank = json.loads((script.BANKS / f"{course}.json").read_text(encoding="utf-8"))
             for item in bank:
+                if borrowed_source(item["id"]) is not None:
+                    continue  # FR-113: the olympiad copies the source item itself
                 if item["id"].startswith("SEM") and not item.get("reserved"):
                     assert f"OLI{grade}-{item['id']}" in ids
+
+
+def test_spec008_so_geometry_semillero_carries_oblique_triangles_and_conics():
+    """FR-113: Geometría Semillero 10.° and 11.° hold a copy `SEM<g>-<source id>` of every
+    unreserved item of «Triángulos oblicuángulos» and «Geometría analítica y cónicas» of
+    `trigonometria`, after their new questions, the same statement, answer, topic and image; the
+    olympiads copy the source item once, not the copy."""
+    colegio = json.loads((ROOT / "items" / "bank" / "trigonometria.json").read_text("utf-8"))
+    for grade in ("10", "11"):
+        course = f"geometria_semillero_{grade}"
+        topics = {t for _c, t in BORROWED[course]}
+        assert topics == {"Triángulos oblicuángulos", "Geometría analítica y cónicas"}
+        wanted = [i for i in colegio if i["topic"] in topics and not i.get("reserved")]
+        assert len(wanted) >= 60
+        bank = json.loads((script.BANKS / f"{course}.json").read_text(encoding="utf-8"))
+        by_id = {i["id"]: i for i in bank}
+        for source in wanted:
+            copy = by_id[borrowed_id(course, source["id"])]
+            for field in (
+                "content",
+                "options",
+                "correct_option",
+                "topic",
+                "subtopic",
+                "difficulty",
+            ):
+                assert copy[field] == source[field], (course, source["id"], field)
+            assert copy.get("image_url") == source.get("image_url")
+        olympiad = json.loads(
+            (script.BANKS / f"olimpiada_{grade}.json").read_text(encoding="utf-8")
+        )
+        ids = {i["id"] for i in olympiad}
+        for source in wanted:
+            assert f"OLI{grade}-{source['id']}" in ids
+            assert f"OLI{grade}-{borrowed_id(course, source['id'])}" not in ids
+
+
+def test_spec008_so_a_borrowed_copy_follows_its_source():
+    """FR-113: a reserved source item is not copied, a retired one is copied retired, other topics
+    are not copied, and a new question's hash id is never read as a copy."""
+    course = "geometria_semillero_10"
+    lender = [
+        {"id": "TG10-a", "topic": "Triángulos oblicuángulos", "content": "a", "retired": True},
+        {
+            "id": "TG10-b",
+            "topic": "Geometría analítica y cónicas",
+            "content": "b",
+            "reserved": True,
+        },
+        {"id": "TG10-c", "topic": "Triángulo rectángulo", "content": "c"},
+    ]
+    copies = borrowed_items(course, {"trigonometria": lender})
+    assert copies == [
+        {"id": "SEM10-TG10-a", "content": "a", "topic": "Triángulos oblicuángulos", "retired": True}
+    ]
+    assert borrowed_source("SEM10-TG10-a") == "TG10-a"
+    assert borrowed_source("SEM10-0123456789") is None
+    bank, problems, _ = compose(course, [], [], [], copies)
+    assert problems == [] and bank == copies

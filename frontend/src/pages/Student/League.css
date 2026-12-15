@@ -233,3 +233,6 @@
 }
 .lue-dx .pv-exhibition span { color: var(--dim, inherit); font-size: 13px; }
 .lue-dx .pv-exhibition .pv-cta { margin-top: 6px; }
+
+/* Qué falta para encender «Buscar rival» (el botón apagado ya no se ve violeta). */
+.lue-dx .pv-hint { margin: 8px 0 0; text-align: center; font-size: 13px; color: var(--mute); }
