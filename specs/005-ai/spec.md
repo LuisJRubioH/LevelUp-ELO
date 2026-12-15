@@ -254,7 +254,7 @@ double that records the prompt and returns chosen replies.
 | N1 | AGENTS.md says V2 caps KatIA at 120 tokens and rejects replies beyond 3 sentences; the V1 validator allows 5. | **Approved** (owner, 2026-10-19): 3, as documented (FR-022). |
 | N2 | The kinds of difficulty for the summary. | **Approved** (owner, 2026-10-19): «enunciado» (did not understand the statement), «concepto», «procedimiento», «cálculo», «opciones» (misread the options), plus «sin clasificar»; the model picks one when the conversation closes, never free text. |
 | N3 | `katia_interactions` holds every message typed before K3, with no expiry. | **Approved** (owner, 2026-10-19): K3 adds the summary table and stops writing text there; a repair script (`scripts/repairs/`, spec 002 FR-018) deletes the old texts, run by the owner after the switch. No summary can be rebuilt from them (no outcome). |
-| N4 | Whether a student with their own key may still use it. | **Approved** (owner, 2026-10-19): yes — the key keeps its precedence (FR-006); only the provider picker goes. |
+| N4 | Whether a student with their own key may still use it. | **Approved** (owner, 2026-10-19): yes — the key keeps its precedence (FR-006); only the provider picker goes. **Amended** (owner, 2026-12-12, design review): the student's sidebar no longer shows the key field — KatIA uses the system key; a key already saved in that browser still keeps its precedence. Teacher and admin keep the field. |
 
 ## Out of Scope *(mandatory)*
 
