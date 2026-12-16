@@ -396,7 +396,9 @@ jobs:
   traceability:
     name: "Trazabilidad spec → tests"
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    # It runs every test the specs cite, so it grows with them: 13 to 21 min measured through
+    # 2026-12, one run cut off at 25 on main (aaac79e), 16 to 18 min on 2026-12-13/15.
+    timeout-minutes: 40
     services:
       postgres:
         image: postgres:16-alpine
