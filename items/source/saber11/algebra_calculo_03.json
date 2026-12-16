@@ -1,0 +1,390 @@
+{
+ "items": [
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "fracciones, razones, decimales y porcentajes",
+   "content": "Una persona que vive en Colombia tiene inversiones en dólares en Estados Unidos, y sabe que la tasa de cambio del dólar respecto al peso colombiano se mantendrá constante este mes, siendo 1 dólar equivalente a 4.000 pesos colombianos y que su inversión, en dólares, le dará ganancias del $3\\,\\%$ en el mismo periodo. Un amigo le asegura que en pesos sus ganancias también serán del $3\\,\\%$.\n\n¿La afirmación de su amigo es correcta?",
+   "options": [
+    "Sí, porque, sin importar las variaciones en la tasa de cambio, la proporción en que aumenta la inversión en dólares es la misma que en pesos.",
+    "No, porque debería conocerse el valor exacto de la inversión para poder calcular la cantidad de dinero que ganará.",
+    "Sí, porque el $3\\,\\%$ representa una proporción fija en cualquiera de las dos monedas, puesto que la tasa de cambio permanecerá constante.",
+    "No, porque el $3\\,\\%$ representa un incremento, que será mayor en pesos colombianos, pues en esta moneda cada dólar representa un valor 4.000 veces mayor."
+   ],
+   "correct_option": "Sí, porque el $3\\,\\%$ representa una proporción fija en cualquiera de las dos monedas, puesto que la tasa de cambio permanecerá constante.",
+   "difficulty": 1250,
+   "competencia": "argumentacion",
+   "contexto": "personal",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 2"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "propiedades de las operaciones y notación científica",
+   "content": "Las directivas de un colegio tienen que organizar un viaje a un museo con 140 estudiantes, quienes deben dividirse en 3 grupos. Cada grupo irá en una franja diferente, pero el costo total de las entradas se asumirá equitativamente por los estudiantes. En la tabla se muestran los horarios disponibles, la máxima cantidad de estudiantes y los precios respectivos de cada horario.\n\n| Franja | Horario | Cantidad máxima de estudiantes | Precio entrada por estudiante |\n|---|---|---|---|\n| 1 | 8:00 - 10:00 | 50 | 35.000 pesos |\n| 2 | 10:00 - 12:00 | 40 | 40.000 pesos |\n| 3 | 12:00 - 14:00 | 30 | 50.000 pesos |\n| 4 | 14:00 - 16:00 | 60 | 45.000 pesos |\n\nCon el fin de que todos los estudiantes asistan y paguen el menor precio, las directivas eligieron las franjas 1, 3 y 4. ¿Esta elección garantiza que asistan todos los estudiantes al menor precio posible?",
+   "options": [
+    "Sí, porque esas franjas suman exactamente 140 estudiantes.",
+    "No, porque es posible obtener un precio menor eligiendo la franja 2 en lugar de la franja 3.",
+    "Sí, porque se incluyó la franja 1 que es la de menor precio por estudiante.",
+    "No, porque en la franja 3 la cantidad máxima de estudiantes es 30."
+   ],
+   "correct_option": "No, porque es posible obtener un precio menor eligiendo la franja 2 en lugar de la franja 3.",
+   "difficulty": 1200,
+   "competencia": "argumentacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 3"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "propiedades de las operaciones y notación científica",
+   "content": "Para capacitar en informática básica a los trabajadores de algunas dependencias de una empresa, se contrata una institución que ofrece un plan educativo de 4 módulos (ver tabla).\n\n| Módulo | Nombre del módulo | Intensidad horaria | Valor por hora |\n|---|---|---|---|\n| I | Fundamentación | 40 h | 35.000 pesos |\n| II | Procesador de texto | 30 h | 30.000 pesos |\n| III | Hoja de cálculo | 40 h | 40.000 pesos |\n| IV | Presentación con diapositivas | 10 h | 45.000 pesos |\n\nLa capacitación de cada módulo se hace con cursos de mínimo 20 y máximo 30 personas, de la misma dependencia.\n\nLa empresa pagará 4.200.000 pesos por capacitar a los trabajadores de la dependencia «Insumos» en el módulo I, ¿cuántos empleados tiene esta dependencia?",
+   "options": [
+    "Entre 20 y 30 trabajadores.",
+    "Entre 41 y 60 trabajadores.",
+    "Entre 61 y 90 trabajadores.",
+    "Entre 80 y 120 trabajadores."
+   ],
+   "correct_option": "Entre 61 y 90 trabajadores.",
+   "difficulty": 1150,
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": true,
+   "grupo": "algebra_calculo_03_g01",
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 4"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "propiedades de las operaciones y notación científica",
+   "content": "Para capacitar en informática básica a los trabajadores de algunas dependencias de una empresa, se contrata una institución que ofrece un plan educativo de 4 módulos (ver tabla).\n\n| Módulo | Nombre del módulo | Intensidad horaria | Valor por hora |\n|---|---|---|---|\n| I | Fundamentación | 40 h | 35.000 pesos |\n| II | Procesador de texto | 30 h | 30.000 pesos |\n| III | Hoja de cálculo | 40 h | 40.000 pesos |\n| IV | Presentación con diapositivas | 10 h | 45.000 pesos |\n\nLa capacitación de cada módulo se hace con cursos de mínimo 20 y máximo 30 personas, de la misma dependencia.\n\nSi se les cobrara a los 50 trabajadores de la dependencia «Recursos Humanos» la capacitación del módulo II, y todos pagaran el mismo valor, ¿cuánto debería pagar cada uno por esa capacitación?",
+   "options": [
+    "18.000 pesos",
+    "36.000 pesos",
+    "450.000 pesos",
+    "900.000 pesos"
+   ],
+   "correct_option": "36.000 pesos",
+   "difficulty": 1150,
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": true,
+   "grupo": "algebra_calculo_03_g01",
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 5"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "propiedades de las operaciones y notación científica",
+   "content": "Para capacitar en informática básica a los trabajadores de algunas dependencias de una empresa, se contrata una institución que ofrece un plan educativo de 4 módulos (ver tabla).\n\n| Módulo | Nombre del módulo | Intensidad horaria | Valor por hora |\n|---|---|---|---|\n| I | Fundamentación | 40 h | 35.000 pesos |\n| II | Procesador de texto | 30 h | 30.000 pesos |\n| III | Hoja de cálculo | 40 h | 40.000 pesos |\n| IV | Presentación con diapositivas | 10 h | 45.000 pesos |\n\nLa capacitación de cada módulo se hace con cursos de mínimo 20 y máximo 30 personas, de la misma dependencia.\n\nLa empresa paga 900.000 pesos por la capacitación de los 40 funcionarios de la dependencia «Importaciones». De acuerdo con el valor pagado, ¿cuál de los siguientes módulos corresponde al tomado por la dependencia «Importaciones»?",
+   "options": [
+    "I.",
+    "II.",
+    "III.",
+    "IV."
+   ],
+   "correct_option": "IV.",
+   "difficulty": 1100,
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": true,
+   "grupo": "algebra_calculo_03_g01",
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 6"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "relaciones lineales y razones de cambio",
+   "content": "Un grupo de montañistas sabe que cada vez que aumenta la altitud en 100 m, la temperatura disminuye en $1\\,^\\circ\\mathrm{C}$. Si el grupo se encuentra a una altitud de 1.000 m, donde la temperatura es de $20\\,^\\circ\\mathrm{C}$, ¿cuál de las siguientes expresiones les permite determinar la temperatura que habrá cuando se encuentren a 4.000 m de altitud?",
+   "options": [
+    "$\\text{Temperatura}=\\left(\\dfrac{\\text{Altitud}}{100}\\right)+10$",
+    "$\\text{Temperatura}=-\\,\\text{Altitud}\\times 100+30$",
+    "$\\text{Temperatura}=-\\left(\\dfrac{\\text{Altitud}}{100}\\right)+30$",
+    "$\\text{Temperatura}=\\text{Altitud}\\times 100+10$"
+   ],
+   "correct_option": "$\\text{Temperatura}=-\\left(\\dfrac{\\text{Altitud}}{100}\\right)+30$",
+   "difficulty": 1200,
+   "competencia": "formulacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 8"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "propiedades de las operaciones y notación científica",
+   "content": "Para transportar mango y banano desde un pueblo cercano a dos ciudades, $W$ y $Z$, un comerciante utiliza tres (3) camiones con capacidad de 5 toneladas cada uno; por cada camión contrata dos trabajadores en cada viaje. El comerciante compra a 400.000 pesos la tonelada de banano y a 500.000 pesos la de mango. En la tabla se muestra el precio de venta por tonelada de cada producto y los gastos de transporte y de trabajadores para cada ciudad.\n\n| Ciudad | Precio de venta tonelada de banano | Precio de venta tonelada de mango | Costo transporte por camión | Pago por trabajador por viaje |\n|---|---|---|---|---|\n| $W$ | 1.000.000 pesos | 1.300.000 pesos | 150.000 pesos | 180.000 pesos |\n| $Z$ | 1.200.000 pesos | 1.350.000 pesos | 180.000 pesos | 200.000 pesos |\n\nUna persona afirma que para el comerciante es más rentable vender 6 toneladas de mango en la ciudad $Z$ que en la ciudad $W$.\n\n¿Por qué la afirmación de esta persona es correcta?",
+   "options": [
+    "Porque el dinero recibido en la venta del producto en la ciudad $Z$ es mayor que el recibido en la ciudad $W$.",
+    "Porque la diferencia entre el precio de venta por tonelada es mayor que la diferencia entre el costo de transporte por camión.",
+    "Porque la diferencia entre las ventas totales en cada ciudad es mayor que la diferencia entre los gastos totales.",
+    "Porque el dinero total gastado en empleados y transporte es mayor en la ciudad $W$ que en la ciudad $Z$."
+   ],
+   "correct_option": "Porque la diferencia entre las ventas totales en cada ciudad es mayor que la diferencia entre los gastos totales.",
+   "difficulty": 1300,
+   "competencia": "argumentacion",
+   "contexto": "laboral",
+   "generico": true,
+   "grupo": "algebra_calculo_03_g02",
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 9"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "propiedades de las operaciones y notación científica",
+   "content": "Para transportar mango y banano desde un pueblo cercano a dos ciudades, $W$ y $Z$, un comerciante utiliza tres (3) camiones con capacidad de 5 toneladas cada uno; por cada camión contrata dos trabajadores en cada viaje. El comerciante compra a 400.000 pesos la tonelada de banano y a 500.000 pesos la de mango. En la tabla se muestra el precio de venta por tonelada de cada producto y los gastos de transporte y de trabajadores para cada ciudad.\n\n| Ciudad | Precio de venta tonelada de banano | Precio de venta tonelada de mango | Costo transporte por camión | Pago por trabajador por viaje |\n|---|---|---|---|---|\n| $W$ | 1.000.000 pesos | 1.300.000 pesos | 150.000 pesos | 180.000 pesos |\n| $Z$ | 1.200.000 pesos | 1.350.000 pesos | 180.000 pesos | 200.000 pesos |\n\nLos tres (3) camiones se cargan con 5 toneladas de banano cada uno para venderse en la ciudad $W$. El comerciante necesita conocer la ganancia al hacer este negocio, ejecutando el siguiente procedimiento:\n\n**Paso 1.** Halla el número de toneladas de banano que hay en los 3 camiones.\n\n**Paso 2.** Halla la diferencia entre el precio de venta de una tonelada de banano en la ciudad $W$ y el precio de compra.\n\n**Paso 3.** Multiplica los valores hallados en los pasos 1 y 2.\n\n**Paso 4.** Encuentra los costos totales de transporte y le suma el pago total de los trabajadores en los tres viajes.\n\n**Paso 5.** Halla la diferencia entre el valor obtenido en el paso 3 y el paso 4.\n\n¿Cuál es la ganancia que obtiene el comerciante?",
+   "options": [
+    "5.670.000 pesos",
+    "5.970.000 pesos",
+    "7.470.000 pesos",
+    "8.010.000 pesos"
+   ],
+   "correct_option": "7.470.000 pesos",
+   "difficulty": 1050,
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": true,
+   "grupo": "algebra_calculo_03_g02",
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 10"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "fracciones, razones, decimales y porcentajes",
+   "content": "Para transportar mango y banano desde un pueblo cercano a dos ciudades, $W$ y $Z$, un comerciante utiliza tres (3) camiones con capacidad de 5 toneladas cada uno; por cada camión contrata dos trabajadores en cada viaje. El comerciante compra a 400.000 pesos la tonelada de banano y a 500.000 pesos la de mango. En la tabla se muestra el precio de venta por tonelada de cada producto y los gastos de transporte y de trabajadores para cada ciudad.\n\n| Ciudad | Precio de venta tonelada de banano | Precio de venta tonelada de mango | Costo transporte por camión | Pago por trabajador por viaje |\n|---|---|---|---|---|\n| $W$ | 1.000.000 pesos | 1.300.000 pesos | 150.000 pesos | 180.000 pesos |\n| $Z$ | 1.200.000 pesos | 1.350.000 pesos | 180.000 pesos | 200.000 pesos |\n\nPara diciembre, el comerciante decidió que por cada 5 toneladas del producto transportado en camión y vendido en alguna de las ciudades, cada uno de los dos empleados necesarios por camión recibirá un bono de $0{,}3\\,\\%$ del dinero recibido en la venta de esas 5 toneladas. En ese mes, dos empleados transportaron y vendieron 47 toneladas de mango a la ciudad $W$. Para hallar el bono recibido por cada uno de ellos, se ejecutó el siguiente procedimiento:\n\n**Paso 1.** Se dividió el número de toneladas vendidas entre 5 y se halló su residuo.\n\n**Paso 2.** Se restó del número de toneladas vendidas, el valor obtenido en el paso 1.\n\n**Paso 3.** Se multiplicó el valor obtenido en el paso 2 por el valor de venta de la tonelada del producto.\n\n**Paso 4.** Al valor obtenido en el paso 3, se le sacó el $0{,}3\\,\\%$.\n\n¿De qué valor fue, aproximadamente, el bono recibido por cada empleado?",
+   "options": [
+    "526.000 pesos.",
+    "175.000 pesos.",
+    "148.000 pesos.",
+    "87.000 pesos."
+   ],
+   "correct_option": "175.000 pesos.",
+   "difficulty": 1300,
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": true,
+   "grupo": "algebra_calculo_03_g02",
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 11"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "propiedades de las operaciones y notación científica",
+   "content": "Para transportar mango y banano desde un pueblo cercano a dos ciudades, $W$ y $Z$, un comerciante utiliza tres (3) camiones con capacidad de 5 toneladas cada uno; por cada camión contrata dos trabajadores en cada viaje. El comerciante compra a 400.000 pesos la tonelada de banano y a 500.000 pesos la de mango. En la tabla se muestra el precio de venta por tonelada de cada producto y los gastos de transporte y de trabajadores para cada ciudad.\n\n| Ciudad | Precio de venta tonelada de banano | Precio de venta tonelada de mango | Costo transporte por camión | Pago por trabajador por viaje |\n|---|---|---|---|---|\n| $W$ | 1.000.000 pesos | 1.300.000 pesos | 150.000 pesos | 180.000 pesos |\n| $Z$ | 1.200.000 pesos | 1.350.000 pesos | 180.000 pesos | 200.000 pesos |\n\nDurante enero, el comerciante vendió 100 toneladas de mango y 50 de banano, y contrató 10 trabajadores. ¿Qué se puede determinar con esta información?",
+   "options": [
+    "La ganancia de los productores.",
+    "El pago que recibirá cada trabajador en enero.",
+    "Los costos totales del comerciante.",
+    "El número mínimo de viajes que se realizaron desde el pueblo."
+   ],
+   "correct_option": "El número mínimo de viajes que se realizaron desde el pueblo.",
+   "difficulty": 1200,
+   "competencia": "interpretacion",
+   "contexto": "laboral",
+   "generico": true,
+   "grupo": "algebra_calculo_03_g02",
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 13"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "expresiones algebraicas",
+   "content": "En una feria robótica, el robot $P$ y el robot $Q$ disputan un juego de tenis de mesa. En el momento que el marcador se encuentra 7 a 2 a favor del robot $P$, estos se reprograman de tal forma que por cada 2 puntos que anota el robot $P$, el robot $Q$ anota 3. ¿Cuál de las siguientes ecuaciones permite determinar cuándo igualará en puntos el robot $Q$ al robot $P$?",
+   "options": [
+    "$\\dfrac{3}{2}x=0$. Donde $x$ es la cantidad de puntos que anotará $P$.",
+    "$7+x=\\dfrac{3}{2}x+2$. Donde $x$ es la cantidad de puntos que anotará $P$.",
+    "$7+3x=2+2y$. Donde $x$ es la cantidad de puntos que anotará $P$, y $y$ es la cantidad de puntos que anotará $Q$.",
+    "$x+y=7+2$. Donde $x$ es la cantidad de puntos que anotará $P$, y $y$ es la cantidad de puntos que anotará $Q$."
+   ],
+   "correct_option": "$7+x=\\dfrac{3}{2}x+2$. Donde $x$ es la cantidad de puntos que anotará $P$.",
+   "difficulty": 1250,
+   "competencia": "formulacion",
+   "contexto": "comunitario",
+   "generico": false,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 19"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "relaciones lineales y razones de cambio",
+   "content": "La tabla presenta la información sobre el gasto en publicidad y las ganancias de una empresa durante los años 2020 a 2022 (datos en millones de pesos).\n\n| Año | Gasto en publicidad | Ganancia obtenida |\n|---|---|---|\n| 2020 | 200 | 8.000 |\n| 2021 | 280 | 10.400 |\n| 2022 | 250 | 9.500 |\n\n¿Cuál es la función que representa la ganancia obtenida $G$, en millones de pesos, en función del gasto en publicidad $p$?",
+   "options": [
+    "$G(p)=30p+2\\,000$",
+    "$G(p)=10p$",
+    "$G(p)=40p$",
+    "$G(p)=40p-800$"
+   ],
+   "correct_option": "$G(p)=30p+2\\,000$",
+   "difficulty": 1150,
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 20"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "expresiones algebraicas",
+   "content": "En una tienda se venden mesas a 40.000 pesos y sillas a 20.000. pesos El dueño de la tienda olvidó registrar la cantidad total de mesas y sillas que se vendieron, pero sabe que los ingresos por ventas del mes fueron de 1.400.000 pesos y que se vendieron 3 veces más sillas que mesas. Para determinar la cantidad vendida de cada artículo, siendo $M$ la cantidad de mesas y $S$ la de sillas vendidas, representó la información con las siguientes ecuaciones:\n\n**Ecuación 1.** $40\\,000M+20\\,000S=1\\,400\\,000$\n\n**Ecuación 2.** $M=3S$\n\n¿Las ecuaciones representan correctamente la situación?",
+   "options": [
+    "No, porque aunque la ecuación 1 relaciona cada precio con la variable adecuada de forma correcta, la ecuación 2 significa que se venden 3 veces más mesas que sillas.",
+    "Sí, porque la ecuación 1 relaciona cada precio con la variable adecuada y la ecuación 2 tiene en cuenta que la cantidad de sillas es 3 veces mayor que la de mesas.",
+    "No, porque aunque la ecuación 2 tiene en cuenta que la cantidad de sillas es 3 veces mayor que la de mesas, en la ecuación 1 los precios deberían estar dividiendo y no multiplicando.",
+    "Sí, porque al solucionar las dos ecuaciones se obtiene un número entero, lo cual es consistente con las condiciones iniciales del problema."
+   ],
+   "correct_option": "No, porque aunque la ecuación 1 relaciona cada precio con la variable adecuada de forma correcta, la ecuación 2 significa que se venden 3 veces más mesas que sillas.",
+   "difficulty": 1100,
+   "competencia": "argumentacion",
+   "contexto": "laboral",
+   "generico": false,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 21"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "propiedades de las operaciones y notación científica",
+   "content": "Una prueba atlética tiene un récord mundial de 10,49 segundos y un récord olímpico de 10,50 segundos. ¿Es posible que un atleta registre un tiempo, en el mismo tipo de prueba, que rompa el récord olímpico pero no el mundial?",
+   "options": [
+    "Sí, porque puede registrar, por ejemplo, un tiempo de 10,497 segundos, que está entre los dos tiempos récord.",
+    "Sí, porque puede registrar un tiempo menor que 10,4 y marcaría un nuevo récord.",
+    "No, porque no existe un registro posible entre los dos tiempos récord.",
+    "No, porque cualquier registro menor que el récord olímpico va a ser menor que el récord mundial."
+   ],
+   "correct_option": "Sí, porque puede registrar, por ejemplo, un tiempo de 10,497 segundos, que está entre los dos tiempos récord.",
+   "difficulty": 900,
+   "competencia": "argumentacion",
+   "contexto": "personal",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 27"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "expresiones algebraicas",
+   "content": "Un profesor de Matemáticas les pide a sus estudiantes solucionar la siguiente ecuación: $(x+2)(x+3)=5(x+3)$.\n\nMaría, Nelson y Óscar realizan, cada uno, los siguientes procedimientos:\n\n**María:** $x^2+5x+6=5x+15$; $x^2+6=15$; $x^2=15-6$; $x^2=9$; $x=\\pm 3$\n\n**Nelson:** $(x+2)(x+3)-5(x+3)=0$; $(x+3)[(x+2)-5]=0$; $(x+3)(x-3)=0$; $x^2-9=0$; $x^2=9$; $x=\\pm 3$\n\n**Óscar:** $x+2+x+3=5+x+3$; $2x+5=x+8$; $2x-x=8-5$; $x=3$\n\n¿Cuál(es) estudiante(s) desarrolló(aron) un procedimiento correcto para solucionar la ecuación?",
+   "options": [
+    "Solo Nelson y Óscar.",
+    "Solo María y Nelson.",
+    "Solamente Óscar.",
+    "Solamente María."
+   ],
+   "correct_option": "Solo María y Nelson.",
+   "difficulty": 1300,
+   "competencia": "argumentacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 31"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "propiedades de las operaciones y notación científica",
+   "content": "Una regla usada en física indica que, para aumentar **el nivel de intensidad** del sonido en 10 dB (dB es decibelios, la unidad de medida del nivel de intensidad del sonido), es necesario que **la intensidad medida** se multiplique por 10. Ramiro es el encargado de aumentar en 20 dB la medida del nivel de intensidad del sistema de sonido de un evento y, según su interpretación de la regla, multiplica por 20 la intensidad actual del sistema. ¿Es correcta su interpretación?",
+   "options": [
+    "No, porque la regla no considera aumentos de 20 dB, solamente de 10 dB; no hay consideraciones para aumentos mayores.",
+    "Sí, porque la regla presentada indica que para aumentar en $x$ unidades el nivel de la medida de intensidad se agrega $x$ a la intensidad.",
+    "No, porque aumentar 20 dB equivale a aumentar 10 dB dos veces, es decir, multiplicar por 10 la intensidad dos veces; en total, multiplicar por 100.",
+    "Sí, porque el resultado de multiplicar dos veces por 10 la intensidad es multiplicarla por 20; así, se ahorra un paso y obtiene el resultado correcto."
+   ],
+   "correct_option": "No, porque aumentar 20 dB equivale a aumentar 10 dB dos veces, es decir, multiplicar por 10 la intensidad dos veces; en total, multiplicar por 100.",
+   "difficulty": 1300,
+   "competencia": "argumentacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 34"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "fracciones, razones, decimales y porcentajes",
+   "content": "En una librería se ofrece un descuento del $10\\,\\%$ sobre el precio original de todos los libros impresos. Juan tiene un cupón de descuento adicional del $10\\,\\%$ sobre el precio de venta, el cual incluye el descuento inicial. Para saber cuánto debe pagar por un libro cuyo precio original es de 50 pesos, Juan efectúa el siguiente procedimiento:\n\n**Paso 1.** Multiplica el precio original del libro por 9.\n\n**Paso 2.** Divide el resultado del paso 1 entre 10.\n\n**Paso 3.** Multiplica el resultado del paso 2 por 10.\n\n**Paso 4.** Divide el resultado del paso 3 entre 100.\n\n¿En cuál paso del procedimiento hay un error?",
+   "options": [
+    "En el paso 1, porque el precio de venta es el $90\\,\\%$ del precio original, por tanto, debe multiplicarse por 90 y no por 9.",
+    "En el paso 3, porque el precio final es el $90\\,\\%$ del precio de venta, por tanto, debe multiplicarse por 90 y no por 10.",
+    "En el paso 2, porque para calcular el precio al aplicar un porcentaje de descuento es necesario dividir entre 100 y no entre 10.",
+    "En el paso 4, porque solo es necesario dividir una vez para calcular el precio final; es suficiente con la división del paso 2."
+   ],
+   "correct_option": "En el paso 3, porque el precio final es el $90\\,\\%$ del precio de venta, por tanto, debe multiplicarse por 90 y no por 10.",
+   "difficulty": 1250,
+   "competencia": "argumentacion",
+   "contexto": "personal",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 35"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "sucesiones y límites",
+   "content": "Se puede encontrar números racionales mayores que un número entero $k$, de manera que sean cada vez más cercanos a él, calculando $k+\\dfrac{1}{j}$ (con $j$ entero positivo). Cuanto más grande sea $j$, más cercano a $k$ será el racional construido. ¿Cuántos números racionales se pueden construir cercanos a $k$ y menores que $k+\\dfrac{1}{11}$?",
+   "options": [
+    "10, que es la cantidad de racionales menores que 11.",
+    "Una cantidad infinita, pues existen infinitos números enteros mayores que 11.",
+    "11, que es el número que equivale en este caso a $j$.",
+    "Uno, pues el racional más cercano a $k$ se halla con $j=10$, es decir, con $k+0{,}1$."
+   ],
+   "correct_option": "Una cantidad infinita, pues existen infinitos números enteros mayores que 11.",
+   "difficulty": 1450,
+   "competencia": "argumentacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 40"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "propiedades de las operaciones y notación científica",
+   "content": "En la figura se representa una cancha de fútbol de 100 metros de largo y 60 metros de ancho.\n\nUn arquitecto realiza una maqueta del diseño de la cancha, con medida de los lados cien veces menor que las medidas originales. ¿Cuál de los siguientes diseños representa correctamente las medidas de la maqueta?",
+   "options": [
+    "Largo $1\\times10^{-2}$ metros y ancho $6\\times10^{-2}$ metros.",
+    "Largo $1\\times10^{-2}$ centímetros y ancho $6\\times10^{-2}$ centímetros.",
+    "Largo $1\\times10^{2}$ metros y ancho $6\\times10^{1}$ metros.",
+    "Largo $1\\times10^{2}$ centímetros y ancho $6\\times10^{1}$ centímetros."
+   ],
+   "correct_option": "Largo $1\\times10^{2}$ centímetros y ancho $6\\times10^{1}$ centímetros.",
+   "difficulty": 1250,
+   "image": "algebra_calculo_03_19.png",
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 42"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "propiedades de las operaciones y notación científica",
+   "content": "La expresión $10^3=\\dfrac{I}{I_0}$ relaciona la sonoridad de un sonido de 30 decibeles con su intensidad ($I$) y la menor intensidad ($I_0$) que percibe el oído humano. ¿Cuántas veces es el valor de $I$ respecto a $I_0$?",
+   "options": [
+    "Una milésima.",
+    "Un tercio.",
+    "Tres veces.",
+    "Mil veces."
+   ],
+   "correct_option": "Mil veces.",
+   "difficulty": 1050,
+   "competencia": "interpretacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 47"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "expresiones algebraicas",
+   "content": "En determinada zona de una ciudad se construyen edificios de apartamentos en los que cada metro cuadrado tiene un costo de 800.000 pesos, y se asegura a los compradores que en esta zona anualmente, el metro cuadrado se valoriza un $5\\,\\%$ respecto al costo del año anterior. ¿Con cuál de las siguientes expresiones se representa el costo de un metro cuadrado en esa zona, transcurridos $n$ años?",
+   "options": [
+    "$800\\,000+5n$",
+    "$800\\,000\\,(5n)$",
+    "$800\\,000\\left(\\dfrac{5}{100}\\right)^{n}$",
+    "$800\\,000\\left(1+\\dfrac{5}{100}\\right)^{n}$"
+   ],
+   "correct_option": "$800\\,000\\left(1+\\dfrac{5}{100}\\right)^{n}$",
+   "difficulty": 1350,
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": false,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 49"
+  }
+ ]
+}

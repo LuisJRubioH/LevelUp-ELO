@@ -1,0 +1,117 @@
+{
+ "items": [
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "representación de datos en tablas y gráficas",
+   "content": "A la casa que comparten cinco jóvenes ha llegado la factura de cobro del servicio de energía correspondiente al consumo del mes de septiembre. Entre la información que aparece en la factura se encuentra la siguiente:\n\n| Concepto | Valor |\n|---|---|\n| consumo promedio últimos seis meses en kWh | 104 |\n| consumo en (kWh) | 110 |\n| valor (/kWh) | 175,0952 |\n| costo de consumo | 19 260 |\n| menos subsidio | −7 704 |\n| valor neto por consumo | 11 556 |\n| ajuste decena | 4 |\n| total a pagar | 11 560 |\n\nUno de los jóvenes ha decidido mostrar a sus compañeros la gráfica de barras de la figura con la información de la factura. Otro de los jóvenes, al analizar la gráfica, hace la observación de que no debe presentarse así, puesto que",
+   "options": [
+    "en la gráfica se relaciona correctamente la información de la factura, sin embargo para facilitar la lectura sería más conveniente organizar las barras por tamaño.",
+    "la gráfica está mal construida porque la barra que indica subsidio no debería corresponder a un valor negativo ya que es un ahorro y no un gasto.",
+    "no es posible relacionar todos los datos de la factura en una gráfica como esta, porque la escala numérica no puede asociarse a pesos y kWh simultáneamente.",
+    "no es posible que la gráfica sea correcta porque el total a pagar no puede ser menor que el costo del consumo."
+   ],
+   "correct_option": "no es posible relacionar todos los datos de la factura en una gráfica como esta, porque la escala numérica no puede asociarse a pesos y kWh simultáneamente.",
+   "difficulty": 1300,
+   "image": "estadistica_07_01.png",
+   "competencia": "argumentacion",
+   "contexto": "personal",
+   "generico": true,
+   "grupo": "estadistica_07_g04",
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2010, pregunta 17"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "promedio y rango",
+   "content": "A la casa que comparten cinco jóvenes ha llegado la factura de cobro del servicio de energía correspondiente al consumo del mes de septiembre. Entre la información que aparece en la factura se encuentra la siguiente:\n\n| Concepto | Valor |\n|---|---|\n| consumo promedio últimos seis meses en kWh | 104 |\n| consumo en (kWh) | 110 |\n| valor (/kWh) | 175,0952 |\n| costo de consumo | 19 260 |\n| menos subsidio | −7 704 |\n| valor neto por consumo | 11 556 |\n| ajuste decena | 4 |\n| total a pagar | 11 560 |\n\nLos jóvenes están preocupados porque el consumo promedio relacionado en la factura aumentó en 6 kWh respecto al relacionado en el mes de agosto. Discuten porque según ellos deben pagar 36 kWh más que en el mes de agosto. Esto no debería ser razón de discusión pues",
+   "options": [
+    "el aumento en el consumo realmente fue de 6 kWh respecto al mes de marzo.",
+    "el dato proporcionado corresponde a un promedio y por tanto no es posible comparar el consumo de septiembre con el de ninguno de los seis meses anteriores.",
+    "el consumo sí aumentó en 36 kWh, pero respecto al consumo de abril y no al de agosto.",
+    "el consumo sí aumentó en 36 kWh, pero respecto al consumo de marzo y no al de agosto."
+   ],
+   "correct_option": "el consumo sí aumentó en 36 kWh, pero respecto al consumo de marzo y no al de agosto.",
+   "difficulty": 1450,
+   "competencia": "argumentacion",
+   "contexto": "personal",
+   "generico": true,
+   "grupo": "estadistica_07_g04",
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2010, pregunta 18"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "representación de datos en tablas y gráficas",
+   "content": "Una empresa ha hecho un estudio para determinar qué tan conocido es el producto que ofrece. Para este estudio realizaron encuestas dividiendo la población encuestada en tres grupos. Los resultados fueron los siguientes:\n\n| Grupo | Total de personas encuestadas | Personas que conocen que existe el producto pero no lo usan | Personas que conocen y usan el producto |\n|---|---|---|---|\n| I | 200 | 110 | 70 |\n| II | 500 | 250 | 220 |\n| III | 150 | 120 | 20 |\n\nUna persona que lee esta información asegura que en el grupo III se conoce más el producto que en el grupo I. ¿Estaría usted de acuerdo con esto?",
+   "options": [
+    "No, porque la suma de la cantidad de personas que conocen que existe el producto y las que usan el producto es mayor en el grupo I que en el III.",
+    "Sí, porque la cantidad de personas que conocen que existe el producto pero no lo usan es mayor en el grupo III que en el grupo I.",
+    "No, porque la cantidad de personas que conocen el producto en el grupo I corresponde al 21 % del total, mientras que en el grupo III corresponde al 16 %.",
+    "Sí, porque la cantidad de personas que conocen el producto en el grupo III corresponde aproximadamente al 93 %, mientras que en el grupo I corresponde al 90 %."
+   ],
+   "correct_option": "Sí, porque la cantidad de personas que conocen el producto en el grupo III corresponde aproximadamente al 93 %, mientras que en el grupo I corresponde al 90 %.",
+   "difficulty": 1250,
+   "competencia": "argumentacion",
+   "contexto": "laboral",
+   "generico": true,
+   "grupo": "estadistica_07_g05",
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2010, pregunta 19"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "representación de datos en tablas y gráficas",
+   "content": "Una empresa ha hecho un estudio para determinar qué tan conocido es el producto que ofrece. Para este estudio realizaron encuestas dividiendo la población encuestada en tres grupos. Los resultados fueron los siguientes:\n\n| Grupo | Total de personas encuestadas | Personas que conocen que existe el producto pero no lo usan | Personas que conocen y usan el producto |\n|---|---|---|---|\n| I | 200 | 110 | 70 |\n| II | 500 | 250 | 220 |\n| III | 150 | 120 | 20 |\n\nSegún las expectativas de la empresa, se fijó que el producto permanecería en el mercado si el 60 % de la población hace uso de él. A partir de los resultados del estudio es más probable que",
+   "options": [
+    "el producto continúe en el mercado, porque en todos los grupos la cantidad de personas que no usan el producto es menor que la cantidad de los que lo usan.",
+    "el producto no continúe en el mercado, porque solo 31 de cada 85 personas encuestadas usan el producto.",
+    "el producto continúe en el mercado, porque solo 6 de cada 85 personas encuestadas no conocen el producto.",
+    "el producto no continúe en el mercado, porque el porcentaje de encuestados en el grupo III que usa el producto es aproximadamente el 2,3 % de los encuestados."
+   ],
+   "correct_option": "el producto no continúe en el mercado, porque solo 31 de cada 85 personas encuestadas usan el producto.",
+   "difficulty": 1300,
+   "competencia": "argumentacion",
+   "contexto": "laboral",
+   "generico": true,
+   "grupo": "estadistica_07_g05",
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2010, pregunta 20"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "combinaciones y permutaciones",
+   "content": "En una institución escolar, de un grupo de 10 estudiantes conformado por 6 hombres y 4 mujeres, se van a elegir por votación:\n\n- 1 personero\n- 1 representante al consejo directivo\n- 3 representantes al consejo estudiantil (para ocupar los cargos de presidente, secretario y tesorero)\n\nLa probabilidad de que los estudiantes elegidos sean 2 hombres y 3 mujeres es igual a la probabilidad de que los elegidos sean",
+   "options": [
+    "4 hombres y 1 mujer.",
+    "1 hombre y 4 mujeres.",
+    "3 hombres y 2 mujeres.",
+    "5 hombres y ninguna mujer."
+   ],
+   "correct_option": "4 hombres y 1 mujer.",
+   "difficulty": 1500,
+   "competencia": "argumentacion",
+   "contexto": "comunitario",
+   "generico": false,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2010, pregunta 22"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "promedio y rango",
+   "content": "Al realizar el diseño de un edificio, el arquitecto propone que el ascensor sea panorámico, es decir, que tenga total visibilidad hacia el exterior desde sus caras laterales, excepto la trasera. El ascensor mide 150 cm de ancho, 90 cm de fondo y 210 cm de alto.\n\nLa capacidad del ascensor que se construye es de 560 kilogramos (kg). Si lo usan simultáneamente 6 adultos y 4 niños y el peso promedio de los adultos es 70 kg, el peso promedio máximo de los niños para que no se supere la capacidad del ascensor es",
+   "options": [
+    "25 kg.",
+    "30 kg.",
+    "35 kg.",
+    "40 kg."
+   ],
+   "correct_option": "35 kg.",
+   "difficulty": 1050,
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2010, pregunta 23"
+  }
+ ]
+}

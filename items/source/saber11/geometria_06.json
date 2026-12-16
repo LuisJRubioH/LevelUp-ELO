@@ -1,0 +1,79 @@
+{
+ "items": [
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "teoremas de Pitágoras y Tales",
+   "content": "En el plano de tres lotes contiguos, $E$, $F$ y $G$, los frentes sobre la carrera primera miden 20 m, 50 m y 30 m, respectivamente. Las divisiones entre los lotes son segmentos paralelos y perpendiculares a la carrera primera. La suma de las medidas de los frentes sobre la carrera segunda es 120 m.\n\nLas medidas de los frentes de los lotes $E$, $F$, $G$ sobre la carrera segunda son, respectivamente,",
+   "options": [
+    "16 m, 41 m y 25 m.",
+    "24 m, 60 m y 36 m.",
+    "24 m, 64 m y 32 m.",
+    "40 m, 70 m y 50 m."
+   ],
+   "correct_option": "24 m, 60 m y 36 m.",
+   "difficulty": 1350,
+   "competencia": "formulacion",
+   "contexto": "comunitario",
+   "generico": false,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2012, pregunta 51"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "figuras planas y sus medidas",
+   "content": "La gráfica de la figura muestra una sección de una cancha de béisbol; los vértices del triángulo $ABC$ están determinados por el *home*, el montículo del lanzador y la intersección de la línea de grama y la línea de *foul*.\n\nEl ángulo $BAC$ mide $45^\\circ$ y el ángulo $CBA$ mide $105^\\circ$.\n\n- $A$: *home*.\n- $B$: montículo del lanzador.\n- $C$: intersección de la línea de grama con la línea de *foul*.\n\nLa medida del ángulo $ACB$ es",
+   "options": [
+    "$25^\\circ$.",
+    "$30^\\circ$.",
+    "$35^\\circ$.",
+    "$45^\\circ$."
+   ],
+   "correct_option": "$30^\\circ$.",
+   "difficulty": 1000,
+   "image": "geometria_06_02.png",
+   "competencia": "formulacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2012, pregunta 53"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "figuras planas y sus medidas",
+   "content": "La figura representa la vista frontal de una casa.\n\n$ADEC$ es un rectángulo, el ángulo $\\beta$ mide $120^\\circ$, y el ángulo $\\alpha$ mide $30^\\circ$ y es congruente con el ángulo $\\gamma$. El lado $AB$ mide 4 m.\n\nRecuerde: $\\operatorname{sen}30^\\circ=\\dfrac{1}{2}$, $\\cos30^\\circ=\\dfrac{\\sqrt{3}}{2}$, $\\operatorname{sen}120^\\circ=\\dfrac{\\sqrt{3}}{2}$, $\\cos120^\\circ=-\\dfrac{1}{2}$.\n\n¿Cuánto mide el ancho de la casa?",
+   "options": [
+    "2 m.",
+    "$2\\sqrt{3}$ m.",
+    "4 m.",
+    "$4\\sqrt{3}$ m."
+   ],
+   "correct_option": "$4\\sqrt{3}$ m.",
+   "difficulty": 1450,
+   "image": "geometria_06_03.png",
+   "competencia": "formulacion",
+   "contexto": "personal",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2012, pregunta 56"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "teoremas de Pitágoras y Tales",
+   "content": "Andrea construyó una cometa con cuatro triángulos de papel que cortó de dos rectángulos con las medidas que se señalan en los dibujos: un rectángulo de 40 cm por 30 cm, cuya diagonal mide 50 cm, del que salen los triángulos 1 y 2, y un rectángulo de 15 cm de alto cuya diagonal mide 25 cm, del que salen los triángulos 3 y 4. En la parte inferior de la figura se muestra la cometa armada.\n\nLa distancia entre los puntos $K$ y $S$ es",
+   "options": [
+    "40 cm.",
+    "55 cm.",
+    "60 cm.",
+    "75 cm."
+   ],
+   "correct_option": "60 cm.",
+   "difficulty": 1400,
+   "image": "geometria_06_04.png",
+   "competencia": "formulacion",
+   "contexto": "personal",
+   "generico": false,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2012, pregunta 58"
+  }
+ ]
+}

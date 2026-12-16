@@ -1,0 +1,60 @@
+{
+ "items": [
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "propiedades de las operaciones y notación científica",
+   "content": "Un sistema de transporte masivo tiene varias estaciones ($E1$, $E2$, …) sobre una avenida. En condiciones normales, entre dos estaciones consecutivas, un bus se demora 4 minutos y en cada parada, 30 segundos. En la figura, los círculos sombreados representan las paradas de cada ruta ($R1$, $R2$, …).\n\nUn usuario que desea ir de $E1$ a $E10$ en el menor tiempo, determinó, con base en la figura, que la ruta que más le convenía tomar era $R2$ y estimó el tiempo que tardaría viajando en el bus así:\n\nI. Contó la cantidad de tramos entre estaciones consecutivas que había en su recorrido: 10.\n\nII. Multiplicó el número obtenido en I (10) por la cantidad de minutos (4) que tardará entre dos estaciones consecutivas: 40 minutos.\n\nIII. Al resultado anterior le sumó 30 segundos por la parada que hará en $E6$: 40,5 minutos.\n\nEste procedimiento es incorrecto en el(los) paso(s)",
+   "options": [
+    "I solamente.",
+    "I y II solamente.",
+    "II solamente.",
+    "II y III solamente."
+   ],
+   "correct_option": "I solamente.",
+   "difficulty": 1300,
+   "image": "algebra_calculo_04_01.png",
+   "competencia": "argumentacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2021, pregunta 1"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "funciones y sus gráficas",
+   "content": "Un asteroide pasa cerca de un planeta y la fuerza gravitacional que este produce afecta la trayectoria del asteroide, de forma que se describe mediante una parábola. Un astrónomo conoce las coordenadas de dos puntos, $M$ y $N$, por los cuales pasó el asteroide y elaboró esta gráfica.\n\nSi se necesita hallar los valores $a$, $b$ y $c$ que describen la ecuación de la parábola $y=ax^2+bx+c$, ¿qué información adicional se debe conocer?",
+   "options": [
+    "La coordenada $x$ del vértice de la parábola.",
+    "Un tercer punto de la parábola que se describe.",
+    "Si la parábola abre hacia arriba o hacia abajo.",
+    "Las distancias entre el planeta y los puntos $M$ y $N$."
+   ],
+   "correct_option": "Un tercer punto de la parábola que se describe.",
+   "difficulty": 1350,
+   "image": "algebra_calculo_04_02.png",
+   "competencia": "argumentacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2021, pregunta 15"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "expresiones algebraicas",
+   "content": "En un juego, el animador elige tres números positivos, $X$, $Z$ y $W$, y una vez elegidos debe proveerles a los participantes información que permita hallar los números, declarando ganador al jugador que primero los encuentre. En una ocasión, el animador les suministró como pistas a los participantes los valores $R=XZ$, $S=XW$ y $T=ZW$, información suficiente para hallar los valores de $X$, $Z$ y $W$. Una de las jugadoras quiere hallar $X$ primero; la forma de hallarlo es resolviendo",
+   "options": [
+    "$R+S$",
+    "$\\sqrt{RST}$",
+    "$\\dfrac{R+S-T}{2}$",
+    "$\\sqrt{\\dfrac{RS}{T}}$"
+   ],
+   "correct_option": "$\\sqrt{\\dfrac{RS}{T}}$",
+   "difficulty": 1500,
+   "competencia": "formulacion",
+   "contexto": "personal",
+   "generico": false,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2021, pregunta 17"
+  }
+ ]
+}

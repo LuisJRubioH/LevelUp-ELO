@@ -1,0 +1,247 @@
+{
+ "items": [
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "congruencia y semejanza",
+   "content": "La figura muestra el portalápices de Eliécer. Él sabe que es posible colocar un caucho de 18 cm de perímetro alrededor de la base sin estirarlo, pero a medida que sube el caucho por el portalápices, este se estira hasta que, en la boca del portalápices, su perímetro es 24 cm.\n\nEl portalápices tiene base y boca cuadrada, por lo cual Eliécer afirma: «Como los perímetros de la base y la boca del portalápices están en relación $\\dfrac{18}{24}=\\dfrac{3}{4}$, el área de la base debe ser también tres cuartas partes del área de la boca del portalápices». ¿Es verdadera esta afirmación?",
+   "options": [
+    "No, porque la medición se realiza con el mismo caucho y, por tanto, las áreas de la base y la boca deben ser iguales.",
+    "Sí, porque el caucho se estira dependiendo del área que encierre, por lo que las relaciones de las áreas y los perímetros son iguales.",
+    "No, porque la relación obtenida se cumple para las longitudes de los lados, pero al calcular las áreas, la razón obtenida se eleva al cuadrado.",
+    "Sí, porque como las figuras son semejantes, todas sus medidas deben tener la misma razón que los perímetros."
+   ],
+   "correct_option": "No, porque la relación obtenida se cumple para las longitudes de los lados, pero al calcular las áreas, la razón obtenida se eleva al cuadrado.",
+   "difficulty": 1350,
+   "image": "geometria_03_01.png",
+   "competencia": "argumentacion",
+   "contexto": "personal",
+   "generico": false,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 7"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "figuras planas y sus medidas",
+   "content": "Si en un rectángulo se aumenta la longitud de uno de sus lados en $100\\,\\%$, ¿qué se puede concluir de su área?",
+   "options": [
+    "Aumenta en un $50\\,\\%$.",
+    "Se duplica.",
+    "No cambia.",
+    "Aumenta en 100 unidades."
+   ],
+   "correct_option": "Se duplica.",
+   "difficulty": 950,
+   "competencia": "interpretacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 14"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "paralelismo y perpendicularidad",
+   "content": "Las sombras proyectadas por dos postes paralelos de 10 metros y 5 metros se muestran en la figura.\n\nEl ángulo entre la acera horizontal y la sombra del poste 1 es $\\alpha=30^\\circ$.\n\nDe acuerdo con esto, se puede afirmar que el ángulo entre la acera horizontal y la sombra del poste 2 es",
+   "options": [
+    "$\\beta=5^\\circ$.",
+    "$\\beta=15^\\circ$.",
+    "$\\beta=30^\\circ$.",
+    "$\\beta=60^\\circ$."
+   ],
+   "correct_option": "$\\beta=30^\\circ$.",
+   "difficulty": 1150,
+   "image": "geometria_03_03.png",
+   "competencia": "interpretacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 15"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "sólidos y sus medidas",
+   "content": "La longitud de las aristas de la caja de la figura son $l$, $a$ y $h$.\n\n¿Cuál de las siguientes expresiones determina la longitud total de las aristas de la caja?",
+   "options": [
+    "$lah$",
+    "$4lah$",
+    "$l+a+h$",
+    "$4l+4a+4h$"
+   ],
+   "correct_option": "$4l+4a+4h$",
+   "difficulty": 1000,
+   "image": "geometria_03_04.png",
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 17"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "figuras planas y sus medidas",
+   "content": "Un barco navega entre dos faros, ubicados en la parte inferior de la figura.\n\nEn el instante en que el ángulo formado entre el barco, el faro superior y cualquiera de los otros faros es de $45^\\circ$, ¿cuál es la distancia $x$ entre el faro superior y el barco?",
+   "options": [
+    "$x=\\dfrac{2\\operatorname{sen}(30^\\circ)}{\\operatorname{sen}(45^\\circ)}$",
+    "$x=\\dfrac{2\\operatorname{sen}(60^\\circ)}{\\operatorname{sen}(45^\\circ)}$",
+    "$x=\\dfrac{\\operatorname{sen}(60^\\circ)}{\\operatorname{sen}(75^\\circ)}$",
+    "$x=\\dfrac{\\operatorname{sen}(30^\\circ)}{\\operatorname{sen}(60^\\circ)}$"
+   ],
+   "correct_option": "$x=\\dfrac{\\operatorname{sen}(60^\\circ)}{\\operatorname{sen}(75^\\circ)}$",
+   "difficulty": 1500,
+   "image": "geometria_03_05.png",
+   "competencia": "formulacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 18"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "figuras planas y sus medidas",
+   "content": "La línea punteada en la figura muestra un corte realizado a un triángulo. El corte es paralelo a la base y corta por la mitad a la altura, $h$, que es perpendicular a la base.\n\nPara realizar el corte, se determinó la altura del triángulo usando la fórmula $\\operatorname{sen}(45^\\circ)=\\dfrac{h}{120}$; luego se dividió $h$ entre dos. Realizando este procedimiento, y teniendo en cuenta que $\\operatorname{sen}(45^\\circ)=\\dfrac{\\sqrt{2}}{2}\\approx 0{,}71$, ¿cuál fue, aproximadamente, la distancia a la que se cortó la altura del triángulo?",
+   "options": [
+    "85 cm.",
+    "60 cm.",
+    "42 cm.",
+    "30 cm."
+   ],
+   "correct_option": "42 cm.",
+   "difficulty": 1150,
+   "image": "geometria_03_06.png",
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 22"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "figuras planas y sus medidas",
+   "content": "Un cartabón es una plantilla que se utiliza en dibujo técnico y que tiene forma de triángulo rectángulo escaleno, de modo que su hipotenusa mide el doble del cateto de menor longitud.\n\nRecuerde que: $\\operatorname{sen}30^\\circ=\\dfrac{1}{2}$; $\\operatorname{sen}60^\\circ=\\dfrac{\\sqrt{3}}{2}$; $\\cos 30^\\circ=\\dfrac{\\sqrt{3}}{2}$; $\\cos 60^\\circ=\\dfrac{1}{2}$; $\\tan 30^\\circ=\\dfrac{1}{\\sqrt{3}}$; $\\tan 60^\\circ=\\sqrt{3}$.\n\nSi el cateto más largo de un cartabón mide 32 centímetros, como muestra la figura, ¿cuál de las siguientes medidas corresponde a su cateto menor?",
+   "options": [
+    "16 cm.",
+    "$\\dfrac{32}{\\sqrt{3}}$ cm.",
+    "27 cm.",
+    "$\\dfrac{64}{\\sqrt{3}}$ cm."
+   ],
+   "correct_option": "$\\dfrac{32}{\\sqrt{3}}$ cm.",
+   "difficulty": 1300,
+   "image": "geometria_03_07.png",
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 23"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "teoremas de Pitágoras y Tales",
+   "content": "Para fijar un aviso publicitario se coloca sobre un muro una escalera a 12 metros del suelo como se muestra en las siguientes figuras. Observa.\n\n¿Cuál es el coseno del ángulo $\\theta$ que forman el suelo y la escalera?",
+   "options": [
+    "$\\dfrac{12}{13}$",
+    "$\\dfrac{12}{5}$",
+    "$\\dfrac{5}{13}$",
+    "$\\dfrac{13}{5}$"
+   ],
+   "correct_option": "$\\dfrac{5}{13}$",
+   "difficulty": 1000,
+   "image": "geometria_03_08.png",
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": false,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 29"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "coordenadas cartesianas",
+   "content": "Un *trapecio isósceles* es un trapecio cuyos lados no paralelos son congruentes.\n\nEn un plano cartesiano se dibuja un trapecio isósceles de modo que el eje $y$ divide al trapecio en dos figuras iguales.\n\nSi las coordenadas de dos de los vértices del trapecio son $(-4,\\,2)$ y $(-2,\\,8)$, ¿cuáles son las coordenadas de los otros dos vértices?",
+   "options": [
+    "$(8,\\,2)$ y $(2,\\,4)$.",
+    "$(2,\\,8)$ y $(4,\\,2)$.",
+    "$(-2,\\,-4)$ y $(-8,\\,-2)$.",
+    "$(-4,\\,-2)$ y $(-2,\\,-8)$."
+   ],
+   "correct_option": "$(2,\\,8)$ y $(4,\\,2)$.",
+   "difficulty": 1150,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 32"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "figuras planas y sus medidas",
+   "content": "Sobre una circunferencia de centro $O$ se localizan dos puntos $P$ y $P'$ diferentes.\n\nDe las siguientes, ¿cuál figura **NO** puede resultar al unir entre sí los tres puntos $P$, $P'$ y $O$?",
+   "options": [
+    "Un triángulo isósceles.",
+    "Un radio de la circunferencia.",
+    "Un triángulo equilátero.",
+    "Un diámetro de la circunferencia."
+   ],
+   "correct_option": "Un radio de la circunferencia.",
+   "difficulty": 1200,
+   "competencia": "argumentacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 37"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "desigualdad triangular",
+   "content": "Un terreno con forma triangular se debe encerrar, cumpliendo con los siguientes requerimientos:\n\n**Requerimiento 1.** Uno de sus ángulos interiores debe ser de $90^\\circ$.\n\n**Requerimiento 2.** Dos lados deben medir 7 metros y el otro debe medir 18 metros.\n\n**Requerimiento 3.** Uno de sus ángulos interiores debe ser menor que $45^\\circ$.\n\n**Requerimiento 4.** La suma de sus ángulos interiores debe ser de $180^\\circ$.\n\n¿Cuál de los requerimientos es **imposible** de cumplir?",
+   "options": [
+    "Requerimiento 1.",
+    "Requerimiento 2.",
+    "Requerimiento 3.",
+    "Requerimiento 4."
+   ],
+   "correct_option": "Requerimiento 2.",
+   "difficulty": 1150,
+   "competencia": "argumentacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 41"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "figuras planas y sus medidas",
+   "content": "En un parque hay una rueda giratoria de 3 m de radio. La rueda está diseñada para 10 personas, cada una en un sector circular de igual área, como muestra la figura.\n\nPara determinar el área que le corresponde a cada persona, se divide $2\\pi$ entre 10 lo que determina el ángulo $\\theta$ de cada sector y se usa la fórmula del área de un sector circular $S$:\n\n$$S=r^2\\,\\dfrac{\\theta}{2}$$\n\ndonde $r$ es el radio de la circunferencia.\n\nUtilizando una aproximación de $\\pi=3$, ¿cuál es el área aproximada que le corresponde a cada persona?",
+   "options": [
+    "$3{,}6\\ \\text{m}^2$",
+    "$2{,}7\\ \\text{m}^2$",
+    "$9{,}0\\ \\text{m}^2$",
+    "$1{,}8\\ \\text{m}^2$"
+   ],
+   "correct_option": "$2{,}7\\ \\text{m}^2$",
+   "difficulty": 1250,
+   "image": "geometria_03_12.png",
+   "competencia": "formulacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 44"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "sólidos y sus medidas",
+   "content": "Alfonso tiene tres empaques para almacenar dulces. Los empaques y las medidas de estos se muestran en la figura.\n\n1. Un cilindro cuya altura es $h=2$, y el radio de la base mide $r=\\left(\\dfrac{3}{2}\\right)$.\n2. Una caja de base cuadrada, cuya altura es $h=2$ y el lado de la base mide $L=\\left(\\dfrac{3}{2}\\right)$.\n3. Una esfera con radio $r=\\left(\\dfrac{3}{2}\\right)$.\n\n¿Cuál de las siguientes afirmaciones es verdadera respecto al volumen de los tres empaques?",
+   "options": [
+    "El volumen del cilindro es mayor que el volumen de la caja; además, el volumen de la esfera es igual que el volumen del cilindro.",
+    "El volumen del cilindro es igual que el volumen de la caja; además, el volumen de la esfera es mayor que el volumen del cilindro.",
+    "El volumen del cilindro es menor que el volumen de la caja; además, el volumen de la esfera es igual que el volumen del cilindro.",
+    "El volumen del cilindro es mayor que el volumen de la caja; además, el volumen de la esfera es mayor que el volumen del cilindro."
+   ],
+   "correct_option": "El volumen del cilindro es mayor que el volumen de la caja; además, el volumen de la esfera es igual que el volumen del cilindro.",
+   "difficulty": 1400,
+   "image": "geometria_03_13.png",
+   "competencia": "argumentacion",
+   "contexto": "personal",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2026, pregunta 50"
+  }
+ ]
+}

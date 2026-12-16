@@ -804,6 +804,796 @@
         ]
     },
     {
+        "id": "S11-7c099e5a2c",
+        "content": "Una persona que vive en Colombia tiene inversiones en dólares en Estados Unidos, y sabe que la tasa de cambio del dólar respecto al peso colombiano se mantendrá constante este mes, siendo 1 dólar equivalente a 4.000 pesos colombianos y que su inversión, en dólares, le dará ganancias del $3\\,\\%$ en el mismo periodo. Un amigo le asegura que en pesos sus ganancias también serán del $3\\,\\%$.\n\n¿La afirmación de su amigo es correcta?",
+        "difficulty": 1250,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "Sí, porque, sin importar las variaciones en la tasa de cambio, la proporción en que aumenta la inversión en dólares es la misma que en pesos.",
+            "No, porque debería conocerse el valor exacto de la inversión para poder calcular la cantidad de dinero que ganará.",
+            "Sí, porque el $3\\,\\%$ representa una proporción fija en cualquiera de las dos monedas, puesto que la tasa de cambio permanecerá constante.",
+            "No, porque el $3\\,\\%$ representa un incremento, que será mayor en pesos colombianos, pues en esta moneda cada dólar representa un valor 4.000 veces mayor."
+        ],
+        "correct_option": "Sí, porque el $3\\,\\%$ representa una proporción fija en cualquiera de las dos monedas, puesto que la tasa de cambio permanecerá constante.",
+        "tags": [
+            "Argumentación",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-24e29d254d",
+        "content": "Las directivas de un colegio tienen que organizar un viaje a un museo con 140 estudiantes, quienes deben dividirse en 3 grupos. Cada grupo irá en una franja diferente, pero el costo total de las entradas se asumirá equitativamente por los estudiantes. En la tabla se muestran los horarios disponibles, la máxima cantidad de estudiantes y los precios respectivos de cada horario.\n\n| Franja | Horario | Cantidad máxima de estudiantes | Precio entrada por estudiante |\n|---|---|---|---|\n| 1 | 8:00 - 10:00 | 50 | 35.000 pesos |\n| 2 | 10:00 - 12:00 | 40 | 40.000 pesos |\n| 3 | 12:00 - 14:00 | 30 | 50.000 pesos |\n| 4 | 14:00 - 16:00 | 60 | 45.000 pesos |\n\nCon el fin de que todos los estudiantes asistan y paguen el menor precio, las directivas eligieron las franjas 1, 3 y 4. ¿Esta elección garantiza que asistan todos los estudiantes al menor precio posible?",
+        "difficulty": 1200,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "propiedades de las operaciones y notación científica",
+        "options": [
+            "Sí, porque esas franjas suman exactamente 140 estudiantes.",
+            "No, porque es posible obtener un precio menor eligiendo la franja 2 en lugar de la franja 3.",
+            "Sí, porque se incluyó la franja 1 que es la de menor precio por estudiante.",
+            "No, porque en la franja 3 la cantidad máxima de estudiantes es 30."
+        ],
+        "correct_option": "No, porque es posible obtener un precio menor eligiendo la franja 2 en lugar de la franja 3.",
+        "tags": [
+            "Argumentación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-31caf7ac11",
+        "content": "Para capacitar en informática básica a los trabajadores de algunas dependencias de una empresa, se contrata una institución que ofrece un plan educativo de 4 módulos (ver tabla).\n\n| Módulo | Nombre del módulo | Intensidad horaria | Valor por hora |\n|---|---|---|---|\n| I | Fundamentación | 40 h | 35.000 pesos |\n| II | Procesador de texto | 30 h | 30.000 pesos |\n| III | Hoja de cálculo | 40 h | 40.000 pesos |\n| IV | Presentación con diapositivas | 10 h | 45.000 pesos |\n\nLa capacitación de cada módulo se hace con cursos de mínimo 20 y máximo 30 personas, de la misma dependencia.\n\nLa empresa pagará 4.200.000 pesos por capacitar a los trabajadores de la dependencia «Insumos» en el módulo I, ¿cuántos empleados tiene esta dependencia?",
+        "difficulty": 1150,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "propiedades de las operaciones y notación científica",
+        "options": [
+            "Entre 20 y 30 trabajadores.",
+            "Entre 41 y 60 trabajadores.",
+            "Entre 61 y 90 trabajadores.",
+            "Entre 80 y 120 trabajadores."
+        ],
+        "correct_option": "Entre 61 y 90 trabajadores.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-23258878d3",
+        "content": "Para capacitar en informática básica a los trabajadores de algunas dependencias de una empresa, se contrata una institución que ofrece un plan educativo de 4 módulos (ver tabla).\n\n| Módulo | Nombre del módulo | Intensidad horaria | Valor por hora |\n|---|---|---|---|\n| I | Fundamentación | 40 h | 35.000 pesos |\n| II | Procesador de texto | 30 h | 30.000 pesos |\n| III | Hoja de cálculo | 40 h | 40.000 pesos |\n| IV | Presentación con diapositivas | 10 h | 45.000 pesos |\n\nLa capacitación de cada módulo se hace con cursos de mínimo 20 y máximo 30 personas, de la misma dependencia.\n\nSi se les cobrara a los 50 trabajadores de la dependencia «Recursos Humanos» la capacitación del módulo II, y todos pagaran el mismo valor, ¿cuánto debería pagar cada uno por esa capacitación?",
+        "difficulty": 1150,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "propiedades de las operaciones y notación científica",
+        "options": [
+            "18.000 pesos",
+            "36.000 pesos",
+            "450.000 pesos",
+            "900.000 pesos"
+        ],
+        "correct_option": "36.000 pesos",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-6fde03f570",
+        "content": "Para capacitar en informática básica a los trabajadores de algunas dependencias de una empresa, se contrata una institución que ofrece un plan educativo de 4 módulos (ver tabla).\n\n| Módulo | Nombre del módulo | Intensidad horaria | Valor por hora |\n|---|---|---|---|\n| I | Fundamentación | 40 h | 35.000 pesos |\n| II | Procesador de texto | 30 h | 30.000 pesos |\n| III | Hoja de cálculo | 40 h | 40.000 pesos |\n| IV | Presentación con diapositivas | 10 h | 45.000 pesos |\n\nLa capacitación de cada módulo se hace con cursos de mínimo 20 y máximo 30 personas, de la misma dependencia.\n\nLa empresa paga 900.000 pesos por la capacitación de los 40 funcionarios de la dependencia «Importaciones». De acuerdo con el valor pagado, ¿cuál de los siguientes módulos corresponde al tomado por la dependencia «Importaciones»?",
+        "difficulty": 1100,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "propiedades de las operaciones y notación científica",
+        "options": [
+            "I.",
+            "II.",
+            "III.",
+            "IV."
+        ],
+        "correct_option": "IV.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-f1544c9d96",
+        "content": "Un grupo de montañistas sabe que cada vez que aumenta la altitud en 100 m, la temperatura disminuye en $1\\,^\\circ\\mathrm{C}$. Si el grupo se encuentra a una altitud de 1.000 m, donde la temperatura es de $20\\,^\\circ\\mathrm{C}$, ¿cuál de las siguientes expresiones les permite determinar la temperatura que habrá cuando se encuentren a 4.000 m de altitud?",
+        "difficulty": 1200,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "$\\text{Temperatura}=\\left(\\dfrac{\\text{Altitud}}{100}\\right)+10$",
+            "$\\text{Temperatura}=-\\,\\text{Altitud}\\times 100+30$",
+            "$\\text{Temperatura}=-\\left(\\dfrac{\\text{Altitud}}{100}\\right)+30$",
+            "$\\text{Temperatura}=\\text{Altitud}\\times 100+10$"
+        ],
+        "correct_option": "$\\text{Temperatura}=-\\left(\\dfrac{\\text{Altitud}}{100}\\right)+30$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-40ca91fd9b",
+        "content": "Para transportar mango y banano desde un pueblo cercano a dos ciudades, $W$ y $Z$, un comerciante utiliza tres (3) camiones con capacidad de 5 toneladas cada uno; por cada camión contrata dos trabajadores en cada viaje. El comerciante compra a 400.000 pesos la tonelada de banano y a 500.000 pesos la de mango. En la tabla se muestra el precio de venta por tonelada de cada producto y los gastos de transporte y de trabajadores para cada ciudad.\n\n| Ciudad | Precio de venta tonelada de banano | Precio de venta tonelada de mango | Costo transporte por camión | Pago por trabajador por viaje |\n|---|---|---|---|---|\n| $W$ | 1.000.000 pesos | 1.300.000 pesos | 150.000 pesos | 180.000 pesos |\n| $Z$ | 1.200.000 pesos | 1.350.000 pesos | 180.000 pesos | 200.000 pesos |\n\nUna persona afirma que para el comerciante es más rentable vender 6 toneladas de mango en la ciudad $Z$ que en la ciudad $W$.\n\n¿Por qué la afirmación de esta persona es correcta?",
+        "difficulty": 1300,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "propiedades de las operaciones y notación científica",
+        "options": [
+            "Porque el dinero recibido en la venta del producto en la ciudad $Z$ es mayor que el recibido en la ciudad $W$.",
+            "Porque la diferencia entre el precio de venta por tonelada es mayor que la diferencia entre el costo de transporte por camión.",
+            "Porque la diferencia entre las ventas totales en cada ciudad es mayor que la diferencia entre los gastos totales.",
+            "Porque el dinero total gastado en empleados y transporte es mayor en la ciudad $W$ que en la ciudad $Z$."
+        ],
+        "correct_option": "Porque la diferencia entre las ventas totales en cada ciudad es mayor que la diferencia entre los gastos totales.",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-f34e093c37",
+        "content": "Para transportar mango y banano desde un pueblo cercano a dos ciudades, $W$ y $Z$, un comerciante utiliza tres (3) camiones con capacidad de 5 toneladas cada uno; por cada camión contrata dos trabajadores en cada viaje. El comerciante compra a 400.000 pesos la tonelada de banano y a 500.000 pesos la de mango. En la tabla se muestra el precio de venta por tonelada de cada producto y los gastos de transporte y de trabajadores para cada ciudad.\n\n| Ciudad | Precio de venta tonelada de banano | Precio de venta tonelada de mango | Costo transporte por camión | Pago por trabajador por viaje |\n|---|---|---|---|---|\n| $W$ | 1.000.000 pesos | 1.300.000 pesos | 150.000 pesos | 180.000 pesos |\n| $Z$ | 1.200.000 pesos | 1.350.000 pesos | 180.000 pesos | 200.000 pesos |\n\nLos tres (3) camiones se cargan con 5 toneladas de banano cada uno para venderse en la ciudad $W$. El comerciante necesita conocer la ganancia al hacer este negocio, ejecutando el siguiente procedimiento:\n\n**Paso 1.** Halla el número de toneladas de banano que hay en los 3 camiones.\n\n**Paso 2.** Halla la diferencia entre el precio de venta de una tonelada de banano en la ciudad $W$ y el precio de compra.\n\n**Paso 3.** Multiplica los valores hallados en los pasos 1 y 2.\n\n**Paso 4.** Encuentra los costos totales de transporte y le suma el pago total de los trabajadores en los tres viajes.\n\n**Paso 5.** Halla la diferencia entre el valor obtenido en el paso 3 y el paso 4.\n\n¿Cuál es la ganancia que obtiene el comerciante?",
+        "difficulty": 1050,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "propiedades de las operaciones y notación científica",
+        "options": [
+            "5.670.000 pesos",
+            "5.970.000 pesos",
+            "7.470.000 pesos",
+            "8.010.000 pesos"
+        ],
+        "correct_option": "7.470.000 pesos",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-f121831879",
+        "content": "Para transportar mango y banano desde un pueblo cercano a dos ciudades, $W$ y $Z$, un comerciante utiliza tres (3) camiones con capacidad de 5 toneladas cada uno; por cada camión contrata dos trabajadores en cada viaje. El comerciante compra a 400.000 pesos la tonelada de banano y a 500.000 pesos la de mango. En la tabla se muestra el precio de venta por tonelada de cada producto y los gastos de transporte y de trabajadores para cada ciudad.\n\n| Ciudad | Precio de venta tonelada de banano | Precio de venta tonelada de mango | Costo transporte por camión | Pago por trabajador por viaje |\n|---|---|---|---|---|\n| $W$ | 1.000.000 pesos | 1.300.000 pesos | 150.000 pesos | 180.000 pesos |\n| $Z$ | 1.200.000 pesos | 1.350.000 pesos | 180.000 pesos | 200.000 pesos |\n\nPara diciembre, el comerciante decidió que por cada 5 toneladas del producto transportado en camión y vendido en alguna de las ciudades, cada uno de los dos empleados necesarios por camión recibirá un bono de $0{,}3\\,\\%$ del dinero recibido en la venta de esas 5 toneladas. En ese mes, dos empleados transportaron y vendieron 47 toneladas de mango a la ciudad $W$. Para hallar el bono recibido por cada uno de ellos, se ejecutó el siguiente procedimiento:\n\n**Paso 1.** Se dividió el número de toneladas vendidas entre 5 y se halló su residuo.\n\n**Paso 2.** Se restó del número de toneladas vendidas, el valor obtenido en el paso 1.\n\n**Paso 3.** Se multiplicó el valor obtenido en el paso 2 por el valor de venta de la tonelada del producto.\n\n**Paso 4.** Al valor obtenido en el paso 3, se le sacó el $0{,}3\\,\\%$.\n\n¿De qué valor fue, aproximadamente, el bono recibido por cada empleado?",
+        "difficulty": 1300,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "526.000 pesos.",
+            "175.000 pesos.",
+            "148.000 pesos.",
+            "87.000 pesos."
+        ],
+        "correct_option": "175.000 pesos.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-9953b3b0e4",
+        "content": "Para transportar mango y banano desde un pueblo cercano a dos ciudades, $W$ y $Z$, un comerciante utiliza tres (3) camiones con capacidad de 5 toneladas cada uno; por cada camión contrata dos trabajadores en cada viaje. El comerciante compra a 400.000 pesos la tonelada de banano y a 500.000 pesos la de mango. En la tabla se muestra el precio de venta por tonelada de cada producto y los gastos de transporte y de trabajadores para cada ciudad.\n\n| Ciudad | Precio de venta tonelada de banano | Precio de venta tonelada de mango | Costo transporte por camión | Pago por trabajador por viaje |\n|---|---|---|---|---|\n| $W$ | 1.000.000 pesos | 1.300.000 pesos | 150.000 pesos | 180.000 pesos |\n| $Z$ | 1.200.000 pesos | 1.350.000 pesos | 180.000 pesos | 200.000 pesos |\n\nDurante enero, el comerciante vendió 100 toneladas de mango y 50 de banano, y contrató 10 trabajadores. ¿Qué se puede determinar con esta información?",
+        "difficulty": 1200,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "propiedades de las operaciones y notación científica",
+        "options": [
+            "La ganancia de los productores.",
+            "El pago que recibirá cada trabajador en enero.",
+            "Los costos totales del comerciante.",
+            "El número mínimo de viajes que se realizaron desde el pueblo."
+        ],
+        "correct_option": "El número mínimo de viajes que se realizaron desde el pueblo.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-dfdbe72ad9",
+        "content": "En una feria robótica, el robot $P$ y el robot $Q$ disputan un juego de tenis de mesa. En el momento que el marcador se encuentra 7 a 2 a favor del robot $P$, estos se reprograman de tal forma que por cada 2 puntos que anota el robot $P$, el robot $Q$ anota 3. ¿Cuál de las siguientes ecuaciones permite determinar cuándo igualará en puntos el robot $Q$ al robot $P$?",
+        "difficulty": 1250,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "$\\dfrac{3}{2}x=0$. Donde $x$ es la cantidad de puntos que anotará $P$.",
+            "$7+x=\\dfrac{3}{2}x+2$. Donde $x$ es la cantidad de puntos que anotará $P$.",
+            "$7+3x=2+2y$. Donde $x$ es la cantidad de puntos que anotará $P$, y $y$ es la cantidad de puntos que anotará $Q$.",
+            "$x+y=7+2$. Donde $x$ es la cantidad de puntos que anotará $P$, y $y$ es la cantidad de puntos que anotará $Q$."
+        ],
+        "correct_option": "$7+x=\\dfrac{3}{2}x+2$. Donde $x$ es la cantidad de puntos que anotará $P$.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-f537d80384",
+        "content": "La tabla presenta la información sobre el gasto en publicidad y las ganancias de una empresa durante los años 2020 a 2022 (datos en millones de pesos).\n\n| Año | Gasto en publicidad | Ganancia obtenida |\n|---|---|---|\n| 2020 | 200 | 8.000 |\n| 2021 | 280 | 10.400 |\n| 2022 | 250 | 9.500 |\n\n¿Cuál es la función que representa la ganancia obtenida $G$, en millones de pesos, en función del gasto en publicidad $p$?",
+        "difficulty": 1150,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "$G(p)=30p+2\\,000$",
+            "$G(p)=10p$",
+            "$G(p)=40p$",
+            "$G(p)=40p-800$"
+        ],
+        "correct_option": "$G(p)=30p+2\\,000$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-857b832573",
+        "content": "En una tienda se venden mesas a 40.000 pesos y sillas a 20.000. pesos El dueño de la tienda olvidó registrar la cantidad total de mesas y sillas que se vendieron, pero sabe que los ingresos por ventas del mes fueron de 1.400.000 pesos y que se vendieron 3 veces más sillas que mesas. Para determinar la cantidad vendida de cada artículo, siendo $M$ la cantidad de mesas y $S$ la de sillas vendidas, representó la información con las siguientes ecuaciones:\n\n**Ecuación 1.** $40\\,000M+20\\,000S=1\\,400\\,000$\n\n**Ecuación 2.** $M=3S$\n\n¿Las ecuaciones representan correctamente la situación?",
+        "difficulty": 1100,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "No, porque aunque la ecuación 1 relaciona cada precio con la variable adecuada de forma correcta, la ecuación 2 significa que se venden 3 veces más mesas que sillas.",
+            "Sí, porque la ecuación 1 relaciona cada precio con la variable adecuada y la ecuación 2 tiene en cuenta que la cantidad de sillas es 3 veces mayor que la de mesas.",
+            "No, porque aunque la ecuación 2 tiene en cuenta que la cantidad de sillas es 3 veces mayor que la de mesas, en la ecuación 1 los precios deberían estar dividiendo y no multiplicando.",
+            "Sí, porque al solucionar las dos ecuaciones se obtiene un número entero, lo cual es consistente con las condiciones iniciales del problema."
+        ],
+        "correct_option": "No, porque aunque la ecuación 1 relaciona cada precio con la variable adecuada de forma correcta, la ecuación 2 significa que se venden 3 veces más mesas que sillas.",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-3c1395158e",
+        "content": "Una prueba atlética tiene un récord mundial de 10,49 segundos y un récord olímpico de 10,50 segundos. ¿Es posible que un atleta registre un tiempo, en el mismo tipo de prueba, que rompa el récord olímpico pero no el mundial?",
+        "difficulty": 900,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "propiedades de las operaciones y notación científica",
+        "options": [
+            "Sí, porque puede registrar, por ejemplo, un tiempo de 10,497 segundos, que está entre los dos tiempos récord.",
+            "Sí, porque puede registrar un tiempo menor que 10,4 y marcaría un nuevo récord.",
+            "No, porque no existe un registro posible entre los dos tiempos récord.",
+            "No, porque cualquier registro menor que el récord olímpico va a ser menor que el récord mundial."
+        ],
+        "correct_option": "Sí, porque puede registrar, por ejemplo, un tiempo de 10,497 segundos, que está entre los dos tiempos récord.",
+        "tags": [
+            "Argumentación",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-c95f3af9da",
+        "content": "Un profesor de Matemáticas les pide a sus estudiantes solucionar la siguiente ecuación: $(x+2)(x+3)=5(x+3)$.\n\nMaría, Nelson y Óscar realizan, cada uno, los siguientes procedimientos:\n\n**María:** $x^2+5x+6=5x+15$; $x^2+6=15$; $x^2=15-6$; $x^2=9$; $x=\\pm 3$\n\n**Nelson:** $(x+2)(x+3)-5(x+3)=0$; $(x+3)[(x+2)-5]=0$; $(x+3)(x-3)=0$; $x^2-9=0$; $x^2=9$; $x=\\pm 3$\n\n**Óscar:** $x+2+x+3=5+x+3$; $2x+5=x+8$; $2x-x=8-5$; $x=3$\n\n¿Cuál(es) estudiante(s) desarrolló(aron) un procedimiento correcto para solucionar la ecuación?",
+        "difficulty": 1300,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "Solo Nelson y Óscar.",
+            "Solo María y Nelson.",
+            "Solamente Óscar.",
+            "Solamente María."
+        ],
+        "correct_option": "Solo María y Nelson.",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-8f4ebb6f94",
+        "content": "Una regla usada en física indica que, para aumentar **el nivel de intensidad** del sonido en 10 dB (dB es decibelios, la unidad de medida del nivel de intensidad del sonido), es necesario que **la intensidad medida** se multiplique por 10. Ramiro es el encargado de aumentar en 20 dB la medida del nivel de intensidad del sistema de sonido de un evento y, según su interpretación de la regla, multiplica por 20 la intensidad actual del sistema. ¿Es correcta su interpretación?",
+        "difficulty": 1300,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "propiedades de las operaciones y notación científica",
+        "options": [
+            "No, porque la regla no considera aumentos de 20 dB, solamente de 10 dB; no hay consideraciones para aumentos mayores.",
+            "Sí, porque la regla presentada indica que para aumentar en $x$ unidades el nivel de la medida de intensidad se agrega $x$ a la intensidad.",
+            "No, porque aumentar 20 dB equivale a aumentar 10 dB dos veces, es decir, multiplicar por 10 la intensidad dos veces; en total, multiplicar por 100.",
+            "Sí, porque el resultado de multiplicar dos veces por 10 la intensidad es multiplicarla por 20; así, se ahorra un paso y obtiene el resultado correcto."
+        ],
+        "correct_option": "No, porque aumentar 20 dB equivale a aumentar 10 dB dos veces, es decir, multiplicar por 10 la intensidad dos veces; en total, multiplicar por 100.",
+        "tags": [
+            "Argumentación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-56eb322270",
+        "content": "En una librería se ofrece un descuento del $10\\,\\%$ sobre el precio original de todos los libros impresos. Juan tiene un cupón de descuento adicional del $10\\,\\%$ sobre el precio de venta, el cual incluye el descuento inicial. Para saber cuánto debe pagar por un libro cuyo precio original es de 50 pesos, Juan efectúa el siguiente procedimiento:\n\n**Paso 1.** Multiplica el precio original del libro por 9.\n\n**Paso 2.** Divide el resultado del paso 1 entre 10.\n\n**Paso 3.** Multiplica el resultado del paso 2 por 10.\n\n**Paso 4.** Divide el resultado del paso 3 entre 100.\n\n¿En cuál paso del procedimiento hay un error?",
+        "difficulty": 1250,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "En el paso 1, porque el precio de venta es el $90\\,\\%$ del precio original, por tanto, debe multiplicarse por 90 y no por 9.",
+            "En el paso 3, porque el precio final es el $90\\,\\%$ del precio de venta, por tanto, debe multiplicarse por 90 y no por 10.",
+            "En el paso 2, porque para calcular el precio al aplicar un porcentaje de descuento es necesario dividir entre 100 y no entre 10.",
+            "En el paso 4, porque solo es necesario dividir una vez para calcular el precio final; es suficiente con la división del paso 2."
+        ],
+        "correct_option": "En el paso 3, porque el precio final es el $90\\,\\%$ del precio de venta, por tanto, debe multiplicarse por 90 y no por 10.",
+        "tags": [
+            "Argumentación",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-fd81d9228b",
+        "content": "Se puede encontrar números racionales mayores que un número entero $k$, de manera que sean cada vez más cercanos a él, calculando $k+\\dfrac{1}{j}$ (con $j$ entero positivo). Cuanto más grande sea $j$, más cercano a $k$ será el racional construido. ¿Cuántos números racionales se pueden construir cercanos a $k$ y menores que $k+\\dfrac{1}{11}$?",
+        "difficulty": 1450,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "sucesiones y límites",
+        "options": [
+            "10, que es la cantidad de racionales menores que 11.",
+            "Una cantidad infinita, pues existen infinitos números enteros mayores que 11.",
+            "11, que es el número que equivale en este caso a $j$.",
+            "Uno, pues el racional más cercano a $k$ se halla con $j=10$, es decir, con $k+0{,}1$."
+        ],
+        "correct_option": "Una cantidad infinita, pues existen infinitos números enteros mayores que 11.",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-0cb2dfdd8c",
+        "content": "En la figura se representa una cancha de fútbol de 100 metros de largo y 60 metros de ancho.\n\nUn arquitecto realiza una maqueta del diseño de la cancha, con medida de los lados cien veces menor que las medidas originales. ¿Cuál de los siguientes diseños representa correctamente las medidas de la maqueta?",
+        "difficulty": 1250,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "propiedades de las operaciones y notación científica",
+        "options": [
+            "Largo $1\\times10^{-2}$ metros y ancho $6\\times10^{-2}$ metros.",
+            "Largo $1\\times10^{-2}$ centímetros y ancho $6\\times10^{-2}$ centímetros.",
+            "Largo $1\\times10^{2}$ metros y ancho $6\\times10^{1}$ metros.",
+            "Largo $1\\times10^{2}$ centímetros y ancho $6\\times10^{1}$ centímetros."
+        ],
+        "correct_option": "Largo $1\\times10^{2}$ centímetros y ancho $6\\times10^{1}$ centímetros.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_03_19.webp"
+    },
+    {
+        "id": "S11-75eb33ede5",
+        "content": "La expresión $10^3=\\dfrac{I}{I_0}$ relaciona la sonoridad de un sonido de 30 decibeles con su intensidad ($I$) y la menor intensidad ($I_0$) que percibe el oído humano. ¿Cuántas veces es el valor de $I$ respecto a $I_0$?",
+        "difficulty": 1050,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "propiedades de las operaciones y notación científica",
+        "options": [
+            "Una milésima.",
+            "Un tercio.",
+            "Tres veces.",
+            "Mil veces."
+        ],
+        "correct_option": "Mil veces.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-49220239aa",
+        "content": "En determinada zona de una ciudad se construyen edificios de apartamentos en los que cada metro cuadrado tiene un costo de 800.000 pesos, y se asegura a los compradores que en esta zona anualmente, el metro cuadrado se valoriza un $5\\,\\%$ respecto al costo del año anterior. ¿Con cuál de las siguientes expresiones se representa el costo de un metro cuadrado en esa zona, transcurridos $n$ años?",
+        "difficulty": 1350,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "$800\\,000+5n$",
+            "$800\\,000\\,(5n)$",
+            "$800\\,000\\left(\\dfrac{5}{100}\\right)^{n}$",
+            "$800\\,000\\left(1+\\dfrac{5}{100}\\right)^{n}$"
+        ],
+        "correct_option": "$800\\,000\\left(1+\\dfrac{5}{100}\\right)^{n}$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-07f968e3ed",
+        "content": "Un sistema de transporte masivo tiene varias estaciones ($E1$, $E2$, …) sobre una avenida. En condiciones normales, entre dos estaciones consecutivas, un bus se demora 4 minutos y en cada parada, 30 segundos. En la figura, los círculos sombreados representan las paradas de cada ruta ($R1$, $R2$, …).\n\nUn usuario que desea ir de $E1$ a $E10$ en el menor tiempo, determinó, con base en la figura, que la ruta que más le convenía tomar era $R2$ y estimó el tiempo que tardaría viajando en el bus así:\n\nI. Contó la cantidad de tramos entre estaciones consecutivas que había en su recorrido: 10.\n\nII. Multiplicó el número obtenido en I (10) por la cantidad de minutos (4) que tardará entre dos estaciones consecutivas: 40 minutos.\n\nIII. Al resultado anterior le sumó 30 segundos por la parada que hará en $E6$: 40,5 minutos.\n\nEste procedimiento es incorrecto en el(los) paso(s)",
+        "difficulty": 1300,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "propiedades de las operaciones y notación científica",
+        "options": [
+            "I solamente.",
+            "I y II solamente.",
+            "II solamente.",
+            "II y III solamente."
+        ],
+        "correct_option": "I solamente.",
+        "tags": [
+            "Argumentación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_04_01.webp"
+    },
+    {
+        "id": "S11-9f42f6205b",
+        "content": "Un asteroide pasa cerca de un planeta y la fuerza gravitacional que este produce afecta la trayectoria del asteroide, de forma que se describe mediante una parábola. Un astrónomo conoce las coordenadas de dos puntos, $M$ y $N$, por los cuales pasó el asteroide y elaboró esta gráfica.\n\nSi se necesita hallar los valores $a$, $b$ y $c$ que describen la ecuación de la parábola $y=ax^2+bx+c$, ¿qué información adicional se debe conocer?",
+        "difficulty": 1350,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "La coordenada $x$ del vértice de la parábola.",
+            "Un tercer punto de la parábola que se describe.",
+            "Si la parábola abre hacia arriba o hacia abajo.",
+            "Las distancias entre el planeta y los puntos $M$ y $N$."
+        ],
+        "correct_option": "Un tercer punto de la parábola que se describe.",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_04_02.webp"
+    },
+    {
+        "id": "S11-c2b8426ee8",
+        "content": "En un juego, el animador elige tres números positivos, $X$, $Z$ y $W$, y una vez elegidos debe proveerles a los participantes información que permita hallar los números, declarando ganador al jugador que primero los encuentre. En una ocasión, el animador les suministró como pistas a los participantes los valores $R=XZ$, $S=XW$ y $T=ZW$, información suficiente para hallar los valores de $X$, $Z$ y $W$. Una de las jugadoras quiere hallar $X$ primero; la forma de hallarlo es resolviendo",
+        "difficulty": 1500,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "$R+S$",
+            "$\\sqrt{RST}$",
+            "$\\dfrac{R+S-T}{2}$",
+            "$\\sqrt{\\dfrac{RS}{T}}$"
+        ],
+        "correct_option": "$\\sqrt{\\dfrac{RS}{T}}$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-8a604f18e8",
+        "content": "Para adquirir un crédito por 6.000.000 pesos, Ángela solicita en una entidad financiera información sobre las modalidades de pago para crédito. Un asesor le da la siguiente información.\n\n| Modalidad | Número de cuotas por pagar | Valor cuota |\n|---|---|---|\n| I | 6 | Abono al crédito (valor crédito ÷ 6) + interés (5 % del saldo del crédito\\*) |\n| II | 12 | (Valor crédito + 20 % del valor del crédito) ÷ 12 |\n| III | 15 | Abono al crédito (valor crédito ÷ 15) + interés (1,5 % del saldo del crédito\\*) |\n\n\\*En cualquier modalidad, el saldo del crédito cada mes será igual a la diferencia entre el saldo del crédito del mes anterior y el abono al crédito realizado en el mes.\n\nDespués de analizar la información, Ángela afirma: *«Con la modalidad I, el valor de la cuota disminuirá 50.000 pesos en cada mes»*. La afirmación es correcta porque",
+        "difficulty": 1250,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "el interés total del crédito será 300.000 pesos y cada mes disminuirá 50.000 pesos.",
+            "cada mes se abonará al crédito 1.000.000 pesos y el interés disminuirá en 50.000 pesos.",
+            "cada mes aumentará el abono al crédito en 50.000 pesos, de manera que el interés disminuirá.",
+            "el abono al crédito disminuirá 50.000 pesos cada mes, al igual que el interés."
+        ],
+        "correct_option": "cada mes se abonará al crédito 1.000.000 pesos y el interés disminuirá en 50.000 pesos.",
+        "tags": [
+            "Argumentación",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-f34caafbf3",
+        "content": "Para adquirir un crédito por 6.000.000 pesos, Ángela solicita en una entidad financiera información sobre las modalidades de pago para crédito. Un asesor le da la siguiente información.\n\n| Modalidad | Número de cuotas por pagar | Valor cuota |\n|---|---|---|\n| I | 6 | Abono al crédito (valor crédito ÷ 6) + interés (5 % del saldo del crédito\\*) |\n| II | 12 | (Valor crédito + 20 % del valor del crédito) ÷ 12 |\n| III | 15 | Abono al crédito (valor crédito ÷ 15) + interés (1,5 % del saldo del crédito\\*) |\n\n\\*En cualquier modalidad, el saldo del crédito cada mes será igual a la diferencia entre el saldo del crédito del mes anterior y el abono al crédito realizado en el mes.\n\nEl interés total de un crédito es la cantidad de dinero que se paga adicional al valor del mismo. ¿Cuál(es) de los siguientes procesos podría utilizar la entidad, para calcular el interés total del crédito de Ángela, si se pagara con la modalidad II?\n\n**Proceso 1:** calcular el 20 % de 6.000.000 pesos.\n\n**Proceso 2:** calcular el 20 % de 6.000.000 pesos y multiplicarlo por 12.\n\n**Proceso 3:** calcular el valor de la cuota, multiplicarlo por 12 y al resultado restarle 6.000.000 pesos.",
+        "difficulty": 1300,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "1 solamente.",
+            "2 solamente.",
+            "1 y 3 solamente.",
+            "2 y 3 solamente."
+        ],
+        "correct_option": "1 y 3 solamente.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-9965165e8f",
+        "content": "El subsidio familiar de vivienda (SFV) es un aporte que entrega el Estado y que constituye un complemento del ahorro, para facilitarle la adquisición, construcción o mejoramiento de una solución de vivienda de interés social al ciudadano. A continuación se presenta la tabla de ingresos en salarios mínimos mensuales legales vigentes (SMMLV) y el subsidio al que tiene derecho, para cierto año.\n\n| Ingresos desde (SMMLV) | Ingresos hasta (SMMLV) | Valor desde (pesos) | Valor hasta (pesos) | Valor de SFV en SMMLV |\n|---|---|---|---|---|\n| 0 | 1 | 0 | 535.600 | 22 |\n| 1 | 1,5 | 535.601 | 803.400 | 21,5 |\n| 1,5 | 2 | 803.401 | 1.071.200 | 21 |\n| 2 | 2,25 | 1.071.201 | 1.205.100 | 19 |\n| 2,25 | 2,5 | 1.205.101 | 1.339.000 | 17 |\n| 2,5 | 2,75 | 1.339.001 | 1.472.900 | 15 |\n| 2,75 | 3 | 1.472.901 | 1.606.800 | 13 |\n| 3 | 3,5 | 1.606.801 | 1.874.600 | 9 |\n| 3,5 | 4 | 1.804.601 | 2.142.400 | 4 |\n\nCon el SFV más los ahorros con los que cuente el grupo familiar y el crédito que obtenga de una entidad financiera, se puede comprar la vivienda. Por tanto, el procedimiento correcto para estimar el valor del crédito que debe solicitarse al banco es:",
+        "difficulty": 1100,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "Valor del crédito = ingresos + ahorros + subsidio + valor de la vivienda.",
+            "Valor del crédito = valor de la vivienda − ahorros − subsidio.",
+            "Valor del crédito = ingresos + ahorros − subsidio + valor de la vivienda.",
+            "Valor del crédito = valor de la vivienda + subsidio − ahorros."
+        ],
+        "correct_option": "Valor del crédito = valor de la vivienda − ahorros − subsidio.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-3bd3e5a804",
+        "content": "El subsidio familiar de vivienda (SFV) es un aporte que entrega el Estado y que constituye un complemento del ahorro, para facilitarle la adquisición, construcción o mejoramiento de una solución de vivienda de interés social al ciudadano. A continuación se presenta la tabla de ingresos en salarios mínimos mensuales legales vigentes (SMMLV) y el subsidio al que tiene derecho, para cierto año.\n\n| Ingresos desde (SMMLV) | Ingresos hasta (SMMLV) | Valor desde (pesos) | Valor hasta (pesos) | Valor de SFV en SMMLV |\n|---|---|---|---|---|\n| 0 | 1 | 0 | 535.600 | 22 |\n| 1 | 1,5 | 535.601 | 803.400 | 21,5 |\n| 1,5 | 2 | 803.401 | 1.071.200 | 21 |\n| 2 | 2,25 | 1.071.201 | 1.205.100 | 19 |\n| 2,25 | 2,5 | 1.205.101 | 1.339.000 | 17 |\n| 2,5 | 2,75 | 1.339.001 | 1.472.900 | 15 |\n| 2,75 | 3 | 1.472.901 | 1.606.800 | 13 |\n| 3 | 3,5 | 1.606.801 | 1.874.600 | 9 |\n| 3,5 | 4 | 1.804.601 | 2.142.400 | 4 |\n\nUna familia con ingresos entre 0 y 1 SMMLV recibe un subsidio equivalente a",
+        "difficulty": 1150,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "1,4 veces el subsidio de una familia de ingresos entre 2 y 2,25 SMMLV.",
+            "1,8 veces el subsidio de una familia de ingresos entre 2,5 y 2,75 SMMLV.",
+            "3,5 veces el subsidio de una familia de ingresos entre 3 y 3,5 SMMLV.",
+            "5,5 veces el subsidio de una familia de ingresos entre 3,5 y 4 SMMLV."
+        ],
+        "correct_option": "5,5 veces el subsidio de una familia de ingresos entre 3,5 y 4 SMMLV.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-ba60ee5550",
+        "content": "En un experimento se toman dos muestras $E$ y $F$ de una misma población de bacterias en condiciones ambientales distintas.\n\nInicialmente, en la muestra $E$ hay 4.000 bacterias y en la muestra $F$ hay 500 bacterias. Las expresiones $2^{t}(4.000)$ y $2^{2t}(500)$ representan las cantidades de bacterias que hay en las muestras $E$ y $F$, respectivamente, cuando han transcurrido $t$ horas.\n\nLas muestras $E$ y $F$ tendrán la misma cantidad de bacterias para $t$ igual a",
+        "difficulty": 1350,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "1",
+            "3",
+            "4",
+            "8"
+        ],
+        "correct_option": "3",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-639f5eea4d",
+        "content": "En la secuencia de figuras que aparecen a continuación, se representan polígonos regulares de lado 6, cada uno de ellos inscrito en una circunferencia. En cada polígono se señala el apotema.\n\nSi se continúa la secuencia, y el número de lados del polígono aumenta indefinidamente, la razón entre el perímetro del polígono y su apotema tiende a:",
+        "difficulty": 1500,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "sucesiones y límites",
+        "options": [
+            "$\\pi$.",
+            "$2\\pi$.",
+            "$3\\pi$.",
+            "$6\\pi$."
+        ],
+        "correct_option": "$2\\pi$.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_06_02.webp"
+    },
+    {
+        "id": "S11-425b0b75da",
+        "content": "Se desea adquirir un terreno de forma cuadrada con un perímetro entre 4 y 20 metros. Si $x$ representa el lado del terreno, los valores que puede tomar $x$ para que el perímetro del terreno cumpla la condición dada son",
+        "difficulty": 1100,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "$4<x<20$",
+            "$0<x<16$",
+            "$2<x<10$",
+            "$1<x<5$"
+        ],
+        "correct_option": "$1<x<5$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-2157e24e89",
+        "content": "El conjunto de divisores de un número natural es finito. Este conjunto puede tener un número par o impar de divisores. El subconjunto de los números naturales en que **todos** sus elementos tienen un número impar de divisores es:",
+        "difficulty": 1450,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "propiedades de las operaciones y notación científica",
+        "options": [
+            "Triangulares: $\\{1, 3, 6, 10, 15, \\ldots\\}$",
+            "Cuadrados: $\\{1, 4, 9, 16, 25, \\ldots\\}$",
+            "Impares: $\\{1, 3, 5, 7, 9, \\ldots\\}$",
+            "Cubos: $\\{1, 8, 27, 64, 81, \\ldots\\}$"
+        ],
+        "correct_option": "Cuadrados: $\\{1, 4, 9, 16, 25, \\ldots\\}$",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-70406bca82",
+        "content": "Una pelota de caucho se deja caer desde determinada altura y rebota describiendo consecutivamente curvas parabólicas. En el primer rebote, cuando la pelota alcanza su altura máxima, 40 cm, se ha desplazado horizontalmente 30 cm respecto al punto de rebote. En el sistema de coordenadas cartesianas de la figura se representa el movimiento de la pelota en el primer rebote.\n\nLa ecuación que representa una parábola con vértice en $(h,k)$ y eje de simetría paralelo al eje $y$ es $y=n(x-h)^2+k$, donde $n$ es una constante real.\n\n¿Cuál de las siguientes ecuaciones describe el movimiento de la pelota en el primer rebote?",
+        "difficulty": 1450,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "$y=-\\dfrac{3}{160}(x+40)^2+30$",
+            "$y=-\\dfrac{2}{45}(x-30)^2-40$",
+            "$y=-\\dfrac{3}{160}(x-40)^2+30$",
+            "$y=-\\dfrac{2}{45}(x-30)^2+40$"
+        ],
+        "correct_option": "$y=-\\dfrac{2}{45}(x-30)^2+40$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_06_05.webp"
+    },
+    {
+        "id": "S11-f74f0cb54a",
+        "content": "La información del valor comercial de las acciones de dos empresas dedicadas a una misma actividad comercial, en la bolsa de valores durante 5 días de una misma semana, se presenta en la tabla (empresa 1) y en la gráfica (empresa 2).\n\n**Empresa 1**\n\n| Día | Valor de la acción (pesos) |\n|---|---|\n| 1 | 5.032 |\n| 2 | 6.103 |\n| 3 | 7.075 |\n| 4 | 8.084 |\n| 5 | 9.111 |\n\nSi se mantiene la tendencia en el comportamiento del valor de las acciones de estas empresas, ¿cuál es la diferencia esperada (aproximada) entre el valor de las acciones el día 6?",
+        "difficulty": 1300,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "1.500 pesos",
+            "1.000 pesos",
+            "2.000 pesos",
+            "2.500 pesos"
+        ],
+        "correct_option": "2.000 pesos",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_06_06.webp"
+    },
+    {
+        "id": "S11-74cbcf8359",
+        "content": "La ilustración muestra una secuencia de construcciones geométricas que se inicia con la construcción de la diagonal de un cuadrado de lado 1. En cada paso, a partir del 2, se construyó un rectángulo de altura 1 y base igual a la medida de la diagonal del rectángulo del paso anterior.\n\nSi se continúa la secuencia, el siguiente paso en el que la medida de la base del rectángulo corresponde a un número racional es",
+        "difficulty": 1300,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "sucesiones y límites",
+        "options": [
+            "6",
+            "7",
+            "8",
+            "9"
+        ],
+        "correct_option": "9",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_06_07.webp"
+    },
+    {
+        "id": "S11-b5afb5cb28",
+        "content": "El gráfico representa la posición respecto al tiempo de un cuerpo durante 12 segundos. El movimiento se realiza en tres intervalos de 4 segundos cada uno.\n\nRespecto al movimiento realizado por el cuerpo en el intervalo de 4 a 8 segundos, podemos afirmar que",
+        "difficulty": 1000,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "el cuerpo parte de la posición 4 y recorre con velocidad constante 8 metros.",
+            "el cuerpo permanece en reposo, ya que mantiene la misma posición, mientras transcurren los 4 segundos.",
+            "el cuerpo cambia la dirección del movimiento y recorre 4 metros más en una superficie plana.",
+            "el cuerpo recorre 4 metros con velocidad constante en 8 segundos."
+        ],
+        "correct_option": "el cuerpo permanece en reposo, ya que mantiene la misma posición, mientras transcurren los 4 segundos.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_07_01.webp"
+    },
+    {
+        "id": "S11-61c4a17df1",
+        "content": "El gráfico representa la posición respecto al tiempo de un cuerpo durante 12 segundos. El movimiento se realiza en tres intervalos de 4 segundos cada uno.\n\nSegún la gráfica, se puede inferir que la velocidad del cuerpo en el transcurso de 8 a 12 segundos fue negativa, lo cual indica que",
+        "difficulty": 1150,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "el cuerpo disminuyó la velocidad que venía manteniendo en el intervalo de 4 a 8 segundos.",
+            "el cuerpo se devolvió seis metros más, desde el punto de partida.",
+            "el cuerpo redujo el espacio recorrido durante los cuatro segundos respecto a los intervalos anteriores.",
+            "el cuerpo recorrió la misma distancia, pero empleó más tiempo que en los intervalos anteriores."
+        ],
+        "correct_option": "el cuerpo se devolvió seis metros más, desde el punto de partida.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_07_02.webp"
+    },
+    {
+        "id": "S11-f4a1001071",
+        "content": "El gráfico representa la posición respecto al tiempo de un cuerpo durante 12 segundos. El movimiento se realiza en tres intervalos de 4 segundos cada uno.\n\nEn el intervalo de 12 a 16 segundos se produjo un movimiento representado por la función $f(t)=\\dfrac{3}{4}t-15$. La interpretación de este movimiento realizado por el cuerpo es",
+        "difficulty": 1300,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "el cuerpo recorrió tres metros durante los cuatro segundos.",
+            "el cuerpo incrementó su velocidad en 5 metros por cada segundo.",
+            "el cuerpo retrocedió 15 metros durante el intervalo de tiempo.",
+            "el cuerpo disminuyó su velocidad en dos metros durante los cuatro segundos."
+        ],
+        "correct_option": "el cuerpo recorrió tres metros durante los cuatro segundos.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_07_03.webp"
+    },
+    {
+        "id": "S11-34fc85d3c7",
+        "content": "La persona encargada de controlar los vuelos de helicópteros desde una torre de control usa gráficas en las que relaciona la velocidad y el tiempo de duración de los vuelos. La gráfica muestra la información correspondiente al vuelo de dos helicópteros que parten desde lugares diferentes.\n\nAl estudiar la variación de velocidad del helicóptero I en el intervalo de tiempo $\\left[0,\\ 1\\tfrac{1}{2}\\right]$, el controlador encontrará que",
+        "difficulty": 1250,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "la variación promedio de velocidad fue de 90 km/h, porque esta es la diferencia entre las velocidades final e inicial del helicóptero.",
+            "la variación promedio de la velocidad fue de 80 km/h, porque esta es la razón entre el cambio de velocidad y el tiempo transcurrido.",
+            "la variación promedio de la velocidad fue de 60 km/h, porque esta es la razón entre la diferencia de las velocidades final e inicial y el tiempo transcurrido.",
+            "la variación promedio de la velocidad fue de 120 km/h, porque esta es la diferencia entre los cambios de velocidad final o inicial."
+        ],
+        "correct_option": "la variación promedio de la velocidad fue de 60 km/h, porque esta es la razón entre la diferencia de las velocidades final e inicial y el tiempo transcurrido.",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_07_04.webp"
+    },
+    {
+        "id": "S11-abe8e77537",
+        "content": "Diego le cuenta a Andrés que ascendió una montaña de 4 km de altura en 2 horas a velocidad constante y que la descendió en una hora también a velocidad constante.\n\nDiego afirma que, para hacer el mismo recorrido en el mismo tiempo, si fuera a la misma velocidad tanto en el ascenso como en el descenso, esta sería de 3 km/h. Esta afirmación es",
+        "difficulty": 1300,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "falsa, puesto que si Diego hiciera el mismo recorrido a esta velocidad, emplearía un tiempo menor.",
+            "verdadera, ya que es el promedio de los datos que se obtienen de las velocidades de ascenso y descenso.",
+            "verdadera, porque para hallar esta velocidad es suficiente con considerar las velocidades empleadas tanto en el ascenso como en el descenso.",
+            "falsa, ya que caminando a esa velocidad Diego sí hubiese podido hacer el mismo recorrido."
+        ],
+        "correct_option": "falsa, puesto que si Diego hiciera el mismo recorrido a esta velocidad, emplearía un tiempo menor.",
+        "tags": [
+            "Argumentación",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-52ea57a0e9",
+        "content": "En 1980, 4.500 millones de habitantes poblaban la Tierra y se observaba un crecimiento de cerca del 2 % anual, encontrándose que la expresión que proporcionaba la información del número de millones de habitantes en la Tierra después de $t$ años a partir de ese año era\n\n$$H(t)=4\\,500\\,e^{0{,}02t}$$\n\nPara determinar el número de años que deben transcurrir desde 1980 para que la población sea el doble de la que había en ese año, se debe hallar el valor de $t$ que satisface la ecuación",
+        "difficulty": 1350,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "$2=e^{0{,}02(t-1980)}$",
+            "$2=e^{0{,}02t}$",
+            "$H(t)=9\\,000\\,e^{0{,}02t}$",
+            "$H(t)=4\\,500\\,e^{0{,}02(2t)}$"
+        ],
+        "correct_option": "$2=e^{0{,}02t}$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido no genérico"
+        ]
+    },
+    {
         "id": "S11-b9d420101d",
         "content": "La gráfica muestra los kilogramos de material reciclable recogidos por un barrio durante cuatro días. ¿Cuántos kilogramos más se recogieron el jueves que el martes?",
         "difficulty": 800,
@@ -1608,6 +2398,645 @@
         ]
     },
     {
+        "id": "S11-8ede9f7c47",
+        "content": "Cuatro cursos, cada uno con igual número de estudiantes, presentan anualmente una prueba de matemáticas. La tabla muestra el puntaje promedio obtenido por cada curso.\n\n| Curso | I | II | III | IV |\n|---|---|---|---|---|\n| Promedio año anterior | 63 | 61 | 50 | 53 |\n| Promedio año actual | 65 | 45 | 53 | 54 |\n\nAl revisar los puntajes de la tabla, una persona afirma que hubo un aumento en el puntaje respecto al año anterior. Esta afirmación es",
+        "difficulty": 1050,
+        "topic": "Estadística",
+        "subtopic": "promedio y rango",
+        "options": [
+            "Correcta, ya que el promedio de la mayoría de los cursos aumentó respecto al año anterior.",
+            "Incorrecta, ya que el promedio total en el año anterior es superior al promedio total en el año actual.",
+            "Correcta, ya que al observar todos los promedios, el mayor corresponde al curso I en el año actual.",
+            "Incorrecta, ya que se necesita el puntaje de cada estudiante para realizar la comparación."
+        ],
+        "correct_option": "Incorrecta, ya que el promedio total en el año anterior es superior al promedio total en el año actual.",
+        "tags": [
+            "Argumentación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-5501de3e34",
+        "content": "Una escuela de natación cuenta con un total de 16 estudiantes. Para las clases se usan 2 piscinas con distinta profundidad. Por seguridad, las personas con una estatura inferior a 1,80 m se envían a la piscina menos profunda, y las demás, a la más profunda.\n\nUn día, el director de la escuela escucha que el promedio de estatura de las 16 personas es 1,70 m e insiste en aumentar la cantidad de alumnos para que el promedio sea 1,80 m, afirmando que de esta manera se logrará igualar la cantidad de personas en las dos piscinas. ¿Por qué es **errónea** la afirmación del director?",
+        "difficulty": 1300,
+        "topic": "Estadística",
+        "subtopic": "promedio y rango",
+        "options": [
+            "Porque las 16 personas se encuentran actualmente en la piscina menos profunda. El director de la escuela debe aceptar otros 16 alumnos con una estatura superior a 1,80 m.",
+            "Porque con el promedio es imposible determinar la cantidad de personas en las piscinas. Es necesario utilizar otras medidas, como la estatura máxima o mínima de las personas, en lugar de esta.",
+            "Porque incrementar el promedio a 1,80 m es insuficiente. El director de la escuela debe aceptar más estudiantes con una altura de 1,80 m hasta que la cantidad de alumnos sea igual en ambas piscinas.",
+            "Porque aunque el promedio de estatura de las 16 personas sea inferior a 1,80 m, no significa que la cantidad de personas en las piscinas sea diferente."
+        ],
+        "correct_option": "Porque aunque el promedio de estatura de las 16 personas sea inferior a 1,80 m, no significa que la cantidad de personas en las piscinas sea diferente.",
+        "tags": [
+            "Argumentación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-4ffdce2904",
+        "content": "El sistema de comunicaciones de un hotel utiliza los dígitos 2, 3, 4 y 5 para asignar un número de extensión telefónica de 4 dígitos diferentes a cada habitación. ¿Cuántas habitaciones del hotel pueden tener extensión telefónica?",
+        "difficulty": 1100,
+        "topic": "Estadística",
+        "subtopic": "combinaciones y permutaciones",
+        "options": [
+            "24",
+            "56",
+            "120",
+            "256"
+        ],
+        "correct_option": "24",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-efba3e1591",
+        "content": "A continuación, se muestran los resultados de una encuesta que indagó sobre el parque automotor del transporte intermunicipal en Colombia.\n\nSegún la información anterior, ¿cuál de las siguientes afirmaciones es verdadera?",
+        "difficulty": 1050,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "La mayor parte del parque automotor son automóviles, camionetas y camperos.",
+            "La mitad del parque automotor corresponde a automóviles, camionetas y camperos.",
+            "La mayor parte del parque automotor son buses, microbuses y busetas.",
+            "La mitad del parque automotor corresponde a buses, microbuses y busetas."
+        ],
+        "correct_option": "La mayor parte del parque automotor son buses, microbuses y busetas.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_03_04.webp"
+    },
+    {
+        "id": "S11-1195b152bf",
+        "content": "En una institución educativa hay dos cursos en grado undécimo. El número de hombres y mujeres de cada curso se relaciona en la tabla:\n\n| | Curso 11A | Curso 11B | Total |\n|---|---|---|---|\n| Número de mujeres | 22 | 23 | 45 |\n| Número de hombres | 18 | 12 | 30 |\n| Total | 40 | 35 | 75 |\n\nLa probabilidad de escoger un estudiante de grado undécimo, de esta institución, que sea mujer es de $\\dfrac{3}{5}$. Si se sabe que uno de los valores de esta razón es el número total de mujeres, ¿cuál es el otro valor?",
+        "difficulty": 950,
+        "topic": "Estadística",
+        "subtopic": "probabilidad",
+        "options": [
+            "El número total de estudiantes de grado undécimo.",
+            "El número total de hombres de grado undécimo.",
+            "El número total de mujeres del curso 11B.",
+            "El número total de hombres del curso 11A."
+        ],
+        "correct_option": "El número total de estudiantes de grado undécimo.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-c835b6388b",
+        "content": "En la tabla se presentan las cartas que conforman una baraja de póquer.\n\nSi la probabilidad de escoger una carta que cumpla dos características determinadas es cero, ¿cuáles características podrían ser?",
+        "difficulty": 1000,
+        "topic": "Estadística",
+        "subtopic": "probabilidad",
+        "options": [
+            "Ser una carta negra y ser un número par.",
+            "Ser una carta roja y ser de picas.",
+            "Ser una carta de corazones y ser un número impar.",
+            "Ser una carta roja K y ser de diamantes."
+        ],
+        "correct_option": "Ser una carta roja y ser de picas.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto personal",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_03_06.webp"
+    },
+    {
+        "id": "S11-75a82de939",
+        "content": "En una fábrica se aplica una encuesta a los empleados para saber el medio de transporte que usan para llegar al trabajo, y luego decidir si se implementa un servicio de ruta. Los resultados mostraron, entre otras, estas tres conclusiones sobre un grupo de 100 empleados que viven cerca de la fábrica y que se desplazan únicamente en bus o a pie:\n\n- El $60\\,\\%$ del grupo son mujeres.\n- El $20\\,\\%$ de las mujeres se desplazan en bus.\n- El $40\\,\\%$ de los hombres se desplazan caminando.\n\n¿Cuál de las siguientes tablas representa correctamente la información obtenida de ese grupo?",
+        "difficulty": 1250,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "En bus: 40 hombres y 60 mujeres. Caminando: 60 hombres y 40 mujeres.",
+            "En bus: 34 hombres y 12 mujeres. Caminando: 16 hombres y 38 mujeres.",
+            "En bus: 0 hombres y 20 mujeres. Caminando: 40 hombres y 40 mujeres.",
+            "En bus: 24 hombres y 12 mujeres. Caminando: 16 hombres y 48 mujeres."
+        ],
+        "correct_option": "En bus: 24 hombres y 12 mujeres. Caminando: 16 hombres y 48 mujeres.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-ea68106f98",
+        "content": "En una bolsa hay 3 bolas rojas, 3 negras y 12 blancas. Una persona afirma que al sacar una bola al azar, los tres colores tienen la misma probabilidad de salir. ¿Es verdadera esta afirmación?",
+        "difficulty": 850,
+        "topic": "Estadística",
+        "subtopic": "probabilidad",
+        "options": [
+            "Sí, pues el número de bolas de cada color no importa.",
+            "No, pues no se sabe el número total de bolas en la bolsa.",
+            "No, pues hay más bolas de un color que de los otros dos.",
+            "Sí, pues las bolas están repartidas de igual manera."
+        ],
+        "correct_option": "No, pues hay más bolas de un color que de los otros dos.",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-8045d9e929",
+        "content": "Carolina administra una pizzería y registró en una tabla la información correspondiente a los pedidos realizados por los 110 clientes que entraron a la pizzería el domingo.\n\n| Pedido | Clientes |\n|---|---|\n| Clientes que eligieron bebida caliente | 20 |\n| Clientes que eligieron bebida fría | 40 |\n| Clientes que eligieron pizza | 100 |\n| Clientes que eligieron bebida caliente y bebida fría | 0 |\n\nCon la información de la tabla, ¿cuáles de los siguientes datos se pueden calcular?",
+        "difficulty": 1300,
+        "topic": "Estadística",
+        "subtopic": "conjuntos: unión, intersección y contenencia",
+        "options": [
+            "El total de clientes que eligieron pizza y también bebida caliente.",
+            "El total de clientes que eligieron pizza o bebida caliente.",
+            "El total de clientes que solo eligieron pizza.",
+            "El total de clientes que solo eligieron bebida fría."
+        ],
+        "correct_option": "El total de clientes que solo eligieron pizza.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-8f5a17b05f",
+        "content": "Un sistema de información requiere que los usuarios ingresen una contraseña de solo tres caracteres de entre las 26 letras posibles, en minúscula o mayúscula y los 10 dígitos del 0 al 9. Un ingeniero propone las siguientes posibles restricciones para la contraseña:\n\n**Restricción $R1$:** utilizar tres dígitos cualesquiera.\n\n**Restricción $R2$:** utilizar tres dígitos distintos.\n\n**Restricción $R3$:** utilizar una letra mayúscula, luego una minúscula y al final un dígito.\n\n**Restricción $R4$:** utilizar una letra cualquiera, mayúscula o minúscula, y luego dos dígitos.\n\nSi se calcula el número de posibles contraseñas de acuerdo con cada una de las restricciones, ¿cuál es el orden de las restricciones, de menor a mayor, según el número de posibles contraseñas?",
+        "difficulty": 1400,
+        "topic": "Estadística",
+        "subtopic": "conteos con principios de suma y multiplicación",
+        "options": [
+            "$R1$, $R2$, $R4$ y $R3$.",
+            "$R1$, $R2$, $R3$ y $R4$.",
+            "$R2$, $R1$, $R4$ y $R3$.",
+            "$R2$, $R3$, $R1$ y $R4$."
+        ],
+        "correct_option": "$R2$, $R1$, $R4$ y $R3$.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-c065c1bb2e",
+        "content": "Un colegio necesita enviar 5 estudiantes como representantes a un foro sobre la contaminación del medio ambiente. Se decidió que 2 estudiantes sean de grado décimo y 3 de grado undécimo. En décimo hay 5 estudiantes preparados para el foro y en undécimo hay 4. ¿Cuántos grupos diferentes pueden formarse para enviar al foro?",
+        "difficulty": 1350,
+        "topic": "Estadística",
+        "subtopic": "combinaciones y permutaciones",
+        "options": [
+            "9",
+            "14",
+            "20",
+            "40"
+        ],
+        "correct_option": "40",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-c4baf622f9",
+        "content": "En una feria, un niño recibe como premio una consola de videojuegos si gana en cada uno de los siguientes juegos:\n\n**Juego 1.** Gana si al lanzar un dado obtiene un número par (la probabilidad de ganar es de $\\dfrac{1}{2}$).\n\n**Juego 2.** Gana si logra sacar la única pelota amarilla que hay en una bolsa que contiene 6 pelotas en total (la probabilidad de ganar es de $\\dfrac{1}{6}$).\n\nPara hallar la probabilidad de ganar la consola de videojuegos se proponen los siguientes procedimientos:\n\n**Procedimiento 1.** Sumar las probabilidades de ganar en los dos juegos.\n\n**Procedimiento 2.** Multiplicar las probabilidades de ganar en los dos juegos.\n\n**Procedimiento 3.** Restarle a 1 la probabilidad de perder en al menos uno de los dos juegos.\n\n**Procedimiento 4.** Restarle a 1 la probabilidad de perder exactamente en un juego.\n\n¿Cuáles de los anteriores procedimientos permiten hallar la probabilidad de ganar la consola de videojuegos?",
+        "difficulty": 1350,
+        "topic": "Estadística",
+        "subtopic": "probabilidad",
+        "options": [
+            "1 y 3.",
+            "1 y 4.",
+            "2 y 3.",
+            "2 y 4."
+        ],
+        "correct_option": "2 y 3.",
+        "tags": [
+            "Argumentación",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-944b16f2d8",
+        "content": "Entre los 16 estudiantes de un salón de clases se va a rifar una boleta para ingresar a un parque de diversiones. Cada estudiante debe escoger un número del 3 al 18. El sorteo se efectúa de la siguiente manera: se depositan 6 balotas en una urna, cada una numerada del 1 al 6; se extrae una balota, se mira el número y se vuelve a depositar en la urna. El experimento se repite dos veces más. La suma de los tres puntajes obtenidos determina el número ganador de la rifa. Si en la primera extracción del sorteo se obtuvo 2, ¿por qué es más probable que el estudiante que escogió el número 10 gane la rifa a que la gane el estudiante con el número 7?",
+        "difficulty": 1500,
+        "topic": "Estadística",
+        "subtopic": "probabilidad",
+        "options": [
+            "Porque al ser mayor el número escogido, es mayor la probabilidad de ganar.",
+            "Porque el primer estudiante tiene una posibilidad más de ganar que el segundo.",
+            "Porque es más probable seguir obteniendo números pares.",
+            "Porque es mayor la diferencia entre 10 y 18 que entre 2 y 7."
+        ],
+        "correct_option": "Porque el primer estudiante tiene una posibilidad más de ganar que el segundo.",
+        "tags": [
+            "Argumentación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-1f4c6bfe8e",
+        "content": "A partir de un conjunto de números $S$, cuyo promedio es 9 y desviación estándar 3, se construye un nuevo conjunto de números $T$, tomando cada elemento de $S$ y sumándole 4 unidades. Si, por ejemplo, 8 es un elemento de $S$, entonces el número $8+4=12$ es un elemento de $T$. Es correcto afirmar, entonces, que para los elementos del conjunto $T$ su promedio y su desviación estándar son, respectivamente,",
+        "difficulty": 1250,
+        "topic": "Estadística",
+        "subtopic": "varianza, percentiles, mediana y correlación",
+        "options": [
+            "9 y 3.",
+            "9 y 7.",
+            "13 y 3.",
+            "13 y 7."
+        ],
+        "correct_option": "13 y 3.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-8e831d1d36",
+        "content": "Una fábrica de lápices que realiza el control de calidad de sus productos, selecciona una muestra de 100 lápices. En la siguiente tabla se registra la longitud de los mismos:\n\n| Cantidad de lápices | Longitud (mm) |\n|---|---|\n| 8 | 149 |\n| 16 | 150 |\n| 65 | 151 |\n| 11 | 152 |\n\nCon base en la información presentada en la anterior tabla y teniendo en cuenta que el margen de error del control de calidad es del 3 %, el porcentaje correspondiente a los lápices producidos que miden 150 mm está entre",
+        "difficulty": 1350,
+        "topic": "Estadística",
+        "subtopic": "estimación del error",
+        "options": [
+            "el 8 % y el 16 %.",
+            "el 13 % y el 19 %.",
+            "el 15 % y el 18 %.",
+            "el 16 % y el 65 %."
+        ],
+        "correct_option": "el 13 % y el 19 %.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto laboral",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-9e06fae4e1",
+        "content": "En la gráfica se muestran los resultados de cinco jugadores de tenis. En Australia y Estados Unidos se juega en cancha dura, el Roland Garros en arcilla y el Wimbledon en césped. Cada uno de ellos se juega una vez al año y otorga 2.000 puntos al vencedor, mientras que otros torneos solo entregan como máximo 1.000 puntos al vencedor.\n\nSe desea saber cuál de los jugadores que aparecen en la gráfica consiguió un mayor porcentaje de victorias en las finales del Grand Slam y se concluyó que fue el jugador $C$. Esta conclusión es incorrecta porque",
+        "difficulty": 1300,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "el jugador $C$ no ganó Roland Garros antes de los 24 años.",
+            "el más efectivo es el jugador $A$ con 100 % de torneos ganados antes de los 24 años.",
+            "el más efectivo es el jugador $D$ con 77,8 % de efectividad en finales.",
+            "no supera los torneos ganados en cancha dura del jugador $A$."
+        ],
+        "correct_option": "el más efectivo es el jugador $D$ con 77,8 % de efectividad en finales.",
+        "tags": [
+            "Argumentación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_05_02.webp"
+    },
+    {
+        "id": "S11-24ee612306",
+        "content": "En la gráfica se muestran los resultados de cinco jugadores de tenis. En Australia y Estados Unidos se juega en cancha dura, el Roland Garros en arcilla y el Wimbledon en césped. Cada uno de ellos se juega una vez al año y otorga 2.000 puntos al vencedor, mientras que otros torneos solo entregan como máximo 1.000 puntos al vencedor.\n\nConsiderando solamente los torneos jugados en cancha dura, ¿cuál es el promedio de torneos ganados por los cinco jugadores?",
+        "difficulty": 1350,
+        "topic": "Estadística",
+        "subtopic": "promedio y rango",
+        "options": [
+            "1,2",
+            "2,0",
+            "2,6",
+            "4,4"
+        ],
+        "correct_option": "4,4",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_05_03.webp"
+    },
+    {
+        "id": "S11-7480204f0d",
+        "content": "El subsidio familiar de vivienda (SFV) es un aporte que entrega el Estado y que constituye un complemento del ahorro, para facilitarle la adquisición, construcción o mejoramiento de una solución de vivienda de interés social al ciudadano. A continuación se presenta la tabla de ingresos en salarios mínimos mensuales legales vigentes (SMMLV) y el subsidio al que tiene derecho, para cierto año.\n\n| Ingresos desde (SMMLV) | Ingresos hasta (SMMLV) | Valor desde (pesos) | Valor hasta (pesos) | Valor de SFV en SMMLV |\n|---|---|---|---|---|\n| 0 | 1 | 0 | 535.600 | 22 |\n| 1 | 1,5 | 535.601 | 803.400 | 21,5 |\n| 1,5 | 2 | 803.401 | 1.071.200 | 21 |\n| 2 | 2,25 | 1.071.201 | 1.205.100 | 19 |\n| 2,25 | 2,5 | 1.205.101 | 1.339.000 | 17 |\n| 2,5 | 2,75 | 1.339.001 | 1.472.900 | 15 |\n| 2,75 | 3 | 1.472.901 | 1.606.800 | 13 |\n| 3 | 3,5 | 1.606.801 | 1.874.600 | 9 |\n| 3,5 | 4 | 1.804.601 | 2.142.400 | 4 |\n\nUna persona que observa la información de la tabla elabora la gráfica que se presenta a continuación.\n\nLa gráfica presenta una inconsistencia porque",
+        "difficulty": 1350,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "los ingresos y el subsidio correspondientes se dan en miles de pesos, y no en SMMLV.",
+            "la correspondencia entre ingresos y subsidios es inversa, pero no disminuye de manera constante y continua.",
+            "faltan algunos valores de los subsidios presentados en la tabla.",
+            "los valores del subsidio deben ser ascendentes, pues a menores ingresos, mayor es el subsidio."
+        ],
+        "correct_option": "la correspondencia entre ingresos y subsidios es inversa, pero no disminuye de manera constante y continua.",
+        "tags": [
+            "Argumentación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_05_04.webp"
+    },
+    {
+        "id": "S11-f157eb4b77",
+        "content": "Si se lanza una caja de fósforos, esta puede caer en cualquiera de las posiciones de la figura.\n\nLa tabla, construida después de efectuar 100 lanzamientos, muestra la probabilidad de caída en cada posición.\n\n| Posición | Probabilidad estimada |\n|---|---|\n| 1 | $p(1)=0{,}65$ |\n| 2 | $p(2)=0{,}22$ |\n| 3 | $p(3)=0{,}13$ |\n\nDespués de otros cien lanzamientos más, se espera que",
+        "difficulty": 1000,
+        "topic": "Estadística",
+        "subtopic": "probabilidad",
+        "options": [
+            "más de la mitad de las posiciones de caída corresponda a las posiciones 2 y 3.",
+            "las tres posiciones tengan aproximadamente la misma probabilidad entre ellas.",
+            "más de la mitad de todas las posiciones de caída corresponda a la posición 1.",
+            "el número de veces que cae la caja en la posición 2 se aproxime al 50 %."
+        ],
+        "correct_option": "más de la mitad de todas las posiciones de caída corresponda a la posición 1.",
+        "tags": [
+            "Argumentación",
+            "Contexto personal",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_06_01.webp"
+    },
+    {
+        "id": "S11-7ed89dfeca",
+        "content": "La gráfica 1 muestra el rendimiento del *equipo K* en la penúltima temporada de un torneo de fútbol; y la tabla 1, el rendimiento de los cinco primeros equipos que participaron en la última temporada.\n\n**Tabla 1. Última temporada (cinco primeras posiciones)**\n\n| Equipo | Ganados | Empatados | Perdidos | Goles a favor | Goles en contra |\n|---|---|---|---|---|---|\n| I | 12 | 5 | 1 | 38 | 15 |\n| J | 13 | 2 | 3 | 37 | 19 |\n| K | 12 | 1 | 5 | 35 | 24 |\n| M | 10 | 2 | 6 | 32 | 27 |\n| N | 10 | 3 | 5 | 33 | 21 |\n\nRespecto al rendimiento del *equipo K*, en las dos temporadas, es correcto afirmar que",
+        "difficulty": 1100,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "perdió menos partidos en la penúltima temporada.",
+            "ganó más partidos en la última temporada.",
+            "anotó más goles en la penúltima temporada.",
+            "empató más partidos en la última temporada."
+        ],
+        "correct_option": "ganó más partidos en la última temporada.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_06_02.webp"
+    },
+    {
+        "id": "S11-d07f71c9a0",
+        "content": "En un informe se reportaron las tres marcas de motos más vendidas en Colombia, durante el primer semestre del 2009, así como su respectivo precio. Los resultados se presentan en la tabla y en la figura.\n\n| Marca | Precio (pesos) |\n|---|---|\n| Marca 1 | 2.490.000 |\n| Marca 2 | 2.990.000 |\n| Marca 3 | 4.090.000 |\n\nCon base en la información, puede afirmarse que entre estas tres marcas,",
+        "difficulty": 1100,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "la más vendida no fue la de menor precio.",
+            "la menos vendida fue la de mayor precio.",
+            "la menos vendida no fue la de mayor precio.",
+            "la menos vendida fue la de menor precio."
+        ],
+        "correct_option": "la menos vendida no fue la de mayor precio.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_06_03.webp"
+    },
+    {
+        "id": "S11-f5454bf6d9",
+        "content": "Se encuestó a un grupo de personas, de diferentes edades, sobre el dinero que gastaron en transporte público en el último mes. Las respuestas se registraron en la tabla.\n\n| Nombre | Edad | Dinero gastado (pesos) |\n|---|---|---|\n| Juana | 20 | 25.000 |\n| Steven | 23 | 28.000 |\n| Andrés | 24 | 31.000 |\n| Ana | 25 | 35.000 |\n| Camilo | 31 | 38.000 |\n| Sandra | 34 | 40.000 |\n| Anderson | 40 | 45.000 |\n\nDe acuerdo con la información de la tabla, la edad de estas personas y el dinero que gastaron en transporte público están correlacionados, porque",
+        "difficulty": 1150,
+        "topic": "Estadística",
+        "subtopic": "varianza, percentiles, mediana y correlación",
+        "options": [
+            "las personas menores de 30 años gastan menos dinero.",
+            "a mayor edad más dinero se invierte en transporte y viceversa.",
+            "a menor edad más dinero se invierte en transporte y viceversa.",
+            "las personas mayores de 30 años gastan más dinero."
+        ],
+        "correct_option": "a mayor edad más dinero se invierte en transporte y viceversa.",
+        "tags": [
+            "Argumentación",
+            "Contexto comunitario",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-1e58ab8067",
+        "content": "La tabla presenta el número de estudiantes admitidos en relación con la cantidad de inscritos en algunas universidades de una ciudad latinoamericana.\n\n| Universidad | Admitidos |\n|---|---|\n| Las Palmas | 1 de cada 30 |\n| Milenaria | 3 de cada 20 |\n| El Prado | 12 de cada 20 |\n| Kantiana | 13 de cada 30 |\n\n¿En cuál de las universidades mencionadas, un estudiante tiene mayor probabilidad de ser admitido?",
+        "difficulty": 1150,
+        "topic": "Estadística",
+        "subtopic": "probabilidad",
+        "options": [
+            "Milenaria.",
+            "Las Palmas.",
+            "El Prado.",
+            "Kantiana."
+        ],
+        "correct_option": "El Prado.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-1a267dc622",
+        "content": "En una empresa donde trabajan 4.200 hombres y 6.300 mujeres, se quiere realizar una encuesta sobre satisfacción laboral a una muestra de 300 personas.\n\n¿Cuál de las siguientes es una muestra representativa?",
+        "difficulty": 1100,
+        "topic": "Estadística",
+        "subtopic": "población, muestra e inferencia",
+        "options": [
+            "150 hombres y 150 mujeres elegidos al azar.",
+            "Los 300 primeros empleados que entren a trabajar en un día.",
+            "120 hombres y 180 mujeres elegidos al azar.",
+            "Los 300 trabajadores más antiguos."
+        ],
+        "correct_option": "120 hombres y 180 mujeres elegidos al azar.",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-17d8814c15",
+        "content": "Radio Nacional de Colombia creó una página web en conmemoración del bicentenario de la independencia de Colombia. La gráfica representa las causas por las cuales se visitó la página por los primeros 261 visitantes.\n\nDe acuerdo con la información anterior, es correcto afirmar que",
+        "difficulty": 1200,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "menos de 130 visitantes acudieron a la página para hacer tareas.",
+            "entre 15 y 25 visitantes acudieron a la página por casualidad o entretenerse.",
+            "aproximadamente 30 visitantes acudieron a la página por el interés hacia el tema.",
+            "más de 200 visitantes acudieron a la página para investigar o hacer tareas."
+        ],
+        "correct_option": "menos de 130 visitantes acudieron a la página para hacer tareas.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_06_07.webp"
+    },
+    {
+        "id": "S11-153a90a86b",
+        "content": "El siguiente gráfico muestra el tiempo promedio que esperaba un usuario del servicio de salud en Colombia, en el año 2007, para ser atendido en urgencias según el régimen de afiliación declarado.\n\nSegún esta información, es correcto establecer que no existía gran variación en los tiempos de espera para ser atendido en las diferentes situaciones, porque",
+        "difficulty": 1250,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "el tiempo de espera de un usuario no afiliado para ser atendido era menor que el tiempo de espera de un usuario adscrito a cualquier régimen.",
+            "los tiempos de espera de los usuarios eran cercanos al promedio.",
+            "el tiempo de espera de un usuario adscrito al régimen especial era mayor que el tiempo de espera de un usuario adscrito a cualquier régimen o no afiliado.",
+            "los tiempos de espera de los usuarios no eran superiores a 50 minutos."
+        ],
+        "correct_option": "los tiempos de espera de los usuarios eran cercanos al promedio.",
+        "tags": [
+            "Argumentación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_06_08.webp"
+    },
+    {
+        "id": "S11-bc34600387",
+        "content": "En una empresa se desea crear un fondo de empleados. La condición inicial es que todos deben aportar la misma cantidad de dinero mensualmente.\n\nLa gráfica representa la distribución salarial de los empleados que van a formar parte del fondo (salarios en pesos).\n\nAl observar la gráfica, alguien sugiere que el aporte mensual de cada empleado debe ser el promedio del salario mensual de los empleados que van a formar parte del fondo. El tesorero responde acertadamente que seguir esta sugerencia no es conveniente, porque",
+        "difficulty": 1250,
+        "topic": "Estadística",
+        "subtopic": "promedio y rango",
+        "options": [
+            "la mayoría de empleados no lograrían cubrirlo con su salario.",
+            "es un valor bajo respecto a los salarios de algunos empleados.",
+            "los empleados con menor salario tendrían que aportar gran parte de su sueldo.",
+            "este valor solo está al alcance de los empleados con mayor salario."
+        ],
+        "correct_option": "la mayoría de empleados no lograrían cubrirlo con su salario.",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_06_09.webp"
+    },
+    {
+        "id": "S11-926839533f",
+        "content": "A la casa que comparten cinco jóvenes ha llegado la factura de cobro del servicio de energía correspondiente al consumo del mes de septiembre. Entre la información que aparece en la factura se encuentra la siguiente:\n\n| Concepto | Valor |\n|---|---|\n| consumo promedio últimos seis meses en kWh | 104 |\n| consumo en (kWh) | 110 |\n| valor (/kWh) | 175,0952 |\n| costo de consumo | 19 260 |\n| menos subsidio | −7 704 |\n| valor neto por consumo | 11 556 |\n| ajuste decena | 4 |\n| total a pagar | 11 560 |\n\nUno de los jóvenes ha decidido mostrar a sus compañeros la gráfica de barras de la figura con la información de la factura. Otro de los jóvenes, al analizar la gráfica, hace la observación de que no debe presentarse así, puesto que",
+        "difficulty": 1300,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "en la gráfica se relaciona correctamente la información de la factura, sin embargo para facilitar la lectura sería más conveniente organizar las barras por tamaño.",
+            "la gráfica está mal construida porque la barra que indica subsidio no debería corresponder a un valor negativo ya que es un ahorro y no un gasto.",
+            "no es posible relacionar todos los datos de la factura en una gráfica como esta, porque la escala numérica no puede asociarse a pesos y kWh simultáneamente.",
+            "no es posible que la gráfica sea correcta porque el total a pagar no puede ser menor que el costo del consumo."
+        ],
+        "correct_option": "no es posible relacionar todos los datos de la factura en una gráfica como esta, porque la escala numérica no puede asociarse a pesos y kWh simultáneamente.",
+        "tags": [
+            "Argumentación",
+            "Contexto personal",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_07_01.webp"
+    },
+    {
+        "id": "S11-d974fc4b95",
+        "content": "A la casa que comparten cinco jóvenes ha llegado la factura de cobro del servicio de energía correspondiente al consumo del mes de septiembre. Entre la información que aparece en la factura se encuentra la siguiente:\n\n| Concepto | Valor |\n|---|---|\n| consumo promedio últimos seis meses en kWh | 104 |\n| consumo en (kWh) | 110 |\n| valor (/kWh) | 175,0952 |\n| costo de consumo | 19 260 |\n| menos subsidio | −7 704 |\n| valor neto por consumo | 11 556 |\n| ajuste decena | 4 |\n| total a pagar | 11 560 |\n\nLos jóvenes están preocupados porque el consumo promedio relacionado en la factura aumentó en 6 kWh respecto al relacionado en el mes de agosto. Discuten porque según ellos deben pagar 36 kWh más que en el mes de agosto. Esto no debería ser razón de discusión pues",
+        "difficulty": 1450,
+        "topic": "Estadística",
+        "subtopic": "promedio y rango",
+        "options": [
+            "el aumento en el consumo realmente fue de 6 kWh respecto al mes de marzo.",
+            "el dato proporcionado corresponde a un promedio y por tanto no es posible comparar el consumo de septiembre con el de ninguno de los seis meses anteriores.",
+            "el consumo sí aumentó en 36 kWh, pero respecto al consumo de abril y no al de agosto.",
+            "el consumo sí aumentó en 36 kWh, pero respecto al consumo de marzo y no al de agosto."
+        ],
+        "correct_option": "el consumo sí aumentó en 36 kWh, pero respecto al consumo de marzo y no al de agosto.",
+        "tags": [
+            "Argumentación",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-992a86242e",
+        "content": "Una empresa ha hecho un estudio para determinar qué tan conocido es el producto que ofrece. Para este estudio realizaron encuestas dividiendo la población encuestada en tres grupos. Los resultados fueron los siguientes:\n\n| Grupo | Total de personas encuestadas | Personas que conocen que existe el producto pero no lo usan | Personas que conocen y usan el producto |\n|---|---|---|---|\n| I | 200 | 110 | 70 |\n| II | 500 | 250 | 220 |\n| III | 150 | 120 | 20 |\n\nUna persona que lee esta información asegura que en el grupo III se conoce más el producto que en el grupo I. ¿Estaría usted de acuerdo con esto?",
+        "difficulty": 1250,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "No, porque la suma de la cantidad de personas que conocen que existe el producto y las que usan el producto es mayor en el grupo I que en el III.",
+            "Sí, porque la cantidad de personas que conocen que existe el producto pero no lo usan es mayor en el grupo III que en el grupo I.",
+            "No, porque la cantidad de personas que conocen el producto en el grupo I corresponde al 21 % del total, mientras que en el grupo III corresponde al 16 %.",
+            "Sí, porque la cantidad de personas que conocen el producto en el grupo III corresponde aproximadamente al 93 %, mientras que en el grupo I corresponde al 90 %."
+        ],
+        "correct_option": "Sí, porque la cantidad de personas que conocen el producto en el grupo III corresponde aproximadamente al 93 %, mientras que en el grupo I corresponde al 90 %.",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-b50f2d8617",
+        "content": "Una empresa ha hecho un estudio para determinar qué tan conocido es el producto que ofrece. Para este estudio realizaron encuestas dividiendo la población encuestada en tres grupos. Los resultados fueron los siguientes:\n\n| Grupo | Total de personas encuestadas | Personas que conocen que existe el producto pero no lo usan | Personas que conocen y usan el producto |\n|---|---|---|---|\n| I | 200 | 110 | 70 |\n| II | 500 | 250 | 220 |\n| III | 150 | 120 | 20 |\n\nSegún las expectativas de la empresa, se fijó que el producto permanecería en el mercado si el 60 % de la población hace uso de él. A partir de los resultados del estudio es más probable que",
+        "difficulty": 1300,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "el producto continúe en el mercado, porque en todos los grupos la cantidad de personas que no usan el producto es menor que la cantidad de los que lo usan.",
+            "el producto no continúe en el mercado, porque solo 31 de cada 85 personas encuestadas usan el producto.",
+            "el producto continúe en el mercado, porque solo 6 de cada 85 personas encuestadas no conocen el producto.",
+            "el producto no continúe en el mercado, porque el porcentaje de encuestados en el grupo III que usa el producto es aproximadamente el 2,3 % de los encuestados."
+        ],
+        "correct_option": "el producto no continúe en el mercado, porque solo 31 de cada 85 personas encuestadas usan el producto.",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-9e59ad69f1",
+        "content": "En una institución escolar, de un grupo de 10 estudiantes conformado por 6 hombres y 4 mujeres, se van a elegir por votación:\n\n- 1 personero\n- 1 representante al consejo directivo\n- 3 representantes al consejo estudiantil (para ocupar los cargos de presidente, secretario y tesorero)\n\nLa probabilidad de que los estudiantes elegidos sean 2 hombres y 3 mujeres es igual a la probabilidad de que los elegidos sean",
+        "difficulty": 1500,
+        "topic": "Estadística",
+        "subtopic": "combinaciones y permutaciones",
+        "options": [
+            "4 hombres y 1 mujer.",
+            "1 hombre y 4 mujeres.",
+            "3 hombres y 2 mujeres.",
+            "5 hombres y ninguna mujer."
+        ],
+        "correct_option": "4 hombres y 1 mujer.",
+        "tags": [
+            "Argumentación",
+            "Contexto comunitario",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-e2c6c0691c",
+        "content": "Al realizar el diseño de un edificio, el arquitecto propone que el ascensor sea panorámico, es decir, que tenga total visibilidad hacia el exterior desde sus caras laterales, excepto la trasera. El ascensor mide 150 cm de ancho, 90 cm de fondo y 210 cm de alto.\n\nLa capacidad del ascensor que se construye es de 560 kilogramos (kg). Si lo usan simultáneamente 6 adultos y 4 niños y el peso promedio de los adultos es 70 kg, el peso promedio máximo de los niños para que no se supere la capacidad del ascensor es",
+        "difficulty": 1050,
+        "topic": "Estadística",
+        "subtopic": "promedio y rango",
+        "options": [
+            "25 kg.",
+            "30 kg.",
+            "35 kg.",
+            "40 kg."
+        ],
+        "correct_option": "35 kg.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
         "id": "S11-83ce98257b",
         "content": "En el plano de un barrio, la biblioteca está en $(2,1)$ y el puesto de salud en $(2,6)$. Cada unidad representa una cuadra. ¿Cuál es la distancia en línea recta entre ambos lugares?",
         "difficulty": 800,
@@ -2295,6 +3724,537 @@
             "Argumentación",
             "Contexto personal",
             "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-42fd5aec1b",
+        "content": "La figura muestra el portalápices de Eliécer. Él sabe que es posible colocar un caucho de 18 cm de perímetro alrededor de la base sin estirarlo, pero a medida que sube el caucho por el portalápices, este se estira hasta que, en la boca del portalápices, su perímetro es 24 cm.\n\nEl portalápices tiene base y boca cuadrada, por lo cual Eliécer afirma: «Como los perímetros de la base y la boca del portalápices están en relación $\\dfrac{18}{24}=\\dfrac{3}{4}$, el área de la base debe ser también tres cuartas partes del área de la boca del portalápices». ¿Es verdadera esta afirmación?",
+        "difficulty": 1350,
+        "topic": "Geometría",
+        "subtopic": "congruencia y semejanza",
+        "options": [
+            "No, porque la medición se realiza con el mismo caucho y, por tanto, las áreas de la base y la boca deben ser iguales.",
+            "Sí, porque el caucho se estira dependiendo del área que encierre, por lo que las relaciones de las áreas y los perímetros son iguales.",
+            "No, porque la relación obtenida se cumple para las longitudes de los lados, pero al calcular las áreas, la razón obtenida se eleva al cuadrado.",
+            "Sí, porque como las figuras son semejantes, todas sus medidas deben tener la misma razón que los perímetros."
+        ],
+        "correct_option": "No, porque la relación obtenida se cumple para las longitudes de los lados, pero al calcular las áreas, la razón obtenida se eleva al cuadrado.",
+        "tags": [
+            "Argumentación",
+            "Contexto personal",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_03_01.webp"
+    },
+    {
+        "id": "S11-cfa6b66bbf",
+        "content": "Si en un rectángulo se aumenta la longitud de uno de sus lados en $100\\,\\%$, ¿qué se puede concluir de su área?",
+        "difficulty": 950,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "Aumenta en un $50\\,\\%$.",
+            "Se duplica.",
+            "No cambia.",
+            "Aumenta en 100 unidades."
+        ],
+        "correct_option": "Se duplica.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-5ba90665e2",
+        "content": "Las sombras proyectadas por dos postes paralelos de 10 metros y 5 metros se muestran en la figura.\n\nEl ángulo entre la acera horizontal y la sombra del poste 1 es $\\alpha=30^\\circ$.\n\nDe acuerdo con esto, se puede afirmar que el ángulo entre la acera horizontal y la sombra del poste 2 es",
+        "difficulty": 1150,
+        "topic": "Geometría",
+        "subtopic": "paralelismo y perpendicularidad",
+        "options": [
+            "$\\beta=5^\\circ$.",
+            "$\\beta=15^\\circ$.",
+            "$\\beta=30^\\circ$.",
+            "$\\beta=60^\\circ$."
+        ],
+        "correct_option": "$\\beta=30^\\circ$.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_03_03.webp"
+    },
+    {
+        "id": "S11-c4b6f6dbc0",
+        "content": "La longitud de las aristas de la caja de la figura son $l$, $a$ y $h$.\n\n¿Cuál de las siguientes expresiones determina la longitud total de las aristas de la caja?",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "subtopic": "sólidos y sus medidas",
+        "options": [
+            "$lah$",
+            "$4lah$",
+            "$l+a+h$",
+            "$4l+4a+4h$"
+        ],
+        "correct_option": "$4l+4a+4h$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_03_04.webp"
+    },
+    {
+        "id": "S11-feac33c9e0",
+        "content": "Un barco navega entre dos faros, ubicados en la parte inferior de la figura.\n\nEn el instante en que el ángulo formado entre el barco, el faro superior y cualquiera de los otros faros es de $45^\\circ$, ¿cuál es la distancia $x$ entre el faro superior y el barco?",
+        "difficulty": 1500,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "$x=\\dfrac{2\\operatorname{sen}(30^\\circ)}{\\operatorname{sen}(45^\\circ)}$",
+            "$x=\\dfrac{2\\operatorname{sen}(60^\\circ)}{\\operatorname{sen}(45^\\circ)}$",
+            "$x=\\dfrac{\\operatorname{sen}(60^\\circ)}{\\operatorname{sen}(75^\\circ)}$",
+            "$x=\\dfrac{\\operatorname{sen}(30^\\circ)}{\\operatorname{sen}(60^\\circ)}$"
+        ],
+        "correct_option": "$x=\\dfrac{\\operatorname{sen}(60^\\circ)}{\\operatorname{sen}(75^\\circ)}$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_03_05.webp"
+    },
+    {
+        "id": "S11-601fb24372",
+        "content": "La línea punteada en la figura muestra un corte realizado a un triángulo. El corte es paralelo a la base y corta por la mitad a la altura, $h$, que es perpendicular a la base.\n\nPara realizar el corte, se determinó la altura del triángulo usando la fórmula $\\operatorname{sen}(45^\\circ)=\\dfrac{h}{120}$; luego se dividió $h$ entre dos. Realizando este procedimiento, y teniendo en cuenta que $\\operatorname{sen}(45^\\circ)=\\dfrac{\\sqrt{2}}{2}\\approx 0{,}71$, ¿cuál fue, aproximadamente, la distancia a la que se cortó la altura del triángulo?",
+        "difficulty": 1150,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "85 cm.",
+            "60 cm.",
+            "42 cm.",
+            "30 cm."
+        ],
+        "correct_option": "42 cm.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_03_06.webp"
+    },
+    {
+        "id": "S11-4fe6d54dc9",
+        "content": "Un cartabón es una plantilla que se utiliza en dibujo técnico y que tiene forma de triángulo rectángulo escaleno, de modo que su hipotenusa mide el doble del cateto de menor longitud.\n\nRecuerde que: $\\operatorname{sen}30^\\circ=\\dfrac{1}{2}$; $\\operatorname{sen}60^\\circ=\\dfrac{\\sqrt{3}}{2}$; $\\cos 30^\\circ=\\dfrac{\\sqrt{3}}{2}$; $\\cos 60^\\circ=\\dfrac{1}{2}$; $\\tan 30^\\circ=\\dfrac{1}{\\sqrt{3}}$; $\\tan 60^\\circ=\\sqrt{3}$.\n\nSi el cateto más largo de un cartabón mide 32 centímetros, como muestra la figura, ¿cuál de las siguientes medidas corresponde a su cateto menor?",
+        "difficulty": 1300,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "16 cm.",
+            "$\\dfrac{32}{\\sqrt{3}}$ cm.",
+            "27 cm.",
+            "$\\dfrac{64}{\\sqrt{3}}$ cm."
+        ],
+        "correct_option": "$\\dfrac{32}{\\sqrt{3}}$ cm.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_03_07.webp"
+    },
+    {
+        "id": "S11-cac58d6f2b",
+        "content": "Para fijar un aviso publicitario se coloca sobre un muro una escalera a 12 metros del suelo como se muestra en las siguientes figuras. Observa.\n\n¿Cuál es el coseno del ángulo $\\theta$ que forman el suelo y la escalera?",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "subtopic": "teoremas de Pitágoras y Tales",
+        "options": [
+            "$\\dfrac{12}{13}$",
+            "$\\dfrac{12}{5}$",
+            "$\\dfrac{5}{13}$",
+            "$\\dfrac{13}{5}$"
+        ],
+        "correct_option": "$\\dfrac{5}{13}$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_03_08.webp"
+    },
+    {
+        "id": "S11-4227f131a0",
+        "content": "Un *trapecio isósceles* es un trapecio cuyos lados no paralelos son congruentes.\n\nEn un plano cartesiano se dibuja un trapecio isósceles de modo que el eje $y$ divide al trapecio en dos figuras iguales.\n\nSi las coordenadas de dos de los vértices del trapecio son $(-4,\\,2)$ y $(-2,\\,8)$, ¿cuáles son las coordenadas de los otros dos vértices?",
+        "difficulty": 1150,
+        "topic": "Geometría",
+        "subtopic": "coordenadas cartesianas",
+        "options": [
+            "$(8,\\,2)$ y $(2,\\,4)$.",
+            "$(2,\\,8)$ y $(4,\\,2)$.",
+            "$(-2,\\,-4)$ y $(-8,\\,-2)$.",
+            "$(-4,\\,-2)$ y $(-2,\\,-8)$."
+        ],
+        "correct_option": "$(2,\\,8)$ y $(4,\\,2)$.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-271c0a89a9",
+        "content": "Sobre una circunferencia de centro $O$ se localizan dos puntos $P$ y $P'$ diferentes.\n\nDe las siguientes, ¿cuál figura **NO** puede resultar al unir entre sí los tres puntos $P$, $P'$ y $O$?",
+        "difficulty": 1200,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "Un triángulo isósceles.",
+            "Un radio de la circunferencia.",
+            "Un triángulo equilátero.",
+            "Un diámetro de la circunferencia."
+        ],
+        "correct_option": "Un radio de la circunferencia.",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-d72cfe1262",
+        "content": "Un terreno con forma triangular se debe encerrar, cumpliendo con los siguientes requerimientos:\n\n**Requerimiento 1.** Uno de sus ángulos interiores debe ser de $90^\\circ$.\n\n**Requerimiento 2.** Dos lados deben medir 7 metros y el otro debe medir 18 metros.\n\n**Requerimiento 3.** Uno de sus ángulos interiores debe ser menor que $45^\\circ$.\n\n**Requerimiento 4.** La suma de sus ángulos interiores debe ser de $180^\\circ$.\n\n¿Cuál de los requerimientos es **imposible** de cumplir?",
+        "difficulty": 1150,
+        "topic": "Geometría",
+        "subtopic": "desigualdad triangular",
+        "options": [
+            "Requerimiento 1.",
+            "Requerimiento 2.",
+            "Requerimiento 3.",
+            "Requerimiento 4."
+        ],
+        "correct_option": "Requerimiento 2.",
+        "tags": [
+            "Argumentación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-51aab5e233",
+        "content": "En un parque hay una rueda giratoria de 3 m de radio. La rueda está diseñada para 10 personas, cada una en un sector circular de igual área, como muestra la figura.\n\nPara determinar el área que le corresponde a cada persona, se divide $2\\pi$ entre 10 lo que determina el ángulo $\\theta$ de cada sector y se usa la fórmula del área de un sector circular $S$:\n\n$$S=r^2\\,\\dfrac{\\theta}{2}$$\n\ndonde $r$ es el radio de la circunferencia.\n\nUtilizando una aproximación de $\\pi=3$, ¿cuál es el área aproximada que le corresponde a cada persona?",
+        "difficulty": 1250,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "$3{,}6\\ \\text{m}^2$",
+            "$2{,}7\\ \\text{m}^2$",
+            "$9{,}0\\ \\text{m}^2$",
+            "$1{,}8\\ \\text{m}^2$"
+        ],
+        "correct_option": "$2{,}7\\ \\text{m}^2$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_03_12.webp"
+    },
+    {
+        "id": "S11-74080586b0",
+        "content": "Alfonso tiene tres empaques para almacenar dulces. Los empaques y las medidas de estos se muestran en la figura.\n\n1. Un cilindro cuya altura es $h=2$, y el radio de la base mide $r=\\left(\\dfrac{3}{2}\\right)$.\n2. Una caja de base cuadrada, cuya altura es $h=2$ y el lado de la base mide $L=\\left(\\dfrac{3}{2}\\right)$.\n3. Una esfera con radio $r=\\left(\\dfrac{3}{2}\\right)$.\n\n¿Cuál de las siguientes afirmaciones es verdadera respecto al volumen de los tres empaques?",
+        "difficulty": 1400,
+        "topic": "Geometría",
+        "subtopic": "sólidos y sus medidas",
+        "options": [
+            "El volumen del cilindro es mayor que el volumen de la caja; además, el volumen de la esfera es igual que el volumen del cilindro.",
+            "El volumen del cilindro es igual que el volumen de la caja; además, el volumen de la esfera es mayor que el volumen del cilindro.",
+            "El volumen del cilindro es menor que el volumen de la caja; además, el volumen de la esfera es igual que el volumen del cilindro.",
+            "El volumen del cilindro es mayor que el volumen de la caja; además, el volumen de la esfera es mayor que el volumen del cilindro."
+        ],
+        "correct_option": "El volumen del cilindro es mayor que el volumen de la caja; además, el volumen de la esfera es igual que el volumen del cilindro.",
+        "tags": [
+            "Argumentación",
+            "Contexto personal",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_03_13.webp"
+    },
+    {
+        "id": "S11-fb6193676a",
+        "content": "Un *octágono regular* es un polígono de ocho lados y ocho ángulos internos congruentes. La figura muestra un octágono regular inscrito en una circunferencia de radio 2.\n\nCon la expresión $x=\\dfrac{2\\operatorname{sen}45^\\circ}{\\operatorname{sen}67{,}5^\\circ}$ se puede calcular en el octágono de la figura, la medida del",
+        "difficulty": 1450,
+        "topic": "Geometría",
+        "subtopic": "polígonos y pirámides",
+        "options": [
+            "ángulo $OPQ$.",
+            "segmento $PQ$.",
+            "ángulo $QOP$.",
+            "segmento $OQ$."
+        ],
+        "correct_option": "segmento $PQ$.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_04_01.webp"
+    },
+    {
+        "id": "S11-dedbd6d4cb",
+        "content": "A un estudiante se le pide construir un triángulo isósceles dentro de una circunferencia. Para ello, el estudiante hace la construcción que se muestra en la figura, donde el punto $P$ es el centro de la circunferencia.\n\nCon base en la construcción, ¿qué condición es necesaria para que el triángulo sea isósceles?",
+        "difficulty": 1100,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "Que el lado $\\overline{RQ}$ mida diferente que los otros lados.",
+            "Que el $\\angle QPR$ sea un ángulo recto.",
+            "Que el $\\angle PQR$ sea un ángulo recto.",
+            "Que los lados $\\overline{PQ}$ y $\\overline{PR}$ sean radios de la circunferencia."
+        ],
+        "correct_option": "Que los lados $\\overline{PQ}$ y $\\overline{PR}$ sean radios de la circunferencia.",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_04_02.webp"
+    },
+    {
+        "id": "S11-3e3211bbea",
+        "content": "En el plano de tres lotes contiguos, $E$, $F$ y $G$, los frentes sobre la carrera primera miden 20 m, 50 m y 30 m, respectivamente. Las divisiones entre los lotes son segmentos paralelos y perpendiculares a la carrera primera. La suma de las medidas de los frentes sobre la carrera segunda es 120 m.\n\nLas medidas de los frentes de los lotes $E$, $F$, $G$ sobre la carrera segunda son, respectivamente,",
+        "difficulty": 1350,
+        "topic": "Geometría",
+        "subtopic": "teoremas de Pitágoras y Tales",
+        "options": [
+            "16 m, 41 m y 25 m.",
+            "24 m, 60 m y 36 m.",
+            "24 m, 64 m y 32 m.",
+            "40 m, 70 m y 50 m."
+        ],
+        "correct_option": "24 m, 60 m y 36 m.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-3f2cc41caa",
+        "content": "La gráfica de la figura muestra una sección de una cancha de béisbol; los vértices del triángulo $ABC$ están determinados por el *home*, el montículo del lanzador y la intersección de la línea de grama y la línea de *foul*.\n\nEl ángulo $BAC$ mide $45^\\circ$ y el ángulo $CBA$ mide $105^\\circ$.\n\n- $A$: *home*.\n- $B$: montículo del lanzador.\n- $C$: intersección de la línea de grama con la línea de *foul*.\n\nLa medida del ángulo $ACB$ es",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "$25^\\circ$.",
+            "$30^\\circ$.",
+            "$35^\\circ$.",
+            "$45^\\circ$."
+        ],
+        "correct_option": "$30^\\circ$.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_06_02.webp"
+    },
+    {
+        "id": "S11-b10f52218b",
+        "content": "La figura representa la vista frontal de una casa.\n\n$ADEC$ es un rectángulo, el ángulo $\\beta$ mide $120^\\circ$, y el ángulo $\\alpha$ mide $30^\\circ$ y es congruente con el ángulo $\\gamma$. El lado $AB$ mide 4 m.\n\nRecuerde: $\\operatorname{sen}30^\\circ=\\dfrac{1}{2}$, $\\cos30^\\circ=\\dfrac{\\sqrt{3}}{2}$, $\\operatorname{sen}120^\\circ=\\dfrac{\\sqrt{3}}{2}$, $\\cos120^\\circ=-\\dfrac{1}{2}$.\n\n¿Cuánto mide el ancho de la casa?",
+        "difficulty": 1450,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "2 m.",
+            "$2\\sqrt{3}$ m.",
+            "4 m.",
+            "$4\\sqrt{3}$ m."
+        ],
+        "correct_option": "$4\\sqrt{3}$ m.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_06_03.webp"
+    },
+    {
+        "id": "S11-2e478e6231",
+        "content": "Andrea construyó una cometa con cuatro triángulos de papel que cortó de dos rectángulos con las medidas que se señalan en los dibujos: un rectángulo de 40 cm por 30 cm, cuya diagonal mide 50 cm, del que salen los triángulos 1 y 2, y un rectángulo de 15 cm de alto cuya diagonal mide 25 cm, del que salen los triángulos 3 y 4. En la parte inferior de la figura se muestra la cometa armada.\n\nLa distancia entre los puntos $K$ y $S$ es",
+        "difficulty": 1400,
+        "topic": "Geometría",
+        "subtopic": "teoremas de Pitágoras y Tales",
+        "options": [
+            "40 cm.",
+            "55 cm.",
+            "60 cm.",
+            "75 cm."
+        ],
+        "correct_option": "60 cm.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_06_04.webp"
+    },
+    {
+        "id": "S11-0c8166851a",
+        "content": "En una industria construyen un tanque de forma cónica de radio 5 dm y altura 15 dm, para el almacenamiento de agua, pero por una falla en su construcción pierde agua a razón de 1 dm$^3$ por minuto. La figura 1 muestra la forma y las dimensiones del tanque; la figura 2, su sección transversal, en la que aparecen las medidas $x$, $r$ y $h$.\n\nAl cabo de $t$ minutos, $h(t)$ representa",
+        "difficulty": 1200,
+        "topic": "Geometría",
+        "subtopic": "sólidos y sus medidas",
+        "options": [
+            "la profundidad del agua en un instante $t$.",
+            "la altura del tanque en $t$ minutos.",
+            "el espacio desocupado en el tanque en un instante $t$.",
+            "el tiempo que tardó en desocuparse una parte del tanque."
+        ],
+        "correct_option": "la profundidad del agua en un instante $t$.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_07_01.webp"
+    },
+    {
+        "id": "S11-0524d9326f",
+        "content": "En un triángulo $ABC$, $a$, $b$ y $c$ son las longitudes de los lados opuestos a los vértices $A$, $B$ y $C$. Los siguientes teoremas relacionan lados y ángulos de un triángulo $ABC$ cualquiera.\n\n- Teorema del seno: $\\dfrac{\\operatorname{sen}A}{a}=\\dfrac{\\operatorname{sen}B}{b}=\\dfrac{\\operatorname{sen}C}{c}$\n- Teorema del coseno: $a^2=b^2+c^2-2bc\\cos A$, $b^2=a^2+c^2-2ac\\cos B$, $c^2=a^2+b^2-2ab\\cos C$\n\nEn el triángulo $ABC$, $AC=6$, $BC=6$ y $AB=8$. Es correcto afirmar que",
+        "difficulty": 1250,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "$4\\operatorname{sen}A=3\\operatorname{sen}C$",
+            "$\\operatorname{sen}B=\\operatorname{sen}C$",
+            "$3\\operatorname{sen}B=4\\operatorname{sen}C$",
+            "$6\\operatorname{sen}A=\\operatorname{sen}C$"
+        ],
+        "correct_option": "$4\\operatorname{sen}A=3\\operatorname{sen}C$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-b1d0023ac2",
+        "content": "En un triángulo $ABC$, $a$, $b$ y $c$ son las longitudes de los lados opuestos a los vértices $A$, $B$ y $C$. Los siguientes teoremas relacionan lados y ángulos de un triángulo $ABC$ cualquiera.\n\n- Teorema del seno: $\\dfrac{\\operatorname{sen}A}{a}=\\dfrac{\\operatorname{sen}B}{b}=\\dfrac{\\operatorname{sen}C}{c}$\n- Teorema del coseno: $a^2=b^2+c^2-2bc\\cos A$, $b^2=a^2+c^2-2ac\\cos B$, $c^2=a^2+b^2-2ab\\cos C$\n\nEn el triángulo $ABC$, $AB=8$, $BC=5$, el ángulo en $B$ mide $60^\\circ$, $b=AC$ y $\\alpha$ es el ángulo en $A$. Recuerde que $\\operatorname{sen}60^\\circ=\\dfrac{\\sqrt{3}}{2}$ y $\\cos60^\\circ=\\dfrac{1}{2}$.\n\nLos valores de $b$ y $\\operatorname{sen}\\alpha$ son",
+        "difficulty": 1400,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "$b=7$ y $\\operatorname{sen}\\alpha=\\dfrac{5\\sqrt{3}}{14}$",
+            "$b=7$ y $\\operatorname{sen}\\alpha=\\dfrac{5}{14}$",
+            "$b=7$ y $\\operatorname{sen}\\alpha=\\dfrac{5\\sqrt{3}}{10}$",
+            "$b=7$ y $\\operatorname{sen}\\alpha=\\dfrac{5}{10}$"
+        ],
+        "correct_option": "$b=7$ y $\\operatorname{sen}\\alpha=\\dfrac{5\\sqrt{3}}{14}$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-575585b414",
+        "content": "En un triángulo $ABC$, $a$, $b$ y $c$ son las longitudes de los lados opuestos a los vértices $A$, $B$ y $C$. Los siguientes teoremas relacionan lados y ángulos de un triángulo $ABC$ cualquiera.\n\n- Teorema del seno: $\\dfrac{\\operatorname{sen}A}{a}=\\dfrac{\\operatorname{sen}B}{b}=\\dfrac{\\operatorname{sen}C}{c}$\n- Teorema del coseno: $a^2=b^2+c^2-2bc\\cos A$, $b^2=a^2+c^2-2ac\\cos B$, $c^2=a^2+b^2-2ab\\cos C$\n\nSi en un triángulo $ABC$ se tiene que $\\cos A=0$, es posible que",
+        "difficulty": 1300,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "$a=b$",
+            "$b=c$",
+            "$c>a$",
+            "$b>a$"
+        ],
+        "correct_option": "$b=c$",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-6415d78dd7",
+        "content": "Dos triángulos $ABC$ y $A'B'C'$ son semejantes si se cumple uno cualquiera de los siguientes criterios:\n\n1. Los ángulos correspondientes son congruentes: $\\angle A\\cong\\angle A'$, $\\angle B\\cong\\angle B'$, $\\angle C\\cong\\angle C'$.\n2. Dos pares de lados correspondientes son proporcionales y los ángulos comprendidos son congruentes; por ejemplo, $\\dfrac{AB}{A'B'}=\\dfrac{AC}{A'C'}$ y $\\angle A\\cong\\angle A'$.\n3. Los lados correspondientes son proporcionales: $\\dfrac{AB}{A'B'}=\\dfrac{AC}{A'C'}=\\dfrac{BC}{B'C'}$.\n\nEn cada figura se muestra un par de triángulos. De los pares de triángulos, son semejantes los mostrados en las figuras",
+        "difficulty": 1350,
+        "topic": "Geometría",
+        "subtopic": "congruencia y semejanza",
+        "options": [
+            "1 y 2.",
+            "2 y 4.",
+            "1 y 3.",
+            "3 y 4."
+        ],
+        "correct_option": "2 y 4.",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_07_05.webp"
+    },
+    {
+        "id": "S11-745201343b",
+        "content": "Sea $ABC$ un triángulo, $D$ un punto de $\\overline{AB}$ y $E$ un punto de $\\overline{AC}$, como se muestra en la figura.\n\nSi $\\overline{DE}$ es paralelo a $\\overline{BC}$, se puede concluir que $\\dfrac{AB}{AD}=\\dfrac{BC}{DE}$, porque",
+        "difficulty": 1150,
+        "topic": "Geometría",
+        "subtopic": "congruencia y semejanza",
+        "options": [
+            "$\\angle AED=\\angle ABC$.",
+            "$AB=BC$ y $AD=DE$.",
+            "el triángulo $ADE$ es semejante al triángulo $ABC$.",
+            "el ángulo $ACB$ es congruente con el triángulo $BAC$."
+        ],
+        "correct_option": "el triángulo $ADE$ es semejante al triángulo $ABC$.",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_07_06.webp"
+    },
+    {
+        "id": "S11-5f952208c2",
+        "content": "Los triángulos sombreados que aparecen en cada figura son rectángulos. Sobre los lados de cada triángulo se han construido figuras planas semejantes.\n\nSi las áreas de los semicírculos 1 y 2 son respectivamente $\\dfrac{9}{2}\\pi$ cm$^2$ y $8\\pi$ cm$^2$, el diámetro del semicírculo 3 es",
+        "difficulty": 1350,
+        "topic": "Geometría",
+        "subtopic": "teoremas de Pitágoras y Tales",
+        "options": [
+            "6 cm.",
+            "8 cm.",
+            "9 cm.",
+            "10 cm."
+        ],
+        "correct_option": "10 cm.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_07_07.webp"
+    },
+    {
+        "id": "S11-96fd3dd662",
+        "content": "Si un prisma y una pirámide tienen la misma altura y las áreas de sus bases son iguales, siempre se cumple que el volumen del prisma es tres veces el volumen de la pirámide.\n\nRecuerde que: volumen del prisma $=$ área de la base $\\times$ altura; volumen de la pirámide $=\\dfrac{1}{3}$ área de la base $\\times$ altura.\n\nSi un prisma y una pirámide tienen alturas iguales, el área de sus bases es igual y el volumen del prisma es 810 cm$^3$, entonces el volumen de la pirámide es",
+        "difficulty": 950,
+        "topic": "Geometría",
+        "subtopic": "sólidos y sus medidas",
+        "options": [
+            "270 cm$^3$",
+            "810 cm$^3$",
+            "1.620 cm$^3$",
+            "2.430 cm$^3$"
+        ],
+        "correct_option": "270 cm$^3$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
         ]
     }
 ]
