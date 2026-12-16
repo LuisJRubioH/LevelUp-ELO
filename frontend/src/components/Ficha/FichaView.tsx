@@ -90,7 +90,9 @@ export function Blocks({ blocks }: { blocks: FichaBlock[] }) {
           );
         if (b.kind === "image" && b.src)
           return (
-            <figure key={i} className="fv-figure">
+            // A diagram (file named «…-esquema-…») is drawn smooth and kept to a readable width;
+            // KatIA's art keeps its pixels.
+            <figure key={i} className={"fv-figure" + (b.src.includes("-esquema-") ? " fv-diagram" : "")}>
               <img src={b.src} alt={b.alt ?? ""} loading="lazy" />
             </figure>
           );

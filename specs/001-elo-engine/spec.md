@@ -966,11 +966,14 @@ practising one topic, or the derived course rating (FR-029a) when practising the
   per-topic values, kept topics included, rounded by the browser, and frozen at submission.)*
 - **FR-020b** [CHANGE]: When a diagnostic result is shown, the system shall list each diagnosed topic
   with that diagnostic's correct and total answers and its strength (strong, intermediate, gap),
-  with no rating figure per topic. *(Today each topic shows the diagnostic's value, even where
+  with no rating figure per topic. The strengths read «Lo dominas», «Vas bien» and «Por reforzar»
+  (owner, 2026-12-12: «Brecha» is not a word a student understands). *(Today each topic shows the diagnostic's value, even where
   FR-021 kept the stored rating.)*
-- **FR-020c** [CHANGE]: When a diagnostic result is shown, the system shall mark each diagnosed topic
+- **FR-020c** [CHANGE]: When a diagnostic result is shown, the system shall know each diagnosed topic
   as **initialized** (this diagnostic set its starting rating, FR-020) or **kept** (it already
-  had practice and its rating was not changed, FR-021), and shall show the message of the
+  had practice and its rating was not changed, FR-021); only when the outcome is mixed shall the
+  screen mark the kept topics, as «Ya practicado» (owner, 2026-12-12: «Inicializado» is not
+  student language, and the message already says it). It shall show the message of the
   outcome: all initialized «Esta es tu valoración inicial»; all kept «Tu valoración se mantiene.
   Este diagnóstico te ayuda a identificar qué reforzar»; some of each «Conservamos tu valoración
   en los temas que ya practicaste y establecimos la inicial en los restantes».
