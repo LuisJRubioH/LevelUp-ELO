@@ -1,0 +1,134 @@
+{
+ "items": [
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "expresiones algebraicas",
+   "content": "En un experimento se toman dos muestras $E$ y $F$ de una misma población de bacterias en condiciones ambientales distintas.\n\nInicialmente, en la muestra $E$ hay 4.000 bacterias y en la muestra $F$ hay 500 bacterias. Las expresiones $2^{t}(4.000)$ y $2^{2t}(500)$ representan las cantidades de bacterias que hay en las muestras $E$ y $F$, respectivamente, cuando han transcurrido $t$ horas.\n\nLas muestras $E$ y $F$ tendrán la misma cantidad de bacterias para $t$ igual a",
+   "options": [
+    "1",
+    "3",
+    "4",
+    "8"
+   ],
+   "correct_option": "3",
+   "difficulty": 1350,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2012, pregunta 59"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "sucesiones y límites",
+   "content": "En la secuencia de figuras que aparecen a continuación, se representan polígonos regulares de lado 6, cada uno de ellos inscrito en una circunferencia. En cada polígono se señala el apotema.\n\nSi se continúa la secuencia, y el número de lados del polígono aumenta indefinidamente, la razón entre el perímetro del polígono y su apotema tiende a:",
+   "options": [
+    "$\\pi$.",
+    "$2\\pi$.",
+    "$3\\pi$.",
+    "$6\\pi$."
+   ],
+   "correct_option": "$2\\pi$.",
+   "difficulty": 1500,
+   "image": "algebra_calculo_06_02.png",
+   "competencia": "interpretacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2012, pregunta 62"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "expresiones algebraicas",
+   "content": "Se desea adquirir un terreno de forma cuadrada con un perímetro entre 4 y 20 metros. Si $x$ representa el lado del terreno, los valores que puede tomar $x$ para que el perímetro del terreno cumpla la condición dada son",
+   "options": [
+    "$4<x<20$",
+    "$0<x<16$",
+    "$2<x<10$",
+    "$1<x<5$"
+   ],
+   "correct_option": "$1<x<5$",
+   "difficulty": 1100,
+   "competencia": "formulacion",
+   "contexto": "personal",
+   "generico": false,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2012, pregunta 64"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "propiedades de las operaciones y notación científica",
+   "content": "El conjunto de divisores de un número natural es finito. Este conjunto puede tener un número par o impar de divisores. El subconjunto de los números naturales en que **todos** sus elementos tienen un número impar de divisores es:",
+   "options": [
+    "Triangulares: $\\{1, 3, 6, 10, 15, \\ldots\\}$",
+    "Cuadrados: $\\{1, 4, 9, 16, 25, \\ldots\\}$",
+    "Impares: $\\{1, 3, 5, 7, 9, \\ldots\\}$",
+    "Cubos: $\\{1, 8, 27, 64, 81, \\ldots\\}$"
+   ],
+   "correct_option": "Cuadrados: $\\{1, 4, 9, 16, 25, \\ldots\\}$",
+   "difficulty": 1450,
+   "competencia": "argumentacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2012, pregunta 65"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "funciones y sus gráficas",
+   "content": "Una pelota de caucho se deja caer desde determinada altura y rebota describiendo consecutivamente curvas parabólicas. En el primer rebote, cuando la pelota alcanza su altura máxima, 40 cm, se ha desplazado horizontalmente 30 cm respecto al punto de rebote. En el sistema de coordenadas cartesianas de la figura se representa el movimiento de la pelota en el primer rebote.\n\nLa ecuación que representa una parábola con vértice en $(h,k)$ y eje de simetría paralelo al eje $y$ es $y=n(x-h)^2+k$, donde $n$ es una constante real.\n\n¿Cuál de las siguientes ecuaciones describe el movimiento de la pelota en el primer rebote?",
+   "options": [
+    "$y=-\\dfrac{3}{160}(x+40)^2+30$",
+    "$y=-\\dfrac{2}{45}(x-30)^2-40$",
+    "$y=-\\dfrac{3}{160}(x-40)^2+30$",
+    "$y=-\\dfrac{2}{45}(x-30)^2+40$"
+   ],
+   "correct_option": "$y=-\\dfrac{2}{45}(x-30)^2+40$",
+   "difficulty": 1450,
+   "image": "algebra_calculo_06_05.png",
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2012, pregunta 66"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "relaciones lineales y razones de cambio",
+   "content": "La información del valor comercial de las acciones de dos empresas dedicadas a una misma actividad comercial, en la bolsa de valores durante 5 días de una misma semana, se presenta en la tabla (empresa 1) y en la gráfica (empresa 2).\n\n**Empresa 1**\n\n| Día | Valor de la acción (pesos) |\n|---|---|\n| 1 | 5.032 |\n| 2 | 6.103 |\n| 3 | 7.075 |\n| 4 | 8.084 |\n| 5 | 9.111 |\n\nSi se mantiene la tendencia en el comportamiento del valor de las acciones de estas empresas, ¿cuál es la diferencia esperada (aproximada) entre el valor de las acciones el día 6?",
+   "options": [
+    "1.500 pesos",
+    "1.000 pesos",
+    "2.000 pesos",
+    "2.500 pesos"
+   ],
+   "correct_option": "2.000 pesos",
+   "difficulty": 1300,
+   "image": "algebra_calculo_06_06.png",
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2012, pregunta 68"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "sucesiones y límites",
+   "content": "La ilustración muestra una secuencia de construcciones geométricas que se inicia con la construcción de la diagonal de un cuadrado de lado 1. En cada paso, a partir del 2, se construyó un rectángulo de altura 1 y base igual a la medida de la diagonal del rectángulo del paso anterior.\n\nSi se continúa la secuencia, el siguiente paso en el que la medida de la base del rectángulo corresponde a un número racional es",
+   "options": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "correct_option": "9",
+   "difficulty": 1300,
+   "image": "algebra_calculo_06_07.png",
+   "competencia": "interpretacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2012, pregunta 69"
+  }
+ ]
+}

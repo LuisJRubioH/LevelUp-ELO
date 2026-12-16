@@ -1,0 +1,172 @@
+{
+ "items": [
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "probabilidad",
+   "content": "Si se lanza una caja de fósforos, esta puede caer en cualquiera de las posiciones de la figura.\n\nLa tabla, construida después de efectuar 100 lanzamientos, muestra la probabilidad de caída en cada posición.\n\n| Posición | Probabilidad estimada |\n|---|---|\n| 1 | $p(1)=0{,}65$ |\n| 2 | $p(2)=0{,}22$ |\n| 3 | $p(3)=0{,}13$ |\n\nDespués de otros cien lanzamientos más, se espera que",
+   "options": [
+    "más de la mitad de las posiciones de caída corresponda a las posiciones 2 y 3.",
+    "las tres posiciones tengan aproximadamente la misma probabilidad entre ellas.",
+    "más de la mitad de todas las posiciones de caída corresponda a la posición 1.",
+    "el número de veces que cae la caja en la posición 2 se aproxime al 50 %."
+   ],
+   "correct_option": "más de la mitad de todas las posiciones de caída corresponda a la posición 1.",
+   "difficulty": 1000,
+   "image": "estadistica_06_01.png",
+   "competencia": "argumentacion",
+   "contexto": "personal",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2012, pregunta 46"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "representación de datos en tablas y gráficas",
+   "content": "La gráfica 1 muestra el rendimiento del *equipo K* en la penúltima temporada de un torneo de fútbol; y la tabla 1, el rendimiento de los cinco primeros equipos que participaron en la última temporada.\n\n**Tabla 1. Última temporada (cinco primeras posiciones)**\n\n| Equipo | Ganados | Empatados | Perdidos | Goles a favor | Goles en contra |\n|---|---|---|---|---|---|\n| I | 12 | 5 | 1 | 38 | 15 |\n| J | 13 | 2 | 3 | 37 | 19 |\n| K | 12 | 1 | 5 | 35 | 24 |\n| M | 10 | 2 | 6 | 32 | 27 |\n| N | 10 | 3 | 5 | 33 | 21 |\n\nRespecto al rendimiento del *equipo K*, en las dos temporadas, es correcto afirmar que",
+   "options": [
+    "perdió menos partidos en la penúltima temporada.",
+    "ganó más partidos en la última temporada.",
+    "anotó más goles en la penúltima temporada.",
+    "empató más partidos en la última temporada."
+   ],
+   "correct_option": "ganó más partidos en la última temporada.",
+   "difficulty": 1100,
+   "image": "estadistica_06_02.png",
+   "competencia": "interpretacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2012, pregunta 47"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "representación de datos en tablas y gráficas",
+   "content": "En un informe se reportaron las tres marcas de motos más vendidas en Colombia, durante el primer semestre del 2009, así como su respectivo precio. Los resultados se presentan en la tabla y en la figura.\n\n| Marca | Precio (pesos) |\n|---|---|\n| Marca 1 | 2.490.000 |\n| Marca 2 | 2.990.000 |\n| Marca 3 | 4.090.000 |\n\nCon base en la información, puede afirmarse que entre estas tres marcas,",
+   "options": [
+    "la más vendida no fue la de menor precio.",
+    "la menos vendida fue la de mayor precio.",
+    "la menos vendida no fue la de mayor precio.",
+    "la menos vendida fue la de menor precio."
+   ],
+   "correct_option": "la menos vendida no fue la de mayor precio.",
+   "difficulty": 1100,
+   "image": "estadistica_06_03.png",
+   "competencia": "interpretacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2012, pregunta 48"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "varianza, percentiles, mediana y correlación",
+   "content": "Se encuestó a un grupo de personas, de diferentes edades, sobre el dinero que gastaron en transporte público en el último mes. Las respuestas se registraron en la tabla.\n\n| Nombre | Edad | Dinero gastado (pesos) |\n|---|---|---|\n| Juana | 20 | 25.000 |\n| Steven | 23 | 28.000 |\n| Andrés | 24 | 31.000 |\n| Ana | 25 | 35.000 |\n| Camilo | 31 | 38.000 |\n| Sandra | 34 | 40.000 |\n| Anderson | 40 | 45.000 |\n\nDe acuerdo con la información de la tabla, la edad de estas personas y el dinero que gastaron en transporte público están correlacionados, porque",
+   "options": [
+    "las personas menores de 30 años gastan menos dinero.",
+    "a mayor edad más dinero se invierte en transporte y viceversa.",
+    "a menor edad más dinero se invierte en transporte y viceversa.",
+    "las personas mayores de 30 años gastan más dinero."
+   ],
+   "correct_option": "a mayor edad más dinero se invierte en transporte y viceversa.",
+   "difficulty": 1150,
+   "competencia": "argumentacion",
+   "contexto": "comunitario",
+   "generico": false,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2012, pregunta 50"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "probabilidad",
+   "content": "La tabla presenta el número de estudiantes admitidos en relación con la cantidad de inscritos en algunas universidades de una ciudad latinoamericana.\n\n| Universidad | Admitidos |\n|---|---|\n| Las Palmas | 1 de cada 30 |\n| Milenaria | 3 de cada 20 |\n| El Prado | 12 de cada 20 |\n| Kantiana | 13 de cada 30 |\n\n¿En cuál de las universidades mencionadas, un estudiante tiene mayor probabilidad de ser admitido?",
+   "options": [
+    "Milenaria.",
+    "Las Palmas.",
+    "El Prado.",
+    "Kantiana."
+   ],
+   "correct_option": "El Prado.",
+   "difficulty": 1150,
+   "competencia": "formulacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2012, pregunta 52"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "población, muestra e inferencia",
+   "content": "En una empresa donde trabajan 4.200 hombres y 6.300 mujeres, se quiere realizar una encuesta sobre satisfacción laboral a una muestra de 300 personas.\n\n¿Cuál de las siguientes es una muestra representativa?",
+   "options": [
+    "150 hombres y 150 mujeres elegidos al azar.",
+    "Los 300 primeros empleados que entren a trabajar en un día.",
+    "120 hombres y 180 mujeres elegidos al azar.",
+    "Los 300 trabajadores más antiguos."
+   ],
+   "correct_option": "120 hombres y 180 mujeres elegidos al azar.",
+   "difficulty": 1100,
+   "competencia": "argumentacion",
+   "contexto": "laboral",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2012, pregunta 55"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "representación de datos en tablas y gráficas",
+   "content": "Radio Nacional de Colombia creó una página web en conmemoración del bicentenario de la independencia de Colombia. La gráfica representa las causas por las cuales se visitó la página por los primeros 261 visitantes.\n\nDe acuerdo con la información anterior, es correcto afirmar que",
+   "options": [
+    "menos de 130 visitantes acudieron a la página para hacer tareas.",
+    "entre 15 y 25 visitantes acudieron a la página por casualidad o entretenerse.",
+    "aproximadamente 30 visitantes acudieron a la página por el interés hacia el tema.",
+    "más de 200 visitantes acudieron a la página para investigar o hacer tareas."
+   ],
+   "correct_option": "menos de 130 visitantes acudieron a la página para hacer tareas.",
+   "difficulty": 1200,
+   "image": "estadistica_06_07.png",
+   "competencia": "interpretacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2012, pregunta 60"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "representación de datos en tablas y gráficas",
+   "content": "El siguiente gráfico muestra el tiempo promedio que esperaba un usuario del servicio de salud en Colombia, en el año 2007, para ser atendido en urgencias según el régimen de afiliación declarado.\n\nSegún esta información, es correcto establecer que no existía gran variación en los tiempos de espera para ser atendido en las diferentes situaciones, porque",
+   "options": [
+    "el tiempo de espera de un usuario no afiliado para ser atendido era menor que el tiempo de espera de un usuario adscrito a cualquier régimen.",
+    "los tiempos de espera de los usuarios eran cercanos al promedio.",
+    "el tiempo de espera de un usuario adscrito al régimen especial era mayor que el tiempo de espera de un usuario adscrito a cualquier régimen o no afiliado.",
+    "los tiempos de espera de los usuarios no eran superiores a 50 minutos."
+   ],
+   "correct_option": "los tiempos de espera de los usuarios eran cercanos al promedio.",
+   "difficulty": 1250,
+   "image": "estadistica_06_08.png",
+   "competencia": "argumentacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2012, pregunta 61"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "promedio y rango",
+   "content": "En una empresa se desea crear un fondo de empleados. La condición inicial es que todos deben aportar la misma cantidad de dinero mensualmente.\n\nLa gráfica representa la distribución salarial de los empleados que van a formar parte del fondo (salarios en pesos).\n\nAl observar la gráfica, alguien sugiere que el aporte mensual de cada empleado debe ser el promedio del salario mensual de los empleados que van a formar parte del fondo. El tesorero responde acertadamente que seguir esta sugerencia no es conveniente, porque",
+   "options": [
+    "la mayoría de empleados no lograrían cubrirlo con su salario.",
+    "es un valor bajo respecto a los salarios de algunos empleados.",
+    "los empleados con menor salario tendrían que aportar gran parte de su sueldo.",
+    "este valor solo está al alcance de los empleados con mayor salario."
+   ],
+   "correct_option": "la mayoría de empleados no lograrían cubrirlo con su salario.",
+   "difficulty": 1250,
+   "image": "estadistica_06_09.png",
+   "competencia": "argumentacion",
+   "contexto": "laboral",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2012, pregunta 63"
+  }
+ ]
+}

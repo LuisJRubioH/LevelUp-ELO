@@ -1,0 +1,42 @@
+{
+ "items": [
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "polígonos y pirámides",
+   "content": "Un *octágono regular* es un polígono de ocho lados y ocho ángulos internos congruentes. La figura muestra un octágono regular inscrito en una circunferencia de radio 2.\n\nCon la expresión $x=\\dfrac{2\\operatorname{sen}45^\\circ}{\\operatorname{sen}67{,}5^\\circ}$ se puede calcular en el octágono de la figura, la medida del",
+   "options": [
+    "ángulo $OPQ$.",
+    "segmento $PQ$.",
+    "ángulo $QOP$.",
+    "segmento $OQ$."
+   ],
+   "correct_option": "segmento $PQ$.",
+   "difficulty": 1450,
+   "image": "geometria_04_01.png",
+   "competencia": "interpretacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2021, pregunta 31"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "figuras planas y sus medidas",
+   "content": "A un estudiante se le pide construir un triángulo isósceles dentro de una circunferencia. Para ello, el estudiante hace la construcción que se muestra en la figura, donde el punto $P$ es el centro de la circunferencia.\n\nCon base en la construcción, ¿qué condición es necesaria para que el triángulo sea isósceles?",
+   "options": [
+    "Que el lado $\\overline{RQ}$ mida diferente que los otros lados.",
+    "Que el $\\angle QPR$ sea un ángulo recto.",
+    "Que el $\\angle PQR$ sea un ángulo recto.",
+    "Que los lados $\\overline{PQ}$ y $\\overline{PR}$ sean radios de la circunferencia."
+   ],
+   "correct_option": "Que los lados $\\overline{PQ}$ y $\\overline{PR}$ sean radios de la circunferencia.",
+   "difficulty": 1100,
+   "image": "geometria_04_02.png",
+   "competencia": "argumentacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Icfes, cuadernillo Matemáticas Saber 11 2021, pregunta 36"
+  }
+ ]
+}

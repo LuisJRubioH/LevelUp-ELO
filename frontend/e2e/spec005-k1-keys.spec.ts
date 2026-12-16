@@ -23,8 +23,9 @@ test.describe("Spec 005 K1 — una key, su proveedor", () => {
     await page.goto("/student/procedure");
     await expect(page.getByRole("button", { name: /Analizar con IA/ })).toBeVisible();
 
-    // The key field stays; nothing offers a provider or a model.
-    await expect(page.getByPlaceholder("Tu API key (opcional)")).toHaveCount(1);
+    // Nothing offers a provider or a model. The student's sidebar has no key field either since
+    // the owner's design review of 2026-12-12 (N4): KatIA uses the system key.
+    await expect(page.getByPlaceholder("Tu API key (opcional)")).toHaveCount(0);
     await expect(page.locator('select[aria-label*="Proveedor"], select[aria-label*="Modelo"]')).toHaveCount(0);
     await expect(page.locator('option[value="anthropic"]')).toHaveCount(0);
   });
