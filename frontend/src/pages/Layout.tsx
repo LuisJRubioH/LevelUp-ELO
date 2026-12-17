@@ -22,6 +22,7 @@ import { ReportProblemButton } from "../components/ReportProblem/ReportProblemBu
 import { ThemeToggle } from "../components/ui/ThemeToggle";
 import { LanguageToggle } from "../components/ui/LanguageToggle";
 import { resetClientAccountState } from "../lib/accountCleanup";
+import { OwnApiKeyInput } from "../components/OwnApiKeyInput";
 
 interface NavItem {
   path: string;
@@ -270,12 +271,12 @@ Oulad
             <div id="ia-config-panel" className="mt-2 space-y-2">
               <div>
                 <label className="block text-xs text-slate-500 mb-1">{t("layout.apiKey")}</label>
-                <input
-                  type="password"
+                <OwnApiKeyInput
                   value={apiKey}
-                  onChange={(e) => setApiKey(e.target.value)}
+                  onChange={setApiKey}
                   placeholder="sk-... / gsk_..."
-                  className="w-full bg-slate-900 border border-slate-600 rounded text-xs text-slate-300 px-2 py-1 focus:outline-none focus:border-violet-500 placeholder-slate-600"
+                  inputClassName="w-full bg-slate-900 border border-slate-600 rounded text-xs text-slate-300 px-2 py-1 focus:outline-none focus:border-violet-500 placeholder-slate-600"
+                  buttonClassName="text-xs text-violet-400 hover:text-violet-300 shrink-0"
                 />
               </div>
               {apiKey && (

@@ -25,6 +25,7 @@ import { useSideDrawer } from "../../hooks/useSideDrawer";
 import { MobileBar } from "../../components/Layout/MobileBar";
 import "../Teacher/TeacherConsole.css";
 import "./AdminConsole.css";
+import { OwnApiKeyInput } from "../../components/OwnApiKeyInput";
 
 const NAV = [
   { path: "/admin", label: "nav.users", ic: "👤" },
@@ -194,11 +195,11 @@ export function AdminLayout({ children }: { children: ReactNode }) {
                 <span>{t("adminShell.aiKey")}</span>
                 <b>{apiKey ? t("adminShell.aiKeyOwn") : t("adminShell.aiKeySystem")}</b>
               </div>
-              <input
-                className="ai-input"
-                type="password"
+              <OwnApiKeyInput
+                inputClassName="ai-input"
+                buttonClassName="ai-show"
                 value={apiKey}
-                onChange={(e) => setApiKey(e.target.value)}
+                onChange={setApiKey}
                 placeholder={t("adminShell.aiKeyPlaceholder")}
               />
             </div>
