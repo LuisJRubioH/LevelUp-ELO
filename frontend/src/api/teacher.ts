@@ -557,7 +557,8 @@ export const teacherApi = {
     ),
 
   // ── Sprint C: plantillas de examen del docente ───────────────────────────
-  allCourses: () => api.get<{ id: string; name: string; block: string }[]>("/api/teacher/courses"),
+  allCourses: () =>
+    api.get<{ id: string; name: string; block: string; bank_only?: boolean }[]>("/api/teacher/courses"),
 
   examTemplates: (course_id?: string, include_archived = false) => {
     const qs = new URLSearchParams();

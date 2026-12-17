@@ -73,7 +73,7 @@ function Review({ result }: { result: ItemImportResult }) {
             <tr>
               <th className="text-left px-2 py-1.5">#</th>
               <th className="text-left px-2 py-1.5">Resultado</th>
-              <th className="text-left px-2 py-1.5">Curso</th>
+              <th className="text-left px-2 py-1.5">Materia</th>
               <th className="text-left px-2 py-1.5">Tema</th>
               <th className="text-left px-2 py-1.5">Detalle</th>
             </tr>

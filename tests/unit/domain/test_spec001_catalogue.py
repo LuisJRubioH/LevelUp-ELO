@@ -85,3 +85,10 @@ def test_spec001_catalogue_enrolment_needs_the_groups_teacher(group, expected):
     from src.domain.entities import catalogue_enrolment_group
 
     assert catalogue_enrolment_group(group, "algebra_basica") == expected
+
+
+@pytest.mark.parametrize("level", ["colegio", "semillero", "universidad", "concursos"])
+def test_spec001_a_bank_only_course_is_in_no_catalogue(level):
+    """Evaluar para Avanzar 8.° is only a question bank (user, 2026-12-14): no level lists it."""
+    assert not in_catalogue(level, "8", "evaluar_para_avanzar_8", "Colegio")
+    assert in_catalogue("colegio", None, "algebra_basica", "Colegio")

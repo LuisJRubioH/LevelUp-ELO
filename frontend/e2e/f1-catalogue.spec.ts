@@ -8,7 +8,7 @@ import { test, expect } from "./fixtures";
 import { injectAuth, mockStudentApi, MOCK_STUDENT } from "./helpers/auth";
 
 const NOTICE =
-  "Necesitamos registrar tu grado para mostrar tus cursos. Contacta a tu docente o al administrador.";
+  "Necesitamos registrar tu grado para mostrar tus materias. Contacta a tu docente o al administrador.";
 
 async function openCourses(page: Page, user: typeof MOCK_STUDENT, courses: object[]) {
   await mockStudentApi(page);

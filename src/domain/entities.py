@@ -49,10 +49,13 @@ def in_catalogue(level: Optional[str], grade, course_id: str, block: str) -> boo
     Spec 001 FR-028k. Every semillero course has block 'Semillero'; its grade is the id suffix
     (`algebra_semillero_6`), read by the course catalogue's `semillero_grade` (spec 008 O-C8). A
     semillero student without a valid grade has no catalogue: no grade is ever inferred. An
-    unknown or missing level falls back to universidad.
+    unknown or missing level falls back to universidad. A bank-only course (Evaluar para Avanzar
+    8.°) is in no catalogue.
     """
-    from src.domain.bank.catalogue import semillero_grade  # the catalogue imports this module
+    from src.domain.bank.catalogue import bank_only, semillero_grade  # it imports this module
 
+    if bank_only(course_id):
+        return False  # a question bank only, never a course to list (user, 2026-12-14)
     level = (level or LEVEL_UNIVERSIDAD).lower()
     if level not in VALID_LEVELS:
         level = LEVEL_UNIVERSIDAD

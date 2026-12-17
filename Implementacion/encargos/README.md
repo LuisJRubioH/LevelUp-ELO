@@ -82,4 +82,4 @@ referencia de identidad de KatIA. Los prompts viven en `Implementacion/image-pro
 | # | Encargo | Estado | Verificador |
 |---|---|---|---|
 | 11 | [Una imagen de prueba de KatIA por mundo nuevo (10.°, 11.° y Estadística)](ENCARGO_11_imagen_de_prueba_katia_10_11.md) | **siguiente**: 3 portadas. Con ellas la dueña aprueba el vestuario y el parecido antes de las 23 de la fase 1 | `check_encargo_11.py` |
-| 12 | [Fondos nuevos para el mapa del curso (uno por mundo y uno general)](ENCARGO_12_fondos_del_mapa.md) | **después del 11**: 8 fondos (4 × oscuro y claro), vistos desde arriba y con el centro tranquilo. Pedido por la dueña el 2026-12-12 | `check_encargo_12.py` |
+| 12 | [Fondos nuevos para el mapa del curso (uno por unidad y uno general)](ENCARGO_12_fondos_del_mapa.md) | **después del 11**: 28 fondos (56 imágenes, oscuro y claro) en tres lotes, vistos desde arriba y con el centro tranquilo. Pedido por la dueña el 2026-12-12; uno por unidad desde el 2026-12-14 | `check_encargo_12.py` |

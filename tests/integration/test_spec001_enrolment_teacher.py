@@ -24,7 +24,7 @@ from tests.integration.conftest import (
     sql,
 )
 
-REFUSAL = "Pide a tu docente una invitación para este curso."
+REFUSAL = "Pide a tu docente una invitación para esta materia."
 
 
 @pytest.fixture(autouse=True)

@@ -75,6 +75,23 @@ class TestGroups:
         )
         assert r.status_code == 400
 
+    def test_create_group_on_a_bank_only_course(self, api_client, teacher_headers):
+        """Evaluar para Avanzar 8.° is only a question bank (user, 2026-12-14): no group on it."""
+        r = api_client.post(
+            "/api/teacher/groups",
+            json={"course_id": "evaluar_para_avanzar_8", "group_name": "Grupo EPA8 Test"},
+            headers=teacher_headers,
+        )
+        assert r.status_code == 400
+        assert "banco de preguntas" in r.json()["detail"]
+
+    def test_courses_mark_the_bank_only_course(self, api_client, teacher_headers):
+        """Exams still draw on it, so it stays in the list, marked bank_only; no other is."""
+        r = api_client.get("/api/teacher/courses", headers=teacher_headers)
+        assert r.status_code == 200
+        marked = {c["id"] for c in r.json() if c["bank_only"]}
+        assert marked <= {"evaluar_para_avanzar_8"}
+
     def test_create_group_empty_name(self, api_client, teacher_headers):
         """Nombre de grupo vacío → 422 (Pydantic)."""
         r = api_client.post(

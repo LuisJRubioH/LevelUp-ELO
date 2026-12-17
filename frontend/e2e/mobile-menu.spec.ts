@@ -14,11 +14,11 @@ const menuButton = (page: Page) => page.getByRole("button", { name: "Menú" });
 const drawer = (page: Page) => page.locator("#tc-side");
 
 test.describe("Menú móvil del panel", () => {
-  test("estudiante en el móvil: el menú da cerrar sesión, exámenes, procedimiento y reportar", async ({ page }) => {
+  test("estudiante en el móvil: el menú da cerrar sesión, exámenes y reportar, sin pestaña de procedimiento", async ({ page }) => {
     await page.setViewportSize(PHONE);
     await mockStudentApi(page);
     await page.route("**/api/auth/logout", (route) => route.fulfill({ json: { ok: true } }));
-    await page.route("**/api/student/procedures", (route) => route.fulfill({ json: { submissions: [] } }));
+    await page.route("**/api/student/exam/pending", (route) => route.fulfill({ json: [] }));
     await injectAuth(page);
     await page.goto("/student/stats");
 
@@ -29,12 +29,13 @@ test.describe("Menú móvil del panel", () => {
     await expect(drawer(page)).toBeVisible();
     await expect(page.getByRole("button", { name: "Cerrar menú" })).toBeFocused();
     await expect(drawer(page).getByRole("link", { name: /Exámenes/ })).toBeVisible();
-    await expect(drawer(page).getByRole("link", { name: /Procedimiento/ })).toBeVisible();
+    // Procedures are uploaded from Practice and Exams, not from a tab of their own.
+    await expect(drawer(page).getByRole("link", { name: /Procedimiento/ })).toHaveCount(0);
     await expect(drawer(page).getByRole("button", { name: /Reportar un problema/ })).toBeVisible();
 
     // A link closes the drawer and navigates.
-    await drawer(page).getByRole("link", { name: /Procedimiento/ }).click();
-    await expect(page).toHaveURL("/student/procedure");
+    await drawer(page).getByRole("link", { name: /Exámenes/ }).click();
+    await expect(page).toHaveURL("/student/exam");
     await expect(drawer(page)).toBeHidden();
 
     // Escape closes it too.

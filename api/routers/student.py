@@ -165,7 +165,7 @@ def _require_enrolment(service: StudentService, user_id: int, course_id: str) ->
         service.ensure_enrolled(user_id, course_id)
     except PermissionError:
         raise HTTPException(
-            status_code=status.HTTP_403_FORBIDDEN, detail="No estás inscrito en este curso."
+            status_code=status.HTTP_403_FORBIDDEN, detail="No estás inscrito en esta materia."
         )
 
 
@@ -190,7 +190,7 @@ def _path_access(repo, user: dict, course_id: str) -> bool:
     ):
         return True
     raise HTTPException(
-        status_code=status.HTTP_403_FORBIDDEN, detail="No estás inscrito en este curso."
+        status_code=status.HTTP_403_FORBIDDEN, detail="No estás inscrito en esta materia."
     )
 
 
@@ -543,7 +543,7 @@ def enroll(body: EnrollRequest, user: CurrentUser, repo: RepoDep):
     if body.course_id not in valid_ids:
         raise HTTPException(
             status_code=status.HTTP_404_NOT_FOUND,
-            detail=f"El curso '{body.course_id}' no existe.",
+            detail=f"La materia '{body.course_id}' no existe.",
         )
     service = _make_service(repo)
     try:
@@ -552,12 +552,12 @@ def enroll(body: EnrollRequest, user: CurrentUser, repo: RepoDep):
         # Spec 001 FR-028v (delivery TCH): no enrolment without a teacher.
         raise HTTPException(
             status_code=status.HTTP_403_FORBIDDEN,
-            detail="Pide a tu docente una invitación para este curso.",
+            detail="Pide a tu docente una invitación para esta materia.",
         )
     except PermissionError:
         # Spec 001 FR-028m: other levels' courses are reached only through an invitation.
         raise HTTPException(
-            status_code=status.HTTP_403_FORBIDDEN, detail="Ese curso no está en tu catálogo."
+            status_code=status.HTTP_403_FORBIDDEN, detail="Esa materia no está en tu catálogo."
         )
     return {"message": f"Matriculado en {body.course_id} correctamente."}
 
@@ -571,7 +571,7 @@ _INVITATION_REFUSALS = {
     ),
     "expired": (status.HTTP_410_GONE, "Este código venció. Pide uno nuevo a tu docente."),
     "already_member": (status.HTTP_409_CONFLICT, "Ya estás en este grupo."),
-    "no_course": (status.HTTP_400_BAD_REQUEST, "El grupo no tiene un curso asignado."),
+    "no_course": (status.HTTP_400_BAD_REQUEST, "El grupo no tiene una materia asignada."),
 }
 
 
@@ -1479,7 +1479,7 @@ def exam_submit(
         raise HTTPException(status_code=status.HTTP_409_CONFLICT, detail=ON_PAPER)
     _require_enrolment(_make_service(repo), user["user_id"], run["course_id"])
     if body.course_id and body.course_id != run["course_id"]:
-        raise HTTPException(status_code=400, detail="El curso no corresponde a la sesión.")
+        raise HTTPException(status_code=400, detail="La materia no corresponde a la sesión.")
     if body.template_id is not None and body.template_id != run["template_id"]:
         raise HTTPException(status_code=400, detail="La plantilla no corresponde a la sesión.")
     # FR-021, IN (FR-069): this session counts as an attempt only while the template has one
@@ -1724,7 +1724,7 @@ def diagnostic_submit(
         seen_item_ids.add(ans.item_id)
         item_db = repo.get_item_by_id(ans.item_id)
         if not item_db or item_db.get("course_id") != course_id:
-            raise HTTPException(status_code=400, detail="Ítem ajeno al curso diagnosticado.")
+            raise HTTPException(status_code=400, detail="Ítem ajeno a la materia diagnosticada.")
         if ans.selected_option and ans.selected_option not in item_db.get("options", []):
             raise HTTPException(status_code=400, detail="Opción inválida en el diagnóstico.")
         topic = item_db.get("topic") or course_id
@@ -2036,7 +2036,7 @@ def prealgebra_summary(course_id: str, user: CurrentUser, repo: RepoDep):
     """
     store = lesson_course(course_id)  # spec 003 OL (FR-066)
     if store is None:
-        raise HTTPException(status_code=404, detail="Este curso no tiene ruta de aprendizaje")
+        raise HTTPException(status_code=404, detail="Esta materia no tiene ruta de aprendizaje")
     # One student's progress: a preview has none to summarise (the teacher's view is L4).
     _refuse_preview(_path_access(repo, user, course_id))
     state_of = _lesson_states(repo, user["user_id"], store)

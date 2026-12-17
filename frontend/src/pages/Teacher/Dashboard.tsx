@@ -44,9 +44,9 @@ const NO_FIGURES: ConsoleFigures = {
 };
 /** Spec 006 FR-041c: the screen names what a set is ranked on. */
 const basisLabel = (b: ConsoleBasis) =>
-  b.kind === "course" ? `Por ELO de ${b.course_name}` : "Por la media de sus cursos contigo";
+  b.kind === "course" ? `Por ELO de ${b.course_name}` : "Por la media de sus materias contigo";
 const basisShort = (b: ConsoleBasis) =>
-  b.kind === "course" ? `ELO · ${b.course_name}` : "ELO · sus cursos contigo";
+  b.kind === "course" ? `ELO · ${b.course_name}` : "ELO · sus materias contigo";
 const WINDOWS: { days: ConsoleWindow; label: string }[] = [
   { days: "7", label: "7d" },
   { days: "30", label: "30d" },
@@ -327,7 +327,7 @@ function MetricsView({
       )}
       <div className="metric-card">
         <h4>Dominio por tópico</h4>
-        <div className="mc-sub">Acierto promedio de los estudiantes en cada curso</div>
+        <div className="mc-sub">Acierto promedio de los estudiantes en cada materia</div>
         {topics.length === 0 ? (
           <p style={{ color: "var(--mute)", fontSize: 13 }}>Sin datos de tópicos todavía.</p>
         ) : (

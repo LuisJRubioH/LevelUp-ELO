@@ -4920,7 +4920,7 @@ class PostgresRepository:
                 elif course_id is not None:
                     cursor.execute("SELECT 1 FROM courses WHERE id = %s", (course_id,))
                     if cursor.fetchone() is None:
-                        message = "El curso no existe."
+                        message = "La materia no existe."
             conn.commit()
         finally:
             self.put_connection(conn)

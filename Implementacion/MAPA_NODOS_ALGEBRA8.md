@@ -83,6 +83,22 @@ Un sub-espacio por nivel, vocabulario sin cruces (regla del guión maestro):
 > `algebra_basica` (V2-R15) y la posición la fija `unlock_after`. Un solo curso, sin tocar
 > `_COURSE_BLOCK_MAP` ni los dos repositorios.
 
+> **Ruta aprobada 2026-12-16 — después de Bagdad, el viaje sigue.** La dueña quería llevar a
+> KatIA «de Grecia hasta China». Bagdad se queda con N7 (troqueles) y N8 (caravana), que ya
+> existen como ALG-N2 y ALG-N3. Las salas que esta tabla ponía en Bagdad para N9 (acequias), N10
+> (balanza) y N11 (observatorio) se reemplazan por cuatro paradas, en este orden:
+>
+> | Nivel | Parada | Vínculo matemático (ambientación, verificar antes de escribir el guion) |
+> |---|---|---|
+> | N9 · Fracciones algebraicas | México, ciudad maya | los dos calendarios (260 y 365 días) coinciden cada 52 años: el MCM del denominador común |
+> | N10 · Ecuaciones | Perú, el quipu inca | la cuerda del total vale la suma de las cuerdas que cuelgan: dos lados que valen lo mismo |
+> | N10 · Inecuaciones | Islas del sudeste asiático | la canoa de comercio tiene carga máxima: «no más de» |
+> | N11 · Función lineal y sistemas | China antigua, los Nueve Capítulos | sistemas con varillas de cálculo y la regla de «exceso y defecto» |
+>
+> El imperio inca es del siglo XV, no de la Antigüedad; la ruta no va en orden cronológico (ya
+> no lo hacía: Grecia → Kemet → Bagdad). Los fondos del mapa de estas paradas están en el
+> encargo 12, lote 3.
+
 Retrofuturismo: mecanismos puntuales (astrolabio, noria, prensa), nunca sci-fi.
 Regla dura heredada: ningún objeto concreto se repite más de 2 veces dentro del mismo nivel.
 

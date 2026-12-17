@@ -312,7 +312,7 @@ test.describe("Spec 009 · importación inicial de estudiantes", () => {
     await page.getByRole("button", { name: "Crear grupo" }).click();
     const form = page.getByRole("form", { name: "Crear grupo" });
     await form.getByLabel("Nombre del grupo").fill("Semillero 9 B");
-    await form.getByLabel("Curso").selectOption("semillero_9");
+    await form.getByLabel("Materia").selectOption("semillero_9");
     await form.getByLabel("Institución").fill("Colegio Inventado");
     await form.getByLabel("Grado").selectOption("9");
     await form.getByRole("button", { name: "Crear", exact: true }).click();

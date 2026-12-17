@@ -253,7 +253,7 @@ errores y el catálogo completo— en
 | Bloque | Cursos |
 |---|---|
 | **Universidad** | Álgebra Lineal, Cálculo Diferencial / Integral / Varias Variables, Ecuaciones Diferenciales, Probabilidad |
-| **Colegio** | Álgebra Básica, Aritmética Básica, Trigonometría, Geometría, Evaluar para Avanzar 8 |
+| **Colegio** | Álgebra Básica, Aritmética Básica, Trigonometría, Geometría (Evaluar para Avanzar 8 queda solo como banco de preguntas: alimenta la Olimpiada 8.° y los exámenes, sin matrícula) |
 | **Concursos** | DIAN, SENA |
 | **Semillero** | Álgebra, Aritmética, Geometría, Lógica, Conteo y Combinatoria, Probabilidad — grados 6°–11° |
 

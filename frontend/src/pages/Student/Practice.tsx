@@ -22,6 +22,7 @@ import { usePracticeStore } from "../../stores/practiceStore";
 import { useSettingsStore } from "../../stores/settingsStore";
 import { ProcedureSection } from "../../components/Procedure/ProcedureSection";
 import { FichaReview } from "../../components/Ficha/FichaReview";
+import { formatDecimal } from "../../lib/formatDecimal";
 import "./StudentContent.css";
 
 /** Estima delta ELO antes de enviar (K=24, fórmula ELO clásica). */
@@ -347,7 +348,7 @@ export function Practice() {
                   {Math.round(lastAnswer.eloAfter)}
                 </span>{" "}
                 ({lastAnswer.deltaElo >= 0 ? "+" : ""}
-                {lastAnswer.deltaElo.toFixed(1)})
+                {formatDecimal(lastAnswer.deltaElo)})
               </p>
             </div>
           </div>
