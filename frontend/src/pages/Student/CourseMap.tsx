@@ -16,6 +16,8 @@ import { useTranslation } from "react-i18next";
 import { studentApi, type MapNode } from "../../api/student";
 import { usePracticeStore } from "../../stores/practiceStore";
 import { RouteMap } from "./RouteMap";
+import { MapBands } from "./MapBands";
+import { levelBackground, mapBands } from "./mapBackgrounds";
 import "./CourseMap.css";
 
 // geometría del lienzo (igual que el prototipo, sin banners de unidad)
@@ -90,7 +92,7 @@ export function CourseMap() {
     enabled: !!courseId,
   });
 
-  const { laid, height, segments, completedCount, side } = useMemo(() => {
+  const { laid, height, bands, segments, completedCount, side } = useMemo(() => {
     let nodes = data?.nodes ?? [];
     // ponytail: solo en dev, relleno hasta 12 nodos para probar el scroll.
     // Nunca en prod (import.meta.env.DEV es false en build).
@@ -137,14 +139,20 @@ export function CourseMap() {
       });
     }
 
+    const h = laidNodes.length ? TOP + (laidNodes.length - 1) * GAP + BOTTOM : 400;
     return {
       laid: laidNodes,
-      height: laidNodes.length ? TOP + (laidNodes.length - 1) * GAP + BOTTOM : 400,
+      height: h,
+      bands: mapBands(
+        laidNodes.map((n) => ({ y: n.y, bg: levelBackground(courseId, n.node_id) })),
+        GAP,
+        h,
+      ),
       segments: segs,
       completedCount: laidNodes.filter((n) => n.state === "completed").length,
       side: guided.length > 0 ? nodes.filter((n) => !n.node_id) : [],
     };
-  }, [data]);
+  }, [data, courseId]);
 
   // Spec 008 FR-096: 10.° y 11.° recorren la ruta del mapa de contenido; sus nodos por tema
   // quedan abajo como práctica opcional, igual que la práctica adaptativa de 8.°.
@@ -247,6 +255,8 @@ export function CourseMap() {
       ) : (
       <div className="lm-stage">
         <div className="lm-canvas" style={{ height }}>
+          {/* fondo de cada nivel (Álgebra básica); los demás cursos, el general del escenario */}
+          <MapBands bands={bands} />
           {/* sendero de piedras: cinta tenue debajo + perlas coloreadas por avance */}
           <svg className="lm-trail" width={MAP_W} height={height} viewBox={`0 0 ${MAP_W} ${height}`} preserveAspectRatio="none" aria-hidden="true">
             {segments.map((s, i) => (

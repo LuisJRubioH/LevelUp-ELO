@@ -64,24 +64,46 @@ html.light .lue-map {
 .lue-map .lm-bar-track i { display: block; height: 100%; border-radius: 6px; background: linear-gradient(90deg, var(--accent-2), var(--accent-2-soft)); transition: width .6s cubic-bezier(.2,.7,.2,1); }
 
 /* ============================================================ COLUMNA CENTRAL
-   Fondo = camino de piedras pixelart (WebP tileable, versión clara/oscura) en
-   el ::before del STAGE + glow superior. Strip centrado de 402px con los
-   bordes laterales difuminados (mask). El sendero SVG de perlas (.lm-trail)
-   se pinta encima para marcar el avance. */
+   Fondo = el lugar general pixelart (mesa de dibujo, WebP en tira, versión
+   clara/oscura) en el ::before del STAGE + glow superior. Strip centrado de
+   402px con los bordes laterales difuminados (mask). Los cursos con fondo por
+   unidad (10.°, 11.°, Álgebra básica) pintan encima sus franjas (.lm-band,
+   mapBackgrounds.tsx). El sendero SVG de perlas (.lm-trail) va encima de todo
+   para marcar el avance. */
 .lue-map .lm-stage { position: relative; overflow: hidden; padding: 8px 0 40px; }
 .lue-map .lm-stage::before {
   content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none;
-  background: url("/map-path-dark.webp") center top / 402px auto repeat-y;
+  background: url("/mapa/m-g-oscuro.webp") center top / 402px auto repeat-y;
   -webkit-mask-image: linear-gradient(90deg, transparent calc(50% - 205px), #000 calc(50% - 168px), #000 calc(50% + 168px), transparent calc(50% + 205px));
           mask-image: linear-gradient(90deg, transparent calc(50% - 205px), #000 calc(50% - 168px), #000 calc(50% + 168px), transparent calc(50% + 205px));
 }
-html.light .lue-map .lm-stage::before { background-image: url("/map-path-light.webp"); }
+html.light .lue-map .lm-stage::before { background-image: url("/mapa/m-g-claro.webp"); }
 .lue-map .lm-stage::after {
   content: ""; position: absolute; top: -40px; left: 50%; transform: translateX(-50%);
   width: 620px; height: 380px; border-radius: 50%; z-index: 0; pointer-events: none;
   background: var(--glow-a); filter: blur(120px); opacity: .4;
 }
 .lue-map .lm-canvas { position: relative; z-index: 1; width: 402px; max-width: 100%; margin-inline: auto; }
+
+/* ---------- LAYER 0 — fondo de cada unidad ----------
+   Una franja por unidad (o nivel), con la tira de su lugar repetida hacia
+   abajo. El contenedor difumina los bordes laterales como el ::before; cada
+   franja se funde arriba sobre la anterior (y la última abajo, sobre el fondo
+   general). Las imágenes por lugar están en mapBackgrounds.css. */
+.lue-map .lm-bands {
+  position: absolute; inset: 0; z-index: 0; pointer-events: none;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 37px, #000 calc(100% - 37px), transparent 100%);
+          mask-image: linear-gradient(90deg, transparent 0, #000 37px, #000 calc(100% - 37px), transparent 100%);
+}
+.lue-map .lm-band { position: absolute; left: 0; right: 0; background: center top / 402px auto repeat-y; }
+.lue-map .lm-band.fade-top {
+  -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 56px);
+          mask-image: linear-gradient(180deg, transparent 0, #000 56px);
+}
+.lue-map .lm-band.fade-top.fade-bottom {
+  -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 56px, #000 calc(100% - 56px), transparent 100%);
+          mask-image: linear-gradient(180deg, transparent 0, #000 56px, #000 calc(100% - 56px), transparent 100%);
+}
 
 /* ---------- LAYER 1 — sendero (cinta tenue + piedras/perlas) ----------
    La trama de "piedras" es un dash muy corto (0.5) con gran separación: cada

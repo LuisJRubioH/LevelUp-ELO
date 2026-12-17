@@ -15,6 +15,8 @@ import { useTranslation } from "react-i18next";
 import { AnimatePresence, motion } from "framer-motion";
 import type { RouteStep } from "../../api/student";
 import { usePracticeStore } from "../../stores/practiceStore";
+import { MapBands } from "./MapBands";
+import { mapBands, routeUnitBackground } from "./mapBackgrounds";
 
 // geometría del lienzo: la misma que CourseMap (el PNG del camino se calza con GAP)
 const MAP_W = 402;
@@ -101,7 +103,7 @@ export function RouteMap({
     return () => window.removeEventListener("keydown", onKey);
   }, [open]);
 
-  const { slots, height, segments } = useMemo(() => {
+  const { slots, height, bands, segments } = useMemo(() => {
     const out: Slot[] = [];
     let slot = 0;
     let unit = "";
@@ -143,12 +145,21 @@ export function RouteMap({
         traveled: a.step.state === "completed",
       });
     }
+    const h = TOP + Math.max(0, slot - 1) * GAP + BOTTOM;
     return {
       slots: out,
-      height: TOP + Math.max(0, slot - 1) * GAP + BOTTOM,
+      height: h,
+      bands: mapBands(
+        out.map((s) => ({
+          y: s.y,
+          bg: routeUnitBackground(courseId, s.kind === "unit" ? s.unit : s.step.unit),
+        })),
+        GAP,
+        h,
+      ),
       segments: segs,
     };
-  }, [steps]);
+  }, [steps, courseId]);
 
   const openStep = (step: RouteStep) => {
     if (step.kind === "lesson" && step.lesson) {
@@ -170,6 +181,8 @@ export function RouteMap({
       <div className="lm-stage">
         <p className="lm-route-note">{t("courseMap.route.free")}</p>
         <div className="lm-canvas" style={{ height }}>
+          {/* fondo de cada unidad: el lugar donde está KatIA en ella */}
+          <MapBands bands={bands} />
           <svg
             className="lm-trail"
             width={MAP_W}
