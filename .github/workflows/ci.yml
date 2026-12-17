@@ -195,7 +195,9 @@ jobs:
     needs: [db-sync]
     services:
       postgres:
-        image: postgres:16-alpine
+        # Same official image, through Google's Docker Hub mirror: anonymous pulls from Docker Hub
+        # were refused (429) on 2026-12-16 and failed this job on main and on open PRs.
+        image: mirror.gcr.io/library/postgres:16-alpine
         env:
           POSTGRES_USER: levelup_audit
           POSTGRES_PASSWORD: audit_local_only
@@ -399,7 +401,9 @@ jobs:
     timeout-minutes: 25
     services:
       postgres:
-        image: postgres:16-alpine
+        # Same official image, through Google's Docker Hub mirror: anonymous pulls from Docker Hub
+        # were refused (429) on 2026-12-16 and failed this job on main and on open PRs.
+        image: mirror.gcr.io/library/postgres:16-alpine
         env:
           POSTGRES_USER: levelup_audit
           POSTGRES_PASSWORD: audit_local_only
