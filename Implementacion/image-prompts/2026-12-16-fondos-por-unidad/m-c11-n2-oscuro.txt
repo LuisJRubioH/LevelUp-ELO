@@ -1,0 +1,23 @@
+refined educational pixel art, high-quality 16/32-bit style, visible pixel clusters, clean
+pixelated edges, block shading and subtle dithering; NO hyperrealistic painting or smooth
+illustration. Seamless-feeling top-down texture seen from directly above, portrait 2:3 frame.
+Calm, low-contrast centre (the middle 60 % of the width nearly empty, like a quiet surface), small
+decorative details only near the left and right edges. No path, no road, no line running down the
+middle. No characters, no people, no animals, no readable text, letters or numbers, no logos, no
+frame or border.
+
+for a dark interface: deep night-blue and charcoal base, details in muted
+tones, a few small teal (#2dd4bf) and soft violet (#a78bfa) glints, overall brightness low so white
+labels stay readable on top.
+
+Cream parchment seen from above: near the left edge a corner of a fine square grid, near the
+right edge a corner of concentric circles and rays, a pair of compasses, a pin with a string, an
+ink pot and a sand shaker. Centre: blank parchment.
+
+Native portrait PNG, 2:3 aspect ratio, at least 1024 pixels wide. Strict ORTHOGRAPHIC TOP-DOWN view, perpendicular to the flat surface. The entire middle 60 percent of the width is a continuous almost empty low-contrast surface. All substantial objects, decorative diagrams, coast fragments, roof fragments, lantern glow and instrument parts stay within the outermost 20 percent on either side. NO centre route, road, vertical stripe, horizon, sky, oblique perspective, standing figures or building elevations. Small items lie flat and remain coherent if the app mirrors the image vertically. No text, labels, numerals, letters, signatures or logos: written marks on papers and instruments are tiny dots or short dashes only. Instrument graduations use unnumbered short ticks. No decorative flowers or unrelated props unless the scene requests leaves.
+
+UI safety margin: keep substantial objects entirely within the outermost 15 percent of the image on either side. Crop books and instruments by the canvas edges as needed; only small fragments are visible. The middle 70 percent stays almost empty, softly shaded and uninterrupted. No object reaches into that middle strip.
+
+For dark mode, the parchment centre is deep blue-charcoal and almost blank. Square-grid and polar-grid fragments are confined to the extreme side margins; no grid line, ray, circle, string or diagram enters the central 70 percent. All instruments are flat overhead silhouettes with no labels.
+
+Intentos: 1

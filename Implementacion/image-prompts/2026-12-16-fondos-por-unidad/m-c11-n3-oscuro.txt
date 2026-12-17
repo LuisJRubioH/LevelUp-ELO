@@ -1,0 +1,27 @@
+Referencia de edicion: generacion previa exec-c316ed62-eac5-493f-afc4-0ec4b1fa650c.png
+
+refined educational pixel art, high-quality 16/32-bit style, visible pixel clusters, clean
+pixelated edges, block shading and subtle dithering; NO hyperrealistic painting or smooth
+illustration. Seamless-feeling top-down texture seen from directly above, portrait 2:3 frame.
+Calm, low-contrast centre (the middle 60 % of the width nearly empty, like a quiet surface), small
+decorative details only near the left and right edges. No path, no road, no line running down the
+middle. No characters, no people, no animals, no readable text, letters or numbers, no logos, no
+frame or border.
+
+for a dark interface: deep night-blue and charcoal base, details in muted
+tones, a few small teal (#2dd4bf) and soft violet (#a78bfa) glints, overall brightness low so white
+labels stay readable on top.
+
+A rough farmhouse table seen from above: at the edges a row of wooden rod pieces, each half as
+long as the last, a sheet with polygons drawn inside a circle, a candle, a small knife, sawdust
+and a few apple leaves. Centre: plain weathered wood.
+
+Native portrait PNG, 2:3 aspect ratio, at least 1024 pixels wide. Strict ORTHOGRAPHIC TOP-DOWN view, perpendicular to the flat surface. The entire middle 60 percent of the width is a continuous almost empty low-contrast surface. All substantial objects, decorative diagrams, coast fragments, roof fragments, lantern glow and instrument parts stay within the outermost 20 percent on either side. NO centre route, road, vertical stripe, horizon, sky, oblique perspective, standing figures or building elevations. Small items lie flat and remain coherent if the app mirrors the image vertically. No text, labels, numerals, letters, signatures or logos: written marks on papers and instruments are tiny dots or short dashes only. Instrument graduations use unnumbered short ticks. No decorative flowers or unrelated props unless the scene requests leaves. The nested polygons are INSCRIBED inside the same circle: all vertices lie on the circumference and no polygon extends outside it.
+
+UI safety margin: keep substantial objects entirely within the outermost 15 percent of the image on either side. Crop books and instruments by the canvas edges as needed; only small fragments are visible. The middle 70 percent stays almost empty, softly shaded and uninterrupted. No object reaches into that middle strip.
+
+Keep the rod-halving sequence as a tiny row along one extreme side, not across the centre. A small paper fragment at the other side shows one circle containing clearly inscribed polygons, with every polygon vertex on the circle and no external polygon. The candle is a round wax pool and small glow seen directly overhead. All objects lie flat; no text, digits or extra diagrams.
+
+Precise local correction: shrink the entire geometry paper and drawing by about HALF and place it within the extreme RIGHTMOST 15 percent. It must not reach into the central area. On the small sheet draw one circle, a regular hexagon whose six corners lie on the circumference, and a triangle joining ALTERNATING THREE HEXAGON CORNERS. The triangle's top corner coincides with the hexagon top corner at the circle's very top; its lower two corners coincide with the hexagon's lower-left and lower-right corners on the same circle. No triangle corner floats inside the circle, no external polygon, no extra faint nested shapes. Preserve every other object, wood texture and candle position.
+
+Intentos: 2

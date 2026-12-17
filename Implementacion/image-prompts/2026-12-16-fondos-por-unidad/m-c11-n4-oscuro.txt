@@ -1,0 +1,23 @@
+refined educational pixel art, high-quality 16/32-bit style, visible pixel clusters, clean
+pixelated edges, block shading and subtle dithering; NO hyperrealistic painting or smooth
+illustration. Seamless-feeling top-down texture seen from directly above, portrait 2:3 frame.
+Calm, low-contrast centre (the middle 60 % of the width nearly empty, like a quiet surface), small
+decorative details only near the left and right edges. No path, no road, no line running down the
+middle. No characters, no people, no animals, no readable text, letters or numbers, no logos, no
+frame or border.
+
+for a dark interface: deep night-blue and charcoal base, details in muted
+tones, a few small teal (#2dd4bf) and soft violet (#a78bfa) glints, overall brightness low so white
+labels stay readable on top.
+
+A study table at first light seen from above: at the edges a wooden ramp with a small brass
+ball, the shadow of a pendulum, a half-run sand-glass and a ruler touching a drawn ellipse at a
+single point. Centre: plain wood in pale morning light.
+
+Native portrait PNG, 2:3 aspect ratio, at least 1024 pixels wide. Strict ORTHOGRAPHIC TOP-DOWN view, perpendicular to the flat surface. The entire middle 60 percent of the width is a continuous almost empty low-contrast surface. All substantial objects, decorative diagrams, coast fragments, roof fragments, lantern glow and instrument parts stay within the outermost 20 percent on either side. NO centre route, road, vertical stripe, horizon, sky, oblique perspective, standing figures or building elevations. Small items lie flat and remain coherent if the app mirrors the image vertically. No text, labels, numerals, letters, signatures or logos: written marks on papers and instruments are tiny dots or short dashes only. Instrument graduations use unnumbered short ticks. No decorative flowers or unrelated props unless the scene requests leaves. The ruler is a tangent: use a horizontal ruler edge touching the TOPMOST point of a small ellipse once, outside the ellipse, never crossing its interior.
+
+UI safety margin: keep substantial objects entirely within the outermost 15 percent of the image on either side. Crop books and instruments by the canvas edges as needed; only small fragments are visible. The middle 70 percent stays almost empty, softly shaded and uninterrupted. No object reaches into that middle strip.
+
+Geometry lock: the small ellipse is elongated vertically on a paper fragment at the extreme right edge. A short horizontal unnumbered ruler lies immediately ABOVE the ellipse; its lower straight edge touches the ellipse's TOPMOST point once. The entire ellipse lies below the ruler: NO ruler crossing its interior, NO secant, NO diagonal tangent approximation. Keep the complete diagram inside the outer 15 percent margin. The wooden ramp and brass ball are small flat overhead props at the other edge. The sand-glass lies flat on its side. Any pendulum shadow is very faint and confined to the edge, never a central line. Dark mode stays dark overall despite a subtle dawn tint at the side.
+
+Intentos: 1

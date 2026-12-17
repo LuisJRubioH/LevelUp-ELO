@@ -1,0 +1,24 @@
+Referencia de edicion: generacion previa exec-9947f710-41dc-4994-a57a-b78bee05282a.png
+
+refined educational pixel art, high-quality 16/32-bit style, visible pixel clusters, clean
+pixelated edges, block shading and subtle dithering; NO hyperrealistic painting or smooth
+illustration. Seamless-feeling top-down texture seen from directly above, portrait 2:3 frame.
+Calm, low-contrast centre (the middle 60 % of the width nearly empty, like a quiet surface), small
+decorative details only near the left and right edges. No path, no road, no line running down the
+middle. No characters, no people, no animals, no readable text, letters or numbers, no logos, no
+frame or border.
+
+for a dark interface: deep night-blue and charcoal base, details in muted
+tones, a few small teal (#2dd4bf) and soft violet (#a78bfa) glints, overall brightness low so white
+labels stay readable on top.
+
+Tropical coastal water seen from directly above: clear turquoise shallows, a pale sandbar, a
+river mouth and dark green jungle canopy only at the left and right edges, and the bow of a
+small wooden caravel cut off by one edge, with no figures on deck. A wooden cross-staff and a
+coiled rope float near the other edge. Centre: calm open water with tiny pixel wave marks.
+
+Native portrait PNG, 2:3 aspect ratio, at least 1024 pixels wide. Strict ORTHOGRAPHIC TOP-DOWN view, perpendicular to the flat surface. The entire middle 60 percent of the width is a continuous almost empty low-contrast surface. All substantial objects, decorative diagrams, coast fragments, roof fragments, lantern glow and instrument parts stay within the outermost 20 percent on either side. NO centre route, road, vertical stripe, horizon, sky, oblique perspective, standing figures or building elevations. Small items lie flat and remain coherent if the app mirrors the image vertically. No text, labels, numerals, letters, signatures or logos: written marks on papers and instruments are tiny dots or short dashes only. Instrument graduations use unnumbered short ticks. No decorative flowers or unrelated props unless the scene requests leaves.
+
+Layout correction: shrink and move the caravel farther OUTSIDE the RIGHT edge. Only a small plain wooden bow fragment is visible within the RIGHTMOST 15 percent of the frame; no bowsprit reaches into the middle. Omit the sail entirely, and omit all crosses, insignia, emblems and flags. Keep a visibly uninterrupted quiet water strip spanning at least the middle 65 percent from top to bottom. The left coastal fragments also stay in the leftmost 15 percent. No tall objects, no new props.
+
+Intentos: 2

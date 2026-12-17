@@ -1,0 +1,25 @@
+Referencia de edicion: generacion previa exec-6da17a6d-233b-4bca-afed-b96be96c0099.png
+
+refined educational pixel art, high-quality 16/32-bit style, visible pixel clusters, clean
+pixelated edges, block shading and subtle dithering; NO hyperrealistic painting or smooth
+illustration. Seamless-feeling top-down texture seen from directly above, portrait 2:3 frame.
+Calm, low-contrast centre (the middle 60 % of the width nearly empty, like a quiet surface), small
+decorative details only near the left and right edges. No path, no road, no line running down the
+middle. No characters, no people, no animals, no readable text, letters or numbers, no logos, no
+frame or border.
+
+for a dark interface: deep night-blue and charcoal base, details in muted
+tones, a few small teal (#2dd4bf) and soft violet (#a78bfa) glints, overall brightness low so white
+labels stay readable on top.
+
+A rooftop observatory floor at night seen from above: at the edges the brass tube of a
+telescope, a board with ten pins clustered along a short line and a red thread, and a few stars
+reflected in a puddle. Centre: quiet dark roof tiles.
+
+Native portrait PNG, 2:3 aspect ratio, at least 1024 pixels wide. Strict ORTHOGRAPHIC TOP-DOWN view, perpendicular to the flat surface. The entire middle 60 percent of the width is a continuous almost empty low-contrast surface. All substantial objects, decorative diagrams, coast fragments, roof fragments, lantern glow and instrument parts stay within the outermost 20 percent on either side. NO centre route, road, vertical stripe, horizon, sky, oblique perspective, standing figures or building elevations. Small items lie flat and remain coherent if the app mirrors the image vertically. No text, labels, numerals, letters, signatures or logos: written marks on papers and instruments are tiny dots or short dashes only. Instrument graduations use unnumbered short ticks. No decorative flowers or unrelated props unless the scene requests leaves.
+
+UI safety margin: keep substantial objects entirely within the outermost 15 percent of the image on either side. Crop books and instruments by the canvas edges as needed; only small fragments are visible. The middle 70 percent stays almost empty, softly shaded and uninterrupted. No object reaches into that middle strip.
+One short vertical row of exactly ten clustered pin heads on a peripheral board, red thread along it. Telescope tube lies flat, puddle at the opposite edge with star reflections only. No actual sky.
+Edit only the pin count and lantern. The existing vertical red thread on the RIGHT has NINE pin heads. Add ONE matching brass pin head in the unusually large gap between the topmost pin and the one immediately below it. Keep the other nine pin heads in their exact places. Make the extreme-left lantern an overhead circular oil lamp, seen from directly above, with no visible vertical sides. Preserve the rest exactly.
+
+Intentos: 2
