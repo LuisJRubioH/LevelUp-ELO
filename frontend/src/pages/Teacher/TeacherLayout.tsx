@@ -23,6 +23,7 @@ import { resetClientAccountState } from "../../lib/accountCleanup";
 import { useSideDrawer } from "../../hooks/useSideDrawer";
 import { MobileBar } from "../../components/Layout/MobileBar";
 import "./TeacherConsole.css";
+import { OwnApiKeyInput } from "../../components/OwnApiKeyInput";
 
 const NAV = [
   { path: "/teacher", label: "nav.dashboard", ic: "▦" },
@@ -107,11 +108,11 @@ export function TeacherLayout({ children }: { children: ReactNode }) {
                 <span>{t("shell.aiKey")}</span>
                 <b>{apiKey ? t("shell.aiKeyOwn") : t("shell.aiKeySystem")}</b>
               </div>
-              <input
-                className="ai-input"
-                type="password"
+              <OwnApiKeyInput
+                inputClassName="ai-input"
+                buttonClassName="ai-show"
                 value={apiKey}
-                onChange={(e) => setApiKey(e.target.value)}
+                onChange={setApiKey}
                 placeholder={t("shell.aiKeyPlaceholder")}
               />
             </div>

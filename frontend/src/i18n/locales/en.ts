@@ -99,6 +99,8 @@ const en: TranslationKeys = {
     modelAuto: "Auto (recommended)",
     apiKey: "API Key",
     keyConfigured: "✓ Key configured",
+    showKey: "Show",
+    hideKey: "Hide",
     addEmail: "Add your email to keep access",
     changeEmail: "Change",
     saveEmail: "Save",

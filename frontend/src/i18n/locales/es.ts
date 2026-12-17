@@ -97,6 +97,8 @@ const es = {
     modelAuto: "Auto (recomendado)",
     apiKey: "API Key",
     keyConfigured: "✓ Clave configurada",
+    showKey: "Ver",
+    hideKey: "Ocultar",
     addEmail: "Agrega tu correo para no perder acceso",
     changeEmail: "Cambiar",
     saveEmail: "Guardar",
