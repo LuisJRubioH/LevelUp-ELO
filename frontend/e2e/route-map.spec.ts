@@ -91,6 +91,12 @@ test.describe("Mapa de 10.° y 11.° — la ruta del mapa de contenido", () => {
     await expect(trail.locator(".node-anchor", { has: page.locator(".here-tag") })).toContainText("Intervalos");
     await expect(page.locator(".lm-prog-top")).toContainText("1 de 3 pasos");
     await expect(trail).not.toContainText("C11.");
+    // each unit sits on its own place (encargo 12-fondos-mapa)
+    const bands = page.locator(".lm-band");
+    await expect(bands).toHaveCount(2);
+    await expect(bands.nth(0)).toHaveAttribute("data-bg", "c11-n1");
+    await expect(bands.nth(1)).toHaveAttribute("data-bg", "c11-n2");
+    await expect(bands.nth(0)).toHaveCSS("background-image", /\/mapa\/m-c11-n1-(oscuro|claro)\.webp/);
 
     // a lesson step opens its lesson
     await trail.locator('button.node[title="Repaso de expresiones algebraicas"]').click();
