@@ -1,0 +1,24 @@
+Referencia de edicion: generacion previa exec-52074eb6-60f6-4fea-9c86-aec24708fc3e.png
+
+refined educational pixel art, high-quality 16/32-bit style, visible pixel clusters, clean
+pixelated edges, block shading and subtle dithering; NO hyperrealistic painting or smooth
+illustration. Seamless-feeling top-down texture seen from directly above, portrait 2:3 frame.
+Calm, low-contrast centre (the middle 60 % of the width nearly empty, like a quiet surface), small
+decorative details only near the left and right edges. No path, no road, no line running down the
+middle. No characters, no people, no animals, no readable text, letters or numbers, no logos, no
+frame or border.
+
+for a dark interface: deep night-blue and charcoal base, details in muted
+tones, a few small teal (#2dd4bf) and soft violet (#a78bfa) glints, overall brightness low so white
+labels stay readable on top.
+
+A Greek harbour seen from above: at the edges stone quays, moored wooden ships without crew,
+coiled ropes, amphorae and a few small islands. Centre: calm harbour water.
+
+Native portrait PNG, 2:3 aspect ratio, at least 1024 pixels wide. Strict ORTHOGRAPHIC TOP-DOWN view, perpendicular to the flat surface. The entire middle 60 percent of the width is a continuous almost empty low-contrast surface. All substantial objects, decorative diagrams, coast fragments, roof fragments, lantern glow and instrument parts stay within the outermost 20 percent on either side. NO centre route, road, vertical stripe, horizon, sky, oblique perspective, standing figures or building elevations. Small items lie flat and remain coherent if the app mirrors the image vertically. No text, labels, numerals, letters, signatures or logos: written marks on papers and instruments are tiny dots or short dashes only. Instrument graduations use unnumbered short ticks. No decorative flowers or unrelated props unless the scene requests leaves.
+
+UI safety margin: keep substantial objects entirely within the outermost 15 percent of the image on either side. Crop books and instruments by the canvas edges as needed; only small fragments are visible. The middle 70 percent stays almost empty, softly shaded and uninterrupted. No object reaches into that middle strip.
+Direct overhead Greek harbour water. Crop small unmanned wooden hulls and stone quays along opposite edges, no tall sails, insignia, or visible shoreline elevation. Keep the full centre deep, quiet water with very faint small waves.
+Perfect top-down cleanup. Remove both standing lamps; refill with matching overhead stone quay. Redraw amphorae as overhead small circular brown jar mouths with two handles each, no profile. Remove the tiny visible building wall under upper-left tile roof and fill with existing stone paving. Preserve boats, quay plan and centre water exactly.
+
+Intentos: 2

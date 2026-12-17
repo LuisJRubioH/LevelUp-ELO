@@ -1,0 +1,24 @@
+Referencia de edicion: generacion previa exec-5c52452c-b489-4160-bd06-6e8a273b87b5.png
+
+refined educational pixel art, high-quality 16/32-bit style, visible pixel clusters, clean
+pixelated edges, block shading and subtle dithering; NO hyperrealistic painting or smooth
+illustration. Seamless-feeling top-down texture seen from directly above, portrait 2:3 frame.
+Calm, low-contrast centre (the middle 60 % of the width nearly empty, like a quiet surface), small
+decorative details only near the left and right edges. No path, no road, no line running down the
+middle. No characters, no people, no animals, no readable text, letters or numbers, no logos, no
+frame or border.
+
+for a dark interface: deep night-blue and charcoal base, details in muted
+tones, a few small teal (#2dd4bf) and soft violet (#a78bfa) glints, overall brightness low so white
+labels stay readable on top.
+
+A warehouse floor seen from above: at the edges bales and sacks tied with rope, wooden boxes
+nested inside one another, a cargo scale and an inventory board. Centre: plain packed floor.
+
+Native portrait PNG, 2:3 aspect ratio, at least 1024 pixels wide. Strict ORTHOGRAPHIC TOP-DOWN view, perpendicular to the flat surface. The entire middle 60 percent of the width is a continuous almost empty low-contrast surface. All substantial objects, decorative diagrams, coast fragments, roof fragments, lantern glow and instrument parts stay within the outermost 20 percent on either side. NO centre route, road, vertical stripe, horizon, sky, oblique perspective, standing figures or building elevations. Small items lie flat and remain coherent if the app mirrors the image vertically. No text, labels, numerals, letters, signatures or logos: written marks on papers and instruments are tiny dots or short dashes only. Instrument graduations use unnumbered short ticks. No decorative flowers or unrelated props unless the scene requests leaves.
+
+UI safety margin: keep substantial objects entirely within the outermost 15 percent of the image on either side. Crop books and instruments by the canvas edges as needed; only small fragments are visible. The middle 70 percent stays almost empty, softly shaded and uninterrupted. No object reaches into that middle strip.
+Show stacked sacks and nested crates seen directly overhead, not their vertical faces. A small balance and blank inventory board with only short dots at opposite margins. Bags secured with simple thin cross-ropes. Plain low-contrast packed floor through the middle. No camel, people or writing.
+Remove the modern dial scale at the mid-left edge completely, replace with packed earth. At upper mid-left retain a single small traditional brass beam scale, redrawn perpendicular from above as a thin horizontal beam, central round pivot, two round shallow dishes seen directly from above, no triangular hanging chains in elevation. Crate rims are overhead and their walls within the openings. Preserve tied sacks, inventory board and empty centre exactly.
+
+Intentos: 2
