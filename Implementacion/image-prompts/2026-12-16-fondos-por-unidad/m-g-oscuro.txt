@@ -1,0 +1,22 @@
+refined educational pixel art, high-quality 16/32-bit style, visible pixel clusters, clean
+pixelated edges, block shading and subtle dithering; NO hyperrealistic painting or smooth
+illustration. Seamless-feeling top-down texture seen from directly above, portrait 2:3 frame.
+Calm, low-contrast centre (the middle 60 % of the width nearly empty, like a quiet surface), small
+decorative details only near the left and right edges. No path, no road, no line running down the
+middle. No characters, no people, no animals, no readable text, letters or numbers, no logos, no
+frame or border.
+
+for a dark interface: deep night-blue and charcoal base, details in muted
+tones, a few small teal (#2dd4bf) and soft violet (#a78bfa) glints, overall brightness low so white
+labels stay readable on top.
+
+A mathematician's drafting board seen from above: a faint square grid, at the edges a brass
+compass, a set square, a protractor and a few light construction circles and triangles drawn in
+thin lines. Centre: plain grid.
+
+Native portrait PNG, 2:3 aspect ratio, at least 1024 pixels wide. Strict ORTHOGRAPHIC TOP-DOWN view, perpendicular to the flat surface. The entire middle 60 percent of the width is a continuous almost empty low-contrast surface. All substantial objects, decorative diagrams, coast fragments, roof fragments, lantern glow and instrument parts stay within the outermost 20 percent on either side. NO centre route, road, vertical stripe, horizon, sky, oblique perspective, standing figures or building elevations. Small items lie flat and remain coherent if the app mirrors the image vertically. No text, labels, numerals, letters, signatures or logos: written marks on papers and instruments are tiny dots or short dashes only. Instrument graduations use unnumbered short ticks. No decorative flowers or unrelated props unless the scene requests leaves.
+
+UI safety margin: keep substantial objects entirely within the outermost 15 percent of the image on either side. Crop books and instruments by the canvas edges as needed; only small fragments are visible. The middle 70 percent stays almost empty, softly shaded and uninterrupted. No object reaches into that middle strip.
+One even faint gray-blue square grid with very fine lines, no bold axes, crosshairs or centre line. Confine a small compass, one set square and unnumbered protractor to the outer 15% on each side. Small light geometric circles and triangles near the edge only, accurate simple shapes. Deep navy overall, barely visible grid in the empty middle.
+
+Intentos: 1
