@@ -270,6 +270,18 @@
 .block-trap header > span:first-child { font-size: 1.35rem; color: var(--zone-trap); line-height: 1; }
 .block-trap header > div > span:first-child { color: var(--zone-trap); }
 
+/* La escena de la trampa: cuadrada, en pixel art nítido, con el borde del color reservado. */
+.block-trap-art {
+  margin: 0.9rem auto 0.25rem;
+  width: min(100%, 15rem);
+  aspect-ratio: 1;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--zone-trap) 45%, transparent);
+  border-radius: 10px;
+  background: var(--canvas);
+}
+.block-trap-art img { display: block; width: 100%; height: 100%; object-fit: cover; image-rendering: pixelated; }
+
 .block-trap-signal { margin-top: 0.9rem; }
 .block-trap-signal p { font-size: 0.9rem; }
 
