@@ -9450,6 +9450,356 @@
         "correct_option": "$\\frac{6}{11}$"
     },
     {
+        "id": "OLI11-PR-e8752cb524",
+        "content": "Un estadio tiene $6$ puertas. Camilo quiere entrar por una puerta y salir por otra distinta. ¿De cuántas maneras puede hacerlo?",
+        "difficulty": 1000,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio de la suma y del producto",
+        "options": [
+            "$30$",
+            "$36$",
+            "$15$",
+            "$11$"
+        ],
+        "correct_option": "$30$"
+    },
+    {
+        "id": "OLI11-PR-2e54a25267",
+        "content": "Sofía pinta una bandera de $4$ franjas horizontales y tiene $5$ colores. Cada franja va de un solo color, puede repetir colores, pero dos franjas vecinas no pueden ser del mismo color. ¿De cuántas maneras puede pintarla?",
+        "difficulty": 1150,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio de la suma y del producto",
+        "options": [
+            "$320$",
+            "$625$",
+            "$120$",
+            "$256$"
+        ],
+        "correct_option": "$320$"
+    },
+    {
+        "id": "OLI11-PR-ad6a3b9741",
+        "content": "Se lanzan cuatro dados comunes a la vez y se suman los puntos. ¿Cuántos valores distintos puede tomar la suma?",
+        "difficulty": 1100,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio de la suma y del producto",
+        "options": [
+            "$21$",
+            "$24$",
+            "$20$",
+            "$126$"
+        ],
+        "correct_option": "$21$"
+    },
+    {
+        "id": "OLI11-PR-e740dc2873",
+        "content": "Una clave de $6$ cifras cumple dos reglas: cada cifra que aparece lo hace exactamente tantas veces como su valor, y las cifras iguales van seguidas. Por ejemplo, $122333$ y $333221$ son válidas. ¿Cuántas claves cumplen las reglas?",
+        "difficulty": 1450,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio de la suma y del producto",
+        "options": [
+            "$11$",
+            "$4$",
+            "$7$",
+            "$10$"
+        ],
+        "correct_option": "$11$"
+    },
+    {
+        "id": "OLI11-PR-878b1265e3",
+        "content": "Se escriben las letras A, B, C, D y E en una tabla de $2$ filas y $5$ columnas. En cada fila aparece cada letra una vez, y cada uno de los cuatro cuadrados de $2\\times2$ formados por dos columnas vecinas tiene cuatro letras distintas. ¿De cuántas maneras se puede llenar la tabla?",
+        "difficulty": 1550,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio de la suma y del producto",
+        "options": [
+            "$480$",
+            "$120$",
+            "$14400$",
+            "$240$"
+        ],
+        "correct_option": "$480$"
+    },
+    {
+        "id": "OLI11-PR-fe4f4b7d34",
+        "content": "En un estante hay $4$ diccionarios distintos y $3$ novelas distintas. ¿De cuántas maneras se pueden ordenar si los diccionarios deben quedar juntos y las novelas también?",
+        "difficulty": 1100,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "permutaciones y combinaciones",
+        "options": [
+            "$288$",
+            "$144$",
+            "$5040$",
+            "$30$"
+        ],
+        "correct_option": "$288$"
+    },
+    {
+        "id": "OLI11-PR-ecb13606f3",
+        "content": "Por la mañana una heladería tiene $21$ sabores, y Ana pide un helado de $2$ sabores distintos. Por la tarde se han agotado varios sabores, y Belén pide uno de $4$ sabores distintos entre los que quedan. Las dos pudieron elegir entre el mismo número de combinaciones. ¿Cuántos sabores se agotaron?",
+        "difficulty": 1350,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "permutaciones y combinaciones",
+        "options": [
+            "$11$",
+            "$10$",
+            "$17$",
+            "$19$"
+        ],
+        "correct_option": "$11$"
+    },
+    {
+        "id": "OLI11-PR-b4b9dde682",
+        "content": "En una fiesta hay $10$ niños, entre ellos dos parejas de gemelos. Se reparten $5$ gorros azules y $5$ rojos, uno por niño, de modo que cada pareja de gemelos lleve gorros del mismo color. ¿De cuántas maneras se puede hacer?",
+        "difficulty": 1550,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "permutaciones y combinaciones",
+        "options": [
+            "$52$",
+            "$252$",
+            "$46$",
+            "$40$"
+        ],
+        "correct_option": "$52$"
+    },
+    {
+        "id": "OLI11-PR-2abd388b7e",
+        "content": "Juan pinta cada cara de un cubo de un color distinto, y tiene $8$ colores. Dos cubos pintados se consideran iguales si uno se obtiene girando el otro. ¿Cuántos cubos distintos puede pintar?",
+        "difficulty": 1700,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "permutaciones y combinaciones",
+        "options": [
+            "$840$",
+            "$20160$",
+            "$28$",
+            "$3360$"
+        ],
+        "correct_option": "$840$"
+    },
+    {
+        "id": "OLI11-PR-4e64dd28a6",
+        "content": "Se escriben los números del $1$ al $6$ en una fila de $6$ casillas, uno por casilla, de modo que tres casillas seguidas cualesquiera sumen un múltiplo de $3$. ¿De cuántas maneras se puede hacer?",
+        "difficulty": 1500,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "permutaciones y combinaciones",
+        "options": [
+            "$48$",
+            "$6$",
+            "$720$",
+            "$24$"
+        ],
+        "correct_option": "$48$"
+    },
+    {
+        "id": "OLI11-PR-0abb773811",
+        "content": "¿Cuántos números de tres cifras tienen al menos una cifra par?",
+        "difficulty": 1150,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "complemento y conteo por casos",
+        "options": [
+            "$775$",
+            "$125$",
+            "$875$",
+            "$450$"
+        ],
+        "correct_option": "$775$"
+    },
+    {
+        "id": "OLI11-PR-09745e61f5",
+        "content": "Un dado tiene en sus caras los números $1,\\,-2,\\,3,\\,-4,\\,5,\\,-6$. Se lanza dos veces y se suman los resultados. ¿Cuál de estos totales no se puede obtener?",
+        "difficulty": 1250,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "complemento y conteo por casos",
+        "options": [
+            "$5$",
+            "$3$",
+            "$-5$",
+            "$8$"
+        ],
+        "correct_option": "$5$"
+    },
+    {
+        "id": "OLI11-PR-a2c7394468",
+        "content": "Ana lanza un dado común $30$ veces. Todos los números del $1$ al $6$ salen al menos una vez, y el $1$ sale más veces que cualquier otro número. ¿Cuál es la mayor suma posible de los $30$ resultados?",
+        "difficulty": 1450,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "complemento y conteo por casos",
+        "options": [
+            "$114$",
+            "$117$",
+            "$165$",
+            "$111$"
+        ],
+        "correct_option": "$114$"
+    },
+    {
+        "id": "OLI11-PR-14fcd1cfaf",
+        "content": "Julia lanza seis dados comunes y obtiene $22$ puntos en total. ¿Cuál es el mayor número de seises que pudo sacar?",
+        "difficulty": 1050,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "complemento y conteo por casos",
+        "options": [
+            "$3$",
+            "$4$",
+            "$2$",
+            "$5$"
+        ],
+        "correct_option": "$3$"
+    },
+    {
+        "id": "OLI11-PR-7b30e4a1e6",
+        "content": "En una fila de un cine hay $25$ animales sentados; cada uno es un gato o un canguro. Todos tienen al menos un vecino que es canguro. ¿Cuántos gatos hay, como máximo?",
+        "difficulty": 1500,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "complemento y conteo por casos",
+        "options": [
+            "$12$",
+            "$13$",
+            "$8$",
+            "$16$"
+        ],
+        "correct_option": "$12$"
+    },
+    {
+        "id": "OLI11-PR-54f17587bb",
+        "content": "En una caja hay $150$ fichas rojas, $90$ blancas y $12$ azules. ¿Cuántas fichas hay que sacar, como mínimo y sin mirar, para estar seguros de tener $4$ del mismo color?",
+        "difficulty": 1100,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio del palomar",
+        "options": [
+            "$10$",
+            "$9$",
+            "$4$",
+            "$13$"
+        ],
+        "correct_option": "$10$"
+    },
+    {
+        "id": "OLI11-PR-c63fd628c0",
+        "content": "Una bolsa tiene $20$ bolas numeradas del $1$ al $20$. ¿Cuántas bolas hay que sacar, como mínimo, para asegurar que al menos tres de ellas tengan un número primo?",
+        "difficulty": 1250,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio del palomar",
+        "options": [
+            "$15$",
+            "$14$",
+            "$3$",
+            "$10$"
+        ],
+        "correct_option": "$15$"
+    },
+    {
+        "id": "OLI11-PR-9f99d3d15a",
+        "content": "Viviana escribe seis números enteros distintos entre $1$ y $11$, y ninguna pareja de ellos suma $12$. ¿Cuál de estos números escribió seguro?",
+        "difficulty": 1300,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio del palomar",
+        "options": [
+            "$6$",
+            "$1$",
+            "$11$",
+            "$5$"
+        ],
+        "correct_option": "$6$"
+    },
+    {
+        "id": "OLI11-PR-162e540c95",
+        "content": "¿Cuántos números hay que escoger, como mínimo, entre $1, 2, \\ldots, 30$ para estar seguros de que dos de ellos suman $31$?",
+        "difficulty": 1300,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio del palomar",
+        "options": [
+            "$16$",
+            "$15$",
+            "$31$",
+            "$2$"
+        ],
+        "correct_option": "$16$"
+    },
+    {
+        "id": "OLI11-PR-8f2c19228e",
+        "content": "En un salón hay $37$ estudiantes. ¿Cuál es el mayor número $k$ para el que se puede asegurar que al menos $k$ de ellos cumplen años el mismo mes?",
+        "difficulty": 1100,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio del palomar",
+        "options": [
+            "$4$",
+            "$3$",
+            "$12$",
+            "$5$"
+        ],
+        "correct_option": "$4$"
+    },
+    {
+        "id": "OLI11-PR-76f5544b8c",
+        "content": "Una caja tiene $6$ bombones y $1$ caramelo. Juan y María sacan por turnos una golosina, sin devolverla, empezando Juan. Gana quien saque el caramelo. ¿Cuál es la probabilidad de que gane María?",
+        "difficulty": 1300,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "probabilidad clásica",
+        "options": [
+            "$\\frac{3}{7}$",
+            "$\\frac{1}{2}$",
+            "$\\frac{4}{7}$",
+            "$\\frac{1}{7}$"
+        ],
+        "correct_option": "$\\frac{3}{7}$"
+    },
+    {
+        "id": "OLI11-PR-dcbb01231b",
+        "content": "Se eligen al azar tres números distintos del conjunto $\\{1,2,\\ldots,12\\}$. ¿Cuál es la probabilidad de que uno de ellos sea el promedio de los otros dos?",
+        "difficulty": 1550,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "probabilidad clásica",
+        "options": [
+            "$\\frac{3}{22}$",
+            "$\\frac{1}{22}$",
+            "$\\frac{3}{44}$",
+            "$\\frac{5}{11}$"
+        ],
+        "correct_option": "$\\frac{3}{22}$"
+    },
+    {
+        "id": "OLI11-PR-0b8e97e632",
+        "content": "Se forma un número de ocho cifras colocando al azar las cifras del $1$ al $8$, cada una una vez. ¿Cuál es la probabilidad de que el número sea divisible por $12$?",
+        "difficulty": 1550,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "probabilidad clásica",
+        "options": [
+            "$\\frac{1}{4}$",
+            "$\\frac{1}{2}$",
+            "$\\frac{1}{3}$",
+            "$\\frac{1}{12}$"
+        ],
+        "correct_option": "$\\frac{1}{4}$"
+    },
+    {
+        "id": "OLI11-PR-ff172c917f",
+        "content": "En una clase hay un $50\\%$ más de chicas que de chicos. Al elegir dos estudiantes al azar, la probabilidad de que sean de distinto sexo es $\\frac12$. ¿Cuántos estudiantes hay en la clase?",
+        "difficulty": 1650,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "probabilidad clásica",
+        "options": [
+            "$25$",
+            "$10$",
+            "$15$",
+            "$20$"
+        ],
+        "correct_option": "$25$"
+    },
+    {
+        "id": "OLI11-PR-6e642319fe",
+        "content": "Rosa tiene varios dados de $10$ caras numeradas del $1$ al $10$. Al lanzarlos todos, la probabilidad de sacar exactamente un $10$ es igual a la de no sacar ningún $10$. ¿Cuántos dados tiene?",
+        "difficulty": 1450,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "probabilidad clásica",
+        "options": [
+            "$9$",
+            "$10$",
+            "$11$",
+            "$5$"
+        ],
+        "correct_option": "$9$"
+    },
+    {
         "id": "OLI11-PR-61821d6870",
         "content": "Un rectángulo tiene un vértice en el origen, dos lados sobre los ejes positivos y el vértice opuesto sobre la recta $\\dfrac x6+\\dfrac y4=1$. ¿Cuál es la mayor área que puede tener?",
         "difficulty": 1350,

@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "Un estadio tiene $6$ puertas. Camilo quiere entrar por una puerta y salir por otra distinta. ¿De cuántas maneras puede hacerlo?",
+      "options": [
+        "$30$",
+        "$36$",
+        "$15$",
+        "$11$"
+      ],
+      "correct_option": "$30$",
+      "difficulty": 1000,
+      "distractores": {
+        "$36$": "Permite entrar y salir por la misma puerta",
+        "$15$": "Cuenta parejas de puertas sin importar cuál es de entrada",
+        "$11$": "Suma las opciones de entrada y salida en vez de multiplicarlas"
+      },
+      "solucion": "Para entrar hay $6$ puertas y, elegida esa, quedan $5$ para salir. Por el principio del producto son $6\\cdot5=30$ maneras.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 1.º de Bachillerato, problema 6"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "Sofía pinta una bandera de $4$ franjas horizontales y tiene $5$ colores. Cada franja va de un solo color, puede repetir colores, pero dos franjas vecinas no pueden ser del mismo color. ¿De cuántas maneras puede pintarla?",
+      "options": [
+        "$320$",
+        "$625$",
+        "$120$",
+        "$256$"
+      ],
+      "correct_option": "$320$",
+      "difficulty": 1150,
+      "distractores": {
+        "$625$": "Ignora la condición de las franjas vecinas",
+        "$120$": "Exige que las cuatro franjas tengan colores distintos",
+        "$256$": "Da solo cuatro opciones también a la primera franja"
+      },
+      "solucion": "La primera franja admite $5$ colores; cada franja siguiente solo debe ser distinta de la anterior, así que admite $4$. Son $5\\cdot4\\cdot4\\cdot4=320$ maneras.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 2.º de Bachillerato, problema 4"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "Se lanzan cuatro dados comunes a la vez y se suman los puntos. ¿Cuántos valores distintos puede tomar la suma?",
+      "options": [
+        "$21$",
+        "$24$",
+        "$20$",
+        "$126$"
+      ],
+      "correct_option": "$21$",
+      "difficulty": 1100,
+      "distractores": {
+        "$24$": "Cuenta las sumas desde 1 hasta 24",
+        "$20$": "Resta los extremos y olvida sumar uno",
+        "$126$": "Cuenta las combinaciones de caras en vez de las sumas"
+      },
+      "solucion": "La suma va de $4$ (todos $1$) a $24$ (todos $6$), y cada valor intermedio se alcanza subiendo un dado de a un punto. Son $24-4+1=21$ valores.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 1.º de Bachillerato, problema 4"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "Una clave de $6$ cifras cumple dos reglas: cada cifra que aparece lo hace exactamente tantas veces como su valor, y las cifras iguales van seguidas. Por ejemplo, $122333$ y $333221$ son válidas. ¿Cuántas claves cumplen las reglas?",
+      "options": [
+        "$11$",
+        "$4$",
+        "$7$",
+        "$10$"
+      ],
+      "correct_option": "$11$",
+      "difficulty": 1450,
+      "distractores": {
+        "$4$": "Cuenta los grupos de cifras sin ordenar los bloques",
+        "$7$": "Ordena el bloque de tres cifras distintas solo de dos formas",
+        "$10$": "Olvida la clave formada solo por la cifra 6"
+      },
+      "solucion": "El $0$ no puede aparecer, y las cifras usadas deben sumar $6$ sin repetirse: $\\{6\\}$, $\\{1,5\\}$, $\\{2,4\\}$ o $\\{1,2,3\\}$. Cada cifra forma un bloque, y los bloques se ordenan: $1+2+2+3!=11$ claves.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 1.º de Bachillerato, problema 24"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "Se escriben las letras A, B, C, D y E en una tabla de $2$ filas y $5$ columnas. En cada fila aparece cada letra una vez, y cada uno de los cuatro cuadrados de $2\\times2$ formados por dos columnas vecinas tiene cuatro letras distintas. ¿De cuántas maneras se puede llenar la tabla?",
+      "options": [
+        "$480$",
+        "$120$",
+        "$14400$",
+        "$240$"
+      ],
+      "correct_option": "$480$",
+      "difficulty": 1550,
+      "distractores": {
+        "$120$": "Solo cuenta las maneras de llenar la primera fila",
+        "$14400$": "Ignora la condición de los cuadrados de 2×2",
+        "$240$": "Encuentra solo dos maneras de completar la segunda fila"
+      },
+      "solucion": "Si la primera fila es $a\\,b\\,c\\,d\\,e$, la segunda debe tener en la columna 2 una letra de $\\{d,e\\}$, en la 3 una de $\\{a,e\\}$ y en la 4 una de $\\{a,b\\}$. Con $a$ en la columna 3 la fila es $x\\,y\\,a\\,b\\,c$ con $\\{x,y\\}=\\{d,e\\}$; con $e$ en la columna 3 es $c\\,d\\,e\\,x\\,y$ con $\\{x,y\\}=\\{a,b\\}$. Son $4$ maneras por cada primera fila: $5!\\cdot4=480$.",
+      "fuente": "adaptada de Canguro Matemático España 2024, 1.º de Bachillerato, problema 12"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "En un estante hay $4$ diccionarios distintos y $3$ novelas distintas. ¿De cuántas maneras se pueden ordenar si los diccionarios deben quedar juntos y las novelas también?",
+      "options": [
+        "$288$",
+        "$144$",
+        "$5040$",
+        "$30$"
+      ],
+      "correct_option": "$288$",
+      "difficulty": 1100,
+      "distractores": {
+        "$144$": "Olvida que los dos bloques pueden intercambiarse",
+        "$5040$": "Ordena los siete libros sin restricción",
+        "$30$": "Suma 4! y 3! en vez de multiplicarlos"
+      },
+      "solucion": "Los dos bloques se ordenan de $2!$ maneras, los diccionarios dentro de su bloque de $4!$ y las novelas de $3!$: $2\\cdot24\\cdot6=288$.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 1.º de Bachillerato, problema 22"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "Por la mañana una heladería tiene $21$ sabores, y Ana pide un helado de $2$ sabores distintos. Por la tarde se han agotado varios sabores, y Belén pide uno de $4$ sabores distintos entre los que quedan. Las dos pudieron elegir entre el mismo número de combinaciones. ¿Cuántos sabores se agotaron?",
+      "options": [
+        "$11$",
+        "$10$",
+        "$17$",
+        "$19$"
+      ],
+      "correct_option": "$11$",
+      "difficulty": 1350,
+      "distractores": {
+        "$10$": "Responde los sabores que quedan, no los agotados",
+        "$17$": "Supone que quedan cuatro sabores, los que pide Belén",
+        "$19$": "Resta solo los dos sabores que eligió Ana"
+      },
+      "solucion": "Ana elige entre $\\binom{21}{2}=210$ combinaciones. Si quedan $n$ sabores, Belén elige entre $\\binom{n}{4}$, y $\\binom{10}{4}=210$, mientras $\\binom{9}{4}=126$ y $\\binom{11}{4}=330$. Quedan $10$, así que se agotaron $21-10=11$.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 2.º de Bachillerato, problema 25"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "En una fiesta hay $10$ niños, entre ellos dos parejas de gemelos. Se reparten $5$ gorros azules y $5$ rojos, uno por niño, de modo que cada pareja de gemelos lleve gorros del mismo color. ¿De cuántas maneras se puede hacer?",
+      "options": [
+        "$52$",
+        "$252$",
+        "$46$",
+        "$40$"
+      ],
+      "correct_option": "$52$",
+      "difficulty": 1550,
+      "distractores": {
+        "$252$": "Ignora la condición de los gemelos",
+        "$46$": "Olvida uno de los casos extremos de las parejas",
+        "$40$": "Solo cuenta el caso de una pareja de cada color"
+      },
+      "solucion": "Se cuenta por casos según cuántas parejas llevan azul. Ninguna: los $5$ azules van a $5$ de los $6$ niños sin gemelo, $\\binom65=6$. Una: $2$ formas de elegirla y $\\binom63=20$ para los $3$ azules restantes, $40$. Las dos: $\\binom61=6$. Total $6+40+6=52$.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 1.º de Bachillerato, problema 28"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "Juan pinta cada cara de un cubo de un color distinto, y tiene $8$ colores. Dos cubos pintados se consideran iguales si uno se obtiene girando el otro. ¿Cuántos cubos distintos puede pintar?",
+      "options": [
+        "$840$",
+        "$20160$",
+        "$28$",
+        "$3360$"
+      ],
+      "correct_option": "$840$",
+      "difficulty": 1700,
+      "distractores": {
+        "$20160$": "No identifica los cubos que se obtienen girando",
+        "$28$": "Solo cuenta las maneras de elegir los seis colores",
+        "$3360$": "Divide entre 6 rotaciones en vez de 24"
+      },
+      "solucion": "Hay $\\binom86=28$ maneras de elegir los $6$ colores. Con seis colores distintos, cada cubo aparece en $24$ de las $6!=720$ colocaciones (las $24$ rotaciones), así que hay $720/24=30$ cubos por elección. Total $28\\cdot30=840$.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 2.º de Bachillerato, problema 30"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "Se escriben los números del $1$ al $6$ en una fila de $6$ casillas, uno por casilla, de modo que tres casillas seguidas cualesquiera sumen un múltiplo de $3$. ¿De cuántas maneras se puede hacer?",
+      "options": [
+        "$48$",
+        "$6$",
+        "$720$",
+        "$24$"
+      ],
+      "correct_option": "$48$",
+      "difficulty": 1500,
+      "distractores": {
+        "$6$": "Cuenta solo el orden de los tres residuos",
+        "$720$": "Ignora la condición de las sumas",
+        "$24$": "Olvida intercambiar los números de una de las parejas"
+      },
+      "solucion": "Si $a_1+a_2+a_3$ y $a_2+a_3+a_4$ son múltiplos de $3$, entonces $a_4\\equiv a_1$; igual $a_5\\equiv a_2$ y $a_6\\equiv a_3 \\pmod 3$. Cada residuo tiene dos números ($\\{3,6\\}$, $\\{1,4\\}$, $\\{2,5\\}$), así que las posiciones $1,2,3$ llevan los tres residuos distintos, que suman $0+1+2\\equiv0$. Son $3!$ órdenes de residuos y $2$ formas de ubicar cada pareja: $6\\cdot2^3=48$.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 1.º de Bachillerato, problema 29"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "¿Cuántos números de tres cifras tienen al menos una cifra par?",
+      "options": [
+        "$775$",
+        "$125$",
+        "$875$",
+        "$450$"
+      ],
+      "correct_option": "$775$",
+      "difficulty": 1150,
+      "distractores": {
+        "$125$": "Cuenta los que tienen todas las cifras impares",
+        "$875$": "Incluye números que empiezan en cero",
+        "$450$": "Solo cuenta los que terminan en cifra par"
+      },
+      "solucion": "Hay $900$ números de tres cifras. Los que tienen todas sus cifras impares son $5\\cdot5\\cdot5=125$. Por complemento, $900-125=775$.",
+      "fuente": "adaptada de Canguro Matemático España 2024, 2.º de Bachillerato, problema 18"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "Un dado tiene en sus caras los números $1,\\,-2,\\,3,\\,-4,\\,5,\\,-6$. Se lanza dos veces y se suman los resultados. ¿Cuál de estos totales no se puede obtener?",
+      "options": [
+        "$5$",
+        "$3$",
+        "$-5$",
+        "$8$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1250,
+      "distractores": {
+        "$3$": "No ve que 5 más −2 da 3",
+        "$-5$": "No ve que 1 más −6 da −5",
+        "$8$": "No ve que 3 más 5 da 8"
+      },
+      "solucion": "Un total impar necesita una cara impar (positiva: $1,3,5$) y una par (negativa: $-2,-4,-6$), y su suma va de $1-6=-5$ a $5-2=3$. Por eso $5$ es imposible, mientras $3=5+(-2)$, $-5=1+(-6)$ y $8=3+5$.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 1.º de Bachillerato, problema 8"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "Ana lanza un dado común $30$ veces. Todos los números del $1$ al $6$ salen al menos una vez, y el $1$ sale más veces que cualquier otro número. ¿Cuál es la mayor suma posible de los $30$ resultados?",
+      "options": [
+        "$114$",
+        "$117$",
+        "$165$",
+        "$111$"
+      ],
+      "correct_option": "$114$",
+      "difficulty": 1450,
+      "distractores": {
+        "$117$": "Permite que otro número salga tantas veces como el 1",
+        "$165$": "Ignora la condición sobre el número 1",
+        "$111$": "Hace salir el 1 solo siete veces"
+      },
+      "solucion": "Si el $1$ sale $k$ veces, cada otro número sale entre $1$ y $k-1$ veces, y conviene dar lo más posible al $6$, luego al $5$. Con $k=8$: $6$ y $5$ siete veces, $4$ seis veces, $3$ y $2$ una vez, suma $8+42+35+24+3+2=114$. Con $k=9$ también sale $114$, con $k=7$ sale $111$ y con $k=10$ sale $113$; a partir de ahí baja.",
+      "fuente": "adaptada de Canguro Matemático España 2024, 1.º de Bachillerato, problema 25"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "Julia lanza seis dados comunes y obtiene $22$ puntos en total. ¿Cuál es el mayor número de seises que pudo sacar?",
+      "options": [
+        "$3$",
+        "$4$",
+        "$2$",
+        "$5$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1050,
+      "distractores": {
+        "$4$": "Divide 22 entre 6 y redondea hacia arriba",
+        "$2$": "Deja demasiados puntos a los otros dados",
+        "$5$": "Olvida que cada dado muestra al menos un punto"
+      },
+      "solucion": "Con $4$ seises ya hay $24>22$ puntos. Con $3$ seises suman $18$ y los otros tres dados deben sumar $4$, por ejemplo $1,1,2$. El máximo es $3$.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 2.º de Bachillerato, problema 2"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "En una fila de un cine hay $25$ animales sentados; cada uno es un gato o un canguro. Todos tienen al menos un vecino que es canguro. ¿Cuántos gatos hay, como máximo?",
+      "options": [
+        "$12$",
+        "$13$",
+        "$8$",
+        "$16$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 1500,
+      "distractores": {
+        "$13$": "Alterna gato y canguro y olvida que cada canguro también necesita un vecino canguro",
+        "$8$": "Supone que cada gato necesita canguros a los dos lados",
+        "$16$": "Supone que caben dos gatos por cada canguro"
+      },
+      "solucion": "Cada canguro necesita un canguro vecino, así que los canguros van en bloques de al menos $2$. Cada bloque de gatos tiene como mucho $2$ (y solo $1$ en un extremo de la fila). Con $b$ bloques de canguros hay como mucho $2b$ gatos y al menos $2b$ canguros, así que gatos $\\le 25-2b$ y gatos $\\le 2b$: no pueden ser más de $12$. Con G para gato y K para canguro, la fila $GKKKG\\,GKKG\\,GKKG\\,GKKG\\,GKKG\\,GKKG$ cumple y tiene $12$ gatos.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 2.º de Bachillerato, problema 16"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "En una caja hay $150$ fichas rojas, $90$ blancas y $12$ azules. ¿Cuántas fichas hay que sacar, como mínimo y sin mirar, para estar seguros de tener $4$ del mismo color?",
+      "options": [
+        "$10$",
+        "$9$",
+        "$4$",
+        "$13$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 1100,
+      "distractores": {
+        "$9$": "Llega al peor caso pero no saca la ficha que lo rompe",
+        "$4$": "Cree que cuatro fichas bastan",
+        "$13$": "Saca cuatro de cada color y una más"
+      },
+      "solucion": "En el peor caso se sacan $3$ de cada color, $9$ fichas, sin tener $4$ iguales. La ficha $10$ completa $4$ de algún color, porque los tres colores tienen más de $3$ fichas.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 1.º de Bachillerato, problema 10"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "Una bolsa tiene $20$ bolas numeradas del $1$ al $20$. ¿Cuántas bolas hay que sacar, como mínimo, para asegurar que al menos tres de ellas tengan un número primo?",
+      "options": [
+        "$15$",
+        "$14$",
+        "$3$",
+        "$10$"
+      ],
+      "correct_option": "$15$",
+      "difficulty": 1250,
+      "distractores": {
+        "$14$": "Toma el 1 como si fuera primo",
+        "$3$": "Cree que bastan tres bolas",
+        "$10$": "Saca la mitad de las bolas"
+      },
+      "solucion": "Los primos hasta $20$ son $2,3,5,7,11,13,17,19$: ocho. Las otras $12$ bolas no son primas. En el peor caso salen esas $12$ y luego $2$ primos, $14$ bolas; la bola $15$ asegura el tercer primo.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 1.º de Bachillerato, problema 15"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "Viviana escribe seis números enteros distintos entre $1$ y $11$, y ninguna pareja de ellos suma $12$. ¿Cuál de estos números escribió seguro?",
+      "options": [
+        "$6$",
+        "$1$",
+        "$11$",
+        "$5$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1300,
+      "distractores": {
+        "$1$": "Cree que debe aparecer el menor número",
+        "$11$": "Cree que debe aparecer el mayor número",
+        "$5$": "Confunde la pareja del 6 con la del 5"
+      },
+      "solucion": "Los números del $1$ al $11$ forman las parejas $(1,11),(2,10),(3,9),(4,8),(5,7)$ y el $6$ queda solo. De cada pareja se puede tomar a lo sumo uno, así que fuera del $6$ caben como mucho $5$ números. Para tener seis, el $6$ tiene que estar.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 1.º de Bachillerato, problema 10"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "¿Cuántos números hay que escoger, como mínimo, entre $1, 2, \\ldots, 30$ para estar seguros de que dos de ellos suman $31$?",
+      "options": [
+        "$16$",
+        "$15$",
+        "$31$",
+        "$2$"
+      ],
+      "correct_option": "$16$",
+      "difficulty": 1300,
+      "distractores": {
+        "$15$": "Cuenta las parejas pero no agrega el número que fuerza la suma",
+        "$31$": "Confunde la suma buscada con la cantidad de números",
+        "$2$": "Cree que dos números cualesquiera bastan"
+      },
+      "solucion": "Los números se agrupan en $15$ parejas que suman $31$: $(1,30),(2,29),\\ldots,(15,16)$. Se pueden tomar $15$ números sin pareja completa, uno de cada una. Con $16$, por el palomar, dos caen en la misma pareja.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "En un salón hay $37$ estudiantes. ¿Cuál es el mayor número $k$ para el que se puede asegurar que al menos $k$ de ellos cumplen años el mismo mes?",
+      "options": [
+        "$4$",
+        "$3$",
+        "$12$",
+        "$5$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1100,
+      "distractores": {
+        "$3$": "Divide 37 entre 12 y redondea hacia abajo",
+        "$12$": "Confunde el número de meses con la respuesta",
+        "$5$": "Suma uno de más al cociente redondeado"
+      },
+      "solucion": "Si cada mes tuviera como mucho $3$ cumpleaños, habría a lo sumo $36$ estudiantes; con $37$ algún mes tiene $4$. Y $4$ es el mayor que se asegura: se pueden repartir $37$ cumpleaños con $4$ en un mes y $3$ en los demás.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Una caja tiene $6$ bombones y $1$ caramelo. Juan y María sacan por turnos una golosina, sin devolverla, empezando Juan. Gana quien saque el caramelo. ¿Cuál es la probabilidad de que gane María?",
+      "options": [
+        "$\\frac{3}{7}$",
+        "$\\frac{1}{2}$",
+        "$\\frac{4}{7}$",
+        "$\\frac{1}{7}$"
+      ],
+      "correct_option": "$\\frac{3}{7}$",
+      "difficulty": 1300,
+      "distractores": {
+        "$\\frac{1}{2}$": "Cree que los dos tienen la misma probabilidad",
+        "$\\frac{4}{7}$": "Da la probabilidad de que gane Juan",
+        "$\\frac{1}{7}$": "Solo cuenta que María saque el caramelo en su primer turno"
+      },
+      "solucion": "El caramelo ocupa con igual probabilidad cualquiera de los $7$ turnos de extracción. María saca en los turnos $2$, $4$ y $6$, así que gana con probabilidad $\\frac37$.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 2.º de Bachillerato, problema 17"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se eligen al azar tres números distintos del conjunto $\\{1,2,\\ldots,12\\}$. ¿Cuál es la probabilidad de que uno de ellos sea el promedio de los otros dos?",
+      "options": [
+        "$\\frac{3}{22}$",
+        "$\\frac{1}{22}$",
+        "$\\frac{3}{44}$",
+        "$\\frac{5}{11}$"
+      ],
+      "correct_option": "$\\frac{3}{22}$",
+      "difficulty": 1550,
+      "distractores": {
+        "$\\frac{1}{22}$": "Solo cuenta ternas de números consecutivos",
+        "$\\frac{3}{44}$": "Olvida las ternas cuyos extremos son impares",
+        "$\\frac{5}{11}$": "Divide entre las parejas en vez de las ternas"
+      },
+      "solucion": "Una terna sirve cuando sus extremos tienen la misma paridad: el del medio queda determinado. Hay $\\binom62+\\binom62=30$ parejas de extremos con igual paridad entre $\\binom{12}{3}=220$ ternas. La probabilidad es $\\frac{30}{220}=\\frac{3}{22}$.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 2.º de Bachillerato, problema 28"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se forma un número de ocho cifras colocando al azar las cifras del $1$ al $8$, cada una una vez. ¿Cuál es la probabilidad de que el número sea divisible por $12$?",
+      "options": [
+        "$\\frac{1}{4}$",
+        "$\\frac{1}{2}$",
+        "$\\frac{1}{3}$",
+        "$\\frac{1}{12}$"
+      ],
+      "correct_option": "$\\frac{1}{4}$",
+      "difficulty": 1550,
+      "distractores": {
+        "$\\frac{1}{2}$": "Solo exige que el número sea par",
+        "$\\frac{1}{3}$": "Cree que la divisibilidad por 3 depende del orden",
+        "$\\frac{1}{12}$": "Supone que uno de cada doce números sale múltiplo de 12"
+      },
+      "solucion": "La suma de las cifras es $36$, así que siempre es múltiplo de $3$; falta que las dos últimas cifras formen un múltiplo de $4$. Entre los $8\\cdot7=56$ finales posibles sirven $14$: terminado en $2$ o $6$ con decena impar ($4+4$), y en $4$ u $8$ con decena par distinta ($3+3$). La probabilidad es $\\frac{14}{56}=\\frac14$.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 1.º de Bachillerato, problema 21"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "En una clase hay un $50\\%$ más de chicas que de chicos. Al elegir dos estudiantes al azar, la probabilidad de que sean de distinto sexo es $\\frac12$. ¿Cuántos estudiantes hay en la clase?",
+      "options": [
+        "$25$",
+        "$10$",
+        "$15$",
+        "$20$"
+      ],
+      "correct_option": "$25$",
+      "difficulty": 1650,
+      "distractores": {
+        "$10$": "Da solo el número de chicos",
+        "$15$": "Da solo el número de chicas",
+        "$20$": "Cuenta las parejas con orden en un lado y sin orden en el otro"
+      },
+      "solucion": "Con $2b$ chicos y $3b$ chicas, la probabilidad es $\\dfrac{6b^2}{\\binom{5b}{2}}=\\dfrac{12b}{5(5b-1)}$. Igualada a $\\frac12$: $24b=25b-5$, así que $b=5$: $10$ chicos y $15$ chicas, $25$ estudiantes. Comprobación: $\\frac{150}{300}=\\frac12$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 2.º de Bachillerato, problema 29"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Rosa tiene varios dados de $10$ caras numeradas del $1$ al $10$. Al lanzarlos todos, la probabilidad de sacar exactamente un $10$ es igual a la de no sacar ningún $10$. ¿Cuántos dados tiene?",
+      "options": [
+        "$9$",
+        "$10$",
+        "$11$",
+        "$5$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1450,
+      "distractores": {
+        "$10$": "Iguala el número de dados con el de caras",
+        "$11$": "Despeja el número de dados con un error de uno",
+        "$5$": "Toma la mitad de las caras"
+      },
+      "solucion": "Con $n$ dados, $P(\\text{ningún }10)=\\left(\\frac{9}{10}\\right)^n$ y $P(\\text{un }10)=n\\cdot\\frac1{10}\\left(\\frac9{10}\\right)^{n-1}$. Igualándolas, $\\frac{n}{10}=\\frac9{10}$, así que $n=9$.",
+      "fuente": "adaptada de Canguro Matemático España 2024, 2.º de Bachillerato, problema 24"
+    }
+  ]
+}
