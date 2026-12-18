@@ -1,0 +1,32 @@
+Sin referencia adjunta
+refined educational pixel art, high-quality narrative 16/32-bit style, with visible pixel
+clusters, clean pixelated edges, block shading and subtle dithering; NO hyperrealistic
+digital painting or smooth illustration. Keep the visual language of the existing assets:
+KatIA readable in the foreground/mid-ground, contained scene, few secondary characters, clear
+teaching objects on a table/bench/counter, night-blue shadows, warm oil-lamp light, small
+teal accents on KatIA's ocular and on mechanical instruments. KatIA keeps her identity: white
+cat with an orange/black patch on her head, visible green eye, teal mechanical ocular,
+segmented mechanical arm and ear piercings; she wears an ivory linen tunic under a muted plum
+Abbasid-style overgarment, sleeves adapted so the mechanical arm stays exposed, ears
+uncovered. The space must read as the INTERIOR of a 9th-century Abbasid building — fired
+brick and carved stucco, pointed arches, recessed niches, turned-wood lattices, wool rugs,
+cupboards of paper and parchment, hanging bronze lamps —, with the background architecture
+always secondary.
+
+This is a small square picture for a lesson's "common trap" card. KatIA does not appear in this
+picture: ignore every part of the base style that describes her, and draw no white cat with a
+teal ocular or a mechanical arm. Tight framing on the object or the moment, contained scene, at
+most one figure; any figure is an anthropomorphic animal (a bipedal cat in plain period work
+clothes), never a human, never a deity, ruler or priest. The picture shows the moment just before
+the mistake is noticed, or its quiet consequence: never the correction and never the right
+result. No legible text, number, numeral, glyph or letter anywhere: written marks are unreadable
+strokes. Nothing in the picture can be counted to solve the exercise. Keep the background simple
+and the light low so the main object reads clearly when the picture is shown small, about 240 px
+wide. Square 1:1 composition.
+
+A porter presses the wax seal onto the waybill with a loose bundle visible at the back of the room.
+
+The bundle must be visibly UNSECURED: on the workbench directly beside the parchment, a loosely folded sack of cloth lies open at one corner with its long rope completely untied, both ends lying loose on the tabletop. No knot, no cross-tied parcel. The merchant presses a plain wax seal onto the waybill prematurely. Close enough to see the loose rope and open bundle clearly.
+
+Intentos: 2
+
