@@ -109,21 +109,21 @@
       "grade": 10,
       "topic": "Teoría de números",
       "subtopic": "residuos y congruencias",
-      "content": "¿Cuál es el residuo de dividir $2^{100}$ entre $7$?",
+      "content": "¿Cuál es el residuo de dividir $3^{100}$ entre $7$?",
       "options": [
-        "$2$",
-        "$1$",
         "$4$",
+        "$1$",
+        "$2$",
         "$3$"
       ],
-      "correct_option": "$2$",
+      "correct_option": "$4$",
       "difficulty": 1400,
       "distractores": {
-        "$1$": "Supone que 100 es múltiplo de 3",
-        "$4$": "Toma el residuo de 100 entre 3 como 2",
-        "$3$": "Divide 100 entre 7 y usa ese residuo"
+        "$1$": "Supone que 100 es múltiplo de 6",
+        "$2$": "Toma el residuo de 100 entre 6 como 2",
+        "$3$": "Cree que las potencias de 3 dejan siempre residuo 3"
       },
-      "solucion": "Como $2^3=8\\equiv1 \\pmod 7$, y $100=3\\cdot33+1$, se tiene $2^{100}=(2^3)^{33}\\cdot2\\equiv2 \\pmod 7$.",
+      "solucion": "Los residuos de $3^1,3^2,\\dots$ entre $7$ son $3,2,6,4,5,1$ y se repiten cada $6$. Como $100=6\\cdot16+4$, el residuo es el de $3^4=81=7\\cdot11+4$: es $4$.",
       "fuente": "propia"
     },
     {

@@ -9370,18 +9370,18 @@
         "correct_option": "$3$"
     },
     {
-        "id": "OLI10-PR-8d359cfbe8",
-        "content": "¿Cuál es el residuo de dividir $2^{100}$ entre $7$?",
+        "id": "OLI10-PR-b257ccc36c",
+        "content": "¿Cuál es el residuo de dividir $3^{100}$ entre $7$?",
         "difficulty": 1400,
         "topic": "Teoría de números",
         "subtopic": "residuos y congruencias",
         "options": [
-            "$2$",
-            "$1$",
             "$4$",
+            "$1$",
+            "$2$",
             "$3$"
         ],
-        "correct_option": "$2$"
+        "correct_option": "$4$"
     },
     {
         "id": "OLI10-PR-6145e8e19c",
