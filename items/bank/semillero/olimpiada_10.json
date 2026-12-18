@@ -8040,6 +8040,356 @@
         "correct_option": "$\\frac{1}{3}$"
     },
     {
+        "id": "OLI10-PR-833acd6a3e",
+        "content": "Un centro comercial tiene $7$ puertas, que sirven para entrar y para salir. ¿De cuántas maneras se puede entrar por una puerta y salir por otra distinta?",
+        "difficulty": 1000,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio de la suma y del producto",
+        "options": [
+            "$42$",
+            "$49$",
+            "$14$",
+            "$21$"
+        ],
+        "correct_option": "$42$"
+    },
+    {
+        "id": "OLI10-PR-1bf69f65ba",
+        "content": "¿Cuántos números distintos de cuatro cifras se pueden formar reordenando las cifras de $2027$?",
+        "difficulty": 1300,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio de la suma y del producto",
+        "options": [
+            "$9$",
+            "$12$",
+            "$18$",
+            "$24$"
+        ],
+        "correct_option": "$9$"
+    },
+    {
+        "id": "OLI10-PR-56ae36579b",
+        "content": "¿Cuántos números de tres cifras tienen cifras cuyo producto es $12$?",
+        "difficulty": 1150,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio de la suma y del producto",
+        "options": [
+            "$15$",
+            "$12$",
+            "$18$",
+            "$3$"
+        ],
+        "correct_option": "$15$"
+    },
+    {
+        "id": "OLI10-PR-0b85dd8950",
+        "content": "¿Cuántos números del $1$ al $500$ son múltiplos de $3$ o de $5$?",
+        "difficulty": 1200,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio de la suma y del producto",
+        "options": [
+            "$233$",
+            "$266$",
+            "$200$",
+            "$166$"
+        ],
+        "correct_option": "$233$"
+    },
+    {
+        "id": "OLI10-PR-de0a7c1ad2",
+        "content": "¿Cuántos rectángulos distintos de área $36$ tienen lados de longitud entera? (Un rectángulo y su giro cuentan como el mismo.)",
+        "difficulty": 1000,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio de la suma y del producto",
+        "options": [
+            "$5$",
+            "$9$",
+            "$4$",
+            "$8$"
+        ],
+        "correct_option": "$5$"
+    },
+    {
+        "id": "OLI10-PR-e3952ee209",
+        "content": "Una heladería tiene $15$ sabores. ¿De cuántas maneras se pueden elegir $3$ sabores distintos para un cono, sin importar el orden?",
+        "difficulty": 1150,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "permutaciones y combinaciones",
+        "options": [
+            "$455$",
+            "$2730$",
+            "$105$",
+            "$3375$"
+        ],
+        "correct_option": "$455$"
+    },
+    {
+        "id": "OLI10-PR-bae8572c9b",
+        "content": "En una carrera corren $8$ atletas. ¿De cuántas maneras se pueden repartir las medallas de oro, plata y bronce?",
+        "difficulty": 1000,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "permutaciones y combinaciones",
+        "options": [
+            "$336$",
+            "$56$",
+            "$24$",
+            "$512$"
+        ],
+        "correct_option": "$336$"
+    },
+    {
+        "id": "OLI10-PR-7335e9ba9a",
+        "content": "De un grupo de $6$ chicas y $5$ chicos se elige un comité de $4$ personas con exactamente $2$ chicas. ¿Cuántos comités distintos hay?",
+        "difficulty": 1150,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "permutaciones y combinaciones",
+        "options": [
+            "$150$",
+            "$25$",
+            "$330$",
+            "$600$"
+        ],
+        "correct_option": "$150$"
+    },
+    {
+        "id": "OLI10-PR-36947819f2",
+        "content": "¿Cuántas diagonales tiene un polígono convexo de $20$ lados?",
+        "difficulty": 1000,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "permutaciones y combinaciones",
+        "options": [
+            "$170$",
+            "$190$",
+            "$340$",
+            "$180$"
+        ],
+        "correct_option": "$170$"
+    },
+    {
+        "id": "OLI10-PR-2924808799",
+        "content": "¿Cuántos números de siete cifras que usan una vez cada cifra del $1$ al $7$ son divisibles por $25$?",
+        "difficulty": 1400,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "permutaciones y combinaciones",
+        "options": [
+            "$240$",
+            "$120$",
+            "$720$",
+            "$48$"
+        ],
+        "correct_option": "$240$"
+    },
+    {
+        "id": "OLI10-PR-29e4027fc9",
+        "content": "¿Cuántos triángulos isósceles distintos tienen lados de longitud entera y perímetro $46$?",
+        "difficulty": 1400,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "complemento y conteo por casos",
+        "options": [
+            "$11$",
+            "$22$",
+            "$10$",
+            "$23$"
+        ],
+        "correct_option": "$11$"
+    },
+    {
+        "id": "OLI10-PR-74099e693e",
+        "content": "¿Cuántos números naturales $A$ cumplen que exactamente uno de los números $A$ y $A+20$ tiene tres cifras?",
+        "difficulty": 1400,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "complemento y conteo por casos",
+        "options": [
+            "$40$",
+            "$20$",
+            "$10$",
+            "$80$"
+        ],
+        "correct_option": "$40$"
+    },
+    {
+        "id": "OLI10-PR-5b44cac0ff",
+        "content": "¿Cuántos años tienen que pasar desde $2027$ para que, por primera vez, todas las cifras del año sean números primos?",
+        "difficulty": 1400,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "complemento y conteo por casos",
+        "options": [
+            "$195$",
+            "$206$",
+            "$305$",
+            "$148$"
+        ],
+        "correct_option": "$195$"
+    },
+    {
+        "id": "OLI10-PR-56abccf9c3",
+        "content": "¿Cuántos números de tres cifras tienen al menos una cifra $5$?",
+        "difficulty": 1150,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "complemento y conteo por casos",
+        "options": [
+            "$252$",
+            "$648$",
+            "$270$",
+            "$243$"
+        ],
+        "correct_option": "$252$"
+    },
+    {
+        "id": "OLI10-PR-0cde298230",
+        "content": "En un grupo, a $\\frac35$ de las personas les gusta el fútbol y a $\\frac58$ el tenis. ¿Cuál es, como mínimo, la fracción del grupo a la que le gustan los dos deportes?",
+        "difficulty": 1400,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "complemento y conteo por casos",
+        "options": [
+            "$\\dfrac{9}{40}$",
+            "$\\dfrac38$",
+            "$\\dfrac35$",
+            "$0$"
+        ],
+        "correct_option": "$\\dfrac{9}{40}$"
+    },
+    {
+        "id": "OLI10-PR-47a32a3101",
+        "content": "En una cesta hay $20$ manzanas, de las cuales $6$ son rojas. ¿Cuántas hay que sacar, como mínimo y sin mirar, para asegurar que salgan al menos $3$ rojas?",
+        "difficulty": 1100,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio del palomar",
+        "options": [
+            "$17$",
+            "$3$",
+            "$15$",
+            "$9$"
+        ],
+        "correct_option": "$17$"
+    },
+    {
+        "id": "OLI10-PR-7328047736",
+        "content": "En un cajón oscuro hay $6$ pares de guantes negros y $4$ pares marrones. ¿Cuántos guantes hay que sacar, como mínimo, para asegurar un guante izquierdo y uno derecho del mismo color?",
+        "difficulty": 1400,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio del palomar",
+        "options": [
+            "$11$",
+            "$3$",
+            "$7$",
+            "$12$"
+        ],
+        "correct_option": "$11$"
+    },
+    {
+        "id": "OLI10-PR-f2a646815e",
+        "content": "¿Cuál es el menor número de personas que asegura que al menos $3$ de ellas cumplen años en el mismo mes?",
+        "difficulty": 1000,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio del palomar",
+        "options": [
+            "$25$",
+            "$24$",
+            "$36$",
+            "$13$"
+        ],
+        "correct_option": "$25$"
+    },
+    {
+        "id": "OLI10-PR-b8fc029d26",
+        "content": "¿Cuántos números distintos hay que elegir, como mínimo, del conjunto $\\{1,2,\\dots,40\\}$ para asegurar que dos de ellos difieran exactamente en $20$?",
+        "difficulty": 1400,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio del palomar",
+        "options": [
+            "$21$",
+            "$20$",
+            "$11$",
+            "$41$"
+        ],
+        "correct_option": "$21$"
+    },
+    {
+        "id": "OLI10-PR-866bcb119d",
+        "content": "Cada uno de $50$ estudiantes resolvió entre $0$ y $7$ problemas. ¿Cuál es el mayor número que se puede asegurar de estudiantes que resolvieron la misma cantidad?",
+        "difficulty": 1150,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio del palomar",
+        "options": [
+            "$7$",
+            "$6$",
+            "$8$",
+            "$5$"
+        ],
+        "correct_option": "$7$"
+    },
+    {
+        "id": "OLI10-PR-370de502c8",
+        "content": "Se lanzan dos dados. ¿Cuál es la probabilidad de que la suma sea un número primo?",
+        "difficulty": 1150,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "probabilidad clásica",
+        "options": [
+            "$\\dfrac{5}{12}$",
+            "$\\dfrac{5}{11}$",
+            "$\\dfrac13$",
+            "$\\dfrac12$"
+        ],
+        "correct_option": "$\\dfrac{5}{12}$"
+    },
+    {
+        "id": "OLI10-PR-e713356490",
+        "content": "Se lanza una moneda tres veces. ¿Cuál es la probabilidad de obtener al menos dos caras?",
+        "difficulty": 1000,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "probabilidad clásica",
+        "options": [
+            "$\\dfrac12$",
+            "$\\dfrac38$",
+            "$\\dfrac18$",
+            "$\\dfrac78$"
+        ],
+        "correct_option": "$\\dfrac12$"
+    },
+    {
+        "id": "OLI10-PR-0c10d990e3",
+        "content": "En una bolsa hay $4$ bolas rojas y $6$ azules. Se sacan $2$ sin devolverlas. ¿Cuál es la probabilidad de que sean del mismo color?",
+        "difficulty": 1250,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "probabilidad clásica",
+        "options": [
+            "$\\dfrac{7}{15}$",
+            "$\\dfrac{13}{25}$",
+            "$\\dfrac13$",
+            "$\\dfrac{2}{15}$"
+        ],
+        "correct_option": "$\\dfrac{7}{15}$"
+    },
+    {
+        "id": "OLI10-PR-367887fd58",
+        "content": "Se elige al azar un número del $1$ al $100$. ¿Cuál es la probabilidad de que sea un cuadrado perfecto o un cubo perfecto?",
+        "difficulty": 1400,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "probabilidad clásica",
+        "options": [
+            "$\\dfrac{3}{25}$",
+            "$\\dfrac{7}{50}$",
+            "$\\dfrac{1}{10}$",
+            "$\\dfrac{13}{100}$"
+        ],
+        "correct_option": "$\\dfrac{3}{25}$"
+    },
+    {
+        "id": "OLI10-PR-2eec97621f",
+        "content": "Se lanzan dos dados. ¿Cuál es la probabilidad de que el mayor de los dos resultados sea $4$?",
+        "difficulty": 1400,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "probabilidad clásica",
+        "options": [
+            "$\\dfrac{7}{36}$",
+            "$\\dfrac{4}{9}$",
+            "$\\dfrac16$",
+            "$\\dfrac{11}{36}$"
+        ],
+        "correct_option": "$\\dfrac{7}{36}$"
+    },
+    {
         "id": "OLI10-PR-83b0ad7e73",
         "content": "En un cuadrado de lado $10$ se unen los puntos medios de lados consecutivos y se obtiene un cuadrado nuevo. Con ese cuadrado se repite la construcción una vez más. ¿Cuál es el área del último cuadrado obtenido?",
         "difficulty": 1050,

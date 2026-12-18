@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "Un centro comercial tiene $7$ puertas, que sirven para entrar y para salir. ¿De cuántas maneras se puede entrar por una puerta y salir por otra distinta?",
+      "options": [
+        "$42$",
+        "$49$",
+        "$14$",
+        "$21$"
+      ],
+      "correct_option": "$42$",
+      "difficulty": 1000,
+      "distractores": {
+        "$49$": "Permite salir por la misma puerta",
+        "$14$": "Suma las opciones en vez de multiplicarlas",
+        "$21$": "Cuenta parejas de puertas sin importar el orden"
+      },
+      "solucion": "Hay $7$ opciones para entrar y, para cada una, $6$ para salir: $7\\cdot6=42$.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 4.º de ESO, problema 2"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "¿Cuántos números distintos de cuatro cifras se pueden formar reordenando las cifras de $2027$?",
+      "options": [
+        "$9$",
+        "$12$",
+        "$18$",
+        "$24$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1300,
+      "distractores": {
+        "$12$": "Cuenta también los que empiezan por 0",
+        "$18$": "Trata los dos doses como distintos y quita los que empiezan por 0",
+        "$24$": "Usa 4! sin tener en cuenta el 2 repetido ni el 0"
+      },
+      "solucion": "Con un $2$ repetido hay $\\frac{4!}{2!}=12$ ordenaciones. Las que empiezan por $0$ son $\\frac{3!}{2!}=3$. Quedan $12-3=9$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 4.º de ESO, problema 6"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "¿Cuántos números de tres cifras tienen cifras cuyo producto es $12$?",
+      "options": [
+        "$15$",
+        "$12$",
+        "$18$",
+        "$3$"
+      ],
+      "correct_option": "$15$",
+      "difficulty": 1150,
+      "distractores": {
+        "$12$": "Deja por fuera el grupo de cifras 2, 2, 3",
+        "$18$": "Cuenta 6 ordenaciones también para 2, 2, 3",
+        "$3$": "Cuenta los grupos de cifras y no los números"
+      },
+      "solucion": "Los grupos de cifras con producto $12$ son $\\{1,2,6\\}$, $\\{1,3,4\\}$ y $\\{2,2,3\\}$. Los dos primeros dan $6$ números cada uno y el tercero $3$: $6+6+3=15$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "¿Cuántos números del $1$ al $500$ son múltiplos de $3$ o de $5$?",
+      "options": [
+        "$233$",
+        "$266$",
+        "$200$",
+        "$166$"
+      ],
+      "correct_option": "$233$",
+      "difficulty": 1200,
+      "distractores": {
+        "$266$": "Suma los múltiplos de 3 y de 5 sin restar los de 15",
+        "$200$": "Resta dos veces los múltiplos de 15",
+        "$166$": "Cuenta solo los múltiplos de 3"
+      },
+      "solucion": "Hay $166$ múltiplos de $3$ y $100$ de $5$. Los de $15$, que son $33$, se contaron dos veces: $166+100-33=233$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "¿Cuántos rectángulos distintos de área $36$ tienen lados de longitud entera? (Un rectángulo y su giro cuentan como el mismo.)",
+      "options": [
+        "$5$",
+        "$9$",
+        "$4$",
+        "$8$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1000,
+      "distractores": {
+        "$9$": "Cuenta todos los divisores de 36",
+        "$4$": "Deja por fuera el cuadrado de lado 6",
+        "$8$": "Cuenta dos veces cada rectángulo no cuadrado y olvida el cuadrado"
+      },
+      "solucion": "Los lados son parejas de divisores con producto $36$: $1\\times36$, $2\\times18$, $3\\times12$, $4\\times9$ y $6\\times6$. Son $5$ (el cuadrado también es un rectángulo).",
+      "fuente": "adaptada de Canguro Matemático España 2020, 4.º de ESO, problema 11"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "Una heladería tiene $15$ sabores. ¿De cuántas maneras se pueden elegir $3$ sabores distintos para un cono, sin importar el orden?",
+      "options": [
+        "$455$",
+        "$2730$",
+        "$105$",
+        "$3375$"
+      ],
+      "correct_option": "$455$",
+      "difficulty": 1150,
+      "distractores": {
+        "$2730$": "Cuenta el orden de los sabores",
+        "$105$": "Elige solo 2 sabores",
+        "$3375$": "Permite repetir sabores y cuenta el orden"
+      },
+      "solucion": "Se eligen $3$ de $15$ sin orden: $\\binom{15}3=\\frac{15\\cdot14\\cdot13}{6}=455$.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 4.º de ESO, problema 23"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "En una carrera corren $8$ atletas. ¿De cuántas maneras se pueden repartir las medallas de oro, plata y bronce?",
+      "options": [
+        "$336$",
+        "$56$",
+        "$24$",
+        "$512$"
+      ],
+      "correct_option": "$336$",
+      "difficulty": 1000,
+      "distractores": {
+        "$56$": "Elige 3 atletas sin tener en cuenta qué medalla gana cada uno",
+        "$24$": "Multiplica 8 por 3",
+        "$512$": "Permite que un atleta gane varias medallas"
+      },
+      "solucion": "Hay $8$ opciones para el oro, $7$ para la plata y $6$ para el bronce: $8\\cdot7\\cdot6=336$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "De un grupo de $6$ chicas y $5$ chicos se elige un comité de $4$ personas con exactamente $2$ chicas. ¿Cuántos comités distintos hay?",
+      "options": [
+        "$150$",
+        "$25$",
+        "$330$",
+        "$600$"
+      ],
+      "correct_option": "$150$",
+      "difficulty": 1150,
+      "distractores": {
+        "$25$": "Suma las formas de elegir chicas y chicos en vez de multiplicarlas",
+        "$330$": "Elige 4 personas cualesquiera",
+        "$600$": "Cuenta el orden de las personas de cada grupo"
+      },
+      "solucion": "Las chicas se eligen de $\\binom62=15$ maneras y los chicos de $\\binom52=10$. En total, $15\\cdot10=150$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "¿Cuántas diagonales tiene un polígono convexo de $20$ lados?",
+      "options": [
+        "$170$",
+        "$190$",
+        "$340$",
+        "$180$"
+      ],
+      "correct_option": "$170$",
+      "difficulty": 1000,
+      "distractores": {
+        "$190$": "Cuenta también los lados",
+        "$340$": "No divide entre 2 al contar cada diagonal",
+        "$180$": "Resta solo 2 vértices por cada vértice"
+      },
+      "solucion": "Cada vértice se une con $17$ vértices no vecinos, y cada diagonal se cuenta dos veces: $\\frac{20\\cdot17}{2}=170$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "¿Cuántos números de siete cifras que usan una vez cada cifra del $1$ al $7$ son divisibles por $25$?",
+      "options": [
+        "$240$",
+        "$120$",
+        "$720$",
+        "$48$"
+      ],
+      "correct_option": "$240$",
+      "difficulty": 1400,
+      "distractores": {
+        "$120$": "Considera solo los que terminan en 25",
+        "$720$": "Exige solo que terminen en 5",
+        "$48$": "Ordena solo 4 de las 5 cifras restantes"
+      },
+      "solucion": "Un múltiplo de $25$ termina en $00$, $25$, $50$ o $75$. Sin $0$, solo sirven $25$ y $75$. Para cada final, las otras $5$ cifras se ordenan de $5!=120$ maneras: $2\\cdot120=240$.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 4.º de ESO, problema 15"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "¿Cuántos triángulos isósceles distintos tienen lados de longitud entera y perímetro $46$?",
+      "options": [
+        "$11$",
+        "$22$",
+        "$10$",
+        "$23$"
+      ],
+      "correct_option": "$11$",
+      "difficulty": 1400,
+      "distractores": {
+        "$22$": "Olvida la desigualdad triangular",
+        "$10$": "Deja por fuera el caso en que la base mide 2",
+        "$23$": "Cuenta todos los valores del lado igual hasta 23"
+      },
+      "solucion": "Con lados iguales $a$ y base $b$: $2a+b=46$, $b\\ge1$ y $2a>b$. Eso da $12\\le a\\le22$, es decir $11$ triángulos (ninguno es equilátero porque $46$ no es múltiplo de $3$).",
+      "fuente": "adaptada de Canguro Matemático España 2019, 4.º de ESO, problema 19"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "¿Cuántos números naturales $A$ cumplen que exactamente uno de los números $A$ y $A+20$ tiene tres cifras?",
+      "options": [
+        "$40$",
+        "$20$",
+        "$10$",
+        "$80$"
+      ],
+      "correct_option": "$40$",
+      "difficulty": 1400,
+      "distractores": {
+        "$20$": "Cuenta solo los A de dos cifras",
+        "$10$": "Usa una diferencia de 10 en vez de 20",
+        "$80$": "Cuenta dos veces cada caso"
+      },
+      "solucion": "Pasa en dos casos: $A$ tiene dos cifras y $A+20$ tres, es decir $80\\le A\\le99$ ($20$ números); o $A$ tiene tres cifras y $A+20$ cuatro, es decir $980\\le A\\le999$ ($20$ números). En total, $40$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 4.º de ESO, problema 5"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "¿Cuántos años tienen que pasar desde $2027$ para que, por primera vez, todas las cifras del año sean números primos?",
+      "options": [
+        "$195$",
+        "$206$",
+        "$305$",
+        "$148$"
+      ],
+      "correct_option": "$195$",
+      "difficulty": 1400,
+      "distractores": {
+        "$206$": "Pasa por alto el año 2222",
+        "$305$": "Salta al año 2332",
+        "$148$": "Elige 2175 sin revisar que 1 no es primo"
+      },
+      "solucion": "Las cifras primas son $2,3,5,7$. Los años de $2028$ a $2199$ tienen un $0$ o un $1$ en las centenas, y de $2200$ a $2221$ tienen un $0$ o un $1$ en las decenas. El primero sirve es $2222$: pasan $2222-2027=195$ años.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 4.º de ESO, problema 5"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "¿Cuántos números de tres cifras tienen al menos una cifra $5$?",
+      "options": [
+        "$252$",
+        "$648$",
+        "$270$",
+        "$243$"
+      ],
+      "correct_option": "$252$",
+      "difficulty": 1150,
+      "distractores": {
+        "$648$": "Cuenta los que no tienen ningún 5",
+        "$270$": "Suma los que tienen un 5 en cada posición sin quitar repetidos",
+        "$243$": "Cuenta los que tienen exactamente un 5"
+      },
+      "solucion": "Sin ningún $5$ hay $8\\cdot9\\cdot9=648$ números (la primera cifra no puede ser $0$ ni $5$). De los $900$ de tres cifras, $900-648=252$ tienen algún $5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "En un grupo, a $\\frac35$ de las personas les gusta el fútbol y a $\\frac58$ el tenis. ¿Cuál es, como mínimo, la fracción del grupo a la que le gustan los dos deportes?",
+      "options": [
+        "$\\dfrac{9}{40}$",
+        "$\\dfrac38$",
+        "$\\dfrac35$",
+        "$0$"
+      ],
+      "correct_option": "$\\dfrac{9}{40}$",
+      "difficulty": 1400,
+      "distractores": {
+        "$\\dfrac38$": "Multiplica las dos fracciones como si fueran independientes",
+        "$\\dfrac35$": "Toma la menor de las dos fracciones",
+        "$0$": "Cree que los dos grupos pueden no tener a nadie en común"
+      },
+      "solucion": "Como mucho, al grupo entero le gusta alguno de los dos, así que los que les gustan ambos son al menos $\\frac35+\\frac58-1=\\frac{24+25-40}{40}=\\frac9{40}$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 4.º de ESO, problema 11"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "En una cesta hay $20$ manzanas, de las cuales $6$ son rojas. ¿Cuántas hay que sacar, como mínimo y sin mirar, para asegurar que salgan al menos $3$ rojas?",
+      "options": [
+        "$17$",
+        "$3$",
+        "$15$",
+        "$9$"
+      ],
+      "correct_option": "$17$",
+      "difficulty": 1100,
+      "distractores": {
+        "$3$": "Supone que las primeras que salen son rojas",
+        "$15$": "Saca todas las no rojas y solo una roja",
+        "$9$": "Suma 6 y 3"
+      },
+      "solucion": "En el peor caso salen primero las $14$ que no son rojas. Después hacen falta $3$ más: $14+3=17$.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 4.º de ESO, problema 17"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "En un cajón oscuro hay $6$ pares de guantes negros y $4$ pares marrones. ¿Cuántos guantes hay que sacar, como mínimo, para asegurar un guante izquierdo y uno derecho del mismo color?",
+      "options": [
+        "$11$",
+        "$3$",
+        "$7$",
+        "$12$"
+      ],
+      "correct_option": "$11$",
+      "difficulty": 1400,
+      "distractores": {
+        "$3$": "Busca solo dos guantes del mismo color",
+        "$7$": "Saca todos los marrones y uno más",
+        "$12$": "Suma un guante de más al peor caso"
+      },
+      "solucion": "En el peor caso salen los $10$ guantes izquierdos. El siguiente es derecho, y hay un izquierdo de su color: $11$. Con $10$ no basta, porque pueden ser todos izquierdos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "¿Cuál es el menor número de personas que asegura que al menos $3$ de ellas cumplen años en el mismo mes?",
+      "options": [
+        "$25$",
+        "$24$",
+        "$36$",
+        "$13$"
+      ],
+      "correct_option": "$25$",
+      "difficulty": 1000,
+      "distractores": {
+        "$24$": "Calcula el caso con 2 personas por mes y no añade una",
+        "$36$": "Multiplica 12 por 3",
+        "$13$": "Usa el caso de 2 personas en el mismo mes"
+      },
+      "solucion": "Con $24$ personas pueden repartirse $2$ por mes. La persona $25$ obliga a que algún mes tenga $3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "¿Cuántos números distintos hay que elegir, como mínimo, del conjunto $\\{1,2,\\dots,40\\}$ para asegurar que dos de ellos difieran exactamente en $20$?",
+      "options": [
+        "$21$",
+        "$20$",
+        "$11$",
+        "$41$"
+      ],
+      "correct_option": "$21$",
+      "difficulty": 1400,
+      "distractores": {
+        "$20$": "Cuenta las parejas pero no añade el número que obliga a repetir",
+        "$11$": "Usa parejas con diferencia 10",
+        "$41$": "Cree que hay que tomar todos los números"
+      },
+      "solucion": "Los números se agrupan en $20$ parejas $\\{k,k+20\\}$ con $k=1,\\dots,20$. Se pueden tomar $20$ sin completar ninguna pareja (por ejemplo, del $1$ al $20$), pero con $21$ alguna se completa.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "Cada uno de $50$ estudiantes resolvió entre $0$ y $7$ problemas. ¿Cuál es el mayor número que se puede asegurar de estudiantes que resolvieron la misma cantidad?",
+      "options": [
+        "$7$",
+        "$6$",
+        "$8$",
+        "$5$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1150,
+      "distractores": {
+        "$6$": "Divide 50 entre 8 y redondea hacia abajo",
+        "$8$": "Divide 50 entre 7 y redondea hacia arriba",
+        "$5$": "Divide 50 entre 10"
+      },
+      "solucion": "Hay $8$ cantidades posibles, de $0$ a $7$. Como $8\\cdot6=48<50$, alguna cantidad la tienen al menos $7$ estudiantes, y se puede repartir para que ninguna tenga $8$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se lanzan dos dados. ¿Cuál es la probabilidad de que la suma sea un número primo?",
+      "options": [
+        "$\\dfrac{5}{12}$",
+        "$\\dfrac{5}{11}$",
+        "$\\dfrac13$",
+        "$\\dfrac12$"
+      ],
+      "correct_option": "$\\dfrac{5}{12}$",
+      "difficulty": 1150,
+      "distractores": {
+        "$\\dfrac{5}{11}$": "Cuenta las 11 sumas posibles como igual de probables",
+        "$\\dfrac13$": "Olvida la suma 2 y la suma 11",
+        "$\\dfrac12$": "Cree que la mitad de las sumas son primas"
+      },
+      "solucion": "Las sumas primas son $2,3,5,7,11$, que salen de $1+2+4+6+2=15$ maneras de las $36$. La probabilidad es $\\frac{15}{36}=\\frac5{12}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se lanza una moneda tres veces. ¿Cuál es la probabilidad de obtener al menos dos caras?",
+      "options": [
+        "$\\dfrac12$",
+        "$\\dfrac38$",
+        "$\\dfrac18$",
+        "$\\dfrac78$"
+      ],
+      "correct_option": "$\\dfrac12$",
+      "difficulty": 1000,
+      "distractores": {
+        "$\\dfrac38$": "Cuenta solo exactamente dos caras",
+        "$\\dfrac18$": "Cuenta solo tres caras",
+        "$\\dfrac78$": "Calcula la probabilidad de al menos una cara"
+      },
+      "solucion": "De los $8$ resultados, tienen dos caras $3$ y tres caras $1$: $\\frac48=\\frac12$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "En una bolsa hay $4$ bolas rojas y $6$ azules. Se sacan $2$ sin devolverlas. ¿Cuál es la probabilidad de que sean del mismo color?",
+      "options": [
+        "$\\dfrac{7}{15}$",
+        "$\\dfrac{13}{25}$",
+        "$\\dfrac13$",
+        "$\\dfrac{2}{15}$"
+      ],
+      "correct_option": "$\\dfrac{7}{15}$",
+      "difficulty": 1250,
+      "distractores": {
+        "$\\dfrac{13}{25}$": "Calcula como si las bolas se devolvieran",
+        "$\\dfrac13$": "Cuenta solo el caso de dos azules",
+        "$\\dfrac{2}{15}$": "Cuenta solo el caso de dos rojas"
+      },
+      "solucion": "Dos rojas se eligen de $\\binom42=6$ maneras y dos azules de $\\binom62=15$, de un total de $\\binom{10}2=45$. La probabilidad es $\\frac{21}{45}=\\frac7{15}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se elige al azar un número del $1$ al $100$. ¿Cuál es la probabilidad de que sea un cuadrado perfecto o un cubo perfecto?",
+      "options": [
+        "$\\dfrac{3}{25}$",
+        "$\\dfrac{7}{50}$",
+        "$\\dfrac{1}{10}$",
+        "$\\dfrac{13}{100}$"
+      ],
+      "correct_option": "$\\dfrac{3}{25}$",
+      "difficulty": 1400,
+      "distractores": {
+        "$\\dfrac{7}{50}$": "Suma cuadrados y cubos sin quitar el 1 y el 64",
+        "$\\dfrac{1}{10}$": "Cuenta solo los cuadrados",
+        "$\\dfrac{13}{100}$": "Quita solo uno de los números repetidos"
+      },
+      "solucion": "Hay $10$ cuadrados ($1$ a $100$) y $4$ cubos ($1,8,27,64$). El $1$ y el $64$ son ambas cosas, así que son $10+4-2=12$ números: $\\frac{12}{100}=\\frac3{25}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se lanzan dos dados. ¿Cuál es la probabilidad de que el mayor de los dos resultados sea $4$?",
+      "options": [
+        "$\\dfrac{7}{36}$",
+        "$\\dfrac{4}{9}$",
+        "$\\dfrac16$",
+        "$\\dfrac{11}{36}$"
+      ],
+      "correct_option": "$\\dfrac{7}{36}$",
+      "difficulty": 1400,
+      "distractores": {
+        "$\\dfrac{4}{9}$": "Cuenta que los dos resultados sean como mucho 4",
+        "$\\dfrac16$": "Calcula la probabilidad de que un dado dé 4",
+        "$\\dfrac{11}{36}$": "Cuenta que al menos un dado dé 4"
+      },
+      "solucion": "Que el mayor sea como mucho $4$ ocurre en $4^2=16$ casos, y como mucho $3$ en $3^2=9$. El mayor es exactamente $4$ en $16-9=7$ casos de $36$.",
+      "fuente": "propia"
+    }
+  ]
+}
