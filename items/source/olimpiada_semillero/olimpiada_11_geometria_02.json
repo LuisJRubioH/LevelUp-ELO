@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Los tres lados de un triángulo rectángulo suman $24$ y la suma de sus cuadrados es $200$. ¿Cuál es el área del triángulo?",
+      "options": [
+        "$24$",
+        "$48$",
+        "$50$",
+        "$12$"
+      ],
+      "correct_option": "$24$",
+      "difficulty": 1350,
+      "distractores": {
+        "$48$": "Calcula el producto de los catetos y olvida dividir entre 2",
+        "$50$": "Toma la mitad del cuadrado de la hipotenusa",
+        "$12$": "Divide entre 4 el producto de los catetos"
+      },
+      "solucion": "Por Pitágoras, $a^2+b^2=c^2$, así que $2c^2=200$ y $c=10$. Entonces $a+b=14$ y $2ab=(a+b)^2-(a^2+b^2)=196-100=96$, de donde $ab=48$ y el área es $\\frac{ab}2=24$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 2.º de Bachillerato, problema 25"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Un campo rectangular se cerca con $60$ m de valla, y las medidas de sus lados en metros son números primos. ¿Cuál es el área máxima posible del campo?",
+      "options": [
+        "$221$ m²",
+        "$225$ m²",
+        "$209$ m²",
+        "$161$ m²"
+      ],
+      "correct_option": "$221$ m²",
+      "difficulty": 1150,
+      "distractores": {
+        "$225$ m²": "Usa un cuadrado de lado 15, que no es primo",
+        "$209$ m²": "Elige los primos 11 y 19 sin probar 13 y 17",
+        "$161$ m²": "Elige los primos 7 y 23"
+      },
+      "solucion": "Los lados suman $30$. Las parejas de primos son $7+23$, $11+19$ y $13+17$, con áreas $161$, $209$ y $221$. El área es mayor cuanto más parecidos son los lados: $221$ m².",
+      "fuente": "adaptada de Canguro Matemático España 2024, 1.º de Bachillerato, problema 10"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Tres circunferencias de radios $4$, $3$ y $2$ son tangentes exteriores entre sí, dos a dos. ¿Cuál es el área del triángulo que forman sus centros?",
+      "options": [
+        "$6\\sqrt6$",
+        "$15$",
+        "$21$",
+        "$3\\sqrt6$"
+      ],
+      "correct_option": "$6\\sqrt6$",
+      "difficulty": 1400,
+      "distractores": {
+        "$15$": "Supone que el triángulo es rectángulo con catetos 5 y 6",
+        "$21$": "Multiplica dos lados y divide entre 2 sin saber el ángulo",
+        "$3\\sqrt6$": "Divide entre 2 el resultado de la fórmula de Herón"
+      },
+      "solucion": "Los lados miden la suma de los radios: $4+3=7$, $4+2=6$ y $3+2=5$. Con Herón, $s=9$ y el área es $\\sqrt{9\\cdot2\\cdot3\\cdot4}=\\sqrt{216}=6\\sqrt6$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 2.º de Bachillerato, problema 11"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Un cuadrado de área $96$ se divide en cuatro cuadrados iguales y se pinta de negro el de arriba a la izquierda. El de abajo a la derecha se vuelve a dividir igual, se pinta su cuadrado de arriba a la izquierda, y el proceso se repite sin fin. ¿Qué área queda pintada de negro?",
+      "options": [
+        "$32$",
+        "$24$",
+        "$48$",
+        "$36$"
+      ],
+      "correct_option": "$32$",
+      "difficulty": 1300,
+      "distractores": {
+        "$24$": "Cuenta solo el primer cuadrado negro",
+        "$48$": "Supone que al final queda negra la mitad",
+        "$36$": "Usa razón 1/3 en vez de 1/4 en la serie"
+      },
+      "solucion": "Las áreas negras son $24, 6, \\frac32, \\dots$, una serie geométrica de razón $\\frac14$. Su suma es $\\frac{24}{1-\\frac14}=32$.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 2.º de Bachillerato, problema 8"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "El cuadrado $ABCD$ tiene área $90$. Los puntos $E$, $F$, $G$ y $H$ están en los lados $AB$, $BC$, $CD$ y $DA$, con $AE=BF=CG=DH=2\\,EB$. ¿Cuál es el área del cuadrilátero $EFGH$?",
+      "options": [
+        "$50$",
+        "$40$",
+        "$45$",
+        "$60$"
+      ],
+      "correct_option": "$50$",
+      "difficulty": 1250,
+      "distractores": {
+        "$40$": "Resta los cuatro triángulos sin dividir entre 2 su área",
+        "$45$": "Supone que EFGH ocupa la mitad del cuadrado",
+        "$60$": "Usa AE como la tercera parte del lado"
+      },
+      "solucion": "Con lado $s$, $AE=\\frac{2s}3$ y $EB=\\frac s3$. Cada esquina es un triángulo rectángulo de área $\\frac12\\cdot\\frac{2s}3\\cdot\\frac s3=\\frac{s^2}9$. Entonces $EFGH$ mide $s^2-\\frac{4s^2}9=\\frac59\\cdot90=50$.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 1.º de Bachillerato, problema 15"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "La base de un triángulo aumenta un $60\\%$ y su altura disminuye un $25\\%$. ¿Cuál es el cociente entre el área nueva y la original?",
+      "options": [
+        "$\\dfrac65$",
+        "$\\dfrac{27}{20}$",
+        "$\\dfrac85$",
+        "$\\dfrac9{20}$"
+      ],
+      "correct_option": "$\\dfrac65$",
+      "difficulty": 1000,
+      "distractores": {
+        "$\\dfrac{27}{20}$": "Suma los porcentajes: 60 − 25 = 35 %",
+        "$\\dfrac85$": "Aplica solo el cambio de la base",
+        "$\\dfrac9{20}$": "Multiplica 0,6 por 0,75 sin partir del 100 %"
+      },
+      "solucion": "El área es $\\frac{bh}2$. La nueva es $\\frac{1{,}6b\\cdot0{,}75h}2$, así que el cociente es $1{,}6\\cdot0{,}75=1{,}2=\\frac65$.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 1.º de Bachillerato, problema 2"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Dos cilindros $A$ y $B$ tienen el mismo volumen. El radio de la base de $B$ es un $20\\%$ mayor que el de $A$. ¿En qué porcentaje es mayor la altura de $A$ que la de $B$?",
+      "options": [
+        "$44\\%$",
+        "$20\\%$",
+        "$40\\%$",
+        "$31\\%$"
+      ],
+      "correct_option": "$44\\%$",
+      "difficulty": 1200,
+      "distractores": {
+        "$20\\%$": "Cree que la altura cambia en la misma proporción que el radio",
+        "$40\\%$": "Duplica el porcentaje del radio",
+        "$31\\%$": "Calcula cuánto menor es la altura de B, no cuánto mayor es la de A"
+      },
+      "solucion": "Con igual volumen, $\\pi r_A^2h_A=\\pi(1{,}2r_A)^2h_B$, así que $h_A=1{,}44\\,h_B$. La altura de $A$ es un $44\\%$ mayor.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 2.º de Bachillerato, problema 13"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Un triángulo tiene lados $6$, $8$ y $10$. Otro triángulo semejante a él tiene perímetro $60$. ¿Cuál es el área del segundo triángulo?",
+      "options": [
+        "$150$",
+        "$60$",
+        "$24$",
+        "$375$"
+      ],
+      "correct_option": "$150$",
+      "difficulty": 1000,
+      "distractores": {
+        "$60$": "Multiplica el área por la razón de semejanza y no por su cuadrado",
+        "$24$": "Da el área del triángulo original",
+        "$375$": "Eleva la razón de semejanza al cubo"
+      },
+      "solucion": "El primer triángulo es rectángulo, con perímetro $24$ y área $24$. La razón de semejanza es $\\frac{60}{24}=\\frac52$, y las áreas van con su cuadrado: $24\\cdot\\frac{25}4=150$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "En el triángulo $ABC$ de área $75$, el punto $D$ está en $AB$ y $E$ en $AC$, con $DE$ paralelo a $BC$ y $AD:DB=2:3$. ¿Cuál es el área del trapecio $DBCE$?",
+      "options": [
+        "$63$",
+        "$45$",
+        "$12$",
+        "$48$"
+      ],
+      "correct_option": "$63$",
+      "difficulty": 1150,
+      "distractores": {
+        "$45$": "Usa la razón 2:5 sin elevarla al cuadrado",
+        "$12$": "Da el área del triángulo pequeño ADE",
+        "$48$": "Toma la razón de semejanza como 2:3"
+      },
+      "solucion": "Los triángulos $ADE$ y $ABC$ son semejantes con razón $\\frac25$, así que el área de $ADE$ es $\\left(\\frac25\\right)^2\\cdot75=12$. El trapecio mide $75-12=63$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "El cuadrilátero $ABCD$ tiene ángulos rectos en $B$ y en $C$, con $AB=5$, $BC=12$ y $CD=4$ ($A$ y $D$ del mismo lado de $BC$). ¿Cuál es el menor valor de $AX+XD$ para un punto $X$ del lado $BC$?",
+      "options": [
+        "$15$",
+        "$\\sqrt{145}$",
+        "$21$",
+        "$17$"
+      ],
+      "correct_option": "$15$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\sqrt{145}$": "Refleja un punto pero resta las alturas en vez de sumarlas",
+        "$21$": "Suma los tres lados dados",
+        "$17$": "Suma AB y BC"
+      },
+      "solucion": "Se refleja $D$ sobre la recta $BC$ y se une con $A$. El mínimo es esa distancia: $\\sqrt{12^2+(5+4)^2}=\\sqrt{225}=15$. El punto $X$ divide a $BC$ en razón $5:4$ por semejanza de triángulos.",
+      "fuente": "adaptada de Canguro Matemático España 2024, 2.º de Bachillerato, problema 13"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "En un triángulo $ABC$ rectángulo en $A$, las bisectrices se cortan en $P$, que está a distancia $5$ de la hipotenusa. ¿Cuál es la distancia de $P$ al vértice $A$?",
+      "options": [
+        "$5\\sqrt2$",
+        "$5$",
+        "$10$",
+        "$5\\sqrt3$"
+      ],
+      "correct_option": "$5\\sqrt2$",
+      "difficulty": 1400,
+      "distractores": {
+        "$5$": "Cree que P está a la misma distancia de A que de los lados",
+        "$10$": "Duplica el radio de la inscrita",
+        "$5\\sqrt3$": "Usa la diagonal de un cubo en vez de la de un cuadrado"
+      },
+      "solucion": "$P$ es el centro de la circunferencia inscrita: está a distancia $5$ de los tres lados. Con los dos catetos forma un cuadrado de lado $5$, y $PA$ es su diagonal: $5\\sqrt2$.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 2.º de Bachillerato, problema 25"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Se marcan $24$ puntos igualmente espaciados en una circunferencia de radio $r$. ¿Cuántas cuerdas entre ellos son más largas que $r$ pero más cortas que el diámetro?",
+      "options": [
+        "$168$",
+        "$192$",
+        "$144$",
+        "$84$"
+      ],
+      "correct_option": "$168$",
+      "difficulty": 1500,
+      "distractores": {
+        "$192$": "Incluye las cuerdas que miden exactamente el radio",
+        "$144$": "Olvida las cuerdas de 11 pasos",
+        "$84$": "Cuenta cada cuerda la mitad de veces"
+      },
+      "solucion": "Una cuerda que salta $k$ puntos mide $2r\\operatorname{sen}\\frac{k\\cdot180^\\circ}{24}$. Es mayor que $r$ si $k>4$ y menor que $2r$ si $k<12$: $k=5,\\dots,11$. Cada $k$ da $24$ cuerdas: $7\\cdot24=168$.",
+      "fuente": "adaptada de Canguro Matemático España 2024, 1.º de Bachillerato, problema 28"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Se marcan $16$ puntos igualmente espaciados en una circunferencia. ¿Cuántos triángulos con vértices en esos puntos tienen algún ángulo de $45^\\circ$?",
+      "options": [
+        "$160$",
+        "$176$",
+        "$16$",
+        "$88$"
+      ],
+      "correct_option": "$160$",
+      "difficulty": 1500,
+      "distractores": {
+        "$176$": "Cuenta dos veces los triángulos con dos ángulos de 45°",
+        "$16$": "Cuenta solo los triángulos rectángulos isósceles",
+        "$88$": "Cuenta solo los triángulos con el vértice a un lado del arco"
+      },
+      "solucion": "Un ángulo inscrito de $45^\\circ$ abarca un arco de $90^\\circ$, es decir $4$ de los $16$ pasos. Hay $16$ cuerdas de $4$ pasos, y el tercer vértice puede ser cualquiera de los $11$ puntos del arco mayor: $176$. Los $16$ triángulos con arcos $4,4,8$ tienen dos ángulos de $45^\\circ$ y se contaron dos veces: $176-16=160$.",
+      "fuente": "adaptada de Canguro Matemático España 2024, 2.º de Bachillerato, problema 29"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "¿Cuántos polígonos regulares tienen ángulos interiores que, medidos en grados, son múltiplos de $5$?",
+      "options": [
+        "$10$",
+        "$12$",
+        "$22$",
+        "$9$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 1400,
+      "distractores": {
+        "$12$": "Cuenta todos los divisores de 72, incluidos 1 y 2",
+        "$22$": "Cuenta los polígonos con ángulo entero",
+        "$9$": "Olvida el polígono de 72 lados"
+      },
+      "solucion": "El ángulo interior es $180^\\circ-\\frac{360^\\circ}n$, y es múltiplo de $5$ si $\\frac{360}n$ lo es, es decir si $n$ divide a $72$. Con $n\\ge3$: $3,4,6,8,9,12,18,24,36,72$, que son $10$.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 2.º de Bachillerato, problema 24"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Al sumar los ángulos interiores de un polígono convexo se olvidó uno de ellos y se obtuvo $2027^\\circ$. ¿Cuánto mide el ángulo olvidado?",
+      "options": [
+        "$133^\\circ$",
+        "$47^\\circ$",
+        "$313^\\circ$",
+        "$153^\\circ$"
+      ],
+      "correct_option": "$133^\\circ$",
+      "difficulty": 1200,
+      "distractores": {
+        "$47^\\circ$": "Resta del múltiplo de 180 anterior en vez del siguiente",
+        "$313^\\circ$": "Usa un polígono con un lado de más",
+        "$153^\\circ$": "Resta mal 2160 − 2027"
+      },
+      "solucion": "La suma total es $180(n-2)$, mayor que $2027$ y a menos de $180$ de ella, porque el ángulo olvidado está entre $0^\\circ$ y $180^\\circ$. El múltiplo es $2160=180\\cdot12$, y falta $2160-2027=133^\\circ$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 1.º de Bachillerato, problema 26"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "En un triángulo rectángulo, la bisectriz de uno de los ángulos agudos corta el cateto opuesto en dos segmentos de longitudes $3$ (el que toca el ángulo recto) y $5$. ¿Cuánto mide esa bisectriz?",
+      "options": [
+        "$3\\sqrt5$",
+        "$\\sqrt{61}$",
+        "$6$",
+        "$\\sqrt{34}$"
+      ],
+      "correct_option": "$3\\sqrt5$",
+      "difficulty": 1500,
+      "distractores": {
+        "$\\sqrt{61}$": "Toma 5 como el segmento junto al ángulo recto",
+        "$6$": "Da la medida del cateto adyacente",
+        "$\\sqrt{34}$": "Usa los dos segmentos como catetos"
+      },
+      "solucion": "Por el teorema de la bisectriz, el cateto adyacente y la hipotenusa están en razón $3:5$; con el cateto opuesto $8$, son $6$ y $10$ ($\\cos$ del ángulo es $\\frac35$). La bisectriz va del vértice al punto a $3$ del ángulo recto: $\\sqrt{6^2+3^2}=3\\sqrt5$.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 1.º de Bachillerato, problema 17"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "En el rectángulo $ABCD$, el lado $BC$ mide la mitad de la diagonal $AC$. El punto $M$ del lado $CD$ cumple $AM=MC$. ¿Cuánto mide el ángulo $AMD$?",
+      "options": [
+        "$60^\\circ$",
+        "$30^\\circ$",
+        "$45^\\circ$",
+        "$120^\\circ$"
+      ],
+      "correct_option": "$60^\\circ$",
+      "difficulty": 1300,
+      "distractores": {
+        "$30^\\circ$": "Da el ángulo CAM",
+        "$45^\\circ$": "Supone que el rectángulo es un cuadrado",
+        "$120^\\circ$": "Da el ángulo AMC"
+      },
+      "solucion": "Como $\\operatorname{sen}\\angle BAC=\\frac{BC}{AC}=\\frac12$, $\\angle BAC=30^\\circ$, y por ser $AB\\parallel CD$, $\\angle ACD=30^\\circ$. El triángulo $AMC$ es isósceles, así que $\\angle MAC=30^\\circ$. El ángulo $AMD$ es exterior a ese triángulo: $30^\\circ+30^\\circ=60^\\circ$.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 2.º de Bachillerato, problema 15"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Un triángulo tiene lados $5$, $7$ y $8$. ¿Cuánto mide el ángulo opuesto al lado $7$?",
+      "options": [
+        "$60^\\circ$",
+        "$45^\\circ$",
+        "$120^\\circ$",
+        "$30^\\circ$"
+      ],
+      "correct_option": "$60^\\circ$",
+      "difficulty": 1150,
+      "distractores": {
+        "$45^\\circ$": "Supone el ángulo sin aplicar el teorema del coseno",
+        "$120^\\circ$": "Cambia el signo del coseno",
+        "$30^\\circ$": "Confunde el coseno 1/2 con el seno 1/2"
+      },
+      "solucion": "Por el teorema del coseno, $\\cos\\theta=\\frac{5^2+8^2-7^2}{2\\cdot5\\cdot8}=\\frac{40}{80}=\\frac12$, así que $\\theta=60^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Desde un punto del suelo se ve la punta de una torre con un ángulo de elevación de $30^\\circ$. Al acercarse $40$ m en línea recta hacia la torre, el ángulo es de $60^\\circ$. ¿Cuál es la altura de la torre?",
+      "options": [
+        "$20\\sqrt3$ m",
+        "$40$ m",
+        "$20$ m",
+        "$40\\sqrt3$ m"
+      ],
+      "correct_option": "$20\\sqrt3$ m",
+      "difficulty": 1200,
+      "distractores": {
+        "$40$ m": "Cree que la altura es igual a la distancia recorrida",
+        "$20$ m": "Usa el seno de 30° en vez de la tangente",
+        "$40\\sqrt3$ m": "Olvida que la primera distancia incluye la segunda"
+      },
+      "solucion": "Si la segunda distancia a la torre es $d$, entonces $h=d\\sqrt3$ y $h=\\frac{d+40}{\\sqrt3}$. Igualando, $3d=d+40$, $d=20$ y $h=20\\sqrt3$ m.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "En un triángulo $ABC$, $a=7$, $b=8$ y el ángulo $C$ mide $120^\\circ$. ¿Cuánto mide el lado $c$?",
+      "options": [
+        "$13$",
+        "$\\sqrt{57}$",
+        "$15$",
+        "$\\sqrt{113}$"
+      ],
+      "correct_option": "$13$",
+      "difficulty": 1150,
+      "distractores": {
+        "$\\sqrt{57}$": "Usa cos 120° = 1/2 en vez de −1/2",
+        "$15$": "Suma a y b",
+        "$\\sqrt{113}$": "Olvida el término con el coseno"
+      },
+      "solucion": "Por el teorema del coseno, $c^2=49+64-2\\cdot7\\cdot8\\cos120^\\circ=113+56=169$, así que $c=13$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "Al rectángulo de vértices $(0,0)$, $(80,0)$, $(80,60)$ y $(0,60)$ se le recorta un círculo de centro $(60,40)$ y radio $8$. ¿Cuál es la pendiente de la recta por $(60,40)$ que divide en dos partes de igual área lo que queda del rectángulo?",
+      "options": [
+        "$\\dfrac12$",
+        "$2$",
+        "$\\dfrac23$",
+        "$\\dfrac34$"
+      ],
+      "correct_option": "$\\dfrac12$",
+      "difficulty": 1400,
+      "distractores": {
+        "$2$": "Invierte el cociente de la pendiente",
+        "$\\dfrac23$": "Usa la recta por el origen y (60, 40)",
+        "$\\dfrac34$": "Usa la diagonal del rectángulo"
+      },
+      "solucion": "Toda recta por el centro del círculo lo parte en dos mitades iguales, y toda recta por el centro del rectángulo, $(40,30)$, también lo parte en dos. La recta pedida pasa por los dos centros: pendiente $\\frac{40-30}{60-40}=\\frac12$.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 1.º de Bachillerato, problema 23"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "Tres rectas distintas pasan por el origen y cortan a la parábola $y=x^2-3$ en seis puntos. ¿Cuánto vale el producto de las abscisas de esos seis puntos?",
+      "options": [
+        "$-27$",
+        "$27$",
+        "$-9$",
+        "$81$"
+      ],
+      "correct_option": "$-27$",
+      "difficulty": 1400,
+      "distractores": {
+        "$27$": "Olvida el signo del producto de las raíces",
+        "$-9$": "Usa solo dos rectas",
+        "$81$": "Usa cuatro rectas en vez de tres"
+      },
+      "solucion": "La recta $y=kx$ corta a la parábola donde $x^2-kx-3=0$, cuyas dos raíces tienen producto $-3$ para cualquier $k$. Con tres rectas, el producto es $(-3)^3=-27$.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 2.º de Bachillerato, problema 25"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "La gráfica de $f(x)=x^2-6x+5$ corta los ejes en tres puntos. La circunferencia que pasa por ellos corta la gráfica en un cuarto punto. ¿Cuál es ese punto?",
+      "options": [
+        "$(6,5)$",
+        "$(-6,5)$",
+        "$(3,-4)$",
+        "$(5,0)$"
+      ],
+      "correct_option": "$(6,5)$",
+      "difficulty": 1450,
+      "distractores": {
+        "$(-6,5)$": "Refleja el corte con el eje y sobre el eje y",
+        "$(3,-4)$": "Da el vértice de la parábola",
+        "$(5,0)$": "Repite uno de los cortes con el eje x"
+      },
+      "solucion": "Los puntos son $(1,0)$, $(5,0)$ y $(0,5)$. El centro de la circunferencia está en $x=3$, el eje de la parábola, así que el simétrico de $(0,5)$ respecto a $x=3$, que es $(6,5)$, está en las dos curvas: $f(6)=5$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 2.º de Bachillerato, problema 25"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "¿Cuál es la longitud de la cuerda que la recta $y=x$ determina en la circunferencia $x^2+y^2-6x-2y=0$?",
+      "options": [
+        "$4\\sqrt2$",
+        "$4$",
+        "$8$",
+        "$2\\sqrt2$"
+      ],
+      "correct_option": "$4\\sqrt2$",
+      "difficulty": 1250,
+      "distractores": {
+        "$4$": "Da la diferencia de las abscisas",
+        "$8$": "Suma las coordenadas del segundo punto",
+        "$2\\sqrt2$": "Divide la cuerda entre 2"
+      },
+      "solucion": "Con $y=x$: $2x^2-8x=0$, así que $x=0$ o $x=4$. Los puntos son $(0,0)$ y $(4,4)$, a distancia $4\\sqrt2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "Una elipse tiene focos en $(\\pm4,0)$ y pasa por el punto $(0,3)$. ¿Cuánto mide su eje mayor?",
+      "options": [
+        "$10$",
+        "$5$",
+        "$8$",
+        "$6$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 1150,
+      "distractores": {
+        "$5$": "Da el semieje mayor",
+        "$8$": "Da la distancia entre los focos",
+        "$6$": "Da el eje menor"
+      },
+      "solucion": "Desde $(0,3)$, cada foco está a distancia $\\sqrt{16+9}=5$. La suma de distancias a los focos es el eje mayor: $5+5=10$.",
+      "fuente": "propia"
+    }
+  ]
+}
