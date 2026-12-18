@@ -9100,6 +9100,356 @@
         "correct_option": "$x+1$"
     },
     {
+        "id": "OLI11-PR-01fc4a08f2",
+        "content": "Si $13x+39y=91$, ¿cuánto vale $5x+15y$?",
+        "difficulty": 1000,
+        "topic": "Álgebra y funciones",
+        "subtopic": "ecuaciones y sistemas",
+        "options": [
+            "$35$",
+            "$7$",
+            "$21$",
+            "$91$"
+        ],
+        "correct_option": "$35$"
+    },
+    {
+        "id": "OLI11-PR-7417405542",
+        "content": "Cuatro números $a_1,a_2,a_3,a_4$ suman $S$ y cumplen $a_k=2k+S$ para $k=1,2,3,4$. ¿Cuánto vale $S$?",
+        "difficulty": 1250,
+        "topic": "Álgebra y funciones",
+        "subtopic": "ecuaciones y sistemas",
+        "options": [
+            "$-\\dfrac{20}{3}$",
+            "$\\dfrac{20}{3}$",
+            "$-5$",
+            "$-4$"
+        ],
+        "correct_option": "$-\\dfrac{20}{3}$"
+    },
+    {
+        "id": "OLI11-PR-aa5ab7f2aa",
+        "content": "Las dos raíces de la ecuación $x^2-63x+c=0$ son números primos. ¿Cuánto vale $c$?",
+        "difficulty": 1300,
+        "topic": "Álgebra y funciones",
+        "subtopic": "ecuaciones y sistemas",
+        "options": [
+            "$122$",
+            "$61$",
+            "$63$",
+            "$180$"
+        ],
+        "correct_option": "$122$"
+    },
+    {
+        "id": "OLI11-PR-c97d60ecbd",
+        "content": "Las ecuaciones $x^2+ax+2b=0$ y $x^2+bx+2a=0$ tienen raíces reales, y la suma de los cuadrados de las raíces es la misma en las dos. Si $a\\ne b$, ¿cuánto vale $a+b$?",
+        "difficulty": 1500,
+        "topic": "Álgebra y funciones",
+        "subtopic": "ecuaciones y sistemas",
+        "options": [
+            "$-4$",
+            "$4$",
+            "$-2$",
+            "$0$"
+        ],
+        "correct_option": "$-4$"
+    },
+    {
+        "id": "OLI11-PR-8d1479e914",
+        "content": "Los números reales $x$ e $y$ cumplen $x+y+xy=11$ y $x^2y+xy^2=30$. ¿Cuál es el mayor valor posible de $x^2+y^2$?",
+        "difficulty": 1500,
+        "topic": "Álgebra y funciones",
+        "subtopic": "ecuaciones y sistemas",
+        "options": [
+            "$26$",
+            "$13$",
+            "$36$",
+            "$11$"
+        ],
+        "correct_option": "$26$"
+    },
+    {
+        "id": "OLI11-PR-882af757af",
+        "content": "¿Cuántos enteros $x$ cumplen $|2x-5|<9$?",
+        "difficulty": 1000,
+        "topic": "Álgebra y funciones",
+        "subtopic": "desigualdades",
+        "options": [
+            "$8$",
+            "$10$",
+            "$9$",
+            "$17$"
+        ],
+        "correct_option": "$8$"
+    },
+    {
+        "id": "OLI11-PR-1ce676d08a",
+        "content": "Los números positivos $a$ y $b$ cumplen $ab=36$. ¿Cuál es el menor valor posible de $a+4b$?",
+        "difficulty": 1250,
+        "topic": "Álgebra y funciones",
+        "subtopic": "desigualdades",
+        "options": [
+            "$24$",
+            "$25$",
+            "$40$",
+            "$12$"
+        ],
+        "correct_option": "$24$"
+    },
+    {
+        "id": "OLI11-PR-070a958650",
+        "content": "¿Cuántos enteros hay mayores que $2026\\cdot2029$ y menores que $2027\\cdot2028$?",
+        "difficulty": 1200,
+        "topic": "Álgebra y funciones",
+        "subtopic": "desigualdades",
+        "options": [
+            "$1$",
+            "$2$",
+            "$0$",
+            "$3$"
+        ],
+        "correct_option": "$1$"
+    },
+    {
+        "id": "OLI11-PR-8d5a007fc3",
+        "content": "Los números reales positivos $x$ e $y$ cumplen $x+y=8$. ¿Cuál es el mayor valor posible de $xy^2$?",
+        "difficulty": 1600,
+        "topic": "Álgebra y funciones",
+        "subtopic": "desigualdades",
+        "options": [
+            "$\\dfrac{2048}{27}$",
+            "$64$",
+            "$72$",
+            "$\\dfrac{512}{27}$"
+        ],
+        "correct_option": "$\\dfrac{2048}{27}$"
+    },
+    {
+        "id": "OLI11-PR-43e56ec904",
+        "content": "Los números positivos $a$ y $b$ cumplen $a+b=1$. ¿Cuál es el menor valor posible de $\\left(1+\\dfrac1a\\right)\\left(1+\\dfrac1b\\right)$?",
+        "difficulty": 1500,
+        "topic": "Álgebra y funciones",
+        "subtopic": "desigualdades",
+        "options": [
+            "$9$",
+            "$4$",
+            "$5$",
+            "$8$"
+        ],
+        "correct_option": "$9$"
+    },
+    {
+        "id": "OLI11-PR-c0b467c710",
+        "content": "¿Qué cuadrante del plano cartesiano NO contiene puntos de la gráfica de $f(x)=-2{,}5x-5$?",
+        "difficulty": 1000,
+        "topic": "Álgebra y funciones",
+        "subtopic": "funciones y gráficas",
+        "options": [
+            "El primero",
+            "El segundo",
+            "El tercero",
+            "El cuarto"
+        ],
+        "correct_option": "El primero"
+    },
+    {
+        "id": "OLI11-PR-c881e464e6",
+        "content": "Una función $f$ cumple $f(2x-1)+4=4x^2+2x+2f(1)$ para todo $x$ real. ¿Cuánto vale $f(3)$?",
+        "difficulty": 1350,
+        "topic": "Álgebra y funciones",
+        "subtopic": "funciones y gráficas",
+        "options": [
+            "$12$",
+            "$16$",
+            "$34$",
+            "$-2$"
+        ],
+        "correct_option": "$12$"
+    },
+    {
+        "id": "OLI11-PR-b800573f12",
+        "content": "Una función $f:\\mathbb R\\to\\mathbb R$ cumple $f(13-x)=f(31+x)$ para todo $x$ real y tiene exactamente dos raíces. ¿Cuánto suman esas dos raíces?",
+        "difficulty": 1400,
+        "topic": "Álgebra y funciones",
+        "subtopic": "funciones y gráficas",
+        "options": [
+            "$44$",
+            "$22$",
+            "$18$",
+            "$0$"
+        ],
+        "correct_option": "$44$"
+    },
+    {
+        "id": "OLI11-PR-aae47e2676",
+        "content": "Una función $f$ cumple, para todo real $x$, $f(x+8)=f(x)$ y $f(4-x)=-f(x)$. Si $f(21)=5$, ¿cuánto vale $f(-1)+f(15)$?",
+        "difficulty": 1550,
+        "topic": "Álgebra y funciones",
+        "subtopic": "funciones y gráficas",
+        "options": [
+            "$-10$",
+            "$10$",
+            "$0$",
+            "$-5$"
+        ],
+        "correct_option": "$-10$"
+    },
+    {
+        "id": "OLI11-PR-f0f8ee2441",
+        "content": "Las gráficas de $y=x^3-2x^2+ax-3a+1$ pasan todas por un mismo punto, sea cual sea el valor de $a$. ¿Cuánto suman las coordenadas de ese punto?",
+        "difficulty": 1300,
+        "topic": "Álgebra y funciones",
+        "subtopic": "funciones y gráficas",
+        "options": [
+            "$13$",
+            "$10$",
+            "$3$",
+            "$-47$"
+        ],
+        "correct_option": "$13$"
+    },
+    {
+        "id": "OLI11-PR-5cf5136003",
+        "content": "Una sucesión cumple $f_1=2$, $f_2=5$ y $f_{n+2}=f_n+f_{n+1}$. ¿Cuántos de sus primeros $2027$ términos son pares?",
+        "difficulty": 1300,
+        "topic": "Álgebra y funciones",
+        "subtopic": "sucesiones y patrones",
+        "options": [
+            "$676$",
+            "$675$",
+            "$1013$",
+            "$677$"
+        ],
+        "correct_option": "$676$"
+    },
+    {
+        "id": "OLI11-PR-d63973caac",
+        "content": "En una sucesión $a_1,a_2,\\dots,a_{12}$, cada término desde el tercero es la media de todos los anteriores. Si $a_1=6$ y $a_{12}=20$, ¿cuánto vale $a_2$?",
+        "difficulty": 1300,
+        "topic": "Álgebra y funciones",
+        "subtopic": "sucesiones y patrones",
+        "options": [
+            "$34$",
+            "$20$",
+            "$13$",
+            "$26$"
+        ],
+        "correct_option": "$34$"
+    },
+    {
+        "id": "OLI11-PR-24bb0fbc80",
+        "content": "Una sucesión empieza con $a_1=37$, y cada término es el cuadrado de la suma de las cifras del anterior más $1$. ¿Cuánto vale $a_{2027}$?",
+        "difficulty": 1350,
+        "topic": "Álgebra y funciones",
+        "subtopic": "sucesiones y patrones",
+        "options": [
+            "$121$",
+            "$25$",
+            "$64$",
+            "$37$"
+        ],
+        "correct_option": "$121$"
+    },
+    {
+        "id": "OLI11-PR-81f35c3184",
+        "content": "En una progresión aritmética, $a_5=17$ y $a_{12}=45$. ¿Cuánto vale $a_{20}$?",
+        "difficulty": 1000,
+        "topic": "Álgebra y funciones",
+        "subtopic": "sucesiones y patrones",
+        "options": [
+            "$77$",
+            "$81$",
+            "$73$",
+            "$85$"
+        ],
+        "correct_option": "$77$"
+    },
+    {
+        "id": "OLI11-PR-edb8bd3f80",
+        "content": "¿Cuánto vale el producto $\\left(1-\\dfrac1{2^2}\\right)\\left(1-\\dfrac1{3^2}\\right)\\left(1-\\dfrac1{4^2}\\right)\\cdots\\left(1-\\dfrac1{2027^2}\\right)$?",
+        "difficulty": 1500,
+        "topic": "Álgebra y funciones",
+        "subtopic": "sucesiones y patrones",
+        "options": [
+            "$\\dfrac{1014}{2027}$",
+            "$\\dfrac12$",
+            "$\\dfrac{2026}{2027}$",
+            "$\\dfrac{1013}{2027}$"
+        ],
+        "correct_option": "$\\dfrac{1014}{2027}$"
+    },
+    {
+        "id": "OLI11-PR-05b9123b53",
+        "content": "Si $x^2-5x+1=0$, ¿cuánto vale $x^2+\\dfrac1{x^2}$?",
+        "difficulty": 1150,
+        "topic": "Álgebra y funciones",
+        "subtopic": "expresiones y factorización",
+        "options": [
+            "$23$",
+            "$25$",
+            "$27$",
+            "$5$"
+        ],
+        "correct_option": "$23$"
+    },
+    {
+        "id": "OLI11-PR-6abadf7f6c",
+        "content": "Un polinomio $P$ cumple $P(x+1)=x^2+x+3P(4)$ para todo $x$ real. ¿Cuánto vale la suma de los coeficientes de $P$?",
+        "difficulty": 1500,
+        "topic": "Álgebra y funciones",
+        "subtopic": "expresiones y factorización",
+        "options": [
+            "$-18$",
+            "$-6$",
+            "$18$",
+            "$0$"
+        ],
+        "correct_option": "$-18$"
+    },
+    {
+        "id": "OLI11-PR-469eab9764",
+        "content": "Las raíces de $x^2-3x-2027=0$ son $m$ y $n$. ¿Cuánto vale $m^2+3n$?",
+        "difficulty": 1450,
+        "topic": "Álgebra y funciones",
+        "subtopic": "expresiones y factorización",
+        "options": [
+            "$2036$",
+            "$2027$",
+            "$2030$",
+            "$2045$"
+        ],
+        "correct_option": "$2036$"
+    },
+    {
+        "id": "OLI11-PR-235d9ad0d7",
+        "content": "¿Cuánto vale $2027^2-2026^2+2025^2-2024^2+\\cdots+3^2-2^2+1^2$?",
+        "difficulty": 1400,
+        "topic": "Álgebra y funciones",
+        "subtopic": "expresiones y factorización",
+        "options": [
+            "$2055378$",
+            "$4110756$",
+            "$2027$",
+            "$1013$"
+        ],
+        "correct_option": "$2055378$"
+    },
+    {
+        "id": "OLI11-PR-ead0c203cf",
+        "content": "¿Cuál es el mayor número primo que divide a $2^{12}-1$?",
+        "difficulty": 1250,
+        "topic": "Álgebra y funciones",
+        "subtopic": "expresiones y factorización",
+        "options": [
+            "$13$",
+            "$7$",
+            "$31$",
+            "$5$"
+        ],
+        "correct_option": "$13$"
+    },
+    {
         "id": "OLI11-PR-c624196073",
         "content": "¿Cuántas funciones $f:\\{1,2,3,4\\}\\to\\{1,2,3\\}$ cumplen $f(1)\\ne f(2)$?",
         "difficulty": 1150,
