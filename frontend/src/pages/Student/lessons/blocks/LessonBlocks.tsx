@@ -565,7 +565,9 @@ export function WorkedExample({
  * Tarjeta de trampa: buscar el error antes de verlo → error señalizado →
  * contraste con la versión correcta a un toque (Durkin & Rittle-Johnson, 2012)
  * → explica-y-corrige. El deslizador de confianza se quitó el 2026-12-12: los
- * estudiantes lo saltaban y solo agregaba fricción.
+ * estudiantes lo saltaban y solo agregaba fricción. Si el nodo trae `image`, la
+ * tarjeta muestra la escena del error (el momento antes de notarlo, nunca la
+ * corrección) sobre el enunciado; sin `image` no hay hueco ni marcador.
  */
 export function TrapExample({
   example,
@@ -575,6 +577,7 @@ export function TrapExample({
     title?: string;
     statement?: string;
     latex?: string;
+    image?: string;
     error_latex?: string;
     error_note?: string;
     correct_version?: {
@@ -606,6 +609,12 @@ export function TrapExample({
           {example.title && <h3><MathText text={example.title} /></h3>}
         </div>
       </header>
+      {example.image && (
+        // Decorativa: la escena no dice dónde falla, así que no se lee en voz alta.
+        <figure className="block-trap-art">
+          <img src={example.image} alt="" aria-hidden="true" loading="lazy" />
+        </figure>
+      )}
       {example.statement && <p><MathText text={example.statement} /></p>}
       {example.latex && <MathFormula math={example.latex} display />}
 
