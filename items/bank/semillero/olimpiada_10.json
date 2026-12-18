@@ -9298,5 +9298,355 @@
             "$6$"
         ],
         "correct_option": "$7$"
+    },
+    {
+        "id": "OLI10-PR-c278f9f5f3",
+        "content": "¿Cuántos números de dos cifras son divisibles por el producto de sus cifras?",
+        "difficulty": 1400,
+        "topic": "Teoría de números",
+        "subtopic": "divisibilidad y criterios",
+        "options": [
+            "$5$",
+            "$14$",
+            "$9$",
+            "$4$"
+        ],
+        "correct_option": "$5$"
+    },
+    {
+        "id": "OLI10-PR-4d94a9b1b2",
+        "content": "¿Cuántos múltiplos de $7$ hay entre $100$ y $500$?",
+        "difficulty": 1000,
+        "topic": "Teoría de números",
+        "subtopic": "divisibilidad y criterios",
+        "options": [
+            "$57$",
+            "$58$",
+            "$56$",
+            "$400$"
+        ],
+        "correct_option": "$57$"
+    },
+    {
+        "id": "OLI10-PR-6c64e7c3aa",
+        "content": "¿Cuántos números de cuatro cifras de la forma $\\overline{7a2b}$ son divisibles por $36$?",
+        "difficulty": 1400,
+        "topic": "Teoría de números",
+        "subtopic": "divisibilidad y criterios",
+        "options": [
+            "$4$",
+            "$2$",
+            "$12$",
+            "$30$"
+        ],
+        "correct_option": "$4$"
+    },
+    {
+        "id": "OLI10-PR-31337b776e",
+        "content": "¿Cuántos números del $1$ al $1000$ son divisibles por $6$ pero no por $9$?",
+        "difficulty": 1250,
+        "topic": "Teoría de números",
+        "subtopic": "divisibilidad y criterios",
+        "options": [
+            "$111$",
+            "$166$",
+            "$55$",
+            "$148$"
+        ],
+        "correct_option": "$111$"
+    },
+    {
+        "id": "OLI10-PR-e79ef1c3f2",
+        "content": "¿Cuál es la cifra de las unidades de $7^{2027}$?",
+        "difficulty": 1100,
+        "topic": "Teoría de números",
+        "subtopic": "residuos y congruencias",
+        "options": [
+            "$3$",
+            "$7$",
+            "$9$",
+            "$1$"
+        ],
+        "correct_option": "$3$"
+    },
+    {
+        "id": "OLI10-PR-8d359cfbe8",
+        "content": "¿Cuál es el residuo de dividir $2^{100}$ entre $7$?",
+        "difficulty": 1400,
+        "topic": "Teoría de números",
+        "subtopic": "residuos y congruencias",
+        "options": [
+            "$2$",
+            "$1$",
+            "$4$",
+            "$3$"
+        ],
+        "correct_option": "$2$"
+    },
+    {
+        "id": "OLI10-PR-6145e8e19c",
+        "content": "¿Cuál es el menor entero positivo que deja residuo $3$ al dividirlo entre $5$ y residuo $4$ al dividirlo entre $6$?",
+        "difficulty": 1250,
+        "topic": "Teoría de números",
+        "subtopic": "residuos y congruencias",
+        "options": [
+            "$28$",
+            "$58$",
+            "$34$",
+            "$13$"
+        ],
+        "correct_option": "$28$"
+    },
+    {
+        "id": "OLI10-PR-49643df988",
+        "content": "¿Cuál es el residuo de dividir $1+2+3+\\cdots+100$ entre $9$?",
+        "difficulty": 1150,
+        "topic": "Teoría de números",
+        "subtopic": "residuos y congruencias",
+        "options": [
+            "$1$",
+            "$0$",
+            "$5$",
+            "$10$"
+        ],
+        "correct_option": "$1$"
+    },
+    {
+        "id": "OLI10-PR-a4f2adaf90",
+        "content": "¿Cuántos números del $1210$ al $1299$ cumplen que, al poner un signo de multiplicar entre la segunda y la tercera cifra, el producto es un cuadrado perfecto? (Por ejemplo, $1227$ da $12\\times27=324=18^2$.)",
+        "difficulty": 1400,
+        "topic": "Teoría de números",
+        "subtopic": "primos y factorización",
+        "options": [
+            "$4$",
+            "$3$",
+            "$6$",
+            "$2$"
+        ],
+        "correct_option": "$4$"
+    },
+    {
+        "id": "OLI10-PR-af826501a7",
+        "content": "¿Cuánto suman todos los enteros positivos que son divisibles por $4$ y por $5$ y tienen exactamente $15$ divisores?",
+        "difficulty": 1500,
+        "topic": "Teoría de números",
+        "subtopic": "primos y factorización",
+        "options": [
+            "$2900$",
+            "$400$",
+            "$2500$",
+            "$3600$"
+        ],
+        "correct_option": "$2900$"
+    },
+    {
+        "id": "OLI10-PR-42e0227b0e",
+        "content": "Cuatro hermanos tienen edades distintas, todas menores de $10$ años, y el producto de sus edades es $1680$. ¿Cuánto suman sus edades?",
+        "difficulty": 1150,
+        "topic": "Teoría de números",
+        "subtopic": "primos y factorización",
+        "options": [
+            "$26$",
+            "$27$",
+            "$28$",
+            "$23$"
+        ],
+        "correct_option": "$26$"
+    },
+    {
+        "id": "OLI10-PR-9aadce04e1",
+        "content": "Un abuelo tiene más de $60$ y menos de $100$ años. Su edad es el producto de dos números primos, y entre ellos hay exactamente un primo. ¿Qué edad tiene?",
+        "difficulty": 1250,
+        "topic": "Teoría de números",
+        "subtopic": "primos y factorización",
+        "options": [
+            "$91$",
+            "$77$",
+            "$85$",
+            "$65$"
+        ],
+        "correct_option": "$91$"
+    },
+    {
+        "id": "OLI10-PR-4e87fdb764",
+        "content": "¿Cuántos números capicúas entre $100$ y $200$ son primos?",
+        "difficulty": 1150,
+        "topic": "Teoría de números",
+        "subtopic": "primos y factorización",
+        "options": [
+            "$5$",
+            "$10$",
+            "$4$",
+            "$6$"
+        ],
+        "correct_option": "$5$"
+    },
+    {
+        "id": "OLI10-PR-630e39717c",
+        "content": "¿Cuántos divisores comunes positivos tienen $15^4$ y $20^3$?",
+        "difficulty": 1400,
+        "topic": "Teoría de números",
+        "subtopic": "MCD y MCM",
+        "options": [
+            "$4$",
+            "$1$",
+            "$5$",
+            "$12$"
+        ],
+        "correct_option": "$4$"
+    },
+    {
+        "id": "OLI10-PR-9818f8f018",
+        "content": "Dos campanas suenan cada $12$ y cada $18$ minutos. Si sonaron juntas a las $8{:}00$, ¿a qué hora vuelven a sonar juntas?",
+        "difficulty": 1000,
+        "topic": "Teoría de números",
+        "subtopic": "MCD y MCM",
+        "options": [
+            "$8{:}36$",
+            "$8{:}06$",
+            "$9{:}36$",
+            "$8{:}30$"
+        ],
+        "correct_option": "$8{:}36$"
+    },
+    {
+        "id": "OLI10-PR-c2780f0d8b",
+        "content": "¿Cuál es el mayor número que, al dividir $963$ y $1443$, deja residuo $3$ en los dos casos?",
+        "difficulty": 1250,
+        "topic": "Teoría de números",
+        "subtopic": "MCD y MCM",
+        "options": [
+            "$480$",
+            "$3$",
+            "$960$",
+            "$240$"
+        ],
+        "correct_option": "$480$"
+    },
+    {
+        "id": "OLI10-PR-640f28652e",
+        "content": "Un piso de $360$ cm por $420$ cm se cubre con baldosas cuadradas iguales, lo más grandes posible y sin cortarlas. ¿Cuántas baldosas se usan?",
+        "difficulty": 1100,
+        "topic": "Teoría de números",
+        "subtopic": "MCD y MCM",
+        "options": [
+            "$42$",
+            "$60$",
+            "$2520$",
+            "$12$"
+        ],
+        "correct_option": "$42$"
+    },
+    {
+        "id": "OLI10-PR-2a53de3bf1",
+        "content": "Para numerar las páginas de un libro, empezando por la $1$, se usaron $2223$ cifras. ¿Cuántas páginas tiene el libro?",
+        "difficulty": 1250,
+        "topic": "Teoría de números",
+        "subtopic": "cifras y sistemas de numeración",
+        "options": [
+            "$777$",
+            "$741$",
+            "$678$",
+            "$780$"
+        ],
+        "correct_option": "$777$"
+    },
+    {
+        "id": "OLI10-PR-c8a12c3ed1",
+        "content": "Las cifras de un número de cuatro cifras suman $35$. ¿Cuánto vale el producto de sus cifras?",
+        "difficulty": 1050,
+        "topic": "Teoría de números",
+        "subtopic": "cifras y sistemas de numeración",
+        "options": [
+            "$5832$",
+            "$6561$",
+            "$5103$",
+            "$729$"
+        ],
+        "correct_option": "$5832$"
+    },
+    {
+        "id": "OLI10-PR-cfb0acc52b",
+        "content": "¿Cuántas cifras tiene el número $4^9\\cdot5^{20}$?",
+        "difficulty": 1200,
+        "topic": "Teoría de números",
+        "subtopic": "cifras y sistemas de numeración",
+        "options": [
+            "$20$",
+            "$18$",
+            "$29$",
+            "$21$"
+        ],
+        "correct_option": "$20$"
+    },
+    {
+        "id": "OLI10-PR-a54c94a956",
+        "content": "Un número es excelente si su cifra de las unidades es igual a la suma de las demás cifras (por ejemplo, $3249$). ¿Cuál es el menor número excelente de cuatro cifras que es un cuadrado perfecto?",
+        "difficulty": 1400,
+        "topic": "Teoría de números",
+        "subtopic": "cifras y sistemas de numeración",
+        "options": [
+            "$1089$",
+            "$1225$",
+            "$3249$",
+            "$1024$"
+        ],
+        "correct_option": "$1089$"
+    },
+    {
+        "id": "OLI10-PR-931584b69e",
+        "content": "¿Cuántas parejas de enteros $(x,y)$ cumplen $x^2-4y^2=2027$?",
+        "difficulty": 1450,
+        "topic": "Teoría de números",
+        "subtopic": "ecuaciones en enteros",
+        "options": [
+            "$0$",
+            "$4$",
+            "$2$",
+            "$1$"
+        ],
+        "correct_option": "$0$"
+    },
+    {
+        "id": "OLI10-PR-836feeb2b0",
+        "content": "A un libro de $80$ páginas le falta una hoja. Al sumar los números de las páginas que quedan se obtiene $3161$. ¿Qué páginas estaban en la hoja que falta?",
+        "difficulty": 1300,
+        "topic": "Teoría de números",
+        "subtopic": "ecuaciones en enteros",
+        "options": [
+            "$39$ y $40$",
+            "$40$ y $41$",
+            "$38$ y $39$",
+            "$79$"
+        ],
+        "correct_option": "$39$ y $40$"
+    },
+    {
+        "id": "OLI10-PR-e93972b461",
+        "content": "Los enteros positivos $a<b<c<d<13$ cumplen $\\dfrac1a+\\dfrac1b+\\dfrac1c+\\dfrac1d=1$. ¿Cuánto vale $a+b+c+d$?",
+        "difficulty": 1500,
+        "topic": "Teoría de números",
+        "subtopic": "ecuaciones en enteros",
+        "options": [
+            "$24$",
+            "$22$",
+            "$54$",
+            "$32$"
+        ],
+        "correct_option": "$24$"
+    },
+    {
+        "id": "OLI10-PR-f3f167a8b3",
+        "content": "¿De cuántas maneras se pueden pagar exactamente $5000$ pesos usando solo monedas de $200$ y de $500$ pesos?",
+        "difficulty": 1100,
+        "topic": "Teoría de números",
+        "subtopic": "ecuaciones en enteros",
+        "options": [
+            "$6$",
+            "$5$",
+            "$11$",
+            "$26$"
+        ],
+        "correct_option": "$6$"
     }
 ]
