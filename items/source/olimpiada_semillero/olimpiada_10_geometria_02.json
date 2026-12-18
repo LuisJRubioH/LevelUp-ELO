@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Un triángulo tiene área $48\\text{ cm}^2$, y la razón entre uno de sus lados y la altura correspondiente a ese lado es $2:3$. ¿Cuánto mide esa altura?",
+      "options": [
+        "$12$ cm",
+        "$8$ cm",
+        "$6\\sqrt2$ cm",
+        "$4$ cm"
+      ],
+      "correct_option": "$12$ cm",
+      "difficulty": 1100,
+      "distractores": {
+        "$8$ cm": "Da la longitud del lado en vez de la altura",
+        "$6\\sqrt2$ cm": "Olvida dividir entre 2 al calcular el área",
+        "$4$ cm": "Da el valor de k en vez de la altura"
+      },
+      "solucion": "Si el lado mide $2k$ y la altura $3k$, el área es $\\frac{2k\\cdot3k}2=3k^2=48$, así que $k=4$. La altura mide $3k=12$ cm.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 4.º de ESO, problema 10"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Los lados de un rombo miden $29$ cm, y una de sus diagonales mide $2$ cm más que la otra. ¿Cuál es el área del rombo?",
+      "options": [
+        "$840\\text{ cm}^2$",
+        "$420\\text{ cm}^2$",
+        "$1680\\text{ cm}^2$",
+        "$841\\text{ cm}^2$"
+      ],
+      "correct_option": "$840\\text{ cm}^2$",
+      "difficulty": 1450,
+      "distractores": {
+        "$420\\text{ cm}^2$": "Multiplica las semidiagonales sin el factor 2",
+        "$1680\\text{ cm}^2$": "Multiplica las diagonales y olvida dividir entre 2",
+        "$841\\text{ cm}^2$": "Calcula el área de un cuadrado de lado 29"
+      },
+      "solucion": "Las diagonales se cortan en ángulo recto por su punto medio. Si las semidiagonales son $a$ y $a+1$, entonces $a^2+(a+1)^2=29^2=841$, que da $a=20$. Las diagonales miden $40$ y $42$, y el área es $\\frac{40\\cdot42}2=840\\text{ cm}^2$.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 4.º de ESO, problema 13"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Un cuadrado de área $64\\text{ cm}^2$ se corta con una línea recta paralela a un lado en dos rectángulos. Uno de ellos tiene perímetro $20$ cm. ¿Cuál es el perímetro del otro?",
+      "options": [
+        "$28$ cm",
+        "$12$ cm",
+        "$44$ cm",
+        "$24$ cm"
+      ],
+      "correct_option": "$28$ cm",
+      "difficulty": 1050,
+      "distractores": {
+        "$12$ cm": "Resta 20 al perímetro del cuadrado, 32",
+        "$44$ cm": "Suma el perímetro del cuadrado y resta 8",
+        "$24$ cm": "Toma el otro rectángulo con lados 8 y 4"
+      },
+      "solucion": "El cuadrado tiene lado $8$. El primer rectángulo es de $8\\times x$, con $16+2x=20$, así que $x=2$. El otro es de $8\\times6$ y su perímetro es $2(8+6)=28$ cm.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 4.º de ESO, problema 1"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "¿Cuántos triángulos isósceles que no son equiláteros tienen lados de longitud entera y perímetro $40$?",
+      "options": [
+        "$9$",
+        "$19$",
+        "$10$",
+        "$8$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1400,
+      "distractores": {
+        "$19$": "Olvida la desigualdad triangular y acepta lados de 1 a 19",
+        "$10$": "Incluye el caso a = 10, en el que el triángulo se aplana",
+        "$8$": "Excluye el caso a = 19 por creer que no forma triángulo"
+      },
+      "solucion": "Si los lados iguales miden $a$ y el otro $b=40-2a$, la desigualdad triangular pide $b<2a$, es decir $40<4a$, así que $a\\ge11$; además $b\\ge1$ da $a\\le19$. Ningún caso es equilátero porque $40$ no es múltiplo de $3$. Son $a=11,\\dots,19$: $9$ triángulos.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 4.º de ESO, problema 19"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Un triángulo rectángulo tiene hipotenusa $10$ y sus catetos suman $14$. ¿Cuál es su área?",
+      "options": [
+        "$24$",
+        "$48$",
+        "$\\dfrac{49}2$",
+        "$49$"
+      ],
+      "correct_option": "$24$",
+      "difficulty": 1250,
+      "distractores": {
+        "$48$": "Calcula el producto de los catetos y no divide entre 2",
+        "$\\dfrac{49}2$": "Supone que los catetos son iguales, de 7 cada uno",
+        "$49$": "Calcula el cuadrado de la semisuma de los catetos"
+      },
+      "solucion": "Si los catetos son $a$ y $b$: $(a+b)^2=a^2+b^2+2ab$, o sea $196=100+2ab$, y $ab=48$. El área es $\\frac{ab}2=24$ (los catetos son $6$ y $8$).",
+      "fuente": "adaptada de Canguro Matemático España 2020, 4.º de ESO, problema 2"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "En el trapecio $PQRS$, con $PQ$ paralelo a $SR$, las diagonales se cortan en $T$. Los triángulos $PQT$ y $RST$ tienen áreas $16$ y $49$. ¿Cuál es el área del triángulo $QRT$?",
+      "options": [
+        "$28$",
+        "$33$",
+        "$32{,}5$",
+        "$65$"
+      ],
+      "correct_option": "$28$",
+      "difficulty": 1450,
+      "distractores": {
+        "$33$": "Resta las dos áreas conocidas",
+        "$32{,}5$": "Promedia las dos áreas conocidas",
+        "$65$": "Suma las dos áreas conocidas"
+      },
+      "solucion": "Los triángulos $PQT$ y $RST$ son semejantes con razón $\\frac47$, así que $\\frac{QT}{TS}=\\frac47$. Los triángulos $QRT$ y $RST$ tienen la misma altura desde $R$, de modo que $[QRT]=\\frac47\\cdot49=28$. En general, el área es $\\sqrt{16\\cdot49}$.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 4.º de ESO, problema 26"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "En el triángulo $ABC$, los puntos $D$, $E$ y $F$ cumplen: $D$ es el punto medio de $FC$, $E$ es el punto medio de $AD$ y $F$ es el punto medio de $BE$. Si el triángulo $DEF$ tiene área $3$, ¿cuál es el área de $ABC$?",
+      "options": [
+        "$21$",
+        "$12$",
+        "$24$",
+        "$18$"
+      ],
+      "correct_option": "$21$",
+      "difficulty": 1600,
+      "distractores": {
+        "$12$": "Cree que la razón de áreas es 4, como en el triángulo de puntos medios",
+        "$24$": "Cree que la razón de áreas es 8",
+        "$18$": "Cree que la razón de áreas es 6"
+      },
+      "solucion": "El triángulo $AFE$ tiene la misma área que $DEF$, porque $E$ es punto medio de $AD$; lo mismo pasa con $BDF$ y con $CED$. Además $[ABF]=[AFE]$, $[BCD]=[BDF]$ y $[CAE]=[CED]$ por los otros puntos medios. Así $ABC$ está formado por $7$ triángulos de área $3$: su área es $21$.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 4.º de ESO, problema 30"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Dos triángulos semejantes tienen perímetros $12$ y $18$. Si el pequeño tiene área $20$, ¿cuál es el área del grande?",
+      "options": [
+        "$45$",
+        "$30$",
+        "$40$",
+        "$67{,}5$"
+      ],
+      "correct_option": "$45$",
+      "difficulty": 1100,
+      "distractores": {
+        "$30$": "Multiplica el área por la razón de perímetros",
+        "$40$": "Suma al área la diferencia de perímetros",
+        "$67{,}5$": "Eleva la razón de perímetros al cubo"
+      },
+      "solucion": "La razón de semejanza es $\\frac{18}{12}=\\frac32$. Las áreas están en razón $\\left(\\frac32\\right)^2=\\frac94$, así que el área grande es $20\\cdot\\frac94=45$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "En el triángulo $ABC$, una recta paralela a $BC$ corta a $AB$ en $D$ y a $AC$ en $E$, con $AD:DB=2:3$. Si el triángulo $ADE$ tiene área $8$, ¿cuál es el área del trapecio $DBCE$?",
+      "options": [
+        "$42$",
+        "$12$",
+        "$50$",
+        "$20$"
+      ],
+      "correct_option": "$42$",
+      "difficulty": 1400,
+      "distractores": {
+        "$12$": "Usa la razón 2:3 directamente entre las áreas",
+        "$50$": "Da el área de todo el triángulo ABC",
+        "$20$": "Usa la razón 2:5 sin elevar al cuadrado y da el triángulo completo"
+      },
+      "solucion": "La razón de semejanza entre $ADE$ y $ABC$ es $\\frac{AD}{AB}=\\frac25$, así que la de las áreas es $\\frac4{25}$. Entonces $[ABC]=8\\cdot\\frac{25}4=50$ y el trapecio mide $50-8=42$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Los lados de un triángulo miden $13$, $14$ y $15$. Se inscribe en él un cuadrado con un lado sobre el lado de $14$ y los otros dos vértices sobre los otros dos lados. ¿Cuánto mide el lado del cuadrado?",
+      "options": [
+        "$\\dfrac{84}{13}$",
+        "$6$",
+        "$7$",
+        "$\\dfrac{84}{11}$"
+      ],
+      "correct_option": "$\\dfrac{84}{13}$",
+      "difficulty": 1600,
+      "distractores": {
+        "$6$": "Toma la mitad de la altura como lado",
+        "$7$": "Toma la mitad de la base como lado",
+        "$\\dfrac{84}{11}$": "Suma mal la base y la altura en el denominador"
+      },
+      "solucion": "El área es $84$, así que la altura sobre el lado $14$ mide $12$. Si el cuadrado tiene lado $x$, su lado superior forma con el vértice opuesto un triángulo semejante: $\\frac{x}{14}=\\frac{12-x}{12}$. Entonces $12x=168-14x$ y $x=\\frac{168}{26}=\\frac{84}{13}$.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 4.º de ESO, problema 30"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "En una circunferencia, un ángulo inscrito y un ángulo central abarcan el mismo arco, y entre los dos suman $141^\\circ$. ¿Cuánto mide el ángulo central?",
+      "options": [
+        "$94^\\circ$",
+        "$47^\\circ$",
+        "$70{,}5^\\circ$",
+        "$282^\\circ$"
+      ],
+      "correct_option": "$94^\\circ$",
+      "difficulty": 1100,
+      "distractores": {
+        "$47^\\circ$": "Da la medida del ángulo inscrito",
+        "$70{,}5^\\circ$": "Reparte la suma en dos partes iguales",
+        "$282^\\circ$": "Duplica la suma de los dos ángulos"
+      },
+      "solucion": "El central mide el doble del inscrito: si el inscrito es $x$, entonces $x+2x=141^\\circ$, así que $x=47^\\circ$ y el central mide $94^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "El lado $AB$ de un triángulo $ABC$ es un diámetro de la circunferencia que pasa por sus tres vértices, y $\\angle A=35^\\circ$. ¿Cuánto mide $\\angle B$?",
+      "options": [
+        "$55^\\circ$",
+        "$35^\\circ$",
+        "$145^\\circ$",
+        "$70^\\circ$"
+      ],
+      "correct_option": "$55^\\circ$",
+      "difficulty": 1000,
+      "distractores": {
+        "$35^\\circ$": "Cree que el triángulo es isósceles en C",
+        "$145^\\circ$": "Resta 35 de 180 sin contar el ángulo C",
+        "$70^\\circ$": "Duplica el ángulo A por el ángulo central"
+      },
+      "solucion": "Un ángulo inscrito que abarca un diámetro es recto, así que $\\angle C=90^\\circ$. Entonces $\\angle B=180^\\circ-90^\\circ-35^\\circ=55^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Los vértices $A_1,A_2,\\dots,A_{10}$ de un decágono regular están en una circunferencia, en ese orden. ¿Cuánto mide el ángulo $A_3A_1A_6$?",
+      "options": [
+        "$54^\\circ$",
+        "$108^\\circ$",
+        "$36^\\circ$",
+        "$72^\\circ$"
+      ],
+      "correct_option": "$54^\\circ$",
+      "difficulty": 1400,
+      "distractores": {
+        "$108^\\circ$": "Da la medida del arco en vez del ángulo inscrito",
+        "$36^\\circ$": "Usa el arco de un solo lado",
+        "$72^\\circ$": "Usa el arco de dos lados como ángulo"
+      },
+      "solucion": "Cada lado abarca un arco de $36^\\circ$. El ángulo $A_3A_1A_6$ es inscrito y abarca el arco $A_3A_6$ que no contiene a $A_1$, formado por $3$ lados: $108^\\circ$. El ángulo mide la mitad: $54^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "En una circunferencia de centro $O$, la cuerda $AB$ cumple $\\angle AOB=110^\\circ$. ¿Qué ángulo agudo forma la cuerda $AB$ con la recta tangente a la circunferencia en $A$?",
+      "options": [
+        "$55^\\circ$",
+        "$110^\\circ$",
+        "$35^\\circ$",
+        "$70^\\circ$"
+      ],
+      "correct_option": "$55^\\circ$",
+      "difficulty": 1250,
+      "distractores": {
+        "$110^\\circ$": "Iguala el ángulo con el ángulo central",
+        "$35^\\circ$": "Calcula el ángulo OAB en vez del de la tangente",
+        "$70^\\circ$": "Resta 110 de 180"
+      },
+      "solucion": "El ángulo entre una tangente y una cuerda mide la mitad del arco que abarca, que es el del ángulo central: $\\frac{110^\\circ}2=55^\\circ$. También: $\\angle OAB=35^\\circ$ y el radio $OA$ es perpendicular a la tangente, así que el ángulo es $90^\\circ-35^\\circ=55^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Desde un punto $P$ exterior a una circunferencia se trazan dos rectas secantes. Los arcos que quedan entre ellas miden $120^\\circ$ (el más lejano a $P$) y $40^\\circ$ (el más cercano). ¿Cuánto mide el ángulo en $P$?",
+      "options": [
+        "$40^\\circ$",
+        "$80^\\circ$",
+        "$60^\\circ$",
+        "$20^\\circ$"
+      ],
+      "correct_option": "$40^\\circ$",
+      "difficulty": 1400,
+      "distractores": {
+        "$80^\\circ$": "Resta los arcos y no divide entre 2",
+        "$60^\\circ$": "Toma la mitad del arco lejano",
+        "$20^\\circ$": "Toma la mitad del arco cercano"
+      },
+      "solucion": "El ángulo formado por dos secantes desde un punto exterior mide la semidiferencia de los arcos que abarca: $\\frac{120^\\circ-40^\\circ}2=40^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "En el triángulo $ABC$, $AB=7$, $AC=5$ y $BC=8$. ¿Cuánto mide la mediana trazada desde $A$?",
+      "options": [
+        "$\\sqrt{21}$",
+        "$\\sqrt{37}$",
+        "$4$",
+        "$6$"
+      ],
+      "correct_option": "$\\sqrt{21}$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\sqrt{37}$": "Promedia los cuadrados de AB y AC y no resta BC²/4",
+        "$4$": "Toma la mitad de BC como la mediana",
+        "$6$": "Promedia los lados AB y AC"
+      },
+      "solucion": "Por el teorema del coseno, $\\cos B=\\frac{7^2+8^2-5^2}{2\\cdot7\\cdot8}=\\frac{88}{112}=\\frac{11}{14}$. Si $M$ es el punto medio de $BC$, $BM=4$ y $AM^2=49+16-2\\cdot7\\cdot4\\cdot\\frac{11}{14}=65-44=21$. Así $AM=\\sqrt{21}$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 4.º de ESO, problema 3"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Dos lados de un triángulo miden $7$ y $8$, y el ángulo entre ellos es de $60^\\circ$. ¿Cuánto mide el tercer lado?",
+      "options": [
+        "$\\sqrt{57}$",
+        "$\\sqrt{113}$",
+        "$13$",
+        "$8$"
+      ],
+      "correct_option": "$\\sqrt{57}$",
+      "difficulty": 1300,
+      "distractores": {
+        "$\\sqrt{113}$": "Suma los cuadrados sin restar el término del coseno",
+        "$13$": "Suma el término del coseno en vez de restarlo",
+        "$8$": "Cree que el triángulo es equilátero por el ángulo de 60°"
+      },
+      "solucion": "Por el teorema del coseno: $c^2=7^2+8^2-2\\cdot7\\cdot8\\cos60^\\circ=49+64-56=57$, así que $c=\\sqrt{57}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Dos lados de un triángulo miden $6$ y $10$, y el ángulo entre ellos es de $30^\\circ$. ¿Cuál es el área del triángulo?",
+      "options": [
+        "$15$",
+        "$30$",
+        "$15\\sqrt3$",
+        "$60$"
+      ],
+      "correct_option": "$15$",
+      "difficulty": 1000,
+      "distractores": {
+        "$30$": "Olvida dividir entre 2",
+        "$15\\sqrt3$": "Usa el coseno de 30° en vez del seno",
+        "$60$": "Multiplica los lados sin usar el ángulo"
+      },
+      "solucion": "El área es $\\frac12\\cdot6\\cdot10\\cdot\\sin30^\\circ=\\frac12\\cdot60\\cdot\\frac12=15$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Un poste de $12$ m proyecta una sombra de $4\\sqrt3$ m. ¿Qué ángulo forman los rayos del sol con el suelo?",
+      "options": [
+        "$60^\\circ$",
+        "$30^\\circ$",
+        "$45^\\circ$",
+        "$70^\\circ$"
+      ],
+      "correct_option": "$60^\\circ$",
+      "difficulty": 1100,
+      "distractores": {
+        "$30^\\circ$": "Divide la sombra entre la altura",
+        "$45^\\circ$": "Supone que la sombra y el poste miden igual",
+        "$70^\\circ$": "Estima el ángulo a ojo sin usar la tangente"
+      },
+      "solucion": "$\\tan\\alpha=\\frac{12}{4\\sqrt3}=\\frac{3}{\\sqrt3}=\\sqrt3$, así que $\\alpha=60^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Los ángulos de un triángulo están en razón $1:2:3$ y su lado más corto mide $7$. ¿Cuánto mide el lado más largo?",
+      "options": [
+        "$14$",
+        "$21$",
+        "$7\\sqrt3$",
+        "$7\\sqrt2$"
+      ],
+      "correct_option": "$14$",
+      "difficulty": 1200,
+      "distractores": {
+        "$21$": "Multiplica el lado corto por 3 como los ángulos",
+        "$7\\sqrt3$": "Da el lado mediano en vez del más largo",
+        "$7\\sqrt2$": "Supone un triángulo rectángulo isósceles"
+      },
+      "solucion": "Los ángulos miden $30^\\circ$, $60^\\circ$ y $90^\\circ$. El lado más corto se opone al ángulo de $30^\\circ$, y la hipotenusa mide el doble: $14$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "¿Cuál es el radio de la circunferencia $x^2+y^2-6x+8y=0$?",
+      "options": [
+        "$5$",
+        "$25$",
+        "$7$",
+        "$1$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1100,
+      "distractores": {
+        "$25$": "Da el cuadrado del radio",
+        "$7$": "Suma 3 y 4 en vez de usar el teorema de Pitágoras",
+        "$1$": "Resta 3 de 4"
+      },
+      "solucion": "Completando cuadrados: $(x-3)^2+(y+4)^2=9+16=25$. El centro es $(3,-4)$ y el radio es $5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "¿Cuál es el área del triángulo de vértices $(0,0)$, $(6,2)$ y $(2,5)$?",
+      "options": [
+        "$13$",
+        "$26$",
+        "$15$",
+        "$17$"
+      ],
+      "correct_option": "$13$",
+      "difficulty": 1200,
+      "distractores": {
+        "$26$": "Olvida dividir entre 2",
+        "$15$": "Calcula 6 · 5 entre 2 sin restar",
+        "$17$": "Suma los productos en vez de restarlos"
+      },
+      "solucion": "Con un vértice en el origen, el área es $\\frac12|x_1y_2-x_2y_1|=\\frac12|6\\cdot5-2\\cdot2|=\\frac{26}2=13$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "La recta perpendicular a $y=2x+1$ que pasa por $(4,1)$ corta al eje $y$ en el punto $(0,b)$. ¿Cuánto vale $b$?",
+      "options": [
+        "$3$",
+        "$-7$",
+        "$-1$",
+        "$9$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1200,
+      "distractores": {
+        "$-7$": "Usa la pendiente 2 en vez de la perpendicular",
+        "$-1$": "Usa la pendiente 1/2 con el signo equivocado",
+        "$9$": "Suma 2 · 4 al valor de y"
+      },
+      "solucion": "La pendiente perpendicular es $-\\frac12$. La recta es $y-1=-\\frac12(x-4)$, es decir $y=-\\frac12x+3$, así que $b=3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "¿Cuál es la distancia del punto $(2,7)$ a la recta $3x-4y+2=0$?",
+      "options": [
+        "$4$",
+        "$20$",
+        "$\\dfrac{20}{7}$",
+        "$\\dfrac{36}{5}$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1400,
+      "distractores": {
+        "$20$": "Olvida dividir entre la raíz de 3² + 4²",
+        "$\\dfrac{20}{7}$": "Divide entre 3 + 4 en vez de entre 5",
+        "$\\dfrac{36}{5}$": "Suma los términos sin respetar los signos"
+      },
+      "solucion": "La distancia es $\\frac{|3\\cdot2-4\\cdot7+2|}{\\sqrt{3^2+4^2}}=\\frac{|6-28+2|}5=\\frac{20}5=4$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "¿Cuántos puntos de coordenadas enteras $(x,y)$ cumplen $x^2+y^2<10$?",
+      "options": [
+        "$29$",
+        "$37$",
+        "$25$",
+        "$27$"
+      ],
+      "correct_option": "$29$",
+      "difficulty": 1450,
+      "distractores": {
+        "$37$": "Incluye los puntos en los que x² + y² = 10",
+        "$25$": "Cuenta solo el cuadrado de −2 a 2",
+        "$27$": "Olvida los dos puntos con x igual a 3 o −3"
+      },
+      "solucion": "Para $x=0$: $y$ de $-3$ a $3$, $7$ puntos. Para $x=\\pm1$: $y$ de $-2$ a $2$ (porque $1+9=10$ no vale), $5$ cada uno. Para $x=\\pm2$: $y$ de $-2$ a $2$, $5$ cada uno. Para $x=\\pm3$: solo $y=0$, $1$ cada uno. Total: $7+10+10+2=29$.",
+      "fuente": "propia"
+    }
+  ]
+}

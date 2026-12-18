@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿Cuántos números de dos cifras son divisibles por el producto de sus cifras?",
+      "options": [
+        "$5$",
+        "$14$",
+        "$9$",
+        "$4$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1400,
+      "distractores": {
+        "$14$": "Cuenta los divisibles por cada una de sus cifras",
+        "$9$": "Cuenta los números con las dos cifras iguales",
+        "$4$": "Olvida el 11, cuyo producto de cifras es 1"
+      },
+      "solucion": "El producto de cifras $ab$ debe dividir a $10a+b$, así que $a$ divide a $b$ y $b$ divide a $10a$. Revisando esos casos quedan $11$, $12$, $15$, $24$ y $36$: son $5$.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 4.º de ESO, problema 24"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿Cuántos múltiplos de $7$ hay entre $100$ y $500$?",
+      "options": [
+        "$57$",
+        "$58$",
+        "$56$",
+        "$400$"
+      ],
+      "correct_option": "$57$",
+      "difficulty": 1000,
+      "distractores": {
+        "$58$": "Cuenta también el 98",
+        "$56$": "Resta los cocientes 71 − 15 sin sumar 1",
+        "$400$": "Cuenta todos los números del intervalo"
+      },
+      "solucion": "El primer múltiplo es $105=7\\cdot15$ y el último $497=7\\cdot71$. Son $71-15+1=57$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿Cuántos números de cuatro cifras de la forma $\\overline{7a2b}$ son divisibles por $36$?",
+      "options": [
+        "$4$",
+        "$2$",
+        "$12$",
+        "$30$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1400,
+      "distractores": {
+        "$2$": "Olvida los casos con b = 0",
+        "$12$": "Exige solo que el número sea múltiplo de 9",
+        "$30$": "Exige solo que el número sea múltiplo de 4"
+      },
+      "solucion": "Ser múltiplo de $36$ es ser múltiplo de $4$ y de $9$. Para el $4$, $\\overline{2b}$ debe ser múltiplo de $4$: $b\\in\\{0,4,8\\}$. Para el $9$, $9+a+b$ debe ser múltiplo de $9$. Sirven $7020$, $7920$, $7524$ y $7128$: son $4$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿Cuántos números del $1$ al $1000$ son divisibles por $6$ pero no por $9$?",
+      "options": [
+        "$111$",
+        "$166$",
+        "$55$",
+        "$148$"
+      ],
+      "correct_option": "$111$",
+      "difficulty": 1250,
+      "distractores": {
+        "$166$": "Cuenta todos los múltiplos de 6",
+        "$55$": "Cuenta los múltiplos de 18",
+        "$148$": "Resta los múltiplos de 54 en vez de los de 18"
+      },
+      "solucion": "Hay $166$ múltiplos de $6$. De ellos, los divisibles por $9$ son los múltiplos de $18$, que son $55$. Quedan $166-55=111$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Cuál es la cifra de las unidades de $7^{2027}$?",
+      "options": [
+        "$3$",
+        "$7$",
+        "$9$",
+        "$1$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1100,
+      "distractores": {
+        "$7$": "Cree que todas las potencias de 7 terminan en 7",
+        "$9$": "Toma el residuo de 2027 entre 4 como 2",
+        "$1$": "Supone que 2027 es múltiplo de 4"
+      },
+      "solucion": "Las potencias de $7$ terminan en $7, 9, 3, 1$ y se repiten cada $4$. Como $2027=4\\cdot506+3$, la cifra es la tercera: $3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Cuál es el residuo de dividir $3^{100}$ entre $7$?",
+      "options": [
+        "$4$",
+        "$1$",
+        "$2$",
+        "$3$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1400,
+      "distractores": {
+        "$1$": "Supone que 100 es múltiplo de 6",
+        "$2$": "Toma el residuo de 100 entre 6 como 2",
+        "$3$": "Cree que las potencias de 3 dejan siempre residuo 3"
+      },
+      "solucion": "Los residuos de $3^1,3^2,\\dots$ entre $7$ son $3,2,6,4,5,1$ y se repiten cada $6$. Como $100=6\\cdot16+4$, el residuo es el de $3^4=81=7\\cdot11+4$: es $4$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Cuál es el menor entero positivo que deja residuo $3$ al dividirlo entre $5$ y residuo $4$ al dividirlo entre $6$?",
+      "options": [
+        "$28$",
+        "$58$",
+        "$34$",
+        "$13$"
+      ],
+      "correct_option": "$28$",
+      "difficulty": 1250,
+      "distractores": {
+        "$58$": "Encuentra una solución pero no la menor",
+        "$34$": "Cumple la condición del 6 pero no la del 5",
+        "$13$": "Cumple la condición del 5 pero no la del 6"
+      },
+      "solucion": "Los que dejan residuo $4$ entre $6$ son $4, 10, 16, 22, 28, \\dots$. El primero que deja residuo $3$ entre $5$ es $28$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Cuál es el residuo de dividir $1+2+3+\\cdots+100$ entre $9$?",
+      "options": [
+        "$1$",
+        "$0$",
+        "$5$",
+        "$10$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1150,
+      "distractores": {
+        "$0$": "Cree que la suma es múltiplo de 9",
+        "$5$": "Toma la última cifra de la suma",
+        "$10$": "Suma las cifras de 5050 y no reduce el resultado"
+      },
+      "solucion": "La suma es $\\frac{100\\cdot101}2=5050$, y la suma de sus cifras es $10$, que deja residuo $1$ entre $9$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Cuántos números del $1210$ al $1299$ cumplen que, al poner un signo de multiplicar entre la segunda y la tercera cifra, el producto es un cuadrado perfecto? (Por ejemplo, $1227$ da $12\\times27=324=18^2$.)",
+      "options": [
+        "$4$",
+        "$3$",
+        "$6$",
+        "$2$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1400,
+      "distractores": {
+        "$3$": "Deja por fuera el número 1212",
+        "$6$": "Cuenta los cuadrados perfectos de dos cifras",
+        "$2$": "Busca solo productos que sean cuadrados de números pares"
+      },
+      "solucion": "$12\\times n$ es cuadrado si $n=3k^2$. Con $n$ de $10$ a $99$: $12$, $27$, $48$ y $75$. Son $4$ números.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 1.º de Bachillerato, problema 16"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Cuánto suman todos los enteros positivos que son divisibles por $4$ y por $5$ y tienen exactamente $15$ divisores?",
+      "options": [
+        "$2900$",
+        "$400$",
+        "$2500$",
+        "$3600$"
+      ],
+      "correct_option": "$2900$",
+      "difficulty": 1500,
+      "distractores": {
+        "$400$": "Encuentra solo el número 2⁴·5²",
+        "$2500$": "Encuentra solo el número 2²·5⁴",
+        "$3600$": "Usa 2⁴·3²·5 sin revisar el número de divisores"
+      },
+      "solucion": "Un número con $15$ divisores es $p^{14}$ o $p^4q^2$. Como debe tener los primos $2$ y $5$, con al menos $2^2$, es $2^4\\cdot5^2=400$ o $2^2\\cdot5^4=2500$. Suman $2900$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 4.º de ESO, problema 18"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "Cuatro hermanos tienen edades distintas, todas menores de $10$ años, y el producto de sus edades es $1680$. ¿Cuánto suman sus edades?",
+      "options": [
+        "$26$",
+        "$27$",
+        "$28$",
+        "$23$"
+      ],
+      "correct_option": "$26$",
+      "difficulty": 1150,
+      "distractores": {
+        "$27$": "Usa 4, 6, 7 y 10 sin respetar el límite de edad",
+        "$28$": "Usa 3, 8, 7 y 10",
+        "$23$": "Suma los factores primos con sus repeticiones"
+      },
+      "solucion": "$1680=2^4\\cdot3\\cdot5\\cdot7$. Las edades $5$ y $7$ son obligatorias, y queda $48$ para dos edades distintas menores de $10$: solo $6$ y $8$. La suma es $5+6+7+8=26$.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 4.º de ESO, problema 10"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "Un abuelo tiene más de $60$ y menos de $100$ años. Su edad es el producto de dos números primos, y entre ellos hay exactamente un primo. ¿Qué edad tiene?",
+      "options": [
+        "$91$",
+        "$77$",
+        "$85$",
+        "$65$"
+      ],
+      "correct_option": "$91$",
+      "difficulty": 1250,
+      "distractores": {
+        "$77$": "Usa 7 y 11, que son primos consecutivos",
+        "$85$": "Usa 5 y 17, con tres primos en medio",
+        "$65$": "Usa 5 y 13, con dos primos en medio"
+      },
+      "solucion": "Las parejas con exactamente un primo en medio son $(2,5)$, $(3,7)$, $(5,11)$, $(7,13)$, $(11,17)$, … con productos $10, 21, 55, 91, 187, \\dots$. El único entre $60$ y $100$ es $91=7\\cdot13$.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 4.º de ESO, problema 15"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Cuántos números capicúas entre $100$ y $200$ son primos?",
+      "options": [
+        "$5$",
+        "$10$",
+        "$4$",
+        "$6$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1150,
+      "distractores": {
+        "$10$": "Cuenta todos los capicúas entre 100 y 200",
+        "$4$": "Olvida que 101 es primo",
+        "$6$": "Cuenta el 121 como primo"
+      },
+      "solucion": "Los capicúas son $101, 111, \\dots, 191$. Se descartan $111=3\\cdot37$, $121=11^2$, $141=3\\cdot47$, $161=7\\cdot23$ y $171=9\\cdot19$. Quedan $101, 131, 151, 181, 191$: son $5$.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 4.º de ESO, problema 18"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "¿Cuántos divisores comunes positivos tienen $15^4$ y $20^3$?",
+      "options": [
+        "$4$",
+        "$1$",
+        "$5$",
+        "$12$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1400,
+      "distractores": {
+        "$1$": "Cree que solo comparten el 1",
+        "$5$": "Usa 5⁴ como máximo común divisor",
+        "$12$": "Multiplica los exponentes en vez de tomar el menor"
+      },
+      "solucion": "$15^4=3^4\\cdot5^4$ y $20^3=2^6\\cdot5^3$. Su MCD es $5^3$, que tiene $4$ divisores: $1, 5, 25, 125$.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 4.º de ESO, problema 27"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "Dos campanas suenan cada $12$ y cada $18$ minutos. Si sonaron juntas a las $8{:}00$, ¿a qué hora vuelven a sonar juntas?",
+      "options": [
+        "$8{:}36$",
+        "$8{:}06$",
+        "$9{:}36$",
+        "$8{:}30$"
+      ],
+      "correct_option": "$8{:}36$",
+      "difficulty": 1000,
+      "distractores": {
+        "$8{:}06$": "Usa el MCD en vez del MCM",
+        "$9{:}36$": "Multiplica 12 por 18 sin simplificar",
+        "$8{:}30$": "Suma 12 y 18"
+      },
+      "solucion": "Vuelven a coincidir tras $\\operatorname{MCM}(12,18)=36$ minutos, a las $8{:}36$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "¿Cuál es el mayor número que, al dividir $963$ y $1443$, deja residuo $3$ en los dos casos?",
+      "options": [
+        "$480$",
+        "$3$",
+        "$960$",
+        "$240$"
+      ],
+      "correct_option": "$480$",
+      "difficulty": 1250,
+      "distractores": {
+        "$3$": "Da el residuo en vez del divisor",
+        "$960$": "Toma el menor de los dos números menos 3",
+        "$240$": "Divide el MCD entre 2 de más"
+      },
+      "solucion": "El número divide a $963-3=960$ y a $1443-3=1440$. El mayor es $\\operatorname{MCD}(960,1440)=480$, y es mayor que $3$, así que deja ese residuo.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "Un piso de $360$ cm por $420$ cm se cubre con baldosas cuadradas iguales, lo más grandes posible y sin cortarlas. ¿Cuántas baldosas se usan?",
+      "options": [
+        "$42$",
+        "$60$",
+        "$2520$",
+        "$12$"
+      ],
+      "correct_option": "$42$",
+      "difficulty": 1100,
+      "distractores": {
+        "$60$": "Da el lado de la baldosa",
+        "$2520$": "Usa el MCM de los lados",
+        "$12$": "Usa baldosas de 120 cm, que no caben en 420"
+      },
+      "solucion": "El lado de la baldosa es $\\operatorname{MCD}(360,420)=60$ cm. Caben $6$ a lo ancho y $7$ a lo largo: $6\\cdot7=42$ baldosas.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "Para numerar las páginas de un libro, empezando por la $1$, se usaron $2223$ cifras. ¿Cuántas páginas tiene el libro?",
+      "options": [
+        "$777$",
+        "$741$",
+        "$678$",
+        "$780$"
+      ],
+      "correct_option": "$777$",
+      "difficulty": 1250,
+      "distractores": {
+        "$741$": "Divide 2223 entre 3",
+        "$678$": "Da cuántas páginas de tres cifras hay",
+        "$780$": "Olvida las 9 cifras de las páginas de una cifra"
+      },
+      "solucion": "Las páginas $1$ a $9$ usan $9$ cifras y las $10$ a $99$ usan $180$: van $189$. Quedan $2034$ cifras, es decir $678$ páginas de tres cifras, de la $100$ a la $777$.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 4.º de ESO, problema 14"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "Las cifras de un número de cuatro cifras suman $35$. ¿Cuánto vale el producto de sus cifras?",
+      "options": [
+        "$5832$",
+        "$6561$",
+        "$5103$",
+        "$729$"
+      ],
+      "correct_option": "$5832$",
+      "difficulty": 1050,
+      "distractores": {
+        "$6561$": "Usa cuatro nueves, que suman 36",
+        "$5103$": "Usa 9, 9, 9 y 7",
+        "$729$": "Multiplica solo los tres nueves"
+      },
+      "solucion": "La suma máxima es $36$, con cuatro nueves. Para $35$ las cifras son $9, 9, 9, 8$, y el producto es $729\\cdot8=5832$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 4.º de ESO, problema 16"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "¿Cuántas cifras tiene el número $4^9\\cdot5^{20}$?",
+      "options": [
+        "$20$",
+        "$18$",
+        "$29$",
+        "$21$"
+      ],
+      "correct_option": "$20$",
+      "difficulty": 1200,
+      "distractores": {
+        "$18$": "Cuenta solo los ceros de 10¹⁸",
+        "$29$": "Suma los exponentes de las potencias",
+        "$21$": "Cree que 25 · 10¹⁸ tiene tres cifras antes de los ceros"
+      },
+      "solucion": "$4^9\\cdot5^{20}=2^{18}\\cdot5^{20}=10^{18}\\cdot25$. Es $25$ seguido de $18$ ceros: $20$ cifras.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 4.º de ESO, problema 18"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "Un número es excelente si su cifra de las unidades es igual a la suma de las demás cifras (por ejemplo, $3249$). ¿Cuál es el menor número excelente de cuatro cifras que es un cuadrado perfecto?",
+      "options": [
+        "$1089$",
+        "$1225$",
+        "$3249$",
+        "$1024$"
+      ],
+      "correct_option": "$1089$",
+      "difficulty": 1400,
+      "distractores": {
+        "$1225$": "Pasa por alto 1089",
+        "$3249$": "Da el mayor en vez del menor",
+        "$1024$": "Elige el menor cuadrado de cuatro cifras sin revisar la condición"
+      },
+      "solucion": "Los cuadrados desde $32^2=1024$ se revisan en orden: $1024$ ($1+0+2\\ne4$), … , $33^2=1089$ cumple $1+0+8=9$. Es el menor.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 4.º de ESO, problema 27"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "¿Cuántas parejas de enteros $(x,y)$ cumplen $x^2-4y^2=2027$?",
+      "options": [
+        "$0$",
+        "$4$",
+        "$2$",
+        "$1$"
+      ],
+      "correct_option": "$0$",
+      "difficulty": 1450,
+      "distractores": {
+        "$4$": "Factoriza 2027 y supone que todas las parejas de factores sirven",
+        "$2$": "Cuenta solo las soluciones con x positivo",
+        "$1$": "Cree que hay una única solución positiva"
+      },
+      "solucion": "Un cuadrado deja residuo $0$ o $1$ al dividirlo entre $4$, así que $x^2-4y^2$ también. Pero $2027=4\\cdot506+3$ deja residuo $3$. No hay ninguna pareja.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 4.º de ESO, problema 29"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "A un libro de $80$ páginas le falta una hoja. Al sumar los números de las páginas que quedan se obtiene $3161$. ¿Qué páginas estaban en la hoja que falta?",
+      "options": [
+        "$39$ y $40$",
+        "$40$ y $41$",
+        "$38$ y $39$",
+        "$79$"
+      ],
+      "correct_option": "$39$ y $40$",
+      "difficulty": 1300,
+      "distractores": {
+        "$40$ y $41$": "Usa un par que no forma una hoja",
+        "$38$ y $39$": "Resta mal la suma total",
+        "$79$": "Da la suma en vez de las páginas"
+      },
+      "solucion": "La suma de $1$ a $80$ es $3240$, así que faltan $3240-3161=79$. Una hoja tiene una página impar y la siguiente par: $39+40=79$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 4.º de ESO, problema 12"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "Los enteros positivos $a<b<c<d<13$ cumplen $\\dfrac1a+\\dfrac1b+\\dfrac1c+\\dfrac1d=1$. ¿Cuánto vale $a+b+c+d$?",
+      "options": [
+        "$24$",
+        "$22$",
+        "$54$",
+        "$32$"
+      ],
+      "correct_option": "$24$",
+      "difficulty": 1500,
+      "distractores": {
+        "$22$": "Da solo b + c + d",
+        "$54$": "Usa 2, 3, 7 y 42 sin respetar el límite",
+        "$32$": "Usa 2, 3, 9 y 18 sin respetar el límite"
+      },
+      "solucion": "Debe ser $a=2$, porque con $a\\ge3$ la suma no llega a $1$. Luego $\\frac1b+\\frac1c+\\frac1d=\\frac12$ con $b\\ge3$; $b=3$ obligaría a $d\\ge13$, así que $b=4$, y queda $\\frac1c+\\frac1d=\\frac14$ con $c<d<13$: $c=6$, $d=12$. La suma es $24$.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 4.º de ESO, problema 28"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "¿De cuántas maneras se pueden pagar exactamente $5000$ pesos usando solo monedas de $200$ y de $500$ pesos?",
+      "options": [
+        "$6$",
+        "$5$",
+        "$11$",
+        "$26$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1100,
+      "distractores": {
+        "$5$": "Olvida pagar solo con monedas de 200 o solo con monedas de 500",
+        "$11$": "Cuenta todos los valores posibles de monedas de 500",
+        "$26$": "Cuenta todos los valores posibles de monedas de 200"
+      },
+      "solucion": "Con $x$ monedas de $200$ e $y$ de $500$: $2x+5y=50$. Entonces $y$ es par: $0, 2, 4, 6, 8, 10$, cada uno con su $x$. Son $6$ maneras.",
+      "fuente": "propia"
+    }
+  ]
+}

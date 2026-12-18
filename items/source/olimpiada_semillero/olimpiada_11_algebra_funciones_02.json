@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Si $13x+39y=91$, ¿cuánto vale $5x+15y$?",
+      "options": [
+        "$35$",
+        "$7$",
+        "$21$",
+        "$91$"
+      ],
+      "correct_option": "$35$",
+      "difficulty": 1000,
+      "distractores": {
+        "$7$": "Encuentra x + 3y y se detiene ahí",
+        "$21$": "Multiplica x + 3y por 3 en vez de por 5",
+        "$91$": "Cree que la expresión vale lo mismo que la original"
+      },
+      "solucion": "Dividiendo entre $13$: $x+3y=7$. Entonces $5x+15y=5(x+3y)=35$.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 1.º de Bachillerato, problema 19"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Cuatro números $a_1,a_2,a_3,a_4$ suman $S$ y cumplen $a_k=2k+S$ para $k=1,2,3,4$. ¿Cuánto vale $S$?",
+      "options": [
+        "$-\\dfrac{20}{3}$",
+        "$\\dfrac{20}{3}$",
+        "$-5$",
+        "$-4$"
+      ],
+      "correct_option": "$-\\dfrac{20}{3}$",
+      "difficulty": 1250,
+      "distractores": {
+        "$\\dfrac{20}{3}$": "Despeja S con el signo cambiado",
+        "$-5$": "Divide 20 entre 4 en vez de entre 3",
+        "$-4$": "Divide 20 entre 5 en vez de entre 3"
+      },
+      "solucion": "Sumando las cuatro igualdades: $S=(2+4+6+8)+4S=20+4S$, así que $-3S=20$ y $S=-\\dfrac{20}{3}$.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 2.º de Bachillerato, problema 14"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Las dos raíces de la ecuación $x^2-63x+c=0$ son números primos. ¿Cuánto vale $c$?",
+      "options": [
+        "$122$",
+        "$61$",
+        "$63$",
+        "$180$"
+      ],
+      "correct_option": "$122$",
+      "difficulty": 1300,
+      "distractores": {
+        "$61$": "Toma c igual a la raíz mayor",
+        "$63$": "Confunde el producto de las raíces con su suma",
+        "$180$": "Usa 3 y 60 sin revisar que 60 no es primo"
+      },
+      "solucion": "Las raíces suman $63$, que es impar, así que una de ellas es par: tiene que ser $2$. La otra es $61$, que es primo. Entonces $c=2\\cdot61=122$.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 1.º de Bachillerato, problema 18"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Las ecuaciones $x^2+ax+2b=0$ y $x^2+bx+2a=0$ tienen raíces reales, y la suma de los cuadrados de las raíces es la misma en las dos. Si $a\\ne b$, ¿cuánto vale $a+b$?",
+      "options": [
+        "$-4$",
+        "$4$",
+        "$-2$",
+        "$0$"
+      ],
+      "correct_option": "$-4$",
+      "difficulty": 1500,
+      "distractores": {
+        "$4$": "Factoriza bien pero cambia el signo al despejar",
+        "$-2$": "Usa 2b como si fuera b en la suma de cuadrados",
+        "$0$": "Cree que la igualdad obliga a que a y b sean opuestos"
+      },
+      "solucion": "En $x^2+px+q=0$ la suma de los cuadrados de las raíces es $p^2-2q$. Se pide $a^2-4b=b^2-4a$, es decir $(a-b)(a+b)+4(a-b)=0$, o sea $(a-b)(a+b+4)=0$. Como $a\\ne b$, $a+b=-4$ (por ejemplo, $a=0$ y $b=-4$ dan raíces reales en las dos).",
+      "fuente": "adaptada de Canguro Matemático España 2016, 2.º de Bachillerato, problema 18"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Los números reales $x$ e $y$ cumplen $x+y+xy=11$ y $x^2y+xy^2=30$. ¿Cuál es el mayor valor posible de $x^2+y^2$?",
+      "options": [
+        "$26$",
+        "$13$",
+        "$36$",
+        "$11$"
+      ],
+      "correct_option": "$26$",
+      "difficulty": 1500,
+      "distractores": {
+        "$13$": "Solo considera el caso x + y = 5",
+        "$36$": "Calcula (x + y) al cuadrado y olvida restar 2xy",
+        "$11$": "Suma las ecuaciones sin cambiar de variables"
+      },
+      "solucion": "Con $s=x+y$ y $p=xy$: $s+p=11$ y $sp=30$, así que $(s,p)$ es $(5,6)$ o $(6,5)$. Los dos casos dan $x$, $y$ reales porque $s^2\\ge4p$. Como $x^2+y^2=s^2-2p$, los valores son $13$ y $26$; el mayor es $26$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "¿Cuántos enteros $x$ cumplen $|2x-5|<9$?",
+      "options": [
+        "$8$",
+        "$10$",
+        "$9$",
+        "$17$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 1000,
+      "distractores": {
+        "$10$": "Incluye los extremos −2 y 7",
+        "$9$": "Incluye solo uno de los extremos",
+        "$17$": "Cuenta los valores enteros de 2x − 5 en vez de los de x"
+      },
+      "solucion": "$-9<2x-5<9$ equivale a $-4<2x<14$, es decir $-2<x<7$. Los enteros son $-1,0,1,\\dots,6$: son $8$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Los números positivos $a$ y $b$ cumplen $ab=36$. ¿Cuál es el menor valor posible de $a+4b$?",
+      "options": [
+        "$24$",
+        "$25$",
+        "$40$",
+        "$12$"
+      ],
+      "correct_option": "$24$",
+      "difficulty": 1250,
+      "distractores": {
+        "$25$": "Prueba a = 9 y b = 4 sin buscar el mínimo",
+        "$40$": "Prueba a = 36 y b = 1",
+        "$12$": "Calcula la raíz de 4ab y olvida multiplicar por 2"
+      },
+      "solucion": "Por la desigualdad entre la media aritmética y la geométrica, $a+4b\\ge2\\sqrt{4ab}=2\\sqrt{144}=24$, con igualdad si $a=4b$, es decir $a=12$ y $b=3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "¿Cuántos enteros hay mayores que $2026\\cdot2029$ y menores que $2027\\cdot2028$?",
+      "options": [
+        "$1$",
+        "$2$",
+        "$0$",
+        "$3$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1200,
+      "distractores": {
+        "$2$": "Cuenta la diferencia de los productos como número de enteros",
+        "$0$": "Cree que los dos productos son consecutivos",
+        "$3$": "Cuenta también los dos extremos"
+      },
+      "solucion": "Con $n=2026$: $(n+1)(n+2)-n(n+3)=n^2+3n+2-n^2-3n=2$. Entre dos enteros que difieren en $2$ hay exactamente $1$ entero.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 2.º de Bachillerato, problema 5"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Los números reales positivos $x$ e $y$ cumplen $x+y=8$. ¿Cuál es el mayor valor posible de $xy^2$?",
+      "options": [
+        "$\\dfrac{2048}{27}$",
+        "$64$",
+        "$72$",
+        "$\\dfrac{512}{27}$"
+      ],
+      "correct_option": "$\\dfrac{2048}{27}$",
+      "difficulty": 1600,
+      "distractores": {
+        "$64$": "Supone que el máximo se alcanza con x = y = 4",
+        "$72$": "Prueba solo valores enteros y elige x = 2, y = 6",
+        "$\\dfrac{512}{27}$": "Aplica la media a x, y/2, y/2 y olvida multiplicar por 4"
+      },
+      "solucion": "Se escribe $8=x+\\frac y2+\\frac y2\\ge3\\sqrt[3]{\\frac{xy^2}{4}}$, así que $\\frac{xy^2}{4}\\le\\left(\\frac83\\right)^3=\\frac{512}{27}$ y $xy^2\\le\\frac{2048}{27}$. La igualdad se da con $x=\\frac83$ e $y=\\frac{16}3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Los números positivos $a$ y $b$ cumplen $a+b=1$. ¿Cuál es el menor valor posible de $\\left(1+\\dfrac1a\\right)\\left(1+\\dfrac1b\\right)$?",
+      "options": [
+        "$9$",
+        "$4$",
+        "$5$",
+        "$8$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1500,
+      "distractores": {
+        "$4$": "Evalúa con a = b = 1, que no cumple a + b = 1",
+        "$5$": "Desarrolla el producto y pierde el término (a + b)/(ab)",
+        "$8$": "Olvida el 1 que queda al desarrollar"
+      },
+      "solucion": "Desarrollando: $1+\\frac1a+\\frac1b+\\frac1{ab}=1+\\frac{a+b}{ab}+\\frac1{ab}=1+\\frac2{ab}$. Como $ab\\le\\left(\\frac{a+b}2\\right)^2=\\frac14$, el valor es al menos $1+8=9$, con igualdad en $a=b=\\frac12$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "¿Qué cuadrante del plano cartesiano NO contiene puntos de la gráfica de $f(x)=-2{,}5x-5$?",
+      "options": [
+        "El primero",
+        "El segundo",
+        "El tercero",
+        "El cuarto"
+      ],
+      "correct_option": "El primero",
+      "difficulty": 1000,
+      "distractores": {
+        "El segundo": "Confunde el signo de la pendiente",
+        "El tercero": "Cree que la recta no corta el eje x en la parte negativa",
+        "El cuarto": "Toma el punto de corte con el eje y como positivo"
+      },
+      "solucion": "La recta corta los ejes en $(0,-5)$ y $(-2,0)$ y baja hacia la derecha. Pasa por el segundo cuadrante (para $x<-2$), por el tercero (entre $-2$ y $0$) y por el cuarto (para $x>0$). No toca el primero.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 2.º de Bachillerato, problema 8"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Una función $f$ cumple $f(2x-1)+4=4x^2+2x+2f(1)$ para todo $x$ real. ¿Cuánto vale $f(3)$?",
+      "options": [
+        "$12$",
+        "$16$",
+        "$34$",
+        "$-2$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 1350,
+      "distractores": {
+        "$16$": "Calcula f(3) + 4 y olvida restar 4",
+        "$34$": "Usa x = 3 en vez de buscar 2x − 1 = 3, y obtiene f(5)",
+        "$-2$": "Da el valor de f(1)"
+      },
+      "solucion": "Con $x=1$: $f(1)+4=6+2f(1)$, así que $f(1)=-2$. Con $x=2$ (porque $2\\cdot2-1=3$): $f(3)+4=16+4-4=16$, y $f(3)=12$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 2.º de Bachillerato, problema 14"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Una función $f:\\mathbb R\\to\\mathbb R$ cumple $f(13-x)=f(31+x)$ para todo $x$ real y tiene exactamente dos raíces. ¿Cuánto suman esas dos raíces?",
+      "options": [
+        "$44$",
+        "$22$",
+        "$18$",
+        "$0$"
+      ],
+      "correct_option": "$44$",
+      "difficulty": 1400,
+      "distractores": {
+        "$22$": "Da el eje de simetría en vez de la suma",
+        "$18$": "Resta 31 − 13",
+        "$0$": "Supone que la gráfica es simétrica respecto al eje y"
+      },
+      "solucion": "Si $r$ es raíz, con $x=13-r$ se obtiene $f(44-r)=f(r)=0$, así que $44-r$ también es raíz: la gráfica es simétrica respecto a $x=22$. Con exactamente dos raíces, son $r$ y $44-r$ (no puede ser raíz $22$, porque la otra raíz tendría su pareja). Suman $44$.",
+      "fuente": "adaptada de Canguro Matemático España 2024, 2.º de Bachillerato, problema 28"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Una función $f$ cumple, para todo real $x$, $f(x+8)=f(x)$ y $f(4-x)=-f(x)$. Si $f(21)=5$, ¿cuánto vale $f(-1)+f(15)$?",
+      "options": [
+        "$-10$",
+        "$10$",
+        "$0$",
+        "$-5$"
+      ],
+      "correct_option": "$-10$",
+      "difficulty": 1550,
+      "distractores": {
+        "$10$": "Usa la periodicidad y olvida el cambio de signo",
+        "$0$": "Cree que los dos valores son opuestos",
+        "$-5$": "Calcula solo uno de los dos valores"
+      },
+      "solucion": "Por el período $8$: $f(21)=f(5)=5$ y $f(15)=f(-1)$. Con $x=5$ en la segunda condición: $f(-1)=-f(5)=-5$. Entonces $f(-1)+f(15)=-5-5=-10$.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 2.º de Bachillerato, problema 26"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Las gráficas de $y=x^3-2x^2+ax-3a+1$ pasan todas por un mismo punto, sea cual sea el valor de $a$. ¿Cuánto suman las coordenadas de ese punto?",
+      "options": [
+        "$13$",
+        "$10$",
+        "$3$",
+        "$-47$"
+      ],
+      "correct_option": "$13$",
+      "difficulty": 1300,
+      "distractores": {
+        "$10$": "Da solo la ordenada del punto",
+        "$3$": "Da solo la abscisa del punto",
+        "$-47$": "Anula el término con a usando x = −3"
+      },
+      "solucion": "Se escribe $y=x^3-2x^2+1+a(x-3)$. El término con $a$ desaparece si $x=3$, y entonces $y=27-18+1=10$. El punto es $(3,10)$ y la suma es $13$.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 2.º de Bachillerato, problema 13"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Una sucesión cumple $f_1=2$, $f_2=5$ y $f_{n+2}=f_n+f_{n+1}$. ¿Cuántos de sus primeros $2027$ términos son pares?",
+      "options": [
+        "$676$",
+        "$675$",
+        "$1013$",
+        "$677$"
+      ],
+      "correct_option": "$676$",
+      "difficulty": 1300,
+      "distractores": {
+        "$675$": "Deja por fuera el primer término o el último término par",
+        "$1013$": "Supone que pares e impares se alternan",
+        "$677$": "Empieza a contar el ciclo desde el segundo término"
+      },
+      "solucion": "Las paridades van par, impar, impar y luego se repiten, porque dependen solo de las dos anteriores. Los pares son los términos $1,4,7,\\dots$, es decir $n=3k+1$ con $n\\le2027$: $k=0,\\dots,675$, que son $676$.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 2.º de Bachillerato, problema 18"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "En una sucesión $a_1,a_2,\\dots,a_{12}$, cada término desde el tercero es la media de todos los anteriores. Si $a_1=6$ y $a_{12}=20$, ¿cuánto vale $a_2$?",
+      "options": [
+        "$34$",
+        "$20$",
+        "$13$",
+        "$26$"
+      ],
+      "correct_option": "$34$",
+      "difficulty": 1300,
+      "distractores": {
+        "$20$": "Cree que el segundo término es igual al último",
+        "$13$": "Promedia 6 y 20",
+        "$26$": "Suma 6 y 20 en vez de despejar de la media"
+      },
+      "solucion": "$a_3=\\frac{a_1+a_2}2$. Al añadir a la lista un término igual a la media, la media no cambia, así que desde $a_3$ todos los términos son iguales. Entonces $\\frac{6+a_2}2=20$ y $a_2=34$.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 1.º de Bachillerato, problema 26"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Una sucesión empieza con $a_1=37$, y cada término es el cuadrado de la suma de las cifras del anterior más $1$. ¿Cuánto vale $a_{2027}$?",
+      "options": [
+        "$121$",
+        "$25$",
+        "$64$",
+        "$37$"
+      ],
+      "correct_option": "$121$",
+      "difficulty": 1350,
+      "distractores": {
+        "$25$": "Desplaza en uno la posición dentro del ciclo",
+        "$64$": "Desplaza en dos la posición dentro del ciclo",
+        "$37$": "Cree que el ciclo vuelve al primer término"
+      },
+      "solucion": "Los términos son $37$, $(3+7+1)^2=121$, $(1+2+1+1)^2=25$, $(2+5+1)^2=64$, $(6+4+1)^2=121$, y desde $a_2$ se repiten $121,25,64$ con período $3$. Como $2027-2=2025$ es múltiplo de $3$, $a_{2027}=a_2=121$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "En una progresión aritmética, $a_5=17$ y $a_{12}=45$. ¿Cuánto vale $a_{20}$?",
+      "options": [
+        "$77$",
+        "$81$",
+        "$73$",
+        "$85$"
+      ],
+      "correct_option": "$77$",
+      "difficulty": 1000,
+      "distractores": {
+        "$81$": "Cuenta 9 pasos de a12 a a20 en vez de 8",
+        "$73$": "Cuenta 7 pasos de a12 a a20 en vez de 8",
+        "$85$": "Calcula la diferencia con 6 pasos entre a5 y a12"
+      },
+      "solucion": "La diferencia es $d=\\frac{45-17}{12-5}=4$. Entonces $a_{20}=a_{12}+8d=45+32=77$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "¿Cuánto vale el producto $\\left(1-\\dfrac1{2^2}\\right)\\left(1-\\dfrac1{3^2}\\right)\\left(1-\\dfrac1{4^2}\\right)\\cdots\\left(1-\\dfrac1{2027^2}\\right)$?",
+      "options": [
+        "$\\dfrac{1014}{2027}$",
+        "$\\dfrac12$",
+        "$\\dfrac{2026}{2027}$",
+        "$\\dfrac{1013}{2027}$"
+      ],
+      "correct_option": "$\\dfrac{1014}{2027}$",
+      "difficulty": 1500,
+      "distractores": {
+        "$\\dfrac12$": "Toma el límite del producto en vez del valor exacto",
+        "$\\dfrac{2026}{2027}$": "Cancela solo los factores de la forma (k − 1)/k",
+        "$\\dfrac{1013}{2027}$": "Usa 2026 en el numerador en vez de 2028"
+      },
+      "solucion": "Cada factor es $\\frac{(k-1)(k+1)}{k\\cdot k}$. Al multiplicar, los $\\frac{k-1}{k}$ dan $\\frac1{2027}$ y los $\\frac{k+1}{k}$ dan $\\frac{2028}{2}$. El producto es $\\frac{2028}{2\\cdot2027}=\\frac{1014}{2027}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "Si $x^2-5x+1=0$, ¿cuánto vale $x^2+\\dfrac1{x^2}$?",
+      "options": [
+        "$23$",
+        "$25$",
+        "$27$",
+        "$5$"
+      ],
+      "correct_option": "$23$",
+      "difficulty": 1150,
+      "distractores": {
+        "$25$": "Eleva x + 1/x al cuadrado y olvida restar 2",
+        "$27$": "Suma 2 en vez de restarlo",
+        "$5$": "Da el valor de x + 1/x"
+      },
+      "solucion": "Dividiendo la ecuación entre $x$: $x+\\frac1x=5$. Al elevar al cuadrado, $x^2+2+\\frac1{x^2}=25$, así que $x^2+\\frac1{x^2}=23$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "Un polinomio $P$ cumple $P(x+1)=x^2+x+3P(4)$ para todo $x$ real. ¿Cuánto vale la suma de los coeficientes de $P$?",
+      "options": [
+        "$-18$",
+        "$-6$",
+        "$18$",
+        "$0$"
+      ],
+      "correct_option": "$-18$",
+      "difficulty": 1500,
+      "distractores": {
+        "$-6$": "Da el valor de P(4)",
+        "$18$": "Despeja P(4) con el signo cambiado",
+        "$0$": "Cree que la suma de coeficientes es P(0)"
+      },
+      "solucion": "La suma de coeficientes es $P(1)$. Con $x=3$: $P(4)=12+3P(4)$, así que $P(4)=-6$. Con $x=0$: $P(1)=3P(4)=-18$.",
+      "fuente": "adaptada de Canguro Matemático España 2024, 2.º de Bachillerato, problema 25"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "Las raíces de $x^2-3x-2027=0$ son $m$ y $n$. ¿Cuánto vale $m^2+3n$?",
+      "options": [
+        "$2036$",
+        "$2027$",
+        "$2030$",
+        "$2045$"
+      ],
+      "correct_option": "$2036$",
+      "difficulty": 1450,
+      "distractores": {
+        "$2027$": "Usa que m² − 3m = 2027 y olvida sumar 3(m + n)",
+        "$2030$": "Suma 3 en vez de 3(m + n)",
+        "$2045$": "Toma la suma de las raíces como 6"
+      },
+      "solucion": "Como $m$ es raíz, $m^2=3m+2027$. Entonces $m^2+3n=3(m+n)+2027=3\\cdot3+2027=2036$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 2.º de Bachillerato, problema 22"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "¿Cuánto vale $2027^2-2026^2+2025^2-2024^2+\\cdots+3^2-2^2+1^2$?",
+      "options": [
+        "$2055378$",
+        "$4110756$",
+        "$2027$",
+        "$1013$"
+      ],
+      "correct_option": "$2055378$",
+      "difficulty": 1400,
+      "distractores": {
+        "$4110756$": "Olvida dividir entre 2 al sumar de 1 a 2027",
+        "$2027$": "Cree que cada par de términos vale 1",
+        "$1013$": "Cuenta solo el número de pares"
+      },
+      "solucion": "Cada par es $(2k+1)^2-(2k)^2=(2k+1)+2k$. Así la expresión es $2027+2026+\\cdots+2+1=\\frac{2027\\cdot2028}2=2055378$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "¿Cuál es el mayor número primo que divide a $2^{12}-1$?",
+      "options": [
+        "$13$",
+        "$7$",
+        "$31$",
+        "$5$"
+      ],
+      "correct_option": "$13$",
+      "difficulty": 1250,
+      "distractores": {
+        "$7$": "Factoriza solo 2⁶ − 1",
+        "$31$": "Confunde con 2⁵ − 1",
+        "$5$": "Factoriza solo 2⁴ − 1"
+      },
+      "solucion": "$2^{12}-1=(2^6-1)(2^6+1)=63\\cdot65=3^2\\cdot7\\cdot5\\cdot13$. El mayor primo es $13$.",
+      "fuente": "propia"
+    }
+  ]
+}
