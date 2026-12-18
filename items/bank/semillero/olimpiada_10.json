@@ -9090,6 +9090,356 @@
         "correct_option": "$4$"
     },
     {
+        "id": "OLI10-PR-4865b8caa3",
+        "content": "Un triángulo tiene área $48\\text{ cm}^2$, y la razón entre uno de sus lados y la altura correspondiente a ese lado es $2:3$. ¿Cuánto mide esa altura?",
+        "difficulty": 1100,
+        "topic": "Geometría",
+        "subtopic": "áreas y perímetros",
+        "options": [
+            "$12$ cm",
+            "$8$ cm",
+            "$6\\sqrt2$ cm",
+            "$4$ cm"
+        ],
+        "correct_option": "$12$ cm"
+    },
+    {
+        "id": "OLI10-PR-35c2abc450",
+        "content": "Los lados de un rombo miden $29$ cm, y una de sus diagonales mide $2$ cm más que la otra. ¿Cuál es el área del rombo?",
+        "difficulty": 1450,
+        "topic": "Geometría",
+        "subtopic": "áreas y perímetros",
+        "options": [
+            "$840\\text{ cm}^2$",
+            "$420\\text{ cm}^2$",
+            "$1680\\text{ cm}^2$",
+            "$841\\text{ cm}^2$"
+        ],
+        "correct_option": "$840\\text{ cm}^2$"
+    },
+    {
+        "id": "OLI10-PR-8f98cf4349",
+        "content": "Un cuadrado de área $64\\text{ cm}^2$ se corta con una línea recta paralela a un lado en dos rectángulos. Uno de ellos tiene perímetro $20$ cm. ¿Cuál es el perímetro del otro?",
+        "difficulty": 1050,
+        "topic": "Geometría",
+        "subtopic": "áreas y perímetros",
+        "options": [
+            "$28$ cm",
+            "$12$ cm",
+            "$44$ cm",
+            "$24$ cm"
+        ],
+        "correct_option": "$28$ cm"
+    },
+    {
+        "id": "OLI10-PR-7cd53029d2",
+        "content": "¿Cuántos triángulos isósceles que no son equiláteros tienen lados de longitud entera y perímetro $40$?",
+        "difficulty": 1400,
+        "topic": "Geometría",
+        "subtopic": "áreas y perímetros",
+        "options": [
+            "$9$",
+            "$19$",
+            "$10$",
+            "$8$"
+        ],
+        "correct_option": "$9$"
+    },
+    {
+        "id": "OLI10-PR-98b9225a95",
+        "content": "Un triángulo rectángulo tiene hipotenusa $10$ y sus catetos suman $14$. ¿Cuál es su área?",
+        "difficulty": 1250,
+        "topic": "Geometría",
+        "subtopic": "áreas y perímetros",
+        "options": [
+            "$24$",
+            "$48$",
+            "$\\dfrac{49}2$",
+            "$49$"
+        ],
+        "correct_option": "$24$"
+    },
+    {
+        "id": "OLI10-PR-a9d56e0d83",
+        "content": "En el trapecio $PQRS$, con $PQ$ paralelo a $SR$, las diagonales se cortan en $T$. Los triángulos $PQT$ y $RST$ tienen áreas $16$ y $49$. ¿Cuál es el área del triángulo $QRT$?",
+        "difficulty": 1450,
+        "topic": "Geometría",
+        "subtopic": "semejanza y Tales",
+        "options": [
+            "$28$",
+            "$33$",
+            "$32{,}5$",
+            "$65$"
+        ],
+        "correct_option": "$28$"
+    },
+    {
+        "id": "OLI10-PR-db878806f7",
+        "content": "En el triángulo $ABC$, los puntos $D$, $E$ y $F$ cumplen: $D$ es el punto medio de $FC$, $E$ es el punto medio de $AD$ y $F$ es el punto medio de $BE$. Si el triángulo $DEF$ tiene área $3$, ¿cuál es el área de $ABC$?",
+        "difficulty": 1600,
+        "topic": "Geometría",
+        "subtopic": "semejanza y Tales",
+        "options": [
+            "$21$",
+            "$12$",
+            "$24$",
+            "$18$"
+        ],
+        "correct_option": "$21$"
+    },
+    {
+        "id": "OLI10-PR-993bb54146",
+        "content": "Dos triángulos semejantes tienen perímetros $12$ y $18$. Si el pequeño tiene área $20$, ¿cuál es el área del grande?",
+        "difficulty": 1100,
+        "topic": "Geometría",
+        "subtopic": "semejanza y Tales",
+        "options": [
+            "$45$",
+            "$30$",
+            "$40$",
+            "$67{,}5$"
+        ],
+        "correct_option": "$45$"
+    },
+    {
+        "id": "OLI10-PR-06a7eb3085",
+        "content": "En el triángulo $ABC$, una recta paralela a $BC$ corta a $AB$ en $D$ y a $AC$ en $E$, con $AD:DB=2:3$. Si el triángulo $ADE$ tiene área $8$, ¿cuál es el área del trapecio $DBCE$?",
+        "difficulty": 1400,
+        "topic": "Geometría",
+        "subtopic": "semejanza y Tales",
+        "options": [
+            "$42$",
+            "$12$",
+            "$50$",
+            "$20$"
+        ],
+        "correct_option": "$42$"
+    },
+    {
+        "id": "OLI10-PR-7360d19fe9",
+        "content": "Los lados de un triángulo miden $13$, $14$ y $15$. Se inscribe en él un cuadrado con un lado sobre el lado de $14$ y los otros dos vértices sobre los otros dos lados. ¿Cuánto mide el lado del cuadrado?",
+        "difficulty": 1600,
+        "topic": "Geometría",
+        "subtopic": "semejanza y Tales",
+        "options": [
+            "$\\dfrac{84}{13}$",
+            "$6$",
+            "$7$",
+            "$\\dfrac{84}{11}$"
+        ],
+        "correct_option": "$\\dfrac{84}{13}$"
+    },
+    {
+        "id": "OLI10-PR-c6739ad656",
+        "content": "En una circunferencia, un ángulo inscrito y un ángulo central abarcan el mismo arco, y entre los dos suman $141^\\circ$. ¿Cuánto mide el ángulo central?",
+        "difficulty": 1100,
+        "topic": "Geometría",
+        "subtopic": "ángulos en la circunferencia",
+        "options": [
+            "$94^\\circ$",
+            "$47^\\circ$",
+            "$70{,}5^\\circ$",
+            "$282^\\circ$"
+        ],
+        "correct_option": "$94^\\circ$"
+    },
+    {
+        "id": "OLI10-PR-a0394b1ef8",
+        "content": "El lado $AB$ de un triángulo $ABC$ es un diámetro de la circunferencia que pasa por sus tres vértices, y $\\angle A=35^\\circ$. ¿Cuánto mide $\\angle B$?",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "subtopic": "ángulos en la circunferencia",
+        "options": [
+            "$55^\\circ$",
+            "$35^\\circ$",
+            "$145^\\circ$",
+            "$70^\\circ$"
+        ],
+        "correct_option": "$55^\\circ$"
+    },
+    {
+        "id": "OLI10-PR-0e1fa7dda8",
+        "content": "Los vértices $A_1,A_2,\\dots,A_{10}$ de un decágono regular están en una circunferencia, en ese orden. ¿Cuánto mide el ángulo $A_3A_1A_6$?",
+        "difficulty": 1400,
+        "topic": "Geometría",
+        "subtopic": "ángulos en la circunferencia",
+        "options": [
+            "$54^\\circ$",
+            "$108^\\circ$",
+            "$36^\\circ$",
+            "$72^\\circ$"
+        ],
+        "correct_option": "$54^\\circ$"
+    },
+    {
+        "id": "OLI10-PR-dde97ce0df",
+        "content": "En una circunferencia de centro $O$, la cuerda $AB$ cumple $\\angle AOB=110^\\circ$. ¿Qué ángulo agudo forma la cuerda $AB$ con la recta tangente a la circunferencia en $A$?",
+        "difficulty": 1250,
+        "topic": "Geometría",
+        "subtopic": "ángulos en la circunferencia",
+        "options": [
+            "$55^\\circ$",
+            "$110^\\circ$",
+            "$35^\\circ$",
+            "$70^\\circ$"
+        ],
+        "correct_option": "$55^\\circ$"
+    },
+    {
+        "id": "OLI10-PR-21bb5b554b",
+        "content": "Desde un punto $P$ exterior a una circunferencia se trazan dos rectas secantes. Los arcos que quedan entre ellas miden $120^\\circ$ (el más lejano a $P$) y $40^\\circ$ (el más cercano). ¿Cuánto mide el ángulo en $P$?",
+        "difficulty": 1400,
+        "topic": "Geometría",
+        "subtopic": "ángulos en la circunferencia",
+        "options": [
+            "$40^\\circ$",
+            "$80^\\circ$",
+            "$60^\\circ$",
+            "$20^\\circ$"
+        ],
+        "correct_option": "$40^\\circ$"
+    },
+    {
+        "id": "OLI10-PR-6a0cf1db8b",
+        "content": "En el triángulo $ABC$, $AB=7$, $AC=5$ y $BC=8$. ¿Cuánto mide la mediana trazada desde $A$?",
+        "difficulty": 1450,
+        "topic": "Geometría",
+        "subtopic": "trigonometría aplicada",
+        "options": [
+            "$\\sqrt{21}$",
+            "$\\sqrt{37}$",
+            "$4$",
+            "$6$"
+        ],
+        "correct_option": "$\\sqrt{21}$"
+    },
+    {
+        "id": "OLI10-PR-4b4fd318b7",
+        "content": "Dos lados de un triángulo miden $7$ y $8$, y el ángulo entre ellos es de $60^\\circ$. ¿Cuánto mide el tercer lado?",
+        "difficulty": 1300,
+        "topic": "Geometría",
+        "subtopic": "trigonometría aplicada",
+        "options": [
+            "$\\sqrt{57}$",
+            "$\\sqrt{113}$",
+            "$13$",
+            "$8$"
+        ],
+        "correct_option": "$\\sqrt{57}$"
+    },
+    {
+        "id": "OLI10-PR-67dcf0ac81",
+        "content": "Dos lados de un triángulo miden $6$ y $10$, y el ángulo entre ellos es de $30^\\circ$. ¿Cuál es el área del triángulo?",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "subtopic": "trigonometría aplicada",
+        "options": [
+            "$15$",
+            "$30$",
+            "$15\\sqrt3$",
+            "$60$"
+        ],
+        "correct_option": "$15$"
+    },
+    {
+        "id": "OLI10-PR-ee48c5c7a8",
+        "content": "Un poste de $12$ m proyecta una sombra de $4\\sqrt3$ m. ¿Qué ángulo forman los rayos del sol con el suelo?",
+        "difficulty": 1100,
+        "topic": "Geometría",
+        "subtopic": "trigonometría aplicada",
+        "options": [
+            "$60^\\circ$",
+            "$30^\\circ$",
+            "$45^\\circ$",
+            "$70^\\circ$"
+        ],
+        "correct_option": "$60^\\circ$"
+    },
+    {
+        "id": "OLI10-PR-9b1f79803d",
+        "content": "Los ángulos de un triángulo están en razón $1:2:3$ y su lado más corto mide $7$. ¿Cuánto mide el lado más largo?",
+        "difficulty": 1200,
+        "topic": "Geometría",
+        "subtopic": "trigonometría aplicada",
+        "options": [
+            "$14$",
+            "$21$",
+            "$7\\sqrt3$",
+            "$7\\sqrt2$"
+        ],
+        "correct_option": "$14$"
+    },
+    {
+        "id": "OLI10-PR-4063334961",
+        "content": "¿Cuál es el radio de la circunferencia $x^2+y^2-6x+8y=0$?",
+        "difficulty": 1100,
+        "topic": "Geometría",
+        "subtopic": "geometría analítica y cónicas",
+        "options": [
+            "$5$",
+            "$25$",
+            "$7$",
+            "$1$"
+        ],
+        "correct_option": "$5$"
+    },
+    {
+        "id": "OLI10-PR-d914474afa",
+        "content": "¿Cuál es el área del triángulo de vértices $(0,0)$, $(6,2)$ y $(2,5)$?",
+        "difficulty": 1200,
+        "topic": "Geometría",
+        "subtopic": "geometría analítica y cónicas",
+        "options": [
+            "$13$",
+            "$26$",
+            "$15$",
+            "$17$"
+        ],
+        "correct_option": "$13$"
+    },
+    {
+        "id": "OLI10-PR-8dda6e2111",
+        "content": "La recta perpendicular a $y=2x+1$ que pasa por $(4,1)$ corta al eje $y$ en el punto $(0,b)$. ¿Cuánto vale $b$?",
+        "difficulty": 1200,
+        "topic": "Geometría",
+        "subtopic": "geometría analítica y cónicas",
+        "options": [
+            "$3$",
+            "$-7$",
+            "$-1$",
+            "$9$"
+        ],
+        "correct_option": "$3$"
+    },
+    {
+        "id": "OLI10-PR-57b37b575d",
+        "content": "¿Cuál es la distancia del punto $(2,7)$ a la recta $3x-4y+2=0$?",
+        "difficulty": 1400,
+        "topic": "Geometría",
+        "subtopic": "geometría analítica y cónicas",
+        "options": [
+            "$4$",
+            "$20$",
+            "$\\dfrac{20}{7}$",
+            "$\\dfrac{36}{5}$"
+        ],
+        "correct_option": "$4$"
+    },
+    {
+        "id": "OLI10-PR-82bf7cb123",
+        "content": "¿Cuántos puntos de coordenadas enteras $(x,y)$ cumplen $x^2+y^2<10$?",
+        "difficulty": 1450,
+        "topic": "Geometría",
+        "subtopic": "geometría analítica y cónicas",
+        "options": [
+            "$29$",
+            "$37$",
+            "$25$",
+            "$27$"
+        ],
+        "correct_option": "$29$"
+    },
+    {
         "id": "OLI10-PR-7261c3aca3",
         "content": "En una isla, los caballeros siempre dicen la verdad y los mentirosos siempre mienten. A dice: «B es mentiroso». B dice: «A y yo somos del mismo tipo». ¿Qué son A y B?",
         "difficulty": 1200,
