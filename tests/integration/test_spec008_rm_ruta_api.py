@@ -50,8 +50,8 @@ def _route(client, repo, user, course_id):
 
 def test_spec008_rm_the_map_carries_the_route(repo, client, routed_course):
     """FR-094, US21-AS1, US21-AS4: the steps the course has live items of, in the map's order and
-    by unit, with the entry lessons of its topics and no map id shown; the first is current and
-    nothing is locked; a course without a route carries none."""
+    by unit, with the entry lessons of its topics and no map id shown; the first is current, the
+    first of each unit open and the rest locked (FR-117); a course without a route carries none."""
     course_id, _ = routed_course
     student = make_student(repo)
     enroll(repo, student, course_id)
@@ -64,7 +64,7 @@ def test_spec008_rm_the_map_carries_the_route(repo, client, routed_course):
         ("lesson", "", "N3"),
         ("subtopic", "continuidad", "N3"),
     ]
-    assert [s["state"] for s in route] == ["current"] + ["available"] * 4
+    assert [s["state"] for s in route] == ["current", "blocked", "blocked", "available", "blocked"]
     assert route[0]["lesson"]["id"] == "C11.R0" and route[0]["lesson"]["kind"] == "lesson"
     assert route[2]["title"] == "Intervalos" and route[2]["item_count"] == 5
     assert route[2]["prerequisites"] == ["Sistemas numéricos"]
@@ -100,7 +100,7 @@ def test_spec008_rm_answers_complete_a_step(repo, client, routed_course):
 
     answer(repo, student, sistemas[0], correct=True)
     route = _route(client, repo, student, course_id)
-    assert [s["state"] for s in route[:3]] == ["current", "available", "available"]
+    assert [s["state"] for s in route[:3]] == ["current", "blocked", "blocked"]
     assert route[1]["answers"] == 1 and route[1]["correct"] == 1
 
     for n, correct in enumerate([True, True, False, True]):
@@ -123,7 +123,7 @@ def test_spec008_rm_a_lesson_marked_read_completes_its_step(repo, client, routed
         assert res.status_code == 204, res.text
     route = _route(client, repo, student, course_id)
     assert [s["state"] for s in route[:2]] == ["completed", "current"]
-    assert route[3]["state"] == "available"  # the other lesson is not read
+    assert route[3]["state"] == "available"  # the other lesson is not read: first of its unit
 
     teacher = make_teacher(repo)
     sql(repo, "UPDATE users SET approved = 1 WHERE id = ?", (teacher,))
@@ -139,10 +139,12 @@ def test_spec008_rm_a_lesson_marked_read_completes_its_step(repo, client, routed
 
 def test_spec008_rm_practice_narrows_to_a_subtopic(repo, client, routed_course):
     """FR-095, US21-AS3: practice of a step serves only its subtopic; the answer moves the
-    topic's rating as before."""
+    topic's rating as before. The step must be open (FR-117): its unit's lesson is read first."""
     course_id, items = routed_course
     student = make_student(repo)
     enroll(repo, student, course_id)
+    lesson = f"/api/student/lecciones/{course_id}/C11.R0/leida"
+    assert client.post(lesson, headers=headers_for(repo, student)).status_code == 204
     sistemas = set(items[_REALES][5:])
     served = set()
     for _ in range(8):
@@ -166,3 +168,48 @@ def test_spec008_rm_practice_narrows_to_a_subtopic(repo, client, routed_course):
         json={"course_id": course_id, "topic": _REALES, "subtopic": "inecuaciones"},
     )
     assert res.json()["item"]["id"] in set(items[_REALES])
+
+
+def test_spec008_eu_a_locked_step_is_refused(repo, client, routed_course):
+    """FR-118, US24-AS3: practice of a locked subtopic and a locked entry lesson are 403 for the
+    student; once the step before it is done the same request is served; a teacher's preview
+    opens every lesson."""
+    course_id, items = routed_course
+    student = make_student(repo)
+    enroll(repo, student, course_id)
+    practise = {"course_id": course_id, "topic": _REALES, "subtopic": "sistemas numéricos"}
+    res = client.post(
+        "/api/student/next-question", headers=headers_for(repo, student), json=practise
+    )
+    assert res.status_code == 403 and "anterior" in res.json()["detail"]
+
+    lesson = f"/api/student/lecciones/{course_id}/C11.R0"
+    assert client.get(lesson, headers=headers_for(repo, student)).status_code == 200
+    assert client.post(lesson + "/leida", headers=headers_for(repo, student)).status_code == 204
+    res = client.post(
+        "/api/student/next-question", headers=headers_for(repo, student), json=practise
+    )
+    assert res.status_code == 200, res.text
+
+    # a lesson after a subtopic of its unit: «La derivada», then «Aplicaciones»
+    deriv, by_topic = make_course(
+        repo, ["La derivada", "Aplicaciones de la derivada"], items_per_topic=2
+    )
+    for topic, subtopic in (
+        ("La derivada", "tasa media e instantánea"),
+        ("Aplicaciones de la derivada", "crecimiento y concavidad"),
+    ):
+        for item_id in by_topic[topic]:
+            sql(repo, "UPDATE items SET subtopic = ? WHERE id = ?", (subtopic, item_id))
+    ruta.ROUTE_COURSES[deriv] = "precalculo_calculo"
+    try:
+        enroll(repo, student, deriv)
+        locked = f"/api/student/lecciones/{deriv}/C11.P0"
+        assert client.get(locked, headers=headers_for(repo, student)).status_code == 403
+        assert client.post(locked + "/leida", headers=headers_for(repo, student)).status_code == 403
+        teacher = make_teacher(repo)
+        sql(repo, "UPDATE users SET approved = 1 WHERE id = ?", (teacher,))
+        make_group(repo, teacher, deriv)
+        assert client.get(locked, headers=headers_for(repo, teacher)).status_code == 200
+    finally:
+        ruta.ROUTE_COURSES.pop(deriv, None)

@@ -3,9 +3,11 @@
  * ==========================================================================================
  * El mismo sendero de piedras que el mapa de 8.° (CourseMap.css), pero sus nodos son los pasos
  * del mapa de contenido: un subtema o una lección de entrada, en el orden del mapa, con un
- * cartel por unidad (N1 … N4). Nada se bloquea: la ruta marca el siguiente paso («¡Aquí!») y la
- * hoja de cada paso nombra sus prerrequisitos como consejo. Un subtema abre su hoja (objetivo,
- * respuestas, «Practicar», «Leer la ficha»); una lección abre su pantalla.
+ * cartel por unidad (N1 … N4). Dentro de una unidad, cada paso se abre cuando se completa el
+ * anterior (spec 008 FR-117; el servidor manda `blocked`); la ruta marca el siguiente paso
+ * («¡Aquí!») y la hoja de cada paso nombra sus prerrequisitos como consejo. Un subtema abre su
+ * hoja (objetivo, respuestas, «Practicar», «Leer la ficha»); una lección abre su pantalla. El
+ * cartel de una unidad abre su escena (UnitScene.tsx, FR-119).
  */
 
 import { useEffect, useMemo, useState } from "react";
@@ -17,6 +19,7 @@ import type { RouteStep } from "../../api/student";
 import { usePracticeStore } from "../../stores/practiceStore";
 import { MapBands } from "./MapBands";
 import { mapBands, routeUnitBackground } from "./mapBackgrounds";
+import { UnitScene } from "./UnitScene";
 
 // geometría del lienzo: la misma que CourseMap (el PNG del camino se calza con GAP)
 const MAP_W = 402;
@@ -81,6 +84,20 @@ const Bolt = () => (
   </svg>
 );
 
+const Lock = () => (
+  <svg
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    strokeWidth={2.2}
+    strokeLinecap="round"
+    strokeLinejoin="round"
+  >
+    <rect x="5" y="11" width="14" height="10" rx="2" />
+    <path d="M8 11V8a4 4 0 0 1 8 0v3" />
+  </svg>
+);
+
 export function RouteMap({
   steps,
   courseId,
@@ -94,14 +111,22 @@ export function RouteMap({
   const navigate = useNavigate();
   const startSession = usePracticeStore((s) => s.startSession);
   const [open, setOpen] = useState<RouteStep | null>(null);
+  // La escena abierta: la unidad (N1 … N4), su número en la ruta y su título.
+  const [scene, setScene] = useState<{ unit: string; n: number; title: string } | null>(
+    null,
+  );
 
-  // Escape cierra la hoja.
+  // Escape cierra la hoja o la escena.
   useEffect(() => {
-    if (!open) return;
-    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(null);
+    if (!open && !scene) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== "Escape") return;
+      setOpen(null);
+      setScene(null);
+    };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [open]);
+  }, [open, scene]);
 
   const { slots, height, bands, segments } = useMemo(() => {
     const out: Slot[] = [];
@@ -162,6 +187,8 @@ export function RouteMap({
   }, [steps, courseId]);
 
   const openStep = (step: RouteStep) => {
+    if (step.state === "blocked") return; // FR-117: se abre al completar el anterior
+    setScene(null);
     if (step.kind === "lesson" && step.lesson) {
       navigate(
         `/student/course/${courseId}/leccion/${encodeURIComponent(step.lesson.id)}`,
@@ -208,16 +235,21 @@ export function RouteMap({
           <div className="map-nodes">
             {slots.map((slot) =>
               slot.kind === "unit" ? (
-                <div
+                <button
                   key={"u" + slot.unit}
                   className="lm-unit"
                   style={{ top: slot.y }}
+                  onClick={() =>
+                    setScene({ unit: slot.unit, n: slot.n, title: slot.title })
+                  }
+                  aria-label={t("courseMap.route.sceneAria", { n: slot.n })}
                 >
                   <span className="lm-unit-k">
                     {t("courseMap.route.unit", { n: slot.n })}
                   </span>
                   <span className="lm-unit-t">{slot.title}</span>
-                </div>
+                  <span className="lm-unit-cta">{t("courseMap.route.seeScene")}</span>
+                </button>
               ) : (
                 <div
                   key={slot.step.step_id}
@@ -227,6 +259,7 @@ export function RouteMap({
                   <button
                     className={`node ${slot.step.state}${slot.step.kind === "lesson" ? " lesson" : ""}`}
                     onClick={() => openStep(slot.step)}
+                    disabled={slot.step.state === "blocked"}
                     aria-label={`${slot.step.title}: ${t(`courseMap.state.${slot.step.state}`)}`}
                     title={slot.step.title}
                   >
@@ -234,6 +267,10 @@ export function RouteMap({
                       {slot.step.state === "completed" ? (
                         <span className="glyph">
                           <Check />
+                        </span>
+                      ) : slot.step.state === "blocked" ? (
+                        <span className="glyph">
+                          <Lock />
                         </span>
                       ) : slot.step.state === "current" ||
                         slot.step.kind === "lesson" ? (
@@ -269,6 +306,35 @@ export function RouteMap({
       {createPortal(
         <div className="lue-map lm-sheet-layer">
           <AnimatePresence>
+            {scene && (
+              <motion.div
+                className="lm-sheet-scrim"
+                onClick={() => setScene(null)}
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                exit={{ opacity: 0 }}
+              >
+                <motion.section
+                  className="lm-sheet lm-scene"
+                  role="dialog"
+                  aria-modal="true"
+                  aria-label={t("courseMap.route.sceneAria", { n: scene.n })}
+                  onClick={(e) => e.stopPropagation()}
+                  initial={{ y: 40, opacity: 0 }}
+                  animate={{ y: 0, opacity: 1 }}
+                  exit={{ y: 40, opacity: 0 }}
+                  transition={{ type: "spring", stiffness: 420, damping: 34 }}
+                >
+                  <UnitScene
+                    n={scene.n}
+                    title={scene.title}
+                    steps={steps.filter((s) => s.unit === scene.unit)}
+                    onOpen={openStep}
+                    onClose={() => setScene(null)}
+                  />
+                </motion.section>
+              </motion.div>
+            )}
             {open && (
               <motion.div
                 className="lm-sheet-scrim"

@@ -241,6 +241,11 @@ html.light .lue-map .lm-stage::before { background-image: url("/mapa/m-g-claro.w
 }
 .lue-map .lm-unit-k { display: block; font-family: var(--font-pixel); font-size: 8px; letter-spacing: .04em; color: var(--accent-2); margin-bottom: 6px; }
 .lue-map .lm-unit-t { display: block; font-family: var(--font-display); font-weight: 700; font-size: 15px; line-height: 1.2; text-wrap: balance; }
+/* Spec 008 FR-119: el cartel es un botón que abre la escena de la unidad. */
+.lue-map button.lm-unit { font: inherit; color: var(--text); cursor: pointer; }
+.lue-map button.lm-unit:hover { border-color: var(--accent-2); }
+.lue-map button.lm-unit:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 3px; }
+.lue-map .lm-unit-cta { display: block; margin-top: 6px; font-size: 12px; font-weight: 600; color: var(--accent-2); }
 .lue-map .here-tag {
   display: inline-block; margin-bottom: 6px; padding: 5px 8px; border-radius: 7px;
   font-family: var(--font-pixel); font-size: 8px; letter-spacing: .02em; color: #fff;
@@ -288,3 +293,42 @@ html.light .lue-map .lm-stage::before { background-image: url("/mapa/m-g-claro.w
 @media (max-width: 700px) {
   .lue-map .lm-prog { display: none; }
 }
+
+/* ============================================================ ESCENA DE UNA UNIDAD
+   Spec 008 FR-119 (UnitScene.tsx): una tarjeta por paso, en el orden del mapa. Un paso
+   bloqueado muestra su mismo dibujo apagado, con candado: el color es la recompensa. */
+.lue-map .lm-scene { width: min(720px, 100%); }
+.lue-map .lm-scene .lm-scene-progress { margin-top: -6px; font-size: 13px; color: var(--mute); }
+.lue-map .lm-scene-grid {
+  list-style: none; margin: 16px 0 0; padding: 0;
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px;
+}
+@media (min-width: 560px) { .lue-map .lm-scene-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.lue-map .lm-scene-card {
+  display: flex; flex-direction: column; width: 100%; height: 100%; padding: 0; overflow: hidden;
+  border-radius: 12px; border: 1px solid var(--border); background: var(--surface-2);
+  color: var(--text); font: inherit; text-align: left; cursor: pointer;
+}
+.lue-map .lm-scene-card:hover:not(:disabled) { border-color: var(--accent-2); }
+.lue-map .lm-scene-card:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 2px; }
+.lue-map .lm-scene-card.current { border-color: var(--accent); }
+.lue-map .lm-scene-card.completed { border-color: color-mix(in srgb, var(--accent-2) 55%, var(--border)); }
+.lue-map .lm-scene-card.blocked { cursor: not-allowed; }
+.lue-map .lm-scene-art {
+  position: relative; display: block; aspect-ratio: 3 / 2;
+  background: color-mix(in srgb, var(--surface) 70%, var(--border));
+}
+.lue-map .lm-scene-art img { display: block; width: 100%; height: 100%; object-fit: cover; image-rendering: pixelated; }
+.lue-map .lm-scene-card.blocked .lm-scene-art img { filter: grayscale(1) brightness(.55); }
+.lue-map .lm-scene-lock {
+  position: absolute; inset: 0; display: grid; place-items: center; color: var(--text);
+}
+.lue-map .lm-scene-lock svg {
+  width: 30px; height: 30px; padding: 7px; border-radius: 50%;
+  background: color-mix(in srgb, var(--surface) 80%, transparent);
+}
+.lue-map .lm-scene-cap { display: flex; flex-direction: column; gap: 3px; padding: 9px 10px 11px; }
+.lue-map .lm-scene-k { font-size: 11px; font-weight: 600; color: var(--accent-2); }
+.lue-map .lm-scene-card.blocked .lm-scene-k { color: var(--mute); }
+.lue-map .lm-scene-t { font-family: var(--font-display); font-weight: 700; font-size: 14px; line-height: 1.25; }
+.lue-map .lm-scene-hint { font-size: 11.5px; line-height: 1.35; color: var(--mute); }

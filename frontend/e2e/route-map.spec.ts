@@ -4,8 +4,9 @@ import { injectAuth, mockStudentApi } from "./helpers/auth";
 
 /**
  * Spec 008 delivery RM (FR-096): the 10.° and 11.° courses walk the content map's route on the
- * trail — a banner per unit, a step per subtopic or entry lesson, nothing locked — and a subtopic
- * step opens a sheet whose «Practicar» asks practice for that subtopic.
+ * trail — a banner per unit, a step per subtopic or entry lesson — and a subtopic step opens a
+ * sheet whose «Practicar» asks practice for that subtopic. Delivery EU (FR-117, FR-119): a step the
+ * server sends `blocked` cannot be opened, and a unit's banner opens its scene.
  */
 const json = (page: Page, url: string, body: unknown) =>
   page.route(url, (route) => route.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify(body) }));
@@ -116,6 +117,51 @@ test.describe("Mapa de 10.° y 11.° — la ruta del mapa de contenido", () => {
       topic: "Funciones",
       subtopic: "coordenadas polares",
     });
+  });
+
+  test("el cartel abre la escena de la unidad y un paso bloqueado no se abre (spec 008 FR-117, FR-119)", async ({ page }) => {
+    await mockStudentApi(page);
+    await json(page, "**/api/student/map/*", {
+      course_id: "precalculo_calculo",
+      course_name: "Precálculo y cálculo",
+      diagnostic_done: true,
+      nodes: [],
+      route: [
+        ROUTE[0],
+        ROUTE[1],
+        step({
+          step_id: "C11.R3",
+          title: "Valor absoluto",
+          subtopic: "valor absoluto",
+          objective: "Resuelve ecuaciones con valor absoluto",
+          state: "blocked",
+        }),
+      ],
+    });
+    await injectAuth(page);
+    await page.goto("/student/course/precalculo_calculo/map");
+
+    const trail = page.locator(".map-nodes");
+    const locked = trail.locator('button.node[title="Valor absoluto"]');
+    await expect(locked).toHaveClass(/blocked/);
+    await expect(locked).toBeDisabled();
+    await expect(page.locator(".lm-route-note")).toContainText("se abre cuando completas el anterior");
+
+    // the banner opens the unit's scene: one card per step, in order, the lesson with its picture
+    await page.locator("button.lm-unit").first().click();
+    const scene = page.getByRole("dialog", { name: "Escena de la unidad 1" });
+    await expect(scene).toContainText("1 de 3 pasos");
+    const cards = scene.locator(".lm-scene-card");
+    await expect(cards).toHaveCount(3);
+    await expect(cards.nth(0).locator("img")).toHaveAttribute("src", "/leccion/09-pc11/c11-r0-baul-katia.webp");
+    await expect(cards.nth(2)).toBeDisabled();
+    await expect(cards.nth(2)).toContainText("Se abre al completar «Intervalos».");
+    await expect(cards.nth(2).locator(".lm-scene-lock")).toBeVisible();
+
+    // an open card opens what its trail node opens
+    await cards.nth(1).click();
+    const sheet = page.getByRole("dialog", { name: "Detalle del paso" });
+    await expect(sheet).toContainText("Escribe y opera conjuntos como intervalos");
   });
 
   test("«Terminé la lección» marca la lección leída y vuelve al mapa (spec 008 FR-097)", async ({ page }) => {
