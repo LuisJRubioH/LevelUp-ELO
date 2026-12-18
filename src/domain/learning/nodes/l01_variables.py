@@ -226,6 +226,8 @@ CONTENT = {
             ),
             "latex": r"2c \ne \text{«dos copistas»}",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/05-alg-n1-kemet/l01-trampa-etiqueta.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"c=\text{«copista»}\quad\text{en vez de}\quad c=\text{cuántos copistas}",
             "error_note": (

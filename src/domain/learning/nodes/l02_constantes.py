@@ -216,6 +216,8 @@ CONTENT = {
             ),
             "latex": r"2\pi r",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/05-alg-n1-kemet/l02-trampa-pozo.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"\pi\ \text{es letra}\Rightarrow\pi\ \text{varía}",
             "error_note": (

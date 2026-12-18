@@ -211,6 +211,8 @@ CONTENT = {
             ),
             "latex": r"(8p+3)-(2p+3)",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/05-alg-n1-kemet/o02-trampa-huecos.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"(8p+3)-(2p+3)=6p+3",
             "error_note": (

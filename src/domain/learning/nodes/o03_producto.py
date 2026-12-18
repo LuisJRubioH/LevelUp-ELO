@@ -211,6 +211,8 @@ CONTENT = {
             ),
             "latex": r"x^{2}\cdot x^{3}",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/05-alg-n1-kemet/o03-trampa-acopio.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"x^{2}\cdot x^{3}=x^{6}",
             "error_note": (

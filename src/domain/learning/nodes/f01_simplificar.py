@@ -226,6 +226,8 @@ CONTENT = {
             ),
             "latex": r"\dfrac{x+4}{x}=4",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/05-alg-n1-kemet/f01-trampa-mojon.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"\dfrac{\cancel{x}+4}{\cancel{x}}\ \text{no está permitido}",
             "error_note": (

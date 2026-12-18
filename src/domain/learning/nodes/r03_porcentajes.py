@@ -212,6 +212,8 @@ CONTENT = {
             ),
             "latex": r"100\xrightarrow{+20\%}\;\xrightarrow{-20\%}",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/05-alg-n1-kemet/r03-trampa-pila.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"+20\%-20\%=0\%",
             "error_note": (

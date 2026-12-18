@@ -233,6 +233,8 @@ CONTENT = {
             "statement": ("Vuelve la remesa de la apertura. El mozo anota $x^{3}+1$ así:"),
             "latex": r"x^{3}+1",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/07-alg-n3-caravana/g04-trampa-arqueo.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"x^{3}+1=(x+1)^{3}",
             "error_note": (

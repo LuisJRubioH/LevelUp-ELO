@@ -226,6 +226,8 @@ CONTENT = {
             ),
             "latex": r"(x+3)^{3}",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/06-alg-n2-troqueles/p03-trampa-capas.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"(x+3)^{3}=x^{3}+27",
             "error_note": (

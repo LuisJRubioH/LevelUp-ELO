@@ -125,8 +125,9 @@ Cada uno tiene su test en
   `confidence: "fija"`): el estudiante busca el error y lo revela con un botón.
   `confidence_prompt` y `confidence` siguen en el contenido, sin uso.
   La trampa puede llevar `image` (ruta en `frontend/public/leccion/…`, WebP): la tarjeta la
-  muestra cuadrada sobre el enunciado. Sin `image` no muestra nada en su lugar. Las de Kemet y
-  Bagdad se piden al constructor (prompts en `Implementacion/image-prompts/05-…` y `06-…`).
+  muestra cuadrada sobre el enunciado. Sin `image` no muestra nada en su lugar. Las 25 salas de
+  Kemet y Bagdad la tienen desde el 2026-12-18 (encargo 14 del constructor, prompts en
+  `Implementacion/image-prompts/05-…` y `06-…`).
 - **Exactamente una `self_explanation` focal** por nodo.
 - **Toda práctica trae escalera** `hints.n1/n2/n3`, y sus respuestas son
   alcanzables (`test_eleven_block_practice_answers_are_reachable`).

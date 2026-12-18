@@ -222,6 +222,8 @@ CONTENT = {
             ),
             "latex": r"\dfrac{2}{3}\cdot\dfrac{3}{4}",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/05-alg-n1-kemet/f03-trampa-era.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"\dfrac{8}{12}+\dfrac{9}{12}=\dfrac{17}{12}",
             "error_note": (

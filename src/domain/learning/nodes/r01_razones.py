@@ -226,6 +226,8 @@ CONTENT = {
             ),
             "latex": r"3:5\ \to\ 5:7",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/05-alg-n1-kemet/r01-trampa-boceto.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"\dfrac{3}{5}=0{,}6\qquad \dfrac{5}{7}\approx 0{,}714",
             "error_note": (
