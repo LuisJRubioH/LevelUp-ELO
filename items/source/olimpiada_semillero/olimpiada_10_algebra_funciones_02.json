@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Un tanque de agua está lleno hasta las tres cuartas partes de su capacidad. Se sacan $210$ litros y queda lleno hasta las dos quintas partes. ¿Cuál es la capacidad del tanque?",
+      "options": [
+        "$600$ litros",
+        "$280$ litros",
+        "$350$ litros",
+        "$525$ litros"
+      ],
+      "correct_option": "$600$ litros",
+      "difficulty": 1050,
+      "distractores": {
+        "$280$ litros": "Divide 210 entre 3/4 sin restar las fracciones",
+        "$350$ litros": "Iguala 210 a tres quintos de la capacidad",
+        "$525$ litros": "Divide 210 entre 2/5 en vez de entre 7/20"
+      },
+      "solucion": "Se sacaron $\\frac34-\\frac25=\\frac{7}{20}$ de la capacidad. Si $\\frac{7}{20}C=210$, entonces $C=600$ litros.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 4.º de ESO, problema 2"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "$A$, $B$ y $C$ son dígitos distintos, con $A$ y $C$ distintos de $0$, y el triple del número de tres cifras $ABC$ es el número $CCC$. ¿Cuánto vale $A+B+C$?",
+      "options": [
+        "$14$",
+        "$15$",
+        "$12$",
+        "$18$"
+      ],
+      "correct_option": "$14$",
+      "difficulty": 1400,
+      "distractores": {
+        "$15$": "Toma C = 5 y supone que A + B vale 10",
+        "$12$": "Prueba C = 4, que no da un número de tres cifras distintas",
+        "$18$": "Suma las cifras de 555 en vez de las de 185"
+      },
+      "solucion": "$CCC=111C$, así que $3\\cdot ABC=111C$ y $ABC=37C$. Como $ABC$ termina en $C$, $37C$ debe terminar en $C$: eso pasa con $C=5$, y $37\\cdot5=185$ tiene cifras distintas. Entonces $A+B+C=1+8+5=14$.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 4.º de ESO, problema 22"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "¿Cuántos números de dos cifras aumentan en $45$ cuando se invierte el orden de sus cifras?",
+      "options": [
+        "$4$",
+        "$5$",
+        "$9$",
+        "$1$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1200,
+      "distractores": {
+        "$5$": "Cuenta también el 05, que no tiene dos cifras",
+        "$9$": "Cuenta los números cuya diferencia de cifras es 5 en cualquier orden",
+        "$1$": "Encuentra solo el 16 y se detiene"
+      },
+      "solucion": "Si el número es $10a+b$, al invertirlo queda $10b+a$, y la diferencia es $9(b-a)=45$, así que $b=a+5$. Con $a$ de $1$ a $4$ salen $16$, $27$, $38$ y $49$: son $4$.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 4.º de ESO, problema 19"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Andrés es el mayor de un grupo de $6$ niños. La edad media de los otros $5$ es de $5$ años, y Andrés tiene $10$ años más que la edad media de los $6$. ¿Cuántos años tiene Andrés?",
+      "options": [
+        "$17$",
+        "$15$",
+        "$16$",
+        "$12$"
+      ],
+      "correct_option": "$17$",
+      "difficulty": 1150,
+      "distractores": {
+        "$15$": "Suma 10 a la media de los otros cinco",
+        "$16$": "Divide entre 5 en vez de entre 6",
+        "$12$": "Olvida incluir a Andrés en la media del grupo"
+      },
+      "solucion": "Si Andrés tiene $x$ años, la media de los seis es $\\frac{25+x}{6}$. Entonces $x=\\frac{25+x}6+10$, es decir $6x=25+x+60$, y $x=17$.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 4.º de ESO, problema 30"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Una herencia se reparte entre varias personas. Una recibe la cuarta parte y otra recibe los cuatro quinceavos. La segunda recibe $2000$ pesos más que la primera. ¿Cuánto vale la herencia completa?",
+      "options": [
+        "$120\\,000$ pesos",
+        "$60\\,000$ pesos",
+        "$30\\,000$ pesos",
+        "$8000$ pesos"
+      ],
+      "correct_option": "$120\\,000$ pesos",
+      "difficulty": 1250,
+      "distractores": {
+        "$60\\,000$ pesos": "Resta mal las fracciones y obtiene 1/30",
+        "$30\\,000$ pesos": "Divide 2000 entre 1/15",
+        "$8000$ pesos": "Multiplica 2000 por la cuarta parte inversa"
+      },
+      "solucion": "La diferencia de las partes es $\\frac4{15}-\\frac14=\\frac{16-15}{60}=\\frac1{60}$ de la herencia. Si $\\frac1{60}H=2000$, entonces $H=120\\,000$ pesos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "¿Cuántos enteros $n$ cumplen $3<2n+1\\le15$?",
+      "options": [
+        "$6$",
+        "$7$",
+        "$5$",
+        "$12$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1000,
+      "distractores": {
+        "$7$": "Incluye n = 1, que da 2n + 1 = 3",
+        "$5$": "Excluye n = 7, que sí cumple",
+        "$12$": "Cuenta los valores de 2n + 1 en vez de los de n"
+      },
+      "solucion": "La desigualdad equivale a $2<2n\\le14$, es decir $1<n\\le7$. Los enteros son $2,3,4,5,6,7$: son $6$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Los números $x$ e $y$ cumplen $2\\le x\\le6$ y $1\\le y\\le3$. ¿Cuál es el mayor valor posible de $\\dfrac{x-y}{x+y}$?",
+      "options": [
+        "$\\dfrac57$",
+        "$\\dfrac53$",
+        "$\\dfrac35$",
+        "$\\dfrac13$"
+      ],
+      "correct_option": "$\\dfrac57$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\dfrac53$": "Toma x − y = 5 y x + y = 3 a la vez",
+        "$\\dfrac35$": "Toma x = 6 e y = 3 solo porque son los valores máximos",
+        "$\\dfrac13$": "Toma x = 2 e y = 1, los valores mínimos"
+      },
+      "solucion": "$\\frac{x-y}{x+y}=1-\\frac{2y}{x+y}$. Es mayor cuando $\\frac{2y}{x+y}$ es menor, es decir con $y$ lo más pequeño y $x$ lo más grande: $x=6$, $y=1$, y el valor es $\\frac57$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "¿Cuál es el menor valor posible de $|x-1|+|x-5|+|x-8|$ para $x$ real?",
+      "options": [
+        "$7$",
+        "$4$",
+        "$9$",
+        "$14$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1400,
+      "distractores": {
+        "$4$": "Calcula solo la distancia entre 1 y 5",
+        "$9$": "Evalúa en x = 4, el promedio de los tres números",
+        "$14$": "Suma 1 + 5 + 8 sin restar"
+      },
+      "solucion": "La suma de distancias a $1$, $5$ y $8$ es mínima en el punto del medio, $x=5$: vale $4+0+3=7$. En cualquier otro punto la suma de distancias a $1$ y $8$ es al menos $7$ y la distancia a $5$ es positiva.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "¿Cuántos enteros positivos $n$ cumplen $\\dfrac13<\\dfrac{n}{20}<\\dfrac34$?",
+      "options": [
+        "$8$",
+        "$9$",
+        "$7$",
+        "$15$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 1200,
+      "distractores": {
+        "$9$": "Incluye n = 15, que da justo 3/4",
+        "$7$": "Empieza en n = 8 creyendo que 7/20 es menor que 1/3",
+        "$15$": "Cuenta todos los enteros menores que 15"
+      },
+      "solucion": "La condición es $\\frac{20}3<n<15$, o sea $6{,}67<n<15$. Los enteros son $7,8,\\dots,14$: son $8$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "¿Cuál es el menor entero positivo $n$ tal que $2^n>1000n$?",
+      "options": [
+        "$14$",
+        "$10$",
+        "$13$",
+        "$15$"
+      ],
+      "correct_option": "$14$",
+      "difficulty": 1400,
+      "distractores": {
+        "$10$": "Compara 2¹⁰ con 1000 y olvida multiplicar por n",
+        "$13$": "Cree que 8192 es mayor que 13000",
+        "$15$": "Comprueba de dos en dos y salta el 14"
+      },
+      "solucion": "Para $n=13$: $2^{13}=8192<13000$. Para $n=14$: $2^{14}=16384>14000$. Los valores pequeños tampoco sirven, porque $2^n<1000n$ para $n\\le13$. La respuesta es $14$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "¿En qué punto alcanza su valor mínimo la parábola $y=2x^2-8x+3$?",
+      "options": [
+        "$(2,\\,-5)$",
+        "$(2,\\,3)$",
+        "$(4,\\,3)$",
+        "$(-2,\\,27)$"
+      ],
+      "correct_option": "$(2,\\,-5)$",
+      "difficulty": 1100,
+      "distractores": {
+        "$(2,\\,3)$": "Encuentra la x del vértice y toma el término independiente",
+        "$(4,\\,3)$": "Usa x = 8/2 olvidando el 2 del denominador",
+        "$(-2,\\,27)$": "Cambia el signo de la x del vértice"
+      },
+      "solucion": "El vértice tiene $x=\\frac{8}{2\\cdot2}=2$ y $y=2\\cdot4-16+3=-5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Si $f(x)=3x-2$ y $g(x)=x^2+1$, ¿cuánto vale $g(f(2))$?",
+      "options": [
+        "$17$",
+        "$13$",
+        "$5$",
+        "$4$"
+      ],
+      "correct_option": "$17$",
+      "difficulty": 1050,
+      "distractores": {
+        "$13$": "Calcula f(g(2)) en vez de g(f(2))",
+        "$5$": "Calcula solo g(2) y se detiene",
+        "$4$": "Calcula solo f(2) y se detiene"
+      },
+      "solucion": "Primero se calcula $f(2)=3\\cdot2-2=4$. Luego se aplica $g$ a ese resultado: $g(4)=4^2+1=17$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "¿Cuántas soluciones reales tiene la ecuación $|x^2-4|=3$?",
+      "options": [
+        "$4$",
+        "$2$",
+        "$3$",
+        "$0$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1400,
+      "distractores": {
+        "$2$": "Resuelve solo x² − 4 = 3",
+        "$3$": "Cree que una de las soluciones se repite",
+        "$0$": "Cree que el valor absoluto impide soluciones"
+      },
+      "solucion": "O bien $x^2-4=3$, que da $x=\\pm\\sqrt7$, o bien $x^2-4=-3$, que da $x=\\pm1$. Son $4$ soluciones distintas.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "La recta $y=-2x+6$ corta al eje $x$ en $A$ y al eje $y$ en $B$. Si $O$ es el origen, ¿cuál es el área del triángulo $OAB$?",
+      "options": [
+        "$9$",
+        "$18$",
+        "$6$",
+        "$12$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1000,
+      "distractores": {
+        "$18$": "Multiplica los catetos y olvida dividir entre 2",
+        "$6$": "Toma la altura igual a la base",
+        "$12$": "Usa 4 como corte con el eje x"
+      },
+      "solucion": "$A=(3,0)$ y $B=(0,6)$. El triángulo es rectángulo en $O$, con área $\\frac{3\\cdot6}2=9$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Una función lineal $f(x)=ax+b$ con $a>0$ cumple $f(f(x))=4x+9$ para todo $x$. ¿Cuánto vale $f(1)$?",
+      "options": [
+        "$5$",
+        "$-11$",
+        "$13$",
+        "$11$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1450,
+      "distractores": {
+        "$-11$": "Toma a = −2, que no cumple a mayor que 0",
+        "$13$": "Calcula f(f(1)) en vez de f(1)",
+        "$11$": "Toma b = 9 sin dividir entre a + 1"
+      },
+      "solucion": "$f(f(x))=a(ax+b)+b=a^2x+ab+b$. Entonces $a^2=4$, con $a>0$ da $a=2$, y $3b=9$ da $b=3$. Así $f(1)=2+3=5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Los números $x$, $2x+1$ y $4x-3$ están, en ese orden, en progresión aritmética. ¿Cuál es el cuarto término de la progresión?",
+      "options": [
+        "$23$",
+        "$17$",
+        "$5$",
+        "$29$"
+      ],
+      "correct_option": "$23$",
+      "difficulty": 1200,
+      "distractores": {
+        "$17$": "Da el tercer término",
+        "$5$": "Da el valor de x",
+        "$29$": "Suma dos veces la diferencia al tercer término"
+      },
+      "solucion": "En una progresión aritmética el término del medio es el promedio: $2(2x+1)=x+4x-3$, así que $x=5$. Los términos son $5$, $11$, $17$, con diferencia $6$, y el cuarto es $23$.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 4.º de ESO, problema 4"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Una sucesión empieza en $4$ y sube de $4$ en $4$ hasta llegar a $300$; luego baja de $5$ en $5$: $4,8,12,\\dots,296,300,295,290,\\dots$ ¿Cuál es el término número $100$?",
+      "options": [
+        "$175$",
+        "$180$",
+        "$170$",
+        "$400$"
+      ],
+      "correct_option": "$175$",
+      "difficulty": 1400,
+      "distractores": {
+        "$180$": "Cuenta 24 bajadas en vez de 25",
+        "$170$": "Cuenta 26 bajadas en vez de 25",
+        "$400$": "Sigue subiendo de 4 en 4 hasta el término 100"
+      },
+      "solucion": "Hasta $300$ hay $\\frac{300}4=75$ términos. El término $100$ está $25$ lugares después del $300$, así que vale $300-5\\cdot25=175$.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 4.º de ESO, problema 24"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "¿Cuánto vale $\\dfrac{1+3+5+\\cdots+99}{2+4+6+\\cdots+100}$?",
+      "options": [
+        "$\\dfrac{50}{51}$",
+        "$\\dfrac{99}{100}$",
+        "$1$",
+        "$\\dfrac{49}{50}$"
+      ],
+      "correct_option": "$\\dfrac{50}{51}$",
+      "difficulty": 1300,
+      "distractores": {
+        "$\\dfrac{99}{100}$": "Divide el último término de arriba entre el último de abajo",
+        "$1$": "Cree que las dos sumas son iguales",
+        "$\\dfrac{49}{50}$": "Cuenta 49 términos en cada suma"
+      },
+      "solucion": "Arriba hay $50$ impares, que suman $50^2=2500$. Abajo hay $50$ pares, que suman $50\\cdot51=2550$. El cociente es $\\frac{2500}{2550}=\\frac{50}{51}$.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 4.º de ESO, problema 14"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Se deja caer una pelota desde $1280$ cm de altura, y en cada rebote sube a la mitad de la altura desde la que cayó. ¿A qué altura sube después del octavo rebote?",
+      "options": [
+        "$5$ cm",
+        "$10$ cm",
+        "$2{,}5$ cm",
+        "$160$ cm"
+      ],
+      "correct_option": "$5$ cm",
+      "difficulty": 1100,
+      "distractores": {
+        "$10$ cm": "Cuenta solo siete rebotes",
+        "$2{,}5$ cm": "Cuenta nueve rebotes en total",
+        "$160$ cm": "Divide 1280 entre 8 en vez de entre 2⁸"
+      },
+      "solucion": "Después de $n$ rebotes la altura es $\\frac{1280}{2^n}$. Con $n=8$: $\\frac{1280}{256}=5$ cm.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "En la sucesión $6, 18, 54, \\dots$ cada término es el triple del anterior. ¿Cuál es el sexto término?",
+      "options": [
+        "$1458$",
+        "$486$",
+        "$4374$",
+        "$108$"
+      ],
+      "correct_option": "$1458$",
+      "difficulty": 1000,
+      "distractores": {
+        "$486$": "Da el quinto término",
+        "$4374$": "Da el séptimo término",
+        "$108$": "Suma 18 en vez de multiplicar por 3"
+      },
+      "solucion": "El término $n$ es $6\\cdot3^{n-1}$, porque cada paso multiplica por $3$. El sexto término es $6\\cdot3^5=6\\cdot243=1458$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "Los lados de un rectángulo miden lo mismo que las raíces de $x^2-15x+21=0$. ¿Cuánto vale el cuadrado de su diagonal?",
+      "options": [
+        "$183$",
+        "$225$",
+        "$204$",
+        "$267$"
+      ],
+      "correct_option": "$183$",
+      "difficulty": 1400,
+      "distractores": {
+        "$225$": "Eleva al cuadrado la suma de los lados y no resta 2ab",
+        "$204$": "Resta solo una vez el producto 21",
+        "$267$": "Suma 2ab en vez de restarlo"
+      },
+      "solucion": "Si los lados son $a$ y $b$, entonces $a+b=15$ y $ab=21$. La diagonal al cuadrado es $a^2+b^2=(a+b)^2-2ab=225-42=183$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 4.º de ESO, problema 21"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "¿Cuál es el mayor entero que divide a $3^n+3^{n+2}$ para todo entero $n\\ge1$?",
+      "options": [
+        "$30$",
+        "$10$",
+        "$90$",
+        "$9$"
+      ],
+      "correct_option": "$30$",
+      "difficulty": 1450,
+      "distractores": {
+        "$10$": "Factoriza 10·3ⁿ y olvida que n es al menos 1",
+        "$90$": "Toma el valor con n = 2 como divisor de todos",
+        "$9$": "Cree que 3ⁿ siempre trae un factor 9"
+      },
+      "solucion": "$3^n+3^{n+2}=3^n(1+9)=10\\cdot3^n$. Con $n=1$ vale $30$, y para todo $n\\ge1$ es múltiplo de $30$. No hay divisor común mayor, porque con $n=1$ el valor es justamente $30$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "Los números $a$ y $b$ cumplen $a-b=3$ y $ab=10$. ¿Cuánto vale $(a+b)^2$?",
+      "options": [
+        "$49$",
+        "$29$",
+        "$19$",
+        "$-31$"
+      ],
+      "correct_option": "$49$",
+      "difficulty": 1150,
+      "distractores": {
+        "$29$": "Calcula a² + b² en vez de (a + b)²",
+        "$19$": "Suma ab en vez de 4ab al cuadrado de la diferencia",
+        "$-31$": "Resta 4ab en vez de sumarlo"
+      },
+      "solucion": "Como $(a+b)^2=a^2+2ab+b^2$ y $(a-b)^2=a^2-2ab+b^2$, se tiene $(a+b)^2=(a-b)^2+4ab=9+40=49$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "¿Cuánto vale $2027^2-2026\\cdot2028$?",
+      "options": [
+        "$1$",
+        "$-1$",
+        "$0$",
+        "$2$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1050,
+      "distractores": {
+        "$-1$": "Cambia el signo de la diferencia",
+        "$0$": "Cree que los dos productos son iguales",
+        "$2$": "Resta 2027 veces 1 por cada factor"
+      },
+      "solucion": "Con $n=2027$: $2026\\cdot2028=(n-1)(n+1)=n^2-1$. Entonces $n^2-(n^2-1)=1$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "¿Cuántos pares de enteros positivos $(a,b)$ cumplen $a^2-b^2=45$?",
+      "options": [
+        "$3$",
+        "$2$",
+        "$6$",
+        "$4$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1450,
+      "distractores": {
+        "$2$": "Olvida el par que sale de 1 · 45",
+        "$6$": "Cuenta cada factorización dos veces",
+        "$4$": "Incluye la factorización 45 · 1 como otro par"
+      },
+      "solucion": "$(a-b)(a+b)=45$ con $a-b<a+b$, ambos impares. Las factorizaciones son $1\\cdot45$, $3\\cdot15$ y $5\\cdot9$, que dan $(23,22)$, $(9,6)$ y $(7,2)$. Son $3$ pares.",
+      "fuente": "propia"
+    }
+  ]
+}

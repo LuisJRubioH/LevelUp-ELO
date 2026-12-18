@@ -7690,6 +7690,356 @@
         "correct_option": "$2$"
     },
     {
+        "id": "OLI10-PR-6433fedd77",
+        "content": "Un tanque de agua está lleno hasta las tres cuartas partes de su capacidad. Se sacan $210$ litros y queda lleno hasta las dos quintas partes. ¿Cuál es la capacidad del tanque?",
+        "difficulty": 1050,
+        "topic": "Álgebra y funciones",
+        "subtopic": "ecuaciones y sistemas",
+        "options": [
+            "$600$ litros",
+            "$280$ litros",
+            "$350$ litros",
+            "$525$ litros"
+        ],
+        "correct_option": "$600$ litros"
+    },
+    {
+        "id": "OLI10-PR-fcf6ed3349",
+        "content": "$A$, $B$ y $C$ son dígitos distintos, con $A$ y $C$ distintos de $0$, y el triple del número de tres cifras $ABC$ es el número $CCC$. ¿Cuánto vale $A+B+C$?",
+        "difficulty": 1400,
+        "topic": "Álgebra y funciones",
+        "subtopic": "ecuaciones y sistemas",
+        "options": [
+            "$14$",
+            "$15$",
+            "$12$",
+            "$18$"
+        ],
+        "correct_option": "$14$"
+    },
+    {
+        "id": "OLI10-PR-f92b8bb6aa",
+        "content": "¿Cuántos números de dos cifras aumentan en $45$ cuando se invierte el orden de sus cifras?",
+        "difficulty": 1200,
+        "topic": "Álgebra y funciones",
+        "subtopic": "ecuaciones y sistemas",
+        "options": [
+            "$4$",
+            "$5$",
+            "$9$",
+            "$1$"
+        ],
+        "correct_option": "$4$"
+    },
+    {
+        "id": "OLI10-PR-e2162621c9",
+        "content": "Andrés es el mayor de un grupo de $6$ niños. La edad media de los otros $5$ es de $5$ años, y Andrés tiene $10$ años más que la edad media de los $6$. ¿Cuántos años tiene Andrés?",
+        "difficulty": 1150,
+        "topic": "Álgebra y funciones",
+        "subtopic": "ecuaciones y sistemas",
+        "options": [
+            "$17$",
+            "$15$",
+            "$16$",
+            "$12$"
+        ],
+        "correct_option": "$17$"
+    },
+    {
+        "id": "OLI10-PR-8fd749cdd3",
+        "content": "Una herencia se reparte entre varias personas. Una recibe la cuarta parte y otra recibe los cuatro quinceavos. La segunda recibe $2000$ pesos más que la primera. ¿Cuánto vale la herencia completa?",
+        "difficulty": 1250,
+        "topic": "Álgebra y funciones",
+        "subtopic": "ecuaciones y sistemas",
+        "options": [
+            "$120\\,000$ pesos",
+            "$60\\,000$ pesos",
+            "$30\\,000$ pesos",
+            "$8000$ pesos"
+        ],
+        "correct_option": "$120\\,000$ pesos"
+    },
+    {
+        "id": "OLI10-PR-f00b47a93e",
+        "content": "¿Cuántos enteros $n$ cumplen $3<2n+1\\le15$?",
+        "difficulty": 1000,
+        "topic": "Álgebra y funciones",
+        "subtopic": "desigualdades",
+        "options": [
+            "$6$",
+            "$7$",
+            "$5$",
+            "$12$"
+        ],
+        "correct_option": "$6$"
+    },
+    {
+        "id": "OLI10-PR-a0548807b3",
+        "content": "Los números $x$ e $y$ cumplen $2\\le x\\le6$ y $1\\le y\\le3$. ¿Cuál es el mayor valor posible de $\\dfrac{x-y}{x+y}$?",
+        "difficulty": 1450,
+        "topic": "Álgebra y funciones",
+        "subtopic": "desigualdades",
+        "options": [
+            "$\\dfrac57$",
+            "$\\dfrac53$",
+            "$\\dfrac35$",
+            "$\\dfrac13$"
+        ],
+        "correct_option": "$\\dfrac57$"
+    },
+    {
+        "id": "OLI10-PR-f11d7ec4f6",
+        "content": "¿Cuál es el menor valor posible de $|x-1|+|x-5|+|x-8|$ para $x$ real?",
+        "difficulty": 1400,
+        "topic": "Álgebra y funciones",
+        "subtopic": "desigualdades",
+        "options": [
+            "$7$",
+            "$4$",
+            "$9$",
+            "$14$"
+        ],
+        "correct_option": "$7$"
+    },
+    {
+        "id": "OLI10-PR-ba20f874ae",
+        "content": "¿Cuántos enteros positivos $n$ cumplen $\\dfrac13<\\dfrac{n}{20}<\\dfrac34$?",
+        "difficulty": 1200,
+        "topic": "Álgebra y funciones",
+        "subtopic": "desigualdades",
+        "options": [
+            "$8$",
+            "$9$",
+            "$7$",
+            "$15$"
+        ],
+        "correct_option": "$8$"
+    },
+    {
+        "id": "OLI10-PR-5541e0b1ab",
+        "content": "¿Cuál es el menor entero positivo $n$ tal que $2^n>1000n$?",
+        "difficulty": 1400,
+        "topic": "Álgebra y funciones",
+        "subtopic": "desigualdades",
+        "options": [
+            "$14$",
+            "$10$",
+            "$13$",
+            "$15$"
+        ],
+        "correct_option": "$14$"
+    },
+    {
+        "id": "OLI10-PR-3efb55876a",
+        "content": "¿En qué punto alcanza su valor mínimo la parábola $y=2x^2-8x+3$?",
+        "difficulty": 1100,
+        "topic": "Álgebra y funciones",
+        "subtopic": "funciones y gráficas",
+        "options": [
+            "$(2,\\,-5)$",
+            "$(2,\\,3)$",
+            "$(4,\\,3)$",
+            "$(-2,\\,27)$"
+        ],
+        "correct_option": "$(2,\\,-5)$"
+    },
+    {
+        "id": "OLI10-PR-eea487e421",
+        "content": "Si $f(x)=3x-2$ y $g(x)=x^2+1$, ¿cuánto vale $g(f(2))$?",
+        "difficulty": 1050,
+        "topic": "Álgebra y funciones",
+        "subtopic": "funciones y gráficas",
+        "options": [
+            "$17$",
+            "$13$",
+            "$5$",
+            "$4$"
+        ],
+        "correct_option": "$17$"
+    },
+    {
+        "id": "OLI10-PR-ddbe6859d5",
+        "content": "¿Cuántas soluciones reales tiene la ecuación $|x^2-4|=3$?",
+        "difficulty": 1400,
+        "topic": "Álgebra y funciones",
+        "subtopic": "funciones y gráficas",
+        "options": [
+            "$4$",
+            "$2$",
+            "$3$",
+            "$0$"
+        ],
+        "correct_option": "$4$"
+    },
+    {
+        "id": "OLI10-PR-e7ccdff8f1",
+        "content": "La recta $y=-2x+6$ corta al eje $x$ en $A$ y al eje $y$ en $B$. Si $O$ es el origen, ¿cuál es el área del triángulo $OAB$?",
+        "difficulty": 1000,
+        "topic": "Álgebra y funciones",
+        "subtopic": "funciones y gráficas",
+        "options": [
+            "$9$",
+            "$18$",
+            "$6$",
+            "$12$"
+        ],
+        "correct_option": "$9$"
+    },
+    {
+        "id": "OLI10-PR-a3546f9882",
+        "content": "Una función lineal $f(x)=ax+b$ con $a>0$ cumple $f(f(x))=4x+9$ para todo $x$. ¿Cuánto vale $f(1)$?",
+        "difficulty": 1450,
+        "topic": "Álgebra y funciones",
+        "subtopic": "funciones y gráficas",
+        "options": [
+            "$5$",
+            "$-11$",
+            "$13$",
+            "$11$"
+        ],
+        "correct_option": "$5$"
+    },
+    {
+        "id": "OLI10-PR-f53b2c2dad",
+        "content": "Los números $x$, $2x+1$ y $4x-3$ están, en ese orden, en progresión aritmética. ¿Cuál es el cuarto término de la progresión?",
+        "difficulty": 1200,
+        "topic": "Álgebra y funciones",
+        "subtopic": "sucesiones y patrones",
+        "options": [
+            "$23$",
+            "$17$",
+            "$5$",
+            "$29$"
+        ],
+        "correct_option": "$23$"
+    },
+    {
+        "id": "OLI10-PR-bb9956f52e",
+        "content": "Una sucesión empieza en $4$ y sube de $4$ en $4$ hasta llegar a $300$; luego baja de $5$ en $5$: $4,8,12,\\dots,296,300,295,290,\\dots$ ¿Cuál es el término número $100$?",
+        "difficulty": 1400,
+        "topic": "Álgebra y funciones",
+        "subtopic": "sucesiones y patrones",
+        "options": [
+            "$175$",
+            "$180$",
+            "$170$",
+            "$400$"
+        ],
+        "correct_option": "$175$"
+    },
+    {
+        "id": "OLI10-PR-181779dfff",
+        "content": "¿Cuánto vale $\\dfrac{1+3+5+\\cdots+99}{2+4+6+\\cdots+100}$?",
+        "difficulty": 1300,
+        "topic": "Álgebra y funciones",
+        "subtopic": "sucesiones y patrones",
+        "options": [
+            "$\\dfrac{50}{51}$",
+            "$\\dfrac{99}{100}$",
+            "$1$",
+            "$\\dfrac{49}{50}$"
+        ],
+        "correct_option": "$\\dfrac{50}{51}$"
+    },
+    {
+        "id": "OLI10-PR-6ae27989a4",
+        "content": "Se deja caer una pelota desde $1280$ cm de altura, y en cada rebote sube a la mitad de la altura desde la que cayó. ¿A qué altura sube después del octavo rebote?",
+        "difficulty": 1100,
+        "topic": "Álgebra y funciones",
+        "subtopic": "sucesiones y patrones",
+        "options": [
+            "$5$ cm",
+            "$10$ cm",
+            "$2{,}5$ cm",
+            "$160$ cm"
+        ],
+        "correct_option": "$5$ cm"
+    },
+    {
+        "id": "OLI10-PR-a85713b96b",
+        "content": "En la sucesión $6, 18, 54, \\dots$ cada término es el triple del anterior. ¿Cuál es el sexto término?",
+        "difficulty": 1000,
+        "topic": "Álgebra y funciones",
+        "subtopic": "sucesiones y patrones",
+        "options": [
+            "$1458$",
+            "$486$",
+            "$4374$",
+            "$108$"
+        ],
+        "correct_option": "$1458$"
+    },
+    {
+        "id": "OLI10-PR-ad64fe053b",
+        "content": "Los lados de un rectángulo miden lo mismo que las raíces de $x^2-15x+21=0$. ¿Cuánto vale el cuadrado de su diagonal?",
+        "difficulty": 1400,
+        "topic": "Álgebra y funciones",
+        "subtopic": "expresiones y factorización",
+        "options": [
+            "$183$",
+            "$225$",
+            "$204$",
+            "$267$"
+        ],
+        "correct_option": "$183$"
+    },
+    {
+        "id": "OLI10-PR-74dc909751",
+        "content": "¿Cuál es el mayor entero que divide a $3^n+3^{n+2}$ para todo entero $n\\ge1$?",
+        "difficulty": 1450,
+        "topic": "Álgebra y funciones",
+        "subtopic": "expresiones y factorización",
+        "options": [
+            "$30$",
+            "$10$",
+            "$90$",
+            "$9$"
+        ],
+        "correct_option": "$30$"
+    },
+    {
+        "id": "OLI10-PR-d7a9009e5b",
+        "content": "Los números $a$ y $b$ cumplen $a-b=3$ y $ab=10$. ¿Cuánto vale $(a+b)^2$?",
+        "difficulty": 1150,
+        "topic": "Álgebra y funciones",
+        "subtopic": "expresiones y factorización",
+        "options": [
+            "$49$",
+            "$29$",
+            "$19$",
+            "$-31$"
+        ],
+        "correct_option": "$49$"
+    },
+    {
+        "id": "OLI10-PR-28fc5f5753",
+        "content": "¿Cuánto vale $2027^2-2026\\cdot2028$?",
+        "difficulty": 1050,
+        "topic": "Álgebra y funciones",
+        "subtopic": "expresiones y factorización",
+        "options": [
+            "$1$",
+            "$-1$",
+            "$0$",
+            "$2$"
+        ],
+        "correct_option": "$1$"
+    },
+    {
+        "id": "OLI10-PR-89066076e6",
+        "content": "¿Cuántos pares de enteros positivos $(a,b)$ cumplen $a^2-b^2=45$?",
+        "difficulty": 1450,
+        "topic": "Álgebra y funciones",
+        "subtopic": "expresiones y factorización",
+        "options": [
+            "$3$",
+            "$2$",
+            "$6$",
+            "$4$"
+        ],
+        "correct_option": "$3$"
+    },
+    {
         "id": "OLI10-PR-f052f4e2c7",
         "content": "¿Cuántos números de tres cifras tienen todas sus cifras impares y distintas entre sí?",
         "difficulty": 1050,
