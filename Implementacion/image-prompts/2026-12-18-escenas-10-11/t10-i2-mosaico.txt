@@ -1,0 +1,19 @@
+Sin referencia adjunta
+refined educational pixel art, high-quality 16/32-bit style, visible pixel clusters, clean
+pixelated edges, block shading and subtle dithering; NO hyperrealistic painting or smooth
+illustration. ONE standalone 3:2 landscape illustration for a clickable stop card in an
+educational game's unit scene. The object or place named in the scene is the hero: one clear main
+shape, readable when the card is shown small, about 300 px wide, and still readable when the app
+shows it dimmed in grey while the stop is locked. KatIA does not appear: no white cat with a teal
+ocular or a mechanical arm. At most two small figures, each an anthropomorphic animal (a bipedal cat
+in plain period work clothes), never a human and never a historical person. No bandanas, eye
+patches or pirate costume. Do not add a table of measuring instruments unless the scene names one.
+Describe the situation, never the solution: nothing in the picture can be counted or measured to
+solve an exercise. No legible text, number, numeral or letter anywhere; charts, tables and pages
+show unreadable marks only (dice may show pips). One cohesive scene, no collage, no border, no UI,
+no watermark. No modern objects, no computers, no casino, no tourist postcard, no anime or chibi.
+
+The place: an astronomer's observatory on a small northern island in the 1580s: cold stone rooms, a great brass wall quadrant, armillary spheres, thick bound books of tables, candlelight. Palette: cold stone grey with candle gold accents and a few small teal glints.
+
+A round stone floor mosaic: a circle split into four quarters, three in dark stone and one in pale marble, with a brass pointer lying across the circle from its centre.
+
