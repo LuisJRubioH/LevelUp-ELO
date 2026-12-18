@@ -1,0 +1,2552 @@
+{
+    "_nota": "Preguntas liberadas por el Icfes en los cuadernillos de Saber 5.º y 9.º (Matemáticas). Uso académico con crédito a la fuente; el Icfes prohíbe el uso con ánimo de lucro y su transformación o compilación sin autorización. Clasificación por asignatura revisada a mano; dificultad estimada; claves cotejadas con la clave impresa salvo las marcadas 'clave': 'por resolución' (cuadernillos de 2003, sin clave impresa). Pendiente revisión docente.",
+    "items": [
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "La siguiente gráfica muestra los puntajes obtenidos por unos jugadores, luego de lanzar varias veces dos dados y sumar los puntos de sus caras superiores. LANZAMIENTO DE DADOS 14 12 10 8 6 4 2 0 2 3 4 5 6 7 8 9 10 11 12 Puntajes ¿Cuál de las siguientes afirmaciones es verdadera?",
+            "options": [
+                "Los puntajes que salieron menos veces fueron el 5, el 9 y el 10.",
+                "Los puntajes que salieron más veces fueron el 6, el 7 y el 8.",
+                "El puntaje que salió menos veces fue el 12.",
+                "El puntaje que salió más veces fue el 4."
+            ],
+            "correct_option": "Los puntajes que salieron más veces fueron el 6, el 7 y el 8.",
+            "difficulty": 800,
+            "demanda": "argumentacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2009 calendario A, pregunta 9 (BAS-5-010-09)",
+            "image": "s59_BAS-5-010-09.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "Un examen de quinto de primaria contenía preguntas en tres áreas: Matemáticas, Ciencias Naturales y Lenguaje. En la tabla 1 se muestra el número de preguntas en el examen por cada área. En la gráfica 1 se muestra la cantidad de respuestas correctas de algunos de los estudiantes que contestaron el examen. De los estudiantes que se muestran en la gráfica, ¿quiénes contestaron correctamente más de la mitad de las preguntas del examen?",
+            "options": [
+                "Juan y Carlos, solamente.",
+                "Enrique y Ángela, solamente.",
+                "Pedro, Juan y Carlos, solamente.",
+                "Pedro, Enrique y Ángela, solamente."
+            ],
+            "correct_option": "Pedro, Enrique y Ángela, solamente.",
+            "difficulty": 700,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2009 calendario A, pregunta 14 (BAS-5-010-14)",
+            "image": "s59_BAS-5-010-14.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "¿Cuál de las siguientes tablas representa los datos de la gráfica?\n\nLas opciones de respuesta están en la imagen.",
+            "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option": "B",
+            "difficulty": 600,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2009 calendario A, pregunta 16 (BAS-5-010-16)",
+            "image": "s59_BAS-5-010-16.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "lectura crítica de estudios y gráficos",
+            "content": "¿Cuál o cuáles de las siguientes afirmaciones, acerca de la comida que escogieron los estudiantes de grado quinto, es o son verdadera(s)? I. 20 estudiantes de grado quinto prefieren la fruta. II. La comida menos favorita de los estudiantes de grado quinto es la arepa. III. A los estudiantes de grado quinto les gusta más la torta que la fruta.",
+            "options": [
+                "I solamente.",
+                "II solamente.",
+                "I y III solamente.",
+                "II y III solamente."
+            ],
+            "correct_option": "II solamente.",
+            "difficulty": 700,
+            "demanda": "argumentacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2009 calendario A, pregunta 17 (BAS-5-010-17)",
+            "image": "s59_BAS-5-010-17.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "La profesora Diana les preguntó a 60 estudiantes de grado cuarto cuál de los siguientes libros preferían leer: • Zoro. • La isla del tesoro. • Harry Potter. • Cuentos de los hermanos Grimm. Con las respuestas obtenidas, la profesora Diana elaboró la siguiente gráfica: Cuentos de los hermanos Grimm 5% La isla del tesoro 20% Harry Potter Zoro 25% 50% En la clase se leerán los libros escogidos por más de 10 estudiantes. ¿Cuáles son estos libros?",
+            "options": [
+                "Zoro solamente.",
+                "Zoro y La isla del tesoro solamente.",
+                "Zoro, Harry Potter y La isla del tesoro solamente.",
+                "Zoro, Harry Potter, La isla del tesoro y Cuentos de los hermanos Grimm."
+            ],
+            "correct_option": "Zoro, Harry Potter y La isla del tesoro solamente.",
+            "difficulty": 700,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2009 calendario A, pregunta 23 (BAS-5-010-23)",
+            "image": "s59_BAS-5-010-23.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "En la siguiente gráfica se muestra la cantidad de niños y adultos que ingresaron en el circo el fin de semana: Día ¿Cuántas personas, en total, ingresaron en el circo el fin de semana?",
+            "options": [
+                "300 personas.",
+                "500 personas.",
+                "700 personas.",
+                "800 personas."
+            ],
+            "correct_option": "800 personas.",
+            "difficulty": 700,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2009 calendario A, pregunta 33 (BAS-5-010-33)",
+            "image": "s59_BAS-5-010-33.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "¿Cuál diagrama representa correctamente la distribución de los animales en las dos zonas?\n\nLas opciones de respuesta están en la imagen.",
+            "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option": "C",
+            "difficulty": 600,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2009 calendario A, pregunta 41 (BAS-5-010-41)",
+            "image": "s59_BAS-5-010-41.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "Víctor tiene 20 cartas numeradas de 1 a 20. Él le pide a Antonio que escoja una carta sin mirar. Es más probable que el número de la carta que escoja Antonio sea",
+            "options": [
+                "múltiplo de 2.",
+                "múltiplo de 3.",
+                "múltiplo de 4.",
+                "múltiplo de 5."
+            ],
+            "correct_option": "múltiplo de 2.",
+            "difficulty": 700,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2009 calendario A, pregunta 43 (BAS-5-010-43)"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "Jhony lanzó la Ficha 1 y sin levantarla miró el color de la cara. La probabilidad de que la cara sea roja es",
+            "options": [
+                "el doble de que sea verde.",
+                "la mitad de que sea azul.",
+                "igual a la de ser verde.",
+                "la cuarta parte de la de ser azul."
+            ],
+            "correct_option": "igual a la de ser verde.",
+            "difficulty": 600,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2009 calendario A, pregunta 47 (BAS-5-010-47)",
+            "image": "s59_BAS-5-010-47.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "Jhony lanza las dos fichas al suelo y sin levantarlas mira el color de sus caras. Es imposible que Jhony observe",
+            "options": [
+                "una cara roja y una cara verde.",
+                "una cara roja y una cara azul.",
+                "dos caras rojas.",
+                "dos caras azules."
+            ],
+            "correct_option": "dos caras azules.",
+            "difficulty": 600,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2009 calendario A, pregunta 48 (BAS-5-010-48)",
+            "image": "s59_BAS-5-010-48.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "La siguiente tabla muestra el número de votos obtenidos por los estudiantes de un curso, en la elección del representante. ¿Quién debe ser el representante del curso según los resultados de la votación?",
+            "options": [
+                "Carlos.",
+                "María.",
+                "Diego.",
+                "Paula."
+            ],
+            "correct_option": "Paula.",
+            "difficulty": 700,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2009 calendario B, pregunta 2 (BAS-5-011-02)",
+            "image": "s59_BAS-5-011-02.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "Pablo preguntó a 15 de sus amigos cuál era el color favorito de cada uno. Las respuestas fueron las siguientes: rojo, azul, verde, negro, amarillo negro, azul, verde, amarillo, rojo verde, azul, rojo, amarillo, verde ¿Cuál de las siguientes tablas representa correctamente la información obtenida por Pablo?\n\nLas opciones de respuesta están en la imagen.",
+            "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option": "A",
+            "difficulty": 700,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2009 calendario B, pregunta 6 (BAS-5-011-06)",
+            "image": "s59_BAS-5-011-06.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "lectura crítica de estudios y gráficos",
+            "content": "En la tabla 1 se muestra la cantidad de almuerzos que vendió el restaurante “La Delicia” el fin de semana. En la gráfica 1 se muestra la cantidad de almuerzos que vendió el restaurante “El Casero” el fin de semana. Tabla 1. Gráfica 1. RESTAURANTE “LA DELICIA” RESTAURANTE “EL CASERO” Viernes Sábado Domingo Días ¿Cuál de las siguientes afirmaciones es verdadera?",
+            "options": [
+                "“La Delicia” vendió menos almuerzos que “El Casero” el fin de semana.",
+                "El domingo fue el día en que los dos restaurantes vendieron menos almuerzos.",
+                "El sábado, “La Delicia” vendió más almuerzos que “El Casero”.",
+                "El viernes, “La Delicia” vendió menos almuerzos que “El Casero”."
+            ],
+            "correct_option": "El domingo fue el día en que los dos restaurantes vendieron menos almuerzos.",
+            "difficulty": 700,
+            "demanda": "argumentacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2009 calendario B, pregunta 10 (BAS-5-011-10)",
+            "image": "s59_BAS-5-011-10.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "Ordenando las actividades, según el número de estudiantes inscritos de Quinto A (de menor a mayor) se obtiene",
+            "options": [
+                "bailes – juegos de mesa – carrera de observación – deportes.",
+                "carrera de observación – juegos de mesa – bailes – deportes.",
+                "deportes – juegos de mesa – carrera de observación – bailes.",
+                "juegos de mesa – deportes – bailes – carrera de observación."
+            ],
+            "correct_option": "carrera de observación – juegos de mesa – bailes – deportes.",
+            "difficulty": 600,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2009 calendario B, pregunta 15 (BAS-5-011-15)",
+            "image": "s59_BAS-5-011-15.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "¿En cuáles de las actividades, el total de estudiantes inscritos fue el mismo?",
+            "options": [
+                "Deportes y carrera de observación.",
+                "Bailes y juegos de mesa.",
+                "Bailes y deportes.",
+                "Juegos de mesa y carrera de observación."
+            ],
+            "correct_option": "Bailes y juegos de mesa.",
+            "difficulty": 600,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2009 calendario B, pregunta 16 (BAS-5-011-16)",
+            "image": "s59_BAS-5-011-16.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "La siguiente tabla muestra los puntos obtenidos por Camilo, Catalina y Wilson en la primera prueba de las Olimpiadas de Matemáticas de su colegio. En la prueba debían contestar diez preguntas de cada uno de los siguientes temas: Números, Figuras, Operaciones y Medidas. Los estudiantes que obtuvieron 30 puntos o más en la prueba, clasificaron a la siguiente ronda de las Olimpiadas. ¿Quién(es) clasificó(aron)?",
+            "options": [
+                "Camilo solamente.",
+                "Wilson solamente.",
+                "Camilo y Catalina solamente.",
+                "Camilo, Catalina y Wilson."
+            ],
+            "correct_option": "Camilo y Catalina solamente.",
+            "difficulty": 800,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2009 calendario B, pregunta 21 (BAS-5-011-21)",
+            "image": "s59_BAS-5-011-21.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "La siguiente gráfica muestra la cantidad de monedas de 50 pesos, 100 pesos, 200 pesos y 500 pesos que Juanito tenía en su alcancía. 50 40 30 20 10 0 50 pesos 100 pesos 200 pesos 500 pesos Monedas La mayoría de monedas que tenía Juanito en su alcancía eran de",
+            "options": [
+                "50",
+                "100",
+                "200",
+                "500"
+            ],
+            "correct_option": "200",
+            "difficulty": 800,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2009 calendario B, pregunta 26 (BAS-5-011-26)",
+            "image": "s59_BAS-5-011-26.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "Los estudiantes de quinto grado querían escoger una película para ver en clase y realizaron una votación. La siguiente gráfica muestra los resultados. 25 20 15 10 5 0 El venado feliz Robots Inc. Héroes de hierro Película Según los resultados de la votación, la película “Robots Inc.” fue escogida",
+            "options": [
+                "exactamente por la mitad de los estudiantes.",
+                "exactamente por un tercio de los estudiantes.",
+                "por la mayoría de los estudiantes.",
+                "por todos los estudiantes."
+            ],
+            "correct_option": "por la mayoría de los estudiantes.",
+            "difficulty": 700,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2009 calendario B, pregunta 32 (BAS-5-011-32)",
+            "image": "s59_BAS-5-011-32.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "lectura crítica de estudios y gráficos",
+            "content": "¿Cuál o cuáles de las siguientes afirmaciones, acerca de los almuerzos que ofrece el restaurante el jueves, es o son verdadera(s)? I. Todos los almuerzos completos incluyen carne de res. II. Todos los almuerzos completos incluyen helado. III. Todos los almuerzos completos incluyen sancocho.",
+            "options": [
+                "II solamente.",
+                "III solamente.",
+                "I y II solamente.",
+                "II y III solamente."
+            ],
+            "correct_option": "III solamente.",
+            "difficulty": 700,
+            "demanda": "argumentacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2009 calendario B, pregunta 39 (BAS-5-011-39)",
+            "image": "s59_BAS-5-011-39.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "¿Cuántos almuerzos completos diferentes podrían elegirse en el restaurante el jueves?",
+            "options": [
+                "3",
+                "4",
+                "5",
+                "6"
+            ],
+            "correct_option": "4",
+            "difficulty": 600,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2009 calendario B, pregunta 40 (BAS-5-011-40)",
+            "image": "s59_BAS-5-011-40.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "La profesora Nancy quiere hacer un juego con sus estudiantes, que consiste en sacar sin mirar, una balota de una bolsa. La bolsa tiene 4 balotas blancas y 2 balotas negras, de igual forma y tamaño. El número de posibilidades de sacar una balota negra es",
+            "options": [
+                "la mitad del número de posibilidades de sacar una balota blanca.",
+                "el doble del número de posibilidades de sacar una balota blanca.",
+                "la tercera parte del número de posibilidades de sacar una balota blanca.",
+                "igual al número de posibilidades de sacar una balota blanca."
+            ],
+            "correct_option": "la mitad del número de posibilidades de sacar una balota blanca.",
+            "difficulty": 700,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2009 calendario B, pregunta 44 (BAS-5-011-44)"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "La siguiente tabla muestra los puntos obtenidos por 4 equipos de fútbol, en las tres fechas de un campeonato: ¿Cuántos puntos obtuvo el equipo I en las tres fechas del campeonato?",
+            "options": [
+                "1",
+                "3",
+                "4",
+                "5"
+            ],
+            "correct_option": "4",
+            "difficulty": 800,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2012, pregunta 4 (BAS-5-012-04)",
+            "image": "s59_BAS-5-012-04.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "¿Qué actividad fue escogida por la mayoría de estudiantes de grado quinto?",
+            "options": [
+                "Danza.",
+                "Teatro.",
+                "Canto.",
+                "Poesía."
+            ],
+            "correct_option": "Canto.",
+            "difficulty": 600,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2012, pregunta 13 (BAS-5-012-13)",
+            "image": "s59_BAS-5-012-13.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "lectura crítica de estudios y gráficos",
+            "content": "¿Cuál o cuáles de las siguientes afirmaciones, acerca de la votación de los estudiantes de grado quinto, es o son verdadera(s)? I. La actividad favorita de Quinto A es el canto. II. La actividad favorita de Quinto B es el teatro. III. El número de niños que prefieren la poesía en Quinto A y en Quinto B es el mismo.",
+            "options": [
+                "I solamente.",
+                "II solamente.",
+                "I y III solamente.",
+                "II y III solamente."
+            ],
+            "correct_option": "II solamente.",
+            "difficulty": 700,
+            "demanda": "argumentacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2012, pregunta 14 (BAS-5-012-14)",
+            "image": "s59_BAS-5-012-14.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "En la prueba de conversación",
+            "options": [
+                "Diana obtuvo más puntos que Sergio.",
+                "Sergio obtuvo más puntos que Alex.",
+                "Diana obtuvo más puntos que Alex.",
+                "Sergio obtuvo más puntos que Diana."
+            ],
+            "correct_option": "Sergio obtuvo más puntos que Diana.",
+            "difficulty": 600,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2012, pregunta 16 (BAS-5-012-16)",
+            "image": "s59_BAS-5-012-16.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "¿Quién (es) aprobó (aron) la evaluación?",
+            "options": [
+                "Sergio solamente.",
+                "Diana solamente.",
+                "Diana y Alex solamente.",
+                "Diana, Alex y Sergio."
+            ],
+            "correct_option": "Diana y Alex solamente.",
+            "difficulty": 600,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2012, pregunta 17 (BAS-5-012-17)",
+            "image": "s59_BAS-5-012-17.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "¿Cuántos intentos y aciertos tuvo José en la práctica de tiro al blanco?",
+            "options": [
+                "30 intentos, 15 aciertos.",
+                "30 intentos, 10 aciertos.",
+                "20 intentos, 15 aciertos.",
+                "20 intentos, 10 aciertos."
+            ],
+            "correct_option": "20 intentos, 10 aciertos.",
+            "difficulty": 600,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2012, pregunta 27 (BAS-5-012-27)",
+            "image": "s59_BAS-5-012-27.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "Marina, Diana y Luisa juegan a los dados. Cada una lanza tres dados y suma los puntos que aparecen en las caras superiores. Observa los puntos obtenidos por cada una de ellas, en un lanzamiento. Marina Diana Luisa Diana y Marina lanzaron nuevamente los dados y obtuvieron la misma cantidad de puntos. Observa los puntos que obtuvo cada una. ¿Cuál de las siguientes figuras muestra los puntos obtenidos por Marina?\n\nLas opciones de respuesta están en la imagen.",
+            "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option": "A",
+            "difficulty": 700,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2012, pregunta 29 (BAS-5-012-29)",
+            "image": "s59_BAS-5-012-29.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "Juan juega con una perinola de seis caras iguales como la que se observa a continuación: Cada cara está marcada con una de las siguientes frases : “Todos ponen”, ”toma uno”, “toma dos”, “toma todo”, “pon uno”, “pon dos”. ¿Cuál es la probabilidad de que al hacer girar la perinola, salga en la cara de arriba“todos ponen”?",
+            "options": [
+                "$\\frac{1}{5}$",
+                "$\\frac{1}{6}$",
+                "$\\frac{1}{3}$",
+                "$\\frac{2}{3}$"
+            ],
+            "correct_option": "$\\frac{1}{6}$",
+            "difficulty": 700,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2012, pregunta 40 (BAS-5-012-40)",
+            "image": "s59_BAS-5-012-40.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "En la función de un circo, un malabarista utiliza pelotas de igual forma y tamaño que guarda en una caja: 2 rojas, 4 verdes y 8 amarillas. El número de posibilidades que tiene el malabarista de sacar una pelota roja de la caja es",
+            "options": [
+                "la mitad del número de posibilidades de sacar una pelota amarilla.",
+                "la cuarta parte del número de posibilidades de sacar una pelota verde.",
+                "la mitad del número de posibilidades de sacar una pelota verde.",
+                "la octava parte del número de posibilidades de sacar una pelota amarilla."
+            ],
+            "correct_option": "la mitad del número de posibilidades de sacar una pelota verde.",
+            "difficulty": 700,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2012, pregunta 41 (BAS-5-012-41)"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "A una fiesta infantil asisten 50 invitados. Entre éstos se rifan 5 relojes de juguete, 15 pelotas y 10 rompecabezas. El número de posibilidades de que un invitado gane una pelota es",
+            "options": [
+                "el triple del número de posibilidades de ganar un reloj de juguete.",
+                "igual al número de posibilidades de ganar un rompecabezas.",
+                "la tercera parte del número de posibilidades de ganar un reloj de juguete.",
+                "el doble del número de posibilidades de ganar un rompecabezas."
+            ],
+            "correct_option": "el triple del número de posibilidades de ganar un reloj de juguete.",
+            "difficulty": 700,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2012, pregunta 46 (BAS-5-012-46)"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "Una urna contiene 4 bolas rojas, 3 bolas negras y 5 bolas blancas, todas de igual forma y tamaño. Pedro va a sacar una bola de la urna sin mirar. El número de posibilidades de que la bola que saque Pedro sea roja es",
+            "options": [
+                "mayor que el número de posibilidades de que tome una bola blanca.",
+                "igual que el número de posibilidades de que tome una bola negra.",
+                "igual que el número de posibilidades de que tome una bola blanca",
+                "mayor que el número de posibilidades de que tome una bola negra."
+            ],
+            "correct_option": "mayor que el número de posibilidades de que tome una bola negra.",
+            "difficulty": 700,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2012, pregunta 47 (BAS-5-012-47)"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "lectura crítica de estudios y gráficos",
+            "content": "La siguiente gráfica presenta información sobre el porcentaje de niños y adultos que ingresaron en una función de teatro el fin de semana. 25 % Adultos 75 % Niños ¿Cuál de las siguientes afirmaciones, acerca de los niños y adultos que ingresaron en la función de teatro el fin de semana, es verdadera?\n\nLas opciones de respuesta están en la imagen.",
+            "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option": "B",
+            "difficulty": 700,
+            "demanda": "argumentacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2012, pregunta 48 (BAS-5-012-48)",
+            "image": "s59_BAS-5-012-48.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "lectura crítica de estudios y gráficos",
+            "content": "Algunos estudiantes de primaria de un colegio se inscribieron a una actividad cultural. El número de estudiantes inscritos, por grado, se muestra en la gráfica. 16 14 12 10 8 6 4 2 0 Primero Segundo Tercero Cuarto Quinto Gráfica Grado ¿Cuál de las siguientes afirmaciones sobre los estudiantes inscritos es correcta?",
+            "options": [
+                "Se inscribieron menos estudiantes de primero que de cualquiera de los otros grados.",
+                "Se inscribieron menos estudiantes de segundo que de cuarto.",
+                "Se inscribieron más estudiantes de tercero que de cualquiera de los otros grados.",
+                "Se inscribieron más estudiantes de quinto que de cuarto."
+            ],
+            "correct_option": "Se inscribieron más estudiantes de tercero que de cualquiera de los otros grados.",
+            "difficulty": 600,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2013, pregunta 9 (BAS-5-013-09)",
+            "image": "s59_BAS-5-013-09.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "lectura crítica de estudios y gráficos",
+            "content": "La tabla y la gráfica registran los tiempos empleados por un grupo de atletas en dos pruebas clasificatorias de 100 metros planos. Felipe Mauricio Tiempo (segundos) Primera prueba clasificatoria Segunda prueba clasificatoria Tabla Gráfica ¿Cuál o cuáles de las siguientes afirmaciones es o son verdadera(s)? l. El mismo atleta registró el menor tiempo en las dos pruebas. ll. En la primera prueba se registró el menor de todos los tiempos. lll. Ninguno de los atletas registró más de 11,6 segundos en las pruebas.",
+            "options": [
+                "l solamente.",
+                "lll solamente.",
+                "l y ll solamente.",
+                "ll y lll solamente."
+            ],
+            "correct_option": "lll solamente.",
+            "difficulty": 700,
+            "demanda": "argumentacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2013, pregunta 14 (BAS-5-013-14)",
+            "image": "s59_BAS-5-013-14.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "lectura crítica de estudios y gráficos",
+            "content": "La gráfica presenta información sobre la actividad preferida por un grupo de estudiantes en la sala de cómputo. 30 25 20 15 10 5 0 Hacer Leer Chatear Jugar trabajos noticias Gráfica Actividad ¿Cuál o cuáles de las siguientes afirmaciones sobre la gráfica es o son verdaderas? l. A los estudiantes de este grupo les gusta más chatear que jugar. ll. La actividad que menos le gusta a los estudiantes de este grupo es leer noticias. lll. Los estudiantes prefieren jugar o chatear que hacer trabajos o leer noticias.",
+            "options": [
+                "l solamente.",
+                "ll y lll solamente.",
+                "lll solamente.",
+                "l, ll y lll."
+            ],
+            "correct_option": "ll y lll solamente.",
+            "difficulty": 700,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2013, pregunta 16 (BAS-5-013-16)",
+            "image": "s59_BAS-5-013-16.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "Jorge, Daniel, Valeria y Mónica coleccionan láminas. La siguiente gráfica representa la cantidad de láminas que tiene cada uno. Jorge Daniel Valeria Mónica Representa 2 láminas Gráfica ¿Cuál de las siguientes tablas representa la información de la gráfica?\n\nLas opciones de respuesta están en la imagen.",
+            "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option": "A",
+            "difficulty": 700,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2013, pregunta 17 (BAS-5-013-17)",
+            "image": "s59_BAS-5-013-17.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "La gráfica representa el porcentaje, por sabor, de los jugos vendidos en una frutería durante un fin de semana. Lulo Mango 20 % 25 % Piña 5 % Mora Guanábana 20 % 20 % Fresa 10 % Gráfica En la frutería se vendieron 200 jugos el fin de semana. ¿Cuántos jugos de mango se vendieron?",
+            "options": [
+                "20",
+                "25",
+                "50",
+                "100"
+            ],
+            "correct_option": "50",
+            "difficulty": 700,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2013, pregunta 23 (BAS-5-013-23)",
+            "image": "s59_BAS-5-013-23.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "Para elegir los tres colores de su nuevo uniforme, las integrantes de un equipo de porristas realizaron una votación. En la gráfica aparecen los resultados de la votación. 6 5 4 3 2 1 Gráfica 0 Rojo Azul Amarillo Negro Verde Blanco Color Seleccionaron el color que tuvo mayor número de votos y los dos colores que obtuvieron 1 voto menos que aquel. ¿Cuáles son los colores del nuevo uniforme?",
+            "options": [
+                "Rojo, azul y amarillo.",
+                "Negro, azul y blanco.",
+                "Verde, rojo y negro.",
+                "Verde, negro y amarillo."
+            ],
+            "correct_option": "Verde, rojo y negro.",
+            "difficulty": 600,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2013, pregunta 28 (BAS-5-013-28)",
+            "image": "s59_BAS-5-013-28.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "La siguiente ilustración muestra información sobre las preferencias musicales de un grupo de 1.000 jóvenes. Reguetón Pop Rock Electrónica representa 50 jóvenes. ¿Cuántos jóvenes prefieren la música rock?",
+            "options": [
+                "150",
+                "200",
+                "250",
+                "400"
+            ],
+            "correct_option": "250",
+            "difficulty": 700,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2013, pregunta 33 (BAS-5-013-33)",
+            "image": "s59_BAS-5-013-33.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "Una caja contiene 3 fichas rojas y 1 ficha verde. Una persona debe sacar, sin mirar, una ficha verde de esta caja para ganar una camiseta. Para que las personas tengan la misma probabilidad de ganar o no una camiseta, se deben introducir en la caja",
+            "options": [
+                "3 fichas verdes.",
+                "3 fichas rojas.",
+                "2 fichas rojas.",
+                "2 fichas verdes."
+            ],
+            "correct_option": "2 fichas verdes.",
+            "difficulty": 700,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2013, pregunta 43 (BAS-5-013-43)"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "De una bolsa que contenía balotas de diferentes colores, un grupo de niños sacó, sin mirar, varias veces una balota. Los niños concluyeron que de cada tres veces que sacaron una balota de la bolsa, dos resultaron azules. ¿Cuál de las siguientes fracciones representa la probabilidad de sacar, sin mirar, una balota azul de la bolsa?",
+            "options": [
+                "$\\frac{1}{2}$",
+                "$\\frac{1}{3}$",
+                "$\\frac{2}{3}$",
+                "1"
+            ],
+            "correct_option": "$\\frac{2}{3}$",
+            "difficulty": 700,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2013, pregunta 47 (BAS-5-013-47)"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "conteo básico",
+            "content": "Los estudiantes de segundo grado quieren hacer una bandera de tres franjas horizontales, utilizando los colores verde, amarillo y rojo. Ellos decidieron usar un color diferente para cada franja. ¿Cuántas banderas distintas podrían hacer?",
+            "options": [
+                "1",
+                "2",
+                "6",
+                "9"
+            ],
+            "correct_option": "6",
+            "difficulty": 700,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2013, pregunta 48 (BAS-5-013-48)",
+            "image": "s59_BAS-5-013-48.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "Edison recibió regalos en su fiesta de cumpleaños. La gráfica muestra la clase y el número de regalos que recibió. 14 12 10 8 6 4 2 0 Gráfica Ropa Libros Juguetes CD Clase de regalos ¿Cuántos regalos en total recibió Edison en su fiesta de cumpleaños?",
+            "options": [
+                "4",
+                "12",
+                "23",
+                "30"
+            ],
+            "correct_option": "30",
+            "difficulty": 700,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2014, pregunta 2 (BAS-5-014-02)",
+            "image": "s59_BAS-5-014-02.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "Los niños de quinto grado votaron por Rosa, Julio, Sara, Francisco, Diego y Ana, que querían ser elegidos como representantes del curso. Los resultados de la votación fueron: Rosa, Julio, Sara, Sara, Rosa, Francisco, Julio, Diego, Sara, Sara, Julio, Francisco, Rosa, Sara, Sara, Sara, Julio, Rosa. ¿En cúal de las siguientes tablas aparecen los resultados de la votación?\n\nLas opciones de respuesta están en la imagen.",
+            "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option": "C",
+            "difficulty": 600,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2014, pregunta 6 (BAS-5-014-06)",
+            "image": "s59_BAS-5-014-06.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "En una encuesta se le preguntó a un grupo de niños por su película favorita. En la gráfica se muestran los resultados. representa 5 personas. La película Monster Inc. La película Shrek La película Bichos La película Toy story Gráfica ¿Cuántos niños, en total, respondieron la pregunta?",
+            "options": [
+                "80",
+                "20",
+                "5",
+                "4"
+            ],
+            "correct_option": "80",
+            "difficulty": 700,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2014, pregunta 9 (BAS-5-014-09)",
+            "image": "s59_BAS-5-014-09.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "lectura crítica de estudios y gráficos",
+            "content": "La gráfica muestra el número de panes rollo y la tabla, el número de panes blanditos vendidos en una panadería entre el lunes y el viernes de la semana pasada. 50 45 40 35 30 25 20 15 10 5 0 Lunes Martes Miércoles Jueves Viernes Día de la semana Gráfica Tabla ¿Cuál de las siguientes afirmaciones es verdadera?",
+            "options": [
+                "El Lunes se vendieron menos panes rollo que cualquier otro día.",
+                "El Jueves se vendieron más panes blanditos que cualquier otro día.",
+                "El Viernes se vendieron 13 panes rollo y 20 panes blanditos.",
+                "El Martes se vendieron 30 panes rollo y 32 panes blanditos."
+            ],
+            "correct_option": "El Martes se vendieron 30 panes rollo y 32 panes blanditos.",
+            "difficulty": 800,
+            "demanda": "argumentacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2014, pregunta 10 (BAS-5-014-10)",
+            "image": "s59_BAS-5-014-10.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "Los estudiantes de un curso votaron para escoger el día de la semana en que realizarán una salida pedagógica. Estos fueron los resultados: viernes, viernes, viernes, miércoles, martes, miércoles, lunes, martes, martes, lunes, jueves, miércoles, viernes, miércoles, martes, miércoles, viernes, miércoles, martes, miércoles. ¿En cuál tabla se presentan correctamente los resultados de la votación?\n\nLas opciones de respuesta están en la imagen.",
+            "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option": "A",
+            "difficulty": 600,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2014, pregunta 15 (BAS-5-014-15)",
+            "image": "s59_BAS-5-014-15.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "En la clase de inglés, el profesor organizó un concurso. Cada vez que un estudiante traducía una palabra correctamente, el profesor dibujaba una rayita frente al nombre del estudiante. En la tabla se presentan los resultados: ¿Quiénes fueron los tres estudiantes que tradujeron, correctamente, más palabras?",
+            "options": [
+                "Carlos, Juana y José.",
+                "José, Daniela y Maricela.",
+                "Daniela, Viviana y Reinaldo.",
+                "Constanza, Víctor y Amanda."
+            ],
+            "correct_option": "José, Daniela y Maricela.",
+            "difficulty": 700,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2014, pregunta 16 (BAS-5-014-16)",
+            "image": "s59_BAS-5-014-16.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "En la lista aparece el deporte que escogió cada uno de los niños de un grupo para participar en las olimpiadas. atletismo, fútbol, ciclismo, atletismo, baloncesto, fútbol, baloncesto, atletismo, ciclismo, fútbol, baloncesto, ciclismo, atletismo, fútbol, ciclismo, baloncesto, fútbol, ciclismo, fútbol, atletismo ¿Cuál de las siguientes gráficas representa la información que aparece en la lista?\n\nLas opciones de respuesta están en la imagen.",
+            "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option": "D",
+            "difficulty": 700,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2014, pregunta 26 (BAS-5-014-26)",
+            "image": "s59_BAS-5-014-26.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "Los estudiantes de un curso eligieron la actividad a la que quieren asistir entre títeres, magia, cine y teatro. Todos asistirán a la actividad que tuvo mayor votación. La gráfica presenta los resultados de la votación. Actividad Títeres Magia Cine Teatro Gráfica ¿A cuál de las actividades asistirán todos los estudiantes?",
+            "options": [
+                "Títeres.",
+                "Magia.",
+                "Cine.",
+                "Teatro."
+            ],
+            "correct_option": "Magia.",
+            "difficulty": 600,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2014, pregunta 32 (BAS-5-014-32)",
+            "image": "s59_BAS-5-014-32.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "Un dado con forma de cubo tiene dos caras azules, dos verdes, una amarilla y una roja. La probabilidad de que al lanzar el dado, éste muestre una cara azul es",
+            "options": [
+                "igual a la probabilidad de que muestre una cara roja.",
+                "la mitad de la probabilidad de que muestre una cara verde.",
+                "la mitad de la probabilidad de que muestre una cara roja.",
+                "igual a la probabilidad de que muestre una cara verde."
+            ],
+            "correct_option": "igual a la probabilidad de que muestre una cara verde.",
+            "difficulty": 800,
+            "demanda": "argumentacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2014, pregunta 39 (BAS-5-014-39)"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "La tabla representa el número de estudiantes (niños y niñas), por grado, que recibieron medallas en una izada de bandera Tabla ¿Cuál fue el grado en el que más estudiantes recibieron medallas?",
+            "options": [
+                "Primero.",
+                "Segundo.",
+                "Tercero.",
+                "Quinto."
+            ],
+            "correct_option": "Tercero.",
+            "difficulty": 800,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2014, pregunta 40 (BAS-5-014-40)",
+            "image": "s59_BAS-5-014-40.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "Juan y María están jugando a sacar fichas, sin mirar, de una bolsa que contiene: 1 ficha roja, 2 verdes, 1 amarilla y 2 negras. María saca una ficha de la bolsa, ve que es roja y la deja fuera de la bolsa. A continuación, Juan saca otra ficha de la bolsa. ¿Cuál de las siguientes afirmaciones es verdadera?",
+            "options": [
+                "La ficha que saca Juan seguramente es blanca.",
+                "La ficha que saca Juan seguramente es azul.",
+                "La ficha que saca Juan no puede ser amarilla.",
+                "La ficha que saca Juan no puede ser roja."
+            ],
+            "correct_option": "La ficha que saca Juan no puede ser roja.",
+            "difficulty": 800,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 5.º Matemáticas 2014, pregunta 45 (BAS-5-014-45)"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "Daniel les preguntó a 100 personas sobre la marca de teléfono celular que utilizan, y registró los resultados que aparecen en la siguiente tabla, en un programa de computador. Daniel debe escoger, entre las siguientes cuatro gráficas que le ofrece el programa, aquella que presenta la escala más adecuada a la información de la tabla. I II 800 700 600 1.000 500 400 300 500 200 100 0 0 1 2 3 1 2 3 Marcas Marcas III IV 80 70 400 60 50 40 200 30 20 10 0 0 1 2 3 1 2 3 Marcas Marcas ¿Cuál es la gráfica que debe escoger Daniel?",
+            "options": [
+                "I",
+                "II",
+                "III",
+                "IV"
+            ],
+            "correct_option": "III",
+            "difficulty": 1000,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2009 calendario A, pregunta 1 (BAS-9-004-01)",
+            "image": "s59_BAS-9-004-01.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "¿En qué mes fue igual el número de vehículos nuevos vendidos en los dos municipios?",
+            "options": [
+                "Enero.",
+                "Septiembre.",
+                "Octubre.",
+                "Diciembre."
+            ],
+            "correct_option": "Septiembre.",
+            "difficulty": 800,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2009 calendario A, pregunta 2 (BAS-9-004-02)",
+            "image": "s59_BAS-9-004-02.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "¿Cuál de las siguientes gráficas representa, correctamente, la información sobre el número de vehículos nuevos vendidos en el municipio 2 durante los seis primeros meses del 2007? 10 vehículos 40 vehículos\n\nLas opciones de respuesta están en la imagen.",
+            "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option": "A",
+            "difficulty": 900,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2009 calendario A, pregunta 3 (BAS-9-004-03)",
+            "image": "s59_BAS-9-004-03.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "En la siguiente tabla se muestra el porcentaje de CD de cuatro géneros musicales, vendidos en una tienda durante una semana. ¿Cuál de las siguientes gráficas representa la información que se presenta en la tabla?\n\nLas opciones de respuesta están en la imagen.",
+            "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option": "B",
+            "difficulty": 900,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2009 calendario A, pregunta 4 (BAS-9-004-04)",
+            "image": "s59_BAS-9-004-04.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "En la siguiente tabla se presentan los porcentajes del total de clientes de una estación de gasolina que compraron diferentes tipos de combustible, el lunes pasado. De los clientes que compraron gasolina corriente, el 30% pagó 50.000 pesos o más; y de los clientes que compraron gasolina extra, el 50% pagó 50.000 pesos o más. ¿Cuál de las siguientes gráficas representa correctamente la información que aparece en la tabla?\n\nLas opciones de respuesta están en la imagen.",
+            "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option": "B",
+            "difficulty": 900,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2009 calendario A, pregunta 5 (BAS-9-004-05)",
+            "image": "s59_BAS-9-004-05.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "La persona alcanzó los 155 cm de estatura entre los",
+            "options": [
+                "10 y los 12 años.",
+                "12 y los 14 años.",
+                "14 y los 16 años.",
+                "16 y los 18 años."
+            ],
+            "correct_option": "12 y los 14 años.",
+            "difficulty": 800,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2009 calendario A, pregunta 9 (BAS-9-004-09)",
+            "image": "s59_BAS-9-004-09.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "¿Cuál de los siguientes períodos fue el de mayor crecimiento?",
+            "options": [
+                "0-2 años.",
+                "6-8 años.",
+                "12-14 años.",
+                "16-18 años."
+            ],
+            "correct_option": "0-2 años.",
+            "difficulty": 800,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2009 calendario A, pregunta 10 (BAS-9-004-10)",
+            "image": "s59_BAS-9-004-10.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "conteo básico",
+            "content": "En una caja blanca hay 3 fichas marcadas con los números 1, 2 y 3 respectivamente. En una caja negra hay 5 fichas marcadas con los números 1, 2, 3, 4 y 5 respectivamente. ¿Cuál de los siguientes diagramas de árbol representa los posibles resultados de sacar, al azar, primero una ficha de la caja blanca y después una ficha de la caja negra?\n\nLas opciones de respuesta están en la imagen.",
+            "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option": "A",
+            "difficulty": 1000,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2009 calendario A, pregunta 13 (BAS-9-004-13)",
+            "image": "s59_BAS-9-004-13.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "lectura crítica de estudios y gráficos",
+            "content": "Las siguientes gráficas muestran los resultados a nivel nacional y los resultados de algunos departamentos del país, en las elecciones presidenciales del año 2006. Resultados a nivel nacional Resultados en algunos departamentos Departamento De acuerdo con las gráficas, se puede concluir que en los departamentos del país que no aparecen en la gráfica de barras, el Candidato 2 obtuvo",
+            "options": [
+                "el doble de votos que el Candidato 3.",
+                "menor votación que el Candidato 3.",
+                "igual votación que el Candidato 3.",
+                "mayor votación que el Candidato 3."
+            ],
+            "correct_option": "menor votación que el Candidato 3.",
+            "difficulty": 900,
+            "demanda": "argumentacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2009 calendario A, pregunta 16 (BAS-9-004-16)",
+            "image": "s59_BAS-9-004-16.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "En la órbita espacial de la Tierra hay aproximadamente unos 9.000 objetos construidos por el ser humano. De estos objetos, 1.800 son satélites inactivos, 450 son satélites activos, 4.050 son fragmentos de satélites y 2.700 fragmentos de cohetes. ¿Cuál de los siguientes diagramas representa de manera más precisa la situación?\n\nLas opciones de respuesta están en la imagen.",
+            "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option": "D",
+            "difficulty": 900,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2009 calendario A, pregunta 20 (BAS-9-004-20)",
+            "image": "s59_BAS-9-004-20.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "En una ciudad, la quinta parte de la población son niños y la décima parte son niñas. ¿Es más probable encontrarse en esta ciudad con un niño que con una niña?",
+            "options": [
+                "Sí, porque hay 5 veces más niños que niñas.",
+                "No, porque hay 10 veces más niñas que niños.",
+                "Sí, porque el número de niños es el doble del número de niñas.",
+                "No, porque el número de niños es la mitad del número de niñas."
+            ],
+            "correct_option": "Sí, porque el número de niños es el doble del número de niñas.",
+            "difficulty": 900,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2009 calendario A, pregunta 25 (BAS-9-004-25)"
+        },
+        {
+            "grade": "10",
+            "topic": "Medidas de tendencia central",
+            "subtopic": "media, mediana y moda",
+            "content": "Un curso tiene 27 estudiantes. El promedio de las calificaciones obtenidas por 25 de ellos en Ciencias Sociales es 3,0. Los otros dos estudiantes fueron calificados con 4,5 cada uno. ¿Cuál es el promedio de las calificaciones de los 27 estudiantes del curso en Ciencias Sociales?",
+            "options": [
+                "3,0",
+                "3,1",
+                "3,7",
+                "4,0"
+            ],
+            "correct_option": "3,1",
+            "difficulty": 900,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2009 calendario A, pregunta 26 (BAS-9-004-26)"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "La siguiente tabla muestra el número de autos y el número de habitantes que hay en 4 ciudades. ¿En cuál de las anteriores ciudades es menos probable encontrar un habitante con auto?",
+            "options": [
+                "Campo Grande.",
+                "Campo Alegre.",
+                "Campo Verde.",
+                "Campo Azul."
+            ],
+            "correct_option": "Campo Verde.",
+            "difficulty": 1000,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2009 calendario A, pregunta 27 (BAS-9-004-27)",
+            "image": "s59_BAS-9-004-27.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Medidas de tendencia central",
+            "subtopic": "media, mediana y moda",
+            "content": "La siguiente gráfica muestra el número de salas de cine en algunos países de Latinoamérica. Número de salas de cine 3.102 318 338 302 240 171 Argentina Chile Colombia México Perú Venezuela ¿Cuál o cuáles de estos países tiene(n) un número de salas de cine superior al promedio de los seis países?",
+            "options": [
+                "México solamente.",
+                "México y Argentina, solamente.",
+                "México, Argentina y Colombia, solamente.",
+                "México, Argentina, Colombia y Venezuela, solamente."
+            ],
+            "correct_option": "México solamente.",
+            "difficulty": 900,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2009 calendario A, pregunta 28 (BAS-9-004-28)",
+            "image": "s59_BAS-9-004-28.webp"
+        },
+        {
+            "grade": "11",
+            "topic": "Técnicas de conteo",
+            "subtopic": "probabilidad con conteo",
+            "content": "En la tabla se presentan los resultados que pueden obtenerse cuando se lanzan una, dos o tres monedas corrientes. Se muestra, además, en cada caso, la probabilidad de obtener exactamente una cara. Analizando la información que se presenta en la tabla se puede concluir que cuando se lanzan cuatro monedas, la probabilidad de obtener una sola cara es",
+            "options": [
+                "$\\frac{4}{32}$",
+                "$\\frac{5}{32}$",
+                "$\\frac{4}{16}$",
+                "$\\frac{5}{16}$"
+            ],
+            "correct_option": "$\\frac{4}{16}$",
+            "difficulty": 900,
+            "demanda": "argumentacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2009 calendario A, pregunta 32 (BAS-9-004-32)",
+            "image": "s59_BAS-9-004-32.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "En la siguiente tabla se presenta el número de congresistas, senadores y diputados de los partidos E y F que fueron elegidos en un país latinoamericano. Cualquiera de los congresistas elegidos puede ser presidente del Congreso. Es más probable que el presidente del Congreso sea",
+            "options": [
+                "senador del partido E.",
+                "senador del partido F.",
+                "diputado del partido E.",
+                "diputado del partido F."
+            ],
+            "correct_option": "diputado del partido F.",
+            "difficulty": 900,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2009 calendario A, pregunta 38 (BAS-9-004-38)",
+            "image": "s59_BAS-9-004-38.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "Entre los estudiantes de noveno grado de un colegio, se hizo una encuesta para determinar el número de mujeres y hombres que practican algún deporte en su tiempo libre. Observa los resultados. ¿Cuál es la probabilidad de que al seleccionar al azar un estudiante que curse noveno grado en el colegio, éste sea una mujer que practica algún deporte?",
+            "options": [
+                "$\\frac{15}{70}$",
+                "$\\frac{15}{55}$",
+                "$\\frac{15}{25}$",
+                "$\\frac{15}{20}$"
+            ],
+            "correct_option": "$\\frac{15}{70}$",
+            "difficulty": 900,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2009 calendario A, pregunta 46 (BAS-9-004-46)",
+            "image": "s59_BAS-9-004-46.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "Un noticiero en la sección del estado del tiempo presenta la siguiente gráfica en la que se muestra la probabilidad de que el próximo domingo sea soleado o lluvioso, con lluvia moderada o con tormenta. Probabilidad de Probabilidad de lluvia lluvia: 0,7 moderada: 0,7 Probabilidad de lluvia con tormenta: 0,3 Probabilidad de día soleado: 0,3 De acuerdo con la gráfica, ¿cuál es la probabilidad de que el próximo domingo haya lluvia con tormenta?",
+            "options": [
+                "10%",
+                "21%",
+                "31%",
+                "40%"
+            ],
+            "correct_option": "21%",
+            "difficulty": 900,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2009 calendario A, pregunta 52 (BAS-9-004-52)",
+            "image": "s59_BAS-9-004-52.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "La siguiente tabla muestra el tiempo acumulado de retardos (en minutos) de un grupo de 50 estudiantes de un colegio, en el primer semestre del año escolar. (1-10] se lee mayor que 1 y menor o igual que 10 El Coordinador del colegio va a citar, por turnos, a los acudientes de los estudiantes del grupo que tienen un tiempo acumulado de retardo mayor que 20 minutos. ¿Cuál es la probabilidad de que en el primer turno, se cite al acudiente de un estudiante que tiene un tiempo acumulado de retardo mayor que 50 minutos?",
+            "options": [
+                "$\\frac{2}{50}$",
+                "$\\frac{2}{25}$",
+                "$\\frac{10}{25}$",
+                "$\\frac{25}{50}$"
+            ],
+            "correct_option": "$\\frac{2}{25}$",
+            "difficulty": 1000,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2009 calendario A, pregunta 53 (BAS-9-004-53)",
+            "image": "s59_BAS-9-004-53.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "lectura crítica de estudios y gráficos",
+            "content": "En la siguiente gráfica se muestran las emisiones de gas carbónico, en millones de toneladas, en algunas regiones del mundo durante los años 1990 y 2002. 1050 1990 Japón 1150 2002 2300 Rusia 1500 2200 China 3100 Unión 3200 Europea 3250 5000 Estados 5800 Unidos 0 1.000 2.000 3.000 4.000 5.000 6.000 7.000 Emisión de gas carbónico (en millones de toneladas) De acuerdo con la gráfica se puede afirmar que el incremento en emisiones de gas carbónico entre 1990 y 2002 fue",
+            "options": [
+                "mayor en Estados Unidos que en China.",
+                "mayor en la Unión Europea que en China.",
+                "menor en Japón que en Rusia.",
+                "menor en la Unión Europea que en Japón."
+            ],
+            "correct_option": "menor en la Unión Europea que en Japón.",
+            "difficulty": 1000,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2009 calendario A, pregunta 54 (BAS-9-004-54)",
+            "image": "s59_BAS-9-004-54.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "¿En cuál de las siguientes gráficas se representan correctamente los resultados de la tabla?\n\nLas opciones de respuesta están en la imagen.",
+            "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option": "C",
+            "difficulty": 800,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2009 calendario B, pregunta 5 (BAS-9-005-05)",
+            "image": "s59_BAS-9-005-05.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "Según las calificaciones obtenidas en el examen, los estudiantes son clasificados como se indica a continuación ¿Cuál es la probabilidad de que el estudiante escogido esté clasificado como aprobado?",
+            "options": [
+                "$\\frac{4}{40}$",
+                "$\\frac{10}{40}$",
+                "$\\frac{14}{40}$",
+                "$\\frac{20}{40}$"
+            ],
+            "correct_option": "$\\frac{14}{40}$",
+            "difficulty": 900,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2009 calendario B, pregunta 6 (BAS-9-005-06)",
+            "image": "s59_BAS-9-005-06.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "El comité social de una empresa va a organizar una fiesta. Para ello pregunta a los 80 empleados si tienen hijos o no. Los resultados son: De los 30 hombres empleados, 20 tienen hijos. De las 50 mujeres empleadas, 36 tienen hijos. ¿Cuál es la gráfica que representa correctamente la información de la encuesta?\n\nLas opciones de respuesta están en la imagen.",
+            "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option": "B",
+            "difficulty": 900,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2009 calendario B, pregunta 7 (BAS-9-005-07)",
+            "image": "s59_BAS-9-005-07.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "Pablo tiene dos dados con forma de cubo, cada cara de los dados está marcada con un número distinto. Las caras de uno de los dados están marcadas con los números 2, 4, 6, 8 ,10, 12, respectivamente. Y las caras del otro dado, están marcadas con los números 1, 3, 5, 7, 9, 11, respectivamente. Pablo lanza los dados, luego suma los números marcados en la cara superior de cada uno, y registra el resultado. ¿Cuál de los siguientes resultados es IMPOSIBLE que obtenga Pablo?",
+            "options": [
+                "11",
+                "13",
+                "14",
+                "15"
+            ],
+            "correct_option": "14",
+            "difficulty": 1000,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2009 calendario B, pregunta 16 (BAS-9-005-16)"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "La siguiente tabla muestra el número de personas de una ciudad, que van a cine una, dos, tres, cuatro o más veces por semana ¿Cuál de los siguientes números representa mejor la cantidad de veces que una persona de esta ciudad va a cine?",
+            "options": [
+                "1",
+                "2",
+                "3",
+                "4"
+            ],
+            "correct_option": "1",
+            "difficulty": 900,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2009 calendario B, pregunta 17 (BAS-9-005-17)",
+            "image": "s59_BAS-9-005-17.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "En una sala de cine se organiza una rifa entre los asistentes a una de las funciones. Cada asistente marca la boleta de la entrada con sus datos y la introduce en una urna, al final de la función se extrae una boleta al azar. De los asistentes, $\\frac{1}{6}$ son hombres adultos, $\\frac{1}{5}$ son mujeres adultas, $\\frac{1}{3}$ son niños y $\\frac{3}{10}$ son niñas. Es menos probable que la rifa la gane",
+            "options": [
+                "una niña.",
+                "un niño.",
+                "una mujer adulta.",
+                "un hombre adulto."
+            ],
+            "correct_option": "un hombre adulto.",
+            "difficulty": 900,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2009 calendario B, pregunta 26 (BAS-9-005-26)"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "A 40 estudiantes de una institución educativa se les preguntó cuál era su asignatura preferida. Los resultados fueron registrados en la siguiente tabla: Al escoger un estudiante al azar, entre los 40 que fueron encuestados, es más probable que su materia preferida sea",
+            "options": [
+                "Matemáticas.",
+                "E. Física.",
+                "Informática.",
+                "Español."
+            ],
+            "correct_option": "E. Física.",
+            "difficulty": 900,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2009 calendario B, pregunta 28 (BAS-9-005-28)",
+            "image": "s59_BAS-9-005-28.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Medidas de tendencia central",
+            "subtopic": "media, mediana y moda",
+            "content": "¿Cuál es el promedio de las temperaturas registradas desde las 9:00 a.m. hasta la 1:00 p.m.?",
+            "options": [
+                "15 ºC",
+                "16 ºC",
+                "17 ºC",
+                "18 ºC"
+            ],
+            "correct_option": "16 ºC",
+            "difficulty": 900,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2009 calendario B, pregunta 31 (BAS-9-005-31)",
+            "image": "s59_BAS-9-005-31.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Medidas de tendencia central",
+            "subtopic": "media, mediana y moda",
+            "content": "¿Cuál es la mediana de las temperaturas registradas en las primeras 12 horas?",
+            "options": [
+                "12 ºC",
+                "13 ºC",
+                "14 ºC",
+                "15 ºC"
+            ],
+            "correct_option": "13 ºC",
+            "difficulty": 800,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2009 calendario B, pregunta 32 (BAS-9-005-32)",
+            "image": "s59_BAS-9-005-32.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "Una comercializadora vende cuatro clases de productos en dos ciudades. Durante una semana vendió 1.200 unidades de estos productos en la ciudad E y 800 unidades en la ciudad F. Las siguientes gráficas muestran los porcentajes de ventas en las dos ciudades. Porcentaje de ventas ciudad E Porcentaje de ventas ciudad F 55%% Producto 1 1155%% Producto 2 3355%% 3300%% 5500%% 222555%%% Producto 3 1155%% Producto 4 2255%% ¿Cuántas unidades del producto 2 fueron vendidas, en total, en la ciudad E?",
+            "options": [
+                "100",
+                "240",
+                "360",
+                "480"
+            ],
+            "correct_option": "360",
+            "difficulty": 1000,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2009 calendario B, pregunta 40 (BAS-9-005-40)",
+            "image": "s59_BAS-9-005-40.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Medidas de tendencia central",
+            "subtopic": "media, mediana y moda",
+            "content": "En 2005, el salario promedio de los trabajadores en Estados Unidos es más cercano al salario promedio de los trabajadores en",
+            "options": [
+                "Francia.",
+                "Canadá.",
+                "España.",
+                "Argentina."
+            ],
+            "correct_option": "Francia.",
+            "difficulty": 800,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2009 calendario B, pregunta 46 (BAS-9-005-46)",
+            "image": "s59_BAS-9-005-46.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Medidas de tendencia central",
+            "subtopic": "media, mediana y moda",
+            "content": "¿Qué porcentaje de diferencia había entre el salario promedio de los trabajadores en España y el salario promedio de los trabajadores de Estados Unidos, en 1973?",
+            "options": [
+                "30%",
+                "60%",
+                "50%",
+                "55%"
+            ],
+            "correct_option": "50%",
+            "difficulty": 900,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2009 calendario B, pregunta 47 (BAS-9-005-47)",
+            "image": "s59_BAS-9-005-47.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "Luego de realizar una encuesta se concluyó que de cada 10 personas, 6 consumen leche, y que, de las personas que consumen leche, 2 son mujeres. De acuerdo a los resultados de la encuesta, ¿cuál es la probabilidad de encontrar en un grupo de 10 personas a un hombre que consuma leche?",
+            "options": [
+                "20%",
+                "30%",
+                "40%",
+                "80%"
+            ],
+            "correct_option": "40%",
+            "difficulty": 900,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2009 calendario B, pregunta 48 (BAS-9-005-48)"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "Andrea y Camila tienen, cada una, una bolsa con cinco balotas. Cada balota está marcada con un número distinto del 1 al 5. Ellas, al tiempo, sacan sin mirar una balota de su respectiva bolsa. Gana quien saque la balota con el mayor número. En caso de sacar una balota con el mismo número hay empate. ¿Cuál es la probabilidad de que Andrea y Camila empaten?",
+            "options": [
+                "2%",
+                "5%",
+                "20%",
+                "30%"
+            ],
+            "correct_option": "20%",
+            "difficulty": 900,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2009 calendario B, pregunta 53 (BAS-9-005-53)"
+        },
+        {
+            "grade": "10",
+            "topic": "Medidas de tendencia central",
+            "subtopic": "media, mediana y moda",
+            "content": "¿Cuál es la moda de esta lista?",
+            "options": [
+                "0",
+                "2",
+                "3",
+                "4"
+            ],
+            "correct_option": "2",
+            "difficulty": 800,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2012, pregunta 1 (BAS-9-006-01)",
+            "image": "s59_BAS-9-006-01.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "¿En cuál de los siguientes diagramas circulares se representa correctamente la información de la lista?\n\nLas opciones de respuesta están en la imagen.",
+            "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option": "B",
+            "difficulty": 800,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2012, pregunta 2 (BAS-9-006-02)",
+            "image": "s59_BAS-9-006-02.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "lectura crítica de estudios y gráficos",
+            "content": "En la siguiente gráfica se muestran los resultados de los últimos cinco censos realizados en Colombia respecto a los porcentajes de alfabetismo de mujeres y hombres mayores de 15 años. 100 90 80 MUJERES 70 HOMBRES 60 50 40 30 20 10 0 1964 1973 1985 1993 2005 Año Fuente: DANE (2008) ¿Cuál o cuáles de las siguientes afirmaciones acerca de la gráfica es o son verdadera(s)? I. El porcentaje de alfabetismo en el 2005 aumentó respecto al nivel de 1964. II. En todos los censos, el porcentaje de alfabetismo en hombres fue mayor que el porcentaje de alfabetismo en mujeres. III. En los últimos 4 censos el porcentaje de alfabetismo fue superior a 80 tanto en hombres como en mujeres.",
+            "options": [
+                "I solamente.",
+                "II solamente.",
+                "I y III solamente.",
+                "II y III solamente."
+            ],
+            "correct_option": "I y III solamente.",
+            "difficulty": 1000,
+            "demanda": "argumentacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2012, pregunta 13 (BAS-9-006-13)",
+            "image": "s59_BAS-9-006-13.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "¿En cuál de las siguientes tablas la información consignada corresponde a la información de la gráfica?\n\nLas opciones de respuesta están en la imagen.",
+            "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option": "A",
+            "difficulty": 800,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2012, pregunta 14 (BAS-9-006-14)",
+            "image": "s59_BAS-9-006-14.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "lectura crítica de estudios y gráficos",
+            "content": "¿Cuál de las siguientes afirmaciones sobre el peso de Pedro es correcta?",
+            "options": [
+                "Tuvo peso normal de los 4 a los 12 años.",
+                "Tuvo peso normal de los 9 a los 12 años.",
+                "Tuvo sobrepeso de los 7 a los 9 años.",
+                "Tuvo bajo peso de los 4 a los 6 años."
+            ],
+            "correct_option": "Tuvo sobrepeso de los 7 a los 9 años.",
+            "difficulty": 900,
+            "demanda": "argumentacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2012, pregunta 15 (BAS-9-006-15)",
+            "image": "s59_BAS-9-006-15.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "Con la información que aparece en la siguiente tabla, Tania elaboró correctamente el diagrama de barras que aparece a continuación. ¿Has ido al médico en el último mes? G F E Sí No Respuesta ¿Qué números escribió Tania en la posición indicada por los óvalos E, F y G respectivamente?",
+            "options": [
+                "0, 40, 120",
+                "0, 100, 200",
+                "40, 120, 150",
+                "50, 100, 150"
+            ],
+            "correct_option": "50, 100, 150",
+            "difficulty": 900,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2012, pregunta 16 (BAS-9-006-16)",
+            "image": "s59_BAS-9-006-16.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "probabilidad frecuencial y simulación",
+            "content": "Observa los resultados obtenidos luego de lanzar un dado corriente 10, 100 y 1.000 veces. De acuerdo con los resultados de la tabla, si el dado se lanza 10.000 veces, es de esperar que se obtengan 3 puntos, aproximadamente",
+            "options": [
+                "1.600 veces.",
+                "3.000 veces.",
+                "5.000 veces.",
+                "6.500 veces."
+            ],
+            "correct_option": "1.600 veces.",
+            "difficulty": 1000,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2012, pregunta 24 (BAS-9-006-24)",
+            "image": "s59_BAS-9-006-24.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "En una bodega hay 100 bicicletas de dos marcas distintas M y P disponibles para vender, 40 bicicletas de la marca M y 60 bicicletas de la marca P. El 40% de las bicicletas de marca M tienen 1 año de garantía, y las demás de la misma marca tienen 6 meses de garantía. El 50% de las bicicletas de marca P tienen 1 año de garantía, y las demás de la misma marca tienen 4 meses de garantía. Si un vendedor elige al azar una bicicleta para exhibirla, ¿cuál es la probabilidad de que la bicicleta elegida sea de la marca P y tenga 1 año de garantía?",
+            "options": [
+                "10%.",
+                "20%.",
+                "30%.",
+                "50%."
+            ],
+            "correct_option": "30%.",
+            "difficulty": 1000,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2012, pregunta 26 (BAS-9-006-26)"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "En la gráfica se muestra el número de enlatados de durazno producidos por una empresa durante los 3 primeros meses del año. En la tabla se muestra el porcentaje de estos enlatados que han sido vendidos. 50.000 40.000 30.000 20.000 10.000 Enero Febrero Marzo Meses ¿Cuántos enlatados de durazno vendieron en marzo?",
+            "options": [
+                "9.000",
+                "16.000",
+                "24.000",
+                "40.000"
+            ],
+            "correct_option": "16.000",
+            "difficulty": 900,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2012, pregunta 27 (BAS-9-006-27)",
+            "image": "s59_BAS-9-006-27.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "Andrés y David están entrenando para un campeonato de pimpón. En la siguiente tabla aparece el ganador de cada uno de los últimos 10 partidos jugados entre ellos. De acuerdo con la información de la tabla, ¿cuál es la observación de mayor probabilidad con respecto al ganador en estos 10 juegos?",
+            "options": [
+                "David, porque ganó los 2 últimos juegos.",
+                "Andrés, porque ganó los 2 primeros juegos.",
+                "David, porque ganó 6 de 10 juegos.",
+                "Andrés, porque ganó 4 de 10 juegos."
+            ],
+            "correct_option": "David, porque ganó 6 de 10 juegos.",
+            "difficulty": 1000,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2012, pregunta 28 (BAS-9-006-28)",
+            "image": "s59_BAS-9-006-28.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "¿Cuál es la marca de helado que más ha vendido el distribuidor en estas cuatro tiendas?",
+            "options": [
+                "El Fresco",
+                "Hela 2",
+                "Delicioso",
+                "San Alberto"
+            ],
+            "correct_option": "Hela 2",
+            "difficulty": 800,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2012, pregunta 31 (BAS-9-006-31)",
+            "image": "s59_BAS-9-006-31.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "probabilidad frecuencial y simulación",
+            "content": "Un estudiante dejó caer una pelota 6 veces desde la azotea de un edificio de 20 m de altura. En la siguiente tabla, el estudiante registró el tiempo que tardó la pelota en llegar al suelo, en cada una de las caídas. ¿Cuál de los siguientes tiempos de caída fue menos probable, al observar los datos recolectados?",
+            "options": [
+                "1,9 segundos.",
+                "2 segundos.",
+                "2,1 segundos.",
+                "3 segundos."
+            ],
+            "correct_option": "3 segundos.",
+            "difficulty": 900,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2012, pregunta 37 (BAS-9-006-37)",
+            "image": "s59_BAS-9-006-37.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "lectura crítica de estudios y gráficos",
+            "content": "En las siguientes gráficas se muestra el registro de ventas de dos marcas de computadores, en un almacén durante una semana. 9 9 8 8 7 7 6 6 5 5 ACCES APER 4 4 3 3 2 2 1 1 0 0 Lun. Mar. Mié. Jue. Vie. Lun. Mar. Mié. Jue. Vie. Días de la semana Días de la semana ¿Cuál de las siguientes afirmaciones es verdadera?",
+            "options": [
+                "El martes se vendieron más computadores de la marca APER.",
+                "El viernes se vendieron más computadores de la marca ACCES.",
+                "El jueves se vendieron igual cantidad de computadores de ambas marcas.",
+                "El lunes se vendieron menos computadores de la marca ACCES."
+            ],
+            "correct_option": "El lunes se vendieron menos computadores de la marca ACCES.",
+            "difficulty": 1000,
+            "demanda": "argumentacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2012, pregunta 40 (BAS-9-006-40)",
+            "image": "s59_BAS-9-006-40.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "En el colegio «Nuevo País», los 200 estudiantes de primaria y los 300 de secundaria votaron para elegir al Personero de los estudiantes. En la tabla 1 y en la tabla 2 se presenta información sobre los resultados. ¿Cuántos votos obtuvo el candidato $G$ en secundaria?",
+            "options": [
+                "40",
+                "60",
+                "140",
+                "200"
+            ],
+            "correct_option": "140",
+            "difficulty": 1000,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2012, pregunta 48 (BAS-9-006-48)",
+            "image": "s59_BAS-9-006-48.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "conteo básico",
+            "content": "Para determinar el uniforme de un equipo de fútbol se debe elegir entre 3 colores de medias, 2 colores de pantaloneta y 4 colores de camiseta. Todas las combinaciones de medias, pantalonetas y camisetas son posibles. ¿Cuál es la expresión que permite calcular el número de posibilidades distintas que hay de escoger el uniforme?",
+            "options": [
+                "3 + 2 + 4",
+                "3 x 2 x 4",
+                "3 x 4 + 2",
+                "(3 + 2) x 4"
+            ],
+            "correct_option": "3 x 2 x 4",
+            "difficulty": 900,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2012, pregunta 51 (BAS-9-006-51)"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "Un grupo de amigos juega “Lanza y acierta”. Cada jugador en su turno: 1 oca tres fichas en casillas distintas en un tablero como el siguiente: $\\frac{.Col}{2}$ 3 4 5 6 7 8 9 10 11 12 2. Lanza dos dados y suma el número de puntos de las caras superiores 3. Se anota un punto si el resultado anterior coincide con el número de una de las casillas donde colocó las fichas. ¿Cuáles son las casillas que un jugador debe escoger para tener mayor probabilidad de ganar un punto?",
+            "options": [
+                "2, 3 y 4",
+                "2, 7 y 12",
+                "6, 7 y 8",
+                "10, 11 y 12"
+            ],
+            "correct_option": "6, 7 y 8",
+            "difficulty": 1000,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2012, pregunta 52 (BAS-9-006-52)"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "En una encuesta, se les preguntó a los estudiantes de un grupo sobre su deporte favorito. Algunos resultados se presentan en la siguiente tabla. ¿Cuál o cuáles de los siguientes datos se puede(n) obtener a partir de la información presentada? I. El número de estudiantes del grupo que prefiere baloncesto. II. El número de estudiantes del grupo que prefiere ajedrez. III. El porcentaje de estudiantes del grupo que prefiere fútbol.",
+            "options": [
+                "I solamente.",
+                "I y II solamente.",
+                "I y III solamente.",
+                "III solamente."
+            ],
+            "correct_option": "I y III solamente.",
+            "difficulty": 900,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2012, pregunta 53 (BAS-9-006-53)",
+            "image": "s59_BAS-9-006-53.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "La gráfica muestra el consumo de agua, en metros cúbicos (m³), de tres viviendas en 7 bimestres. 45 40 Vivienda P 35 Vivienda Q 30 Vivienda R 25 1 2 3 4 5 6 7 Bimestre Gráfica ¿En cuál de los bimestres las tres viviendas consumieron la misma cantidad de agua?",
+            "options": [
+                "en el 2.",
+                "en el 4.",
+                "en el 6.",
+                "en el 7."
+            ],
+            "correct_option": "en el 4.",
+            "difficulty": 1000,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2013, pregunta 4 (BAS-9-007-04)",
+            "image": "s59_BAS-9-007-04.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "La siguiente gráfica representa el número de horas diarias que un grupo de estudiantes navega en internet. 6 5 4 3 2 1 0 1 2 3 4 5 6 Número de estudiantes Gráfica ¿Cuál de las siguientes tablas representa correctamente la información de la gráfica?\n\nLas opciones de respuesta están en la imagen.",
+            "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option": "B",
+            "difficulty": 800,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2013, pregunta 5 (BAS-9-007-05)",
+            "image": "s59_BAS-9-007-05.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "La tabla muestra información referente a las edades y al deporte practicado por un grupo de estudiantes de grado 9 de un colegio. Para la inauguración de los juegos intercursos del colegio, se debe elegir, al azar, uno de estos estudiantes para llevar la antorcha. l. La probabilidad de que el estudiante tenga 14 años es igual a la probabilidad de que tenga 15 ó más. ll. La probabilidad de que el estudiante practique baloncesto es menor que la probabilidad de que practique voleibol. lll. La probabilidad de que el estudiante tenga 13 años y practique voleibol es mayor que la probabilidad de que tenga 13 años y practique fútbol. ¿Cuál(es) de las anteriores afirmaciones es (son) verdadera(s)?",
+            "options": [
+                "l y ll solamente.",
+                "ll y lll solamente.",
+                "l solamente.",
+                "lll solamente."
+            ],
+            "correct_option": "l y ll solamente.",
+            "difficulty": 900,
+            "demanda": "argumentacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2013, pregunta 6 (BAS-9-007-06)",
+            "image": "s59_BAS-9-007-06.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "La tabla registra los porcentajes de erosión, humedad y nutrientes de un bosque que no ha sido intervenido por los humanos. El diagrama que representa apropiadamente la información anterior es\n\nLas opciones de respuesta están en la imagen.",
+            "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option": "C",
+            "difficulty": 900,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2013, pregunta 8 (BAS-9-007-08)",
+            "image": "s59_BAS-9-007-08.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "Para facturar el consumo de energía de una vivienda en la que no se pudo realizar la lectura del contador, la empresa de energía promedió el consumo de los últimos 6 meses. En la gráfica aparece el consumo, en Kwh, de esta vivienda en esos meses. Evolución del consumo 250 193 200 177 167 155 146 150 140 100 50 0 Enero Febrero Marzo Abril Mayo Junio Periodo facturado Gráfica Con este procedimiento, ¿cuántos Kwh facturó la empresa de energía en esta vivienda?",
+            "options": [
+                "163",
+                "166",
+                "177",
+                "193"
+            ],
+            "correct_option": "163",
+            "difficulty": 1000,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2013, pregunta 14 (BAS-9-007-14)",
+            "image": "s59_BAS-9-007-14.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "lectura crítica de estudios y gráficos",
+            "content": "La tabla representa los resultados de las entrevistas realizadas por el departamento de recursos humanos de una empresa a 6 aspirantes a un cargo. Tabla Si a la empresa le interesa contratar un trabajador que no estudie actualmente, tenga moto y una aspiración salarial que no supere los 600.000 pesos, es correcto afirmar que la empresa",
+            "options": [
+                "puede seleccionarlo, porque cualquiera de los seis aspirantes cumple con los requisitos exigidos.",
+                "puede seleccionarlo, porque al menos un aspirante reúne los requisitos exigidos.",
+                "no puede seleccionarlo, porque los aspirantes que tienen moto, estudian.",
+                "no puede seleccionarlo, porque los aspirantes que tienen menor aspiración salarial no tienen moto."
+            ],
+            "correct_option": "puede seleccionarlo, porque al menos un aspirante reúne los requisitos exigidos.",
+            "difficulty": 1000,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2013, pregunta 16 (BAS-9-007-16)",
+            "image": "s59_BAS-9-007-16.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "Un estudio realizado en el año 2010 por Analitika Research & Marketing, presentó las siguientes gráficas, relacionadas con el tiempo de conexión de los usuarios, de tres redes sociales. HORAS QUE PERMANECE CONECTADO A LAS REDES SOCIALES SEMANALMENTE Twitter Hi5 MySpace De 4 a Más de 7 Más de 7 De 4 a Más de 7 menos de 6 6% 12% menos de 6 5% 2% 4% De 4 a Menos de De 1 a De 1 a menos de 6 1 hora menos de 4 menos de 4 6% 46% 14% 19% De 1 a Menos de Menos de menos de 4 1 hora 1 hora 36% 73% 77% Tomado de: Analitika Research y Marketing (2010). De acuerdo con la información, al escoger una de estas redes es más frecuente que los usuarios de esta red se conecten semanalmente",
+            "options": [
+                "menos de 1 hora.",
+                "de 1 hora a menos de 4 horas.",
+                "de 4 horas a menos de 6 horas.",
+                "más de 7 horas."
+            ],
+            "correct_option": "menos de 1 hora.",
+            "difficulty": 1000,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2013, pregunta 18 (BAS-9-007-18)",
+            "image": "s59_BAS-9-007-18.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "La tabla muestra información referente al nivel educativo y al género de los empleados de una empresa. Tabla En la empresa, se va elegir al azar un(a) empleado(a) para financiarle estudios profesionales o de posgrado. La probabilidad de elegir una mujer que tenga estudios universitarios es igual a la probabilidad de que el(la) elegido(a) tenga estudios",
+            "options": [
+                "universitarios y sea de cualquier género.",
+                "técnicos o universitarios y sea de cualquier género.",
+                "de cualquier nivel y sea hombre.",
+                "de bachillerato y sea hombre."
+            ],
+            "correct_option": "de bachillerato y sea hombre.",
+            "difficulty": 1000,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2013, pregunta 26 (BAS-9-007-26)",
+            "image": "s59_BAS-9-007-26.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "La gráfica muestra información sobre los ingresos en millones de pesos de una empresa en los últimos 5 años. 1.100 1.000 900 800 700 600 500 400 300 200 100 2006 2007 2008 2009 2010 Años Gráfica Si la tendencia se mantuvo, los ingresos de 2011 aumentaron respecto a los de 2010, aproximadamente,",
+            "options": [
+                "entre 10 y 14 millones de pesos.",
+                "entre 17 y 21 millones de pesos.",
+                "entre 24 y 28 millones de pesos.",
+                "entre 31 y 35 millones de pesos."
+            ],
+            "correct_option": "entre 10 y 14 millones de pesos.",
+            "difficulty": 1000,
+            "demanda": "argumentacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2013, pregunta 27 (BAS-9-007-27)",
+            "image": "s59_BAS-9-007-27.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Medidas de tendencia central",
+            "subtopic": "media, mediana y moda",
+            "content": "La gráfica muestra el costo aproximado (en miles de pesos) del flete de transporte de carga desde Bogotá hacia algunos destinos de Colombia. 145 125 75 65 44 39 Tumaco Pasto Cali B/manga. V/cencio. Duitama Destino Gráfica Tomado de Decreto 2663 de julio 21 de 2008 con base en la resolución 3175 de 2008 De acuerdo con la información de la gráfica, el costo promedio del flete (en miles de pesos), en estas ciudades, está entre",
+            "options": [
+                "39 y 65",
+                "44 y 65",
+                "75 y 125",
+                "125 y 135"
+            ],
+            "correct_option": "75 y 125",
+            "difficulty": 1000,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2013, pregunta 28 (BAS-9-007-28)",
+            "image": "s59_BAS-9-007-28.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "La gráfica representa las preferencias deportivas de todos los estudiantes de un colegio. Natación Atletismo 7% 12% Patinaje 8% Baloncesto 15% Ciclismo 25% Fútbol 33% Gráfica Treinta estudiantes prefieren baloncesto. ¿Cuántos estudiantes hay en el colegio?",
+            "options": [
+                "100",
+                "150",
+                "200",
+                "300"
+            ],
+            "correct_option": "200",
+            "difficulty": 900,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2013, pregunta 29 (BAS-9-007-29)",
+            "image": "s59_BAS-9-007-29.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "Cada uno de los cinco estudiantes que participan en un experimento lanza 96 veces un dado de seis caras marcadas con los números 1, 2, 3, 4, 5 y 6. La siguiente tabla de frecuencias registra el número de veces que cayó el dado en cada una de las caras. Si se repite este experimento con 500 estudiantes y se consideran las frecuencias de dos de las caras, es razonable esperar que al restar estas dos frecuencias, el resultado se aproxime a",
+            "options": [
+                "0",
+                "16",
+                "500",
+                "1.000"
+            ],
+            "correct_option": "0",
+            "difficulty": 1000,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2013, pregunta 32 (BAS-9-007-32)",
+            "image": "s59_BAS-9-007-32.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "La siguiente gráfica representa la distribución de las acciones de una empresa entre sus socios. Distribución de acciones Socio 5 Socio 1 30% 18% Socio 2 15% Socio 4 Socio 3 27% 10% Gráfica Ciento treinta y dos acciones de la compañía pertenecen a los socios 1 y 2. ¿Cuántas acciones tiene el socio 5?",
+            "options": [
+                "30",
+                "120",
+                "165",
+                "280"
+            ],
+            "correct_option": "120",
+            "difficulty": 900,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2013, pregunta 38 (BAS-9-007-38)",
+            "image": "s59_BAS-9-007-38.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "Paula está jugando con una ruleta dividida en tres sectores, 1, 2 y 3. Hasta el momento, ella la ha hecho girar 30 veces y ha anotado los sectores en los que se ha detenido, como se muestra en la tabla. De acuerdo con la información anterior, si Paula hace girar de nuevo la ruleta, la probabilidad de que se detenga en 1 es",
+            "options": [
+                "igual a la probabilidad de que se detenga en 2.",
+                "la mitad de la probabilidad de que se detenga en 2.",
+                "el doble de la probabilidad de que se detenga en 3.",
+                "el triple de la probabilidad de que se detenga en 3."
+            ],
+            "correct_option": "el triple de la probabilidad de que se detenga en 3.",
+            "difficulty": 1000,
+            "demanda": "argumentacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2013, pregunta 48 (BAS-9-007-48)",
+            "image": "s59_BAS-9-007-48.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "En un grupo de 600 personas hay 375 fumadores, 200 de los cuales tienen una enfermedad respiratoria. Entre los no fumadores del grupo, 50 tienen una enfermedad respiratoria. ¿Cuál es la probabilidad de seleccionar al azar una persona de este grupo, que sea fumadora y no tenga enfermedad respiratoria?",
+            "options": [
+                "$\\frac{175}{600}$",
+                "$\\frac{200}{600}$",
+                "$\\frac{250}{600}$",
+                "$\\frac{350}{600}$"
+            ],
+            "correct_option": "$\\frac{175}{600}$",
+            "difficulty": 1000,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2013, pregunta 52 (BAS-9-007-52)"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "lectura crítica de estudios y gráficos",
+            "content": "Una empresa utiliza teléfonos que registran la duración y la frecuencia de las últimas 20 llamadas. En la tabla se organizó el registro de uno de estos teléfonos. La información de la tabla permite concluir correctamente que:",
+            "options": [
+                "El número de llamadas que duraron entre 16 y 20 minutos es mayor que el número de llamadas que duraron entre 4 y 8 minutos.",
+                "La mitad de las llamadas duraron 16 minutos o más.",
+                "El número de llamadas que duraron entre 8 y 16 minutos es mayor que el número de llamadas que duraron entre 16 y 24 minutos.",
+                "La quinta parte de las llamadas duraron 10 minutos."
+            ],
+            "correct_option": "El número de llamadas que duraron entre 8 y 16 minutos es mayor que el número de llamadas que duraron entre 16 y 24 minutos.",
+            "difficulty": 900,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2013, pregunta 53 (BAS-9-007-53)",
+            "image": "s59_BAS-9-007-53.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "La gráfica presenta el total nacional, en miles, de ocupados (personas con actividad laboral propia o externa), desocupados (personas sin actividad laboral propia o externa), empleados insatisfechos con su trabajo y empleados en proceso de cambio de trabajo de Colombia, durante los años 2009 y 2010. 45.000 40.000 35.000 13.229 12.938 Desocupados 30.000 2.736 2.282 Empleados en proceso 25.000 7.090 de cambio de trabajo 6.220 20.000 Empleados insatisfechos 15.000 con su trabajo 10.000 18.427 19.215 Ocupados 5.000 0 Fuente: DANE (2010). 2009 2010 Gráfica ¿Cuál de las siguientes tablas representa correctamente la información anterior ?\n\nLas opciones de respuesta están en la imagen.",
+            "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option": "C",
+            "difficulty": 1000,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2014, pregunta 1 (BAS-9-008-01)",
+            "image": "s59_BAS-9-008-01.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "La tabla muestra la frecuencia cardiaca, medida en latidos del corazón por minuto (lpm) de Pedro y Claudia, durante 6 minutos. ¿Cuál de las siguientes gráficas representa correctamente la frecuencia cardiaca de Pedro y Claudia durante los 6 minutos? Frecuencia cardiaca de Pedro Frecuencia cardiaca de Claudia\n\nLas opciones de respuesta están en la imagen.",
+            "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option": "C",
+            "difficulty": 1000,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2014, pregunta 2 (BAS-9-008-02)",
+            "image": "s59_BAS-9-008-02.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "La gráfica muestra la variación porcentual mensual de ventas del comercio minorista en una ciudad. Marzo Febrero 2010 Enero Diciembre 2011 Noviembre Octubre Septiembre Agosto Julio Junio Mayo Abril Marzo -8 -6 -4 -2 0 2 4 6 8 10 12 Variación porcentual Gráfica La tabla que representa correctamente la información de la gráfica es\n\nLas opciones de respuesta están en la imagen.",
+            "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option": "C",
+            "difficulty": 1000,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2014, pregunta 3 (BAS-9-008-03)",
+            "image": "s59_BAS-9-008-03.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "La gráfica representa el número de hombres y de mujeres de una región del país que compraron moto en un concesionario, durante el segundo semestre del año pasado. 10 9 9 9 8 8 7 7 Hombres 7 6 6 Mujeres 6 5 5 4 4 4 3 3 2 2 1 0 Jul. Ago. Sep. Oct. Nov. Dic. Gráfica Meses Se va a premiar un comprador, elegido al azar, con un bono de 500.000 pesos en mantenimiento de la moto. De acuerdo con la información de la gráfica es correcto afirmar:",
+            "options": [
+                "La probabilidad de que el ganador del bono sea una mujer es igual a la probabilidad de que sea un hombre.",
+                "Si el ganador del bono es una mujer, es más probable que haya comprado la moto entre julio y septiembre, que entre octubre y diciembre.",
+                "La probabilidad de que el ganador del bono sea un hombre es menor que la probabilidad de que sea una mujer.",
+                "Si el ganador del bono es un hombre, es igualmente probable que haya comprado la moto entre julio y agosto, que entre noviembre y diciembre."
+            ],
+            "correct_option": "Si el ganador del bono es un hombre, es igualmente probable que haya comprado la moto entre julio y agosto, que entre noviembre y diciembre.",
+            "difficulty": 1000,
+            "demanda": "argumentacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2014, pregunta 12 (BAS-9-008-12)",
+            "image": "s59_BAS-9-008-12.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Medidas de tendencia central",
+            "subtopic": "media, mediana y moda",
+            "content": "Un grupo de 6 estudiantes de un curso está organizando un paseo y después de hacer el presupuesto, determinan que requieren en promedio 45.000 pesos por estudiante. La tabla muestra la cantidad de dinero que aportó cada uno de los estudiantes. Con este presupuesto, ¿es posible realizar el paseo?",
+            "options": [
+                "Sí, porque el promedio del dinero recolectado es aproximadamente el doble del requerido.",
+                "Sí, porque el promedio del dinero recolectado es 3.000 mayor que el requerido.",
+                "No, porque el promedio del dinero recolectado es aproximadamente la mitad del requerido.",
+                "No, porque el promedio del dinero recolectado es 3.000 menor que el requerido."
+            ],
+            "correct_option": "Sí, porque el promedio del dinero recolectado es 3.000 mayor que el requerido.",
+            "difficulty": 1000,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2014, pregunta 15 (BAS-9-008-15)",
+            "image": "s59_BAS-9-008-15.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "En un estudio estadístico se le pregunta a un grupo de personas sobre su edad, salario, número de hijos, estado civil y número de personas del grupo familiar. A continuación se muestra una de las gráficas que se elaboraron para presentar los resultados del estudio. 9% 23% 14% 0 $\\frac{1}{2}$ 18% $\\frac{3}{M}$ás de 3 36% Gráfica Esta gráfica puede corresponder a información sobre",
+            "options": [
+                "la edad de las personas.",
+                "el salario.",
+                "el número de hijos.",
+                "el número de personas del grupo familiar."
+            ],
+            "correct_option": "el número de hijos.",
+            "difficulty": 1000,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2014, pregunta 23 (BAS-9-008-23)",
+            "image": "s59_BAS-9-008-23.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "En un concurso hay una urna con 2 fichas rojas y 2 fichas blancas. Un jugador selecciona al azar una ficha de la urna, sin devolver esta. Luego, selecciona al azar una segunda ficha. Si tiene el mismo color de la primera gana el juego. ¿En cuál de los siguientes diagramas se representan las posibilidades de ganar que tiene un jugador?\n\nLas opciones de respuesta están en la imagen.",
+            "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option": "D",
+            "difficulty": 1000,
+            "demanda": "argumentacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2014, pregunta 24 (BAS-9-008-24)",
+            "image": "s59_BAS-9-008-24.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Medidas de tendencia central",
+            "subtopic": "media, mediana y moda",
+            "content": "Para mejorar el estado físico de un atleta, el entrenador del equipo le sugirió correr en promedio 2.500 metros diarios durante un mes. El diagrama muestra los porcentajes correspondientes a las diferentes distancias recorridas durante el mes. 3.000 1.500 metros metros 10% 30% 2.500 2.000 metros metros 40% 20% Gráfica ¿Cumplió el atleta la sugerencia del entrenador?",
+            "options": [
+                "Sí, porque el promedio de las distancias recorridas es 2.500 metros.",
+                "Sí, porque el promedio de las distancias recorridas es 2.750 metros.",
+                "No, porque el promedio de las distancias recorridas es 2.000 metros.",
+                "No, porque el promedio de las distancias recorridas es 2.150 metros."
+            ],
+            "correct_option": "No, porque el promedio de las distancias recorridas es 2.150 metros.",
+            "difficulty": 900,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2014, pregunta 26 (BAS-9-008-26)",
+            "image": "s59_BAS-9-008-26.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "Los 400 estudiantes de un colegio se clasificaron en cinco grupos, de acuerdo con su edad en años, así: 0 a 10, 11 a 13, 14 a 16, 17 a 19 y 20 a 22. Se sabe que la probabilidad de seleccionar al azar un estudiante del colegio con edades entre 11 y 16 años es del 60%. ¿Cuál de las siguientes tablas puede representar correctamente la clasificación y distribución de los estudiantes del colegio?\n\nLas opciones de respuesta están en la imagen.",
+            "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option": "C",
+            "difficulty": 1000,
+            "demanda": "argumentacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2014, pregunta 27 (BAS-9-008-27)",
+            "image": "s59_BAS-9-008-27.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "Angélica y Laura son jugadoras destacadas de tenis de mesa. La tabla registra los partidos ganados y perdidos por cada una, en los últimos 20 enfrentamientos entre ellas. P: partido perdido. G: partido ganado. Tabla Según los resulados presentados en los 20 partidos, la probabilidad que tuvo Laura de ganar fue",
+            "options": [
+                "la tercera parte de la probabilidad que tuvo Angélica de ganar.",
+                "la mitad de la probabilidad que tuvo Angélica de ganar.",
+                "igual a la probabilidad que tuvo Angélica de ganar.",
+                "tres veces la probabilidad que tuvo Angélica de ganar."
+            ],
+            "correct_option": "la tercera parte de la probabilidad que tuvo Angélica de ganar.",
+            "difficulty": 900,
+            "demanda": "argumentacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2014, pregunta 28 (BAS-9-008-28)",
+            "image": "s59_BAS-9-008-28.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "En la gráfica se representa la distribución de los estudiantes de una escuela de natación en 4 niveles: principiante, básico, medio y alto, al iniciar el curso de vacaciones. Nº. Estudiantes 300 250 200 150 100 50 0 Niveles Principiante Básico Medio Alto Gráfica Transcurridas dos semanas del curso, el 30% de los estudiantes que estaban en nivel medio, es decir, 75 estudiantes, ascendió al nivel alto. ¿Cuántos estudiantes quedaron en el nivel alto?",
+            "options": [
+                "75",
+                "80",
+                "125",
+                "175"
+            ],
+            "correct_option": "125",
+            "difficulty": 900,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2014, pregunta 31 (BAS-9-008-31)",
+            "image": "s59_BAS-9-008-31.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "probabilidad frecuencial y simulación",
+            "content": "Alberto va a participar en un torneo de tiro al blanco con lanzamiento de dardos, utilizando un tablero como el que aparece en la ilustración. En una de sus prácticas, Alberto registró las veces que cayó el dardo en cada zona. Figura Tabla De acuerdo con las obervaciones si el dardo cayó en el tablero, la probabilidad de que haya caído en la zona E fue",
+            "options": [
+                "igual que la probabilidad de que haya caído en la zona F o en la H.",
+                "mayor que la probabilidad de que haya caído en la zona G o en la H.",
+                "igual que la probabilidad de que haya caído en la zona H.",
+                "menor que la probabilidad de que haya caído en la zona G."
+            ],
+            "correct_option": "mayor que la probabilidad de que haya caído en la zona G o en la H.",
+            "difficulty": 900,
+            "demanda": "argumentacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2014, pregunta 34 (BAS-9-008-34)",
+            "image": "s59_BAS-9-008-34.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "lectura crítica de estudios y gráficos",
+            "content": "A continuación se presenta una gráfica publicada por la UNICEF que relaciona edad (en meses) de los niños y peso (en kilogramos) mínimo y máximo esperado. 1 año 2 años 3 años Alimentación 18 complementaria LACTANCIA 17 LACTANCIA PROLONGADA PESO MÁXIMO ESPERADO EXCLUSIVA 16 16 15 15 14 14 13 13 13 12 12 PESO MÍNIMO ESPERADO 12 11 11 11 10 10 10 9 9 9 8 8 8 7 7 7 6 6 6 5 5 2526272829303132333435 4 Edad en meses 3 1314151617181920212223 2 3 años Edad en meses 1 2 3 4 5 6 7 8 9 1011 Edad en meses 2 años 1 año Gráfica De la información presentada en la gráfica, es correcto concluir que",
+            "options": [
+                "de los 0 a los 3 años, el peso mínimo de un niño debería duplicarse.",
+                "entre 1 y 2 años el aumento de peso máximo esperado es 14 kilos.",
+                "a los 6 meses un niño debería pesar entre 6 y 9 kilos.",
+                "a los 2 años, un niño debería pesar mínimo 14 kilos."
+            ],
+            "correct_option": "a los 6 meses un niño debería pesar entre 6 y 9 kilos.",
+            "difficulty": 1000,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2014, pregunta 35 (BAS-9-008-35)",
+            "image": "s59_BAS-9-008-35.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "La siguiente gráfica presenta información referida al género de película preferido por los estudiantes de un colegio. Animadas Acción 22% 32% Drama 12% Terror Ciencia ficción 14% 20% Gráfica Sesenta y tres estudiantes prefieren las películas de terror. ¿Cuántos prefieren las de ciencia ficción?",
+            "options": [
+                "20",
+                "90",
+                "97",
+                "105"
+            ],
+            "correct_option": "90",
+            "difficulty": 1000,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2014, pregunta 40 (BAS-9-008-40)",
+            "image": "s59_BAS-9-008-40.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Medidas de tendencia central",
+            "subtopic": "media, mediana y moda",
+            "content": "La gráfica muestra el número de estudiantes que asistió a una biblioteca escolar durante una semana. 12 10 8 6 4 2 0 Lunes Martes Miércoles Jueves Viernes Días de la semana escolar Gráfica ¿Cuál es el promedio diario de asistencia a la biblioteca durante esta semana?",
+            "options": [
+                "6",
+                "7",
+                "8",
+                "10"
+            ],
+            "correct_option": "7",
+            "difficulty": 1000,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2014, pregunta 46 (BAS-9-008-46)",
+            "image": "s59_BAS-9-008-46.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "lectura crítica de estudios y gráficos",
+            "content": "Para seleccionar los géneros musicales con los cuales se va a animar una fiesta de 15 años, se realizó una encuesta sobre preferencias, a un grupo de jóvenes. La gráfica muestra información obtenida en la encuesta. 35% 30% 15% 15% 5% Gráfica Pop Vallenato Reguetón Electrónica Tropical De la información anterior se puede concluir que en la fiesta debería predominar",
+            "options": [
+                "la música tropical.",
+                "el reguetón.",
+                "el vallenato.",
+                "la música electrónica."
+            ],
+            "correct_option": "el reguetón.",
+            "difficulty": 800,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2014, pregunta 47 (BAS-9-008-47)",
+            "image": "s59_BAS-9-008-47.webp"
+        },
+        {
+            "grade": "11",
+            "topic": "Técnicas de conteo",
+            "subtopic": "permutaciones",
+            "content": "Para conformar el comité ecológico de un curso se requiere seleccionar al presidente, vicepresidente y secretario entre cuatro estudiantes de un curso. ¿De cuántas formas diferentes es posible organizar este comité?",
+            "options": [
+                "3",
+                "4",
+                "12",
+                "24"
+            ],
+            "correct_option": "24",
+            "difficulty": 900,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º Matemáticas 2014, pregunta 53 (BAS-9-008-53)"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "De acuerdo con el diagrama, el período en el que el ciclista tuvo su mayor rendimiento fue",
+            "options": [
+                "1996 - 1997",
+                "1997 - 1998",
+                "1998 - 1999",
+                "1999 - 2000"
+            ],
+            "correct_option": "1997 - 1998",
+            "difficulty": 800,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º · abril de 2003, pregunta 12 (SABER9-2003-12)",
+            "image": "s59_SABER9-2003-12.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "Para el período 2001 - 2002 se podría esperar que el rendimiento del ciclista",
+            "options": [
+                "baje, porque así ha sido desde 1998",
+                "se mantenga en 25%, porque con ese rendimiento comenzó en 1996",
+                "aumente el 50%, porque la gráfica así lo muestra en el período 1996 - 1997",
+                "aumente, teniendo en cuenta el promedio de rendimiento en el período 1996 - 2001"
+            ],
+            "correct_option": "baje, porque así ha sido desde 1998",
+            "difficulty": 800,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º · abril de 2003, pregunta 13 (SABER9-2003-13)",
+            "image": "s59_SABER9-2003-13.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "La niña que tiene la mayor probabilidad de ganar la muñeca es",
+            "options": [
+                "Yuly",
+                "Constanza",
+                "Andrea",
+                "Nidia"
+            ],
+            "correct_option": "Andrea",
+            "difficulty": 800,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º · abril de 2003, pregunta 18 (SABER9-2003-18)",
+            "image": "s59_SABER9-2003-18.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "espacio muestral y probabilidad clásica",
+            "content": "Para sortear los lugares donde se prestará el servicio militar, el Ejército Nacional dispone de balotas blancas y verdes, como lo muestra la siguiente tabla. Si en una urna se depositan todas la balotas, la probabilidad de sacar una balota blanca es de",
+            "options": [
+                "$\\frac{1}{4}$",
+                "$\\frac{1}{3}$",
+                "$\\frac{7}{15}$",
+                "$\\frac{8}{15}$"
+            ],
+            "correct_option": "$\\frac{8}{15}$",
+            "difficulty": 900,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º · abril de 2003, pregunta 23 (SABER9-2003-23)",
+            "image": "s59_SABER9-2003-23.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Medidas de tendencia central",
+            "subtopic": "media ponderada y datos agrupados",
+            "content": "¿Cuál fue la nota final del estudiante?",
+            "options": [
+                "2,5",
+                "3,0",
+                "3,5",
+                "4,0"
+            ],
+            "correct_option": "3,0",
+            "difficulty": 800,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º · abril de 2003, pregunta 32 (SABER9-2003-32)",
+            "image": "s59_SABER9-2003-32.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Medidas de tendencia central",
+            "subtopic": "media ponderada y datos agrupados",
+            "content": "Si se asignaran porcentajes diferentes a cada aspecto, como se indica a continuación Participación 20 % Apuntes 30 % Examen 20 % Trabajos 30 % y se sabe que con menos de 3,0 como calificación final se pierde, ¿el estudiante habría perdido la materia?",
+            "options": [
+                "Si, porque el estudiante tiene calificaciones por debajo de 3,0 en dos de los aspectos evaluados",
+                "No, porque no importa que se cambien los porcentajes, pues las calificaciones se mantienen",
+                "Sí, porque la calificación obtenida sería 2,85",
+                "No, porque al promediar las notas obtiene 3,0"
+            ],
+            "correct_option": "Sí, porque la calificación obtenida sería 2,85",
+            "difficulty": 900,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 9.º · abril de 2003, pregunta 33 (SABER9-2003-33)",
+            "image": "s59_SABER9-2003-33.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "¿Cuál de las siguientes placas NO cumple con las reglas establecidas?",
+            "options": [
+                "B 442",
+                "A 427",
+                "B 247",
+                "A 724"
+            ],
+            "correct_option": "B 442",
+            "difficulty": 600,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 5.º · abril de 2003, pregunta 1 (SABER5-2003-01)",
+            "image": "s59_SABER5-2003-01.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Probabilidad y experimentos aleatorios",
+            "subtopic": "conteo básico",
+            "content": "¿Cuántas placas distintas pueden diseñar Natalia y Andrés teniendo en cuenta las reglas establecidas?",
+            "options": [
+                "5",
+                "6",
+                "12",
+                "15"
+            ],
+            "correct_option": "12",
+            "difficulty": 600,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 5.º · abril de 2003, pregunta 2 (SABER5-2003-02)",
+            "image": "s59_SABER5-2003-02.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "Si cada niño dio una única respuesta, ¿cuántos niños fueron encuestados?",
+            "options": [
+                "30",
+                "45",
+                "65",
+                "68"
+            ],
+            "correct_option": "68",
+            "difficulty": 600,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 5.º · abril de 2003, pregunta 5 (SABER5-2003-05)",
+            "image": "s59_SABER5-2003-05.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "De acuerdo con los datos presentados en la tabla, ¿cuál de las siguientes gráficas representa la información registrada?\n\nLas opciones de respuesta están en la imagen.",
+            "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option": "B",
+            "difficulty": 600,
+            "demanda": "interpretacion",
+            "fuente": "Icfes, Saber 5.º · abril de 2003, pregunta 6 (SABER5-2003-06)",
+            "image": "s59_SABER5-2003-06.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "¿Cuántos estudiantes entre hombres y mujeres hay en séptimo?",
+            "options": [
+                "15",
+                "20",
+                "25",
+                "35"
+            ],
+            "correct_option": "25",
+            "difficulty": 600,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 5.º · abril de 2003, pregunta 16 (SABER5-2003-16)",
+            "image": "s59_SABER5-2003-16.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "Del total de estudiantes de sexto y séptimo es cierto que",
+            "options": [
+                "15 % son mujeres",
+                "30 % son mujeres",
+                "45 % son mujeres",
+                "50 % son mujeres"
+            ],
+            "correct_option": "50 % son mujeres",
+            "difficulty": 600,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 5.º · abril de 2003, pregunta 17 (SABER5-2003-17)",
+            "image": "s59_SABER5-2003-17.webp"
+        },
+        {
+            "grade": "10",
+            "topic": "Población, muestra y lectura de datos",
+            "subtopic": "tablas de frecuencia y gráficos",
+            "content": "El número total de instrumentos que tiene el grupo es",
+            "options": [
+                "12",
+                "16",
+                "20",
+                "24"
+            ],
+            "correct_option": "24",
+            "difficulty": 600,
+            "demanda": "modelacion",
+            "fuente": "Icfes, Saber 5.º · abril de 2003, pregunta 21 (SABER5-2003-21)",
+            "image": "s59_SABER5-2003-21.webp"
+        }
+    ]
+}

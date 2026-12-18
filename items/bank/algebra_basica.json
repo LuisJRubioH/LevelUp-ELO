@@ -4,7 +4,12 @@
         "content": "Resuelve para $x$: $2x + 3 = 11$",
         "difficulty": 600,
         "topic": "Álgebra Básica",
-        "options": ["$x = 3$", "$x = 4$", "$x = 5$", "$x = 7$"],
+        "options": [
+            "$x = 3$",
+            "$x = 4$",
+            "$x = 5$",
+            "$x = 7$"
+        ],
         "correct_option": "$x = 4$"
     },
     {
@@ -12,7 +17,12 @@
         "content": "Simplifica la expresión: $3x + 5y - x + 2y$",
         "difficulty": 700,
         "topic": "Álgebra Básica",
-        "options": ["$4x + 7y$", "$2x + 7y$", "$3x + 3y$", "$4x + 3y$"],
+        "options": [
+            "$4x + 7y$",
+            "$2x + 7y$",
+            "$3x + 3y$",
+            "$4x + 3y$"
+        ],
         "correct_option": "$2x + 7y$"
     },
     {
@@ -20,15 +30,25 @@
         "content": "Resuelve para $x$: $3(x - 2) = 9$",
         "difficulty": 800,
         "topic": "Álgebra Básica",
-        "options": ["$x = 3$", "$x = 4$", "$x = 5$", "$x = 6$"],
+        "options": [
+            "$x = 3$",
+            "$x = 4$",
+            "$x = 5$",
+            "$x = 6$"
+        ],
         "correct_option": "$x = 5$"
     },
-     {
+    {
         "id": "alb4",
         "content": "Resuelve para $x$: $5x - 7 = 3x + 9$",
         "difficulty": 650,
         "topic": "Álgebra Básica",
-        "options": ["$x = 6$", "$x = 8$", "$x = 10$", "$x = 12$"],
+        "options": [
+            "$x = 6$",
+            "$x = 8$",
+            "$x = 10$",
+            "$x = 12$"
+        ],
         "correct_option": "$x = 8$"
     },
     {
@@ -36,7 +56,12 @@
         "content": "Simplifica: $4(2x - 3) + 5x$",
         "difficulty": 700,
         "topic": "Álgebra Básica",
-        "options": ["$13x - 12$", "$8x - 12 + 5x$", "$13x - 3$", "$8x - 7$"],
+        "options": [
+            "$13x - 12$",
+            "$8x - 12 + 5x$",
+            "$13x - 3$",
+            "$8x - 7$"
+        ],
         "correct_option": "$13x - 12$"
     },
     {
@@ -44,7 +69,12 @@
         "content": "Resuelve para $x$: $\\frac{x}{3} + 4 = 10$",
         "difficulty": 600,
         "topic": "Álgebra Básica",
-        "options": ["$x = 12$", "$x = 18$", "$x = 6$", "$x = 24$"],
+        "options": [
+            "$x = 12$",
+            "$x = 18$",
+            "$x = 6$",
+            "$x = 24$"
+        ],
         "correct_option": "$x = 18$"
     },
     {
@@ -52,7 +82,12 @@
         "content": "¿Cuál es el valor de $x$ en $2(x - 5) = 3x + 4$?",
         "difficulty": 750,
         "topic": "Álgebra Básica",
-        "options": ["$x = -14$", "$x = 14$", "$x = -6$", "$x = 6$"],
+        "options": [
+            "$x = -14$",
+            "$x = 14$",
+            "$x = -6$",
+            "$x = 6$"
+        ],
         "correct_option": "$x = -14$"
     },
     {
@@ -60,7 +95,12 @@
         "content": "Simplifica: $3x^2 + 2x - 5x^2 + 7x$",
         "difficulty": 680,
         "topic": "Álgebra Básica",
-        "options": ["$-2x^2 + 9x$", "$8x^2 + 9x$", "$-2x^2 + 5x$", "$3x^2 + 9x$"],
+        "options": [
+            "$-2x^2 + 9x$",
+            "$8x^2 + 9x$",
+            "$-2x^2 + 5x$",
+            "$3x^2 + 9x$"
+        ],
         "correct_option": "$-2x^2 + 9x$"
     },
     {
@@ -68,7 +108,12 @@
         "content": "Resuelve el sistema: $\\begin{cases} x + y = 7 \\\\ 2x - y = 5 \\end{cases}$",
         "difficulty": 850,
         "topic": "Álgebra Básica",
-        "options": ["$x = 4, y = 3$", "$x = 3, y = 4$", "$x = 2, y = 5$", "$x = 5, y = 2$"],
+        "options": [
+            "$x = 4, y = 3$",
+            "$x = 3, y = 4$",
+            "$x = 2, y = 5$",
+            "$x = 5, y = 2$"
+        ],
         "correct_option": "$x = 4, y = 3$"
     },
     {
@@ -76,7 +121,12 @@
         "content": "Factoriza: $x^2 - 9$",
         "difficulty": 720,
         "topic": "Álgebra Básica",
-        "options": ["$(x - 3)^2$", "$(x + 3)(x - 3)$", "$(x + 3)^2$", "$x(x - 9)$"],
+        "options": [
+            "$(x - 3)^2$",
+            "$(x + 3)(x - 3)$",
+            "$(x + 3)^2$",
+            "$x(x - 9)$"
+        ],
         "correct_option": "$(x + 3)(x - 3)$"
     },
     {
@@ -84,7 +134,12 @@
         "content": "Resuelve para $x$: $x^2 - 5x + 6 = 0$",
         "difficulty": 800,
         "topic": "Álgebra Básica",
-        "options": ["$x = 2, 3$", "$x = -2, -3$", "$x = 1, 6$", "$x = -1, -6$"],
+        "options": [
+            "$x = 2, 3$",
+            "$x = -2, -3$",
+            "$x = 1, 6$",
+            "$x = -1, -6$"
+        ],
         "correct_option": "$x = 2, 3$"
     },
     {
@@ -92,7 +147,12 @@
         "content": "Simplifica: $\\frac{2x}{3} + \\frac{x}{2}$",
         "difficulty": 750,
         "topic": "Álgebra Básica",
-        "options": ["$\\frac{7x}{6}$", "$\\frac{3x}{5}$", "$\\frac{5x}{6}$", "$\\frac{4x}{5}$"],
+        "options": [
+            "$\\frac{7x}{6}$",
+            "$\\frac{3x}{5}$",
+            "$\\frac{5x}{6}$",
+            "$\\frac{4x}{5}$"
+        ],
         "correct_option": "$\\frac{7x}{6}$"
     },
     {
@@ -100,7 +160,12 @@
         "content": "Resuelve la desigualdad: $3x - 5 < 7$",
         "difficulty": 700,
         "topic": "Álgebra Básica",
-        "options": ["$x < 4$", "$x > 4$", "$x < \\frac{12}{3}$", "$x < 2$"],
+        "options": [
+            "$x < 4$",
+            "$x > 4$",
+            "$x < \\frac{12}{3}$",
+            "$x < 2$"
+        ],
         "correct_option": "$x < 4$"
     },
     {
@@ -108,7 +173,12 @@
         "content": "Calcula el valor de $x$ en $4^{x} = 16$",
         "difficulty": 680,
         "topic": "Álgebra Básica",
-        "options": ["$x = 2$", "$x = 4$", "$x = 8$", "$x = 16$"],
+        "options": [
+            "$x = 2$",
+            "$x = 4$",
+            "$x = 8$",
+            "$x = 16$"
+        ],
         "correct_option": "$x = 2$"
     },
     {
@@ -116,7 +186,12 @@
         "content": "Simplifica: $(2x^3)(3x^2)$",
         "difficulty": 650,
         "topic": "Álgebra Básica",
-        "options": ["$6x^5$", "$5x^5$", "$6x^6$", "$5x^6$"],
+        "options": [
+            "$6x^5$",
+            "$5x^5$",
+            "$6x^6$",
+            "$5x^6$"
+        ],
         "correct_option": "$6x^5$"
     },
     {
@@ -124,7 +199,12 @@
         "content": "Resuelve para $x$: $\\sqrt{x} = 5$",
         "difficulty": 620,
         "topic": "Álgebra Básica",
-        "options": ["$x = 25$", "$x = 5$", "$x = \\sqrt{5}$", "$x = 10$"],
+        "options": [
+            "$x = 25$",
+            "$x = 5$",
+            "$x = \\sqrt{5}$",
+            "$x = 10$"
+        ],
         "correct_option": "$x = 25$"
     },
     {
@@ -132,7 +212,12 @@
         "content": "Factoriza: $x^2 + 6x + 9$",
         "difficulty": 730,
         "topic": "Álgebra Básica",
-        "options": ["$(x + 3)^2$", "$(x - 3)^2$", "$(x + 9)(x + 1)$", "$(x + 3)(x - 3)$"],
+        "options": [
+            "$(x + 3)^2$",
+            "$(x - 3)^2$",
+            "$(x + 9)(x + 1)$",
+            "$(x + 3)(x - 3)$"
+        ],
         "correct_option": "$(x + 3)^2$"
     },
     {
@@ -140,7 +225,12 @@
         "content": "Resuelve el sistema: $\\begin{cases} 2x + 3y = 12 \\\\ x - y = 1 \\end{cases}$",
         "difficulty": 900,
         "topic": "Álgebra Básica",
-        "options": ["$x = 3, y = 2$", "$x = 2, y = 3$", "$x = 4, y = 1$", "$x = 1, y = 0$"],
+        "options": [
+            "$x = 3, y = 2$",
+            "$x = 2, y = 3$",
+            "$x = 4, y = 1$",
+            "$x = 1, y = 0$"
+        ],
         "correct_option": "$x = 3, y = 2$"
     },
     {
@@ -148,7 +238,12 @@
         "content": "Simplifica: $\\frac{x^2 - 4}{x - 2}$",
         "difficulty": 850,
         "topic": "Álgebra Básica",
-        "options": ["$x + 2$", "$x - 2$", "$x^2 - 2$", "$\\frac{x-2}{x+2}$"],
+        "options": [
+            "$x + 2$",
+            "$x - 2$",
+            "$x^2 - 2$",
+            "$\\frac{x-2}{x+2}$"
+        ],
         "correct_option": "$x + 2$"
     },
     {
@@ -156,7 +251,12 @@
         "content": "Resuelve para $x$: $|x - 3| = 5$",
         "difficulty": 800,
         "topic": "Álgebra Básica",
-        "options": ["$x = 8$ o $x = -2$", "$x = 8$ o $x = 2$", "$x = -8$ o $x = 2$", "$x = 5$ o $x = -5$"],
+        "options": [
+            "$x = 8$ o $x = -2$",
+            "$x = 8$ o $x = 2$",
+            "$x = -8$ o $x = 2$",
+            "$x = 5$ o $x = -5$"
+        ],
         "correct_option": "$x = 8$ o $x = -2$"
     },
     {
@@ -164,7 +264,12 @@
         "content": "Calcula el producto: $(x + 4)(x - 3)$",
         "difficulty": 700,
         "topic": "Álgebra Básica",
-        "options": ["$x^2 + x - 12$", "$x^2 - x - 12$", "$x^2 + 7x - 12$", "$x^2 - 7x - 12$"],
+        "options": [
+            "$x^2 + x - 12$",
+            "$x^2 - x - 12$",
+            "$x^2 + 7x - 12$",
+            "$x^2 - 7x - 12$"
+        ],
         "correct_option": "$x^2 + x - 12$"
     },
     {
@@ -172,7 +277,12 @@
         "content": "Resuelve para $x$: $\\frac{2}{x} = 3$",
         "difficulty": 680,
         "topic": "Álgebra Básica",
-        "options": ["$x = \\frac{2}{3}$", "$x = \\frac{3}{2}$", "$x = 6$", "$x = \\frac{1}{3}$"],
+        "options": [
+            "$x = \\frac{2}{3}$",
+            "$x = \\frac{3}{2}$",
+            "$x = 6$",
+            "$x = \\frac{1}{3}$"
+        ],
         "correct_option": "$x = \\frac{2}{3}$"
     },
     {
@@ -180,7 +290,12 @@
         "content": "Simplifica: $\\sqrt{50}$",
         "difficulty": 660,
         "topic": "Álgebra Básica",
-        "options": ["$5\\sqrt{2}$", "$2\\sqrt{5}$", "$10\\sqrt{5}$", "$5\\sqrt{10}$"],
+        "options": [
+            "$5\\sqrt{2}$",
+            "$2\\sqrt{5}$",
+            "$10\\sqrt{5}$",
+            "$5\\sqrt{10}$"
+        ],
         "correct_option": "$5\\sqrt{2}$"
     },
     {
@@ -188,7 +303,12 @@
         "content": "Resuelve la ecuación cuadrática: $2x^2 - 8x = 0$",
         "difficulty": 750,
         "topic": "Álgebra Básica",
-        "options": ["$x = 0, 4$", "$x = 0, -4$", "$x = 2, 4$", "$x = 0, 2$"],
+        "options": [
+            "$x = 0, 4$",
+            "$x = 0, -4$",
+            "$x = 2, 4$",
+            "$x = 0, 2$"
+        ],
         "correct_option": "$x = 0, 4$"
     },
     {
@@ -196,7 +316,12 @@
         "content": "Factoriza: $x^2 - 5x - 14$",
         "difficulty": 820,
         "topic": "Álgebra Básica",
-        "options": ["$(x - 7)(x + 2)$", "$(x + 7)(x - 2)$", "$(x - 7)(x - 2)$", "$(x + 7)(x + 2)$"],
+        "options": [
+            "$(x - 7)(x + 2)$",
+            "$(x + 7)(x - 2)$",
+            "$(x - 7)(x - 2)$",
+            "$(x + 7)(x + 2)$"
+        ],
         "correct_option": "$(x - 7)(x + 2)$"
     },
     {
@@ -204,7 +329,12 @@
         "content": "Resuelve la desigualdad: $2x + 1 \\leq 5x - 8$",
         "difficulty": 780,
         "topic": "Álgebra Básica",
-        "options": ["$x \\geq 3$", "$x \\leq 3$", "$x \\geq -3$", "$x \\leq -3$"],
+        "options": [
+            "$x \\geq 3$",
+            "$x \\leq 3$",
+            "$x \\geq -3$",
+            "$x \\leq -3$"
+        ],
         "correct_option": "$x \\geq 3$"
     },
     {
@@ -212,7 +342,12 @@
         "content": "Simplifica: $\\frac{3}{x+1} + \\frac{2}{x-1}$",
         "difficulty": 950,
         "topic": "Álgebra Básica",
-        "options": ["$\\frac{5x -1}{(x+1)(x-1)}$", "$\\frac{5x +1}{(x+1)(x-1)}$", "$\\frac{5}{(x+1)(x-1)}$", "$\\frac{5x}{(x+1)(x-1)}$"],
+        "options": [
+            "$\\frac{5x -1}{(x+1)(x-1)}$",
+            "$\\frac{5x +1}{(x+1)(x-1)}$",
+            "$\\frac{5}{(x+1)(x-1)}$",
+            "$\\frac{5x}{(x+1)(x-1)}$"
+        ],
         "correct_option": "$\\frac{5x -1}{(x+1)(x-1)}$"
     },
     {
@@ -220,7 +355,12 @@
         "content": "Resuelve para $x$: $3^{x-1} = 27$",
         "difficulty": 720,
         "topic": "Álgebra Básica",
-        "options": ["$x = 4$", "$x = 3$", "$x = 2$", "$x = 5$"],
+        "options": [
+            "$x = 4$",
+            "$x = 3$",
+            "$x = 2$",
+            "$x = 5$"
+        ],
         "correct_option": "$x = 4$"
     },
     {
@@ -228,7 +368,12 @@
         "content": "Calcula el valor de $x$ en $\\frac{x-2}{3} = \\frac{x+1}{4}$",
         "difficulty": 850,
         "topic": "Álgebra Básica",
-        "options": ["$x = 11$", "$x = -11$", "$x = 5$", "$x = -5$"],
+        "options": [
+            "$x = 11$",
+            "$x = -11$",
+            "$x = 5$",
+            "$x = -5$"
+        ],
         "correct_option": "$x = 11$"
     },
     {
@@ -236,7 +381,12 @@
         "content": "Simplifica: $(3x^2y)(-2xy^3)$",
         "difficulty": 700,
         "topic": "Álgebra Básica",
-        "options": ["$-6x^3y^4$", "$6x^3y^4$", "$-6x^2y^3$", "$-5x^3y^4$"],
+        "options": [
+            "$-6x^3y^4$",
+            "$6x^3y^4$",
+            "$-6x^2y^3$",
+            "$-5x^3y^4$"
+        ],
         "correct_option": "$-6x^3y^4$"
     },
     {
@@ -244,7 +394,12 @@
         "content": "Resuelve el sistema: $\\begin{cases} 3x - 2y = 7 \\\\ 4x + y = 13 \\end{cases}$",
         "difficulty": 1000,
         "topic": "Álgebra Básica",
-        "options": ["$x = 3, y = 1$", "$x = 1, y = 3$", "$x = 2, y = -1$", "$x = 4, y = -3$"],
+        "options": [
+            "$x = 3, y = 1$",
+            "$x = 1, y = 3$",
+            "$x = 2, y = -1$",
+            "$x = 4, y = -3$"
+        ],
         "correct_option": "$x = 3, y = 1$"
     },
     {
@@ -252,7 +407,12 @@
         "content": "Factoriza: $4x^2 - 9$",
         "difficulty": 720,
         "topic": "Álgebra Básica",
-        "options": ["$(2x - 3)(2x + 3)$", "$(4x - 3)(x + 3)$", "$(2x - 3)^2$", "$(2x + 3)^2$"],
+        "options": [
+            "$(2x - 3)(2x + 3)$",
+            "$(4x - 3)(x + 3)$",
+            "$(2x - 3)^2$",
+            "$(2x + 3)^2$"
+        ],
         "correct_option": "$(2x - 3)(2x + 3)$"
     },
     {
@@ -260,7 +420,12 @@
         "content": "Resuelve para $x$: $x^2 + 4x - 21 = 0$",
         "difficulty": 820,
         "topic": "Álgebra Básica",
-        "options": ["$x = 3, -7$", "$x = -3, 7$", "$x = 3, 7$", "$x = -3, -7$"],
+        "options": [
+            "$x = 3, -7$",
+            "$x = -3, 7$",
+            "$x = 3, 7$",
+            "$x = -3, -7$"
+        ],
         "correct_option": "$x = 3, -7$"
     },
     {
@@ -268,7 +433,12 @@
         "content": "Simplifica: $\\frac{5x}{x^2 - 4} - \\frac{2}{x-2}$",
         "difficulty": 1050,
         "topic": "Álgebra Básica",
-        "options": ["$\\frac{3x+4}{(x-2)(x+2)}$", "$\\frac{3x-4}{(x-2)(x+2)}$", "$\\frac{5x-2}{(x-2)(x+2)}$", "$\\frac{7x+4}{(x-2)(x+2)}$"],
+        "options": [
+            "$\\frac{3x+4}{(x-2)(x+2)}$",
+            "$\\frac{3x-4}{(x-2)(x+2)}$",
+            "$\\frac{5x-2}{(x-2)(x+2)}$",
+            "$\\frac{7x+4}{(x-2)(x+2)}$"
+        ],
         "correct_option": "$\\frac{3x+4}{(x-2)(x+2)}$"
     },
     {
@@ -276,7 +446,12 @@
         "content": "Resuelve la desigualdad: $x^2 - 4x - 5 < 0$",
         "difficulty": 950,
         "topic": "Álgebra Básica",
-        "options": ["$-1 < x < 5$", "$x < -1$ o $x > 5$", "$-5 < x < 1$", "$x < -5$ o $x > 1$"],
+        "options": [
+            "$-1 < x < 5$",
+            "$x < -1$ o $x > 5$",
+            "$-5 < x < 1$",
+            "$x < -5$ o $x > 1$"
+        ],
         "correct_option": "$-1 < x < 5$"
     },
     {
@@ -284,7 +459,12 @@
         "content": "Calcula el valor de $x$ en $\\sqrt{2x+3} = 5$",
         "difficulty": 800,
         "topic": "Álgebra Básica",
-        "options": ["$x = 11$", "$x = 22$", "$x = 12.5$", "$x = 25$"],
+        "options": [
+            "$x = 11$",
+            "$x = 22$",
+            "$x = 12.5$",
+            "$x = 25$"
+        ],
         "correct_option": "$x = 11$"
     },
     {
@@ -292,7 +472,12 @@
         "content": "Simplifica: $\\frac{x^3 - 8}{x - 2}$",
         "difficulty": 950,
         "topic": "Álgebra Básica",
-        "options": ["$x^2 + 2x + 4$", "$x^2 - 2x + 4$", "$x^2 + 2x - 4$", "$x^2 - 2x - 4$"],
+        "options": [
+            "$x^2 + 2x + 4$",
+            "$x^2 - 2x + 4$",
+            "$x^2 + 2x - 4$",
+            "$x^2 - 2x - 4$"
+        ],
         "correct_option": "$x^2 + 2x + 4$"
     },
     {
@@ -300,7 +485,12 @@
         "content": "Resuelve para $x$: $\\frac{2x-1}{3} - \\frac{x}{2} = 1$",
         "difficulty": 880,
         "topic": "Álgebra Básica",
-        "options": ["$x = 8$", "$x = 10$", "$x = 6$", "$x = 4$"],
+        "options": [
+            "$x = 8$",
+            "$x = 10$",
+            "$x = 6$",
+            "$x = 4$"
+        ],
         "correct_option": "$x = 8$"
     },
     {
@@ -308,7 +498,12 @@
         "content": "Factoriza: $x^3 - 27$",
         "difficulty": 900,
         "topic": "Álgebra Básica",
-        "options": ["$(x - 3)(x^2 + 3x + 9)$", "$(x + 3)(x^2 - 3x + 9)$", "$(x - 3)(x^2 - 3x + 9)$", "$(x + 3)(x^2 + 3x + 9)$"],
+        "options": [
+            "$(x - 3)(x^2 + 3x + 9)$",
+            "$(x + 3)(x^2 - 3x + 9)$",
+            "$(x - 3)(x^2 - 3x + 9)$",
+            "$(x + 3)(x^2 + 3x + 9)$"
+        ],
         "correct_option": "$(x - 3)(x^2 + 3x + 9)$"
     },
     {
@@ -316,7 +511,12 @@
         "content": "Resuelve el sistema: $\\begin{cases} 5x + 2y = 20 \\\\ 3x - y = 1 \\end{cases}$",
         "difficulty": 950,
         "topic": "Álgebra Básica",
-        "options": ["$x = 2, y = 5$", "$x = 5, y = 2$", "$x = 3, y = 4$", "$x = 4, y = 3$"],
+        "options": [
+            "$x = 2, y = 5$",
+            "$x = 5, y = 2$",
+            "$x = 3, y = 4$",
+            "$x = 4, y = 3$"
+        ],
         "correct_option": "$x = 2, y = 5$"
     },
     {
@@ -324,7 +524,12 @@
         "content": "Simplifica: $(2x^2 + 3x - 1) - (x^2 - 2x + 4)$",
         "difficulty": 750,
         "topic": "Álgebra Básica",
-        "options": ["$x^2 + 5x - 5$", "$x^2 + x - 5$", "$x^2 + 5x + 3$", "$x^2 + x + 3$"],
+        "options": [
+            "$x^2 + 5x - 5$",
+            "$x^2 + x - 5$",
+            "$x^2 + 5x + 3$",
+            "$x^2 + x + 3$"
+        ],
         "correct_option": "$x^2 + 5x - 5$"
     },
     {
@@ -332,7 +537,12 @@
         "content": "Resuelve para $x$: $\\frac{3}{x-2} = \\frac{5}{x+1}$",
         "difficulty": 900,
         "topic": "Álgebra Básica",
-        "options": ["$x = -\\frac{13}{2}$", "$x = \\frac{13}{2}$", "$x = -\\frac{7}{2}$", "$x = \\frac{7}{2}$"],
+        "options": [
+            "$x = -\\frac{13}{2}$",
+            "$x = \\frac{13}{2}$",
+            "$x = -\\frac{7}{2}$",
+            "$x = \\frac{7}{2}$"
+        ],
         "correct_option": "$x = -\\frac{13}{2}$"
     },
     {
@@ -340,7 +550,12 @@
         "content": "Calcula el producto: $(2x - 3)^2$",
         "difficulty": 730,
         "topic": "Álgebra Básica",
-        "options": ["$4x^2 - 12x + 9$", "$4x^2 + 12x + 9$", "$4x^2 - 6x + 9$", "$4x^2 - 9$"],
+        "options": [
+            "$4x^2 - 12x + 9$",
+            "$4x^2 + 12x + 9$",
+            "$4x^2 - 6x + 9$",
+            "$4x^2 - 9$"
+        ],
         "correct_option": "$4x^2 - 12x + 9$"
     },
     {
@@ -348,7 +563,12 @@
         "content": "Resuelve la desigualdad: $3 - 2x > 7$",
         "difficulty": 720,
         "topic": "Álgebra Básica",
-        "options": ["$x < -2$", "$x > -2$", "$x < 2$", "$x > 2$"],
+        "options": [
+            "$x < -2$",
+            "$x > -2$",
+            "$x < 2$",
+            "$x > 2$"
+        ],
         "correct_option": "$x < -2$"
     },
     {
@@ -356,7 +576,12 @@
         "content": "Simplifica: $\\sqrt{72}$",
         "difficulty": 680,
         "topic": "Álgebra Básica",
-        "options": ["$6\\sqrt{2}$", "$2\\sqrt{18}$", "$3\\sqrt{8}$", "$12\\sqrt{6}$"],
+        "options": [
+            "$6\\sqrt{2}$",
+            "$2\\sqrt{18}$",
+            "$3\\sqrt{8}$",
+            "$12\\sqrt{6}$"
+        ],
         "correct_option": "$6\\sqrt{2}$"
     },
     {
@@ -364,7 +589,12 @@
         "content": "Resuelve para $x$: $x^2 + 9 = 0$ (en números reales)",
         "difficulty": 800,
         "topic": "Álgebra Básica",
-        "options": ["No hay solución real", "$x = 3$", "$x = -3$", "$x = \\pm 3$"],
+        "options": [
+            "No hay solución real",
+            "$x = 3$",
+            "$x = -3$",
+            "$x = \\pm 3$"
+        ],
         "correct_option": "No hay solución real"
     },
     {
@@ -372,7 +602,12 @@
         "content": "Factoriza: $3x^2 - 12$",
         "difficulty": 700,
         "topic": "Álgebra Básica",
-        "options": ["$3(x - 2)(x + 2)$", "$3(x^2 - 4)$", "$(3x - 6)(x + 2)$", "$3(x - 2)^2$"],
+        "options": [
+            "$3(x - 2)(x + 2)$",
+            "$3(x^2 - 4)$",
+            "$(3x - 6)(x + 2)$",
+            "$3(x - 2)^2$"
+        ],
         "correct_option": "$3(x - 2)(x + 2)$"
     },
     {
@@ -380,7 +615,12 @@
         "content": "Resuelve el sistema: $\\begin{cases} 2x + y = 10 \\\\ x - 3y = -2 \\end{cases}$",
         "difficulty": 920,
         "topic": "Álgebra Básica",
-        "options": ["$x = 4, y = 2$", "$x = 2, y = 6$", "$x = 3, y = 4$", "$x = 5, y = 0$"],
+        "options": [
+            "$x = 4, y = 2$",
+            "$x = 2, y = 6$",
+            "$x = 3, y = 4$",
+            "$x = 5, y = 0$"
+        ],
         "correct_option": "$x = 4, y = 2$"
     },
     {
@@ -388,7 +628,12 @@
         "content": "Simplifica: $\\frac{2}{x} - \\frac{3}{x^2}$",
         "difficulty": 800,
         "topic": "Álgebra Básica",
-        "options": ["$\\frac{2x - 3}{x^2}$", "$\\frac{2 - 3x}{x^2}$", "$\\frac{2x - 3}{x}$", "$\\frac{2 - 3}{x^2}$"],
+        "options": [
+            "$\\frac{2x - 3}{x^2}$",
+            "$\\frac{2 - 3x}{x^2}$",
+            "$\\frac{2x - 3}{x}$",
+            "$\\frac{2 - 3}{x^2}$"
+        ],
         "correct_option": "$\\frac{2x - 3}{x^2}$"
     },
     {
@@ -396,7 +641,12 @@
         "content": "Resuelve para $x$: $5^{2x} = 25$",
         "difficulty": 750,
         "topic": "Álgebra Básica",
-        "options": ["$x = 1$", "$x = 2$", "$x = \\frac{1}{2}$", "$x = 0$"],
+        "options": [
+            "$x = 1$",
+            "$x = 2$",
+            "$x = \\frac{1}{2}$",
+            "$x = 0$"
+        ],
         "correct_option": "$x = 1$"
     },
     {
@@ -404,7 +654,12 @@
         "content": "Calcula el valor de $x$ en $\\sqrt{x+7} - 3 = 0$",
         "difficulty": 780,
         "topic": "Álgebra Básica",
-        "options": ["$x = 2$", "$x = 16$", "$x = 4$", "$x = 9$"],
+        "options": [
+            "$x = 2$",
+            "$x = 16$",
+            "$x = 4$",
+            "$x = 9$"
+        ],
         "correct_option": "$x = 2$"
     },
     {
@@ -412,7 +667,12 @@
         "content": "Factoriza: $x^2 - 7x + 12$",
         "difficulty": 720,
         "topic": "Álgebra Básica",
-        "options": ["$(x - 3)(x - 4)$", "$(x + 3)(x + 4)$", "$(x - 2)(x - 6)$", "$(x + 2)(x + 6)$"],
+        "options": [
+            "$(x - 3)(x - 4)$",
+            "$(x + 3)(x + 4)$",
+            "$(x - 2)(x - 6)$",
+            "$(x + 2)(x + 6)$"
+        ],
         "correct_option": "$(x - 3)(x - 4)$"
     },
     {
@@ -420,7 +680,12 @@
         "content": "Resuelve la ecuación cuadrática: $x^2 - 6x + 9 = 0$",
         "difficulty": 750,
         "topic": "Álgebra Básica",
-        "options": ["$x = 3$ (doble)", "$x = \\pm 3$", "$x = 3$ y $x = -3$", "$x = 9$"],
+        "options": [
+            "$x = 3$ (doble)",
+            "$x = \\pm 3$",
+            "$x = 3$ y $x = -3$",
+            "$x = 9$"
+        ],
         "correct_option": "$x = 3$ (doble)"
     },
     {
@@ -428,7 +693,12 @@
         "content": "Simplifica: $\\frac{x^2 - 1}{x^2 + 2x + 1}$",
         "difficulty": 880,
         "topic": "Álgebra Básica",
-        "options": ["$\\frac{x-1}{x+1}$", "$\\frac{x+1}{x-1}$", "$\\frac{x-1}{x+1}$ con $x \\neq -1$", "$\\frac{x+1}{x-1}$ con $x \\neq 1$"],
+        "options": [
+            "$\\frac{x-1}{x+1}$",
+            "$\\frac{x+1}{x-1}$",
+            "$\\frac{x-1}{x+1}$ con $x \\neq -1$",
+            "$\\frac{x+1}{x-1}$ con $x \\neq 1$"
+        ],
         "correct_option": "$\\frac{x-1}{x+1}$ con $x \\neq -1$"
     },
     {
@@ -436,7 +706,12 @@
         "content": "Resuelve el sistema: $\\begin{cases} 4x - 3y = 11 \\\\ 2x + 5y = -1 \\end{cases}$",
         "difficulty": 1050,
         "topic": "Álgebra Básica",
-        "options": ["$x = 2, y = -1$", "$x = -1, y = 2$", "$x = 1, y = -2$", "$x = -2, y = 1$"],
+        "options": [
+            "$x = 2, y = -1$",
+            "$x = -1, y = 2$",
+            "$x = 1, y = -2$",
+            "$x = -2, y = 1$"
+        ],
         "correct_option": "$x = 2, y = -1$"
     },
     {
@@ -444,7 +719,12 @@
         "content": "Resuelve para $x$: $|2x + 1| = 7$",
         "difficulty": 820,
         "topic": "Álgebra Básica",
-        "options": ["$x = 3$ o $x = -4$", "$x = 3$ o $x = 4$", "$x = -3$ o $x = 4$", "$x = -3$ o $x = -4$"],
+        "options": [
+            "$x = 3$ o $x = -4$",
+            "$x = 3$ o $x = 4$",
+            "$x = -3$ o $x = 4$",
+            "$x = -3$ o $x = -4$"
+        ],
         "correct_option": "$x = 3$ o $x = -4$"
     },
     {
@@ -452,7 +732,12 @@
         "content": "Simplifica: $(x^2y^3)(xy^4)$",
         "difficulty": 680,
         "topic": "Álgebra Básica",
-        "options": ["$x^3y^7$", "$x^2y^{12}$", "$x^3y^{12}$", "$x^2y^7$"],
+        "options": [
+            "$x^3y^7$",
+            "$x^2y^{12}$",
+            "$x^3y^{12}$",
+            "$x^2y^7$"
+        ],
         "correct_option": "$x^3y^7$"
     },
     {
@@ -460,7 +745,12 @@
         "content": "Resuelve la desigualdad: $\\frac{x-2}{3} \\geq 4$",
         "difficulty": 800,
         "topic": "Álgebra Básica",
-        "options": ["$x \\geq 14$", "$x \\geq 10$", "$x \\leq 14$", "$x \\leq 10$"],
+        "options": [
+            "$x \\geq 14$",
+            "$x \\geq 10$",
+            "$x \\leq 14$",
+            "$x \\leq 10$"
+        ],
         "correct_option": "$x \\geq 14$"
     },
     {
@@ -468,7 +758,12 @@
         "content": "Factoriza: $2x^2 + 7x + 3$",
         "difficulty": 900,
         "topic": "Álgebra Básica",
-        "options": ["$(2x + 1)(x + 3)$", "$(2x + 3)(x + 1)$", "$(x + 3)(2x + 1)$", "$(2x - 1)(x - 3)$"],
+        "options": [
+            "$(2x + 1)(x + 3)$",
+            "$(2x + 3)(x + 1)$",
+            "$(x + 3)(2x + 1)$",
+            "$(2x - 1)(x - 3)$"
+        ],
         "correct_option": "$(2x + 1)(x + 3)$"
     },
     {
@@ -476,7 +771,12 @@
         "content": "Resuelve para $x$: $\\frac{x}{x-2} = 3$",
         "difficulty": 850,
         "topic": "Álgebra Básica",
-        "options": ["$x = 3$", "$x = 6$", "$x = -3$", "$x = 1$"],
+        "options": [
+            "$x = 3$",
+            "$x = 6$",
+            "$x = -3$",
+            "$x = 1$"
+        ],
         "correct_option": "$x = 3$"
     },
     {
@@ -484,7 +784,12 @@
         "content": "Calcula el valor de $x$ en $2^{x+1} = 16$",
         "difficulty": 720,
         "topic": "Álgebra Básica",
-        "options": ["$x = 3$", "$x = 4$", "$x = 5$", "$x = 2$"],
+        "options": [
+            "$x = 3$",
+            "$x = 4$",
+            "$x = 5$",
+            "$x = 2$"
+        ],
         "correct_option": "$x = 3$"
     },
     {
@@ -492,7 +797,12 @@
         "content": "Simplifica: $\\sqrt{12} + \\sqrt{27}$",
         "difficulty": 750,
         "topic": "Álgebra Básica",
-        "options": ["$5\\sqrt{3}$", "$\\sqrt{39}$", "$6\\sqrt{3}$", "$7\\sqrt{3}$"],
+        "options": [
+            "$5\\sqrt{3}$",
+            "$\\sqrt{39}$",
+            "$6\\sqrt{3}$",
+            "$7\\sqrt{3}$"
+        ],
         "correct_option": "$5\\sqrt{3}$"
     },
     {
@@ -500,7 +810,12 @@
         "content": "Resuelve el sistema: $\\begin{cases} x + 2y = 5 \\\\ 3x - y = 1 \\end{cases}$",
         "difficulty": 880,
         "topic": "Álgebra Básica",
-        "options": ["$x = 1, y = 2$", "$x = 2, y = 1.5$", "$x = 2, y = 1$", "$x = 1, y = 1$"],
+        "options": [
+            "$x = 1, y = 2$",
+            "$x = 2, y = 1.5$",
+            "$x = 2, y = 1$",
+            "$x = 1, y = 1$"
+        ],
         "correct_option": "$x = 1, y = 2$"
     },
     {
@@ -508,7 +823,12 @@
         "content": "Factoriza: $x^3 - 64$",
         "difficulty": 950,
         "topic": "Álgebra Básica",
-        "options": ["$(x - 4)(x^2 + 4x + 16)$", "$(x + 4)(x^2 - 4x + 16)$", "$(x - 4)(x^2 - 4x + 16)$", "$(x + 4)(x^2 + 4x + 16)$"],
+        "options": [
+            "$(x - 4)(x^2 + 4x + 16)$",
+            "$(x + 4)(x^2 - 4x + 16)$",
+            "$(x - 4)(x^2 - 4x + 16)$",
+            "$(x + 4)(x^2 + 4x + 16)$"
+        ],
         "correct_option": "$(x - 4)(x^2 + 4x + 16)$"
     },
     {
@@ -516,7 +836,12 @@
         "content": "Resuelve para $x$: $\\frac{2x+3}{5} - \\frac{x-2}{2} = 1$",
         "difficulty": 950,
         "topic": "Álgebra Básica",
-        "options": ["$x = 6$", "$x = 4$", "$x = 2$", "$x = 8$"],
+        "options": [
+            "$x = 6$",
+            "$x = 4$",
+            "$x = 2$",
+            "$x = 8$"
+        ],
         "correct_option": "$x = 6$"
     },
     {
@@ -524,7 +849,12 @@
         "content": "Simplifica: $(3x^2 - 2x + 1) + (x^2 + 4x - 3)$",
         "difficulty": 700,
         "topic": "Álgebra Básica",
-        "options": ["$4x^2 + 2x - 2$", "$4x^2 + 2x + 2$", "$4x^2 - 2x - 2$", "$2x^2 + 2x - 2$"],
+        "options": [
+            "$4x^2 + 2x - 2$",
+            "$4x^2 + 2x + 2$",
+            "$4x^2 - 2x - 2$",
+            "$2x^2 + 2x - 2$"
+        ],
         "correct_option": "$4x^2 + 2x - 2$"
     },
     {
@@ -532,7 +862,12 @@
         "content": "Resuelve la desigualdad: $x^2 - 9 \\leq 0$",
         "difficulty": 820,
         "topic": "Álgebra Básica",
-        "options": ["$-3 \\leq x \\leq 3$", "$x \\leq -3$ o $x \\geq 3$", "$x \\leq 3$", "$x \\geq -3$"],
+        "options": [
+            "$-3 \\leq x \\leq 3$",
+            "$x \\leq -3$ o $x \\geq 3$",
+            "$x \\leq 3$",
+            "$x \\geq -3$"
+        ],
         "correct_option": "$-3 \\leq x \\leq 3$"
     },
     {
@@ -540,7 +875,12 @@
         "content": "Calcula el producto: $(\\sqrt{2} + \\sqrt{3})(\\sqrt{2} - \\sqrt{3})$",
         "difficulty": 800,
         "topic": "Álgebra Básica",
-        "options": ["$-1$", "$1$", "$5$", "$-5$"],
+        "options": [
+            "$-1$",
+            "$1$",
+            "$5$",
+            "$-5$"
+        ],
         "correct_option": "$-1$"
     },
     {
@@ -548,7 +888,12 @@
         "content": "Resuelve para $x$: $x^2 + 5x + 6 = 0$",
         "difficulty": 750,
         "topic": "Álgebra Básica",
-        "options": ["$x = -2, -3$", "$x = 2, 3$", "$x = -1, -6$", "$x = 1, 6$"],
+        "options": [
+            "$x = -2, -3$",
+            "$x = 2, 3$",
+            "$x = -1, -6$",
+            "$x = 1, 6$"
+        ],
         "correct_option": "$x = -2, -3$"
     },
     {
@@ -556,7 +901,12 @@
         "content": "Simplifica: $\\frac{1}{x-1} - \\frac{1}{x+1}$",
         "difficulty": 900,
         "topic": "Álgebra Básica",
-        "options": ["$\\frac{2}{x^2-1}$", "$\\frac{-2}{x^2-1}$", "$\\frac{2x}{x^2-1}$", "$\\frac{0}{x^2-1}$"],
+        "options": [
+            "$\\frac{2}{x^2-1}$",
+            "$\\frac{-2}{x^2-1}$",
+            "$\\frac{2x}{x^2-1}$",
+            "$\\frac{0}{x^2-1}$"
+        ],
         "correct_option": "$\\frac{2}{x^2-1}$"
     },
     {
@@ -564,7 +914,12 @@
         "content": "Resuelve el sistema: $\\begin{cases} 3x + 4y = 18 \\\\ 2x - 5y = -11 \\end{cases}$",
         "difficulty": 1100,
         "topic": "Álgebra Básica",
-        "options": ["$x = 2, y = 3$", "$x = 3, y = 2$", "$x = 4, y = 1.5$", "$x = 1, y = 4$"],
+        "options": [
+            "$x = 2, y = 3$",
+            "$x = 3, y = 2$",
+            "$x = 4, y = 1.5$",
+            "$x = 1, y = 4$"
+        ],
         "correct_option": "$x = 2, y = 3$"
     },
     {
@@ -572,7 +927,12 @@
         "content": "Factoriza: $9x^2 - 30x + 25$",
         "difficulty": 850,
         "topic": "Álgebra Básica",
-        "options": ["$(3x - 5)^2$", "$(3x + 5)^2$", "$(9x - 5)(x - 5)$", "$(3x - 5)(3x + 5)$"],
+        "options": [
+            "$(3x - 5)^2$",
+            "$(3x + 5)^2$",
+            "$(9x - 5)(x - 5)$",
+            "$(3x - 5)(3x + 5)$"
+        ],
         "correct_option": "$(3x - 5)^2$"
     },
     {
@@ -580,7 +940,12 @@
         "content": "Resuelve para $x$: $\\sqrt{2x-1} = x - 2$",
         "difficulty": 1050,
         "topic": "Álgebra Básica",
-        "options": ["$x = 3$", "$x = 5$", "$x = 1$", "$x = 3$ y $x = 5$"],
+        "options": [
+            "$x = 3$",
+            "$x = 5$",
+            "$x = 1$",
+            "$x = 3$ y $x = 5$"
+        ],
         "correct_option": "$x = 5$"
     },
     {
@@ -588,7 +953,12 @@
         "content": "Simplifica: $\\frac{x^2 - 5x + 6}{x^2 - 4}$",
         "difficulty": 920,
         "topic": "Álgebra Básica",
-        "options": ["$\\frac{x-3}{x+2}$", "$\\frac{x-2}{x+2}$", "$\\frac{x-3}{x-2}$", "$\\frac{x+3}{x+2}$"],
+        "options": [
+            "$\\frac{x-3}{x+2}$",
+            "$\\frac{x-2}{x+2}$",
+            "$\\frac{x-3}{x-2}$",
+            "$\\frac{x+3}{x+2}$"
+        ],
         "correct_option": "$\\frac{x-3}{x+2}$"
     },
     {
@@ -596,7 +966,12 @@
         "content": "Resuelve la desigualdad: $3x + 2 \\leq 5x - 4$",
         "difficulty": 750,
         "topic": "Álgebra Básica",
-        "options": ["$x \\geq 3$", "$x \\leq 3$", "$x \\geq -3$", "$x \\leq -3$"],
+        "options": [
+            "$x \\geq 3$",
+            "$x \\leq 3$",
+            "$x \\geq -3$",
+            "$x \\leq -3$"
+        ],
         "correct_option": "$x \\geq 3$"
     },
     {
@@ -604,7 +979,12 @@
         "content": "Calcula el valor de $x$ en $\\frac{x+3}{2} = \\frac{2x-1}{3}$",
         "difficulty": 800,
         "topic": "Álgebra Básica",
-        "options": ["$x = 11$", "$x = 7$", "$x = 5$", "$x = 3$"],
+        "options": [
+            "$x = 11$",
+            "$x = 7$",
+            "$x = 5$",
+            "$x = 3$"
+        ],
         "correct_option": "$x = 11$"
     },
     {
@@ -612,7 +992,12 @@
         "content": "Factoriza: $x^2 + 7x + 10$",
         "difficulty": 700,
         "topic": "Álgebra Básica",
-        "options": ["$(x + 2)(x + 5)$", "$(x - 2)(x - 5)$", "$(x + 1)(x + 10)$", "$(x + 7)(x + 3)$"],
+        "options": [
+            "$(x + 2)(x + 5)$",
+            "$(x - 2)(x - 5)$",
+            "$(x + 1)(x + 10)$",
+            "$(x + 7)(x + 3)$"
+        ],
         "correct_option": "$(x + 2)(x + 5)$"
     },
     {
@@ -620,7 +1005,12 @@
         "content": "Resuelve para $x$: $2^{x} = \\frac{1}{8}$",
         "difficulty": 780,
         "topic": "Álgebra Básica",
-        "options": ["$x = -3$", "$x = 3$", "$x = -\\frac{1}{3}$", "$x = \\frac{1}{3}$"],
+        "options": [
+            "$x = -3$",
+            "$x = 3$",
+            "$x = -\\frac{1}{3}$",
+            "$x = \\frac{1}{3}$"
+        ],
         "correct_option": "$x = -3$"
     },
     {
@@ -628,7 +1018,12 @@
         "content": "Simplifica: $\\sqrt{50} - \\sqrt{18}$",
         "difficulty": 750,
         "topic": "Álgebra Básica",
-        "options": ["$2\\sqrt{2}$", "$5\\sqrt{2} - 3\\sqrt{2}$", "$\\sqrt{32}$", "$4\\sqrt{2}$"],
+        "options": [
+            "$2\\sqrt{2}$",
+            "$5\\sqrt{2} - 3\\sqrt{2}$",
+            "$\\sqrt{32}$",
+            "$4\\sqrt{2}$"
+        ],
         "correct_option": "$2\\sqrt{2}$"
     },
     {
@@ -636,7 +1031,12 @@
         "content": "Resuelve el sistema: $\\begin{cases} 5x - 2y = 8 \\\\ 3x + 4y = 10 \\end{cases}$",
         "difficulty": 1000,
         "topic": "Álgebra Básica",
-        "options": ["$x = 2, y = 1$", "$x = 1, y = 2$", "$x = 2, y = -1$", "$x = -2, y = 1$"],
+        "options": [
+            "$x = 2, y = 1$",
+            "$x = 1, y = 2$",
+            "$x = 2, y = -1$",
+            "$x = -2, y = 1$"
+        ],
         "correct_option": "$x = 2, y = 1$"
     },
     {
@@ -644,7 +1044,12 @@
         "content": "Resuelve la ecuación cuadrática: $3x^2 - 5x - 2 = 0$",
         "difficulty": 950,
         "topic": "Álgebra Básica",
-        "options": ["$x = 2, -\\frac{1}{3}$", "$x = -2, \\frac{1}{3}$", "$x = \\frac{5 \\pm \\sqrt{25+24}}{6}$", "$x = \\frac{5 \\pm 7}{6}$"],
+        "options": [
+            "$x = 2, -\\frac{1}{3}$",
+            "$x = -2, \\frac{1}{3}$",
+            "$x = \\frac{5 \\pm \\sqrt{25+24}}{6}$",
+            "$x = \\frac{5 \\pm 7}{6}$"
+        ],
         "correct_option": "$x = 2, -\\frac{1}{3}$"
     },
     {
@@ -652,7 +1057,12 @@
         "content": "Factoriza: $x^2 - 8x + 16$",
         "difficulty": 700,
         "topic": "Álgebra Básica",
-        "options": ["$(x - 4)^2$", "$(x + 4)^2$", "$(x - 8)^2$", "$(x - 2)(x - 8)$"],
+        "options": [
+            "$(x - 4)^2$",
+            "$(x + 4)^2$",
+            "$(x - 8)^2$",
+            "$(x - 2)(x - 8)$"
+        ],
         "correct_option": "$(x - 4)^2$"
     },
     {
@@ -660,7 +1070,12 @@
         "content": "Resuelve para $x$: $|3x - 2| = 5$",
         "difficulty": 850,
         "topic": "Álgebra Básica",
-        "options": ["$x = \\frac{7}{3}$ o $x = -1$", "$x = \\frac{7}{3}$ o $x = 1$", "$x = -\\frac{7}{3}$ o $x = 1$", "$x = -\\frac{7}{3}$ o $x = -1$"],
+        "options": [
+            "$x = \\frac{7}{3}$ o $x = -1$",
+            "$x = \\frac{7}{3}$ o $x = 1$",
+            "$x = -\\frac{7}{3}$ o $x = 1$",
+            "$x = -\\frac{7}{3}$ o $x = -1$"
+        ],
         "correct_option": "$x = \\frac{7}{3}$ o $x = -1$"
     },
     {
@@ -668,7 +1083,12 @@
         "content": "Simplifica: $\\frac{4x^2 - 9}{2x - 3}$",
         "difficulty": 880,
         "topic": "Álgebra Básica",
-        "options": ["$2x + 3$", "$2x - 3$", "$4x + 3$", "$4x - 3$"],
+        "options": [
+            "$2x + 3$",
+            "$2x - 3$",
+            "$4x + 3$",
+            "$4x - 3$"
+        ],
         "correct_option": "$2x + 3$"
     },
     {
@@ -676,7 +1096,12 @@
         "content": "Resuelve la desigualdad: $2x^2 - 5x - 3 < 0$",
         "difficulty": 1000,
         "topic": "Álgebra Básica",
-        "options": ["$-\\frac{1}{2} < x < 3$", "$x < -\\frac{1}{2}$ o $x > 3$", "$-3 < x < \\frac{1}{2}$", "$x < -3$ o $x > \\frac{1}{2}$"],
+        "options": [
+            "$-\\frac{1}{2} < x < 3$",
+            "$x < -\\frac{1}{2}$ o $x > 3$",
+            "$-3 < x < \\frac{1}{2}$",
+            "$x < -3$ o $x > \\frac{1}{2}$"
+        ],
         "correct_option": "$-\\frac{1}{2} < x < 3$"
     },
     {
@@ -684,7 +1109,12 @@
         "content": "Calcula el valor de $x$ en $\\sqrt{3x+1} = 2$",
         "difficulty": 750,
         "topic": "Álgebra Básica",
-        "options": ["$x = 1$", "$x = \\frac{5}{3}$", "$x = 3$", "$x = 5$"],
+        "options": [
+            "$x = 1$",
+            "$x = \\frac{5}{3}$",
+            "$x = 3$",
+            "$x = 5$"
+        ],
         "correct_option": "$x = 1$"
     },
     {
@@ -692,7 +1122,12 @@
         "content": "Factoriza: $8x^3 - 27$",
         "difficulty": 1050,
         "topic": "Álgebra Básica",
-        "options": ["$(2x - 3)(4x^2 + 6x + 9)$", "$(2x + 3)(4x^2 - 6x + 9)$", "$(2x - 3)(4x^2 - 6x + 9)$", "$(2x + 3)(4x^2 + 6x + 9)$"],
+        "options": [
+            "$(2x - 3)(4x^2 + 6x + 9)$",
+            "$(2x + 3)(4x^2 - 6x + 9)$",
+            "$(2x - 3)(4x^2 - 6x + 9)$",
+            "$(2x + 3)(4x^2 + 6x + 9)$"
+        ],
         "correct_option": "$(2x - 3)(4x^2 + 6x + 9)$"
     },
     {
@@ -700,7 +1135,12 @@
         "content": "Resuelve para $x$: $\\frac{x+2}{x-3} = 2$",
         "difficulty": 820,
         "topic": "Álgebra Básica",
-        "options": ["$x = 8$", "$x = 4$", "$x = 5$", "$x = 6$"],
+        "options": [
+            "$x = 8$",
+            "$x = 4$",
+            "$x = 5$",
+            "$x = 6$"
+        ],
         "correct_option": "$x = 8$"
     },
     {
@@ -708,7 +1148,12 @@
         "content": "Simplifica: $(2x^3 - 3x^2 + x) - (x^3 - 2x^2 + 3x)$",
         "difficulty": 780,
         "topic": "Álgebra Básica",
-        "options": ["$x^3 - x^2 - 2x$", "$x^3 - x^2 + 4x$", "$x^3 - 5x^2 - 2x$", "$x^3 - 5x^2 + 4x$"],
+        "options": [
+            "$x^3 - x^2 - 2x$",
+            "$x^3 - x^2 + 4x$",
+            "$x^3 - 5x^2 - 2x$",
+            "$x^3 - 5x^2 + 4x$"
+        ],
         "correct_option": "$x^3 - x^2 - 2x$"
     },
     {
@@ -716,7 +1161,12 @@
         "content": "Resuelve el sistema: $\\begin{cases} 2x - 3y = 5 \\\\ 4x + y = 3 \\end{cases}$",
         "difficulty": 950,
         "topic": "Álgebra Básica",
-        "options": ["$x = 1, y = -1$", "$x = -1, y = 1$", "$x = 2, y = -1$", "$x = -2, y = 1$"],
+        "options": [
+            "$x = 1, y = -1$",
+            "$x = -1, y = 1$",
+            "$x = 2, y = -1$",
+            "$x = -2, y = 1$"
+        ],
         "correct_option": "$x = 1, y = -1$"
     },
     {
@@ -724,7 +1174,12 @@
         "content": "Resuelve para $x$: $\\log_2 (x) + \\log_2 (x-2) = 3$",
         "difficulty": 1200,
         "topic": "Álgebra Básica",
-        "options": ["$x = 4$", "$x = 2$", "$x = 8$", "$x = 6$"],
+        "options": [
+            "$x = 4$",
+            "$x = 2$",
+            "$x = 8$",
+            "$x = 6$"
+        ],
         "correct_option": "$x = 4$"
     },
     {
@@ -732,7 +1187,12 @@
         "content": "Factoriza: $x^4 - 16$",
         "difficulty": 1000,
         "topic": "Álgebra Básica",
-        "options": ["$(x^2 + 4)(x + 2)(x - 2)$", "$(x^2 - 4)^2$", "$(x^2 + 4)^2$", "$(x^2 + 4)(x^2 - 4)$"],
+        "options": [
+            "$(x^2 + 4)(x + 2)(x - 2)$",
+            "$(x^2 - 4)^2$",
+            "$(x^2 + 4)^2$",
+            "$(x^2 + 4)(x^2 - 4)$"
+        ],
         "correct_option": "$(x^2 + 4)(x + 2)(x - 2)$"
     },
     {
@@ -740,7 +1200,12 @@
         "content": "Resuelve la desigualdad: $\\frac{x-1}{x+2} \\geq 0$",
         "difficulty": 1050,
         "topic": "Álgebra Básica",
-        "options": ["$x \\leq -2$ o $x \\geq 1$", "$-2 < x \\leq 1$", "$x < -2$ o $x \\geq 1$", "$-2 \\leq x \\leq 1$"],
+        "options": [
+            "$x \\leq -2$ o $x \\geq 1$",
+            "$-2 < x \\leq 1$",
+            "$x < -2$ o $x \\geq 1$",
+            "$-2 \\leq x \\leq 1$"
+        ],
         "correct_option": "$x < -2$ o $x \\geq 1$"
     },
     {
@@ -748,7 +1213,12 @@
         "content": "Calcula el producto: $(x + \\frac{1}{2})(x - \\frac{1}{2})$",
         "difficulty": 700,
         "topic": "Álgebra Básica",
-        "options": ["$x^2 - \\frac{1}{4}$", "$x^2 + \\frac{1}{4}$", "$x^2 - \\frac{1}{2}$", "$x^2 + \\frac{1}{2}$"],
+        "options": [
+            "$x^2 - \\frac{1}{4}$",
+            "$x^2 + \\frac{1}{4}$",
+            "$x^2 - \\frac{1}{2}$",
+            "$x^2 + \\frac{1}{2}$"
+        ],
         "correct_option": "$x^2 - \\frac{1}{4}$"
     },
     {
@@ -756,7 +1226,12 @@
         "content": "Resuelve para $x$: $\\frac{3}{2x-1} = \\frac{2}{x+3}$",
         "difficulty": 950,
         "topic": "Álgebra Básica",
-        "options": ["$x = -\\frac{11}{5}$", "$x = \\frac{11}{5}$", "$x = -\\frac{11}{7}$", "$x = \\frac{11}{7}$"],
+        "options": [
+            "$x = -\\frac{11}{5}$",
+            "$x = \\frac{11}{5}$",
+            "$x = -\\frac{11}{7}$",
+            "$x = \\frac{11}{7}$"
+        ],
         "correct_option": "$x = -\\frac{11}{5}$"
     },
     {
@@ -764,7 +1239,12 @@
         "content": "Simplifica: $\\sqrt{75} + \\sqrt{12}$",
         "difficulty": 750,
         "topic": "Álgebra Básica",
-        "options": ["$7\\sqrt{3}$", "$5\\sqrt{3} + 2\\sqrt{3}$", "$\\sqrt{87}$", "$9\\sqrt{3}$"],
+        "options": [
+            "$7\\sqrt{3}$",
+            "$5\\sqrt{3} + 2\\sqrt{3}$",
+            "$\\sqrt{87}$",
+            "$9\\sqrt{3}$"
+        ],
         "correct_option": "$7\\sqrt{3}$"
     },
     {
@@ -772,7 +1252,12 @@
         "content": "Resuelve el sistema: $\\begin{cases} 7x - 3y = 15 \\\\ 2x + 5y = 16 \\end{cases}$",
         "difficulty": 1100,
         "topic": "Álgebra Básica",
-        "options": ["$x = 3, y = 2$", "$x = 2, y = 3$", "$x = 4, y = 1$", "$x = 1, y = 4$"],
+        "options": [
+            "$x = 3, y = 2$",
+            "$x = 2, y = 3$",
+            "$x = 4, y = 1$",
+            "$x = 1, y = 4$"
+        ],
         "correct_option": "$x = 3, y = 2$"
     },
     {
@@ -780,7 +1265,12 @@
         "content": "Resuelve para $x$: $x^2 + 2x - 15 = 0$",
         "difficulty": 750,
         "topic": "Álgebra Básica",
-        "options": ["$x = 3, -5$", "$x = -3, 5$", "$x = 3, 5$", "$x = -3, -5$"],
+        "options": [
+            "$x = 3, -5$",
+            "$x = -3, 5$",
+            "$x = 3, 5$",
+            "$x = -3, -5$"
+        ],
         "correct_option": "$x = 3, -5$"
     },
     {
@@ -788,7 +1278,12 @@
         "content": "Factoriza: $6x^2 + 13x - 5$",
         "difficulty": 950,
         "topic": "Álgebra Básica",
-        "options": ["$(3x - 1)(2x + 5)$", "$(3x + 1)(2x - 5)$", "$(2x - 1)(3x + 5)$", "$(2x + 1)(3x - 5)$"],
+        "options": [
+            "$(3x - 1)(2x + 5)$",
+            "$(3x + 1)(2x - 5)$",
+            "$(2x - 1)(3x + 5)$",
+            "$(2x + 1)(3x - 5)$"
+        ],
         "correct_option": "$(3x - 1)(2x + 5)$"
     },
     {
@@ -796,7 +1291,12 @@
         "content": "Resuelve la desigualdad: $x^2 - 3x - 10 \\geq 0$",
         "difficulty": 900,
         "topic": "Álgebra Básica",
-        "options": ["$x \\leq -2$ o $x \\geq 5$", "$-2 \\leq x \\leq 5$", "$x \\leq -5$ o $x \\geq 2$", "$-5 \\leq x \\leq 2$"],
+        "options": [
+            "$x \\leq -2$ o $x \\geq 5$",
+            "$-2 \\leq x \\leq 5$",
+            "$x \\leq -5$ o $x \\geq 2$",
+            "$-5 \\leq x \\leq 2$"
+        ],
         "correct_option": "$x \\leq -2$ o $x \\geq 5$"
     },
     {
@@ -804,7 +1304,12 @@
         "content": "Calcula el valor de $x$ en $\\frac{2x-1}{3} - \\frac{x-2}{5} = 2$",
         "difficulty": 920,
         "topic": "Álgebra Básica",
-        "options": ["$x = 7$", "$x = 9$", "$x = 11$", "$x = 13$"],
+        "options": [
+            "$x = 7$",
+            "$x = 9$",
+            "$x = 11$",
+            "$x = 13$"
+        ],
         "correct_option": "$x = 7$"
     },
     {
@@ -812,7 +1317,12 @@
         "content": "Simplifica: $(\\sqrt{5} + \\sqrt{2})^2$",
         "difficulty": 850,
         "topic": "Álgebra Básica",
-        "options": ["$7 + 2\\sqrt{10}$", "$5 + 2\\sqrt{10}$", "$7 + \\sqrt{10}$", "$5 + \\sqrt{10}$"],
+        "options": [
+            "$7 + 2\\sqrt{10}$",
+            "$5 + 2\\sqrt{10}$",
+            "$7 + \\sqrt{10}$",
+            "$5 + \\sqrt{10}$"
+        ],
         "correct_option": "$7 + 2\\sqrt{10}$"
     },
     {
@@ -820,8 +1330,1581 @@
         "content": "Resuelve para $x$: $\\sqrt{x+5} = \\sqrt{2x - 3}$",
         "difficulty": 900,
         "topic": "Álgebra Básica",
-        "options": ["$x = 8$", "$x = 2$", "$x = -2$", "$x = 5$"],
+        "options": [
+            "$x = 8$",
+            "$x = 2$",
+            "$x = -2$",
+            "$x = 5$"
+        ],
         "correct_option": "$x = 8$"
+    },
+    {
+        "id": "S59-0e27209c32",
+        "content": "Observa la siguiente secuencia de números y figuras en las cartas: ? ¿Cuál carta debe colocarse en lugar del signo de interrogación para mantener la secuencia?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Álgebra Básica",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "C",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-010-15.webp"
+    },
+    {
+        "id": "S59-5bfed35259",
+        "content": "Observa la secuencia de figuras formadas por puntos. En esta secuencia falta la figura que corresponde a la posición 2. ? Posición 1 Posición 2 Posición 3 Posición 4 ¿Cuál es la figura que corresponde a la posición 2?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Álgebra Básica",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "A",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-010-34.webp"
+    },
+    {
+        "id": "S59-a046f0280e",
+        "content": "Observa las siguientes secuencias de números: Secuencia I: 5, 10, 20, 40, 80, 160,… Secuencia II: 1, 3, 5, 7, 9, 11,… ¿Cuál de las siguientes operaciones se puede efectuar, para hallar el número que sigue en la secuencia II?",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "11 x 2",
+            "11 + 2",
+            "112",
+            "11 - 2"
+        ],
+        "correct_option": "11 + 2",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ]
+    },
+    {
+        "id": "S59-f14e754be1",
+        "content": "Observa la secuencia de figuras formadas por puntos. En esta secuencia falta la figura que corresponde a la posición 3. ? Posición 1 Posición 2 Posición 3 Posición 4 ¿Cuál es la figura que corresponde a la posición 3?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Álgebra Básica",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "C",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-012-30.webp"
+    },
+    {
+        "id": "S59-349ea5191b",
+        "content": "Un profesor de matemáticas está pasando al tablero a algunos estudiantes. Él tiene en cuenta el código (número que ocupa el estudiante en la lista), y sigue una secuencia para llamarlos. Ya han pasado los estudiantes cuyos códigos son 1, 4, 7, 10, 13, en ese orden. El séptimo estudiante que pasará al tablero tiene el código",
+        "difficulty": 700,
+        "topic": "Álgebra Básica",
+        "options": [
+            "6",
+            "14",
+            "19",
+            "27"
+        ],
+        "correct_option": "19",
+        "tags": [
+            "Argumentación",
+            "Saber 5.º"
+        ]
+    },
+    {
+        "id": "S59-9071399ecc",
+        "content": "Observa la siguiente secuencia incompleta de figuras formadas con palillos. Figura 1 Figura 2 Figura 3 Figura 4 Manteniendo la secuencia, ¿cuántos palillos se necesitan para formar la figura 1?",
+        "difficulty": 600,
+        "topic": "Álgebra Básica",
+        "options": [
+            "1",
+            "3",
+            "5",
+            "7"
+        ],
+        "correct_option": "3",
+        "tags": [
+            "Argumentación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-013-15.webp"
+    },
+    {
+        "id": "S59-3696189fd3",
+        "content": "Observa la secuencia de figuras, no aparece la figura 4. Figura 1 Figura 2 Figura 3 Figura 4 ¿Cuál de las siguientes figuras es la 4?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Álgebra Básica",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "A",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-013-34.webp"
+    },
+    {
+        "id": "S59-d164c1eec3",
+        "content": "Observa la secuencia. Paso 1 Paso 2 Paso 3 ¿Cuál es la figura que sigue en la secuencia?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Álgebra Básica",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "A",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-014-46.webp"
+    },
+    {
+        "id": "S59-276a41d04e",
+        "content": "En una fotocopiadora, el precio de cada fotocopia depende de la cantidad solicitada. De 1 a 4 fotocopias, cada una a 100 pesos. De 5 fotocopias en adelante, cada una a 50 pesos. ¿Cuál de las siguientes gráficas representa de manera correcta la relación entre el número de fotocopias y el valor por unidad?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "B",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-004-12.webp"
+    },
+    {
+        "id": "S59-f41edd286f",
+        "content": "Observa el aviso que aparece en un parqueadero: «Cuarto de hora o fracción 1.200 pesos». ¿Cuál de las siguientes tablas representa la relación entre el dinero que se cobra en el parqueadero y el tiempo que permanece un automóvil estacionado? Para leer las tablas, ten en cuenta que $(0,15]$ indica mayor que 0 y menor o igual que 15.\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "D",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-004-15.webp"
+    },
+    {
+        "id": "S59-e6035165c1",
+        "content": "2 19. La siguiente figura muestra un rectángulo de 72 cm de área, cuyos lados miden x centímetros y x - 1 centímetros. x x - 1 ¿Cuánto mide el lado de menor longitud?",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "2 centímetros.",
+            "6 centímetros.",
+            "8 centímetros.",
+            "12 centímetros."
+        ],
+        "correct_option": "8 centímetros.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-004-19.webp"
+    },
+    {
+        "id": "S59-23f305010a",
+        "content": "Una bicicleta se desplaza a una velocidad de 9 metros por segundo. Su velocidad disminuye cuando se aplican los frenos, de acuerdo con la ecuación υ = 9 - 3t Donde υ representa la velocidad en metros por segundo y t el tiempo en segundos. Esta ecuación representa la situación, de manera adecuada, cuando t",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "toma valores entre 0 y 3 solamente.",
+            "toma valores entre 6 y 9 solamente.",
+            "toma valores entre 3 y 9 solamente.",
+            "toma valores entre 0 y 9 solamente."
+        ],
+        "correct_option": "toma valores entre 0 y 3 solamente.",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ]
+    },
+    {
+        "id": "S59-e45e2a310e",
+        "content": "Observa la secuencia de figuras que se muestran a continuación. ¿Cuál es la figura que sigue en la secuencia?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "C",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-004-33.webp"
+    },
+    {
+        "id": "S59-c3606959e2",
+        "content": "La relación entre la cantidad ($n$) de boletas para un espectáculo y su costo ($C$), se representa mediante la expresión $C=2500n$. ¿Cuál de las siguientes tablas representa esta relación?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "A",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-004-36.webp"
+    },
+    {
+        "id": "S59-81f40cb152",
+        "content": "¿Cuál es la medida del lado del cuadrado 5? xA. 16 xB. 12 xC. 11 xD.",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$\\frac{x}{16}$",
+            "$\\frac{x}{12}$",
+            "$\\frac{x}{11}$",
+            "$\\frac{x}{10}$"
+        ],
+        "correct_option": "$\\frac{x}{16}$",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-004-39.webp"
+    },
+    {
+        "id": "S59-d575b044fb",
+        "content": "¿Cuál es el área del cuadrado 4?",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$\\frac{4x}{8}$",
+            "$\\frac{2x}{64}$",
+            "2 $\\frac{x}{64}$",
+            "2 $\\frac{x}{8}$"
+        ],
+        "correct_option": "2 $\\frac{x}{64}$",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-004-40.webp"
+    },
+    {
+        "id": "S59-d9af4bc673",
+        "content": "Una máquina pega 100 suelas de zapato cada 10 minutos. Después de encender la máquina es necesario esperar 2 minutos para que comience a funcionar. La expresión algebraica $p = 10$(t - 2) , donde p representa el número de suelas pegadas y t el tiempo transcurrido en minutos, describe la situación. ¿Cuál de las siguientes tablas muestra el número de suelas pegadas cuando han transcurrido 12, 22, 32, 42, 52 y 62 minutos a partir del momento en que se prende la máquina?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 1000,
+        "topic": "Álgebra Básica",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "A",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-004-45.webp"
+    },
+    {
+        "id": "S59-2f7e6ede81",
+        "content": "A continuación se presentan los seis primeros términos de una sucesión: 2, 4, 6, 10, 16, 26, ... ¿Cuál es el siguiente término de la sucesión?",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "28",
+            "32",
+            "40",
+            "42"
+        ],
+        "correct_option": "42",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ]
+    },
+    {
+        "id": "S59-c4839bb791",
+        "content": "¿Cuál es el plan que tiene la cuota más alta después del año 8?",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "El plan 1",
+            "El plan 2",
+            "El plan 3",
+            "El plan 4"
+        ],
+        "correct_option": "El plan 1",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-005-02.webp"
+    },
+    {
+        "id": "S59-1f6bf69f39",
+        "content": "¿Cuál o cuáles de las siguientes afirmaciones, sobre las cuotas correspondientes a los planes de crédito, es o son verdadera(s)? I. La cuota es fija en el plan 3. II. La cuota aumenta cada año en el plan 2. III. La cuota disminuye cada año en el plan 4.",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "II solamente.",
+            "I y II solamente.",
+            "I y III solamente.",
+            "I, II y III."
+        ],
+        "correct_option": "I y III solamente.",
+        "tags": [
+            "Argumentación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-005-03.webp"
+    },
+    {
+        "id": "S59-0c35d7764d",
+        "content": "La cuota mensual tiene el mismo valor al cumplir el quinto año para los planes",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "1 y 2 solamente.",
+            "2 y 3 solamente.",
+            "1, 3 y 4 solamente.",
+            "2, 3 y 4 solamente."
+        ],
+        "correct_option": "1, 3 y 4 solamente.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-005-04.webp"
+    },
+    {
+        "id": "S59-25fa02c8a5",
+        "content": "A una persona que retiró de un banco 450.000 pesos le entregaron solamente billetes de 20.000 pesos y de 50.000 pesos. La persona recibió en total 15 billetes. ¿Cuántos billetes de 50.000 pesos recibió?",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "2",
+            "5",
+            "9",
+            "15"
+        ],
+        "correct_option": "5",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ]
+    },
+    {
+        "id": "S59-fd0092d5cd",
+        "content": "El tiempo t que demora una pelota para alcanzar una altura de 14 m, cuando ha sido lanzada hacia arriba, puede calcularse resolviendo la ecuación $5t^{2}$ - 3t - $14 = 0$, donde t representa el tiempo medido en segundos. ¿Cuál es el valor de t?",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "-2",
+            "$\\frac{7}{5}$",
+            "-$\\frac{7}{5}$",
+            "2"
+        ],
+        "correct_option": "2",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ]
+    },
+    {
+        "id": "S59-9cd45aee52",
+        "content": "¿Cuánto tiempo estuvo detenido el auto de Juan por primera vez?",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "1 hora.",
+            "2 horas.",
+            "3 horas.",
+            "4 horas."
+        ],
+        "correct_option": "2 horas.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-005-20.webp"
+    },
+    {
+        "id": "S59-eef8537761",
+        "content": "¿Dónde se encuentra el auto de Juan después de 13 horas de haber iniciado el recorrido?",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "A 320 km del lugar de partida.",
+            "A 80 km del lugar de partida.",
+            "A 13 km del lugar de partida.",
+            "En el lugar de partida."
+        ],
+        "correct_option": "En el lugar de partida.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-005-21.webp"
+    },
+    {
+        "id": "S59-f768433ad4",
+        "content": "A continuación se presentan dos gráficas. La gráfica 1 representa la relación entre el costo C, de recubrir un piso utilizando baldosín y el área x del piso. La gráfica 2 representa la relación entre el costo C, de recubrir un piso utilizando mármol y el área x del piso. Costo utilizando baldosín Costo utilizando mármol 70.000 70.000 60.000 60.000 50.000 50.000 40.000 40.000 30.000 30.000 20.000 20.000 10.000 10.000 10 20 30 40 50 10 20 30 40 50 (Metros cuadrados) (Metros cuadrados) Gráfica 1 Gráfica 2 En las dos gráficas se presenta un valor inicial que corresponde al alquiler de algunas máquinas que se utilizan para realizar el trabajo. ¿Cuál o cuáles de las siguientes afirmaciones es o son verdadera(s)? I. Para cualquier área es más costoso recubrir en mármol que en baldosín. II. El costo por cada metro cuadrado es mayor cuando se utiliza mármol. III. Recubrir una habitación de 20 metros tiene el mismo costo utilizando mármol o baldosín.",
+        "difficulty": 1000,
+        "topic": "Álgebra Básica",
+        "options": [
+            "I solamente.",
+            "II solamente.",
+            "I y II solamente.",
+            "II y III solamente."
+        ],
+        "correct_option": "II y III solamente.",
+        "tags": [
+            "Argumentación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-005-22.webp"
+    },
+    {
+        "id": "S59-ba02a9a918",
+        "content": "Cuenta una leyenda que un rey pagó al inventor del ajedrez, un grano de maíz por el cuadrado número 1, el doble por el segundo, el doble del segundo por el tercer cuadrado y así sucesivamente. La siguiente ilustración muestra un tablero de ajedrez en el cual se han numerado algunos de sus cuadrados. 1 2 3 4 5 6 7 8 ... 15 64 De acuerdo a la leyenda, ¿cuántos granos de maíz tuvo que pagar el rey, por el cuadrado número 15?",
+        "difficulty": 1000,
+        "topic": "Álgebra Básica",
+        "options": [
+            "214",
+            "216",
+            "152",
+            "2 x 15"
+        ],
+        "correct_option": "214",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-005-25.webp"
+    },
+    {
+        "id": "S59-049a16c14d",
+        "content": "La siguiente gráfica presenta información sobre el número de motos que han circulado por una ciudad desde el año 1999 hasta el año 2007. Circulación de motos 180.000 170.000 160.000 150.000 140.000 130.000 120.000 110.000 100.000 90.000 80.000 70.000 60.000 50.000 40.000 30.000 20.000 10.000 1999 2000 2001 2002 2003 2004 2005 2006 2007 Año Si el número de motos que circulan en esta ciudad sigue creciendo con la regularidad que se muestra en la gráfica, en los cuatro años siguientes al 2007, el crecimiento anual del número de motos será",
+        "difficulty": 1000,
+        "topic": "Álgebra Básica",
+        "options": [
+            "menor que el crecimiento de 1999 a 2000",
+            "mayor que el crecimiento de 1999 a 2000 y menor que el crecimiento de 2000 a 2001",
+            "mayor que el crecimiento de 2000 a 2001 y menor que el crecimiento de 2002 a 2003",
+            "mayor que el crecimiento de 2002 a 2003"
+        ],
+        "correct_option": "menor que el crecimiento de 1999 a 2000",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-005-27.webp"
+    },
+    {
+        "id": "S59-ba7a43009e",
+        "content": "Un fabricante obtiene los siguientes datos que relacionan el número de unidades producidas de un artículo con el costo correspondiente (en miles de pesos). ¿Cuál es la gráfica que relaciona el número de unidades producidas con el costo (en miles de pesos) de los artículos?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 1000,
+        "topic": "Álgebra Básica",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "A",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-005-33.webp"
+    },
+    {
+        "id": "S59-09ad2f07a2",
+        "content": "Observa la secuencia de figuras que se muestra a continuación: Posición 1 Posición 2 Posición 3 De acuerdo con el patrón mostrado en la secuencia, la figura que corresponde a la posición 4 es\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "C",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-005-34.webp"
+    },
+    {
+        "id": "S59-36913ea164",
+        "content": "Observa la siguiente secuencia de números: ¿Cuál de los siguientes números debe sumarse a 12 para hallar el sexto término de la secuencia?",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "1",
+            "3",
+            "5",
+            "7"
+        ],
+        "correct_option": "5",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-005-37.webp"
+    },
+    {
+        "id": "S59-f2e7b52cc5",
+        "content": "Diego intentó solucionar la ecuación $x + 3 = 5$ - x, pero en uno de los pasos cometió un error. Observa su solución. Paso 1: $x + x = 5$ - 3 Paso 2: 2x = 2 Paso 3 : $x = 2$ - 2 Paso 4: $x = 0$ ¿En cuál de los pasos cometió el error?",
+        "difficulty": 1000,
+        "topic": "Álgebra Básica",
+        "options": [
+            "En el paso 1.",
+            "En el paso 2.",
+            "En el paso 3.",
+            "En el paso 4."
+        ],
+        "correct_option": "En el paso 3.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ]
+    },
+    {
+        "id": "S59-7db02815f2",
+        "content": "En un laboratorio está estudiándose una población de bacterias. En la siguiente tabla se muestra la cantidad que había inicialmente y la cantidad presente transcurrido(s) 1, 2 y 3 minutos. Si la regularidad que se muestra en la tabla se mantiene, ¿cuántas bacterias habrá en total a los 5 minutos?",
+        "difficulty": 1000,
+        "topic": "Álgebra Básica",
+        "options": [
+            "135.000",
+            "150.000",
+            "243.000",
+            "300.000"
+        ],
+        "correct_option": "243.000",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-005-41.webp"
+    },
+    {
+        "id": "S59-df696d207f",
+        "content": "La siguiente figura muestra los 4 primeros términos de una secuencia de cuadrados. ... Un cuadrado: 4 cuadrados: 16 cuadrados: 64 cuadrados: primer término segundo término tercer término cuarto término Las cantidades de cuadrados que se señalan en la secuencia forman una progresión",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "aritmética de razón 2",
+            "aritmética de razón 4",
+            "geométrica de razón 2",
+            "geométrica de razón 4"
+        ],
+        "correct_option": "geométrica de razón 4",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-005-43.webp"
+    },
+    {
+        "id": "S59-5756965784",
+        "content": "¿Cuál o cuáles de las siguientes secuencias es o son progresión(es) aritmética(s)? I. 5, 8, 11, 14, 17... $\\frac{1}{3}$ $\\frac{1}{9}$ $\\frac{1}{27}$ $\\frac{1}{81}$ $\\frac{1}{243}$ II. III. $\\frac{19}{2}$ $\\frac{25}{2}$ $\\frac{31}{2}$ $\\frac{7}{2}$ $\\frac{13}{2}$",
+        "difficulty": 1000,
+        "topic": "Álgebra Básica",
+        "options": [
+            "I solamente.",
+            "I y II solamente.",
+            "I y III solamente.",
+            "I, II y III."
+        ],
+        "correct_option": "I y III solamente.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-005-44.webp"
+    },
+    {
+        "id": "S59-3680a51c84",
+        "content": "Observa la secuencia de figuras ... Figura 1 Figura 2 Figura 3 ... Conservando la regularidad de la secuencia, ¿cuál es la figura 7?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "A",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-005-52.webp"
+    },
+    {
+        "id": "S59-e66dc7bfe9",
+        "content": "El molino aumentó más rápidamente su velocidad entre",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "la hora 2 y la hora 3",
+            "la hora 3 y la hora 3,5",
+            "la hora 3,5 y la hora 4,5",
+            "la hora 4,5 y la hora 6"
+        ],
+        "correct_option": "la hora 3,5 y la hora 4,5",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ]
+    },
+    {
+        "id": "S59-d3bdca07fc",
+        "content": "¿Qué expresión representa la relación entre la velocidad (v) y el tiempo (t) durante la primera hora y media de funcionamiento del molino?",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "v = $\\frac{t}{2}$",
+            "v = $\\frac{t}{3}$",
+            "v = t + 3",
+            "v = t - 3"
+        ],
+        "correct_option": "v = $\\frac{t}{2}$",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ]
+    },
+    {
+        "id": "S59-55a1290dd2",
+        "content": "¿Cuánto tiempo transcurre, desde el momento en que el molino empieza a disminuir su velocidad por primera vez, hasta cuando vuelve a aumentarla?",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "0,5 horas.",
+            "1,5 horas.",
+            "3,5 horas.",
+            "6 horas."
+        ],
+        "correct_option": "0,5 horas.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ]
+    },
+    {
+        "id": "S59-8e6ea1640b",
+        "content": "Jaime lanzó 16 veces y terminó sin pérdidas ni ganancias. ¿Cuántos aciertos tuvo Jaime?",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "0",
+            "4",
+            "6",
+            "8"
+        ],
+        "correct_option": "4",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-006-08.webp"
+    },
+    {
+        "id": "S59-e89d9aacb9",
+        "content": "Una población de seres vivos se duplica cada cierto tiempo. La expresión algebraica que describe este cambio para una población inicial de 100 individuos es: ( $\\frac{t}{4}$ ) $p = 100$ 2 donde t representa el tiempo transcurrido en años y p el número de individuos de la población. De acuerdo con la situación, ¿cuáles son los valores de t para los cuales la población duplica?",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "{1, 2, 3, 4, …}",
+            "{1, 2, 4, 8, …}",
+            "{4, 8, 12, 16, …}",
+            "{100, 200, 300, 400,…}"
+        ],
+        "correct_option": "{4, 8, 12, 16, …}",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ]
+    },
+    {
+        "id": "S59-a49cd7346d",
+        "content": "En la ilustración se presentan tres balanzas E, F y G. E y F están en equilibrio, pero G no lo está. Balanza E pesa distinto a Balanza F Balanza G ¿Cuáles de los siguientes grupos de pesas se pueden ubicar en el plato desocupado de la balanza G para que quede en equilibrio? I II III",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "I y II solamente.",
+            "I y III solamente.",
+            "II y III solamente.",
+            "I, II y III."
+        ],
+        "correct_option": "I y III solamente.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-006-21.webp"
+    },
+    {
+        "id": "S59-1f01fe47c9",
+        "content": "¿Cuál es el resultado de la suma de los términos de la fila 5 ?",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "52",
+            "62",
+            "102",
+            "112"
+        ],
+        "correct_option": "62",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-006-29.webp"
+    },
+    {
+        "id": "S59-3abc9200fc",
+        "content": "¿Cuál es el mayor sumando de la fila 4 ?",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "4",
+            "7",
+            "9",
+            "11"
+        ],
+        "correct_option": "9",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-006-30.webp"
+    },
+    {
+        "id": "S59-296ab29552",
+        "content": "En cierta población el valor del consumo de agua de una vivienda se calcula de acuerdo con la siguiente información. Consumo mayor que 0 m³ y menor o igual que 20 m³: Cada m³ o fracción vale 600 pesos Consumo mayor que 20 m³ y menor o igual que 50 m³: Cada m³ o fracción vale 800 pesos Consumo mayor que 50 m³: Cada m³ o fracción vale 1.200 pesos ¿Cuál es la gráfica que relaciona el precio por m³ de agua con la cantidad de m³ de agua consumida en esa población?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 1000,
+        "topic": "Álgebra Básica",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "A",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-006-34.webp"
+    },
+    {
+        "id": "S59-d79b5f1678",
+        "content": "Cuando en un grupo cada persona abraza a otra del grupo una sola vez, el número total de abrazos, a, se calcula mediante la expresión, donde n es el número de a = $\\frac{n(n-1)}{2}$ personas en el grupo. ¿Cuál es el valor de a para un grupo de 5 personas?",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "3",
+            "5",
+            "10",
+            "15"
+        ],
+        "correct_option": "10",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ]
+    },
+    {
+        "id": "S59-2247499641",
+        "content": "Con triángulos equiláteros iguales se construyó la siguiente secuencia de paralelogramos. Por ejemplo, el paralelogramo en la posición 1 tiene 2 triángulos equiláteros iguales. Posición 1 Posición 2 Posición 3 ¿Cuántos triángulos equiláteros iguales tiene el paralelogramo correspondiente a la posición n?",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "n2",
+            "2n2",
+            "2n2 - 4n + 2",
+            "2 (n+1) - 2n + 1"
+        ],
+        "correct_option": "2n2",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-006-43.webp"
+    },
+    {
+        "id": "S59-e66fdf9d23",
+        "content": "2 46. Si $x = 2$ y $y = 3$, ( $x + y$ ) es igual a",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "9",
+            "10",
+            "13",
+            "25"
+        ],
+        "correct_option": "25",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-006-46.webp"
+    },
+    {
+        "id": "S59-9404a3455d",
+        "content": "¿Cuál o cuáles de las siguientes afirmaciones, sobre las expresiones (1), (2) y (3), es o son verdaderas? I. Las expresiones (1) y (3) son equivalentes. II. Las expresiones (2) y (3) son equivalentes. III. Las expresiones (1) y (2) son equivalentes.",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "I solamente.",
+            "I y II solamente.",
+            "III solamente.",
+            "II y III solamente."
+        ],
+        "correct_option": "III solamente.",
+        "tags": [
+            "Argumentación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-006-47.webp"
+    },
+    {
+        "id": "S59-2e104957ae",
+        "content": "La gráfica representa la distancia (en metros) recorrida por los atletas P, Q y R, en función del tiempo (en segundos) empleado por ellos durante una carrera de 100 metros. 100 Atleta Q 90 80 Atleta P 70 60 Atleta R 50 40 30 20 10 2 4 6 8 10 12 14 Tiempo (segundos) Gráfica l. El atleta P recorrió solamente 90 metros. ll. Los atletas Q y R llegaron al mismo tiempo. lll. El primero en llegar a la meta fue el atleta Q. ¿Cuál o cuáles de las anteriores afirmaciones, sobre la carrera de los atletas P, Q y R, es o son verdadera(s)?",
+        "difficulty": 1000,
+        "topic": "Álgebra Básica",
+        "options": [
+            "ll solamente.",
+            "lll solamente.",
+            "l y ll solamente.",
+            "l y lll solamente."
+        ],
+        "correct_option": "l y lll solamente.",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-007-03.webp"
+    },
+    {
+        "id": "S59-5f23277996",
+        "content": "Cuando se aplican dos fuerzas verticales, hacia abajo, $F_1$ y $F_2$ a distancias respectivas, $d_1$ y $d_2$, del punto de apoyo de una balanza y esta se encuentra en equilibrio, siempre se cumple que $F_1\\cdot d_1=F_2\\cdot d_2$. La figura representa a un padre y a su hijo jugando en una balanza; el padre pesa 75 kilos y está sentado a 2 metros del punto de apoyo. ¿A qué distancia (en metros) del punto de apoyo debe sentarse el hijo que pesa 50 kilos, para que la balanza quede en equilibrio?",
+        "difficulty": 1000,
+        "topic": "Álgebra Básica",
+        "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+        ],
+        "correct_option": "3",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-007-09.webp"
+    },
+    {
+        "id": "S59-76f3eb3521",
+        "content": "Una embotelladora llena botellas de agua, de la misma capacidad, con cuatro llaves diferentes. Las siguientes gráficas representan la cantidad de agua (en mL) que vierte cada una de las llaves en un determinado tiempo (en s). Cantidad de agua (mL) Cantidad de agua (mL) Llave 2 1.200 1.200 900 900 600 Llave 1 600 300 300 Tiempo Tiempo 1 2 3 4 1 2 3 4 (s) (s) Cantidad de agua (mL) Cantidad de agua (mL) Llave 3 Llave 4 1.200 1.200 900 900 600 600 300 300 Tiempo Tiempo 1 2 3 4 1 2 3 4 (s) (s) ¿Con cuál de las llaves se emplea más tiempo para llenar una botella?",
+        "difficulty": 1000,
+        "topic": "Álgebra Básica",
+        "options": [
+            "Llave 1.",
+            "Llave 2.",
+            "Llave 3.",
+            "Llave 4."
+        ],
+        "correct_option": "Llave 1.",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-007-13.webp"
+    },
+    {
+        "id": "S59-a6fb807267",
+        "content": "En la tabla se presentan las frecuencias en hertz de la nota musical “La”. A menudo se le denomina “nota de afinar”. Se produce un “La de afinar” cuando el aire vibra 440 veces por segundo, es decir, a 440 hertz. Como se ve en la tabla, esta nota se encuentra en la tercera octava. Tabla NOTA: en música, una octava es el intervalo que separa dos sonidos cuyas frecuencias tienen una relación del doble. Para calcular la frecuencia en hertz en la cuarta octava se debe multiplicar 110 con",
+        "difficulty": 1000,
+        "topic": "Álgebra Básica",
+        "options": [
+            "23",
+            "24",
+            "32",
+            "42"
+        ],
+        "correct_option": "23",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-007-19.webp"
+    },
+    {
+        "id": "S59-0d74a844d2",
+        "content": "La siguiente gráfica muestra el pronóstico de la temperatura (en ºC) para una ciudad, durante las 24 horas de un determinado día. Temperatura Amanecer Día Noche 24 ºC 21 ºC 18 ºC 15 ºC 12 ºC 9 ºC 6 ºC 3 ºC 0 ºC 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 Gráfica Tiempo en horas Tomado de: timeanddate.com l. La temperatura más alta se registrará a medio día. ll. Durante las 6 horas de la noche la temperatura irá disminuyendo. lll. En las 3 primeras horas del amanecer la temperatura se mantendrá constante. ¿Cuál(es) de las anteriores afirmaciones es (son) verdadera(s)?",
+        "difficulty": 1000,
+        "topic": "Álgebra Básica",
+        "options": [
+            "l solamente.",
+            "lll solamente.",
+            "ll y lll solamente.",
+            "l y ll solamente."
+        ],
+        "correct_option": "l y ll solamente.",
+        "tags": [
+            "Argumentación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-007-21.webp"
+    },
+    {
+        "id": "S59-f85781a7d0",
+        "content": "La gráfica representa el nivel de concentración de azúcar en la sangre, medida en miligramos por decilitro (mg/dL), de tres personas, durante 6 horas 120 110 100 Persona 1 90 Persona 2 80 Persona 3 70 1 2 3 4 5 6 Tiempo (h) Gráfica l. La concentración de azúcar en la sangre de la persona 3 fue constante durante las seis horas. ll. la concentración de azúcar en la sangre de las tres personas disminuyó durante las dos últimas horas. lll. La concentración de azúcar en la sangre de las personas 1 y 2 aumentó durante las dos primeras horas. ¿Cuál(es) de las anteriores afirmaciones es (son) verdadera(s)?",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "l solamente.",
+            "ll solamente.",
+            "l y lll solamente.",
+            "ll y lll solamente."
+        ],
+        "correct_option": "ll y lll solamente.",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-007-23.webp"
+    },
+    {
+        "id": "S59-c4ca1003b1",
+        "content": "Una marca de calzado ofrece 144 diseños diferentes. El número de diseños de calzado deportivo es el doble del número de diseños de calzado formal. ¿Cuántos diseños de calzado formal y cuántos de deportivo ofrece la marca?",
+        "difficulty": 1000,
+        "topic": "Álgebra Básica",
+        "options": [
+            "48 y 96.",
+            "52 y 104.",
+            "71 y 73.",
+            "72 y 144."
+        ],
+        "correct_option": "48 y 96.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ]
+    },
+    {
+        "id": "S59-f38cd37917",
+        "content": "A continuación se presenta un fragmento del documento Vigilancia del crecimiento, publicado por la UNICEF. “Una guía fácil para saber si su niña o su niño están creciendo bien es que al año de edad se triplica el peso que tenía al nacer (inicial); a los dos años de edad se cuadruplica el peso inicial y de allí en adelante se ganan en promedio 2 kg por año hasta los 7 años; hasta los 10 años se ganan en promedio 3 kg por año...”. La información anterior permite afirmar correctamente que",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "un niño o una niña de 1 año debe pesar aproximadamente 3 kg.",
+            "el aumento de peso durante los 7 primeros años es 14 kg.",
+            "un niño o una niña de 2 años debe pesar aproximadamente 7 kg.",
+            "el peso aumenta más rápidamente durante los 2 primeros años."
+        ],
+        "correct_option": "el peso aumenta más rápidamente durante los 2 primeros años.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ]
+    },
+    {
+        "id": "S59-5d9782c0b2",
+        "content": "La tabla muestra la información sobre la longitud (en cm) de la sombra de un objeto a diferentes horas del día en un mismo lugar. Tabla ¿Cuál de las siguientes gráficas describe adecuadamente la información presentada en la tabla?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 1000,
+        "topic": "Álgebra Básica",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "B",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-007-36.webp"
+    },
+    {
+        "id": "S59-c51c019897",
+        "content": "Camilo presenta el siguiente procedimiento, incompleto, para resolver la ecuación 4k + $2 = k$: 4k + 2 - $k = k$ - k 3k + $2 = 0$ 3k + 2 - $2 = 0$ - 2 3k = -2 ¿Con cuáles de los siguientes pasos se completa correctamente la solución de la ecuación?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 1000,
+        "topic": "Álgebra Básica",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "C",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-007-43.webp"
+    },
+    {
+        "id": "S59-87f11faaa6",
+        "content": "Un fabricante de camisas les paga a sus empleados 500.000 pesos de salario básico, más una comisión de 3.000 pesos por cada camisa que vendan. La expresión que permite determinar la cantidad de dinero que el fabricante debe pagar a cada empleado es $S=3000C+500000$, donde $S$ representa el pago y $C$ el número de camisas vendidas. ¿En cuál de las siguientes tablas se representa correctamente la relación entre el pago que recibe un empleado y el número de camisas vendidas?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "B",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-007-45.webp"
+    },
+    {
+        "id": "S59-6fb3f521a3",
+        "content": "La gráfica representa las variaciones en el peso ideal y el peso real (en libras), de un animal, durante sus 8 primeras semanas de vida. 70 60 Peso ideal 50 Peso real 40 30 20 10 0 0 1 2 3 4 5 6 7 8 Semanas Gráfica ¿En qué semana, el peso real del animal fue igual al peso ideal?",
+        "difficulty": 1000,
+        "topic": "Álgebra Básica",
+        "options": [
+            "1",
+            "4",
+            "6",
+            "8"
+        ],
+        "correct_option": "4",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-008-04.webp"
+    },
+    {
+        "id": "S59-c03ed44b1d",
+        "content": "En la gráfica se representa el cambio del voltaje de dos tipos de baterías (I y II) en función del tiempo, cuando estas se usan continuamente. 2 Batería tipo II Batería tipo I 1 Gráfica 0 1 2 3 Tiempo de uso (horas) ¿Cuáles son los voltajes iniciales (en voltios) de las baterías tipo I y tipo II?",
+        "difficulty": 1000,
+        "topic": "Álgebra Básica",
+        "options": [
+            "0,5 y 0,7 respectivamente.",
+            "1,3 y 1,5 respectivamente.",
+            "2 y 3 respectivamente.",
+            "4 y 6 respectivamente."
+        ],
+        "correct_option": "1,3 y 1,5 respectivamente.",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-008-09.webp"
+    },
+    {
+        "id": "S59-df9822184d",
+        "content": "La balanza de la figura está en equilibrio. La ecuación 2($x + y$) = 2z, donde x corresponde a la masa de cada plato, y a la masa de cada pocillo y z a la masa de cada botella, representa la situación. Figura ¿Cuáles de las siguientes son posibles masas, en gramos, de los objetos?",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "x = 20, y = 15 y z = 35",
+            "x = 40, y = 10 y z = 30",
+            "x = 35, y = 15 y z = 20",
+            "x = 30, y = 40 y z = 10"
+        ],
+        "correct_option": "x = 20, y = 15 y z = 35",
+        "tags": [
+            "Argumentación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-008-11.webp"
+    },
+    {
+        "id": "S59-f36dc5f57f",
+        "content": "Una agencia de turismo ofrece los siguientes precios para viajes a un determinado destino, de acuerdo con el número de personas que tomen conjuntamente el plan. ¿Cuál de las siguientes gráficas representa de manera correcta la relación entre el número de personas y el valor del plan?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 1000,
+        "topic": "Álgebra Básica",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "A",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-008-13.webp"
+    },
+    {
+        "id": "S59-256de0fa28",
+        "content": "Cuando se toma una cantidad m de un medicamento, el organismo tarda un determinado tiempo en eliminarlo progresivamente. t La expresión y = m0,8 permite calcular la cantidad de medicamento y, en miligramos, que queda en el organismo, transcurrido un periodo de tiempo t, en horas, desde que una persona toma el medicamento. t De acuerdo con la información anterior, la expresión $\\frac{1}{2}$ $m = m$ 0,8 permite calcular",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "la cantidad de medicamento y = 0,8 que queda en el organismo, cuando ha transcurrido un tiempo t.",
+            "el tiempo t transcurrido, cuando se ha eliminado la mitad del medicamento m en el organismo.",
+            "la cantidad de medicamento (m – y) eliminada del organismo, cuando ha transcurrido un tiempo t.",
+            "el tiempo t transcurrido, cuando quedan 0,8 miligramos de medicamento en el organismo."
+        ],
+        "correct_option": "el tiempo t transcurrido, cuando se ha eliminado la mitad del medicamento m en el organismo.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ]
+    },
+    {
+        "id": "S59-cd3a2b4585",
+        "content": "Usando una bomba se va a pasar agua del tanque 1 al tanque 2 que está vacío (ver figura). El agua que está en el tanque 1 alcanza una altura de 1.200 mm. A partir del momento en que se enciende la bomba, la altura del tanque 1 disminuye 10 mm por minuto y la del tanque 2 aumenta 50 mm por minuto. ¿Cuál expresión permite encontrar los minutos ($x$) que deben transcurrir, a partir del momento en que se enciende la bomba, para que la altura del agua en los dos tanques sea la misma?",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "1200-10x=50x",
+            "1200+30x=30x",
+            "x+x=50+10",
+            "600-x=x"
+        ],
+        "correct_option": "1200-10x=50x",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-008-18.webp"
+    },
+    {
+        "id": "S59-c573caa83b",
+        "content": "El cajero de un banco tiene al iniciar la jornada 88.000 pesos en monedas de 100 pesos, 200 pesos y 500 pesos; se sabe que tiene 110 monedas de 500 pesos. Si había en total 320 monedas. ¿Cuántas monedas de 100 pesos y 200 pesos, respectivamente, podría tener el cajero?",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "110 y 150.",
+            "100 y 200.",
+            "90 y 120.",
+            "50 y 50."
+        ],
+        "correct_option": "90 y 120.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-008-19.webp"
+    },
+    {
+        "id": "S59-1398fbff31",
+        "content": "La gráfica representa la trayectoria de dos pelotas, E y F, que se lanzaron simultáneamente con velocidad inicial diferente. Los valores correspondientes al tiempo transcurrido no se muestran en la gráfica. Altura (m) Pelota E 64 48 32 24 Pelota F Tiempo (seg) Gráfica ¿Cuál o cuáles de las siguientes afirmaciones sobre el tiempo transcurrido y la altura alcanzada por cada una de las pelotas es o son verdadera(s)? l. La pelota E alcanzó mayor altura ll. La pelota F alcanzó la máxima altura antes que la pelota E. lll. Las pelotas E y F emplearon el mismo tiempo en realizar su recorrido.",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "l solamente.",
+            "lll solamente.",
+            "l y ll solamente.",
+            "l y lll solamente."
+        ],
+        "correct_option": "l y lll solamente.",
+        "tags": [
+            "Argumentación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-008-20.webp"
+    },
+    {
+        "id": "S59-2cd37c1566",
+        "content": "La gráfica representa la cantidad de galones de gasolina que tiene el tanque de un automóvil, cuando se desplaza entre dos ciudades. 8 7 6 5 4 3 2 1 0 10 20 30 40 50 60 70 80 90 100 110 120 130 140 Distancia (km) Gráfica El conductor afirma que el automóvil consumió en total 4 galones de gasolina en este desplazamiento. Esta afirmación es",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "falsa, porque consumió 5 galones en total.",
+            "falsa, porque consumió 1 galón en total.",
+            "verdadera, porque inició su recorrido con 4 galones y terminó sin gasolina.",
+            "verdadera, porque inició su recorrido con 5 galones y terminó con 1 galón."
+        ],
+        "correct_option": "falsa, porque consumió 5 galones en total.",
+        "tags": [
+            "Argumentación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-008-25.webp"
+    },
+    {
+        "id": "S59-ab8d8f00dd",
+        "content": "La figura muestra la longitud inicial de un resorte (en cm), y la que alcanza este resorte cuando sostiene bloques de distintas masas (en g). 2 cm 3 cm 4 cm 5 cm 6 cm 2 g 7 cm 4 g 6 g 8 g 10 g Figura ¿Cuál de las siguientes gráficas representa correctamente la relación entre la masa del bloque y la longitud del resorte?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "A",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-008-32.webp"
+    },
+    {
+        "id": "S59-e1d8d81f1a",
+        "content": "La gráfica muestra la relación entre algunas representaciones de la duración del sonido, según la notación musical del pentagrama. Número de figuras (duración) Posición (n) 0 1 2 3 4 Gráfica ¿Con cuál de las siguientes expresiones se puede calcular el número de figuras musicales en cada posición?",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "2n n",
+            "$\\frac{n}{2}$",
+            "n2",
+            "2n"
+        ],
+        "correct_option": "2n",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-008-33.webp"
+    },
+    {
+        "id": "S59-cdb6ec0d99",
+        "content": "La figura muestra los tres primeros pasos de una secuencia de construcción de cuadrados: Paso 3 1 M L Paso 2 2 1 H I 2 Paso 1 3 1 K J Cuadrado exterior HIJK O N Cuadrado exterior LMNO Figura Si continua la secuencia, ¿cuánto mide el lado del cuadrado exterior en el paso 4?",
+        "difficulty": 1000,
+        "topic": "Álgebra Básica",
+        "options": [
+            "8",
+            "9",
+            "10",
+            "12"
+        ],
+        "correct_option": "10",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-008-36.webp"
+    },
+    {
+        "id": "S59-bb9faa690a",
+        "content": "La montaña submarina más alta del mundo está ubicada cerca de Nueva Zelanda. La montaña tiene una altura de 8.690 metros y sobresale 300 metros fuera del agua. Para encontrar la altura sumergida (h) de la montaña, cuatro estudiantes plantearon las siguientes ecuaciones: Laura: h - $8.690 = 300$ Alejandro: 8.690 - $h = 300$ Vanesa: $h + 300 = 8.690$ Camilo: $h + 8.690 = 300$ ¿Cuáles estudiantes formularon correctamente las ecuaciones para hallar el valor de h?",
+        "difficulty": 1000,
+        "topic": "Álgebra Básica",
+        "options": [
+            "Alejandro y Vanesa.",
+            "Laura y Vanesa.",
+            "Alejandro y Camilo.",
+            "Laura y Camilo."
+        ],
+        "correct_option": "Alejandro y Vanesa.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-008-38.webp"
+    },
+    {
+        "id": "S59-169b83bb9a",
+        "content": "La figura representa la disposición de las sillas de algunas de las 7 primeras filas de un auditorio. En la figura falta la información de las filas 4 y 5. Fila 7 Fila 6 Fila 5 Fila 4 Fila 3 Fila 2 Fila 1 Escenario Figura La disposición de las sillas determina una secuencia. ¿Cuántas sillas en total hay en las filas 4 y 5?",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "9",
+            "26",
+            "33",
+            "72"
+        ],
+        "correct_option": "33",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-008-41.webp"
+    },
+    {
+        "id": "S59-98b0527ae5",
+        "content": "Un turista pagó un total de 180 dólares en un hotel. La cuenta incluye el costo de tres noches de hospedaje y 75 dólares de alimentación. El siguiente procedimiento permite determinar cuántos dólares pagó el turista, por cada noche de hospedaje. 3x + $75 = 180$ 3x + 75 - $75 = 180$ - 75 3x = 105 $x = 35$ ¿Cuál de los siguientes pasos completa correctamente el procedimiento?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "D",
+        "tags": [
+            "Argumentación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-008-43.webp"
+    },
+    {
+        "id": "S59-50fc736783",
+        "content": "El siguiente aviso se encuentra en la entrada de un parque deportivo. Alquiler por partido 60.000 pesos Servicio de ducha por persona 2.000 pesos La expresión que permite determinar el valor que debe pagar un grupo por el alquiler de la cancha de microfútbol, para un partido, dependiendo del número de jugadores que utilice la ducha es $a = 2.000j + 60.000$, donde a representa el valor a pagar y j el número de jugadores que usan el servicio de ducha. ¿En cuál de las siguientes tablas se representa correctamente la relación entre el costo por pagar y el número de jugadores que utilizan la ducha?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "B",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-008-44.webp"
+    },
+    {
+        "id": "S59-b98fde3069",
+        "content": "Una pelota se deja caer desde una altura de 1.080 cm. En la gráfica se muestran las alturas que alcanza la pelota en cada rebote. La altura de cada rebote es",
+        "difficulty": 1000,
+        "topic": "Álgebra Básica",
+        "options": [
+            "un noveno de la altura alcanzada en el rebote anterior.",
+            "un cuarto de la altura alcanzada en el rebote anterior.",
+            "un tercio de la altura alcanzada en el rebote anterior.",
+            "un medio de la altura alcanzada en el rebote anterior."
+        ],
+        "correct_option": "un tercio de la altura alcanzada en el rebote anterior.",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-008-54.webp"
+    },
+    {
+        "id": "S59-3fdc8e0299",
+        "content": "En el siguiente dibujo cada punto representa una persona y cada segmento de línea un saludo. De esta manera, con dos personas hay un saludo, con tres personas, tres saludos y así sucesivamente. Al saludarse cada persona con las demás en dos reuniones, una de 7 y otra de 30 personas, la cantidad de saludos que se presentan son, respectivamente",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "15 y 210 saludos",
+            "21 y 210 saludos",
+            "15 y 435 saludos",
+            "21 y 435 saludos"
+        ],
+        "correct_option": "21 y 435 saludos",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER9-2003-06.webp"
+    },
+    {
+        "id": "S59-f465d0a0cf",
+        "content": "Una expresión equivalente a la expresión $4x^{2}$ + 11x -3 es",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "(4x - 1) (x + 3)",
+            "(x + 4) (x - 11)",
+            "(4x + 11) (x -3)",
+            "(x + 11) (x + 3)"
+        ],
+        "correct_option": "(4x - 1) (x + 3)",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER9-2003-07.webp"
+    },
+    {
+        "id": "S59-3dcf9951bd",
+        "content": "Si el recipiente se llenó a las 2:00 pm, ¿a qué hora las bacterias ocupaban la mitad del recipiente?",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "1:18 pm",
+            "1:30 pm",
+            "1:45 pm",
+            "1:59 pm"
+        ],
+        "correct_option": "1:59 pm",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER9-2003-14.webp"
+    },
+    {
+        "id": "S59-8ffa51390f",
+        "content": "Los investigadores encontraron que la expresión $N(t) = 2^{t}$ establece la relación entre el número de bacterias N(t) y el tiempo transcurrido (t). ¿Cuántas bacterias contenía el recipiente cuando transcurrieron 8 minutos?",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "16",
+            "64",
+            "128",
+            "256"
+        ],
+        "correct_option": "256",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER9-2003-15.webp"
+    },
+    {
+        "id": "S59-84448da114",
+        "content": "La expresión asociada al largo del mural: 2x - 40, se puede interpretar como",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "el largo tiene 40 cm menos que el doble de su ancho",
+            "el largo excede en 40 cm al valor del ancho",
+            "el ancho al cuadrado, menos 40 cm, es igual al largo",
+            "40 cm menos dos veces el ancho es el valor del largo"
+        ],
+        "correct_option": "el largo tiene 40 cm menos que el doble de su ancho",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER9-2003-20.webp"
+    },
+    {
+        "id": "S59-6d6de6e7d0",
+        "content": "¿Cuáles son las medidas en centímetros del mural?",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "largo: 150, ancho: 190",
+            "largo: 210, ancho: 250",
+            "largo: 240, ancho: 140",
+            "largo: 230, ancho: 190"
+        ],
+        "correct_option": "largo: 240, ancho: 140",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER9-2003-21.webp"
+    },
+    {
+        "id": "S59-59a598dc68",
+        "content": "El área que utilizó Luis para pintar el mural es",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "2[(2x - 40) + x]",
+            "$2x^{2}$ - 40x",
+            "(2x) x - 40",
+            "$x^{2}$ - 40x"
+        ],
+        "correct_option": "$2x^{2}$ - 40x",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER9-2003-22.webp"
+    },
+    {
+        "id": "S59-42cda94a9d",
+        "content": "Un equipo que ha ganado 5 partidos y ha perdido dos, tiene una puntuación de",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "5 puntos",
+            "10 puntos",
+            "16 puntos",
+            "32 puntos"
+        ],
+        "correct_option": "32 puntos",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER9-2003-24.webp"
+    },
+    {
+        "id": "S59-b9b6090eb5",
+        "content": "Si en 1999, el equipo campeón ganó todos sus partidos y obtuvo un puntaje de 1 024 puntos, ¿cuántos partidos ganó?",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "9",
+            "10",
+            "25",
+            "32"
+        ],
+        "correct_option": "10",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER9-2003-25.webp"
+    },
+    {
+        "id": "S59-49de7a5b6f",
+        "content": "Si participan n equipos, ¿cuántos partidos se deben realizar en total?",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "n (n - 1)",
+            "2 n",
+            "1 + 2 + 3 + ... + n",
+            "1 + 2 + 3 + ... + (n -1)"
+        ],
+        "correct_option": "1 + 2 + 3 + ... + (n -1)",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER9-2003-26.webp"
+    },
+    {
+        "id": "S59-2113d636ca",
+        "content": "Observa el dibujo, analiza cómo el número de troncos aumenta en cada montón Si se arma un cuarto montón siguiendo esta secuencias ¿cuántos troncos tendría?",
+        "difficulty": 700,
+        "topic": "Álgebra Básica",
+        "options": [
+            "11 troncos",
+            "13 troncos",
+            "15 troncos",
+            "16 troncos"
+        ],
+        "correct_option": "15 troncos",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER5-2003-14.webp"
     }
 ]
-

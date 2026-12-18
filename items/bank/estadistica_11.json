@@ -2672,6 +2672,41 @@
         ]
     },
     {
+        "id": "ES11-1499d82900",
+        "content": "En la tabla se presentan los resultados que pueden obtenerse cuando se lanzan una, dos o tres monedas corrientes. Se muestra, además, en cada caso, la probabilidad de obtener exactamente una cara. Analizando la información que se presenta en la tabla se puede concluir que cuando se lanzan cuatro monedas, la probabilidad de obtener una sola cara es",
+        "difficulty": 900,
+        "topic": "Técnicas de conteo",
+        "subtopic": "probabilidad con conteo",
+        "options": [
+            "$\\frac{4}{32}$",
+            "$\\frac{5}{32}$",
+            "$\\frac{4}{16}$",
+            "$\\frac{5}{16}$"
+        ],
+        "correct_option": "$\\frac{4}{16}$",
+        "tags": [
+            "Argumentación"
+        ],
+        "image_url": "items/assets/estadistica/s59_BAS-9-004-32.webp"
+    },
+    {
+        "id": "ES11-73e83358f1",
+        "content": "Para conformar el comité ecológico de un curso se requiere seleccionar al presidente, vicepresidente y secretario entre cuatro estudiantes de un curso. ¿De cuántas formas diferentes es posible organizar este comité?",
+        "difficulty": 900,
+        "topic": "Técnicas de conteo",
+        "subtopic": "permutaciones",
+        "options": [
+            "3",
+            "4",
+            "12",
+            "24"
+        ],
+        "correct_option": "24",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
         "id": "ES11-6198a9b6cd",
         "content": "Un colegio quiere medir cuánto practican música sus estudiantes. ¿Cuál de estas preguntas de encuesta mide una sola cosa, con un dato que se puede registrar?",
         "difficulty": 950,

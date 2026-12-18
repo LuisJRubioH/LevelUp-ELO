@@ -2888,5 +2888,2409 @@
             "16"
         ],
         "correct_option": "16"
+    },
+    {
+        "id": "OLI6-S59-bca4c9c919",
+        "content": "¿Cuál es el orden de los hermanos del menor al mayor?",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "Carlos - Juan - María.",
+            "María - Carlos - Juan.",
+            "Carlos - María - Juan.",
+            "María - Juan - Carlos."
+        ],
+        "correct_option": "María - Carlos - Juan.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-010-06.webp"
+    },
+    {
+        "id": "OLI6-S59-0966a21d7f",
+        "content": "¿Cuál será la diferencia entre las edades de Juan y de Carlos dentro de 15 años?",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "10",
+            "15",
+            "20",
+            "25"
+        ],
+        "correct_option": "10",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-010-07.webp"
+    },
+    {
+        "id": "OLI6-S59-f4c6575133",
+        "content": "Con 8.000 pesos, ¿cuántos cuadernos de la promoción se puede comprar sin que sobre dinero?",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "4",
+            "8",
+            "12",
+            "16"
+        ],
+        "correct_option": "16",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-010-10.webp"
+    },
+    {
+        "id": "OLI6-S59-2d56cc2a2c",
+        "content": "¿En cuál de las siguientes tablas se muestra el precio correcto de 2, 4, 6 y 8 cuadernos iguales de 50 hojas?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "D",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-010-11.webp"
+    },
+    {
+        "id": "OLI6-S59-92111e2f9d",
+        "content": "Observa el precio de algunos de los artículos que ofrece un almacén de ropa. Camiseta: 15.000 pesos Pantaloneta: 10.000 pesos 1 par de medias: 5.000 pesos Gorra: 15.000 pesos Nancy quiere comprar en el almacén 2 artículos distintos para regálarselos a sus hermanos y ahorrar la mayor cantidad de dinero. ¿Qué artículos debe comprar Nancy?",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "Una camiseta y una pantaloneta.",
+            "Una camiseta y una gorra.",
+            "Una gorra y un par de medias.",
+            "Una pantaloneta y un par de medias."
+        ],
+        "correct_option": "Una pantaloneta y un par de medias.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-010-12.webp"
+    },
+    {
+        "id": "OLI6-S59-d23a0de966",
+        "content": "Pedro tenía algunos dulces guardados, se comió la mitad y regaló 2. Ahora tiene 4 dulces. ¿Cuántos dulces tenía guardados Pedro?",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "6",
+            "8",
+            "10",
+            "12"
+        ],
+        "correct_option": "12",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-552d8a5c0b",
+        "content": "Con 15 metros de cinta amarilla, Claudia puede hacer 5 adornos del mismo tamaño, iguales, sin que sobre cinta. ¿Cuántos adornos del mismo tamaño de los amarillos puede hacer con 30 metros de cinta azul sin que sobre cinta?",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "3",
+            "5",
+            "10",
+            "15"
+        ],
+        "correct_option": "10",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-010-21.webp"
+    },
+    {
+        "id": "OLI6-S59-83ca223dac",
+        "content": "Claudia tomó 12 metros de cinta amarilla y 20 metros de cinta azul y los cortó de forma que resultaran pedazos del mismo tamaño, no sobrara cinta y fueran de la mayor longitud posible. ¿Cuál es la longitud de cada pedazo?",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "3 metros.",
+            "4 metros.",
+            "5 metros.",
+            "6 metros."
+        ],
+        "correct_option": "4 metros.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-010-22.webp"
+    },
+    {
+        "id": "OLI6-S59-20d9576708",
+        "content": "Para la fiesta de cumpleaños de Valeria se preparó una torta y se partió en 10 porciones iguales. Valeria se comió $\\frac{3}{10}$ de su torta de cumpleaños. ¿En cuál de las siguientes gráficas se representan las porciones de torta que se comió Valeria?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "C",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-010-25.webp"
+    },
+    {
+        "id": "OLI6-S59-fd070859bd",
+        "content": "Las $\\frac{3}{4}$ partes de la superficie del planeta Tierra están cubiertas por agua. ¿En cuál de las siguientes gráficas se representa la superficie del planeta Tierra cubierta por agua?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "B",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-010-26.webp"
+    },
+    {
+        "id": "OLI6-S59-35d2bd2b52",
+        "content": "Observa el número de canicas que tienen Daniela, Juan y Rosita. Daniela Juan Rosita Daniela, Juan y Rosita reúnen todas las canicas y las reparten entre ellos en partes iguales. ¿Cuántas canicas le corresponden a cada uno?",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+        ],
+        "correct_option": "2",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-010-27.webp"
+    },
+    {
+        "id": "OLI6-S59-7f41048485",
+        "content": "Según la información del aviso, ¿cuánto pagan 4 adultos y 6 niños por entrar en el zoológico?",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "35.000",
+            "38.000",
+            "40.000",
+            "70.000"
+        ],
+        "correct_option": "70.000",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-010-28.webp"
+    },
+    {
+        "id": "OLI6-S59-f1deb47eff",
+        "content": "El precio de la boleta de un adulto es el doble del precio de la boleta de un niño. ¿Cuál es el precio de la boleta de un niño?",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "5.000",
+            "7.000",
+            "20.000",
+            "25.000"
+        ],
+        "correct_option": "5.000",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-010-29.webp"
+    },
+    {
+        "id": "OLI6-S59-0ab4fe8222",
+        "content": "En la siguiente tabla aparece el valor, por persona, de las boletas de entrada en un zoológico. Una familia compuesta por papá, mamá y tres niños entró en el zoológico el domingo. ¿Cuánto costaron las boletas de la familia?",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "60.000",
+            "86.000",
+            "99.000",
+            "125.000"
+        ],
+        "correct_option": "86.000",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-010-32.webp"
+    },
+    {
+        "id": "OLI6-S59-c5f9b6c8e3",
+        "content": "Si $\\frac{1}{4}$ de los animales que estaba en la zona A pasó a la zona B, ¿Cuántos animales están ahora en la zona B?",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "100",
+            "150",
+            "300",
+            "400"
+        ],
+        "correct_option": "300",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-010-42.webp"
+    },
+    {
+        "id": "OLI6-S59-504afcaa2e",
+        "content": "Un número es divisible por 3 si al sumar sus cifras resulta un múltiplo de 3. Por ejemplo, 219, 48 y 12 son números divisibles por 3. 171 es divisible por 3 porque",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "171 es un número primo.",
+            "171 es un número impar.",
+            "1 x 7 x 1 es múltiplo de 3.",
+            "1 + 7 + 1 es múltiplo de 3."
+        ],
+        "correct_option": "1 + 7 + 1 es múltiplo de 3.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-8038256ae2",
+        "content": "Observa los siguientes números: 14 70 42 56 21 Todos estos números son múltiplos de",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "2",
+            "3",
+            "5",
+            "7"
+        ],
+        "correct_option": "7",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-011-07.webp"
+    },
+    {
+        "id": "OLI6-S59-1d804c55b4",
+        "content": "El auto de Jorge necesita 6 galones de gasolina para recorrer 240 kilómetros. ¿Cuántos galones necesita para recorrer 480 kilómetros?",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "6",
+            "8",
+            "10",
+            "12"
+        ],
+        "correct_option": "12",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-437efe2ec1",
+        "content": "Observa la figura. ¿Cuál es la fracción que se representa en la figura?",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "$\\frac{1}{2}$",
+            "$\\frac{2}{5}$",
+            "$\\frac{5}{2}$",
+            "$\\frac{2}{1}$"
+        ],
+        "correct_option": "$\\frac{2}{5}$",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-011-09.webp"
+    },
+    {
+        "id": "OLI6-S59-0b7c7b7c2a",
+        "content": "Doña María quiere comprar quinientos ochenta y cuatro dulces. ¿Cuántas cajas, paquetes y dulces sueltos puede comprar doña María?",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "4 cajas, 8 paquetes y 5 dulces sueltos.",
+            "8 cajas, 5 paquetes y 4 dulces sueltos.",
+            "5 cajas, 8 paquetes y 4 dulces sueltos.",
+            "5 cajas, 4 paquetes y 8 dulces sueltos."
+        ],
+        "correct_option": "5 cajas, 8 paquetes y 4 dulces sueltos.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-011-11.webp"
+    },
+    {
+        "id": "OLI6-S59-8132f67062",
+        "content": "Don Pedro compró 2 paquetes de dulces, 4 cajas de dulces y 5 dulces sueltos. ¿Cuántos dulces compró en total?",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "10",
+            "245",
+            "425",
+            "542"
+        ],
+        "correct_option": "425",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-011-12.webp"
+    },
+    {
+        "id": "OLI6-S59-021839ea17",
+        "content": "En la siguiente tabla aparece la lista de algunas actividades que debe realizar Raúl y el tiempo que emplea en cada una de ellas. Raúl dispone de 1 hora y quiere realizar tres de estas actividades. ¿Qué actividades alcanza a realizar?",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "Leer un cuento, ordenar los juguetes, guardar la ropa.",
+            "Ordenar los juguetes, guardar la ropa, ir a la tienda.",
+            "Leer un cuento, ordenar los juguetes, ir a la tienda.",
+            "Leer un cuento, guardar la ropa, ir a la tienda."
+        ],
+        "correct_option": "Leer un cuento, ordenar los juguetes, ir a la tienda.",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-011-13.webp"
+    },
+    {
+        "id": "OLI6-S59-de53d3cace",
+        "content": "En la siguiente tabla se muestra la cantidad de dinero que recibe el conductor de un bus, según el número de pasajeros que suben al bus. ¿Cuánto dinero recibe el conductor por un pasaje?",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "600",
+            "1.200",
+            "1.800",
+            "3.600"
+        ],
+        "correct_option": "1.200",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-011-14.webp"
+    },
+    {
+        "id": "OLI6-S59-d04953548e",
+        "content": "Los videojuegos de una tienda están marcados con un código de dos cifras. La primera cifra corresponde a la clase de juego. La segunda cifra corresponde al número de jugadores que pueden participar. Observa la tabla. ¿Con qué código se marca un videojuego de aventuras en el que pueden participar dos jugadores?",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "11",
+            "22",
+            "31",
+            "32"
+        ],
+        "correct_option": "32",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-011-22.webp"
+    },
+    {
+        "id": "OLI6-S59-eaf0361838",
+        "content": "La expresión 8 > 3 indica que",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "8 es mayor que 3.",
+            "3 es mayor que 8.",
+            "8 es menor que 3.",
+            "3 es igual a 8."
+        ],
+        "correct_option": "8 es mayor que 3.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-6a23611532",
+        "content": "En el aviso se muestra el precio de las boletas para entrar en un circo. Valor boletas Adulto 10.000 pesos Niño 5.000 pesos ¿Cuál es el mayor número de boletas que se puede comprar con 40.000 pesos para un grupo de niños?",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "5",
+            "7",
+            "8",
+            "9"
+        ],
+        "correct_option": "8",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-011-28.webp"
+    },
+    {
+        "id": "OLI6-S59-12654ef7da",
+        "content": "El auto de Diana consume en terreno plano 1 galón de gasolina por cada 15 kilómetros, y en subida consume 1 galón de gasolina por cada 12 kilómetros. Plano Diana tiene en el tanque de gasolina de su auto 5 galones. ¿Para cuál de los siguientes recorridos le alcanza la gasolina?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "A",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-011-33.webp"
+    },
+    {
+        "id": "OLI6-S59-99a184b29f",
+        "content": "El siguiente dibujo muestra la organización de los pupitres dobles en un salón: ¿Con cuál de las siguientes operaciones se puede hallar el número de sillas que hay en ese salón?",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "5 X 3 + 2",
+            "5 X 3 X 2",
+            "(5 + 3) X 2",
+            "5 X (3 + 2)"
+        ],
+        "correct_option": "5 X 3 X 2",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-011-34.webp"
+    },
+    {
+        "id": "OLI6-S59-bbc1e98ef2",
+        "content": "La expresión 3 x ($2+1$) = $6+3$ es",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "verdadera, porque 3 x (2+1) = 9 y 6+3 = 9.",
+            "falsa, porque 3 x (2+1) = 6+1.",
+            "verdadera, porque 2+1 = 3 y 3+3 = 6.",
+            "falsa, porque 2+1 = 3 y 6+3 = 9."
+        ],
+        "correct_option": "verdadera, porque 3 x (2+1) = 9 y 6+3 = 9.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-d0a64c8fac",
+        "content": "Cuando Juan salió al primer descanso miró el reloj y observó lo siguiente: 12 1 11 10 2 9 3 8 4 7 5 6 ¿Cuánto tiempo ha pasado desde que Juan llegó a la escuela?",
+        "difficulty": 800,
+        "topic": "Aritmética Básica",
+        "options": [
+            "Media hora.",
+            "Una hora y media.",
+            "Tres cuartos de hora.",
+            "Una hora y cuarto."
+        ],
+        "correct_option": "Una hora y cuarto.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-011-37.webp"
+    },
+    {
+        "id": "OLI6-S59-801676d897",
+        "content": "Tres cuartos de hora después de que Juan llegó a la escuela, ¿qué hora marcaba el reloj?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "C",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-011-38.webp"
+    },
+    {
+        "id": "OLI6-S59-af355c1874",
+        "content": "Un número es primo si sólo es divisible por sí mismo y por 1. ¿Cuál de los siguientes números es primo?",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "4",
+            "5",
+            "6",
+            "9"
+        ],
+        "correct_option": "5",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-011-43.webp"
+    },
+    {
+        "id": "OLI6-S59-775b5d4025",
+        "content": "En un salón de clases, $\\frac{3}{4}$ del total de estudiantes son niños. En el salón hay 10 niñas. ¿Cuántos estudiantes en total hay en el salón?",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "10",
+            "20",
+            "40",
+            "50"
+        ],
+        "correct_option": "40",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-e31f30d98d",
+        "content": "En la evaluación que hizo la profesora Constanza, Ernesto obtuvo 3 puntos, Sebastián 2 y Miguel 5. ¿Cuál es el orden de los estudiantes cuando se organizan, según su puntaje, del menor al mayor?",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "Ernesto – Sebastián- Miguel.",
+            "Miguel – Sebastián - Ernesto.",
+            "Sebastián- Ernesto - Miguel.",
+            "Ernesto- Miguel- Sebastián."
+        ],
+        "correct_option": "Sebastián- Ernesto - Miguel.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-012-01.webp"
+    },
+    {
+        "id": "OLI6-S59-d99ea39c4b",
+        "content": "Observa la recta numérica. 0 10 20 ¿Qué número se debe escribir en ?",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "5",
+            "10",
+            "15",
+            "25"
+        ],
+        "correct_option": "15",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-012-03.webp"
+    },
+    {
+        "id": "OLI6-S59-d0881d33d1",
+        "content": "La siguiente tabla muestra cuánto cuestan, en una juguetería, 3, 5 y 7 pelotas. ¿Cuánto cuesta una pelota?",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "1.000",
+            "1.200",
+            "3.600",
+            "8.400"
+        ],
+        "correct_option": "1.200",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-012-05.webp"
+    },
+    {
+        "id": "OLI6-S59-f91db2e32c",
+        "content": "La profesora María tiene un curso de 35 estudiantes. Ella desea organizar el curso en grupos de igual número de estudiantes. ¿Cuántos estudiantes en total puede haber en cada grupo?",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "3 estudiantes.",
+            "4 estudiantes.",
+            "5 estudiantes.",
+            "6 estudiantes."
+        ],
+        "correct_option": "5 estudiantes.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-08642ac996",
+        "content": "Observa el siguiente aviso: El precio de un lápiz: 600 pesos ¿Cuál de las siguientes tablas representa correctamente el precio de 2, 3 y 4 lápices?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "C",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-012-08.webp"
+    },
+    {
+        "id": "OLI6-S59-4b1bae336a",
+        "content": "En la clase de matemáticas, la profesora Inés presenta las siguientes cuatro fichas marcadas con algunos dígitos para que los niños formen números: 3 2 0 7 ¿Cuál es el mayor de los números de tres dígitos que los niños pueden formar con las fichas?",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "327",
+            "372",
+            "732",
+            "735"
+        ],
+        "correct_option": "732",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-012-12.webp"
+    },
+    {
+        "id": "OLI6-S59-1dc2d9a2ec",
+        "content": "Pepe tiene el doble de canicas que Luis y entre los dos reúnen 30 canicas. ¿Cuántas canicas tiene Pepe y cuántas canicas tiene Luis?",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "Pepe tiene 6 canicas y Luis tiene 5 canicas.",
+            "Pepe tiene 15 canicas y Luis tiene 15 canicas.",
+            "Pepe tiene 20 canicas y Luis tiene 10 canicas.",
+            "Pepe tiene 60 canicas y Luis tiene 30 canicas."
+        ],
+        "correct_option": "Pepe tiene 20 canicas y Luis tiene 10 canicas.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-810cc75c83",
+        "content": "¿Cuál es la altura total de los cuatro pisos del edificio?",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "11 metros.",
+            "12 metros.",
+            "13 metros.",
+            "14 metros."
+        ],
+        "correct_option": "13 metros.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-012-18.webp"
+    },
+    {
+        "id": "OLI6-S59-790acd51b3",
+        "content": "¿Cuál o cuáles de las siguientes afirmaciones, acerca de los pisos que tiene el edificio, es o son verdaderas? I. Todos los pisos tienen igual altura. II. La altura del segundo piso es de 3 metros. III. El primer piso es 1 metro más alto que el tercer piso.",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "I solamente.",
+            "I y II solamente.",
+            "II solamente.",
+            "II y III solamente."
+        ],
+        "correct_option": "II y III solamente.",
+        "tags": [
+            "Argumentación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-012-19.webp"
+    },
+    {
+        "id": "OLI6-S59-bdcd0c1f18",
+        "content": "Juan, Pedro y Pablo son acróbatas. En el dibujo puedes observar una de sus presentaciones. ¿Cuál es la altura de la torre que formaron los acróbatas en la presentación?",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "0,94 metros.",
+            "2,98 metros.",
+            "3,82 metros.",
+            "3,92 metros."
+        ],
+        "correct_option": "3,92 metros.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-012-20.webp"
+    },
+    {
+        "id": "OLI6-S59-174ccd5d4e",
+        "content": "Juan tiene 321 fichas. ¿Cuántas decenas de fichas tiene Juan?",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "3",
+            "21",
+            "32",
+            "321"
+        ],
+        "correct_option": "32",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-7711d88abf",
+        "content": "¿Cuánto deben pagar 5 adultos para entrar en el circo?",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "6.000",
+            "10.000",
+            "20.000",
+            "30.000"
+        ],
+        "correct_option": "30.000",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-012-25.webp"
+    },
+    {
+        "id": "OLI6-S59-f404cf5bfe",
+        "content": "Un grupo de niños pagó en total por las entradas al circo 24.000 pesos. ¿Cuántos niños formaban el grupo?",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "6",
+            "8",
+            "10",
+            "12"
+        ],
+        "correct_option": "6",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-012-26.webp"
+    },
+    {
+        "id": "OLI6-S59-c71550a91d",
+        "content": "¿Cuál de los participantes en la práctica tuvo mejor puntería?",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "Ana.",
+            "Juan.",
+            "José.",
+            "Daniela."
+        ],
+        "correct_option": "Ana.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-012-28.webp"
+    },
+    {
+        "id": "OLI6-S59-c2d7fb16fe",
+        "content": "En una fábrica hay una máquina que arma 8 sillas en una hora. ¿Cuál de las siguientes tablas muestra el número de sillas que arma la máquina en 1, 2 , 3, 4 , 5 y 6 horas?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "B",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-012-34.webp"
+    },
+    {
+        "id": "OLI6-S59-0629f03823",
+        "content": "¿Cuál de las siguientes operaciones se debe efectuar para saber cuántos segundos duró el recreo?",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "60 + 30",
+            "60 x 30",
+            "30 + 30",
+            "60 x 60"
+        ],
+        "correct_option": "60 x 30",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-012-37.webp"
+    },
+    {
+        "id": "OLI6-S59-b8ef5e6e2d",
+        "content": "El recreo finalizó a las 3:30 p.m. ¿Cuánto avanzó el minutero desde que se inició el recreo?",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "Un cuarto de vuelta.",
+            "Media vuelta.",
+            "Tres cuartos de vuelta.",
+            "Una vuelta."
+        ],
+        "correct_option": "Media vuelta.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-012-38.webp"
+    },
+    {
+        "id": "OLI6-S59-9ad9ef2280",
+        "content": "En una tienda se ofrecen quesos, enteros o en porciones iguales de 1 libra, como lo muestra el siguiente dibujo. 1 libra Una libra de queso cuesta 4.000 pesos. ¿En cuál de las gráficas se representa el máximo número de libras que se puede comprar con 56.000 pesos?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "A",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-012-42.webp"
+    },
+    {
+        "id": "OLI6-S59-1d125af351",
+        "content": "En la ruta 1 se recorren 20 kilómetros. ¿Cuántos kilómetros se recorren en la ruta 2?",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "20",
+            "24",
+            "28",
+            "32"
+        ],
+        "correct_option": "28",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-012-43.webp"
+    },
+    {
+        "id": "OLI6-S59-aa6e1e3965",
+        "content": "Marcela, Lucía y Daniela obtuvieron los tres primeros puestos en un concurso de ortografía. Marcela obtuvo 18 puntos, Lucía 23 y Daniela 15. ¿Qué puesto ocupó cada una de ellas?",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "Primer puesto: Marcela; Segundo puesto: Lucía; Tercer puesto: Daniela.",
+            "Primer puesto: Daniela; Segundo puesto: Marcela; Tercer puesto: Lucía.",
+            "Primer puesto: Lucía; Segundo puesto: Marcela; Tercer puesto: Daniela.",
+            "Primer puesto: Lucía; Segundo puesto: Daniela; Tercer puesto: Marcela."
+        ],
+        "correct_option": "Primer puesto: Lucía; Segundo puesto: Marcela; Tercer puesto: Daniela.",
+        "tags": [
+            "Argumentación",
+            "Saber 5.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-80e15f6ba6",
+        "content": "Víctor, Juliana y Antonio trabajan en una empresa. Víctor lleva 2 años en la empresa, Juliana 11 meses y Antonio 5 años. Cuando se ordenan, teniendo en cuenta el tiempo que llevan trabajando en la empresa, de mayor a menor, se obtiene:",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "Víctor - Juliana - Antonio.",
+            "Víctor - Antonio - Juliana.",
+            "Juliana - Antonio - Víctor.",
+            "Antonio - Víctor - Juliana."
+        ],
+        "correct_option": "Antonio - Víctor - Juliana.",
+        "tags": [
+            "Argumentación",
+            "Saber 5.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-1c048a9679",
+        "content": "Mariana está ahorrando para comprar un balón que cuesta 15.000 pesos, la semana pasada tenía 5.500 pesos y esta semana ahorró 8.000 pesos más. ¿Cuánto dinero le falta para comprar el balón?",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "1.500",
+            "5.500",
+            "8.000",
+            "15.000"
+        ],
+        "correct_option": "1.500",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-0c7593c65e",
+        "content": "En una tienda se ofrece la siguiente promoción: Tres paquetes de galletas por 350 pesos ¿En cuál de las tablas se muestra correctamente el precio de 3, 6 y 9 paquetes de estas galletas?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "B",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-013-11.webp"
+    },
+    {
+        "id": "OLI6-S59-7297a31412",
+        "content": "Fernando tiene hoy 25.000 pesos. Ayer tenía 13.000 pesos menos de lo que tiene hoy. ¿Cuánto dinero tenía Fernando ayer?",
+        "difficulty": 800,
+        "topic": "Aritmética Básica",
+        "options": [
+            "12.000",
+            "13.000 01",
+            "26.000 ill",
+            "38.000 d C"
+        ],
+        "correct_option": "12.000",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-456bd843f5",
+        "content": "Mauricio compró una chocolatina de 100 g para compartir con sus compañeros. Primero partió la chocolatina en dos partes iguales, y volvió a partir cada una de ellas en dos partes iguales. En la siguiente tabla, Mauricio está anotando el número de partes en que quedó dividida la chocolatina y la cantidad de gramos de cada una de las partes. Tabla ¿Cuál de los siguientes números completa la tabla de Mauricio?",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "25",
+            "50",
+            "100",
+            "400"
+        ],
+        "correct_option": "25",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-013-20.webp"
+    },
+    {
+        "id": "OLI6-S59-91bcfcae5b",
+        "content": "Los buses de dos empresas diferentes inician sus recorridos a las 6:00 a.m. Los de una empresa salen cada 30 minutos y los de la otra cada 45 minutos. Los buses de las dos empresas vuelven a salir al mismo tiempo a las",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "6: 45 a.m.",
+            "7: 00 a.m.",
+            "7: 15 a.m.",
+            "7: 30 a.m."
+        ],
+        "correct_option": "7: 30 a.m.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-16d263b663",
+        "content": "La profesora de matemáticas está dictándoles a sus estudiantes para que ellos escriban en sus cuadernos. Ella dice: “Cuatro más tres es mayor que dos menos uno”. Los estudiantes deben escribir en sus cuadernos:",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "4 + 3 > 2 - 1",
+            "4 + 3 + 2 - 1",
+            "4 + 3 = 2 - 1",
+            "4 + 3 < 2 - 1"
+        ],
+        "correct_option": "4 + 3 > 2 - 1",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-7ea6b02c34",
+        "content": "Los asistentes a una fiesta se organizaron en 8 mesas y en cada una se ubicaron 6. ¿Con cuál de las siguientes operaciones se puede calcular el número de personas que asistió a la fiesta?",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "8 + 6",
+            "8 x 6",
+            "8 – 6",
+            "$8 \\div  6$"
+        ],
+        "correct_option": "8 x 6",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-c76e02d5c7",
+        "content": "Hugo tiene 36 canicas. Él las organizó varias veces formando filas y columnas con la misma cantidad de canicas cada una, sin que le sobrara o faltara alguna. ¿Cuál de las siguientes figuras NO corresponde a una de las maneras en que Hugo organizó las canicas?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "B",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-013-27.webp"
+    },
+    {
+        "id": "OLI6-S59-20f262a5c3",
+        "content": "Una profesora organizó 6 grupos de 7 estudiantes para realizar una actividad recreativa. ¿Con cuál de las siguientes operaciones se puede determinar cuántos estudiantes participaron en la actividad?",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "7 + 7 + 7 + 7 + 7 + 7",
+            "1 + 2 + 3 + 4 + 5 + 6",
+            "6 + 6 + 6 + 6 + 6 + 6",
+            "1 + 2 + 3 + 4 + 5 + 6 + 7"
+        ],
+        "correct_option": "7 + 7 + 7 + 7 + 7 + 7",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-67f624e6b0",
+        "content": "Wilmar compró paletas para sus amigos y pagó 4.050 pesos. Cada paleta le costó 450 pesos. ¿Cuántas paletas compró?",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "9",
+            "10",
+            "11",
+            "12"
+        ],
+        "correct_option": "9",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-151c2c0f16",
+        "content": "El 2 y el 9 de marzo del año 1998 fueron lunes. ¿Cuál de las siguientes fechas del mes de marzo de 1998 NO fue un lunes?",
+        "difficulty": 800,
+        "topic": "Aritmética Básica",
+        "options": [
+            "16",
+            "21",
+            "23",
+            "30"
+        ],
+        "correct_option": "21",
+        "tags": [
+            "Argumentación",
+            "Saber 5.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-dd9c0674c4",
+        "content": "En un almacén se vendieron 50 bicicletas. Si Representa 20 bicicletas y Representa 10 bicicletas, ¿En cuál de los siguientes conjuntos de figuras se representan las 50 bicicletas vendidas?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "C",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-013-41.webp"
+    },
+    {
+        "id": "OLI6-S59-4783a7e917",
+        "content": "Mónica pagó 50.000 pesos con 25 billetes, todos del mismo valor. ¿Cuál era el valor de cada uno de los billetes?",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "1.000",
+            "2.000",
+            "5.000",
+            "10.000"
+        ],
+        "correct_option": "2.000",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-d29910a37e",
+        "content": "Ramiro y Elena están jugando a nombrar en orden algunos números naturales. Antes de iniciar el juego seleccionaron los números que no pueden nombrar y en su lugar dirán “Pum”. Observa como está desarrollándose el juego: Ramiro dice: “uno”; Elena dice: “dos”; Ramiro dice: “Pum”; Elena dice: “cuatro”; Ramiro dice: “cinco”; Elena dice: “Pum”; Ramiro dice… ¿Qué número se nombrará antes del siguiente “Pum”?",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "6 5",
+            "8",
+            "9",
+            "11"
+        ],
+        "correct_option": "8",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-cc9f1e4bcb",
+        "content": "Andrés hace el siguiente recorrido cuando va desde su casa hasta la casa de su tía. Esquina Casa de Esquina Andrés Esquina Casa de tía Esquina de Andrés Él demora 5 minutos en ir de una esquina a la siguiente. ¿Cuántos minutos demora en ir desde su casa a la casa de su tía?",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "3",
+            "5",
+            "10",
+            "15"
+        ],
+        "correct_option": "15",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-014-03.webp"
+    },
+    {
+        "id": "OLI6-S59-400089c8e2",
+        "content": "En una cafetería se venden alimentos y bebidas. Este aviso muestra los precios de algunos productos. Jugo: 1.000 pesos Arepa: 600 pesos Gaseosa: 700 pesos Torta: 1.200 pesos Al comprar dos de los productos que aparecen en el aviso, Fabián pagó con un billete de 2.000 pesos y le sobraron 100 pesos. ¿Qué productos compró?",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "Jugo y arepa.",
+            "Jugo y torta.",
+            "Gaseosa y arepa.",
+            "Gaseosa y torta."
+        ],
+        "correct_option": "Gaseosa y torta.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-014-04.webp"
+    },
+    {
+        "id": "OLI6-S59-283fe7627d",
+        "content": "En el calendario de abril se marcaron algunos números para realizar una actividad en clase de matemáticas. ABRIL L M M J V S D 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Los números marcados en el calendario son todos múltiplos de",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "4",
+            "8",
+            "12",
+            "28"
+        ],
+        "correct_option": "4",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-014-07.webp"
+    },
+    {
+        "id": "OLI6-S59-a50492fb66",
+        "content": "Cinco hermanos que están decorando su casa para una fiesta compraron 2 docenas de globos para colocarlos en el techo y las paredes. Mario colocó 2 globos, Lucía 5, Francisco 1, Verónica 6 y Diana 4. ¿Cuántos globos faltan por colocar?",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "2",
+            "6",
+            "20",
+            "24"
+        ],
+        "correct_option": "6",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-55f7dfbb21",
+        "content": "En una fábrica de lápices, 10 lápices se empacan en una bolsa, 10 bolsas se empacan en una caja pequeña y 10 cajas pequeñas se empacan en una caja grande. ¿En la fábrica, cómo pueden empacar 4.372 lápices?",
+        "difficulty": 800,
+        "topic": "Aritmética Básica",
+        "options": [
+            "2 cajas grandes, 3 cajas pequeñas, 7 bolsas y 4 lápices sueltos.",
+            "4 cajas pequeñas, 7 cajas grandes, 3 bolsas y 2 lápices sueltos.",
+            "2 cajas pequeñas, 7 cajas grandes, 3 bolsas y 4 lápices sueltos",
+            "4 cajas grandes, 3 cajas pequeñas, 7 bolsas y 2 lápices sueltos."
+        ],
+        "correct_option": "4 cajas grandes, 3 cajas pequeñas, 7 bolsas y 2 lápices sueltos.",
+        "tags": [
+            "Argumentación",
+            "Saber 5.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-8acaf4de28",
+        "content": "Úrsula va a pagarle a Mateo 124.000 pesos con billetes de 1.000 pesos y 10.000 pesos. ¿Con cuál o cuáles de los siguientes grupos de billetes puede pagarle? l. Con 124 billetes de 1.000 pesos. ll. Con 12 billetes de 10.000 pesos y 4 billetes de 1.000 pesos. lll. Con 12 billetes de 1.000 pesos y 4 billetes de 10.000 pesos.",
+        "difficulty": 800,
+        "topic": "Aritmética Básica",
+        "options": [
+            "l solamente.",
+            "l y ll solamente.",
+            "ll y lll solamente.",
+            "lll solamente."
+        ],
+        "correct_option": "l y ll solamente.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-014-12.webp"
+    },
+    {
+        "id": "OLI6-S59-c659d604ab",
+        "content": "En la siguiente tabla se presenta información incompleta de los precios de paquetes de dulces en una tienda. Tabla Si cada paquete de dulces vale lo mismo, ¿cuánto valen tres paquetes?",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "1.800",
+            "2.700",
+            "4.500",
+            "6.300"
+        ],
+        "correct_option": "2.700",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-014-14.webp"
+    },
+    {
+        "id": "OLI6-S59-52a3860d90",
+        "content": "En un restaurante, a la hora del almuerzo sirven la gaseosa en vasos de la misma forma y tamaño. En la tabla se presenta la cantidad de gaseosa que sirven en 2, 3 y 4 vasos llenos. Tabla ¿Qué cantidad de gaseosa se necesita para llenar 7 vasos?",
+        "difficulty": 800,
+        "topic": "Aritmética Básica",
+        "options": [
+            "1.250 $\\mathrm{cm}^{3}$.",
+            "1.500 $\\mathrm{cm}^{3}$.",
+            "1.750 $\\mathrm{cm}^{3}$.",
+            "2.250 $\\mathrm{cm}^{3}$."
+        ],
+        "correct_option": "1.750 $\\mathrm{cm}^{3}$.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-014-21.webp"
+    },
+    {
+        "id": "OLI6-S59-fcca9e450e",
+        "content": "Los tiquetes utilizados en una terminal de transporte tienen códigos de dos cifras. La primera cifra indica la zona de destino y la segunda, el medio de transporte. Zona de Medio de destino transporte 32 En la tabla 1 se indican las cifras que corresponden a cada zona y en la 2, las cifras que corresponden a cada medio de transporte. Una persona compra un tiquete para viajar al sur en bus. ¿Con cuál de los siguientes códigos está marcado su tiquete?",
+        "difficulty": 800,
+        "topic": "Aritmética Básica",
+        "options": [
+            "11",
+            "13",
+            "21",
+            "23"
+        ],
+        "correct_option": "21",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-014-22.webp"
+    },
+    {
+        "id": "OLI6-S59-4ad5121f06",
+        "content": "Los dueños de un supermercado ofrecen la siguiente promoción: PROMOCIÓN: PAGUE 3 JABONES Y LLEVE 5 Una persona llevó 10 jabones de la promoción. ¿En cuál de las siguientes gráficas se representa correctamente la cantidad de jabones que pagó y que llevó esta persona? Pagó estos Pagó estos\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "B",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-014-25.webp"
+    },
+    {
+        "id": "OLI6-S59-837af2da86",
+        "content": "Adriana compró 15 huevos, cada uno de los cuales costó 200 pesos. ¿Cuánto pagó Adriana por los 15 huevos?",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "1.200",
+            "1.500",
+            "2.000",
+            "3.000"
+        ],
+        "correct_option": "3.000",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-c28eaeb1af",
+        "content": "Javier decide darle a cada uno de sus sobrinos 2.500 pesos. En total les dio 17.500 pesos. ¿Cuántos sobrinos tiene Javier?",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "6",
+            "7",
+            "15",
+            "20"
+        ],
+        "correct_option": "7",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-b95cf8562b",
+        "content": "Carolina leyó en su libro de historia que hace muchos años, en Colombia, nueve de cada diez personas no sabían leer ni escribir. ¿Cuál es el número que representa correctamente la información sobre la cantidad de personas que no sabían leer ni escribir?",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "$\\frac{9}{10}$",
+            "$\\frac{10}{9}$",
+            "109",
+            "910"
+        ],
+        "correct_option": "$\\frac{9}{10}$",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-415b814232",
+        "content": "Las esferas colocadas en los platos de la balanza son de diferente material y están marcadas con su masa en gramos. 3 2 5 4 La balanza está inclinada porque $5 + 4$ es mayor que $2 + 3$ . ¿Cuál esfera se debe colocar en el plato de la izquierda para equilibrar la balanza?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "C",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-014-36.webp"
+    },
+    {
+        "id": "OLI6-S59-472f240032",
+        "content": "A un evento deportivo asistieron niños y adultos. Por cada 7 niños había 2 adultos. Si en total había 28 niños, ¿cuántos adultos asistieron?",
+        "difficulty": 800,
+        "topic": "Aritmética Básica",
+        "options": [
+            "19",
+            "9",
+            "8",
+            "7"
+        ],
+        "correct_option": "8",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-96cffc308b",
+        "content": "La siguiente gráfica presenta información sobre los productos nacionales e importados que se ofrecen en una feria. Importados Nacionales Gráfica ¿Cuál de las siguientes afirmaciones es correcta?",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "$\\frac{1}{4}$ de los productos son importados.",
+            "$\\frac{1}{3}$ de los productos son nacionales.",
+            "$\\frac{4}{4}$ de los productos son nacionales.",
+            "$\\frac{4}{3}$ de los productos son importados."
+        ],
+        "correct_option": "$\\frac{1}{4}$ de los productos son importados.",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-014-38.webp"
+    },
+    {
+        "id": "OLI6-S59-672c7ea248",
+        "content": "Un número de tres cifras es divisible por 11 si al sumar la primera cifra con la tercera y a este resultado restarle la segunda, se obtiene 0 ó un múltiplo de 11. Por ejemplo, el número 869 es divisible por 11 Segunda cifra 8 6 9 Tercera Primera cifra cifra porque ($9 + 8$) - $6 = 11$. De acuerdo con lo anterior, el número 726 es divisible por 11 porque",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "(6 + 2) - 7 = 1",
+            "(6 + 7) - 2 = 11",
+            "(6 x 7) + 2 = 44",
+            "(6 x 2) + 7 = 19"
+        ],
+        "correct_option": "(6 + 7) - 2 = 11",
+        "tags": [
+            "Argumentación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-014-44.webp"
+    },
+    {
+        "id": "OLI6-S59-383990b03e",
+        "content": "En un grupo de danza, 40 personas van a participar en un baile típico. Se necesita que por cada 3 hombres haya 2 mujeres. ¿Cuántos hombres se necesitan en total?",
+        "difficulty": 800,
+        "topic": "Aritmética Básica",
+        "options": [
+            "5",
+            "6",
+            "17",
+            "24"
+        ],
+        "correct_option": "24",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-014-48.webp"
+    },
+    {
+        "id": "OLI6-S59-ac1a096b3f",
+        "content": "A una función del Teatro Infantil entraron 270 personas. Por cada dos niños entró un adulto a la función. Cada adulto pagó 6.000 pesos y los niños entraron gratis. ¿Cuánto dinero se recaudó en la función?",
+        "difficulty": 900,
+        "topic": "Aritmética Básica",
+        "options": [
+            "540.000",
+            "810.000",
+            "1.080.000",
+            "1.620.000"
+        ],
+        "correct_option": "540.000",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-953626f080",
+        "content": "En la siguiente tabla (de doble entrada) se puede encontrar el índice de masa corporal (IMC) de una persona conociendo su peso y su estatura. Estatura (m) Peso normal Sobrepeso Obesidad Obesidad grave Una persona mide 1,90 metros de altura y pesa 100 kg. El IMC de esta persona indica que tiene",
+        "difficulty": 1000,
+        "topic": "Aritmética Básica",
+        "options": [
+            "peso normal.",
+            "sobrepeso.",
+            "obesidad.",
+            "obesidad grave."
+        ],
+        "correct_option": "sobrepeso.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-004-29.webp"
+    },
+    {
+        "id": "OLI6-S59-d9cb549e24",
+        "content": "La profesora de quinto de primaria les pidió a sus alumnos determinar el precio de una caja de 6 huevos, sabiendo que cada uno vale 250 pesos. Cuatro estudiantes propusieron los siguientes procedimientos para encontrar la solución: Juan: 6 X 250. Liliana: 6 X 25. Carlos: $250 + 6$. Milena: $250 + 250 + 250 + 250 + 250 + 250$. ¿Quiénes plantearon procedimientos correctos?",
+        "difficulty": 1000,
+        "topic": "Aritmética Básica",
+        "options": [
+            "Juan y Milena.",
+            "Liliana y Juan.",
+            "Juan y Carlos.",
+            "Milena y Liliana."
+        ],
+        "correct_option": "Juan y Milena.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-168e3d301b",
+        "content": "En 1997, había 1.234.127 habitantes en una ciudad y se estimó que el número de habitantes de esa ciudad, diez años después, sería aproximadamente el doble de lo que era en ese año. En el 2007 se determinó la cantidad de habitantes de 4 ciudades, dentro de las que se encuentra la ciudad mencionada inicialmente. Los resultados fueron los siguientes: Ciudad 1: 5.346.757 habitantes. Ciudad 2: 10.123.101 habitantes. Ciudad 3: 2.505.123 habitantes. Ciudad 4: 523.006 habitantes. Si la estimación de 1997 se cumplió, ¿cuál de las cuatro ciudades anteriores tenía 1.234.127 habitantes en 1997?",
+        "difficulty": 1000,
+        "topic": "Aritmética Básica",
+        "options": [
+            "La ciudad 1.",
+            "La ciudad 2.",
+            "La ciudad 3.",
+            "La ciudad 4."
+        ],
+        "correct_option": "La ciudad 3.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-730661e3a9",
+        "content": "¿Cuál de los siguientes números es perfecto?",
+        "difficulty": 800,
+        "topic": "Aritmética Básica",
+        "options": [
+            "3",
+            "6",
+            "10",
+            "15"
+        ],
+        "correct_option": "6",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-004-43.webp"
+    },
+    {
+        "id": "OLI6-S59-a0f3078612",
+        "content": "¿Es 28 un número perfecto?",
+        "difficulty": 800,
+        "topic": "Aritmética Básica",
+        "options": [
+            "Sí, porque 28 = 1 + 2 + 4 + 7 + 14",
+            "Sí, porque 28 = 2 + 5 + 7 + 14",
+            "No, porque 28 es un número par.",
+            "No, porque 28 tiene cuatro divisores."
+        ],
+        "correct_option": "Sí, porque 28 = 1 + 2 + 4 + 7 + 14",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-004-44.webp"
+    },
+    {
+        "id": "OLI6-S59-b5081d5c29",
+        "content": "En un juego Juan lanzó tres dardos a un tablero como el siguiente: 1 2 3 4 5 6 7 8 9 10 A B C D E F 1100 10 puntos G 5 5 puntos H 53 3 puntos I 11 1 punto J 11 El puntaje del juego se obtiene sumando los puntos asignados a la posición donde cae cada dardo. Los tres dardos que lanzó Juan quedaron ubicados en los recuadros E5, F6 y D7. ¿Qué puntaje obtuvo Juan?",
+        "difficulty": 1000,
+        "topic": "Aritmética Básica",
+        "options": [
+            "15 puntos.",
+            "18 puntos.",
+            "20 puntos.",
+            "25 puntos."
+        ],
+        "correct_option": "25 puntos.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-005-08.webp"
+    },
+    {
+        "id": "OLI6-S59-759864e203",
+        "content": "La siguiente tabla muestra los nombres de los atletas de un equipo y sus respectivos pesos. El equipo realiza algunos ejercicios en parejas. La diferencia de pesos entre los atletas que conforman una pareja no debe sobrepasar los 3 kilogramos. ¿Cuáles de los siguientes atletas del equipo no pueden realizar los ejercicios en pareja?",
+        "difficulty": 900,
+        "topic": "Aritmética Básica",
+        "options": [
+            "Oscar y Víctor.",
+            "Fernando y Héctor.",
+            "César y Víctor.",
+            "Andrés y Fernando."
+        ],
+        "correct_option": "César y Víctor.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-005-10.webp"
+    },
+    {
+        "id": "OLI6-S59-fffeb98663",
+        "content": "El piso de la sala de una casa tiene una superficie de 13,6 $m^{2}$. Para cubrir el piso de la sala, se van a comprar baldosas que solamente son vendidas en cajas que contienen baldosas suficientes para cubrir 2 $m^{2}$ de superficie. ¿Cuál es el número mínimo de cajas que se debe comprar?",
+        "difficulty": 900,
+        "topic": "Aritmética Básica",
+        "options": [
+            "6",
+            "7",
+            "13",
+            "14"
+        ],
+        "correct_option": "7",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-b43f264d90",
+        "content": "Cuatro atletas: Juan, Pedro, Carlos y Jorge entrenan para una competencia de atletismo, en una pista de 100 metros. Cada uno de ellos dio tres vueltas a la pista. A continuación se relaciona el tiempo empleado por ellos en cada una de las vueltas. ¿Cuál de los atletas tuvo un menor tiempo por vuelta?",
+        "difficulty": 1000,
+        "topic": "Aritmética Básica",
+        "options": [
+            "Juan.",
+            "Pedro.",
+            "Carlos.",
+            "Jorge."
+        ],
+        "correct_option": "Carlos.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-005-14.webp"
+    },
+    {
+        "id": "OLI6-S59-186eaa941f",
+        "content": "Una cuadra mide 100 metros aproximadamente. Un anuncio en una tienda dice: “Gran oferta a tan sólo 1.200 metros de aquí...”. ¿Cuántas cuadras en total tendrá que caminar una persona desde la tienda hasta el sitio donde se encuentra la gran oferta?",
+        "difficulty": 900,
+        "topic": "Aritmética Básica",
+        "options": [
+            "10",
+            "12",
+            "100",
+            "120"
+        ],
+        "correct_option": "12",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-cfa78d5ec5",
+        "content": "Una empresa produce adornos navideños. Los adornos son empacados en cajas de tres tamaños: En una caja grande caben 40 unidades. En una caja mediana caben 30 unidades. En una caja pequeña caben 20 unidades. La empresa ha recibido un pedido de 300 adornos. ¿Cuál o cuáles de los siguientes grupos de cajas puede emplear la empresa para empacar el pedido? I. 3 cajas grandes, 1 caja mediana, 5 cajas pequeñas. II. 4 cajas grandes, 4 cajas medianas, 1 caja pequeña. III. 5 cajas grandes, 2 cajas medianas, 2 cajas pequeñas.",
+        "difficulty": 1000,
+        "topic": "Aritmética Básica",
+        "options": [
+            "I solamente.",
+            "II solamente.",
+            "I y III solamente.",
+            "II y III solamente."
+        ],
+        "correct_option": "II y III solamente.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-15e87a2e71",
+        "content": "La figura 1 muestra la temperatura ambiente de un lugar a las 5:00 de la mañana, la figura 2 muestra la temperatura ambiente del mismo lugar a la 1:00 de la tarde y la figura 3 muestra la temperatura ambiente del mismo lugar a las 6:00 de la tarde. ¿Cuál fue el cambio de temperatura ambiente del lugar entre las 5:00 de la mañana y las 6:00 de la tarde?",
+        "difficulty": 1000,
+        "topic": "Aritmética Básica",
+        "options": [
+            "Disminuyó $15^\\circ\\mathrm{C}$.",
+            "Disminuyó en $10^\\circ\\mathrm{C}$.",
+            "Aumentó $5^\\circ\\mathrm{C}$.",
+            "Aumentó $20^\\circ\\mathrm{C}$."
+        ],
+        "correct_option": "Aumentó $5^\\circ\\mathrm{C}$.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-006-03.webp"
+    },
+    {
+        "id": "OLI6-S59-f5d05eb332",
+        "content": "Arturo lanzó tres veces y acertó una vez en el blanco. ¿Cuánto dinero ganó o perdió al final de los tres lanzamientos?",
+        "difficulty": 800,
+        "topic": "Aritmética Básica",
+        "options": [
+            "Ganó 1.000",
+            "Ganó 3.000",
+            "Perdió 2.000",
+            "Perdió 4.000"
+        ],
+        "correct_option": "Ganó 1.000",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-006-07.webp"
+    },
+    {
+        "id": "OLI6-S59-cc738a86eb",
+        "content": "En un mapa, la distancia entre dos pueblos es 16 centímetros. La distancia real entre estos dos pueblos es de 48 kilómetros. ¿Cuántos kilómetros representa cada centímetro del mapa?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 900,
+        "topic": "Aritmética Básica",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "C",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-006-09.webp"
+    },
+    {
+        "id": "OLI6-S59-ab19564ef1",
+        "content": "Para preparar cierto tipo de torta que alcanza para 10 porciones de tamaño mediano, se utilizaron 500 gramos de harina. Para preparar una torta que alcance para 20 porciones del mismo tamaño, ¿cuántas libras de harina se necesitan?",
+        "difficulty": 900,
+        "topic": "Aritmética Básica",
+        "options": [
+            "Menos de 1 libra.",
+            "Exactamente 1 libra.",
+            "Exactamente 2 libras.",
+            "Más de 2 libras."
+        ],
+        "correct_option": "Exactamente 2 libras.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-ebd363e58c",
+        "content": "En un campeonato de fútbol de un colegio participan 4 equipos (E, F, G, H) de los cuales clasifican a la final los dos que obtengan mayor cantidad de puntos después de enfrentarse todos contra todos, una sola vez. En cada partido el equipo ganador obtiene 3 puntos y el perdedor 0 puntos; en caso de empate cada equipo obtiene 1 punto. Los siguientes son los resultados de los 4 primeros partidos. Partido 1 Partido 2 Partido 3 Partido 4 Faltan por jugar los partidos entre los equipos E y F y entre los equipos G y H. ¿Cuál o cuáles de las siguientes afirmaciones es o son verdadera(s)? I. E ya está clasificado a la final. II. H ya está eliminado de la final. III. G tiene posibilidades de clasificar a la final.",
+        "difficulty": 1000,
+        "topic": "Aritmética Básica",
+        "options": [
+            "I solamente.",
+            "I y II solamente.",
+            "I y III solamente.",
+            "I, II y III."
+        ],
+        "correct_option": "I y II solamente.",
+        "tags": [
+            "Argumentación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-006-19.webp"
+    },
+    {
+        "id": "OLI6-S59-2b3b243750",
+        "content": "2 2. Una fábrica de juguetes construye modelos de automóviles a escala. El largo del automóvil de juguete es 14 cm y el largo del automóvil real es 350 cm. La altura de la puerta del automóvil de juguete mide 4 cm. ¿Cuál es la altura de la puerta del automóvil real?",
+        "difficulty": 900,
+        "topic": "Aritmética Básica",
+        "options": [
+            "25 cm.",
+            "87 cm.",
+            "100 cm.",
+            "150 cm."
+        ],
+        "correct_option": "100 cm.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-90a526dafa",
+        "content": "2 3. Transcurridas 24 semanas desde el inicio de un proyecto de vivienda se han construido 24 casas. En las últimas 8 semanas se construyeron 2 casas por semana. ¿Cuántas casas se construyeron en las primeras 16 semanas desde el inicio del proyecto?",
+        "difficulty": 900,
+        "topic": "Aritmética Básica",
+        "options": [
+            "4",
+            "8",
+            "12",
+            "16"
+        ],
+        "correct_option": "8",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-8e438779ae",
+        "content": "La tienda 2 pagó, en total, al distribuidor",
+        "difficulty": 800,
+        "topic": "Aritmética Básica",
+        "options": [
+            "120.000",
+            "147.000",
+            "160.000",
+            "167.000"
+        ],
+        "correct_option": "147.000",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-006-32.webp"
+    },
+    {
+        "id": "OLI6-S59-43e83341cb",
+        "content": "Don Rodrigo fue a la tienda a comprar ocho kilos y medio de arroz. Solamente encontró bolsas de 3 kilos, 1 kilo y ½ kilo. Él lleva exactamente la cantidad de arroz que necesita, si compra",
+        "difficulty": 900,
+        "topic": "Aritmética Básica",
+        "options": [
+            "2 bolsas de 3 kilos, 1 bolsa de 1 kilo y 1 bolsa de ½ kilo.",
+            "1 bolsa de 3 kilos, 4 bolsas de 1 kilo y 5 bolsas de ½ kilo.",
+            "2 bolsas de 3 kilos, 2 bolsas de 1 kilo y 1 bolsa de ½ kilo.",
+            "1 bolsa de 3 kilos, 5 bolsas de 1 kilo y 3 bolsas de ½ kilo."
+        ],
+        "correct_option": "2 bolsas de 3 kilos, 2 bolsas de 1 kilo y 1 bolsa de ½ kilo.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-d2876304f7",
+        "content": "En una tienda cada chocolatina tiene el mismo precio. La siguiente gráfica relaciona el número de chocolatinas y el precio correspondiente. (Pesos) 1.800 900 300 1 5 Número de chocolatinas ¿Cuál es el mayor número de chocolatinas que se puede comprar con 2.000 pesos?",
+        "difficulty": 900,
+        "topic": "Aritmética Básica",
+        "options": [
+            "4",
+            "5",
+            "6",
+            "7"
+        ],
+        "correct_option": "6",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-006-36.webp"
+    },
+    {
+        "id": "OLI6-S59-6ed1cb77a2",
+        "content": "Un escalador quiere subir un muro. En el primer intento subió 6,5 metros y resbaló 2. En el segundo intento alcanzó la parte más alta del muro subiendo 7,3 metros desde el punto donde quedó en el primer intento. ¿Cuál o cuáles de los siguientes procedimientos permiten determinar correctamente la altura h del muro? l. h = ( $6,5 + 7,3$ ) + (- 2) ll. h = ( 6,5 - 2 ) + 7,3",
+        "difficulty": 900,
+        "topic": "Aritmética Básica",
+        "options": [
+            "l solamente.",
+            "lll solamente.",
+            "l y ll solamente.",
+            "ll y lll solamente."
+        ],
+        "correct_option": "l y ll solamente.",
+        "tags": [
+            "Argumentación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-007-01.webp"
+    },
+    {
+        "id": "OLI6-S59-2898f3e364",
+        "content": "Para cercar un jardín se compraron dos tipos de malla, $A$ y $B$. Del tipo $A$, dos rollos de 25,5 metros cada uno, y del tipo $B$, dos rollos cada uno con 7 metros de malla menos que un rollo del tipo $A$. ¿Cuál de los siguientes procedimientos permite determinar correctamente la cantidad de metros comprados para cercar el jardín?",
+        "difficulty": 900,
+        "topic": "Aritmética Básica",
+        "options": [
+            "$(2\\times25{,}5)+2\\times(25{,}5+7)$",
+            "$2\\times[25{,}5-7]$",
+            "$2\\times[2\\times(25{,}5)-(2\\times7)]$",
+            "$(2\\times25{,}5)+2\\times(25{,}5-7)$"
+        ],
+        "correct_option": "$(2\\times25{,}5)+2\\times(25{,}5-7)$",
+        "tags": [
+            "Argumentación",
+            "Saber 9.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-eb0e4629b4",
+        "content": "Tres estudiantes, E, F y G, juegan un torneo de ajedrez. Cada uno se enfrenta una sola vez con los otros dos. Un jugador obtiene 3 puntos por una victoria, 1 punto por un empate y 0 puntos por una derrota. Al finalizar el torneo, E obtuvo 2 puntos y F obtuvo 1 punto. ¿Cuántos puntos obtuvo G?",
+        "difficulty": 1000,
+        "topic": "Aritmética Básica",
+        "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+        ],
+        "correct_option": "4",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-20111921a4",
+        "content": "Un profesor califica una prueba de la siguiente forma: por cada respuesta correcta suma 5 puntos, por cada respuesta incorrecta resta 2 puntos y cuando el estudiante no contesta, no suma ni resta puntos. Claudia, Enrique y Omar obtuvieron los resultados que muestra la tabla. Tabla Si los puntajes obtenidos por cada estudiante se ordenan, de mayor a menor, el orden es:",
+        "difficulty": 1000,
+        "topic": "Aritmética Básica",
+        "options": [
+            "Claudia, Enrique y Omar.",
+            "Omar, Claudia y Enrique.",
+            "Claudia, Omar y Enrique.",
+            "Enrique, Omar y Claudia."
+        ],
+        "correct_option": "Omar, Claudia y Enrique.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-007-31.webp"
+    },
+    {
+        "id": "OLI6-S59-88de0022c7",
+        "content": "La figura representa dos generaciones del árbol genealógico de Daniel. Abuela Abuelo Abuela Abuelo Mamá Papá Daniel Figura Los padres de Daniel corresponden a la primera generación, sus abuelos a la segunda, y así sucesivamente. ¿Cuál es el número total de ancestros de Daniel de las 3 primeras generaciones?",
+        "difficulty": 1000,
+        "topic": "Aritmética Básica",
+        "options": [
+            "6",
+            "7",
+            "14",
+            "15"
+        ],
+        "correct_option": "14",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-007-40.webp"
+    },
+    {
+        "id": "OLI6-S59-8ef297b939",
+        "content": "Algunos números naturales que tienen k dígitos, son iguales a la suma de cada uno de sus dígitos elevados a la potencia k. Por ejemplo, 370 es un número que cumple esta condición, porque $k = 3$, entonces: 370 = $3^{3}$ + $7^{3}$ + $0^{3}$ $370 = 27 + 343 + 0$ $370 = 370$ ¿Cuál de los siguientes números cumple también esta condición?",
+        "difficulty": 1000,
+        "topic": "Aritmética Básica",
+        "options": [
+            "19, porque 1(12) + 2(32) = 19",
+            "+ 2 32, porque $2^{3}$ = 32",
+            "153, porque 13 + 53 + 33 = 153",
+            "3 512, porque (5 + 1 + 2) = 512"
+        ],
+        "correct_option": "153, porque 13 + 53 + 33 = 153",
+        "tags": [
+            "Argumentación",
+            "Saber 9.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-4d99ab26a2",
+        "content": "El costo del servicio de taxi en algunas ciudades se calcula por las unidades que marca un aparato llamado taxímetro que inicia su conteo en 25 unidades (banderazo). En la tabla se presenta información sobre costos en una cierta ciudad Tabla En un servicio, un taxi recorrió 3 km y estuvo detenido 5 minutos. ¿Con cuál de los siguientes procedimientos se puede calcular correctamente el costo del servicio?",
+        "difficulty": 1000,
+        "topic": "Aritmética Básica",
+        "options": [
+            "64 (30 + 2)",
+            "1.600 + 64 + 64 (30)",
+            "64 (5 + 30)",
+            "1.600 + 64 (5 + 30)"
+        ],
+        "correct_option": "1.600 + 64 (5 + 30)",
+        "tags": [
+            "Argumentación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-007-50.webp"
+    },
+    {
+        "id": "OLI6-S59-f0768ed08f",
+        "content": "En la atmósfera terrestre, el sonido recorre una distancia de 343 metros cada segundo. Un delfín está emitiendo sonidos que son escuchados por las personas que están en un barco 5 segundos después de ser emitidos y por las personas que están en el puerto 8 segundos después de ser emitidos. ¿A qué distancia se encuentra el barco del puerto, si están ubicados en línea recta y el delfín está entre el barco y el puerto?",
+        "difficulty": 900,
+        "topic": "Aritmética Básica",
+        "options": [
+            "686 m.",
+            "1.715 m.",
+            "2.744 m.",
+            "4.459 m."
+        ],
+        "correct_option": "4.459 m.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-007-54.webp"
+    },
+    {
+        "id": "OLI6-S59-032203ee99",
+        "content": "Para determinar si una persona tiene o no sobrepeso, los médicos utilizan el índice de masa corporal (IMC) que se calcula a partir de la fórmula $\\mathrm{IMC}=\\frac{\\text{peso}}{\\text{altura}^2}$; donde el peso está medido en kilos y la altura en metros. En la tabla aparece una clasificación de acuerdo con el IMC. Una persona que pesa 50 kilos y mide 1,60 metros afirma estar clasificada en el rango de normalidad. Esta afirmación es",
+        "difficulty": 900,
+        "topic": "Aritmética Básica",
+        "options": [
+            "falsa, porque su peso debe estar entre 18,6 y 24,9 kilos.",
+            "falsa, porque con estas medidas su IMC sería próximo a 30.",
+            "verdadera, porque su IMC está entre 19 y 24.",
+            "verdadera, porque la razón entre su peso y estatura es 37,5."
+        ],
+        "correct_option": "verdadera, porque su IMC está entre 19 y 24.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-008-37.webp"
+    },
+    {
+        "id": "OLI6-S59-7454238871",
+        "content": "Una persona está organizando una fiesta de cumpleaños y para esto cotizó en 4 empresas especializadas en realizar este tipo de eventos. La tabla muestra las cotizaciones de estas empresas. Tabla ¿En cuál de las empresas resulta más económico comprar los recordatorios y los sombreros?",
+        "difficulty": 1000,
+        "topic": "Aritmética Básica",
+        "options": [
+            "En la empresa 1.",
+            "En la empresa 2.",
+            "En la empresa 3.",
+            "En la empresa 4."
+        ],
+        "correct_option": "En la empresa 3.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-008-48.webp"
+    },
+    {
+        "id": "OLI6-S59-1027d41d29",
+        "content": "Los números que al ubicarse en el Lado 2 NO cumplen con la condición requerida para que el resultado final sea 24 son, respectivamente",
+        "difficulty": 800,
+        "topic": "Aritmética Básica",
+        "options": [
+            "4 y 2",
+            "16 y 8",
+            "22 y 16",
+            "26 y 13"
+        ],
+        "correct_option": "22 y 16",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER9-2003-01.webp"
+    },
+    {
+        "id": "OLI6-S59-5f41fac58a",
+        "content": "Los números que aparecen dentro de los círculos del Lado 1, pertenecen al conjunto de los números",
+        "difficulty": 800,
+        "topic": "Aritmética Básica",
+        "options": [
+            "impares",
+            "primos",
+            "pares",
+            "enteros negativos"
+        ],
+        "correct_option": "primos",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER9-2003-02.webp"
+    },
+    {
+        "id": "OLI6-S59-94769b7df9",
+        "content": "La menor cantidad de agua se sacó el día",
+        "difficulty": 800,
+        "topic": "Aritmética Básica",
+        "options": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "en los tres días se extrajo la misma cantidad de agua"
+        ],
+        "correct_option": "miércoles",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER9-2003-04.webp"
+    },
+    {
+        "id": "OLI6-S59-ab4fd4fd1c",
+        "content": "¿Qué cantidad de agua queda disponible para el día jueves?",
+        "difficulty": 800,
+        "topic": "Aritmética Básica",
+        "options": [
+            "100 litros",
+            "168 litros",
+            "175 litros",
+            "232 litros"
+        ],
+        "correct_option": "168 litros",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER9-2003-05.webp"
+    },
+    {
+        "id": "OLI6-S59-a7d0f50d65",
+        "content": "Teniendo en cuenta que el porcentaje asignado al examen es del 25%, la nota que obtiene el estudiante en este aspecto evaluado corresponde al",
+        "difficulty": 800,
+        "topic": "Aritmética Básica",
+        "options": [
+            "4 %",
+            "6,25 %",
+            "20 %",
+            "25 %"
+        ],
+        "correct_option": "20 %",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER9-2003-31.webp"
+    },
+    {
+        "id": "OLI6-S59-39d60beb51",
+        "content": "Si el ama de llaves quisiera saber cuántas hectáreas del total de la finca le corresponde, podría realizar",
+        "difficulty": 800,
+        "topic": "Aritmética Básica",
+        "options": [
+            "10 005 x $\\frac{1}{2}$",
+            "10 005 x $\\frac{2}{5}$",
+            "10 005 x $\\frac{2}{5}$ x $\\frac{1}{2}$",
+            "10 005 x $\\frac{3}{5}$ x $\\frac{1}{2}$"
+        ],
+        "correct_option": "10 005 x $\\frac{2}{5}$ x $\\frac{1}{2}$",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER9-2003-34.webp"
+    },
+    {
+        "id": "OLI6-S59-a0f519d0ba",
+        "content": "¿Podemos afirmar que sobró terreno de la finca después de que el hacendado hizo los repartos?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 800,
+        "topic": "Aritmética Básica",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "A",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER9-2003-35.webp"
+    },
+    {
+        "id": "OLI6-S59-e931cc64cd",
+        "content": "Si ordenamos los alimentos de menor a mayor cantidad de carbohidratos contenidos, el orden es",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "pasta - sopa - arroz",
+            "sopa - pasta - arroz",
+            "sopa - arroz - pasta",
+            "pasta - arroz - sopa"
+        ],
+        "correct_option": "pasta - sopa - arroz",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER5-2003-07.webp"
+    },
+    {
+        "id": "OLI6-S59-b60821548f",
+        "content": "Si la comida de cada niño contiene una porción de cada uno de los tres alimentos, ¿cuántos carbohidratos consume cada niño?",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "109,71 gramos",
+            "156,115 gramos",
+            "156,61 gramos",
+            "157,15 gramos"
+        ],
+        "correct_option": "157,15 gramos",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER5-2003-08.webp"
+    },
+    {
+        "id": "OLI6-S59-fea2778c37",
+        "content": "¿Cuál de las siguientes expresiones representa la chocolatina que sobró?",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "siete cuartos $\\left(\\frac{7}{4}\\right)$",
+            "un medio $\\left(\\frac{1}{2}\\right)$",
+            "tres cuartos $\\left(\\frac{3}{4}\\right)$",
+            "cuatro tercios $\\left(\\frac{4}{3}\\right)$"
+        ],
+        "correct_option": "siete cuartos $\\left(\\frac{7}{4}\\right)$",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER5-2003-09.webp"
+    },
+    {
+        "id": "OLI6-S59-6346ec71ef",
+        "content": "Al día siguiente de la fiesta, Andrés se come una tercera parte de lo que había sobrado de chocolatina y deja el resto a su hermano Carlos, ¿cuál de las siguientes expresiones representa la porción que corresponde a Carlos?",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "$\\frac{1}{3}-\\frac{3}{4}$",
+            "$\\frac{7}{4}-\\left(\\frac{1}{3}\\times\\frac{7}{4}\\right)$",
+            "$\\frac{7}{4}-\\frac{1}{3}$",
+            "$\\left(\\frac{4}{3}\\times3\\right)-\\frac{4}{3}$"
+        ],
+        "correct_option": "$\\frac{7}{4}-\\left(\\frac{1}{3}\\times\\frac{7}{4}\\right)$",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER5-2003-10.webp"
+    },
+    {
+        "id": "OLI6-S59-fe27666e7e",
+        "content": "Una chocolatina vale 300 pesos. Si se compran 4 de estas chocolatinas, se pagará",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "120",
+            "304",
+            "900",
+            "1.200"
+        ],
+        "correct_option": "1.200",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-bec9e76a2c",
+        "content": "De las siguientes operaciones planteadas, ¿en cuál NO se obtiene el total de círculos dibujados?",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "3 + 5",
+            "3 x 5",
+            "5 + 5 + 5",
+            "3 + 3 + 3 + 3 + 3"
+        ],
+        "correct_option": "3 + 5",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER5-2003-12.webp"
+    },
+    {
+        "id": "OLI6-S59-823ed17cbe",
+        "content": "Para obtener la misma cantidad de dinero, un billete de 2.000 pesos lo puedo cambiar por",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "3 monedas de 200, 2 monedas de 500 y 7 monedas de 100",
+            "5 monedas de 200, 4 monedas de 500 y 6 monedas de 100",
+            "2 monedas de 500, 2 monedas de 200 y 6 monedas de 100",
+            "3 monedas de 500, 3 monedas de 200 y 4 monedas de 100"
+        ],
+        "correct_option": "2 monedas de 500, 2 monedas de 200 y 6 monedas de 100",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-525228bdce",
+        "content": "Con el balde lleno de agua se llenan 5 jarras, como la que se muestra en el dibujo y con cada una de estas jarras se llenan 4 vasos, ¿cuántos vasos se pueden llenar con el balde de agua?",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "4",
+            "5",
+            "9",
+            "20"
+        ],
+        "correct_option": "20",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER5-2003-15.webp"
+    },
+    {
+        "id": "OLI6-S59-0f33f8cd83",
+        "content": "120 minutos y 120 segundos, equivalen a",
+        "difficulty": 600,
+        "topic": "Aritmética Básica",
+        "options": [
+            "240 segundos",
+            "4 horas",
+            "1 hora y 3 minutos",
+            "2 horas y 2 minutos"
+        ],
+        "correct_option": "2 horas y 2 minutos",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ]
+    },
+    {
+        "id": "OLI6-S59-dbb41098c0",
+        "content": "Un tiple tiene 12 cuerdas. Todas las cuerdas de los tiples del grupo musical se van a cambiar por cuerdas nuevas. ¿Cuántas cuerdas se van a cambiar?",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "24",
+            "36",
+            "144",
+            "288"
+        ],
+        "correct_option": "144",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER5-2003-22.webp"
+    },
+    {
+        "id": "OLI6-S59-cba28060ff",
+        "content": "Por cada mes que se tengan 1.000 pesos en la cuenta de ahorros, un banco paga 10 pesos . Si se tienen 35.000 pesos en la cuenta de ahorros durante un mes, ¿cuánto paga el banco?",
+        "difficulty": 700,
+        "topic": "Aritmética Básica",
+        "options": [
+            "100",
+            "350",
+            "3.500",
+            "10.000"
+        ],
+        "correct_option": "350",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ]
     }
 ]

@@ -4,7 +4,12 @@
         "content": "¿Cuál es el área de un triángulo con base $6$ cm y altura $4$ cm?",
         "difficulty": 600,
         "topic": "Geometría",
-        "options": ["$10 \\text{ cm}^2$", "$12 \\text{ cm}^2$", "$24 \\text{ cm}^2$", "$8 \\text{ cm}^2$"],
+        "options": [
+            "$10 \\text{ cm}^2$",
+            "$12 \\text{ cm}^2$",
+            "$24 \\text{ cm}^2$",
+            "$8 \\text{ cm}^2$"
+        ],
         "correct_option": "$12 \\text{ cm}^2$"
     },
     {
@@ -12,7 +17,12 @@
         "content": "¿Cuál es el área de un círculo de radio $5$ cm? (Usa $\\pi \\approx 3.14$)",
         "difficulty": 750,
         "topic": "Geometría",
-        "options": ["$15.70 \\text{ cm}^2$", "$31.40 \\text{ cm}^2$", "$78.50 \\text{ cm}^2$", "$25.00 \\text{ cm}^2$"],
+        "options": [
+            "$15.70 \\text{ cm}^2$",
+            "$31.40 \\text{ cm}^2$",
+            "$78.50 \\text{ cm}^2$",
+            "$25.00 \\text{ cm}^2$"
+        ],
         "correct_option": "$78.50 \\text{ cm}^2$"
     },
     {
@@ -20,7 +30,3442 @@
         "content": "Un triángulo tiene base $b = 8$ cm y altura $h = 5$ cm. ¿Cuál es su área?",
         "difficulty": 650,
         "topic": "Geometría",
-        "options": ["$13 \\text{ cm}^2$", "$40 \\text{ cm}^2$", "$20 \\text{ cm}^2$", "$16 \\text{ cm}^2$"],
+        "options": [
+            "$13 \\text{ cm}^2$",
+            "$40 \\text{ cm}^2$",
+            "$20 \\text{ cm}^2$",
+            "$16 \\text{ cm}^2$"
+        ],
         "correct_option": "$20 \\text{ cm}^2$"
+    },
+    {
+        "id": "S59-8f9e15ce07",
+        "content": "¿Cuál de las siguientes figuras tiene la misma forma y la misma área de la figura 1?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "B",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-010-01.webp"
+    },
+    {
+        "id": "S59-fa3d2d61fb",
+        "content": "Se amplía la figura 1 duplicando la medida de su lados. ¿Cuál de las siguientes figuras corresponde a la ampliación?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "A",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-010-02.webp"
+    },
+    {
+        "id": "S59-b848c0f77e",
+        "content": "Ángela armó la siguiente figura con piezas distintas. ¿Cuál de los siguientes grupos de piezas utilizó Ángela para armar la figura?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "A",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-010-03.webp"
+    },
+    {
+        "id": "S59-962e60ddad",
+        "content": "En una de las actividades del taller, ella debe averiguar cuál es el compañero que corre más rápido una distancia de 15 metros. ¿Qué instrumentos debe utilizar Tatiana para desarrollar esta actividad?",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "La balanza y el reloj.",
+            "El metro y la balanza.",
+            "El compás y la regla.",
+            "El metro y el reloj."
+        ],
+        "correct_option": "El metro y el reloj.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-010-04.webp"
+    },
+    {
+        "id": "S59-004dee1e7c",
+        "content": "¿En cuál de las siguientes actividades del taller Tatiana debe usar la balanza?",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "Medir el tiempo que tarda un compañero en ir a un lugar.",
+            "Dibujar un círculo que tenga 3 centímetros de radio.",
+            "Comparar entre dos objetos cuál es el más pesado.",
+            "Medir la longitud del largo de su cuaderno."
+        ],
+        "correct_option": "Comparar entre dos objetos cuál es el más pesado.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-010-05.webp"
+    },
+    {
+        "id": "S59-b6c6a058c4",
+        "content": "Con bloques de madera iguales, se construyó una torre como la que se muestra en la siguiente figura: Bloque Torre ¿Con cuántos bloques se formó la torre?",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "7",
+            "8",
+            "10",
+            "14"
+        ],
+        "correct_option": "14",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-010-08.webp"
+    },
+    {
+        "id": "S59-d8bde98edd",
+        "content": "Para elaborar una tarjeta de felicitación, Marta dobló una hoja de papel por la mitad, como se indica a continuación: 20 cm Felicidad 12 cm Figura 1. Figura 2. La tarjeta tiene las medidas indicadas en la figura 2. ¿Cuáles son las medidas de los lados de la hoja que Marta dobló?",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "10 cm y 6 cm",
+            "20 cm y 24 cm",
+            "20 cm y 6 cm",
+            "10 cm y 12 cm"
+        ],
+        "correct_option": "20 cm y 24 cm",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-010-18.webp"
+    },
+    {
+        "id": "S59-8526f66518",
+        "content": "A Juana le dieron 4 piezas de cartulina como las que se muestran a continuación. Pieza I. Pieza II. Pieza III. Pieza IV. Ella quiere construir un cubo haciéndole dobleces a alguna de estas piezas; ¿cuál de las piezas debe seleccionar Juana?",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "La pieza I.",
+            "La pieza II.",
+            "La pieza III.",
+            "La pieza IV."
+        ],
+        "correct_option": "La pieza IV.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-010-19.webp"
+    },
+    {
+        "id": "S59-f492356978",
+        "content": "Milena construyó un sólido haciendo dobleces por las líneas punteadas y pegando las puntas marcadas con los números 1, 2 y 3, mostrados en el siguiente molde: 3 1 2 ¿Cuál de las siguientes figuras muestra el sólido que construyó Milena?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "A",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-010-20.webp"
+    },
+    {
+        "id": "S59-4dea48dacb",
+        "content": "La figura que se muestra a continuación se debe construir usando piezas. Se dispone de los siguientes grupos de piezas: I. II. III. La figura se puede construir utilizando las piezas del (os) grupo(s)",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "I solamente.",
+            "I y II solamente.",
+            "II y III solamente.",
+            "III solamente."
+        ],
+        "correct_option": "II y III solamente.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-010-24.webp"
+    },
+    {
+        "id": "S59-d33a319b76",
+        "content": "¿Cuál de las figuras tiene ángulos agudos?",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "El triángulo equilátero.",
+            "El cuadrado.",
+            "El pentágono regular.",
+            "El heptágono regular."
+        ],
+        "correct_option": "El triángulo equilátero.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-010-30.webp"
+    },
+    {
+        "id": "S59-5297f556bd",
+        "content": "¿Cuál de las figuras tiene lados paralelos?",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "El triángulo equilátero.",
+            "El cuadrado.",
+            "El pentágono regular.",
+            "El heptágono regular."
+        ],
+        "correct_option": "El cuadrado.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-010-31.webp"
+    },
+    {
+        "id": "S59-43f4c3537e",
+        "content": "Observa las siguientes fichas: Ficha 1. Ficha 2. Ficha 3. Ficha 4. ¿Cuál de las siguientes figuras se armó utilizando las fichas 2, 3 y 4?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "C",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-010-35.webp"
+    },
+    {
+        "id": "S59-12523a0589",
+        "content": "1 37. Con bloques como este se construyó la siguente torre: 1 1 1 1 1 ¿Cuántos bloques se utilizaron en total para construir la torre?",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "8",
+            "9",
+            "16",
+            "17"
+        ],
+        "correct_option": "17",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-010-37.webp"
+    },
+    {
+        "id": "S59-9b3260d128",
+        "content": "Guillermo dibujó cuatro figuras en su cuaderno cuadriculado y las sombreó como se muestra a continuación. Figura 1. Figura 2. Figura 3. Figura 4. Guillermo sacó una fotocopia ampliada de la figura 1. ¿Cuál de las siguientes figuras representa la fotocopia ampliada?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "D",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-010-38.webp"
+    },
+    {
+        "id": "S59-4017321cd1",
+        "content": "La información del peso y largo del brazo, se complementa escribiendo",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "kilos y centímetros, respectivamente.",
+            "gramos y milímetros, respectivamente.",
+            "libras y metros, respectivamente.",
+            "kilos y decímetros, respectivamente."
+        ],
+        "correct_option": "kilos y centímetros, respectivamente.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-010-39.webp"
+    },
+    {
+        "id": "S59-54bb0f80c4",
+        "content": "¿Cuál es la diferencia entre la estatura de Carlos y la estatura de Cecilia?",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "1 centímetro.",
+            "1 decímetro.",
+            "1 milímetro.",
+            "1 metro."
+        ],
+        "correct_option": "1 decímetro.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-010-40.webp"
+    },
+    {
+        "id": "S59-a834d88236",
+        "content": "Para ir de la terminal de transportes a la alcaldía de un pueblo, una persona puede caminar, primero 40 metros al oriente y luego 50 metros al norte. En la siguiente gráfica se muestra la ubicación de la alcaldía. Norte (metros) 80 70 60 Alcaldía 50 40 30 20 10 Terminal de Oriente transporte (metros) 10 20 30 40 50 60 70 80 90 La heladería del pueblo está ubicada 30 metros al oriente de la Alcaldía. ¿Cuál de las siguientes ilustraciones muestra la ubicación de la heladería?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "A",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-010-44.webp"
+    },
+    {
+        "id": "S59-10904442b8",
+        "content": "La siguiente gráfica muestra el recorrido que realiza José, desde su casa hasta el parque. 1 kilómetro Colegio Casa de José 500 metros Parque 40 metros ¿Qué distancia recorrió José desde su casa hasta el parque?",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "541 metros.",
+            "541 kilómetros.",
+            "1.540 metros.",
+            "1.540 kilómetros."
+        ],
+        "correct_option": "1.540 metros.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-010-45.webp"
+    },
+    {
+        "id": "S59-dc759f3b7f",
+        "content": "Marta dibujó la siguiente figura sobre una cuadrícula. Marta sacó una fotocopia reducida de la figura. ¿Cuál es la fotocopia reducida?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "D",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-011-01.webp"
+    },
+    {
+        "id": "S59-9c432b8d80",
+        "content": "Observa el camino que debe recorrer José de su casa a la escuela. EEssccuueellaa El lado de cada cuadradito representa 10 metros. CCaassaa ddee JJoosséé ¿Cuántos metros, en total, debe recorrer José de su casa a la escuela?",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "110 metros.",
+            "170 metros.",
+            "230 metros.",
+            "300 metros."
+        ],
+        "correct_option": "170 metros.",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-011-03.webp"
+    },
+    {
+        "id": "S59-100bd71215",
+        "content": "¿Cuál de los siguientes triángulos tiene 12 centímetros de perímetro?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "A",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-011-04.webp"
+    },
+    {
+        "id": "S59-c18b15d07b",
+        "content": "Marcela utilizó dos bloques distintos para armar un sólido como el que se muestra a continuación. ¿Con cuál de los siguientes grupos de bloques armó Marcela el sólido?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "A",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-011-05.webp"
+    },
+    {
+        "id": "S59-f7a18961f5",
+        "content": "Juan necesita medir los ángulos del triángulo que se muestra a continuación. ¿Cuál de los siguientes instrumentos puede utilizar Juan para medir los ángulos del triángulo?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "D",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-011-17.webp"
+    },
+    {
+        "id": "S59-a7799ad55e",
+        "content": "Juan quiere construir un rectángulo y sólo alcanzó a elaborar la siguiente figura: ¿Con cuál de los siguientes grupos de piezas puede Juan completar el rectángulo?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "C",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-011-18.webp"
+    },
+    {
+        "id": "S59-cb28c59c40",
+        "content": "¿Cuál o cuáles de las piezas tiene o tienen 8 centímetros de perímetro?",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "La pieza 1 solamente",
+            "La pieza 3 solamente.",
+            "Las piezas 2 y 4 solamente.",
+            "Las piezas 4 y 5 solamente."
+        ],
+        "correct_option": "La pieza 1 solamente",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-011-19.webp"
+    },
+    {
+        "id": "S59-8da04380c2",
+        "content": "Mariana decoró una caja de regalo y pegó en todos sus bordes una cinta roja. La caja tiene las medidas indicadas en la figura. 8 cm 20 cm ¿Qué longitud de cinta necesitó Mariana para decorar la caja?",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "114 cm",
+            "136 cm",
+            "144 cm",
+            "152 cm"
+        ],
+        "correct_option": "152 cm",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-011-20.webp"
+    },
+    {
+        "id": "S59-a1978eb4f1",
+        "content": "¿Cuál de las siguientes operaciones no permite determinar el volumen, en centímetros cúbicos, del cubo?",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "4 x 4 x 4",
+            "2 x (4 x 4 x 2)",
+            "4 x 16",
+            "3 x 4"
+        ],
+        "correct_option": "3 x 4",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-011-23.webp"
+    },
+    {
+        "id": "S59-156df20c21",
+        "content": "¿Con cuáles de los siguientes bloques Mauricio y Carolina construyeron el cubo?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "C",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-011-24.webp"
+    },
+    {
+        "id": "S59-33f7a2b7d1",
+        "content": "Observa los siguientes polígonos: I II III IV ¿Cuáles de estos polígonos tienen más de 4 lados?",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "I y III.",
+            "I y IV.",
+            "II y IV.",
+            "II y III."
+        ],
+        "correct_option": "I y IV.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-011-27.webp"
+    },
+    {
+        "id": "S59-c6e950bf32",
+        "content": "Algunas señales informativas en un zoológico tienen forma de hexágono regular. Un hexágono es regular cuando sus seis lados tienen la misma longitud y sus seis ángulos internos tienen la misma medida. ¿Cuál de las siguientes señales tiene forma de hexágono regular?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "D",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-011-29.webp"
+    },
+    {
+        "id": "S59-3c30f7a10a",
+        "content": "¿Cuántos cubos se deben pegar a la torre 1 para construir una torre como la 2?",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+        ],
+        "correct_option": "4",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-011-30.webp"
+    },
+    {
+        "id": "S59-effc5dede5",
+        "content": "¿Cuál de las siguientes figuras corresponde a la vista que tiene el ave de la torre 1?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "A",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-011-31.webp"
+    },
+    {
+        "id": "S59-869d318d13",
+        "content": "Con 8 cubos pequeños como éste. se puede armar un cubo mediano como éste. Y con 8 cubos medianos se puede armar un cubo grande como éste. Observa la torre que armó Andrea. Para construir esta torre, Andrea utilizó exactamente",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "6 cubos grandes.",
+            "11 cubos medianos.",
+            "27 cubos pequeños.",
+            "83 cubos pequeños."
+        ],
+        "correct_option": "83 cubos pequeños.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-011-35.webp"
+    },
+    {
+        "id": "S59-6320ebdee3",
+        "content": "El perímetro del triángulo que se muestra a continuación es 20 centímetros. ¿Cuál es la medida que debe escribirse en ?",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "5 cm",
+            "7 cm",
+            "13 cm",
+            "20 cm"
+        ],
+        "correct_option": "7 cm",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-011-41.webp"
+    },
+    {
+        "id": "S59-29d7a12b8e",
+        "content": "Darío midió el largo de los objetos que se muestran en el siguiente dibujo. El largo de uno de los objetos fue 20 centímetros. Borrador de Lápiz Tablero Pared del salón nata nuevo ¿A cuál de los objetos puede corresponder esta medida?",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "Al borrador de nata.",
+            "Al lápiz nuevo.",
+            "Al tablero.",
+            "A la pared del salón."
+        ],
+        "correct_option": "Al lápiz nuevo.",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-011-42.webp"
+    },
+    {
+        "id": "S59-0c4adc11ea",
+        "content": "La figura 2 es imagen de la figura 1 en el espejo. ¿Cuál o cuáles de las siguientes afirmaciones es o son verdadera(s)? I. Los perímetros de las dos figuras son iguales. II. Las áreas de las dos figuras son iguales. III. La imagen del punto $A$ es el punto $B$.",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "I solamente.",
+            "II solamente.",
+            "I y II solamente.",
+            "II y III solamente."
+        ],
+        "correct_option": "I y II solamente.",
+        "tags": [
+            "Argumentación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-011-45.webp"
+    },
+    {
+        "id": "S59-226b8ed0a6",
+        "content": "En la siguiente figura se representan las áreas que ocupan diferentes cultivos en un terreno: La zona de los claveles ocupa un área de 10.000 $m^{2}$. El área total del terreno es",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "10.000 $\\mathrm{m}^{2}$",
+            "30.000 $\\mathrm{m}^{2}$",
+            "50.000 $\\mathrm{m}^{2}$",
+            "60.000 $\\mathrm{m}^{2}$"
+        ],
+        "correct_option": "60.000 $\\mathrm{m}^{2}$",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-011-46.webp"
+    },
+    {
+        "id": "S59-4032ac21c0",
+        "content": "En una habitación rectangular, de una pared a otra, hay 6 baldosas cuadradas de 50 centímetros de lado, como se muestra en el siguiente dibujo. 50 cm 50 cm Pared Pared ¿Qué distancia hay entre estas dos paredes?",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "0,5 metros.",
+            "1,5 metros.",
+            "2 metros.",
+            "3 metros."
+        ],
+        "correct_option": "3 metros.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-011-47.webp"
+    },
+    {
+        "id": "S59-bc38ae872b",
+        "content": "Daniela quiere armar un cuadrado con algunas piezas. Hasta ahora, ha armado la siguiente figura: ¿Cuál de las siguientes piezas debe utilizar Daniela para terminar de armar el cuadrado?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "A",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-012-02.webp"
+    },
+    {
+        "id": "S59-29316032e9",
+        "content": "Olga dibujó un triángulo en su cuaderno, como el que se muestra a continuación. Olga sacó una fotocopia ampliada del triángulo que dibujó. ¿Cuál de las siguientes figuras corresponde a la fotocopia?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "A",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-012-06.webp"
+    },
+    {
+        "id": "S59-192633c84a",
+        "content": "En la clase de geometría, se quiere construir un sólido como el siguiente, pegando tres piezas: ¿Cuál de los siguientes grupos de piezas debe utilizarse en la construcción del sólido?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "D",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-012-09.webp"
+    },
+    {
+        "id": "S59-23effd2dcd",
+        "content": "Camilo observó un sólido desde distintas posiciones. Esto fue lo que Camilo observó: Desde el lado . Desde el frente. Desde arriba. ¿Cuál de los siguientes sólidos observó Camilo?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "C",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-012-10.webp"
+    },
+    {
+        "id": "S59-37fd853aab",
+        "content": "En la figura 1 se representa una pieza que tiene forma de trapecio. Figura 1 ¿Con cuál de las siguientes piezas puede cubrirse exactamente la pieza de la figura 1?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "D",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-012-11.webp"
+    },
+    {
+        "id": "S59-c3b30c7a91",
+        "content": "Ginna armó la siguiente figura utilizando dos piezas sin sobreponerlas. ¿Cuál de las siguientes parejas de piezas utilizó Ginna para armar la figura?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "A",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-012-22.webp"
+    },
+    {
+        "id": "S59-76d31add6b",
+        "content": "Carmen tiene varias piezas con forma de cuadrado y de triángulo como las que se muestran a continuación. Ella va a utilizar piezas como éstas para armar el siguiente rectángulo: ¿Cuál o cuáles de los siguientes grupos de piezas puede utilizar Carmen para armar el rectángulo? I. Dos piezas que tengan forma de cuadrado. II. Una pieza que tenga forma de cuadrado y dos que tengan forma de triángulo. III. Una pieza que tenga forma de cuadrado y una que tenga forma de triángulo.",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "I solamente.",
+            "III solamente.",
+            "I y II solamente.",
+            "II y III solamente."
+        ],
+        "correct_option": "I y II solamente.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-012-23.webp"
+    },
+    {
+        "id": "S59-98bd67f6e9",
+        "content": "La siguiente figura representa una caja. En la figura se señalan las dimensiones de la caja. Ancho Alto Largo ¿Cuál de los siguientes procedimientos permite hallar el volumen de la caja?",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "Sumar el largo, el ancho y el alto de la caja.",
+            "Multiplicar por 3 el alto de la caja.",
+            "Multiplicar el largo por el ancho y por el alto.",
+            "Sumar el largo con el ancho, y multiplicar por el alto."
+        ],
+        "correct_option": "Multiplicar el largo por el ancho y por el alto.",
+        "tags": [
+            "Argumentación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-012-24.webp"
+    },
+    {
+        "id": "S59-09c7304532",
+        "content": "¿Cuál de las siguientes figuras tiene sus lados y ángulos iguales a los de la figura 1?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "B",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-012-31.webp"
+    },
+    {
+        "id": "S59-1a0ccb0825",
+        "content": "¿Cuál o cuáles de las siguientes afirmaciones acerca de la figura 1 es o son verdadera(s)? I. Los lados RS y TU son paralelos. II. Los lados ST y RU son paralelos. III. Los lados ST y TU son perpendiculares.",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "I solamente.",
+            "I y III solamente.",
+            "II y III solamente.",
+            "III solamente."
+        ],
+        "correct_option": "II y III solamente.",
+        "tags": [
+            "Argumentación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-012-32.webp"
+    },
+    {
+        "id": "S59-9158cfcb35",
+        "content": "El payaso que aparece en el dibujo se mira en un espejo antes de salir a su función. ¿Cómo se ve el payaso en el espejo?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "D",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-012-33.webp"
+    },
+    {
+        "id": "S59-c29bc258a4",
+        "content": "Manuela está en la taquilla. Para llegar a los carros chocones ella debe caminar",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "50 metros al oriente y 150 metros al norte.",
+            "100 metros al oriente y 50 metros al norte.",
+            "200 metros al oriente y 100 metros al norte.",
+            "250 metros al oriente y 200 metros al norte."
+        ],
+        "correct_option": "100 metros al oriente y 50 metros al norte.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-012-35.webp"
+    },
+    {
+        "id": "S59-2932cfdf23",
+        "content": "Se va a construir una zona de comidas 50 metros al sur de la montaña rusa y 100 metros al oriente de la montaña rusa. La gráfica que muestra dónde quedaría la zona de comidas es\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "C",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-012-36.webp"
+    },
+    {
+        "id": "S59-76335ad8fc",
+        "content": "David debe unir tres de los puntos que se muestran en la siguiente cuadrícula, para dibujar un triángulo que tenga un ángulo recto. 4 3 2 1 ¿Cuáles son los puntos que debe unir David?",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "1, 2 y 3.",
+            "1, 2 y 4.",
+            "2, 3 y 4.",
+            "1, 3 y 4."
+        ],
+        "correct_option": "2, 3 y 4.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-012-39.webp"
+    },
+    {
+        "id": "S59-c8ffe26a2e",
+        "content": "Un ingeniero quiere construir una ruta que sea más corta que la ruta 2 y más larga que la ruta 1. ¿Cuál de las siguientes rutas debe construir el ingeniero?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "B",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-012-44.webp"
+    },
+    {
+        "id": "S59-640a70e739",
+        "content": "Con bloques como este 2 cm 1 cm 2 cm Beto armó el sólido que se muestra en la siguiente figura: ¿Cuál es el volumen del sólido que armó Beto?",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "4 $\\mathrm{cm}^{3}$",
+            "8 $\\mathrm{cm}^{3}$",
+            "12 $\\mathrm{cm}^{3}$",
+            "16 $\\mathrm{cm}^{3}$"
+        ],
+        "correct_option": "16 $\\mathrm{cm}^{3}$",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-012-45.webp"
+    },
+    {
+        "id": "S59-3a947fe627",
+        "content": "Observa la figura. ¿Cuál de las siguientes figuras tiene la misma forma y la misma área?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "A",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-013-01.webp"
+    },
+    {
+        "id": "S59-f6ef1ff7a8",
+        "content": "Se quiere armar el sólido que aparece en la figura utilizando dos piezas. Figura ¿Con cuál par de piezas se puede armar el sólido?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "D",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-013-02.webp"
+    },
+    {
+        "id": "S59-c4344de665",
+        "content": "En un papel, Sergio dibujó esta cara. Él recortó la silueta de la cara y después la dividió en tres piezas distintas. ¿Cuáles son las tres piezas que recortó Sergio?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "A",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-013-03.webp"
+    },
+    {
+        "id": "S59-492e57452c",
+        "content": "Paula vertió líquido en un recipiente como se muestra en la figura. cm $10^{3}$0 90 80 70 60 50 40 30 20 Figura Paula anotó el número señalado. Ella midió",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "la altura del recipiente.",
+            "el volumen del líquido.",
+            "la resistencia del recipiente.",
+            "la temperatura del líquido."
+        ],
+        "correct_option": "el volumen del líquido.",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-013-04.webp"
+    },
+    {
+        "id": "S59-9580456cbe",
+        "content": "Pedro va a cambiar el piso de su habitación y para ello necesita determinar sus medidas. ¿Cuál de los siguientes instrumentos es el más adecuado?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "A",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-013-05.webp"
+    },
+    {
+        "id": "S59-eb10bb66a7",
+        "content": "En la cuadrícula se dibujó un esfero. 1 cm ¿Cuál es la longitud de este esfero?",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "1 cm.",
+            "9 cm.",
+            "10 cm.",
+            "13 cm."
+        ],
+        "correct_option": "10 cm.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-013-08.webp"
+    },
+    {
+        "id": "S59-d00ffc2ebb",
+        "content": "El cuadrado que se presenta a continuación tiene 36 $cm^{2}$ de área. 36 $cm^{2}$ ¿Cuánto mide cada lado del cuadrado?",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "6 cm.",
+            "9 cm.",
+            "18 cm.",
+            "36 cm."
+        ],
+        "correct_option": "6 cm.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-013-18.webp"
+    },
+    {
+        "id": "S59-0a1d84b76a",
+        "content": "Mónica quiere construir un cilindro como el de la figura, utilizando un molde. Figura ¿Cuál de los siguientes moldes debe utilizar?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "D",
+        "tags": [
+            "Argumentación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-013-19.webp"
+    },
+    {
+        "id": "S59-12752717b4",
+        "content": "Francisco utilizó un molde de cartulina para construir una caja como la que se muestra en la figura. ¿Con cuál de los siguientes moldes construyó la caja?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "A",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-013-21.webp"
+    },
+    {
+        "id": "S59-74ee1c6823",
+        "content": "Adela quiere saber cuánta agua cabe en una piscina que tiene la forma y las medidas indicadas en la figura. 5 m Los ángulos señalados en la figura son rectos. 3 m Figura ¿Cuál o cuáles de los siguientes procedimientos le sirve(n) a Adela para calcular cuánta agua, en m³, cabe en la piscina? l. 5 X 5 X 3 ll. 6 X 7 X 3 lll. $3 + 7 + 5 + 5 + 6$",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "l solamente.",
+            "ll solamente.",
+            "l y lll solamente.",
+            "ll y lll solamente."
+        ],
+        "correct_option": "l solamente.",
+        "tags": [
+            "Argumentación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-013-24.webp"
+    },
+    {
+        "id": "S59-4f515ed1c9",
+        "content": "Un polígono es cóncavo si se puede dibujar alguna recta que corte al polígono en más de dos puntos. Observa en la figura un ejemplo de polígono cóncavo. ¿Cuál de los siguientes polígonos es cóncavo también?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "D",
+        "tags": [
+            "Argumentación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-013-30.webp"
+    },
+    {
+        "id": "S59-ddbb467349",
+        "content": "Pedro, Adriana y Marcela están mirando un sólido construido con tres cubos iguales. Pedro lo mira desde arriba, Adriana lo mira de lado y Marcela de frente. Desde arriba De lado De frente ¿Cuál de las siguientes figuras muestra cómo ve el sólido Pedro?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "D",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-013-31.webp"
+    },
+    {
+        "id": "S59-6e6a5946f3",
+        "content": "Enrique y Susana son hermanos. La estatura de Enrique es 1,85 m y la de Susana 1,23 m. ¿Cuál es la diferencia de estatura entre los dos hermanos?",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "62 mm.",
+            "62 cm.",
+            "62 dm.",
+            "62 m."
+        ],
+        "correct_option": "62 cm.",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-013-35.webp"
+    },
+    {
+        "id": "S59-ea481daa80",
+        "content": "Gustavo fue a la tienda a comprar azúcar. El tendero le entregó dos paquetes como los que se muestran en la figura. 250 g Figura ¿Qué cantidad de azúcar, en total, compró Gustavo?",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "251 g.",
+            "251 kg.",
+            "1.250 g.",
+            "1.250 kg."
+        ],
+        "correct_option": "1.250 g.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-013-37.webp"
+    },
+    {
+        "id": "S59-31cd4fb9c1",
+        "content": "Observa la figura. Figura Cada uno de los lados de la figura se reduce a la mitad. ¿Cuál de las siguientes representa la figura reducida?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "C",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-013-38.webp"
+    },
+    {
+        "id": "S59-ec6997dde4",
+        "content": "En clase de Geometría, Omar tomó y anotó algunas medidas pero olvidó escribir a qué correspondía cada una. Las medidas que tomó Omar fueron: l. 35 gramos. ll. 10 centímetros (cm). lll. 72 metros cuadrados ($m^{2}$). lV. 250 centímetros cúbicos ($cm^{3}$). ¿Cuál de las medidas corresponde al área del piso del salón?",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "l",
+            "ll",
+            "lll",
+            "lV"
+        ],
+        "correct_option": "lll",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-013-39.webp"
+    },
+    {
+        "id": "S59-aa917f44a3",
+        "content": "En cada cumpleaños de Gabriela, su papá hace una marca sobre la pared del cuarto para saber cuánto ha crecido. Las marcas de los dos últimos cumpleaños se señalan en el dibujo. 130 cm 125 cm 120 cm 115 cm 110 cm 105 cm ¿Cuánto creció Gabriela en el transcurso de ese año?",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "12 cm.",
+            "13 cm.",
+            "14 cm.",
+            "15 cm."
+        ],
+        "correct_option": "14 cm.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-013-40.webp"
+    },
+    {
+        "id": "S59-a83958122c",
+        "content": "En el siguiente plano de un parque se muestra la ubicación de Julián. Norte 800 700 600 500 400 300 200 100 Julián Oriente está aquí Metros Para llegar a los columpios, Julián debe caminar 400 m hacia el norte y a continuación 500 m hacia el oriente. ¿En cuál de los siguientes planos se muestra la ubicación correcta de los columpios?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "D",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-013-44.webp"
+    },
+    {
+        "id": "S59-77340dc8a1",
+        "content": "Observa la torre de la figura 1. Figura 1 La torre se construyó con los tres bloques de la figura 2. Volumen: 1 $cm^{3}$ Volumen: 2 $cm^{3}$ Figura 2 Volumen: 4 $cm^{3}$ ¿Cuál es el volumen de la torre?",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "4 $\\mathrm{cm}^{3}$.",
+            "7 $\\mathrm{cm}^{3}$.",
+            "8 $\\mathrm{cm}^{3}$.",
+            "13 $\\mathrm{cm}^{3}$."
+        ],
+        "correct_option": "7 $\\mathrm{cm}^{3}$.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-013-45.webp"
+    },
+    {
+        "id": "S59-49a787317c",
+        "content": "Federico dibujó la siguiente figura. Figura Luego la vio ampliada con una lupa. ¿Cuál de las siguientes figuras vio Federico?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "C",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-014-01.webp"
+    },
+    {
+        "id": "S59-6941f0666a",
+        "content": "Leonardo quiere construir un sólido como el de la figura, utilizando dos bloques. 3 cm 1 cm 4 cm Figura ¿Con cuál de los siguientes pares de bloques, Leonardo puede construir el sólido?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "A",
+        "tags": [
+            "Argumentación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-014-05.webp"
+    },
+    {
+        "id": "S59-7ec9633e53",
+        "content": "Lucy observa el siguiente paquete de arroz en el supermercado. La información “1 kilogramo de arroz” indica",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "volumen.",
+            "superficie.",
+            "duración.",
+            "masa."
+        ],
+        "correct_option": "masa.",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-014-13.webp"
+    },
+    {
+        "id": "S59-8a31ea80bc",
+        "content": "Lucía quiere saber cuánto pesa. ¿Cuál de los siguientes instrumentos debe utilizar?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "B",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-014-17.webp"
+    },
+    {
+        "id": "S59-618c14c437",
+        "content": "Observa la torre y algunas de sus medidas. 2 cm 10 cm 2 cm ¿Con cuál de los siguientes grupos de bloques se puede armar una torre que tenga las mismas medidas que ésta?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "A",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-014-18.webp"
+    },
+    {
+        "id": "S59-a5658d68a1",
+        "content": "Oswaldo utilizó dos bloques distintos para armar un sólido como el de la figura. ¿Con cuál de los siguientes grupos de bloques Oswaldo armó el sólido?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "A",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-014-19.webp"
+    },
+    {
+        "id": "S59-e5ca55a3d9",
+        "content": "Yolima decoró una tarjeta de forma rectangular como la que se muestra en la figura, pegándole un hilo dorado por los cuatro bordes. Para mi verdadero amigo Figura Largo Yolima utilizó en total 40 cm de hilo dorado. ¿Cuántos centímetros de hilo dorado utilizó solamente para decorar los dos bordes largos de la tarjeta?",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "8 cm.",
+            "10 cm.",
+            "24 cm.",
+            "48 cm."
+        ],
+        "correct_option": "24 cm.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-014-20.webp"
+    },
+    {
+        "id": "S59-8a13969e3c",
+        "content": "Observa las figuras. Una de ellas es ampliación de la otra. La medida del lado $P$ de la figura 1 es",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "la mitad de la medida del lado Q de la figura 2.",
+            "la tercera parte de la medida del lado Q de la figura 2.",
+            "la cuarta parte de la medida del lado Q de la figura 2.",
+            "la quinta parte de la medida del lado Q de la figura 2."
+        ],
+        "correct_option": "la mitad de la medida del lado Q de la figura 2.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-014-24.webp"
+    },
+    {
+        "id": "S59-61753feac8",
+        "content": "Observa los siguientes cuadrados. El lado del cuadrado 2 mide la cuarta parte del lado del cuadrado 1. Cuadrado 1 Cuadrado 2 Figura El área del cuadrado 2 es",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "igual al área del cuadrado 1.",
+            "el doble del área del cuadrado 1.",
+            "$\\frac{1}{8}$ del área del cuadrado 1.",
+            "$\\frac{1}{16}$ del área del cuadrado 1."
+        ],
+        "correct_option": "$\\frac{1}{16}$ del área del cuadrado 1.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-014-27.webp"
+    },
+    {
+        "id": "S59-a90056e158",
+        "content": "A continuación se presentan cuatro figuras geométricas, y en cada una de ellas se señala un ángulo. 1 2 3 4 ¿En cuál de las figuras se señala un ángulo obtuso? RECUERDA: UN ÁNGULO OBTUSO MIDE MÁS DE 90º.",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "En la 1.",
+            "En la 2.",
+            "En la 3.",
+            "En la 4."
+        ],
+        "correct_option": "En la 1.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-014-29.webp"
+    },
+    {
+        "id": "S59-8375b6181f",
+        "content": "Lucía quiere armar la figura usando fichas. La figura se divide en 6 regiones. Región 1 Región Región 2 3 Región 4 Región Región 5 6 Figura ¿Con cuál de los siguientes pares de fichas Lucía puede armar la región 1?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "B",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-014-30.webp"
+    },
+    {
+        "id": "S59-900a09ee55",
+        "content": "Observa la ampliación de una figura. ¿Cuál figura se amplió?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "A",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-014-31.webp"
+    },
+    {
+        "id": "S59-a541c7a6f5",
+        "content": "Observa la figura dibujada sobre la cuadrícula. Cada mide 1 $cm^{2}$. ¿Cuál es el área de la figura?",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "19 $\\mathrm{cm}^{2}$.",
+            "30 $\\mathrm{cm}^{2}$.",
+            "39 $\\mathrm{cm}^{2}$.",
+            "48 $\\mathrm{cm}^{2}$."
+        ],
+        "correct_option": "39 $\\mathrm{cm}^{2}$.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-014-35.webp"
+    },
+    {
+        "id": "S59-826826b188",
+        "content": "Para medir la longitud de un palito de madera, Johana coloca la regla como se muestra en la figura. Regla 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 cm Palito Figura ¿Cuál es la longitud del palito?",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "10 cm.",
+            "9 cm.",
+            "6 cm.",
+            "3 cm."
+        ],
+        "correct_option": "9 cm.",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-014-41.webp"
+    },
+    {
+        "id": "S59-1305a55353",
+        "content": "El área del cuadrado dibujado sobre la cuadrícula es 1 $dm^{2}$. 1 dm 1 dm ¿Cuál de las figuras sombreadas dentro del cuadrado tiene un área de 1 $cm^{2}$?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "D",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-014-42.webp"
+    },
+    {
+        "id": "S59-558c6ddf26",
+        "content": "Un polígono regular tiene todos sus lados de la misma medida. ¿Cuál de los siguientes polígonos es regular?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "A",
+        "tags": [
+            "Argumentación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-014-43.webp"
+    },
+    {
+        "id": "S59-ff211af7d7",
+        "content": "En la siguiente ficha aparece información incompleta de algunas medidas tomadas por Daniel. Largo de un lápiz: 20,5 centímetros Ancho de una regla: 17 milímetros Estatura de Francisco: 1,35 ¿Con cuál de las siguientes unidades se completa la información de la estatura de Francisco?",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "Metros.",
+            "Decámetros.",
+            "Decímetros.",
+            "Milímetros."
+        ],
+        "correct_option": "Metros.",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-014-47.webp"
+    },
+    {
+        "id": "S59-3e5cf3da69",
+        "content": "La longitud del segmento LM es",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "igual a la longitud del segmento HI.",
+            "dos veces la longitud del segmento HI.",
+            "tres veces la longitud del segmento HI.",
+            "cuatro veces la longitud del segmento HI."
+        ],
+        "correct_option": "dos veces la longitud del segmento HI.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-004-06.webp"
+    },
+    {
+        "id": "S59-a26315172c",
+        "content": "¿Cuáles son las coordenadas del punto I?",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "(-1,0)",
+            "(0,-1)",
+            "(0,1)",
+            "(1,0)"
+        ],
+        "correct_option": "(1,0)",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-004-07.webp"
+    },
+    {
+        "id": "S59-e8cdb0177a",
+        "content": "Se efectuó una traslación al cuadrilátero HIJK y el vértice K quedó en el punto de coordenadas (2, 0). El cuadrilátero HIJK se trasladó",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "una unidad hacia la derecha.",
+            "dos unidades hacia la derecha.",
+            "tres unidades hacia la derecha.",
+            "cuatro unidades hacia la derecha."
+        ],
+        "correct_option": "tres unidades hacia la derecha.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-004-08.webp"
+    },
+    {
+        "id": "S59-af8a6d91fe",
+        "content": "Con el molde que se presenta a continuación se va a construir un dado. A cada uno de los cuadrados en el molde, se le asignó uno de los números del 1 al 6 como se ilustra. 5 2 1 3 4 6 ¿En cuál de las siguientes figuras se muestra la ubicación correcta de los números en las caras del dado?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "A",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-004-11.webp"
+    },
+    {
+        "id": "S59-92b7e99748",
+        "content": "En el pentágono regular que se muestra en la figura se han trazado algunas de sus diagonales. A E B F G D C ¿Cuáles de los siguientes pares de triángulos son congruentes?",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "∆GEF y ∆ABE.",
+            "∆DAC y ∆CAB.",
+            "∆EGD y ∆EGF.",
+            "∆BEC y ∆DAC."
+        ],
+        "correct_option": "∆BEC y ∆DAC.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-004-14.webp"
+    },
+    {
+        "id": "S59-11030ba001",
+        "content": "Un rectángulo tiene 5,97 metros de largo y 8 metros de ancho. ¿Cuál de los siguientes valores es más cercano al área de este rectángulo?",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "40 $\\mathrm{m}^{2}$",
+            "46 $\\mathrm{m}^{2}$",
+            "48 $\\mathrm{m}^{2}$",
+            "50 $\\mathrm{m}^{2}$"
+        ],
+        "correct_option": "48 $\\mathrm{m}^{2}$",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ]
+    },
+    {
+        "id": "S59-41e34877d0",
+        "content": "Observa los cuadriláteros 1 y 2 dibujados en la siguiente cuadrícula: CCuuaaddrriilláátteerroo 22. CCuuaaddrriilláátteerroo 11. Los cuadriláteros son semejantes porque",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "tienen diferente perímetro pero sus áreas son iguales.",
+            "tienen el mismo perímetro y sus áreas son diferentes.",
+            "sus lados correspondientes son congruentes y sus ángulos correspondientes son proporcionales.",
+            "sus ángulos correspondientes son congruentes y sus lados correspondientes son proporcionales."
+        ],
+        "correct_option": "sus ángulos correspondientes son congruentes y sus lados correspondientes son proporcionales.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-004-21.webp"
+    },
+    {
+        "id": "S59-f1388d7380",
+        "content": "En la figura que aparece a continuación $\\overline{AB}\\parallel\\overline{DE}$, $BE=5\\,\\mathrm{cm}$ y $AD=3\\,\\mathrm{cm}$. ¿Cuál o cuáles de las siguientes afirmaciones sobre los ángulos en la figura, es o son verdadera(s)? I. $\\angle ABC\\cong\\angle DEC$ II. $\\angle ACB\\cong\\angle DCE$ III. $\\angle CBA\\cong\\angle EDC$",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "I solamente.",
+            "I y II solamente.",
+            "II solamente.",
+            "II y III solamente."
+        ],
+        "correct_option": "I y II solamente.",
+        "tags": [
+            "Argumentación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-004-22.webp"
+    },
+    {
+        "id": "S59-0a87fa6efe",
+        "content": "Un arquitecto elabora el plano de un terreno rectangular de 40 metros de largo y 25 metros de ancho. Él debe conservar la proporción de las dimensiones del terreno en el plano. El arquitecto trazó un segmento de 0,5 metros para representar el largo del terreno. ¿Con cuál de los siguientes procedimientos puede calcular la medida del segmento que representa el ancho?",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "Dividir 40 entre 0,5 y multiplicar por 25.",
+            "Multiplicar 25 por 0,5 y dividir entre 40.",
+            "Dividir 25 entre 0,5 y multiplicar por 40.",
+            "Multiplicar 40 por 0,5 y dividir entre 25."
+        ],
+        "correct_option": "Multiplicar 25 por 0,5 y dividir entre 40.",
+        "tags": [
+            "Argumentación",
+            "Saber 9.º"
+        ]
+    },
+    {
+        "id": "S59-9cfdb67890",
+        "content": "En un supermercado se empacan botellas de aceite del mismo tamaño en cajas rectangulares con capacidad para 6 botellas, como se muestra en la siguiente figura. Una caja rectangular del mismo ancho que el de la figura, en la que se puedan empacar 8 de estas botellas, debe tener",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "33 cm de largo.",
+            "35 cm de largo.",
+            "40 cm de largo.",
+            "60 cm de largo."
+        ],
+        "correct_option": "40 cm de largo.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-004-34.webp"
+    },
+    {
+        "id": "S59-428ef90c56",
+        "content": "Las siguientes figuras representan dos tipos de recipientes, I y II, utilizados para empacar alimentos. Recipiente I. Recipiente II. 10 cm 10 cm 10 cm 10 cm 20 cm 10 cm ¿Cuál de las siguientes afirmaciones, respecto al espacio ocupado por los recipientes tipo I y tipo II, es correcta?",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "El recipiente tipo I ocupa el doble del espacio utilizado por el recipiente tipo II.",
+            "El recipiente tipo II ocupa el doble del espacio utilizado por el recipiente tipo I.",
+            "Cuatro recipientes tipo I ocupan el mismo espacio que tres recipientes tipo II.",
+            "Cuatro recipientes tipo II ocupan el mismo espacio que tres recipientes tipo I."
+        ],
+        "correct_option": "El recipiente tipo I ocupa el doble del espacio utilizado por el recipiente tipo II.",
+        "tags": [
+            "Argumentación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-004-35.webp"
+    },
+    {
+        "id": "S59-9e5ea0ab40",
+        "content": "¿Cuál de las figuras que se muestran a continuación, representa un sólido que tiene exactamente 6 caras?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "A",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-004-37.webp"
+    },
+    {
+        "id": "S59-6f0dca6548",
+        "content": "La siguiente figura representa un prisma triangular. ¿Cuál(es) de los siguientes desarrollos planos permite(n) armar un prisma triangular? I II III",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "II solamente.",
+            "III solamente.",
+            "I y II solamente.",
+            "I y III solamente."
+        ],
+        "correct_option": "I y II solamente.",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-004-41.webp"
+    },
+    {
+        "id": "S59-764ffa1049",
+        "content": "El policubo de Soma es un rompecabezas tridimensional de siete piezas, con las cuales se arma un cubo. Las siguientes figuras representan las piezas de este rompecabezas. Figura 1. Figura 2. Figura 3. Figura 4. Figura 5. Figura 6. Figura 7. Todas las piezas se construyeron con cubos del mismo tamaño. ¿Cuál de las piezas del rompecabezas tiene menor volumen?",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "La 1.",
+            "La 3.",
+            "La 4.",
+            "La 6."
+        ],
+        "correct_option": "La 6.",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-004-42.webp"
+    },
+    {
+        "id": "S59-6c6beecf99",
+        "content": "Un juguete para niños tiene tres piezas con las cuales se puede armar la siguiente figura. 10 cm 20 cm 10 cm 10 cm 20 cm Los volúmenes de las tres piezas utilizadas para armar el sólido pueden ser:",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "1.000 $\\mathrm{cm}^{3}$, 1.000 $\\mathrm{cm}^{3}$ y 1.000 $\\mathrm{cm}^{3}$.",
+            "1.000 $\\mathrm{cm}^{3}$, 3.000 $\\mathrm{cm}^{3}$ y 4.000 $\\mathrm{cm}^{3}$.",
+            "2.000 $\\mathrm{cm}^{3}$, 2.000 $\\mathrm{cm}^{3}$ y 2.000 $\\mathrm{cm}^{3}$.",
+            "2.000 $\\mathrm{cm}^{3}$, 3.000 $\\mathrm{cm}^{3}$ y 4.000 $\\mathrm{cm}^{3}$."
+        ],
+        "correct_option": "1.000 $\\mathrm{cm}^{3}$, 1.000 $\\mathrm{cm}^{3}$ y 1.000 $\\mathrm{cm}^{3}$.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-004-47.webp"
+    },
+    {
+        "id": "S59-5698846556",
+        "content": "Observa las siguientes figuras. I II III ¿Cuál(es) de la(s) figura(s) tiene(n) al menos un par de lados paralelos?",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "I solamente.",
+            "II solamente.",
+            "I y III solamente.",
+            "II y III solamente."
+        ],
+        "correct_option": "I y III solamente.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-004-48.webp"
+    },
+    {
+        "id": "S59-eed108e217",
+        "content": "Los siguientes son desarrollos planos de algunos poliedros regulares. Acerca del volumen de los poliedros regulares mostrados en los desarrollos anteriores, es correcto afirmar que",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "el tetraedro tiene el mayor volumen.",
+            "el octaedro tiene el mayor volumen.",
+            "el cubo tiene el mayor volumen.",
+            "todos tienen el mismo volumen."
+        ],
+        "correct_option": "el cubo tiene el mayor volumen.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-004-49.webp"
+    },
+    {
+        "id": "S59-19e6053d94",
+        "content": "Una compañía desea construir un edificio en un terreno de forma rectangular que tiene 3.000 $m^{2}$ de área. Las medidas de los lados del terreno pueden ser",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "100 m y 30 m.",
+            "100 m y 200 m.",
+            "1.000 m y 2.000 m.",
+            "1.500 m y 1.500 m."
+        ],
+        "correct_option": "100 m y 30 m.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ]
+    },
+    {
+        "id": "S59-bac2051c0d",
+        "content": "Una máquina corta moldes de cartón que se doblan y se pegan para construir cajas, con las medidas que se muestran en el siguiente dibujo. 10 cm 10 cm 10 cm 20 cm ¿Cuál de las siguientes cajas se arma con el molde del dibujo?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "B",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-005-01.webp"
+    },
+    {
+        "id": "S59-876f567f5e",
+        "content": "En un almacén deportivo quieren empacar balones de 10 centímetros de radio en cajas cúbicas. Disponen de los siguientes moldes para armar las cajas Molde 1 Molde 2 Molde 3 Molde 4 10 cm 5 cm 20 cm 15 cm 10 cm 5 cm 20 cm 15 cm 10 cm 5 cm 20 cm 15 cm 10 cm 5 cm 20 cm 15 cm ¿Cuál es el molde más adecuado para construir estas cajas?",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "options": [
+            "El molde 1",
+            "El molde 2",
+            "El molde 3",
+            "El molde 4"
+        ],
+        "correct_option": "El molde 3",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-005-12.webp"
+    },
+    {
+        "id": "S59-3e3c8ca758",
+        "content": "En el siguiente plano cartesiano se muestran las circunferencias C y C’ con centros en O y O’. Las circunferencias son tangentes en el punto E y O es un punto de C’. y C C’ O O’ E x Las coordenadas de O y O’ son (2,2) y (3,2) respectivamente. ¿Cuántas unidades mide el diámetro de C?",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "1",
+            "2",
+            "4",
+            "5"
+        ],
+        "correct_option": "4",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-005-13.webp"
+    },
+    {
+        "id": "S59-5f3175198e",
+        "content": "El cuadrilátero JKMN se amplió el triple y se obtuvo el cuadrilátero J’K´M´N´ J` J O N K K´ N` M M´ Teniendo en cuenta la transformación que se realizó al cuadrilátero JKMN, ¿cuál o cuáles de las siguientes afirmaciones es o son verdadera(s)? I. El cuadrilátero JKMN y el cuadrilátero J’K´M´N´ tienen igual perímetro. II. El cuadrilátero JKMN y el cuadrilátero J’K´M´N´ son semejantes. III. El cuadrilátero JKMN y el cuadrilátero J’K´M´N´ son congruentes.",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "I solamente.",
+            "I y II solamente.",
+            "II solamente.",
+            "I, II y III."
+        ],
+        "correct_option": "II solamente.",
+        "tags": [
+            "Argumentación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-005-15.webp"
+    },
+    {
+        "id": "S59-6032936296",
+        "content": "En el plano cartesiano se ubican tres parejas ordenadas que son vértices de un paralelogramo. 7 6 5 4 3 2 (5,1) 1 -1 1 2 3 4 5 6 7 8 9 11 1314 1516 10 12 17 (11,-2) (2,-2) ¿Cuál de las siguientes parejas ordenadas puede corresponder al cuarto vértice del paralelogramo?",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "options": [
+            "(-3, -1)",
+            "(5, -2)",
+            "(11, 1)",
+            "(14, 1)"
+        ],
+        "correct_option": "(14, 1)",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-005-18.webp"
+    },
+    {
+        "id": "S59-8d638e04f4",
+        "content": "Observa la figura 1 construida sobre una cuadrícula Figura 1 ¿A cuál de las siguientes figuras es semejante la figura 1?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "B",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-005-23.webp"
+    },
+    {
+        "id": "S59-aa570a10c8",
+        "content": "En la siguiente figura, el radio de cada uno de los círculos inscritos en los cuadrados mide 1 cm. ¿Cuál es el área de la región sombreada?",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "(64 - 16π) $\\mathrm{cm}^{2}$",
+            "(16 - 8π) $\\mathrm{cm}^{2}$",
+            "(64 - 4π) $\\mathrm{cm}^{2}$",
+            "(16 - 2π) $\\mathrm{cm}^{2}$"
+        ],
+        "correct_option": "(64 - 16π) $\\mathrm{cm}^{2}$",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-005-24.webp"
+    },
+    {
+        "id": "S59-675984384d",
+        "content": "¿Cuál de los siguientes desarrollos planos corresponde a una pirámide de base triangular?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "B",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-005-29.webp"
+    },
+    {
+        "id": "S59-9d1e4ea1a0",
+        "content": "¿Cuáles de las siguientes figuras son pirámides? Figura 1. Figura 2. Figura 3. Figura 4.",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "La figura 1 y la figura 2",
+            "La figura 2 y la figura 3",
+            "La figura 3 y la figura 4",
+            "La figura 1 y la figura 4"
+        ],
+        "correct_option": "La figura 2 y la figura 3",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-005-30.webp"
+    },
+    {
+        "id": "S59-fe7a4b62f8",
+        "content": "A continuación, se enuncian propiedades de algunos cuadriláteros • Un paralelogramo es un cuadrilátero que tiene sus lados opuestos paralelos • Un rombo es un paralelogramo que tiene sus 4 lados congruentes • Un rectángulo es un paralelogramo que tiene sus 4 ángulos rectos • Un cuadrado es un paralelogramo que tiene sus 4 lados congruentes y sus 4 ángulos rectos Observa el cuadrilátero FGHI. El cuadrilátero FGHI de la figura es",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "un rombo pero no un cuadrado.",
+            "un rectángulo pero no un rombo.",
+            "un paralelogramo pero no un rectángulo.",
+            "un cuadrado."
+        ],
+        "correct_option": "un rectángulo pero no un rombo.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-005-36.webp"
+    },
+    {
+        "id": "S59-93987fabed",
+        "content": "En la figura se muestra un paralepípedo recto. F G A B E H D C ¿Cuál de las siguientes afirmaciones no es verdadera?",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "Los rectángulos DEHC y AFGB tienen la misma área.",
+            "El rectángulo ABCD es congruente con el rectángulo FGHE.",
+            "La medida del segmento DG es igual a la medida del segmento AC.",
+            "La medida del segmento EA es igual a la medida del segmento CG."
+        ],
+        "correct_option": "La medida del segmento DG es igual a la medida del segmento AC.",
+        "tags": [
+            "Argumentación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-005-39.webp"
+    },
+    {
+        "id": "S59-dbf515318d",
+        "content": "Una empresa de empaques ofrece a una pastelería los siguientes cuatro modelos de cajas para que empaquen algunos de sus productos. 14 cm 7 cm 14 cm 14 cm 14 cm 20 cm 14 cm 7 cm 14 cm Modelo 1 Modelo 2 14 cm 20 cm 14 cm 14 cm 14 cm 14 cm 14 cm14 cm 20 cm 7 cm 7 cm 20 cm Modelo 3 Modelo 4 ¿Cuál de los modelos debe escoger la pastelería para empacar tortas de forma cilíndrica de 20 cm de altura y 7 cm de radio?",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "options": [
+            "El modelo 1",
+            "El modelo 2",
+            "El modelo 3",
+            "El modelo 4"
+        ],
+        "correct_option": "El modelo 3",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-005-45.webp"
+    },
+    {
+        "id": "S59-14c840e3c2",
+        "content": "Para realizar un experimento, se llenan con un líquido botellas de diferentes capacidades, como las que se muestran a continuación. Botella 4 Botella 3 Botella 2 Botella 1 Capacidad: Capacidad: Capacidad: Capacidad: 3 3 3 3 200 cm 600 cm 1200 cm 3800 cm Posteriormente, para elaborar una mezcla, se debe pasar el líquido de algunas botellas al recipiente que aparece a continuación. 40 cm 10 cm 10 cm El recipiente se llena exactamente con el líquido de las botellas",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "options": [
+            "1 y 2",
+            "2 y 3",
+            "1 y 4",
+            "2 y 4"
+        ],
+        "correct_option": "1 y 4",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-005-49.webp"
+    },
+    {
+        "id": "S59-c70c8137b4",
+        "content": "¿Cúal es el radio de la circunferencia inscrita?",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "2L",
+            "L",
+            "$\\frac{L}{2}$",
+            "$\\frac{L}{4}$"
+        ],
+        "correct_option": "L",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-005-50.webp"
+    },
+    {
+        "id": "S59-218c94b2b8",
+        "content": "¿Cuál es el área de la región sombreada?",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "4 L2",
+            "2 L2",
+            "L2(4 - p)",
+            "L2 (2 - p)"
+        ],
+        "correct_option": "L2(4 - p)",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-005-51.webp"
+    },
+    {
+        "id": "S59-0e01a68875",
+        "content": "La medida m (en grados) de cualquier ángulo de polígono regular de n lados puede deter180º (n-2) . minarse usando la expresión $m = n$ ¿Cuál es la medida m de uno de los ángulos de un polígono regular de 15 lados?",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "150º",
+            "156º",
+            "165º",
+            "170º"
+        ],
+        "correct_option": "156º",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ]
+    },
+    {
+        "id": "S59-bbda23b403",
+        "content": "Luego de aplicar dos traslaciones a la figura 2, ésta quedó ubicada en la posición que se observa a continuación. y 66 55 44 33 22 11 x -7 -6 -5 -4 -3 -2 -1 1 2 3 4 5 6 7 -1 -2 -3 -4 -5 -6 La figura 2 fue trasladada",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "options": [
+            "1 unidad hacia la derecha y 1 unidad hacia abajo.",
+            "1 unidad hacia la derecha y 3 unidades hacia abajo.",
+            "1 unidad hacia la izquierda y 3 unidades hacia abajo.",
+            "4 unidades hacia la derecha y 2 unidades hacia abajo."
+        ],
+        "correct_option": "1 unidad hacia la derecha y 3 unidades hacia abajo.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-006-10.webp"
+    },
+    {
+        "id": "S59-3e5d9f22aa",
+        "content": "o 11. La figura 1 se rota 180 en sentido contrario al movimiento de las manecillas del reloj, teniendo como punto fijo a F. ¿Cuál es la posición de la figura 1 luego de la rotación?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "B",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-006-11.webp"
+    },
+    {
+        "id": "S59-473903fb1e",
+        "content": "Las figuras 1, 2, 3 y 4 se reflejan respecto al eje y . ¿Cuál de las siguientes ilustraciones muestra las figuras reflejadas?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "D",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-006-12.webp"
+    },
+    {
+        "id": "S59-5dc4d01b50",
+        "content": "La siguiente figura muestra un polígono irregular situado en un cuadrante del plano cartesiano. y x Al polígono se le aplican dos movimientos sucesivos. El primero es una reflexión respecto al eje x; el segundo es otra reflexión respecto al eje y. ¿Cuál de las siguientes figuras representa la posición del polígono luego de haber efectuado los dos movimientos?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "D",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-006-20.webp"
+    },
+    {
+        "id": "S59-abf8bd95fb",
+        "content": "Para una tarea de artes Pedro sacó una fotocopia ampliada de la figura 1 y obtuvo la figura 2. Las figuras se muestran en la siguiente cuadrícula Figura 2. Figura 1. Es correcto afirmar que el área de la figura 2 es",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "igual al área de la figura 1",
+            "dos veces el área de la figura 1",
+            "tres veces el área de la figura 1",
+            "cuatro veces el área de la figura 1"
+        ],
+        "correct_option": "cuatro veces el área de la figura 1",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-006-25.webp"
+    },
+    {
+        "id": "S59-96b86b2bcb",
+        "content": "Observa las figuras dibujadas sobre la cuadrícula. Figura 1. Figura 2. Figura 3. El área de la figura 2 es igual a",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "el área de la figura 1 más el área de la figura 3.",
+            "dos veces el área de la figura 1.",
+            "tres veces el área de la figura 3.",
+            "el área de la figura 1 menos el área de la figura 3."
+        ],
+        "correct_option": "el área de la figura 1 más el área de la figura 3.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-006-33.webp"
+    },
+    {
+        "id": "S59-eddb806d55",
+        "content": "Observa la siguiente pirámide. ¿Con cuáles de los siguientes desarrollos planos se puede formar la pirámide?",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "Con I y con III solamente.",
+            "Con I, II y IV solamente.",
+            "Con II y con IV solamente.",
+            "Con II, con III y con IV solamente."
+        ],
+        "correct_option": "Con I, II y IV solamente.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-006-38.webp"
+    },
+    {
+        "id": "S59-aa4892862a",
+        "content": "Observa la casa de la figura. FFrreennttee ¿Cuál es la vista de frente de esta casa?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "B",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-006-41.webp"
+    },
+    {
+        "id": "S59-80d6283c52",
+        "content": "Observa la figura que se muestra a continuación. 4 cm 2 cm 5 cm ¿Cuál o cuáles de los siguientes procedimientos permite(n) hallar el área del trapecio sombreado? ) I. (4 cm x 2 cm) + $\\frac{(4cmx3cm}{2}$ II. (4 cm x 5 cm) - $\\frac{(4cmx3cm)}{2}$ III. (4 cm x 3 cm) - $\\frac{(4cmx3cm)}{2}$",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "options": [
+            "I solamente.",
+            "I y II solamente.",
+            "II y III solamente.",
+            "III solamente."
+        ],
+        "correct_option": "I y II solamente.",
+        "tags": [
+            "Argumentación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-006-42.webp"
+    },
+    {
+        "id": "S59-9bb018d445",
+        "content": "Un rectángulo se divide en cuatro regiones como lo muestra la siguiente figura. 1 2 3 4 ¿Cuál(es) de los siguientes procedimientos permite(n) calcular el área de la región sombreada? I. Sumar las áreas de las regiones 1, 2 y 3 II. Hallar el área del rectángulo y restar el área de la región 4 III. Sumar las áreas de las regiones 2, 3 y 4",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "options": [
+            "I solamente.",
+            "II solamente.",
+            "I y II solamente.",
+            "I y III solamente."
+        ],
+        "correct_option": "I y II solamente.",
+        "tags": [
+            "Argumentación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-006-44.webp"
+    },
+    {
+        "id": "S59-bc10b1c98a",
+        "content": "Camila realiza una tarea para su clase de Artes. Ella recorta una figura rectangular que tiene 22 cm de perímetro y 30 $cm^{2}$ de área. ¿Cuál de las siguientes figuras recortó Camila?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "B",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-006-45.webp"
+    },
+    {
+        "id": "S59-ce218a6a08",
+        "content": "El cubo cumple esta relación porque su número de caras, vértices y aristas es, respectivamente",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "3, 4 y 5",
+            "3, 8 y 9",
+            "6, 4 y 8",
+            "6, 8 y 12"
+        ],
+        "correct_option": "6, 8 y 12",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-006-49.webp"
+    },
+    {
+        "id": "S59-b458586085",
+        "content": "Si un poliedro tiene 12 caras y 30 aristas, ¿cuál es su número de vértices?",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "18",
+            "20",
+            "36",
+            "42"
+        ],
+        "correct_option": "20",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-006-50.webp"
+    },
+    {
+        "id": "S59-2fb2c5364a",
+        "content": "Un carpintero construye un mueble que tiene cajones como el que aparece en la siguiente figura: 30 cm 10 cm ¿Cuál es la capacidad en $cm^{3}$ de uno de los cajones del mueble?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "D",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-006-54.webp"
+    },
+    {
+        "id": "S59-97f75a89a5",
+        "content": "En la figura aparecen, ubicadas sobre el hexágono regular LTSRPN, una región sombreada y la imagen que resulta de aplicarle a esta región un movimiento. T S M L R N P Figura ¿Cuál de los siguientes movimientos se aplicó a la región sombreada?",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "Una reflexión sobre LR.",
+            "Una rotación de 120º con centro en M.",
+            "Una reflexión sobre NS.",
+            "Una rotación de 30º con centro en L."
+        ],
+        "correct_option": "Una rotación de 120º con centro en M.",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-007-07.webp"
+    },
+    {
+        "id": "S59-2c7db93c3d",
+        "content": "A continuación se muestra la forma de una zona territorial dibujada sobre una cuadrícula. Cada uno de los cuadrados de la cuadrícula representa 1 $km^{2}$. ¿Cuál de las regiones sombreadas permite encontrar una aproximación más cercana a la medida del área de la zona territorial?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "D",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-007-10.webp"
+    },
+    {
+        "id": "S59-7422283093",
+        "content": "La figura presenta una pirámide truncada de base cuadrada y uno de sus desarrollos planos. Pirámide truncada Desarrollo plano Figura l. Los 6 cuadriláteros que lo componen deben ser congruentes con las caras correspondientes de la pirámide truncada. ll. Los 6 cuadriláteros que lo componen deben ser semejantes entre sí. lll. La disposición de los 6 cuadriláteros debe permitir armar la pirámide sin traslapar. ¿Cuál o cuáles de las anteriores condiciones debe cumplir el desarrollo plano para poder armar la pirámide truncada?",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "options": [
+            "l solamente.",
+            "ll solamente.",
+            "ll y lll solamente.",
+            "l y lll solamente."
+        ],
+        "correct_option": "l y lll solamente.",
+        "tags": [
+            "Argumentación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-007-11.webp"
+    },
+    {
+        "id": "S59-7b717c5786",
+        "content": "Dos personas, M y N, acordaron encontrarse en una oficina. Para llegar a la oficina, la persona M debe caminar 5 cuadras al sur y después 2 al este; la persona N debe caminar 5 cuadras al oeste y después 3 al norte. ¿En cuál de los planos coordenados se representa correctamente la posición de las personas y de la oficina? Nota: El lado de cada cuadrado de la cuadrícula representa 1 cuadra.\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "C",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-007-12.webp"
+    },
+    {
+        "id": "S59-b99925c038",
+        "content": "La figura muestra una pirámide truncada y un desarrollo plano. Pirámide truncada Desarrollo plano Figura Con el desarrollo plano es imposible construir la pirámide truncada porque este desarrollo",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "no tiene una base cuadrada como la de la pirámide truncada.",
+            "corresponde a una pirámide de base cuadrada no truncada.",
+            "corresponde a un cono inclinado no truncado.",
+            "no presenta la ubicación de los polígonos requerida."
+        ],
+        "correct_option": "corresponde a una pirámide de base cuadrada no truncada.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-007-15.webp"
+    },
+    {
+        "id": "S59-bf49146d7d",
+        "content": "La figura presenta un trapecio dibujado sobre una cuadrícula. Figura El plano cartesiano que permite obtener la información precisa referente a la posición de los vértices y a las medidas de los lados del trapecio es\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "B",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-007-17.webp"
+    },
+    {
+        "id": "S59-6d4f527e78",
+        "content": "En la figura aparece el pentágono $CDEFG$ cuyos vértices están sobre las diagonales del pentágono $MNOPQ$; y se cumplen las siguientes relaciones: $\\triangle CDE$ congruente con $\\triangle CGF$, $\\triangle MNO$ congruente con $\\triangle MQP$ y $\\triangle MNO$ semejante a $\\triangle CDE$. Con la información anterior NO es correcto concluir",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "$\\triangle MNO$ semejante a $\\triangle CGF$.",
+            "$\\triangle MQP$ semejante a $\\triangle CGF$.",
+            "$\\triangle MNO$ semejante a $\\triangle CEF$.",
+            "$\\triangle MQP$ semejante a $\\triangle CDE$."
+        ],
+        "correct_option": "$\\triangle MNO$ semejante a $\\triangle CEF$.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-007-20.webp"
+    },
+    {
+        "id": "S59-99835a5a28",
+        "content": "Un depósito de agua que tiene una superficie rectangular de 15 $m^{2}$ y una altura de 100 cm va a desocuparse utilizando una bomba que extrae 1.000 litros de agua por segundo. ¿Cuánto tiempo tardará en desocuparse el depósito?",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "0,15 segundos.",
+            "1,5 segundos. 1 $\\mathrm{m}^{3}$ = 1.000 litros",
+            "15 segundos.",
+            "150 segundos."
+        ],
+        "correct_option": "15 segundos.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-007-22.webp"
+    },
+    {
+        "id": "S59-06860b78d8",
+        "content": "Daniel necesita construir el modelo de un nevado para su maqueta de ciencias, con la forma y medidas que aparecen en la figura 1. Para ello, cortó un molde como el que se muestra en la figura 2. La figura no 8 cm está a escala 6 cm 8 cm 8 cm 4 cm Figura 1 Figura 2 Con este molde, Daniel NO puede construir el nevado porque",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "con él construiría un cilindro y no un cono.",
+            "el área de la base sería mayor que el área requerida.",
+            "con él se armaría una pirámide y no un cono.",
+            "el perímetro de la circunferencia sería diferente."
+        ],
+        "correct_option": "con él construiría un cilindro y no un cono.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-007-24.webp"
+    },
+    {
+        "id": "S59-dec7d50bf7",
+        "content": "Los prismas rectangulares que se muestran a continuación tienen igual volumen (80 $cm^{3}$) y sus dimensiones son las señaladas en las figuras: k h 4 cm 4 cm 2 cm 2 cm Figura 1 Figura 2 ¿Cuál de las siguientes afirmaciones respecto a h y k es correcta?",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "options": [
+            "2h = k",
+            "4h = k",
+            "12h = k",
+            "20h = k"
+        ],
+        "correct_option": "4h = k",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-007-34.webp"
+    },
+    {
+        "id": "S59-506689c949",
+        "content": "Jorge quiere fabricar una cometa en forma de rombo como la que se presenta en la figura, utilizando plástico y palos de balso. 3 dm 8 dm Figura ¿Cuántos decímetros cuadrados de plástico, mínimo, se requieren para cubrir la superficie de la cometa?",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "48 dm²",
+            "24 dm²",
+            "20 dm²",
+            "12 dm²"
+        ],
+        "correct_option": "24 dm²",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-007-35.webp"
+    },
+    {
+        "id": "S59-3cb08cdc4c",
+        "content": "Con un cordón de 40 cm se mide el largo de una ventana. Se sabe que la ventana tiene entre 2 y 3 m de largo. El largo de la ventana en cordones es",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "menor que 2.",
+            "mayor o igual que 2 y menor que 3.",
+            "mayor o igual que 5 y menor que 8.",
+            "mayor que 8."
+        ],
+        "correct_option": "mayor o igual que 5 y menor que 8.",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ]
+    },
+    {
+        "id": "S59-7915e439a8",
+        "content": "El cuadrado 1 tiene 8 unidades de perímetro. La medida del lado de un cuadrado cuyo perímetro es la mitad del perímetro del cuadrado 1 es",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "options": [
+            "la mitad de la medida del lado del cuadrado 1.",
+            "el doble de la medida del lado del cuadrado 1.",
+            "la cuarta parte de la medida del lado del cuadrado 1.",
+            "el cuádruplo de la medida del lado del cuadrado 1."
+        ],
+        "correct_option": "la mitad de la medida del lado del cuadrado 1.",
+        "tags": [
+            "Argumentación",
+            "Saber 9.º"
+        ]
+    },
+    {
+        "id": "S59-d6e3e9ab54",
+        "content": "Tres esferas de plata de 3 mm de diámetro, como la que se muestra en la figura, se van a guardar en una caja. 3 mm Figura ¿En cuál(es) de las siguientes cajas, se pueden guardar las esferas? l ll lll 4 mm 2 mm 9,1 mm 2 mm 2 mm 10 mm 3,1 mm 3,1 mm",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "En l solamente.",
+            "En lll solamente.",
+            "En l y ll solamente.",
+            "En ll y lll solamente."
+        ],
+        "correct_option": "En l y ll solamente.",
+        "tags": [
+            "Argumentación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-007-41.webp"
+    },
+    {
+        "id": "S59-6964dbbde8",
+        "content": "La figura muestra tres sólidos. Figura l ll lll ¿Cuál de las siguientes afirmaciones acerca de los sólidos es verdadera?",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "Todos son pirámides.",
+            "Dos de ellos tienen caras perpendiculares a la base.",
+            "Todos tienen base pentagonal.",
+            "Uno de ellos tiene solamente cinco caras."
+        ],
+        "correct_option": "Todos tienen base pentagonal.",
+        "tags": [
+            "Argumentación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-007-42.webp"
+    },
+    {
+        "id": "S59-6f8dc28da3",
+        "content": "A continuación se presentan cuatro cuadriláteros. Cuadrilátero 1 Cuadrilátero 2 Cuadrilátero 3 Cuadrilátero 4 ¿Cuál de los anteriores cuadriláteros tiene por lo menos un ángulo recto y exactamente un par de lados paralelos?",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "options": [
+            "Cuadrilátero 1.",
+            "Cuadrilátero 2.",
+            "Cuadrilátero 3.",
+            "Cuadrilátero 4."
+        ],
+        "correct_option": "Cuadrilátero 3.",
+        "tags": [
+            "Argumentación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-007-46.webp"
+    },
+    {
+        "id": "S59-f54c13b5c9",
+        "content": "Un cuadrado de una unidad de área se dividió en nueve cuadrados congruentes y se sombreó el cuadrado central; se repitió el mismo proceso con cada uno de los ocho cuadrados no sombreados y así sucesivamente, como se muestra en la figura. Paso 1 Paso 2 Paso 3 Paso 4 Figura La suma de las áreas de todos los cuadrados no sombreados en el paso 3 es",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "$\\frac{8}{73}$",
+            "$\\frac{47}{64}$",
+            "$\\frac{64}{81}$",
+            "$\\frac{63}{72}$"
+        ],
+        "correct_option": "$\\frac{64}{81}$",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-007-47.webp"
+    },
+    {
+        "id": "S59-2fd7668553",
+        "content": "Un poliedro regular es un sólido cuyas caras son polígonos regulares congruentes. ¿Cuál o cuáles de los siguientes poliedros son regulares? 2 2 1 1 1 1 1 1 1 l ll lll",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "l solamente.",
+            "lll solamente.",
+            "l y ll solamente.",
+            "ll y lll solamente."
+        ],
+        "correct_option": "l solamente.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-007-49.webp"
+    },
+    {
+        "id": "S59-b3716cbd68",
+        "content": "En un triángulo equilátero de 10 cm de lado, se han construido tres sectores circulares de 5 cm de radio, con centro en cada uno de los vértices del triángulo (ver figura). 5¥3 Figura ¿Cuál de las siguientes expresiones representa correctamente el área de la región sombreada?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "C",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-007-51.webp"
+    },
+    {
+        "id": "S59-8b41517045",
+        "content": "Para remodelar un edificio, un arquitecto compra $9\\,\\mathrm{m}^3$ de arena. La empresa que contrata para transportar el material dispone de cuatro tipos de volquetas. ¿En cuál de las siguientes volquetas es posible transportar la arena en un solo viaje, sin que sobre espacio?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "D",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-008-05.webp"
+    },
+    {
+        "id": "S59-a6bab5d2fd",
+        "content": "A continuación se presenta una figura geométrica y las medidas de sus lados. La figura se representó en diferentes sistemas de coordenadas cartesianas. ¿En cuál de las siguientes representaciones, la escala permite leer todas las medidas de los lados de la figura?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "D",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-008-06.webp"
+    },
+    {
+        "id": "S59-c8fe612e8e",
+        "content": "En el plano cartesiano que se presenta a continuación se construyó una figura. H 6 E 5 G 4 3 F 2 1 J (0,0) 5 -1 1 2 3 4 -1 I Figura ¿Cuál de los triángulos que aparecen en la figura tiene vértices en los puntos (1,1), (4,2) y (3,-2)?",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "Triángulo JGE.",
+            "Triángulo JGH.",
+            "Triángulo JFE.",
+            "Triángulo JFI."
+        ],
+        "correct_option": "Triángulo JFI.",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-008-07.webp"
+    },
+    {
+        "id": "S59-13fb17cfc1",
+        "content": "La figura muestra la vista lateral de dos escaleras empleadas para limpiar el frente de un edificio. Las escaleras determinan los triángulos $MNO$ y $OPR$ que tienen las medidas indicadas en la figura. Las patas de las dos escaleras forman con el piso ángulos congruentes, porque",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "los triángulos MNO y OPR son congruentes.",
+            "los lados correspondientes de los triángulos son iguales.",
+            "los triángulos MNO y OPR son semejantes.",
+            "la altura del triángulo OPR es 3 veces la altura del triángulo MNO."
+        ],
+        "correct_option": "los triángulos MNO y OPR son semejantes.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-008-08.webp"
+    },
+    {
+        "id": "S59-88a7c8f39f",
+        "content": "Las figuras 1 y 2 están dibujadas sobre una cuadrícula. La figura 2 se obtuvo aplicando una secuencia de transformaciones a la figura 1 , que inluye únicamente ampliaciones, reflexiones con respecto a los ejes horizontal y vertical, reducciones y rotaciones. P’ R’ O’ N O P S’ N’ M S R Figura 1 M’ Figura 2 ¿Cuál es la secuencia de transformaciones?",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "Ampliación, reflexión, reflexión.",
+            "Rotación, reflexión, reducción.",
+            "Rotación, reflexión, ampliación.",
+            "Ampliación, rotación, reducción."
+        ],
+        "correct_option": "Rotación, reflexión, ampliación.",
+        "tags": [
+            "Argumentación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-008-10.webp"
+    },
+    {
+        "id": "S59-770a934fb4",
+        "content": "En la figura 1 se muestra la propuesta de un diseñador para la cubierta de una revista; en la figura 2 se representan, en un sistema de coordenadas cartesianas, los polígonos que conforman el diseño. Y 6 5 4 Polígono 3 3 Polígono 4 2 1 -5 -4 -3 -2 -1 1 2 3 4 5 X -1 Polígono 1 -2 -3 Polígono 2 -4 -5 -6 Figura 1 Figura 2 En la figura 2, los puntos (-3, 0), (-5, -6) y (-1,-6) determinan",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "options": [
+            "el polígono 1.",
+            "el polígono 2.",
+            "el polígono 3.",
+            "el polígono 4."
+        ],
+        "correct_option": "el polígono 2.",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-008-14.webp"
+    },
+    {
+        "id": "S59-ffc4f249a8",
+        "content": "Para instalar la televisión por cable en una casa se requiere tender un cable, tensionándolo, desde el poste alimentador hasta la conexión del televisor, como se muestra en la figura. 4,93 m Poste alimentador 3,8 m 0,7 m Conexión del T.V. Figura Aproximadamente ¿cuántos metros de cable se requieren para realizar la conexión?",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "options": [
+            "6 m.",
+            "7 m.",
+            "8 m.",
+            "10 m."
+        ],
+        "correct_option": "10 m.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-008-17.webp"
+    },
+    {
+        "id": "S59-5dd02b7f39",
+        "content": "En la figura, las rectas h y j son paralelas, y los triángulos LPR y OPS son congruentes. M N j L R S O h Figura P Con la información anterior NO es correcto afirmar que",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "= . PM PN",
+            "RP = SO. PM PR",
+            "= . PN PS",
+            "MR = NS."
+        ],
+        "correct_option": "RP = SO. PM PR",
+        "tags": [
+            "Argumentación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-008-21.webp"
+    },
+    {
+        "id": "S59-a1f30e15d9",
+        "content": "La figura muestra un prisma heptagonal y uno de sus desarrollos planos. Figura Con este desarrollo plano se puede construir el prisma heptagonal, porque",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "el desarrollo plano tiene 7 cuadrados y el prisma tiene 7 caras cuadradas.",
+            "el número total de lados de los polígonos que conforman el desarrollo plano es igual al número de aristas del sólido.",
+            "los polígonos del desarrollo plano corresponden a las caras del sólido y están correctamente ubicados.",
+            "el desarrollo plano tiene 2 heptágonos y el prisma tiene 2 caras heptagonales."
+        ],
+        "correct_option": "los polígonos del desarrollo plano corresponden a las caras del sólido y están correctamente ubicados.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-008-22.webp"
+    },
+    {
+        "id": "S59-52cb0a5367",
+        "content": "Un tetraedro es un sólido cuyas caras son cuatro triángulos equiláteros congruentes. ¿Con cuál o cuáles de los siguientes desarrollos planos se puede construir un tetraedro? l ll 1 1 1 1 1 1 1 1 1 1",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "options": [
+            "Con el l solamente.",
+            "Con el ll solamente.",
+            "Con el l y el ll.",
+            "Con ninguno."
+        ],
+        "correct_option": "Con el l solamente.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-008-29.webp"
+    },
+    {
+        "id": "S59-ae32e5054c",
+        "content": "Una empresa que produce barras de chocolate empaca su producto en cajas como la que se muestra en la figura. ¿Con cuál de los siguientes moldes se puede armar la caja?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "B",
+        "tags": [
+            "Argumentación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-008-30.webp"
+    },
+    {
+        "id": "S59-707ccdff2d",
+        "content": "A continuación se representan cuatro sólidos y sus respectivos nombres. Tetraedro Hexaedro Prisma triangular Heptaedro ¿Cuál de los anteriores sólidos tiene igual número de vértices que de caras?",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "Tetraedro.",
+            "Hexaedro.",
+            "Prisma triangular.",
+            "Heptaedro."
+        ],
+        "correct_option": "Tetraedro.",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-008-39.webp"
+    },
+    {
+        "id": "S59-869f6b4903",
+        "content": "4 42. En nuestro planeta, la superficie ocupada por los océanos es de aproximadamente 3,6 x $10^{1}$ $m^{2}$ y su profundidad promedio es de 3,7 x $10^{3}$ m. volumen = área superficie x altura ¿Cuál de las siguientes expresiones representa el volumen aproximado, en m³, de agua oceánica en el planeta?",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "options": [
+            "(3,6 x 3,7) x 103",
+            "(3,6 x 3,7) x 106",
+            "(3,6 x 3,7) x 1017",
+            "(3,6 x 3,7) x 1042"
+        ],
+        "correct_option": "(3,6 x 3,7) x 1017",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ]
+    },
+    {
+        "id": "S59-b14600a810",
+        "content": "A continuación se presenta el desarrollo plano de un sólido. 1 3 2 4 Del sólido que se puede construir con este desarrollo plano, es correcto afirmar que tiene en total",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "1 vértice.",
+            "2 bases.",
+            "3 aristas.",
+            "4 caras."
+        ],
+        "correct_option": "4 caras.",
+        "tags": [
+            "Argumentación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-008-45.webp"
+    },
+    {
+        "id": "S59-25ebb5a3c2",
+        "content": "En la figura se presentan los tres primeros pasos de una secuencia de construcción con la cual se puede obtener un diseño similar a una de las obras del maestro colombiano Omar Rayo. … Figura ¿Cuál de las siguientes fotografías corresponde a la obra relacionada con la secuencia anterior?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "D",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-008-49.webp"
+    },
+    {
+        "id": "S59-509f6db894",
+        "content": "En la figura se muestra un prisma hexagonal. Figura NO es correcto afirmar que el prisma tiene",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "options": [
+            "6 caras rectangulares.",
+            "10 vértices.",
+            "2 caras hexagonales.",
+            "18 aristas."
+        ],
+        "correct_option": "10 vértices.",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-008-50.webp"
+    },
+    {
+        "id": "S59-342ad8a996",
+        "content": "En una pared cuadrada de 16 $m^{2}$ de área se dibujó el diseño que se presenta en la figura. 4 m 1 m 1 m 4 m Figura ¿Cuál es el área de la superficie pintada de negro en la pared?",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "2 $\\mathrm{m}^{2}$",
+            "4 $\\mathrm{m}^{2}$",
+            "8 $\\mathrm{m}^{2}$",
+            "12 $\\mathrm{m}^{2}$"
+        ],
+        "correct_option": "4 $\\mathrm{m}^{2}$",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-008-51.webp"
+    },
+    {
+        "id": "S59-5108db41e5",
+        "content": "El triángulo rectángulo EFH que se muestra en la figura se construyó con cuatro triángulos rectángulos congruentes. E F G H Figura 6 Si la medida de EF es la mitad de la medida de FH y la medida de GH es 6 u, ¿cuál es el área, en unidades cuadradas, del triángulo EFH?",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "9",
+            "18",
+            "36",
+            "72"
+        ],
+        "correct_option": "36",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-008-52.webp"
+    },
+    {
+        "id": "S59-cf759a851c",
+        "content": "Observa los siguientes triángulos; Sabiendo que los triángulos son semejantes y la medida de sus lados son proporcionales, entonces el valor de a es\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "A",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER9-2003-03.webp"
+    },
+    {
+        "id": "S59-40e1a2c249",
+        "content": "El área máxima que puede recorrer el perro guardián es",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "$\\frac{3}{4}$ del área de un círculo de radio 3 m",
+            "$\\frac{1}{4}$ del área de un círculo de radio 6 m",
+            "el área total de un círculo de radio 6 m",
+            "$\\frac{4}{3}$ del área de un círculo de radio 3 m"
+        ],
+        "correct_option": "$\\frac{3}{4}$ del área de un círculo de radio 3 m",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER9-2003-09.webp"
+    },
+    {
+        "id": "S59-330053f2f6",
+        "content": "Si en la noche se duplica la medida del lazo, para que el perro pueda recorrer una mayor zona ¿qué pasará con el área máxima que puede recorrer el perro con el nuevo lazo?",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "se mantiene igual",
+            "se duplica",
+            "se triplica",
+            "se cuadruplica"
+        ],
+        "correct_option": "se cuadruplica",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER9-2003-10.webp"
+    },
+    {
+        "id": "S59-66aea070b7",
+        "content": "Si se requiere que el perro de una vuelta completa al rededor de la casa, la menor cantidad de lazo que se necesita es",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "10 m",
+            "20 m",
+            "30 m",
+            "60 m"
+        ],
+        "correct_option": "60 m",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER9-2003-11.webp"
+    },
+    {
+        "id": "S59-45a5ca9ae1",
+        "content": "De acuerdo a la cantidad de tinto que se puede cargar en cada cafetera, se puede afirmar que",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "la cafetera 1 tiene mayor capacidad que la cafetera 2",
+            "la cafetera 1 tiene mayor capacidad que la cafetera 3",
+            "la cafetera 3 tiene mayor capacidad que la cafetera 2",
+            "la cafetera 2 tiene mayor capacidad que la cafetera 1"
+        ],
+        "correct_option": "la cafetera 2 tiene mayor capacidad que la cafetera 1",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER9-2003-16.webp"
+    },
+    {
+        "id": "S59-b77613a79d",
+        "content": "En la oficina se necesita comprar una mesa que ocupe el menor espacio y en la que se puedan colocar las tres cafeteras al tiempo; ¿cuál de los siguientes tamaños de mesa compraría?",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "$45\\,\\mathrm{cm}\\times55\\,\\mathrm{cm}$",
+            "$75\\,\\mathrm{cm}\\times30\\,\\mathrm{cm}$",
+            "$45\\,\\mathrm{cm}\\times45\\,\\mathrm{cm}$",
+            "$75\\,\\mathrm{cm}\\times75\\,\\mathrm{cm}$"
+        ],
+        "correct_option": "$75\\,\\mathrm{cm}\\times30\\,\\mathrm{cm}$",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER9-2003-17.webp"
+    },
+    {
+        "id": "S59-3723de8db7",
+        "content": "¿Cuál es el volumen del sólido N?",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "18 $cm^{3}$",
+            "21 $cm^{3}$",
+            "25 $cm^{3}$",
+            "27 $cm^{3}$"
+        ],
+        "correct_option": "21 $cm^{3}$",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER9-2003-27.webp"
+    },
+    {
+        "id": "S59-a7afa519e6",
+        "content": "Se quiere construir un sólido cuyo volumen sea el doble del volumen del sólido M. El volumen de la nueva figura se obtendría",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "multiplicando por 2 una de las dimensiones (largo, ancho, alto) del sólido M",
+            "multiplicando por 2 cada una de las dimensiones (largo, ancho, alto) del sólido M",
+            "multiplicando entre sí las dimensiones (largo, ancho, alto) del sólido M",
+            "multiplicando por 2 dos de las dimensiones (largo, ancho, alto) del sólido M"
+        ],
+        "correct_option": "multiplicando por 2 una de las dimensiones (largo, ancho, alto) del sólido M",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER9-2003-29.webp"
+    },
+    {
+        "id": "S59-308f1ddc09",
+        "content": "La razón del volumen del sólido N con respecto al volumen del sólido M es de 7 $cm^{3}$ a 8 $cm^{3}$. Esta afirmación es correcta, ya que",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "7 y 8 dividen el volumen de los sólidos M y N respectivamente",
+            "por cada 7 $\\mathrm{cm}^{3}$ en el sólido N hay 8 $\\mathrm{cm}^{3}$ en el sólido M",
+            "7 y 8 son divisores comunes tanto del volumen del sólido M como el del sólido N",
+            "por cada 7 $\\mathrm{cm}^{3}$ en el sólido M hay 8 $\\mathrm{cm}^{3}$ en el sólido N"
+        ],
+        "correct_option": "por cada 7 $\\mathrm{cm}^{3}$ en el sólido N hay 8 $\\mathrm{cm}^{3}$ en el sólido M",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER9-2003-30.webp"
+    },
+    {
+        "id": "S59-0e5da7fcf9",
+        "content": "El área total de la figura 1, se puede obtener",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "contando los lados de cada uno de los cuadrados de la figura",
+            "contando el número de cuadrados utilizados para recubrir la figura",
+            "multiplicando el número de cuadrados del ancho por el número de cuadrados del alto",
+            "multiplicando el área de uno de los cuadrados por ella misma"
+        ],
+        "correct_option": "contando el número de cuadrados utilizados para recubrir la figura",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER5-2003-03.webp"
+    },
+    {
+        "id": "S59-f9d2b3433a",
+        "content": "Si el área de uno de los cuadrados es de 4 $cm^{2}$, ¿cuál es la medida del lado del cuadrado?",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "1 cm",
+            "2 cm",
+            "4 cm",
+            "16 cm"
+        ],
+        "correct_option": "2 cm",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER5-2003-04.webp"
+    },
+    {
+        "id": "S59-7511f3e278",
+        "content": "Se coloca una figura frente a un espejo, como lo muestra el dibujo. De las siguientes figuras la que representa la imagen que se observa en el espejo es\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "C",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER5-2003-19.webp"
+    },
+    {
+        "id": "S59-08115f9afe",
+        "content": "Dos rectángulos tienen la misma área , uno de ellos tiene 36 cm de largo y 8 cm de ancho. Si el otro rectángulo tiene de largo 18 cm, su ancho es",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "4 cm",
+            "8 cm",
+            "16 cm",
+            "26 cm"
+        ],
+        "correct_option": "16 cm",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ]
+    },
+    {
+        "id": "S59-1e88f2605b",
+        "content": "El cubo que se muestra en la figura se construyó con cubitos de igual tamaño. El cubo se desbarató y con todos los cubitos se armó una torre. ¿Cuál es la torre que se armó?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "B",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER5-2003-24.webp"
+    },
+    {
+        "id": "S59-8b24f348e1",
+        "content": "Si se desdobla un cubo como el que se muestra, ¿cuál figura se obtiene?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "A",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/SABER5-2003-25.webp"
     }
 ]
