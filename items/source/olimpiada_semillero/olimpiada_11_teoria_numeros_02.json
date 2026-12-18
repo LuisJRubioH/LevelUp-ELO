@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "El número de siete cifras $285731a$ es divisible por $6$. ¿Cuál es la cifra $a$?",
+      "options": [
+        "$4$",
+        "$1$",
+        "$7$",
+        "$2$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1050,
+      "distractores": {
+        "$1$": "Solo exige que el número sea múltiplo de 3",
+        "$7$": "Toma una cifra que da múltiplo de 3 pero es impar",
+        "$2$": "Solo exige que el número sea par"
+      },
+      "solucion": "Para ser múltiplo de $6$ debe ser par y múltiplo de $3$. Las cifras $2+8+5+7+3+1=26$, así que $26+a$ es múltiplo de $3$ con $a\\in\\{1,4,7\\}$. La única par es $a=4$.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 1.º de Bachillerato, problema 6"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "El número de cinco cifras $N27NN$ es divisible por $12$. ¿Cuál es la suma de todos los valores posibles de la cifra $N$?",
+      "options": [
+        "$12$",
+        "$4$",
+        "$8$",
+        "$20$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 1250,
+      "distractores": {
+        "$4$": "Encuentra solo el menor valor posible de N",
+        "$8$": "Encuentra solo el mayor valor posible de N",
+        "$20$": "Exige que el número sea par en vez de múltiplo de 4"
+      },
+      "solucion": "La suma de cifras es $3N+9$, siempre múltiplo de $3$. Falta que $\\overline{NN}=11N$ sea múltiplo de $4$, es decir, $N$ múltiplo de $4$: $N=4$ u $N=8$ ($N\\ne0$ por ser la primera cifra). La suma es $12$.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 2.º de Bachillerato, problema 17"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "Si $a$, $b$ y $c$ son cifras con $a\\ne0$, ¿cuál de estos números divide siempre al número de seis cifras $\\overline{abcabc}$?",
+      "options": [
+        "$13$",
+        "$3$",
+        "$9$",
+        "$17$"
+      ],
+      "correct_option": "$13$",
+      "difficulty": 1150,
+      "distractores": {
+        "$3$": "Supone que la suma de cifras siempre es múltiplo de 3",
+        "$9$": "Confunde repetir el bloque con un criterio de 9",
+        "$17$": "Factoriza mal el número 1001"
+      },
+      "solucion": "$\\overline{abcabc}=\\overline{abc}\\cdot1001$ y $1001=7\\cdot11\\cdot13$. Así que $13$ siempre lo divide; $3$, $9$ y $17$ no (por ejemplo, $100100$ no es múltiplo de ninguno).",
+      "fuente": "adaptada de Canguro Matemático España 2017, 1.º de Bachillerato, problema 23"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "Un rectángulo de área $1800$ se corta en $72$ cuadrados iguales. Los lados del rectángulo y de los cuadrados miden números enteros. ¿Cuántos rectángulos distintos permiten hacerlo?",
+      "options": [
+        "$6$",
+        "$12$",
+        "$3$",
+        "$1$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1400,
+      "distractores": {
+        "$12$": "Cuenta como distintos un rectángulo y su giro",
+        "$3$": "Solo usa los divisores pares de 72",
+        "$1$": "Supone que el rectángulo tiene que ser una sola fila"
+      },
+      "solucion": "Cada cuadrado tiene área $1800/72=25$, así que su lado es $5$. El rectángulo mide $5m\\times5n$ con $mn=72$, y sin contar el orden hay $6$ formas: $1\\cdot72$, $2\\cdot36$, $3\\cdot24$, $4\\cdot18$, $6\\cdot12$ y $8\\cdot9$.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 2.º de Bachillerato, problema 16"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "Al dividir el entero positivo $x$ entre $8$ el resto es $5$. ¿Cuál es el resto al dividir $3x$ entre $8$?",
+      "options": [
+        "$7$",
+        "$5$",
+        "$15$",
+        "$1$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1050,
+      "distractores": {
+        "$5$": "Cree que el resto no cambia al multiplicar",
+        "$15$": "Multiplica el resto por 3 y no lo reduce",
+        "$1$": "Reduce 15 módulo 7 en vez de módulo 8"
+      },
+      "solucion": "Si $x=8k+5$, entonces $3x=24k+15=8(3k+1)+7$. El resto es $7$.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 1.º de Bachillerato, problema 5"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Cuál es la cifra de las unidades de $2027^0+2027^1+2027^2+2027^3$?",
+      "options": [
+        "$0$",
+        "$1$",
+        "$7$",
+        "$8$"
+      ],
+      "correct_option": "$0$",
+      "difficulty": 1150,
+      "distractores": {
+        "$1$": "Toma la potencia cero como 0",
+        "$7$": "Supone que todas las potencias terminan en 7",
+        "$8$": "Suma 1 más 7 y deja las otras dos"
+      },
+      "solucion": "Las últimas cifras de las potencias de $7$ son $1, 7, 9, 3$. Su suma es $20$, que termina en $0$.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 1.º de Bachillerato, problema 6"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Cuál es la cifra de las unidades de $(3^4+1)(3^8+1)(3^{12}+1)$?",
+      "options": [
+        "$8$",
+        "$2$",
+        "$6$",
+        "$0$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 1250,
+      "distractores": {
+        "$2$": "Suma las últimas cifras de los factores en vez de multiplicarlas",
+        "$6$": "Multiplica solo dos de los factores",
+        "$0$": "Cree que alguno de los factores termina en 0"
+      },
+      "solucion": "$3^4=81$ termina en $1$, y por eso $3^8$ y $3^{12}$ también. Cada factor termina en $2$, y $2\\cdot2\\cdot2=8$.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 2.º de Bachillerato, problema 10"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "Una sucesión cumple $f(0)=3$, $f(1)=5$ y $f(n)=f(n-1)-f(n-2)$ para $n\\ge2$. ¿Cuánto vale $f(2027)$?",
+      "options": [
+        "$-2$",
+        "$2$",
+        "$5$",
+        "$-5$"
+      ],
+      "correct_option": "$-2$",
+      "difficulty": 1400,
+      "distractores": {
+        "$2$": "Cuenta mal la posición dentro del ciclo de 6",
+        "$5$": "Usa un período de 2 en vez de 6",
+        "$-5$": "Toma el residuo de 2027 entre 6 como 4"
+      },
+      "solucion": "Los términos son $3, 5, 2, -3, -5, -2$ y luego se repiten: el período es $6$. Como $2027=6\\cdot337+5$, $f(2027)=f(5)=-2$.",
+      "fuente": "adaptada de Canguro Matemático España 2024, 2.º de Bachillerato, problema 26"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Cuál es la mayor potencia de $2$ que divide a $8!+9!+10!$?",
+      "options": [
+        "$2^9$",
+        "$2^7$",
+        "$2^8$",
+        "$2^{10}$"
+      ],
+      "correct_option": "$2^9$",
+      "difficulty": 1350,
+      "distractores": {
+        "$2^7$": "Solo cuenta los doses de 8!",
+        "$2^8$": "Cuenta un solo dos en el factor 100",
+        "$2^{10}$": "Cuenta tres doses en el factor 100"
+      },
+      "solucion": "$8!+9!+10!=8!(1+9+90)=8!\\cdot100$. Además $8!=2^7\\cdot3^2\\cdot5\\cdot7$ y $100=2^2\\cdot5^2$, así que la mayor potencia es $2^{7+2}=2^9$.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 2.º de Bachillerato, problema 11"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Cuántos enteros entre $1$ y $200$ tienen exactamente tres divisores positivos?",
+      "options": [
+        "$6$",
+        "$14$",
+        "$46$",
+        "$5$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1300,
+      "distractores": {
+        "$14$": "Cuenta todos los cuadrados perfectos hasta 200",
+        "$46$": "Cuenta los primos hasta 200",
+        "$5$": "Olvida que 169 es el cuadrado de un primo"
+      },
+      "solucion": "Un número con exactamente tres divisores es el cuadrado de un primo: $p^2$ tiene divisores $1, p, p^2$. Hasta $200$: $4, 9, 25, 49, 121, 169$.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 2.º de Bachillerato, problema 5"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "Un entero positivo $N$ tiene exactamente seis divisores positivos. El producto de cinco de ellos es $12500$. ¿Cuál es el sexto divisor?",
+      "options": [
+        "$10$",
+        "$50$",
+        "$25$",
+        "$5$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 1550,
+      "distractores": {
+        "$50$": "Cree que el divisor que falta es N",
+        "$25$": "Toma el mayor divisor que es cuadrado",
+        "$5$": "Divide 12500 entre la mayor potencia de 10"
+      },
+      "solucion": "Los divisores se agrupan en parejas de producto $N$, así que el producto de los seis es $N^3$. Como $12500=2^2\\cdot5^5$, $N^3=12500\\cdot d$ fuerza $N=2\\cdot5^2=50$, con divisores $1,2,5,10,25,50$ de producto $125000$. El sexto es $125000/12500=10$.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 2.º de Bachillerato, problema 1"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿De cuántas maneras se puede escribir $2029$ como suma de dos números primos?",
+      "options": [
+        "$1$",
+        "$0$",
+        "$2$",
+        "$4$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1400,
+      "distractores": {
+        "$0$": "Cree que un impar nunca es suma de dos primos",
+        "$2$": "Cuenta 2 + 2027 y 2027 + 2 como distintas",
+        "$4$": "Busca parejas de primos impares sin notar que suman par"
+      },
+      "solucion": "Dos primos impares suman un par, así que uno de los dos debe ser $2$. Queda $2029=2+2027$, y $2027$ es primo (no lo divide ningún primo hasta $43$). Hay $1$ manera.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 2.º de Bachillerato, problema 10"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Para cuántos enteros $n$ es primo el número $n^2-4n-5$?",
+      "options": [
+        "$2$",
+        "$4$",
+        "$1$",
+        "$0$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1450,
+      "distractores": {
+        "$4$": "Iguala cada factor a 1 o −1 sin revisar el signo del producto",
+        "$1$": "Solo considera enteros positivos",
+        "$0$": "Cree que un producto de dos factores nunca es primo"
+      },
+      "solucion": "$n^2-4n-5=(n-5)(n+1)$. Para que sea primo, un factor vale $1$ o $-1$ y el producto es positivo. $n=6$ da $1\\cdot7=7$ y $n=-2$ da $(-7)(-1)=7$; $n=4$ y $n=0$ dan $-5$. Son $2$ enteros.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 2.º de Bachillerato, problema 26"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "Un número $N$ es divisible por todos los enteros del $2$ al $13$ excepto por dos de ellos, que son consecutivos. ¿Cuáles pueden ser esos dos?",
+      "options": [
+        "$8$ y $9$",
+        "$5$ y $6$",
+        "$10$ y $11$",
+        "$11$ y $12$"
+      ],
+      "correct_option": "$8$ y $9$",
+      "difficulty": 1500,
+      "distractores": {
+        "$5$ y $6$": "Olvida que 2 y 3 obligan a dividir por 6",
+        "$10$ y $11$": "Olvida que 2 y 5 obligan a dividir por 10",
+        "$11$ y $12$": "Olvida que 3 y 4 obligan a dividir por 12"
+      },
+      "solucion": "Un excluido no puede ser producto de dos incluidos primos entre sí: $6=2\\cdot3$, $10=2\\cdot5$ y $12=3\\cdot4$ quedan obligados. Con $8$ y $9$ fuera, $N=2^2\\cdot3\\cdot5\\cdot7\\cdot11\\cdot13=60060$ es divisible por los demás y no por $8$ ni por $9$.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 2.º de Bachillerato, problema 24"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "El MCD de dos enteros positivos es $12$ y su MCM es $360$. ¿Cuántas parejas $\\{a,b\\}$ cumplen esto?",
+      "options": [
+        "$4$",
+        "$8$",
+        "$2$",
+        "$1$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1400,
+      "distractores": {
+        "$8$": "Cuenta cada pareja en los dos órdenes",
+        "$2$": "Olvida que los dos números pueden repartirse varios primos",
+        "$1$": "Solo prueba la pareja 12 y 360"
+      },
+      "solucion": "Con $a=12x$ y $b=12y$, $x$ e $y$ son primos entre sí con $xy=30=2\\cdot3\\cdot5$. Cada primo va completo a $x$ o a $y$: $2^3=8$ repartos ordenados, $4$ parejas: $\\{12,360\\},\\{24,180\\},\\{36,120\\},\\{60,72\\}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "¿Cuál es el menor entero positivo que deja resto $1$ al dividirlo por $2$, $3$, $4$, $5$ y $6$, y es múltiplo de $7$?",
+      "options": [
+        "$301$",
+        "$61$",
+        "$721$",
+        "$121$"
+      ],
+      "correct_option": "$301$",
+      "difficulty": 1300,
+      "distractores": {
+        "$61$": "Olvida la condición de ser múltiplo de 7",
+        "$721$": "Usa el producto 2·3·4·5·6 en vez del MCM",
+        "$121$": "Toma 2 veces el MCM más 1 sin revisar el 7"
+      },
+      "solucion": "El número menos $1$ es múltiplo de $\\operatorname{MCM}(2,3,4,5,6)=60$: es $60k+1$. Como $60\\equiv4$ y se necesita $4k+1\\equiv0 \\pmod 7$, el menor es $k=5$: $301=7\\cdot43$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "¿Cuántos pares ordenados $(a,b)$ de enteros positivos tienen $\\operatorname{MCM}(a,b)=72$?",
+      "options": [
+        "$35$",
+        "$12$",
+        "$18$",
+        "$144$"
+      ],
+      "correct_option": "$35$",
+      "difficulty": 1550,
+      "distractores": {
+        "$12$": "Cuenta solo los divisores de 72",
+        "$18$": "Cuenta pares sin orden",
+        "$144$": "Toma todos los pares de divisores de 72"
+      },
+      "solucion": "Con $72=2^3\\cdot3^2$, el exponente de $2$ en $a$ y $b$ debe tener máximo $3$: $4^2-3^2=7$ opciones. Para el $3$, máximo $2$: $3^2-2^2=5$. Son $7\\cdot5=35$ pares.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "Para numerar las páginas de un libro, desde la $1$, se usaron $1500$ cifras. ¿Cuántas páginas tiene?",
+      "options": [
+        "$536$",
+        "$500$",
+        "$437$",
+        "$537$"
+      ],
+      "correct_option": "$536$",
+      "difficulty": 1150,
+      "distractores": {
+        "$500$": "Divide 1500 entre 3 como si todas tuvieran tres cifras",
+        "$437$": "Da solo las páginas de tres cifras",
+        "$537$": "Cuenta una página de más al pasar de 99 a 100"
+      },
+      "solucion": "Las páginas $1$ a $9$ usan $9$ cifras y las $10$ a $99$, $180$: van $189$. Quedan $1311$ cifras, $437$ páginas de tres cifras, de la $100$ a la $536$.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 1.º de Bachillerato, problema 5"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "¿Cuál es la primera cifra (la de la izquierda) del menor entero positivo cuyas cifras suman $2027$?",
+      "options": [
+        "$2$",
+        "$9$",
+        "$1$",
+        "$5$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1300,
+      "distractores": {
+        "$9$": "Cree que el menor número empieza por la cifra más grande",
+        "$1$": "Supone que el menor número siempre empieza en 1",
+        "$5$": "Calcula mal el residuo de 2027 entre 9"
+      },
+      "solucion": "El menor número tiene la menor cantidad de cifras, así que casi todas son $9$. Como $2027=9\\cdot225+2$, el número es un $2$ seguido de $225$ nueves, y empieza por $2$.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 2.º de Bachillerato, problema 7"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "¿Cuántos enteros positivos cumplen que, al borrar su última cifra, el número que queda es $\\frac{1}{13}$ del original?",
+      "options": [
+        "$3$",
+        "$1$",
+        "$4$",
+        "$9$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1350,
+      "distractores": {
+        "$1$": "Solo encuentra el número 13",
+        "$4$": "Permite que la última cifra sea 12",
+        "$9$": "Cree que sirve cualquier primera cifra"
+      },
+      "solucion": "Si el número es $10a+b$ con $b$ una cifra, se pide $13a=10a+b$, o sea $b=3a$. Como $b\\le9$, $a\\in\\{1,2,3\\}$: los números $13$, $26$ y $39$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 2.º de Bachillerato, problema 21"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "$N$ es el mayor número de seis cifras cuyas cifras tienen producto $240$. ¿Cuál es la suma de las cifras de $N$?",
+      "options": [
+        "$22$",
+        "$20$",
+        "$19$",
+        "$18$"
+      ],
+      "correct_option": "$22$",
+      "difficulty": 1300,
+      "distractores": {
+        "$20$": "Elige las cifras 8, 5, 3, 2, 1, 1",
+        "$19$": "Empieza por 6 y elige 6, 5, 4, 2, 1, 1",
+        "$18$": "Elige las cifras 5, 4, 4, 3, 1, 1"
+      },
+      "solucion": "Para que $N$ sea máximo, su primera cifra debe ser la mayor posible: $8$ (el $9$ no divide a $240$). Quedan $30$ para cinco cifras, y lo mejor es $6,5,1,1,1$: $N=865111$, con suma $22$.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 1.º de Bachillerato, problema 17"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "¿Cuántos pares de enteros positivos $(x,y)$ cumplen $3x+5y=301$?",
+      "options": [
+        "$20$",
+        "$60$",
+        "$100$",
+        "$19$"
+      ],
+      "correct_option": "$20$",
+      "difficulty": 1300,
+      "distractores": {
+        "$60$": "Cuenta los valores de y sin la condición del residuo",
+        "$100$": "Divide 301 entre 3 y toma la parte entera",
+        "$19$": "Olvida la primera solución, y igual a 2"
+      },
+      "solucion": "Como $3x=301-5y$, hace falta $5y\\equiv1 \\pmod 3$, o sea $y\\equiv2 \\pmod 3$. Con $x\\ge1$ queda $y\\le59$: $y=2,5,\\ldots,59$, que son $20$ valores.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 2.º de Bachillerato, problema 6"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "Hoy, el producto de las edades (números enteros) de un padre y su hijo es $533$. ¿Cuál es la diferencia entre sus edades?",
+      "options": [
+        "$28$",
+        "$532$",
+        "$54$",
+        "$41$"
+      ],
+      "correct_option": "$28$",
+      "difficulty": 1150,
+      "distractores": {
+        "$532$": "Toma las edades 1 y 533",
+        "$54$": "Suma las edades en vez de restarlas",
+        "$41$": "Da la edad del padre en vez de la diferencia"
+      },
+      "solucion": "$533=13\\cdot41$, con $13$ y $41$ primos. La otra forma, $1\\cdot533$, no es posible para edades. El padre tiene $41$ y el hijo $13$: la diferencia es $28$.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 1.º de Bachillerato, problema 16"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "La suma de los cuadrados de tres enteros positivos consecutivos es $1202$. ¿Cuál es el mayor de los tres?",
+      "options": [
+        "$21$",
+        "$20$",
+        "$19$",
+        "$35$"
+      ],
+      "correct_option": "$21$",
+      "difficulty": 1050,
+      "distractores": {
+        "$20$": "Da el número del medio",
+        "$19$": "Da el menor de los tres",
+        "$35$": "Saca la raíz de 1202 sin dividir entre 3"
+      },
+      "solucion": "Con $n-1, n, n+1$: $(n-1)^2+n^2+(n+1)^2=3n^2+2=1202$, así que $n^2=400$ y $n=20$. El mayor es $21$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 1.º de Bachillerato, problema 14"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "Sean $m$ y $n$ enteros con $0<m<n$, $P=(m,n)$, $Q=(n,m)$ y $O=(0,0)$. ¿Para cuántos pares $(m,n)$ el triángulo $OPQ$ tiene área $2028$?",
+      "options": [
+        "$6$",
+        "$12$",
+        "$0$",
+        "$3$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1650,
+      "distractores": {
+        "$12$": "Cuenta todos los divisores de 1014 sin agruparlos en parejas",
+        "$0$": "Cree que la diferencia de cuadrados nunca da 4056",
+        "$3$": "Solo usa factorizaciones con factores impares"
+      },
+      "solucion": "El área es $\\frac12|m\\cdot m-n\\cdot n|=\\frac{n^2-m^2}{2}$, así que $(n-m)(n+m)=4056$. Los dos factores tienen la misma paridad, luego ambos son pares: $4\\cdot1014$ con $1014=2\\cdot3\\cdot13^2$, que tiene $12$ divisores. Son $6$ parejas $e<f$ con $ef=1014$, y cada una da $n-m=2e$, $n+m=2f$.",
+      "fuente": "adaptada de Canguro Matemático España 2024, 1.º de Bachillerato, problema 30"
+    }
+  ]
+}
