@@ -10708,5 +10708,355 @@
             "Infinitas"
         ],
         "correct_option": "$1$"
+    },
+    {
+        "id": "OLI11-PR-a38938ce5f",
+        "content": "El número de siete cifras $285731a$ es divisible por $6$. ¿Cuál es la cifra $a$?",
+        "difficulty": 1050,
+        "topic": "Teoría de números",
+        "subtopic": "divisibilidad y criterios",
+        "options": [
+            "$4$",
+            "$1$",
+            "$7$",
+            "$2$"
+        ],
+        "correct_option": "$4$"
+    },
+    {
+        "id": "OLI11-PR-c9624c4557",
+        "content": "El número de cinco cifras $N27NN$ es divisible por $12$. ¿Cuál es la suma de todos los valores posibles de la cifra $N$?",
+        "difficulty": 1250,
+        "topic": "Teoría de números",
+        "subtopic": "divisibilidad y criterios",
+        "options": [
+            "$12$",
+            "$4$",
+            "$8$",
+            "$20$"
+        ],
+        "correct_option": "$12$"
+    },
+    {
+        "id": "OLI11-PR-7bca307bfe",
+        "content": "Si $a$, $b$ y $c$ son cifras con $a\\ne0$, ¿cuál de estos números divide siempre al número de seis cifras $\\overline{abcabc}$?",
+        "difficulty": 1150,
+        "topic": "Teoría de números",
+        "subtopic": "divisibilidad y criterios",
+        "options": [
+            "$13$",
+            "$3$",
+            "$9$",
+            "$17$"
+        ],
+        "correct_option": "$13$"
+    },
+    {
+        "id": "OLI11-PR-cd888d4522",
+        "content": "Un rectángulo de área $1800$ se corta en $72$ cuadrados iguales. Los lados del rectángulo y de los cuadrados miden números enteros. ¿Cuántos rectángulos distintos permiten hacerlo?",
+        "difficulty": 1400,
+        "topic": "Teoría de números",
+        "subtopic": "divisibilidad y criterios",
+        "options": [
+            "$6$",
+            "$12$",
+            "$3$",
+            "$1$"
+        ],
+        "correct_option": "$6$"
+    },
+    {
+        "id": "OLI11-PR-a25b766e80",
+        "content": "Al dividir el entero positivo $x$ entre $8$ el resto es $5$. ¿Cuál es el resto al dividir $3x$ entre $8$?",
+        "difficulty": 1050,
+        "topic": "Teoría de números",
+        "subtopic": "residuos y congruencias",
+        "options": [
+            "$7$",
+            "$5$",
+            "$15$",
+            "$1$"
+        ],
+        "correct_option": "$7$"
+    },
+    {
+        "id": "OLI11-PR-5f37ec38c1",
+        "content": "¿Cuál es la cifra de las unidades de $2027^0+2027^1+2027^2+2027^3$?",
+        "difficulty": 1150,
+        "topic": "Teoría de números",
+        "subtopic": "residuos y congruencias",
+        "options": [
+            "$0$",
+            "$1$",
+            "$7$",
+            "$8$"
+        ],
+        "correct_option": "$0$"
+    },
+    {
+        "id": "OLI11-PR-eaa7a58162",
+        "content": "¿Cuál es la cifra de las unidades de $(3^4+1)(3^8+1)(3^{12}+1)$?",
+        "difficulty": 1250,
+        "topic": "Teoría de números",
+        "subtopic": "residuos y congruencias",
+        "options": [
+            "$8$",
+            "$2$",
+            "$6$",
+            "$0$"
+        ],
+        "correct_option": "$8$"
+    },
+    {
+        "id": "OLI11-PR-c67424622d",
+        "content": "Una sucesión cumple $f(0)=3$, $f(1)=5$ y $f(n)=f(n-1)-f(n-2)$ para $n\\ge2$. ¿Cuánto vale $f(2027)$?",
+        "difficulty": 1400,
+        "topic": "Teoría de números",
+        "subtopic": "residuos y congruencias",
+        "options": [
+            "$-2$",
+            "$2$",
+            "$5$",
+            "$-5$"
+        ],
+        "correct_option": "$-2$"
+    },
+    {
+        "id": "OLI11-PR-4f05b7e271",
+        "content": "¿Cuál es la mayor potencia de $2$ que divide a $8!+9!+10!$?",
+        "difficulty": 1350,
+        "topic": "Teoría de números",
+        "subtopic": "primos y factorización",
+        "options": [
+            "$2^9$",
+            "$2^7$",
+            "$2^8$",
+            "$2^{10}$"
+        ],
+        "correct_option": "$2^9$"
+    },
+    {
+        "id": "OLI11-PR-663425f2fe",
+        "content": "¿Cuántos enteros entre $1$ y $200$ tienen exactamente tres divisores positivos?",
+        "difficulty": 1300,
+        "topic": "Teoría de números",
+        "subtopic": "primos y factorización",
+        "options": [
+            "$6$",
+            "$14$",
+            "$46$",
+            "$5$"
+        ],
+        "correct_option": "$6$"
+    },
+    {
+        "id": "OLI11-PR-d69ffd2880",
+        "content": "Un entero positivo $N$ tiene exactamente seis divisores positivos. El producto de cinco de ellos es $12500$. ¿Cuál es el sexto divisor?",
+        "difficulty": 1550,
+        "topic": "Teoría de números",
+        "subtopic": "primos y factorización",
+        "options": [
+            "$10$",
+            "$50$",
+            "$25$",
+            "$5$"
+        ],
+        "correct_option": "$10$"
+    },
+    {
+        "id": "OLI11-PR-74fc297ae0",
+        "content": "¿De cuántas maneras se puede escribir $2029$ como suma de dos números primos?",
+        "difficulty": 1400,
+        "topic": "Teoría de números",
+        "subtopic": "primos y factorización",
+        "options": [
+            "$1$",
+            "$0$",
+            "$2$",
+            "$4$"
+        ],
+        "correct_option": "$1$"
+    },
+    {
+        "id": "OLI11-PR-735ebc8c03",
+        "content": "¿Para cuántos enteros $n$ es primo el número $n^2-4n-5$?",
+        "difficulty": 1450,
+        "topic": "Teoría de números",
+        "subtopic": "primos y factorización",
+        "options": [
+            "$2$",
+            "$4$",
+            "$1$",
+            "$0$"
+        ],
+        "correct_option": "$2$"
+    },
+    {
+        "id": "OLI11-PR-2e03b11dae",
+        "content": "Un número $N$ es divisible por todos los enteros del $2$ al $13$ excepto por dos de ellos, que son consecutivos. ¿Cuáles pueden ser esos dos?",
+        "difficulty": 1500,
+        "topic": "Teoría de números",
+        "subtopic": "MCD y MCM",
+        "options": [
+            "$8$ y $9$",
+            "$5$ y $6$",
+            "$10$ y $11$",
+            "$11$ y $12$"
+        ],
+        "correct_option": "$8$ y $9$"
+    },
+    {
+        "id": "OLI11-PR-cf8ba82e4f",
+        "content": "El MCD de dos enteros positivos es $12$ y su MCM es $360$. ¿Cuántas parejas $\\{a,b\\}$ cumplen esto?",
+        "difficulty": 1400,
+        "topic": "Teoría de números",
+        "subtopic": "MCD y MCM",
+        "options": [
+            "$4$",
+            "$8$",
+            "$2$",
+            "$1$"
+        ],
+        "correct_option": "$4$"
+    },
+    {
+        "id": "OLI11-PR-55610a6e91",
+        "content": "¿Cuál es el menor entero positivo que deja resto $1$ al dividirlo por $2$, $3$, $4$, $5$ y $6$, y es múltiplo de $7$?",
+        "difficulty": 1300,
+        "topic": "Teoría de números",
+        "subtopic": "MCD y MCM",
+        "options": [
+            "$301$",
+            "$61$",
+            "$721$",
+            "$121$"
+        ],
+        "correct_option": "$301$"
+    },
+    {
+        "id": "OLI11-PR-078f1ebb61",
+        "content": "¿Cuántos pares ordenados $(a,b)$ de enteros positivos tienen $\\operatorname{MCM}(a,b)=72$?",
+        "difficulty": 1550,
+        "topic": "Teoría de números",
+        "subtopic": "MCD y MCM",
+        "options": [
+            "$35$",
+            "$12$",
+            "$18$",
+            "$144$"
+        ],
+        "correct_option": "$35$"
+    },
+    {
+        "id": "OLI11-PR-2accd3d4e9",
+        "content": "Para numerar las páginas de un libro, desde la $1$, se usaron $1500$ cifras. ¿Cuántas páginas tiene?",
+        "difficulty": 1150,
+        "topic": "Teoría de números",
+        "subtopic": "cifras y sistemas de numeración",
+        "options": [
+            "$536$",
+            "$500$",
+            "$437$",
+            "$537$"
+        ],
+        "correct_option": "$536$"
+    },
+    {
+        "id": "OLI11-PR-1bae4884be",
+        "content": "¿Cuál es la primera cifra (la de la izquierda) del menor entero positivo cuyas cifras suman $2027$?",
+        "difficulty": 1300,
+        "topic": "Teoría de números",
+        "subtopic": "cifras y sistemas de numeración",
+        "options": [
+            "$2$",
+            "$9$",
+            "$1$",
+            "$5$"
+        ],
+        "correct_option": "$2$"
+    },
+    {
+        "id": "OLI11-PR-30c9d1ab1f",
+        "content": "¿Cuántos enteros positivos cumplen que, al borrar su última cifra, el número que queda es $\\frac{1}{13}$ del original?",
+        "difficulty": 1350,
+        "topic": "Teoría de números",
+        "subtopic": "cifras y sistemas de numeración",
+        "options": [
+            "$3$",
+            "$1$",
+            "$4$",
+            "$9$"
+        ],
+        "correct_option": "$3$"
+    },
+    {
+        "id": "OLI11-PR-e0a1079ee2",
+        "content": "$N$ es el mayor número de seis cifras cuyas cifras tienen producto $240$. ¿Cuál es la suma de las cifras de $N$?",
+        "difficulty": 1300,
+        "topic": "Teoría de números",
+        "subtopic": "cifras y sistemas de numeración",
+        "options": [
+            "$22$",
+            "$20$",
+            "$19$",
+            "$18$"
+        ],
+        "correct_option": "$22$"
+    },
+    {
+        "id": "OLI11-PR-d86f4d4614",
+        "content": "¿Cuántos pares de enteros positivos $(x,y)$ cumplen $3x+5y=301$?",
+        "difficulty": 1300,
+        "topic": "Teoría de números",
+        "subtopic": "ecuaciones en enteros",
+        "options": [
+            "$20$",
+            "$60$",
+            "$100$",
+            "$19$"
+        ],
+        "correct_option": "$20$"
+    },
+    {
+        "id": "OLI11-PR-4183bca508",
+        "content": "Hoy, el producto de las edades (números enteros) de un padre y su hijo es $533$. ¿Cuál es la diferencia entre sus edades?",
+        "difficulty": 1150,
+        "topic": "Teoría de números",
+        "subtopic": "ecuaciones en enteros",
+        "options": [
+            "$28$",
+            "$532$",
+            "$54$",
+            "$41$"
+        ],
+        "correct_option": "$28$"
+    },
+    {
+        "id": "OLI11-PR-e2a4f597d7",
+        "content": "La suma de los cuadrados de tres enteros positivos consecutivos es $1202$. ¿Cuál es el mayor de los tres?",
+        "difficulty": 1050,
+        "topic": "Teoría de números",
+        "subtopic": "ecuaciones en enteros",
+        "options": [
+            "$21$",
+            "$20$",
+            "$19$",
+            "$35$"
+        ],
+        "correct_option": "$21$"
+    },
+    {
+        "id": "OLI11-PR-b49a4dd8d7",
+        "content": "Sean $m$ y $n$ enteros con $0<m<n$, $P=(m,n)$, $Q=(n,m)$ y $O=(0,0)$. ¿Para cuántos pares $(m,n)$ el triángulo $OPQ$ tiene área $2028$?",
+        "difficulty": 1650,
+        "topic": "Teoría de números",
+        "subtopic": "ecuaciones en enteros",
+        "options": [
+            "$6$",
+            "$12$",
+            "$0$",
+            "$3$"
+        ],
+        "correct_option": "$6$"
     }
 ]
