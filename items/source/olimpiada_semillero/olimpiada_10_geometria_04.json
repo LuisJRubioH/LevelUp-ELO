@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Un círculo de radio $9$ cm se divide en coronas con varias circunferencias concéntricas. La menor tiene radio $3$ cm y cada corona entre dos circunferencias seguidas tiene la misma área que el círculo menor. ¿Cuántas coronas hay?",
+      "options": [
+        "$8$",
+        "$9$",
+        "$2$",
+        "$26$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 1450,
+      "distractores": {
+        "$9$": "Cuenta las circunferencias en lugar de las coronas",
+        "$2$": "Supone que los radios crecen de 3 en 3",
+        "$26$": "Divide la diferencia de áreas entre 3"
+      },
+      "solucion": "El círculo menor tiene área $9\\pi$. Después de $k$ coronas el área encerrada es $9\\pi(k+1)$. El círculo grande tiene área $81\\pi=9\\pi\\cdot9$, así que $k+1=9$ y hay $8$ coronas.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 4.º de ESO, problema 17"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Un cuadrado y un octágono regular están inscritos en la misma circunferencia, y los vértices del cuadrado son vértices alternos del octágono. ¿Cuál es el cociente entre el área del cuadrado y la del octágono?",
+      "options": [
+        "$\\frac{\\sqrt2}2$",
+        "$\\frac12$",
+        "$\\frac{\\sqrt3}2$",
+        "$\\frac34$"
+      ],
+      "correct_option": "$\\frac{\\sqrt2}2$",
+      "difficulty": 1400,
+      "distractores": {
+        "$\\frac12$": "Supone que el octágono duplica al cuadrado",
+        "$\\frac{\\sqrt3}2$": "Usa el seno de 60 grados",
+        "$\\frac34$": "Cuenta solo cuatro triángulos del octágono"
+      },
+      "solucion": "Con radio $r$, el octágono se parte en $8$ triángulos con ángulo central de $45^\\circ$: su área es $8\\cdot\\frac12r^2\\operatorname{sen}45^\\circ=2\\sqrt2\\,r^2$. El cuadrado tiene diagonal $2r$ y área $2r^2$. El cociente es $\\frac{2}{2\\sqrt2}=\\frac{\\sqrt2}2$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 4.º de ESO, problema 18"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "El rectángulo $ABCD$ tiene $AB=12$ cm y $AD=4$ cm. Un segmento $EF$ paralelo a $AD$, con $E$ en $AB$ y $F$ en $CD$, lo parte en los rectángulos $AEFD$ y $EBCF$. ¿Cuánto debe medir $AE$ para que el área de $AEFD$ sea el $25\\%$ del área de $EBCF$?",
+      "options": [
+        "$2{,}4$ cm",
+        "$3$ cm",
+        "$4$ cm",
+        "$9{,}6$ cm"
+      ],
+      "correct_option": "$2{,}4$ cm",
+      "difficulty": 1200,
+      "distractores": {
+        "$3$ cm": "Toma el 25 % de todo el rectángulo",
+        "$4$ cm": "Hace AEFD la tercera parte de ABCD",
+        "$9{,}6$ cm": "Da la longitud de EB"
+      },
+      "solucion": "Con $AE=x$, las áreas son $4x$ y $4(12-x)$. La condición $4x=\\frac14\\cdot4(12-x)$ da $4x=12-x$, así que $x=2{,}4$ cm.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 4.º de ESO, problema 7"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "En una circunferencia de centro $O$ y radio $12$ se dibuja un cuadrado $OPQR$ con el vértice $Q$ sobre la circunferencia. ¿Cuál es el área del triángulo $PQR$?",
+      "options": [
+        "$36$",
+        "$72$",
+        "$144$",
+        "$18$"
+      ],
+      "correct_option": "$36$",
+      "difficulty": 1400,
+      "distractores": {
+        "$72$": "Da el área del cuadrado completo",
+        "$144$": "Toma el radio como lado del cuadrado",
+        "$18$": "Divide el área del cuadrado entre cuatro"
+      },
+      "solucion": "La diagonal $OQ$ del cuadrado es un radio, así que mide $12$ y el área del cuadrado es $\\frac{12^2}2=72$. La diagonal $PR$ parte el cuadrado en dos triángulos iguales, y $PQR$ tiene área $36$.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 1.º de Bachillerato, problema 10"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Un ejército rodea una ciudad de muralla circular. Se ubica a $4$ km de la muralla, formando un círculo cuya circunferencia mide $20\\pi$ km. ¿Cuánto mide la circunferencia de la muralla?",
+      "options": [
+        "$12\\pi$ km",
+        "$16\\pi$ km",
+        "$6\\pi$ km",
+        "$20\\pi-8$ km"
+      ],
+      "correct_option": "$12\\pi$ km",
+      "difficulty": 1100,
+      "distractores": {
+        "$16\\pi$ km": "Resta 4 a la circunferencia",
+        "$6\\pi$ km": "Da el radio por pi",
+        "$20\\pi-8$ km": "Resta el doble de 4 a la circunferencia"
+      },
+      "solucion": "El círculo del ejército tiene radio $10$ km, porque $2\\pi r=20\\pi$. La muralla tiene radio $10-4=6$ km, y su circunferencia mide $2\\pi\\cdot6=12\\pi$ km.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 4.º de ESO, problema 6"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "En el triángulo equilátero $PQR$, $S$ es el punto medio de $PR$. Por el punto $T$ de $QS$ con $QT=\\frac13QS$ se traza una recta paralela a $PR$. ¿Qué fracción del área del triángulo queda debajo de esa recta?",
+      "options": [
+        "$\\frac89$",
+        "$\\frac23$",
+        "$\\frac19$",
+        "$\\frac34$"
+      ],
+      "correct_option": "$\\frac89$",
+      "difficulty": 1250,
+      "distractores": {
+        "$\\frac23$": "Usa la razón de longitudes y no la de áreas",
+        "$\\frac19$": "Da la parte de arriba de la recta",
+        "$\\frac34$": "Traza la paralela por el punto medio de QS"
+      },
+      "solucion": "La recta corta un triángulo pequeño semejante a $PQR$, con razón $\\frac{QT}{QS}=\\frac13$. Su área es $\\left(\\frac13\\right)^2=\\frac19$ del total. Debajo queda $1-\\frac19=\\frac89$.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 1.º de Bachillerato, problema 5"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "El triángulo $ABC$ tiene área $84$. $I$ es el punto medio de $BC$ y $J$ está en $AC$ con $AJ=\\frac13AC$. Si $L$ es el punto donde se cortan $AI$ y $BJ$, ¿cuál es el área del triángulo $ALJ$?",
+      "options": [
+        "$7$",
+        "$14$",
+        "$28$",
+        "$21$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1500,
+      "distractores": {
+        "$14$": "Toma L en el punto medio de BJ",
+        "$28$": "Da el área del triángulo ABJ",
+        "$21$": "Usa la mitad de AI sin la tercera parte de AC"
+      },
+      "solucion": "Por el teorema de Menelaus en el triángulo $AIC$ con la recta $BJ$: $\\frac{AJ}{JC}\\cdot\\frac{CB}{BI}\\cdot\\frac{IL}{LA}=1$, o sea $\\frac12\\cdot2\\cdot\\frac{IL}{LA}=1$, así que $L$ es el punto medio de $AI$. El triángulo $AIC$ tiene área $42$, y $ALJ$ ocupa $\\frac12\\cdot\\frac13$ de él: $7$.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 1.º de Bachillerato, problema 29"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "En un círculo de cartón se dibuja el cuadrado más grande posible, y dentro de ese cuadrado se recorta el círculo más grande posible. ¿Qué fracción del círculo inicial queda fuera del círculo recortado?",
+      "options": [
+        "$\\frac12$",
+        "$\\frac34$",
+        "$\\frac14$",
+        "$1-\\frac{\\pi}4$"
+      ],
+      "correct_option": "$\\frac12$",
+      "difficulty": 1300,
+      "distractores": {
+        "$\\frac34$": "Es la respuesta con un triángulo equilátero",
+        "$\\frac14$": "Toma la razón de los radios al cuadrado dos veces",
+        "$1-\\frac{\\pi}4$": "Calcula lo que sobra del cuadrado"
+      },
+      "solucion": "Si el radio inicial es $R$, el cuadrado inscrito tiene diagonal $2R$ y lado $R\\sqrt2$. El círculo inscrito en él tiene radio $\\frac{R\\sqrt2}2$, y su área es $\\frac12$ de la del círculo inicial. Sobra $\\frac12$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 4.º de ESO, problema 23"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Dos triángulos semejantes tienen áreas $18$ y $50$. Si un lado del pequeño mide $6$, ¿cuánto mide el lado correspondiente del grande?",
+      "options": [
+        "$10$",
+        "$\\frac{50}3$",
+        "$38$",
+        "$8$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 1150,
+      "distractores": {
+        "$\\frac{50}3$": "Usa la razón de las áreas como razón de lados",
+        "$38$": "Suma la diferencia de las áreas al lado",
+        "$8$": "Suma 2 al lado sin calcular la razón"
+      },
+      "solucion": "La razón de áreas es $\\frac{50}{18}=\\frac{25}9$, y la razón de lados es su raíz, $\\frac53$. El lado correspondiente mide $6\\cdot\\frac53=10$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Tres rectas paralelas cortan a dos rectas transversales. En la primera transversal determinan segmentos de $4$ y $6$ cm. En la segunda, el primer segmento mide $10$ cm. ¿Cuánto mide el segundo?",
+      "options": [
+        "$15$ cm",
+        "$12$ cm",
+        "$\\frac{20}3$ cm",
+        "$25$ cm"
+      ],
+      "correct_option": "$15$ cm",
+      "difficulty": 1150,
+      "distractores": {
+        "$12$ cm": "Suma a 10 la diferencia de 6 y 4",
+        "$\\frac{20}3$ cm": "Invierte la proporción entre segmentos",
+        "$25$ cm": "Multiplica 10 por la suma de 4 y 6 entre 4"
+      },
+      "solucion": "Por el teorema de Tales, los segmentos son proporcionales: $\\frac46=\\frac{10}x$. Entonces $x=\\frac{60}4=15$ cm.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "En una circunferencia, el arco $AB$ que no contiene otros puntos marcados mide $100^\\circ$. ¿Qué ángulo forma la cuerda $AB$ con la recta tangente en $A$, del lado de ese arco?",
+      "options": [
+        "$50^\\circ$",
+        "$100^\\circ$",
+        "$40^\\circ$",
+        "$80^\\circ$"
+      ],
+      "correct_option": "$50^\\circ$",
+      "difficulty": 1250,
+      "distractores": {
+        "$100^\\circ$": "Iguala el ángulo al arco",
+        "$40^\\circ$": "Resta el arco de 90 grados",
+        "$80^\\circ$": "Da el suplemento del arco"
+      },
+      "solucion": "El ángulo entre una tangente y una cuerda por el punto de tangencia mide la mitad del arco que abarca: $\\frac{100^\\circ}2=50^\\circ$, igual que un ángulo inscrito sobre ese arco.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "En una circunferencia de radio $13$, una cuerda está a distancia $5$ del centro. ¿Cuánto mide la cuerda?",
+      "options": [
+        "$24$",
+        "$12$",
+        "$16$",
+        "$26$"
+      ],
+      "correct_option": "$24$",
+      "difficulty": 1100,
+      "distractores": {
+        "$12$": "Da solo la mitad de la cuerda",
+        "$16$": "Resta 5 de 13 y duplica",
+        "$26$": "Toma la cuerda igual al diámetro"
+      },
+      "solucion": "La perpendicular desde el centro corta la cuerda en su punto medio y forma un triángulo rectángulo de hipotenusa $13$ y cateto $5$. La mitad de la cuerda mide $\\sqrt{169-25}=12$, así que la cuerda mide $24$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Dos cuerdas $AB$ y $CD$ de una circunferencia se cortan en un punto $P$ interior. Si $AP=4$, $PB=9$ y $CP=3$, ¿cuánto mide $PD$?",
+      "options": [
+        "$12$",
+        "$\\frac43$",
+        "$10$",
+        "$27$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 1400,
+      "distractores": {
+        "$\\frac43$": "Divide AP entre CP",
+        "$10$": "Suma las diferencias de los segmentos",
+        "$27$": "Multiplica PB por CP"
+      },
+      "solucion": "Por la potencia del punto, los productos de los segmentos de cada cuerda son iguales: $AP\\cdot PB=CP\\cdot PD$. Entonces $36=3\\cdot PD$ y $PD=12$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Un triángulo está inscrito en una circunferencia de radio $5$ y uno de sus lados es un diámetro. Si otro lado mide $6$, ¿cuál es el área del triángulo?",
+      "options": [
+        "$24$",
+        "$30$",
+        "$48$",
+        "$15$"
+      ],
+      "correct_option": "$24$",
+      "difficulty": 1400,
+      "distractores": {
+        "$30$": "Multiplica 6 por 5",
+        "$48$": "Olvida dividir entre dos",
+        "$15$": "Toma el radio como altura sobre el lado 6"
+      },
+      "solucion": "Un triángulo inscrito con un lado igual al diámetro es rectángulo, con el ángulo recto opuesto a ese lado. La hipotenusa mide $10$ y un cateto $6$, así que el otro mide $8$. El área es $\\frac{6\\cdot8}2=24$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Dos cuerdas de una circunferencia se cortan en un punto interior. Los arcos que abarca uno de los ángulos formados y su opuesto por el vértice miden $100^\\circ$ y $40^\\circ$. ¿Cuánto mide ese ángulo?",
+      "options": [
+        "$70^\\circ$",
+        "$30^\\circ$",
+        "$140^\\circ$",
+        "$50^\\circ$"
+      ],
+      "correct_option": "$70^\\circ$",
+      "difficulty": 1450,
+      "distractores": {
+        "$30^\\circ$": "Toma la semidiferencia de los arcos",
+        "$140^\\circ$": "Suma los arcos sin dividir",
+        "$50^\\circ$": "Usa solo la mitad del arco mayor"
+      },
+      "solucion": "Un ángulo formado por dos cuerdas que se cortan dentro de la circunferencia mide la semisuma de los arcos que abarcan él y su opuesto: $\\frac{100^\\circ+40^\\circ}2=70^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Desde un vértice de un paralelogramo de lados $10$ y $14$ cm se trazan las perpendiculares a los dos lados opuestos. El ángulo agudo entre esas perpendiculares mide $30^\\circ$. ¿Cuál es el área del paralelogramo?",
+      "options": [
+        "$70$ cm$^2$",
+        "$140$ cm$^2$",
+        "$70\\sqrt3$ cm$^2$",
+        "$35$ cm$^2$"
+      ],
+      "correct_option": "$70$ cm$^2$",
+      "difficulty": 1450,
+      "distractores": {
+        "$140$ cm$^2$": "Multiplica los lados sin el seno del ángulo",
+        "$70\\sqrt3$ cm$^2$": "Usa el seno de 60 grados",
+        "$35$ cm$^2$": "Calcula el área de la mitad"
+      },
+      "solucion": "En el cuadrilátero que forman las dos perpendiculares con los lados opuestos hay dos ángulos rectos, así que el ángulo entre las perpendiculares es igual al ángulo agudo del paralelogramo, $30^\\circ$. El área es $10\\cdot14\\cdot\\operatorname{sen}30^\\circ=70$ cm$^2$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 4.º de ESO, problema 22"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Cuando el sol está a $60^\\circ$ sobre el horizonte, un árbol proyecta una sombra de $12$ m sobre suelo plano. ¿Cuánto mide el árbol?",
+      "options": [
+        "$12\\sqrt3$ m",
+        "$4\\sqrt3$ m",
+        "$6$ m",
+        "$24$ m"
+      ],
+      "correct_option": "$12\\sqrt3$ m",
+      "difficulty": 1250,
+      "distractores": {
+        "$4\\sqrt3$ m": "Usa la tangente de 30 grados",
+        "$6$ m": "Usa el coseno de 60 grados",
+        "$24$ m": "Divide la sombra entre el coseno"
+      },
+      "solucion": "El árbol, la sombra y el rayo de sol forman un triángulo rectángulo con ángulo de $60^\\circ$ junto a la sombra. Entonces $\\tan60^\\circ=\\frac h{12}$ y $h=12\\sqrt3$ m.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "En un triángulo rectángulo, el seno de uno de los ángulos agudos es $\\frac35$ y la hipotenusa mide $20$. ¿Cuál es el perímetro del triángulo?",
+      "options": [
+        "$48$",
+        "$40$",
+        "$32$",
+        "$24$"
+      ],
+      "correct_option": "$48$",
+      "difficulty": 1250,
+      "distractores": {
+        "$40$": "Usa 8 y 12 como catetos",
+        "$32$": "Olvida sumar la hipotenusa",
+        "$24$": "Usa un triángulo de hipotenusa 10"
+      },
+      "solucion": "El cateto opuesto mide $20\\cdot\\frac35=12$ y el otro cateto $\\sqrt{400-144}=16$. El perímetro es $12+16+20=48$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Una rampa forma un ángulo de $30^\\circ$ con el suelo y sube $1{,}5$ m de altura. ¿Cuánto mide la rampa?",
+      "options": [
+        "$3$ m",
+        "$0{,}75$ m",
+        "$1{,}5\\sqrt3$ m",
+        "$\\sqrt3$ m"
+      ],
+      "correct_option": "$3$ m",
+      "difficulty": 1100,
+      "distractores": {
+        "$0{,}75$ m": "Multiplica la altura por el seno",
+        "$1{,}5\\sqrt3$ m": "Usa la tangente en lugar del seno",
+        "$\\sqrt3$ m": "Usa el coseno de 30 grados"
+      },
+      "solucion": "La altura es el cateto opuesto y la rampa la hipotenusa: $\\operatorname{sen}30^\\circ=\\frac{1{,}5}L$, así que $L=\\frac{1{,}5}{0{,}5}=3$ m.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Un triángulo isósceles tiene los dos lados iguales de $10$ cm y el ángulo entre ellos de $120^\\circ$. ¿Cuánto mide el tercer lado?",
+      "options": [
+        "$10\\sqrt3$ cm",
+        "$10$ cm",
+        "$20$ cm",
+        "$10\\sqrt2$ cm"
+      ],
+      "correct_option": "$10\\sqrt3$ cm",
+      "difficulty": 1400,
+      "distractores": {
+        "$10$ cm": "Supone que el triángulo es equilátero",
+        "$20$ cm": "Suma los dos lados iguales",
+        "$10\\sqrt2$ cm": "Usa el coseno de 90 grados"
+      },
+      "solucion": "La altura sobre el tercer lado lo parte en dos triángulos rectángulos con ángulo de $60^\\circ$ en el vértice. Cada mitad mide $10\\cdot\\operatorname{sen}60^\\circ=5\\sqrt3$, así que el tercer lado mide $10\\sqrt3$ cm.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "El punto medio del segmento $AB$ es $(3,-1)$ y $A=(-1,4)$. ¿Cuáles son las coordenadas de $B$?",
+      "options": [
+        "$(7,-6)$",
+        "$(1,\\frac32)$",
+        "$(4,-5)$",
+        "$(-5,9)$"
+      ],
+      "correct_option": "$(7,-6)$",
+      "difficulty": 1100,
+      "distractores": {
+        "$(1,\\frac32)$": "Calcula el punto medio entre A y el punto dado",
+        "$(4,-5)$": "Resta A del punto medio",
+        "$(-5,9)$": "Refleja el punto medio respecto de A"
+      },
+      "solucion": "Si $B=(x,y)$, entonces $\\frac{-1+x}2=3$ y $\\frac{4+y}2=-1$. Así $x=7$ y $y=-6$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "Una recta pasa por los puntos $(1,2)$ y $(3,8)$. ¿En qué punto corta al eje $y$?",
+      "options": [
+        "$(0,-1)$",
+        "$(0,2)$",
+        "$(0,1)$",
+        "$(0,3)$"
+      ],
+      "correct_option": "$(0,-1)$",
+      "difficulty": 1150,
+      "distractores": {
+        "$(0,2)$": "Toma la ordenada del primer punto",
+        "$(0,1)$": "Comete un error de signo al despejar",
+        "$(0,3)$": "Da la pendiente como corte"
+      },
+      "solucion": "La pendiente es $\\frac{8-2}{3-1}=3$. La recta es $y-2=3(x-1)$, o sea $y=3x-1$. Con $x=0$ queda $y=-1$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "¿Cuál es la ecuación de la circunferencia con centro $(2,-1)$ que pasa por el punto $(5,3)$?",
+      "options": [
+        "$(x-2)^2+(y+1)^2=25$",
+        "$(x-2)^2+(y+1)^2=5$",
+        "$(x+2)^2+(y-1)^2=25$",
+        "$(x-2)^2+(y+1)^2=7$"
+      ],
+      "correct_option": "$(x-2)^2+(y+1)^2=25$",
+      "difficulty": 1300,
+      "distractores": {
+        "$(x-2)^2+(y+1)^2=5$": "Iguala al radio y no a su cuadrado",
+        "$(x+2)^2+(y-1)^2=25$": "Cambia los signos del centro",
+        "$(x-2)^2+(y+1)^2=7$": "Suma las diferencias de coordenadas"
+      },
+      "solucion": "El radio es la distancia del centro al punto: $\\sqrt{(5-2)^2+(3+1)^2}=\\sqrt{9+16}=5$. La ecuación es $(x-2)^2+(y+1)^2=25$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "¿Cuál es el área del triángulo que forma la recta $3x+4y=24$ con los dos ejes de coordenadas?",
+      "options": [
+        "$24$",
+        "$48$",
+        "$10$",
+        "$12$"
+      ],
+      "correct_option": "$24$",
+      "difficulty": 1150,
+      "distractores": {
+        "$48$": "Olvida dividir entre dos",
+        "$10$": "Da la longitud del lado sobre la recta",
+        "$12$": "Divide el producto de los cortes entre cuatro"
+      },
+      "solucion": "La recta corta al eje $x$ en $(8,0)$ y al eje $y$ en $(0,6)$. El triángulo es rectángulo con catetos $8$ y $6$, y su área es $\\frac{8\\cdot6}2=24$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "Las rectas $2x+y=7$ y $x-y=2$ se cortan en el punto $P$. ¿A qué distancia del origen está $P$?",
+      "options": [
+        "$\\sqrt{10}$",
+        "$4$",
+        "$10$",
+        "$\\sqrt{13}$"
+      ],
+      "correct_option": "$\\sqrt{10}$",
+      "difficulty": 1400,
+      "distractores": {
+        "$4$": "Suma las coordenadas del punto",
+        "$10$": "Olvida sacar la raíz",
+        "$\\sqrt{13}$": "Usa el punto 3, 2 como intersección"
+      },
+      "solucion": "Sumando las ecuaciones, $3x=9$, así que $x=3$ e $y=1$. La distancia al origen es $\\sqrt{3^2+1^2}=\\sqrt{10}$.",
+      "fuente": "propia"
+    }
+  ]
+}

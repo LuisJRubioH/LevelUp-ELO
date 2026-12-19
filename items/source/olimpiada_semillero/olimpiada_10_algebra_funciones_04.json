@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "En una clase de $41$ estudiantes, todos dicen que su materia favorita es Informática o Educación Física, y $5$ dicen las dos. Los que prefieren solo Informática son el doble de los que prefieren solo Educación Física. ¿Cuántos estudiantes prefieren Informática?",
+      "options": [
+        "$29$",
+        "$24$",
+        "$27$",
+        "$12$"
+      ],
+      "correct_option": "$29$",
+      "difficulty": 1250,
+      "distractores": {
+        "$24$": "Olvida a los que prefieren las dos materias",
+        "$27$": "Reparte los 41 sin descontar a los que dicen las dos",
+        "$12$": "Da los que prefieren solo Educación Física"
+      },
+      "solucion": "Si $x$ prefieren solo Educación Física, $2x$ prefieren solo Informática, y $x+2x+5=41$. Entonces $x=12$. Prefieren Informática $24$ solo esa y $5$ las dos: $29$.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 1.º de Bachillerato, problema 7"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Un examen tiene $36$ preguntas de verdadero o falso y Ruth las contestó todas. Tiene un $25\\%$ más de respuestas correctas que de incorrectas. ¿Cuántas acertó?",
+      "options": [
+        "$20$",
+        "$16$",
+        "$27$",
+        "$25$"
+      ],
+      "correct_option": "$20$",
+      "difficulty": 1150,
+      "distractores": {
+        "$16$": "Da las respuestas incorrectas",
+        "$27$": "Toma el 75 % de las preguntas",
+        "$25$": "Confunde el porcentaje con el número de aciertos"
+      },
+      "solucion": "Con $i$ incorrectas, las correctas son $1{,}25i$, y $i+1{,}25i=36$, o sea $2{,}25i=36$. Entonces $i=16$ y Ruth acertó $36-16=20$.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 1.º de Bachillerato, problema 3"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Un alambre de $76$ m se corta en tres trozos, y cada trozo mide un $50\\%$ más que el anterior. ¿Cuánto mide el trozo más largo?",
+      "options": [
+        "$36$ m",
+        "$16$ m",
+        "$24$ m",
+        "$38$ m"
+      ],
+      "correct_option": "$36$ m",
+      "difficulty": 1250,
+      "distractores": {
+        "$16$ m": "Da el trozo más corto",
+        "$24$ m": "Da el trozo del medio",
+        "$38$ m": "Toma la mitad del alambre"
+      },
+      "solucion": "Si el primero mide $x$, los otros miden $1{,}5x$ y $2{,}25x$. Entonces $4{,}75x=76$ y $x=16$. El más largo mide $2{,}25\\cdot16=36$ m.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 1.º de Bachillerato, problema 13"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "En dos entrenamientos, Pablo tira a gol $23$ veces en total. En el primero anota el $40\\%$ de sus tiros y en el segundo el $75\\%$. ¿Cuántos goles anota en el segundo entrenamiento?",
+      "options": [
+        "$6$",
+        "$8$",
+        "$9$",
+        "$15$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1400,
+      "distractores": {
+        "$8$": "Da los tiros del segundo entrenamiento",
+        "$9$": "Supone 12 tiros en el segundo entrenamiento",
+        "$15$": "Da los tiros del primer entrenamiento"
+      },
+      "solucion": "Para que el $40\\%$ sea entero, los tiros del primero son múltiplo de $5$; para que el $75\\%$ lo sea, los del segundo son múltiplo de $4$. La única forma de sumar $23$ es $15+8$. En el segundo anota $0{,}75\\cdot8=6$.",
+      "fuente": "adaptada de Canguro Matemático México 2025, nivel Junior, problema 8"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Tras $30$ lanzamientos, Jana había encestado el $60\\%$. Diez lanzamientos después, su porcentaje subió al $65\\%$. ¿Cuántos de esos últimos diez encestó?",
+      "options": [
+        "$8$",
+        "$5$",
+        "$26$",
+        "$6$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 1150,
+      "distractores": {
+        "$5$": "Resta los porcentajes y aplica la diferencia a 10",
+        "$26$": "Da el total de encestes al final",
+        "$6$": "Aplica el 60 % a los últimos diez"
+      },
+      "solucion": "Al principio encestó $0{,}6\\cdot30=18$. Al final lleva $0{,}65\\cdot40=26$. De los últimos diez encestó $26-18=8$.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 4.º de ESO, problema 9"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Después de $300$ partidas de ajedrez gané exactamente el $48\\%$. ¿Cuántas partidas más tengo que jugar como mínimo para llegar a ganar el $50\\%$?",
+      "options": [
+        "$12$",
+        "$6$",
+        "$300$",
+        "$24$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 1400,
+      "distractores": {
+        "$6$": "Cuenta solo las victorias que faltan sobre 300",
+        "$300$": "Cree que debe jugar otras tantas",
+        "$24$": "Supone que pierde la mitad de las nuevas"
+      },
+      "solucion": "Llevo $144$ victorias. Si juego $x$ más y las gano todas, necesito $\\frac{144+x}{300+x}\\ge\\frac12$, o sea $288+2x\\ge300+x$. Entonces $x\\ge12$.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 1.º de Bachillerato, problema 10"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "¿Cuántos enteros $x$ cumplen $x^2-10|x|+21<0$?",
+      "options": [
+        "$6$",
+        "$3$",
+        "$8$",
+        "$4$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1400,
+      "distractores": {
+        "$3$": "Solo cuenta los valores positivos",
+        "$8$": "Incluye los extremos 3 y 7 con signo",
+        "$4$": "Toma solo el intervalo entre 3 y 7 sin los negativos y con un extremo"
+      },
+      "solucion": "Con $t=|x|$ queda $t^2-10t+21<0$, o sea $(t-3)(t-7)<0$, que se cumple para $3<t<7$. Entonces $|x|$ vale $4$, $5$ o $6$, y $x$ puede ser $\\pm4,\\pm5,\\pm6$: seis enteros.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "¿Cuántos enteros positivos $n$ cumplen $n^2<5n+24$?",
+      "options": [
+        "$7$",
+        "$8$",
+        "$10$",
+        "$5$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1250,
+      "distractores": {
+        "$8$": "Incluye n igual a 8, donde hay igualdad",
+        "$10$": "Cuenta también los negativos mayores que menos 3",
+        "$5$": "Prueba solo hasta n igual a 5"
+      },
+      "solucion": "La desigualdad es $n^2-5n-24<0$, o sea $(n-8)(n+3)<0$, que se cumple para $-3<n<8$. Los enteros positivos son del $1$ al $7$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Los números positivos $x$ y $y$ cumplen $x+2y=12$. ¿Cuál es el mayor valor posible de $xy$?",
+      "options": [
+        "$18$",
+        "$36$",
+        "$24$",
+        "$16$"
+      ],
+      "correct_option": "$18$",
+      "difficulty": 1400,
+      "distractores": {
+        "$36$": "Usa x igual a y igual a 6",
+        "$24$": "Toma y igual a 2 sin optimizar",
+        "$16$": "Prueba solo con x igual a 8"
+      },
+      "solucion": "Como $xy=\\frac12\\cdot x\\cdot2y$ y la suma $x+2y=12$ es fija, el producto $x\\cdot2y$ es máximo cuando $x=2y=6$: vale $36$. Entonces $xy=18$, con $x=6$, $y=3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Si $2\\le x\\le5$ y $-3\\le y\\le1$, ¿cuál es el mayor valor posible de $x-y$?",
+      "options": [
+        "$8$",
+        "$4$",
+        "$6$",
+        "$5$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 1250,
+      "distractores": {
+        "$4$": "Resta el mayor valor de y",
+        "$6$": "Suma los máximos de x y de y",
+        "$5$": "Toma solo el mayor valor de x"
+      },
+      "solucion": "Para que $x-y$ sea lo más grande posible se toma $x$ máximo y $y$ mínimo: $5-(-3)=8$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Para enteros positivos se define $n\\star m=(n-1)(n-2)\\cdots(n-m)$, el producto de $m$ factores. Si $10\\star x=3\\,024$, ¿cuánto vale $x$?",
+      "options": [
+        "$4$",
+        "$5$",
+        "$3$",
+        "$6$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1250,
+      "distractores": {
+        "$5$": "Cuenta también el factor 10",
+        "$3$": "Para en 9 por 8 por 7",
+        "$6$": "Toma el último factor como respuesta"
+      },
+      "solucion": "Los factores son $9,8,7,\\dots$: $9\\cdot8=72$, $72\\cdot7=504$, $504\\cdot6=3\\,024$. Se usaron $4$ factores, así que $x=4$.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 4.º de ESO, problema 19"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "La función $f(x)=ax+2$, con $a>0$, cumple $f(f(1))=26$. ¿Cuánto vale $a$?",
+      "options": [
+        "$4$",
+        "$6$",
+        "$8$",
+        "$12$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1300,
+      "distractores": {
+        "$6$": "Toma la otra raíz con signo cambiado",
+        "$8$": "Resuelve f de 1 igual a 26 sin componer",
+        "$12$": "Divide 24 entre 2"
+      },
+      "solucion": "$f(1)=a+2$, y $f(a+2)=a(a+2)+2$. La condición $a^2+2a+2=26$ da $a^2+2a-24=0$, o sea $(a+6)(a-4)=0$. Como $a>0$, $a=4$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "¿Cuál es el mayor valor que toma $y=-x^2+6x-5$?",
+      "options": [
+        "$4$",
+        "$3$",
+        "$-5$",
+        "$9$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1150,
+      "distractores": {
+        "$3$": "Da la abscisa del vértice",
+        "$-5$": "Toma el valor en x igual a 0",
+        "$9$": "Olvida restar el término 5"
+      },
+      "solucion": "Completando el cuadrado: $y=-(x-3)^2+4$. Como $(x-3)^2\\ge0$, el mayor valor es $4$, con $x=3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "¿Cuál es la ecuación de la recta paralela a $y=3x+1$ que pasa por el punto $(2,-1)$?",
+      "options": [
+        "$y=3x-7$",
+        "$y=3x+1$",
+        "$y=-\\frac13x-\\frac13$",
+        "$y=3x+5$"
+      ],
+      "correct_option": "$y=3x-7$",
+      "difficulty": 1200,
+      "distractores": {
+        "$y=3x+1$": "Copia la recta dada",
+        "$y=-\\frac13x-\\frac13$": "Usa la pendiente perpendicular",
+        "$y=3x+5$": "Suma 6 en lugar de restarlo"
+      },
+      "solucion": "Una recta paralela tiene la misma pendiente: $y=3x+b$. Pasa por $(2,-1)$, así que $-1=6+b$ y $b=-7$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "¿Para qué valor positivo de $k$ la parábola $y=x^2+kx+9$ toca el eje $x$ en un solo punto?",
+      "options": [
+        "$6$",
+        "$3$",
+        "$36$",
+        "$18$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1400,
+      "distractores": {
+        "$3$": "Iguala k a la raíz de 9",
+        "$36$": "Da el cuadrado de k",
+        "$18$": "Iguala k al doble de 9"
+      },
+      "solucion": "Toca el eje en un solo punto cuando el discriminante es cero: $k^2-36=0$. Con $k>0$, $k=6$, y la parábola es $(x+3)^2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "¿Cuánto vale $(1-2)-(3-4)-(5-6)-\\dots-(2027-2028)$?",
+      "options": [
+        "$1\\,012$",
+        "$-1\\,014$",
+        "$1\\,014$",
+        "$1\\,013$"
+      ],
+      "correct_option": "$1\\,012$",
+      "difficulty": 1400,
+      "distractores": {
+        "$-1\\,014$": "Suma todos los paréntesis como menos 1",
+        "$1\\,014$": "Cambia también el signo del primer paréntesis",
+        "$1\\,013$": "Cuenta mal el número de paréntesis"
+      },
+      "solucion": "Hay $1\\,014$ paréntesis y cada uno vale $-1$. El primero suma $-1$ y los otros $1\\,013$ se restan, así que cada uno aporta $+1$. El total es $-1+1\\,013=1\\,012$.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 1.º de Bachillerato, problema 7"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Carlos y Pablo sacan caramelos de una caja por turnos: Carlos $1$, Pablo $2$, Carlos $3$, Pablo $4$, y así. Cuando no alcanzan para seguir, el que tiene el turno saca todos los que quedan. Al final Carlos tiene $230$ caramelos. ¿Cuántos había en la caja?",
+      "options": [
+        "$470$",
+        "$465$",
+        "$240$",
+        "$496$"
+      ],
+      "correct_option": "$470$",
+      "difficulty": 1450,
+      "distractores": {
+        "$465$": "Olvida el sobrante de 5 que sacó Carlos",
+        "$240$": "Da solo los caramelos de Pablo",
+        "$496$": "Supone que Carlos sacó completo el turno de 31"
+      },
+      "solucion": "Carlos saca los impares y $1+3+\\dots+(2k-1)=k^2$. El cuadrado más cercano por debajo de $230$ es $225$, con $k=15$, así que sacó de $1$ a $29$ y al final un sobrante de $5$. Pablo sacó $2+4+\\dots+30=240$. En total $230+240=470$.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 1.º de Bachillerato, problema 29"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Hay $41$ sobres numerados del $1$ al $41$, y cada uno tiene tantas tiras de papel como su número. ¿Cuántas tiras hay en total en los sobres de número par?",
+      "options": [
+        "$420$",
+        "$861$",
+        "$441$",
+        "$400$"
+      ],
+      "correct_option": "$420$",
+      "difficulty": 1050,
+      "distractores": {
+        "$861$": "Suma las tiras de todos los sobres",
+        "$441$": "Suma las de los sobres impares",
+        "$400$": "Suma solo hasta el sobre 38"
+      },
+      "solucion": "Los sobres pares son $2,4,\\dots,40$: $2(1+2+\\dots+20)=2\\cdot210=420$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 4.º de ESO, problema 20"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Un teleférico tiene $180$ asientos numerados en orden y separados por igual a lo largo del cable cerrado. ¿Qué número tiene el asiento que está justo en el lado opuesto al $150$?",
+      "options": [
+        "$60$",
+        "$30$",
+        "$90$",
+        "$240$"
+      ],
+      "correct_option": "$60$",
+      "difficulty": 1250,
+      "distractores": {
+        "$30$": "Resta 150 de 180",
+        "$90$": "Da la mitad del número de asientos",
+        "$240$": "Suma 90 sin dar la vuelta"
+      },
+      "solucion": "El asiento opuesto está a media vuelta, $90$ asientos de distancia. Como $150+90=240$ pasa de $180$, se resta una vuelta: $240-180=60$. También $150-90=60$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 4.º de ESO, problema 25"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "¿Cuál es la suma de los $20$ primeros términos de la progresión $3,7,11,15,\\dots$?",
+      "options": [
+        "$820$",
+        "$79$",
+        "$1\\,640$",
+        "$800$"
+      ],
+      "correct_option": "$820$",
+      "difficulty": 1250,
+      "distractores": {
+        "$79$": "Da el término número 20",
+        "$1\\,640$": "Olvida dividir entre dos",
+        "$800$": "Usa 77 como último término"
+      },
+      "solucion": "La diferencia es $4$ y el término $20$ es $3+19\\cdot4=79$. La suma es $\\frac{20(3+79)}2=820$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "El promedio de dos números positivos es un $25\\%$ menor que uno de ellos. ¿En qué porcentaje es el promedio mayor que el otro número?",
+      "options": [
+        "$50\\%$",
+        "$25\\%$",
+        "$33\\%$",
+        "$75\\%$"
+      ],
+      "correct_option": "$50\\%$",
+      "difficulty": 1450,
+      "distractores": {
+        "$25\\%$": "Supone que la diferencia es simétrica",
+        "$33\\%$": "Compara el otro número con el promedio",
+        "$75\\%$": "Toma el promedio como porcentaje"
+      },
+      "solucion": "Si el mayor es $a$, el promedio es $0{,}75a$, y como $\\frac{a+b}2=0{,}75a$, el otro es $b=0{,}5a$. El promedio es $\\frac{0{,}75}{0{,}5}=1{,}5$ veces $b$: un $50\\%$ mayor.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 4.º de ESO, problema 17"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "¿Cuánto vale $1\\,001^2-999^2$?",
+      "options": [
+        "$4\\,000$",
+        "$4$",
+        "$2\\,000$",
+        "$2$"
+      ],
+      "correct_option": "$4\\,000$",
+      "difficulty": 1100,
+      "distractores": {
+        "$4$": "Resta las bases y eleva al cuadrado",
+        "$2\\,000$": "Olvida multiplicar por la diferencia",
+        "$2$": "Solo resta las bases"
+      },
+      "solucion": "Por la diferencia de cuadrados, $1\\,001^2-999^2=(1\\,001-999)(1\\,001+999)=2\\cdot2\\,000=4\\,000$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "¿A qué es igual $\\frac{x^2-9}{x^2+x-6}$ para los valores de $x$ en que está definida?",
+      "options": [
+        "$\\frac{x-3}{x-2}$",
+        "$\\frac{x+3}{x-2}$",
+        "$\\frac{3}{2}$",
+        "$\\frac{x-3}{x+2}$"
+      ],
+      "correct_option": "$\\frac{x-3}{x-2}$",
+      "difficulty": 1400,
+      "distractores": {
+        "$\\frac{x+3}{x-2}$": "Cancela el factor equivocado",
+        "$\\frac{3}{2}$": "Cancela los términos x al cuadrado",
+        "$\\frac{x-3}{x+2}$": "Factoriza mal el denominador"
+      },
+      "solucion": "El numerador es $(x-3)(x+3)$ y el denominador $(x+3)(x-2)$. Cancelando $x+3$ queda $\\frac{x-3}{x-2}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "¿Cuánto vale $\\frac{2^{10}+2^{10}+2^{10}+2^{10}}{4^5}$?",
+      "options": [
+        "$4$",
+        "$1$",
+        "$16$",
+        "$2^{30}$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1150,
+      "distractores": {
+        "$1$": "Suma las potencias como si fueran una sola",
+        "$16$": "Multiplica las cuatro potencias",
+        "$2^{30}$": "Suma los exponentes de las potencias"
+      },
+      "solucion": "El numerador es $4\\cdot2^{10}=2^{12}$ y el denominador $4^5=2^{10}$. El cociente es $2^2=4$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "Si $x+\\frac1x=3$, ¿cuánto vale $x^4+\\frac1{x^4}$?",
+      "options": [
+        "$47$",
+        "$81$",
+        "$49$",
+        "$7$"
+      ],
+      "correct_option": "$47$",
+      "difficulty": 1450,
+      "distractores": {
+        "$81$": "Eleva 3 a la cuarta sin más",
+        "$49$": "Eleva 7 al cuadrado sin restar 2",
+        "$7$": "Se detiene en x al cuadrado más su inverso"
+      },
+      "solucion": "Al elevar al cuadrado, $x^2+2+\\frac1{x^2}=9$, así que $x^2+\\frac1{x^2}=7$. Elevando otra vez, $x^4+2+\\frac1{x^4}=49$, y queda $x^4+\\frac1{x^4}=47$.",
+      "fuente": "propia"
+    }
+  ]
+}
