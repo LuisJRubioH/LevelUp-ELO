@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿Cuál es la mayor potencia de $5$ que divide a $8!+9!+10!$?",
+      "options": [
+        "$5^3$",
+        "$5^1$",
+        "$5^2$",
+        "$5^4$"
+      ],
+      "correct_option": "$5^3$",
+      "difficulty": 1400,
+      "distractores": {
+        "$5^1$": "Solo cuenta el factor 5 que trae 8!",
+        "$5^2$": "Ve que 100 aporta 5² pero olvida el 5 de 8!",
+        "$5^4$": "Cuenta los factores 5 de 10! en lugar de los de 8!"
+      },
+      "solucion": "$8!+9!+10!=8!(1+9+90)=8!\\cdot100$. $8!$ tiene un solo factor $5$ y $100=2^2\\cdot5^2$ tiene dos: en total $5^3$.",
+      "fuente": "adaptada de Canguro Matemático México 2019, nivel Estudiante, problema 7"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿Cuántos números del $1$ al $1\\,000$ son divisibles por $4$ o por $10$, pero no por los dos?",
+      "options": [
+        "$250$",
+        "$300$",
+        "$350$",
+        "$200$"
+      ],
+      "correct_option": "$250$",
+      "difficulty": 1350,
+      "distractores": {
+        "$300$": "Cuenta también los múltiplos de 20",
+        "$350$": "Suma los múltiplos de 4 y de 10",
+        "$200$": "Solo cuenta los múltiplos de 4 que no lo son de 10"
+      },
+      "solucion": "Hay $250$ múltiplos de $4$, $100$ de $10$ y $50$ de los dos (los múltiplos de $20$). Los que son de uno solo: $(250-50)+(100-50)=250$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿Cuántos enteros $n$ cumplen que $\\frac n2$ y $2n$ son números enteros de tres cifras?",
+      "options": [
+        "$150$",
+        "$300$",
+        "$400$",
+        "$151$"
+      ],
+      "correct_option": "$150$",
+      "difficulty": 1250,
+      "distractores": {
+        "$300$": "No exige que n sea par",
+        "$400$": "Solo exige que 2n tenga tres cifras",
+        "$151$": "Cuenta n = 500, que da 2n = 1000"
+      },
+      "solucion": "$\\frac n2\\ge100$ pide $n\\ge200$, y $2n\\le999$ pide $n\\le499$. Además $n$ es par: $200,202,\\dots,498$, que son $150$.",
+      "fuente": "adaptada de Canguro Matemático México 2013, nivel Estudiante, problema 3"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿Cuántos múltiplos de $7$ de tres cifras terminan en $7$?",
+      "options": [
+        "$13$",
+        "$128$",
+        "$12$",
+        "$14$"
+      ],
+      "correct_option": "$13$",
+      "difficulty": 1250,
+      "distractores": {
+        "$128$": "Cuenta todos los múltiplos de 7 de tres cifras",
+        "$12$": "Olvida el múltiplo 147",
+        "$14$": "Cuenta también 7, que tiene una sola cifra"
+      },
+      "solucion": "$7k$ termina en $7$ cuando $k$ termina en $1$. Los múltiplos de tres cifras usan $15\\le k\\le142$, y los $k$ que terminan en $1$ son $21,31,\\dots,141$: $13$ valores.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Cuál es el menor entero positivo que deja residuo $2$ al dividirlo entre $3$, residuo $3$ al dividirlo entre $5$ y residuo $4$ al dividirlo entre $7$?",
+      "options": [
+        "$53$",
+        "$23$",
+        "$105$",
+        "$158$"
+      ],
+      "correct_option": "$53$",
+      "difficulty": 1400,
+      "distractores": {
+        "$23$": "Es la solución clásica con residuo 2 entre 7",
+        "$105$": "Da el mínimo común múltiplo de 3, 5 y 7",
+        "$158$": "Suma 105 a la respuesta correcta"
+      },
+      "solucion": "Los números con residuo $3$ entre $5$ son $3,8,13,18,\\dots$; de ellos dejan residuo $2$ entre $3$ los de la forma $8+15t$: $8,23,38,53,\\dots$. Sus residuos entre $7$ son $1,2,3,4$, así que el primero que deja residuo $4$ es $53$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Cuál es el residuo de dividir $7^{100}$ entre $13$?",
+      "options": [
+        "$9$",
+        "$1$",
+        "$3$",
+        "$10$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1400,
+      "distractores": {
+        "$1$": "Cree que 7^100 deja residuo 1 por ser una potencia par",
+        "$3$": "Usa un ciclo de largo 6",
+        "$10$": "Calcula bien el ciclo pero toma 7^3"
+      },
+      "solucion": "$7^2=49\\equiv10$, $7^4\\equiv100\\equiv9$, $7^6\\equiv7^2\\cdot7^4\\equiv90\\equiv12\\equiv-1$, así que $7^{12}\\equiv1\\pmod{13}$. Como $100=12\\cdot8+4$, $7^{100}\\equiv7^4\\equiv9$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Qué letra ocupa el lugar $2\\,027$ en la secuencia CANGUROCANGUROCANGURO…?",
+      "options": [
+        "G",
+        "N",
+        "U",
+        "O"
+      ],
+      "correct_option": "G",
+      "difficulty": 1050,
+      "distractores": {
+        "N": "Usa el residuo de 2027 entre 7 menos uno",
+        "U": "Usa el residuo de 2027 entre 7 más uno",
+        "O": "Cree que 2027 es múltiplo de 7"
+      },
+      "solucion": "La palabra tiene $7$ letras y se repite. Como $2\\,027=7\\cdot289+4$, el lugar $2\\,027$ es la cuarta letra: G.",
+      "fuente": "adaptada de Canguro Matemático México 2007, nivel Estudiante, problema 5"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Cuál es la última cifra de $3^{2027}+7^{2027}$?",
+      "options": [
+        "$0$",
+        "$4$",
+        "$6$",
+        "$8$"
+      ],
+      "correct_option": "$0$",
+      "difficulty": 1250,
+      "distractores": {
+        "$4$": "Toma 3 + 7 sin las potencias y luego suma mal",
+        "$6$": "Usa el ciclo de 7 empezando en 1",
+        "$8$": "Suma las últimas cifras de 3^3 y 7^1"
+      },
+      "solucion": "Los ciclos de las últimas cifras son $3,9,7,1$ y $7,9,3,1$, de largo $4$. Con $2027=4\\cdot506+3$: $3^{2027}$ termina en $7$ y $7^{2027}$ en $3$. La suma termina en $0$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Cuántos residuos distintos puede dejar $n^2$ al dividirlo entre $16$?",
+      "options": [
+        "$4$",
+        "$16$",
+        "$8$",
+        "$6$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1350,
+      "distractores": {
+        "$16$": "Cree que cualquier residuo es posible",
+        "$8$": "Cree que salen todos los residuos pares o todos los impares",
+        "$6$": "Cuenta los residuos de los cuadrados entre 10"
+      },
+      "solucion": "Basta probar $n=0,\\dots,8$ (los demás repiten por simetría): $0,1,4,9,0,9,4,1,0$. Los residuos posibles son $0,1,4,9$: son $4$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Cuántos divisores positivos tiene $2027^2$?",
+      "options": [
+        "$3$",
+        "$2$",
+        "$4$",
+        "$9$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1200,
+      "distractores": {
+        "$2$": "Cree que un cuadrado tiene dos divisores",
+        "$4$": "Supone que 2027 tiene dos factores primos",
+        "$9$": "Factoriza mal 2027 como el producto de dos primos"
+      },
+      "solucion": "$2027$ es primo (no lo divide ningún primo hasta $43$, y $47^2>2027$). Los divisores de $2027^2$ son $1$, $2027$ y $2027^2$: son $3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Cuál es la suma de los factores primos distintos de $2^{12}-1$?",
+      "options": [
+        "$28$",
+        "$31$",
+        "$15$",
+        "$4\\,095$"
+      ],
+      "correct_option": "$28$",
+      "difficulty": 1300,
+      "distractores": {
+        "$31$": "Suma el 3 dos veces",
+        "$15$": "Solo factoriza 2^6 − 1",
+        "$4\\,095$": "Cree que 2^12 − 1 es primo"
+      },
+      "solucion": "$2^{12}-1=(2^6-1)(2^6+1)=63\\cdot65=3^2\\cdot5\\cdot7\\cdot13$. Los primos distintos suman $3+5+7+13=28$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Cuál es el menor entero positivo $n$ tal que $n!$ es divisible por $2^{10}$?",
+      "options": [
+        "$12$",
+        "$10$",
+        "$11$",
+        "$16$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 1400,
+      "distractores": {
+        "$10$": "Cree que 10! tiene diez factores 2",
+        "$11$": "Cuenta un factor 2 de más en 11!",
+        "$16$": "Busca 2^4 = 16 en el factorial"
+      },
+      "solucion": "La potencia de $2$ en $n!$ es $\\lfloor n/2\\rfloor+\\lfloor n/4\\rfloor+\\lfloor n/8\\rfloor+\\dots$. Para $n=11$ da $5+2+1=8$ y para $n=12$ da $6+3+1=10$. La respuesta es $12$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Para cuántos números primos $p$ es también primo $p^2+2$?",
+      "options": [
+        "$1$",
+        "$0$",
+        "$2$",
+        "Infinitos"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1450,
+      "distractores": {
+        "$0$": "No prueba p = 3",
+        "$2$": "Cree que p = 2 también sirve",
+        "Infinitos": "Generaliza a partir de un ejemplo"
+      },
+      "solucion": "Si $p\\ne3$, $p^2\\equiv1\\pmod3$ y $p^2+2$ es múltiplo de $3$ mayor que $3$: no es primo. Con $p=3$ da $11$, que es primo. Solo hay $1$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "¿Cuál es el máximo común divisor de $2^{2025}+2^{2027}$ y $3^{2025}+3^{2026}$?",
+      "options": [
+        "$4$",
+        "$1$",
+        "$12$",
+        "$20$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1450,
+      "distractores": {
+        "$1$": "Cree que potencias de 2 y de 3 no comparten factores",
+        "$12$": "Usa el ejemplo con exponentes consecutivos en los dos números",
+        "$20$": "Multiplica los factores comunes 5 y 4"
+      },
+      "solucion": "$2^{2025}+2^{2027}=2^{2025}(1+4)=5\\cdot2^{2025}$ y $3^{2025}+3^{2026}=3^{2025}\\cdot4$. El segundo tiene solo los factores $2^2$ y potencias de $3$; del primero comparte $2^2$. El máximo común divisor es $4$.",
+      "fuente": "adaptada de Canguro Matemático México 2022, nivel Estudiante, problema 13"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "¿Cuántos enteros $n$ del $1$ al $100$ cumplen que $\\operatorname{mcd}(n,100)=1$?",
+      "options": [
+        "$40$",
+        "$50$",
+        "$60$",
+        "$30$"
+      ],
+      "correct_option": "$40$",
+      "difficulty": 1350,
+      "distractores": {
+        "$50$": "Solo descarta los números pares",
+        "$60$": "Cuenta los que comparten factor con 100",
+        "$30$": "Resta los múltiplos de 2 y de 5 sin sumar los de 10"
+      },
+      "solucion": "Hay que quitar los múltiplos de $2$ o de $5$: $50+20-10=60$. Quedan $100-60=40$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "Si $n$ recorre todos los enteros positivos, ¿cuántos valores distintos puede tomar $\\operatorname{mcd}(n,n+12)$?",
+      "options": [
+        "$6$",
+        "$1$",
+        "$12$",
+        "$4$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1400,
+      "distractores": {
+        "$1$": "Cree que dos números distintos no comparten factores",
+        "$12$": "Cuenta todos los números del 1 al 12",
+        "$4$": "Olvida los divisores 4 y 12"
+      },
+      "solucion": "$\\operatorname{mcd}(n,n+12)=\\operatorname{mcd}(n,12)$, que puede ser cualquier divisor de $12$ (tomando $n$ igual a ese divisor): $1,2,3,4,6,12$. Son $6$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "Dos engranajes engranados tienen $24$ y $36$ dientes. Si se marca un diente de cada uno donde se tocan, ¿cuántas vueltas da el engranaje pequeño hasta que esos dos dientes vuelven a tocarse?",
+      "options": [
+        "$3$",
+        "$2$",
+        "$12$",
+        "$72$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1100,
+      "distractores": {
+        "$2$": "Da las vueltas del engranaje grande",
+        "$12$": "Usa el máximo común divisor",
+        "$72$": "Da el número de dientes que pasan"
+      },
+      "solucion": "Tienen que pasar un número de dientes múltiplo de $24$ y de $36$: el menor es $\\operatorname{mcm}(24,36)=72$. El pequeño da $\\frac{72}{24}=3$ vueltas (el grande, $2$).",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "La suma de las cifras de $N$ es el doble de la suma de las cifras de $N+1$. ¿Cuál es el menor valor posible de $N$?",
+      "options": [
+        "$79$",
+        "$39$",
+        "$89$",
+        "$169$"
+      ],
+      "correct_option": "$79$",
+      "difficulty": 1400,
+      "distractores": {
+        "$39$": "Usa la condición del triple en lugar del doble",
+        "$89$": "Encuentra una suma 17 en vez de 16",
+        "$169$": "Busca un número de tres cifras sin probar los de dos"
+      },
+      "solucion": "Si $N$ no termina en $9$, la suma de $N+1$ es mayor. Si termina en $k$ nueves, la suma de $N+1$ es $s-9k+1$, y $s=2(s-9k+1)$ da $s=18k-2$. Con $k=1$, $s=16$ y $N$ termina en un solo $9$: el menor es $79$ ($79\\to80$, sumas $16$ y $8$).",
+      "fuente": "adaptada de Canguro Matemático México 2024, nivel Estudiante, problema 10"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "Un número de diez cifras tiene suma de cifras igual a $9$. ¿Cuánto vale el producto de sus cifras?",
+      "options": [
+        "$0$",
+        "$1$",
+        "$9$",
+        "No se puede saber"
+      ],
+      "correct_option": "$0$",
+      "difficulty": 1100,
+      "distractores": {
+        "$1$": "Supone que todas las cifras son 1",
+        "$9$": "Cree que el producto es igual a la suma",
+        "No se puede saber": "No ve que alguna cifra tiene que ser 0"
+      },
+      "solucion": "Si las diez cifras fueran al menos $1$, sumarían al menos $10$. Como suman $9$, alguna es $0$ y el producto es $0$.",
+      "fuente": "adaptada de Canguro Matemático México 2012, nivel Estudiante, problema 1"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "¿Cuántos números enteros del $1$ al $1\\,000$ tienen suma de cifras igual a $5$?",
+      "options": [
+        "$21$",
+        "$15$",
+        "$10$",
+        "$22$"
+      ],
+      "correct_option": "$21$",
+      "difficulty": 1300,
+      "distractores": {
+        "$15$": "Solo cuenta los de tres cifras",
+        "$10$": "Cuenta solo los que usan las cifras 0, 1 y 5",
+        "$22$": "Cuenta también el 1000"
+      },
+      "solucion": "Escribiendo cada número del $1$ al $999$ con tres cifras (con ceros adelante), hay que repartir $5$ entre tres cifras: $\\binom{7}{2}=21$ maneras. El $1\\,000$ suma $1$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "¿Cuántas cifras tiene el número $2^{30}\\cdot5^{27}$?",
+      "options": [
+        "$28$",
+        "$27$",
+        "$30$",
+        "$57$"
+      ],
+      "correct_option": "$28$",
+      "difficulty": 1250,
+      "distractores": {
+        "$27$": "Cuenta solo los ceros de 10^27",
+        "$30$": "Toma el exponente mayor",
+        "$57$": "Suma los dos exponentes 30 y 27"
+      },
+      "solucion": "$2^{30}\\cdot5^{27}=2^3\\cdot10^{27}=8\\cdot10^{27}$: un $8$ seguido de $27$ ceros, en total $28$ cifras.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "¿Cuántas parejas $(a,b)$ de enteros positivos cumplen $a+3b=300$?",
+      "options": [
+        "$99$",
+        "$100$",
+        "$300$",
+        "$150$"
+      ],
+      "correct_option": "$99$",
+      "difficulty": 1150,
+      "distractores": {
+        "$100$": "Acepta b = 100, que da a = 0",
+        "$300$": "Cuenta los valores de a de 1 a 300",
+        "$150$": "Divide 300 entre 2"
+      },
+      "solucion": "Para cada $b$ de $1$ a $99$ se obtiene $a=300-3b\\ge3$, positivo. Con $b=100$, $a=0$. Son $99$.",
+      "fuente": "adaptada de Canguro Matemático México 2023, nivel Estudiante, problema 10"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "Unos piratas se reparten $175$ monedas de oro y $500$ de plata. Cada oficial recibe $5$ de oro y $10$ de plata, y cada marinero $3$ de oro y $12$ de plata. No sobra ninguna moneda. ¿Cuántos piratas hay?",
+      "options": [
+        "$45$",
+        "$20$",
+        "$25$",
+        "$50$"
+      ],
+      "correct_option": "$45$",
+      "difficulty": 1350,
+      "distractores": {
+        "$20$": "Da solo el número de oficiales",
+        "$25$": "Da solo el número de marineros",
+        "$50$": "Divide 500 monedas de plata entre 10"
+      },
+      "solucion": "Con $o$ oficiales y $m$ marineros: $5o+3m=175$ y $10o+12m=500$. Duplicando la primera, $10o+6m=350$, y restando, $6m=150$: $m=25$ y $o=20$. Son $45$ piratas.",
+      "fuente": "adaptada de Canguro Matemático México 2022, nivel Estudiante, problema 10"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "¿Cuántas parejas $(x,y)$ de enteros positivos cumplen $x^2-y^2=45$?",
+      "options": [
+        "$3$",
+        "$6$",
+        "$2$",
+        "$4$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1300,
+      "distractores": {
+        "$6$": "Cuenta cada factorización en los dos órdenes",
+        "$2$": "Olvida la pareja con x − y = 1",
+        "$4$": "Cuenta también la factorización 45 · 1 en el otro orden"
+      },
+      "solucion": "$(x-y)(x+y)=45$ con $0<x-y<x+y$, ambos impares: $1\\cdot45$, $3\\cdot15$, $5\\cdot9$. Dan $(23,22)$, $(9,6)$ y $(7,2)$: son $3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "¿Cuántas parejas $(x,y)$ de enteros positivos cumplen $xy=2x+3y$?",
+      "options": [
+        "$4$",
+        "$8$",
+        "$2$",
+        "$6$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1500,
+      "distractores": {
+        "$8$": "Cuenta también las factorizaciones con los dos factores negativos",
+        "$2$": "Solo encuentra (5, 5) y (9, 3)",
+        "$6$": "Cuenta los divisores de 6 con signo sin revisar"
+      },
+      "solucion": "$xy-2x-3y=0$ se escribe $(x-3)(y-2)=6$. Si los dos factores fueran negativos, $x$ o $y$ no serían positivos. Con factores positivos, cada divisor de $6$ da una pareja: $(4,8),(5,5),(6,4),(9,3)$. Son $4$.",
+      "fuente": "propia"
+    }
+  ]
+}

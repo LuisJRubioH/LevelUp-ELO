@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "La suma de las edades de Miguel y Tere es $9$, la de Miguel e Inés es $11$ y la de Tere e Inés es $12$. ¿Cuántos años tiene Inés?",
+      "options": [
+        "$7$",
+        "$16$",
+        "$5$",
+        "$6$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1050,
+      "distractores": {
+        "$16$": "Da la suma de las tres edades",
+        "$5$": "Da la edad de Tere",
+        "$6$": "Divide 12 entre 2"
+      },
+      "solucion": "Sumando las tres igualdades, $2(M+T+I)=32$, así que $M+T+I=16$. Entonces $I=16-9=7$.",
+      "fuente": "adaptada de Canguro Matemático México 2016, nivel Estudiante, problema 1"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Seis números $a_1,\\dots,a_6$ tienen suma $S$ y cumplen $a_k=2k+S$ para cada $k$ de $1$ a $6$. ¿Cuánto vale $S$?",
+      "options": [
+        "$-\\frac{42}{5}$",
+        "$42$",
+        "$-\\frac{42}{6}$",
+        "$-42$"
+      ],
+      "correct_option": "$-\\frac{42}{5}$",
+      "difficulty": 1500,
+      "distractores": {
+        "$42$": "Suma 2k de 1 a 6 y olvida el término 6S",
+        "$-\\frac{42}{6}$": "Divide entre 6 en lugar de entre 5",
+        "$-42$": "Despeja S olvidando restar 6S"
+      },
+      "solucion": "Sumando las seis igualdades: $S=2(1+2+\\dots+6)+6S=42+6S$. Entonces $-5S=42$ y $S=-\\frac{42}5$.",
+      "fuente": "adaptada de Canguro Matemático México 2023, nivel Estudiante, problema 8"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Keila tenía $5$ veces más helado que su hermana Kima. Le dio a Kima la mitad de su helado. ¿Cuántas veces el helado de Keila tiene ahora Kima?",
+      "options": [
+        "$\\frac75$",
+        "$\\frac52$",
+        "$1$",
+        "$\\frac{5}{7}$"
+      ],
+      "correct_option": "$\\frac75$",
+      "difficulty": 1150,
+      "distractores": {
+        "$\\frac52$": "Olvida el helado que ya tenía Kima",
+        "$1$": "Cree que quedan iguales",
+        "$\\frac{5}{7}$": "Invierte la razón entre las dos"
+      },
+      "solucion": "Si Kima tenía $1$, Keila tenía $5$. Keila da $2{,}5$: queda con $2{,}5$ y Kima con $3{,}5$. La razón es $\\frac{3{,}5}{2{,}5}=\\frac75$.",
+      "fuente": "adaptada de Canguro Matemático México 2017, nivel Estudiante, problema 5"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Un hongo fresco es $90\\%$ agua. Cuando se seca, el agua es el $25\\%$ de su peso. ¿Cuánto pesan $30$ kg de hongos frescos después de secarse?",
+      "options": [
+        "$4$ kg",
+        "$7{,}5$ kg",
+        "$3$ kg",
+        "$22{,}5$ kg"
+      ],
+      "correct_option": "$4$ kg",
+      "difficulty": 1400,
+      "distractores": {
+        "$7{,}5$ kg": "Toma el 25 % de 30 kg",
+        "$3$ kg": "Da solo el peso de la parte seca",
+        "$22{,}5$ kg": "Quita el 25 % del peso"
+      },
+      "solucion": "La parte que no es agua no cambia: $10\\%$ de $30$ kg, o sea $3$ kg. Después del secado esos $3$ kg son el $75\\%$ del peso: $\\frac{3}{0{,}75}=4$ kg.",
+      "fuente": "adaptada de Canguro Matemático México 2024, nivel Estudiante, problema 5"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Sobre una mesa hay $59$ fichas azules y $1$ roja. ¿Cuántas fichas azules hay que quitar para que el $80\\%$ de las que quedan sean azules?",
+      "options": [
+        "$55$",
+        "$12$",
+        "$48$",
+        "$4$"
+      ],
+      "correct_option": "$55$",
+      "difficulty": 1300,
+      "distractores": {
+        "$12$": "Quita el 20 % de las fichas",
+        "$48$": "Deja el 80 % de las azules",
+        "$4$": "Da las fichas azules que quedan"
+      },
+      "solucion": "La roja debe ser el $20\\%$ de lo que queda, así que deben quedar $5$ fichas: $4$ azules y la roja. Hay que quitar $59-4=55$ azules.",
+      "fuente": "adaptada de Canguro Matemático México 2016, nivel Estudiante, problema 2"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "¿Cuántos enteros hay en el intervalo $\\left(30-\\sqrt{50},\\ 30+\\sqrt{50}\\right)$?",
+      "options": [
+        "$15$",
+        "$14$",
+        "$16$",
+        "$100$"
+      ],
+      "correct_option": "$15$",
+      "difficulty": 1150,
+      "distractores": {
+        "$14$": "Toma √50 como 7 y excluye los extremos",
+        "$16$": "Cuenta de 22 a 37",
+        "$100$": "Usa 50 en lugar de su raíz"
+      },
+      "solucion": "$\\sqrt{50}\\approx7{,}07$, así que el intervalo va de unos $22{,}9$ a $37{,}1$. Los enteros son $23,\\dots,37$: son $15$.",
+      "fuente": "adaptada de Canguro Matemático México 2021, nivel Estudiante, problema 4"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "¿Cuál es el menor valor de $x^2+6x+13$ para $x$ real?",
+      "options": [
+        "$4$",
+        "$13$",
+        "$-3$",
+        "$0$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1150,
+      "distractores": {
+        "$13$": "Toma el valor en x = 0",
+        "$-3$": "Da la abscisa del vértice",
+        "$0$": "Cree que la expresión puede anularse"
+      },
+      "solucion": "Completando el cuadrado, $x^2+6x+13=(x^2+6x+9)+4=(x+3)^2+4$. Como un cuadrado nunca es negativo, la expresión es al menos $4$, y vale $4$ cuando $x=-3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Los números reales $x$ y $y$ cumplen $x^2+y^2=8$. ¿Cuál es el mayor valor posible de $x+y$?",
+      "options": [
+        "$4$",
+        "$2\\sqrt2$",
+        "$8$",
+        "$4\\sqrt2$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1450,
+      "distractores": {
+        "$2\\sqrt2$": "Toma la raíz de 8 como suma máxima",
+        "$8$": "Confunde la suma con la suma de cuadrados",
+        "$4\\sqrt2$": "Duplica la raíz de 8 sin justificar"
+      },
+      "solucion": "Como $(x-y)^2\\ge0$, se tiene $2xy\\le x^2+y^2$, así que $(x+y)^2=x^2+y^2+2xy\\le2(x^2+y^2)=16$. Entonces $x+y\\le4$, y el valor $4$ se alcanza con $x=y=2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "¿Cuántos enteros $n$ cumplen $(n-3)(n+5)<0$?",
+      "options": [
+        "$7$",
+        "$9$",
+        "$8$",
+        "$2$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1100,
+      "distractores": {
+        "$9$": "Incluye n = −5 y n = 3",
+        "$8$": "Incluye uno de los extremos",
+        "$2$": "Cuenta solo las raíces"
+      },
+      "solucion": "El producto es negativo entre las raíces: $-5<n<3$. Los enteros son $-4,\\dots,2$: son $7$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Cinco enteros positivos distintos cumplen que cualesquiera tres de ellos suman más que los otros dos. ¿Cuál es la menor suma posible de los cinco?",
+      "options": [
+        "$35$",
+        "$15$",
+        "$30$",
+        "$40$"
+      ],
+      "correct_option": "$35$",
+      "difficulty": 1500,
+      "distractores": {
+        "$15$": "Toma 1, 2, 3, 4 y 5 sin revisar la condición",
+        "$30$": "Toma 4, 5, 6, 7 y 8",
+        "$40$": "Toma 6, 7, 8, 9 y 10"
+      },
+      "solucion": "Si los números son $a<b<c<d<e$, basta con $a+b+c>d+e$. Con $a=x$ los otros son al menos $x+1,\\dots,x+4$ y la condición da $3x+3>2x+7$, o sea $x\\ge5$: $5,6,7,8,9$ suman $35$ y cumplen ($18>17$). Con $a\\le4$ no se puede.",
+      "fuente": "adaptada de Canguro Matemático México 2010, nivel Estudiante, problema 12"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "¿Para cuántos valores enteros de $k$ corta la recta $y=k$ a la gráfica de $y=|x^2-4x|$ en exactamente cuatro puntos?",
+      "options": [
+        "$3$",
+        "$4$",
+        "$5$",
+        "$2$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1400,
+      "distractores": {
+        "$4$": "Incluye k igual a 4, donde hay solo tres puntos",
+        "$5$": "Cuenta todos los enteros de 0 a 4",
+        "$2$": "Deja fuera el valor k igual a 1"
+      },
+      "solucion": "La parábola $x^2-4x$ es negativa entre $0$ y $4$, con mínimo $-4$ en $x=2$. Al tomar valor absoluto, esa parte se refleja y forma una joroba de altura $4$. Una recta $y=k$ con $0<k<4$ corta dos veces la joroba y dos veces las ramas exteriores. Con $k=4$ toca la joroba en un solo punto y hay tres cortes. Los enteros válidos son $1$, $2$ y $3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Una función cumple $f(x+y)=f(x)f(y)$ para todos los reales y $f(1)=3$. ¿Cuánto vale $\\frac{f(2)}{f(1)}+\\frac{f(3)}{f(2)}+\\dots+\\frac{f(2027)}{f(2026)}$?",
+      "options": [
+        "$6\\,078$",
+        "$6\\,081$",
+        "$2\\,026$",
+        "$3^{2026}$"
+      ],
+      "correct_option": "$6\\,078$",
+      "difficulty": 1350,
+      "distractores": {
+        "$6\\,081$": "Cuenta 2027 sumandos en lugar de 2026",
+        "$2\\,026$": "Cree que cada cociente vale 1",
+        "$3^{2026}$": "Multiplica los cocientes en lugar de sumarlos"
+      },
+      "solucion": "$f(k+1)=f(k)f(1)=3f(k)$, así que cada cociente vale $3$. Hay $2\\,026$ sumandos: $3\\cdot2\\,026=6\\,078$.",
+      "fuente": "adaptada de Canguro Matemático México 2021, nivel Estudiante, problema 10"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Una función cumple $f(x)+2f(1-x)=3x$ para todo número real $x$. ¿Cuánto vale $f(0)$?",
+      "options": [
+        "$2$",
+        "$-1$",
+        "$0$",
+        "$-2$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1450,
+      "distractores": {
+        "$-1$": "Da el valor de f en 1",
+        "$0$": "Supone que f en 1 vale cero",
+        "$-2$": "Comete un error de signo en el sistema"
+      },
+      "solucion": "Con $x=0$: $f(0)+2f(1)=0$. Con $x=1$: $f(1)+2f(0)=3$. De la primera, $f(0)=-2f(1)$; sustituyendo, $f(1)-4f(1)=3$, así que $f(1)=-1$ y $f(0)=2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "¿Cuáles son las coordenadas del vértice de la parábola $y=2x^2-8x+3$?",
+      "options": [
+        "$(2,-5)$",
+        "$(4,3)$",
+        "$(-2,27)$",
+        "$(2,3)$"
+      ],
+      "correct_option": "$(2,-5)$",
+      "difficulty": 1150,
+      "distractores": {
+        "$(4,3)$": "Toma b/a sin el signo ni el 2",
+        "$(-2,27)$": "Usa x = b/(2a) sin el signo menos",
+        "$(2,3)$": "Encuentra la abscisa pero toma c como ordenada"
+      },
+      "solucion": "El vértice está en $x=\\frac{8}{2\\cdot2}=2$, y $y=8-16+3=-5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "¿Cuántas soluciones reales tiene la ecuación $x^3-3x=1$?",
+      "options": [
+        "$3$",
+        "$1$",
+        "$0$",
+        "$2$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1450,
+      "distractores": {
+        "$1$": "Supone que una cúbica corta una sola vez",
+        "$0$": "Cree que no hay soluciones porque no son enteras",
+        "$2$": "Olvida la raíz entre los dos extremos"
+      },
+      "solucion": "La función $g(x)=x^3-3x$ tiene un máximo local $g(-1)=2$ y un mínimo local $g(1)=-2$. Como $1$ está entre $-2$ y $2$, la recta $y=1$ corta la gráfica una vez antes de $x=-1$, otra entre $-1$ y $1$ y otra después de $1$: hay tres soluciones.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "La suma de $7$ enteros consecutivos es $7^{2027}$. ¿Cuál es el número del medio?",
+      "options": [
+        "$7^{2026}$",
+        "$7^{2027}$",
+        "$7^{2020}$",
+        "$7^{2026}-3$"
+      ],
+      "correct_option": "$7^{2026}$",
+      "difficulty": 1150,
+      "distractores": {
+        "$7^{2027}$": "Cree que el del medio es la suma",
+        "$7^{2020}$": "Resta 7 al exponente",
+        "$7^{2026}-3$": "Da el primero de los siete"
+      },
+      "solucion": "La suma de $7$ consecutivos es $7$ veces el del medio: $\\frac{7^{2027}}7=7^{2026}$.",
+      "fuente": "adaptada de Canguro Matemático México 2018, nivel Estudiante, problema 8"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "¿Cuál es la suma de los $10$ primeros términos de la progresión $3,6,12,24,\\dots$?",
+      "options": [
+        "$3\\,069$",
+        "$1\\,536$",
+        "$3\\,072$",
+        "$1\\,533$"
+      ],
+      "correct_option": "$3\\,069$",
+      "difficulty": 1200,
+      "distractores": {
+        "$1\\,536$": "Da el décimo término",
+        "$3\\,072$": "Calcula 3·2^10 sin restar",
+        "$1\\,533$": "Suma solo nueve términos"
+      },
+      "solucion": "Es geométrica con razón $2$: $3(1+2+\\dots+2^9)=3(2^{10}-1)=3\\,069$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "La suma de los impares $1+3+5+\\dots+m$ es $2\\,025$. ¿Cuánto vale $m$?",
+      "options": [
+        "$89$",
+        "$45$",
+        "$91$",
+        "$90$"
+      ],
+      "correct_option": "$89$",
+      "difficulty": 1200,
+      "distractores": {
+        "$45$": "Da el número de términos",
+        "$91$": "Cuenta un término de más",
+        "$90$": "Duplica 45 sin restar 1"
+      },
+      "solucion": "La suma de los $n$ primeros impares es $n^2$: $n^2=2025$ da $n=45$, y el impar número $45$ es $2\\cdot45-1=89$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "La sucesión cumple $a_1=1$ y $a_{n+1}=a_n+n$. ¿Cuánto vale $a_{20}$?",
+      "options": [
+        "$191$",
+        "$210$",
+        "$190$",
+        "$211$"
+      ],
+      "correct_option": "$191$",
+      "difficulty": 1150,
+      "distractores": {
+        "$210$": "Suma de 1 a 20",
+        "$190$": "Olvida el término inicial",
+        "$211$": "Suma de 1 a 20 más el 1 inicial"
+      },
+      "solucion": "Cada término suma al anterior su número de lugar: $a_2=a_1+1$, $a_3=a_2+2$, y así hasta $a_{20}=a_{19}+19$. Sumando todo, $a_{20}=1+(1+2+\\dots+19)=1+190=191$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Un tren tiene $13$ vagones y $500$ pasajeros. En cualesquiera $5$ vagones seguidos hay $190$ pasajeros. ¿Cuántos pasajeros hay entre los vagones $4$ y $5$ juntos?",
+      "options": [
+        "$70$",
+        "$120$",
+        "$76$",
+        "$190$"
+      ],
+      "correct_option": "$70$",
+      "difficulty": 1450,
+      "distractores": {
+        "$120$": "Da los pasajeros de los tres primeros vagones",
+        "$76$": "Reparte 190 entre 5 y multiplica por 2",
+        "$190$": "Cree que son los de un grupo de 5"
+      },
+      "solucion": "Comparando dos grupos de $5$ que se corren un vagón, el vagón $k$ y el $k+5$ llevan lo mismo. Así, los vagones $1$ a $10$ suman $2\\cdot190=380$, y los $11,12,13$ son como los $1,2,3$: $v_1+v_2+v_3=500-380=120$. Entonces $v_4+v_5=190-120=70$.",
+      "fuente": "adaptada de Canguro Matemático México 2019, nivel Estudiante, problema 12"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "¿Cuánto vale $20262027\\cdot20272026-20262026\\cdot20272027$?",
+      "options": [
+        "$10\\,000$",
+        "$0$",
+        "$1$",
+        "$-10\\,000$"
+      ],
+      "correct_option": "$10\\,000$",
+      "difficulty": 1400,
+      "distractores": {
+        "$0$": "Cree que los dos productos son iguales",
+        "$1$": "Cree que la diferencia es una unidad",
+        "$-10\\,000$": "Cambia el signo del resultado"
+      },
+      "solucion": "Con $a=2026$ y $b=2027$: $20262027=10^4a+b$, $20272026=10^4b+a$, $20262026=10^4a+a$ y $20272027=10^4b+b$. La diferencia es $(10^4a+b)(10^4b+a)-(10^4+1)^2ab$, que al desarrollar da $10^4(a^2+b^2-2ab)=10^4(b-a)^2=10\\,000$.",
+      "fuente": "adaptada de Canguro Matemático México 2014, nivel Estudiante, problema 7"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "Si $3^a=4$ y $4^b=10$, ¿cuánto vale $3^{2ab-1}$?",
+      "options": [
+        "$\\frac{100}{3}$",
+        "$\\frac{10}{3}$",
+        "$99$",
+        "$300$"
+      ],
+      "correct_option": "$\\frac{100}{3}$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\frac{10}{3}$": "Olvida el factor 2 del exponente",
+        "$99$": "Resta 1 en lugar de dividir entre 3",
+        "$300$": "Multiplica por 3 en lugar de dividir"
+      },
+      "solucion": "$3^{ab}=(3^a)^b=4^b=10$. Entonces $3^{2ab-1}=\\frac{(3^{ab})^2}{3}=\\frac{100}3$.",
+      "fuente": "adaptada de Canguro Matemático México 2023, nivel Estudiante, problema 12"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "Si $\\frac ab=\\frac23$, ¿cuánto vale $\\frac{a+2b}{3a-b}$?",
+      "options": [
+        "$\\frac83$",
+        "$\\frac{8}{5}$",
+        "$\\frac{2}{3}$",
+        "$\\frac{4}{3}$"
+      ],
+      "correct_option": "$\\frac83$",
+      "difficulty": 1200,
+      "distractores": {
+        "$\\frac{8}{5}$": "Sustituye a = 3 y b = 2 al revés",
+        "$\\frac{2}{3}$": "Cree que el cociente se conserva",
+        "$\\frac{4}{3}$": "Olvida el 2 que multiplica a b"
+      },
+      "solucion": "Con $a=2t$ y $b=3t$: $\\frac{2t+6t}{6t-3t}=\\frac{8t}{3t}=\\frac83$.",
+      "fuente": "adaptada de Canguro Matemático México 2014, nivel Estudiante, problema 9"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "¿A qué es igual $\\sqrt[3]{1\\,080}$?",
+      "options": [
+        "$6\\sqrt[3]{5}$",
+        "$10\\sqrt[3]{108}$",
+        "$3\\sqrt[3]{40}$",
+        "$36\\sqrt[3]{30}$"
+      ],
+      "correct_option": "$6\\sqrt[3]{5}$",
+      "difficulty": 1250,
+      "distractores": {
+        "$10\\sqrt[3]{108}$": "Saca el 10 sin raíz cúbica",
+        "$3\\sqrt[3]{40}$": "Saca solo el factor 27",
+        "$36\\sqrt[3]{30}$": "Confunde la raíz cúbica con la cuadrada"
+      },
+      "solucion": "$1\\,080=216\\cdot5=6^3\\cdot5$, así que $\\sqrt[3]{1080}=6\\sqrt[3]5$.",
+      "fuente": "adaptada de Canguro Matemático México 2013, nivel Estudiante, problema 1"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "Si $x+\\frac1x=5$, ¿cuánto vale $x^3+\\frac1{x^3}$?",
+      "options": [
+        "$110$",
+        "$125$",
+        "$95$",
+        "$23$"
+      ],
+      "correct_option": "$110$",
+      "difficulty": 1350,
+      "distractores": {
+        "$125$": "Eleva al cubo sin restar nada",
+        "$95$": "Resta 30 en lugar de 15",
+        "$23$": "Calcula x² + 1/x²"
+      },
+      "solucion": "$\\left(x+\\frac1x\\right)^3=x^3+\\frac1{x^3}+3\\left(x+\\frac1x\\right)$, así que $125=x^3+\\frac1{x^3}+15$ y el valor es $110$.",
+      "fuente": "propia"
+    }
+  ]
+}

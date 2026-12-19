@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Las $12$ aristas de una caja rectangular suman $100$ cm y la distancia más grande entre dos de sus vértices es $15$ cm. ¿Cuál es el área total de la caja?",
+      "options": [
+        "$400\\ \\text{cm}^2$",
+        "$625\\ \\text{cm}^2$",
+        "$200\\ \\text{cm}^2$",
+        "$225\\ \\text{cm}^2$"
+      ],
+      "correct_option": "$400\\ \\text{cm}^2$",
+      "difficulty": 1450,
+      "distractores": {
+        "$625\\ \\text{cm}^2$": "Eleva al cuadrado la suma de las tres aristas",
+        "$200\\ \\text{cm}^2$": "Olvida que hay dos caras de cada tipo",
+        "$225\\ \\text{cm}^2$": "Da el cuadrado de la diagonal"
+      },
+      "solucion": "Si las aristas son $a,b,c$: $4(a+b+c)=100$ da $a+b+c=25$, y la diagonal da $a^2+b^2+c^2=225$. El área es $2(ab+bc+ca)=(a+b+c)^2-(a^2+b^2+c^2)=625-225=400$.",
+      "fuente": "adaptada de Canguro Matemático México 2010, nivel Estudiante, problema 14"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Un cubo de madera se pinta por fuera y luego se corta en $64$ cubitos iguales ($4\\times4\\times4$). ¿Cuántos cubitos tienen exactamente una cara pintada?",
+      "options": [
+        "$24$",
+        "$8$",
+        "$36$",
+        "$48$"
+      ],
+      "correct_option": "$24$",
+      "difficulty": 1200,
+      "distractores": {
+        "$8$": "Cuenta los cubitos de las esquinas",
+        "$36$": "Cuenta 6 caras de 6 cubitos",
+        "$48$": "Cuenta 4 cubitos por cada arista"
+      },
+      "solucion": "Los cubitos con una sola cara pintada son los del centro de cada cara: $2\\times2=4$ por cara, $6\\cdot4=24$.",
+      "fuente": "adaptada de Canguro Matemático México 2007, nivel Estudiante, problema 2"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Una lata cilíndrica mide $12$ cm de alto y el perímetro de su base es $10$ cm. Una hormiga camina por fuera de la lata desde un punto del borde de abajo hasta el punto del borde de arriba que está diametralmente opuesto. ¿Cuál es el camino más corto?",
+      "options": [
+        "$13$ cm",
+        "$22$ cm",
+        "$17$ cm",
+        "$\\sqrt{244}$ cm"
+      ],
+      "correct_option": "$13$ cm",
+      "difficulty": 1400,
+      "distractores": {
+        "$22$ cm": "Sube y luego recorre una vuelta completa por el borde",
+        "$17$ cm": "Sube y luego da media vuelta por el borde",
+        "$\\sqrt{244}$ cm": "Usa la vuelta completa en el desarrollo"
+      },
+      "solucion": "Al desenrollar la superficie lateral queda un rectángulo de $10$ por $12$. El punto opuesto está a media vuelta: $5$ cm en horizontal y $12$ en vertical. El camino recto mide $\\sqrt{5^2+12^2}=13$ cm.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 2.º de Bachillerato, problema 3"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "¿Cuál es el área de un triángulo isósceles cuyos lados miden $10$, $10$ y $12$?",
+      "options": [
+        "$48$",
+        "$60$",
+        "$96$",
+        "$120$"
+      ],
+      "correct_option": "$48$",
+      "difficulty": 1300,
+      "distractores": {
+        "$60$": "Usa el lado igual como altura",
+        "$96$": "Olvida dividir el producto entre dos",
+        "$120$": "Multiplica la base por el lado igual"
+      },
+      "solucion": "La altura sobre la base cae en su punto medio y forma un triángulo rectángulo de hipotenusa $10$ y cateto $6$. La altura mide $\\sqrt{100-36}=8$ y el área es $\\frac{12\\cdot8}2=48$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "¿Cuál es el área de un hexágono regular de lado $2$?",
+      "options": [
+        "$6\\sqrt3$",
+        "$12$",
+        "$3\\sqrt3$",
+        "$24$"
+      ],
+      "correct_option": "$6\\sqrt3$",
+      "difficulty": 1150,
+      "distractores": {
+        "$12$": "Usa triángulos equiláteros de área 2",
+        "$3\\sqrt3$": "Cuenta solo tres triángulos",
+        "$24$": "Usa triángulos de área 4"
+      },
+      "solucion": "El hexágono son $6$ triángulos equiláteros de lado $2$, cada uno de área $\\frac{\\sqrt3}4\\cdot4=\\sqrt3$. Total $6\\sqrt3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Un triángulo de lados $6$, $8$ y $10$ se reduce a uno semejante de área $6$. ¿Cuál es el perímetro del triángulo reducido?",
+      "options": [
+        "$12$",
+        "$6$",
+        "$24$",
+        "$18$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 1250,
+      "distractores": {
+        "$6$": "Usa la razón de las áreas, 1/4",
+        "$24$": "Da el perímetro del triángulo original",
+        "$18$": "Usa la razón 3/4"
+      },
+      "solucion": "El original tiene área $\\frac{6\\cdot8}2=24$. La razón de áreas es $\\frac6{24}=\\frac14$, así que la de lados es $\\frac12$, y el perímetro pasa de $24$ a $12$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "En el triángulo $ABC$, recto en $C$, la altura $CD$ cae sobre la hipotenusa $AB$ con $AD=3$ y $AB=12$. ¿Cuánto mide $AC$?",
+      "options": [
+        "$6$",
+        "$9$",
+        "$\\sqrt{15}$",
+        "$3\\sqrt3$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1300,
+      "distractores": {
+        "$9$": "Da la medida de DB",
+        "$\\sqrt{15}$": "Suma 3 y 12 y saca la raíz",
+        "$3\\sqrt3$": "Usa AD · DB"
+      },
+      "solucion": "Los triángulos $ACD$ y $ABC$ son semejantes, así que $AC^2=AD\\cdot AB=36$ y $AC=6$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Una persona de $1{,}8$ m está a $4$ m de un poste con una lámpara a $6$ m de altura. ¿Cuánto mide su sombra?",
+      "options": [
+        "$\\frac{12}{7}$ m",
+        "$1{,}2$ m",
+        "$4$ m",
+        "$\\frac{12}{5}$ m"
+      ],
+      "correct_option": "$\\frac{12}{7}$ m",
+      "difficulty": 1450,
+      "distractores": {
+        "$1{,}2$ m": "Usa la razón 1,8/6 sobre los 4 m",
+        "$4$ m": "Cree que la sombra mide la distancia al poste",
+        "$\\frac{12}{5}$ m": "Resta mal las alturas"
+      },
+      "solucion": "Si la sombra mide $s$, los triángulos que forman la lámpara y la cabeza con el extremo de la sombra son semejantes: $\\frac{s}{1{,}8}=\\frac{s+4}{6}$. Entonces $6s=1{,}8s+7{,}2$ y $s=\\frac{7{,}2}{4{,}2}=\\frac{12}7$ m.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "En un triángulo, una mediana mide $12$. ¿A qué distancia del vértice de esa mediana está el baricentro?",
+      "options": [
+        "$8$",
+        "$4$",
+        "$6$",
+        "$9$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 1100,
+      "distractores": {
+        "$4$": "Da la distancia del baricentro al lado",
+        "$6$": "Cree que el baricentro es el punto medio de la mediana",
+        "$9$": "Usa la razón 3 a 1"
+      },
+      "solucion": "El baricentro divide cada mediana en razón $2:1$ desde el vértice: está a $\\frac23\\cdot12=8$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Un cuadrado está dentro de un triángulo rectángulo de catetos $3$ y $6$, con un vértice en el ángulo recto y el vértice opuesto sobre la hipotenusa. ¿Cuánto mide su lado?",
+      "options": [
+        "$2$",
+        "$\\frac32$",
+        "$\\frac92$",
+        "$\\sqrt{2}$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\frac32$": "Toma la mitad del cateto menor",
+        "$\\frac92$": "Promedia las medidas de los catetos",
+        "$\\sqrt{2}$": "Usa la diagonal en lugar del lado"
+      },
+      "solucion": "Con el ángulo recto en el origen y los catetos sobre los ejes, la hipotenusa es $\\frac x6+\\frac y3=1$. El vértice opuesto del cuadrado es $(s,s)$: $\\frac s6+\\frac s3=1$ da $s=2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "¿Qué ángulo forman las manecillas de un reloj a las $3{:}40$?",
+      "options": [
+        "$130^\\circ$",
+        "$150^\\circ$",
+        "$120^\\circ$",
+        "$140^\\circ$"
+      ],
+      "correct_option": "$130^\\circ$",
+      "difficulty": 1250,
+      "distractores": {
+        "$150^\\circ$": "No mueve la manecilla de las horas",
+        "$120^\\circ$": "Cuenta 4 horas de diferencia",
+        "$140^\\circ$": "Mueve la de las horas solo 10 grados"
+      },
+      "solucion": "El minutero está en $40\\cdot6^\\circ=240^\\circ$. El horario avanza $30^\\circ$ por hora y $0{,}5^\\circ$ por minuto: $90^\\circ+20^\\circ=110^\\circ$. La diferencia es $130^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "En una circunferencia de radio $10$, ¿a qué distancia del centro está una cuerda de longitud $12$?",
+      "options": [
+        "$8$",
+        "$6$",
+        "$4$",
+        "$2\\sqrt{34}$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 1100,
+      "distractores": {
+        "$6$": "Da la mitad de la cuerda",
+        "$4$": "Resta 6 de 10",
+        "$2\\sqrt{34}$": "Suma los cuadrados en lugar de restarlos"
+      },
+      "solucion": "La perpendicular desde el centro corta la cuerda por la mitad: $d^2+6^2=10^2$, así que $d=8$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "El triángulo $ABC$ está inscrito en una circunferencia, con $\\angle A=50^\\circ$ y $\\angle B=70^\\circ$. ¿Qué ángulo forma la tangente en $C$ con la cuerda $CA$ (el ángulo que no contiene a $B$)?",
+      "options": [
+        "$70^\\circ$",
+        "$50^\\circ$",
+        "$60^\\circ$",
+        "$140^\\circ$"
+      ],
+      "correct_option": "$70^\\circ$",
+      "difficulty": 1450,
+      "distractores": {
+        "$50^\\circ$": "Usa el ángulo en A",
+        "$60^\\circ$": "Da el ángulo en C",
+        "$140^\\circ$": "Da el arco en lugar del ángulo"
+      },
+      "solucion": "El ángulo entre una tangente y una cuerda es igual al ángulo inscrito que abarca el mismo arco desde el otro lado. Ese arco $CA$ lo abarca $\\angle B$: el ángulo mide $70^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Desde un punto $P$ exterior a una circunferencia, una secante la corta en $A$ y $B$ con $PA=4$ y $PB=9$. ¿Cuánto mide el segmento de tangente desde $P$?",
+      "options": [
+        "$6$",
+        "$5$",
+        "$6{,}5$",
+        "$\\sqrt{97}$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1300,
+      "distractores": {
+        "$5$": "Da la longitud AB",
+        "$6{,}5$": "Promedia 4 y 9",
+        "$\\sqrt{97}$": "Suma los cuadrados de PA y PB"
+      },
+      "solucion": "Por la potencia de un punto, $PT^2=PA\\cdot PB=36$, así que $PT=6$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "¿Cuál es el mayor número de puntos en que pueden cortarse $6$ cuerdas dentro de un círculo?",
+      "options": [
+        "$15$",
+        "$30$",
+        "$6$",
+        "$12$"
+      ],
+      "correct_option": "$15$",
+      "difficulty": 1200,
+      "distractores": {
+        "$30$": "Cuenta cada corte dos veces",
+        "$6$": "Cree que cada cuerda corta a una sola",
+        "$12$": "Cuenta dos cortes por cuerda"
+      },
+      "solucion": "Dos cuerdas se cortan a lo más una vez dentro del círculo, y se puede lograr que todas las parejas se corten en puntos distintos: $\\binom62=15$.",
+      "fuente": "adaptada de Canguro Matemático México 2013, nivel Estudiante, problema 9"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "¿Cuánto vale $\\operatorname{sen}^2 15^\\circ+\\operatorname{sen}^2 75^\\circ$?",
+      "options": [
+        "$1$",
+        "$\\frac12$",
+        "$2$",
+        "$\\sqrt3$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1150,
+      "distractores": {
+        "$\\frac12$": "Suma los ángulos y toma sen² 90° dividido entre 2",
+        "$2$": "Cree que cada seno al cuadrado vale 1",
+        "$\\sqrt3$": "Usa valores aproximados mal"
+      },
+      "solucion": "Como $75^\\circ=90^\\circ-15^\\circ$, $\\operatorname{sen}75^\\circ=\\cos15^\\circ$, y $\\operatorname{sen}^215^\\circ+\\cos^215^\\circ=1$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Si $\\tan x=2$, ¿cuánto vale $\\operatorname{sen}2x$?",
+      "options": [
+        "$\\frac45$",
+        "$4$",
+        "$\\frac25$",
+        "$-\\frac35$"
+      ],
+      "correct_option": "$\\frac45$",
+      "difficulty": 1400,
+      "distractores": {
+        "$4$": "Duplica el valor de la tangente",
+        "$\\frac25$": "Olvida el factor 2 de la fórmula",
+        "$-\\frac35$": "Calcula cos 2x en lugar del seno"
+      },
+      "solucion": "$\\operatorname{sen}2x=2\\operatorname{sen}x\\cos x=\\frac{2\\tan x}{1+\\tan^2x}=\\frac{4}{5}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Si $x$ es agudo y $\\cos2x=\\frac{7}{25}$, ¿cuánto vale $\\operatorname{sen}x$?",
+      "options": [
+        "$\\frac35$",
+        "$\\frac45$",
+        "$\\frac{9}{25}$",
+        "$\\frac{7}{50}$"
+      ],
+      "correct_option": "$\\frac35$",
+      "difficulty": 1400,
+      "distractores": {
+        "$\\frac45$": "Calcula cos x en lugar del seno",
+        "$\\frac{9}{25}$": "Olvida sacar la raíz",
+        "$\\frac{7}{50}$": "Divide cos 2x entre 2"
+      },
+      "solucion": "$\\cos2x=1-2\\operatorname{sen}^2x$, así que $\\operatorname{sen}^2x=\\frac{1-7/25}2=\\frac9{25}$ y, como $x$ es agudo, $\\operatorname{sen}x=\\frac35$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Dos lados de un triángulo miden $8$ y $5$ y forman un ángulo de $30^\\circ$. ¿Cuál es su área?",
+      "options": [
+        "$10$",
+        "$20$",
+        "$10\\sqrt3$",
+        "$40$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 1100,
+      "distractores": {
+        "$20$": "Olvida el factor un medio",
+        "$10\\sqrt3$": "Usa el seno de 60°",
+        "$40$": "Multiplica los lados sin más"
+      },
+      "solucion": "Área $=\\frac12\\cdot8\\cdot5\\cdot\\operatorname{sen}30^\\circ=20\\cdot\\frac12=10$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "¿Cuántas soluciones tiene $2\\operatorname{sen}^2x-\\operatorname{sen}x-1=0$ en el intervalo $[0,2\\pi)$?",
+      "options": [
+        "$3$",
+        "$2$",
+        "$4$",
+        "$1$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1450,
+      "distractores": {
+        "$2$": "Cuenta una solución por cada valor del seno",
+        "$4$": "Cuenta dos soluciones para sen x = 1",
+        "$1$": "Descarta el valor negativo del seno"
+      },
+      "solucion": "$(2\\operatorname{sen}x+1)(\\operatorname{sen}x-1)=0$. Con $\\operatorname{sen}x=1$ hay una solución, $\\frac\\pi2$; con $\\operatorname{sen}x=-\\frac12$ hay dos, $\\frac{7\\pi}6$ y $\\frac{11\\pi}6$. Son $3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "La recta tangente a la circunferencia $x^2+y^2=25$ en el punto $(3,4)$ corta al eje $x$ en un punto. ¿Cuál es su abscisa?",
+      "options": [
+        "$\\frac{25}{3}$",
+        "$3$",
+        "$5$",
+        "$\\frac{25}{4}$"
+      ],
+      "correct_option": "$\\frac{25}{3}$",
+      "difficulty": 1450,
+      "distractores": {
+        "$3$": "Da la abscisa del punto de tangencia",
+        "$5$": "Da el radio de la circunferencia",
+        "$\\frac{25}{4}$": "Corta con el eje y en vez del eje x"
+      },
+      "solucion": "La tangente es perpendicular al radio que va a $(3,4)$: su ecuación es $3x+4y=25$. Con $y=0$, $x=\\frac{25}3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "¿Cuál es la distancia entre las rectas paralelas $3x+4y=10$ y $3x+4y=-5$?",
+      "options": [
+        "$3$",
+        "$15$",
+        "$1$",
+        "$\\frac{15}{7}$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1250,
+      "distractores": {
+        "$15$": "Resta los términos independientes sin dividir",
+        "$1$": "Divide la diferencia 15 entre 15",
+        "$\\frac{15}{7}$": "Divide entre 3 + 4"
+      },
+      "solucion": "La distancia es $\\frac{|10-(-5)|}{\\sqrt{3^2+4^2}}=\\frac{15}5=3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "¿Cuál es la abscisa del foco de la parábola $y^2=12x$?",
+      "options": [
+        "$3$",
+        "$12$",
+        "$6$",
+        "$\\frac{1}{12}$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1150,
+      "distractores": {
+        "$12$": "Toma el coeficiente completo",
+        "$6$": "Divide 12 entre 2",
+        "$\\frac{1}{12}$": "Invierte el coeficiente de x"
+      },
+      "solucion": "La parábola $y^2=4px$ tiene foco en $(p,0)$ y directriz $x=-p$. Aquí $4p=12$, así que $p=3$ y el foco es $(3,0)$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "¿Cuál es la distancia entre los focos de la hipérbola $\\frac{x^2}{9}-\\frac{y^2}{16}=1$?",
+      "options": [
+        "$10$",
+        "$2\\sqrt7$",
+        "$5$",
+        "$6$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 1200,
+      "distractores": {
+        "$2\\sqrt7$": "Resta los denominadores como en una elipse",
+        "$5$": "Da la distancia del centro a un foco",
+        "$6$": "Da la distancia entre los vértices"
+      },
+      "solucion": "En la hipérbola $c^2=a^2+b^2=9+16=25$: $c=5$, y los focos $(\\pm5,0)$ están a $10$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "Dos vértices consecutivos de un cuadrado son $(1,2)$ y $(4,6)$. ¿Cuál es el área del cuadrado?",
+      "options": [
+        "$25$",
+        "$12$",
+        "$7$",
+        "$49$"
+      ],
+      "correct_option": "$25$",
+      "difficulty": 1100,
+      "distractores": {
+        "$12$": "Multiplica las diferencias 3 y 4",
+        "$7$": "Suma las diferencias de coordenadas",
+        "$49$": "Eleva al cuadrado la suma 3 + 4"
+      },
+      "solucion": "Los dos vértices consecutivos forman un lado. Su longitud es $\\sqrt{(4-1)^2+(6-2)^2}=\\sqrt{9+16}=5$, y el área del cuadrado es $5^2=25$.",
+      "fuente": "adaptada de Canguro Matemático México 2013, nivel Estudiante, problema 15"
+    }
+  ]
+}

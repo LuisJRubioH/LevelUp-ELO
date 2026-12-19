@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "¿Cuántos números de cinco cifras son capicúas (se leen igual de izquierda a derecha que al revés, como $12\\,321$)?",
+      "options": [
+        "$900$",
+        "$1\\,000$",
+        "$90$",
+        "$9\\,000$"
+      ],
+      "correct_option": "$900$",
+      "difficulty": 1100,
+      "distractores": {
+        "$1\\,000$": "Permite que el número empiece por 0",
+        "$90$": "Solo elige las dos primeras cifras",
+        "$9\\,000$": "Elige libremente cuatro cifras"
+      },
+      "solucion": "Un capicúa de cinco cifras queda fijado por sus tres primeras cifras: la primera tiene $9$ opciones (no $0$) y las otras dos $10$ cada una. Total $900$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "¿Cuántas palabras de $4$ letras distintas (con o sin sentido) se pueden formar con las letras A, B, C, D y E si deben empezar por vocal?",
+      "options": [
+        "$48$",
+        "$120$",
+        "$96$",
+        "$24$"
+      ],
+      "correct_option": "$48$",
+      "difficulty": 1100,
+      "distractores": {
+        "$120$": "Olvida la condición de empezar por vocal",
+        "$96$": "Permite que la primera sea cualquier letra salvo una",
+        "$24$": "Solo cuenta las que empiezan por A"
+      },
+      "solucion": "La primera letra es A o E: $2$ opciones. Las otras tres se eligen en orden entre las $4$ letras restantes: $4\\cdot3\\cdot2=24$. Total $2\\cdot24=48$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "¿Cuántos números de tres cifras tienen el producto de sus cifras igual a $12$?",
+      "options": [
+        "$15$",
+        "$12$",
+        "$9$",
+        "$18$"
+      ],
+      "correct_option": "$15$",
+      "difficulty": 1350,
+      "distractores": {
+        "$12$": "Olvida los números con las cifras 1, 2 y 6",
+        "$9$": "No cuenta las cifras repetidas como en 223",
+        "$18$": "Cuenta seis órdenes para 2, 2 y 3"
+      },
+      "solucion": "Las cifras pueden ser $\\{1,2,6\\}$ ($6$ órdenes), $\\{1,3,4\\}$ ($6$ órdenes) o $\\{2,2,3\\}$ ($3$ órdenes). Total $15$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "¿Cuántos rectángulos de cualquier tamaño se pueden ver en una cuadrícula de $4\\times5$ cuadritos?",
+      "options": [
+        "$150$",
+        "$20$",
+        "$60$",
+        "$210$"
+      ],
+      "correct_option": "$150$",
+      "difficulty": 1350,
+      "distractores": {
+        "$20$": "Cuenta solo los cuadritos",
+        "$60$": "Multiplica 4 · 5 · 3",
+        "$210$": "Usa 5 y 7 líneas en lugar de 5 y 6"
+      },
+      "solucion": "Un rectángulo queda determinado por dos de las $5$ líneas horizontales y dos de las $6$ verticales: $\\binom52\\binom62=10\\cdot15=150$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "¿De cuántas maneras se pueden poner dos torres iguales en un tablero de ajedrez de $8\\times8$ sin que se ataquen (no en la misma fila ni columna)?",
+      "options": [
+        "$1\\,568$",
+        "$3\\,136$",
+        "$2\\,016$",
+        "$784$"
+      ],
+      "correct_option": "$1\\,568$",
+      "difficulty": 1450,
+      "distractores": {
+        "$3\\,136$": "Cuenta las torres como si fueran distintas",
+        "$2\\,016$": "Cuenta todas las parejas de casillas",
+        "$784$": "Divide entre 4 en lugar de entre 2"
+      },
+      "solucion": "La primera torre tiene $64$ casillas y la segunda $64-15=49$ (quitando su fila y su columna). Como las torres son iguales, cada posición se contó dos veces: $\\frac{64\\cdot49}2=1\\,568$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "¿De cuántas maneras se puede partir el conjunto $\\{1,2,3,4,5,6,7,8\\}$ en dos grupos con la misma suma?",
+      "options": [
+        "$7$",
+        "$14$",
+        "$4$",
+        "$8$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1500,
+      "distractores": {
+        "$14$": "Cuenta cada partición dos veces, una por cada grupo",
+        "$4$": "Solo busca grupos de cuatro números",
+        "$8$": "Agrega un caso que no suma 18"
+      },
+      "solucion": "La suma total es $36$, así que cada grupo suma $18$. Contando los subconjuntos que suman $18$ hay $14$, y cada partición aparece dos veces (un grupo y su complemento): $7$ maneras.",
+      "fuente": "adaptada de Canguro Matemático México 2012, nivel Estudiante, problema 3"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "¿Cuántas palabras distintas se forman reordenando las letras de BANANA?",
+      "options": [
+        "$60$",
+        "$720$",
+        "$120$",
+        "$360$"
+      ],
+      "correct_option": "$60$",
+      "difficulty": 1100,
+      "distractores": {
+        "$720$": "Calcula 6! sin descontar las letras repetidas",
+        "$120$": "Solo descuenta las tres A",
+        "$360$": "Solo descuenta las dos N"
+      },
+      "solucion": "Son $6$ letras con la A tres veces y la N dos: $\\frac{6!}{3!\\,2!}=60$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "¿De cuántas maneras se pueden repartir $6$ caramelos iguales entre $3$ niños si cada uno recibe al menos uno?",
+      "options": [
+        "$10$",
+        "$28$",
+        "$20$",
+        "$7$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 1300,
+      "distractores": {
+        "$28$": "Permite que algún niño quede sin caramelos",
+        "$20$": "Toma 6 sobre 3",
+        "$7$": "Solo cuenta repartos con números distintos"
+      },
+      "solucion": "Se da uno a cada niño y quedan $3$ por repartir sin restricción: $\\binom{3+2}{2}=10$. (Equivale a poner $2$ separadores en $5$ huecos entre los $6$ caramelos.)",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "¿Cuántas soluciones en enteros no negativos tiene $a+b+c+d=8$?",
+      "options": [
+        "$165$",
+        "$35$",
+        "$70$",
+        "$120$"
+      ],
+      "correct_option": "$165$",
+      "difficulty": 1350,
+      "distractores": {
+        "$35$": "Exige que todos sean positivos",
+        "$70$": "Calcula 8 sobre 4",
+        "$120$": "Usa 10 sobre 3"
+      },
+      "solucion": "Es repartir $8$ unidades en $4$ cajas: $\\binom{8+3}{3}=\\binom{11}3=165$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "Cuatro parejas se sientan en $8$ sillas en fila, y cada pareja debe quedar junta. ¿De cuántas maneras pueden sentarse?",
+      "options": [
+        "$384$",
+        "$24$",
+        "$192$",
+        "$40\\,320$"
+      ],
+      "correct_option": "$384$",
+      "difficulty": 1400,
+      "distractores": {
+        "$24$": "Ordena las parejas pero no a sus miembros",
+        "$192$": "Multiplica por 2 una sola vez por los órdenes dentro de las parejas",
+        "$40\\,320$": "Cuenta 8! sin la condición"
+      },
+      "solucion": "Las $4$ parejas como bloques se ordenan de $4!=24$ maneras, y dentro de cada pareja hay $2$ órdenes: $24\\cdot2^4=384$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "¿Cuántos subconjuntos de $\\{1,2,\\dots,8\\}$ tienen al menos dos elementos?",
+      "options": [
+        "$247$",
+        "$255$",
+        "$248$",
+        "$256$"
+      ],
+      "correct_option": "$247$",
+      "difficulty": 1250,
+      "distractores": {
+        "$255$": "Solo quita el conjunto vacío",
+        "$248$": "Quita los unitarios pero no el vacío",
+        "$256$": "Cuenta todos los subconjuntos posibles"
+      },
+      "solucion": "Hay $2^8=256$ subconjuntos en total. Se quitan el vacío y los $8$ que tienen un solo elemento: $256-1-8=247$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "¿Cuántos números de cinco cifras tienen al menos una cifra igual a $5$?",
+      "options": [
+        "$37\\,512$",
+        "$52\\,488$",
+        "$40\\,951$",
+        "$30\\,951$"
+      ],
+      "correct_option": "$37\\,512$",
+      "difficulty": 1350,
+      "distractores": {
+        "$52\\,488$": "Da los que no tienen ningún 5",
+        "$40\\,951$": "Resta 9^5 de 100 000",
+        "$30\\,951$": "Resta 9^5 de 90 000 sin cuidar la primera cifra"
+      },
+      "solucion": "Hay $90\\,000$ números de cinco cifras. Sin ningún $5$: la primera cifra tiene $8$ opciones (ni $0$ ni $5$) y cada una de las otras $9$: $8\\cdot9^4=52\\,488$. Quedan $90\\,000-52\\,488=37\\,512$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "¿Cuántos enteros del $1$ al $100$ no son ni cuadrados perfectos ni cubos perfectos?",
+      "options": [
+        "$88$",
+        "$86$",
+        "$90$",
+        "$96$"
+      ],
+      "correct_option": "$88$",
+      "difficulty": 1250,
+      "distractores": {
+        "$86$": "No descuenta los que son cuadrado y cubo a la vez",
+        "$90$": "Solo quita los cuadrados",
+        "$96$": "Solo quita los cubos"
+      },
+      "solucion": "Hay $10$ cuadrados y $4$ cubos ($1,8,27,64$). Son las dos cosas $1$ y $64$. Se quitan $10+4-2=12$: quedan $88$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "¿Cuántos números enteros del $1$ al $1\\,000$ tienen al menos una cifra $0$?",
+      "options": [
+        "$181$",
+        "$180$",
+        "$819$",
+        "$271$"
+      ],
+      "correct_option": "$181$",
+      "difficulty": 1400,
+      "distractores": {
+        "$180$": "Olvida contar el número 1000",
+        "$819$": "Da los que no tienen ningún 0",
+        "$271$": "Resta 9³ de 1000 como si todos tuvieran tres cifras"
+      },
+      "solucion": "Del $1$ al $999$, los que no tienen ceros son $9+81+729=819$, así que $999-819=180$ tienen alguno. Sumando el $1\\,000$: $181$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "¿Cuántas diagonales de un decágono regular no pasan por su centro?",
+      "options": [
+        "$30$",
+        "$35$",
+        "$25$",
+        "$40$"
+      ],
+      "correct_option": "$30$",
+      "difficulty": 1350,
+      "distractores": {
+        "$35$": "Cuenta todas las diagonales",
+        "$25$": "Descuenta 10 diagonales por el centro",
+        "$40$": "Usa n(n − 1)/2 − 5"
+      },
+      "solucion": "Un decágono tiene $\\frac{10\\cdot7}2=35$ diagonales. Pasan por el centro las que unen vértices opuestos: $5$. Quedan $30$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "Una caja tiene $900$ tarjetas con los números del $100$ al $999$. ¿Cuántas hay que sacar, como mínimo, para asegurar tres tarjetas cuyos números tengan la misma suma de cifras?",
+      "options": [
+        "$53$",
+        "$55$",
+        "$28$",
+        "$27$"
+      ],
+      "correct_option": "$53$",
+      "difficulty": 1650,
+      "distractores": {
+        "$55$": "Cree que todas las sumas tienen al menos dos tarjetas",
+        "$28$": "Toma una tarjeta por cada suma posible",
+        "$27$": "Cuenta las sumas posibles, de 1 a 27"
+      },
+      "solucion": "Las sumas posibles van de $1$ a $27$. La suma $1$ solo la tiene $100$ y la $27$ solo $999$; las demás tienen al menos $3$ tarjetas. En el peor caso se sacan $2$ de cada una de las $25$ sumas intermedias y las dos tarjetas únicas: $52$ sin tres iguales. La siguiente completa tres: $53$.",
+      "fuente": "adaptada de Canguro Matemático México 2013, nivel Estudiante, problema 12"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "En un grupo de $50$ personas, ¿cuál es el mayor número $k$ para el que se puede asegurar que al menos $k$ tienen el mismo signo del zodiaco ($12$ signos)?",
+      "options": [
+        "$5$",
+        "$4$",
+        "$6$",
+        "$12$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1150,
+      "distractores": {
+        "$4$": "Toma la parte entera de 50 entre 12",
+        "$6$": "Redondea de más la división 50/12",
+        "$12$": "Confunde las personas con los signos"
+      },
+      "solucion": "Con $4$ por signo caben $48$; con $50$ personas algún signo tiene al menos $5$, y se puede repartir para que ninguno tenga $6$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "¿Cuántos números hay que elegir del conjunto $\\{1,2,\\dots,100\\}$ para asegurar que dos de ellos sean consecutivos?",
+      "options": [
+        "$51$",
+        "$50$",
+        "$99$",
+        "$34$"
+      ],
+      "correct_option": "$51$",
+      "difficulty": 1350,
+      "distractores": {
+        "$50$": "Encuentra los 50 impares pero no suma uno",
+        "$99$": "Cree que hay que dejar fuera solo un número",
+        "$34$": "Toma uno de cada tres números"
+      },
+      "solucion": "Se agrupan en $50$ parejas $(1,2),(3,4),\\dots,(99,100)$. Con $51$ números dos caen en la misma pareja y son consecutivos. Con $50$ no basta: los $50$ impares no tienen consecutivos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "¿Cuál es la menor cantidad de enteros que hay que elegir para asegurar que dos de ellos tengan una suma o una diferencia múltiplo de $7$?",
+      "options": [
+        "$5$",
+        "$8$",
+        "$4$",
+        "$7$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1550,
+      "distractores": {
+        "$8$": "Usa los siete residuos más uno",
+        "$4$": "Cuenta los grupos de residuos sin agregar uno",
+        "$7$": "Cree que hacen falta tantos como el divisor"
+      },
+      "solucion": "Se agrupan los residuos módulo $7$ como $\\{0\\}$, $\\{1,6\\}$, $\\{2,5\\}$, $\\{3,4\\}$. Dos enteros del mismo grupo tienen suma o diferencia múltiplo de $7$. Con $5$ enteros dos comparten grupo. Con $4$ no alcanza: $0,1,2,3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "Un cajón tiene muchas medias de $4$ colores. A oscuras, ¿cuántas hay que sacar para asegurar $3$ pares, cada par del mismo color (los pares pueden repetir color)?",
+      "options": [
+        "$9$",
+        "$10$",
+        "$7$",
+        "$8$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1500,
+      "distractores": {
+        "$10$": "Cuenta 4 + 2·3",
+        "$7$": "Cree que cada media después de la cuarta forma un par",
+        "$8$": "No ve que 1, 1, 1 y 5 medias dan solo 2 pares"
+      },
+      "solucion": "Con $8$ medias puede haber solo $2$ pares: una de cada uno de tres colores y $5$ del cuarto. Con $9$, como mucho $4$ medias quedan sueltas (una por color), así que al menos $5$ forman pares y hay al menos $3$ pares.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se lanza un dado tres veces y se sabe que el tercer resultado es la suma de los dos primeros. ¿Cuál es la probabilidad de que al menos uno de los tres resultados sea $1$?",
+      "options": [
+        "$\\frac35$",
+        "$\\frac{11}{36}$",
+        "$\\frac{8}{15}$",
+        "$\\frac12$"
+      ],
+      "correct_option": "$\\frac35$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\frac{11}{36}$": "Usa los 36 resultados sin la condición",
+        "$\\frac{8}{15}$": "Calcula la probabilidad de que salga algún 2",
+        "$\\frac12$": "Cree que la condición no cambia nada"
+      },
+      "solucion": "Los casos posibles son las parejas con suma a lo más $6$: $15$. Tienen un $1$ en los dos primeros: $(1,1)$ a $(1,5)$ y $(2,1)$ a $(5,1)$, es decir, $9$ (el tercero nunca es $1$). La probabilidad es $\\frac9{15}=\\frac35$.",
+      "fuente": "adaptada de Canguro Matemático México 2010, nivel Estudiante, problema 9"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Hay tres cajas con $4$ bolas cada una: la primera tiene $1$ blanca y $3$ negras, la segunda $2$ blancas y $2$ negras, y la tercera $4$ blancas. Se elige una caja al azar y luego una bola al azar de esa caja. ¿Cuál es la probabilidad de que sea blanca?",
+      "options": [
+        "$\\frac{7}{12}$",
+        "$\\frac13$",
+        "$\\frac{1}{2}$",
+        "$\\frac{5}{8}$"
+      ],
+      "correct_option": "$\\frac{7}{12}$",
+      "difficulty": 1250,
+      "distractores": {
+        "$\\frac13$": "Solo cuenta la caja que tiene todas blancas",
+        "$\\frac{1}{2}$": "Cuenta las bolas como si fueran igual de probables",
+        "$\\frac{5}{8}$": "Promedia solo la primera y la tercera caja"
+      },
+      "solucion": "$P=\\frac13\\left(\\frac14+\\frac24+\\frac44\\right)=\\frac13\\cdot\\frac74=\\frac7{12}$.",
+      "fuente": "adaptada de Canguro Matemático México 2025, nivel Estudiante, problema 13"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se eligen al azar dos vértices distintos de un cubo. ¿Cuál es la probabilidad de que estén unidos por una arista?",
+      "options": [
+        "$\\frac37$",
+        "$\\frac3{14}$",
+        "$\\frac38$",
+        "$\\frac12$"
+      ],
+      "correct_option": "$\\frac37$",
+      "difficulty": 1400,
+      "distractores": {
+        "$\\frac3{14}$": "Cuenta las parejas como si tuvieran orden",
+        "$\\frac38$": "Divide las 3 aristas de un vértice entre 8",
+        "$\\frac12$": "Supone que la mitad de las parejas son vecinas"
+      },
+      "solucion": "Hay $\\binom82=28$ parejas de vértices y el cubo tiene $12$ aristas, una por cada pareja vecina. La probabilidad es $\\frac{12}{28}=\\frac37$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se lanzan dos dados de $8$ caras, numeradas del $1$ al $8$. ¿Cuál es la probabilidad de que la suma sea $9$?",
+      "options": [
+        "$\\frac18$",
+        "$\\frac{1}{15}$",
+        "$\\frac{1}{16}$",
+        "$\\frac{9}{64}$"
+      ],
+      "correct_option": "$\\frac18$",
+      "difficulty": 1150,
+      "distractores": {
+        "$\\frac{1}{15}$": "Cuenta las 15 sumas posibles como igual de probables",
+        "$\\frac{1}{16}$": "Cuenta solo las parejas con el primer dado menor",
+        "$\\frac{9}{64}$": "Cree que hay 9 maneras de sumar 9"
+      },
+      "solucion": "Hay $8\\cdot8=64$ resultados. Suman $9$ las parejas $(1,8),(2,7),\\dots,(8,1)$: $8$ casos. La probabilidad es $\\frac8{64}=\\frac18$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se lanzan tres monedas. ¿Cuál es la probabilidad de que no salgan las tres iguales?",
+      "options": [
+        "$\\frac34$",
+        "$\\frac14$",
+        "$\\frac12$",
+        "$\\frac78$"
+      ],
+      "correct_option": "$\\frac34$",
+      "difficulty": 1050,
+      "distractores": {
+        "$\\frac14$": "Da la probabilidad de que salgan iguales",
+        "$\\frac12$": "Cree que es igual de probable que salgan iguales o no",
+        "$\\frac78$": "Solo descuenta el caso de tres caras"
+      },
+      "solucion": "Salen las tres iguales en $2$ de los $8$ resultados. La probabilidad de que no sea así es $1-\\frac28=\\frac34$.",
+      "fuente": "propia"
+    }
+  ]
+}
