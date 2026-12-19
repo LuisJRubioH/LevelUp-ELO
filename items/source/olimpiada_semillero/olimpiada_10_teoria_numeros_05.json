@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Cuál es la cifra de las decenas de $7^{2026}$?",
+      "options": [
+        "$4$",
+        "$0$",
+        "$9$",
+        "$3$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1450,
+      "distractores": {
+        "$0$": "Supone que termina en 01 como 7 a la cuarta",
+        "$9$": "Da la cifra de las unidades",
+        "$3$": "Usa el ciclo de las unidades de 7"
+      },
+      "solucion": "Como $7^4=2\\,401$ termina en $01$, las dos últimas cifras de las potencias de $7$ se repiten cada $4$. Como $2026=4\\cdot506+2$, $7^{2026}$ termina igual que $7^2=49$. La cifra de las decenas es $4$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Cuál es el residuo de dividir $1!+2!+3!+\\dots+50!$ entre $12$?",
+      "options": [
+        "$9$",
+        "$33$",
+        "$0$",
+        "$3$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1300,
+      "distractores": {
+        "$33$": "Olvida reducir la suma 1 más 2 más 6 más 24",
+        "$0$": "Cree que todos los factoriales son múltiplos de 12",
+        "$3$": "Suma solo hasta 2 factorial"
+      },
+      "solucion": "Desde $4!=24$ todos los factoriales son múltiplos de $12$. Solo cuentan $1!+2!+3!=1+2+6=9$, que es el residuo.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "Un reloj de agujas marca las $9{:}00$. ¿Qué hora marcará dentro de $1\\,000$ horas?",
+      "options": [
+        "La $1{:}00$",
+        "Las $5{:}00$",
+        "Las $9{:}00$",
+        "Las $4{:}00$"
+      ],
+      "correct_option": "La $1{:}00$",
+      "difficulty": 1100,
+      "distractores": {
+        "Las $5{:}00$": "Avanza 8 horas en vez de 4",
+        "Las $9{:}00$": "Supone que 1000 es múltiplo de 12",
+        "Las $4{:}00$": "Da el residuo como si fuera la hora"
+      },
+      "solucion": "El reloj repite cada $12$ horas. Como $1\\,000=12\\cdot83+4$, basta avanzar $4$ horas desde las $9$: marcará la $1{:}00$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "En la lista $1, 11, 111, 1\\,111,\\dots$, el último número tiene $2\\,026$ unos. ¿Cuántos números de la lista son múltiplos de $3$?",
+      "options": [
+        "$675$",
+        "$676$",
+        "$1\\,013$",
+        "$2\\,026$"
+      ],
+      "correct_option": "$675$",
+      "difficulty": 1300,
+      "distractores": {
+        "$676$": "Cuenta también el número con 2026 unos",
+        "$1\\,013$": "Cuenta los que tienen un número par de unos",
+        "$2\\,026$": "Cree que todos son múltiplos de 3"
+      },
+      "solucion": "Un número formado por $k$ unos tiene suma de cifras $k$, así que es múltiplo de $3$ cuando $k$ lo es. Entre $1$ y $2\\,026$ hay $\\lfloor2026/3\\rfloor=675$ múltiplos de $3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "Un número $n$ deja residuo $3$ al dividirlo entre $7$. ¿Qué residuo deja $5n+4$ al dividirlo entre $7$?",
+      "options": [
+        "$5$",
+        "$19$",
+        "$4$",
+        "$1$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1150,
+      "distractores": {
+        "$19$": "Olvida reducir entre 7",
+        "$4$": "Cree que 5n es múltiplo de 7",
+        "$1$": "Suma 4 al residuo de 5 por 3 mal reducido"
+      },
+      "solucion": "Si $n=7k+3$, entonces $5n+4=35k+19$. Como $19=2\\cdot7+5$, el residuo es $5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "Sea $A$ el menor número de cuatro cifras distintas que es múltiplo de $9$, y $B$ el mayor número de tres cifras distintas que es múltiplo de $9$. ¿Cuánto vale $A-B$?",
+      "options": [
+        "$45$",
+        "$27$",
+        "$18$",
+        "$54$"
+      ],
+      "correct_option": "$45$",
+      "difficulty": 1400,
+      "distractores": {
+        "$27$": "Toma 999 como mayor de tres cifras distintas",
+        "$18$": "Usa 1008 como menor de cuatro cifras distintas",
+        "$54$": "Toma 972 como mayor de tres cifras distintas"
+      },
+      "solucion": "El menor de cuatro cifras distintas con suma de cifras múltiplo de $9$ es $1\\,026$. El mayor de tres cifras distintas con esa propiedad es $981$, porque $990$ y $999$ repiten cifras. La diferencia es $1\\,026-981=45$.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 4.º de ESO, problema 15"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿Cuál es la suma de las cifras del mayor número capicúa de tres cifras que es múltiplo de $15$?",
+      "options": [
+        "$18$",
+        "$15$",
+        "$21$",
+        "$9$"
+      ],
+      "correct_option": "$18$",
+      "difficulty": 1300,
+      "distractores": {
+        "$15$": "Usa el capicúa 555",
+        "$21$": "Toma 595, que no es múltiplo de 3",
+        "$9$": "Supone que el número puede terminar en 0"
+      },
+      "solucion": "Para ser múltiplo de $5$, un capicúa $\\overline{aba}$ debe terminar en $5$, así que $a=5$. Para ser múltiplo de $3$, $10+b$ debe serlo: $b=2,5,8$. El mayor es $585$, y $5+8+5=18$.",
+      "fuente": "adaptada de Canguro Matemático España 2024, 1.º de Bachillerato, problema 8"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "En una competición hay $13$ mujeres y $21$ hombres inscritos. Se quieren formar $6$ equipos del mismo tamaño, cada uno con tantas mujeres como hombres. ¿Cuántas personas más se deben inscribir como mínimo?",
+      "options": [
+        "$14$",
+        "$2$",
+        "$8$",
+        "$10$"
+      ],
+      "correct_option": "$14$",
+      "difficulty": 1300,
+      "distractores": {
+        "$2$": "Solo completa el total hasta 36",
+        "$8$": "Iguala hombres y mujeres sin pensar en los 6 equipos",
+        "$10$": "Lleva a todos a 18 sin respetar los inscritos"
+      },
+      "solucion": "Las mujeres y los hombres deben ser la misma cantidad, y esa cantidad debe repartirse en $6$ equipos: un múltiplo de $6$ que sea al menos $21$, o sea $24$. Faltan $24-13=11$ mujeres y $24-21=3$ hombres: $14$ personas.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 4.º de ESO, problema 14"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿Cuántos números de tres cifras son divisibles a la vez entre $7$ y entre $11$?",
+      "options": [
+        "$11$",
+        "$12$",
+        "$13$",
+        "$18$"
+      ],
+      "correct_option": "$11$",
+      "difficulty": 1150,
+      "distractores": {
+        "$12$": "Cuenta también el 77",
+        "$13$": "Cuenta los múltiplos hasta 1001",
+        "$18$": "Suma por separado múltiplos de 7 y de 11"
+      },
+      "solucion": "Son los múltiplos de $77$ entre $100$ y $999$: $77\\cdot2=154$ hasta $77\\cdot12=924$. Hay $12-2+1=11$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "Los números del $1$ al $20$ se separan en dos grupos y luego se quitan algunos para que el producto de los que quedan en cada grupo sea el mismo. ¿Cuál es el menor número de números que hay que quitar?",
+      "options": [
+        "$4$",
+        "$3$",
+        "$5$",
+        "$8$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1450,
+      "distractores": {
+        "$3$": "Olvida que el 11 aparece una sola vez",
+        "$5$": "Quita también el 7 sin necesidad",
+        "$8$": "Quita los ocho primos"
+      },
+      "solucion": "Si los productos son iguales, el producto de todos los que quedan es un cuadrado. En $20!$ los primos $11$, $13$, $17$ y $19$ aparecen una vez, así que hay que quitarlos. Con eso basta: por ejemplo, $6\\cdot14\\cdot15\\cdot16\\cdot18\\cdot20$ es igual al producto de los otros números que quedan.",
+      "fuente": "adaptada de Canguro Matemático España 2024, 1.º de Bachillerato, problema 27"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Cuántos números primos hay entre $100$ y $130$?",
+      "options": [
+        "$6$",
+        "$5$",
+        "$7$",
+        "$8$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1150,
+      "distractores": {
+        "$5$": "Olvida contar el 127",
+        "$7$": "Cuenta el 121 como primo",
+        "$8$": "Incluye el 111 y el 119"
+      },
+      "solucion": "Son $101$, $103$, $107$, $109$, $113$ y $127$. Los demás impares tienen divisores: $111=3\\cdot37$, $119=7\\cdot17$, $121=11^2$, $123=3\\cdot41$, $129=3\\cdot43$, y los terminados en $5$ son múltiplos de $5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "La suma de dos números primos es $2\\,029$. ¿Cuál es su producto?",
+      "options": [
+        "$4\\,054$",
+        "$2\\,029$",
+        "$4\\,050$",
+        "No existen"
+      ],
+      "correct_option": "$4\\,054$",
+      "difficulty": 1300,
+      "distractores": {
+        "$2\\,029$": "Da la suma en lugar del producto",
+        "$4\\,050$": "Usa 2025 como si fuera primo",
+        "No existen": "Cree que una suma impar de primos es imposible"
+      },
+      "solucion": "Una suma impar de dos primos exige que uno sea par, o sea $2$. El otro es $2\\,027$, que es primo. El producto es $2\\cdot2\\,027=4\\,054$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Cuál es el menor entero positivo que tiene exactamente $10$ divisores positivos?",
+      "options": [
+        "$48$",
+        "$512$",
+        "$80$",
+        "$60$"
+      ],
+      "correct_option": "$48$",
+      "difficulty": 1400,
+      "distractores": {
+        "$512$": "Usa solo una potencia de 2",
+        "$80$": "Usa 2 a la cuarta por 5",
+        "$60$": "Confunde el número de divisores"
+      },
+      "solucion": "Si $n=p^aq^b$, tiene $(a+1)(b+1)$ divisores. Para $10$: $p^9$ o $p^4q$. Lo menor es $2^4\\cdot3=48$, frente a $2^9=512$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "Dos rollos de tela de $84$ m y $126$ m se cortan en trozos iguales, lo más largos posible y sin que sobre tela. ¿Cuántos trozos se obtienen?",
+      "options": [
+        "$5$",
+        "$42$",
+        "$10$",
+        "$252$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1100,
+      "distractores": {
+        "$42$": "Da la longitud de cada trozo",
+        "$10$": "Usa trozos de 21 metros",
+        "$252$": "Usa el mcm de las longitudes"
+      },
+      "solucion": "La mayor longitud que divide a $84$ y a $126$ es $\\operatorname{mcd}(84,126)=42$ m. Salen $84\\div42=2$ y $126\\div42=3$ trozos: $5$ en total.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "¿Cuántos números del $1$ al $100$ no tienen ningún factor común mayor que $1$ con $30$?",
+      "options": [
+        "$26$",
+        "$24$",
+        "$27$",
+        "$34$"
+      ],
+      "correct_option": "$26$",
+      "difficulty": 1400,
+      "distractores": {
+        "$24$": "Cuenta solo hasta 90",
+        "$27$": "Cuenta también el 95",
+        "$34$": "Quita solo los múltiplos de 2 y de 3"
+      },
+      "solucion": "Deben ser impares y no múltiplos de $3$ ni de $5$. En cada bloque de $30$ hay $8$: $1,7,11,13,17,19,23,29$. Hasta $90$ son $24$, y entre $91$ y $100$ sirven $91$ y $97$. Total $26$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "¿Cuántos divisores positivos tienen en común $360$ y $252$?",
+      "options": [
+        "$9$",
+        "$36$",
+        "$6$",
+        "$12$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1250,
+      "distractores": {
+        "$36$": "Da el máximo común divisor",
+        "$6$": "Cuenta solo los divisores pares comunes",
+        "$12$": "Cuenta los divisores de 72"
+      },
+      "solucion": "Los divisores comunes son los divisores del mcd. Como $360=2^3\\cdot3^2\\cdot5$ y $252=2^2\\cdot3^2\\cdot7$, el mcd es $2^2\\cdot3^2=36$, que tiene $3\\cdot3=9$ divisores.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "¿Cuál es el mayor entero que, al dividir a $452$, $615$ y $778$, deja el mismo residuo en los tres casos?",
+      "options": [
+        "$163$",
+        "$1$",
+        "$326$",
+        "$13$"
+      ],
+      "correct_option": "$163$",
+      "difficulty": 1450,
+      "distractores": {
+        "$1$": "Cree que solo el 1 sirve",
+        "$326$": "Usa la diferencia entre el mayor y el menor",
+        "$13$": "Busca un divisor común pequeño"
+      },
+      "solucion": "Si dejan el mismo residuo, sus diferencias son múltiplos del divisor: $615-452=163$ y $778-615=163$. El mayor divisor posible es $163$, y en efecto los tres dejan residuo $126$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "Un entero positivo es aburrido si es capicúa y la suma de sus cifras es menor que su número de cifras. ¿Cuántos números aburridos hay menores que $100\\,000$?",
+      "options": [
+        "$7$",
+        "$2$",
+        "$5$",
+        "$9$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1450,
+      "distractores": {
+        "$2$": "Es la cuenta hasta 10000",
+        "$5$": "Olvida los capicúas de cinco cifras con dos unos centrales",
+        "$9$": "Cuenta también el 1 y el 11"
+      },
+      "solucion": "Con una o dos cifras no hay. Con tres, $101$; con cuatro, $1001$. Con cinco, $\\overline{abcba}$ con $2a+2b+c<5$: $10001$, $10101$, $10201$, $11011$ y $20002$. Total $7$.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 4.º de ESO, problema 22"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "Un número de tres cifras termina en $4$. Si esa cifra se pasa al principio, el $80\\%$ del número nuevo es $6$ unidades menor que el número original. ¿Cuál es el número original?",
+      "options": [
+        "$354$",
+        "$435$",
+        "$348$",
+        "$344$"
+      ],
+      "correct_option": "$354$",
+      "difficulty": 1400,
+      "distractores": {
+        "$435$": "Da el número nuevo",
+        "$348$": "Da el 80 por ciento del número nuevo",
+        "$344$": "Prueba solo con cifras repetidas"
+      },
+      "solucion": "Si el original es $10x+4$, con $x$ de dos cifras, el nuevo es $400+x$. La condición $0{,}8(400+x)=10x+4-6$ da $320+0{,}8x=10x-2$, o sea $9{,}2x=322$ y $x=35$. El número es $354$: $0{,}8\\cdot435=348=354-6$.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 4.º de ESO, problema 22"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "Una escuela tiene $2\\,026$ casilleros numerados del $1$ al $2\\,026$. Un día se roban todas las cifras $6$ de los números. ¿Cuántos casilleros quedan afectados?",
+      "options": [
+        "$545$",
+        "$202$",
+        "$600$",
+        "$542$"
+      ],
+      "correct_option": "$545$",
+      "difficulty": 1450,
+      "distractores": {
+        "$202$": "Cuenta solo los números que terminan en 6",
+        "$600$": "Cuenta las cifras 6 robadas y no los casilleros",
+        "$542$": "Olvida los números de 2006 a 2026 con un 6"
+      },
+      "solucion": "Del $1$ al $999$, los que no tienen ningún $6$ son $9^3-1=728$, así que $271$ sí tienen. Del $1\\,000$ al $1\\,999$ pasa lo mismo: $271$. Del $2\\,000$ al $2\\,026$ tienen un $6$: $2006$, $2016$ y $2026$. Total $271+271+3=545$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 4.º de ESO, problema 25"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "¿Cuántos números de tres cifras tienen la suma de sus cifras igual a $25$?",
+      "options": [
+        "$6$",
+        "$3$",
+        "$10$",
+        "$1$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1250,
+      "distractores": {
+        "$3$": "Solo cuenta 799, 979 y 997",
+        "$10$": "Cuenta repartos de 2 entre cuatro lugares",
+        "$1$": "Solo encuentra el 997"
+      },
+      "solucion": "Si a cada cifra le falta $a'$, $b'$, $c'$ para llegar a $9$, la suma de lo que falta es $27-25=2$. Hay $6$ maneras de repartir $2$ entre tres lugares: $997, 979, 799, 988, 898, 889$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "Cada día una pingüina trae $13$ peces: da $8$ al primer polluelo que ve y $5$ al otro. Tras varios días, uno de los polluelos ha comido $47$ peces. ¿Cuántos ha comido el otro?",
+      "options": [
+        "$44$",
+        "$47$",
+        "$57$",
+        "$31$"
+      ],
+      "correct_option": "$44$",
+      "difficulty": 1400,
+      "distractores": {
+        "$47$": "Supone que los dos comieron lo mismo",
+        "$57$": "Usa 8 días en lugar de 7",
+        "$31$": "Usa 6 días en lugar de 7"
+      },
+      "solucion": "Si pasaron $d$ días y ese polluelo fue visto primero $x$ veces, $8x+5(d-x)=47$, o sea $5d+3x=47$ con $0\\le x\\le d$. Solo sirve $d=7$, $x=4$. En $7$ días se repartieron $91$ peces, y el otro comió $91-47=44$.",
+      "fuente": "adaptada de Canguro Matemático España 2024, 4.º de ESO, problema 14"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "Un granjero tiene cestas con $6$, $9$, $11$, $14$, $17$ y $25$ huevos, cada una con huevos de gallina y de pato. Vende una cesta completa y nota que le quedan el doble de huevos de gallina que de pato. ¿Cuántos huevos tenía la cesta vendida?",
+      "options": [
+        "$25$",
+        "$17$",
+        "$6$",
+        "$11$"
+      ],
+      "correct_option": "$25$",
+      "difficulty": 1400,
+      "distractores": {
+        "$17$": "Elige la cesta que deja un total par",
+        "$6$": "Elige la cesta más pequeña",
+        "$11$": "No comprueba la divisibilidad entre 3"
+      },
+      "solucion": "Si quedan el doble de huevos de gallina que de pato, el total restante es múltiplo de $3$. El total es $82$, que deja residuo $1$ entre $3$, así que la cesta vendida también deja residuo $1$. Solo $25$ cumple: quedan $57$, con $38$ de gallina y $19$ de pato.",
+      "fuente": "adaptada de Canguro Matemático España 2024, 4.º de ESO, problema 26"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "Una constructora entrega $12$ garajes. Por cada uno a tiempo recibe $5\\,000$ pesos y por cada uno con retraso paga $2\\,000$. Al final recibe en total $39\\,000$ pesos. ¿Cuántos garajes entregó a tiempo?",
+      "options": [
+        "$9$",
+        "$8$",
+        "$7$",
+        "$3$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1150,
+      "distractores": {
+        "$8$": "Ignora el pago de la penalización",
+        "$7$": "Divide 39 entre 5 y redondea",
+        "$3$": "Da los garajes entregados con retraso"
+      },
+      "solucion": "Si $x$ llegaron a tiempo, $5\\,000x-2\\,000(12-x)=39\\,000$, es decir, $7x-24=39$. Entonces $x=9$.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 4.º de ESO, problema 16"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "Pedro y Matías juegan varias partidas de ajedrez, sin empates, y quien pierde da $15$ caramelos al otro. Pedro ganó $4$ partidas, pero al final tiene $90$ caramelos menos que al principio. ¿Cuántas partidas jugaron?",
+      "options": [
+        "$14$",
+        "$10$",
+        "$6$",
+        "$18$"
+      ],
+      "correct_option": "$14$",
+      "difficulty": 1200,
+      "distractores": {
+        "$10$": "Da las partidas que perdió Pedro",
+        "$6$": "Divide 90 entre 15 sin sumar las victorias",
+        "$18$": "Suma 4 a las pérdidas dos veces"
+      },
+      "solucion": "Si Pedro perdió $p$ partidas, su balance es $15\\cdot4-15p=-90$, o sea $p=10$. Jugaron $4+10=14$ partidas.",
+      "fuente": "adaptada de Canguro Matemático España 2024, 4.º de ESO, problema 28"
+    }
+  ]
+}

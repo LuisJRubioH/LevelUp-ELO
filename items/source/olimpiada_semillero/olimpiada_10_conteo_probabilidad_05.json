@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "Una heladería tiene $6$ sabores. Un cono lleva uno o dos sabores distintos, sin importar el orden. ¿Cuántos conos distintos se pueden pedir?",
+      "options": [
+        "$21$",
+        "$36$",
+        "$15$",
+        "$42$"
+      ],
+      "correct_option": "$21$",
+      "difficulty": 1200,
+      "distractores": {
+        "$36$": "Cuenta los dos sabores en orden y permite repetir",
+        "$15$": "Solo cuenta los conos de dos sabores",
+        "$42$": "Cuenta los conos de dos sabores en orden"
+      },
+      "solucion": "Por el principio de la suma: hay $6$ conos de un sabor y $\\binom62=15$ de dos sabores distintos. En total $6+15=21$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "¿Cuántos números capicúas de cuatro cifras son pares?",
+      "options": [
+        "$40$",
+        "$50$",
+        "$400$",
+        "$45$"
+      ],
+      "correct_option": "$40$",
+      "difficulty": 1250,
+      "distractores": {
+        "$50$": "Permite que el número empiece por 0",
+        "$400$": "Elige libremente las dos cifras centrales",
+        "$45$": "Cuenta los capicúas impares"
+      },
+      "solucion": "Un capicúa de cuatro cifras es $\\overline{abba}$. Para ser par, $a$ es par y distinto de $0$: $2,4,6,8$. La cifra $b$ es libre: $10$ opciones. Son $4\\cdot10=40$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "Un día circularon $30$ trenes, cada uno entre dos de las ciudades $M$, $N$, $O$, $P$ y $Q$. De cada una de $M$, $N$, $O$ y $P$ salieron o llegaron $12$ trenes. ¿Cuántos trenes salieron de $Q$ o llegaron a ella?",
+      "options": [
+        "$12$",
+        "$6$",
+        "$18$",
+        "$0$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 1300,
+      "distractores": {
+        "$6$": "Reparte los 30 trenes entre cinco ciudades",
+        "$18$": "Resta 12 de 30",
+        "$0$": "Supone que las cuatro ciudades cubren todos los trenes"
+      },
+      "solucion": "Cada tren toca dos ciudades, así que la suma de los trenes de cada ciudad es $2\\cdot30=60$. Las cuatro primeras suman $48$, y a $Q$ le quedan $60-48=12$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 1.º de Bachillerato, problema 14"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "Una contraseña tiene $3$ caracteres, elegidos entre las letras $A, B, C$ y las cifras $1, 2$, y debe empezar por una letra. ¿Cuántas contraseñas hay?",
+      "options": [
+        "$75$",
+        "$125$",
+        "$27$",
+        "$18$"
+      ],
+      "correct_option": "$75$",
+      "difficulty": 1050,
+      "distractores": {
+        "$125$": "No exige empezar por letra",
+        "$27$": "Usa solo las tres letras",
+        "$18$": "No deja repetir caracteres"
+      },
+      "solucion": "El primer carácter es una de $3$ letras, y los otros dos pueden ser cualquiera de los $5$ caracteres. Son $3\\cdot5\\cdot5=75$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "Elena visitará a su abuela $20$ días seguidos. La abuela lee cuentos los lunes, jueves y domingos. Si Elena elige bien el día de llegada, ¿en cuántas lecturas puede estar como máximo?",
+      "options": [
+        "$9$",
+        "$8$",
+        "$6$",
+        "$10$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1250,
+      "distractores": {
+        "$8$": "Cuenta solo semanas completas y no aprovecha los días extra",
+        "$6$": "Cuenta solo dos semanas",
+        "$10$": "Supone que los seis días sobrantes tienen tres lecturas"
+      },
+      "solucion": "Veinte días son $2$ semanas completas, con $6$ lecturas, más $6$ días. Si esos $6$ días van de jueves a martes, incluyen jueves, domingo y lunes: $3$ lecturas más. Dentro de una semana solo uno de los días se queda fuera, así que no puede haber más de $9$.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 1.º de Bachillerato, problema 11"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "¿Cuántos subconjuntos $\\{a,b,c\\}$ de $\\{1,2,\\dots,13\\}$ cumplen $a+c=2b$, es decir, forman una progresión aritmética?",
+      "options": [
+        "$36$",
+        "$72$",
+        "$49$",
+        "$30$"
+      ],
+      "correct_option": "$36$",
+      "difficulty": 1400,
+      "distractores": {
+        "$72$": "Cuenta cada progresión en los dos sentidos",
+        "$49$": "Es la cuenta para el conjunto hasta 15",
+        "$30$": "Olvida las progresiones de diferencia 6"
+      },
+      "solucion": "Se elige la diferencia $d$ y el primer término: para $d$ de $1$ a $6$ hay $13-2d$ progresiones: $11+9+7+5+3+1=36$.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 4.º de ESO, problema 23"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "Los números del $1$ al $6$ se escriben en una tabla de $2$ filas y $3$ columnas, uno por casilla, de modo que las tres columnas tengan la misma suma. ¿De cuántas maneras se puede hacer?",
+      "options": [
+        "$48$",
+        "$6$",
+        "$8$",
+        "$720$"
+      ],
+      "correct_option": "$48$",
+      "difficulty": 1400,
+      "distractores": {
+        "$6$": "Solo cuenta el orden de las columnas",
+        "$8$": "Solo cuenta qué número va arriba en cada columna",
+        "$720$": "Cuenta todas las tablas posibles"
+      },
+      "solucion": "La suma total es $21$, así que cada columna suma $7$ y sus parejas son $\\{1,6\\}$, $\\{2,5\\}$ y $\\{3,4\\}$. Las parejas se ordenan en las columnas de $3!=6$ maneras y cada una se pone de $2$ formas: $6\\cdot8=48$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 1.º de Bachillerato, problema 28"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "Ocho sobres contienen los números $1, 2, 4, 8, 16, 32, 64$ y $128$. Eva toma algunos y Alicia el resto. La suma de Eva es $51$ más que la de Alicia. ¿Cuántos sobres tomó Eva?",
+      "options": [
+        "$4$",
+        "$5$",
+        "$3$",
+        "$6$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1400,
+      "distractores": {
+        "$5$": "Usa una diferencia de 31",
+        "$3$": "Olvida el sobre con el 1",
+        "$6$": "Suma la diferencia a la mitad del total"
+      },
+      "solucion": "El total es $255$. Si Eva tiene $E$, entonces $E-(255-E)=51$ y $E=153$. Como cada número es una potencia de $2$ distinta, $153=128+16+8+1$ se escribe de una sola manera: Eva tomó $4$ sobres.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 1.º de Bachillerato, problema 17"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "En una cuadrícula, ¿cuántos caminos van de la esquina inferior izquierda a la superior derecha de un rectángulo de $4\\times3$ cuadros, avanzando solo hacia la derecha o hacia arriba por las líneas?",
+      "options": [
+        "$35$",
+        "$12$",
+        "$7$",
+        "$70$"
+      ],
+      "correct_option": "$35$",
+      "difficulty": 1250,
+      "distractores": {
+        "$12$": "Multiplica los lados del rectángulo",
+        "$7$": "Cuenta solo el número de pasos",
+        "$70$": "Usa un cuadrado de 4 por 4"
+      },
+      "solucion": "Cada camino tiene $4$ pasos a la derecha y $3$ hacia arriba, $7$ en total. Basta elegir cuáles $3$ son hacia arriba: $\\binom73=35$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "¿De cuántas maneras se pueden sentar $5$ personas alrededor de una mesa redonda, si solo importa quién queda al lado de quién y en qué orden, y no la silla exacta?",
+      "options": [
+        "$24$",
+        "$120$",
+        "$12$",
+        "$60$"
+      ],
+      "correct_option": "$24$",
+      "difficulty": 1250,
+      "distractores": {
+        "$120$": "Cuenta las sillas como distintas",
+        "$12$": "Considera también iguales las ordenaciones reflejadas",
+        "$60$": "Divide entre dos en lugar de entre cinco"
+      },
+      "solucion": "Si las sillas fueran distintas habría $5!=120$ maneras, pero cada ronda se repite al girar la mesa de $5$ formas. Son $\\frac{120}5=4!=24$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "Se marcan varios puntos en una recta y se consideran todos los segmentos cuyos extremos son dos de ellos. Uno de los puntos queda en el interior de $60$ segmentos y otro en el interior de $72$. ¿Cuántos puntos se marcaron?",
+      "options": [
+        "$18$",
+        "$17$",
+        "$16$",
+        "$12$"
+      ],
+      "correct_option": "$18$",
+      "difficulty": 1500,
+      "distractores": {
+        "$17$": "Da la suma de los puntos a la izquierda y a la derecha",
+        "$16$": "Usa 4 por 15 y 6 por 12 sin comprobar",
+        "$12$": "Iguala el número de puntos a un divisor común"
+      },
+      "solucion": "Un punto con $i$ puntos a la izquierda y $j$ a la derecha está dentro de $ij$ segmentos, y $i+j$ es el total menos uno. Para $60$ las sumas posibles son $61,32,23,19,17,16$ y para $72$ son $73,38,27,22,18,17$. La única común es $17$, así que hay $18$ puntos.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 1.º de Bachillerato, problema 30"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "Sofía tiene $40$ triángulos rectángulos isósceles iguales. ¿Cuántos tamaños distintos de cuadrado puede formar usando algunos de ellos?",
+      "options": [
+        "$7$",
+        "$4$",
+        "$3$",
+        "$8$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1450,
+      "distractores": {
+        "$4$": "Solo usa lados múltiplos del cateto",
+        "$3$": "Solo usa lados múltiplos de la hipotenusa",
+        "$8$": "Incluye el cuadrado de 50 triángulos"
+      },
+      "solucion": "Un cuadrado con lado igual a $m$ catetos usa $2m^2$ triángulos, y uno con lado igual a $m$ hipotenusas usa $4m^2$. Con a lo sumo $40$: $2,8,18,32$ y $4,16,36$. Son $7$ tamaños.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 4.º de ESO, problema 29"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "Cristina coloca diez cartas de las numeradas del $1$ al $15$ en los vértices de un decágono, de modo que la suma de las dos cartas de cada lado sea múltiplo de $3$. ¿Cuál es la suma de las cinco cartas que no colocó?",
+      "options": [
+        "$45$",
+        "$40$",
+        "$50$",
+        "$15$"
+      ],
+      "correct_option": "$45$",
+      "difficulty": 1450,
+      "distractores": {
+        "$40$": "Deja fuera las que dejan residuo 1",
+        "$50$": "Deja fuera las que dejan residuo 2",
+        "$15$": "Da solo la mayor carta excluida"
+      },
+      "solucion": "Si una carta múltiplo de $3$ estuviera, sus vecinas también tendrían que serlo, y así todas; pero solo hay $5$. Entonces se alternan las de residuo $1$ y $2$, cinco de cada tipo. Quedan fuera $3,6,9,12,15$, que suman $45$.",
+      "fuente": "adaptada de Canguro Matemático España 2024, 1.º de Bachillerato, problema 19"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "Un pingüino, un perro, un gato y una rana pesan, de mayor a menor, cantidades enteras y distintas de kilos. Juntos pesan $22$ kilos y el perro pesa $9$. ¿Cuánto pesa el gato?",
+      "options": [
+        "$2$",
+        "$3$",
+        "$4$",
+        "$1$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1250,
+      "distractores": {
+        "$3$": "Supone que la rana pesa 2 kilos",
+        "$4$": "Reparte por igual lo que queda",
+        "$1$": "Confunde el gato con la rana"
+      },
+      "solucion": "El pingüino pesa al menos $10$, así que el gato y la rana juntos pesan como mucho $22-9-10=3$. Con pesos distintos y enteros, solo puede ser $2$ y $1$: el gato pesa $2$.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 4.º de ESO, problema 5"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "Los vértices de una pirámide de base cuadrada se marcan con $1, 2, 3, 4, 5$. En cada cara se suman sus vértices. Las cuatro caras triangulares dan $8$, $9$, $11$ y $12$. ¿Cuánto da la base?",
+      "options": [
+        "$10$",
+        "$15$",
+        "$40$",
+        "$5$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 1400,
+      "distractores": {
+        "$15$": "Suma los cinco números",
+        "$40$": "Suma las cuatro caras triangulares",
+        "$5$": "Da el número de la cúspide"
+      },
+      "solucion": "Cada vértice de la base está en dos caras triangulares y la cúspide en las cuatro. Si la cúspide es $c$, la suma de las caras es $4c+2(15-c)=2c+30=40$, así que $c=5$. La base suma $15-5=10$.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 1.º de Bachillerato, problema 25"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "¿Cuántos estudiantes debe tener como mínimo un colegio para asegurar que dos tengan las mismas iniciales de nombre y apellido, con un alfabeto de $27$ letras?",
+      "options": [
+        "$730$",
+        "$729$",
+        "$28$",
+        "$55$"
+      ],
+      "correct_option": "$730$",
+      "difficulty": 1300,
+      "distractores": {
+        "$729$": "Olvida el estudiante que fuerza la coincidencia",
+        "$28$": "Considera solo una inicial",
+        "$55$": "Suma las letras en vez de multiplicar"
+      },
+      "solucion": "Hay $27\\cdot27=729$ parejas de iniciales. Con $729$ estudiantes todos podrían ser distintos; con $730$, por el principio del palomar, dos coinciden.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "¿Cuántas veces hay que lanzar un dado como mínimo para asegurar que algún resultado salga $4$ veces?",
+      "options": [
+        "$19$",
+        "$18$",
+        "$24$",
+        "$7$"
+      ],
+      "correct_option": "$19$",
+      "difficulty": 1150,
+      "distractores": {
+        "$18$": "Olvida el lanzamiento que fuerza la coincidencia",
+        "$24$": "Multiplica 4 por 6",
+        "$7$": "Asegura solo dos veces el mismo resultado"
+      },
+      "solucion": "Con $18$ lanzamientos podría salir cada cara exactamente $3$ veces. El lanzamiento $19$ hace que alguna cara llegue a $4$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "En un cuadrado de lado $4$, dividido en $16$ cuadraditos de lado $1$, se marcan $33$ puntos. ¿Cuál es el mayor número de puntos que se puede asegurar que hay en un mismo cuadradito?",
+      "options": [
+        "$3$",
+        "$2$",
+        "$4$",
+        "$33$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1250,
+      "distractores": {
+        "$2$": "Divide 33 entre 16 y redondea hacia abajo",
+        "$4$": "Redondea con un punto de más",
+        "$33$": "Supone que todos caen en uno"
+      },
+      "solucion": "Si cada cuadradito tuviera a lo sumo $2$ puntos, habría como mucho $32$. Como hay $33$, alguno tiene al menos $3$. Repartiendo $2$ o $3$ por cuadradito se ve que no se puede asegurar más.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "En una fiesta hay $20$ personas y cada una cuenta cuántas otras conoce, siendo mutuo el conocerse. ¿Cuántos valores distintos pueden aparecer como máximo entre esas $20$ cuentas?",
+      "options": [
+        "$19$",
+        "$20$",
+        "$10$",
+        "$18$"
+      ],
+      "correct_option": "$19$",
+      "difficulty": 1500,
+      "distractores": {
+        "$20$": "Usa todos los valores de 0 a 19",
+        "$10$": "Supone que las cuentas van por parejas",
+        "$18$": "Descarta a la vez el 0 y el 19 y otro valor"
+      },
+      "solucion": "Cada cuenta está entre $0$ y $19$, pero no pueden aparecer las dos: si alguien conoce a todos, nadie conoce a $0$. Así que hay a lo sumo $19$ valores, y por el palomar dos personas tienen la misma cuenta. Con $19$ valores sí se puede lograr.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "Se eligen enteros cualesquiera. ¿Cuántos hay que elegir como mínimo para asegurar que dos de ellos tengan la misma última cifra?",
+      "options": [
+        "$11$",
+        "$10$",
+        "$9$",
+        "$20$"
+      ],
+      "correct_option": "$11$",
+      "difficulty": 1050,
+      "distractores": {
+        "$10$": "Olvida el número que fuerza la coincidencia",
+        "$9$": "Excluye el 0 como última cifra",
+        "$20$": "Asegura dos de cada cifra"
+      },
+      "solucion": "Hay $10$ últimas cifras posibles. Con $10$ números podrían ser todas distintas; con $11$, dos coinciden.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se lanzan tres dados. ¿Cuál es la probabilidad de que la suma sea $10$?",
+      "options": [
+        "$\\frac18$",
+        "$\\frac1{16}$",
+        "$\\frac{10}{216}$",
+        "$\\frac16$"
+      ],
+      "correct_option": "$\\frac18$",
+      "difficulty": 1400,
+      "distractores": {
+        "$\\frac1{16}$": "Toma las dieciséis sumas como igual de probables",
+        "$\\frac{10}{216}$": "Cuenta solo una ordenación de cada suma",
+        "$\\frac16$": "Supone que es igual a sacar un número en un dado"
+      },
+      "solucion": "Hay $216$ resultados. Los que suman $10$ son $27$: las ternas $\\{1,3,6\\},\\{1,4,5\\},\\{2,3,5\\}$ dan $6$ órdenes cada una, y $\\{2,2,6\\},\\{2,4,4\\},\\{3,3,4\\}$ dan $3$. La probabilidad es $\\frac{27}{216}=\\frac18$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se elige al azar un número de tres cifras. ¿Cuál es la probabilidad de que sus tres cifras sean distintas?",
+      "options": [
+        "$\\frac{18}{25}$",
+        "$\\frac{18}{20}$",
+        "$\\frac7{10}$",
+        "$\\frac9{10}$"
+      ],
+      "correct_option": "$\\frac{18}{25}$",
+      "difficulty": 1300,
+      "distractores": {
+        "$\\frac{18}{20}$": "Cuenta 720 casos favorables",
+        "$\\frac7{10}$": "Toma las cifras del 0 al 9 sin quitar el cero inicial",
+        "$\\frac9{10}$": "Solo exige que la última cifra sea distinta"
+      },
+      "solucion": "Hay $900$ números de tres cifras. Con cifras distintas hay $9\\cdot9\\cdot8=648$. La probabilidad es $\\frac{648}{900}=\\frac{18}{25}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "En una urna hay $30$ bolas numeradas del $1$ al $30$. Se saca una al azar. ¿Cuál es la probabilidad de que su número divida a $30$?",
+      "options": [
+        "$\\frac4{15}$",
+        "$\\frac15$",
+        "$\\frac1{10}$",
+        "$\\frac13$"
+      ],
+      "correct_option": "$\\frac4{15}$",
+      "difficulty": 1150,
+      "distractores": {
+        "$\\frac15$": "Olvida el 1 y el 30 como divisores",
+        "$\\frac1{10}$": "Cuenta solo los divisores primos",
+        "$\\frac13$": "Cuenta los múltiplos de 3"
+      },
+      "solucion": "Los divisores de $30$ son $1,2,3,5,6,10,15,30$: $8$ de las $30$ bolas. La probabilidad es $\\frac8{30}=\\frac4{15}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Cuatro amigos, entre ellos Ana y Beto, se sientan al azar en una fila de cuatro sillas. ¿Cuál es la probabilidad de que Ana y Beto queden juntos?",
+      "options": [
+        "$\\frac12$",
+        "$\\frac14$",
+        "$\\frac13$",
+        "$\\frac16$"
+      ],
+      "correct_option": "$\\frac12$",
+      "difficulty": 1250,
+      "distractores": {
+        "$\\frac14$": "Cuenta solo un orden de Ana y Beto",
+        "$\\frac13$": "Toma tres parejas de sillas sin orden",
+        "$\\frac16$": "Divide entre las seis parejas de amigos"
+      },
+      "solucion": "Hay $4!=24$ ordenaciones. Para que queden juntos, se tratan como un bloque: $3!$ ordenaciones del bloque con los otros dos, por $2$ órdenes dentro del bloque, $12$ casos. La probabilidad es $\\frac{12}{24}=\\frac12$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se lanzan dos monedas y un dado. ¿Cuál es la probabilidad de obtener dos caras y un número par?",
+      "options": [
+        "$\\frac18$",
+        "$\\frac14$",
+        "$\\frac38$",
+        "$\\frac1{12}$"
+      ],
+      "correct_option": "$\\frac18$",
+      "difficulty": 1100,
+      "distractores": {
+        "$\\frac14$": "Olvida la condición del dado",
+        "$\\frac38$": "Suma las dos probabilidades",
+        "$\\frac1{12}$": "Usa un tercio para el número par"
+      },
+      "solucion": "Las dos caras tienen probabilidad $\\frac14$ y el número par $\\frac12$. Como son independientes, la probabilidad es $\\frac14\\cdot\\frac12=\\frac18$.",
+      "fuente": "propia"
+    }
+  ]
+}

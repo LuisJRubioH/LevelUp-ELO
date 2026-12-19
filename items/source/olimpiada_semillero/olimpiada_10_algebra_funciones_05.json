@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "En una cafetería todas las ensaladas cuestan lo mismo, igual que los pasteles y los sándwiches. Un pastel y dos ensaladas cuestan $2\\,200$ pesos; una ensalada y dos sándwiches, $3\\,000$; un sándwich y dos pasteles, $2\\,300$. ¿Cuánto cuesta un sándwich?",
+      "options": [
+        "$1\\,100$ pesos",
+        "$800$ pesos",
+        "$600$ pesos",
+        "$2\\,500$ pesos"
+      ],
+      "correct_option": "$1\\,100$ pesos",
+      "difficulty": 1300,
+      "distractores": {
+        "$800$ pesos": "Da el precio de la ensalada",
+        "$600$ pesos": "Da el precio del pastel",
+        "$2\\,500$ pesos": "Da el precio de un producto de cada tipo"
+      },
+      "solucion": "Sumando las tres compras, se pagan $3$ de cada producto por $7\\,500$, así que uno de cada uno cuesta $2\\,500$. Llamando $P$, $E$, $S$ a los precios: $P+2E=2\\,200$, $E+2S=3\\,000$ y $S+2P=2\\,300$. Resolviendo, $P=600$, $E=800$ y $S=1\\,100$.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 4.º de ESO, problema 26"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Pedro compra un libro con ayuda de su padre y sus dos hermanos. El padre pone la mitad de lo que ponen los hermanos juntos, el hermano mayor pone un tercio de lo que ponen los demás, y el menor pone $15$ mil pesos. ¿Cuánto cuesta el libro?",
+      "options": [
+        "$36$ mil pesos",
+        "$24$ mil pesos",
+        "$27$ mil pesos",
+        "$45$ mil pesos"
+      ],
+      "correct_option": "$36$ mil pesos",
+      "difficulty": 1250,
+      "distractores": {
+        "$24$ mil pesos": "Usa 10 mil para el hermano menor",
+        "$27$ mil pesos": "Olvida el aporte del padre",
+        "$45$ mil pesos": "Hace que el padre ponga lo mismo que los hermanos"
+      },
+      "solucion": "Si el libro cuesta $L$, el mayor pone un tercio de lo de los demás, o sea $\\frac L4$. Los hermanos juntos ponen $\\frac L4+15$ y el padre la mitad de eso. Entonces $L=\\frac32\\left(\\frac L4+15\\right)$, que da $\\frac58L=22{,}5$ y $L=36$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 1.º de Bachillerato, problema 16"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Cuatro hermanos tienen estaturas distintas. Tomás es más bajo que Valeria en tantos centímetros como es más alto que Pablo. Tomás mide $170$ cm y el promedio de los cuatro es $165$ cm. ¿Cuánto mide el cuarto hermano?",
+      "options": [
+        "$150$ cm",
+        "$165$ cm",
+        "$160$ cm",
+        "$140$ cm"
+      ],
+      "correct_option": "$150$ cm",
+      "difficulty": 1250,
+      "distractores": {
+        "$165$ cm": "Da el promedio de estaturas",
+        "$160$ cm": "Resta 10 sin usar la suma total",
+        "$140$ cm": "Cuenta a Tomás dos veces"
+      },
+      "solucion": "Valeria y Pablo están a la misma distancia de Tomás, uno por arriba y otro por abajo, así que suman $2\\cdot170=340$. La suma de los cuatro es $4\\cdot165=660$, y el cuarto mide $660-170-340=150$ cm.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 1.º de Bachillerato, problema 17"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Una persona reparte su fortuna entre tres sobrinos en proporción a $2$, $3$ y $4$. Luego cambia el reparto a $3$, $4$ y $5$, y uno de los sobrinos sigue recibiendo $60$ millones. ¿Cuál es la fortuna?",
+      "options": [
+        "$180$ millones",
+        "$240$ millones",
+        "$540$ millones",
+        "$120$ millones"
+      ],
+      "correct_option": "$180$ millones",
+      "difficulty": 1300,
+      "distractores": {
+        "$240$ millones": "Usa la parte de 4 entre 12",
+        "$540$ millones": "Multiplica 60 por 9",
+        "$120$ millones": "Usa la parte de 2 entre 9"
+      },
+      "solucion": "El sobrino del medio recibía $\\frac39=\\frac13$ y luego $\\frac4{12}=\\frac13$: es el que no cambia. Entonces $\\frac13$ de la fortuna son $60$ millones, y la fortuna es $180$ millones.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 4.º de ESO, problema 13"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Olga camina la mitad del tiempo total a $3$ km/h, la mitad de la distancia total a $4$ km/h y el resto del tiempo a $5$ km/h. ¿Qué fracción del tiempo total caminó a $5$ km/h?",
+      "options": [
+        "$\\frac1{18}$",
+        "$\\frac16$",
+        "$\\frac1{14}$",
+        "$\\frac14$"
+      ],
+      "correct_option": "$\\frac1{18}$",
+      "difficulty": 1500,
+      "distractores": {
+        "$\\frac16$": "Reparte el tiempo en tres partes iguales",
+        "$\\frac1{14}$": "Usa las velocidades 2, 3 y 4",
+        "$\\frac14$": "Supone que la otra mitad del tiempo se divide por igual"
+      },
+      "solucion": "Sea $T$ el tiempo total y $t$ el tiempo a $5$ km/h. En $\\frac T2$ recorre $\\frac{3T}2$. La distancia total cumple $\\frac D2=\\frac{3T}2+5t$, o sea $D=3T+10t$, y el tramo a $4$ km/h dura $\\frac D8$. Como $\\frac T2=\\frac D8+t$, queda $4T=3T+10t+8t$, así que $t=\\frac T{18}$.",
+      "fuente": "adaptada de Canguro Matemático España 2024, 1.º de Bachillerato, problema 26"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Cinco cajas tienen la misma cantidad de bombones. Las cinco juntas tienen menos de $120$, pero cuatro de ellas tienen más de $90$. ¿Cuántos bombones hay en las cinco cajas?",
+      "options": [
+        "$115$",
+        "$92$",
+        "$120$",
+        "$110$"
+      ],
+      "correct_option": "$115$",
+      "difficulty": 1300,
+      "distractores": {
+        "$92$": "Da los bombones de cuatro cajas",
+        "$120$": "Toma el límite de 120 como posible",
+        "$110$": "Usa 22 por caja"
+      },
+      "solucion": "Si cada caja tiene $x$, entonces $5x<120$ y $4x>90$, o sea $22{,}5<x<24$. Solo sirve $x=23$, y el total es $115$.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 4.º de ESO, problema 11"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Tres niñas trajeron juguetes, al menos uno cada una. Ana trajo $6$ más que Blanca y $11$ más que Carmen. ¿Cuál es el menor número total de juguetes?",
+      "options": [
+        "$19$",
+        "$17$",
+        "$12$",
+        "$20$"
+      ],
+      "correct_option": "$19$",
+      "difficulty": 1200,
+      "distractores": {
+        "$17$": "Supone que Blanca trajo 1",
+        "$12$": "Da solo los juguetes de Ana",
+        "$20$": "Suma un juguete de más a cada una"
+      },
+      "solucion": "Carmen es la que menos tiene: con $1$, Ana tiene $12$ y Blanca $6$. El total es $12+6+1=19$.",
+      "fuente": "adaptada de Canguro Matemático España 2024, 4.º de ESO, problema 1"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Dos edificios están a $300$ m. En uno viven $120$ estudiantes y en el otro $80$. ¿Cuál es la menor distancia total que caminan todos si se pone una parada de bus en el mejor lugar de la calle entre ellos?",
+      "options": [
+        "$24\\,000$ m",
+        "$36\\,000$ m",
+        "$30\\,000$ m",
+        "$12\\,000$ m"
+      ],
+      "correct_option": "$24\\,000$ m",
+      "difficulty": 1400,
+      "distractores": {
+        "$36\\,000$ m": "Pone la parada junto al edificio de 80",
+        "$30\\,000$ m": "Pone la parada en el punto medio",
+        "$12\\,000$ m": "Divide entre dos la distancia correcta"
+      },
+      "solucion": "Si la parada está a $x$ m del edificio grande, la distancia total es $120x+80(300-x)=24\\,000+40x$, que es menor con $x=0$: junto al edificio de $120$. Entonces caminan $80\\cdot300=24\\,000$ m.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 1.º de Bachillerato, problema 11"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Un ascensor puede llevar $8$ adultos o $20$ niños. Si ya subieron $5$ adultos, ¿cuántos niños pueden subir como máximo?",
+      "options": [
+        "$7$",
+        "$15$",
+        "$8$",
+        "$3$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1200,
+      "distractores": {
+        "$15$": "Resta 5 de 20",
+        "$8$": "Redondea hacia arriba 7,5",
+        "$3$": "Cuenta los adultos que faltan"
+      },
+      "solucion": "El límite del ascensor equivale a $20$ niños, así que un adulto pesa como $\\frac{20}8=2{,}5$ niños. Los $5$ adultos ocupan lo de $12{,}5$ niños y queda espacio para $7{,}5$. Como no se puede subir medio niño, el máximo es $7$.",
+      "fuente": "adaptada de Canguro Matemático España 2024, 4.º de ESO, problema 8"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "¿Cuántos enteros $x$ cumplen $\\frac13<\\frac x{12}<\\frac34$?",
+      "options": [
+        "$4$",
+        "$5$",
+        "$6$",
+        "$3$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1150,
+      "distractores": {
+        "$5$": "Incluye el extremo x igual a 9",
+        "$6$": "Incluye los dos extremos",
+        "$3$": "Deja fuera el 8"
+      },
+      "solucion": "Multiplicando todos los miembros por $12$, que es positivo, queda $4<x<9$. Los enteros estrictamente entre $4$ y $9$ son $5,6,7,8$: cuatro valores.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Cada $100$ m de subida la temperatura baja $0{,}6^\\circ$C. En la cima de una montaña hay $9^\\circ$C cuando al nivel del mar hay $21^\\circ$C. ¿Qué altura tiene la montaña?",
+      "options": [
+        "$2\\,000$ m",
+        "$1\\,200$ m",
+        "$7\\,200$ m",
+        "$1\\,500$ m"
+      ],
+      "correct_option": "$2\\,000$ m",
+      "difficulty": 1250,
+      "distractores": {
+        "$1\\,200$ m": "Multiplica la diferencia de temperaturas por 100",
+        "$7\\,200$ m": "Multiplica en lugar de dividir",
+        "$1\\,500$ m": "Usa una baja de 0,8 grados"
+      },
+      "solucion": "La temperatura baja $21-9=12^\\circ$C. A razón de $0{,}6^\\circ$C cada $100$ m, eso son $\\frac{12}{0{,}6}=20$ tramos de $100$ m: $2\\,000$ m.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 4.º de ESO, problema 11"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Si $f(x)=\\frac{x+1}{x-1}$, ¿cuánto vale $f(f(3))$?",
+      "options": [
+        "$3$",
+        "$2$",
+        "$\\frac12$",
+        "$-2$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1250,
+      "distractores": {
+        "$2$": "Calcula solo f de 3",
+        "$\\frac12$": "Invierte la fracción del resultado",
+        "$-2$": "Comete un error de signo"
+      },
+      "solucion": "Primero $f(3)=\\frac{3+1}{3-1}=\\frac42=2$. Luego $f(2)=\\frac{2+1}{2-1}=3$. Entonces $f(f(3))=3$: aplicar $f$ dos veces devuelve el número inicial.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "La parábola $y=x^2-4x+k$ corta al eje $x$ en dos puntos que están a distancia $6$. ¿Cuánto vale $k$?",
+      "options": [
+        "$-5$",
+        "$5$",
+        "$-9$",
+        "$4$"
+      ],
+      "correct_option": "$-5$",
+      "difficulty": 1450,
+      "distractores": {
+        "$5$": "Comete un error de signo con el producto de raíces",
+        "$-9$": "Usa raíces 3 y menos 3",
+        "$4$": "Hace que la parábola toque el eje en un punto"
+      },
+      "solucion": "Las raíces suman $4$ y se diferencian en $6$, así que son $-1$ y $5$. Su producto es $k=-5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "La función $f(x)=3x+b$ cumple $f(2)=11$. ¿Para qué valor de $x$ se cumple $f(x)=20$?",
+      "options": [
+        "$5$",
+        "$65$",
+        "$\\frac{20}3$",
+        "$3$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1250,
+      "distractores": {
+        "$65$": "Calcula f de 20",
+        "$\\frac{20}3$": "Olvida el término b",
+        "$3$": "Da el valor de la pendiente"
+      },
+      "solucion": "Como $f(2)=3\\cdot2+b=11$, se tiene $b=5$ y $f(x)=3x+5$. La ecuación $3x+5=20$ da $3x=15$, así que $x=5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "¿Cuál es el menor valor de $c$ para el que la recta $y=2x+c$ toca o corta a la parábola $y=x^2$?",
+      "options": [
+        "$-1$",
+        "$0$",
+        "$1$",
+        "$-2$"
+      ],
+      "correct_option": "$-1$",
+      "difficulty": 1400,
+      "distractores": {
+        "$0$": "Exige que la recta pase por el origen",
+        "$1$": "Comete un error de signo en el discriminante",
+        "$-2$": "Usa el discriminante sin dividir entre 4"
+      },
+      "solucion": "Igualando, $x^2-2x-c=0$. Hay solución si el discriminante $4+4c\\ge0$, o sea $c\\ge-1$. Con $c=-1$ la recta es tangente en $(1,1)$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Tengo $80$ velas. Cada día enciendo una, y con los restos de $5$ velas gastadas hago una nueva. ¿Durante cuántos días podré encender una vela sin comprar más?",
+      "options": [
+        "$99$",
+        "$96$",
+        "$100$",
+        "$80$"
+      ],
+      "correct_option": "$99$",
+      "difficulty": 1400,
+      "distractores": {
+        "$96$": "Hace velas nuevas solo con las 80 iniciales",
+        "$100$": "Cuenta un resto que no alcanza para una vela",
+        "$80$": "No usa los restos"
+      },
+      "solucion": "Cada vela nueva consume $5$ restos y deja $1$, así que gasta $4$ restos netos. Tras encender las $80$ velas quedan $80$ restos; se pueden hacer velas mientras queden al menos $5$, y en total se hacen $\\left\\lfloor\\frac{79}4\\right\\rfloor=19$. Son $80+19=99$ días.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 1.º de Bachillerato, problema 9"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "En la sucesión $1, 3, 6, 10, 15,\\dots$, cada término suma al anterior un número más que la vez pasada. ¿Qué lugar ocupa el término $210$?",
+      "options": [
+        "El $20$",
+        "El $21$",
+        "El $14$",
+        "El $105$"
+      ],
+      "correct_option": "El $20$",
+      "difficulty": 1250,
+      "distractores": {
+        "El $21$": "Cuenta un término de más",
+        "El $14$": "Usa la raíz de 210",
+        "El $105$": "Divide 210 entre 2"
+      },
+      "solucion": "El término $n$ es $1+2+\\dots+n=\\frac{n(n+1)}2$. De $\\frac{n(n+1)}2=210$ sale $n(n+1)=420=20\\cdot21$, así que $n=20$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "En la progresión $3, 6, 12, 24,\\dots$, ¿qué lugar ocupa el término $1\\,536$?",
+      "options": [
+        "El $10$",
+        "El $9$",
+        "El $512$",
+        "El $11$"
+      ],
+      "correct_option": "El $10$",
+      "difficulty": 1150,
+      "distractores": {
+        "El $9$": "Cuenta los exponentes desde 1",
+        "El $512$": "Divide 1536 entre 3",
+        "El $11$": "Cuenta un término de más"
+      },
+      "solucion": "El término $n$ es $3\\cdot2^{n-1}$. De $3\\cdot2^{n-1}=1\\,536$ sale $2^{n-1}=512=2^9$, así que $n=10$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "En la sucesión $1, 1, 2, 3, 5, 8,\\dots$, donde cada término es la suma de los dos anteriores, ¿cuántos de los primeros $30$ términos son pares?",
+      "options": [
+        "$10$",
+        "$15$",
+        "$9$",
+        "$20$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 1400,
+      "distractores": {
+        "$15$": "Supone que la mitad son pares",
+        "$9$": "Empieza a contar los pares en el cuarto término",
+        "$20$": "Cuenta los términos impares"
+      },
+      "solucion": "Las paridades se repiten: impar, impar, par, impar, impar, par... Un término de cada tres es par, así que entre los primeros $30$ hay $10$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Se escriben seguidos los números naturales: $123456789101112\\dots$ ¿Qué cifra ocupa el lugar $100$?",
+      "options": [
+        "$5$",
+        "$4$",
+        "$0$",
+        "$9$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1450,
+      "distractores": {
+        "$4$": "Toma la última cifra del 54",
+        "$0$": "Cuenta los números de dos cifras desde el 1",
+        "$9$": "Supone que el lugar 100 cae en un 9"
+      },
+      "solucion": "Las primeras $9$ cifras son de $1$ a $9$. Faltan $91$, y cada número de dos cifras aporta $2$: los $45$ números del $10$ al $54$ dan $90$ cifras. La cifra $100$ es la primera del $55$, o sea $5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "Si se duplican la base y el exponente de la potencia $s^t$, con $s>0$, el resultado es igual a $s^t\\cdot u^t$. ¿A qué es igual $u$?",
+      "options": [
+        "$4s$",
+        "$2s$",
+        "$4$",
+        "$4s^2$"
+      ],
+      "correct_option": "$4s$",
+      "difficulty": 1400,
+      "distractores": {
+        "$2s$": "Olvida duplicar el exponente",
+        "$4$": "Olvida la base s",
+        "$4s^2$": "Multiplica la base por sí misma dos veces"
+      },
+      "solucion": "Al duplicar queda $(2s)^{2t}=(4s^2)^t$. Como $s^tu^t=(su)^t$, se tiene $su=4s^2$, así que $u=4s$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 4.º de ESO, problema 22"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "Hay $2\\,026$ canguros, grises o rojos, con al menos uno de cada color. Para cada canguro se escribe la fracción: canguros del otro color entre canguros de su color. ¿Cuánto suman las $2\\,026$ fracciones?",
+      "options": [
+        "$2\\,026$",
+        "$2$",
+        "$1\\,013$",
+        "$1$"
+      ],
+      "correct_option": "$2\\,026$",
+      "difficulty": 1450,
+      "distractores": {
+        "$2$": "Suma solo una fracción de cada color",
+        "$1\\,013$": "Supone que hay la mitad de cada color",
+        "$1$": "Cree que las fracciones se cancelan"
+      },
+      "solucion": "Si hay $g$ grises y $r$ rojos, cada gris escribe $\\frac rg$ y cada rojo $\\frac gr$. La suma es $g\\cdot\\frac rg+r\\cdot\\frac gr=r+g=2\\,026$, sin importar cuántos haya de cada color.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 1.º de Bachillerato, problema 20"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "¿Cuánto vale $49\\cdot48+49+48$?",
+      "options": [
+        "$2\\,449$",
+        "$2\\,352$",
+        "$2\\,450$",
+        "$2\\,401$"
+      ],
+      "correct_option": "$2\\,449$",
+      "difficulty": 1150,
+      "distractores": {
+        "$2\\,352$": "Solo calcula el producto",
+        "$2\\,450$": "Da el producto de 50 por 49",
+        "$2\\,401$": "Eleva 49 al cuadrado"
+      },
+      "solucion": "Como $ab+a+b=(a+1)(b+1)-1$, se tiene $49\\cdot48+49+48=50\\cdot49-1=2\\,449$.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 1.º de Bachillerato, problema 1"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "¿Cuánto es el $40\\%$ de $2\\,026$ más el $2\\,026\\%$ de $40$?",
+      "options": [
+        "$1\\,620{,}8$",
+        "$810{,}4$",
+        "$2\\,066$",
+        "$16\\,208$"
+      ],
+      "correct_option": "$1\\,620{,}8$",
+      "difficulty": 1100,
+      "distractores": {
+        "$810{,}4$": "Calcula solo una de las dos partes",
+        "$2\\,066$": "Suma los números sin los porcentajes",
+        "$16\\,208$": "Se equivoca en la coma"
+      },
+      "solucion": "El $a\\%$ de $b$ es igual al $b\\%$ de $a$: los dos valen $\\frac{40\\cdot2026}{100}=810{,}4$. La suma es $1\\,620{,}8$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 1.º de Bachillerato, problema 9"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "En una boda, la sexta parte de los asistentes eran niños, y tres quintas partes de los adultos eran hombres. ¿Qué fracción de todos los asistentes eran mujeres?",
+      "options": [
+        "$\\frac13$",
+        "$\\frac25$",
+        "$\\frac12$",
+        "$\\frac35$"
+      ],
+      "correct_option": "$\\frac13$",
+      "difficulty": 1250,
+      "distractores": {
+        "$\\frac25$": "Da la fracción de los adultos que son mujeres",
+        "$\\frac12$": "Supone que la mitad son mujeres",
+        "$\\frac35$": "Confunde hombres con mujeres"
+      },
+      "solucion": "Los adultos son $\\frac56$ del total y, de ellos, las mujeres son $\\frac25$. Las mujeres son $\\frac56\\cdot\\frac25=\\frac13$ del total.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 1.º de Bachillerato, problema 9"
+    }
+  ]
+}
