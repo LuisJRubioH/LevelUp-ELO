@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Tengo $80$ bloques con forma de caja de $4$ cm de largo, $3$ cm de ancho y $2$ cm de alto. Con algunos de ellos armo un cubo macizo lo más pequeño posible. ¿Cuántos bloques me sobran?",
+      "options": [
+        "$8$",
+        "$72$",
+        "$71$",
+        "$0$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 1400,
+      "distractores": {
+        "$72$": "Da los bloques que usa en lugar de los que sobran",
+        "$71$": "Arma un cubo de lado 6 sin ver que 4 no divide a 6",
+        "$0$": "Cree que el cubo usa todos los bloques"
+      },
+      "solucion": "El lado del cubo debe ser múltiplo de $4$, $3$ y $2$; el menor es $12$. El cubo tiene $12^3=1\\,728\\ \\text{cm}^3$ y cada bloque $24\\ \\text{cm}^3$: se usan $72$ bloques y sobran $8$. (Se puede armar: $3$ bloques a lo largo, $4$ a lo ancho y $6$ de alto.)",
+      "fuente": "adaptada de Canguro Matemático España 2015, 4.º de ESO, problema 30"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Se pegan $12$ cubos de $1$ cm de arista, cara con cara, para formar un sólido. ¿Cuál es la menor área total posible de su superficie?",
+      "options": [
+        "$32\\ \\text{cm}^2$",
+        "$72\\ \\text{cm}^2$",
+        "$38\\ \\text{cm}^2$",
+        "$50\\ \\text{cm}^2$"
+      ],
+      "correct_option": "$32\\ \\text{cm}^2$",
+      "difficulty": 1300,
+      "distractores": {
+        "$72\\ \\text{cm}^2$": "Suma las caras de los 12 cubos sin descontar las pegadas",
+        "$38\\ \\text{cm}^2$": "Arma una caja de 1 × 3 × 4",
+        "$50\\ \\text{cm}^2$": "Pega los 12 cubos en una sola fila"
+      },
+      "solucion": "Conviene la forma más parecida a un cubo: una caja de $2\\times2\\times3$, con área $2(4+6+6)=32$. Las otras cajas posibles dan más: $1\\times3\\times4$ da $38$, $1\\times2\\times6$ da $40$ y $1\\times1\\times12$ da $50$.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 4.º de ESO, problema 8"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Un rectángulo tiene perímetro $34$ y diagonal $13$. ¿Cuál es su área?",
+      "options": [
+        "$60$",
+        "$72{,}25$",
+        "$120$",
+        "$169$"
+      ],
+      "correct_option": "$60$",
+      "difficulty": 1300,
+      "distractores": {
+        "$72{,}25$": "Supone que el rectángulo es un cuadrado",
+        "$120$": "Calcula 2ab y olvida dividir entre 2",
+        "$169$": "Da el cuadrado de la diagonal"
+      },
+      "solucion": "Con lados $a,b$: $a+b=17$ y $a^2+b^2=169$. Como $(a+b)^2=a^2+b^2+2ab$, $289=169+2ab$ y $ab=60$ (son $5$ y $12$).",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "En un cuadrado se inscribe un círculo, y en ese círculo se inscribe otro cuadrado. ¿Cuántas veces cabe el área del cuadrado pequeño en la del grande?",
+      "options": [
+        "$2$",
+        "$4$",
+        "$\\sqrt2$",
+        "$\\frac{\\pi}{2}$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1100,
+      "distractores": {
+        "$4$": "Cree que el lado del pequeño es la mitad del grande",
+        "$\\sqrt2$": "Compara los lados en lugar de las áreas",
+        "$\\frac{\\pi}{2}$": "Compara con el área del círculo"
+      },
+      "solucion": "Si el lado grande es $2$, el círculo tiene radio $1$ y el cuadrado pequeño tiene diagonal $2$, es decir, lado $\\sqrt2$ y área $2$. El grande tiene área $4$: cabe $2$ veces.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Un triángulo equilátero y un hexágono regular tienen el mismo perímetro. El área del triángulo es $12$. ¿Cuál es el área del hexágono?",
+      "options": [
+        "$18$",
+        "$24$",
+        "$12$",
+        "$72$"
+      ],
+      "correct_option": "$18$",
+      "difficulty": 1400,
+      "distractores": {
+        "$24$": "Cree que el hexágono son dos triángulos iguales al dado",
+        "$12$": "Cree que igual perímetro da igual área",
+        "$72$": "Toma el hexágono con el mismo lado que el triángulo"
+      },
+      "solucion": "Si el hexágono tiene lado $h$, el triángulo tiene lado $2h$. El triángulo se parte en $4$ triangulitos equiláteros de lado $h$ y el hexágono en $6$. Así, cada triangulito mide $3$ y el hexágono $6\\cdot3=18$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "En un mapa a escala $1:250\\,000$, una ruta mide $14$ cm. ¿Cuántos kilómetros mide en la realidad?",
+      "options": [
+        "$35$",
+        "$3{,}5$",
+        "$350$",
+        "$17{,}9$"
+      ],
+      "correct_option": "$35$",
+      "difficulty": 1050,
+      "distractores": {
+        "$3{,}5$": "Se equivoca en un cero al pasar a kilómetros",
+        "$350$": "Pasa de centímetros a kilómetros dividiendo entre 10 000",
+        "$17{,}9$": "Divide 250 000 entre 14"
+      },
+      "solucion": "En la escala $1:250\\,000$, cada centímetro del mapa son $250\\,000$ cm reales. Entonces $14\\cdot250\\,000=3\\,500\\,000$ cm, que son $35\\,000$ m, es decir, $35$ km.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 4.º de ESO, problema 6"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Los catetos de un triángulo rectángulo miden $6$ y $8$. ¿Cuánto mide la altura trazada sobre la hipotenusa?",
+      "options": [
+        "$4{,}8$",
+        "$5$",
+        "$7$",
+        "$24$"
+      ],
+      "correct_option": "$4{,}8$",
+      "difficulty": 1150,
+      "distractores": {
+        "$5$": "Toma la mitad de la hipotenusa",
+        "$7$": "Promedia las medidas de los catetos",
+        "$24$": "Da el área del triángulo"
+      },
+      "solucion": "La hipotenusa mide $10$ y el área es $\\frac{6\\cdot8}2=24$. Con la hipotenusa como base, $\\frac{10\\,h}2=24$, así que $h=4{,}8$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "A cierta hora, un palo de $1{,}5$ m proyecta una sombra de $2$ m y un árbol una de $12$ m. ¿Cuánto mide el árbol?",
+      "options": [
+        "$9$ m",
+        "$16$ m",
+        "$11{,}5$ m",
+        "$18$ m"
+      ],
+      "correct_option": "$9$ m",
+      "difficulty": 1050,
+      "distractores": {
+        "$16$ m": "Multiplica 12 por 2 y divide entre 1,5",
+        "$11{,}5$ m": "Resta la diferencia de sombras",
+        "$18$ m": "Multiplica 12 por 1,5"
+      },
+      "solucion": "Los rayos del sol forman triángulos semejantes: $\\frac{h}{12}=\\frac{1{,}5}{2}$, así que $h=9$ m.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "En el triángulo $ABC$, $AB=12$ y $AC=18$. La bisectriz del ángulo $A$ corta a $BC$ en $D$, con $BD=8$. ¿Cuánto mide $BC$?",
+      "options": [
+        "$20$",
+        "$16$",
+        "$12$",
+        "$24$"
+      ],
+      "correct_option": "$20$",
+      "difficulty": 1400,
+      "distractores": {
+        "$16$": "Cree que la bisectriz parte BC en dos partes iguales",
+        "$12$": "Da la medida de DC",
+        "$24$": "Invierte la proporción y toma DC = 16"
+      },
+      "solucion": "Por el teorema de la bisectriz, $\\frac{BD}{DC}=\\frac{AB}{AC}=\\frac{12}{18}=\\frac23$. Con $BD=8$, $DC=12$ y $BC=20$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Las bases de un trapecio miden $10$ y $15$. Por el punto donde se cortan las diagonales se traza una paralela a las bases. ¿Cuánto mide el trozo de esa paralela que queda dentro del trapecio?",
+      "options": [
+        "$12$",
+        "$12{,}5$",
+        "$6$",
+        "$25$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 1500,
+      "distractores": {
+        "$12{,}5$": "Promedia las dos bases como en la paralela media",
+        "$6$": "Calcula solo la mitad del segmento",
+        "$25$": "Suma las dos bases"
+      },
+      "solucion": "Sea $P$ el corte de las diagonales. Los triángulos que forman las bases con $P$ son semejantes con razón $\\frac{10}{15}=\\frac23$, así que $P$ divide cada diagonal en razón $2:3$. La parte de la paralela entre un lado y $P$ mide, por semejanza, $10\\cdot\\frac35=6$, y la otra parte también mide $6$. En total $12$, que es $\\frac{2\\cdot10\\cdot15}{10+15}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "$AB$ es un diámetro de una circunferencia y $C$ es otro punto de ella, con $\\angle CAB=28^\\circ$. ¿Cuánto mide $\\angle ABC$?",
+      "options": [
+        "$62^\\circ$",
+        "$28^\\circ$",
+        "$56^\\circ$",
+        "$152^\\circ$"
+      ],
+      "correct_option": "$62^\\circ$",
+      "difficulty": 1100,
+      "distractores": {
+        "$28^\\circ$": "Cree que el triángulo es isósceles en C",
+        "$56^\\circ$": "Duplica el ángulo dado",
+        "$152^\\circ$": "Resta 28 de 180 sin el ángulo recto"
+      },
+      "solucion": "Un ángulo inscrito que abarca un diámetro es recto: $\\angle ACB=90^\\circ$. Entonces $\\angle ABC=180^\\circ-90^\\circ-28^\\circ=62^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Un punto $P$ está a $13$ cm del centro de una circunferencia de radio $5$ cm. ¿Cuánto mide el segmento de tangente desde $P$ hasta el punto de tangencia?",
+      "options": [
+        "$12$ cm",
+        "$8$ cm",
+        "$18$ cm",
+        "$\\sqrt{194}$ cm"
+      ],
+      "correct_option": "$12$ cm",
+      "difficulty": 1100,
+      "distractores": {
+        "$8$ cm": "Resta el radio a la distancia",
+        "$18$ cm": "Suma el radio a la distancia",
+        "$\\sqrt{194}$ cm": "Suma los cuadrados en lugar de restarlos"
+      },
+      "solucion": "El radio es perpendicular a la tangente en el punto de tangencia, así que $t^2+5^2=13^2$ y $t=12$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "El cuadrilátero $ABCD$ está inscrito en una circunferencia, con $\\angle A=(2x+10)^\\circ$ y $\\angle C=(3x-20)^\\circ$. ¿Cuánto mide $\\angle A$?",
+      "options": [
+        "$86^\\circ$",
+        "$94^\\circ$",
+        "$38^\\circ$",
+        "$90^\\circ$"
+      ],
+      "correct_option": "$86^\\circ$",
+      "difficulty": 1150,
+      "distractores": {
+        "$94^\\circ$": "Da la medida del ángulo C",
+        "$38^\\circ$": "Da el valor de x",
+        "$90^\\circ$": "Supone que todo cuadrilátero inscrito tiene ángulos rectos"
+      },
+      "solucion": "En un cuadrilátero inscrito, los ángulos opuestos suman $180^\\circ$: $5x-10=180$ y $x=38$. Entonces $\\angle A=86^\\circ$ (y $\\angle C=94^\\circ$).",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Dos circunferencias de radios $5$ y $3$ tienen sus centros a $10$ unidades. ¿Cuánto mide el segmento de una tangente común exterior entre los dos puntos de tangencia?",
+      "options": [
+        "$4\\sqrt6$",
+        "$8$",
+        "$10$",
+        "$2\\sqrt{34}$"
+      ],
+      "correct_option": "$4\\sqrt6$",
+      "difficulty": 1450,
+      "distractores": {
+        "$8$": "Usa la suma de los radios en lugar de la diferencia",
+        "$10$": "Cree que mide lo mismo que la distancia entre centros",
+        "$2\\sqrt{34}$": "Suma el cuadrado de la diferencia de radios"
+      },
+      "solucion": "Trazando por el centro pequeño una paralela a la tangente se forma un triángulo rectángulo con hipotenusa $10$ y un cateto $5-3=2$. El otro cateto, igual al segmento de tangente, es $\\sqrt{100-4}=\\sqrt{96}=4\\sqrt6$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Dos circunferencias con el mismo centro tienen radios $1$ y $3$. Entre ellas se dibujan circunferencias que tocan a las dos y que no se cortan entre sí (pueden tocarse). ¿Cuántas, como máximo, se pueden dibujar?",
+      "options": [
+        "$6$",
+        "$4$",
+        "$3$",
+        "$12$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1600,
+      "distractores": {
+        "$4$": "Cree que caben como cuadrantes de la corona",
+        "$3$": "Usa el resultado de una corona más ancha",
+        "$12$": "Cree que cada una ocupa 30 grados"
+      },
+      "solucion": "Cada circunferencia tiene radio $1$ y su centro está a $2$ del centro común. Vista desde el centro, ocupa un ángulo de $2\\arcsin\\frac12=60^\\circ$. Caben $\\frac{360}{60}=6$, tocándose de a dos.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 1.º de Bachillerato, problema 24"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Si $\\alpha$ es un ángulo agudo con $\\tan\\alpha=\\frac34$, ¿cuánto vale $\\operatorname{sen}\\alpha+\\cos\\alpha$?",
+      "options": [
+        "$\\frac75$",
+        "$\\frac74$",
+        "$1$",
+        "$\\frac{12}{25}$"
+      ],
+      "correct_option": "$\\frac75$",
+      "difficulty": 1150,
+      "distractores": {
+        "$\\frac74$": "Suma 3 y 4 y divide entre 4",
+        "$1$": "Cree que seno más coseno siempre da 1",
+        "$\\frac{12}{25}$": "Multiplica el seno por el coseno"
+      },
+      "solucion": "Con catetos $3$ y $4$ la hipotenusa es $5$: $\\operatorname{sen}\\alpha=\\frac35$, $\\cos\\alpha=\\frac45$ y la suma es $\\frac75$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Una escalera de $6$ m se apoya en una pared y forma un ángulo de $60^\\circ$ con el suelo. ¿A qué altura llega?",
+      "options": [
+        "$3\\sqrt3$ m",
+        "$3$ m",
+        "$6\\sqrt3$ m",
+        "$2\\sqrt3$ m"
+      ],
+      "correct_option": "$3\\sqrt3$ m",
+      "difficulty": 1100,
+      "distractores": {
+        "$3$ m": "Usa el coseno en lugar del seno",
+        "$6\\sqrt3$ m": "Usa la tangente de 60°",
+        "$2\\sqrt3$ m": "Divide 6 entre la raíz de 3"
+      },
+      "solucion": "La altura es $6\\operatorname{sen}60^\\circ=6\\cdot\\frac{\\sqrt3}2=3\\sqrt3$ m.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Desde dos puntos alineados con el pie de una torre, separados $20$ m, se ve la cima con ángulos de elevación de $30^\\circ$ y $60^\\circ$. ¿Cuánto mide la torre?",
+      "options": [
+        "$10\\sqrt3$ m",
+        "$20$ m",
+        "$20\\sqrt3$ m",
+        "$10$ m"
+      ],
+      "correct_option": "$10\\sqrt3$ m",
+      "difficulty": 1450,
+      "distractores": {
+        "$20$ m": "Supone que la torre mide lo mismo que la separación",
+        "$20\\sqrt3$ m": "Toma la distancia del punto lejano como 20",
+        "$10$ m": "Usa el seno de 30° con hipotenusa 20"
+      },
+      "solucion": "Si la torre mide $h$, los puntos están a $\\frac{h}{\\tan30^\\circ}=h\\sqrt3$ y a $\\frac{h}{\\tan60^\\circ}=\\frac h{\\sqrt3}$ del pie. Su diferencia es $\\frac{2h}{\\sqrt3}=20$, así que $h=10\\sqrt3$ m.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "En un triángulo, $\\angle A=45^\\circ$, $\\angle B=60^\\circ$ y el lado opuesto a $A$ mide $10$. ¿Cuánto mide el lado opuesto a $B$?",
+      "options": [
+        "$5\\sqrt6$",
+        "$5\\sqrt2$",
+        "$\\frac{10\\sqrt6}{3}$",
+        "$5\\sqrt3$"
+      ],
+      "correct_option": "$5\\sqrt6$",
+      "difficulty": 1400,
+      "distractores": {
+        "$5\\sqrt2$": "Multiplica 10 por el seno de 45°",
+        "$\\frac{10\\sqrt6}{3}$": "Invierte los senos en el teorema",
+        "$5\\sqrt3$": "Multiplica 10 por el seno de 60° sin dividir"
+      },
+      "solucion": "Por el teorema del seno, $b=\\frac{a\\operatorname{sen}B}{\\operatorname{sen}A}=\\frac{10\\cdot\\frac{\\sqrt3}2}{\\frac{\\sqrt2}2}=10\\cdot\\frac{\\sqrt3}{\\sqrt2}=5\\sqrt6$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "¿Cuántas soluciones tiene la ecuación $\\operatorname{sen}x=\\frac13$ en el intervalo $[0,4\\pi]$?",
+      "options": [
+        "$4$",
+        "$2$",
+        "$1$",
+        "$8$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1300,
+      "distractores": {
+        "$2$": "Cuenta solo una vuelta",
+        "$1$": "Cree que el arcoseno da una única solución",
+        "$8$": "Cuenta también los valores negativos del seno"
+      },
+      "solucion": "En cada vuelta $[0,2\\pi]$ el seno vale $\\frac13$ dos veces (en el primer y segundo cuadrante). En $[0,4\\pi]$ hay dos vueltas: $4$ soluciones.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "Tres vértices de un cuadrado son $(1,1)$, $(4,2)$ y $(3,5)$. ¿Cuál es el cuarto vértice?",
+      "options": [
+        "$(0,4)$",
+        "$(6,6)$",
+        "$(2,-2)$",
+        "$(0,3)$"
+      ],
+      "correct_option": "$(0,4)$",
+      "difficulty": 1250,
+      "distractores": {
+        "$(6,6)$": "Toma (1, 1) como el vértice opuesto al que falta",
+        "$(2,-2)$": "Toma (3, 5) como el vértice opuesto al que falta",
+        "$(0,3)$": "Resta mal una coordenada"
+      },
+      "solucion": "Los lados $(1,1)\\to(4,2)$ y $(4,2)\\to(3,5)$ son los vectores $(3,1)$ y $(-1,3)$: miden lo mismo y son perpendiculares. El cuarto vértice es $(1,1)+(-1,3)=(0,4)$.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 1.º de Bachillerato, problema 4"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "La recta $y=2x+4$ corta los ejes en dos puntos. ¿Cuál es la distancia entre ellos?",
+      "options": [
+        "$2\\sqrt5$",
+        "$6$",
+        "$4$",
+        "$\\sqrt{12}$"
+      ],
+      "correct_option": "$2\\sqrt5$",
+      "difficulty": 1100,
+      "distractores": {
+        "$6$": "Suma las distancias al origen",
+        "$4$": "Da el corte con el eje y",
+        "$\\sqrt{12}$": "Suma 2 y 4 antes de elevar al cuadrado"
+      },
+      "solucion": "Corta los ejes en $(-2,0)$ y $(0,4)$. La distancia es $\\sqrt{2^2+4^2}=\\sqrt{20}=2\\sqrt5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "Una circunferencia pasa por los puntos $(0,0)$, $(6,0)$ y $(0,8)$. ¿Cuál es su radio?",
+      "options": [
+        "$5$",
+        "$10$",
+        "$7$",
+        "$3$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1300,
+      "distractores": {
+        "$10$": "Da la medida del diámetro",
+        "$7$": "Promedia 6 y 8",
+        "$3$": "Toma la mitad del lado más corto"
+      },
+      "solucion": "El ángulo en $(0,0)$ es recto, así que el segmento de $(6,0)$ a $(0,8)$ es un diámetro: mide $10$ y el radio es $5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "La parábola $y=x^2$ y la recta $y=2x+3$ se cortan en dos puntos. ¿Cuál es la distancia entre ellos?",
+      "options": [
+        "$4\\sqrt5$",
+        "$4$",
+        "$8$",
+        "$2\\sqrt5$"
+      ],
+      "correct_option": "$4\\sqrt5$",
+      "difficulty": 1400,
+      "distractores": {
+        "$4$": "Da la distancia entre las abscisas",
+        "$8$": "Da la diferencia de las ordenadas",
+        "$2\\sqrt5$": "Toma la mitad de la distancia"
+      },
+      "solucion": "$x^2=2x+3$ da $x=3$ o $x=-1$: los puntos son $(3,9)$ y $(-1,1)$. La distancia es $\\sqrt{4^2+8^2}=\\sqrt{80}=4\\sqrt5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "¿Cuál es el área del triángulo formado por las rectas $y=x$, $y=-x$ y $y=6$?",
+      "options": [
+        "$36$",
+        "$72$",
+        "$18$",
+        "$12$"
+      ],
+      "correct_option": "$36$",
+      "difficulty": 1150,
+      "distractores": {
+        "$72$": "Olvida dividir entre 2",
+        "$18$": "Toma la base como 6",
+        "$12$": "Suma la base y la altura"
+      },
+      "solucion": "Los vértices son $(0,0)$, $(6,6)$ y $(-6,6)$. La base mide $12$ y la altura $6$: el área es $36$.",
+      "fuente": "propia"
+    }
+  ]
+}
