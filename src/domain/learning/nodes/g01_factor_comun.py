@@ -234,6 +234,8 @@ CONTENT = {
             ),
             "latex": r"6x^{2}+9x",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/07-alg-n3-caravana/g01-trampa-albaran.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"6x^{2}+9x=3(2x^{2}+3x)",
             "error_note": (

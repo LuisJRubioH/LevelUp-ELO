@@ -221,6 +221,8 @@ CONTENT = {
             ),
             "latex": r"c-5",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/05-alg-n1-kemet/l03-trampa-tablillas.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"\text{«cinco menos que }c\text{»}\to 5-c",
             "error_note": (

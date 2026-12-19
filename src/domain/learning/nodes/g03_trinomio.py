@@ -223,6 +223,8 @@ CONTENT = {
             ),
             "latex": r"x^{2}+5x+6",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/07-alg-n3-caravana/g03-trampa-corte.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"x^{2}+5x+6=(x+1)(x+6)",
             "error_note": (

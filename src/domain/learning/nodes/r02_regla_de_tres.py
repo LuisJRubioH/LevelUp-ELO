@@ -216,6 +216,8 @@ CONTENT = {
             ),
             "latex": r"\dfrac{3}{12}=\dfrac{x}{20}",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/05-alg-n1-kemet/r02-trampa-madejas.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"x=\dfrac{3\cdot 12}{20}=1{,}8",
             "error_note": (

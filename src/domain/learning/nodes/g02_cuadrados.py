@@ -232,6 +232,8 @@ CONTENT = {
             ),
             "latex": r"x^{2}+9",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/07-alg-n3-caravana/g02-trampa-catalogo.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"x^{2}+9=(x+3)(x-3)",
             "error_note": (

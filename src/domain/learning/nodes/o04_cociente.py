@@ -220,6 +220,8 @@ CONTENT = {
             ),
             "latex": r"\dfrac{6a^{3}}{6a^{3}}",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/05-alg-n1-kemet/o04-trampa-cantaros.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"\dfrac{6a^{3}}{6a^{3}}=0",
             "error_note": (

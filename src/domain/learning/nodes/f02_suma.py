@@ -224,6 +224,8 @@ CONTENT = {
             ),
             "latex": r"\dfrac{2}{5}+\dfrac{1}{5}",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/05-alg-n1-kemet/f02-trampa-acequias.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"\dfrac{2}{5}+\dfrac{1}{5}=\dfrac{3}{10}",
             "error_note": (

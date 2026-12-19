@@ -221,6 +221,8 @@ CONTENT = {
             ),
             "latex": r"(x+4)^{2}",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/06-alg-n2-troqueles/p01-trampa-orla.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"(x+4)^{2}=x^{2}+16",
             "error_note": (

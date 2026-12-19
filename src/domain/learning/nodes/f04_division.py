@@ -217,6 +217,8 @@ CONTENT = {
             ),
             "latex": r"8\div\dfrac{2}{3}",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/05-alg-n1-kemet/f04-trampa-sacos.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"\dfrac{1}{8}\cdot\dfrac{2}{3}=\dfrac{1}{12}",
             "error_note": (

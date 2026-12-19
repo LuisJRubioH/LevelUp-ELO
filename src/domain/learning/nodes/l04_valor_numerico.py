@@ -225,6 +225,8 @@ CONTENT = {
             ),
             "latex": r"3n,\ n=4",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/05-alg-n1-kemet/l04-trampa-carros.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"3n\to 34",
             "error_note": (

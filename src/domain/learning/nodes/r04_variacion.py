@@ -207,6 +207,8 @@ CONTENT = {
             ),
             "latex": r"\dfrac{4}{12}=\dfrac{6}{x}",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/05-alg-n1-kemet/r04-trampa-lampara.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"x=\dfrac{12\cdot 6}{4}=18",
             "error_note": (

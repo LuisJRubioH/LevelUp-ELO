@@ -245,6 +245,8 @@ CONTENT = {
             ),
             "latex": r"5m^{5}-40m^{3}+80m",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/07-alg-n3-caravana/g05-trampa-precinto.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"5m^{5}-40m^{3}+80m=5m(m^{4}-8m^{2}+16)",
             "error_note": (

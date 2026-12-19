@@ -224,6 +224,8 @@ CONTENT = {
             ),
             "latex": r"(x+4)(x-4)",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/06-alg-n2-troqueles/p02-trampa-suma.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"(x+4)(x-4)=x^{2}+16",
             "error_note": (

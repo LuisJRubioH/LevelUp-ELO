@@ -217,6 +217,8 @@ CONTENT = {
             ),
             "latex": r"3x+4y=7xy",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/05-alg-n1-kemet/o01-trampa-monton.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"3x+4y\ne 7xy",
             "error_note": (
