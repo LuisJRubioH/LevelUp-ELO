@@ -14579,6 +14579,216 @@
         "correct_option": "$20$"
     },
     {
+        "id": "OLI10-PR-6e01c8e3a7",
+        "content": "En un club, cada socio es mentiroso (siempre miente) o veraz (siempre dice la verdad). Siete socios se sientan alrededor de una mesa redonda y cada uno dice: «Estoy sentado entre un mentiroso y un veraz». ¿Cuántos mentirosos hay en la mesa?",
+        "difficulty": 1400,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "proposiciones y verdad",
+        "options": [
+            "$7$",
+            "$0$",
+            "$4$",
+            "$3$"
+        ],
+        "correct_option": "$7$"
+    },
+    {
+        "id": "OLI10-PR-8e46681918",
+        "content": "Un dado raro tiene en sus caras los números del $1$ al $6$, pero las sumas de las caras opuestas son tres números primos distintos. ¿Qué número está opuesto al $6$?",
+        "difficulty": 1300,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "proposiciones y verdad",
+        "options": [
+            "$5$",
+            "$1$",
+            "$3$",
+            "$4$"
+        ],
+        "correct_option": "$5$"
+    },
+    {
+        "id": "OLI10-PR-8ce0802882",
+        "content": "Carlos dice la verdad un día, miente al siguiente, vuelve a decir la verdad, y así sucesivamente. ¿Cuál de estas frases pudo decir en algún día?",
+        "difficulty": 1350,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "proposiciones y verdad",
+        "options": [
+            "«Ayer mentí»",
+            "«Hoy miento»",
+            "«Mañana diré la verdad»",
+            "«Ayer dije la verdad»"
+        ],
+        "correct_option": "«Ayer mentí»"
+    },
+    {
+        "id": "OLI10-PR-9fd627fb60",
+        "content": "Nueve cartas numeradas del $1$ al $9$ están boca abajo. Ana, Beto, Caro y Dani toman dos cartas cada uno. Ana dice: «Mis números suman $6$». Beto: «Mis números se diferencian en $5$». Caro: «Su producto es $18$». Dani: «Uno de mis números es el doble del otro». Si todos dicen la verdad, ¿qué carta queda en la mesa?",
+        "difficulty": 1250,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "proposiciones y verdad",
+        "options": [
+            "$9$",
+            "$7$",
+            "$5$",
+            "$8$"
+        ],
+        "correct_option": "$9$"
+    },
+    {
+        "id": "OLI10-PR-175831b85a",
+        "content": "En la pantalla aparece $2\\,027$. Cada minuto, el computador suma o resta al número la suma de sus cifras. ¿Qué residuo nunca puede dejar entre $9$ el número de la pantalla?",
+        "difficulty": 1450,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "invariantes",
+        "options": [
+            "$3$",
+            "$0$",
+            "$4$",
+            "$7$"
+        ],
+        "correct_option": "$3$"
+    },
+    {
+        "id": "OLI10-PR-a5cde962fa",
+        "content": "En una pizarra hay varios enteros, entre ellos el $2\\,026$. Tanto la suma como el producto de todos ellos son $2\\,026$. ¿Cuántos enteros puede haber en la pizarra?",
+        "difficulty": 1400,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "invariantes",
+        "options": [
+            "$5$",
+            "$3$",
+            "$2$",
+            "$4$"
+        ],
+        "correct_option": "$5$"
+    },
+    {
+        "id": "OLI10-PR-83f8ff6ac9",
+        "content": "Un mago tiene $120$ cartas numeradas del $1$ al $120$, en orden. Un asistente retira $7$ cartas seguidas del mazo, lo junta sin revolver, y repite esto hasta que queda menos de $7$ cartas. ¿Cuál de estas cartas puede quedar?",
+        "difficulty": 1400,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "invariantes",
+        "options": [
+            "$50$",
+            "$52$",
+            "$56$",
+            "$69$"
+        ],
+        "correct_option": "$50$"
+    },
+    {
+        "id": "OLI10-PR-cbd24a6322",
+        "content": "Siete números naturales se escriben en fila; suman $2\\,026$ y dos vecinos cualesquiera se diferencian en $1$. ¿En qué lugares de la fila puede estar el número $289$?",
+        "difficulty": 1400,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "invariantes",
+        "options": [
+            "Solo en los lugares impares",
+            "Solo en los lugares pares",
+            "Solo en el centro",
+            "En cualquier lugar"
+        ],
+        "correct_option": "Solo en los lugares impares"
+    },
+    {
+        "id": "OLI10-PR-e23a4cb0b4",
+        "content": "Los números del $1$ al $6$ se escriben en seis círculos que forman un triángulo: uno en cada vértice y uno en el medio de cada lado. Las tres sumas de los lados son iguales. ¿Cuántos valores distintos puede tener esa suma?",
+        "difficulty": 1350,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "casos y paridad",
+        "options": [
+            "$4$",
+            "$1$",
+            "$3$",
+            "$6$"
+        ],
+        "correct_option": "$4$"
+    },
+    {
+        "id": "OLI10-PR-836cab7aed",
+        "content": "Ana, Bea y Ciro tienen $60$ monedas entre los tres. Ana le da a Bea la mitad de sus monedas; luego Bea le da a Ciro la mitad de las suyas; por último, Ciro le da a Ana un tercio de las suyas. Al final los tres tienen lo mismo. ¿Cuántas monedas tenía Bea al principio?",
+        "difficulty": 1250,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "casos y paridad",
+        "options": [
+            "$30$",
+            "$20$",
+            "$40$",
+            "$10$"
+        ],
+        "correct_option": "$30$"
+    },
+    {
+        "id": "OLI10-PR-e4e4c21a38",
+        "content": "En una fiesta hay $25$ personas y cada una saluda de mano a la misma cantidad de personas. ¿Cuál de estas cantidades es imposible?",
+        "difficulty": 1250,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "casos y paridad",
+        "options": [
+            "$3$",
+            "$2$",
+            "$4$",
+            "$6$"
+        ],
+        "correct_option": "$3$"
+    },
+    {
+        "id": "OLI10-PR-9166dd350b",
+        "content": "Diez fichas numeradas del $1$ al $10$ se reparten en dos grupos. ¿Cuál es la menor diferencia posible entre las sumas de los dos grupos?",
+        "difficulty": 1150,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "casos y paridad",
+        "options": [
+            "$1$",
+            "$0$",
+            "$5$",
+            "$2$"
+        ],
+        "correct_option": "$1$"
+    },
+    {
+        "id": "OLI10-PR-67b85bb2c8",
+        "content": "En un torneo eliminatorio de $8$ jugadores (cuartos, semifinal y final) se conocen seis resultados: B le gana a A; C le gana a D; G le gana a H; G le gana a C; C le gana a B; E le gana a F. ¿Cuál es el resultado que falta?",
+        "difficulty": 1350,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "orden y posición",
+        "options": [
+            "G le gana a E",
+            "E le gana a G",
+            "C le gana a G",
+            "B le gana a C"
+        ],
+        "correct_option": "G le gana a E"
+    },
+    {
+        "id": "OLI10-PR-3d5a82556a",
+        "content": "Los números del $1$ al $99$ se escriben seguidos, $123456789101112\\dots9899$, y las cifras se agrupan de tres en tres: $(123)(456)(789)(101)\\dots$ ¿Cuántos grupos tienen sus tres cifras iguales?",
+        "difficulty": 1300,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "orden y posición",
+        "options": [
+            "$3$",
+            "$9$",
+            "$0$",
+            "$11$"
+        ],
+        "correct_option": "$3$"
+    },
+    {
+        "id": "OLI10-PR-99a7407b8e",
+        "content": "El $1$ de enero de $2027$ es viernes. ¿Qué día de la semana es el $1$ de marzo de $2028$?",
+        "difficulty": 1300,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "orden y posición",
+        "options": [
+            "Miércoles",
+            "Martes",
+            "Jueves",
+            "Sábado"
+        ],
+        "correct_option": "Miércoles"
+    },
+    {
         "id": "OLI10-PR-a5d26d73d3",
         "content": "¿Cuál es el menor entero positivo $n$ tal que $n-1$ es divisible por $2$, $n-2$ por $3$, $n-3$ por $4$, $n-4$ por $5$ y $n-5$ por $6$?",
         "difficulty": 1100,

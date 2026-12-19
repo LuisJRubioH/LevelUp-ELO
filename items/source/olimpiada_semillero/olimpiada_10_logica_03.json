@@ -1,0 +1,319 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "En un club, cada socio es mentiroso (siempre miente) o veraz (siempre dice la verdad). Siete socios se sientan alrededor de una mesa redonda y cada uno dice: «Estoy sentado entre un mentiroso y un veraz». ¿Cuántos mentirosos hay en la mesa?",
+      "options": [
+        "$7$",
+        "$0$",
+        "$4$",
+        "$3$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1400,
+      "distractores": {
+        "$0$": "Supone que todos dicen la verdad",
+        "$4$": "Alterna mentirosos y veraces alrededor de la mesa",
+        "$3$": "Busca un patrón que se repite cada tres"
+      },
+      "solucion": "Si alguien fuera veraz, sus vecinos serían uno de cada tipo. Siguiendo la mesa, el patrón tendría que repetirse cada tres puestos (veraz, veraz, mentiroso), y $7$ no es múltiplo de $3$. Entonces no hay veraces: los $7$ mienten, y en efecto cada uno tiene dos mentirosos al lado, así que su frase es falsa.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 4.º de ESO, problema 25"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "Un dado raro tiene en sus caras los números del $1$ al $6$, pero las sumas de las caras opuestas son tres números primos distintos. ¿Qué número está opuesto al $6$?",
+      "options": [
+        "$5$",
+        "$1$",
+        "$3$",
+        "$4$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1300,
+      "distractores": {
+        "$1$": "Usa el dado normal donde suman 7",
+        "$3$": "No exige que las tres sumas sean distintas",
+        "$4$": "Cree que 10 es primo"
+      },
+      "solucion": "El $6$ solo suma primo con $1$ (da $7$) o con $5$ (da $11$). Si va con $1$, entre $2,3,4,5$ las parejas con suma prima son $2{+}3=5$ con $4{+}5=9$, que no es primo, o $2{+}5=7$ con $3{+}4=7$, que repiten el $7$. Entonces $6$ va con $5$, y quedan $1{+}2=3$ y $3{+}4=7$.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 4.º de ESO, problema 4"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "Carlos dice la verdad un día, miente al siguiente, vuelve a decir la verdad, y así sucesivamente. ¿Cuál de estas frases pudo decir en algún día?",
+      "options": [
+        "«Ayer mentí»",
+        "«Hoy miento»",
+        "«Mañana diré la verdad»",
+        "«Ayer dije la verdad»"
+      ],
+      "correct_option": "«Ayer mentí»",
+      "difficulty": 1350,
+      "distractores": {
+        "«Hoy miento»": "No ve que la frase se contradice sola",
+        "«Mañana diré la verdad»": "No revisa el día en que miente",
+        "«Ayer dije la verdad»": "Olvida que los días se alternan"
+      },
+      "solucion": "Un día de verdad, ayer mintió, así que «Ayer mentí» es cierta. Un día de mentira, ayer dijo la verdad, así que esa frase es falsa, como debe ser. Las otras tres resultan ciertas en días de mentira o falsas en días de verdad.",
+      "fuente": "adaptada de Canguro Matemático España 2024, 1.º de Bachillerato, problema 22"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "Nueve cartas numeradas del $1$ al $9$ están boca abajo. Ana, Beto, Caro y Dani toman dos cartas cada uno. Ana dice: «Mis números suman $6$». Beto: «Mis números se diferencian en $5$». Caro: «Su producto es $18$». Dani: «Uno de mis números es el doble del otro». Si todos dicen la verdad, ¿qué carta queda en la mesa?",
+      "options": [
+        "$9$",
+        "$7$",
+        "$5$",
+        "$8$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1250,
+      "distractores": {
+        "$7$": "Le da a Beto el 4 y el 9",
+        "$5$": "Le da a Ana el 2 y el 4",
+        "$8$": "Le da a Dani el 3 y el 6"
+      },
+      "solucion": "Caro tiene $2,9$ o $3,6$. Si tuviera $2,9$, Ana tendría $1,5$ y Beto $3,8$, y a Dani no le quedaría ninguna pareja de doble. Así que Caro tiene $3,6$. Si Ana tuviera $2,4$, Dani no podría tener $1,2$ ni $4,8$; entonces Ana tiene $1,5$. Dani no puede tener $2,4$, porque Beto se quedaría sin pareja, así que tiene $4,8$ y Beto $2,7$. Queda el $9$.",
+      "fuente": "adaptada de Canguro Matemático España 2024, 4.º de ESO, problema 20"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "En la pantalla aparece $2\\,027$. Cada minuto, el computador suma o resta al número la suma de sus cifras. ¿Qué residuo nunca puede dejar entre $9$ el número de la pantalla?",
+      "options": [
+        "$3$",
+        "$0$",
+        "$4$",
+        "$7$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1450,
+      "distractores": {
+        "$0$": "Olvida que restar la suma de cifras da múltiplo de 9",
+        "$4$": "No duplica el residuo al sumar",
+        "$7$": "Se detiene antes de completar el ciclo"
+      },
+      "solucion": "Un número y la suma de sus cifras dejan el mismo residuo entre $9$. Al restar queda un múltiplo de $9$, y al sumar se duplica el residuo. Empezando en $2$, los residuos posibles son $0$ y $2,4,8,7,5,1$; nunca $3$ ni $6$.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 4.º de ESO, problema 28"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "En una pizarra hay varios enteros, entre ellos el $2\\,026$. Tanto la suma como el producto de todos ellos son $2\\,026$. ¿Cuántos enteros puede haber en la pizarra?",
+      "options": [
+        "$5$",
+        "$3$",
+        "$2$",
+        "$4$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1400,
+      "distractores": {
+        "$3$": "Usa un 1 y un menos 1",
+        "$2$": "Agrega solo un 1",
+        "$4$": "Usa dos 1 y un menos 1"
+      },
+      "solucion": "Los demás números multiplican $1$, así que son $1$ o $-1$, y suman $0$: hay tantos $1$ como $-1$. Para que el producto sea $1$, los $-1$ deben ser pares. Con dos $1$ y dos $-1$ hay $5$ números; con $3$ o $4$ no se puede.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 1.º de Bachillerato, problema 21"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "Un mago tiene $120$ cartas numeradas del $1$ al $120$, en orden. Un asistente retira $7$ cartas seguidas del mazo, lo junta sin revolver, y repite esto hasta que queda menos de $7$ cartas. ¿Cuál de estas cartas puede quedar?",
+      "options": [
+        "$50$",
+        "$52$",
+        "$56$",
+        "$69$"
+      ],
+      "correct_option": "$50$",
+      "difficulty": 1400,
+      "distractores": {
+        "$52$": "No usa los residuos entre 7",
+        "$56$": "Busca múltiplos de 7",
+        "$69$": "Usa el residuo 6 en vez de 1"
+      },
+      "solucion": "Como $120=7\\cdot17+1$, al final queda una carta en el primer lugar. Quitar $7$ cartas antes de una carta la adelanta $7$ lugares, así que su lugar deja siempre el mismo residuo entre $7$. La carta final estaba en un lugar con residuo $1$: de las opciones, el $50$.",
+      "fuente": "adaptada de Canguro Matemático México 2024, nivel Junior, problema 15"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "Siete números naturales se escriben en fila; suman $2\\,026$ y dos vecinos cualesquiera se diferencian en $1$. ¿En qué lugares de la fila puede estar el número $289$?",
+      "options": [
+        "Solo en los lugares impares",
+        "Solo en los lugares pares",
+        "Solo en el centro",
+        "En cualquier lugar"
+      ],
+      "correct_option": "Solo en los lugares impares",
+      "difficulty": 1400,
+      "distractores": {
+        "Solo en los lugares pares": "Cambia la paridad de la suma",
+        "Solo en el centro": "Supone que la fila es simétrica",
+        "En cualquier lugar": "No usa la paridad de los vecinos"
+      },
+      "solucion": "Los vecinos tienen paridad distinta, así que los lugares $1,3,5,7$ tienen una paridad y los lugares $2,4,6$ la otra. Cuatro números de la misma paridad suman par; como el total es par, los tres de lugares pares también suman par, y deben ser pares. Así los impares están en lugares impares, y $289$ cabe, por ejemplo, en la fila $289,290,289,290,289,290,289$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 1.º de Bachillerato, problema 21"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "Los números del $1$ al $6$ se escriben en seis círculos que forman un triángulo: uno en cada vértice y uno en el medio de cada lado. Las tres sumas de los lados son iguales. ¿Cuántos valores distintos puede tener esa suma?",
+      "options": [
+        "$4$",
+        "$1$",
+        "$3$",
+        "$6$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1350,
+      "distractores": {
+        "$1$": "Cree que la suma está determinada",
+        "$3$": "Olvida el caso de suma 12",
+        "$6$": "Cuenta los números en vez de las sumas"
+      },
+      "solucion": "Si los vértices suman $v$, las tres sumas de lados juntas dan $21+v$, así que cada lado suma $\\frac{21+v}3$. Los vértices suman entre $6$ y $15$ y deben dar múltiplo de $3$: $v=6,9,12,15$, con sumas $9,10,11,12$. Las cuatro se logran.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 1.º de Bachillerato, problema 27"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "Ana, Bea y Ciro tienen $60$ monedas entre los tres. Ana le da a Bea la mitad de sus monedas; luego Bea le da a Ciro la mitad de las suyas; por último, Ciro le da a Ana un tercio de las suyas. Al final los tres tienen lo mismo. ¿Cuántas monedas tenía Bea al principio?",
+      "options": [
+        "$30$",
+        "$20$",
+        "$40$",
+        "$10$"
+      ],
+      "correct_option": "$30$",
+      "difficulty": 1250,
+      "distractores": {
+        "$20$": "Da lo que tiene al final",
+        "$40$": "Da lo que tenía antes de su entrega",
+        "$10$": "Da lo que tenía Ciro"
+      },
+      "solucion": "Se trabaja hacia atrás desde $20,20,20$. Antes del regalo de Ciro, él tenía $30$ y Ana $10$. Antes del de Bea, ella tenía $40$ y Ciro $10$. Antes del de Ana, ella tenía $20$ y Bea $40-10=30$.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 4.º de ESO, problema 23"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "En una fiesta hay $25$ personas y cada una saluda de mano a la misma cantidad de personas. ¿Cuál de estas cantidades es imposible?",
+      "options": [
+        "$3$",
+        "$2$",
+        "$4$",
+        "$6$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1250,
+      "distractores": {
+        "$2$": "Cree que ningún número par sirve",
+        "$4$": "Confunde con el número de personas",
+        "$6$": "Divide 25 entre 4"
+      },
+      "solucion": "Cada saludo une a dos personas, así que la suma de los saludos de todos es par. Si cada una saluda a $3$, la suma sería $25\\cdot3=75$, impar. Con $2$, $4$ o $6$ se puede, por ejemplo sentándolas en círculo.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "Diez fichas numeradas del $1$ al $10$ se reparten en dos grupos. ¿Cuál es la menor diferencia posible entre las sumas de los dos grupos?",
+      "options": [
+        "$1$",
+        "$0$",
+        "$5$",
+        "$2$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1150,
+      "distractores": {
+        "$0$": "No ve que el total es impar",
+        "$5$": "Separa pares e impares",
+        "$2$": "Supone que la diferencia es par"
+      },
+      "solucion": "La suma total es $55$, impar, así que los grupos no pueden sumar lo mismo y la diferencia es impar. Se logra $1$ con $\\{1,2,3,4,8,9\\}$, que suma $27$, y el resto, que suma $28$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "orden y posición",
+      "content": "En un torneo eliminatorio de $8$ jugadores (cuartos, semifinal y final) se conocen seis resultados: B le gana a A; C le gana a D; G le gana a H; G le gana a C; C le gana a B; E le gana a F. ¿Cuál es el resultado que falta?",
+      "options": [
+        "G le gana a E",
+        "E le gana a G",
+        "C le gana a G",
+        "B le gana a C"
+      ],
+      "correct_option": "G le gana a E",
+      "difficulty": 1350,
+      "distractores": {
+        "E le gana a G": "Pone a E como campeón",
+        "C le gana a G": "Invierte el resultado de la final",
+        "B le gana a C": "Cambia la semifinal de C"
+      },
+      "solucion": "En cuartos jugaron B-A, C-D, G-H y E-F. C ganó dos partidos y perdió con G, así que G-C fue la final. Para llegar a la final, G tuvo que ganar su semifinal contra E. Falta «G le gana a E».",
+      "fuente": "adaptada de Canguro Matemático España 2016, 1.º de Bachillerato, problema 13"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "orden y posición",
+      "content": "Los números del $1$ al $99$ se escriben seguidos, $123456789101112\\dots9899$, y las cifras se agrupan de tres en tres: $(123)(456)(789)(101)\\dots$ ¿Cuántos grupos tienen sus tres cifras iguales?",
+      "options": [
+        "$3$",
+        "$9$",
+        "$0$",
+        "$11$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1300,
+      "distractores": {
+        "$9$": "Supone un grupo por cada cifra",
+        "$0$": "Cree que nunca se repiten",
+        "$11$": "Cuenta los números de dos cifras iguales"
+      },
+      "solucion": "Desde el $10$, los grupos empiezan justo al comienzo de un número cada tres números: en $10, 13, 16, \\dots$ Un grupo con tres cifras iguales tiene que ser un número $\\overline{dd}$ seguido de la primera cifra del siguiente, porque un grupo que empieza a la mitad de un número no puede repetir la cifra tres veces. De $11, 22, \\dots, 88$, solo $22$, $55$ y $88$ están en esa lista: son $3$ grupos.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 1.º de Bachillerato, problema 23"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "orden y posición",
+      "content": "El $1$ de enero de $2027$ es viernes. ¿Qué día de la semana es el $1$ de marzo de $2028$?",
+      "options": [
+        "Miércoles",
+        "Martes",
+        "Jueves",
+        "Sábado"
+      ],
+      "correct_option": "Miércoles",
+      "difficulty": 1300,
+      "distractores": {
+        "Martes": "Olvida que 2028 es bisiesto",
+        "Jueves": "Cuenta un día de más",
+        "Sábado": "Solo avanza un año"
+      },
+      "solucion": "$2027$ tiene $365$ días, así que el $1$ de enero de $2028$ es sábado. $2028$ es bisiesto: de ahí al $1$ de marzo pasan $31+29=60$ días, y $60=7\\cdot8+4$. Cuatro días después del sábado es miércoles.",
+      "fuente": "propia"
+    }
+  ]
+}

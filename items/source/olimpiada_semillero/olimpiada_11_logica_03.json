@@ -1,0 +1,319 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "Antes de un partido entre los equipos A y B se hicieron cinco predicciones: (1) no habrá empate; (2) A marcará gol; (3) A ganará; (4) A no perderá; (5) se marcarán $4$ goles. Exactamente tres resultaron ciertas. ¿Cuál de estos pudo ser el resultado?",
+      "options": [
+        "$2$ a $2$",
+        "$3$ a $1$ a favor de A",
+        "$0$ a $4$ a favor de B",
+        "$1$ a $2$ a favor de B"
+      ],
+      "correct_option": "$2$ a $2$",
+      "difficulty": 1350,
+      "distractores": {
+        "$3$ a $1$ a favor de A": "Olvida que una victoria de A hace ciertas cinco",
+        "$0$ a $4$ a favor de B": "Cuenta como cierta la predicción de que A marca",
+        "$1$ a $2$ a favor de B": "Cuenta como cierta la de los 4 goles"
+      },
+      "solucion": "Si A gana, las cuatro primeras son ciertas, y no pueden ser exactamente tres. Con $2$ a $2$ son ciertas la $2$, la $4$ y la $5$, y falsas la $1$ y la $3$. Con $0$ a $4$ solo son ciertas la $1$ y la $5$, y con $1$ a $2$, la $1$ y la $2$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 2.º de Bachillerato, problema 16"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "Un número primo $x$ cumple $10<x<40$ y exactamente tres de estas afirmaciones: (1) $x+2$ no es primo; (2) $3x>90$; (3) $x$ es impar; (4) $x-1$ es múltiplo de $4$; (5) $x+1$ es potencia de $2$. ¿Cuáles cumple?",
+      "options": [
+        "$1$, $3$ y $4$",
+        "$1$, $2$ y $3$",
+        "$3$, $4$ y $5$",
+        "$2$, $3$ y $5$"
+      ],
+      "correct_option": "$1$, $3$ y $4$",
+      "difficulty": 1400,
+      "distractores": {
+        "$1$, $2$ y $3$": "Prueba con 37 sin revisar la cuarta",
+        "$3$, $4$ y $5$": "Supone que 13 más 1 es potencia de 2",
+        "$2$, $3$ y $5$": "Prueba con 31 sin revisar la primera"
+      },
+      "solucion": "Todos los primos del rango son impares, así que la $3$ siempre se cumple. Revisando: $13$ cumple $1$, $3$ y $4$ y nada más. Los demás no dan exactamente tres; por ejemplo, $17$ cumple $3$ y $4$ solamente, y $37$ cumple $1$, $2$, $3$ y $4$.",
+      "fuente": "adaptada de Canguro Matemático México 2016, nivel Estudiante, problema 12"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "¿Cuál es la negación de la frase «Todos los invitados llegaron antes de las $8$»?",
+      "options": [
+        "Al menos un invitado llegó a las $8$ o después",
+        "Ningún invitado llegó antes de las $8$",
+        "Todos los invitados llegaron después de las $8$",
+        "Algún invitado llegó antes de las $8$"
+      ],
+      "correct_option": "Al menos un invitado llegó a las $8$ o después",
+      "difficulty": 1050,
+      "distractores": {
+        "Ningún invitado llegó antes de las $8$": "Niega cada parte en vez de la frase",
+        "Todos los invitados llegaron después de las $8$": "Cambia el antes por el después",
+        "Algún invitado llegó antes de las $8$": "Repite la frase con otra cuantificación"
+      },
+      "solucion": "La frase dice que no hay excepciones. Su negación es que hay al menos una: algún invitado no llegó antes de las $8$, es decir, llegó a las $8$ o después.",
+      "fuente": "adaptada de Canguro Matemático México 2014, nivel Estudiante, problema 5"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "En un cuarto hay varias magas: las hadas siempre dicen la verdad y las brujas siempre mienten. Tres de ellas hablan. La primera: «No hay más de $3$ magas aquí y todas somos brujas». La segunda: «Somos exactamente $4$ magas y todas somos brujas». La tercera: «Exactamente una de nosotras es hada». ¿Qué es seguro?",
+      "options": [
+        "La primera y la segunda son brujas",
+        "La tercera es hada",
+        "Hay exactamente $4$ magas",
+        "No hay ninguna hada"
+      ],
+      "correct_option": "La primera y la segunda son brujas",
+      "difficulty": 1400,
+      "distractores": {
+        "La tercera es hada": "No ve que la tercera también puede mentir",
+        "Hay exactamente $4$ magas": "Cree a la segunda",
+        "No hay ninguna hada": "Cree a la primera"
+      },
+      "solucion": "La primera no puede ser hada: si lo fuera, todas serían brujas, ella incluida. Lo mismo pasa con la segunda. Así que las dos son brujas. La tercera puede ser hada o bruja según cuántas magas haya, y el número de magas tampoco queda fijo.",
+      "fuente": "adaptada de Canguro Matemático México 2010, nivel Estudiante, problema 10"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "Hay tres montones con $5$, $7$ y $9$ piedras. En cada paso se quita una piedra de cada uno de dos montones y se agregan dos piedras al tercero. ¿Cuál de estas situaciones se puede alcanzar?",
+      "options": [
+        "$4$, $9$ y $8$",
+        "$7$, $7$ y $7$",
+        "$3$, $6$ y $12$",
+        "$21$, $0$ y $0$"
+      ],
+      "correct_option": "$4$, $9$ y $8$",
+      "difficulty": 1400,
+      "distractores": {
+        "$7$, $7$ y $7$": "Solo revisa que el total sea 21",
+        "$3$, $6$ y $12$": "No revisa los residuos entre 3",
+        "$21$, $0$ y $0$": "Cree que siempre se puede juntar todo"
+      },
+      "solucion": "En cada paso, los tres montones cambian en $-1$, $-1$ y $+2$, que dejan el mismo residuo entre $3$. Por eso las diferencias entre montones mantienen su residuo entre $3$. Al principio los residuos son $2$, $1$ y $0$, todos distintos, así que nunca dos montones dejan el mismo residuo; eso descarta las otras tres. Y $4,9,8$ se alcanza en un paso, quitando del primero y del tercero.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "Manuel tiene $2\\,026$ tarjetas numeradas del $1$ al $2\\,026$, en orden, en una pila. Quita paquetes de tres tarjetas seguidas de la pila hasta que queda una sola. ¿Cuál de estas puede ser la tarjeta que queda?",
+      "options": [
+        "$1\\,000$",
+        "$1\\,001$",
+        "$1\\,002$",
+        "$2\\,025$"
+      ],
+      "correct_option": "$1\\,000$",
+      "difficulty": 1400,
+      "distractores": {
+        "$1\\,001$": "Usa el residuo 2 entre 3",
+        "$1\\,002$": "Usa múltiplos de 3",
+        "$2\\,025$": "Supone que queda una de las últimas"
+      },
+      "solucion": "Quitar tres tarjetas que están antes de una tarjeta la adelanta tres lugares, así que su lugar deja siempre el mismo residuo entre $3$. Al final queda en el lugar $1$, así que estaba en un lugar con residuo $1$. La tarjeta $k$ está en el lugar $k$: de las opciones solo $1\\,000$ deja residuo $1$.",
+      "fuente": "adaptada de Canguro Matemático México 2003, nivel Estudiante, problema 10"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "Seis números se escriben en círculo de modo que cada uno es igual a la suma de sus dos vecinos. Dos vecinos son $3$ y $5$, en ese orden en el sentido del reloj. ¿Qué número está enfrente del $3$?",
+      "options": [
+        "$-3$",
+        "$3$",
+        "$-5$",
+        "$2$"
+      ],
+      "correct_option": "$-3$",
+      "difficulty": 1350,
+      "distractores": {
+        "$3$": "Supone que el círculo es simétrico",
+        "$-5$": "Da el siguiente número",
+        "$2$": "Da el vecino del 5"
+      },
+      "solucion": "Si $x_1=3$ y $x_2=5$, la regla $x_2=x_1+x_3$ da $x_3=2$; luego $x_3=x_2+x_4$ da $x_4=-3$, y siguen $x_5=-5$ y $x_6=-2$, que vuelve a cerrar con $3$. Enfrente del $3$ está $x_4=-3$.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 2.º de Bachillerato, problema 13"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "En la pizarra está el número $2$. En cada paso se puede triplicar el número o sumarle $6$. ¿Cuál de estos números puede aparecer?",
+      "options": [
+        "$2\\,030$",
+        "$2\\,027$",
+        "$2\\,026$",
+        "$2\\,031$"
+      ],
+      "correct_option": "$2\\,030$",
+      "difficulty": 1350,
+      "distractores": {
+        "$2\\,027$": "No ve que todos son pares",
+        "$2\\,026$": "No revisa el residuo entre 3",
+        "$2\\,031$": "Solo revisa el residuo entre 3"
+      },
+      "solucion": "Triplicar o sumar $6$ a un número par da un número par, así que todos son pares. Además, el residuo entre $3$ empieza en $2$ y solo puede pasar a $0$. $2\\,030$ es par y deja residuo $2$: se llega sumando $6$ unas $338$ veces.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "Nueve personas están sentadas en círculo; cada una es caballero (siempre dice la verdad) o bribón (siempre miente). Todas dicen: «Estoy sentado entre dos bribones». ¿Cuál es el mayor número posible de bribones?",
+      "options": [
+        "$6$",
+        "$9$",
+        "$5$",
+        "$7$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1400,
+      "distractores": {
+        "$9$": "No ve que entonces la frase sería verdad",
+        "$5$": "Da el menor número posible",
+        "$7$": "Permite tres bribones seguidos"
+      },
+      "solucion": "Un caballero tiene dos bribones al lado, y un bribón tiene al menos un caballero al lado, así que no hay tres bribones seguidos. Con $9$ lugares caben como mucho $6$ bribones, en el patrón caballero, bribón, bribón repetido tres veces.",
+      "fuente": "adaptada de Canguro Matemático México 2016, nivel Estudiante, problema 8"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "En las nueve casillas de una tabla de $3\\times3$ se escriben enteros que suman $400$, y dos casillas que comparten un lado tienen números que se diferencian en $1$. ¿Qué número está en la casilla central?",
+      "options": [
+        "$44$",
+        "$45$",
+        "$43$",
+        "$40$"
+      ],
+      "correct_option": "$44$",
+      "difficulty": 1450,
+      "distractores": {
+        "$45$": "Supone que los lados valen uno más que el centro",
+        "$43$": "Supone que los lados valen uno menos",
+        "$40$": "Divide 400 entre 10"
+      },
+      "solucion": "Si el centro es $c$, cada casilla de lado vale $c\\pm1$ y cada esquina $c$ o $c\\pm2$. La suma es $9c$ más un ajuste que es par y está entre $-12$ y $12$. Entonces $400-9c$ es par y está en ese rango: solo $c=44$ cumple, con ajuste $4$; por ejemplo, los cuatro lados valen $45$ y las esquinas $44$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 2.º de Bachillerato, problema 27"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "A cada número de la lista $1,2,\\dots,12$ se le suma $3$ o $7$. ¿Cuál es la menor cantidad de resultados distintos que se puede obtener?",
+      "options": [
+        "$8$",
+        "$12$",
+        "$6$",
+        "$4$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 1450,
+      "distractores": {
+        "$12$": "Suma lo mismo a todos",
+        "$6$": "Agrupa los números de dos en dos",
+        "$4$": "Usa un resultado por cada residuo entre 4"
+      },
+      "solucion": "Sumar $3$ o $7$ no cambia el residuo entre $4$ de $n+3$, así que los números con residuos distintos dan resultados distintos. En cada residuo hay tres números separados por $4$, como $1,5,9$; sus resultados pueden coincidir de a dos, pero no los tres. Salen al menos $2$ por residuo, y $4\\cdot2=8$ se logra.",
+      "fuente": "adaptada de Canguro Matemático México 2017, nivel Estudiante, problema 7"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "Los números $2$, $3$, $5$ y $7$ se escriben en las casillas de una tabla de $2\\times2$. Se suman las dos filas y las dos columnas, y dos de esas sumas son $7$ y $9$. ¿Cuáles son las otras dos?",
+      "options": [
+        "$8$ y $10$",
+        "$5$ y $12$",
+        "$7$ y $10$",
+        "$9$ y $8$"
+      ],
+      "correct_option": "$8$ y $10$",
+      "difficulty": 1300,
+      "distractores": {
+        "$5$ y $12$": "Usa una suma de fila con 2 y 3",
+        "$7$ y $10$": "Repite la suma 7",
+        "$9$ y $8$": "Repite la suma 9"
+      },
+      "solucion": "Las sumas $7=2+5$ y $9=2+7$ comparten el $2$, así que son una fila y una columna que se cruzan en el $2$. Entonces $3$ queda frente al $2$, y las otras sumas son $5+3=8$ y $7+3=10$.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 2.º de Bachillerato, problema 2"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "orden y posición",
+      "content": "Cincuenta personas en círculo dicen números $1,2,3,\\dots$ por turnos, empezando por la persona $1$. Quien dice un número par sale del círculo, y los demás siguen contando. ¿Qué persona queda al final?",
+      "options": [
+        "La persona $37$",
+        "La persona $1$",
+        "La persona $25$",
+        "La persona $49$"
+      ],
+      "correct_option": "La persona $37$",
+      "difficulty": 1450,
+      "distractores": {
+        "La persona $1$": "Supone que quien empieza no sale nunca",
+        "La persona $25$": "Toma la mitad del círculo",
+        "La persona $49$": "Elimina solo en la primera vuelta"
+      },
+      "solucion": "Con $2^k$ personas queda la persona $1$. Como $50=32+18$, después de eliminar $18$ personas quedan $32$, y el turno lo tiene la persona $2\\cdot18+1=37$. Desde ahí, como en un círculo de $32$, ella es la que queda.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 2.º de Bachillerato, problema 29"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "orden y posición",
+      "content": "Andrés, Beto, Clara, Dora, Elsa y Fabio se sientan en círculo en ese orden. Para ver quién se queda con el último pedazo de pastel, dicen por turnos las sílabas O-LIM-PIA-DA, empezando por Andrés; quien dice DA sale, y la cuenta sigue con el siguiente. ¿Quién se queda con el pastel?",
+      "options": [
+        "Elsa",
+        "Andrés",
+        "Dora",
+        "Fabio"
+      ],
+      "correct_option": "Elsa",
+      "difficulty": 1300,
+      "distractores": {
+        "Andrés": "Supone que quien empieza siempre gana",
+        "Dora": "Da el primero que sale",
+        "Fabio": "Cuenta cinco sílabas en cada vuelta"
+      },
+      "solucion": "En la primera cuenta sale Dora. Siguiendo desde Elsa salen, en orden, Beto, Andrés, Clara y Fabio. Queda Elsa.",
+      "fuente": "adaptada de Canguro Matemático México 2010, nivel Estudiante, problema 4"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "orden y posición",
+      "content": "Sesenta estudiantes en círculo se pasan una pelota: quien la tiene la lanza al octavo estudiante a su derecha. ¿Cuántos estudiantes nunca la reciben ni la lanzan?",
+      "options": [
+        "$45$",
+        "$15$",
+        "$52$",
+        "$30$"
+      ],
+      "correct_option": "$45$",
+      "difficulty": 1300,
+      "distractores": {
+        "$15$": "Da los que sí tocan la pelota",
+        "$52$": "Resta 8 de 60",
+        "$30$": "Divide entre dos el total"
+      },
+      "solucion": "La pelota avanza de $8$ en $8$ lugares, y vuelve al inicio después de $\\frac{60}{\\operatorname{mcd}(60,8)}=15$ lanzamientos. Solo $15$ estudiantes la tocan, así que $45$ nunca la reciben.",
+      "fuente": "adaptada de Canguro Matemático México 2024, nivel Estudiante, problema 6"
+    }
+  ]
+}
