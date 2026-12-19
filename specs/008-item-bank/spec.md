@@ -77,6 +77,9 @@ wrong item can be taken out of circulation without losing anyone's history.
 - `frontend/src/pages/Student/CourseMap.tsx`, `frontend/src/pages/Student/RouteMap.tsx` — the
   trail of the 10.° and 11.° courses, by unit, and a step's sheet (delivery RM; shared with
   spec 003)
+- `frontend/src/pages/Student/UnitScene.tsx`, `frontend/src/pages/Student/sceneImages.ts`,
+  `frontend/src/pages/Student/unitImages.ts` — a unit's scene, its pictures and the covers of the
+  route's courses and units (deliveries EU and PU)
 - `src/domain/bank/precalculo.py` — the 11.° course «Precálculo y cálculo»: its sources, ids,
   tags and how its bank is composed (delivery PC)
 - `scripts/build_precalculo_bank.py` — the 11.° course's generator and its `--check` (delivery PC)
@@ -137,6 +140,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **LI** | Every entry lesson of 10.° and 11.° (map and statistics) carries a slot for KatIA's picture at its head (owner, 2026-12-11: «¿dejaste los espacios para las imágenes de KatIA?»): a lesson may hold a picture line, read as an image block; the API leaves out a picture whose WebP is not in `frontend/public/` yet; nine new prompts for the map's new lessons, the statistics lessons reuse their unit's image | closed |
 | **SO** | Geometría Semillero 10.° and 11.° carry the oblique triangles and the conics (owner, 2026-12-13: «agrega las preguntas al semillero y al grado»; the grade course and both olympiads already had them): every unreserved item of «Triángulos oblicuángulos» and «Geometría analítica y cónicas» of `trigonometria` copied under `SEM<g>-<source id>` by the Semillero generator, the source keeping its own; Olimpiada 10.° and 11.° skip these copies, since they already copy the source | closed |
 | **EU** | Each unit of the 10.° and 11.° route opens as the student walks it, as 8.°'s scenes do (owner, 2026-12-18: «se bloquean como en 8.°»): within a unit a step opens when the one before it is done, the first step of every unit is open, a step done before stays done; the API refuses a locked step; the unit's banner opens its scene, one card per step with its picture (the entry lesson's KatIA, the subtopic's drawing of encargos 15–16), a locked card grey with a lock | closed |
+| **PU** | The covers of the 10.° and 11.° route (owner, 2026-12-19: «Portadas de 10.° y 11.°», then «Ponerlas en la app»): the KatIA pictures the builder drew on 2026-12-11 and 12 for each course and unit of Trigonometry and Precalculus, never published, come in as WebP; a route course's map opens with its cover (the two statistics courses share theirs) and each unit's scene opens with its unit's picture | closed |
 
 ## Clarifications
 
@@ -490,6 +494,20 @@ request that completes a delivery marks it closed and fills all its rows.
 - The 44 graphs of `items/source/graficas_10_11/` stay out (assumption): they are graded graph
   items, and a lesson's blocks are text, tables and formulas; drawing a graph in a lesson is a
   screen change of its own.
+
+### Session 2026-12-19 (delivery PU)
+
+- Which covers? → asked for the 10.° and 11.° covers, the owner learned they already existed: the
+  builder drew them on 2026-12-11 and 12 (prompts `08-trig10-pilotos-kepler.md` and
+  `09-pc11-newton-leibniz.md`, branch `codex/011-katia-pilots`) and nobody published them. She
+  answered «Ponerlas en la app».
+- Where do they go? → the planner's proposal, sent to her before her answer: each unit's picture
+  at the head of its scene (EU), as 8.°'s scenes open with their place. The course cover goes at the
+  head of the route map; the course cards keep their banners (title and formula), which all courses
+  share in one style.
+- Statistics? → its cover (`e-00-portada-katia`, already served and unused) heads both statistics
+  maps. Its unit pictures already open its entry lessons, which are cards of the same scene, so its
+  scenes repeat none.
 
 ### Session 2026-12-10 (delivery RM)
 
@@ -1453,6 +1471,12 @@ map, answer items of one step, open a unit's banner.
   opens with), a subtopic's drawing of the builder's encargos 15 and 16 under
   `frontend/public/leccion/escenas-10-11/`. A step without one shows its card without a picture;
   every name the file holds is a served picture (AGENTS.md D6).
+- **FR-121** [CHANGE]: A unit's scene (FR-119) shall open with the unit's KatIA picture when it has
+  one, named by course and unit in `frontend/src/pages/Student/unitImages.ts`: Trigonometry's and
+  Precalculus's four units each. A unit without one opens with its title.
+- **FR-122** [CHANGE]: A route course's map shall open with the course's cover when it has one,
+  named by course id in `frontend/src/pages/Student/unitImages.ts`: Trigonometry, Precalculus and
+  both statistics courses. Every name the file holds is a served picture (AGENTS.md D6).
 
 ### Key Entities
 
@@ -1496,6 +1520,19 @@ map, answer items of one step, open a unit's banner.
   coarse topic as their mean, marked `approximate` with their provenance — as spec 001's legacy
   reconciliation does — and never rebuilt from attempts (AGENTS R15). The owner confirms this before
   T is implemented.
+
+### User Story 25 - A cover for each course and unit of the route (Priority: P2) — PU
+
+**Why this priority**: the KatIA pictures of the 10.° and 11.° worlds were drawn and approved on
+2026-12-11 and never reached a student; the owner asked for them on 2026-12-19.
+
+**Independent Test**: open the 11.° route's map, then the scenes of its first two units.
+
+**Acceptance Scenarios**:
+
+1. **US25-AS1** — **Given** a route course with a cover, **When** the student opens its map,
+   **Then** the cover heads the route, and each unit's scene opens with that unit's picture when it
+   has one.
 
 ## New Decisions and Contradictions
 
@@ -1678,6 +1715,9 @@ closes their delivery.
 | US24-AS1 | EU | `frontend/e2e/route-map.spec.ts › el cartel abre la escena de la unidad y un paso bloqueado no se abre (spec 008 FR-117, FR-119)` |
 | US24-AS2 | EU | `tests/unit/domain/test_spec008_rm_ruta.py::test_spec008_eu_each_unit_opens_on_its_own_and_done_steps_stay_done`<br>`tests/integration/test_spec008_rm_ruta_api.py::test_spec008_rm_answers_complete_a_step` |
 | US24-AS3 | EU | `tests/integration/test_spec008_rm_ruta_api.py::test_spec008_eu_a_locked_step_is_refused` |
+| FR-121 | PU | `frontend/e2e/route-map.spec.ts › el mapa abre con la portada del curso y la escena con la imagen de su unidad (spec 008 FR-121, FR-122)` |
+| FR-122 | PU | `frontend/e2e/route-map.spec.ts › el mapa abre con la portada del curso y la escena con la imagen de su unidad (spec 008 FR-121, FR-122)`<br>`tests/unit/test_served_images.py::test_every_picture_the_code_names_exists` |
+| US25-AS1 | PU | `frontend/e2e/route-map.spec.ts › el mapa abre con la portada del curso y la escena con la imagen de su unidad (spec 008 FR-121, FR-122)` |
 | US23-AS3 | ES | `tests/unit/domain/test_spec008_es_ruta.py::test_spec008_es_every_statistics_step_is_shown_with_the_real_bank` |
 | FR-098 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_a_question_off_the_lists_or_the_template_is_refused` |
 | FR-099 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_hand_items_first_then_the_new_questions`<br>`tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_a_published_question_never_leaves_the_bank`<br>`tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_the_committed_banks_are_the_generators_output` |

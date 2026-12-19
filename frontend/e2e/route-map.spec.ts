@@ -164,6 +164,31 @@ test.describe("Mapa de 10.° y 11.° — la ruta del mapa de contenido", () => {
     await expect(sheet).toContainText("Escribe y opera conjuntos como intervalos");
   });
 
+  test("el mapa abre con la portada del curso y la escena con la imagen de su unidad (spec 008 FR-121, FR-122)", async ({ page }) => {
+    await mockStudentApi(page);
+    await json(page, "**/api/student/map/*", {
+      course_id: "precalculo_calculo",
+      course_name: "Precálculo y cálculo",
+      diagnostic_done: true,
+      nodes: [],
+      route: ROUTE,
+    });
+    await injectAuth(page);
+    await page.goto("/student/course/precalculo_calculo/map");
+
+    // the course's cover: KatIA in the 11.° world, above the route
+    await expect(page.locator(".lm-cover img")).toHaveAttribute("src", "/leccion/09-pc11/c11-00-portada-katia.webp");
+
+    // each unit's scene opens with that unit's picture
+    await page.locator("button.lm-unit").first().click();
+    const first = page.getByRole("dialog", { name: "Escena de la unidad 1" });
+    await expect(first.locator(".lm-scene-hero img")).toHaveAttribute("src", "/leccion/09-pc11/c11-n1-maquina-katia.webp");
+    await first.getByRole("button", { name: "Cerrar" }).click();
+    await page.locator("button.lm-unit").nth(1).click();
+    const second = page.getByRole("dialog", { name: "Escena de la unidad 2" });
+    await expect(second.locator(".lm-scene-hero img")).toHaveAttribute("src", "/leccion/09-pc11/c11-n2-polares-katia.webp");
+  });
+
   test("«Terminé la lección» marca la lección leída y vuelve al mapa (spec 008 FR-097)", async ({ page }) => {
     await mockStudentApi(page);
     await json(page, "**/api/student/lecciones/precalculo_calculo/C11.R0", {

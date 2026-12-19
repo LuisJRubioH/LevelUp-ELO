@@ -225,6 +225,14 @@ html.light .lue-map .lm-stage::before { background-image: url("/mapa/m-g-claro.w
 /* ============================================================ RUTA 10.° Y 11.°
    Spec 008 RM (FR-096): la ruta del mapa de contenido sobre el mismo sendero. Un cartel por
    unidad ocupa una casilla del sendero (GAP). «¡Aquí!» va en la etiqueta del paso actual. */
+/* portada del curso con ruta (spec 008 FR-122) */
+.lue-map .lm-cover {
+  position: relative; z-index: 4; max-width: 640px; margin: 12px auto 0; padding: 0 16px;
+}
+.lue-map .lm-cover img {
+  display: block; width: 100%; aspect-ratio: 16 / 7; object-fit: cover; border-radius: 14px;
+  border: 1px solid var(--border); image-rendering: pixelated;
+}
 .lue-map .lm-route-note {
   position: relative; z-index: 4; max-width: 340px; margin: 10px auto 0; padding: 0 16px;
   text-align: center; font-size: 12.5px; line-height: 1.4; color: var(--dim);
@@ -298,6 +306,12 @@ html.light .lue-map .lm-stage::before { background-image: url("/mapa/m-g-claro.w
    Spec 008 FR-119 (UnitScene.tsx): una tarjeta por paso, en el orden del mapa. Un paso
    bloqueado muestra su mismo dibujo apagado, con candado: el color es la recompensa. */
 .lue-map .lm-scene { width: min(720px, 100%); }
+.lue-map .lm-scene-hero {
+  display: block; margin: -4px 0 14px; aspect-ratio: 16 / 7; overflow: hidden;
+  border-radius: 12px; border: 1px solid var(--border);
+  background: color-mix(in srgb, var(--surface) 70%, var(--border));
+}
+.lue-map .lm-scene-hero img { display: block; width: 100%; height: 100%; object-fit: cover; image-rendering: pixelated; }
 .lue-map .lm-scene .lm-scene-progress { margin-top: -6px; font-size: 13px; color: var(--mute); }
 .lue-map .lm-scene-grid {
   list-style: none; margin: 16px 0 0; padding: 0;
