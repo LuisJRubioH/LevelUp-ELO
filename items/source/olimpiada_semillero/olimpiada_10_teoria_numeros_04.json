@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Cuál es el mayor residuo posible al dividir un número de tres cifras entre la suma de sus cifras?",
+      "options": [
+        "$24$",
+        "$26$",
+        "$15$",
+        "$25$"
+      ],
+      "correct_option": "$24$",
+      "difficulty": 1500,
+      "distractores": {
+        "$26$": "Supone que el residuo llega a la mayor suma menos uno",
+        "$15$": "Da el mayor residuo para números de dos cifras",
+        "$25$": "Iguala el residuo a la suma de cifras de 799"
+      },
+      "solucion": "El residuo es menor que la suma de cifras, que vale a lo sumo $27$. Con suma $27$ solo está $999$, de residuo $0$; con suma $26$ están $899$, $989$ y $998$, de residuos $15$, $1$ y $10$. Con suma $25$ se puede llegar a $24$: $799=31\\cdot25+24$. El mayor residuo es $24$.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 1.º de Bachillerato, problema 22"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Cuál es la cifra de las unidades de $3^{2026}-2026^2$?",
+      "options": [
+        "$3$",
+        "$7$",
+        "$9$",
+        "$5$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1250,
+      "distractores": {
+        "$7$": "Toma 3 como última cifra de la potencia de 3",
+        "$9$": "Olvida restar la cifra del cuadrado",
+        "$5$": "Suma las últimas cifras en vez de restarlas"
+      },
+      "solucion": "Las últimas cifras de las potencias de $3$ se repiten cada $4$: $3,9,7,1$. Como $2026$ deja residuo $2$ entre $4$, $3^{2026}$ termina en $9$. El cuadrado $2026^2$ termina en $6$, y $9-6=3$.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 4.º de ESO, problema 17"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "Hoy es martes. ¿Qué día de la semana será dentro de $2\\,027$ días?",
+      "options": [
+        "Sábado",
+        "Viernes",
+        "Miércoles",
+        "Domingo"
+      ],
+      "correct_option": "Sábado",
+      "difficulty": 1000,
+      "distractores": {
+        "Viernes": "Avanza tres días en lugar de cuatro",
+        "Miércoles": "Toma el residuo de 2027 entre 7 como uno",
+        "Domingo": "Avanza un día más de la cuenta"
+      },
+      "solucion": "Cada $7$ días se repite el día de la semana. Como $2027=7\\cdot289+4$, basta avanzar $4$ días desde el martes: miércoles, jueves, viernes y sábado.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 1.º de Bachillerato, problema 5"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Cuál es el residuo de dividir $1^2+2^2+3^2+\\dots+20^2$ entre $7$?",
+      "options": [
+        "$0$",
+        "$1$",
+        "$3$",
+        "$6$"
+      ],
+      "correct_option": "$0$",
+      "difficulty": 1300,
+      "distractores": {
+        "$1$": "Suma solo los residuos de los primeros siete cuadrados",
+        "$3$": "Usa la fórmula sin el factor dos más uno",
+        "$6$": "Calcula la suma hasta 19 en lugar de 20"
+      },
+      "solucion": "La suma de los cuadrados de $1$ a $n$ es $\\frac{n(n+1)(2n+1)}6$. Con $n=20$ queda $\\frac{20\\cdot21\\cdot41}6=2\\,870$, y $2\\,870=7\\cdot410$. El residuo es $0$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "Un número deja residuo $5$ al dividirlo entre $12$. ¿Qué residuo deja su cuadrado al dividirlo entre $24$?",
+      "options": [
+        "$1$",
+        "$5$",
+        "$10$",
+        "$0$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1450,
+      "distractores": {
+        "$5$": "Supone que el cuadrado conserva el mismo residuo",
+        "$10$": "Duplica el residuo en lugar de elevarlo",
+        "$0$": "Cree que el cuadrado es múltiplo de 24"
+      },
+      "solucion": "Si $n=12k+5$, entonces $n^2=144k^2+120k+25$. Los términos $144k^2$ y $120k$ son múltiplos de $24$, y $25=24+1$. El residuo es $1$ para cualquier $k$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "Al número de cuatro cifras $70\\square\\square$ le faltan las dos últimas cifras. Si es divisible entre $8$ y entre $9$, ¿cuál es el producto de esas dos cifras?",
+      "options": [
+        "$30$",
+        "$11$",
+        "$0$",
+        "$24$"
+      ],
+      "correct_option": "$30$",
+      "difficulty": 1250,
+      "distractores": {
+        "$11$": "Suma las dos cifras en lugar de multiplicarlas",
+        "$0$": "Toma 7000, que no es múltiplo de 9",
+        "$24$": "Solo comprueba la divisibilidad entre nueve con 7038"
+      },
+      "solucion": "Ser divisible entre $8$ y entre $9$ equivale a ser múltiplo de $72$. Entre $7\\,000$ y $7\\,099$ el único múltiplo de $72$ es $7\\,056=72\\cdot98$. Las cifras que faltan son $5$ y $6$, y su producto es $30$.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 1.º de Bachillerato, problema 8"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿Cuántos números de cuatro cifras de la forma $2a3b$ son divisibles entre $15$?",
+      "options": [
+        "$6$",
+        "$3$",
+        "$20$",
+        "$4$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1250,
+      "distractores": {
+        "$3$": "Solo considera el caso en que b vale cero",
+        "$20$": "Cuenta todas las cifras a con b igual a 0 o 5",
+        "$4$": "Exige además que el número sea par"
+      },
+      "solucion": "Para ser múltiplo de $5$, $b$ es $0$ o $5$. Para ser múltiplo de $3$, $2+a+3+b$ debe serlo. Con $b=0$ sirven $a=1,4,7$ y con $b=5$ sirven $a=2,5,8$: son $6$ números.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿Cuál es el menor entero positivo $n$ tal que $2n$ es un cuadrado perfecto y $3n$ es un cubo perfecto?",
+      "options": [
+        "$72$",
+        "$18$",
+        "$36$",
+        "$6$"
+      ],
+      "correct_option": "$72$",
+      "difficulty": 1500,
+      "distractores": {
+        "$18$": "Solo logra que 2n sea un cuadrado",
+        "$36$": "Hace que 3n sea un cuadrado y no un cubo",
+        "$6$": "Multiplica 2 por 3 sin más análisis"
+      },
+      "solucion": "Escribimos $n=2^a3^b$. Para que $2n$ sea cuadrado, $a+1$ y $b$ son pares; para que $3n$ sea cubo, $a$ y $b+1$ son múltiplos de $3$. Lo menor es $a=3$ y $b=2$, así que $n=8\\cdot9=72$: $2n=144=12^2$ y $3n=216=6^3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿Cuántos divisores positivos de $360$ son múltiplos de $12$?",
+      "options": [
+        "$8$",
+        "$24$",
+        "$30$",
+        "$6$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 1300,
+      "distractores": {
+        "$24$": "Cuenta todos los divisores de 360",
+        "$30$": "Divide 360 entre 12",
+        "$6$": "Olvida el factor 5 al contar"
+      },
+      "solucion": "Un divisor de $360$ que es múltiplo de $12$ es $12d$, con $d$ divisor de $\\frac{360}{12}=30=2\\cdot3\\cdot5$. El $30$ tiene $2\\cdot2\\cdot2=8$ divisores, así que hay $8$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "Juan escribe cinco enteros positivos consecutivos y calcula las cinco sumas que se obtienen con cuatro de ellos. Ninguna de esas sumas es un número primo. ¿Cuál es el menor valor posible del primer número que escribió?",
+      "options": [
+        "$12$",
+        "$2$",
+        "$4$",
+        "$13$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 1400,
+      "distractores": {
+        "$2$": "Solo revisa que la suma 4a más 7 sea compuesta",
+        "$4$": "Solo revisa que la suma 4a más 9 sea compuesta",
+        "$13$": "Corre el resultado un número de más"
+      },
+      "solucion": "Si el primero es $a$, las sumas de cuatro son $4a+6,\\ 4a+7,\\ 4a+8,\\ 4a+9,\\ 4a+10$. Las pares nunca son primas, así que basta que $4a+7$ y $4a+9$ sean compuestos. Probando, el primer caso es $a=12$: $55=5\\cdot11$ y $57=3\\cdot19$.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 1.º de Bachillerato, problema 27"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "La media de cuatro números primos distintos es un número entero. ¿Cuál es el menor valor posible de esa media?",
+      "options": [
+        "$7$",
+        "$4$",
+        "$5$",
+        "$9$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1450,
+      "distractores": {
+        "$4$": "Redondea la media de 2, 3, 5 y 7",
+        "$5$": "Supone que 20 es suma de cuatro primos distintos",
+        "$9$": "Excluye el 3 al buscar la suma"
+      },
+      "solucion": "Si el $2$ estuviera, la suma sería impar y no múltiplo de $4$. Con cuatro primos impares la menor suma es $3+5+7+11=26$, que no es múltiplo de $4$. La siguiente opción es $28=3+5+7+13$, y su media es $7$.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 1.º de Bachillerato, problema 20"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "El producto de tres números primos es igual a $7$ veces su suma. ¿Cuánto vale esa suma?",
+      "options": [
+        "$15$",
+        "$21$",
+        "$105$",
+        "$14$"
+      ],
+      "correct_option": "$15$",
+      "difficulty": 1450,
+      "distractores": {
+        "$21$": "Supone que los tres primos son 7",
+        "$105$": "Da el producto en lugar de la suma",
+        "$14$": "Prueba con 2, 5 y 7 sin verificar"
+      },
+      "solucion": "Como $7$ divide al producto, uno de los primos es $7$. Si los otros son $a$ y $b$, $7ab=7(a+b+7)$, o sea $(a-1)(b-1)=8$. Con primos sirve $a-1=2$ y $b-1=4$: $a=3$, $b=5$. La suma es $3+5+7=15$.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 4.º de ESO, problema 28"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Cuál es el menor número de elementos que hay que quitar del conjunto $\\{6,12,18,24,30,36,42,48,54\\}$ para que el producto de los que quedan sea un cuadrado perfecto?",
+      "options": [
+        "$3$",
+        "$2$",
+        "$1$",
+        "$4$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1500,
+      "distractores": {
+        "$2$": "Quita 30 y 42 y olvida revisar el factor 3",
+        "$1$": "Cree que basta quitar el 30",
+        "$4$": "Quita un número de más"
+      },
+      "solucion": "El producto es $6^9\\cdot9!=2^{16}\\cdot3^{13}\\cdot5\\cdot7$. Hay que quitar el $30$ y el $42$, los únicos con $5$ y con $7$; queda $2^{14}\\cdot3^{11}$. Falta un $3$, y se arregla quitando también el $12=2^2\\cdot3$. Con dos no basta, así que son $3$.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 1.º de Bachillerato, problema 28"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "Tres luces parpadean cada $12$, $18$ y $30$ segundos. Si acaban de parpadear juntas, ¿cuántas veces más parpadearán juntas en la próxima hora?",
+      "options": [
+        "$20$",
+        "$10$",
+        "$60$",
+        "$6$"
+      ],
+      "correct_option": "$20$",
+      "difficulty": 1250,
+      "distractores": {
+        "$10$": "Usa el mcm de 12 y 30 por dos",
+        "$60$": "Toma el periodo de 60 segundos",
+        "$6$": "Divide 3600 entre 6480"
+      },
+      "solucion": "Parpadean juntas cada $\\operatorname{mcm}(12,18,30)=180$ segundos. En una hora, $3\\,600$ segundos, eso ocurre $\\frac{3600}{180}=20$ veces.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "Lina compra $6$ mangos y vuelve a la frutería cuando se le acaban; compra $15$ panes y vuelve a la panadería cuando se le acaban. Hoy fue a las dos. Si cada día come $\\frac34$ de mango y $2\\frac12$ panes, ¿dentro de cuántos días volverá a ir a las dos tiendas el mismo día?",
+      "options": [
+        "$24$",
+        "$48$",
+        "$14$",
+        "$12$"
+      ],
+      "correct_option": "$24$",
+      "difficulty": 1250,
+      "distractores": {
+        "$48$": "Multiplica 8 por 6 en vez de buscar el mcm",
+        "$14$": "Suma los dos periodos",
+        "$12$": "Toma el mcm de 6 y 4"
+      },
+      "solucion": "Los mangos le duran $6\\div\\frac34=8$ días y los panes $15\\div\\frac52=6$ días. Va a la frutería cada $8$ días y a la panadería cada $6$. Coinciden de nuevo en el mínimo común múltiplo, $\\operatorname{mcm}(8,6)=24$.",
+      "fuente": "adaptada de Canguro Matemático México 2025, nivel Junior, problema 11"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "Sesenta estudiantes están sentados en círculo. Quien recibe la pelota la lanza al octavo compañero contando hacia su izquierda. Si el juego sigue mucho tiempo, ¿cuántos estudiantes nunca reciben la pelota?",
+      "options": [
+        "$45$",
+        "$15$",
+        "$52$",
+        "$30$"
+      ],
+      "correct_option": "$45$",
+      "difficulty": 1400,
+      "distractores": {
+        "$15$": "Da los que sí reciben la pelota",
+        "$52$": "Resta 8 de 60",
+        "$30$": "Supone que la recibe la mitad"
+      },
+      "solucion": "Numerando desde quien empieza, la pelota pasa por $0,8,16,\\dots$ módulo $60$, es decir, por los múltiplos de $\\operatorname{mcd}(60,8)=4$. Esos son $60\\div4=15$ estudiantes. Nunca la reciben $60-15=45$.",
+      "fuente": "adaptada de Canguro Matemático España 2024, 4.º de ESO, problema 24"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "El máximo común divisor de dos números es $12$ y su mínimo común múltiplo es $360$. Si uno de ellos es $72$, ¿cuál es el otro?",
+      "options": [
+        "$60$",
+        "$30$",
+        "$5$",
+        "$4\\,320$"
+      ],
+      "correct_option": "$60$",
+      "difficulty": 1150,
+      "distractores": {
+        "$30$": "Divide el mcm entre el mcd",
+        "$5$": "Divide el mcm entre 72",
+        "$4\\,320$": "Multiplica el mcd por el mcm"
+      },
+      "solucion": "El producto de dos números es igual al producto de su mcd y su mcm: $72\\cdot x=12\\cdot360=4\\,320$. Entonces $x=60$. Comprobación: $\\operatorname{mcd}(72,60)=12$ y $\\operatorname{mcm}(72,60)=360$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "¿Cuántos números de dos cifras se escriben como suma de exactamente cuatro potencias de $2$ distintas, siendo una de ellas $2^0=1$?",
+      "options": [
+        "$17$",
+        "$20$",
+        "$15$",
+        "$35$"
+      ],
+      "correct_option": "$17$",
+      "difficulty": 1450,
+      "distractores": {
+        "$20$": "No descarta los que pasan de 99",
+        "$15$": "Olvida contar los que usan 64",
+        "$35$": "Elige cuatro potencias sin fijar el 1"
+      },
+      "solucion": "Hay que sumar $1$ y otras tres de $2,4,8,16,32,64$: $\\binom63=20$ elecciones. La menor suma es $15$, así que todas tienen al menos dos cifras. Pasan de $99$ las que usan $64$ y $32$ con $4$, $8$ o $16$: $101$, $105$ y $113$. Quedan $20-3=17$.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 1.º de Bachillerato, problema 23"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "¿Cuántos enteros positivos tienen el producto de sus cifras igual a $143$?",
+      "options": [
+        "Ninguno",
+        "$2$",
+        "$1$",
+        "Infinitos"
+      ],
+      "correct_option": "Ninguno",
+      "difficulty": 1100,
+      "distractores": {
+        "$2$": "Toma 11 y 13 como si fueran cifras",
+        "$1$": "Cree que solo sirve el número 143",
+        "Infinitos": "Cree que se pueden añadir unos sin límite"
+      },
+      "solucion": "Se tiene $143=11\\cdot13$, y sus únicos factores primos son mayores que $9$. Ninguna cifra puede aportar el factor $11$ ni el $13$, así que ningún número tiene ese producto de cifras.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 4.º de ESO, problema 16"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "¿Cuántos números de tres cifras cumplen que, al borrar la cifra central, el número de dos cifras que queda es la undécima parte del original?",
+      "options": [
+        "$45$",
+        "$9$",
+        "$54$",
+        "$36$"
+      ],
+      "correct_option": "$45$",
+      "difficulty": 1450,
+      "distractores": {
+        "$9$": "Solo cuenta los casos en que la última cifra es 0",
+        "$54$": "Permite que la cifra central valga 10 o más",
+        "$36$": "No cuenta los casos con última cifra 0"
+      },
+      "solucion": "Si el número es $100a+10b+c$, al borrar $b$ queda $10a+c$. La condición $100a+10b+c=11(10a+c)$ se reduce a $b=a+c$. Para cada $a$ de $1$ a $9$, $c$ puede ir de $0$ a $9-a$: son $9+8+\\dots+1=45$ números.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 1.º de Bachillerato, problema 17"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "¿Cuántos números de dos cifras aumentan en $27$ al invertir el orden de sus cifras?",
+      "options": [
+        "$6$",
+        "$7$",
+        "$3$",
+        "$9$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1250,
+      "distractores": {
+        "$7$": "Acepta un número que empieza por cero",
+        "$3$": "Cuenta solo los que tienen cifras impares",
+        "$9$": "Cuenta todas las cifras posibles de las decenas"
+      },
+      "solucion": "Con $10a+b$, al invertir queda $10b+a$, y la diferencia es $9(b-a)=27$, así que $b=a+3$. Con $a$ de $1$ a $6$ salen $14,25,36,47,58,69$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "¿Cuántos números de dos cifras son iguales a siete veces la suma de sus cifras?",
+      "options": [
+        "$4$",
+        "$1$",
+        "$9$",
+        "$3$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1250,
+      "distractores": {
+        "$1$": "Solo encuentra el 21",
+        "$9$": "Cuenta todas las cifras de las decenas",
+        "$3$": "Olvida contar el 84"
+      },
+      "solucion": "Con el número $10a+b$, la condición $10a+b=7(a+b)$ da $3a=6b$, o sea $a=2b$. Las cifras posibles son $b=1,2,3,4$, y salen $21$, $42$, $63$ y $84$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "¿Cuántas parejas $(a,b)$ de enteros no negativos cumplen $ab-a-b=2\\,030$?",
+      "options": [
+        "$4$",
+        "$2$",
+        "$0$",
+        "$8$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1450,
+      "distractores": {
+        "$2$": "No cuenta las parejas en otro orden",
+        "$0$": "Cree que 2031 es primo",
+        "$8$": "Cuenta también divisores negativos"
+      },
+      "solucion": "Sumando $1$ a ambos lados, $(a-1)(b-1)=2\\,031=3\\cdot677$. Si $a=0$ quedaría $b$ negativo, así que $a-1$ y $b-1$ son divisores positivos de $2\\,031$: $1\\cdot2031$, $3\\cdot677$, $677\\cdot3$ y $2031\\cdot1$. Son $4$ parejas.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 1.º de Bachillerato, problema 23"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "Ana compra lápices de $3$ mil pesos y cuadernos de $5$ mil pesos. Gasta exactamente $52$ mil pesos y compra al menos uno de cada uno. ¿De cuántas maneras pudo hacer la compra?",
+      "options": [
+        "$3$",
+        "$2$",
+        "$4$",
+        "$5$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1200,
+      "distractores": {
+        "$2$": "Olvida la compra con 8 cuadernos",
+        "$4$": "Acepta 11 cuadernos aunque sobrepasa el gasto",
+        "$5$": "Cuenta cualquier número de cuadernos par"
+      },
+      "solucion": "Se busca $3x+5y=52$ con $x,y\\ge1$. Para que $52-5y$ sea múltiplo de $3$, $y$ deja residuo $2$ entre $3$: $y=2,5,8$, que dan $x=14,9,4$. Con $y=11$ ya no alcanza. Son $3$ maneras.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "¿Cuántos números de dos cifras son iguales a la suma de sus cifras más el producto de sus cifras?",
+      "options": [
+        "$9$",
+        "$1$",
+        "$10$",
+        "$0$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1300,
+      "distractores": {
+        "$1$": "Solo encuentra el 99",
+        "$10$": "Incluye el 9 como si tuviera dos cifras",
+        "$0$": "Cree que la suma y el producto son siempre menores"
+      },
+      "solucion": "Con $10a+b=a+b+ab$ queda $9a=ab$, y como $a\\ne0$, $b=9$. Sirven $19,29,\\dots,99$: son $9$ números.",
+      "fuente": "propia"
+    }
+  ]
+}

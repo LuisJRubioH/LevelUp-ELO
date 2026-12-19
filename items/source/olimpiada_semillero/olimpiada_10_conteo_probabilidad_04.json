@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "Con las cifras $0,1,3,6,7$, sin repetir ninguna, ¿cuántos números pares de tres cifras se pueden formar?",
+      "options": [
+        "$21$",
+        "$24$",
+        "$12$",
+        "$48$"
+      ],
+      "correct_option": "$21$",
+      "difficulty": 1300,
+      "distractores": {
+        "$24$": "Permite el 0 en las centenas cuando termina en 6",
+        "$12$": "Solo cuenta los que terminan en 0",
+        "$48$": "Cuenta todos los números de tres cifras"
+      },
+      "solucion": "Si termina en $0$, las centenas y decenas se eligen de $4\\cdot3=12$ maneras. Si termina en $6$, las centenas no pueden ser $0$: $3$ opciones, y las decenas $3$: $9$ maneras. En total $12+9=21$.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 4.º de ESO, problema 16"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "Lucía tiene cuatro fichas con las cifras $2,0,2,6$. ¿Cuántos números distintos de cuatro cifras, menores que $6\\,000$, puede formar con las cuatro fichas?",
+      "options": [
+        "$6$",
+        "$9$",
+        "$12$",
+        "$18$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1250,
+      "distractores": {
+        "$9$": "Cuenta también los que empiezan por 6",
+        "$12$": "Trata los dos doses como fichas distintas",
+        "$18$": "Cuenta las ordenaciones sin quitar el 0 inicial"
+      },
+      "solucion": "Para ser menor que $6\\,000$ y de cuatro cifras, el número empieza por $2$. Las otras tres fichas son $0,2,6$, todas distintas, y se ordenan de $3!=6$ maneras: $2026, 2062, 2206, 2260, 2602, 2620$.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 1.º de Bachillerato, problema 6"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "Una placa tiene $2$ letras distintas, elegidas entre $26$, seguidas de $3$ cifras que sí pueden repetirse. ¿Cuántas placas distintas hay?",
+      "options": [
+        "$650\\,000$",
+        "$676\\,000$",
+        "$468\\,000$",
+        "$1\\,051$"
+      ],
+      "correct_option": "$650\\,000$",
+      "difficulty": 1050,
+      "distractores": {
+        "$676\\,000$": "Permite repetir las letras",
+        "$468\\,000$": "Tampoco deja repetir las cifras",
+        "$1\\,051$": "Suma las opciones en lugar de multiplicarlas"
+      },
+      "solucion": "Por el principio del producto: $26$ opciones para la primera letra, $25$ para la segunda y $10$ para cada cifra. Son $26\\cdot25\\cdot10^3=650\\,000$ placas.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "En un juego de dominó cada mitad de ficha tiene de $0$ a $6$ puntos y no hay fichas repetidas. ¿Cuántas parejas de fichas distintas suman en total $6$ puntos?",
+      "options": [
+        "$14$",
+        "$10$",
+        "$16$",
+        "$7$"
+      ],
+      "correct_option": "$14$",
+      "difficulty": 1450,
+      "distractores": {
+        "$10$": "Es la cuenta para un total de 5 puntos",
+        "$16$": "Acepta parejas formadas por la misma ficha",
+        "$7$": "Cuenta solo las parejas que incluyen la ficha 0 0"
+      },
+      "solucion": "Las fichas con a lo sumo $6$ puntos se agrupan por su total: total $0$: una; $1$: una; $2$: dos; $3$: dos; $4$: tres; $5$: tres; $6$: cuatro. Las parejas con totales $0$ y $6$ dan $4$, con $1$ y $5$ dan $3$, con $2$ y $4$ dan $6$, y dos fichas distintas de total $3$ dan $1$. En total $14$.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 4.º de ESO, problema 11"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "Sara quiere salir a correr dos días fijos cada semana, nunca en días seguidos; el domingo y el lunes cuentan como seguidos. ¿Cuántos horarios semanales distintos puede elegir?",
+      "options": [
+        "$14$",
+        "$21$",
+        "$15$",
+        "$7$"
+      ],
+      "correct_option": "$14$",
+      "difficulty": 1250,
+      "distractores": {
+        "$21$": "Cuenta todas las parejas de días",
+        "$15$": "No considera seguidos al domingo y al lunes",
+        "$7$": "Solo cuenta las parejas separadas por un día"
+      },
+      "solucion": "Hay $\\binom72=21$ parejas de días. Los días seguidos forman $7$ parejas en la semana circular, contando domingo y lunes. Quedan $21-7=14$ horarios.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 1.º de Bachillerato, problema 16"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "Seis amigos, entre ellos Ana, Beto y Carla, se ponen en fila para una foto. Ana no quiere estar al lado de Beto ni al lado de Carla. ¿De cuántas maneras se pueden ordenar?",
+      "options": [
+        "$288$",
+        "$480$",
+        "$432$",
+        "$720$"
+      ],
+      "correct_option": "$288$",
+      "difficulty": 1500,
+      "distractores": {
+        "$480$": "Solo evita que Ana esté junto a Beto",
+        "$432$": "Resta los casos malos sin sumar los dobles",
+        "$720$": "Cuenta todas las filas posibles"
+      },
+      "solucion": "Hay $6!=720$ filas. Ana está junto a Beto en $2\\cdot5!=240$, igual junto a Carla, y junto a los dos (Ana en medio) en $2\\cdot4!=48$. Las malas son $240+240-48=432$, así que quedan $720-432=288$.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 4.º de ESO, problema 27"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "Ocho canicas, $6$ blancas y $2$ rojas, se colocan en círculo. Dos colocaciones que se obtienen una de otra girando el círculo se consideran iguales. ¿Cuántas colocaciones distintas hay con las dos rojas no juntas?",
+      "options": [
+        "$3$",
+        "$4$",
+        "$20$",
+        "$2$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1400,
+      "distractores": {
+        "$4$": "Incluye el caso con las rojas juntas",
+        "$20$": "Cuenta posiciones sin considerar los giros",
+        "$2$": "Es la respuesta para siete canicas"
+      },
+      "solucion": "Al girar, solo importa cuántas blancas quedan entre las dos rojas por el lado más corto: $0,1,2$ o $3$. El caso $0$ las deja juntas. Quedan $3$ colocaciones, con $1$, $2$ o $3$ blancas entre ellas.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 4.º de ESO, problema 2"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "Doce puntos están repartidos uniformemente sobre una circunferencia. ¿Cuántos polígonos regulares tienen todos sus vértices entre esos puntos?",
+      "options": [
+        "$10$",
+        "$4$",
+        "$9$",
+        "$12$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 1400,
+      "distractores": {
+        "$4$": "Cuenta los tipos de polígono y no los polígonos",
+        "$9$": "Olvida contar el dodecágono",
+        "$12$": "Incluye polígonos de dos lados"
+      },
+      "solucion": "Se forma un polígono regular de $k$ lados cuando $k$ divide a $12$ y $k\\ge3$: $k=3,4,6,12$. Hay $12/3=4$ triángulos, $3$ cuadrados, $2$ hexágonos y $1$ dodecágono: $4+3+2+1=10$.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 1.º de Bachillerato, problema 13"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "¿Cuál es el menor número de intercambios de dos letras vecinas que convierte la palabra AMOR en ROMA?",
+      "options": [
+        "$6$",
+        "$4$",
+        "$3$",
+        "$2$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1300,
+      "distractores": {
+        "$4$": "Cuenta las letras que cambian de lugar",
+        "$3$": "Intercambia letras que no son vecinas",
+        "$2$": "Mueve solo la A y la R"
+      },
+      "solucion": "ROMA es AMOR al revés. Cada intercambio de vecinas cambia el orden de una sola pareja de letras, y al invertir la palabra hay que cambiar el orden de las $\\binom42=6$ parejas. Se logra con $6$ intercambios.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 1.º de Bachillerato, problema 9"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "En una reunión hay $5$ parejas. Cada persona saluda una vez a cada una de las demás, menos a su propia pareja. ¿Cuántos saludos hay?",
+      "options": [
+        "$40$",
+        "$45$",
+        "$80$",
+        "$35$"
+      ],
+      "correct_option": "$40$",
+      "difficulty": 1250,
+      "distractores": {
+        "$45$": "No descuenta los saludos entre parejas",
+        "$80$": "Cuenta cada saludo dos veces",
+        "$35$": "Descuenta dos saludos por pareja"
+      },
+      "solucion": "Entre $10$ personas hay $\\binom{10}2=45$ parejas posibles de saludo. Se quitan las $5$ parejas que no se saludan: $40$ saludos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "En un cuestionario de tres preguntas, el $85\\%$ acertó la primera, el $75\\%$ la segunda y el $65\\%$ la tercera. ¿Cuál es el menor porcentaje posible de estudiantes que acertaron las tres?",
+      "options": [
+        "$25\\%$",
+        "$65\\%$",
+        "$41\\%$",
+        "$75\\%$"
+      ],
+      "correct_option": "$25\\%$",
+      "difficulty": 1450,
+      "distractores": {
+        "$65\\%$": "Toma el menor de los tres porcentajes",
+        "$41\\%$": "Multiplica los tres porcentajes",
+        "$75\\%$": "Promedia los tres porcentajes"
+      },
+      "solucion": "Fallaron la primera el $15\\%$, la segunda el $25\\%$ y la tercera el $35\\%$. En el peor caso esos grupos no se repiten, y suman $75\\%$ de estudiantes con algún fallo. Al menos el $25\\%$ acertó las tres.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 4.º de ESO, problema 28"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "Un cubo de $5\\times5\\times5$ está hecho con $125$ cubitos. Se pintan tres caras del cubo grande. ¿Cuál es el mayor número posible de cubitos con exactamente una cara pintada?",
+      "options": [
+        "$55$",
+        "$48$",
+        "$27$",
+        "$75$"
+      ],
+      "correct_option": "$55$",
+      "difficulty": 1500,
+      "distractores": {
+        "$48$": "Pinta tres caras que comparten un vértice",
+        "$27$": "Cuenta solo el centro de cada cara pintada",
+        "$75$": "Cuenta todos los cubitos de las tres caras"
+      },
+      "solucion": "Conviene pintar dos caras opuestas y una tercera entre ellas. Cada cara opuesta tiene $25$ cubitos y comparte con la tercera una fila de $5$: aporta $20$. La tercera pierde sus dos filas de borde compartidas, $10$ cubitos, y aporta $15$. Total $20+20+15=55$; con tres caras que comparten un vértice salen solo $3\\cdot16=48$.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 1.º de Bachillerato, problema 26"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "Roberto tiene siete palos de longitudes enteras distintas, y con ningún trío de ellos se puede formar un triángulo. ¿Cuál es la menor longitud posible del palo más largo?",
+      "options": [
+        "$21$",
+        "$34$",
+        "$13$",
+        "$28$"
+      ],
+      "correct_option": "$21$",
+      "difficulty": 1450,
+      "distractores": {
+        "$34$": "Es la respuesta para ocho palos",
+        "$13$": "Se detiene un palo antes",
+        "$28$": "Usa los números del 1 al 7 sumados"
+      },
+      "solucion": "Si los palos ordenados son $a_1<a_2<\\dots<a_7$, para que no haya triángulo cada uno debe ser al menos la suma de los dos anteriores. Lo menor es $1,2,3,5,8,13,21$, así que el más largo mide al menos $21$.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 1.º de Bachillerato, problema 26"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "¿Cuántos números del $1$ al $100$ tienen al menos una cifra $7$?",
+      "options": [
+        "$19$",
+        "$20$",
+        "$10$",
+        "$81$"
+      ],
+      "correct_option": "$19$",
+      "difficulty": 1150,
+      "distractores": {
+        "$20$": "Cuenta dos veces el 77",
+        "$10$": "Cuenta solo los que terminan en 7",
+        "$81$": "Da los que no tienen ningún 7"
+      },
+      "solucion": "Los que no tienen ningún $7$ entre $1$ y $99$ son $9\\cdot9-1=80$, y el $100$ tampoco tiene: $81$ en total. Los que tienen al menos un $7$ son $100-81=19$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "En una cuadrícula de $2\\times7$, al pintar una casilla de negro hay que pintar de gris sus vecinas de lado. ¿Cuál es el menor número de casillas negras necesario para que ninguna casilla quede blanca?",
+      "options": [
+        "$4$",
+        "$7$",
+        "$3$",
+        "$5$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1450,
+      "distractores": {
+        "$7$": "Pinta una casilla por columna",
+        "$3$": "Supone que cada negra cubre cinco casillas sin solaparse",
+        "$5$": "Es la respuesta para una cuadrícula de 2 por 8"
+      },
+      "solucion": "Cada negra cubre como mucho $4$ casillas (ella y tres vecinas), y hay $14$; con $3$ se cubrirían a lo sumo $12$. Con $4$ sí se puede: en las columnas $1,3,5,7$ alternando fila arriba, abajo, arriba, abajo.",
+      "fuente": "adaptada de Canguro Matemático España 2024, 4.º de ESO, problema 12"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "¿Cuántos enteros hay que elegir como mínimo para asegurar que tres de ellos dejen el mismo residuo al dividirlos entre $5$?",
+      "options": [
+        "$11$",
+        "$10$",
+        "$6$",
+        "$15$"
+      ],
+      "correct_option": "$11$",
+      "difficulty": 1300,
+      "distractores": {
+        "$10$": "Olvida el número que fuerza la coincidencia",
+        "$6$": "Asegura solo dos con el mismo residuo",
+        "$15$": "Multiplica 3 por 5"
+      },
+      "solucion": "Hay $5$ residuos posibles. Con $10$ números puede haber dos de cada residuo. Con $11$, algún residuo se repite al menos tres veces.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "De una baraja de $52$ cartas con $4$ palos de $13$ cartas, ¿cuántas hay que sacar a ciegas para asegurar $3$ cartas del mismo palo?",
+      "options": [
+        "$9$",
+        "$8$",
+        "$12$",
+        "$27$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1100,
+      "distractores": {
+        "$8$": "Olvida la carta que rompe el empate",
+        "$12$": "Multiplica 3 por 4",
+        "$27$": "Saca dos palos completos y una más"
+      },
+      "solucion": "Con $8$ cartas puede haber $2$ de cada palo. La novena carta completa $3$ de algún palo.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "En una clase de $30$ estudiantes cada uno sacó una nota entera del $1$ al $10$. ¿Cuál es el mayor número que se puede asegurar de estudiantes con la misma nota?",
+      "options": [
+        "$3$",
+        "$4$",
+        "$10$",
+        "$2$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1150,
+      "distractores": {
+        "$4$": "Redondea hacia arriba un estudiante de más",
+        "$10$": "Confunde el número de notas con el de estudiantes",
+        "$2$": "Supone que cada nota la tienen dos"
+      },
+      "solucion": "Si cada nota la tuvieran a lo sumo $2$ estudiantes, habría como mucho $20$. Como son $30$, alguna nota la tienen al menos $3$, y repartiendo $3$ por nota se ve que no se puede asegurar más.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "En un triángulo equilátero de lado $2$ se marcan puntos. ¿Cuántos hacen falta como mínimo para asegurar que dos estén a distancia menor o igual que $1$?",
+      "options": [
+        "$5$",
+        "$4$",
+        "$3$",
+        "$7$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1450,
+      "distractores": {
+        "$4$": "Olvida el punto que fuerza la coincidencia",
+        "$3$": "Usa solo los vértices del triángulo",
+        "$7$": "Divide el triángulo en seis partes"
+      },
+      "solucion": "Uniendo los puntos medios de los lados, el triángulo se parte en $4$ triángulos equiláteros de lado $1$; dos puntos de uno de ellos están a distancia a lo sumo $1$. Con $5$ puntos dos caen en el mismo. Con $4$ se pueden poner los tres vértices y el centro, a más de $1$ entre sí.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "¿Cuál es la mayor cantidad de números que se pueden elegir del $1$ al $20$ sin que ninguno sea el doble de otro?",
+      "options": [
+        "$14$",
+        "$10$",
+        "$15$",
+        "$13$"
+      ],
+      "correct_option": "$14$",
+      "difficulty": 1500,
+      "distractores": {
+        "$10$": "Toma solo los números del 11 al 20",
+        "$15$": "Toma los números impares y los múltiplos de 4 sin revisar",
+        "$13$": "Olvida un número de una de las cadenas"
+      },
+      "solucion": "Se forman cadenas en que cada número es el doble del anterior: $1,2,4,8,16$; $3,6,12$; $5,10,20$; $7,14$; $9,18$; y los impares de $11$ a $19$ solos. De una cadena de largo $L$ se toman a lo sumo $\\lceil L/2\\rceil$: $3+2+2+1+1+5=14$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Cuatro llaves, cada una de una cerradura distinta, se meten al azar en cuatro cerraduras, una en cada una. ¿Cuál es la probabilidad de que exactamente dos queden en su cerradura?",
+      "options": [
+        "$\\frac14$",
+        "$\\frac38$",
+        "$\\frac16$",
+        "$\\frac12$"
+      ],
+      "correct_option": "$\\frac14$",
+      "difficulty": 1400,
+      "distractores": {
+        "$\\frac38$": "Usa la cuenta de dos aciertos al lanzar cuatro monedas",
+        "$\\frac16$": "Divide entre 24 sin contar las 6 parejas",
+        "$\\frac12$": "Supone que cada llave acierta con probabilidad un medio"
+      },
+      "solucion": "Hay $4!=24$ maneras. Para exactamente dos aciertos se eligen las dos llaves correctas, $\\binom42=6$ maneras, y las otras dos deben quedar cruzadas, una sola manera. La probabilidad es $\\frac6{24}=\\frac14$.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 4.º de ESO, problema 15"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se lanzan dos dados. ¿Cuál es la probabilidad de que la diferencia entre el mayor y el menor resultado sea exactamente $2$?",
+      "options": [
+        "$\\frac29$",
+        "$\\frac19$",
+        "$\\frac16$",
+        "$\\frac4{21}$"
+      ],
+      "correct_option": "$\\frac29$",
+      "difficulty": 1250,
+      "distractores": {
+        "$\\frac19$": "Cuenta cada pareja en un solo orden",
+        "$\\frac16$": "Supone que las seis diferencias son igual de probables",
+        "$\\frac4{21}$": "Cuenta parejas sin orden como igual de probables"
+      },
+      "solucion": "Las parejas con diferencia $2$ son $(1,3),(2,4),(3,5),(4,6)$, y cada una sale en dos órdenes: $8$ de los $36$ resultados. La probabilidad es $\\frac8{36}=\\frac29$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se elige al azar un número del $1$ al $100$. ¿Cuál es la probabilidad de que sea múltiplo de $3$ o de $5$?",
+      "options": [
+        "$\\frac{47}{100}$",
+        "$\\frac{53}{100}$",
+        "$\\frac{33}{100}$",
+        "$\\frac{6}{100}$"
+      ],
+      "correct_option": "$\\frac{47}{100}$",
+      "difficulty": 1150,
+      "distractores": {
+        "$\\frac{53}{100}$": "Suma los múltiplos de 3 y de 5 sin restar los de 15",
+        "$\\frac{33}{100}$": "Cuenta solo los múltiplos de 3",
+        "$\\frac{6}{100}$": "Cuenta solo los múltiplos de 15"
+      },
+      "solucion": "Hay $33$ múltiplos de $3$, $20$ de $5$ y $6$ de $15$. Los que cumplen alguna condición son $33+20-6=47$, así que la probabilidad es $\\frac{47}{100}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se eligen al azar dos números distintos del conjunto $\\{1,2,3,4,5,6\\}$. ¿Cuál es la probabilidad de que su suma sea par?",
+      "options": [
+        "$\\frac25$",
+        "$\\frac12$",
+        "$\\frac35$",
+        "$\\frac13$"
+      ],
+      "correct_option": "$\\frac25$",
+      "difficulty": 1300,
+      "distractores": {
+        "$\\frac12$": "Supone que par e impar son igual de probables",
+        "$\\frac35$": "Da la probabilidad de suma impar",
+        "$\\frac13$": "Cuenta solo las parejas de pares"
+      },
+      "solucion": "Hay $\\binom62=15$ parejas. La suma es par si los dos son pares o los dos impares: $\\binom32+\\binom32=6$. La probabilidad es $\\frac6{15}=\\frac25$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se lanzan cuatro monedas. ¿Cuál es la probabilidad de que salgan exactamente dos caras?",
+      "options": [
+        "$\\frac38$",
+        "$\\frac12$",
+        "$\\frac14$",
+        "$\\frac25$"
+      ],
+      "correct_option": "$\\frac38$",
+      "difficulty": 1150,
+      "distractores": {
+        "$\\frac12$": "Supone que dos caras es la mitad de los casos",
+        "$\\frac14$": "Toma una sola ordenación de dos caras",
+        "$\\frac25$": "Toma los cinco números de caras como igual de probables"
+      },
+      "solucion": "Hay $2^4=16$ resultados igual de probables. Las dos caras se pueden ubicar de $\\binom42=6$ maneras. La probabilidad es $\\frac6{16}=\\frac38$.",
+      "fuente": "propia"
+    }
+  ]
+}
