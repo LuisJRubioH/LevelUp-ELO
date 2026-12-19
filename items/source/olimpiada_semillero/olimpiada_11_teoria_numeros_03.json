@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿Cuál de las siguientes expresiones da un número que nunca es divisible por $3$, cualquiera que sea el entero $n$?",
+      "options": [
+        "$n^2+1$",
+        "$n^3+2n$",
+        "$n^2+n+1$",
+        "$2n^3+n$"
+      ],
+      "correct_option": "$n^2+1$",
+      "difficulty": 1200,
+      "distractores": {
+        "$n^3+2n$": "Confunde nunca divisible con siempre divisible por 3",
+        "$n^2+n+1$": "Prueba solo con n = 0 y concluye que nunca es múltiplo",
+        "$2n^3+n$": "Mira solo los coeficientes, que no son múltiplos de 3"
+      },
+      "solucion": "Basta mirar los residuos de $n$ al dividir entre $3$. Si $n\\equiv0$, $n^2+1\\equiv1$; si $n\\equiv1$ o $n\\equiv2$, $n^2\\equiv1$ y $n^2+1\\equiv2$. Nunca da $0$. En cambio, $n^3+2n=n(n^2+2)$ y $2n^3+n=n(2n^2+1)$ son siempre múltiplos de $3$, y $n^2+n+1$ lo es cuando $n\\equiv1$.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 2.º de Bachillerato, problema 10"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "Un entero positivo $n>1$ se llama «bueno» si su mayor divisor distinto de $n$ es igual a $n-10$. ¿Cuántos enteros «buenos» hay?",
+      "options": [
+        "$3$",
+        "$2$",
+        "$1$",
+        "$4$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1550,
+      "distractores": {
+        "$2$": "Olvida el caso en que n es primo y su mayor divisor es 1",
+        "$1$": "Solo encuentra n = 20 tomando el menor primo igual a 2",
+        "$4$": "Cuenta también p = 6 aunque no es un número primo"
+      },
+      "solucion": "Si $p$ es el menor primo que divide a $n$, el mayor divisor propio es $\\frac{n}{p}$. Entonces $n-\\frac{n}{p}=10$, o sea $n=\\frac{10p}{p-1}$. Como $p-1$ y $p$ no tienen factores comunes, $p-1$ divide a $10$: $p-1\\in\\{1,2,5,10\\}$ y $p$ primo da $p=2,3,11$. Salen $n=20$, $15$ y $11$, y los tres cumplen: hay $3$.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 2.º de Bachillerato, problema 16"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿Cuántos de los números enteros desde $3^{8}$ hasta $3^{10}$, ambos incluidos, son divisibles por $3^{8}$?",
+      "options": [
+        "$9$",
+        "$3$",
+        "$8$",
+        "$10$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1150,
+      "distractores": {
+        "$3$": "Cuenta solo las potencias 3^8, 3^9 y 3^10",
+        "$8$": "Resta los exponentes y no cuenta el primer múltiplo",
+        "$10$": "Cuenta un múltiplo de más al pasar de 3^10"
+      },
+      "solucion": "Los múltiplos de $3^8$ en ese intervalo son $k\\cdot3^8$ con $1\\le k\\le 3^2=9$, porque $3^{10}=9\\cdot3^8$. Son $9$.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 2.º de Bachillerato, problema 10"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Cuál es el residuo de dividir $2^{2027}$ entre $9$?",
+      "options": [
+        "$5$",
+        "$2$",
+        "$8$",
+        "$7$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1300,
+      "distractores": {
+        "$2$": "Divide el exponente entre 3 y toma 2 elevado al residuo",
+        "$8$": "Usa un ciclo de período 3 en lugar del de período 6",
+        "$7$": "Toma 2 elevado al residuo correcto pero cuenta mal la potencia"
+      },
+      "solucion": "Las potencias de $2$ módulo $9$ se repiten cada $6$: $2,4,8,7,5,1$. Como $2027=6\\cdot337+5$, el residuo es el de $2^5=32$, que es $5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "En una caja hay $83$ canicas. En cada jugada se sacan $24$ canicas (si las hay) o se meten $15$. Se puede jugar todas las veces que se quiera. ¿Cuál es la menor cantidad de canicas que puede quedar en la caja?",
+      "options": [
+        "$2$",
+        "$11$",
+        "$0$",
+        "$5$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1450,
+      "distractores": {
+        "$11$": "Solo saca canicas mientras puede y nunca mete",
+        "$0$": "Cree que siempre se puede vaciar la caja",
+        "$5$": "Usa el residuo de 83 entre 6 en lugar de entre 3"
+      },
+      "solucion": "Sacar $24$ o meter $15$ no cambia el residuo módulo $3$, porque ambos son múltiplos de $3$, y $83\\equiv2\\pmod 3$. Así que nunca puede quedar $0$ ni $1$; el mínimo posible es $2$, y se alcanza: $83+15=98$ y luego $98-4\\cdot24=2$.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 2.º de Bachillerato, problema 26"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "Thor tiene $5$ piedras y un martillo. Cada vez que golpea una piedra la convierte en $4$ piedras más pequeñas. Golpea piedras varias veces. ¿Cuál de estos números puede ser la cantidad de piedras que tiene al final?",
+      "options": [
+        "$2\\,027$",
+        "$2\\,025$",
+        "$2\\,028$",
+        "$2\\,026$"
+      ],
+      "correct_option": "$2\\,027$",
+      "difficulty": 1150,
+      "distractores": {
+        "$2\\,025$": "Cree que el total debe ser múltiplo de 5",
+        "$2\\,028$": "Supone que cada golpe suma 4 piedras",
+        "$2\\,026$": "Piensa que cada golpe suma 3 pero parte de 4 piedras"
+      },
+      "solucion": "Cada golpe quita una piedra y agrega $4$: el total aumenta en $3$. Partiendo de $5$, la cantidad siempre deja residuo $2$ al dividir entre $3$. De las opciones, solo $2\\,027$ cumple ($2\\,027=3\\cdot675+2$).",
+      "fuente": "adaptada de Canguro Matemático España 2018, 2.º de Bachillerato, problema 4"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "Hoy es miércoles. ¿Qué día de la semana será dentro de $10^{6}$ días?",
+      "options": [
+        "jueves",
+        "miércoles",
+        "sábado",
+        "viernes"
+      ],
+      "correct_option": "jueves",
+      "difficulty": 1300,
+      "distractores": {
+        "miércoles": "Cree que 10^6 es múltiplo de 7 porque 10^6 lo es de 1000",
+        "sábado": "Usa el residuo de 10 entre 7 sin elevarlo a la sexta",
+        "viernes": "Calcula bien el residuo pero cuenta desde el jueves"
+      },
+      "solucion": "Como $10\\equiv3\\pmod7$ y $3^6=729=7\\cdot104+1$, se tiene $10^6\\equiv1\\pmod 7$. Dentro de $10^6$ días es un día después de miércoles: jueves.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "La sucesión $a_1,a_2,a_3,\\dots$ empieza con $a_1=29$. Cada término siguiente se obtiene sumando $1$ a la suma de las cifras del anterior y elevando al cuadrado. Por ejemplo, $a_2=(2+9+1)^2=144$. ¿Cuánto vale $a_{2027}$?",
+      "options": [
+        "$25$",
+        "$64$",
+        "$121$",
+        "$144$"
+      ],
+      "correct_option": "$25$",
+      "difficulty": 1500,
+      "distractores": {
+        "$64$": "Encuentra el ciclo 25, 64, 121 pero cuenta mal dónde empieza",
+        "$121$": "Usa el residuo de 2027 entre 3 sin ubicar el inicio del ciclo",
+        "$144$": "Cree que la sucesión vuelve a a_2 cada cierto tiempo"
+      },
+      "solucion": "Los términos son $29,144,100,4,25,64,121,25,64,121,\\dots$ Desde $a_5$ se repite el ciclo $25,64,121$ de largo $3$: $a_n=25$ cuando $n\\equiv2\\pmod3$ y $n\\ge5$. Como $2027=3\\cdot675+2$, $a_{2027}=25$.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 2.º de Bachillerato, problema 29"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Cuál de estos números termina en $4$, es $5$ unidades más que un cuadrado perfecto y es el doble de un número primo?",
+      "options": [
+        "$734$",
+        "$174$",
+        "$294$",
+        "$534$"
+      ],
+      "correct_option": "$734$",
+      "difficulty": 1300,
+      "distractores": {
+        "$174$": "Comprueba el cuadrado y la cifra final pero no que 87 sea compuesto",
+        "$294$": "No nota que 147 es múltiplo de 3",
+        "$534$": "Cree que 267 es primo sin probar el divisor 3"
+      },
+      "solucion": "Los cuatro terminan en $4$ y son $5$ más que un cuadrado ($729$, $169$, $289$, $529$). Falta mirar la mitad: $87=3\\cdot29$, $147=3\\cdot49$, $267=3\\cdot89$ y $367$, que es primo (no lo divide ningún primo hasta $19$). La respuesta es $734$.",
+      "fuente": "adaptada de Canguro Matemático España 2024, 2.º de Bachillerato, problema 2"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Cuántos divisores positivos de $2^{12}\\cdot3^{15}$ no son divisores de $2^{8}\\cdot3^{10}$?",
+      "options": [
+        "$109$",
+        "$99$",
+        "$208$",
+        "$20$"
+      ],
+      "correct_option": "$109$",
+      "difficulty": 1450,
+      "distractores": {
+        "$99$": "Calcula los divisores comunes y los da como respuesta",
+        "$208$": "Cuenta todos los divisores del primer número",
+        "$20$": "Multiplica las diferencias de exponentes, 4 por 5"
+      },
+      "solucion": "$2^{12}\\cdot3^{15}$ tiene $13\\cdot16=208$ divisores. Los que también dividen a $2^8\\cdot3^{10}$ son los divisores de este, que son $9\\cdot11=99$. Quedan $208-99=109$.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 2.º de Bachillerato, problema 20"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Cuál es el producto de todos los divisores positivos de $729$?",
+      "options": [
+        "$3^{21}$",
+        "$3^{6}$",
+        "$3^{28}$",
+        "$3^{42}$"
+      ],
+      "correct_option": "$3^{21}$",
+      "difficulty": 1350,
+      "distractores": {
+        "$3^{6}$": "Confunde el producto de los divisores con el número",
+        "$3^{28}$": "Suma los exponentes de 0 a 7 en lugar de 0 a 6",
+        "$3^{42}$": "Multiplica el exponente 6 por los 7 divisores"
+      },
+      "solucion": "$729=3^6$ y sus divisores son $3^0,3^1,\\dots,3^6$. Su producto es $3^{0+1+\\dots+6}=3^{21}$.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 2.º de Bachillerato, problema 21"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "Los enteros $a$, $b$ y $c$ cumplen $1<a<b<c$ y $a\\cdot b\\cdot c=3\\,600$. ¿Cuál es el mayor valor posible de $b$?",
+      "options": [
+        "$40$",
+        "$45$",
+        "$42$",
+        "$30$"
+      ],
+      "correct_option": "$40$",
+      "difficulty": 1450,
+      "distractores": {
+        "$45$": "Toma el par 40 y 45 pero se queda con el mayor",
+        "$42$": "Toma la raíz de 1800 sin comprobar que sea divisor",
+        "$30$": "Busca tres factores parecidos en lugar de hacer a mínimo"
+      },
+      "solucion": "Para que $b$ sea grande conviene que $a$ sea lo más pequeño posible: $a=2$ y $b\\cdot c=1\\,800$ con $b<c$, es decir, $b<\\sqrt{1800}\\approx42{,}4$. El mayor divisor de $1\\,800$ menor que $42{,}4$ es $40$ (con $c=45$).",
+      "fuente": "adaptada de Canguro Matemático España 2020, 2.º de Bachillerato, problema 7"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "¿Cuál es el mayor entero que divide a $n^5-n$ para todo entero positivo $n$?",
+      "options": [
+        "$30$",
+        "$10$",
+        "$5$",
+        "$120$"
+      ],
+      "correct_option": "$30$",
+      "difficulty": 1550,
+      "distractores": {
+        "$10$": "Ve que siempre es par y múltiplo de 5 pero olvida el 3",
+        "$5$": "Solo recuerda el pequeño teorema de Fermat para 5",
+        "$120$": "Generaliza el producto de cinco consecutivos sin comprobar"
+      },
+      "solucion": "$n^5-n=(n-1)n(n+1)(n^2+1)$ contiene tres consecutivos, así que es múltiplo de $2$ y de $3$; y por el pequeño teorema de Fermat, $n^5\\equiv n\\pmod5$. Luego $30$ lo divide siempre. Con $n=2$ da $30$, así que no hay un divisor común mayor.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "Dos enteros positivos $a<b$ tienen máximo común divisor $12$ y mínimo común múltiplo $360$. ¿Cuántas parejas $(a,b)$ cumplen esto?",
+      "options": [
+        "$4$",
+        "$8$",
+        "$3$",
+        "$6$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1450,
+      "distractores": {
+        "$8$": "Cuenta también las parejas con a mayor que b",
+        "$3$": "Olvida la pareja 12 y 360",
+        "$6$": "Cuenta todas las formas de partir 30 sin exigir primos entre sí"
+      },
+      "solucion": "Escribiendo $a=12x$, $b=12y$ con $x,y$ primos entre sí, queda $xy=\\frac{360}{12}=30=2\\cdot3\\cdot5$. Cada primo va completo a $x$ o a $y$: $2^3=8$ repartos, la mitad con $x<y$. Son $4$: $(12,360)$, $(24,180)$, $(36,120)$ y $(60,72)$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "¿Cuál es el máximo común divisor de $2^{30}-1$ y $2^{18}-1$?",
+      "options": [
+        "$63$",
+        "$7$",
+        "$4\\,095$",
+        "$3$"
+      ],
+      "correct_option": "$63$",
+      "difficulty": 1600,
+      "distractores": {
+        "$7$": "Usa el MCD de 30 y 18 como si fuera 3",
+        "$4\\,095$": "Resta los exponentes y calcula 2^12 - 1",
+        "$3$": "Solo ve que ambos números son múltiplos de 3"
+      },
+      "solucion": "Se cumple $\\gcd(2^a-1,2^b-1)=2^{\\gcd(a,b)}-1$: al restar, $2^{30}-1-2^{12}(2^{18}-1)=2^{12}-1$, y así se repite el algoritmo de Euclides con los exponentes. Como $\\gcd(30,18)=6$, el resultado es $2^6-1=63$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "Dos enteros positivos suman $84$ y su máximo común divisor es $12$. ¿Cuál es el mayor valor posible de su producto?",
+      "options": [
+        "$1\\,728$",
+        "$1\\,764$",
+        "$1\\,440$",
+        "$864$"
+      ],
+      "correct_option": "$1\\,728$",
+      "difficulty": 1400,
+      "distractores": {
+        "$1\\,764$": "Toma 42 y 42 sin revisar el máximo común divisor",
+        "$1\\,440$": "Escoge 24 y 60 sin probar 36 y 48",
+        "$864$": "Escoge 12 y 72 creyendo que conviene separarlos"
+      },
+      "solucion": "Si los números son $12x$ y $12y$ con $x,y$ primos entre sí, entonces $x+y=7$. Las opciones son $(1,6)$, $(2,5)$, $(3,4)$. El producto $144xy$ es mayor con $3\\cdot4=12$: $36\\cdot48=1\\,728$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "Dos números naturales consecutivos tienen ambos una suma de cifras que es múltiplo de $11$. ¿Cuántas cifras tiene, como mínimo, el menor de los dos?",
+      "options": [
+        "$7$",
+        "$6$",
+        "$5$",
+        "$2$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1700,
+      "distractores": {
+        "$6$": "Busca cinco nueves al final pero olvida que lo anterior no puede terminar en 9",
+        "$5$": "Supone que basta con terminar en cuatro nueves",
+        "$2$": "Piensa en 29 y 30 sin calcular las sumas de cifras"
+      },
+      "solucion": "Si $n$ termina en $k$ nueves, la suma de cifras de $n+1$ es la de $n$ más $1-9k$. Hace falta $1-9k\\equiv0\\pmod{11}$, y el menor $k$ es $5$. Lo que va antes de los cinco nueves debe sumar $10$ (para que $45+10=55$) y no terminar en $9$: lo más pequeño es $28$. Así $n=2\\,899\\,999$ (suma $55$) y $n+1=2\\,900\\,000$ (suma $11$): $7$ cifras.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 2.º de Bachillerato, problema 18"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "$A$, $B$, $C$, $D$ y $E$ son cifras distintas de cero. La suma de los cinco números de tres cifras $ABC$, $BCD$, $CDE$, $DEA$ y $EAB$ es $3\\,108$. ¿Cuánto vale $A+B+C+D+E$?",
+      "options": [
+        "$28$",
+        "$31$",
+        "$24$",
+        "$37$"
+      ],
+      "correct_option": "$28$",
+      "difficulty": 1300,
+      "distractores": {
+        "$31$": "Divide 3108 entre 100 y redondea",
+        "$24$": "Divide entre 111 pero se equivoca en la cuenta",
+        "$37$": "Divide 3108 entre 84 pensando en los tres lugares"
+      },
+      "solucion": "Cada cifra aparece una vez en las centenas, una en las decenas y una en las unidades. La suma es $111(A+B+C+D+E)=3\\,108$, así que $A+B+C+D+E=28$.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 2.º de Bachillerato, problema 5"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "El número $4\\underbrace{99\\ldots9}_{79}$ está formado por un $4$ seguido de $79$ nueves. ¿Cuántas cifras tiene su cuadrado?",
+      "options": [
+        "$160$",
+        "$159$",
+        "$161$",
+        "$158$"
+      ],
+      "correct_option": "$160$",
+      "difficulty": 1450,
+      "distractores": {
+        "$159$": "Cree que el cuadrado de un número de 80 cifras tiene 159",
+        "$161$": "Suma una cifra más por el 4 de adelante",
+        "$158$": "Eleva al cuadrado 10^79 en lugar de 5·10^79"
+      },
+      "solucion": "El número es $N=5\\cdot10^{79}-1$. Entonces $N^2=25\\cdot10^{158}-10^{80}+1$, que está entre $10^{159}$ y $10^{160}$ porque $25\\cdot10^{158}=2{,}5\\cdot10^{159}$ y se resta muy poco. Tiene $160$ cifras.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 2.º de Bachillerato, problema 15"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "Hay exactamente un número de tres cifras que es igual a $11$ veces la suma de sus cifras. ¿Cuál es?",
+      "options": [
+        "$198$",
+        "$187$",
+        "$209$",
+        "$297$"
+      ],
+      "correct_option": "$198$",
+      "difficulty": 1350,
+      "distractores": {
+        "$187$": "Toma un múltiplo de 11 cuyas cifras suman 16, no 17",
+        "$209$": "Cree que el número debe terminar en 9 y ser múltiplo de 11",
+        "$297$": "Iguala a 11 veces la suma sin ajustar la cifra de las centenas"
+      },
+      "solucion": "Con el número $100a+10b+c$, la condición $100a+10b+c=11(a+b+c)$ queda $89a=b+10c$. Como $b+10c\\le99$, $a=1$ y $b+10c=89$, de donde $c=8$, $b=9$. Es $198=11\\cdot18$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "¿Cómo se escribe el número $2\\,027$ en base $5$?",
+      "options": [
+        "$31102_5$",
+        "$31120_5$",
+        "$20251_5$",
+        "$21102_5$"
+      ],
+      "correct_option": "$31102_5$",
+      "difficulty": 1200,
+      "distractores": {
+        "$31120_5$": "Escribe al revés las dos últimas cifras",
+        "$20251_5$": "Copia las cifras decimales y agrega una al final",
+        "$21102_5$": "Usa 2 veces 625 en lugar de 3"
+      },
+      "solucion": "$2\\,027=3\\cdot625+152$, $152=1\\cdot125+27$, $27=1\\cdot25+2$, $2=0\\cdot5+2$. Las cifras son $3,1,1,0,2$: $31102_5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "¿Cuántos triángulos rectángulos tienen un cateto de $24$ y los otros dos lados de longitud entera?",
+      "options": [
+        "$7$",
+        "$14$",
+        "$8$",
+        "$5$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1550,
+      "distractores": {
+        "$14$": "Cuenta los pares de divisores sin exigir que tengan la misma paridad",
+        "$8$": "Incluye el par 24·24 que daría un cateto de largo 0",
+        "$5$": "Solo encuentra los triángulos con lados múltiplos de 3, 4 y 5"
+      },
+      "solucion": "Si el otro cateto es $b$ y la hipotenusa $c$, entonces $(c-b)(c+b)=576$, con $c-b<c+b$ y ambos pares. Escribiendo $c-b=2m$, $c+b=2n$, queda $mn=144$ con $m<n$: $m\\in\\{1,2,3,4,6,8,9\\}$. Son $7$ triángulos.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 2.º de Bachillerato, problema 26"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "¿Cuántas parejas de enteros $(m,n)$ cumplen $|2m-2027|+|2n-m|\\le1$?",
+      "options": [
+        "$1$",
+        "$2$",
+        "$0$",
+        "$3$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1450,
+      "distractores": {
+        "$2$": "Toma m = 1013 y m = 1014 sin revisar que m sea par",
+        "$0$": "Cree que la suma de dos valores absolutos no puede ser 1",
+        "$3$": "Acepta también suma 0 sin ver que 2m - 2027 es impar"
+      },
+      "solucion": "$2m-2027$ es impar, así que $|2m-2027|\\ge1$. Entonces debe valer $1$ y $|2n-m|=0$, es decir, $m=2n$ par. Las opciones $m=1013$ y $m=1014$ dejan solo $m=1014$, $n=507$: hay $1$ pareja.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 2.º de Bachillerato, problema 15"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "¿Cuántas parejas $(x,y)$ de enteros positivos cumplen $\\frac1x+\\frac1y=\\frac16$?",
+      "options": [
+        "$9$",
+        "$5$",
+        "$8$",
+        "$4$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1550,
+      "distractores": {
+        "$5$": "Cuenta solo las parejas con x menor o igual que y",
+        "$8$": "Olvida la pareja x = y = 12",
+        "$4$": "Prueba solo divisores primos de 36"
+      },
+      "solucion": "Multiplicando, $6x+6y=xy$, que se escribe $(x-6)(y-6)=36$. Ambos factores son positivos (si fueran negativos, $x$ o $y$ no serían positivos), así que hay una pareja por cada divisor de $36$: $9$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "¿Cuántas soluciones en enteros positivos tiene la ecuación $3x+5y=101$?",
+      "options": [
+        "$7$",
+        "$6$",
+        "$20$",
+        "$33$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1250,
+      "distractores": {
+        "$6$": "Olvida la solución con y = 1",
+        "$20$": "Cuenta los valores de y que dejan 3x positivo",
+        "$33$": "Divide 101 entre 3 y toma la parte entera"
+      },
+      "solucion": "$3x=101-5y$ debe ser positivo y múltiplo de $3$. Como $101\\equiv2$ y $5y\\equiv2y\\pmod3$, hace falta $y\\equiv1\\pmod3$: $y=1,4,7,10,13,16,19$ (con $y=19$, $x=2$). Son $7$.",
+      "fuente": "propia"
+    }
+  ]
+}

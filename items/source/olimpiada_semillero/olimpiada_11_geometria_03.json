@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Un octaedro está inscrito en un cubo de arista $6$: sus vértices son los centros de las caras del cubo. ¿Cuál es el volumen del octaedro?",
+      "options": [
+        "$36$",
+        "$72$",
+        "$108$",
+        "$18$"
+      ],
+      "correct_option": "$36$",
+      "difficulty": 1450,
+      "distractores": {
+        "$72$": "Toma las pirámides con altura 6 en lugar de 3",
+        "$108$": "Calcula la mitad del volumen del cubo",
+        "$18$": "Usa como base el cuadrado de lado 3"
+      },
+      "solucion": "El octaedro son dos pirámides de base cuadrada unidas por la base. La base une los centros de cuatro caras laterales: es un cuadrado de diagonal $6$, con área $\\frac{6^2}2=18$. Cada pirámide tiene altura $3$, así que el volumen es $2\\cdot\\frac13\\cdot18\\cdot3=36$, la sexta parte del cubo.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 2.º de Bachillerato, problema 14"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Un tanque con forma de caja rectangular tiene $240\\ \\text{m}^3$ de agua. Según la cara que se apoye en el suelo, la profundidad del agua es $3$ m, $4$ m o $5$ m. ¿Cuál es el volumen del tanque?",
+      "options": [
+        "$480\\ \\text{m}^3$",
+        "$720\\ \\text{m}^3$",
+        "$60\\ \\text{m}^3$",
+        "$960\\ \\text{m}^3$"
+      ],
+      "correct_option": "$480\\ \\text{m}^3$",
+      "difficulty": 1550,
+      "distractores": {
+        "$720\\ \\text{m}^3$": "Multiplica 240 por 3",
+        "$60\\ \\text{m}^3$": "Multiplica las tres profundidades",
+        "$960\\ \\text{m}^3$": "Multiplica 240 por 4"
+      },
+      "solucion": "Si las aristas son $x,y,z$, las tres posiciones dan $3xy=240$, $4yz=240$ y $5xz=240$, o sea $xy=80$, $yz=60$, $xz=48$. Multiplicando, $(xyz)^2=80\\cdot60\\cdot48=230\\,400$, así que $xyz=480$.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 2.º de Bachillerato, problema 13"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Tres caras de una caja rectangular, que comparten un vértice, tienen áreas $12$, $15$ y $20\\ \\text{cm}^2$. ¿Cuál es el volumen de la caja?",
+      "options": [
+        "$60\\ \\text{cm}^3$",
+        "$3\\,600\\ \\text{cm}^3$",
+        "$47\\ \\text{cm}^3$",
+        "$120\\ \\text{cm}^3$"
+      ],
+      "correct_option": "$60\\ \\text{cm}^3$",
+      "difficulty": 1200,
+      "distractores": {
+        "$3\\,600\\ \\text{cm}^3$": "Multiplica las tres áreas sin sacar la raíz",
+        "$47\\ \\text{cm}^3$": "Suma las tres áreas",
+        "$120\\ \\text{cm}^3$": "Saca la raíz pero multiplica por 2"
+      },
+      "solucion": "Si las aristas son $a,b,c$, entonces $ab\\cdot bc\\cdot ca=(abc)^2=12\\cdot15\\cdot20=3\\,600$, y el volumen es $abc=60$ (por ejemplo $a=3$, $b=4$, $c=5$).",
+      "fuente": "adaptada de Canguro Matemático España 2018, 2.º de Bachillerato, problema 9"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Los lados de un jardín rectangular se alargan uno un $25\\%$ y el otro un $60\\%$, y el jardín queda cuadrado. ¿En qué porcentaje aumentó su área?",
+      "options": [
+        "$100\\%$",
+        "$85\\%$",
+        "$60\\%$",
+        "$15\\%$"
+      ],
+      "correct_option": "$100\\%$",
+      "difficulty": 1250,
+      "distractores": {
+        "$85\\%$": "Suma los dos porcentajes",
+        "$60\\%$": "Toma solo el aumento mayor",
+        "$15\\%$": "Toma la diferencia de los porcentajes"
+      },
+      "solucion": "El área nueva es $1{,}25\\cdot1{,}6=2$ veces la original, así que aumentó un $100\\%$. Que el jardín quede cuadrado no cambia la cuenta.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 2.º de Bachillerato, problema 23"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "En el rectángulo $ABCD$, $M_1$ es el punto medio de $AB$, $M_2$ el punto medio de $CM_1$, $M_3$ el punto medio de $DM_2$ y $M_4$ el punto medio de $AM_3$. ¿Qué fracción del área del rectángulo es el área del cuadrilátero $M_1M_2M_3M_4$?",
+      "options": [
+        "$\\frac{7}{32}$",
+        "$\\frac14$",
+        "$\\frac{1}{16}$",
+        "$\\frac{3}{16}$"
+      ],
+      "correct_option": "$\\frac{7}{32}$",
+      "difficulty": 1550,
+      "distractores": {
+        "$\\frac14$": "Supone que cada punto medio reduce el área a la mitad dos veces",
+        "$\\frac{1}{16}$": "Divide el área a la mitad en cada uno de los cuatro pasos",
+        "$\\frac{3}{16}$": "Calcula bien las coordenadas pero se equivoca en un signo"
+      },
+      "solucion": "Con $A=(0,0)$, $B=(a,0)$, $C=(a,b)$, $D=(0,b)$: $M_1=(\\frac a2,0)$, $M_2=(\\frac{3a}4,\\frac b2)$, $M_3=(\\frac{3a}8,\\frac{3b}4)$, $M_4=(\\frac{3a}{16},\\frac{3b}8)$. La fórmula del área con coordenadas da $\\frac{7}{32}ab$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "En el triángulo $ABC$, el punto $D$ está en $AB$ con $AD:DB=2:3$, y $E$ está en $AC$ con $DE$ paralelo a $BC$. Si el área del triángulo $ADE$ es $8$, ¿cuál es el área del trapecio $DBCE$?",
+      "options": [
+        "$42$",
+        "$12$",
+        "$50$",
+        "$10$"
+      ],
+      "correct_option": "$42$",
+      "difficulty": 1350,
+      "distractores": {
+        "$12$": "Usa la razón de longitudes 2 : 3 para las áreas",
+        "$50$": "Da el área de todo el triángulo ABC",
+        "$10$": "Toma la razón 2 : 5 sin elevarla al cuadrado"
+      },
+      "solucion": "$ADE$ y $ABC$ son semejantes con razón $\\frac{AD}{AB}=\\frac25$, así que sus áreas están en razón $\\frac4{25}$. El área de $ABC$ es $8\\cdot\\frac{25}4=50$ y la del trapecio $50-8=42$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "En un triángulo rectángulo, la altura sobre la hipotenusa la divide en dos segmentos de $4$ y $9$. ¿Cuál es el área del triángulo?",
+      "options": [
+        "$39$",
+        "$78$",
+        "$18$",
+        "$36$"
+      ],
+      "correct_option": "$39$",
+      "difficulty": 1350,
+      "distractores": {
+        "$78$": "Multiplica la altura por la hipotenusa sin dividir entre 2",
+        "$18$": "Multiplica 4 por 9 y divide entre 2",
+        "$36$": "Multiplica los dos segmentos"
+      },
+      "solucion": "Por semejanza de los dos triángulos que forma la altura, $h^2=4\\cdot9=36$ y $h=6$. La hipotenusa mide $13$, así que el área es $\\frac{13\\cdot6}2=39$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Dos triángulos semejantes tienen áreas $18$ y $50$. El perímetro del menor es $24$. ¿Cuál es el perímetro del mayor?",
+      "options": [
+        "$40$",
+        "$\\frac{200}{3}$",
+        "$56$",
+        "$32$"
+      ],
+      "correct_option": "$40$",
+      "difficulty": 1150,
+      "distractores": {
+        "$\\frac{200}{3}$": "Usa la razón de las áreas para los perímetros",
+        "$56$": "Suma al perímetro la diferencia de áreas",
+        "$32$": "Toma la razón 4 : 3 en lugar de 5 : 3"
+      },
+      "solucion": "La razón de las áreas es $\\frac{50}{18}=\\frac{25}9$, así que la razón de semejanza es $\\frac53$. El perímetro mayor es $24\\cdot\\frac53=40$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Los puntos $D$ y $E$ dividen el lado $AB$ del triángulo $ABC$ en tres partes iguales ($AD=DE=EB$). Por $D$ y por $E$ se trazan paralelas a $BC$. ¿Qué fracción del área del triángulo queda entre las dos paralelas?",
+      "options": [
+        "$\\frac13$",
+        "$\\frac19$",
+        "$\\frac49$",
+        "$\\frac59$"
+      ],
+      "correct_option": "$\\frac13$",
+      "difficulty": 1300,
+      "distractores": {
+        "$\\frac19$": "Calcula el área del triángulo pequeño de arriba",
+        "$\\frac49$": "Da el área del triángulo hasta la segunda paralela",
+        "$\\frac59$": "Calcula la franja de abajo, junto a BC"
+      },
+      "solucion": "Los triángulos cortados por las paralelas desde $A$ son semejantes a $ABC$ con razones $\\frac13$ y $\\frac23$, y áreas $\\frac19$ y $\\frac49$ de la total. La franja entre ellas mide $\\frac49-\\frac19=\\frac13$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "En el trapecio $ABCD$, las bases miden $AB=12$ y $CD=4$, y las diagonales se cortan en $P$. Si el área del triángulo $PCD$ es $3$, ¿cuál es el área del trapecio?",
+      "options": [
+        "$48$",
+        "$30$",
+        "$36$",
+        "$39$"
+      ],
+      "correct_option": "$48$",
+      "difficulty": 1450,
+      "distractores": {
+        "$30$": "Suma solo las áreas de PCD y PAB",
+        "$36$": "Cree que cada triángulo lateral tiene área 3",
+        "$39$": "Toma una sola de las áreas laterales"
+      },
+      "solucion": "$PAB$ y $PCD$ son semejantes con razón $\\frac{12}4=3$, así que $[PAB]=9\\cdot3=27$. Los triángulos $PAD$ y $PBC$ tienen la misma área, y $[PAD]=3\\cdot[PCD]=9$ porque $AP=3\\,PC$. Total $3+27+9+9=48$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Desde un punto $P$ exterior a una circunferencia se trazan las tangentes $PA$ y $PB$. Si $\\angle APB=48^\\circ$, ¿cuánto mide el arco menor $AB$?",
+      "options": [
+        "$132^\\circ$",
+        "$96^\\circ$",
+        "$48^\\circ$",
+        "$228^\\circ$"
+      ],
+      "correct_option": "$132^\\circ$",
+      "difficulty": 1200,
+      "distractores": {
+        "$96^\\circ$": "Duplica el ángulo en P",
+        "$48^\\circ$": "Cree que el arco mide lo mismo que el ángulo",
+        "$228^\\circ$": "Da la medida del arco mayor"
+      },
+      "solucion": "Los radios $OA$ y $OB$ son perpendiculares a las tangentes, así que en el cuadrilátero $OAPB$: $\\angle AOB=360^\\circ-90^\\circ-90^\\circ-48^\\circ=132^\\circ$, que es la medida del arco menor.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Dos cuerdas $AB$ y $CD$ de una circunferencia se cortan en un punto interior $P$. El arco $AC$ mide $70^\\circ$ y el arco $BD$ mide $50^\\circ$ (son los arcos que abarca el ángulo $APC$ y su opuesto). ¿Cuánto mide $\\angle APC$?",
+      "options": [
+        "$60^\\circ$",
+        "$120^\\circ$",
+        "$10^\\circ$",
+        "$35^\\circ$"
+      ],
+      "correct_option": "$60^\\circ$",
+      "difficulty": 1250,
+      "distractores": {
+        "$120^\\circ$": "Suma los arcos sin dividir entre 2",
+        "$10^\\circ$": "Resta los arcos y divide entre 2 como si P fuera exterior",
+        "$35^\\circ$": "Toma la mitad de un solo arco"
+      },
+      "solucion": "El ángulo entre dos cuerdas que se cortan dentro del círculo es la semisuma de los arcos que abarcan él y su opuesto: $\\frac{70^\\circ+50^\\circ}2=60^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Desde un punto exterior $P$ se trazan dos secantes a una circunferencia. Los arcos que quedan entre ellas miden $130^\\circ$ y $40^\\circ$. ¿Cuánto mide el ángulo en $P$?",
+      "options": [
+        "$45^\\circ$",
+        "$85^\\circ$",
+        "$90^\\circ$",
+        "$65^\\circ$"
+      ],
+      "correct_option": "$45^\\circ$",
+      "difficulty": 1350,
+      "distractores": {
+        "$85^\\circ$": "Usa la semisuma de los arcos como para un punto interior",
+        "$90^\\circ$": "Resta los arcos sin dividir entre 2",
+        "$65^\\circ$": "Toma la mitad del arco mayor"
+      },
+      "solucion": "Para un punto exterior, el ángulo es la semidiferencia de los arcos abarcados: $\\frac{130^\\circ-40^\\circ}2=45^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Los lados de un polígono regular inscrito en una circunferencia abarcan arcos de $24^\\circ$ cada uno. ¿Cuánto mide cada ángulo interior del polígono?",
+      "options": [
+        "$156^\\circ$",
+        "$168^\\circ$",
+        "$24^\\circ$",
+        "$144^\\circ$"
+      ],
+      "correct_option": "$156^\\circ$",
+      "difficulty": 1200,
+      "distractores": {
+        "$168^\\circ$": "Resta los 12 grados de la mitad del arco a 180",
+        "$24^\\circ$": "Confunde el ángulo interior con el arco",
+        "$144^\\circ$": "Calcula el polígono de 10 lados"
+      },
+      "solucion": "Con arcos de $24^\\circ$ hay $\\frac{360}{24}=15$ lados. Cada ángulo exterior mide $24^\\circ$, así que cada interior mide $180^\\circ-24^\\circ=156^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Un cuadrado de lado $10$ está inscrito en una semicircunferencia: uno de sus lados está sobre el diámetro y los otros dos vértices sobre el arco. ¿Cuál es el radio de la semicircunferencia?",
+      "options": [
+        "$5\\sqrt5$",
+        "$5\\sqrt2$",
+        "$10$",
+        "$10\\sqrt2$"
+      ],
+      "correct_option": "$5\\sqrt5$",
+      "difficulty": 1450,
+      "distractores": {
+        "$5\\sqrt2$": "Ubica el centro en un vértice del cuadrado",
+        "$10$": "Cree que el radio mide lo mismo que el lado",
+        "$10\\sqrt2$": "Toma la diagonal del cuadrado como radio"
+      },
+      "solucion": "Por simetría, el centro está en el punto medio del lado de abajo. Un vértice de arriba está a $5$ en horizontal y $10$ en vertical del centro: $r=\\sqrt{5^2+10^2}=\\sqrt{125}=5\\sqrt5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Un triángulo está inscrito en una circunferencia de radio $5$, y uno de sus lados mide $8$. ¿Cuál es el seno del ángulo opuesto a ese lado?",
+      "options": [
+        "$\\frac45$",
+        "$\\frac35$",
+        "$\\frac85$",
+        "$\\frac58$"
+      ],
+      "correct_option": "$\\frac45$",
+      "difficulty": 1300,
+      "distractores": {
+        "$\\frac35$": "Calcula el coseno en lugar del seno",
+        "$\\frac85$": "Divide el lado entre el radio",
+        "$\\frac58$": "Invierte la razón del teorema del seno"
+      },
+      "solucion": "Por el teorema del seno, $\\frac{a}{\\operatorname{sen}A}=2R=10$, así que $\\operatorname{sen}A=\\frac8{10}=\\frac45$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "En un cuadrilátero convexo $ABCD$ las diagonales son perpendiculares. Se sabe que $AB=2025$, $BC=2026$ y $CD=2027$. ¿Cuánto mide $AD$?",
+      "options": [
+        "$\\sqrt{2026^2+2}$",
+        "$2026$",
+        "$2028$",
+        "$\\sqrt{2026^2-2}$"
+      ],
+      "correct_option": "$\\sqrt{2026^2+2}$",
+      "difficulty": 1500,
+      "distractores": {
+        "$2026$": "Supone que es un trapecio isósceles",
+        "$2028$": "Sigue el patrón de los tres lados dados",
+        "$\\sqrt{2026^2-2}$": "Resta en lugar de sumar el cuadrado de CD"
+      },
+      "solucion": "Si las diagonales se cortan en $O$ en ángulo recto, cada lado es la hipotenusa de un triángulo rectángulo con catetos sobre las diagonales, y se cumple $AB^2+CD^2=BC^2+AD^2$. Con $n=2026$: $AD^2=(n-1)^2+(n+1)^2-n^2=n^2+2$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 2.º de Bachillerato, problema 19"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "En un triángulo, dos lados miden $5$ y $8$ y el ángulo entre ellos mide $60^\\circ$. ¿Cuánto mide el tercer lado?",
+      "options": [
+        "$7$",
+        "$\\sqrt{89}$",
+        "$\\sqrt{129}$",
+        "$6{,}5$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1250,
+      "distractores": {
+        "$\\sqrt{89}$": "Usa el teorema de Pitágoras como si el ángulo fuera recto",
+        "$\\sqrt{129}$": "Suma el término 2·5·8·cos 60° en lugar de restarlo",
+        "$6{,}5$": "Promedia los dos lados"
+      },
+      "solucion": "Por el teorema del coseno, $c^2=25+64-2\\cdot5\\cdot8\\cdot\\frac12=49$, así que $c=7$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Si $x$ es un ángulo agudo con $\\operatorname{sen}x+\\cos x=\\frac75$, ¿cuánto vale $\\operatorname{sen}x\\cdot\\cos x$?",
+      "options": [
+        "$\\frac{12}{25}$",
+        "$\\frac{24}{25}$",
+        "$\\frac{49}{100}$",
+        "$\\frac{6}{25}$"
+      ],
+      "correct_option": "$\\frac{12}{25}$",
+      "difficulty": 1400,
+      "distractores": {
+        "$\\frac{24}{25}$": "Eleva al cuadrado y olvida dividir entre 2",
+        "$\\frac{49}{100}$": "Toma la mitad de la suma y la eleva al cuadrado",
+        "$\\frac{6}{25}$": "Divide entre 4 en lugar de entre 2"
+      },
+      "solucion": "Al elevar al cuadrado: $\\operatorname{sen}^2x+2\\operatorname{sen}x\\cos x+\\cos^2x=\\frac{49}{25}$, y como $\\operatorname{sen}^2x+\\cos^2x=1$, queda $2\\operatorname{sen}x\\cos x=\\frac{24}{25}$. El producto es $\\frac{12}{25}$ (por ejemplo, con $\\operatorname{sen}x=\\frac35$ y $\\cos x=\\frac45$).",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Un triángulo tiene dos lados de $7$ y $8$ que forman un ángulo de $150^\\circ$. ¿Cuál es su área?",
+      "options": [
+        "$14$",
+        "$28$",
+        "$14\\sqrt3$",
+        "$28\\sqrt3$"
+      ],
+      "correct_option": "$14$",
+      "difficulty": 1250,
+      "distractores": {
+        "$28$": "Olvida el factor un medio de la fórmula",
+        "$14\\sqrt3$": "Usa el seno de 60° en lugar del de 150°",
+        "$28\\sqrt3$": "Usa el seno de 60° y olvida el factor un medio"
+      },
+      "solucion": "Área $=\\frac12\\cdot7\\cdot8\\cdot\\operatorname{sen}150^\\circ=28\\cdot\\frac12=14$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "Los puntos medios de los lados de un triángulo son $(1,3)$, $(5,1)$ y $(4,6)$. ¿Cuál es el área del triángulo?",
+      "options": [
+        "$36$",
+        "$9$",
+        "$18$",
+        "$27$"
+      ],
+      "correct_option": "$36$",
+      "difficulty": 1400,
+      "distractores": {
+        "$9$": "Calcula el área del triángulo de los puntos medios",
+        "$18$": "Duplica el área del triángulo de los puntos medios",
+        "$27$": "Multiplica por 3 el área de los puntos medios"
+      },
+      "solucion": "El triángulo de los puntos medios es semejante al original con razón $\\frac12$, así que su área es la cuarta parte. Su área es $\\frac12|4\\cdot3-3\\cdot(-2)|=9$; la del triángulo es $36$. (Sus vértices son $(2,-2)$, $(8,4)$ y $(0,8)$.)",
+      "fuente": "adaptada de Canguro Matemático España 2018, 2.º de Bachillerato, problema 15"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "¿A qué distancia está el centro de la circunferencia $x^2+y^2-6x+8y=0$ de la recta $3x+4y=18$?",
+      "options": [
+        "$5$",
+        "$\\frac{11}{5}$",
+        "$25$",
+        "$\\frac{7}{5}$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1400,
+      "distractores": {
+        "$\\frac{11}{5}$": "Toma el centro como (−3, 4)",
+        "$25$": "Olvida dividir entre la raíz de 3² + 4²",
+        "$\\frac{7}{5}$": "Se equivoca de signo solo en la coordenada y del centro"
+      },
+      "solucion": "Completando cuadrados, $(x-3)^2+(y+4)^2=25$: el centro es $(3,-4)$. La distancia es $\\frac{|3\\cdot3+4\\cdot(-4)-18|}{\\sqrt{9+16}}=\\frac{25}5=5$, igual al radio: la recta es tangente.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "La parábola $y=x^2-6x+k$ toca el eje $x$ en un solo punto. ¿Cuánto vale $k$?",
+      "options": [
+        "$9$",
+        "$6$",
+        "$36$",
+        "$3$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1100,
+      "distractores": {
+        "$6$": "Iguala k al coeficiente de x",
+        "$36$": "Iguala k a b² sin dividir entre 4",
+        "$3$": "Toma la coordenada del vértice como valor de k"
+      },
+      "solucion": "Toca el eje en un solo punto cuando el discriminante es cero: $36-4k=0$, o sea $k=9$. Entonces $y=(x-3)^2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "¿Cuál es la distancia entre los focos de la elipse $\\frac{x^2}{25}+\\frac{y^2}{9}=1$?",
+      "options": [
+        "$8$",
+        "$4$",
+        "$10$",
+        "$2\\sqrt{34}$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 1150,
+      "distractores": {
+        "$4$": "Da la distancia del centro a un foco",
+        "$10$": "Da la longitud del eje mayor",
+        "$2\\sqrt{34}$": "Suma los cuadrados de los semiejes en lugar de restarlos"
+      },
+      "solucion": "Con $a=5$ y $b=3$, $c=\\sqrt{a^2-b^2}=4$. Los focos están en $(\\pm4,0)$, a distancia $8$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "¿Cuántos puntos con ambas coordenadas enteras hay sobre la circunferencia $x^2+y^2=25$?",
+      "options": [
+        "$12$",
+        "$4$",
+        "$8$",
+        "$6$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 1300,
+      "distractores": {
+        "$4$": "Solo cuenta los puntos sobre los ejes",
+        "$8$": "Olvida los puntos sobre los ejes",
+        "$6$": "Cuenta solo los de la mitad de arriba"
+      },
+      "solucion": "Hay que escribir $25$ como suma de dos cuadrados: $25=0+25=9+16$. Los puntos son $(\\pm5,0)$, $(0,\\pm5)$ y los $8$ de la forma $(\\pm3,\\pm4)$, $(\\pm4,\\pm3)$: en total $12$.",
+      "fuente": "propia"
+    }
+  ]
+}
