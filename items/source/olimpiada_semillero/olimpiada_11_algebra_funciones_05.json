@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Este año, en un curso, el número de chicos aumentó un $25\\,\\%$ y el de chicas bajó un $25\\,\\%$ respecto al año pasado. Ahora hay un estudiante más que antes. ¿Cuál de estos puede ser el número de estudiantes de este año?",
+      "options": [
+        "$21$",
+        "$22$",
+        "$24$",
+        "$25$"
+      ],
+      "correct_option": "$21$",
+      "difficulty": 1400,
+      "distractores": {
+        "$22$": "Supone que el total actual es par",
+        "$24$": "Toma un múltiplo de 4 como total",
+        "$25$": "No exige que las chicas sean múltiplo de 4"
+      },
+      "solucion": "Si antes había $b$ chicos y $g$ chicas, $0{,}25b-0{,}25g=1$, o sea $b=g+4$. Los dos deben ser múltiplos de $4$ para que los porcentajes den enteros. Ahora hay $1{,}25b+0{,}75g=2g+5$ estudiantes, con $g$ múltiplo de $4$: $13, 21, 29,\\dots$ De las opciones solo sirve $21$.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 2.º de Bachillerato, problema 12"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Julia y Paula salen juntas en bicicleta por el mismo camino: Julia a $20$ km/h y Paula a $12$ km/h. A los $30$ minutos Julia se devuelve; al encontrarse con Paula, las dos regresan a casa a $12$ km/h. ¿Cuántos minutos duró el paseo en total?",
+      "options": [
+        "$75$",
+        "$60$",
+        "$67{,}5$",
+        "$90$"
+      ],
+      "correct_option": "$75$",
+      "difficulty": 1400,
+      "distractores": {
+        "$60$": "Supone que vuelven desde los 6 km",
+        "$67{,}5$": "Olvida el tiempo hasta el encuentro",
+        "$90$": "Hace volver a las dos desde los 10 km"
+      },
+      "solucion": "A los $30$ minutos, Julia va en el km $10$ y Paula en el $6$. Se acercan a $32$ km/h y les faltan $4$ km: tardan $\\frac18$ h, $7{,}5$ minutos, y se encuentran en el km $7{,}5$. Volver a $12$ km/h toma $\\frac{7{,}5}{12}$ h $=37{,}5$ minutos. Total $30+7{,}5+37{,}5=75$.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 2.º de Bachillerato, problema 24"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Mónica corrió $3$ horas, ida y vuelta por el mismo camino: un tramo plano a $5$ km/h y una cuesta que subió a $4$ km/h y bajó a $\\frac{20}3$ km/h. ¿Cuántos kilómetros recorrió en total?",
+      "options": [
+        "$15$",
+        "$7{,}5$",
+        "$12$",
+        "$16{,}5$"
+      ],
+      "correct_option": "$15$",
+      "difficulty": 1400,
+      "distractores": {
+        "$7{,}5$": "Da solo la ida",
+        "$12$": "Usa 4 km por hora en todo el recorrido",
+        "$16{,}5$": "Usa la media aritmética de las velocidades de la cuesta"
+      },
+      "solucion": "Con plano $p$ y cuesta $d$, el tiempo es $\\frac{2p}5+\\frac d4+\\frac{3d}{20}=\\frac{2p}5+\\frac{2d}5=\\frac25(p+d)=3$. Entonces $p+d=7{,}5$ y el total ida y vuelta es $15$ km.",
+      "fuente": "adaptada de Canguro Matemático México 2007, nivel Olímpico, problema 12"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "En un examen calificado de $1$ a $5$, el promedio del grupo fue $4{,}0$. Los chicos sacaron en promedio $3{,}5$ y las chicas $4{,}4$. ¿Cuál es la razón entre el número de chicos y el de chicas?",
+      "options": [
+        "$\\frac45$",
+        "$\\frac54$",
+        "$\\frac12$",
+        "$\\frac{35}{44}$"
+      ],
+      "correct_option": "$\\frac45$",
+      "difficulty": 1250,
+      "distractores": {
+        "$\\frac54$": "Invierte la razón entre los grupos",
+        "$\\frac12$": "Usa las distancias al promedio sin cruzarlas",
+        "$\\frac{35}{44}$": "Divide un promedio entre el otro"
+      },
+      "solucion": "Con $H$ chicos y $M$ chicas, $3{,}5H+4{,}4M=4(H+M)$, o sea $0{,}4M=0{,}5H$. Entonces $\\frac HM=\\frac{0{,}4}{0{,}5}=\\frac45$.",
+      "fuente": "adaptada de Canguro Matemático México 2012, nivel Estudiante, problema 8"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Los promedios de cuatro números tomados de dos en dos, en todas las formas posibles, son $3, 5, 6, 9, 10$ y $12$. ¿Cuál es la suma de los cuatro números?",
+      "options": [
+        "$30$",
+        "$45$",
+        "$90$",
+        "$15$"
+      ],
+      "correct_option": "$30$",
+      "difficulty": 1300,
+      "distractores": {
+        "$45$": "Suma los seis promedios",
+        "$90$": "Suma las seis parejas",
+        "$15$": "Divide la suma de promedios entre 3"
+      },
+      "solucion": "Las seis sumas de parejas son el doble de los promedios y suman $90$. Cada número aparece en $3$ parejas, así que la suma de los cuatro es $\\frac{90}3=30$. Por ejemplo, sirven $2$, $4$, $8$ y $16$.",
+      "fuente": "adaptada de Canguro Matemático México 2004, nivel Estudiante, problema 8"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Los números $5a^2b^5c^3$ y $-a^3b^2c^7$ tienen el mismo signo, con $a,b,c$ distintos de cero. ¿Qué es necesariamente cierto?",
+      "options": [
+        "$ab<0$",
+        "$a<0$",
+        "$bc>0$",
+        "$ac<0$"
+      ],
+      "correct_option": "$ab<0$",
+      "difficulty": 1400,
+      "distractores": {
+        "$a<0$": "Olvida el signo de b",
+        "$bc>0$": "Mira solo el primer número",
+        "$ac<0$": "Mira solo el segundo número"
+      },
+      "solucion": "El primero tiene el signo de $bc$, porque $a^2$ y $b^4$ son positivos. El segundo tiene el signo de $-ac$. Si coinciden, $bc\\cdot(-ac)>0$, o sea $-abc^2>0$, y entonces $ab<0$.",
+      "fuente": "adaptada de Canguro Matemático México 2022, nivel Estudiante, problema 4"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "¿Cuántos enteros $n$ cumplen que la diferencia entre $\\sqrt n$ y $12$ es menor que $1$?",
+      "options": [
+        "$47$",
+        "$49$",
+        "$48$",
+        "$23$"
+      ],
+      "correct_option": "$47$",
+      "difficulty": 1250,
+      "distractores": {
+        "$49$": "Incluye 121 y 169",
+        "$48$": "Incluye uno de los extremos",
+        "$23$": "Cuenta solo los mayores que 144"
+      },
+      "solucion": "Se necesita $11<\\sqrt n<13$, o sea $121<n<169$. Hay $169-121-1=47$ enteros.",
+      "fuente": "adaptada de Canguro Matemático México 2009, nivel Estudiante, problema 11"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "¿Cuál es la parte entera de $\\sqrt{30+\\sqrt{30+\\sqrt{30+\\sqrt{30}}}}$?",
+      "options": [
+        "$5$",
+        "$6$",
+        "$4$",
+        "$30$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1400,
+      "distractores": {
+        "$6$": "Usa el valor límite de la expresión infinita",
+        "$4$": "Se queda en la raíz de 30 más 5",
+        "$30$": "Olvida sacar las raíces"
+      },
+      "solucion": "Si $x=6$, entonces $\\sqrt{30+x}=6$; por eso cada raíz anidada que empieza en $\\sqrt{30}<6$ sigue siendo menor que $6$. Y como $\\sqrt{30}>5$, cada paso da más que $\\sqrt{35}>5$. El número está entre $5$ y $6$.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 2.º de Bachillerato, problema 19"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Cada $4$ minutos sale un bus del aeropuerto al centro, y el viaje le toma $50$ minutos. Un carro sale junto con uno de los buses por la misma ruta y llega en $30$ minutos. ¿Cuántos buses adelanta en el camino?",
+      "options": [
+        "$4$",
+        "$5$",
+        "$7$",
+        "$12$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1350,
+      "distractores": {
+        "$5$": "Cuenta el bus que llega a la vez",
+        "$7$": "Usa 30 minutos como límite",
+        "$12$": "Cuenta los buses que salen durante el viaje"
+      },
+      "solucion": "Un bus que salió $k$ minutos antes llega en el minuto $50-k$. El carro lo adelanta si ese bus llega después del minuto $30$: $k<20$. Sirven $k=4,8,12,16$: son $4$ buses.",
+      "fuente": "adaptada de Canguro Matemático México 2017, nivel Estudiante, problema 11"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Una tienda regala el artículo más barato de cada tres que se compren juntos. Julia lleva seis pares de medias de $2{,}40$, $2{,}80$, $3{,}20$, $3{,}90$, $4{,}50$ y $5{,}10$ euros, y los puede agrupar como quiera. ¿Cuánto es lo mínimo que puede pagar?",
+      "options": [
+        "$15{,}60$ euros",
+        "$16{,}70$ euros",
+        "$21{,}90$ euros",
+        "$14{,}70$ euros"
+      ],
+      "correct_option": "$15{,}60$ euros",
+      "difficulty": 1300,
+      "distractores": {
+        "$16{,}70$ euros": "Agrupa los tres más baratos juntos",
+        "$21{,}90$ euros": "No aplica la oferta",
+        "$14{,}70$ euros": "Regala los dos más caros"
+      },
+      "solucion": "Lo mejor es que lo regalado sea lo más caro posible. En cada grupo se regala el más barato, así que como mucho se regala el cuarto más caro, $3{,}90$, y luego el más barato restante, $2{,}40$. Con los grupos $\\{5{,}10;4{,}50;3{,}90\\}$ y $\\{3{,}20;2{,}80;2{,}40\\}$ se paga $21{,}90-6{,}30=15{,}60$ euros.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 2.º de Bachillerato, problema 6"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "La gráfica de $y=f(x)$ pasa por $(2,5)$, y su tangente en ese punto corta al eje $x$ en $(-3,0)$. ¿Dónde corta al eje $x$ la tangente de $y=3-f(x)$ en el punto $(2,-2)$?",
+      "options": [
+        "En $(0,0)$",
+        "En $(-3,0)$",
+        "En $(4,0)$",
+        "En $(7,0)$"
+      ],
+      "correct_option": "En $(0,0)$",
+      "difficulty": 1500,
+      "distractores": {
+        "En $(-3,0)$": "Supone que la tangente no cambia",
+        "En $(4,0)$": "Usa la pendiente sin cambiarle el signo",
+        "En $(7,0)$": "Refleja el punto de corte respecto a 2"
+      },
+      "solucion": "La tangente de $f$ en $(2,5)$ tiene pendiente $\\frac{5-0}{2-(-3)}=1$. La curva $y=3-f(x)$ tiene en $x=2$ pendiente $-1$, así que su tangente es $y+2=-(x-2)$, o sea $y=-x$. Corta al eje en $(0,0)$.",
+      "fuente": "adaptada de Canguro Matemático México 2005, nivel Estudiante, problema 15"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Un carro va a $30$ km/h durante $20$ minutos y luego acelera de forma pareja hasta llegar a $60$ km/h en otros $20$ minutos. ¿Cuántos kilómetros recorre en esos $40$ minutos?",
+      "options": [
+        "$25$",
+        "$30$",
+        "$20$",
+        "$45$"
+      ],
+      "correct_option": "$25$",
+      "difficulty": 1250,
+      "distractores": {
+        "$30$": "Usa 60 km por hora en el segundo tramo",
+        "$20$": "Usa 30 km por hora en todo",
+        "$45$": "Toma la velocidad media por una hora"
+      },
+      "solucion": "En el primer tramo recorre $30\\cdot\\frac13=10$ km. Con aceleración pareja, la velocidad media del segundo es $\\frac{30+60}2=45$ km/h, y recorre $15$ km. Total $25$ km.",
+      "fuente": "adaptada de Canguro Matemático México 2005, nivel Estudiante, problema 9"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Se define $x\\otimes y=2x-y$. Si $(a\\otimes b)\\otimes c=a\\otimes(b\\otimes c)$, ¿qué es necesariamente cierto?",
+      "options": [
+        "$a=c$",
+        "$a=0$",
+        "$b=0$",
+        "$a=b=c$"
+      ],
+      "correct_option": "$a=c$",
+      "difficulty": 1300,
+      "distractores": {
+        "$a=0$": "Usa la operación del problema original",
+        "$b=0$": "Cancela mal los términos con b",
+        "$a=b=c$": "Exige más de lo necesario"
+      },
+      "solucion": "El lado izquierdo es $2(2a-b)-c=4a-2b-c$ y el derecho $2a-(2b-c)=2a-2b+c$. Igualando, $2a=2c$, o sea $a=c$.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 2.º de Bachillerato, problema 9"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Sea $f(x)=\\frac{x+3}{x-1}$. ¿Para qué valor de $x$ se cumple $f(x)=2$?",
+      "options": [
+        "$5$",
+        "$\\frac53$",
+        "$-1$",
+        "$1$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1150,
+      "distractores": {
+        "$\\frac53$": "Evalúa f en 2",
+        "$-1$": "Cambia el signo del 3",
+        "$1$": "Usa el valor que anula el denominador"
+      },
+      "solucion": "$\\frac{x+3}{x-1}=2$ da $x+3=2x-2$, o sea $x=5$. Se comprueba: $f(5)=\\frac84=2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "¿Para cuántos enteros $x$ está definida $\\sqrt{12+x-x^2}$ como número real?",
+      "options": [
+        "$8$",
+        "$7$",
+        "$6$",
+        "$12$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 1300,
+      "distractores": {
+        "$7$": "Excluye uno de los extremos",
+        "$6$": "Excluye los dos extremos",
+        "$12$": "Usa el término independiente"
+      },
+      "solucion": "Hace falta $12+x-x^2\\ge0$, o sea $x^2-x-12=(x-4)(x+3)\\le0$, que se cumple para $-3\\le x\\le4$. Son $8$ enteros.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Se colocan $12$ números en una rueda. La suma de cualesquiera $5$ seguidos es siempre la misma, y uno de los números es $7$. ¿Cuál es la suma de los $12$ números?",
+      "options": [
+        "$84$",
+        "$35$",
+        "$60$",
+        "No se puede saber"
+      ],
+      "correct_option": "$84$",
+      "difficulty": 1400,
+      "distractores": {
+        "$35$": "Da la suma de cinco números",
+        "$60$": "Multiplica 12 por 5",
+        "No se puede saber": "No ve que todos son iguales"
+      },
+      "solucion": "Comparando dos grupos de $5$ que se corren un lugar, cada número es igual al que está $5$ lugares después. Como $5$ y $12$ son primos entre sí, al saltar de $5$ en $5$ se recorre toda la rueda, así que todos valen $7$. La suma es $84$.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 2.º de Bachillerato, problema 16"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "En la pizarra están $2$ y $7$. En cada paso se borran y se escriben su suma y su diferencia positiva. ¿Cuánto suman los dos números después de $10$ pasos?",
+      "options": [
+        "$288$",
+        "$144$",
+        "$224$",
+        "$576$"
+      ],
+      "correct_option": "$288$",
+      "difficulty": 1400,
+      "distractores": {
+        "$144$": "Hace solo 9 pasos",
+        "$224$": "Da solo el mayor",
+        "$576$": "Duplica también en el paso impar"
+      },
+      "solucion": "Cada dos pasos la pareja se duplica: $(2,7)\\to(9,5)\\to(14,4)$, que es el doble de $(7,2)$. Tras $10$ pasos, la pareja es $2^5$ veces la inicial: $224$ y $64$, que suman $288$.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 2.º de Bachillerato, problema 21"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Dos canguros saltan desde el mismo lugar y en la misma dirección, un salto por segundo. Uno salta siempre $7$ m; el otro salta $1$ m, luego $2$ m, luego $3$ m, y así. ¿Después de cuántos saltos están otra vez a la par?",
+      "options": [
+        "$13$",
+        "$7$",
+        "$14$",
+        "$6$"
+      ],
+      "correct_option": "$13$",
+      "difficulty": 1200,
+      "distractores": {
+        "$7$": "Iguala el último salto con 7",
+        "$14$": "Usa n en lugar de n más 1",
+        "$6$": "Busca solo cuándo el segundo salta más"
+      },
+      "solucion": "Tras $n$ saltos, el primero lleva $7n$ m y el segundo $\\frac{n(n+1)}2$. Se igualan si $n+1=14$, o sea $n=13$.",
+      "fuente": "adaptada de Canguro Matemático México 2016, nivel Estudiante, problema 5"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Una sucesión empieza con $a_1=2$, $a_2=1$. Para $n\\ge3$, si $n$ es impar $a_n=a_{n-2}-a_{n-1}$, y si es par $a_n=a_{n-2}+a_{n-1}$. ¿Cuánto vale la suma de los $100$ primeros términos?",
+      "options": [
+        "$6$",
+        "$0$",
+        "$3$",
+        "$4$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1450,
+      "distractores": {
+        "$0$": "Cree que el ciclo cierra en 100",
+        "$3$": "Suma solo los dos primeros",
+        "$4$": "Cuenta tres términos del ciclo"
+      },
+      "solucion": "Los primeros términos son $2,1,1,2,-1,1,-2,-1,-1,-2,1,-1$, y luego vuelven $2,1$: el ciclo dura $12$ y suma $0$. Como $100=8\\cdot12+4$, la suma es la de los $4$ primeros: $2+1+1+2=6$.",
+      "fuente": "adaptada de Canguro Matemático México 2012, nivel Estudiante, problema 5"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Paco empieza un domingo a leer un libro de $330$ páginas. Los domingos lee $30$ páginas y los demás días $5$. ¿Cuántos días tarda en leerlo?",
+      "options": [
+        "$36$",
+        "$35$",
+        "$42$",
+        "$66$"
+      ],
+      "correct_option": "$36$",
+      "difficulty": 1250,
+      "distractores": {
+        "$35$": "Termina justo al cerrar la quinta semana",
+        "$42$": "Cuenta una semana completa más",
+        "$66$": "Lee 5 páginas todos los días"
+      },
+      "solucion": "Cada semana, de domingo a sábado, lee $30+6\\cdot5=60$ páginas. En $5$ semanas, $35$ días, lleva $300$. El día $36$ es domingo y lee las $30$ que faltan.",
+      "fuente": "adaptada de Canguro Matemático México 2009, nivel Estudiante, problema 2"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "La media geométrica de $n$ números positivos es la raíz $n$-ésima de su producto. Un grupo de $3$ números tiene media geométrica $2$ y otro grupo de $3$ números tiene media geométrica $32$. ¿Cuál es la media geométrica de los $6$ números juntos?",
+      "options": [
+        "$8$",
+        "$17$",
+        "$64$",
+        "$16$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 1300,
+      "distractores": {
+        "$17$": "Usa la media aritmética de las medias",
+        "$64$": "Multiplica las dos medias",
+        "$16$": "Divide la mayor media entre 2"
+      },
+      "solucion": "Los productos son $2^3$ y $32^3$. El producto de los seis es $(2\\cdot32)^3=64^3$, y su raíz sexta es $\\sqrt{64}=8$.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 2.º de Bachillerato, problema 15"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "Si $27^x=16$ y $16^y=81$, ¿cuánto vale $xy$?",
+      "options": [
+        "$\\frac43$",
+        "$\\frac34$",
+        "$3$",
+        "$\\frac{16}{27}$"
+      ],
+      "correct_option": "$\\frac43$",
+      "difficulty": 1350,
+      "distractores": {
+        "$\\frac34$": "Invierte la relación entre los exponentes",
+        "$3$": "Usa 81 como 27 por 3",
+        "$\\frac{16}{27}$": "Divide una base entre la otra"
+      },
+      "solucion": "$27^{xy}=(27^x)^y=16^y=81$. Como $27=3^3$ y $81=3^4$, $3xy=4$ y $xy=\\frac43$.",
+      "fuente": "adaptada de Canguro Matemático México 2006, nivel Estudiante, problema 10"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "Los números reales $a$ y $b$ cumplen $8^a=27^b=1\\,296$. ¿Cuánto vale $\\frac1a+\\frac1b$?",
+      "options": [
+        "$\\frac34$",
+        "$\\frac43$",
+        "$\\frac12$",
+        "$\\frac{35}{1296}$"
+      ],
+      "correct_option": "$\\frac34$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\frac43$": "Invierte la fracción del resultado",
+        "$\\frac12$": "Usa 36 como base",
+        "$\\frac{35}{1296}$": "Suma las bases sobre el número"
+      },
+      "solucion": "$8=1296^{1/a}$ y $27=1296^{1/b}$, así que $8\\cdot27=216=1296^{\\frac1a+\\frac1b}$. Como $216=6^3$ y $1\\,296=6^4$, la suma vale $\\frac34$.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 2.º de Bachillerato, problema 22"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "¿Cuál es el resultado de $111\\,111\\,111\\,111-11\\,111\\,111\\,111+1\\,111\\,111\\,111-\\dots+11-1$, donde cada término tiene un $1$ menos que el anterior y los signos se alternan?",
+      "options": [
+        "$101\\,010\\,101\\,010$",
+        "$111\\,111\\,111\\,110$",
+        "$10\\,101\\,010\\,101$",
+        "$100\\,000\\,000\\,000$"
+      ],
+      "correct_option": "$101\\,010\\,101\\,010$",
+      "difficulty": 1200,
+      "distractores": {
+        "$111\\,111\\,111\\,110$": "Suma todos los términos",
+        "$10\\,101\\,010\\,101$": "Empieza las parejas en el lugar equivocado",
+        "$100\\,000\\,000\\,000$": "Solo resta los dos primeros"
+      },
+      "solucion": "Agrupando de a dos, $111\\,111\\,111\\,111-11\\,111\\,111\\,111=100\\,000\\,000\\,000$, la siguiente pareja da $1\\,000\\,000\\,000$, y así hasta $11-1=10$. La suma es $101\\,010\\,101\\,010$.",
+      "fuente": "adaptada de Canguro Matemático México 2006, nivel Estudiante, problema 3"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "Si $D$ camellos pesan $K$ kilos y $E$ elefantes pesan lo mismo que $M$ camellos, ¿cuántos kilos pesa un elefante? Todos los animales de la misma especie pesan lo mismo.",
+      "options": [
+        "$\\frac{KM}{DE}$",
+        "$\\frac{KE}{DM}$",
+        "$\\frac{DM}{KE}$",
+        "$\\frac{KM}{D}$"
+      ],
+      "correct_option": "$\\frac{KM}{DE}$",
+      "difficulty": 1150,
+      "distractores": {
+        "$\\frac{KE}{DM}$": "Invierte la relación entre elefantes y camellos",
+        "$\\frac{DM}{KE}$": "Invierte todas las razones",
+        "$\\frac{KM}{D}$": "Da el peso de todos los elefantes"
+      },
+      "solucion": "Un camello pesa $\\frac KD$. Los $E$ elefantes pesan $M\\cdot\\frac KD$, así que uno pesa $\\frac{KM}{DE}$.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 2.º de Bachillerato, problema 8"
+    }
+  ]
+}
