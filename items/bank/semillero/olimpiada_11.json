@@ -13679,6 +13679,216 @@
         "correct_option": "$D$"
     },
     {
+        "id": "OLI11-PR-56ed3f9686",
+        "content": "En una isla, los caballeros siempre dicen la verdad y los escuderos siempre mienten. $A$ dice: «$B$ es escudero». $B$ dice: «$A$ y $C$ son del mismo tipo». ¿Qué se puede asegurar?",
+        "difficulty": 1450,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "proposiciones y verdad",
+        "options": [
+            "$C$ es escudero",
+            "$A$ es caballero",
+            "$B$ es caballero",
+            "$A$ y $C$ son caballeros"
+        ],
+        "correct_option": "$C$ es escudero"
+    },
+    {
+        "id": "OLI11-PR-819859c484",
+        "content": "Un libro tiene $60$ frases, una por página. La frase de la página $k$ dice: «En este libro hay exactamente $k$ frases falsas». ¿En qué página está la única frase verdadera?",
+        "difficulty": 1450,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "proposiciones y verdad",
+        "options": [
+            "$59$",
+            "$60$",
+            "$30$",
+            "$1$"
+        ],
+        "correct_option": "$59$"
+    },
+    {
+        "id": "OLI11-PR-638383d4dc",
+        "content": "Todos los estudiantes de un club juegan ajedrez o dominó, pero no los dos. Todos los que juegan ajedrez son de grado $11$. ¿Qué se puede concluir?",
+        "difficulty": 1250,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "proposiciones y verdad",
+        "options": [
+            "Los estudiantes del club que no son de grado 11 juegan dominó",
+            "Todos los de grado 11 del club juegan ajedrez",
+            "Los que juegan dominó no son de grado 11",
+            "Hay estudiantes de grado 11 que juegan dominó"
+        ],
+        "correct_option": "Los estudiantes del club que no son de grado 11 juegan dominó"
+    },
+    {
+        "id": "OLI11-PR-0907c7ccbf",
+        "content": "Si Ana no lleva sombrero, Beto sí lleva. Si Beto no lleva sombrero, Ciro sí lleva. Si Ciro no lleva sombrero, Dora sí lleva. Hoy Dora no lleva sombrero. ¿Qué se puede asegurar?",
+        "difficulty": 1200,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "proposiciones y verdad",
+        "options": [
+            "Ciro lleva sombrero",
+            "Beto no lleva sombrero",
+            "Ana lleva sombrero",
+            "Nadie lleva sombrero"
+        ],
+        "correct_option": "Ciro lleva sombrero"
+    },
+    {
+        "id": "OLI11-PR-4ee82129a7",
+        "content": "Hay $7$ monedas sobre una mesa, todas con la cara hacia arriba. En cada paso se voltean exactamente $5$ monedas. ¿Cuál es el menor número de pasos para que todas queden con el sello hacia arriba?",
+        "difficulty": 1450,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "invariantes",
+        "options": [
+            "$3$",
+            "$2$",
+            "$7$",
+            "$1$"
+        ],
+        "correct_option": "$3$"
+    },
+    {
+        "id": "OLI11-PR-1614edbc8a",
+        "content": "Un dragón tiene $41$ cabezas. Un caballero le corta exactamente $5$ cabezas en cada golpe y, si después del golpe le quedan cabezas, le crecen $2$ nuevas. ¿Cuántos golpes necesita para dejarlo sin cabezas?",
+        "difficulty": 1350,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "invariantes",
+        "options": [
+            "$13$",
+            "$9$",
+            "$14$",
+            "$12$"
+        ],
+        "correct_option": "$13$"
+    },
+    {
+        "id": "OLI11-PR-c9c28d5a8c",
+        "content": "En una pizarra están los números del $1$ al $20$. En cada paso se borran dos números y se escribe la diferencia positiva entre ellos. Después de $19$ pasos queda un solo número. ¿Qué se puede asegurar de ese número?",
+        "difficulty": 1400,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "invariantes",
+        "options": [
+            "Es par",
+            "Es impar",
+            "Es $0$",
+            "Es múltiplo de $4$"
+        ],
+        "correct_option": "Es par"
+    },
+    {
+        "id": "OLI11-PR-ea15496cec",
+        "content": "Un caballo de ajedrez parte de una casilla blanca de un tablero de $8\\times8$ y da $2\\,027$ saltos de caballo, sin salirse del tablero. ¿De qué color es la casilla donde termina?",
+        "difficulty": 1300,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "invariantes",
+        "options": [
+            "Negra, sea cual sea el recorrido",
+            "Blanca, sea cual sea el recorrido",
+            "Depende del recorrido",
+            "Negra solo si termina en el borde"
+        ],
+        "correct_option": "Negra, sea cual sea el recorrido"
+    },
+    {
+        "id": "OLI11-PR-b7188ee1d0",
+        "content": "En una familia, cada hijo tiene al menos tres hermanos varones y al menos dos hermanas. ¿Cuál es el menor número posible de hijos?",
+        "difficulty": 1300,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "casos y paridad",
+        "options": [
+            "$7$",
+            "$5$",
+            "$6$",
+            "$8$"
+        ],
+        "correct_option": "$7$"
+    },
+    {
+        "id": "OLI11-PR-008e7abb37",
+        "content": "Durante unas vacaciones llovió $9$ veces. Si llovía por la mañana, la tarde era soleada, y si llovía por la tarde, la mañana había sido soleada. Hubo $6$ mañanas soleadas y $7$ tardes soleadas. ¿Cuántos días duraron las vacaciones?",
+        "difficulty": 1400,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "casos y paridad",
+        "options": [
+            "$11$",
+            "$13$",
+            "$9$",
+            "$22$"
+        ],
+        "correct_option": "$11$"
+    },
+    {
+        "id": "OLI11-PR-f03bc60c61",
+        "content": "Ocho personas están sentadas alrededor de una mesa redonda. Cada una es caballero (siempre dice la verdad) o escudero (siempre miente), y cada una dice: «Mis dos vecinos son escuderos». ¿Cuál es el mayor número posible de caballeros?",
+        "difficulty": 1450,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "casos y paridad",
+        "options": [
+            "$4$",
+            "$3$",
+            "$8$",
+            "$5$"
+        ],
+        "correct_option": "$4$"
+    },
+    {
+        "id": "OLI11-PR-b855bc3cad",
+        "content": "El lunes fueron $6$ estudiantes a la biblioteca, el martes $4$, el miércoles $7$, el jueves $5$ y el viernes $8$. Ningún estudiante fue dos días seguidos. ¿Cuál es el menor número de estudiantes que pudieron ir en la semana?",
+        "difficulty": 1500,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "casos y paridad",
+        "options": [
+            "$13$",
+            "$30$",
+            "$8$",
+            "$12$"
+        ],
+        "correct_option": "$13$"
+    },
+    {
+        "id": "OLI11-PR-3cc4b1e578",
+        "content": "Cuatro hermanos, $A$, $B$, $C$ y $D$, tienen estaturas distintas. $A$ dice: «Soy el más bajo». $B$: «No soy ni el más alto ni el más bajo». $C$: «No soy el más bajo». $D$: «Soy más alto que $B$». Exactamente uno de ellos miente. ¿Quién es el más alto?",
+        "difficulty": 1500,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "orden y posición",
+        "options": [
+            "$C$",
+            "$D$",
+            "$B$",
+            "$A$"
+        ],
+        "correct_option": "$C$"
+    },
+    {
+        "id": "OLI11-PR-d0503bc0ee",
+        "content": "Varias chicas bailan en una ronda. Antonia es la séptima a la izquierda de Blanca y también la undécima a la derecha de Blanca. ¿Cuántas chicas hay en la ronda?",
+        "difficulty": 1100,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "orden y posición",
+        "options": [
+            "$18$",
+            "$17$",
+            "$19$",
+            "$20$"
+        ],
+        "correct_option": "$18$"
+    },
+    {
+        "id": "OLI11-PR-7e2b31bf42",
+        "content": "Cinco amigos, $A$, $B$, $C$, $D$ y $E$, están sentados en una fila. $D$ está en el extremo izquierdo, $B$ no está en ningún extremo, $C$ está inmediatamente a la derecha de $A$, y $E$ no está al lado de $D$ ni de $B$. ¿Quién está en el puesto del medio?",
+        "difficulty": 1300,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "orden y posición",
+        "options": [
+            "$A$",
+            "$B$",
+            "$C$",
+            "$E$"
+        ],
+        "correct_option": "$A$"
+    },
+    {
         "id": "OLI11-PR-f94e28bdc9",
         "content": "¿Para cuántos enteros $n$ con $1\\le n\\le100$ es $n^3-n$ divisible por $24$?",
         "difficulty": 1200,

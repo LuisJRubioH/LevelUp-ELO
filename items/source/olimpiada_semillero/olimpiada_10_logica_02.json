@@ -1,0 +1,319 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "En una isla, los caballeros siempre dicen la verdad y los escuderos siempre mienten. $A$ dice: «Exactamente uno de nosotros tres es caballero». $B$ dice: «$A$ miente». $C$ dice: «$B$ y yo somos del mismo tipo». ¿Cuántos caballeros hay entre los tres?",
+      "options": [
+        "$2$",
+        "$1$",
+        "$3$",
+        "$0$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1450,
+      "distractores": {
+        "$1$": "Cree lo que dice A sin comprobarlo",
+        "$3$": "Supone que todos dicen la verdad",
+        "$0$": "Supone que todos mienten"
+      },
+      "solucion": "Si $A$ fuera caballero, sería el único, y $B$ y $C$ serían escuderos; pero entonces la frase de $C$ («$B$ y yo somos del mismo tipo») sería verdadera: contradicción. Así que $A$ es escudero y $B$, que dice que $A$ miente, es caballero. Si $C$ fuera escudero, habría un solo caballero y la frase de $A$ sería verdadera: contradicción. Entonces $C$ es caballero y hay $2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "Alguien se comió la miel de Cangurina. Los sospechosos dicen: $P$: «Fue $Q$». $Q$: «Fue $S$». $R$: «Yo no fui». $S$: «$Q$ miente». Solo uno de los cuatro dice la verdad. ¿Quién se comió la miel?",
+      "options": [
+        "$R$",
+        "$Q$",
+        "$S$",
+        "$P$"
+      ],
+      "correct_option": "$R$",
+      "difficulty": 1350,
+      "distractores": {
+        "$Q$": "Cree a P por hablar primero",
+        "$S$": "Cree a Q sin revisar los demás",
+        "$P$": "Supone que el culpable acusa a otro"
+      },
+      "solucion": "Se prueba cada culpable. Si fue $P$, dicen verdad $R$ y $S$. Si fue $Q$, dicen verdad $P$, $R$ y $S$. Si fue $S$, dicen verdad $Q$ y $R$. Si fue $R$, solo dice verdad $S$ (porque $Q$ miente). El culpable es $R$.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 4.º de ESO, problema 11"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "Tres amigos hablan de una exposición. Ana dice: «Hay al menos $5$ cuadros». Beto: «Hay menos de $8$ cuadros». Carla: «Hay al menos $2$ cuadros». Solo uno dice la verdad. ¿Cuántos cuadros puede haber, como máximo?",
+      "options": [
+        "$1$",
+        "$7$",
+        "$4$",
+        "$8$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1350,
+      "distractores": {
+        "$7$": "Cree a Beto sin ver que entonces Carla también acierta",
+        "$4$": "Descarta solo la frase de Ana",
+        "$8$": "Cree que Beto es el que miente"
+      },
+      "solucion": "Si Ana dijera la verdad, también Carla. Así que Ana miente (menos de $5$). Si Carla dijera la verdad (entre $2$ y $4$), también Beto: no puede ser. Entonces Carla miente: hay $0$ o $1$ cuadro, y Beto dice la verdad. El máximo es $1$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 4.º de ESO, problema 20"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "Si llueve, el partido se suspende. Hoy el partido no se suspendió. ¿Qué se puede asegurar?",
+      "options": [
+        "Hoy no llovió",
+        "Hoy llovió",
+        "El partido se jugó porque hizo sol",
+        "No se puede saber nada"
+      ],
+      "correct_option": "Hoy no llovió",
+      "difficulty": 1100,
+      "distractores": {
+        "Hoy llovió": "Ignora que el partido no se suspendió",
+        "El partido se jugó porque hizo sol": "Agrega una conclusión que el enunciado no da",
+        "No se puede saber nada": "Cree que la implicación no sirve al revés de ninguna forma"
+      },
+      "solucion": "Si hubiera llovido, el partido se habría suspendido. Como no se suspendió, no llovió (es el contrarrecíproco). No se sabe si hizo sol: pudo estar nublado.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 4.º de ESO, problema 14"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "Hay $6$ vasos boca arriba sobre una mesa. En cada movimiento se voltean exactamente $4$ vasos. ¿Cuál es el menor número de movimientos para dejarlos todos boca abajo?",
+      "options": [
+        "$3$",
+        "$2$",
+        "$6$",
+        "Es imposible"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1450,
+      "distractores": {
+        "$2$": "Cuenta 8 vueltas, que alcanzan para 6 vasos",
+        "$6$": "Cree que se necesita un movimiento por vaso",
+        "Es imposible": "Cree que la paridad lo impide"
+      },
+      "solucion": "Cada vaso debe voltearse un número impar de veces. Con $2$ movimientos hay $8$ vueltas repartidas en $6$ impares: todos $1$ menos uno con $3$, y nadie puede voltearse $3$ veces en $2$ movimientos. Con $3$ movimientos sí: tres vasos se voltean en los tres movimientos y cada uno de los otros tres en un solo movimiento.",
+      "fuente": "adaptada de Canguro Matemático España 2024, 2.º de Bachillerato, problema 8"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "En una pizarra están los números del $1$ al $10$. En cada paso se borran dos números $a$ y $b$ y se escribe $a+b-1$. Al final queda un solo número. ¿Cuál es?",
+      "options": [
+        "$46$",
+        "$55$",
+        "$45$",
+        "Depende del orden"
+      ],
+      "correct_option": "$46$",
+      "difficulty": 1400,
+      "distractores": {
+        "$55$": "Olvida restar 1 en cada paso",
+        "$45$": "Resta 10 en lugar de 9",
+        "Depende del orden": "No busca algo que no cambie"
+      },
+      "solucion": "Cada paso baja la suma de los números en $1$. Al principio suman $55$ y hay $9$ pasos: el último número es $55-9=46$, sin importar el orden.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "En una isla hay $13$ camaleones rojos, $15$ verdes y $17$ azules. Cuando se encuentran dos de colores distintos, los dos cambian al tercer color. ¿Pueden llegar a ser todos del mismo color?",
+      "options": [
+        "No, nunca",
+        "Sí, siempre",
+        "Sí, todos azules",
+        "Sí, todos verdes"
+      ],
+      "correct_option": "No, nunca",
+      "difficulty": 1550,
+      "distractores": {
+        "Sí, siempre": "Cree que con suficientes encuentros se logra",
+        "Sí, todos azules": "Elige el color que más camaleones tiene",
+        "Sí, todos verdes": "Elige el color del medio"
+      },
+      "solucion": "En cada encuentro, dos colores bajan en $1$ y el otro sube en $2$: la diferencia entre dos colores cualesquiera cambia en $0$ o en $3$. Así que esas diferencias no cambian su residuo al dividir entre $3$. Al principio, rojo menos verde es $-2$, verde menos azul es $-2$ y rojo menos azul es $-4$: ninguna es múltiplo de $3$. Para que todos sean de un color, dos colores tendrían que llegar a $0$, con diferencia $0$: imposible.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "Un dragón tiene $31$ cabezas. Un caballero le corta exactamente $3$ cabezas en cada golpe y, si después del golpe le quedan cabezas, le crece $1$ nueva. ¿Cuántos golpes necesita para dejarlo sin cabezas?",
+      "options": [
+        "$15$",
+        "$11$",
+        "$16$",
+        "$14$"
+      ],
+      "correct_option": "$15$",
+      "difficulty": 1300,
+      "distractores": {
+        "$11$": "Divide 31 entre 3 y redondea",
+        "$16$": "Cuenta un golpe de más al final",
+        "$14$": "Olvida el último golpe"
+      },
+      "solucion": "Cada golpe que no termina baja las cabezas en $2$. Hay que llegar a $3$ para cortarlas todas: $31-2k=3$ da $k=14$. Con el golpe final son $15$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 4.º de ESO, problema 24"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "Los enteros $a$, $b$ y $c$ cumplen que $a\\cdot b$ es impar y $b+c$ es par. ¿Cuál de estos números es necesariamente impar?",
+      "options": [
+        "$a\\cdot c$",
+        "$a+c$",
+        "$a+b$",
+        "$b\\cdot c+1$"
+      ],
+      "correct_option": "$a\\cdot c$",
+      "difficulty": 1250,
+      "distractores": {
+        "$a+c$": "Suma dos impares creyendo que da impar",
+        "$a+b$": "No ve que a y b son impares",
+        "$b\\cdot c+1$": "Olvida que b·c es impar"
+      },
+      "solucion": "Como $a\\cdot b$ es impar, $a$ y $b$ son impares; como $b+c$ es par, $c$ también es impar. Entonces $a\\cdot c$ es impar, mientras que $a+c$, $a+b$ y $b\\cdot c+1$ son pares.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 4.º de ESO, problema 18"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "En una familia, cada hijo tiene al menos un hermano varón y al menos dos hermanas. ¿Cuál es el menor número posible de hijos?",
+      "options": [
+        "$5$",
+        "$3$",
+        "$4$",
+        "$6$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1200,
+      "distractores": {
+        "$3$": "Suma un hermano y dos hermanas",
+        "$4$": "Cuenta bien las mujeres pero no los varones",
+        "$6$": "Agrega un hijo de más"
+      },
+      "solucion": "Un varón tiene al menos un hermano varón: hay al menos $2$ varones. Una mujer tiene al menos dos hermanas: hay al menos $3$ mujeres. Con $2$ varones y $3$ mujeres todos cumplen: son $5$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 1.º de Bachillerato, problema 1"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "En un grupo de personas, cada una es amiga de exactamente $3$ de las otras. ¿Cuál de estos puede ser el número de personas del grupo?",
+      "options": [
+        "$8$",
+        "$7$",
+        "$9$",
+        "$3$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 1350,
+      "distractores": {
+        "$7$": "Cree que cualquier número mayor que 3 sirve",
+        "$9$": "Busca un múltiplo de 3",
+        "$3$": "Olvida que cada una necesita 3 amigas distintas de ella"
+      },
+      "solucion": "Si hay $n$ personas, contando las amistades desde cada persona se obtiene $3n$, y cada amistad se cuenta dos veces: $3n$ es par, así que $n$ es par. Además $n\\ge4$. De las opciones solo sirve $8$ (por ejemplo, los vértices de un cubo unidos por sus aristas).",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "Durante unas vacaciones llovió $11$ veces. Si llovía por la mañana, la tarde era soleada, y si llovía por la tarde, la mañana había sido soleada. Hubo $8$ mañanas soleadas y $9$ tardes soleadas. ¿Cuántos días duraron las vacaciones?",
+      "options": [
+        "$14$",
+        "$17$",
+        "$11$",
+        "$28$"
+      ],
+      "correct_option": "$14$",
+      "difficulty": 1400,
+      "distractores": {
+        "$17$": "Suma las mañanas y las tardes soleadas",
+        "$11$": "Cree que hubo un día por cada lluvia",
+        "$28$": "Cuenta mañanas y tardes como días distintos"
+      },
+      "solucion": "Si fueron $d$ días, llovió $d-8$ mañanas y $d-9$ tardes, y nunca mañana y tarde el mismo día. Entonces $(d-8)+(d-9)=11$ y $d=14$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 1.º de Bachillerato, problema 18"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "orden y posición",
+      "content": "Cuatro hermanos, $A$, $B$, $C$ y $D$, tienen estaturas distintas. $A$ dice: «Soy más alto que $D$». $B$: «Soy más alto que $A$». $C$: «Soy el más alto». $D$: «Soy el más alto». Exactamente uno de ellos miente. ¿Quién miente?",
+      "options": [
+        "$D$",
+        "$C$",
+        "$A$",
+        "$B$"
+      ],
+      "correct_option": "$D$",
+      "difficulty": 1350,
+      "distractores": {
+        "$C$": "Cree que C miente porque D dice lo mismo",
+        "$A$": "Cree que el que empieza miente",
+        "$B$": "Pone a A por encima de B"
+      },
+      "solucion": "$C$ y $D$ no pueden ser ambos el más alto, así que uno de ellos miente y los demás dicen la verdad. Si mintiera $C$, $D$ sería el más alto, pero $A$ dice la verdad y es más alto que $D$: contradicción. Miente $D$: el orden es $C$, $B$, $A$, $D$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 2.º de Bachillerato, problema 23"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "orden y posición",
+      "content": "En una carrera de cinco amigos no hubo empates. Ana llegó antes que Beto. Ciro llegó después de Dani pero antes de Ana. Beto no llegó de último y Eva no llegó de primera. ¿Quién llegó en segundo lugar?",
+      "options": [
+        "Ciro",
+        "Ana",
+        "Dani",
+        "Beto"
+      ],
+      "correct_option": "Ciro",
+      "difficulty": 1250,
+      "distractores": {
+        "Ana": "Coloca a Ana justo después de Dani",
+        "Dani": "Cree que Dani no puede ser primero",
+        "Beto": "Pone a Beto inmediatamente después de Dani"
+      },
+      "solucion": "De las condiciones, el orden de Dani, Ciro, Ana y Beto es ese. Eva no fue primera ni puede ir antes de Beto sin dejarlo de último, así que Eva fue última: Dani, Ciro, Ana, Beto, Eva. El segundo fue Ciro.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "orden y posición",
+      "content": "Una fila de personas espera un bus. Juan es el octavo contando desde adelante y el decimotercero contando desde atrás. ¿Cuántas personas hay en la fila?",
+      "options": [
+        "$20$",
+        "$21$",
+        "$19$",
+        "$5$"
+      ],
+      "correct_option": "$20$",
+      "difficulty": 1050,
+      "distractores": {
+        "$21$": "Suma 8 + 13 sin descontar a Juan",
+        "$19$": "Resta dos veces a Juan",
+        "$5$": "Resta 8 de 13"
+      },
+      "solucion": "Delante de Juan hay $7$ personas y detrás $12$. Con Juan son $7+12+1=20$.",
+      "fuente": "propia"
+    }
+  ]
+}
