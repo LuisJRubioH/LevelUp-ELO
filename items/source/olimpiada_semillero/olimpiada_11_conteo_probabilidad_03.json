@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "¿Cuántos números pares de cuatro cifras tienen sus cuatro cifras distintas?",
+      "options": [
+        "$2\\,296$",
+        "$2\\,520$",
+        "$2\\,240$",
+        "$504$"
+      ],
+      "correct_option": "$2\\,296$",
+      "difficulty": 1400,
+      "distractores": {
+        "$2\\,520$": "Multiplica 9·8·7·5 sin separar el caso de la cifra 0",
+        "$2\\,240$": "Trata la cifra 0 al final como cualquier otra cifra par",
+        "$504$": "Cuenta solo los que terminan en 0"
+      },
+      "solucion": "Separamos por la última cifra. Si es $0$: $9\\cdot8\\cdot7=504$. Si es $2,4,6$ u $8$ ($4$ casos), la primera no puede ser $0$ ni la última: $8$ opciones, luego $8$ y $7$: $4\\cdot8\\cdot8\\cdot7=1\\,792$. Total $504+1\\,792=2\\,296$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "En un torneo de $12$ equipos, cada equipo juega contra cada uno de los demás dos veces, una de local y otra de visitante. ¿Cuántos partidos se juegan?",
+      "options": [
+        "$132$",
+        "$66$",
+        "$144$",
+        "$264$"
+      ],
+      "correct_option": "$132$",
+      "difficulty": 1050,
+      "distractores": {
+        "$66$": "Cuenta un solo partido por cada pareja de equipos",
+        "$144$": "Multiplica 12 por 12 incluyendo partidos contra sí mismo",
+        "$264$": "Cuenta cada partido una vez por cada equipo"
+      },
+      "solucion": "Cada partido queda determinado por el equipo local ($12$ opciones) y el visitante ($11$ opciones): $12\\cdot11=132$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "¿Cuántos divisores positivos de $3\\,600$ son múltiplos de $10$?",
+      "options": [
+        "$24$",
+        "$45$",
+        "$36$",
+        "$12$"
+      ],
+      "correct_option": "$24$",
+      "difficulty": 1300,
+      "distractores": {
+        "$45$": "Cuenta todos los divisores de 3600",
+        "$36$": "Exige el factor 2 pero olvida exigir el factor 5",
+        "$12$": "No permite que el divisor tenga el factor 5 al cuadrado"
+      },
+      "solucion": "$3\\,600=2^4\\cdot3^2\\cdot5^2$. Un divisor múltiplo de $10$ es $2^a3^b5^c$ con $1\\le a\\le4$, $0\\le b\\le2$, $1\\le c\\le2$: $4\\cdot3\\cdot2=24$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "Se van a pintar las $4$ casillas de una fila con $3$ colores, de modo que dos casillas vecinas no tengan el mismo color. ¿De cuántas maneras se puede hacer?",
+      "options": [
+        "$24$",
+        "$81$",
+        "$6$",
+        "$48$"
+      ],
+      "correct_option": "$24$",
+      "difficulty": 1150,
+      "distractores": {
+        "$81$": "Cuenta todas las coloraciones sin la restricción",
+        "$6$": "Exige que las cuatro casillas usen colores distintos de a pares",
+        "$48$": "Da 3 opciones a dos de las casillas"
+      },
+      "solucion": "La primera casilla tiene $3$ colores posibles y cada una de las siguientes $2$ (cualquiera menos el de su vecina de la izquierda): $3\\cdot2\\cdot2\\cdot2=24$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "Un restaurante ofrece $4$ entradas, $5$ platos fuertes y $3$ postres. Un almuerzo lleva un plato fuerte y además una entrada o un postre, pero no ambos. ¿Cuántos almuerzos distintos se pueden armar?",
+      "options": [
+        "$35$",
+        "$60$",
+        "$12$",
+        "$95$"
+      ],
+      "correct_option": "$35$",
+      "difficulty": 1100,
+      "distractores": {
+        "$60$": "Lleva entrada y postre a la vez",
+        "$12$": "Olvida elegir el plato fuerte",
+        "$95$": "Suma los almuerzos con entrada, con postre y con ambos"
+      },
+      "solucion": "Hay $5$ platos fuertes y, para acompañarlos, $4+3=7$ opciones (una entrada o un postre). Total $5\\cdot7=35$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "¿De cuántas maneras distintas se pueden ordenar las letras de la palabra OLIMPIADA?",
+      "options": [
+        "$90\\,720$",
+        "$362\\,880$",
+        "$181\\,440$",
+        "$45\\,360$"
+      ],
+      "correct_option": "$90\\,720$",
+      "difficulty": 1250,
+      "distractores": {
+        "$362\\,880$": "Calcula 9! sin tener en cuenta las letras repetidas",
+        "$181\\,440$": "Divide solo entre 2! por una letra repetida",
+        "$45\\,360$": "Divide entre 2! tres veces"
+      },
+      "solucion": "Son $9$ letras con la I y la A repetidas dos veces cada una: $\\frac{9!}{2!\\,2!}=\\frac{362\\,880}{4}=90\\,720$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "Se marcan $6$ puntos en una recta y $5$ puntos en otra recta paralela. ¿Cuántos triángulos tienen sus tres vértices entre esos $11$ puntos?",
+      "options": [
+        "$135$",
+        "$165$",
+        "$75$",
+        "$150$"
+      ],
+      "correct_option": "$135$",
+      "difficulty": 1350,
+      "distractores": {
+        "$165$": "Cuenta todos los tríos sin descartar los de una misma recta",
+        "$75$": "Solo cuenta los triángulos con dos vértices en la recta de 6",
+        "$150$": "Toma 2 de 6 por 5 y 2 de 5 por 6 pero suma 15 de más"
+      },
+      "solucion": "Un triángulo necesita dos vértices en una recta y uno en la otra: $\\binom62\\cdot5+\\binom52\\cdot6=75+60=135$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "Un polígono convexo tiene $54$ diagonales. ¿Cuántos lados tiene?",
+      "options": [
+        "$12$",
+        "$11$",
+        "$18$",
+        "$27$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 1200,
+      "distractores": {
+        "$11$": "Usa n(n − 1)/2 menos n sin cuidar el redondeo",
+        "$18$": "Divide 54 entre 3",
+        "$27$": "Divide 54 entre 2 creyendo que cada vértice da dos diagonales"
+      },
+      "solucion": "Un polígono de $n$ lados tiene $\\frac{n(n-3)}2$ diagonales. $\\frac{n(n-3)}2=54$ da $n^2-3n-108=0$, o sea $(n-12)(n+9)=0$: $n=12$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "Cinco personas, entre ellas Ana y Beto, se sientan alrededor de una mesa redonda. Dos maneras se consideran iguales si una es un giro de la otra. ¿De cuántas maneras pueden sentarse si Ana y Beto deben quedar juntos?",
+      "options": [
+        "$12$",
+        "$24$",
+        "$6$",
+        "$48$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 1400,
+      "distractores": {
+        "$24$": "Cuenta 4! al tratar a Ana y Beto como un bloque sin descontar los giros",
+        "$6$": "Trata a Ana y Beto como un bloque pero no los deja cambiar de lugar",
+        "$48$": "Cuenta los ordenamientos en fila con Ana y Beto juntos"
+      },
+      "solucion": "Se toma a Ana y Beto como un bloque: quedan $4$ objetos en círculo, que se ordenan de $(4-1)!=6$ maneras, y dentro del bloque hay $2$ órdenes. Total $12$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "¿Cuántos números de tres cifras tienen sus cifras en orden estrictamente creciente de izquierda a derecha (como $147$)?",
+      "options": [
+        "$84$",
+        "$120$",
+        "$504$",
+        "$720$"
+      ],
+      "correct_option": "$84$",
+      "difficulty": 1300,
+      "distractores": {
+        "$120$": "Incluye la cifra 0 entre las que se pueden elegir",
+        "$504$": "Cuenta todos los números con tres cifras distintas sin el cero inicial",
+        "$720$": "Cuenta los ordenamientos de tres cifras distintas"
+      },
+      "solucion": "Cada elección de tres cifras distintas del $1$ al $9$ da exactamente un número creciente (el $0$ no puede usarse, porque tendría que ir primero). Son $\\binom93=84$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "Una hormiga va del punto $(0,0)$ al punto $(5,3)$ moviéndose solo una unidad a la derecha o una unidad hacia arriba cada vez, y no puede pasar por el punto $(2,1)$. ¿Cuántos caminos distintos puede seguir?",
+      "options": [
+        "$26$",
+        "$56$",
+        "$30$",
+        "$46$"
+      ],
+      "correct_option": "$26$",
+      "difficulty": 1400,
+      "distractores": {
+        "$56$": "Cuenta todos los caminos sin la restricción",
+        "$30$": "Da como respuesta los caminos que sí pasan por (2, 1)",
+        "$46$": "Resta solo los caminos de (0, 0) a (2, 1)"
+      },
+      "solucion": "Hay $\\binom83=56$ caminos en total. Los que pasan por $(2,1)$ son $\\binom31\\cdot\\binom52=3\\cdot10=30$ (hasta el punto y desde el punto). Quedan $56-30=26$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "¿Cuántos números del $1$ al $1\\,000$ no son divisibles ni por $3$ ni por $7$?",
+      "options": [
+        "$572$",
+        "$525$",
+        "$619$",
+        "$667$"
+      ],
+      "correct_option": "$572$",
+      "difficulty": 1350,
+      "distractores": {
+        "$525$": "Resta los múltiplos de 3 y de 7 sin sumar los de 21",
+        "$619$": "Resta solo los múltiplos de 3 y de 21",
+        "$667$": "Resta solo los múltiplos de 3"
+      },
+      "solucion": "Hay $333$ múltiplos de $3$, $142$ de $7$ y $47$ de $21$. Por inclusión y exclusión, son divisibles por $3$ o por $7$: $333+142-47=428$. Quedan $1\\,000-428=572$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "¿Cuántos números de tres cifras tienen al menos una cifra igual a $7$?",
+      "options": [
+        "$252$",
+        "$270$",
+        "$271$",
+        "$648$"
+      ],
+      "correct_option": "$252$",
+      "difficulty": 1250,
+      "distractores": {
+        "$270$": "Suma 100 + 90 + 90 sin descontar los que tienen dos sietes",
+        "$271$": "Cuenta los que no tienen 7 como 9·9·9 y resta de 1000",
+        "$648$": "Da como respuesta los que no tienen ningún 7"
+      },
+      "solucion": "Los que no tienen ningún $7$: primera cifra $8$ opciones (ni $0$ ni $7$), las otras dos $9$ cada una: $648$. Por el complemento, $900-648=252$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "¿Cuántos enteros de tres cifras se pueden escribir como suma de exactamente ocho potencias de $2$ distintas (se puede usar $2^0=1$)?",
+      "options": [
+        "$36$",
+        "$45$",
+        "$9$",
+        "$28$"
+      ],
+      "correct_option": "$36$",
+      "difficulty": 1650,
+      "distractores": {
+        "$45$": "Cuenta las elecciones de 8 potencias entre 2^0 y 2^9 sin mirar el tamaño",
+        "$9$": "Solo cuenta los que usan las potencias de 2^0 a 2^7 menos una",
+        "$28$": "Olvida los números que usan la potencia 2^9"
+      },
+      "solucion": "Escribir $n$ como suma de potencias distintas de $2$ es escribirlo en binario: hay que contar los números de $100$ a $999$ con exactamente ocho unos. Como $999<2^{10}$, solo se usan $2^0$ a $2^9$, y con ocho unos entre esas diez posiciones hay $\\binom{10}8=45$ números. El menor de ellos es $255$, así que ninguno es menor que $100$. Los que pasan de $999$ empiezan en binario por $11111$ (valen al menos $992$) con tres unos en las cinco últimas posiciones y valor de al menos $1\\,000$: son los $\\binom53=10$ menos el $992+7=999$, es decir, $9$. Quedan $45-9=36$.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 2.º de Bachillerato, problema 25"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "¿Cuántos números de tres cifras $\\overline{abc}$ cumplen que $(a+b)^c$ es un número de tres cifras y además una potencia de $3$?",
+      "options": [
+        "$15$",
+        "$9$",
+        "$12$",
+        "$18$"
+      ],
+      "correct_option": "$15$",
+      "difficulty": 1600,
+      "distractores": {
+        "$9$": "Solo considera a + b = 9 con c = 3",
+        "$12$": "Olvida el caso a + b = 3 con c = 5",
+        "$18$": "Admite a = 0 al contar las parejas con a + b = 3"
+      },
+      "solucion": "Las potencias de $3$ de tres cifras son $243=3^5$ y $729=3^6=9^3=27^2$. Como $a+b\\le18$, las opciones son $a+b=3$ con $c=5$ o $c=6$, y $a+b=9$ con $c=3$. Con $a\\ge1$ hay $3$ parejas que suman $3$ y $9$ que suman $9$: $3+3+9=15$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 2.º de Bachillerato, problema 29"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "En una caja hay $10$ bolas rojas, $8$ azules y $6$ verdes. ¿Cuántas bolas hay que sacar sin mirar para estar seguros de tener $4$ del mismo color?",
+      "options": [
+        "$10$",
+        "$9$",
+        "$13$",
+        "$4$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 1150,
+      "distractores": {
+        "$9$": "Cuenta el peor caso de tres por color sin sumar la siguiente",
+        "$13$": "Cuenta cuatro por color y resta tres",
+        "$4$": "Cree que basta sacar cuatro bolas"
+      },
+      "solucion": "En el peor caso se sacan $3$ de cada color ($9$ bolas) sin tener cuatro iguales. La décima bola completa $4$ de algún color, y como cada color tiene al menos $4$ bolas, $9$ no alcanzan.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "Un cajón tiene $14$ medias negras y $10$ medias blancas, todas sueltas. A oscuras, ¿cuántas medias hay que sacar para estar seguros de tener un par negro y un par blanco?",
+      "options": [
+        "$16$",
+        "$3$",
+        "$12$",
+        "$15$"
+      ],
+      "correct_option": "$16$",
+      "difficulty": 1450,
+      "distractores": {
+        "$3$": "Responde la cantidad que asegura un par de algún color",
+        "$12$": "Supone que el peor caso es sacar todas las blancas y dos negras",
+        "$15$": "Considera el peor caso pero no agrega la media que completa el par"
+      },
+      "solucion": "El peor caso es sacar las $14$ negras y $1$ blanca ($15$ medias) sin tener par blanco. La siguiente es blanca y completa el par. Con $16$ siempre hay los dos pares (si salieran todas las blancas primero, harían falta solo $12$).",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "¿Cuántas personas debe haber, como mínimo, en un grupo para asegurar que al menos $5$ de ellas nacieron el mismo día de la semana?",
+      "options": [
+        "$29$",
+        "$35$",
+        "$28$",
+        "$12$"
+      ],
+      "correct_option": "$29$",
+      "difficulty": 1100,
+      "distractores": {
+        "$35$": "Multiplica 5 por 7 sin pensar en el peor caso",
+        "$28$": "Cuenta el peor caso de 4 por día y no agrega una persona",
+        "$12$": "Suma 5 y 7"
+      },
+      "solucion": "Con $28$ personas puede haber $4$ por cada día de la semana. Con $29$, por el principio del palomar, algún día tiene al menos $5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "Se eligen números distintos del conjunto $\\{1,2,3,\\dots,30\\}$. ¿Cuántos hay que elegir, como mínimo, para asegurar que dos de ellos sumen $31$?",
+      "options": [
+        "$16$",
+        "$15$",
+        "$31$",
+        "$29$"
+      ],
+      "correct_option": "$16$",
+      "difficulty": 1350,
+      "distractores": {
+        "$15$": "Cuenta las parejas que suman 31 y no agrega uno más",
+        "$31$": "Toma la suma como la cantidad de números",
+        "$29$": "Cree que hay que dejar fuera solo un número"
+      },
+      "solucion": "Los números se agrupan en $15$ parejas que suman $31$: $(1,30),(2,29),\\dots,(15,16)$. Se pueden elegir $15$ números, uno de cada pareja, sin que ninguno sume $31$; con $16$, dos caen en la misma pareja.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "Se tienen $10$ enteros positivos distintos. Exactamente $6$ de ellos son divisibles por $4$ y exactamente $6$ son divisibles por $9$. ¿Cuál es el menor valor posible del mayor de los diez números?",
+      "options": [
+        "$72$",
+        "$36$",
+        "$54$",
+        "$45$"
+      ],
+      "correct_option": "$72$",
+      "difficulty": 1650,
+      "distractores": {
+        "$36$": "Ve que hay un múltiplo de 36 pero no que hay al menos dos",
+        "$54$": "Busca el sexto múltiplo de 9 sin pensar en los de 36",
+        "$45$": "Toma los primeros múltiplos de 4 y de 9 por separado"
+      },
+      "solucion": "Hay $6+6=12$ divisibilidades repartidas en solo $10$ números, así que al menos $2$ números son divisibles por $4$ y por $9$, es decir, por $36$. El mayor es por lo menos $72$. Y se logra: $4,8,12,16,9,18,27,45,36,72$.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 2.º de Bachillerato, problema 12"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Dos dados tienen cada uno $3$ caras rojas, $2$ azules y $1$ blanca. Se lanzan los dos. ¿Cuál es la probabilidad de que muestren el mismo color?",
+      "options": [
+        "$\\frac{7}{18}$",
+        "$\\frac13$",
+        "$\\frac14$",
+        "$\\frac{7}{36}$"
+      ],
+      "correct_option": "$\\frac{7}{18}$",
+      "difficulty": 1250,
+      "distractores": {
+        "$\\frac13$": "Supone que los tres colores son igual de probables",
+        "$\\frac14$": "Solo cuenta el caso en que ambos salen rojos",
+        "$\\frac{7}{36}$": "Divide entre 2 creyendo que cada caso se contó dos veces"
+      },
+      "solucion": "$P=\\left(\\frac36\\right)^2+\\left(\\frac26\\right)^2+\\left(\\frac16\\right)^2=\\frac{9+4+1}{36}=\\frac{14}{36}=\\frac7{18}$.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 2.º de Bachillerato, problema 9"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se lanzan dos dados comunes y se multiplican los puntos obtenidos. ¿Cuál es la probabilidad de que el producto sea un cuadrado perfecto?",
+      "options": [
+        "$\\frac29$",
+        "$\\frac16$",
+        "$\\frac{7}{36}$",
+        "$\\frac{1}{9}$"
+      ],
+      "correct_option": "$\\frac29$",
+      "difficulty": 1350,
+      "distractores": {
+        "$\\frac16$": "Solo cuenta los casos en que los dos dados son iguales",
+        "$\\frac{7}{36}$": "Cuenta 1·4 pero olvida 4·1",
+        "$\\frac{1}{9}$": "Solo cuenta los casos con caras 1 y 4"
+      },
+      "solucion": "Los productos cuadrados salen con $(1,1),(2,2),(3,3),(4,4),(5,5),(6,6),(1,4),(4,1)$: $8$ de $36$ casos, es decir, $\\frac29$.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 2.º de Bachillerato, problema 4"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se lanzan tres dados con forma de tetraedro, cada uno con sus caras numeradas $1$, $2$, $3$ y $4$. ¿Cuál es la probabilidad de que la suma sea $7$?",
+      "options": [
+        "$\\frac{3}{16}$",
+        "$\\frac{1}{8}$",
+        "$\\frac{1}{4}$",
+        "$\\frac{15}{64}$"
+      ],
+      "correct_option": "$\\frac{3}{16}$",
+      "difficulty": 1300,
+      "distractores": {
+        "$\\frac{1}{8}$": "Cuenta 8 casos olvidando algunos órdenes",
+        "$\\frac{1}{4}$": "Cree que las sumas de 3 a 12 son igual de probables",
+        "$\\frac{15}{64}$": "Cuenta las soluciones sin el límite de 4 por dado"
+      },
+      "solucion": "Hay $4^3=64$ resultados. Los tríos que suman $7$ son los ordenamientos de $\\{1,2,4\\}$ ($6$), $\\{1,3,3\\}$ ($3$) y $\\{2,2,3\\}$ ($3$): $12$ casos. $P=\\frac{12}{64}=\\frac3{16}$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 2.º de Bachillerato, problema 15"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "En un dado trucado, sacar $2$, $3$, $4$ o $5$ tiene probabilidad $\\frac16$ cada uno, pero sacar $6$ es el triple de probable que sacar $1$. ¿Cuál es la probabilidad de sacar un número par?",
+      "options": [
+        "$\\frac{7}{12}$",
+        "$\\frac12$",
+        "$\\frac{2}{3}$",
+        "$\\frac{5}{9}$"
+      ],
+      "correct_option": "$\\frac{7}{12}$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\frac12$": "Supone que el truco no cambia la probabilidad de los pares",
+        "$\\frac{2}{3}$": "Pone probabilidad 1/3 al 6",
+        "$\\frac{5}{9}$": "Usa que el 6 es el doble del 1 en vez del triple"
+      },
+      "solucion": "Si $P(1)=p$, entonces $P(6)=3p$ y $4\\cdot\\frac16+4p=1$, de donde $p=\\frac1{12}$ y $P(6)=\\frac14$. $P(\\text{par})=\\frac16+\\frac16+\\frac14=\\frac7{12}$.",
+      "fuente": "adaptada de Canguro Matemático España 2024, 2.º de Bachillerato, problema 5"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Cuqui lanza un dado común y Tina un dado especial con caras $1,1,4,4,4,4$. Gana la que saque el número mayor. ¿Cuál es la probabilidad de que gane Tina?",
+      "options": [
+        "$\\frac13$",
+        "$\\frac12$",
+        "$\\frac{2}{3}$",
+        "$\\frac{5}{12}$"
+      ],
+      "correct_option": "$\\frac13$",
+      "difficulty": 1400,
+      "distractores": {
+        "$\\frac12$": "Cree que el promedio igual a 3 deja el juego parejo",
+        "$\\frac{2}{3}$": "Cuenta como ganados los empates",
+        "$\\frac{5}{12}$": "Cuenta 4 contra 4 como victoria de Tina"
+      },
+      "solucion": "Con un $1$ (probabilidad $\\frac13$) Tina nunca gana. Con un $4$ (probabilidad $\\frac23$) gana si Cuqui saca $1$, $2$ o $3$: probabilidad $\\frac12$. Total $\\frac23\\cdot\\frac12=\\frac13$.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 2.º de Bachillerato, problema 18"
+    }
+  ]
+}

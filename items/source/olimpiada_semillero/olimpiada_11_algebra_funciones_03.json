@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "La suma de las edades de Tomás y Juan es $27$, la de Juan y Álex es $30$ y la de Tomás y Álex es $31$. ¿Cuál es la edad del mayor de los tres?",
+      "options": [
+        "$17$",
+        "$15$",
+        "$44$",
+        "$14$"
+      ],
+      "correct_option": "$17$",
+      "difficulty": 1050,
+      "distractores": {
+        "$15$": "Divide la suma total entre tres para hallar un promedio",
+        "$44$": "Da la suma de las tres edades como respuesta",
+        "$14$": "Encuentra la edad de Tomás y la toma como la mayor"
+      },
+      "solucion": "Sumando las tres igualdades, $2(T+J+A)=88$, así que $T+J+A=44$. Entonces $A=44-27=17$, $T=44-30=14$ y $J=44-31=13$. El mayor tiene $17$.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 2.º de Bachillerato, problema 2"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "¿Cuántas soluciones reales tiene la ecuación $4^x-3\\cdot2^x+2=0$?",
+      "options": [
+        "$2$",
+        "$1$",
+        "$0$",
+        "$4$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1250,
+      "distractores": {
+        "$1$": "Encuentra 2^x = 2 pero descarta 2^x = 1",
+        "$0$": "Cree que la suma de potencias positivas no puede anularse",
+        "$4$": "Cuenta dos soluciones por cada valor de 2^x"
+      },
+      "solucion": "Con $t=2^x>0$ la ecuación es $t^2-3t+2=0$, o sea $(t-1)(t-2)=0$. Entonces $2^x=1$ o $2^x=2$: $x=0$ o $x=1$. Hay $2$ soluciones.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 2.º de Bachillerato, problema 3"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "¿Cuántas soluciones reales tiene la ecuación $\\big||x-3|-2\\big|=1$?",
+      "options": [
+        "$4$",
+        "$2$",
+        "$3$",
+        "$8$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1350,
+      "distractores": {
+        "$2$": "Quita los valores absolutos tomando solo los signos positivos",
+        "$3$": "Cree que una de las soluciones se repite",
+        "$8$": "Duplica las soluciones por cada valor absoluto"
+      },
+      "solucion": "$|x-3|-2=\\pm1$, así que $|x-3|=3$ o $|x-3|=1$. Cada una da dos valores: $x=6,0$ y $x=4,2$. Son $4$ soluciones.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 2.º de Bachillerato, problema 27"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Dos velas de igual longitud se encienden al mismo tiempo. Una se consume en $6$ horas y la otra en $8$ horas, cada una a ritmo constante. ¿Después de cuánto tiempo una vela mide el doble que la otra?",
+      "options": [
+        "$4$ horas y $48$ minutos",
+        "$4$ horas",
+        "$4$ horas y $8$ minutos",
+        "$7$ horas"
+      ],
+      "correct_option": "$4$ horas y $48$ minutos",
+      "difficulty": 1400,
+      "distractores": {
+        "$4$ horas": "Toma la mitad de 8 horas sin plantear la ecuación",
+        "$4$ horas y $8$ minutos": "Lee 4,8 horas como 4 horas y 8 minutos",
+        "$7$ horas": "Suma las mitades de los tiempos de las velas"
+      },
+      "solucion": "Tras $t$ horas quedan $1-\\frac t8$ y $1-\\frac t6$ de cada vela. La que dura más es la más larga: $1-\\frac t8=2\\left(1-\\frac t6\\right)$, que da $\\frac t3-\\frac t8=1$, o sea $\\frac{5t}{24}=1$ y $t=\\frac{24}5=4{,}8$ horas, es decir, $4$ horas y $48$ minutos.",
+      "fuente": "adaptada de Canguro Matemático España 2024, 2.º de Bachillerato, problema 20"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Los números reales $x$ y $y$ cumplen $x+|x|+y=7$ y $x+|y|-y=6$. ¿Cuánto vale $x+y$?",
+      "options": [
+        "$3$",
+        "$13$",
+        "$1$",
+        "$5$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1550,
+      "distractores": {
+        "$13$": "Suma las dos ecuaciones y quita los valores absolutos",
+        "$1$": "Supone que y es positivo y obtiene x = 6, y = −5",
+        "$5$": "Supone que x es negativo sin comprobar la segunda ecuación"
+      },
+      "solucion": "Si $x\\le0$, la primera da $y=7>0$ y la segunda $x=6$: contradicción. Entonces $x>0$ y $2x+y=7$. Si $y>0$, la segunda da $x=6$ y $y=-5$: contradicción. Así $y\\le0$ y $x-2y=6$. Resolviendo, $x=4$, $y=-1$ y $x+y=3$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 2.º de Bachillerato, problema 28"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Los números $p$ y $q$ cumplen $0<p<1<q$. ¿Cuál de estas expresiones es mayor que $q$ cualesquiera que sean $p$ y $q$?",
+      "options": [
+        "$\\frac qp$",
+        "$pq$",
+        "$q-p$",
+        "$\\sqrt q$"
+      ],
+      "correct_option": "$\\frac qp$",
+      "difficulty": 1250,
+      "distractores": {
+        "$pq$": "Cree que multiplicar siempre agranda el número",
+        "$q-p$": "Olvida que restar un positivo achica",
+        "$\\sqrt q$": "Cree que la raíz agranda los números mayores que 1"
+      },
+      "solucion": "Como $0<p<1$, dividir entre $p$ agranda: $\\frac qp>q$. En cambio $pq<q$, $q-p<q$ y, como $q>1$, $\\sqrt q<q$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 2.º de Bachillerato, problema 12"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Los enteros $a,b,c,d$ cumplen $a<2b$, $b<3c$, $c<4d$ y $d<50$. ¿Cuál es el mayor valor posible de $a$?",
+      "options": [
+        "$1\\,167$",
+        "$1\\,200$",
+        "$1\\,176$",
+        "$1\\,170$"
+      ],
+      "correct_option": "$1\\,167$",
+      "difficulty": 1400,
+      "distractores": {
+        "$1\\,200$": "Multiplica 2·3·4·50 sin usar que las desigualdades son estrictas",
+        "$1\\,176$": "Usa d = 49 y trata las demás desigualdades como si admitieran igualdad",
+        "$1\\,170$": "Resta 1 solo en el último paso"
+      },
+      "solucion": "Se toma cada uno lo más grande posible: $d=49$, $c\\le4\\cdot49-1=195$, $b\\le3\\cdot195-1=584$, $a\\le2\\cdot584-1=1\\,167$. Con esos valores se cumple todo.",
+      "fuente": "adaptada de Canguro Matemático México 2025, nivel Estudiante, problema 2"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "¿Cuántos enteros $x$ cumplen $x^2-10x+16<0$?",
+      "options": [
+        "$5$",
+        "$7$",
+        "$6$",
+        "$4$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1100,
+      "distractores": {
+        "$7$": "Incluye las raíces 2 y 8",
+        "$6$": "Incluye solo una de las raíces",
+        "$4$": "Cuenta los enteros entre 2 y 8 restando 8 − 2 − 2"
+      },
+      "solucion": "$x^2-10x+16=(x-2)(x-8)<0$ cuando $2<x<8$. Los enteros son $3,4,5,6,7$: hay $5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "¿Cuántos enteros $x$ cumplen $|x-4|+|x+2|\\le10$?",
+      "options": [
+        "$11$",
+        "$7$",
+        "$21$",
+        "$9$"
+      ],
+      "correct_option": "$11$",
+      "difficulty": 1350,
+      "distractores": {
+        "$7$": "Solo cuenta los enteros entre −2 y 4",
+        "$21$": "Resuelve como si fuera |x| ≤ 10",
+        "$9$": "Llega a −4 ≤ x ≤ 6 pero no cuenta los extremos"
+      },
+      "solucion": "Entre $-2$ y $4$ la suma vale $6$. Para $x>4$ vale $2x-2\\le10$, o sea $x\\le6$; para $x<-2$ vale $2-2x\\le10$, o sea $x\\ge-4$. Los enteros de $-4$ a $6$ son $11$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Los números reales $x$ y $y$ cumplen $x+2y=10$. ¿Cuál es el menor valor posible de $x^2+y^2$?",
+      "options": [
+        "$20$",
+        "$25$",
+        "$50$",
+        "$100$"
+      ],
+      "correct_option": "$20$",
+      "difficulty": 1550,
+      "distractores": {
+        "$25$": "Toma x = y sin minimizar",
+        "$50$": "Toma x = 0 y y = 5",
+        "$100$": "Toma y = 0 y x = 10"
+      },
+      "solucion": "$x^2+y^2$ es el cuadrado de la distancia del origen al punto $(x,y)$ de la recta $x+2y=10$. La menor distancia es $\\frac{10}{\\sqrt{1+4}}=\\frac{10}{\\sqrt5}$, así que el mínimo es $\\frac{100}5=20$ (en $x=2$, $y=4$). También sale de la desigualdad de Cauchy: $(x+2y)^2\\le5(x^2+y^2)$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Las gráficas de $f(x)=3-x^2$, de $g(x)=x^2-2$ y el eje $x$ dividen el plano en regiones. ¿Cuántas regiones son?",
+      "options": [
+        "$10$",
+        "$8$",
+        "$7$",
+        "$12$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 1550,
+      "distractores": {
+        "$8$": "Cuenta 2 por cada una de las 3 curvas más 2",
+        "$7$": "Usa la fórmula de rectas en posición general",
+        "$12$": "Cree que las dos parábolas se cortan debajo del eje x"
+      },
+      "solucion": "Las parábolas se cortan en $x=\\pm\\sqrt{5/2}$, con $y=\\frac12>0$, y cada una corta el eje $x$ dos veces: $6$ puntos de corte en total. Cada curva queda partida en $5$ trozos ($15$ trozos). Agregando un punto en el infinito donde terminan las tres curvas, la fórmula de Euler da $R=15-7+2=10$ regiones.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 2.º de Bachillerato, problema 12"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Una función cumple $f(0)=3$ y $f(x+1)=f(x)+2x+1$ para todo $x$. ¿Cuánto vale $f(10)$?",
+      "options": [
+        "$103$",
+        "$100$",
+        "$121$",
+        "$23$"
+      ],
+      "correct_option": "$103$",
+      "difficulty": 1300,
+      "distractores": {
+        "$100$": "Ve que suma los impares pero olvida el 3 inicial",
+        "$121$": "Suma once impares en lugar de diez",
+        "$23$": "Suma solo 2·10 + 3"
+      },
+      "solucion": "$f(10)=f(0)+\\sum_{x=0}^{9}(2x+1)=3+(1+3+\\dots+19)=3+10^2=103$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Una función $f$ cumple $f(x+y)=f(x)\\,f(y)$ para todos los enteros $x$ y $y$, y $f(1)=3$. ¿Cuánto vale $f(0)+f(1)+f(2)+f(3)$?",
+      "options": [
+        "$40$",
+        "$39$",
+        "$18$",
+        "$19$"
+      ],
+      "correct_option": "$40$",
+      "difficulty": 1250,
+      "distractores": {
+        "$39$": "Toma f(0) = 0",
+        "$18$": "Cree que f(n) = 3n",
+        "$19$": "Cree que f(n) = 3n pero acierta con f(0) = 1"
+      },
+      "solucion": "Con $x=y=0$: $f(0)=f(0)^2$, y como $f(1)=f(1)f(0)$ con $f(1)\\ne0$, $f(0)=1$. Además $f(n)=3^n$. La suma es $1+3+9+27=40$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 2.º de Bachillerato, problema 24"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "¿Para cuántos valores enteros de $k$ la recta $y=k$ corta la gráfica de $y=|x^2-4|$ en exactamente $4$ puntos?",
+      "options": [
+        "$3$",
+        "$4$",
+        "$2$",
+        "$5$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1400,
+      "distractores": {
+        "$4$": "Incluye k = 4, donde la recta toca el punto más alto del arco",
+        "$2$": "Olvida que la gráfica vuelve a subir fuera de las raíces",
+        "$5$": "Incluye k = 0 y k = 4"
+      },
+      "solucion": "La gráfica es la parábola $x^2-4$ con la parte negativa reflejada: entre $x=-2$ y $x=2$ forma un arco con máximo $4$ en $x=0$. Una recta $y=k$ con $0<k<4$ corta el arco dos veces y las ramas exteriores otras dos. Con $k=4$ hay $3$ puntos y con $k=0$ o $k>4$, $2$. Los enteros son $1,2,3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "La parábola $y=ax^2+bx+c$ corta el eje $x$ en $x=-1$ y $x=3$, y su vértice tiene ordenada $8$. ¿Cuánto vale $c$?",
+      "options": [
+        "$6$",
+        "$8$",
+        "$-6$",
+        "$-3$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1300,
+      "distractores": {
+        "$8$": "Confunde el corte con el eje y con el vértice",
+        "$-6$": "Toma a = 2 en lugar de a = −2",
+        "$-3$": "Escribe y = (x + 1)(x − 3) sin hallar a"
+      },
+      "solucion": "$y=a(x+1)(x-3)$. El vértice está en $x=1$: $a\\cdot2\\cdot(-2)=8$, así que $a=-2$. Entonces $c=y(0)=-2\\cdot1\\cdot(-3)=6$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Se suman los $41$ enteros desde $3\\,001$ hasta $3\\,041$ y la suma se divide entre $41$. ¿Qué resultado se obtiene?",
+      "options": [
+        "$3\\,021$",
+        "$3\\,020$",
+        "$3\\,041$",
+        "$3\\,022$"
+      ],
+      "correct_option": "$3\\,021$",
+      "difficulty": 1050,
+      "distractores": {
+        "$3\\,020$": "Toma el promedio de 3001 y 3040",
+        "$3\\,041$": "Cree que el resultado es el último número",
+        "$3\\,022$": "Cuenta 42 números en lugar de 41"
+      },
+      "solucion": "La suma de números consecutivos dividida entre cuántos son es su promedio, que es el término del medio: $\\frac{3\\,001+3\\,041}2=3\\,021$.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 2.º de Bachillerato, problema 5"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "La sucesión cumple $a_1=3$ y $a_{n+1}=\\frac{1}{1-a_n}$. ¿Cuánto vale $a_{2027}$?",
+      "options": [
+        "$-\\frac12$",
+        "$3$",
+        "$\\frac23$",
+        "$-2$"
+      ],
+      "correct_option": "$-\\frac12$",
+      "difficulty": 1450,
+      "distractores": {
+        "$3$": "Cree que el ciclo de largo 3 vuelve a a_1 en 2027",
+        "$\\frac23$": "Usa el residuo de 2027 entre 3 corrido en uno",
+        "$-2$": "Calcula a_2 como 1 − 3"
+      },
+      "solucion": "$a_1=3$, $a_2=\\frac1{1-3}=-\\frac12$, $a_3=\\frac1{3/2}=\\frac23$, $a_4=\\frac1{1/3}=3$: se repite cada $3$. Como $2027=3\\cdot675+2$, $a_{2027}=a_2=-\\frac12$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 2.º de Bachillerato, problema 23"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "La sucesión cumple $x_1=3$ y $x_{n+1}=x_n^2-2x_n+2$. ¿Cuánto vale $x_4$?",
+      "options": [
+        "$257$",
+        "$17$",
+        "$256$",
+        "$65$"
+      ],
+      "correct_option": "$257$",
+      "difficulty": 1400,
+      "distractores": {
+        "$17$": "Calcula solo hasta x_3",
+        "$256$": "Encuentra la potencia de 2 pero olvida sumar 1",
+        "$65$": "Cree que x_n − 1 se multiplica por 4 cada vez"
+      },
+      "solucion": "$x_{n+1}-1=(x_n-1)^2$. Con $y_n=x_n-1$: $y_1=2$, $y_2=4$, $y_3=16$, $y_4=256$. Así $x_4=257$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "La suma de $11$ números naturales consecutivos es igual a la suma de los $9$ números naturales que siguen. ¿Cuál es el menor de los $20$ números?",
+      "options": [
+        "$40$",
+        "$51$",
+        "$59$",
+        "$80$"
+      ],
+      "correct_option": "$40$",
+      "difficulty": 1350,
+      "distractores": {
+        "$51$": "Da como respuesta el primer número del segundo grupo",
+        "$59$": "Da como respuesta el mayor de los 20 números",
+        "$80$": "Llega a 2n = 80 y da 80 como respuesta"
+      },
+      "solucion": "Si el primero es $n$, la primera suma es $11n+55$ y la segunda, con $n+11$ hasta $n+19$, es $9n+135$. Igualando, $2n=80$ y $n=40$.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 2.º de Bachillerato, problema 24"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Para cada natural $n$, $a_n$ es el mayor entero menor o igual que $\\sqrt n$. ¿Cuánto vale $a_1-a_2+a_3-a_4+\\dots+a_{399}-a_{400}$?",
+      "options": [
+        "$-10$",
+        "$-20$",
+        "$0$",
+        "$10$"
+      ],
+      "correct_option": "$-10$",
+      "difficulty": 1650,
+      "distractores": {
+        "$-20$": "Cuenta todos los cuadrados perfectos hasta 400",
+        "$0$": "Cree que los términos se cancelan de a dos",
+        "$10$": "Encuentra los saltos pero con el signo cambiado"
+      },
+      "solucion": "Se agrupa de a dos: $a_{2m-1}-a_{2m}$. Es $0$ salvo cuando $2m$ es un cuadrado perfecto, porque ahí $a$ sube en $1$ y el par vale $-1$. Los cuadrados pares hasta $400$ son $4,16,\\dots,400$, es decir $(2k)^2$ con $k=1,\\dots,10$. La suma es $-10$.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 2.º de Bachillerato, problema 28"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "Si $x^2-6x+3=0$, ¿cuánto vale $x+\\frac3x$?",
+      "options": [
+        "$6$",
+        "$3$",
+        "$2$",
+        "$3+\\sqrt6$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1200,
+      "distractores": {
+        "$3$": "Divide la ecuación entre x pero olvida el coeficiente 6",
+        "$2$": "Divide 6 entre 3",
+        "$3+\\sqrt6$": "Resuelve la ecuación y suma mal las raíces"
+      },
+      "solucion": "Como $x\\ne0$, se divide la ecuación entre $x$: $x-6+\\frac3x=0$, así que $x+\\frac3x=6$ para las dos raíces.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 2.º de Bachillerato, problema 10"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "$a$, $b$ y $c$ son enteros. ¿Cuál de estos valores nunca puede ser igual a $(a-b)^2+(b-c)^2+(c-a)^2$?",
+      "options": [
+        "$10$",
+        "$14$",
+        "$6$",
+        "$2$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 1600,
+      "distractores": {
+        "$14$": "Cree que la suma de tres cuadrados nunca da 14",
+        "$6$": "Olvida el caso a − b = b − c = 1",
+        "$2$": "Cree que los tres cuadrados deben ser distintos de 0"
+      },
+      "solucion": "Con $u=a-b$ y $v=b-c$, la expresión es $u^2+v^2+(u+v)^2=2(u^2+uv+v^2)$. Hace falta $u^2+uv+v^2$ igual a $1$, $3$, $5$ o $7$. Se logra $1$ con $(1,0)$, $3$ con $(1,1)$ y $7$ con $(2,1)$, pero $5$ no: probando $|u|,|v|\\le2$ salen solo $0,1,3,4,7,12$. El valor imposible es $10$.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 2.º de Bachillerato, problema 14"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "El polinomio $3x^3+ax^2+bx+20$ tiene coeficientes enteros $a$ y $b$. ¿Cuál de estos números no puede ser una raíz del polinomio?",
+      "options": [
+        "$\\frac34$",
+        "$\\frac{20}{3}$",
+        "$\\frac53$",
+        "$\\frac43$"
+      ],
+      "correct_option": "$\\frac34$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\frac{20}{3}$": "Cree que la raíz no puede ser mayor que el término independiente",
+        "$\\frac53$": "Cree que el numerador debe dividir a 3",
+        "$\\frac43$": "Prueba solo con a = b = 0"
+      },
+      "solucion": "Por el teorema de las raíces racionales, una raíz $\\frac pq$ en forma irreducible tiene $p\\mid20$ y $q\\mid3$. $\\frac34$ tiene denominador $4$, que no divide a $3$. Las otras sí pueden ser raíces eligiendo $a$ y $b$; por ejemplo, $\\frac43$ lo es con $a=-1$, $b=-19$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 2.º de Bachillerato, problema 16"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "¿Cuál es el valor de $\\dfrac{1013^2+2026^2+3039^2}{2026}$?",
+      "options": [
+        "$7\\,091$",
+        "$14\\,182$",
+        "$3\\,039$",
+        "$6\\,078$"
+      ],
+      "correct_option": "$7\\,091$",
+      "difficulty": 1150,
+      "distractores": {
+        "$14\\,182$": "Simplifica 1013² entre 1013 y olvida el 2 del denominador",
+        "$3\\,039$": "Cree que la fracción da el número más grande",
+        "$6\\,078$": "Suma los tres números sin elevarlos al cuadrado ni dividir"
+      },
+      "solucion": "$2026=2\\cdot1013$ y $3039=3\\cdot1013$. El numerador es $1013^2(1+4+9)=14\\cdot1013^2$, y dividido entre $2\\cdot1013$ da $7\\cdot1013=7\\,091$.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 2.º de Bachillerato, problema 6"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "¿Cuánto vale $2027+2027+(2027-2027)+2027\\cdot2027+2027:2027$?",
+      "options": [
+        "$2028^2$",
+        "$2027^2$",
+        "$2027^2+2$",
+        "$2\\cdot2027^2$"
+      ],
+      "correct_option": "$2028^2$",
+      "difficulty": 1150,
+      "distractores": {
+        "$2027^2$": "Olvida los sumandos distintos del producto",
+        "$2027^2+2$": "Cree que 2027 : 2027 vale 0 y 2027 + 2027 vale 2",
+        "$2\\cdot2027^2$": "Suma el producto dos veces"
+      },
+      "solucion": "Los sumandos valen $2027+2027=2\\cdot2027$, $2027-2027=0$, $2027\\cdot2027=2027^2$ y $2027:2027=1$. La suma es $2027^2+2\\cdot2027+1$, que es el desarrollo de $(2027+1)^2=2028^2$.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 2.º de Bachillerato, problema 11"
+    }
+  ]
+}
