@@ -302,7 +302,8 @@ export interface RouteStep {
   item_count: number;
   answers: number;
   correct: number;
-  state: "completed" | "current" | "available";
+  /** Spec 008 FR-117: `blocked` until the step before it in its unit is done. */
+  state: "completed" | "current" | "available" | "blocked";
   ficha?: FichaRef | null;
   lesson?: FichaRef | null;
 }

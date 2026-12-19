@@ -7,7 +7,10 @@ without a rating (delivery LE). `parse_route` reads the document; `route_steps` 
 its state from the student's answers. Pure: `api/ruta.py` reads the file.
 
 What reaches the student never carries a map id (`T10.F2`) nor a DBA note: the objective is
-cleaned (FR-094), and the walk is free — a step's prerequisites are advice, never a lock.
+cleaned (FR-094). A step is open when it is the first of its unit or the step before it in the
+unit is done; any other step not done is locked (delivery EU, FR-117: the owner's decision of
+2026-12-18). Each unit opens on its own, so a class working on unit 3 is never held by unit 1, and
+a step done before the lock existed stays done. A step's prerequisites stay advice.
 """
 
 from __future__ import annotations
@@ -197,8 +200,10 @@ def route_steps(
 
     `live` counts the course's live items per (topic, subtopic); `answers` the student's valid
     (answers, right) per (topic, subtopic); `lessons` the entry lessons that exist, id →
-    (topic, title); `read_lessons` those the student marked read (FR-097). A subtopic step needs live items; a lesson needs live items of its topic. The first
-    step not done is `current`; nothing is locked. A preview shows every step `available`.
+    (topic, title); `read_lessons` those the student marked read (FR-097). A subtopic step needs
+    live items; a lesson needs live items of its topic. A step not done is `blocked` unless it is
+    the first shown of its unit or the step shown before it in its unit is done (FR-117); the first
+    step not done is `current`, and it is never blocked. A preview shows every step `available`.
     """
     topics_live = {topic for (topic, _sub), n in live.items() if n > 0}
     shown: list[tuple[Step, str]] = []  # (step, topic)
@@ -224,6 +229,11 @@ def route_steps(
             done.append(step.id in read_lessons)
 
     current = None if preview else next((i for i, d in enumerate(done) if not d), None)
+    # FR-117: within a unit, a step opens when the one before it is done.
+    is_open = [
+        preview or i == 0 or shown[i - 1][0].unit != step.unit or done[i - 1]
+        for i, (step, _topic) in enumerate(shown)
+    ]
     course = steps[0].course_id if steps else ""
     titles = {
         step.id: title_of(step, lessons)
@@ -248,7 +258,11 @@ def route_steps(
                 "item_count": 0 if step.kind == "lesson" else live.get((topic, step.subtopic), 0),
                 "answers": n,
                 "correct": right,
-                "state": ("completed" if done[i] else "current" if i == current else "available"),
+                "state": (
+                    "completed"
+                    if done[i]
+                    else "current" if i == current else "available" if is_open[i] else "blocked"
+                ),
             }
         )
     return rows

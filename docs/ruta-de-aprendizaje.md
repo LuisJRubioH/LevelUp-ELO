@@ -57,6 +57,12 @@ El desbloqueo es **secuencial estricto** salvo una excepción deliberada: los
 complejos (`PREALG-N1-B09`) son un callejón opcional y nunca son «el siguiente
 paso» (`test_the_optional_complex_detour_is_never_the_next_step`).
 
+**La ruta de 10.° y 11.°** no son nodos: son los pasos del mapa de contenido (spec 008 RM,
+`src/domain/bank/ruta_10_11.py`). Desde el 2026-12-18 (delivery EU, FR-117) se bloquean como en
+8.°, pero **por unidad**: el primer paso de cada unidad está abierto y los demás se abren al
+completar el anterior; un paso ya completado sigue completado. El cartel de cada unidad abre su
+escena (`UnitScene.tsx`), con el dibujo de cada paso según `sceneImages.ts`.
+
 ---
 
 ## 3 · Los siete mundos

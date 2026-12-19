@@ -45,7 +45,11 @@ from api.ai_target import (
     require_enrolled_in_item,
 )
 from api.dependencies import (
-    CurrentUser, RepoDep, create_procedure_review_token, decode_token, require_role,
+    CurrentUser,
+    RepoDep,
+    create_procedure_review_token,
+    decode_token,
+    require_role,
 )
 from api.exam_submission import (
     course_name_for,
@@ -185,8 +189,7 @@ def _path_access(repo, user: dict, course_id: str) -> bool:
     if user["role"] == "admin":
         return True
     if user["role"] == "teacher" and any(
-        group.get("course_id") == course_id
-        for group in repo.get_groups_by_teacher(user["user_id"])
+        group.get("course_id") == course_id for group in repo.get_groups_by_teacher(user["user_id"])
     ):
         return True
     raise HTTPException(
@@ -197,6 +200,27 @@ def _path_access(repo, user: dict, course_id: str) -> bool:
 def _refuse_preview(preview: bool) -> None:
     if preview:
         raise HTTPException(status_code=status.HTTP_403_FORBIDDEN, detail=_PREVIEW_REFUSED)
+
+
+_STEP_LOCKED = "Este paso se abre cuando completes el anterior de la unidad."
+
+
+def _refuse_locked_step(
+    repo, user_id: int, course_id: str, *, step_id: str = "", topic: str = "", subtopic: str = ""
+) -> None:
+    """Spec 008 FR-118: 403 when a student asks for a step of the 10.° and 11.° route that is
+    still locked (FR-117) — an entry lesson by id, or a subtopic by (topic, subtopic). A course
+    without a route, or a step it does not show, is not refused here."""
+    if not route_of(course_id):
+        return
+    for row in _course_route(repo, user_id, course_id):
+        hit = (
+            row.step_id == step_id
+            if step_id
+            else row.kind == "subtopic" and row.topic == topic and row.subtopic == subtopic
+        )
+        if hit and row.state == "blocked":
+            raise HTTPException(status_code=status.HTTP_403_FORBIDDEN, detail=_STEP_LOCKED)
 
 
 # ── Preguntas ──────────────────────────────────────────────────────────────────
@@ -212,6 +236,10 @@ def next_question(
     """Selecciona la siguiente pregunta adaptativa (ZDP) para el estudiante."""
     service = _make_service(repo)
     _require_enrolment(service, user["user_id"], body.course_id)
+    if body.subtopic:  # spec 008 FR-118: a locked step of the route is not practised
+        _refuse_locked_step(
+            repo, user["user_id"], body.course_id, topic=body.topic or "", subtopic=body.subtopic
+        )
     # Spec 005 FR-031, FR-032: asking for another item abandons the open KatIA conversations
     # (their text goes in the same transaction); the 24-hour sweep runs here too.
     closed = repo.close_katia_conversations(user["user_id"], close_outcome("other_item"))
@@ -291,26 +319,30 @@ def ficha_detail(course_id: str, ficha_id: str, user: CurrentUser, repo: RepoDep
 def lesson_detail(course_id: str, lesson_id: str, user: CurrentUser, repo: RepoDep):
     """Spec 008 FR-092: an entry lesson without a rating, to whoever may open the course's map;
     404 when the course has no live item of the lesson's topic. Reading it stores nothing; the
-    student marks it read with FR-097."""
-    _path_access(repo, user, course_id)
+    student marks it read with FR-097. A student's locked step is 403 (FR-118)."""
+    preview = _path_access(repo, user, course_id)
     lesson = lessons().get(lesson_id)
     if lesson is None or not any(
         it.get("topic") == lesson.topic for it in repo.get_items_from_db(course_id=course_id)
     ):
         raise HTTPException(status_code=404, detail="Lección no encontrada")
+    if not preview:
+        _refuse_locked_step(repo, user["user_id"], course_id, step_id=lesson_id)
     return LessonResponse(course_id=course_id, **lesson.public())
 
 
 @router.post("/lecciones/{course_id}/{lesson_id}/leida", status_code=status.HTTP_204_NO_CONTENT)
 def lesson_read(course_id: str, lesson_id: str, user: CurrentUser, repo: RepoDep):
     """Spec 008 FR-097: the student finished reading an entry lesson — its step of the route is
-    done. Idempotent; never touches a rating. A teacher's or admin's preview stores nothing."""
+    done. Idempotent; never touches a rating. A teacher's or admin's preview stores nothing; a
+    locked step is 403 (FR-118)."""
     _refuse_preview(_path_access(repo, user, course_id))
     lesson = lessons().get(lesson_id)
     if lesson is None or not any(
         it.get("topic") == lesson.topic for it in repo.get_items_from_db(course_id=course_id)
     ):
         raise HTTPException(status_code=404, detail="Lección no encontrada")
+    _refuse_locked_step(repo, user["user_id"], course_id, step_id=lesson_id)
     repo.record_lesson_event(user["user_id"], course_id, lesson_id, "node_completed")
 
 
@@ -421,11 +453,25 @@ def stats(user: CurrentUser, repo: RepoDep):
     view = _make_service(repo).ratings.ratings_view(user["user_id"])
     courses = [
         CourseRatingView(
-            **{k: c[k] for k in ("course_id", "course_name", "rating", "display_rating",
-                                 "rank_label", "current_context")},
+            **{
+                k: c[k]
+                for k in (
+                    "course_id",
+                    "course_name",
+                    "rating",
+                    "display_rating",
+                    "rank_label",
+                    "current_context",
+                )
+            },
             topics=[
-                TopicELO(topic=t["topic"], rating=t["elo"], rd=t["rd"],
-                         approximate=t["approximate"], origin=t["origin"])
+                TopicELO(
+                    topic=t["topic"],
+                    rating=t["elo"],
+                    rd=t["rd"],
+                    approximate=t["approximate"],
+                    origin=t["origin"],
+                )
                 for t in c["topics"]
             ],
         )
@@ -526,7 +572,8 @@ def change_display_name(body: DisplayNameRequest, user: CurrentUser, repo: RepoD
     (FR-020); the change is recorded. No display name is decided for teachers."""
     if user["role"] != "student":
         raise HTTPException(
-            status_code=status.HTTP_403_FORBIDDEN, detail="Solo los estudiantes tienen nombre visible."
+            status_code=status.HTTP_403_FORBIDDEN,
+            detail="Solo los estudiantes tienen nombre visible.",
         )
     ok, message = repo.set_display_name(user["user_id"], user["user_id"], body.display_name)
     if not ok:
@@ -1078,8 +1125,10 @@ def _attempt_state(repo, user_id: int, template_id: int, course_id: str) -> dict
             "attempts_left": attempts_left(rules["max_attempts"], used),
         }
     running = latest if latest is not None and _seconds_left(latest["expires_at"]) > 0 else None
-    if latest is not None and running is None and (
-        _seconds_left(latest["expires_at"]) + EXAM_SUBMIT_GRACE_SECONDS > 0
+    if (
+        latest is not None
+        and running is None
+        and (_seconds_left(latest["expires_at"]) + EXAM_SUBMIT_GRACE_SECONDS > 0)
     ):
         # Its time is over for the student but its stored deadline, which adds the submission
         # grace, is not: the repository does not count it yet, the attempt is used all the same.
@@ -1255,9 +1304,7 @@ def exam_save_open_answer(body: ExamSavedOpenRequest, user: CurrentUser, repo: R
     run = _session_taking_answers(repo, user["user_id"], body.session_id)
     questions = _session_open_questions(repo, run["template_id"], run.get("open_question_ids"))
     if not any(q["id"] == body.question_id and q["kind"] == SHORT for q in questions):
-        raise HTTPException(
-            status_code=400, detail="Esa pregunta no recibe una respuesta escrita."
-        )
+        raise HTTPException(status_code=400, detail="Esa pregunta no recibe una respuesta escrita.")
     repo.save_exam_open_text(body.session_id, body.question_id, body.text)
     return Response(status_code=status.HTTP_204_NO_CONTENT)
 
@@ -1502,9 +1549,7 @@ def exam_submit(
         )
 
     # Spec 006 FR-062: only the session's short questions take a typed answer.
-    questions = _session_open_questions(
-        repo, run["template_id"], run.get("open_question_ids")
-    )
+    questions = _session_open_questions(repo, run["template_id"], run.get("open_question_ids"))
     short_ids = {q["id"] for q in questions if q["kind"] == SHORT}
     typed = {}
     for answer in body.open_answers:
@@ -1546,9 +1591,7 @@ def exam_submit(
     return ExamSubmitResponse(**result)
 
 
-@router.post(
-    "/exam/open-photo", response_model=ExamOpenPhotoResponse, dependencies=_EXAM_STUDENTS
-)
+@router.post("/exam/open-photo", response_model=ExamOpenPhotoResponse, dependencies=_EXAM_STUDENTS)
 async def exam_open_photo(
     user: CurrentUser,
     repo: RepoDep,
@@ -1888,7 +1931,10 @@ def _lesson_with_progress(
             "preview": True,
         }
     store = lesson_course(course_id)
-    for node in (lesson, get_lesson(lesson["unlock_after"]) if lesson.get("unlock_after") else None):
+    for node in (
+        lesson,
+        get_lesson(lesson["unlock_after"]) if lesson.get("unlock_after") else None,
+    ):
         if node and completes_on_cards(node):
             _complete_hub_if_cards_opened(repo, user_id, store, node)
     state_of = _lesson_states(repo, user_id, store)
@@ -1914,9 +1960,7 @@ def _lesson_with_progress(
             state = (
                 "completed"
                 if machine_state == "completed"
-                else "current"
-                if previous_completed
-                else "blocked"
+                else "current" if previous_completed else "blocked"
             )
             machines.append({**machine, "state": state})
             previous_completed = machine_state == "completed"
@@ -1979,9 +2023,7 @@ def lesson_event(
         if gaps:
             raise HTTPException(status_code=409, detail=completion_refused(lesson, gaps))
     repo.record_lesson_event(user["user_id"], store, node_id, body.event)
-    return LessonDetailResponse(
-        **_lesson_with_progress(repo, user["user_id"], course_id, lesson)
-    )
+    return LessonDetailResponse(**_lesson_with_progress(repo, user["user_id"], course_id, lesson))
 
 
 @router.post(
@@ -2108,17 +2150,27 @@ def course_map(course_id: str, user: CurrentUser, repo: RepoDep):
         if subdivide and len(diffs) >= 3:
             diffs_sorted = sorted(diffs)
             third = max(1, len(diffs_sorted) // 3)
-            bands = [diffs_sorted[:third], diffs_sorted[third : 2 * third], diffs_sorted[2 * third :]]
+            bands = [
+                diffs_sorted[:third],
+                diffs_sorted[third : 2 * third],
+                diffs_sorted[2 * third :],
+            ]
             for bi, band in enumerate(bands):
                 if not band:
                     continue
-                raw.append({
-                    "topic": topic,
-                    "label": f"{topic} · {_LEVELS[bi]}",
-                    "elo": elo, "rd": rd, "item_count": len(band),
-                })
+                raw.append(
+                    {
+                        "topic": topic,
+                        "label": f"{topic} · {_LEVELS[bi]}",
+                        "elo": elo,
+                        "rd": rd,
+                        "item_count": len(band),
+                    }
+                )
         else:
-            raw.append({"topic": topic, "label": topic, "elo": elo, "rd": rd, "item_count": len(diffs)})
+            raw.append(
+                {"topic": topic, "label": topic, "elo": elo, "rd": rd, "item_count": len(diffs)}
+            )
 
     raw = raw[:30]  # tope de nodos para no saturar el mapa
     # Spec 008 FR-086: each topic's cards ride on its first node.
@@ -2150,9 +2202,7 @@ def course_map(course_id: str, user: CurrentUser, repo: RepoDep):
             state=(
                 "completed"
                 if _mastered(n["elo"])
-                else "current"
-                if i == current_idx
-                else "available"
+                else "current" if i == current_idx else "available"
             ),
             fichas=course_fichas.get(n["topic"], []) if first_of_topic[n["topic"]] == i else [],
         )
@@ -2223,4 +2273,3 @@ def _course_route(repo, user_id, course_id: str, items: list[dict] | None = None
             )
         )
     return out
-

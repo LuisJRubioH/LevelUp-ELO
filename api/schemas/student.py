@@ -8,7 +8,6 @@ from typing import Literal
 
 from pydantic import BaseModel, Field
 
-
 # ── Preguntas ─────────────────────────────────────────────────────────────────
 
 
@@ -494,7 +493,7 @@ class RouteStep(BaseModel):
     item_count: int = 0
     answers: int = 0
     correct: int = 0
-    state: str  # completed | current | available
+    state: str  # completed | current | available | blocked (spec 008 FR-117)
     ficha: FichaRef | None = None  # a subtopic's card
     lesson: FichaRef | None = None  # a lesson step's lesson
 
@@ -513,9 +512,7 @@ class CourseMapResponse(BaseModel):
 class LessonEventRequest(BaseModel):
     event: str = Field(
         ...,
-        description=(
-            "node_viewed | objectives_viewed | math_convention_viewed | node_completed"
-        ),
+        description=("node_viewed | objectives_viewed | math_convention_viewed | node_completed"),
     )
 
 

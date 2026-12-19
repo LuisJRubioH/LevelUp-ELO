@@ -136,6 +136,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **EE** | Every topic of the two statistics courses opens with an entry lesson too (owner, 2026-12-11, through the coordinator: the statistics lessons, as EN wrote 10.° and 11.°'s): eight lessons in LE's format — E10.M0, C0, D0, P0 and E11.E0, T0, P0, R0 — each an «Apartado» row of `MAPA_ESTADISTICA_10_11.md` § 3 right before its topic's first subtopic; FR-102 extended to both courses; text and one test only, no code change | closed |
 | **LI** | Every entry lesson of 10.° and 11.° (map and statistics) carries a slot for KatIA's picture at its head (owner, 2026-12-11: «¿dejaste los espacios para las imágenes de KatIA?»): a lesson may hold a picture line, read as an image block; the API leaves out a picture whose WebP is not in `frontend/public/` yet; nine new prompts for the map's new lessons, the statistics lessons reuse their unit's image | closed |
 | **SO** | Geometría Semillero 10.° and 11.° carry the oblique triangles and the conics (owner, 2026-12-13: «agrega las preguntas al semillero y al grado»; the grade course and both olympiads already had them): every unreserved item of «Triángulos oblicuángulos» and «Geometría analítica y cónicas» of `trigonometria` copied under `SEM<g>-<source id>` by the Semillero generator, the source keeping its own; Olimpiada 10.° and 11.° skip these copies, since they already copy the source | closed |
+| **EU** | Each unit of the 10.° and 11.° route opens as the student walks it, as 8.°'s scenes do (owner, 2026-12-18: «se bloquean como en 8.°»): within a unit a step opens when the one before it is done, the first step of every unit is open, a step done before stays done; the API refuses a locked step; the unit's banner opens its scene, one card per step with its picture (the entry lesson's KatIA, the subtopic's drawing of encargos 15–16), a locked card grey with a lock | closed |
 
 ## Clarifications
 
@@ -896,7 +897,8 @@ open its map, answer items of one subtopic and open it again.
 1. **US21-AS1** — **Given** a course with the 10.° or 11.° route, **When** an enrolled student
    opens its map, **Then** the route lists, in the map's order and by unit, the subtopics the
    course has live items of and the entry lessons of its topics, with no map id; the first step
-   not done is the current one and none is locked.
+   not done is the current one and the others are open or locked as FR-117 says (amended by
+   delivery EU; before it, none was locked).
 2. **US21-AS2** — **Given** a subtopic of that route, **When** the student has 5 valid answers of
    it with at least 70 % right, **Then** its step is done; fewer answers leave it as it was, and
    answers never complete an entry lesson.
@@ -946,6 +948,28 @@ subtopic, their demand tags and difficulty; check each subtopic's ficha.
    subtopics has one ficha whose error is in the catalogue.
 3. **US23-AS3** — **Given** a student of either course, **When** they open the course map,
    **Then** the trail walks the statistics map's subtopics in its order.
+
+### User Story 24 - A scene per unit that opens as the student walks (Priority: P1) — EU
+
+**Why this priority**: the owner (2026-12-18) asked whether the 10.° and 11.° maps had copied 8.°'s
+main scene, where every stop has its own picture and opens as the student advances; they had not.
+She chose that the stops lock as in 8.°.
+
+**Independent Test**: a course with the 11.° route and live items of steps of two units; open its
+map, answer items of one step, open a unit's banner.
+
+**Acceptance Scenarios**:
+
+1. **US24-AS1** — **Given** a course with the route, **When** the student taps a unit's banner,
+   **Then** the unit's scene lists its steps in the route's order, each card with its picture when
+   it has one, a locked card grey with a lock and the step that opens it, and an open card opens
+   what its trail node opens.
+2. **US24-AS2** — **Given** the steps of a unit, **When** the student completes one, **Then** the
+   next step of that unit opens; the first step of every unit is open from the start, whatever the
+   units before it, and a step done before the lock stays done.
+3. **US24-AS3** — **Given** a locked step, **When** the student asks for practice of its subtopic,
+   opens its entry lesson or marks it read, **Then** the request is refused (403) and nothing is
+   stored; a teacher's or admin's preview opens every step.
 
 ### Edge Cases
 
@@ -1292,7 +1316,8 @@ subtopic, their demand tags and difficulty; check each subtopic's ficha.
   route: per step, its kind, unit, topic, subtopic (empty for a lesson), title, objective without
   DBA notes or map ids, the titles of its prerequisite steps, the student's valid answers and
   right answers of it, its card or its lesson, and its state — `completed`, `current` (the first
-  step not completed) or `available`; never `blocked`. A subtopic step is completed with at least
+  step not completed) or `available`, or `blocked` as FR-117 says (amended by delivery EU; before
+  it, never `blocked`). A subtopic step is completed with at least
   5 valid answers and at least 70 % right; a lesson step when the student marked it read (FR-097). Only
   subtopics with live items and lessons of topics with live items are steps. A teacher's or
   admin's preview carries the route with every step available. Any other course carries no route.
@@ -1410,6 +1435,24 @@ subtopic, their demand tags and difficulty; check each subtopic's ficha.
   same name) may also go in any section; the screen draws it smooth and no wider than 440 px.
 - **FR-112** [CHANGE]: The API shall leave out of a lesson every image block whose file is not in
   `frontend/public/`.
+- **FR-117** [CHANGE]: A step of the route (FR-094) that is not completed shall be `blocked` unless
+  it is the first step the course shows of its unit or the step shown before it in its unit is
+  completed; the first step not completed stays `current`. A completed step stays completed. A
+  preview carries every step available.
+- **FR-118** [CHANGE]: For a student, `POST /api/student/next-question` with the subtopic of a
+  `blocked` step, and `GET` or `POST …/leida` of `/api/student/lecciones/{course_id}/{lesson_id}`
+  of a `blocked` lesson step, shall answer 403 before serving or storing anything. A course
+  without a route, a teacher and an admin are not refused by it.
+- **FR-119** [CHANGE]: On the map screen a `blocked` step's node shall show a lock and not open;
+  each unit's banner shall open the unit's scene: its steps in the route's order, a card each
+  with its title, its state and, when it has one, its picture — grey with a lock and the title of
+  the step before it when `blocked` — and an open card opens what its node opens. The route's note
+  says that a step opens when the one before it is done.
+- **FR-120** [CHANGE]: A step's picture in its scene shall be named by its map id in
+  `frontend/src/pages/Student/sceneImages.ts`: an entry lesson's KatIA picture (the one its lesson
+  opens with), a subtopic's drawing of the builder's encargos 15 and 16 under
+  `frontend/public/leccion/escenas-10-11/`. A step without one shows its card without a picture;
+  every name the file holds is a served picture (AGENTS.md D6).
 
 ### Key Entities
 
@@ -1464,6 +1507,7 @@ Decided by the owner on 2026-10-20 (second round); see § Clarifications.
 | N2 | What «audited» means for the recalibration script | An additive table of difficulty changes on both engines, not a log file, so the record survives deploys (FR-032). |
 | N3 | Un-retiring an item | Allowed by removing the mark; the manifest keeps it pinned to its course and topic (FR-033). |
 | B19 | Topics too fine | The coarse topic carries the rating; the fine label becomes `subtopic`, for study reports (FR-040 … FR-043). Migration of stored fine-topic ratings: to confirm in the plan. |
+| EU1 | Locks on the 10.° and 11.° route | Owner, 2026-12-18, chose «se bloquean como en 8.°» over steps that only light up. The planner's rules, sent to her the same day: the lock is within each unit, the first step of every unit is open (the units are the school's terms), and a step done before stays done (FR-117). |
 
 ## Out of Scope *(mandatory)*
 
@@ -1627,6 +1671,13 @@ closes their delivery.
 | FR-110 | ES | `tests/unit/scripts/test_spec008_es_bank.py::test_spec008_es_no_subtopic_is_mostly_routine` |
 | FR-111 | LI | `tests/unit/domain/test_spec008_le_lecciones.py::test_spec008_li_a_picture_line_is_an_image_block`<br>`tests/unit/domain/test_spec008_le_lecciones.py::test_spec008_li_every_lesson_opens_with_a_prompted_picture` |
 | FR-112 | LI | `tests/unit/domain/test_spec008_le_lecciones.py::test_spec008_li_a_picture_not_drawn_yet_is_left_out` |
+| FR-117 | EU | `tests/unit/domain/test_spec008_rm_ruta.py::test_spec008_rm_step_states_follow_the_answers`<br>`tests/unit/domain/test_spec008_rm_ruta.py::test_spec008_eu_each_unit_opens_on_its_own_and_done_steps_stay_done`<br>`tests/integration/test_spec008_rm_ruta_api.py::test_spec008_rm_the_map_carries_the_route` |
+| FR-118 | EU | `tests/integration/test_spec008_rm_ruta_api.py::test_spec008_eu_a_locked_step_is_refused` |
+| FR-119 | EU | `frontend/e2e/route-map.spec.ts › el cartel abre la escena de la unidad y un paso bloqueado no se abre (spec 008 FR-117, FR-119)` |
+| FR-120 | EU | `tests/unit/test_served_images.py::test_every_picture_the_code_names_exists`<br>`frontend/e2e/route-map.spec.ts › el cartel abre la escena de la unidad y un paso bloqueado no se abre (spec 008 FR-117, FR-119)` |
+| US24-AS1 | EU | `frontend/e2e/route-map.spec.ts › el cartel abre la escena de la unidad y un paso bloqueado no se abre (spec 008 FR-117, FR-119)` |
+| US24-AS2 | EU | `tests/unit/domain/test_spec008_rm_ruta.py::test_spec008_eu_each_unit_opens_on_its_own_and_done_steps_stay_done`<br>`tests/integration/test_spec008_rm_ruta_api.py::test_spec008_rm_answers_complete_a_step` |
+| US24-AS3 | EU | `tests/integration/test_spec008_rm_ruta_api.py::test_spec008_eu_a_locked_step_is_refused` |
 | US23-AS3 | ES | `tests/unit/domain/test_spec008_es_ruta.py::test_spec008_es_every_statistics_step_is_shown_with_the_real_bank` |
 | FR-098 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_a_question_off_the_lists_or_the_template_is_refused` |
 | FR-099 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_hand_items_first_then_the_new_questions`<br>`tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_a_published_question_never_leaves_the_bank`<br>`tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_the_committed_banks_are_the_generators_output` |

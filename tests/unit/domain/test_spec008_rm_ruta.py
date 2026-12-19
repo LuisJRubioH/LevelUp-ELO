@@ -137,7 +137,8 @@ def _live(steps, *subtopics):
 def test_spec008_rm_step_states_follow_the_answers():
     """FR-094, FR-097: only steps with live items show; a subtopic is done with 5 answers and 70 %
     right; a lesson only once marked read, never by answers of a later step; the first step not
-    done is current; none blocked."""
+    done is current. FR-117 (delivery EU): a step not done is blocked until the one before it in
+    its unit is done; a preview opens every step."""
     steps = _steps()
     live = _live(steps, "sistemas numéricos", "intervalos", "valor absoluto")
     lessons = {"C11.R0": ("Números reales y desigualdades", "Repaso de expresiones")}
@@ -145,17 +146,17 @@ def test_spec008_rm_step_states_follow_the_answers():
 
     fresh = route_steps(steps, live=live, answers={}, lessons=lessons)
     assert [r["kind"] for r in fresh] == ["lesson", "subtopic", "subtopic", "subtopic"]
-    assert [r["state"] for r in fresh] == ["current", "available", "available", "available"]
+    assert [r["state"] for r in fresh] == ["current", "blocked", "blocked", "blocked"]
     assert (
         fresh[0]["title"] == "Repaso de expresiones" and fresh[1]["title"] == "Sistemas numéricos"
     )
 
     answers = {(topic, "sistemas numéricos"): (DONE_ANSWERS, 4)}
     walked = route_steps(steps, live=live, answers=answers, lessons=lessons)
-    assert [r["state"] for r in walked] == ["current", "completed", "available", "available"]
+    assert [r["state"] for r in walked] == ["current", "completed", "available", "blocked"]
     assert walked[1]["answers"] == DONE_ANSWERS and walked[1]["correct"] == 4
     read = route_steps(steps, live=live, answers=answers, lessons=lessons, read_lessons={"C11.R0"})
-    assert [r["state"] for r in read] == ["completed", "completed", "current", "available"]
+    assert [r["state"] for r in read] == ["completed", "completed", "current", "blocked"]
 
     weak = {(topic, "sistemas numéricos"): (DONE_ANSWERS, 3)}  # 60 %: not yet
     assert [
@@ -166,8 +167,8 @@ def test_spec008_rm_step_states_follow_the_answers():
     ] == [
         "completed",
         "current",
-        "available",
-        "available",
+        "blocked",
+        "blocked",
     ]
     preview = route_steps(steps, live=live, answers=answers, lessons=lessons, preview=True)
     assert {r["state"] for r in preview} == {"available"}
@@ -206,3 +207,26 @@ def test_spec008_rm_the_student_never_receives_an_internal_code():
         "Clasificación y propiedades",
         "Gráficas y transformaciones (10.°)",
     ]
+
+
+def test_spec008_eu_each_unit_opens_on_its_own_and_done_steps_stay_done():
+    """FR-117, US24-AS2: the first step of every unit is open, whatever the units before it; a
+    step done while the one before it was not (before the lock) stays done and opens the next."""
+    steps = routes()[PRECALCULO]  # the committed map: four units
+    live = _live(steps, "sistemas numéricos", "intervalos", "valor absoluto", "continuidad")
+    lessons = {
+        "C11.R0": ("Números reales y desigualdades", "Repaso de expresiones"),
+        "C11.L0": ("Límites y continuidad", "Exploración de lo infinitesimal"),
+    }
+    topic = "Números reales y desigualdades"
+    rows = route_steps(steps, live=live, answers={}, lessons=lessons)
+    by_id = {r["step_id"]: r["state"] for r in rows}
+    assert by_id["C11.R0"] == "current" and by_id["C11.L0"] == "available"
+    assert by_id["C11.L5"] == "blocked"
+
+    # «intervalos» was done before the lock, with the lesson and «sistemas» still open
+    answers = {(topic, "intervalos"): (DONE_ANSWERS, DONE_ANSWERS)}
+    rows = route_steps(steps, live=live, answers=answers, lessons=lessons)
+    by_id = {r["step_id"]: r["state"] for r in rows}
+    assert by_id["C11.R2"] == "completed"
+    assert by_id["C11.R1"] == "blocked" and by_id["C11.R3"] == "available"
