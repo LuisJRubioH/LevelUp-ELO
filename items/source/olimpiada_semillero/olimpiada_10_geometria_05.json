@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Dentro de un rectángulo de $18$ m por $8$ m hay un cuadrado cuya área es la cuarta parte del área del rectángulo. ¿Cuánto mide el lado del cuadrado?",
+      "options": [
+        "$6$ m",
+        "$36$ m",
+        "$\\frac{13}2$ m",
+        "$4{,}5$ m"
+      ],
+      "correct_option": "$6$ m",
+      "difficulty": 1050,
+      "distractores": {
+        "$36$ m": "Da el área del cuadrado",
+        "$\\frac{13}2$ m": "Divide el semiperímetro entre 2",
+        "$4{,}5$ m": "Divide el lado mayor entre 4"
+      },
+      "solucion": "El rectángulo tiene área $18\\cdot8=144$ m$^2$. El cuadrado tiene $\\frac{144}4=36$ m$^2$, así que su lado mide $6$ m.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 4.º de ESO, problema 9"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Un recipiente con forma de prisma de base cuadrada de $8$ cm de lado tiene agua hasta una altura de $h$ cm. Se echa dentro un cubo macizo de $4$ cm de arista. ¿Cuál es el menor valor de $h$ para que el cubo quede completamente cubierto de agua?",
+      "options": [
+        "$3$",
+        "$4$",
+        "$1$",
+        "$2$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1400,
+      "distractores": {
+        "$4$": "Exige que el agua ya cubra el cubo antes de echarlo",
+        "$1$": "Da solo lo que sube el agua",
+        "$2$": "Calcula la subida con la mitad del cubo"
+      },
+      "solucion": "El cubo ocupa $64$ cm$^3$, que sobre una base de $64$ cm$^2$ hacen subir el agua $1$ cm. El cubo queda cubierto si la nueva altura $h+1$ llega a $4$, o sea $h\\ge3$.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 1.º de Bachillerato, problema 14"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Un triángulo tiene lados de $5$, $5$ y $6$. ¿Cuánto mide el radio de la circunferencia inscrita en él?",
+      "options": [
+        "$\\frac32$",
+        "$3$",
+        "$\\frac{25}8$",
+        "$4$"
+      ],
+      "correct_option": "$\\frac32$",
+      "difficulty": 1400,
+      "distractores": {
+        "$3$": "Divide el área entre el semiperímetro dos veces",
+        "$\\frac{25}8$": "Da el radio de la circunferencia circunscrita",
+        "$4$": "Da la altura del triángulo"
+      },
+      "solucion": "La altura sobre el lado $6$ mide $\\sqrt{25-9}=4$, así que el área es $12$. Como el área es igual al radio inscrito por el semiperímetro, $12=r\\cdot8$ y $r=\\frac32$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Los vértices del cuadrado $ABCD$ están en tres rectas paralelas: $D$ en la de arriba, $A$ y $C$ en la del medio y $B$ en la de abajo. El cuadrado tiene área $72$. ¿Cuál es la distancia entre la recta de arriba y la del medio?",
+      "options": [
+        "$6$",
+        "$12$",
+        "$6\\sqrt2$",
+        "$3\\sqrt2$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1400,
+      "distractores": {
+        "$12$": "Da la diagonal completa",
+        "$6\\sqrt2$": "Da el lado del cuadrado",
+        "$3\\sqrt2$": "Da la mitad del lado"
+      },
+      "solucion": "Como $A$ y $C$ están en la recta del medio, la diagonal $AC$ está sobre ella, y $D$ está a una distancia igual a la mitad de la otra diagonal. El cuadrado de área $72$ tiene diagonal $\\sqrt{2\\cdot72}=12$, así que la distancia es $6$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 4.º de ESO, problema 19"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "¿Cuál es el perímetro de un rombo cuyas diagonales miden $10$ y $24$?",
+      "options": [
+        "$52$",
+        "$68$",
+        "$120$",
+        "$26$"
+      ],
+      "correct_option": "$52$",
+      "difficulty": 1150,
+      "distractores": {
+        "$68$": "Suma el doble de cada diagonal",
+        "$120$": "Da el área del rombo",
+        "$26$": "Da la mitad del perímetro"
+      },
+      "solucion": "Las diagonales de un rombo se cortan perpendicularmente en sus puntos medios. Cada lado es la hipotenusa de un triángulo de catetos $5$ y $12$: mide $13$. El perímetro es $4\\cdot13=52$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Dos puntos marcados en un disco que gira están a distinta distancia del centro: uno está $4$ cm más lejos que el otro y va $3$ veces más rápido. ¿A qué distancia del centro está el punto más lejano?",
+      "options": [
+        "$6$ cm",
+        "$2$ cm",
+        "$12$ cm",
+        "$8$ cm"
+      ],
+      "correct_option": "$6$ cm",
+      "difficulty": 1250,
+      "distractores": {
+        "$2$ cm": "Da la distancia del punto más cercano",
+        "$12$ cm": "Multiplica 4 por 3",
+        "$8$ cm": "Duplica la diferencia de distancias"
+      },
+      "solucion": "Los dos dan una vuelta en el mismo tiempo, así que su rapidez es proporcional a su distancia al centro. Si el cercano está a $r$, el lejano está a $3r=r+4$, o sea $r=2$ y el lejano a $6$ cm.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 1.º de Bachillerato, problema 22"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Las áreas de dos círculos están en razón $9:16$. Si el radio del menor mide $6$, ¿cuánto mide el radio del mayor?",
+      "options": [
+        "$8$",
+        "$\\frac{32}3$",
+        "$\\frac92$",
+        "$13$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 1150,
+      "distractores": {
+        "$\\frac{32}3$": "Usa la razón de áreas para los radios",
+        "$\\frac92$": "Invierte la razón de radios",
+        "$13$": "Suma la diferencia de las razones"
+      },
+      "solucion": "La razón de los radios es la raíz de la razón de áreas: $\\frac34$. Entonces el radio mayor es $6\\cdot\\frac43=8$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "En un mapa a escala $1:25\\,000$, la distancia entre dos pueblos es $18$ cm. Caminando a $5$ km/h, ¿cuánto se tarda en ir de uno a otro?",
+      "options": [
+        "$54$ minutos",
+        "$90$ minutos",
+        "$45$ minutos",
+        "$36$ minutos"
+      ],
+      "correct_option": "$54$ minutos",
+      "difficulty": 1250,
+      "distractores": {
+        "$90$ minutos": "Usa una escala de 1 a 50000",
+        "$45$ minutos": "Usa una velocidad de 6 km/h",
+        "$36$ minutos": "Toma la distancia real como 3 km"
+      },
+      "solucion": "La distancia real es $18\\cdot25\\,000=450\\,000$ cm, o sea $4{,}5$ km. A $5$ km/h se tarda $\\frac{4{,}5}5=0{,}9$ h, que son $54$ minutos.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 4.º de ESO, problema 7"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Un rectángulo de $12$ por $5$ es semejante a otro rectángulo cuya diagonal mide $39$. ¿Cuál es el perímetro del rectángulo grande?",
+      "options": [
+        "$102$",
+        "$34$",
+        "$78$",
+        "$306$"
+      ],
+      "correct_option": "$102$",
+      "difficulty": 1300,
+      "distractores": {
+        "$34$": "Da el perímetro del rectángulo pequeño",
+        "$78$": "Duplica la diagonal del grande",
+        "$306$": "Multiplica el perímetro por 9"
+      },
+      "solucion": "La diagonal del pequeño mide $\\sqrt{144+25}=13$, así que la razón de semejanza es $\\frac{39}{13}=3$. El perímetro del pequeño es $34$ y el del grande $3\\cdot34=102$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Un cono de $12$ cm de altura se corta con un plano paralelo a la base, a $4$ cm de la punta. ¿Qué fracción del volumen del cono original tiene el cono pequeño que se forma?",
+      "options": [
+        "$\\frac1{27}$",
+        "$\\frac13$",
+        "$\\frac19$",
+        "$\\frac{26}{27}$"
+      ],
+      "correct_option": "$\\frac1{27}$",
+      "difficulty": 1400,
+      "distractores": {
+        "$\\frac13$": "Usa la razón de alturas",
+        "$\\frac19$": "Usa la razón de áreas",
+        "$\\frac{26}{27}$": "Da la parte que queda abajo"
+      },
+      "solucion": "El cono pequeño es semejante al original con razón $\\frac4{12}=\\frac13$. Los volúmenes están en razón $\\left(\\frac13\\right)^3=\\frac1{27}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Los vértices de un polígono regular de $360$ lados se numeran del $1$ al $360$ en orden. Se trazan las diagonales que unen el vértice $190$ con el $10$ y con el $340$. ¿Qué ángulo forman?",
+      "options": [
+        "$15^\\circ$",
+        "$30^\\circ$",
+        "$150^\\circ$",
+        "$75^\\circ$"
+      ],
+      "correct_option": "$15^\\circ$",
+      "difficulty": 1450,
+      "distractores": {
+        "$30^\\circ$": "Da el ángulo central y no el inscrito",
+        "$150^\\circ$": "Mide el arco que contiene al vértice 190",
+        "$75^\\circ$": "Toma la mitad de 150 grados"
+      },
+      "solucion": "Los vértices están en una circunferencia y cada lado abarca un arco de $1^\\circ$. El ángulo en el vértice $190$ es inscrito y abarca el arco de $340$ a $10$ que no lo contiene: $30$ lados, o sea $30^\\circ$. El ángulo mide la mitad: $15^\\circ$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 1.º de Bachillerato, problema 20"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "$AD$ es un diámetro de una circunferencia y $AB$, $AC$ son cuerdas con $\\angle BAC=60^\\circ$. Si $E$ es el pie de la perpendicular desde $B$ a $AC$, $AB=20$ y $EC=6$, ¿cuánto mide la cuerda $BD$?",
+      "options": [
+        "$4\\sqrt3$",
+        "$2\\sqrt3$",
+        "$12$",
+        "$4\\sqrt{21}$"
+      ],
+      "correct_option": "$4\\sqrt3$",
+      "difficulty": 1500,
+      "distractores": {
+        "$2\\sqrt3$": "Usa EC igual a 3",
+        "$12$": "Toma BD igual al doble de EC",
+        "$4\\sqrt{21}$": "Da la longitud de la cuerda BC"
+      },
+      "solucion": "$AE=AB\\cos60^\\circ=10$ y $BE=10\\sqrt3$, así que $BC=\\sqrt{300+36}=4\\sqrt{21}$. Como $BC=AD\\operatorname{sen}60^\\circ$, el diámetro es $AD=8\\sqrt7$. El ángulo $ABD$ es recto, y $BD=\\sqrt{448-400}=4\\sqrt3$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 1.º de Bachillerato, problema 30"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Un hexágono regular está inscrito en una circunferencia de radio $6$. ¿Cuánto mide el arco entre dos vértices seguidos?",
+      "options": [
+        "$2\\pi$",
+        "$6$",
+        "$\\pi$",
+        "$12\\pi$"
+      ],
+      "correct_option": "$2\\pi$",
+      "difficulty": 1150,
+      "distractores": {
+        "$6$": "Da la longitud del lado del hexágono",
+        "$\\pi$": "Usa un ángulo central de 30 grados",
+        "$12\\pi$": "Da la circunferencia completa"
+      },
+      "solucion": "El ángulo central entre vértices seguidos es $\\frac{360^\\circ}6=60^\\circ$, una sexta parte de la circunferencia de longitud $12\\pi$. El arco mide $2\\pi$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "El cuadrilátero $ABCD$ está inscrito en una circunferencia y $AC$ es un diámetro. Si $AB=6$, $BC=8$ y $CD=6$, ¿cuál es el perímetro de $ABCD$?",
+      "options": [
+        "$28$",
+        "$30$",
+        "$20$",
+        "$26$"
+      ],
+      "correct_option": "$28$",
+      "difficulty": 1300,
+      "distractores": {
+        "$30$": "Suma también el diámetro",
+        "$20$": "Olvida el lado AD",
+        "$26$": "Toma AD igual a 6"
+      },
+      "solucion": "Los ángulos $B$ y $D$ abarcan el diámetro, así que son rectos. Entonces $AC=\\sqrt{36+64}=10$ y $AD=\\sqrt{100-36}=8$. El perímetro es $6+8+6+8=28$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "En una circunferencia de radio $10$, una cuerda corresponde a un ángulo central de $120^\\circ$. ¿Cuánto mide la cuerda?",
+      "options": [
+        "$10\\sqrt3$",
+        "$10$",
+        "$20$",
+        "$5\\sqrt3$"
+      ],
+      "correct_option": "$10\\sqrt3$",
+      "difficulty": 1300,
+      "distractores": {
+        "$10$": "Usa un ángulo central de 60 grados",
+        "$20$": "Da la longitud del diámetro",
+        "$5\\sqrt3$": "Da solo la mitad de la cuerda"
+      },
+      "solucion": "La perpendicular desde el centro parte la cuerda por la mitad y forma un ángulo de $60^\\circ$. Cada mitad mide $10\\operatorname{sen}60^\\circ=5\\sqrt3$, así que la cuerda mide $10\\sqrt3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Una carrera de $12$ km va en línea recta. Una liebre, $3$ veces más rápida que una tortuga, sale en dirección perpendicular a la pista; luego corre en línea recta hasta la meta y llega al mismo tiempo que la tortuga. ¿A qué distancia de la meta estaba cuando cambió de rumbo?",
+      "options": [
+        "$20$ km",
+        "$16$ km",
+        "$36$ km",
+        "$24$ km"
+      ],
+      "correct_option": "$20$ km",
+      "difficulty": 1450,
+      "distractores": {
+        "$16$ km": "Da lo que corrió en dirección equivocada",
+        "$36$ km": "Da el recorrido total de la liebre",
+        "$24$ km": "Toma el doble de la pista"
+      },
+      "solucion": "Mientras la tortuga corre $12$ km la liebre recorre $36$. Si corrió $x$ en perpendicular, luego hizo $\\sqrt{144+x^2}$, y $x+\\sqrt{144+x^2}=36$. Despejando, $144+x^2=(36-x)^2$, así que $x=16$ y el tramo final mide $20$ km.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 1.º de Bachillerato, problema 22"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "En un triángulo rectángulo, el coseno de un ángulo agudo es $0{,}6$. ¿Cuánto vale la tangente de ese ángulo?",
+      "options": [
+        "$\\frac43$",
+        "$\\frac34$",
+        "$0{,}8$",
+        "$\\frac53$"
+      ],
+      "correct_option": "$\\frac43$",
+      "difficulty": 1150,
+      "distractores": {
+        "$\\frac34$": "Invierte el cociente de la tangente",
+        "$0{,}8$": "Da el seno del ángulo",
+        "$\\frac53$": "Divide la hipotenusa entre el cateto"
+      },
+      "solucion": "Si el cateto adyacente mide $3$ y la hipotenusa $5$, el opuesto mide $4$. La tangente es $\\frac43$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Un poste de $8$ m se sujeta con un cable desde su punta hasta el suelo, y el cable forma un ángulo de $45^\\circ$ con el suelo. ¿Cuánto mide el cable?",
+      "options": [
+        "$8\\sqrt2$ m",
+        "$8$ m",
+        "$4\\sqrt2$ m",
+        "$16$ m"
+      ],
+      "correct_option": "$8\\sqrt2$ m",
+      "difficulty": 1100,
+      "distractores": {
+        "$8$ m": "Iguala el cable al poste",
+        "$4\\sqrt2$ m": "Divide entre raíz de 2 en lugar de multiplicar",
+        "$16$ m": "Duplica la altura del poste"
+      },
+      "solucion": "El poste es el cateto opuesto al ángulo de $45^\\circ$ y el cable la hipotenusa: $\\frac8{\\operatorname{sen}45^\\circ}=8\\sqrt2$ m.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "¿Cuál es el área de un triángulo equilátero de lado $6$?",
+      "options": [
+        "$9\\sqrt3$",
+        "$18$",
+        "$36$",
+        "$18\\sqrt3$"
+      ],
+      "correct_option": "$9\\sqrt3$",
+      "difficulty": 1150,
+      "distractores": {
+        "$18$": "Toma el lado como altura sobre la mitad",
+        "$36$": "Calcula el área de un cuadrado",
+        "$18\\sqrt3$": "Olvida dividir entre dos"
+      },
+      "solucion": "La altura es $6\\operatorname{sen}60^\\circ=3\\sqrt3$, y el área es $\\frac{6\\cdot3\\sqrt3}2=9\\sqrt3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "En un triángulo, dos ángulos miden $45^\\circ$ y $30^\\circ$, y el lado opuesto al de $45^\\circ$ mide $6\\sqrt2$. ¿Cuánto mide el lado opuesto al ángulo de $30^\\circ$?",
+      "options": [
+        "$6$",
+        "$6\\sqrt3$",
+        "$3\\sqrt2$",
+        "$12$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1450,
+      "distractores": {
+        "$6\\sqrt3$": "Usa el seno de 60 grados",
+        "$3\\sqrt2$": "Toma la mitad del lado dado",
+        "$12$": "Divide entre el seno de 30 sin multiplicar por el de 45"
+      },
+      "solucion": "Por la ley de senos, $\\frac a{\\operatorname{sen}30^\\circ}=\\frac{6\\sqrt2}{\\operatorname{sen}45^\\circ}=\\frac{6\\sqrt2}{\\sqrt2/2}=12$. Entonces $a=12\\cdot\\frac12=6$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "¿A qué distancia está el punto $(2,3)$ de la recta $3x+4y-8=0$?",
+      "options": [
+        "$2$",
+        "$10$",
+        "$\\frac25$",
+        "$\\sqrt{13}$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1400,
+      "distractores": {
+        "$10$": "Olvida dividir entre 5",
+        "$\\frac25$": "Divide entre 25 en lugar de entre 5",
+        "$\\sqrt{13}$": "Da la distancia al origen"
+      },
+      "solucion": "La distancia es $\\frac{|3\\cdot2+4\\cdot3-8|}{\\sqrt{3^2+4^2}}=\\frac{10}5=2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "¿Cuál es la pendiente de una recta perpendicular a $2x-5y=7$?",
+      "options": [
+        "$-\\frac52$",
+        "$\\frac25$",
+        "$\\frac52$",
+        "$-\\frac25$"
+      ],
+      "correct_option": "$-\\frac52$",
+      "difficulty": 1150,
+      "distractores": {
+        "$\\frac25$": "Da la pendiente de la recta dada",
+        "$\\frac52$": "Olvida cambiar el signo",
+        "$-\\frac25$": "Solo cambia el signo"
+      },
+      "solucion": "Despejando, $y=\\frac25x-\\frac75$, de pendiente $\\frac25$. Una perpendicular tiene pendiente $-\\frac52$, porque el producto de las pendientes es $-1$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "¿Cuál es el área del cuadrilátero con vértices $(0,0)$, $(4,0)$, $(5,3)$ y $(1,3)$?",
+      "options": [
+        "$12$",
+        "$15$",
+        "$6$",
+        "$20$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 1150,
+      "distractores": {
+        "$15$": "Usa 5 como base",
+        "$6$": "Lo trata como un triángulo",
+        "$20$": "Multiplica 4 por 5"
+      },
+      "solucion": "Los lados de abajo y de arriba miden $4$ y son paralelos, así que es un paralelogramo de base $4$ y altura $3$. Su área es $12$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "La recta $y=2x+k$ pasa por el punto $(3,1)$. ¿En qué punto corta al eje $x$?",
+      "options": [
+        "$\\left(\\frac52,0\\right)$",
+        "$(0,-5)$",
+        "$(5,0)$",
+        "$\\left(-\\frac52,0\\right)$"
+      ],
+      "correct_option": "$\\left(\\frac52,0\\right)$",
+      "difficulty": 1150,
+      "distractores": {
+        "$(0,-5)$": "Da el corte con el eje y",
+        "$(5,0)$": "Olvida dividir entre 2",
+        "$\\left(-\\frac52,0\\right)$": "Comete un error de signo"
+      },
+      "solucion": "Como $1=6+k$, se tiene $k=-5$ y la recta es $y=2x-5$. Con $y=0$ queda $x=\\frac52$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "¿Para qué valor de $m$ son paralelas las rectas $y=mx+1$ y $y=(3-2m)x-4$?",
+      "options": [
+        "$1$",
+        "$3$",
+        "$\\frac32$",
+        "$-1$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1250,
+      "distractores": {
+        "$3$": "Iguala m al término 3",
+        "$\\frac32$": "Anula la segunda pendiente",
+        "$-1$": "Iguala el producto de pendientes a menos 1"
+      },
+      "solucion": "Dos rectas son paralelas si tienen la misma pendiente: $m=3-2m$, o sea $m=1$.",
+      "fuente": "propia"
+    }
+  ]
+}
