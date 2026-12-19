@@ -12269,6 +12269,216 @@
         "correct_option": "$8$"
     },
     {
+        "id": "OLI10-PR-275f022f4c",
+        "content": "En una isla, los caballeros siempre dicen la verdad y los escuderos siempre mienten. $A$ dice: «Exactamente uno de nosotros tres es caballero». $B$ dice: «$A$ miente». $C$ dice: «$B$ y yo somos del mismo tipo». ¿Cuántos caballeros hay entre los tres?",
+        "difficulty": 1450,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "proposiciones y verdad",
+        "options": [
+            "$2$",
+            "$1$",
+            "$3$",
+            "$0$"
+        ],
+        "correct_option": "$2$"
+    },
+    {
+        "id": "OLI10-PR-9cef273e3c",
+        "content": "Alguien se comió la miel de Cangurina. Los sospechosos dicen: $P$: «Fue $Q$». $Q$: «Fue $S$». $R$: «Yo no fui». $S$: «$Q$ miente». Solo uno de los cuatro dice la verdad. ¿Quién se comió la miel?",
+        "difficulty": 1350,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "proposiciones y verdad",
+        "options": [
+            "$R$",
+            "$Q$",
+            "$S$",
+            "$P$"
+        ],
+        "correct_option": "$R$"
+    },
+    {
+        "id": "OLI10-PR-9e8ac04105",
+        "content": "Tres amigos hablan de una exposición. Ana dice: «Hay al menos $5$ cuadros». Beto: «Hay menos de $8$ cuadros». Carla: «Hay al menos $2$ cuadros». Solo uno dice la verdad. ¿Cuántos cuadros puede haber, como máximo?",
+        "difficulty": 1350,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "proposiciones y verdad",
+        "options": [
+            "$1$",
+            "$7$",
+            "$4$",
+            "$8$"
+        ],
+        "correct_option": "$1$"
+    },
+    {
+        "id": "OLI10-PR-23bb899875",
+        "content": "Si llueve, el partido se suspende. Hoy el partido no se suspendió. ¿Qué se puede asegurar?",
+        "difficulty": 1100,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "proposiciones y verdad",
+        "options": [
+            "Hoy no llovió",
+            "Hoy llovió",
+            "El partido se jugó porque hizo sol",
+            "No se puede saber nada"
+        ],
+        "correct_option": "Hoy no llovió"
+    },
+    {
+        "id": "OLI10-PR-9985840e5f",
+        "content": "Hay $6$ vasos boca arriba sobre una mesa. En cada movimiento se voltean exactamente $4$ vasos. ¿Cuál es el menor número de movimientos para dejarlos todos boca abajo?",
+        "difficulty": 1450,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "invariantes",
+        "options": [
+            "$3$",
+            "$2$",
+            "$6$",
+            "Es imposible"
+        ],
+        "correct_option": "$3$"
+    },
+    {
+        "id": "OLI10-PR-6f561ec3d8",
+        "content": "En una pizarra están los números del $1$ al $10$. En cada paso se borran dos números $a$ y $b$ y se escribe $a+b-1$. Al final queda un solo número. ¿Cuál es?",
+        "difficulty": 1400,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "invariantes",
+        "options": [
+            "$46$",
+            "$55$",
+            "$45$",
+            "Depende del orden"
+        ],
+        "correct_option": "$46$"
+    },
+    {
+        "id": "OLI10-PR-0cbd1bd5d3",
+        "content": "En una isla hay $13$ camaleones rojos, $15$ verdes y $17$ azules. Cuando se encuentran dos de colores distintos, los dos cambian al tercer color. ¿Pueden llegar a ser todos del mismo color?",
+        "difficulty": 1550,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "invariantes",
+        "options": [
+            "No, nunca",
+            "Sí, siempre",
+            "Sí, todos azules",
+            "Sí, todos verdes"
+        ],
+        "correct_option": "No, nunca"
+    },
+    {
+        "id": "OLI10-PR-f418834c98",
+        "content": "Un dragón tiene $31$ cabezas. Un caballero le corta exactamente $3$ cabezas en cada golpe y, si después del golpe le quedan cabezas, le crece $1$ nueva. ¿Cuántos golpes necesita para dejarlo sin cabezas?",
+        "difficulty": 1300,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "invariantes",
+        "options": [
+            "$15$",
+            "$11$",
+            "$16$",
+            "$14$"
+        ],
+        "correct_option": "$15$"
+    },
+    {
+        "id": "OLI10-PR-c06aad2120",
+        "content": "Los enteros $a$, $b$ y $c$ cumplen que $a\\cdot b$ es impar y $b+c$ es par. ¿Cuál de estos números es necesariamente impar?",
+        "difficulty": 1250,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "casos y paridad",
+        "options": [
+            "$a\\cdot c$",
+            "$a+c$",
+            "$a+b$",
+            "$b\\cdot c+1$"
+        ],
+        "correct_option": "$a\\cdot c$"
+    },
+    {
+        "id": "OLI10-PR-d962993360",
+        "content": "En una familia, cada hijo tiene al menos un hermano varón y al menos dos hermanas. ¿Cuál es el menor número posible de hijos?",
+        "difficulty": 1200,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "casos y paridad",
+        "options": [
+            "$5$",
+            "$3$",
+            "$4$",
+            "$6$"
+        ],
+        "correct_option": "$5$"
+    },
+    {
+        "id": "OLI10-PR-09a2297838",
+        "content": "En un grupo de personas, cada una es amiga de exactamente $3$ de las otras. ¿Cuál de estos puede ser el número de personas del grupo?",
+        "difficulty": 1350,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "casos y paridad",
+        "options": [
+            "$8$",
+            "$7$",
+            "$9$",
+            "$3$"
+        ],
+        "correct_option": "$8$"
+    },
+    {
+        "id": "OLI10-PR-ec8c199b22",
+        "content": "Durante unas vacaciones llovió $11$ veces. Si llovía por la mañana, la tarde era soleada, y si llovía por la tarde, la mañana había sido soleada. Hubo $8$ mañanas soleadas y $9$ tardes soleadas. ¿Cuántos días duraron las vacaciones?",
+        "difficulty": 1400,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "casos y paridad",
+        "options": [
+            "$14$",
+            "$17$",
+            "$11$",
+            "$28$"
+        ],
+        "correct_option": "$14$"
+    },
+    {
+        "id": "OLI10-PR-8853709e2a",
+        "content": "Cuatro hermanos, $A$, $B$, $C$ y $D$, tienen estaturas distintas. $A$ dice: «Soy más alto que $D$». $B$: «Soy más alto que $A$». $C$: «Soy el más alto». $D$: «Soy el más alto». Exactamente uno de ellos miente. ¿Quién miente?",
+        "difficulty": 1350,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "orden y posición",
+        "options": [
+            "$D$",
+            "$C$",
+            "$A$",
+            "$B$"
+        ],
+        "correct_option": "$D$"
+    },
+    {
+        "id": "OLI10-PR-1ed553786e",
+        "content": "En una carrera de cinco amigos no hubo empates. Ana llegó antes que Beto. Ciro llegó después de Dani pero antes de Ana. Beto no llegó de último y Eva no llegó de primera. ¿Quién llegó en segundo lugar?",
+        "difficulty": 1250,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "orden y posición",
+        "options": [
+            "Ciro",
+            "Ana",
+            "Dani",
+            "Beto"
+        ],
+        "correct_option": "Ciro"
+    },
+    {
+        "id": "OLI10-PR-370c82db6a",
+        "content": "Una fila de personas espera un bus. Juan es el octavo contando desde adelante y el decimotercero contando desde atrás. ¿Cuántas personas hay en la fila?",
+        "difficulty": 1050,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "orden y posición",
+        "options": [
+            "$20$",
+            "$21$",
+            "$19$",
+            "$5$"
+        ],
+        "correct_option": "$20$"
+    },
+    {
         "id": "OLI10-PR-a5d26d73d3",
         "content": "¿Cuál es el menor entero positivo $n$ tal que $n-1$ es divisible por $2$, $n-2$ por $3$, $n-3$ por $4$, $n-4$ por $5$ y $n-5$ por $6$?",
         "difficulty": 1100,

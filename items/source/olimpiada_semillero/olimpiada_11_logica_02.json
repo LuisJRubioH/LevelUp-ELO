@@ -1,0 +1,319 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "En una isla, los caballeros siempre dicen la verdad y los escuderos siempre mienten. $A$ dice: «$B$ es escudero». $B$ dice: «$A$ y $C$ son del mismo tipo». ¿Qué se puede asegurar?",
+      "options": [
+        "$C$ es escudero",
+        "$A$ es caballero",
+        "$B$ es caballero",
+        "$A$ y $C$ son caballeros"
+      ],
+      "correct_option": "$C$ es escudero",
+      "difficulty": 1450,
+      "distractores": {
+        "$A$ es caballero": "Supone que quien habla primero dice la verdad",
+        "$B$ es caballero": "Cree que B tiene que decir la verdad porque A lo acusa",
+        "$A$ y $C$ son caballeros": "Toma la frase de B como cierta sin revisar la de A"
+      },
+      "solucion": "La frase de $A$ dice que $A$ y $B$ son de tipos distintos, así que uno de los dos es caballero y el otro escudero. Si $A$ es caballero, $B$ miente, y $A$ y $C$ son de tipos distintos: $C$ es escudero. Si $A$ es escudero, $B$ es caballero y dice la verdad: $C$ es del tipo de $A$, escudero. En los dos casos $C$ es escudero, y no se puede saber más.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 2.º de Bachillerato, problema 17"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "Un libro tiene $60$ frases, una por página. La frase de la página $k$ dice: «En este libro hay exactamente $k$ frases falsas». ¿En qué página está la única frase verdadera?",
+      "options": [
+        "$59$",
+        "$60$",
+        "$30$",
+        "$1$"
+      ],
+      "correct_option": "$59$",
+      "difficulty": 1450,
+      "distractores": {
+        "$60$": "Cree que todas las frases son falsas",
+        "$30$": "Supone que la mitad de las frases son falsas",
+        "$1$": "Cree que la primera frase es la verdadera"
+      },
+      "solucion": "Las frases se contradicen entre sí, así que a lo sumo una es verdadera. Si ninguna lo fuera, habría $60$ falsas y la frase $60$ sería verdadera: contradicción. Entonces hay exactamente una verdadera y $59$ falsas, y la verdadera es la de la página $59$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 4.º de ESO, problema 27"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "Todos los estudiantes de un club juegan ajedrez o dominó, pero no los dos. Todos los que juegan ajedrez son de grado $11$. ¿Qué se puede concluir?",
+      "options": [
+        "Los estudiantes del club que no son de grado 11 juegan dominó",
+        "Todos los de grado 11 del club juegan ajedrez",
+        "Los que juegan dominó no son de grado 11",
+        "Hay estudiantes de grado 11 que juegan dominó"
+      ],
+      "correct_option": "Los estudiantes del club que no son de grado 11 juegan dominó",
+      "difficulty": 1250,
+      "distractores": {
+        "Todos los de grado 11 del club juegan ajedrez": "Invierte la implicación del enunciado",
+        "Los que juegan dominó no son de grado 11": "Cree que la frase dice solo los de 11 juegan ajedrez",
+        "Hay estudiantes de grado 11 que juegan dominó": "Supone algo que el enunciado no dice"
+      },
+      "solucion": "Si un estudiante del club no es de grado $11$, no puede jugar ajedrez (los de ajedrez son de $11$), así que juega dominó. Las otras afirmaciones pueden ser falsas: puede que ningún estudiante de $11$ juegue dominó, o que algunos sí.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 2.º de Bachillerato, problema 6"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "Si Ana no lleva sombrero, Beto sí lleva. Si Beto no lleva sombrero, Ciro sí lleva. Si Ciro no lleva sombrero, Dora sí lleva. Hoy Dora no lleva sombrero. ¿Qué se puede asegurar?",
+      "options": [
+        "Ciro lleva sombrero",
+        "Beto no lleva sombrero",
+        "Ana lleva sombrero",
+        "Nadie lleva sombrero"
+      ],
+      "correct_option": "Ciro lleva sombrero",
+      "difficulty": 1200,
+      "distractores": {
+        "Beto no lleva sombrero": "Usa la cadena al revés desde Ciro",
+        "Ana lleva sombrero": "Cree que la condición se propaga hasta Ana",
+        "Nadie lleva sombrero": "Cree que si Dora no lleva, nadie lleva"
+      },
+      "solucion": "Si Ciro no llevara sombrero, Dora sí llevaría; como Dora no lleva, Ciro lleva. Sabiendo que Ciro lleva, la segunda frase no dice nada de Beto, y por eso tampoco se sabe nada de Ana.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 2.º de Bachillerato, problema 14"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "Hay $7$ monedas sobre una mesa, todas con la cara hacia arriba. En cada paso se voltean exactamente $5$ monedas. ¿Cuál es el menor número de pasos para que todas queden con el sello hacia arriba?",
+      "options": [
+        "$3$",
+        "$2$",
+        "$7$",
+        "$1$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1450,
+      "distractores": {
+        "$2$": "Cuenta 10 vueltas, que alcanzan para 7 monedas",
+        "$7$": "Cree que cada moneda necesita su propio paso",
+        "$1$": "Cree que 5 vueltas bastan para 7 monedas"
+      },
+      "solucion": "Cada moneda debe voltearse un número impar de veces. Con $k$ pasos hay $5k$ vueltas, que es la suma de $7$ impares: $5k$ debe ser impar y al menos $7$, así que $k\\ge3$. Con $3$ pasos se logra: cuatro monedas se voltean en los tres pasos y cada una de las otras tres en un solo paso.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 2.º de Bachillerato, problema 12"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "Un dragón tiene $41$ cabezas. Un caballero le corta exactamente $5$ cabezas en cada golpe y, si después del golpe le quedan cabezas, le crecen $2$ nuevas. ¿Cuántos golpes necesita para dejarlo sin cabezas?",
+      "options": [
+        "$13$",
+        "$9$",
+        "$14$",
+        "$12$"
+      ],
+      "correct_option": "$13$",
+      "difficulty": 1350,
+      "distractores": {
+        "$9$": "Divide 41 entre 5 sin contar las que crecen",
+        "$14$": "Cuenta un golpe de más al final",
+        "$12$": "Olvida el último golpe que quita las 5 finales"
+      },
+      "solucion": "Cada golpe que no termina baja las cabezas en $3$. Hay que llegar a tener exactamente $5$ para cortarlas todas: $41-3k=5$ da $k=12$. Con el golpe final son $13$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 4.º de ESO, problema 24"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "En una pizarra están los números del $1$ al $20$. En cada paso se borran dos números y se escribe la diferencia positiva entre ellos. Después de $19$ pasos queda un solo número. ¿Qué se puede asegurar de ese número?",
+      "options": [
+        "Es par",
+        "Es impar",
+        "Es $0$",
+        "Es múltiplo de $4$"
+      ],
+      "correct_option": "Es par",
+      "difficulty": 1400,
+      "distractores": {
+        "Es impar": "Cree que restar cambia siempre la paridad",
+        "Es $0$": "Cree que las diferencias terminan anulándose",
+        "Es múltiplo de $4$": "Generaliza la paridad a un divisor mayor"
+      },
+      "solucion": "Al cambiar $a$ y $b$ por $|a-b|$, la suma de los números cambia en $a+b-|a-b|$, que es par ($2$ veces el menor). La paridad de la suma no cambia, y al principio la suma es $210$, par. El número final es par. Puede ser $0$, $2$ u otros pares, así que no se puede asegurar más.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "Un caballo de ajedrez parte de una casilla blanca de un tablero de $8\\times8$ y da $2\\,027$ saltos de caballo, sin salirse del tablero. ¿De qué color es la casilla donde termina?",
+      "options": [
+        "Negra, sea cual sea el recorrido",
+        "Blanca, sea cual sea el recorrido",
+        "Depende del recorrido",
+        "Negra solo si termina en el borde"
+      ],
+      "correct_option": "Negra, sea cual sea el recorrido",
+      "difficulty": 1300,
+      "distractores": {
+        "Blanca, sea cual sea el recorrido": "Cree que después de muchos saltos vuelve al color inicial",
+        "Depende del recorrido": "No busca algo que no cambie en cada salto",
+        "Negra solo si termina en el borde": "Cree que la posición final cambia el color"
+      },
+      "solucion": "Un salto de caballo avanza $2$ casillas en una dirección y $1$ en la otra: la suma de fila más columna cambia en un número impar, así que cada salto cambia el color. Después de un número impar de saltos ($2\\,027$), la casilla es del color contrario al inicial: negra.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "En una familia, cada hijo tiene al menos tres hermanos varones y al menos dos hermanas. ¿Cuál es el menor número posible de hijos?",
+      "options": [
+        "$7$",
+        "$5$",
+        "$6$",
+        "$8$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1300,
+      "distractores": {
+        "$5$": "Suma tres hermanos y dos hermanas",
+        "$6$": "Cuenta bien los varones pero no las mujeres",
+        "$8$": "Agrega una hermana de más"
+      },
+      "solucion": "Un varón tiene al menos $3$ hermanos varones, así que hay al menos $4$ varones. Una mujer tiene al menos $2$ hermanas, así que hay al menos $3$ mujeres. Con $4$ varones y $3$ mujeres todos cumplen: son $7$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 1.º de Bachillerato, problema 1"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "Durante unas vacaciones llovió $9$ veces. Si llovía por la mañana, la tarde era soleada, y si llovía por la tarde, la mañana había sido soleada. Hubo $6$ mañanas soleadas y $7$ tardes soleadas. ¿Cuántos días duraron las vacaciones?",
+      "options": [
+        "$11$",
+        "$13$",
+        "$9$",
+        "$22$"
+      ],
+      "correct_option": "$11$",
+      "difficulty": 1400,
+      "distractores": {
+        "$13$": "Suma las mañanas y las tardes soleadas",
+        "$9$": "Cree que hubo un día por cada lluvia",
+        "$22$": "Cuenta mañanas y tardes como días distintos"
+      },
+      "solucion": "Si fueron $d$ días, llovió $d-6$ mañanas y $d-7$ tardes, y nunca mañana y tarde el mismo día. Entonces $(d-6)+(d-7)=9$ y $d=11$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 1.º de Bachillerato, problema 18"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "Ocho personas están sentadas alrededor de una mesa redonda. Cada una es caballero (siempre dice la verdad) o escudero (siempre miente), y cada una dice: «Mis dos vecinos son escuderos». ¿Cuál es el mayor número posible de caballeros?",
+      "options": [
+        "$4$",
+        "$3$",
+        "$8$",
+        "$5$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1450,
+      "distractores": {
+        "$3$": "Da el menor número posible en lugar del mayor",
+        "$8$": "Cree que todos pueden decir la verdad",
+        "$5$": "Pone dos caballeros vecinos en algún lugar"
+      },
+      "solucion": "Dos caballeros no pueden estar juntos (uno diría que el otro es escudero). Así que hay a lo sumo $4$. Con caballero y escudero alternados, cada caballero tiene dos escuderos al lado (verdad) y cada escudero tiene dos caballeros (miente): funciona con $4$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "El lunes fueron $6$ estudiantes a la biblioteca, el martes $4$, el miércoles $7$, el jueves $5$ y el viernes $8$. Ningún estudiante fue dos días seguidos. ¿Cuál es el menor número de estudiantes que pudieron ir en la semana?",
+      "options": [
+        "$13$",
+        "$30$",
+        "$8$",
+        "$12$"
+      ],
+      "correct_option": "$13$",
+      "difficulty": 1500,
+      "distractores": {
+        "$30$": "Suma las asistencias de todos los días",
+        "$8$": "Toma solo el día con más asistentes",
+        "$12$": "Suma solo los asistentes del miércoles y del jueves"
+      },
+      "solucion": "El jueves y el viernes son seguidos, así que nadie fue los dos días: hay al menos $5+8=13$ estudiantes. Y alcanza con $13$: $8$ van viernes, miércoles ($7$ de ellos) y lunes ($6$ de ellos); los otros $5$ van jueves y martes ($4$ de ellos).",
+      "fuente": "adaptada de Canguro Matemático España 2016, 4.º de ESO, problema 18"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "orden y posición",
+      "content": "Cuatro hermanos, $A$, $B$, $C$ y $D$, tienen estaturas distintas. $A$ dice: «Soy el más bajo». $B$: «No soy ni el más alto ni el más bajo». $C$: «No soy el más bajo». $D$: «Soy más alto que $B$». Exactamente uno de ellos miente. ¿Quién es el más alto?",
+      "options": [
+        "$C$",
+        "$D$",
+        "$B$",
+        "$A$"
+      ],
+      "correct_option": "$C$",
+      "difficulty": 1500,
+      "distractores": {
+        "$D$": "Cree que D dice la verdad y es el más alto",
+        "$B$": "Supone que el que miente es B",
+        "$A$": "Supone que el que miente es A"
+      },
+      "solucion": "Se prueba quién miente. Si miente $A$, nadie podría ser el más bajo ($B$ está en el medio, $C$ dice que no lo es y $D$ es más alto que $B$). Si miente $B$, sería el más alto o el más bajo; no el más bajo porque lo es $A$, ni el más alto porque $D$ lo supera. Si miente $C$, él y $A$ serían los más bajos a la vez. Queda que miente $D$: $A$ es el más bajo, $B$ está en el medio y $D$ queda por debajo de $B$, así que el orden de mayor a menor es $C$, $B$, $D$, $A$. El más alto es $C$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 2.º de Bachillerato, problema 23"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "orden y posición",
+      "content": "Varias chicas bailan en una ronda. Antonia es la séptima a la izquierda de Blanca y también la undécima a la derecha de Blanca. ¿Cuántas chicas hay en la ronda?",
+      "options": [
+        "$18$",
+        "$17$",
+        "$19$",
+        "$20$"
+      ],
+      "correct_option": "$18$",
+      "difficulty": 1100,
+      "distractores": {
+        "$17$": "Cuenta a Blanca y a Antonia una sola vez juntas",
+        "$19$": "Suma 7 + 11 y agrega a Blanca",
+        "$20$": "Suma 7 + 11 y agrega a las dos"
+      },
+      "solucion": "Yendo por la izquierda hay $6$ chicas entre Blanca y Antonia, y por la derecha $10$. Con Blanca y Antonia son $6+10+2=18$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 1.º de Bachillerato, problema 6"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "orden y posición",
+      "content": "Cinco amigos, $A$, $B$, $C$, $D$ y $E$, están sentados en una fila. $D$ está en el extremo izquierdo, $B$ no está en ningún extremo, $C$ está inmediatamente a la derecha de $A$, y $E$ no está al lado de $D$ ni de $B$. ¿Quién está en el puesto del medio?",
+      "options": [
+        "$A$",
+        "$B$",
+        "$C$",
+        "$E$"
+      ],
+      "correct_option": "$A$",
+      "difficulty": 1300,
+      "distractores": {
+        "$B$": "Coloca a B en el centro por no estar en un extremo",
+        "$C$": "Pone a A en el segundo puesto",
+        "$E$": "Pone a E en el centro para alejarlo de D"
+      },
+      "solucion": "$D$ ocupa el puesto $1$ y $E$ no puede ir en el $2$. Si $E$ va en el $3$, $B$ tendría que ir en el $2$ o el $4$, junto a $E$: no sirve. Si $E$ va en el $4$, $B$ va en el $2$ y $A$, $C$ tendrían que ir seguidos en los puestos $3$ y $5$: no sirve. Entonces $E$ va en el $5$, $B$ en el $2$ o el $3$, y $A,C$ juntos en lo que queda: solo funciona $D,B,A,C,E$. En el medio está $A$.",
+      "fuente": "propia"
+    }
+  ]
+}
