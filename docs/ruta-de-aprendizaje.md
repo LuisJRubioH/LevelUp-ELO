@@ -136,6 +136,9 @@ Cada uno tiene su test en
   muestra cuadrada sobre el enunciado. Sin `image` no muestra nada en su lugar. Las 25 salas de
   Kemet y Bagdad la tienen desde el 2026-12-18 (encargo 14 del constructor, prompts en
   `Implementacion/image-prompts/05-…` y `06-…`).
+- **Las preguntas de «Antes de entrar» de un portal** pueden llevar `image_slot: True` e
+  `image` (WebP): la pregunta muestra el dibujo de la situación encima. Los portales de Kemet
+  (`A00`) y Bagdad (`S00`) tienen sus tres desde el 2026-12-19 (encargo 18 del constructor).
 - **Exactamente una `self_explanation` focal** por nodo.
 - **Toda práctica trae escalera** `hints.n1/n2/n3`, y sus respuestas son
   alcanzables (`test_eleven_block_practice_answers_are_reachable`).
