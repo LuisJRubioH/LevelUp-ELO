@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "Un juego de dominó usa todas las fichas posibles con dos números del $0$ al $8$, sin importar el orden y con dobles incluidos. ¿Cuántos puntos hay en total en todas las fichas?",
+      "options": [
+        "$360$",
+        "$324$",
+        "$45$",
+        "$405$"
+      ],
+      "correct_option": "$360$",
+      "difficulty": 1300,
+      "distractores": {
+        "$324$": "Cuenta cada número solo 9 veces",
+        "$45$": "Da el número de fichas",
+        "$405$": "Cuenta los dobles una sola vez"
+      },
+      "solucion": "Hay $\\binom92+9=45$ fichas. Cada número aparece en $8$ fichas con otro número y dos veces en su doble: $10$ veces. El total es $10(0+1+\\dots+8)=10\\cdot36=360$.",
+      "fuente": "adaptada de Canguro Matemático México 2009, nivel Estudiante, problema 5"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "En un salón hay $40$ estudiantes sentados en $5$ filas de $8$. Cada uno le da la mano a todos los que están a su lado, incluidos los de las diagonales. ¿Cuántos saludos hay?",
+      "options": [
+        "$123$",
+        "$67$",
+        "$95$",
+        "$246$"
+      ],
+      "correct_option": "$123$",
+      "difficulty": 1350,
+      "distractores": {
+        "$67$": "Olvida los saludos en diagonal",
+        "$95$": "Cuenta una sola diagonal por cuadrito",
+        "$246$": "Cuenta cada saludo dos veces"
+      },
+      "solucion": "En las filas hay $5\\cdot7=35$ saludos, en las columnas $4\\cdot8=32$, y cada uno de los $4\\cdot7=28$ cuadritos de cuatro estudiantes aporta $2$ diagonales: $56$. Total $35+32+56=123$.",
+      "fuente": "adaptada de Canguro Matemático México 2005, nivel Estudiante, problema 11"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "¿Cuántos números de tres cifras distintas son pares?",
+      "options": [
+        "$328$",
+        "$360$",
+        "$450$",
+        "$320$"
+      ],
+      "correct_option": "$328$",
+      "difficulty": 1300,
+      "distractores": {
+        "$360$": "Cuenta los que terminan en cifra par sin cuidar el cero",
+        "$450$": "Permite que las cifras se repitan",
+        "$320$": "Olvida los que terminan en 0"
+      },
+      "solucion": "Si termina en $0$, quedan $9\\cdot8=72$. Si termina en $2$, $4$, $6$ u $8$, la primera cifra tiene $8$ opciones (ni $0$ ni la última) y la del medio $8$: $4\\cdot64=256$. Total $72+256=328$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "Un periódico de $80$ páginas se hizo doblando por la mitad un paquete de $20$ hojas grandes. Se perdió la hoja grande que tenía la página $11$. ¿Qué otras páginas se perdieron con ella?",
+      "options": [
+        "$12$, $69$ y $70$",
+        "$10$, $70$ y $71$",
+        "$12$, $68$ y $69$",
+        "$12$ y $69$"
+      ],
+      "correct_option": "$12$, $69$ y $70$",
+      "difficulty": 1250,
+      "distractores": {
+        "$10$, $70$ y $71$": "Pone la página 11 en la cara de atrás",
+        "$12$, $68$ y $69$": "Empareja con la suma 80 en lugar de 81",
+        "$12$ y $69$": "Olvida que cada hoja tiene cuatro páginas"
+      },
+      "solucion": "Cada hoja grande lleva cuatro páginas: dos al principio y dos al final. En una misma cara, las páginas suman $81$. La $11$ va con la $12$ en la otra cara de esa mitad, y del otro lado están $81-11=70$ y $81-12=69$.",
+      "fuente": "adaptada de Canguro Matemático México 2010, nivel Estudiante, problema 3"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "Un código de cuatro cifras usa solo las cifras del $1$ al $6$ y no tiene dos cifras seguidas iguales. ¿Cuántos códigos hay?",
+      "options": [
+        "$750$",
+        "$360$",
+        "$1\\,296$",
+        "$625$"
+      ],
+      "correct_option": "$750$",
+      "difficulty": 1150,
+      "distractores": {
+        "$360$": "No permite repetir cifras en ninguna parte",
+        "$1\\,296$": "Permite cifras seguidas iguales",
+        "$625$": "Usa cinco opciones también para la primera"
+      },
+      "solucion": "La primera cifra tiene $6$ opciones y cada una de las siguientes $5$, porque solo debe ser distinta de la anterior: $6\\cdot5^3=750$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "¿De cuántas maneras se pueden ordenar los números del $1$ al $8$ en una fila de modo que el producto de cada dos números vecinos sea par?",
+      "options": [
+        "$2\\,880$",
+        "$576$",
+        "$40\\,320$",
+        "$1\\,152$"
+      ],
+      "correct_option": "$2\\,880$",
+      "difficulty": 1400,
+      "distractores": {
+        "$576$": "Olvida escoger los huecos de los impares",
+        "$40\\,320$": "Cuenta todos los órdenes",
+        "$1\\,152$": "Usa solo dos formas de alternar"
+      },
+      "solucion": "El producto es impar solo si dos impares quedan juntos. Se ordenan los $4$ pares ($4!$), se eligen $4$ de los $5$ huecos para los impares ($\\binom54$) y se ordenan los impares ($4!$): $24\\cdot5\\cdot24=2\\,880$.",
+      "fuente": "adaptada de Canguro Matemático México 2007, nivel Estudiante, problema 4"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "Seis amigos hacen un intercambio de regalos: cada uno da un regalo y recibe uno, y nadie se regala a sí mismo. ¿De cuántas formas puede hacerse?",
+      "options": [
+        "$265$",
+        "$720$",
+        "$44$",
+        "$120$"
+      ],
+      "correct_option": "$265$",
+      "difficulty": 1500,
+      "distractores": {
+        "$720$": "Cuenta todas las permutaciones",
+        "$44$": "Usa la cuenta de cinco amigos",
+        "$120$": "Fija a una persona y permuta el resto"
+      },
+      "solucion": "Se cuentan las permutaciones sin puntos fijos. Con la fórmula $D_n=(n-1)(D_{n-1}+D_{n-2})$ y $D_1=0$, $D_2=1$: $D_3=2$, $D_4=9$, $D_5=44$, $D_6=5(44+9)=265$.",
+      "fuente": "adaptada de Canguro Matemático México 2007, nivel Estudiante, problema 14"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "¿Cuántos triángulos tienen sus vértices en vértices de un octágono regular y ningún lado en común con el octágono?",
+      "options": [
+        "$16$",
+        "$56$",
+        "$24$",
+        "$8$"
+      ],
+      "correct_option": "$16$",
+      "difficulty": 1450,
+      "distractores": {
+        "$56$": "Cuenta todos los triángulos",
+        "$24$": "Quita solo los que tienen dos lados del octágono",
+        "$8$": "Quita dos veces los de un lado"
+      },
+      "solucion": "Hay $\\binom83=56$ triángulos. Con exactamente un lado del octágono: $8$ lados por $4$ vértices no vecinos, $32$. Con dos lados: $8$. Sin lados comunes quedan $56-32-8=16$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "¿De cuántas formas se pueden poner $3$ torres iguales en un tablero de $4\\times4$ de modo que no haya dos en la misma fila ni en la misma columna?",
+      "options": [
+        "$96$",
+        "$24$",
+        "$576$",
+        "$16$"
+      ],
+      "correct_option": "$96$",
+      "difficulty": 1400,
+      "distractores": {
+        "$24$": "Olvida escoger las columnas",
+        "$576$": "Ordena las torres aunque sean iguales",
+        "$16$": "Solo escoge filas y columnas"
+      },
+      "solucion": "Se escogen $3$ filas ($\\binom43=4$) y $3$ columnas ($4$), y se emparejan filas con columnas de $3!=6$ formas: $4\\cdot4\\cdot6=96$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "Con las cifras $1,2,3,4,5$, sin repetir, se forman números de cinco cifras. ¿Cuántos son mayores que $34\\,000$?",
+      "options": [
+        "$60$",
+        "$48$",
+        "$72$",
+        "$54$"
+      ],
+      "correct_option": "$60$",
+      "difficulty": 1250,
+      "distractores": {
+        "$48$": "Olvida los que empiezan por 3",
+        "$72$": "Cuenta también los que empiezan por 32",
+        "$54$": "Cuenta solo los que empiezan por 35"
+      },
+      "solucion": "Los que empiezan por $4$ o $5$ son $2\\cdot4!=48$. Los que empiezan por $34$ o $35$ son $2\\cdot3!=12$. Total $60$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "En una semicircunferencia, el diámetro tiene sus dos extremos y $3$ puntos más marcados, y el arco tiene $4$ puntos marcados. ¿Cuántos triángulos tienen sus vértices en esos $9$ puntos?",
+      "options": [
+        "$74$",
+        "$84$",
+        "$80$",
+        "$70$"
+      ],
+      "correct_option": "$74$",
+      "difficulty": 1350,
+      "distractores": {
+        "$84$": "No quita los tríos alineados",
+        "$80$": "Quita solo los tríos de los extremos",
+        "$70$": "Quita también tríos del arco"
+      },
+      "solucion": "Hay $\\binom93=84$ tríos. Los $5$ puntos del diámetro están alineados y forman $\\binom53=10$ tríos que no son triángulos. Quedan $74$.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 2.º de Bachillerato, problema 25"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "Una cuadrícula tiene $4\\times4$ cuadritos. ¿Cuántos rectángulos que no son cuadrados se pueden formar con sus líneas?",
+      "options": [
+        "$70$",
+        "$100$",
+        "$30$",
+        "$60$"
+      ],
+      "correct_option": "$70$",
+      "difficulty": 1350,
+      "distractores": {
+        "$100$": "Cuenta también los cuadrados",
+        "$30$": "Da solo el número de cuadrados",
+        "$60$": "Olvida los rectángulos de lado 1"
+      },
+      "solucion": "Un rectángulo se elige con $2$ de las $5$ líneas horizontales y $2$ de las $5$ verticales: $\\binom52^2=100$. Los cuadrados son $16+9+4+1=30$. Quedan $70$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "¿Cuántos planos distintos pasan por al menos tres vértices de un prisma triangular?",
+      "options": [
+        "$11$",
+        "$5$",
+        "$20$",
+        "$8$"
+      ],
+      "correct_option": "$11$",
+      "difficulty": 1450,
+      "distractores": {
+        "$5$": "Cuenta solo las caras",
+        "$20$": "Cuenta todos los tríos de vértices",
+        "$8$": "Olvida los planos que cortan en diagonal"
+      },
+      "solucion": "Las $2$ bases y las $3$ caras laterales dan $5$ planos. Los demás tríos tienen dos vértices de una base y uno de la otra que no forma cara: por cada lado de cada base hay uno, $3\\cdot2=6$ planos. Total $11$.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 2.º de Bachillerato, problema 24"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "¿Cuántos números de cinco cifras tienen exactamente dos cifras iguales a $7$?",
+      "options": [
+        "$6\\,804$",
+        "$7\\,290$",
+        "$3\\,888$",
+        "$2\\,916$"
+      ],
+      "correct_option": "$6\\,804$",
+      "difficulty": 1400,
+      "distractores": {
+        "$7\\,290$": "Permite el cero al inicio",
+        "$3\\,888$": "Olvida los que empiezan por 7",
+        "$2\\,916$": "Solo cuenta los que empiezan por 7"
+      },
+      "solucion": "Si empieza por $7$, el otro $7$ va en $4$ lugares y las otras $3$ cifras tienen $9$ opciones: $4\\cdot729=2\\,916$. Si no empieza por $7$, la primera tiene $8$ opciones, los dos $7$ van en $\\binom42=6$ lugares y las otras dos cifras $9$ opciones: $8\\cdot6\\cdot81=3\\,888$. Total $6\\,804$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "Siete enteros se escriben en círculo de modo que ni la suma de dos vecinos ni la suma de tres seguidos es múltiplo de $3$. ¿Cuántos de los siete son múltiplos de $3$?",
+      "options": [
+        "$3$",
+        "$2$",
+        "$0$",
+        "$4$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1450,
+      "distractores": {
+        "$2$": "Usa la cuenta con cinco números",
+        "$0$": "Cree que ninguno puede serlo",
+        "$4$": "No revisa los tríos con dos ceros"
+      },
+      "solucion": "Mira los residuos entre $3$. No puede haber dos ceros vecinos, y dos vecinos no nulos no pueden ser $1$ y $2$; tampoco $a,0,b$ con $a\\ne b$. Así, todos los no nulos tienen el mismo residuo $a$, y como $a+a+a$ es múltiplo de $3$, entre dos ceros hay bloques de $1$ o $2$ números. Con $k$ ceros hay $k$ bloques y $7-k$ números no nulos, así que $k\\le7-k\\le2k$. El único valor es $k=3$.",
+      "fuente": "adaptada de Canguro Matemático México 2007, nivel Olímpico, problema 15"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "Una computadora da números del $1$ al $80$ al azar, sin repetir. ¿Cuál es la menor cantidad de números que debe dar para garantizar que su producto sea múltiplo de $4$?",
+      "options": [
+        "$42$",
+        "$41$",
+        "$21$",
+        "$61$"
+      ],
+      "correct_option": "$42$",
+      "difficulty": 1400,
+      "distractores": {
+        "$41$": "Olvida que un número par aislado no basta",
+        "$21$": "Cuenta solo los múltiplos de 4",
+        "$61$": "Espera a todos los que no son múltiplos de 4"
+      },
+      "solucion": "En el peor caso salen primero los $40$ impares y luego un número de la forma $4k+2$, y el producto solo tiene un factor $2$. El siguiente número es par, así que con $42$ queda garantizado.",
+      "fuente": "adaptada de Canguro Matemático México 2004, nivel Estudiante, problema 3"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "En una carrera participan $15$ personas, sin empates. Cada una dice en qué lugar llegó; todas responden un número del $1$ al $15$, y la suma de las respuestas es $50$. ¿Cuál es el menor número de personas que mintieron?",
+      "options": [
+        "$7$",
+        "$6$",
+        "$8$",
+        "$5$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1450,
+      "distractores": {
+        "$6$": "Permite 9 que dicen la verdad",
+        "$8$": "Supone que cada mentiroso dice 2",
+        "$5$": "Usa la suma 1 más 2 hasta 10"
+      },
+      "solucion": "Si $k$ dicen la verdad, sus respuestas son lugares distintos y suman al menos $1+2+\\dots+k$; los otros dicen al menos $1$. Entonces $\\frac{k(k+1)}2+(15-k)\\le50$. Con $k=8$ se tiene $36+7=43$, y con $k=9$, $45+6=51$. A lo más $8$ dicen la verdad: mienten al menos $7$.",
+      "fuente": "adaptada de Canguro Matemático México 2010, nivel Estudiante, problema 8"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "Siete héroes capturan $30$ villanos. Los tres primeros capturan $1$, $2$ y $3$, y el cuarto captura más que cualquiera de los otros seis. ¿Cuál es el menor número de villanos que pudo capturar el cuarto?",
+      "options": [
+        "$7$",
+        "$6$",
+        "$8$",
+        "$24$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1300,
+      "distractores": {
+        "$6$": "Olvida que los otros deben ser menos",
+        "$8$": "Reparte sin aprovechar el empate entre los otros",
+        "$24$": "Da los villanos que quedan"
+      },
+      "solucion": "Quedan $24$ villanos para el cuarto y los tres últimos. Si el cuarto captura $x$, cada uno de los otros tres captura a lo más $x-1$: $x+3(x-1)\\ge24$, o sea $x\\ge6{,}75$. Con $x=7$ sirve $7+6+6+5$.",
+      "fuente": "adaptada de Canguro Matemático México 2013, nivel Estudiante, problema 4"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "¿Cuál es la menor cantidad de números que hay que escoger del $1$ al $100$ para garantizar que dos de ellos se diferencien exactamente en $10$?",
+      "options": [
+        "$51$",
+        "$50$",
+        "$11$",
+        "$91$"
+      ],
+      "correct_option": "$51$",
+      "difficulty": 1450,
+      "distractores": {
+        "$50$": "Da el mayor conjunto sin diferencias de 10",
+        "$11$": "Piensa en los residuos entre 10",
+        "$91$": "Espera a cubrir todos menos los últimos diez"
+      },
+      "solucion": "Se puede escoger $50$ sin diferencias de $10$: del $1$ al $10$, del $21$ al $30$, y así. Con $51$ no se puede evitar: los números del $1$ al $100$ se reparten en $50$ parejas $\\{k,k+10\\}$, con $k$ del $1$ al $10$, del $21$ al $30$, y así. Con $51$ números, dos caen en la misma pareja.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "En un cajón hay $12$ medias rojas, $9$ azules y $7$ verdes. A oscuras, ¿cuántas hay que sacar como mínimo para garantizar $5$ del mismo color?",
+      "options": [
+        "$13$",
+        "$15$",
+        "$5$",
+        "$12$"
+      ],
+      "correct_option": "$13$",
+      "difficulty": 1100,
+      "distractores": {
+        "$15$": "Suma 5 a cada color",
+        "$5$": "Supone que salen del mismo color",
+        "$12$": "Olvida sumar la última media"
+      },
+      "solucion": "En el peor caso salen $4$ de cada color, $12$ medias, sin tener $5$ iguales. La siguiente completa $5$ de algún color, porque cada color tiene al menos $5$. Son $13$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se escogen al azar tres puntos en un segmento $AB$. ¿Cuál es la probabilidad de que el punto medio de $AB$ quede entre el punto de más a la izquierda y el de más a la derecha?",
+      "options": [
+        "$\\frac34$",
+        "$\\frac12$",
+        "$\\frac78$",
+        "$\\frac14$"
+      ],
+      "correct_option": "$\\frac34$",
+      "difficulty": 1400,
+      "distractores": {
+        "$\\frac12$": "Usa la cuenta con dos puntos",
+        "$\\frac78$": "Resta solo uno de los dos casos malos",
+        "$\\frac14$": "Da la probabilidad del caso contrario"
+      },
+      "solucion": "El punto medio queda fuera solo si los tres caen en la misma mitad. Cada punto cae a la izquierda con probabilidad $\\frac12$, así que eso pasa con probabilidad $2\\cdot\\frac18=\\frac14$. La respuesta es $1-\\frac14=\\frac34$.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 2.º de Bachillerato, problema 12"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "En un torneo de $8$ equipos igual de buenos, se sortean parejas para cuartos, los ganadores se sortean de nuevo para semifinal y los dos ganadores juegan la final. ¿Cuál es la probabilidad de que los equipos A y B se enfrenten en algún momento?",
+      "options": [
+        "$\\frac14$",
+        "$\\frac17$",
+        "$\\frac18$",
+        "$\\frac12$"
+      ],
+      "correct_option": "$\\frac14$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\frac17$": "Solo cuenta el primer partido",
+        "$\\frac18$": "Usa una probabilidad por equipo",
+        "$\\frac12$": "Supone que siempre llegan lejos"
+      },
+      "solucion": "Se juegan $7$ partidos y hay $\\binom82=28$ parejas posibles, todas con la misma probabilidad de enfrentarse por simetría. Entonces la probabilidad es $\\frac7{28}=\\frac14$.",
+      "fuente": "adaptada de Canguro Matemático México 2022, nivel Estudiante, problema 3"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Doce gaviotas, $3$ blancas y $9$ grises, se posan al azar en un tronco formando una fila. ¿Cuál es la probabilidad de que las tres blancas queden juntas?",
+      "options": [
+        "$\\frac1{22}$",
+        "$\\frac1{12}$",
+        "$\\frac3{22}$",
+        "$\\frac1{220}$"
+      ],
+      "correct_option": "$\\frac1{22}$",
+      "difficulty": 1400,
+      "distractores": {
+        "$\\frac1{12}$": "Cuenta los lugares sin las combinaciones",
+        "$\\frac3{22}$": "Multiplica por el orden de las blancas",
+        "$\\frac1{220}$": "Olvida los diez bloques posibles"
+      },
+      "solucion": "Los lugares de las blancas son $\\binom{12}3=220$ igualmente probables. Quedan juntas si ocupan uno de los $10$ bloques de tres lugares seguidos. La probabilidad es $\\frac{10}{220}=\\frac1{22}$.",
+      "fuente": "adaptada de Canguro Matemático México 2003, nivel Estudiante, problema 14"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "En una cuadrícula de $4\\times4$ puntos, separados una unidad, se escogen tres puntos al azar. ¿Cuál es la probabilidad de que queden en línea recta?",
+      "options": [
+        "$\\frac{11}{140}$",
+        "$\\frac1{14}$",
+        "$\\frac{2}{35}$",
+        "$\\frac{11}{70}$"
+      ],
+      "correct_option": "$\\frac{11}{140}$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\frac1{14}$": "Olvida las diagonales cortas de tres puntos",
+        "$\\frac{2}{35}$": "Cuenta solo filas y columnas",
+        "$\\frac{11}{70}$": "Divide entre las parejas ordenadas a medias"
+      },
+      "solucion": "Hay $\\binom{16}3=560$ tríos. En cada una de las $4$ filas y $4$ columnas hay $\\binom43=4$ tríos: $32$. Las dos diagonales largas dan $4$ cada una: $8$. Las $4$ diagonales de tres puntos dan $1$ cada una: $4$. Total $44$, y la probabilidad es $\\frac{44}{560}=\\frac{11}{140}$.",
+      "fuente": "adaptada de Canguro Matemático México 2008, nivel Estudiante, problema 10"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Un dado está mal hecho: cada número par sale el doble de veces que cada número impar. Se lanza dos veces. ¿Cuál es la probabilidad de que la suma sea par?",
+      "options": [
+        "$\\frac59$",
+        "$\\frac12$",
+        "$\\frac49$",
+        "$\\frac23$"
+      ],
+      "correct_option": "$\\frac59$",
+      "difficulty": 1400,
+      "distractores": {
+        "$\\frac12$": "Usa un dado normal",
+        "$\\frac49$": "Da la probabilidad de suma impar",
+        "$\\frac23$": "Da la probabilidad de un número par"
+      },
+      "solucion": "Cada impar sale con probabilidad $\\frac19$ y cada par con $\\frac29$, así que sale par con $\\frac23$ e impar con $\\frac13$. La suma es par si los dos son pares o los dos impares: $\\frac49+\\frac19=\\frac59$.",
+      "fuente": "adaptada de Canguro Matemático México 2005, nivel Estudiante, problema 8"
+    }
+  ]
+}

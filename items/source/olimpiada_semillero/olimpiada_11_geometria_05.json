@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Un iceberg tiene forma de cubo y el $95\\,\\%$ de su volumen está bajo el agua. Sobre el agua se ve una esquina, de la que asoman partes de tres aristas que miden $40$ m, $45$ m y $36$ m. ¿Cuánto mide la arista del cubo?",
+      "options": [
+        "$60$ m",
+        "$45$ m",
+        "$36$ m",
+        "$80$ m"
+      ],
+      "correct_option": "$60$ m",
+      "difficulty": 1500,
+      "distractores": {
+        "$45$ m": "Toma la mayor parte visible",
+        "$36$ m": "Toma la menor parte visible como arista",
+        "$80$ m": "Usa el 10 por ciento en lugar del 5"
+      },
+      "solucion": "La parte visible es un tetraedro con aristas perpendiculares $40$, $45$ y $36$, de volumen $\\frac{40\\cdot45\\cdot36}6=10\\,800$ m³. Eso es el $5\\,\\%$ del cubo: $a^3=216\\,000$ y $a=60$ m.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 2.º de Bachillerato, problema 28"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "$ABCD$ es un rectángulo y $P$ está en el lado $BC$ con $BP=\\frac14BC$. Si el cuadrilátero $ABPD$ tiene área $5$ cm², ¿cuál es el área del rectángulo?",
+      "options": [
+        "$8$ cm²",
+        "$20$ cm²",
+        "$10$ cm²",
+        "$\\frac{20}3$ cm²"
+      ],
+      "correct_option": "$8$ cm²",
+      "difficulty": 1200,
+      "distractores": {
+        "$20$ cm²": "Cree que ABPD es la cuarta parte",
+        "$10$ cm²": "Cree que ABPD es la mitad",
+        "$\\frac{20}3$ cm²": "Usa tres cuartos en vez de cinco octavos"
+      },
+      "solucion": "$ABPD$ es un trapecio de bases $BP=\\frac14BC$ y $AD=BC$, con altura $AB$. Su área es $\\frac{\\frac14+1}2\\cdot BC\\cdot AB=\\frac58$ del rectángulo. Entonces el rectángulo mide $5\\cdot\\frac85=8$ cm².",
+      "fuente": "adaptada de Canguro Matemático España 2025, 2.º de Bachillerato, problema 7"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Un triángulo de Reuleaux se forma con un triángulo equilátero de lado $3$ cm y tres arcos, cada uno con centro en un vértice y radio igual al lado. ¿Cuál es su área en cm²?",
+      "options": [
+        "$\\frac92(\\pi-\\sqrt3)$",
+        "$\\frac92\\pi$",
+        "$3\\pi$",
+        "$\\frac92\\pi-\\frac{9\\sqrt3}4$"
+      ],
+      "correct_option": "$\\frac92(\\pi-\\sqrt3)$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\frac92\\pi$": "Suma los tres sectores sin restar",
+        "$3\\pi$": "Da el perímetro de la figura",
+        "$\\frac92\\pi-\\frac{9\\sqrt3}4$": "Resta el triángulo una sola vez"
+      },
+      "solucion": "Cada sector de $60^\\circ$ mide $\\frac{\\pi\\cdot9}6$. Los tres sectores cubren el triángulo tres veces, así que se le resta dos veces: $3\\cdot\\frac{3\\pi}2-2\\cdot\\frac{9\\sqrt3}4=\\frac92(\\pi-\\sqrt3)$.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 2.º de Bachillerato, problema 20"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Un cuadrado se divide en $16$ cuadrados más pequeños: $15$ de ellos tienen lado $1$ y el otro es más grande. ¿Cuál es el área del cuadrado grande?",
+      "options": [
+        "$64$",
+        "$16$",
+        "$49$",
+        "$81$"
+      ],
+      "correct_option": "$64$",
+      "difficulty": 1400,
+      "distractores": {
+        "$16$": "Supone que todos tienen lado 1",
+        "$49$": "Da el área del cuadrado mayor de adentro",
+        "$81$": "Usa la cuenta con 17 cuadritos"
+      },
+      "solucion": "Si el cuadrado grande tiene lado $n$ y el otro lado $s$, entonces $n^2-s^2=15$, es decir $(n-s)(n+s)=15$. Con $s>1$, la opción es $n-s=1$ y $n+s=15$: $n=8$. El área es $64$.",
+      "fuente": "adaptada de Canguro Matemático México 2004, nivel Estudiante, problema 12"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "En un triángulo acutángulo, dos lados y la altura sobre el tercer lado miden $24$, $25$ y $26$, no necesariamente en ese orden. ¿Cuál es el área del triángulo?",
+      "options": [
+        "$204$",
+        "$300$",
+        "$312$",
+        "$84$"
+      ],
+      "correct_option": "$204$",
+      "difficulty": 1400,
+      "distractores": {
+        "$300$": "Multiplica 24 y 25 a la mitad",
+        "$312$": "Usa 26 por 24 a la mitad",
+        "$84$": "Usa solo uno de los dos tramos de la base"
+      },
+      "solucion": "La altura es el menor, $24$. Divide la base en tramos $\\sqrt{25^2-24^2}=7$ y $\\sqrt{26^2-24^2}=10$, así que la base mide $17$. El área es $\\frac{17\\cdot24}2=204$.",
+      "fuente": "adaptada de Canguro Matemático México 2003, nivel Estudiante, problema 11"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Una abuela empezó a tejer con un ovillo de $20$ cm de diámetro. Después de $84$ calcetines, le queda un ovillo de $10$ cm de diámetro. ¿Cuántos calcetines más puede tejer?",
+      "options": [
+        "$12$",
+        "$84$",
+        "$28$",
+        "$42$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 1350,
+      "distractores": {
+        "$84$": "Supone que queda la mitad del hilo",
+        "$28$": "Usa la razón de las áreas",
+        "$42$": "Divide los calcetines entre dos"
+      },
+      "solucion": "Al reducir el diámetro a la mitad, el volumen queda en $\\frac18$. Ya gastó $\\frac78$ en $84$ calcetines, o sea $12$ por cada octavo. Le alcanza para $12$ más.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 2.º de Bachillerato, problema 20"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Una película llena exactamente una pantalla de proporción $21{:}9$. Al verla en una pantalla de proporción $3{:}2$, ajustada al ancho, quedan franjas negras arriba y abajo. ¿Qué fracción de la pantalla queda negra?",
+      "options": [
+        "$\\frac5{14}$",
+        "$\\frac9{14}$",
+        "$\\frac27$",
+        "$\\frac{3}{7}$"
+      ],
+      "correct_option": "$\\frac5{14}$",
+      "difficulty": 1300,
+      "distractores": {
+        "$\\frac9{14}$": "Da la fracción que ocupa la película",
+        "$\\frac27$": "Resta las proporciones directamente",
+        "$\\frac{3}{7}$": "Da el alto de la película sobre el ancho"
+      },
+      "solucion": "Con ancho $1$, la película mide $\\frac9{21}=\\frac37$ de alto y la pantalla $\\frac23$. La película ocupa $\\frac37\\div\\frac23=\\frac9{14}$ de la altura, y lo negro es $\\frac5{14}$.",
+      "fuente": "adaptada de Canguro Matemático México 2008, nivel Estudiante, problema 9"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "En el triángulo $ABC$, $P$ está en $AB$ con $AP=\\frac13AB$ y $Q$ es el punto medio de $AC$. Si el área del triángulo $PQC$ es $1$, ¿cuál es el área de $ABC$?",
+      "options": [
+        "$6$",
+        "$4$",
+        "$3$",
+        "$12$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1250,
+      "distractores": {
+        "$4$": "Usa P como punto medio",
+        "$3$": "Olvida la mitad de la base QC",
+        "$12$": "Multiplica por 2 dos veces de más"
+      },
+      "solucion": "El triángulo $PQC$ tiene base $QC=\\frac12AC$ y la distancia de $P$ a la recta $AC$ es $\\frac13$ de la de $B$. Su área es $\\frac12\\cdot\\frac13$ del área de $ABC$. Entonces $ABC$ mide $6$.",
+      "fuente": "adaptada de Canguro Matemático México 2002, nivel Estudiante, problema 10"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Dos cubos de volúmenes $V$ y $W$ se incrustan uno en el otro. La parte de $V$ que no es común es el $75\\,\\%$ de $V$, y la parte de $W$ que no es común es el $90\\,\\%$ de $W$. ¿Cuánto vale $\\frac VW$?",
+      "options": [
+        "$\\frac25$",
+        "$\\frac52$",
+        "$\\frac56$",
+        "$\\frac45$"
+      ],
+      "correct_option": "$\\frac25$",
+      "difficulty": 1300,
+      "distractores": {
+        "$\\frac52$": "Invierte la razón entre los grupos",
+        "$\\frac56$": "Divide 75 entre 90",
+        "$\\frac45$": "Duplica la razón de las partes comunes"
+      },
+      "solucion": "La parte común es el $25\\,\\%$ de $V$ y el $10\\,\\%$ de $W$: $0{,}25V=0{,}1W$. Entonces $\\frac VW=\\frac{0{,}1}{0{,}25}=\\frac25$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 2.º de Bachillerato, problema 11"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "En un triángulo rectángulo de catetos $6$ y $8$, un segmento paralelo a la hipotenusa divide al triángulo en dos regiones de igual área. ¿Cuánto mide ese segmento?",
+      "options": [
+        "$5\\sqrt2$",
+        "$5$",
+        "$7{,}5$",
+        "$10$"
+      ],
+      "correct_option": "$5\\sqrt2$",
+      "difficulty": 1450,
+      "distractores": {
+        "$5$": "Toma la mitad de la hipotenusa",
+        "$7{,}5$": "Usa la razón tres cuartos",
+        "$10$": "Da la longitud de la hipotenusa"
+      },
+      "solucion": "El segmento forma un triángulo semejante con la mitad del área. La razón de áreas es $\\frac12$, así que la de lados es $\\frac1{\\sqrt2}$. La hipotenusa mide $10$ y el segmento $\\frac{10}{\\sqrt2}=5\\sqrt2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Una pizza se corta en $8$ porciones iguales. Se comen $2$ y las $6$ restantes se reparten en la bandeja con espacios iguales entre ellas. ¿Cuánto mide el ángulo de cada espacio?",
+      "options": [
+        "$15^\\circ$",
+        "$45^\\circ$",
+        "$90^\\circ$",
+        "$12^\\circ$"
+      ],
+      "correct_option": "$15^\\circ$",
+      "difficulty": 1100,
+      "distractores": {
+        "$45^\\circ$": "Da el ángulo de una porción",
+        "$90^\\circ$": "Da todo el hueco junto",
+        "$12^\\circ$": "Usa seis porciones iniciales"
+      },
+      "solucion": "Cada porción ocupa $45^\\circ$. Las dos que faltan dejan $90^\\circ$, que se reparten en $6$ espacios entre las porciones: $15^\\circ$ cada uno.",
+      "fuente": "adaptada de Canguro Matemático España 2024, 2.º de Bachillerato, problema 3"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "$ABCD$ es un cuadrilátero inscrito en una circunferencia y el ángulo $A$ mide el doble que el ángulo $C$. ¿Cuánto mide el ángulo $A$?",
+      "options": [
+        "$120^\\circ$",
+        "$60^\\circ$",
+        "$90^\\circ$",
+        "$240^\\circ$"
+      ],
+      "correct_option": "$120^\\circ$",
+      "difficulty": 1100,
+      "distractores": {
+        "$60^\\circ$": "Da el ángulo C",
+        "$90^\\circ$": "Supone que es un rectángulo",
+        "$240^\\circ$": "Usa la suma de 360 grados"
+      },
+      "solucion": "En un cuadrilátero inscrito, los ángulos opuestos suman $180^\\circ$. Con $A=2C$ queda $3C=180^\\circ$, $C=60^\\circ$ y $A=120^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Desde un punto $P$ a $10$ cm del centro de una circunferencia de radio $5$ cm se trazan las dos tangentes. ¿Qué ángulo forman?",
+      "options": [
+        "$60^\\circ$",
+        "$30^\\circ$",
+        "$120^\\circ$",
+        "$90^\\circ$"
+      ],
+      "correct_option": "$60^\\circ$",
+      "difficulty": 1300,
+      "distractores": {
+        "$30^\\circ$": "Da solo la mitad del ángulo",
+        "$120^\\circ$": "Da el ángulo central",
+        "$90^\\circ$": "Supone que las tangentes son perpendiculares"
+      },
+      "solucion": "El radio al punto de tangencia es perpendicular a la tangente. En ese triángulo rectángulo, $\\sin\\alpha=\\frac5{10}=\\frac12$, así que la mitad del ángulo es $30^\\circ$ y el ángulo es $60^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Un dodecágono regular está inscrito en una circunferencia. Desde un vértice se ven los extremos de un lado que no lo toca. ¿Cuánto mide ese ángulo?",
+      "options": [
+        "$15^\\circ$",
+        "$30^\\circ$",
+        "$150^\\circ$",
+        "$7{,}5^\\circ$"
+      ],
+      "correct_option": "$15^\\circ$",
+      "difficulty": 1350,
+      "distractores": {
+        "$30^\\circ$": "Da el ángulo central",
+        "$150^\\circ$": "Da el ángulo interior del polígono",
+        "$7{,}5^\\circ$": "Divide el ángulo central entre cuatro"
+      },
+      "solucion": "Cada lado subtiende un arco de $\\frac{360^\\circ}{12}=30^\\circ$. El ángulo inscrito que abarca ese arco mide la mitad: $15^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "$AB$ es diámetro de una circunferencia de radio $13$ y $C$ está en la circunferencia con $AC=10$. ¿A qué distancia del centro está la cuerda $BC$?",
+      "options": [
+        "$5$",
+        "$12$",
+        "$10$",
+        "$13$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1400,
+      "distractores": {
+        "$12$": "Da la mitad de BC",
+        "$10$": "Da la longitud de AC",
+        "$13$": "Da la medida del radio"
+      },
+      "solucion": "El ángulo $ACB$ es recto porque $AB$ es diámetro. El segmento que une el centro con el punto medio de $BC$ es paralelo a $AC$ y mide su mitad: $5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Un triángulo tiene lados $3$, $5$ y $7$. ¿Cuánto mide su mayor ángulo?",
+      "options": [
+        "$120^\\circ$",
+        "$60^\\circ$",
+        "$90^\\circ$",
+        "$150^\\circ$"
+      ],
+      "correct_option": "$120^\\circ$",
+      "difficulty": 1300,
+      "distractores": {
+        "$60^\\circ$": "Olvida el signo negativo del coseno",
+        "$90^\\circ$": "Supone que es rectángulo",
+        "$150^\\circ$": "Usa coseno de menos raíz de 3 sobre 2"
+      },
+      "solucion": "El mayor ángulo está frente al lado $7$. Por la ley del coseno, $49=9+25-30\\cos\\theta$, o sea $\\cos\\theta=-\\frac12$ y $\\theta=120^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "¿Cuánto vale $\\cos^2 15^\\circ-\\sin^2 15^\\circ$?",
+      "options": [
+        "$\\frac{\\sqrt3}2$",
+        "$\\frac12$",
+        "$1$",
+        "$\\frac{\\sqrt2}2$"
+      ],
+      "correct_option": "$\\frac{\\sqrt3}2$",
+      "difficulty": 1200,
+      "distractores": {
+        "$\\frac12$": "Usa el seno de 30 grados",
+        "$1$": "Confunde con la identidad pitagórica",
+        "$\\frac{\\sqrt2}2$": "Usa el ángulo de 45 grados"
+      },
+      "solucion": "Por la fórmula del ángulo doble, $\\cos^2x-\\sin^2x=\\cos2x$. Con $x=15^\\circ$ queda $\\cos30^\\circ=\\frac{\\sqrt3}2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Si $\\sin x+\\cos x=\\frac75$, ¿cuánto vale $\\tan x+\\frac1{\\tan x}$?",
+      "options": [
+        "$\\frac{25}{12}$",
+        "$\\frac{12}{25}$",
+        "$\\frac{49}{25}$",
+        "$\\frac{24}{25}$"
+      ],
+      "correct_option": "$\\frac{25}{12}$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\frac{12}{25}$": "Da el producto del seno y el coseno",
+        "$\\frac{49}{25}$": "Eleva al cuadrado sin restar 1",
+        "$\\frac{24}{25}$": "Da el seno del ángulo doble"
+      },
+      "solucion": "Al elevar al cuadrado, $1+2\\sin x\\cos x=\\frac{49}{25}$, así que $\\sin x\\cos x=\\frac{12}{25}$. Además $\\tan x+\\frac1{\\tan x}=\\frac{\\sin^2x+\\cos^2x}{\\sin x\\cos x}=\\frac{25}{12}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Si $\\tan x=3$, ¿cuánto vale $\\sin x\\cos x$?",
+      "options": [
+        "$\\frac3{10}$",
+        "$\\frac3{\\sqrt{10}}$",
+        "$\\frac35$",
+        "$3$"
+      ],
+      "correct_option": "$\\frac3{10}$",
+      "difficulty": 1350,
+      "distractores": {
+        "$\\frac3{\\sqrt{10}}$": "Da solo el seno",
+        "$\\frac35$": "Usa el seno del ángulo doble",
+        "$3$": "Confunde el producto con la tangente"
+      },
+      "solucion": "$\\sin x\\cos x=\\frac{\\tan x}{1+\\tan^2x}$, porque al dividir entre $\\cos^2x$ se obtiene $\\frac{\\sin x\\cos x}{\\sin^2x+\\cos^2x}$. Con $\\tan x=3$: $\\frac3{10}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "¿Cuánto vale $\\sin10^\\circ\\cdot\\sin50^\\circ\\cdot\\sin70^\\circ$?",
+      "options": [
+        "$\\frac18$",
+        "$\\frac14$",
+        "$\\frac{\\sqrt3}8$",
+        "$\\frac12$"
+      ],
+      "correct_option": "$\\frac18$",
+      "difficulty": 1500,
+      "distractores": {
+        "$\\frac14$": "Usa la identidad sin el factor del triple",
+        "$\\frac{\\sqrt3}8$": "Usa cosenos en vez de senos",
+        "$\\frac12$": "Toma solo el seno de 30 grados"
+      },
+      "solucion": "Se usa $\\sin x\\sin(60^\\circ-x)\\sin(60^\\circ+x)=\\frac14\\sin3x$. Con $x=10^\\circ$, el producto es $\\frac14\\sin30^\\circ=\\frac18$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "Cuatro círculos tienen centros en $(0,0)$, $(2,0)$, $(5,0)$ y $(9,0)$, con radios positivos $r_1,r_2,r_3,r_4$. Pueden tocarse pero no encimarse. ¿Cuál es el mayor valor posible de $r_1+r_2+r_3+r_4$?",
+      "options": [
+        "$6$",
+        "$9$",
+        "$4{,}5$",
+        "$7$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1400,
+      "distractores": {
+        "$9$": "Suma todas las distancias entre vecinos",
+        "$4{,}5$": "Toma la mitad de la distancia total",
+        "$7$": "Suma también la distancia del medio"
+      },
+      "solucion": "Los dos primeros cumplen $r_1+r_2\\le2$ y los dos últimos $r_3+r_4\\le4$, así que la suma es a lo más $6$. Se alcanza, por ejemplo, con $r_1=r_2=r_3=1$ y $r_4=3$, que respeta todas las distancias.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 2.º de Bachillerato, problema 11"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "Los puntos $A$, $B$, $C$ y $D$ están en ese orden sobre una recta. Si $AC=14$ y $BD=20$, ¿cuál es la distancia entre el punto medio de $AB$ y el punto medio de $CD$?",
+      "options": [
+        "$17$",
+        "$34$",
+        "$6$",
+        "$10$"
+      ],
+      "correct_option": "$17$",
+      "difficulty": 1250,
+      "distractores": {
+        "$34$": "Suma las dos distancias",
+        "$6$": "Resta las dos distancias",
+        "$10$": "Toma la mitad de BD"
+      },
+      "solucion": "Con coordenadas, $A=0$, $B=b$, $C=14$, $D=b+20$. Los puntos medios están en $\\frac b2$ y $\\frac{34+b}2$, a distancia $17$.",
+      "fuente": "adaptada de Canguro Matemático México 2022, nivel Estudiante, problema 7"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "La circunferencia $x^2+y^2-6x+8y=0$ corta al eje $x$ en dos puntos. ¿Cuánto mide la cuerda que determina?",
+      "options": [
+        "$6$",
+        "$5$",
+        "$10$",
+        "$8$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1300,
+      "distractores": {
+        "$5$": "Da la medida del radio",
+        "$10$": "Da la medida del diámetro",
+        "$8$": "Usa el coeficiente de y"
+      },
+      "solucion": "Con $y=0$ queda $x^2-6x=0$, de raíces $x=0$ y $x=6$. La cuerda mide $6$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "¿Cuál es el centro de la circunferencia que pasa por $(0,0)$, $(8,0)$ y $(0,6)$?",
+      "options": [
+        "$(4,3)$",
+        "$(8,6)$",
+        "$(\\frac83,2)$",
+        "$(0,0)$"
+      ],
+      "correct_option": "$(4,3)$",
+      "difficulty": 1300,
+      "distractores": {
+        "$(8,6)$": "Toma el cuarto vértice del rectángulo",
+        "$(\\frac83,2)$": "Usa el baricentro del triángulo",
+        "$(0,0)$": "Toma el vértice del ángulo recto"
+      },
+      "solucion": "Los tres puntos forman un triángulo rectángulo en el origen. El centro de su circunferencia es el punto medio de la hipotenusa, que va de $(8,0)$ a $(0,6)$: $(4,3)$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "La parábola $y=x^2-4x+3$ corta al eje $x$ en dos puntos. ¿Cuál es el área del triángulo con esos dos puntos y el vértice?",
+      "options": [
+        "$1$",
+        "$2$",
+        "$3$",
+        "$\\frac12$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1250,
+      "distractores": {
+        "$2$": "Olvida dividir entre dos",
+        "$3$": "Usa la altura 3 del corte con el eje y",
+        "$\\frac12$": "Usa una base de 1"
+      },
+      "solucion": "Los cortes son $x=1$ y $x=3$, a distancia $2$. El vértice es $(2,-1)$, a distancia $1$ del eje. El área es $\\frac{2\\cdot1}2=1$.",
+      "fuente": "propia"
+    }
+  ]
+}

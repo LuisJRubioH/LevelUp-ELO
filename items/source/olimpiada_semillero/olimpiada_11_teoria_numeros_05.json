@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "Al dividir $2\\,027$ entre cierto número de una cifra, el residuo es $5$. ¿Qué residuo deja $2\\,050$ al dividirlo entre ese mismo número?",
+      "options": [
+        "$4$",
+        "$5$",
+        "$0$",
+        "$2$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1250,
+      "distractores": {
+        "$5$": "Supone que el residuo no cambia",
+        "$0$": "Cree que 2050 es múltiplo del divisor",
+        "$2$": "Usa 8 como divisor sin comprobarlo"
+      },
+      "solucion": "El divisor debe ser mayor que $5$ y dividir a $2\\,027-5=2\\,022=2\\cdot3\\cdot337$. La única cifra que sirve es $6$. Como $2\\,050=6\\cdot341+4$, el residuo es $4$.",
+      "fuente": "adaptada de Canguro Matemático México 2006, nivel Estudiante, problema 13"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "Los vértices de un polígono regular de $46$ lados se numeran en orden del $1$ al $46$. ¿Qué número tiene el vértice opuesto al que lleva el $9$?",
+      "options": [
+        "$32$",
+        "$55$",
+        "$31$",
+        "$37$"
+      ],
+      "correct_option": "$32$",
+      "difficulty": 1050,
+      "distractores": {
+        "$55$": "Suma 46 en lugar de la mitad",
+        "$31$": "Suma 22 en vez de 23",
+        "$37$": "Divide 46 entre dos dos veces"
+      },
+      "solucion": "En un polígono de $46$ lados, el vértice opuesto está a $23$ posiciones. Como $9+23=32\\le46$, el opuesto es el $32$.",
+      "fuente": "adaptada de Canguro Matemático México 2004, nivel Estudiante, problema 4"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Cuáles son las dos últimas cifras de $3^{2026}$?",
+      "options": [
+        "$29$",
+        "$09$",
+        "$49$",
+        "$69$"
+      ],
+      "correct_option": "$29$",
+      "difficulty": 1450,
+      "distractores": {
+        "$09$": "Usa el ciclo de las unidades de 3",
+        "$49$": "Toma el exponente como 4",
+        "$69$": "Calcula 3 a la 2026 módulo 100 con período 10"
+      },
+      "solucion": "Como $3^{20}\\equiv1\\pmod{100}$, las dos últimas cifras se repiten cada $20$. Como $2026=20\\cdot101+6$, $3^{2026}$ termina igual que $3^6=729$: en $29$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Qué residuo deja $2^{2026}$ al dividirlo entre $7$?",
+      "options": [
+        "$2$",
+        "$4$",
+        "$1$",
+        "$6$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1100,
+      "distractores": {
+        "$4$": "Usa el residuo de 2026 entre 3 como 2",
+        "$1$": "Cree que 2026 es múltiplo de 3",
+        "$6$": "Usa el ciclo de 2 módulo 7 como de 6"
+      },
+      "solucion": "Como $2^3=8\\equiv1\\pmod7$, los residuos se repiten cada $3$. Como $2026=3\\cdot675+1$, $2^{2026}\\equiv2^1=2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Qué residuo deja $1^5+2^5+3^5+\\dots+100^5$ al dividirlo entre $5$?",
+      "options": [
+        "$0$",
+        "$1$",
+        "$4$",
+        "$3$"
+      ],
+      "correct_option": "$0$",
+      "difficulty": 1450,
+      "distractores": {
+        "$1$": "Solo mira el primer sumando",
+        "$4$": "Suma mal los residuos de un bloque",
+        "$3$": "Usa el último sumando como residuo"
+      },
+      "solucion": "Por el pequeño teorema de Fermat, $k^5\\equiv k\\pmod5$ para todo entero $k$. Entonces la suma deja el mismo residuo que $1+2+\\dots+100=5\\,050$, que es múltiplo de $5$. El residuo es $0$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿Cuántos enteros positivos $n$ cumplen que su mayor divisor distinto de $n$ es $n-12$?",
+      "options": [
+        "$2$",
+        "$1$",
+        "$3$",
+        "$5$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1450,
+      "distractores": {
+        "$1$": "Solo encuentra el 24",
+        "$3$": "Cuenta también el 18",
+        "$5$": "Cuenta todos los primos que dividen a 12 más uno"
+      },
+      "solucion": "Si $p$ es el menor primo que divide a $n$, el mayor divisor propio es $n/p$. Entonces $n/p=n-12$, de donde $n=\\frac{12p}{p-1}$. Hace falta que $p-1$ divida a $12$ y que $p$ sea de verdad el menor primo de $n$: con $p=2$ sale $24$ y con $p=13$ sale $13$. Con $p=3$, $5$ o $7$ salen $18$, $15$ y $14$, cuyo menor primo es otro. Son $2$.",
+      "fuente": "adaptada de Canguro Matemático México 2019, nivel Estudiante, problema 13"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "Un entero $n$ cumple que, entre sus divisores distintos de $1$ y de $n$, el mayor es $21$ veces el menor. ¿Cuál es la suma de todos los $n$ posibles?",
+      "options": [
+        "$273$",
+        "$84$",
+        "$189$",
+        "$441$"
+      ],
+      "correct_option": "$273$",
+      "difficulty": 1450,
+      "distractores": {
+        "$84$": "Solo encuentra el caso del 2",
+        "$189$": "Solo encuentra el caso del 3",
+        "$441$": "Usa 21 al cuadrado"
+      },
+      "solucion": "Si $p$ es el menor primo de $n$, el menor divisor es $p$ y el mayor es $n/p$. Entonces $n/p=21p$, o sea $n=21p^2$. Como $3$ divide a $n$, $p\\le3$: con $p=2$, $n=84$, y con $p=3$, $n=189$. La suma es $273$.",
+      "fuente": "adaptada de Canguro Matemático México 2003, nivel Estudiante, problema 13"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "El número $16!$ se escribió en la pizarra, pero dos cifras quedaron tapadas: $2\\square922789\\square88000$. ¿Cuáles son la segunda y la novena cifra?",
+      "options": [
+        "$0$ y $8$",
+        "$8$ y $0$",
+        "$1$ y $7$",
+        "$9$ y $9$"
+      ],
+      "correct_option": "$0$ y $8$",
+      "difficulty": 1450,
+      "distractores": {
+        "$8$ y $0$": "Intercambia el orden de las cifras",
+        "$1$ y $7$": "Usa solo el criterio del 9",
+        "$9$ y $9$": "Usa solo el criterio del 11"
+      },
+      "solucion": "$16!$ es múltiplo de $9$ y de $11$. Con las cifras tapadas $a$ y $b$, la suma de cifras da $a+b\\equiv8\\pmod9$, y la suma alternada da $a-b\\equiv3\\pmod{11}$. La única pareja de cifras que cumple las dos es $a=0$, $b=8$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 2.º de Bachillerato, problema 30"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿Para cuántos enteros $n$ del $1$ al $100$ el número $n^2+n$ es múltiplo de $6$?",
+      "options": [
+        "$66$",
+        "$33$",
+        "$50$",
+        "$67$"
+      ],
+      "correct_option": "$66$",
+      "difficulty": 1250,
+      "distractores": {
+        "$33$": "Solo cuenta los múltiplos de 3",
+        "$50$": "Exige que n sea par",
+        "$67$": "Cuenta también el 100"
+      },
+      "solucion": "$n^2+n=n(n+1)$ siempre es par. Es múltiplo de $3$ cuando $3$ divide a $n$ o a $n+1$, o sea si $n$ deja residuo $0$ o $2$ entre $3$. Hay $33$ de cada tipo del $1$ al $100$: $66$ en total.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "Una estudiante empieza con el número $1$ y lo multiplica por $6$ o por $15$; luego multiplica el resultado por $6$ o por $15$, y así varias veces. ¿Cuál de estos números no puede obtener?",
+      "options": [
+        "$2^3\\cdot3^4\\cdot5^2$",
+        "$2^2\\cdot3^5\\cdot5^3$",
+        "$2^4\\cdot3^4$",
+        "$3^3\\cdot5^3$"
+      ],
+      "correct_option": "$2^3\\cdot3^4\\cdot5^2$",
+      "difficulty": 1300,
+      "distractores": {
+        "$2^2\\cdot3^5\\cdot5^3$": "No comprueba que el exponente del 3 cuadre",
+        "$2^4\\cdot3^4$": "Cree que hace falta usar el 15",
+        "$3^3\\cdot5^3$": "Cree que hace falta usar el 6"
+      },
+      "solucion": "Si multiplicó $a$ veces por $6=2\\cdot3$ y $b$ veces por $15=3\\cdot5$, obtiene $2^a3^{a+b}5^b$. El exponente del $3$ debe ser la suma de los otros dos. En $2^3\\cdot3^4\\cdot5^2$ se tiene $3+2=5\\ne4$.",
+      "fuente": "adaptada de Canguro Matemático España 2024, 2.º de Bachillerato, problema 9"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Cuál es el menor entero positivo $N$ para el cual $\\sqrt{3\\sqrt{2N}}$ es un número entero?",
+      "options": [
+        "$72$",
+        "$18$",
+        "$8$",
+        "$162$"
+      ],
+      "correct_option": "$72$",
+      "difficulty": 1450,
+      "distractores": {
+        "$18$": "Exige solo que 2N sea un cuadrado",
+        "$8$": "Olvida el factor 3 de afuera",
+        "$162$": "Toma k igual a 9 en vez de 6"
+      },
+      "solucion": "Si $\\sqrt{3\\sqrt{2N}}=k$, entonces $\\sqrt{2N}=k^2/3$ y $N=k^4/18$. Para que $N$ sea entero, $k^4$ debe ser múltiplo de $18=2\\cdot3^2$, así que $k$ es múltiplo de $6$. Con $k=6$, $N=1296/18=72$.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 2.º de Bachillerato, problema 15"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "El número $2^{24}-1$ tiene exactamente dos divisores mayores que $60$ y menores que $70$. ¿Cuál es su producto?",
+      "options": [
+        "$4\\,095$",
+        "$4\\,160$",
+        "$4\\,031$",
+        "$128$"
+      ],
+      "correct_option": "$4\\,095$",
+      "difficulty": 1450,
+      "distractores": {
+        "$4\\,160$": "Toma 64 y 65 como divisores",
+        "$4\\,031$": "Toma 61 y 66 como divisores",
+        "$128$": "Suma los dos divisores"
+      },
+      "solucion": "$2^{24}-1=(2^{12}-1)(2^{12}+1)=(2^6-1)(2^6+1)(2^{12}+1)=63\\cdot65\\cdot4\\,097$. Entre $60$ y $70$, los divisores son $63$ y $65$; los demás números de ese rango son pares o tienen un primo que no aparece. El producto es $4\\,095$.",
+      "fuente": "adaptada de Canguro Matemático México 2008, nivel Estudiante, problema 12"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "Sea $A$ el menor entero positivo tal que $12A$ es un cuadrado perfecto y $18A$ es un cubo perfecto. ¿Cuántos divisores positivos tiene $A$?",
+      "options": [
+        "$6$",
+        "$12$",
+        "$4$",
+        "$8$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1400,
+      "distractores": {
+        "$12$": "Da el valor de A",
+        "$4$": "Usa A igual a 6",
+        "$8$": "Usa exponentes 3 y 1"
+      },
+      "solucion": "Si $A=2^a3^b$, en $12A=2^{a+2}3^{b+1}$ los exponentes deben ser pares, y en $18A=2^{a+1}3^{b+2}$ deben ser múltiplos de $3$. Lo menor es $a=2$, $b=1$: $A=12$, que tiene $3\\cdot2=6$ divisores.",
+      "fuente": "adaptada de Canguro Matemático México 2007, nivel Estudiante, problema 12"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "Dos enteros positivos $a$ y $b$ tienen máximo común divisor $4$ y cumplen $\\frac ab=0{,}375$. ¿Cuánto vale $ab$?",
+      "options": [
+        "$384$",
+        "$24$",
+        "$96$",
+        "$1\\,536$"
+      ],
+      "correct_option": "$384$",
+      "difficulty": 1200,
+      "distractores": {
+        "$24$": "Usa a igual a 3 y b igual a 8",
+        "$96$": "Multiplica por 4 solo uno de los dos",
+        "$1\\,536$": "Multiplica por 4 dos veces"
+      },
+      "solucion": "$0{,}375=\\frac38$ con $3$ y $8$ primos entre sí. Si el mcd es $4$, $a=12$ y $b=32$. Su producto es $384$.",
+      "fuente": "adaptada de Canguro Matemático México 2002, nivel Estudiante, problema 7"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "Dos números mayores que $12$ tienen máximo común divisor $12$ y mínimo común múltiplo $360$. ¿Cuál es la menor suma posible de los dos números?",
+      "options": [
+        "$132$",
+        "$156$",
+        "$204$",
+        "$372$"
+      ],
+      "correct_option": "$132$",
+      "difficulty": 1350,
+      "distractores": {
+        "$156$": "Usa la pareja 36 y 120",
+        "$204$": "Usa la pareja 24 y 180",
+        "$372$": "Incluye la pareja 12 y 360"
+      },
+      "solucion": "Escribe los números como $12x$ y $12y$ con $x,y$ primos entre sí y $xy=360/12=30$. Sin usar $x=1$ quedan $2\\cdot15$, $3\\cdot10$ y $5\\cdot6$. La menor suma es $12(5+6)=132$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "Tres campanas suenan cada $12$, $18$ y $30$ minutos. A las $8{:}00$ suenan juntas. ¿Cuántas veces más sonarán juntas antes de las $20{:}00$?",
+      "options": [
+        "$3$",
+        "$4$",
+        "$6$",
+        "$2$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1100,
+      "distractores": {
+        "$4$": "Cuenta también las 20 en punto",
+        "$6$": "Usa 90 minutos como mínimo común múltiplo",
+        "$2$": "Usa 4 horas como período"
+      },
+      "solucion": "Suenan juntas cada $\\operatorname{mcm}(12,18,30)=180$ minutos, o sea cada $3$ horas: a las $11$, $14$ y $17$. La siguiente sería a las $20{:}00$, que ya no cuenta. Son $3$ veces.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "¿Cuál es el menor número de cubos iguales con los que se puede llenar por completo una caja de $24\\times36\\times60$ cm?",
+      "options": [
+        "$30$",
+        "$15$",
+        "$60$",
+        "$51\\,840$"
+      ],
+      "correct_option": "$30$",
+      "difficulty": 1200,
+      "distractores": {
+        "$15$": "Usa cubos de lado 24",
+        "$60$": "Usa cubos de lado 6 en una dirección",
+        "$51\\,840$": "Usa cubos de 1 centímetro"
+      },
+      "solucion": "Para usar pocos cubos, su lado debe ser lo más grande posible y dividir a las tres medidas: $\\operatorname{mcd}(24,36,60)=12$ cm. Caben $2\\cdot3\\cdot5=30$ cubos.",
+      "fuente": "adaptada de Canguro Matemático México 2009, nivel Estudiante, problema 3"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "En una caja hay $3\\,000$ fichas numeradas del $1$ al $3\\,000$. Las fichas cuya suma de cifras coincide son del mismo color, y las de suma distinta son de color distinto. ¿Cuántos colores hay?",
+      "options": [
+        "$29$",
+        "$28$",
+        "$27$",
+        "$30$"
+      ],
+      "correct_option": "$29$",
+      "difficulty": 1300,
+      "distractores": {
+        "$28$": "Toma 1999 como suma máxima",
+        "$27$": "Toma 999 como suma máxima",
+        "$30$": "Cuenta también la suma 0"
+      },
+      "solucion": "Las sumas de cifras posibles van de $1$ hasta la mayor, que es la de $2\\,999$: $2+9+9+9=29$. Todas las sumas intermedias se alcanzan con números menores, así que hay $29$ colores.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 2.º de Bachillerato, problema 19"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "Un número de cuatro cifras $N=\\overline{pqrs}$ cumple que el decimal $\\overline{rs},\\overline{pq}$ es la media de los números de dos cifras $\\overline{pq}$ y $\\overline{rs}$. ¿Cuál es $N$?",
+      "options": [
+        "$5\\,049$",
+        "$4\\,950$",
+        "$4\\,949$",
+        "$5\\,050$"
+      ],
+      "correct_option": "$5\\,049$",
+      "difficulty": 1450,
+      "distractores": {
+        "$4\\,950$": "Pone la coma en el orden contrario",
+        "$4\\,949$": "Supone que las dos mitades son iguales",
+        "$5\\,050$": "Redondea la relación de 49 a 50"
+      },
+      "solucion": "Con $x=\\overline{pq}$ e $y=\\overline{rs}$: $y+\\frac{x}{100}=\\frac{x+y}2$, o sea $200y+2x=100x+100y$, es decir $100y=98x$ y $50y=49x$. Como son de dos cifras, $x=50$ e $y=49$: $N=5\\,049$.",
+      "fuente": "adaptada de Canguro Matemático España 2024, 2.º de Bachillerato, problema 19"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "Los siete dígitos del número $\\overline{aaaaabb}$ suman el número de dos cifras $\\overline{ab}$. ¿Cuánto vale $a+b$?",
+      "options": [
+        "$6$",
+        "$15$",
+        "$7$",
+        "$10$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1300,
+      "distractores": {
+        "$15$": "Da el número ab en lugar de la suma",
+        "$7$": "Usa b igual a 6",
+        "$10$": "Supone a y b iguales a 5"
+      },
+      "solucion": "La condición es $5a+2b=10a+b$, o sea $b=5a$. Como $b$ es una cifra, $a=1$ y $b=5$. Entonces $a+b=6$.",
+      "fuente": "adaptada de Canguro Matemático México 2019, nivel Estudiante, problema 5"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "A un número de tres cifras se le borra la cifra de las unidades, y el número baja un $p\\,\\%$. ¿A qué valor se acerca más el mayor $p$ posible?",
+      "options": [
+        "$91\\,\\%$",
+        "$90\\,\\%$",
+        "$95\\,\\%$",
+        "$99\\,\\%$"
+      ],
+      "correct_option": "$91\\,\\%$",
+      "difficulty": 1400,
+      "distractores": {
+        "$90\\,\\%$": "Usa el número 100",
+        "$95\\,\\%$": "Usa la cuenta de dos cifras",
+        "$99\\,\\%$": "Cree que puede quedar casi cero"
+      },
+      "solucion": "Si el número es $10x+c$, con $x$ de dos cifras, al borrar queda $x$ y la baja es $\\frac{9x+c}{10x+c}=1-\\frac{x}{10x+c}$. Es mayor cuando $x=10$ y $c=9$: $\\frac{99}{109}\\approx90{,}8\\,\\%$, que se acerca más a $91\\,\\%$.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 2.º de Bachillerato, problema 22"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "Un hotel tiene $11$ habitaciones libres, unas para $3$ personas y otras para $4$. Un grupo de $40$ personas las llena todas. ¿Cuántas habitaciones son para $4$ personas?",
+      "options": [
+        "$7$",
+        "$4$",
+        "$10$",
+        "$8$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1100,
+      "distractores": {
+        "$4$": "Da las habitaciones para 3",
+        "$10$": "Divide 40 entre 4",
+        "$8$": "Supone que sobra una persona"
+      },
+      "solucion": "Si $x$ son para $4$, entonces $4x+3(11-x)=40$, o sea $x+33=40$ y $x=7$.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 2.º de Bachillerato, problema 9"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "Un canguro tiene muchos cubos de $7$ cm y de $5$ cm de alto. ¿Cuál es la mayor altura entera, en centímetros, que no puede tener una torre hecha con esos cubos?",
+      "options": [
+        "$23$",
+        "$35$",
+        "$24$",
+        "$11$"
+      ],
+      "correct_option": "$23$",
+      "difficulty": 1300,
+      "distractores": {
+        "$35$": "Da el mínimo común múltiplo",
+        "$24$": "Olvida que 24 es 7 más 7 más 5 más 5",
+        "$11$": "Usa la fórmula con suma en vez de producto"
+      },
+      "solucion": "Con $7$ y $5$, primos entre sí, la mayor altura imposible es $7\\cdot5-7-5=23$. Se comprueba que $23$ no es $7a+5b$, y que de $24$ a $28$ todos se pueden; sumando $5$ se alcanza el resto.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 2.º de Bachillerato, problema 14"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "Tres números primos $a$, $b$ y $c$ cumplen $a+b+c=98$ y $a-b-c=48$. ¿Cuánto vale $abc$?",
+      "options": [
+        "$3\\,358$",
+        "$1\\,679$",
+        "$3\\,431$",
+        "$146$"
+      ],
+      "correct_option": "$3\\,358$",
+      "difficulty": 1300,
+      "distractores": {
+        "$1\\,679$": "Olvida el factor 2",
+        "$3\\,431$": "Usa 47 en lugar de 23",
+        "$146$": "Suma en vez de multiplicar"
+      },
+      "solucion": "Sumando, $2a=146$, así que $a=73$ y $b+c=25$. Una suma impar de dos primos exige que uno sea $2$: $b=2$, $c=23$. Entonces $abc=73\\cdot2\\cdot23=3\\,358$.",
+      "fuente": "adaptada de Canguro Matemático México 2006, nivel Estudiante, problema 11"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "¿Cuántas parejas de enteros $(a,b)$ cumplen $\\frac a6=\\frac{10}b$?",
+      "options": [
+        "$24$",
+        "$12$",
+        "$6$",
+        "$60$"
+      ],
+      "correct_option": "$24$",
+      "difficulty": 1400,
+      "distractores": {
+        "$12$": "Cuenta solo las parejas positivas",
+        "$6$": "Cuenta solo las parejas con a menor que b",
+        "$60$": "Confunde el producto con el número de parejas"
+      },
+      "solucion": "La igualdad equivale a $ab=60$ con $a,b\\ne0$. $60=2^2\\cdot3\\cdot5$ tiene $12$ divisores positivos. Cada uno da una pareja positiva y otra con los dos negativos: $24$ parejas.",
+      "fuente": "adaptada de Canguro Matemático México 2023, nivel Estudiante, problema 3"
+    }
+  ]
+}
