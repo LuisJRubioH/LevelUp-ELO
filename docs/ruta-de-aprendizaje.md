@@ -61,7 +61,9 @@ paso» (`test_the_optional_complex_detour_is_never_the_next_step`).
 `src/domain/bank/ruta_10_11.py`). Desde el 2026-12-18 (delivery EU, FR-117) se bloquean como en
 8.°, pero **por unidad**: el primer paso de cada unidad está abierto y los demás se abren al
 completar el anterior; un paso ya completado sigue completado. El cartel de cada unidad abre su
-escena (`UnitScene.tsx`), con el dibujo de cada paso según `sceneImages.ts`.
+escena (`UnitScene.tsx`), con el dibujo de cada paso según `sceneImages.ts`. Desde el
+2026-12-19 (delivery PU) el mapa abre con la portada del curso y cada escena con la imagen de
+KatIA de su unidad (`unitImages.ts`).
 
 ---
 

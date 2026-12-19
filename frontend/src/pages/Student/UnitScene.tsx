@@ -9,6 +9,9 @@
  * con un candado, en lugar de esconderlo o de pedir un segundo dibujo. El estudiante ve desde el
  * principio todo lo que tiene la unidad, y el color es la recompensa de avanzar. El servidor decide
  * el estado (FR-117); aquí solo se pinta. Una tarjeta abierta abre lo mismo que su nodo del sendero.
+ *
+ * Arriba va la imagen de KatIA de la unidad, cuando la tiene (FR-121, unitImages.ts): el lugar y la
+ * época de esa unidad, como en 8.° cada escena abre con su lugar.
  */
 
 import { useTranslation } from "react-i18next";
@@ -33,12 +36,15 @@ const Lock = () => (
 export function UnitScene({
   n,
   title,
+  image,
   steps,
   onOpen,
   onClose,
 }: {
   n: number;
   title: string;
+  /** La imagen de KatIA de la unidad (FR-121), o nada. */
+  image?: string;
   steps: RouteStep[];
   onOpen: (step: RouteStep) => void;
   onClose: () => void;
@@ -48,6 +54,11 @@ export function UnitScene({
 
   return (
     <>
+      {image && (
+        <span className="lm-scene-hero">
+          <img src={image} alt="" aria-hidden="true" />
+        </span>
+      )}
       <span className="lm-sheet-k">{t("courseMap.route.unit", { n })}</span>
       <h2>{title}</h2>
       <p className="lm-scene-progress">
