@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Un club tiene $6$ cortadoras de césped iguales. Tres de ellas, trabajando juntas, cortan el césped del campo en $12$ horas. ¿Cuántas horas tardan cuatro de ellas trabajando juntas?",
+      "options": [
+        "$9$",
+        "$16$",
+        "$6$",
+        "$8$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1100,
+      "distractores": {
+        "$16$": "Cree que más máquinas tardan más",
+        "$6$": "Calcula el tiempo de las seis cortadoras",
+        "$8$": "Resta 4 horas por cada máquina que se agrega"
+      },
+      "solucion": "El trabajo total es $3\\cdot12=36$ horas-máquina. Con $4$ máquinas se tarda $\\frac{36}4=9$ horas.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 4.º de ESO, problema 7"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Una aleación de plata y cobre tiene $300$ g más de plata que de cobre. Si se le agregan $150$ g de plata y $150$ g de cobre, la plata pasa a ser el $60\\%$ del peso. ¿Cuánto pesaba la aleación al principio?",
+      "options": [
+        "$1\\,200$ g",
+        "$750$ g",
+        "$1\\,500$ g",
+        "$450$ g"
+      ],
+      "correct_option": "$1\\,200$ g",
+      "difficulty": 1400,
+      "distractores": {
+        "$750$ g": "Da el peso inicial de la plata",
+        "$1\\,500$ g": "Da el peso después de agregar los metales",
+        "$450$ g": "Da el peso inicial del cobre"
+      },
+      "solucion": "Si hay $c$ g de cobre, hay $c+300$ de plata. Después, $\\frac{c+450}{2c+600}=\\frac35$, de donde $5c+2\\,250=6c+1\\,800$ y $c=450$. La aleación pesaba $450+750=1\\,200$ g.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 4.º de ESO, problema 28"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Una lancha tarda $3$ horas en ir río abajo de $X$ a $Y$ y $5$ horas en volver río arriba. ¿Cuántas horas tardaría un tronco en flotar de $X$ a $Y$ llevado solo por la corriente?",
+      "options": [
+        "$15$",
+        "$8$",
+        "$4$",
+        "$2$"
+      ],
+      "correct_option": "$15$",
+      "difficulty": 1450,
+      "distractores": {
+        "$8$": "Suma los dos tiempos",
+        "$4$": "Promedia los dos tiempos",
+        "$2$": "Resta los dos tiempos"
+      },
+      "solucion": "Con velocidad $v$ de la lancha y $c$ de la corriente, $3(v+c)=5(v-c)$, así que $v=4c$. La distancia es $3(v+c)=15c$, y el tronco, que va a velocidad $c$, tarda $15$ horas.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 1.º de Bachillerato, problema 24"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Un ajedrecista ha jugado $20$ partidas y ha ganado $12$. Le quedan $10$ partidas. ¿Cuántas de ellas debe ganar, como mínimo, para terminar con al menos el $70\\%$ de victorias?",
+      "options": [
+        "$9$",
+        "$7$",
+        "$21$",
+        "$10$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1150,
+      "distractores": {
+        "$7$": "Pide el 70 % solo de las 10 partidas que faltan",
+        "$21$": "Da el total de victorias necesarias",
+        "$10$": "Cree que debe ganarlas todas"
+      },
+      "solucion": "En total serán $30$ partidas y el $70\\%$ es $21$. Ya tiene $12$, así que le faltan $9$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 1.º de Bachillerato, problema 8"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Se tienen cuatro números positivos. Se eligen tres, se calcula su promedio y se le suma el cuarto. Haciéndolo de las cuatro maneras posibles se obtiene $20$, $24$, $28$ y $32$. ¿Cuál es el mayor de los cuatro números?",
+      "options": [
+        "$22$",
+        "$32$",
+        "$52$",
+        "$16$"
+      ],
+      "correct_option": "$22$",
+      "difficulty": 1450,
+      "distractores": {
+        "$32$": "Cree que el mayor resultado es el mayor número",
+        "$52$": "Da la suma de los cuatro números",
+        "$16$": "Toma el número que sale con el resultado 28"
+      },
+      "solucion": "Si la suma es $S$, el resultado con el número $x$ fuera del promedio es $\\frac{S-x}3+x=\\frac S3+\\frac{2x}3$. Sumando los cuatro resultados, $\\frac{4S}3+\\frac{2S}3=2S=104$, así que $S=52$. El mayor sale de $32=\\frac{52}3+\\frac{2x}3$: $x=22$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 1.º de Bachillerato, problema 22"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Los números $a$ y $b$ cumplen $-3\\le a\\le7$ y $-6\\le b\\le4$. ¿Cuál es el mayor valor posible de $a-b$?",
+      "options": [
+        "$13$",
+        "$3$",
+        "$11$",
+        "$10$"
+      ],
+      "correct_option": "$13$",
+      "difficulty": 1150,
+      "distractores": {
+        "$3$": "Resta los extremos superiores",
+        "$11$": "Usa b = −4 en lugar de −6",
+        "$10$": "Resta los dos extremos del intervalo de a"
+      },
+      "solucion": "$a-b$ es mayor cuando $a$ es lo más grande y $b$ lo más pequeño: $7-(-6)=13$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 4.º de ESO, problema 3"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "¿Cuántos enteros $x$ cumplen $-3<2x-5\\le9$?",
+      "options": [
+        "$6$",
+        "$7$",
+        "$5$",
+        "$12$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1100,
+      "distractores": {
+        "$7$": "Incluye x = 1 aunque la primera desigualdad es estricta",
+        "$5$": "Deja fuera x = 7 aunque la segunda permite la igualdad",
+        "$12$": "Cuenta los enteros entre −3 y 9"
+      },
+      "solucion": "Sumando $5$: $2<2x\\le14$, o sea $1<x\\le7$. Los enteros son $2,3,4,5,6,7$: son $6$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "El producto de dos números positivos es $36$. ¿Cuál es el menor valor posible de su suma?",
+      "options": [
+        "$12$",
+        "$13$",
+        "$37$",
+        "$6$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 1200,
+      "distractores": {
+        "$13$": "Toma solo factores enteros como 4 y 9",
+        "$37$": "Toma los números 1 y 36",
+        "$6$": "Da uno de los números en lugar de la suma"
+      },
+      "solucion": "Por la desigualdad entre la media aritmética y la geométrica, $\\frac{a+b}2\\ge\\sqrt{ab}=6$, así que $a+b\\ge12$, con igualdad cuando $a=b=6$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "¿Para cuántos enteros $n$ se cumple $2^n<n^3$?",
+      "options": [
+        "$8$",
+        "$9$",
+        "$7$",
+        "$10$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 1500,
+      "distractores": {
+        "$9$": "Incluye n = 10 sin calcular 2^10 = 1024",
+        "$7$": "Olvida el caso n = 2",
+        "$10$": "Cuenta también n = 0 y n = 1"
+      },
+      "solucion": "Para $n\\le0$, $n^3\\le0<2^n$, y para $n=1$, $2>1$: no sirven. Se cumple para $n=2,\\dots,9$ (por ejemplo $2^9=512<729$). Con $n=10$, $1\\,024>1\\,000$, y desde ahí $2^n$ crece más rápido. Son $8$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Los números $a,b,c,d$ son enteros distintos entre $1$ y $12$. ¿Cuál es el menor valor posible de $\\frac ab+\\frac cd$?",
+      "options": [
+        "$\\frac{17}{66}$",
+        "$\\frac{35}{132}$",
+        "$\\frac{23}{132}$",
+        "$\\frac14$"
+      ],
+      "correct_option": "$\\frac{17}{66}$",
+      "difficulty": 1500,
+      "distractores": {
+        "$\\frac{35}{132}$": "Pone el 1 sobre el 12 y el 2 sobre el 11",
+        "$\\frac{23}{132}$": "Usa los denominadores 11 y 12 con el mismo numerador",
+        "$\\frac14$": "Toma 1/12 + 2/12 sin que los números sean distintos"
+      },
+      "solucion": "Los numeradores deben ser $1$ y $2$ y los denominadores $11$ y $12$. Conviene poner el numerador más grande sobre el denominador más grande: $\\frac1{11}+\\frac2{12}=\\frac{6+11}{66}=\\frac{17}{66}$, menor que $\\frac1{12}+\\frac2{11}=\\frac{35}{132}$.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 4.º de ESO, problema 28"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "¿Para qué valor de $k$ las rectas $y=3x+1$ y $y=kx-2$ son perpendiculares?",
+      "options": [
+        "$-\\frac13$",
+        "$\\frac13$",
+        "$-3$",
+        "$3$"
+      ],
+      "correct_option": "$-\\frac13$",
+      "difficulty": 1100,
+      "distractores": {
+        "$\\frac13$": "Toma el inverso sin cambiar el signo",
+        "$-3$": "Cambia el signo sin tomar el inverso",
+        "$3$": "Confunde perpendiculares con paralelas"
+      },
+      "solucion": "Dos rectas son perpendiculares cuando el producto de sus pendientes es $-1$: $3k=-1$, así que $k=-\\frac13$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "El vértice de la parábola $y=x^2-6x+c$ está sobre la recta $y=2x$. ¿Cuánto vale $c$?",
+      "options": [
+        "$15$",
+        "$9$",
+        "$6$",
+        "$3$"
+      ],
+      "correct_option": "$15$",
+      "difficulty": 1350,
+      "distractores": {
+        "$9$": "Pide que el vértice esté sobre el eje x",
+        "$6$": "Iguala c a la ordenada del vértice",
+        "$3$": "Toma la abscisa del vértice como c"
+      },
+      "solucion": "El vértice está en $x=3$, con $y=9-18+c=c-9$. Sobre la recta $y=2x$ debe valer $6$: $c-9=6$ y $c=15$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Sea $f(x)=\\frac{x+1}{x-1}$. ¿A qué es igual $f(f(x))$ para $x\\ne1$?",
+      "options": [
+        "$x$",
+        "$\\frac{x-1}{x+1}$",
+        "$\\frac{(x+1)^2}{(x-1)^2}$",
+        "$1$"
+      ],
+      "correct_option": "$x$",
+      "difficulty": 1350,
+      "distractores": {
+        "$\\frac{x-1}{x+1}$": "Cree que componer da la fracción invertida",
+        "$\\frac{(x+1)^2}{(x-1)^2}$": "Eleva la función al cuadrado en lugar de componer",
+        "$1$": "Simplifica mal y cancela todas las x"
+      },
+      "solucion": "$f(f(x))=\\dfrac{\\frac{x+1}{x-1}+1}{\\frac{x+1}{x-1}-1}=\\dfrac{\\frac{2x}{x-1}}{\\frac{2}{x-1}}=x$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "¿En cuántos puntos se cortan las gráficas de $y=|x^2-1|$ y $y=x+1$?",
+      "options": [
+        "$3$",
+        "$2$",
+        "$4$",
+        "$1$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1400,
+      "distractores": {
+        "$2$": "Quita el valor absoluto sin mirar donde x² − 1 es negativo",
+        "$4$": "Cuenta dos veces el punto con x = −1",
+        "$1$": "Solo encuentra el punto con x = 2"
+      },
+      "solucion": "Donde $x^2-1\\ge0$ (es decir $x\\le-1$ o $x\\ge1$): $x^2-1=x+1$ da $x=2$ o $x=-1$. Donde $-1<x<1$: $1-x^2=x+1$ da $x=0$ (el otro valor, $-1$, no está en ese tramo). Los puntos son $(-1,0)$, $(0,1)$ y $(2,3)$: son $3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "¿Cuál es el valor máximo de $f(x)=3\\operatorname{sen}x+4\\cos x$?",
+      "options": [
+        "$5$",
+        "$7$",
+        "$4$",
+        "$\\sqrt7$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1450,
+      "distractores": {
+        "$7$": "Suma los máximos de cada término",
+        "$4$": "Toma el mayor de los coeficientes",
+        "$\\sqrt7$": "Saca la raíz de la suma de los coeficientes"
+      },
+      "solucion": "Se escribe $3\\operatorname{sen}x+4\\cos x=5\\left(\\frac35\\operatorname{sen}x+\\frac45\\cos x\\right)=5\\operatorname{sen}(x+\\alpha)$, con $\\cos\\alpha=\\frac35$ y $\\operatorname{sen}\\alpha=\\frac45$. El máximo es $5$. Los dos términos no llegan a su máximo al mismo tiempo, por eso no da $7$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Se escriben en fila los números $1,2,2,3,3,3,4,4,4,4,\\dots$ (cada número $n$ aparece $n$ veces) hasta que el $12$ aparece $12$ veces. ¿Qué número ocupa el lugar $50$?",
+      "options": [
+        "$10$",
+        "$9$",
+        "$7$",
+        "$11$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 1200,
+      "distractores": {
+        "$9$": "Cree que el 9 termina en el lugar 50",
+        "$7$": "Divide 50 entre 7",
+        "$11$": "Cuenta los lugares desde el 0"
+      },
+      "solucion": "Hasta el $9$ hay $1+2+\\dots+9=45$ números. El $10$ ocupa los lugares $46$ a $55$, así que el lugar $50$ es un $10$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 1.º de Bachillerato, problema 12"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "En un acuario hay $1\\,280$ peces y cada $4$ horas sobrevive solo la mitad. ¿Después de cuántas horas quedarán solo $5$ peces?",
+      "options": [
+        "$32$",
+        "$8$",
+        "$256$",
+        "$28$"
+      ],
+      "correct_option": "$32$",
+      "difficulty": 1100,
+      "distractores": {
+        "$8$": "Cuenta las veces que se divide entre 2",
+        "$256$": "Divide 1280 entre 5",
+        "$28$": "Cuenta un período de menos"
+      },
+      "solucion": "$\\frac{1\\,280}5=256=2^8$: hacen falta $8$ mitades, una cada $4$ horas: $32$ horas.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 4.º de ESO, problema 15"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "En una progresión aritmética el quinto término es $17$ y el duodécimo es $45$. ¿Cuál es el vigésimo término?",
+      "options": [
+        "$77$",
+        "$73$",
+        "$81$",
+        "$61$"
+      ],
+      "correct_option": "$77$",
+      "difficulty": 1100,
+      "distractores": {
+        "$73$": "Calcula el término 19",
+        "$81$": "Suma la diferencia una vez más",
+        "$61$": "Usa la diferencia 2 en lugar de 4"
+      },
+      "solucion": "Entre el término $5$ y el $12$ hay $7$ diferencias: $d=\\frac{45-17}7=4$. El término $20$ es $45+8\\cdot4=77$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "¿Cuántos términos de la sucesión $7,11,15,19,\\dots$ son menores que $2\\,027$ y terminan en $7$?",
+      "options": [
+        "$101$",
+        "$100$",
+        "$505$",
+        "$203$"
+      ],
+      "correct_option": "$101$",
+      "difficulty": 1400,
+      "distractores": {
+        "$100$": "Olvida contar el primer término, 7",
+        "$505$": "Cuenta todos los términos menores que 2027",
+        "$203$": "Cuenta los términos impares de la sucesión"
+      },
+      "solucion": "Los términos son $7+4m$. Terminan en $7$ cuando $4m$ termina en $0$, o sea cuando $m$ es múltiplo de $5$: son $7,27,47,\\dots$, de $20$ en $20$. $7+20j<2\\,027$ da $j\\le100$: $101$ términos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Al mediodía un tren va a $180$ km/h. Durante cada media hora mantiene su velocidad y al terminarla la baja en $6$ km/h, hasta detenerse. ¿Cuántos kilómetros recorre desde el mediodía hasta detenerse?",
+      "options": [
+        "$1\\,395$",
+        "$2\\,790$",
+        "$1\\,392$",
+        "$2\\,700$"
+      ],
+      "correct_option": "$1\\,395$",
+      "difficulty": 1400,
+      "distractores": {
+        "$2\\,790$": "Suma las velocidades sin multiplicar por media hora",
+        "$1\\,392$": "Olvida la última media hora a 6 km/h",
+        "$2\\,700$": "Multiplica 180 por 15 horas"
+      },
+      "solucion": "Las velocidades son $180,174,\\dots,6$: $30$ medias horas. La distancia es $\\frac12(180+174+\\dots+6)=\\frac12\\cdot\\frac{30(180+6)}2=1\\,395$ km.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 4.º de ESO, problema 28"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "Si $x^2-4x+1=0$, ¿cuánto vale $x^2+\\frac1{x^2}$?",
+      "options": [
+        "$14$",
+        "$16$",
+        "$18$",
+        "$4$"
+      ],
+      "correct_option": "$14$",
+      "difficulty": 1300,
+      "distractores": {
+        "$16$": "Eleva x + 1/x = 4 al cuadrado y olvida restar 2",
+        "$18$": "Suma 2 en lugar de restarlo",
+        "$4$": "Cree que el valor es el mismo que el de x + 1/x"
+      },
+      "solucion": "Dividiendo entre $x$: $x+\\frac1x=4$. Al elevar al cuadrado, $x^2+2+\\frac1{x^2}=16$, así que $x^2+\\frac1{x^2}=14$.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 4.º de ESO, problema 21"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "Si $x>3$ y $\\sqrt{x^2+9}-\\sqrt{x^2-9}=3$, ¿cuánto vale $x^2$?",
+      "options": [
+        "$\\frac{45}{4}$",
+        "$18$",
+        "$\\frac{81}{4}$",
+        "$9$"
+      ],
+      "correct_option": "$\\frac{45}{4}$",
+      "difficulty": 1500,
+      "distractores": {
+        "$18$": "Confunde x² con la diferencia u² − v²",
+        "$\\frac{81}{4}$": "Encuentra la primera raíz y da su cuadrado",
+        "$9$": "Cree que x² debe ser igual a 9"
+      },
+      "solucion": "Con $u=\\sqrt{x^2+9}$ y $v=\\sqrt{x^2-9}$: $u-v=3$ y $u^2-v^2=18$, así que $u+v=6$. Entonces $u=\\frac92$ y $x^2=u^2-9=\\frac{81}4-9=\\frac{45}4$.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 4.º de ESO, problema 21"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "¿Cuánto vale el producto $\\left(1-\\frac15\\right)\\left(1-\\frac16\\right)\\left(1-\\frac17\\right)\\cdots\\left(1-\\frac1{60}\\right)$?",
+      "options": [
+        "$\\frac{1}{15}$",
+        "$\\frac{1}{60}$",
+        "$\\frac{4}{5}$",
+        "$\\frac{1}{12}$"
+      ],
+      "correct_option": "$\\frac{1}{15}$",
+      "difficulty": 1150,
+      "distractores": {
+        "$\\frac{1}{60}$": "Cancela todo menos el último denominador",
+        "$\\frac{4}{5}$": "Solo calcula el primer factor",
+        "$\\frac{1}{12}$": "Cree que el primer numerador es 5"
+      },
+      "solucion": "Cada factor es $\\frac{k-1}k$: $\\frac45\\cdot\\frac56\\cdot\\frac67\\cdots\\frac{59}{60}$. Todo se cancela menos $\\frac4{60}=\\frac1{15}$.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 4.º de ESO, problema 19"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "Si $a+b=7$ y $ab=10$, ¿cuánto vale $a^3+b^3$?",
+      "options": [
+        "$133$",
+        "$343$",
+        "$273$",
+        "$29$"
+      ],
+      "correct_option": "$133$",
+      "difficulty": 1250,
+      "distractores": {
+        "$343$": "Calcula (a + b)^3 sin restar nada",
+        "$273$": "Resta ab·(a + b) en lugar de 3ab(a + b)",
+        "$29$": "Calcula a² + b² en lugar de a³ + b³"
+      },
+      "solucion": "$a^3+b^3=(a+b)^3-3ab(a+b)=343-210=133$. (Los números son $2$ y $5$: $8+125=133$.)",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "¿Cuánto vale $\\dfrac{2026^2-1}{2025}$?",
+      "options": [
+        "$2\\,027$",
+        "$2\\,026$",
+        "$2\\,025$",
+        "$4\\,052$"
+      ],
+      "correct_option": "$2\\,027$",
+      "difficulty": 1100,
+      "distractores": {
+        "$2\\,026$": "Simplifica 2026² entre 2025 como si diera 2026",
+        "$2\\,025$": "Factoriza como (2026 − 1)²",
+        "$4\\,052$": "Duplica 2026 al quitar el cuadrado"
+      },
+      "solucion": "$2026^2-1=(2026-1)(2026+1)=2025\\cdot2027$, así que la fracción vale $2\\,027$.",
+      "fuente": "propia"
+    }
+  ]
+}

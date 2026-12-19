@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "Al dividir un número primo entre $42$, el residuo es un número compuesto. ¿Cuál es ese residuo?",
+      "options": [
+        "$25$",
+        "$35$",
+        "$9$",
+        "$15$"
+      ],
+      "correct_option": "$25$",
+      "difficulty": 1400,
+      "distractores": {
+        "$35$": "Olvida que 35 comparte el factor 7 con 42",
+        "$9$": "No ve que un residuo múltiplo de 3 haría al primo múltiplo de 3",
+        "$15$": "Busca un compuesto impar sin revisar el factor 3"
+      },
+      "solucion": "Si $p=42q+r$ con $p$ primo mayor que $42$, entonces $r$ no puede compartir factores con $42=2\\cdot3\\cdot7$, porque ese factor dividiría a $p$. Los compuestos menores que $42$ sin los factores $2$, $3$ ni $7$ solo pueden usar primos desde $5$: el único es $25$. Por ejemplo, $109=2\\cdot42+25$.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 4.º de ESO, problema 16"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿Cuál es la suma de todos los números naturales $n$ tales que $n^2+11$ es divisible por $n+3$?",
+      "options": [
+        "$27$",
+        "$17$",
+        "$10$",
+        "$41$"
+      ],
+      "correct_option": "$27$",
+      "difficulty": 1500,
+      "distractores": {
+        "$17$": "Encuentra solo el valor más grande de n",
+        "$10$": "Olvida los valores n = 1 y n = 2",
+        "$41$": "Incluye los divisores 1 y 2 de 20 dando n negativos"
+      },
+      "solucion": "$n^2+11=(n+3)(n-3)+20$, así que $n+3$ debe dividir a $20$. Con $n\\ge1$, $n+3\\in\\{4,5,10,20\\}$, es decir, $n=1,2,7,17$. La suma es $27$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 4.º de ESO, problema 24"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿Para cuántos números naturales $n>1$ la fracción $\\frac{5n+3}{n-1}$ es un número natural?",
+      "options": [
+        "$4$",
+        "$3$",
+        "$2$",
+        "$8$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1300,
+      "distractores": {
+        "$3$": "Olvida el caso n − 1 = 1",
+        "$2$": "Solo prueba divisores impares de 8",
+        "$8$": "Cuenta también los divisores negativos de 8"
+      },
+      "solucion": "$\\frac{5n+3}{n-1}=5+\\frac{8}{n-1}$. Hace falta que $n-1$ divida a $8$: $n-1\\in\\{1,2,4,8\\}$, o sea $n=2,3,5,9$. Son $4$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 4.º de ESO, problema 17"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿Cuántos enteros positivos dividen al producto de cualesquiera cuatro enteros positivos consecutivos?",
+      "options": [
+        "$8$",
+        "$4$",
+        "$24$",
+        "$6$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 1450,
+      "distractores": {
+        "$4$": "Cree que solo sirven 1, 2, 3 y 4",
+        "$24$": "Da el mayor divisor común en vez de contar sus divisores",
+        "$6$": "Cuenta los divisores de 12 en lugar de los de 24"
+      },
+      "solucion": "Entre cuatro consecutivos hay un múltiplo de $3$, uno de $4$ y otro par, así que el producto siempre es múltiplo de $24$. Como $1\\cdot2\\cdot3\\cdot4=24$, ningún número mayor sirve. Los que sirven son los divisores de $24$: $1,2,3,4,6,8,12,24$. Son $8$.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 4.º de ESO, problema 29"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿Cuál de estos números divide a $3^n+3^{n+2}$ para todo número natural $n$?",
+      "options": [
+        "$10$",
+        "$9$",
+        "$4$",
+        "$27$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 1150,
+      "distractores": {
+        "$9$": "Saca factor común 3^2 en lugar de 3^n",
+        "$4$": "Cree que la suma de dos impares es múltiplo de 4",
+        "$27$": "Toma el factor común 3^n con n = 3"
+      },
+      "solucion": "$3^n+3^{n+2}=3^n(1+9)=10\\cdot3^n$, que siempre es múltiplo de $10$. Con $n=1$ vale $30$, que no es múltiplo de $9$, de $4$ ni de $27$.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 4.º de ESO, problema 1"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Cuál es la cifra de las unidades de $2028^{2027}$?",
+      "options": [
+        "$2$",
+        "$8$",
+        "$4$",
+        "$6$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1150,
+      "distractores": {
+        "$8$": "Cree que la última cifra de una potencia es la de la base",
+        "$4$": "Usa el residuo de 2027 entre 4 corrido un lugar",
+        "$6$": "Toma el último término del ciclo 8, 4, 2, 6"
+      },
+      "solucion": "Las potencias de $8$ terminan en $8,4,2,6$ y se repiten cada $4$. Como $2027=4\\cdot506+3$, la cifra es la tercera del ciclo: $2$.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 4.º de ESO, problema 2"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "Al escribir $\\frac{25}{13}$ en forma decimal, ¿qué cifra ocupa el lugar $104$ después de la coma?",
+      "options": [
+        "$2$",
+        "$9$",
+        "$3$",
+        "$7$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1300,
+      "distractores": {
+        "$9$": "Cuenta el lugar 104 desde el ciclo sin restar los completos",
+        "$3$": "Usa el residuo de 104 entre 6 corrido un lugar",
+        "$7$": "Divide 104 entre 13 en vez de usar el período"
+      },
+      "solucion": "$\\frac{25}{13}=1{,}\\overline{923076}$, con período $6$. Como $104=6\\cdot17+2$, la cifra es la segunda del período: $2$.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 4.º de ESO, problema 3"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "Hace tres días pensé: «Dentro de cinco días será martes». ¿Qué día es mañana?",
+      "options": [
+        "lunes",
+        "domingo",
+        "martes",
+        "sábado"
+      ],
+      "correct_option": "lunes",
+      "difficulty": 1050,
+      "distractores": {
+        "domingo": "Encuentra el día de hoy y lo da como respuesta",
+        "martes": "Cree que mañana es el día del que hablaba",
+        "sábado": "Cuenta ocho días hacia atrás desde el martes"
+      },
+      "solucion": "Hace tres días más cinco días es dentro de dos días. Si dentro de dos días es martes, hoy es domingo y mañana es lunes.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 4.º de ESO, problema 8"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Cuál es la última cifra decimal de $\\frac{1}{5^{2027}}$?",
+      "options": [
+        "$8$",
+        "$5$",
+        "$2$",
+        "$6$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 1450,
+      "distractores": {
+        "$5$": "Cree que la última cifra es la de la base",
+        "$2$": "Calcula la última cifra de 2^2025",
+        "$6$": "Usa el ciclo de 2 empezando en 6"
+      },
+      "solucion": "$\\frac1{5^{2027}}=\\frac{2^{2027}}{10^{2027}}$, así que sus cifras decimales son las de $2^{2027}$ (con ceros delante). La última cifra de $2^n$ sigue el ciclo $2,4,8,6$, y $2027=4\\cdot506+3$: es $8$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 4.º de ESO, problema 12"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "El número $54\\,321$ tiene un factor primo mayor que $900$. ¿Cuál es la suma de sus otros factores primos?",
+      "options": [
+        "$22$",
+        "$19$",
+        "$3$",
+        "$57$"
+      ],
+      "correct_option": "$22$",
+      "difficulty": 1300,
+      "distractores": {
+        "$19$": "Olvida el factor 3, porque no ve que la suma de cifras es 15",
+        "$3$": "Solo encuentra el factor 3",
+        "$57$": "Multiplica los factores pequeños en lugar de sumarlos"
+      },
+      "solucion": "La suma de cifras es $15$, así que $54\\,321=3\\cdot18\\,107$, y $18\\,107=19\\cdot953$. El primo grande es $953$ y los otros suman $3+19=22$.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 4.º de ESO, problema 23"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Cuál de estos números tiene más divisores positivos?",
+      "options": [
+        "$120$",
+        "$100$",
+        "$98$",
+        "$81$"
+      ],
+      "correct_option": "$120$",
+      "difficulty": 1100,
+      "distractores": {
+        "$100$": "Cree que el número más redondo tiene más divisores",
+        "$98$": "Cuenta como divisores solo las parejas que multiplican 98",
+        "$81$": "Cree que una potencia alta da muchos divisores"
+      },
+      "solucion": "$120=2^3\\cdot3\\cdot5$ tiene $4\\cdot2\\cdot2=16$ divisores; $100=2^2\\cdot5^2$ tiene $9$; $98=2\\cdot7^2$ tiene $6$; $81=3^4$ tiene $5$.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 4.º de ESO, problema 2"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Cuál es la suma de los factores primos de $2^{10}-1$?",
+      "options": [
+        "$45$",
+        "$34$",
+        "$14$",
+        "$1\\,023$"
+      ],
+      "correct_option": "$45$",
+      "difficulty": 1400,
+      "distractores": {
+        "$34$": "Factoriza 1023 como 3·341 sin descomponer 341",
+        "$14$": "Suma solo los factores de 2^5 − 1 y 3",
+        "$1\\,023$": "Cree que 2^10 − 1 es primo"
+      },
+      "solucion": "$2^{10}-1=(2^5-1)(2^5+1)=31\\cdot33=3\\cdot11\\cdot31$. La suma es $3+11+31=45$.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 4.º de ESO, problema 5"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "Cuatro niños tienen edades distintas, todas menores de $18$ años, y el producto de sus edades es $2\\,025$. ¿Cuál es la suma de sus edades?",
+      "options": [
+        "$32$",
+        "$36$",
+        "$28$",
+        "$24$"
+      ],
+      "correct_option": "$32$",
+      "difficulty": 1400,
+      "distractores": {
+        "$36$": "Usa las edades 1, 9, 15 y 15, que se repiten",
+        "$28$": "Usa 5, 5, 9 y 9 sin pedir que sean distintas",
+        "$24$": "Reparte 2025 como 3, 3, 15 y 15"
+      },
+      "solucion": "$2\\,025=3^4\\cdot5^2$. Con cuatro factores distintos menores que $18$, los que tienen $5$ son $5$ o $15$, y hacen falta dos de ellos con un $5$ cada uno: $5$ y $15$, que se llevan $3^1$. Quedan $3^3=27$ para dos edades distintas menores de $18$: $3$ y $9$. Las edades son $3,5,9,15$ y suman $32$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 1.º de Bachillerato, problema 20"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "María tiene $84$ manzanas, $126$ peras y $210$ naranjas. Quiere repartir toda la fruta en montones iguales, sin que sobre nada. ¿Cuál es el mayor número de montones que puede hacer?",
+      "options": [
+        "$42$",
+        "$21$",
+        "$14$",
+        "$1\\,260$"
+      ],
+      "correct_option": "$42$",
+      "difficulty": 1050,
+      "distractores": {
+        "$21$": "Toma el máximo común divisor de 84 y 210 y lo divide entre 2",
+        "$14$": "Divide 420 frutas entre 30 montones",
+        "$1\\,260$": "Calcula el mínimo común múltiplo"
+      },
+      "solucion": "El número de montones debe dividir a $84$, $126$ y $210$. El mayor es su máximo común divisor: $42$ (cada montón con $2$ manzanas, $3$ peras y $5$ naranjas).",
+      "fuente": "adaptada de Canguro Matemático España 2018, 1.º de Bachillerato, problema 7"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "Se empacan $72$ manzanas y $72$ peras en cajas. Todas las cajas llevan el mismo número de manzanas, y cada caja lleva al menos una pera pero ninguna dos cajas el mismo número de peras. ¿Cuál es el mayor número de cajas posible?",
+      "options": [
+        "$9$",
+        "$11$",
+        "$12$",
+        "$72$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1450,
+      "distractores": {
+        "$11$": "Solo exige que 1 + 2 + … + k no pase de 72",
+        "$12$": "Toma el divisor de 72 más cercano a 11 por arriba",
+        "$72$": "Pone una manzana por caja sin mirar las peras"
+      },
+      "solucion": "El número de cajas $k$ debe dividir a $72$ (manzanas iguales) y, con peras distintas y al menos una, se necesitan al menos $1+2+\\dots+k=\\frac{k(k+1)}2$ peras, así que $k\\le11$. El mayor divisor de $72$ que no pasa de $11$ es $9$, y sirve: peras $1,\\dots,8$ y $36$.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 1.º de Bachillerato, problema 19"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "Tres luces parpadean cada $15$, $20$ y $25$ segundos. A las 8:00:00 parpadearon juntas. ¿Cuántas veces parpadean juntas desde las 8:00:00 hasta las 9:00:00, contando ambas?",
+      "options": [
+        "$13$",
+        "$12$",
+        "$6$",
+        "$60$"
+      ],
+      "correct_option": "$13$",
+      "difficulty": 1250,
+      "distractores": {
+        "$12$": "No cuenta el parpadeo de las 8:00:00",
+        "$6$": "Usa el producto 15·20·25 en lugar del mínimo común múltiplo",
+        "$60$": "Usa el máximo común divisor de 5 segundos"
+      },
+      "solucion": "Parpadean juntas cada $\\operatorname{mcm}(15,20,25)=300$ segundos, es decir, cada $5$ minutos. En una hora hay $12$ intervalos de $5$ minutos, y contando el primer y el último parpadeo son $13$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "Dos números naturales suman $88$, su máximo común divisor es $8$ y su mínimo común múltiplo es $240$. ¿Cuál es el mayor de los dos?",
+      "options": [
+        "$48$",
+        "$40$",
+        "$80$",
+        "$60$"
+      ],
+      "correct_option": "$48$",
+      "difficulty": 1350,
+      "distractores": {
+        "$40$": "Encuentra la pareja y da el menor",
+        "$80$": "Toma 8 y 80, que suman 88 pero no tienen mcm 240",
+        "$60$": "Divide 240 entre 4"
+      },
+      "solucion": "Si son $8x$ y $8y$ con $x,y$ primos entre sí, entonces $x+y=11$ y $8xy=240$, o sea $xy=30$. Así $x=5$, $y=6$ y los números son $40$ y $48$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "¿Cuál es la suma del mayor y el menor número de tres cifras cuyas cifras suman $11$?",
+      "options": [
+        "$1\\,039$",
+        "$1\\,021$",
+        "$1\\,129$",
+        "$1\\,030$"
+      ],
+      "correct_option": "$1\\,039$",
+      "difficulty": 1150,
+      "distractores": {
+        "$1\\,021$": "Toma 101 como el menor sin revisar la suma de cifras",
+        "$1\\,129$": "Toma 920 como el mayor pero 209 como el menor",
+        "$1\\,030$": "Toma 911 como el mayor"
+      },
+      "solucion": "El mayor pone la cifra más grande adelante: $920$. El menor pone la más pequeña adelante y lo más posible atrás: $119$. La suma es $1\\,039$.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 4.º de ESO, problema 9"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "¿Cuál es la suma de las cifras del número $10^{50}-37$?",
+      "options": [
+        "$441$",
+        "$450$",
+        "$432$",
+        "$459$"
+      ],
+      "correct_option": "$441$",
+      "difficulty": 1400,
+      "distractores": {
+        "$450$": "Cree que el número tiene 50 nueves",
+        "$432$": "Cuenta los 48 nueves y olvida las dos últimas cifras",
+        "$459$": "Cuenta 49 nueves y suma 6 + 3"
+      },
+      "solucion": "$10^{50}-1$ son $50$ nueves; al restar $36$ más, las dos últimas cifras pasan de $99$ a $63$. Quedan $48$ nueves seguidos de $63$: la suma es $48\\cdot9+6+3=441$.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 4.º de ESO, problema 23"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "La suma de las seis cifras del número $\\overline{aaaabb}$ es igual al número de dos cifras $\\overline{ab}$. ¿Cuánto vale $a+b$?",
+      "options": [
+        "$7$",
+        "$10$",
+        "$16$",
+        "$12$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1350,
+      "distractores": {
+        "$10$": "Iguala la suma al número ba",
+        "$16$": "Da como respuesta el número ab",
+        "$12$": "Prueba a = 2, b = 10 sin ver que b debe ser una cifra"
+      },
+      "solucion": "$4a+2b=10a+b$ da $b=6a$. Como $b$ es una cifra y $a\\ge1$, solo sirve $a=1$, $b=6$: el número es $111\\,166$, cuyas cifras suman $16$. Entonces $a+b=7$.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 1.º de Bachillerato, problema 18"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "$X$ es un número natural tal que $X+2027$ es un número capicúa de cuatro cifras. ¿Cuál es la diferencia entre el mayor y el menor valor posible de $X$?",
+      "options": [
+        "$7\\,887$",
+        "$7\\,972$",
+        "$7\\,999$",
+        "$7\\,777$"
+      ],
+      "correct_option": "$7\\,887$",
+      "difficulty": 1350,
+      "distractores": {
+        "$7\\,972$": "Da el mayor valor de X en lugar de la diferencia",
+        "$7\\,999$": "Toma como capicúas 2000 y 9999",
+        "$7\\,777$": "Toma el menor capicúa como 2222"
+      },
+      "solucion": "Los capicúas de cuatro cifras mayores que $2027$ van de $2112$ a $9999$. Así $X$ va de $2112-2027=85$ a $9999-2027=7\\,972$, y la diferencia es $9999-2112=7\\,887$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 4.º de ESO, problema 13"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "¿Cuántos números naturales $A$ cumplen que uno y solo uno de los números $A$ y $A+30$ tiene cuatro cifras?",
+      "options": [
+        "$60$",
+        "$30$",
+        "$31$",
+        "$9\\,000$"
+      ],
+      "correct_option": "$60$",
+      "difficulty": 1300,
+      "distractores": {
+        "$30$": "Solo cuenta los A de tres cifras con A + 30 de cuatro",
+        "$31$": "Cuenta de 969 a 999",
+        "$9\\,000$": "Cuenta todos los números de cuatro cifras"
+      },
+      "solucion": "Pasa cuando $A$ tiene tres cifras y $A+30$ cuatro ($970\\le A\\le999$: $30$ números) o cuando $A$ tiene cuatro y $A+30$ cinco ($9\\,970\\le A\\le9\\,999$: otros $30$). Total $60$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 1.º de Bachillerato, problema 12"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "Un equipo jugó $30$ partidos y sumó $70$ puntos ($3$ por partido ganado, $1$ por empate y $0$ por derrota). ¿Cuál es el mayor número de partidos que pudo perder?",
+      "options": [
+        "$6$",
+        "$7$",
+        "$10$",
+        "$0$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1400,
+      "distractores": {
+        "$7$": "Toma 23 victorias y ningún empate, que suman 69 puntos",
+        "$10$": "Toma 20 victorias y 10 empates",
+        "$0$": "Cree que con tantos puntos no pudo perder"
+      },
+      "solucion": "Con $g$ victorias y $e$ empates, $3g+e=70$ y las derrotas son $30-g-e=30-g-(70-3g)=2g-40$. Crece con $g$, y $g\\le23$ porque $e\\ge0$. Con $g=23$, $e=1$: $6$ derrotas.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 4.º de ESO, problema 10"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "Tres canguros pesan un número entero de kilos cada uno, todos distintos, y juntos pesan $100$ kg. ¿Cuánto puede pesar, como máximo, el más liviano?",
+      "options": [
+        "$32$",
+        "$33$",
+        "$31$",
+        "$34$"
+      ],
+      "correct_option": "$32$",
+      "difficulty": 1150,
+      "distractores": {
+        "$33$": "Divide 100 entre 3 y redondea",
+        "$31$": "Exige que los pesos sean consecutivos y sumen exactamente 99",
+        "$34$": "Confunde el más liviano con el más pesado"
+      },
+      "solucion": "Si el más liviano pesa $a$, los otros pesan al menos $a+1$ y $a+2$: $3a+3\\le100$, así que $a\\le32$. Se logra con $32$, $33$ y $35$.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 1.º de Bachillerato, problema 7"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "¿Cuántas soluciones en enteros no negativos $(x,y)$ tiene la ecuación $2x+3y=30$?",
+      "options": [
+        "$6$",
+        "$5$",
+        "$4$",
+        "$10$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1200,
+      "distractores": {
+        "$5$": "Olvida la solución con y = 0",
+        "$4$": "Exige que x y y sean positivos",
+        "$10$": "Toma y de 0 a 9 sin revisar la paridad"
+      },
+      "solucion": "$3y=30-2x$ es par, así que $y$ es par: $y=0,2,4,6,8,10$, con $x=15,12,9,6,3,0$. Son $6$.",
+      "fuente": "propia"
+    }
+  ]
+}

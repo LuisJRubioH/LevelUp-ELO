@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "Luca arma una contraseña de seis caracteres: los cuatro primeros son las letras L, U, C, A en ese orden, cada una en mayúscula o en minúscula, y los dos últimos son dos dígitos distintos. ¿Cuántas contraseñas puede armar?",
+      "options": [
+        "$1\\,440$",
+        "$1\\,600$",
+        "$720$",
+        "$98$"
+      ],
+      "correct_option": "$1\\,440$",
+      "difficulty": 1150,
+      "distractores": {
+        "$1\\,600$": "Permite que los dos dígitos sean iguales",
+        "$720$": "Cuenta 8 formas de escribir las letras en lugar de 16",
+        "$98$": "Suma las opciones de letras y de dígitos"
+      },
+      "solucion": "Cada letra tiene $2$ formas: $2^4=16$. Los dos dígitos distintos se eligen en orden de $10\\cdot9=90$ maneras. Total $16\\cdot90=1\\,440$.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 4.º de ESO, problema 20"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "¿Cuántos números de tres cifras cumplen que dos cifras vecinas cualesquiera difieren exactamente en $4$?",
+      "options": [
+        "$14$",
+        "$12$",
+        "$16$",
+        "$9$"
+      ],
+      "correct_option": "$14$",
+      "difficulty": 1350,
+      "distractores": {
+        "$12$": "Olvida los números que empiezan por 4",
+        "$16$": "Acepta números que empiezan por 0",
+        "$9$": "Cuenta solo los que suben o solo los que bajan"
+      },
+      "solucion": "Desde cada cifra solo se puede pasar a la que está $4$ arriba o $4$ abajo: $0,1,2,3$ solo suben, $6,7,8,9$ solo bajan y $4$ y $5$ van en los dos sentidos. Empezando por cada cifra de $1$ a $9$ salen: $151,159,262,373,404,484,515,595,626,737,840,848,951,959$. Son $14$.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 1.º de Bachillerato, problema 19"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "Entre las ciudades $A$ y $B$ hay $5$ carreteras, entre $B$ y $C$ hay $3$, y entre $A$ y $C$ hay $2$ directas. ¿De cuántas maneras se puede ir de $A$ a $C$ y volver a $A$ sin usar dos veces la misma carretera?",
+      "options": [
+        "$182$",
+        "$289$",
+        "$120$",
+        "$240$"
+      ],
+      "correct_option": "$182$",
+      "difficulty": 1500,
+      "distractores": {
+        "$289$": "Cuenta 17 rutas de ida y 17 de vuelta",
+        "$120$": "Solo cuenta ida y vuelta pasando por B",
+        "$240$": "Permite repetir la carretera de A a B si cambia la de B a C"
+      },
+      "solucion": "Por $B$ a la ida y a la vuelta: $(5\\cdot3)(4\\cdot2)=120$. Por $B$ a la ida y directo a la vuelta: $15\\cdot2=30$; al revés, otros $30$. Directo las dos veces: $2\\cdot1=2$. Total $120+30+30+2=182$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "¿Cuántos divisores positivos tiene $720$?",
+      "options": [
+        "$30$",
+        "$24$",
+        "$7$",
+        "$15$"
+      ],
+      "correct_option": "$30$",
+      "difficulty": 1150,
+      "distractores": {
+        "$24$": "Factoriza 720 como 2^3 · 3^2 · 10",
+        "$7$": "Suma los exponentes 4 + 2 + 1",
+        "$15$": "Cuenta solo la mitad, una por pareja de divisores"
+      },
+      "solucion": "$720=2^4\\cdot3^2\\cdot5$. Un divisor elige el exponente de cada primo: $5\\cdot3\\cdot2=30$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "¿Cuántos números de tres cifras distintas se pueden formar con las cifras $0$, $1$, $2$, $3$ y $4$?",
+      "options": [
+        "$48$",
+        "$60$",
+        "$100$",
+        "$24$"
+      ],
+      "correct_option": "$48$",
+      "difficulty": 1100,
+      "distractores": {
+        "$60$": "Permite que el número empiece por 0",
+        "$100$": "Permite repetir cifras pero no empezar por 0",
+        "$24$": "Olvida usar la cifra 0"
+      },
+      "solucion": "La primera cifra no puede ser $0$: $4$ opciones. La segunda puede ser cualquiera menos la primera: $4$. La tercera: $3$. Total $4\\cdot4\\cdot3=48$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "En un grupo de $7$ personas se elige un comité de $3$, y uno de los tres es el presidente. ¿De cuántas maneras se puede hacer?",
+      "options": [
+        "$105$",
+        "$35$",
+        "$210$",
+        "$21$"
+      ],
+      "correct_option": "$105$",
+      "difficulty": 1150,
+      "distractores": {
+        "$35$": "Elige el comité pero olvida al presidente",
+        "$210$": "Ordena a los tres miembros como si todos tuvieran cargo",
+        "$21$": "Elige solo a los dos miembros que no son presidente"
+      },
+      "solucion": "Hay $\\binom73=35$ comités y en cada uno $3$ formas de elegir presidente: $105$. También: $7$ opciones de presidente y $\\binom62=15$ de los otros dos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "¿De cuántas maneras se pueden ordenar las letras de la palabra CANGURO de modo que las tres vocales queden juntas?",
+      "options": [
+        "$720$",
+        "$120$",
+        "$5\\,040$",
+        "$144$"
+      ],
+      "correct_option": "$720$",
+      "difficulty": 1300,
+      "distractores": {
+        "$120$": "Trata las vocales como bloque sin ordenarlas dentro",
+        "$5\\,040$": "Cuenta todos los ordenamientos de las siete letras",
+        "$144$": "Ordena las vocales y las consonantes por separado"
+      },
+      "solucion": "Con las vocales A, U, O como un bloque quedan $5$ objetos: $5!=120$ órdenes. Dentro del bloque las vocales se ordenan de $3!=6$ maneras. Total $720$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "Se marcan $8$ puntos sobre una circunferencia. ¿Cuántos cuadriláteros tienen sus cuatro vértices entre esos puntos?",
+      "options": [
+        "$70$",
+        "$1\\,680$",
+        "$56$",
+        "$32$"
+      ],
+      "correct_option": "$70$",
+      "difficulty": 1100,
+      "distractores": {
+        "$1\\,680$": "Cuenta los cuadriláteros con los vértices en orden",
+        "$56$": "Cuenta los triángulos en lugar de los cuadriláteros",
+        "$32$": "Multiplica 8 por 4"
+      },
+      "solucion": "Cuatro puntos de una circunferencia siempre forman un cuadrilátero convexo, y cada elección da uno: $\\binom84=70$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "¿Cuántos números de cuatro cifras tienen sus cifras en orden creciente o igual de izquierda a derecha (como $1\\,224$ o $3\\,779$)?",
+      "options": [
+        "$495$",
+        "$126$",
+        "$715$",
+        "$6\\,561$"
+      ],
+      "correct_option": "$495$",
+      "difficulty": 1550,
+      "distractores": {
+        "$126$": "Exige que las cifras sean estrictamente crecientes",
+        "$715$": "Permite la cifra 0",
+        "$6\\,561$": "Cuenta todas las elecciones de cifras de 1 a 9"
+      },
+      "solucion": "El $0$ no puede aparecer (tendría que ir primero). Un número así queda determinado por cuántas veces usa cada cifra de $1$ a $9$, con un total de $4$: son las combinaciones con repetición $\\binom{9+4-1}{4}=\\binom{12}4=495$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "Se va a formar un equipo de $5$ personas con $6$ hombres y $4$ mujeres, y el equipo debe tener al menos $2$ mujeres. ¿Cuántos equipos son posibles?",
+      "options": [
+        "$186$",
+        "$252$",
+        "$120$",
+        "$756$"
+      ],
+      "correct_option": "$186$",
+      "difficulty": 1400,
+      "distractores": {
+        "$252$": "Cuenta todos los equipos sin la condición",
+        "$120$": "Solo cuenta los equipos con exactamente 2 mujeres",
+        "$756$": "Elige 2 mujeres y luego 3 personas cualesquiera, contando repetidos"
+      },
+      "solucion": "Por casos: $2$ mujeres, $\\binom42\\binom63=120$; $3$ mujeres, $\\binom43\\binom62=60$; $4$ mujeres, $\\binom44\\binom61=6$. Total $186$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "¿Cuántos números de cuatro cifras tienen exactamente tres cifras iguales (como $7\\,077$ o $5\\,552$)?",
+      "options": [
+        "$324$",
+        "$360$",
+        "$351$",
+        "$90$"
+      ],
+      "correct_option": "$324$",
+      "difficulty": 1450,
+      "distractores": {
+        "$360$": "Cuenta también los que empiezan por 0",
+        "$351$": "Solo descarta los que empiezan por 0 seguido de tres cifras iguales",
+        "$90$": "Elige la cifra repetida y la otra pero no su posición"
+      },
+      "solucion": "Se elige la cifra que se repite ($10$ opciones), la otra cifra ($9$) y el lugar de la otra cifra ($4$): $360$ escrituras. Hay que quitar las que empiezan por $0$: con el $0$ repetido y la otra cifra en uno de los tres últimos lugares ($3\\cdot9=27$), o con el $0$ como cifra única al principio ($9$). Quedan $360-36=324$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "En un torneo de $5$ equipos cada equipo juega una vez contra cada uno de los demás. Ganar da $3$ puntos, empatar $1$ y perder $0$. ¿Cuál de estos números no puede ser la suma de los puntos de todos los equipos?",
+      "options": [
+        "$19$",
+        "$30$",
+        "$20$",
+        "$25$"
+      ],
+      "correct_option": "$19$",
+      "difficulty": 1300,
+      "distractores": {
+        "$30$": "Cree que no puede haber ningún empate",
+        "$20$": "Cree que no todos los partidos pueden terminar empatados",
+        "$25$": "Cree que el total debe ser múltiplo de 3"
+      },
+      "solucion": "Hay $\\binom52=10$ partidos. Uno con ganador reparte $3$ puntos y uno empatado $2$. Con $e$ empates el total es $30-e$, con $0\\le e\\le10$: cualquier valor de $20$ a $30$. El $19$ no se puede.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 4.º de ESO, problema 9"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "En un congreso hay $10$ asistentes, $A_1,\\dots,A_{10}$. Para cada $i$ de $1$ a $9$, la persona $A_i$ saludó de mano exactamente a $i$ personas. Nadie se saluda a sí mismo ni saluda dos veces a la misma persona. ¿A cuántas personas saludó $A_{10}$?",
+      "options": [
+        "$5$",
+        "$9$",
+        "$10$",
+        "$4$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1650,
+      "distractores": {
+        "$9$": "Supone que el último saludó a todos",
+        "$10$": "Cuenta un saludo consigo mismo",
+        "$4$": "Hace bien el emparejamiento pero cuenta un nivel menos"
+      },
+      "solucion": "$A_9$ saludó a todos menos a uno, que tiene que ser $A_1$ (que solo saludó a uno, a $A_9$). Quitando a $A_9$ y $A_1$, $A_8$ saludó a todos los que quedan menos a $A_2$, y así sucesivamente: los pares $(A_9,A_1)$, $(A_8,A_2)$, $(A_7,A_3)$, $(A_6,A_4)$. $A_{10}$ saludó a $A_9,A_8,A_7,A_6$ y $A_5$: a $5$ personas.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 1.º de Bachillerato, problema 30"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "En un país cada mes tiene $36$ días, numerados del $1$ al $36$. Son festivos los días cuyo número es divisible por $4$ y los días cuyo número es primo. ¿Cuántos días no festivos tiene un mes?",
+      "options": [
+        "$16$",
+        "$17$",
+        "$25$",
+        "$15$"
+      ],
+      "correct_option": "$16$",
+      "difficulty": 1150,
+      "distractores": {
+        "$17$": "Cuenta el 2 dos veces, como primo y como par",
+        "$25$": "Solo quita los días divisibles por 4",
+        "$15$": "Cuenta el 1 como número primo"
+      },
+      "solucion": "Los múltiplos de $4$ hasta $36$ son $9$ y los primos son $11$ ($2,3,5,7,11,13,17,19,23,29,31$). Ningún múltiplo de $4$ es primo, así que hay $20$ festivos y $16$ días no festivos.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 1.º de Bachillerato, problema 25"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "Se escriben doce números reales distintos. Se subraya cada número que sea igual al producto de los otros once. ¿Cuántos números, como máximo, pueden quedar subrayados?",
+      "options": [
+        "$2$",
+        "$1$",
+        "$12$",
+        "$0$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1600,
+      "distractores": {
+        "$1$": "Cree que solo un número puede ser el producto de los demás",
+        "$12$": "Supone que todos pueden cumplir la condición a la vez",
+        "$0$": "Cree que la condición nunca se puede cumplir"
+      },
+      "solucion": "Si $P$ es el producto de los doce, un número $a$ subrayado cumple $a=\\frac Pa$, o sea $a^2=P$. Solo hay dos números con cuadrado $P$: $\\sqrt P$ y $-\\sqrt P$. Y se pueden tener los dos: con $5$, $-5$ y diez números de producto $-1$ (por ejemplo $1,-1,2,\\frac12,3,\\frac13,4,\\frac14,6,\\frac16$), el producto total es $25$ y tanto $5$ como $-5$ quedan subrayados.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 1.º de Bachillerato, problema 29"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "En un salón hay $35$ estudiantes. ¿Cuál es el mayor número $k$ para el que se puede asegurar que al menos $k$ de ellos cumplen años el mismo mes?",
+      "options": [
+        "$3$",
+        "$2$",
+        "$4$",
+        "$12$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1150,
+      "distractores": {
+        "$2$": "Divide 35 entre 12 y toma la parte entera",
+        "$4$": "Redondea 35 entre 12 hacia arriba dos veces",
+        "$12$": "Confunde los estudiantes con los meses"
+      },
+      "solucion": "Con $2$ por mes caben $24$ estudiantes, y con $3$ por mes, $36$. Con $35$ estudiantes algún mes tiene al menos $\\lceil35/12\\rceil=3$, y se puede repartir para que ninguno tenga $4$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "Se eligen puntos dentro de un cuadrado de lado $2$ (incluyendo el borde). ¿Cuántos puntos hay que elegir, como mínimo, para asegurar que dos de ellos estén a distancia menor o igual que $\\sqrt2$?",
+      "options": [
+        "$5$",
+        "$4$",
+        "$9$",
+        "$3$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1450,
+      "distractores": {
+        "$4$": "Divide el cuadrado en 4 partes pero no agrega el punto extra",
+        "$9$": "Divide el cuadrado en 9 partes",
+        "$3$": "Cree que con tres puntos dos quedan cerca"
+      },
+      "solucion": "Se parte el cuadrado en $4$ cuadrados de lado $1$, cuya diagonal mide $\\sqrt2$. Con $5$ puntos, dos caen en el mismo cuadradito y están a distancia a lo más $\\sqrt2$. Con $4$ no alcanza: las cuatro esquinas están a distancia $2$ o más.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "Se eligen números distintos del conjunto $\\{1,2,\\dots,20\\}$. ¿Cuántos hay que elegir, como mínimo, para asegurar que uno de ellos sea divisor de otro?",
+      "options": [
+        "$11$",
+        "$10$",
+        "$21$",
+        "$8$"
+      ],
+      "correct_option": "$11$",
+      "difficulty": 1650,
+      "distractores": {
+        "$10$": "Encuentra los 10 grupos pero no suma uno",
+        "$21$": "Cree que hay que tomar todos los números",
+        "$8$": "Cuenta solo los primos hasta 20"
+      },
+      "solucion": "Cada número es $2^k\\cdot m$ con $m$ impar, y hay $10$ impares posibles $m=1,3,\\dots,19$. Dos números con el mismo $m$ cumplen que uno divide al otro. Con $11$ números, dos comparten $m$. Con $10$ no basta: $11,12,\\dots,20$ no tiene ningún par así.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "Una bolsa tiene $5$ bolas rojas, $7$ azules y $9$ verdes. Sacando sin mirar, ¿cuántas bolas hay que sacar para asegurar dos de colores distintos?",
+      "options": [
+        "$10$",
+        "$3$",
+        "$4$",
+        "$8$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 1100,
+      "distractores": {
+        "$3$": "Piensa que tres colores obligan a tres bolas",
+        "$4$": "Toma una de cada color más una",
+        "$8$": "Toma el peor caso con las bolas azules"
+      },
+      "solucion": "En el peor caso salen primero las $9$ verdes, todas iguales. La siguiente es de otro color: hacen falta $10$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "¿Cuál es la menor cantidad de enteros que hay que tomar para asegurar que dos de ellos tengan cuadrados que terminen en la misma cifra?",
+      "options": [
+        "$7$",
+        "$11$",
+        "$6$",
+        "$5$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1400,
+      "distractores": {
+        "$11$": "Supone que los cuadrados pueden terminar en cualquier cifra",
+        "$6$": "Encuentra las 6 terminaciones pero no suma uno",
+        "$5$": "Olvida la terminación 0"
+      },
+      "solucion": "Un cuadrado solo puede terminar en $0,1,4,5,6$ o $9$: hay $6$ terminaciones. Con $7$ enteros, dos cuadrados comparten la última cifra; con $0,1,2,3,4,5$ no pasa.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Un dado tiene en sus caras los números $-2,-1,0,1,2,3$. Se lanza dos veces y se multiplican los resultados. ¿Cuál es la probabilidad de que el producto sea positivo?",
+      "options": [
+        "$\\frac{13}{36}$",
+        "$\\frac13$",
+        "$\\frac{1}{2}$",
+        "$\\frac{9}{36}$"
+      ],
+      "correct_option": "$\\frac{13}{36}$",
+      "difficulty": 1300,
+      "distractores": {
+        "$\\frac13$": "Cuenta la probabilidad de producto negativo",
+        "$\\frac{1}{2}$": "Cree que positivo y negativo son igual de probables",
+        "$\\frac{9}{36}$": "Solo cuenta los casos con los dos números positivos"
+      },
+      "solucion": "Es positivo si ambos son positivos ($3\\cdot3=9$ casos) o ambos negativos ($2\\cdot2=4$). Son $13$ de $36$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 1.º de Bachillerato, problema 22"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se elige al azar un número del $1$ al $60$. ¿Cuál es la probabilidad de que sea divisible por $4$ o por $6$?",
+      "options": [
+        "$\\frac13$",
+        "$\\frac{5}{12}$",
+        "$\\frac14$",
+        "$\\frac{1}{12}$"
+      ],
+      "correct_option": "$\\frac13$",
+      "difficulty": 1200,
+      "distractores": {
+        "$\\frac{5}{12}$": "Suma los múltiplos de 4 y de 6 sin restar los de 12",
+        "$\\frac14$": "Solo cuenta los múltiplos de 4",
+        "$\\frac{1}{12}$": "Cuenta solo los múltiplos de 12"
+      },
+      "solucion": "Hay $15$ múltiplos de $4$, $10$ de $6$ y $5$ de $12$. Son divisibles por $4$ o por $6$: $15+10-5=20$, y $\\frac{20}{60}=\\frac13$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se lanzan dos dados comunes. ¿Cuál es la probabilidad de que la suma sea múltiplo de $4$?",
+      "options": [
+        "$\\frac14$",
+        "$\\frac{2}{9}$",
+        "$\\frac13$",
+        "$\\frac{5}{36}$"
+      ],
+      "correct_option": "$\\frac14$",
+      "difficulty": 1150,
+      "distractores": {
+        "$\\frac{2}{9}$": "Olvida la suma 12",
+        "$\\frac13$": "Cuenta tres sumas posibles entre once",
+        "$\\frac{5}{36}$": "Solo cuenta la suma 8"
+      },
+      "solucion": "Las sumas $4$, $8$ y $12$ salen de $3$, $5$ y $1$ maneras: $9$ de $36$, es decir, $\\frac14$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Una caja tiene $4$ bolas rojas y $3$ azules. Se sacan dos sin devolver la primera. ¿Cuál es la probabilidad de que sean de distinto color?",
+      "options": [
+        "$\\frac47$",
+        "$\\frac27$",
+        "$\\frac{24}{49}$",
+        "$\\frac12$"
+      ],
+      "correct_option": "$\\frac47$",
+      "difficulty": 1300,
+      "distractores": {
+        "$\\frac27$": "Cuenta solo el orden roja y luego azul",
+        "$\\frac{24}{49}$": "Calcula como si devolviera la primera bola",
+        "$\\frac12$": "Supone que los dos colores son igual de probables"
+      },
+      "solucion": "Roja y luego azul: $\\frac47\\cdot\\frac36=\\frac{12}{42}$. Azul y luego roja: $\\frac37\\cdot\\frac46=\\frac{12}{42}$. Total $\\frac{24}{42}=\\frac47$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se elige al azar un divisor positivo de $72$. ¿Cuál es la probabilidad de que sea un cuadrado perfecto?",
+      "options": [
+        "$\\frac13$",
+        "$\\frac14$",
+        "$\\frac16$",
+        "$\\frac{1}{2}$"
+      ],
+      "correct_option": "$\\frac13$",
+      "difficulty": 1400,
+      "distractores": {
+        "$\\frac14$": "Olvida el divisor 1",
+        "$\\frac16$": "Cuenta solo 4 y 36",
+        "$\\frac{1}{2}$": "Cuenta los divisores pares"
+      },
+      "solucion": "$72=2^3\\cdot3^2$ tiene $4\\cdot3=12$ divisores. Son cuadrados los de exponentes pares: $2^0$ o $2^2$, y $3^0$ o $3^2$: $1,4,9,36$. La probabilidad es $\\frac4{12}=\\frac13$.",
+      "fuente": "propia"
+    }
+  ]
+}
