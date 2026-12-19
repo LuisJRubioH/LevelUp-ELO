@@ -71,6 +71,8 @@ CONTENT = {
             {
                 "id": "ICE1",
                 "kind": "numeric",
+                "image_slot": True,
+                "image": "/leccion/06-alg-n2-troqueles/s00-ice1-sacos.webp",
                 "prompt": (
                     "En el patio se cierra un fardo juntando 3 sacos de 8 arrobas cada "
                     "uno. ¿Cuántas arrobas pesa el fardo cerrado?"
@@ -81,6 +83,8 @@ CONTENT = {
             {
                 "id": "ICE2",
                 "kind": "single_select",
+                "image_slot": True,
+                "image": "/leccion/06-alg-n2-troqueles/s00-ice2-fardo-cerrado.webp",
                 "prompt": (
                     "Ese mismo fardo llega a destino y hay que repartirlo otra vez en "
                     "sacos de 8 arrobas. ¿Cuántos sacos salen?"
@@ -95,6 +99,8 @@ CONTENT = {
             {
                 "id": "ICE3",
                 "kind": "single_select",
+                "image_slot": True,
+                "image": "/leccion/06-alg-n2-troqueles/s00-ice3-dos-puertas.webp",
                 "prompt": (
                     "Si abres un fardo y vuelves a juntar exactamente lo que sacaste, "
                     "¿qué tiene que darte?"

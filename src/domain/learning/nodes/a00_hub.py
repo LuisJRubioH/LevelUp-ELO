@@ -79,6 +79,8 @@ CONTENT = {
             {
                 "id": "ICE1",
                 "kind": "numeric",
+                "image_slot": True,
+                "image": "/leccion/05-alg-n1-kemet/a00-ice1-cestos.webp",
                 "prompt": (
                     "En el granero de la Polis cada saco pesaba 7 medidas. Aquí cada cesto "
                     "de grano pesa 9 y han llegado 6 cestos. ¿Cuántas medidas hay?"
@@ -89,6 +91,8 @@ CONTENT = {
             {
                 "id": "ICE2",
                 "kind": "single_select",
+                "image_slot": True,
+                "image": "/leccion/05-alg-n1-kemet/a00-ice2-registro.webp",
                 "prompt": (
                     "Un registro dice «tres panes por trabajador» y otro dice «veintiún "
                     "panes». ¿Cuál de los dos sirve para cualquier día?"
@@ -103,6 +107,8 @@ CONTENT = {
             {
                 "id": "ICE3",
                 "kind": "single_select",
+                "image_slot": True,
+                "image": "/leccion/05-alg-n1-kemet/a00-ice3-hueco.webp",
                 "prompt": (
                     "¿Qué crees que hace falta para escribir una cuenta cuando falta un dato?"
                 ),
