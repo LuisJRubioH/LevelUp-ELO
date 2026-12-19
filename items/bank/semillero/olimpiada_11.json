@@ -13259,18 +13259,18 @@
         "correct_option": "$48$"
     },
     {
-        "id": "OLI11-PR-a72fafb156",
-        "content": "Desde un punto $P$ exterior a una circunferencia se trazan las tangentes $PA$ y $PB$. Si $\\angle APB=48^\\circ$, ¿cuánto mide el arco menor $AB$?",
-        "difficulty": 1200,
+        "id": "OLI11-PR-0a28b883a8",
+        "content": "La tangente a una circunferencia en el punto $A$ forma un ángulo de $52^\\circ$ con la cuerda $AB$. El punto $C$ está en el arco que no queda dentro de ese ángulo. ¿Cuánto mide $\\angle ACB$?",
+        "difficulty": 1300,
         "topic": "Geometría",
         "subtopic": "ángulos en la circunferencia",
         "options": [
-            "$132^\\circ$",
-            "$96^\\circ$",
-            "$48^\\circ$",
-            "$228^\\circ$"
+            "$52^\\circ$",
+            "$104^\\circ$",
+            "$26^\\circ$",
+            "$128^\\circ$"
         ],
-        "correct_option": "$132^\\circ$"
+        "correct_option": "$52^\\circ$"
     },
     {
         "id": "OLI11-PR-e7559ca838",

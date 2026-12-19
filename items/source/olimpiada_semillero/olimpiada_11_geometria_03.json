@@ -214,21 +214,21 @@
       "grade": 11,
       "topic": "Geometría",
       "subtopic": "ángulos en la circunferencia",
-      "content": "Desde un punto $P$ exterior a una circunferencia se trazan las tangentes $PA$ y $PB$. Si $\\angle APB=48^\\circ$, ¿cuánto mide el arco menor $AB$?",
+      "content": "La tangente a una circunferencia en el punto $A$ forma un ángulo de $52^\\circ$ con la cuerda $AB$. El punto $C$ está en el arco que no queda dentro de ese ángulo. ¿Cuánto mide $\\angle ACB$?",
       "options": [
-        "$132^\\circ$",
-        "$96^\\circ$",
-        "$48^\\circ$",
-        "$228^\\circ$"
+        "$52^\\circ$",
+        "$104^\\circ$",
+        "$26^\\circ$",
+        "$128^\\circ$"
       ],
-      "correct_option": "$132^\\circ$",
-      "difficulty": 1200,
+      "correct_option": "$52^\\circ$",
+      "difficulty": 1300,
       "distractores": {
-        "$96^\\circ$": "Duplica el ángulo en P",
-        "$48^\\circ$": "Cree que el arco mide lo mismo que el ángulo",
-        "$228^\\circ$": "Da la medida del arco mayor"
+        "$104^\\circ$": "Da el ángulo central en lugar del inscrito",
+        "$26^\\circ$": "Toma la mitad del ángulo dado",
+        "$128^\\circ$": "Resta el ángulo dado de 180°"
       },
-      "solucion": "Los radios $OA$ y $OB$ son perpendiculares a las tangentes, así que en el cuadrilátero $OAPB$: $\\angle AOB=360^\\circ-90^\\circ-90^\\circ-48^\\circ=132^\\circ$, que es la medida del arco menor.",
+      "solucion": "El ángulo entre una tangente y una cuerda mide la mitad del arco que abarca: ese arco $AB$ mide $104^\\circ$. El ángulo inscrito $ACB$ abarca el mismo arco, así que también mide $52^\\circ$.",
       "fuente": "propia"
     },
     {
