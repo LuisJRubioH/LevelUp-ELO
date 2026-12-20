@@ -7,8 +7,8 @@
  * de la unidad aparece su cierre, que lleva a la unidad siguiente.
  *
  * El hilo de cada curso está en la propuesta de la dueña (2026-12-19, «hilo narrativo de 10.° y
- * 11.°»), sobre los lugares de las imágenes de cada unidad. Ya están Trigonometría y Precálculo y
- * cálculo, las 4 unidades de cada uno.
+ * 11.°»), sobre los lugares de las imágenes de cada unidad. Ya están los cuatro cursos de la ruta,
+ * las 4 unidades de cada uno.
  * La clave es `${curso}/${unidad}`, con la unidad como la trae el paso (N1 … N4). Una unidad sin portal abre
  * directamente con sus tarjetas.
  */
@@ -507,5 +507,520 @@ export const UNIT_PORTALS: Record<string, UnitPortal> = {
         "su respuesta.",
     ],
     next: "Medir cualquier cambio, ahora con la derivada",
+  },
+  "estadistica_10/N1": {
+    title: "La ciudad en una canasta",
+    welcome:
+      "KatIA entra en la sala de una vieja oficina de registros. Hay estantes hasta el techo con " +
+        "boletines, cuentas y medidas de toda la ciudad, y el registrador tiene una sola " +
+        "pregunta: ¿se puede saber algo cierto de toda la ciudad mirando solo una parte? En este " +
+        "curso KatIA reúne las herramientas para responderla.",
+    scene: [
+      "En un rincón de la oficina hay un mueble de casillas, cada una repleta de boletines " +
+        "semanales. Sam, el escribiente de los registros, deja sobre la mesa una canasta con " +
+        "cientos de ellos y un libro abierto con las columnas vacías.",
+      "«El registrador quiere saber cuántas familias de la ciudad tienen pozo propio», dice Sam. " +
+        "«Leer todos los boletines me tomaría el invierno entero. Si leo solo unos cuantos, " +
+        "¿cuáles? Si saco los de encima, todos son de la misma calle.»",
+      "KatIA cierra los ojos y saca un puñado de boletines del fondo de la canasta.",
+    ],
+    question: "¿Cómo se escoge una parte que hable bien por el todo?",
+    icebreakers: [
+      {
+        id: "ICE1",
+        kind: "single_select",
+        prompt:
+          "Quieres saber cuál es el deporte favorito de tu colegio. ¿A quién le preguntas?",
+        options: [
+          { id: "random", text: "A estudiantes de todos los cursos, sacados al azar" },
+          { id: "court", text: "A los que están en la cancha de fútbol" },
+          { id: "friends", text: "A tus amigos" },
+        ],
+        expected: "random",
+        hint:
+          "Los que están en la cancha ya escogieron un deporte. → ¿Qué grupo se parece más a " +
+            "todo el colegio?",
+      },
+      {
+        id: "ICE2",
+        kind: "numeric",
+        prompt:
+          "En la tabla de Sam, la fila «pozo propio» tiene 5 marcas y la fila «fuente del " +
+            "barrio» tiene 15. ¿Qué porcentaje de los boletines tiene pozo propio?",
+        answer: "25",
+        hint:
+          "En total son 5 + 15 = 20 boletines. → 5 de 20 es un cuarto: ¿qué porcentaje es eso?",
+      },
+      {
+        id: "ICE3",
+        kind: "single_select",
+        prompt:
+          "Dos barras muestran 50 y 52 familias, pero el eje empieza en 48, así que la segunda " +
+            "barra se ve el doble de alta. ¿La segunda cantidad es el doble?",
+        options: [
+          { id: "no", text: "No, solo son 2 familias más" },
+          { id: "yes", text: "Sí, es el doble" },
+          { id: "unknown", text: "No se puede saber" },
+        ],
+        expected: "no",
+        hint:
+          "Lee los números, no la altura de las barras. → ¿Cuánto es 52 − 50?",
+      },
+    ],
+    closing: [
+      "Con un puñado de boletines bien escogidos, Sam llena la tabla en una tarde y el " +
+        "registrador tiene su primera respuesta. KatIA aprende que preguntarles a muchos no " +
+        "sirve si no son los que representan a todos.",
+      "Pero en el taller de al lado, Clara tiene que decidir qué talla de abrigo coser en " +
+        "cantidad, y sus medidas no se ponen de acuerdo.",
+    ],
+    next: "El taller de los abrigos, con Clara",
+  },
+  "estadistica_10/N2": {
+    title: "El abrigo que le sirve a la mayoría",
+    welcome:
+      "El registrador también guarda las medidas de un regimiento entero. Una sastre las " +
+        "necesita: tiene que coser cientos de abrigos y no puede tomarle la medida a cada " +
+        "soldado.",
+    scene: [
+      "En el cuarto de medidas del taller, filas de abrigos iguales cuelgan de una barra, cada " +
+        "uno de una talla un poco distinta. Clara, la sastre, tiene sobre la mesa montones de " +
+        "papelitos con medidas, unos altos y otros bajos.",
+      "«Si coso todos los abrigos de la talla promedio, ¿cuántos soldados quedan bien?», dice " +
+        "Clara. «Puede que ninguno tenga justo esa medida. Y un solo soldado muy grande me corre " +
+        "el promedio hacia arriba.»",
+      "KatIA rodea con la cinta de medir el pecho de un abrigo puesto en el maniquí.",
+    ],
+    question: "¿Qué número representa bien a todo un grupo?",
+    icebreakers: [
+      {
+        id: "ICE1",
+        kind: "numeric",
+        prompt:
+          "Las tallas de zapatos de un grupo son 36, 37, 37, 38, 37 y 39. ¿Cuál es la talla más " +
+            "común?",
+        answer: "37",
+        hint:
+          "Cuenta cuántas veces aparece cada talla. → ¿Cuál se repite más?",
+      },
+      {
+        id: "ICE2",
+        kind: "single_select",
+        prompt:
+          "Tres familias tienen 1, 2 y 4 hijos. El promedio es 2,33 hijos. ¿Alguna familia tiene " +
+            "2,33 hijos?",
+        options: [
+          { id: "no", text: "No, ninguna puede tenerlos" },
+          { id: "middle", text: "Sí, la del medio" },
+          { id: "all", text: "Sí, todas en promedio" },
+        ],
+        expected: "no",
+        hint:
+          "Los hijos se cuentan con números enteros. → ¿Puede una familia tener 2,33 hijos?",
+      },
+      {
+        id: "ICE3",
+        kind: "numeric",
+        prompt:
+          "Cinco medidas de pecho: 90, 92, 94, 96 y 200 cm (la última es un error de anotación). " +
+            "¿Cuál es la mediana, en cm?",
+        answer: "94",
+        hint:
+          "Ordénalas y toma la del medio. → El 200 queda en un extremo y no la mueve.",
+      },
+    ],
+    closing: [
+      "Clara cose sobre todo la talla que más se repite y la del medio, y casi todo el " +
+        "regimiento queda bien. El abrigo promedio que nadie iba a llevar no se cose.",
+      "Saber dónde está el centro no basta. En la azotea, Félix tiene diez medidas de una misma " +
+        "estrella que no coinciden, y no sabe cuánto confiar en ellas.",
+    ],
+    next: "La azotea de las estrellas, con Félix",
+  },
+  "estadistica_10/N3": {
+    title: "Diez medidas de una estrella",
+    welcome:
+      "Por la escalera de la oficina se sube a una azotea con un pequeño observatorio. Sus " +
+        "medidas también llegan al registro, y no siempre dicen lo mismo.",
+    scene: [
+      "Es de noche y el telescopio de bronce apunta a una estrella brillante. Félix, el ayudante " +
+        "del observatorio, clavó en un tablero diez alfileres, uno por cada medida de la " +
+        "posición de la estrella. Casi todos quedaron juntos, pero unos pocos quedaron lejos.",
+      "«Medí diez veces lo mismo y me dio diez cosas distintas», dice Félix. «Si los alfileres " +
+        "estuvieran más juntos confiaría más. ¿Pero cómo se dice con un número qué tan juntos " +
+        "están?»",
+      "KatIA tiende un hilo rojo entre los dos alfileres de los extremos.",
+    ],
+    question: "¿Cómo se mide qué tan esparcidos están unos datos?",
+    icebreakers: [
+      {
+        id: "ICE1",
+        kind: "numeric",
+        prompt:
+          "Félix midió 12, 14, 13, 15 y 16. ¿Cuál es la diferencia entre la medida más grande y " +
+            "la más pequeña?",
+        answer: "4",
+        hint:
+          "La más grande es 16 y la más pequeña es 12. → ¿Cuánto es 16 − 12?",
+      },
+      {
+        id: "ICE2",
+        kind: "single_select",
+        prompt:
+          "Ana llegó a clase a las 7:00, 7:01 y 7:02. Beto llegó a las 6:50, 7:01 y 7:12. Los " +
+            "dos llegan en promedio a las 7:01. ¿Quién es más parejo?",
+        options: [
+          { id: "ana", text: "Ana" },
+          { id: "beto", text: "Beto" },
+          { id: "same", text: "Los dos por igual" },
+        ],
+        expected: "ana",
+        hint:
+          "Mira cuánto se aleja cada llegada de las 7:01. → ¿Quién se aleja menos?",
+      },
+      {
+        id: "ICE3",
+        kind: "numeric",
+        prompt:
+          "Ordena 8, 3, 10, 5 y 6 de menor a mayor. ¿Qué número queda en el medio?",
+        answer: "6",
+        hint:
+          "Empieza por el más pequeño, que es 3. → De cinco números, el del medio es el tercero.",
+      },
+    ],
+    closing: [
+      "Con el hilo rojo y una caja con dos bigotes, Félix ve de un vistazo dónde se amontonan " +
+        "sus medidas y cuáles quedaron lejos. Ya sabe cuánto confiar en la estrella.",
+      "Abajo, el registrador tiene una carta sin responder: una partida de dados se cortó a la " +
+        "mitad, y nadie sabe cómo repartir lo que estaba en juego.",
+    ],
+    next: "La partida interrumpida, con Bruno",
+  },
+  "estadistica_10/N4": {
+    title: "La partida interrumpida",
+    welcome:
+      "En el registro también se guardan cartas. Una de ellas, sellada con cera, trae un " +
+        "problema que no es de medir sino de prever: qué tan posible es algo que todavía no ha " +
+        "pasado.",
+    scene: [
+      "A la luz de una vela quedó un tablero con una partida a medio jugar, un par de dados y un " +
+        "montón de monedas partido en dos pilas desiguales. Bruno, que guarda el tablero, abre " +
+        "las dos cartas.",
+      "«Dos jugadores apostaron a quien ganara primero tres rondas», dice Bruno. «Uno llevaba " +
+        "dos y el otro una cuando los llamaron a casa. ¿Partimos el dinero por la mitad? No " +
+        "parece justo: el que iba ganando tenía más posibilidades.»",
+      "KatIA lanza un dado en la palma de la mano y mira del tablero a las cartas.",
+    ],
+    question: "¿Cómo se mide qué tan posible es algo que todavía no ha pasado?",
+    icebreakers: [
+      {
+        id: "ICE1",
+        kind: "single_select",
+        prompt:
+          "Al lanzar un dado, ¿qué es más fácil: sacar un número par o sacar un 6?",
+        options: [
+          { id: "even", text: "Un número par" },
+          { id: "six", text: "Un 6" },
+          { id: "same", text: "Los dos por igual" },
+        ],
+        expected: "even",
+        hint:
+          "Los pares son tres: 2, 4 y 6. → ¿Cuántas caras tienen el 6?",
+      },
+      {
+        id: "ICE2",
+        kind: "single_select",
+        prompt:
+          "Lanzas una moneda 1000 veces. ¿Qué es lo más probable?",
+        options: [
+          { id: "near", text: "Que salga cara cerca de 500 veces" },
+          { id: "exact", text: "Que salga cara exactamente 500 veces" },
+          { id: "most", text: "Que salga cara casi siempre" },
+        ],
+        expected: "near",
+        hint:
+          "Con tantos lanzamientos, las caras se acercan a la mitad, pero rara vez caen justo en " +
+            "ella. → ¿Qué opción dice «cerca»?",
+      },
+      {
+        id: "ICE3",
+        kind: "numeric",
+        prompt:
+          "Lanzas dos monedas. ¿Cuántas salidas posibles hay?",
+        answer: "4",
+        hint:
+          "Escríbelas: cara-cara, cara-sello… → No olvides sello-cara y sello-sello.",
+      },
+    ],
+    closing: [
+      "Bruno y KatIA cuentan las formas en que podía terminar la partida: el que iba ganando se " +
+        "llevaba tres de cada cuatro. Reparten las monedas en esa proporción y los dos jugadores " +
+        "quedan conformes.",
+      "Ahora el registrador sabe leer sus estantes: escoger una buena muestra, hallar su centro, " +
+        "medir cuánto se esparce y calcular qué tan posible es algo. Le queda una pregunta más " +
+        "difícil: cuándo una conclusión se sostiene.",
+    ],
+    next: "Esa pregunta sigue en Estadística 11.°",
+  },
+  "estadistica_11/N1": {
+    title: "¿Funcionó o fue casualidad?",
+    welcome:
+      "KatIA vuelve a la casa de los registros. El registrador ya sabe leer sus estantes, pero " +
+        "ahora le llegan conclusiones de otros, y no todas se sostienen. La primera viene de un " +
+        "hospital.",
+    scene: [
+      "En la oficina de registros de un hospital militar, ordenada y luminosa, hay pilas de " +
+        "libros y una hoja grande con una gráfica circular a medio colorear. Agnes, la enfermera " +
+        "blanca de los registros, se asoma a la puerta con su lámpara.",
+      "«Desde que lavamos las sábanas todos los días mueren menos soldados», dice Agnes. «Pero " +
+        "también llegó el invierno y vinieron menos heridos. ¿Fue lo que cambiamos, o fue " +
+        "casualidad?»",
+      "KatIA señala con un dedo de metal la cuña más grande de la gráfica.",
+    ],
+    question: "¿Cómo se sabe si un cambio de verdad funcionó?",
+    icebreakers: [
+      {
+        id: "ICE1",
+        kind: "single_select",
+        prompt:
+          "Quieres saber si estudiar con música ayuda. ¿Qué comparación sirve más?",
+        options: [
+          { id: "groups", text: "Dos grupos parecidos, sorteados: uno con música y otro sin ella" },
+          { id: "years", text: "Tus notas de este año contra las del año pasado" },
+          { id: "ask", text: "Preguntarles a los que ya estudian con música" },
+        ],
+        expected: "groups",
+        hint:
+          "Para comparar, los grupos deben diferir en una sola cosa. → ¿Qué opción lo asegura?",
+      },
+      {
+        id: "ICE2",
+        kind: "numeric",
+        prompt:
+          "Una encuesta dice que el 60 % prefiere el parque, con un margen de error de 3 puntos. " +
+            "¿Cuál es el porcentaje más alto que podría ser en realidad?",
+        answer: "63",
+        hint:
+          "El margen se suma y se resta. → ¿Cuánto es 60 + 3?",
+      },
+      {
+        id: "ICE3",
+        kind: "single_select",
+        prompt:
+          "Un remedio se probó en 2 personas y las dos mejoraron. ¿Ya se puede decir que " +
+            "funciona?",
+        options: [
+          { id: "notyet", text: "Todavía no: son muy pocas y no hay con quién compararlas" },
+          { id: "yes", text: "Sí, funcionó en todos" },
+          { id: "fast", text: "Sí, si mejoraron rápido" },
+        ],
+        expected: "notyet",
+        hint:
+          "Dos personas pueden mejorar solas. → ¿Con quién las comparas?",
+      },
+    ],
+    closing: [
+      "Agnes compara dos salas parecidas, una con el cambio y otra sin él, y la diferencia se " +
+        "mantiene: el cambio funcionó. La gráfica circular queda terminada y convence a los " +
+        "médicos.",
+      "Para el siguiente registro hace falta contar sin escribirlo todo. En la imprenta, Pip " +
+        "quiere saber de cuántas formas se puede componer el título de un cartel.",
+    ],
+    next: "La imprenta, con Pip",
+  },
+  "estadistica_11/N2": {
+    title: "Contar sin hacer la lista",
+    welcome:
+      "El registrador quiere imprimir carteles con lo que dicen sus registros. En la imprenta el " +
+        "problema ya no es medir sino contar: de cuántas formas se puede ordenar y escoger.",
+    scene: [
+      "En una imprenta pequeña, los tipos de metal esperan en una caja inclinada. Pip, el " +
+        "aprendiz, entinta la prensa al fondo. KatIA tiene en la mano el componedor y prueba un " +
+        "orden de tipos, mientras otros esperan a un lado.",
+      "«Para el título hay cinco adornos y quiero probar todos los órdenes antes de escoger " +
+        "uno», dice Pip. «Llevo veinte y no se acaban. ¿Cuántos son?»",
+      "KatIA cambia de lugar dos tipos y cuenta en voz baja.",
+    ],
+    question: "¿Cuántas formas hay, sin escribir la lista entera?",
+    icebreakers: [
+      {
+        id: "ICE1",
+        kind: "numeric",
+        prompt:
+          "¿De cuántas formas se pueden sentar tres amigos en una fila de tres sillas?",
+        answer: "6",
+        hint:
+          "El primero puede escoger entre 3 sillas, el segundo entre 2 y el tercero ocupa la que " +
+            "queda. → ¿Cuánto es 3 × 2 × 1?",
+      },
+      {
+        id: "ICE2",
+        kind: "numeric",
+        prompt:
+          "De 4 estudiantes hay que escoger 2 para un comité, sin importar el orden. ¿Cuántos " +
+            "comités distintos hay?",
+        answer: "6",
+        hint:
+          "Llama a los estudiantes A, B, C y D y escribe las parejas: AB, AC, AD… → BA es la " +
+            "misma que AB: no la cuentes dos veces.",
+      },
+      {
+        id: "ICE3",
+        kind: "single_select",
+        prompt:
+          "De una bolsa con 3 bolas rojas y 1 azul sacas una roja y no la devuelves. Para la " +
+            "segunda sacada, ¿cuántas rojas quedan?",
+        options: [
+          { id: "two", text: "Quedan 2 rojas" },
+          { id: "three", text: "Siguen 3 rojas" },
+          { id: "four", text: "Hay 4 rojas" },
+        ],
+        expected: "two",
+        hint:
+          "La bola que sacaste ya no está en la bolsa. → ¿Cuánto es 3 − 1?",
+      },
+    ],
+    closing: [
+      "KatIA le muestra a Pip la cuenta: 5 × 4 × 3 × 2 × 1 = 120 órdenes. Pip escoge el suyo sin " +
+        "probarlos todos, y los carteles salen ese mismo día.",
+      "En el taller de la esquina, Otto suelta bolas por un tablero de clavos, y siempre se " +
+        "juntan en el fondo formando una campana. Nadie sabe por qué.",
+    ],
+    next: "El tablero de clavos, con Otto",
+  },
+  "estadistica_11/N3": {
+    title: "La campana de los clavos",
+    welcome:
+      "En un taller cercano hay un tablero de madera con un triángulo de clavos. Cada bola que " +
+        "cae rebota a la izquierda o a la derecha sin que nadie pueda adivinar hacia dónde, y " +
+        "sin embargo todas juntas dibujan siempre la misma forma.",
+    scene: [
+      "Otto, el del taller del tablero, abre la compuerta de arriba y deja caer una bola. Rebota " +
+        "en un clavo, en otro, y cae en una de las columnas del fondo, donde las demás ya forman " +
+        "una campana. Al lado hay una bandeja de dos compartimentos con bolas repartidas.",
+      "«Ninguna bola sabe adónde va», dice Otto. «Pero si ya sé que una rebotó a la derecha en " +
+        "el primer clavo, ¿cambia adónde puede llegar? Yo creo que sí, pero no sé cuánto.»",
+      "KatIA sostiene la compuerta con un dedo de metal y sigue la bola con su ojo turquesa.",
+    ],
+    question: "¿Cómo cambia una probabilidad cuando ya se sabe algo?",
+    icebreakers: [
+      {
+        id: "ICE1",
+        kind: "numeric",
+        prompt:
+          "Del compartimento izquierdo de la bandeja, que tiene 3 bolas rojas y 1 blanca, sacas " +
+            "una al azar. ¿Cuál es la probabilidad de que sea roja? Escríbela como decimal.",
+        answer: "0.75",
+        hint:
+          "Son 4 bolas y 3 son rojas. → ¿Cuánto es 3 ÷ 4?",
+      },
+      {
+        id: "ICE2",
+        kind: "single_select",
+        prompt:
+          "Lanzas una moneda y sale cara. ¿Qué tan probable es que el siguiente lanzamiento " +
+            "también sea cara?",
+        options: [
+          { id: "same", text: "Igual que siempre: la mitad de las veces" },
+          { id: "less", text: "Menos, porque ya salió cara" },
+          { id: "more", text: "Más, porque va en racha" },
+        ],
+        expected: "same",
+        hint:
+          "La moneda no recuerda lo que salió antes. → ¿Cambia algo para el lanzamiento " +
+            "siguiente?",
+      },
+      {
+        id: "ICE3",
+        kind: "numeric",
+        prompt:
+          "Un juego paga 10 monedas si sale cara y nada si sale sello. En promedio, ¿cuánto " +
+            "ganas por partida?",
+        answer: "5",
+        hint:
+          "Ganas 10 la mitad de las veces y 0 la otra mitad. → ¿Cuál es el promedio de 10 y 0?",
+      },
+    ],
+    closing: [
+      "Otto marca adónde llegan las bolas que rebotaron primero a la derecha: casi todas " +
+        "terminan en la mitad derecha. Saber algo cambia la probabilidad, y la campana es la " +
+        "suma de muchos rebotes al azar.",
+      "Queda la pregunta más vieja del registrador: si dos medidas suben juntas, ¿una sirve para " +
+        "predecir la otra? En el cobertizo del jardín, Rosa mide estaturas.",
+    ],
+    next: "El cobertizo de las estaturas, con Rosa",
+  },
+  "estadistica_11/N4": {
+    title: "Lo que va junto",
+    welcome:
+      "La última pregunta del registrador es de las más viejas: si dos medidas suben juntas, ¿se " +
+        "puede predecir una con la otra? En el cobertizo de un jardín, convertido en cuarto de " +
+        "medidas, una jardinera lleva años anotando estaturas.",
+    scene: [
+      "En la pared del cobertizo hay un tablero con muchos alfileres que forman una nube que " +
+        "sube de izquierda a derecha. Junto a la puerta, Rosa, la jardinera, mide a un gatito al " +
+        "lado de una vara, mientras el gato adulto espera su turno.",
+      "«Cada alfiler es una familia: la estatura de los padres y la del hijo ya grande», dice " +
+        "Rosa. «Los padres altos tienen hijos altos, pero no tanto como ellos. Si me dan la " +
+        "estatura de unos padres, ¿puedo decir cuánto va a medir su hijo?»",
+      "KatIA tensa una cuerda por el medio de la nube y ajusta uno de sus extremos.",
+    ],
+    question: "¿Qué tanto dice una medida de la otra?",
+    icebreakers: [
+      {
+        id: "ICE1",
+        kind: "single_select",
+        prompt:
+          "Unos padres miden mucho más que el promedio. Según lo que vio Rosa, ¿cuánto medirá " +
+            "probablemente su hijo ya adulto?",
+        options: [
+          { id: "less", text: "Será alto, pero menos que ellos" },
+          { id: "same", text: "Medirá lo mismo que ellos" },
+          { id: "more", text: "Será más alto que ellos" },
+        ],
+        expected: "less",
+        hint:
+          "Rosa lo dijo en la escena. → ¿Cómo eran los hijos de padres altos?",
+      },
+      {
+        id: "ICE2",
+        kind: "single_select",
+        prompt:
+          "En una nube de puntos, cuando una medida es mayor, la otra casi siempre también lo " +
+            "es. ¿Cómo se ve la nube?",
+        options: [
+          { id: "up", text: "Sube de izquierda a derecha" },
+          { id: "down", text: "Baja de izquierda a derecha" },
+          { id: "flat", text: "No tiene ninguna dirección" },
+        ],
+        expected: "up",
+        hint:
+          "A la derecha están los valores grandes de la primera medida. → Si la segunda también " +
+            "crece, ¿los puntos suben o bajan?",
+      },
+      {
+        id: "ICE3",
+        kind: "single_select",
+        prompt:
+          "En los meses en que se venden más paraguas también hay más resfriados. ¿Los paraguas " +
+            "causan resfriados?",
+        options: [
+          { id: "no", text: "No: los dos suben con la temporada de lluvias" },
+          { id: "yes", text: "Sí, los paraguas enferman" },
+          { id: "together", text: "Sí, porque suben juntos" },
+        ],
+        expected: "no",
+        hint:
+          "Piensa en qué pasa en la temporada de lluvias. → ¿Hay algo que haga subir las dos " +
+            "cosas a la vez?",
+      },
+    ],
+    closing: [
+      "La cuerda de KatIA pasa por el medio de la nube: con ella Rosa calcula la estatura más " +
+        "probable de un hijo según la de sus padres, sabiendo que es solo una estimación.",
+      "De vuelta en la casa de los registros, KatIA le deja al registrador una regla para todos " +
+        "sus estantes: una conclusión vale lo que vale el estudio que la produjo.",
+    ],
+    next: "Las herramientas del registro ya son tuyas",
   },
 };

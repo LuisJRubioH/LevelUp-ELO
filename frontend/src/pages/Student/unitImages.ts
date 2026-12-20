@@ -27,4 +27,12 @@ export const UNIT_IMAGES: Record<string, string> = {
   "precalculo_calculo/N2": "/leccion/09-pc11/c11-n2-polares-katia.webp",
   "precalculo_calculo/N3": "/leccion/09-pc11/c11-n3-woolsthorpe-katia.webp",
   "precalculo_calculo/N4": "/leccion/09-pc11/c11-n4-tangente-katia.webp",
+  "estadistica_10/N1": "/leccion/10-estadistica/e10-n1-boletines-katia.webp",
+  "estadistica_10/N2": "/leccion/10-estadistica/e10-n2-medidas-katia.webp",
+  "estadistica_10/N3": "/leccion/10-estadistica/e10-n3-errores-katia.webp",
+  "estadistica_10/N4": "/leccion/10-estadistica/e10-n4-dados-katia.webp",
+  "estadistica_11/N1": "/leccion/10-estadistica/e11-n1-hospital-katia.webp",
+  "estadistica_11/N2": "/leccion/10-estadistica/e11-n2-imprenta-katia.webp",
+  "estadistica_11/N3": "/leccion/10-estadistica/e11-n3-tablero-katia.webp",
+  "estadistica_11/N4": "/leccion/10-estadistica/e11-n4-estaturas-katia.webp",
 };

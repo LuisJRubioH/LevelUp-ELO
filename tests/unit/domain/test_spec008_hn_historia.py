@@ -1,10 +1,11 @@
-"""Spec 008 delivery HN (FR-125, FR-126): the entry lessons of 10.° and 11.° tell their scene through KatIA.
+"""Spec 008 deliveries HN, HP, HE (FR-125–127): the route's entry lessons tell their scene through KatIA.
 
 The owner approved the story of Trigonometry's unit 1 on 2026-12-19 («el guion») and asked to go on
 with the rest of the course on 2026-12-20 («Seguimos»): its six entry lessons keep their history,
 now told inside the scene by KatIA and the unit's guides (Rodrigo, Inés, Sofie, Jan). On 2026-12-20
 she chose Precálculo y cálculo next («Seguir con Precálculo»): its five entry lessons follow the same
-rule with Tobías, Hanna, Martha and Lotte (FR-126).
+rule with Tobías, Hanna, Martha and Lotte (FR-126). Then «sigue» for Estadística: its eight entry
+lessons, with Sam, Clara, Félix, Bruno, Agnes, Pip, Otto and Rosa (FR-127).
 """
 
 import re
@@ -40,7 +41,18 @@ PRECALCULUS = {
     ),
 }
 
-SCENES = {**TRIGONOMETRY, **PRECALCULUS}
+STATISTICS = {
+    "E10.M0": (("KatIA", "Sam"), ("Literary Digest", "Alf Landon", "George Gallup")),
+    "E10.C0": (("KatIA", "Clara"), ("1835", "Adolphe Quetelet", "hombre promedio")),
+    "E10.D0": (("KatIA", "Félix"), ("1977", "John Tukey", "Exploratory Data Analysis")),
+    "E10.P0": (("KatIA", "Bruno"), ("1654", "Blaise Pascal", "Pierre de Fermat")),
+    "E11.E0": (("KatIA", "Agnes"), ("James Lind", "Salisbury", "Florence Nightingale")),
+    "E11.T0": (("KatIA", "Pip"), ("1666", "Leibniz", "arte combinatorio")),
+    "E11.P0": (("KatIA", "Otto"), ("1763", "Thomas Bayes", "Richard Price")),
+    "E11.R0": (("KatIA", "Rosa"), ("1886", "Francis Galton", "regresión")),
+}
+
+SCENES = {**TRIGONOMETRY, **PRECALCULUS, **STATISTICS}
 
 
 def _scene(lesson_id: str) -> str:
@@ -53,7 +65,7 @@ def _scene(lesson_id: str) -> str:
 
 @pytest.mark.parametrize("lesson_id", sorted(SCENES))
 def test_spec008_hn_the_entry_scenes_are_told_by_katia_and_keep_their_history(lesson_id):
-    """FR-125, FR-126: KatIA and the guide are in the scene, as a character who speaks, and the history stays."""
+    """FR-125–127: KatIA and the guide are in the scene, as a character who speaks, and the history stays."""
     scene = _scene(lesson_id)
     speakers, history = SCENES[lesson_id]
     for name in speakers:
