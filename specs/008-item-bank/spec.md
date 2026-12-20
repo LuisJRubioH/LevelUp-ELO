@@ -80,6 +80,8 @@ wrong item can be taken out of circulation without losing anyone's history.
 - `frontend/src/pages/Student/UnitScene.tsx`, `frontend/src/pages/Student/sceneImages.ts`,
   `frontend/src/pages/Student/unitImages.ts` — a unit's scene, its pictures and the covers of the
   route's courses and units (deliveries EU and PU)
+- `frontend/src/pages/Student/UnitPortal.tsx`, `frontend/src/pages/Student/unitPortals.ts` — the
+  story of a unit of the route (delivery HN)
 - `src/domain/bank/precalculo.py` — the 11.° course «Precálculo y cálculo»: its sources, ids,
   tags and how its bank is composed (delivery PC)
 - `scripts/build_precalculo_bank.py` — the 11.° course's generator and its `--check` (delivery PC)
@@ -141,6 +143,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **SO** | Geometría Semillero 10.° and 11.° carry the oblique triangles and the conics (owner, 2026-12-13: «agrega las preguntas al semillero y al grado»; the grade course and both olympiads already had them): every unreserved item of «Triángulos oblicuángulos» and «Geometría analítica y cónicas» of `trigonometria` copied under `SEM<g>-<source id>` by the Semillero generator, the source keeping its own; Olimpiada 10.° and 11.° skip these copies, since they already copy the source | closed |
 | **EU** | Each unit of the 10.° and 11.° route opens as the student walks it, as 8.°'s scenes do (owner, 2026-12-18: «se bloquean como en 8.°»): within a unit a step opens when the one before it is done, the first step of every unit is open, a step done before stays done; the API refuses a locked step; the unit's banner opens its scene, one card per step with its picture (the entry lesson's KatIA, the subtopic's drawing of encargos 15–16), a locked card grey with a lock | closed |
 | **PU** | The covers of the 10.° and 11.° route (owner, 2026-12-19: «Portadas de 10.° y 11.°», then «Ponerlas en la app»): the KatIA pictures the builder drew on 2026-12-11 and 12 for each course and unit of Trigonometry and Precalculus, never published, come in as WebP; a route course's map opens with its cover (the two statistics courses share theirs) and each unit's scene opens with its unit's picture | closed |
+| **HN** | The story of the 10.° and 11.° route, piloted on Trigonometry's unit 1 (owner, 2026-12-19: asked whether 10.° and 11.° tell a story like 8.°'s Álgebra, asked for the proposal «de acuerdo a las temáticas … de cada escenario», then approved «el guion»): a unit's scene opens with its story — welcome, the scene with the unit's guide and KatIA's question, three «Antes de entrar» questions checked on the spot and never stored — and closes with it once every step is done; the unit's three entry lessons tell their scene through KatIA and the guides, keeping their history | closed |
 
 ## Clarifications
 
@@ -494,6 +497,19 @@ request that completes a delivery marks it closed and fills all its rows.
 - The 44 graphs of `items/source/graficas_10_11/` stay out (assumption): they are graded graph
   items, and a lesson's blocks are text, tables and formulas; drawing a graph in a lesson is a
   screen change of its own.
+
+### Session 2026-12-19 (delivery HN)
+
+- Does 10.°/11.° tell a story like 8.°'s Álgebra? → not yet (planner's comparison, 2026-12-19): the
+  world is drawn, but no conflict ties the stops, KatIA does not speak, no guide, no «Antes de
+  entrar». The owner asked for a proposal built on the places of each unit's pictures; the proposal
+  gives each course a thread (Trigonometry: «la carta que no cierra»), each unit a guide, a piece
+  to find and three warm-up questions.
+- What goes in first? → a pilot, Trigonometry's unit 1, written as text and approved by the owner
+  («el guion», 2026-12-19). The other 15 units follow, one pull request per course.
+- Where does the story live? → beside the unit's picture, in `unitPortals.ts`, as the covers do
+  (PU); the warm-up questions are checked in the page, never stored and never rated, as Kemet's
+  (they lock nothing). The entry lessons keep their history; only who tells it changes.
 
 ### Session 2026-12-19 (delivery PU)
 
@@ -1477,6 +1493,15 @@ map, answer items of one step, open a unit's banner.
 - **FR-122** [CHANGE]: A route course's map shall open with the course's cover when it has one,
   named by course id in `frontend/src/pages/Student/unitImages.ts`: Trigonometry, Precalculus and
   both statistics courses. Every name the file holds is a served picture (AGENTS.md D6).
+- **FR-123** [CHANGE]: A unit's scene (FR-119) shall open, under its picture (FR-121), with the
+  unit's story when it has one, keyed by course and unit in
+  `frontend/src/pages/Student/unitPortals.ts`: a title, a welcome, the scene with the unit's guide,
+  KatIA's question and three «Antes de entrar» questions. Each question is checked in the page —
+  «¡Correcto!» or its hint — and nothing is sent, stored or rated. Pilot: Trigonometry's unit 1.
+- **FR-124** [CHANGE]: When every step of a unit with a story is completed, its scene shall end
+  with the unit's closing and where the story goes next.
+- **FR-125** [CHANGE]: The scene of the entry lessons T10.A0, T10.R0 and T10.O0 shall be told by
+  KatIA and the unit's guides (Rodrigo, Inés), keeping the history it told before.
 
 ### Key Entities
 
@@ -1533,6 +1558,21 @@ map, answer items of one step, open a unit's banner.
 1. **US25-AS1** — **Given** a route course with a cover, **When** the student opens its map,
    **Then** the cover heads the route, and each unit's scene opens with that unit's picture when it
    has one.
+
+### User Story 26 - A story that ties the unit's stops (Priority: P2) — HN
+
+**Why this priority**: 8.°'s Álgebra ties its rooms with a story, a guide and KatIA's voice; the
+owner asked for the same in 10.° and 11.° and approved the pilot on 2026-12-19.
+
+**Independent Test**: open the 10.° route's map and the scene of its unit 1, answer its warm-up
+questions, complete the unit.
+
+**Acceptance Scenarios**:
+
+1. **US26-AS1** — **Given** a unit with a story, **When** the student opens its scene, **Then** the
+   story heads its cards and each «Antes de entrar» question answers on the spot, with the hint
+   when wrong; **and When** every step of the unit is done, **Then** the scene closes with the
+   unit's ending and where the story goes next.
 
 ## New Decisions and Contradictions
 
@@ -1718,6 +1758,10 @@ closes their delivery.
 | FR-121 | PU | `frontend/e2e/route-map.spec.ts › el mapa abre con la portada del curso y la escena con la imagen de su unidad (spec 008 FR-121, FR-122)` |
 | FR-122 | PU | `frontend/e2e/route-map.spec.ts › el mapa abre con la portada del curso y la escena con la imagen de su unidad (spec 008 FR-121, FR-122)`<br>`tests/unit/test_served_images.py::test_every_picture_the_code_names_exists` |
 | US25-AS1 | PU | `frontend/e2e/route-map.spec.ts › el mapa abre con la portada del curso y la escena con la imagen de su unidad (spec 008 FR-121, FR-122)` |
+| FR-123 | HN | `frontend/e2e/route-map.spec.ts › la escena de la unidad 1 de Trigonometría trae su historia y sus preguntas de «Antes de entrar» (spec 008 FR-123, FR-124)` |
+| FR-124 | HN | `frontend/e2e/route-map.spec.ts › la escena de la unidad 1 de Trigonometría trae su historia y sus preguntas de «Antes de entrar» (spec 008 FR-123, FR-124)` |
+| FR-125 | HN | `tests/unit/domain/test_spec008_hn_historia.py::test_spec008_hn_the_pilot_scenes_are_told_by_katia_and_keep_their_history` |
+| US26-AS1 | HN | `frontend/e2e/route-map.spec.ts › la escena de la unidad 1 de Trigonometría trae su historia y sus preguntas de «Antes de entrar» (spec 008 FR-123, FR-124)` |
 | US23-AS3 | ES | `tests/unit/domain/test_spec008_es_ruta.py::test_spec008_es_every_statistics_step_is_shown_with_the_real_bank` |
 | FR-098 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_a_question_off_the_lists_or_the_template_is_refused` |
 | FR-099 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_hand_items_first_then_the_new_questions`<br>`tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_a_published_question_never_leaves_the_bank`<br>`tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_the_committed_banks_are_the_generators_output` |

@@ -63,7 +63,9 @@ paso» (`test_the_optional_complex_detour_is_never_the_next_step`).
 completar el anterior; un paso ya completado sigue completado. El cartel de cada unidad abre su
 escena (`UnitScene.tsx`), con el dibujo de cada paso según `sceneImages.ts`. Desde el
 2026-12-19 (delivery PU) el mapa abre con la portada del curso y cada escena con la imagen de
-KatIA de su unidad (`unitImages.ts`).
+KatIA de su unidad (`unitImages.ts`). Desde el 2026-12-19 (delivery HN) una unidad puede traer
+su historia (`unitPortals.ts`): bienvenida, escena con su guía, la pregunta de KatIA, tres preguntas
+de «Antes de entrar» y un cierre al completarla. Piloto: Trigonometría, unidad 1.
 
 ---
 

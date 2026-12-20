@@ -21,6 +21,7 @@ import { MapBands } from "./MapBands";
 import { mapBands, routeUnitBackground } from "./mapBackgrounds";
 import { UnitScene } from "./UnitScene";
 import { COURSE_COVERS, UNIT_IMAGES } from "./unitImages";
+import { UNIT_PORTALS } from "./unitPortals";
 
 // geometría del lienzo: la misma que CourseMap (el PNG del camino se calza con GAP)
 const MAP_W = 402;
@@ -336,6 +337,7 @@ export function RouteMap({
                     n={scene.n}
                     title={scene.title}
                     image={UNIT_IMAGES[`${courseId}/${scene.unit}`]}
+                    portal={UNIT_PORTALS[`${courseId}/${scene.unit}`]}
                     steps={steps.filter((s) => s.unit === scene.unit)}
                     onOpen={openStep}
                     onClose={() => setScene(null)}
