@@ -143,7 +143,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **SO** | Geometría Semillero 10.° and 11.° carry the oblique triangles and the conics (owner, 2026-12-13: «agrega las preguntas al semillero y al grado»; the grade course and both olympiads already had them): every unreserved item of «Triángulos oblicuángulos» and «Geometría analítica y cónicas» of `trigonometria` copied under `SEM<g>-<source id>` by the Semillero generator, the source keeping its own; Olimpiada 10.° and 11.° skip these copies, since they already copy the source | closed |
 | **EU** | Each unit of the 10.° and 11.° route opens as the student walks it, as 8.°'s scenes do (owner, 2026-12-18: «se bloquean como en 8.°»): within a unit a step opens when the one before it is done, the first step of every unit is open, a step done before stays done; the API refuses a locked step; the unit's banner opens its scene, one card per step with its picture (the entry lesson's KatIA, the subtopic's drawing of encargos 15–16), a locked card grey with a lock | closed |
 | **PU** | The covers of the 10.° and 11.° route (owner, 2026-12-19: «Portadas de 10.° y 11.°», then «Ponerlas en la app»): the KatIA pictures the builder drew on 2026-12-11 and 12 for each course and unit of Trigonometry and Precalculus, never published, come in as WebP; a route course's map opens with its cover (the two statistics courses share theirs) and each unit's scene opens with its unit's picture | closed |
-| **HN** | The story of the 10.° and 11.° route, piloted on Trigonometry's unit 1 (owner, 2026-12-19: asked whether 10.° and 11.° tell a story like 8.°'s Álgebra, asked for the proposal «de acuerdo a las temáticas … de cada escenario», then approved «el guion»): a unit's scene opens with its story — welcome, the scene with the unit's guide and KatIA's question, three «Antes de entrar» questions checked on the spot and never stored — and closes with it once every step is done; the unit's three entry lessons tell their scene through KatIA and the guides, keeping their history | closed |
+| **HN** | The story of the 10.° and 11.° route, first Trigonometry (owner, 2026-12-19: asked whether 10.° and 11.° tell a story like 8.°'s Álgebra, asked for the proposal «de acuerdo a las temáticas … de cada escenario», approved the pilot of unit 1, «el guion»; 2026-12-20: «Seguimos» for the rest of the course): a unit's scene opens with its story — welcome, the scene with the unit's guide and KatIA's question, three «Antes de entrar» questions checked on the spot and never stored — and closes with it once every step is done; Trigonometry's four units have theirs, and its six entry lessons tell their scene through KatIA and the guides, keeping their history | closed |
 
 ## Clarifications
 
@@ -506,7 +506,8 @@ request that completes a delivery marks it closed and fills all its rows.
   gives each course a thread (Trigonometry: «la carta que no cierra»), each unit a guide, a piece
   to find and three warm-up questions.
 - What goes in first? → a pilot, Trigonometry's unit 1, written as text and approved by the owner
-  («el guion», 2026-12-19). The other 15 units follow, one pull request per course.
+  («el guion», 2026-12-19); then the rest of Trigonometry in the same pull request («Seguimos»,
+  2026-12-20). The other three courses follow, one pull request per course.
 - Where does the story live? → beside the unit's picture, in `unitPortals.ts`, as the covers do
   (PU); the warm-up questions are checked in the page, never stored and never rated, as Kemet's
   (they lock nothing). The entry lessons keep their history; only who tells it changes.
@@ -1497,11 +1498,12 @@ map, answer items of one step, open a unit's banner.
   unit's story when it has one, keyed by course and unit in
   `frontend/src/pages/Student/unitPortals.ts`: a title, a welcome, the scene with the unit's guide,
   KatIA's question and three «Antes de entrar» questions. Each question is checked in the page —
-  «¡Correcto!» or its hint — and nothing is sent, stored or rated. Pilot: Trigonometry's unit 1.
+  «¡Correcto!» or its hint — and nothing is sent, stored or rated. Trigonometry's four units have one.
 - **FR-124** [CHANGE]: When every step of a unit with a story is completed, its scene shall end
   with the unit's closing and where the story goes next.
-- **FR-125** [CHANGE]: The scene of the entry lessons T10.A0, T10.R0 and T10.O0 shall be told by
-  KatIA and the unit's guides (Rodrigo, Inés), keeping the history it told before.
+- **FR-125** [CHANGE]: The scene of Trigonometry's six entry lessons (T10.A0, T10.R0, T10.O0,
+  T10.F0, T10.I0, T10.G0) shall be told by KatIA and the unit's guides (Rodrigo, Inés, Sofie, Jan),
+  keeping the history it told before.
 
 ### Key Entities
 
@@ -1760,7 +1762,7 @@ closes their delivery.
 | US25-AS1 | PU | `frontend/e2e/route-map.spec.ts › el mapa abre con la portada del curso y la escena con la imagen de su unidad (spec 008 FR-121, FR-122)` |
 | FR-123 | HN | `frontend/e2e/route-map.spec.ts › la escena de la unidad 1 de Trigonometría trae su historia y sus preguntas de «Antes de entrar» (spec 008 FR-123, FR-124)` |
 | FR-124 | HN | `frontend/e2e/route-map.spec.ts › la escena de la unidad 1 de Trigonometría trae su historia y sus preguntas de «Antes de entrar» (spec 008 FR-123, FR-124)` |
-| FR-125 | HN | `tests/unit/domain/test_spec008_hn_historia.py::test_spec008_hn_the_pilot_scenes_are_told_by_katia_and_keep_their_history` |
+| FR-125 | HN | `tests/unit/domain/test_spec008_hn_historia.py::test_spec008_hn_the_entry_scenes_are_told_by_katia_and_keep_their_history` |
 | US26-AS1 | HN | `frontend/e2e/route-map.spec.ts › la escena de la unidad 1 de Trigonometría trae su historia y sus preguntas de «Antes de entrar» (spec 008 FR-123, FR-124)` |
 | US23-AS3 | ES | `tests/unit/domain/test_spec008_es_ruta.py::test_spec008_es_every_statistics_step_is_shown_with_the_real_bank` |
 | FR-098 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_a_question_off_the_lists_or_the_template_is_refused` |

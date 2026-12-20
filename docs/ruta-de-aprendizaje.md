@@ -65,7 +65,7 @@ escena (`UnitScene.tsx`), con el dibujo de cada paso según `sceneImages.ts`. De
 2026-12-19 (delivery PU) el mapa abre con la portada del curso y cada escena con la imagen de
 KatIA de su unidad (`unitImages.ts`). Desde el 2026-12-19 (delivery HN) una unidad puede traer
 su historia (`unitPortals.ts`): bienvenida, escena con su guía, la pregunta de KatIA, tres preguntas
-de «Antes de entrar» y un cierre al completarla. Piloto: Trigonometría, unidad 1.
+de «Antes de entrar» y un cierre al completarla. Ya la tienen las 4 unidades de Trigonometría.
 
 ---
 

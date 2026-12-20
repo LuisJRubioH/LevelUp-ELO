@@ -5,9 +5,10 @@
 The owner asked on 2026-12-19 whether 10.° and 11.° tell a story like 8.°'s Álgebra. They did not:
 the world is drawn (EU, PU), but no conflict ties the stops, KatIA does not speak and no unit has
 a guide or warm-up questions. The planner proposed a thread per course on the places of each unit's
-pictures, and the owner approved the pilot, Trigonometry's unit 1 («el guion»). HN puts the pilot in:
-the unit's story at the head of its scene (FR-123), its closing once the unit is done (FR-124), and
-the unit's three entry lessons told through KatIA (FR-125).
+pictures, and the owner approved the pilot, Trigonometry's unit 1 («el guion»), then asked to go on
+(«Seguimos»). HN puts in Trigonometry's four units: each unit's story at the head of its scene
+(FR-123), its closing once the unit is done (FR-124), and the course's six entry lessons told through
+KatIA (FR-125).
 
 ## Constitution Check (1.2.0)
 
@@ -26,5 +27,5 @@ the unit's three entry lessons told through KatIA (FR-125).
   `RouteMap.tsx` passes the unit's story to `UnitScene.tsx`.
 - **Warm-up questions**: numeric («12», «12,0» and «12.0» are the same) or one choice, checked in
   the page; a wrong answer shows its hint.
-- **Lessons** (FR-125): «La escena» of T10.A0, T10.R0 and T10.O0 rewritten with KatIA, Rodrigo and
-  Inés; the stops after it are unchanged.
+- **Lessons** (FR-125): «La escena» of T10.A0, R0, O0, F0, I0 and G0 rewritten with KatIA and the
+  guides (Rodrigo, Inés, Sofie, Jan); the stops after it are unchanged.
