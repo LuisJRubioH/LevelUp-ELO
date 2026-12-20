@@ -6,7 +6,8 @@ import { injectAuth, mockStudentApi } from "./helpers/auth";
  * Spec 008 delivery RM (FR-096): the 10.° and 11.° courses walk the content map's route on the
  * trail — a banner per unit, a step per subtopic or entry lesson — and a subtopic step opens a
  * sheet whose «Practicar» asks practice for that subtopic. Delivery EU (FR-117, FR-119): a step the
- * server sends `blocked` cannot be opened, and a unit's banner opens its scene.
+ * server sends `blocked` cannot be opened, and a unit's banner opens its scene. Delivery HN
+ * (FR-123, FR-124): a unit's scene opens with its story and closes with it when the unit is done.
  */
 const json = (page: Page, url: string, body: unknown) =>
   page.route(url, (route) => route.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify(body) }));
@@ -187,6 +188,70 @@ test.describe("Mapa de 10.° y 11.° — la ruta del mapa de contenido", () => {
     await page.locator("button.lm-unit").nth(1).click();
     const second = page.getByRole("dialog", { name: "Escena de la unidad 2" });
     await expect(second.locator(".lm-scene-hero img")).toHaveAttribute("src", "/leccion/09-pc11/c11-n2-polares-katia.webp");
+  });
+
+  test("la escena de la unidad 1 de Trigonometría trae su historia y sus preguntas de «Antes de entrar» (spec 008 FR-123, FR-124)", async ({ page }) => {
+    const trig = (over: Record<string, unknown>) =>
+      step({ unit: "N1", unit_title: "Ángulos y resolución de triángulos", topic: "Ángulos", ...over });
+    const route = [
+      trig({
+        step_id: "T10.A0",
+        kind: "lesson",
+        title: "Medir la Tierra con un ángulo",
+        state: "completed",
+        item_count: 0,
+        lesson: { id: "T10.A0", title: "Medir la Tierra con un ángulo", subtopic: "", kind: "lesson" },
+      }),
+      trig({ step_id: "T10.A1", title: "Grados y radianes", subtopic: "grados y radianes", state: "current" }),
+    ];
+    let done = false;
+    await mockStudentApi(page);
+    await page.route("**/api/student/map/*", (r) =>
+      r.fulfill({
+        status: 200,
+        contentType: "application/json",
+        body: JSON.stringify({
+          course_id: "trigonometria",
+          course_name: "Trigonometría y Geometría Analítica",
+          diagnostic_done: true,
+          nodes: [],
+          route: done ? route.map((s) => ({ ...s, state: "completed" })) : route,
+        }),
+      }),
+    );
+    await injectAuth(page);
+    await page.goto("/student/course/trigonometria/map");
+
+    // the portal: the unit's story above its cards, with KatIA's question
+    await page.locator("button.lm-unit").first().click();
+    const scene = page.getByRole("dialog", { name: "Escena de la unidad 1" });
+    await expect(scene.locator(".lm-portal-title")).toHaveText("La carta que no cierra");
+    await expect(scene).toContainText("Rodrigo");
+    await expect(scene.locator(".lm-portal-question")).toContainText("una distancia que no se puede recorrer");
+
+    // «Antes de entrar»: checked on the spot, a wrong answer gets the hint, nothing is sent
+    const before = scene.getByRole("region", { name: "Antes de entrar en la unidad" });
+    const items = before.locator(".lm-portal-ice");
+    await expect(items).toHaveCount(3);
+    await items.nth(0).getByLabel("Tu respuesta").fill("8");
+    await items.nth(0).getByRole("button", { name: "Comprobar" }).click();
+    await expect(items.nth(0).locator(".lm-portal-ice-fb")).toContainText("el doble de 6");
+    await items.nth(0).getByLabel("Tu respuesta").fill("12");
+    await items.nth(0).getByRole("button", { name: "Comprobar" }).click();
+    await expect(items.nth(0).locator(".lm-portal-ice-fb")).toHaveText("¡Correcto!");
+    await items.nth(2).getByLabel("Sí, queda un solo triángulo").check();
+    await items.nth(2).getByRole("button", { name: "Comprobar" }).click();
+    await expect(items.nth(2).locator(".lm-portal-ice-fb")).toHaveText("¡Correcto!");
+
+    // the closing waits until every step of the unit is done
+    await expect(scene.locator(".lm-portal-closing")).toHaveCount(0);
+    await scene.getByRole("button", { name: "Cerrar" }).click();
+    done = true;
+    await page.reload();
+    await page.locator("button.lm-unit").first().click();
+    const finished = page.getByRole("dialog", { name: "Escena de la unidad 1" });
+    await expect(finished.locator(".lm-portal-closing")).toContainText("Inés llega con las bitácoras");
+    await expect(finished.locator(".lm-portal-next")).toHaveText("Sigue: Las bitácoras del piloto, con Inés");
   });
 
   test("«Terminé la lección» marca la lección leída y vuelve al mapa (spec 008 FR-097)", async ({ page }) => {

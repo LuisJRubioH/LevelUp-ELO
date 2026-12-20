@@ -312,6 +312,40 @@ html.light .lue-map .lm-stage::before { background-image: url("/mapa/m-g-claro.w
   background: color-mix(in srgb, var(--surface) 70%, var(--border));
 }
 .lue-map .lm-scene-hero img { display: block; width: 100%; height: 100%; object-fit: cover; image-rendering: pixelated; }
+/* la historia de la unidad (spec 008 FR-123, FR-124) */
+.lue-map .lm-portal {
+  margin: 4px 0 16px; padding: 14px 16px; border-radius: 14px;
+  background: var(--surface-2); border: 1px solid var(--border);
+  font-size: 14px; line-height: 1.55;
+}
+.lue-map .lm-portal p { margin: 0 0 10px; }
+.lue-map .lm-sheet .lm-portal h3.lm-portal-title {
+  margin: 0 0 8px; font-family: var(--font-display); font-size: 17px; font-weight: 700;
+  letter-spacing: -.01em; color: var(--text);
+}
+.lue-map .lm-portal-welcome { color: var(--dim); }
+.lue-map .lm-portal-question { font-weight: 600; color: var(--accent-2); }
+.lue-map .lm-portal-before { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--border); }
+.lue-map .lm-portal-intro { font-size: 13px; color: var(--mute); }
+.lue-map .lm-portal-before ol { margin: 0; padding-left: 18px; display: grid; gap: 12px; }
+.lue-map .lm-portal-ice-q { margin-bottom: 6px; }
+.lue-map .lm-portal-ice-input {
+  width: 120px; margin-right: 8px; padding: 6px 10px; border-radius: 8px;
+  border: 1px solid var(--border-strong); background: var(--surface); color: var(--text); font: inherit;
+}
+.lue-map .lm-portal-ice-options { display: grid; gap: 4px; margin-bottom: 6px; }
+.lue-map .lm-portal-ice-options label { display: flex; gap: 8px; align-items: center; cursor: pointer; }
+.lue-map .lm-portal-ice-btn {
+  min-height: 34px; padding: 0 14px; border-radius: 10px; cursor: pointer; font: inherit; font-weight: 600;
+  background: var(--surface-3); color: var(--text); border: 1px solid var(--border-strong);
+}
+.lue-map .lm-portal-ice-btn:disabled { opacity: .5; cursor: default; }
+.lue-map .lm-portal-ice-btn:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 2px; }
+.lue-map .lm-portal-ice-fb { margin: 6px 0 0; font-size: 13px; }
+.lue-map .lm-portal-ice-fb.correct { color: var(--accent-2); font-weight: 600; }
+.lue-map .lm-portal-ice-fb.wrong { color: var(--dim); }
+.lue-map .lm-portal-closing { margin-top: 16px; }
+.lue-map .lm-portal-next { font-weight: 600; color: var(--accent-2); }
 .lue-map .lm-scene .lm-scene-progress { margin-top: -6px; font-size: 13px; color: var(--mute); }
 .lue-map .lm-scene-grid {
   list-style: none; margin: 16px 0 0; padding: 0;

@@ -11,12 +11,15 @@
  * el estado (FR-117); aquí solo se pinta. Una tarjeta abierta abre lo mismo que su nodo del sendero.
  *
  * Arriba va la imagen de KatIA de la unidad, cuando la tiene (FR-121, unitImages.ts): el lugar y la
- * época de esa unidad, como en 8.° cada escena abre con su lugar.
+ * época de esa unidad, como en 8.° cada escena abre con su lugar. Debajo va su historia, cuando la
+ * tiene (FR-123: bienvenida, escena y «Antes de entrar»), y al completarla su cierre (FR-124).
  */
 
 import { useTranslation } from "react-i18next";
 import type { RouteStep } from "../../api/student";
 import { SCENE_IMAGES } from "./sceneImages";
+import { UnitPortalClosing, UnitPortalStory } from "./UnitPortal";
+import type { UnitPortal } from "./unitPortals";
 
 const Lock = () => (
   <svg
@@ -37,6 +40,7 @@ export function UnitScene({
   n,
   title,
   image,
+  portal,
   steps,
   onOpen,
   onClose,
@@ -45,6 +49,8 @@ export function UnitScene({
   title: string;
   /** La imagen de KatIA de la unidad (FR-121), o nada. */
   image?: string;
+  /** La historia de la unidad (FR-123, FR-124), o nada. */
+  portal?: UnitPortal;
   steps: RouteStep[];
   onOpen: (step: RouteStep) => void;
   onClose: () => void;
@@ -64,6 +70,7 @@ export function UnitScene({
       <p className="lm-scene-progress">
         {t("courseMap.route.progress", { done, total: steps.length })}
       </p>
+      {portal && <UnitPortalStory portal={portal} />}
       <ol className="lm-scene-grid">
         {steps.map((step, i) => {
           const image = SCENE_IMAGES[step.step_id];
@@ -103,6 +110,7 @@ export function UnitScene({
           );
         })}
       </ol>
+      {portal && steps.length > 0 && done === steps.length && <UnitPortalClosing portal={portal} />}
       <div className="lm-sheet-actions">
         <button className="lm-sheet-btn ghost" onClick={onClose}>
           {t("courseMap.route.close")}
