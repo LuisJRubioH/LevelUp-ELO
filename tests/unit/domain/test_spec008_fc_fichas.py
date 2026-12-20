@@ -70,6 +70,22 @@ def test_spec008_fc_a_ficha_is_read_into_its_sections():
     assert ficha.error_body == [{"kind": "p", "text": "**Corrección:** se multiplica."}]
 
 
+def test_spec008_fc_the_typical_mistake_can_carry_its_picture():
+    """The picture of the typical mistake goes on its own line under the tag line (encargo 20)."""
+    picture = "![Un gato apila panes iguales](/leccion/09-pc11/c11-f5-trampa-masa.webp)"
+    text = _GOOD.replace(
+        "— «suma $75$ cada hora».\n", "— «suma $75$ cada hora».\n\n" + picture + "\n"
+    )
+    ficha = parse_ficha(text, "C11.F5_exponencial_y_logaritmica.md")
+    assert ficha.error_tag == "porcentaje_compuesto_como_lineal"
+    assert ficha.error_body[0] == {
+        "kind": "image",
+        "src": "/leccion/09-pc11/c11-f5-trampa-masa.webp",
+        "alt": "Un gato apila panes iguales",
+    }
+    assert ficha.error_body[1] == {"kind": "p", "text": "**Corrección:** se multiplica."}
+
+
 def test_spec008_fc_the_student_never_receives_an_internal_code():
     """FR-087: no catalogue tag and no map id in what the screen receives."""
     public = parse_ficha(_GOOD).public()
