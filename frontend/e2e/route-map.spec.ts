@@ -312,6 +312,59 @@ test.describe("Mapa de 10.° y 11.° — la ruta del mapa de contenido", () => {
     await expect(finished.locator(".lm-portal-next")).toHaveText("Sigue: El estudio al amanecer, con Lotte");
   });
 
+  test("la escena de la unidad de conteo de Estadística 11.° abre con la imprenta de Pip y su imagen (spec 008 FR-121, FR-127)", async ({ page }) => {
+    const counting = (over: Record<string, unknown>) =>
+      step({ unit: "N2", unit_title: "Técnicas de conteo", topic: "Conteo", ...over });
+    const route = [
+      counting({
+        step_id: "E11.T0",
+        kind: "lesson",
+        title: "Contar sin hacer la lista",
+        state: "completed",
+        item_count: 0,
+        lesson: { id: "E11.T0", title: "Contar sin hacer la lista", subtopic: "", kind: "lesson" },
+      }),
+      counting({ step_id: "E11.T1", title: "Principio de multiplicación", subtopic: "multiplicación", state: "current" }),
+    ];
+    let done = false;
+    await mockStudentApi(page);
+    await page.route("**/api/student/map/*", (r) =>
+      r.fulfill({
+        status: 200,
+        contentType: "application/json",
+        body: JSON.stringify({
+          course_id: "estadistica_11",
+          course_name: "Estadística 11.°",
+          diagnostic_done: true,
+          nodes: [],
+          route: done ? route.map((s) => ({ ...s, state: "completed" })) : route,
+        }),
+      }),
+    );
+    await injectAuth(page);
+    await page.goto("/student/course/estadistica_11/map");
+
+    await page.locator("button.lm-unit").first().click();
+    const scene = page.getByRole("dialog", { name: "Escena de la unidad 1" });
+    await expect(scene.locator(".lm-scene-hero img")).toHaveAttribute("src", "/leccion/10-estadistica/e11-n2-imprenta-katia.webp");
+    await expect(scene.locator(".lm-portal-title")).toHaveText("Contar sin hacer la lista");
+    await expect(scene).toContainText("Pip");
+
+    const items = scene.getByRole("region", { name: "Antes de entrar en la unidad" }).locator(".lm-portal-ice");
+    await expect(items).toHaveCount(3);
+    await items.nth(0).getByLabel("Tu respuesta").fill("6");
+    await items.nth(0).getByRole("button", { name: "Comprobar" }).click();
+    await expect(items.nth(0).locator(".lm-portal-ice-fb")).toHaveText("¡Correcto!");
+
+    await scene.getByRole("button", { name: "Cerrar" }).click();
+    done = true;
+    await page.reload();
+    await page.locator("button.lm-unit").first().click();
+    const finished = page.getByRole("dialog", { name: "Escena de la unidad 1" });
+    await expect(finished.locator(".lm-portal-closing")).toContainText("120 órdenes");
+    await expect(finished.locator(".lm-portal-next")).toHaveText("Sigue: El tablero de clavos, con Otto");
+  });
+
   test("«Terminé la lección» marca la lección leída y vuelve al mapa (spec 008 FR-097)", async ({ page }) => {
     await mockStudentApi(page);
     await json(page, "**/api/student/lecciones/precalculo_calculo/C11.R0", {

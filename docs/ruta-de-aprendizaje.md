@@ -66,7 +66,8 @@ escena (`UnitScene.tsx`), con el dibujo de cada paso según `sceneImages.ts`. De
 KatIA de su unidad (`unitImages.ts`). Desde el 2026-12-19 (delivery HN) una unidad puede traer
 su historia (`unitPortals.ts`): bienvenida, escena con su guía, la pregunta de KatIA, tres preguntas
 de «Antes de entrar» y un cierre al completarla. Ya la tienen las 4 unidades de Trigonometría y,
-desde el 2026-12-20 (delivery HP), las 4 de Precálculo y cálculo.
+desde el 2026-12-20 (deliveries HP y HE), las de Precálculo y cálculo y las de los dos cursos de
+Estadística, cuyas escenas abren también con la imagen de KatIA de su unidad.
 
 ---
 
