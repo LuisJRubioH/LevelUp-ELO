@@ -221,6 +221,8 @@ CONTENT = {
             ),
             "latex": r"6+2=2+6\ \Rightarrow\ 6-2=2-6",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/03-prealg-n3-fabrica/m01-trampa-palanca.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"\underline{\Rightarrow}",
             "error_note": "Ese «por lo tanto» es el error: comprobó dos configuraciones y concluyó sobre todas.",

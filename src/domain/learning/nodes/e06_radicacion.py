@@ -219,6 +219,8 @@ CONTENT = {
             ),
             "latex": r"\sqrt{9+16}=\sqrt{9}+\sqrt{16}=7",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/02-prealg-n2-mercado/e06-trampa-losa.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"\sqrt{9+16}\;\underline{=}\;\sqrt{9}+\sqrt{16}",
             "error_note": "Ese signo igual es el error: la raíz se reparte sobre el PRODUCTO, nunca sobre la suma.",

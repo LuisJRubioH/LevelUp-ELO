@@ -236,6 +236,8 @@ CONTENT = {
             ),
             "latex": r"\mathbb{Z}\subset\mathbb{Q}\ \Rightarrow\ \mathbb{Q}\subset\mathbb{Z}",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/01-prealg-n1-agora/b12-trampa-reves.webp",
             # Deslizador de confianza ANTES de revelar (hipercorrección, Metcalfe 2017).
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"\mathbb{Z}\subset\mathbb{Q}\ \underline{\Rightarrow}\ \mathbb{Q}\subset\mathbb{Z}",

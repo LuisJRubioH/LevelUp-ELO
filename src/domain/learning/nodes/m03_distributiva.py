@@ -209,6 +209,8 @@ CONTENT = {
             ),
             "latex": r"3\times(4\times 2)=(3\times 4)\times(3\times 2)",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/03-prealg-n3-fabrica/m03-trampa-cajas.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"(3\times 4)\;\underline{\times}\;(3\times 2)",
             "error_note": "Metió el 3 dos veces: una en las filas y otra en las columnas. El pedido se triplicó dos veces.",

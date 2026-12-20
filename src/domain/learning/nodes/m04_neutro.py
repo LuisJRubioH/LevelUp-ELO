@@ -208,6 +208,8 @@ CONTENT = {
             ),
             "latex": r"46\times 0=46",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/03-prealg-n3-fabrica/m04-trampa-galga.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"46\times 0=\underline{46}",
             "error_note": "Confundió «no cambia nada» con «no es nada». El 0 no es neutro del producto: es su absorbente.",

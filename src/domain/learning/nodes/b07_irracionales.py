@@ -245,6 +245,8 @@ CONTENT = {
             ),
             "latex": r"0{,}\overline{3}\in\mathbb{I}\ \ \text{y}\ \ 3{,}14=\pi",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/01-prealg-n1-agora/b07-trampa-largo.webp",
             # Deslizador de confianza ANTES de revelar (hipercorrección, Metcalfe 2017).
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"\text{criterio usado}:\ \underline{\text{¿termina?}}",

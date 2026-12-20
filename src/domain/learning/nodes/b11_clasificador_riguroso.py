@@ -230,6 +230,8 @@ CONTENT = {
             ),
             "latex": r"5\in\mathbb{N}\ \Rightarrow\ 5\notin\mathbb{Z}",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/01-prealg-n1-agora/b11-trampa-registro.webp",
             # Deslizador de confianza ANTES de revelar (hipercorrección, Metcalfe 2017).
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"5\in\mathbb{N}\ \Rightarrow\ 5\ \underline{\notin}\ \mathbb{Z}",

@@ -211,6 +211,8 @@ CONTENT = {
             ),
             "latex": r"24\mid 8",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/04-prealg-n4-puerto/c01-trampa-frase.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"\underline{24}\mid 8",
             "error_note": "La cuenta 24 ÷ 8 = 3 es correcta; lo que está al revés es la frase que escribió a partir de ella.",

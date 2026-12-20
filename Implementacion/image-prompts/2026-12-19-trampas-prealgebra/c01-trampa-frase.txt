@@ -1,0 +1,19 @@
+Sin referencia adjunta
+refined educational pixel art, high-quality 16/32-bit style, visible pixel clusters, clean
+pixelated edges, block shading and subtle dithering; NO hyperrealistic painting or smooth
+illustration. This is a small SQUARE 1:1 picture for a lesson's "common trap" card. KatIA does not
+appear: draw no white cat with a teal ocular or a mechanical arm. Tight framing on the object or
+the moment, contained scene, at most one figure; any figure is an anthropomorphic animal (a bipedal
+cat in plain ancient Greek work clothes), never a human, never a god or a ruler. The picture shows
+the moment just before the mistake is noticed, or its quiet consequence: never the correction and
+never the right result. No legible text, number, numeral or letter anywhere: written marks are
+unreadable strokes. Nothing in the picture can be counted to solve the exercise. Keep the
+background simple and the light low so the main object reads clearly when the picture is shown
+small, about 240 px wide. No collage, no border, no UI, no watermark, no anime or chibi.
+
+The place: a close-up classical Greek port: stone docks, cargo bales, chests, ships, wax tablets and bronze weights. Palette: warm stone and wood, night-blue shadows, golden lantern light, small teal accents.
+
+A dock scribe cat writes calmly on a wax tablet that he is holding upside down, a stack of cargo bales behind him.
+Intentos: 3
+duda: La tablilla tiene trazos abstractos, pero no se reconoce inequívocamente que esté sostenida al revés; las tres versiones dejaron ambigua esa orientación.
+

@@ -234,6 +234,8 @@ CONTENT = {
             ),
             "latex": r"\dfrac{25}{7}=3{,}57142",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/01-prealg-n1-agora/b06-trampa-decimal.webp",
             # Deslizador de confianza ANTES de revelar (hipercorrección, Metcalfe 2017).
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"3{,}5714\underline{2}",

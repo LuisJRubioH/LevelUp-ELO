@@ -236,6 +236,8 @@ CONTENT = {
             ),
             "latex": r"-5>-2",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/01-prealg-n1-agora/b05-trampa-deuda.webp",
             # Deslizador de confianza ANTES de revelar (hipercorrección, Metcalfe 2017).
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"-5\ \underline{>}\ -2",

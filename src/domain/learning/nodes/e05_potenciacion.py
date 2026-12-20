@@ -220,6 +220,8 @@ CONTENT = {
             ),
             "latex": r"3^{4}=12",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/02-prealg-n2-mercado/e05-trampa-macetas.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"3^{4}=3\times\underline{4}",
             "error_note": "El 4 no es un factor: dice CUÁNTOS factores hay. 3×4 es 3 sumado 4 veces, no 3 multiplicado 4 veces.",

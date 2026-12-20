@@ -218,6 +218,8 @@ CONTENT = {
             ),
             "latex": r"20\div\dfrac{1}{2}=10",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/02-prealg-n2-mercado/e04-trampa-raciones.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"20\div\dfrac{1}{2}=\underline{10}",
             "error_note": "10 es 20 × 1/2, no 20 ÷ 1/2. Multiplicó donde tenía que dividir.",

@@ -204,6 +204,8 @@ CONTENT = {
             ),
             "latex": r"60+(-18)=78",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/02-prealg-n2-mercado/e01-trampa-salida.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"60+(-18)=\underline{78}",
             "error_note": "Sumó las magnitudes y tiró el signo a la basura. 78 es 60+18, no 60+(−18).",
