@@ -12069,6 +12069,356 @@
         "correct_option": "$\\frac{KM}{DE}$"
     },
     {
+        "id": "OLI11-PR-6dc578f8fc",
+        "content": "Jorge pensó un número. Liz lo multiplicó por $5$ o por $6$, Óscar le sumó $5$ o $6$ al resultado, y Alejandro le restó $5$ o $6$ y obtuvo $103$. ¿Qué número pensó Jorge?",
+        "difficulty": 1250,
+        "topic": "Álgebra y funciones",
+        "subtopic": "ecuaciones y sistemas",
+        "options": [
+            "$17$",
+            "$20$",
+            "$18$",
+            "$16$"
+        ],
+        "correct_option": "$17$"
+    },
+    {
+        "id": "OLI11-PR-bcdbaf0dad",
+        "content": "El reloj de Marisol va $8$ minutos atrasado, pero ella cree que va $4$ adelantado. El de Mónica va $6$ minutos adelantado, pero ella cree que va $9$ atrasado. Cuando Marisol cree que son las $3{:}00$, ¿qué hora cree Mónica que es?",
+        "difficulty": 1400,
+        "topic": "Álgebra y funciones",
+        "subtopic": "ecuaciones y sistemas",
+        "options": [
+            "Las $3{:}27$",
+            "Las $3{:}12$",
+            "Las $3{:}18$",
+            "Las $3{:}09$"
+        ],
+        "correct_option": "Las $3{:}27$"
+    },
+    {
+        "id": "OLI11-PR-59a8e60321",
+        "content": "Un vendedor compra dos carros. Vende el primero ganando un $20\\,\\%$ y el segundo ganando un $50\\,\\%$. En total ganó un $32\\,\\%$ sobre lo que pagó por los dos. ¿Qué fracción del total pagó por el primero?",
+        "difficulty": 1400,
+        "topic": "Álgebra y funciones",
+        "subtopic": "ecuaciones y sistemas",
+        "options": [
+            "$\\frac35$",
+            "$\\frac32$",
+            "$\\frac25$",
+            "$\\frac12$"
+        ],
+        "correct_option": "$\\frac35$"
+    },
+    {
+        "id": "OLI11-PR-ffa45a2535",
+        "content": "Ana caminó $8$ km a $4$ km/h. Ahora correrá a $10$ km/h. ¿Cuántos minutos debe correr para que su velocidad media en todo el recorrido sea de $6$ km/h?",
+        "difficulty": 1200,
+        "topic": "Álgebra y funciones",
+        "subtopic": "ecuaciones y sistemas",
+        "options": [
+            "$60$",
+            "$30$",
+            "$120$",
+            "$40$"
+        ],
+        "correct_option": "$60$"
+    },
+    {
+        "id": "OLI11-PR-6b0984d64f",
+        "content": "Un recipiente tiene el doble de capacidad que otro, y los dos tienen mezclas de las sustancias A y B. En el grande hay $25\\,\\%$ de A. Al juntar los dos, la mezcla queda con $20\\,\\%$ de A. ¿Qué porcentaje de A tenía el pequeño?",
+        "difficulty": 1150,
+        "topic": "Álgebra y funciones",
+        "subtopic": "ecuaciones y sistemas",
+        "options": [
+            "$10\\,\\%$",
+            "$15\\,\\%$",
+            "$20\\,\\%$",
+            "$5\\,\\%$"
+        ],
+        "correct_option": "$10\\,\\%$"
+    },
+    {
+        "id": "OLI11-PR-77feeab851",
+        "content": "¿Cuántos enteros $x$ entre $1$ y $11$ cumplen $(x-1)(x-4)(x-9)<0$?",
+        "difficulty": 1400,
+        "topic": "Álgebra y funciones",
+        "subtopic": "desigualdades",
+        "options": [
+            "$4$",
+            "$2$",
+            "$7$",
+            "$5$"
+        ],
+        "correct_option": "$4$"
+    },
+    {
+        "id": "OLI11-PR-992a92d6a1",
+        "content": "Si $a$ y $b$ son positivos y $a+b=6$, ¿cuál es el menor valor de $\\frac1a+\\frac1b$?",
+        "difficulty": 1400,
+        "topic": "Álgebra y funciones",
+        "subtopic": "desigualdades",
+        "options": [
+            "$\\frac23$",
+            "$\\frac13$",
+            "$\\frac16$",
+            "$2$"
+        ],
+        "correct_option": "$\\frac23$"
+    },
+    {
+        "id": "OLI11-PR-c799fbbdb2",
+        "content": "¿Para cuántos valores enteros de $k$ la ecuación $x^2+kx+9=0$ no tiene soluciones reales?",
+        "difficulty": 1400,
+        "topic": "Álgebra y funciones",
+        "subtopic": "desigualdades",
+        "options": [
+            "$11$",
+            "$13$",
+            "$5$",
+            "$6$"
+        ],
+        "correct_option": "$11$"
+    },
+    {
+        "id": "OLI11-PR-f1f43982bc",
+        "content": "Si $-1<x<0$, ¿cuál de estos números es el mayor?",
+        "difficulty": 1150,
+        "topic": "Álgebra y funciones",
+        "subtopic": "desigualdades",
+        "options": [
+            "$x^2$",
+            "$x$",
+            "$x^3$",
+            "$\\frac1x$"
+        ],
+        "correct_option": "$x^2$"
+    },
+    {
+        "id": "OLI11-PR-3f933d2e95",
+        "content": "Pedro presenta un examen de $40$ preguntas y aprueba si acierta al menos el $80\\,\\%$. En las primeras $20$ tiene $15$ correctas. ¿Cuántas de las otras $20$ debe acertar como mínimo?",
+        "difficulty": 1100,
+        "topic": "Álgebra y funciones",
+        "subtopic": "desigualdades",
+        "options": [
+            "$17$",
+            "$16$",
+            "$32$",
+            "$5$"
+        ],
+        "correct_option": "$17$"
+    },
+    {
+        "id": "OLI11-PR-36a72487c1",
+        "content": "Si $f(2x+1)=4x+5$ para todo $x$, ¿cuál es $f(x)$?",
+        "difficulty": 1250,
+        "topic": "Álgebra y funciones",
+        "subtopic": "funciones y gráficas",
+        "options": [
+            "$2x+3$",
+            "$4x+5$",
+            "$2x+5$",
+            "$4x+1$"
+        ],
+        "correct_option": "$2x+3$"
+    },
+    {
+        "id": "OLI11-PR-7600b2b9e7",
+        "content": "Una función cumple $f(x+3)=f(x)$ para todo $x$, y $f(1)=2$, $f(2)=5$, $f(3)=7$. ¿Cuánto vale $f(2\\,027)$?",
+        "difficulty": 1250,
+        "topic": "Álgebra y funciones",
+        "subtopic": "funciones y gráficas",
+        "options": [
+            "$5$",
+            "$2$",
+            "$7$",
+            "$14$"
+        ],
+        "correct_option": "$5$"
+    },
+    {
+        "id": "OLI11-PR-d33e952a76",
+        "content": "¿Para qué valor de $k$ la recta $y=k$ toca a la parábola $y=x^2-6x+5$ en un solo punto?",
+        "difficulty": 1200,
+        "topic": "Álgebra y funciones",
+        "subtopic": "funciones y gráficas",
+        "options": [
+            "$-4$",
+            "$5$",
+            "$3$",
+            "$0$"
+        ],
+        "correct_option": "$-4$"
+    },
+    {
+        "id": "OLI11-PR-178dc4b16b",
+        "content": "Una función cuadrática tiene raíces $1$ y $5$ y pasa por el punto $(3,8)$. ¿Cuánto vale $f(0)$?",
+        "difficulty": 1400,
+        "topic": "Álgebra y funciones",
+        "subtopic": "funciones y gráficas",
+        "options": [
+            "$-10$",
+            "$10$",
+            "$5$",
+            "$8$"
+        ],
+        "correct_option": "$-10$"
+    },
+    {
+        "id": "OLI11-PR-d67850aa48",
+        "content": "Sean $f(x)=2^x$ y $g(x)=x^2-1$. ¿Cuánto vale $g(f(2))-f(g(2))$?",
+        "difficulty": 1200,
+        "topic": "Álgebra y funciones",
+        "subtopic": "funciones y gráficas",
+        "options": [
+            "$7$",
+            "$-7$",
+            "$15$",
+            "$0$"
+        ],
+        "correct_option": "$7$"
+    },
+    {
+        "id": "OLI11-PR-19239f6d7c",
+        "content": "Los números $a, b, c, d, e$ forman una progresión aritmética. Si $b=7$ y $e=16$, ¿cuánto vale $a$?",
+        "difficulty": 1050,
+        "topic": "Álgebra y funciones",
+        "subtopic": "sucesiones y patrones",
+        "options": [
+            "$4$",
+            "$3$",
+            "$1$",
+            "$5$"
+        ],
+        "correct_option": "$4$"
+    },
+    {
+        "id": "OLI11-PR-4c56fab6f3",
+        "content": "Hoy cumplen años tres hermanos y sus edades suman $37$. ¿Cuál será la suma de sus edades la próxima vez que sea un número de dos cifras iguales?",
+        "difficulty": 1150,
+        "topic": "Álgebra y funciones",
+        "subtopic": "sucesiones y patrones",
+        "options": [
+            "$55$",
+            "$44$",
+            "$66$",
+            "$40$"
+        ],
+        "correct_option": "$55$"
+    },
+    {
+        "id": "OLI11-PR-d1348ab82d",
+        "content": "¿Cuánto suman los números del $1$ al $100$ que no son múltiplos de $3$?",
+        "difficulty": 1300,
+        "topic": "Álgebra y funciones",
+        "subtopic": "sucesiones y patrones",
+        "options": [
+            "$3\\,367$",
+            "$5\\,050$",
+            "$1\\,683$",
+            "$3\\,366$"
+        ],
+        "correct_option": "$3\\,367$"
+    },
+    {
+        "id": "OLI11-PR-3edc8c6bfd",
+        "content": "Los números $1, 2, 3, \\dots$ se escriben en filas: la fila $1$ tiene un número, la fila $2$ tiene dos, la fila $3$ tiene tres, y así. ¿En qué fila queda el $2\\,026$?",
+        "difficulty": 1400,
+        "topic": "Álgebra y funciones",
+        "subtopic": "sucesiones y patrones",
+        "options": [
+            "$64$",
+            "$63$",
+            "$45$",
+            "$65$"
+        ],
+        "correct_option": "$64$"
+    },
+    {
+        "id": "OLI11-PR-bd402ad1b2",
+        "content": "En una progresión geométrica, el segundo término es $6$ y el quinto es $162$. ¿Cuál es el primer término?",
+        "difficulty": 1200,
+        "topic": "Álgebra y funciones",
+        "subtopic": "sucesiones y patrones",
+        "options": [
+            "$2$",
+            "$3$",
+            "$18$",
+            "$1$"
+        ],
+        "correct_option": "$2$"
+    },
+    {
+        "id": "OLI11-PR-dad768e3dc",
+        "content": "Se ponen las cifras $3$, $0$, $2$ y $7$ en los espacios de $(\\square+\\square)(\\square-\\square)$, una en cada uno. ¿Cuál es el mayor resultado posible?",
+        "difficulty": 1400,
+        "topic": "Álgebra y funciones",
+        "subtopic": "expresiones y factorización",
+        "options": [
+            "$35$",
+            "$20$",
+            "$27$",
+            "$15$"
+        ],
+        "correct_option": "$35$"
+    },
+    {
+        "id": "OLI11-PR-175480f8e7",
+        "content": "¿Cuál de estos números es igual a $\\sqrt{9^{18}}$?",
+        "difficulty": 1150,
+        "topic": "Álgebra y funciones",
+        "subtopic": "expresiones y factorización",
+        "options": [
+            "$27^6$",
+            "$3^9$",
+            "$9^{\\sqrt{18}}$",
+            "$3^{36}$"
+        ],
+        "correct_option": "$27^6$"
+    },
+    {
+        "id": "OLI11-PR-1d9f7b9889",
+        "content": "¿Cuántas soluciones reales tiene la ecuación $3^{2x}=9^{x-1}$?",
+        "difficulty": 1250,
+        "topic": "Álgebra y funciones",
+        "subtopic": "expresiones y factorización",
+        "options": [
+            "Ninguna",
+            "Una",
+            "Dos",
+            "Infinitas"
+        ],
+        "correct_option": "Ninguna"
+    },
+    {
+        "id": "OLI11-PR-dc3aa7e18a",
+        "content": "Si $x$ e $y$ son enteros con $2^{x+2}+2^x=5^{y+1}-5^y$, ¿cuánto vale $x$?",
+        "difficulty": 1400,
+        "topic": "Álgebra y funciones",
+        "subtopic": "expresiones y factorización",
+        "options": [
+            "$2$",
+            "$1$",
+            "$3$",
+            "$0$"
+        ],
+        "correct_option": "$2$"
+    },
+    {
+        "id": "OLI11-PR-da4a85dae5",
+        "content": "¿Cuál de estas expresiones es impar para cualquier entero $n$?",
+        "difficulty": 1200,
+        "topic": "Álgebra y funciones",
+        "subtopic": "expresiones y factorización",
+        "options": [
+            "$n^2+n+1$",
+            "$n^2+1$",
+            "$3n+1$",
+            "$n^3+n$"
+        ],
+        "correct_option": "$n^2+n+1$"
+    },
+    {
         "id": "OLI11-PR-c624196073",
         "content": "¿Cuántas funciones $f:\\{1,2,3,4\\}\\to\\{1,2,3\\}$ cumplen $f(1)\\ne f(2)$?",
         "difficulty": 1150,
@@ -13819,6 +14169,356 @@
         "correct_option": "$\\frac59$"
     },
     {
+        "id": "OLI11-PR-95097c0f3f",
+        "content": "En un torneo eliminatorio, quien pierde un partido sale, y al final queda un campeón. Si se jugaron $47$ partidos, ¿cuántos equipos participaron?",
+        "difficulty": 1050,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio de la suma y del producto",
+        "options": [
+            "$48$",
+            "$47$",
+            "$64$",
+            "$94$"
+        ],
+        "correct_option": "$48$"
+    },
+    {
+        "id": "OLI11-PR-67520c1b22",
+        "content": "¿Cuántos resultados distintos se obtienen al sumar dos números distintos del conjunto $\\{1,2,\\dots,20\\}$?",
+        "difficulty": 1100,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio de la suma y del producto",
+        "options": [
+            "$37$",
+            "$190$",
+            "$39$",
+            "$38$"
+        ],
+        "correct_option": "$37$"
+    },
+    {
+        "id": "OLI11-PR-abf7a8c343",
+        "content": "¿Cuántas palabras de $5$ letras, usando solo A, B y C, no tienen dos letras A seguidas?",
+        "difficulty": 1400,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio de la suma y del producto",
+        "options": [
+            "$164$",
+            "$243$",
+            "$96$",
+            "$32$"
+        ],
+        "correct_option": "$164$"
+    },
+    {
+        "id": "OLI11-PR-bce603db74",
+        "content": "¿Cuántos números de cuatro cifras tienen todas sus cifras impares y son múltiplos de $5$?",
+        "difficulty": 1100,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio de la suma y del producto",
+        "options": [
+            "$125$",
+            "$625$",
+            "$100$",
+            "$250$"
+        ],
+        "correct_option": "$125$"
+    },
+    {
+        "id": "OLI11-PR-9b9fd0622f",
+        "content": "¿Cuántos números de tres cifras tienen exactamente una cifra igual a $7$?",
+        "difficulty": 1250,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio de la suma y del producto",
+        "options": [
+            "$225$",
+            "$252$",
+            "$243$",
+            "$81$"
+        ],
+        "correct_option": "$225$"
+    },
+    {
+        "id": "OLI11-PR-e1d7b7e613",
+        "content": "¿De cuántas maneras se pueden sentar $3$ chicos y $3$ chicas en una fila de $6$ sillas, alternando chico y chica?",
+        "difficulty": 1200,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "permutaciones y combinaciones",
+        "options": [
+            "$72$",
+            "$36$",
+            "$720$",
+            "$12$"
+        ],
+        "correct_option": "$72$"
+    },
+    {
+        "id": "OLI11-PR-fc5880c4f4",
+        "content": "¿Cuántos rectángulos tienen sus cuatro vértices entre los vértices de un dodecágono regular?",
+        "difficulty": 1450,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "permutaciones y combinaciones",
+        "options": [
+            "$15$",
+            "$6$",
+            "$30$",
+            "$495$"
+        ],
+        "correct_option": "$15$"
+    },
+    {
+        "id": "OLI11-PR-fa9cd85a06",
+        "content": "¿De cuántas formas se pueden escoger $3$ números del $1$ al $10$ sin que haya dos consecutivos?",
+        "difficulty": 1450,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "permutaciones y combinaciones",
+        "options": [
+            "$56$",
+            "$120$",
+            "$64$",
+            "$35$"
+        ],
+        "correct_option": "$56$"
+    },
+    {
+        "id": "OLI11-PR-16bb31a8f6",
+        "content": "¿Cuántos ordenamientos distintos tienen las letras de la palabra MATEMATICA?",
+        "difficulty": 1450,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "permutaciones y combinaciones",
+        "options": [
+            "$151\\,200$",
+            "$3\\,628\\,800$",
+            "$302\\,400$",
+            "$75\\,600$"
+        ],
+        "correct_option": "$151\\,200$"
+    },
+    {
+        "id": "OLI11-PR-5b5f8f4a3c",
+        "content": "De $8$ personas se elige una directiva con presidente, secretario y dos vocales. ¿De cuántas maneras se puede elegir?",
+        "difficulty": 1300,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "permutaciones y combinaciones",
+        "options": [
+            "$840$",
+            "$1\\,680$",
+            "$70$",
+            "$336$"
+        ],
+        "correct_option": "$840$"
+    },
+    {
+        "id": "OLI11-PR-8a08569f09",
+        "content": "Juan quiere armar un cubo de $4\\times4\\times4$ con $64$ cubitos negros o blancos, de modo que la superficie quede mitad negra y mitad blanca. ¿Cuál es el menor número de cubitos negros que necesita?",
+        "difficulty": 1450,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "complemento y conteo por casos",
+        "options": [
+            "$20$",
+            "$16$",
+            "$24$",
+            "$32$"
+        ],
+        "correct_option": "$20$"
+    },
+    {
+        "id": "OLI11-PR-36f21cd80f",
+        "content": "¿Cuántos enteros del $1$ al $1\\,000$ son múltiplos de $3$ o de $5$, pero no de $15$?",
+        "difficulty": 1400,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "complemento y conteo por casos",
+        "options": [
+            "$401$",
+            "$467$",
+            "$533$",
+            "$335$"
+        ],
+        "correct_option": "$401$"
+    },
+    {
+        "id": "OLI11-PR-b4c3ed11d3",
+        "content": "¿Cuántos ordenamientos de $1,2,3,4,5$ no tienen el $1$ en el primer lugar ni el $5$ en el último?",
+        "difficulty": 1400,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "complemento y conteo por casos",
+        "options": [
+            "$78$",
+            "$72$",
+            "$96$",
+            "$54$"
+        ],
+        "correct_option": "$78$"
+    },
+    {
+        "id": "OLI11-PR-f06513ca74",
+        "content": "¿Cuántos números de cuatro cifras usan exactamente dos cifras distintas, como $1\\,121$ o $3\\,030$?",
+        "difficulty": 1450,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "complemento y conteo por casos",
+        "options": [
+            "$567$",
+            "$504$",
+            "$630$",
+            "$540$"
+        ],
+        "correct_option": "$567$"
+    },
+    {
+        "id": "OLI11-PR-90ab4541a8",
+        "content": "¿Cuántos enteros del $1$ al $600$ no son múltiplos de $4$ ni de $6$?",
+        "difficulty": 1250,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "complemento y conteo por casos",
+        "options": [
+            "$400$",
+            "$350$",
+            "$450$",
+            "$300$"
+        ],
+        "correct_option": "$400$"
+    },
+    {
+        "id": "OLI11-PR-4e372ce24b",
+        "content": "Una caja tiene $65$ bolas: $8$ blancas y el resto negras. En cada extracción se pueden sacar hasta $5$ bolas, sin devolverlas. ¿Cuál es el menor número de extracciones que garantiza haber sacado al menos $2$ blancas?",
+        "difficulty": 1400,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio del palomar",
+        "options": [
+            "$12$",
+            "$11$",
+            "$2$",
+            "$13$"
+        ],
+        "correct_option": "$12$"
+    },
+    {
+        "id": "OLI11-PR-fbf2c02998",
+        "content": "En una bolsa hay pelotas azules, verdes y rojas, al menos una de cada color. Si se sacan $6$ cualesquiera, seguro hay al menos $3$ rojas y al menos $4$ de un mismo color. ¿Cuántas azules hay?",
+        "difficulty": 1350,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio del palomar",
+        "options": [
+            "$1$",
+            "$2$",
+            "$3$",
+            "No se puede saber"
+        ],
+        "correct_option": "$1$"
+    },
+    {
+        "id": "OLI11-PR-ec16195e70",
+        "content": "¿Cuántos números hay que escoger como mínimo del $1$ al $30$ para garantizar que dos de ellos sumen un múltiplo de $5$?",
+        "difficulty": 1450,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio del palomar",
+        "options": [
+            "$14$",
+            "$13$",
+            "$7$",
+            "$16$"
+        ],
+        "correct_option": "$14$"
+    },
+    {
+        "id": "OLI11-PR-87a055ddf9",
+        "content": "¿Cuántos números hay que escoger como mínimo del $1$ al $99$ para garantizar que dos tengan la misma suma de cifras?",
+        "difficulty": 1300,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio del palomar",
+        "options": [
+            "$19$",
+            "$18$",
+            "$10$",
+            "$20$"
+        ],
+        "correct_option": "$19$"
+    },
+    {
+        "id": "OLI11-PR-55a214f983",
+        "content": "¿Cuál es el menor número de puntos con coordenadas enteras que garantiza que dos de ellos tengan su punto medio también con coordenadas enteras?",
+        "difficulty": 1450,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "principio del palomar",
+        "options": [
+            "$5$",
+            "$4$",
+            "$3$",
+            "$9$"
+        ],
+        "correct_option": "$5$"
+    },
+    {
+        "id": "OLI11-PR-9a78ed8d32",
+        "content": "Un dado tiene $3$ caras con $1$ punto, $2$ con $2$ puntos y $1$ con $3$ puntos. Se lanza dos veces. ¿Cuál es la probabilidad de que los puntos sumen $4$?",
+        "difficulty": 1400,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "probabilidad clásica",
+        "options": [
+            "$\\frac5{18}$",
+            "$\\frac1{12}$",
+            "$\\frac16$",
+            "$\\frac19$"
+        ],
+        "correct_option": "$\\frac5{18}$"
+    },
+    {
+        "id": "OLI11-PR-1530aab54d",
+        "content": "Se escoge al azar un número de tres cifras. ¿Cuál es la probabilidad de que sea impar y menor que $550$?",
+        "difficulty": 1150,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "probabilidad clásica",
+        "options": [
+            "$\\frac14$",
+            "$\\frac12$",
+            "$\\frac{11}{20}$",
+            "$\\frac9{40}$"
+        ],
+        "correct_option": "$\\frac14$"
+    },
+    {
+        "id": "OLI11-PR-60b6b77215",
+        "content": "Se lanzan dos dados y se multiplican los resultados. Ana gana un punto si el producto es múltiplo de $6$ y Diego si es múltiplo de $10$. ¿Cuál es la probabilidad de que los dos ganen un punto?",
+        "difficulty": 1250,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "probabilidad clásica",
+        "options": [
+            "$\\frac1{18}$",
+            "$\\frac5{12}$",
+            "$\\frac1{36}$",
+            "$\\frac16$"
+        ],
+        "correct_option": "$\\frac1{18}$"
+    },
+    {
+        "id": "OLI11-PR-47926de4b1",
+        "content": "Se escogen al azar dos números distintos del $1$ al $10$. ¿Cuál es la probabilidad de que su suma sea par?",
+        "difficulty": 1300,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "probabilidad clásica",
+        "options": [
+            "$\\frac49$",
+            "$\\frac12$",
+            "$\\frac59$",
+            "$\\frac29$"
+        ],
+        "correct_option": "$\\frac49$"
+    },
+    {
+        "id": "OLI11-PR-779e5dfe63",
+        "content": "Se lanza una moneda $5$ veces. ¿Cuál es la probabilidad de que no salgan dos caras seguidas?",
+        "difficulty": 1400,
+        "topic": "Conteo y probabilidad",
+        "subtopic": "probabilidad clásica",
+        "options": [
+            "$\\frac{13}{32}$",
+            "$\\frac12$",
+            "$\\frac8{32}$",
+            "$\\frac{21}{32}$"
+        ],
+        "correct_option": "$\\frac{13}{32}$"
+    },
+    {
         "id": "OLI11-PR-61821d6870",
         "content": "Un rectángulo tiene un vértice en el origen, dos lados sobre los ejes positivos y el vértice opuesto sobre la recta $\\dfrac x6+\\dfrac y4=1$. ¿Cuál es la mayor área que puede tener?",
         "difficulty": 1350,
@@ -15567,6 +16267,356 @@
             "$\\frac12$"
         ],
         "correct_option": "$1$"
+    },
+    {
+        "id": "OLI11-PR-8491583d13",
+        "content": "¿Cuántos triángulos distintos tienen lados enteros y perímetro $15$?",
+        "difficulty": 1400,
+        "topic": "Geometría",
+        "subtopic": "áreas y perímetros",
+        "options": [
+            "$7$",
+            "$5$",
+            "$12$",
+            "$4$"
+        ],
+        "correct_option": "$7$"
+    },
+    {
+        "id": "OLI11-PR-11c3483fc8",
+        "content": "Un triángulo isósceles tiene lados enteros, y dos de sus lados miden $10$ cm y $3$ cm. ¿Cuál es su perímetro?",
+        "difficulty": 1050,
+        "topic": "Geometría",
+        "subtopic": "áreas y perímetros",
+        "options": [
+            "$23$ cm",
+            "$16$ cm",
+            "$13$ cm",
+            "$26$ cm"
+        ],
+        "correct_option": "$23$ cm"
+    },
+    {
+        "id": "OLI11-PR-aa162266cc",
+        "content": "Un cuadrado de lado $6$ y un triángulo equilátero tienen el mismo perímetro. ¿Cuál es el área del triángulo?",
+        "difficulty": 1200,
+        "topic": "Geometría",
+        "subtopic": "áreas y perímetros",
+        "options": [
+            "$16\\sqrt3$",
+            "$36$",
+            "$9\\sqrt3$",
+            "$32\\sqrt3$"
+        ],
+        "correct_option": "$16\\sqrt3$"
+    },
+    {
+        "id": "OLI11-PR-568463936d",
+        "content": "Un triángulo tiene lados $13$, $14$ y $15$. ¿Cuánto mide el radio de su circunferencia inscrita?",
+        "difficulty": 1400,
+        "topic": "Geometría",
+        "subtopic": "áreas y perímetros",
+        "options": [
+            "$4$",
+            "$84$",
+            "$21$",
+            "$\\frac{65}8$"
+        ],
+        "correct_option": "$4$"
+    },
+    {
+        "id": "OLI11-PR-a9780d5893",
+        "content": "Una pirámide tiene $17$ caras en total, contando la base. ¿Cuántas aristas tiene?",
+        "difficulty": 1150,
+        "topic": "Geometría",
+        "subtopic": "áreas y perímetros",
+        "options": [
+            "$32$",
+            "$17$",
+            "$34$",
+            "$16$"
+        ],
+        "correct_option": "$32$"
+    },
+    {
+        "id": "OLI11-PR-e80d9ff03c",
+        "content": "Alan calculó el volumen de un cono usando por error el diámetro de la base en lugar del radio. ¿Qué debe hacer con su resultado para corregirlo?",
+        "difficulty": 1050,
+        "topic": "Geometría",
+        "subtopic": "semejanza y Tales",
+        "options": [
+            "Dividirlo entre $4$",
+            "Dividirlo entre $2$",
+            "Dividirlo entre $8$",
+            "Multiplicarlo por $4$"
+        ],
+        "correct_option": "Dividirlo entre $4$"
+    },
+    {
+        "id": "OLI11-PR-38aebd1b02",
+        "content": "Un poste de $3$ m proyecta una sombra de $4$ m. A la misma hora, la sombra de un árbol mide $10$ m más que su altura. ¿Cuánto mide el árbol?",
+        "difficulty": 1300,
+        "topic": "Geometría",
+        "subtopic": "semejanza y Tales",
+        "options": [
+            "$30$ m",
+            "$40$ m",
+            "$7{,}5$ m",
+            "$13$ m"
+        ],
+        "correct_option": "$30$ m"
+    },
+    {
+        "id": "OLI11-PR-1cbe6baf53",
+        "content": "Dos triángulos semejantes tienen áreas en razón $9:16$. Si el perímetro del menor es $24$ cm, ¿cuánto mide el del mayor?",
+        "difficulty": 1150,
+        "topic": "Geometría",
+        "subtopic": "semejanza y Tales",
+        "options": [
+            "$32$ cm",
+            "$\\frac{128}3$ cm",
+            "$18$ cm",
+            "$40$ cm"
+        ],
+        "correct_option": "$32$ cm"
+    },
+    {
+        "id": "OLI11-PR-b766001c02",
+        "content": "En un mapa a escala $1:50\\,000$, un lote ocupa $6$ cm². ¿Cuál es su área real?",
+        "difficulty": 1300,
+        "topic": "Geometría",
+        "subtopic": "semejanza y Tales",
+        "options": [
+            "$1{,}5$ km²",
+            "$0{,}3$ km²",
+            "$15$ km²",
+            "$3$ km²"
+        ],
+        "correct_option": "$1{,}5$ km²"
+    },
+    {
+        "id": "OLI11-PR-d0c68d28b0",
+        "content": "Un triángulo rectángulo tiene catetos $9$ y $12$. ¿Cuánto mide la altura sobre la hipotenusa?",
+        "difficulty": 1250,
+        "topic": "Geometría",
+        "subtopic": "semejanza y Tales",
+        "options": [
+            "$7{,}2$",
+            "$15$",
+            "$10{,}5$",
+            "$54$"
+        ],
+        "correct_option": "$7{,}2$"
+    },
+    {
+        "id": "OLI11-PR-8f18fa3bc3",
+        "content": "¿Cuánto mide el ángulo central que corresponde a una cuerda de la misma longitud que el radio?",
+        "difficulty": 1150,
+        "topic": "Geometría",
+        "subtopic": "ángulos en la circunferencia",
+        "options": [
+            "$60^\\circ$",
+            "$90^\\circ$",
+            "$30^\\circ$",
+            "$120^\\circ$"
+        ],
+        "correct_option": "$60^\\circ$"
+    },
+    {
+        "id": "OLI11-PR-e236110fec",
+        "content": "Un triángulo $ABC$ está inscrito en una circunferencia y $\\angle A=50^\\circ$. ¿Qué ángulo forma la tangente en $B$ con la cuerda $BC$?",
+        "difficulty": 1400,
+        "topic": "Geometría",
+        "subtopic": "ángulos en la circunferencia",
+        "options": [
+            "$50^\\circ$",
+            "$100^\\circ$",
+            "$40^\\circ$",
+            "$130^\\circ$"
+        ],
+        "correct_option": "$50^\\circ$"
+    },
+    {
+        "id": "OLI11-PR-f070001a5d",
+        "content": "$ABCD$ es un cuadrilátero inscrito con $\\angle A=80^\\circ$ y $\\angle B=110^\\circ$. ¿Cuánto mide $\\angle D$?",
+        "difficulty": 1150,
+        "topic": "Geometría",
+        "subtopic": "ángulos en la circunferencia",
+        "options": [
+            "$70^\\circ$",
+            "$100^\\circ$",
+            "$110^\\circ$",
+            "$170^\\circ$"
+        ],
+        "correct_option": "$70^\\circ$"
+    },
+    {
+        "id": "OLI11-PR-7e360c4964",
+        "content": "¿Cuál es el radio de la circunferencia que pasa por los tres vértices de un triángulo rectángulo de catetos $7$ y $24$?",
+        "difficulty": 1200,
+        "topic": "Geometría",
+        "subtopic": "ángulos en la circunferencia",
+        "options": [
+            "$12{,}5$",
+            "$25$",
+            "$15{,}5$",
+            "$3$"
+        ],
+        "correct_option": "$12{,}5$"
+    },
+    {
+        "id": "OLI11-PR-8267071ca1",
+        "content": "¿Cuánto mide un arco de $72^\\circ$ en una circunferencia de radio $10$?",
+        "difficulty": 1100,
+        "topic": "Geometría",
+        "subtopic": "ángulos en la circunferencia",
+        "options": [
+            "$4\\pi$",
+            "$20\\pi$",
+            "$2\\pi$",
+            "$72$"
+        ],
+        "correct_option": "$4\\pi$"
+    },
+    {
+        "id": "OLI11-PR-8390442ea5",
+        "content": "¿Cuánto vale $\\sin75^\\circ$?",
+        "difficulty": 1300,
+        "topic": "Geometría",
+        "subtopic": "trigonometría aplicada",
+        "options": [
+            "$\\frac{\\sqrt6+\\sqrt2}4$",
+            "$\\frac{\\sqrt6-\\sqrt2}4$",
+            "$\\frac{\\sqrt3+1}2$",
+            "$\\frac{\\sqrt3}2$"
+        ],
+        "correct_option": "$\\frac{\\sqrt6+\\sqrt2}4$"
+    },
+    {
+        "id": "OLI11-PR-b1d508c3c2",
+        "content": "Si $\\cos x=\\frac35$ y $x$ está en el cuarto cuadrante, ¿cuánto vale $\\tan x$?",
+        "difficulty": 1250,
+        "topic": "Geometría",
+        "subtopic": "trigonometría aplicada",
+        "options": [
+            "$-\\frac43$",
+            "$\\frac43$",
+            "$-\\frac34$",
+            "$\\frac45$"
+        ],
+        "correct_option": "$-\\frac43$"
+    },
+    {
+        "id": "OLI11-PR-491d0d23ab",
+        "content": "En un triángulo, dos lados miden $6$ y $10$ y forman un ángulo de $120^\\circ$. ¿Cuánto mide el tercer lado?",
+        "difficulty": 1400,
+        "topic": "Geometría",
+        "subtopic": "trigonometría aplicada",
+        "options": [
+            "$14$",
+            "$2\\sqrt{19}$",
+            "$16$",
+            "$\\sqrt{136}$"
+        ],
+        "correct_option": "$14$"
+    },
+    {
+        "id": "OLI11-PR-c0904f4b5f",
+        "content": "¿Cuántas soluciones tiene $\\sin2x=\\cos x$ en el intervalo $[0,\\pi]$?",
+        "difficulty": 1400,
+        "topic": "Geometría",
+        "subtopic": "trigonometría aplicada",
+        "options": [
+            "$3$",
+            "$2$",
+            "$1$",
+            "$4$"
+        ],
+        "correct_option": "$3$"
+    },
+    {
+        "id": "OLI11-PR-7e90d888f3",
+        "content": "Si $x$ es agudo y $\\sin x-\\cos x=\\frac15$, ¿cuánto vale $\\sin x+\\cos x$?",
+        "difficulty": 1450,
+        "topic": "Geometría",
+        "subtopic": "trigonometría aplicada",
+        "options": [
+            "$\\frac75$",
+            "$\\frac15$",
+            "$\\frac{24}{25}$",
+            "$1$"
+        ],
+        "correct_option": "$\\frac75$"
+    },
+    {
+        "id": "OLI11-PR-c6ff78cb0c",
+        "content": "Una mesa de billar tiene esquinas $A(0,0)$, $B(6,0)$, $C(6,4)$ y $D(0,4)$. Una bola sale de $A$ a $45^\\circ$ y rebota en los bordes, también a $45^\\circ$, hasta llegar a una esquina. ¿En cuál entra?",
+        "difficulty": 1400,
+        "topic": "Geometría",
+        "subtopic": "geometría analítica y cónicas",
+        "options": [
+            "En $D$",
+            "En $C$",
+            "En $B$",
+            "En $A$"
+        ],
+        "correct_option": "En $D$"
+    },
+    {
+        "id": "OLI11-PR-5c48dc5e44",
+        "content": "¿Cuál es el punto simétrico de $(1,2)$ respecto a la recta $y=x+3$?",
+        "difficulty": 1400,
+        "topic": "Geometría",
+        "subtopic": "geometría analítica y cónicas",
+        "options": [
+            "$(-1,4)$",
+            "$(2,1)$",
+            "$(1,4)$",
+            "$(-2,5)$"
+        ],
+        "correct_option": "$(-1,4)$"
+    },
+    {
+        "id": "OLI11-PR-743616867f",
+        "content": "¿Cuál es el área del triángulo con vértices $(0,0)$, $(4,1)$ y $(1,3)$?",
+        "difficulty": 1250,
+        "topic": "Geometría",
+        "subtopic": "geometría analítica y cónicas",
+        "options": [
+            "$\\frac{11}2$",
+            "$11$",
+            "$\\frac{13}2$",
+            "$6$"
+        ],
+        "correct_option": "$\\frac{11}2$"
+    },
+    {
+        "id": "OLI11-PR-6aec0fccc1",
+        "content": "La circunferencia con centro $(3,4)$ es tangente al eje $x$. ¿Cuánto mide la cuerda que determina sobre el eje $y$?",
+        "difficulty": 1450,
+        "topic": "Geometría",
+        "subtopic": "geometría analítica y cónicas",
+        "options": [
+            "$2\\sqrt7$",
+            "$\\sqrt7$",
+            "$8$",
+            "$6$"
+        ],
+        "correct_option": "$2\\sqrt7$"
+    },
+    {
+        "id": "OLI11-PR-ddfdbe8bb4",
+        "content": "Una parábola de eje vertical tiene vértice en $(2,1)$ y pasa por $(4,5)$. ¿En qué punto corta al eje $y$?",
+        "difficulty": 1250,
+        "topic": "Geometría",
+        "subtopic": "geometría analítica y cónicas",
+        "options": [
+            "$(0,5)$",
+            "$(0,1)$",
+            "$(0,9)$",
+            "$(0,3)$"
+        ],
+        "correct_option": "$(0,5)$"
     },
     {
         "id": "OLI11-PR-dcf1b44769",
@@ -17947,5 +18997,355 @@
             "$60$"
         ],
         "correct_option": "$24$"
+    },
+    {
+        "id": "OLI11-PR-b5e4d92a9e",
+        "content": "Al dividir $1\\,500$ entre un número $n$ de dos cifras, el residuo es $4$. ¿Qué residuo deja $3\\,002$ al dividirlo entre $n$?",
+        "difficulty": 1400,
+        "topic": "Teoría de números",
+        "subtopic": "residuos y congruencias",
+        "options": [
+            "$10$",
+            "$4$",
+            "$8$",
+            "Depende de $n$"
+        ],
+        "correct_option": "$10$"
+    },
+    {
+        "id": "OLI11-PR-df63158468",
+        "content": "Se escribe la palabra OLIMPIADA una y otra vez: OLIMPIADAOLIMPIADA… ¿Qué letra queda en la posición $2\\,027$?",
+        "difficulty": 1050,
+        "topic": "Teoría de números",
+        "subtopic": "residuos y congruencias",
+        "options": [
+            "L",
+            "O",
+            "I",
+            "A"
+        ],
+        "correct_option": "L"
+    },
+    {
+        "id": "OLI11-PR-5d3698ec76",
+        "content": "¿Qué residuo deja $2\\,027^{2\\,026}$ al dividirlo entre $9$?",
+        "difficulty": 1350,
+        "topic": "Teoría de números",
+        "subtopic": "residuos y congruencias",
+        "options": [
+            "$7$",
+            "$1$",
+            "$4$",
+            "$2$"
+        ],
+        "correct_option": "$7$"
+    },
+    {
+        "id": "OLI11-PR-fe19b65edf",
+        "content": "¿Qué residuo deja $2^{100}$ al dividirlo entre $101$?",
+        "difficulty": 1400,
+        "topic": "Teoría de números",
+        "subtopic": "residuos y congruencias",
+        "options": [
+            "$1$",
+            "$2$",
+            "$0$",
+            "$100$"
+        ],
+        "correct_option": "$1$"
+    },
+    {
+        "id": "OLI11-PR-bc77c80321",
+        "content": "El número $111\\ldots1$ tiene $2\\,026$ cifras, todas iguales a $1$. ¿Qué residuo deja al dividirlo entre $7$?",
+        "difficulty": 1450,
+        "topic": "Teoría de números",
+        "subtopic": "residuos y congruencias",
+        "options": [
+            "$5$",
+            "$1$",
+            "$0$",
+            "$4$"
+        ],
+        "correct_option": "$5$"
+    },
+    {
+        "id": "OLI11-PR-c85cc13bce",
+        "content": "¿Cuál de estos números no se puede escribir como $x+\\sqrt x$ con $x$ entero positivo?",
+        "difficulty": 1250,
+        "topic": "Teoría de números",
+        "subtopic": "divisibilidad y criterios",
+        "options": [
+            "$140$",
+            "$132$",
+            "$110$",
+            "$156$"
+        ],
+        "correct_option": "$140$"
+    },
+    {
+        "id": "OLI11-PR-f7151ceee2",
+        "content": "¿Cuántos números de la forma $\\overline{2a3b}$, con $a$ y $b$ cifras, son múltiplos de $36$?",
+        "difficulty": 1350,
+        "topic": "Teoría de números",
+        "subtopic": "divisibilidad y criterios",
+        "options": [
+            "$2$",
+            "$1$",
+            "$4$",
+            "$0$"
+        ],
+        "correct_option": "$2$"
+    },
+    {
+        "id": "OLI11-PR-14963307c4",
+        "content": "¿En cuántos ceros termina $2\\,026!$?",
+        "difficulty": 1400,
+        "topic": "Teoría de números",
+        "subtopic": "divisibilidad y criterios",
+        "options": [
+            "$505$",
+            "$405$",
+            "$502$",
+            "$1\\,013$"
+        ],
+        "correct_option": "$505$"
+    },
+    {
+        "id": "OLI11-PR-8c54661df6",
+        "content": "Un número de $2\\,026$ cifras cumple que cada par de cifras seguidas forma un múltiplo de $17$ o de $23$. ¿Cuántos números así hay?",
+        "difficulty": 1500,
+        "topic": "Teoría de números",
+        "subtopic": "divisibilidad y criterios",
+        "options": [
+            "$9$",
+            "$2$",
+            "$5$",
+            "$0$"
+        ],
+        "correct_option": "$9$"
+    },
+    {
+        "id": "OLI11-PR-3ec7d74663",
+        "content": "¿Para qué entero $n$ se cumple $n!=3!\\cdot5!\\cdot7!$?",
+        "difficulty": 1400,
+        "topic": "Teoría de números",
+        "subtopic": "primos y factorización",
+        "options": [
+            "$10$",
+            "$15$",
+            "$9$",
+            "$105$"
+        ],
+        "correct_option": "$10$"
+    },
+    {
+        "id": "OLI11-PR-173fdb4ee5",
+        "content": "¿Cuál es el menor entero positivo que tiene exactamente $15$ divisores positivos?",
+        "difficulty": 1450,
+        "topic": "Teoría de números",
+        "subtopic": "primos y factorización",
+        "options": [
+            "$144$",
+            "$324$",
+            "$16\\,384$",
+            "$60$"
+        ],
+        "correct_option": "$144$"
+    },
+    {
+        "id": "OLI11-PR-dcd86fb1c3",
+        "content": "¿Cuál es la suma de todos los divisores positivos de $144$?",
+        "difficulty": 1300,
+        "topic": "Teoría de números",
+        "subtopic": "primos y factorización",
+        "options": [
+            "$403$",
+            "$144$",
+            "$259$",
+            "$15$"
+        ],
+        "correct_option": "$403$"
+    },
+    {
+        "id": "OLI11-PR-b7c60451aa",
+        "content": "¿Cuántos divisores impares tiene $2^5\\cdot3^4\\cdot5^2$?",
+        "difficulty": 1200,
+        "topic": "Teoría de números",
+        "subtopic": "primos y factorización",
+        "options": [
+            "$15$",
+            "$90$",
+            "$75$",
+            "$12$"
+        ],
+        "correct_option": "$15$"
+    },
+    {
+        "id": "OLI11-PR-406d3e5d25",
+        "content": "Dos ruedas dentadas engranan: una tiene $36$ dientes y la otra $48$. ¿Cuántas vueltas da la pequeña hasta que las dos vuelven a la posición inicial?",
+        "difficulty": 1150,
+        "topic": "Teoría de números",
+        "subtopic": "MCD y MCM",
+        "options": [
+            "$4$",
+            "$3$",
+            "$12$",
+            "$144$"
+        ],
+        "correct_option": "$4$"
+    },
+    {
+        "id": "OLI11-PR-9ee6d960e5",
+        "content": "¿Cuál es el menor entero positivo que deja residuo $3$ al dividirlo entre $4$, entre $5$ y entre $6$, y además es múltiplo de $7$?",
+        "difficulty": 1350,
+        "topic": "Teoría de números",
+        "subtopic": "MCD y MCM",
+        "options": [
+            "$63$",
+            "$3$",
+            "$123$",
+            "$420$"
+        ],
+        "correct_option": "$63$"
+    },
+    {
+        "id": "OLI11-PR-993425b6b9",
+        "content": "¿Cuál es el mayor valor posible de $\\operatorname{mcd}(n+7,\\,2n+1)$ cuando $n$ es un entero positivo?",
+        "difficulty": 1400,
+        "topic": "Teoría de números",
+        "subtopic": "MCD y MCM",
+        "options": [
+            "$13$",
+            "$7$",
+            "$1$",
+            "$15$"
+        ],
+        "correct_option": "$13$"
+    },
+    {
+        "id": "OLI11-PR-4d8e22631f",
+        "content": "Dos enteros positivos tienen máximo común divisor $6$ y su producto es $1\\,080$. ¿Cuál es su mínimo común múltiplo?",
+        "difficulty": 1100,
+        "topic": "Teoría de números",
+        "subtopic": "MCD y MCM",
+        "options": [
+            "$180$",
+            "$6$",
+            "$1\\,080$",
+            "$90$"
+        ],
+        "correct_option": "$180$"
+    },
+    {
+        "id": "OLI11-PR-2058269ebd",
+        "content": "La suma de todos los números de tres cifras que se forman ordenando de todas las maneras tres cifras distintas $a$, $b$ y $c$ (entre $1$ y $9$) es $5\\,328$. ¿Cuál es el menor de esos números?",
+        "difficulty": 1300,
+        "topic": "Teoría de números",
+        "subtopic": "cifras y sistemas de numeración",
+        "options": [
+            "$789$",
+            "$987$",
+            "$24$",
+            "$123$"
+        ],
+        "correct_option": "$789$"
+    },
+    {
+        "id": "OLI11-PR-f2a86f13a8",
+        "content": "¿Cuántos números del $1$ al $999$ no tienen ni la cifra $0$ ni la cifra $5$?",
+        "difficulty": 1300,
+        "topic": "Teoría de números",
+        "subtopic": "cifras y sistemas de numeración",
+        "options": [
+            "$584$",
+            "$729$",
+            "$512$",
+            "$656$"
+        ],
+        "correct_option": "$584$"
+    },
+    {
+        "id": "OLI11-PR-9a47eb3eff",
+        "content": "¿Cuántos números de tres cifras tienen la cifra de las centenas igual a la suma de las otras dos?",
+        "difficulty": 1250,
+        "topic": "Teoría de números",
+        "subtopic": "cifras y sistemas de numeración",
+        "options": [
+            "$54$",
+            "$45$",
+            "$55$",
+            "$81$"
+        ],
+        "correct_option": "$54$"
+    },
+    {
+        "id": "OLI11-PR-a974fbd4cc",
+        "content": "En base $2$, ¿cuántas cifras tiene el número $1\\,000$?",
+        "difficulty": 1150,
+        "topic": "Teoría de números",
+        "subtopic": "cifras y sistemas de numeración",
+        "options": [
+            "$10$",
+            "$4$",
+            "$9$",
+            "$11$"
+        ],
+        "correct_option": "$10$"
+    },
+    {
+        "id": "OLI11-PR-1f9862aa66",
+        "content": "Un examen tiene $20$ preguntas: cada correcta vale $5$ puntos, cada incorrecta resta $2$ y las sin contestar valen $0$. Andrés sacó $71$ puntos. ¿Cuántas preguntas dejó sin contestar?",
+        "difficulty": 1300,
+        "topic": "Teoría de números",
+        "subtopic": "ecuaciones en enteros",
+        "options": [
+            "$3$",
+            "$2$",
+            "$5$",
+            "$0$"
+        ],
+        "correct_option": "$3$"
+    },
+    {
+        "id": "OLI11-PR-b4eb730f82",
+        "content": "En una carrera participan $2\\,025$ personas, sin empates. Juan le ganó al triple de personas de las que le ganaron a él. ¿En qué lugar llegó Juan?",
+        "difficulty": 1100,
+        "topic": "Teoría de números",
+        "subtopic": "ecuaciones en enteros",
+        "options": [
+            "$507$",
+            "$506$",
+            "$1\\,518$",
+            "$675$"
+        ],
+        "correct_option": "$507$"
+    },
+    {
+        "id": "OLI11-PR-c961f5587d",
+        "content": "La treceava parte de la edad de Caty es igual a la onceava parte de la edad de Tomás. Sus edades suman más de $60$ y menos de $90$. ¿Cuántos años tiene Caty?",
+        "difficulty": 1150,
+        "topic": "Teoría de números",
+        "subtopic": "ecuaciones en enteros",
+        "options": [
+            "$39$",
+            "$33$",
+            "$26$",
+            "$52$"
+        ],
+        "correct_option": "$39$"
+    },
+    {
+        "id": "OLI11-PR-698e526217",
+        "content": "¿Para cuántos valores reales de $b$ la ecuación $x^2-bx+96=0$ tiene dos soluciones enteras pares distintas?",
+        "difficulty": 1400,
+        "topic": "Teoría de números",
+        "subtopic": "ecuaciones en enteros",
+        "options": [
+            "$8$",
+            "$4$",
+            "$6$",
+            "$12$"
+        ],
+        "correct_option": "$8$"
     }
 ]
