@@ -15989,6 +15989,216 @@
         "correct_option": "$A$"
     },
     {
+        "id": "OLI11-PR-d947559d98",
+        "content": "Antes de un partido entre los equipos A y B se hicieron cinco predicciones: (1) no habrá empate; (2) A marcará gol; (3) A ganará; (4) A no perderá; (5) se marcarán $4$ goles. Exactamente tres resultaron ciertas. ¿Cuál de estos pudo ser el resultado?",
+        "difficulty": 1350,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "proposiciones y verdad",
+        "options": [
+            "$2$ a $2$",
+            "$3$ a $1$ a favor de A",
+            "$0$ a $4$ a favor de B",
+            "$1$ a $2$ a favor de B"
+        ],
+        "correct_option": "$2$ a $2$"
+    },
+    {
+        "id": "OLI11-PR-4d307bf6a5",
+        "content": "Un número primo $x$ cumple $10<x<40$ y exactamente tres de estas afirmaciones: (1) $x+2$ no es primo; (2) $3x>90$; (3) $x$ es impar; (4) $x-1$ es múltiplo de $4$; (5) $x+1$ es potencia de $2$. ¿Cuáles cumple?",
+        "difficulty": 1400,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "proposiciones y verdad",
+        "options": [
+            "$1$, $3$ y $4$",
+            "$1$, $2$ y $3$",
+            "$3$, $4$ y $5$",
+            "$2$, $3$ y $5$"
+        ],
+        "correct_option": "$1$, $3$ y $4$"
+    },
+    {
+        "id": "OLI11-PR-24c5abad6c",
+        "content": "¿Cuál es la negación de la frase «Todos los invitados llegaron antes de las $8$»?",
+        "difficulty": 1050,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "proposiciones y verdad",
+        "options": [
+            "Al menos un invitado llegó a las $8$ o después",
+            "Ningún invitado llegó antes de las $8$",
+            "Todos los invitados llegaron después de las $8$",
+            "Algún invitado llegó antes de las $8$"
+        ],
+        "correct_option": "Al menos un invitado llegó a las $8$ o después"
+    },
+    {
+        "id": "OLI11-PR-fecb8e84dd",
+        "content": "En un cuarto hay varias magas: las hadas siempre dicen la verdad y las brujas siempre mienten. Tres de ellas hablan. La primera: «No hay más de $3$ magas aquí y todas somos brujas». La segunda: «Somos exactamente $4$ magas y todas somos brujas». La tercera: «Exactamente una de nosotras es hada». ¿Qué es seguro?",
+        "difficulty": 1400,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "proposiciones y verdad",
+        "options": [
+            "La primera y la segunda son brujas",
+            "La tercera es hada",
+            "Hay exactamente $4$ magas",
+            "No hay ninguna hada"
+        ],
+        "correct_option": "La primera y la segunda son brujas"
+    },
+    {
+        "id": "OLI11-PR-62167d83f1",
+        "content": "Hay tres montones con $5$, $7$ y $9$ piedras. En cada paso se quita una piedra de cada uno de dos montones y se agregan dos piedras al tercero. ¿Cuál de estas situaciones se puede alcanzar?",
+        "difficulty": 1400,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "invariantes",
+        "options": [
+            "$4$, $9$ y $8$",
+            "$7$, $7$ y $7$",
+            "$3$, $6$ y $12$",
+            "$21$, $0$ y $0$"
+        ],
+        "correct_option": "$4$, $9$ y $8$"
+    },
+    {
+        "id": "OLI11-PR-56196262d1",
+        "content": "Manuel tiene $2\\,026$ tarjetas numeradas del $1$ al $2\\,026$, en orden, en una pila. Quita paquetes de tres tarjetas seguidas de la pila hasta que queda una sola. ¿Cuál de estas puede ser la tarjeta que queda?",
+        "difficulty": 1400,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "invariantes",
+        "options": [
+            "$1\\,000$",
+            "$1\\,001$",
+            "$1\\,002$",
+            "$2\\,025$"
+        ],
+        "correct_option": "$1\\,000$"
+    },
+    {
+        "id": "OLI11-PR-2c76b13d3a",
+        "content": "Seis números se escriben en círculo de modo que cada uno es igual a la suma de sus dos vecinos. Dos vecinos son $3$ y $5$, en ese orden en el sentido del reloj. ¿Qué número está enfrente del $3$?",
+        "difficulty": 1350,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "invariantes",
+        "options": [
+            "$-3$",
+            "$3$",
+            "$-5$",
+            "$2$"
+        ],
+        "correct_option": "$-3$"
+    },
+    {
+        "id": "OLI11-PR-d4f0efe19d",
+        "content": "En la pizarra está el número $2$. En cada paso se puede triplicar el número o sumarle $6$. ¿Cuál de estos números puede aparecer?",
+        "difficulty": 1350,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "invariantes",
+        "options": [
+            "$2\\,030$",
+            "$2\\,027$",
+            "$2\\,026$",
+            "$2\\,031$"
+        ],
+        "correct_option": "$2\\,030$"
+    },
+    {
+        "id": "OLI11-PR-c9e356af89",
+        "content": "Nueve personas están sentadas en círculo; cada una es caballero (siempre dice la verdad) o bribón (siempre miente). Todas dicen: «Estoy sentado entre dos bribones». ¿Cuál es el mayor número posible de bribones?",
+        "difficulty": 1400,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "casos y paridad",
+        "options": [
+            "$6$",
+            "$9$",
+            "$5$",
+            "$7$"
+        ],
+        "correct_option": "$6$"
+    },
+    {
+        "id": "OLI11-PR-8328e5bce4",
+        "content": "En las nueve casillas de una tabla de $3\\times3$ se escriben enteros que suman $400$, y dos casillas que comparten un lado tienen números que se diferencian en $1$. ¿Qué número está en la casilla central?",
+        "difficulty": 1450,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "casos y paridad",
+        "options": [
+            "$44$",
+            "$45$",
+            "$43$",
+            "$40$"
+        ],
+        "correct_option": "$44$"
+    },
+    {
+        "id": "OLI11-PR-b62f1f59e8",
+        "content": "A cada número de la lista $1,2,\\dots,12$ se le suma $3$ o $7$. ¿Cuál es la menor cantidad de resultados distintos que se puede obtener?",
+        "difficulty": 1450,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "casos y paridad",
+        "options": [
+            "$8$",
+            "$12$",
+            "$6$",
+            "$4$"
+        ],
+        "correct_option": "$8$"
+    },
+    {
+        "id": "OLI11-PR-28419aea74",
+        "content": "Los números $2$, $3$, $5$ y $7$ se escriben en las casillas de una tabla de $2\\times2$. Se suman las dos filas y las dos columnas, y dos de esas sumas son $7$ y $9$. ¿Cuáles son las otras dos?",
+        "difficulty": 1300,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "casos y paridad",
+        "options": [
+            "$8$ y $10$",
+            "$5$ y $12$",
+            "$7$ y $10$",
+            "$9$ y $8$"
+        ],
+        "correct_option": "$8$ y $10$"
+    },
+    {
+        "id": "OLI11-PR-9ed115f921",
+        "content": "Cincuenta personas en círculo dicen números $1,2,3,\\dots$ por turnos, empezando por la persona $1$. Quien dice un número par sale del círculo, y los demás siguen contando. ¿Qué persona queda al final?",
+        "difficulty": 1450,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "orden y posición",
+        "options": [
+            "La persona $37$",
+            "La persona $1$",
+            "La persona $25$",
+            "La persona $49$"
+        ],
+        "correct_option": "La persona $37$"
+    },
+    {
+        "id": "OLI11-PR-0e9003002f",
+        "content": "Andrés, Beto, Clara, Dora, Elsa y Fabio se sientan en círculo en ese orden. Para ver quién se queda con el último pedazo de pastel, dicen por turnos las sílabas O-LIM-PIA-DA, empezando por Andrés; quien dice DA sale, y la cuenta sigue con el siguiente. ¿Quién se queda con el pastel?",
+        "difficulty": 1300,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "orden y posición",
+        "options": [
+            "Elsa",
+            "Andrés",
+            "Dora",
+            "Fabio"
+        ],
+        "correct_option": "Elsa"
+    },
+    {
+        "id": "OLI11-PR-094202900d",
+        "content": "Sesenta estudiantes en círculo se pasan una pelota: quien la tiene la lanza al octavo estudiante a su derecha. ¿Cuántos estudiantes nunca la reciben ni la lanzan?",
+        "difficulty": 1300,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "orden y posición",
+        "options": [
+            "$45$",
+            "$15$",
+            "$52$",
+            "$30$"
+        ],
+        "correct_option": "$45$"
+    },
+    {
         "id": "OLI11-PR-f94e28bdc9",
         "content": "¿Para cuántos enteros $n$ con $1\\le n\\le100$ es $n^3-n$ divisible por $24$?",
         "difficulty": 1200,
