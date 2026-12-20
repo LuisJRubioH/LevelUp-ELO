@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "¿Cuántos triángulos distintos tienen lados enteros y perímetro $15$?",
+      "options": [
+        "$7$",
+        "$5$",
+        "$12$",
+        "$4$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1400,
+      "distractores": {
+        "$5$": "Olvida los triángulos con lado 7",
+        "$12$": "No exige la desigualdad triangular",
+        "$4$": "Cuenta solo los de lado mayor 7"
+      },
+      "solucion": "Con lados $a\\le b\\le c$, se necesita $a+b>c$, o sea $c\\le7$. Con $c=7$: $(1,7,7),(2,6,7),(3,5,7),(4,4,7)$; con $c=6$: $(3,6,6),(4,5,6)$; con $c=5$: $(5,5,5)$. Son $7$.",
+      "fuente": "adaptada de Canguro Matemático México 2008, nivel Estudiante, problema 6"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Un triángulo isósceles tiene lados enteros, y dos de sus lados miden $10$ cm y $3$ cm. ¿Cuál es su perímetro?",
+      "options": [
+        "$23$ cm",
+        "$16$ cm",
+        "$13$ cm",
+        "$26$ cm"
+      ],
+      "correct_option": "$23$ cm",
+      "difficulty": 1050,
+      "distractores": {
+        "$16$ cm": "Repite el lado de 3",
+        "$13$ cm": "Suma solo los dos lados dados",
+        "$26$ cm": "Usa tres lados de 10 sin el 3"
+      },
+      "solucion": "Si el lado repetido fuera $3$, tendría $3+3<10$ y no cerraría. Entonces los lados son $10$, $10$ y $3$, y el perímetro es $23$ cm.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 2.º de Bachillerato, problema 1"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Un cuadrado de lado $6$ y un triángulo equilátero tienen el mismo perímetro. ¿Cuál es el área del triángulo?",
+      "options": [
+        "$16\\sqrt3$",
+        "$36$",
+        "$9\\sqrt3$",
+        "$32\\sqrt3$"
+      ],
+      "correct_option": "$16\\sqrt3$",
+      "difficulty": 1200,
+      "distractores": {
+        "$36$": "Da el área del cuadrado",
+        "$9\\sqrt3$": "Usa lado 6 para el triángulo",
+        "$32\\sqrt3$": "Olvida dividir entre 4 y usa 2"
+      },
+      "solucion": "El perímetro es $24$, así que el triángulo tiene lado $8$. Su área es $\\frac{\\sqrt3}4\\cdot64=16\\sqrt3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Un triángulo tiene lados $13$, $14$ y $15$. ¿Cuánto mide el radio de su circunferencia inscrita?",
+      "options": [
+        "$4$",
+        "$84$",
+        "$21$",
+        "$\\frac{65}8$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1400,
+      "distractores": {
+        "$84$": "Da el área del triángulo",
+        "$21$": "Da el semiperímetro del triángulo",
+        "$\\frac{65}8$": "Da el radio de la circunscrita"
+      },
+      "solucion": "El semiperímetro es $21$ y, por Herón, el área es $\\sqrt{21\\cdot8\\cdot7\\cdot6}=84$. Como área $=r\\cdot s$, el radio es $\\frac{84}{21}=4$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Una pirámide tiene $17$ caras en total, contando la base. ¿Cuántas aristas tiene?",
+      "options": [
+        "$32$",
+        "$17$",
+        "$34$",
+        "$16$"
+      ],
+      "correct_option": "$32$",
+      "difficulty": 1150,
+      "distractores": {
+        "$17$": "Cuenta una arista por cara",
+        "$34$": "Cuenta dos aristas por cara",
+        "$16$": "Cuenta solo las aristas de la base"
+      },
+      "solucion": "Si tiene $17$ caras, la base es un polígono de $16$ lados y hay $16$ caras laterales. Las aristas son $16$ de la base y $16$ laterales: $32$.",
+      "fuente": "adaptada de Canguro Matemático México 2004, nivel Estudiante, problema 1"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Alan calculó el volumen de un cono usando por error el diámetro de la base en lugar del radio. ¿Qué debe hacer con su resultado para corregirlo?",
+      "options": [
+        "Dividirlo entre $4$",
+        "Dividirlo entre $2$",
+        "Dividirlo entre $8$",
+        "Multiplicarlo por $4$"
+      ],
+      "correct_option": "Dividirlo entre $4$",
+      "difficulty": 1050,
+      "distractores": {
+        "Dividirlo entre $2$": "Cree que el volumen crece igual que el radio",
+        "Dividirlo entre $8$": "Usa la cuenta de la esfera",
+        "Multiplicarlo por $4$": "Cambia la dirección de la corrección"
+      },
+      "solucion": "El volumen del cono es $\\frac13\\pi r^2h$, que depende de $r^2$. Al usar el doble del radio, el resultado sale $4$ veces más grande: hay que dividirlo entre $4$.",
+      "fuente": "adaptada de Canguro Matemático México 2003, nivel Estudiante, problema 3"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Un poste de $3$ m proyecta una sombra de $4$ m. A la misma hora, la sombra de un árbol mide $10$ m más que su altura. ¿Cuánto mide el árbol?",
+      "options": [
+        "$30$ m",
+        "$40$ m",
+        "$7{,}5$ m",
+        "$13$ m"
+      ],
+      "correct_option": "$30$ m",
+      "difficulty": 1300,
+      "distractores": {
+        "$40$ m": "Da la sombra del árbol",
+        "$7{,}5$ m": "Usa la razón 3 a 4 sobre 10",
+        "$13$ m": "Suma 3 y 10"
+      },
+      "solucion": "Las alturas y las sombras son proporcionales: $\\frac h{h+10}=\\frac34$, o sea $4h=3h+30$ y $h=30$ m.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Dos triángulos semejantes tienen áreas en razón $9:16$. Si el perímetro del menor es $24$ cm, ¿cuánto mide el del mayor?",
+      "options": [
+        "$32$ cm",
+        "$\\frac{128}3$ cm",
+        "$18$ cm",
+        "$40$ cm"
+      ],
+      "correct_option": "$32$ cm",
+      "difficulty": 1150,
+      "distractores": {
+        "$\\frac{128}3$ cm": "Usa la razón de áreas para el perímetro",
+        "$18$ cm": "Invierte la razón de semejanza",
+        "$40$ cm": "Suma la diferencia de las razones"
+      },
+      "solucion": "La razón de semejanza es la raíz de la razón de áreas: $\\frac34$. El perímetro del mayor es $24\\cdot\\frac43=32$ cm.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "En un mapa a escala $1:50\\,000$, un lote ocupa $6$ cm². ¿Cuál es su área real?",
+      "options": [
+        "$1{,}5$ km²",
+        "$0{,}3$ km²",
+        "$15$ km²",
+        "$3$ km²"
+      ],
+      "correct_option": "$1{,}5$ km²",
+      "difficulty": 1300,
+      "distractores": {
+        "$0{,}3$ km²": "Usa la escala sin elevar al cuadrado",
+        "$15$ km²": "Se equivoca de unidad",
+        "$3$ km²": "Multiplica por 50 mil y por 10"
+      },
+      "solucion": "Cada cm del mapa son $50\\,000$ cm $=0{,}5$ km, así que cada cm² son $0{,}25$ km². El lote mide $6\\cdot0{,}25=1{,}5$ km².",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Un triángulo rectángulo tiene catetos $9$ y $12$. ¿Cuánto mide la altura sobre la hipotenusa?",
+      "options": [
+        "$7{,}2$",
+        "$15$",
+        "$10{,}5$",
+        "$54$"
+      ],
+      "correct_option": "$7{,}2$",
+      "difficulty": 1250,
+      "distractores": {
+        "$15$": "Da la longitud de la hipotenusa",
+        "$10{,}5$": "Promedia la medida de los catetos",
+        "$54$": "Da el área del triángulo"
+      },
+      "solucion": "La hipotenusa mide $15$ y el área es $\\frac{9\\cdot12}2=54$. Con la hipotenusa como base, la altura es $\\frac{2\\cdot54}{15}=7{,}2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "¿Cuánto mide el ángulo central que corresponde a una cuerda de la misma longitud que el radio?",
+      "options": [
+        "$60^\\circ$",
+        "$90^\\circ$",
+        "$30^\\circ$",
+        "$120^\\circ$"
+      ],
+      "correct_option": "$60^\\circ$",
+      "difficulty": 1150,
+      "distractores": {
+        "$90^\\circ$": "Piensa en el lado del cuadrado inscrito",
+        "$30^\\circ$": "Da el ángulo inscrito de esa cuerda",
+        "$120^\\circ$": "Piensa en el lado del triángulo inscrito"
+      },
+      "solucion": "Los dos radios y la cuerda forman un triángulo con tres lados iguales, que es equilátero. El ángulo central mide $60^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Un triángulo $ABC$ está inscrito en una circunferencia y $\\angle A=50^\\circ$. ¿Qué ángulo forma la tangente en $B$ con la cuerda $BC$?",
+      "options": [
+        "$50^\\circ$",
+        "$100^\\circ$",
+        "$40^\\circ$",
+        "$130^\\circ$"
+      ],
+      "correct_option": "$50^\\circ$",
+      "difficulty": 1400,
+      "distractores": {
+        "$100^\\circ$": "Da el ángulo central",
+        "$40^\\circ$": "Da el complemento del ángulo",
+        "$130^\\circ$": "Toma el ángulo del otro lado"
+      },
+      "solucion": "El ángulo entre una tangente y una cuerda mide la mitad del arco que abarca, igual que el ángulo inscrito en ese arco. El arco $BC$ lo ve $A$ con $50^\\circ$, así que el ángulo es $50^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "$ABCD$ es un cuadrilátero inscrito con $\\angle A=80^\\circ$ y $\\angle B=110^\\circ$. ¿Cuánto mide $\\angle D$?",
+      "options": [
+        "$70^\\circ$",
+        "$100^\\circ$",
+        "$110^\\circ$",
+        "$170^\\circ$"
+      ],
+      "correct_option": "$70^\\circ$",
+      "difficulty": 1150,
+      "distractores": {
+        "$100^\\circ$": "Da el ángulo C",
+        "$110^\\circ$": "Copia el ángulo B",
+        "$170^\\circ$": "Resta solo de 360 el ángulo A y B"
+      },
+      "solucion": "En un cuadrilátero inscrito, los ángulos opuestos suman $180^\\circ$. $D$ es opuesto a $B$: $D=180^\\circ-110^\\circ=70^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "¿Cuál es el radio de la circunferencia que pasa por los tres vértices de un triángulo rectángulo de catetos $7$ y $24$?",
+      "options": [
+        "$12{,}5$",
+        "$25$",
+        "$15{,}5$",
+        "$3$"
+      ],
+      "correct_option": "$12{,}5$",
+      "difficulty": 1200,
+      "distractores": {
+        "$25$": "Da la longitud de la hipotenusa",
+        "$15{,}5$": "Promedia la medida de los catetos",
+        "$3$": "Da el radio de la inscrita"
+      },
+      "solucion": "La hipotenusa mide $\\sqrt{49+576}=25$, y en un triángulo rectángulo es un diámetro de la circunferencia. El radio es $12{,}5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "¿Cuánto mide un arco de $72^\\circ$ en una circunferencia de radio $10$?",
+      "options": [
+        "$4\\pi$",
+        "$20\\pi$",
+        "$2\\pi$",
+        "$72$"
+      ],
+      "correct_option": "$4\\pi$",
+      "difficulty": 1100,
+      "distractores": {
+        "$20\\pi$": "Da la circunferencia completa",
+        "$2\\pi$": "Usa el radio en lugar del diámetro",
+        "$72$": "Confunde grados con longitud"
+      },
+      "solucion": "$72^\\circ$ es la quinta parte de la vuelta. La circunferencia mide $20\\pi$, así que el arco mide $4\\pi$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "¿Cuánto vale $\\sin75^\\circ$?",
+      "options": [
+        "$\\frac{\\sqrt6+\\sqrt2}4$",
+        "$\\frac{\\sqrt6-\\sqrt2}4$",
+        "$\\frac{\\sqrt3+1}2$",
+        "$\\frac{\\sqrt3}2$"
+      ],
+      "correct_option": "$\\frac{\\sqrt6+\\sqrt2}4$",
+      "difficulty": 1300,
+      "distractores": {
+        "$\\frac{\\sqrt6-\\sqrt2}4$": "Da el seno de 15 grados",
+        "$\\frac{\\sqrt3+1}2$": "Suma los senos de 45 y 30",
+        "$\\frac{\\sqrt3}2$": "Usa un ángulo de 60 grados"
+      },
+      "solucion": "$\\sin75^\\circ=\\sin(45^\\circ+30^\\circ)=\\frac{\\sqrt2}2\\cdot\\frac{\\sqrt3}2+\\frac{\\sqrt2}2\\cdot\\frac12=\\frac{\\sqrt6+\\sqrt2}4$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Si $\\cos x=\\frac35$ y $x$ está en el cuarto cuadrante, ¿cuánto vale $\\tan x$?",
+      "options": [
+        "$-\\frac43$",
+        "$\\frac43$",
+        "$-\\frac34$",
+        "$\\frac45$"
+      ],
+      "correct_option": "$-\\frac43$",
+      "difficulty": 1250,
+      "distractores": {
+        "$\\frac43$": "Olvida el signo del cuarto cuadrante",
+        "$-\\frac34$": "Invierte seno y coseno",
+        "$\\frac45$": "Da el seno sin signo"
+      },
+      "solucion": "$\\sin^2x=1-\\frac9{25}=\\frac{16}{25}$, y en el cuarto cuadrante el seno es negativo: $\\sin x=-\\frac45$. Entonces $\\tan x=-\\frac43$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "En un triángulo, dos lados miden $6$ y $10$ y forman un ángulo de $120^\\circ$. ¿Cuánto mide el tercer lado?",
+      "options": [
+        "$14$",
+        "$2\\sqrt{19}$",
+        "$16$",
+        "$\\sqrt{136}$"
+      ],
+      "correct_option": "$14$",
+      "difficulty": 1400,
+      "distractores": {
+        "$2\\sqrt{19}$": "Usa el coseno con signo positivo",
+        "$16$": "Suma los dos lados",
+        "$\\sqrt{136}$": "Olvida el término del coseno"
+      },
+      "solucion": "Por la ley del coseno, $c^2=36+100-2\\cdot6\\cdot10\\cos120^\\circ=136+60=196$, así que $c=14$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "¿Cuántas soluciones tiene $\\sin2x=\\cos x$ en el intervalo $[0,\\pi]$?",
+      "options": [
+        "$3$",
+        "$2$",
+        "$1$",
+        "$4$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1400,
+      "distractores": {
+        "$2$": "Olvida la solución con coseno cero",
+        "$1$": "Solo encuentra 30 grados",
+        "$4$": "Cuenta una solución fuera del intervalo"
+      },
+      "solucion": "$\\sin2x=2\\sin x\\cos x$, así que $\\cos x(2\\sin x-1)=0$. En $[0,\\pi]$, $\\cos x=0$ da $x=\\frac\\pi2$ y $\\sin x=\\frac12$ da $x=\\frac\\pi6$ y $\\frac{5\\pi}6$: $3$ soluciones.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Si $x$ es agudo y $\\sin x-\\cos x=\\frac15$, ¿cuánto vale $\\sin x+\\cos x$?",
+      "options": [
+        "$\\frac75$",
+        "$\\frac15$",
+        "$\\frac{24}{25}$",
+        "$1$"
+      ],
+      "correct_option": "$\\frac75$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\frac15$": "Copia el valor de la diferencia",
+        "$\\frac{24}{25}$": "Da el doble producto",
+        "$1$": "Usa la identidad pitagórica sin más"
+      },
+      "solucion": "$(\\sin x-\\cos x)^2=1-2\\sin x\\cos x=\\frac1{25}$, así que $2\\sin x\\cos x=\\frac{24}{25}$. Entonces $(\\sin x+\\cos x)^2=1+\\frac{24}{25}=\\frac{49}{25}$, y como $x$ es agudo la suma es positiva: $\\frac75$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "Una mesa de billar tiene esquinas $A(0,0)$, $B(6,0)$, $C(6,4)$ y $D(0,4)$. Una bola sale de $A$ a $45^\\circ$ y rebota en los bordes, también a $45^\\circ$, hasta llegar a una esquina. ¿En cuál entra?",
+      "options": [
+        "En $D$",
+        "En $C$",
+        "En $B$",
+        "En $A$"
+      ],
+      "correct_option": "En $D$",
+      "difficulty": 1400,
+      "distractores": {
+        "En $C$": "Supone que va directo a la esquina opuesta",
+        "En $B$": "Cambia el número de rebotes horizontales",
+        "En $A$": "Cree que vuelve al punto de salida"
+      },
+      "solucion": "Al desdoblar la mesa, la bola sigue la recta $y=x$ y llega a una esquina en el primer punto con $x$ múltiplo de $6$ e $y$ múltiplo de $4$: $(12,12)$. Recorrió $2$ anchos y $3$ altos; con un número par de anchos vuelve a $x=0$, y con uno impar de altos queda en $y=4$: la esquina $D$.",
+      "fuente": "adaptada de Canguro Matemático México 2007, nivel Estudiante, problema 3"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "¿Cuál es el punto simétrico de $(1,2)$ respecto a la recta $y=x+3$?",
+      "options": [
+        "$(-1,4)$",
+        "$(2,1)$",
+        "$(1,4)$",
+        "$(-2,5)$"
+      ],
+      "correct_option": "$(-1,4)$",
+      "difficulty": 1400,
+      "distractores": {
+        "$(2,1)$": "Refleja respecto a y igual a x",
+        "$(1,4)$": "Solo mueve la coordenada y",
+        "$(-2,5)$": "Sube tres unidades sin reflejar"
+      },
+      "solucion": "La recta perpendicular por $(1,2)$ tiene pendiente $-1$: $y=-x+3$. Corta a $y=x+3$ en $(0,3)$, que es el punto medio. El simétrico es $(2\\cdot0-1,\\,2\\cdot3-2)=(-1,4)$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "¿Cuál es el área del triángulo con vértices $(0,0)$, $(4,1)$ y $(1,3)$?",
+      "options": [
+        "$\\frac{11}2$",
+        "$11$",
+        "$\\frac{13}2$",
+        "$6$"
+      ],
+      "correct_option": "$\\frac{11}2$",
+      "difficulty": 1250,
+      "distractores": {
+        "$11$": "Olvida dividir entre dos",
+        "$\\frac{13}2$": "Suma en vez de restar los productos",
+        "$6$": "Usa base 4 y altura 3"
+      },
+      "solucion": "Con un vértice en el origen, el área es $\\frac12|x_1y_2-x_2y_1|=\\frac12|4\\cdot3-1\\cdot1|=\\frac{11}2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "La circunferencia con centro $(3,4)$ es tangente al eje $x$. ¿Cuánto mide la cuerda que determina sobre el eje $y$?",
+      "options": [
+        "$2\\sqrt7$",
+        "$\\sqrt7$",
+        "$8$",
+        "$6$"
+      ],
+      "correct_option": "$2\\sqrt7$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\sqrt7$": "Da solo la mitad de la cuerda",
+        "$8$": "Da la medida del diámetro",
+        "$6$": "Usa un radio de 3"
+      },
+      "solucion": "Al ser tangente al eje $x$, el radio es $4$. El centro está a distancia $3$ del eje $y$, así que la media cuerda mide $\\sqrt{16-9}=\\sqrt7$ y la cuerda $2\\sqrt7$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "Una parábola de eje vertical tiene vértice en $(2,1)$ y pasa por $(4,5)$. ¿En qué punto corta al eje $y$?",
+      "options": [
+        "$(0,5)$",
+        "$(0,1)$",
+        "$(0,9)$",
+        "$(0,3)$"
+      ],
+      "correct_option": "$(0,5)$",
+      "difficulty": 1250,
+      "distractores": {
+        "$(0,1)$": "Usa la altura del vértice",
+        "$(0,9)$": "Usa a igual a 2",
+        "$(0,3)$": "Promedia las alturas de los puntos"
+      },
+      "solucion": "La parábola es $y=a(x-2)^2+1$. Con $(4,5)$: $4a+1=5$, $a=1$. En $x=0$, $y=4+1=5$.",
+      "fuente": "propia"
+    }
+  ]
+}

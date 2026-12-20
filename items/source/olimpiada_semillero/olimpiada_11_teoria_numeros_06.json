@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "Al dividir $1\\,500$ entre un número $n$ de dos cifras, el residuo es $4$. ¿Qué residuo deja $3\\,002$ al dividirlo entre $n$?",
+      "options": [
+        "$10$",
+        "$4$",
+        "$8$",
+        "Depende de $n$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 1400,
+      "distractores": {
+        "$4$": "Supone que el residuo no cambia",
+        "$8$": "Duplica el residuo sin más",
+        "Depende de $n$": "No ve que sirve para todos los n posibles"
+      },
+      "solucion": "$n$ divide a $1\\,500-4=1\\,496$. Como $3\\,002=2\\cdot1\\,496+10$ y todos los divisores de dos cifras de $1\\,496$ son mayores que $10$ ($11, 17, 22,\\dots$), el residuo es $10$ para cualquiera de ellos.",
+      "fuente": "adaptada de Canguro Matemático México 2001, nivel Estudiante, problema 8"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "Se escribe la palabra OLIMPIADA una y otra vez: OLIMPIADAOLIMPIADA… ¿Qué letra queda en la posición $2\\,027$?",
+      "options": [
+        "L",
+        "O",
+        "I",
+        "A"
+      ],
+      "correct_option": "L",
+      "difficulty": 1050,
+      "distractores": {
+        "O": "Usa 2027 como múltiplo de 9",
+        "I": "Usa el residuo 3 en vez de 2",
+        "A": "Toma la última letra de la palabra"
+      },
+      "solucion": "La palabra tiene $9$ letras. Como $2\\,027=9\\cdot225+2$, la posición $2\\,027$ tiene la misma letra que la posición $2$: L.",
+      "fuente": "adaptada de Canguro Matemático México 2007, nivel Olímpico, problema 5"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Qué residuo deja $2\\,027^{2\\,026}$ al dividirlo entre $9$?",
+      "options": [
+        "$7$",
+        "$1$",
+        "$4$",
+        "$2$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1350,
+      "distractores": {
+        "$1$": "Cree que 2027 deja residuo 1",
+        "$4$": "Usa el exponente 2",
+        "$2$": "Toma solo el residuo de la base"
+      },
+      "solucion": "$2\\,027$ deja residuo $2$ entre $9$ (sus cifras suman $11$). Las potencias de $2$ entre $9$ se repiten cada $6$: $2,4,8,7,5,1$. Como $2\\,026=6\\cdot337+4$, el residuo es el cuarto: $7$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Qué residuo deja $2^{100}$ al dividirlo entre $101$?",
+      "options": [
+        "$1$",
+        "$2$",
+        "$0$",
+        "$100$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1400,
+      "distractores": {
+        "$2$": "Usa el exponente 101",
+        "$0$": "Cree que 101 divide a una potencia de 2",
+        "$100$": "Confunde con menos 1"
+      },
+      "solucion": "$101$ es primo, y por el pequeño teorema de Fermat $2^{100}\\equiv1\\pmod{101}$. El residuo es $1$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "El número $111\\ldots1$ tiene $2\\,026$ cifras, todas iguales a $1$. ¿Qué residuo deja al dividirlo entre $7$?",
+      "options": [
+        "$5$",
+        "$1$",
+        "$0$",
+        "$4$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1450,
+      "distractores": {
+        "$1$": "Toma solo la última cifra",
+        "$0$": "Cree que todos los repunos son múltiplos de 7",
+        "$4$": "Usa cuatro unos en vez de 1111"
+      },
+      "solucion": "$111\\,111=7\\cdot15\\,873$, así que cada bloque de seis unos es múltiplo de $7$. Como $2\\,026=6\\cdot337+4$, el número deja el mismo residuo que $1\\,111=7\\cdot158+5$: el residuo es $5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿Cuál de estos números no se puede escribir como $x+\\sqrt x$ con $x$ entero positivo?",
+      "options": [
+        "$140$",
+        "$132$",
+        "$110$",
+        "$156$"
+      ],
+      "correct_option": "$140$",
+      "difficulty": 1250,
+      "distractores": {
+        "$132$": "No prueba con x igual a 121",
+        "$110$": "No prueba con x igual a 100",
+        "$156$": "No prueba con x igual a 144"
+      },
+      "solucion": "Para que $\\sqrt x$ sea entero, $x=k^2$, y entonces $x+\\sqrt x=k^2+k=k(k+1)$. Los números de esa forma son $110=10\\cdot11$, $132=11\\cdot12$ y $156=12\\cdot13$. $140$ no es producto de dos enteros consecutivos.",
+      "fuente": "adaptada de Canguro Matemático México 2007, nivel Estudiante, problema 13"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿Cuántos números de la forma $\\overline{2a3b}$, con $a$ y $b$ cifras, son múltiplos de $36$?",
+      "options": [
+        "$2$",
+        "$1$",
+        "$4$",
+        "$0$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1350,
+      "distractores": {
+        "$1$": "Solo prueba con b igual a 6",
+        "$4$": "Solo exige la divisibilidad entre 4",
+        "$0$": "Exige que sea múltiplo de 6 por separado"
+      },
+      "solucion": "Debe ser múltiplo de $4$ y de $9$. Por $4$, $\\overline{3b}$ es $32$ o $36$. Por $9$, $2+a+3+b$ es múltiplo de $9$: con $b=2$, $a=2$; con $b=6$, $a=7$. Son $2\\,232$ y $2\\,736$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿En cuántos ceros termina $2\\,026!$?",
+      "options": [
+        "$505$",
+        "$405$",
+        "$502$",
+        "$1\\,013$"
+      ],
+      "correct_option": "$505$",
+      "difficulty": 1400,
+      "distractores": {
+        "$405$": "Solo cuenta los múltiplos de 5",
+        "$502$": "Olvida los múltiplos de 625",
+        "$1\\,013$": "Cuenta los múltiplos de 2"
+      },
+      "solucion": "Cada cero viene de un factor $5$ emparejado con un $2$, y los $2$ sobran. Los factores $5$ en $2\\,026!$ son $\\lfloor\\frac{2026}5\\rfloor+\\lfloor\\frac{2026}{25}\\rfloor+\\lfloor\\frac{2026}{125}\\rfloor+\\lfloor\\frac{2026}{625}\\rfloor=405+81+16+3=505$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "Un número de $2\\,026$ cifras cumple que cada par de cifras seguidas forma un múltiplo de $17$ o de $23$. ¿Cuántos números así hay?",
+      "options": [
+        "$9$",
+        "$2$",
+        "$5$",
+        "$0$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1500,
+      "distractores": {
+        "$2$": "Cuenta solo los dos ciclos posibles",
+        "$5$": "Cuenta solo los que terminan en el ciclo",
+        "$0$": "Cree que no se puede seguir tanto"
+      },
+      "solucion": "Las parejas posibles son $17, 23, 34, 46, 51, 68, 69, 85, 92$. Cada cifra aparece como segunda de una sola pareja, así que, leído desde el final, cada cifra fija la anterior. Como $6\\to9\\to2\\to3\\to4\\to6$ es un ciclo, desde cualquier última cifra se puede retroceder sin límite. El número queda fijado por su última cifra, y hay $9$ posibles.",
+      "fuente": "adaptada de Canguro Matemático México 2008, nivel Estudiante, problema 15"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Para qué entero $n$ se cumple $n!=3!\\cdot5!\\cdot7!$?",
+      "options": [
+        "$10$",
+        "$15$",
+        "$9$",
+        "$105$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 1400,
+      "distractores": {
+        "$15$": "Suma 3, 5 y 7",
+        "$9$": "Olvida un factor 2",
+        "$105$": "Multiplica 3, 5 y 7"
+      },
+      "solucion": "$3!\\cdot5!=6\\cdot120=720$, y $720\\cdot7!=8\\cdot9\\cdot10\\cdot7!=10!$. Entonces $n=10$.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 2.º de Bachillerato, problema 12"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Cuál es el menor entero positivo que tiene exactamente $15$ divisores positivos?",
+      "options": [
+        "$144$",
+        "$324$",
+        "$16\\,384$",
+        "$60$"
+      ],
+      "correct_option": "$144$",
+      "difficulty": 1450,
+      "distractores": {
+        "$324$": "Usa 2 al cuadrado por 3 a la cuarta",
+        "$16\\,384$": "Usa una sola potencia de 2",
+        "$60$": "Confunde con 12 divisores"
+      },
+      "solucion": "Si $n=p^aq^b$, tiene $(a+1)(b+1)$ divisores. Para $15$: $p^{14}$ o $p^4q^2$. Lo menor es $2^4\\cdot3^2=144$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Cuál es la suma de todos los divisores positivos de $144$?",
+      "options": [
+        "$403$",
+        "$144$",
+        "$259$",
+        "$15$"
+      ],
+      "correct_option": "$403$",
+      "difficulty": 1300,
+      "distractores": {
+        "$144$": "Da el número mismo",
+        "$259$": "Olvida sumar el 144",
+        "$15$": "Da la cantidad de divisores"
+      },
+      "solucion": "$144=2^4\\cdot3^2$. La suma de divisores es $(1+2+4+8+16)(1+3+9)=31\\cdot13=403$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Cuántos divisores impares tiene $2^5\\cdot3^4\\cdot5^2$?",
+      "options": [
+        "$15$",
+        "$90$",
+        "$75$",
+        "$12$"
+      ],
+      "correct_option": "$15$",
+      "difficulty": 1200,
+      "distractores": {
+        "$90$": "Cuenta todos los divisores",
+        "$75$": "Cuenta los divisores pares",
+        "$12$": "Usa exponentes sin sumar uno"
+      },
+      "solucion": "Un divisor impar no lleva el factor $2$: es de la forma $3^b5^c$ con $0\\le b\\le4$ y $0\\le c\\le2$. Son $5\\cdot3=15$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "Dos ruedas dentadas engranan: una tiene $36$ dientes y la otra $48$. ¿Cuántas vueltas da la pequeña hasta que las dos vuelven a la posición inicial?",
+      "options": [
+        "$4$",
+        "$3$",
+        "$12$",
+        "$144$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1150,
+      "distractores": {
+        "$3$": "Da las vueltas de la grande",
+        "$12$": "Da el máximo común divisor",
+        "$144$": "Da los dientes que pasan"
+      },
+      "solucion": "Vuelven a la posición inicial cuando han pasado $\\operatorname{mcm}(36,48)=144$ dientes. La pequeña da $144\\div36=4$ vueltas.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "¿Cuál es el menor entero positivo que deja residuo $3$ al dividirlo entre $4$, entre $5$ y entre $6$, y además es múltiplo de $7$?",
+      "options": [
+        "$63$",
+        "$3$",
+        "$123$",
+        "$420$"
+      ],
+      "correct_option": "$63$",
+      "difficulty": 1350,
+      "distractores": {
+        "$3$": "Olvida que debe ser múltiplo de 7",
+        "$123$": "Se salta el primer múltiplo de 7",
+        "$420$": "Da el mcm de 4, 5, 6 y 7"
+      },
+      "solucion": "Debe ser $3$ más un múltiplo de $\\operatorname{mcm}(4,5,6)=60$: $3, 63, 123,\\dots$ El primero que es múltiplo de $7$ es $63=7\\cdot9$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "¿Cuál es el mayor valor posible de $\\operatorname{mcd}(n+7,\\,2n+1)$ cuando $n$ es un entero positivo?",
+      "options": [
+        "$13$",
+        "$7$",
+        "$1$",
+        "$15$"
+      ],
+      "correct_option": "$13$",
+      "difficulty": 1400,
+      "distractores": {
+        "$7$": "Usa el término independiente",
+        "$1$": "Supone que siempre son primos entre sí",
+        "$15$": "Suma 7 y 2 por 4"
+      },
+      "solucion": "Todo divisor común divide a $2(n+7)-(2n+1)=13$, así que el mcd es $1$ o $13$. Con $n=6$, $n+7=13$ y $2n+1=13$: se alcanza $13$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "Dos enteros positivos tienen máximo común divisor $6$ y su producto es $1\\,080$. ¿Cuál es su mínimo común múltiplo?",
+      "options": [
+        "$180$",
+        "$6$",
+        "$1\\,080$",
+        "$90$"
+      ],
+      "correct_option": "$180$",
+      "difficulty": 1100,
+      "distractores": {
+        "$6$": "Da el máximo común divisor",
+        "$1\\,080$": "Da el producto de los números",
+        "$90$": "Divide el producto entre 12"
+      },
+      "solucion": "Siempre se cumple $\\operatorname{mcd}\\cdot\\operatorname{mcm}=a\\cdot b$. Entonces el mcm es $1\\,080\\div6=180$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "La suma de todos los números de tres cifras que se forman ordenando de todas las maneras tres cifras distintas $a$, $b$ y $c$ (entre $1$ y $9$) es $5\\,328$. ¿Cuál es el menor de esos números?",
+      "options": [
+        "$789$",
+        "$987$",
+        "$24$",
+        "$123$"
+      ],
+      "correct_option": "$789$",
+      "difficulty": 1300,
+      "distractores": {
+        "$987$": "Da el mayor de los números",
+        "$24$": "Da la suma de las cifras",
+        "$123$": "Toma las tres cifras más pequeñas"
+      },
+      "solucion": "Cada cifra aparece dos veces en cada posición, así que la suma es $222(a+b+c)$. Entonces $a+b+c=24$, y con cifras distintas hasta $9$ solo sirve $7+8+9$. El menor número es $789$.",
+      "fuente": "adaptada de Canguro Matemático México 2004, nivel Estudiante, problema 13"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "¿Cuántos números del $1$ al $999$ no tienen ni la cifra $0$ ni la cifra $5$?",
+      "options": [
+        "$584$",
+        "$729$",
+        "$512$",
+        "$656$"
+      ],
+      "correct_option": "$584$",
+      "difficulty": 1300,
+      "distractores": {
+        "$729$": "Solo cuenta los de tres cifras",
+        "$512$": "Olvida los de una y dos cifras",
+        "$656$": "Prohíbe solo el 0"
+      },
+      "solucion": "Cada cifra tiene $8$ opciones. Hay $8$ de una cifra, $8^2=64$ de dos y $8^3=512$ de tres: $584$ en total.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "¿Cuántos números de tres cifras tienen la cifra de las centenas igual a la suma de las otras dos?",
+      "options": [
+        "$54$",
+        "$45$",
+        "$55$",
+        "$81$"
+      ],
+      "correct_option": "$54$",
+      "difficulty": 1250,
+      "distractores": {
+        "$45$": "Olvida los que terminan en 0",
+        "$55$": "Incluye el caso con centena 0",
+        "$81$": "Permite que la suma pase de 9"
+      },
+      "solucion": "Si la centena es $a$, las otras dos suman $a$ y hay $a+1$ maneras ($b$ de $0$ a $a$). Para $a$ de $1$ a $9$: $2+3+\\dots+10=54$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "En base $2$, ¿cuántas cifras tiene el número $1\\,000$?",
+      "options": [
+        "$10$",
+        "$4$",
+        "$9$",
+        "$11$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 1150,
+      "distractores": {
+        "$4$": "Usa la base 10",
+        "$9$": "Usa 512 como cota superior",
+        "$11$": "Cuenta una cifra de más"
+      },
+      "solucion": "$2^9=512\\le1\\,000<1\\,024=2^{10}$, así que en base $2$ se escribe con $10$ cifras.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "Un examen tiene $20$ preguntas: cada correcta vale $5$ puntos, cada incorrecta resta $2$ y las sin contestar valen $0$. Andrés sacó $71$ puntos. ¿Cuántas preguntas dejó sin contestar?",
+      "options": [
+        "$3$",
+        "$2$",
+        "$5$",
+        "$0$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1300,
+      "distractores": {
+        "$2$": "Da las respuestas incorrectas",
+        "$5$": "Usa 17 respuestas correctas",
+        "$0$": "Supone que contestó todo"
+      },
+      "solucion": "Si $c$ son correctas e $i$ incorrectas, $5c-2i=71$ con $c+i\\le20$. Entonces $c$ es impar y $5c\\ge71$: con $c=15$, $i=2$; con $c=17$, $i=7$ y ya son $24$ preguntas. Dejó $20-17=3$ sin contestar.",
+      "fuente": "adaptada de Canguro Matemático México 2004, nivel Estudiante, problema 9"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "En una carrera participan $2\\,025$ personas, sin empates. Juan le ganó al triple de personas de las que le ganaron a él. ¿En qué lugar llegó Juan?",
+      "options": [
+        "$507$",
+        "$506$",
+        "$1\\,518$",
+        "$675$"
+      ],
+      "correct_option": "$507$",
+      "difficulty": 1100,
+      "distractores": {
+        "$506$": "Da cuántos le ganaron",
+        "$1\\,518$": "Da a cuántos les ganó",
+        "$675$": "Divide 2025 entre 3"
+      },
+      "solucion": "Si $x$ le ganaron, él le ganó a $3x$, y $x+3x=2\\,024$. Entonces $x=506$ y Juan llegó en el lugar $507$.",
+      "fuente": "adaptada de Canguro Matemático México 2009, nivel Estudiante, problema 4"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "La treceava parte de la edad de Caty es igual a la onceava parte de la edad de Tomás. Sus edades suman más de $60$ y menos de $90$. ¿Cuántos años tiene Caty?",
+      "options": [
+        "$39$",
+        "$33$",
+        "$26$",
+        "$52$"
+      ],
+      "correct_option": "$39$",
+      "difficulty": 1150,
+      "distractores": {
+        "$33$": "Da la edad de Tomás",
+        "$26$": "Usa k igual a 2",
+        "$52$": "Usa k igual a 4"
+      },
+      "solucion": "Las edades son $13k$ y $11k$, y suman $24k$. Entre $60$ y $90$ solo cabe $72$, con $k=3$: Caty tiene $39$.",
+      "fuente": "adaptada de Canguro Matemático México 2025, nivel Estudiante, problema 5"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "¿Para cuántos valores reales de $b$ la ecuación $x^2-bx+96=0$ tiene dos soluciones enteras pares distintas?",
+      "options": [
+        "$8$",
+        "$4$",
+        "$6$",
+        "$12$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 1400,
+      "distractores": {
+        "$4$": "Cuenta solo los valores positivos de b",
+        "$6$": "Cuenta todos los pares de divisores",
+        "$12$": "No exige que las raíces sean pares"
+      },
+      "solucion": "Las raíces $r$ y $s$ cumplen $rs=96$ y $r+s=b$. Con las dos pares y distintas: $2\\cdot48$, $4\\cdot24$, $6\\cdot16$ y $8\\cdot12$, y lo mismo con los dos negativos. Dan $8$ valores de $b$: $\\pm50,\\pm28,\\pm22,\\pm20$.",
+      "fuente": "adaptada de Canguro Matemático México 2006, nivel Estudiante, problema 15"
+    }
+  ]
+}

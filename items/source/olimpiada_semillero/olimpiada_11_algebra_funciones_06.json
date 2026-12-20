@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Jorge pensó un número. Liz lo multiplicó por $5$ o por $6$, Óscar le sumó $5$ o $6$ al resultado, y Alejandro le restó $5$ o $6$ y obtuvo $103$. ¿Qué número pensó Jorge?",
+      "options": [
+        "$17$",
+        "$20$",
+        "$18$",
+        "$16$"
+      ],
+      "correct_option": "$17$",
+      "difficulty": 1250,
+      "distractores": {
+        "$20$": "Divide 103 entre 5 y redondea",
+        "$18$": "Usa 108 como producto",
+        "$16$": "Usa 96 como producto"
+      },
+      "solucion": "La suma y la resta cambian el número en $-1$, $0$ o $1$, así que el producto de Liz fue $102$, $103$ o $104$. El único que es múltiplo de $5$ o de $6$ es $102=6\\cdot17$.",
+      "fuente": "adaptada de Canguro Matemático México 2007, nivel Olímpico, problema 10"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "El reloj de Marisol va $8$ minutos atrasado, pero ella cree que va $4$ adelantado. El de Mónica va $6$ minutos adelantado, pero ella cree que va $9$ atrasado. Cuando Marisol cree que son las $3{:}00$, ¿qué hora cree Mónica que es?",
+      "options": [
+        "Las $3{:}27$",
+        "Las $3{:}12$",
+        "Las $3{:}18$",
+        "Las $3{:}09$"
+      ],
+      "correct_option": "Las $3{:}27$",
+      "difficulty": 1400,
+      "distractores": {
+        "Las $3{:}12$": "Da la hora real",
+        "Las $3{:}18$": "Da lo que marca el reloj de Mónica",
+        "Las $3{:}09$": "Resta los minutos de Mónica"
+      },
+      "solucion": "Si Marisol cree que son las $3{:}00$, su reloj marca $3{:}04$, y la hora real es $3{:}12$. El reloj de Mónica marca $3{:}18$, y como ella cree que va $9$ atrasado, cree que son las $3{:}27$.",
+      "fuente": "adaptada de Canguro Matemático México 2016, nivel Estudiante, problema 6"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Un vendedor compra dos carros. Vende el primero ganando un $20\\,\\%$ y el segundo ganando un $50\\,\\%$. En total ganó un $32\\,\\%$ sobre lo que pagó por los dos. ¿Qué fracción del total pagó por el primero?",
+      "options": [
+        "$\\frac35$",
+        "$\\frac32$",
+        "$\\frac25$",
+        "$\\frac12$"
+      ],
+      "correct_option": "$\\frac35$",
+      "difficulty": 1400,
+      "distractores": {
+        "$\\frac32$": "Da la razón entre los dos precios",
+        "$\\frac25$": "Da la fracción del segundo",
+        "$\\frac12$": "Supone que costaron lo mismo"
+      },
+      "solucion": "Con precios $x$ e $y$: $0{,}2x+0{,}5y=0{,}32(x+y)$, o sea $0{,}18y=0{,}12x$ y $x=\\frac32y$. El primero es $\\frac{x}{x+y}=\\frac{1{,}5}{2{,}5}=\\frac35$ del total.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 2.º de Bachillerato, problema 17"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Ana caminó $8$ km a $4$ km/h. Ahora correrá a $10$ km/h. ¿Cuántos minutos debe correr para que su velocidad media en todo el recorrido sea de $6$ km/h?",
+      "options": [
+        "$60$",
+        "$30$",
+        "$120$",
+        "$40$"
+      ],
+      "correct_option": "$60$",
+      "difficulty": 1200,
+      "distractores": {
+        "$30$": "Iguala solo las distancias",
+        "$120$": "Usa el tiempo de la caminata",
+        "$40$": "Promedia las dos velocidades dadas"
+      },
+      "solucion": "Caminó $2$ horas. Si corre $t$ horas, $\\frac{8+10t}{2+t}=6$, o sea $8+10t=12+6t$ y $t=1$ hora: $60$ minutos.",
+      "fuente": "adaptada de Canguro Matemático México 2014, nivel Estudiante, problema 13"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Un recipiente tiene el doble de capacidad que otro, y los dos tienen mezclas de las sustancias A y B. En el grande hay $25\\,\\%$ de A. Al juntar los dos, la mezcla queda con $20\\,\\%$ de A. ¿Qué porcentaje de A tenía el pequeño?",
+      "options": [
+        "$10\\,\\%$",
+        "$15\\,\\%$",
+        "$20\\,\\%$",
+        "$5\\,\\%$"
+      ],
+      "correct_option": "$10\\,\\%$",
+      "difficulty": 1150,
+      "distractores": {
+        "$15\\,\\%$": "Usa la misma capacidad para los dos",
+        "$20\\,\\%$": "Copia el porcentaje final",
+        "$5\\,\\%$": "Resta dos veces la diferencia"
+      },
+      "solucion": "Con capacidades $2$ y $1$: $\\frac{2\\cdot25+1\\cdot x}{3}=20$, o sea $50+x=60$ y $x=10\\,\\%$.",
+      "fuente": "adaptada de Canguro Matemático México 2025, nivel Estudiante, problema 14"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "¿Cuántos enteros $x$ entre $1$ y $11$ cumplen $(x-1)(x-4)(x-9)<0$?",
+      "options": [
+        "$4$",
+        "$2$",
+        "$7$",
+        "$5$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1400,
+      "distractores": {
+        "$2$": "Solo cuenta los menores que 4",
+        "$7$": "Incluye también las tres raíces",
+        "$5$": "Incluye también el número 9"
+      },
+      "solucion": "El producto es negativo cuando hay un número impar de factores negativos: para $x<1$ o para $4<x<9$. Entre $1$ y $11$ sirven $5, 6, 7, 8$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Si $a$ y $b$ son positivos y $a+b=6$, ¿cuál es el menor valor de $\\frac1a+\\frac1b$?",
+      "options": [
+        "$\\frac23$",
+        "$\\frac13$",
+        "$\\frac16$",
+        "$2$"
+      ],
+      "correct_option": "$\\frac23$",
+      "difficulty": 1400,
+      "distractores": {
+        "$\\frac13$": "Usa solo uno de los sumandos",
+        "$\\frac16$": "Invierte la suma de los números",
+        "$2$": "Toma a igual a 1"
+      },
+      "solucion": "$\\frac1a+\\frac1b=\\frac{a+b}{ab}=\\frac6{ab}$, que es menor cuando $ab$ es mayor. Con suma fija, $ab$ es máximo si $a=b=3$: $ab=9$ y el valor es $\\frac23$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "¿Para cuántos valores enteros de $k$ la ecuación $x^2+kx+9=0$ no tiene soluciones reales?",
+      "options": [
+        "$11$",
+        "$13$",
+        "$5$",
+        "$6$"
+      ],
+      "correct_option": "$11$",
+      "difficulty": 1400,
+      "distractores": {
+        "$13$": "Incluye los valores 6 y menos 6",
+        "$5$": "Solo cuenta los positivos",
+        "$6$": "Cuenta del 0 al 5"
+      },
+      "solucion": "No tiene soluciones reales si el discriminante es negativo: $k^2-36<0$, o sea $-6<k<6$. Son $11$ enteros.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Si $-1<x<0$, ¿cuál de estos números es el mayor?",
+      "options": [
+        "$x^2$",
+        "$x$",
+        "$x^3$",
+        "$\\frac1x$"
+      ],
+      "correct_option": "$x^2$",
+      "difficulty": 1150,
+      "distractores": {
+        "$x$": "Olvida que x es negativo",
+        "$x^3$": "Cree que el cubo crece",
+        "$\\frac1x$": "Olvida que el inverso es menor que menos 1"
+      },
+      "solucion": "$x$ y $x^3$ son negativos y $\\frac1x<-1$. Solo $x^2$ es positivo, así que es el mayor.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Pedro presenta un examen de $40$ preguntas y aprueba si acierta al menos el $80\\,\\%$. En las primeras $20$ tiene $15$ correctas. ¿Cuántas de las otras $20$ debe acertar como mínimo?",
+      "options": [
+        "$17$",
+        "$16$",
+        "$32$",
+        "$5$"
+      ],
+      "correct_option": "$17$",
+      "difficulty": 1100,
+      "distractores": {
+        "$16$": "Usa el 80 por ciento de 20",
+        "$32$": "Da el total de aciertos",
+        "$5$": "Resta 15 de 20"
+      },
+      "solucion": "Para aprobar necesita el $80\\,\\%$ de $40$, que es $32$ aciertos. Ya tiene $15$, así que en las $20$ restantes le faltan $32-15=17$ aciertos como mínimo.",
+      "fuente": "adaptada de Canguro Matemático México 2007, nivel Estudiante, problema 9"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Si $f(2x+1)=4x+5$ para todo $x$, ¿cuál es $f(x)$?",
+      "options": [
+        "$2x+3$",
+        "$4x+5$",
+        "$2x+5$",
+        "$4x+1$"
+      ],
+      "correct_option": "$2x+3$",
+      "difficulty": 1250,
+      "distractores": {
+        "$4x+5$": "Copia la expresión dada",
+        "$2x+5$": "Olvida restar al cambiar la variable",
+        "$4x+1$": "Resta 4 sin dividir"
+      },
+      "solucion": "Con $t=2x+1$, $x=\\frac{t-1}2$ y $4x+5=2(t-1)+5=2t+3$. Entonces $f(x)=2x+3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Una función cumple $f(x+3)=f(x)$ para todo $x$, y $f(1)=2$, $f(2)=5$, $f(3)=7$. ¿Cuánto vale $f(2\\,027)$?",
+      "options": [
+        "$5$",
+        "$2$",
+        "$7$",
+        "$14$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1250,
+      "distractores": {
+        "$2$": "Usa el residuo 1",
+        "$7$": "Cree que 2027 es múltiplo de 3",
+        "$14$": "Suma los tres valores"
+      },
+      "solucion": "La función se repite cada $3$. Como $2\\,027=3\\cdot675+2$, $f(2\\,027)=f(2)=5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "¿Para qué valor de $k$ la recta $y=k$ toca a la parábola $y=x^2-6x+5$ en un solo punto?",
+      "options": [
+        "$-4$",
+        "$5$",
+        "$3$",
+        "$0$"
+      ],
+      "correct_option": "$-4$",
+      "difficulty": 1200,
+      "distractores": {
+        "$5$": "Usa el corte con el eje y",
+        "$3$": "Da la abscisa del vértice",
+        "$0$": "Usa los cortes con el eje x"
+      },
+      "solucion": "Una recta horizontal toca a la parábola en un solo punto cuando pasa por el vértice. $x^2-6x+5=(x-3)^2-4$, así que el vértice está en $y=-4$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Una función cuadrática tiene raíces $1$ y $5$ y pasa por el punto $(3,8)$. ¿Cuánto vale $f(0)$?",
+      "options": [
+        "$-10$",
+        "$10$",
+        "$5$",
+        "$8$"
+      ],
+      "correct_option": "$-10$",
+      "difficulty": 1400,
+      "distractores": {
+        "$10$": "Olvida el signo de a",
+        "$5$": "Usa a igual a 1",
+        "$8$": "Copia el valor en 3"
+      },
+      "solucion": "$f(x)=a(x-1)(x-5)$ y $f(3)=a\\cdot2\\cdot(-2)=-4a=8$, así que $a=-2$. Entonces $f(0)=-2\\cdot(-1)\\cdot(-5)=-10$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Sean $f(x)=2^x$ y $g(x)=x^2-1$. ¿Cuánto vale $g(f(2))-f(g(2))$?",
+      "options": [
+        "$7$",
+        "$-7$",
+        "$15$",
+        "$0$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1200,
+      "distractores": {
+        "$-7$": "Invierte el orden de la resta",
+        "$15$": "Calcula solo g de f de 2",
+        "$0$": "Supone que la composición conmuta"
+      },
+      "solucion": "$f(2)=4$ y $g(4)=15$. $g(2)=3$ y $f(3)=8$. La diferencia es $15-8=7$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Los números $a, b, c, d, e$ forman una progresión aritmética. Si $b=7$ y $e=16$, ¿cuánto vale $a$?",
+      "options": [
+        "$4$",
+        "$3$",
+        "$1$",
+        "$5$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1050,
+      "distractores": {
+        "$3$": "Usa diferencia 3 dos veces de más",
+        "$1$": "Usa una diferencia de 6",
+        "$5$": "Usa una diferencia de 2"
+      },
+      "solucion": "De $b$ a $e$ hay $3$ pasos que suman $9$, así que la diferencia es $3$ y $a=7-3=4$.",
+      "fuente": "adaptada de Canguro Matemático México 2006, nivel Estudiante, problema 6"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Hoy cumplen años tres hermanos y sus edades suman $37$. ¿Cuál será la suma de sus edades la próxima vez que sea un número de dos cifras iguales?",
+      "options": [
+        "$55$",
+        "$44$",
+        "$66$",
+        "$40$"
+      ],
+      "correct_option": "$55$",
+      "difficulty": 1150,
+      "distractores": {
+        "$44$": "No revisa que la suma crece de 3 en 3",
+        "$66$": "Se salta el 55",
+        "$40$": "Suma solo un año"
+      },
+      "solucion": "La suma crece $3$ cada año: $37, 40, 43, \\dots$ El $44$ no aparece, porque $44-37=7$ no es múltiplo de $3$. El $55$ sí, a los $6$ años.",
+      "fuente": "adaptada de Canguro Matemático México 2014, nivel Estudiante, problema 10"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "¿Cuánto suman los números del $1$ al $100$ que no son múltiplos de $3$?",
+      "options": [
+        "$3\\,367$",
+        "$5\\,050$",
+        "$1\\,683$",
+        "$3\\,366$"
+      ],
+      "correct_option": "$3\\,367$",
+      "difficulty": 1300,
+      "distractores": {
+        "$5\\,050$": "Suma todos los números",
+        "$1\\,683$": "Da la suma de los múltiplos de 3",
+        "$3\\,366$": "Resta mal un múltiplo"
+      },
+      "solucion": "La suma de $1$ a $100$ es $5\\,050$. Los múltiplos de $3$ son $3\\cdot(1+\\dots+33)=3\\cdot561=1\\,683$. Quedan $5\\,050-1\\,683=3\\,367$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Los números $1, 2, 3, \\dots$ se escriben en filas: la fila $1$ tiene un número, la fila $2$ tiene dos, la fila $3$ tiene tres, y así. ¿En qué fila queda el $2\\,026$?",
+      "options": [
+        "$64$",
+        "$63$",
+        "$45$",
+        "$65$"
+      ],
+      "correct_option": "$64$",
+      "difficulty": 1400,
+      "distractores": {
+        "$63$": "Olvida que la fila 63 termina en 2016",
+        "$45$": "Toma la raíz de 2026",
+        "$65$": "Cuenta una fila de más"
+      },
+      "solucion": "Las primeras $n$ filas terminan en $\\frac{n(n+1)}2$. La fila $63$ termina en $2\\,016$ y la fila $64$ en $2\\,080$, así que el $2\\,026$ está en la fila $64$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "En una progresión geométrica, el segundo término es $6$ y el quinto es $162$. ¿Cuál es el primer término?",
+      "options": [
+        "$2$",
+        "$3$",
+        "$18$",
+        "$1$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1200,
+      "distractores": {
+        "$3$": "Da la razón en vez del término",
+        "$18$": "Da el tercer término",
+        "$1$": "Usa una razón de 6"
+      },
+      "solucion": "Del segundo al quinto se multiplica por $r^3=\\frac{162}6=27$, así que $r=3$ y el primero es $\\frac63=2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "Se ponen las cifras $3$, $0$, $2$ y $7$ en los espacios de $(\\square+\\square)(\\square-\\square)$, una en cada uno. ¿Cuál es el mayor resultado posible?",
+      "options": [
+        "$35$",
+        "$20$",
+        "$27$",
+        "$15$"
+      ],
+      "correct_option": "$35$",
+      "difficulty": 1400,
+      "distractores": {
+        "$20$": "Pone 7 y 3 en la suma",
+        "$27$": "Pone 7 y 2 en la suma",
+        "$15$": "Pone 7 y 2 en la resta"
+      },
+      "solucion": "Conviene que la resta sea grande: con $7-0=7$, la suma usa $3+2=5$ y da $35$. Las demás opciones dan menos, por ejemplo $(7+3)(2-0)=20$ o $(7+2)(3-0)=27$.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 2.º de Bachillerato, problema 5"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "¿Cuál de estos números es igual a $\\sqrt{9^{18}}$?",
+      "options": [
+        "$27^6$",
+        "$3^9$",
+        "$9^{\\sqrt{18}}$",
+        "$3^{36}$"
+      ],
+      "correct_option": "$27^6$",
+      "difficulty": 1150,
+      "distractores": {
+        "$3^9$": "Saca la raíz al exponente dos veces",
+        "$9^{\\sqrt{18}}$": "Saca la raíz al exponente",
+        "$3^{36}$": "Olvida sacar la raíz"
+      },
+      "solucion": "La raíz cuadrada divide el exponente entre $2$: $\\sqrt{9^{18}}=9^9$. Como $9=3^2$, $9^9=3^{18}$, y agrupando de a tres, $3^{18}=(3^3)^6=27^6$.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 2.º de Bachillerato, problema 5"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "¿Cuántas soluciones reales tiene la ecuación $3^{2x}=9^{x-1}$?",
+      "options": [
+        "Ninguna",
+        "Una",
+        "Dos",
+        "Infinitas"
+      ],
+      "correct_option": "Ninguna",
+      "difficulty": 1250,
+      "distractores": {
+        "Una": "Iguala exponentes sin revisar",
+        "Dos": "Supone una ecuación cuadrática",
+        "Infinitas": "Cree que los dos lados son iguales"
+      },
+      "solucion": "$9^{x-1}=3^{2x-2}$. La ecuación queda $3^{2x}=3^{2x-2}$, o sea $2x=2x-2$, que nunca se cumple. No tiene soluciones.",
+      "fuente": "adaptada de Canguro Matemático México 2015, nivel Estudiante, problema 2"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "Si $x$ e $y$ son enteros con $2^{x+2}+2^x=5^{y+1}-5^y$, ¿cuánto vale $x$?",
+      "options": [
+        "$2$",
+        "$1$",
+        "$3$",
+        "$0$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1400,
+      "distractores": {
+        "$1$": "Da el valor de y",
+        "$3$": "Iguala mal los factores de 2",
+        "$0$": "Prueba con x igual a 0 sin comprobar"
+      },
+      "solucion": "El lado izquierdo es $2^x(4+1)=5\\cdot2^x$ y el derecho $5^y(5-1)=4\\cdot5^y$. Entonces $5\\cdot2^x=4\\cdot5^y$, lo que obliga a $2^x=4$ y $5^y=5$: $x=2$, $y=1$.",
+      "fuente": "adaptada de Canguro Matemático México 2007, nivel Estudiante, problema 11"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "¿Cuál de estas expresiones es impar para cualquier entero $n$?",
+      "options": [
+        "$n^2+n+1$",
+        "$n^2+1$",
+        "$3n+1$",
+        "$n^3+n$"
+      ],
+      "correct_option": "$n^2+n+1$",
+      "difficulty": 1200,
+      "distractores": {
+        "$n^2+1$": "No revisa los n impares",
+        "$3n+1$": "No revisa los n pares",
+        "$n^3+n$": "Cree que la suma de impares es impar"
+      },
+      "solucion": "$n^2+n=n(n+1)$ siempre es par, así que $n^2+n+1$ siempre es impar. Las otras fallan: $n^2+1$ es par si $n$ es impar, $3n+1$ es par si $n$ es impar, y $n^3+n$ es siempre par.",
+      "fuente": "adaptada de Canguro Matemático México 2003, nivel Estudiante, problema 2"
+    }
+  ]
+}
