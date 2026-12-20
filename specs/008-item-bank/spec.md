@@ -81,7 +81,7 @@ wrong item can be taken out of circulation without losing anyone's history.
   `frontend/src/pages/Student/unitImages.ts` — a unit's scene, its pictures and the covers of the
   route's courses and units (deliveries EU and PU)
 - `frontend/src/pages/Student/UnitPortal.tsx`, `frontend/src/pages/Student/unitPortals.ts` — the
-  story of a unit of the route (delivery HN)
+  story of a unit of the route (deliveries HN and HP)
 - `src/domain/bank/precalculo.py` — the 11.° course «Precálculo y cálculo»: its sources, ids,
   tags and how its bank is composed (delivery PC)
 - `scripts/build_precalculo_bank.py` — the 11.° course's generator and its `--check` (delivery PC)
@@ -144,6 +144,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **EU** | Each unit of the 10.° and 11.° route opens as the student walks it, as 8.°'s scenes do (owner, 2026-12-18: «se bloquean como en 8.°»): within a unit a step opens when the one before it is done, the first step of every unit is open, a step done before stays done; the API refuses a locked step; the unit's banner opens its scene, one card per step with its picture (the entry lesson's KatIA, the subtopic's drawing of encargos 15–16), a locked card grey with a lock | closed |
 | **PU** | The covers of the 10.° and 11.° route (owner, 2026-12-19: «Portadas de 10.° y 11.°», then «Ponerlas en la app»): the KatIA pictures the builder drew on 2026-12-11 and 12 for each course and unit of Trigonometry and Precalculus, never published, come in as WebP; a route course's map opens with its cover (the two statistics courses share theirs) and each unit's scene opens with its unit's picture | closed |
 | **HN** | The story of the 10.° and 11.° route, first Trigonometry (owner, 2026-12-19: asked whether 10.° and 11.° tell a story like 8.°'s Álgebra, asked for the proposal «de acuerdo a las temáticas … de cada escenario», approved the pilot of unit 1, «el guion»; 2026-12-20: «Seguimos» for the rest of the course): a unit's scene opens with its story — welcome, the scene with the unit's guide and KatIA's question, three «Antes de entrar» questions checked on the spot and never stored — and closes with it once every step is done; Trigonometry's four units have theirs, and its six entry lessons tell their scene through KatIA and the guides, keeping their history | closed |
+| **HP** | The story of Precálculo y cálculo (owner, 2026-12-20: «Seguir con Precálculo», after HN's Trigonometry): the course's four units have their story on HN's portal — the thread «dos escritorios, una curva» from the owner's proposal, with Tobías, Hanna, Martha and Lotte as guides — and its five entry lessons tell their scene through KatIA and the guides, keeping their history; C11.R0, which had no scene, gets one | closed |
 
 ## Clarifications
 
@@ -497,6 +498,18 @@ request that completes a delivery marks it closed and fills all its rows.
 - The 44 graphs of `items/source/graficas_10_11/` stay out (assumption): they are graded graph
   items, and a lesson's blocks are text, tables and formulas; drawing a graph in a lesson is a
   screen change of its own.
+
+### Session 2026-12-20 (delivery HP)
+
+- What comes after Trigonometry? → Precálculo y cálculo («Seguir con Precálculo», 2026-12-20), in
+  its own pull request, on HN's portal with no change to the screen.
+- Whose story? → the proposal's: KatIA brings Jan's question from 10.° (why Mars follows an
+  ellipse) to a study with two desks, one English and one German, that chase the same idea; the
+  guides are the cats of each unit's picture (Tobías in London, 1673; Hanna, the copyist; Martha
+  on the farm of 1665; Lotte in the study at dawn). No historical person appears as a character:
+  KatIA tells their work.
+- C11.R0 had no «La escena» → it gets one (KatIA's chest from Bagdad, al-Juarismi), so the five
+  entry lessons are told the same way.
 
 ### Session 2026-12-19 (delivery HN)
 
@@ -1504,6 +1517,10 @@ map, answer items of one step, open a unit's banner.
 - **FR-125** [CHANGE]: The scene of Trigonometry's six entry lessons (T10.A0, T10.R0, T10.O0,
   T10.F0, T10.I0, T10.G0) shall be told by KatIA and the unit's guides (Rodrigo, Inés, Sofie, Jan),
   keeping the history it told before.
+- **FR-126** [CHANGE]: Precalculus's four units shall have a story (FR-123, FR-124), and the scene
+  of its five entry lessons (C11.R0, C11.F0, C11.L0, C11.D0, C11.P0) shall be told by KatIA and the
+  unit's guides (Tobías, Hanna, Martha, Lotte), keeping the history it told before; C11.R0 gains a
+  scene.
 
 ### Key Entities
 
@@ -1764,6 +1781,7 @@ closes their delivery.
 | FR-124 | HN | `frontend/e2e/route-map.spec.ts › la escena de la unidad 1 de Trigonometría trae su historia y sus preguntas de «Antes de entrar» (spec 008 FR-123, FR-124)` |
 | FR-125 | HN | `tests/unit/domain/test_spec008_hn_historia.py::test_spec008_hn_the_entry_scenes_are_told_by_katia_and_keep_their_history` |
 | US26-AS1 | HN | `frontend/e2e/route-map.spec.ts › la escena de la unidad 1 de Trigonometría trae su historia y sus preguntas de «Antes de entrar» (spec 008 FR-123, FR-124)` |
+| FR-126 | HP | `tests/unit/domain/test_spec008_hn_historia.py::test_spec008_hn_the_entry_scenes_are_told_by_katia_and_keep_their_history`<br>`frontend/e2e/route-map.spec.ts › la escena de la unidad de límites de Precálculo trae la granja de Martha y acepta la coma decimal (spec 008 FR-123, FR-124, FR-126)` |
 | US23-AS3 | ES | `tests/unit/domain/test_spec008_es_ruta.py::test_spec008_es_every_statistics_step_is_shown_with_the_real_bank` |
 | FR-098 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_a_question_off_the_lists_or_the_template_is_refused` |
 | FR-099 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_hand_items_first_then_the_new_questions`<br>`tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_a_published_question_never_leaves_the_bank`<br>`tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_the_committed_banks_are_the_generators_output` |
