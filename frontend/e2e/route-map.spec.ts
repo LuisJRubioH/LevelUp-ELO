@@ -254,6 +254,64 @@ test.describe("Mapa de 10.° y 11.° — la ruta del mapa de contenido", () => {
     await expect(finished.locator(".lm-portal-next")).toHaveText("Sigue: Las bitácoras del piloto, con Inés");
   });
 
+  test("la escena de la unidad de límites de Precálculo trae la granja de Martha y acepta la coma decimal (spec 008 FR-123, FR-124, FR-126)", async ({ page }) => {
+    const limits = (over: Record<string, unknown>) =>
+      step({ unit: "N3", unit_title: "Sucesiones, límites y continuidad", topic: "Límites", ...over });
+    const route = [
+      limits({
+        step_id: "C11.L0",
+        kind: "lesson",
+        title: "Exploración de lo infinitesimal",
+        state: "completed",
+        item_count: 0,
+        lesson: { id: "C11.L0", title: "Exploración de lo infinitesimal", subtopic: "", kind: "lesson" },
+      }),
+      limits({ step_id: "C11.L1", title: "Sucesiones", subtopic: "sucesiones", state: "current" }),
+    ];
+    let done = false;
+    await mockStudentApi(page);
+    await page.route("**/api/student/map/*", (r) =>
+      r.fulfill({
+        status: 200,
+        contentType: "application/json",
+        body: JSON.stringify({
+          course_id: "precalculo_calculo",
+          course_name: "Precálculo y cálculo",
+          diagnostic_done: true,
+          nodes: [],
+          route: done ? route.map((s) => ({ ...s, state: "completed" })) : route,
+        }),
+      }),
+    );
+    await injectAuth(page);
+    await page.goto("/student/course/precalculo_calculo/map");
+
+    await page.locator("button.lm-unit").first().click();
+    const scene = page.getByRole("dialog", { name: "Escena de la unidad 1" });
+    await expect(scene.locator(".lm-portal-title")).toHaveText("Partir sin terminar nunca");
+    await expect(scene).toContainText("Martha");
+    await expect(scene.locator(".lm-portal-question")).toContainText("a la mitad sin terminar nunca");
+
+    // a decimal answer is accepted with the comma the student writes
+    const items = scene.getByRole("region", { name: "Antes de entrar en la unidad" }).locator(".lm-portal-ice");
+    await expect(items).toHaveCount(3);
+    await items.nth(0).getByLabel("Tu respuesta").fill("0,5");
+    await items.nth(0).getByRole("button", { name: "Comprobar" }).click();
+    await expect(items.nth(0).locator(".lm-portal-ice-fb")).toContainText("la mitad de 0,5");
+    await items.nth(0).getByLabel("Tu respuesta").fill("0,25");
+    await items.nth(0).getByRole("button", { name: "Comprobar" }).click();
+    await expect(items.nth(0).locator(".lm-portal-ice-fb")).toHaveText("¡Correcto!");
+
+    await expect(scene.locator(".lm-portal-closing")).toHaveCount(0);
+    await scene.getByRole("button", { name: "Cerrar" }).click();
+    done = true;
+    await page.reload();
+    await page.locator("button.lm-unit").first().click();
+    const finished = page.getByRole("dialog", { name: "Escena de la unidad 1" });
+    await expect(finished.locator(".lm-portal-closing")).toContainText("Lo que es muy pequeño no es cero");
+    await expect(finished.locator(".lm-portal-next")).toHaveText("Sigue: El estudio al amanecer, con Lotte");
+  });
+
   test("«Terminé la lección» marca la lección leída y vuelve al mapa (spec 008 FR-097)", async ({ page }) => {
     await mockStudentApi(page);
     await json(page, "**/api/student/lecciones/precalculo_calculo/C11.R0", {
