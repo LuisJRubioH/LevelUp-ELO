@@ -1,0 +1,17 @@
+Sin referencia adjunta
+refined educational pixel art, high-quality 16/32-bit style, visible pixel clusters, clean
+pixelated edges, block shading and subtle dithering; NO hyperrealistic painting or smooth
+illustration. This is a small SQUARE 1:1 picture for the "typical mistake" card of a study sheet.
+KatIA does not appear: draw no white cat with a teal ocular or a mechanical arm. Tight framing on
+the object or the moment, contained scene, at most one figure; any figure is an anthropomorphic
+animal (a bipedal cat in plain period work clothes of the place below), never a human and never a
+historical person. The picture shows the moment just before the mistake is noticed, or its quiet
+consequence: never the correction and never the right result. No legible text, number, numeral or
+letter anywhere: written marks are unreadable strokes. Nothing in the picture can be counted to
+solve the exercise. Keep the background simple and the light low so the main object reads clearly
+when the picture is shown small, about 240 px wide. No collage, no border, no UI, no watermark, no
+anime or chibi.
+The place: the Darién coast around 1510, aboard a caravel and on the shore: sea, beach, a lighthouse, sun-bleached wood, knotted cords and brass instruments (astrolabe, cross-staff). Palette: sea blue and sun-bleached wood, brass accents, night-blue shadows, warm sun or lamp light.
+A cat presses a carpenter's right-angle square into the corner of a clearly wide-angled triangle of ropes on the sand, sure that it fits.
+Intentos: 3
+duda: El ángulo obtuso del triángulo se distingue, pero la escuadra está vertical en vez de quedar apoyada en el mismo plano de las cuerdas.
