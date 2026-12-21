@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Tres caras de una caja con forma de prisma rectangular tienen áreas de $6$, $10$ y $15$ m$^2$. ¿Cuál es el volumen de la caja?",
+      "options": [
+        "$30$ m$^3$",
+        "$31$ m$^3$",
+        "$900$ m$^3$",
+        "$60$ m$^3$"
+      ],
+      "correct_option": "$30$ m$^3$",
+      "difficulty": 1150,
+      "distractores": {
+        "$31$ m$^3$": "Suma las tres áreas",
+        "$900$ m$^3$": "Multiplica las áreas sin sacar la raíz",
+        "$60$ m$^3$": "Usa aristas de 3, 4 y 5"
+      },
+      "solucion": "Si las aristas son $a$, $b$ y $c$, las áreas son $ab=6$, $bc=10$ y $ca=15$. Multiplicando, $(abc)^2=900$, así que el volumen es $abc=30$ m$^3$. Las aristas son $2$, $3$ y $5$.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 4.º de ESO, problema 10"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "$ABCD$ y $DCEF$ son rectángulos iguales que comparten el lado $DC$ y juntos forman el rectángulo $ABEF$. $O$ es el centro de $DCEF$. ¿Qué fracción del área de $ABEF$ es el área del triángulo $ACO$?",
+      "options": [
+        "$\\dfrac14$",
+        "$\\dfrac13$",
+        "$\\dfrac18$",
+        "$\\dfrac16$"
+      ],
+      "correct_option": "$\\dfrac14$",
+      "difficulty": 1300,
+      "distractores": {
+        "$\\dfrac13$": "Toma O como centro de ABEF",
+        "$\\dfrac18$": "Calcula la fracción respecto de un solo rectángulo y luego divide otra vez",
+        "$\\dfrac16$": "Usa la altura del triángulo hasta DC"
+      },
+      "solucion": "Con $A=(0,0)$, $C=(w,h)$ y $O=\\left(\\frac w2,\\frac{3h}2\\right)$, el área de $ACO$ es $\\frac12\\left|w\\cdot\\frac{3h}2-h\\cdot\\frac w2\\right|=\\frac{wh}2$. El rectángulo $ABEF$ mide $2wh$, así que la fracción es $\\frac14$.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 1.º de Bachillerato, problema 19"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Desde el punto medio de cada lado de un triángulo equilátero se trazan las perpendiculares a los otros dos lados. Las seis perpendiculares encierran un hexágono en el centro. ¿Qué fracción del área del triángulo ocupa el hexágono?",
+      "options": [
+        "$\\dfrac12$",
+        "$\\dfrac13$",
+        "$\\dfrac23$",
+        "$\\dfrac49$"
+      ],
+      "correct_option": "$\\dfrac12$",
+      "difficulty": 1500,
+      "distractores": {
+        "$\\dfrac13$": "Supone que el hexágono es el de los tercios de los lados",
+        "$\\dfrac23$": "Quita solo tres triángulos de las esquinas",
+        "$\\dfrac49$": "Usa una razón de semejanza de dos tercios"
+      },
+      "solucion": "Los seis vértices del hexágono son los tres puntos medios y los tres puntos donde se cruzan las perpendiculares, y todos están a la misma distancia del centro: el radio $r$ de la circunferencia inscrita. Es un hexágono regular de lado $r$. Si el triángulo tiene lado $2$, su área es $\\sqrt3$ y $r=\\frac{\\sqrt3}3$; el hexágono mide $6\\cdot\\frac{\\sqrt3}4r^2=\\frac{\\sqrt3}2$, la mitad.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 1.º de Bachillerato, problema 13"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Dos alturas de un triángulo miden $10$ cm y $11$ cm. ¿Cuál de estas longitudes no puede tener la tercera altura?",
+      "options": [
+        "$5$ cm",
+        "$6$ cm",
+        "$20$ cm",
+        "$100$ cm"
+      ],
+      "correct_option": "$5$ cm",
+      "difficulty": 1500,
+      "distractores": {
+        "$6$ cm": "Cree que la tercera altura debe pasar de 10",
+        "$20$ cm": "Cree que ninguna altura puede ser el doble de otra",
+        "$100$ cm": "Cree que una altura no puede ser tan larga"
+      },
+      "solucion": "Si el área es $S$, los lados miden $\\frac{2S}{10}$, $\\frac{2S}{11}$ y $\\frac{2S}h$. La desigualdad triangular pide $\\frac1{10}-\\frac1{11}<\\frac1h<\\frac1{10}+\\frac1{11}=\\frac{21}{110}$, es decir, $\\frac{110}{21}<h<110$. Como $\\frac{110}{21}\\approx5{,}24$, la altura no puede medir $5$ cm.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 1.º de Bachillerato, problema 26"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Un triángulo isósceles tiene un lado de $20$ cm. De los otros dos lados, uno mide $\\frac25$ del otro. ¿Cuál es su perímetro?",
+      "options": [
+        "$48$ cm",
+        "$90$ cm",
+        "$120$ cm",
+        "$36$ cm"
+      ],
+      "correct_option": "$48$ cm",
+      "difficulty": 1200,
+      "distractores": {
+        "$90$ cm": "Usa los lados 20, 20 y 50, que no forman triángulo",
+        "$120$ cm": "Usa 50, 50 y 20 sin revisar la condición",
+        "$36$ cm": "Usa 20, 8 y 8, que no forman triángulo"
+      },
+      "solucion": "Si los otros lados son $x$ y $\\frac25x$, para ser isósceles uno debe medir $20$. Con $x=20$ el triángulo es $20, 20, 8$, válido. Con $\\frac25x=20$ sería $20, 50, 20$, que no cumple la desigualdad triangular. El perímetro es $48$ cm.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 1.º de Bachillerato, problema 14"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "En el triángulo $ABC$ se elige $D$ en el lado $AC$ de modo que $DC=AB$. $M$ y $N$ son los puntos medios de $AD$ y $BC$. Si $\\angle NMC=\\alpha$, ¿cuánto mide $\\angle BAC$?",
+      "options": [
+        "$2\\alpha$",
+        "$\\alpha$",
+        "$90^\\circ-\\alpha$",
+        "$180^\\circ-2\\alpha$"
+      ],
+      "correct_option": "$2\\alpha$",
+      "difficulty": 1600,
+      "distractores": {
+        "$\\alpha$": "Cree que MN es paralela a AB",
+        "$90^\\circ-\\alpha$": "Supone un ángulo recto en M",
+        "$180^\\circ-2\\alpha$": "Usa el ángulo suplementario"
+      },
+      "solucion": "Sea $P$ el punto medio de $BD$. En el triángulo $ABD$, $PM$ es paralela a $AB$ y mide $\\frac{AB}2$. En el triángulo $BDC$, $PN$ es paralela a $AC$ y mide $\\frac{DC}2=\\frac{AB}2$. Así $PMN$ es isósceles y $\\angle PMN=\\angle PNM=\\angle NMC=\\alpha$, por las paralelas. Entonces $\\angle BAC=\\angle PMC=2\\alpha$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 1.º de Bachillerato, problema 30"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Las bases de un trapecio miden $4$ y $10$ y su altura es $9$. Los lados no paralelos se prolongan hasta cortarse. ¿A qué distancia de la base menor está el punto de corte?",
+      "options": [
+        "$6$",
+        "$3{,}6$",
+        "$15$",
+        "$9$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1400,
+      "distractores": {
+        "$3{,}6$": "Usa la razón 4 a 10 sobre la altura del trapecio",
+        "$15$": "Da la distancia hasta la base mayor",
+        "$9$": "Supone que es igual a la altura"
+      },
+      "solucion": "El triángulo sobre la base menor y el triángulo sobre la base mayor son semejantes con razón $\\frac4{10}$. Si $h$ es la distancia pedida, $\\frac h{h+9}=\\frac25$, así que $5h=2h+18$ y $h=6$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "En el triángulo $ABC$, $P$ está en $AB$ con $AP=2PB$ y $Q$ está en $AC$ con $AQ=2QC$. Los segmentos $BQ$ y $CP$ se cortan en $R$. ¿Qué fracción del área de $ABC$ es el área del triángulo $BRC$?",
+      "options": [
+        "$\\dfrac15$",
+        "$\\dfrac13$",
+        "$\\dfrac14$",
+        "$\\dfrac29$"
+      ],
+      "correct_option": "$\\dfrac15$",
+      "difficulty": 1500,
+      "distractores": {
+        "$\\dfrac13$": "Usa la altura de la recta PQ sobre BC",
+        "$\\dfrac14$": "Supone que R es el punto medio de BQ",
+        "$\\dfrac29$": "Usa la razón 2 a 3 al cuadrado sobre un tercio"
+      },
+      "solucion": "Como $\\frac{AP}{AB}=\\frac{AQ}{AC}=\\frac23$, $PQ$ es paralela a $BC$, mide $\\frac23BC$ y está a $\\frac h3$ de $BC$, donde $h$ es la altura desde $A$. En el trapecio $PQCB$, las diagonales se cortan en $R$, que divide esa distancia en razón $BC:PQ=3:2$. Así $R$ está a $\\frac35\\cdot\\frac h3=\\frac h5$ de $BC$, y el área de $BRC$ es $\\frac15$ de la de $ABC$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Una persona cuyos ojos están a $1{,}5$ m del suelo pone un espejo en el suelo a $2$ m de sus pies. Al mirar el espejo ve reflejada la punta de un árbol que está a $8$ m del espejo, en línea recta. ¿Cuánto mide el árbol?",
+      "options": [
+        "$6$ m",
+        "$4$ m",
+        "$12$ m",
+        "$10{,}7$ m"
+      ],
+      "correct_option": "$6$ m",
+      "difficulty": 1150,
+      "distractores": {
+        "$4$ m": "Divide 8 entre 2",
+        "$12$ m": "Multiplica 8 por 1,5",
+        "$10{,}7$ m": "Invierte la razón de las distancias"
+      },
+      "solucion": "El ángulo con que llega la luz al espejo es igual al ángulo con que sale, así que los dos triángulos rectángulos son semejantes: $\\frac h8=\\frac{1{,}5}2$. Entonces $h=6$ m.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Un triángulo tiene lados de $5$, $7$ y $8$. Otro triángulo semejante tiene perímetro $30$. ¿Cuánto mide su lado mayor?",
+      "options": [
+        "$12$",
+        "$10{,}5$",
+        "$16$",
+        "$15$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 1000,
+      "distractores": {
+        "$10{,}5$": "Escala el lado de 7",
+        "$16$": "Duplica el lado mayor",
+        "$15$": "Suma la diferencia de perímetros al lado mayor"
+      },
+      "solucion": "El primer perímetro es $20$, así que la razón de semejanza es $\\frac{30}{20}=1{,}5$. El lado mayor mide $8\\cdot1{,}5=12$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Un pentágono convexo tiene exactamente $n$ ángulos rectos. ¿Cuál es la lista completa de valores posibles de $n$?",
+      "options": [
+        "$0, 1, 2, 3$",
+        "$0, 1, 2$",
+        "$0, 1, 2, 3, 4$",
+        "$1, 2, 3$"
+      ],
+      "correct_option": "$0, 1, 2, 3$",
+      "difficulty": 1350,
+      "distractores": {
+        "$0, 1, 2$": "Cree que con tres rectos no cierra",
+        "$0, 1, 2, 3, 4$": "Olvida que el quinto ángulo sería llano",
+        "$1, 2, 3$": "Cree que siempre hay al menos un recto"
+      },
+      "solucion": "Los ángulos de un pentágono suman $540^\\circ$. Con $4$ rectos, el quinto mediría $180^\\circ$ y no sería convexo. Con $3$ rectos, los otros dos suman $270^\\circ$, por ejemplo $135^\\circ$ cada uno. Con menos rectos también se puede.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 1.º de Bachillerato, problema 10"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Cada ángulo interior de un polígono convexo mide $172^\\circ$ o $173^\\circ$. ¿Cuál es el mayor número de lados que puede tener?",
+      "options": [
+        "$51$",
+        "$45$",
+        "$52$",
+        "$48$"
+      ],
+      "correct_option": "$51$",
+      "difficulty": 1450,
+      "distractores": {
+        "$45$": "Usa solo ángulos de 172 grados",
+        "$52$": "Ignora que los ángulos exteriores deben sumar 360",
+        "$48$": "Da solo los ángulos de 173 grados"
+      },
+      "solucion": "Los ángulos exteriores miden $8^\\circ$ (con $a$ ángulos de $172^\\circ$) o $7^\\circ$ (con $b$ de $173^\\circ$) y suman $360^\\circ$: $8a+7b=360$. Para tener muchos lados conviene que $a$ sea pequeño. Como $360$ deja residuo $3$ entre $7$, hace falta $a\\equiv3\\pmod7$, y el menor es $a=3$, con $b=48$. Son $51$ lados.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 4.º de ESO, problema 27"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Un ángulo de un pentágono convexo es igual al promedio de los otros cuatro. ¿Cuánto mide ese ángulo?",
+      "options": [
+        "$108^\\circ$",
+        "$135^\\circ$",
+        "$120^\\circ$",
+        "$90^\\circ$"
+      ],
+      "correct_option": "$108^\\circ$",
+      "difficulty": 1000,
+      "distractores": {
+        "$135^\\circ$": "Divide 540 entre 4",
+        "$120^\\circ$": "Usa la suma de un hexágono",
+        "$90^\\circ$": "Divide 360 entre 4"
+      },
+      "solucion": "Si el ángulo es $x$, los otros suman $540^\\circ-x$ y su promedio es $\\frac{540-x}4$. De $x=\\frac{540-x}4$ sale $5x=540$, o sea $x=108^\\circ$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 4.º de ESO, problema 15"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "En el triángulo $ABC$, el punto $O$ está en el lado $AB$ y cumple $CO=OB$ y $CA=OA$. Si $\\angle ACB=60^\\circ$, ¿cuánto mide $\\angle ABC$?",
+      "options": [
+        "$20^\\circ$",
+        "$30^\\circ$",
+        "$40^\\circ$",
+        "$15^\\circ$"
+      ],
+      "correct_option": "$20^\\circ$",
+      "difficulty": 1400,
+      "distractores": {
+        "$30^\\circ$": "Supone que CO es bisectriz",
+        "$40^\\circ$": "Da el ángulo AOC",
+        "$15^\\circ$": "Divide 60 entre 4"
+      },
+      "solucion": "Sea $\\angle ABC=\\beta$. Como $CO=OB$, $\\angle OCB=\\beta$ y el ángulo exterior $\\angle AOC=2\\beta$. Como $CA=OA$, $\\angle ACO=\\angle AOC=2\\beta$. Entonces $\\angle ACB=3\\beta=60^\\circ$ y $\\beta=20^\\circ$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 4.º de ESO, problema 17"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "$ABCD$ es un cuadrado con los vértices en sentido horario, y $AEC$ es un triángulo equilátero con los vértices en el mismo sentido. ¿Cuánto mide $\\angle CBE$?",
+      "options": [
+        "$135^\\circ$",
+        "$120^\\circ$",
+        "$105^\\circ$",
+        "$150^\\circ$"
+      ],
+      "correct_option": "$135^\\circ$",
+      "difficulty": 1450,
+      "distractores": {
+        "$120^\\circ$": "Suma 60 y la mitad de 120",
+        "$105^\\circ$": "Suma 45 y 60",
+        "$150^\\circ$": "Suma 90 y 60"
+      },
+      "solucion": "$E$ está a igual distancia de $A$ y de $C$, así que está en la mediatriz de $AC$, que es la recta $BD$. Por el sentido de los vértices, $E$ queda del lado de $B$, más allá de $B$. Entonces $\\angle CBE=180^\\circ-\\angle CBD=180^\\circ-45^\\circ=135^\\circ$.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 1.º de Bachillerato, problema 11"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "$ABCD$ es un cuadrado y $ABE$ es un triángulo equilátero con $E$ fuera del cuadrado. ¿Cuánto mide $\\angle EDB$?",
+      "options": [
+        "$30^\\circ$",
+        "$15^\\circ$",
+        "$45^\\circ$",
+        "$60^\\circ$"
+      ],
+      "correct_option": "$30^\\circ$",
+      "difficulty": 1350,
+      "distractores": {
+        "$15^\\circ$": "Da el ángulo ADE",
+        "$45^\\circ$": "Da el ángulo ADB",
+        "$60^\\circ$": "Usa el ángulo del triángulo equilátero"
+      },
+      "solucion": "En el triángulo $ADE$, $AD=AE$ y $\\angle DAE=90^\\circ+60^\\circ=150^\\circ$, así que $\\angle ADE=15^\\circ$. Como $\\angle ADB=45^\\circ$, queda $\\angle EDB=45^\\circ-15^\\circ=30^\\circ$.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 4.º de ESO, problema 15"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "En un trapecio, los dos lados no paralelos y la base menor miden lo mismo. Sea $\\alpha$ el ángulo agudo entre las diagonales y $\\beta$ el ángulo entre un lado no paralelo y la base mayor. ¿Cuánto vale $\\frac\\alpha\\beta$?",
+      "options": [
+        "$1$",
+        "$\\dfrac12$",
+        "$2$",
+        "$\\dfrac32$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\dfrac12$": "Toma el ángulo entre la diagonal y la base",
+        "$2$": "Suma los dos ángulos de la base en el cruce",
+        "$\\dfrac32$": "Usa el ángulo obtuso entre las diagonales"
+      },
+      "solucion": "Si $ABCD$ tiene base mayor $AB$ y $AD=DC$, el triángulo $ADC$ es isósceles y $\\angle DCA=\\angle DAC$. Por las paralelas, $\\angle DCA=\\angle CAB$, así que la diagonal $AC$ forma $\\frac\\beta2$ con la base. Lo mismo pasa con $BD$. Las diagonales forman con $AB$ un triángulo de ángulos $\\frac\\beta2$, $\\frac\\beta2$ y $180^\\circ-\\beta$, y el ángulo agudo entre ellas es $\\beta$. El cociente es $1$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 4.º de ESO, problema 14"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Dos lados de un triángulo miden $5$ y $2$, y el tercero es un número entero impar. ¿Cuánto mide?",
+      "options": [
+        "$5$",
+        "$3$",
+        "$7$",
+        "$9$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1000,
+      "distractores": {
+        "$3$": "Acepta un triángulo degenerado",
+        "$7$": "Acepta un triángulo degenerado por el otro extremo",
+        "$9$": "No usa la desigualdad triangular"
+      },
+      "solucion": "Por la desigualdad triangular, el tercer lado está entre $5-2=3$ y $5+2=7$, sin incluirlos. El único impar en ese intervalo es $5$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 1.º de Bachillerato, problema 3"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Desde la azotea de un edificio de $20$ m se ve la base de otro edificio con un ángulo de depresión de $45^\\circ$ y su azotea con un ángulo de elevación de $30^\\circ$. ¿Cuánto mide el otro edificio?",
+      "options": [
+        "$20+\\dfrac{20\\sqrt3}3$ m",
+        "$20+20\\sqrt3$ m",
+        "$40$ m",
+        "$\\dfrac{20\\sqrt3}3$ m"
+      ],
+      "correct_option": "$20+\\dfrac{20\\sqrt3}3$ m",
+      "difficulty": 1450,
+      "distractores": {
+        "$20+20\\sqrt3$ m": "Usa la tangente de 60 grados",
+        "$40$ m": "Supone que el otro mide el doble",
+        "$\\dfrac{20\\sqrt3}3$ m": "Olvida sumar los 20 metros"
+      },
+      "solucion": "Con depresión de $45^\\circ$, la distancia entre los edificios es $20$ m. La parte del otro edificio por encima de la azotea mide $20\\tan30^\\circ=\\frac{20\\sqrt3}3$. En total, $20+\\frac{20\\sqrt3}3$ m.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "El ángulo $A$ de un triángulo es obtuso y $\\sin A=\\dfrac35$. ¿Cuánto vale $\\cos A$?",
+      "options": [
+        "$-\\dfrac45$",
+        "$\\dfrac45$",
+        "$-\\dfrac35$",
+        "$\\dfrac25$"
+      ],
+      "correct_option": "$-\\dfrac45$",
+      "difficulty": 1150,
+      "distractores": {
+        "$\\dfrac45$": "Olvida que el coseno de un obtuso es negativo",
+        "$-\\dfrac35$": "Copia el seno con otro signo",
+        "$\\dfrac25$": "Resta el seno de 1"
+      },
+      "solucion": "$\\cos^2A=1-\\frac9{25}=\\frac{16}{25}$, así que $\\cos A=\\pm\\frac45$. Como $A$ es obtuso, el coseno es negativo: $-\\frac45$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "Los puntos $(1,2)$, $(4,6)$ y $(k,10)$ están alineados. ¿Cuánto vale $k$?",
+      "options": [
+        "$7$",
+        "$8$",
+        "$6$",
+        "$9$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1000,
+      "distractores": {
+        "$8$": "Usa una pendiente de 1",
+        "$6$": "Avanza 2 en x por cada 4 en y",
+        "$9$": "Suma 4 dos veces a la abscisa"
+      },
+      "solucion": "La pendiente de $(1,2)$ a $(4,6)$ es $\\frac43$. De $(4,6)$ a $(k,10)$ la $y$ sube $4$, así que la $x$ sube $3$: $k=7$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "Una circunferencia tiene centro $(3,4)$ y es tangente al eje $x$. ¿Qué distancia hay entre los dos puntos donde corta al eje $y$?",
+      "options": [
+        "$2\\sqrt7$",
+        "$\\sqrt7$",
+        "$8$",
+        "$6$"
+      ],
+      "correct_option": "$2\\sqrt7$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\sqrt7$": "Da solo la mitad de la cuerda",
+        "$8$": "Usa el diámetro como distancia",
+        "$6$": "Usa el doble de la abscisa del centro"
+      },
+      "solucion": "Al ser tangente al eje $x$, el radio es $4$. Con $x=0$: $9+(y-4)^2=16$, o sea $(y-4)^2=7$ e $y=4\\pm\\sqrt7$. La distancia entre esos puntos es $2\\sqrt7$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "¿Qué punto del eje $x$ está a la misma distancia de $(1,4)$ y de $(6,1)$?",
+      "options": [
+        "$(2,0)$",
+        "$\\left(\\frac72,0\\right)$",
+        "$(3,0)$",
+        "$(4,0)$"
+      ],
+      "correct_option": "$(2,0)$",
+      "difficulty": 1300,
+      "distractores": {
+        "$\\left(\\frac72,0\\right)$": "Toma el punto medio de las abscisas",
+        "$(3,0)$": "Supone que la mediatriz es vertical",
+        "$(4,0)$": "Iguala solo las diferencias en x"
+      },
+      "solucion": "Si el punto es $(x,0)$, $(x-1)^2+16=(x-6)^2+1$. Desarrollando, $-2x+17=-12x+37$, así que $x=2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "¿Cuál es el punto de la recta $y=2x$ más cercano al punto $(5,0)$?",
+      "options": [
+        "$(1,2)$",
+        "$(2,4)$",
+        "$(0,0)$",
+        "$\\left(\\frac52,5\\right)$"
+      ],
+      "correct_option": "$(1,2)$",
+      "difficulty": 1400,
+      "distractores": {
+        "$(2,4)$": "Toma x igual a 2 sin calcular",
+        "$(0,0)$": "Elige el origen sin calcular",
+        "$\\left(\\frac52,5\\right)$": "Usa la mitad de la abscisa"
+      },
+      "solucion": "El punto buscado es el pie de la perpendicular desde $(5,0)$. Un punto $(t,2t)$ cumple que $(t-5,2t)$ es perpendicular a $(1,2)$: $t-5+4t=0$, así que $t=1$ y el punto es $(1,2)$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "Una recta pasa por $(2,3)$ y forma con los ejes, en el primer cuadrante, un triángulo de área $12$. ¿Cuánto suman sus cortes con los ejes?",
+      "options": [
+        "$10$",
+        "$12$",
+        "$24$",
+        "$9$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 1500,
+      "distractores": {
+        "$12$": "Usa cortes de 6 y 6",
+        "$24$": "Da el producto de los cortes",
+        "$9$": "Usa cortes de 3 y 6"
+      },
+      "solucion": "Si los cortes son $a$ y $b$, la recta es $\\frac xa+\\frac yb=1$, así que $\\frac2a+\\frac3b=1$, y además $ab=24$. Multiplicando la primera por $ab$: $2b+3a=24$. Con $b=\\frac{24}a$: $a^2-8a+16=0$, así que $a=4$ y $b=6$. Suman $10$.",
+      "fuente": "propia"
+    }
+  ]
+}

@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Qué residuo deja el número $276\\,165\\,814\\,732$ al dividirlo entre $9$?",
+      "options": [
+        "$7$",
+        "$2$",
+        "$4$",
+        "$52$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1000,
+      "distractores": {
+        "$2$": "Usa la última cifra como si dividiera entre 5",
+        "$4$": "Usa el criterio del 4 con las dos últimas cifras",
+        "$52$": "Da la suma de cifras sin reducirla entre 9"
+      },
+      "solucion": "Un número deja entre $9$ el mismo residuo que la suma de sus cifras. Aquí la suma es $2+7+6+1+6+5+8+1+4+7+3+2=52$, y $52=5\\cdot9+7$. El residuo es $7$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 4.º de ESO, problema 4"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Qué residuo deja $10+10^2+10^3+\\dots+10^{2026}$ al dividirlo entre $11$?",
+      "options": [
+        "$0$",
+        "$1$",
+        "$10$",
+        "$2\\,026$"
+      ],
+      "correct_option": "$0$",
+      "difficulty": 1400,
+      "distractores": {
+        "$1$": "Supone que cada potencia de 10 deja residuo 1",
+        "$10$": "Solo tiene en cuenta el primer sumando",
+        "$2\\,026$": "Cuenta los sumandos sin reducir"
+      },
+      "solucion": "Como $10\\equiv-1\\pmod{11}$, cada $10^k$ deja residuo $(-1)^k$: los sumandos alternan $-1, 1, -1, 1,\\dots$ Hay $2\\,026$ sumandos, un número par, así que se cancelan de dos en dos y el residuo es $0$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Cuál es la cifra de las unidades de $1^1+2^2+3^3+\\dots+10^{10}$?",
+      "options": [
+        "$7$",
+        "$5$",
+        "$3$",
+        "$0$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1400,
+      "distractores": {
+        "$5$": "Usa la última cifra de la base sin el exponente",
+        "$3$": "Olvida el término 9 a la 9",
+        "$0$": "Cree que el último término lo decide"
+      },
+      "solucion": "Las últimas cifras de los sumandos son $1, 4, 7, 6, 5, 6, 3, 6, 9, 0$; por ejemplo, $3^3=27$, $7^7$ termina en $3$ y $9^9$ termina en $9$. Suman $47$, así que la cifra de las unidades es $7$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Cuántos números de cuatro cifras dejan residuo $1$ al dividirlos entre $2$, $3$, $4$, $5$ y $6$, y además son múltiplos de $7$?",
+      "options": [
+        "$22$",
+        "$21$",
+        "$23$",
+        "$150$"
+      ],
+      "correct_option": "$22$",
+      "difficulty": 1450,
+      "distractores": {
+        "$21$": "Olvida el último, 9961",
+        "$23$": "Cuenta también el 721, de tres cifras",
+        "$150$": "Cuenta solo la condición de los residuos"
+      },
+      "solucion": "Dejar residuo $1$ entre $2$, $3$, $4$, $5$ y $6$ es ser de la forma $60k+1$. Para que sea múltiplo de $7$: $60k+1\\equiv4k+1\\equiv0$, o sea $k\\equiv5\\pmod7$. Los números son $301+420m$, y los de cuatro cifras van de $m=2$ ($1\\,141$) a $m=23$ ($9\\,961$): $22$ números.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Para cuántos enteros $n$ del $1$ al $100$ es $n^2+1$ múltiplo de $5$?",
+      "options": [
+        "$40$",
+        "$20$",
+        "$50$",
+        "$10$"
+      ],
+      "correct_option": "$40$",
+      "difficulty": 1300,
+      "distractores": {
+        "$20$": "Solo cuenta los que terminan en 2 o en 7",
+        "$50$": "Supone que la mitad sirve",
+        "$10$": "Solo cuenta los terminados en 2"
+      },
+      "solucion": "Según el residuo de $n$ entre $5$, $n^2$ deja $0, 1, 4, 4, 1$. Hace falta $n^2\\equiv4$, o sea $n\\equiv2$ o $3\\pmod5$. En cada bloque de $5$ hay dos, y del $1$ al $100$ hay $20$ bloques: $40$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "$ABCDEF$ es un número de seis cifras que usa una vez cada una de las cifras $1$ a $6$. El número $AB$ es múltiplo de $2$, $ABC$ es múltiplo de $3$, $ABCD$ de $4$, $ABCDE$ de $5$ y $ABCDEF$ de $6$. ¿Cuál es la cifra $F$?",
+      "options": [
+        "$4$",
+        "$6$",
+        "$2$",
+        "$5$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1400,
+      "distractores": {
+        "$6$": "Pone el 6 al final por ser el número múltiplo de 6",
+        "$2$": "Cree que B debe ser 4 y deja el 2 al final",
+        "$5$": "Confunde la quinta cifra con la sexta"
+      },
+      "solucion": "$E=5$. $B$, $D$ y $F$ son pares, así que $A$ y $C$ son $1$ y $3$. Como $A+B+C$ es múltiplo de $3$, $B=2$. Para que $CD$ sea múltiplo de $4$ con $C$ impar, $D$ debe ser $2$ o $6$, luego $D=6$ y queda $F=4$. Los números son $123\\,654$ y $321\\,654$.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 1.º de Bachillerato, problema 24"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "Ocho enteros consecutivos de tres cifras cumplen que cada uno es divisible entre su cifra de las unidades. ¿Cuál es la suma de las cifras del menor de los ocho?",
+      "options": [
+        "$13$",
+        "$12$",
+        "$11$",
+        "$20$"
+      ],
+      "correct_option": "$13$",
+      "difficulty": 1500,
+      "distractores": {
+        "$12$": "Suma las cifras de 840 en lugar de 841",
+        "$11$": "Usa el bloque de 2522 a 2529, que tiene cuatro cifras",
+        "$20$": "Suma las cifras del mayor de los ocho"
+      },
+      "solucion": "Ninguno puede terminar en $0$, así que las unidades son $1$ a $8$ o $2$ a $9$. Si son $\\overline{m1},\\dots,\\overline{m8}$, cada número es $10m+d$, y $d$ divide a $10m+d$ cuando $d$ divide a $10m$. Entonces $10m$ es múltiplo de $\\operatorname{mcm}(1,\\dots,8)=840$, así que $10m=840$ y los números son $841$ a $848$. Con $2$ a $9$ haría falta $10m$ múltiplo de $2\\,520$, de cuatro cifras. El menor es $841$ y $8+4+1=13$.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 1.º de Bachillerato, problema 30"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿Cuántas cifras tiene el menor múltiplo positivo de $36$ que se escribe solo con las cifras $0$ y $4$?",
+      "options": [
+        "$9$",
+        "$3$",
+        "$10$",
+        "$4$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1400,
+      "distractores": {
+        "$3$": "Usa 444, que es múltiplo de 12 pero no de 9",
+        "$10$": "Agrega un cero al final sin necesidad",
+        "$4$": "Solo pide que sea múltiplo de 4"
+      },
+      "solucion": "Para ser múltiplo de $9$, la suma de cifras debe ser múltiplo de $9$, así que hace falta una cantidad de cuatros múltiplo de $9$: al menos nueve. El número $444\\,444\\,444$ termina en $44$, que es múltiplo de $4$, así que sirve. Tiene $9$ cifras.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "Los enteros positivos $m$ y $n$ son impares. ¿Cuál de estos números es siempre impar?",
+      "options": [
+        "$m^2+mn+n^2$",
+        "$m+n$",
+        "$mn+1$",
+        "$3m+5n$"
+      ],
+      "correct_option": "$m^2+mn+n^2$",
+      "difficulty": 1000,
+      "distractores": {
+        "$m+n$": "Olvida que la suma de dos impares es par",
+        "$mn+1$": "Cree que el producto de impares es par",
+        "$3m+5n$": "Suma dos impares y cree que da impar"
+      },
+      "solucion": "Con $m$ y $n$ impares, $m^2$, $mn$ y $n^2$ son impares, y la suma de tres impares es impar. En cambio, $m+n$, $mn+1$ y $3m+5n$ son sumas de dos impares, que son pares.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 1.º de Bachillerato, problema 3"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "Un estudiante tiene $9$ tarjetas, cada una con un $2$ o con un $3$. Al multiplicar los nueve números obtiene un resultado entre $600$ y $1\\,000$. ¿Cuál es la suma de las cifras de ese resultado?",
+      "options": [
+        "$21$",
+        "$8$",
+        "$9$",
+        "$18$"
+      ],
+      "correct_option": "$21$",
+      "difficulty": 1100,
+      "distractores": {
+        "$8$": "Usa nueve tarjetas con 2, que dan 512",
+        "$9$": "Usa siete doses y dos treses, que dan 1152",
+        "$18$": "Suma las cifras de 729, que usa solo seis tarjetas"
+      },
+      "solucion": "El resultado es $2^a3^{9-a}$. Con $a=9$ da $512$, con $a=8$ da $768$ y con $a=7$ da $1\\,152$. Solo $768$ está entre $600$ y $1\\,000$, y $7+6+8=21$.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 4.º de ESO, problema 20"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Cuál de estos números es un contraejemplo de la afirmación «si $n$ es primo, entonces exactamente uno de los números $n-2$ y $n+2$ es primo»?",
+      "options": [
+        "$37$",
+        "$11$",
+        "$29$",
+        "$13$"
+      ],
+      "correct_option": "$37$",
+      "difficulty": 1150,
+      "distractores": {
+        "$11$": "Olvida que 13 es primo",
+        "$29$": "Cree que 31 no es primo",
+        "$13$": "Cree que 11 y 15 son ambos primos"
+      },
+      "solucion": "Un contraejemplo es un primo $n$ para el que la conclusión falla. Para $37$, ni $35=5\\cdot7$ ni $39=3\\cdot13$ son primos. En cambio, con $11$ solo $13$ es primo, con $13$ solo $11$, y con $29$ solo $31$.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 1.º de Bachillerato, problema 20"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Cuál es el mayor entero $k$ tal que $6^k$ divide a $40!$?",
+      "options": [
+        "$18$",
+        "$38$",
+        "$6$",
+        "$13$"
+      ],
+      "correct_option": "$18$",
+      "difficulty": 1400,
+      "distractores": {
+        "$38$": "Cuenta los factores 2 en lugar de los 3",
+        "$6$": "Divide 40 entre 6",
+        "$13$": "Cuenta solo los múltiplos de 3"
+      },
+      "solucion": "Hay más factores $2$ que factores $3$ en $40!$, así que manda el $3$. El número de factores $3$ es $\\lfloor40/3\\rfloor+\\lfloor40/9\\rfloor+\\lfloor40/27\\rfloor=13+4+1=18$. Por eso $k=18$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "La hija de María tuvo hoy una niña. Dentro de dos años, el producto de las edades de María, su hija y su nieta será $2\\,024$. Hoy las edades de María y de su hija son números pares. ¿Qué edad tiene María hoy?",
+      "options": [
+        "$44$",
+        "$46$",
+        "$20$",
+        "$42$"
+      ],
+      "correct_option": "$44$",
+      "difficulty": 1400,
+      "distractores": {
+        "$46$": "Da la edad de María dentro de dos años",
+        "$20$": "Da la edad de la hija",
+        "$42$": "Resta 2 a la edad de la hija y no a la de María"
+      },
+      "solucion": "Dentro de dos años la nieta tendrá $2$, así que el producto de las otras dos edades será $1\\,012=2^2\\cdot11\\cdot23$. Ambas edades serán pares, así que son $22$ y $46$. Hoy la hija tiene $20$ y María $44$.",
+      "fuente": "adaptada de Canguro Matemático España 2024, 1.º de Bachillerato, problema 14"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "Un número de dos cifras se llama sin potencia si ninguna de sus cifras es una potencia de un entero con exponente mayor que $1$. Por ejemplo, $53$ lo es, pero $54$ no, porque $4=2^2$. ¿Cuál es el máximo común divisor del menor y el mayor número sin potencia?",
+      "options": [
+        "$11$",
+        "$1$",
+        "$77$",
+        "$22$"
+      ],
+      "correct_option": "$11$",
+      "difficulty": 1150,
+      "distractores": {
+        "$1$": "Toma 23 y 76 como extremos",
+        "$77$": "Da el mayor número sin potencia",
+        "$22$": "Cree que 22 divide a 77"
+      },
+      "solucion": "Las cifras $0=0^2$, $1=1^2$, $4$, $8$ y $9$ son potencias, así que solo sirven $2$, $3$, $5$, $6$ y $7$. El menor es $22$ y el mayor $77$, y $\\operatorname{mcd}(22,77)=11$.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 1.º de Bachillerato, problema 18"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "En cada vértice de un cuadrado se escribe un entero positivo. Los números unidos por un lado son tales que uno es múltiplo del otro, pero los números en vértices opuestos no lo son. ¿Cuál es la menor suma posible de los cuatro números?",
+      "options": [
+        "$35$",
+        "$24$",
+        "$29$",
+        "$21$"
+      ],
+      "correct_option": "$35$",
+      "difficulty": 1500,
+      "distractores": {
+        "$24$": "Usa 2, 6, 3 y 12, donde 2 divide a 12",
+        "$29$": "Repite el 12 en dos vértices opuestos",
+        "$21$": "Cree que basta con 1, 2, 3 y 6"
+      },
+      "solucion": "Si el $1$ estuviera, dividiría a su opuesto. Sean $a$, $c$ opuestos y $b$, $d$ opuestos. Cada número de un par es divisor o múltiplo de los del otro par. Lo mejor es tomar $a=2$, $c=3$ y que $b$ y $d$ sean múltiplos de $6$ sin que uno divida al otro: $12$ y $18$. La suma es $2+12+3+18=35$, y una búsqueda completa confirma que no hay menos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "Dos enteros positivos tienen máximo común divisor $12$ y mínimo común múltiplo $360$, y ninguno de los dos es múltiplo del otro. ¿Cuántos pares de números cumplen esto?",
+      "options": [
+        "$3$",
+        "$4$",
+        "$8$",
+        "$2$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1400,
+      "distractores": {
+        "$4$": "Cuenta también el par 12 y 360",
+        "$8$": "Cuenta los pares ordenados",
+        "$2$": "Olvida el par 60 y 72"
+      },
+      "solucion": "Escribimos los números como $12x$ y $12y$ con $x$, $y$ sin factores comunes y $xy=360\\div12=30$. Las opciones con $x<y$ son $1\\cdot30$, $2\\cdot15$, $3\\cdot10$ y $5\\cdot6$. La primera da $12$ y $360$, donde uno es múltiplo del otro. Quedan $3$ pares: $24$ y $180$, $36$ y $120$, $60$ y $72$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "Entre $10$ enteros positivos distintos, $5$ son múltiplos de $5$ y $7$ son múltiplos de $7$. ¿Cuál es el menor valor posible del mayor de los diez números?",
+      "options": [
+        "$70$",
+        "$35$",
+        "$49$",
+        "$105$"
+      ],
+      "correct_option": "$70$",
+      "difficulty": 1400,
+      "distractores": {
+        "$35$": "Cree que basta un múltiplo de 35",
+        "$49$": "Toma siete múltiplos de 7 sin compartir ninguno",
+        "$105$": "Usa tres múltiplos de 35"
+      },
+      "solucion": "Como $5+7=12>10$, al menos $2$ números son múltiplos de $5$ y de $7$, es decir, de $35$. Dos múltiplos distintos de $35$ obligan a tener uno de al menos $70$. Se logra con $5, 10, 15, 7, 14, 21, 28, 42, 35, 70$.",
+      "fuente": "adaptada de Canguro Matemático México 2025, nivel Junior, problema 9"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "Para cierto número natural $n$, los números $2^n$ y $5^n$ empiezan por la misma cifra. ¿Cuál es esa cifra?",
+      "options": [
+        "$3$",
+        "$1$",
+        "$5$",
+        "$2$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1450,
+      "distractores": {
+        "$1$": "Prueba solo con n igual a 0",
+        "$5$": "Cree que la cifra de 5 a la n siempre se conserva",
+        "$2$": "Prueba con n igual a 1"
+      },
+      "solucion": "Si ambos empiezan por $d$, entonces $d\\cdot10^a\\le2^n<(d+1)10^a$ y $d\\cdot10^b\\le5^n<(d+1)10^b$. Multiplicando, $d^2\\cdot10^{a+b}\\le10^n<(d+1)^2\\cdot10^{a+b}$, así que $d^2\\le10^k<(d+1)^2$ para alguna potencia de $10$. Solo $d=3$ cumple, con $9<10<16$. Por ejemplo, $2^5=32$ y $5^5=3\\,125$.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 4.º de ESO, problema 4"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "¿Cuántos números de dos cifras se convierten en su sexta parte cuando se borra la cifra de las decenas?",
+      "options": [
+        "$4$",
+        "$9$",
+        "$3$",
+        "$1$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1000,
+      "distractores": {
+        "$9$": "Cuenta todos los múltiplos de 6",
+        "$3$": "Olvida contar el número 48",
+        "$1$": "Solo encuentra el 12"
+      },
+      "solucion": "Si el número es $\\overline{ab}=10a+b$ y al borrar $a$ queda $b$, se pide $10a+b=6b$, o sea $b=2a$. Con $a=1,2,3,4$ se obtienen $12$, $24$, $36$ y $48$.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 4.º de ESO, problema 17"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "¿Cuántos números de tres cifras cumplen que al restarles la suma de sus cifras se obtiene un número de tres cifras con todas sus cifras iguales?",
+      "options": [
+        "$20$",
+        "$10$",
+        "$30$",
+        "$9$"
+      ],
+      "correct_option": "$20$",
+      "difficulty": 1450,
+      "distractores": {
+        "$10$": "Solo encuentra el caso del 333",
+        "$30$": "Cuenta también un caso para 999",
+        "$9$": "Cree que la cifra de las unidades queda fija"
+      },
+      "solucion": "Si el número es $\\overline{abc}$, al restar la suma de cifras queda $99a+9b$, que es múltiplo de $9$. Los de cifras iguales múltiplos de $9$ son $333$, $666$ y $999$. $11a+b=37$ da $a=3$, $b=4$; $11a+b=74$ da $a=6$, $b=8$; y $11a+b=111$ no tiene solución. En cada caso $c$ puede ser cualquier cifra: $10+10=20$.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 1.º de Bachillerato, problema 27"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "La suma de las cifras de un número $N$ es el triple de la suma de las cifras de $N+1$. ¿Cuál es la menor suma posible de las cifras de $N$?",
+      "options": [
+        "$12$",
+        "$3$",
+        "$9$",
+        "$21$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 1500,
+      "distractores": {
+        "$3$": "Supone que N no termina en 9",
+        "$9$": "Toma N igual a 9",
+        "$21$": "Supone que N termina en dos nueves"
+      },
+      "solucion": "Si $N$ termina en $k$ nueves, la suma de cifras de $N+1$ es $S-9k+1$, donde $S$ es la de $N$. Entonces $S=3(S-9k+1)$, o sea $2S=27k-3$. Con $k=1$ sale $S=12$, por ejemplo $N=39$ y $N+1=40$.",
+      "fuente": "adaptada de Canguro Matemático España 2024, 1.º de Bachillerato, problema 23"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "Los enteros positivos $a$, $b$ y $c$ tienen tres cifras, y en cada uno la primera cifra es igual a la última. Además, $b=2a+1$ y $c=2b+1$. ¿Cuántos valores distintos puede tomar $a$?",
+      "options": [
+        "$2$",
+        "$1$",
+        "$4$",
+        "$0$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1400,
+      "distractores": {
+        "$1$": "Solo encuentra el 181",
+        "$4$": "Cuenta valores de a que no dan c de tres cifras",
+        "$0$": "Cree que 2a más 1 no puede empezar y terminar igual"
+      },
+      "solucion": "$c=4a+3$ debe tener tres cifras, así que $a\\le249$, y $a$ empieza y termina en $1$ o $2$. Como $b$ y $c$ son impares, su primera cifra también es impar. $b$ está entre $201$ y $499$, así que empieza y termina en $3$. Entonces $2a$ termina en $2$ y $a$ termina en $1$ o en $6$; como $a$ empieza por $1$ o $2$ y termina igual, $a=\\overline{1x1}$. Probando con $c$ empezando y terminando en $7$ salen $a=181$ ($b=363$, $c=727$) y $a=191$ ($b=383$, $c=767$).",
+      "fuente": "adaptada de Canguro Matemático España 2019, 1.º de Bachillerato, problema 26"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "¿Cuántos números $\\overline{ABCD}$ de cuatro cifras distintas cumplen que $\\overline{ABCD}\\cdot D$ es un número de cuatro cifras que empieza por $D$ y termina en $A$?",
+      "options": [
+        "$7$",
+        "$1$",
+        "$8$",
+        "$9$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1500,
+      "distractores": {
+        "$1$": "Solo encuentra el 1089",
+        "$8$": "Cuenta también un número con cifras repetidas",
+        "$9$": "Supone que C puede ser cualquier cifra"
+      },
+      "solucion": "Como el producto empieza por $D$, $A\\cdot D\\le D$, así que $A=1$. La última cifra de $D\\cdot D$ debe ser $1$ y $D\\ne A$, así que $D=9$, y $\\overline{1BC9}\\cdot9<10\\,000$ obliga a $B=0$. Sirven $C=2,3,\\dots,8$: $7$ números, como $1\\,089\\cdot9=9\\,801$.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 1.º de Bachillerato, problema 22"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "¿Cuántos pares de enteros positivos $(x,y)$ cumplen $x^2-y^2=2\\,026$?",
+      "options": [
+        "$0$",
+        "$1$",
+        "$2$",
+        "$4$"
+      ],
+      "correct_option": "$0$",
+      "difficulty": 1400,
+      "distractores": {
+        "$1$": "Usa los factores 2 y 1013 sin revisar la paridad",
+        "$2$": "Cuenta los pares ordenados de factores",
+        "$4$": "Cuenta todos los divisores de 2026"
+      },
+      "solucion": "$x^2-y^2=(x-y)(x+y)$, y los dos factores tienen la misma paridad. Si ambos son impares, el producto es impar; si ambos son pares, es múltiplo de $4$. Como $2\\,026$ es par pero no múltiplo de $4$, no hay soluciones.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "Un código de tres cifras distintas cumple que, si se divide la cifra de las decenas entre la de las unidades y se eleva al cuadrado, se obtiene la cifra de las centenas. ¿Cuál es la diferencia entre el código mayor y el menor posibles?",
+      "options": [
+        "$541$",
+        "$510$",
+        "$531$",
+        "$479$"
+      ],
+      "correct_option": "$541$",
+      "difficulty": 1350,
+      "distractores": {
+        "$510$": "Toma 931 como el mayor",
+        "$531$": "Acepta 993, que repite cifras",
+        "$479$": "Toma 463 como el menor"
+      },
+      "solucion": "El cociente al cuadrado debe ser una cifra entre $1$ y $9$, así que el cociente es $1$, $2$ o $3$; con $1$ se repetirían cifras. Con cociente $2$ la centena es $4$: $421$ y $463$ ($484$ repite). Con cociente $3$ la centena es $9$: $931$ y $962$ ($993$ repite). La diferencia es $962-421=541$.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 1.º de Bachillerato, problema 24"
+    }
+  ]
+}
