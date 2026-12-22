@@ -1,0 +1,99 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "transformaciones en el plano",
+      "content": "Un profesor les asigna a tres estudiantes tres figuras distintas, y a cada uno le pide que rote la figura recibida 90° en el sentido en que giran las manecillas del reloj respecto al origen del sistema de coordenadas. La gráfica muestra las figuras recibidas por cada estudiante (sombreadas) y la figura obtenida (en blanco). ¿Cuáles estudiantes hicieron correctamente el trabajo asignado?",
+      "options": [
+        "I y II solamente.",
+        "II y III solamente.",
+        "I y III solamente.",
+        "I, II y III."
+      ],
+      "correct_option": "I y II solamente.",
+      "difficulty": 1300,
+      "image": "epa11_02.png",
+      "competencia": "interpretacion",
+      "contexto": "matematico",
+      "generico": false,
+      "fuente": "Icfes, Evaluar para Avanzar 2023, Matemáticas 11.°, cuadernillo 1, pregunta 2"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "paralelismo y perpendicularidad",
+      "content": "La torre de Pisa, en Toscana, es uno de los sitios turísticos más representativos de Italia. Con respecto a la vertical, la torre se ha inclinado 4°, como se muestra en la gráfica. ¿Cuánto mide el otro ángulo, el que forma la torre con el suelo?",
+      "options": [
+        "4°",
+        "14°",
+        "86°",
+        "90°"
+      ],
+      "correct_option": "86°",
+      "difficulty": 950,
+      "image": "epa11_06.png",
+      "competencia": "formulacion",
+      "contexto": "comunitario",
+      "generico": true,
+      "fuente": "Icfes, Evaluar para Avanzar 2023, Matemáticas 11.°, cuadernillo 1, pregunta 6"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "figuras planas y sus medidas",
+      "content": "La figura está compuesta por los cuadrados $P$ y $R$ y el triángulo rectángulo $S$. Si el área del cuadrado $R$ es $36\\ \\text{m}^2$ y el área del cuadrado $P$ es $64\\ \\text{m}^2$, ¿cuál es el área total de la figura?",
+      "options": [
+        "$48\\ \\text{m}^2$",
+        "$100\\ \\text{m}^2$",
+        "$124\\ \\text{m}^2$",
+        "$148\\ \\text{m}^2$"
+      ],
+      "correct_option": "$124\\ \\text{m}^2$",
+      "difficulty": 1050,
+      "image": "epa11_13.png",
+      "competencia": "formulacion",
+      "contexto": "matematico",
+      "generico": true,
+      "fuente": "Icfes, Evaluar para Avanzar 2023, Matemáticas 11.°, cuadernillo 1, pregunta 13"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "paralelismo y perpendicularidad",
+      "content": "La figura muestra una construcción geométrica, con sus lados etiquetados. ¿Por qué los lados $Y$ y $W$ son paralelos?",
+      "options": [
+        "Porque el lado $W$ mide lo mismo que el lado $X$.",
+        "Porque el lado $Y$ es perpendicular a $X$ y el lado $W$ es perpendicular a $X$.",
+        "Porque un cuadrilátero siempre tiene dos lados que son paralelos.",
+        "Porque un cuadrilátero con un ángulo recto siempre tiene lados paralelos."
+      ],
+      "correct_option": "Porque el lado $Y$ es perpendicular a $X$ y el lado $W$ es perpendicular a $X$.",
+      "difficulty": 1050,
+      "image": "epa11_19.png",
+      "competencia": "argumentacion",
+      "contexto": "matematico",
+      "generico": true,
+      "fuente": "Icfes, Evaluar para Avanzar 2023, Matemáticas 11.°, cuadernillo 1, pregunta 19"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "figuras planas y sus medidas",
+      "content": "En una elipse, la medida del semieje mayor es la medida más grande de los segmentos que unen el centro con un punto de la elipse. Análogamente, el semieje menor es la medida más corta de estos segmentos (ver figura). Una persona afirma que si la medida del semieje mayor es igual a la del semieje menor, entonces la elipse es una circunferencia. ¿Es verdadera la afirmación de la persona?",
+      "options": [
+        "Sí, porque una elipse en la cual la medida del semieje mayor es diferente de la medida del semieje menor no puede ser una circunferencia.",
+        "No, porque con la igualdad de medida de los semiejes mayor y menor no puede garantizarse la igualdad de la medida de todos los segmentos que unen el centro con la elipse.",
+        "Sí, porque la medida de cualquier segmento que une el centro con la elipse está entre las medidas de los semiejes menor y mayor; por tanto, todas esas medidas serían iguales.",
+        "No, porque las medidas de los segmentos que unen el centro con la elipse son siempre distintas; por tanto, los semiejes también tendrán medidas diferentes."
+      ],
+      "correct_option": "Sí, porque la medida de cualquier segmento que une el centro con la elipse está entre las medidas de los semiejes menor y mayor; por tanto, todas esas medidas serían iguales.",
+      "difficulty": 1350,
+      "image": "epa11_20.png",
+      "competencia": "argumentacion",
+      "contexto": "matematico",
+      "generico": true,
+      "fuente": "Icfes, Evaluar para Avanzar 2023, Matemáticas 11.°, cuadernillo 1, pregunta 20"
+    }
+  ]
+}

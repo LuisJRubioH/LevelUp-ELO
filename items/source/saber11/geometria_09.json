@@ -1,0 +1,264 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "sólidos y sus medidas",
+      "content": "Para empacar artículos, una empresa construye cajas de forma cúbica, de cartón, con tapa y de arista $x$, usando el diseño de la figura. Las pestañas para pegar tienen 1 unidad de ancho.\n\nPara empacar otros artículos, la empresa decide diseñar cajas cúbicas cuya arista sea el doble de la arista de la caja original. La capacidad de la nueva caja es",
+      "options": [
+        "Dos veces la capacidad de la caja original.",
+        "Cuatro veces la capacidad de la caja original.",
+        "Seis veces la capacidad de la caja original.",
+        "Ocho veces la capacidad de la caja original."
+      ],
+      "correct_option": "Ocho veces la capacidad de la caja original.",
+      "difficulty": 1200,
+      "image": "h06120_21.png",
+      "competencia": "formulacion",
+      "contexto": "laboral",
+      "generico": true,
+      "grupo": "geometria_09_b2006_120_cajas",
+      "fuente": "Icfes, prueba de Matemáticas 2006 (documento HIST-2006-120), pregunta 24"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "figuras planas y sus medidas",
+      "content": "Para la señalización de las diferentes vías de transporte se recortan de láminas de aluminio dos tipos de moldes: el molde tipo I es un círculo de radio $\\frac{x}{2}$ y el molde tipo II es un cuadrado de lado $x$, con $x$ en centímetros, como se muestra en la figura.\n\nPor disposiciones generales, debe pintarse un molde tipo I de tal forma que la mitad de él sea de color blanco. Para construir un diseño ajustado a lo pedido, puede recurrirse a",
+      "options": [
+        "Indicar, dentro del molde, una circunferencia de radio $\\frac{x}{4}$ y pintar su interior de blanco.",
+        "Trazar dos diámetros perpendiculares y unir sus extremos formando un cuadrilátero. El interior del cuadrilátero será la región en blanco.",
+        "Trazar dos pares de diámetros perpendiculares y unir sus extremos formando un octágono. El interior del octágono será la región en blanco.",
+        "Indicar, dentro del molde, una circunferencia de diámetro igual a la distancia entre los puntos de la circunferencia del molde determinados por dos radios perpendiculares, y pintar su interior de blanco."
+      ],
+      "correct_option": "Indicar, dentro del molde, una circunferencia de diámetro igual a la distancia entre los puntos de la circunferencia del molde determinados por dos radios perpendiculares, y pintar su interior de blanco.",
+      "difficulty": 1650,
+      "image": "h06121_57.png",
+      "competencia": "formulacion",
+      "contexto": "comunitario",
+      "generico": true,
+      "grupo": "geometria_09_b2006_121_moldes",
+      "fuente": "Icfes, prueba de Matemáticas 2006 (documento HIST-2006-121), pregunta 57"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "figuras planas y sus medidas",
+      "content": "Se quiere construir una carretera que comunique las ciudades $A$ y $C$, pasando por cierto punto $P$ que se encuentra ubicado entre las ciudades $A$ y $B$, como se muestra en la figura: $AB=40$ km, $BC=20$ km, el ángulo en $B$ es recto, $\\alpha$ es el ángulo en $A$ y $\\beta$ el ángulo $CPB$.\n\nA partir de la información que se presenta en la figura, es posible determinar la longitud $L$ de la carretera que se va a construir usando la expresión",
+      "options": [
+        "$L=40+\\frac{20}{\\operatorname{sen}\\beta}$",
+        "$L=\\frac{20}{\\tan\\beta}+\\frac{20}{\\operatorname{sen}\\beta}$",
+        "$L=\\frac{20\\,(1-\\cos\\beta)}{\\operatorname{sen}\\beta}+40$",
+        "$L=60+\\frac{20}{\\tan\\beta}$"
+      ],
+      "correct_option": "$L=\\frac{20\\,(1-\\cos\\beta)}{\\operatorname{sen}\\beta}+40$",
+      "difficulty": 1650,
+      "image": "h06122_101.png",
+      "competencia": "formulacion",
+      "contexto": "comunitario",
+      "generico": true,
+      "grupo": "geometria_09_b2006_122_carretera",
+      "fuente": "Icfes, prueba de Profundización en Matemáticas 2006 (documento HIST-2006-122), pregunta 101"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "coordenadas cartesianas",
+      "content": "La órbita del cometa Halley es elíptica y su excentricidad ($e$) es 0,9. La menor distancia a la que el cometa pasa del Sol es aproximadamente 0,6 UA (unidades astronómicas). La figura ilustra la órbita del cometa: $c$ es la distancia del centro de la elipse a cualquiera de los focos, en uno de los focos está el Sol y $2a$ es la longitud del eje mayor. Además, $e=\\frac{\\text{distancia del centro al foco}}{\\text{distancia del centro a cualquiera de los vértices}}$.\n\nLa menor distancia a la que el cometa pasa del Sol es",
+      "options": [
+        "$a-c$",
+        "$c-a$",
+        "$a+c$",
+        "$2a-c$"
+      ],
+      "correct_option": "$a-c$",
+      "difficulty": 1350,
+      "image": "h06122_107.png",
+      "competencia": "interpretacion",
+      "contexto": "matematico",
+      "generico": true,
+      "grupo": "geometria_09_b2006_122_halley",
+      "fuente": "Icfes, prueba de Profundización en Matemáticas 2006 (documento HIST-2006-122), pregunta 107"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "coordenadas cartesianas",
+      "content": "La órbita del cometa Halley es elíptica y su excentricidad ($e$) es 0,9. La menor distancia a la que el cometa pasa del Sol es aproximadamente 0,6 UA (unidades astronómicas). La figura ilustra la órbita del cometa: $c$ es la distancia del centro de la elipse a cualquiera de los focos, en uno de los focos está el Sol y $2a$ es la longitud del eje mayor. Además, $e=\\frac{\\text{distancia del centro al foco}}{\\text{distancia del centro a cualquiera de los vértices}}$.\n\nLa distancia máxima entre el Sol y el cometa es",
+      "options": [
+        "10,8 UA",
+        "11,4 UA",
+        "12 UA",
+        "17,4 UA"
+      ],
+      "correct_option": "11,4 UA",
+      "difficulty": 1650,
+      "image": "h06122_107.png",
+      "competencia": "formulacion",
+      "contexto": "matematico",
+      "generico": true,
+      "grupo": "geometria_09_b2006_122_halley",
+      "fuente": "Icfes, prueba de Profundización en Matemáticas 2006 (documento HIST-2006-122), pregunta 108"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "coordenadas cartesianas",
+      "content": "La órbita del cometa Halley es elíptica y su excentricidad ($e$) es 0,9. La menor distancia a la que el cometa pasa del Sol es aproximadamente 0,6 UA (unidades astronómicas). La figura ilustra la órbita del cometa: $c$ es la distancia del centro de la elipse a cualquiera de los focos, en uno de los focos está el Sol y $2a$ es la longitud del eje mayor. Además, $e=\\frac{\\text{distancia del centro al foco}}{\\text{distancia del centro a cualquiera de los vértices}}$.\n\nLa suma de las distancias del cometa a los focos es",
+      "options": [
+        "$2a$",
+        "$2c$",
+        "$2a+c$",
+        "$a+c$"
+      ],
+      "correct_option": "$2a$",
+      "difficulty": 1400,
+      "image": "h06122_107.png",
+      "competencia": "interpretacion",
+      "contexto": "matematico",
+      "generico": true,
+      "grupo": "geometria_09_b2006_122_halley",
+      "fuente": "Icfes, prueba de Profundización en Matemáticas 2006 (documento HIST-2006-122), pregunta 109"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "figuras planas y sus medidas",
+      "content": "Al realizar el diseño de un edificio, el arquitecto propone que el ascensor sea panorámico, es decir, que tenga total visibilidad hacia el exterior desde sus caras laterales, excepto la trasera, como se muestra en el dibujo: el ascensor mide 150 cm de frente, 90 cm de fondo y 210 cm de alto. Para armar las caras laterales que forman la parte que tiene visibilidad se deben comprar piezas de vidrio del mismo tamaño.\n\nSi se quieren armar las caras laterales de la parte visible usando un número exacto de piezas de vidrio, de las siguientes piezas la que NO se debe comprar es",
+      "options": [
+        "Un triángulo rectángulo de 25 cm de base y 70 cm de altura.",
+        "Un triángulo rectángulo de 15 cm de base y 30 cm de altura.",
+        "Un rectángulo de 15 cm de ancho y 30 cm de alto.",
+        "Un rectángulo de 30 cm de ancho y 42 cm de alto."
+      ],
+      "correct_option": "Un triángulo rectángulo de 25 cm de base y 70 cm de altura.",
+      "difficulty": 1450,
+      "image": "h06123_103.png",
+      "competencia": "formulacion",
+      "contexto": "laboral",
+      "generico": true,
+      "grupo": "geometria_09_b2006_123_ascensor",
+      "fuente": "Icfes, prueba de Profundización en Matemáticas 2006 (documento HIST-2006-123), pregunta 103"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "figuras planas y sus medidas",
+      "content": "Al realizar el diseño de un edificio, el arquitecto propone que el ascensor sea panorámico, es decir, que tenga total visibilidad hacia el exterior desde sus caras laterales, excepto la trasera, como se muestra en el dibujo: el ascensor mide 150 cm de frente, 90 cm de fondo y 210 cm de alto. Para armar las caras laterales que forman la parte que tiene visibilidad se deben comprar piezas de vidrio del mismo tamaño.\n\nEl arquitecto tiene escrita entre sus notas la expresión $210\\times(150+90+90)$. El cálculo de esta expresión permite determinar",
+      "options": [
+        "El área de la parte panorámica.",
+        "El perímetro de la parte panorámica.",
+        "El número de piezas necesarias para construir la parte panorámica.",
+        "El área de cada una de las piezas necesarias para construir la parte panorámica."
+      ],
+      "correct_option": "El área de la parte panorámica.",
+      "difficulty": 1150,
+      "image": "h06123_103.png",
+      "competencia": "interpretacion",
+      "contexto": "laboral",
+      "generico": true,
+      "grupo": "geometria_09_b2006_123_ascensor",
+      "fuente": "Icfes, prueba de Profundización en Matemáticas 2006 (documento HIST-2006-123), pregunta 104"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "congruencia y semejanza",
+      "content": "En un recipiente de forma cónica de 1 metro de radio y 2 metros de altura, con el vértice hacia abajo, se vierte agua a una velocidad constante, como se ilustra en la figura.\n\nEn el instante en que el radio de la superficie del agua es 0,25 metros, dicha superficie se encuentra a una distancia de",
+      "options": [
+        "0,5 metros del borde superior del tanque.",
+        "1 metro de la tapa del tanque.",
+        "1,5 metros de la tapa del tanque.",
+        "2 metros de la tapa del tanque."
+      ],
+      "correct_option": "1,5 metros de la tapa del tanque.",
+      "difficulty": 1350,
+      "image": "h06123_106.png",
+      "competencia": "formulacion",
+      "contexto": "matematico",
+      "generico": false,
+      "grupo": "geometria_09_b2006_123_cono",
+      "fuente": "Icfes, prueba de Profundización en Matemáticas 2006 (documento HIST-2006-123), pregunta 106"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "sólidos y sus medidas",
+      "content": "En un recipiente de forma cónica de 1 metro de radio y 2 metros de altura, con el vértice hacia abajo, se vierte agua a una velocidad constante, como se ilustra en la figura.\n\nCuando el nivel del agua en el tanque alcanza una altura de 1 metro, la cantidad de agua que hace falta para llenar el tanque es",
+      "options": [
+        "$\\frac{\\pi}{12}$ metros cúbicos.",
+        "$\\frac{\\pi}{3}$ metros cúbicos.",
+        "$\\frac{2}{3}\\pi$ metros cúbicos.",
+        "$\\frac{7}{12}\\pi$ metros cúbicos."
+      ],
+      "correct_option": "$\\frac{7}{12}\\pi$ metros cúbicos.",
+      "difficulty": 1550,
+      "image": "h06123_106.png",
+      "competencia": "formulacion",
+      "contexto": "matematico",
+      "generico": true,
+      "grupo": "geometria_09_b2006_123_cono",
+      "fuente": "Icfes, prueba de Profundización en Matemáticas 2006 (documento HIST-2006-123), pregunta 107"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "figuras planas y sus medidas",
+      "content": "La gráfica ilustra el diseño que corresponde a la instalación de una torre de comunicación sostenida en el piso por dos cables, cada uno formando un ángulo de 30° con el piso. Los puntos de amarre de los cables en el piso tienen una separación de 12 metros, y los puntos de amarre de los cables a la torre la dividen en 3 partes iguales de la misma longitud.\n\nDel amarre en el piso del cable más largo al pie de la torre hay una distancia de",
+      "options": [
+        "4 metros.",
+        "6 metros.",
+        "8 metros.",
+        "12 metros."
+      ],
+      "correct_option": "8 metros.",
+      "difficulty": 1500,
+      "image": "h06123_109.png",
+      "competencia": "formulacion",
+      "contexto": "laboral",
+      "generico": true,
+      "grupo": "geometria_09_b2006_123_torre",
+      "fuente": "Icfes, prueba de Profundización en Matemáticas 2006 (documento HIST-2006-123), pregunta 109"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "figuras planas y sus medidas",
+      "content": "La gráfica ilustra el diseño que corresponde a la instalación de una torre de comunicación sostenida en el piso por dos cables, cada uno formando un ángulo de 30° con el piso. Los puntos de amarre de los cables en el piso tienen una separación de 12 metros, y los puntos de amarre de los cables a la torre la dividen en 3 partes iguales de la misma longitud.\n\nLa altura de la torre, en metros, es",
+      "options": [
+        "$4\\tan 30°$",
+        "$6\\tan 60°$",
+        "$8\\tan 60°$",
+        "$12\\tan 30°$"
+      ],
+      "correct_option": "$12\\tan 30°$",
+      "difficulty": 1600,
+      "image": "h06123_109.png",
+      "competencia": "formulacion",
+      "contexto": "laboral",
+      "generico": true,
+      "grupo": "geometria_09_b2006_123_torre",
+      "fuente": "Icfes, prueba de Profundización en Matemáticas 2006 (documento HIST-2006-123), pregunta 110"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "figuras planas y sus medidas",
+      "content": "La gráfica ilustra el diseño que corresponde a la instalación de una torre de comunicación sostenida en el piso por dos cables, cada uno formando un ángulo de 30° con el piso. Los puntos de amarre de los cables en el piso tienen una separación de 12 metros, y los puntos de amarre de los cables a la torre la dividen en 3 partes iguales de la misma longitud.\n\nSi se modifica el diseño, ubicando los amarres de los cables a la torre en su punto medio, y los amarres del piso se ubican cada uno a 6 metros del pie de la torre, entonces en el nuevo diseño la cantidad de cable requerido es",
+      "options": [
+        "Igual a la cantidad de cable requerido en el diseño original.",
+        "Mayor que la cantidad de cable requerido en el diseño original.",
+        "La mitad de la cantidad de cable requerido en el diseño original.",
+        "La tercera parte de la cantidad de cable requerido en el diseño original."
+      ],
+      "correct_option": "Igual a la cantidad de cable requerido en el diseño original.",
+      "difficulty": 1700,
+      "image": "h06123_109.png",
+      "competencia": "argumentacion",
+      "contexto": "laboral",
+      "generico": true,
+      "grupo": "geometria_09_b2006_123_torre",
+      "fuente": "Icfes, prueba de Profundización en Matemáticas 2006 (documento HIST-2006-123), pregunta 111"
+    }
+  ]
+}

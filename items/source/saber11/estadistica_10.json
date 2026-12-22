@@ -1,0 +1,41 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Estadística",
+      "subtopic": "combinaciones y permutaciones",
+      "content": "Un docente ha preseleccionado algunos estudiantes para realizar una actividad deportiva. Como todos cumplen los requisitos necesarios, el docente va a escoger al azar solamente a un grupo de 3 estudiantes y encuentra que puede hacer 10 posibles selecciones. ¿Cuántos estudiantes conforman el grupo preseleccionado?",
+      "options": [
+        "13",
+        "10",
+        "6",
+        "5"
+      ],
+      "correct_option": "5",
+      "difficulty": 1250,
+      "competencia": "formulacion",
+      "contexto": "comunitario",
+      "generico": false,
+      "fuente": "Icfes, Evaluar para Avanzar 2023, Matemáticas 11.°, cuadernillo 1, pregunta 4"
+    },
+    {
+      "grade": 11,
+      "topic": "Estadística",
+      "subtopic": "representación de datos en tablas y gráficas",
+      "content": "Se realizó una encuesta a 200 clientes de una empresa de telecomunicaciones para saber cómo califican la calidad del servicio que reciben. La gráfica muestra los porcentajes de las calificaciones dadas por los clientes. ¿Cuál afirmación es verdadera acerca de los resultados de la encuesta?",
+      "options": [
+        "Más de 30 clientes consideran que la calidad del servicio que ofrece la empresa es excelente.",
+        "Menos de 50 clientes consideran que la calidad del servicio que ofrece la empresa es regular.",
+        "Menos de 55 clientes están satisfechos con el servicio que ofrece la empresa.",
+        "Más de 60 clientes consideran que la calidad del servicio que ofrece la empresa es buena."
+      ],
+      "correct_option": "Más de 60 clientes consideran que la calidad del servicio que ofrece la empresa es buena.",
+      "difficulty": 1100,
+      "image": "epa11_09.png",
+      "competencia": "interpretacion",
+      "contexto": "laboral",
+      "generico": true,
+      "fuente": "Icfes, Evaluar para Avanzar 2023, Matemáticas 11.°, cuadernillo 1, pregunta 9"
+    }
+  ]
+}
