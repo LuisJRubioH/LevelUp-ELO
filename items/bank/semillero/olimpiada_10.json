@@ -15839,6 +15839,216 @@
         "correct_option": "Miércoles"
     },
     {
+        "id": "OLI10-PR-445899169c",
+        "content": "Hay tres cajas con las etiquetas «Manzanas», «Peras» y «Mezcla». Una caja tiene solo manzanas, otra solo peras y otra una mezcla de las dos, pero las tres etiquetas están equivocadas. Se saca una fruta de la caja con la etiqueta «Mezcla» y es una pera. ¿Qué hay en la caja con la etiqueta «Manzanas»?",
+        "difficulty": 1200,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "proposiciones y verdad",
+        "options": [
+            "La mezcla",
+            "Solo peras",
+            "Solo manzanas",
+            "No se puede saber"
+        ],
+        "correct_option": "La mezcla"
+    },
+    {
+        "id": "OLI10-PR-353c666c70",
+        "content": "¿Cuál es la negación de la frase «Hoy hace sol y voy a la playa»?",
+        "difficulty": 1150,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "proposiciones y verdad",
+        "options": [
+            "«Hoy no hace sol o no voy a la playa»",
+            "«Hoy no hace sol y no voy a la playa»",
+            "«Hoy hace sol y no voy a la playa»",
+            "«Hoy no hace sol pero voy a la playa»"
+        ],
+        "correct_option": "«Hoy no hace sol o no voy a la playa»"
+    },
+    {
+        "id": "OLI10-PR-710da4b535",
+        "content": "En las cajas $A$, $B$ y $C$ hay una bola roja, una azul y una verde, una en cada caja. Exactamente una de estas frases es verdadera: «La roja está en $A$», «La roja no está en $B$», «La azul no está en $C$». ¿En qué caja está la verde?",
+        "difficulty": 1300,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "proposiciones y verdad",
+        "options": [
+            "En $C$",
+            "En $A$",
+            "En $B$",
+            "No se puede saber"
+        ],
+        "correct_option": "En $C$"
+    },
+    {
+        "id": "OLI10-PR-b68e512973",
+        "content": "Cuatro amigos hablan de un número de dos cifras. Ana dice: «Es múltiplo de $7$». Beto: «Es múltiplo de $4$». Carla: «Termina en $3$». Dani: «Es menor que $40$». Exactamente uno de ellos miente. ¿Cuál es el número?",
+        "difficulty": 1350,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "proposiciones y verdad",
+        "options": [
+            "$28$",
+            "$63$",
+            "$56$",
+            "$21$"
+        ],
+        "correct_option": "$28$"
+    },
+    {
+        "id": "OLI10-PR-342290f90d",
+        "content": "En una bolsa hay $20$ bolas blancas y $17$ negras. En cada paso se sacan dos bolas: si son del mismo color se mete una bola negra, y si son de colores distintos se mete una blanca. Al final queda una sola bola. ¿De qué color es?",
+        "difficulty": 1400,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "invariantes",
+        "options": [
+            "Negra",
+            "Blanca",
+            "Depende de las bolas que se saquen",
+            "Puede ser de cualquiera de los dos"
+        ],
+        "correct_option": "Negra"
+    },
+    {
+        "id": "OLI10-PR-f526f61516",
+        "content": "Se quiere cubrir un tablero rectangular con fichas de $1\\times4$, sin dejar huecos, sin sobreponerlas y sin salirse. ¿Cuál de estos tableros no se puede cubrir?",
+        "difficulty": 1600,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "invariantes",
+        "options": [
+            "$6\\times6$",
+            "$4\\times5$",
+            "$8\\times3$",
+            "$12\\times7$"
+        ],
+        "correct_option": "$6\\times6$"
+    },
+    {
+        "id": "OLI10-PR-0c080239aa",
+        "content": "Una hoja de papel se corta en $4$ pedazos. Después, cada vez se escoge uno de los pedazos y se corta en $4$ o en $7$ pedazos. ¿Cuál de estas puede ser la cantidad de pedazos en algún momento?",
+        "difficulty": 1300,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "invariantes",
+        "options": [
+            "$2\\,026$",
+            "$2\\,025$",
+            "$2\\,027$",
+            "$2\\,024$"
+        ],
+        "correct_option": "$2\\,026$"
+    },
+    {
+        "id": "OLI10-PR-ac94cbd748",
+        "content": "Una hormiga está en un vértice de un cubo y camina por las aristas, de vértice en vértice. Recorre exactamente $2\\,027$ aristas. ¿En cuántos de los $8$ vértices del cubo puede terminar?",
+        "difficulty": 1450,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "invariantes",
+        "options": [
+            "$4$",
+            "$8$",
+            "$3$",
+            "$1$"
+        ],
+        "correct_option": "$4$"
+    },
+    {
+        "id": "OLI10-PR-ff2a931a84",
+        "content": "Las cartas del $1$ al $9$ están en fila, en orden. Cada minuto se intercambian dos cartas vecinas, cualesquiera. ¿Puede estar la fila otra vez en orden después de $2\\,027$ minutos?",
+        "difficulty": 1500,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "casos y paridad",
+        "options": [
+            "No, nunca",
+            "Sí, si se escogen bien los intercambios",
+            "Solo si se cambia siempre el mismo par",
+            "Sí, siempre vuelve al orden"
+        ],
+        "correct_option": "No, nunca"
+    },
+    {
+        "id": "OLI10-PR-3c01712703",
+        "content": "Un reloj digital marca de $00{:}00$ a $23{:}59$. ¿Cuántas veces al día muestra una hora que se lee igual de izquierda a derecha que de derecha a izquierda, como $12{:}21$?",
+        "difficulty": 1350,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "casos y paridad",
+        "options": [
+            "$16$",
+            "$24$",
+            "$15$",
+            "$10$"
+        ],
+        "correct_option": "$16$"
+    },
+    {
+        "id": "OLI10-PR-5150f48587",
+        "content": "Una barra de chocolate tiene $6\\times8$ cuadritos. Dos jugadores se turnan; en cada turno se toma un pedazo y se parte en dos por una de las líneas. Pierde quien no pueda partir. ¿Quién gana?",
+        "difficulty": 1450,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "casos y paridad",
+        "options": [
+            "El primero, juegue como juegue",
+            "El segundo, juegue como juegue",
+            "Depende de cómo corten",
+            "El que corte primero por la mitad"
+        ],
+        "correct_option": "El primero, juegue como juegue"
+    },
+    {
+        "id": "OLI10-PR-83d20b553a",
+        "content": "¿De cuántas maneras se puede escribir $20$ como suma de números impares distintos, sin importar el orden?",
+        "difficulty": 1400,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "casos y paridad",
+        "options": [
+            "$7$",
+            "$5$",
+            "$10$",
+            "$6$"
+        ],
+        "correct_option": "$7$"
+    },
+    {
+        "id": "OLI10-PR-4f9331c0e8",
+        "content": "Ana es más alta que Bea pero más baja que Ceci. Dani es más bajo que Bea y Eva es más alta que Ceci. Si ordenamos a los cinco de mayor a menor estatura, ¿quién queda en el tercer lugar?",
+        "difficulty": 1050,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "orden y posición",
+        "options": [
+            "Ana",
+            "Ceci",
+            "Bea",
+            "Eva"
+        ],
+        "correct_option": "Ana"
+    },
+    {
+        "id": "OLI10-PR-9749df7b3c",
+        "content": "En una carrera de cinco corredores, $A$, $B$, $C$, $D$ y $E$, no hubo empates. $C$ llegó antes que $A$; $B$ llegó justo después de $D$; $E$ llegó primero o último; $A$ no llegó último y $D$ llegó tercero. ¿Quién llegó segundo?",
+        "difficulty": 1300,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "orden y posición",
+        "options": [
+            "$A$",
+            "$C$",
+            "$B$",
+            "$E$"
+        ],
+        "correct_option": "$A$"
+    },
+    {
+        "id": "OLI10-PR-9eec461026",
+        "content": "Hay $8$ cajas de pesos distintos y una balanza de dos platillos que en cada pesada compara dos cajas. ¿Cuál es el menor número de pesadas que garantiza encontrar la caja más pesada?",
+        "difficulty": 1400,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "orden y posición",
+        "options": [
+            "$7$",
+            "$3$",
+            "$4$",
+            "$8$"
+        ],
+        "correct_option": "$7$"
+    },
+    {
         "id": "OLI10-PR-a5d26d73d3",
         "content": "¿Cuál es el menor entero positivo $n$ tal que $n-1$ es divisible por $2$, $n-2$ por $3$, $n-3$ por $4$, $n-4$ por $5$ y $n-5$ por $6$?",
         "difficulty": 1100,

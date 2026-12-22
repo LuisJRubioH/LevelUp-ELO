@@ -1,0 +1,319 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "Hay tres cajas con las etiquetas «Manzanas», «Peras» y «Mezcla». Una caja tiene solo manzanas, otra solo peras y otra una mezcla de las dos, pero las tres etiquetas están equivocadas. Se saca una fruta de la caja con la etiqueta «Mezcla» y es una pera. ¿Qué hay en la caja con la etiqueta «Manzanas»?",
+      "options": [
+        "La mezcla",
+        "Solo peras",
+        "Solo manzanas",
+        "No se puede saber"
+      ],
+      "correct_option": "La mezcla",
+      "difficulty": 1200,
+      "distractores": {
+        "Solo peras": "Cree que la pera vino de otra caja",
+        "Solo manzanas": "Olvida que todas las etiquetas mienten",
+        "No se puede saber": "No usa que las etiquetas están mal"
+      },
+      "solucion": "La caja «Mezcla» no tiene la mezcla, porque su etiqueta está equivocada, y salió una pera, así que tiene solo peras. Quedan las manzanas y la mezcla para las cajas «Manzanas» y «Peras». La caja «Manzanas» no puede tener manzanas, así que tiene la mezcla, y la caja «Peras» tiene las manzanas.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "¿Cuál es la negación de la frase «Hoy hace sol y voy a la playa»?",
+      "options": [
+        "«Hoy no hace sol o no voy a la playa»",
+        "«Hoy no hace sol y no voy a la playa»",
+        "«Hoy hace sol y no voy a la playa»",
+        "«Hoy no hace sol pero voy a la playa»"
+      ],
+      "correct_option": "«Hoy no hace sol o no voy a la playa»",
+      "difficulty": 1150,
+      "distractores": {
+        "«Hoy no hace sol y no voy a la playa»": "Niega cada parte y conserva la y",
+        "«Hoy hace sol y no voy a la playa»": "Niega solo la segunda parte",
+        "«Hoy no hace sol pero voy a la playa»": "Niega solo la primera parte"
+      },
+      "solucion": "La frase con «y» es verdadera solo cuando las dos partes son verdaderas. Es falsa en cuanto falla una de las dos: cuando no hace sol o cuando no voy a la playa. Por eso la negación cambia la «y» por «o» y niega cada parte.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "En las cajas $A$, $B$ y $C$ hay una bola roja, una azul y una verde, una en cada caja. Exactamente una de estas frases es verdadera: «La roja está en $A$», «La roja no está en $B$», «La azul no está en $C$». ¿En qué caja está la verde?",
+      "options": [
+        "En $C$",
+        "En $A$",
+        "En $B$",
+        "No se puede saber"
+      ],
+      "correct_option": "En $C$",
+      "difficulty": 1300,
+      "distractores": {
+        "En $A$": "Toma la primera frase como verdadera",
+        "En $B$": "Supone que la roja está en C",
+        "No se puede saber": "No prueba los casos uno por uno"
+      },
+      "solucion": "Si la roja estuviera en $A$, también sería verdad que no está en $B$: dos frases verdaderas. Si estuviera en $C$, la segunda y la tercera serían verdaderas. Entonces la roja está en $B$, las dos primeras frases son falsas y la tercera es la verdadera: la azul no está en $C$, así que está en $A$ y la verde queda en $C$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "Cuatro amigos hablan de un número de dos cifras. Ana dice: «Es múltiplo de $7$». Beto: «Es múltiplo de $4$». Carla: «Termina en $3$». Dani: «Es menor que $40$». Exactamente uno de ellos miente. ¿Cuál es el número?",
+      "options": [
+        "$28$",
+        "$63$",
+        "$56$",
+        "$21$"
+      ],
+      "correct_option": "$28$",
+      "difficulty": 1350,
+      "distractores": {
+        "$63$": "Supone que miente Dani",
+        "$56$": "Supone que miente Dani y olvida a Carla",
+        "$21$": "Supone que miente Beto"
+      },
+      "solucion": "Si Carla dijera la verdad, el número sería impar y Beto mentiría; entonces Ana y Dani dirían la verdad y el número sería múltiplo de $7$, menor que $40$ y terminado en $3$, pero $7,14,21,28,35$ no terminan en $3$. Así que miente Carla y los demás dicen la verdad: el número es múltiplo de $7$ y de $4$, es decir de $28$, y menor que $40$. Es el $28$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "En una bolsa hay $20$ bolas blancas y $17$ negras. En cada paso se sacan dos bolas: si son del mismo color se mete una bola negra, y si son de colores distintos se mete una blanca. Al final queda una sola bola. ¿De qué color es?",
+      "options": [
+        "Negra",
+        "Blanca",
+        "Depende de las bolas que se saquen",
+        "Puede ser de cualquiera de los dos"
+      ],
+      "correct_option": "Negra",
+      "difficulty": 1400,
+      "distractores": {
+        "Blanca": "Mira solo qué color empieza con más bolas",
+        "Depende de las bolas que se saquen": "No busca algo que no cambie",
+        "Puede ser de cualquiera de los dos": "Cree que el orden de los pasos decide"
+      },
+      "solucion": "Las blancas cambian así: dos blancas quitan $2$, dos negras no las cambian y una de cada color quita una blanca y mete otra, así que tampoco cambian. La cantidad de blancas siempre sigue siendo par. Empieza en $20$, así que al final no puede quedar $1$ blanca: la última bola es negra.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "Se quiere cubrir un tablero rectangular con fichas de $1\\times4$, sin dejar huecos, sin sobreponerlas y sin salirse. ¿Cuál de estos tableros no se puede cubrir?",
+      "options": [
+        "$6\\times6$",
+        "$4\\times5$",
+        "$8\\times3$",
+        "$12\\times7$"
+      ],
+      "correct_option": "$6\\times6$",
+      "difficulty": 1600,
+      "distractores": {
+        "$4\\times5$": "Cree que el área debe ser múltiplo de 8",
+        "$8\\times3$": "Cree que los dos lados deben ser pares",
+        "$12\\times7$": "Cree que un lado impar lo impide"
+      },
+      "solucion": "Si un lado es múltiplo de $4$, basta poner las fichas en filas, así que $4\\times5$, $8\\times3$ y $12\\times7$ se cubren. En el $6\\times6$ el área es $36$, múltiplo de $4$, pero se pintan las casillas con cuatro colores en diagonal: la casilla de fila $i$ y columna $j$ lleva como color el residuo de $i+j$ entre $4$. Cada ficha cubre los cuatro colores una vez, así que haría falta la misma cantidad de cada color, y en el $6\\times6$ hay $10$ casillas de un color y solo $8$ de otro. Por eso no se puede.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "Una hoja de papel se corta en $4$ pedazos. Después, cada vez se escoge uno de los pedazos y se corta en $4$ o en $7$ pedazos. ¿Cuál de estas puede ser la cantidad de pedazos en algún momento?",
+      "options": [
+        "$2\\,026$",
+        "$2\\,025$",
+        "$2\\,027$",
+        "$2\\,024$"
+      ],
+      "correct_option": "$2\\,026$",
+      "difficulty": 1300,
+      "distractores": {
+        "$2\\,025$": "Busca un múltiplo de 3",
+        "$2\\,027$": "Suma uno al número correcto",
+        "$2\\,024$": "Busca un múltiplo de 4"
+      },
+      "solucion": "Cortar un pedazo en $4$ agrega $3$ pedazos, y cortarlo en $7$ agrega $6$. Empezando con $1$ hoja, la cantidad de pedazos siempre deja residuo $1$ al dividirla entre $3$. De las opciones, solo $2\\,026=3\\cdot675+1$ cumple, y se alcanza cortando siempre en $4$, $675$ veces.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "Una hormiga está en un vértice de un cubo y camina por las aristas, de vértice en vértice. Recorre exactamente $2\\,027$ aristas. ¿En cuántos de los $8$ vértices del cubo puede terminar?",
+      "options": [
+        "$4$",
+        "$8$",
+        "$3$",
+        "$1$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1450,
+      "distractores": {
+        "$8$": "No ve que la paridad limita los vértices",
+        "$3$": "Olvida el vértice opuesto al de partida",
+        "$1$": "Cree que siempre vuelve al punto de partida"
+      },
+      "solucion": "Se pintan los vértices de dos colores de modo que cada arista une colores distintos: el de partida y los tres a dos aristas de él de un color, y los tres vecinos y el opuesto del otro. Cada arista cambia el color, y $2\\,027$ es impar, así que la hormiga termina en uno de los $4$ vértices del otro color. A cada uno de ellos puede llegar yendo y volviendo por una arista las veces que haga falta.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "Las cartas del $1$ al $9$ están en fila, en orden. Cada minuto se intercambian dos cartas vecinas, cualesquiera. ¿Puede estar la fila otra vez en orden después de $2\\,027$ minutos?",
+      "options": [
+        "No, nunca",
+        "Sí, si se escogen bien los intercambios",
+        "Solo si se cambia siempre el mismo par",
+        "Sí, siempre vuelve al orden"
+      ],
+      "correct_option": "No, nunca",
+      "difficulty": 1500,
+      "distractores": {
+        "Sí, si se escogen bien los intercambios": "No cuenta cuántos pares quedan desordenados",
+        "Solo si se cambia siempre el mismo par": "Cree que repetir un cambio lo deshace siempre",
+        "Sí, siempre vuelve al orden": "Confunde con un ciclo que se repite"
+      },
+      "solucion": "Se cuentan las parejas de cartas que están en orden equivocado, una mayor antes de una menor. Al principio hay $0$. Cada intercambio de dos vecinas cambia esa cantidad en exactamente $1$, así que cambia su paridad. Después de $2\\,027$ intercambios la cantidad es impar, y no puede ser $0$: la fila no está en orden.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "Un reloj digital marca de $00{:}00$ a $23{:}59$. ¿Cuántas veces al día muestra una hora que se lee igual de izquierda a derecha que de derecha a izquierda, como $12{:}21$?",
+      "options": [
+        "$16$",
+        "$24$",
+        "$15$",
+        "$10$"
+      ],
+      "correct_option": "$16$",
+      "difficulty": 1350,
+      "distractores": {
+        "$24$": "Cree que hay una por cada hora",
+        "$15$": "Olvida la hora $00{:}00$",
+        "$10$": "Cuenta solo de las 10 en adelante"
+      },
+      "solucion": "Si la hora es $ab{:}cd$, se necesita $c=b$ y $d=a$. Los minutos $ba$ deben ser menores que $60$, así que $b\\le5$. Las horas con segunda cifra hasta $5$ son $00$ a $05$, $10$ a $15$ y $20$ a $23$: son $6+6+4=16$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "Una barra de chocolate tiene $6\\times8$ cuadritos. Dos jugadores se turnan; en cada turno se toma un pedazo y se parte en dos por una de las líneas. Pierde quien no pueda partir. ¿Quién gana?",
+      "options": [
+        "El primero, juegue como juegue",
+        "El segundo, juegue como juegue",
+        "Depende de cómo corten",
+        "El que corte primero por la mitad"
+      ],
+      "correct_option": "El primero, juegue como juegue",
+      "difficulty": 1450,
+      "distractores": {
+        "El segundo, juegue como juegue": "Cuenta mal la paridad de los cortes",
+        "Depende de cómo corten": "No ve que el total de cortes es fijo",
+        "El que corte primero por la mitad": "Busca una jugada especial que no hace falta"
+      },
+      "solucion": "Cada corte aumenta en $1$ la cantidad de pedazos. Se empieza con $1$ pedazo y se termina con $48$ cuadritos, así que el juego dura siempre $47$ cortes. Como $47$ es impar, el último corte lo hace el primer jugador, sin importar cómo jueguen.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "¿De cuántas maneras se puede escribir $20$ como suma de números impares distintos, sin importar el orden?",
+      "options": [
+        "$7$",
+        "$5$",
+        "$10$",
+        "$6$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1400,
+      "distractores": {
+        "$5$": "Cuenta solo sumas de dos números",
+        "$10$": "Cuenta el orden de los sumandos",
+        "$6$": "Olvida la suma $1+3+7+9$"
+      },
+      "solucion": "Una suma de impares es par solo si tiene una cantidad par de sumandos. Con dos: $1+19$, $3+17$, $5+15$, $7+13$, $9+11$. Con cuatro, el mínimo es $1+3+5+7=16$, y para llegar a $20$ solo quedan $1+3+5+11$ y $1+3+7+9$. Con seis, el mínimo ya es $36$. En total hay $5+2=7$ maneras.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "orden y posición",
+      "content": "Ana es más alta que Bea pero más baja que Ceci. Dani es más bajo que Bea y Eva es más alta que Ceci. Si ordenamos a los cinco de mayor a menor estatura, ¿quién queda en el tercer lugar?",
+      "options": [
+        "Ana",
+        "Ceci",
+        "Bea",
+        "Eva"
+      ],
+      "correct_option": "Ana",
+      "difficulty": 1050,
+      "distractores": {
+        "Ceci": "Olvida poner a Eva arriba",
+        "Bea": "Empieza a contar desde el más bajo",
+        "Eva": "Lee el orden al revés"
+      },
+      "solucion": "Las comparaciones dan la cadena Eva, Ceci, Ana, Bea, Dani, de mayor a menor. En el tercer lugar está Ana.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "orden y posición",
+      "content": "En una carrera de cinco corredores, $A$, $B$, $C$, $D$ y $E$, no hubo empates. $C$ llegó antes que $A$; $B$ llegó justo después de $D$; $E$ llegó primero o último; $A$ no llegó último y $D$ llegó tercero. ¿Quién llegó segundo?",
+      "options": [
+        "$A$",
+        "$C$",
+        "$B$",
+        "$E$"
+      ],
+      "correct_option": "$A$",
+      "difficulty": 1300,
+      "distractores": {
+        "$C$": "Pone a C justo detrás de A",
+        "$B$": "Pone a B antes de D",
+        "$E$": "Supone que E llegó primero"
+      },
+      "solucion": "$D$ es tercero y $B$ cuarto. Si $E$ fuera primero, $C$ y $A$ ocuparían los puestos $2$ y $5$, y $A$ no puede ser último ni ir antes que $C$. Entonces $E$ es último, y $C$ y $A$ quedan primero y segundo, en ese orden: el orden es $C,A,D,B,E$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "orden y posición",
+      "content": "Hay $8$ cajas de pesos distintos y una balanza de dos platillos que en cada pesada compara dos cajas. ¿Cuál es el menor número de pesadas que garantiza encontrar la caja más pesada?",
+      "options": [
+        "$7$",
+        "$3$",
+        "$4$",
+        "$8$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1400,
+      "distractores": {
+        "$3$": "Cree que cada pesada descarta la mitad",
+        "$4$": "Hace solo dos rondas de eliminación",
+        "$8$": "Pesa cada caja una vez de más"
+      },
+      "solucion": "Al final, cada una de las otras $7$ cajas tiene que haber perdido en alguna pesada, porque si una nunca perdió podría ser la más pesada. Cada pesada tiene un solo perdedor, así que hacen falta al menos $7$. Con $7$ basta: se pesa la ganadora de cada pesada contra una caja nueva.",
+      "fuente": "propia"
+    }
+  ]
+}
