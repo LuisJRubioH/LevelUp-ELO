@@ -94,5 +94,5 @@ a 20 se pegaron en Codex y ya están entregados y en la app.
 |---|---|---|---|
 | 21 | [Correcciones del encargo 20: quitar la cruz roja y rehacer 8 imágenes flojas](ENCARGO_21_correcciones.md) | **entregado** el 2026-12-22: 15 imágenes (7 editadas, 8 rehechas), puestas en la app en el PR #305. Pedido por la dueña el 2026-12-21 | `check_encargo_21.py` |
 | 22 | [Banners ilustrados de los cursos de colegio y de concurso](ENCARGO_22_banners_de_cursos.md) | **entregado** el 2026-12-22: 13 banners, puestos en la app en el PR #309. Pedido por la dueña el 2026-12-22 | `check_encargo_22.py` |
-| 23 | [Banners ilustrados de los cursos de universidad y de concurso público](ENCARGO_23_banners_universidad.md) | **entregado** 2026-12-22: 7 de 7, revisados; en la app con el PR de los banners de universidad | `check_encargo_23.py` |
+| 23 | [Banners ilustrados de los cursos de universidad y de concurso público](ENCARGO_23_banners_universidad.md) | **entregado** 2026-12-22: 7 de 7, revisados y en la app como WebP | `check_encargo_23.py` |
 | 24 | [Fondos del mapa para los cursos que usan el fondo general](ENCARGO_24_fondos_mapa_cursos.md) | **siguiente**: 13 fondos (26 imágenes, oscuro y claro) en dos lotes, uno por curso. Rama de entrega `codex/encargo24-fondos` | `check_encargo_24.py` |
