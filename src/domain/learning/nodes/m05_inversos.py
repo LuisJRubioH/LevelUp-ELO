@@ -228,6 +228,8 @@ CONTENT = {
             ),
             "latex": r"8\times(-8)=1",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/03-prealg-n3-fabrica/m05-trampa-contrapeso.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"8\times(-8)=\underline{1}",
             "error_note": "8 × (−8) = −64, no 1. El opuesto cancela sumando, no multiplicando.",

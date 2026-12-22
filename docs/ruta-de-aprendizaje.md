@@ -139,7 +139,9 @@ Cada uno tiene su test en
   La trampa puede llevar `image` (ruta en `frontend/public/leccion/…`, WebP): la tarjeta la
   muestra cuadrada sobre el enunciado. Sin `image` no muestra nada en su lugar. Las 25 salas de
   Kemet y Bagdad la tienen desde el 2026-12-18 (encargo 14 del constructor, prompts en
-  `Implementacion/image-prompts/05-…` y `06-…`).
+  `Implementacion/image-prompts/05-…` y `06-…`). Las 27 de Preálgebra (Ágora, Ciudad, Fábrica y
+  Puerto) la tienen desde el 2026-12-20 (encargo 19, prompts en
+  `Implementacion/image-prompts/2026-12-19-trampas-prealgebra/`).
 - **Las preguntas de «Antes de entrar» de un portal** pueden llevar `image_slot: True` e
   `image` (WebP): la pregunta muestra el dibujo de la situación encima. Los portales de Kemet
   (`A00`) y Bagdad (`S00`) tienen sus tres desde el 2026-12-19 (encargo 18 del constructor).

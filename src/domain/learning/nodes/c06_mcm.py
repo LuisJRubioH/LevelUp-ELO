@@ -209,6 +209,8 @@ CONTENT = {
             ),
             "latex": r"\text{MCM}(4,6)=24",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/04-prealg-n4-puerto/c06-trampa-calendario.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"\text{M}\underline{\text{C}}\text{M}\ \text{sin la M de mínimo}",
             "error_note": "24 es común, sí — pero no es el MÍNIMO. El escribiente contestó a otra pregunta.",

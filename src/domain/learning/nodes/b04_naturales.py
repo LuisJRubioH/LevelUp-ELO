@@ -243,6 +243,8 @@ CONTENT = {
             ),
             "latex": r"0=\text{«nada»}",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/01-prealg-n1-agora/b04-trampa-censo.webp",
             # Deslizador de confianza ANTES de revelar (hipercorrección, Metcalfe 2017).
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"0\ \ \neq\ \ \underline{\text{casilla en blanco}}",

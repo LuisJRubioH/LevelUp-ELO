@@ -213,6 +213,8 @@ CONTENT = {
             ),
             "latex": r"36=4\times 9",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/04-prealg-n4-puerto/c04-trampa-fardos.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"36=\underline{4}\times\underline{9}",
             "error_note": "4 y 9 todavía se abren: no son madejas mínimas, son fardos medianos.",

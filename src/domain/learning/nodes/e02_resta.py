@@ -210,6 +210,8 @@ CONTENT = {
             ),
             "latex": r"7-12=12-7=5",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/02-prealg-n2-mercado/e02-trampa-cuenta.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"7-12\;\underline{=}\;12-7",
             "error_note": "Ese signo igual es el error: 7 − 12 y 12 − 7 no son la misma cuenta.",

@@ -206,6 +206,8 @@ CONTENT = {
             ),
             "latex": r"D(1)=\{1\}",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/04-prealg-n4-puerto/c03-trampa-uno.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"D(1)=\{1,\underline{1}\}",
             "error_note": "«1 y él mismo» son el MISMO número. No son dos divisores, es uno contado dos veces.",

@@ -212,6 +212,8 @@ CONTENT = {
             ),
             "latex": r"30-7-13=30-(7-13)",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/03-prealg-n3-fabrica/m02-trampa-parentesis.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"30-(7\;\underline{-}\;13)",
             "error_note": "Al meter el 13 dentro del paréntesis le cambió el signo sin darse cuenta: dejó de retirarse y pasó a sumarse.",

@@ -214,6 +214,8 @@ CONTENT = {
             ),
             "latex": r"60\times\dfrac{1}{2}=120",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/02-prealg-n2-mercado/e03-trampa-teselas.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"60\times\dfrac{1}{2}=\underline{120}",
             "error_note": "120 es 60 × 2, no 60 × 1/2. Usó el denominador como si fuera el multiplicador.",

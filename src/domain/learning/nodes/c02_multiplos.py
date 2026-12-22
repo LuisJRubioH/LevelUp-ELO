@@ -221,6 +221,8 @@ CONTENT = {
             ),
             "latex": r"M(10)=\{1,2,5,10\}",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/04-prealg-n4-puerto/c02-trampa-lista.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"M(10)=\{\underline{1,2,5},10\}",
             "error_note": "Esos son los DIVISORES de 10. Anotó la lista de al lado.",

@@ -209,6 +209,8 @@ CONTENT = {
             ),
             "latex": r"\text{MCD}(48,36)=48",
             "trap": True,
+            "image_slot": True,
+            "image": "/leccion/04-prealg-n4-puerto/c05-trampa-cofre.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"\text{M}\underline{\text{C}}\text{D}",
             "error_note": "Leyó «máximo divisor» y se saltó la C. El máximo se busca DENTRO de lo común, no entre los dos números.",
