@@ -415,7 +415,7 @@ export interface LessonDetail {
     gating?: { rule: string; cards_required?: number; machines_required?: number };
     // Textos del hub, parametrizados: sin estos el renderer cae al vocabulario
     // del puerto de la Polis, que es de donde salio.
-    image?: string;
+    image?: string | null; // null: el hub aún no tiene dibujo
     cards_hint?: string;
     cards_aria?: string;
     card_closed_hint?: string;

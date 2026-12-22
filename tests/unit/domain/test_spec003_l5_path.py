@@ -56,5 +56,5 @@ def test_the_catalogue_declares_the_old_special_cases_as_data():
         assert set(lessons[node_id]["gates"]) == set(prealgebra.N2_OPERATION_NODE_IDS)
     assert lessons[prealgebra.COMPLEX_NODE_ID]["requires_band"] == ["intermedio", "avanzado"]
     hubs = [n for n, lesson in lessons.items() if lesson["node_type"].startswith("level_hub")]
-    assert len(hubs) == 5
+    assert len(hubs) == 9
     assert all(lessons[n]["completion"] == "cards" for n in hubs)

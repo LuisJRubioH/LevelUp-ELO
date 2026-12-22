@@ -92,11 +92,18 @@ function LevelFourHub({ lesson, courseId, onBack, onFinish, finishing }: Props) 
         </header>
 
         <div className="level-presentation-media" role="img" aria-label="Imagen de KatIA aquí">
-          <img
-            src={content?.image ?? "/leccion/04-prealg-n4-puerto/c00-hub-puerto-v4.webp"}
-            alt=""
-            loading="lazy"
-          />
+          {/* `image: null` = el dibujo del hub aún no existe: se muestra el hueco, no el del Puerto. */}
+          {content?.image === null ? (
+            <div className="katia-story-placeholder">
+              <span>Imagen de KatIA aquí</span>
+            </div>
+          ) : (
+            <img
+              src={content?.image ?? "/leccion/04-prealg-n4-puerto/c00-hub-puerto-v4.webp"}
+              alt=""
+              loading="lazy"
+            />
+          )}
         </div>
 
         {content?.scene_text && <p className="n4-scene-text">{content.scene_text}</p>}

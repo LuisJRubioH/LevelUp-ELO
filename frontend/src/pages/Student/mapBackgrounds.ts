@@ -25,6 +25,10 @@ const LEVEL_BACKGROUNDS: [RegExp, string][] = [
   [/^ALG-(A00|N1)-/, "alg-n1"], // Kemet: el papiro de las cuatro casas y su nivel
   [/^ALG-(S00|N2)-/, "alg-n2"], // Bagdad: la Casa de la Sabiduría y su nivel
   [/^ALG-N3-/, "alg-n3"], // la caravana
+  [/^ALG-(X00|N4)-/, "alg-mexico"], // la ciudad de los dos calendarios
+  [/^ALG-(Q00|N5)-/, "alg-peru"], // la casa de los quipus
+  [/^ALG-(W00|N6)-/, "alg-islas"], // el puerto de las canoas
+  [/^ALG-(Z00|N7)-/, "alg-china"], // el pabellón de las varillas
 ];
 
 const LEVEL_COURSE = "algebra_basica";

@@ -76,7 +76,7 @@ celular, docentes desde el escritorio.
 - **Mapa de contenido** — camino en zigzag con los temas de la materia; estado
   derivado de `student_topic_elo` (completado ≥ 1250 / actual / disponible). Al
   entrar por un nodo, la práctica queda **filtrada a ese tema**.
-- **Ruta de lecciones guiadas** — 60 nodos narrados. Ver
+- **Ruta de lecciones guiadas** — 80 nodos narrados. Ver
   [§ La ruta de aprendizaje](#la-ruta-de-aprendizaje).
 - **Liga PvP en tiempo real** — duelo 1v1 por WebSocket: 10 preguntas, 180 s,
   carrera libre. El ELO se mueve **por el resultado de la partida** (K=24), como
@@ -124,7 +124,7 @@ src/                              ← núcleo compartido (V1 y V2)
 ├── domain/                       # lógica pura, sin dependencias externas
 │   ├── elo/                      # ELO, VectorRating, Glicko, ZDP
 │   ├── selector/                 # AdaptiveItemSelector (Fisher Information)
-│   ├── learning/                 # los 60 nodos de la ruta guiada
+│   ├── learning/                 # los 80 nodos de la ruta guiada
 │   └── katia/                    # mensajes predefinidos de KatIA
 ├── application/services/         # StudentService, TeacherService
 ├── infrastructure/               # SQLite + Postgres, Storage, clientes de IA
@@ -221,7 +221,7 @@ autocalibra con el uso.
 
 ## La ruta de aprendizaje
 
-60 nodos de lección guiada bajo el curso `algebra_basica`. **No mueven el ELO**:
+80 nodos de lección guiada bajo el curso `algebra_basica`. **No mueven el ELO**:
 son para construir el concepto, no para medirlo.
 
 | Mundo | Nodos | Escenario |
@@ -234,7 +234,7 @@ son para construir el concepto, no para medirlo.
 | ALG-N2 · Productos notables | 5 | La sala de los troqueles (Bagdad) |
 | ALG-N3 · Factorización | 5 | El almacén de la caravana (Bagdad) |
 
-**52 de los 60** usan la arquitectura de 11 bloques y se pintan con un renderer
+**68 de los 80** usan la arquitectura de 11 bloques y se pintan con un renderer
 genérico que no conoce ningún `node_id`. Añadir un nodo = escribir un módulo en
 `src/domain/learning/nodes/`, listarlo en `NODE_MODULES` y encadenarlo por
 `unlock_after`. No se toca el frontend.
@@ -428,7 +428,7 @@ exportaciones docentes y **nunca deben eliminarse**.
 | Documento | Qué cubre |
 |---|---|
 | [docs/README.md](docs/README.md) | Índice de toda la documentación |
-| [docs/ruta-de-aprendizaje.md](docs/ruta-de-aprendizaje.md) | Los 60 nodos, la arquitectura de 11 bloques, cómo añadir uno |
+| [docs/ruta-de-aprendizaje.md](docs/ruta-de-aprendizaje.md) | Los 80 nodos, la arquitectura de 11 bloques, cómo añadir uno |
 | [docs/guia-estudiante.md](docs/guia-estudiante.md) | Guía de uso para estudiantes |
 | [docs/guia-docente.md](docs/guia-docente.md) | Guía de uso para docentes |
 | [CLAUDE.md](CLAUDE.md) | Reglas de trabajo en el repo (R1–R14, V2-R1–R18) |
