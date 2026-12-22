@@ -1,0 +1,562 @@
+{
+ "items": [
+  {
+   "grade": 10,
+   "nivel": "N2",
+   "topic": "Funciones trigonométricas",
+   "subtopic": "gráficas y transformaciones",
+   "content": "¿Cuál es el menor valor positivo de $x$ para el que $y=\\operatorname{sen}(6\\pi x)$ toma su valor máximo?",
+   "options": [
+    "$\\frac{1}{6}$",
+    "$\\frac{1}{12}$",
+    "$\\frac{1}{3}$",
+    "$\\frac{1}{2}$"
+   ],
+   "correct_option": "$\\frac{1}{12}$",
+   "difficulty": 900,
+   "demanda": "rutina",
+   "solucion": "El seno vale 1 cuando su argumento es $\\pi/2$: $6\\pi x=\\pi/2$, así que $x=1/12$.",
+   "fuente": "adaptada de examen de Matemáticas Básicas UNAL (datos y redacción cambiados)"
+  },
+  {
+   "grade": 10,
+   "nivel": "N2",
+   "topic": "Funciones trigonométricas",
+   "subtopic": "círculo unitario y signos",
+   "content": "Si $\\operatorname{sen} y=\\frac{2}{7}$ y $\\tan y<0$, ¿cuánto vale $\\cos y$?",
+   "options": [
+    "$\\frac{5}{7}$",
+    "$-\\frac{5}{7}$",
+    "$-\\frac{3\\sqrt{5}}{7}$",
+    "$\\frac{3\\sqrt{5}}{7}$"
+   ],
+   "correct_option": "$-\\frac{3\\sqrt{5}}{7}$",
+   "difficulty": 950,
+   "demanda": "rutina",
+   "solucion": "Seno positivo y tangente negativa: $y$ está en el segundo cuadrante, donde el coseno es negativo. $\\cos y=-\\sqrt{1-4/49}=-\\sqrt{45}/7=-3\\sqrt5/7$.",
+   "fuente": "adaptada de examen de Matemáticas Básicas UNAL (datos y redacción cambiados)"
+  },
+  {
+   "grade": 10,
+   "nivel": "N3",
+   "topic": "Identidades y ecuaciones trigonométricas",
+   "subtopic": "identidades fundamentales",
+   "content": "Si $(\\operatorname{sen}\\theta+\\cos\\theta)^2=\\frac{3}{2}$, ¿cuánto vale $\\operatorname{sen}\\theta\\cos\\theta$?",
+   "options": [
+    "$0$",
+    "$\\frac{1}{4}$",
+    "$\\frac{3}{4}$",
+    "$\\frac{1}{2}$"
+   ],
+   "correct_option": "$\\frac{1}{4}$",
+   "difficulty": 950,
+   "demanda": "rutina",
+   "solucion": "$(\\operatorname{sen}\\theta+\\cos\\theta)^2=1+2\\operatorname{sen}\\theta\\cos\\theta=\\frac32$, así que $\\operatorname{sen}\\theta\\cos\\theta=\\frac14$.",
+   "fuente": "adaptada de examen de Matemáticas Básicas UNAL (datos y redacción cambiados)"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Ángulos y su medida",
+   "subtopic": "grados y radianes",
+   "content": "Un radián, expresado en grados, es igual a",
+   "options": [
+    "$\\frac{180^\\circ}{\\pi}$",
+    "$\\frac{360^\\circ}{\\pi}$",
+    "$\\frac{90^\\circ}{\\pi}$",
+    "$\\frac{\\pi}{180}$ de grado"
+   ],
+   "correct_option": "$\\frac{180^\\circ}{\\pi}$",
+   "difficulty": 750,
+   "demanda": "rutina",
+   "solucion": "Como $\\pi$ rad $=180^\\circ$, un radián mide $180^\\circ/\\pi\\approx57{,}3^\\circ$.",
+   "fuente": "adaptada de examen de Matemáticas Básicas UNAL (datos y redacción cambiados)"
+  },
+  {
+   "grade": 10,
+   "nivel": "N3",
+   "topic": "Identidades y ecuaciones trigonométricas",
+   "subtopic": "identidades fundamentales",
+   "content": "¿Cuál de estas relaciones entre secante y tangente es correcta para todo $\\alpha$ donde ambas están definidas?",
+   "options": [
+    "$\\sec^2\\alpha=\\tan^2\\alpha-1$",
+    "$\\tan^2\\alpha=\\sec^2\\alpha+1$",
+    "$\\sec^2\\alpha+\\tan^2\\alpha=1$",
+    "$\\tan^2\\alpha=\\sec^2\\alpha-1$"
+   ],
+   "correct_option": "$\\tan^2\\alpha=\\sec^2\\alpha-1$",
+   "difficulty": 800,
+   "demanda": "rutina",
+   "solucion": "Dividiendo $\\operatorname{sen}^2\\alpha+\\cos^2\\alpha=1$ entre $\\cos^2\\alpha$ queda $\\tan^2\\alpha+1=\\sec^2\\alpha$.",
+   "fuente": "adaptada de examen de Matemáticas Básicas UNAL (datos y redacción cambiados)"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Triángulos oblicuángulos",
+   "subtopic": "área de un triángulo",
+   "content": "Un lote triangular tiene dos lados de $6$ m y $10$ m que forman un ángulo de $30^\\circ$. ¿Cuál es su área?",
+   "options": [
+    "$30\\ \\text{m}^2$",
+    "$15\\sqrt{3}\\ \\text{m}^2$",
+    "$60\\ \\text{m}^2$",
+    "$15\\ \\text{m}^2$"
+   ],
+   "correct_option": "$15\\ \\text{m}^2$",
+   "difficulty": 850,
+   "demanda": "modelacion",
+   "solucion": "Área $=\\frac12\\cdot6\\cdot10\\cdot\\operatorname{sen}30^\\circ=15$ m².",
+   "fuente": "adaptada de simulacro de Matemáticas (datos y redacción cambiados)"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Triángulo rectángulo",
+   "subtopic": "razones trigonométricas",
+   "content": "En un triángulo equilátero de lado $6$ se traza una altura. Usando uno de los triángulos rectángulos que se forman, ¿cuánto vale $\\cot 60^\\circ$?",
+   "options": [
+    "$\\frac{\\sqrt{3}}{3}$",
+    "$\\sqrt{3}$",
+    "$\\frac{1}{2}$",
+    "$\\frac{3\\sqrt{3}}{2}$"
+   ],
+   "correct_option": "$\\frac{\\sqrt{3}}{3}$",
+   "difficulty": 900,
+   "demanda": "interpretacion",
+   "solucion": "La altura mide $3\\sqrt3$ y el cateto adyacente al ángulo de $60^\\circ$ mide $3$: $\\cot60^\\circ=3/(3\\sqrt3)=\\sqrt3/3$.",
+   "fuente": "adaptada de simulacro de Matemáticas (datos y redacción cambiados)"
+  },
+  {
+   "grade": 10,
+   "nivel": "N3",
+   "topic": "Identidades y ecuaciones trigonométricas",
+   "subtopic": "ecuaciones trigonométricas",
+   "content": "¿Para qué valores de $x$ en el intervalo $[0,2\\pi]$ se cumple $\\operatorname{sen}x=\\cos x$?",
+   "options": [
+    "$\\frac{\\pi}{2}$ y $\\frac{3\\pi}{2}$",
+    "$\\frac{\\pi}{4}$ y $\\frac{5\\pi}{4}$",
+    "$\\frac{\\pi}{4}$ y $\\frac{3\\pi}{4}$",
+    "$\\frac{3\\pi}{4}$ y $\\frac{7\\pi}{4}$"
+   ],
+   "correct_option": "$\\frac{\\pi}{4}$ y $\\frac{5\\pi}{4}$",
+   "difficulty": 950,
+   "demanda": "rutina",
+   "solucion": "$\\tan x=1$ en el primer y el tercer cuadrante: $x=\\pi/4$ y $x=5\\pi/4$.",
+   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)"
+  },
+  {
+   "grade": 10,
+   "nivel": "N3",
+   "topic": "Identidades y ecuaciones trigonométricas",
+   "subtopic": "reducción al primer cuadrante",
+   "content": "Si $\\cos\\left(\\frac{\\pi}{2}-\\theta\\right)=\\frac{3}{5}$ y $0<\\theta<\\frac{\\pi}{2}$, ¿cuánto vale $\\cos\\theta$?",
+   "options": [
+    "$\\frac{3}{5}$",
+    "$\\frac{4}{5}$",
+    "$\\frac{5}{3}$",
+    "$-\\frac{4}{5}$"
+   ],
+   "correct_option": "$\\frac{4}{5}$",
+   "difficulty": 950,
+   "demanda": "rutina",
+   "solucion": "$\\cos(\\pi/2-\\theta)=\\operatorname{sen}\\theta=3/5$; en el primer cuadrante $\\cos\\theta=\\sqrt{1-9/25}=4/5$.",
+   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)"
+  },
+  {
+   "grade": 10,
+   "nivel": "N3",
+   "topic": "Identidades y ecuaciones trigonométricas",
+   "subtopic": "identidades fundamentales",
+   "content": "Para todo $x$ con $\\cos x>0$, la expresión $\\sec x+\\cos x$ es",
+   "options": [
+    "menor que $1$",
+    "mayor o igual que $2$",
+    "menor o igual que $2$",
+    "siempre igual a $1$"
+   ],
+   "correct_option": "mayor o igual que $2$",
+   "difficulty": 1100,
+   "demanda": "argumentacion",
+   "solucion": "Con $c=\\cos x>0$: $\\frac1c+c-2=\\frac{(c-1)^2}{c}\\ge0$, así que $\\sec x+\\cos x\\ge2$, con igualdad cuando $\\cos x=1$.",
+   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)"
+  },
+  {
+   "grade": 10,
+   "nivel": "N3",
+   "topic": "Identidades y ecuaciones trigonométricas",
+   "subtopic": "ecuaciones trigonométricas",
+   "content": "Sea $f(x)=\\operatorname{sen}x+\\operatorname{sen}2x$. ¿Cuántos ceros tiene $f$ en el intervalo $[0,2\\pi]$?",
+   "options": [
+    "$3$",
+    "$5$",
+    "$6$",
+    "$4$"
+   ],
+   "correct_option": "$5$",
+   "difficulty": 1150,
+   "demanda": "rutina",
+   "solucion": "$f(x)=\\operatorname{sen}x\\,(1+2\\cos x)$. $\\operatorname{sen}x=0$ da $0,\\pi,2\\pi$ y $\\cos x=-\\frac12$ da $\\frac{2\\pi}{3},\\frac{4\\pi}{3}$: cinco ceros.",
+   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)"
+  },
+  {
+   "grade": 10,
+   "nivel": "N3",
+   "topic": "Identidades y ecuaciones trigonométricas",
+   "subtopic": "ángulo doble y medio",
+   "content": "Si $\\operatorname{sen}\\beta=-\\frac{3}{5}$ y $\\pi<\\beta<\\frac{3\\pi}{2}$, ¿cuál afirmación es verdadera?",
+   "options": [
+    "$\\operatorname{sen}\\frac{\\beta}{2}$ es positivo",
+    "$\\operatorname{sen}2\\beta$ es negativo",
+    "$\\cos2\\beta$ es negativo",
+    "$\\cos\\frac{\\beta}{2}$ es positivo"
+   ],
+   "correct_option": "$\\operatorname{sen}\\frac{\\beta}{2}$ es positivo",
+   "difficulty": 1150,
+   "demanda": "argumentacion",
+   "solucion": "$\\beta/2$ está entre $\\pi/2$ y $3\\pi/4$: seno positivo y coseno negativo. Con $\\cos\\beta=-\\frac45$: $\\operatorname{sen}2\\beta=\\frac{24}{25}>0$ y $\\cos2\\beta=1-2\\cdot\\frac{9}{25}=\\frac{7}{25}>0$.",
+   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)"
+  },
+  {
+   "grade": 10,
+   "nivel": "N3",
+   "topic": "Identidades y ecuaciones trigonométricas",
+   "subtopic": "suma y diferencia de ángulos",
+   "content": "Una rampa sube $6$ m en una base horizontal de $18$ m y forma con el suelo un ángulo $\\alpha$. Se quiere que suba $9$ m con la misma base, aumentando el ángulo en $\\theta$. ¿Cuánto vale $\\tan\\theta$?",
+   "options": [
+    "$\\frac{1}{2}$",
+    "$\\frac{5}{6}$",
+    "$\\frac{1}{6}$",
+    "$\\frac{1}{7}$"
+   ],
+   "correct_option": "$\\frac{1}{7}$",
+   "difficulty": 1150,
+   "demanda": "modelacion",
+   "solucion": "$\\tan\\alpha=\\frac{6}{18}=\\frac13$ y $\\tan(\\alpha+\\theta)=\\frac{9}{18}=\\frac12$. Entonces $\\tan\\theta=\\frac{1/2-1/3}{1+1/6}=\\frac17$.",
+   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)"
+  },
+  {
+   "grade": 10,
+   "nivel": "N2",
+   "topic": "Funciones trigonométricas",
+   "subtopic": "círculo unitario y signos",
+   "content": "Si un ángulo $\\alpha$ mide $2$ radianes, entonces",
+   "options": [
+    "$\\operatorname{sen}\\alpha$ es negativo y $\\cos\\alpha$ es positivo",
+    "$\\operatorname{sen}\\alpha$ es positivo y $\\cos\\alpha$ es negativo",
+    "$\\operatorname{sen}\\alpha$ y $\\cos\\alpha$ son negativos",
+    "$\\operatorname{sen}\\alpha$ y $\\cos\\alpha$ son positivos"
+   ],
+   "correct_option": "$\\operatorname{sen}\\alpha$ es positivo y $\\cos\\alpha$ es negativo",
+   "difficulty": 900,
+   "demanda": "interpretacion",
+   "solucion": "$\\pi/2\\approx1{,}57<2<\\pi\\approx3{,}14$: el ángulo está en el segundo cuadrante.",
+   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)"
+  },
+  {
+   "grade": 10,
+   "nivel": "N2",
+   "topic": "Funciones trigonométricas",
+   "subtopic": "gráficas y transformaciones",
+   "content": "¿Cuál es el período de $y=2\\cos\\frac{x}{3}+\\operatorname{sen}2x$?",
+   "options": [
+    "$6\\pi$",
+    "$\\pi$",
+    "$3\\pi$",
+    "$2\\pi$"
+   ],
+   "correct_option": "$6\\pi$",
+   "difficulty": 1100,
+   "demanda": "rutina",
+   "solucion": "Los períodos son $6\\pi$ y $\\pi$; el período de la suma es el menor múltiplo común, $6\\pi$.",
+   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)"
+  },
+  {
+   "grade": 10,
+   "nivel": "N2",
+   "topic": "Funciones trigonométricas",
+   "subtopic": "círculo unitario y signos",
+   "content": "Sean $a$ y $b$ números con $b>0$ y $a<0$. Si $0\\le\\theta\\le2\\pi$, $\\cos\\theta=\\frac{a}{b}$ y $\\operatorname{sen}\\theta=-\\frac{\\sqrt{b^2-a^2}}{b}$, ¿dónde está $\\theta$?",
+   "options": [
+    "$\\frac{\\pi}{2}\\le\\theta\\le\\pi$",
+    "$0\\le\\theta\\le\\frac{\\pi}{2}$",
+    "$\\pi\\le\\theta\\le\\frac{3\\pi}{2}$",
+    "$\\frac{3\\pi}{2}\\le\\theta\\le2\\pi$"
+   ],
+   "correct_option": "$\\pi\\le\\theta\\le\\frac{3\\pi}{2}$",
+   "difficulty": 1150,
+   "demanda": "argumentacion",
+   "solucion": "El coseno es negativo ($a<0$) y el seno es negativo o cero: tercer cuadrante.",
+   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)"
+  },
+  {
+   "grade": 10,
+   "nivel": "N2",
+   "topic": "Funciones trigonométricas",
+   "subtopic": "gráficas y transformaciones",
+   "content": "Suponga que $x,y\\in\\left(-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right)$. De las afirmaciones: 1. si $\\operatorname{sen}x=\\operatorname{sen}y$ entonces $x=y$; 2. si $\\cos x=\\cos y$ entonces $x=y$; 3. si $x<y$ entonces $\\operatorname{sen}x<\\operatorname{sen}y$; 4. si $x<y$ entonces $\\cos x<\\cos y$, son verdaderas",
+   "options": [
+    "2 y 4",
+    "1 y 2",
+    "1 y 3",
+    "3 y 4"
+   ],
+   "correct_option": "1 y 3",
+   "difficulty": 1200,
+   "demanda": "argumentacion",
+   "solucion": "En ese intervalo el seno es creciente (1 y 3 son ciertas). El coseno es par: $\\cos(-0{,}5)=\\cos0{,}5$ (2 falla) y crece y luego decrece (4 falla).",
+   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)"
+  },
+  {
+   "grade": 10,
+   "nivel": "N3",
+   "topic": "Identidades y ecuaciones trigonométricas",
+   "subtopic": "reducción al primer cuadrante",
+   "content": "¿Cuál igualdad se cumple para todo ángulo $\\alpha$?",
+   "options": [
+    "$\\cos(\\alpha+180^\\circ)=\\cos\\alpha$",
+    "$\\operatorname{sen}(\\alpha+90^\\circ)=\\cos\\alpha$",
+    "$\\cos(\\alpha+90^\\circ)=\\operatorname{sen}\\alpha$",
+    "$\\operatorname{sen}(\\alpha-90^\\circ)=\\cos\\alpha$"
+   ],
+   "correct_option": "$\\operatorname{sen}(\\alpha+90^\\circ)=\\cos\\alpha$",
+   "difficulty": 950,
+   "demanda": "rutina",
+   "solucion": "$\\operatorname{sen}(\\alpha+90^\\circ)=\\operatorname{sen}\\alpha\\cos90^\\circ+\\cos\\alpha\\operatorname{sen}90^\\circ=\\cos\\alpha$. Las otras valen $-\\operatorname{sen}\\alpha$, $-\\cos\\alpha$ y $-\\cos\\alpha$.",
+   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)"
+  },
+  {
+   "grade": 10,
+   "nivel": "N2",
+   "topic": "Funciones trigonométricas",
+   "subtopic": "modelación de fenómenos periódicos",
+   "content": "Con velocidad inicial y gravedad fijas, el alcance horizontal de un balón lanzado con ángulo $\\theta$ es $D(\\theta)=\\frac{v_0^2}{g}\\operatorname{sen}2\\theta$. Como función de $\\theta$, $D$ es una función",
+   "options": [
+    "periódica",
+    "lineal",
+    "constante",
+    "cuadrática"
+   ],
+   "correct_option": "periódica",
+   "difficulty": 850,
+   "demanda": "interpretacion",
+   "solucion": "$D$ es un múltiplo constante de $\\operatorname{sen}2\\theta$, que se repite cada $180^\\circ$.",
+   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)"
+  },
+  {
+   "grade": 10,
+   "nivel": "N2",
+   "topic": "Funciones trigonométricas",
+   "subtopic": "modelación de fenómenos periódicos",
+   "content": "El alcance de un balón lanzado con ángulo $\\theta$ es $D(\\theta)=\\frac{v_0^2}{g}\\operatorname{sen}2\\theta$. Con $0^\\circ<\\theta\\le45^\\circ$, ¿con qué ángulo el alcance es la mitad del alcance máximo?",
+   "options": [
+    "$45^\\circ$",
+    "$15^\\circ$",
+    "$30^\\circ$",
+    "$22{,}5^\\circ$"
+   ],
+   "correct_option": "$15^\\circ$",
+   "difficulty": 1050,
+   "demanda": "modelacion",
+   "solucion": "El máximo es $v_0^2/g$ (con $\\operatorname{sen}2\\theta=1$). La mitad pide $\\operatorname{sen}2\\theta=\\frac12$: $2\\theta=30^\\circ$, $\\theta=15^\\circ$.",
+   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)"
+  },
+  {
+   "grade": 10,
+   "nivel": "N2",
+   "topic": "Funciones trigonométricas",
+   "subtopic": "modelación de fenómenos periódicos",
+   "content": "El alcance de un balón es $D=\\frac{v_0^2}{g}\\operatorname{sen}2\\theta$, con $g=9{,}8\\ \\text{m/s}^2$. Si $\\theta=30^\\circ$ y $v_0=20$ m/s, el alcance en metros está entre",
+   "options": [
+    "$30$ y $35$",
+    "$20$ y $25$",
+    "$40$ y $45$",
+    "$35$ y $40$"
+   ],
+   "correct_option": "$35$ y $40$",
+   "difficulty": 1000,
+   "demanda": "modelacion",
+   "solucion": "$D=\\frac{400}{9{,}8}\\operatorname{sen}60^\\circ\\approx40{,}8\\cdot0{,}866\\approx35{,}3$ m.",
+   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)"
+  },
+  {
+   "grade": 10,
+   "nivel": "N3",
+   "topic": "Identidades y ecuaciones trigonométricas",
+   "subtopic": "suma y diferencia de ángulos",
+   "content": "Si $\\alpha$ y $\\beta$ son los ángulos agudos de un triángulo rectángulo, de las afirmaciones: 1. $\\cos(\\alpha+\\beta)=0$; 2. $\\operatorname{sen}(\\alpha+\\beta)=0$; 3. $\\cot(\\alpha+\\beta)=0$; 4. $\\sec(\\alpha+\\beta)=1$, son verdaderas",
+   "options": [
+    "3 y 4",
+    "1 y 3",
+    "1 y 2",
+    "2 y 4"
+   ],
+   "correct_option": "1 y 3",
+   "difficulty": 1050,
+   "demanda": "argumentacion",
+   "solucion": "$\\alpha+\\beta=90^\\circ$: $\\cos90^\\circ=0$, $\\operatorname{sen}90^\\circ=1$, $\\cot90^\\circ=0$ y $\\sec90^\\circ$ no está definida.",
+   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)"
+  },
+  {
+   "grade": 10,
+   "nivel": "N2",
+   "topic": "Funciones trigonométricas",
+   "subtopic": "círculo unitario y signos",
+   "content": "Si $\\alpha$ es un ángulo del tercer cuadrante cuyo lado final está sobre la recta $y=3x$, entonces $\\operatorname{sen}\\alpha$, $\\cos\\alpha$ y $\\tan\\alpha$ son, respectivamente,",
+   "options": [
+    "$-\\frac{3\\sqrt{10}}{10}$; $-\\frac{\\sqrt{10}}{10}$; $\\frac{1}{3}$",
+    "$-\\frac{\\sqrt{10}}{10}$; $-\\frac{3\\sqrt{10}}{10}$; $3$",
+    "$-\\frac{3\\sqrt{10}}{10}$; $-\\frac{\\sqrt{10}}{10}$; $3$",
+    "$\\frac{3\\sqrt{10}}{10}$; $\\frac{\\sqrt{10}}{10}$; $3$"
+   ],
+   "correct_option": "$-\\frac{3\\sqrt{10}}{10}$; $-\\frac{\\sqrt{10}}{10}$; $3$",
+   "difficulty": 1150,
+   "demanda": "rutina",
+   "solucion": "Tome el punto $(-1,-3)$ de la recta, con $r=\\sqrt{10}$: $\\operatorname{sen}\\alpha=-3/\\sqrt{10}$, $\\cos\\alpha=-1/\\sqrt{10}$, $\\tan\\alpha=3$.",
+   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)"
+  },
+  {
+   "grade": 10,
+   "nivel": "N3",
+   "topic": "Identidades y ecuaciones trigonométricas",
+   "subtopic": "suma y diferencia de ángulos",
+   "content": "Si $a$ y $b$ son ángulos agudos con $\\operatorname{sen}a=\\frac{8}{17}$ y $\\cos b=\\frac{3}{5}$, ¿cuánto vale $\\operatorname{sen}(a+b)$?",
+   "options": [
+    "$\\frac{36}{85}$",
+    "$\\frac{13}{85}$",
+    "$\\frac{84}{85}$",
+    "$-\\frac{36}{85}$"
+   ],
+   "correct_option": "$\\frac{84}{85}$",
+   "difficulty": 1050,
+   "demanda": "rutina",
+   "solucion": "$\\cos a=\\frac{15}{17}$ y $\\operatorname{sen}b=\\frac45$: $\\operatorname{sen}(a+b)=\\frac{8}{17}\\cdot\\frac35+\\frac{15}{17}\\cdot\\frac45=\\frac{24+60}{85}=\\frac{84}{85}$.",
+   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)"
+  },
+  {
+   "grade": 10,
+   "nivel": "N2",
+   "topic": "Funciones trigonométricas",
+   "subtopic": "gráficas y transformaciones",
+   "content": "Sea $h(x)=\\operatorname{sen}x+1$ si $x\\ge0$ y $h(x)=1$ si $x<0$. ¿Cuál es el conjunto de valores que toma $h$ en el intervalo $(-2\\pi,2\\pi)$?",
+   "options": [
+    "$[0,2]$",
+    "$\\{1\\}$",
+    "$[1,2]$",
+    "$[-1,1]$"
+   ],
+   "correct_option": "$[0,2]$",
+   "difficulty": 1100,
+   "demanda": "interpretacion",
+   "solucion": "Para $x<0$ vale 1; para $0\\le x<2\\pi$, $\\operatorname{sen}x+1$ recorre todos los valores de $0$ a $2$.",
+   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)"
+  },
+  {
+   "grade": 10,
+   "nivel": "N2",
+   "topic": "Funciones trigonométricas",
+   "subtopic": "modelación de fenómenos periódicos",
+   "content": "Cuando la luz pasa del aire al agua se cumple $\\operatorname{sen}a=1{,}33\\,\\operatorname{sen}b$, donde $a$ es el ángulo de incidencia y $b$ el de refracción. Si $a=30^\\circ$, el ángulo $b$ está entre",
+   "options": [
+    "$20^\\circ$ y $25^\\circ$",
+    "$30^\\circ$ y $35^\\circ$",
+    "$25^\\circ$ y $30^\\circ$",
+    "$15^\\circ$ y $20^\\circ$"
+   ],
+   "correct_option": "$20^\\circ$ y $25^\\circ$",
+   "difficulty": 1050,
+   "demanda": "modelacion",
+   "solucion": "$\\operatorname{sen}b=0{,}5/1{,}33\\approx0{,}376$, y $\\operatorname{sen}20^\\circ\\approx0{,}342<0{,}376<\\operatorname{sen}25^\\circ\\approx0{,}423$.",
+   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)"
+  },
+  {
+   "grade": 10,
+   "nivel": "N2",
+   "topic": "Funciones trigonométricas",
+   "subtopic": "modelación de fenómenos periódicos",
+   "content": "Según la ley de la refracción, $\\frac{\\operatorname{sen}a}{\\operatorname{sen}b}$ es la misma constante para todo rayo que pasa entre dos medios dados ($a$: ángulo de incidencia; $b$: de refracción). Si dos rayos inciden con ángulos $a$ y $a_1$ y se refractan con $b$ y $b_1$, es correcto afirmar que",
+   "options": [
+    "$\\operatorname{sen}a\\cdot\\operatorname{sen}a_1=\\operatorname{sen}b\\cdot\\operatorname{sen}b_1$",
+    "$\\frac{a}{a_1}=\\frac{b}{b_1}$",
+    "$\\frac{\\operatorname{sen}a}{\\operatorname{sen}a_1}=\\frac{\\operatorname{sen}b}{\\operatorname{sen}b_1}$",
+    "$\\frac{\\operatorname{sen}a}{\\cos a_1}=\\frac{\\operatorname{sen}b}{\\cos b_1}$"
+   ],
+   "correct_option": "$\\frac{\\operatorname{sen}a}{\\operatorname{sen}a_1}=\\frac{\\operatorname{sen}b}{\\operatorname{sen}b_1}$",
+   "difficulty": 1100,
+   "demanda": "argumentacion",
+   "solucion": "De $\\frac{\\operatorname{sen}a}{\\operatorname{sen}b}=\\frac{\\operatorname{sen}a_1}{\\operatorname{sen}b_1}$ se sigue, intercambiando medios, $\\frac{\\operatorname{sen}a}{\\operatorname{sen}a_1}=\\frac{\\operatorname{sen}b}{\\operatorname{sen}b_1}$. Los ángulos mismos no son proporcionales.",
+   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)"
+  },
+  {
+   "grade": 10,
+   "nivel": "N3",
+   "topic": "Identidades y ecuaciones trigonométricas",
+   "subtopic": "suma y diferencia de ángulos",
+   "content": "La expresión $\\frac{\\operatorname{sen}(\\alpha+\\beta)}{\\cos\\alpha\\cos\\beta}$ es igual a",
+   "options": [
+    "$\\tan\\alpha\\tan\\beta$",
+    "$1+\\tan\\alpha\\tan\\beta$",
+    "$1-\\tan\\alpha\\tan\\beta$",
+    "$\\tan\\alpha+\\tan\\beta$"
+   ],
+   "correct_option": "$\\tan\\alpha+\\tan\\beta$",
+   "difficulty": 1000,
+   "demanda": "rutina",
+   "solucion": "$\\frac{\\operatorname{sen}\\alpha\\cos\\beta+\\cos\\alpha\\operatorname{sen}\\beta}{\\cos\\alpha\\cos\\beta}=\\tan\\alpha+\\tan\\beta$.",
+   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)"
+  },
+  {
+   "grade": 10,
+   "nivel": "N2",
+   "topic": "Funciones trigonométricas",
+   "subtopic": "modelación de fenómenos periódicos",
+   "content": "Una población de conejos sigue ciclos de 8 años y se modela con $N(t)=600\\cos\\left(\\frac{\\pi t}{4}\\right)+2500$, con $t$ en años. Afirmaciones: (1) nunca habrá más de $3100$ conejos; (2) el menor número posible de conejos es $2000$. Se puede asegurar que",
+   "options": [
+    "(1) es verdadera y (2) es falsa",
+    "(1) es falsa y (2) es verdadera",
+    "(1) y (2) son verdaderas",
+    "(1) y (2) son falsas"
+   ],
+   "correct_option": "(1) es verdadera y (2) es falsa",
+   "difficulty": 1000,
+   "demanda": "interpretacion",
+   "solucion": "El coseno va de $-1$ a $1$: $N$ va de $1900$ a $3100$. (1) es cierta y el mínimo es $1900$, no $2000$.",
+   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)"
+  },
+  {
+   "grade": 10,
+   "nivel": "N1",
+   "topic": "Triángulos oblicuángulos",
+   "subtopic": "ley del coseno",
+   "content": "En el triángulo $ABC$, $AB=7$ cm, $AC=4$ cm y el ángulo $BAC$ mide $\\frac{\\pi}{3}$ radianes. Entonces $BC$ mide entre",
+   "options": [
+    "$5$ y $6$ cm",
+    "$7$ y $8$ cm",
+    "$4$ y $5$ cm",
+    "$6$ y $7$ cm"
+   ],
+   "correct_option": "$6$ y $7$ cm",
+   "difficulty": 1000,
+   "demanda": "rutina",
+   "solucion": "$BC^2=49+16-2\\cdot7\\cdot4\\cos\\frac{\\pi}{3}=37$, y $6<\\sqrt{37}<7$.",
+   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)"
+  },
+  {
+   "grade": 10,
+   "nivel": "N2",
+   "topic": "Funciones trigonométricas",
+   "subtopic": "gráficas y transformaciones",
+   "content": "¿En cuál intervalo es creciente la función $f(t)=\\cos t$?",
+   "options": [
+    "$(\\pi,2\\pi)$",
+    "$(0,\\pi)$",
+    "$\\left(-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right)$",
+    "$\\left(\\frac{\\pi}{2},\\frac{3\\pi}{2}\\right)$"
+   ],
+   "correct_option": "$(\\pi,2\\pi)$",
+   "difficulty": 900,
+   "demanda": "interpretacion",
+   "solucion": "El coseno baja de $1$ a $-1$ entre $0$ y $\\pi$, y sube de $-1$ a $1$ entre $\\pi$ y $2\\pi$.",
+   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)"
+  }
+ ]
+}
