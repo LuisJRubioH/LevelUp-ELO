@@ -1,0 +1,79 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Álgebra y cálculo",
+      "subtopic": "propiedades de las operaciones y notación científica",
+      "content": "Un pequeño conjunto cerrado tiene cinco casas formando un pentágono, como se ve en la figura; las casas están representadas por círculos. En el conjunto viven los señores Gómez, Hernández, López, Pérez y Vélez. Todas las casas del conjunto tienen una cantidad diferente de pisos. El señor Pérez lamenta que su casa sea considerada, según la ley, un edificio por tener cinco pisos, aunque también se alegra de tener la casa más alta del conjunto y no estar «a la sombra de los demás». ¿Cuál es el total de pisos construidos en el conjunto?",
+      "options": [
+        "9",
+        "15",
+        "20",
+        "25"
+      ],
+      "correct_option": "15",
+      "difficulty": 1100,
+      "image": "epa11_01.png",
+      "competencia": "argumentacion",
+      "contexto": "comunitario",
+      "generico": true,
+      "fuente": "Icfes, Evaluar para Avanzar 2023, Matemáticas 11.°, cuadernillo 1, pregunta 1"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y cálculo",
+      "subtopic": "relaciones lineales y razones de cambio",
+      "content": "El dueño de un parque recreativo planea construir tres piscinas y decorar sus bordes con baldosas blancas y azules, tal como se muestra en las figuras 1, 2 y 3. Según la observación de las figuras, puede afirmarse correctamente que el número de baldosas",
+      "options": [
+        "Azules se incrementa en seis de una piscina a la del siguiente tamaño.",
+        "Blancas aumenta en ocho a medida que crece el tamaño de las piscinas.",
+        "Azules es el doble de la cantidad de baldosas blancas en cada piscina.",
+        "Blancas es la tercera parte de la cantidad de las baldosas azules."
+      ],
+      "correct_option": "Azules se incrementa en seis de una piscina a la del siguiente tamaño.",
+      "difficulty": 1200,
+      "image": "epa11_07.png",
+      "competencia": "interpretacion",
+      "contexto": "laboral",
+      "generico": true,
+      "fuente": "Icfes, Evaluar para Avanzar 2023, Matemáticas 11.°, cuadernillo 1, pregunta 7"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y cálculo",
+      "subtopic": "relaciones lineales y razones de cambio",
+      "content": "La velocidad máxima de un auto es 100 km/h. Pilar afirma que, a su velocidad máxima, en 100 horas el auto avanzará 1 km. ¿Es verdadera la afirmación de Pilar?",
+      "options": [
+        "No, porque a la velocidad máxima en una hora recorrerá 100 km.",
+        "Sí, porque al dividir la velocidad máxima entre 100 horas se obtiene 1 km.",
+        "No, porque en 100 horas el auto recorrerá 100 km.",
+        "Sí, porque al dividir 100 entre 1 se obtiene el valor 100."
+      ],
+      "correct_option": "No, porque a la velocidad máxima en una hora recorrerá 100 km.",
+      "difficulty": 850,
+      "competencia": "argumentacion",
+      "contexto": "personal",
+      "generico": true,
+      "fuente": "Icfes, Evaluar para Avanzar 2023, Matemáticas 11.°, cuadernillo 1, pregunta 12"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y cálculo",
+      "subtopic": "propiedades de las operaciones y notación científica",
+      "content": "En la recta se muestra la ubicación inicial de un pingüino; las unidades de la recta están en metros y el oriente queda hacia la derecha. El pingüino se mueve 6 metros al oriente, luego 2 metros al occidente y, finalmente, 3 metros al oriente. ¿Cuál de los siguientes procedimientos permite encontrar la posición final del pingüino?",
+      "options": [
+        "Sumar 6 metros y 3 metros, y restarle a esto 2 metros. Finalmente, restarle 5 metros a este resultado.",
+        "Sumar 6 metros y 3 metros, y restarle a esto 2 metros. Finalmente, sumarle 5 metros a este resultado.",
+        "Sumar 6 metros y 2 metros, y restarle a esto 3 metros. Finalmente, restarle 5 metros a este resultado.",
+        "Sumar 6 metros y 2 metros, y restarle a esto 3 metros. Finalmente, sumarle 5 metros a este resultado."
+      ],
+      "correct_option": "Sumar 6 metros y 3 metros, y restarle a esto 2 metros. Finalmente, sumarle 5 metros a este resultado.",
+      "difficulty": 950,
+      "image": "epa11_18.png",
+      "competencia": "formulacion",
+      "contexto": "matematico",
+      "generico": true,
+      "fuente": "Icfes, Evaluar para Avanzar 2023, Matemáticas 11.°, cuadernillo 1, pregunta 18"
+    }
+  ]
+}

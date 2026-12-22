@@ -1,7 +1,9 @@
 /**
  * CourseBanner — pixel art banner matched by course-name keyword.
- * Mirror of V1's logic: keyword → /banners/<slug>.png, fallback gradient
- * with course initial. Pixel art preserved via image-rendering: pixelated.
+ * Mirror of V1's logic: keyword → /banners/<slug>, fallback gradient
+ * with course initial. Los PNG viejos (universidad, DIAN, SENA) son pixel art de pocos píxeles y
+ * se escalan con image-rendering: pixelated; los WebP de los cursos de colegio y de concurso son las
+ * escenas del encargo 22 (2026-12-22), sin texto, y se escalan suave.
  */
 
 type Props = {
@@ -13,14 +15,14 @@ type Props = {
 // que "Álgebra" genérica, "Cálculo Integral" antes que "Cálculo Diferencial").
 const BANNER_RULES: Array<{ test: RegExp; file: string }> = [
   // «Trigonometría y Geometría Analítica» contiene «geometr»: va antes que Geometría.
-  { test: /trigonometr/i, file: "trigonometria.png" },
-  { test: /geometr|geometry/i, file: "geometria.png" },
-  { test: /aritm|arithm/i, file: "aritmetica.png" },
+  { test: /trigonometr/i, file: "trigonometria.webp" },
+  { test: /geometr|geometry/i, file: "geometria.webp" },
+  { test: /aritm|arithm/i, file: "aritmetica.webp" },
   { test: /algebra\s*lineal|linear\s*algebra/i, file: "algebra_lineal.png" },
-  { test: /algebra/i, file: "algebra.png" },
-  { test: /logic/i, file: "logica.png" },
-  { test: /conteo|combinat/i, file: "conteo_combinatoria.png" },
-  { test: /probabil/i, file: "probabilidad.png" },
+  { test: /algebra/i, file: "algebra.webp" },
+  { test: /logic/i, file: "logica.webp" },
+  { test: /conteo|combinat/i, file: "conteo_combinatoria.webp" },
+  { test: /probabil/i, file: "probabilidad.webp" },
   // Cursos de Universidad — nuevos banners pixel-art
   { test: /calculo.*integral|integral.*calculo/i, file: "calculo_integral.png" },
   { test: /varias\s*variables|multivariable|multivariate/i, file: "calculo_varias_variables.png" },
@@ -30,13 +32,13 @@ const BANNER_RULES: Array<{ test: RegExp; file: string }> = [
   { test: /sena/i, file: "SENA.png" },
   // Cursos de colegio y de concurso que mostraban solo su inicial (QA 2026-12-09 #9).
   // Arte de scripts/make_course_banners.py.
-  { test: /precalculo|precalculus/i, file: "precalculo.png" },
-  { test: /saber\s*11/i, file: "saber11.png" },
-  { test: /evaluar\s*para\s*avanzar|evaluate\s*to\s*advance/i, file: "evaluar_para_avanzar_8.png" },
-  { test: /olimpiada|olympiad/i, file: "olimpiada.png" },
+  { test: /precalculo|precalculus/i, file: "precalculo.webp" },
+  { test: /saber\s*11/i, file: "saber11.webp" },
+  { test: /evaluar\s*para\s*avanzar|evaluate\s*to\s*advance/i, file: "evaluar_para_avanzar_8.webp" },
+  { test: /olimpiada|olympiad/i, file: "olimpiada.webp" },
   // Estadística 10.° y 11.° (spec 008 ES): una por grado, antes de cualquier regla genérica.
-  { test: /estadistica\s*10|statistics\s*10/i, file: "estadistica_10.png" },
-  { test: /estadistica\s*11|statistics\s*11/i, file: "estadistica_11.png" },
+  { test: /estadistica\s*10|statistics\s*10/i, file: "estadistica_10.webp" },
+  { test: /estadistica\s*11|statistics\s*11/i, file: "estadistica_11.webp" },
 ];
 
 // Strip diacritics so "Geometría" / "Lógica" / "Álgebra" match plain ASCII keywords.
@@ -73,7 +75,7 @@ export function CourseBanner({ courseName, className = "" }: Props) {
           alt=""
           aria-hidden="true"
           className="w-full h-full object-cover"
-          style={{ imageRendering: "pixelated" }}
+          style={src.endsWith(".png") ? { imageRendering: "pixelated" } : undefined}
           loading="lazy"
         />
         {/* Gradiente sutil inferior: fade decorativo que no oscurece la

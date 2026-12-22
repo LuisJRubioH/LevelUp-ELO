@@ -1,0 +1,122 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Estadística",
+      "subtopic": "representación de datos en tablas y gráficas",
+      "content": "El propietario de dos distribuidoras de café ha obtenido la mayor utilidad por las ventas de las marcas El Cafetal y Buen Aroma, por lo cual decidió realizar entre sus clientes el sorteo de dos camionetas el 31 de diciembre, una en cada distribuidora. Por la compra de 20 kilos de cualquiera de las dos marcas de café, cada cliente recibirá una boleta para participar en el sorteo. Las gráficas de la figura representan las ventas de las dos marcas de café en las dos distribuidoras, de julio a diciembre.\n\nDe acuerdo con las ventas de café Buen Aroma realizadas en las dos distribuidoras, el dueño puede decir que",
+      "options": [
+        "Las ventas durante los seis meses superaron los 100 000 kilos en las dos distribuidoras.",
+        "Entre agosto y octubre se vendió la misma cantidad de kilos de café en las dos distribuidoras.",
+        "Para la venta total de octubre, las ventas en la distribuidora 1 superan en un 20 % a las ventas en la distribuidora 2.",
+        "Las ventas de noviembre a diciembre en la distribuidora 2 disminuyeron un 25 % respecto a las ventas en la distribuidora 1 en ese mismo periodo."
+      ],
+      "correct_option": "Las ventas durante los seis meses superaron los 100 000 kilos en las dos distribuidoras.",
+      "difficulty": 1200,
+      "image": "h03029_58.png",
+      "competencia": "interpretacion",
+      "contexto": "laboral",
+      "generico": true,
+      "grupo": "estadistica_08_b2003_029_cafe",
+      "fuente": "Icfes, prueba de Matemáticas 2003 (documento HIST-2003-029), pregunta 58"
+    },
+    {
+      "grade": 11,
+      "topic": "Estadística",
+      "subtopic": "promedio y rango",
+      "content": "El propietario de dos distribuidoras de café ha obtenido la mayor utilidad por las ventas de las marcas El Cafetal y Buen Aroma, por lo cual decidió realizar entre sus clientes el sorteo de dos camionetas el 31 de diciembre, una en cada distribuidora. Por la compra de 20 kilos de cualquiera de las dos marcas de café, cada cliente recibirá una boleta para participar en el sorteo. Las gráficas de la figura representan las ventas de las dos marcas de café en las dos distribuidoras, de julio a diciembre.\n\nEl propietario afirma en el informe final que en las distribuidoras 1 y 2 se obtuvo un promedio mensual de ventas de café de 20 167 kilos y 19 000 kilos, respectivamente. Usted justificaría estos datos diciendo que",
+      "options": [
+        "La distribuidora 1 vendió 121 000 kilos de café y la distribuidora 2 vendió 114 000 kilos durante los seis meses.",
+        "El promedio mensual aproximado de ventas de café Buen Aroma en las dos distribuidoras fue 18 333 kilos, mientras que el promedio aproximado de venta de café El Cafetal fue 20 833 kilos.",
+        "El promedio mensual de ventas de la distribuidora 1 fue 10 500 kilos de café Buen Aroma y 9 667 kilos de El Cafetal, mientras que el de la distribuidora 2 fue 7 833 kilos de Buen Aroma y 11 167 kilos de El Cafetal.",
+        "Las dos distribuidoras alcanzaron ventas de 235 000 kilos de café de las dos marcas durante los seis meses."
+      ],
+      "correct_option": "La distribuidora 1 vendió 121 000 kilos de café y la distribuidora 2 vendió 114 000 kilos durante los seis meses.",
+      "difficulty": 1350,
+      "image": "h03029_58.png",
+      "competencia": "argumentacion",
+      "contexto": "laboral",
+      "generico": true,
+      "grupo": "estadistica_08_b2003_029_cafe",
+      "fuente": "Icfes, prueba de Matemáticas 2003 (documento HIST-2003-029), pregunta 59"
+    },
+    {
+      "grade": 11,
+      "topic": "Estadística",
+      "subtopic": "representación de datos en tablas y gráficas",
+      "content": "El propietario de dos distribuidoras de café ha obtenido la mayor utilidad por las ventas de las marcas El Cafetal y Buen Aroma, por lo cual decidió realizar entre sus clientes el sorteo de dos camionetas el 31 de diciembre, una en cada distribuidora. Por la compra de 20 kilos de cualquiera de las dos marcas de café, cada cliente recibirá una boleta para participar en el sorteo. Las gráficas de la figura representan las ventas de las dos marcas de café en las dos distribuidoras, de julio a diciembre.\n\nEl administrador debe presentar al propietario de las distribuidoras un informe en el cual aparezca una tabla con la información sobre las ventas de las dos marcas de café en las dos distribuidoras. ¿Cuál de las tablas A, B, C o D de la figura considera usted que debe aparecer en ese informe?",
+      "options": [
+        "La tabla A.",
+        "La tabla B.",
+        "La tabla C.",
+        "La tabla D."
+      ],
+      "correct_option": "La tabla B.",
+      "difficulty": 1300,
+      "image": "h03029_60.png",
+      "competencia": "interpretacion",
+      "contexto": "laboral",
+      "generico": true,
+      "grupo": "estadistica_08_b2003_029_cafe",
+      "fuente": "Icfes, prueba de Matemáticas 2003 (documento HIST-2003-029), pregunta 60"
+    },
+    {
+      "grade": 11,
+      "topic": "Estadística",
+      "subtopic": "probabilidad",
+      "content": "El propietario de dos distribuidoras de café ha obtenido la mayor utilidad por las ventas de las marcas El Cafetal y Buen Aroma, por lo cual decidió realizar entre sus clientes el sorteo de dos camionetas el 31 de diciembre, una en cada distribuidora. Por la compra de 20 kilos de cualquiera de las dos marcas de café, cada cliente recibirá una boleta para participar en el sorteo. Las gráficas de la figura representan las ventas de las dos marcas de café en las dos distribuidoras, de julio a diciembre.\n\nUn cliente se ha enterado de que en cada distribuidora los números de las boletas entregadas serán registrados en el computador, para seleccionar aleatoriamente el número ganador. El cliente, que ha recibido la misma cantidad de boletas en las dos distribuidoras, desea saber en cuál distribuidora tiene más opción de ganar la camioneta. Usted le diría que en",
+      "options": [
+        "La distribuidora 1, porque entregó más boletas debido a que sus ventas fueron mayores a las obtenidas por la distribuidora 2 durante los seis meses.",
+        "La distribuidora 2, siempre y cuando ambas distribuidoras hayan entregado el máximo número de boletas por sus ventas durante los seis meses.",
+        "La distribuidora 1, siempre y cuando la cantidad de boletas entregadas allí sea menor que las entregadas en la distribuidora 2.",
+        "La distribuidora 2, porque al tener menores ventas respecto a la otra distribuidora hay un menor número de compradores y menor número de boletas entregadas."
+      ],
+      "correct_option": "La distribuidora 2, siempre y cuando ambas distribuidoras hayan entregado el máximo número de boletas por sus ventas durante los seis meses.",
+      "difficulty": 1450,
+      "image": "h03029_58.png",
+      "competencia": "argumentacion",
+      "contexto": "laboral",
+      "generico": true,
+      "grupo": "estadistica_08_b2003_029_cafe",
+      "fuente": "Icfes, prueba de Matemáticas 2003 (documento HIST-2003-029), pregunta 62"
+    },
+    {
+      "grade": 11,
+      "topic": "Estadística",
+      "subtopic": "promedio y rango",
+      "content": "El director de la cárcel para hombres de Zararaga debe presentar al alcalde de la ciudad un informe sobre el número de presos que han ingresado a esta cárcel desde el mes de julio y cuántos de ellos son mayores de 65 años, ya que según el reglamento, si un preso es mayor de 65 años y tiene una enfermedad terminal, obtiene la casa por cárcel.\n\n| Mes | Número total de presos acumulado | Número de presos mayores de 65 años en cada mes |\n|---|---|---|\n| Julio | 44 | 12 |\n| Agosto | 86 | 9 |\n| Septiembre | 125 | 10 |\n| Octubre | 171 | 15 |\n| Noviembre | 199 | 15 |\n| Diciembre | 252 | 17 |\n\nTotal de presos que ingresaron en los últimos 6 meses: 252.\n\nEl director de la cárcel necesita incluir en el informe el promedio de presos que ingresaron a la cárcel en los últimos seis meses. El cálculo que requiere realizar para encontrar dicho promedio es",
+      "options": [
+        "$\\frac{78}{6}$",
+        "$\\frac{252}{6}$",
+        "$\\frac{44+42+39+46+28+53}{6}+6$",
+        "$\\frac{44+86+125+171+199+252}{6}$"
+      ],
+      "correct_option": "$\\frac{252}{6}$",
+      "difficulty": 1100,
+      "competencia": "formulacion",
+      "contexto": "comunitario",
+      "generico": true,
+      "grupo": "estadistica_08_b2003_029_carcel",
+      "fuente": "Icfes, prueba de Matemáticas 2003 (documento HIST-2003-029), pregunta 69"
+    },
+    {
+      "grade": 11,
+      "topic": "Estadística",
+      "subtopic": "probabilidad",
+      "content": "El director de la cárcel para hombres de Zararaga debe presentar al alcalde de la ciudad un informe sobre el número de presos que han ingresado a esta cárcel desde el mes de julio y cuántos de ellos son mayores de 65 años, ya que según el reglamento, si un preso es mayor de 65 años y tiene una enfermedad terminal, obtiene la casa por cárcel.\n\n| Mes | Número total de presos acumulado | Número de presos mayores de 65 años en cada mes |\n|---|---|---|\n| Julio | 44 | 12 |\n| Agosto | 86 | 9 |\n| Septiembre | 125 | 10 |\n| Octubre | 171 | 15 |\n| Noviembre | 199 | 15 |\n| Diciembre | 252 | 17 |\n\nTotal de presos que ingresaron en los últimos 6 meses: 252.\n\nAl final del año corrió el rumor de que un preso padece una enfermedad terminal. ¿Es posible determinar la probabilidad de que el preso obtenga la casa por cárcel?",
+      "options": [
+        "Sí, porque se tiene la información sobre el total de presos mayores de 65 años que ingresaron en los últimos 6 meses a la cárcel.",
+        "No, porque se desconoce en qué mes ingresó el preso.",
+        "Sí, porque se puede obtener de la tabla el número de presos menores y mayores de 65 años que ingresaron a la cárcel en cada mes.",
+        "No, porque la cantidad de presos menores de 65 años es mayor que la cantidad de presos mayores de 65 años que ingresaron a la cárcel."
+      ],
+      "correct_option": "Sí, porque se tiene la información sobre el total de presos mayores de 65 años que ingresaron en los últimos 6 meses a la cárcel.",
+      "difficulty": 1400,
+      "competencia": "argumentacion",
+      "contexto": "comunitario",
+      "generico": true,
+      "grupo": "estadistica_08_b2003_029_carcel",
+      "fuente": "Icfes, prueba de Matemáticas 2003 (documento HIST-2003-029), pregunta 70"
+    }
+  ]
+}

@@ -1594,6 +1594,864 @@
         ]
     },
     {
+        "id": "S11-f576714a54",
+        "content": "A la casa que comparten cinco jóvenes ha llegado la factura de cobro del servicio de energía correspondiente al consumo del mes de septiembre. Entre la información que aparece en la factura se encuentra la siguiente:\n\n| Concepto | Valor |\n|---|---|\n| consumo promedio últimos seis meses en kWh | 104 |\n| consumo en (kWh) | 110 |\n| valor (/kWh) | 175,0952 |\n| costo de consumo | 19 260 |\n| menos subsidio | −7 704 |\n| valor neto por consumo | 11 556 |\n| ajuste decena | 4 |\n| total a pagar | 11 560 |\n\nDe los cinco jóvenes que comparten la casa, uno llegó el 15 de septiembre. Entre ellos existe el acuerdo de pagar proporcionalmente al tiempo de permanencia mensual en la casa. El procedimiento mediante el cual se puede determinar el valor que le corresponde pagar a ese joven es",
+        "difficulty": 1100,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "Dividir el valor total de la factura entre cinco, de tal forma que sea equitativo el valor a pagar por cada uno y proporcional al tiempo de permanencia en la casa.",
+            "Dividir el valor total de la factura entre el total de días de consumo y luego multiplicar por 15, de tal forma que solo pague por los días de permanencia en el apartamento.",
+            "Dividir el valor total de la factura entre el total de días de consumo y luego dividir entre 15, de tal forma que el pago sea solo por los días de consumo.",
+            "Repartir el valor del consumo de la segunda quincena entre los cinco ocupantes del apartamento."
+        ],
+        "correct_option": "Repartir el valor del consumo de la segunda quincena entre los cinco ocupantes del apartamento.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-06382b826e",
+        "content": "A la casa que comparten cinco jóvenes ha llegado la factura de cobro del servicio de energía correspondiente al consumo del mes de septiembre. Entre la información que aparece en la factura se encuentra la siguiente:\n\n| Concepto | Valor |\n|---|---|\n| consumo promedio últimos seis meses en kWh | 104 |\n| consumo en (kWh) | 110 |\n| valor (/kWh) | 175,0952 |\n| costo de consumo | 19 260 |\n| menos subsidio | −7 704 |\n| valor neto por consumo | 11 556 |\n| ajuste decena | 4 |\n| total a pagar | 11 560 |\n\nUno de los jóvenes se ha ganado una nevera que consume 200 kWh al mes. Para justificar tenerla en casa, propone a sus compañeros usarla para vender algunos productos fríos, suponiendo que generaría ganancias por venta de productos de 20 000 pesos al mes. Ante la propuesta, la decisión que los favorecería económicamente es",
+        "difficulty": 1250,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "Siempre y cuando todo lo propuesto se cumpla, vale la pena mantener la nevera en casa, ya que lo que ella produce alcanzaría para cancelar la factura de energía.",
+            "No es conveniente tenerla en casa, pues lo que produciría no cubriría el costo de su consumo.",
+            "No es conveniente tenerla en casa, pues los 20 000 pesos que se calcula produciría la nevera en el mes alcanzarían solo para cubrir el consumo de un día.",
+            "Puede mantenerse en casa, pues si bien lo que se calcula que produciría la nevera al mes no alcanzaría para cubrir el costo de la factura de energía, sí sería suficiente para cubrir su propio consumo."
+        ],
+        "correct_option": "No es conveniente tenerla en casa, pues lo que produciría no cubriría el costo de su consumo.",
+        "tags": [
+            "Argumentación",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-5527897a8d",
+        "content": "En una microempresa se fabrican bolsos en cuero. Las partes de los bolsos se hacen sobre unas piezas iniciales que corresponden a la figura. Los compradores pueden solicitar bolsos cuyas bases tengan un largo entre 12 y 60 centímetros.\n\nSe fabricarán bolsos de tal forma que las dimensiones de cada una de sus partes sean iguales a las dimensiones de las piezas iniciales y de dos colores: bandas laterales y base en blanco; caras y correa en negro. Un trabajador asegura que la mitad del material que se utilizará debe ser blanco, pero él está en un error debido a que",
+        "difficulty": 1350,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "El material blanco es $\\frac{1}{3}$ del total.",
+            "El material negro corresponde aproximadamente al 33 % del total.",
+            "El material blanco es $\\frac{2}{3}$ del total.",
+            "El material negro corresponde al 40 % del total."
+        ],
+        "correct_option": "El material blanco es $\\frac{1}{3}$ del total.",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/h03029_43.webp"
+    },
+    {
+        "id": "S11-c06916a893",
+        "content": "En una microempresa se fabrican bolsos en cuero. Las partes de los bolsos se hacen sobre unas piezas iniciales que corresponden a la figura. Los compradores pueden solicitar bolsos cuyas bases tengan un largo entre 12 y 60 centímetros.\n\nUn operario sabe que la cantidad de hilo que se necesita para coser las partes de un bolso equivale a dos veces la longitud de las costuras que se hagan. Él asegura que una cantidad suficiente de hilo para realizar las costuras de un pedido de bolsos del mismo tipo, del que se conoce el largo de la base y la cantidad de bolsos, se puede establecer",
+        "difficulty": 1450,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "Multiplicando la cantidad de bolsos pedidos por el doble de la longitud del largo de la base.",
+            "Multiplicando el doble de la cantidad de bolsos pedidos por el doble de la longitud del largo de la base.",
+            "Multiplicando la cantidad de bolsos por ocho veces la longitud del largo de la base.",
+            "Multiplicando el doble de la cantidad de bolsos por cinco veces la longitud del largo de la base."
+        ],
+        "correct_option": "Multiplicando el doble de la cantidad de bolsos por cinco veces la longitud del largo de la base.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/h03029_43.webp"
+    },
+    {
+        "id": "S11-56a34812c4",
+        "content": "Un almacén mayorista vende camisetas a 28 500 pesos cada una; a él le cuestan 14 250 pesos. Hay una promoción según la cual, por la compra de más de cinco camisetas, se pueden llevar a mitad de precio las restantes, pero sin llevar más de nueve camisetas.\n\nEl gerente pide al administrador del almacén que establezca una expresión para conocer el costo ($C$) de cualquier cantidad de camisetas ($x$). Para cumplir con la solicitud, el administrador le propone una expresión en la que la información que NO puede faltar es",
+        "difficulty": 1450,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "$C(x)=28\\,500x$ con $x\\in\\mathbb{R}$ y $1\\le x\\le 5$.",
+            "$C(x)=142\\,500+14\\,250(x-5)$ con $x\\in\\mathbb{N}$ y $5<x\\le 14$.",
+            "$C(x)=270\\,750+28\\,500(x-14)$ con $x\\in\\mathbb{N}$ y $x>14$.",
+            "$C(x)=142\\,500+270\\,750x+28\\,500x$ con $x\\in\\mathbb{R}$ y $x\\ge 1$."
+        ],
+        "correct_option": "$C(x)=142\\,500+14\\,250(x-5)$ con $x\\in\\mathbb{N}$ y $5<x\\le 14$.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-a7b8c16a0b",
+        "content": "En la tabla se proporciona información sobre una secuencia de cuadrados construidos con dos tipos de fichas: blancas y negras.\n\n| Número de cuadrado ($n$) | Fichas blancas | Fichas negras | Área total ($a$) |\n|---|---|---|---|\n| 1 | 1 | 2 | $4\\ \\text{cm}^2$ |\n| 2 | 4 | 8 | $16\\ \\text{cm}^2$ |\n| 3 | 9 | 18 | $36\\ \\text{cm}^2$ |\n| 4 | 16 | 32 | $64\\ \\text{cm}^2$ |\n| ⋮ | ⋮ | ⋮ | ⋮ |\n\nDe acuerdo con la información de la tabla, la cantidad de fichas blancas no puede ser 8, porque",
+        "difficulty": 1200,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "Todos los datos de esta columna tienen raíz cuadrada exacta, por ser el cuadrado de $n$, y 8 no cumple esta condición.",
+            "Si 8 fuese un dato de esta columna, $32\\ \\text{cm}^2$ debería ser dato de la columna $a$, lo cual no sucede porque 32 no tiene raíz cuadrada exacta.",
+            "Si 8 fuese un dato de esta columna, este número no estaría en la columna de fichas negras, porque ningún dato es igual a otro.",
+            "Los datos de esta columna son el cociente entre el dato de la columna de fichas negras y $n$; así, para que 8 fuese dato de la columna de fichas blancas, en $n=2$ la cantidad de fichas negras debería ser 16."
+        ],
+        "correct_option": "Todos los datos de esta columna tienen raíz cuadrada exacta, por ser el cuadrado de $n$, y 8 no cumple esta condición.",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-5197d7f332",
+        "content": "En la tabla se proporciona información sobre una secuencia de cuadrados construidos con dos tipos de fichas: blancas y negras.\n\n| Número de cuadrado ($n$) | Fichas blancas | Fichas negras | Área total ($a$) |\n|---|---|---|---|\n| 1 | 1 | 2 | $4\\ \\text{cm}^2$ |\n| 2 | 4 | 8 | $16\\ \\text{cm}^2$ |\n| 3 | 9 | 18 | $36\\ \\text{cm}^2$ |\n| 4 | 16 | 32 | $64\\ \\text{cm}^2$ |\n| ⋮ | ⋮ | ⋮ | ⋮ |\n\nUna de las generalizaciones que puede deducirse de la información proporcionada en la tabla es",
+        "difficulty": 1350,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "La cantidad de fichas blancas y negras empleadas para la construcción de cualquier cuadrado $n$ está dada por la expresión $C(n)=3n^2$.",
+            "La cantidad de fichas blancas empleadas ($C_b$) para la construcción de cualquier cuadrado $n$ está dada por la expresión $C_b(n)=(2n)^{n-1}$.",
+            "La cantidad de fichas blancas y negras empleadas para la construcción de cualquier cuadrado, en función de su área ($a$), está dada por la expresión $C(a)=\\frac{4}{3}a$.",
+            "La cantidad de fichas blancas empleadas ($C_b$) para la construcción de cualquier cuadrado, en función de su área ($a$), está dada por la expresión $C_b(a)=\\frac{a}{4\\ \\text{cm}^2}$."
+        ],
+        "correct_option": "La cantidad de fichas blancas y negras empleadas para la construcción de cualquier cuadrado $n$ está dada por la expresión $C(n)=3n^2$.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-38685f929e",
+        "content": "El propietario de dos distribuidoras de café ha obtenido la mayor utilidad por las ventas de las marcas El Cafetal y Buen Aroma, por lo cual decidió realizar entre sus clientes el sorteo de dos camionetas el 31 de diciembre, una en cada distribuidora. Por la compra de 20 kilos de cualquiera de las dos marcas de café, cada cliente recibirá una boleta para participar en el sorteo. Las gráficas de la figura representan las ventas de las dos marcas de café en las dos distribuidoras, de julio a diciembre.\n\nEl propietario de las distribuidoras ha decidido tomar, por cada kilo de café vendido de las dos marcas, un porcentaje de dinero para comprar las camionetas que serán sorteadas el último día del año. El procedimiento que usted emplearía para determinar el dinero destinado a la compra de las camionetas es",
+        "difficulty": 1300,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "Multiplicar el número de kilos de café vendidos en cada mes por el porcentaje y luego sumar los seis resultados obtenidos.",
+            "Multiplicar el valor de cada kilo de café por el porcentaje, multiplicar este resultado por las ventas realizadas en cada mes y finalmente sumar los resultados obtenidos.",
+            "Multiplicar la cantidad de kilos de café vendidos en cada mes por el valor de cada uno y finalmente dividir ese resultado entre el porcentaje.",
+            "Multiplicar el valor de un kilo de café por el total de kilos vendidos durante los seis meses y luego multiplicar dicho resultado por el porcentaje."
+        ],
+        "correct_option": "Multiplicar el valor de cada kilo de café por el porcentaje, multiplicar este resultado por las ventas realizadas en cada mes y finalmente sumar los resultados obtenidos.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/h03029_58.webp"
+    },
+    {
+        "id": "S11-0abf61ebe2",
+        "content": "Don Juan desea medir el perímetro de una extensión de tierra, pero decide medirla con sus pies. La forma de medir consiste en dar pasos de tal manera que la punta de un pie toque el talón del otro. Parte del punto A bordeando la extensión en el sentido 1, pero cuando llega al punto B decide delegar a su hijo Carlitos, de 8 años, para que continúe con su labor. Carlitos cuenta pasos hasta el punto de salida de su padre (A). En total, Don Juan dio 288 pasos y Carlitos 432 pasos.\n\nDon Juan sabe que 2 pasos suyos equivalen a 3 de Carlitos. Dado este hecho, podemos concluir que",
+        "difficulty": 1300,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "La distancia recorrida por ambos es igual.",
+            "La talla del pie de Carlitos es $\\frac{2}{3}$ de la talla de Don Juan.",
+            "La talla del pie de Carlitos es $\\frac{3}{2}$ de la talla de Don Juan.",
+            "La distancia recorrida por Carlitos es menor que la recorrida por Don Juan."
+        ],
+        "correct_option": "La distancia recorrida por ambos es igual.",
+        "tags": [
+            "Argumentación",
+            "Contexto personal",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/h03029_66.webp"
+    },
+    {
+        "id": "S11-0a9b237254",
+        "content": "La siguiente secuencia de figuras fue utilizada en el desarrollo de una clase de matemáticas.\n\nSiguiendo la secuencia presentada, es correcto afirmar que",
+        "difficulty": 1150,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "sucesiones y límites",
+        "options": [
+            "La figura de la posición 7 tiene cuatro cuadrados más que la figura de la posición 5.",
+            "El número de cuadrados que componen la figura de la posición 8 es el doble del número de cuadrados de la figura de la posición 4.",
+            "El número de cuadrados de la figura en la posición 3 es la mitad de los cuadrados que hay en la figura de la posición 7.",
+            "La figura de la posición 9 tiene el triple de cuadrados de la figura de la posición 3."
+        ],
+        "correct_option": "El número de cuadrados de la figura en la posición 3 es la mitad de los cuadrados que hay en la figura de la posición 7.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/h03028_107.webp"
+    },
+    {
+        "id": "S11-295b019c5f",
+        "content": "La siguiente secuencia de figuras fue utilizada en el desarrollo de una clase de matemáticas.\n\nUn estudiante, buscando alguna regularidad en el sombreado de las figuras, obtuvo la función $f(n)=\\left(\\frac{1}{2}\\right)^{n+1}$. De ella se puede decir que",
+        "difficulty": 1550,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "sucesiones y límites",
+        "options": [
+            "Cuando $n$ representa el número de cuadrados de una figura en alguna posición, la función determina la parte sombreada de la figura correspondiente a dicha posición.",
+            "Cuando $n$ representa las posiciones impares, la función determina el incremento de la fracción sombreada respecto a la figura de la posición anterior.",
+            "Cuando $n$ representa la cantidad de cuadrados inscritos en el más grande de una figura establecida, la función determina el área sombreada de dicha figura.",
+            "Cuando $n$ representa las posiciones pares, la función determina la fracción del área total sombreada de la figura en la posición escogida."
+        ],
+        "correct_option": "Cuando $n$ representa las posiciones impares, la función determina el incremento de la fracción sombreada respecto a la figura de la posición anterior.",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/h03028_107.webp"
+    },
+    {
+        "id": "S11-66fb5aa089",
+        "content": "Para formular dos medicamentos en cápsulas P y Q, un médico debe tener en cuenta, entre otras cosas, que\n\n- el contenido por cápsula es de 10 mg para el medicamento P y de 100 mg para el medicamento Q;\n- exceder los 80 mg de medicamento P o los 1000 mg de medicamento Q es perjudicial para el organismo;\n- el contenido de los medicamentos P y Q disminuye en el organismo a razón de 0,5 mg/h y 10 mg/h, respectivamente.\n\nUn médico ha formulado a un paciente 9 cápsulas de medicamento P, indicándole que debe consumirlas en 8 horas. Un colega que se entera de la situación le dice que esta es una actitud irresponsable porque, para consumir esa cantidad de cápsulas, el tiempo mínimo requerido es",
+        "difficulty": 1550,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "24 horas, de tal forma que tome una cápsula cada 3 horas y así la cantidad de medicamento en su organismo, luego de 24 horas, sea $(10\\times 9)-0{,}5\\,[(3\\times 9)-3]$.",
+            "9 horas, de tal forma que tome una cápsula cada hora y así la cantidad de medicamento en su organismo, luego de 9 horas, sea $(9\\times 10)-(0{,}5\\times 2\\times 10)$.",
+            "14 horas, de tal forma que tome una cápsula cada hora y $\\frac{3}{4}$, y que la cantidad de medicamento en su organismo, luego de 14 horas, sea $14\\,[10-(0{,}5\\times 9)]$.",
+            "18 horas, de tal forma que tome una cápsula cada 2 horas y que la cantidad de medicamento en su organismo, luego de 18 horas, sea $[(10\\times 0{,}5)(18)]-10$."
+        ],
+        "correct_option": "24 horas, de tal forma que tome una cápsula cada 3 horas y así la cantidad de medicamento en su organismo, luego de 24 horas, sea $(10\\times 9)-0{,}5\\,[(3\\times 9)-3]$.",
+        "tags": [
+            "Argumentación",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-aff1b514f1",
+        "content": "Para formular dos medicamentos en cápsulas P y Q, un médico debe tener en cuenta, entre otras cosas, que\n\n- el contenido por cápsula es de 10 mg para el medicamento P y de 100 mg para el medicamento Q;\n- exceder los 80 mg de medicamento P o los 1000 mg de medicamento Q es perjudicial para el organismo;\n- el contenido de los medicamentos P y Q disminuye en el organismo a razón de 0,5 mg/h y 10 mg/h, respectivamente.\n\nUn médico ha determinado que un paciente requiere 820 mg de medicamento Q y le formula tomar una cápsula cada hora hasta completar esta dosis; pero al leer la fórmula, el paciente ha interpretado que debe tomar una cápsula cada dos horas. Esto implicaría que",
+        "difficulty": 1500,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "El paciente demorará el doble de tiempo en alcanzar la cantidad de medicamento que necesita su organismo.",
+            "El paciente debe tomar el doble de cápsulas formuladas para lograr la cantidad de medicamento que requiere su organismo.",
+            "Cuando termine las cápsulas, aún harán falta 80 mg de medicamento para completar la dosis formulada.",
+            "Cuando termine las cápsulas, aún harán falta 50 mg de medicamento para completar la dosis formulada."
+        ],
+        "correct_option": "Cuando termine las cápsulas, aún harán falta 80 mg de medicamento para completar la dosis formulada.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-97e10c14ec",
+        "content": "Para formular dos medicamentos en cápsulas P y Q, un médico debe tener en cuenta, entre otras cosas, que\n\n- el contenido por cápsula es de 10 mg para el medicamento P y de 100 mg para el medicamento Q;\n- exceder los 80 mg de medicamento P o los 1000 mg de medicamento Q es perjudicial para el organismo;\n- el contenido de los medicamentos P y Q disminuye en el organismo a razón de 0,5 mg/h y 10 mg/h, respectivamente.\n\nUn paciente ha consumido al mismo tiempo una cápsula de cada medicamento. ¿Es posible que en algún momento la cantidad de los dos medicamentos, P y Q, en el organismo sea la misma?",
+        "difficulty": 1300,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "Sí, porque las rectas que describen la disminución de la cantidad de medicamento en el organismo tienen pendientes $-\\frac{1}{2}$ y $-10$, y por tanto deben cortarse en algún punto.",
+            "Sí, porque el organismo tardó en eliminar los medicamentos 20 horas y 10 horas, respectivamente; por tanto, a las 15 horas la cantidad de los dos medicamentos es la misma.",
+            "No, porque las rectas que describen la disminución de la cantidad de medicamento en el organismo son paralelas.",
+            "No, porque el organismo siempre elimina 9,5 mg más de medicamento Q que de medicamento P."
+        ],
+        "correct_option": "Sí, porque las rectas que describen la disminución de la cantidad de medicamento en el organismo tienen pendientes $-\\frac{1}{2}$ y $-10$, y por tanto deben cortarse en algún punto.",
+        "tags": [
+            "Argumentación",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-b6be3cba6a",
+        "content": "Para formular dos medicamentos en cápsulas P y Q, un médico debe tener en cuenta, entre otras cosas, que\n\n- el contenido por cápsula es de 10 mg para el medicamento P y de 100 mg para el medicamento Q;\n- exceder los 80 mg de medicamento P o los 1000 mg de medicamento Q es perjudicial para el organismo;\n- el contenido de los medicamentos P y Q disminuye en el organismo a razón de 0,5 mg/h y 10 mg/h, respectivamente.\n\nTomar el medicamento P exige no tomar bebidas alcohólicas si no se ha eliminado el medicamento del organismo. Una persona que debe tomar una cantidad $n$ de cápsulas, una cada hora, deberá tener en cuenta que no podrá tomar bebidas alcohólicas antes de",
+        "difficulty": 1600,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "$19n+1$ horas después de haber tomado la última cápsula.",
+            "$19n+1$ horas después de haber tomado la primera cápsula.",
+            "$9{,}5n+0{,}5$ horas después de haber tomado la última cápsula.",
+            "$9{,}5n+0{,}5$ horas después de haber tomado la primera cápsula."
+        ],
+        "correct_option": "$19n+1$ horas después de haber tomado la última cápsula.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-a8ee897965",
+        "content": "La persona encargada de controlar los vuelos de helicópteros desde una torre de control usa gráficas en las que relaciona la velocidad y el tiempo de duración de los vuelos. La gráfica muestra la información correspondiente al vuelo de dos helicópteros que parten desde lugares diferentes (velocidad en km/h y tiempo en horas).\n\nAnte cualquier eventualidad, el controlador puede determinar la distancia recorrida por un helicóptero, en cualquier intervalo de tiempo, si emplea el procedimiento",
+        "difficulty": 1450,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "Encontrar el área determinada por la curva que describe la velocidad del helicóptero y el eje $x$, en el intervalo de tiempo a considerar.",
+            "Hallar la distancia entre los puntos final e inicial del vuelo.",
+            "Multiplicar la velocidad y el tiempo alcanzados por el helicóptero al finalizar el intervalo de tiempo.",
+            "Determinar el cambio de velocidad para subintervalos de tiempo y luego sumar los valores encontrados."
+        ],
+        "correct_option": "Encontrar el área determinada por la curva que describe la velocidad del helicóptero y el eje $x$, en el intervalo de tiempo a considerar.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/h03028_116.webp"
+    },
+    {
+        "id": "S11-35a9ae23f5",
+        "content": "La persona encargada de controlar los vuelos de helicópteros desde una torre de control usa gráficas en las que relaciona la velocidad y el tiempo de duración de los vuelos. La gráfica muestra la información correspondiente al vuelo de dos helicópteros que parten desde lugares diferentes (velocidad en km/h y tiempo en horas).\n\nEntre las 4 y las 7 horas de iniciado el vuelo, el controlador sabe que en un momento los dos helicópteros alcanzaron la misma velocidad. Para determinar el tiempo en que esto sucede, usted hallaría",
+        "difficulty": 1300,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "Las pendientes de las rectas que pasan por los puntos $(4, 50)$ y $(5, 60)$; $(4, 90)$ y $(6, 0)$, y luego las restaría.",
+            "El punto medio de las rectas que pasan por los puntos $(4, 50)$ y $(5, 60)$; $(4, 90)$ y $(6, 0)$.",
+            "La ecuación de las rectas que pasan por los puntos $(4, 50)$ y $(5, 60)$; $(4, 90)$ y $(6, 0)$, y luego las restaría.",
+            "La ecuación de las rectas que pasan por los puntos $(4, 50)$ y $(5, 60)$; $(4, 90)$ y $(6, 0)$, y luego las igualaría."
+        ],
+        "correct_option": "La ecuación de las rectas que pasan por los puntos $(4, 50)$ y $(5, 60)$; $(4, 90)$ y $(6, 0)$, y luego las igualaría.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/h03028_116.webp"
+    },
+    {
+        "id": "S11-53546ce0c6",
+        "content": "La persona encargada de controlar los vuelos de helicópteros desde una torre de control usa gráficas en las que relaciona la velocidad y el tiempo de duración de los vuelos. La gráfica muestra la información correspondiente al vuelo de dos helicópteros que parten desde lugares diferentes (velocidad en km/h y tiempo en horas).\n\nEl piloto del helicóptero II afirma que si en el intervalo de tiempo $[2, 3]$, en horas, se le hubiese pedido que aumentara la velocidad de 70 km/h a 90 km/h de manera constante, habría recorrido 10 km más en ese intervalo. Respecto a la afirmación del piloto, usted cree que",
+        "difficulty": 1650,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "Es incorrecta, porque si el aumento en la velocidad fue de 70 km/h a 90 km/h, el aumento en la distancia recorrida es de 20 km.",
+            "Es incorrecta, porque el aumento en la distancia está dado por la resta entre las ecuaciones de la recta, de tal forma que el aumento sería de 40 km.",
+            "Es correcta, porque el aumento en la distancia está dado por el área determinada entre la recta que pasa por los puntos $(3, 90)$ y $(3, 70)$, la recta $y=70$ y la recta que determina el cambio constante.",
+            "Es correcta, porque el aumento en la distancia está dado por el cociente entre la diferencia de las velocidades mayor y menor y el tiempo transcurrido antes de iniciar el cambio."
+        ],
+        "correct_option": "Es correcta, porque el aumento en la distancia está dado por el área determinada entre la recta que pasa por los puntos $(3, 90)$ y $(3, 70)$, la recta $y=70$ y la recta que determina el cambio constante.",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/h03028_116.webp"
+    },
+    {
+        "id": "S11-256867aac1",
+        "content": "Una fábrica produce dos tipos de cabinas metálicas. El horario en cada planta es de lunes a viernes, de 7:00 a. m. a 1:00 p. m. y de 2:00 p. m. a 6:00 p. m. Se fabrica una sola cabina a la vez. El proceso 2 solo puede iniciarse al concluir el proceso 1. Por cada dos cabinas de tipo B se produce una de tipo A a la semana.\n\n| Proceso | Tiempo por cabina A | Tiempo por cabina B | Tiempo máximo semanal | Horas mínimas diarias |\n|---|---|---|---|---|\n| 1. Ensamble | 3 h | 4 h | 48 h | 3 h |\n| 2. Latonería y pintura | 2 h | 4 h | 40 h | 2 h |\n\nEn la fábrica NO es posible producir un pedido de 4 cabinas de tipo A y 12 cabinas de tipo B en una semana, pues",
+        "difficulty": 1350,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "Para terminar una cabina de tipo A y una de tipo B se necesitan mínimo 13 horas diarias de trabajo.",
+            "Solo el tiempo destinado al ensamble de las cabinas de ese pedido supera el tiempo máximo de ensamble.",
+            "Al mantener una relación de 1 a 2, solo es posible producir 3 cabinas diarias, teniendo así solo 15 cabinas en la semana.",
+            "Con ese pedido se da la proporción de 1 a 4 entre las cabinas tipo A y tipo B que se desean fabricar."
+        ],
+        "correct_option": "Solo el tiempo destinado al ensamble de las cabinas de ese pedido supera el tiempo máximo de ensamble.",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-ab9a9ff0ce",
+        "content": "Una fábrica produce dos tipos de cabinas metálicas. El horario en cada planta es de lunes a viernes, de 7:00 a. m. a 1:00 p. m. y de 2:00 p. m. a 6:00 p. m. Se fabrica una sola cabina a la vez. El proceso 2 solo puede iniciarse al concluir el proceso 1. Por cada dos cabinas de tipo B se produce una de tipo A a la semana.\n\n| Proceso | Tiempo por cabina A | Tiempo por cabina B | Tiempo máximo semanal | Horas mínimas diarias |\n|---|---|---|---|---|\n| 1. Ensamble | 3 h | 4 h | 48 h | 3 h |\n| 2. Latonería y pintura | 2 h | 4 h | 40 h | 2 h |\n\nDe acuerdo con la información de la tabla, la expresión $8x+5y\\le 88$ representaría que",
+        "difficulty": 1450,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "$8x$ es el tiempo que se necesita para producir una cantidad $x$ de cabinas de tipo A a la semana.",
+            "$y$ es el mínimo número de cabinas de tipo A que se pueden producir con los dos procesos.",
+            "88 es el tiempo máximo semanal que puede utilizarse en los dos procesos para producir los dos tipos de cabina.",
+            "$8x+5y$ es el número de cabinas de tipo A y B que se producen a la semana."
+        ],
+        "correct_option": "88 es el tiempo máximo semanal que puede utilizarse en los dos procesos para producir los dos tipos de cabina.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto laboral",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-2f08e2accf",
+        "content": "Una fábrica produce dos tipos de cabinas metálicas. El horario en cada planta es de lunes a viernes, de 7:00 a. m. a 1:00 p. m. y de 2:00 p. m. a 6:00 p. m. Se fabrica una sola cabina a la vez. El proceso 2 solo puede iniciarse al concluir el proceso 1. Por cada dos cabinas de tipo B se produce una de tipo A a la semana.\n\n| Proceso | Tiempo por cabina A | Tiempo por cabina B | Tiempo máximo semanal | Horas mínimas diarias |\n|---|---|---|---|---|\n| 1. Ensamble | 3 h | 4 h | 48 h | 3 h |\n| 2. Latonería y pintura | 2 h | 4 h | 40 h | 2 h |\n\nEl administrador de la fábrica, teniendo en cuenta el tiempo de producción de una cabina de cada tipo en los dos procesos, estableció que es posible realizar una producción semanal de",
+        "difficulty": 1350,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "3 cabinas de tipo B y 6 de tipo A.",
+            "10 cabinas de tipo B y 4 de tipo A.",
+            "4 cabinas de tipo B y 7 de tipo A.",
+            "8 cabinas de tipo B y 4 de tipo A."
+        ],
+        "correct_option": "8 cabinas de tipo B y 4 de tipo A.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-8a3d09a7ab",
+        "content": "Una fábrica produce dos tipos de cabinas metálicas. El horario en cada planta es de lunes a viernes, de 7:00 a. m. a 1:00 p. m. y de 2:00 p. m. a 6:00 p. m. Se fabrica una sola cabina a la vez. El proceso 2 solo puede iniciarse al concluir el proceso 1. Por cada dos cabinas de tipo B se produce una de tipo A a la semana.\n\n| Proceso | Tiempo por cabina A | Tiempo por cabina B | Tiempo máximo semanal | Horas mínimas diarias |\n|---|---|---|---|---|\n| 1. Ensamble | 3 h | 4 h | 48 h | 3 h |\n| 2. Latonería y pintura | 2 h | 4 h | 40 h | 2 h |\n\nPor los horarios establecidos en la fábrica, es necesario conocer el número máximo y mínimo de cabinas que se producen en una semana. Para ello se puede",
+        "difficulty": 1600,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "Determinar cuatro expresiones que representen la producción con los procesos 1 y 2, y graficarlas para hallar su punto de corte, el cual es el máximo de producción de cabinas de los dos tipos.",
+            "Representar gráficamente cuatro expresiones que modelen el tiempo que dura una cabina de cada tipo en cada uno de los procesos, donde la intersección de las gráficas correspondientes a las expresiones representa el conjunto solución.",
+            "Plantear dos expresiones que representen el tiempo que demora una cabina en los dos procesos, e igualar las dos expresiones para despejar variables.",
+            "Plantear dos expresiones que relacionen el tiempo de producción semanal de un proceso con el tiempo que se necesita para la producción de cada cabina en ese proceso, y tomar parejas ordenadas particulares que satisfagan las expresiones."
+        ],
+        "correct_option": "Representar gráficamente cuatro expresiones que modelen el tiempo que dura una cabina de cada tipo en cada uno de los procesos, donde la intersección de las gráficas correspondientes a las expresiones representa el conjunto solución.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-e11fda285b",
+        "content": "Diego le cuenta a Andrés que ascendió una montaña de 4 km de altura en 2 horas a velocidad constante y que la descendió en una hora, también a velocidad constante.\n\nUna expresión que permite determinar una velocidad que sea igual tanto en el ascenso como en el descenso de la montaña, manteniendo el mismo tiempo utilizado por Diego, es",
+        "difficulty": 1450,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "$\\frac{2\\ \\text{km/h}+4\\ \\text{km/h}}{2}$, puesto que se consideran las dos velocidades, de ascenso y de descenso.",
+            "$\\frac{2\\ \\text{km/h}+4\\ \\text{km/h}}{3}$, ya que se conocen dos datos de velocidad y también que el recorrido se hizo en 3 horas.",
+            "$\\frac{2\\ \\text{km/h}+2\\ \\text{km/h}+4\\ \\text{km/h}}{3}$, porque se tiene en cuenta el cambio de la distancia recorrida en cada hora transcurrida.",
+            "$\\frac{2\\,(2\\ \\text{km/h})+4\\ \\text{km/h}}{2}$, debido a que se tiene en cuenta el recorrido total y se conocen dos datos de velocidad."
+        ],
+        "correct_option": "$\\frac{2\\ \\text{km/h}+2\\ \\text{km/h}+4\\ \\text{km/h}}{3}$, porque se tiene en cuenta el cambio de la distancia recorrida en cada hora transcurrida.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-d9bc034a20",
+        "content": "En 1980, 4.500 millones de habitantes poblaban la Tierra y se observaba un crecimiento de cerca del 2 % anual. La expresión que proporcionaba el número de millones de habitantes en la Tierra $t$ años después de 1980 era $H(t)=4\\,500\\,e^{0{,}02t}$.\n\nUn informe presentado en 1980 muestra que 2 de cada 10.000 habitantes portaban el virus del sida, y se proyectó que el número de millones de portadores se duplicaría cada 4 años. Esto se representa mediante la expresión",
+        "difficulty": 1550,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "$S(t)=900\\,000\\,\\left(2^{t/4}\\right)$ con $t=4, 8, 12, \\ldots$",
+            "$S(t)=0{,}9\\,\\left(2^{4t}\\right)$ con $t=1, 2, 3, 4, \\ldots$",
+            "$S(t)=0{,}9\\,\\left(2^{t/4}\\right)$ con $t=1, 2, 3, 4, \\ldots$",
+            "$S(t)=900\\,000\\,\\left(2^{4t}\\right)$ con $t=4, 8, 12, \\ldots$"
+        ],
+        "correct_option": "$S(t)=0{,}9\\,\\left(2^{t/4}\\right)$ con $t=1, 2, 3, 4, \\ldots$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-a90c55b76b",
+        "content": "En una industria construyen un tanque de forma cónica de radio 5 dm y altura 15 dm para el almacenamiento de agua, pero por una falla en su construcción pierde agua a razón de $1\\ \\text{dm}^3$ por minuto. La figura 1 muestra la forma y las dimensiones del tanque y la figura 2, su sección transversal en un instante $t$: $h$ es la altura del agua, $r$ el radio de su superficie y $x$ la parte vacía.\n\n¿Cuál de los siguientes planteamientos es suficiente para encontrar la rapidez con la que desciende el nivel del agua cuando está a una altura de 10 dm?",
+        "difficulty": 1600,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "Dado $\\frac{dh}{dt}=0\\ \\text{dm}$, se requiere encontrar $\\frac{dv}{dt}$ cuando $v=1\\ \\text{dm}^3$.",
+            "Dado $\\frac{dv}{dt}=1\\ \\text{dm}^3/\\text{min}$, se requiere encontrar $\\frac{dh}{dt}$ cuando $h=10\\ \\text{dm}$.",
+            "Dado $\\frac{dv}{dt}=1\\ \\text{dm}^3/\\text{min}$, se requiere encontrar $\\frac{dh}{dt}$ cuando $h=5\\ \\text{dm}$.",
+            "Dado $\\frac{dh}{dt}=5\\ \\text{dm}$, se requiere encontrar $\\frac{dv}{dt}$ cuando $v=1\\ \\text{dm}^3$."
+        ],
+        "correct_option": "Dado $\\frac{dv}{dt}=1\\ \\text{dm}^3/\\text{min}$, se requiere encontrar $\\frac{dh}{dt}$ cuando $h=10\\ \\text{dm}$.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/h03prof_113.webp"
+    },
+    {
+        "id": "S11-3d37a4d0ac",
+        "content": "La gráfica representa la posición $d$, en metros, respecto al tiempo $t$, en segundos, de un cuerpo durante 12 segundos. El movimiento se realiza en tres intervalos de 4 segundos cada uno.\n\nLa función que representa el movimiento del cuerpo durante los 12 segundos puede definirse como",
+        "difficulty": 1450,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "$f(t)=\\begin{cases} 4t, & 0\\le t\\le 4 \\\\ 0, & 4\\le t\\le 8 \\\\ 8t-6, & 8\\le t\\le 12 \\end{cases}$",
+            "$f(t)=\\begin{cases} 2t, & 0\\le t\\le 4 \\\\ 8, & 4\\le t\\le 8 \\\\ -3{,}5t+36, & 8\\le t\\le 12 \\end{cases}$",
+            "$f(t)=\\begin{cases} 4t, & 0\\le t\\le 4 \\\\ 0, & 4\\le t\\le 8 \\\\ 8t+6, & 8\\le t\\le 12 \\end{cases}$",
+            "$f(t)=\\begin{cases} 2t, & 0\\le t\\le 4 \\\\ 8, & 4\\le t\\le 8 \\\\ 3{,}5t+36, & 8\\le t\\le 12 \\end{cases}$"
+        ],
+        "correct_option": "$f(t)=\\begin{cases} 2t, & 0\\le t\\le 4 \\\\ 8, & 4\\le t\\le 8 \\\\ -3{,}5t+36, & 8\\le t\\le 12 \\end{cases}$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/h03prof_117.webp"
+    },
+    {
+        "id": "S11-489cdca65a",
+        "content": "Los modelos de embaldosados de la figura se construyen sucesivamente. Tienen baldosas negras (grises en la figura) colocadas en forma rectangular y un borde de baldosas blancas. Cada modelo tiene un área distinta, y las baldosas blancas y negras que se usaron tienen forma cuadrada de 11 cm de lado.\n\n¿El cambio de área que corresponde a las baldosas blancas entre un modelo y el siguiente es siempre de $484\\ \\text{cm}^2$?",
+        "difficulty": 1400,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "sucesiones y límites",
+        "options": [
+            "Sí, porque la cantidad de baldosas de la base del rectángulo excede en una a la cantidad de baldosas de la altura.",
+            "No, porque el cambio de área de las baldosas blancas en cada uno de los modelos varía de uno a cien centímetros cuadrados.",
+            "Sí, porque la cantidad de baldosas blancas aumenta en cuatro para cada modelo.",
+            "No, porque el aumento del número de baldosas negras y blancas no es constante de posición a posición."
+        ],
+        "correct_option": "Sí, porque la cantidad de baldosas blancas aumenta en cuatro para cada modelo.",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/h03prof_122.webp"
+    },
+    {
+        "id": "S11-8d86c39eba",
+        "content": "Los modelos de embaldosados de la figura se construyen sucesivamente. Tienen baldosas negras (grises en la figura) colocadas en forma rectangular y un borde de baldosas blancas. Cada modelo tiene un área distinta, y las baldosas blancas y negras que se usaron tienen forma cuadrada de 11 cm de lado.\n\nLa expresión que indica el número de baldosas negras en el $n$-ésimo modelo de embaldosado es",
+        "difficulty": 1250,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "$6n-4$",
+            "$n^2(2+n)$",
+            "$n(n+1)$",
+            "$\\frac{1}{2}n^2+2$"
+        ],
+        "correct_option": "$n(n+1)$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/h03prof_122.webp"
+    },
+    {
+        "id": "S11-6b1d310976",
+        "content": "Los modelos de embaldosados de la figura se construyen sucesivamente. Tienen baldosas negras (grises en la figura) colocadas en forma rectangular y un borde de baldosas blancas. Cada modelo tiene un área distinta, y las baldosas blancas y negras que se usaron tienen forma cuadrada de 11 cm de lado.\n\nCon la expresión $k+(4n+6)$ se obtiene el total de baldosas negras y blancas en el $n$-ésimo modelo. En esta expresión, $k$ representa",
+        "difficulty": 1450,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "El número de baldosas blancas que hay en el modelo.",
+            "El número de baldosas que conforman la base del rectángulo en el modelo.",
+            "El número de baldosas negras que componen el modelo.",
+            "El número de baldosas que se encuentran en la diagonal principal del modelo."
+        ],
+        "correct_option": "El número de baldosas negras que componen el modelo.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/h03prof_122.webp"
+    },
+    {
+        "id": "S11-4202e0e56a",
+        "content": "Los modelos de embaldosados de la figura se construyen sucesivamente. Tienen baldosas negras (grises en la figura) colocadas en forma rectangular y un borde de baldosas blancas. Cada modelo tiene un área distinta, y las baldosas blancas y negras que se usaron tienen forma cuadrada de 11 cm de lado.\n\n¿En el modelo con 132 baldosas entre blancas y negras, el número de baldosas blancas es mayor que el número de baldosas negras?",
+        "difficulty": 1600,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "Sí, porque el número de baldosas blancas en cualquier modelo es siempre mayor que el número de baldosas negras.",
+            "No, porque a partir de la posición 5 el número de baldosas negras es mayor que el número de baldosas blancas.",
+            "Sí, porque el número de baldosas blancas aumenta con la misma proporción de posición a posición, manteniéndose mayor que el número de negras.",
+            "No, porque esta relación solo se cumple en los 3 primeros modelos presentados, y en los siguientes la relación se vuelve inversa."
+        ],
+        "correct_option": "No, porque a partir de la posición 5 el número de baldosas negras es mayor que el número de baldosas blancas.",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/h03prof_122.webp"
+    },
+    {
+        "id": "S11-3d855073e7",
+        "content": "Un club deportivo realizó una encuesta a 150 personas de una comunidad acerca de los deportes que les gusta practicar. Estos son los resultados:\n\n- 30 personas practican solamente fútbol.\n- 10 personas practican solamente natación.\n- 25 personas practican solamente baloncesto.\n- 15 personas practican fútbol, baloncesto y natación.\n- 10 personas practican fútbol y natación, pero no baloncesto.\n- 20 personas practican fútbol y baloncesto, pero no natación.\n- 10 personas practican baloncesto y natación, pero no fútbol.\n- 30 personas practican deportes distintos al fútbol, la natación y el baloncesto.\n\nDe la información obtenida en la encuesta se deduce que por cada",
+        "difficulty": 1350,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "2 personas que practican natación hay 5 que practican baloncesto.",
+            "3 personas que practican fútbol hay 1 que practica natación.",
+            "4 personas que practican alguno de los tres deportes hay 1 que no practica ninguno de ellos.",
+            "5 personas que practican baloncesto hay 6 que practican fútbol."
+        ],
+        "correct_option": "4 personas que practican alguno de los tres deportes hay 1 que no practica ninguno de ellos.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-86f705d7c4",
+        "content": "Un club deportivo realizó una encuesta a 150 personas de una comunidad acerca de los deportes que les gusta practicar. Estos son los resultados:\n\n- 30 personas practican solamente fútbol.\n- 10 personas practican solamente natación.\n- 25 personas practican solamente baloncesto.\n- 15 personas practican fútbol, baloncesto y natación.\n- 10 personas practican fútbol y natación, pero no baloncesto.\n- 20 personas practican fútbol y baloncesto, pero no natación.\n- 10 personas practican baloncesto y natación, pero no fútbol.\n- 30 personas practican deportes distintos al fútbol, la natación y el baloncesto.\n\nDe las personas encuestadas, las que practican al menos fútbol, baloncesto o natación han sido invitadas a entrenamientos. Estos se realizan simultáneamente, formando grupos de igual número de personas con el mayor número de integrantes posible. En un día de entrenamiento NO sería posible que",
+        "difficulty": 1550,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "propiedades de las operaciones y notación científica",
+        "options": [
+            "6 grupos estén practicando fútbol.",
+            "9 grupos estén practicando natación.",
+            "10 grupos estén practicando fútbol.",
+            "15 grupos estén practicando natación."
+        ],
+        "correct_option": "15 grupos estén practicando natación.",
+        "tags": [
+            "Argumentación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-dee2c93fe0",
+        "content": "Para empacar artículos, una empresa construye cajas de forma cúbica, de cartón, con tapa y de arista $x$, usando el diseño de la figura. Las pestañas para pegar tienen 1 unidad de ancho.\n\nLa expresión que permite determinar la mínima cantidad de material requerido para la construcción de cada caja es",
+        "difficulty": 1450,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "$6x^2+7x$",
+            "$6x^2+7$",
+            "$3x(x+2)+3x^2$",
+            "$3(x+2)^2+3x^2$"
+        ],
+        "correct_option": "$6x^2+7x$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/h06120_21.webp"
+    },
+    {
+        "id": "S11-52dc0c9fe1",
+        "content": "En una fábrica de jabones en barra miden la calidad de sus productos atendiendo a la cantidad promedio de jabón que se disuelve en agua en una hora. Se considera de mayor calidad el jabón que muestre más resistencia al agua. La fábrica ofrece tres calidades, que se distinguen por los colores blanco, rosado y verde:\n\n| Color | Cantidad de jabón que se disuelve en agua en 1 h |\n|---|---|\n| Blanco ($b$) | $\\frac{1}{2}\\ \\text{cm}^3$ |\n| Rosado ($r$) | $\\frac{3}{4}\\ \\text{cm}^3$ |\n| Verde ($v$) | $\\frac{2}{3}\\ \\text{cm}^3$ |\n\nEl jefe de producción ha informado a los empleados que a partir de ahora se fabricarán jabones con capacidad de resistir el mismo tiempo sumergidos en agua, sin importar el color. Por esto, los trabajadores encargados de los empaques buscan una forma de determinar el volumen $V$ de cada jabón a partir del volumen del jabón blanco, $V_b$. Para facilitar esta labor, es conveniente usar las expresiones",
+        "difficulty": 1600,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "$V_v=\\frac{3}{2}-\\frac{t}{12}$ y $V_r=\\frac{3}{2}-t$",
+            "$V_v=\\frac{3}{2}+\\frac{V_b}{6}$ y $V_r=\\frac{3}{2}+2V_b$",
+            "$V_v=\\frac{1}{2}-\\frac{t}{6}$ y $V_r=\\frac{1}{2}-\\frac{t}{4}$",
+            "$V_r=V_b+\\frac{1}{2}V_b$ y $V_v=V_b+\\frac{1}{3}V_b$"
+        ],
+        "correct_option": "$V_r=V_b+\\frac{1}{2}V_b$ y $V_v=V_b+\\frac{1}{3}V_b$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-fe505d371b",
+        "content": "Para tratar la arritmia cardíaca (alteración del ritmo cardíaco) de un paciente, se aplica un medicamento al torrente sanguíneo en forma intravenosa. La concentración $C$ del medicamento después de $t$ horas está dada por la expresión $C(t)=\\frac{3{,}5\\,t}{t+1}$ mg/l, con $t\\ge 0$.\n\nLa concentración del medicamento en la sangre del paciente alcanza los 1,5 mg/l cuando",
+        "difficulty": 1250,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "$t=\\frac{1}{4}$",
+            "$t=\\frac{3}{4}$",
+            "$t=1$",
+            "$t=1\\frac{1}{4}$"
+        ],
+        "correct_option": "$t=\\frac{3}{4}$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-be30477222",
+        "content": "Para tratar la arritmia cardíaca (alteración del ritmo cardíaco) de un paciente, se aplica un medicamento al torrente sanguíneo en forma intravenosa. La concentración $C$ del medicamento después de $t$ horas está dada por la expresión $C(t)=\\frac{3{,}5\\,t}{t+1}$ mg/l, con $t\\ge 0$.\n\nRespecto a la concentración del medicamento en la sangre del paciente, NO es correcto afirmar que",
+        "difficulty": 1500,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "Si $t=1$, la concentración es 1,75 mg/l.",
+            "Para algún tiempo $t$ la concentración es 4,5 mg/l.",
+            "Si $t=6$, la concentración es 3 mg/l.",
+            "Para algún tiempo $t$ la concentración es $\\frac{1}{2}$ mg/l."
+        ],
+        "correct_option": "Para algún tiempo $t$ la concentración es 4,5 mg/l.",
+        "tags": [
+            "Argumentación",
+            "Contexto personal",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-e438afe376",
+        "content": "En el sistema de coordenadas cartesianas de la figura se ha representado la trayectoria parabólica del salto de una rana. El desplazamiento horizontal que alcanza la rana en un salto es de 3 metros y la altura máxima es de 1 metro.\n\nLa ecuación que describe la trayectoria del salto de la rana es",
+        "difficulty": 1450,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "$y=-\\left(x-\\frac{3}{2}\\right)^2+1$",
+            "$y=-\\frac{4}{9}x^2+\\frac{4}{3}x$",
+            "$y=-\\left(x+\\frac{3}{2}\\right)^2+1$",
+            "$y=-\\frac{4}{9}x^2-\\frac{4}{3}x$"
+        ],
+        "correct_option": "$y=-\\frac{4}{9}x^2+\\frac{4}{3}x$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/h06122_104.webp"
+    },
+    {
+        "id": "S11-72a937858e",
+        "content": "En el sistema de coordenadas cartesianas de la figura se ha representado la trayectoria parabólica del salto de una rana. El desplazamiento horizontal que alcanza la rana en un salto es de 3 metros y la altura máxima es de 1 metro.\n\nSi la rana se ha desplazado horizontalmente 1 m, la altura del salto en ese instante es $\\frac{8}{9}$ m. Cuando la rana se ha desplazado horizontalmente 2 m, la altura del salto es",
+        "difficulty": 1300,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "$\\frac{4}{9}$ m",
+            "$\\frac{8}{9}$ m",
+            "$\\frac{16}{9}$ m",
+            "$\\frac{17}{9}$ m"
+        ],
+        "correct_option": "$\\frac{8}{9}$ m",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/h06122_104.webp"
+    },
+    {
+        "id": "S11-157a30b039",
+        "content": "Una compañía fabrica dos productos, $X$ y $Y$. Para cada producto se requiere usar dos máquinas distintas, A y B. En la fabricación de una unidad del producto $X$ se requiere usar 3 horas la máquina A y 1 la B. Para fabricar una unidad del producto $Y$ se requieren 2 horas en la máquina A y 2 en la B. Se puede disponer de la máquina A las 24 horas del día, pero de la máquina B solo 16 horas diarias. Sean $x$ el número de unidades fabricadas del producto $X$ en un día y $y$ el número de unidades fabricadas del producto $Y$ en un día.\n\nSi la utilidad por unidad del producto $X$ es de 500 pesos y la utilidad por unidad del producto $Y$ es de 350 pesos, entonces la utilidad $U$ obtenida por producir $x$ unidades de $X$ y $y$ unidades de $Y$ es",
+        "difficulty": 1100,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "$U=500x+350y$",
+            "$U=350x+500y$",
+            "$U=500X+350Y$",
+            "$U=550X+500Y$"
+        ],
+        "correct_option": "$U=500x+350y$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-ea272a2f2e",
+        "content": "En un recipiente de forma cónica de 1 metro de radio y 2 metros de altura, con el vértice hacia abajo, se vierte agua a una velocidad constante, como se ilustra en la figura.\n\nCuando el nivel del agua en el tanque alcanza una altura de $h$ metros, la cantidad de agua que hace falta para llenar el tanque es",
+        "difficulty": 1650,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "$\\frac{2}{3}\\pi h$ metros cúbicos.",
+            "$\\frac{1}{12}\\pi h^3$ metros cúbicos.",
+            "$\\frac{1}{6}\\pi\\,(4-h^3)$ metros cúbicos.",
+            "$\\frac{1}{12}\\pi\\,(8-h^3)$ metros cúbicos."
+        ],
+        "correct_option": "$\\frac{1}{12}\\pi\\,(8-h^3)$ metros cúbicos.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/h06123_106.webp"
+    },
+    {
+        "id": "S11-66b4b62ee3",
+        "content": "Un pequeño conjunto cerrado tiene cinco casas formando un pentágono, como se ve en la figura; las casas están representadas por círculos. En el conjunto viven los señores Gómez, Hernández, López, Pérez y Vélez. Todas las casas del conjunto tienen una cantidad diferente de pisos. El señor Pérez lamenta que su casa sea considerada, según la ley, un edificio por tener cinco pisos, aunque también se alegra de tener la casa más alta del conjunto y no estar «a la sombra de los demás». ¿Cuál es el total de pisos construidos en el conjunto?",
+        "difficulty": 1100,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "propiedades de las operaciones y notación científica",
+        "options": [
+            "9",
+            "15",
+            "20",
+            "25"
+        ],
+        "correct_option": "15",
+        "tags": [
+            "Argumentación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/epa11_01.webp"
+    },
+    {
+        "id": "S11-3c400cbe70",
+        "content": "El dueño de un parque recreativo planea construir tres piscinas y decorar sus bordes con baldosas blancas y azules, tal como se muestra en las figuras 1, 2 y 3. Según la observación de las figuras, puede afirmarse correctamente que el número de baldosas",
+        "difficulty": 1200,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "Azules se incrementa en seis de una piscina a la del siguiente tamaño.",
+            "Blancas aumenta en ocho a medida que crece el tamaño de las piscinas.",
+            "Azules es el doble de la cantidad de baldosas blancas en cada piscina.",
+            "Blancas es la tercera parte de la cantidad de las baldosas azules."
+        ],
+        "correct_option": "Azules se incrementa en seis de una piscina a la del siguiente tamaño.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/epa11_07.webp"
+    },
+    {
+        "id": "S11-12bb932148",
+        "content": "La velocidad máxima de un auto es 100 km/h. Pilar afirma que, a su velocidad máxima, en 100 horas el auto avanzará 1 km. ¿Es verdadera la afirmación de Pilar?",
+        "difficulty": 850,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "No, porque a la velocidad máxima en una hora recorrerá 100 km.",
+            "Sí, porque al dividir la velocidad máxima entre 100 horas se obtiene 1 km.",
+            "No, porque en 100 horas el auto recorrerá 100 km.",
+            "Sí, porque al dividir 100 entre 1 se obtiene el valor 100."
+        ],
+        "correct_option": "No, porque a la velocidad máxima en una hora recorrerá 100 km.",
+        "tags": [
+            "Argumentación",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-d224b8044b",
+        "content": "En la recta se muestra la ubicación inicial de un pingüino; las unidades de la recta están en metros y el oriente queda hacia la derecha. El pingüino se mueve 6 metros al oriente, luego 2 metros al occidente y, finalmente, 3 metros al oriente. ¿Cuál de los siguientes procedimientos permite encontrar la posición final del pingüino?",
+        "difficulty": 950,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "propiedades de las operaciones y notación científica",
+        "options": [
+            "Sumar 6 metros y 3 metros, y restarle a esto 2 metros. Finalmente, restarle 5 metros a este resultado.",
+            "Sumar 6 metros y 3 metros, y restarle a esto 2 metros. Finalmente, sumarle 5 metros a este resultado.",
+            "Sumar 6 metros y 2 metros, y restarle a esto 3 metros. Finalmente, restarle 5 metros a este resultado.",
+            "Sumar 6 metros y 2 metros, y restarle a esto 3 metros. Finalmente, sumarle 5 metros a este resultado."
+        ],
+        "correct_option": "Sumar 6 metros y 3 metros, y restarle a esto 2 metros. Finalmente, sumarle 5 metros a este resultado.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/epa11_18.webp"
+    },
+    {
         "id": "S11-b9d420101d",
         "content": "La gráfica muestra los kilogramos de material reciclable recogidos por un barrio durante cuatro días. ¿Cuántos kilogramos más se recogieron el jueves que el martes?",
         "difficulty": 800,
@@ -3037,6 +3895,281 @@
         ]
     },
     {
+        "id": "S11-37e8d86d5a",
+        "content": "El propietario de dos distribuidoras de café ha obtenido la mayor utilidad por las ventas de las marcas El Cafetal y Buen Aroma, por lo cual decidió realizar entre sus clientes el sorteo de dos camionetas el 31 de diciembre, una en cada distribuidora. Por la compra de 20 kilos de cualquiera de las dos marcas de café, cada cliente recibirá una boleta para participar en el sorteo. Las gráficas de la figura representan las ventas de las dos marcas de café en las dos distribuidoras, de julio a diciembre.\n\nDe acuerdo con las ventas de café Buen Aroma realizadas en las dos distribuidoras, el dueño puede decir que",
+        "difficulty": 1200,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "Las ventas durante los seis meses superaron los 100 000 kilos en las dos distribuidoras.",
+            "Entre agosto y octubre se vendió la misma cantidad de kilos de café en las dos distribuidoras.",
+            "Para la venta total de octubre, las ventas en la distribuidora 1 superan en un 20 % a las ventas en la distribuidora 2.",
+            "Las ventas de noviembre a diciembre en la distribuidora 2 disminuyeron un 25 % respecto a las ventas en la distribuidora 1 en ese mismo periodo."
+        ],
+        "correct_option": "Las ventas durante los seis meses superaron los 100 000 kilos en las dos distribuidoras.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/h03029_58.webp"
+    },
+    {
+        "id": "S11-ded910c9e1",
+        "content": "El propietario de dos distribuidoras de café ha obtenido la mayor utilidad por las ventas de las marcas El Cafetal y Buen Aroma, por lo cual decidió realizar entre sus clientes el sorteo de dos camionetas el 31 de diciembre, una en cada distribuidora. Por la compra de 20 kilos de cualquiera de las dos marcas de café, cada cliente recibirá una boleta para participar en el sorteo. Las gráficas de la figura representan las ventas de las dos marcas de café en las dos distribuidoras, de julio a diciembre.\n\nEl propietario afirma en el informe final que en las distribuidoras 1 y 2 se obtuvo un promedio mensual de ventas de café de 20 167 kilos y 19 000 kilos, respectivamente. Usted justificaría estos datos diciendo que",
+        "difficulty": 1350,
+        "topic": "Estadística",
+        "subtopic": "promedio y rango",
+        "options": [
+            "La distribuidora 1 vendió 121 000 kilos de café y la distribuidora 2 vendió 114 000 kilos durante los seis meses.",
+            "El promedio mensual aproximado de ventas de café Buen Aroma en las dos distribuidoras fue 18 333 kilos, mientras que el promedio aproximado de venta de café El Cafetal fue 20 833 kilos.",
+            "El promedio mensual de ventas de la distribuidora 1 fue 10 500 kilos de café Buen Aroma y 9 667 kilos de El Cafetal, mientras que el de la distribuidora 2 fue 7 833 kilos de Buen Aroma y 11 167 kilos de El Cafetal.",
+            "Las dos distribuidoras alcanzaron ventas de 235 000 kilos de café de las dos marcas durante los seis meses."
+        ],
+        "correct_option": "La distribuidora 1 vendió 121 000 kilos de café y la distribuidora 2 vendió 114 000 kilos durante los seis meses.",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/h03029_58.webp"
+    },
+    {
+        "id": "S11-247e4f7683",
+        "content": "El propietario de dos distribuidoras de café ha obtenido la mayor utilidad por las ventas de las marcas El Cafetal y Buen Aroma, por lo cual decidió realizar entre sus clientes el sorteo de dos camionetas el 31 de diciembre, una en cada distribuidora. Por la compra de 20 kilos de cualquiera de las dos marcas de café, cada cliente recibirá una boleta para participar en el sorteo. Las gráficas de la figura representan las ventas de las dos marcas de café en las dos distribuidoras, de julio a diciembre.\n\nEl administrador debe presentar al propietario de las distribuidoras un informe en el cual aparezca una tabla con la información sobre las ventas de las dos marcas de café en las dos distribuidoras. ¿Cuál de las tablas A, B, C o D de la figura considera usted que debe aparecer en ese informe?",
+        "difficulty": 1300,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "La tabla A.",
+            "La tabla B.",
+            "La tabla C.",
+            "La tabla D."
+        ],
+        "correct_option": "La tabla B.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/h03029_60.webp"
+    },
+    {
+        "id": "S11-c84d126688",
+        "content": "El propietario de dos distribuidoras de café ha obtenido la mayor utilidad por las ventas de las marcas El Cafetal y Buen Aroma, por lo cual decidió realizar entre sus clientes el sorteo de dos camionetas el 31 de diciembre, una en cada distribuidora. Por la compra de 20 kilos de cualquiera de las dos marcas de café, cada cliente recibirá una boleta para participar en el sorteo. Las gráficas de la figura representan las ventas de las dos marcas de café en las dos distribuidoras, de julio a diciembre.\n\nUn cliente se ha enterado de que en cada distribuidora los números de las boletas entregadas serán registrados en el computador, para seleccionar aleatoriamente el número ganador. El cliente, que ha recibido la misma cantidad de boletas en las dos distribuidoras, desea saber en cuál distribuidora tiene más opción de ganar la camioneta. Usted le diría que en",
+        "difficulty": 1450,
+        "topic": "Estadística",
+        "subtopic": "probabilidad",
+        "options": [
+            "La distribuidora 1, porque entregó más boletas debido a que sus ventas fueron mayores a las obtenidas por la distribuidora 2 durante los seis meses.",
+            "La distribuidora 2, siempre y cuando ambas distribuidoras hayan entregado el máximo número de boletas por sus ventas durante los seis meses.",
+            "La distribuidora 1, siempre y cuando la cantidad de boletas entregadas allí sea menor que las entregadas en la distribuidora 2.",
+            "La distribuidora 2, porque al tener menores ventas respecto a la otra distribuidora hay un menor número de compradores y menor número de boletas entregadas."
+        ],
+        "correct_option": "La distribuidora 2, siempre y cuando ambas distribuidoras hayan entregado el máximo número de boletas por sus ventas durante los seis meses.",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/h03029_58.webp"
+    },
+    {
+        "id": "S11-54e5035040",
+        "content": "El director de la cárcel para hombres de Zararaga debe presentar al alcalde de la ciudad un informe sobre el número de presos que han ingresado a esta cárcel desde el mes de julio y cuántos de ellos son mayores de 65 años, ya que según el reglamento, si un preso es mayor de 65 años y tiene una enfermedad terminal, obtiene la casa por cárcel.\n\n| Mes | Número total de presos acumulado | Número de presos mayores de 65 años en cada mes |\n|---|---|---|\n| Julio | 44 | 12 |\n| Agosto | 86 | 9 |\n| Septiembre | 125 | 10 |\n| Octubre | 171 | 15 |\n| Noviembre | 199 | 15 |\n| Diciembre | 252 | 17 |\n\nTotal de presos que ingresaron en los últimos 6 meses: 252.\n\nEl director de la cárcel necesita incluir en el informe el promedio de presos que ingresaron a la cárcel en los últimos seis meses. El cálculo que requiere realizar para encontrar dicho promedio es",
+        "difficulty": 1100,
+        "topic": "Estadística",
+        "subtopic": "promedio y rango",
+        "options": [
+            "$\\frac{78}{6}$",
+            "$\\frac{252}{6}$",
+            "$\\frac{44+42+39+46+28+53}{6}+6$",
+            "$\\frac{44+86+125+171+199+252}{6}$"
+        ],
+        "correct_option": "$\\frac{252}{6}$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-e27fef4d63",
+        "content": "El director de la cárcel para hombres de Zararaga debe presentar al alcalde de la ciudad un informe sobre el número de presos que han ingresado a esta cárcel desde el mes de julio y cuántos de ellos son mayores de 65 años, ya que según el reglamento, si un preso es mayor de 65 años y tiene una enfermedad terminal, obtiene la casa por cárcel.\n\n| Mes | Número total de presos acumulado | Número de presos mayores de 65 años en cada mes |\n|---|---|---|\n| Julio | 44 | 12 |\n| Agosto | 86 | 9 |\n| Septiembre | 125 | 10 |\n| Octubre | 171 | 15 |\n| Noviembre | 199 | 15 |\n| Diciembre | 252 | 17 |\n\nTotal de presos que ingresaron en los últimos 6 meses: 252.\n\nAl final del año corrió el rumor de que un preso padece una enfermedad terminal. ¿Es posible determinar la probabilidad de que el preso obtenga la casa por cárcel?",
+        "difficulty": 1400,
+        "topic": "Estadística",
+        "subtopic": "probabilidad",
+        "options": [
+            "Sí, porque se tiene la información sobre el total de presos mayores de 65 años que ingresaron en los últimos 6 meses a la cárcel.",
+            "No, porque se desconoce en qué mes ingresó el preso.",
+            "Sí, porque se puede obtener de la tabla el número de presos menores y mayores de 65 años que ingresaron a la cárcel en cada mes.",
+            "No, porque la cantidad de presos menores de 65 años es mayor que la cantidad de presos mayores de 65 años que ingresaron a la cárcel."
+        ],
+        "correct_option": "Sí, porque se tiene la información sobre el total de presos mayores de 65 años que ingresaron en los últimos 6 meses a la cárcel.",
+        "tags": [
+            "Argumentación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-e42b630c34",
+        "content": "Para probar el efecto que tiene una vacuna aplicada a 516 ratones sanos, se realiza un experimento en un laboratorio. El experimento consiste en identificar durante algunas horas la regularidad en el porcentaje de ratones que se enferman al ser expuestos posteriormente al virus que ataca la vacuna. Las gráficas representan el porcentaje de ratones enfermos al cabo de la primera, segunda y tercera hora de iniciado el experimento: 25 %, 37,5 % y 43,75 %, respectivamente.\n\nRespecto al estado de los ratones con el paso del tiempo, NO es correcto afirmar que",
+        "difficulty": 1200,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "Al cabo de la primera hora hay 75 ratones sanos.",
+            "Al cabo de la primera hora hay 129 ratones enfermos.",
+            "Transcurridas dos horas y media hay más ratones sanos que enfermos.",
+            "Entre la segunda y la tercera hora el porcentaje de ratones enfermos aumentó en 6,25 puntos."
+        ],
+        "correct_option": "Al cabo de la primera hora hay 75 ratones sanos.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/h06120_13.webp"
+    },
+    {
+        "id": "S11-409fca1151",
+        "content": "Para probar el efecto que tiene una vacuna aplicada a 516 ratones sanos, se realiza un experimento en un laboratorio. El experimento consiste en identificar durante algunas horas la regularidad en el porcentaje de ratones que se enferman al ser expuestos posteriormente al virus que ataca la vacuna. Las gráficas representan el porcentaje de ratones enfermos al cabo de la primera, segunda y tercera hora de iniciado el experimento: 25 %, 37,5 % y 43,75 %, respectivamente.\n\nObservando los datos anteriores y considerando la regularidad en el porcentaje de ratones enfermos, un integrante del equipo de investigación representó en la última gráfica de la figura (50 %) el porcentaje de ratones enfermos al cabo de la cuarta hora de iniciado el experimento. Esta gráfica NO es correcta porque",
+        "difficulty": 1500,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "La información que se representa corresponde al porcentaje de ratones enfermos al cabo de la quinta hora de iniciado el experimento.",
+            "Al cabo de la cuarta hora de iniciado el experimento debería haber 3,125 % menos ratones enfermos que los representados.",
+            "La información que se representa corresponde al porcentaje de ratones enfermos al cabo de tres horas y media de iniciado el experimento.",
+            "Al cabo de la cuarta hora de iniciado el experimento debería haber 56,25 % de ratones enfermos."
+        ],
+        "correct_option": "Al cabo de la cuarta hora de iniciado el experimento debería haber 3,125 % menos ratones enfermos que los representados.",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/h06120_14.webp"
+    },
+    {
+        "id": "S11-4987714eec",
+        "content": "Para probar el efecto que tiene una vacuna aplicada a 516 ratones sanos, se realiza un experimento en un laboratorio. El experimento consiste en identificar durante algunas horas la regularidad en el porcentaje de ratones que se enferman al ser expuestos posteriormente al virus que ataca la vacuna. Las gráficas representan el porcentaje de ratones enfermos al cabo de la primera, segunda y tercera hora de iniciado el experimento: 25 %, 37,5 % y 43,75 %, respectivamente.\n\nLuego de resultar infectado con el virus, un ratón tiene tan solo un 35 % de probabilidad de sobrevivir. Según esto, si se hubiera suspendido el experimento al cabo de la primera hora de iniciado, el número de ratones vivos, unas horas más tarde, posiblemente sería 432. Esta afirmación es",
+        "difficulty": 1550,
+        "topic": "Estadística",
+        "subtopic": "probabilidad",
+        "options": [
+            "Falsa, porque de los 516 ratones morirían 129.",
+            "Falsa, porque al cabo de esta hora habría aproximadamente 180 ratones vivos.",
+            "Verdadera, porque sobrevivirían 65 ratones de los 387 que se contagiaron con el virus.",
+            "Verdadera, porque al cabo de esta hora lograrían sobrevivir 45 ratones de los infectados."
+        ],
+        "correct_option": "Verdadera, porque al cabo de esta hora lograrían sobrevivir 45 ratones de los infectados.",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/h06120_13.webp"
+    },
+    {
+        "id": "S11-d852c5fe63",
+        "content": "Un club deportivo realizó una encuesta a 150 personas de una comunidad acerca de los deportes que les gusta practicar. Estos son los resultados:\n\n- 30 personas practican solamente fútbol.\n- 10 personas practican solamente natación.\n- 25 personas practican solamente baloncesto.\n- 15 personas practican fútbol, baloncesto y natación.\n- 10 personas practican fútbol y natación, pero no baloncesto.\n- 20 personas practican fútbol y baloncesto, pero no natación.\n- 10 personas practican baloncesto y natación, pero no fútbol.\n- 30 personas practican deportes distintos al fútbol, la natación y el baloncesto.\n\nUsando la información obtenida en la encuesta se elaboraron las gráficas 1 y 2 de la figura. En la gráfica 2, D son las personas que practican algún deporte, F las que practican fútbol, N las que practican natación y B las que practican baloncesto. Con relación a estas gráficas, es posible afirmar que de la información de la",
+        "difficulty": 1250,
+        "topic": "Estadística",
+        "subtopic": "conjuntos: unión, intersección y contenencia",
+        "options": [
+            "Gráfica 2 se puede deducir que 55 personas practican solamente dos deportes.",
+            "Gráfica 2 se puede determinar el número de personas que practican solo un deporte.",
+            "Gráfica 1 se puede deducir que 40 personas no practican ninguno de los tres deportes.",
+            "Gráfica 1 se puede determinar el número de personas que practican al menos un deporte."
+        ],
+        "correct_option": "Gráfica 2 se puede determinar el número de personas que practican solo un deporte.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/h06120_18.webp"
+    },
+    {
+        "id": "S11-1daed3e038",
+        "content": "Una empresa de transporte cuenta con tres modelos de vehículos para cubrir tres rutas los lunes, miércoles y viernes. La tabla 1 muestra el número de vehículos por modelo y ruta. La tabla 2 muestra el consumo diario de gasolina (en galones) por modelo.\n\n**Tabla 1**\n\n| Ruta | Modelo A | Modelo B | Modelo C |\n|---|---|---|---|\n| 1 | 3 | 8 | 5 |\n| 2 | 0 | 9 | 8 |\n| 3 | 1 | 5 | 7 |\n\n**Tabla 2**\n\n| Modelo | Lunes | Miércoles | Viernes |\n|---|---|---|---|\n| A | 10 | 9 | 8,5 |\n| B | 7,5 | 6,4 | 7 |\n| C | 6 | 5,75 | 6 |\n\nLa afirmación «la ruta 2 es la que más gasolina gasta en la semana» es",
+        "difficulty": 1450,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "Falsa, porque es la ruta 1.",
+            "Verdadera, porque es la ruta que tiene más vehículos.",
+            "Falsa, porque esta ruta gasta menos gasolina el miércoles.",
+            "Verdadera, porque esta ruta es la que más gasolina gasta el día lunes."
+        ],
+        "correct_option": "Falsa, porque es la ruta 1.",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-d695231c2f",
+        "content": "En una institución escolar, de un grupo de 10 estudiantes conformado por 6 hombres y 4 mujeres, se van a elegir por votación: 1 personero, 1 representante al consejo directivo y 3 representantes al consejo estudiantil (para ocupar los cargos de presidente, secretario y tesorero).\n\nSi fueran elegidos 3 hombres para ocupar los cargos del consejo estudiantil, el número de consejos diferentes que se podrían formar es",
+        "difficulty": 1350,
+        "topic": "Estadística",
+        "subtopic": "combinaciones y permutaciones",
+        "options": [
+            "4",
+            "6",
+            "15",
+            "20"
+        ],
+        "correct_option": "20",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-844f9220eb",
+        "content": "Un docente ha preseleccionado algunos estudiantes para realizar una actividad deportiva. Como todos cumplen los requisitos necesarios, el docente va a escoger al azar solamente a un grupo de 3 estudiantes y encuentra que puede hacer 10 posibles selecciones. ¿Cuántos estudiantes conforman el grupo preseleccionado?",
+        "difficulty": 1250,
+        "topic": "Estadística",
+        "subtopic": "combinaciones y permutaciones",
+        "options": [
+            "13",
+            "10",
+            "6",
+            "5"
+        ],
+        "correct_option": "5",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-307ba4ff31",
+        "content": "Se realizó una encuesta a 200 clientes de una empresa de telecomunicaciones para saber cómo califican la calidad del servicio que reciben. La gráfica muestra los porcentajes de las calificaciones dadas por los clientes. ¿Cuál afirmación es verdadera acerca de los resultados de la encuesta?",
+        "difficulty": 1100,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "Más de 30 clientes consideran que la calidad del servicio que ofrece la empresa es excelente.",
+            "Menos de 50 clientes consideran que la calidad del servicio que ofrece la empresa es regular.",
+            "Menos de 55 clientes están satisfechos con el servicio que ofrece la empresa.",
+            "Más de 60 clientes consideran que la calidad del servicio que ofrece la empresa es buena."
+        ],
+        "correct_option": "Más de 60 clientes consideran que la calidad del servicio que ofrece la empresa es buena.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/epa11_09.webp"
+    },
+    {
         "id": "S11-83ce98257b",
         "content": "En el plano de un barrio, la biblioteca está en $(2,1)$ y el puesto de salud en $(2,6)$. Cada unidad representa una cuadra. ¿Cuál es la distancia en línea recta entre ambos lugares?",
         "difficulty": 800,
@@ -4256,5 +5389,585 @@
             "Contexto matemático",
             "Contenido genérico"
         ]
+    },
+    {
+        "id": "S11-feea4103e7",
+        "content": "En un club deportivo tienen 3 cubos numerados del 1 al 3, como se muestra en la figura, que se utilizan en el momento de entregar las medallas de oro, plata y bronce a los ganadores de cada competencia. La arista del cubo 1 mide $x$, la del cubo 2 mide $\\frac{x}{2}$ y la del cubo 3 mide $\\frac{x}{4}$.\n\nSi se cambian los cubos 2 y 3 por cajas de base rectangular que tienen el mismo ancho y alto que los cubos 2 y 3, respectivamente, pero cada una con largo igual a la arista del cubo 1, y se numeran 4 y 5, respectivamente, se puede decir que",
+        "difficulty": 1350,
+        "topic": "Geometría",
+        "subtopic": "sólidos y sus medidas",
+        "options": [
+            "Las cajas 4 y 5 tienen el mismo volumen, y este es el doble del volumen del cubo 2.",
+            "El área total de la caja 5 es tres veces el área total del cubo 3, y el área total de la caja 4 es menor que el doble del área total del cubo 2.",
+            "El volumen de la caja 4 es el doble del volumen del cubo 2, y el volumen de la caja 5 es cuatro veces el volumen del cubo 3.",
+            "El área total de las cajas 4 y 5 es la misma y esta es cuatro veces el área total del cubo 3."
+        ],
+        "correct_option": "El volumen de la caja 4 es el doble del volumen del cubo 2, y el volumen de la caja 5 es cuatro veces el volumen del cubo 3.",
+        "tags": [
+            "Argumentación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/h03029_47.webp"
+    },
+    {
+        "id": "S11-cc26117049",
+        "content": "En la figura se muestra una vista de una escalera construida en un centro comercial: tiene seis escalones de alto $x$ y ancho $x$, la base de la escalera mide $5x$, $h$ es su altura, la zona 1 es la pared sombreada bajo la baranda y la zona 2 es la pared no sombreada.\n\nDe acuerdo con el dibujo presentado, es posible afirmar que",
+        "difficulty": 1250,
+        "topic": "Geometría",
+        "subtopic": "congruencia y semejanza",
+        "options": [
+            "Mientras la razón entre el ancho de un escalón y la base de la escalera es de 1 a 5, la razón entre el ancho de un escalón y la altura de la escalera es de 6 a 1.",
+            "Mientras la razón entre la altura de la escalera y el ancho de un escalón es de 6 a 1, la razón entre el largo de un escalón y la base de la escalera es de 1 a 1.",
+            "Mientras la razón entre la altura de la escalera y la base de la escalera es de 1 a 1, la razón entre el alto de un escalón y la altura de la escalera es de 1 a 6.",
+            "Mientras la razón entre el alto y el ancho de un escalón es de 1 a 1, la razón entre el alto y el largo de un escalón es de 1 a 5."
+        ],
+        "correct_option": "Mientras la razón entre la altura de la escalera y la base de la escalera es de 1 a 1, la razón entre el alto de un escalón y la altura de la escalera es de 1 a 6.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto comunitario",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/h03029_54.webp"
+    },
+    {
+        "id": "S11-678d29a647",
+        "content": "En la figura se muestra una vista de una escalera construida en un centro comercial: tiene seis escalones de alto $x$ y ancho $x$, la base de la escalera mide $5x$, $h$ es su altura, la zona 1 es la pared sombreada bajo la baranda y la zona 2 es la pared no sombreada.\n\nSe necesita calcular el área de la parte sombreada (1) de la escalera para saber la cantidad de papel de colgadura que se utilizará para cubrirla. Para esto se debe",
+        "difficulty": 1350,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "Hallar el área del triángulo cuya base es la base de la escalera y con altura $h$, y sumarle 3 veces el área de un cuadrado de lado $x$.",
+            "Determinar el número de triángulos de área $x^2$ con los que se puede cubrir la parte sombreada y multiplicarlo por 2.",
+            "Hallar el área del triángulo cuya base es la base de la escalera y con altura $h$, y sumarle 6 veces el área de un cuadrado de lado $x$.",
+            "Determinar el número de cuadrados de área $x^2$ que se necesitan para cubrirla."
+        ],
+        "correct_option": "Hallar el área del triángulo cuya base es la base de la escalera y con altura $h$, y sumarle 3 veces el área de un cuadrado de lado $x$.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/h03029_54.webp"
+    },
+    {
+        "id": "S11-68366faed1",
+        "content": "En la figura se muestra una vista de una escalera construida en un centro comercial: tiene seis escalones de alto $x$ y ancho $x$, la base de la escalera mide $5x$, $h$ es su altura, la zona 1 es la pared sombreada bajo la baranda y la zona 2 es la pared no sombreada.\n\nEs suficiente conocer la longitud del pasamanos de la baranda para conocer el largo de cada escalón, porque",
+        "difficulty": 1450,
+        "topic": "Geometría",
+        "subtopic": "teoremas de Pitágoras y Tales",
+        "options": [
+            "Al conocerla, encontramos la altura de la escalera, y como se conoce el número de escalones, podemos determinar el valor de $x$.",
+            "Al conocerla, encontramos la longitud de la base de la escalera y con esta el largo de cada escalón, puesto que este es $\\frac{5}{6}$ de la longitud de la base de la escalera.",
+            "La longitud del largo de la baranda es igual a la altura de la escalera y con esto se determina el largo de los escalones.",
+            "La razón entre el largo de la baranda y el número de escalones es igual a $x$."
+        ],
+        "correct_option": "Al conocerla, encontramos la altura de la escalera, y como se conoce el número de escalones, podemos determinar el valor de $x$.",
+        "tags": [
+            "Argumentación",
+            "Contexto comunitario",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/h03029_54.webp"
+    },
+    {
+        "id": "S11-fe25de1029",
+        "content": "En la figura se muestra una vista de una escalera construida en un centro comercial: tiene seis escalones de alto $x$ y ancho $x$, la base de la escalera mide $5x$, $h$ es su altura, la zona 1 es la pared sombreada bajo la baranda y la zona 2 es la pared no sombreada.\n\nSi conocemos el área de la pared no sombreada (2), es posible determinar el largo de un tapete que cubre exactamente la escalera, porque",
+        "difficulty": 1500,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "El área del tapete que se necesita para cubrir la escalera es el cuádruple del área de la pared y con esto podemos hallar las dimensiones del tapete.",
+            "Con el área de la pared podemos conocer el área de un cuadrado de lado $x$ y con esto conocemos el largo del tapete.",
+            "El área del tapete que se necesita para cubrir la escalera es el doble del área de la pared.",
+            "El área del tapete es la mitad del área de la pared y con esto podemos hallar las dimensiones del tapete."
+        ],
+        "correct_option": "El área del tapete que se necesita para cubrir la escalera es el cuádruple del área de la pared y con esto podemos hallar las dimensiones del tapete.",
+        "tags": [
+            "Argumentación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/h03029_54.webp"
+    },
+    {
+        "id": "S11-df9f3ab58a",
+        "content": "A un triángulo equilátero $ABC$ de 75 cm de perímetro se le quitan, en las esquinas, tres triángulos también equiláteros de 5 cm de lado, como se muestra en la figura.\n\nEl perímetro de la zona sombreada puede ser calculado así:",
+        "difficulty": 1150,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "A 75 cm le restamos el perímetro de cada uno de los triángulos de 5 cm de lado.",
+            "A 75 cm le restamos el perímetro de uno de los triángulos de 5 cm de lado.",
+            "Calculamos la medida de cada uno de los lados de la figura sombreada y luego sumamos estos valores.",
+            "A cada lado del triángulo $ABC$ le restamos 10 cm y luego multiplicamos ese valor por 3."
+        ],
+        "correct_option": "A 75 cm le restamos el perímetro de uno de los triángulos de 5 cm de lado.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/h03029_63.webp"
+    },
+    {
+        "id": "S11-d9d45c9dde",
+        "content": "A un triángulo equilátero $ABC$ de 75 cm de perímetro se le quitan, en las esquinas, tres triángulos también equiláteros de 5 cm de lado, como se muestra en la figura.\n\nEs posible quitar triángulos equiláteros de las esquinas del triángulo $ABC$, buscando que el polígono que se forma en el interior sea siempre de 6 lados, solo si el lado de cada uno de estos triángulos",
+        "difficulty": 1500,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "Es mayor o igual a 0, pero menor que la mitad de la longitud del lado del triángulo $ABC$.",
+            "Es mayor que 0, pero menor o igual que la mitad de la longitud del lado del triángulo $ABC$.",
+            "Es mayor que 0, pero menor que la mitad de la longitud del lado del triángulo $ABC$.",
+            "Está entre 0 y la mitad de la longitud del lado del triángulo $ABC$."
+        ],
+        "correct_option": "Es mayor que 0, pero menor que la mitad de la longitud del lado del triángulo $ABC$.",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/h03029_63.webp"
+    },
+    {
+        "id": "S11-371a4d0e23",
+        "content": "A un triángulo equilátero $ABC$ de 75 cm de perímetro se le quitan, en las esquinas, tres triángulos también equiláteros de 5 cm de lado, como se muestra en la figura.\n\nSuponga que la longitud de los lados de los triángulos de las esquinas del triángulo $ABC$ es exactamente la mitad de la longitud del lado de dicho triángulo. Entonces, es cierto afirmar que",
+        "difficulty": 1400,
+        "topic": "Geometría",
+        "subtopic": "congruencia y semejanza",
+        "options": [
+            "El polígono interior es congruente con cualquiera de los triángulos de las esquinas.",
+            "El perímetro del polígono interior es la tercera parte del perímetro del triángulo $ABC$.",
+            "El polígono que se forma en el interior no altera el perímetro del triángulo $ABC$.",
+            "El área del polígono interior es la tercera parte del área del triángulo $ABC$."
+        ],
+        "correct_option": "El polígono interior es congruente con cualquiera de los triángulos de las esquinas.",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/h03029_63.webp"
+    },
+    {
+        "id": "S11-a3b6c87a65",
+        "content": "Don Juan desea medir el perímetro de una extensión de tierra, pero decide medirla con sus pies. La forma de medir consiste en dar pasos de tal manera que la punta de un pie toque el talón del otro. Parte del punto A bordeando la extensión en el sentido 1, pero cuando llega al punto B decide delegar a su hijo Carlitos, de 8 años, para que continúe con su labor. Carlitos cuenta pasos hasta el punto de salida de su padre (A). En total, Don Juan dio 288 pasos y Carlitos 432 pasos.\n\nDon Juan compra un nuevo terreno contiguo al suyo. Mide el perímetro del nuevo terreno con sus pies, obteniendo la misma medida que la del anterior. Sobre las áreas de los terrenos se puede afirmar que",
+        "difficulty": 1250,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "Los dos terrenos poseen la misma área.",
+            "El nuevo terreno puede tener un área distinta a la del antiguo terreno.",
+            "El perímetro no es suficiente para concluir algo sobre las áreas de los terrenos.",
+            "Para comprar un terreno de mayor área, este debe tener un perímetro mayor."
+        ],
+        "correct_option": "El nuevo terreno puede tener un área distinta a la del antiguo terreno.",
+        "tags": [
+            "Argumentación",
+            "Contexto personal",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/h03029_66.webp"
+    },
+    {
+        "id": "S11-a2ffe6b6c5",
+        "content": "La siguiente secuencia de figuras fue utilizada en el desarrollo de una clase de matemáticas.\n\nNumere ahora los cuadrados de cualquier figura, de fuera hacia dentro. Así, por ejemplo, en la figura de la posición cuatro, al último cuadrado inscrito le corresponde el número 5. Observe ahora lo siguiente: en cualquier figura, a partir de la segunda, si a un cuadrado le corresponde el número $n$, la longitud de su lado equivale a la mitad de la longitud del lado del cuadrado $n-2$. Esta afirmación se puede sustentar diciendo que",
+        "difficulty": 1400,
+        "topic": "Geometría",
+        "subtopic": "congruencia y semejanza",
+        "options": [
+            "El perímetro del cuadrado 1 es cuatro veces el perímetro del cuadrado 4.",
+            "La medida de dos lados del cuadrado 1 equivale a la medida de tres lados del cuadrado 3.",
+            "El perímetro del cuadrado 1 es cuatro veces el perímetro del cuadrado 5.",
+            "La longitud de un lado del cuadrado 2 equivale al doble de la longitud de un lado del cuadrado 3."
+        ],
+        "correct_option": "El perímetro del cuadrado 1 es cuatro veces el perímetro del cuadrado 5.",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/h03028_107.webp"
+    },
+    {
+        "id": "S11-2a116458e7",
+        "content": "En una industria construyen un tanque de forma cónica de radio 5 dm y altura 15 dm para el almacenamiento de agua, pero por una falla en su construcción pierde agua a razón de $1\\ \\text{dm}^3$ por minuto. La figura 1 muestra la forma y las dimensiones del tanque y la figura 2, su sección transversal en un instante $t$: $h$ es la altura del agua, $r$ el radio de su superficie y $x$ la parte vacía.\n\nEn la figura 2 se hace una representación de la sección transversal del tanque en un instante $t$. De la representación se puede deducir la siguiente proporción:",
+        "difficulty": 1350,
+        "topic": "Geometría",
+        "subtopic": "congruencia y semejanza",
+        "options": [
+            "$\\frac{15-x}{5}=\\frac{15}{r}$",
+            "$\\frac{x}{15}=\\frac{r}{5}$",
+            "$\\frac{15-x}{15}=\\frac{r}{5}$",
+            "$\\frac{x}{5}=\\frac{15}{r}$"
+        ],
+        "correct_option": "$\\frac{15-x}{15}=\\frac{r}{5}$",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto laboral",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/h03prof_113.webp"
+    },
+    {
+        "id": "S11-87a21a2df4",
+        "content": "Para empacar artículos, una empresa construye cajas de forma cúbica, de cartón, con tapa y de arista $x$, usando el diseño de la figura. Las pestañas para pegar tienen 1 unidad de ancho.\n\nPara empacar otros artículos, la empresa decide diseñar cajas cúbicas cuya arista sea el doble de la arista de la caja original. La capacidad de la nueva caja es",
+        "difficulty": 1200,
+        "topic": "Geometría",
+        "subtopic": "sólidos y sus medidas",
+        "options": [
+            "Dos veces la capacidad de la caja original.",
+            "Cuatro veces la capacidad de la caja original.",
+            "Seis veces la capacidad de la caja original.",
+            "Ocho veces la capacidad de la caja original."
+        ],
+        "correct_option": "Ocho veces la capacidad de la caja original.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/h06120_21.webp"
+    },
+    {
+        "id": "S11-89a52bfa34",
+        "content": "Para la señalización de las diferentes vías de transporte se recortan de láminas de aluminio dos tipos de moldes: el molde tipo I es un círculo de radio $\\frac{x}{2}$ y el molde tipo II es un cuadrado de lado $x$, con $x$ en centímetros, como se muestra en la figura.\n\nPor disposiciones generales, debe pintarse un molde tipo I de tal forma que la mitad de él sea de color blanco. Para construir un diseño ajustado a lo pedido, puede recurrirse a",
+        "difficulty": 1650,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "Indicar, dentro del molde, una circunferencia de radio $\\frac{x}{4}$ y pintar su interior de blanco.",
+            "Trazar dos diámetros perpendiculares y unir sus extremos formando un cuadrilátero. El interior del cuadrilátero será la región en blanco.",
+            "Trazar dos pares de diámetros perpendiculares y unir sus extremos formando un octágono. El interior del octágono será la región en blanco.",
+            "Indicar, dentro del molde, una circunferencia de diámetro igual a la distancia entre los puntos de la circunferencia del molde determinados por dos radios perpendiculares, y pintar su interior de blanco."
+        ],
+        "correct_option": "Indicar, dentro del molde, una circunferencia de diámetro igual a la distancia entre los puntos de la circunferencia del molde determinados por dos radios perpendiculares, y pintar su interior de blanco.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/h06121_57.webp"
+    },
+    {
+        "id": "S11-a2113eac84",
+        "content": "Se quiere construir una carretera que comunique las ciudades $A$ y $C$, pasando por cierto punto $P$ que se encuentra ubicado entre las ciudades $A$ y $B$, como se muestra en la figura: $AB=40$ km, $BC=20$ km, el ángulo en $B$ es recto, $\\alpha$ es el ángulo en $A$ y $\\beta$ el ángulo $CPB$.\n\nA partir de la información que se presenta en la figura, es posible determinar la longitud $L$ de la carretera que se va a construir usando la expresión",
+        "difficulty": 1650,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "$L=40+\\frac{20}{\\operatorname{sen}\\beta}$",
+            "$L=\\frac{20}{\\tan\\beta}+\\frac{20}{\\operatorname{sen}\\beta}$",
+            "$L=\\frac{20\\,(1-\\cos\\beta)}{\\operatorname{sen}\\beta}+40$",
+            "$L=60+\\frac{20}{\\tan\\beta}$"
+        ],
+        "correct_option": "$L=\\frac{20\\,(1-\\cos\\beta)}{\\operatorname{sen}\\beta}+40$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/h06122_101.webp"
+    },
+    {
+        "id": "S11-61cbaf6bc5",
+        "content": "La órbita del cometa Halley es elíptica y su excentricidad ($e$) es 0,9. La menor distancia a la que el cometa pasa del Sol es aproximadamente 0,6 UA (unidades astronómicas). La figura ilustra la órbita del cometa: $c$ es la distancia del centro de la elipse a cualquiera de los focos, en uno de los focos está el Sol y $2a$ es la longitud del eje mayor. Además, $e=\\frac{\\text{distancia del centro al foco}}{\\text{distancia del centro a cualquiera de los vértices}}$.\n\nLa menor distancia a la que el cometa pasa del Sol es",
+        "difficulty": 1350,
+        "topic": "Geometría",
+        "subtopic": "coordenadas cartesianas",
+        "options": [
+            "$a-c$",
+            "$c-a$",
+            "$a+c$",
+            "$2a-c$"
+        ],
+        "correct_option": "$a-c$",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/h06122_107.webp"
+    },
+    {
+        "id": "S11-76db755ee7",
+        "content": "La órbita del cometa Halley es elíptica y su excentricidad ($e$) es 0,9. La menor distancia a la que el cometa pasa del Sol es aproximadamente 0,6 UA (unidades astronómicas). La figura ilustra la órbita del cometa: $c$ es la distancia del centro de la elipse a cualquiera de los focos, en uno de los focos está el Sol y $2a$ es la longitud del eje mayor. Además, $e=\\frac{\\text{distancia del centro al foco}}{\\text{distancia del centro a cualquiera de los vértices}}$.\n\nLa distancia máxima entre el Sol y el cometa es",
+        "difficulty": 1650,
+        "topic": "Geometría",
+        "subtopic": "coordenadas cartesianas",
+        "options": [
+            "10,8 UA",
+            "11,4 UA",
+            "12 UA",
+            "17,4 UA"
+        ],
+        "correct_option": "11,4 UA",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/h06122_107.webp"
+    },
+    {
+        "id": "S11-1f412a2183",
+        "content": "La órbita del cometa Halley es elíptica y su excentricidad ($e$) es 0,9. La menor distancia a la que el cometa pasa del Sol es aproximadamente 0,6 UA (unidades astronómicas). La figura ilustra la órbita del cometa: $c$ es la distancia del centro de la elipse a cualquiera de los focos, en uno de los focos está el Sol y $2a$ es la longitud del eje mayor. Además, $e=\\frac{\\text{distancia del centro al foco}}{\\text{distancia del centro a cualquiera de los vértices}}$.\n\nLa suma de las distancias del cometa a los focos es",
+        "difficulty": 1400,
+        "topic": "Geometría",
+        "subtopic": "coordenadas cartesianas",
+        "options": [
+            "$2a$",
+            "$2c$",
+            "$2a+c$",
+            "$a+c$"
+        ],
+        "correct_option": "$2a$",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/h06122_107.webp"
+    },
+    {
+        "id": "S11-0b540eb3ef",
+        "content": "Al realizar el diseño de un edificio, el arquitecto propone que el ascensor sea panorámico, es decir, que tenga total visibilidad hacia el exterior desde sus caras laterales, excepto la trasera, como se muestra en el dibujo: el ascensor mide 150 cm de frente, 90 cm de fondo y 210 cm de alto. Para armar las caras laterales que forman la parte que tiene visibilidad se deben comprar piezas de vidrio del mismo tamaño.\n\nSi se quieren armar las caras laterales de la parte visible usando un número exacto de piezas de vidrio, de las siguientes piezas la que NO se debe comprar es",
+        "difficulty": 1450,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "Un triángulo rectángulo de 25 cm de base y 70 cm de altura.",
+            "Un triángulo rectángulo de 15 cm de base y 30 cm de altura.",
+            "Un rectángulo de 15 cm de ancho y 30 cm de alto.",
+            "Un rectángulo de 30 cm de ancho y 42 cm de alto."
+        ],
+        "correct_option": "Un triángulo rectángulo de 25 cm de base y 70 cm de altura.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/h06123_103.webp"
+    },
+    {
+        "id": "S11-364e2dc840",
+        "content": "Al realizar el diseño de un edificio, el arquitecto propone que el ascensor sea panorámico, es decir, que tenga total visibilidad hacia el exterior desde sus caras laterales, excepto la trasera, como se muestra en el dibujo: el ascensor mide 150 cm de frente, 90 cm de fondo y 210 cm de alto. Para armar las caras laterales que forman la parte que tiene visibilidad se deben comprar piezas de vidrio del mismo tamaño.\n\nEl arquitecto tiene escrita entre sus notas la expresión $210\\times(150+90+90)$. El cálculo de esta expresión permite determinar",
+        "difficulty": 1150,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "El área de la parte panorámica.",
+            "El perímetro de la parte panorámica.",
+            "El número de piezas necesarias para construir la parte panorámica.",
+            "El área de cada una de las piezas necesarias para construir la parte panorámica."
+        ],
+        "correct_option": "El área de la parte panorámica.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/h06123_103.webp"
+    },
+    {
+        "id": "S11-30759dc209",
+        "content": "En un recipiente de forma cónica de 1 metro de radio y 2 metros de altura, con el vértice hacia abajo, se vierte agua a una velocidad constante, como se ilustra en la figura.\n\nEn el instante en que el radio de la superficie del agua es 0,25 metros, dicha superficie se encuentra a una distancia de",
+        "difficulty": 1350,
+        "topic": "Geometría",
+        "subtopic": "congruencia y semejanza",
+        "options": [
+            "0,5 metros del borde superior del tanque.",
+            "1 metro de la tapa del tanque.",
+            "1,5 metros de la tapa del tanque.",
+            "2 metros de la tapa del tanque."
+        ],
+        "correct_option": "1,5 metros de la tapa del tanque.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/h06123_106.webp"
+    },
+    {
+        "id": "S11-feabf2712f",
+        "content": "En un recipiente de forma cónica de 1 metro de radio y 2 metros de altura, con el vértice hacia abajo, se vierte agua a una velocidad constante, como se ilustra en la figura.\n\nCuando el nivel del agua en el tanque alcanza una altura de 1 metro, la cantidad de agua que hace falta para llenar el tanque es",
+        "difficulty": 1550,
+        "topic": "Geometría",
+        "subtopic": "sólidos y sus medidas",
+        "options": [
+            "$\\frac{\\pi}{12}$ metros cúbicos.",
+            "$\\frac{\\pi}{3}$ metros cúbicos.",
+            "$\\frac{2}{3}\\pi$ metros cúbicos.",
+            "$\\frac{7}{12}\\pi$ metros cúbicos."
+        ],
+        "correct_option": "$\\frac{7}{12}\\pi$ metros cúbicos.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/h06123_106.webp"
+    },
+    {
+        "id": "S11-1d437d6fd5",
+        "content": "La gráfica ilustra el diseño que corresponde a la instalación de una torre de comunicación sostenida en el piso por dos cables, cada uno formando un ángulo de 30° con el piso. Los puntos de amarre de los cables en el piso tienen una separación de 12 metros, y los puntos de amarre de los cables a la torre la dividen en 3 partes iguales de la misma longitud.\n\nDel amarre en el piso del cable más largo al pie de la torre hay una distancia de",
+        "difficulty": 1500,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "4 metros.",
+            "6 metros.",
+            "8 metros.",
+            "12 metros."
+        ],
+        "correct_option": "8 metros.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/h06123_109.webp"
+    },
+    {
+        "id": "S11-3612ed70c9",
+        "content": "La gráfica ilustra el diseño que corresponde a la instalación de una torre de comunicación sostenida en el piso por dos cables, cada uno formando un ángulo de 30° con el piso. Los puntos de amarre de los cables en el piso tienen una separación de 12 metros, y los puntos de amarre de los cables a la torre la dividen en 3 partes iguales de la misma longitud.\n\nLa altura de la torre, en metros, es",
+        "difficulty": 1600,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "$4\\tan 30°$",
+            "$6\\tan 60°$",
+            "$8\\tan 60°$",
+            "$12\\tan 30°$"
+        ],
+        "correct_option": "$12\\tan 30°$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/h06123_109.webp"
+    },
+    {
+        "id": "S11-f787aeb42d",
+        "content": "La gráfica ilustra el diseño que corresponde a la instalación de una torre de comunicación sostenida en el piso por dos cables, cada uno formando un ángulo de 30° con el piso. Los puntos de amarre de los cables en el piso tienen una separación de 12 metros, y los puntos de amarre de los cables a la torre la dividen en 3 partes iguales de la misma longitud.\n\nSi se modifica el diseño, ubicando los amarres de los cables a la torre en su punto medio, y los amarres del piso se ubican cada uno a 6 metros del pie de la torre, entonces en el nuevo diseño la cantidad de cable requerido es",
+        "difficulty": 1700,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "Igual a la cantidad de cable requerido en el diseño original.",
+            "Mayor que la cantidad de cable requerido en el diseño original.",
+            "La mitad de la cantidad de cable requerido en el diseño original.",
+            "La tercera parte de la cantidad de cable requerido en el diseño original."
+        ],
+        "correct_option": "Igual a la cantidad de cable requerido en el diseño original.",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/h06123_109.webp"
+    },
+    {
+        "id": "S11-9f3d168f0c",
+        "content": "Un profesor les asigna a tres estudiantes tres figuras distintas, y a cada uno le pide que rote la figura recibida 90° en el sentido en que giran las manecillas del reloj respecto al origen del sistema de coordenadas. La gráfica muestra las figuras recibidas por cada estudiante (sombreadas) y la figura obtenida (en blanco). ¿Cuáles estudiantes hicieron correctamente el trabajo asignado?",
+        "difficulty": 1300,
+        "topic": "Geometría",
+        "subtopic": "transformaciones en el plano",
+        "options": [
+            "I y II solamente.",
+            "II y III solamente.",
+            "I y III solamente.",
+            "I, II y III."
+        ],
+        "correct_option": "I y II solamente.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/epa11_02.webp"
+    },
+    {
+        "id": "S11-53e0e5e3b7",
+        "content": "La torre de Pisa, en Toscana, es uno de los sitios turísticos más representativos de Italia. Con respecto a la vertical, la torre se ha inclinado 4°, como se muestra en la gráfica. ¿Cuánto mide el otro ángulo, el que forma la torre con el suelo?",
+        "difficulty": 950,
+        "topic": "Geometría",
+        "subtopic": "paralelismo y perpendicularidad",
+        "options": [
+            "4°",
+            "14°",
+            "86°",
+            "90°"
+        ],
+        "correct_option": "86°",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/epa11_06.webp"
+    },
+    {
+        "id": "S11-918c74583b",
+        "content": "La figura está compuesta por los cuadrados $P$ y $R$ y el triángulo rectángulo $S$. Si el área del cuadrado $R$ es $36\\ \\text{m}^2$ y el área del cuadrado $P$ es $64\\ \\text{m}^2$, ¿cuál es el área total de la figura?",
+        "difficulty": 1050,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "$48\\ \\text{m}^2$",
+            "$100\\ \\text{m}^2$",
+            "$124\\ \\text{m}^2$",
+            "$148\\ \\text{m}^2$"
+        ],
+        "correct_option": "$124\\ \\text{m}^2$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/epa11_13.webp"
+    },
+    {
+        "id": "S11-1d382f4ed5",
+        "content": "La figura muestra una construcción geométrica, con sus lados etiquetados. ¿Por qué los lados $Y$ y $W$ son paralelos?",
+        "difficulty": 1050,
+        "topic": "Geometría",
+        "subtopic": "paralelismo y perpendicularidad",
+        "options": [
+            "Porque el lado $W$ mide lo mismo que el lado $X$.",
+            "Porque el lado $Y$ es perpendicular a $X$ y el lado $W$ es perpendicular a $X$.",
+            "Porque un cuadrilátero siempre tiene dos lados que son paralelos.",
+            "Porque un cuadrilátero con un ángulo recto siempre tiene lados paralelos."
+        ],
+        "correct_option": "Porque el lado $Y$ es perpendicular a $X$ y el lado $W$ es perpendicular a $X$.",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/epa11_19.webp"
+    },
+    {
+        "id": "S11-1642ffe6be",
+        "content": "En una elipse, la medida del semieje mayor es la medida más grande de los segmentos que unen el centro con un punto de la elipse. Análogamente, el semieje menor es la medida más corta de estos segmentos (ver figura). Una persona afirma que si la medida del semieje mayor es igual a la del semieje menor, entonces la elipse es una circunferencia. ¿Es verdadera la afirmación de la persona?",
+        "difficulty": 1350,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "Sí, porque una elipse en la cual la medida del semieje mayor es diferente de la medida del semieje menor no puede ser una circunferencia.",
+            "No, porque con la igualdad de medida de los semiejes mayor y menor no puede garantizarse la igualdad de la medida de todos los segmentos que unen el centro con la elipse.",
+            "Sí, porque la medida de cualquier segmento que une el centro con la elipse está entre las medidas de los semiejes menor y mayor; por tanto, todas esas medidas serían iguales.",
+            "No, porque las medidas de los segmentos que unen el centro con la elipse son siempre distintas; por tanto, los semiejes también tendrán medidas diferentes."
+        ],
+        "correct_option": "Sí, porque la medida de cualquier segmento que une el centro con la elipse está entre las medidas de los semiejes menor y mayor; por tanto, todas esas medidas serían iguales.",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/epa11_20.webp"
     }
 ]

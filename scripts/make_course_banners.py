@@ -10,6 +10,9 @@ accent above it, the way the original «Álgebra» banner did.
 
 The font: Press Start 2P (SIL OFL), e.g. the TTF from Google Fonts. The random layout is
 seeded by the banner's name, so a run redraws the same picture.
+
+Since 2026-12-22 the school and contest courses use the illustrated WebP banners of encargo 22
+(`CourseBanner.tsx`); this script is kept only to redraw a PNG banner for a course without one.
 """
 
 from __future__ import annotations
