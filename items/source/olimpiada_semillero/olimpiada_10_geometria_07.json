@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Un recipiente cúbico de $2\\,015$ cm de lado tiene agua hasta una altura de $h$ cm. Se quieren meter $2\\,015^2$ cubitos sólidos de $1$ cm de lado sin que se derrame el agua. ¿Cuál es el mayor valor posible de $h$?",
+      "options": [
+        "$2\\,014$",
+        "$2\\,015$",
+        "$2\\,013$",
+        "$1\\,007$"
+      ],
+      "correct_option": "$2\\,014$",
+      "difficulty": 1400,
+      "distractores": {
+        "$2\\,015$": "Olvida que los cubitos ocupan volumen",
+        "$2\\,013$": "Resta el volumen de los cubitos dos veces",
+        "$1\\,007$": "Supone que el agua sube a la mitad"
+      },
+      "solucion": "Los $2\\,015^2$ cubitos ocupan $2\\,015^2$ cm$^3$, justo una capa de $1$ cm de alto en la base del recipiente. Hundidos, hacen subir el agua $1$ cm. Para que no se derrame, $h+1\\le2\\,015$, así que $h=2\\,014$.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 4.º de ESO, problema 12"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "En un lote de $100$ m por $50$ m se quieren construir apartamentos de $200$ m$^2$ y $3$ m de alto. La norma dice que el volumen total construido, en m$^3$, no puede pasar del $80\\%$ del área del lote en m$^2$. ¿Cuántos apartamentos caben como máximo?",
+      "options": [
+        "$6$",
+        "$7$",
+        "$20$",
+        "$25$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1100,
+      "distractores": {
+        "$7$": "Redondea 6,67 hacia arriba",
+        "$20$": "Olvida multiplicar por la altura",
+        "$25$": "Divide el área del lote entre 200"
+      },
+      "solucion": "El lote mide $5\\,000$ m$^2$, así que el volumen máximo es $0{,}8\\cdot5\\,000=4\\,000$ m$^3$. Cada apartamento ocupa $200\\cdot3=600$ m$^3$, y $4\\,000\\div600\\approx6{,}67$. Caben $6$.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 4.º de ESO, problema 21"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Las diagonales de un cuadrilátero lo dividen en $4$ triángulos cuyas áreas son números primos, no necesariamente distintos. ¿Cuál de estos valores no puede ser el área del cuadrilátero?",
+      "options": [
+        "$22$",
+        "$20$",
+        "$24$",
+        "$26$"
+      ],
+      "correct_option": "$22$",
+      "difficulty": 1500,
+      "distractores": {
+        "$20$": "No ve que 20 sale con 3, 7, 3 y 7",
+        "$24$": "No ve que 24 sale con 5, 7, 5 y 7",
+        "$26$": "No ve que 26 sale con 2, 11, 2 y 11"
+      },
+      "solucion": "Si los triángulos opuestos tienen áreas $a, c$ y $b, d$, se cumple $a\\cdot c=b\\cdot d$, porque ambos productos valen lo mismo en función de los segmentos de las diagonales. Con primos, eso obliga a que $\\{a,c\\}=\\{b,d\\}$, así que el área es $2(p+q)$ con $p$, $q$ primos. $22=2\\cdot11$ y $11$ no es suma de dos primos, así que es imposible.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 4.º de ESO, problema 23"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Tres círculos de radio $20$ cm tienen centros $P$, $Q$ y $R$ y se cortan de dos en dos. Sobre cada segmento que une dos centros, los dos círculos se superponen en $5$ cm, $10$ cm y $12$ cm. ¿Cuál es el perímetro del triángulo $PQR$?",
+      "options": [
+        "$93$ cm",
+        "$120$ cm",
+        "$147$ cm",
+        "$27$ cm"
+      ],
+      "correct_option": "$93$ cm",
+      "difficulty": 1300,
+      "distractores": {
+        "$120$ cm": "No resta las superposiciones",
+        "$147$ cm": "Suma las superposiciones a los diámetros",
+        "$27$ cm": "Da solo la suma de las superposiciones"
+      },
+      "solucion": "Si dos círculos de radio $20$ se superponen $s$ cm sobre la recta de sus centros, los centros están a $40-s$. El perímetro es $(40-5)+(40-10)+(40-12)=35+30+28=93$ cm.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 4.º de ESO, problema 25"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Un jardín rectangular de $12$ m por $9$ m tiene por dentro un camino de ancho constante pegado a los cuatro bordes. El césped que queda en el centro ocupa la mitad del jardín. ¿Cuánto mide el ancho del camino?",
+      "options": [
+        "$1{,}5$ m",
+        "$9$ m",
+        "$3$ m",
+        "$2$ m"
+      ],
+      "correct_option": "$1{,}5$ m",
+      "difficulty": 1450,
+      "distractores": {
+        "$9$ m": "Acepta la solución que no cabe en el jardín",
+        "$3$ m": "Resta el ancho una sola vez a cada lado",
+        "$2$ m": "Prueba un número entero sin verificar"
+      },
+      "solucion": "Si el ancho es $x$, el césped mide $(12-2x)(9-2x)=54$. Desarrollando, $2x^2-21x+27=0$, con soluciones $x=1{,}5$ y $x=9$. La segunda no cabe, así que el camino mide $1{,}5$ m.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Una botella de $30$ cm de alto contiene $1$ litro. Otra botella con la misma forma mide $60$ cm de alto. ¿Cuánto contiene?",
+      "options": [
+        "$8$ litros",
+        "$2$ litros",
+        "$4$ litros",
+        "$6$ litros"
+      ],
+      "correct_option": "$8$ litros",
+      "difficulty": 1250,
+      "distractores": {
+        "$2$ litros": "Escala el volumen como una longitud",
+        "$4$ litros": "Escala el volumen como un área",
+        "$6$ litros": "Suma 5 litros por los 30 cm extra"
+      },
+      "solucion": "Las botellas son semejantes con razón $2$, así que los volúmenes están en razón $2^3=8$. La grande contiene $8$ litros.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Una hoja rectangular cumple que, al doblarla por la mitad del lado largo, el rectángulo que queda es semejante a la hoja completa. ¿Cuál es la razón entre el lado largo y el corto?",
+      "options": [
+        "$\\sqrt2$",
+        "$2$",
+        "$\\dfrac32$",
+        "$\\dfrac{1+\\sqrt5}2$"
+      ],
+      "correct_option": "$\\sqrt2$",
+      "difficulty": 1400,
+      "distractores": {
+        "$2$": "Cree que doblar a la mitad divide la razón entre 2",
+        "$\\dfrac32$": "Usa una hoja de 3 por 2",
+        "$\\dfrac{1+\\sqrt5}2$": "Usa la razón áurea"
+      },
+      "solucion": "Si los lados son $L>a$, al doblar queda un rectángulo de lados $a$ y $\\frac L2$. Para que sea semejante, $\\frac La=\\frac{a}{L/2}$, o sea $L^2=2a^2$ y $\\frac La=\\sqrt2$. Es la proporción de las hojas carta A4.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "En un triángulo rectángulo de catetos $9$ y $12$, la mediatriz de la hipotenusa corta al cateto mayor. ¿A qué distancia del vértice del ángulo recto lo corta?",
+      "options": [
+        "$\\dfrac{21}8$",
+        "$6$",
+        "$\\dfrac{75}8$",
+        "$\\dfrac{15}2$"
+      ],
+      "correct_option": "$\\dfrac{21}8$",
+      "difficulty": 1500,
+      "distractores": {
+        "$6$": "Toma el punto medio del cateto mayor",
+        "$\\dfrac{75}8$": "Da la distancia al otro extremo del cateto",
+        "$\\dfrac{15}2$": "Da la mitad de la hipotenusa"
+      },
+      "solucion": "Sea $C$ el ángulo recto, $A$ el extremo del cateto $12$ y $X$ el punto sobre $CA$ con $XC=x$. $X$ está en la mediatriz, así que $XA=XB$: $(12-x)^2=x^2+81$. Entonces $144-24x=81$ y $x=\\frac{63}{24}=\\frac{21}8$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Un cuadrado está dentro de un triángulo de base $12$ y altura $8$, con un lado sobre la base y los otros dos vértices sobre los otros lados. ¿Cuánto mide el lado del cuadrado?",
+      "options": [
+        "$4{,}8$",
+        "$4$",
+        "$6$",
+        "$\\dfrac{20}{3}$"
+      ],
+      "correct_option": "$4{,}8$",
+      "difficulty": 1450,
+      "distractores": {
+        "$4$": "Toma la mitad de la altura",
+        "$6$": "Toma la mitad de la base",
+        "$\\dfrac{20}{3}$": "Suma base y altura y divide entre 3"
+      },
+      "solucion": "El triángulo que queda sobre el cuadrado es semejante al grande, con altura $8-s$ y base $s$: $\\frac s{12}=\\frac{8-s}8$. Entonces $8s=96-12s$ y $s=4{,}8$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Una foto de $10$ cm por $15$ cm se amplía, sin deformarla, hasta que su lado menor mide $24$ cm. ¿Cuál es el área de la ampliación?",
+      "options": [
+        "$864$ cm$^2$",
+        "$360$ cm$^2$",
+        "$588$ cm$^2$",
+        "$576$ cm$^2$"
+      ],
+      "correct_option": "$864$ cm$^2$",
+      "difficulty": 1100,
+      "distractores": {
+        "$360$ cm$^2$": "Multiplica el área por 2,4 una sola vez",
+        "$588$ cm$^2$": "Suma 14 cm a cada lado",
+        "$576$ cm$^2$": "Da el área de un cuadrado de lado 24"
+      },
+      "solucion": "La razón de semejanza es $\\frac{24}{10}=2{,}4$, así que la foto queda de $24$ por $36$ cm. El área es $864$ cm$^2$, que es $2{,}4^2$ veces la original.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "¿Con cuál de estos polígonos regulares se puede cubrir el plano usando piezas iguales, sin huecos ni superposiciones?",
+      "options": [
+        "Hexágono",
+        "Pentágono",
+        "Octágono",
+        "Decágono"
+      ],
+      "correct_option": "Hexágono",
+      "difficulty": 1000,
+      "distractores": {
+        "Pentágono": "Cree que todo polígono regular sirve",
+        "Octágono": "Confunde con el piso de octágonos y cuadrados",
+        "Decágono": "No revisa los ángulos interiores"
+      },
+      "solucion": "Alrededor de cada vértice, los ángulos deben sumar $360^\\circ$. El hexágono tiene ángulos de $120^\\circ$ y caben $3$. El pentágono ($108^\\circ$), el octágono ($135^\\circ$) y el decágono ($144^\\circ$) no dividen a $360^\\circ$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 4.º de ESO, problema 8"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Se corta una hoja cuadrada con un solo corte recto. ¿Cuál de estas figuras no puede salir como una de las dos partes?",
+      "options": [
+        "Un hexágono",
+        "Un pentágono",
+        "Un triángulo",
+        "Un trapecio"
+      ],
+      "correct_option": "Un hexágono",
+      "difficulty": 1150,
+      "distractores": {
+        "Un pentágono": "No ve el corte que quita una esquina",
+        "Un triángulo": "No ve el corte por la diagonal",
+        "Un trapecio": "No ve el corte que va de un lado al opuesto"
+      },
+      "solucion": "Un corte recto agrega a lo sumo un vértice nuevo en cada punto donde entra y sale. Cortando una esquina sale un triángulo y un pentágono; de lado a lado salen dos cuadriláteros; por la diagonal, dos triángulos. Una pieza tiene a lo sumo $5$ lados, así que un hexágono es imposible.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 4.º de ESO, problema 21"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Los ángulos de un pentágono convexo forman una progresión aritmética y el menor mide $90^\\circ$. ¿Cuánto mide el mayor?",
+      "options": [
+        "$126^\\circ$",
+        "$108^\\circ$",
+        "$135^\\circ$",
+        "$117^\\circ$"
+      ],
+      "correct_option": "$126^\\circ$",
+      "difficulty": 1400,
+      "distractores": {
+        "$108^\\circ$": "Da el ángulo del centro",
+        "$135^\\circ$": "Usa una diferencia de 11,25 grados",
+        "$117^\\circ$": "Suma la diferencia solo tres veces"
+      },
+      "solucion": "Los cinco ángulos suman $540^\\circ$, así que el del centro de la progresión es $\\frac{540}5=108^\\circ$. Si el menor es $90^\\circ$, la diferencia es $\\frac{108-90}2=9^\\circ$ y el mayor mide $108+18=126^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Desde un punto exterior $P$ se trazan dos tangentes a una circunferencia de centro $O$, que forman un ángulo de $70^\\circ$. ¿Cuánto mide el ángulo central entre los dos puntos de tangencia?",
+      "options": [
+        "$110^\\circ$",
+        "$70^\\circ$",
+        "$140^\\circ$",
+        "$35^\\circ$"
+      ],
+      "correct_option": "$110^\\circ$",
+      "difficulty": 1400,
+      "distractores": {
+        "$70^\\circ$": "Copia el ángulo entre las tangentes",
+        "$140^\\circ$": "Duplica el ángulo entre las tangentes",
+        "$35^\\circ$": "Toma la mitad del ángulo dado"
+      },
+      "solucion": "Cada radio es perpendicular a su tangente, así que el cuadrilátero formado por $P$, los dos puntos de tangencia y $O$ tiene dos ángulos de $90^\\circ$. Los otros dos suman $180^\\circ$, y el central mide $180^\\circ-70^\\circ=110^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "En el hexágono regular $ABCDEF$, ¿cuánto mide el ángulo $\\angle ADB$?",
+      "options": [
+        "$30^\\circ$",
+        "$60^\\circ$",
+        "$120^\\circ$",
+        "$45^\\circ$"
+      ],
+      "correct_option": "$30^\\circ$",
+      "difficulty": 1300,
+      "distractores": {
+        "$60^\\circ$": "Da el ángulo central del arco AB",
+        "$120^\\circ$": "Da el ángulo interior del hexágono",
+        "$45^\\circ$": "Supone que AD y BD forman medio ángulo recto"
+      },
+      "solucion": "Los vértices del hexágono están en una circunferencia y el arco $AB$ mide $60^\\circ$. El ángulo $\\angle ADB$ está inscrito y abarca ese arco, así que mide la mitad: $30^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Se tienen cinco segmentos de longitudes $a<b<c<d<e$, y solo con uno de los tríos posibles no se puede formar un triángulo. ¿Cuál es ese trío?",
+      "options": [
+        "$a$, $b$ y $e$",
+        "$c$, $d$ y $e$",
+        "$a$, $b$ y $c$",
+        "$a$, $d$ y $e$"
+      ],
+      "correct_option": "$a$, $b$ y $e$",
+      "difficulty": 1350,
+      "distractores": {
+        "$c$, $d$ y $e$": "Elige los tres más largos",
+        "$a$, $b$ y $c$": "Elige los tres más cortos",
+        "$a$, $d$ y $e$": "Elige el menor con los dos mayores"
+      },
+      "solucion": "Con tres segmentos $x<y<z$ no hay triángulo cuando $x+y\\le z$. El caso más difícil es sumar los dos más cortos, $a+b$, y compararlos con el más largo, $e$. Si $a+b>e$, todos los tríos sirven. Así que, si falla un solo trío, es $a$, $b$, $e$.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 4.º de ESO, problema 19"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Un hexágono regular tiene lado $4$. ¿Cuánto mide cada una de sus diagonales cortas, las que unen vértices separados por uno?",
+      "options": [
+        "$4\\sqrt3$",
+        "$8$",
+        "$4\\sqrt2$",
+        "$6$"
+      ],
+      "correct_option": "$4\\sqrt3$",
+      "difficulty": 1300,
+      "distractores": {
+        "$8$": "Da la diagonal larga",
+        "$4\\sqrt2$": "Supone un ángulo recto en el vértice",
+        "$6$": "Promedia el lado y la diagonal larga"
+      },
+      "solucion": "Una diagonal corta cierra un triángulo con dos lados de $4$ y ángulo de $120^\\circ$ entre ellos. Por el teorema del coseno, $d^2=16+16-2\\cdot16\\cos120^\\circ=48$, así que $d=4\\sqrt3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "¿Cuánto vale $\\sin^2 20^\\circ+\\sin^2 70^\\circ$?",
+      "options": [
+        "$1$",
+        "$\\dfrac{3}{2}$",
+        "$2$",
+        "$\\dfrac12$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1300,
+      "distractores": {
+        "$\\dfrac{3}{2}$": "Suma el seno de 30 grados y 1",
+        "$2$": "Cree que cada seno al cuadrado vale 1",
+        "$\\dfrac12$": "Usa el seno de 30 grados"
+      },
+      "solucion": "Como $70^\\circ=90^\\circ-20^\\circ$, $\\sin70^\\circ=\\cos20^\\circ$. Entonces la suma es $\\sin^220^\\circ+\\cos^220^\\circ=1$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "La sombra de un poste vertical es $\\sqrt3$ veces su altura. ¿Qué ángulo de elevación tiene el sol?",
+      "options": [
+        "$30^\\circ$",
+        "$60^\\circ$",
+        "$45^\\circ$",
+        "$15^\\circ$"
+      ],
+      "correct_option": "$30^\\circ$",
+      "difficulty": 1100,
+      "distractores": {
+        "$60^\\circ$": "Usa la razón al revés",
+        "$45^\\circ$": "Supone sombra igual a la altura",
+        "$15^\\circ$": "Toma la mitad del ángulo correcto"
+      },
+      "solucion": "Si la altura es $h$, la sombra es $h\\sqrt3$ y la tangente del ángulo es $\\frac h{h\\sqrt3}=\\frac1{\\sqrt3}$. El ángulo es $30^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Una escalera de $5$ m está apoyada en una pared, con el pie a $3$ m de la pared. Si el pie se aleja $1$ m más, ¿cuánto baja la punta?",
+      "options": [
+        "$1$ m",
+        "$2$ m",
+        "$0{,}5$ m",
+        "$4$ m"
+      ],
+      "correct_option": "$1$ m",
+      "difficulty": 1250,
+      "distractores": {
+        "$2$ m": "Supone que la punta baja el doble",
+        "$0{,}5$ m": "Supone que baja la mitad",
+        "$4$ m": "Da la altura inicial"
+      },
+      "solucion": "Al principio la punta está a $\\sqrt{25-9}=4$ m. Con el pie a $4$ m, la punta queda a $\\sqrt{25-16}=3$ m. Bajó $1$ m.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "Sean $A=(1,2)$ y $B=(10,8)$. El punto $P$ está en el segmento $AB$ con $AP:PB=1:2$. ¿Cuáles son sus coordenadas?",
+      "options": [
+        "$(4,4)$",
+        "$(7,6)$",
+        "$(5{,}5;5)$",
+        "$(3,3)$"
+      ],
+      "correct_option": "$(4,4)$",
+      "difficulty": 1100,
+      "distractores": {
+        "$(7,6)$": "Mide la razón desde B",
+        "$(5{,}5;5)$": "Toma el punto medio",
+        "$(3,3)$": "Divide las coordenadas de B entre 3"
+      },
+      "solucion": "$P$ está a un tercio del camino de $A$ a $B$: $P=A+\\frac13(B-A)=(1,2)+\\frac13(9,6)=(4,4)$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "La recta que pasa por $(1,1)$ y es perpendicular a $y=3x-2$ corta al eje $y$ en un punto. ¿Cuál es su ordenada?",
+      "options": [
+        "$\\dfrac43$",
+        "$-2$",
+        "$\\dfrac23$",
+        "$4$"
+      ],
+      "correct_option": "$\\dfrac43$",
+      "difficulty": 1250,
+      "distractores": {
+        "$-2$": "Da el corte de la recta original",
+        "$\\dfrac23$": "Usa pendiente 1 tercio positiva",
+        "$4$": "Usa pendiente menos 3"
+      },
+      "solucion": "La pendiente perpendicular es $-\\frac13$. La recta es $y-1=-\\frac13(x-1)$, y con $x=0$ queda $y=1+\\frac13=\\frac43$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "¿Cuál es el centro de la circunferencia $x^2+y^2-4x+10y+4=0$?",
+      "options": [
+        "$(2,-5)$",
+        "$(-2,5)$",
+        "$(4,-10)$",
+        "$(2,5)$"
+      ],
+      "correct_option": "$(2,-5)$",
+      "difficulty": 1100,
+      "distractores": {
+        "$(-2,5)$": "Cambia los signos al revés",
+        "$(4,-10)$": "No divide los coeficientes entre 2",
+        "$(2,5)$": "Olvida el signo del coeficiente de y"
+      },
+      "solucion": "Completando cuadrados: $(x-2)^2+(y+5)^2=4+25-4=25$. El centro es $(2,-5)$ y el radio $5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "¿Para qué valor positivo de $k$ la recta $y=kx$ es tangente a la circunferencia $(x-4)^2+y^2=8$?",
+      "options": [
+        "$1$",
+        "$2$",
+        "$\\sqrt2$",
+        "$\\dfrac12$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1500,
+      "distractores": {
+        "$2$": "Iguala la pendiente al cuadrado del radio sobre 4",
+        "$\\sqrt2$": "Usa el radio como pendiente",
+        "$\\dfrac12$": "Divide el radio entre el centro"
+      },
+      "solucion": "La recta es tangente cuando su distancia al centro $(4,0)$ es el radio $\\sqrt8$: $\\frac{|4k|}{\\sqrt{1+k^2}}=\\sqrt8$. Entonces $16k^2=8+8k^2$, $k^2=1$ y $k=1$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "¿Cuántos puntos de coordenadas enteras hay en el segmento que va de $(0,0)$ a $(12,18)$, incluidos los extremos?",
+      "options": [
+        "$7$",
+        "$6$",
+        "$13$",
+        "$3$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1400,
+      "distractores": {
+        "$6$": "Olvida uno de los extremos",
+        "$13$": "Cuenta una vez por cada x",
+        "$3$": "Usa el mcd de 12 y 18 dividido entre 2"
+      },
+      "solucion": "El segmento avanza en la dirección $(12,18)=6\\cdot(2,3)$. Los puntos enteros son $(2k,3k)$ con $k=0,1,\\dots,6$: hay $7$.",
+      "fuente": "propia"
+    }
+  ]
+}
