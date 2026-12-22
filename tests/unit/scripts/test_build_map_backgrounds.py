@@ -44,5 +44,10 @@ def test_the_map_names_only_places_that_have_strips():
     named = set(re.findall(r'"((?:prealg|alg)-n\d)"', source))
     prefixes = set(re.findall(r':\s*"(t10|c11|e10|e11)"', source))
     named |= {f"{p}-n{n}" for p in prefixes for n in range(1, 5)}
-    assert len(named) == 7 + 16
+    courses = set(
+        re.findall(r'"(arit|geo|sem|s11|epa8|prob|alin|cdif|cint|cvv|edo|dian|sena)"', source)
+    )
+    named |= courses
+    assert len(courses) == 13  # encargo 24: one background per course without its own
+    assert len(named) == 7 + 16 + 13
     assert named - set(_places()) == set()

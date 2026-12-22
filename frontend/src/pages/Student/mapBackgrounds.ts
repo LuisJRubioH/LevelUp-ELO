@@ -3,8 +3,9 @@
  * ============================================================
  * Cada unidad del mapa se dibuja sobre el lugar donde está KatIA en ella (encargo
  * Implementacion/image-prompts/12-fondos-mapa.md): 10.° y 11.° por unidad (N1 … N4),
- * Álgebra básica por nivel (el prefijo del id del paso). Los demás cursos (Semillero,
- * Olimpiada, Saber 11 …) quedan sobre el fondo general del escenario (CourseMap.css).
+ * Álgebra básica por nivel (el prefijo del id del paso). Los demás cursos tienen un fondo
+ * propio para todo el curso (encargo 24, Implementacion/encargos/ENCARGO_24_fondos_mapa_cursos.md);
+ * el que no aparece aquí queda sobre el fondo general del escenario (CourseMap.css).
  * Las tiras WebP y su CSS los genera scripts/build_map_backgrounds.py; las dibuja MapBands.tsx.
  */
 
@@ -33,6 +34,26 @@ const LEVEL_BACKGROUNDS: [RegExp, string][] = [
 
 const LEVEL_COURSE = "algebra_basica";
 
+/** Cursos con un solo fondo para todo el mapa (encargo 24) → su fondo. */
+const COURSE_BACKGROUNDS: Record<string, string> = {
+  aritmetica_basica: "arit",
+  geometria: "geo",
+  saber11_matematicas: "s11",
+  evaluar_para_avanzar_8: "epa8",
+  probabilidad: "prob",
+  algebra_lineal: "alin",
+  calculo_diferencial: "cdif",
+  calculo_integral: "cint",
+  calculo_varias_variables: "cvv",
+  ecuaciones_diferenciales: "edo",
+  DIAN: "dian",
+  SENA: "sena",
+};
+
+/** Los cursos de Semillero (`<materia>_semillero_<grado>`) comparten un fondo. */
+const SEMILLERO_COURSE = /_semillero_\d+$/;
+const SEMILLERO_BACKGROUND = "sem";
+
 /** Fondo de una unidad de la ruta (10.° y 11.°), o null si el curso no tiene los suyos. */
 export function routeUnitBackground(courseId: string, unit: string): string | null {
   const prefix = ROUTE_BACKGROUNDS[courseId];
@@ -40,9 +61,19 @@ export function routeUnitBackground(courseId: string, unit: string): string | nu
   return prefix && n ? `${prefix}-n${n[1]}` : null;
 }
 
-/** Fondo del nivel de un paso de Álgebra básica, o null (otro curso, o un paso sin nivel). */
+/** Fondo de un curso entero (encargo 24), o null si el curso no tiene uno propio. */
+export function courseBackground(courseId: string): string | null {
+  if (SEMILLERO_COURSE.test(courseId)) return SEMILLERO_BACKGROUND;
+  return COURSE_BACKGROUNDS[courseId] ?? null;
+}
+
+/**
+ * Fondo de un paso del mapa: en Álgebra básica, el de su nivel (o null si el paso no tiene
+ * nivel); en los demás cursos, el del curso entero, o null para el fondo general.
+ */
 export function levelBackground(courseId: string, nodeId: string | null | undefined): string | null {
-  if (courseId !== LEVEL_COURSE || !nodeId) return null;
+  if (courseId !== LEVEL_COURSE) return courseBackground(courseId);
+  if (!nodeId) return null;
   const hit = LEVEL_BACKGROUNDS.find(([re]) => re.test(nodeId));
   return hit ? hit[1] : null;
 }
