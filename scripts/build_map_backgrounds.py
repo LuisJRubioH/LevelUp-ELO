@@ -1,7 +1,8 @@
 """Turns the course map backgrounds into the WebP strips the map serves, and writes their CSS.
 
-The constructor's backgrounds (encargo `Implementacion/image-prompts/12-fondos-mapa.md`) are 56
-PNG of 1024 x 1536, about 2 MB each: 28 places, each in a dark and a light version. The map shows
+The constructor's backgrounds (encargo `Implementacion/image-prompts/12-fondos-mapa.md`: 28 places;
+encargo 24: 13 more, one per course without its own) are PNG of 1024 x 1536, about 2 MB each,
+each place in a dark and a light version. The map shows
 them as a strip 402 CSS px wide repeated downward (`CourseMap.css`, `.lm-band`). This script, for
 every PNG in the folder it is given:
 
@@ -9,7 +10,8 @@ every PNG in the folder it is given:
 - stacks it on its own vertical mirror, so the strip repeats with no seam,
 - writes `frontend/public/mapa/m-<place>-<oscuro|claro>.webp`,
 
-and rewrites `frontend/src/pages/Student/mapBackgrounds.css` with one rule per place, so the
+and rewrites `frontend/src/pages/Student/mapBackgrounds.css` with one rule per place served in
+`frontend/public/mapa/` (this folder's and earlier ones'), so the
 served files and the CSS that names them never drift apart.
 
     python scripts/build_map_backgrounds.py <folder with the m-*.png>            # writes
@@ -67,6 +69,16 @@ def strip(png: Path):
     return period
 
 
+def served_places() -> list[str]:
+    """Every place that has both strips in `OUT_DIR`, sorted."""
+    found: dict[str, set[str]] = {}
+    for path in OUT_DIR.glob("m-*.webp"):
+        match = re.match(r"^m-(?P<place>[a-z0-9-]+)-(?P<theme>oscuro|claro)\.webp$", path.name)
+        if match:
+            found.setdefault(match["place"], set()).add(match["theme"])
+    return sorted(place for place, themes in found.items() if themes == {"oscuro", "claro"})
+
+
 def css(places: list[str]) -> str:
     rules = [CSS_HEADER]
     for place in places:
@@ -105,7 +117,9 @@ def main(argv: list[str] | None = None) -> int:
             out = OUT_DIR / f"m-{place}-{theme}.webp"
             strip(png).save(out, "WEBP", quality=WEBP_QUALITY, method=WEBP_METHOD)
             total += out.stat().st_size
-    CSS_FILE.write_text(css(places), encoding="utf-8")
+    # The CSS names every place with both strips in mapa/, not only this folder's: the
+    # backgrounds come in several encargos (12, 24), each from its own folder.
+    CSS_FILE.write_text(css(served_places()), encoding="utf-8")
     print(f"{2 * len(places)} strips, {total / 1e6:.1f} MB, CSS in {CSS_FILE.relative_to(ROOT)}")
     return 0
 

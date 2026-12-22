@@ -25,7 +25,7 @@ export function KatIAAvatar({ state = "idle", message, size = "md" }: KatIAProps
       : state === "error"
         ? "/katia/errores_compressed.webp"
         : state === "thinking"
-          ? "/katia/correcto_compressed.webp" // misma animación para "revisando"
+          ? "/katia/katia-pensando.webp" // encargo 25 (Implementacion/encargos/ENCARGO_25_reacciones_katia.md)
           : "/katia/katIA.webp";
 
   return (
