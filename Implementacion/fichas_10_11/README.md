@@ -117,7 +117,9 @@ Las de Estadística 10.° y 11.° (spec 008 EE, 2026-12-11) van en el sendero de
   (`Implementacion/encargos/catalogo_errores_10_11.json`), un ejemplo del error y su corrección.
   Puede llevar su imagen (encargo 20 del constructor): una línea sola justo debajo de la línea de
   la etiqueta, `![texto](/leccion/<carpeta>/<id>-trampa-<palabra>.webp)`. La ficha la muestra
-  cuadrada y pequeña, como la tarjeta de trampa de las lecciones; sin imagen no deja hueco.
+  cuadrada y pequeña, como la tarjeta de trampa de las lecciones; sin imagen no deja hueco. Las
+  83 fichas la tienen desde el 2026-12-21 (prompts en
+  `Implementacion/image-prompts/2026-12-20-trampas-fichas/`).
 - **Para practicar**: el subtema del banco donde están sus preguntas.
 
 ## Cómo llegan a la app (spec 008 FC)
