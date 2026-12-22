@@ -1,0 +1,11 @@
+Referencia: Implementacion/image-prompts/2026-12-22-banners-cursos/trigonometria.png
+refined educational pixel art, high-quality 16/32-bit style, visible pixel clusters, clean
+pixelated edges, block shading and subtle dithering; NO hyperrealistic painting or smooth
+illustration. This is a WIDE landscape banner for a course card, about 16:7. A calm, wide scene
+of a place, with the main objects in the middle band and quiet sky, wall or floor at the top and
+the bottom edge, because the card fades the bottom edge and crops the sides on small screens. No
+people and no animals: KatIA does not appear, no cat, no figure of any kind. No legible text,
+number, numeral, letter, formula or sign anywhere: written marks are unreadable strokes. Warm,
+inviting light. No collage, no border, no frame around the picture, no UI, no logo, no watermark.
+A mountain landscape seen from a high balcony at noon: rolling peaks and valleys like a surface, a relief model of the same mountains carved in wood on a table, contour lines painted on it, a compass and a map with unreadable marks.
+The attached image is a style and palette reference only: do not copy its composition or its characters.

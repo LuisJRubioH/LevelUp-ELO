@@ -82,7 +82,7 @@ referencia de identidad de KatIA. Los prompts viven en `Implementacion/image-pro
 | # | Encargo | Estado | Verificador |
 |---|---|---|---|
 | 11 | [Una imagen de prueba de KatIA por mundo nuevo (10.°, 11.° y Estadística)](ENCARGO_11_imagen_de_prueba_katia_10_11.md) | **siguiente**: 3 portadas. Con ellas la dueña aprueba el vestuario y el parecido antes de las 23 de la fase 1 | `check_encargo_11.py` |
-| 12 | [Fondos nuevos para el mapa del curso (uno por unidad y uno general)](ENCARGO_12_fondos_del_mapa.md) | **después del 11**: 28 fondos (56 imágenes, oscuro y claro) en tres lotes, vistos desde arriba y con el centro tranquilo. Pedido por la dueña el 2026-12-12; uno por unidad desde el 2026-12-14 | `check_encargo_12.py` |
+| 12 | [Fondos nuevos para el mapa del curso (uno por unidad y uno general)](ENCARGO_12_fondos_del_mapa.md) | **entregado**: los 56 fondos están en la app, en `frontend/public/mapa/` | `check_encargo_12.py` |
 
 **Desde el 2026-12-22 los encargos viven aquí** (lo pidió la dueña: no los pega más en Codex). Para
 empezar uno, ella le escribe al constructor solo la ruta, por ejemplo: «Haz el encargo
@@ -94,4 +94,5 @@ a 20 se pegaron en Codex y ya están entregados y en la app.
 |---|---|---|---|
 | 21 | [Correcciones del encargo 20: quitar la cruz roja y rehacer 8 imágenes flojas](ENCARGO_21_correcciones.md) | **entregado** el 2026-12-22: 15 imágenes (7 editadas, 8 rehechas), puestas en la app en el PR #305. Pedido por la dueña el 2026-12-21 | `check_encargo_21.py` |
 | 22 | [Banners ilustrados de los cursos de colegio y de concurso](ENCARGO_22_banners_de_cursos.md) | **entregado** el 2026-12-22: 13 banners, puestos en la app en el PR #309. Pedido por la dueña el 2026-12-22 | `check_encargo_22.py` |
-| 23 | [Banners ilustrados de los cursos de universidad y de concurso público](ENCARGO_23_banners_universidad.md) | **siguiente**: 7 banners en un lote, del mismo estilo que los del encargo 22. Pedido por la dueña el 2026-12-22 | `check_encargo_23.py` |
+| 23 | [Banners ilustrados de los cursos de universidad y de concurso público](ENCARGO_23_banners_universidad.md) | **entregado** 2026-12-22: 7 de 7, revisados y en la app como WebP | `check_encargo_23.py` |
+| 24 | [Fondos del mapa para los cursos que usan el fondo general](ENCARGO_24_fondos_mapa_cursos.md) | **siguiente**: 13 fondos (26 imágenes, oscuro y claro) en dos lotes, uno por curso. Rama de entrega `codex/encargo24-fondos` | `check_encargo_24.py` |
