@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "Una valla recta está hecha de vigas verticales, y entre cada dos verticales seguidas hay $4$ vigas horizontales. La primera y la última viga son verticales. ¿Cuál de estos números puede ser el total de vigas de la valla?",
+      "options": [
+        "$96$",
+        "$95$",
+        "$100$",
+        "$97$"
+      ],
+      "correct_option": "$96$",
+      "difficulty": 1150,
+      "distractores": {
+        "$95$": "Cuenta 5 vigas por tramo sin la vertical final",
+        "$100$": "Supone que el total es múltiplo de 5",
+        "$97$": "Suma 1 en lugar de restar 4"
+      },
+      "solucion": "Con $n$ vigas verticales hay $n-1$ tramos y $4(n-1)$ horizontales. El total es $n+4(n-1)=5n-4$, que deja residuo $1$ entre $5$. De las opciones solo sirve $96$, con $n=20$.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 1.º de Bachillerato, problema 8"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "En una hoja hay $15$ polígonos que no se tocan: cuadrados y hexágonos regulares, con el doble de cuadrados que de hexágonos. ¿Cuántos vértices hay en total?",
+      "options": [
+        "$70$",
+        "$75$",
+        "$80$",
+        "$60$"
+      ],
+      "correct_option": "$70$",
+      "difficulty": 1000,
+      "distractores": {
+        "$75$": "Supone que hay tantos de cada tipo",
+        "$80$": "Toma 5 cuadrados y 10 hexágonos",
+        "$60$": "Cuenta 4 vértices por polígono"
+      },
+      "solucion": "Si hay $h$ hexágonos, hay $2h$ cuadrados y $3h=15$, así que $h=5$ y hay $10$ cuadrados. Los vértices son $10\\cdot4+5\\cdot6=70$.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 4.º de ESO, problema 12"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "Desde una medianoche hasta un minuto antes de la siguiente, ¿cuántas veces se superponen las agujas horaria y minutera de un reloj?",
+      "options": [
+        "$22$",
+        "$24$",
+        "$23$",
+        "$12$"
+      ],
+      "correct_option": "$22$",
+      "difficulty": 1350,
+      "distractores": {
+        "$24$": "Supone una vez por hora",
+        "$23$": "Cuenta la medianoche final",
+        "$12$": "Cuenta solo medio día"
+      },
+      "solucion": "El minutero da $24$ vueltas en el día y el horario $2$, así que el minutero alcanza al horario $24-2=22$ veces, contando la superposición de la medianoche inicial. Cada $12$ horas hay $11$ superposiciones.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 4.º de ESO, problema 13"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "¿Cuántos números de tres cifras tienen exactamente una cifra par?",
+      "options": [
+        "$350$",
+        "$375$",
+        "$450$",
+        "$125$"
+      ],
+      "correct_option": "$350$",
+      "difficulty": 1400,
+      "distractores": {
+        "$375$": "Usa 5 opciones pares también en las centenas",
+        "$450$": "Cuenta los que tienen al menos una par",
+        "$125$": "Solo pone la cifra par en las unidades"
+      },
+      "solucion": "Si la par está en las centenas: $4\\cdot5\\cdot5=100$, porque la centena no puede ser $0$. Si está en las decenas: $5\\cdot5\\cdot5=125$, con la centena impar. Si está en las unidades: otros $125$. Total $350$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "¿De cuántas maneras se pueden pagar exactamente $50$ pesos usando monedas de $5$, $10$ y $20$ pesos?",
+      "options": [
+        "$12$",
+        "$10$",
+        "$6$",
+        "$15$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 1300,
+      "distractores": {
+        "$10$": "Olvida pagar solo con monedas de 5",
+        "$6$": "No usa monedas de 20",
+        "$15$": "Cuenta el orden de algunas monedas"
+      },
+      "solucion": "Con dos monedas de $20$ faltan $10$: $2$ maneras. Con una faltan $30$: $4$ maneras ($0$ a $3$ de $10$). Con ninguna faltan $50$: $6$ maneras ($0$ a $5$ de $10$). Total $2+4+6=12$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "¿Cuántos caminos de largo mínimo hay en una cuadrícula desde $(0,0)$ hasta $(4,3)$, moviéndose solo a la derecha o hacia arriba, que no pasan por el punto $(2,1)$?",
+      "options": [
+        "$17$",
+        "$35$",
+        "$18$",
+        "$20$"
+      ],
+      "correct_option": "$17$",
+      "difficulty": 1450,
+      "distractores": {
+        "$35$": "Cuenta todos los caminos",
+        "$18$": "Da los que sí pasan por el punto",
+        "$20$": "Resta solo los caminos hasta el punto"
+      },
+      "solucion": "Todos los caminos son $\\binom73=35$. Los que pasan por $(2,1)$ son $\\binom31\\cdot\\binom42=3\\cdot6=18$: hasta el punto y desde el punto. Quedan $35-18=17$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "Cinco personas se sientan en una mesa redonda, y Ana y Beto quieren quedar juntos. ¿De cuántas maneras pueden sentarse, si solo importa quién queda al lado de quién?",
+      "options": [
+        "$12$",
+        "$48$",
+        "$6$",
+        "$24$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 1350,
+      "distractores": {
+        "$48$": "No tiene en cuenta que la mesa es redonda",
+        "$6$": "Olvida que Ana y Beto pueden cambiar de lugar",
+        "$24$": "Cuenta todas las rondas de cinco"
+      },
+      "solucion": "Se toma a Ana y Beto como un bloque: quedan $4$ piezas en ronda, que se ordenan de $3!=6$ maneras. Dentro del bloque hay $2$ órdenes. Total $12$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "De $8$ personas se elige un comité de $3$, pero Ana y Beto no pueden estar ambos. ¿Cuántos comités hay?",
+      "options": [
+        "$50$",
+        "$56$",
+        "$6$",
+        "$20$"
+      ],
+      "correct_option": "$50$",
+      "difficulty": 1300,
+      "distractores": {
+        "$56$": "Olvida la restricción de Ana y Beto",
+        "$6$": "Da los comités prohibidos",
+        "$20$": "Quita a Ana y a Beto del todo"
+      },
+      "solucion": "Sin restricción hay $\\binom83=56$ comités. Los que tienen a Ana y a Beto se completan con uno de los otros $6$: hay $6$. Quedan $56-6=50$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "¿Cuántas palabras distintas, con o sin sentido, se forman con las letras de BANANA de modo que las tres A no queden todas juntas?",
+      "options": [
+        "$48$",
+        "$60$",
+        "$12$",
+        "$36$"
+      ],
+      "correct_option": "$48$",
+      "difficulty": 1450,
+      "distractores": {
+        "$60$": "Olvida quitar los casos con las tres A juntas",
+        "$12$": "Da los casos con las tres A juntas",
+        "$36$": "Resta casos con dos A juntas en vez de tres"
+      },
+      "solucion": "BANANA tiene $\\frac{6!}{3!\\,2!}=60$ ordenaciones. Con las tres A juntas se trata AAA como una letra: $\\frac{4!}{2!}=12$. Quedan $60-12=48$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "En un curso hay $5$ chicas y $4$ chicos. ¿De cuántas maneras se puede formar un equipo de $4$ con $2$ chicas y $2$ chicos?",
+      "options": [
+        "$60$",
+        "$126$",
+        "$16$",
+        "$240$"
+      ],
+      "correct_option": "$60$",
+      "difficulty": 1150,
+      "distractores": {
+        "$126$": "Elige 4 sin mirar el género",
+        "$16$": "Suma las maneras en vez de multiplicarlas",
+        "$240$": "Cuenta el orden de los elegidos"
+      },
+      "solucion": "Las chicas se eligen de $\\binom52=10$ maneras y los chicos de $\\binom42=6$. Por el principio del producto, $10\\cdot6=60$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "Cada habitante de un planeta tiene al menos dos orejas. Imi, Dimi y Trimi están juntos y ninguno ve sus propias orejas. Imi dice: «Veo $8$ orejas». Dimi: «Veo $7$». Trimi: «Solo veo $5$». ¿Cuántas orejas tiene Trimi?",
+      "options": [
+        "$5$",
+        "$2$",
+        "$3$",
+        "$10$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1150,
+      "distractores": {
+        "$2$": "Da las orejas de Imi",
+        "$3$": "Da las orejas de Dimi",
+        "$10$": "Da el total de orejas"
+      },
+      "solucion": "Si el total es $T$, cada uno ve $T$ menos las suyas. Sumando lo que ven: $8+7+5=3T-T=2T$, así que $T=10$. Trimi tiene $10-5=5$ orejas.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 1.º de Bachillerato, problema 13"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "Una hormiga está en un vértice de un cubo de arista $1$ y quiere recorrer todas las aristas y volver al punto de partida. ¿Cuál es la menor longitud posible de su recorrido?",
+      "options": [
+        "$16$",
+        "$12$",
+        "$14$",
+        "$24$"
+      ],
+      "correct_option": "$16$",
+      "difficulty": 1450,
+      "distractores": {
+        "$12$": "Supone que puede pasar una sola vez por cada arista",
+        "$14$": "Repite solo dos aristas",
+        "$24$": "Recorre cada arista dos veces"
+      },
+      "solucion": "Cada vértice del cubo tiene $3$ aristas. Para recorrerlas todas y volver, a cada vértice hay que llegar y salir un número par de veces, así que en cada vértice hay que repetir al menos una arista. Con $8$ vértices hacen falta al menos $4$ aristas repetidas, y se logra: $12+4=16$.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 1.º de Bachillerato, problema 28"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "Ana, Juan y Sebastián escriben cada uno $10$ palabras. Una palabra escrita por uno solo da $3$ puntos a quien la escribió; escrita por dos, da $1$ punto a cada uno; escrita por los tres, nadie gana. Los tres terminaron con puntajes distintos, Juan fue último con $19$ y Ana fue primera. ¿Cuántos puntos tuvo Ana?",
+      "options": [
+        "$25$",
+        "$30$",
+        "$22$",
+        "$21$"
+      ],
+      "correct_option": "$25$",
+      "difficulty": 1500,
+      "distractores": {
+        "$30$": "Supone que todas sus palabras fueron únicas",
+        "$22$": "Solo pide pasar a Juan por 3",
+        "$21$": "Supone que Sebastián tuvo 20"
+      },
+      "solucion": "Cada palabra única da $3$ puntos y cada palabra compartida por dos reparte $2$. Probando todos los repartos de las $10$ palabras de cada uno que dan $19$ a Juan con Ana primera y Sebastián en medio, solo sale un caso: Ana con $8$ palabras únicas, una compartida con Juan y una escrita por los tres; Juan con $5$ únicas y $3$ compartidas con Sebastián; Sebastián con $6$ únicas. Los puntajes son $25$, $19$ y $21$.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 4.º de ESO, problema 30"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "Cinco excursionistas tienen $7$, $9$, $10$, $13$ y $14$ picaduras de mosquito. Antonio y Linda juntos tienen el triple que Carmen, y María y Linda juntas tienen el doble que Pedro. ¿Cuántas picaduras tiene Linda?",
+      "options": [
+        "$13$",
+        "$14$",
+        "$9$",
+        "$10$"
+      ],
+      "correct_option": "$13$",
+      "difficulty": 1300,
+      "distractores": {
+        "$14$": "Da las picaduras de Antonio",
+        "$9$": "Da las picaduras de Carmen",
+        "$10$": "Da las picaduras de Pedro"
+      },
+      "solucion": "El triple de Carmen debe ser la suma de dos de los otros números: con $7$, $10$ o $13$ no se puede, y con $9$ sale $27=13+14$. Así Antonio y Linda son $13$ y $14$. El doble de Pedro es la suma de María y Linda: con los números que quedan, $7$ y $10$, solo sirve Pedro $10$, María $7$ y Linda $13$, porque $20=7+13$.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 1.º de Bachillerato, problema 11"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "¿Quién es la madre de la hija de la madre de la madre de Ana?",
+      "options": [
+        "La abuela materna de Ana",
+        "Ana",
+        "La madre de Ana",
+        "La bisabuela de Ana"
+      ],
+      "correct_option": "La abuela materna de Ana",
+      "difficulty": 1000,
+      "distractores": {
+        "Ana": "Cree que la hija es siempre Ana",
+        "La madre de Ana": "Se salta un paso de la cadena",
+        "La bisabuela de Ana": "Agrega un paso de más"
+      },
+      "solucion": "La madre de la madre de Ana es su abuela materna. Una hija de la abuela es la madre de Ana o una tía. La madre de esa hija es otra vez la abuela materna de Ana.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 1.º de Bachillerato, problema 3"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "Una caja tiene $12$ bolas rojas, $10$ azules y $8$ verdes. Sacando a ciegas, ¿cuántas hay que sacar como mínimo para asegurar $2$ bolas de cada color?",
+      "options": [
+        "$24$",
+        "$6$",
+        "$23$",
+        "$22$"
+      ],
+      "correct_option": "$24$",
+      "difficulty": 1400,
+      "distractores": {
+        "$6$": "Saca dos de cada color sin pensar en el peor caso",
+        "$23$": "Asegura solo una verde",
+        "$22$": "Saca todas las rojas y azules sin más"
+      },
+      "solucion": "En el peor caso salen primero las $12$ rojas, las $10$ azules y una verde: $23$ bolas sin tener dos verdes. La siguiente tiene que ser verde. Hacen falta $24$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "En una reunión de $20$ personas, algunas se saludan de mano, cada pareja a lo sumo una vez. ¿Qué es siempre cierto?",
+      "options": [
+        "Dos personas saludaron a la misma cantidad de personas",
+        "Todos saludaron a cantidades distintas",
+        "Alguien saludó a todos",
+        "Alguien no saludó a nadie"
+      ],
+      "correct_option": "Dos personas saludaron a la misma cantidad de personas",
+      "difficulty": 1500,
+      "distractores": {
+        "Todos saludaron a cantidades distintas": "Usa 20 valores posibles de 0 a 19",
+        "Alguien saludó a todos": "Cree que siempre hay alguien muy sociable",
+        "Alguien no saludó a nadie": "Cree que siempre hay alguien que no saluda"
+      },
+      "solucion": "Cada persona saludó entre $0$ y $19$ personas: $20$ valores. Pero $0$ y $19$ no pueden darse a la vez, porque quien saludó a todos saludó también al que no saludó a nadie. Quedan a lo sumo $19$ valores para $20$ personas, así que dos coinciden.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "En un estante hay $20$ libros de $4$ colores, y no hay $6$ libros del mismo color. ¿Qué se puede asegurar?",
+      "options": [
+        "Hay exactamente $5$ libros de cada color",
+        "Algún color tiene 6 libros",
+        "Algún color tiene menos de 5 libros",
+        "No se puede saber nada"
+      ],
+      "correct_option": "Hay exactamente $5$ libros de cada color",
+      "difficulty": 1300,
+      "distractores": {
+        "Algún color tiene 6 libros": "Contradice el dato del enunciado",
+        "Algún color tiene menos de 5 libros": "No ve que entonces faltarían libros",
+        "No se puede saber nada": "Cree que faltan datos"
+      },
+      "solucion": "Cada color tiene a lo sumo $5$ libros, así que en total hay a lo sumo $4\\cdot5=20$. Como hay exactamente $20$, ningún color puede tener menos de $5$: hay $5$ de cada uno.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "En cada casilla de un tablero de $3\\times3$ se escribe $-1$, $0$ o $1$, y se calculan las $8$ sumas de filas, columnas y diagonales. ¿Qué es siempre cierto?",
+      "options": [
+        "Hay dos sumas iguales",
+        "Las ocho sumas son distintas",
+        "Alguna suma vale 0",
+        "Todas las sumas son pares"
+      ],
+      "correct_option": "Hay dos sumas iguales",
+      "difficulty": 1400,
+      "distractores": {
+        "Las ocho sumas son distintas": "No cuenta cuántos valores puede tomar una suma",
+        "Alguna suma vale 0": "Olvida el tablero lleno de unos",
+        "Todas las sumas son pares": "Cree que sumar tres números da par"
+      },
+      "solucion": "Cada suma de tres números entre $-1$ y $1$ está entre $-3$ y $3$: hay solo $7$ valores posibles. Con $8$ sumas, dos coinciden. Con el tablero lleno de unos ninguna suma es $0$, y todas valen $3$, que es impar.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "Se lanzan dos dados una y otra vez y se anota la suma. ¿Cuántos lanzamientos hacen falta como mínimo para asegurar que alguna suma salga $3$ veces?",
+      "options": [
+        "$23$",
+        "$22$",
+        "$13$",
+        "$37$"
+      ],
+      "correct_option": "$23$",
+      "difficulty": 1150,
+      "distractores": {
+        "$22$": "Olvida el lanzamiento que fuerza la tercera vez",
+        "$13$": "Usa 12 sumas posibles en una sola vuelta",
+        "$37$": "Usa las 36 combinaciones de los dados"
+      },
+      "solucion": "Las sumas posibles son $2$ a $12$: $11$ valores. Con $22$ lanzamientos puede salir cada una exactamente $2$ veces. El lanzamiento $23$ asegura una tercera vez.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se elige al azar un número del $1$ al $100$. ¿Cuál es la probabilidad de que sea múltiplo de $6$ pero no de $4$?",
+      "options": [
+        "$\\dfrac{2}{25}$",
+        "$\\dfrac{4}{25}$",
+        "$\\dfrac{1}{12}$",
+        "$\\dfrac{2}{100}$"
+      ],
+      "correct_option": "$\\dfrac{2}{25}$",
+      "difficulty": 1300,
+      "distractores": {
+        "$\\dfrac{4}{25}$": "Cuenta todos los múltiplos de 6",
+        "$\\dfrac{1}{12}$": "Multiplica las probabilidades sin contar",
+        "$\\dfrac{2}{100}$": "Quita también los múltiplos de 6 pares"
+      },
+      "solucion": "Hay $16$ múltiplos de $6$ y, entre ellos, los múltiplos de $4$ son los de $12$: $8$. Quedan $8$, y la probabilidad es $\\frac8{100}=\\frac2{25}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Una bolsa tiene $3$ bolas rojas y $2$ azules. Se sacan todas, una por una y al azar. ¿Cuál es la probabilidad de que la última sea azul?",
+      "options": [
+        "$\\dfrac25$",
+        "$\\dfrac35$",
+        "$\\dfrac12$",
+        "$\\dfrac1{10}$"
+      ],
+      "correct_option": "$\\dfrac25$",
+      "difficulty": 1350,
+      "distractores": {
+        "$\\dfrac35$": "Da la probabilidad de que sea roja",
+        "$\\dfrac12$": "Supone que los dos colores son igual de probables",
+        "$\\dfrac1{10}$": "Exige que las dos azules salgan al final"
+      },
+      "solucion": "Cualquier bola tiene la misma probabilidad de quedar al final. Como $2$ de las $5$ son azules, la probabilidad es $\\frac25$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se ordenan al azar las cifras $1$, $2$, $3$ y $4$ para formar un número de cuatro cifras. ¿Cuál es la probabilidad de que sea múltiplo de $4$?",
+      "options": [
+        "$\\dfrac14$",
+        "$\\dfrac12$",
+        "$\\dfrac16$",
+        "$\\dfrac13$"
+      ],
+      "correct_option": "$\\dfrac14$",
+      "difficulty": 1400,
+      "distractores": {
+        "$\\dfrac12$": "Supone que basta con que sea par",
+        "$\\dfrac16$": "Cuenta solo las terminaciones 12 y 32",
+        "$\\dfrac13$": "Cuenta 8 casos favorables"
+      },
+      "solucion": "El número es múltiplo de $4$ cuando sus dos últimas cifras lo son: con estas cifras, $12$, $24$ o $32$. Para cada terminación, las otras dos cifras se ordenan de $2$ maneras: $6$ casos de $24$. La probabilidad es $\\frac14$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se eligen al azar dos vértices distintos de un hexágono regular. ¿Cuál es la probabilidad de que el segmento que los une pase por el centro?",
+      "options": [
+        "$\\dfrac15$",
+        "$\\dfrac12$",
+        "$\\dfrac13$",
+        "$\\dfrac25$"
+      ],
+      "correct_option": "$\\dfrac15$",
+      "difficulty": 1300,
+      "distractores": {
+        "$\\dfrac12$": "Cuenta los lados como diagonales mayores",
+        "$\\dfrac13$": "Divide 3 entre 9 diagonales",
+        "$\\dfrac25$": "Cuenta 6 diagonales mayores"
+      },
+      "solucion": "Hay $\\binom62=15$ pares de vértices. Pasan por el centro solo los $3$ segmentos que unen vértices opuestos. La probabilidad es $\\frac3{15}=\\frac15$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se elige al azar un entero del $1$ al $30$. ¿Cuál es la probabilidad de que no tenga ningún factor común mayor que $1$ con $30$?",
+      "options": [
+        "$\\dfrac{4}{15}$",
+        "$\\dfrac{1}{3}$",
+        "$\\dfrac{1}{2}$",
+        "$\\dfrac{3}{10}$"
+      ],
+      "correct_option": "$\\dfrac{4}{15}$",
+      "difficulty": 1400,
+      "distractores": {
+        "$\\dfrac{1}{3}$": "Cuenta 10 números como favorables",
+        "$\\dfrac{1}{2}$": "Solo quita los pares",
+        "$\\dfrac{3}{10}$": "Cuenta también el 25"
+      },
+      "solucion": "Deben ser impares y no múltiplos de $3$ ni de $5$: $1, 7, 11, 13, 17, 19, 23, 29$. Son $8$ de $30$: $\\frac8{30}=\\frac4{15}$.",
+      "fuente": "propia"
+    }
+  ]
+}

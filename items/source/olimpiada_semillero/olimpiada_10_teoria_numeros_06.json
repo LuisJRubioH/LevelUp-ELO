@@ -313,7 +313,7 @@
         "$21$": "Cree que basta con 1, 2, 3 y 6"
       },
       "solucion": "Si el $1$ estuviera, dividiría a su opuesto. Sean $a$, $c$ opuestos y $b$, $d$ opuestos. Cada número de un par es divisor o múltiplo de los del otro par. Lo mejor es tomar $a=2$, $c=3$ y que $b$ y $d$ sean múltiplos de $6$ sin que uno divida al otro: $12$ y $18$. La suma es $2+12+3+18=35$, y una búsqueda completa confirma que no hay menos.",
-      "fuente": "propia"
+      "fuente": "adaptada de Canguro Matemático España 2019, 1.º de Bachillerato, problema 27"
     },
     {
       "grade": 10,

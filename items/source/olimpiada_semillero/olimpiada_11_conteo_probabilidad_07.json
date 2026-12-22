@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "¿Cuántos números de cinco cifras tienen la suma de sus cifras igual a $3$?",
+      "options": [
+        "$15$",
+        "$35$",
+        "$10$",
+        "$21$"
+      ],
+      "correct_option": "$15$",
+      "difficulty": 1450,
+      "distractores": {
+        "$35$": "Permite que la primera cifra sea 0",
+        "$10$": "Olvida los que tienen un 3",
+        "$21$": "Cuenta seis lugares en vez de cinco"
+      },
+      "solucion": "La primera cifra es al menos $1$; si le quitamos $1$, quedan $2$ unidades para repartir entre $5$ cifras sin restricción. Eso se puede de $\\binom{6}{4}=15$ maneras. Por ejemplo $30\\,000$, $21\\,000$ y $10\\,011$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "Un cubo grande está formado por $2\\times2\\times2$ cubitos. Por las aristas de la cuadrícula, ¿cuántos caminos de largo mínimo van de un vértice del cubo grande al vértice opuesto?",
+      "options": [
+        "$90$",
+        "$6$",
+        "$20$",
+        "$216$"
+      ],
+      "correct_option": "$90$",
+      "difficulty": 1450,
+      "distractores": {
+        "$6$": "Cuenta solo los caminos por las aristas del cubo grande",
+        "$20$": "Usa una cuadrícula plana de 3 por 3",
+        "$216$": "Multiplica 6 por 6 por 6"
+      },
+      "solucion": "Hay que dar $2$ pasos en cada una de las tres direcciones, en algún orden. Los órdenes de $6$ pasos con $2$ de cada tipo son $\\frac{6!}{2!\\,2!\\,2!}=90$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "¿Cuántas maneras hay de asignar a cada uno de los números $1, 2, 3, 4$ un color entre rojo, verde y azul, usando los tres colores?",
+      "options": [
+        "$36$",
+        "$81$",
+        "$24$",
+        "$45$"
+      ],
+      "correct_option": "$36$",
+      "difficulty": 1500,
+      "distractores": {
+        "$81$": "No exige usar los tres colores",
+        "$24$": "Exige un color distinto por número",
+        "$45$": "Resta solo los casos de un color"
+      },
+      "solucion": "Sin restricción hay $3^4=81$. Faltando un color concreto hay $2^4$ maneras, y se resta $3\\cdot16=48$; pero los casos de un solo color se restaron dos veces, así que se suman $3$. Quedan $81-48+3=36$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "Una escalera tiene $10$ escalones y se puede subir dando pasos de $1$ o de $3$ escalones. ¿De cuántas maneras se puede subir?",
+      "options": [
+        "$28$",
+        "$89$",
+        "$19$",
+        "$13$"
+      ],
+      "correct_option": "$28$",
+      "difficulty": 1500,
+      "distractores": {
+        "$89$": "Usa pasos de 1 o 2",
+        "$19$": "Da las maneras para 9 escalones",
+        "$13$": "Da las maneras para 8 escalones"
+      },
+      "solucion": "Si $a_n$ es el número de maneras para $n$ escalones, el último paso es de $1$ o de $3$: $a_n=a_{n-1}+a_{n-3}$, con $a_0=a_1=a_2=1$. Así salen $2, 3, 4, 6, 9, 13, 19, 28$ para $n=3,\\dots,10$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "¿Cuántos órdenes de los números $1, 2, 3, 4, 5$ tienen el $1$ antes del $2$ y el $3$ antes del $4$?",
+      "options": [
+        "$30$",
+        "$60$",
+        "$120$",
+        "$20$"
+      ],
+      "correct_option": "$30$",
+      "difficulty": 1350,
+      "distractores": {
+        "$60$": "Solo exige el 1 antes del 2",
+        "$120$": "Cuenta todos los órdenes",
+        "$20$": "Divide los 120 órdenes entre 6"
+      },
+      "solucion": "En la mitad de los $120$ órdenes el $1$ va antes del $2$, y de esos, en la mitad el $3$ va antes del $4$. Quedan $120\\div4=30$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "Se reparten $12$ caramelos iguales entre $4$ niños, de modo que cada uno reciba al menos $2$. ¿De cuántas maneras se puede hacer?",
+      "options": [
+        "$35$",
+        "$165$",
+        "$84$",
+        "$15$"
+      ],
+      "correct_option": "$35$",
+      "difficulty": 1450,
+      "distractores": {
+        "$165$": "Permite que alguno reciba 0",
+        "$84$": "Exige solo 1 por niño",
+        "$15$": "Reparte los 4 restantes como si los niños fueran iguales"
+      },
+      "solucion": "Primero se dan $2$ a cada uno y quedan $4$ caramelos para repartir libremente entre $4$ niños. Eso se puede de $\\binom{4+3}{3}=35$ maneras.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "¿Cuántas palabras de $5$ letras se forman con A, B y C sin que haya dos letras iguales seguidas?",
+      "options": [
+        "$48$",
+        "$243$",
+        "$30$",
+        "$96$"
+      ],
+      "correct_option": "$48$",
+      "difficulty": 1300,
+      "distractores": {
+        "$243$": "No pone ninguna restricción",
+        "$30$": "Usa 3 por 2 por 5",
+        "$96$": "Cuenta dos veces la primera letra"
+      },
+      "solucion": "La primera letra tiene $3$ opciones y cada una de las siguientes tiene $2$, porque no puede repetir la anterior: $3\\cdot2^4=48$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "¿De cuántas maneras se pueden elegir $3$ números distintos del $1$ al $20$ de modo que su suma sea par?",
+      "options": [
+        "$570$",
+        "$120$",
+        "$450$",
+        "$1\\,140$"
+      ],
+      "correct_option": "$570$",
+      "difficulty": 1450,
+      "distractores": {
+        "$120$": "Solo cuenta los tríos de tres pares",
+        "$450$": "Olvida los tríos de tres pares",
+        "$1\\,140$": "Cuenta todos los tríos"
+      },
+      "solucion": "La suma de tres números es par si los tres son pares o si hay dos impares y un par. Lo primero: $\\binom{10}3=120$. Lo segundo: $\\binom{10}2\\cdot10=450$. Total $570$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "¿Cuántos números de seis cifras se forman con las cifras $1, 1, 2, 2, 3, 3$ sin que haya dos cifras iguales seguidas?",
+      "options": [
+        "$30$",
+        "$90$",
+        "$48$",
+        "$6$"
+      ],
+      "correct_option": "$30$",
+      "difficulty": 1500,
+      "distractores": {
+        "$90$": "No impone la restricción",
+        "$48$": "Resta solo los casos con los dos unos juntos",
+        "$6$": "Solo cuenta los que repiten un patrón de tres"
+      },
+      "solucion": "Hay $\\frac{6!}{2!2!2!}=90$ números. Con un par fijo junto, como $11$, hay $\\frac{5!}{2!2!}=30$; con dos pares juntos, $\\frac{4!}2=12$; con los tres, $3!=6$. Por inclusión y exclusión, los que tienen algún par junto son $3\\cdot30-3\\cdot12+6=60$, y quedan $30$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "Un polígono convexo tiene el triple de diagonales que de lados. ¿Cuántos lados tiene?",
+      "options": [
+        "$9$",
+        "$6$",
+        "$12$",
+        "$3$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1250,
+      "distractores": {
+        "$6$": "Olvida dividir entre 2 el número de diagonales",
+        "$12$": "Usa la fórmula sin restar 3",
+        "$3$": "Cree que el triángulo cumple"
+      },
+      "solucion": "Un polígono de $n$ lados tiene $\\frac{n(n-3)}2$ diagonales. De $\\frac{n(n-3)}2=3n$ sale $n-3=6$, o sea $n=9$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "¿Cuántos números del $1$ al $999$ tienen al menos una cifra $3$ y al menos una cifra $5$?",
+      "options": [
+        "$54$",
+        "$271$",
+        "$6$",
+        "$48$"
+      ],
+      "correct_option": "$54$",
+      "difficulty": 1500,
+      "distractores": {
+        "$271$": "Cuenta los que tienen al menos un 3",
+        "$6$": "Solo cuenta los de dos cifras como 35 y 53 con ceros",
+        "$48$": "Olvida los de dos cifras"
+      },
+      "solucion": "Escribiendo cada número con tres cifras, del $000$ al $999$: sin ningún $3$ hay $9^3=729$, sin ningún $5$ también $729$, y sin $3$ ni $5$ hay $8^3=512$. Los que tienen ambos son $1\\,000-729-729+512=54$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "Una clave de $4$ caracteres usa las letras A a E y los dígitos $0$ a $9$, y debe tener al menos una letra. ¿Cuántas claves hay?",
+      "options": [
+        "$40\\,625$",
+        "$50\\,625$",
+        "$10\\,000$",
+        "$625$"
+      ],
+      "correct_option": "$40\\,625$",
+      "difficulty": 1300,
+      "distractores": {
+        "$50\\,625$": "No exige ninguna letra",
+        "$10\\,000$": "Da las claves solo con dígitos",
+        "$625$": "Usa solo las cinco letras"
+      },
+      "solucion": "Con $15$ caracteres hay $15^4=50\\,625$ claves. Las que no tienen letras son $10^4=10\\,000$. Quedan $40\\,625$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "¿Cuántas palabras de $6$ letras escritas solo con A y B tienen al menos dos A seguidas?",
+      "options": [
+        "$43$",
+        "$21$",
+        "$64$",
+        "$31$"
+      ],
+      "correct_option": "$43$",
+      "difficulty": 1450,
+      "distractores": {
+        "$21$": "Da las que no tienen A seguidas",
+        "$64$": "Cuenta todas las palabras",
+        "$31$": "Usa la cuenta de palabras de 5 letras"
+      },
+      "solucion": "Hay $2^6=64$ palabras. Las que no tienen dos A seguidas siguen la regla $f(n)=f(n-1)+f(n-2)$, con $f(1)=2$ y $f(2)=3$: $5, 8, 13, 21$ para $n=3,\\dots,6$. Quedan $64-21=43$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "¿Cuántos triángulos con vértices en los vértices de un hexágono regular no son equiláteros?",
+      "options": [
+        "$18$",
+        "$20$",
+        "$16$",
+        "$12$"
+      ],
+      "correct_option": "$18$",
+      "difficulty": 1200,
+      "distractores": {
+        "$20$": "Cuenta todos los triángulos",
+        "$16$": "Quita cuatro triángulos equiláteros",
+        "$12$": "Solo cuenta los isósceles"
+      },
+      "solucion": "Hay $\\binom63=20$ triángulos y solo $2$ son equiláteros: el de los vértices alternos de un tipo y el del otro. Quedan $18$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "De una baraja de $40$ cartas, con $4$ palos de $10$, se toman $3$ cartas. ¿Cuántas manos tienen al menos dos cartas del mismo palo?",
+      "options": [
+        "$5\\,880$",
+        "$4\\,000$",
+        "$9\\,880$",
+        "$1\\,080$"
+      ],
+      "correct_option": "$5\\,880$",
+      "difficulty": 1450,
+      "distractores": {
+        "$4\\,000$": "Da las manos con tres palos distintos",
+        "$9\\,880$": "Cuenta todas las manos",
+        "$1\\,080$": "Cuenta un solo caso con dos del mismo palo"
+      },
+      "solucion": "Hay $\\binom{40}3=9\\,880$ manos. Con tres palos distintos: se eligen $3$ de los $4$ palos y una carta de cada uno, $4\\cdot10^3=4\\,000$. Quedan $5\\,880$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "Se eligen puntos con coordenadas enteras en el espacio, $(x,y,z)$. ¿Cuál es el menor número de puntos que asegura que dos de ellos tengan su punto medio con coordenadas enteras?",
+      "options": [
+        "$9$",
+        "$5$",
+        "$8$",
+        "$27$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1500,
+      "distractores": {
+        "$5$": "Usa la respuesta del plano",
+        "$8$": "Da el número de tipos de paridad",
+        "$27$": "Usa residuos entre 3"
+      },
+      "solucion": "El punto medio es entero cuando los dos puntos tienen la misma paridad en cada coordenada. Hay $2^3=8$ tipos de paridad. Con $8$ puntos puede haber uno de cada tipo; con $9$, dos coinciden.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "Cada casilla de un tablero de $3\\times7$ se pinta de blanco o de negro. ¿Qué se puede asegurar siempre?",
+      "options": [
+        "Hay un rectángulo cuyas cuatro esquinas son del mismo color",
+        "Hay una fila de un solo color",
+        "Hay tantas casillas blancas como negras",
+        "Hay una columna de un solo color"
+      ],
+      "correct_option": "Hay un rectángulo cuyas cuatro esquinas son del mismo color",
+      "difficulty": 1600,
+      "distractores": {
+        "Hay una fila de un solo color": "No ve que las filas pueden alternar",
+        "Hay tantas casillas blancas como negras": "Olvida que 21 es impar",
+        "Hay una columna de un solo color": "No ve que cada columna puede mezclar colores"
+      },
+      "solucion": "Cada columna tiene $3$ casillas, así que dos de ellas son del mismo color. Ese par de filas y ese color dan un tipo, y hay $3\\cdot2=6$ tipos. Con $7$ columnas, dos tienen el mismo tipo, y esas cuatro casillas son las esquinas de un rectángulo del mismo color.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "Se escriben $10$ enteros cualesquiera en una lista. ¿Qué se puede asegurar siempre?",
+      "options": [
+        "Algunos de ellos seguidos en la lista suman un múltiplo de $10$",
+        "Dos de ellos suman un múltiplo de 10",
+        "Todos juntos suman un múltiplo de 10",
+        "Dos de ellos son iguales"
+      ],
+      "correct_option": "Algunos de ellos seguidos en la lista suman un múltiplo de $10$",
+      "difficulty": 1600,
+      "distractores": {
+        "Dos de ellos suman un múltiplo de 10": "Olvida el caso de diez números que dejan residuo 1",
+        "Todos juntos suman un múltiplo de 10": "Cree que la suma total siempre sirve",
+        "Dos de ellos son iguales": "Confunde números con residuos"
+      },
+      "solucion": "Sean $S_1, S_2,\\dots, S_{10}$ las sumas del primero, de los dos primeros, y así. Si alguna es múltiplo de $10$, listo. Si no, sus residuos están entre $1$ y $9$, así que dos coinciden, $S_i$ y $S_j$ con $i<j$, y los números del lugar $i+1$ al $j$ suman $S_j-S_i$, múltiplo de $10$. En cambio, diez números iguales a $1$ no tienen dos que sumen un múltiplo de $10$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "Con años de $366$ días, ¿cuántas personas hacen falta como mínimo para asegurar que al menos $4$ cumplen años el mismo día?",
+      "options": [
+        "$1\\,099$",
+        "$1\\,098$",
+        "$1\\,464$",
+        "$367$"
+      ],
+      "correct_option": "$1\\,099$",
+      "difficulty": 1200,
+      "distractores": {
+        "$1\\,098$": "Pone tres por día sin la persona extra",
+        "$1\\,464$": "Pone cuatro por día",
+        "$367$": "Asegura solo dos el mismo día"
+      },
+      "solucion": "Con $3\\cdot366=1\\,098$ personas puede haber exactamente $3$ por día. Con una más, algún día tiene $4$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "Cada punto del plano se pinta de rojo o de azul. ¿Qué se puede asegurar siempre?",
+      "options": [
+        "Hay dos puntos del mismo color a distancia exactamente $1$",
+        "Hay dos puntos de distinto color a distancia 1",
+        "Hay una recta de un solo color",
+        "Nada en particular"
+      ],
+      "correct_option": "Hay dos puntos del mismo color a distancia exactamente $1$",
+      "difficulty": 1450,
+      "distractores": {
+        "Hay dos puntos de distinto color a distancia 1": "No ve que todo el plano puede ser rojo",
+        "Hay una recta de un solo color": "No ve que los colores pueden alternar en cada recta",
+        "Nada en particular": "No usa un triángulo equilátero"
+      },
+      "solucion": "Basta tomar un triángulo equilátero de lado $1$: sus $3$ vértices tienen solo $2$ colores posibles, así que dos son del mismo color y están a distancia $1$. Lo de distinto color falla si todo el plano es rojo.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se elige al azar uno de los $32$ subconjuntos de $\\{1, 2, 3, 4, 5\\}$, contando el vacío. ¿Cuál es la probabilidad de que la suma de sus elementos sea par?",
+      "options": [
+        "$\\dfrac12$",
+        "$\\dfrac{15}{32}$",
+        "$\\dfrac35$",
+        "$\\dfrac{3}{8}$"
+      ],
+      "correct_option": "$\\dfrac12$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\dfrac{15}{32}$": "No cuenta el vacío como suma par",
+        "$\\dfrac35$": "Cuenta los números impares del conjunto",
+        "$\\dfrac{3}{8}$": "Solo cuenta subconjuntos de pares"
+      },
+      "solucion": "Se emparejan los subconjuntos que solo difieren en tener o no el $1$. En cada pareja, las sumas se diferencian en $1$, así que una es par y la otra impar. Exactamente la mitad tiene suma par.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se lanza una moneda hasta que salga cara. ¿Cuál es la probabilidad de que haga falta un número par de lanzamientos?",
+      "options": [
+        "$\\dfrac13$",
+        "$\\dfrac12$",
+        "$\\dfrac14$",
+        "$\\dfrac23$"
+      ],
+      "correct_option": "$\\dfrac13$",
+      "difficulty": 1550,
+      "distractores": {
+        "$\\dfrac12$": "Supone que par e impar valen lo mismo",
+        "$\\dfrac14$": "Solo cuenta el caso de dos lanzamientos",
+        "$\\dfrac23$": "Da la probabilidad de un número impar"
+      },
+      "solucion": "Hacen falta exactamente $n$ lanzamientos con probabilidad $\\frac1{2^n}$. Para $n$ par: $\\frac14+\\frac1{16}+\\frac1{64}+\\dots=\\frac{1/4}{1-1/4}=\\frac13$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se eligen al azar tres vértices distintos de un cubo. ¿Cuál es la probabilidad de que formen un triángulo equilátero?",
+      "options": [
+        "$\\dfrac17$",
+        "$\\dfrac18$",
+        "$\\dfrac{1}{56}$",
+        "$\\dfrac37$"
+      ],
+      "correct_option": "$\\dfrac17$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\dfrac18$": "Divide entre los 8 vértices",
+        "$\\dfrac{1}{56}$": "Cuenta un solo triángulo",
+        "$\\dfrac37$": "Cuenta los triángulos rectángulos"
+      },
+      "solucion": "Hay $\\binom83=56$ tríos. Son equiláteros los formados por tres diagonales de caras que parten de los vecinos de un vértice: uno por vértice, $8$ en total. La probabilidad es $\\frac8{56}=\\frac17$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se lanza un dado $4$ veces. ¿Cuál es la probabilidad de que salgan cuatro números distintos?",
+      "options": [
+        "$\\dfrac{5}{18}$",
+        "$\\dfrac{2}{3}$",
+        "$\\dfrac{15}{1296}$",
+        "$\\dfrac{1}{6}$"
+      ],
+      "correct_option": "$\\dfrac{5}{18}$",
+      "difficulty": 1350,
+      "distractores": {
+        "$\\dfrac{2}{3}$": "Divide entre 6 al cubo una sola vez",
+        "$\\dfrac{15}{1296}$": "Cuenta conjuntos en vez de órdenes",
+        "$\\dfrac{1}{6}$": "Supone que es como un solo dado"
+      },
+      "solucion": "Los resultados favorables son $6\\cdot5\\cdot4\\cdot3=360$ de $6^4=1\\,296$. La probabilidad es $\\frac{360}{1296}=\\frac5{18}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Ana y Beto llegan a un lugar en momentos al azar entre las $4{:}00$ y las $5{:}00$, y cada uno espera $20$ minutos al otro. ¿Cuál es la probabilidad de que se encuentren?",
+      "options": [
+        "$\\dfrac59$",
+        "$\\dfrac13$",
+        "$\\dfrac49$",
+        "$\\dfrac23$"
+      ],
+      "correct_option": "$\\dfrac59$",
+      "difficulty": 1550,
+      "distractores": {
+        "$\\dfrac13$": "Usa 20 entre 60",
+        "$\\dfrac49$": "Da la probabilidad de no encontrarse",
+        "$\\dfrac23$": "Suma las dos esperas"
+      },
+      "solucion": "En un cuadrado de $60\\times60$ minutos, no se encuentran cuando sus llegadas difieren en más de $20$: dos triángulos de catetos $40$, con área total $40^2=1\\,600$. La probabilidad de encontrarse es $1-\\frac{1600}{3600}=\\frac59$.",
+      "fuente": "propia"
+    }
+  ]
+}

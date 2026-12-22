@@ -1,9 +1,10 @@
 /**
  * CourseBanner — pixel art banner matched by course-name keyword.
  * Mirror of V1's logic: keyword → /banners/<slug>, fallback gradient
- * with course initial. Los PNG viejos (universidad, DIAN, SENA) son pixel art de pocos píxeles y
- * se escalan con image-rendering: pixelated; los WebP de los cursos de colegio y de concurso son las
- * escenas del encargo 22 (2026-12-22), sin texto, y se escalan suave.
+ * with course initial. Todos los banners son WebP ilustrados sin texto que se escalan suave:
+ * colegio y concurso del encargo 22, universidad, DIAN y SENA del encargo 23 (2026-12-22).
+ * Un PNG que se agregue después (scripts/make_course_banners.py) se escala con
+ * image-rendering: pixelated.
  */
 
 type Props = {
@@ -18,20 +19,20 @@ const BANNER_RULES: Array<{ test: RegExp; file: string }> = [
   { test: /trigonometr/i, file: "trigonometria.webp" },
   { test: /geometr|geometry/i, file: "geometria.webp" },
   { test: /aritm|arithm/i, file: "aritmetica.webp" },
-  { test: /algebra\s*lineal|linear\s*algebra/i, file: "algebra_lineal.png" },
+  { test: /algebra\s*lineal|linear\s*algebra/i, file: "algebra_lineal.webp" },
   { test: /algebra/i, file: "algebra.webp" },
   { test: /logic/i, file: "logica.webp" },
   { test: /conteo|combinat/i, file: "conteo_combinatoria.webp" },
   { test: /probabil/i, file: "probabilidad.webp" },
-  // Cursos de Universidad — nuevos banners pixel-art
-  { test: /calculo.*integral|integral.*calculo/i, file: "calculo_integral.png" },
-  { test: /varias\s*variables|multivariable|multivariate/i, file: "calculo_varias_variables.png" },
-  { test: /calculo.*diferencial|calculus/i, file: "calculo_diferencial.png" },
-  { test: /ecuaciones\s*diferenciales|differential\s*equations/i, file: "ecuaciones_diferenciales.png" },
-  { test: /dian/i, file: "DIAN.png" },
-  { test: /sena/i, file: "SENA.png" },
+  // Cursos de universidad y de concurso público (encargo 23).
+  { test: /calculo.*integral|integral.*calculo/i, file: "calculo_integral.webp" },
+  { test: /varias\s*variables|multivariable|multivariate/i, file: "calculo_varias_variables.webp" },
+  { test: /calculo.*diferencial|calculus/i, file: "calculo_diferencial.webp" },
+  { test: /ecuaciones\s*diferenciales|differential\s*equations/i, file: "ecuaciones_diferenciales.webp" },
+  { test: /dian/i, file: "DIAN.webp" },
+  { test: /sena/i, file: "SENA.webp" },
   // Cursos de colegio y de concurso que mostraban solo su inicial (QA 2026-12-09 #9).
-  // Arte de scripts/make_course_banners.py.
+  // Escenas del encargo 22.
   { test: /precalculo|precalculus/i, file: "precalculo.webp" },
   { test: /saber\s*11/i, file: "saber11.webp" },
   { test: /evaluar\s*para\s*avanzar|evaluate\s*to\s*advance/i, file: "evaluar_para_avanzar_8.webp" },
