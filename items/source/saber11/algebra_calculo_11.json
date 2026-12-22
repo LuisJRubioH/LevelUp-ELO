@@ -1,0 +1,1300 @@
+{
+ "items": [
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "fracciones, razones, decimales y porcentajes",
+   "content": "Una familia reparte su ingreso mensual de 2.400.000 pesos así: vivienda 35 %, alimentación 30 %, transporte 15 % y otros gastos 20 %. ¿Cuánto destina al transporte?",
+   "options": [
+    "360.000 pesos",
+    "480.000 pesos",
+    "720.000 pesos",
+    "240.000 pesos"
+   ],
+   "correct_option": "360.000 pesos",
+   "difficulty": 650,
+   "competencia": "formulacion",
+   "contexto": "personal",
+   "generico": true,
+   "fuente": "Adaptada de un simulacro de Saber Pro, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "fracciones, razones, decimales y porcentajes",
+   "content": "Un par de tenis cuesta 80.000 pesos. En una tienda le aplican un descuento del 25 % y luego otro del 20 % sobre el precio ya rebajado. ¿Cuál es el precio final?",
+   "options": [
+    "48.000 pesos",
+    "52.000 pesos",
+    "60.000 pesos",
+    "44.000 pesos"
+   ],
+   "correct_option": "48.000 pesos",
+   "difficulty": 800,
+   "competencia": "formulacion",
+   "contexto": "personal",
+   "generico": true,
+   "fuente": "Adaptada de un simulacro de Saber Pro, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "fracciones, razones, decimales y porcentajes",
+   "content": "Una persona afirma que si un precio baja un 20 % y después sube un 20 %, vuelve a su valor inicial. ¿Cómo se evalúa esa afirmación?",
+   "options": [
+    "Es verdadera solo cuando el precio inicial es un número entero.",
+    "Es falsa: el precio queda un 4 % por debajo del inicial.",
+    "Es falsa: el precio queda un 4 % por encima del inicial.",
+    "Es verdadera: los dos porcentajes se compensan."
+   ],
+   "correct_option": "Es falsa: el precio queda un 4 % por debajo del inicial.",
+   "difficulty": 950,
+   "competencia": "argumentacion",
+   "contexto": "personal",
+   "generico": true,
+   "fuente": "Adaptada de un simulacro de Saber Pro, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "fracciones, razones, decimales y porcentajes",
+   "content": "Ocho obreros levantan un muro en 15 días. Si trabajan al mismo ritmo, ¿cuántos días tardan seis obreros en levantar el mismo muro?",
+   "options": [
+    "20 días",
+    "18 días",
+    "11,25 días",
+    "24 días"
+   ],
+   "correct_option": "20 días",
+   "difficulty": 800,
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": true,
+   "fuente": "Adaptada de un simulacro de admisión UdeA, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "sucesiones y límites",
+   "content": "¿Cuál es el término que sigue en la sucesión 3, 12, 48, 192, ...?",
+   "options": [
+    "384",
+    "240",
+    "768",
+    "576"
+   ],
+   "correct_option": "768",
+   "difficulty": 700,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Adaptada de un simulacro de admisión UdeA, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "fracciones, razones, decimales y porcentajes",
+   "content": "Un computador de 500.000 pesos sube de precio un 20 % y un mes después baja un 20 % respecto del nuevo precio. ¿Cuál es el precio final?",
+   "options": [
+    "480.000 pesos",
+    "400.000 pesos",
+    "520.000 pesos",
+    "500.000 pesos"
+   ],
+   "correct_option": "480.000 pesos",
+   "difficulty": 800,
+   "competencia": "formulacion",
+   "contexto": "personal",
+   "generico": true,
+   "fuente": "Adaptada de un simulacro de admisión UNAL, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "relaciones lineales y razones de cambio",
+   "content": "Una empresa de envíos S cobra 1.200 pesos por el primer kilo y 400 pesos por cada kilo adicional. Otra empresa F cobra 800 pesos por el primer kilo y 600 pesos por cada kilo adicional. ¿Desde cuántos kilos (enteros) el envío con F es más costoso que con S?",
+   "options": [
+    "2",
+    "5",
+    "4",
+    "3"
+   ],
+   "correct_option": "4",
+   "difficulty": 1000,
+   "competencia": "formulacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "Adaptada de un simulacro de admisión UdeA, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "fracciones, razones, decimales y porcentajes",
+   "content": "Llenar el tanque de un carro costaba 160.000 pesos y el combustible subió un 15 %. Con el precio nuevo, ¿cuánto cuestan $\\frac{3}{4}$ de tanque?",
+   "options": [
+    "184.000 pesos",
+    "141.000 pesos",
+    "120.000 pesos",
+    "138.000 pesos"
+   ],
+   "correct_option": "138.000 pesos",
+   "difficulty": 900,
+   "competencia": "formulacion",
+   "contexto": "personal",
+   "generico": true,
+   "fuente": "Adaptada de un simulacro de admisión UdeA, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "fracciones, razones, decimales y porcentajes",
+   "content": "¿Cuántas botellas de $\\frac{3}{4}$ de litro se pueden llenar con 30 litros de jugo?",
+   "options": [
+    "40",
+    "30",
+    "22",
+    "36"
+   ],
+   "correct_option": "40",
+   "difficulty": 650,
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": true,
+   "fuente": "Adaptada de un simulacro de admisión UdeA, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "fracciones, razones, decimales y porcentajes",
+   "content": "En una mezcla, por cada gramo de K se usan 3 gramos de R, y por cada gramo de R se usan 2 gramos de S. Si la mezcla de K, R y S pesa 120 g, ¿cuántos gramos son de S?",
+   "options": [
+    "12",
+    "72",
+    "36",
+    "60"
+   ],
+   "correct_option": "72",
+   "difficulty": 1000,
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": true,
+   "fuente": "Adaptada de un simulacro de admisión UdeA, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "fracciones, razones, decimales y porcentajes",
+   "content": "En un concierto, el número de hombres es $\\frac{3}{4}$ del número de mujeres. ¿Aproximadamente qué porcentaje de los asistentes son hombres?",
+   "options": [
+    "42,9 %",
+    "75 %",
+    "57,1 %",
+    "25 %"
+   ],
+   "correct_option": "42,9 %",
+   "difficulty": 950,
+   "competencia": "formulacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "Adaptada de un simulacro de admisión UdeA, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "propiedades de las operaciones y notación científica",
+   "content": "Un semáforo peatonal repite sin pausa tres tonos: T1 dura 40 segundos, T2 dura 5 segundos y T3 dura 25 segundos, en ese orden. A las 7:00 empieza a sonar T1. ¿Qué tono suena a las 7:15?",
+   "options": [
+    "T1",
+    "T2",
+    "T3",
+    "Justo el cambio de T1 a T2"
+   ],
+   "correct_option": "T3",
+   "difficulty": 1050,
+   "competencia": "formulacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "Adaptada de un simulacro de admisión UdeA, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "fracciones, razones, decimales y porcentajes",
+   "content": "La tabla muestra el consumo eléctrico promedio mensual de algunos electrodomésticos de una casa.\n\n| Electrodoméstico | Consumo (kWh) |\n|---|---|\n| Nevera | 90 |\n| Plancha | 30 |\n| Televisor | 25 |\n| Horno microondas | 18 |\n\nUn estudiante afirma que el horno microondas consume el 20 % de lo que consume la nevera. Esta afirmación es",
+   "options": [
+    "falsa, porque al restar 20 al consumo de la nevera no se obtiene el del horno.",
+    "falsa, porque al dividir entre 20 el consumo de la nevera no se obtiene el del horno.",
+    "verdadera, porque al multiplicar por 5 el consumo del horno se obtiene el de la nevera.",
+    "verdadera, porque al restar 72 al consumo de la nevera se obtiene el del horno."
+   ],
+   "correct_option": "verdadera, porque al multiplicar por 5 el consumo del horno se obtiene el de la nevera.",
+   "difficulty": 900,
+   "competencia": "argumentacion",
+   "contexto": "personal",
+   "generico": true,
+   "fuente": "Adaptada de una prueba de razonamiento cuantitativo Saber TyT, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "fracciones, razones, decimales y porcentajes",
+   "content": "El presupuesto del sector salud de un departamento para el año es de 3,2 billones de pesos. Si en octubre se ha ejecutado el 70 % del presupuesto, ¿cuánto dinero se ha invertido hasta ese mes?",
+   "options": [
+    "0,96 billones de pesos",
+    "2,24 billones de pesos",
+    "2,5 billones de pesos",
+    "2,1 billones de pesos"
+   ],
+   "correct_option": "2,24 billones de pesos",
+   "difficulty": 850,
+   "competencia": "formulacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "Adaptada de una prueba de razonamiento cuantitativo Saber TyT, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "fracciones, razones, decimales y porcentajes",
+   "content": "En una red de ventas, cada vendedor recibe una comisión del 5 % sobre sus propias ventas y del 3 % sobre las ventas de cada persona que él inscribió. Pedro inscribió solo a David. Este mes Pedro vendió 7.000.000 pesos y David vendió 4.000.000 pesos. ¿Cuánto recibe Pedro de comisión?",
+   "options": [
+    "470.000 pesos",
+    "880.000 pesos",
+    "350.000 pesos",
+    "550.000 pesos"
+   ],
+   "correct_option": "470.000 pesos",
+   "difficulty": 1000,
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": true,
+   "fuente": "Adaptada de una prueba de razonamiento cuantitativo Saber TyT, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "fracciones, razones, decimales y porcentajes",
+   "content": "Un comprador pacta 400 libras de café a 2 dólares cada una. El dólar vale 1.850 pesos. Para hallar el valor de la compra en pesos hizo estos cálculos: $1.850 \\div 2 = 925$ (valor de la libra) y $925 \\times 400 = 370.000$ (valor de la compra). El resultado no es correcto porque",
+   "options": [
+    "el valor de la libra es $1.850 \\div 400$ pesos.",
+    "$925 \\times 400$ no es igual a 370.000.",
+    "el valor de la libra es $1.850 \\times 2 = 3.700$ pesos.",
+    "$1.850 \\div 2$ no es igual a 925."
+   ],
+   "correct_option": "el valor de la libra es $1.850 \\times 2 = 3.700$ pesos.",
+   "difficulty": 1050,
+   "competencia": "argumentacion",
+   "contexto": "laboral",
+   "generico": true,
+   "fuente": "Adaptada de una prueba de razonamiento cuantitativo Saber TyT, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "fracciones, razones, decimales y porcentajes",
+   "content": "Una ciudad produce a diario entre 480.000 y 650.000 kg de basura, y aproximadamente el 60 % es de tipo orgánico. ¿Entre cuántos kilogramos de basura orgánica produce al día?",
+   "options": [
+    "Entre 28.800 y 39.000 kg",
+    "Entre 288.000 y 390.000 kg",
+    "Entre 192.000 y 260.000 kg",
+    "Entre 768.000 y 1.040.000 kg"
+   ],
+   "correct_option": "Entre 288.000 y 390.000 kg",
+   "difficulty": 900,
+   "competencia": "formulacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "Adaptada de una prueba de razonamiento cuantitativo Saber TyT, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "sucesiones y límites",
+   "content": "Con círculos se arma una sucesión de triángulos: el paso 1 tiene 1 círculo, el paso 2 tiene 3, el paso 3 tiene 6 y el paso 4 tiene 10, y así sucesivamente. ¿A partir de qué paso el triángulo tiene más de 40 círculos?",
+   "options": [
+    "10",
+    "9",
+    "7",
+    "8"
+   ],
+   "correct_option": "9",
+   "difficulty": 950,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Adaptada de un simulacro local de Matemáticas, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "fracciones, razones, decimales y porcentajes",
+   "content": "Un televisor cuesta 1.800.000 pesos y tiene un descuento del 15 %. ¿Cuál expresión NO permite calcular el precio final?",
+   "options": [
+    "$1.800.000 - 1.800.000 \\times 0{,}15$",
+    "$1.800.000 \\times 0{,}85$",
+    "$1.800.000 - 0{,}15$",
+    "$1.800.000 \\times (1 - 0{,}15)$"
+   ],
+   "correct_option": "$1.800.000 - 0{,}15$",
+   "difficulty": 900,
+   "competencia": "argumentacion",
+   "contexto": "personal",
+   "generico": true,
+   "fuente": "Adaptada de un simulacro local de Matemáticas, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "fracciones, razones, decimales y porcentajes",
+   "content": "En un mapa, 12 centímetros representan 60 kilómetros. ¿Cuántos kilómetros representa cada centímetro?",
+   "options": [
+    "5 km",
+    "72 km",
+    "0,2 km",
+    "12 km"
+   ],
+   "correct_option": "5 km",
+   "difficulty": 650,
+   "competencia": "formulacion",
+   "contexto": "personal",
+   "generico": true,
+   "fuente": "Adaptada de un simulacro local de Matemáticas, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "fracciones, razones, decimales y porcentajes",
+   "content": "Un colegio exige asistir al menos al 80 % de las clases de cada materia. La tabla muestra las clases de un estudiante en el periodo.\n\n| Materia | Clases dictadas | Clases asistidas |\n|---|---|---|\n| Matemáticas | 40 | 34 |\n| Química | 30 | 23 |\n| Inglés | 25 | 21 |\n| Física | 36 | 28 |\n\n¿Qué materias reprueba por asistencia?",
+   "options": [
+    "Matemáticas y Física",
+    "Química y Física",
+    "Química, Inglés y Física",
+    "Solo Química"
+   ],
+   "correct_option": "Química y Física",
+   "difficulty": 950,
+   "competencia": "interpretacion",
+   "contexto": "personal",
+   "generico": true,
+   "fuente": "Adaptada de un simulacro local de Matemáticas, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "fracciones, razones, decimales y porcentajes",
+   "content": "Una finca produjo 800 bultos de papa en un año y al año siguiente produjo un total 25 % mayor. Ese segundo año, el 40 % de la producción fue de papa criolla. ¿Cuántos bultos de papa criolla produjo el segundo año?",
+   "options": [
+    "360",
+    "320",
+    "400",
+    "440"
+   ],
+   "correct_option": "400",
+   "difficulty": 900,
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": true,
+   "fuente": "Adaptada de un simulacro local de Matemáticas, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "fracciones, razones, decimales y porcentajes",
+   "content": "Una refinería vendió en un mes tres tipos de crudo.\n\n| Tipo | Precio por barril (dólares) | Barriles vendidos |\n|---|---|---|\n| A | 60 | 100 |\n| B | 80 | 300 |\n| C | 70 | 200 |\n\nUn empleado calcula el ingreso del mes así: promedia los tres precios y multiplica el resultado por el total de barriles. ¿Es válido el procedimiento?",
+   "options": [
+    "Sí, porque el resultado da igual sin importar las cantidades vendidas.",
+    "No, porque debió sumar los precios y multiplicar por el total de barriles.",
+    "Sí, porque el promedio de los precios representa a los tres tipos de crudo.",
+    "No, porque se vendieron cantidades distintas de cada tipo: el ingreso real es 44.000 dólares y el cálculo da 42.000."
+   ],
+   "correct_option": "No, porque se vendieron cantidades distintas de cada tipo: el ingreso real es 44.000 dólares y el cálculo da 42.000.",
+   "difficulty": 1150,
+   "competencia": "argumentacion",
+   "contexto": "laboral",
+   "generico": true,
+   "fuente": "Adaptada de un simulacro local de Matemáticas, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "expresiones algebraicas",
+   "content": "Una torre tiene 12 apartamentos. Los de tipo A tienen 6 ventanas y los de tipo B tienen 4. Si $x$ apartamentos son de tipo A, ¿cuántas ventanas hay en la torre?",
+   "options": [
+    "$2x+48$",
+    "$10x$",
+    "$48-2x$",
+    "$6x+4$"
+   ],
+   "correct_option": "$2x+48$",
+   "difficulty": 900,
+   "competencia": "formulacion",
+   "contexto": "comunitario",
+   "generico": false,
+   "fuente": "Adaptada de un simulacro local de Matemáticas, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "relaciones lineales y razones de cambio",
+   "content": "Un examen tiene 40 preguntas. Cada acierto suma 4 puntos y cada respuesta incorrecta o en blanco resta 1 punto. ¿Cuántos aciertos se necesitan para obtener 100 puntos?",
+   "options": [
+    "25",
+    "24",
+    "28",
+    "30"
+   ],
+   "correct_option": "28",
+   "difficulty": 950,
+   "competencia": "formulacion",
+   "contexto": "personal",
+   "generico": true,
+   "fuente": "Adaptada de un simulacro local de Matemáticas, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "funciones y sus gráficas",
+   "content": "¿En qué puntos se cortan las gráficas de $f(x)=2x+1$ y $g(x)=x^2+1$?",
+   "options": [
+    "Solo en $(0,1)$",
+    "$(0,1)$ y $(1,3)$",
+    "$(0,1)$ y $(2,5)$",
+    "$(1,3)$ y $(2,5)$"
+   ],
+   "correct_option": "$(0,1)$ y $(2,5)$",
+   "difficulty": 1000,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Adaptada de un simulacro local de Matemáticas, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "relaciones lineales y razones de cambio",
+   "content": "En un juego de batalla naval, el barco está en el punto donde se cortan las rectas $y=4x-3$ y $y=2x+5$. ¿En qué punto está el barco?",
+   "options": [
+    "$(2,5)$",
+    "$(4,13)$",
+    "$(4,5)$",
+    "$(13,4)$"
+   ],
+   "correct_option": "$(4,13)$",
+   "difficulty": 850,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Adaptada de un simulacro local de Matemáticas, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "fracciones, razones, decimales y porcentajes",
+   "content": "En una campaña participaron 300 donantes de sangre. El 40 % tiene sangre del grupo O, y una cuarta parte de ese grupo es O negativo. ¿Cuántos donantes tienen sangre O negativo?",
+   "options": [
+    "60",
+    "75",
+    "120",
+    "30"
+   ],
+   "correct_option": "30",
+   "difficulty": 850,
+   "competencia": "formulacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "Adaptada de un simulacro local de Matemáticas, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "funciones y sus gráficas",
+   "content": "Un bosque de 200 hectáreas pierde cada mes el 15 % de la superficie que tenía al comenzar ese mes. ¿Qué expresión da su área, en hectáreas, después de cuatro meses?",
+   "options": [
+    "$200-4\\cdot0{,}15\\cdot200$",
+    "$200\\,(0{,}15)^4$",
+    "$200\\,(0{,}85)^4$",
+    "$200\\,(1{,}15)^4$"
+   ],
+   "correct_option": "$200\\,(0{,}85)^4$",
+   "difficulty": 1050,
+   "competencia": "formulacion",
+   "contexto": "comunitario",
+   "generico": false,
+   "fuente": "Adaptada de un simulacro local de Matemáticas, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "expresiones algebraicas",
+   "content": "La distancia mínima $p$ de un planeta al Sol se relaciona con el semieje mayor $a$ de su órbita y con su excentricidad $e$ mediante $p=\\frac{a(1-e)}{1+e}$. Si $a=9\\times10^8$ km y $p=3\\times10^8$ km, ¿cuál es la excentricidad de la órbita?",
+   "options": [
+    "$3$",
+    "$\\frac{1}{2}$",
+    "$\\frac{1}{3}$",
+    "$\\frac{2}{3}$"
+   ],
+   "correct_option": "$\\frac{1}{2}$",
+   "difficulty": 1100,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Adaptada de ejercicios de preparación para la admisión UNAL, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "fracciones, razones, decimales y porcentajes",
+   "content": "El perímetro de un rectángulo es 120 cm y la razón entre su ancho y su largo es $\\frac{2}{3}$. ¿Cuáles son sus dimensiones?",
+   "options": [
+    "24 cm y 36 cm",
+    "20 cm y 40 cm",
+    "12 cm y 18 cm",
+    "48 cm y 72 cm"
+   ],
+   "correct_option": "24 cm y 36 cm",
+   "difficulty": 900,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Adaptada de ejercicios de preparación para la admisión UNAL, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "propiedades de las operaciones y notación científica",
+   "content": "Al multiplicar dos números naturales mayores que 4 se obtiene 54. ¿Cuánto suman esos dos números?",
+   "options": [
+    "15",
+    "21",
+    "55",
+    "29"
+   ],
+   "correct_option": "15",
+   "difficulty": 900,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Adaptada de ejercicios de preparación para la admisión UNAL, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "expresiones algebraicas",
+   "content": "Los puntos $A$, $B$ y $C$ están sobre una recta, con $B$ entre $A$ y $C$. Si $AC=40$ y $3AB=5BC$, ¿cuánto mide $AB$?",
+   "options": [
+    "15",
+    "25",
+    "16",
+    "24"
+   ],
+   "correct_option": "25",
+   "difficulty": 950,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Adaptada de ejercicios de preparación para la admisión UNAL, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "expresiones algebraicas",
+   "content": "Los lados de un rectángulo miden $x+2$ y $4x+1$. Si su perímetro es 86, ¿cuánto mide el lado mayor?",
+   "options": [
+    "43",
+    "10",
+    "8",
+    "33"
+   ],
+   "correct_option": "33",
+   "difficulty": 900,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Adaptada de ejercicios de preparación para la admisión UNAL, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "propiedades de las operaciones y notación científica",
+   "content": "Si $m$ es un entero impar y $n$ es un entero par, ¿qué se puede afirmar siempre de $m^2+n^2$?",
+   "options": [
+    "Es impar.",
+    "Es divisible entre 4.",
+    "Es un cuadrado perfecto.",
+    "Es par."
+   ],
+   "correct_option": "Es impar.",
+   "difficulty": 900,
+   "competencia": "argumentacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Adaptada de ejercicios de preparación para la admisión UNAL, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "funciones y sus gráficas",
+   "content": "De la función $f(x)=|x|-3$ NO se puede decir que",
+   "options": [
+    "corta el eje $x$ en un único punto.",
+    "es simétrica respecto al eje $y$.",
+    "tiene un valor mínimo.",
+    "corta el eje $y$ en un único punto."
+   ],
+   "correct_option": "corta el eje $x$ en un único punto.",
+   "difficulty": 1000,
+   "competencia": "argumentacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Adaptada de ejercicios de preparación para la admisión UNAL, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "funciones y sus gráficas",
+   "content": "Un granjero tiene 1.200 metros de cerca para un terreno rectangular que limita con un río; el lado del río no se cerca. ¿Cuál es la mayor área que puede cercar?",
+   "options": [
+    "180.000 m²",
+    "120.000 m²",
+    "90.000 m²",
+    "360.000 m²"
+   ],
+   "correct_option": "180.000 m²",
+   "difficulty": 1150,
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": false,
+   "fuente": "Adaptada de ejercicios de preparación para la admisión UNAL, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "sucesiones y límites",
+   "content": "La sucesión 5, 13, 29, 61, ... cumple que cada término es el doble del anterior más 3. ¿Cuál fórmula da el término $c_n$ en la posición $n$ ($n=1,2,3,\\dots$)?",
+   "options": [
+    "$c_n=5\\cdot2^{n-1}$",
+    "$c_n=2^{n+2}-3$",
+    "$c_n=2^{n+3}-3$",
+    "$c_n=8\\cdot2^{n}-3$"
+   ],
+   "correct_option": "$c_n=2^{n+2}-3$",
+   "difficulty": 1150,
+   "competencia": "argumentacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "propiedades de las operaciones y notación científica",
+   "content": "Considere las afirmaciones: I. Si $\\log_{10}x$ es negativo, entonces $x$ es negativo. II. El cuadrado de un número real siempre es mayor que el número. III. Cualquier potencia entera positiva de un número par es par. IV. Existe un número primo que es par. Son verdaderas",
+   "options": [
+    "I y IV",
+    "III y IV",
+    "II y III",
+    "I y II"
+   ],
+   "correct_option": "III y IV",
+   "difficulty": 1100,
+   "competencia": "argumentacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "propiedades de las operaciones y notación científica",
+   "content": "De dos varillas de 252 cm y 168 cm se quieren cortar trozos todos de la misma longitud, la mayor posible, sin que sobre material. ¿Cuántos trozos se obtienen en total?",
+   "options": [
+    "5",
+    "10",
+    "12",
+    "7"
+   ],
+   "correct_option": "5",
+   "difficulty": 1000,
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": true,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "expresiones algebraicas",
+   "content": "La diagonal de un rectángulo mide 13 cm y su perímetro mide 34 cm. Si $x$ y $y$ son las medidas de sus lados, se pueden hallar resolviendo el sistema",
+   "options": [
+    "$x+y=17$ y $x^2+y^2=169$",
+    "$x+y=17$ y $x^2+y^2=13$",
+    "$x+y=17$ y $x+y=13$",
+    "$x+y=34$ y $x^2+y^2=169$"
+   ],
+   "correct_option": "$x+y=17$ y $x^2+y^2=169$",
+   "difficulty": 1000,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "fracciones, razones, decimales y porcentajes",
+   "content": "Se mezclan 2 litros de agua salada con 5 % de sal y 3 litros con 30 % de sal. ¿Qué porcentaje de sal tiene la mezcla?",
+   "options": [
+    "35 %",
+    "25 %",
+    "17,5 %",
+    "20 %"
+   ],
+   "correct_option": "20 %",
+   "difficulty": 950,
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": true,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "fracciones, razones, decimales y porcentajes",
+   "content": "Se mezclan 30 ml de un líquido de densidad 0,80 g/ml con 70 ml de agua de densidad 1,00 g/ml. Si el volumen de la mezcla es 100 ml, ¿cuál es su densidad?",
+   "options": [
+    "0,90 g/ml",
+    "0,86 g/ml",
+    "1,80 g/ml",
+    "0,94 g/ml"
+   ],
+   "correct_option": "0,94 g/ml",
+   "difficulty": 1050,
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": true,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "expresiones algebraicas",
+   "content": "Cada metro cuadrado de un panel solar produce $w$ vatios-hora de energía en cada hora de sol. ¿Cuántos vatios-hora producen $n$ metros cuadrados en $h$ horas?",
+   "options": [
+    "$\\frac{nw}{h}$",
+    "$nh+w$",
+    "$nw+h$",
+    "$nwh$"
+   ],
+   "correct_option": "$nwh$",
+   "difficulty": 800,
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": false,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "propiedades de las operaciones y notación científica",
+   "content": "Considere las afirmaciones: I. Si $x$ es un número real y $x>0$, entonces $\\frac{1}{x}>0$. II. Todo número natural es un número entero. III. La suma de dos números primos siempre es un número primo. IV. Para todo número real $x$, $\\sqrt{x^2}=x$. Son verdaderas",
+   "options": [
+    "III y IV",
+    "solamente IV",
+    "solamente II",
+    "I y II"
+   ],
+   "correct_option": "I y II",
+   "difficulty": 1050,
+   "competencia": "argumentacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "propiedades de las operaciones y notación científica",
+   "content": "Un entero positivo es perfecto si es igual a la suma de sus divisores propios (se cuenta el 1, pero no el número mismo). ¿Cuál de estos números NO es perfecto?",
+   "options": [
+    "220",
+    "28",
+    "496",
+    "6"
+   ],
+   "correct_option": "220",
+   "difficulty": 1000,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "fracciones, razones, decimales y porcentajes",
+   "content": "Un profesor reparte tres ejercicios entre los estudiantes presentes: $\\frac{1}{3}$ resuelve el primero, $\\frac{1}{4}$ el segundo y los 15 restantes el tercero. Si dos alumnos del curso están ausentes, ¿cuántos alumnos tiene el curso?",
+   "options": [
+    "34",
+    "40",
+    "38",
+    "36"
+   ],
+   "correct_option": "38",
+   "difficulty": 1050,
+   "competencia": "formulacion",
+   "contexto": "personal",
+   "generico": true,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "funciones y sus gráficas",
+   "content": "Sea $f(x)=\\frac{x+3}{x}$. Considere las afirmaciones: I. $f(x)=0$ solo si $x=-3$. II. $f(2x)=2f(x)$. III. Si $f(x)=2$, entonces $x=3$. IV. $f(x+1)=f(x)+1$. Son verdaderas",
+   "options": [
+    "II y IV",
+    "II y III",
+    "I y III",
+    "I y IV"
+   ],
+   "correct_option": "I y III",
+   "difficulty": 1150,
+   "competencia": "argumentacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "funciones y sus gráficas",
+   "content": "Si $f(x)=12+x-x^2$ y $f(a)=6$, entonces $a$ es igual a",
+   "options": [
+    "$-3$ o $2$",
+    "$-2$ o $-3$",
+    "$2$ o $4$",
+    "$3$ o $-2$"
+   ],
+   "correct_option": "$3$ o $-2$",
+   "difficulty": 950,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "funciones y sus gráficas",
+   "content": "Sean $f(x)=x^2-1$ y $g(x)=x^4-8x^2+16$. ¿Para qué valores de $x$ no está definida la función $\\frac{f}{g}$?",
+   "options": [
+    "$2$ y $-2$",
+    "$1$ y $-1$",
+    "$2$ y $4$",
+    "$4$ y $-4$"
+   ],
+   "correct_option": "$2$ y $-2$",
+   "difficulty": 1050,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "funciones y sus gráficas",
+   "content": "Un agricultor tiene 1.200 m de alambre para cercar un campo rectangular y dividirlo en tres lotes con dos cercas paralelas al ancho. Si $x$ es el largo del campo, ¿qué expresión da el área del campo?",
+   "options": [
+    "$x(300-x)$",
+    "$x\\left(300-\\frac{x}{2}\\right)$",
+    "$x(600-x)$",
+    "$x(1200-2x)$"
+   ],
+   "correct_option": "$x\\left(300-\\frac{x}{2}\\right)$",
+   "difficulty": 1150,
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": false,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "propiedades de las operaciones y notación científica",
+   "content": "Si $x$ es un número real, su valor absoluto es $|x|=x$ cuando $x\\ge0$ y $|x|=-x$ cuando $x<0$. De acuerdo con esta definición, es verdadero que",
+   "options": [
+    "si $x\\le2$, entonces $|x-2|=2-x$",
+    "para todo $x$ real, $|-x|=x$",
+    "si $x<0$, entonces $|x+1|=x+1$",
+    "para todo $x$ real, $|x-4|=x-4$"
+   ],
+   "correct_option": "si $x\\le2$, entonces $|x-2|=2-x$",
+   "difficulty": 1000,
+   "competencia": "argumentacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "relaciones lineales y razones de cambio",
+   "content": "Un fabricante vende cada par de zapatos a 75.000 pesos. Sus costos fijos son de 20 millones de pesos al mes y producir cada par le cuesta 25.000 pesos. ¿Cuántos pares debe vender al mes para que los ingresos igualen exactamente a los costos?",
+   "options": [
+    "267",
+    "400",
+    "1.000",
+    "800"
+   ],
+   "correct_option": "400",
+   "difficulty": 1050,
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": true,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "expresiones algebraicas",
+   "content": "La ecuación $x^2-12-m(2x-7)=0$ tiene dos raíces iguales cuando $m$ vale",
+   "options": [
+    "$-3$ o $-4$",
+    "$1$ o $12$",
+    "$3$ o $4$",
+    "$2$ o $6$"
+   ],
+   "correct_option": "$3$ o $4$",
+   "difficulty": 1150,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "funciones y sus gráficas",
+   "content": "Una función $f$ definida en los enteros positivos es aditiva si $f(x+y)=f(x)+f(y)$ para todo par $x$, $y$. Si $f$ es aditiva, de las afirmaciones: 1. $f(n)=n\\,f(1)$; 2. $f(nk)=f(n)f(k)$; 3. $f(3n)=3f(n)$; 4. $f(n^2)=2f(n)$, son verdaderas",
+   "options": [
+    "1 y 3",
+    "2 y 4",
+    "3 y 4",
+    "1 y 2"
+   ],
+   "correct_option": "1 y 3",
+   "difficulty": 1150,
+   "competencia": "argumentacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "funciones y sus gráficas",
+   "content": "La gráfica de una función $f$ pasa por los puntos $(4,1)$ y $(-2,-5)$. ¿Por cuáles puntos pasa la gráfica de su función inversa $f^{-1}$?",
+   "options": [
+    "$(1,4)$ y $(2,5)$",
+    "$(4,1)$ y $(-2,-5)$",
+    "$(-4,-1)$ y $(2,5)$",
+    "$(1,4)$ y $(-5,-2)$"
+   ],
+   "correct_option": "$(1,4)$ y $(-5,-2)$",
+   "difficulty": 950,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "expresiones algebraicas",
+   "content": "Si $\\frac{1}{R}=\\frac{1}{a}+\\frac{1}{b}$, entonces $a+b$ es igual a",
+   "options": [
+    "$\\frac{R}{ab}$",
+    "$2R$",
+    "$ab$",
+    "$\\frac{ab}{R}$"
+   ],
+   "correct_option": "$\\frac{ab}{R}$",
+   "difficulty": 1050,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "propiedades de las operaciones y notación científica",
+   "content": "Si $x$ es un número real entre 0 y 1, al ordenar de menor a mayor los números $x$, $\\sqrt{x}$, $x^2$ y $\\frac{1}{x}$ se obtiene",
+   "options": [
+    "$\\sqrt{x},\\ x,\\ x^2,\\ \\frac{1}{x}$",
+    "$x,\\ x^2,\\ \\sqrt{x},\\ \\frac{1}{x}$",
+    "$\\frac{1}{x},\\ x^2,\\ x,\\ \\sqrt{x}$",
+    "$x^2,\\ x,\\ \\sqrt{x},\\ \\frac{1}{x}$"
+   ],
+   "correct_option": "$x^2,\\ x,\\ \\sqrt{x},\\ \\frac{1}{x}$",
+   "difficulty": 1050,
+   "competencia": "argumentacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "propiedades de las operaciones y notación científica",
+   "content": "Sean $a$ y $b$ enteros positivos, $\\operatorname{mcd}(a,b)$ su máximo común divisor y $\\operatorname{mcm}(a,b)$ su mínimo común múltiplo. ¿Cuál afirmación es verdadera?",
+   "options": [
+    "Siempre $\\operatorname{mcm}(a,b)<b$.",
+    "Si $\\operatorname{mcd}(a,b)=1$, entonces $a=1$ o $b=1$.",
+    "Si $\\operatorname{mcd}(a,b)=a$, entonces $b$ es múltiplo de $a$.",
+    "Si $a\\ne b$, entonces $\\operatorname{mcd}(a,b)>\\operatorname{mcm}(a,b)$."
+   ],
+   "correct_option": "Si $\\operatorname{mcd}(a,b)=a$, entonces $b$ es múltiplo de $a$.",
+   "difficulty": 1050,
+   "competencia": "argumentacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "relaciones lineales y razones de cambio",
+   "content": "La tabla corresponde a una función lineal.\n\n| $x$ | 1 | 3 | 7 | $b$ |\n|---|---|---|---|---|\n| $y$ | 5 | $a$ | 17 | 23 |\n\n¿Cuáles son los valores de $a$ y $b$, respectivamente?",
+   "options": [
+    "9 y 10",
+    "8 y 10",
+    "11 y 10",
+    "9 y 11"
+   ],
+   "correct_option": "9 y 10",
+   "difficulty": 950,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "relaciones lineales y razones de cambio",
+   "content": "Un computador con su disco duro cuesta 3.000.000 pesos. Se sabe que $\\frac{1}{4}$ del valor del computador más $\\frac{1}{2}$ del valor del disco suman 900.000 pesos. Si $x$ es el valor del computador y $y$ el del disco, ¿cuál sistema permite hallarlos?",
+   "options": [
+    "$x+y=900.000$ y $x+2y=3.000.000$",
+    "$x+y=3.000.000$ y $2x+y=3.600.000$",
+    "$x+y=3.000.000$ y $x+2y=3.600.000$",
+    "$x+y=3.000.000$ y $x+2y=900.000$"
+   ],
+   "correct_option": "$x+y=3.000.000$ y $x+2y=3.600.000$",
+   "difficulty": 1050,
+   "competencia": "formulacion",
+   "contexto": "personal",
+   "generico": true,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "expresiones algebraicas",
+   "content": "En los números reales, la ecuación $1+\\sqrt{x+5}=x$",
+   "options": [
+    "tiene infinitas soluciones.",
+    "no tiene solución.",
+    "tiene dos soluciones.",
+    "tiene una única solución."
+   ],
+   "correct_option": "tiene una única solución.",
+   "difficulty": 1100,
+   "competencia": "argumentacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "relaciones lineales y razones de cambio",
+   "content": "La recta que pasa por $A(0,6)$ y $B(3,0)$ forma con los ejes el triángulo $AOB$. Otra recta de pendiente negativa pasa por el punto $(5,0)$ y forma con los ejes un triángulo semejante a $AOB$, con el lado vertical más largo que el horizontal. ¿Cuál es su ecuación?",
+   "options": [
+    "$y=-2x+10$",
+    "$y=-\\frac{1}{2}x+\\frac{5}{2}$",
+    "$y=-x+5$",
+    "$y=-2x+5$"
+   ],
+   "correct_option": "$y=-2x+10$",
+   "difficulty": 1100,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "funciones y sus gráficas",
+   "content": "La región $R$ está formada por los puntos con $0<x<1$ que quedan entre la parábola $y=x^2$ y la recta $y=x$. ¿Cuál punto pertenece a $R$?",
+   "options": [
+    "$\\left(\\frac{1}{2},\\frac{1}{3}\\right)$",
+    "$\\left(\\frac{1}{3},\\frac{1}{2}\\right)$",
+    "$\\left(\\frac{1}{2},\\frac{1}{5}\\right)$",
+    "$\\left(\\frac{1}{3},\\frac{1}{12}\\right)$"
+   ],
+   "correct_option": "$\\left(\\frac{1}{2},\\frac{1}{3}\\right)$",
+   "difficulty": 1050,
+   "competencia": "interpretacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "propiedades de las operaciones y notación científica",
+   "content": "Si $m$ y $n$ son números enteros cualesquiera, acerca del número $m(n+1)$ es correcto afirmar que",
+   "options": [
+    "es par si $n$ es impar.",
+    "es impar si $m$ es impar.",
+    "es par solo si $m$ es par.",
+    "es siempre un cuadrado perfecto."
+   ],
+   "correct_option": "es par si $n$ es impar.",
+   "difficulty": 1050,
+   "competencia": "argumentacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "propiedades de las operaciones y notación científica",
+   "content": "Las igualdades $5-1=4$, $25-1=24$, $125-1=124$ y $625-1=624$ ilustran que, para todo entero positivo $n$, el número $5^n-1$ es divisible entre",
+   "options": [
+    "3",
+    "8",
+    "4",
+    "6"
+   ],
+   "correct_option": "4",
+   "difficulty": 1000,
+   "competencia": "argumentacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "expresiones algebraicas",
+   "content": "La carga que soporta una columna cilíndrica varía directamente con la cuarta potencia de su diámetro e inversamente con el cuadrado de su longitud. Si el diámetro y la longitud se duplican, la carga",
+   "options": [
+    "se multiplica por 16.",
+    "no cambia.",
+    "se duplica.",
+    "se multiplica por 4."
+   ],
+   "correct_option": "se multiplica por 4.",
+   "difficulty": 1100,
+   "competencia": "argumentacion",
+   "contexto": "laboral",
+   "generico": false,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "fracciones, razones, decimales y porcentajes",
+   "content": "Un comerciante rebaja en un 25 % el precio $x$ de un producto y después aumenta el nuevo precio en un 25 %. Si $r$ es el monto de la rebaja y $a$ el monto del aumento, entonces",
+   "options": [
+    "$a=\\frac{1}{4}r$",
+    "$a=r$",
+    "$a=\\frac{4}{3}r$",
+    "$a=\\frac{3}{4}r$"
+   ],
+   "correct_option": "$a=\\frac{3}{4}r$",
+   "difficulty": 1100,
+   "competencia": "argumentacion",
+   "contexto": "laboral",
+   "generico": true,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "expresiones algebraicas",
+   "content": "Para hacer una caja sin tapa se usa un cartón de 40 cm de largo y 25 cm de ancho: en cada esquina se recorta un cuadrado de lado $x$ y se doblan los lados hacia arriba. ¿Qué expresión da el área de la base de la caja, en cm²?",
+   "options": [
+    "$(40-2x)(25-2x)$",
+    "$(40-x)(25-x)$",
+    "$(40-2x)(25-2x)x$",
+    "$40\\cdot25-4x^2$"
+   ],
+   "correct_option": "$(40-2x)(25-2x)$",
+   "difficulty": 1000,
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": false,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "expresiones algebraicas",
+   "content": "Un terreno rectangular de largo $x$ y ancho $y$ tiene 4.800 m² de área, y la suma de dos anchos y un largo es 200 m. ¿Cuáles ecuaciones permiten hallar sus dimensiones?",
+   "options": [
+    "$xy=4.800$ y $2x+2y=200$",
+    "$2xy=4.800$ y $x+y=200$",
+    "$x+y=4.800$ y $x+2y=200$",
+    "$xy=4.800$ y $x+2y=200$"
+   ],
+   "correct_option": "$xy=4.800$ y $x+2y=200$",
+   "difficulty": 1050,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "funciones y sus gráficas",
+   "content": "La parábola $y=x^2+ax+b$ corta el eje $x$ en $x=-1$ y $x=5$. ¿Cuáles son los valores de $a$ y $b$, respectivamente?",
+   "options": [
+    "$4$ y $-5$",
+    "$-4$ y $-5$",
+    "$4$ y $5$",
+    "$-4$ y $5$"
+   ],
+   "correct_option": "$-4$ y $-5$",
+   "difficulty": 1000,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Álgebra y cálculo",
+   "subtopic": "funciones y sus gráficas",
+   "content": "Todos los rectángulos de área 24 cm² cumplen que el ancho $a$ por el largo $l$ es 24. ¿Cuánto mide el ancho cuando el largo mide 8 cm?",
+   "options": [
+    "16 cm",
+    "4 cm",
+    "6 cm",
+    "3 cm"
+   ],
+   "correct_option": "3 cm",
+   "difficulty": 800,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  }
+ ]
+}

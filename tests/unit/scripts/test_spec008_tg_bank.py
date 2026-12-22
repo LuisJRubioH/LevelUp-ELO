@@ -182,13 +182,14 @@ def test_spec008_tg_the_committed_bank_is_the_generators_output():
 def test_spec008_tg_encargo_03_fills_the_two_empty_topics():
     """FR-078, US14-AS1: the 10.° course's items are all on its map, and encargo 03 brings
     oblique triangles to 25 items and analytic geometry and conics from 0 to 40; with the 8 of
-    calidad_conicas_01 (QA 2026-12-11: a step takes 5 answers) every conics subtopic has 6."""
+    calidad_conicas_01 (QA 2026-12-11: a step takes 5 answers) every conics subtopic has 6. The
+    preuniversity questions adapted on 2026-12-22 add 2 oblique triangles."""
     bank = json.loads(script.BANK.read_text(encoding="utf-8"))
     for item in bank:
         assert map_problem(item["topic"], item.get("subtopic")) is None, item["id"]
     live = [i for i in bank if not i.get("retired")]
     count = {t: sum(1 for i in live if i["topic"] == t) for t in TRIGONOMETRIA_TOPICS}
-    assert count["Triángulos oblicuángulos"] == 25
+    assert count["Triángulos oblicuángulos"] == 27
     assert count["Geometría analítica y cónicas"] == 48
     conics = {i["subtopic"] for i in live if i["topic"] == "Geometría analítica y cónicas"}
     assert conics == set(TRIGONOMETRIA_TOPICS["Geometría analítica y cónicas"])
@@ -203,8 +204,8 @@ def test_spec008_tg_the_olympiads_copy_the_new_questions():
         if i["id"].startswith("TG10-")
     ]
     # encargo 03 (60), the first cycle of the content map (RC, 15), encargo 06 (46), 08 (28) and
-    # calidad_conicas_01 (8)
-    assert len(new) == 157
+    # calidad_conicas_01 (8), and the 31 adapted preuniversity questions (2026-12-22)
+    assert len(new) == 188
     for grade in ("10", "11"):
         path = ROOT / "items" / "bank" / "semillero" / f"olimpiada_{grade}.json"
         ids = {i["id"] for i in json.loads(path.read_text(encoding="utf-8"))}

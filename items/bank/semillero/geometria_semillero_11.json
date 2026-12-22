@@ -709,6 +709,40 @@
         ]
     },
     {
+        "id": "SEM11-TG10-de232b2854",
+        "content": "Un lote triangular tiene dos lados de $6$ m y $10$ m que forman un ángulo de $30^\\circ$. ¿Cuál es su área?",
+        "difficulty": 850,
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "área de un triángulo",
+        "options": [
+            "$30\\ \\text{m}^2$",
+            "$15\\sqrt{3}\\ \\text{m}^2$",
+            "$60\\ \\text{m}^2$",
+            "$15\\ \\text{m}^2$"
+        ],
+        "correct_option": "$15\\ \\text{m}^2$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "SEM11-TG10-a8b4fcf87b",
+        "content": "En el triángulo $ABC$, $AB=7$ cm, $AC=4$ cm y el ángulo $BAC$ mide $\\frac{\\pi}{3}$ radianes. Entonces $BC$ mide entre",
+        "difficulty": 1000,
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "ley del coseno",
+        "options": [
+            "$5$ y $6$ cm",
+            "$7$ y $8$ cm",
+            "$4$ y $5$ cm",
+            "$6$ y $7$ cm"
+        ],
+        "correct_option": "$6$ y $7$ cm",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
         "id": "SEM11-TG10-572a1a88d7",
         "content": "En un parque, medido en metros, un poste está en $A=(-1,4)$. La fuente, en $M=(3,-1)$, queda exactamente a mitad de camino entre ese poste y un segundo poste $B$. ¿Dónde está $B$ y cuánto mide un cable recto de $A$ a $B$?",
         "difficulty": 1000,
