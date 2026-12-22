@@ -1,0 +1,17 @@
+Referencia: Implementacion/image-prompts/referencias/katia-primer-plano-enteros.png
+refined educational pixel art, high-quality 16/32-bit style, with visible pixel clusters, clean
+pixelated edges, block shading and subtle dithering; NO hyperrealistic digital painting or smooth
+illustration. SQUARE 1:1 portrait of KatIA from the chest up, centred, on a plain very dark
+background (near-black, #0A0A0F to #12121A) with no scene, no floor, no props behind her, no
+vignette and no frame, so the picture sits on a dark app surface. Small teal accent on her
+ocular. Neutral wardrobe for every course: a simple white tunic with a muted plum mantle over the
+shoulders; the left sleeve leaves the mechanical arm fully visible. No text, letter, number or
+sign anywhere. No other character, no cat other than KatIA. No UI, no logo, no watermark.
+KatIA is an adult cyborg cat, serene and Socratic, not a childlike mascot: white face with a
+rounded adult muzzle, calm and observant expression, visible green almond-shaped eye on the
+viewer's RIGHT, teal mechanical ocular with grey plates on the viewer's LEFT, asymmetric
+orange/black marking on the forehead and ear, ear piercings. Her anatomical LEFT arm (viewer's
+right in a frontal view) is mechanical all the way through the wrist, hand and articulated
+fingers; her anatomical RIGHT arm is white fur. Never end a mechanical forearm in a fur hand;
+never mirror the face to fix the arms.
+KatIA from the chest up, three-quarter view, on a plain near-black background. She rests the chin on the knuckles of her fur hand, eyes half turned up and to the side; her teal ocular glows a little brighter, with a thin ring of light as if processing. Her mechanical hand is raised slightly, fingers apart. Calm, not puzzled or worried. No props, no thought bubble, no text.
