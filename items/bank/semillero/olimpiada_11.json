@@ -18299,6 +18299,216 @@
         "correct_option": "$45$"
     },
     {
+        "id": "OLI11-PR-6e24c22d6c",
+        "content": "Hay dos puertas: una lleva a la salida y la otra a un calabozo. Frente a ellas hay dos guardias; uno siempre dice la verdad y el otro siempre miente, y no sabemos cuál es cuál. Se puede hacer una sola pregunta de sí o no a uno de ellos, señalando una puerta. ¿Con cuál pregunta se sabe con certeza si esa puerta es la salida?",
+        "difficulty": 1450,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "proposiciones y verdad",
+        "options": [
+            "«Si te preguntara si esta puerta es la salida, ¿dirías que sí?»",
+            "«¿Es esta puerta la salida?»",
+            "«¿Eres tú el que dice la verdad?»",
+            "«¿Dirías tú que el otro guardia miente?»"
+        ],
+        "correct_option": "«Si te preguntara si esta puerta es la salida, ¿dirías que sí?»"
+    },
+    {
+        "id": "OLI11-PR-bb78c10505",
+        "content": "En una isla, los caballeros siempre dicen la verdad y los mentirosos siempre mienten. Dos habitantes, $A$ y $B$, se encuentran con un visitante, y $A$ dice: «Al menos uno de nosotros dos es mentiroso». ¿Qué son $A$ y $B$?",
+        "difficulty": 1250,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "proposiciones y verdad",
+        "options": [
+            "$A$ es caballero y $B$ es mentiroso",
+            "Los dos son mentirosos",
+            "Los dos son caballeros",
+            "$A$ es mentiroso y $B$ es caballero"
+        ],
+        "correct_option": "$A$ es caballero y $B$ es mentiroso"
+    },
+    {
+        "id": "OLI11-PR-8501d99766",
+        "content": "Las proposiciones $p$, $q$ y $r$ pueden ser verdaderas o falsas, lo que da $8$ combinaciones. ¿En cuántas de ellas es verdadera la proposición $(p\\to q)\\land(q\\to r)\\land(r\\to p)$?",
+        "difficulty": 1450,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "proposiciones y verdad",
+        "options": [
+            "$2$",
+            "$1$",
+            "$4$",
+            "$3$"
+        ],
+        "correct_option": "$2$"
+    },
+    {
+        "id": "OLI11-PR-4e277a049a",
+        "content": "La clave de un candado tiene tres cifras distintas. Se sabe: en $754$ hay una cifra correcta y en su lugar; en $140$ las tres cifras son correctas, pero solo una está en su lugar; en $518$ hay una cifra correcta, fuera de su lugar; en $825$ no hay ninguna cifra correcta. ¿Cuál es la clave?",
+        "difficulty": 1400,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "proposiciones y verdad",
+        "options": [
+            "$104$",
+            "$401$",
+            "$014$",
+            "$410$"
+        ],
+        "correct_option": "$104$"
+    },
+    {
+        "id": "OLI11-PR-ef2514afb4",
+        "content": "¿Se puede cubrir un tablero de $10\\times10$ con $25$ fichas en forma de T, cada una de cuatro casillas, sin huecos ni sobreposiciones?",
+        "difficulty": 1650,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "invariantes",
+        "options": [
+            "No, porque cada ficha cubre un número impar de casillas negras",
+            "Sí, porque $100$ es múltiplo de $4$",
+            "No, porque $10$ no es múltiplo de $4$",
+            "Sí, poniendo bloques de $4\\times4$"
+        ],
+        "correct_option": "No, porque cada ficha cubre un número impar de casillas negras"
+    },
+    {
+        "id": "OLI11-PR-d283db3c3d",
+        "content": "En la pizarra están los números $3$, $4$ y $12$. En cada paso se eligen dos de ellos, $a$ y $b$, en el orden que se quiera, y se cambian por $\\frac{3a-4b}{5}$ y $\\frac{4a+3b}{5}$. ¿Cuál de estas ternas puede aparecer en la pizarra?",
+        "difficulty": 1600,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "invariantes",
+        "options": [
+            "$0$, $5$ y $12$",
+            "$4$, $4$ y $12$",
+            "$5$, $5$ y $12$",
+            "$2$, $6$ y $12$"
+        ],
+        "correct_option": "$0$, $5$ y $12$"
+    },
+    {
+        "id": "OLI11-PR-fc0878a157",
+        "content": "Tres ranas están en los puntos $0$, $1$ y $2$ de la recta numérica. En cada paso, una rana salta por encima de otra y cae en el punto simétrico respecto a ella; por ejemplo, desde $1$ por encima de $2$ cae en $3$. Dos ranas nunca están en el mismo punto. ¿Cuál de estas posiciones pueden ocupar las tres ranas en algún momento?",
+        "difficulty": 1700,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "invariantes",
+        "options": [
+            "$0$, $2$ y $5$",
+            "$1$, $2$ y $3$",
+            "$0$, $3$ y $6$",
+            "$2$, $4$ y $6$"
+        ],
+        "correct_option": "$0$, $2$ y $5$"
+    },
+    {
+        "id": "OLI11-PR-7a16289b6a",
+        "content": "A un tablero de $7\\times7$ se le quita una casilla, y se quiere cubrir el resto con $16$ fichas de $1\\times3$. ¿Cuántas casillas distintas se pueden quitar de modo que esto sea posible?",
+        "difficulty": 1800,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "invariantes",
+        "options": [
+            "$9$",
+            "$1$",
+            "$4$",
+            "$49$"
+        ],
+        "correct_option": "$9$"
+    },
+    {
+        "id": "OLI11-PR-363ce8ca2b",
+        "content": "En un pasillo hay $2\\,026$ bombillos apagados, numerados del $1$ al $2\\,026$. Pasan $2\\,026$ personas: la persona $k$ cambia el estado de todos los bombillos cuyo número es múltiplo de $k$. Al final, ¿cuántos bombillos quedan encendidos?",
+        "difficulty": 1450,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "casos y paridad",
+        "options": [
+            "$45$",
+            "$1\\,013$",
+            "$44$",
+            "$12$"
+        ],
+        "correct_option": "$45$"
+    },
+    {
+        "id": "OLI11-PR-1eb86da089",
+        "content": "En una fila hay $100$ personas; cada una es caballero (siempre dice la verdad) o mentiroso (siempre miente). Cada una dice: «Al menos uno de los que están a mi derecha es mentiroso». ¿Cuántos caballeros hay?",
+        "difficulty": 1400,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "casos y paridad",
+        "options": [
+            "$99$",
+            "$1$",
+            "$50$",
+            "$0$"
+        ],
+        "correct_option": "$99$"
+    },
+    {
+        "id": "OLI11-PR-b5077b9f08",
+        "content": "Una ficha está en una esquina de un tablero de $5\\times5$ y recorre las $25$ casillas pasando una sola vez por cada una, moviéndose siempre a una casilla vecina por un lado. ¿En cuál de estas casillas puede terminar? (Filas y columnas numeradas del $1$ al $5$, empezando en la fila $1$, columna $1$.)",
+        "difficulty": 1500,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "casos y paridad",
+        "options": [
+            "Fila $3$, columna $3$",
+            "Fila $1$, columna $2$",
+            "Fila $2$, columna $3$",
+            "Fila $4$, columna $5$"
+        ],
+        "correct_option": "Fila $3$, columna $3$"
+    },
+    {
+        "id": "OLI11-PR-65514a947d",
+        "content": "Se quieren escribir los números del $1$ al $n$ alrededor de un círculo de modo que la suma de cada dos vecinos sea un número primo. ¿Para cuál de estos valores de $n$ se puede?",
+        "difficulty": 1350,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "casos y paridad",
+        "options": [
+            "$8$",
+            "$7$",
+            "$9$",
+            "$11$"
+        ],
+        "correct_option": "$8$"
+    },
+    {
+        "id": "OLI11-PR-5c9dd222c6",
+        "content": "Siete personas están en una fila. Cada minuto se reordenan siempre con la misma regla: quien está en el lugar $1$ pasa al $3$, el del $2$ al $5$, el del $3$ al $2$, el del $4$ al $7$, el del $5$ al $1$, el del $6$ al $4$ y el del $7$ al $6$. ¿Después de cuántos minutos vuelven por primera vez al orden inicial?",
+        "difficulty": 1500,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "orden y posición",
+        "options": [
+            "$12$",
+            "$7$",
+            "$4$",
+            "$3$"
+        ],
+        "correct_option": "$12$"
+    },
+    {
+        "id": "OLI11-PR-ddbbff4815",
+        "content": "Cinco cajas, $A$, $B$, $C$, $D$ y $E$, tienen pesos distintos. Se sabe que $A$ pesa más que $B$, $C$ más que $D$, $E$ más que $A$ y $D$ más que $B$. ¿De cuántas maneras pueden quedar ordenadas de la más pesada a la más liviana?",
+        "difficulty": 1550,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "orden y posición",
+        "options": [
+            "$6$",
+            "$4$",
+            "$1$",
+            "$12$"
+        ],
+        "correct_option": "$6$"
+    },
+    {
+        "id": "OLI11-PR-0d2766cc00",
+        "content": "Cinco amigos, $A$, $B$, $C$, $D$ y $E$, viven en un edificio de $5$ pisos, uno en cada piso. $A$ no vive en el piso más alto; $B$ no vive en el más bajo; $C$ no vive ni en el más alto ni en el más bajo; $D$ vive más arriba que $B$; $E$ no vive en un piso vecino al de $C$, y $C$ tampoco vive en un piso vecino al de $B$. ¿Quién vive en el piso más alto?",
+        "difficulty": 1450,
+        "topic": "Lógica y razonamiento",
+        "subtopic": "orden y posición",
+        "options": [
+            "$D$",
+            "$C$",
+            "$B$",
+            "$E$"
+        ],
+        "correct_option": "$D$"
+    },
+    {
         "id": "OLI11-PR-f94e28bdc9",
         "content": "¿Para cuántos enteros $n$ con $1\\le n\\le100$ es $n^3-n$ divisible por $24$?",
         "difficulty": 1200,

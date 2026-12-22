@@ -1,0 +1,319 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "Hay dos puertas: una lleva a la salida y la otra a un calabozo. Frente a ellas hay dos guardias; uno siempre dice la verdad y el otro siempre miente, y no sabemos cuál es cuál. Se puede hacer una sola pregunta de sí o no a uno de ellos, señalando una puerta. ¿Con cuál pregunta se sabe con certeza si esa puerta es la salida?",
+      "options": [
+        "«Si te preguntara si esta puerta es la salida, ¿dirías que sí?»",
+        "«¿Es esta puerta la salida?»",
+        "«¿Eres tú el que dice la verdad?»",
+        "«¿Dirías tú que el otro guardia miente?»"
+      ],
+      "correct_option": "«Si te preguntara si esta puerta es la salida, ¿dirías que sí?»",
+      "difficulty": 1450,
+      "distractores": {
+        "«¿Es esta puerta la salida?»": "No sabe si el guardia miente",
+        "«¿Eres tú el que dice la verdad?»": "No ve que los dos dicen que sí",
+        "«¿Dirías tú que el otro guardia miente?»": "Pregunta por el guardia, no por la puerta"
+      },
+      "solucion": "Al que dice la verdad la pregunta le pide su propia respuesta, y la da tal cual. El mentiroso, a la pregunta «¿es la salida?» mentiría, y como también miente al decir qué diría, al final responde lo verdadero. Así, los dos dicen «sí» justo cuando la puerta es la salida. Con «¿Es la salida?» no se sabe si la respuesta es mentira, y las otras dos preguntas hablan de los guardias y no dicen nada de la puerta.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "En una isla, los caballeros siempre dicen la verdad y los mentirosos siempre mienten. Dos habitantes, $A$ y $B$, se encuentran con un visitante, y $A$ dice: «Al menos uno de nosotros dos es mentiroso». ¿Qué son $A$ y $B$?",
+      "options": [
+        "$A$ es caballero y $B$ es mentiroso",
+        "Los dos son mentirosos",
+        "Los dos son caballeros",
+        "$A$ es mentiroso y $B$ es caballero"
+      ],
+      "correct_option": "$A$ es caballero y $B$ es mentiroso",
+      "difficulty": 1250,
+      "distractores": {
+        "Los dos son mentirosos": "No ve que la frase sería verdadera",
+        "Los dos son caballeros": "No ve que la frase sería falsa",
+        "$A$ es mentiroso y $B$ es caballero": "Supone que quien habla de mentiras miente"
+      },
+      "solucion": "Si $A$ fuera mentiroso, la frase sería verdadera, porque él mismo es mentiroso, y un mentiroso no puede decir algo verdadero. Así que $A$ es caballero y su frase es verdadera: alguno de los dos miente, y tiene que ser $B$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "Las proposiciones $p$, $q$ y $r$ pueden ser verdaderas o falsas, lo que da $8$ combinaciones. ¿En cuántas de ellas es verdadera la proposición $(p\\to q)\\land(q\\to r)\\land(r\\to p)$?",
+      "options": [
+        "$2$",
+        "$1$",
+        "$4$",
+        "$3$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1450,
+      "distractores": {
+        "$1$": "Solo cuenta el caso de todas verdaderas",
+        "$4$": "Cuenta los casos de una implicación",
+        "$3$": "Cree que una sola falsa no rompe la cadena"
+      },
+      "solucion": "Las tres implicaciones forman una cadena cerrada $p\\to q\\to r\\to p$. Si una de las tres proposiciones es verdadera, la cadena obliga a que la siguiente y la otra también lo sean, así que las tres son verdaderas. Si no, las tres son falsas. Solo quedan los casos de las tres verdaderas o las tres falsas, y en los dos la proposición se cumple: son $2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "proposiciones y verdad",
+      "content": "La clave de un candado tiene tres cifras distintas. Se sabe: en $754$ hay una cifra correcta y en su lugar; en $140$ las tres cifras son correctas, pero solo una está en su lugar; en $518$ hay una cifra correcta, fuera de su lugar; en $825$ no hay ninguna cifra correcta. ¿Cuál es la clave?",
+      "options": [
+        "$104$",
+        "$401$",
+        "$014$",
+        "$410$"
+      ],
+      "correct_option": "$104$",
+      "difficulty": 1400,
+      "distractores": {
+        "$401$": "Pone el 4 en un lugar equivocado",
+        "$014$": "Deja el 4 fijo pero mueve el 1",
+        "$410$": "Olvida que el 4 va al final"
+      },
+      "solucion": "Por $140$, la clave usa las cifras $1$, $4$ y $0$. En $754$ solo puede ser correcta el $4$, así que el $4$ va en el tercer lugar. Por $518$, el $1$ no está en el segundo lugar, así que está en el primero y la clave es $104$. Se comprueba que en $140$ solo el $1$ queda en su lugar.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "¿Se puede cubrir un tablero de $10\\times10$ con $25$ fichas en forma de T, cada una de cuatro casillas, sin huecos ni sobreposiciones?",
+      "options": [
+        "No, porque cada ficha cubre un número impar de casillas negras",
+        "Sí, porque $100$ es múltiplo de $4$",
+        "No, porque $10$ no es múltiplo de $4$",
+        "Sí, poniendo bloques de $4\\times4$"
+      ],
+      "correct_option": "No, porque cada ficha cubre un número impar de casillas negras",
+      "difficulty": 1650,
+      "distractores": {
+        "Sí, porque $100$ es múltiplo de $4$": "Mira solo el área del tablero",
+        "No, porque $10$ no es múltiplo de $4$": "Usa una regla que no siempre vale",
+        "Sí, poniendo bloques de $4\\times4$": "No ve que 10 no se parte en bloques de 4"
+      },
+      "solucion": "Se pinta el tablero como uno de ajedrez: hay $50$ casillas negras. Una ficha en T cubre una casilla central y sus tres vecinas, y la central tiene color distinto al de las otras tres: cubre $1$ o $3$ casillas negras, un número impar. La suma de $25$ números impares es impar, y no puede dar $50$. Por eso no se puede.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "En la pizarra están los números $3$, $4$ y $12$. En cada paso se eligen dos de ellos, $a$ y $b$, en el orden que se quiera, y se cambian por $\\frac{3a-4b}{5}$ y $\\frac{4a+3b}{5}$. ¿Cuál de estas ternas puede aparecer en la pizarra?",
+      "options": [
+        "$0$, $5$ y $12$",
+        "$4$, $4$ y $12$",
+        "$5$, $5$ y $12$",
+        "$2$, $6$ y $12$"
+      ],
+      "correct_option": "$0$, $5$ y $12$",
+      "difficulty": 1600,
+      "distractores": {
+        "$4$, $4$ y $12$": "Busca que la suma sea parecida",
+        "$5$, $5$ y $12$": "No revisa la suma de cuadrados",
+        "$2$, $6$ y $12$": "Revisa la suma pero no los cuadrados"
+      },
+      "solucion": "Se cumple $(3a-4b)^2+(4a+3b)^2=25(a^2+b^2)$, así que la suma de los cuadrados de los tres números nunca cambia: siempre es $9+16+144=169$. Solo la terna $0,5,12$ da $169$, y se obtiene en un paso con $a=4$ y $b=3$: $\\frac{12-12}5=0$ y $\\frac{16+9}5=5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "Tres ranas están en los puntos $0$, $1$ y $2$ de la recta numérica. En cada paso, una rana salta por encima de otra y cae en el punto simétrico respecto a ella; por ejemplo, desde $1$ por encima de $2$ cae en $3$. Dos ranas nunca están en el mismo punto. ¿Cuál de estas posiciones pueden ocupar las tres ranas en algún momento?",
+      "options": [
+        "$0$, $2$ y $5$",
+        "$1$, $2$ y $3$",
+        "$0$, $3$ y $6$",
+        "$2$, $4$ y $6$"
+      ],
+      "correct_option": "$0$, $2$ y $5$",
+      "difficulty": 1700,
+      "distractores": {
+        "$1$, $2$ y $3$": "Cree que pueden avanzar juntas sin cambiar",
+        "$0$, $3$ y $6$": "Revisa la paridad pero no las distancias",
+        "$2$, $4$ y $6$": "Olvida que cada rana conserva su paridad"
+      },
+      "solucion": "Saltar de $x$ por encima de $y$ lleva a $2y-x$, que tiene la misma paridad que $x$: siempre hay dos ranas en puntos pares y una en un punto impar. Eso descarta $1,2,3$ y $2,4,6$. Además, si en algún momento todas las distancias entre ranas fueran múltiplos de $3$, deshaciendo los saltos lo serían también al principio, y no lo son; eso descarta $0,3,6$. La posición $0,2,5$ sí se alcanza: la rana de $1$ salta sobre la de $0$ y cae en $-1$, y luego salta sobre la de $2$ y cae en $5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "invariantes",
+      "content": "A un tablero de $7\\times7$ se le quita una casilla, y se quiere cubrir el resto con $16$ fichas de $1\\times3$. ¿Cuántas casillas distintas se pueden quitar de modo que esto sea posible?",
+      "options": [
+        "$9$",
+        "$1$",
+        "$4$",
+        "$49$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1800,
+      "distractores": {
+        "$1$": "Cree que solo sirve la casilla central",
+        "$4$": "Cuenta solo las cuatro esquinas",
+        "$49$": "Supone que cualquier casilla sirve"
+      },
+      "solucion": "Se colorea la casilla de fila $i$ y columna $j$ con el residuo de $i+j$ entre $3$. Cada ficha cubre una casilla de cada color, y en el $7\\times7$ un color tiene $17$ casillas y los otros $16$, así que hay que quitar una casilla del color con $17$. Haciendo lo mismo con $i-j$, la casilla quitada debe tener $i$ y $j$ con residuo $1$ entre $3$: filas y columnas $1$, $4$ o $7$. Son $9$ casillas, y con cada una se puede cubrir el resto.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "En un pasillo hay $2\\,026$ bombillos apagados, numerados del $1$ al $2\\,026$. Pasan $2\\,026$ personas: la persona $k$ cambia el estado de todos los bombillos cuyo número es múltiplo de $k$. Al final, ¿cuántos bombillos quedan encendidos?",
+      "options": [
+        "$45$",
+        "$1\\,013$",
+        "$44$",
+        "$12$"
+      ],
+      "correct_option": "$45$",
+      "difficulty": 1450,
+      "distractores": {
+        "$1\\,013$": "Cree que queda la mitad encendida",
+        "$44$": "Olvida que $45^2$ no pasa de 2026",
+        "$12$": "Cuenta los cubos en vez de los cuadrados"
+      },
+      "solucion": "El bombillo $n$ cambia una vez por cada divisor de $n$. Queda encendido si cambia un número impar de veces, y los divisores vienen en parejas $d$ y $\\frac nd$ salvo cuando $n$ es un cuadrado perfecto. Quedan encendidos los cuadrados $1,4,9,\\dots,45^2=2\\,025$: son $45$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "En una fila hay $100$ personas; cada una es caballero (siempre dice la verdad) o mentiroso (siempre miente). Cada una dice: «Al menos uno de los que están a mi derecha es mentiroso». ¿Cuántos caballeros hay?",
+      "options": [
+        "$99$",
+        "$1$",
+        "$50$",
+        "$0$"
+      ],
+      "correct_option": "$99$",
+      "difficulty": 1400,
+      "distractores": {
+        "$1$": "Cree que la última dice la verdad",
+        "$50$": "Supone que se alternan",
+        "$0$": "Cree que nadie puede decir la verdad"
+      },
+      "solucion": "La persona del extremo derecho no tiene a nadie a su derecha, así que su frase es falsa: es mentirosa. Todas las demás la tienen a su derecha, así que su frase es verdadera y son caballeros. Hay $99$ caballeros.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "Una ficha está en una esquina de un tablero de $5\\times5$ y recorre las $25$ casillas pasando una sola vez por cada una, moviéndose siempre a una casilla vecina por un lado. ¿En cuál de estas casillas puede terminar? (Filas y columnas numeradas del $1$ al $5$, empezando en la fila $1$, columna $1$.)",
+      "options": [
+        "Fila $3$, columna $3$",
+        "Fila $1$, columna $2$",
+        "Fila $2$, columna $3$",
+        "Fila $4$, columna $5$"
+      ],
+      "correct_option": "Fila $3$, columna $3$",
+      "difficulty": 1500,
+      "distractores": {
+        "Fila $1$, columna $2$": "No usa los colores del tablero",
+        "Fila $2$, columna $3$": "Elige una casilla del color equivocado",
+        "Fila $4$, columna $5$": "Cree que debe terminar en el borde"
+      },
+      "solucion": "Pintado como tablero de ajedrez, cada movimiento cambia de color. Las casillas $1$, $3$, $5$, $\\dots$, $25$ del recorrido tienen el color de la esquina, así que la última también. Las casillas de ese color son las de fila más columna par: de las opciones, solo la central. Y se puede: por ejemplo, se recorre el tablero en espiral desde el borde hacia adentro y se acaba en el centro.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "casos y paridad",
+      "content": "Se quieren escribir los números del $1$ al $n$ alrededor de un círculo de modo que la suma de cada dos vecinos sea un número primo. ¿Para cuál de estos valores de $n$ se puede?",
+      "options": [
+        "$8$",
+        "$7$",
+        "$9$",
+        "$11$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 1350,
+      "distractores": {
+        "$7$": "No ve que deben alternar par e impar",
+        "$9$": "Cree que un número impar de casillas sirve",
+        "$11$": "Busca primos sin revisar la paridad"
+      },
+      "solucion": "Dos vecinos suman al menos $3$, así que la suma debe ser un primo impar y los vecinos tienen paridad distinta. Alrededor del círculo se alternan pares e impares, y eso solo es posible con $n$ par. Para $n=8$ sirve $1,2,3,8,5,6,7,4$, con sumas $3,5,11,13,11,13,11,5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "orden y posición",
+      "content": "Siete personas están en una fila. Cada minuto se reordenan siempre con la misma regla: quien está en el lugar $1$ pasa al $3$, el del $2$ al $5$, el del $3$ al $2$, el del $4$ al $7$, el del $5$ al $1$, el del $6$ al $4$ y el del $7$ al $6$. ¿Después de cuántos minutos vuelven por primera vez al orden inicial?",
+      "options": [
+        "$12$",
+        "$7$",
+        "$4$",
+        "$3$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 1500,
+      "distractores": {
+        "$7$": "Cree que basta un minuto por persona",
+        "$4$": "Solo mira el ciclo del lugar 1",
+        "$3$": "Solo mira el ciclo del lugar 4"
+      },
+      "solucion": "Se siguen los lugares: $1\\to3\\to2\\to5\\to1$ es un ciclo de $4$, y $4\\to7\\to6\\to4$ es un ciclo de $3$. Cada persona vuelve a su lugar cuando pasan minutos múltiplos de la longitud de su ciclo, así que todas vuelven a la vez por primera vez a los $\\operatorname{mcm}(4,3)=12$ minutos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "orden y posición",
+      "content": "Cinco cajas, $A$, $B$, $C$, $D$ y $E$, tienen pesos distintos. Se sabe que $A$ pesa más que $B$, $C$ más que $D$, $E$ más que $A$ y $D$ más que $B$. ¿De cuántas maneras pueden quedar ordenadas de la más pesada a la más liviana?",
+      "options": [
+        "$6$",
+        "$4$",
+        "$1$",
+        "$12$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1550,
+      "distractores": {
+        "$4$": "Olvida que C puede ir antes que E",
+        "$1$": "Cree que los datos fijan el orden",
+        "$12$": "No usa que B es la más liviana"
+      },
+      "solucion": "$B$ pesa menos que $A$ y que $D$, y por ellas menos que $E$ y $C$: es la más liviana. Las otras cuatro solo tienen que cumplir $E$ antes que $A$ y $C$ antes que $D$. Se eligen los $2$ puestos de $E$ y $A$ entre los $4$: $\\binom42=6$ maneras, y lo demás queda fijo.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Lógica y razonamiento",
+      "subtopic": "orden y posición",
+      "content": "Cinco amigos, $A$, $B$, $C$, $D$ y $E$, viven en un edificio de $5$ pisos, uno en cada piso. $A$ no vive en el piso más alto; $B$ no vive en el más bajo; $C$ no vive ni en el más alto ni en el más bajo; $D$ vive más arriba que $B$; $E$ no vive en un piso vecino al de $C$, y $C$ tampoco vive en un piso vecino al de $B$. ¿Quién vive en el piso más alto?",
+      "options": [
+        "$D$",
+        "$C$",
+        "$B$",
+        "$E$"
+      ],
+      "correct_option": "$D$",
+      "difficulty": 1450,
+      "distractores": {
+        "$C$": "Olvida que C no está en los extremos",
+        "$B$": "No usa que D vive más arriba que B",
+        "$E$": "No revisa los pisos vecinos de C"
+      },
+      "solucion": "$C$ vive en el $2$, $3$ o $4$, y $B$ entre el $2$ y el $4$, sin ser vecinos. Si $C$ vive en el $3$, $B$ no tiene piso. Si vive en el $2$, $B$ vive en el $4$ y $D$ en el $5$, y $E$ queda en el $1$ o el $3$, ambos vecinos de $C$. Entonces $C$ vive en el $4$, $B$ en el $2$, $E$ en el $1$ (no puede ir en el $3$ ni el $5$), y como $A$ no está arriba, $A$ vive en el $3$ y $D$ en el $5$.",
+      "fuente": "propia"
+    }
+  ]
+}
