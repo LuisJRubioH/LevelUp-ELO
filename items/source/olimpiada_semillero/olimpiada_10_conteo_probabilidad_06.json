@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "Sean $a$, $b$ y $c$ cifras distintas, con $a\\ne0$ y $c\\ne0$. ¿De cuántas maneras se pueden elegir para que el número de dos cifras $\\overline{ab}$ sea menor que $\\overline{ca}$?",
+      "options": [
+        "$288$",
+        "$576$",
+        "$252$",
+        "$324$"
+      ],
+      "correct_option": "$288$",
+      "difficulty": 1400,
+      "distractores": {
+        "$576$": "Cuenta también los casos con a mayor que c",
+        "$252$": "No deja que b sea 0",
+        "$324$": "Deja que b repita la cifra a o la c"
+      },
+      "solucion": "Como $a\\ne c$, la comparación la decide la cifra de las decenas: $\\overline{ab}<\\overline{ca}$ cuando $a<c$. Hay $\\binom92=36$ maneras de elegir $a<c$ entre $1$ y $9$, y $b$ puede ser cualquiera de las otras $8$ cifras. Total $36\\cdot8=288$.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 1.º de Bachillerato, problema 26"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "El año $2026$ tiene exactamente dos cifras iguales y la suma de sus cifras es $10$. ¿Cuántos años del siglo XXI, de $2001$ a $2100$, tienen esas dos propiedades?",
+      "options": [
+        "$5$",
+        "$4$",
+        "$6$",
+        "$3$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1350,
+      "distractores": {
+        "$4$": "Olvida el año 2008",
+        "$6$": "Cuenta también el 2017, que no repite cifras",
+        "$3$": "Solo cuenta los que repiten el 2"
+      },
+      "solucion": "Los años son $20xy$ con $x+y=8$. Para que haya exactamente dos cifras iguales, una de $x$, $y$ debe ser $0$ o $2$ sin que se formen tres iguales, o bien $x=y$. Salen $2008$, $2026$, $2044$, $2062$ y $2080$.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 1.º de Bachillerato, problema 4"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "En un grupo de $8$ estudiantes, cada uno habla exactamente dos de estos idiomas: español, inglés y francés. Si $4$ hablan inglés y $5$ hablan francés, ¿cuántos hablan español?",
+      "options": [
+        "$7$",
+        "$3$",
+        "$9$",
+        "$4$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1100,
+      "distractores": {
+        "$3$": "Resta los de francés al total",
+        "$9$": "Suma los de inglés y los de francés",
+        "$4$": "Cree que los de inglés no hablan español"
+      },
+      "solucion": "Cada estudiante habla dos idiomas, así que en total hay $8\\cdot2=16$ pares estudiante e idioma. Inglés y francés aportan $4+5=9$, así que el español aporta $16-9=7$.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 4.º de ESO, problema 6"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "Vega nació entre $1900$ y $2026$, y su fecha de nacimiento escrita como $DD.MM.AAAA$ es un número capicúa de ocho cifras. ¿En qué mes nació?",
+      "options": [
+        "Febrero",
+        "Enero",
+        "Diciembre",
+        "Octubre"
+      ],
+      "correct_option": "Febrero",
+      "difficulty": 1350,
+      "distractores": {
+        "Enero": "Usa una fecha como 10.01.1010, de otro siglo",
+        "Diciembre": "Cree que el mes 12 da el año 21xx",
+        "Octubre": "Pone el año al revés del mes"
+      },
+      "solucion": "Si la fecha es capicúa, el año se escribe con las cifras del mes y del día al revés. La segunda cifra del año es la primera del mes, que vale $0$ o $1$; como el año empieza por $19$ o $20$, debe ser $20xx$. Entonces el mes es $02$: por ejemplo, $02.02.2020$ o $12.02.2021$.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 1.º de Bachillerato, problema 2"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio de la suma y del producto",
+      "content": "Una fecha escrita como $DD.MM.AAAA$ es sorprendente si sus ocho cifras son distintas; por ejemplo, $17.03.2016$ no lo es. ¿En qué mes cae la primera fecha sorprendente después de $2016$?",
+      "options": [
+        "Junio",
+        "Enero",
+        "Marzo",
+        "Julio"
+      ],
+      "correct_option": "Junio",
+      "difficulty": 1450,
+      "distractores": {
+        "Enero": "Supone que el mes 01 es posible",
+        "Marzo": "Mantiene el mes del ejemplo",
+        "Julio": "Toma el mes 07 sin revisar el 06"
+      },
+      "solucion": "Las decenas del día ($0$ a $3$) y del mes ($0$ o $1$) son distintas, así que el día y el mes usan dos de las cifras $0$, $1$, $2$, $3$. El año empieza por $2$, de modo que día y mes usan el $0$ y el $1$, y el año no puede tener $0$ ni $1$: el menor es $2\\,345$. Para las unidades del día y del mes quedan $6$, $7$, $8$ y $9$, así que el mes es $06$ o posterior. La primera es el $17.06.2345$: junio.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 1.º de Bachillerato, problema 29"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "¿Cuántos planos pasan exactamente por tres vértices de un cubo, ni más ni menos?",
+      "options": [
+        "$8$",
+        "$12$",
+        "$6$",
+        "$56$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 1450,
+      "distractores": {
+        "$12$": "Cuenta los planos diagonales del cubo",
+        "$6$": "Cuenta las caras del cubo",
+        "$56$": "Cuenta todos los tríos de vértices"
+      },
+      "solucion": "Hay $\\binom83=56$ tríos de vértices. Las $6$ caras y los $6$ rectángulos diagonales tienen $4$ vértices cada uno y contienen $4$ tríos cada uno: $48$ tríos. Los $8$ tríos que quedan son los formados por los tres vecinos de un vértice, y cada uno da un plano con solo tres vértices.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 1.º de Bachillerato, problema 24"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "En un torneo de ajedrez cada jugador juega una vez contra cada uno de los demás. Ganar da $3$ puntos, empatar $1$ y perder $-1$. Al final, la suma de las puntuaciones de todos es $90$. ¿Cuántos jugadores había?",
+      "options": [
+        "$10$",
+        "$9$",
+        "$45$",
+        "$15$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 1350,
+      "distractores": {
+        "$9$": "Cree que cada partida reparte 3 puntos",
+        "$45$": "Da el número de partidas",
+        "$15$": "Cree que cada partida reparte 1 punto"
+      },
+      "solucion": "En cada partida se reparten $2$ puntos en total: $3-1=2$ si alguien gana y $1+1=2$ si empatan. Hubo $90\\div2=45$ partidas, y $\\frac{n(n-1)}2=45$ da $n=10$.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 1.º de Bachillerato, problema 21"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "En una liga de fútbol todos juegan contra todos una vez. Ganar da $3$ puntos, perder $0$ y empatar $1$ a cada equipo. Hubo $5$ veces más partidos con ganador que empatados, y en total se repartieron $187$ puntos. ¿Cuántos equipos había?",
+      "options": [
+        "$12$",
+        "$11$",
+        "$66$",
+        "$17$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 1400,
+      "distractores": {
+        "$11$": "Da el número de empates",
+        "$66$": "Da el número de partidos",
+        "$17$": "Divide los puntos entre 11"
+      },
+      "solucion": "Con $k$ empates hay $5k$ partidos con ganador, que reparten $3\\cdot5k+2k=17k=187$ puntos, así que $k=11$. Hubo $6\\cdot11=66$ partidos, y $\\frac{n(n-1)}2=66$ da $n=12$.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 4.º de ESO, problema 27"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "¿Cuántas palabras, con o sin sentido, se forman reordenando las letras de CANGURO de modo que las vocales $A$, $O$ y $U$ queden en ese orden de izquierda a derecha?",
+      "options": [
+        "$840$",
+        "$5\\,040$",
+        "$2\\,520$",
+        "$24$"
+      ],
+      "correct_option": "$840$",
+      "difficulty": 1400,
+      "distractores": {
+        "$5\\,040$": "Cuenta todas las ordenaciones",
+        "$2\\,520$": "Divide solo entre 2",
+        "$24$": "Ordena solo las consonantes"
+      },
+      "solucion": "Las $7$ letras son distintas y se pueden ordenar de $7!=5\\,040$ maneras. En cada grupo de $6$ ordenaciones que solo cambian el orden de las tres vocales, exactamente una deja $A$, $O$, $U$ en ese orden. Hay $5\\,040\\div6=840$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "permutaciones y combinaciones",
+      "content": "¿Cuántos números de cinco cifras distintas se forman con $1, 2, 3, 4, 5$ que sean pares y mayores que $30\\,000$?",
+      "options": [
+        "$30$",
+        "$48$",
+        "$36$",
+        "$18$"
+      ],
+      "correct_option": "$30$",
+      "difficulty": 1300,
+      "distractores": {
+        "$48$": "No exige que sea mayor que 30000",
+        "$36$": "Permite que empiece por 4 cuando termina en 4",
+        "$18$": "Solo cuenta los terminados en 2"
+      },
+      "solucion": "Si termina en $2$, la primera cifra puede ser $3$, $4$ o $5$, y las tres del medio se ordenan de $3!=6$ maneras: $18$. Si termina en $4$, la primera puede ser $3$ o $5$: $12$. Total $30$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "Alicia, Blanca y Carla hicieron una competencia de lucha. En cada combate luchan dos y descansa la tercera, y en el combate siguiente la ganadora se enfrenta a la que descansó. Alicia luchó $10$ combates, Blanca $15$ y Carla $17$. ¿Quién perdió el segundo combate?",
+      "options": [
+        "Alicia",
+        "Blanca",
+        "Carla",
+        "No se puede saber"
+      ],
+      "correct_option": "Alicia",
+      "difficulty": 1450,
+      "distractores": {
+        "Blanca": "Cree que perdió la que jugó más que Alicia",
+        "Carla": "Cree que la que más jugó perdió primero",
+        "No se puede saber": "Cree que faltan datos sobre los resultados"
+      },
+      "solucion": "En cada combate luchan dos, así que hubo $(10+15+17)\\div2=21$ combates y Alicia descansó en $11$. Quien pierde descansa el siguiente y nadie descansa dos veces seguidas, así que Alicia descansó en los combates $1, 3, \\dots, 21$. Luchó en el $2$ y lo perdió, porque descansó en el $3$.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 1.º de Bachillerato, problema 28"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "Cinco amigos corrieron una carrera; uno no terminó y los demás llegaron en momentos distintos. Andrés: «Quedé segundo o tercero». Bernardo: «Llegué a la meta y no quedé cuarto». Carlos: «Fui el primero». David: «Fui el cuarto». Ernesto: «No llegué a la meta». Exactamente uno mintió. ¿Quién?",
+      "options": [
+        "Carlos",
+        "Ernesto",
+        "David",
+        "Andrés"
+      ],
+      "correct_option": "Carlos",
+      "difficulty": 1300,
+      "distractores": {
+        "Ernesto": "Supone que el que no terminó miente",
+        "David": "No prueba el caso en que Carlos miente",
+        "Andrés": "Cree que el primero no puede ser Bernardo"
+      },
+      "solucion": "Si Carlos dice la verdad, es primero y todos terminaron menos uno. Si mintiera Ernesto, terminarían los cinco, lo que no puede ser. Si no, Ernesto no terminó y los otros cuatro ocupan los puestos $1$ a $4$: si mintiera David, Andrés y Bernardo ocuparían el $2$ y el $3$ y David quedaría cuarto; si mintiera Bernardo, sería cuarto como David; si mintiera Andrés, sería cuarto como David. Todo choca, así que miente Carlos, con un orden como Bernardo, Andrés, Carlos, David.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 1.º de Bachillerato, problema 17"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "Eduardo arma un cubo grande pegando cubitos iguales sin pintar y luego pinta algunas caras del cubo grande. Al desarmarlo, $45$ cubitos no tienen ninguna cara pintada. ¿Cuántas caras pintó?",
+      "options": [
+        "$4$",
+        "$2$",
+        "$3$",
+        "$6$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1450,
+      "distractores": {
+        "$2$": "Supone que pintó dos caras opuestas",
+        "$3$": "Supone que pintó tres caras con un vértice común",
+        "$6$": "Cree que pintó todo el cubo"
+      },
+      "solucion": "Si el cubo tiene arista $n$ y en cada dirección pinta $0$, $1$ o $2$ caras, los cubitos sin pintar forman un bloque de $(n-a)(n-b)(n-c)=45=5\\cdot3\\cdot3$. Como los tres factores están entre $n-2$ y $n$, debe ser $n=5$, con $a=0$ y $b=c=2$. Pintó $0+2+2=4$ caras.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 1.º de Bachillerato, problema 29"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "Una torre tiene $90$ bloques numerados del $1$ (arriba) al $90$ (abajo). Bernardo toma los tres bloques de arriba juntos y, sin girarlos, los pone como base de una torre nueva; luego pone encima los tres siguientes, y así hasta terminar. En la torre nueva, ¿cuántos bloques quedan entre el $39$ y el $40$?",
+      "options": [
+        "$4$",
+        "$2$",
+        "$0$",
+        "$5$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1350,
+      "distractores": {
+        "$2$": "Cree que los grupos se invierten por dentro",
+        "$0$": "Cree que la torre queda igual",
+        "$5$": "Cuenta también uno de los dos bloques"
+      },
+      "solucion": "Los grupos de tres conservan su orden interno, pero cada grupo nuevo queda encima del anterior. El grupo $40, 41, 42$ queda justo encima del grupo $37, 38, 39$, así que de arriba abajo se lee $40, 41, 42, 37, 38, 39$. Entre el $40$ y el $39$ hay $4$ bloques.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 1.º de Bachillerato, problema 16"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "complemento y conteo por casos",
+      "content": "Lancé seis dados. No salieron seis números distintos ni seis iguales. El producto de los resultados fue mayor que $15\\,000$ y no era múltiplo de $4$. ¿Cuánto sumaron los seis dados?",
+      "options": [
+        "$31$",
+        "$30$",
+        "$32$",
+        "$28$"
+      ],
+      "correct_option": "$31$",
+      "difficulty": 1500,
+      "distractores": {
+        "$30$": "Usa seis cincos, que son todos iguales",
+        "$32$": "Usa cuatro cincos y dos seises",
+        "$28$": "Cambia un cinco por un tres"
+      },
+      "solucion": "Si el producto no es múltiplo de $4$, hay a lo sumo un factor $2$: un solo dado par, y no puede ser $4$. Con solo impares, lo máximo sin seis iguales es $5^5\\cdot3=9\\,375$. Con un dado par, lo máximo es $5^5\\cdot6=18\\,750>15\\,000$, y cualquier otro cambio baja de $15\\,000$. Los dados fueron cinco cincos y un seis: suma $31$.",
+      "fuente": "adaptada de Canguro Matemático España 2024, 1.º de Bachillerato, problema 29"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "Se quieren colorear las casillas de un tablero de $3\\times3$ de modo que cada fila, cada columna y cada una de las dos diagonales tenga sus tres casillas de colores distintos. ¿Cuál es el menor número de colores necesario?",
+      "options": [
+        "$5$",
+        "$3$",
+        "$4$",
+        "$9$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1450,
+      "distractores": {
+        "$3$": "Piensa en un cuadrado latino sin revisar las diagonales",
+        "$4$": "No nota que las esquinas y el centro se ven entre sí",
+        "$9$": "Cree que todas las casillas deben ser distintas"
+      },
+      "solucion": "Las cuatro esquinas y el centro comparten, de dos en dos, una fila, una columna o una diagonal, así que necesitan $5$ colores distintos. Con $5$ basta, por ejemplo con las filas $1\\,3\\,2$, $2\\,5\\,1$ y $3\\,1\\,4$.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 1.º de Bachillerato, problema 19"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "En un grupo, cada par de personas se conoce o no se conoce. ¿Cuál es el menor número de personas que asegura que haya $3$ que se conocen todas entre sí o $3$ que no se conocen ninguna con otra?",
+      "options": [
+        "$6$",
+        "$5$",
+        "$4$",
+        "$9$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1500,
+      "distractores": {
+        "$5$": "No ve que cinco personas en ronda lo evitan",
+        "$4$": "Piensa solo en una persona y sus vecinos",
+        "$9$": "Multiplica 3 por 3"
+      },
+      "solucion": "Con $6$ personas, una de ellas, Ana, conoce a $3$ o no conoce a $3$, por el principio del palomar entre $5$ personas. Si conoce a $3$ y dos de ellas se conocen, forman un trío con Ana; si ninguna se conoce, esas $3$ forman el trío de desconocidos. El otro caso es igual. Con $5$ no basta: si se sientan en ronda y cada uno conoce solo a sus dos vecinos, no hay ningún trío así.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "De una baraja de $40$ cartas con $4$ palos de $10$ cartas cada uno se sacan cartas sin mirar. ¿Cuántas hay que sacar como mínimo para asegurar $3$ cartas del mismo palo?",
+      "options": [
+        "$9$",
+        "$8$",
+        "$12$",
+        "$21$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1000,
+      "distractores": {
+        "$8$": "Cree que con dos de cada palo ya hay tres iguales",
+        "$12$": "Saca tres de cada palo",
+        "$21$": "Saca un palo completo y una más"
+      },
+      "solucion": "Con $8$ cartas puede haber exactamente $2$ de cada palo. La carta número $9$ obliga a que algún palo tenga $3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "¿Cuál es el menor $n$ tal que, entre cualesquiera $n$ enteros, siempre hay dos cuya suma o cuya diferencia es múltiplo de $10$?",
+      "options": [
+        "$7$",
+        "$11$",
+        "$6$",
+        "$5$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1500,
+      "distractores": {
+        "$11$": "Usa solo la diferencia y los 10 residuos",
+        "$6$": "Cuenta las seis cajas como si ya bastaran",
+        "$5$": "Usa solo los residuos impares"
+      },
+      "solucion": "Agrupamos los residuos entre $10$ en $6$ cajas: $\\{0\\}$, $\\{5\\}$, $\\{1,9\\}$, $\\{2,8\\}$, $\\{3,7\\}$ y $\\{4,6\\}$. Si dos números caen en la misma caja, su diferencia o su suma es múltiplo de $10$. Con $7$ números eso pasa siempre. Con $6$ no basta: $0, 1, 2, 3, 4, 5$ no tienen ningún par así.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "principio del palomar",
+      "content": "¿Cuántas fichas se pueden poner como máximo en un tablero de $8\\times8$, una por casilla, sin que dos queden en casillas vecinas por un lado o por una esquina?",
+      "options": [
+        "$16$",
+        "$32$",
+        "$64$",
+        "$9$"
+      ],
+      "correct_option": "$16$",
+      "difficulty": 1450,
+      "distractores": {
+        "$32$": "Usa las casillas de un mismo color del ajedrez",
+        "$64$": "No tiene en cuenta la condición",
+        "$9$": "Divide el tablero en bloques de 3 por 3"
+      },
+      "solucion": "Si se divide el tablero en $16$ bloques de $2\\times2$, cada bloque admite a lo sumo una ficha, porque sus cuatro casillas son vecinas entre sí. Así que hay como máximo $16$, y se logra poniendo una ficha en la esquina superior izquierda de cada bloque.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se lanzan tres monedas y un dado. ¿Cuál es la probabilidad de que el número de caras sea igual al número que sale en el dado?",
+      "options": [
+        "$\\dfrac{7}{48}$",
+        "$\\dfrac{1}{6}$",
+        "$\\dfrac{1}{8}$",
+        "$\\dfrac{1}{2}$"
+      ],
+      "correct_option": "$\\dfrac{7}{48}$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\dfrac{1}{6}$": "Supone que siempre sale al menos una cara",
+        "$\\dfrac{1}{8}$": "Solo cuenta el caso de tres caras",
+        "$\\dfrac{1}{2}$": "Solo mira si el dado sale 1, 2 o 3"
+      },
+      "solucion": "El dado debe mostrar $1$, $2$ o $3$, cada uno con probabilidad $\\frac16$. Las probabilidades de $1$, $2$ y $3$ caras son $\\frac38$, $\\frac38$ y $\\frac18$. La probabilidad es $\\frac16\\left(\\frac38+\\frac38+\\frac18\\right)=\\frac16\\cdot\\frac78=\\frac7{48}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se ordenan al azar los números $1, 2, 3, 4$. ¿Cuál es la probabilidad de que ninguno quede en su propia posición?",
+      "options": [
+        "$\\dfrac38$",
+        "$\\dfrac{1}{4}$",
+        "$\\dfrac{1}{24}$",
+        "$\\dfrac{1}{2}$"
+      ],
+      "correct_option": "$\\dfrac38$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\dfrac{1}{4}$": "Cuenta solo 6 ordenaciones",
+        "$\\dfrac{1}{24}$": "Cuenta una sola ordenación",
+        "$\\dfrac{1}{2}$": "Supone que la mitad de las ordenaciones sirve"
+      },
+      "solucion": "Hay $24$ ordenaciones. Las que no dejan ningún número en su lugar son $9$: $2143$, $2341$, $2413$, $3142$, $3412$, $3421$, $4123$, $4312$ y $4321$. La probabilidad es $\\frac9{24}=\\frac38$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Ana lanza una moneda dos veces y Beto también. ¿Cuál es la probabilidad de que Ana saque más caras que Beto?",
+      "options": [
+        "$\\dfrac{5}{16}$",
+        "$\\dfrac12$",
+        "$\\dfrac38$",
+        "$\\dfrac{3}{16}$"
+      ],
+      "correct_option": "$\\dfrac{5}{16}$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\dfrac12$": "Olvida que pueden empatar",
+        "$\\dfrac38$": "Da la probabilidad de empate",
+        "$\\dfrac{3}{16}$": "Solo cuenta cuando Ana saca dos caras"
+      },
+      "solucion": "Cada uno saca $0$, $1$ o $2$ caras con probabilidades $\\frac14$, $\\frac12$, $\\frac14$. Ana gana con $1$ contra $0$ ($\\frac12\\cdot\\frac14$) o con $2$ contra $0$ o $1$ ($\\frac14\\cdot\\frac34$). Suma $\\frac18+\\frac3{16}=\\frac5{16}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se elige al azar un número de dos cifras. ¿Cuál es la probabilidad de que sus cifras sumen $9$?",
+      "options": [
+        "$\\dfrac{1}{10}$",
+        "$\\dfrac19$",
+        "$\\dfrac{1}{90}$",
+        "$\\dfrac{2}{45}$"
+      ],
+      "correct_option": "$\\dfrac{1}{10}$",
+      "difficulty": 1100,
+      "distractores": {
+        "$\\dfrac19$": "Divide entre 81 números",
+        "$\\dfrac{1}{90}$": "Cuenta solo el 90",
+        "$\\dfrac{2}{45}$": "Cuenta solo 4 números"
+      },
+      "solucion": "Hay $90$ números de dos cifras. Los que suman $9$ son $18, 27, 36, 45, 54, 63, 72, 81, 90$: nueve. La probabilidad es $\\frac9{90}=\\frac1{10}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Conteo y probabilidad",
+      "subtopic": "probabilidad clásica",
+      "content": "Se lanza un dado tres veces. ¿Cuál es la probabilidad de que los tres resultados salgan en orden estrictamente creciente?",
+      "options": [
+        "$\\dfrac{5}{54}$",
+        "$\\dfrac16$",
+        "$\\dfrac{5}{9}$",
+        "$\\dfrac{7}{27}$"
+      ],
+      "correct_option": "$\\dfrac{5}{54}$",
+      "difficulty": 1500,
+      "distractores": {
+        "$\\dfrac16$": "Divide entre los 6 órdenes sin quitar repetidos",
+        "$\\dfrac{5}{9}$": "Cuenta las ternas distintas sin importar el orden",
+        "$\\dfrac{7}{27}$": "Acepta resultados iguales seguidos"
+      },
+      "solucion": "Cada trío de números distintos aparece en orden creciente de una sola manera, así que hay $\\binom63=20$ resultados favorables de $6^3=216$. La probabilidad es $\\frac{20}{216}=\\frac5{54}$.",
+      "fuente": "propia"
+    }
+  ]
+}

@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Dos números menores que $50$ están en razón $8:5$. Si al primero se le suma $8$ y al segundo se le resta $1$, la nueva razón es $2:1$. ¿Cuál es el mayor de los dos números iniciales?",
+      "options": [
+        "$40$",
+        "$25$",
+        "$48$",
+        "$32$"
+      ],
+      "correct_option": "$40$",
+      "difficulty": 1150,
+      "distractores": {
+        "$25$": "Da el número menor",
+        "$48$": "Da el mayor después de sumarle 8",
+        "$32$": "Usa una razón de 8 a 5 con k igual a 4"
+      },
+      "solucion": "Los números son $8k$ y $5k$. La condición es $8k+8=2(5k-1)$, o sea $2k=10$ y $k=5$. Son $40$ y $25$, y el mayor es $40$.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 4.º de ESO, problema 8"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "El señor Pérez tiene dos cestas de manzanas. Si saca $2$ manzanas de la primera, las dos cestas quedan iguales. Si en cambio agrega $10$ a la primera, esta tiene $5$ veces las de la segunda. ¿Cuántas manzanas hay en total?",
+      "options": [
+        "$8$",
+        "$5$",
+        "$3$",
+        "$16$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 1100,
+      "distractores": {
+        "$5$": "Da solo las de la primera cesta",
+        "$3$": "Da solo las de la segunda cesta",
+        "$16$": "Suma las manzanas después de agregar 10 y quitar 2"
+      },
+      "solucion": "Si la segunda tiene $b$, la primera tiene $b+2$. Entonces $b+12=5b$, así que $b=3$ y la primera tiene $5$. En total hay $8$.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 4.º de ESO, problema 5"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Pedro dispara $27$ veces a dos blancos. Acierta el $50\\%$ de sus disparos al blanco A y el $80\\%$ de sus disparos al blanco B, y falla $9$ disparos en total. ¿Cuántas veces acertó en el blanco A?",
+      "options": [
+        "$6$",
+        "$12$",
+        "$15$",
+        "$9$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1300,
+      "distractores": {
+        "$12$": "Da los disparos al blanco A",
+        "$15$": "Da los disparos al blanco B",
+        "$9$": "Reparte los fallos por igual"
+      },
+      "solucion": "Si disparó $x$ veces al blanco A, falló $0{,}5x+0{,}2(27-x)=9$. Entonces $0{,}3x=3{,}6$ y $x=12$. Acertó la mitad: $6$.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 1.º de Bachillerato, problema 14"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Lucas tiene perros, conejos y gatos. $8$ de sus mascotas no son perros, $5$ no son conejos y $7$ no son gatos. ¿Cuántas mascotas tiene?",
+      "options": [
+        "$10$",
+        "$20$",
+        "$8$",
+        "$13$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 1250,
+      "distractores": {
+        "$20$": "Suma las tres cantidades sin dividir",
+        "$8$": "Toma el mayor de los datos",
+        "$13$": "Suma 8 y 5"
+      },
+      "solucion": "Si tiene $p$ perros, $c$ conejos y $g$ gatos, entonces $c+g=8$, $p+g=5$ y $p+c=7$. Sumando, $2(p+c+g)=20$, así que tiene $10$ mascotas.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 1.º de Bachillerato, problema 9"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Alejandro va de A a B y vuelve enseguida a A. Bartolomé va de B a A y vuelve enseguida a B. Salen a la vez por el mismo camino, cada uno a velocidad constante, y Alejandro va $3$ veces más rápido. Se cruzan por primera vez a los $15$ minutos. ¿Cuántos minutos después de la salida se cruzan por segunda vez?",
+      "options": [
+        "$30$",
+        "$45$",
+        "$60$",
+        "$20$"
+      ],
+      "correct_option": "$30$",
+      "difficulty": 1500,
+      "distractores": {
+        "$45$": "Supone que se cruzan cuando Bartolomé llega a A",
+        "$60$": "Da el tiempo que tarda Bartolomé en llegar a A",
+        "$20$": "Da cuándo llega Alejandro a B"
+      },
+      "solucion": "Si Bartolomé va a $v$, juntos recorren $4v$ por minuto y la distancia es $60v$. Alejandro llega a B a los $20$ minutos y vuelve. Medidas desde A, sus posiciones luego son $60v-3v(t-20)$ y $60v-vt$. Se igualan cuando $120-3t=60-t$, es decir, a los $30$ minutos.",
+      "fuente": "adaptada de Canguro Matemático España 2024, 4.º de ESO, problema 29"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "En una fiesta hay el doble de niños que de adultos. El promedio de las edades de todos es $5$ veces el promedio de las edades de los niños. Todas las edades son enteros mayores que $1$, y las edades de los adultos suman $156$. ¿Cuál es el mayor número de personas que puede haber?",
+      "options": [
+        "$18$",
+        "$12$",
+        "$24$",
+        "$36$"
+      ],
+      "correct_option": "$18$",
+      "difficulty": 1500,
+      "distractores": {
+        "$12$": "Supone que todos los niños tienen 3 años",
+        "$24$": "Da la suma de las edades de los niños",
+        "$36$": "Usa 12 adultos sin revisar la suma de los niños"
+      },
+      "solucion": "Sean $a$ adultos, $2a$ niños y $K$ la suma de edades de los niños. La condición es $\\frac{K+156}{3a}=5\\cdot\\frac K{2a}$, que da $13K=312$ y $K=24$. Cada niño tiene al menos $2$ años, así que $2\\cdot2a\\le24$ y $a\\le6$. Con $6$ adultos y $12$ niños de $2$ años se cumple todo: $18$ personas.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 4.º de ESO, problema 29"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "¿Para cuántos enteros $x$ el producto $(x-2)(x-9)$ es negativo?",
+      "options": [
+        "$6$",
+        "$8$",
+        "$7$",
+        "$5$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1050,
+      "distractores": {
+        "$8$": "Incluye el 2 y el 9",
+        "$7$": "Cuenta los enteros entre 2 y 9 de forma inclusiva en un extremo",
+        "$5$": "Olvida contar el número 8"
+      },
+      "solucion": "El producto es negativo cuando los factores tienen signo distinto, o sea $2<x<9$. Los enteros son $3, 4, 5, 6, 7, 8$: hay $6$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "¿Cuántos enteros $x$ cumplen $x^2<3x+40$?",
+      "options": [
+        "$12$",
+        "$14$",
+        "$13$",
+        "$8$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 1350,
+      "distractores": {
+        "$14$": "Incluye los extremos -5 y 8",
+        "$13$": "Incluye uno de los extremos",
+        "$8$": "Solo cuenta los positivos"
+      },
+      "solucion": "La desigualdad es $x^2-3x-40<0$, o sea $(x-8)(x+5)<0$, que se cumple para $-5<x<8$. Los enteros son $-4, -3,\\dots, 7$: hay $12$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Los enteros $a$ y $b$ cumplen $3\\le a\\le7$ y $-4\\le b\\le-1$. ¿Cuál es el mayor valor posible de $\\dfrac ab$?",
+      "options": [
+        "$-\\dfrac34$",
+        "$-7$",
+        "$-3$",
+        "$-\\dfrac74$"
+      ],
+      "correct_option": "$-\\dfrac34$",
+      "difficulty": 1350,
+      "distractores": {
+        "$-7$": "Toma el mayor a y el mayor b",
+        "$-3$": "Toma a igual a 3 y b igual a -1",
+        "$-\\dfrac74$": "Toma el mayor a con el menor b"
+      },
+      "solucion": "Como $a>0$ y $b<0$, el cociente es negativo, y es mayor cuanto más cerca esté de $0$: hace falta $|a|$ pequeño y $|b|$ grande. Con $a=3$ y $b=-4$ se obtiene $-\\frac34$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "¿Cuál es el mayor entero positivo $n$ que cumple $n^{200}<5^{300}$?",
+      "options": [
+        "$11$",
+        "$5$",
+        "$12$",
+        "$125$"
+      ],
+      "correct_option": "$11$",
+      "difficulty": 1450,
+      "distractores": {
+        "$5$": "Compara solo las bases",
+        "$12$": "Cree que 12 al cuadrado es menor que 125",
+        "$125$": "Olvida sacar la raíz cuadrada"
+      },
+      "solucion": "La desigualdad es $(n^2)^{100}<(5^3)^{100}$, o sea $n^2<125$. Como $11^2=121$ y $12^2=144$, el mayor es $n=11$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Con la carga completa, el teléfono de Melisa dura $32$ horas si solo se habla, $20$ si solo se usa internet y $80$ si no se usa. Melisa sube a un tren con media carga y durante el viaje pasa el mismo tiempo hablando, en internet y sin usarlo. La batería se agota justo al llegar. ¿Cuántas horas duró el viaje?",
+      "options": [
+        "$16$",
+        "$32$",
+        "$8$",
+        "$22$"
+      ],
+      "correct_option": "$16$",
+      "difficulty": 1400,
+      "distractores": {
+        "$32$": "Olvida que solo tenía media carga",
+        "$8$": "Divide la media carga entre las tres actividades dos veces",
+        "$22$": "Promedia las tres duraciones"
+      },
+      "solucion": "Por hora gasta $\\frac1{32}$, $\\frac1{20}$ y $\\frac1{80}$ de la batería en cada modo. Si el viaje dura $t$, gasta $\\frac t3\\left(\\frac1{32}+\\frac1{20}+\\frac1{80}\\right)=\\frac t3\\cdot\\frac3{32}=\\frac t{32}$. Con $\\frac t{32}=\\frac12$, $t=16$ horas.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 1.º de Bachillerato, problema 24"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "En una recta numérica hay seis puntos igualmente espaciados. El primero está en $3$ y el sexto en $7$. ¿En qué número está el tercero?",
+      "options": [
+        "$4{,}6$",
+        "$5$",
+        "$4{,}5$",
+        "$4{,}\\overline3$"
+      ],
+      "correct_option": "$4{,}6$",
+      "difficulty": 1000,
+      "distractores": {
+        "$5$": "Toma el punto medio entre 3 y 7",
+        "$4{,}5$": "Usa una separación de 0,75",
+        "$4{,}\\overline3$": "Divide la distancia en 6 partes"
+      },
+      "solucion": "Entre el primero y el sexto hay $5$ espacios, así que cada uno mide $\\frac{4}{5}=0{,}8$. El tercero está en $3+2\\cdot0{,}8=4{,}6$.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 4.º de ESO, problema 3"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Una función cumple $f(x+y)=f(x)+f(y)+2xy$ para todos los reales $x$, $y$, y $f(1)=3$. ¿Cuánto vale $f(5)$?",
+      "options": [
+        "$35$",
+        "$15$",
+        "$25$",
+        "$43$"
+      ],
+      "correct_option": "$35$",
+      "difficulty": 1500,
+      "distractores": {
+        "$15$": "Supone que f es lineal",
+        "$25$": "Supone que f es x al cuadrado",
+        "$43$": "Suma 2xy con x igual a y igual a 5"
+      },
+      "solucion": "Con $x=y=0$ sale $f(0)=0$. Sumando de uno en uno: $f(n+1)=f(n)+f(1)+2n=f(n)+3+2n$. Así $f(2)=8$, $f(3)=15$, $f(4)=24$ y $f(5)=35$. En efecto, $f(x)=x^2+2x$ cumple la condición.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Una función cumple $f(x)+2f\\left(\\dfrac1x\\right)=3x$ para todo $x\\ne0$. ¿Cuánto vale $f(2)$?",
+      "options": [
+        "$-1$",
+        "$2$",
+        "$\\dfrac12$",
+        "$6$"
+      ],
+      "correct_option": "$-1$",
+      "difficulty": 1500,
+      "distractores": {
+        "$2$": "Supone que f es la identidad",
+        "$\\dfrac12$": "Da el valor de f en un medio",
+        "$6$": "Iguala f de 2 a 3 por 2"
+      },
+      "solucion": "Con $x=2$: $f(2)+2f\\left(\\frac12\\right)=6$. Con $x=\\frac12$: $f\\left(\\frac12\\right)+2f(2)=\\frac32$. Despejando $f\\left(\\frac12\\right)$ de la primera y reemplazando: $\\frac{6-f(2)}2+2f(2)=\\frac32$, así que $3f(2)=-3$ y $f(2)=-1$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "¿Cuál es el menor valor de $|x-2|+|x+4|$ para $x$ real?",
+      "options": [
+        "$6$",
+        "$2$",
+        "$0$",
+        "$4$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1250,
+      "distractores": {
+        "$2$": "Resta 4 a 2 en lugar de medir la distancia",
+        "$0$": "Cree que cada valor absoluto puede anularse a la vez",
+        "$4$": "Usa solo el segundo término"
+      },
+      "solucion": "$|x-2|+|x+4|$ es la suma de las distancias de $x$ a $2$ y a $-4$. Si $x$ está entre $-4$ y $2$, la suma es exactamente $6$, y fuera de ese tramo es mayor. El mínimo es $6$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Los puntos $A_0, A_1, A_2,\\dots$ están en una recta, con $A_0A_1=1$, y cada $A_{n+2}$ es el punto medio de $A_nA_{n+1}$. ¿Cuánto mide $A_0A_{11}$?",
+      "options": [
+        "$\\dfrac{683}{1024}$",
+        "$\\dfrac23$",
+        "$\\dfrac{341}{512}$",
+        "$\\dfrac{1}{1024}$"
+      ],
+      "correct_option": "$\\dfrac{683}{1024}$",
+      "difficulty": 1500,
+      "distractores": {
+        "$\\dfrac23$": "Da el límite al que se acercan los puntos",
+        "$\\dfrac{341}{512}$": "Da la longitud de A0A10",
+        "$\\dfrac{1}{1024}$": "Da solo el último paso"
+      },
+      "solucion": "Cada paso mide la mitad del anterior y va en sentido contrario: $A_nA_{n+1}=\\left(-\\frac12\\right)^n$ con signo. Entonces $A_0A_{11}=\\sum_{n=0}^{10}\\left(-\\frac12\\right)^n=\\frac23\\left(1+\\frac1{2^{11}}\\right)=\\frac{683}{1024}$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 1.º de Bachillerato, problema 23"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Una sucesión empieza con $1,2,3,4,5,6,7,8,9$. Los nueve términos siguientes son las últimas cifras de los cuadrados de esos nueve, y así se sigue, cada bloque de nueve a partir del anterior. ¿Cuál es el término $2\\,018$?",
+      "options": [
+        "$6$",
+        "$4$",
+        "$1$",
+        "$2$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1450,
+      "distractores": {
+        "$4$": "Usa el segundo bloque en lugar del que se repite",
+        "$1$": "Toma la primera posición del bloque",
+        "$2$": "Usa el primer bloque"
+      },
+      "solucion": "El segundo bloque es $1,4,9,6,5,6,9,4,1$, y desde el tercero se repite $1,6,1,6,5,6,1,6,1$, porque $1$, $5$ y $6$ terminan igual al cuadrado. Como $2\\,018=9\\cdot224+2$, es el segundo término del bloque $225$, que es $6$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 4.º de ESO, problema 15"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Se borra uno de los números $1, 2, 3,\\dots, n$ y el promedio de los que quedan es $4{,}75$. ¿Qué número se borró?",
+      "options": [
+        "$7$",
+        "$5$",
+        "$9$",
+        "$8$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1350,
+      "distractores": {
+        "$5$": "Borra el número del centro de la lista",
+        "$9$": "Borra el último número",
+        "$8$": "Supone que n es 10"
+      },
+      "solucion": "El promedio $\\frac{19}4$ con $n-1$ números exige que $n-1$ sea múltiplo de $4$. Además, al borrar un número el promedio queda entre $\\frac n2$ (si se borra $n$) y $\\frac{n+2}2$ (si se borra $1$), así que $7{,}5\\le n\\le9{,}5$. Con $n-1$ múltiplo de $4$, $n=9$. Los $8$ que quedan suman $8\\cdot4{,}75=38$, y se borró $45-38=7$.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 1.º de Bachillerato, problema 27"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "En la primera parada de un bus suben $n$ pasajeros. En cada una de las dos paradas siguientes baja la mitad de los pasajeros y sube uno más que en la parada anterior. Al llegar a la cuarta parada hay $2n+1$ pasajeros. ¿Cuánto vale $n$?",
+      "options": [
+        "$6$",
+        "$4$",
+        "$8$",
+        "$13$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1300,
+      "distractores": {
+        "$4$": "Olvida que sube uno más en cada parada",
+        "$8$": "Baja la mitad solo una vez",
+        "$13$": "Da el número de pasajeros al final"
+      },
+      "solucion": "Después de la segunda parada hay $\\frac n2+n+1$. Después de la tercera hay $\\frac12\\left(\\frac{3n}2+1\\right)+n+2=\\frac{7n}4+\\frac52$. Igualando a $2n+1$ queda $\\frac n4=\\frac32$, o sea $n=6$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 4.º de ESO, problema 26"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Una sucesión cumple $a_1=1$, $a_2=3$ y $a_{n+2}=a_{n+1}-a_n$. ¿Cuánto vale $a_{2026}$?",
+      "options": [
+        "$-1$",
+        "$1$",
+        "$2$",
+        "$-3$"
+      ],
+      "correct_option": "$-1$",
+      "difficulty": 1400,
+      "distractores": {
+        "$1$": "Usa un periodo de 5",
+        "$2$": "Da el tercer término",
+        "$-3$": "Usa la quinta posición del periodo"
+      },
+      "solucion": "Los términos son $1, 3, 2, -1, -3, -2, 1, 3,\\dots$, que se repiten cada $6$. Como $2\\,026=6\\cdot337+4$, $a_{2026}=a_4=-1$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "Se cumple $a+5=b^2-1=c^2+3=d-4$. ¿Cuál de los números $a$, $b$, $c$, $d$ es el mayor?",
+      "options": [
+        "$d$",
+        "$a$",
+        "$b$",
+        "$c$"
+      ],
+      "correct_option": "$d$",
+      "difficulty": 1150,
+      "distractores": {
+        "$a$": "Cree que sumar 5 la hace mayor",
+        "$b$": "Compara b al cuadrado en lugar de b",
+        "$c$": "Cree que el número con más sumado es el mayor"
+      },
+      "solucion": "Si el valor común es $k$, entonces $a=k-5$ y $d=k+4$, así que $d>a$. Además $b^2=k+1$ y $c^2=k-3\\ge0$, así que $k\\ge3$, y $b,c\\le\\sqrt{k+1}<k+4=d$. El mayor es $d$.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 1.º de Bachillerato, problema 11"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "Sea $X$ la suma de $1\\,009$ sumandos iguales a $\\frac12$, $Y$ la suma de $2\\,018$ sumandos iguales a $\\frac14$ y $Z$ la suma de $4\\,036$ sumandos iguales a $\\frac18$. ¿Qué se cumple?",
+      "options": [
+        "$X=Y=Z$",
+        "$X>Y>Z$",
+        "$X<Y<Z$",
+        "$X=Y<Z$"
+      ],
+      "correct_option": "$X=Y=Z$",
+      "difficulty": 1100,
+      "distractores": {
+        "$X>Y>Z$": "Cree que fracciones menores dan sumas menores",
+        "$X<Y<Z$": "Cree que más sumandos dan más",
+        "$X=Y<Z$": "Calcula mal la última suma"
+      },
+      "solucion": "$X=\\frac{1009}2$, $Y=\\frac{2018}4=\\frac{1009}2$ y $Z=\\frac{4036}8=\\frac{1009}2$. Las tres son iguales.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 4.º de ESO, problema 6"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "La suma de $5$ enteros consecutivos es $10^{2018}$. ¿Cuál es el número del centro?",
+      "options": [
+        "$2\\cdot10^{2017}$",
+        "$10^{2017}$",
+        "$5\\cdot10^{2017}$",
+        "$2\\cdot10^{2018}$"
+      ],
+      "correct_option": "$2\\cdot10^{2017}$",
+      "difficulty": 1350,
+      "distractores": {
+        "$10^{2017}$": "Divide entre 10 en lugar de entre 5",
+        "$5\\cdot10^{2017}$": "Divide entre 2 en lugar de 5",
+        "$2\\cdot10^{2018}$": "Multiplica en lugar de dividir"
+      },
+      "solucion": "La suma de $5$ consecutivos es $5$ veces el del centro. Entonces el centro vale $\\frac{10^{2018}}5=2\\cdot10^{2017}$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 1.º de Bachillerato, problema 5"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "¿A qué es igual $4^{2014}+4^{2014}+4^{2014}+4^{2014}$?",
+      "options": [
+        "$4^{2015}$",
+        "$16^{2014}$",
+        "$4^{8056}$",
+        "$16^{8056}$"
+      ],
+      "correct_option": "$4^{2015}$",
+      "difficulty": 1000,
+      "distractores": {
+        "$16^{2014}$": "Multiplica las bases entre sí",
+        "$4^{8056}$": "Multiplica los exponentes por 4",
+        "$16^{8056}$": "Suma como si fueran productos"
+      },
+      "solucion": "Son cuatro sumandos iguales, así que la suma es $4\\cdot4^{2014}$. Al multiplicar potencias de igual base se suman los exponentes: $4^1\\cdot4^{2014}=4^{2015}$. Las demás opciones multiplican bases o exponentes sin razón.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 4.º de ESO, problema 4"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "Si $x+\\dfrac1x=4$, ¿cuánto vale $x^4+\\dfrac1{x^4}$?",
+      "options": [
+        "$194$",
+        "$196$",
+        "$256$",
+        "$14$"
+      ],
+      "correct_option": "$194$",
+      "difficulty": 1400,
+      "distractores": {
+        "$196$": "Olvida restar 2 la segunda vez",
+        "$256$": "Eleva 4 a la cuarta",
+        "$14$": "Da el valor de x al cuadrado más su inverso"
+      },
+      "solucion": "Elevando al cuadrado, $x^2+\\frac1{x^2}=16-2=14$. Elevando otra vez, $x^4+\\frac1{x^4}=196-2=194$.",
+      "fuente": "propia"
+    }
+  ]
+}
