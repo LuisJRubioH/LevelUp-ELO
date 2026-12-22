@@ -9,7 +9,14 @@ from copy import deepcopy
 
 from . import graph
 from .nodes import NODE_MODULES
-from .nodes import a00_hub, s00_hub_bagdad
+from .nodes import (
+    a00_hub,
+    q00_hub_peru,
+    s00_hub_bagdad,
+    w00_hub_islas,
+    x00_hub_mexico,
+    z00_hub_china,
+)
 from .selection_feedback import selection_feedback_key, with_selection_feedback
 
 PREALGEBRA_COURSE_ID = "algebra_basica"
@@ -1871,14 +1878,219 @@ _ALG_N3_SEQUENCE = [
 
 ALG_N3_NODE_IDS = [_row[0] for _row in _ALG_N3_SEQUENCE]
 
+# ── ALG-N4 · La ciudad de los dos calendarios (Mexico, ciudad maya) ──────────
+# Fracciones algebraicas con factorizacion. Guia: Itzel.
+ALG_MEXICO_HUB_NODE_ID = x00_hub_mexico.NODE_ID
+ALG_SIMPLIFY_FACTORING_NODE_ID = "ALG-N4-D01-SIMPLIFICAR-FACTORIZANDO"
+ALG_POLY_LCM_NODE_ID = "ALG-N4-D02-MCM-POLINOMIOS"
+ALG_FRAC_ADD_SUB_NODE_ID = "ALG-N4-D03-SUMA-RESTA"
+ALG_COMPLEX_FRACTIONS_NODE_ID = "ALG-N4-D04-FRACCIONES-COMPLEJAS"
+
+_ALG_N4_SEQUENCE = [
+    (
+        ALG_MEXICO_HUB_NODE_ID,
+        "level_hub_cards",
+        "ciudad_de_los_dos_calendarios",
+        "algebra.x00",
+        ALG_FULL_FACTOR_NODE_ID,
+    ),
+    (
+        ALG_SIMPLIFY_FACTORING_NODE_ID,
+        "algebra_concept_guided_discovery",
+        "simplificacion_por_factorizacion",
+        "algebra.n7.d01",
+        ALG_MEXICO_HUB_NODE_ID,
+    ),
+    (
+        ALG_POLY_LCM_NODE_ID,
+        "algebra_concept_guided_discovery",
+        "mcd_y_mcm_de_polinomios",
+        "algebra.n7.d02",
+        ALG_SIMPLIFY_FACTORING_NODE_ID,
+    ),
+    (
+        ALG_FRAC_ADD_SUB_NODE_ID,
+        "algebra_concept_guided_discovery",
+        "suma_y_resta_con_denominador_polinomial",
+        "algebra.n7.d03",
+        ALG_POLY_LCM_NODE_ID,
+    ),
+    (
+        ALG_COMPLEX_FRACTIONS_NODE_ID,
+        "algebra_concept_guided_discovery",
+        "producto_cociente_y_fracciones_complejas",
+        "algebra.n7.d04",
+        ALG_FRAC_ADD_SUB_NODE_ID,
+    ),
+]
+
+ALG_N4_NODE_IDS = [_row[0] for _row in _ALG_N4_SEQUENCE]
+
+# ── ALG-N5 · Ecuaciones (La casa de los quipus, Peru) ─────────────────────────
+# Ecuacion e identidad, despeje con inversos, incognita a ambos lados y
+# ecuaciones con fracciones. Guia: Kusi.
+ALG_PERU_HUB_NODE_ID = q00_hub_peru.NODE_ID
+ALG_EQUATION_NODE_ID = "ALG-N5-Q01-ECUACION-E-IDENTIDAD"
+ALG_LINEAR_EQUATION_NODE_ID = "ALG-N5-Q02-ECUACIONES-LINEALES"
+ALG_BOTH_SIDES_NODE_ID = "ALG-N5-Q03-INCOGNITA-A-AMBOS-LADOS"
+ALG_FRACTION_EQUATION_NODE_ID = "ALG-N5-Q04-ECUACIONES-CON-FRACCIONES"
+
+_ALG_N5_SEQUENCE = [
+    (
+        ALG_PERU_HUB_NODE_ID,
+        "level_hub_cards",
+        "casa_de_los_quipus",
+        "algebra.q00",
+        ALG_COMPLEX_FRACTIONS_NODE_ID,
+    ),
+    (
+        ALG_EQUATION_NODE_ID,
+        "algebra_concept_guided_discovery",
+        "ecuacion_e_identidad",
+        "algebra.n8.q01",
+        ALG_PERU_HUB_NODE_ID,
+    ),
+    (
+        ALG_LINEAR_EQUATION_NODE_ID,
+        "algebra_concept_guided_discovery",
+        "ecuaciones_lineales_de_uno_y_dos_pasos",
+        "algebra.n8.q02",
+        ALG_EQUATION_NODE_ID,
+    ),
+    (
+        ALG_BOTH_SIDES_NODE_ID,
+        "algebra_concept_guided_discovery",
+        "ecuaciones_con_incognita_a_ambos_lados",
+        "algebra.n8.q03",
+        ALG_LINEAR_EQUATION_NODE_ID,
+    ),
+    (
+        ALG_FRACTION_EQUATION_NODE_ID,
+        "algebra_concept_guided_discovery",
+        "ecuaciones_con_fracciones_y_racionales",
+        "algebra.n8.q04",
+        ALG_BOTH_SIDES_NODE_ID,
+    ),
+]
+
+ALG_N5_NODE_IDS = [_row[0] for _row in _ALG_N5_SEQUENCE]
+
+# ── ALG-N6 · El puerto de las canoas (islas del sudeste asiatico) ────────────
+# Inecuaciones. Guia: Malaya. La carga maxima de la canoa: «no mas de» es ≤.
+ALG_ISLAS_HUB_NODE_ID = w00_hub_islas.NODE_ID
+ALG_INEQUALITY_NODE_ID = "ALG-N6-I01-DESIGUALDADES-E-INTERVALOS"
+ALG_LINEAR_INEQ_NODE_ID = "ALG-N6-I02-INECUACIONES-LINEALES"
+ALG_DOUBLE_INEQ_NODE_ID = "ALG-N6-I03-INECUACIONES-DOBLES"
+ALG_INEQ_PROBLEMS_NODE_ID = "ALG-N6-I04-PROBLEMAS-DE-CARGA"
+
+_ALG_N6_SEQUENCE = [
+    (
+        ALG_ISLAS_HUB_NODE_ID,
+        "level_hub_cards",
+        "puerto_de_las_canoas",
+        "algebra.w00",
+        ALG_FRACTION_EQUATION_NODE_ID,
+    ),
+    (
+        ALG_INEQUALITY_NODE_ID,
+        "algebra_concept_guided_discovery",
+        "desigualdades_e_intervalos",
+        "algebra.n9.i01",
+        ALG_ISLAS_HUB_NODE_ID,
+    ),
+    (
+        ALG_LINEAR_INEQ_NODE_ID,
+        "algebra_concept_guided_discovery",
+        "inecuaciones_lineales",
+        "algebra.n9.i02",
+        ALG_INEQUALITY_NODE_ID,
+    ),
+    (
+        ALG_DOUBLE_INEQ_NODE_ID,
+        "algebra_concept_guided_discovery",
+        "inecuaciones_dobles",
+        "algebra.n9.i03",
+        ALG_LINEAR_INEQ_NODE_ID,
+    ),
+    (
+        ALG_INEQ_PROBLEMS_NODE_ID,
+        "algebra_concept_guided_discovery",
+        "problemas_con_inecuaciones",
+        "algebra.n9.i04",
+        ALG_DOUBLE_INEQ_NODE_ID,
+    ),
+]
+
+ALG_N6_NODE_IDS = [_row[0] for _row in _ALG_N6_SEQUENCE]
+
+# ── ALG-N7 · El pabellon de las varillas (China) ─────────────────────────────
+# Funcion lineal y sistemas: ultima parada del viaje de Algebra. Guia: Lin.
+ALG_CHINA_HUB_NODE_ID = z00_hub_china.NODE_ID
+ALG_FUNCTION_NODE_ID = "ALG-N7-V01-FUNCION"
+ALG_SLOPE_NODE_ID = "ALG-N7-V02-PENDIENTE"
+ALG_LINE_EQUATION_NODE_ID = "ALG-N7-V03-ECUACION-DE-LA-RECTA"
+ALG_SYSTEMS_NODE_ID = "ALG-N7-V04-SISTEMAS"
+
+_ALG_N7_SEQUENCE = [
+    (
+        ALG_CHINA_HUB_NODE_ID,
+        "level_hub_cards",
+        "pabellon_de_las_varillas",
+        "algebra.z00",
+        ALG_INEQ_PROBLEMS_NODE_ID,
+    ),
+    (
+        ALG_FUNCTION_NODE_ID,
+        "algebra_concept_guided_discovery",
+        "funcion",
+        "algebra.n10.v01",
+        ALG_CHINA_HUB_NODE_ID,
+    ),
+    (
+        ALG_SLOPE_NODE_ID,
+        "algebra_concept_guided_discovery",
+        "pendiente",
+        "algebra.n10.v02",
+        ALG_FUNCTION_NODE_ID,
+    ),
+    (
+        ALG_LINE_EQUATION_NODE_ID,
+        "algebra_concept_guided_discovery",
+        "ecuacion_de_la_recta",
+        "algebra.n10.v03",
+        ALG_SLOPE_NODE_ID,
+    ),
+    (
+        ALG_SYSTEMS_NODE_ID,
+        "algebra_concept_guided_discovery",
+        "sistemas_de_ecuaciones",
+        "algebra.n10.v04",
+        ALG_LINE_EQUATION_NODE_ID,
+    ),
+]
+
+ALG_N7_NODE_IDS = [_row[0] for _row in _ALG_N7_SEQUENCE]
+
 # Los dos niveles comparten ficha y bucle: lo unico que los separa es el
 # `unlock_after` del primer nodo de N2, que apunta al ultimo de N1.
-_ALG_SEQUENCE = _ALG_N1_SEQUENCE + _ALG_N2_SEQUENCE + _ALG_N3_SEQUENCE
+_ALG_SEQUENCE = (
+    _ALG_N1_SEQUENCE
+    + _ALG_N2_SEQUENCE
+    + _ALG_N3_SEQUENCE
+    + _ALG_N4_SEQUENCE
+    + _ALG_N5_SEQUENCE
+    + _ALG_N6_SEQUENCE
+    + _ALG_N7_SEQUENCE
+)
 
 # Los dos hubs traen su contenido de su modulo; el resto lo inyecta NODE_MODULES.
 _ALG_HUB_CONTENT = {
     ALG_HUB_NODE_ID: a00_hub.CONTENT,
     ALG_BAGDAD_HUB_NODE_ID: s00_hub_bagdad.CONTENT,
+    ALG_MEXICO_HUB_NODE_ID: x00_hub_mexico.CONTENT,
+    ALG_PERU_HUB_NODE_ID: q00_hub_peru.CONTENT,
+    ALG_ISLAS_HUB_NODE_ID: w00_hub_islas.CONTENT,
+    ALG_CHINA_HUB_NODE_ID: z00_hub_china.CONTENT,
 }
 
 for _index, (_node_id, _node_type, _topic, _prefix, _unlock_after) in enumerate(_ALG_SEQUENCE):
@@ -1908,6 +2120,10 @@ _LESSONS[N4_LCM_NODE_ID]["next_node_id"] = ALG_HUB_NODE_ID
 for _hub_id, _hub_module, _hub_slug in (
     (ALG_HUB_NODE_ID, a00_hub, "papiro"),
     (ALG_BAGDAD_HUB_NODE_ID, s00_hub_bagdad, "sabiduria"),
+    (ALG_MEXICO_HUB_NODE_ID, x00_hub_mexico, "calendarios"),
+    (ALG_PERU_HUB_NODE_ID, q00_hub_peru, "quipus"),
+    (ALG_ISLAS_HUB_NODE_ID, w00_hub_islas, "canoas"),
+    (ALG_CHINA_HUB_NODE_ID, z00_hub_china, "varillas"),
 ):
     for _card in _hub_module.CARDS:
         _interaction_id = f"{_hub_id}-CARD-{_card['id']}"
@@ -2140,6 +2356,26 @@ _MAP_PRESENTATION: dict[str, tuple[str, int, str | None]] = {
     ALG_TRINOMIAL_NODE_ID: ("Álgebra · La mesa de despiece", 1, None),
     ALG_CUBES_NODE_ID: ("Álgebra · La bodega de los toneles", 1, None),
     ALG_FULL_FACTOR_NODE_ID: ("Álgebra · La sala de expedición", 1, None),
+    ALG_MEXICO_HUB_NODE_ID: ("Álgebra · La ciudad de los dos calendarios", 1, None),
+    ALG_SIMPLIFY_FACTORING_NODE_ID: ("Álgebra · El taller de los glifos", 1, None),
+    ALG_POLY_LCM_NODE_ID: ("Álgebra · La plaza de los dos calendarios", 1, None),
+    ALG_FRAC_ADD_SUB_NODE_ID: ("Álgebra · El mercado del cacao", 1, None),
+    ALG_COMPLEX_FRACTIONS_NODE_ID: ("Álgebra · La escalinata del templo", 1, None),
+    ALG_PERU_HUB_NODE_ID: ("Álgebra · La casa de los quipus", 1, None),
+    ALG_EQUATION_NODE_ID: ("Álgebra · La cuerda madre", 1, None),
+    ALG_LINEAR_EQUATION_NODE_ID: ("Álgebra · El depósito de maíz", 1, None),
+    ALG_BOTH_SIDES_NODE_ID: ("Álgebra · El puente colgante", 1, None),
+    ALG_FRACTION_EQUATION_NODE_ID: ("Álgebra · Las terrazas de cultivo", 1, None),
+    ALG_ISLAS_HUB_NODE_ID: ("Álgebra · El puerto de las canoas", 1, None),
+    ALG_INEQUALITY_NODE_ID: ("Álgebra · El muelle de las mareas", 1, None),
+    ALG_LINEAR_INEQ_NODE_ID: ("Álgebra · El astillero", 1, None),
+    ALG_DOUBLE_INEQ_NODE_ID: ("Álgebra · El paso entre arrecifes", 1, None),
+    ALG_INEQ_PROBLEMS_NODE_ID: ("Álgebra · La bodega de la canoa", 1, None),
+    ALG_CHINA_HUB_NODE_ID: ("Álgebra · El pabellón de las varillas", 1, None),
+    ALG_FUNCTION_NODE_ID: ("Álgebra · El patio del reloj de agua", 1, None),
+    ALG_SLOPE_NODE_ID: ("Álgebra · La muralla en la ladera", 1, None),
+    ALG_LINE_EQUATION_NODE_ID: ("Álgebra · La oficina de los catastros", 1, None),
+    ALG_SYSTEMS_NODE_ID: ("Álgebra · La mesa de las varillas", 1, None),
 }
 
 

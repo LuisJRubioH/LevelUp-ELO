@@ -1117,11 +1117,21 @@ def test_algebra_nodes_appear_in_the_map_blocked_until_prealgebra_is_done(
         ALG_N1_NODE_IDS,
         ALG_N2_NODE_IDS,
         ALG_N3_NODE_IDS,
+        ALG_N4_NODE_IDS,
+        ALG_N5_NODE_IDS,
+        ALG_N6_NODE_IDS,
+        ALG_N7_NODE_IDS,
     )
 
-    assert [
-        node["node_id"] for node in alg_nodes
-    ] == ALG_N1_NODE_IDS + ALG_N2_NODE_IDS + ALG_N3_NODE_IDS
+    assert [node["node_id"] for node in alg_nodes] == (
+        ALG_N1_NODE_IDS
+        + ALG_N2_NODE_IDS
+        + ALG_N3_NODE_IDS
+        + ALG_N4_NODE_IDS
+        + ALG_N5_NODE_IDS
+        + ALG_N6_NODE_IDS
+        + ALG_N7_NODE_IDS
+    )
 
     # Sin el MCM completado, todo el módulo de Álgebra está cerrado.
     assert all(node["state"] == "blocked" for node in alg_nodes)

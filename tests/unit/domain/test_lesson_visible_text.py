@@ -13,7 +13,17 @@ from collections import defaultdict
 
 import pytest
 
-from src.domain.learning.nodes import NODE_MODULES, a00_hub, s00_hub_bagdad
+from src.domain.learning.nodes import (
+    NODE_MODULES,
+    a00_hub,
+    q00_hub_peru,
+    s00_hub_bagdad,
+    w00_hub_islas,
+    x00_hub_mexico,
+    z00_hub_china,
+)
+
+_HUBS = [a00_hub, s00_hub_bagdad, x00_hub_mexico, q00_hub_peru, w00_hub_islas, z00_hub_china]
 
 
 def _name(module) -> str:
@@ -85,7 +95,7 @@ def _node_codes(text: str) -> list[str]:
     return _NODE_CODE.findall(_MATH.sub(" ", text))
 
 
-@pytest.mark.parametrize("module", [*NODE_MODULES, a00_hub, s00_hub_bagdad], ids=_name)
+@pytest.mark.parametrize("module", [*NODE_MODULES, *_HUBS], ids=_name)
 def test_qa_no_visible_text_cites_a_node_code(module):
     offenders = {path: text for path, text in _visible_texts(module.CONTENT) if _node_codes(text)}
     assert offenders == {}, (

@@ -22,7 +22,9 @@ OWN_RULES = [i for i, rule in MULTI.items() if "error_rules" in rule]
 ICEBREAKER = "PREALG-N4-C00-PUERTO-DE-LA-POLIS-ICE1"
 
 # Recorded from the code before L6 (main at e83dd55). FR-062: these two never change.
-GRADE_AND_TAG_DIGEST = "847733e39f86daecf6be6ec598c23eb4b1331d50ace4f3c9cb878b7bfaf4b07a"
+# 2026-12-22: the four new Álgebra levels (México … China) add 32 interactions; the old lines
+# alone still hash to 847733e3…, so no existing grade or tag changed.
+GRADE_AND_TAG_DIGEST = "be5c26fc27f7923dc6ae15db60bdd58043be56d7674087a8056729e93e876360"
 OWN_RULES_FEEDBACK_DIGEST = "353feee59d89296996c1c967fee48310d20bc49ee4117a158912adb61fa148f3"
 
 
@@ -56,8 +58,8 @@ def test_grade_and_tag_of_every_multiple_answer_selection_are_unchanged():
             f"{interaction_id}\t{sent}\t{graded['is_expected']}\t{graded['misconception_tag']}"
         )
 
-    assert len(MULTI) == 92
-    assert len(lines) == 5916
+    assert len(MULTI) == 124
+    assert len(lines) == 6268
     assert _digest(lines) == GRADE_AND_TAG_DIGEST
 
 
@@ -148,7 +150,7 @@ def test_a_selection_with_a_wrong_option_is_told_so():
 
     # A question with one right option cannot be answered incompletely (spec § Edge Cases).
     single = [i for i in SHOWN if len(MULTI[i]["expected"]) == 1]
-    assert len(single) == 9
+    assert len(single) == 25
     for _, _, _, sent, graded in _answers(single):
         assert graded["feedback_key"] in ("correct", HAS_WRONG), sent
 
@@ -165,7 +167,7 @@ def test_no_right_only_selection_gets_the_message_of_a_wrong_answer():
         if interaction_id in SHOWN:
             said = _text(rule["node_id"], graded["feedback_key"])
             assert said not in (_text(rule["node_id"], "default"), APPROVED[HAS_WRONG]), where
-    assert partial == 270 + sum(2 ** len(MULTI[i]["expected"]) - 2 for i in OWN_RULES)
+    assert partial == 302 + sum(2 ** len(MULTI[i]["expected"]) - 2 for i in OWN_RULES)
 
     # The other way round: a selection with a wrong option is never told «vas bien».
     for interaction_id, rule, selection, sent, graded in _answers(MULTI):
@@ -175,7 +177,7 @@ def test_no_right_only_selection_gets_the_message_of_a_wrong_answer():
 
 def test_every_key_a_multiple_answer_interaction_answers_has_a_text_in_its_node():
     """FR-060, FR-061: no key falls back to the node's default for lack of a text."""
-    assert len(SHOWN) == 84
+    assert len(SHOWN) == 116
     for interaction_id in OWN_RULES:  # the old mould: not addressable from a lesson
         assert not interaction_id.startswith(f"{MULTI[interaction_id]['node_id']}-")
     missing = set()

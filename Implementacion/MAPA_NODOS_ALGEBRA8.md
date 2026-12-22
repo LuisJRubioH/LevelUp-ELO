@@ -98,6 +98,10 @@ Un sub-espacio por nivel, vocabulario sin cruces (regla del guión maestro):
 > El imperio inca es del siglo XV, no de la Antigüedad; la ruta no va en orden cronológico (ya
 > no lo hacía: Grecia → Kemet → Bagdad). Los fondos del mapa de estas paradas están en el
 > encargo 12, lote 3.
+>
+> **Escritas el 2026-12-22** como ALG-N4 (México), ALG-N5 (Perú), ALG-N6 (islas) y ALG-N7
+> (China): hub propio y cuatro salas cada una. Las inecuaciones tienen nivel propio en vez de
+> compartirlo con las ecuaciones. Catálogo en `docs/ruta-de-aprendizaje.md` §7.
 
 Retrofuturismo: mecanismos puntuales (astrolabio, noria, prensa), nunca sci-fi.
 Regla dura heredada: ningún objeto concreto se repite más de 2 veces dentro del mismo nivel.

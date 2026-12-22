@@ -58,6 +58,26 @@ from . import (
     g03_trinomio,
     g04_cubos,
     g05_expedicion,
+    d01_simplificar_factorizando,
+    d02_mcm_polinomios,
+    d03_suma_resta,
+    d04_fracciones_complejas,
+    x00_hub_mexico,
+    q01_ecuacion_identidad,
+    q02_ecuaciones_lineales,
+    q03_ambos_lados,
+    q04_ecuaciones_fracciones,
+    q00_hub_peru,
+    i01_desigualdades_intervalos,
+    i02_inecuaciones_lineales,
+    i03_inecuaciones_dobles,
+    i04_problemas_carga,
+    w00_hub_islas,
+    v01_funcion,
+    v02_pendiente,
+    v03_ecuacion_recta,
+    v04_sistemas,
+    z00_hub_china,
 )
 
 # Orden de lectura del mapa, no de ejecución.
@@ -118,6 +138,26 @@ NODE_MODULES = [
     g03_trinomio,
     g04_cubos,
     g05_expedicion,
+    # ALG-N4 · La ciudad de los dos calendarios (México): una sala por nodo.
+    d01_simplificar_factorizando,
+    d02_mcm_polinomios,
+    d03_suma_resta,
+    d04_fracciones_complejas,
+    # ALG-N5 · La casa de los quipus (Perú): una sala por nodo.
+    q01_ecuacion_identidad,
+    q02_ecuaciones_lineales,
+    q03_ambos_lados,
+    q04_ecuaciones_fracciones,
+    # ALG-N6 · El puerto de las canoas (islas del sudeste asiático): una sala por nodo.
+    i01_desigualdades_intervalos,
+    i02_inecuaciones_lineales,
+    i03_inecuaciones_dobles,
+    i04_problemas_carga,
+    # ALG-N7 · El pabellón de las varillas (China): una sala por nodo.
+    v01_funcion,
+    v02_pendiente,
+    v03_ecuacion_recta,
+    v04_sistemas,
 ]
 
 __all__ = ["NODE_MODULES"]

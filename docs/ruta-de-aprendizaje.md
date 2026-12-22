@@ -1,4 +1,4 @@
-# La ruta de aprendizaje — 60 nodos, y cómo se añade uno más
+# La ruta de aprendizaje — 80 nodos, y cómo se añade uno más
 
 Documento operativo del contenido guiado de Oulad: qué es un nodo, cómo se
 encadenan, qué forma tiene por dentro y qué hay que tocar para crear el
@@ -16,7 +16,7 @@ Un nodo es **una pantalla de lección completa**: abre con un diagnóstico corto
 enseña un concepto, deja cometer el error típico a propósito y cierra midiendo
 si algo cambió. No es un ejercicio ni un tema — es una sesión.
 
-Los 60 nodos viven bajo un solo curso, `algebra_basica`, y se sirven por tres
+Los 80 nodos viven bajo un solo curso, `algebra_basica`, y se sirven por tres
 endpoints que **nunca tocan el motor ELO**:
 
 ```
@@ -29,7 +29,7 @@ Los tres viven en [api/routers/student.py](../api/routers/student.py). El
 contenido sale de [src/domain/learning/](../src/domain/learning/): un módulo por
 nodo en `nodes/`, y `prealgebra.py` como registro que los engancha.
 
-**Decisión cerrada (2026-08-13):** los 60 nodos van con `affects_elo: False`.
+**Decisión cerrada (2026-08-13):** los 80 nodos van con `affects_elo: False`.
 Álgebra guiada no mueve el rating; el rating se mueve practicando.
 
 ---
@@ -71,9 +71,9 @@ Estadística, cuyas escenas abren también con la imagen de KatIA de su unidad.
 
 ---
 
-## 3 · Los siete mundos
+## 3 · Los once mundos
 
-KatIA —gata cyborg, la tutora— recorre siete escenarios. El mundo es **telón de
+KatIA —gata cyborg, la tutora— recorre once escenarios. El mundo es **telón de
 fondo**: nunca decide qué se enseña ni en qué orden.
 
 | Mundo | Nodos | Escenario | Guía |
@@ -85,6 +85,10 @@ fondo**: nunca decide qué se enseña ni en qué orden.
 | **ALG-N1** · Fundamentos del álgebra | A00 + 16 salas (17) | El Papiro de las Cuatro Casas (Kemet) | Meritka · Bakenra · Tabiry · Iuty |
 | **ALG-N2** · Productos notables | S00 + P01–P04 (5) | La sala de los troqueles (Bagdad) | Rayhana |
 | **ALG-N3** · Factorización | G01–G05 (5) | El almacén de la caravana (Bagdad) | Salim |
+| **ALG-N4** · Fracciones algebraicas | X00 + D01–D04 (5) | La ciudad de los dos calendarios (México) | Itzel |
+| **ALG-N5** · Ecuaciones | Q00 + Q01–Q04 (5) | La casa de los quipus (Perú) | Kusi |
+| **ALG-N6** · Inecuaciones | W00 + I01–I04 (5) | El puerto de las canoas (islas del sudeste asiático) | Malaya |
+| **ALG-N7** · Función lineal y sistemas | Z00 + V01–V04 (5) | El pabellón de las varillas (China) | Lin |
 
 ALG-N2 y ALG-N3 **comparten el hub** `ALG-S00-CASA-DE-LA-SABIDURIA`: son la
 misma operación en dos direcciones —el taller estampa, el almacén abre lo
@@ -98,11 +102,11 @@ el «patio de los mosaicos» de Bagdad — chocaba con El Taller de Mosaicos de 
 
 ## 4 · La arquitectura de 11 bloques
 
-**52 de los 60 nodos** declaran `content["kind"] == "eleven_block_node"` y se
+**68 de los 80 nodos** declaran `content["kind"] == "eleven_block_node"` y se
 pintan con un renderer **genérico** que no conoce ningún `node_id`:
 [ElevenBlockLesson.tsx](../frontend/src/pages/Student/lessons/blocks/ElevenBlockLesson.tsx).
 
-Los 8 restantes son 5 hubs de nivel y 3 pantallas de N1 con renderer propio
+Los 12 restantes son 9 hubs de nivel y 3 pantallas de N1 con renderer propio
 (bienvenida, pregunta detonadora y cierre diagnóstico).
 
 Una sola ventana, cinco zonas por color, once bloques:
@@ -258,7 +262,7 @@ Dos tests lo sostienen: `test_no_misconception_the_engine_can_emit_is_left_witho
 
 ## 7 · Catálogo de nodos
 
-Los 5 hubs y las 3 pantallas propias de N1 se omiten; van los 52 de once bloques.
+Los 9 hubs y las 3 pantallas propias de N1 se omiten; van los 68 de once bloques.
 
 ### PREALG-N1 · Conjuntos numéricos
 
@@ -382,6 +386,57 @@ enunciados extraídos de los libros hay **cero** ítems de decisión de método,
 y es estructural: el índice del libro ya responde qué método toca, así que el
 estudiante nunca elige. Conteo en
 [MAPA_ITEMS_A_NODOS_N6_N10.md](../Implementacion/MAPA_ITEMS_A_NODOS_N6_N10.md) §5.
+
+### Después de Bagdad: México, Perú, las islas y China (2026-12-22)
+
+La ruta aprobada el 2026-12-16 (`Implementacion/MAPA_NODOS_ALGEBRA8.md` §3) sigue el viaje
+hasta China. Cada lugar tiene su hub de tarjetas (una por sala) y cuatro salas. Sin dibujos
+todavía: los hubs llevan `image: None` (el renderer muestra el hueco, no el dibujo del Puerto),
+las trampas y el rompehielos van sin `image`, y KatIA aparece con su hueco. El fondo del mapa de
+cada lugar ya existía (encargo 12, lote 3).
+
+**ALG-N4 · La ciudad de los dos calendarios (México)** · guía Itzel — fracciones algebraicas
+**con** factorización (Kemet las hizo sin factorizar polinomios)
+
+| Nodo | Sala | Error focal |
+|---|---|---|
+| `D01-SIMPLIFICAR-FACTORIZANDO` | El taller de los glifos | `olvida_la_restriccion_al_simplificar` |
+| `D02-MCM-POLINOMIOS` | La plaza de los dos calendarios | `mcm_polinomios_repite_factores_comunes` |
+| `D03-SUMA-RESTA` | El mercado del cacao | `no_distribuye_el_menos_al_restar_fracciones` |
+| `D04-FRACCIONES-COMPLEJAS` | La escalinata del templo | `simplifica_fraccion_compleja_por_pisos_cruzados` |
+
+**ALG-N5 · La casa de los quipus (Perú)** · guía Kusi — ecuaciones
+
+| Nodo | Sala | Error focal |
+|---|---|---|
+| `Q01-ECUACION-E-IDENTIDAD` | La cuerda madre | `toda_igualdad_con_letras_es_ecuacion` |
+| `Q02-ECUACIONES-LINEALES` | El depósito de maíz | `transpone_sin_invertir_la_operacion` |
+| `Q03-INCOGNITA-A-AMBOS-LADOS` | El puente colgante | `agrupa_incognitas_sin_cambiar_signo` |
+| `Q04-ECUACIONES-CON-FRACCIONES` | Las terrazas de cultivo | `acepta_solucion_que_anula_un_denominador` |
+
+**ALG-N6 · El puerto de las canoas (islas del sudeste asiático)** · guía Malaya — inecuaciones
+
+| Nodo | Sala | Error focal |
+|---|---|---|
+| `I01-DESIGUALDADES-E-INTERVALOS` | El muelle de las mareas | `lee_intervalo_abierto_como_cerrado` |
+| `I02-INECUACIONES-LINEALES` | El astillero | `no_invierte_el_sentido_al_multiplicar_por_negativo` |
+| `I03-INECUACIONES-DOBLES` | El paso entre arrecifes | `opera_solo_un_lado_de_la_doble_desigualdad` |
+| `I04-PROBLEMAS-DE-CARGA` | La bodega de la canoa | `redondea_hacia_arriba_un_maximo` |
+
+**ALG-N7 · El pabellón de las varillas (China)** · guía Lin — función lineal y sistemas; cierra
+el viaje de KatIA
+
+| Nodo | Sala | Error focal |
+|---|---|---|
+| `V01-FUNCION` | El patio del reloj de agua | `relacion_uno_a_muchos_es_funcion` |
+| `V02-PENDIENTE` | La muralla en la ladera | `pendiente_es_delta_x_sobre_delta_y` |
+| `V03-ECUACION-DE-LA-RECTA` | La oficina de los catastros | `confunde_pendiente_con_intercepto` |
+| `V04-SISTEMAS` | La mesa de las varillas | `solucion_de_una_ecuacion_resuelve_el_sistema` |
+
+> Como en Kemet, los datos históricos son ambientación: el Tzolk'in (260 días) y el Haab'
+> (365) coinciden cada 18 980 días; en algunos quipus una cuerda guarda el total de las que
+> cuelgan; el comercio en canoas con balancín entre las islas; el «exceso y defecto» y el
+> *fangcheng* de los Nueve Capítulos. No se afirman fechas ni ciudades concretas.
 
 ---
 
