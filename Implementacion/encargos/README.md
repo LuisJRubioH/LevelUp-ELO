@@ -83,3 +83,13 @@ referencia de identidad de KatIA. Los prompts viven en `Implementacion/image-pro
 |---|---|---|---|
 | 11 | [Una imagen de prueba de KatIA por mundo nuevo (10.°, 11.° y Estadística)](ENCARGO_11_imagen_de_prueba_katia_10_11.md) | **siguiente**: 3 portadas. Con ellas la dueña aprueba el vestuario y el parecido antes de las 23 de la fase 1 | `check_encargo_11.py` |
 | 12 | [Fondos nuevos para el mapa del curso (uno por unidad y uno general)](ENCARGO_12_fondos_del_mapa.md) | **después del 11**: 28 fondos (56 imágenes, oscuro y claro) en tres lotes, vistos desde arriba y con el centro tranquilo. Pedido por la dueña el 2026-12-12; uno por unidad desde el 2026-12-14 | `check_encargo_12.py` |
+
+**Desde el 2026-12-22 los encargos viven aquí** (lo pidió la dueña: no los pega más en Codex). Para
+empezar uno, ella le escribe al constructor solo la ruta, por ejemplo: «Haz el encargo
+`Implementacion/encargos/ENCARGO_21_correcciones.md` de la rama `claude/encargo-21`». El encargo dice
+en qué rama entregar y cómo correr su verificador, que está en esta misma carpeta. Los encargos 13
+a 20 se pegaron en Codex y ya están entregados y en la app.
+
+| # | Encargo | Estado | Verificador |
+|---|---|---|---|
+| 21 | [Correcciones del encargo 20: quitar la cruz roja y rehacer 8 imágenes flojas](ENCARGO_21_correcciones.md) | **siguiente**: 15 imágenes en dos partes (7 se editan, 8 se rehacen). Pedido por la dueña el 2026-12-21 | `check_encargo_21.py` |
