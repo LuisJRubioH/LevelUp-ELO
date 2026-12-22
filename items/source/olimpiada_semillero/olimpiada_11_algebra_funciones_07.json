@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Los números $x$ e $y$ cumplen $x+y=7$ y $x^2+y^2=29$. ¿Cuánto vale $|x-y|$?",
+      "options": [
+        "$3$",
+        "$9$",
+        "$\\sqrt{29}$",
+        "$10$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1300,
+      "distractores": {
+        "$9$": "Olvida sacar la raíz",
+        "$\\sqrt{29}$": "Usa solo la segunda ecuación",
+        "$10$": "Da el producto xy"
+      },
+      "solucion": "$(x-y)^2=2(x^2+y^2)-(x+y)^2=58-49=9$, así que $|x-y|=3$. Los números son $5$ y $2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Si $x+y+z=6$, $x-y+z=2$ y $x+y-z=0$, ¿cuánto vale $xyz$?",
+      "options": [
+        "$6$",
+        "$0$",
+        "$12$",
+        "$8$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1150,
+      "distractores": {
+        "$0$": "Supone que alguna variable vale 0",
+        "$12$": "Toma z igual a 6",
+        "$8$": "Supone que las tres valen 2"
+      },
+      "solucion": "Restando las dos primeras, $2y=4$ y $y=2$. Entonces $x+z=4$ y $x-z=-2$, así que $x=1$ y $z=3$. El producto es $1\\cdot2\\cdot3=6$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "¿Cuáles son las soluciones reales de $\\sqrt{x+5}=x-1$?",
+      "options": [
+        "Solo $x=4$",
+        "$x=4$ y $x=-1$",
+        "Solo $x=-1$",
+        "No tiene solución"
+      ],
+      "correct_option": "Solo $x=4$",
+      "difficulty": 1350,
+      "distractores": {
+        "$x=4$ y $x=-1$": "No revisa la solución que sale al elevar al cuadrado",
+        "Solo $x=-1$": "Descarta la solución correcta",
+        "No tiene solución": "No resuelve la ecuación cuadrática"
+      },
+      "solucion": "Elevando al cuadrado: $x+5=x^2-2x+1$, o sea $x^2-3x-4=0$, con raíces $4$ y $-1$. Con $x=-1$ el lado derecho es negativo y no puede igualar a una raíz. Solo sirve $x=4$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Las dos raíces de $x^2-7x+c=0$ se diferencian en $3$. ¿Cuánto vale $c$?",
+      "options": [
+        "$10$",
+        "$\\dfrac{49}4$",
+        "$12$",
+        "$4$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 1350,
+      "distractores": {
+        "$\\dfrac{49}4$": "Usa el caso de raíz doble",
+        "$12$": "Usa raíces 3 y 4",
+        "$4$": "Usa la diferencia como discriminante"
+      },
+      "solucion": "Si las raíces son $r$ y $s$, $(r-s)^2=(r+s)^2-4rs=49-4c=9$. Entonces $c=10$, con raíces $5$ y $2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "¿Cuánto suman las raíces positivas de $x^4-5x^2+4=0$?",
+      "options": [
+        "$3$",
+        "$5$",
+        "$0$",
+        "$2$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1250,
+      "distractores": {
+        "$5$": "Suma las soluciones para x al cuadrado",
+        "$0$": "Suma todas las raíces",
+        "$2$": "Solo encuentra la raíz 2"
+      },
+      "solucion": "Con $t=x^2$: $t^2-5t+4=0$, así que $t=1$ o $t=4$. Las raíces positivas son $1$ y $2$, que suman $3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "¿Cuál es el menor valor de $x^2+y^2$ si $x+2y=5$?",
+      "options": [
+        "$5$",
+        "$\\sqrt5$",
+        "$\\dfrac{25}{4}$",
+        "$25$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\sqrt5$": "Da la distancia en vez de su cuadrado",
+        "$\\dfrac{25}{4}$": "Toma x igual a 0",
+        "$25$": "Toma y igual a 0"
+      },
+      "solucion": "$x^2+y^2$ es el cuadrado de la distancia del origen a un punto de la recta. La distancia mínima es $\\frac{|0+0-5|}{\\sqrt{1+4}}=\\sqrt5$, así que el mínimo es $5$, en $(1,2)$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "¿Cuántos enteros $n$ con $-10\\le n\\le10$ cumplen $(n-1)(n-4)(n-7)<0$?",
+      "options": [
+        "$13$",
+        "$2$",
+        "$11$",
+        "$15$"
+      ],
+      "correct_option": "$13$",
+      "difficulty": 1400,
+      "distractores": {
+        "$2$": "Solo cuenta los que están entre 4 y 7",
+        "$11$": "Olvida el tramo entre 4 y 7",
+        "$15$": "Incluye las tres raíces del producto"
+      },
+      "solucion": "El producto es negativo para $n<1$ y para $4<n<7$. En el rango, eso da $-10,\\dots,0$, que son $11$, más $5$ y $6$: $13$ enteros.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Los números positivos $a$, $b$, $c$ cumplen $abc=8$. ¿Cuál es el menor valor de $a+b+c$?",
+      "options": [
+        "$6$",
+        "$3$",
+        "$8$",
+        "$7$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1350,
+      "distractores": {
+        "$3$": "Usa la raíz cúbica de 8 una sola vez",
+        "$8$": "Supone que la suma iguala el producto",
+        "$7$": "Usa 1, 2 y 4"
+      },
+      "solucion": "Por la desigualdad entre las medias, $\\frac{a+b+c}3\\ge\\sqrt[3]{abc}=2$, así que $a+b+c\\ge6$, con igualdad para $a=b=c=2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Los números $x, y\\ge0$ cumplen $x+y=10$. ¿Cuál es el mayor valor de $x^2y$?",
+      "options": [
+        "$\\dfrac{4000}{27}$",
+        "$125$",
+        "$144$",
+        "$\\dfrac{1000}{27}$"
+      ],
+      "correct_option": "$\\dfrac{4000}{27}$",
+      "difficulty": 1550,
+      "distractores": {
+        "$125$": "Toma x igual a y igual a 5",
+        "$144$": "Usa x igual a 6",
+        "$\\dfrac{1000}{27}$": "Usa la desigualdad con tres partes iguales a 10 tercios"
+      },
+      "solucion": "Se escribe $x^2y=4\\cdot\\frac x2\\cdot\\frac x2\\cdot y$. Por la desigualdad entre las medias, $\\frac x2\\cdot\\frac x2\\cdot y\\le\\left(\\frac{x/2+x/2+y}{3}\\right)^3=\\left(\\frac{10}3\\right)^3$, con igualdad si $\\frac x2=y$, o sea $x=\\frac{20}3$. El máximo es $4\\cdot\\frac{1000}{27}=\\frac{4000}{27}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "¿Cuántos pares de enteros $(x,y)$ cumplen $|x|+|y|\\le2$?",
+      "options": [
+        "$13$",
+        "$8$",
+        "$9$",
+        "$25$"
+      ],
+      "correct_option": "$13$",
+      "difficulty": 1350,
+      "distractores": {
+        "$8$": "Solo cuenta los que cumplen con igualdad",
+        "$9$": "Cuenta el cuadrado de 3 por 3",
+        "$25$": "Cuenta el cuadrado de 5 por 5"
+      },
+      "solucion": "Con $|x|+|y|=0$ hay $1$ par, con $=1$ hay $4$ y con $=2$ hay $8$: $(\\pm2,0)$, $(0,\\pm2)$ y $(\\pm1,\\pm1)$. Total $13$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Sea $f(x)=x^2-2x$. ¿Cuántas soluciones reales distintas tiene $f(f(x))=3$?",
+      "options": [
+        "$3$",
+        "$4$",
+        "$2$",
+        "$1$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1500,
+      "distractores": {
+        "$4$": "Cuenta dos veces la raíz doble",
+        "$2$": "Solo resuelve f de x igual a 3",
+        "$1$": "Solo encuentra x igual a 3"
+      },
+      "solucion": "$f(y)=3$ da $y^2-2y-3=0$, o sea $y=3$ o $y=-1$. Luego $f(x)=3$ da $x=3$ o $x=-1$, y $f(x)=-1$ da $(x-1)^2=0$, o sea $x=1$. Hay $3$ soluciones distintas.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Una función lineal $f(x)=ax+b$ cumple $f(1)=5$ y $f(f(1))=17$. ¿Cuánto vale $f(3)$?",
+      "options": [
+        "$11$",
+        "$17$",
+        "$15$",
+        "$9$"
+      ],
+      "correct_option": "$11$",
+      "difficulty": 1250,
+      "distractores": {
+        "$17$": "Copia f de f de 1",
+        "$15$": "Supone que f es 5x",
+        "$9$": "Usa a igual a 2"
+      },
+      "solucion": "$f(1)=a+b=5$ y $f(5)=5a+b=17$. Restando, $4a=12$, así que $a=3$ y $b=2$. Entonces $f(3)=11$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "¿En cuántos puntos se cortan las gráficas de $y=\\log_2x$ y $y=x-1$?",
+      "options": [
+        "$2$",
+        "$1$",
+        "$0$",
+        "$3$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1400,
+      "distractores": {
+        "$1$": "Solo ve el punto x igual a 1",
+        "$0$": "Cree que el logaritmo siempre queda debajo",
+        "$3$": "Supone un tercer corte para x grande"
+      },
+      "solucion": "Se cortan en $x=1$ ($\\log_21=0$) y en $x=2$ ($\\log_22=1$). Entre $1$ y $2$ el logaritmo, que es cóncavo, queda por encima de la recta, y fuera de ese tramo queda por debajo, así que no hay más cortes.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "La parábola $y=x^2+bx+c$ tiene su vértice en $(2,-3)$. ¿Cuánto vale $c$?",
+      "options": [
+        "$1$",
+        "$-3$",
+        "$4$",
+        "$-7$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1150,
+      "distractores": {
+        "$-3$": "Copia la ordenada del vértice",
+        "$4$": "Toma el cuadrado de 2",
+        "$-7$": "Resta 4 en vez de sumar"
+      },
+      "solucion": "Con vértice $(2,-3)$ y coeficiente principal $1$, la parábola es $(x-2)^2-3=x^2-4x+1$. Entonces $c=1$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "¿Cuál es el dominio de $f(x)=\\dfrac{\\sqrt{x-2}}{x-5}$?",
+      "options": [
+        "$x\\ge2$ y $x\\ne5$",
+        "$x>2$ y $x\\ne5$",
+        "$x\\ge2$",
+        "$x\\ne5$"
+      ],
+      "correct_option": "$x\\ge2$ y $x\\ne5$",
+      "difficulty": 1100,
+      "distractores": {
+        "$x>2$ y $x\\ne5$": "Excluye el 2, donde la raíz vale 0",
+        "$x\\ge2$": "Olvida que el denominador no puede ser 0",
+        "$x\\ne5$": "Olvida la condición de la raíz"
+      },
+      "solucion": "La raíz pide $x-2\\ge0$, o sea $x\\ge2$, y el denominador no puede ser $0$, así que $x\\ne5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "En una progresión geométrica, $a_1=3$ y $a_4=81$. ¿Cuánto vale $a_6$?",
+      "options": [
+        "$729$",
+        "$243$",
+        "$135$",
+        "$2\\,187$"
+      ],
+      "correct_option": "$729$",
+      "difficulty": 1100,
+      "distractores": {
+        "$243$": "Da el quinto término",
+        "$135$": "Usa una progresión aritmética",
+        "$2\\,187$": "Da el séptimo término"
+      },
+      "solucion": "$a_4=a_1r^3$, así que $r^3=27$ y $r=3$. Entonces $a_6=3\\cdot3^5=729$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "¿Cuánto vale $\\dfrac1{1\\cdot3}+\\dfrac1{3\\cdot5}+\\dfrac1{5\\cdot7}+\\dots+\\dfrac1{99\\cdot101}$?",
+      "options": [
+        "$\\dfrac{50}{101}$",
+        "$\\dfrac{100}{101}$",
+        "$\\dfrac{49}{99}$",
+        "$\\dfrac12$"
+      ],
+      "correct_option": "$\\dfrac{50}{101}$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\dfrac{100}{101}$": "Olvida el factor un medio",
+        "$\\dfrac{49}{99}$": "Para en el término 97 por 99",
+        "$\\dfrac12$": "Toma el límite de la suma infinita"
+      },
+      "solucion": "Cada término es $\\frac1{(2k-1)(2k+1)}=\\frac12\\left(\\frac1{2k-1}-\\frac1{2k+1}\\right)$. Al sumar se cancelan casi todos y queda $\\frac12\\left(1-\\frac1{101}\\right)=\\frac{50}{101}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "En una progresión aritmética, $a_3+a_8=30$ y $a_5=12$. ¿Cuánto vale $a_{10}$?",
+      "options": [
+        "$42$",
+        "$18$",
+        "$36$",
+        "$30$"
+      ],
+      "correct_option": "$42$",
+      "difficulty": 1350,
+      "distractores": {
+        "$18$": "Usa una diferencia de 1",
+        "$36$": "Da el noveno término",
+        "$30$": "Copia la suma dada"
+      },
+      "solucion": "$a_3+a_8=2a_1+9d=30$ y $a_5=a_1+4d=12$, es decir, $2a_1+8d=24$. Restando, $d=6$, y $a_1=-12$. Entonces $a_{10}=-12+9\\cdot6=42$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "¿Cuántos términos de la sucesión $3, 7, 11, 15,\\dots, 399$ son múltiplos de $5$?",
+      "options": [
+        "$20$",
+        "$100$",
+        "$40$",
+        "$25$"
+      ],
+      "correct_option": "$20$",
+      "difficulty": 1400,
+      "distractores": {
+        "$100$": "Da el número de términos",
+        "$40$": "Cuenta los que terminan en 5 o en 0 dos veces",
+        "$25$": "Divide 100 entre 4"
+      },
+      "solucion": "Los términos son $4k-1$ con $k=1,\\dots,100$. Es múltiplo de $5$ cuando $4k\\equiv1\\pmod5$, o sea $k\\equiv4\\pmod5$: $k=4, 9,\\dots, 99$, que son $20$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Los números naturales se agrupan así: $(1)$, $(2,3)$, $(4,5,6)$, $(7,8,9,10)$, y así. ¿Con qué número empieza el grupo $20$?",
+      "options": [
+        "$191$",
+        "$190$",
+        "$210$",
+        "$171$"
+      ],
+      "correct_option": "$191$",
+      "difficulty": 1400,
+      "distractores": {
+        "$190$": "Da el último número del grupo 19",
+        "$210$": "Da el último número del grupo 20",
+        "$171$": "Da el primero del grupo 19"
+      },
+      "solucion": "Antes del grupo $20$ hay $1+2+\\dots+19=190$ números, así que el grupo $20$ empieza en $191$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "¿Cuánto vale $\\log_23\\cdot\\log_34\\cdot\\log_45\\cdots\\log_{63}64$?",
+      "options": [
+        "$6$",
+        "$64$",
+        "$32$",
+        "$1$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1400,
+      "distractores": {
+        "$64$": "Toma el último número del producto",
+        "$32$": "Divide 64 entre 2",
+        "$1$": "Cree que cada factor vale 1"
+      },
+      "solucion": "Con el cambio de base, cada factor es $\\frac{\\ln(k+1)}{\\ln k}$, y el producto se cancela en cadena: queda $\\frac{\\ln64}{\\ln2}=\\log_264=6$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "¿Cuál de estas expresiones es un factor de $x^4+4$?",
+      "options": [
+        "$x^2+2x+2$",
+        "$x^2+2$",
+        "$x+2$",
+        "$x^2+4$"
+      ],
+      "correct_option": "$x^2+2x+2$",
+      "difficulty": 1500,
+      "distractores": {
+        "$x^2+2$": "Cree que se factoriza como suma de cuadrados",
+        "$x+2$": "Prueba un factor lineal sin raíz real",
+        "$x^2+4$": "Saca factor común de forma incorrecta"
+      },
+      "solucion": "$x^4+4=(x^2+2)^2-4x^2=(x^2+2x+2)(x^2-2x+2)$, por diferencia de cuadrados.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "¿Cuánto vale $\\dfrac{\\sqrt5+\\sqrt3}{\\sqrt5-\\sqrt3}$?",
+      "options": [
+        "$4+\\sqrt{15}$",
+        "$8+2\\sqrt{15}$",
+        "$1$",
+        "$\\dfrac{8}{2}$"
+      ],
+      "correct_option": "$4+\\sqrt{15}$",
+      "difficulty": 1300,
+      "distractores": {
+        "$8+2\\sqrt{15}$": "Olvida dividir entre 2",
+        "$1$": "Cancela las raíces de arriba y abajo",
+        "$\\dfrac{8}{2}$": "Olvida el término cruzado"
+      },
+      "solucion": "Multiplicando arriba y abajo por $\\sqrt5+\\sqrt3$: $\\frac{5+2\\sqrt{15}+3}{5-3}=\\frac{8+2\\sqrt{15}}2=4+\\sqrt{15}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "Si $x=2+\\sqrt3$, ¿cuánto vale $x+\\dfrac1x$?",
+      "options": [
+        "$4$",
+        "$2\\sqrt3$",
+        "$2+2\\sqrt3$",
+        "$3$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1300,
+      "distractores": {
+        "$2\\sqrt3$": "Resta en vez de sumar",
+        "$2+2\\sqrt3$": "Cree que el inverso es raíz de 3",
+        "$3$": "Toma el inverso de x como 1"
+      },
+      "solucion": "$\\frac1{2+\\sqrt3}=\\frac{2-\\sqrt3}{4-3}=2-\\sqrt3$. Entonces $x+\\frac1x=4$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "¿A qué es igual $\\sqrt{7+4\\sqrt3}$?",
+      "options": [
+        "$2+\\sqrt3$",
+        "$\\sqrt7+2\\sqrt[4]3$",
+        "$1+\\sqrt3$",
+        "$3+\\sqrt3$"
+      ],
+      "correct_option": "$2+\\sqrt3$",
+      "difficulty": 1400,
+      "distractores": {
+        "$\\sqrt7+2\\sqrt[4]3$": "Saca la raíz de cada sumando",
+        "$1+\\sqrt3$": "No revisa el cuadrado",
+        "$3+\\sqrt3$": "Usa 3 al cuadrado más 3"
+      },
+      "solucion": "$(2+\\sqrt3)^2=4+4\\sqrt3+3=7+4\\sqrt3$, y $2+\\sqrt3>0$. Por eso la raíz es $2+\\sqrt3$.",
+      "fuente": "propia"
+    }
+  ]
+}

@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Cuáles son las dos últimas cifras de $1!+2!+3!+\\dots+2\\,026!$?",
+      "options": [
+        "$13$",
+        "$33$",
+        "$00$",
+        "$53$"
+      ],
+      "correct_option": "$13$",
+      "difficulty": 1450,
+      "distractores": {
+        "$33$": "Suma solo hasta 4 factorial",
+        "$00$": "Cree que todos los factoriales terminan en 00",
+        "$53$": "Olvida que 5 factorial termina en 20"
+      },
+      "solucion": "Desde $10!$ todos los factoriales terminan en $00$, porque tienen dos factores $5$ y muchos $2$. Basta sumar las dos últimas cifras de $1!$ a $9!$: $01+02+06+24+20+20+40+20+80=213$. Las dos últimas cifras son $13$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Qué residuo deja $1\\cdot2+2\\cdot3+3\\cdot4+\\dots+99\\cdot100$ al dividirlo entre $3$?",
+      "options": [
+        "$0$",
+        "$2$",
+        "$1$",
+        "No se puede saber"
+      ],
+      "correct_option": "$0$",
+      "difficulty": 1450,
+      "distractores": {
+        "$2$": "Suma solo los residuos de los primeros términos",
+        "$1$": "Cree que la suma deja el residuo de 99 por 100",
+        "No se puede saber": "Cree que hace falta sumar todo"
+      },
+      "solucion": "Se cumple $\\sum_{k=1}^{n}k(k+1)=\\frac{n(n+1)(n+2)}3$. Con $n=99$, la suma es $\\frac{99\\cdot100\\cdot101}3=33\\cdot100\\cdot101=333\\,300$, múltiplo de $3$. El residuo es $0$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Qué residuo deja $1^2+3^2+5^2+\\dots+99^2$, la suma de los cuadrados de los $50$ primeros impares, al dividirla entre $8$?",
+      "options": [
+        "$2$",
+        "$1$",
+        "$0$",
+        "$4$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1400,
+      "distractores": {
+        "$1$": "Usa el residuo de un solo cuadrado",
+        "$0$": "Cree que la suma de cuadrados impares es múltiplo de 8",
+        "$4$": "Usa 50 entre 8 con residuo mal tomado"
+      },
+      "solucion": "Todo impar al cuadrado deja residuo $1$ entre $8$: $(2k+1)^2=4k(k+1)+1$ y $k(k+1)$ es par. La suma de $50$ de ellos deja el residuo de $50$, que es $2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "Entre los números $n^2+n+1$, con $n=1, 2,\\dots, 100$, ¿cuántos son múltiplos de $7$?",
+      "options": [
+        "$29$",
+        "$14$",
+        "$15$",
+        "$100$"
+      ],
+      "correct_option": "$29$",
+      "difficulty": 1450,
+      "distractores": {
+        "$14$": "Solo cuenta los n que dejan residuo 2",
+        "$15$": "Solo cuenta los n que dejan residuo 4",
+        "$100$": "Cree que siempre es múltiplo de 7"
+      },
+      "solucion": "Probando $n\\equiv0,\\dots,6\\pmod7$, $n^2+n+1$ es múltiplo de $7$ solo si $n\\equiv2$ ($4+2+1=7$) o $n\\equiv4$ ($16+4+1=21$). Del $1$ al $100$ hay $15$ números que dejan residuo $2$ y $14$ que dejan residuo $4$: $29$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Para cuántos números primos $p$ se cumple que $p$ divide a $2^p+1$?",
+      "options": [
+        "$1$",
+        "$0$",
+        "Infinitos",
+        "$2$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1550,
+      "distractores": {
+        "$0$": "No prueba con p igual a 3",
+        "Infinitos": "Cree que pasa con todos los primos impares",
+        "$2$": "Cuenta también el 2"
+      },
+      "solucion": "Por el pequeño teorema de Fermat, $2^p$ deja residuo $2$ entre $p$, así que $2^p+1$ deja residuo $3$. Para que sea múltiplo de $p$ hace falta que $p$ divida a $3$: solo $p=3$, y en efecto $3$ divide a $9$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿Cuántos divisores positivos impares tiene $10!$?",
+      "options": [
+        "$30$",
+        "$270$",
+        "$15$",
+        "$60$"
+      ],
+      "correct_option": "$30$",
+      "difficulty": 1400,
+      "distractores": {
+        "$270$": "Cuenta todos los divisores",
+        "$15$": "Olvida el factor 7",
+        "$60$": "Cuenta también un factor 2"
+      },
+      "solucion": "$10!=2^8\\cdot3^4\\cdot5^2\\cdot7$. Un divisor impar no tiene factor $2$, así que es divisor de $3^4\\cdot5^2\\cdot7$, que tiene $5\\cdot3\\cdot2=30$ divisores.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿Cuántos números de cuatro cifras de la forma $\\overline{6a5b}$ son múltiplos de $33$?",
+      "options": [
+        "$0$",
+        "$1$",
+        "$2$",
+        "$3$"
+      ],
+      "correct_option": "$0$",
+      "difficulty": 1450,
+      "distractores": {
+        "$1$": "Solo revisa el criterio del 11",
+        "$2$": "Toma a más b igual a 11 sin revisar el 3",
+        "$3$": "Solo revisa el criterio del 3"
+      },
+      "solucion": "Para el $11$: $6-a+5-b=11-(a+b)$ debe ser múltiplo de $11$, así que $a+b=0$ o $a+b=11$. Para el $3$: $11+a+b$ debe ser múltiplo de $3$, o sea $a+b\\equiv1\\pmod3$. Ni $0$ ni $11$ cumplen, así que no hay ninguno.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "$1\\,013$ es primo. ¿Cuál es el menor entero positivo $n$ tal que $n!$ es múltiplo de $2\\,026$?",
+      "options": [
+        "$1\\,013$",
+        "$2\\,026$",
+        "$1\\,014$",
+        "$46$"
+      ],
+      "correct_option": "$1\\,013$",
+      "difficulty": 1350,
+      "distractores": {
+        "$2\\,026$": "Cree que n debe ser el mismo número",
+        "$1\\,014$": "Suma 1 por el factor 2",
+        "$46$": "Usa la raíz de 2026"
+      },
+      "solucion": "$2\\,026=2\\cdot1\\,013$. Para que $n!$ tenga el factor primo $1\\,013$, hace falta $n\\ge1\\,013$. Con $n=1\\,013$ también aparece el factor $2$, así que basta.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿Cuántos de los números $1, 2, 3,\\dots, 2\\,026$ no son múltiplos ni de $4$ ni de $6$?",
+      "options": [
+        "$1\\,351$",
+        "$1\\,183$",
+        "$1\\,519$",
+        "$675$"
+      ],
+      "correct_option": "$1\\,351$",
+      "difficulty": 1450,
+      "distractores": {
+        "$1\\,183$": "Resta los múltiplos de 4 y de 6 sin sumar los de 12",
+        "$1\\,519$": "Resta los múltiplos de 24 en lugar de los de 12",
+        "$675$": "Da los que sí son múltiplos"
+      },
+      "solucion": "Múltiplos de $4$: $506$. De $6$: $337$. De ambos, o sea de $12$: $168$. Los que son de alguno son $506+337-168=675$, y quedan $2\\,026-675=1\\,351$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Cuál es el mayor primo $p$ tal que $p^2$ divide a $30!$?",
+      "options": [
+        "$13$",
+        "$29$",
+        "$17$",
+        "$11$"
+      ],
+      "correct_option": "$13$",
+      "difficulty": 1400,
+      "distractores": {
+        "$29$": "Olvida que hace falta el primo dos veces",
+        "$17$": "Cuenta 17 y 34 sin revisar que 34 pasa de 30",
+        "$11$": "Olvida que 13 y 26 están en el producto"
+      },
+      "solucion": "Para que $p^2$ divida a $30!$ hacen falta dos múltiplos de $p$ hasta $30$, o sea $2p\\le30$ y $p\\le15$. El mayor primo así es $13$, con $13$ y $26$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Cuál es el menor factor primo de $2^{11}-1=2\\,047$?",
+      "options": [
+        "$23$",
+        "$2\\,047$",
+        "$7$",
+        "$89$"
+      ],
+      "correct_option": "$23$",
+      "difficulty": 1400,
+      "distractores": {
+        "$2\\,047$": "Supone que todo 2 a la p menos 1 con p primo es primo",
+        "$7$": "No prueba la división",
+        "$89$": "Da el otro factor"
+      },
+      "solucion": "$2\\,047$ es impar y no es múltiplo de $3$, $5$, $7$, $11$, $13$, $17$ ni $19$. En cambio, $2\\,047=23\\cdot89$. El menor factor primo es $23$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Cuál es el menor $n$ tal que $n!$ termina en al menos $10$ ceros?",
+      "options": [
+        "$45$",
+        "$40$",
+        "$50$",
+        "$41$"
+      ],
+      "correct_option": "$45$",
+      "difficulty": 1450,
+      "distractores": {
+        "$40$": "Cuenta solo los múltiplos de 5",
+        "$50$": "Exige dos ceros por cada múltiplo de 25 sin revisar",
+        "$41$": "No suma el cero extra del 25"
+      },
+      "solucion": "Los ceros de $n!$ son $\\lfloor n/5\\rfloor+\\lfloor n/25\\rfloor+\\dots$ Con $n=44$ son $8+1=9$, y con $n=45$ son $9+1=10$. El menor es $45$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Cuál es el menor entero positivo de la forma $2^a3^b$ que tiene exactamente $12$ divisores?",
+      "options": [
+        "$72$",
+        "$96$",
+        "$108$",
+        "$60$"
+      ],
+      "correct_option": "$72$",
+      "difficulty": 1350,
+      "distractores": {
+        "$96$": "Usa 2 a la 5 por 3",
+        "$108$": "Usa 2 al cuadrado por 3 al cubo",
+        "$60$": "Usa un factor 5"
+      },
+      "solucion": "Hace falta $(a+1)(b+1)=12$. Las opciones son $2^5\\cdot3=96$, $2^3\\cdot3^2=72$, $2^2\\cdot3^3=108$, $2\\cdot3^5=486$ y otras mayores. La menor es $72$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "¿Cuánto vale $\\operatorname{mcd}(2^{12}-1,\\,2^{18}-1)$?",
+      "options": [
+        "$63$",
+        "$4\\,095$",
+        "$3$",
+        "$7$"
+      ],
+      "correct_option": "$63$",
+      "difficulty": 1500,
+      "distractores": {
+        "$4\\,095$": "Da el número menor",
+        "$3$": "Busca solo factores pequeños",
+        "$7$": "Usa 2 a la 3 menos 1"
+      },
+      "solucion": "Se cumple $\\operatorname{mcd}(2^m-1,2^n-1)=2^{\\operatorname{mcd}(m,n)}-1$. Como $\\operatorname{mcd}(12,18)=6$, el resultado es $2^6-1=63$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "¿Para cuántos enteros $n$ del $1$ al $60$ se cumple $\\operatorname{mcd}(n,n+6)=3$?",
+      "options": [
+        "$10$",
+        "$20$",
+        "$5$",
+        "$30$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 1400,
+      "distractores": {
+        "$20$": "Cuenta todos los múltiplos de 3",
+        "$5$": "Cuenta solo los múltiplos de 9",
+        "$30$": "Cuenta todos los números impares"
+      },
+      "solucion": "$\\operatorname{mcd}(n,n+6)=\\operatorname{mcd}(n,6)$. Vale $3$ cuando $n$ es múltiplo de $3$ e impar: $3, 9, 15,\\dots, 57$, que son $10$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "Dos engranajes de $24$ y $36$ dientes están acoplados y tienen marcado el punto de contacto. ¿Cuántas vueltas da el pequeño hasta que las dos marcas vuelvan a coincidir por primera vez?",
+      "options": [
+        "$3$",
+        "$2$",
+        "$72$",
+        "$12$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1250,
+      "distractores": {
+        "$2$": "Da las vueltas del grande",
+        "$72$": "Da el número de dientes que pasan",
+        "$12$": "Usa el mcd de los dientes"
+      },
+      "solucion": "Las marcas coinciden cuando pasa un número de dientes múltiplo de $24$ y de $36$, o sea $\\operatorname{mcm}(24,36)=72$. El pequeño da $72\\div24=3$ vueltas y el grande $2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "¿Cuántos pares ordenados de enteros positivos $(a,b)$ cumplen $a+b=60$ y $\\operatorname{mcd}(a,b)=12$?",
+      "options": [
+        "$4$",
+        "$2$",
+        "$5$",
+        "$6$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1350,
+      "distractores": {
+        "$2$": "Cuenta los pares sin orden",
+        "$5$": "Incluye el par 0 y 60",
+        "$6$": "Usa todos los divisores de 12"
+      },
+      "solucion": "Con $a=12x$ y $b=12y$, $x+y=5$ y $\\operatorname{mcd}(x,y)=1$. Los pares son $(1,4)$, $(2,3)$, $(3,2)$ y $(4,1)$: $4$ pares.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "¿Cuánto vale la suma de las cifras de $10^{25}-25$?",
+      "options": [
+        "$219$",
+        "$225$",
+        "$216$",
+        "$207$"
+      ],
+      "correct_option": "$219$",
+      "difficulty": 1450,
+      "distractores": {
+        "$225$": "Cuenta 25 nueves en el número",
+        "$216$": "Cuenta 24 nueves y olvida el 75",
+        "$207$": "Olvida las cifras 7 y 5"
+      },
+      "solucion": "$10^{25}-25=\\underbrace{99\\dots9}_{23}75$: veintitrés nueves seguidos de $75$. La suma es $23\\cdot9+7+5=219$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "¿Cuántos números de tres cifras son iguales a $11$ veces la suma de sus cifras?",
+      "options": [
+        "$1$",
+        "$0$",
+        "$2$",
+        "$9$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1450,
+      "distractores": {
+        "$0$": "No encuentra el 198",
+        "$2$": "Cuenta también un número de dos cifras",
+        "$9$": "Supone una solución por cada centena"
+      },
+      "solucion": "Si el número es $\\overline{abc}$, la condición es $100a+10b+c=11(a+b+c)$, o sea $89a=b+10c$. Como $b+10c\\le99$, $a=1$ y $b+10c=89$: $c=8$, $b=9$. Solo sirve $198$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "Se escriben todos los números del $1$ al $999$. ¿Cuántas veces se escribe la cifra $0$?",
+      "options": [
+        "$189$",
+        "$180$",
+        "$300$",
+        "$99$"
+      ],
+      "correct_option": "$189$",
+      "difficulty": 1450,
+      "distractores": {
+        "$180$": "Olvida los ceros de las decenas en las centenas redondas",
+        "$300$": "Cuenta ceros a la izquierda",
+        "$99$": "Cuenta solo las unidades"
+      },
+      "solucion": "En las unidades: los múltiplos de $10$ del $10$ al $990$, que son $99$. En las decenas: los de tres cifras con decena $0$, $9\\cdot10=90$. Total $189$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "¿Cuántos unos tiene el número $2\\,026$ escrito en base $2$?",
+      "options": [
+        "$8$",
+        "$11$",
+        "$7$",
+        "$9$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 1300,
+      "distractores": {
+        "$11$": "Da la cantidad de cifras",
+        "$7$": "Olvida la potencia 2 a la 1",
+        "$9$": "Suma un uno de más"
+      },
+      "solucion": "$2\\,026=1\\,024+512+256+128+64+32+8+2$, así que en base $2$ es $11111101010_2$, con $8$ unos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "Los enteros positivos $x<y$ cumplen $x^2+y^2=2\\,026$. ¿Cuánto vale $x+y$?",
+      "options": [
+        "$46$",
+        "$64$",
+        "$45$",
+        "$62$"
+      ],
+      "correct_option": "$46$",
+      "difficulty": 1450,
+      "distractores": {
+        "$64$": "Prueba con 39 y 25",
+        "$45$": "Da solo el número mayor",
+        "$62$": "Usa 31 y 31"
+      },
+      "solucion": "Como $2\\,026$ es par, $x$ e $y$ tienen la misma paridad, y como no es múltiplo de $4$, ambos son impares. Probando cuadrados impares, solo $1+2\\,025=1^2+45^2$ funciona. Entonces $x+y=46$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "¿Cuántos pares de enteros positivos $(x,y)$ cumplen $x+y+xy=34$?",
+      "options": [
+        "$2$",
+        "$4$",
+        "$1$",
+        "$0$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1400,
+      "distractores": {
+        "$4$": "Cuenta los factores con x o y igual a 0",
+        "$1$": "Cuenta los pares sin orden",
+        "$0$": "No suma 1 a ambos lados"
+      },
+      "solucion": "Sumando $1$: $(x+1)(y+1)=35$. Con $x, y\\ge1$, los factores deben ser $5\\cdot7$ o $7\\cdot5$: los pares $(4,6)$ y $(6,4)$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "¿Cuántos pares de enteros positivos $(x,y)$ cumplen $3^x-2^y=1$?",
+      "options": [
+        "$2$",
+        "$1$",
+        "$3$",
+        "Infinitos"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1550,
+      "distractores": {
+        "$1$": "Solo encuentra el par 1 y 1",
+        "$3$": "Cuenta también 3 a la 3 menos 2 a la 4",
+        "Infinitos": "Cree que siempre se puede ajustar"
+      },
+      "solucion": "Con $x=1$ sale $y=1$; con $x=2$ sale $y=3$. Si $x\\ge3$: con $x$ impar, $3^x-1\\equiv2\\pmod4$, así que $2^y=2$, imposible. Con $x=2m$, $(3^m-1)(3^m+1)=2^y$ son dos potencias de $2$ que se diferencian en $2$: solo $2$ y $4$, o sea $m=1$. Hay $2$ pares.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "¿Para qué entero positivo $n$ el número $n^2+2n+10$ es un cuadrado perfecto?",
+      "options": [
+        "$3$",
+        "$1$",
+        "$9$",
+        "Ninguno"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1450,
+      "distractores": {
+        "$1$": "Prueba solo con n igual a 1",
+        "$9$": "Iguala 9 a la diferencia de los factores",
+        "Ninguno": "No completa el cuadrado"
+      },
+      "solucion": "$n^2+2n+10=(n+1)^2+9$. Si es $m^2$, entonces $(m-n-1)(m+n+1)=9$. Con factores positivos y el segundo mayor, $m+n+1=9$ y $m-n-1=1$, así que $m=5$ y $n=3$. En efecto, $9+6+10=25$.",
+      "fuente": "propia"
+    }
+  ]
+}
