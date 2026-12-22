@@ -48,7 +48,7 @@ CARDS = [
     {
         "id": "Z4",
         "concept": "sistemas_de_ecuaciones",
-        "symbol": r"\begin{cases}x+y=7\\x-y=1\end{cases}",
+        "symbol": r"\begin{cases}x+y=7\\ x-y=1\end{cases}",
         "node_id": "ALG-N7-V04-SISTEMAS",
         "destination": "La mesa de las varillas",
         "teaser": "Dos condiciones a la vez, y una sola pareja de números que cumple las dos.",

@@ -166,7 +166,7 @@ CONTENT = {
         ),
     },
     "definition_title": "Sistema de dos ecuaciones con dos incógnitas",
-    "definition_katex": (r"\begin{cases}a_{1}x+b_{1}y=c_{1}\\a_{2}x+b_{2}y=c_{2}\end{cases}"),
+    "definition_katex": (r"\begin{cases}a_{1}x+b_{1}y=c_{1}\\ a_{2}x+b_{2}y=c_{2}\end{cases}"),
     "definition": (
         "Un SISTEMA de dos ecuaciones con dos incógnitas pide una pareja $(x,y)$ que cumpla "
         "LAS DOS a la vez. Se resuelve de dos maneras:\n\n"
@@ -238,7 +238,7 @@ CONTENT = {
                 "Un grupo compra algo entre todos. Si cada uno pone 8 monedas, sobran 3; si "
                 "cada uno pone 7, faltan 4. ¿Cuántas personas son y cuánto cuesta?"
             ),
-            "latex": r"\begin{cases}p=8n-3\\p=7n+4\end{cases}",
+            "latex": r"\begin{cases}p=8n-3\\ p=7n+4\end{cases}",
             "image_slot": False,
             "steps": [
                 "Con n personas y precio p: si sobran 3, p = 8n − 3; si faltan 4, p = 7n + 4.",
