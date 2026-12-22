@@ -5735,6 +5735,533 @@
         ]
     },
     {
+        "id": "OLI11-TG10-bc29af4059",
+        "content": "¿Cuál es el menor valor positivo de $x$ para el que $y=\\operatorname{sen}(6\\pi x)$ toma su valor máximo?",
+        "difficulty": 900,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "gráficas y transformaciones",
+        "options": [
+            "$\\frac{1}{6}$",
+            "$\\frac{1}{12}$",
+            "$\\frac{1}{3}$",
+            "$\\frac{1}{2}$"
+        ],
+        "correct_option": "$\\frac{1}{12}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-5b38281df9",
+        "content": "Si $\\operatorname{sen} y=\\frac{2}{7}$ y $\\tan y<0$, ¿cuánto vale $\\cos y$?",
+        "difficulty": 950,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
+        "options": [
+            "$\\frac{5}{7}$",
+            "$-\\frac{5}{7}$",
+            "$-\\frac{3\\sqrt{5}}{7}$",
+            "$\\frac{3\\sqrt{5}}{7}$"
+        ],
+        "correct_option": "$-\\frac{3\\sqrt{5}}{7}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-bdd6b429bd",
+        "content": "Si $(\\operatorname{sen}\\theta+\\cos\\theta)^2=\\frac{3}{2}$, ¿cuánto vale $\\operatorname{sen}\\theta\\cos\\theta$?",
+        "difficulty": 950,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "identidades fundamentales",
+        "options": [
+            "$0$",
+            "$\\frac{1}{4}$",
+            "$\\frac{3}{4}$",
+            "$\\frac{1}{2}$"
+        ],
+        "correct_option": "$\\frac{1}{4}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-ad0445fa34",
+        "content": "Un radián, expresado en grados, es igual a",
+        "difficulty": 750,
+        "topic": "Ángulos y su medida",
+        "subtopic": "grados y radianes",
+        "options": [
+            "$\\frac{180^\\circ}{\\pi}$",
+            "$\\frac{360^\\circ}{\\pi}$",
+            "$\\frac{90^\\circ}{\\pi}$",
+            "$\\frac{\\pi}{180}$ de grado"
+        ],
+        "correct_option": "$\\frac{180^\\circ}{\\pi}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-637e09f575",
+        "content": "¿Cuál de estas relaciones entre secante y tangente es correcta para todo $\\alpha$ donde ambas están definidas?",
+        "difficulty": 800,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "identidades fundamentales",
+        "options": [
+            "$\\sec^2\\alpha=\\tan^2\\alpha-1$",
+            "$\\tan^2\\alpha=\\sec^2\\alpha+1$",
+            "$\\sec^2\\alpha+\\tan^2\\alpha=1$",
+            "$\\tan^2\\alpha=\\sec^2\\alpha-1$"
+        ],
+        "correct_option": "$\\tan^2\\alpha=\\sec^2\\alpha-1$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-de232b2854",
+        "content": "Un lote triangular tiene dos lados de $6$ m y $10$ m que forman un ángulo de $30^\\circ$. ¿Cuál es su área?",
+        "difficulty": 850,
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "área de un triángulo",
+        "options": [
+            "$30\\ \\text{m}^2$",
+            "$15\\sqrt{3}\\ \\text{m}^2$",
+            "$60\\ \\text{m}^2$",
+            "$15\\ \\text{m}^2$"
+        ],
+        "correct_option": "$15\\ \\text{m}^2$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-3aa0e2bb7e",
+        "content": "En un triángulo equilátero de lado $6$ se traza una altura. Usando uno de los triángulos rectángulos que se forman, ¿cuánto vale $\\cot 60^\\circ$?",
+        "difficulty": 900,
+        "topic": "Triángulo rectángulo",
+        "subtopic": "razones trigonométricas",
+        "options": [
+            "$\\frac{\\sqrt{3}}{3}$",
+            "$\\sqrt{3}$",
+            "$\\frac{1}{2}$",
+            "$\\frac{3\\sqrt{3}}{2}$"
+        ],
+        "correct_option": "$\\frac{\\sqrt{3}}{3}$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-1f0a24aba3",
+        "content": "¿Para qué valores de $x$ en el intervalo $[0,2\\pi]$ se cumple $\\operatorname{sen}x=\\cos x$?",
+        "difficulty": 950,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "ecuaciones trigonométricas",
+        "options": [
+            "$\\frac{\\pi}{2}$ y $\\frac{3\\pi}{2}$",
+            "$\\frac{\\pi}{4}$ y $\\frac{5\\pi}{4}$",
+            "$\\frac{\\pi}{4}$ y $\\frac{3\\pi}{4}$",
+            "$\\frac{3\\pi}{4}$ y $\\frac{7\\pi}{4}$"
+        ],
+        "correct_option": "$\\frac{\\pi}{4}$ y $\\frac{5\\pi}{4}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-2e7026e2b6",
+        "content": "Si $\\cos\\left(\\frac{\\pi}{2}-\\theta\\right)=\\frac{3}{5}$ y $0<\\theta<\\frac{\\pi}{2}$, ¿cuánto vale $\\cos\\theta$?",
+        "difficulty": 950,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "reducción al primer cuadrante",
+        "options": [
+            "$\\frac{3}{5}$",
+            "$\\frac{4}{5}$",
+            "$\\frac{5}{3}$",
+            "$-\\frac{4}{5}$"
+        ],
+        "correct_option": "$\\frac{4}{5}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-8a632c879f",
+        "content": "Para todo $x$ con $\\cos x>0$, la expresión $\\sec x+\\cos x$ es",
+        "difficulty": 1100,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "identidades fundamentales",
+        "options": [
+            "menor que $1$",
+            "mayor o igual que $2$",
+            "menor o igual que $2$",
+            "siempre igual a $1$"
+        ],
+        "correct_option": "mayor o igual que $2$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-f07ddb4eaf",
+        "content": "Sea $f(x)=\\operatorname{sen}x+\\operatorname{sen}2x$. ¿Cuántos ceros tiene $f$ en el intervalo $[0,2\\pi]$?",
+        "difficulty": 1150,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "ecuaciones trigonométricas",
+        "options": [
+            "$3$",
+            "$5$",
+            "$6$",
+            "$4$"
+        ],
+        "correct_option": "$5$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-399dc56cfe",
+        "content": "Si $\\operatorname{sen}\\beta=-\\frac{3}{5}$ y $\\pi<\\beta<\\frac{3\\pi}{2}$, ¿cuál afirmación es verdadera?",
+        "difficulty": 1150,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "ángulo doble y medio",
+        "options": [
+            "$\\operatorname{sen}\\frac{\\beta}{2}$ es positivo",
+            "$\\operatorname{sen}2\\beta$ es negativo",
+            "$\\cos2\\beta$ es negativo",
+            "$\\cos\\frac{\\beta}{2}$ es positivo"
+        ],
+        "correct_option": "$\\operatorname{sen}\\frac{\\beta}{2}$ es positivo",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-6a4bc53030",
+        "content": "Una rampa sube $6$ m en una base horizontal de $18$ m y forma con el suelo un ángulo $\\alpha$. Se quiere que suba $9$ m con la misma base, aumentando el ángulo en $\\theta$. ¿Cuánto vale $\\tan\\theta$?",
+        "difficulty": 1150,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "suma y diferencia de ángulos",
+        "options": [
+            "$\\frac{1}{2}$",
+            "$\\frac{5}{6}$",
+            "$\\frac{1}{6}$",
+            "$\\frac{1}{7}$"
+        ],
+        "correct_option": "$\\frac{1}{7}$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-81c83a54a8",
+        "content": "Si un ángulo $\\alpha$ mide $2$ radianes, entonces",
+        "difficulty": 900,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
+        "options": [
+            "$\\operatorname{sen}\\alpha$ es negativo y $\\cos\\alpha$ es positivo",
+            "$\\operatorname{sen}\\alpha$ es positivo y $\\cos\\alpha$ es negativo",
+            "$\\operatorname{sen}\\alpha$ y $\\cos\\alpha$ son negativos",
+            "$\\operatorname{sen}\\alpha$ y $\\cos\\alpha$ son positivos"
+        ],
+        "correct_option": "$\\operatorname{sen}\\alpha$ es positivo y $\\cos\\alpha$ es negativo",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-5ee038bd72",
+        "content": "¿Cuál es el período de $y=2\\cos\\frac{x}{3}+\\operatorname{sen}2x$?",
+        "difficulty": 1100,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "gráficas y transformaciones",
+        "options": [
+            "$6\\pi$",
+            "$\\pi$",
+            "$3\\pi$",
+            "$2\\pi$"
+        ],
+        "correct_option": "$6\\pi$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-52aa71498c",
+        "content": "Sean $a$ y $b$ números con $b>0$ y $a<0$. Si $0\\le\\theta\\le2\\pi$, $\\cos\\theta=\\frac{a}{b}$ y $\\operatorname{sen}\\theta=-\\frac{\\sqrt{b^2-a^2}}{b}$, ¿dónde está $\\theta$?",
+        "difficulty": 1150,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
+        "options": [
+            "$\\frac{\\pi}{2}\\le\\theta\\le\\pi$",
+            "$0\\le\\theta\\le\\frac{\\pi}{2}$",
+            "$\\pi\\le\\theta\\le\\frac{3\\pi}{2}$",
+            "$\\frac{3\\pi}{2}\\le\\theta\\le2\\pi$"
+        ],
+        "correct_option": "$\\pi\\le\\theta\\le\\frac{3\\pi}{2}$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-fef3ed9c56",
+        "content": "Suponga que $x,y\\in\\left(-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right)$. De las afirmaciones: 1. si $\\operatorname{sen}x=\\operatorname{sen}y$ entonces $x=y$; 2. si $\\cos x=\\cos y$ entonces $x=y$; 3. si $x<y$ entonces $\\operatorname{sen}x<\\operatorname{sen}y$; 4. si $x<y$ entonces $\\cos x<\\cos y$, son verdaderas",
+        "difficulty": 1200,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "gráficas y transformaciones",
+        "options": [
+            "2 y 4",
+            "1 y 2",
+            "1 y 3",
+            "3 y 4"
+        ],
+        "correct_option": "1 y 3",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-5d2e9185f2",
+        "content": "¿Cuál igualdad se cumple para todo ángulo $\\alpha$?",
+        "difficulty": 950,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "reducción al primer cuadrante",
+        "options": [
+            "$\\cos(\\alpha+180^\\circ)=\\cos\\alpha$",
+            "$\\operatorname{sen}(\\alpha+90^\\circ)=\\cos\\alpha$",
+            "$\\cos(\\alpha+90^\\circ)=\\operatorname{sen}\\alpha$",
+            "$\\operatorname{sen}(\\alpha-90^\\circ)=\\cos\\alpha$"
+        ],
+        "correct_option": "$\\operatorname{sen}(\\alpha+90^\\circ)=\\cos\\alpha$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-e1ae5561ed",
+        "content": "Con velocidad inicial y gravedad fijas, el alcance horizontal de un balón lanzado con ángulo $\\theta$ es $D(\\theta)=\\frac{v_0^2}{g}\\operatorname{sen}2\\theta$. Como función de $\\theta$, $D$ es una función",
+        "difficulty": 850,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "modelación de fenómenos periódicos",
+        "options": [
+            "periódica",
+            "lineal",
+            "constante",
+            "cuadrática"
+        ],
+        "correct_option": "periódica",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-9575602e46",
+        "content": "El alcance de un balón lanzado con ángulo $\\theta$ es $D(\\theta)=\\frac{v_0^2}{g}\\operatorname{sen}2\\theta$. Con $0^\\circ<\\theta\\le45^\\circ$, ¿con qué ángulo el alcance es la mitad del alcance máximo?",
+        "difficulty": 1050,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "modelación de fenómenos periódicos",
+        "options": [
+            "$45^\\circ$",
+            "$15^\\circ$",
+            "$30^\\circ$",
+            "$22{,}5^\\circ$"
+        ],
+        "correct_option": "$15^\\circ$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-27c8183bd6",
+        "content": "El alcance de un balón es $D=\\frac{v_0^2}{g}\\operatorname{sen}2\\theta$, con $g=9{,}8\\ \\text{m/s}^2$. Si $\\theta=30^\\circ$ y $v_0=20$ m/s, el alcance en metros está entre",
+        "difficulty": 1000,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "modelación de fenómenos periódicos",
+        "options": [
+            "$30$ y $35$",
+            "$20$ y $25$",
+            "$40$ y $45$",
+            "$35$ y $40$"
+        ],
+        "correct_option": "$35$ y $40$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-e9f02b3ec6",
+        "content": "Si $\\alpha$ y $\\beta$ son los ángulos agudos de un triángulo rectángulo, de las afirmaciones: 1. $\\cos(\\alpha+\\beta)=0$; 2. $\\operatorname{sen}(\\alpha+\\beta)=0$; 3. $\\cot(\\alpha+\\beta)=0$; 4. $\\sec(\\alpha+\\beta)=1$, son verdaderas",
+        "difficulty": 1050,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "suma y diferencia de ángulos",
+        "options": [
+            "3 y 4",
+            "1 y 3",
+            "1 y 2",
+            "2 y 4"
+        ],
+        "correct_option": "1 y 3",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-20a1bdcca6",
+        "content": "Si $\\alpha$ es un ángulo del tercer cuadrante cuyo lado final está sobre la recta $y=3x$, entonces $\\operatorname{sen}\\alpha$, $\\cos\\alpha$ y $\\tan\\alpha$ son, respectivamente,",
+        "difficulty": 1150,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "círculo unitario y signos",
+        "options": [
+            "$-\\frac{3\\sqrt{10}}{10}$; $-\\frac{\\sqrt{10}}{10}$; $\\frac{1}{3}$",
+            "$-\\frac{\\sqrt{10}}{10}$; $-\\frac{3\\sqrt{10}}{10}$; $3$",
+            "$-\\frac{3\\sqrt{10}}{10}$; $-\\frac{\\sqrt{10}}{10}$; $3$",
+            "$\\frac{3\\sqrt{10}}{10}$; $\\frac{\\sqrt{10}}{10}$; $3$"
+        ],
+        "correct_option": "$-\\frac{3\\sqrt{10}}{10}$; $-\\frac{\\sqrt{10}}{10}$; $3$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-0a21a947af",
+        "content": "Si $a$ y $b$ son ángulos agudos con $\\operatorname{sen}a=\\frac{8}{17}$ y $\\cos b=\\frac{3}{5}$, ¿cuánto vale $\\operatorname{sen}(a+b)$?",
+        "difficulty": 1050,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "suma y diferencia de ángulos",
+        "options": [
+            "$\\frac{36}{85}$",
+            "$\\frac{13}{85}$",
+            "$\\frac{84}{85}$",
+            "$-\\frac{36}{85}$"
+        ],
+        "correct_option": "$\\frac{84}{85}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-c429a682a3",
+        "content": "Sea $h(x)=\\operatorname{sen}x+1$ si $x\\ge0$ y $h(x)=1$ si $x<0$. ¿Cuál es el conjunto de valores que toma $h$ en el intervalo $(-2\\pi,2\\pi)$?",
+        "difficulty": 1100,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "gráficas y transformaciones",
+        "options": [
+            "$[0,2]$",
+            "$\\{1\\}$",
+            "$[1,2]$",
+            "$[-1,1]$"
+        ],
+        "correct_option": "$[0,2]$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-9fca79e4fa",
+        "content": "Cuando la luz pasa del aire al agua se cumple $\\operatorname{sen}a=1{,}33\\,\\operatorname{sen}b$, donde $a$ es el ángulo de incidencia y $b$ el de refracción. Si $a=30^\\circ$, el ángulo $b$ está entre",
+        "difficulty": 1050,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "modelación de fenómenos periódicos",
+        "options": [
+            "$20^\\circ$ y $25^\\circ$",
+            "$30^\\circ$ y $35^\\circ$",
+            "$25^\\circ$ y $30^\\circ$",
+            "$15^\\circ$ y $20^\\circ$"
+        ],
+        "correct_option": "$20^\\circ$ y $25^\\circ$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-7f22648f1c",
+        "content": "Según la ley de la refracción, $\\frac{\\operatorname{sen}a}{\\operatorname{sen}b}$ es la misma constante para todo rayo que pasa entre dos medios dados ($a$: ángulo de incidencia; $b$: de refracción). Si dos rayos inciden con ángulos $a$ y $a_1$ y se refractan con $b$ y $b_1$, es correcto afirmar que",
+        "difficulty": 1100,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "modelación de fenómenos periódicos",
+        "options": [
+            "$\\operatorname{sen}a\\cdot\\operatorname{sen}a_1=\\operatorname{sen}b\\cdot\\operatorname{sen}b_1$",
+            "$\\frac{a}{a_1}=\\frac{b}{b_1}$",
+            "$\\frac{\\operatorname{sen}a}{\\operatorname{sen}a_1}=\\frac{\\operatorname{sen}b}{\\operatorname{sen}b_1}$",
+            "$\\frac{\\operatorname{sen}a}{\\cos a_1}=\\frac{\\operatorname{sen}b}{\\cos b_1}$"
+        ],
+        "correct_option": "$\\frac{\\operatorname{sen}a}{\\operatorname{sen}a_1}=\\frac{\\operatorname{sen}b}{\\operatorname{sen}b_1}$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-2642e0a030",
+        "content": "La expresión $\\frac{\\operatorname{sen}(\\alpha+\\beta)}{\\cos\\alpha\\cos\\beta}$ es igual a",
+        "difficulty": 1000,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "suma y diferencia de ángulos",
+        "options": [
+            "$\\tan\\alpha\\tan\\beta$",
+            "$1+\\tan\\alpha\\tan\\beta$",
+            "$1-\\tan\\alpha\\tan\\beta$",
+            "$\\tan\\alpha+\\tan\\beta$"
+        ],
+        "correct_option": "$\\tan\\alpha+\\tan\\beta$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-cc8b7b6f43",
+        "content": "Una población de conejos sigue ciclos de 8 años y se modela con $N(t)=600\\cos\\left(\\frac{\\pi t}{4}\\right)+2500$, con $t$ en años. Afirmaciones: (1) nunca habrá más de $3100$ conejos; (2) el menor número posible de conejos es $2000$. Se puede asegurar que",
+        "difficulty": 1000,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "modelación de fenómenos periódicos",
+        "options": [
+            "(1) es verdadera y (2) es falsa",
+            "(1) es falsa y (2) es verdadera",
+            "(1) y (2) son verdaderas",
+            "(1) y (2) son falsas"
+        ],
+        "correct_option": "(1) es verdadera y (2) es falsa",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-a8b4fcf87b",
+        "content": "En el triángulo $ABC$, $AB=7$ cm, $AC=4$ cm y el ángulo $BAC$ mide $\\frac{\\pi}{3}$ radianes. Entonces $BC$ mide entre",
+        "difficulty": 1000,
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "ley del coseno",
+        "options": [
+            "$5$ y $6$ cm",
+            "$7$ y $8$ cm",
+            "$4$ y $5$ cm",
+            "$6$ y $7$ cm"
+        ],
+        "correct_option": "$6$ y $7$ cm",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-75f4b5b181",
+        "content": "¿En cuál intervalo es creciente la función $f(t)=\\cos t$?",
+        "difficulty": 900,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "gráficas y transformaciones",
+        "options": [
+            "$(\\pi,2\\pi)$",
+            "$(0,\\pi)$",
+            "$\\left(-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right)$",
+            "$\\left(\\frac{\\pi}{2},\\frac{3\\pi}{2}\\right)$"
+        ],
+        "correct_option": "$(\\pi,2\\pi)$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
         "id": "OLI11-TG10-92c5c64c97",
         "content": "¿Cuál es la amplitud de $y=-3\\sin(2x-\\pi)+1$?",
         "difficulty": 800,

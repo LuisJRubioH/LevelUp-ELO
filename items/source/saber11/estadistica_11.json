@@ -1,0 +1,310 @@
+{
+ "items": [
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "conjuntos: unión, intersección y contenencia",
+   "content": "En un grupo de 50 estudiantes, 30 juegan fútbol, 22 juegan baloncesto y 9 juegan los dos deportes. ¿Cuántos no juegan ninguno de los dos?",
+   "options": [
+    "9",
+    "7",
+    "16",
+    "12"
+   ],
+   "correct_option": "7",
+   "difficulty": 850,
+   "competencia": "formulacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "Adaptada de un simulacro de Saber Pro, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "probabilidad",
+   "content": "Se ordenan al azar las letras A, E, M, P, R y S. ¿Cuál es la probabilidad de que la palabra que resulta empiece y termine con vocal?",
+   "options": [
+    "$\\frac{1}{30}$",
+    "$\\frac{1}{15}$",
+    "$\\frac{1}{3}$",
+    "$\\frac{2}{15}$"
+   ],
+   "correct_option": "$\\frac{1}{15}$",
+   "difficulty": 1100,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Adaptada de un simulacro de admisión UdeA, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "promedio y rango",
+   "content": "En un club, la razón entre mujeres y hombres es 3 : 2. La edad promedio de las mujeres es 15 años y la de los hombres es 20 años. ¿Cuál es la edad promedio de todo el club?",
+   "options": [
+    "17,5 años",
+    "16 años",
+    "18 años",
+    "17 años"
+   ],
+   "correct_option": "17 años",
+   "difficulty": 1000,
+   "competencia": "formulacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "Adaptada de un simulacro de admisión UdeA, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "probabilidad",
+   "content": "Se forma al azar un número de dos cifras distintas usando los dígitos 1, 2, 3, 4 y 5. ¿Cuál es la probabilidad de que el número sea par?",
+   "options": [
+    "60 %",
+    "50 %",
+    "20 %",
+    "40 %"
+   ],
+   "correct_option": "40 %",
+   "difficulty": 950,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Adaptada de un simulacro de admisión UdeA, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "combinaciones y permutaciones",
+   "content": "En una reunión hay 12 amigos y cada pareja se saluda de mano una sola vez. ¿Cuántos saludos hay en total?",
+   "options": [
+    "132",
+    "66",
+    "72",
+    "78"
+   ],
+   "correct_option": "66",
+   "difficulty": 900,
+   "competencia": "formulacion",
+   "contexto": "comunitario",
+   "generico": false,
+   "fuente": "Adaptada de un simulacro de admisión UdeA, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "probabilidad",
+   "content": "Se ordenan al azar las seis tarjetas 1, 2, 3, 4, 5 y 6 para formar un número de seis cifras. ¿Cuál es la probabilidad de que el número sea par y que su cifra de las decenas también sea par?",
+   "options": [
+    "$\\frac{1}{10}$",
+    "$\\frac{1}{2}$",
+    "$\\frac{1}{5}$",
+    "$\\frac{1}{4}$"
+   ],
+   "correct_option": "$\\frac{1}{5}$",
+   "difficulty": 1150,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Adaptada de un simulacro de admisión UdeA, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "promedio y rango",
+   "content": "La tabla muestra el área afectada por incendios forestales en seis parques durante un verano.\n\n| Parque | 1 | 2 | 3 | 4 | 5 | 6 |\n|---|---|---|---|---|---|---|\n| Hectáreas | 312 | 298 | 305 | 330 | 298 | 321 |\n\nEl rango de un conjunto de datos es la diferencia entre el mayor y el menor valor. ¿Cuál es el rango de las áreas afectadas?",
+   "options": [
+    "17 hectáreas",
+    "23 hectáreas",
+    "9 hectáreas",
+    "32 hectáreas"
+   ],
+   "correct_option": "32 hectáreas",
+   "difficulty": 800,
+   "competencia": "interpretacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "Adaptada de una prueba de razonamiento cuantitativo Saber TyT, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "promedio y rango",
+   "content": "La tabla muestra el porcentaje de reclamaciones que cuatro empresas de servicios públicos atendieron en menos de 24 horas.\n\n| Empresa | P | Q | R | S |\n|---|---|---|---|---|\n| Atendidas a tiempo | 68 % | 74 % | 81 % | 77 % |\n\n¿Cuál es el promedio de esos cuatro porcentajes?",
+   "options": [
+    "77 %",
+    "72 %",
+    "75 %",
+    "81 %"
+   ],
+   "correct_option": "75 %",
+   "difficulty": 750,
+   "competencia": "formulacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "Adaptada de una prueba de razonamiento cuantitativo Saber TyT, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "representación de datos en tablas y gráficas",
+   "content": "La tabla muestra el índice de audiencia de los programas de dos canales entre las 19:00 y las 22:00.\n\n| Hora | Canal Tres | Canal Ocho |\n|---|---|---|\n| 19:00 | 12 | 11 |\n| 20:00 | 15 | 17 |\n| 21:00 | 9 | 10 |\n\nEl canal Tres hace tres afirmaciones: I. Nuestro programa de las 20:00 es el de mayor audiencia de nuestro canal en la franja. II. De 20:00 a 21:00 tenemos más audiencia que el canal Ocho. III. Los programas de las 19:00 y de las 20:00 de ambos canales tienen más de 10 puntos de audiencia. Según la tabla, el canal Tres tiene razón",
+   "options": [
+    "en las afirmaciones II y III, pero no en la I.",
+    "en las afirmaciones I y III, pero no en la II.",
+    "únicamente en la afirmación II.",
+    "únicamente en la afirmación III."
+   ],
+   "correct_option": "en las afirmaciones I y III, pero no en la II.",
+   "difficulty": 950,
+   "competencia": "interpretacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "Adaptada de una prueba de razonamiento cuantitativo Saber TyT, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "promedio y rango",
+   "content": "La tabla muestra el índice de audiencia de los programas de dos canales entre las 19:00 y las 22:00.\n\n| Hora | Canal Tres | Canal Ocho |\n|---|---|---|\n| 19:00 | 12 | 11 |\n| 20:00 | 15 | 17 |\n| 21:00 | 9 | 10 |\n\nPara saber cuál canal tuvo más audiencia en la franja, se calculó el promedio de los índices de cada canal. ¿Cuál otra estrategia da siempre el mismo orden entre los dos canales?",
+   "options": [
+    "Comparar el rango de los índices de cada canal.",
+    "Comparar el programa con mayor índice de cada canal.",
+    "Restar de cien la suma de los índices de cada canal.",
+    "Sumar los índices de cada canal."
+   ],
+   "correct_option": "Sumar los índices de cada canal.",
+   "difficulty": 1050,
+   "competencia": "argumentacion",
+   "contexto": "comunitario",
+   "generico": true,
+   "fuente": "Adaptada de una prueba de razonamiento cuantitativo Saber TyT, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "representación de datos en tablas y gráficas",
+   "content": "Un manual de buceo indica las paradas que debe hacer un buzo al subir de 30 m de profundidad, según el tiempo que estuvo en el fondo.\n\n| Tiempo en el fondo | Paradas durante el ascenso |\n|---|---|\n| hasta 25 min | ninguna |\n| de 26 a 45 min | una: 5 min a 3 m |\n| de 46 a 70 min | dos: 4 min a 6 m y 15 min a 3 m |\n| de 71 a 90 min | tres: 2 min a 9 m, 10 min a 6 m y 25 min a 3 m |\n\nUn buzo estuvo 50 minutos a 30 m. ¿Cuántos metros debe subir antes de su primera parada?",
+   "options": [
+    "21 m",
+    "6 m",
+    "27 m",
+    "24 m"
+   ],
+   "correct_option": "24 m",
+   "difficulty": 950,
+   "competencia": "interpretacion",
+   "contexto": "personal",
+   "generico": true,
+   "fuente": "Adaptada de una prueba de razonamiento cuantitativo Saber TyT, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "conteos con principios de suma y multiplicación",
+   "content": "Con los dígitos 1, 2, 3 y 4, que se pueden repetir, ¿cuántos números de tres cifras empiezan por 3 o por 4 y terminan en 1 o en 2?",
+   "options": [
+    "8",
+    "16",
+    "64",
+    "12"
+   ],
+   "correct_option": "16",
+   "difficulty": 900,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Adaptada de un simulacro local de Matemáticas, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "promedio y rango",
+   "content": "Una fábrica de ropa recaudó 54.000.000 pesos en un año vendiendo 1.800 prendas. ¿Cuál fue el valor promedio por prenda vendida?",
+   "options": [
+    "33.000 pesos",
+    "3.000 pesos",
+    "30.000 pesos",
+    "300.000 pesos"
+   ],
+   "correct_option": "30.000 pesos",
+   "difficulty": 700,
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": true,
+   "fuente": "Adaptada de un simulacro local de Matemáticas, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "probabilidad",
+   "content": "Un dado tiene tres caras con 1, dos caras con 2 y una cara con 3. Se lanza dos veces y se suman los resultados. ¿Cuál afirmación es correcta?",
+   "options": [
+    "La suma 3 es la más probable.",
+    "Las sumas 3 y 4 son igual de probables.",
+    "La suma 4 es la más probable.",
+    "La suma 2 es la más probable."
+   ],
+   "correct_option": "La suma 3 es la más probable.",
+   "difficulty": 1200,
+   "competencia": "argumentacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Adaptada de un simulacro local de Matemáticas, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "combinaciones y permutaciones",
+   "content": "Una persona quiere comprar 3 de 6 camisetas distintas y 2 de 4 pantalones distintos. ¿De cuántas maneras puede escoger lo que compra?",
+   "options": [
+    "720",
+    "60",
+    "120",
+    "26"
+   ],
+   "correct_option": "120",
+   "difficulty": 1000,
+   "competencia": "formulacion",
+   "contexto": "personal",
+   "generico": false,
+   "fuente": "Adaptada de un simulacro local de Matemáticas, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "probabilidad",
+   "content": "En un juego, una caja es azul con probabilidad 30 % y, sin importar su color, contiene un premio con probabilidad 40 %. ¿Cuál es la probabilidad de obtener una caja azul sin premio?",
+   "options": [
+    "18 %",
+    "42 %",
+    "30 %",
+    "12 %"
+   ],
+   "correct_option": "18 %",
+   "difficulty": 950,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Adaptada de un simulacro local de Matemáticas, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Estadística",
+   "subtopic": "probabilidad",
+   "content": "Se lanzan dos dados una vez. ¿Cuál es la probabilidad de que los dos números obtenidos se diferencien en exactamente 2?",
+   "options": [
+    "$\\frac{1}{9}$",
+    "$\\frac{4}{21}$",
+    "$\\frac{8}{21}$",
+    "$\\frac{2}{9}$"
+   ],
+   "correct_option": "$\\frac{2}{9}$",
+   "difficulty": 1000,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Adaptada de ejercicios de preparación para la admisión UNAL, con datos y redacción cambiados"
+  }
+ ]
+}

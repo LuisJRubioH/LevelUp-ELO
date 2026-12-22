@@ -2452,6 +2452,1374 @@
         "image_url": "items/assets/saber11/epa11_18.webp"
     },
     {
+        "id": "S11-c478bcc3ce",
+        "content": "Una familia reparte su ingreso mensual de 2.400.000 pesos así: vivienda 35 %, alimentación 30 %, transporte 15 % y otros gastos 20 %. ¿Cuánto destina al transporte?",
+        "difficulty": 650,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "360.000 pesos",
+            "480.000 pesos",
+            "720.000 pesos",
+            "240.000 pesos"
+        ],
+        "correct_option": "360.000 pesos",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-6c02141faa",
+        "content": "Un par de tenis cuesta 80.000 pesos. En una tienda le aplican un descuento del 25 % y luego otro del 20 % sobre el precio ya rebajado. ¿Cuál es el precio final?",
+        "difficulty": 800,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "48.000 pesos",
+            "52.000 pesos",
+            "60.000 pesos",
+            "44.000 pesos"
+        ],
+        "correct_option": "48.000 pesos",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-ffd711bc3d",
+        "content": "Una persona afirma que si un precio baja un 20 % y después sube un 20 %, vuelve a su valor inicial. ¿Cómo se evalúa esa afirmación?",
+        "difficulty": 950,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "Es verdadera solo cuando el precio inicial es un número entero.",
+            "Es falsa: el precio queda un 4 % por debajo del inicial.",
+            "Es falsa: el precio queda un 4 % por encima del inicial.",
+            "Es verdadera: los dos porcentajes se compensan."
+        ],
+        "correct_option": "Es falsa: el precio queda un 4 % por debajo del inicial.",
+        "tags": [
+            "Argumentación",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-cbdef9e066",
+        "content": "Ocho obreros levantan un muro en 15 días. Si trabajan al mismo ritmo, ¿cuántos días tardan seis obreros en levantar el mismo muro?",
+        "difficulty": 800,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "20 días",
+            "18 días",
+            "11,25 días",
+            "24 días"
+        ],
+        "correct_option": "20 días",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-476aff7960",
+        "content": "¿Cuál es el término que sigue en la sucesión 3, 12, 48, 192, ...?",
+        "difficulty": 700,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "sucesiones y límites",
+        "options": [
+            "384",
+            "240",
+            "768",
+            "576"
+        ],
+        "correct_option": "768",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-66a1238814",
+        "content": "Un computador de 500.000 pesos sube de precio un 20 % y un mes después baja un 20 % respecto del nuevo precio. ¿Cuál es el precio final?",
+        "difficulty": 800,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "480.000 pesos",
+            "400.000 pesos",
+            "520.000 pesos",
+            "500.000 pesos"
+        ],
+        "correct_option": "480.000 pesos",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-5b360e5ef3",
+        "content": "Una empresa de envíos S cobra 1.200 pesos por el primer kilo y 400 pesos por cada kilo adicional. Otra empresa F cobra 800 pesos por el primer kilo y 600 pesos por cada kilo adicional. ¿Desde cuántos kilos (enteros) el envío con F es más costoso que con S?",
+        "difficulty": 1000,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "2",
+            "5",
+            "4",
+            "3"
+        ],
+        "correct_option": "4",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-625e3668ba",
+        "content": "Llenar el tanque de un carro costaba 160.000 pesos y el combustible subió un 15 %. Con el precio nuevo, ¿cuánto cuestan $\\frac{3}{4}$ de tanque?",
+        "difficulty": 900,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "184.000 pesos",
+            "141.000 pesos",
+            "120.000 pesos",
+            "138.000 pesos"
+        ],
+        "correct_option": "138.000 pesos",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-1c3cf4f4b4",
+        "content": "¿Cuántas botellas de $\\frac{3}{4}$ de litro se pueden llenar con 30 litros de jugo?",
+        "difficulty": 650,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "40",
+            "30",
+            "22",
+            "36"
+        ],
+        "correct_option": "40",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-1e1eea488e",
+        "content": "En una mezcla, por cada gramo de K se usan 3 gramos de R, y por cada gramo de R se usan 2 gramos de S. Si la mezcla de K, R y S pesa 120 g, ¿cuántos gramos son de S?",
+        "difficulty": 1000,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "12",
+            "72",
+            "36",
+            "60"
+        ],
+        "correct_option": "72",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-52ed31f18c",
+        "content": "En un concierto, el número de hombres es $\\frac{3}{4}$ del número de mujeres. ¿Aproximadamente qué porcentaje de los asistentes son hombres?",
+        "difficulty": 950,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "42,9 %",
+            "75 %",
+            "57,1 %",
+            "25 %"
+        ],
+        "correct_option": "42,9 %",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-72f08e9cd9",
+        "content": "Un semáforo peatonal repite sin pausa tres tonos: T1 dura 40 segundos, T2 dura 5 segundos y T3 dura 25 segundos, en ese orden. A las 7:00 empieza a sonar T1. ¿Qué tono suena a las 7:15?",
+        "difficulty": 1050,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "propiedades de las operaciones y notación científica",
+        "options": [
+            "T1",
+            "T2",
+            "T3",
+            "Justo el cambio de T1 a T2"
+        ],
+        "correct_option": "T3",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-19830719c1",
+        "content": "La tabla muestra el consumo eléctrico promedio mensual de algunos electrodomésticos de una casa.\n\n| Electrodoméstico | Consumo (kWh) |\n|---|---|\n| Nevera | 90 |\n| Plancha | 30 |\n| Televisor | 25 |\n| Horno microondas | 18 |\n\nUn estudiante afirma que el horno microondas consume el 20 % de lo que consume la nevera. Esta afirmación es",
+        "difficulty": 900,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "falsa, porque al restar 20 al consumo de la nevera no se obtiene el del horno.",
+            "falsa, porque al dividir entre 20 el consumo de la nevera no se obtiene el del horno.",
+            "verdadera, porque al multiplicar por 5 el consumo del horno se obtiene el de la nevera.",
+            "verdadera, porque al restar 72 al consumo de la nevera se obtiene el del horno."
+        ],
+        "correct_option": "verdadera, porque al multiplicar por 5 el consumo del horno se obtiene el de la nevera.",
+        "tags": [
+            "Argumentación",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-b8b24c0202",
+        "content": "El presupuesto del sector salud de un departamento para el año es de 3,2 billones de pesos. Si en octubre se ha ejecutado el 70 % del presupuesto, ¿cuánto dinero se ha invertido hasta ese mes?",
+        "difficulty": 850,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "0,96 billones de pesos",
+            "2,24 billones de pesos",
+            "2,5 billones de pesos",
+            "2,1 billones de pesos"
+        ],
+        "correct_option": "2,24 billones de pesos",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-72897ee539",
+        "content": "En una red de ventas, cada vendedor recibe una comisión del 5 % sobre sus propias ventas y del 3 % sobre las ventas de cada persona que él inscribió. Pedro inscribió solo a David. Este mes Pedro vendió 7.000.000 pesos y David vendió 4.000.000 pesos. ¿Cuánto recibe Pedro de comisión?",
+        "difficulty": 1000,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "470.000 pesos",
+            "880.000 pesos",
+            "350.000 pesos",
+            "550.000 pesos"
+        ],
+        "correct_option": "470.000 pesos",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-1838e422fe",
+        "content": "Un comprador pacta 400 libras de café a 2 dólares cada una. El dólar vale 1.850 pesos. Para hallar el valor de la compra en pesos hizo estos cálculos: $1.850 \\div 2 = 925$ (valor de la libra) y $925 \\times 400 = 370.000$ (valor de la compra). El resultado no es correcto porque",
+        "difficulty": 1050,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "el valor de la libra es $1.850 \\div 400$ pesos.",
+            "$925 \\times 400$ no es igual a 370.000.",
+            "el valor de la libra es $1.850 \\times 2 = 3.700$ pesos.",
+            "$1.850 \\div 2$ no es igual a 925."
+        ],
+        "correct_option": "el valor de la libra es $1.850 \\times 2 = 3.700$ pesos.",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-a7da9adbf5",
+        "content": "Una ciudad produce a diario entre 480.000 y 650.000 kg de basura, y aproximadamente el 60 % es de tipo orgánico. ¿Entre cuántos kilogramos de basura orgánica produce al día?",
+        "difficulty": 900,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "Entre 28.800 y 39.000 kg",
+            "Entre 288.000 y 390.000 kg",
+            "Entre 192.000 y 260.000 kg",
+            "Entre 768.000 y 1.040.000 kg"
+        ],
+        "correct_option": "Entre 288.000 y 390.000 kg",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-fc90dcc698",
+        "content": "Con círculos se arma una sucesión de triángulos: el paso 1 tiene 1 círculo, el paso 2 tiene 3, el paso 3 tiene 6 y el paso 4 tiene 10, y así sucesivamente. ¿A partir de qué paso el triángulo tiene más de 40 círculos?",
+        "difficulty": 950,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "sucesiones y límites",
+        "options": [
+            "10",
+            "9",
+            "7",
+            "8"
+        ],
+        "correct_option": "9",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-5be6875f70",
+        "content": "Un televisor cuesta 1.800.000 pesos y tiene un descuento del 15 %. ¿Cuál expresión NO permite calcular el precio final?",
+        "difficulty": 900,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "$1.800.000 - 1.800.000 \\times 0{,}15$",
+            "$1.800.000 \\times 0{,}85$",
+            "$1.800.000 - 0{,}15$",
+            "$1.800.000 \\times (1 - 0{,}15)$"
+        ],
+        "correct_option": "$1.800.000 - 0{,}15$",
+        "tags": [
+            "Argumentación",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-bdd2685f6f",
+        "content": "En un mapa, 12 centímetros representan 60 kilómetros. ¿Cuántos kilómetros representa cada centímetro?",
+        "difficulty": 650,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "5 km",
+            "72 km",
+            "0,2 km",
+            "12 km"
+        ],
+        "correct_option": "5 km",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-bc91be00f1",
+        "content": "Un colegio exige asistir al menos al 80 % de las clases de cada materia. La tabla muestra las clases de un estudiante en el periodo.\n\n| Materia | Clases dictadas | Clases asistidas |\n|---|---|---|\n| Matemáticas | 40 | 34 |\n| Química | 30 | 23 |\n| Inglés | 25 | 21 |\n| Física | 36 | 28 |\n\n¿Qué materias reprueba por asistencia?",
+        "difficulty": 950,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "Matemáticas y Física",
+            "Química y Física",
+            "Química, Inglés y Física",
+            "Solo Química"
+        ],
+        "correct_option": "Química y Física",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-3e12f2adb0",
+        "content": "Una finca produjo 800 bultos de papa en un año y al año siguiente produjo un total 25 % mayor. Ese segundo año, el 40 % de la producción fue de papa criolla. ¿Cuántos bultos de papa criolla produjo el segundo año?",
+        "difficulty": 900,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "360",
+            "320",
+            "400",
+            "440"
+        ],
+        "correct_option": "400",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-d26d757734",
+        "content": "Una refinería vendió en un mes tres tipos de crudo.\n\n| Tipo | Precio por barril (dólares) | Barriles vendidos |\n|---|---|---|\n| A | 60 | 100 |\n| B | 80 | 300 |\n| C | 70 | 200 |\n\nUn empleado calcula el ingreso del mes así: promedia los tres precios y multiplica el resultado por el total de barriles. ¿Es válido el procedimiento?",
+        "difficulty": 1150,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "Sí, porque el resultado da igual sin importar las cantidades vendidas.",
+            "No, porque debió sumar los precios y multiplicar por el total de barriles.",
+            "Sí, porque el promedio de los precios representa a los tres tipos de crudo.",
+            "No, porque se vendieron cantidades distintas de cada tipo: el ingreso real es 44.000 dólares y el cálculo da 42.000."
+        ],
+        "correct_option": "No, porque se vendieron cantidades distintas de cada tipo: el ingreso real es 44.000 dólares y el cálculo da 42.000.",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-fd679cdc99",
+        "content": "Una torre tiene 12 apartamentos. Los de tipo A tienen 6 ventanas y los de tipo B tienen 4. Si $x$ apartamentos son de tipo A, ¿cuántas ventanas hay en la torre?",
+        "difficulty": 900,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "$2x+48$",
+            "$10x$",
+            "$48-2x$",
+            "$6x+4$"
+        ],
+        "correct_option": "$2x+48$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-e8f34ae119",
+        "content": "Un examen tiene 40 preguntas. Cada acierto suma 4 puntos y cada respuesta incorrecta o en blanco resta 1 punto. ¿Cuántos aciertos se necesitan para obtener 100 puntos?",
+        "difficulty": 950,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "25",
+            "24",
+            "28",
+            "30"
+        ],
+        "correct_option": "28",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-b8c772acb1",
+        "content": "¿En qué puntos se cortan las gráficas de $f(x)=2x+1$ y $g(x)=x^2+1$?",
+        "difficulty": 1000,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "Solo en $(0,1)$",
+            "$(0,1)$ y $(1,3)$",
+            "$(0,1)$ y $(2,5)$",
+            "$(1,3)$ y $(2,5)$"
+        ],
+        "correct_option": "$(0,1)$ y $(2,5)$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-b9eef670a4",
+        "content": "En un juego de batalla naval, el barco está en el punto donde se cortan las rectas $y=4x-3$ y $y=2x+5$. ¿En qué punto está el barco?",
+        "difficulty": 850,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "$(2,5)$",
+            "$(4,13)$",
+            "$(4,5)$",
+            "$(13,4)$"
+        ],
+        "correct_option": "$(4,13)$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-5b557aa60e",
+        "content": "En una campaña participaron 300 donantes de sangre. El 40 % tiene sangre del grupo O, y una cuarta parte de ese grupo es O negativo. ¿Cuántos donantes tienen sangre O negativo?",
+        "difficulty": 850,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "60",
+            "75",
+            "120",
+            "30"
+        ],
+        "correct_option": "30",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-b233ebf604",
+        "content": "Un bosque de 200 hectáreas pierde cada mes el 15 % de la superficie que tenía al comenzar ese mes. ¿Qué expresión da su área, en hectáreas, después de cuatro meses?",
+        "difficulty": 1050,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "$200-4\\cdot0{,}15\\cdot200$",
+            "$200\\,(0{,}15)^4$",
+            "$200\\,(0{,}85)^4$",
+            "$200\\,(1{,}15)^4$"
+        ],
+        "correct_option": "$200\\,(0{,}85)^4$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-0ae60a3865",
+        "content": "La distancia mínima $p$ de un planeta al Sol se relaciona con el semieje mayor $a$ de su órbita y con su excentricidad $e$ mediante $p=\\frac{a(1-e)}{1+e}$. Si $a=9\\times10^8$ km y $p=3\\times10^8$ km, ¿cuál es la excentricidad de la órbita?",
+        "difficulty": 1100,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "$3$",
+            "$\\frac{1}{2}$",
+            "$\\frac{1}{3}$",
+            "$\\frac{2}{3}$"
+        ],
+        "correct_option": "$\\frac{1}{2}$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-dc7c59c50a",
+        "content": "El perímetro de un rectángulo es 120 cm y la razón entre su ancho y su largo es $\\frac{2}{3}$. ¿Cuáles son sus dimensiones?",
+        "difficulty": 900,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "24 cm y 36 cm",
+            "20 cm y 40 cm",
+            "12 cm y 18 cm",
+            "48 cm y 72 cm"
+        ],
+        "correct_option": "24 cm y 36 cm",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-c6be793bcb",
+        "content": "Al multiplicar dos números naturales mayores que 4 se obtiene 54. ¿Cuánto suman esos dos números?",
+        "difficulty": 900,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "propiedades de las operaciones y notación científica",
+        "options": [
+            "15",
+            "21",
+            "55",
+            "29"
+        ],
+        "correct_option": "15",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-5f114a6d48",
+        "content": "Los puntos $A$, $B$ y $C$ están sobre una recta, con $B$ entre $A$ y $C$. Si $AC=40$ y $3AB=5BC$, ¿cuánto mide $AB$?",
+        "difficulty": 950,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "15",
+            "25",
+            "16",
+            "24"
+        ],
+        "correct_option": "25",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-53ed674757",
+        "content": "Los lados de un rectángulo miden $x+2$ y $4x+1$. Si su perímetro es 86, ¿cuánto mide el lado mayor?",
+        "difficulty": 900,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "43",
+            "10",
+            "8",
+            "33"
+        ],
+        "correct_option": "33",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-cedbbec3d2",
+        "content": "Si $m$ es un entero impar y $n$ es un entero par, ¿qué se puede afirmar siempre de $m^2+n^2$?",
+        "difficulty": 900,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "propiedades de las operaciones y notación científica",
+        "options": [
+            "Es impar.",
+            "Es divisible entre 4.",
+            "Es un cuadrado perfecto.",
+            "Es par."
+        ],
+        "correct_option": "Es impar.",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-51c62d5dcb",
+        "content": "De la función $f(x)=|x|-3$ NO se puede decir que",
+        "difficulty": 1000,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "corta el eje $x$ en un único punto.",
+            "es simétrica respecto al eje $y$.",
+            "tiene un valor mínimo.",
+            "corta el eje $y$ en un único punto."
+        ],
+        "correct_option": "corta el eje $x$ en un único punto.",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-1cfe61b95d",
+        "content": "Un granjero tiene 1.200 metros de cerca para un terreno rectangular que limita con un río; el lado del río no se cerca. ¿Cuál es la mayor área que puede cercar?",
+        "difficulty": 1150,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "180.000 m²",
+            "120.000 m²",
+            "90.000 m²",
+            "360.000 m²"
+        ],
+        "correct_option": "180.000 m²",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-ff463ec609",
+        "content": "La sucesión 5, 13, 29, 61, ... cumple que cada término es el doble del anterior más 3. ¿Cuál fórmula da el término $c_n$ en la posición $n$ ($n=1,2,3,\\dots$)?",
+        "difficulty": 1150,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "sucesiones y límites",
+        "options": [
+            "$c_n=5\\cdot2^{n-1}$",
+            "$c_n=2^{n+2}-3$",
+            "$c_n=2^{n+3}-3$",
+            "$c_n=8\\cdot2^{n}-3$"
+        ],
+        "correct_option": "$c_n=2^{n+2}-3$",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-ce7c692e65",
+        "content": "Considere las afirmaciones: I. Si $\\log_{10}x$ es negativo, entonces $x$ es negativo. II. El cuadrado de un número real siempre es mayor que el número. III. Cualquier potencia entera positiva de un número par es par. IV. Existe un número primo que es par. Son verdaderas",
+        "difficulty": 1100,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "propiedades de las operaciones y notación científica",
+        "options": [
+            "I y IV",
+            "III y IV",
+            "II y III",
+            "I y II"
+        ],
+        "correct_option": "III y IV",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-930179fcf4",
+        "content": "De dos varillas de 252 cm y 168 cm se quieren cortar trozos todos de la misma longitud, la mayor posible, sin que sobre material. ¿Cuántos trozos se obtienen en total?",
+        "difficulty": 1000,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "propiedades de las operaciones y notación científica",
+        "options": [
+            "5",
+            "10",
+            "12",
+            "7"
+        ],
+        "correct_option": "5",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-966198fd46",
+        "content": "La diagonal de un rectángulo mide 13 cm y su perímetro mide 34 cm. Si $x$ y $y$ son las medidas de sus lados, se pueden hallar resolviendo el sistema",
+        "difficulty": 1000,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "$x+y=17$ y $x^2+y^2=169$",
+            "$x+y=17$ y $x^2+y^2=13$",
+            "$x+y=17$ y $x+y=13$",
+            "$x+y=34$ y $x^2+y^2=169$"
+        ],
+        "correct_option": "$x+y=17$ y $x^2+y^2=169$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-06428ea93e",
+        "content": "Se mezclan 2 litros de agua salada con 5 % de sal y 3 litros con 30 % de sal. ¿Qué porcentaje de sal tiene la mezcla?",
+        "difficulty": 950,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "35 %",
+            "25 %",
+            "17,5 %",
+            "20 %"
+        ],
+        "correct_option": "20 %",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-7df4270a18",
+        "content": "Se mezclan 30 ml de un líquido de densidad 0,80 g/ml con 70 ml de agua de densidad 1,00 g/ml. Si el volumen de la mezcla es 100 ml, ¿cuál es su densidad?",
+        "difficulty": 1050,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "0,90 g/ml",
+            "0,86 g/ml",
+            "1,80 g/ml",
+            "0,94 g/ml"
+        ],
+        "correct_option": "0,94 g/ml",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-6b212a189a",
+        "content": "Cada metro cuadrado de un panel solar produce $w$ vatios-hora de energía en cada hora de sol. ¿Cuántos vatios-hora producen $n$ metros cuadrados en $h$ horas?",
+        "difficulty": 800,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "$\\frac{nw}{h}$",
+            "$nh+w$",
+            "$nw+h$",
+            "$nwh$"
+        ],
+        "correct_option": "$nwh$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-320cb3ab7d",
+        "content": "Considere las afirmaciones: I. Si $x$ es un número real y $x>0$, entonces $\\frac{1}{x}>0$. II. Todo número natural es un número entero. III. La suma de dos números primos siempre es un número primo. IV. Para todo número real $x$, $\\sqrt{x^2}=x$. Son verdaderas",
+        "difficulty": 1050,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "propiedades de las operaciones y notación científica",
+        "options": [
+            "III y IV",
+            "solamente IV",
+            "solamente II",
+            "I y II"
+        ],
+        "correct_option": "I y II",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-f0007e714c",
+        "content": "Un entero positivo es perfecto si es igual a la suma de sus divisores propios (se cuenta el 1, pero no el número mismo). ¿Cuál de estos números NO es perfecto?",
+        "difficulty": 1000,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "propiedades de las operaciones y notación científica",
+        "options": [
+            "220",
+            "28",
+            "496",
+            "6"
+        ],
+        "correct_option": "220",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-fd791a9833",
+        "content": "Un profesor reparte tres ejercicios entre los estudiantes presentes: $\\frac{1}{3}$ resuelve el primero, $\\frac{1}{4}$ el segundo y los 15 restantes el tercero. Si dos alumnos del curso están ausentes, ¿cuántos alumnos tiene el curso?",
+        "difficulty": 1050,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "34",
+            "40",
+            "38",
+            "36"
+        ],
+        "correct_option": "38",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-552594ca5a",
+        "content": "Sea $f(x)=\\frac{x+3}{x}$. Considere las afirmaciones: I. $f(x)=0$ solo si $x=-3$. II. $f(2x)=2f(x)$. III. Si $f(x)=2$, entonces $x=3$. IV. $f(x+1)=f(x)+1$. Son verdaderas",
+        "difficulty": 1150,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "II y IV",
+            "II y III",
+            "I y III",
+            "I y IV"
+        ],
+        "correct_option": "I y III",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-7f5b90c00a",
+        "content": "Si $f(x)=12+x-x^2$ y $f(a)=6$, entonces $a$ es igual a",
+        "difficulty": 950,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "$-3$ o $2$",
+            "$-2$ o $-3$",
+            "$2$ o $4$",
+            "$3$ o $-2$"
+        ],
+        "correct_option": "$3$ o $-2$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-ba70265b7e",
+        "content": "Sean $f(x)=x^2-1$ y $g(x)=x^4-8x^2+16$. ¿Para qué valores de $x$ no está definida la función $\\frac{f}{g}$?",
+        "difficulty": 1050,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "$2$ y $-2$",
+            "$1$ y $-1$",
+            "$2$ y $4$",
+            "$4$ y $-4$"
+        ],
+        "correct_option": "$2$ y $-2$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-a1c93cc439",
+        "content": "Un agricultor tiene 1.200 m de alambre para cercar un campo rectangular y dividirlo en tres lotes con dos cercas paralelas al ancho. Si $x$ es el largo del campo, ¿qué expresión da el área del campo?",
+        "difficulty": 1150,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "$x(300-x)$",
+            "$x\\left(300-\\frac{x}{2}\\right)$",
+            "$x(600-x)$",
+            "$x(1200-2x)$"
+        ],
+        "correct_option": "$x\\left(300-\\frac{x}{2}\\right)$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-1dec06a8e3",
+        "content": "Si $x$ es un número real, su valor absoluto es $|x|=x$ cuando $x\\ge0$ y $|x|=-x$ cuando $x<0$. De acuerdo con esta definición, es verdadero que",
+        "difficulty": 1000,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "propiedades de las operaciones y notación científica",
+        "options": [
+            "si $x\\le2$, entonces $|x-2|=2-x$",
+            "para todo $x$ real, $|-x|=x$",
+            "si $x<0$, entonces $|x+1|=x+1$",
+            "para todo $x$ real, $|x-4|=x-4$"
+        ],
+        "correct_option": "si $x\\le2$, entonces $|x-2|=2-x$",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-f5f5df11cc",
+        "content": "Un fabricante vende cada par de zapatos a 75.000 pesos. Sus costos fijos son de 20 millones de pesos al mes y producir cada par le cuesta 25.000 pesos. ¿Cuántos pares debe vender al mes para que los ingresos igualen exactamente a los costos?",
+        "difficulty": 1050,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "267",
+            "400",
+            "1.000",
+            "800"
+        ],
+        "correct_option": "400",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-83cca8fb75",
+        "content": "La ecuación $x^2-12-m(2x-7)=0$ tiene dos raíces iguales cuando $m$ vale",
+        "difficulty": 1150,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "$-3$ o $-4$",
+            "$1$ o $12$",
+            "$3$ o $4$",
+            "$2$ o $6$"
+        ],
+        "correct_option": "$3$ o $4$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-de2b4b99b1",
+        "content": "Una función $f$ definida en los enteros positivos es aditiva si $f(x+y)=f(x)+f(y)$ para todo par $x$, $y$. Si $f$ es aditiva, de las afirmaciones: 1. $f(n)=n\\,f(1)$; 2. $f(nk)=f(n)f(k)$; 3. $f(3n)=3f(n)$; 4. $f(n^2)=2f(n)$, son verdaderas",
+        "difficulty": 1150,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "1 y 3",
+            "2 y 4",
+            "3 y 4",
+            "1 y 2"
+        ],
+        "correct_option": "1 y 3",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-78f2a601c9",
+        "content": "La gráfica de una función $f$ pasa por los puntos $(4,1)$ y $(-2,-5)$. ¿Por cuáles puntos pasa la gráfica de su función inversa $f^{-1}$?",
+        "difficulty": 950,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "$(1,4)$ y $(2,5)$",
+            "$(4,1)$ y $(-2,-5)$",
+            "$(-4,-1)$ y $(2,5)$",
+            "$(1,4)$ y $(-5,-2)$"
+        ],
+        "correct_option": "$(1,4)$ y $(-5,-2)$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-bf8bb59410",
+        "content": "Si $\\frac{1}{R}=\\frac{1}{a}+\\frac{1}{b}$, entonces $a+b$ es igual a",
+        "difficulty": 1050,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "$\\frac{R}{ab}$",
+            "$2R$",
+            "$ab$",
+            "$\\frac{ab}{R}$"
+        ],
+        "correct_option": "$\\frac{ab}{R}$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-db31a51d2d",
+        "content": "Si $x$ es un número real entre 0 y 1, al ordenar de menor a mayor los números $x$, $\\sqrt{x}$, $x^2$ y $\\frac{1}{x}$ se obtiene",
+        "difficulty": 1050,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "propiedades de las operaciones y notación científica",
+        "options": [
+            "$\\sqrt{x},\\ x,\\ x^2,\\ \\frac{1}{x}$",
+            "$x,\\ x^2,\\ \\sqrt{x},\\ \\frac{1}{x}$",
+            "$\\frac{1}{x},\\ x^2,\\ x,\\ \\sqrt{x}$",
+            "$x^2,\\ x,\\ \\sqrt{x},\\ \\frac{1}{x}$"
+        ],
+        "correct_option": "$x^2,\\ x,\\ \\sqrt{x},\\ \\frac{1}{x}$",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-e95aac808f",
+        "content": "Sean $a$ y $b$ enteros positivos, $\\operatorname{mcd}(a,b)$ su máximo común divisor y $\\operatorname{mcm}(a,b)$ su mínimo común múltiplo. ¿Cuál afirmación es verdadera?",
+        "difficulty": 1050,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "propiedades de las operaciones y notación científica",
+        "options": [
+            "Siempre $\\operatorname{mcm}(a,b)<b$.",
+            "Si $\\operatorname{mcd}(a,b)=1$, entonces $a=1$ o $b=1$.",
+            "Si $\\operatorname{mcd}(a,b)=a$, entonces $b$ es múltiplo de $a$.",
+            "Si $a\\ne b$, entonces $\\operatorname{mcd}(a,b)>\\operatorname{mcm}(a,b)$."
+        ],
+        "correct_option": "Si $\\operatorname{mcd}(a,b)=a$, entonces $b$ es múltiplo de $a$.",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-93830ff901",
+        "content": "La tabla corresponde a una función lineal.\n\n| $x$ | 1 | 3 | 7 | $b$ |\n|---|---|---|---|---|\n| $y$ | 5 | $a$ | 17 | 23 |\n\n¿Cuáles son los valores de $a$ y $b$, respectivamente?",
+        "difficulty": 950,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "9 y 10",
+            "8 y 10",
+            "11 y 10",
+            "9 y 11"
+        ],
+        "correct_option": "9 y 10",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-4872ba5438",
+        "content": "Un computador con su disco duro cuesta 3.000.000 pesos. Se sabe que $\\frac{1}{4}$ del valor del computador más $\\frac{1}{2}$ del valor del disco suman 900.000 pesos. Si $x$ es el valor del computador y $y$ el del disco, ¿cuál sistema permite hallarlos?",
+        "difficulty": 1050,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "$x+y=900.000$ y $x+2y=3.000.000$",
+            "$x+y=3.000.000$ y $2x+y=3.600.000$",
+            "$x+y=3.000.000$ y $x+2y=3.600.000$",
+            "$x+y=3.000.000$ y $x+2y=900.000$"
+        ],
+        "correct_option": "$x+y=3.000.000$ y $x+2y=3.600.000$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-a94add67b4",
+        "content": "En los números reales, la ecuación $1+\\sqrt{x+5}=x$",
+        "difficulty": 1100,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "tiene infinitas soluciones.",
+            "no tiene solución.",
+            "tiene dos soluciones.",
+            "tiene una única solución."
+        ],
+        "correct_option": "tiene una única solución.",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-63cc61e28a",
+        "content": "La recta que pasa por $A(0,6)$ y $B(3,0)$ forma con los ejes el triángulo $AOB$. Otra recta de pendiente negativa pasa por el punto $(5,0)$ y forma con los ejes un triángulo semejante a $AOB$, con el lado vertical más largo que el horizontal. ¿Cuál es su ecuación?",
+        "difficulty": 1100,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "$y=-2x+10$",
+            "$y=-\\frac{1}{2}x+\\frac{5}{2}$",
+            "$y=-x+5$",
+            "$y=-2x+5$"
+        ],
+        "correct_option": "$y=-2x+10$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-5028f03341",
+        "content": "La región $R$ está formada por los puntos con $0<x<1$ que quedan entre la parábola $y=x^2$ y la recta $y=x$. ¿Cuál punto pertenece a $R$?",
+        "difficulty": 1050,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "$\\left(\\frac{1}{2},\\frac{1}{3}\\right)$",
+            "$\\left(\\frac{1}{3},\\frac{1}{2}\\right)$",
+            "$\\left(\\frac{1}{2},\\frac{1}{5}\\right)$",
+            "$\\left(\\frac{1}{3},\\frac{1}{12}\\right)$"
+        ],
+        "correct_option": "$\\left(\\frac{1}{2},\\frac{1}{3}\\right)$",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-c788c86a9b",
+        "content": "Si $m$ y $n$ son números enteros cualesquiera, acerca del número $m(n+1)$ es correcto afirmar que",
+        "difficulty": 1050,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "propiedades de las operaciones y notación científica",
+        "options": [
+            "es par si $n$ es impar.",
+            "es impar si $m$ es impar.",
+            "es par solo si $m$ es par.",
+            "es siempre un cuadrado perfecto."
+        ],
+        "correct_option": "es par si $n$ es impar.",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-ad0ecef551",
+        "content": "Las igualdades $5-1=4$, $25-1=24$, $125-1=124$ y $625-1=624$ ilustran que, para todo entero positivo $n$, el número $5^n-1$ es divisible entre",
+        "difficulty": 1000,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "propiedades de las operaciones y notación científica",
+        "options": [
+            "3",
+            "8",
+            "4",
+            "6"
+        ],
+        "correct_option": "4",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-a20cc7d2f2",
+        "content": "La carga que soporta una columna cilíndrica varía directamente con la cuarta potencia de su diámetro e inversamente con el cuadrado de su longitud. Si el diámetro y la longitud se duplican, la carga",
+        "difficulty": 1100,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "se multiplica por 16.",
+            "no cambia.",
+            "se duplica.",
+            "se multiplica por 4."
+        ],
+        "correct_option": "se multiplica por 4.",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-f6dcbfa383",
+        "content": "Un comerciante rebaja en un 25 % el precio $x$ de un producto y después aumenta el nuevo precio en un 25 %. Si $r$ es el monto de la rebaja y $a$ el monto del aumento, entonces",
+        "difficulty": 1100,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "$a=\\frac{1}{4}r$",
+            "$a=r$",
+            "$a=\\frac{4}{3}r$",
+            "$a=\\frac{3}{4}r$"
+        ],
+        "correct_option": "$a=\\frac{3}{4}r$",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-7049f0b29a",
+        "content": "Para hacer una caja sin tapa se usa un cartón de 40 cm de largo y 25 cm de ancho: en cada esquina se recorta un cuadrado de lado $x$ y se doblan los lados hacia arriba. ¿Qué expresión da el área de la base de la caja, en cm²?",
+        "difficulty": 1000,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "$(40-2x)(25-2x)$",
+            "$(40-x)(25-x)$",
+            "$(40-2x)(25-2x)x$",
+            "$40\\cdot25-4x^2$"
+        ],
+        "correct_option": "$(40-2x)(25-2x)$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-64ce55e87d",
+        "content": "Un terreno rectangular de largo $x$ y ancho $y$ tiene 4.800 m² de área, y la suma de dos anchos y un largo es 200 m. ¿Cuáles ecuaciones permiten hallar sus dimensiones?",
+        "difficulty": 1050,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "$xy=4.800$ y $2x+2y=200$",
+            "$2xy=4.800$ y $x+y=200$",
+            "$x+y=4.800$ y $x+2y=200$",
+            "$xy=4.800$ y $x+2y=200$"
+        ],
+        "correct_option": "$xy=4.800$ y $x+2y=200$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-65b84be9be",
+        "content": "La parábola $y=x^2+ax+b$ corta el eje $x$ en $x=-1$ y $x=5$. ¿Cuáles son los valores de $a$ y $b$, respectivamente?",
+        "difficulty": 1000,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "$4$ y $-5$",
+            "$-4$ y $-5$",
+            "$4$ y $5$",
+            "$-4$ y $5$"
+        ],
+        "correct_option": "$-4$ y $-5$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-61315c92dc",
+        "content": "Todos los rectángulos de área 24 cm² cumplen que el ancho $a$ por el largo $l$ es 24. ¿Cuánto mide el ancho cuando el largo mide 8 cm?",
+        "difficulty": 800,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "16 cm",
+            "4 cm",
+            "6 cm",
+            "3 cm"
+        ],
+        "correct_option": "3 cm",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
         "id": "S11-b9d420101d",
         "content": "La gráfica muestra los kilogramos de material reciclable recogidos por un barrio durante cuatro días. ¿Cuántos kilogramos más se recogieron el jueves que el martes?",
         "difficulty": 800,
@@ -4168,6 +5536,329 @@
             "Contenido genérico"
         ],
         "image_url": "items/assets/saber11/epa11_09.webp"
+    },
+    {
+        "id": "S11-a15317b4d5",
+        "content": "En un grupo de 50 estudiantes, 30 juegan fútbol, 22 juegan baloncesto y 9 juegan los dos deportes. ¿Cuántos no juegan ninguno de los dos?",
+        "difficulty": 850,
+        "topic": "Estadística",
+        "subtopic": "conjuntos: unión, intersección y contenencia",
+        "options": [
+            "9",
+            "7",
+            "16",
+            "12"
+        ],
+        "correct_option": "7",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-89ded54ac0",
+        "content": "Se ordenan al azar las letras A, E, M, P, R y S. ¿Cuál es la probabilidad de que la palabra que resulta empiece y termine con vocal?",
+        "difficulty": 1100,
+        "topic": "Estadística",
+        "subtopic": "probabilidad",
+        "options": [
+            "$\\frac{1}{30}$",
+            "$\\frac{1}{15}$",
+            "$\\frac{1}{3}$",
+            "$\\frac{2}{15}$"
+        ],
+        "correct_option": "$\\frac{1}{15}$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-6b2018c5fd",
+        "content": "En un club, la razón entre mujeres y hombres es 3 : 2. La edad promedio de las mujeres es 15 años y la de los hombres es 20 años. ¿Cuál es la edad promedio de todo el club?",
+        "difficulty": 1000,
+        "topic": "Estadística",
+        "subtopic": "promedio y rango",
+        "options": [
+            "17,5 años",
+            "16 años",
+            "18 años",
+            "17 años"
+        ],
+        "correct_option": "17 años",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-d715a9d4a0",
+        "content": "Se forma al azar un número de dos cifras distintas usando los dígitos 1, 2, 3, 4 y 5. ¿Cuál es la probabilidad de que el número sea par?",
+        "difficulty": 950,
+        "topic": "Estadística",
+        "subtopic": "probabilidad",
+        "options": [
+            "60 %",
+            "50 %",
+            "20 %",
+            "40 %"
+        ],
+        "correct_option": "40 %",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-e8ac63ee7b",
+        "content": "En una reunión hay 12 amigos y cada pareja se saluda de mano una sola vez. ¿Cuántos saludos hay en total?",
+        "difficulty": 900,
+        "topic": "Estadística",
+        "subtopic": "combinaciones y permutaciones",
+        "options": [
+            "132",
+            "66",
+            "72",
+            "78"
+        ],
+        "correct_option": "66",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-314d732b73",
+        "content": "Se ordenan al azar las seis tarjetas 1, 2, 3, 4, 5 y 6 para formar un número de seis cifras. ¿Cuál es la probabilidad de que el número sea par y que su cifra de las decenas también sea par?",
+        "difficulty": 1150,
+        "topic": "Estadística",
+        "subtopic": "probabilidad",
+        "options": [
+            "$\\frac{1}{10}$",
+            "$\\frac{1}{2}$",
+            "$\\frac{1}{5}$",
+            "$\\frac{1}{4}$"
+        ],
+        "correct_option": "$\\frac{1}{5}$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-fc97ba012b",
+        "content": "La tabla muestra el área afectada por incendios forestales en seis parques durante un verano.\n\n| Parque | 1 | 2 | 3 | 4 | 5 | 6 |\n|---|---|---|---|---|---|---|\n| Hectáreas | 312 | 298 | 305 | 330 | 298 | 321 |\n\nEl rango de un conjunto de datos es la diferencia entre el mayor y el menor valor. ¿Cuál es el rango de las áreas afectadas?",
+        "difficulty": 800,
+        "topic": "Estadística",
+        "subtopic": "promedio y rango",
+        "options": [
+            "17 hectáreas",
+            "23 hectáreas",
+            "9 hectáreas",
+            "32 hectáreas"
+        ],
+        "correct_option": "32 hectáreas",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-f808c25009",
+        "content": "La tabla muestra el porcentaje de reclamaciones que cuatro empresas de servicios públicos atendieron en menos de 24 horas.\n\n| Empresa | P | Q | R | S |\n|---|---|---|---|---|\n| Atendidas a tiempo | 68 % | 74 % | 81 % | 77 % |\n\n¿Cuál es el promedio de esos cuatro porcentajes?",
+        "difficulty": 750,
+        "topic": "Estadística",
+        "subtopic": "promedio y rango",
+        "options": [
+            "77 %",
+            "72 %",
+            "75 %",
+            "81 %"
+        ],
+        "correct_option": "75 %",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-d7235ddf2c",
+        "content": "La tabla muestra el índice de audiencia de los programas de dos canales entre las 19:00 y las 22:00.\n\n| Hora | Canal Tres | Canal Ocho |\n|---|---|---|\n| 19:00 | 12 | 11 |\n| 20:00 | 15 | 17 |\n| 21:00 | 9 | 10 |\n\nEl canal Tres hace tres afirmaciones: I. Nuestro programa de las 20:00 es el de mayor audiencia de nuestro canal en la franja. II. De 20:00 a 21:00 tenemos más audiencia que el canal Ocho. III. Los programas de las 19:00 y de las 20:00 de ambos canales tienen más de 10 puntos de audiencia. Según la tabla, el canal Tres tiene razón",
+        "difficulty": 950,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "en las afirmaciones II y III, pero no en la I.",
+            "en las afirmaciones I y III, pero no en la II.",
+            "únicamente en la afirmación II.",
+            "únicamente en la afirmación III."
+        ],
+        "correct_option": "en las afirmaciones I y III, pero no en la II.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-947489c8f3",
+        "content": "La tabla muestra el índice de audiencia de los programas de dos canales entre las 19:00 y las 22:00.\n\n| Hora | Canal Tres | Canal Ocho |\n|---|---|---|\n| 19:00 | 12 | 11 |\n| 20:00 | 15 | 17 |\n| 21:00 | 9 | 10 |\n\nPara saber cuál canal tuvo más audiencia en la franja, se calculó el promedio de los índices de cada canal. ¿Cuál otra estrategia da siempre el mismo orden entre los dos canales?",
+        "difficulty": 1050,
+        "topic": "Estadística",
+        "subtopic": "promedio y rango",
+        "options": [
+            "Comparar el rango de los índices de cada canal.",
+            "Comparar el programa con mayor índice de cada canal.",
+            "Restar de cien la suma de los índices de cada canal.",
+            "Sumar los índices de cada canal."
+        ],
+        "correct_option": "Sumar los índices de cada canal.",
+        "tags": [
+            "Argumentación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-42f55ee966",
+        "content": "Un manual de buceo indica las paradas que debe hacer un buzo al subir de 30 m de profundidad, según el tiempo que estuvo en el fondo.\n\n| Tiempo en el fondo | Paradas durante el ascenso |\n|---|---|\n| hasta 25 min | ninguna |\n| de 26 a 45 min | una: 5 min a 3 m |\n| de 46 a 70 min | dos: 4 min a 6 m y 15 min a 3 m |\n| de 71 a 90 min | tres: 2 min a 9 m, 10 min a 6 m y 25 min a 3 m |\n\nUn buzo estuvo 50 minutos a 30 m. ¿Cuántos metros debe subir antes de su primera parada?",
+        "difficulty": 950,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "21 m",
+            "6 m",
+            "27 m",
+            "24 m"
+        ],
+        "correct_option": "24 m",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-10848d3de4",
+        "content": "Con los dígitos 1, 2, 3 y 4, que se pueden repetir, ¿cuántos números de tres cifras empiezan por 3 o por 4 y terminan en 1 o en 2?",
+        "difficulty": 900,
+        "topic": "Estadística",
+        "subtopic": "conteos con principios de suma y multiplicación",
+        "options": [
+            "8",
+            "16",
+            "64",
+            "12"
+        ],
+        "correct_option": "16",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-18d1d5e4c5",
+        "content": "Una fábrica de ropa recaudó 54.000.000 pesos en un año vendiendo 1.800 prendas. ¿Cuál fue el valor promedio por prenda vendida?",
+        "difficulty": 700,
+        "topic": "Estadística",
+        "subtopic": "promedio y rango",
+        "options": [
+            "33.000 pesos",
+            "3.000 pesos",
+            "30.000 pesos",
+            "300.000 pesos"
+        ],
+        "correct_option": "30.000 pesos",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-ea6ce69969",
+        "content": "Un dado tiene tres caras con 1, dos caras con 2 y una cara con 3. Se lanza dos veces y se suman los resultados. ¿Cuál afirmación es correcta?",
+        "difficulty": 1200,
+        "topic": "Estadística",
+        "subtopic": "probabilidad",
+        "options": [
+            "La suma 3 es la más probable.",
+            "Las sumas 3 y 4 son igual de probables.",
+            "La suma 4 es la más probable.",
+            "La suma 2 es la más probable."
+        ],
+        "correct_option": "La suma 3 es la más probable.",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-e88d3a087a",
+        "content": "Una persona quiere comprar 3 de 6 camisetas distintas y 2 de 4 pantalones distintos. ¿De cuántas maneras puede escoger lo que compra?",
+        "difficulty": 1000,
+        "topic": "Estadística",
+        "subtopic": "combinaciones y permutaciones",
+        "options": [
+            "720",
+            "60",
+            "120",
+            "26"
+        ],
+        "correct_option": "120",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-c141f9c1c8",
+        "content": "En un juego, una caja es azul con probabilidad 30 % y, sin importar su color, contiene un premio con probabilidad 40 %. ¿Cuál es la probabilidad de obtener una caja azul sin premio?",
+        "difficulty": 950,
+        "topic": "Estadística",
+        "subtopic": "probabilidad",
+        "options": [
+            "18 %",
+            "42 %",
+            "30 %",
+            "12 %"
+        ],
+        "correct_option": "18 %",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-ac9e2e4af4",
+        "content": "Se lanzan dos dados una vez. ¿Cuál es la probabilidad de que los dos números obtenidos se diferencien en exactamente 2?",
+        "difficulty": 1000,
+        "topic": "Estadística",
+        "subtopic": "probabilidad",
+        "options": [
+            "$\\frac{1}{9}$",
+            "$\\frac{4}{21}$",
+            "$\\frac{8}{21}$",
+            "$\\frac{2}{9}$"
+        ],
+        "correct_option": "$\\frac{2}{9}$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
     },
     {
         "id": "S11-83ce98257b",
@@ -5969,5 +7660,651 @@
             "Contenido genérico"
         ],
         "image_url": "items/assets/saber11/epa11_20.webp"
+    },
+    {
+        "id": "S11-4a98481c5d",
+        "content": "A la misma hora de la mañana, un árbol proyecta una sombra de 8 m y una persona de 1,5 m de estatura proyecta una sombra de 1,2 m. ¿Cuánto mide el árbol?",
+        "difficulty": 850,
+        "topic": "Geometría",
+        "subtopic": "congruencia y semejanza",
+        "options": [
+            "10 m",
+            "12 m",
+            "9,6 m",
+            "6,4 m"
+        ],
+        "correct_option": "10 m",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-b94eed6bdf",
+        "content": "Un cubo de madera de $4\\times4\\times4$ se pinta por fuera y luego se corta en 64 cubitos iguales. ¿Cuántos cubitos tienen exactamente dos caras pintadas?",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "subtopic": "sólidos y sus medidas",
+        "options": [
+            "12",
+            "8",
+            "24",
+            "48"
+        ],
+        "correct_option": "24",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-b2b268ab9d",
+        "content": "Un tanque tiene forma de prisma rectangular con base de 30 cm por 15 cm. Al sumergir por completo una pieza de metal, el nivel del agua sube 2 cm sin desbordarse. ¿Cuál es el volumen de la pieza?",
+        "difficulty": 850,
+        "topic": "Geometría",
+        "subtopic": "sólidos y sus medidas",
+        "options": [
+            "600 cm³",
+            "450 cm³",
+            "900 cm³",
+            "1.800 cm³"
+        ],
+        "correct_option": "900 cm³",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-be498bd3f4",
+        "content": "En un disco compacto, el área útil es el anillo entre el borde exterior y el orificio central, que tiene 2 cm de diámetro. Si la quinta parte del área útil es $7\\pi$ cm², ¿cuánto mide el radio exterior del disco?",
+        "difficulty": 1050,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "7 cm",
+            "8 cm",
+            "5 cm",
+            "6 cm"
+        ],
+        "correct_option": "6 cm",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-c7db231633",
+        "content": "Sean $V_1$ y $V_2$ los volúmenes de dos esferas de diámetros 1 cm y 3 cm, respectivamente. ¿Qué relación hay entre ellos?",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "subtopic": "sólidos y sus medidas",
+        "options": [
+            "$V_2=3V_1$",
+            "$V_2=27V_1$",
+            "$V_2=9V_1$",
+            "$V_2=6V_1$"
+        ],
+        "correct_option": "$V_2=27V_1$",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-42e850ee0f",
+        "content": "El punto $P(5,1)$ se refleja respecto a la recta $y=2$ y luego se traslada 3 unidades a la izquierda. ¿En qué punto queda?",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "subtopic": "transformaciones en el plano",
+        "options": [
+            "$(2,1)$",
+            "$(2,-1)$",
+            "$(8,3)$",
+            "$(2,3)$"
+        ],
+        "correct_option": "$(2,3)$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-86456fd810",
+        "content": "¿Cuál es el área de un círculo con centro en $(0,0)$ cuya circunferencia pasa por el punto $(8,6)$?",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "subtopic": "coordenadas cartesianas",
+        "options": [
+            "$20\\pi$",
+            "$64\\pi$",
+            "$196\\pi$",
+            "$100\\pi$"
+        ],
+        "correct_option": "$100\\pi$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-ddcc56f294",
+        "content": "Una baldosa tiene forma de rombo con diagonales de 10 cm y 24 cm. ¿Cuál es su perímetro?",
+        "difficulty": 950,
+        "topic": "Geometría",
+        "subtopic": "teoremas de Pitágoras y Tales",
+        "options": [
+            "52 cm",
+            "68 cm",
+            "34 cm",
+            "120 cm"
+        ],
+        "correct_option": "52 cm",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-0097c93565",
+        "content": "Un edificio de 15 m proyecta una sombra de 6 m. A la misma hora, ¿cuánto mide la sombra de un edificio de 40 m?",
+        "difficulty": 750,
+        "topic": "Geometría",
+        "subtopic": "congruencia y semejanza",
+        "options": [
+            "100 m",
+            "16 m",
+            "12 m",
+            "31 m"
+        ],
+        "correct_option": "16 m",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-e2082a1c12",
+        "content": "Un cilindro tiene volumen $V$. Si su diámetro se triplica y su altura no cambia, ¿cuál es el nuevo volumen?",
+        "difficulty": 950,
+        "topic": "Geometría",
+        "subtopic": "sólidos y sus medidas",
+        "options": [
+            "$9V$",
+            "$6V$",
+            "$3V$",
+            "$27V$"
+        ],
+        "correct_option": "$9V$",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-c23c4fd6ae",
+        "content": "En un triángulo rectángulo la hipotenusa mide 1 y el cateto opuesto al ángulo $\\alpha$ mide $u$. ¿Qué expresión representa $\\tan\\alpha$?",
+        "difficulty": 1050,
+        "topic": "Geometría",
+        "subtopic": "teoremas de Pitágoras y Tales",
+        "options": [
+            "$\\frac{\\sqrt{1-u^2}}{u}$",
+            "$\\frac{u}{1-u^2}$",
+            "$u$",
+            "$\\frac{u}{\\sqrt{1-u^2}}$"
+        ],
+        "correct_option": "$\\frac{u}{\\sqrt{1-u^2}}$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-825e31eabf",
+        "content": "De un cuadrado de lado $x$ se quita un semicírculo cuyo diámetro es uno de los lados. ¿Cuál es el perímetro de la figura que queda?",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "$3x+\\pi x$",
+            "$4x+\\frac{\\pi x}{2}$",
+            "$2x+\\frac{\\pi x}{2}$",
+            "$3x+\\frac{\\pi x}{2}$"
+        ],
+        "correct_option": "$3x+\\frac{\\pi x}{2}$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-f590e35e62",
+        "content": "Un pirata camina 6 m al norte, 5 m al occidente, 14 m al sur y 11 m al oriente. ¿A qué distancia queda del punto de partida?",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "subtopic": "teoremas de Pitágoras y Tales",
+        "options": [
+            "10 m",
+            "6 m",
+            "36 m",
+            "14 m"
+        ],
+        "correct_option": "10 m",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-748b6fca94",
+        "content": "Para saber cuánto material necesita para fabricar un cilindro cerrado de radio 3 cm y altura 10 cm, un operario calcula $\\pi\\cdot3^2\\cdot10=90\\pi$ cm². ¿Es correcto su procedimiento?",
+        "difficulty": 1050,
+        "topic": "Geometría",
+        "subtopic": "sólidos y sus medidas",
+        "options": [
+            "Sí: el material de un cilindro es $\\pi r^2 h$.",
+            "No: debió calcular solo el área lateral, $60\\pi$ cm².",
+            "No: debió calcular el área de las dos tapas, $18\\pi$ cm².",
+            "No: calculó el volumen; el material es el área total, $2\\pi\\cdot3\\cdot10+2\\pi\\cdot3^2=78\\pi$ cm²."
+        ],
+        "correct_option": "No: calculó el volumen; el material es el área total, $2\\pi\\cdot3\\cdot10+2\\pi\\cdot3^2=78\\pi$ cm².",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-7033f51a36",
+        "content": "¿Cuál es la ecuación de la circunferencia cuyo diámetro es el segmento que une los puntos $(1,-3)$ y $(5,5)$?",
+        "difficulty": 1150,
+        "topic": "Geometría",
+        "subtopic": "coordenadas cartesianas",
+        "options": [
+            "$x^2+y^2+6x+2y-10=0$",
+            "$x^2+y^2-6x-2y-10=0$",
+            "$x^2+y^2-6x-2y+10=0$",
+            "$x^2+y^2-6x-2y-20=0$"
+        ],
+        "correct_option": "$x^2+y^2-6x-2y-10=0$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-d102acb982",
+        "content": "Un triángulo rectángulo tiene sus dos catetos iguales y su hipotenusa mide $6\\sqrt{2}$. ¿Cuál es su área?",
+        "difficulty": 950,
+        "topic": "Geometría",
+        "subtopic": "teoremas de Pitágoras y Tales",
+        "options": [
+            "9",
+            "18",
+            "12",
+            "36"
+        ],
+        "correct_option": "18",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-b3cc13eb6b",
+        "content": "Los lados de un triángulo rectángulo miden 5 cm, 12 cm y 13 cm. ¿Cuánto miden los catetos de un triángulo semejante cuya hipotenusa mide 26 cm?",
+        "difficulty": 850,
+        "topic": "Geometría",
+        "subtopic": "congruencia y semejanza",
+        "options": [
+            "18 cm y 25 cm",
+            "13 cm y 24 cm",
+            "10 cm y 12 cm",
+            "10 cm y 24 cm"
+        ],
+        "correct_option": "10 cm y 24 cm",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-5a2e595437",
+        "content": "Un cono de volumen $C$, un cilindro de volumen $D$ y una esfera de volumen $E$ tienen el mismo radio $r$; el cono y el cilindro tienen altura $2r$. ¿Cuál relación es correcta?",
+        "difficulty": 1150,
+        "topic": "Geometría",
+        "subtopic": "sólidos y sus medidas",
+        "options": [
+            "$E=C+D$",
+            "$C=D+E$",
+            "$D=C+E$",
+            "$D=2E$"
+        ],
+        "correct_option": "$D=C+E$",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-f1fb283536",
+        "content": "Dos fotografías de cuerpo entero son semejantes a las personas que muestran. Si un bebé mide 50 cm y su padre mide 150 cm, y las fotos se tomaron a la misma escala, ¿cuál es la razón de semejanza entre la foto del bebé y la del padre?",
+        "difficulty": 750,
+        "topic": "Geometría",
+        "subtopic": "congruencia y semejanza",
+        "options": [
+            "1 : 2",
+            "1 : 3",
+            "3 : 1",
+            "1 : 100"
+        ],
+        "correct_option": "1 : 3",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-c9447aec09",
+        "content": "En el triángulo $ABC$, el punto $D$ está sobre $AB$ y el punto $E$ sobre $AC$, con $DE$ paralelo a $BC$. Si $AD=4$, $DB=6$ y $DE=6$, ¿cuánto mide $BC$?",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "subtopic": "teoremas de Pitágoras y Tales",
+        "options": [
+            "24",
+            "10",
+            "9",
+            "15"
+        ],
+        "correct_option": "15",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-b57451daf0",
+        "content": "El triángulo $ABC$ es rectángulo y uno de sus ángulos mide $40^\\circ$. El triángulo $DEF$ es rectángulo y uno de sus ángulos agudos mide $50^\\circ$. De las afirmaciones: I. Deben ser congruentes. II. Sus lados son proporcionales. III. Sus hipotenusas deben medir lo mismo. IV. Tienen al menos dos ángulos congruentes. Son verdaderas",
+        "difficulty": 1100,
+        "topic": "Geometría",
+        "subtopic": "congruencia y semejanza",
+        "options": [
+            "I y II",
+            "II y IV",
+            "III y IV",
+            "I y III"
+        ],
+        "correct_option": "II y IV",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-5c888d7b21",
+        "content": "El triángulo $ABC$ es rectángulo en $C$ y su altura $CD$ cae sobre la hipotenusa $AB$. Si $BD=4$ y $DA=12$, ¿cuánto mide el cateto $AC$?",
+        "difficulty": 1150,
+        "topic": "Geometría",
+        "subtopic": "teoremas de Pitágoras y Tales",
+        "options": [
+            "$16$",
+            "$12$",
+            "$8\\sqrt{3}$",
+            "$4\\sqrt{3}$"
+        ],
+        "correct_option": "$8\\sqrt{3}$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-93d2d9d3ad",
+        "content": "Un tanque cilíndrico vertical mide 8 m de altura y 6 m de diámetro. Cuando está lleno hasta la mitad, ¿cuántos metros cúbicos contiene?",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "subtopic": "sólidos y sus medidas",
+        "options": [
+            "$72\\pi$",
+            "$18\\pi$",
+            "$36\\pi$",
+            "$24\\pi$"
+        ],
+        "correct_option": "$36\\pi$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-50f3b542e0",
+        "content": "¿Cuál es la ecuación de la circunferencia con centro en $(-5,12)$ que pasa por el origen?",
+        "difficulty": 950,
+        "topic": "Geometría",
+        "subtopic": "coordenadas cartesianas",
+        "options": [
+            "$(x+5)^2+(y-12)^2=13$",
+            "$(x-5)^2+(y-12)^2=169$",
+            "$(x+5)^2+(y-12)^2=169$",
+            "$(x-5)^2+(y+12)^2=169$"
+        ],
+        "correct_option": "$(x+5)^2+(y-12)^2=169$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-7525f97a67",
+        "content": "En un triángulo isósceles, cada ángulo de la base mide $65^\\circ$ y la base mide 30. ¿Cuánto mide la altura trazada sobre la base?",
+        "difficulty": 1100,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "$15\\cot 25^\\circ$",
+            "$15\\tan 25^\\circ$",
+            "$30\\cos 65^\\circ$",
+            "$30\\operatorname{sen} 65^\\circ$"
+        ],
+        "correct_option": "$15\\cot 25^\\circ$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-988e0351ec",
+        "content": "En el plano cartesiano, la ecuación $y^2-9=0$ describe",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "subtopic": "coordenadas cartesianas",
+        "options": [
+            "dos rectas.",
+            "una circunferencia.",
+            "un punto.",
+            "una parábola."
+        ],
+        "correct_option": "dos rectas.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-e20fcbdb97",
+        "content": "Al unir los puntos medios de los lados de un cuadrado de área $A$ se forma otro cuadrado. ¿Cuál es el área del cuadrado interior?",
+        "difficulty": 950,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "$\\frac{3A}{4}$",
+            "$\\frac{A}{4}$",
+            "$\\frac{A}{2}$",
+            "$\\frac{2A}{3}$"
+        ],
+        "correct_option": "$\\frac{A}{2}$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-6447fe298a",
+        "content": "Una varilla de acero mide 100 cm de largo y su corte transversal es un hexágono regular de 2 cm de lado. Si el acero pesa 7,8 g por cm³, ¿cuánto pesa la varilla?",
+        "difficulty": 1150,
+        "topic": "Geometría",
+        "subtopic": "sólidos y sus medidas",
+        "options": [
+            "$1.560\\sqrt{3}$ g",
+            "$7.800\\sqrt{3}$ g",
+            "$4.680\\sqrt{3}$ g",
+            "$2.340\\sqrt{3}$ g"
+        ],
+        "correct_option": "$4.680\\sqrt{3}$ g",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-3d9453dcd0",
+        "content": "Si se grafican $y=3^x$ y $y=\\left(\\frac{1}{3}\\right)^x$ en los mismos ejes, la transformación que lleva una curva sobre la otra es una reflexión respecto",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "subtopic": "transformaciones en el plano",
+        "options": [
+            "al eje $y$.",
+            "al origen.",
+            "a la recta $y=x$.",
+            "al eje $x$."
+        ],
+        "correct_option": "al eje $y$.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-fd1356dd79",
+        "content": "¿Cuánto mide cada ángulo interno de un octágono regular?",
+        "difficulty": 850,
+        "topic": "Geometría",
+        "subtopic": "polígonos y pirámides",
+        "options": [
+            "$135^\\circ$",
+            "$120^\\circ$",
+            "$144^\\circ$",
+            "$108^\\circ$"
+        ],
+        "correct_option": "$135^\\circ$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-1f41795add",
+        "content": "Un hexágono regular de lado 4 cm se divide en triángulos equiláteros uniendo su centro con cada vértice. ¿Cuál es el área del hexágono?",
+        "difficulty": 1050,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "$24\\sqrt{3}$ cm²",
+            "$16\\sqrt{3}$ cm²",
+            "$96$ cm²",
+            "$48\\sqrt{3}$ cm²"
+        ],
+        "correct_option": "$24\\sqrt{3}$ cm²",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-eabd18ffdc",
+        "content": "Un octaedro regular está formado por dos pirámides de base cuadrada unidas por sus bases; todas sus caras son triángulos equiláteros. ¿Cuántas aristas tiene?",
+        "difficulty": 950,
+        "topic": "Geometría",
+        "subtopic": "polígonos y pirámides",
+        "options": [
+            "6",
+            "12",
+            "16",
+            "8"
+        ],
+        "correct_option": "12",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-3287347614",
+        "content": "En el paralelogramo $ABCD$, el ángulo $ABC$ mide $115^\\circ$. ¿Cuánto mide el ángulo $BCD$?",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "subtopic": "paralelismo y perpendicularidad",
+        "options": [
+            "$75^\\circ$",
+            "$65^\\circ$",
+            "$245^\\circ$",
+            "$115^\\circ$"
+        ],
+        "correct_option": "$65^\\circ$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-e4aecf0f50",
+        "content": "Un triángulo equilátero tiene vértices $A(-2,0)$ y $B(2,0)$, y su tercer vértice $C$ está por encima del eje $x$. ¿Cuáles son las coordenadas de $C$?",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "subtopic": "coordenadas cartesianas",
+        "options": [
+            "$(0,4)$",
+            "$(0,2\\sqrt{3})$",
+            "$(0,\\sqrt{3})$",
+            "$(2\\sqrt{3},0)$"
+        ],
+        "correct_option": "$(0,2\\sqrt{3})$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
     }
 ]

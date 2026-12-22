@@ -1,0 +1,616 @@
+{
+ "items": [
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "congruencia y semejanza",
+   "content": "A la misma hora de la mañana, un árbol proyecta una sombra de 8 m y una persona de 1,5 m de estatura proyecta una sombra de 1,2 m. ¿Cuánto mide el árbol?",
+   "options": [
+    "10 m",
+    "12 m",
+    "9,6 m",
+    "6,4 m"
+   ],
+   "correct_option": "10 m",
+   "difficulty": 850,
+   "competencia": "formulacion",
+   "contexto": "comunitario",
+   "generico": false,
+   "fuente": "Adaptada de un simulacro de Saber Pro, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "sólidos y sus medidas",
+   "content": "Un cubo de madera de $4\\times4\\times4$ se pinta por fuera y luego se corta en 64 cubitos iguales. ¿Cuántos cubitos tienen exactamente dos caras pintadas?",
+   "options": [
+    "12",
+    "8",
+    "24",
+    "48"
+   ],
+   "correct_option": "24",
+   "difficulty": 1000,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Adaptada de un simulacro de admisión UdeA, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "sólidos y sus medidas",
+   "content": "Un tanque tiene forma de prisma rectangular con base de 30 cm por 15 cm. Al sumergir por completo una pieza de metal, el nivel del agua sube 2 cm sin desbordarse. ¿Cuál es el volumen de la pieza?",
+   "options": [
+    "600 cm³",
+    "450 cm³",
+    "900 cm³",
+    "1.800 cm³"
+   ],
+   "correct_option": "900 cm³",
+   "difficulty": 850,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Adaptada de un simulacro de admisión UdeA, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "figuras planas y sus medidas",
+   "content": "En un disco compacto, el área útil es el anillo entre el borde exterior y el orificio central, que tiene 2 cm de diámetro. Si la quinta parte del área útil es $7\\pi$ cm², ¿cuánto mide el radio exterior del disco?",
+   "options": [
+    "7 cm",
+    "8 cm",
+    "5 cm",
+    "6 cm"
+   ],
+   "correct_option": "6 cm",
+   "difficulty": 1050,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Adaptada de un simulacro de admisión UdeA, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "sólidos y sus medidas",
+   "content": "Sean $V_1$ y $V_2$ los volúmenes de dos esferas de diámetros 1 cm y 3 cm, respectivamente. ¿Qué relación hay entre ellos?",
+   "options": [
+    "$V_2=3V_1$",
+    "$V_2=27V_1$",
+    "$V_2=9V_1$",
+    "$V_2=6V_1$"
+   ],
+   "correct_option": "$V_2=27V_1$",
+   "difficulty": 1000,
+   "competencia": "argumentacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Adaptada de un simulacro de admisión UdeA, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "transformaciones en el plano",
+   "content": "El punto $P(5,1)$ se refleja respecto a la recta $y=2$ y luego se traslada 3 unidades a la izquierda. ¿En qué punto queda?",
+   "options": [
+    "$(2,1)$",
+    "$(2,-1)$",
+    "$(8,3)$",
+    "$(2,3)$"
+   ],
+   "correct_option": "$(2,3)$",
+   "difficulty": 1000,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Adaptada de un simulacro local de Matemáticas, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "coordenadas cartesianas",
+   "content": "¿Cuál es el área de un círculo con centro en $(0,0)$ cuya circunferencia pasa por el punto $(8,6)$?",
+   "options": [
+    "$20\\pi$",
+    "$64\\pi$",
+    "$196\\pi$",
+    "$100\\pi$"
+   ],
+   "correct_option": "$100\\pi$",
+   "difficulty": 900,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Adaptada de un simulacro local de Matemáticas, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "teoremas de Pitágoras y Tales",
+   "content": "Una baldosa tiene forma de rombo con diagonales de 10 cm y 24 cm. ¿Cuál es su perímetro?",
+   "options": [
+    "52 cm",
+    "68 cm",
+    "34 cm",
+    "120 cm"
+   ],
+   "correct_option": "52 cm",
+   "difficulty": 950,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Adaptada de un simulacro local de Matemáticas, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "congruencia y semejanza",
+   "content": "Un edificio de 15 m proyecta una sombra de 6 m. A la misma hora, ¿cuánto mide la sombra de un edificio de 40 m?",
+   "options": [
+    "100 m",
+    "16 m",
+    "12 m",
+    "31 m"
+   ],
+   "correct_option": "16 m",
+   "difficulty": 750,
+   "competencia": "formulacion",
+   "contexto": "comunitario",
+   "generico": false,
+   "fuente": "Adaptada de un simulacro local de Matemáticas, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "sólidos y sus medidas",
+   "content": "Un cilindro tiene volumen $V$. Si su diámetro se triplica y su altura no cambia, ¿cuál es el nuevo volumen?",
+   "options": [
+    "$9V$",
+    "$6V$",
+    "$3V$",
+    "$27V$"
+   ],
+   "correct_option": "$9V$",
+   "difficulty": 950,
+   "competencia": "argumentacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Adaptada de un simulacro local de Matemáticas, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "teoremas de Pitágoras y Tales",
+   "content": "En un triángulo rectángulo la hipotenusa mide 1 y el cateto opuesto al ángulo $\\alpha$ mide $u$. ¿Qué expresión representa $\\tan\\alpha$?",
+   "options": [
+    "$\\frac{\\sqrt{1-u^2}}{u}$",
+    "$\\frac{u}{1-u^2}$",
+    "$u$",
+    "$\\frac{u}{\\sqrt{1-u^2}}$"
+   ],
+   "correct_option": "$\\frac{u}{\\sqrt{1-u^2}}$",
+   "difficulty": 1050,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Adaptada de un simulacro local de Matemáticas, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "figuras planas y sus medidas",
+   "content": "De un cuadrado de lado $x$ se quita un semicírculo cuyo diámetro es uno de los lados. ¿Cuál es el perímetro de la figura que queda?",
+   "options": [
+    "$3x+\\pi x$",
+    "$4x+\\frac{\\pi x}{2}$",
+    "$2x+\\frac{\\pi x}{2}$",
+    "$3x+\\frac{\\pi x}{2}$"
+   ],
+   "correct_option": "$3x+\\frac{\\pi x}{2}$",
+   "difficulty": 1000,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Adaptada de un simulacro local de Matemáticas, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "teoremas de Pitágoras y Tales",
+   "content": "Un pirata camina 6 m al norte, 5 m al occidente, 14 m al sur y 11 m al oriente. ¿A qué distancia queda del punto de partida?",
+   "options": [
+    "10 m",
+    "6 m",
+    "36 m",
+    "14 m"
+   ],
+   "correct_option": "10 m",
+   "difficulty": 1000,
+   "competencia": "formulacion",
+   "contexto": "personal",
+   "generico": false,
+   "fuente": "Adaptada de un simulacro local de Matemáticas, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "sólidos y sus medidas",
+   "content": "Para saber cuánto material necesita para fabricar un cilindro cerrado de radio 3 cm y altura 10 cm, un operario calcula $\\pi\\cdot3^2\\cdot10=90\\pi$ cm². ¿Es correcto su procedimiento?",
+   "options": [
+    "Sí: el material de un cilindro es $\\pi r^2 h$.",
+    "No: debió calcular solo el área lateral, $60\\pi$ cm².",
+    "No: debió calcular el área de las dos tapas, $18\\pi$ cm².",
+    "No: calculó el volumen; el material es el área total, $2\\pi\\cdot3\\cdot10+2\\pi\\cdot3^2=78\\pi$ cm²."
+   ],
+   "correct_option": "No: calculó el volumen; el material es el área total, $2\\pi\\cdot3\\cdot10+2\\pi\\cdot3^2=78\\pi$ cm².",
+   "difficulty": 1050,
+   "competencia": "argumentacion",
+   "contexto": "laboral",
+   "generico": true,
+   "fuente": "Adaptada de un simulacro local de Matemáticas, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "coordenadas cartesianas",
+   "content": "¿Cuál es la ecuación de la circunferencia cuyo diámetro es el segmento que une los puntos $(1,-3)$ y $(5,5)$?",
+   "options": [
+    "$x^2+y^2+6x+2y-10=0$",
+    "$x^2+y^2-6x-2y-10=0$",
+    "$x^2+y^2-6x-2y+10=0$",
+    "$x^2+y^2-6x-2y-20=0$"
+   ],
+   "correct_option": "$x^2+y^2-6x-2y-10=0$",
+   "difficulty": 1150,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Adaptada de ejercicios de preparación para la admisión UNAL, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "teoremas de Pitágoras y Tales",
+   "content": "Un triángulo rectángulo tiene sus dos catetos iguales y su hipotenusa mide $6\\sqrt{2}$. ¿Cuál es su área?",
+   "options": [
+    "9",
+    "18",
+    "12",
+    "36"
+   ],
+   "correct_option": "18",
+   "difficulty": 950,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Adaptada de ejercicios de preparación para la admisión UNAL, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "congruencia y semejanza",
+   "content": "Los lados de un triángulo rectángulo miden 5 cm, 12 cm y 13 cm. ¿Cuánto miden los catetos de un triángulo semejante cuya hipotenusa mide 26 cm?",
+   "options": [
+    "18 cm y 25 cm",
+    "13 cm y 24 cm",
+    "10 cm y 12 cm",
+    "10 cm y 24 cm"
+   ],
+   "correct_option": "10 cm y 24 cm",
+   "difficulty": 850,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Adaptada de ejercicios de preparación para la admisión UNAL, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "sólidos y sus medidas",
+   "content": "Un cono de volumen $C$, un cilindro de volumen $D$ y una esfera de volumen $E$ tienen el mismo radio $r$; el cono y el cilindro tienen altura $2r$. ¿Cuál relación es correcta?",
+   "options": [
+    "$E=C+D$",
+    "$C=D+E$",
+    "$D=C+E$",
+    "$D=2E$"
+   ],
+   "correct_option": "$D=C+E$",
+   "difficulty": 1150,
+   "competencia": "argumentacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "congruencia y semejanza",
+   "content": "Dos fotografías de cuerpo entero son semejantes a las personas que muestran. Si un bebé mide 50 cm y su padre mide 150 cm, y las fotos se tomaron a la misma escala, ¿cuál es la razón de semejanza entre la foto del bebé y la del padre?",
+   "options": [
+    "1 : 2",
+    "1 : 3",
+    "3 : 1",
+    "1 : 100"
+   ],
+   "correct_option": "1 : 3",
+   "difficulty": 750,
+   "competencia": "formulacion",
+   "contexto": "personal",
+   "generico": false,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "teoremas de Pitágoras y Tales",
+   "content": "En el triángulo $ABC$, el punto $D$ está sobre $AB$ y el punto $E$ sobre $AC$, con $DE$ paralelo a $BC$. Si $AD=4$, $DB=6$ y $DE=6$, ¿cuánto mide $BC$?",
+   "options": [
+    "24",
+    "10",
+    "9",
+    "15"
+   ],
+   "correct_option": "15",
+   "difficulty": 1000,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "congruencia y semejanza",
+   "content": "El triángulo $ABC$ es rectángulo y uno de sus ángulos mide $40^\\circ$. El triángulo $DEF$ es rectángulo y uno de sus ángulos agudos mide $50^\\circ$. De las afirmaciones: I. Deben ser congruentes. II. Sus lados son proporcionales. III. Sus hipotenusas deben medir lo mismo. IV. Tienen al menos dos ángulos congruentes. Son verdaderas",
+   "options": [
+    "I y II",
+    "II y IV",
+    "III y IV",
+    "I y III"
+   ],
+   "correct_option": "II y IV",
+   "difficulty": 1100,
+   "competencia": "argumentacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "teoremas de Pitágoras y Tales",
+   "content": "El triángulo $ABC$ es rectángulo en $C$ y su altura $CD$ cae sobre la hipotenusa $AB$. Si $BD=4$ y $DA=12$, ¿cuánto mide el cateto $AC$?",
+   "options": [
+    "$16$",
+    "$12$",
+    "$8\\sqrt{3}$",
+    "$4\\sqrt{3}$"
+   ],
+   "correct_option": "$8\\sqrt{3}$",
+   "difficulty": 1150,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "sólidos y sus medidas",
+   "content": "Un tanque cilíndrico vertical mide 8 m de altura y 6 m de diámetro. Cuando está lleno hasta la mitad, ¿cuántos metros cúbicos contiene?",
+   "options": [
+    "$72\\pi$",
+    "$18\\pi$",
+    "$36\\pi$",
+    "$24\\pi$"
+   ],
+   "correct_option": "$36\\pi$",
+   "difficulty": 900,
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": true,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "coordenadas cartesianas",
+   "content": "¿Cuál es la ecuación de la circunferencia con centro en $(-5,12)$ que pasa por el origen?",
+   "options": [
+    "$(x+5)^2+(y-12)^2=13$",
+    "$(x-5)^2+(y-12)^2=169$",
+    "$(x+5)^2+(y-12)^2=169$",
+    "$(x-5)^2+(y+12)^2=169$"
+   ],
+   "correct_option": "$(x+5)^2+(y-12)^2=169$",
+   "difficulty": 950,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "figuras planas y sus medidas",
+   "content": "En un triángulo isósceles, cada ángulo de la base mide $65^\\circ$ y la base mide 30. ¿Cuánto mide la altura trazada sobre la base?",
+   "options": [
+    "$15\\cot 25^\\circ$",
+    "$15\\tan 25^\\circ$",
+    "$30\\cos 65^\\circ$",
+    "$30\\operatorname{sen} 65^\\circ$"
+   ],
+   "correct_option": "$15\\cot 25^\\circ$",
+   "difficulty": 1100,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "coordenadas cartesianas",
+   "content": "En el plano cartesiano, la ecuación $y^2-9=0$ describe",
+   "options": [
+    "dos rectas.",
+    "una circunferencia.",
+    "un punto.",
+    "una parábola."
+   ],
+   "correct_option": "dos rectas.",
+   "difficulty": 1000,
+   "competencia": "interpretacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "figuras planas y sus medidas",
+   "content": "Al unir los puntos medios de los lados de un cuadrado de área $A$ se forma otro cuadrado. ¿Cuál es el área del cuadrado interior?",
+   "options": [
+    "$\\frac{3A}{4}$",
+    "$\\frac{A}{4}$",
+    "$\\frac{A}{2}$",
+    "$\\frac{2A}{3}$"
+   ],
+   "correct_option": "$\\frac{A}{2}$",
+   "difficulty": 950,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "sólidos y sus medidas",
+   "content": "Una varilla de acero mide 100 cm de largo y su corte transversal es un hexágono regular de 2 cm de lado. Si el acero pesa 7,8 g por cm³, ¿cuánto pesa la varilla?",
+   "options": [
+    "$1.560\\sqrt{3}$ g",
+    "$7.800\\sqrt{3}$ g",
+    "$4.680\\sqrt{3}$ g",
+    "$2.340\\sqrt{3}$ g"
+   ],
+   "correct_option": "$4.680\\sqrt{3}$ g",
+   "difficulty": 1150,
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "generico": true,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "transformaciones en el plano",
+   "content": "Si se grafican $y=3^x$ y $y=\\left(\\frac{1}{3}\\right)^x$ en los mismos ejes, la transformación que lleva una curva sobre la otra es una reflexión respecto",
+   "options": [
+    "al eje $y$.",
+    "al origen.",
+    "a la recta $y=x$.",
+    "al eje $x$."
+   ],
+   "correct_option": "al eje $y$.",
+   "difficulty": 1000,
+   "competencia": "interpretacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "polígonos y pirámides",
+   "content": "¿Cuánto mide cada ángulo interno de un octágono regular?",
+   "options": [
+    "$135^\\circ$",
+    "$120^\\circ$",
+    "$144^\\circ$",
+    "$108^\\circ$"
+   ],
+   "correct_option": "$135^\\circ$",
+   "difficulty": 850,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "figuras planas y sus medidas",
+   "content": "Un hexágono regular de lado 4 cm se divide en triángulos equiláteros uniendo su centro con cada vértice. ¿Cuál es el área del hexágono?",
+   "options": [
+    "$24\\sqrt{3}$ cm²",
+    "$16\\sqrt{3}$ cm²",
+    "$96$ cm²",
+    "$48\\sqrt{3}$ cm²"
+   ],
+   "correct_option": "$24\\sqrt{3}$ cm²",
+   "difficulty": 1050,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "polígonos y pirámides",
+   "content": "Un octaedro regular está formado por dos pirámides de base cuadrada unidas por sus bases; todas sus caras son triángulos equiláteros. ¿Cuántas aristas tiene?",
+   "options": [
+    "6",
+    "12",
+    "16",
+    "8"
+   ],
+   "correct_option": "12",
+   "difficulty": 950,
+   "competencia": "interpretacion",
+   "contexto": "matematico",
+   "generico": false,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "paralelismo y perpendicularidad",
+   "content": "En el paralelogramo $ABCD$, el ángulo $ABC$ mide $115^\\circ$. ¿Cuánto mide el ángulo $BCD$?",
+   "options": [
+    "$75^\\circ$",
+    "$65^\\circ$",
+    "$245^\\circ$",
+    "$115^\\circ$"
+   ],
+   "correct_option": "$65^\\circ$",
+   "difficulty": 800,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "coordenadas cartesianas",
+   "content": "Un triángulo equilátero tiene vértices $A(-2,0)$ y $B(2,0)$, y su tercer vértice $C$ está por encima del eje $x$. ¿Cuáles son las coordenadas de $C$?",
+   "options": [
+    "$(0,4)$",
+    "$(0,2\\sqrt{3})$",
+    "$(0,\\sqrt{3})$",
+    "$(2\\sqrt{3},0)$"
+   ],
+   "correct_option": "$(0,2\\sqrt{3})$",
+   "difficulty": 1000,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "generico": true,
+   "fuente": "Adaptada de la prueba de admisión de la Universidad Nacional, con datos y redacción cambiados"
+  }
+ ]
+}
