@@ -90,6 +90,7 @@ CONTENT = {
     },
     # --- Bloque 3 · Apertura de KatIA + intento genuino -----------------------
     "katia": {
+        "image": "/leccion/11-alg-n4-mexico/d01-glifos-katia.webp",
         "eyebrow": "KatIA · En el taller de los glifos",
         "title": "La copia que hablaba donde el original callaba",
         "body": (
@@ -257,7 +258,8 @@ CONTENT = {
             ),
             "latex": r"\dfrac{x^{2}-4}{x^{2}-2x}",
             "trap": True,
-            "image_slot": False,
+            "image_slot": True,
+            "image": "/leccion/11-alg-n4-mexico/d01-trampa-margen.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"\dfrac{x^{2}-4}{x^{2}-2x}=\dfrac{x+2}{x},\quad x\neq 0",
             "error_note": (

@@ -68,7 +68,7 @@ CONTENT = {
         "abrir giran alrededor de lo mismo: fracciones cuyos numeradores y denominadores "
         "son polinomios, y que solo se dejan trabajar cuando se abren."
     ),
-    "image": None,
+    "image": "/leccion/11-alg-n4-mexico/x00-hub-plaza-katia.webp",
     "cards_hint": "Abre las cuatro salas de la ciudad",
     "cards_aria": "Salas de la ciudad de los dos calendarios",
     "card_cta": "Entrar",
@@ -85,7 +85,8 @@ CONTENT = {
             {
                 "id": "ICE1",
                 "kind": "numeric",
-                "image_slot": False,
+                "image_slot": True,
+                "image": "/leccion/11-alg-n4-mexico/x00-ice1-ruedas.webp",
                 "prompt": (
                     "La cuenta corta combina 13 números con 20 nombres de día, y cada pareja "
                     "sale una sola vez. ¿Cuántos días dura la cuenta?"
@@ -96,7 +97,8 @@ CONTENT = {
             {
                 "id": "ICE2",
                 "kind": "single_select",
-                "image_slot": False,
+                "image_slot": True,
+                "image": "/leccion/11-alg-n4-mexico/x00-ice2-codice.webp",
                 "prompt": (
                     r"¿Qué fracción es igual a $\dfrac{12}{18}$ y ya no se puede simplificar "
                     "más?"
@@ -116,7 +118,8 @@ CONTENT = {
             {
                 "id": "ICE3",
                 "kind": "single_select",
-                "image_slot": False,
+                "image_slot": True,
+                "image": "/leccion/11-alg-n4-mexico/x00-ice3-dos-cestos.webp",
                 "prompt": (
                     "Dos cuentas empiezan el mismo día: una vuelve a empezar cada 4 días y la "
                     "otra cada 6. ¿Cuándo vuelven a empezar juntas por primera vez?"
