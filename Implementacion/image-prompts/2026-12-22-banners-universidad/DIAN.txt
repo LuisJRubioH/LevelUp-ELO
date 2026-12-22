@@ -1,0 +1,13 @@
+Referencia: Implementacion/image-prompts/2026-12-22-banners-cursos/saber11.png
+refined educational pixel art, high-quality 16/32-bit style, visible pixel clusters, clean
+pixelated edges, block shading and subtle dithering; NO hyperrealistic painting or smooth
+illustration. This is a WIDE landscape banner for a course card, about 16:7. A calm, wide scene
+of a place, with the main objects in the middle band and quiet sky, wall or floor at the top and
+the bottom edge, because the card fades the bottom edge and crops the sides on small screens. No
+people and no animals: KatIA does not appear, no cat, no figure of any kind. No legible text,
+number, numeral, letter, formula or sign anywhere: written marks are unreadable strokes. Warm,
+inviting light. No collage, no border, no frame around the picture, no UI, no logo, no watermark.
+A quiet public office prepared for a civil service exam at morning: rows of wooden desks with answer sheets and pencils, tall shelves of folders and ledgers, a calculator and a stack of forms on the nearest desk, green mountains through the window.
+The attached image is a style and palette reference only: do not copy its composition or its characters.
+Intentos: 3
+duda: La escena incluye los archivadores, formularios, calculadora y hojas de respuesta, pero conserva una composición demasiado parecida al aula de Saber 11 de la referencia; la oficina pública no se diferencia suficientemente.
