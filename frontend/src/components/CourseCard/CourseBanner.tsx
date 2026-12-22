@@ -24,7 +24,7 @@ const BANNER_RULES: Array<{ test: RegExp; file: string }> = [
   { test: /logic/i, file: "logica.webp" },
   { test: /conteo|combinat/i, file: "conteo_combinatoria.webp" },
   { test: /probabil/i, file: "probabilidad.webp" },
-  // Cursos de Universidad — nuevos banners pixel-art
+  // Cursos de universidad y de concurso público (encargo 23).
   { test: /calculo.*integral|integral.*calculo/i, file: "calculo_integral.webp" },
   { test: /varias\s*variables|multivariable|multivariate/i, file: "calculo_varias_variables.webp" },
   { test: /calculo.*diferencial|calculus/i, file: "calculo_diferencial.webp" },
@@ -32,7 +32,7 @@ const BANNER_RULES: Array<{ test: RegExp; file: string }> = [
   { test: /dian/i, file: "DIAN.webp" },
   { test: /sena/i, file: "SENA.webp" },
   // Cursos de colegio y de concurso que mostraban solo su inicial (QA 2026-12-09 #9).
-  // Arte de scripts/make_course_banners.py.
+  // Escenas del encargo 22.
   { test: /precalculo|precalculus/i, file: "precalculo.webp" },
   { test: /saber\s*11/i, file: "saber11.webp" },
   { test: /evaluar\s*para\s*avanzar|evaluate\s*to\s*advance/i, file: "evaluar_para_avanzar_8.webp" },
