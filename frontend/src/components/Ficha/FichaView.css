@@ -62,6 +62,8 @@ html.light .lue-ficha {
   image-rendering: pixelated; border: 1px solid var(--border);
 }
 .lue-ficha .fv-diagram img { max-width: 440px; margin: 0 auto; image-rendering: auto; border: 0; }
+/* The picture of the typical mistake: a small square, as on a lesson's trap card. */
+.lue-ficha .fv-trap img { width: min(100%, 15rem); aspect-ratio: 1; object-fit: cover; margin: 0 auto; }
 .lue-ficha .fv-table-wrap { overflow-x: auto; margin: 4px 0 12px; }
 .lue-ficha .fv-table { border-collapse: collapse; width: 100%; font-size: .94em; font-variant-numeric: tabular-nums; }
 .lue-ficha .fv-table th,

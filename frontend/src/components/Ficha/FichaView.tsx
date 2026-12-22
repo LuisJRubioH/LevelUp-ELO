@@ -91,8 +91,15 @@ export function Blocks({ blocks }: { blocks: FichaBlock[] }) {
         if (b.kind === "image" && b.src)
           return (
             // A diagram (file named «…-esquema-…») is drawn smooth and kept to a readable width;
-            // KatIA's art keeps its pixels.
-            <figure key={i} className={"fv-figure" + (b.src.includes("-esquema-") ? " fv-diagram" : "")}>
+            // the picture of the typical mistake («…-trampa-…») is a small square, as on a lesson's
+            // trap card; KatIA's art keeps its pixels.
+            <figure
+              key={i}
+              className={
+                "fv-figure" +
+                (b.src.includes("-esquema-") ? " fv-diagram" : b.src.includes("-trampa-") ? " fv-trap" : "")
+              }
+            >
               <img src={b.src} alt={b.alt ?? ""} loading="lazy" />
             </figure>
           );
