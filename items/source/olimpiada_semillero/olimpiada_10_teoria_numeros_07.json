@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "Se escribe un número de $2\\,026$ cifras repitiendo una y otra vez la secuencia $123456789$, así: $123456789123\\dots$ ¿Qué residuo deja al dividirlo entre $9$?",
+      "options": [
+        "$1$",
+        "$0$",
+        "$2$",
+        "$4$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1300,
+      "distractores": {
+        "$0$": "Supone que solo hay bloques completos",
+        "$2$": "Cuenta dos cifras sobrantes",
+        "$4$": "Usa el residuo de 2026 entre 9"
+      },
+      "solucion": "Un número deja entre $9$ el mismo residuo que la suma de sus cifras. Como $2\\,026=9\\cdot225+1$, hay $225$ bloques completos, cada uno con suma $45$, múltiplo de $9$, y sobra una cifra: el $1$. El residuo es $1$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "Ana escribe los residuos de dividir $2^1, 2^2, 2^3,\\dots, 2^{2026}$ entre $13$. ¿Cuántas veces escribe el residuo $1$?",
+      "options": [
+        "$168$",
+        "$337$",
+        "$1\\,013$",
+        "$155$"
+      ],
+      "correct_option": "$168$",
+      "difficulty": 1500,
+      "distractores": {
+        "$337$": "Supone que el ciclo de residuos tiene largo 6",
+        "$1\\,013$": "Cree que todo exponente par da residuo 1",
+        "$155$": "Divide 2026 entre 13 directamente"
+      },
+      "solucion": "Las potencias de $2$ entre $13$ dan $2, 4, 8, 3, 6, 12, 11, 9, 5, 10, 7, 1$, y el residuo $1$ aparece por primera vez con $2^{12}$. Después se repite cada $12$ potencias. Hay $\\lfloor2026/12\\rfloor=168$ múltiplos de $12$ entre $1$ y $2\\,026$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "Un reloj digital de $24$ horas marca las $17{:}00$. ¿Qué hora marcará dentro de $3^{50}$ horas?",
+      "options": [
+        "Las $2{:}00$",
+        "Las $20{:}00$",
+        "Las $17{:}00$",
+        "Las $14{:}00$"
+      ],
+      "correct_option": "Las $2{:}00$",
+      "difficulty": 1400,
+      "distractores": {
+        "Las $20{:}00$": "Avanza 3 horas por usar residuo 3",
+        "Las $17{:}00$": "Supone que 3 a la 50 es múltiplo de 24",
+        "Las $14{:}00$": "Retrocede en lugar de avanzar"
+      },
+      "solucion": "Las potencias de $3$ entre $24$ alternan: $3^1\\equiv3$, $3^2=9$, $3^3=27\\equiv3$, $3^4\\equiv9$, y así. Con exponente par el residuo es $9$. Desde las $17{:}00$, $9$ horas después son las $2{:}00$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "¿Cuántos de los números $1!, 2!, 3!,\\dots, 100!$ son múltiplos de $1\\,000$?",
+      "options": [
+        "$86$",
+        "$90$",
+        "$85$",
+        "$96$"
+      ],
+      "correct_option": "$86$",
+      "difficulty": 1400,
+      "distractores": {
+        "$90$": "Exige solo tres factores 2",
+        "$85$": "Empieza a contar en 16",
+        "$96$": "Empieza en 5 por tener un cero"
+      },
+      "solucion": "$1\\,000=2^3\\cdot5^3$. Los factores $2$ sobran, así que hace falta que $n!$ tenga tres factores $5$, lo que ocurre desde $15!$ (con $5$, $10$ y $15$). De $15!$ a $100!$ hay $86$ números.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "residuos y congruencias",
+      "content": "Un entero $n$ deja residuo $7$ al dividirlo entre $12$. ¿Qué residuo deja $n^2$ al dividirlo entre $24$?",
+      "options": [
+        "$1$",
+        "$49$",
+        "$7$",
+        "$13$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1350,
+      "distractores": {
+        "$49$": "No reduce el cuadrado del residuo",
+        "$7$": "Cree que el residuo se conserva al elevar",
+        "$13$": "Reduce 49 entre 36"
+      },
+      "solucion": "Si $n=12k+7$, entonces $n^2=144k^2+168k+49$. Como $144$ y $168=24\\cdot7$ son múltiplos de $24$, solo cuenta $49=2\\cdot24+1$. El residuo es $1$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "Un número de cuatro cifras cumple que, si se le borra cualquiera de sus cifras, el número de tres cifras que queda es divisor del original. ¿Cuántos números así hay?",
+      "options": [
+        "$14$",
+        "$9$",
+        "$13$",
+        "$18$"
+      ],
+      "correct_option": "$14$",
+      "difficulty": 1500,
+      "distractores": {
+        "$9$": "Solo cuenta los de la forma aa00",
+        "$13$": "Olvida contar el número 1500",
+        "$18$": "Acepta 2 por a sin revisar que b sea una cifra"
+      },
+      "solucion": "Si al borrar la última cifra $d$ queda $M$, entonces $M$ divide a $10M+d$ y por eso a $d$, así que $d=0$. Lo mismo con la tercera cifra: también es $0$. El número es $\\overline{ab00}$; borrar $b$ exige que $a$ divida a $b$, y borrar $a$ exige que $b$ divida a $10a$. Así $b=a$, $2a$ o $5a$: $9+4+1=14$ números, como $1\\,100$, $2\\,400$ y $1\\,500$.",
+      "fuente": "adaptada de Canguro Matemático España 2019, 1.º de Bachillerato, problema 30"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "Los años $2020$ y $1717$ se escriben con un número de dos cifras repetido dos veces. ¿Cuántos años después de $2020$ llega el siguiente año con esa propiedad?",
+      "options": [
+        "$101$",
+        "$100$",
+        "$11$",
+        "$1$"
+      ],
+      "correct_option": "$101$",
+      "difficulty": 1100,
+      "distractores": {
+        "$100$": "Supone que es 2120",
+        "$11$": "Busca un número que repite cifras como 2031",
+        "$1$": "Cree que 2021 tiene la propiedad"
+      },
+      "solucion": "Esos años son de la forma $\\overline{abab}=101\\cdot\\overline{ab}$, así que van de $101$ en $101$. Después de $2020$ viene $2121$, $101$ años más tarde.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 1.º de Bachillerato, problema 7"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "¿Cuántas cifras tiene el menor número formado solo por unos que es múltiplo de $7$?",
+      "options": [
+        "$6$",
+        "$7$",
+        "$3$",
+        "$2$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1450,
+      "distractores": {
+        "$7$": "Supone que hacen falta tantos unos como el divisor",
+        "$3$": "Cree que 111 es múltiplo de 7",
+        "$2$": "Cree que 11 es múltiplo de 7"
+      },
+      "solucion": "Probando: $1$, $11$, $111$, $1\\,111$ y $11\\,111$ dejan residuos $1$, $4$, $6$, $5$ y $2$ entre $7$. En cambio, $111\\,111=7\\cdot15\\,873$. Hacen falta $6$ unos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "divisibilidad y criterios",
+      "content": "Se escribe un número de tres cifras y a su lado el mismo número al revés; por ejemplo, $123321$. ¿Cuál de estos números divide siempre al resultado?",
+      "options": [
+        "$11$",
+        "$7$",
+        "$13$",
+        "$3$"
+      ],
+      "correct_option": "$11$",
+      "difficulty": 1300,
+      "distractores": {
+        "$7$": "Confunde con el caso abcabc, múltiplo de 7",
+        "$13$": "Confunde con el caso abcabc, múltiplo de 13",
+        "$3$": "Prueba solo con 123321"
+      },
+      "solucion": "El número es $\\overline{abccba}=100\\,001a+10\\,010b+1\\,100c$, y $100\\,001=11\\cdot9\\,091$, $10\\,010=11\\cdot910$ y $1\\,100=11\\cdot100$. Siempre es múltiplo de $11$. No siempre de $3$, $7$ ni $13$: $100\\,001$ no lo es.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Cuántos divisores positivos tiene $2\\,026^2$? Ten en cuenta que $1\\,013$ es primo.",
+      "options": [
+        "$9$",
+        "$4$",
+        "$6$",
+        "$8$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1300,
+      "distractores": {
+        "$4$": "Cuenta los divisores de 2026",
+        "$6$": "Usa los exponentes 2 y 1",
+        "$8$": "Multiplica 4 por 2"
+      },
+      "solucion": "$2\\,026=2\\cdot1\\,013$, así que $2\\,026^2=2^2\\cdot1\\,013^2$. El número de divisores es $(2+1)(2+1)=9$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "Tres primos distintos suman $40$. ¿Cuál es su producto?",
+      "options": [
+        "$434$",
+        "$627$",
+        "$2\\,000$",
+        "$782$"
+      ],
+      "correct_option": "$434$",
+      "difficulty": 1350,
+      "distractores": {
+        "$627$": "Usa 3, 11 y 19, que suman 33",
+        "$2\\,000$": "Usa números que no son primos",
+        "$782$": "Usa 2, 17 y 23, que suman 42"
+      },
+      "solucion": "La suma de tres primos impares es impar, así que uno de ellos es $2$ y los otros dos suman $38$. Probando, el único par de primos distintos es $7+31$. El producto es $2\\cdot7\\cdot31=434$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Cuántos enteros positivos menores que $50$ tienen exactamente $6$ divisores positivos?",
+      "options": [
+        "$7$",
+        "$6$",
+        "$5$",
+        "$8$"
+      ],
+      "correct_option": "$7$",
+      "difficulty": 1450,
+      "distractores": {
+        "$6$": "Olvida contar el número 32",
+        "$5$": "Olvida los de la forma 9 por un primo",
+        "$8$": "Cuenta también el 50"
+      },
+      "solucion": "Un número con $6$ divisores es $p^5$ o $p^2q$. Menores que $50$: $32=2^5$, y $p^2q$ da $12$, $20$, $28$, $44$ (con $4$) y $18$, $45$ (con $9$). Son $7$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "primos y factorización",
+      "content": "¿Cuál es el menor entero positivo $n$ tal que $2\\,026\\cdot n$ es un cuadrado perfecto? Ten en cuenta que $1\\,013$ es primo.",
+      "options": [
+        "$2\\,026$",
+        "$2$",
+        "$1\\,013$",
+        "$4$"
+      ],
+      "correct_option": "$2\\,026$",
+      "difficulty": 1200,
+      "distractores": {
+        "$2$": "Completa solo el factor 2",
+        "$1\\,013$": "Completa solo el factor 1013",
+        "$4$": "Cree que basta un factor 4"
+      },
+      "solucion": "Como $2\\,026=2\\cdot1\\,013$, cada primo aparece una vez y hay que completar ambos: $n=2\\cdot1\\,013=2\\,026$, con lo que $2\\,026\\cdot n=2\\,026^2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "Dos semáforos cambian de color juntos a las $8{:}00$. Uno cambia cada $40$ segundos y el otro cada $75$ segundos. ¿Cuántas veces más cambian juntos antes de las $9{:}00$?",
+      "options": [
+        "$5$",
+        "$6$",
+        "$1$",
+        "$12$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1250,
+      "distractores": {
+        "$6$": "Cuenta también las 9:00",
+        "$1$": "Usa el producto 3000 segundos",
+        "$12$": "Usa el mcd en lugar del mcm"
+      },
+      "solucion": "Cambian juntos cada $\\operatorname{mcm}(40,75)=600$ segundos, es decir, cada $10$ minutos. Antes de las $9{:}00$ lo hacen a las $8{:}10$, $8{:}20$, $8{:}30$, $8{:}40$ y $8{:}50$: $5$ veces.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "¿Cuántos enteros $n$ del $1$ al $60$ cumplen $\\operatorname{mcd}(n,60)=6$?",
+      "options": [
+        "$4$",
+        "$10$",
+        "$2$",
+        "$5$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1400,
+      "distractores": {
+        "$10$": "Cuenta todos los múltiplos de 6",
+        "$2$": "Olvida el 42 y el 54",
+        "$5$": "Cuenta el 30 sin revisar"
+      },
+      "solucion": "Hace falta $n=6m$ con $m\\le10$ y $\\operatorname{mcd}(m,10)=1$, para no agregar más factores comunes. Sirven $m=1,3,7,9$: $n=6, 18, 42, 54$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "Un rectángulo de $30\\times42$ está dividido en cuadritos de lado $1$. ¿Cuántos cuadritos atraviesa por dentro una de sus diagonales?",
+      "options": [
+        "$66$",
+        "$72$",
+        "$42$",
+        "$60$"
+      ],
+      "correct_option": "$66$",
+      "difficulty": 1500,
+      "distractores": {
+        "$72$": "Suma los lados sin restar los cruces de vértices",
+        "$42$": "Cuenta solo las columnas",
+        "$60$": "Resta el mcd dos veces"
+      },
+      "solucion": "Al recorrer la diagonal, cada vez que cruza una línea vertical u horizontal entra a un cuadrito nuevo: serían $1+29+41$ cuadritos. Pero cuando cruza por un vértice, cruza dos líneas a la vez; eso pasa $\\operatorname{mcd}(30,42)-1=5$ veces. Atraviesa $30+42-6=66$ cuadritos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "MCD y MCM",
+      "content": "¿Para cuántos enteros positivos $n$ se cumple $\\operatorname{mcm}(12,18,n)=180$?",
+      "options": [
+        "$9$",
+        "$1$",
+        "$18$",
+        "$12$"
+      ],
+      "correct_option": "$9$",
+      "difficulty": 1400,
+      "distractores": {
+        "$1$": "Solo encuentra n igual a 5",
+        "$18$": "Cuenta todos los divisores de 180",
+        "$12$": "Cuenta los múltiplos de 5 hasta 60"
+      },
+      "solucion": "$\\operatorname{mcm}(12,18)=36$ y $180=36\\cdot5$. Hace falta que $n$ divida a $180$ y tenga el factor $5$: $n=5d$ con $d$ divisor de $36$, y $36$ tiene $9$ divisores.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "El nombre de algunos números tiene tantas letras como el número que nombra; por ejemplo, CINCO tiene $5$ letras. ¿Cuántos números entre $0$ y $2\\,017$ cumplen esto?",
+      "options": [
+        "$1$",
+        "$0$",
+        "$2$",
+        "$3$"
+      ],
+      "correct_option": "$1$",
+      "difficulty": 1100,
+      "distractores": {
+        "$0$": "No revisa el ejemplo del enunciado",
+        "$2$": "Cuenta también el número SIETE",
+        "$3$": "Cuenta también NUEVE y SIETE"
+      },
+      "solucion": "Del $0$ al $9$: CERO, UNO, DOS, TRES, CUATRO, SEIS, SIETE, OCHO y NUEVE no coinciden, y CINCO sí. Del $10$ en adelante los nombres tienen muchas menos letras que el número (DIEZ tiene $4$, VEINTE tiene $6$). Solo hay $1$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 4.º de ESO, problema 1"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "De pequeño, Erdős escribía los negativos contando hacia atrás así: $\\dots, 3, 2, 1, 0, 00, 000, 0000,\\dots$ ¿Cómo escribiría el resultado de $000+0000$?",
+      "options": [
+        "$000000$",
+        "$0000000$",
+        "$00000$",
+        "$5$"
+      ],
+      "correct_option": "$000000$",
+      "difficulty": 1150,
+      "distractores": {
+        "$0000000$": "Suma la cantidad de ceros",
+        "$00000$": "Calcula menos 4 en lugar de menos 5",
+        "$5$": "Olvida el signo negativo"
+      },
+      "solucion": "En su notación, $00=-1$, $000=-2$ y $0000=-3$: un número con $k$ ceros vale $-(k-1)$. Entonces $000+0000=-5$, que se escribe con $6$ ceros: $000000$.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 1.º de Bachillerato, problema 7"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "Para un número natural $N$, se suma la suma de las cifras de $N$ con la suma de las cifras de $N^2$. ¿Cuál de estos valores no puede salir nunca?",
+      "options": [
+        "$2\\,020$",
+        "$2\\,018$",
+        "$2\\,019$",
+        "$2\\,022$"
+      ],
+      "correct_option": "$2\\,020$",
+      "difficulty": 1450,
+      "distractores": {
+        "$2\\,018$": "Cree que todo par es imposible",
+        "$2\\,019$": "Cree que todo múltiplo de 3 es imposible",
+        "$2\\,022$": "Cree que el resultado no puede pasar de 2020"
+      },
+      "solucion": "La suma de cifras deja el mismo residuo entre $9$ que el número, así que el resultado deja el mismo residuo que $N+N^2=N(N+1)$. Probando $N\\equiv0,1,\\dots,8$, ese residuo es $0$, $2$, $3$ o $6$. $2\\,020$ deja residuo $4$, así que es imposible; $2\\,018$, $2\\,019$ y $2\\,022$ dejan $2$, $3$ y $6$.",
+      "fuente": "adaptada de Canguro Matemático España 2016, 4.º de ESO, problema 26"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "cifras y sistemas de numeración",
+      "content": "¿En cuántas bases $b$, con $2\\le b\\le10$, el número $2\\,026$ escrito en base $b$ termina en la cifra $1$?",
+      "options": [
+        "$3$",
+        "$2$",
+        "$4$",
+        "$1$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1450,
+      "distractores": {
+        "$2$": "Olvida revisar la base 9",
+        "$4$": "Cuenta también la base 10",
+        "$1$": "Solo prueba la base 5"
+      },
+      "solucion": "La última cifra en base $b$ es el residuo de dividir entre $b$. Termina en $1$ cuando $b$ divide a $2\\,025=3^4\\cdot5^2$. Entre $2$ y $10$ sirven $3$, $5$ y $9$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "Emilia llena las casillas de $2\\,\\square\\,0\\,\\square\\,2\\,\\square\\,6$ con los signos $+$, $-$ y $\\times$, uno en cada casilla y en cualquier orden. ¿Cuál de estos resultados no puede obtener?",
+      "options": [
+        "$10$",
+        "$14$",
+        "$8$",
+        "$-4$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 1350,
+      "distractores": {
+        "$14$": "Olvida el orden 2 menos 0 más 2 por 6",
+        "$8$": "Olvida el orden 2 menos 0 por 2 más 6",
+        "$-4$": "Olvida que dos órdenes dan menos 4"
+      },
+      "solucion": "Hay $6$ órdenes, y la multiplicación se hace primero: $2+0-2\\cdot6=-10$, $2+0\\cdot2-6=-4$, $2-0+2\\cdot6=14$, $2-0\\cdot2+6=8$, $2\\cdot0+2-6=-4$ y $2\\cdot0-2+6=4$. El $10$ no sale.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 1.º de Bachillerato, problema 1"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "María tiene $10$ trozos de papel, unos cuadrados y otros triangulares. Corta $3$ cuadrados por la diagonal y obtiene $13$ trozos con $42$ vértices en total. ¿Cuántos triángulos tenía antes de cortar?",
+      "options": [
+        "$4$",
+        "$6$",
+        "$10$",
+        "$3$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1100,
+      "distractores": {
+        "$6$": "Da el número de cuadrados",
+        "$10$": "Da los triángulos después de cortar",
+        "$3$": "Confunde los triángulos con los cuadrados cortados"
+      },
+      "solucion": "Si tenía $c$ cuadrados y $t$ triángulos, $c+t=10$. Tras cortar quedan $c-3$ cuadrados y $t+6$ triángulos, con $4(c-3)+3(t+6)=42$, o sea $4c+3t=36$. Restando $3(c+t)=30$ queda $c=6$, así que $t=4$.",
+      "fuente": "adaptada de Canguro Matemático España 2020, 1.º de Bachillerato, problema 8"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "Con $n^3$ cubitos iguales se arma un cubo grande y se pinta toda su superficie. Los cubitos con exactamente una cara pintada son tantos como los que no tienen ninguna. ¿Cuánto vale $n$?",
+      "options": [
+        "$8$",
+        "$6$",
+        "$4$",
+        "$10$"
+      ],
+      "correct_option": "$8$",
+      "difficulty": 1350,
+      "distractores": {
+        "$6$": "Iguala caras pintadas con aristas",
+        "$4$": "Usa n menos 2 igual a 2",
+        "$10$": "Usa n menos 2 igual a 8"
+      },
+      "solucion": "Los cubitos sin pintar forman un cubo de $(n-2)^3$, y los de una sola cara son $6(n-2)^2$, en el centro de cada cara. De $6(n-2)^2=(n-2)^3$ sale $n-2=6$, o sea $n=8$.",
+      "fuente": "adaptada de Canguro Matemático España 2024, 1.º de Bachillerato, problema 18"
+    },
+    {
+      "grade": 10,
+      "topic": "Teoría de números",
+      "subtopic": "ecuaciones en enteros",
+      "content": "Un número de dos cifras es $2$ unidades mayor que el doble del número que se obtiene al invertir sus cifras. ¿Cuál es?",
+      "options": [
+        "$52$",
+        "$25$",
+        "$73$",
+        "$62$"
+      ],
+      "correct_option": "$52$",
+      "difficulty": 1300,
+      "distractores": {
+        "$25$": "Da el número invertido",
+        "$73$": "No suma las 2 unidades",
+        "$62$": "No revisa la condición con 26"
+      },
+      "solucion": "Si el número es $10a+b$, la condición es $10a+b=2(10b+a)+2$, o sea $8a=19b+2$. El lado derecho debe ser múltiplo de $8$ y $a\\le9$: con $b=2$ sale $8a=40$, $a=5$. Es $52=2\\cdot25+2$.",
+      "fuente": "propia"
+    }
+  ]
+}

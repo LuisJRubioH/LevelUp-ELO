@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Hay dos gatos iguales, uno dormido y otro sentado. Con el gato sentado sobre la mesa y el dormido en el suelo, la distancia de la parte de arriba del dormido a la del sentado es $150$ cm. Con el sentado en el suelo y el dormido sobre la mesa, esa distancia es $110$ cm. ¿Cuánto mide la mesa?",
+      "options": [
+        "$130$ cm",
+        "$150$ cm",
+        "$40$ cm",
+        "$260$ cm"
+      ],
+      "correct_option": "$130$ cm",
+      "difficulty": 1400,
+      "distractores": {
+        "$150$ cm": "Toma solo la primera medida",
+        "$40$ cm": "Resta las dos medidas",
+        "$260$ cm": "Suma las dos medidas sin dividir"
+      },
+      "solucion": "Sean $m$ la mesa, $s$ el gato sentado y $d$ el dormido. La primera medida es $m+s-d=150$ y la segunda $m+d-s=110$. Sumando, $2m=260$, así que la mesa mide $130$ cm.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 1.º de Bachillerato, problema 4"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Una bebida cuesta $2{,}98$ dólares. La mitad de los que la compran pagan $3$ dólares y dejan el cambio. Un día la tienda recibe $1{,}80$ dólares más de lo que debía. ¿Cuántas bebidas vendió ese día?",
+      "options": [
+        "$180$",
+        "$90$",
+        "$60$",
+        "$600$"
+      ],
+      "correct_option": "$180$",
+      "difficulty": 1400,
+      "distractores": {
+        "$90$": "Da las personas que dejaron el cambio",
+        "$60$": "Divide 1,80 entre 3",
+        "$600$": "Divide 1,80 entre 0,003"
+      },
+      "solucion": "Cada persona que deja el cambio regala $0{,}02$ dólares. Si dejaron $1{,}80$, fueron $1{,}80\\div0{,}02=90$ personas, que son la mitad de los compradores. Se vendieron $180$ bebidas.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 4.º de ESO, problema 25"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "En una facultad se estudia Idiomas, Historia o Filosofía, y nadie estudia más de una carrera ni más de un idioma. El $35\\%$ de los de Idiomas estudia inglés, y el $13\\%$ de todos los estudiantes estudia un idioma distinto del inglés. ¿Qué porcentaje del total estudia Idiomas?",
+      "options": [
+        "$20\\%$",
+        "$13\\%$",
+        "$48\\%$",
+        "$35\\%$"
+      ],
+      "correct_option": "$20\\%$",
+      "difficulty": 1400,
+      "distractores": {
+        "$13\\%$": "Toma solo a los que no estudian inglés",
+        "$48\\%$": "Suma 35 y 13",
+        "$35\\%$": "Copia el porcentaje del inglés"
+      },
+      "solucion": "Si $x$ es la fracción del total que estudia Idiomas, el $65\\%$ de ellos estudia otro idioma: $0{,}65x=0{,}13$. Entonces $x=0{,}2$, es decir, el $20\\%$.",
+      "fuente": "adaptada de Canguro Matemático España 2018, 1.º de Bachillerato, problema 15"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "Tengo $24$ dólares y cada uno de mis $3$ hermanos tiene $12$. ¿Cuánto debo darle a cada uno para que los cuatro tengamos lo mismo?",
+      "options": [
+        "$3$",
+        "$4$",
+        "$6$",
+        "$12$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1000,
+      "distractores": {
+        "$4$": "Reparte los 12 dólares de diferencia entre 3",
+        "$6$": "Reparte la mitad de la diferencia a cada uno",
+        "$12$": "Da la diferencia completa"
+      },
+      "solucion": "Entre todos hay $24+36=60$ dólares, así que cada uno debe tener $15$. Cada hermano necesita $3$ más, y yo me quedo con $24-9=15$.",
+      "fuente": "adaptada de Canguro Matemático España 2017, 1.º de Bachillerato, problema 4"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "ecuaciones y sistemas",
+      "content": "La caja X tiene pelotas con los números $1, 2, 6, 7, 10, 11, 12$ y la caja Y tiene $3, 4, 5, 8, 9$. ¿Qué pelota hay que pasar de X a Y para que el promedio de cada caja aumente?",
+      "options": [
+        "La $6$",
+        "La $7$",
+        "La $1$",
+        "La $12$"
+      ],
+      "correct_option": "La $6$",
+      "difficulty": 1150,
+      "distractores": {
+        "La $7$": "Deja igual el promedio de la caja X",
+        "La $1$": "Baja el promedio de Y",
+        "La $12$": "Baja el promedio de X"
+      },
+      "solucion": "El promedio de X es $7$ y el de Y es $5{,}8$. Al sacar una pelota menor que $7$, el promedio de X sube; al agregar una mayor que $5{,}8$, el de Y sube. Solo la $6$ cumple las dos cosas.",
+      "fuente": "adaptada de Canguro Matemático México 2025, nivel Junior, problema 4"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Una granjera tiene perros, ovejas, cabras, cerdos y gallinas, con más gallinas que cerdos, más cerdos que cabras, más cabras que ovejas y más ovejas que perros. Hay la mitad de perros que de gallinas. ¿Cuál es el menor número total de animales?",
+      "options": [
+        "$30$",
+        "$15$",
+        "$20$",
+        "$25$"
+      ],
+      "correct_option": "$30$",
+      "difficulty": 1400,
+      "distractores": {
+        "$15$": "Usa 1, 2, 3, 4 y 5 sin la condición de la mitad",
+        "$20$": "Usa 2 perros y 4 gallinas",
+        "$25$": "Usa 3 perros y 6 gallinas"
+      },
+      "solucion": "Si hay $p$ perros, hay $2p$ gallinas, y entre $p$ y $2p$ deben caber tres números distintos (ovejas, cabras, cerdos), así que $2p-p-1\\ge3$, o sea $p\\ge4$. Con $4, 5, 6, 7, 8$ el total es $30$.",
+      "fuente": "adaptada de Canguro Matemático España 2026, 1.º de Bachillerato, problema 10"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Las edades de Ana, Beto y Caro son enteros positivos distintos que suman $30$, y Ana es la mayor. ¿Cuál es la menor edad posible de Ana?",
+      "options": [
+        "$11$",
+        "$10$",
+        "$12$",
+        "$28$"
+      ],
+      "correct_option": "$11$",
+      "difficulty": 1300,
+      "distractores": {
+        "$10$": "Olvida que las edades deben ser distintas",
+        "$12$": "No prueba el caso 11, 10 y 9",
+        "$28$": "Da la mayor edad posible"
+      },
+      "solucion": "Si Ana tuviera $10$ o menos, los otros dos tendrían a lo sumo $9$ y $8$, y la suma no llegaría a $30$. Con $11$ sí se puede: $11+10+9=30$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "¿Cuál es el mayor entero $n$ que cumple $n^2+10n<2\\,026$?",
+      "options": [
+        "$40$",
+        "$41$",
+        "$45$",
+        "$39$"
+      ],
+      "correct_option": "$40$",
+      "difficulty": 1400,
+      "distractores": {
+        "$41$": "No revisa que 41 se pasa",
+        "$45$": "Olvida restar 5 al completar el cuadrado",
+        "$39$": "Usa menor o igual a 2000"
+      },
+      "solucion": "Completando el cuadrado, $(n+5)^2<2\\,051$. Como $45^2=2\\,025$ y $46^2=2\\,116$, hace falta $n+5\\le45$, o sea $n\\le40$. Se comprueba: $40^2+400=2\\,000$ y $41^2+410=2\\,091$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "Si $0<a<b<1$, ¿cuál de estos números es el mayor?",
+      "options": [
+        "$\\sqrt b$",
+        "$\\sqrt a$",
+        "$b^2$",
+        "$ab$"
+      ],
+      "correct_option": "$\\sqrt b$",
+      "difficulty": 1250,
+      "distractores": {
+        "$\\sqrt a$": "Olvida que a es menor que b",
+        "$b^2$": "Cree que elevar al cuadrado agranda",
+        "$ab$": "Cree que multiplicar siempre agranda"
+      },
+      "solucion": "Entre $0$ y $1$, la raíz agranda y el cuadrado achica. Así $\\sqrt b>b>b^2$ y $\\sqrt b>\\sqrt a$. Además $ab<a<b$. El mayor es $\\sqrt b$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "desigualdades",
+      "content": "¿Cuántos enteros $x$ cumplen $2<|x-1|<5$?",
+      "options": [
+        "$4$",
+        "$2$",
+        "$6$",
+        "$8$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1150,
+      "distractores": {
+        "$2$": "Solo cuenta los positivos",
+        "$6$": "Incluye los extremos de un lado",
+        "$8$": "Incluye todos los extremos"
+      },
+      "solucion": "La condición pide que $x-1$ esté entre $2$ y $5$ o entre $-5$ y $-2$, sin incluirlos: $x-1\\in\\{3, 4, -3, -4\\}$. Hay $4$ enteros: $4, 5, -2, -3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Los champiñones frescos tienen un $80\\%$ de agua, y los secos solo un $20\\%$. ¿En qué porcentaje disminuye el peso del agua al secarlos?",
+      "options": [
+        "$93{,}75\\%$",
+        "$60\\%$",
+        "$75\\%$",
+        "$80\\%$"
+      ],
+      "correct_option": "$93{,}75\\%$",
+      "difficulty": 1400,
+      "distractores": {
+        "$60\\%$": "Resta los dos porcentajes dados",
+        "$75\\%$": "Calcula cuánto baja el peso total",
+        "$80\\%$": "Supone que se va toda el agua menos el 20 por ciento"
+      },
+      "solucion": "En $100$ g frescos hay $80$ g de agua y $20$ de materia seca. Secos, esos $20$ g son el $80\\%$, así que pesan $25$ g, con $5$ g de agua. El agua bajó de $80$ a $5$ g: un $\\frac{75}{80}=93{,}75\\%$.",
+      "fuente": "adaptada de Canguro Matemático España 2024, 4.º de ESO, problema 18"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Juani reduce en un cuarto el tiempo de su ducha y, al mismo tiempo, baja la presión para que salga un cuarto menos de agua por minuto. ¿En qué fracción reduce el agua total de la ducha?",
+      "options": [
+        "$\\dfrac{7}{16}$",
+        "$\\dfrac12$",
+        "$\\dfrac{9}{16}$",
+        "$\\dfrac{1}{16}$"
+      ],
+      "correct_option": "$\\dfrac{7}{16}$",
+      "difficulty": 1200,
+      "distractores": {
+        "$\\dfrac12$": "Suma las dos reducciones",
+        "$\\dfrac{9}{16}$": "Da el agua que sí usa",
+        "$\\dfrac{1}{16}$": "Multiplica las dos reducciones"
+      },
+      "solucion": "El agua es tiempo por caudal. Ahora usa $\\frac34\\cdot\\frac34=\\frac9{16}$ de lo de antes, así que reduce $\\frac7{16}$.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 1.º de Bachillerato, problema 11"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Tres recipientes iguales están llenos de una mezcla de dos líquidos. En dos de ellos el líquido A es el $25\\%$ y en el tercero es el $10\\%$. Si se juntan los tres, ¿qué porcentaje es A?",
+      "options": [
+        "$20\\%$",
+        "$17{,}5\\%$",
+        "$60\\%$",
+        "$15\\%$"
+      ],
+      "correct_option": "$20\\%$",
+      "difficulty": 1000,
+      "distractores": {
+        "$17{,}5\\%$": "Promedia solo 25 y 10",
+        "$60\\%$": "Suma los porcentajes sin dividir",
+        "$15\\%$": "Resta los dos porcentajes dados"
+      },
+      "solucion": "Como los recipientes son iguales, el porcentaje final es el promedio: $\\frac{25+25+10}3=20\\%$.",
+      "fuente": "adaptada de Canguro Matemático México 2025, nivel Junior, problema 14"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "La recta $y=mx+2$ corta a la parábola $y=x^2$ en dos puntos cuyas abscisas suman $5$. ¿Cuánto vale $m$?",
+      "options": [
+        "$5$",
+        "$-5$",
+        "$\\dfrac52$",
+        "$-2$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1300,
+      "distractores": {
+        "$-5$": "Usa el signo contrario de la suma de raíces",
+        "$\\dfrac52$": "Divide la suma entre 2",
+        "$-2$": "Da el producto de las abscisas"
+      },
+      "solucion": "Las abscisas de los cortes cumplen $x^2=mx+2$, o sea $x^2-mx-2=0$. La suma de las raíces de esa ecuación es $m$, así que $m=5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "funciones y gráficas",
+      "content": "Sea $f(x)=\\dfrac{4^x}{4^x+2}$. ¿Cuánto vale $f\\left(\\frac1{2027}\\right)+f\\left(\\frac2{2027}\\right)+\\dots+f\\left(\\frac{2026}{2027}\\right)$?",
+      "options": [
+        "$1\\,013$",
+        "$2\\,026$",
+        "$1\\,013{,}5$",
+        "$\\dfrac{2026}{3}$"
+      ],
+      "correct_option": "$1\\,013$",
+      "difficulty": 1600,
+      "distractores": {
+        "$2\\,026$": "Supone que cada término vale 1",
+        "$1\\,013{,}5$": "Agrega medio término central",
+        "$\\dfrac{2026}{3}$": "Usa f de 0 para todos los términos"
+      },
+      "solucion": "Se cumple $f(x)+f(1-x)=1$: $f(1-x)=\\frac{4/4^x}{4/4^x+2}=\\frac{2}{2+4^x}$, y sumado con $\\frac{4^x}{4^x+2}$ da $1$. Los $2\\,026$ términos se agrupan en $1\\,013$ parejas que suman $1$ cada una.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Se empieza con $2, 0, 2, 3$, y cada número siguiente es el menor entero no negativo distinto de los cuatro anteriores. ¿Qué número está en la posición $2\\,023$?",
+      "options": [
+        "$2$",
+        "$1$",
+        "$3$",
+        "$0$"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 1400,
+      "distractores": {
+        "$1$": "Usa un periodo de 4",
+        "$3$": "Toma la posición 4 del periodo",
+        "$0$": "Toma la primera posición del periodo"
+      },
+      "solucion": "La sucesión sigue $2, 0, 2, 3, 1, 4, 0, 2, 3, 1, 4, 0,\\dots$: desde el segundo término se repite $0, 2, 3, 1, 4$ cada $5$. La posición $2\\,023$ es la número $2\\,022$ de ese ciclo, y $2\\,022=5\\cdot404+2$: le toca el segundo, que es $2$.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 1.º de Bachillerato, problema 22"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Se cuelgan camisetas en fila y entre cada dos camisetas seguidas se pone un calcetín. En total hay $29$ prendas. ¿Cuántas son camisetas?",
+      "options": [
+        "$15$",
+        "$14$",
+        "$16$",
+        "$10$"
+      ],
+      "correct_option": "$15$",
+      "difficulty": 1000,
+      "distractores": {
+        "$14$": "Da el número de calcetines",
+        "$16$": "Cuenta un calcetín de más",
+        "$10$": "Divide 29 entre 3"
+      },
+      "solucion": "Con $c$ camisetas hay $c-1$ calcetines, así que $2c-1=29$ y $c=15$.",
+      "fuente": "adaptada de Canguro Matemático España 2015, 1.º de Bachillerato, problema 2"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Carla leyó un libro de $450$ páginas en cinco días. El primero leyó el $16\\%$; el segundo, el doble que el primero; el tercero, un tercio de lo que faltaba; el cuarto, el $25\\%$ de lo que faltaba. ¿Qué porcentaje del libro leyó el quinto día?",
+      "options": [
+        "$26\\%$",
+        "$25\\%$",
+        "$52\\%$",
+        "$39\\%$"
+      ],
+      "correct_option": "$26\\%$",
+      "difficulty": 1200,
+      "distractores": {
+        "$25\\%$": "Copia el porcentaje del cuarto día",
+        "$52\\%$": "Da lo que faltaba antes del tercer día",
+        "$39\\%$": "Olvida restar lo del cuarto día"
+      },
+      "solucion": "El primer día leyó $72$ páginas y el segundo $144$; faltaban $234$. El tercero leyó $78$ y faltaban $156$. El cuarto leyó $39$ y quedaron $117$, que es el $26\\%$ de $450$.",
+      "fuente": "adaptada de Canguro Matemático España 2023, 4.º de ESO, problema 16"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "Los números triangulares son $1, 3, 6, 10, 15,\\dots$ ¿Cuál es el primero que pasa de $1\\,000$?",
+      "options": [
+        "$1\\,035$",
+        "$990$",
+        "$1\\,081$",
+        "$1\\,001$"
+      ],
+      "correct_option": "$1\\,035$",
+      "difficulty": 1300,
+      "distractores": {
+        "$990$": "Da el último que no pasa",
+        "$1\\,081$": "Se salta un número triangular",
+        "$1\\,001$": "Supone que hay uno justo después de mil"
+      },
+      "solucion": "El triangular número $n$ es $\\frac{n(n+1)}2$. Con $n=44$ da $990$ y con $n=45$ da $1\\,035$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "sucesiones y patrones",
+      "content": "¿Cuánto suman todos los múltiplos de $7$ que tienen tres cifras?",
+      "options": [
+        "$70\\,336$",
+        "$70\\,343$",
+        "$69\\,342$",
+        "$549{,}5$"
+      ],
+      "correct_option": "$70\\,336$",
+      "difficulty": 1350,
+      "distractores": {
+        "$70\\,343$": "Incluye un término de más",
+        "$69\\,342$": "Empieza a sumar en 112",
+        "$549{,}5$": "Da el promedio de los términos"
+      },
+      "solucion": "Van de $105=7\\cdot15$ a $994=7\\cdot142$: son $128$ términos. La suma es $128\\cdot\\frac{105+994}2=64\\cdot1\\,099=70\\,336$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "¿Cuánto vale $3^6+3^7+3^6+3^7+3^6$?",
+      "options": [
+        "$3^8$",
+        "$3^{32}$",
+        "$5\\cdot3^{7}$",
+        "$15^{6}$"
+      ],
+      "correct_option": "$3^8$",
+      "difficulty": 1150,
+      "distractores": {
+        "$3^{32}$": "Suma todos los exponentes entre sí",
+        "$5\\cdot3^{7}$": "Cuenta los cinco sumandos como 3 a la 7",
+        "$15^{6}$": "Junta las bases en una sola"
+      },
+      "solucion": "Hay tres veces $3^6$ y dos veces $3^7$. Como $3\\cdot3^6=3^7$, la suma es $3^7+2\\cdot3^7=3\\cdot3^7=3^8$.",
+      "fuente": "adaptada de Canguro Matemático España 2025, 4.º de ESO, problema 23"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "¿Cuánto vale $2\\,026\\cdot2\\,024-2\\,025^2$?",
+      "options": [
+        "$-1$",
+        "$1$",
+        "$0$",
+        "$-2$"
+      ],
+      "correct_option": "$-1$",
+      "difficulty": 1150,
+      "distractores": {
+        "$1$": "Olvida el signo del resultado",
+        "$0$": "Cree que los productos son iguales",
+        "$-2$": "Usa el doble de la diferencia"
+      },
+      "solucion": "Conviene llamar $x=2\\,025$, así que los factores son $x+1$ y $x-1$. Entonces $(x+1)(x-1)-x^2=x^2-1-x^2=-1$, sin hacer ninguna multiplicación grande.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "¿Cuánto vale $\\sqrt{1+2\\,026\\cdot2\\,027\\cdot2\\,028\\cdot2\\,029}$?",
+      "options": [
+        "$4\\,110\\,755$",
+        "$4\\,110\\,754$",
+        "$2\\,027\\cdot2\\,028$",
+        "$4\\,108\\,729$"
+      ],
+      "correct_option": "$4\\,110\\,755$",
+      "difficulty": 1500,
+      "distractores": {
+        "$4\\,110\\,754$": "Olvida sumar el 1 del final",
+        "$2\\,027\\cdot2\\,028$": "Toma el producto de los dos del medio",
+        "$4\\,108\\,729$": "Usa 2027 al cuadrado"
+      },
+      "solucion": "Con $n=2\\,026$: $n(n+3)\\cdot(n+1)(n+2)+1=(n^2+3n)(n^2+3n+2)+1=(n^2+3n+1)^2$. La raíz es $2\\,026^2+3\\cdot2\\,026+1=4\\,110\\,755$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "Si $2^a=3$ y $3^b=8$, ¿cuánto vale $ab$?",
+      "options": [
+        "$3$",
+        "$\\dfrac83$",
+        "$24$",
+        "$1$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1450,
+      "distractores": {
+        "$\\dfrac83$": "Divide 8 entre 3",
+        "$24$": "Multiplica 3 por 8",
+        "$1$": "Supone que los exponentes se cancelan"
+      },
+      "solucion": "Elevando $2^a=3$ a la $b$: $2^{ab}=(2^a)^b=3^b=8=2^3$. Como las potencias de $2$ son distintas para exponentes distintos, $ab=3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "topic": "Álgebra y funciones",
+      "subtopic": "expresiones y factorización",
+      "content": "Si $\\dfrac ab=\\dfrac34$, ¿cuánto vale $\\dfrac{a^2+b^2}{ab}$?",
+      "options": [
+        "$\\dfrac{25}{12}$",
+        "$\\dfrac{25}{16}$",
+        "$\\dfrac{7}{12}$",
+        "$2$"
+      ],
+      "correct_option": "$\\dfrac{25}{12}$",
+      "difficulty": 1250,
+      "distractores": {
+        "$\\dfrac{25}{16}$": "Divide entre b al cuadrado",
+        "$\\dfrac{7}{12}$": "Suma 3 y 4 sin elevar",
+        "$2$": "Cree que la expresión siempre vale 2"
+      },
+      "solucion": "Tomando $a=3k$ y $b=4k$: $\\frac{9k^2+16k^2}{12k^2}=\\frac{25}{12}$.",
+      "fuente": "propia"
+    }
+  ]
+}
