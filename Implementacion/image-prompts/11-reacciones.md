@@ -7,6 +7,8 @@ animations, right and wrong. The "thinking" state reuses the "right" animation, 
 
 Destination: `frontend/public/katia/`.
 
+**Encargado al constructor (2026-12-22):** `Implementacion/encargos/ENCARGO_25_reacciones_katia.md`.
+
 **Attach before generating:** `referencias/katia-primer-plano-enteros.png` as the IDENTITY
 reference ([IDENTIDAD-KATIA.md](IDENTIDAD-KATIA.md)).
 
