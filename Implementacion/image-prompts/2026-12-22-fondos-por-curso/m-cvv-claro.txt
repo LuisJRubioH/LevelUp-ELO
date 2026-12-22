@@ -1,0 +1,12 @@
+refined educational pixel art, high-quality 16/32-bit style, visible pixel clusters, clean
+pixelated edges, block shading and subtle dithering; NO hyperrealistic painting or smooth
+illustration. Seamless-feeling top-down texture seen from directly above, portrait 2:3 frame.
+Calm, low-contrast centre (the middle 60 % of the width nearly empty, like a quiet surface), small
+decorative details only near the left and right edges. No path, no road, no line running down the
+middle. No characters, no people, no animals, no readable text, letters or numbers, no logos, no
+frame or border.
+for a light interface: pale parchment and soft ivory base, details in
+gentle sepia, slate blue and a little teal, overall light and low contrast so dark labels stay
+readable on top.
+A large relief map seen from directly above: at the edges carved wooden mountains with painted
+contour rings and a winding blue river, a brass compass. Centre: plain flat parchment.
