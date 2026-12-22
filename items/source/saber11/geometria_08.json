@@ -1,0 +1,224 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "sólidos y sus medidas",
+      "content": "En un club deportivo tienen 3 cubos numerados del 1 al 3, como se muestra en la figura, que se utilizan en el momento de entregar las medallas de oro, plata y bronce a los ganadores de cada competencia. La arista del cubo 1 mide $x$, la del cubo 2 mide $\\frac{x}{2}$ y la del cubo 3 mide $\\frac{x}{4}$.\n\nSi se cambian los cubos 2 y 3 por cajas de base rectangular que tienen el mismo ancho y alto que los cubos 2 y 3, respectivamente, pero cada una con largo igual a la arista del cubo 1, y se numeran 4 y 5, respectivamente, se puede decir que",
+      "options": [
+        "Las cajas 4 y 5 tienen el mismo volumen, y este es el doble del volumen del cubo 2.",
+        "El área total de la caja 5 es tres veces el área total del cubo 3, y el área total de la caja 4 es menor que el doble del área total del cubo 2.",
+        "El volumen de la caja 4 es el doble del volumen del cubo 2, y el volumen de la caja 5 es cuatro veces el volumen del cubo 3.",
+        "El área total de las cajas 4 y 5 es la misma y esta es cuatro veces el área total del cubo 3."
+      ],
+      "correct_option": "El volumen de la caja 4 es el doble del volumen del cubo 2, y el volumen de la caja 5 es cuatro veces el volumen del cubo 3.",
+      "difficulty": 1350,
+      "image": "h03029_47.png",
+      "competencia": "argumentacion",
+      "contexto": "comunitario",
+      "generico": true,
+      "grupo": "geometria_08_b2003_029_cubos",
+      "fuente": "Icfes, prueba de Matemáticas 2003 (documento HIST-2003-029), pregunta 47"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "congruencia y semejanza",
+      "content": "En la figura se muestra una vista de una escalera construida en un centro comercial: tiene seis escalones de alto $x$ y ancho $x$, la base de la escalera mide $5x$, $h$ es su altura, la zona 1 es la pared sombreada bajo la baranda y la zona 2 es la pared no sombreada.\n\nDe acuerdo con el dibujo presentado, es posible afirmar que",
+      "options": [
+        "Mientras la razón entre el ancho de un escalón y la base de la escalera es de 1 a 5, la razón entre el ancho de un escalón y la altura de la escalera es de 6 a 1.",
+        "Mientras la razón entre la altura de la escalera y el ancho de un escalón es de 6 a 1, la razón entre el largo de un escalón y la base de la escalera es de 1 a 1.",
+        "Mientras la razón entre la altura de la escalera y la base de la escalera es de 1 a 1, la razón entre el alto de un escalón y la altura de la escalera es de 1 a 6.",
+        "Mientras la razón entre el alto y el ancho de un escalón es de 1 a 1, la razón entre el alto y el largo de un escalón es de 1 a 5."
+      ],
+      "correct_option": "Mientras la razón entre la altura de la escalera y la base de la escalera es de 1 a 1, la razón entre el alto de un escalón y la altura de la escalera es de 1 a 6.",
+      "difficulty": 1250,
+      "image": "h03029_54.png",
+      "competencia": "interpretacion",
+      "contexto": "comunitario",
+      "generico": false,
+      "grupo": "geometria_08_b2003_029_escalera",
+      "fuente": "Icfes, prueba de Matemáticas 2003 (documento HIST-2003-029), pregunta 54"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "figuras planas y sus medidas",
+      "content": "En la figura se muestra una vista de una escalera construida en un centro comercial: tiene seis escalones de alto $x$ y ancho $x$, la base de la escalera mide $5x$, $h$ es su altura, la zona 1 es la pared sombreada bajo la baranda y la zona 2 es la pared no sombreada.\n\nSe necesita calcular el área de la parte sombreada (1) de la escalera para saber la cantidad de papel de colgadura que se utilizará para cubrirla. Para esto se debe",
+      "options": [
+        "Hallar el área del triángulo cuya base es la base de la escalera y con altura $h$, y sumarle 3 veces el área de un cuadrado de lado $x$.",
+        "Determinar el número de triángulos de área $x^2$ con los que se puede cubrir la parte sombreada y multiplicarlo por 2.",
+        "Hallar el área del triángulo cuya base es la base de la escalera y con altura $h$, y sumarle 6 veces el área de un cuadrado de lado $x$.",
+        "Determinar el número de cuadrados de área $x^2$ que se necesitan para cubrirla."
+      ],
+      "correct_option": "Hallar el área del triángulo cuya base es la base de la escalera y con altura $h$, y sumarle 3 veces el área de un cuadrado de lado $x$.",
+      "difficulty": 1350,
+      "image": "h03029_54.png",
+      "competencia": "formulacion",
+      "contexto": "comunitario",
+      "generico": true,
+      "grupo": "geometria_08_b2003_029_escalera",
+      "fuente": "Icfes, prueba de Matemáticas 2003 (documento HIST-2003-029), pregunta 55"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "teoremas de Pitágoras y Tales",
+      "content": "En la figura se muestra una vista de una escalera construida en un centro comercial: tiene seis escalones de alto $x$ y ancho $x$, la base de la escalera mide $5x$, $h$ es su altura, la zona 1 es la pared sombreada bajo la baranda y la zona 2 es la pared no sombreada.\n\nEs suficiente conocer la longitud del pasamanos de la baranda para conocer el largo de cada escalón, porque",
+      "options": [
+        "Al conocerla, encontramos la altura de la escalera, y como se conoce el número de escalones, podemos determinar el valor de $x$.",
+        "Al conocerla, encontramos la longitud de la base de la escalera y con esta el largo de cada escalón, puesto que este es $\\frac{5}{6}$ de la longitud de la base de la escalera.",
+        "La longitud del largo de la baranda es igual a la altura de la escalera y con esto se determina el largo de los escalones.",
+        "La razón entre el largo de la baranda y el número de escalones es igual a $x$."
+      ],
+      "correct_option": "Al conocerla, encontramos la altura de la escalera, y como se conoce el número de escalones, podemos determinar el valor de $x$.",
+      "difficulty": 1450,
+      "image": "h03029_54.png",
+      "competencia": "argumentacion",
+      "contexto": "comunitario",
+      "generico": false,
+      "grupo": "geometria_08_b2003_029_escalera",
+      "fuente": "Icfes, prueba de Matemáticas 2003 (documento HIST-2003-029), pregunta 56"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "figuras planas y sus medidas",
+      "content": "En la figura se muestra una vista de una escalera construida en un centro comercial: tiene seis escalones de alto $x$ y ancho $x$, la base de la escalera mide $5x$, $h$ es su altura, la zona 1 es la pared sombreada bajo la baranda y la zona 2 es la pared no sombreada.\n\nSi conocemos el área de la pared no sombreada (2), es posible determinar el largo de un tapete que cubre exactamente la escalera, porque",
+      "options": [
+        "El área del tapete que se necesita para cubrir la escalera es el cuádruple del área de la pared y con esto podemos hallar las dimensiones del tapete.",
+        "Con el área de la pared podemos conocer el área de un cuadrado de lado $x$ y con esto conocemos el largo del tapete.",
+        "El área del tapete que se necesita para cubrir la escalera es el doble del área de la pared.",
+        "El área del tapete es la mitad del área de la pared y con esto podemos hallar las dimensiones del tapete."
+      ],
+      "correct_option": "El área del tapete que se necesita para cubrir la escalera es el cuádruple del área de la pared y con esto podemos hallar las dimensiones del tapete.",
+      "difficulty": 1500,
+      "image": "h03029_54.png",
+      "competencia": "argumentacion",
+      "contexto": "comunitario",
+      "generico": true,
+      "grupo": "geometria_08_b2003_029_escalera",
+      "fuente": "Icfes, prueba de Matemáticas 2003 (documento HIST-2003-029), pregunta 57"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "figuras planas y sus medidas",
+      "content": "A un triángulo equilátero $ABC$ de 75 cm de perímetro se le quitan, en las esquinas, tres triángulos también equiláteros de 5 cm de lado, como se muestra en la figura.\n\nEl perímetro de la zona sombreada puede ser calculado así:",
+      "options": [
+        "A 75 cm le restamos el perímetro de cada uno de los triángulos de 5 cm de lado.",
+        "A 75 cm le restamos el perímetro de uno de los triángulos de 5 cm de lado.",
+        "Calculamos la medida de cada uno de los lados de la figura sombreada y luego sumamos estos valores.",
+        "A cada lado del triángulo $ABC$ le restamos 10 cm y luego multiplicamos ese valor por 3."
+      ],
+      "correct_option": "A 75 cm le restamos el perímetro de uno de los triángulos de 5 cm de lado.",
+      "difficulty": 1150,
+      "image": "h03029_63.png",
+      "competencia": "formulacion",
+      "contexto": "matematico",
+      "generico": true,
+      "grupo": "geometria_08_b2003_029_triangulo",
+      "fuente": "Icfes, prueba de Matemáticas 2003 (documento HIST-2003-029), pregunta 63"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "figuras planas y sus medidas",
+      "content": "A un triángulo equilátero $ABC$ de 75 cm de perímetro se le quitan, en las esquinas, tres triángulos también equiláteros de 5 cm de lado, como se muestra en la figura.\n\nEs posible quitar triángulos equiláteros de las esquinas del triángulo $ABC$, buscando que el polígono que se forma en el interior sea siempre de 6 lados, solo si el lado de cada uno de estos triángulos",
+      "options": [
+        "Es mayor o igual a 0, pero menor que la mitad de la longitud del lado del triángulo $ABC$.",
+        "Es mayor que 0, pero menor o igual que la mitad de la longitud del lado del triángulo $ABC$.",
+        "Es mayor que 0, pero menor que la mitad de la longitud del lado del triángulo $ABC$.",
+        "Está entre 0 y la mitad de la longitud del lado del triángulo $ABC$."
+      ],
+      "correct_option": "Es mayor que 0, pero menor que la mitad de la longitud del lado del triángulo $ABC$.",
+      "difficulty": 1500,
+      "image": "h03029_63.png",
+      "competencia": "argumentacion",
+      "contexto": "matematico",
+      "generico": true,
+      "grupo": "geometria_08_b2003_029_triangulo",
+      "fuente": "Icfes, prueba de Matemáticas 2003 (documento HIST-2003-029), pregunta 64"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "congruencia y semejanza",
+      "content": "A un triángulo equilátero $ABC$ de 75 cm de perímetro se le quitan, en las esquinas, tres triángulos también equiláteros de 5 cm de lado, como se muestra en la figura.\n\nSuponga que la longitud de los lados de los triángulos de las esquinas del triángulo $ABC$ es exactamente la mitad de la longitud del lado de dicho triángulo. Entonces, es cierto afirmar que",
+      "options": [
+        "El polígono interior es congruente con cualquiera de los triángulos de las esquinas.",
+        "El perímetro del polígono interior es la tercera parte del perímetro del triángulo $ABC$.",
+        "El polígono que se forma en el interior no altera el perímetro del triángulo $ABC$.",
+        "El área del polígono interior es la tercera parte del área del triángulo $ABC$."
+      ],
+      "correct_option": "El polígono interior es congruente con cualquiera de los triángulos de las esquinas.",
+      "difficulty": 1400,
+      "image": "h03029_63.png",
+      "competencia": "argumentacion",
+      "contexto": "matematico",
+      "generico": false,
+      "grupo": "geometria_08_b2003_029_triangulo",
+      "fuente": "Icfes, prueba de Matemáticas 2003 (documento HIST-2003-029), pregunta 65"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "figuras planas y sus medidas",
+      "content": "Don Juan desea medir el perímetro de una extensión de tierra, pero decide medirla con sus pies. La forma de medir consiste en dar pasos de tal manera que la punta de un pie toque el talón del otro. Parte del punto A bordeando la extensión en el sentido 1, pero cuando llega al punto B decide delegar a su hijo Carlitos, de 8 años, para que continúe con su labor. Carlitos cuenta pasos hasta el punto de salida de su padre (A). En total, Don Juan dio 288 pasos y Carlitos 432 pasos.\n\nDon Juan compra un nuevo terreno contiguo al suyo. Mide el perímetro del nuevo terreno con sus pies, obteniendo la misma medida que la del anterior. Sobre las áreas de los terrenos se puede afirmar que",
+      "options": [
+        "Los dos terrenos poseen la misma área.",
+        "El nuevo terreno puede tener un área distinta a la del antiguo terreno.",
+        "El perímetro no es suficiente para concluir algo sobre las áreas de los terrenos.",
+        "Para comprar un terreno de mayor área, este debe tener un perímetro mayor."
+      ],
+      "correct_option": "El nuevo terreno puede tener un área distinta a la del antiguo terreno.",
+      "difficulty": 1250,
+      "image": "h03029_66.png",
+      "competencia": "argumentacion",
+      "contexto": "personal",
+      "generico": true,
+      "grupo": "geometria_08_b2003_029_pasos",
+      "fuente": "Icfes, prueba de Matemáticas 2003 (documento HIST-2003-029), pregunta 68"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "congruencia y semejanza",
+      "content": "La siguiente secuencia de figuras fue utilizada en el desarrollo de una clase de matemáticas.\n\nNumere ahora los cuadrados de cualquier figura, de fuera hacia dentro. Así, por ejemplo, en la figura de la posición cuatro, al último cuadrado inscrito le corresponde el número 5. Observe ahora lo siguiente: en cualquier figura, a partir de la segunda, si a un cuadrado le corresponde el número $n$, la longitud de su lado equivale a la mitad de la longitud del lado del cuadrado $n-2$. Esta afirmación se puede sustentar diciendo que",
+      "options": [
+        "El perímetro del cuadrado 1 es cuatro veces el perímetro del cuadrado 4.",
+        "La medida de dos lados del cuadrado 1 equivale a la medida de tres lados del cuadrado 3.",
+        "El perímetro del cuadrado 1 es cuatro veces el perímetro del cuadrado 5.",
+        "La longitud de un lado del cuadrado 2 equivale al doble de la longitud de un lado del cuadrado 3."
+      ],
+      "correct_option": "El perímetro del cuadrado 1 es cuatro veces el perímetro del cuadrado 5.",
+      "difficulty": 1400,
+      "image": "h03028_107.png",
+      "competencia": "argumentacion",
+      "contexto": "matematico",
+      "generico": false,
+      "grupo": "geometria_08_b2003_028_secuencia",
+      "fuente": "Icfes, prueba de Matemáticas de profundización 2003 (documento HIST-2003-028), pregunta 109"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "congruencia y semejanza",
+      "content": "En una industria construyen un tanque de forma cónica de radio 5 dm y altura 15 dm para el almacenamiento de agua, pero por una falla en su construcción pierde agua a razón de $1\\ \\text{dm}^3$ por minuto. La figura 1 muestra la forma y las dimensiones del tanque y la figura 2, su sección transversal en un instante $t$: $h$ es la altura del agua, $r$ el radio de su superficie y $x$ la parte vacía.\n\nEn la figura 2 se hace una representación de la sección transversal del tanque en un instante $t$. De la representación se puede deducir la siguiente proporción:",
+      "options": [
+        "$\\frac{15-x}{5}=\\frac{15}{r}$",
+        "$\\frac{x}{15}=\\frac{r}{5}$",
+        "$\\frac{15-x}{15}=\\frac{r}{5}$",
+        "$\\frac{x}{5}=\\frac{15}{r}$"
+      ],
+      "correct_option": "$\\frac{15-x}{15}=\\frac{r}{5}$",
+      "difficulty": 1350,
+      "image": "h03prof_113.png",
+      "competencia": "interpretacion",
+      "contexto": "laboral",
+      "generico": false,
+      "grupo": "geometria_08_b2003_prof_tanque",
+      "fuente": "Icfes, prueba de Profundización en Matemáticas 2003 (forma I), pregunta 113"
+    }
+  ]
+}

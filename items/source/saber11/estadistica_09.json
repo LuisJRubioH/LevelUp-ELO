@@ -1,0 +1,122 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Estadística",
+      "subtopic": "representación de datos en tablas y gráficas",
+      "content": "Para probar el efecto que tiene una vacuna aplicada a 516 ratones sanos, se realiza un experimento en un laboratorio. El experimento consiste en identificar durante algunas horas la regularidad en el porcentaje de ratones que se enferman al ser expuestos posteriormente al virus que ataca la vacuna. Las gráficas representan el porcentaje de ratones enfermos al cabo de la primera, segunda y tercera hora de iniciado el experimento: 25 %, 37,5 % y 43,75 %, respectivamente.\n\nRespecto al estado de los ratones con el paso del tiempo, NO es correcto afirmar que",
+      "options": [
+        "Al cabo de la primera hora hay 75 ratones sanos.",
+        "Al cabo de la primera hora hay 129 ratones enfermos.",
+        "Transcurridas dos horas y media hay más ratones sanos que enfermos.",
+        "Entre la segunda y la tercera hora el porcentaje de ratones enfermos aumentó en 6,25 puntos."
+      ],
+      "correct_option": "Al cabo de la primera hora hay 75 ratones sanos.",
+      "difficulty": 1200,
+      "image": "h06120_13.png",
+      "competencia": "interpretacion",
+      "contexto": "laboral",
+      "generico": true,
+      "grupo": "estadistica_09_b2006_120_ratones",
+      "fuente": "Icfes, prueba de Matemáticas 2006 (documento HIST-2006-120), pregunta 13"
+    },
+    {
+      "grade": 11,
+      "topic": "Estadística",
+      "subtopic": "representación de datos en tablas y gráficas",
+      "content": "Para probar el efecto que tiene una vacuna aplicada a 516 ratones sanos, se realiza un experimento en un laboratorio. El experimento consiste en identificar durante algunas horas la regularidad en el porcentaje de ratones que se enferman al ser expuestos posteriormente al virus que ataca la vacuna. Las gráficas representan el porcentaje de ratones enfermos al cabo de la primera, segunda y tercera hora de iniciado el experimento: 25 %, 37,5 % y 43,75 %, respectivamente.\n\nObservando los datos anteriores y considerando la regularidad en el porcentaje de ratones enfermos, un integrante del equipo de investigación representó en la última gráfica de la figura (50 %) el porcentaje de ratones enfermos al cabo de la cuarta hora de iniciado el experimento. Esta gráfica NO es correcta porque",
+      "options": [
+        "La información que se representa corresponde al porcentaje de ratones enfermos al cabo de la quinta hora de iniciado el experimento.",
+        "Al cabo de la cuarta hora de iniciado el experimento debería haber 3,125 % menos ratones enfermos que los representados.",
+        "La información que se representa corresponde al porcentaje de ratones enfermos al cabo de tres horas y media de iniciado el experimento.",
+        "Al cabo de la cuarta hora de iniciado el experimento debería haber 56,25 % de ratones enfermos."
+      ],
+      "correct_option": "Al cabo de la cuarta hora de iniciado el experimento debería haber 3,125 % menos ratones enfermos que los representados.",
+      "difficulty": 1500,
+      "image": "h06120_14.png",
+      "competencia": "argumentacion",
+      "contexto": "laboral",
+      "generico": true,
+      "grupo": "estadistica_09_b2006_120_ratones",
+      "fuente": "Icfes, prueba de Matemáticas 2006 (documento HIST-2006-120), pregunta 14"
+    },
+    {
+      "grade": 11,
+      "topic": "Estadística",
+      "subtopic": "probabilidad",
+      "content": "Para probar el efecto que tiene una vacuna aplicada a 516 ratones sanos, se realiza un experimento en un laboratorio. El experimento consiste en identificar durante algunas horas la regularidad en el porcentaje de ratones que se enferman al ser expuestos posteriormente al virus que ataca la vacuna. Las gráficas representan el porcentaje de ratones enfermos al cabo de la primera, segunda y tercera hora de iniciado el experimento: 25 %, 37,5 % y 43,75 %, respectivamente.\n\nLuego de resultar infectado con el virus, un ratón tiene tan solo un 35 % de probabilidad de sobrevivir. Según esto, si se hubiera suspendido el experimento al cabo de la primera hora de iniciado, el número de ratones vivos, unas horas más tarde, posiblemente sería 432. Esta afirmación es",
+      "options": [
+        "Falsa, porque de los 516 ratones morirían 129.",
+        "Falsa, porque al cabo de esta hora habría aproximadamente 180 ratones vivos.",
+        "Verdadera, porque sobrevivirían 65 ratones de los 387 que se contagiaron con el virus.",
+        "Verdadera, porque al cabo de esta hora lograrían sobrevivir 45 ratones de los infectados."
+      ],
+      "correct_option": "Verdadera, porque al cabo de esta hora lograrían sobrevivir 45 ratones de los infectados.",
+      "difficulty": 1550,
+      "image": "h06120_13.png",
+      "competencia": "argumentacion",
+      "contexto": "laboral",
+      "generico": true,
+      "grupo": "estadistica_09_b2006_120_ratones",
+      "fuente": "Icfes, prueba de Matemáticas 2006 (documento HIST-2006-120), pregunta 17"
+    },
+    {
+      "grade": 11,
+      "topic": "Estadística",
+      "subtopic": "conjuntos: unión, intersección y contenencia",
+      "content": "Un club deportivo realizó una encuesta a 150 personas de una comunidad acerca de los deportes que les gusta practicar. Estos son los resultados:\n\n- 30 personas practican solamente fútbol.\n- 10 personas practican solamente natación.\n- 25 personas practican solamente baloncesto.\n- 15 personas practican fútbol, baloncesto y natación.\n- 10 personas practican fútbol y natación, pero no baloncesto.\n- 20 personas practican fútbol y baloncesto, pero no natación.\n- 10 personas practican baloncesto y natación, pero no fútbol.\n- 30 personas practican deportes distintos al fútbol, la natación y el baloncesto.\n\nUsando la información obtenida en la encuesta se elaboraron las gráficas 1 y 2 de la figura. En la gráfica 2, D son las personas que practican algún deporte, F las que practican fútbol, N las que practican natación y B las que practican baloncesto. Con relación a estas gráficas, es posible afirmar que de la información de la",
+      "options": [
+        "Gráfica 2 se puede deducir que 55 personas practican solamente dos deportes.",
+        "Gráfica 2 se puede determinar el número de personas que practican solo un deporte.",
+        "Gráfica 1 se puede deducir que 40 personas no practican ninguno de los tres deportes.",
+        "Gráfica 1 se puede determinar el número de personas que practican al menos un deporte."
+      ],
+      "correct_option": "Gráfica 2 se puede determinar el número de personas que practican solo un deporte.",
+      "difficulty": 1250,
+      "image": "h06120_18.png",
+      "competencia": "interpretacion",
+      "contexto": "comunitario",
+      "generico": true,
+      "grupo": "estadistica_09_b2006_120_deportes",
+      "fuente": "Icfes, prueba de Matemáticas 2006 (documento HIST-2006-120), pregunta 18"
+    },
+    {
+      "grade": 11,
+      "topic": "Estadística",
+      "subtopic": "representación de datos en tablas y gráficas",
+      "content": "Una empresa de transporte cuenta con tres modelos de vehículos para cubrir tres rutas los lunes, miércoles y viernes. La tabla 1 muestra el número de vehículos por modelo y ruta. La tabla 2 muestra el consumo diario de gasolina (en galones) por modelo.\n\n**Tabla 1**\n\n| Ruta | Modelo A | Modelo B | Modelo C |\n|---|---|---|---|\n| 1 | 3 | 8 | 5 |\n| 2 | 0 | 9 | 8 |\n| 3 | 1 | 5 | 7 |\n\n**Tabla 2**\n\n| Modelo | Lunes | Miércoles | Viernes |\n|---|---|---|---|\n| A | 10 | 9 | 8,5 |\n| B | 7,5 | 6,4 | 7 |\n| C | 6 | 5,75 | 6 |\n\nLa afirmación «la ruta 2 es la que más gasolina gasta en la semana» es",
+      "options": [
+        "Falsa, porque es la ruta 1.",
+        "Verdadera, porque es la ruta que tiene más vehículos.",
+        "Falsa, porque esta ruta gasta menos gasolina el miércoles.",
+        "Verdadera, porque esta ruta es la que más gasolina gasta el día lunes."
+      ],
+      "correct_option": "Falsa, porque es la ruta 1.",
+      "difficulty": 1450,
+      "competencia": "argumentacion",
+      "contexto": "laboral",
+      "generico": true,
+      "grupo": "estadistica_09_b2006_123_transporte",
+      "fuente": "Icfes, prueba de Profundización en Matemáticas 2006 (documento HIST-2006-123), pregunta 98"
+    },
+    {
+      "grade": 11,
+      "topic": "Estadística",
+      "subtopic": "combinaciones y permutaciones",
+      "content": "En una institución escolar, de un grupo de 10 estudiantes conformado por 6 hombres y 4 mujeres, se van a elegir por votación: 1 personero, 1 representante al consejo directivo y 3 representantes al consejo estudiantil (para ocupar los cargos de presidente, secretario y tesorero).\n\nSi fueran elegidos 3 hombres para ocupar los cargos del consejo estudiantil, el número de consejos diferentes que se podrían formar es",
+      "options": [
+        "4",
+        "6",
+        "15",
+        "20"
+      ],
+      "correct_option": "20",
+      "difficulty": 1350,
+      "competencia": "formulacion",
+      "contexto": "comunitario",
+      "generico": false,
+      "grupo": "estadistica_09_b2006_123_votacion",
+      "fuente": "Icfes, prueba de Profundización en Matemáticas 2006 (documento HIST-2006-123), pregunta 100"
+    }
+  ]
+}
