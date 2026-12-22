@@ -92,6 +92,7 @@ CONTENT = {
     },
     # --- Bloque 3 · Apertura de KatIA + intento genuino -----------------------
     "katia": {
+        "image": "/leccion/12-alg-n5-peru/q04-terrazas-katia.webp",
         "eyebrow": "KatIA · En las terrazas de cultivo",
         "title": "La cuenta que cuadraba y no servía",
         "body": (
@@ -252,7 +253,8 @@ CONTENT = {
             "statement": "Vuelve la cuenta de la apertura. Así la cerró el encargado:",
             "latex": r"\dfrac{2x}{x-3}-1=\dfrac{6}{x-3}",
             "trap": True,
-            "image_slot": False,
+            "image_slot": True,
+            "image": "/leccion/12-alg-n5-peru/q04-trampa-renglon.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"2x-(x-3)=6\ \Rightarrow\ x+3=6\ \Rightarrow\ x=3",
             "error_note": (

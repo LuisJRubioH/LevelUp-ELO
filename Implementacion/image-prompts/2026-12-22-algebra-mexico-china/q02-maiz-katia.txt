@@ -1,0 +1,23 @@
+Referencia: Implementacion/image-prompts/referencias/katia-primer-plano-enteros.png, Implementacion/image-prompts/2026-12-18-prueba-paradas-algebra/alg-peru-00-portada-katia.png
+refined educational pixel art, high-quality narrative 16/32-bit style, with visible pixel
+clusters, clean pixelated edges, block shading and subtle dithering; NO hyperrealistic digital
+painting or smooth illustration. Keep the visual language of the existing assets: contained
+scene, few secondary characters, clear teaching objects on a table, bench, pier or floor,
+night-blue shadows, warm lamp or sun light, small teal accents on KatIA's ocular and on
+instruments.
+KatIA is an adult cyborg cat, serene and Socratic, not a childlike mascot: white face with a
+rounded adult muzzle, calm and observant expression, visible green almond-shaped eye on the
+viewer's RIGHT, teal mechanical ocular with grey plates on the viewer's LEFT, asymmetric
+orange/black marking on the forehead and ear, ear piercings. Her anatomical LEFT arm (viewer's
+right in a frontal view) is mechanical all the way through the wrist, hand and articulated
+fingers; her anatomical RIGHT arm is white fur. Never end a mechanical forearm in a fur hand;
+never mirror the face to fix the arms.
+KatIA wears an ankle-length woven wrap dress in warm earth brown, belted with a woven sash patterned in small geometric bands, and a muted plum shoulder cloth following the rule above (one complete cloth, corners knotted at centre front). Simple sandals. Ears uncovered. No royal fringe, no gold regalia.
+KatIA is an adult female scholar travelling the world; her wardrobe changes with the place, her identity never does. Her mechanical left arm (viewer's right in a frontal view) stays fully visible down to the articulated metal fingers: the sleeve on that side is short, rolled or absent. Muted plum stays as her continuity accent. If any cloth rests on her shoulders, it is one complete garment tied by its own two corners in a real cloth knot at centre front; it rests on the shoulders and upper arms, a raised arm lifts the cloth naturally with one continuous free lower hem, and the forearm emerges below that edge through no slit or artificial armhole. Secondary characters are anthropomorphic animals only, never humans: one or two bipedal cats with varied coats in plain period work clothes. No historical person, no ruler, priest or deity, no royal or ceremonial regalia, no feathered headdress, no sacred ritual, no conquest, soldiers or weapons. Everyday scholarly and trading life only, drawn with respect: no costume caricature, no tourist postcard, no exotic stereotype. No legible text, number, numeral, glyph or letter anywhere: written marks are unreadable ink or carved dashes. Describe the situation, never the solution: nothing in the picture can be counted to solve an exercise. Style negatives: no anime or chibi, no realistic humans, no smooth digital painting, no saturated neon, no hard sci-fi, no turning KatIA into a fully metal cat.
+Kusi: a sturdy grey-brown tabby cat in a plain woven tunic with small geometric bands at the hem, a small woven bag across the chest and a coiled quipu hanging at the belt.
+A maize storehouse interior: identical woven baskets of corn cobs stand in a row, and a few
+loose cobs lie on the floor. A guard cat stands beside one basket heaped so high with cobs
+that it spills over, looking confused. Kusi (as described above) explains to KatIA, who kneels
+by the loose cobs with a calm, curious look, her mechanical hand resting on a basket rim. The
+cobs are piled and cannot be counted.
+Horizontal 4:3 composition, KatIA in the foreground or mid-ground on one third of the frame.

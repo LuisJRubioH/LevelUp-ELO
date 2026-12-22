@@ -73,7 +73,7 @@ CONTENT = {
         "que marca tiene que ser igual a lo que suman las de abajo. Cuando una colgante se "
         "deshilacha, hay que averiguar cuánto marcaba. Eso es una ecuación."
     ),
-    "image": None,
+    "image": "/leccion/12-alg-n5-peru/q00-hub-quipus-katia.webp",
     "cards_hint": "Abre las cuatro salas de la casa",
     "cards_aria": "Salas de la casa de los quipus",
     "card_cta": "Entrar",
@@ -90,7 +90,8 @@ CONTENT = {
             {
                 "id": "ICE1",
                 "kind": "numeric",
-                "image_slot": False,
+                "image_slot": True,
+                "image": "/leccion/12-alg-n5-peru/q00-ice1-cuerda-total.webp",
                 "prompt": (
                     "Una cuerda del total tiene que marcar lo que suman sus tres colgantes: 23, "
                     "15 y 12. ¿Cuánto marca?"
@@ -101,7 +102,8 @@ CONTENT = {
             {
                 "id": "ICE2",
                 "kind": "single_select",
-                "image_slot": False,
+                "image_slot": True,
+                "image": "/leccion/12-alg-n5-peru/q00-ice2-colgante-deshilachada.webp",
                 "prompt": (
                     "Otra cuerda del total marca 40. Dos de sus colgantes marcan 25 y 9, y la "
                     "tercera se deshilachó. ¿Cuánto marcaba la tercera?"
@@ -116,7 +118,8 @@ CONTENT = {
             {
                 "id": "ICE3",
                 "kind": "single_select",
-                "image_slot": False,
+                "image_slot": True,
+                "image": "/leccion/12-alg-n5-peru/q00-ice3-dos-cuerdas.webp",
                 "prompt": (
                     "Un quipu cuadra. Si a la cuerda del total y a una de sus colgantes se les "
                     "añade el mismo valor, 10, ¿sigue cuadrando?"

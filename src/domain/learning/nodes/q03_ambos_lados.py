@@ -92,6 +92,7 @@ CONTENT = {
     },
     # --- Bloque 3 · Apertura de KatIA + intento genuino -----------------------
     "katia": {
+        "image": "/leccion/12-alg-n5-peru/q03-puente-katia.webp",
         "eyebrow": "KatIA · En el puente colgante",
         "title": "Las dos orillas que no se encontraron",
         "body": (
@@ -247,7 +248,8 @@ CONTENT = {
             "statement": "Vuelve la cuenta de la apertura. Así la resolvió el trenzador:",
             "latex": r"5x-3=2x+9",
             "trap": True,
-            "image_slot": False,
+            "image_slot": True,
+            "image": "/leccion/12-alg-n5-peru/q03-trampa-rollos.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"5x-3=2x+9\ \Rightarrow\ 5x+2x=9+3\ \Rightarrow\ x=\dfrac{12}{7}",
             "error_note": (
