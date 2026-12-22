@@ -1,0 +1,529 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "¿Cuál es el área de un triángulo de lados $9$, $10$ y $17$?",
+      "options": [
+        "$36$",
+        "$45$",
+        "$18$",
+        "$1\\,296$"
+      ],
+      "correct_option": "$36$",
+      "difficulty": 1400,
+      "distractores": {
+        "$45$": "Multiplica 9 por 10 y divide entre 2",
+        "$18$": "Olvida la raíz en la fórmula de Herón",
+        "$1\\,296$": "Olvida sacar la raíz"
+      },
+      "solucion": "Por la fórmula de Herón, con semiperímetro $s=18$: el área es $\\sqrt{18\\cdot9\\cdot8\\cdot1}=\\sqrt{1\\,296}=36$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Un hexágono regular tiene lado $2$. ¿Cuál es el área del triángulo cuyos vértices son tres vértices alternos del hexágono?",
+      "options": [
+        "$3\\sqrt3$",
+        "$6\\sqrt3$",
+        "$\\sqrt3$",
+        "$2\\sqrt3$"
+      ],
+      "correct_option": "$3\\sqrt3$",
+      "difficulty": 1400,
+      "distractores": {
+        "$6\\sqrt3$": "Da el área del hexágono",
+        "$\\sqrt3$": "Da el área de uno de los seis triangulitos",
+        "$2\\sqrt3$": "Usa un lado de 2 para el triángulo grande"
+      },
+      "solucion": "El hexágono tiene área $6\\cdot\\frac{\\sqrt3}4\\cdot2^2=6\\sqrt3$. El triángulo de vértices alternos deja fuera tres triángulos isósceles que, juntos, ocupan la mitad del hexágono. Su área es $3\\sqrt3$; también se ve con su lado $2\\sqrt3$: $\\frac{\\sqrt3}4\\cdot12=3\\sqrt3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "¿Cuánto mide el radio de la circunferencia inscrita en un triángulo rectángulo de catetos $20$ y $21$?",
+      "options": [
+        "$6$",
+        "$14{,}5$",
+        "$10$",
+        "$12$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1350,
+      "distractores": {
+        "$14{,}5$": "Da el radio de la circunscrita",
+        "$10$": "Toma la mitad del cateto menor",
+        "$12$": "Olvida dividir entre 2"
+      },
+      "solucion": "La hipotenusa mide $\\sqrt{400+441}=29$. En un triángulo rectángulo, el radio inscrito es $\\frac{a+b-c}2=\\frac{20+21-29}2=6$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Dos circunferencias tienen el mismo centro. Una cuerda de la mayor, tangente a la menor, mide $10$. ¿Cuál es el área de la corona entre ellas?",
+      "options": [
+        "$25\\pi$",
+        "$100\\pi$",
+        "$10\\pi$",
+        "No se puede saber"
+      ],
+      "correct_option": "$25\\pi$",
+      "difficulty": 1450,
+      "distractores": {
+        "$100\\pi$": "Usa la cuerda completa como radio",
+        "$10\\pi$": "Multiplica la cuerda por pi",
+        "No se puede saber": "Cree que faltan los radios"
+      },
+      "solucion": "Si los radios son $R$ y $r$, el radio menor llega perpendicular al punto medio de la cuerda, así que $R^2=r^2+5^2$. El área es $\\pi(R^2-r^2)=25\\pi$, sin necesidad de conocer los radios.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "áreas y perímetros",
+      "content": "Dos circunferencias de radios $4$ y $9$ son tangentes por fuera. ¿Cuánto mide el segmento de una tangente común exterior entre los dos puntos de tangencia?",
+      "options": [
+        "$12$",
+        "$13$",
+        "$5$",
+        "$\\sqrt{97}$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 1500,
+      "distractores": {
+        "$13$": "Da la distancia entre los centros",
+        "$5$": "Da solo la resta de los radios",
+        "$\\sqrt{97}$": "Usa la suma de los cuadrados de los radios"
+      },
+      "solucion": "Los centros están a $4+9=13$. Trazando por el centro menor una paralela a la tangente, queda un triángulo rectángulo de hipotenusa $13$ y cateto $9-4=5$. El otro cateto, igual al segmento pedido, es $\\sqrt{169-25}=12$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Un niño de $1$ m de estatura se aleja caminando a $1{,}2$ m/s de un poste de luz de $5$ m. ¿A qué velocidad se alarga su sombra?",
+      "options": [
+        "$0{,}3$ m/s",
+        "$1{,}2$ m/s",
+        "$1{,}5$ m/s",
+        "$0{,}24$ m/s"
+      ],
+      "correct_option": "$0{,}3$ m/s",
+      "difficulty": 1500,
+      "distractores": {
+        "$1{,}2$ m/s": "Supone que la sombra crece igual que la distancia",
+        "$1{,}5$ m/s": "Da la velocidad de la punta de la sombra",
+        "$0{,}24$ m/s": "Divide 1,2 entre 5"
+      },
+      "solucion": "Si el niño está a $d$ m del poste y su sombra mide $s$, por semejanza $\\frac s1=\\frac{s+d}5$, así que $4s=d$ y $s=\\frac d4$. La sombra crece a la cuarta parte de la velocidad del niño: $0{,}3$ m/s.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Un trapecio tiene bases de $8$ y $18$. Un segmento paralelo a las bases lo divide en dos trapecios semejantes. ¿Cuánto mide ese segmento?",
+      "options": [
+        "$12$",
+        "$13$",
+        "$10$",
+        "$\\sqrt{26}$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 1500,
+      "distractores": {
+        "$13$": "Promedia las dos bases",
+        "$10$": "Usa la media armónica",
+        "$\\sqrt{26}$": "Usa la raíz de la suma"
+      },
+      "solucion": "Si el segmento mide $x$, la semejanza pide $\\frac8x=\\frac x{18}$, así que $x^2=144$ y $x=12$: la media geométrica de las bases.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Una pirámide se corta con un plano paralelo a la base, a la mitad de su altura. ¿Qué fracción del volumen queda en la parte de abajo?",
+      "options": [
+        "$\\dfrac78$",
+        "$\\dfrac12$",
+        "$\\dfrac34$",
+        "$\\dfrac18$"
+      ],
+      "correct_option": "$\\dfrac78$",
+      "difficulty": 1300,
+      "distractores": {
+        "$\\dfrac12$": "Escala el volumen como la altura",
+        "$\\dfrac34$": "Escala el volumen como un área",
+        "$\\dfrac18$": "Da la fracción de la pirámide pequeña"
+      },
+      "solucion": "La pirámide de arriba es semejante a la completa con razón $\\frac12$, así que su volumen es $\\left(\\frac12\\right)^3=\\frac18$. Abajo queda $\\frac78$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Dos triángulos semejantes tienen razón de semejanza $3:5$, y el área del mayor es $48$ más que la del menor. ¿Cuál es el área del menor?",
+      "options": [
+        "$27$",
+        "$75$",
+        "$72$",
+        "$18$"
+      ],
+      "correct_option": "$27$",
+      "difficulty": 1350,
+      "distractores": {
+        "$75$": "Da el área del mayor",
+        "$72$": "Usa la razón de lados para las áreas",
+        "$18$": "Divide 48 entre 8 y multiplica por 3"
+      },
+      "solucion": "Las áreas están en razón $9:25$, así que valen $9k$ y $25k$. La diferencia es $16k=48$, de modo que $k=3$ y el área menor es $27$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "semejanza y Tales",
+      "content": "Un triángulo tiene un lado de $7$. Una recta paralela a ese lado divide al triángulo en dos partes de igual área. ¿Cuánto mide el segmento de esa recta dentro del triángulo?",
+      "options": [
+        "$\\dfrac{7\\sqrt2}2$",
+        "$\\dfrac72$",
+        "$\\dfrac{7}{4}$",
+        "$7\\sqrt2$"
+      ],
+      "correct_option": "$\\dfrac{7\\sqrt2}2$",
+      "difficulty": 1500,
+      "distractores": {
+        "$\\dfrac72$": "Usa la mitad del lado",
+        "$\\dfrac{7}{4}$": "Divide el lado entre 4",
+        "$7\\sqrt2$": "Multiplica por la raíz de 2"
+      },
+      "solucion": "El triángulo pequeño que corta la paralela es semejante al grande y tiene la mitad de su área, así que la razón de semejanza es $\\frac1{\\sqrt2}$. El segmento mide $\\frac7{\\sqrt2}=\\frac{7\\sqrt2}2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Un polígono regular tiene ángulos interiores de $165^\\circ$. ¿Cuántas diagonales tiene?",
+      "options": [
+        "$252$",
+        "$24$",
+        "$276$",
+        "$504$"
+      ],
+      "correct_option": "$252$",
+      "difficulty": 1450,
+      "distractores": {
+        "$24$": "Da el número de lados",
+        "$276$": "Cuenta todos los segmentos entre vértices",
+        "$504$": "Olvida dividir entre 2"
+      },
+      "solucion": "El ángulo exterior mide $15^\\circ$, así que tiene $\\frac{360}{15}=24$ lados. Las diagonales son $\\frac{24\\cdot21}2=252$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "Dos cuerdas $AB$ y $CD$ de una circunferencia se cortan en un punto interior. Los arcos $AC$ y $BD$, que quedan frente al ángulo, miden $70^\\circ$ y $110^\\circ$. ¿Cuánto mide ese ángulo entre las cuerdas?",
+      "options": [
+        "$90^\\circ$",
+        "$180^\\circ$",
+        "$20^\\circ$",
+        "$40^\\circ$"
+      ],
+      "correct_option": "$90^\\circ$",
+      "difficulty": 1350,
+      "distractores": {
+        "$180^\\circ$": "Suma los arcos sin dividir",
+        "$20^\\circ$": "Resta los arcos y divide entre 2",
+        "$40^\\circ$": "Resta los arcos sin dividir"
+      },
+      "solucion": "El ángulo entre dos cuerdas que se cortan dentro mide la semisuma de los arcos que abarcan él y su opuesto: $\\frac{70+110}2=90^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "En una circunferencia de radio $6$, un ángulo inscrito de $30^\\circ$ abarca una cuerda. ¿Cuánto mide la cuerda?",
+      "options": [
+        "$6$",
+        "$3$",
+        "$12$",
+        "$6\\sqrt3$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 1300,
+      "distractores": {
+        "$3$": "Usa el seno de 30 por el radio",
+        "$12$": "Usa el diámetro como cuerda",
+        "$6\\sqrt3$": "Usa un ángulo central de 120 grados"
+      },
+      "solucion": "El ángulo central que abarca la misma cuerda mide $60^\\circ$, así que el triángulo formado por la cuerda y los dos radios es equilátero. La cuerda mide lo mismo que el radio: $6$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "En el pentágono regular $ABCDE$, ¿cuánto mide el ángulo $\\angle ACE$?",
+      "options": [
+        "$36^\\circ$",
+        "$72^\\circ$",
+        "$108^\\circ$",
+        "$54^\\circ$"
+      ],
+      "correct_option": "$36^\\circ$",
+      "difficulty": 1350,
+      "distractores": {
+        "$72^\\circ$": "Da el ángulo central",
+        "$108^\\circ$": "Da el ángulo interior",
+        "$54^\\circ$": "Toma la mitad del ángulo interior"
+      },
+      "solucion": "Los vértices están en una circunferencia y el arco $AE$ que no contiene a $C$ mide $72^\\circ$. El ángulo inscrito $\\angle ACE$ abarca ese arco, así que mide $36^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "ángulos en la circunferencia",
+      "content": "El triángulo $ABC$ está inscrito en una circunferencia, con $\\angle C=70^\\circ$. ¿Qué ángulo forman la tangente en $A$ y el lado $AB$, del lado opuesto a $C$?",
+      "options": [
+        "$70^\\circ$",
+        "$110^\\circ$",
+        "$35^\\circ$",
+        "$140^\\circ$"
+      ],
+      "correct_option": "$70^\\circ$",
+      "difficulty": 1400,
+      "distractores": {
+        "$110^\\circ$": "Da el suplemento del ángulo",
+        "$35^\\circ$": "Toma la mitad del ángulo C",
+        "$140^\\circ$": "Da el arco AB"
+      },
+      "solucion": "El ángulo entre una tangente y una cuerda mide la mitad del arco que abarca. La cuerda $AB$ abarca un arco de $140^\\circ$, porque $\\angle C=70^\\circ$ es inscrito sobre él. Así el ángulo es $70^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "¿Cuánto vale $\\sin15^\\circ\\cos15^\\circ$?",
+      "options": [
+        "$\\dfrac14$",
+        "$\\dfrac12$",
+        "$\\dfrac{\\sqrt3}4$",
+        "$\\dfrac{\\sqrt2}4$"
+      ],
+      "correct_option": "$\\dfrac14$",
+      "difficulty": 1350,
+      "distractores": {
+        "$\\dfrac12$": "Olvida dividir entre 2",
+        "$\\dfrac{\\sqrt3}4$": "Usa el seno de 60",
+        "$\\dfrac{\\sqrt2}4$": "Usa el seno de 45"
+      },
+      "solucion": "Como $\\sin2x=2\\sin x\\cos x$, $\\sin15^\\circ\\cos15^\\circ=\\frac12\\sin30^\\circ=\\frac14$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "¿Cuánto vale $\\cos20^\\circ\\cdot\\cos40^\\circ\\cdot\\cos80^\\circ$?",
+      "options": [
+        "$\\dfrac18$",
+        "$\\dfrac14$",
+        "$\\dfrac{\\sqrt3}8$",
+        "$0$"
+      ],
+      "correct_option": "$\\dfrac18$",
+      "difficulty": 1550,
+      "distractores": {
+        "$\\dfrac14$": "Aplica el ángulo doble una vez de menos",
+        "$\\dfrac{\\sqrt3}8$": "Usa el coseno de 30",
+        "$0$": "Cree que algún factor vale 0"
+      },
+      "solucion": "Multiplicando por $\\sin20^\\circ$ y usando $2\\sin x\\cos x=\\sin2x$ tres veces: $\\sin20^\\circ\\cos20^\\circ\\cos40^\\circ\\cos80^\\circ=\\frac18\\sin160^\\circ=\\frac18\\sin20^\\circ$. Dividiendo entre $\\sin20^\\circ$, el producto es $\\frac18$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "Si $\\tan x=2$, ¿cuánto vale $\\dfrac{\\sin x+\\cos x}{\\sin x-\\cos x}$?",
+      "options": [
+        "$3$",
+        "$\\dfrac13$",
+        "$-3$",
+        "$2$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 1350,
+      "distractores": {
+        "$\\dfrac13$": "Invierte la fracción del resultado",
+        "$-3$": "Cambia el signo del resultado",
+        "$2$": "Copia el valor de la tangente"
+      },
+      "solucion": "Dividiendo arriba y abajo entre $\\cos x$: $\\frac{\\tan x+1}{\\tan x-1}=\\frac{3}{1}=3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "En un triángulo, el lado opuesto a un ángulo de $30^\\circ$ mide $10$. ¿Cuánto mide el radio de la circunferencia circunscrita?",
+      "options": [
+        "$10$",
+        "$20$",
+        "$5$",
+        "$\\dfrac{20\\sqrt3}{3}$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 1400,
+      "distractores": {
+        "$20$": "Da el diámetro en vez del radio",
+        "$5$": "Multiplica por el seno",
+        "$\\dfrac{20\\sqrt3}{3}$": "Usa el coseno de 30"
+      },
+      "solucion": "Por el teorema del seno, $\\frac a{\\sin A}=2R$: $2R=\\frac{10}{1/2}=20$, así que $R=10$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "trigonometría aplicada",
+      "content": "¿Cuántas soluciones tiene $\\sin x=\\dfrac13$ con $0\\le x\\le4\\pi$?",
+      "options": [
+        "$4$",
+        "$2$",
+        "$1$",
+        "$8$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1400,
+      "distractores": {
+        "$2$": "Mira solo una vuelta",
+        "$1$": "Solo da el arcoseno",
+        "$8$": "Cuenta cuatro por vuelta"
+      },
+      "solucion": "En cada vuelta de $2\\pi$, el seno vale $\\frac13$ en dos puntos, uno en el primer cuadrante y otro en el segundo. Con dos vueltas hay $4$ soluciones.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "¿Cuál es la excentricidad de la elipse $\\dfrac{x^2}{16}+\\dfrac{y^2}7=1$?",
+      "options": [
+        "$\\dfrac34$",
+        "$\\dfrac{\\sqrt7}4$",
+        "$\\dfrac43$",
+        "$\\dfrac{7}{16}$"
+      ],
+      "correct_option": "$\\dfrac34$",
+      "difficulty": 1350,
+      "distractores": {
+        "$\\dfrac{\\sqrt7}4$": "Divide el semieje menor entre el mayor",
+        "$\\dfrac43$": "Divide a entre c",
+        "$\\dfrac{7}{16}$": "Divide los cuadrados de los semiejes"
+      },
+      "solucion": "Con $a=4$ y $b=\\sqrt7$, la distancia del centro a cada foco es $c=\\sqrt{16-7}=3$. La excentricidad es $\\frac ca=\\frac34$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "¿Cuál es la pendiente positiva de las asíntotas de la hipérbola $\\dfrac{x^2}9-\\dfrac{y^2}{16}=1$?",
+      "options": [
+        "$\\dfrac43$",
+        "$\\dfrac34$",
+        "$\\dfrac{16}{9}$",
+        "$\\dfrac53$"
+      ],
+      "correct_option": "$\\dfrac43$",
+      "difficulty": 1300,
+      "distractores": {
+        "$\\dfrac34$": "Divide los semiejes al revés",
+        "$\\dfrac{16}{9}$": "No saca las raíces",
+        "$\\dfrac53$": "Usa c sobre a"
+      },
+      "solucion": "Las asíntotas de $\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1$ son $y=\\pm\\frac bax$. Con $a=3$ y $b=4$, la pendiente positiva es $\\frac43$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "¿Qué ecuación tiene el conjunto de puntos que están a la misma distancia del punto $(0,2)$ que de la recta $y=-2$?",
+      "options": [
+        "$x^2=8y$",
+        "$x^2=4y$",
+        "$y^2=8x$",
+        "$x^2+y^2=4$"
+      ],
+      "correct_option": "$x^2=8y$",
+      "difficulty": 1450,
+      "distractores": {
+        "$x^2=4y$": "Usa la distancia focal 1",
+        "$y^2=8x$": "Intercambia los papeles de x e y",
+        "$x^2+y^2=4$": "Piensa en una circunferencia"
+      },
+      "solucion": "Para $(x,y)$: $x^2+(y-2)^2=(y+2)^2$. Desarrollando, $x^2-4y=4y$, o sea $x^2=8y$: una parábola con foco $(0,2)$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "¿Qué tipo de triángulo forman los puntos $A=(1,1)$, $B=(5,3)$ y $C=(3,7)$?",
+      "options": [
+        "Rectángulo e isósceles",
+        "Equilátero",
+        "Rectángulo escaleno",
+        "Obtusángulo"
+      ],
+      "correct_option": "Rectángulo e isósceles",
+      "difficulty": 1350,
+      "distractores": {
+        "Equilátero": "Ve dos lados iguales y supone el tercero",
+        "Rectángulo escaleno": "No compara AB con BC",
+        "Obtusángulo": "No revisa el teorema de Pitágoras"
+      },
+      "solucion": "$AB^2=16+4=20$, $BC^2=4+16=20$ y $AC^2=4+36=40$. Hay dos lados iguales y $AB^2+BC^2=AC^2$, así que el ángulo en $B$ es recto: es rectángulo e isósceles.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "topic": "Geometría",
+      "subtopic": "geometría analítica y cónicas",
+      "content": "¿Cuál es la menor distancia entre el punto $(0,3)$ y un punto de la parábola $y=x^2$?",
+      "options": [
+        "$\\dfrac{\\sqrt{11}}2$",
+        "$3$",
+        "$\\sqrt3$",
+        "$\\dfrac{\\sqrt{10}}2$"
+      ],
+      "correct_option": "$\\dfrac{\\sqrt{11}}2$",
+      "difficulty": 1600,
+      "distractores": {
+        "$3$": "Toma el vértice de la parábola",
+        "$\\sqrt3$": "Toma el punto de la parábola a la altura 3",
+        "$\\dfrac{\\sqrt{10}}2$": "Usa t igual a 2,5 sin sumar bien"
+      },
+      "solucion": "Para $(x,x^2)$, la distancia al cuadrado es $x^2+(x^2-3)^2$. Con $t=x^2\\ge0$ queda $t+(t-3)^2=t^2-5t+9$, mínima en $t=\\frac52$, donde vale $\\frac{25}4-\\frac{25}2+9=\\frac{11}4$. La distancia mínima es $\\frac{\\sqrt{11}}2$.",
+      "fuente": "propia"
+    }
+  ]
+}
