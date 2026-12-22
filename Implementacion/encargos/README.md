@@ -93,4 +93,5 @@ a 20 se pegaron en Codex y ya están entregados y en la app.
 | # | Encargo | Estado | Verificador |
 |---|---|---|---|
 | 21 | [Correcciones del encargo 20: quitar la cruz roja y rehacer 8 imágenes flojas](ENCARGO_21_correcciones.md) | **entregado** el 2026-12-22: 15 imágenes (7 editadas, 8 rehechas), puestas en la app en el PR #305. Pedido por la dueña el 2026-12-21 | `check_encargo_21.py` |
-| 22 | [Banners ilustrados de los cursos de colegio y de concurso](ENCARGO_22_banners_de_cursos.md) | **siguiente**: 13 banners en dos lotes, escenas sin texto en lugar de los banners con fórmula. Pedido por la dueña el 2026-12-22 | `check_encargo_22.py` |
+| 22 | [Banners ilustrados de los cursos de colegio y de concurso](ENCARGO_22_banners_de_cursos.md) | **entregado** el 2026-12-22: 13 banners, puestos en la app en el PR #309. Pedido por la dueña el 2026-12-22 | `check_encargo_22.py` |
+| 23 | [Banners ilustrados de los cursos de universidad y de concurso público](ENCARGO_23_banners_universidad.md) | **siguiente**: 7 banners en un lote, del mismo estilo que los del encargo 22. Pedido por la dueña el 2026-12-22 | `check_encargo_23.py` |
