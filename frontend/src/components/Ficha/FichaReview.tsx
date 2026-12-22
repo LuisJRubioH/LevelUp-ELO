@@ -3,7 +3,8 @@
  * (spec 008 FR-088)
  * ===========================================================================
  * Se abre en línea, dentro de la práctica, para no perder la sesión. El botón que la abre lo
- * pone la práctica, junto a la ayuda de KatIA; aquí va solo la ficha abierta.
+ * pone la práctica, junto a la ayuda de KatIA; aquí va la ficha abierta, con KatIA que la muestra
+ * (encargo 25, `frontend/public/katia/katia-repasa-ficha.webp`).
  */
 
 import { useQuery } from "@tanstack/react-query";
@@ -20,5 +21,18 @@ export function FichaReview({ courseId, ficha }: { courseId: string; ficha: Fich
   });
   if (isLoading) return <p className="text-sm text-slate-400">{t("ficha.loading")}</p>;
   if (isError || !data) return <p className="text-sm text-slate-400">{t("ficha.errorTitle")}</p>;
-  return <FichaView ficha={data} compact />;
+  return (
+    <div className="flex items-start gap-3">
+      <img
+        src="/katia/katia-repasa-ficha.webp"
+        alt=""
+        aria-hidden="true"
+        className="w-14 h-14 sm:w-16 sm:h-16 shrink-0 rounded-xl object-contain"
+        loading="lazy"
+      />
+      <div className="min-w-0 flex-1">
+        <FichaView ficha={data} compact />
+      </div>
+    </div>
+  );
 }
