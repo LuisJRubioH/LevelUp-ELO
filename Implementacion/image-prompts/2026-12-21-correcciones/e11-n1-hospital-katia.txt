@@ -1,0 +1,4 @@
+Imagen editada: frontend/public/leccion/10-estadistica/e11-n1-hospital-katia.webp
+Edit this exact image locally and keep everything else identical: composition, characters, pose, objects, colours, light and pixel-art style. Remove every red cross symbol (on armbands, caps, aprons, banners, signs, frames and distant buildings) and replace each one with plain cloth or plain wall of the same colour around it; where a sign or banner would be left empty, put a small teal oil lamp drawn as a simple shape instead. No red cross, no plus sign, no medical cross of any colour anywhere. Add nothing else and change nothing else. Image 1 is KatIA's identity reference only; image 2 is the edit target. Keep KatIA's face, ocular, shawl and arms exactly as in image 2.
+Intentos: 3
+duda: Las cruces fueron eliminadas y la escena se conserva; el generador también quitó las ramas de laurel que decoraban el estandarte original.
