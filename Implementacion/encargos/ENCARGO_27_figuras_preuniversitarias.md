@@ -28,7 +28,8 @@ Cada lote es un archivo `Implementacion/encargos/encargo27/loteN.json` con:
 Hoy existen el **lote 1** (14 preguntas de estadística, 7 figuras), el **lote 2** (11 preguntas de
 geometría, 9 figuras de un tipo nuevo, `plano`: ver la Parte A2) y el **lote 3** (9 preguntas de
 álgebra y cálculo, 4 figuras, con los agregados de la Parte A3) y el **lote 4** (12 preguntas de
-estadística, 11 figuras, con los agregados de la Parte A4). El planeador agregará los siguientes
+estadística, 11 figuras, con los agregados de la Parte A4) y el **lote 5** (9 preguntas de álgebra y
+cálculo, 7 figuras, con los agregados de la Parte A5). El planeador agregará los siguientes
 en esta misma carpeta y te pasará la frase. Haz solo los lotes que existan, en orden. El script del planeador que
 escribió y comprobó cada lote está al lado (`loteN_planeador.py`): es para revisar, no lo corras ni
 lo cambies.
@@ -137,6 +138,14 @@ Tres agregados al dibujante, con su prueba cada uno:
   `y_step`, la distancia entre marcas del eje y (1 si falta; en el lote 4 hay una con `y_max` 800 y
   `y_step` 100), y `show_values`, que escribe el valor de cada barra encima de ella.
 - Un `label` de panel puede ser largo («Gráfica 1: escenario 1»): que no se salga del panel.
+
+## Parte A5 · Ejes sin números y relleno negro (en el lote 5)
+
+- Relleno nuevo `negro` (`#000000`), para las escalas gráficas de los mapas.
+- `axes` acepta `numbers`: con `false` no escribe ningún número en los ejes, solo las flechas y
+  las etiquetas (`true` si falta). Si además `grid` es `false`, no hay rejilla.
+- Las marcas y los números de los ejes van en los **múltiplos** de `step` (…, −2, −1, 1, 2, …),
+  aunque `xlim` o `ylim` empiecen en un número que no lo sea (por ejemplo −3,5).
 
 ## Parte B · Las preguntas, en cada lote
 
