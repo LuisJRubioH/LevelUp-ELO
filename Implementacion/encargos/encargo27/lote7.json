@@ -1,0 +1,959 @@
+{
+ "lote": 7,
+ "archivo_banco": "items/source/saber11/geometria_13.json",
+ "items": [
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "congruencia y semejanza",
+   "generico": false,
+   "competencia": "argumentacion",
+   "contexto": "matematico",
+   "difficulty": 1150,
+   "content": "En la figura, $F$ y $E$ están sobre el segmento $AC$, $BF\\cong ED$, $AE\\cong CF$ y $\\angle 1\\cong\\angle 2$. ¿Qué se puede afirmar con certeza?",
+   "options": [
+    "$\\angle 3\\cong\\angle 4$",
+    "$\\angle 1\\cong\\angle 5$",
+    "$\\angle 4\\cong\\angle 2$",
+    "$\\angle 3\\cong\\angle 5$"
+   ],
+   "correct_option": "$\\angle 3\\cong\\angle 4$",
+   "fuente": "Adaptada de un cuadernillo de admisión universitaria, con datos y redacción cambiados",
+   "image": "geometria_13_01.png"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "polígonos y pirámides",
+   "generico": false,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "difficulty": 850,
+   "content": "Si en un hexágono regular se trazan las tres diagonales que pasan por su centro, ¿cuántos triángulos equiláteros quedan formados?",
+   "options": [
+    "6",
+    "3",
+    "4",
+    "12"
+   ],
+   "correct_option": "6",
+   "fuente": "Adaptada de un cuadernillo de admisión universitaria, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "polígonos y pirámides",
+   "generico": false,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "difficulty": 900,
+   "content": "¿Cuánto mide cada uno de los ángulos internos de un octágono regular?",
+   "options": [
+    "135°",
+    "120°",
+    "108°",
+    "145°"
+   ],
+   "correct_option": "135°",
+   "fuente": "Adaptada de un cuadernillo de admisión universitaria, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "polígonos y pirámides",
+   "generico": false,
+   "competencia": "interpretacion",
+   "contexto": "matematico",
+   "difficulty": 950,
+   "content": "Un octaedro regular se puede armar pegando, por sus bases, dos pirámides iguales. ¿Qué forma tiene la base de cada pirámide y qué forma tienen sus caras laterales?",
+   "options": [
+    "Base cuadrada y caras de triángulos equiláteros",
+    "Base triangular y caras de triángulos isósceles",
+    "Base cuadrada y caras de triángulos rectángulos",
+    "Base triangular y caras de triángulos rectángulos"
+   ],
+   "correct_option": "Base cuadrada y caras de triángulos equiláteros",
+   "fuente": "Adaptada de un cuadernillo de admisión universitaria, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "coordenadas cartesianas",
+   "generico": true,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "difficulty": 1000,
+   "content": "El triángulo $ABC$ de la figura es equilátero, $A=(-2,0)$, $B$ está sobre el eje $x$ y $C$ sobre el eje $y$. ¿Cuáles son las coordenadas de $C$?",
+   "options": [
+    "$(0,\\,2\\sqrt{3})$",
+    "$(0,\\,2)$",
+    "$(0,\\,\\sqrt{3})$",
+    "$(2\\sqrt{3},\\,0)$"
+   ],
+   "correct_option": "$(0,\\,2\\sqrt{3})$",
+   "fuente": "Adaptada de un cuadernillo de admisión universitaria, con datos y redacción cambiados",
+   "image": "geometria_13_02.png"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "sólidos y sus medidas",
+   "generico": true,
+   "competencia": "argumentacion",
+   "contexto": "matematico",
+   "difficulty": 1100,
+   "content": "Un cono de volumen $C$, un cilindro de volumen $D$ y una esfera de volumen $E$ tienen el mismo radio $r$, y la altura del cono y la del cilindro es igual al diámetro de la esfera, como en la figura. ¿Qué igualdad es correcta?",
+   "options": [
+    "$C+E=D$",
+    "$C+D=E$",
+    "$2C=D$",
+    "$D=2E$"
+   ],
+   "correct_option": "$C+E=D$",
+   "fuente": "Adaptada de un cuadernillo de admisión universitaria, con datos y redacción cambiados",
+   "image": "geometria_13_03.png"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "transformaciones en el plano",
+   "generico": false,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "difficulty": 950,
+   "content": "Los puntos $P$, $Q$, $R$ y $S$ de la figura se trasladan 3 unidades a la izquierda y 2 unidades hacia abajo. ¿Cuáles son las coordenadas de los puntos nuevos, en el mismo orden?",
+   "options": [
+    "$(-2,\\,0)$; $(0,\\,2)$; $(2,\\,-1)$; $(-1,\\,-3)$",
+    "$(4,\\,0)$; $(6,\\,2)$; $(8,\\,-1)$; $(5,\\,-3)$",
+    "$(-1,\\,-1)$; $(1,\\,1)$; $(3,\\,-2)$; $(0,\\,-4)$",
+    "$(-2,\\,4)$; $(0,\\,6)$; $(2,\\,3)$; $(-1,\\,1)$"
+   ],
+   "correct_option": "$(-2,\\,0)$; $(0,\\,2)$; $(2,\\,-1)$; $(-1,\\,-3)$",
+   "fuente": "Adaptada de un cuadernillo de admisión universitaria, con datos y redacción cambiados",
+   "image": "geometria_13_04.png"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "transformaciones en el plano",
+   "generico": false,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "difficulty": 1050,
+   "content": "El cuadrado de la figura se refleja respecto a la recta $y=1$ y después se traslada 2 unidades a la izquierda. ¿Cuál de estos puntos es un vértice de la figura obtenida?",
+   "options": [
+    "$(0,\\,-5)$",
+    "$(2,\\,-5)$",
+    "$(-1,\\,4)$",
+    "$(4,\\,-1)$"
+   ],
+   "correct_option": "$(0,\\,-5)$",
+   "fuente": "Adaptada de un simulacro local de matemáticas, con datos y redacción cambiados",
+   "image": "geometria_13_05.png"
+  }
+ ],
+ "figures": [
+  {
+   "file": "geometria_13_01.png",
+   "kind": "plano",
+   "xlim": [
+    -1.2,
+    10.4
+   ],
+   "ylim": [
+    -1.0,
+    4.6
+   ],
+   "caption": "Figura",
+   "primitives": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       7,
+       0
+      ],
+      [
+       9,
+       3.5
+      ],
+      [
+       2,
+       3.5
+      ]
+     ],
+     "fill": "none"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      9,
+      3.5
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      3.5
+     ],
+     "to": [
+      2.7,
+      1.05
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      7,
+      0
+     ],
+     "to": [
+      6.3,
+      2.45
+     ]
+    },
+    {
+     "type": "arc",
+     "center": [
+      2.7,
+      1.05
+     ],
+     "r": 0.45,
+     "from": 105.945,
+     "to": 201.251
+    },
+    {
+     "type": "text",
+     "at": [
+      2.028,
+      1.384
+     ],
+     "text": "1",
+     "ha": "center",
+     "va": "center",
+     "size": 13
+    },
+    {
+     "type": "arc",
+     "center": [
+      6.3,
+      2.45
+     ],
+     "r": 0.45,
+     "from": 285.945,
+     "to": 381.251
+    },
+    {
+     "type": "text",
+     "at": [
+      6.972,
+      2.116
+     ],
+     "text": "2",
+     "ha": "center",
+     "va": "center",
+     "size": 13
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      0
+     ],
+     "r": 0.7,
+     "from": 21.251,
+     "to": 60.255
+    },
+    {
+     "type": "text",
+     "at": [
+      0.758,
+      0.653
+     ],
+     "text": "3",
+     "ha": "center",
+     "va": "center",
+     "size": 13
+    },
+    {
+     "type": "arc",
+     "center": [
+      9,
+      3.5
+     ],
+     "r": 0.7,
+     "from": 201.251,
+     "to": 240.255
+    },
+    {
+     "type": "text",
+     "at": [
+      8.242,
+      2.847
+     ],
+     "text": "4",
+     "ha": "center",
+     "va": "center",
+     "size": 13
+    },
+    {
+     "type": "arc",
+     "center": [
+      9,
+      3.5
+     ],
+     "r": 1.1,
+     "from": 180.0,
+     "to": 201.251
+    },
+    {
+     "type": "text",
+     "at": [
+      7.624,
+      3.242
+     ],
+     "text": "5",
+     "ha": "center",
+     "va": "center",
+     "size": 13
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1.1,
+     "from": 0.0,
+     "to": 21.251
+    },
+    {
+     "type": "text",
+     "at": [
+      1.425,
+      0.267
+     ],
+     "text": "6",
+     "ha": "center",
+     "va": "center",
+     "size": 13
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.15,
+      -0.15
+     ],
+     "text": "$A$",
+     "ha": "right",
+     "va": "top"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.9,
+      3.62
+     ],
+     "text": "$B$",
+     "ha": "right",
+     "va": "bottom"
+    },
+    {
+     "type": "text",
+     "at": [
+      9.12,
+      3.6
+     ],
+     "text": "$C$",
+     "ha": "left",
+     "va": "bottom"
+    },
+    {
+     "type": "text",
+     "at": [
+      7.12,
+      -0.15
+     ],
+     "text": "$D$",
+     "ha": "left",
+     "va": "top"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.85,
+      0.85
+     ],
+     "text": "$F$",
+     "ha": "left",
+     "va": "top"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.2,
+      2.65
+     ],
+     "text": "$E$",
+     "ha": "right",
+     "va": "bottom"
+    }
+   ]
+  },
+  {
+   "file": "geometria_13_02.png",
+   "kind": "plano",
+   "xlim": [
+    -3.5,
+    3.5
+   ],
+   "ylim": [
+    -1.0,
+    4.4
+   ],
+   "caption": "Figura",
+   "axes": {
+    "step": 1,
+    "grid": false,
+    "numbers": false,
+    "x_label": "$x$",
+    "y_label": "$y$"
+   },
+   "primitives": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       3.464
+      ]
+     ],
+     "fill": "none"
+    },
+    {
+     "type": "point",
+     "at": [
+      -2,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      2,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      3.464
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -2,
+      -0.2
+     ],
+     "text": "$A$",
+     "ha": "center",
+     "va": "top"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      -0.2
+     ],
+     "text": "$B$",
+     "ha": "center",
+     "va": "top"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.2,
+      3.514
+     ],
+     "text": "$C$",
+     "ha": "left",
+     "va": "bottom"
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.15,
+      0.2
+     ],
+     "text": "$(-2,0)$",
+     "ha": "right",
+     "va": "bottom"
+    }
+   ]
+  },
+  {
+   "file": "geometria_13_03.png",
+   "kind": "plano",
+   "xlim": [
+    -2.0,
+    9.6
+   ],
+   "ylim": [
+    -1.2,
+    3.0
+   ],
+   "primitives": [
+    {
+     "type": "segment",
+     "from": [
+      -1,
+      0
+     ],
+     "to": [
+      0,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      0
+     ],
+     "to": [
+      0,
+      2
+     ]
+    },
+    {
+     "type": "ellipse",
+     "center": [
+      0,
+      0
+     ],
+     "width": 2,
+     "height": 0.5,
+     "from": 180,
+     "to": 360
+    },
+    {
+     "type": "ellipse",
+     "center": [
+      0,
+      0
+     ],
+     "width": 2,
+     "height": 0.5,
+     "from": 0,
+     "to": 180,
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      1,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      0.05
+     ],
+     "text": "$r$",
+     "ha": "center",
+     "va": "bottom"
+    },
+    {
+     "type": "dimension",
+     "from": [
+      -1,
+      0
+     ],
+     "to": [
+      -1,
+      2
+     ],
+     "offset": [
+      -0.35,
+      0
+     ],
+     "text": "$2r$"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.55
+     ],
+     "text": "Cono",
+     "ha": "center",
+     "va": "top",
+     "bold": true
+    },
+    {
+     "type": "ellipse",
+     "center": [
+      4,
+      2
+     ],
+     "width": 2,
+     "height": 0.5
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      0
+     ],
+     "to": [
+      3,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      0
+     ],
+     "to": [
+      5,
+      2
+     ]
+    },
+    {
+     "type": "ellipse",
+     "center": [
+      4,
+      0
+     ],
+     "width": 2,
+     "height": 0.5,
+     "from": 180,
+     "to": 360
+    },
+    {
+     "type": "ellipse",
+     "center": [
+      4,
+      0
+     ],
+     "width": 2,
+     "height": 0.5,
+     "from": 0,
+     "to": 180,
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      0
+     ],
+     "to": [
+      5,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      4.5,
+      0.05
+     ],
+     "text": "$r$",
+     "ha": "center",
+     "va": "bottom"
+    },
+    {
+     "type": "dimension",
+     "from": [
+      3,
+      0
+     ],
+     "to": [
+      3,
+      2
+     ],
+     "offset": [
+      -0.35,
+      0
+     ],
+     "text": "$2r$"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      -0.55
+     ],
+     "text": "Cilindro",
+     "ha": "center",
+     "va": "top",
+     "bold": true
+    },
+    {
+     "type": "circle",
+     "center": [
+      8,
+      1
+     ],
+     "r": 1,
+     "fill": "none"
+    },
+    {
+     "type": "ellipse",
+     "center": [
+      8,
+      1
+     ],
+     "width": 2,
+     "height": 0.5,
+     "from": 180,
+     "to": 360
+    },
+    {
+     "type": "ellipse",
+     "center": [
+      8,
+      1
+     ],
+     "width": 2,
+     "height": 0.5,
+     "from": 0,
+     "to": 180,
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      8,
+      1
+     ],
+     "to": [
+      9,
+      1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "point",
+     "at": [
+      8,
+      1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      8.5,
+      1.05
+     ],
+     "text": "$r$",
+     "ha": "center",
+     "va": "bottom"
+    },
+    {
+     "type": "text",
+     "at": [
+      8,
+      -0.55
+     ],
+     "text": "Esfera",
+     "ha": "center",
+     "va": "top",
+     "bold": true
+    }
+   ]
+  },
+  {
+   "file": "geometria_13_04.png",
+   "kind": "plano",
+   "xlim": [
+    -1,
+    6.5
+   ],
+   "ylim": [
+    -2,
+    5.5
+   ],
+   "caption": "Figura",
+   "axes": {
+    "step": 1,
+    "grid": true,
+    "label_every": 1,
+    "x_label": "$x$",
+    "y_label": "$y$"
+   },
+   "primitives": [
+    {
+     "type": "point",
+     "at": [
+      1,
+      2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.15,
+      2.12
+     ],
+     "text": "$P$",
+     "ha": "left",
+     "va": "bottom"
+    },
+    {
+     "type": "point",
+     "at": [
+      3,
+      4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.15,
+      4.12
+     ],
+     "text": "$Q$",
+     "ha": "left",
+     "va": "bottom"
+    },
+    {
+     "type": "point",
+     "at": [
+      5,
+      1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      5.15,
+      1.12
+     ],
+     "text": "$R$",
+     "ha": "left",
+     "va": "bottom"
+    },
+    {
+     "type": "point",
+     "at": [
+      2,
+      -1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.15,
+      -0.88
+     ],
+     "text": "$S$",
+     "ha": "left",
+     "va": "bottom"
+    }
+   ]
+  },
+  {
+   "file": "geometria_13_05.png",
+   "kind": "plano",
+   "xlim": [
+    -1,
+    7
+   ],
+   "ylim": [
+    -1,
+    8
+   ],
+   "caption": "Figura",
+   "axes": {
+    "step": 1,
+    "grid": true,
+    "label_every": 1,
+    "x_label": "$x$",
+    "y_label": "$y$"
+   },
+   "primitives": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       1,
+       4
+      ],
+      [
+       2,
+       7
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       4,
+       3
+      ]
+     ],
+     "fill": "claro"
+    },
+    {
+     "type": "point",
+     "at": [
+      1,
+      4
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      2,
+      7
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      5,
+      6
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      4,
+      3
+     ]
+    }
+   ]
+  }
+ ]
+}

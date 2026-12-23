@@ -1,0 +1,2199 @@
+{
+ "lote": 2,
+ "archivo_banco": "items/source/saber11/geometria_12.json",
+ "items": [
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "coordenadas cartesianas",
+   "generico": true,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "difficulty": 800,
+   "content": "En un plano cartesiano con unidades en centímetros se dibuja un círculo con centro en $(0,0)$. El punto $(9,12)$ está sobre la circunferencia del círculo. ¿Cuál es el área del círculo?",
+   "options": [
+    "$225\\pi\\ \\text{cm}^2$",
+    "$144\\pi\\ \\text{cm}^2$",
+    "$81\\pi\\ \\text{cm}^2$",
+    "$441\\pi\\ \\text{cm}^2$"
+   ],
+   "correct_option": "$225\\pi\\ \\text{cm}^2$",
+   "fuente": "Adaptada de un simulacro local de matemáticas, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "teoremas de Pitágoras y Tales",
+   "generico": false,
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "difficulty": 850,
+   "content": "Una fábrica de cerámica hace baldosas en forma de rombo como la de la figura. Sus diagonales miden 10 cm y 24 cm. ¿Cuál es el perímetro de una baldosa?",
+   "options": [
+    "52 cm",
+    "26 cm",
+    "68 cm",
+    "34 cm"
+   ],
+   "correct_option": "52 cm",
+   "fuente": "Adaptada de un simulacro local de matemáticas, con datos y redacción cambiados",
+   "image": "geometria_12_01.png"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "congruencia y semejanza",
+   "generico": false,
+   "competencia": "formulacion",
+   "contexto": "comunitario",
+   "difficulty": 850,
+   "content": "A la misma hora de la mañana se midieron las sombras de dos edificios, como muestra la figura. El edificio de 15 m proyecta una sombra de 6 m. ¿Cuánto mide la sombra del edificio de 35 m?",
+   "options": [
+    "14 m",
+    "26 m",
+    "12,5 m",
+    "16 m"
+   ],
+   "correct_option": "14 m",
+   "fuente": "Adaptada de un simulacro local de matemáticas, con datos y redacción cambiados",
+   "image": "geometria_12_02.png"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "sólidos y sus medidas",
+   "generico": true,
+   "competencia": "argumentacion",
+   "contexto": "laboral",
+   "difficulty": 1000,
+   "content": "La figura muestra una lata cilíndrica de diámetro $d$ y altura $a$, y su plantilla: dos círculos y un rectángulo. Para calcular el material de la lata se siguió este procedimiento. Paso 1: $A_c=\\pi\\left(\\dfrac{d}{2}\\right)^2$. Paso 2: $A_r=\\pi\\, d\\, a$. Paso 3: $A_T=A_c+A_r$. Paso 4: $A_T=\\pi\\left(\\dfrac{d}{2}\\right)^2+\\pi\\, d\\, a=\\pi\\, d\\left(\\dfrac{d}{4}+a\\right)$. ¿Qué se puede afirmar del procedimiento?",
+   "options": [
+    "Es incorrecto, porque la plantilla tiene dos círculos y el procedimiento suma el área de uno solo.",
+    "Es correcto, porque suma el área de los círculos con el área del rectángulo.",
+    "Es incorrecto, porque el área de cada círculo es $\\pi d^2$.",
+    "Es correcto, porque el radio de cada círculo es $\\dfrac{d}{2}$."
+   ],
+   "correct_option": "Es incorrecto, porque la plantilla tiene dos círculos y el procedimiento suma el área de uno solo.",
+   "fuente": "Adaptada de un simulacro local de matemáticas, con datos y redacción cambiados",
+   "image": "geometria_12_03.png"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "teoremas de Pitágoras y Tales",
+   "generico": false,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "difficulty": 1000,
+   "content": "En el triángulo rectángulo de la figura la hipotenusa mide 2 y el cateto vertical mide $W$. ¿Qué expresión es igual a la tangente del ángulo $\\alpha$?",
+   "options": [
+    "$\\dfrac{\\sqrt{4-W^2}}{W}$",
+    "$\\dfrac{W}{\\sqrt{4-W^2}}$",
+    "$\\dfrac{2}{W}$",
+    "$\\dfrac{\\sqrt{4+W^2}}{W}$"
+   ],
+   "correct_option": "$\\dfrac{\\sqrt{4-W^2}}{W}$",
+   "fuente": "Adaptada de un simulacro local de matemáticas, con datos y redacción cambiados",
+   "image": "geometria_12_04.png"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "figuras planas y sus medidas",
+   "generico": true,
+   "competencia": "formulacion",
+   "contexto": "matematico",
+   "difficulty": 950,
+   "content": "La figura sombreada se obtuvo al recortar un semicírculo de un rectángulo de base $x$ y altura $2x$. El diámetro del semicírculo es el lado de arriba del rectángulo. ¿Cuál es el perímetro de la figura sombreada?",
+   "options": [
+    "$x\\left(5+\\dfrac{\\pi}{2}\\right)$",
+    "$x\\left(6+\\dfrac{\\pi}{2}\\right)$",
+    "$x\\left(5+\\pi\\right)$",
+    "$x\\left(3+\\dfrac{\\pi}{2}\\right)$"
+   ],
+   "correct_option": "$x\\left(5+\\dfrac{\\pi}{2}\\right)$",
+   "fuente": "Adaptada de un simulacro local de matemáticas, con datos y redacción cambiados",
+   "image": "geometria_12_05.png"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "coordenadas cartesianas",
+   "generico": true,
+   "competencia": "argumentacion",
+   "contexto": "matematico",
+   "difficulty": 1050,
+   "content": "Un estudiante dibujó el anillo sombreado de la figura. Los puntos $(x,y)$ de un círculo de radio $r$ con centro en $(0,0)$ cumplen $x^2+y^2\\le r^2$. El estudiante dice que los puntos del anillo cumplen dos condiciones. Condición 1: $x^2+y^2\\ge 1$. Condición 2: $x^2+y^2\\le 3$. Su afirmación es incorrecta. ¿Por qué?",
+   "options": [
+    "En la condición 2 falta elevar al cuadrado el radio del círculo grande.",
+    "En la condición 1 el radio del círculo pequeño debería ser el doble.",
+    "En la condición 2 el radio del círculo grande debería ser la mitad.",
+    "En la condición 1 se usó el diámetro del círculo pequeño y no su radio."
+   ],
+   "correct_option": "En la condición 2 falta elevar al cuadrado el radio del círculo grande.",
+   "fuente": "Adaptada de un simulacro local de matemáticas, con datos y redacción cambiados",
+   "image": "geometria_12_06.png"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "polígonos y pirámides",
+   "generico": false,
+   "competencia": "formulacion",
+   "contexto": "personal",
+   "difficulty": 1000,
+   "content": "Un niño quiere construir una cometa con forma de hexágono regular de lado $a=30$ cm, como el de la Figura 1. El material solo se vende en láminas circulares, así que debe recortar la cometa de un círculo, como en la Figura 2. ¿Cuál es el área del círculo más pequeño del que puede recortar la cometa?",
+   "options": [
+    "$900\\pi\\ \\text{cm}^2$",
+    "$675\\pi\\ \\text{cm}^2$",
+    "$225\\pi\\ \\text{cm}^2$",
+    "$3600\\pi\\ \\text{cm}^2$"
+   ],
+   "correct_option": "$900\\pi\\ \\text{cm}^2$",
+   "fuente": "Adaptada de un simulacro local de matemáticas, con datos y redacción cambiados",
+   "image": "geometria_12_07.png"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "teoremas de Pitágoras y Tales",
+   "generico": false,
+   "competencia": "formulacion",
+   "contexto": "laboral",
+   "difficulty": 1050,
+   "content": "Una ingeniera dibujó el esquema de la figura para estudiar cómo se desplaza una viga. El borde de abajo es un segmento recto. ¿Cuál es la distancia entre los puntos $P$ y $P'$?",
+   "options": [
+    "10 cm",
+    "8,5 cm",
+    "9 cm",
+    "13 cm"
+   ],
+   "correct_option": "10 cm",
+   "fuente": "Adaptada de un simulacro local de matemáticas, con datos y redacción cambiados",
+   "image": "geometria_12_08.png"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "coordenadas cartesianas",
+   "generico": true,
+   "competencia": "formulacion",
+   "contexto": "personal",
+   "difficulty": 900,
+   "content": "Un mapa del tesoro dice: camine 9 metros al norte, luego 3 metros al occidente, luego 3 metros al sur y por último 11 metros al oriente. Al terminar, ¿a qué distancia en línea recta está el buscador de su punto de partida?",
+   "options": [
+    "10 m",
+    "14 m",
+    "12 m",
+    "26 m"
+   ],
+   "correct_option": "10 m",
+   "fuente": "Adaptada de un simulacro local de matemáticas, con datos y redacción cambiados"
+  },
+  {
+   "grade": 11,
+   "topic": "Geometría",
+   "subtopic": "paralelismo y perpendicularidad",
+   "generico": true,
+   "competencia": "interpretacion",
+   "contexto": "matematico",
+   "difficulty": 1100,
+   "content": "Para trazar con regla y compás una recta paralela a la recta $m$ que pase por el punto $P$ se siguen estos pasos. 1) Se marca un punto $Q$ en la recta $m$. 2) Se traza el segmento $QP$. 3) Se traza la circunferencia $j$ con centro en $Q$ y radio $QP$, que corta a $m$ en $R$ y $R'$. 4) Se traza la circunferencia $k$ con centro en $P$ y radio $QP$. 5) Se traza la circunferencia $l$ con centro en $Q$ y radio $RP$, que corta a $k$ en $S$ y $T$. 6) Se traza la recta $n$ que pasa por $P$ y $S$. ¿En cuál de las gráficas la construcción está hecha como dicen los pasos?",
+   "options": [
+    "Gráfica 3",
+    "Gráfica 1",
+    "Gráfica 2",
+    "Gráfica 4"
+   ],
+   "correct_option": "Gráfica 3",
+   "fuente": "Adaptada de un simulacro local de matemáticas, con datos y redacción cambiados",
+   "image": "geometria_12_09.png"
+  }
+ ],
+ "figures": [
+  {
+   "file": "geometria_12_01.png",
+   "kind": "plano",
+   "xlim": [
+    -14,
+    16
+   ],
+   "ylim": [
+    -8.5,
+    7
+   ],
+   "caption": "Figura",
+   "primitives": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       12,
+       0
+      ],
+      [
+       0,
+       5
+      ],
+      [
+       -12,
+       0
+      ],
+      [
+       0,
+       -5
+      ]
+     ],
+     "fill": "none"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -12,
+      0
+     ],
+     "to": [
+      12,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      5
+     ],
+     "to": [
+      0,
+      -5
+     ]
+    },
+    {
+     "type": "dimension",
+     "from": [
+      -12,
+      -5
+     ],
+     "to": [
+      12,
+      -5
+     ],
+     "offset": [
+      0,
+      -2
+     ],
+     "text": "24 cm"
+    },
+    {
+     "type": "dimension",
+     "from": [
+      12,
+      5
+     ],
+     "to": [
+      12,
+      -5
+     ],
+     "offset": [
+      2,
+      0
+     ],
+     "text": "10 cm"
+    }
+   ]
+  },
+  {
+   "file": "geometria_12_02.png",
+   "kind": "plano",
+   "xlim": [
+    -3,
+    45
+   ],
+   "ylim": [
+    -5,
+    38
+   ],
+   "primitives": [
+    {
+     "type": "segment",
+     "from": [
+      -2,
+      0
+     ],
+     "to": [
+      44,
+      0
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       6,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       6,
+       15
+      ]
+     ],
+     "fill": "claro"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       6,
+       0
+      ],
+      [
+       11,
+       0
+      ],
+      [
+       11,
+       15
+      ],
+      [
+       6,
+       15
+      ]
+     ],
+     "fill": "gris"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       34,
+       0
+      ],
+      [
+       20,
+       0
+      ],
+      [
+       34,
+       35
+      ]
+     ],
+     "fill": "claro"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       34,
+       0
+      ],
+      [
+       39,
+       0
+      ],
+      [
+       39,
+       35
+      ],
+      [
+       34,
+       35
+      ]
+     ],
+     "fill": "gris"
+    },
+    {
+     "type": "dimension",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      6,
+      0
+     ],
+     "offset": [
+      0,
+      -2.2
+     ],
+     "text": "6 m"
+    },
+    {
+     "type": "dimension",
+     "from": [
+      20,
+      0
+     ],
+     "to": [
+      34,
+      0
+     ],
+     "offset": [
+      0,
+      -2.2
+     ],
+     "text": "?"
+    },
+    {
+     "type": "dimension",
+     "from": [
+      11,
+      0
+     ],
+     "to": [
+      11,
+      15
+     ],
+     "offset": [
+      2,
+      0
+     ],
+     "text": "15 m"
+    },
+    {
+     "type": "dimension",
+     "from": [
+      39,
+      0
+     ],
+     "to": [
+      39,
+      35
+     ],
+     "offset": [
+      2,
+      0
+     ],
+     "text": "35 m"
+    }
+   ]
+  },
+  {
+   "file": "geometria_12_03.png",
+   "kind": "plano",
+   "xlim": [
+    -4,
+    26
+   ],
+   "ylim": [
+    -4.5,
+    9.5
+   ],
+   "primitives": [
+    {
+     "type": "ellipse",
+     "center": [
+      0,
+      5
+     ],
+     "width": 4,
+     "height": 1.2
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2,
+      0
+     ],
+     "to": [
+      -2,
+      5
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      0
+     ],
+     "to": [
+      2,
+      5
+     ]
+    },
+    {
+     "type": "ellipse",
+     "center": [
+      0,
+      0
+     ],
+     "width": 4,
+     "height": 1.2,
+     "from": 180,
+     "to": 360
+    },
+    {
+     "type": "ellipse",
+     "center": [
+      0,
+      0
+     ],
+     "width": 4,
+     "height": 1.2,
+     "from": 0,
+     "to": 180,
+     "dashed": true
+    },
+    {
+     "type": "dimension",
+     "from": [
+      -2,
+      5.6
+     ],
+     "to": [
+      2,
+      5.6
+     ],
+     "offset": [
+      0,
+      0.6
+     ],
+     "text": "$d$"
+    },
+    {
+     "type": "dimension",
+     "from": [
+      -2,
+      0
+     ],
+     "to": [
+      -2,
+      5
+     ],
+     "offset": [
+      -0.9,
+      0
+     ],
+     "text": "$a$"
+    },
+    {
+     "type": "circle",
+     "center": [
+      7.5,
+      7.0
+     ],
+     "r": 2,
+     "fill": "none"
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.5,
+      7.0
+     ],
+     "to": [
+      9.5,
+      7.0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      7.5,
+      7.35
+     ],
+     "text": "$d$",
+     "ha": "center",
+     "va": "bottom"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       5.5,
+       0
+      ],
+      [
+       15.5,
+       0
+      ],
+      [
+       15.5,
+       5
+      ],
+      [
+       5.5,
+       5
+      ]
+     ],
+     "fill": "none"
+    },
+    {
+     "type": "circle",
+     "center": [
+      13.5,
+      -2.0
+     ],
+     "r": 2,
+     "fill": "none"
+    },
+    {
+     "type": "segment",
+     "from": [
+      11.5,
+      -2.0
+     ],
+     "to": [
+      15.5,
+      -2.0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      13.5,
+      -1.65
+     ],
+     "text": "$d$",
+     "ha": "center",
+     "va": "bottom"
+    },
+    {
+     "type": "dimension",
+     "from": [
+      5.5,
+      0
+     ],
+     "to": [
+      5.5,
+      5
+     ],
+     "offset": [
+      -0.6,
+      0
+     ],
+     "text": "$a$"
+    },
+    {
+     "type": "text",
+     "at": [
+      17.5,
+      3.5
+     ],
+     "text": "$A_c$ = área de un círculo\n$A_r$ = área del rectángulo\n$A_T$ = área total",
+     "ha": "left",
+     "va": "center",
+     "box": true
+    }
+   ]
+  },
+  {
+   "file": "geometria_12_04.png",
+   "kind": "plano",
+   "xlim": [
+    -0.3,
+    2.3
+   ],
+   "ylim": [
+    -0.25,
+    1.25
+   ],
+   "primitives": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1.732,
+       0
+      ],
+      [
+       1.732,
+       1.0
+      ]
+     ],
+     "fill": "none"
+    },
+    {
+     "type": "arc",
+     "center": [
+      1.732,
+      1.0
+     ],
+     "r": 0.18,
+     "from": -150.0,
+     "to": 270
+    },
+    {
+     "type": "text",
+     "at": [
+      1.632,
+      0.72
+     ],
+     "text": "$\\alpha$",
+     "ha": "center",
+     "va": "center"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.786,
+      0.6
+     ],
+     "text": "2",
+     "ha": "center",
+     "va": "center"
+    },
+    {
+     "type": "dimension",
+     "from": [
+      1.732,
+      0
+     ],
+     "to": [
+      1.732,
+      1.0
+     ],
+     "offset": [
+      0.15,
+      0
+     ],
+     "text": "$W$"
+    }
+   ]
+  },
+  {
+   "file": "geometria_12_05.png",
+   "kind": "plano",
+   "xlim": [
+    -1.5,
+    2.5
+   ],
+   "ylim": [
+    -0.3,
+    2.5
+   ],
+   "caption": "Figura",
+   "primitives": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "fill": "gris"
+    },
+    {
+     "type": "sector",
+     "center": [
+      0.5,
+      2
+     ],
+     "r": 0.5,
+     "from": 180,
+     "to": 360,
+     "fill": "blanco"
+    },
+    {
+     "type": "dimension",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      1,
+      2
+     ],
+     "offset": [
+      0,
+      0.18
+     ],
+     "text": "$x$"
+    },
+    {
+     "type": "dimension",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      2
+     ],
+     "offset": [
+      -0.22,
+      0
+     ],
+     "text": "$2x$"
+    }
+   ]
+  },
+  {
+   "file": "geometria_12_06.png",
+   "kind": "plano",
+   "xlim": [
+    -4,
+    4
+   ],
+   "ylim": [
+    -4,
+    4
+   ],
+   "caption": "Figura",
+   "axes": {
+    "step": 1,
+    "grid": true,
+    "x_label": "x (cm)",
+    "y_label": "y (cm)"
+   },
+   "primitives": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 3,
+     "fill": "gris"
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1,
+     "fill": "blanco"
+    }
+   ]
+  },
+  {
+   "file": "geometria_12_07.png",
+   "kind": "plano",
+   "xlim": [
+    -3.8,
+    12.3
+   ],
+   "ylim": [
+    -4.6,
+    3.4
+   ],
+   "primitives": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       3.0,
+       0.0
+      ],
+      [
+       1.5,
+       2.598
+      ],
+      [
+       -1.5,
+       2.598
+      ],
+      [
+       -3.0,
+       0.0
+      ],
+      [
+       -1.5,
+       -2.598
+      ],
+      [
+       1.5,
+       -2.598
+      ]
+     ],
+     "fill": "none"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      3.0,
+      0.0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      1.5,
+      2.598
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      -1.5,
+      2.598
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      -3.0,
+      0.0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      -1.5,
+      -2.598
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      1.5,
+      -2.598
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      -2.598
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.25,
+      -1.299
+     ],
+     "text": "$h$",
+     "ha": "left",
+     "va": "center"
+    },
+    {
+     "type": "arc",
+     "center": [
+      -3.0,
+      0.0
+     ],
+     "r": 0.45,
+     "from": -60,
+     "to": 60
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.4,
+      0.12
+     ],
+     "text": "120°",
+     "ha": "left",
+     "va": "bottom"
+    },
+    {
+     "type": "arc",
+     "center": [
+      -1.5,
+      -2.598
+     ],
+     "r": 0.45,
+     "from": 0,
+     "to": 60
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.95,
+      -2.398
+     ],
+     "text": "60°",
+     "ha": "left",
+     "va": "center"
+    },
+    {
+     "type": "dimension",
+     "from": [
+      -1.5,
+      -2.598
+     ],
+     "to": [
+      1.5,
+      -2.598
+     ],
+     "offset": [
+      0,
+      -0.55
+     ],
+     "text": "$a$"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -3.9
+     ],
+     "text": "Figura 1",
+     "ha": "center",
+     "va": "top",
+     "bold": true
+    },
+    {
+     "type": "circle",
+     "center": [
+      8.5,
+      0
+     ],
+     "r": 3,
+     "fill": "none"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       11.5,
+       0.0
+      ],
+      [
+       10.0,
+       2.598
+      ],
+      [
+       7.0,
+       2.598
+      ],
+      [
+       5.5,
+       0.0
+      ],
+      [
+       7.0,
+       -2.598
+      ],
+      [
+       10.0,
+       -2.598
+      ]
+     ],
+     "fill": "none"
+    },
+    {
+     "type": "point",
+     "at": [
+      8.5,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.5,
+      0
+     ],
+     "to": [
+      11.5,
+      0.0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.5,
+      0
+     ],
+     "to": [
+      10.0,
+      2.598
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.5,
+      0
+     ],
+     "to": [
+      7.0,
+      2.598
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.5,
+      0
+     ],
+     "to": [
+      5.5,
+      0.0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.5,
+      0
+     ],
+     "to": [
+      7.0,
+      -2.598
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.5,
+      0
+     ],
+     "to": [
+      10.0,
+      -2.598
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      8.5,
+      -3.9
+     ],
+     "text": "Figura 2",
+     "ha": "center",
+     "va": "top",
+     "bold": true
+    }
+   ]
+  },
+  {
+   "file": "geometria_12_08.png",
+   "kind": "plano",
+   "xlim": [
+    -5,
+    41
+   ],
+   "ylim": [
+    -15,
+    4.5
+   ],
+   "caption": "Figura",
+   "primitives": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       36,
+       0
+      ],
+      [
+       36,
+       -13
+      ],
+      [
+       0,
+       -4
+      ]
+     ],
+     "fill": "none"
+    },
+    {
+     "type": "segment",
+     "from": [
+      24,
+      0
+     ],
+     "to": [
+      24,
+      -10
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      24,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      24,
+      -10
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      23.3,
+      -0.6
+     ],
+     "text": "$P$",
+     "ha": "right",
+     "va": "top"
+    },
+    {
+     "type": "text",
+     "at": [
+      23.3,
+      -10.6
+     ],
+     "text": "$P'$",
+     "ha": "right",
+     "va": "top"
+    },
+    {
+     "type": "dimension",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      24,
+      0
+     ],
+     "offset": [
+      0,
+      1.8
+     ],
+     "text": "24 cm"
+    },
+    {
+     "type": "dimension",
+     "from": [
+      24,
+      0
+     ],
+     "to": [
+      36,
+      0
+     ],
+     "offset": [
+      0,
+      1.8
+     ],
+     "text": "12 cm"
+    },
+    {
+     "type": "dimension",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      -4
+     ],
+     "offset": [
+      -1.8,
+      0
+     ],
+     "text": "4 cm"
+    },
+    {
+     "type": "dimension",
+     "from": [
+      36,
+      0
+     ],
+     "to": [
+      36,
+      -13
+     ],
+     "offset": [
+      1.8,
+      0
+     ],
+     "text": "13 cm"
+    }
+   ]
+  },
+  {
+   "file": "geometria_12_09.png",
+   "kind": "plano_panels",
+   "columns": 2,
+   "panels": [
+    {
+     "label": "Gráfica 1",
+     "xlim": [
+      -4.2,
+      4.2
+     ],
+     "ylim": [
+      -2.9,
+      4.1
+     ],
+     "primitives": [
+      {
+       "type": "segment",
+       "from": [
+        -4.0,
+        0.0
+       ],
+       "to": [
+        4.0,
+        0.0
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        3.9,
+        -0.15
+       ],
+       "text": "$m$",
+       "ha": "right",
+       "va": "top"
+      },
+      {
+       "type": "segment",
+       "from": [
+        0.0,
+        0.0
+       ],
+       "to": [
+        -1.6,
+        1.2
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        -1.6,
+        1.2
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        -2.0,
+        0.0
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        2.0,
+        0.0
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        0.12,
+        -0.15
+       ],
+       "text": "$Q$",
+       "ha": "left",
+       "va": "top"
+      },
+      {
+       "type": "text",
+       "at": [
+        -1.72,
+        1.3
+       ],
+       "text": "$P$",
+       "ha": "right",
+       "va": "bottom"
+      },
+      {
+       "type": "text",
+       "at": [
+        -2.12,
+        -0.12
+       ],
+       "text": "$R$",
+       "ha": "right",
+       "va": "top"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.12,
+        0.1
+       ],
+       "text": "$R'$",
+       "ha": "left",
+       "va": "bottom"
+      },
+      {
+       "type": "circle",
+       "center": [
+        0.0,
+        0.0
+       ],
+       "r": 2.0,
+       "fill": "none"
+      },
+      {
+       "type": "text",
+       "at": [
+        1.5,
+        -1.5
+       ],
+       "text": "$j$",
+       "ha": "left",
+       "va": "top"
+      },
+      {
+       "type": "circle",
+       "center": [
+        -1.6,
+        1.2
+       ],
+       "r": 2.0,
+       "fill": "none"
+      },
+      {
+       "type": "text",
+       "at": [
+        -3.05,
+        2.65
+       ],
+       "text": "$k$",
+       "ha": "right",
+       "va": "bottom"
+      },
+      {
+       "type": "circle",
+       "center": [
+        -1.6,
+        1.2
+       ],
+       "r": 1.265,
+       "fill": "none"
+      },
+      {
+       "type": "text",
+       "at": [
+        -1.25,
+        2.485
+       ],
+       "text": "$l$",
+       "ha": "left",
+       "va": "bottom"
+      },
+      {
+       "type": "segment",
+       "from": [
+        -4.0,
+        2.0
+       ],
+       "to": [
+        4.0,
+        -0.667
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        -3.9,
+        2.12
+       ],
+       "text": "$n$",
+       "ha": "left",
+       "va": "bottom"
+      }
+     ]
+    },
+    {
+     "label": "Gráfica 2",
+     "xlim": [
+      -4.2,
+      4.2
+     ],
+     "ylim": [
+      -2.9,
+      4.1
+     ],
+     "primitives": [
+      {
+       "type": "segment",
+       "from": [
+        -4.0,
+        0.0
+       ],
+       "to": [
+        4.0,
+        0.0
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        3.9,
+        -0.15
+       ],
+       "text": "$m$",
+       "ha": "right",
+       "va": "top"
+      },
+      {
+       "type": "segment",
+       "from": [
+        0.0,
+        0.0
+       ],
+       "to": [
+        -1.6,
+        1.2
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        -1.6,
+        1.2
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        -2.0,
+        0.0
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        2.0,
+        0.0
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        0.12,
+        -0.15
+       ],
+       "text": "$Q$",
+       "ha": "left",
+       "va": "top"
+      },
+      {
+       "type": "text",
+       "at": [
+        -1.72,
+        1.3
+       ],
+       "text": "$P$",
+       "ha": "right",
+       "va": "bottom"
+      },
+      {
+       "type": "text",
+       "at": [
+        -2.12,
+        -0.12
+       ],
+       "text": "$R$",
+       "ha": "right",
+       "va": "top"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.12,
+        0.1
+       ],
+       "text": "$R'$",
+       "ha": "left",
+       "va": "bottom"
+      },
+      {
+       "type": "circle",
+       "center": [
+        0.0,
+        0.0
+       ],
+       "r": 2.0,
+       "fill": "none"
+      },
+      {
+       "type": "text",
+       "at": [
+        1.5,
+        -1.5
+       ],
+       "text": "$j$",
+       "ha": "left",
+       "va": "top"
+      },
+      {
+       "type": "circle",
+       "center": [
+        -1.6,
+        1.2
+       ],
+       "r": 2.0,
+       "fill": "none"
+      },
+      {
+       "type": "text",
+       "at": [
+        -3.05,
+        2.65
+       ],
+       "text": "$k$",
+       "ha": "right",
+       "va": "bottom"
+      },
+      {
+       "type": "point",
+       "at": [
+        0.239,
+        1.986
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        0.359,
+        2.106
+       ],
+       "text": "$T$",
+       "ha": "left",
+       "va": "bottom"
+      },
+      {
+       "type": "segment",
+       "from": [
+        -4.0,
+        0.175
+       ],
+       "to": [
+        4.0,
+        3.592
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        3.9,
+        3.712
+       ],
+       "text": "$n$",
+       "ha": "right",
+       "va": "bottom"
+      }
+     ]
+    },
+    {
+     "label": "Gráfica 3",
+     "xlim": [
+      -4.2,
+      4.2
+     ],
+     "ylim": [
+      -2.9,
+      4.1
+     ],
+     "primitives": [
+      {
+       "type": "segment",
+       "from": [
+        -4.0,
+        0.0
+       ],
+       "to": [
+        4.0,
+        0.0
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        3.9,
+        -0.15
+       ],
+       "text": "$m$",
+       "ha": "right",
+       "va": "top"
+      },
+      {
+       "type": "segment",
+       "from": [
+        0.0,
+        0.0
+       ],
+       "to": [
+        -1.6,
+        1.2
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        -1.6,
+        1.2
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        -2.0,
+        0.0
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        2.0,
+        0.0
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        0.12,
+        -0.15
+       ],
+       "text": "$Q$",
+       "ha": "left",
+       "va": "top"
+      },
+      {
+       "type": "text",
+       "at": [
+        -1.72,
+        1.3
+       ],
+       "text": "$P$",
+       "ha": "right",
+       "va": "bottom"
+      },
+      {
+       "type": "text",
+       "at": [
+        -2.12,
+        -0.12
+       ],
+       "text": "$R$",
+       "ha": "right",
+       "va": "top"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.12,
+        0.1
+       ],
+       "text": "$R'$",
+       "ha": "left",
+       "va": "bottom"
+      },
+      {
+       "type": "circle",
+       "center": [
+        0.0,
+        0.0
+       ],
+       "r": 2.0,
+       "fill": "none"
+      },
+      {
+       "type": "text",
+       "at": [
+        1.5,
+        -1.5
+       ],
+       "text": "$j$",
+       "ha": "left",
+       "va": "top"
+      },
+      {
+       "type": "circle",
+       "center": [
+        -1.6,
+        1.2
+       ],
+       "r": 2.0,
+       "fill": "none"
+      },
+      {
+       "type": "text",
+       "at": [
+        -3.05,
+        2.65
+       ],
+       "text": "$k$",
+       "ha": "right",
+       "va": "bottom"
+      },
+      {
+       "type": "circle",
+       "center": [
+        0.0,
+        0.0
+       ],
+       "r": 1.265,
+       "fill": "none"
+      },
+      {
+       "type": "text",
+       "at": [
+        0.5,
+        -1.315
+       ],
+       "text": "$l$",
+       "ha": "left",
+       "va": "top"
+      },
+      {
+       "type": "point",
+       "at": [
+        0.4,
+        1.2
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        0.52,
+        1.32
+       ],
+       "text": "$S$",
+       "ha": "left",
+       "va": "bottom"
+      },
+      {
+       "type": "point",
+       "at": [
+        -1.04,
+        -0.72
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.92,
+        -0.87
+       ],
+       "text": "$T$",
+       "ha": "left",
+       "va": "top"
+      },
+      {
+       "type": "segment",
+       "from": [
+        -4.0,
+        1.2
+       ],
+       "to": [
+        4.0,
+        1.2
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        3.9,
+        1.32
+       ],
+       "text": "$n$",
+       "ha": "right",
+       "va": "bottom"
+      }
+     ]
+    },
+    {
+     "label": "Gráfica 4",
+     "xlim": [
+      -4.2,
+      4.2
+     ],
+     "ylim": [
+      -2.9,
+      4.1
+     ],
+     "primitives": [
+      {
+       "type": "segment",
+       "from": [
+        -4.0,
+        0.0
+       ],
+       "to": [
+        4.0,
+        0.0
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        3.9,
+        -0.15
+       ],
+       "text": "$m$",
+       "ha": "right",
+       "va": "top"
+      },
+      {
+       "type": "segment",
+       "from": [
+        0.0,
+        0.0
+       ],
+       "to": [
+        -1.6,
+        1.2
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        -1.6,
+        1.2
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        -2.0,
+        0.0
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        2.0,
+        0.0
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        0.12,
+        -0.15
+       ],
+       "text": "$Q$",
+       "ha": "left",
+       "va": "top"
+      },
+      {
+       "type": "text",
+       "at": [
+        -1.72,
+        1.3
+       ],
+       "text": "$P$",
+       "ha": "right",
+       "va": "bottom"
+      },
+      {
+       "type": "text",
+       "at": [
+        -2.12,
+        -0.12
+       ],
+       "text": "$R$",
+       "ha": "right",
+       "va": "top"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.12,
+        0.1
+       ],
+       "text": "$R'$",
+       "ha": "left",
+       "va": "bottom"
+      },
+      {
+       "type": "circle",
+       "center": [
+        0.0,
+        0.0
+       ],
+       "r": 2.0,
+       "fill": "none"
+      },
+      {
+       "type": "text",
+       "at": [
+        1.5,
+        -1.5
+       ],
+       "text": "$j$",
+       "ha": "left",
+       "va": "top"
+      },
+      {
+       "type": "circle",
+       "center": [
+        -1.6,
+        1.2
+       ],
+       "r": 2.0,
+       "fill": "none"
+      },
+      {
+       "type": "text",
+       "at": [
+        -3.05,
+        2.65
+       ],
+       "text": "$k$",
+       "ha": "right",
+       "va": "bottom"
+      },
+      {
+       "type": "circle",
+       "center": [
+        0.0,
+        0.0
+       ],
+       "r": 1.265,
+       "fill": "none"
+      },
+      {
+       "type": "text",
+       "at": [
+        0.5,
+        -1.315
+       ],
+       "text": "$l$",
+       "ha": "left",
+       "va": "top"
+      },
+      {
+       "type": "point",
+       "at": [
+        0.4,
+        1.2
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        0.52,
+        1.32
+       ],
+       "text": "$S$",
+       "ha": "left",
+       "va": "bottom"
+      },
+      {
+       "type": "point",
+       "at": [
+        -1.04,
+        -0.72
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.92,
+        -0.87
+       ],
+       "text": "$T$",
+       "ha": "left",
+       "va": "top"
+      },
+      {
+       "type": "segment",
+       "from": [
+        -2.388,
+        3.9
+       ],
+       "to": [
+        -0.462,
+        -2.7
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        -2.288,
+        4.02
+       ],
+       "text": "$n$",
+       "ha": "left",
+       "va": "bottom"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
