@@ -88,6 +88,7 @@ CONTENT = {
     },
     # --- Bloque 3 · Apertura de KatIA + intento genuino -----------------------
     "katia": {
+        "image": "/leccion/12-alg-n5-peru/q02-maiz-katia.webp",
         "eyebrow": "KatIA · En el depósito de maíz",
         "title": "El guardián que pasó el 5 al otro lado",
         "body": (
@@ -251,7 +252,8 @@ CONTENT = {
             ),
             "latex": r"3x+5=20",
             "trap": True,
-            "image_slot": False,
+            "image_slot": True,
+            "image": "/leccion/12-alg-n5-peru/q02-trampa-cestos.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"3x+5=20\ \Rightarrow\ 3x=20+5\ \Rightarrow\ x=25-3=22",
             "error_note": (

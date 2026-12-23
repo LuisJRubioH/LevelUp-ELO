@@ -90,6 +90,7 @@ CONTENT = {
     },
     # --- Bloque 3 · Apertura de KatIA + intento genuino -----------------------
     "katia": {
+        "image": "/leccion/13-alg-n6-islas/i03-arrecifes-katia.webp",
         "eyebrow": "KatIA · En el paso entre arrecifes",
         "title": "La embarcación que rozó el coral",
         "body": (
@@ -246,7 +247,8 @@ CONTENT = {
             ),
             "latex": r"2<p-1\le 8",
             "trap": True,
-            "image_slot": False,
+            "image_slot": True,
+            "image": "/leccion/13-alg-n6-islas/i03-trampa-boya.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"2<p-1\le 8\ \Rightarrow\ 2<p\le 9",
             "error_note": (

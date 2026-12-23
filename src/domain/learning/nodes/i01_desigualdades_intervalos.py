@@ -88,6 +88,7 @@ CONTENT = {
     },
     # --- Bloque 3 · Apertura de KatIA + intento genuino -----------------------
     "katia": {
+        "image": "/leccion/13-alg-n6-islas/i01-mareas-katia.webp",
         "eyebrow": "KatIA · En el muelle de las mareas",
         "title": "La marca pintada de más",
         "body": (
@@ -245,7 +246,8 @@ CONTENT = {
             ),
             "latex": r"x>2",
             "trap": True,
-            "image_slot": False,
+            "image_slot": True,
+            "image": "/leccion/13-alg-n6-islas/i01-trampa-punto.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"x>2\ \Rightarrow\ [2,\,+\infty)",
             "error_note": (

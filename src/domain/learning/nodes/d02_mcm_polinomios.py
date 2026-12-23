@@ -89,6 +89,7 @@ CONTENT = {
     },
     # --- Bloque 3 · Apertura de KatIA + intento genuino -----------------------
     "katia": {
+        "image": "/leccion/11-alg-n4-mexico/d02-calendarios-katia.webp",
         "eyebrow": "KatIA · En la plaza de los dos calendarios",
         "title": "La fecha que llegó cinco veces tarde",
         "body": (
@@ -252,7 +253,8 @@ CONTENT = {
             ),
             "latex": r"(x-3)^{2},\quad x^{2}-9",
             "trap": True,
-            "image_slot": False,
+            "image_slot": True,
+            "image": "/leccion/11-alg-n4-mexico/d02-trampa-piedra.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"\text{MCM}=(x-3)^{2}(x-3)(x+3)=(x-3)^{3}(x+3)",
             "error_note": (

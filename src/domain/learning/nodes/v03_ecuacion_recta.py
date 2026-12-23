@@ -95,6 +95,7 @@ CONTENT = {
     },
     # --- Bloque 3 · Apertura de KatIA + intento genuino -----------------------
     "katia": {
+        "image": "/leccion/14-alg-n7-china/v03-catastro-katia.webp",
         "eyebrow": "KatIA · En la oficina de los catastros",
         "title": "Los dos números en el sitio cambiado",
         "body": (
@@ -256,7 +257,8 @@ CONTENT = {
             ),
             "latex": r"y=5x+2",
             "trap": True,
-            "image_slot": False,
+            "image_slot": True,
+            "image": "/leccion/14-alg-n7-china/v03-trampa-sello.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"y=5x+2",
             "error_note": (

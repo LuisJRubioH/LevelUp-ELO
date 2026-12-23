@@ -98,6 +98,7 @@ CONTENT = {
     },
     # --- Bloque 3 · Apertura de KatIA + intento genuino -----------------------
     "katia": {
+        "image": "/leccion/11-alg-n4-mexico/d03-cacao-katia.webp",
         "eyebrow": "KatIA · En el mercado del cacao",
         "title": "El saldo que se quedó corto",
         "body": (
@@ -264,7 +265,8 @@ CONTENT = {
             ),
             "latex": r"\dfrac{3}{x-2}-\dfrac{x+1}{x^{2}-2x}",
             "trap": True,
-            "image_slot": False,
+            "image_slot": True,
+            "image": "/leccion/11-alg-n4-mexico/d03-trampa-tablilla.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"\dfrac{3x-x+1}{x(x-2)}=\dfrac{2x+1}{x(x-2)}",
             "error_note": (

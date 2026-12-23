@@ -94,6 +94,7 @@ CONTENT = {
     },
     # --- Bloque 3 · Apertura de KatIA + intento genuino -----------------------
     "katia": {
+        "image": "/leccion/12-alg-n5-peru/q01-cuerda-madre-katia.webp",
         "eyebrow": "KatIA · Junto a la cuerda madre",
         "title": "El aprendiz que buscaba un nudo que no faltaba",
         "body": (
@@ -253,7 +254,8 @@ CONTENT = {
             ),
             "latex": r"2(x+3)=2x+6",
             "trap": True,
-            "image_slot": False,
+            "image_slot": True,
+            "image": "/leccion/12-alg-n5-peru/q01-trampa-cero.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"2x+6=2x+6\ \Rightarrow\ 2x-2x=6-6\ \Rightarrow\ 0=0\ \Rightarrow\ x=0",
             "error_note": (

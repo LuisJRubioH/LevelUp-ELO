@@ -98,6 +98,7 @@ CONTENT = {
     },
     # --- Bloque 3 · Apertura de KatIA + intento genuino -----------------------
     "katia": {
+        "image": "/leccion/11-alg-n4-mexico/d04-escalinata-katia.webp",
         "eyebrow": "KatIA · En la escalinata del templo",
         "title": "La cuenta que subía sola",
         "body": (
@@ -265,7 +266,8 @@ CONTENT = {
             ),
             "latex": r"\dfrac{\;\dfrac{x-1}{x+3}\;}{\;\dfrac{x+3}{x-1}\;}",
             "trap": True,
-            "image_slot": False,
+            "image_slot": True,
+            "image": "/leccion/11-alg-n4-mexico/d04-trampa-tachado.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": (r"\dfrac{\;\dfrac{x-1}{x+3}\;}{\;\dfrac{x+3}{x-1}\;}=1"),
             "error_note": (

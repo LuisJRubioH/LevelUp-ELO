@@ -102,6 +102,7 @@ CONTENT = {
     },
     # --- Bloque 3 · Apertura de KatIA + intento genuino -----------------------
     "katia": {
+        "image": "/leccion/14-alg-n7-china/v01-reloj-agua-katia.webp",
         "eyebrow": "KatIA · En el patio del reloj de agua",
         "title": "La vigilia que marcó dos alturas",
         "body": (
@@ -265,7 +266,8 @@ CONTENT = {
             ),
             "latex": r"(1,5),\ (2,7),\ (2,8),\ (3,9)",
             "trap": True,
-            "image_slot": False,
+            "image_slot": True,
+            "image": "/leccion/14-alg-n7-china/v01-trampa-columnas.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"\{(1,5),(2,7),(2,8),(3,9)\}\ \text{es función}",
             "error_note": (

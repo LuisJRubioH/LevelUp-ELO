@@ -98,6 +98,7 @@ CONTENT = {
     },
     # --- Bloque 3 · Apertura de KatIA + intento genuino -----------------------
     "katia": {
+        "image": "/leccion/14-alg-n7-china/v04-mesa-varillas-katia.webp",
         "eyebrow": "KatIA · En la mesa de las varillas",
         "title": "La fila que cuadró y la que no",
         "body": (
@@ -258,7 +259,8 @@ CONTENT = {
             ),
             "latex": r"\begin{cases}x+y=10\\2x-y=5\end{cases}",
             "trap": True,
-            "image_slot": False,
+            "image_slot": True,
+            "image": "/leccion/14-alg-n7-china/v04-trampa-fila.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"7+3=10\ \checkmark\ \Rightarrow\ (7,3)\ \text{es la solución}",
             "error_note": (

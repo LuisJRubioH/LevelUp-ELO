@@ -75,7 +75,7 @@ CONTENT = {
         "se inclina, en la oficina cómo se escribe, y en la mesa del fondo qué pasa cuando "
         "dos reglas tienen que cumplirse juntas."
     ),
-    "image": None,
+    "image": "/leccion/14-alg-n7-china/z00-hub-pabellon-katia.webp",
     "cards_hint": "Abre las cuatro salas del pabellón",
     "cards_aria": "Salas del pabellón",
     "card_cta": "Entrar",
@@ -92,7 +92,8 @@ CONTENT = {
             {
                 "id": "ICE1",
                 "kind": "numeric",
-                "image_slot": False,
+                "image_slot": True,
+                "image": "/leccion/14-alg-n7-china/z00-ice1-varillas.webp",
                 "prompt": (
                     "En el patio, el agua de una vasija sube 3 marcas cada hora. Si al salir "
                     "el sol estaba en la marca 0, ¿en qué marca está a las 4 horas?"
@@ -103,7 +104,8 @@ CONTENT = {
             {
                 "id": "ICE2",
                 "kind": "single_select",
-                "image_slot": False,
+                "image_slot": True,
+                "image": "/leccion/14-alg-n7-china/z00-ice2-libro.webp",
                 "prompt": (
                     "Dos tramos de muralla suben 4 palmos cada uno. El primero lo hace en "
                     "10 pasos y el segundo en 8 pasos. ¿Cuál es más empinado?"
@@ -118,7 +120,8 @@ CONTENT = {
             {
                 "id": "ICE3",
                 "kind": "single_select",
-                "image_slot": False,
+                "image_slot": True,
+                "image": "/leccion/14-alg-n7-china/z00-ice3-cuatro-puertas.webp",
                 "prompt": (
                     "Un grupo compra algo entre todos. Si cada uno pone 7 monedas, faltan 4; "
                     "si cada uno pone 8, sobran 3. ¿Cuántas personas hay en el grupo?"
