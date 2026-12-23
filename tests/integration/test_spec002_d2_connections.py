@@ -52,6 +52,8 @@ HOT_READS = {
     "get_education_level": lambda uid: (uid,),
     # Spec 008 FR-042: /stats reads the student's results per subtopic.
     "get_subtopic_attempts": lambda uid: (uid,),
+    # Spec 008 VE (FR-128, FR-129): the route and practice of a step read the answers in order.
+    "get_subtopic_answer_sequence": lambda uid: (uid, "algebra_basica"),
     # Spec 007 M (FR-031, FR-032): a League match reads the pair's day and the items seen.
     "get_pvp_pair_matches_since": lambda uid: (uid, uid, datetime.now(timezone.utc)),
     "get_item_ids_seen_since": lambda uid: ([uid], "algebra_basica", datetime.now(timezone.utc)),

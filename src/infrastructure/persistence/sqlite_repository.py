@@ -1745,6 +1745,29 @@ class SQLiteRepository:
         finally:
             conn.close()
 
+    @_read_only
+    def get_subtopic_answer_sequence(self, user_id, course_id) -> list:
+        """Spec 008 FR-128, FR-129 (delivery VE): the student's valid answers to items of
+        `course_id` that have a subtopic, oldest first — topic, subtopic, item and whether it was
+        right. The route reads consecutive answers from it and practice the item answered last."""
+        conn = self.get_connection()
+        try:
+            conn.row_factory = sqlite3.Row
+            rows = conn.execute(
+                """
+            SELECT i.topic, i.subtopic, a.item_id, a.is_correct
+            FROM attempts a
+            JOIN items i ON i.id = a.item_id
+            WHERE a.user_id = ? AND i.course_id = ? AND COALESCE(a.elo_valid, 1) = 1
+              AND i.subtopic IS NOT NULL
+            ORDER BY a.timestamp ASC, a.id ASC
+                """,
+                (user_id, course_id),
+            ).fetchall()
+            return [{**dict(row), "is_correct": bool(row["is_correct"])} for row in rows]
+        finally:
+            conn.close()
+
     def merge_fine_topic_ratings(self, regrouping: dict, apply: bool = False) -> int:
         """Spec 008 T, rule A (owner, 2026-10-20): per student and course, the stored ratings of
         the old fine topics of one coarse topic become one coarse row — the mean rating, the

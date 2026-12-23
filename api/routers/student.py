@@ -109,7 +109,7 @@ from api.schemas.student import (
 from src.application.services.rating_read_service import RatingReadService
 from src.application.services.student_service import NoTeacherForCourse, StudentService
 from src.application.services.study_report_service import StudyReportService
-from src.domain.bank.ruta_10_11 import route_steps
+from src.domain.bank.ruta_10_11 import best_run, route_steps
 from src.domain.elo.model import diagnostic_baseline
 from src.domain.exams.attempts import attempts_left, may_start, rules_or_default
 from src.domain.exams.draw import draw_items, draw_open_questions
@@ -2240,6 +2240,12 @@ def _course_route(repo, user_id, course_id: str, items: list[dict] | None = None
         if user_id is not None
         else {}
     )
+    # Spec 008 FR-128 (delivery VE): the best run of consecutive answers of each subtopic.
+    by_subtopic: dict[tuple[str, str], list[bool]] = {}
+    if user_id is not None:
+        for r in repo.get_subtopic_answer_sequence(user_id, course_id):
+            by_subtopic.setdefault((r["topic"], r["subtopic"]), []).append(bool(r["is_correct"]))
+    runs = {key: best_run(results) for key, results in by_subtopic.items()}
     mapped = steps[0].course_id
     entry = {lid: lesson for lid, lesson in lessons().items() if lesson.course_id == mapped}
     # Spec 008 FR-097: the entry lessons the student marked read in this course.
@@ -2260,6 +2266,7 @@ def _course_route(repo, user_id, course_id: str, items: list[dict] | None = None
         read_lessons=read,
         every_step=every_step(),
         preview=user_id is None,
+        runs=runs,
     )
     out = []
     for row in rows:

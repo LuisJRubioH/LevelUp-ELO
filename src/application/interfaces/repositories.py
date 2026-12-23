@@ -63,6 +63,7 @@ class IStudentRepository(Protocol):
     def redeem_group_invitation(self, user_id, token) -> dict: ...  # spec 001 FR-028q
     def get_student_group(self, user_id) -> dict | None: ...  # spec 001 FR-028v
     def get_subtopic_attempts(self, user_id) -> list: ...
+    def get_subtopic_answer_sequence(self, user_id, course_id) -> list: ...  # spec 008 VE
 
     # Spec 007 FR-070: the League's answers for study (StudyReportService)
     def get_league_answers(self, user_id) -> list: ...

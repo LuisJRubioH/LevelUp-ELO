@@ -60,7 +60,10 @@ paso» (`test_the_optional_complex_detour_is_never_the_next_step`).
 **La ruta de 10.° y 11.°** no son nodos: son los pasos del mapa de contenido (spec 008 RM,
 `src/domain/bank/ruta_10_11.py`). Desde el 2026-12-18 (delivery EU, FR-117) se bloquean como en
 8.°, pero **por unidad**: el primer paso de cada unidad está abierto y los demás se abren al
-completar el anterior; un paso ya completado sigue completado. El cartel de cada unidad abre su
+completar el anterior; un paso ya completado sigue completado. Un paso de subtema se completa
+con 5 respuestas y 70 % de aciertos, o, desde el 2026-12-23 (delivery VE, FR-128), con 4 aciertos
+en 5 respuestas seguidas; y cuando el estudiante ya vio todas sus preguntas, la práctica no repite
+las de sus últimas respuestas (FR-129). El cartel de cada unidad abre su
 escena (`UnitScene.tsx`), con el dibujo de cada paso según `sceneImages.ts`. Desde el
 2026-12-19 (delivery PU) el mapa abre con la portada del curso y cada escena con la imagen de
 KatIA de su unidad (`unitImages.ts`). Desde el 2026-12-19 (delivery HN) una unidad puede traer

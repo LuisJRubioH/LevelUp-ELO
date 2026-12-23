@@ -78,6 +78,7 @@ class StudentService:
         session_wrong_timestamps = session_wrong_timestamps or {}
 
         pool = self.repository.get_items_from_db(course_id=course_id, block=block)
+        narrowed_to_subtopic = False
         # Refuerzo desde el mapa: restringir a un tópico del curso.
         # Solo si quedan ítems — evita un pool vacío por un tópico inexistente.
         if topic_filter:
@@ -88,6 +89,7 @@ class StudentService:
                     by_subtopic = [i for i in pool if i.get("subtopic") == subtopic_filter]
                     if by_subtopic:
                         pool = by_subtopic
+                        narrowed_to_subtopic = True
 
         answered_ids = set(self.repository.get_answered_item_ids(student_id))
         current_elo = self.ratings.selection_rating(student_id, course_id, topic_filter)
@@ -123,6 +125,10 @@ class StudentService:
         if not filtered:
             if current_elo < 1800:
                 filtered = eligible or pool
+                if narrowed_to_subtopic:
+                    filtered = self._rotate_step_items(
+                        student_id, course_id, topic_filter, subtopic_filter, filtered
+                    )
             else:
                 return None, "mastery"
 
@@ -141,6 +147,20 @@ class StudentService:
             )
             return item_data, "ok"
         return None, "empty"
+
+    def _rotate_step_items(self, student_id, course_id, topic, subtopic, candidates):
+        """Spec 008 FR-129 (delivery VE): a route step whose items the student has all seen
+        serves, of `candidates`, none of the items of its last answers to the step — up to three,
+        and never all of them — so the same question does not come back twice in a row."""
+        if len(candidates) < 2:
+            return candidates
+        recent = [
+            row["item_id"]
+            for row in self.repository.get_subtopic_answer_sequence(student_id, course_id)
+            if row["topic"] == topic and row["subtopic"] == subtopic
+        ]
+        held = set(recent[-min(3, len(candidates) - 1) :])
+        return [i for i in candidates if i["id"] not in held] or candidates
 
     def submit_procedure(
         self, student_id, item_id, item_content, image_data, mime_type, file_hash
