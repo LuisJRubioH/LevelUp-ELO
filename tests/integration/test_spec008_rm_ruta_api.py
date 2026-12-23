@@ -213,3 +213,59 @@ def test_spec008_eu_a_locked_step_is_refused(repo, client, routed_course):
         assert client.get(locked, headers=headers_for(repo, teacher)).status_code == 200
     finally:
         ruta.ROUTE_COURSES.pop(deriv, None)
+
+
+def test_spec008_ve_four_right_in_a_row_complete_a_step(repo, client, routed_course):
+    """FR-128, US27-AS1: five wrong answers, then three right, leave the step open; the fourth
+    right in five in a row completes it and opens the next, though 4 of 9 is under 70 %."""
+    course_id, items = routed_course
+    student = make_student(repo)
+    enroll(repo, student, course_id)
+    lesson = f"/api/student/lecciones/{course_id}/C11.R0/leida"
+    assert client.post(lesson, headers=headers_for(repo, student)).status_code == 204
+    sistemas = items[_REALES][5:]
+
+    for n in range(5):
+        answer(repo, student, sistemas[n % 2], correct=False)
+    for n in range(3):
+        answer(repo, student, sistemas[n % 2], correct=True)
+    route = _route(client, repo, student, course_id)
+    assert route[1]["state"] == "current" and route[1]["answers"] == 8
+
+    answer(repo, student, sistemas[1], correct=True)
+    route = _route(client, repo, student, course_id)
+    assert route[1]["answers"] == 9 and route[1]["correct"] == 4
+    assert [s["state"] for s in route[1:3]] == ["completed", "current"]
+
+
+def test_spec008_ve_a_step_does_not_serve_its_last_answers_again(repo, client, routed_course):
+    """FR-129, US27-AS2: once every item of a step was answered right in the session, practice of
+    the step serves none of the last three it answered, and never the same item twice in a row."""
+    course_id, items = routed_course
+    student = make_student(repo)
+    enroll(repo, student, course_id)
+    lesson = f"/api/student/lecciones/{course_id}/C11.R0/leida"
+    assert client.post(lesson, headers=headers_for(repo, student)).status_code == 204
+    for item_id in items[_REALES][5:] * 3:  # «sistemas numéricos» done: «intervalos» opens
+        answer(repo, student, item_id, correct=True)
+    intervalos = items[_REALES][:5]
+    for item_id in intervalos:
+        answer(repo, student, item_id, correct=True)
+
+    answered = list(intervalos)
+    for _ in range(6):
+        res = client.post(
+            "/api/student/next-question",
+            headers=headers_for(repo, student),
+            json={
+                "course_id": course_id,
+                "topic": _REALES,
+                "subtopic": "intervalos",
+                "session_correct_ids": intervalos,
+            },
+        )
+        assert res.status_code == 200, res.text
+        served = res.json()["item"]["id"]
+        assert served in intervalos and served not in answered[-3:]
+        answer(repo, student, served, correct=True)
+        answered.append(served)

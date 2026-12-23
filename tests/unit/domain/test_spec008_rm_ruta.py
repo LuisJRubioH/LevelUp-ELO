@@ -12,7 +12,9 @@ from api.ruta import MAP_FILE, routes
 from src.domain.bank.mapa_10_11 import MAPS, PRECALCULO, TRIGONOMETRIA
 from src.domain.bank.ruta_10_11 import (
     DONE_ANSWERS,
+    DONE_RUN,
     RouteError,
+    best_run,
     clean_objective,
     parse_route,
     route_steps,
@@ -230,3 +232,38 @@ def test_spec008_eu_each_unit_opens_on_its_own_and_done_steps_stay_done():
     by_id = {r["step_id"]: r["state"] for r in rows}
     assert by_id["C11.R2"] == "completed"
     assert by_id["C11.R1"] == "blocked" and by_id["C11.R3"] == "available"
+
+
+def test_spec008_ve_best_run_counts_consecutive_answers():
+    """FR-128: the most right answers in any five in a row, in the order answered; fewer than five
+    answers make no run."""
+    assert best_run([True] * 4) == 0
+    assert best_run([False] * 5) == 0
+    assert best_run([False] * 5 + [True] * 4) == 4
+    assert best_run([True, False, True, False, True, True, True, False]) == 4
+    assert best_run([True, True, False, True, True, True, True, False, False]) == 4
+    assert best_run([False] + [True] * 6) == 5
+
+
+def test_spec008_ve_a_run_completes_a_step_the_share_has_not():
+    """FR-128, US27-AS1: a student who missed the first five answers of a step completes it with
+    four right in five in a row, though the share of all answers is under 70 %; one right short
+    of the run leaves it as it was; the share alone still completes a step."""
+    steps = routes()[PRECALCULO]
+    live = _live(steps, "sistemas numéricos", "intervalos")
+    topic = "Números reales y desigualdades"
+    key = (topic, "sistemas numéricos")
+    answers = {key: (9, 4)}  # 44 % right
+    lessons = {"C11.R0": (topic, "Repaso de expresiones")}
+    read = {"C11.R0"}
+
+    def state(runs, answers=answers):
+        rows = route_steps(
+            steps, live=live, answers=answers, lessons=lessons, read_lessons=read, runs=runs
+        )
+        return {r["step_id"]: r["state"] for r in rows}
+
+    assert state({key: DONE_RUN - 1})["C11.R1"] == "current"
+    done = state({key: DONE_RUN})
+    assert done["C11.R1"] == "completed" and done["C11.R2"] == "current"
+    assert state({}, answers={key: (DONE_ANSWERS, DONE_ANSWERS)})["C11.R1"] == "completed"

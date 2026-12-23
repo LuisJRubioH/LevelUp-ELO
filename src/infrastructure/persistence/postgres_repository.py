@@ -2041,6 +2041,31 @@ class PostgresRepository:
         finally:
             self.put_connection(conn)
 
+    @_read_only
+    def get_subtopic_answer_sequence(self, user_id, course_id) -> list:
+        """Spec 008 FR-128, FR-129 (delivery VE): the student's valid answers to items of
+        `course_id` that have a subtopic, oldest first — topic, subtopic, item and whether it was
+        right. The route reads consecutive answers from it and practice the item answered last."""
+        conn = self.get_connection()
+        try:
+            cursor = conn.cursor(cursor_factory=RealDictCursor)
+            cursor.execute(
+                """
+            SELECT i.topic, i.subtopic, a.item_id, a.is_correct
+            FROM attempts a
+            JOIN items i ON i.id = a.item_id
+            WHERE a.user_id = %s AND i.course_id = %s AND COALESCE(a.elo_valid, 1) = 1
+              AND i.subtopic IS NOT NULL
+            ORDER BY a.timestamp ASC, a.id ASC
+                """,
+                (user_id, course_id),
+            )
+            return [
+                {**dict(row), "is_correct": bool(row["is_correct"])} for row in cursor.fetchall()
+            ]
+        finally:
+            self.put_connection(conn)
+
     def merge_fine_topic_ratings(self, regrouping: dict, apply: bool = False) -> int:
         """Spec 008 T, rule A (owner, 2026-10-20): per student and course, the stored ratings of
         the old fine topics of one coarse topic become one coarse row — the mean rating, the

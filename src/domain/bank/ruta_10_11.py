@@ -46,6 +46,22 @@ _CITED_ID = re.compile(r"\s*\(?(?:T10|C11|E10|E11)\.[A-Z]\d+\)?")
 # A subtopic step is done with this many valid answers and this share right (FR-094).
 DONE_ANSWERS = 5
 DONE_SHARE = 0.7
+# Delivery VE (FR-128): a step is also done when DONE_RUN of DONE_ANSWERS consecutive valid answers
+# are right, so a student who missed the first questions of a short step is not held by them.
+DONE_RUN = 4
+
+
+def best_run(results: list[bool], size: int = DONE_ANSWERS) -> int:
+    """FR-128: the most right answers in any `size` consecutive answers, in the order given; with
+    fewer than `size` answers, none (a short run never completes a step)."""
+    if len(results) < size:
+        return 0
+    right = sum(results[:size])
+    best = right
+    for i in range(size, len(results)):
+        right += results[i] - results[i - size]
+        best = max(best, right)
+    return best
 
 
 @dataclass(frozen=True)
@@ -195,6 +211,7 @@ def route_steps(
     read_lessons: set[str] | frozenset[str] = frozenset(),
     every_step: list[Step] | None = None,
     preview: bool = False,
+    runs: dict[tuple[str, str], int] | None = None,
 ) -> list[dict]:
     """The steps a course shows, each with its state (FR-094).
 
@@ -204,7 +221,10 @@ def route_steps(
     live items; a lesson needs live items of its topic. A step not done is `blocked` unless it is
     the first shown of its unit or the step shown before it in its unit is done (FR-117); the first
     step not done is `current`, and it is never blocked. A preview shows every step `available`.
+    `runs` gives per (topic, subtopic) the student's best run (`best_run`, FR-128): a step whose
+    run reaches DONE_RUN is done even when its share of all answers is below DONE_SHARE.
     """
+    runs = runs or {}
     topics_live = {topic for (topic, _sub), n in live.items() if n > 0}
     shown: list[tuple[Step, str]] = []  # (step, topic)
     for step in steps:
@@ -216,8 +236,10 @@ def route_steps(
             shown.append((step, step.topic))
 
     def done_subtopic(step: Step) -> bool:
-        n, right = answers.get((step.topic, step.subtopic), (0, 0))
-        return n >= DONE_ANSWERS and right / n >= DONE_SHARE
+        key = (step.topic, step.subtopic)
+        n, right = answers.get(key, (0, 0))
+        share = n >= DONE_ANSWERS and right / n >= DONE_SHARE
+        return share or runs.get(key, 0) >= DONE_RUN
 
     done: list[bool] = []
     for i, (step, _topic) in enumerate(shown):

@@ -74,6 +74,8 @@ wrong item can be taken out of circulation without losing anyone's history.
 - `src/domain/bank/ruta_10_11.py` — the route of the 10.° and 11.° map: its steps, read from
   `Implementacion/MAPA_CONTENIDO_10_11.md` § 3, and each step's state (delivery RM)
 - `api/ruta.py` — reads the map's route once per process (delivery RM)
+- `src/application/services/student_service.py` — practice of a route step does not serve its last
+  answers again (delivery VE)
 - `frontend/src/pages/Student/CourseMap.tsx`, `frontend/src/pages/Student/RouteMap.tsx` — the
   trail of the 10.° and 11.° courses, by unit, and a step's sheet (delivery RM; shared with
   spec 003)
@@ -146,6 +148,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **HN** | The story of the 10.° and 11.° route, first Trigonometry (owner, 2026-12-19: asked whether 10.° and 11.° tell a story like 8.°'s Álgebra, asked for the proposal «de acuerdo a las temáticas … de cada escenario», approved the pilot of unit 1, «el guion»; 2026-12-20: «Seguimos» for the rest of the course): a unit's scene opens with its story — welcome, the scene with the unit's guide and KatIA's question, three «Antes de entrar» questions checked on the spot and never stored — and closes with it once every step is done; Trigonometry's four units have theirs, and its six entry lessons tell their scene through KatIA and the guides, keeping their history | closed |
 | **HP** | The story of Precálculo y cálculo (owner, 2026-12-20: «Seguir con Precálculo», after HN's Trigonometry): the course's four units have their story on HN's portal — the thread «dos escritorios, una curva» from the owner's proposal, with Tobías, Hanna, Martha and Lotte as guides — and its five entry lessons tell their scene through KatIA and the guides, keeping their history; C11.R0, which had no scene, gets one | closed |
 | **HE** | The story of both statistics courses (owner, 2026-12-20: «sigue», after HP): the eight units of Estadística 10.° and 11.° have their story on HN's portal — the thread «la casa de los registros» from the owner's proposal, with Sam, Clara, Félix, Bruno, Agnes, Pip, Otto and Rosa as guides — each unit's scene opens with its KatIA picture, and the eight entry lessons tell their scene through KatIA and the guides, keeping their history | closed |
+| **VE** | Short steps of the 10.° and 11.° route stop holding a student back (owner, 2026-12-23, choosing «Las dos» for the steps with 7 questions or fewer, before using Oulad in class on 2027-01-18): a subtopic step is also completed with 4 right answers in any 5 consecutive valid answers to it, whatever the share of all of them, and practice of a step whose items the student has all seen serves none of its last answers to it, up to three; the bank's new questions for these steps come in a later delivery | closed |
 
 ## Clarifications
 
@@ -1378,7 +1381,7 @@ map, answer items of one step, open a unit's banner.
   right answers of it, its card or its lesson, and its state — `completed`, `current` (the first
   step not completed) or `available`, or `blocked` as FR-117 says (amended by delivery EU; before
   it, never `blocked`). A subtopic step is completed with at least
-  5 valid answers and at least 70 % right; a lesson step when the student marked it read (FR-097). Only
+  5 valid answers and at least 70 % right, or as FR-128 says (amended by delivery VE); a lesson step when the student marked it read (FR-097). Only
   subtopics with live items and lessons of topics with live items are steps. A teacher's or
   admin's preview carries the route with every step available. Any other course carries no route.
 - **FR-095** [CHANGE]: Practice shall accept a subtopic beside the topic: the pool narrows to the
@@ -1537,6 +1540,14 @@ map, answer items of one step, open a unit's banner.
   FR-124), and the scene of their eight entry lessons (E10.M0, E10.C0, E10.D0, E10.P0, E11.E0,
   E11.T0, E11.P0, E11.R0) shall be told by KatIA and the unit's guides (Sam, Clara, Félix, Bruno,
   Agnes, Pip, Otto, Rosa), keeping the history it told before.
+- **FR-128** [CHANGE]: A subtopic step of the route (FR-094) shall also be completed when 4 of any 5
+  consecutive valid answers of the student to its subtopic, in the order answered, are right,
+  whatever the share of all the step's answers. A step completed stays completed (FR-117).
+- **FR-129** [CHANGE]: When practice of a route step (FR-095) has no item of its subtopic left that
+  the student has not seen, that is out of its in-session wait or that was not answered right in
+  the session, the item served shall be none of the items of the student's last answers to that
+  subtopic — the last three, or one fewer than the step's items when it has three or fewer —
+  while the step has another item.
 
 ### Key Entities
 
@@ -1609,6 +1620,26 @@ questions, complete the unit.
    when wrong; **and When** every step of the unit is done, **Then** the scene closes with the
    unit's ending and where the story goes next.
 
+### User Story 27 - A short step does not hold a student back (Priority: P1) — VE
+
+**Why this priority**: the owner uses Oulad in her 10.° and 11.° classes of Trigonometry and
+Calculus from 2027-01-18, 30 to 40 students a group. A walk of both courses on 2026-12-23 found 24
+steps with 7 questions or fewer: a student who missed the first answers needed 17 answers to
+complete one, seeing the same question six times in a row, while the rest of the unit stayed
+locked.
+
+**Independent Test**: a route course with a step of few items; miss its first five answers, then
+answer right; then practise it again once every item was answered right in the session.
+
+**Acceptance Scenarios**:
+
+1. **US27-AS1** — **Given** a step whose first five answers were wrong, **When** the student
+   answers 4 of the next 5 right, **Then** the step is completed and the next step of its unit
+   opens, though the share of all its answers is under 70 %.
+2. **US27-AS2** — **Given** a step whose items the student has all answered right in the
+   session, **When** the student keeps practising it, **Then** practice serves none of the items
+   of the last three answers, and never the same item twice in a row.
+
 ## New Decisions and Contradictions
 
 Decided by the owner on 2026-10-20 (second round); see § Clarifications.
@@ -1620,6 +1651,7 @@ Decided by the owner on 2026-10-20 (second round); see § Clarifications.
 | N3 | Un-retiring an item | Allowed by removing the mark; the manifest keeps it pinned to its course and topic (FR-033). |
 | B19 | Topics too fine | The coarse topic carries the rating; the fine label becomes `subtopic`, for study reports (FR-040 … FR-043). Migration of stored fine-topic ratings: to confirm in the plan. |
 | EU1 | Locks on the 10.° and 11.° route | Owner, 2026-12-18, chose «se bloquean como en 8.°» over steps that only light up. The planner's rules, sent to her the same day: the lock is within each unit, the first step of every unit is open (the units are the school's terms), and a step done before stays done (FR-117). |
+| VE1 | Steps with few questions | Owner, 2026-12-23, chose «Las dos» among a new completion rule, more questions or both: first the rule (FR-128) and the rotation (FR-129), so no student is held by a step during the first weeks of class; then about 100 new questions for the steps with 7 or fewer, for her review, in a later delivery. The cumulative 70 % rule stays, so no step done before is undone. |
 
 ## Out of Scope *(mandatory)*
 
@@ -1799,6 +1831,10 @@ closes their delivery.
 | US26-AS1 | HN | `frontend/e2e/route-map.spec.ts › la escena de la unidad 1 de Trigonometría trae su historia y sus preguntas de «Antes de entrar» (spec 008 FR-123, FR-124)` |
 | FR-126 | HP | `tests/unit/domain/test_spec008_hn_historia.py::test_spec008_hn_the_entry_scenes_are_told_by_katia_and_keep_their_history`<br>`frontend/e2e/route-map.spec.ts › la escena de la unidad de límites de Precálculo trae la granja de Martha y acepta la coma decimal (spec 008 FR-123, FR-124, FR-126)` |
 | FR-127 | HE | `tests/unit/domain/test_spec008_hn_historia.py::test_spec008_hn_the_entry_scenes_are_told_by_katia_and_keep_their_history`<br>`frontend/e2e/route-map.spec.ts › la escena de la unidad de conteo de Estadística 11.° abre con la imprenta de Pip y su imagen (spec 008 FR-121, FR-127)` |
+| FR-128 | VE | `tests/unit/domain/test_spec008_rm_ruta.py::test_spec008_ve_best_run_counts_consecutive_answers`<br>`tests/unit/domain/test_spec008_rm_ruta.py::test_spec008_ve_a_run_completes_a_step_the_share_has_not`<br>`tests/integration/test_spec008_rm_ruta_api.py::test_spec008_ve_four_right_in_a_row_complete_a_step` |
+| FR-129 | VE | `tests/integration/test_spec008_rm_ruta_api.py::test_spec008_ve_a_step_does_not_serve_its_last_answers_again` |
+| US27-AS1 | VE | `tests/unit/domain/test_spec008_rm_ruta.py::test_spec008_ve_a_run_completes_a_step_the_share_has_not`<br>`tests/integration/test_spec008_rm_ruta_api.py::test_spec008_ve_four_right_in_a_row_complete_a_step` |
+| US27-AS2 | VE | `tests/integration/test_spec008_rm_ruta_api.py::test_spec008_ve_a_step_does_not_serve_its_last_answers_again` |
 | US23-AS3 | ES | `tests/unit/domain/test_spec008_es_ruta.py::test_spec008_es_every_statistics_step_is_shown_with_the_real_bank` |
 | FR-098 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_a_question_off_the_lists_or_the_template_is_refused` |
 | FR-099 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_hand_items_first_then_the_new_questions`<br>`tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_a_published_question_never_leaves_the_bank`<br>`tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_the_committed_banks_are_the_generators_output` |
