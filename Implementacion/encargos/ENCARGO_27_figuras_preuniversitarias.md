@@ -29,7 +29,8 @@ Hoy existen el **lote 1** (14 preguntas de estadística, 7 figuras), el **lote 2
 geometría, 9 figuras de un tipo nuevo, `plano`: ver la Parte A2) y el **lote 3** (9 preguntas de
 álgebra y cálculo, 4 figuras, con los agregados de la Parte A3) y el **lote 4** (12 preguntas de
 estadística, 11 figuras, con los agregados de la Parte A4) y el **lote 5** (9 preguntas de álgebra y
-cálculo, 7 figuras, con los agregados de la Parte A5). El planeador agregará los siguientes
+cálculo, 7 figuras, con los agregados de la Parte A5) y el **lote 6** (7 preguntas de álgebra y
+cálculo, 6 figuras, con los agregados de la Parte A6). El planeador agregará los siguientes
 en esta misma carpeta y te pasará la frase. Haz solo los lotes que existan, en orden. El script del planeador que
 escribió y comprobó cada lote está al lado (`loteN_planeador.py`): es para revisar, no lo corras ni
 lo cambies.
@@ -146,6 +147,18 @@ Tres agregados al dibujante, con su prueba cada uno:
   las etiquetas (`true` si falta). Si además `grid` es `false`, no hay rejilla.
 - Las marcas y los números de los ejes van en los **múltiplos** de `step` (…, −2, −1, 1, 2, …),
   aunque `xlim` o `ylim` empiecen en un número que no lo sea (por ejemplo −3,5).
+
+## Parte A6 · Puntos vacíos, regiones y ejes con otros números (en el lote 6)
+
+- `point` acepta `open`: con `true` el punto es un círculo vacío (relleno blanco, borde negro, del
+  mismo tamaño que el relleno). Así se marca un extremo que no pertenece a la gráfica. Un punto
+  vacío también va encima de las líneas.
+- `polygon` acepta `edge`: con `false` el polígono no tiene borde, solo el relleno (para sombrear
+  una región sin tapar la línea de rayas que la limita).
+- `axes` acepta `x_ticks` y `y_ticks`: listas de pares `[posición, "texto"]`. Si vienen, el eje
+  escribe esos textos en esas posiciones en vez de sus números (sirve cuando el planeador escaló un
+  eje: en la figura una unidad vale 25 inscritos y la marca dice «25»). La rejilla sigue en los
+  múltiplos de `step`.
 
 ## Parte B · Las preguntas, en cada lote
 
