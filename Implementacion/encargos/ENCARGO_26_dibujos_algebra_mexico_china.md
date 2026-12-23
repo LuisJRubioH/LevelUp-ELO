@@ -109,6 +109,21 @@ usa tal cual. El archivo de prompts dice qué nombre lleva en cada lote (por eje
 
 **No** toques `frontend/src/`, otros niveles, el mapa ni los fondos. No agregues dependencias.
 
+## Lote 5 · Correcciones (pedidas por la dueña el 2026-12-22)
+
+Después del lote 4. Tres rompehielos de los lotes 1 y 2 salieron con objetos que no existían en ese
+lugar (un globo terráqueo, una esfera armilar y un libro europeo con broche). Rehaz
+`x00-ice1-ruedas`, `x00-ice2-codice` y `q00-ice2-colgante-deshilachada` con la escena corregida y
+la línea extra de la sección **Lote 5 · Corrections** al final del archivo de prompts.
+
+1. Reemplaza en la carpeta de salida el PNG y el `.txt` de cada una, con el mismo nombre. Al final
+   del `.txt` agrega la línea `Corrección: lote 5`.
+2. Cópialas a `frontend/public/leccion/<carpeta>/` con el mismo nombre en `.png` y corre
+   `python scripts/optimize_images.py --apply`: reemplaza el `.webp` que ya existe. No toques el
+   código de los nodos: ya nombra el `.webp`.
+3. Corre `python scripts/optimize_images.py --check`, el verificador con `--final` y las pruebas
+   como en los demás lotes. Un commit `Encargo 26 lote 5: correcciones` y push.
+
 ## Verificador
 
 Su verificador está en esta carpeta: `Implementacion/encargos/check_encargo_26.py`. **No lo edites

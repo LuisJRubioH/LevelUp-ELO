@@ -408,3 +408,22 @@ Place and style reference: `2026-12-18-prueba-paradas-algebra/alg-china-00-porta
 4. Does the scene show the consequence of the mistake, not the correct calculation?
 5. Only cats; no humans, rulers, priests, soldiers, regalia or tourist postcard.
 6. Traps: no KatIA. Icebreakers: no characters at all.
+
+---
+
+# Lote 5 · Corrections (owner, 2026-12-22)
+
+Three icebreakers of lots 1 and 2 came out with objects that did not exist in that place and time
+(a European globe and armillary sphere in the Maya scenes, a European clasped book in the Andes).
+Redo them with the same file names, building the prompt exactly as for lots 1 and 2, with the
+corrected scene below **in place of** the old one, and add this line at the end of the prompt,
+verbatim:
+
+`Only objects that existed in this place before 1500: no globe, no armillary sphere, no compass, no
+bound European book with a spine, covers or clasp, no paper scroll, no spiral binding, no glass.`
+
+| File | Corrected scene (copy verbatim) |
+|---|---|
+| `x00-ice1-ruedas.png` | Two flat carved stone wheels of clearly different sizes lie on a limestone bench with their rims touching like gears; their carved notches are too many and too fine to count. Beside them only a small clay pot and a folded bark-paper book closed in an accordion stack. No figures. |
+| `x00-ice2-codice.png` | A Maya bark-paper book opened out like an accordion: one long strip of pale plastered paper folded in zig-zag panels, several panels unfolded flat on a low stone table, each panel painted with unreadable red and black marks; a fine brush and a small shell of red paint beside it. No figures. |
+| `q00-ice2-colgante-deshilachada.png` | Several hanging quipu cords on a wooden peg against a fitted stone wall; one of them is frayed and unravelled at its end while the others are intact. On the stone shelf below only a woven basket of raw wool and a small clay pot. No figures. |
