@@ -86,6 +86,7 @@ CONTENT = {
     },
     # --- Bloque 3 · Apertura de KatIA + intento genuino -----------------------
     "katia": {
+        "image": "/leccion/13-alg-n6-islas/i02-astillero-katia.webp",
         "eyebrow": "KatIA · En el astillero",
         "title": "Las clavijas que no alcanzaron",
         "body": (
@@ -250,7 +251,8 @@ CONTENT = {
             ),
             "latex": r"60-8x\ge 12",
             "trap": True,
-            "image_slot": False,
+            "image_slot": True,
+            "image": "/leccion/13-alg-n6-islas/i02-trampa-tablero.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"-8x\ge -48\ \Rightarrow\ x\ge 6",
             "error_note": (

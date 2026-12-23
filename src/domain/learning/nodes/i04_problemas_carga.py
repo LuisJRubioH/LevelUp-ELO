@@ -94,6 +94,7 @@ CONTENT = {
     },
     # --- Bloque 3 · Apertura de KatIA + intento genuino -----------------------
     "katia": {
+        "image": "/leccion/13-alg-n6-islas/i04-bodega-katia.webp",
         "eyebrow": "KatIA · En la bodega de la canoa",
         "title": "El saco número trece",
         "body": (
@@ -251,7 +252,8 @@ CONTENT = {
             "statement": "Vuelve la cuenta de la apertura. El aprendiz respondió así:",
             "latex": r"180+25x\le 500",
             "trap": True,
-            "image_slot": False,
+            "image_slot": True,
+            "image": "/leccion/13-alg-n6-islas/i04-trampa-saco.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"x\le 12{,}8\ \Rightarrow\ 13\ \text{sacos}",
             "error_note": (

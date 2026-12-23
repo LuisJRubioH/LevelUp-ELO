@@ -69,7 +69,7 @@ CONTENT = {
         "pregunta si pasa de la marca. Para eso hay que saber leer una marca, despejar una "
         "cuenta sin que se dé la vuelta, cruzar entre dos límites y contar sacos enteros."
     ),
-    "image": None,
+    "image": "/leccion/13-alg-n6-islas/w00-hub-puerto-katia.webp",
     "cards_hint": "Abre las cuatro salas del puerto",
     "cards_aria": "Salas del puerto de las canoas",
     "card_cta": "Entrar",
@@ -86,7 +86,8 @@ CONTENT = {
             {
                 "id": "ICE1",
                 "kind": "numeric",
-                "image_slot": False,
+                "image_slot": True,
+                "image": "/leccion/13-alg-n6-islas/w00-ice1-marca-casco.webp",
                 "prompt": (
                     "Una canoa puede llevar 200 kg y ya lleva 130 kg. ¿Cuántos kilos más le "
                     "caben, como mucho?"
@@ -97,7 +98,8 @@ CONTENT = {
             {
                 "id": "ICE2",
                 "kind": "single_select",
-                "image_slot": False,
+                "image_slot": True,
+                "image": "/leccion/13-alg-n6-islas/w00-ice2-balanza.webp",
                 "prompt": "¿Cuál de estos avisos del puerto tiene UNA sola respuesta?",
                 "options": [
                     {"id": "exact", "text": "«La canoa lleva exactamente 70 kg más»"},
@@ -114,7 +116,8 @@ CONTENT = {
             {
                 "id": "ICE3",
                 "kind": "single_select",
-                "image_slot": False,
+                "image_slot": True,
+                "image": "/leccion/13-alg-n6-islas/w00-ice3-sacos.webp",
                 "prompt": (
                     "Si el aviso dice «no más de 70 kg», ¿se pueden subir exactamente 70 kg?"
                 ),
