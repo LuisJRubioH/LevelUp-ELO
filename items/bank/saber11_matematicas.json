@@ -3820,6 +3820,182 @@
         ]
     },
     {
+        "id": "S11-1c24bd7397",
+        "content": "Una torre tiene 12 apartamentos de dos tipos. Cada apartamento de tipo A tiene 6 ventanas y cada uno de tipo B tiene 3. Si $x$ apartamentos son de tipo A, ¿qué expresión da el número total $v$ de ventanas de la torre?",
+        "difficulty": 850,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "$v=3x+36$",
+            "$v=9x+36$",
+            "$v=6x+36$",
+            "$v=3x+12$"
+        ],
+        "correct_option": "$v=3x+36$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-e00ddcfe27",
+        "content": "Un examen de admisión tiene 40 preguntas. Cada respuesta correcta suma 4 puntos y cada respuesta incorrecta o sin contestar resta 2 puntos. Si una aspirante obtuvo 70 puntos, ¿cuántas preguntas respondió bien?",
+        "difficulty": 900,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "25",
+            "20",
+            "30",
+            "35"
+        ],
+        "correct_option": "25",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-5205139e5a",
+        "content": "¿En cuál de las gráficas están representadas las funciones $f(x)=2x-1$ y $g(x)=x^2-1$?",
+        "difficulty": 950,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "Gráfica 2",
+            "Gráfica 1",
+            "Gráfica 3",
+            "Gráfica 4"
+        ],
+        "correct_option": "Gráfica 2",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_12_01.webp"
+    },
+    {
+        "id": "S11-08972f0d48",
+        "content": "La tabla muestra a qué precio compra y a qué precio vende una casa de cambio cada unidad de cuatro monedas. Para saber con qué moneda gana más por cada peso que invierte, el gerente sigue estos pasos. 1) Resta el precio de compra del precio de venta. 2) Divide ese resultado entre el precio de compra. 3) Escoge la moneda con el mayor resultado del paso 2. ¿Qué moneda escoge?",
+        "difficulty": 1000,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "Peso mexicano",
+            "Euro",
+            "Dólar estadounidense",
+            "Real brasileño"
+        ],
+        "correct_option": "Peso mexicano",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_12_02.webp"
+    },
+    {
+        "id": "S11-2b07ec0c44",
+        "content": "En un juego de batalla naval con coordenadas, una jugadora da dos pistas sobre dónde está su barco: el punto está en la recta $y=2x+1$ y también en la recta $y=-x+7$. Su rival dice que con esas pistas no se puede saber dónde está el barco. ¿Qué se puede decir de esa afirmación?",
+        "difficulty": 950,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "Es incorrecta, porque al igualar las dos ecuaciones se encuentra el único punto en que se cortan las rectas, $(2,5)$.",
+            "Es correcta, porque una recta tiene infinitos puntos y haría falta conocer una de las coordenadas.",
+            "Es correcta, porque las dos rectas son paralelas y no se cortan.",
+            "Es incorrecta, porque basta igualar cada ecuación a cero para encontrar el punto."
+        ],
+        "correct_option": "Es incorrecta, porque al igualar las dos ecuaciones se encuentra el único punto en que se cortan las rectas, $(2,5)$.",
+        "tags": [
+            "Argumentación",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-f1d50d3b68",
+        "content": "Un bosque de 80 hectáreas pierde cada mes el 15 % del área que tiene al comenzar ese mes. ¿Qué expresión da el área del bosque, en hectáreas, al cabo de 4 meses?",
+        "difficulty": 950,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "$80\\times\\left(\\dfrac{85}{100}\\right)^4$",
+            "$80\\times\\left(\\dfrac{15}{100}\\right)^4$",
+            "$80-80\\times\\left(\\dfrac{85}{100}\\right)^3$",
+            "$80-4\\times\\left(\\dfrac{15}{100}\\right)$"
+        ],
+        "correct_option": "$80\\times\\left(\\dfrac{85}{100}\\right)^4$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-17fdf3e5db",
+        "content": "¿Qué ecuación corresponde a la parábola de la figura?",
+        "difficulty": 850,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "$y=(x-3)^2$",
+            "$y=(x+3)^2$",
+            "$y=x^2-3$",
+            "$y=x^2+3$"
+        ],
+        "correct_option": "$y=(x-3)^2$",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_12_03.webp"
+    },
+    {
+        "id": "S11-7c44f2dd53",
+        "content": "Andrea pidió un préstamo de 5.000.000 pesos para pagar un semestre de universidad. Cada mes abona 1.000.000 pesos a la deuda y paga además un interés del 3 % sobre lo que debe al comenzar ese mes; la cuota del mes es el interés más el abono. La tabla muestra los dos primeros meses. ¿Cuánto paga Andrea de cuota en el mes 4?",
+        "difficulty": 950,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "1.060.000 pesos",
+            "1.090.000 pesos",
+            "1.030.000 pesos",
+            "1.000.000 pesos"
+        ],
+        "correct_option": "1.060.000 pesos",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_12_04.webp"
+    },
+    {
+        "id": "S11-b0d97522aa",
+        "content": "Andrea pidió un préstamo de 5.000.000 pesos para pagar un semestre de universidad. Cada mes abona 1.000.000 pesos a la deuda y paga además un interés del 3 % sobre lo que debe al comenzar ese mes; la cuota del mes es el interés más el abono. La tabla muestra los dos primeros meses. Andrea pide cambiar el plan por uno de 5 cuotas iguales en el que pague, en total, los mismos intereses que en el plan original. ¿De cuánto sería cada cuota?",
+        "difficulty": 1050,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "1.090.000 pesos",
+            "1.060.000 pesos",
+            "1.150.000 pesos",
+            "1.000.000 pesos"
+        ],
+        "correct_option": "1.090.000 pesos",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_12_04.webp"
+    },
+    {
         "id": "S11-b9d420101d",
         "content": "La gráfica muestra los kilogramos de material reciclable recogidos por un barrio durante cuatro días. ¿Cuántos kilogramos más se recogieron el jueves que el martes?",
         "difficulty": 800,
