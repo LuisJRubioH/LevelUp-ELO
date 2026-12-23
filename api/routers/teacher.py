@@ -61,8 +61,10 @@ from api.schemas.teacher import (
     PendingProcedure,
     ProcedureCopy,
     ProcedureGradingEntry,
+    GroupRouteResponse,
     StudentPathResponse,
     StudentReportResponse,
+    StudentRouteResponse,
     StudentAIAnalysisRequest,
     UserAdminRow,
 )
@@ -87,6 +89,8 @@ from src.domain.learning.prealgebra import lesson_course, path_record
 from src.domain.procedures import ReviewRoundSuperseded
 from api.config import settings
 from api.rate_limit import limiter
+from api.routers.student import _course_route
+from api.ruta import route_of
 
 router = APIRouter(
     prefix="/teacher",
@@ -193,6 +197,65 @@ def get_groups(user: CurrentUser, repo: RepoDep):
             )
         )
     return result
+
+
+@router.get("/groups/{group_id}/route", response_model=GroupRouteResponse)
+def group_route(group_id: int, user: CurrentUser, repo: RepoDep):
+    """Spec 008 FR-132: the 10.° and 11.° route of the teacher's group — each student's steps
+    done and the step they are on, and per step how many did it and are on it. The group's
+    students are those the dashboard lists for it, by main group or enrolment (spec 006 FR-040).
+    404 for a group not of this teacher or whose course has no route."""
+    group = next(
+        (g for g in repo.get_groups_by_teacher(user["user_id"]) if g["group_id"] == group_id),
+        None,
+    )
+    course_id = group.get("course_id") if group else None
+    if not course_id or not route_of(course_id):
+        raise HTTPException(status_code=404, detail="Este grupo no tiene ruta de pasos")
+    members = {
+        link["user_id"]
+        for link in repo.get_teacher_student_links(user["user_id"])
+        if link["group_id"] == group_id
+    }
+    names = {
+        row["user_id"]: row["name"]
+        for row in repo.get_teacher_dashboard_stats(user["user_id"], days=None)
+        if row["user_id"] in members
+    }
+    items = repo.get_items_from_db(course_id=course_id)
+    students, steps = [], []
+    for student_id in sorted(names, key=lambda uid: names[uid].lower()):
+        rows = _route_rows(repo, student_id, course_id, items)
+        if not steps:
+            steps = [
+                {k: row[k] for k in ("step_id", "unit", "unit_title", "title")}
+                | {"completed": 0, "current": 0}
+                for row in rows
+            ]
+        for step, row in zip(steps, rows):
+            step["completed"] += row["state"] == "completed"
+            step["current"] += row["state"] == "current"
+        students.append(
+            {
+                "user_id": student_id,
+                "name": names[student_id],
+                "done": sum(1 for row in rows if row["state"] == "completed"),
+                "current": next((r["title"] for r in rows if r["state"] == "current"), None),
+            }
+        )
+    if not steps:  # a group with no student yet still names its steps
+        steps = [
+            {k: row[k] for k in ("step_id", "unit", "unit_title", "title")}
+            | {"completed": 0, "current": 0}
+            for row in _route_rows(repo, None, course_id, items)
+        ]
+    return {
+        "group_id": group_id,
+        "course_id": course_id,
+        "total": len(steps),
+        "students": students,
+        "steps": steps,
+    }
 
 
 @router.post("/groups", status_code=status.HTTP_201_CREATED, response_model=GroupResponse)
@@ -457,6 +520,42 @@ def student_path(student_id: int, course_id: str, user: CurrentUser, repo: RepoD
             repo.get_lesson_answers(student_id, store),
             repo.get_lesson_outcomes(student_id, store),
         ),
+    }
+
+
+def _route_rows(repo, student_id: int, course_id: str, items: list[dict]) -> list[dict]:
+    """Spec 008 FR-131: the student's route as the student's own map computes it (FR-094, FR-117,
+    FR-128), so the teacher reads the same states the student sees."""
+    return [
+        {
+            "step_id": step.step_id,
+            "kind": step.kind,
+            "unit": step.unit,
+            "unit_title": step.unit_title,
+            "title": step.title,
+            "answers": step.answers,
+            "correct": step.correct,
+            "state": step.state,
+        }
+        for step in _course_route(repo, student_id, course_id, items)
+    ]
+
+
+@router.get("/student/{student_id}/route/{course_id}", response_model=StudentRouteResponse)
+def student_route(student_id: int, course_id: str, user: CurrentUser, repo: RepoDep):
+    """Spec 008 FR-131: a student's steps of the 10.° and 11.° route — each step's state and
+    answers, and how many are done. 404 for a student not of this teacher or a course without a
+    route."""
+    _require_teacher_student(repo, student_id, user)
+    if not route_of(course_id):
+        raise HTTPException(status_code=404, detail="Esta materia no tiene ruta de pasos")
+    steps = _route_rows(repo, student_id, course_id, repo.get_items_from_db(course_id=course_id))
+    return {
+        "student_id": student_id,
+        "course_id": course_id,
+        "done": sum(1 for s in steps if s["state"] == "completed"),
+        "total": len(steps),
+        "steps": steps,
     }
 
 

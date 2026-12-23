@@ -84,6 +84,12 @@ wrong item can be taken out of circulation without losing anyone's history.
   route's courses and units (deliveries EU and PU)
 - `frontend/src/pages/Student/UnitPortal.tsx`, `frontend/src/pages/Student/unitPortals.ts` — the
   story of a unit of the route (deliveries HN, HP and HE)
+- `api/routers/teacher.py` (`student_route`, `group_route`), `api/schemas/teacher.py`
+  (`StudentRouteResponse`, `GroupRouteResponse`) — the teacher reads a student's and a group's
+  route (delivery PD; the router is spec 006's)
+- `frontend/src/pages/Teacher/Dashboard.tsx` (`StudentRouteSection`),
+  `frontend/src/pages/Teacher/Groups.tsx` (`GroupRouteSection`) — where the teacher sees them
+  (delivery PD; the screens are spec 006's)
 - `src/domain/bank/precalculo.py` — the 11.° course «Precálculo y cálculo»: its sources, ids,
   tags and how its bank is composed (delivery PC)
 - `scripts/build_precalculo_bank.py` — the 11.° course's generator and its `--check` (delivery PC)
@@ -150,6 +156,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **HE** | The story of both statistics courses (owner, 2026-12-20: «sigue», after HP): the eight units of Estadística 10.° and 11.° have their story on HN's portal — the thread «la casa de los registros» from the owner's proposal, with Sam, Clara, Félix, Bruno, Agnes, Pip, Otto and Rosa as guides — each unit's scene opens with its KatIA picture, and the eight entry lessons tell their scene through KatIA and the guides, keeping their history | closed |
 | **VE** | Short steps of the 10.° and 11.° route stop holding a student back (owner, 2026-12-23, choosing «Las dos» for the steps with 7 questions or fewer, before using Oulad in class on 2027-01-18): a subtopic step is also completed with 4 right answers in any 5 consecutive valid answers to it, whatever the share of all of them, and practice of a step whose items the student has all seen serves none of its last answers to it, up to three; the bank's new questions for these steps come in a later delivery | closed |
 | **VP** | The bank's new questions for the short steps of the 10.° and 11.° route (owner, 2026-12-23: «Las dos», then «aprobadas las preguntas» after reviewing them): 96 new questions written by the planner, 4 for each of the 24 steps that held 7 or fewer — 64 of Trigonometría, 32 of Precálculo y cálculo — one per demand where the step allows it, every numeric key checked by computation; they enter through FR-077 and FR-072 with no change to a generator, and the olympiads and Geometría Semillero copy them as they copy the rest; every subtopic step of both courses now holds at least 8 live questions | closed |
+| **PD** | The teacher sees the 10.° and 11.° route (owner, 2026-12-23: «Sí, prepáralo», after the first-day guides found the teacher's console shows no step of the route for Trigonometría or Precálculo y cálculo): the student's panel lists their steps by unit with each one's state and right answers, and how many are done; a group's panel shows where the group is — how many students are on each step and did it — and each student's steps done and current step, those behind first; the sheet of a step states both ways it is completed (FR-128, FR-094) | closed |
 
 ## Clarifications
 
@@ -554,6 +561,24 @@ request that completes a delivery marks it closed and fills all its rows.
 - Statistics? → its cover (`e-00-portada-katia`, already served and unused) heads both statistics
   maps. Its unit pictures already open its entry lessons, which are cards of the same scene, so its
   scenes repeat none.
+
+### Session 2026-12-23 (delivery PD)
+
+- Why? → the owner teaches Trigonometría and Precálculo y cálculo with the route from 2027-01-18,
+  30 to 40 students a group. Writing her first-day guide from the code found that the console
+  shows the learning path only for Preálgebra and the olympiads (spec 003 L4, `lesson_course`):
+  for a route course she saw ratings, accuracy and «Por subtema», never the steps. She answered
+  «Sí, prepáralo».
+- Where? → in the two places she already opens: the student's panel of the dashboard (a section
+  «Pasos del mapa», under the learning path, hidden for a course without a route) and a group's
+  panel in «Grupos» (a section «Pasos del mapa» before the roster). No new screen.
+- What states? → the student's own: the same computation as their map (`_course_route`, FR-094,
+  FR-117, FR-128), so the teacher never reads a state the student does not see. No objective,
+  card or lesson is sent: the teacher's preview of the map already shows them.
+- Which students make a group? → those the dashboard links to it (spec 006 FR-040): by main group
+  or by an enrolment through the group, so a student in two of her groups counts in both.
+- The rule's text: the step sheet still said only «5 respuestas y 70 %» after delivery VE; it now
+  says both ways, with the server's numbers (FR-133).
 
 ### Session 2026-12-10 (delivery RM)
 
@@ -1552,6 +1577,18 @@ map, answer items of one step, open a unit's banner.
 - **FR-130** [CHANGE]: Every subtopic step of the route of `trigonometria` and
   `precalculo_calculo` (FR-094) shall hold at least 8 live items of its topic and subtopic, so that
   the rotation of FR-129 always has items to choose from.
+- **FR-131** [CHANGE]: The teacher of a student's group shall read, for a course with a route
+  (FR-094), the student's steps in the route's order — unit, title, kind, valid answers, right
+  answers and the state the student's map shows (FR-117, FR-128) — and how many are completed. A
+  student not of the teacher's groups, or a course without a route, is not found.
+- **FR-132** [CHANGE]: The teacher shall read, for a group of theirs whose course has a route, each
+  student of the group (spec 006 FR-040: by main group or enrolment) with their completed steps
+  and the title of the step they are on, and per step how many of the group completed it and how
+  many are on it. A group not of the teacher, or whose course has no route, is not found; a group
+  with no student lists the steps with none.
+- **FR-133** [CHANGE]: The sheet of a subtopic step (FR-094) shall state both ways it is
+  completed: 4 right in any 5 consecutive valid answers (FR-128) and 5 valid answers with at least
+  70 % right, in each language of the screen.
 
 ### Key Entities
 
@@ -1659,6 +1696,27 @@ committed banks.
    each subtopic step of their routes is counted, **Then** every step holds at least 8 live
    questions.
 
+### User Story 29 - The teacher sees the steps of the route (Priority: P1) — PD
+
+**Why this priority**: the owner uses the route in class from 2027-01-18. After each class she
+needs to know who is behind and on which step the group is held; the console showed ratings and
+accuracy only, never a step, for Trigonometría and Precálculo y cálculo.
+
+**Independent Test**: a route course, a teacher's group with two students, one of whom read the
+first lesson and completed the next step; read the student's route and the group's.
+
+**Acceptance Scenarios**:
+
+1. **US29-AS1** — **Given** a student of the teacher's group in a route course, **When** the
+   teacher opens the student's panel, **Then** it lists the student's steps by unit, each with the
+   state the student's map shows and its right answers of all, and how many steps are done.
+2. **US29-AS2** — **Given** a group of the teacher whose course has a route, **When** the teacher
+   opens the group, **Then** it shows, per step, how many students are on it and how many did it,
+   and per student the steps done and the step they are on.
+3. **US29-AS3** — **Given** a step's sheet on the student's map, **When** the student reads how
+   the step is completed, **Then** it names 4 right in 5 answers in a row and 5 answers with 70 %
+   right, the numbers the server uses.
+
 ## New Decisions and Contradictions
 
 Decided by the owner on 2026-10-20 (second round); see § Clarifications.
@@ -1672,6 +1730,7 @@ Decided by the owner on 2026-10-20 (second round); see § Clarifications.
 | EU1 | Locks on the 10.° and 11.° route | Owner, 2026-12-18, chose «se bloquean como en 8.°» over steps that only light up. The planner's rules, sent to her the same day: the lock is within each unit, the first step of every unit is open (the units are the school's terms), and a step done before stays done (FR-117). |
 | VE1 | Steps with few questions | Owner, 2026-12-23, chose «Las dos» among a new completion rule, more questions or both: first the rule (FR-128) and the rotation (FR-129), so no student is held by a step during the first weeks of class; then about 100 new questions for the steps with 7 or fewer, for her review, in a later delivery. The cumulative 70 % rule stays, so no step done before is undone. |
 | VP1 | The short steps' new questions | Owner, 2026-12-23: reviewed the 96 questions in a sheet with one decision per question and answered «aprobadas las preguntas»; all 96 enter as written. One statement, «¿Cuál de estos números es irracional?», repeated a Semillero question word for word (FR-101), so it reads «De estos cuatro números, solo uno es irracional. ¿Cuál es?» with the same options and key. |
+| PD1 | The teacher's view of the route | Owner, 2026-12-23: «Sí, prepáralo», to the planner's question whether to prepare for Luis a view of the steps each student is on, with the rule's new text. The view reuses the student's own computation of the route and the sections go in the panels she already opens; no new screen, no schema change. |
 
 ## Out of Scope *(mandatory)*
 
@@ -1857,6 +1916,12 @@ closes their delivery.
 | US27-AS2 | VE | `tests/integration/test_spec008_rm_ruta_api.py::test_spec008_ve_a_step_does_not_serve_its_last_answers_again` |
 | FR-130 | VP | `tests/unit/domain/test_spec008_rm_ruta.py::test_spec008_vp_every_subtopic_step_holds_eight_live_questions` |
 | US28-AS1 | VP | `tests/unit/domain/test_spec008_rm_ruta.py::test_spec008_vp_every_subtopic_step_holds_eight_live_questions` |
+| FR-131 | PD | `tests/integration/test_spec008_pd_teacher_route.py::test_spec008_pd_the_teacher_reads_a_students_steps`<br>`frontend/e2e/spec008-pd-teacher-route.spec.ts › el panel del estudiante muestra sus pasos del mapa de 10.° y 11.° (spec 008 FR-131)` |
+| FR-132 | PD | `tests/integration/test_spec008_pd_teacher_route.py::test_spec008_pd_the_teacher_reads_a_groups_steps`<br>`tests/integration/test_spec008_pd_teacher_route.py::test_spec008_pd_an_empty_group_still_names_its_steps` |
+| FR-133 | PD | `tests/unit/test_spec008_pd_rule_text.py::test_spec008_pd_the_step_sheet_states_both_rules` |
+| US29-AS1 | PD | `tests/integration/test_spec008_pd_teacher_route.py::test_spec008_pd_the_teacher_reads_a_students_steps`<br>`frontend/e2e/spec008-pd-teacher-route.spec.ts › el panel del estudiante muestra sus pasos del mapa de 10.° y 11.° (spec 008 FR-131)` |
+| US29-AS2 | PD | `tests/integration/test_spec008_pd_teacher_route.py::test_spec008_pd_the_teacher_reads_a_groups_steps` |
+| US29-AS3 | PD | `tests/unit/test_spec008_pd_rule_text.py::test_spec008_pd_the_step_sheet_states_both_rules` |
 | US23-AS3 | ES | `tests/unit/domain/test_spec008_es_ruta.py::test_spec008_es_every_statistics_step_is_shown_with_the_real_bank` |
 | FR-098 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_a_question_off_the_lists_or_the_template_is_refused` |
 | FR-099 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_hand_items_first_then_the_new_questions`<br>`tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_a_published_question_never_leaves_the_bank`<br>`tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_the_committed_banks_are_the_generators_output` |
