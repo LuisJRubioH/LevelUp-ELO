@@ -267,3 +267,21 @@ def test_spec008_ve_a_run_completes_a_step_the_share_has_not():
     done = state({key: DONE_RUN})
     assert done["C11.R1"] == "completed" and done["C11.R2"] == "current"
     assert state({}, answers={key: (DONE_ANSWERS, DONE_ANSWERS)})["C11.R1"] == "completed"
+
+
+def test_spec008_vp_every_subtopic_step_holds_eight_live_questions():
+    """FR-130, US28-AS1: every subtopic step of Trigonometría and Precálculo y cálculo holds at
+    least 8 live questions of its topic and subtopic, so the rotation of FR-129 has room."""
+    import json
+    from pathlib import Path
+
+    bank_dir = Path(__file__).resolve().parents[3] / "items" / "bank"
+    for course in (TRIGONOMETRIA, PRECALCULO):
+        bank = json.loads((bank_dir / f"{course}.json").read_text(encoding="utf-8"))
+        live = [i for i in bank if not i.get("retired")]
+        for step in routes()[course]:
+            if step.kind != "subtopic":
+                continue
+            key = (step.topic, step.subtopic)
+            held = sum(1 for i in live if (i["topic"], i.get("subtopic")) == key)
+            assert held >= 8, (course, step.subtopic, held)

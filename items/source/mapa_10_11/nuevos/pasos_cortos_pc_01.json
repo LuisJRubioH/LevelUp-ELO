@@ -1,0 +1,740 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "nivel": "N1",
+      "topic": "Números reales y desigualdades",
+      "subtopic": "sistemas numéricos",
+      "content": "De estos cuatro números, solo uno es irracional. ¿Cuál es?",
+      "options": [
+        "$\\sqrt{50}$",
+        "$\\sqrt{49}$",
+        "$0{,}\\overline{3}$",
+        "$-\\frac{7}{3}$"
+      ],
+      "correct_option": "$\\sqrt{50}$",
+      "difficulty": 750,
+      "demanda": "rutina",
+      "distractores": {
+        "$\\sqrt{49}$": "cree_que_toda_raiz_es_irracional",
+        "$0{,}\\overline{3}$": "cree_que_un_decimal_infinito_es_irracional",
+        "$-\\frac{7}{3}$": "cree_que_un_negativo_no_es_racional"
+      },
+      "solucion": "$50$ no es un cuadrado perfecto, así que $\\sqrt{50}=5\\sqrt{2}$ es irracional; los otros son cocientes de enteros.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N1",
+      "topic": "Números reales y desigualdades",
+      "subtopic": "sistemas numéricos",
+      "content": "¿A qué conjuntos pertenece $-\\frac{12}{4}$?",
+      "options": [
+        "Solo a $\\mathbb{Q}$, porque está escrito como fracción",
+        "$\\mathbb{Z}$, $\\mathbb{Q}$ y $\\mathbb{R}$",
+        "$\\mathbb{N}$, $\\mathbb{Z}$, $\\mathbb{Q}$ y $\\mathbb{R}$",
+        "Solo a $\\mathbb{R}$"
+      ],
+      "correct_option": "$\\mathbb{Z}$, $\\mathbb{Q}$ y $\\mathbb{R}$",
+      "difficulty": 900,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Solo a $\\mathbb{Q}$, porque está escrito como fracción": "juzga_por_la_forma_escrita",
+        "$\\mathbb{N}$, $\\mathbb{Z}$, $\\mathbb{Q}$ y $\\mathbb{R}$": "ignora_el_signo",
+        "Solo a $\\mathbb{R}$": "no_ve_la_inclusion_de_conjuntos"
+      },
+      "solucion": "$-\\frac{12}{4}=-3$: es entero negativo, luego racional y real, pero no natural.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N1",
+      "topic": "Números reales y desigualdades",
+      "subtopic": "sistemas numéricos",
+      "content": "¿Qué fracción es igual a $0{,}\\overline{45}$?",
+      "options": [
+        "$\\frac{9}{20}$",
+        "$\\frac{1}{2}$",
+        "$\\frac{5}{11}$",
+        "$\\frac{41}{90}$"
+      ],
+      "correct_option": "$\\frac{5}{11}$",
+      "difficulty": 1000,
+      "demanda": "rutina",
+      "distractores": {
+        "$\\frac{9}{20}$": "lee_el_decimal_sin_periodo",
+        "$\\frac{1}{2}$": "divide_entre_90",
+        "$\\frac{41}{90}$": "aplica_la_regla_del_periodo_mixto"
+      },
+      "solucion": "$x=0{,}\\overline{45}$: $100x-x=45$, $x=\\frac{45}{99}=\\frac{5}{11}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N1",
+      "topic": "Números reales y desigualdades",
+      "subtopic": "sistemas numéricos",
+      "content": "Diana dice que la suma de dos números irracionales siempre es irracional. ¿Qué es correcto?",
+      "options": [
+        "Es verdadero: la suma conserva los decimales infinitos no periódicos",
+        "Es falso: $\\sqrt{2}+\\sqrt{3}$ es racional",
+        "Es verdadero solo para raíces cuadradas",
+        "Es falso: $\\sqrt{2}+(-\\sqrt{2})=0$, que es racional"
+      ],
+      "correct_option": "Es falso: $\\sqrt{2}+(-\\sqrt{2})=0$, que es racional",
+      "difficulty": 1200,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Es verdadero: la suma conserva los decimales infinitos no periódicos": "generaliza_sin_contraejemplo",
+        "Es falso: $\\sqrt{2}+\\sqrt{3}$ es racional": "da_un_contraejemplo_falso",
+        "Es verdadero solo para raíces cuadradas": "restringe_sin_razon"
+      },
+      "solucion": "Basta un contraejemplo; $\\sqrt{2}+\\sqrt{3}$ sí es irracional, así que no sirve como contraejemplo.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N1",
+      "topic": "Números reales y desigualdades",
+      "subtopic": "intervalos",
+      "content": "¿Qué intervalo representa $-3\\le x<2$?",
+      "options": [
+        "$[-3,2)$",
+        "$(-3,2]$",
+        "$(-3,2)$",
+        "$[-3,2]$"
+      ],
+      "correct_option": "$[-3,2)$",
+      "difficulty": 800,
+      "demanda": "rutina",
+      "distractores": {
+        "$(-3,2]$": "cambia_los_extremos",
+        "$(-3,2)$": "excluye_los_dos_extremos",
+        "$[-3,2]$": "incluye_los_dos_extremos"
+      },
+      "solucion": "$-3$ se incluye (corchete) y $2$ no (paréntesis).",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N1",
+      "topic": "Números reales y desigualdades",
+      "subtopic": "intervalos",
+      "content": "Sean $A=(-\\infty,3]$ y $B=(-1,5)$. ¿Cuál es $A\\cup B$?",
+      "options": [
+        "$(-1,3]$",
+        "$(-\\infty,5)$",
+        "$(-\\infty,3]$",
+        "$(-\\infty,5]$"
+      ],
+      "correct_option": "$(-\\infty,5)$",
+      "difficulty": 1000,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$(-1,3]$": "calcula_la_interseccion",
+        "$(-\\infty,3]$": "da_solo_A",
+        "$(-\\infty,5]$": "incluye_un_extremo_abierto"
+      },
+      "solucion": "La unión junta todo lo que está en $A$ o en $B$: desde $-\\infty$ hasta $5$, sin incluir el $5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N1",
+      "topic": "Números reales y desigualdades",
+      "subtopic": "intervalos",
+      "content": "Un medicamento se conserva entre $2$ °C y $8$ °C, extremos incluidos. Una nevera marca $5\\pm2$ °C. ¿Qué intervalo de temperaturas puede tener la nevera, y se conserva siempre el medicamento?",
+      "options": [
+        "$[3,7]$; no, porque no llega a $8$ °C",
+        "$[2,8]$; sí, porque coincide",
+        "$[3,7]$; sí, porque está dentro de $[2,8]$",
+        "$(3,7)$; no, porque excluye los extremos"
+      ],
+      "correct_option": "$[3,7]$; sí, porque está dentro de $[2,8]$",
+      "difficulty": 1100,
+      "demanda": "modelacion",
+      "distractores": {
+        "$[3,7]$; no, porque no llega a $8$ °C": "cree_que_debe_cubrir_todo_el_rango",
+        "$[2,8]$; sí, porque coincide": "copia_el_rango_del_medicamento",
+        "$(3,7)$; no, porque excluye los extremos": "excluye_los_extremos"
+      },
+      "solucion": "$5\\pm2$ da $[3,7]$, y $[3,7]\\subset[2,8]$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N1",
+      "topic": "Números reales y desigualdades",
+      "subtopic": "intervalos",
+      "content": "Mateo dice que $[2,5]\\cap[5,9]=\\varnothing$, porque los intervalos «solo se tocan». ¿Qué es correcto?",
+      "options": [
+        "Tiene razón: la intersección es vacía",
+        "La intersección es $[2,9]$",
+        "La intersección es $(5,5)$",
+        "La intersección es $\\{5\\}$: los dos intervalos incluyen el $5$"
+      ],
+      "correct_option": "La intersección es $\\{5\\}$: los dos intervalos incluyen el $5$",
+      "difficulty": 1250,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: la intersección es vacía": "ignora_los_extremos_cerrados",
+        "La intersección es $[2,9]$": "calcula_la_union",
+        "La intersección es $(5,5)$": "escribe_un_intervalo_sin_sentido"
+      },
+      "solucion": "El $5$ está en los dos intervalos, cerrados en $5$; ningún otro número está en ambos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "transformaciones de gráficas",
+      "content": "La gráfica de $g(x)=\\sqrt{x+2}-3$ se obtiene de la de $f(x)=\\sqrt{x}$ desplazándola:",
+      "options": [
+        "$2$ unidades a la izquierda y $3$ hacia abajo",
+        "$2$ unidades a la derecha y $3$ hacia abajo",
+        "$2$ unidades a la izquierda y $3$ hacia arriba",
+        "$3$ unidades a la izquierda y $2$ hacia abajo"
+      ],
+      "correct_option": "$2$ unidades a la izquierda y $3$ hacia abajo",
+      "difficulty": 800,
+      "demanda": "rutina",
+      "distractores": {
+        "$2$ unidades a la derecha y $3$ hacia abajo": "lee_el_signo_de_adentro_al_reves",
+        "$2$ unidades a la izquierda y $3$ hacia arriba": "lee_el_signo_de_afuera_al_reves",
+        "$3$ unidades a la izquierda y $2$ hacia abajo": "intercambia_los_desplazamientos"
+      },
+      "solucion": "$x+2$ adentro mueve a la izquierda; $-3$ afuera mueve hacia abajo.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "transformaciones de gráficas",
+      "content": "El punto $(4,-1)$ está en la gráfica de $f$. ¿Qué punto está en la gráfica de $g(x)=f(-x)+2$?",
+      "options": [
+        "$(4,1)$",
+        "$(-4,1)$",
+        "$(-4,-3)$",
+        "$(-4,-1)$"
+      ],
+      "correct_option": "$(-4,1)$",
+      "difficulty": 1000,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$(4,1)$": "ignora_la_reflexion",
+        "$(-4,-3)$": "resta_en_vez_de_sumar",
+        "$(-4,-1)$": "olvida_el_desplazamiento"
+      },
+      "solucion": "$g(-4)=f(4)+2=-1+2=1$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "transformaciones de gráficas",
+      "content": "Una rampa tiene perfil $h(x)$. Se quiere otra igual, el doble de alta y corrida $3$ m a la derecha. ¿Qué función la describe?",
+      "options": [
+        "$2h(x+3)$",
+        "$h(2x-3)$",
+        "$2h(x-3)$",
+        "$2h(x)-3$"
+      ],
+      "correct_option": "$2h(x-3)$",
+      "difficulty": 1150,
+      "demanda": "modelacion",
+      "distractores": {
+        "$2h(x+3)$": "lee_el_signo_de_adentro_al_reves",
+        "$h(2x-3)$": "aplica_el_factor_adentro",
+        "$2h(x)-3$": "desplaza_verticalmente"
+      },
+      "solucion": "Multiplicar afuera estira en vertical; restar $3$ adentro mueve a la derecha.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "transformaciones de gráficas",
+      "content": "Elena dice que $f(2x)$ estira la gráfica de $f$ horizontalmente al doble. ¿Qué es correcto?",
+      "options": [
+        "Tiene razón: el punto $(a,b)$ pasa a $(2a,b)$",
+        "La estira verticalmente al doble",
+        "La desplaza $2$ unidades a la izquierda",
+        "La comprime a la mitad: el punto $(a,b)$ de $f$ pasa a $\\left(\\frac{a}{2},b\\right)$"
+      ],
+      "correct_option": "La comprime a la mitad: el punto $(a,b)$ de $f$ pasa a $\\left(\\frac{a}{2},b\\right)$",
+      "difficulty": 1300,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: el punto $(a,b)$ pasa a $(2a,b)$": "lee_el_factor_de_adentro_al_reves",
+        "La estira verticalmente al doble": "confunde_adentro_y_afuera",
+        "La desplaza $2$ unidades a la izquierda": "confunde_factor_y_suma"
+      },
+      "solucion": "$f(2x)$ toma en $x=\\frac{a}{2}$ el valor que $f$ toma en $a$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "exponencial y logarítmica",
+      "content": "Resuelve $\\log_3(x-1)=2$.",
+      "options": [
+        "$x=10$",
+        "$x=7$",
+        "$x=9$",
+        "$x=3$"
+      ],
+      "correct_option": "$x=10$",
+      "difficulty": 800,
+      "demanda": "rutina",
+      "distractores": {
+        "$x=7$": "multiplica_base_por_resultado",
+        "$x=9$": "olvida_sumar_el_uno",
+        "$x=3$": "toma_la_base"
+      },
+      "solucion": "$x-1=3^2=9$, así que $x=10$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "exponencial y logarítmica",
+      "content": "¿Cuál es el dominio de $f(x)=\\ln(5-x)$?",
+      "options": [
+        "$(5,\\infty)$",
+        "$(-\\infty,5)$",
+        "$(-\\infty,5]$",
+        "Todos los reales"
+      ],
+      "correct_option": "$(-\\infty,5)$",
+      "difficulty": 1000,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$(5,\\infty)$": "invierte_la_desigualdad",
+        "$(-\\infty,5]$": "incluye_el_cero_del_argumento",
+        "Todos los reales": "olvida_la_restriccion_del_logaritmo"
+      },
+      "solucion": "El argumento debe ser positivo: $5-x>0$, es decir $x<5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "exponencial y logarítmica",
+      "content": "Un cultivo de bacterias se duplica cada $3$ horas. Si hoy hay $500$, ¿cuántas habrá dentro de $12$ horas?",
+      "options": [
+        "$4\\,000$",
+        "$2\\,000$",
+        "$8\\,000$",
+        "$6\\,000$"
+      ],
+      "correct_option": "$8\\,000$",
+      "difficulty": 1200,
+      "demanda": "modelacion",
+      "distractores": {
+        "$4\\,000$": "cuenta_una_duplicacion_menos",
+        "$2\\,000$": "multiplica_por_el_numero_de_periodos",
+        "$6\\,000$": "multiplica_por_las_horas"
+      },
+      "solucion": "En $12$ horas hay $4$ duplicaciones: $500\\cdot2^4=8\\,000$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "exponencial y logarítmica",
+      "content": "Tomás dice que $\\log(a+b)=\\log a+\\log b$. ¿Qué ejemplo muestra que se equivoca?",
+      "options": [
+        "$a=b=0$: los dos lados valen $0$",
+        "$a=b=10$: los dos lados valen $2$",
+        "Ninguno: es una propiedad de los logaritmos",
+        "$a=b=1$: $\\log2\\neq\\log1+\\log1=0$"
+      ],
+      "correct_option": "$a=b=1$: $\\log2\\neq\\log1+\\log1=0$",
+      "difficulty": 1300,
+      "demanda": "argumentacion",
+      "distractores": {
+        "$a=b=0$: los dos lados valen $0$": "usa_un_valor_fuera_del_dominio",
+        "$a=b=10$: los dos lados valen $2$": "calcula_mal_un_lado",
+        "Ninguno: es una propiedad de los logaritmos": "confunde_con_log_del_producto"
+      },
+      "solucion": "La propiedad correcta es $\\log(ab)=\\log a+\\log b$; con $a=b=1$, $\\log2\\approx0{,}30$ y el lado derecho es $0$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "coordenadas polares",
+      "content": "¿Cuáles son las coordenadas cartesianas del punto polar $\\left(6,\\frac{\\pi}{2}\\right)$?",
+      "options": [
+        "$(0,6)$",
+        "$(6,0)$",
+        "$(0,-6)$",
+        "$\\left(3,3\\sqrt{3}\\right)$"
+      ],
+      "correct_option": "$(0,6)$",
+      "difficulty": 800,
+      "demanda": "rutina",
+      "distractores": {
+        "$(6,0)$": "intercambia_seno_y_coseno",
+        "$(0,-6)$": "toma_el_angulo_opuesto",
+        "$\\left(3,3\\sqrt{3}\\right)$": "usa_otro_angulo"
+      },
+      "solucion": "$x=6\\cos\\frac{\\pi}{2}=0$ y $y=6\\sin\\frac{\\pi}{2}=6$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "coordenadas polares",
+      "content": "Escribe $(1,-\\sqrt{3})$ en coordenadas polares con $r>0$ y $0\\le\\theta<2\\pi$.",
+      "options": [
+        "$\\left(2,-\\frac{\\pi}{3}\\right)$",
+        "$\\left(2,\\frac{5\\pi}{3}\\right)$",
+        "$\\left(2,\\frac{2\\pi}{3}\\right)$",
+        "$\\left(4,\\frac{5\\pi}{3}\\right)$"
+      ],
+      "correct_option": "$\\left(2,\\frac{5\\pi}{3}\\right)$",
+      "difficulty": 1000,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$\\left(2,-\\frac{\\pi}{3}\\right)$": "sale_del_rango_pedido",
+        "$\\left(2,\\frac{2\\pi}{3}\\right)$": "elige_el_cuadrante_equivocado",
+        "$\\left(4,\\frac{5\\pi}{3}\\right)$": "olvida_la_raiz"
+      },
+      "solucion": "$r=\\sqrt{1+3}=2$; el punto está en el cuarto cuadrante, a $\\frac{\\pi}{3}$ por debajo del eje: $\\theta=2\\pi-\\frac{\\pi}{3}=\\frac{5\\pi}{3}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "coordenadas polares",
+      "content": "¿Qué curva describe la ecuación polar $r=5$?",
+      "options": [
+        "La recta $x=5$",
+        "La recta que pasa por el origen con ángulo de $5$ rad",
+        "La circunferencia de centro en el origen y radio $5$",
+        "Una espiral"
+      ],
+      "correct_option": "La circunferencia de centro en el origen y radio $5$",
+      "difficulty": 1150,
+      "demanda": "interpretacion",
+      "distractores": {
+        "La recta $x=5$": "confunde_r_con_x",
+        "La recta que pasa por el origen con ángulo de $5$ rad": "confunde_r_con_theta",
+        "Una espiral": "cree_que_toda_curva_polar_es_espiral"
+      },
+      "solucion": "Todos los puntos con $r=5$ están a distancia $5$ del origen, cualquiera que sea $\\theta$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "coordenadas polares",
+      "content": "Un faro en el origen ilumina hasta $8$ km. Un barco está en $(r,\\theta)=\\left(10,\\frac{\\pi}{6}\\right)$ y otro en $\\left(6,\\frac{4\\pi}{3}\\right)$, en kilómetros. ¿Qué es correcto?",
+      "options": [
+        "Solo el primero, porque su ángulo es menor",
+        "Los dos, porque sus ángulos están entre $0$ y $2\\pi$",
+        "Ninguno, porque el segundo está en el tercer cuadrante",
+        "Solo el segundo barco está dentro del alcance del faro"
+      ],
+      "correct_option": "Solo el segundo barco está dentro del alcance del faro",
+      "difficulty": 1250,
+      "demanda": "modelacion",
+      "distractores": {
+        "Solo el primero, porque su ángulo es menor": "decide_por_el_angulo",
+        "Los dos, porque sus ángulos están entre $0$ y $2\\pi$": "decide_por_el_angulo",
+        "Ninguno, porque el segundo está en el tercer cuadrante": "cree_que_el_cuadrante_importa"
+      },
+      "solucion": "La distancia al origen es $r$: $10>8$ queda fuera y $6\\le8$ queda dentro.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Límites y continuidad",
+      "subtopic": "sucesiones y aproximación",
+      "content": "¿Cuál es el quinto término de $a_n=\\frac{n^2}{n+1}$?",
+      "options": [
+        "$\\frac{25}{6}$",
+        "$\\frac{16}{5}$",
+        "$5$",
+        "$\\frac{36}{7}$"
+      ],
+      "correct_option": "$\\frac{25}{6}$",
+      "difficulty": 800,
+      "demanda": "rutina",
+      "distractores": {
+        "$\\frac{16}{5}$": "toma_el_cuarto_termino",
+        "$5$": "olvida_sumar_uno_al_denominador",
+        "$\\frac{36}{7}$": "toma_el_sexto_termino"
+      },
+      "solucion": "$a_5=\\frac{25}{5+1}=\\frac{25}{6}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Límites y continuidad",
+      "subtopic": "sucesiones y aproximación",
+      "content": "¿A qué valor se acerca $a_n=\\frac{5n+2}{n}$ cuando $n$ crece?",
+      "options": [
+        "$2$",
+        "$5$",
+        "$7$",
+        "Crece sin límite"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 1000,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$2$": "toma_el_termino_independiente",
+        "$7$": "suma_los_coeficientes",
+        "Crece sin límite": "cree_que_el_numerador_manda"
+      },
+      "solucion": "$a_n=5+\\frac{2}{n}$, y $\\frac{2}{n}$ se acerca a $0$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Límites y continuidad",
+      "subtopic": "sucesiones y aproximación",
+      "content": "Un ahorro empieza con $200\\,000$ pesos y cada mes se agregan $50\\,000$, sin intereses. ¿Qué término general da el saldo al final del mes $n$?",
+      "options": [
+        "$a_n=50\\,000+200\\,000n$",
+        "$a_n=250\\,000n$",
+        "$a_n=200\\,000+50\\,000n$",
+        "$a_n=200\\,000\\cdot1{,}25^n$"
+      ],
+      "correct_option": "$a_n=200\\,000+50\\,000n$",
+      "difficulty": 1200,
+      "demanda": "modelacion",
+      "distractores": {
+        "$a_n=50\\,000+200\\,000n$": "intercambia_inicial_y_aporte",
+        "$a_n=250\\,000n$": "suma_todo_cada_mes",
+        "$a_n=200\\,000\\cdot1{,}25^n$": "modela_como_crecimiento_exponencial"
+      },
+      "solucion": "Es una sucesión aritmética: valor inicial $200\\,000$ y diferencia $50\\,000$ por mes.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Límites y continuidad",
+      "subtopic": "sucesiones y aproximación",
+      "content": "Sara dice que $a_n=(-1)^n$ tiende a $0$ porque sus términos se cancelan de dos en dos. ¿Qué es correcto?",
+      "options": [
+        "Tiene razón: tiende a $0$",
+        "Tiende a $1$, porque los términos pares valen $1$",
+        "Tiende a $-1$, porque empieza en $-1$",
+        "No tiende a ningún número: alterna entre $-1$ y $1$ sin acercarse a un valor"
+      ],
+      "correct_option": "No tiende a ningún número: alterna entre $-1$ y $1$ sin acercarse a un valor",
+      "difficulty": 1250,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: tiende a $0$": "confunde_la_sucesion_con_la_suma",
+        "Tiende a $1$, porque los términos pares valen $1$": "mira_solo_los_pares",
+        "Tiende a $-1$, porque empieza en $-1$": "mira_solo_el_primero"
+      },
+      "solucion": "Los términos son $-1,1,-1,1,\\dots$; que una suma de pares dé $0$ no hace que los términos se acerquen a $0$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Límites y continuidad",
+      "subtopic": "error y precisión",
+      "content": "Una masa vale en realidad $50$ g y se mide $49{,}5$ g. ¿Cuál es el error relativo, en porcentaje?",
+      "options": [
+        "$1\\,\\%$",
+        "$0{,}5\\,\\%$",
+        "$0{,}01\\,\\%$",
+        "$99\\,\\%$"
+      ],
+      "correct_option": "$1\\,\\%$",
+      "difficulty": 800,
+      "demanda": "rutina",
+      "distractores": {
+        "$0{,}5\\,\\%$": "da_el_error_absoluto_como_porcentaje",
+        "$0{,}01\\,\\%$": "no_multiplica_por_cien",
+        "$99\\,\\%$": "calcula_la_razon_entre_las_medidas"
+      },
+      "solucion": "Error absoluto $0{,}5$ g; relativo $\\frac{0{,}5}{50}=0{,}01=1\\,\\%$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Límites y continuidad",
+      "subtopic": "error y precisión",
+      "content": "Una cinta da las medidas al milímetro más cercano y marca $34{,}7$ cm. ¿Cuál es la mayor diferencia esperable con la longitud real?",
+      "options": [
+        "$\\pm0{,}1$ cm",
+        "$\\pm0{,}05$ cm",
+        "$\\pm0{,}5$ cm",
+        "$\\pm1$ cm"
+      ],
+      "correct_option": "$\\pm0{,}05$ cm",
+      "difficulty": 1000,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$\\pm0{,}1$ cm": "toma_toda_la_division",
+        "$\\pm0{,}5$ cm": "confunde_milimetros_y_centimetros",
+        "$\\pm1$ cm": "toma_la_ultima_cifra_entera"
+      },
+      "solucion": "Redondear al milímetro deja un error de hasta medio milímetro: $0{,}05$ cm.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Límites y continuidad",
+      "subtopic": "error y precisión",
+      "content": "Se usa $\\pi\\approx3{,}14$ para calcular el perímetro de una rueda de $70$ cm de diámetro. ¿Cuál es, aproximadamente, el error absoluto del perímetro?",
+      "options": [
+        "$\\approx0{,}0016$ cm",
+        "$\\approx0{,}22$ cm",
+        "$\\approx0{,}11$ cm",
+        "$\\approx0{,}06$ cm"
+      ],
+      "correct_option": "$\\approx0{,}11$ cm",
+      "difficulty": 1150,
+      "demanda": "modelacion",
+      "distractores": {
+        "$\\approx0{,}0016$ cm": "da_el_error_de_pi",
+        "$\\approx0{,}22$ cm": "duplica_el_diametro",
+        "$\\approx0{,}06$ cm": "usa_el_radio"
+      },
+      "solucion": "El error de $\\pi$ es $\\approx0{,}0016$, y el perímetro lo multiplica por $70$: $\\approx0{,}11$ cm.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Límites y continuidad",
+      "subtopic": "error y precisión",
+      "content": "Dos medidas: $A=100\\pm1$ m y $B=5\\pm1$ m. Felipe dice que son igual de precisas porque las dos tienen un error de $1$ m. ¿Qué es correcto?",
+      "options": [
+        "Tiene razón: el error absoluto es el mismo",
+        "$B$ es más precisa, porque su valor es más pequeño",
+        "No se pueden comparar, porque miden cosas distintas",
+        "$A$ es más precisa: su error relativo es $1\\,\\%$ y el de $B$, $20\\,\\%$"
+      ],
+      "correct_option": "$A$ es más precisa: su error relativo es $1\\,\\%$ y el de $B$, $20\\,\\%$",
+      "difficulty": 1250,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: el error absoluto es el mismo": "compara_solo_el_error_absoluto",
+        "$B$ es más precisa, porque su valor es más pequeño": "cree_que_menor_valor_es_mas_preciso",
+        "No se pueden comparar, porque miden cosas distintas": "cree_que_no_hay_comparacion"
+      },
+      "solucion": "La precisión se compara con el error relativo: $\\frac{1}{100}$ frente a $\\frac{1}{5}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Aplicaciones de la derivada",
+      "subtopic": "gráfica a partir de la derivada",
+      "content": "Si $f'(x)=2x-6$, ¿en qué intervalo decrece $f$?",
+      "options": [
+        "$(-\\infty,3)$",
+        "$(3,\\infty)$",
+        "$(-\\infty,-3)$",
+        "$(-\\infty,6)$"
+      ],
+      "correct_option": "$(-\\infty,3)$",
+      "difficulty": 850,
+      "demanda": "rutina",
+      "distractores": {
+        "$(3,\\infty)$": "confunde_crece_y_decrece",
+        "$(-\\infty,-3)$": "pierde_el_signo",
+        "$(-\\infty,6)$": "toma_el_termino_independiente"
+      },
+      "solucion": "$f$ decrece donde $f'<0$: $2x-6<0$, es decir $x<3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Aplicaciones de la derivada",
+      "subtopic": "gráfica a partir de la derivada",
+      "content": "Si $f'(x)=x(x-2)$, ¿qué tiene $f$ en $x=2$?",
+      "options": [
+        "Un máximo local",
+        "Un mínimo local",
+        "Un punto de inflexión sin extremo",
+        "Nada especial, porque $f'(2)\\neq0$"
+      ],
+      "correct_option": "Un mínimo local",
+      "difficulty": 1000,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Un máximo local": "lee_el_cambio_de_signo_al_reves",
+        "Un punto de inflexión sin extremo": "confunde_extremo_e_inflexion",
+        "Nada especial, porque $f'(2)\\neq0$": "evalua_mal_la_derivada"
+      },
+      "solucion": "$f'(2)=0$ y $f'$ pasa de negativa (entre $0$ y $2$) a positiva (después de $2$): mínimo local.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Aplicaciones de la derivada",
+      "subtopic": "gráfica a partir de la derivada",
+      "content": "Si $f''(x)=6x-12$, ¿dónde cambia la concavidad de $f$?",
+      "options": [
+        "En $x=12$",
+        "En $x=-2$",
+        "En $x=2$",
+        "En $x=6$"
+      ],
+      "correct_option": "En $x=2$",
+      "difficulty": 1200,
+      "demanda": "interpretacion",
+      "distractores": {
+        "En $x=12$": "toma_el_termino_independiente",
+        "En $x=-2$": "pierde_el_signo",
+        "En $x=6$": "toma_el_coeficiente"
+      },
+      "solucion": "$f''=0$ en $x=2$, con $f''<0$ antes y $f''>0$ después.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Aplicaciones de la derivada",
+      "subtopic": "gráfica a partir de la derivada",
+      "content": "Si $f'(x)=x^3$, Iván dice que $f$ tiene un punto de inflexión en $x=0$, porque $f'(0)=0$. ¿Qué es correcto?",
+      "options": [
+        "Tiene razón: $f'(0)=0$ indica inflexión",
+        "Hay un máximo local",
+        "No pasa nada en $x=0$",
+        "En $x=0$ hay un mínimo local: $f'$ pasa de negativa a positiva"
+      ],
+      "correct_option": "En $x=0$ hay un mínimo local: $f'$ pasa de negativa a positiva",
+      "difficulty": 1300,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: $f'(0)=0$ indica inflexión": "confunde_extremo_e_inflexion",
+        "Hay un máximo local": "lee_el_cambio_de_signo_al_reves",
+        "No pasa nada en $x=0$": "no_estudia_el_signo"
+      },
+      "solucion": "$x^3<0$ para $x<0$ y $x^3>0$ para $x>0$: $f$ baja y luego sube.",
+      "fuente": "propia"
+    }
+  ]
+}

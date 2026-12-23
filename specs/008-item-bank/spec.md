@@ -149,6 +149,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **HP** | The story of Precálculo y cálculo (owner, 2026-12-20: «Seguir con Precálculo», after HN's Trigonometry): the course's four units have their story on HN's portal — the thread «dos escritorios, una curva» from the owner's proposal, with Tobías, Hanna, Martha and Lotte as guides — and its five entry lessons tell their scene through KatIA and the guides, keeping their history; C11.R0, which had no scene, gets one | closed |
 | **HE** | The story of both statistics courses (owner, 2026-12-20: «sigue», after HP): the eight units of Estadística 10.° and 11.° have their story on HN's portal — the thread «la casa de los registros» from the owner's proposal, with Sam, Clara, Félix, Bruno, Agnes, Pip, Otto and Rosa as guides — each unit's scene opens with its KatIA picture, and the eight entry lessons tell their scene through KatIA and the guides, keeping their history | closed |
 | **VE** | Short steps of the 10.° and 11.° route stop holding a student back (owner, 2026-12-23, choosing «Las dos» for the steps with 7 questions or fewer, before using Oulad in class on 2027-01-18): a subtopic step is also completed with 4 right answers in any 5 consecutive valid answers to it, whatever the share of all of them, and practice of a step whose items the student has all seen serves none of its last answers to it, up to three; the bank's new questions for these steps come in a later delivery | closed |
+| **VP** | The bank's new questions for the short steps of the 10.° and 11.° route (owner, 2026-12-23: «Las dos», then «aprobadas las preguntas» after reviewing them): 96 new questions written by the planner, 4 for each of the 24 steps that held 7 or fewer — 64 of Trigonometría, 32 of Precálculo y cálculo — one per demand where the step allows it, every numeric key checked by computation; they enter through FR-077 and FR-072 with no change to a generator, and the olympiads and Geometría Semillero copy them as they copy the rest; every subtopic step of both courses now holds at least 8 live questions | closed |
 
 ## Clarifications
 
@@ -1548,6 +1549,9 @@ map, answer items of one step, open a unit's banner.
   the session, the item served shall be none of the items of the student's last answers to that
   subtopic — the last three, or one fewer than the step's items when it has three or fewer —
   while the step has another item.
+- **FR-130** [CHANGE]: Every subtopic step of the route of `trigonometria` and
+  `precalculo_calculo` (FR-094) shall hold at least 8 live items of its topic and subtopic, so that
+  the rotation of FR-129 always has items to choose from.
 
 ### Key Entities
 
@@ -1640,6 +1644,21 @@ answer right; then practise it again once every item was answered right in the s
    session, **When** the student keeps practising it, **Then** practice serves none of the items
    of the last three answers, and never the same item twice in a row.
 
+### User Story 28 - Every step has enough questions to practise (Priority: P1) — VP
+
+**Why this priority**: VE's rule keeps a short step from holding a student back, but a step of 6
+questions still shows them again and again. The owner reviewed and approved, on 2026-12-23, 96 new
+questions for the 24 steps with 7 or fewer, before her classes start on 2027-01-18.
+
+**Independent Test**: count the live questions of each subtopic step of both courses in the
+committed banks.
+
+**Acceptance Scenarios**:
+
+1. **US28-AS1** — **Given** the committed banks of Trigonometría and Precálculo y cálculo, **When**
+   each subtopic step of their routes is counted, **Then** every step holds at least 8 live
+   questions.
+
 ## New Decisions and Contradictions
 
 Decided by the owner on 2026-10-20 (second round); see § Clarifications.
@@ -1652,6 +1671,7 @@ Decided by the owner on 2026-10-20 (second round); see § Clarifications.
 | B19 | Topics too fine | The coarse topic carries the rating; the fine label becomes `subtopic`, for study reports (FR-040 … FR-043). Migration of stored fine-topic ratings: to confirm in the plan. |
 | EU1 | Locks on the 10.° and 11.° route | Owner, 2026-12-18, chose «se bloquean como en 8.°» over steps that only light up. The planner's rules, sent to her the same day: the lock is within each unit, the first step of every unit is open (the units are the school's terms), and a step done before stays done (FR-117). |
 | VE1 | Steps with few questions | Owner, 2026-12-23, chose «Las dos» among a new completion rule, more questions or both: first the rule (FR-128) and the rotation (FR-129), so no student is held by a step during the first weeks of class; then about 100 new questions for the steps with 7 or fewer, for her review, in a later delivery. The cumulative 70 % rule stays, so no step done before is undone. |
+| VP1 | The short steps' new questions | Owner, 2026-12-23: reviewed the 96 questions in a sheet with one decision per question and answered «aprobadas las preguntas»; all 96 enter as written. One statement, «¿Cuál de estos números es irracional?», repeated a Semillero question word for word (FR-101), so it reads «De estos cuatro números, solo uno es irracional. ¿Cuál es?» with the same options and key. |
 
 ## Out of Scope *(mandatory)*
 
@@ -1835,6 +1855,8 @@ closes their delivery.
 | FR-129 | VE | `tests/integration/test_spec008_rm_ruta_api.py::test_spec008_ve_a_step_does_not_serve_its_last_answers_again` |
 | US27-AS1 | VE | `tests/unit/domain/test_spec008_rm_ruta.py::test_spec008_ve_a_run_completes_a_step_the_share_has_not`<br>`tests/integration/test_spec008_rm_ruta_api.py::test_spec008_ve_four_right_in_a_row_complete_a_step` |
 | US27-AS2 | VE | `tests/integration/test_spec008_rm_ruta_api.py::test_spec008_ve_a_step_does_not_serve_its_last_answers_again` |
+| FR-130 | VP | `tests/unit/domain/test_spec008_rm_ruta.py::test_spec008_vp_every_subtopic_step_holds_eight_live_questions` |
+| US28-AS1 | VP | `tests/unit/domain/test_spec008_rm_ruta.py::test_spec008_vp_every_subtopic_step_holds_eight_live_questions` |
 | US23-AS3 | ES | `tests/unit/domain/test_spec008_es_ruta.py::test_spec008_es_every_statistics_step_is_shown_with_the_real_bank` |
 | FR-098 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_a_question_off_the_lists_or_the_template_is_refused` |
 | FR-099 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_hand_items_first_then_the_new_questions`<br>`tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_a_published_question_never_leaves_the_bank`<br>`tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_the_committed_banks_are_the_generators_output` |

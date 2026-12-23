@@ -1,0 +1,1476 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Ángulos y su medida",
+      "subtopic": "arco y sector",
+      "content": "Un sector circular tiene radio $6$ cm y ángulo central $\\pi/3$ rad. ¿Cuál es su área?",
+      "options": [
+        "$6\\pi$ cm²",
+        "$2\\pi$ cm²",
+        "$12\\pi$ cm²",
+        "$36\\pi$ cm²"
+      ],
+      "correct_option": "$6\\pi$ cm²",
+      "difficulty": 750,
+      "demanda": "rutina",
+      "distractores": {
+        "$2\\pi$ cm²": "arco_confundido_con_area_sector",
+        "$12\\pi$ cm²": "olvida_el_medio_de_la_formula",
+        "$36\\pi$ cm²": "usa_el_area_del_circulo_completo"
+      },
+      "solucion": "El área de un sector es $A=\\frac{1}{2}r^2\\theta=\\frac{1}{2}\\cdot36\\cdot\\frac{\\pi}{3}=6\\pi$ cm².",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Ángulos y su medida",
+      "subtopic": "arco y sector",
+      "content": "Un arco de $15$ cm pertenece a una circunferencia de radio $5$ cm. ¿Cuánto mide, en radianes, el ángulo central que abarca?",
+      "options": [
+        "$\\frac{1}{3}$ rad",
+        "$3$ rad",
+        "$75$ rad",
+        "$3^\\circ$"
+      ],
+      "correct_option": "$3$ rad",
+      "difficulty": 950,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$\\frac{1}{3}$ rad": "divide_radio_entre_arco",
+        "$75$ rad": "multiplica_arco_por_radio",
+        "$3^\\circ$": "confunde_radianes_con_grados"
+      },
+      "solucion": "Como $s=r\\theta$, el ángulo es $\\theta=s/r=15/5=3$ rad.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Ángulos y su medida",
+      "subtopic": "arco y sector",
+      "content": "Una pista circular tiene radio $50$ m. Un corredor recorre $\\frac{2}{5}$ de vuelta. ¿Cuántos metros recorre?",
+      "options": [
+        "$20\\pi$ m",
+        "$100\\pi$ m",
+        "$40\\pi$ m",
+        "$20$ m"
+      ],
+      "correct_option": "$40\\pi$ m",
+      "difficulty": 1150,
+      "demanda": "modelacion",
+      "distractores": {
+        "$20\\pi$ m": "usa_pi_por_radio_como_perimetro",
+        "$100\\pi$ m": "da_la_vuelta_completa",
+        "$20$ m": "aplica_la_fraccion_al_radio"
+      },
+      "solucion": "Una vuelta mide $2\\pi\\cdot50=100\\pi$ m, y $\\frac{2}{5}$ de ella son $40\\pi\\approx125{,}7$ m.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Ángulos y su medida",
+      "subtopic": "arco y sector",
+      "content": "Martín dice que si se duplica el radio de un sector y se mantiene el ángulo, su área también se duplica. ¿Qué es correcto?",
+      "options": [
+        "Tiene razón: el área es proporcional al radio",
+        "El área no cambia, porque el ángulo es el mismo",
+        "El área se multiplica por $2\\pi$",
+        "El área se multiplica por $4$, porque depende del cuadrado del radio"
+      ],
+      "correct_option": "El área se multiplica por $4$, porque depende del cuadrado del radio",
+      "difficulty": 1250,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: el área es proporcional al radio": "cree_relacion_lineal_con_el_radio",
+        "El área no cambia, porque el ángulo es el mismo": "cree_que_el_area_depende_solo_del_angulo",
+        "El área se multiplica por $2\\pi$": "mezcla_formula_del_perimetro"
+      },
+      "solucion": "Con $A=\\frac{1}{2}r^2\\theta$, al cambiar $r$ por $2r$ queda $\\frac{1}{2}(2r)^2\\theta=4\\cdot\\frac{1}{2}r^2\\theta$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Ángulos y su medida",
+      "subtopic": "ángulo de referencia y coterminales",
+      "content": "¿Cuál es el ángulo de referencia de $\\frac{7\\pi}{6}$?",
+      "options": [
+        "$\\frac{\\pi}{6}$",
+        "$\\frac{5\\pi}{6}$",
+        "$\\frac{7\\pi}{6}$",
+        "$\\frac{\\pi}{3}$"
+      ],
+      "correct_option": "$\\frac{\\pi}{6}$",
+      "difficulty": 800,
+      "demanda": "rutina",
+      "distractores": {
+        "$\\frac{5\\pi}{6}$": "resta_de_pi_al_reves",
+        "$\\frac{7\\pi}{6}$": "deja_el_angulo_igual",
+        "$\\frac{\\pi}{3}$": "confunde_el_complemento"
+      },
+      "solucion": "$\\frac{7\\pi}{6}$ está en el tercer cuadrante; su ángulo de referencia es $\\frac{7\\pi}{6}-\\pi=\\frac{\\pi}{6}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Ángulos y su medida",
+      "subtopic": "ángulo de referencia y coterminales",
+      "content": "¿Cuál de estos ángulos es coterminal con $-50^\\circ$?",
+      "options": [
+        "$50^\\circ$",
+        "$310^\\circ$",
+        "$130^\\circ$",
+        "$230^\\circ$"
+      ],
+      "correct_option": "$310^\\circ$",
+      "difficulty": 900,
+      "demanda": "rutina",
+      "distractores": {
+        "$50^\\circ$": "cambia_solo_el_signo",
+        "$130^\\circ$": "resta_de_180",
+        "$230^\\circ$": "suma_180_en_vez_de_360"
+      },
+      "solucion": "Se suma una vuelta: $-50^\\circ+360^\\circ=310^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Ángulos y su medida",
+      "subtopic": "ángulo de referencia y coterminales",
+      "content": "Un ángulo en posición normal mide $-\\frac{11\\pi}{4}$. ¿En qué cuadrante termina y cuál es su ángulo de referencia?",
+      "options": [
+        "Segundo cuadrante, $\\frac{\\pi}{4}$",
+        "Cuarto cuadrante, $\\frac{3\\pi}{4}$",
+        "Tercer cuadrante, $\\frac{\\pi}{4}$",
+        "Primer cuadrante, $\\frac{\\pi}{4}$"
+      ],
+      "correct_option": "Tercer cuadrante, $\\frac{\\pi}{4}$",
+      "difficulty": 1100,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Segundo cuadrante, $\\frac{\\pi}{4}$": "cuenta_el_giro_en_sentido_contrario",
+        "Cuarto cuadrante, $\\frac{3\\pi}{4}$": "toma_el_coterminal_como_referencia",
+        "Primer cuadrante, $\\frac{\\pi}{4}$": "ignora_el_signo_negativo"
+      },
+      "solucion": "$-\\frac{11\\pi}{4}+4\\pi=\\frac{5\\pi}{4}$, que está en el tercer cuadrante; su referencia es $\\frac{5\\pi}{4}-\\pi=\\frac{\\pi}{4}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Ángulos y su medida",
+      "subtopic": "ángulo de referencia y coterminales",
+      "content": "Sofía afirma que $400^\\circ$ y $-320^\\circ$ son coterminales porque la suma de sus valores absolutos es $720^\\circ$. ¿Qué es correcto?",
+      "options": [
+        "No son coterminales, porque uno es positivo y el otro negativo",
+        "Son coterminales porque la suma de valores absolutos es múltiplo de $360^\\circ$, como dice ella",
+        "No son coterminales, porque $400^\\circ$ pasa de una vuelta",
+        "Son coterminales, pero porque su diferencia, $720^\\circ$, es múltiplo de $360^\\circ$"
+      ],
+      "correct_option": "Son coterminales, pero porque su diferencia, $720^\\circ$, es múltiplo de $360^\\circ$",
+      "difficulty": 1250,
+      "demanda": "argumentacion",
+      "distractores": {
+        "No son coterminales, porque uno es positivo y el otro negativo": "cree_que_el_signo_impide_ser_coterminal",
+        "Son coterminales porque la suma de valores absolutos es múltiplo de $360^\\circ$, como dice ella": "acepta_un_criterio_que_no_sirve",
+        "No son coterminales, porque $400^\\circ$ pasa de una vuelta": "cree_que_un_angulo_no_supera_360"
+      },
+      "solucion": "Dos ángulos son coterminales si su diferencia es múltiplo de $360^\\circ$: $400^\\circ-(-320^\\circ)=720^\\circ=2\\cdot360^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Ángulos y su medida",
+      "subtopic": "velocidad angular",
+      "content": "Una rueda gira a $3$ revoluciones por segundo. ¿Cuál es su velocidad angular en rad/s?",
+      "options": [
+        "$6\\pi$ rad/s",
+        "$3\\pi$ rad/s",
+        "$3$ rad/s",
+        "$\\frac{3}{2\\pi}$ rad/s"
+      ],
+      "correct_option": "$6\\pi$ rad/s",
+      "difficulty": 800,
+      "demanda": "rutina",
+      "distractores": {
+        "$3\\pi$ rad/s": "una_vuelta_como_pi_radianes",
+        "$3$ rad/s": "confunde_revoluciones_con_radianes",
+        "$\\frac{3}{2\\pi}$ rad/s": "divide_en_vez_de_multiplicar"
+      },
+      "solucion": "Cada revolución son $2\\pi$ rad: $\\omega=3\\cdot2\\pi=6\\pi$ rad/s.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Ángulos y su medida",
+      "subtopic": "velocidad angular",
+      "content": "Un ventilador gira a $10\\pi$ rad/s. ¿Cuántas vueltas da en un minuto?",
+      "options": [
+        "$5$ vueltas",
+        "$300$ vueltas",
+        "$600$ vueltas",
+        "$600\\pi$ vueltas"
+      ],
+      "correct_option": "$300$ vueltas",
+      "difficulty": 950,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$5$ vueltas": "no_pasa_de_segundos_a_minutos",
+        "$600$ vueltas": "una_vuelta_como_pi_radianes",
+        "$600\\pi$ vueltas": "da_radianes_en_vez_de_vueltas"
+      },
+      "solucion": "$10\\pi$ rad/s son $10\\pi/(2\\pi)=5$ vueltas por segundo, es decir $5\\cdot60=300$ vueltas por minuto.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Ángulos y su medida",
+      "subtopic": "velocidad angular",
+      "content": "La rueda de una bicicleta tiene radio $0{,}35$ m y gira a $20$ rad/s. Si la rueda no resbala, ¿a qué rapidez avanza la bicicleta?",
+      "options": [
+        "$57{,}1$ m/s",
+        "$14$ m/s",
+        "$7$ m/s",
+        "$44$ m/s"
+      ],
+      "correct_option": "$7$ m/s",
+      "difficulty": 1150,
+      "demanda": "modelacion",
+      "distractores": {
+        "$57{,}1$ m/s": "divide_la_velocidad_angular_entre_el_radio",
+        "$14$ m/s": "usa_el_diametro",
+        "$44$ m/s": "multiplica_ademas_por_2pi"
+      },
+      "solucion": "$v=\\omega r=20\\cdot0{,}35=7$ m/s.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Ángulos y su medida",
+      "subtopic": "velocidad angular",
+      "content": "En un carrusel, Ana va a $2$ m del centro y Beto a $4$ m. Beto dice que, como dan la vuelta al mismo tiempo, los dos van igual de rápido. ¿Qué es correcto?",
+      "options": [
+        "Tiene razón: los dos tienen la misma rapidez lineal",
+        "Ana va más rápido, porque está más cerca del centro",
+        "Beto tiene el doble de velocidad angular",
+        "Tienen la misma velocidad angular, pero la rapidez lineal de Beto es el doble"
+      ],
+      "correct_option": "Tienen la misma velocidad angular, pero la rapidez lineal de Beto es el doble",
+      "difficulty": 1250,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: los dos tienen la misma rapidez lineal": "confunde_velocidad_angular_y_lineal",
+        "Ana va más rápido, porque está más cerca del centro": "cree_que_cerca_del_centro_es_mas_rapido",
+        "Beto tiene el doble de velocidad angular": "duplica_la_velocidad_angular"
+      },
+      "solucion": "Los dos barren el mismo ángulo en el mismo tiempo (igual $\\omega$), y con $v=\\omega r$ Beto recorre el doble.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Triángulos oblicuángulos",
+      "subtopic": "área de un triángulo",
+      "content": "Dos lados de un triángulo miden $8$ cm y $5$ cm y forman un ángulo de $30^\\circ$. ¿Cuál es su área?",
+      "options": [
+        "$10$ cm²",
+        "$20$ cm²",
+        "$10\\sqrt{3}$ cm²",
+        "$40$ cm²"
+      ],
+      "correct_option": "$10$ cm²",
+      "difficulty": 800,
+      "demanda": "rutina",
+      "distractores": {
+        "$20$ cm²": "olvida_el_medio_de_la_formula",
+        "$10\\sqrt{3}$ cm²": "usa_el_coseno",
+        "$40$ cm²": "multiplica_solo_los_lados"
+      },
+      "solucion": "$A=\\frac{1}{2}\\cdot8\\cdot5\\cdot\\sin30^\\circ=\\frac{1}{2}\\cdot40\\cdot\\frac{1}{2}=10$ cm².",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Triángulos oblicuángulos",
+      "subtopic": "área de un triángulo",
+      "content": "Un triángulo tiene área $12$ m² y dos de sus lados miden $6$ m y $8$ m. ¿Cuánto vale el seno del ángulo que forman esos lados?",
+      "options": [
+        "$\\frac{1}{4}$",
+        "$\\frac{1}{2}$",
+        "$2$",
+        "$\\frac{\\sqrt{3}}{2}$"
+      ],
+      "correct_option": "$\\frac{1}{2}$",
+      "difficulty": 1000,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$\\frac{1}{4}$": "olvida_el_medio_de_la_formula",
+        "$2$": "invierte_la_division",
+        "$\\frac{\\sqrt{3}}{2}$": "supone_un_angulo_conocido"
+      },
+      "solucion": "De $12=\\frac{1}{2}\\cdot6\\cdot8\\cdot\\sin\\theta=24\\sin\\theta$ sale $\\sin\\theta=\\frac{1}{2}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Triángulos oblicuángulos",
+      "subtopic": "área de un triángulo",
+      "content": "Un terreno triangular tiene lados de $20$ m y $30$ m que forman un ángulo de $150^\\circ$. Un bulto de abono cubre $25$ m². ¿Cuántos bultos se necesitan como mínimo?",
+      "options": [
+        "$12$ bultos",
+        "$11$ bultos",
+        "$6$ bultos",
+        "$24$ bultos"
+      ],
+      "correct_option": "$6$ bultos",
+      "difficulty": 1150,
+      "demanda": "modelacion",
+      "distractores": {
+        "$12$ bultos": "olvida_el_medio_de_la_formula",
+        "$11$ bultos": "usa_el_coseno",
+        "$24$ bultos": "multiplica_solo_los_lados"
+      },
+      "solucion": "$A=\\frac{1}{2}\\cdot20\\cdot30\\cdot\\sin150^\\circ=300\\cdot\\frac{1}{2}=150$ m², y $150/25=6$ bultos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N1",
+      "topic": "Triángulos oblicuángulos",
+      "subtopic": "área de un triángulo",
+      "content": "Dos triángulos tienen lados de $5$ m y $7$ m; en el primero forman $40^\\circ$ y en el segundo $140^\\circ$. Juan dice que el segundo tiene más área porque su ángulo es mayor. ¿Qué es correcto?",
+      "options": [
+        "Tiene razón: el área crece con el ángulo",
+        "El primero tiene más área porque su ángulo es agudo",
+        "No se pueden comparar sin conocer el tercer lado",
+        "Tienen la misma área, porque $\\sin40^\\circ=\\sin140^\\circ$"
+      ],
+      "correct_option": "Tienen la misma área, porque $\\sin40^\\circ=\\sin140^\\circ$",
+      "difficulty": 1300,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: el área crece con el ángulo": "cree_que_el_area_crece_con_el_angulo",
+        "El primero tiene más área porque su ángulo es agudo": "cree_que_el_agudo_da_mas_area",
+        "No se pueden comparar sin conocer el tercer lado": "no_ve_que_la_formula_basta"
+      },
+      "solucion": "$A=\\frac{1}{2}ab\\sin C$ y $\\sin(180^\\circ-C)=\\sin C$, así que las dos áreas valen $\\frac{35}{2}\\sin40^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Funciones trigonométricas",
+      "subtopic": "razón de cambio",
+      "content": "La altura de una cabina de noria es $h(t)=10-8\\cos\\left(\\frac{\\pi t}{6}\\right)$ m, con $t$ en minutos. ¿Cuál es la razón de cambio media de la altura entre $t=0$ y $t=6$?",
+      "options": [
+        "$\\frac{8}{3}$ m/min",
+        "$16$ m/min",
+        "$3$ m/min",
+        "$0$ m/min"
+      ],
+      "correct_option": "$\\frac{8}{3}$ m/min",
+      "difficulty": 800,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$16$ m/min": "no_divide_entre_el_tiempo",
+        "$3$ m/min": "usa_solo_el_valor_final",
+        "$0$ m/min": "cree_que_la_noria_vuelve_al_inicio"
+      },
+      "solucion": "$h(0)=2$ y $h(6)=18$, así que $\\frac{18-2}{6-0}=\\frac{16}{6}=\\frac{8}{3}$ m/min.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Funciones trigonométricas",
+      "subtopic": "razón de cambio",
+      "content": "Con $T(h)=20+5\\sin\\left(\\frac{\\pi h}{12}\\right)$ °C, ¿cuál es la razón de cambio media de la temperatura entre $h=0$ y $h=6$?",
+      "options": [
+        "$5$ °C/h",
+        "$\\frac{5}{6}$ °C/h",
+        "$\\frac{25}{6}$ °C/h",
+        "$\\frac{6}{5}$ °C/h"
+      ],
+      "correct_option": "$\\frac{5}{6}$ °C/h",
+      "difficulty": 900,
+      "demanda": "rutina",
+      "distractores": {
+        "$5$ °C/h": "no_divide_entre_el_tiempo",
+        "$\\frac{25}{6}$ °C/h": "usa_solo_el_valor_final",
+        "$\\frac{6}{5}$ °C/h": "invierte_la_razon"
+      },
+      "solucion": "$T(0)=20$ y $T(6)=20+5\\sin\\frac{\\pi}{2}=25$; la razón media es $\\frac{25-20}{6}=\\frac{5}{6}$ °C/h.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Funciones trigonométricas",
+      "subtopic": "razón de cambio",
+      "content": "La altura de una cabina de noria es $h(t)=12-10\\cos\\left(\\frac{\\pi t}{4}\\right)$ m, con $t$ en minutos. ¿En cuál de estos intervalos la cabina sube más metros?",
+      "options": [
+        "Entre $t=0$ y $t=1$",
+        "Entre $t=3$ y $t=4$",
+        "Entre $t=1$ y $t=2$",
+        "Entre $t=4$ y $t=5$"
+      ],
+      "correct_option": "Entre $t=1$ y $t=2$",
+      "difficulty": 1100,
+      "demanda": "modelacion",
+      "distractores": {
+        "Entre $t=0$ y $t=1$": "cree_que_sube_mas_al_inicio",
+        "Entre $t=3$ y $t=4$": "cree_que_sube_mas_cerca_de_la_cima",
+        "Entre $t=4$ y $t=5$": "no_ve_que_ya_baja"
+      },
+      "solucion": "$h(0)=2$, $h(1)\\approx4{,}93$, $h(2)=12$, $h(3)\\approx19{,}07$, $h(4)=22$, $h(5)\\approx19{,}07$: entre 1 y 2 sube $\\approx7{,}07$ m, la mayor subida de las opciones; entre 4 y 5 baja.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Funciones trigonométricas",
+      "subtopic": "razón de cambio",
+      "content": "Para $y=\\sin x$, Laura dice que la razón de cambio media entre $0$ y $\\pi$ es $0$, así que la función no cambió en ese intervalo. ¿Qué es correcto?",
+      "options": [
+        "Tiene razón: si la razón media es $0$, la función es constante",
+        "La razón media es $\\frac{1}{\\pi}$, no $0$",
+        "La razón media es $\\frac{2}{\\pi}$, no $0$",
+        "La razón media es $0$ porque $\\sin0=\\sin\\pi$, pero la función sí cambió: subió hasta $1$ y volvió a bajar"
+      ],
+      "correct_option": "La razón media es $0$ porque $\\sin0=\\sin\\pi$, pero la función sí cambió: subió hasta $1$ y volvió a bajar",
+      "difficulty": 1250,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: si la razón media es $0$, la función es constante": "confunde_razon_media_con_constancia",
+        "La razón media es $\\frac{1}{\\pi}$, no $0$": "divide_el_maximo_entre_el_intervalo",
+        "La razón media es $\\frac{2}{\\pi}$, no $0$": "confunde_con_el_valor_promedio"
+      },
+      "solucion": "$\\frac{\\sin\\pi-\\sin0}{\\pi-0}=0$; la razón media solo compara los extremos, no lo que pasa en medio.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Funciones trigonométricas",
+      "subtopic": "funciones inversas",
+      "content": "¿Cuál es el valor principal de $\\arccos\\left(\\frac{\\sqrt{2}}{2}\\right)$?",
+      "options": [
+        "$\\frac{\\pi}{4}$",
+        "$\\frac{3\\pi}{4}$",
+        "$-\\frac{\\pi}{4}$",
+        "$\\frac{7\\pi}{4}$"
+      ],
+      "correct_option": "$\\frac{\\pi}{4}$",
+      "difficulty": 750,
+      "demanda": "rutina",
+      "distractores": {
+        "$\\frac{3\\pi}{4}$": "toma_el_angulo_del_segundo_cuadrante",
+        "$-\\frac{\\pi}{4}$": "usa_el_rango_del_arcoseno",
+        "$\\frac{7\\pi}{4}$": "da_un_coterminal_fuera_del_rango"
+      },
+      "solucion": "El arcocoseno da un ángulo en $[0,\\pi]$ con ese coseno: $\\cos\\frac{\\pi}{4}=\\frac{\\sqrt{2}}{2}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Funciones trigonométricas",
+      "subtopic": "funciones inversas",
+      "content": "¿Cuál es el valor principal de $\\arctan(-\\sqrt{3})$?",
+      "options": [
+        "$\\frac{2\\pi}{3}$",
+        "$-\\frac{\\pi}{3}$",
+        "$\\frac{5\\pi}{3}$",
+        "$-\\frac{\\pi}{6}$"
+      ],
+      "correct_option": "$-\\frac{\\pi}{3}$",
+      "difficulty": 900,
+      "demanda": "rutina",
+      "distractores": {
+        "$\\frac{2\\pi}{3}$": "sale_del_rango_del_arcotangente",
+        "$\\frac{5\\pi}{3}$": "da_un_coterminal_fuera_del_rango",
+        "$-\\frac{\\pi}{6}$": "confunde_tangente_de_30_y_60"
+      },
+      "solucion": "El arcotangente da un ángulo en $\\left(-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right)$; $\\tan\\left(-\\frac{\\pi}{3}\\right)=-\\sqrt{3}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Funciones trigonométricas",
+      "subtopic": "funciones inversas",
+      "content": "Una escalera de $5$ m se apoya en una pared y su base queda a $2{,}5$ m de la pared. ¿Qué ángulo forma la escalera con el suelo?",
+      "options": [
+        "$\\arcsin\\left(\\frac{1}{2}\\right)=30^\\circ$",
+        "$\\arctan\\left(\\frac{1}{2}\\right)\\approx26{,}6^\\circ$",
+        "$\\arccos\\left(\\frac{1}{2}\\right)=60^\\circ$",
+        "$\\arccos(2)$"
+      ],
+      "correct_option": "$\\arccos\\left(\\frac{1}{2}\\right)=60^\\circ$",
+      "difficulty": 1100,
+      "demanda": "modelacion",
+      "distractores": {
+        "$\\arcsin\\left(\\frac{1}{2}\\right)=30^\\circ$": "usa_seno_con_el_cateto_adyacente",
+        "$\\arctan\\left(\\frac{1}{2}\\right)\\approx26{,}6^\\circ$": "toma_la_razon_como_tangente",
+        "$\\arccos(2)$": "invierte_la_razon"
+      },
+      "solucion": "El cateto junto al ángulo es la base: $\\cos\\theta=\\frac{2{,}5}{5}=\\frac{1}{2}$, así que $\\theta=60^\\circ$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N2",
+      "topic": "Funciones trigonométricas",
+      "subtopic": "funciones inversas",
+      "content": "Pedro afirma que $\\arcsin(\\sin x)=x$ para todo número real $x$. ¿Qué es correcto?",
+      "options": [
+        "Tiene razón: son funciones inversas",
+        "Solo vale para $x$ en $[0,\\pi]$",
+        "Nunca vale, porque el arcoseno no es una función",
+        "Solo vale para $x$ en $\\left[-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right]$; por ejemplo, $\\arcsin(\\sin\\pi)=0$"
+      ],
+      "correct_option": "Solo vale para $x$ en $\\left[-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right]$; por ejemplo, $\\arcsin(\\sin\\pi)=0$",
+      "difficulty": 1300,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: son funciones inversas": "cree_que_siempre_se_cancelan",
+        "Solo vale para $x$ en $[0,\\pi]$": "usa_el_rango_del_arcocoseno",
+        "Nunca vale, porque el arcoseno no es una función": "cree_que_el_arcoseno_no_es_funcion"
+      },
+      "solucion": "El arcoseno devuelve ángulos de $\\left[-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right]$; fuera de ese intervalo no puede devolver $x$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Identidades y ecuaciones trigonométricas",
+      "subtopic": "ángulo doble y medio",
+      "content": "Si $\\cos\\theta=\\frac{3}{5}$ y $\\theta$ es agudo, ¿cuánto vale $\\cos(2\\theta)$?",
+      "options": [
+        "$-\\frac{7}{25}$",
+        "$\\frac{6}{5}$",
+        "$\\frac{7}{25}$",
+        "$\\frac{24}{25}$"
+      ],
+      "correct_option": "$-\\frac{7}{25}$",
+      "difficulty": 850,
+      "demanda": "rutina",
+      "distractores": {
+        "$\\frac{6}{5}$": "duplica_el_coseno",
+        "$\\frac{7}{25}$": "pierde_el_signo",
+        "$\\frac{24}{25}$": "calcula_el_seno_del_doble"
+      },
+      "solucion": "$\\cos2\\theta=2\\cos^2\\theta-1=2\\cdot\\frac{9}{25}-1=-\\frac{7}{25}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Identidades y ecuaciones trigonométricas",
+      "subtopic": "ángulo doble y medio",
+      "content": "Con la fórmula del ángulo medio y $30^\\circ$, ¿cuál es el valor exacto de $\\cos15^\\circ$?",
+      "options": [
+        "$\\frac{\\sqrt{2-\\sqrt{3}}}{2}$",
+        "$\\frac{\\sqrt{2+\\sqrt{3}}}{2}$",
+        "$\\frac{\\sqrt{3}}{4}$",
+        "$\\frac{2+\\sqrt{3}}{4}$"
+      ],
+      "correct_option": "$\\frac{\\sqrt{2+\\sqrt{3}}}{2}$",
+      "difficulty": 1000,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$\\frac{\\sqrt{2-\\sqrt{3}}}{2}$": "usa_la_formula_del_seno",
+        "$\\frac{\\sqrt{3}}{4}$": "divide_el_coseno_entre_dos",
+        "$\\frac{2+\\sqrt{3}}{4}$": "olvida_la_raiz"
+      },
+      "solucion": "$\\cos15^\\circ=\\sqrt{\\frac{1+\\cos30^\\circ}{2}}=\\sqrt{\\frac{2+\\sqrt{3}}{4}}=\\frac{\\sqrt{2+\\sqrt{3}}}{2}$ (positivo, porque $15^\\circ$ es agudo).",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Identidades y ecuaciones trigonométricas",
+      "subtopic": "ángulo doble y medio",
+      "content": "El alcance de un proyectil es $R=\\frac{v^2\\sin(2\\theta)}{g}$. Si $\\sin\\theta=\\frac{4}{5}$ con $\\theta$ agudo, ¿qué fracción de $\\frac{v^2}{g}$ alcanza?",
+      "options": [
+        "$\\frac{8}{5}$",
+        "$\\frac{4}{5}$",
+        "$\\frac{24}{25}$",
+        "$\\frac{7}{25}$"
+      ],
+      "correct_option": "$\\frac{24}{25}$",
+      "difficulty": 1150,
+      "demanda": "modelacion",
+      "distractores": {
+        "$\\frac{8}{5}$": "duplica_el_seno",
+        "$\\frac{4}{5}$": "usa_el_seno_del_angulo",
+        "$\\frac{7}{25}$": "usa_el_coseno_del_doble"
+      },
+      "solucion": "$\\cos\\theta=\\frac{3}{5}$ y $\\sin2\\theta=2\\cdot\\frac{4}{5}\\cdot\\frac{3}{5}=\\frac{24}{25}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Identidades y ecuaciones trigonométricas",
+      "subtopic": "ángulo doble y medio",
+      "content": "Camilo dice que $\\sin(2x)=2\\sin x$ porque «el 2 sale del seno». ¿Qué valor de $x$ muestra que se equivoca?",
+      "options": [
+        "$x=0$: $\\sin0=0=2\\sin0$",
+        "$x=\\pi$: $\\sin2\\pi=0=2\\sin\\pi$",
+        "Ninguno: la igualdad es una identidad",
+        "$x=\\frac{\\pi}{2}$: $\\sin\\pi=0$, pero $2\\sin\\frac{\\pi}{2}=2$"
+      ],
+      "correct_option": "$x=\\frac{\\pi}{2}$: $\\sin\\pi=0$, pero $2\\sin\\frac{\\pi}{2}=2$",
+      "difficulty": 1300,
+      "demanda": "argumentacion",
+      "distractores": {
+        "$x=0$: $\\sin0=0=2\\sin0$": "toma_un_caso_donde_coinciden",
+        "$x=\\pi$: $\\sin2\\pi=0=2\\sin\\pi$": "toma_un_caso_donde_coinciden",
+        "Ninguno: la igualdad es una identidad": "cree_que_el_factor_sale_del_seno"
+      },
+      "solucion": "Un solo valor donde los dos lados difieren basta para mostrar que no es identidad; la correcta es $\\sin2x=2\\sin x\\cos x$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Identidades y ecuaciones trigonométricas",
+      "subtopic": "verificación de identidades",
+      "content": "Para $\\sin x\\neq0$, ¿a qué expresión es igual $\\frac{1-\\cos^2x}{\\sin x}$?",
+      "options": [
+        "$\\sin x$",
+        "$\\cos x$",
+        "$1-\\cos x$",
+        "$\\tan x$"
+      ],
+      "correct_option": "$\\sin x$",
+      "difficulty": 850,
+      "demanda": "rutina",
+      "distractores": {
+        "$\\cos x$": "cambia_seno_por_coseno",
+        "$1-\\cos x$": "simplifica_terminos_sueltos",
+        "$\\tan x$": "divide_seno_entre_coseno"
+      },
+      "solucion": "$1-\\cos^2x=\\sin^2x$, y $\\frac{\\sin^2x}{\\sin x}=\\sin x$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Identidades y ecuaciones trigonométricas",
+      "subtopic": "verificación de identidades",
+      "content": "Para verificar $\\tan x+\\cot x=\\sec x\\csc x$ (con $\\sin x\\cos x\\neq0$), se escribe $\\frac{\\sin x}{\\cos x}+\\frac{\\cos x}{\\sin x}$. ¿Cuál es el paso correcto que sigue?",
+      "options": [
+        "$\\frac{\\sin x+\\cos x}{\\cos x+\\sin x}=1$",
+        "$\\frac{\\sin^2x+\\cos^2x}{\\sin x\\cos x}=\\frac{1}{\\sin x\\cos x}$",
+        "$\\frac{\\sin x\\cos x}{\\cos x\\sin x}=1$",
+        "$\\frac{\\sin^2x+\\cos^2x}{\\sin x+\\cos x}$"
+      ],
+      "correct_option": "$\\frac{\\sin^2x+\\cos^2x}{\\sin x\\cos x}=\\frac{1}{\\sin x\\cos x}$",
+      "difficulty": 1000,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$\\frac{\\sin x+\\cos x}{\\cos x+\\sin x}=1$": "suma_numeradores_y_denominadores",
+        "$\\frac{\\sin x\\cos x}{\\cos x\\sin x}=1$": "multiplica_en_vez_de_sumar",
+        "$\\frac{\\sin^2x+\\cos^2x}{\\sin x+\\cos x}$": "suma_los_denominadores"
+      },
+      "solucion": "Con denominador común $\\sin x\\cos x$, el numerador es $\\sin^2x+\\cos^2x=1$, y $\\frac{1}{\\sin x\\cos x}=\\sec x\\csc x$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Identidades y ecuaciones trigonométricas",
+      "subtopic": "verificación de identidades",
+      "content": "Para probar que $\\cos^2x-\\sin^2x=1-2\\sin^2x$ es una identidad, Lucía comprueba $x=0$ y $x=\\frac{\\pi}{2}$; como se cumple en los dos, concluye que es identidad. ¿Qué es correcto?",
+      "options": [
+        "Tiene razón: dos valores bastan para cualquier identidad",
+        "Le faltó un tercer valor para que fuera válido",
+        "Probar valores no basta; hay que transformar un lado en el otro, por ejemplo con $\\cos^2x=1-\\sin^2x$",
+        "No es identidad, porque falla en $x=\\frac{\\pi}{4}$"
+      ],
+      "correct_option": "Probar valores no basta; hay que transformar un lado en el otro, por ejemplo con $\\cos^2x=1-\\sin^2x$",
+      "difficulty": 1200,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: dos valores bastan para cualquier identidad": "cree_que_unos_casos_prueban",
+        "Le faltó un tercer valor para que fuera válido": "cree_que_mas_casos_prueban",
+        "No es identidad, porque falla en $x=\\frac{\\pi}{4}$": "calcula_mal_un_caso"
+      },
+      "solucion": "Unos casos que cumplen no prueban una identidad; $\\cos^2x-\\sin^2x=(1-\\sin^2x)-\\sin^2x=1-2\\sin^2x$ sí la prueba.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N3",
+      "topic": "Identidades y ecuaciones trigonométricas",
+      "subtopic": "verificación de identidades",
+      "content": "Para $\\cos x\\neq0$, ¿cuál de estas igualdades es una identidad?",
+      "options": [
+        "$\\sec x-\\tan x=1$",
+        "$\\sec^2x+\\tan^2x=1$",
+        "$\\tan^2x-\\sec^2x=1$",
+        "$\\sec^2x-\\tan^2x=1$"
+      ],
+      "correct_option": "$\\sec^2x-\\tan^2x=1$",
+      "difficulty": 1300,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$\\sec x-\\tan x=1$": "quita_los_cuadrados",
+        "$\\sec^2x+\\tan^2x=1$": "cambia_el_signo",
+        "$\\tan^2x-\\sec^2x=1$": "invierte_el_orden"
+      },
+      "solucion": "Al dividir $\\sin^2x+\\cos^2x=1$ entre $\\cos^2x$ sale $\\tan^2x+1=\\sec^2x$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Geometría analítica y cónicas",
+      "subtopic": "distancia y punto medio",
+      "content": "¿Cuál es la distancia entre $A=(1,2)$ y $B=(7,10)$?",
+      "options": [
+        "$10$",
+        "$100$",
+        "$14$",
+        "$\\sqrt{14}$"
+      ],
+      "correct_option": "$10$",
+      "difficulty": 750,
+      "demanda": "rutina",
+      "distractores": {
+        "$100$": "olvida_la_raiz",
+        "$14$": "suma_las_diferencias",
+        "$\\sqrt{14}$": "suma_sin_elevar_al_cuadrado"
+      },
+      "solucion": "$d=\\sqrt{(7-1)^2+(10-2)^2}=\\sqrt{36+64}=10$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Geometría analítica y cónicas",
+      "subtopic": "distancia y punto medio",
+      "content": "El punto medio de $\\overline{PQ}$ es $M=(2,-1)$ y $P=(-3,4)$. ¿Cuáles son las coordenadas de $Q$?",
+      "options": [
+        "$\\left(-\\frac{1}{2},\\frac{3}{2}\\right)$",
+        "$(7,-6)$",
+        "$(5,-5)$",
+        "$(-1,3)$"
+      ],
+      "correct_option": "$(7,-6)$",
+      "difficulty": 850,
+      "demanda": "rutina",
+      "distractores": {
+        "$\\left(-\\frac{1}{2},\\frac{3}{2}\\right)$": "calcula_el_punto_medio_de_P_y_M",
+        "$(5,-5)$": "resta_P_de_M",
+        "$(-1,3)$": "suma_P_y_M"
+      },
+      "solucion": "$Q=2M-P=(4-(-3),\\,-2-4)=(7,-6)$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Geometría analítica y cónicas",
+      "subtopic": "distancia y punto medio",
+      "content": "En un mapa medido en kilómetros, una casa está en $(-1,2)$ y una escuela en $(11,7)$. Un niño camina en línea recta de una a otra a $4$ km/h. ¿Cuánto tarda?",
+      "options": [
+        "$4$ h $15$ min",
+        "$3$ h $25$ min",
+        "$3$ h $15$ min",
+        "$42$ h $15$ min"
+      ],
+      "correct_option": "$3$ h $15$ min",
+      "difficulty": 1050,
+      "demanda": "modelacion",
+      "distractores": {
+        "$4$ h $15$ min": "suma_las_diferencias",
+        "$3$ h $25$ min": "lee_los_decimales_como_minutos",
+        "$42$ h $15$ min": "olvida_la_raiz"
+      },
+      "solucion": "$d=\\sqrt{12^2+5^2}=13$ km y $13/4=3{,}25$ h, que son $3$ h $15$ min.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Geometría analítica y cónicas",
+      "subtopic": "distancia y punto medio",
+      "content": "Juan dice que el punto $(4,5)$ está a la misma distancia de $A=(0,2)$ y de $B=(8,2)$ porque su coordenada $x$ es el promedio de $0$ y $8$. ¿Qué es correcto?",
+      "options": [
+        "No: solo el punto medio $(4,2)$ está a la misma distancia de los dos",
+        "No: las distancias son $5$ y $\\sqrt{41}$",
+        "Tiene razón, pero solo porque $5$ es el promedio de las $y$",
+        "Tiene razón: $A$ y $B$ tienen la misma $y$, así que todo punto con $x=4$ está a la misma distancia de los dos"
+      ],
+      "correct_option": "Tiene razón: $A$ y $B$ tienen la misma $y$, así que todo punto con $x=4$ está a la misma distancia de los dos",
+      "difficulty": 1200,
+      "demanda": "argumentacion",
+      "distractores": {
+        "No: solo el punto medio $(4,2)$ está a la misma distancia de los dos": "cree_que_solo_el_punto_medio_equidista",
+        "No: las distancias son $5$ y $\\sqrt{41}$": "calcula_mal_una_distancia",
+        "Tiene razón, pero solo porque $5$ es el promedio de las $y$": "da_una_razon_que_no_aplica"
+      },
+      "solucion": "Los puntos con $x=4$ forman la mediatriz de $\\overline{AB}$; aquí las dos distancias valen $\\sqrt{16+9}=5$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Geometría analítica y cónicas",
+      "subtopic": "la recta",
+      "content": "¿Cuál es la pendiente de la recta $3x+2y=6$?",
+      "options": [
+        "$-\\frac{3}{2}$",
+        "$\\frac{3}{2}$",
+        "$3$",
+        "$-\\frac{2}{3}$"
+      ],
+      "correct_option": "$-\\frac{3}{2}$",
+      "difficulty": 800,
+      "demanda": "rutina",
+      "distractores": {
+        "$\\frac{3}{2}$": "pierde_el_signo_al_despejar",
+        "$3$": "lee_el_coeficiente_de_x",
+        "$-\\frac{2}{3}$": "invierte_la_razon"
+      },
+      "solucion": "Despejando, $y=-\\frac{3}{2}x+3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Geometría analítica y cónicas",
+      "subtopic": "la recta",
+      "content": "¿Qué recta es paralela a $y=-2x+5$ y pasa por $(1,4)$?",
+      "options": [
+        "$y=\\frac{1}{2}x+\\frac{7}{2}$",
+        "$y=-2x+6$",
+        "$y=-2x+4$",
+        "$y=-2x+5$"
+      ],
+      "correct_option": "$y=-2x+6$",
+      "difficulty": 950,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$y=\\frac{1}{2}x+\\frac{7}{2}$": "da_la_perpendicular",
+        "$y=-2x+4$": "usa_la_y_del_punto_como_corte",
+        "$y=-2x+5$": "copia_la_misma_recta"
+      },
+      "solucion": "Paralela: pendiente $-2$. Con $(1,4)$: $4=-2+b$, $b=6$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Geometría analítica y cónicas",
+      "subtopic": "la recta",
+      "content": "Un taxi cobra un valor fijo más un valor por kilómetro: $3$ km cuestan $10\\,000$ pesos y $8$ km, $20\\,000$ pesos. ¿Cuál es el valor fijo, el que se cobra con $0$ km?",
+      "options": [
+        "$2\\,000$ pesos",
+        "$3\\,333$ pesos",
+        "$4\\,000$ pesos",
+        "$0$ pesos"
+      ],
+      "correct_option": "$4\\,000$ pesos",
+      "difficulty": 1100,
+      "demanda": "modelacion",
+      "distractores": {
+        "$2\\,000$ pesos": "da_el_valor_por_kilometro",
+        "$3\\,333$ pesos": "divide_un_precio_entre_sus_kilometros",
+        "$0$ pesos": "supone_que_no_hay_cobro_fijo"
+      },
+      "solucion": "La pendiente es $\\frac{20\\,000-10\\,000}{8-3}=2\\,000$ pesos por km, y $10\\,000-3\\cdot2\\,000=4\\,000$ pesos.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Geometría analítica y cónicas",
+      "subtopic": "la recta",
+      "content": "Ana dice que las rectas $y=2x+1$ y $y=-2x+1$ son perpendiculares porque sus pendientes tienen signos opuestos. ¿Qué es correcto?",
+      "options": [
+        "Tiene razón: basta que las pendientes tengan signos opuestos",
+        "Son paralelas, porque cortan el eje $y$ en el mismo punto",
+        "Son perpendiculares, porque se cortan en $(0,1)$",
+        "No son perpendiculares: el producto de sus pendientes es $-4$, no $-1$"
+      ],
+      "correct_option": "No son perpendiculares: el producto de sus pendientes es $-4$, no $-1$",
+      "difficulty": 1250,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: basta que las pendientes tengan signos opuestos": "cree_que_el_signo_basta",
+        "Son paralelas, porque cortan el eje $y$ en el mismo punto": "confunde_corte_comun_con_paralelas",
+        "Son perpendiculares, porque se cortan en $(0,1)$": "cree_que_cortarse_es_ser_perpendicular"
+      },
+      "solucion": "Dos rectas no verticales son perpendiculares si $m_1m_2=-1$; aquí $2\\cdot(-2)=-4$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Geometría analítica y cónicas",
+      "subtopic": "circunferencia",
+      "content": "¿Cuál es la ecuación de la circunferencia de centro $(-2,3)$ y radio $4$?",
+      "options": [
+        "$(x+2)^2+(y-3)^2=16$",
+        "$(x-2)^2+(y+3)^2=16$",
+        "$(x+2)^2+(y-3)^2=4$",
+        "$(x+2)^2+(y-3)^2=8$"
+      ],
+      "correct_option": "$(x+2)^2+(y-3)^2=16$",
+      "difficulty": 850,
+      "demanda": "rutina",
+      "distractores": {
+        "$(x-2)^2+(y+3)^2=16$": "copia_los_signos_del_centro",
+        "$(x+2)^2+(y-3)^2=4$": "no_eleva_el_radio",
+        "$(x+2)^2+(y-3)^2=8$": "duplica_el_radio"
+      },
+      "solucion": "$(x-h)^2+(y-k)^2=r^2$ con $(h,k)=(-2,3)$ y $r^2=16$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Geometría analítica y cónicas",
+      "subtopic": "circunferencia",
+      "content": "¿El punto $(4,6)$ está dentro, sobre o fuera de la circunferencia $(x-1)^2+(y-2)^2=25$?",
+      "options": [
+        "Dentro, porque $4<5$",
+        "Sobre la circunferencia, porque está a $5$ del centro",
+        "Fuera, porque $(4-1)+(6-2)=7>5$",
+        "Fuera, porque $25>5$"
+      ],
+      "correct_option": "Sobre la circunferencia, porque está a $5$ del centro",
+      "difficulty": 1000,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Dentro, porque $4<5$": "compara_una_coordenada_con_el_radio",
+        "Fuera, porque $(4-1)+(6-2)=7>5$": "suma_las_diferencias",
+        "Fuera, porque $25>5$": "compara_el_radio_al_cuadrado"
+      },
+      "solucion": "$(4-1)^2+(6-2)^2=9+16=25=r^2$: la distancia al centro es igual al radio.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Geometría analítica y cónicas",
+      "subtopic": "circunferencia",
+      "content": "Una antena en $(3,-1)$, en un plano medido en kilómetros, da señal hasta $5$ km, borde incluido. ¿Cuál de estos puntos queda sin señal?",
+      "options": [
+        "$(6,3)$",
+        "$(0,2)$",
+        "$(7,3)$",
+        "$(3,4)$"
+      ],
+      "correct_option": "$(7,3)$",
+      "difficulty": 1150,
+      "demanda": "modelacion",
+      "distractores": {
+        "$(6,3)$": "no_reconoce_el_borde",
+        "$(0,2)$": "suma_las_diferencias",
+        "$(3,4)$": "no_reconoce_el_borde"
+      },
+      "solucion": "Distancias a $(3,-1)$: $(7,3)\\to\\sqrt{32}\\approx5{,}66$; $(6,3)\\to5$; $(0,2)\\to\\sqrt{18}\\approx4{,}24$; $(3,4)\\to5$. Solo $(7,3)$ pasa de $5$ km.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Geometría analítica y cónicas",
+      "subtopic": "circunferencia",
+      "content": "Andrés dice que $x^2+y^2-4x+6y+20=0$ es una circunferencia de centro $(2,-3)$. ¿Qué es correcto?",
+      "options": [
+        "Tiene razón, y su radio es $\\sqrt{7}$",
+        "Tiene razón, y su radio es $\\sqrt{20}$",
+        "Es una circunferencia de centro $(-2,3)$",
+        "No representa ninguna circunferencia: al completar cuadrados queda $(x-2)^2+(y+3)^2=-7$"
+      ],
+      "correct_option": "No representa ninguna circunferencia: al completar cuadrados queda $(x-2)^2+(y+3)^2=-7$",
+      "difficulty": 1350,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón, y su radio es $\\sqrt{7}$": "ignora_el_signo_del_lado_derecho",
+        "Tiene razón, y su radio es $\\sqrt{20}$": "toma_el_termino_independiente",
+        "Es una circunferencia de centro $(-2,3)$": "copia_los_signos_de_la_ecuacion"
+      },
+      "solucion": "$(x^2-4x+4)+(y^2+6y+9)=-20+4+9=-7$: ningún punto real cumple que una suma de cuadrados sea negativa.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Geometría analítica y cónicas",
+      "subtopic": "parábola",
+      "content": "¿Cuál es la directriz de la parábola $y^2=8x$?",
+      "options": [
+        "$x=-2$",
+        "$x=2$",
+        "$y=-2$",
+        "$x=-8$"
+      ],
+      "correct_option": "$x=-2$",
+      "difficulty": 850,
+      "demanda": "rutina",
+      "distractores": {
+        "$x=2$": "da_el_foco",
+        "$y=-2$": "cambia_el_eje",
+        "$x=-8$": "usa_4p_en_vez_de_p"
+      },
+      "solucion": "$4p=8$, $p=2$: el foco es $(2,0)$ y la directriz $x=-2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Geometría analítica y cónicas",
+      "subtopic": "parábola",
+      "content": "¿Hacia dónde abre la parábola $(x+1)^2=-6(y-2)$ y cuál es su vértice?",
+      "options": [
+        "Hacia arriba; vértice $(-1,2)$",
+        "Hacia abajo; vértice $(-1,2)$",
+        "Hacia abajo; vértice $(1,-2)$",
+        "Hacia la izquierda; vértice $(-1,2)$"
+      ],
+      "correct_option": "Hacia abajo; vértice $(-1,2)$",
+      "difficulty": 1000,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Hacia arriba; vértice $(-1,2)$": "ignora_el_signo_de_4p",
+        "Hacia abajo; vértice $(1,-2)$": "copia_los_signos_de_la_ecuacion",
+        "Hacia la izquierda; vértice $(-1,2)$": "confunde_el_eje"
+      },
+      "solucion": "Es de la forma $(x-h)^2=4p(y-k)$ con $h=-1$, $k=2$ y $4p=-6<0$: eje vertical, abre hacia abajo.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Geometría analítica y cónicas",
+      "subtopic": "parábola",
+      "content": "Una antena parabólica mide $1$ m de diámetro y $0{,}125$ m de profundidad; su vértice está en el origen y su eje es vertical. ¿A qué altura sobre el vértice va el receptor, en el foco?",
+      "options": [
+        "$2$ m",
+        "$0{,}125$ m",
+        "$0{,}5$ m",
+        "$0{,}25$ m"
+      ],
+      "correct_option": "$0{,}5$ m",
+      "difficulty": 1200,
+      "demanda": "modelacion",
+      "distractores": {
+        "$2$ m": "da_4p_en_vez_de_p",
+        "$0{,}125$ m": "da_la_profundidad",
+        "$0{,}25$ m": "usa_el_cuadrado_del_radio"
+      },
+      "solucion": "Con $x^2=4py$ y el borde $(0{,}5;\\,0{,}125)$: $0{,}25=4p\\cdot0{,}125$, de donde $p=0{,}5$ m.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Geometría analítica y cónicas",
+      "subtopic": "parábola",
+      "content": "Marta dice que en $x^2=-12y$ el foco está en $(0,3)$, porque $4p=12$ da $p=3$. ¿Qué es correcto?",
+      "options": [
+        "Tiene razón: el foco es $(0,3)$",
+        "El foco es $(-3,0)$",
+        "El foco es $(0,-12)$",
+        "El foco es $(0,-3)$: $4p=-12$ y la parábola abre hacia abajo"
+      ],
+      "correct_option": "El foco es $(0,-3)$: $4p=-12$ y la parábola abre hacia abajo",
+      "difficulty": 1300,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: el foco es $(0,3)$": "ignora_el_signo_de_4p",
+        "El foco es $(-3,0)$": "cambia_el_eje",
+        "El foco es $(0,-12)$": "usa_4p_en_vez_de_p"
+      },
+      "solucion": "$4p=-12$ da $p=-3$; el foco está a $p$ del vértice sobre el eje vertical: $(0,-3)$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Geometría analítica y cónicas",
+      "subtopic": "elipse",
+      "content": "¿Cuánto mide el eje mayor de la elipse $\\frac{x^2}{36}+\\frac{y^2}{20}=1$?",
+      "options": [
+        "$12$",
+        "$6$",
+        "$36$",
+        "$2\\sqrt{20}$"
+      ],
+      "correct_option": "$12$",
+      "difficulty": 900,
+      "demanda": "rutina",
+      "distractores": {
+        "$6$": "da_el_semieje",
+        "$36$": "toma_el_denominador",
+        "$2\\sqrt{20}$": "usa_el_otro_denominador"
+      },
+      "solucion": "$a^2=36$, $a=6$, y el eje mayor mide $2a=12$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Geometría analítica y cónicas",
+      "subtopic": "elipse",
+      "content": "Una elipse tiene centro en el origen, vértices en $(\\pm5,0)$ y focos en $(\\pm3,0)$. ¿Cuál es su ecuación?",
+      "options": [
+        "$\\frac{x^2}{25}+\\frac{y^2}{9}=1$",
+        "$\\frac{x^2}{25}+\\frac{y^2}{16}=1$",
+        "$\\frac{x^2}{25}+\\frac{y^2}{34}=1$",
+        "$\\frac{x^2}{5}+\\frac{y^2}{4}=1$"
+      ],
+      "correct_option": "$\\frac{x^2}{25}+\\frac{y^2}{16}=1$",
+      "difficulty": 1050,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$\\frac{x^2}{25}+\\frac{y^2}{9}=1$": "usa_c_como_b",
+        "$\\frac{x^2}{25}+\\frac{y^2}{34}=1$": "suma_en_vez_de_restar",
+        "$\\frac{x^2}{5}+\\frac{y^2}{4}=1$": "no_eleva_al_cuadrado"
+      },
+      "solucion": "$a=5$, $c=3$ y $b^2=a^2-c^2=16$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Geometría analítica y cónicas",
+      "subtopic": "elipse",
+      "content": "Un arco semielíptico de un puente mide $20$ m de base y $6$ m de altura en el centro. ¿Qué altura tiene a $5$ m del centro?",
+      "options": [
+        "$4{,}5$ m",
+        "$3$ m",
+        "$3\\sqrt{3}\\approx5{,}2$ m",
+        "$27$ m"
+      ],
+      "correct_option": "$3\\sqrt{3}\\approx5{,}2$ m",
+      "difficulty": 1250,
+      "demanda": "modelacion",
+      "distractores": {
+        "$4{,}5$ m": "baja_la_altura_en_linea_recta",
+        "$3$ m": "toma_la_mitad_de_la_altura",
+        "$27$ m": "olvida_la_raiz"
+      },
+      "solucion": "$\\frac{x^2}{100}+\\frac{y^2}{36}=1$ con $x=5$: $y^2=36\\cdot\\frac{3}{4}=27$, $y=3\\sqrt{3}\\approx5{,}2$ m.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Geometría analítica y cónicas",
+      "subtopic": "elipse",
+      "content": "Luis afirma que $\\frac{x^2}{9}+\\frac{y^2}{9}=1$ no es una elipse, porque los denominadores son iguales. ¿Qué es correcto?",
+      "options": [
+        "Tiene razón: no representa ninguna cónica",
+        "Es una elipse con focos en $(\\pm3,0)$",
+        "Es una hipérbola, porque $a=b$",
+        "Es una circunferencia de radio $3$: la elipse con $a=b$, cuyos focos coinciden con el centro"
+      ],
+      "correct_option": "Es una circunferencia de radio $3$: la elipse con $a=b$, cuyos focos coinciden con el centro",
+      "difficulty": 1400,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: no representa ninguna cónica": "no_reconoce_la_circunferencia",
+        "Es una elipse con focos en $(\\pm3,0)$": "toma_a_como_c",
+        "Es una hipérbola, porque $a=b$": "confunde_con_hiperbola_equilatera"
+      },
+      "solucion": "Multiplicando por $9$ queda $x^2+y^2=9$; con $a=b$, $c^2=a^2-b^2=0$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Geometría analítica y cónicas",
+      "subtopic": "hipérbola",
+      "content": "¿Cuáles son las asíntotas de $\\frac{x^2}{9}-\\frac{y^2}{4}=1$?",
+      "options": [
+        "$y=\\pm\\frac{2}{3}x$",
+        "$y=\\pm\\frac{3}{2}x$",
+        "$y=\\pm\\frac{4}{9}x$",
+        "$y=\\pm\\frac{9}{4}x$"
+      ],
+      "correct_option": "$y=\\pm\\frac{2}{3}x$",
+      "difficulty": 950,
+      "demanda": "rutina",
+      "distractores": {
+        "$y=\\pm\\frac{3}{2}x$": "invierte_la_razon",
+        "$y=\\pm\\frac{4}{9}x$": "no_saca_la_raiz",
+        "$y=\\pm\\frac{9}{4}x$": "invierte_y_no_saca_la_raiz"
+      },
+      "solucion": "Con $a=3$ y $b=2$, las asíntotas son $y=\\pm\\frac{b}{a}x=\\pm\\frac{2}{3}x$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Geometría analítica y cónicas",
+      "subtopic": "hipérbola",
+      "content": "¿Cuáles son los vértices de la hipérbola $\\frac{y^2}{16}-\\frac{x^2}{9}=1$?",
+      "options": [
+        "$(\\pm4,0)$",
+        "$(0,\\pm4)$",
+        "$(0,\\pm5)$",
+        "$(\\pm3,0)$"
+      ],
+      "correct_option": "$(0,\\pm4)$",
+      "difficulty": 1100,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$(\\pm4,0)$": "pone_el_eje_horizontal",
+        "$(0,\\pm5)$": "da_los_focos",
+        "$(\\pm3,0)$": "toma_el_termino_negativo"
+      },
+      "solucion": "El término positivo es el de $y$: eje transverso vertical con $a=4$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Geometría analítica y cónicas",
+      "subtopic": "hipérbola",
+      "content": "Un punto $P$ se mueve de modo que la diferencia de sus distancias a $F_1=(-5,0)$ y $F_2=(5,0)$ es siempre $8$. ¿Qué ecuación describe sus posiciones posibles?",
+      "options": [
+        "$\\frac{x^2}{16}+\\frac{y^2}{9}=1$",
+        "$\\frac{x^2}{64}-\\frac{y^2}{25}=1$",
+        "$\\frac{x^2}{16}-\\frac{y^2}{9}=1$",
+        "$\\frac{x^2}{16}-\\frac{y^2}{41}=1$"
+      ],
+      "correct_option": "$\\frac{x^2}{16}-\\frac{y^2}{9}=1$",
+      "difficulty": 1300,
+      "demanda": "modelacion",
+      "distractores": {
+        "$\\frac{x^2}{16}+\\frac{y^2}{9}=1$": "confunde_con_la_elipse",
+        "$\\frac{x^2}{64}-\\frac{y^2}{25}=1$": "usa_2a_y_c_sin_dividir",
+        "$\\frac{x^2}{16}-\\frac{y^2}{41}=1$": "suma_a_y_c_al_cuadrado"
+      },
+      "solucion": "$2a=8$, $a=4$; $c=5$; $b^2=c^2-a^2=9$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Geometría analítica y cónicas",
+      "subtopic": "hipérbola",
+      "content": "Rita dice que la hipérbola $\\frac{x^2}{4}-\\frac{y^2}{4}=1$ tiene asíntotas perpendiculares. ¿Qué es correcto?",
+      "options": [
+        "No: las asíntotas de una hipérbola son paralelas",
+        "No: sus asíntotas son $y=\\pm4x$",
+        "No tiene asíntotas, porque $a=b$",
+        "Tiene razón: sus asíntotas son $y=x$ y $y=-x$, y el producto de sus pendientes es $-1$"
+      ],
+      "correct_option": "Tiene razón: sus asíntotas son $y=x$ y $y=-x$, y el producto de sus pendientes es $-1$",
+      "difficulty": 1400,
+      "demanda": "argumentacion",
+      "distractores": {
+        "No: las asíntotas de una hipérbola son paralelas": "cree_que_las_asintotas_son_paralelas",
+        "No: sus asíntotas son $y=\\pm4x$": "usa_el_denominador_como_pendiente",
+        "No tiene asíntotas, porque $a=b$": "cree_que_a_igual_b_quita_asintotas"
+      },
+      "solucion": "Con $a=b=2$, las asíntotas son $y=\\pm\\frac{b}{a}x=\\pm x$, y $1\\cdot(-1)=-1$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Geometría analítica y cónicas",
+      "subtopic": "reconocer la cónica",
+      "content": "¿Qué cónica es la gráfica de $y=2x^2-3x+1$?",
+      "options": [
+        "Una parábola",
+        "Una elipse",
+        "Una hipérbola",
+        "Una circunferencia"
+      ],
+      "correct_option": "Una parábola",
+      "difficulty": 900,
+      "demanda": "rutina",
+      "distractores": {
+        "Una elipse": "ve_un_cuadrado_y_piensa_en_elipse",
+        "Una hipérbola": "ve_un_signo_menos_y_piensa_en_hiperbola",
+        "Una circunferencia": "ve_un_cuadrado_y_piensa_en_circunferencia"
+      },
+      "solucion": "Solo una de las variables está al cuadrado: es una parábola de eje vertical.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Geometría analítica y cónicas",
+      "subtopic": "reconocer la cónica",
+      "content": "¿Qué cónica representa $9x^2-4y^2=36$?",
+      "options": [
+        "Una elipse de semiejes $2$ y $3$",
+        "Una hipérbola",
+        "Una parábola",
+        "Una circunferencia de radio $6$"
+      ],
+      "correct_option": "Una hipérbola",
+      "difficulty": 1100,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Una elipse de semiejes $2$ y $3$": "ignora_el_signo_menos",
+        "Una parábola": "no_ve_los_dos_cuadrados",
+        "Una circunferencia de radio $6$": "toma_la_raiz_del_termino_independiente"
+      },
+      "solucion": "Dividiendo entre $36$: $\\frac{x^2}{4}-\\frac{y^2}{9}=1$, con los cuadrados de signo contrario.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Geometría analítica y cónicas",
+      "subtopic": "reconocer la cónica",
+      "content": "¿Cuál de estas ecuaciones es una circunferencia?",
+      "options": [
+        "$2x^2+y^2-8x=0$",
+        "$x^2-y^2-8x=0$",
+        "$2x^2+2y^2-8x=0$",
+        "$x^2+2y-8x=0$"
+      ],
+      "correct_option": "$2x^2+2y^2-8x=0$",
+      "difficulty": 1200,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$2x^2+y^2-8x=0$": "no_compara_los_coeficientes",
+        "$x^2-y^2-8x=0$": "no_ve_el_signo_menos",
+        "$x^2+2y-8x=0$": "no_ve_que_y_no_esta_al_cuadrado"
+      },
+      "solucion": "Con iguales coeficientes en $x^2$ y $y^2$: $x^2+y^2-4x=0$, es decir $(x-2)^2+y^2=4$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Geometría analítica y cónicas",
+      "subtopic": "reconocer la cónica",
+      "content": "Marco dice que $x^2+4y^2=0$ es una elipse porque los coeficientes de $x^2$ y $y^2$ son positivos y distintos. ¿Qué es correcto?",
+      "options": [
+        "Tiene razón: es una elipse de semiejes $1$ y $2$",
+        "Es una hipérbola",
+        "Es una parábola, porque no tiene término independiente",
+        "Es una elipse degenerada: el único punto que la cumple es $(0,0)$"
+      ],
+      "correct_option": "Es una elipse degenerada: el único punto que la cumple es $(0,0)$",
+      "difficulty": 1350,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: es una elipse de semiejes $1$ y $2$": "no_mira_el_lado_derecho",
+        "Es una hipérbola": "confunde_el_tipo_de_conica",
+        "Es una parábola, porque no tiene término independiente": "cree_que_sin_constante_es_parabola"
+      },
+      "solucion": "Una suma de cuadrados vale $0$ solo si cada uno vale $0$: $x=0$ y $y=0$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Geometría analítica y cónicas",
+      "subtopic": "transformaciones en el plano",
+      "content": "Se traslada el punto $P=(-2,5)$ con el vector $(4,-3)$. ¿Dónde queda?",
+      "options": [
+        "$(2,2)$",
+        "$(-6,8)$",
+        "$(2,8)$",
+        "$(-8,-15)$"
+      ],
+      "correct_option": "$(2,2)$",
+      "difficulty": 900,
+      "demanda": "rutina",
+      "distractores": {
+        "$(-6,8)$": "resta_el_vector",
+        "$(2,8)$": "cambia_un_signo",
+        "$(-8,-15)$": "multiplica_en_vez_de_sumar"
+      },
+      "solucion": "$(-2+4,\\,5-3)=(2,2)$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Geometría analítica y cónicas",
+      "subtopic": "transformaciones en el plano",
+      "content": "Se refleja el punto $Q=(3,-4)$ sobre la recta $y=x$. ¿Dónde queda?",
+      "options": [
+        "$(4,-3)$",
+        "$(-4,3)$",
+        "$(-3,4)$",
+        "$(3,4)$"
+      ],
+      "correct_option": "$(-4,3)$",
+      "difficulty": 1000,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$(4,-3)$": "refleja_sobre_y_igual_menos_x",
+        "$(-3,4)$": "hace_simetria_central",
+        "$(3,4)$": "refleja_sobre_el_eje_x"
+      },
+      "solucion": "Reflejar sobre $y=x$ intercambia las coordenadas: $(x,y)\\to(y,x)$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Geometría analítica y cónicas",
+      "subtopic": "transformaciones en el plano",
+      "content": "Se gira el punto $R=(5,2)$ $90^\\circ$ en sentido horario alrededor del origen. ¿Dónde queda?",
+      "options": [
+        "$(-2,5)$",
+        "$(-5,-2)$",
+        "$(2,-5)$",
+        "$(5,-2)$"
+      ],
+      "correct_option": "$(2,-5)$",
+      "difficulty": 1150,
+      "demanda": "rutina",
+      "distractores": {
+        "$(-2,5)$": "gira_en_sentido_antihorario",
+        "$(-5,-2)$": "gira_180_grados",
+        "$(5,-2)$": "refleja_sobre_el_eje_x"
+      },
+      "solucion": "Un giro de $90^\\circ$ horario lleva $(x,y)$ a $(y,-x)$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 10,
+      "nivel": "N4",
+      "topic": "Geometría analítica y cónicas",
+      "subtopic": "transformaciones en el plano",
+      "content": "Sara dice que trasladar un punto y después reflejarlo sobre el eje $x$ da lo mismo que reflejarlo primero y trasladarlo después. Con $P=(1,2)$ y el vector $(0,3)$, ¿qué es correcto?",
+      "options": [
+        "Tiene razón: en los dos órdenes queda $(1,-5)$",
+        "Tiene razón: en los dos órdenes queda $(1,1)$",
+        "No da lo mismo: un orden da $(1,-5)$ y el otro $(-1,1)$",
+        "No da lo mismo: un orden da $(1,-5)$ y el otro $(1,1)$"
+      ],
+      "correct_option": "No da lo mismo: un orden da $(1,-5)$ y el otro $(1,1)$",
+      "difficulty": 1350,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Tiene razón: en los dos órdenes queda $(1,-5)$": "cree_que_el_orden_no_importa",
+        "Tiene razón: en los dos órdenes queda $(1,1)$": "cree_que_el_orden_no_importa",
+        "No da lo mismo: un orden da $(1,-5)$ y el otro $(-1,1)$": "refleja_sobre_el_eje_y"
+      },
+      "solucion": "Trasladar y reflejar: $(1,5)\\to(1,-5)$. Reflejar y trasladar: $(1,-2)\\to(1,1)$.",
+      "fuente": "propia"
+    }
+  ]
+}
