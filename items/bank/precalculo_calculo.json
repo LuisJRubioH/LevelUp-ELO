@@ -1717,6 +1717,448 @@
         ]
     },
     {
+        "id": "PC11-2d72ecb363",
+        "content": "Para $f(x)=\\begin{cases} x^2+1 & \\text{si } x<2\\\\ 2x-1 & \\text{si } x\\ge 2\\end{cases}$, ¿cuánto vale $\\displaystyle\\lim_{x\\to2^-}f(x)$?",
+        "difficulty": 750,
+        "topic": "Límites y continuidad",
+        "subtopic": "cálculo de límites",
+        "options": [
+            "$5$",
+            "$3$",
+            "$4$",
+            "No existe, porque la función tiene un salto en $x=2$"
+        ],
+        "correct_option": "$5$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "PC11-7e9ba4bc81",
+        "content": "Para $h(x)=\\begin{cases} x^2 & \\text{si } x<1\\\\ 5 & \\text{si } x=1\\\\ 2x-1 & \\text{si } x>1\\end{cases}$, Pedro dice: «como $h(1)=5$, el límite de $h$ cuando $x\\to1$ vale $5$». ¿Qué se puede afirmar?",
+        "difficulty": 900,
+        "topic": "Límites y continuidad",
+        "subtopic": "cálculo de límites",
+        "options": [
+            "Pedro se equivoca: los dos límites laterales valen $1$, así que $\\displaystyle\\lim_{x\\to1}h(x)=1$, aunque $h(1)=5$",
+            "Pedro tiene razón: el límite es el valor de la función en el punto",
+            "El límite no existe, porque $h(1)$ no coincide con los laterales",
+            "El límite vale $3$, el promedio de $1$ y $5$"
+        ],
+        "correct_option": "Pedro se equivoca: los dos límites laterales valen $1$, así que $\\displaystyle\\lim_{x\\to1}h(x)=1$, aunque $h(1)=5$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "PC11-0fd6794136",
+        "content": "La función parte entera, $\\lfloor x\\rfloor$, da el mayor entero menor o igual que $x$ (por ejemplo, $\\lfloor 2{,}7\\rfloor=2$). ¿Cuánto vale $\\displaystyle\\lim_{x\\to3^-}\\lfloor x\\rfloor$?",
+        "difficulty": 850,
+        "topic": "Límites y continuidad",
+        "subtopic": "cálculo de límites",
+        "options": [
+            "$2$",
+            "$3$",
+            "$2{,}9$",
+            "No existe"
+        ],
+        "correct_option": "$2$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "PC11-3543bbf789",
+        "content": "Un parqueadero cobra $\\$3000$ por cada hora o fracción: $C(t)=3000\\,\\lceil t\\rceil$, con $t$ en horas ($\\lceil t\\rceil$ es el menor entero mayor o igual que $t$). ¿Cuánto valen $\\displaystyle\\lim_{t\\to2^-}C(t)$ y $\\displaystyle\\lim_{t\\to2^+}C(t)$?",
+        "difficulty": 950,
+        "topic": "Límites y continuidad",
+        "subtopic": "cálculo de límites",
+        "options": [
+            "$\\$6000$ y $\\$9000$",
+            "$\\$6000$ y $\\$6000$",
+            "$\\$9000$ y $\\$9000$",
+            "$\\$6000$ y $\\$7500$"
+        ],
+        "correct_option": "$\\$6000$ y $\\$9000$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "PC11-0ef49dc347",
+        "content": "Para $f(x)=\\begin{cases} kx+1 & \\text{si } x<2\\\\ x^2-k & \\text{si } x\\ge 2\\end{cases}$, ¿para qué valor de $k$ existe $\\displaystyle\\lim_{x\\to2}f(x)$?",
+        "difficulty": 1050,
+        "topic": "Límites y continuidad",
+        "subtopic": "cálculo de límites",
+        "options": [
+            "$k=1$",
+            "$k=3$",
+            "$k=-1$",
+            "Para ningún valor de $k$"
+        ],
+        "correct_option": "$k=1$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "PC11-43a14c8b81",
+        "content": "Sabiendo que $\\displaystyle\\lim_{u\\to0}\\frac{\\sin u}{u}=1$, ¿cuánto vale $\\displaystyle\\lim_{x\\to0}\\frac{\\sin(5x)}{2x}$?",
+        "difficulty": 800,
+        "topic": "Límites y continuidad",
+        "subtopic": "cálculo de límites",
+        "options": [
+            "$\\dfrac52$",
+            "$1$",
+            "$5$",
+            "$\\dfrac25$"
+        ],
+        "correct_option": "$\\dfrac52$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "PC11-03b08d50ca",
+        "content": "¿Cuánto vale $\\displaystyle\\lim_{x\\to0}\\frac{\\sin(4x)}{\\sin(6x)}$?",
+        "difficulty": 900,
+        "topic": "Límites y continuidad",
+        "subtopic": "cálculo de límites",
+        "options": [
+            "$\\dfrac23$",
+            "$1$",
+            "$\\dfrac32$",
+            "No existe, porque da $\\frac00$"
+        ],
+        "correct_option": "$\\dfrac23$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "PC11-8538f53793",
+        "content": "Ana quiere comprobar con una tabla que $\\displaystyle\\lim_{x\\to0}\\frac{\\sin x}{x}=1$. Con $x=0{,}1$, $0{,}01$ y $0{,}001$ su calculadora le da valores cercanos a $0{,}01745$, y concluye que el límite vale $0{,}01745$. ¿Qué se puede afirmar?",
+        "difficulty": 1000,
+        "topic": "Límites y continuidad",
+        "subtopic": "cálculo de límites",
+        "options": [
+            "Su calculadora está en grados; el límite $\\dfrac{\\sin x}{x}\\to1$ vale con $x$ en radianes",
+            "Ana tiene razón: el límite vale $0{,}01745$",
+            "El límite no existe, porque $\\sin 0=0$",
+            "El límite vale $0$, porque $\\sin x$ se hace $0$"
+        ],
+        "correct_option": "Su calculadora está en grados; el límite $\\dfrac{\\sin x}{x}\\to1$ vale con $x$ en radianes",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "PC11-9fc9cbd897",
+        "content": "¿Cuánto vale $\\displaystyle\\lim_{x\\to0}\\frac{1-\\cos x}{x}$?",
+        "difficulty": 950,
+        "topic": "Límites y continuidad",
+        "subtopic": "cálculo de límites",
+        "options": [
+            "$0$",
+            "$1$",
+            "$\\dfrac12$",
+            "No existe, porque da $\\frac00$"
+        ],
+        "correct_option": "$0$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "PC11-347ce87717",
+        "content": "Un polígono regular de $n$ lados inscrito en un círculo de radio $1$ tiene área $A_n=\\dfrac n2\\sin\\!\\left(\\dfrac{2\\pi}{n}\\right)$. ¿A qué valor se acerca $A_n$ cuando $n$ crece sin límite?",
+        "difficulty": 1150,
+        "topic": "Límites y continuidad",
+        "subtopic": "cálculo de límites",
+        "options": [
+            "$\\pi$",
+            "$1$",
+            "$2\\pi$",
+            "Crece sin límite, porque $n$ crece"
+        ],
+        "correct_option": "$\\pi$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "PC11-00dca3097f",
+        "content": "Derivando implícitamente $x^2+y^2=25$, ¿cuánto vale $\\dfrac{dy}{dx}$?",
+        "difficulty": 900,
+        "topic": "La derivada",
+        "subtopic": "regla de la cadena",
+        "options": [
+            "$-\\dfrac{x}{y}$",
+            "$\\dfrac{x}{y}$",
+            "$-\\dfrac{y}{x}$",
+            "$-x$"
+        ],
+        "correct_option": "$-\\dfrac{x}{y}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "PC11-bdb00d761b",
+        "content": "¿Cuál es la pendiente de la recta tangente a la curva $x^2+xy+y^2=7$ en el punto $(1,\\ 2)$?",
+        "difficulty": 1050,
+        "topic": "La derivada",
+        "subtopic": "regla de la cadena",
+        "options": [
+            "$-\\dfrac45$",
+            "$-1$",
+            "$\\dfrac45$",
+            "$-\\dfrac54$"
+        ],
+        "correct_option": "$-\\dfrac45$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "PC11-41de2eba98",
+        "content": "Si $e^{y}=x$ (con $x>0$), derivando implícitamente se obtiene:",
+        "difficulty": 950,
+        "topic": "La derivada",
+        "subtopic": "regla de la cadena",
+        "options": [
+            "$y'=\\dfrac1x$",
+            "$y'=e^{y}$",
+            "$y'=x$",
+            "$y'=e^{-x}$"
+        ],
+        "correct_option": "$y'=\\dfrac1x$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "PC11-8d0a5a46c9",
+        "content": "Pedro deriva implícitamente $y^3+x=2$ y escribe $3y^2+1=0$. ¿Qué se puede afirmar?",
+        "difficulty": 1100,
+        "topic": "La derivada",
+        "subtopic": "regla de la cadena",
+        "options": [
+            "Le falta multiplicar $3y^2$ por $y'$: queda $3y^2\\,y'+1=0$, es decir, $y'=-\\dfrac{1}{3y^2}$",
+            "Está bien: de $3y^2+1=0$ se despeja $y'$",
+            "El error es que la derivada de $2$ es $2$",
+            "El error es que $x$ debía derivarse como $0$"
+        ],
+        "correct_option": "Le falta multiplicar $3y^2$ por $y'$: queda $3y^2\\,y'+1=0$, es decir, $y'=-\\dfrac{1}{3y^2}$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "PC11-d791db016b",
+        "content": "En la hipérbola $x^2-y^2=1$ se cumple $y'=\\dfrac{x}{y}$. ¿En qué puntos de la curva la recta tangente es vertical?",
+        "difficulty": 1150,
+        "topic": "La derivada",
+        "subtopic": "regla de la cadena",
+        "options": [
+            "En $(1,\\ 0)$ y $(-1,\\ 0)$",
+            "En $(0,\\ 1)$ y $(0,\\ -1)$",
+            "En ninguno, porque $y'$ siempre existe",
+            "En $(1,\\ 1)$"
+        ],
+        "correct_option": "En $(1,\\ 0)$ y $(-1,\\ 0)$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "PC11-a3a4f52c45",
+        "content": "Si $f(x)=x^3-4x^2+5$, ¿cuál es $f''(x)$?",
+        "difficulty": 800,
+        "topic": "La derivada",
+        "subtopic": "reglas de derivación",
+        "options": [
+            "$6x-8$",
+            "$3x^2-8x$",
+            "$6x$",
+            "$6x-8+5$"
+        ],
+        "correct_option": "$6x-8$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "PC11-49cf3483e8",
+        "content": "Si $f(x)=\\sin x$, ¿cuál es $f'''(x)$?",
+        "difficulty": 900,
+        "topic": "La derivada",
+        "subtopic": "reglas de derivación",
+        "options": [
+            "$-\\cos x$",
+            "$\\cos x$",
+            "$-\\sin x$",
+            "$\\sin x$"
+        ],
+        "correct_option": "$-\\cos x$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "PC11-c52ee5433f",
+        "content": "Si $f(x)=e^{2x}$, ¿cuál es $f^{(5)}(x)$, la quinta derivada?",
+        "difficulty": 1000,
+        "topic": "La derivada",
+        "subtopic": "reglas de derivación",
+        "options": [
+            "$32\\,e^{2x}$",
+            "$10\\,e^{2x}$",
+            "$2\\,e^{2x}$",
+            "$e^{2x}$"
+        ],
+        "correct_option": "$32\\,e^{2x}$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "PC11-ae05738fc7",
+        "content": "Lucía dice: «si $f$ es un polinomio de grado $4$, entonces $f^{(5)}(x)=0$ para todo $x$». ¿Qué se puede afirmar?",
+        "difficulty": 1150,
+        "topic": "La derivada",
+        "subtopic": "reglas de derivación",
+        "options": [
+            "Tiene razón: cada derivada baja el grado en $1$, la cuarta derivada es una constante y la quinta es $0$",
+            "No: la quinta derivada es una constante distinta de $0$",
+            "Solo es cierto si el coeficiente de $x^4$ es $1$",
+            "No: las derivadas de un polinomio nunca dan $0$"
+        ],
+        "correct_option": "Tiene razón: cada derivada baja el grado en $1$, la cuarta derivada es una constante y la quinta es $0$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "PC11-f6d8727dfb",
+        "content": "Un objeto se mueve en línea recta con posición $s(t)=t^3-6t^2+9t$ (metros, $t$ en segundos). ¿Cuál es su aceleración en $t=1$ s?",
+        "difficulty": 1000,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "movimiento y razón de cambio",
+        "options": [
+            "$-6\\ \\text{m/s}^2$",
+            "$0\\ \\text{m/s}^2$",
+            "$4\\ \\text{m}$",
+            "$6\\ \\text{m/s}^2$"
+        ],
+        "correct_option": "$-6\\ \\text{m/s}^2$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "PC11-b3e8f80b9f",
+        "content": "Usa esféricas $(\\rho,\\theta,\\varphi)$: $x=\\rho\\sin\\varphi\\cos\\theta$, $y=\\rho\\sin\\varphi\\sin\\theta$, $z=\\rho\\cos\\varphi$. ¿Cuáles son las coordenadas cartesianas del punto $(\\rho,\\theta,\\varphi)=\\left(6,\\ \\tfrac{\\pi}{2},\\ \\tfrac{\\pi}{3}\\right)$?",
+        "difficulty": 950,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "$(0,\\ 3\\sqrt3,\\ 3)$",
+            "$(3\\sqrt3,\\ 0,\\ 3)$",
+            "$(0,\\ 3,\\ 3\\sqrt3)$",
+            "$(0,\\ 6,\\ 3)$"
+        ],
+        "correct_option": "$(0,\\ 3\\sqrt3,\\ 3)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "PC11-5d181cd7d2",
+        "content": "En esféricas, $\\rho\\ge0$ es la distancia al origen y $\\varphi$, entre $0$ y $\\pi$, el ángulo medido desde el eje $z$ positivo. ¿Cuáles son $\\rho$ y $\\varphi$ del punto $(0,\\ 0,\\ -5)$?",
+        "difficulty": 950,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "$\\rho=5$, $\\varphi=\\pi$",
+            "$\\rho=-5$, $\\varphi=0$",
+            "$\\rho=5$, $\\varphi=0$",
+            "$\\rho=5$, $\\varphi=\\tfrac{\\pi}{2}$"
+        ],
+        "correct_option": "$\\rho=5$, $\\varphi=\\pi$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "PC11-f586a937e3",
+        "content": "En coordenadas esféricas, ¿qué conjunto de puntos describe la ecuación $\\rho=3$?",
+        "difficulty": 1000,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "Una esfera de radio $3$ con centro en el origen",
+            "Una circunferencia de radio $3$ en el plano $xy$",
+            "El plano $z=3$",
+            "Un cono con vértice en el origen"
+        ],
+        "correct_option": "Una esfera de radio $3$ con centro en el origen",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "PC11-e5c031ff15",
+        "content": "En esféricas, $\\varphi$ es el ángulo medido desde el eje $z$ positivo. ¿Qué superficie describe $\\varphi=\\tfrac{\\pi}{4}$?",
+        "difficulty": 1150,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "Un cono con vértice en el origen que se abre hacia arriba alrededor del eje $z$",
+            "Un plano que pasa por el origen",
+            "La recta $y=x$",
+            "Una esfera de radio $\\tfrac{\\pi}{4}$"
+        ],
+        "correct_option": "Un cono con vértice en el origen que se abre hacia arriba alrededor del eje $z$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "PC11-ef4353474e",
+        "content": "Una estación en el suelo, en el origen, ve un dron a $100$ m de distancia. La línea hacia el dron forma $60^\\circ$ con la vertical ($\\varphi=60^\\circ$) y $\\theta=45^\\circ$. ¿A qué altura está el dron?",
+        "difficulty": 1100,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "$50$ m",
+            "$86{,}6$ m",
+            "$100$ m",
+            "$70{,}7$ m"
+        ],
+        "correct_option": "$50$ m",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "PC11-6fcfd3adbe",
+        "content": "Sofía dice: «el punto esférico $\\rho=2$, $\\theta=\\tfrac\\pi4$, $\\varphi=\\tfrac\\pi2$ es el mismo punto polar $(r,\\theta)=\\left(2,\\tfrac\\pi4\\right)$ del plano $xy$, con $z=0$». ¿Qué se puede afirmar?",
+        "difficulty": 1200,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "Tiene razón: con $\\varphi=\\tfrac\\pi2$, $z=\\rho\\cos\\varphi=0$ y la distancia al eje $z$ es $\\rho\\sin\\varphi=2$",
+            "No: con $\\varphi=\\tfrac\\pi2$ el punto está sobre el eje $z$",
+            "No: en esféricas $\\rho$ siempre es mayor que $r$, así que $r$ no puede ser $2$",
+            "Solo sería cierto si $\\theta=\\tfrac\\pi2$"
+        ],
+        "correct_option": "Tiene razón: con $\\varphi=\\tfrac\\pi2$, $z=\\rho\\cos\\varphi=0$ y la distancia al eje $z$ es $\\rho\\sin\\varphi=2$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
         "id": "PC11-a8edbe563d",
         "content": "La figura muestra la gráfica de $f'$, la derivada de una función $f$ (no la de $f$). ¿En qué valores de $x$ tiene $f$ un máximo o un mínimo local?",
         "difficulty": 1150,

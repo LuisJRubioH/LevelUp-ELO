@@ -10926,6 +10926,108 @@
         ]
     },
     {
+        "id": "OLI11-PC11-b3e8f80b9f",
+        "content": "Usa esféricas $(\\rho,\\theta,\\varphi)$: $x=\\rho\\sin\\varphi\\cos\\theta$, $y=\\rho\\sin\\varphi\\sin\\theta$, $z=\\rho\\cos\\varphi$. ¿Cuáles son las coordenadas cartesianas del punto $(\\rho,\\theta,\\varphi)=\\left(6,\\ \\tfrac{\\pi}{2},\\ \\tfrac{\\pi}{3}\\right)$?",
+        "difficulty": 950,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "$(0,\\ 3\\sqrt3,\\ 3)$",
+            "$(3\\sqrt3,\\ 0,\\ 3)$",
+            "$(0,\\ 3,\\ 3\\sqrt3)$",
+            "$(0,\\ 6,\\ 3)$"
+        ],
+        "correct_option": "$(0,\\ 3\\sqrt3,\\ 3)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-5d181cd7d2",
+        "content": "En esféricas, $\\rho\\ge0$ es la distancia al origen y $\\varphi$, entre $0$ y $\\pi$, el ángulo medido desde el eje $z$ positivo. ¿Cuáles son $\\rho$ y $\\varphi$ del punto $(0,\\ 0,\\ -5)$?",
+        "difficulty": 950,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "$\\rho=5$, $\\varphi=\\pi$",
+            "$\\rho=-5$, $\\varphi=0$",
+            "$\\rho=5$, $\\varphi=0$",
+            "$\\rho=5$, $\\varphi=\\tfrac{\\pi}{2}$"
+        ],
+        "correct_option": "$\\rho=5$, $\\varphi=\\pi$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-f586a937e3",
+        "content": "En coordenadas esféricas, ¿qué conjunto de puntos describe la ecuación $\\rho=3$?",
+        "difficulty": 1000,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "Una esfera de radio $3$ con centro en el origen",
+            "Una circunferencia de radio $3$ en el plano $xy$",
+            "El plano $z=3$",
+            "Un cono con vértice en el origen"
+        ],
+        "correct_option": "Una esfera de radio $3$ con centro en el origen",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-e5c031ff15",
+        "content": "En esféricas, $\\varphi$ es el ángulo medido desde el eje $z$ positivo. ¿Qué superficie describe $\\varphi=\\tfrac{\\pi}{4}$?",
+        "difficulty": 1150,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "Un cono con vértice en el origen que se abre hacia arriba alrededor del eje $z$",
+            "Un plano que pasa por el origen",
+            "La recta $y=x$",
+            "Una esfera de radio $\\tfrac{\\pi}{4}$"
+        ],
+        "correct_option": "Un cono con vértice en el origen que se abre hacia arriba alrededor del eje $z$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-ef4353474e",
+        "content": "Una estación en el suelo, en el origen, ve un dron a $100$ m de distancia. La línea hacia el dron forma $60^\\circ$ con la vertical ($\\varphi=60^\\circ$) y $\\theta=45^\\circ$. ¿A qué altura está el dron?",
+        "difficulty": 1100,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "$50$ m",
+            "$86{,}6$ m",
+            "$100$ m",
+            "$70{,}7$ m"
+        ],
+        "correct_option": "$50$ m",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-6fcfd3adbe",
+        "content": "Sofía dice: «el punto esférico $\\rho=2$, $\\theta=\\tfrac\\pi4$, $\\varphi=\\tfrac\\pi2$ es el mismo punto polar $(r,\\theta)=\\left(2,\\tfrac\\pi4\\right)$ del plano $xy$, con $z=0$». ¿Qué se puede afirmar?",
+        "difficulty": 1200,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "Tiene razón: con $\\varphi=\\tfrac\\pi2$, $z=\\rho\\cos\\varphi=0$ y la distancia al eje $z$ es $\\rho\\sin\\varphi=2$",
+            "No: con $\\varphi=\\tfrac\\pi2$ el punto está sobre el eje $z$",
+            "No: en esféricas $\\rho$ siempre es mayor que $r$, así que $r$ no puede ser $2$",
+            "Solo sería cierto si $\\theta=\\tfrac\\pi2$"
+        ],
+        "correct_option": "Tiene razón: con $\\varphi=\\tfrac\\pi2$, $z=\\rho\\cos\\varphi=0$ y la distancia al eje $z$ es $\\rho\\sin\\varphi=2$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
         "id": "OLI11-PC11-0ce19d572f",
         "content": "La figura muestra la gráfica de $f(x) = 1 + \\sqrt{9 - x^2}$. ¿Cuáles son su dominio y su rango?",
         "difficulty": 950,

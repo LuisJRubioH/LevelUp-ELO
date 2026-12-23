@@ -346,3 +346,27 @@ def test_spec008_pe_polar_and_error_reach_the_maps_goals():
     for subtopic in inherited:
         live = [i for i in bank if i.get("subtopic") == subtopic and not i.get("retired")]
         assert any(i["difficulty"] >= 1100 for i in live), subtopic
+
+
+def test_spec008_cx_calculus_extras_are_in_the_bank_and_the_cards():
+    """FR-131, US29-AS1: the 26 approved extras of 11.° (one-sided and trigonometric limits,
+    implicit and higher-order derivatives, spherical coordinates) are live in the bank with their
+    demand tag, and the four cards they practise explain each of them."""
+    bank = {i["id"]: i for i in json.loads(script.BANK.read_text(encoding="utf-8"))}
+    source = ROOT / "items" / "source" / "mapa_10_11" / "nuevos" / "calculo_extras_01.json"
+    extras = json.loads(source.read_text(encoding="utf-8"))["items"]
+    assert len(extras) == 26
+    for raw in extras:
+        item = bank.get(new_id(raw["topic"], raw["content"], raw["options"]))
+        assert item is not None and not item.get("retired"), raw["content"]
+        assert item["subtopic"] == raw["subtopic"] and len(item["tags"]) == 1
+    cards = ROOT / "Implementacion" / "fichas_10_11"
+    explained = {
+        "C11.L3_calculo_de_limites.md": ("Límites laterales", "Límites trigonométricos"),
+        "C11.D3_reglas_de_derivacion.md": ("Derivadas de orden superior",),
+        "C11.D4_regla_de_la_cadena.md": ("Derivación implícita",),
+        "C11.F6_coordenadas_polares.md": (r"x=\rho\operatorname{sen}\varphi\cos\theta",),
+    }
+    for name, phrases in explained.items():
+        text = (cards / name).read_text(encoding="utf-8")
+        assert all(phrase in text for phrase in phrases), name

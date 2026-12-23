@@ -150,6 +150,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **HE** | The story of both statistics courses (owner, 2026-12-20: «sigue», after HP): the eight units of Estadística 10.° and 11.° have their story on HN's portal — the thread «la casa de los registros» from the owner's proposal, with Sam, Clara, Félix, Bruno, Agnes, Pip, Otto and Rosa as guides — each unit's scene opens with its KatIA picture, and the eight entry lessons tell their scene through KatIA and the guides, keeping their history | closed |
 | **VE** | Short steps of the 10.° and 11.° route stop holding a student back (owner, 2026-12-23, choosing «Las dos» for the steps with 7 questions or fewer, before using Oulad in class on 2027-01-18): a subtopic step is also completed with 4 right answers in any 5 consecutive valid answers to it, whatever the share of all of them, and practice of a step whose items the student has all seen serves none of its last answers to it, up to three; the bank's new questions for these steps come in a later delivery | closed |
 | **VP** | The bank's new questions for the short steps of the 10.° and 11.° route (owner, 2026-12-23: «Las dos», then «aprobadas las preguntas» after reviewing them): 96 new questions written by the planner, 4 for each of the 24 steps that held 7 or fewer — 64 of Trigonometría, 32 of Precálculo y cálculo — one per demand where the step allows it, every numeric key checked by computation; they enter through FR-077 and FR-072 with no change to a generator, and the olympiads and Geometría Semillero copy them as they copy the rest; every subtopic step of both courses now holds at least 8 live questions | closed |
+| **CX** | Extras of Precálculo y cálculo that other schools' 11.° teach and the map left thin (owner, 2026-12-23: «Escríbelas» to the coverage review that found the map covers the school's four periods and the MEN DBA of 11.°, then «Todo aprobado» after reviewing them): 26 new questions written by the planner — 10 on one-sided and trigonometric limits, 5 on implicit differentiation, 5 on higher-order derivatives, 6 on spherical coordinates — on the map's closed lists, every key checked by computation; and four cards (C11.L3, D3, D4, F6) that explain them; no new subtopic and no change to a generator | closed |
 
 ## Clarifications
 
@@ -1553,6 +1554,13 @@ map, answer items of one step, open a unit's banner.
   `precalculo_calculo` (FR-094) shall hold at least 8 live items of its topic and subtopic, so that
   the rotation of FR-129 always has items to choose from.
 
+**Calculus extras of 11.° (CX)**
+
+- **FR-131** [CHANGE]: `precalculo_calculo` shall hold, live and with a demand tag, the 26 questions
+  of `items/source/mapa_10_11/nuevos/calculo_extras_01.json`; and the cards C11.L3, C11.D3, C11.D4
+  and C11.F6 shall explain one-sided and trigonometric limits, higher-order derivatives, implicit
+  differentiation and the conversion from spherical to Cartesian coordinates.
+
 ### Key Entities
 
 - **Bank item**: one entry of `items/bank/**.json`; its course is its file name.
@@ -1659,6 +1667,22 @@ committed banks.
    each subtopic step of their routes is counted, **Then** every step holds at least 8 live
    questions.
 
+### User Story 29 - What other schools' Cálculo of 11.° teaches (Priority: P2) — CX
+
+**Why this priority**: the coverage review of 2026-12-23 found the map covers the school's own
+malla and the MEN DBA of 11.°, but one-sided and trigonometric limits, implicit and higher-order
+derivatives and spherical coordinates had few or no questions; the owner asked for them before her
+classes start on 2027-01-18.
+
+**Independent Test**: find each of the 26 approved questions in the committed bank and the four
+cards' new paragraphs.
+
+**Acceptance Scenarios**:
+
+1. **US29-AS1** — **Given** the committed bank and cards, **When** the 26 approved questions and
+   the four cards are read, **Then** every question is live with its subtopic and a demand tag, and
+   each card explains its new topic.
+
 ## New Decisions and Contradictions
 
 Decided by the owner on 2026-10-20 (second round); see § Clarifications.
@@ -1672,6 +1696,7 @@ Decided by the owner on 2026-10-20 (second round); see § Clarifications.
 | EU1 | Locks on the 10.° and 11.° route | Owner, 2026-12-18, chose «se bloquean como en 8.°» over steps that only light up. The planner's rules, sent to her the same day: the lock is within each unit, the first step of every unit is open (the units are the school's terms), and a step done before stays done (FR-117). |
 | VE1 | Steps with few questions | Owner, 2026-12-23, chose «Las dos» among a new completion rule, more questions or both: first the rule (FR-128) and the rotation (FR-129), so no student is held by a step during the first weeks of class; then about 100 new questions for the steps with 7 or fewer, for her review, in a later delivery. The cumulative 70 % rule stays, so no step done before is undone. |
 | VP1 | The short steps' new questions | Owner, 2026-12-23: reviewed the 96 questions in a sheet with one decision per question and answered «aprobadas las preguntas»; all 96 enter as written. One statement, «¿Cuál de estos números es irracional?», repeated a Semillero question word for word (FR-101), so it reads «De estos cuatro números, solo uno es irracional. ¿Cuál es?» with the same options and key. |
+| CX1 | Calculus extras of 11.° | Owner, 2026-12-23: chose «Escríbelas» over adding integrals or waiting, reviewed the 26 questions and four card changes in a sheet and answered «Todo aprobado»; all enter as written. They go into existing subtopics (implicit differentiation into «regla de la cadena», higher-order derivatives into «reglas de derivación», the acceleration question into «movimiento y razón de cambio», spherical coordinates into «coordenadas polares»), so the map's closed lists do not change. |
 
 ## Out of Scope *(mandatory)*
 
@@ -1857,6 +1882,8 @@ closes their delivery.
 | US27-AS2 | VE | `tests/integration/test_spec008_rm_ruta_api.py::test_spec008_ve_a_step_does_not_serve_its_last_answers_again` |
 | FR-130 | VP | `tests/unit/domain/test_spec008_rm_ruta.py::test_spec008_vp_every_subtopic_step_holds_eight_live_questions` |
 | US28-AS1 | VP | `tests/unit/domain/test_spec008_rm_ruta.py::test_spec008_vp_every_subtopic_step_holds_eight_live_questions` |
+| FR-131 | CX | `tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_cx_calculus_extras_are_in_the_bank_and_the_cards` |
+| US29-AS1 | CX | `tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_cx_calculus_extras_are_in_the_bank_and_the_cards` |
 | US23-AS3 | ES | `tests/unit/domain/test_spec008_es_ruta.py::test_spec008_es_every_statistics_step_is_shown_with_the_real_bank` |
 | FR-098 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_a_question_off_the_lists_or_the_template_is_refused` |
 | FR-099 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_hand_items_first_then_the_new_questions`<br>`tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_a_published_question_never_leaves_the_bank`<br>`tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_the_committed_banks_are_the_generators_output` |
