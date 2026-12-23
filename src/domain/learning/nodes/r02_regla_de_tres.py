@@ -81,15 +81,14 @@ CONTENT = {
             "dos que tenía delante en la misma línea. Le salió menos de dos medidas para "
             "más lino del habitual.»\n\n"
             "Iuty señala unas madejas apagadas colgando del techo.\n\n"
-            "«Las últimas seis brazadas salieron de ese color. Y el tinte no se puede "
-            "volver a dar.»"
+            "«Todas salieron de ese color. Y el tinte no se puede volver a dar.»"
         ),
         "question": "Con tres datos de una proporción, ¿qué dos hay que multiplicar para sacar el cuarto?",
         "attempt": {
             "format": "acotado",
             "prompt": "Escoge lo que creas ahora. No se califica.",
             "options": [
-                {"id": "a", "text": "Los dos que están en la misma fila"},
+                {"id": "a", "text": "Los dos que forman la misma razón"},
                 {
                     "id": "b",
                     "text": "Los dos que están en diagonal, y se divide entre el que queda",
@@ -126,8 +125,8 @@ CONTENT = {
         "resolution": (
             "El atajo funciona porque la razón se conserva: tinte entre lino vale lo mismo "
             "hoy que ayer. De ahí sale la igualdad de dos fracciones, y de ahí que se "
-            "multiplique en diagonal. Multiplicar los de la misma fila no responde a "
-            "ninguna pregunta: junta tinte con tinte."
+            "multiplique en diagonal. Multiplicar los dos de la misma razón (3 · 12) no "
+            "responde a ninguna pregunta: junta la receta de ayer consigo misma."
         ),
     },
     "definition_title": "Regla de tres directa",
@@ -135,8 +134,9 @@ CONTENT = {
     "definition": (
         "Cuando dos magnitudes son DIRECTAMENTE proporcionales, su razón no cambia. Con "
         "tres datos conocidos se escribe la igualdad de las dos razones y se despeja el "
-        "cuarto: se multiplican los dos que están en DIAGONAL con la incógnita y se divide "
-        "entre el que queda. La incógnita puede ocupar cualquiera de las cuatro casillas."
+        "cuarto: se multiplican los dos números de la diagonal que NO tiene la incógnita y "
+        "se divide entre el que queda, que es el que está en diagonal con ella. La "
+        "incógnita puede ocupar cualquiera de las cuatro casillas."
     ),
     "definition_symbols": [
         {
@@ -179,7 +179,7 @@ CONTENT = {
             "steps": [
                 "Escribo las dos razones con las magnitudes en el mismo sitio: tinte arriba, lino abajo.",
                 "La incógnita es el tinte de hoy: 3/12 = x/20.",
-                "Multiplico en diagonal con la x: 3 · 20 = 60.",
+                "Multiplico la diagonal que no tiene la x: 3 · 20 = 60.",
                 "Divido entre el que queda: 60 ÷ 12 = 5.",
                 "Hacen falta 5 medidas. Hay más lino que ayer, así que tenía que salir más de 3 ✓.",
             ],
@@ -201,7 +201,7 @@ CONTENT = {
             "steps": [
                 "Coloco tintoreros arriba y brazadas abajo, en las dos razones.",
                 "La incógnita está ahora abajo a la derecha: 5/30 = 8/x.",
-                "La diagonal de la x es 30 · 8 = 240.",
+                "La diagonal sin la x es 30 · 8 = 240.",
                 "Divido entre el que queda: 240 ÷ 5 = 48 brazadas.",
                 "Compruebo: cada tintorero hace 6 brazadas, y 8 · 6 = 48 ✓.",
             ],
@@ -209,7 +209,7 @@ CONTENT = {
         },
         {
             "eyebrow": "Trampa común",
-            "title": "El tintorero que multiplicó en la misma fila",
+            "title": "El tintorero que multiplicó los dos de la misma razón",
             "statement": (
                 "Vuelve la receta de la apertura. El tintorero escribió los tres números y "
                 "calculó 3 · 12 ÷ 20, y le salieron 1,8 medidas para las 20 brazadas."
@@ -229,8 +229,8 @@ CONTENT = {
                 "right_latex": r"x=\dfrac{3\cdot 20}{12}",
                 "rows": [
                     {
-                        "wrong": "Se multiplican los dos de la misma fila",
-                        "right": "Se multiplican los dos de la diagonal de la incógnita",
+                        "wrong": "Se multiplican los dos de la misma razón",
+                        "right": "Se multiplican los dos de la diagonal sin la incógnita",
                     },
                     {
                         "wrong": r"$1{,}8$ medidas para MÁS lino que ayer",
@@ -248,8 +248,9 @@ CONTENT = {
                 "Regla para no volver a caer: antes de dividir, di en voz alta si la respuesta debe subir o bajar.",
             ],
             "solution": (
-                "Hacen falta 5 medidas. La regla de tres bien montada da un número mayor, "
-                "y la mal montada da justo su recíproco escalado — por eso sale ridículo."
+                "Hacen falta 5 medidas. La regla de tres bien montada da más de 3 medidas, "
+                "como tiene que ser; la mal montada da menos de 3 para más lino, y eso basta "
+                "para descartarla."
             ),
         },
     ],
@@ -367,8 +368,8 @@ CONTENT = {
                 "sub": "escalado_aditivo",
             },
             "hints": {
-                "n1": "Localiza la x y mira qué número tiene enfrente en diagonal.",
-                "n2": "La diagonal de la x es el 4 y el 27.",
+                "n1": "Localiza la x: el número que tiene enfrente en diagonal es el que divide.",
+                "n2": "La otra diagonal, la que no tiene la x, es el 4 y el 27: esos se multiplican.",
                 "n3": "El que queda, el 9, divide.",
             },
         },
@@ -427,10 +428,13 @@ CONTENT = {
             "confidence": "fija",
             "prompt": (
                 "¿Verdadera o falsa? «En una regla de tres se multiplican los dos números "
-                "que están en la misma fila y se divide entre el tercero.»"
+                "de la misma razón y se divide entre el tercero.»"
             ),
             "options": [
-                {"id": "false", "text": "Falsa: se multiplican los de la diagonal de la incógnita"},
+                {
+                    "id": "false",
+                    "text": "Falsa: se multiplican los de la diagonal sin la incógnita",
+                },
                 {"id": "true", "text": "Verdadera: son los dos que se conocen juntos"},
                 {"id": "true_order", "text": "Verdadera si se escriben en el orden correcto"},
                 {"id": "false_none", "text": "Falsa: en una regla de tres no se multiplica nada"},
@@ -449,7 +453,7 @@ CONTENT = {
             },
             "hints": {
                 "n1": "Prueba con 3/12 = x/20 de las dos maneras.",
-                "n2": "En diagonal da 5; en la misma fila da 1,8.",
+                "n2": "En diagonal da 5; con los dos de la misma razón da 1,8.",
                 "n3": "Solo una sube cuando el lino sube.",
             },
         },
@@ -482,7 +486,7 @@ CONTENT = {
             "tipo": "transferencia",
             "prompt": (
                 "La receta dice 7 medidas de tinte por 21 brazadas. Iuty encarga teñir 45 "
-                "brazadas, pero en la tina solo caben 15 brazadas por tanda. ¿Cuántas "
+                "brazadas, pero en la tina solo caben 9 brazadas por tanda. ¿Cuántas "
                 "medidas de tinte se gastan en total?"
             ),
             "expr": r"\dfrac{7}{21}=\dfrac{x}{45}",
@@ -508,14 +512,14 @@ CONTENT = {
                 "name": "Tinte y lino",
                 "closed": "yes",
                 "latex": r"x=5",
-                "note": "Más lino, más tinte. La diagonal de la x da el resultado. Es el caso focal.",
+                "note": "Más lino, más tinte. La diagonal sin la x da el resultado. Es el caso focal.",
             },
             {
                 "symbol": r"\dfrac{5}{30}=\dfrac{8}{x}",
                 "name": "La incógnita abajo",
                 "closed": "yes",
                 "latex": r"x=48",
-                "note": "La posición de la x no cambia nada: siempre se multiplica su diagonal.",
+                "note": "La posición de la x no cambia nada: siempre se multiplica la diagonal que no la tiene.",
             },
             {
                 "symbol": r"\dfrac{7}{21}=\dfrac{x}{30}",
@@ -554,7 +558,7 @@ CONTENT = {
         ),
     },
     "abstraction_question": {
-        "prompt": "¿Qué comparten las tres cuentas de la tina trabajadas en este nodo?",
+        "prompt": "¿Qué comparten las tres cuentas de la tina trabajadas en esta lección?",
         "thumbnails": [
             r"\dfrac{3}{12}=\dfrac{x}{20}",
             r"\dfrac{5}{30}=\dfrac{8}{x}",
@@ -563,7 +567,7 @@ CONTENT = {
         "options": [
             {
                 "id": "diagonal",
-                "text": "En las tres se multiplica la diagonal de la incógnita y se divide entre el que queda",
+                "text": "En las tres se multiplica la diagonal sin la incógnita y se divide entre el que queda",
                 "correct": True,
             },
             {
@@ -592,7 +596,7 @@ CONTENT = {
         ),
         "polya": {
             "comprender": "Tinte y lino suben juntos: es proporcionalidad directa, y se conocen tres de las cuatro cantidades.",
-            "planear": "Escribo 9/24 = x/64 y multiplico la diagonal de la x, dividiendo entre el que queda.",
+            "planear": "Escribo 9/24 = x/64, multiplico la diagonal que no tiene la x y divido entre el que queda.",
             "ejecutar": "9 · 64 = 576, y 576 ÷ 24 = 24 medidas.",
             "comprobar": "64 brazadas son más del doble de 24, y 24 medidas son más del doble de 9 ✓. Montada del revés habría dado 3,375, menos que la receta original.",
         },
@@ -662,7 +666,7 @@ CONTENT = {
         "correct": "Correcto. Sigue.",
         "default": "Antes de dividir, di si la respuesta debe subir o bajar: eso descarta la mitad de los errores.",
         "fb_r02_e2_row": (
-            "Esos dos están en la misma fila. → La diagonal de la x es la que se multiplica."
+            "Esos dos forman la misma razón. → Se multiplica la diagonal que no tiene la x."
         ),
         "fb_r02_e2_all": ("No se multiplican los tres. → Dos se multiplican y el tercero divide."),
         "fb_r02_e2_sub": (

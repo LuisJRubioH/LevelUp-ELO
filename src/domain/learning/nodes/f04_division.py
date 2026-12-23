@@ -48,7 +48,7 @@ CONTENT = {
                 "tipo": "diagnostico",
                 "prompt": r"¿Cuánto es $\dfrac{1}{2}\div\dfrac{1}{4}$?",
                 "options": [
-                    {"id": "two", "text": "2"},
+                    {"id": "two", "text": r"$2$", "latex": r"2"},
                     {"id": "eighth", "text": r"$\dfrac{1}{8}$", "latex": r"\dfrac{1}{8}"},
                     {"id": "half", "text": r"$\dfrac{1}{2}$", "latex": r"\dfrac{1}{2}"},
                 ],
@@ -71,7 +71,7 @@ CONTENT = {
                 "expected": "second",
                 "misconception_by_option": {
                     "first": "invierte_la_primera_fraccion",
-                    "both": "invierte_la_primera_fraccion",
+                    "both": "invierte_las_dos_fracciones",
                 },
             },
         ],
@@ -178,10 +178,10 @@ CONTENT = {
             "latex": r"8\div\dfrac{2}{3}",
             "image_slot": False,
             "steps": [
-                "Escribo el 8 como fracción: 8/1. Así las dos tienen la misma forma.",
-                "Dejo la primera y doy la vuelta a la segunda: 8/1 · 3/2.",
-                "Multiplico arriba con arriba y abajo con abajo: 24/2.",
-                "Queda 12 sacos.",
+                r"Escribo el 8 como fracción: $\dfrac{8}{1}$. Así las dos tienen la misma forma.",
+                r"Dejo la primera y doy la vuelta a la segunda: $\dfrac{8}{1}\cdot\dfrac{3}{2}$.",
+                r"Multiplico arriba con arriba y abajo con abajo: $\dfrac{24}{2}$.",
+                "Quedan 12 sacos.",
                 "Compruebo el sentido: los sacos son más pequeños que una medida, así que tienen que salir MÁS de 8 ✓.",
             ],
             "solution": r"$8\div\dfrac{2}{3}=12$",
@@ -194,17 +194,17 @@ CONTENT = {
             "eyebrow": "Ejemplo 2 · Simiente por sembradura",
             "title": "Con letras, y simplificando antes",
             "statement": (
-                "Del silo salen 3/x medidas por sembradura y cada saco lleva 6/x² medidas. "
+                r"Del silo salen $\dfrac{3}{x}$ medidas por sembradura y cada saco lleva $\dfrac{6}{x^{2}}$ medidas. "
                 "¿Cuántos sacos salen por sembradura?"
             ),
             "latex": r"\dfrac{3}{x}\div\dfrac{6}{x^{2}}",
             "image_slot": False,
             "steps": [
-                "Doy la vuelta a la de la derecha: 3/x · x²/6.",
+                r"Doy la vuelta a la de la derecha: $\dfrac{3}{x}\cdot\dfrac{x^{2}}{6}$.",
                 "Ahora es un producto, así que puedo simplificar antes de multiplicar.",
-                "La x de abajo se empareja con una de las dos x de arriba: queda 3·x / 6.",
-                "3 y 6 se dividen entre 3: queda x/2.",
-                "Compruebo con x = 4: 3/4 ÷ 6/16 = 3/4 · 16/6 = 2, y 4/2 = 2 ✓.",
+                r"La x de abajo se empareja con una de las dos x de arriba: queda $\dfrac{3x}{6}$.",
+                r"3 y 6 se dividen entre 3: queda $\dfrac{x}{2}$.",
+                r"Compruebo con x = 4: $\dfrac{3}{4}\div\dfrac{6}{16}=\dfrac{3}{4}\cdot\dfrac{16}{6}=2$, y $\dfrac{4}{2}=2$ ✓.",
             ],
             "solution": r"$\dfrac{3}{x}\div\dfrac{6}{x^{2}}=\dfrac{x}{2}$",
         },
@@ -213,7 +213,7 @@ CONTENT = {
             "title": "El escriba que dio la vuelta a la de la izquierda",
             "statement": (
                 "Vuelve el registro de la apertura: 8 medidas en sacos de dos tercios. El "
-                "escriba escribió 1/8 · 2/3 y anotó un doceavo de saco."
+                r"escriba escribió $\dfrac{1}{8}\cdot\dfrac{2}{3}$ y anotó un doceavo de saco."
             ),
             "latex": r"8\div\dfrac{2}{3}",
             "trap": True,
@@ -249,7 +249,7 @@ CONTENT = {
                 "Regla para no volver a caer: señala con el dedo el divisor —lo que va después del signo— y da la vuelta solo a eso.",
             ],
             "solution": (
-                "8 ÷ 2/3 = 12 sacos. Invertir la primera no es un descuido pequeño: cambia "
+                r"$8\div\dfrac{2}{3}=12$ sacos. Invertir la primera no es un descuido pequeño: cambia "
                 "la pregunta de «¿cuántos sacos salen?» a otra que nadie hizo."
             ),
         },
@@ -358,8 +358,8 @@ CONTENT = {
             },
             "hints": {
                 "n1": "Deja la de la izquierda y da la vuelta a la de la derecha.",
-                "n2": "Queda 2/3 · 9/4.",
-                "n3": "18/12 se simplifica entre 6.",
+                "n2": r"Queda $\dfrac{2}{3}\cdot\dfrac{9}{4}$.",
+                "n3": r"$\dfrac{18}{12}$ se simplifica entre 6.",
             },
         },
         {
@@ -373,8 +373,8 @@ CONTENT = {
             "expr": r"10\div\dfrac{2}{5}",
             "answer": "25",
             "hints": {
-                "n1": "El 10 es 10/1.",
-                "n2": "Invierte el saco: 10/1 · 5/2.",
+                "n1": r"El 10 es $\dfrac{10}{1}$.",
+                "n2": r"Invierte el saco: $\dfrac{10}{1}\cdot\dfrac{5}{2}$.",
                 "n3": "50 ÷ 2 = …",
             },
         },
@@ -388,8 +388,8 @@ CONTENT = {
             ),
             "answer": "5/4",
             "hints": {
-                "n1": "Invierte la segunda: 5/6 · 3/2.",
-                "n2": "Queda 15/12.",
+                "n1": r"Invierte la segunda: $\dfrac{5}{6}\cdot\dfrac{3}{2}$.",
+                "n2": r"Queda $\dfrac{15}{12}$.",
                 "n3": "15 y 12 se dividen los dos entre 3.",
             },
         },
@@ -459,12 +459,12 @@ CONTENT = {
             "misconception_by_option": {
                 "true": "invierte_la_primera_fraccion",
                 "true_either": "invierte_la_primera_fraccion",
-                "false_both": "invierte_la_primera_fraccion",
+                "false_both": "invierte_las_dos_fracciones",
             },
             "hints": {
-                "n1": "Prueba con 1/2 ÷ 1/4 contando cuántos cuartos caben en un medio.",
+                "n1": r"Prueba con $\dfrac{1}{2}\div\dfrac{1}{4}$ contando cuántos cuartos caben en un medio.",
                 "n2": "Caben 2.",
-                "n3": "Invirtiendo la primera saldría 1/2, que tampoco es lo que se cuenta.",
+                "n3": r"Invirtiendo la primera saldría $\dfrac{1}{2}$, que tampoco es lo que se cuenta.",
             },
         },
         {
@@ -472,8 +472,8 @@ CONTENT = {
             "kind": "multi_select",
             "tipo": "estandar",
             "prompt": (
-                "Selecciona TODAS las divisiones cuyo resultado es MAYOR que la primera "
-                "fracción."
+                "Selecciona TODAS las divisiones cuyo resultado es MAYOR que el número que "
+                "se divide."
             ),
             "valid_options": ["a", "b", "c", "d"],
             "options": [
@@ -499,15 +499,15 @@ CONTENT = {
             "kind": "numeric",
             "tipo": "transferencia",
             "prompt": (
-                "El silo guarda 3s medidas de simiente y cada saco lleva s/4 medidas. Con "
+                r"El silo guarda 3s medidas de simiente y cada saco lleva $\dfrac{s}{4}$ medidas. Con "
                 "s = 6, ¿cuántos sacos salen?"
             ),
-            "expr": r"3s\div\dfrac{s}{4}=12,\quad s=6",
+            "expr": r"3s\div\dfrac{s}{4},\quad s=6",
             "answer": "12",
             "hints": {
-                "n1": "Invierte el saco: 3s · 4/s.",
-                "n2": "La s se cancela: quedan 12 sacos.",
-                "n3": "El resultado no depende de s.",
+                "n1": r"Invierte el saco: $3s\cdot\dfrac{4}{s}$.",
+                "n2": "La s de arriba y la de abajo se cancelan: el resultado no depende de s.",
+                "n3": "Queda 3 · 4 = …",
             },
         },
     ],
@@ -546,14 +546,14 @@ CONTENT = {
                 "name": "Entre un entero",
                 "closed": "partial",
                 "latex": r"\dfrac{1}{2}\cdot\dfrac{1}{4}=\dfrac{1}{8}",
-                "note": "Se invierte igual, pero primero hay que ver el 4 como 4/1. Aquí el resultado mengua.",
+                "note": r"Se invierte igual, pero primero hay que ver el 4 como $\dfrac{4}{1}$. Aquí el resultado mengua.",
             },
             {
                 "symbol": r"\dfrac{2}{3}\div\dfrac{2}{3}",
                 "name": "Entre sí misma",
                 "closed": "partial",
                 "latex": r"1",
-                "note": "Se invierte igual y da 1, ni crece ni mengua. Sirve para comprobar que invertiste la correcta.",
+                "note": "Se invierte igual y da 1: ni crece ni mengua, porque cabe exactamente una vez.",
             },
             {
                 "symbol": r"\dfrac{2}{3}\cdot\dfrac{4}{9}",
@@ -572,7 +572,7 @@ CONTENT = {
         ),
     },
     "abstraction_question": {
-        "prompt": "¿Qué comparten los tres repartos del silo trabajados en este nodo?",
+        "prompt": "¿Qué comparten los tres repartos del silo trabajados en esta lección?",
         "thumbnails": [
             r"8\div\dfrac{2}{3}",
             r"\dfrac{3}{x}\div\dfrac{6}{x^{2}}",
@@ -610,15 +610,15 @@ CONTENT = {
         ),
         "polya": {
             "comprender": "Es un «¿cuántos caben?»: medidas de simiente repartidas en sacos más pequeños que una medida.",
-            "planear": "Escribo 21 como 21/1 y doy la vuelta al saco: 21/1 · 7/3.",
+            "planear": r"Escribo 21 como $\dfrac{21}{1}$ y doy la vuelta al saco: $\dfrac{21}{1}\cdot\dfrac{7}{3}$.",
             "ejecutar": "21 · 7 = 147, y 147 ÷ 3 = 49 sacos.",
-            "comprobar": "Los sacos son menores que una medida, así que tenían que salir más de 21 ✓. Invirtiendo la primera habría salido 1/49, con el silo lleno.",
+            "comprobar": r"Los sacos son menores que una medida, así que tenían que salir más de 21 ✓. Invirtiendo la primera habría salido $\dfrac{1}{49}$, con el silo lleno.",
         },
         "prompt": "¿Cuántos sacos salen?",
         "answer": "49",
         "hints": {
-            "n1": "El 21 es 21/1.",
-            "n2": "Invierte solo el saco: 21/1 · 7/3.",
+            "n1": r"El 21 es $\dfrac{21}{1}$.",
+            "n2": r"Invierte solo el saco: $\dfrac{21}{1}\cdot\dfrac{7}{3}$.",
             "n3": "147 ÷ 3 = …",
         },
     },
@@ -647,7 +647,7 @@ CONTENT = {
                 "tipo": "diagnostico",
                 "prompt": r"¿Cuánto es $\dfrac{1}{3}\div\dfrac{1}{6}$?",
                 "options": [
-                    {"id": "two", "text": "2"},
+                    {"id": "two", "text": r"$2$", "latex": r"2"},
                     {"id": "eighteenth", "text": r"$\dfrac{1}{18}$", "latex": r"\dfrac{1}{18}"},
                     {"id": "half", "text": r"$\dfrac{1}{2}$", "latex": r"\dfrac{1}{2}"},
                 ],
@@ -670,7 +670,7 @@ CONTENT = {
                 "expected": "second",
                 "misconception_by_option": {
                     "first": "invierte_la_primera_fraccion",
-                    "both": "invierte_la_primera_fraccion",
+                    "both": "invierte_las_dos_fracciones",
                 },
             },
         ],
@@ -694,13 +694,13 @@ CONTENT = {
         ),
         "fb_f04_e1_mult": "Multiplicaste sin invertir. → Eso es el producto, no la división.",
         "fb_f04_e1_swap": (
-            "Invertiste las dos y volviste al principio del revés. → Solo se da la vuelta "
-            "al divisor."
+            r"Invertiste las dos y te salió el producto dado la vuelta: $\dfrac{27}{8}$ es $\dfrac{8}{27}$ al revés. "
+            "→ Solo se da la vuelta al divisor."
         ),
         "fb_f04_e4_mult": (
-            "Sí invirtió algo; el problema es cuál. → Multiplicar sin invertir habría dado 27/4."
+            r"Sí invirtió algo; el problema es cuál. → Multiplicar sin invertir habría dado $\dfrac{27}{4}$."
         ),
-        "fb_f04_e4_simp": "1/12 está simplificado. → Lo que falla es la fracción que invirtió.",
+        "fb_f04_e4_simp": r"$\dfrac{1}{12}$ está simplificado. → Lo que falla es la fracción que invirtió.",
         "fb_f04_e4_none": (
             "Con 9 medidas y sacos de tres cuartos tienen que salir más de 9 sacos. → Un "
             "doceavo no llega ni a uno."
@@ -710,12 +710,12 @@ CONTENT = {
             "dice el tamaño de la parte."
         ),
         "fb_f04_e5_either": (
-            "No da igual: los dos resultados son recíprocos entre sí. → 1/2 ÷ 1/4 es 2 "
-            "invirtiendo la segunda y 8 invirtiendo la primera."
+            r"No da igual: los dos resultados son recíprocos entre sí. → $\dfrac{1}{2}\div\dfrac{1}{4}$ es 2 "
+            r"invirtiendo la segunda y $\dfrac{1}{2}$ invirtiendo la primera."
         ),
         "fb_f04_e5_both": (
-            "Invirtiendo las dos se vuelve al principio del revés. → Solo se da la vuelta "
-            "al divisor."
+            "Invirtiendo las dos sale el producto dado la vuelta, no la división. → Solo se "
+            "da la vuelta al divisor."
         ),
     },
     "closing": (

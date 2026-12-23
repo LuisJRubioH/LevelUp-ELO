@@ -24,7 +24,7 @@ CONTENT = {
     "intro": (
         "En Delos aprendiste a reconocer las piezas mínimas. Aquí las usas: todo número "
         "se desmonta en primos, y por muchos caminos distintos que tomes siempre llegas a "
-        "las mismas piezas. Vas a ver por qué eso es un teorema y no una casualidad."
+        "las mismas piezas. Vas a ver que eso es un teorema y no una casualidad."
     ),
     # --- Bloque 2 · Mini-diagnóstico -----------------------------------------
     "diagnostic": {
@@ -83,7 +83,7 @@ CONTENT = {
             "En el almacén de Mileto la lana llega en fardos que hay que deshacer hasta "
             "madejas sueltas para pesarlas. Un fardo grande se abre en fardos medianos, "
             "esos en pequeños, y así hasta que ya no se puede abrir nada más.\n\n"
-            "El maestro le dio a dos aprendices dos fardos idénticos de 60 madejas. El "
+            "El maestro les dio a dos aprendices dos fardos idénticos de 60 madejas. El "
             "primero empezó separando por mitades; el segundo, apartando primero los lotes "
             "de tres. Terminaron con las manos llenas de madejas y discutiendo, porque "
             "cada uno juraba haber hecho un trabajo distinto del otro."
@@ -118,14 +118,14 @@ CONTENT = {
                 "context": "Empieza separando por mitades",
                 "fraction": r"60=2\times 30",
                 "division": r"60=2\times 2\times 3\times 5",
-                "note": "60 → 2×30 → 2×2×15 → 2×2×3×5.",
+                "note": "60 → 2 × 30 → 2 × 2 × 15 → 2 × 2 × 3 × 5.",
             },
             {
                 "label": "Camino del segundo aprendiz",
                 "context": "Empieza apartando los lotes de tres",
                 "fraction": r"60=3\times 20",
                 "division": r"60=3\times 2\times 2\times 5=2\times 2\times 3\times 5",
-                "note": "60 → 3×20 → 3×4×5 → 3×2×2×5. Las mismas piezas.",
+                "note": "60 → 3 × 20 → 3 × 4 × 5 → 3 × 2 × 2 × 5. Las mismas piezas.",
             },
         ],
         "resolution": (
@@ -156,7 +156,7 @@ CONTENT = {
         {
             "symbol": r"\text{única}",
             "reads": "salvo el orden",
-            "means": "2×2×3 y 3×2×2 son la MISMA factorización",
+            "means": "2 × 2 × 3 y 3 × 2 × 2 son la MISMA factorización",
         },
         {"symbol": r"n>1", "reads": "mayor que uno", "means": "el 1 queda fuera: no aporta piezas"},
         {
@@ -177,7 +177,7 @@ CONTENT = {
                 "Divido por el primo más pequeño que pueda: 180 ÷ 2 = 90.",
                 "Sigo con el 2: 90 ÷ 2 = 45. Ya no es par, así que el 2 se agotó.",
                 "Paso al 3: 45 ÷ 3 = 15, y 15 ÷ 3 = 5.",
-                "El 5 es primo: he llegado al final. Piezas: 2, 2, 3, 3, 5.",
+                "El 5 es primo: he llegado al final. Piezas: 2; 2; 3; 3; 5.",
                 "180 = 2² × 3² × 5. Compruebo: 4 × 9 × 5 = 180.",
             ],
             "solution": r"$180=2^{2}\times 3^{2}\times 5$",
@@ -228,15 +228,15 @@ CONTENT = {
                     },
                     {
                         "wrong": "4 × 9 y 6 × 6 son descomposiciones distintas de 36",
-                        "right": "Las dos llevan a la misma: 2×2×3×3",
+                        "right": "Las dos llevan a la misma: 2 × 2 × 3 × 3",
                     },
                 ],
             },
             "explain_prompt": "Termina de desmontar 4 × 9 y escribe la factorización con potencias.",
             "steps": [
-                "Comprueba cada factor: ¿4 es primo? D(4) = {1,2,4}, tres divisores → compuesto.",
-                "¿9 es primo? D(9) = {1,3,9}, tres divisores → compuesto. Los dos se abren.",
-                "4 = 2×2 y 9 = 3×3, así que 36 = 2×2×3×3 = 2² × 3².",
+                "Comprueba cada factor: ¿4 es primo? D(4) = {1; 2; 4}, tres divisores → compuesto.",
+                "¿9 es primo? D(9) = {1; 3; 9}, tres divisores → compuesto. Los dos se abren.",
+                "4 = 2 × 2 y 9 = 3 × 3, así que 36 = 2 × 2 × 3 × 3 = 2² × 3².",
             ],
             "solution": (
                 "La señal de que terminaste no es que el producto cuadre: es que ya no "
@@ -362,7 +362,7 @@ CONTENT = {
             "hints": {
                 "n1": "Suma 1 a cada exponente y multiplica.",
                 "n2": "(2+1) × (1+1).",
-                "n3": "3 × 2 = …  (comprueba: n = 12 y D(12) tiene 6 elementos)",
+                "n3": "3 × 2 = …  (después compruébalo: n = 12; cuenta los elementos de D(12))",
             },
         },
         {
@@ -382,7 +382,7 @@ CONTENT = {
             "hints": {
                 "n1": "Revisa factor por factor: si alguno es compuesto, está sin terminar.",
                 "n2": "16 y 24 son compuestos: todavía se abren.",
-                "n3": "El orden no importa: 2×2×2×2×3 y 3×2×2×2×2 son la misma, y las dos están terminadas.",
+                "n3": "El orden no importa: 2 × 2 × 2 × 2 × 3 y 3 × 2 × 2 × 2 × 2 son la misma, y las dos están terminadas.",
             },
         },
         {
@@ -417,7 +417,7 @@ CONTENT = {
             },
             "hints": {
                 "n1": "Comprueba si cada factor es primo.",
-                "n2": "D(6) = {1,2,3,6}: cuatro divisores, así que 6 es compuesto.",
+                "n2": "D(6) = {1; 2; 3; 6}: cuatro divisores, así que 6 es compuesto.",
                 "n3": "Sigue abriendo: 6 = 2 × 3, dos veces.",
             },
         },
@@ -442,7 +442,7 @@ CONTENT = {
             "options": [
                 {
                     "id": "uniqueness",
-                    "text": "La unicidad: 6 sería 2×3, 1×2×3, 1×1×2×3… infinitas escrituras",
+                    "text": "La unicidad: 6 sería 2 × 3, 1 × 2 × 3, 1 × 1 × 2 × 3… infinitas escrituras",
                 },
                 {"id": "nothing", "text": "Nada: el 1 no cambia el producto"},
                 {"id": "product", "text": "Los productos darían resultados distintos"},
@@ -463,7 +463,7 @@ CONTENT = {
             "hints": {
                 "n1": "El teorema dice que la factorización es ÚNICA salvo el orden.",
                 "n2": "Prueba a escribir 6 metiendo unos delante.",
-                "n3": "2×3, 1×2×3, 1×1×2×3… todas darían 6, y ya no habría una sola.",
+                "n3": "2 × 3, 1 × 2 × 3, 1 × 1 × 2 × 3… todas darían 6, y ya no habría una sola.",
             },
         },
     ],
@@ -499,7 +499,7 @@ CONTENT = {
                 "name": "Para 36",
                 "closed": "yes",
                 "latex": r"36=2^{2}\times 3^{2}",
-                "note": "Terminada. Y es la única, venga de 4×9, de 6×6 o de 2×18.",
+                "note": "Terminada. Y es la única, venga de 4 × 9, de 6 × 6 o de 2 × 18.",
             },
             {
                 "symbol": r"36",
@@ -523,7 +523,7 @@ CONTENT = {
         ),
     },
     "abstraction_question": {
-        "prompt": "¿Qué comparten los tres casos trabajados en este nodo?",
+        "prompt": "¿Qué comparten los tres casos trabajados en esta lección?",
         "thumbnails": [
             r"180=2^{2}\times 3^{2}\times 5",
             r"60=2^{2}\times 3\times 5",
@@ -545,7 +545,7 @@ CONTENT = {
                 "text": "En los tres el número se parte en exactamente dos factores",
                 "correct": False,
             },
-            {"id": "even", "text": "En los tres el número es par", "correct": False},
+            {"id": "even", "text": "En los tres el número es impar", "correct": False},
         ],
     },
     "closing_item": {
@@ -557,8 +557,8 @@ CONTENT = {
         "polya": {
             "comprender": "Me piden descomponer 360 en primos y después contar sus divisores.",
             "planear": "Divido por primos de menor a mayor hasta llegar a 1, y luego sumo 1 a cada exponente y multiplico.",
-            "ejecutar": "360 = 2×180 = 2×2×90 = 2×2×2×45 = 2³×3²×5 → (3+1)(2+1)(1+1) = 4×3×2 = 24.",
-            "comprobar": "2³×3²×5 = 8×9×5 = 360 ✓. Y 24 divisores es coherente: 360 es un número muy divisible.",
+            "ejecutar": "360 = 2 × 180 = 2 × 2 × 90 = 2 × 2 × 2 × 45 = 2³ × 3² × 5 → (3+1)(2+1)(1+1) = 4 × 3 × 2 = 24.",
+            "comprobar": "2³ × 3² × 5 = 8 × 9 × 5 = 360 ✓. Y 24 divisores es coherente: 360 es un número muy divisible.",
         },
         "prompt": "¿Cuántos divisores tiene 360?",
         "answer": "24",
@@ -644,7 +644,7 @@ CONTENT = {
         ),
         "fb_c04_e5_unique": (
             "36 tiene UNA sola factorización prima; lo que hay son varios caminos para "
-            "llegar a ella. → Descompón 6×6 y 4×9 y compara los resultados."
+            "llegar a ella. → Descompón 6 × 6 y 4 × 9 y compara los resultados."
         ),
         "fb_c04_e7_nothing": (
             "El 1 no cambia el producto, pero sí cambia la ESCRITURA. → Escribe 6 con un 1 "

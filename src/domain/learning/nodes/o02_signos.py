@@ -188,8 +188,8 @@ CONTENT = {
             "eyebrow": "Ejemplo 2 · La devolución que trae menos",
             "title": "Cuando dentro del paréntesis ya hay una resta",
             "statement": (
-                "El inventario del patio marca 12 aparejos. Se descuenta un vale que dice "
-                "«3 poleas menos 5 que nunca salieron». ¿Cuántos aparejos hay?"
+                "El inventario del patio marca 12 aparejos. Se descuenta un vale de 3p − 5 "
+                "aparejos, donde p es el número de cuadrillas del turno. ¿Cuántos aparejos quedan?"
             ),
             "latex": r"12-(3p-5)",
             "image_slot": False,
@@ -207,14 +207,14 @@ CONTENT = {
             "title": "El escriba que se quedó a mitad del paréntesis",
             "statement": (
                 "Vuelve el vale de la apertura: salen 8 poleas y 3 contrapesos, y se "
-                "devuelven 2 poleas y 3 contrapesos. El escriba anota 8p − 2p + 3."
+                "devuelven 2 poleas y 3 contrapesos. El escriba anota 8p + 3 − 2p + 3."
             ),
             "latex": r"(8p+3)-(2p+3)",
             "trap": True,
             "image_slot": True,
             "image": "/leccion/05-alg-n1-kemet/o02-trampa-huecos.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
-            "error_latex": r"(8p+3)-(2p+3)=6p+3",
+            "error_latex": r"(8p+3)-(2p+3)=6p+6",
             "error_note": (
                 "Cambió el signo del primer término y copió el segundo tal cual. Los tres "
                 "contrapesos que volvían quedaron contados como si hubieran salido."
@@ -238,7 +238,7 @@ CONTENT = {
                 "sustituyendo p = 10."
             ),
             "steps": [
-                "Sustituyo p = 10 en el original: (83) − (23) = 60.",
+                "Sustituyo p = 10 en el original: (80 + 3) − (20 + 3) = 83 − 23 = 60.",
                 "Sustituyo en el registro del escriba: 6 · 10 + 6 = 66. Sobran 6.",
                 "Regla para no volver a caer: cuenta los términos de dentro y cámbiale el signo a todos, uno por uno.",
             ],
@@ -276,7 +276,7 @@ CONTENT = {
                 "missing": "statement_only",
                 "presentation": "avanzado",
                 "statement": (
-                    "Solo el planteamiento: salen 15 sogas y se devuelve un vale de "
+                    r"Solo el planteamiento: salen $15s$ sogas y se devuelve un vale de "
                     r"$(4s-9)$. Reduce y evalúa con $s=3$."
                 ),
                 "given_steps": [],
@@ -354,10 +354,7 @@ CONTENT = {
             "id": "E2",
             "kind": "text_exact",
             "tipo": "estandar",
-            "prompt": (
-                r"Reduce $14-(5c-3)$ y escribe el resultado. Usa el orden en que quede "
-                "y no dejes espacios."
-            ),
+            "prompt": (r"Reduce $14-(5c-3)$ y escribe el resultado."),
             "answer": "17-5c",
             "accepted": ["-5c+17"],
             "hints": {
@@ -546,7 +543,7 @@ CONTENT = {
         ),
     },
     "abstraction_question": {
-        "prompt": "¿Qué comparten los tres vales trabajados en este nodo?",
+        "prompt": "¿Qué comparten los tres vales trabajados en esta lección?",
         "thumbnails": [r"(9s+6)-(4s+6)", r"12-(3p-5)", r"(8p+3)-(2p+3)"],
         "options": [
             {
@@ -576,13 +573,13 @@ CONTENT = {
         "statement": (
             "Inventario de fin de mes. El patio tenía 40 contrapesos. Salió un vale de "
             "(9k + 6) y volvió una devolución de (9k − 6), con k el número de cuadrillas "
-            "que trabajaron. Hoy trabajaron 4 cuadrillas. ¿Cuántos contrapesos quedan?"
+            "que trabajaron. Hoy trabajaron 3 cuadrillas. ¿Cuántos contrapesos quedan?"
         ),
         "polya": {
             "comprender": "Lo que sale se resta y lo que vuelve se suma; los dos vales van agrupados.",
             "planear": "Escribo 40 − (9k + 6) + (9k − 6) y quito los paréntesis mirando el signo de cada uno.",
             "ejecutar": "40 − 9k − 6 + 9k − 6 = 40 − 12 = 28. Los términos en k se cancelan.",
-            "comprobar": "Con k = 4: salió 42 y volvió 30, luego 40 − 42 + 30 = 28 ✓. Y el resultado no depende de k, cosa que se ve sin sustituir.",
+            "comprobar": "Con k = 3: salió 33 y volvió 21, luego 40 − 33 + 21 = 28 ✓. Y el resultado no depende de k, cosa que se ve sin sustituir.",
         },
         "prompt": "¿Cuántos contrapesos quedan?",
         "answer": "28",

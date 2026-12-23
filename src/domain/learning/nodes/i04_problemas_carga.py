@@ -101,7 +101,7 @@ CONTENT = {
             "el costado: 500 kg. Viene de las Molucas, las islas donde crecen el clavo y la "
             "nuez moscada, y lleva sacos de clavo de 25 kg.\n\n"
             "Malaya le pasa a KatIA la cuenta de estiba del aprendiz:\n\n"
-            "«Entre los remeros y yo pesamos 180 kg. Le pedí que calculara cuántos sacos "
+            "«Los remeros pesan 180 kg entre todos. Le pedí que calculara cuántos sacos "
             "podían subir. Escribió 180 + 25x ≤ 500 y le dio x ≤ 12,8.»\n\n"
             "«Como 12,8 está más cerca de 13 que de 12, subió 13 sacos. La canoa quedó con "
             "505 kg y el agua empezó a entrar por la borda antes de salir del puerto.»"
@@ -163,8 +163,8 @@ CONTENT = {
     },
     "definition_title": "Problemas con inecuaciones",
     "definition_katex": (
-        r"\text{como máximo }b:\ x\le b \qquad \text{al menos }b:\ x\ge b \qquad "
-        r"\text{más de }b:\ x>b \qquad \text{menos de }b:\ x<b"
+        r"\text{como máximo }b\ \to\ x\le b \qquad \text{al menos }b\ \to\ x\ge b \qquad "
+        r"\text{más de }b\ \to\ x>b \qquad \text{menos de }b\ \to\ x<b"
     ),
     "definition": (
         "Resolver un PROBLEMA con inecuaciones tiene tres pasos: TRADUCIR el enunciado al "
@@ -340,16 +340,16 @@ CONTENT = {
                 "steps": [
                     r"25x\le 320",
                     r"x\le 12{,}8",
-                    r"\le\ \Rightarrow\ \text{hacia abajo}:\ 12",
+                    r"\le\ \Rightarrow\ \text{hacia abajo}\ \Rightarrow\ 12",
                 ],
                 "note": "Rápido, pero depende de acordarse de hacia dónde va cada sentido.",
             },
             {
                 "label": "Método 2 · Probar los dos enteros vecinos",
                 "steps": [
-                    r"x=12:\ 180+300=480\le 500\ \checkmark",
-                    r"x=13:\ 180+325=505>500\ \times",
-                    r"\text{el último que cabe}:\ 12",
+                    r"x=12\qquad 180+300=480\le 500\ \checkmark",
+                    r"x=13\qquad 180+325=505>500\ \times",
+                    r"\text{el último que cabe}=12",
                 ],
                 "note": "No hay que acordarse de ninguna regla: el enunciado decide.",
             },
@@ -463,12 +463,12 @@ CONTENT = {
             "tipo": "detecta_error",
             "prompt": (
                 "La bodega debe llevar al menos 150 kg. Hay 40 kg y se completa con canastos de "
-                "15 kg. El aprendiz obtiene x ≥ 7,3 y sube 7 canastos. ¿Qué falló?"
+                "15 kg. El aprendiz obtiene x ≥ 7,33… y sube 7 canastos. ¿Qué falló?"
             ),
             "options": [
                 {"id": "ok", "text": "Con un mínimo se redondea hacia arriba: eran 8 canastos"},
-                {"id": "fine", "text": "Nada: 7,3 se redondea a 7"},
-                {"id": "dec", "text": "Tenía que subir 7,3 canastos exactos"},
+                {"id": "fine", "text": "Nada: 7,33… se redondea a 7"},
+                {"id": "dec", "text": "Tenía que subir 7,33… canastos exactos"},
                 {"id": "sense", "text": "La desigualdad era ≤, no ≥"},
             ],
             "expected": "ok",
@@ -619,7 +619,7 @@ CONTENT = {
         "prompt": "¿Qué decide hacia dónde se redondea en cada una de estas cuentas?",
         "thumbnails": [
             r"x\le 12{,}8\ \Rightarrow\ 12",
-            r"x\ge 7{,}3\ \Rightarrow\ 8",
+            r"x\ge 7{,}33\ldots\ \Rightarrow\ 8",
             r"x>6{,}4\ \Rightarrow\ 7",
         ],
         "options": [

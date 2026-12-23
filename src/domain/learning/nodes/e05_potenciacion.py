@@ -45,7 +45,7 @@ CONTENT = {
                 "options": [
                     {
                         "id": "factor",
-                        "text": "5 multiplicado por sí mismo 2 veces",
+                        "text": "5 escrito 2 veces como factor",
                         "latex": r"5\times 5",
                     },
                     {"id": "sum", "text": "5 sumado 2 veces", "latex": r"5+5"},
@@ -64,7 +64,7 @@ CONTENT = {
                 "prompt": "Un esqueje se duplica cada día. Si hoy hay 1, ¿cuántos habrá en 4 días?",
                 "options": [
                     {"id": "sixteen", "text": "16", "latex": r"2^{4}"},
-                    {"id": "eight", "text": "8", "latex": r"2^{3}"},
+                    {"id": "eight", "text": "32", "latex": r"2^{5}"},
                     {"id": "four", "text": "4"},
                     {"id": "two_four", "text": "2 × 4 = 8"},
                 ],
@@ -82,8 +82,8 @@ CONTENT = {
         "eyebrow": "KatIA · Dentro del Invernadero",
         "title": "El esqueje que se comió la bandeja",
         "body": (
-            "El quinto edificio es el Invernadero: techo de vidrio, bandejas de "
-            "germinación en filas y un registro colgado en la puerta donde el jardinero "
+            "El quinto edificio es el Invernadero: techo de láminas de piedra translúcida, "
+            "bandejas de germinación en filas y un registro colgado en la puerta donde el jardinero "
             "anota cada mañana cuántos esquejes hay. La variedad que cultivan tiene una "
             "particularidad — cada día se duplica sola.\n\n"
             "El aprendiz calculó el encargo así: «Un esqueje que se duplica durante 10 "
@@ -101,7 +101,7 @@ CONTENT = {
                 {"id": "c", "text": "Más de mil"},
             ],
             "response": (
-                "Veámoslo. Guarda tu respuesta: al final del nodo vas a poder decir el "
+                "Veámoslo. Guarda tu respuesta: al final de la lección vas a poder decir el "
                 "número exacto y explicar por qué el aprendiz se quedó tan corto."
             ),
         },
@@ -111,8 +111,8 @@ CONTENT = {
         "eyebrow": "Descubrimiento guiado",
         "title": "Dos registros del invernadero, dos crecimientos",
         "body": (
-            "Las dos bandejas de abajo arrancan igual y crecen distinto. Mira cuánto "
-            "aporta cada día en cada una."
+            "Las dos bandejas de abajo crecen durante 10 días, pero de forma distinta. Mira "
+            "cuánto aporta cada día en cada una."
         ),
         "cases": [
             {
@@ -126,12 +126,12 @@ CONTENT = {
                 "label": "Caso que rompe la expectativa",
                 "context": "Bandeja B: el esqueje se duplica solo cada día durante 10 días",
                 "fraction": r"2^{10}",
-                "division": r"2^{10}=1024",
+                "division": r"2^{10}=1\,024",
                 "note": "Cada día aporta tanto como TODO lo acumulado. Es potenciación.",
             },
         ],
         "resolution": (
-            "1024 contra 20: la diferencia no es que un número sea más grande, es que las "
+            "1 024 contra 20: la diferencia no es que un número sea más grande, es que las "
             "dos operaciones cuentan cosas distintas. En la multiplicación el 10 cuenta "
             "SUMANDOS iguales; en la potencia el 10 cuenta FACTORES iguales. El aprendiz "
             "leyó el exponente como si fuera un factor, y se equivocó por más de mil."
@@ -140,7 +140,7 @@ CONTENT = {
     "definition_title": "La potenciación",
     "definition_katex": r"a^{n}=\underbrace{a\times a\times\cdots\times a}_{n\ \text{factores}}",
     "definition": (
-        "Elevar a a la n es multiplicar a por sí mismo n veces. La base dice qué se "
+        "Elevar a a la n es multiplicar n factores iguales a a. La base dice qué se "
         "repite; el exponente dice cuántas veces se repite como FACTOR. No es a por n."
     ),
     "definition_symbols": [
@@ -159,12 +159,12 @@ CONTENT = {
         {
             "symbol": r"a^{0}=1",
             "reads": "exponente cero",
-            "means": "ningún factor; el producto vacío es 1, no 0",
+            "means": "ningún factor; el producto vacío es 1, no 0 (con a distinto de 0)",
         },
         {
             "symbol": r"a^{-n}=\dfrac{1}{a^{n}}",
             "reads": "exponente negativo",
-            "means": "invierte la potencia; se sale de ℤ y cae en ℚ",
+            "means": "invierte la potencia (con a distinto de 0); casi siempre se sale de ℤ y cae en ℚ",
         },
     ],
     # --- Bloque 5 · Ejemplos resueltos ----------------------------------------
@@ -181,12 +181,12 @@ CONTENT = {
             "image": "/leccion/02-prealg-n2-mercado/e05-crecimiento-niveles-v4.webp",
             "steps": [
                 "Día 1: 2. Día 2: 2 × 2 = 4. Día 3: 4 × 2 = 8. Cada día multiplico por 2, no sumo 2.",
-                "Al día n hay 2 multiplicado por sí mismo n veces: 2ⁿ.",
+                "Al día n hay n factores iguales a 2: 2ⁿ.",
                 "2¹⁰ = 2×2×2×2×2×2×2×2×2×2. Lo agrupo: 2⁵ = 32, y 2¹⁰ = 32 × 32.",
-                "32 × 32 = 1024.",
-                "1024 esquejes, no 20. El aprendiz confundió el exponente con un factor.",
+                "32 × 32 = 1 024.",
+                "1 024 esquejes, no 20. El aprendiz confundió el exponente con un factor.",
             ],
-            "solution": r"$2^{10}=1024$",
+            "solution": r"$2^{10}=1\,024$",
             "self_explanation": {
                 "step_index": 2,
                 "prompt": "En el paso 3 se parte 2¹⁰ en 2⁵ × 2⁵. ¿Por qué se pueden juntar así los exponentes?",
@@ -239,13 +239,13 @@ CONTENT = {
             "explain_prompt": "¿Por qué 12 no puede ser la respuesta? Escribe la potencia desarrollada y su valor.",
             "steps": [
                 "Desarrolla la potencia sin atajos: 3 × 3 × 3 × 3.",
-                "3 × 3 = 9, 9 × 3 = 27, 27 × 3 = 81.",
-                "81 macetas, casi siete veces más de lo que pidió. La confusión cuesta caro cuando el exponente crece.",
+                "3 × 3 = 9; 9 × 3 = 27; 27 × 3 = 81.",
+                "81 macetas, casi siete veces lo que pidió. La confusión cuesta caro cuando el exponente crece.",
             ],
             "solution": (
-                "Un truco para no volver a caer: lee la potencia en voz alta como «tres, "
-                "cuatro veces, multiplicándose». Si al leerla dices «por», estás "
-                "multiplicando; si dices «veces, como factor», estás elevando."
+                "Un truco para no volver a caer: lee 3⁴ en voz alta como «el tres, cuatro veces "
+                "como factor»: 3 × 3 × 3 × 3. Si te oyes decir «tres por cuatro», estás "
+                "multiplicando la base por el exponente, que es justo el error."
             ),
         },
     ],
@@ -299,13 +299,17 @@ CONTENT = {
         "methods": [
             {
                 "label": "Método 1 · Multiplicar doce veces",
-                "steps": [r"2,4,8,16,32,64,\ldots", r"\text{doce pasos}", r"2^{12}=4096"],
+                "steps": [
+                    r"2;\ 4;\ 8;\ 16;\ 32;\ 64;\ \ldots",
+                    r"\text{doce pasos}",
+                    r"2^{12}=4\,096",
+                ],
                 "note": "Siempre funciona, pero doce oportunidades de equivocarse.",
             },
             {
                 "label": "Método 2 · Partir el exponente",
-                "steps": [r"2^{12}=2^{6}\times 2^{6}", r"2^{6}=64", r"64\times 64=4096"],
-                "note": "Dos multiplicaciones en vez de doce.",
+                "steps": [r"2^{12}=2^{6}\times 2^{6}", r"2^{6}=64", r"64\times 64=4\,096"],
+                "note": "La mitad del trabajo: calculas 2⁶ una sola vez y lo usas dos veces.",
             },
         ],
         "question": "¿Cuál usarías para 2²⁰? ¿Y qué regla estás usando sin nombrarla en el método 2?",
@@ -340,7 +344,7 @@ CONTENT = {
             "answer": "64",
             "hints": {
                 "n1": "Cada día multiplica por 2, no suma 2.",
-                "n2": "2, 4, 8, 16…",
+                "n2": "2; 4; 8; 16…",
                 "n3": "2⁵ = 32, y falta un día más.",
             },
         },
@@ -364,7 +368,7 @@ CONTENT = {
             "prompt": r"El aprendiz anota «$4^{3}=12$». ¿Dónde está el error?",
             "options": [
                 {"id": "times", "text": "Multiplicó la base por el exponente; lo correcto es 64"},
-                {"id": "sum", "text": "Sumó 4 tres veces"},
+                {"id": "sum", "text": "Contó mal los factores: lo correcto es 4 × 4 = 16"},
                 {"id": "swapped", "text": "Cambió base y exponente: quiso decir 3⁴"},
                 {"id": "none", "text": "Ningún error, está bien"},
             ],
@@ -376,7 +380,7 @@ CONTENT = {
                 "none": "fb_e05_e4_none",
             },
             "misconception_by_option": {
-                "sum": "potencia_es_suma_repetida",
+                "sum": "cuenta_mal_los_factores",
                 "swapped": "confunde_base_con_exponente",
                 "none": "potencia_es_multiplicar_por_el_exponente",
             },
@@ -440,9 +444,9 @@ CONTENT = {
             "tipo": "estandar",
             "prompt": r"¿Cuál de estas potencias de base y exponente enteros SE SALE de los enteros?",
             "options": [
-                {"id": "neg_exp", "text": "2 elevado a -1", "latex": r"2^{-1}"},
+                {"id": "neg_exp", "text": "2 elevado a −1", "latex": r"2^{-1}"},
                 {"id": "zero_exp", "text": "7 elevado a 0", "latex": r"7^{0}"},
-                {"id": "neg_base", "text": "-3 elevado a 2", "latex": r"(-3)^{2}"},
+                {"id": "neg_base", "text": "−3 elevado a 2", "latex": r"(-3)^{2}"},
                 {"id": "big", "text": "5 elevado a 4", "latex": r"5^{4}"},
             ],
             "expected": "neg_exp",
@@ -468,13 +472,16 @@ CONTENT = {
     "closure": {
         "eyebrow": "La escalera de la potenciación",
         "title": "¿La potencia de dos elementos del conjunto vive en el conjunto?",
-        "intro": "Esta operación rompe DOS peldaños, y el segundo abre la puerta del nodo siguiente.",
+        "intro": (
+            "Esta operación rompe más peldaños que ninguna: se sale de ℤ, de ℚ y, a veces, "
+            "de ℝ. El hueco de ℚ abre la puerta de la lección siguiente."
+        ),
         "rows": [
             {
                 "symbol": r"\mathbb{N}",
                 "name": "Naturales",
                 "closed": "yes",
-                "latex": r"2^{10}=1024\in\mathbb{N}",
+                "latex": r"2^{10}=1\,024\in\mathbb{N}",
                 "note": "Multiplicar naturales por sí mismos da naturales, por grande que sea.",
             },
             {
@@ -489,7 +496,7 @@ CONTENT = {
                 "name": "Racionales",
                 "closed": "no",
                 "latex": r"2^{1/2}=\sqrt{2}\notin\mathbb{Q}",
-                "note": "Con exponente fraccionario la potencia se sale de ℚ. Este es el hueco del que sale la Cantera (Radicación).",
+                "note": "Con exponente fraccionario la potencia puede salirse de ℚ. Este es el hueco del que sale la Cantera (Radicación).",
             },
             {
                 "symbol": r"\mathbb{I}",
@@ -503,29 +510,32 @@ CONTENT = {
                 "name": "Reales",
                 "closed": "partial",
                 "latex": r"(-4)^{1/2}\notin\mathbb{R}",
-                "note": "Cierra con base positiva (π² ∈ ℝ). Se rompe en un solo caso: base negativa con exponente fraccionario, y ahí empiezan los complejos.",
+                "note": "Cierra con base positiva (π² ∈ ℝ). Se rompe con base negativa y exponentes como 1/2 (raíces pares), y ahí empiezan los complejos.",
             },
             {
                 "symbol": r"\mathbb{C}",
                 "name": "Complejos",
                 "closed": "yes",
                 "latex": r"(-4)^{1/2}=2i",
-                "note": "El único peldaño donde toda potencia tiene respuesta. Desvío opcional: los complejos.",
+                "note": "El único peldaño donde toda potencia de base distinta de 0 tiene respuesta. Desvío opcional: los complejos.",
             },
         ],
         "outro": (
-            "El agujero de ℚ es el más interesante: 2^(1/2) existe, no es ninguna fracción, y "
+            "El agujero de ℚ es el más interesante: 2 elevado a 1/2 existe, no es ninguna fracción, y "
             "ya lo conociste como √2 en los irracionales. La operación que lo desentierra se llama "
             "radicación, y se trabaja en la Cantera."
         ),
     },
     "abstraction_question": {
-        "prompt": "¿Qué comparten los tres casos trabajados en este nodo?",
+        "prompt": "¿Qué comparten los tres casos trabajados en esta lección?",
         "thumbnails": [r"2^{10}", r"2^{-3}", r"3^{4}"],
         "options": [
             {
                 "id": "factors",
-                "text": "En los tres el exponente dice cuántas veces aparece la base como factor",
+                "text": (
+                    "En los tres el exponente dice cuántas veces se usa la base: "
+                    "multiplicando, o dividiendo si es negativo"
+                ),
                 "correct": True,
             },
             {
@@ -535,7 +545,7 @@ CONTENT = {
             },
             {
                 "id": "repeated",
-                "text": "En los tres se repite una misma multiplicación",
+                "text": "En los tres se repite una misma operación con la base",
                 "correct": True,
             },
             {"id": "base_two", "text": "En los tres la base es 2", "correct": False},
@@ -551,7 +561,7 @@ CONTENT = {
             "comprender": "Parto de 1 esqueje, se duplica cada día, y me piden el número al día 8.",
             "planear": "Es 2⁸. Lo parto en 2⁴ × 2⁴ para no multiplicar ocho veces seguidas.",
             "ejecutar": "2⁴ = 16 → 16 × 16 = 256.",
-            "comprobar": "Cuento la sucesión: 2, 4, 8, 16, 32, 64, 128, 256. Ocho pasos, cuadra.",
+            "comprobar": "Cuento la sucesión: 2; 4; 8; 16; 32; 64; 128; 256. Ocho pasos, cuadra.",
         },
         "prompt": "¿Cuántos esquejes hay al octavo día?",
         "answer": "256",
@@ -588,7 +598,7 @@ CONTENT = {
                 "options": [
                     {
                         "id": "factor",
-                        "text": "6 multiplicado por sí mismo 2 veces",
+                        "text": "6 escrito 2 veces como factor",
                         "latex": r"6\times 6",
                     },
                     {"id": "product", "text": "6 multiplicado por 2", "latex": r"6\times 2"},
@@ -630,8 +640,8 @@ CONTENT = {
         "correct": "Correcto. Sigue.",
         "default": "Desarrolla la potencia como producto antes de responder.",
         "fb_e05_e4_sum": (
-            "Si hubiera sumado, 4 + 4 + 4 daría 12 también — pero por otro camino. Lo que hizo "
-            "fue 4 × 3. → Escribe 4³ desarrollado y calcúlalo."
+            "4 × 4 son solo dos factores, y el exponente 3 pide tres. → Escribe 4³ desarrollado y "
+            "calcúlalo."
         ),
         "fb_e05_e4_swapped": (
             "3⁴ = 81 y 4³ = 64: los dos son distintos de 12, así que el problema no es el "
@@ -645,7 +655,8 @@ CONTENT = {
             "y compara los dos."
         ),
         "fb_e05_e5_never": (
-            "Casi: fallan casi siempre, pero hay un caso donde coinciden. → Prueba con a = 2 y n = 2."
+            "Casi: casi siempre dan distinto, pero hay casos donde coinciden. → Prueba con a = 2 y "
+            "n = 2, o con cualquier a y n = 1."
         ),
         "fb_e05_e5_small": (
             "El tamaño no tiene nada que ver: 3⁴ y 3 × 4 son números pequeños y ya difieren "
@@ -657,7 +668,7 @@ CONTENT = {
     },
     "closing": (
         "El exponente cuenta factores. Con exponente negativo la potencia se salió de los "
-        "enteros; con exponente 1/2 se sale de los racionales, y ese hueco tiene nombre "
+        "enteros; con exponente 1/2 puede salirse de los racionales, y ese hueco tiene nombre "
         "propio: raíz. Te espera la Cantera."
     ),
     "validation_status": "F2_E05_11bloques",

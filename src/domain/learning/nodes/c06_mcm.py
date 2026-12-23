@@ -23,8 +23,8 @@ CONTENT = {
     "title": "El producto solo acierta cuando no comparten nada",
     "intro": (
         "En Atenas buscabas lo más grande que cabía en los dos. Aquí buscas lo más pequeño "
-        "donde caben los dos. Multiplicar siempre da UNA respuesta válida — pero casi nunca "
-        "la más pequeña, y ese «casi» tiene una regla exacta."
+        "donde caben los dos. Multiplicar siempre da UNA respuesta válida — pero no siempre "
+        "la más pequeña, y saber cuándo sí lo es tiene una regla exacta."
     ),
     # --- Bloque 2 · Mini-diagnóstico -----------------------------------------
     "diagnostic": {
@@ -69,11 +69,11 @@ CONTENT = {
     },
     # --- Bloque 3 · Apertura de KatIA + intento genuino -----------------------
     "katia": {
-        "eyebrow": "KatIA · En el muelle de Esparta",
+        "eyebrow": "KatIA · En Gitio, el puerto de Esparta",
         "title": "Las dos naves que nunca coincidían",
         "body": (
-            "Del muelle de Esparta salen dos naves de aprovisionamiento. Una zarpa cada 4 "
-            "días y la otra cada 6. El día que las dos coinciden en puerto se aprovecha "
+            "Del puerto de Gitio, el de Esparta, salen dos naves de aprovisionamiento. "
+            "Una zarpa cada 4 días y la otra cada 6. El día que las dos coinciden en puerto se aprovecha "
             "para hacer el inventario grande, y el capitán quiere saber cada cuánto pasa.\n\n"
             "El escribiente hizo la cuenta rápida: «cada 4 y cada 6, pues cada 24 días». "
             "El capitán programó el inventario para el día 24. Las dos naves ya habían "
@@ -107,14 +107,14 @@ CONTENT = {
                 "label": "Las salidas de cada nave",
                 "context": "Una cada 4 días, otra cada 6",
                 "fraction": r"M(4),\ M(6)",
-                "division": r"4,8,12,16,20,24\ldots\quad 6,12,18,24\ldots",
+                "division": r"4;\ 8;\ 12;\ 16;\ 20;\ 24;\ \ldots\quad 6;\ 12;\ 18;\ 24;\ \ldots",
                 "note": "Las dos listas son infinitas (lo viste en Múltiplos), pero se cruzan.",
             },
             {
                 "label": "Los días en que coinciden",
                 "context": "Los múltiplos COMUNES",
                 "fraction": r"M(4)\cap M(6)",
-                "division": r"12,24,36,48,\ldots\ \to\ \text{el menor es }12",
+                "division": r"12;\ 24;\ 36;\ 48;\ \ldots\ \to\ \text{el menor es }12",
                 "note": "Coinciden cada 12 días, no cada 24. El 24 también vale, pero llega tarde.",
             },
         ],
@@ -141,7 +141,7 @@ CONTENT = {
         {
             "symbol": r"\min",
             "reads": "el mínimo",
-            "means": "el PRIMERO de los comunes; el producto suele ser uno posterior",
+            "means": "el PRIMERO de los comunes; si comparten piezas, el producto es uno posterior",
         },
         {
             "symbol": r"\text{MCM}(a,b)\ge\max(a,b)",
@@ -212,7 +212,7 @@ CONTENT = {
             "image_slot": True,
             "image": "/leccion/04-prealg-n4-puerto/c06-trampa-calendario.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
-            "error_latex": r"\text{M}\underline{\text{C}}\text{M}\ \text{sin la M de mínimo}",
+            "error_latex": r"\underline{\text{M}}\text{CM}\ \text{sin la M de mínimo}",
             "error_note": "24 es común, sí — pero no es el MÍNIMO. El escribiente contestó a otra pregunta.",
             "correct_version": {
                 "wrong_latex": r"\text{MCM}(4,6)=24",
@@ -230,9 +230,9 @@ CONTENT = {
             },
             "explain_prompt": "¿Por qué 24 no es la respuesta? Da el valor correcto y di qué pieza se contó de más.",
             "steps": [
-                "Escribe los múltiplos: 4, 8, 12… y 6, 12… El 12 aparece antes que el 24.",
+                "Escribe los múltiplos: 4; 8; 12… y 6; 12… El 12 aparece antes que el 24.",
                 "Desde las piezas: 4 = 2² y 6 = 2 × 3. El producto usa 2³ × 3, pero con 2² basta.",
-                "Ese 2 de más es exactamente el MCD(4,6) = 2. Por eso MCM × MCD = producto.",
+                "Ese 2 de más es exactamente el MCD(4, 6) = 2. Por eso MCM × MCD = producto.",
             ],
             "solution": (
                 "El producto siempre da una respuesta VÁLIDA pero tardía. Solo es la mínima "
@@ -251,7 +251,7 @@ CONTENT = {
                 "statement": "Halla el MCM de 6 y 8 con las factorizaciones.",
                 "given_steps": [
                     r"6=2\times 3,\quad 8=2^{3}",
-                    r"\text{todos los primos con exponente mayor: }2^{3}\times 3",
+                    r"\text{todos los primos con exponente mayor}\to 2^{3}\times 3",
                 ],
                 "blanks": [
                     {"id": "P1-b1", "label": r"\text{MCM}(6,8)=", "answer": "24"},
@@ -294,7 +294,7 @@ CONTENT = {
                 "steps": [
                     r"24=2^{3}\times 3",
                     r"36=2^{2}\times 3^{2}",
-                    r"\text{mayores: }2^{3}\times 3^{2}=72",
+                    r"\text{mayores}\to 2^{3}\times 3^{2}=72",
                 ],
                 "note": "Todos los primos, cada uno con su exponente más alto.",
             },
@@ -308,7 +308,7 @@ CONTENT = {
         "insight": (
             "Porque el producto cuenta dos veces todo lo que los dos números comparten, y "
             "lo que comparten es exactamente el MCD. Dividir entre él quita esa repetición. "
-            "De ahí la identidad MCM(a,b) × MCD(a,b) = a × b, que vale siempre: cada pieza "
+            "De ahí la identidad MCM(a, b) × MCD(a, b) = a × b, que vale siempre: cada pieza "
             "del producto acaba o en el MCD o en el MCM."
         ),
     },
@@ -381,7 +381,7 @@ CONTENT = {
             },
             "hints": {
                 "n1": "96 sí es múltiplo de los dos. La pregunta es si es el MENOR.",
-                "n2": "Escribe los múltiplos de 12: 12, 24… ¿alguno es múltiplo de 8?",
+                "n2": "Escribe los múltiplos de 12: 12; 24… ¿alguno es múltiplo de 8?",
                 "n3": "24 = 8 × 3 y 24 = 12 × 2. Llega mucho antes que 96.",
             },
         },
@@ -431,7 +431,7 @@ CONTENT = {
             "trap_options": ["p2", "p4"],
             "hints": {
                 "n1": "El producto acierta exactamente cuando el MCD es 1.",
-                "n2": "3 y 8 no comparten primos; 9 y 10 tampoco (3² y 2×5).",
+                "n2": "3 y 8 no comparten primos; 9 y 10 tampoco (3² y 2 × 5).",
                 "n3": "4 y 10 comparten un 2; 6 y 15 comparten un 3.",
             },
         },
@@ -508,7 +508,7 @@ CONTENT = {
         ),
     },
     "abstraction_question": {
-        "prompt": "¿Qué comparten los tres casos trabajados en este nodo?",
+        "prompt": "¿Qué comparten los tres casos trabajados en esta lección?",
         "thumbnails": [r"\text{MCM}(12,18)", r"\text{MCM}(5,7)", r"\text{MCM}(4,6)=24?"],
         "options": [
             {
@@ -562,7 +562,7 @@ CONTENT = {
         "outcome_gain": "Avance: ya compruebas si comparten piezas antes de multiplicar.",
         "outcome_flat": (
             "Sin evidencia de avance todavía. KatIA va a retomar contigo por qué el producto "
-            "casi siempre llega tarde."
+            "llega tarde cuando los números comparten piezas."
         ),
         "items": [
             {

@@ -101,7 +101,7 @@ CONTENT = {
                 {"id": "c", "text": "Nada: con cientos de tablillas hay que confiar en la cuerda"},
             ],
             "response": (
-                "Veámoslo. Guarda esa respuesta: al final del nodo vas a saber por qué con "
+                "Veámoslo. Guarda esa respuesta: al final de la lección vas a saber por qué con "
                 "los números pasa exactamente lo mismo que con las cuerdas."
             ),
         },
@@ -145,7 +145,7 @@ CONTENT = {
     "definition_title": "Clasificar un número",
     "definition_katex": r"\text{simplificar}\ \longrightarrow\ \text{identificar}\ \longrightarrow\ \text{el conjunto MÁS PEQUEÑO que lo contiene}",
     "definition": (
-        "La frase del nodo: clasificar es decir cuál es el peldaño más bajo en el que el "
+        "La frase de la lección: clasificar es decir cuál es el peldaño más bajo en el que el "
         "número ya cabe. Por la cadena de inclusión, todos los de arriba lo contienen también."
     ),
     "definition_symbols": [
@@ -167,7 +167,7 @@ CONTENT = {
         {
             "symbol": r"-4",
             "reads": "menos cuatro",
-            "means": "el signo baja de peldaño (sale de ℕ), no sube",
+            "means": "el signo lo saca de ℕ: su peldaño más bajo es ℤ",
         },
         {
             "symbol": r"\subset",
@@ -212,7 +212,10 @@ CONTENT = {
             "latex": r"-2{,}75",
             "image_slot": False,
             "steps": [
-                "Tiene coma, así que no es natural ni entero: cae entre −3 y −2.",
+                (
+                    "Su parte decimal (0,75) no es cero, así que no es natural ni entero: "
+                    "cae entre −3 y −2."
+                ),
                 "¿Se puede escribir como fracción de enteros? El decimal termina, así que sí.",
                 "−2,75 = −275/100 = −11/4, fracción de enteros.",
                 "Cabe en ℚ, y no cabe en ningún peldaño más bajo.",
@@ -228,20 +231,20 @@ CONTENT = {
                 "entero porque tiene barra. √16 es irracional porque tiene raíz. Y 0,25 "
                 "no es racional, es decimal»."
             ),
-            "latex": r"\dfrac{6}{3},\ \sqrt{16},\ 0{,}25",
+            "latex": r"\dfrac{6}{3};\ \sqrt{16};\ 0{,}25",
             "trap": True,
             "image_slot": True,
             "image": "/leccion/01-prealg-n1-agora/b10-trampa-vistazo.webp",
             # Deslizador de confianza ANTES de revelar (hipercorrección, Metcalfe 2017).
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
-            "error_latex": r"\text{criterio usado}:\ \underline{\text{el símbolo que se ve}}",
+            "error_latex": r"\text{criterio usado:}\ \underline{\text{el símbolo que se ve}}",
             "error_note": (
                 "Aquí se cayó, y las tres veces por lo mismo: clasificó por el símbolo "
                 "visible en vez de resolver. Ninguna de las tres respuestas es correcta."
             ),
             "correct_version": {
-                "wrong_latex": r"\dfrac{6}{3}\in\mathbb{Q}\setminus\mathbb{Z},\ \ \sqrt{16}\in\mathbb{I},\ \ 0{,}25\notin\mathbb{Q}",
-                "right_latex": r"\dfrac{6}{3}=2\in\mathbb{N},\ \ \sqrt{16}=4\in\mathbb{N},\ \ 0{,}25=\dfrac{1}{4}\in\mathbb{Q}",
+                "wrong_latex": r"\dfrac{6}{3}\in\mathbb{Q}\setminus\mathbb{Z};\ \ \sqrt{16}\in\mathbb{I};\ \ 0{,}25\notin\mathbb{Q}",
+                "right_latex": r"\dfrac{6}{3}=2\in\mathbb{N};\ \ \sqrt{16}=4\in\mathbb{N};\ \ 0{,}25=\dfrac{1}{4}\in\mathbb{Q}",
                 "rows": [
                     {
                         "wrong": "Barra de fracción ⇒ racional no entero",
@@ -289,7 +292,10 @@ CONTENT = {
             {
                 "id": "P2",
                 "missing": "middle",
-                "statement": r"Clasifica $\sqrt{144}$ y $\dfrac{9}{4}$: da el valor de cada una.",
+                "statement": (
+                    r"Clasifica $\sqrt{144}$ y $\dfrac{9}{4}$: da el valor de cada una "
+                    r"(la fracción, en decimal)."
+                ),
                 "given_steps": [
                     r"12\times12=144",
                 ],
@@ -304,7 +310,7 @@ CONTENT = {
                 "presentation": "avanzado",
                 "statement": (
                     "Solo el planteamiento: de esta lista, ¿cuántos números son naturales "
-                    "después de resolverlos? 15/3 · √25 · 7/2 · √8 · 0"
+                    "después de resolverlos? 15/3; √25; 7/2; √8; 0"
                 ),
                 "given_steps": [],
                 "blanks": [
@@ -327,10 +333,10 @@ CONTENT = {
                 "label": "Método 2 · Dividir y mirar el decimal",
                 "steps": [
                     r"45\div15=3{,}0",
-                    r"\text{decimal exacto sin parte decimal}",
-                    r"\Rightarrow\ \text{entero}",
+                    r"\text{la parte decimal es }0",
+                    r"\Rightarrow\ 3\in\mathbb{N}",
                 ],
-                "note": "Siempre funciona, incluso con números feos.",
+                "note": "Sirve incluso con números feos, pero cuidado con los decimales que no terminan.",
             },
         ],
         "question": (
@@ -363,8 +369,8 @@ CONTENT = {
             "id": "E2",
             "kind": "numeric",
             "tipo": "estandar",
-            "prompt": "De esta lista, ¿cuántos son NATURALES una vez resueltos? 24/8 · √36 · 5/2 · √7 · 0 · −3",
-            "expr": r"\tfrac{24}{8},\ \sqrt{36},\ \tfrac{5}{2},\ \sqrt{7},\ 0,\ -3",
+            "prompt": "De esta lista, ¿cuántos son NATURALES una vez resueltos? 24/8; √36; 5/2; √7; 0; −3",
+            "expr": r"\tfrac{24}{8};\ \sqrt{36};\ \tfrac{5}{2};\ \sqrt{7};\ 0;\ -3",
             "answer": "3",
             "hints": {
                 "n1": "Resuelve cada uno antes de contar.",
@@ -579,7 +585,7 @@ CONTENT = {
         ),
     },
     "abstraction_question": {
-        "prompt": "¿Qué tienen en común los errores de clasificación de este nodo?",
+        "prompt": "¿Qué tienen en común los errores de clasificación de esta lección?",
         "thumbnails": [r"\dfrac{6}{3}", r"\sqrt{16}", r"0{,}25"],
         "options": [
             {
@@ -599,8 +605,8 @@ CONTENT = {
     "closing_item": {
         "id": "CIERRE",
         "statement": (
-            "El bibliotecario tiene seis tablillas con estos números: 48/6 · √64 · 9/4 · "
-            "√5 · −7 · 0,125. ¿Cuántas van al estante de los NATURALES?"
+            "El bibliotecario tiene seis tablillas con estos números: 48/6; √64; 9/4; "
+            "√5; −7; 0,125. ¿Cuántas van al estante de los NATURALES?"
         ),
         "polya": {
             "comprender": (
@@ -612,8 +618,8 @@ CONTENT = {
                 "quedaron como cantidades completas sin signo negativo."
             ),
             "ejecutar": (
-                "48/6 = 8 ✓ · √64 = 8 ✓ · 9/4 = 2,25 ✗ · √5 ✗ (irracional) · "
-                "−7 ✗ (entero, no natural) · 0,125 = 1/8 ✗. Van 2."
+                "48/6 = 8 ✓; √64 = 8 ✓; 9/4 = 2,25 ✗; √5 ✗ (irracional); "
+                "−7 ✗ (entero, no natural); 0,125 = 1/8 ✗. Van 2."
             ),
             "comprobar": (
                 "Los dos que conté (8 y 8) cuentan cantidades completas. ✓ Y noto la "
@@ -714,7 +720,7 @@ CONTENT = {
             "es irracional» tiene contraejemplos. → Da uno."
         ),
         "fb_b10_e5_trap": (
-            "Ese es justo el error del nodo: cómo está ESCRITO no decide qué ES. 10/5 = 2, "
+            "Ese es justo el error de la lección: cómo está ESCRITO no decide qué ES. 10/5 = 2, "
             "natural. → Divide y clasifica el resultado."
         ),
         "fb_b10_e5_irrational": (
@@ -731,7 +737,7 @@ CONTENT = {
             "mira el valor."
         ),
         "fb_b10_e6_digits": (
-            "El tamaño no clasifica: 1000000 es natural y 0,5 no lo es. → Busca la regla "
+            "El tamaño no clasifica: 1 000 000 es natural y 0,5 no lo es. → Busca la regla "
             "que resuelve antes de decidir."
         ),
         "fb_b10_e6_real": (
@@ -746,7 +752,7 @@ CONTENT = {
     },
     "closing": (
         "El bibliotecario aprendió a abrir la tablilla antes de elegir el estante. Resolver "
-        "primero, clasificar después. En el siguiente nodo vas a ver que un mismo número "
+        "primero, clasificar después. En la siguiente lección vas a ver que un mismo número "
         "vive en varios estantes a la vez."
     ),
     "validation_status": "F1_B10_11bloques",

@@ -143,7 +143,7 @@ CONTENT = {
         "cases": [
             {
                 "label": "Registro que contesta",
-                "context": "Hora → marca de la flecha: 1 → 4, 2 → 7, 3 → 10, 4 → 13",
+                "context": "Hora → marca de la flecha: 1 → 4; 2 → 7; 3 → 10; 4 → 13",
                 "fraction": r"1\mapsto 4,\ 2\mapsto 7,\ 3\mapsto 10,\ 4\mapsto 13",
                 "division": r"\text{cada hora, una sola marca}",
                 "note": (
@@ -213,19 +213,19 @@ CONTENT = {
             "eyebrow": "Ejemplo 1 · De la regla a la tabla",
             "title": "La flecha que sube 3 marcas por hora",
             "statement": (
-                "Al empezar, la flecha marca 4 y sube 3 marcas cada hora. Lin lo escribe "
-                "como $m(t)=3t+4$, con $t$ en horas. ¿Qué marca tendrá a las 5 horas?"
+                "Al empezar, la flecha marca 2 y sube 3 marcas cada hora. Lin lo escribe "
+                "como $m(t)=3t+2$, con $t$ en horas. ¿Qué marca tendrá a las 5 horas?"
             ),
-            "latex": r"m(t)=3t+4",
+            "latex": r"m(t)=3t+2",
             "image_slot": False,
             "steps": [
                 "La entrada es la hora t; la salida, la marca m(t).",
                 "m(5) se lee «eme de cinco»: la marca que le toca a la hora 5. No es m por 5.",
-                "Sustituyo t = 5 en la regla: m(5) = 3 · 5 + 4 = 19.",
-                "Hago la tabla para ver la regla entera: t = 0, 1, 2, 3 da m = 4, 7, 10, 13.",
-                "Cada hora tiene una marca y solo una: es una función. A las 5 horas, marca 19.",
+                "Sustituyo t = 5 en la regla: m(5) = 3 · 5 + 2 = 17.",
+                "Hago la tabla para ver la regla entera: t = 0; 1; 2; 3 da m = 2; 5; 8; 11.",
+                "Cada hora tiene una marca y solo una: es una función. A las 5 horas, marca 17.",
             ],
-            "solution": r"$m(5)=19$",
+            "solution": r"$m(5)=17$",
             "self_explanation": {
                 "step_index": 1,
                 "prompt": (
@@ -810,8 +810,8 @@ CONTENT = {
             "Un registro sin fórmula puede ser función. Además, aquí hay fórmula: $f(x)=1$."
         ),
         "fb_v01_e5_half": (
-            "La entrada 6 tiene una sola salida, igual que las otras. La función es la "
-            "misma para las tres."
+            "La entrada 6 tiene una sola salida, igual que la 2 y la 4. Ninguna entrada "
+            "duda: el registro entero es función."
         ),
         "fb_v01_e6_trap": (
             "El registro $(1,5),\\ (1,6)$ no repite salidas y no es función: la entrada 1 "

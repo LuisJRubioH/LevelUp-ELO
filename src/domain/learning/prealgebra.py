@@ -788,6 +788,7 @@ _N2_BUILDINGS = [
     {
         "id": "E01",
         "operation": "suma",
+        "name": "Suma",
         "symbol": "+",
         "node_id": N2_SUM_NODE_ID,
         "building": "El Granero Público",
@@ -797,7 +798,8 @@ _N2_BUILDINGS = [
     {
         "id": "E02",
         "operation": "resta",
-        "symbol": "-",
+        "name": "Resta",
+        "symbol": "−",
         "node_id": N2_SUBTRACTION_NODE_ID,
         "building": "La Casa de Cuentas",
         "trade": "Se llevan las deudas y los pagos de la ciudad; aquí un saldo puede quedar por debajo de cero.",
@@ -806,7 +808,8 @@ _N2_BUILDINGS = [
     {
         "id": "E03",
         "operation": "multiplicacion",
-        "symbol": "x",
+        "name": "Multiplicación",
+        "symbol": "×",
         "node_id": N2_MULTIPLICATION_NODE_ID,
         "building": "El Taller de Mosaicos",
         "trade": "Se arman mosaicos por filas y columnas de teselas, y se copian a otras escalas.",
@@ -815,6 +818,7 @@ _N2_BUILDINGS = [
     {
         "id": "E04",
         "operation": "division",
+        "name": "División",
         "symbol": "÷",
         "node_id": N2_DIVISION_NODE_ID,
         "building": "El Comedor Comunal",
@@ -824,7 +828,8 @@ _N2_BUILDINGS = [
     {
         "id": "E05",
         "operation": "potenciacion",
-        "symbol": "a^n",
+        "name": "Potenciación",
+        "symbol": "aⁿ",
         "node_id": N2_EXPONENTIATION_NODE_ID,
         "building": "El Invernadero",
         "trade": "Se cultivan esquejes que se duplican solos; cada día multiplica al anterior.",
@@ -833,6 +838,7 @@ _N2_BUILDINGS = [
     {
         "id": "E06",
         "operation": "radicacion",
+        "name": "Radicación",
         "symbol": "√",
         "node_id": N2_RADICATION_NODE_ID,
         "building": "La Cantera",
@@ -843,13 +849,12 @@ _N2_BUILDINGS = [
 
 _N2_HUB_CONTENT = {
     "kind": "operation_city_hub",
-    "level": "Nivel 2 - Operaciones basicas",
-    "title": "La Ciudad de las Operaciones Basicas",
+    "level": "Nivel 2 · Operaciones básicas",
+    "title": "La Ciudad de las Operaciones Básicas",
     "welcome_text": (
-        "Hola, bienvenido a la ciudad de las operaciones basicas. Aqui podras conocer "
-        "cada una de las operaciones primordiales de las matematicas, que en ambitos "
-        "de la vida cobran mucha importancia. Espero que te diviertas y te deseo el "
-        "mayor de los exitos."
+        "Hola, te doy la bienvenida a la ciudad de las operaciones básicas. Aquí vas a "
+        "conocer las seis operaciones con las que esta ciudad cuenta, reparte y construye "
+        "todos los días. Espero que te diviertas y te deseo el mayor de los éxitos."
     ),
     "scene_text": (
         "La ciudad tiene seis edificios y cada uno vive de una operación: el Granero "
@@ -858,15 +863,15 @@ _N2_HUB_CONTENT = {
         "desde los naturales hasta los números reales."
     ),
     "icebreaker": {
-        "title": "Antes de entrar: calentando motores",
-        "intro": "Tres escenas de la obra en construcción para entrar en calor antes de visitar los edificios.",
+        "title": "Antes de entrar: tres escenas de la ciudad",
+        "intro": "Tres escenas de la ciudad para entrar en calor antes de visitar los edificios.",
         "items": [
             {
                 "id": "ICE1",
                 "kind": "numeric",
                 "prompt": (
-                    "Un albañil apila 3 filas de ladrillos: la primera con 4 ladrillos, la "
-                    "segunda con 4 más, la tercera con 4 más. ¿Cuántos ladrillos apiló en total?"
+                    "Un albañil apila 3 filas de ladrillos, con 4 ladrillos en cada fila. "
+                    "¿Cuántos ladrillos apiló en total?"
                 ),
                 "image_slot": True,
                 "image": "/leccion/02-prealg-n2-mercado/e00-ice1-ladrillos-v4.webp",
@@ -877,7 +882,7 @@ _N2_HUB_CONTENT = {
                 "id": "ICE2",
                 "kind": "single_select",
                 "story": (
-                    "En la obra, un albañil junta 3 pilas de 5 tejas cada una, mientras que otro "
+                    "En la obra, un albañil junta 3 pilas de 5 tejas cada una, mientras que un "
                     "ayudante ya tiene amontonadas 15 tejas sueltas en un solo montón."
                 ),
                 "image_slot": True,
@@ -919,7 +924,7 @@ _N2_HUB_CONTENT = {
     },
     "advance_text": (
         "Ya conociste las seis operaciones de la ciudad. Ahora entra a cada edificio "
-        "cuando quieras y descubrelas a fondo. Te recomiendo empezar por la suma."
+        "cuando quieras y descúbrelas a fondo. Te recomiendo empezar por la suma."
     ),
     "gating": {"rule": "all_cards_opened", "cards_required": 6},
     "buildings": _N2_BUILDINGS,
@@ -927,7 +932,7 @@ _N2_HUB_CONTENT = {
         "correct": "¡Correcto!",
         "default": "Revisa la respuesta con calma antes de continuar.",
         "fb_n2_ice2_b": "El peso no cambia la cantidad: cuenta cuántas tejas hay en cada agrupación, no cómo se ven.",
-        "fb_n2_ice2_c": "El orden o la prolijidad no cambian el total — cuenta las tejas de cada grupo.",
+        "fb_n2_ice2_c": "Que estén ordenadas o revueltas no cambia el total: cuenta las tejas de cada grupo.",
     },
     "validation_status": "NEW_content_pending_pedagogical_validation",
 }
@@ -1028,7 +1033,7 @@ _N3_MACHINES = [
         "station": "La Prensa de Intercambio · el orden no importa",
         "symbol": "a↔b",
         "node_id": N3_COMMUTATIVE_NODE_ID,
-        "demo": "3 + 5 = 8; 5 + 3 = 8",
+        "demo": "3 + 5 = 8 y 5 + 3 = 8",
         "katia_message": "¡Qué curioso! El orden no importa.",
     },
     {
@@ -1037,7 +1042,7 @@ _N3_MACHINES = [
         "station": "El Horno de Fundición · agrupar sin reordenar",
         "symbol": "( )",
         "node_id": N3_ASSOCIATIVE_NODE_ID,
-        "demo": "(2 + 3) + 4 = 9; 2 + (3 + 4) = 9",
+        "demo": "(2 + 3) + 4 = 9 y 2 + (3 + 4) = 9",
         "katia_message": "¡Extraño! La forma de agrupar no cambia el resultado.",
     },
     {
@@ -1046,16 +1051,16 @@ _N3_MACHINES = [
         "station": "La Cinta Repartidora · un factor, muchas piezas",
         "symbol": "×→",
         "node_id": N3_DISTRIBUTIVE_NODE_ID,
-        "demo": "3 × (4 + 2) = 18; 3 × 4 + 3 × 2 = 18",
+        "demo": "3 × (4 + 2) = 18 y 3 × 4 + 3 × 2 = 18",
         "katia_message": "¡Increíble! La multiplicación se distribuye sobre la suma.",
     },
     {
         "id": "M04",
         "property": "elemento neutro",
-        "station": "El Calibre Cero · el número que no cambia nada",
+        "station": "El Calibre Cero · los números que no cambian nada",
         "symbol": "0·1",
         "node_id": N3_IDENTITY_NODE_ID,
-        "demo": "5 + 0 = 5; 5 × 1 = 5",
+        "demo": "5 + 0 = 5 y 5 × 1 = 5",
         "katia_message": "Hay números que no cambian el resultado.",
     },
     {
@@ -1064,29 +1069,27 @@ _N3_MACHINES = [
         "station": "La Prensa de Contrapesos · la pieza que cancela",
         "symbol": "±",
         "node_id": N3_INVERSES_NODE_ID,
-        "demo": "5 − 5 = 0; 5 × 1/5 = 1",
+        "demo": "5 − 5 = 0 y 5 × 1/5 = 1",
         "katia_message": "Hay números que se cancelan entre sí.",
     },
 ]
 
 _N3_HUB_CONTENT = {
     "kind": "property_laboratory_hub",
-    "level": "Nivel 3 - Propiedades",
+    "level": "Nivel 3 · Propiedades",
     "title": "El Laboratorio de las Propiedades Misteriosas",
     "welcome_text": (
-        "Hola, bienvenido al laboratorio de las propiedades misteriosas. Aquí podrás "
-        "conocer algunas de las propiedades más importantes de los números al realizar "
-        "operaciones matemáticas. Espero que te diviertas y te deseo el mayor de los éxitos."
+        "Hola, te doy la bienvenida al laboratorio de las propiedades misteriosas. Aquí vas "
+        "a descubrir las reglas que cumplen los números cuando operas con ellos: cuándo "
+        "puedes cambiarlos de orden, agruparlos, repartirlos o cancelarlos. Espero que te "
+        "diviertas y te deseo el mayor de los éxitos."
     ),
     "scene_text": (
-        "El laboratorio tiene cinco máquinas industriales. En cada una descubrirás una "
-        "regla secreta de las operaciones mediante una demostración, una serie guiada "
-        "y una formalización."
+        "El laboratorio ocupa una fábrica con cinco máquinas industriales. En cada una vas "
+        "a descubrir una regla secreta de las operaciones: primero la ves funcionar, "
+        "después la pruebas y al final le pones nombre."
     ),
-    "drag_rule": (
-        "Al seleccionar un número, la casilla destino se ilumina de verde y las demás "
-        "de rojo; solo se permite soltar el número en la casilla correspondiente."
-    ),
+    "drag_rule": "Toca la máquina para calibrarla y ver qué hace.",
     "icebreaker": {
         "title": "Antes de calibrar: primeras pesadas",
         "intro": "Tres pesadas de prueba en la balanza del laboratorio para entrar en calor antes de las máquinas.",
@@ -1095,8 +1098,8 @@ _N3_HUB_CONTENT = {
                 "id": "ICE1",
                 "kind": "numeric",
                 "prompt": (
-                    "Una máquina del laboratorio pesa 3 bloques de 4 kg cada uno en el platillo "
-                    "izquierdo. ¿Cuántos kg marca la balanza en total?"
+                    "Una máquina del laboratorio pesa 3 bloques de 4 kg cada uno. "
+                    "¿Cuántos kg marca la balanza en total?"
                 ),
                 "image_slot": True,
                 "image": "/leccion/03-prealg-n3-fabrica/m00-ice1-balanza-bloques-v4.webp",
@@ -1416,7 +1419,7 @@ _N4_CARDS = [
         "symbol": "M(b)",
         "node_id": N4_MULTIPLES_NODE_ID,
         "destination": "Rodas · lo que se repite",
-        "teaser": "Descubre los barcos que zarpan cada cierto número de días.",
+        "teaser": "Escucha la campana del faro, que suena cada cierto número de golpes de remo.",
     },
     {
         "id": "C03",
@@ -1424,7 +1427,7 @@ _N4_CARDS = [
         "symbol": "p",
         "node_id": N4_PRIMES_NODE_ID,
         "destination": "Delos · la isla indivisible",
-        "teaser": "Encuentra las polis con una sola ruta directa al puerto.",
+        "teaser": "Descubre los cargamentos que no se dejan repartir en lotes iguales.",
     },
     {
         "id": "C04",
@@ -1454,13 +1457,14 @@ _N4_CARDS = [
 
 _N4_HUB_CONTENT = {
     "kind": "level_hub_port",
-    "level": "Nivel 4 - Divisibilidad",
+    "level": "Nivel 4 · Divisibilidad",
     "title": "El Puerto de la Polis",
     "welcome_text": (
-        "Bienvenido al Puerto de la Polis. Aquí llegan y zarpan los barcos que cargan "
-        "ánforas de aceite, sacos de trigo, rollos de tela y cerámica hacia Atenas, Corinto, "
-        "Delos, Mileto, Rodas y Esparta. El escriba portuario necesita entender cómo se "
-        "reparte, se repite y se combina la carga antes de que cada barco zarpe."
+        "Te damos la bienvenida al Puerto de la Polis. Aquí llegan y zarpan los barcos que "
+        "cargan ánforas de aceite, sacos de trigo, rollos de tela y cerámica hacia Atenas, "
+        "Corinto, Delos, Mileto, Rodas y Gitio, el puerto de Esparta. El escriba portuario "
+        "necesita entender cómo se reparte, se repite y se combina la carga antes de que "
+        "cada barco zarpe."
     ),
     "scene_text": (
         "El puerto tiene seis muelles. En cada uno descubrirás una idea distinta sobre cómo "
@@ -1474,9 +1478,9 @@ _N4_HUB_CONTENT = {
                 "id": "ICE1",
                 "kind": "multi_select",
                 "prompt": (
-                    "Un mercader tiene 12 naranjas y quiere repartirlas en partes iguales. "
-                    "Selecciona con cuántas personas puede repartirlas sin que sobre ninguna: "
-                    "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12."
+                    "Un mercader tiene 12 ánforas de aceite y quiere repartirlas en partes "
+                    "iguales. Selecciona entre cuántas personas puede repartirlas sin que "
+                    "sobre ninguna."
                 ),
                 "image_slot": True,
                 "image": "/leccion/04-prealg-n4-puerto/c00-ice1-naranjas-reparto-v4.webp",
@@ -1494,16 +1498,16 @@ _N4_HUB_CONTENT = {
                 "id": "ICE2",
                 "kind": "single_select",
                 "story": (
-                    "En el muelle hay cinco postes clavados con tablillas de ruta: 2, 3, 5, 7 y 11 "
-                    "escalas. El escriba intenta repartir cada poste en tramos iguales con una cuerda "
-                    "y, salvo cortar en 1 tramo o en tantos tramos como escalas tiene, ninguno se deja "
-                    "partir parejo."
+                    "En el muelle hay cinco pilas de ánforas: una de 2, una de 3, una de 5, una "
+                    "de 7 y una de 11. El escriba intenta separar cada pila en grupos iguales, "
+                    "sin que sobre ninguna ánfora. Con ninguna lo logra, salvo dejando la pila "
+                    "entera o separando las ánforas de una en una."
                 ),
                 "image_slot": True,
                 "image": "/leccion/04-prealg-n4-puerto/c00-ice2-postes-primos-v4.webp",
                 "support_objects": [
-                    "5 postes de madera con tablillas numeradas 2, 3, 5, 7, 11",
-                    "una cuerda de medir intentando marcar tramos iguales en cada poste",
+                    "5 pilas de ánforas: de 2, 3, 5, 7 y 11 ánforas",
+                    "el escriba intentando separar cada pila en grupos iguales",
                 ],
                 "prompt": "¿Qué tienen en común los números 2, 3, 5, 7 y 11?",
                 "options": [
@@ -1527,7 +1531,8 @@ _N4_HUB_CONTENT = {
                 "kind": "numeric",
                 "prompt": (
                     "Cada carreta nueva que llega al puerto trae 4 rollos de tela más que la anterior: "
-                    "4, 8, 12, 16, 20... Siguiendo el patrón, ¿cuántos rollos de tela trae la 6ª carreta?"
+                    "4, 8, 12, 16, 20… Siguiendo el patrón, ¿cuántos rollos de tela trae la sexta "
+                    "carreta?"
                 ),
                 "image_slot": True,
                 "image": "/leccion/04-prealg-n4-puerto/c00-ice3-carretas-tela-v4.webp",
@@ -1541,12 +1546,18 @@ _N4_HUB_CONTENT = {
         "puerto. Ahora visita los seis muelles para dominarlas una por una."
     ),
     "gating": {"rule": "all_cards_opened", "cards_required": 6},
+    "gating_label": "Muelles del puerto",
+    "card_closed_hint": "Toca el muelle para ver su ruta.",
+    "finish_label": "Zarpar hacia Corinto",
     "cards": _N4_CARDS,
     "feedback": {
         "correct": "¡Correcto!",
         "default": "Revisa la respuesta con calma antes de continuar.",
         "fb_hub_ice1_missing": "Te falta al menos una cantidad: verifica que 12 se reparta exacto entre ese número de personas.",
-        "fb_hub_ice2_b": "2 es primo y es par; 'impar' no es el criterio correcto — cuenta los divisores.",
+        "fb_hub_ice2_b": (
+            "El 2 es par, así que «son todos impares» no es lo que comparten. "
+            "→ Cuenta los divisores de cada uno."
+        ),
         "fb_hub_ice2_c": "La suma total no tiene relación; cuenta los divisores de cada número por separado.",
     },
     "validation_status": "F4_C01_pilot",
@@ -2550,11 +2561,25 @@ def explored_optional_branch(state_of) -> bool:
     )
 
 
+def _summary_interaction_ids(node_id: str) -> set[str]:
+    """Las interacciones que cuentan en el cierre diagnóstico (B13): práctica, cierre y
+    post-diagnóstico. El mini-diagnóstico de entrada («No hay nota») y el puente quedan
+    fuera: un fallo antes de la enseñanza no es un concepto por repasar."""
+    content = _LESSONS[node_id].get("content") or {}
+    items = list(content.get("practice") or [])
+    items += (content.get("post_diagnostic") or {}).get("items") or []
+    closing = content.get("closing_item")
+    if closing:
+        items.append(closing)
+    return {f"{node_id}-{item['id']}" for item in items}
+
+
 def path_summary(state_of, responses_of) -> dict:
     """Cierre diagnóstico (B13): progreso y misconceptions del nivel 1, y hasta 4 nodos
     de repaso en orden de ruta. No afecta ELO. `responses_of(node_id)` devuelve todas las
-    respuestas del nodo, en orden (spec 003 L4): un error corregido después sigue contando
-    como algo para repasar."""
+    respuestas del nodo, en orden (spec 003 L4). Solo cuentan la práctica, el cierre y el
+    post-diagnóstico (`_summary_interaction_ids`); ahí, un error corregido después sigue
+    contando como algo para repasar."""
     explored = explored_optional_branch(state_of)
     applicable = [
         n
@@ -2566,7 +2591,10 @@ def path_summary(state_of, responses_of) -> dict:
     for node_id in applicable:
         if state_of(node_id) == "completed":
             completed_nodes += 1
+        counted = _summary_interaction_ids(node_id)
         for resp in responses_of(node_id):
+            if resp.get("interaction_id") not in counted:
+                continue
             tag = resp.get("misconception_tag")
             if tag and tag not in misconceptions:
                 misconceptions.append(tag)
@@ -2631,6 +2659,11 @@ def get_lesson(node_id: str) -> dict | None:
     return deepcopy(lesson) if lesson else None
 
 
+# Un entero escrito con punto de miles: «1.700», «12.000», «−3.500». Sin cero inicial
+# («0.500» no es una forma de escribir 500).
+_THOUSANDS_RE = re.compile(r"-?[1-9]\d{0,2}(\.\d{3})+")
+
+
 def evaluate_interaction(node_id: str, interaction_id: str, selected_option: str) -> dict | None:
     """Evalúa una selección cerrada sin aceptar ni conservar texto libre."""
     rule = _INTERACTION_RULES.get(interaction_id)
@@ -2642,11 +2675,25 @@ def evaluate_interaction(node_id: str, interaction_id: str, selected_option: str
         graded = graph.grade(rule, selected_option)
         return None if graded is None else {"interaction_id": interaction_id, **graded}
     if input_kind == "numeric":
-        raw_option = selected_option.strip().replace(" ", "").replace(".", ",").replace("−", "-")
+        expected = str(rule["expected"]).replace(".", ",").replace("−", "-")
+        compact = selected_option.strip().replace(" ", "").replace("−", "-")
+        # Punto de miles («1.700», «12.000»): solo cuando la entrada encaja exacto con
+        # el patrón de miles Y su valor como miles es el esperado. Cualquier otra
+        # entrada sigue como siempre: el punto vale como coma decimal («1.5» es 1,5).
+        if _THOUSANDS_RE.fullmatch(compact):
+            as_thousands = str(int(compact.replace(".", "")))
+            if as_thousands == expected:
+                return {
+                    "interaction_id": interaction_id,
+                    "selected_option": as_thousands,
+                    "is_expected": True,
+                    "misconception_tag": None,
+                    "feedback_key": rule["feedback_by_result"][True],
+                }
+        raw_option = compact.replace(".", ",")
         if not re.fullmatch(r"-?\d{1,6}(,\d{1,4})?", raw_option):
             return None
         selected_option = str(int(raw_option)) if "," not in raw_option else raw_option
-        expected = str(rule["expected"]).replace(".", ",").replace("−", "-")
         is_expected = selected_option == expected
         return {
             "interaction_id": interaction_id,

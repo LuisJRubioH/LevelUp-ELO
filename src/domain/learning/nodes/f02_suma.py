@@ -29,7 +29,7 @@ CONTENT = {
     "title": "El denominador nombra la parte, no se suma",
     "intro": (
         "En la parcela partida aprendiste cuándo se puede tachar. Aquí llegan dos ramales "
-        "que riegan lo mismo y hay que anotar cuánto agua es en total. La cuenta parece "
+        "que riegan lo mismo y hay que anotar cuánta agua es en total. La cuenta parece "
         "obvia y hay una manera de hacerla que encoge el caudal."
     ),
     # --- Bloque 2 · Mini-diagnóstico -----------------------------------------
@@ -188,8 +188,8 @@ CONTENT = {
                 "Las dos fracciones cuentan trozos del MISMO reparto: los dos denominadores son x.",
                 "Sumo los trozos: 3 + 2 = 5.",
                 "El reparto no cambia por juntarlos: sigue habiendo x turnos.",
-                "Queda 5/x.",
-                "Compruebo con x = 10: 0,3 + 0,2 = 0,5, y 5/10 = 0,5 ✓.",
+                r"Queda $\dfrac{5}{x}$.",
+                r"Compruebo con x = 10: 0,3 + 0,2 = 0,5, y $\dfrac{5}{10}$ = 0,5 ✓.",
             ],
             "solution": r"$\dfrac{3}{x}+\dfrac{2}{x}=\dfrac{5}{x}$",
             "self_explanation": {
@@ -208,10 +208,13 @@ CONTENT = {
             "image_slot": False,
             "steps": [
                 "Mismo denominador: resto los numeradores. 5c − c = 4c.",
-                "El 6 se copia: queda 4c/6.",
+                r"El 6 se copia: queda $\dfrac{4c}{6}$.",
                 "No he terminado: 4 y 6 tienen un factor común, el 2.",
-                "Simplifico dividiendo arriba y abajo entre 2: 2c/3.",
-                "Compruebo con c = 3: 15/6 − 3/6 = 2, y 2 · 3/3 = 2 ✓.",
+                r"Simplifico dividiendo arriba y abajo entre 2: $\dfrac{2c}{3}$.",
+                (
+                    r"Compruebo con c = 1: $\dfrac{5}{6}-\dfrac{1}{6}=\dfrac{4}{6}=\dfrac{2}{3}$, "
+                    r"y $\dfrac{2\cdot 1}{3}=\dfrac{2}{3}$ ✓."
+                ),
             ],
             "solution": r"$\dfrac{5c}{6}-\dfrac{c}{6}=\dfrac{2c}{3}$",
         },
@@ -220,7 +223,8 @@ CONTENT = {
             "title": "El escriba que sumó abajo",
             "statement": (
                 "Vuelve el registro de la apertura: dos quintos del caudal y un quinto más. "
-                "El escriba anotó tres décimos, y con las letras haría lo mismo: 3/x + 2/x = 5/2x."
+                "El escriba anotó tres décimos, y con las letras haría lo mismo: "
+                r"$\dfrac{3}{x}+\dfrac{2}{x}=\dfrac{5}{2x}$."
             ),
             "latex": r"\dfrac{2}{5}+\dfrac{1}{5}",
             "trap": True,
@@ -256,8 +260,9 @@ CONTENT = {
                 "Regla para no volver a caer: antes de sumar, mira si los denominadores ya son iguales; si lo son, no los toques.",
             ],
             "solution": (
-                "2/5 + 1/5 = 3/5, y 3/x + 2/x = 5/x. El número de abajo se copia: no es un "
-                "sumando, es el nombre del trozo."
+                r"$\dfrac{2}{5}+\dfrac{1}{5}=\dfrac{3}{5}$, y "
+                r"$\dfrac{3}{x}+\dfrac{2}{x}=\dfrac{5}{x}$. El número de abajo se copia: no es "
+                "un sumando, es el nombre del trozo."
             ),
         },
     ],
@@ -318,7 +323,7 @@ CONTENT = {
             {
                 "label": "Método 2 · Buscar el mínimo común múltiplo",
                 "steps": [
-                    r"\mathrm{mcm}(4,6)=12",
+                    r"\mathrm{mcm}(4;\ 6)=12",
                     r"\dfrac{3}{12}+\dfrac{2}{12}",
                     r"\dfrac{5}{12}",
                 ],
@@ -356,7 +361,7 @@ CONTENT = {
             },
             "misconception_by_option": {
                 "trap": "suma_numeradores_y_denominadores",
-                "sq": "suma_numeradores_y_denominadores",
+                "sq": "multiplica_los_denominadores",
                 "twelve": "multiplica_en_vez_de_sumar",
             },
             "hints": {
@@ -376,7 +381,7 @@ CONTENT = {
             "answer": "7/12",
             "hints": {
                 "n1": "Los trozos no son del mismo tamaño: hace falta un reparto común.",
-                "n2": "Con doceavos: 4/12 y 3/12.",
+                "n2": r"Con doceavos: $\dfrac{4}{12}$ y $\dfrac{3}{12}$.",
                 "n3": "4 + 3 = 7, y el denominador es 12.",
             },
         },
@@ -409,7 +414,7 @@ CONTENT = {
             },
             "hints": {
                 "n1": "Mismo denominador: resta arriba y copia abajo.",
-                "n2": "Queda 4a/8.",
+                "n2": r"Queda $\dfrac{4a}{8}$.",
                 "n3": "4 y 8 se dividen los dos entre 4.",
             },
         },
@@ -444,7 +449,7 @@ CONTENT = {
             "hints": {
                 "n1": "Medio caudal ya es más que dos séptimos.",
                 "n2": "Los trozos no son del mismo tamaño.",
-                "n3": "Con décimos: 5/10 y 2/10.",
+                "n3": r"Con décimos: $\dfrac{5}{10}$ y $\dfrac{2}{10}$.",
             },
         },
         {
@@ -479,7 +484,7 @@ CONTENT = {
             },
             "hints": {
                 "n1": "Juntar agua no puede dar menos agua.",
-                "n2": "2/5 son 0,4 y 3/10 son 0,3.",
+                "n2": r"$\dfrac{2}{5}$ son 0,4 y $\dfrac{3}{10}$ son 0,3.",
                 "n3": "El denominador nombra el trozo; no se suma.",
             },
         },
@@ -488,7 +493,8 @@ CONTENT = {
             "kind": "multi_select",
             "tipo": "estandar",
             "prompt": (
-                "Selecciona TODAS las sumas que se pueden hacer sin cambiar ningún denominador."
+                "Selecciona TODAS las sumas o restas que se pueden hacer sin cambiar ningún "
+                "denominador."
             ),
             "valid_options": ["a", "b", "c", "d"],
             "options": [
@@ -527,10 +533,10 @@ CONTENT = {
             "tipo": "transferencia",
             "prompt": (
                 "Dos acequias riegan la misma tabla: una toma 5c partes de un caudal "
-                "repartido en 12 y la otra, 3c partes. Con c = 3, ¿cuántas partes de 12 "
+                "repartido en 30 y la otra, 3c partes. Con c = 3, ¿cuántas partes de 30 "
                 "toman entre las dos?"
             ),
-            "expr": r"\dfrac{5c}{12}+\dfrac{3c}{12}=\dfrac{8c}{12},\quad c=3",
+            "expr": r"\dfrac{5c}{30}+\dfrac{3c}{30},\quad c=3",
             "answer": "24",
             "hints": {
                 "n1": "Mismo denominador: suma los numeradores.",
@@ -599,7 +605,7 @@ CONTENT = {
         ),
     },
     "abstraction_question": {
-        "prompt": "¿Qué comparten los tres registros de riego trabajados en este nodo?",
+        "prompt": "¿Qué comparten los tres registros de riego trabajados en esta lección?",
         "thumbnails": [
             r"\dfrac{3}{x}+\dfrac{2}{x}",
             r"\dfrac{5c}{6}-\dfrac{c}{6}",
@@ -632,19 +638,23 @@ CONTENT = {
         "id": "CIERRE",
         "statement": (
             "Turno de cierre del canal madre. La acequia del norte toma 7n partes de un "
-            "caudal repartido en 15 y la del este toma 3n partes del mismo reparto. Hoy "
-            "n vale 3. ¿Cuántas partes de 15 salen del canal madre en total?"
+            "caudal repartido en 40 y la del este toma 3n partes del mismo reparto. Hoy "
+            "n vale 3. ¿Cuántas partes de 40 salen del canal madre en total?"
         ),
         "polya": {
             "comprender": "Las dos acequias cuentan trozos del mismo reparto: los denominadores ya son iguales.",
-            "planear": "Sumo los numeradores y copio el 15. Después sustituyo n = 3.",
-            "ejecutar": "7n + 3n = 10n, así que son 10n/15. Con n = 3: 30 partes de 15.",
-            "comprobar": "30 partes de 15 son dos caudales enteros, y en efecto 7·3 + 3·3 = 30 ✓. Si hubiera sumado abajo, el 15 se habría vuelto 30 y el agua se habría reducido a la mitad.",
+            "planear": "Sumo los numeradores y copio el 40. Después sustituyo n = 3.",
+            "ejecutar": r"7n + 3n = 10n, así que son $\dfrac{10n}{40}$. Con n = 3: 30 partes de 40.",
+            "comprobar": (
+                "30 partes de 40 son tres cuartos del caudal, y en efecto 7 · 3 + 3 · 3 = 30 ✓. "
+                "Si hubiera sumado abajo, el 40 se habría vuelto 80 y el agua se habría "
+                "reducido a la mitad."
+            ),
         },
-        "prompt": "¿Cuántas partes de 15 salen en total?",
+        "prompt": "¿Cuántas partes de 40 salen en total?",
         "answer": "30",
         "hints": {
-            "n1": "Los dos denominadores son 15: no se tocan.",
+            "n1": "Los dos denominadores son 40: no se tocan.",
             "n2": "7n + 3n = 10n.",
             "n3": "Con n = 3: 10 · 3 = …",
         },
@@ -728,8 +738,8 @@ CONTENT = {
         ),
         "fb_f02_e1_mult": "4 y 3 se suman, no se multiplican. → La operación era una suma.",
         "fb_f02_e3_half": (
-            "Vas bien: 4a/8 es correcto pero no está terminado. → Arriba y abajo se dividen "
-            "entre 4."
+            r"Vas bien: $\dfrac{4a}{8}$ es correcto pero no está terminado. → Arriba y abajo "
+            "se dividen entre 4."
         ),
         "fb_f02_e3_zero": (
             "Los denominadores no se restan. → El 8 se copia; un denominador 0 no existiría."
@@ -741,13 +751,15 @@ CONTENT = {
         ),
         "fb_f02_e4_op": "Sí era una suma. → Lo que falta es el denominador común.",
         "fb_f02_e4_none": (
-            "Medio caudal es 0,5 y dos séptimos son 0,29. → Sumar agua no puede dar menos agua."
+            "Medio caudal es 0,5 y dos séptimos son menos de 0,3. → Sumar agua no puede dar "
+            "menos agua."
         ),
         "fb_f02_e5_trap": (
             "Arriba con arriba está bien; abajo con abajo, no. → El de abajo nombra el trozo."
         ),
         "fb_f02_e5_same": (
-            "Justo cuando son iguales es cuando NO se suman: se copian. → 2/5 + 1/5 = 3/5."
+            r"Justo cuando son iguales es cuando NO se suman: se copian. → "
+            r"$\dfrac{2}{5}+\dfrac{1}{5}=\dfrac{3}{5}$."
         ),
         "fb_f02_e5_never": (
             "Te pasaste al otro extremo: los numeradores sí se suman. → Lo que no se suma "

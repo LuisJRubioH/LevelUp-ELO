@@ -136,7 +136,7 @@ CONTENT = {
             {
                 "label": "Registro 1 · Solo un valor",
                 "context": r"$x+7=19$ con $x=10$, $x=12$ y $x=20$",
-                "fraction": r"17\neq 19,\quad 19=19,\quad 27\neq 19",
+                "fraction": r"17\neq 19;\quad 19=19;\quad 27\neq 19",
                 "division": r"\text{solo }x=12\text{ la hace cierta}",
                 "note": (
                     "De los tres valores, uno solo cuadra con la cuerda del total. La igualdad "
@@ -146,7 +146,7 @@ CONTENT = {
             {
                 "label": "Registro 2 · Cualquier valor",
                 "context": r"$2(x+3)=2x+6$ con $x=0$, $x=5$ y $x=-2$",
-                "fraction": r"6=6,\quad 16=16,\quad 2=2",
+                "fraction": r"6=6;\quad 16=16;\quad 2=2",
                 "division": r"\text{todos la hacen cierta}",
                 "note": (
                     "Pongas lo que pongas, los dos lados dan lo mismo. Y no es casualidad: "
@@ -169,10 +169,10 @@ CONTENT = {
     "definition": (
         "Una IGUALDAD tiene dos lados, llamados miembros, separados por el signo =. Si es "
         "cierta para cualquier valor de la letra, es una IDENTIDAD: no pregunta nada, solo "
-        "dice que dos escrituras valen lo mismo. Si es cierta solo para algunos valores, es "
+        "dice que dos escrituras valen lo mismo. Si no es cierta para todos los valores, es "
         "una ECUACIÓN: la letra es la INCÓGNITA y los valores que la hacen cierta son sus "
-        "SOLUCIONES. Para saber si un número es solución se sustituye en los dos miembros y "
-        "se comparan los resultados."
+        "SOLUCIONES. Una ecuación puede tener una solución, varias o ninguna. Para saber si "
+        "un número es solución se sustituye en los dos miembros y se comparan los resultados."
     ),
     "definition_symbols": [
         {
@@ -348,15 +348,15 @@ CONTENT = {
     "method_comparison": {
         "title": "Dos maneras de decidir si una igualdad es identidad",
         "intro": (
-            r"$x^{2}=x$. Las dos maneras empiezan igual; solo una evita llegar a una "
+            r"$x^{2}=x$. Las dos maneras parecen razonables; solo una evita llegar a una "
             "conclusión falsa."
         ),
         "methods": [
             {
                 "label": "Método 1 · Probar algunos valores",
                 "steps": [
-                    r"x=0:\ 0=0\ \checkmark",
-                    r"x=1:\ 1=1\ \checkmark",
+                    r"x=0\qquad 0=0\ \checkmark",
+                    r"x=1\qquad 1=1\ \checkmark",
                     r"\text{«parece identidad»}",
                 ],
                 "note": (
@@ -368,7 +368,7 @@ CONTENT = {
                 "label": "Método 2 · Comparar las expresiones",
                 "steps": [
                     r"x^{2}\ \text{y}\ x\ \text{no son la misma expresión}",
-                    r"x=2:\ 4\neq 2",
+                    r"x=2\qquad 4\neq 2",
                     r"\text{es una ecuación: soluciones }0\text{ y }1",
                 ],
                 "note": "Reducir cada miembro decide para todos los valores a la vez.",

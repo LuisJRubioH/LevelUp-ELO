@@ -83,7 +83,7 @@ CONTENT = {
             "tres dedos y uno más. El aprendiz calculó la arcilla sumando el bloque de tres "
             "con el bloque de uno. Veintisiete más uno: veintiocho.»\n\n"
             "«El bloque de arista cuatro se lleva sesenta y cuatro. Faltaron treinta y seis "
-            "dedos de arcilla, y el bloque salió hueco por dentro.»"
+            "dedos cúbicos de arcilla, y el bloque salió con tres caras mordidas.»"
         ),
         "question": (
             "Al pasar de un cubo de arista 3 a uno de arista 4, ¿dónde se metió toda esa "
@@ -98,7 +98,7 @@ CONTENT = {
                 {"id": "nada", "text": "En ningún sitio: 27 + 1 debería bastar"},
             ],
             "response": (
-                "Guarda tu respuesta. Al final del nodo vas a poder decir cuántas capas hay, "
+                "Guarda tu respuesta. Al final de la lección vas a poder decir cuántas capas hay, "
                 "cuánto mide cada una y por qué dos de ellas van repetidas tres veces."
             ),
         },
@@ -171,7 +171,7 @@ CONTENT = {
             "means": "el cubito de la esquina",
         },
         {
-            "symbol": r"1,3,3,1",
+            "symbol": r"1;\ 3;\ 3;\ 1",
             "reads": "uno, tres, tres, uno",
             "means": "los coeficientes: en el cuadrado eran 1, 2, 1",
         },
@@ -322,7 +322,7 @@ CONTENT = {
                 "label": "Método 1 · El molde de memoria",
                 "steps": [
                     r"(x+1)^{3}",
-                    r"1,3,3,1\ \text{sobre}\ x^{3},x^{2},x,1",
+                    r"1;\ 3;\ 3;\ 1\ \text{sobre}\ x^{3};\ x^{2};\ x;\ 1",
                     r"x^{3}+3x^{2}+3x+1",
                 ],
                 "note": "Rapidísimo, pero si se olvida un 3 no hay nada que avise.",
@@ -341,7 +341,7 @@ CONTENT = {
         "insight": (
             "El segundo. El molde de memoria da el resultado, pero los coeficientes 1, 3, 3, 1 "
             "quedan como un conjuro. Multiplicando el cuadrado por el binomio se ve que el 3 "
-            "es una suma: x² viene una vez de x²·x y dos veces de 2x·x. El coeficiente no es "
+            "es una suma: x² viene una vez de x²·1 y dos veces de 2x·x. El coeficiente no es "
             "una regla, es una cuenta de cuántas maneras sale la misma capa."
         ),
     },
@@ -390,9 +390,35 @@ CONTENT = {
             "tipo": "estandar",
             "prompt": (
                 r"Desarrolla $(y+2)^{3}$. Usa $\wedge$ para el exponente, así: "
-                "y^3+6y^2+12y+8. No dejes espacios."
+                "2x^3-x^2+5x+4. Escribe los términos de mayor a menor exponente y no dejes "
+                "espacios."
             ),
             "answer": "y^3+6y^2+12y+8",
+            "accepted": [
+                "y^3+6y^2+8+12y",
+                "y^3+12y+6y^2+8",
+                "y^3+12y+8+6y^2",
+                "y^3+8+6y^2+12y",
+                "y^3+8+12y+6y^2",
+                "6y^2+y^3+12y+8",
+                "6y^2+y^3+8+12y",
+                "6y^2+12y+y^3+8",
+                "6y^2+12y+8+y^3",
+                "6y^2+8+y^3+12y",
+                "6y^2+8+12y+y^3",
+                "12y+y^3+6y^2+8",
+                "12y+y^3+8+6y^2",
+                "12y+6y^2+y^3+8",
+                "12y+6y^2+8+y^3",
+                "12y+8+y^3+6y^2",
+                "12y+8+6y^2+y^3",
+                "8+y^3+6y^2+12y",
+                "8+y^3+12y+6y^2",
+                "8+6y^2+y^3+12y",
+                "8+6y^2+12y+y^3",
+                "8+12y+y^3+6y^2",
+                "8+12y+6y^2+y^3",
+            ],
             "hints": {
                 "n1": "Cubo del primero: y³.",
                 "n2": "Las capas de en medio: 3·y²·2 y 3·y·2².",
@@ -487,7 +513,7 @@ CONTENT = {
             "misconception_by_option": {
                 "true": "binomio_cubo_falta_terminos",
                 "true_one": "binomio_cubo_falta_terminos",
-                "false_never": "reparte_la_potencia_sobre_la_suma",
+                "false_never": "no_reparte_la_potencia_sobre_el_producto",
             },
             "hints": {
                 "n1": "Prueba con (3 + 1)³ frente a 3³ + 1³.",
@@ -514,7 +540,7 @@ CONTENT = {
             "trap_options": ["prod", "sq"],
             "feedback_by_option": {"sum": "correct", "dif": "correct"},
             "misconception_by_option": {
-                "prod": "reparte_la_potencia_sobre_la_suma",
+                "prod": "no_reparte_la_potencia_sobre_el_producto",
                 "sq": "usa_los_coeficientes_del_cuadrado_en_el_cubo",
             },
             "hints": {
@@ -566,7 +592,11 @@ CONTENT = {
                 "symbol": r"(a+b)^{4}",
                 "latex": r"a^{4}+4a^{3}b+6a^{2}b^{2}+4ab^{3}+b^{4}",
                 "closed": "yes",
-                "note": "5 términos, 1, 4, 6, 4, 1. El patrón sigue tan arriba como quieras.",
+                "note": (
+                    "5 términos; coeficientes 1, 4, 6, 4, 1. El patrón sigue tan arriba como "
+                    "quieras: en Bagdad, hacia el año 1000, al-Karají ya lo escribía como un "
+                    "triángulo."
+                ),
             },
             {
                 "name": "Un producto, no una suma",
@@ -623,7 +653,7 @@ CONTENT = {
             "ejecutar": "2 + 2 = 4, y 4³ = 64.",
             "comprobar": "Por el molde, x³ + 6x² + 12x + 8 con x = 2 da 8 + 24 + 24 + 8 = 64 ✓.",
         },
-        "prompt": "¿Cuántos dedos de arcilla lleva el bloque?",
+        "prompt": "¿Cuántos dedos cúbicos de arcilla lleva el bloque?",
         "answer": "64",
         "hints": {
             "n1": "Primero calcula la arista con x = 2.",
@@ -692,7 +722,7 @@ CONTENT = {
             "coeficientes 1, 3, 3, 1."
         ),
         "fb_p03_e1_split": (
-            "Ese es el error del nodo, y aquí cuesta el doble que en el cuadrado: faltan DOS "
+            "Ese es el error de esta lección, y aquí cuesta el doble que en el cuadrado: faltan DOS "
             "capas. Con a = 3 y b = 1 tu respuesta da 28 y el bloque lleva 64."
         ),
         "fb_p03_e1_square": (

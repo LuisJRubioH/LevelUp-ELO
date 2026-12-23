@@ -108,7 +108,7 @@ CONTENT = {
                 {"id": "c", "text": "La diagonal no es un número de verdad"},
             ],
             "response": (
-                "Veámoslo. Guarda esa respuesta: al final del nodo vas a saber que se "
+                "Veámoslo. Guarda esa respuesta: al final de la lección vas a saber que se "
                 "puede DEMOSTRAR cuál de las tres es la correcta, no solo sospecharlo."
             ),
         },
@@ -152,9 +152,9 @@ CONTENT = {
         ),
     },
     "definition_title": "Los números irracionales",
-    "definition_katex": r"\mathbb{I}=\mathbb{R}\setminus\mathbb{Q}=\left\{x\ :\ x\neq\dfrac{a}{b}\ \text{con}\ a,b\in\mathbb{Z}\right\}",
+    "definition_katex": r"\mathbb{I}=\mathbb{R}\setminus\mathbb{Q}=\left\{x\in\mathbb{R}\ :\ x\neq\dfrac{a}{b}\ \text{para todo}\ a,b\in\mathbb{Z},\ b\neq0\right\}",
     "definition": (
-        "La frase del nodo: irracional no significa «raro» ni «muy largo». Significa una "
+        "La frase de la lección: irracional no significa «raro» ni «muy largo». Significa una "
         "sola cosa: que no se puede escribir como fracción de enteros."
     ),
     "definition_symbols": [
@@ -227,7 +227,10 @@ CONTENT = {
             "latex": r"\sqrt{2}",
             "image_slot": False,
             "steps": [
-                "La diagonal d cumple d × d = 2, porque el cuadrado de lado 1 tiene esa relación.",
+                (
+                    "La diagonal d cumple d × d = 2: el cuadrado construido sobre la diagonal "
+                    "tiene el doble de área que la baldosa (1 + 1 = 2)."
+                ),
                 "Supongamos que SÍ existe: d = a/b, ya simplificada al máximo (sin factores comunes).",
                 "Entonces a × a = 2 × (b × b), así que a×a es par, y por tanto a también es par.",
                 "Si a es par, a = 2k, y al sustituir sale que b×b también es par: b es par.",
@@ -240,16 +243,16 @@ CONTENT = {
             "title": "El decimal largo que se clasificó mal",
             "statement": (
                 "Un discípulo entregó esta clasificación. Está mal: «0,333… es irracional, "
-                "porque tiene infinitas cifras y nunca termina. Y 3,14 es racional, porque "
-                "es corto y termina»."
+                "porque tiene infinitas cifras y nunca termina. Y π es racional, porque "
+                "π = 3,14, que es corto y termina»."
             ),
-            "latex": r"0{,}\overline{3}\in\mathbb{I}\ \ \text{y}\ \ 3{,}14=\pi",
+            "latex": r"0{,}\overline{3}\in\mathbb{I}\ \ \text{y}\ \ \pi=3{,}14\in\mathbb{Q}",
             "trap": True,
             "image_slot": True,
             "image": "/leccion/01-prealg-n1-agora/b07-trampa-largo.webp",
             # Deslizador de confianza ANTES de revelar (hipercorrección, Metcalfe 2017).
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
-            "error_latex": r"\text{criterio usado}:\ \underline{\text{¿termina?}}",
+            "error_latex": r"\text{criterio usado:}\ \underline{\text{¿termina?}}",
             "error_note": (
                 "Aquí se cayó, y las dos veces por lo mismo: usó el largo del decimal como "
                 "criterio. El largo no decide nada; el PATRÓN sí."
@@ -263,7 +266,7 @@ CONTENT = {
                         "right": "0,333… se repite, luego es 1/3: racional",
                     },
                     {
-                        "wrong": "3,14 termina, luego es π y es racional",
+                        "wrong": "π = 3,14, que termina, luego π es racional",
                         "right": "3,14 sí es racional (= 157/50), pero NO es π: π es irracional",
                     },
                 ],
@@ -281,7 +284,7 @@ CONTENT = {
                 "El criterio es el patrón, no la longitud. Termina o se repite → racional. "
                 "Infinito SIN repetirse → irracional. Y ojo con el segundo error: 3,14 es "
                 "una aproximación de π, no π. Escribir π = 3,14 es el mismo pecado que "
-                "escribir 25/7 = 3,57142 en el nodo anterior."
+                "escribir 25/7 = 3,57142 en la lección anterior."
             ),
         },
     ],
@@ -309,7 +312,7 @@ CONTENT = {
                 "missing": "middle",
                 "statement": (
                     "De esta lista, cuenta los irracionales: "
-                    "0,5 · √9 · √2 · 2/7 · π · 1,101101110…"
+                    "0,5; √9; √2; 2/7; π; 1,10110111011110…"
                 ),
                 "given_steps": [
                     r"\sqrt{9}=3\ \Rightarrow\ \text{racional}",
@@ -353,7 +356,7 @@ CONTENT = {
         ],
         "question": (
             r"¿Cuál conviene aquí y por qué? Y la de verdad: ¿qué pasa si aplicas el "
-            r"método 1 a $\sqrt{2}$ con una calculadora de 8 cifras?"
+            r"método 1 a $\sqrt{2}$ con una calculadora de 9 cifras?"
         ),
         "insight": (
             "El método 1 falla justo donde importa: la calculadora muestra 1,41421356 y "
@@ -368,11 +371,8 @@ CONTENT = {
             "id": "E1",
             "kind": "numeric",
             "tipo": "estandar",
-            "prompt": (
-                "De esta lista, ¿cuántos son IRRACIONALES? "
-                "√4 · √3 · 0,75 · π · 1/6 · 2,010010001…"
-            ),
-            "expr": r"\sqrt{4},\ \sqrt{3},\ 0{,}75,\ \pi,\ \tfrac{1}{6},\ 2{,}010010001\ldots",
+            "prompt": "De esta lista, ¿cuántos son IRRACIONALES? √4; √3; 0,75; π; 1/6; 2,010010001…",
+            "expr": r"\sqrt{4};\ \sqrt{3};\ 0{,}75;\ \pi;\ \tfrac{1}{6};\ 2{,}010010001\ldots",
             "answer": "3",
             "hints": {
                 "n1": "Empieza por descartar: ¿cuáles vienen claramente de una fracción?",
@@ -507,7 +507,7 @@ CONTENT = {
             "options": [
                 {
                     "id": "construct",
-                    "text": "Trazar la diagonal de un cuadrado de lado 1: eso da √2 exacto, sin regla",
+                    "text": "Trazar la diagonal de un cuadrado de lado 1: eso da √2 exacto, sin medirlo",
                 },
                 {"id": "measure", "text": "Marcar 1,41 palmos: es exactamente √2"},
                 {"id": "impossible", "text": "Nada: √2 no existe como longitud"},
@@ -611,8 +611,8 @@ CONTENT = {
         ),
     },
     "abstraction_question": {
-        "prompt": "¿Qué tienen en común los números irracionales que viste en este nodo?",
-        "thumbnails": [r"\sqrt{2}", r"\pi", r"1{,}101101110\ldots"],
+        "prompt": "¿Qué tienen en común los números irracionales que viste en esta lección?",
+        "thumbnails": [r"\sqrt{2}", r"\pi", r"1{,}10110111011110\ldots"],
         "options": [
             {
                 "id": "no_fraction",
@@ -631,7 +631,7 @@ CONTENT = {
     "closing_item": {
         "id": "CIERRE",
         "statement": (
-            "El alfarero tiene seis medidas anotadas: √16 · 0,4 · √5 · 22/7 · π · "
+            "El alfarero tiene seis medidas anotadas: √16; 0,4; √5; 22/7; π; "
             "3,0300300030… ¿Cuántas de las seis son racionales?"
         ),
         "polya": {
@@ -704,7 +704,7 @@ CONTENT = {
                 "id": "PD3",
                 "kind": "numeric",
                 "tipo": "diagnostico",
-                "prompt": "De esta lista, ¿cuántos son irracionales? √2 · 1/4 · π · 0,5",
+                "prompt": "De esta lista, ¿cuántos son irracionales? √2; 1/4; π; 0,5",
                 "answer": "2",
             },
         ],
@@ -743,7 +743,7 @@ CONTENT = {
             "anotó, no en el procedimiento. → Mira qué tan exacto puede ser medir con una cuerda."
         ),
         "fb_b07_e4_none": (
-            "Compruébalo: si π fuera 3,1428, sería 31428/10000, una fracción. Y se puede "
+            "Compruébalo: si π fuera 3,1428, sería 31 428/10 000, una fracción. Y se puede "
             "demostrar que π no es fracción. → Di qué tiene de malo esa igualdad."
         ),
         "fb_b07_e5_trap": (
@@ -778,7 +778,7 @@ CONTENT = {
     "closing": (
         "Irracional no es «raro»: es «sin fracción». Los racionales y los irracionales "
         "juntos, y solo juntos, llenan la recta sin dejar un hueco. Eso es lo que armas "
-        "en el siguiente nodo."
+        "en la siguiente lección."
     ),
     "validation_status": "F1_B07_11bloques",
 }

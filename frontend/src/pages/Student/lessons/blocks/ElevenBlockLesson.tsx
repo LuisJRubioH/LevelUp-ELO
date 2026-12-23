@@ -161,7 +161,7 @@ export function ElevenBlockLesson({
           <button className="lesson-back" onClick={onBack}>{t("prealgebra.backToMap")}</button>
         </header>
         <div className="lesson-shell">
-          <p>Este nodo se está reconstruyendo. Reinicia el backend para cargar el contenido nuevo.</p>
+          <p>Esta lección se está reconstruyendo. Reinicia el backend para cargar el contenido nuevo.</p>
         </div>
       </article>
     );
@@ -400,7 +400,7 @@ export function ElevenBlockLesson({
           >
             {lesson.state === "completed"
               ? t("prealgebra.backToMap")
-              : (content.finish_label ?? "Terminar el nodo")}
+              : (content.finish_label ?? "Terminar la lección")}
           </Button>
           {finishRefused && (
             <p className="blk-finish-refused" role="alert">

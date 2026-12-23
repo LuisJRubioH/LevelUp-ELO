@@ -93,7 +93,7 @@ CONTENT = {
             "9 puestos abiertos, 4 fuentes, 7 palomas en el tejado.\n\n"
             "Llega al último puesto de la fila. El comerciante se fue de viaje y no "
             "queda nada: ni una jarra, ni un saco, ni un banco. KatIA levanta el "
-            "cincel sobre la tablilla y se queda quieta, sin saber qué grabar."
+            "punzón sobre la tablilla y se queda quieta, sin saber qué grabar."
         ),
         "question": "¿Qué debe grabar KatIA en la casilla de ese puesto?",
         "image": "/leccion/01-prealg-n1-agora/b04-naturales-v4.webp",
@@ -107,7 +107,7 @@ CONTENT = {
                 {"id": "c", "text": "Tachar el puesto del censo"},
             ],
             "response": (
-                "Veámoslo. Guarda esa respuesta: al final del nodo vas a saber por qué "
+                "Veámoslo. Guarda esa respuesta: al final de la lección vas a saber por qué "
                 "las tres se pueden defender, pero solo una deja el censo utilizable."
             ),
         },
@@ -134,7 +134,7 @@ CONTENT = {
             },
             {
                 "label": "Caso que rompe la expectativa",
-                "context": "Prestó 5 cinceles y solo tenía 3",
+                "context": "Le pidieron prestados 5 cinceles y solo tenía 3",
                 "fraction": r"3-5",
                 "division": r"3-5=\ ?",
                 "note": (
@@ -150,9 +150,9 @@ CONTENT = {
         ),
     },
     "definition_title": "Los números naturales",
-    "definition_katex": r"\mathbb{N}=\{0,1,2,3,4,\ldots\}",
+    "definition_katex": r"\mathbb{N}=\{0;\ 1;\ 2;\ 3;\ 4;\ \ldots\}",
     "definition": (
-        "La frase del nodo: contar es ponerle un número a un montón, y el montón vacío "
+        "La frase de la lección: contar es ponerle un número a un montón, y el montón vacío "
         "también tiene el suyo."
     ),
     "definition_symbols": [
@@ -194,7 +194,7 @@ CONTENT = {
             "title": "Las gradas del teatro",
             "statement": (
                 "Hay que anotar cuántas gradas tiene el teatro. KatIA cuenta 14 en el "
-                "sector de arriba y 9 en el de abajo. ¿Cuántas gradas grabo en la tablilla?"
+                "sector de arriba y 9 en el de abajo. ¿Cuántas gradas graba en la tablilla?"
             ),
             "latex": r"14+9",
             "image_slot": False,
@@ -231,15 +231,15 @@ CONTENT = {
                 "Una casilla en blanco significa «no lo revisé»; un 0 significa «lo revisé y no había nada».",
                 "El censo queda completo: 0 es un dato, el blanco es un vacío de información.",
             ],
-            "solution": r"$\text{cantidad}=0,\ \ 0\in\mathbb{N}$",
+            "solution": r"$\text{cantidad}=0;\ \ 0\in\mathbb{N}$",
         },
         {
             "eyebrow": "Trampa común",
             "title": "El censo con casillas en blanco",
             "statement": (
-                "Un escriba entregó su parte del censo así. Está mal: «Puse 0 solo donde "
-                "sobraba algo y dejé en blanco los puestos vacíos, porque el 0 no es un "
-                "número: es que no hay nada»."
+                "Un escriba entregó su parte del censo así. Está mal: «Escribí un número "
+                "solo donde había algo y dejé en blanco los puestos vacíos, porque el 0 no "
+                "es un número: es que no hay nada»."
             ),
             "latex": r"0=\text{«nada»}",
             "trap": True,
@@ -342,7 +342,7 @@ CONTENT = {
         "methods": [
             {
                 "label": "Método 1 · Contar una por una",
-                "steps": [r"1,2,3,4", r"5,6,7,8\ \ldots", r"\text{total}=24"],
+                "steps": [r"1;\ 2;\ 3;\ 4", r"5;\ 6;\ 7;\ 8;\ \ldots", r"\text{total}=24"],
                 "note": "Siempre funciona y nunca falla, pero se hace eterno.",
             },
             {
@@ -371,7 +371,7 @@ CONTENT = {
             "id": "E1",
             "kind": "numeric",
             "tipo": "estandar",
-            "prompt": "En el taller hay 17 sacos de trigo y llegan 8 más en la carreta. ¿Cuántos sacos quedan en el taller?",
+            "prompt": "En el taller hay 17 sacos de trigo y llegan 8 más en la carreta. ¿Cuántos sacos hay ahora en el taller?",
             "expr": r"17+8",
             "answer": "25",
             "hints": {
@@ -384,7 +384,7 @@ CONTENT = {
             "id": "E2",
             "kind": "numeric",
             "tipo": "estandar",
-            "prompt": "Se reparten 5 filas de bancos con 7 bancos cada una. ¿Cuántos bancos hay?",
+            "prompt": "En el teatro hay 5 filas de bancos con 7 bancos cada una. ¿Cuántos bancos hay?",
             "expr": r"5\times7",
             "answer": "35",
             "hints": {
@@ -481,7 +481,7 @@ CONTENT = {
             "hints": {
                 "n1": "Si el 0 no fuera un número, ¿cómo escribirías el resultado del censo del puesto vacío?",
                 "n2": "«Ninguno» es una respuesta a «¿cuántos hay?», y las respuestas a esa pregunta son naturales.",
-                "n3": "En este curso ℕ = {0, 1, 2, 3, …}: el 0 entra, y cuenta el montón vacío.",
+                "n3": "En este curso ℕ = {0; 1; 2; 3; …}: el 0 entra, y cuenta el montón vacío.",
             },
         },
         {
@@ -514,8 +514,8 @@ CONTENT = {
                 "compare": "cree_naturales_no_ordenados",
             },
             "hints": {
-                "n1": "Tres de los cuatro encargos ya los resolviste en este nodo.",
-                "n2": "Piensa en el discípulo que prestó 5 cinceles teniendo 3.",
+                "n1": "Tres de los cuatro encargos ya los resolviste en esta lección.",
+                "n2": "Piensa en el carpintero al que le pidieron 5 cinceles y solo tenía 3.",
                 "n3": "Deber lleva a un resultado por debajo de 0, y ahí no hay naturales.",
             },
         },
@@ -543,7 +543,7 @@ CONTENT = {
                 "neg_one": "resta_siempre_cabe",
             },
             "hints": {
-                "n1": "Haz cada resta y mira si el resultado está en {0, 1, 2, 3, …}.",
+                "n1": "Haz cada resta y mira si el resultado está en {0; 1; 2; 3; …}.",
                 "n2": "Si el número de la izquierda es menor, te vas por debajo del 0.",
                 "n3": "20 − 20 = 0, y 0 sí es natural. Las otras tres se salen.",
             },
@@ -737,12 +737,12 @@ CONTENT = {
         ),
         "fb_b04_e7_negative": (
             "Haz la resta y ubica el resultado: queda por debajo del 0, y ahí no hay "
-            "naturales. → Busca la resta cuyo resultado caiga en {0, 1, 2, 3, …}."
+            "naturales. → Busca la resta cuyo resultado caiga en {0; 1; 2; 3; …}."
         ),
     },
     "closing": (
-        "Contar alcanza para lo que hay. No alcanza para lo que se debe. En el siguiente "
-        "nodo vas a bajar del cero por primera vez."
+        "Contar alcanza para lo que hay. No alcanza para lo que se debe. En la siguiente "
+        "lección vas a bajar del cero por primera vez."
     ),
     "validation_status": "F1_B04_11bloques",
 }

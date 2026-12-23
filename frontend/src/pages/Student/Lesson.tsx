@@ -412,7 +412,7 @@ function TriggerQuestionLesson({ lesson, courseId, onBack, onFinish, finishing }
                     ? String.raw`0-3=?`
                     : key === "bread"
                       ? String.raw`1\div4=?`
-                      : String.raw`5-2=?`
+                      : String.raw`-5+2=?`
                 } />
               </div>
               <p>{t(`prealgebra.n1.b02.situations.${key}.body`)}</p>

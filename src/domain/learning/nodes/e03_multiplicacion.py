@@ -92,7 +92,7 @@ CONTENT = {
             "prompt": "Escoge lo que creas ahora. No se califica.",
             "options": [
                 {"id": "a", "text": "Más: toda multiplicación agranda"},
-                {"id": "b", "text": "Menos: media escala es la mitad"},
+                {"id": "b", "text": "Menos: a media escala el mosaico se achica"},
                 {"id": "c", "text": "Igual: multiplicar por una fracción no cambia nada"},
             ],
             "response": (
@@ -119,7 +119,7 @@ CONTENT = {
             },
             {
                 "label": "Caso que rompe la expectativa",
-                "context": "El mismo mosaico de 12, pero a media escala",
+                "context": "Las mismas 12 hileras, en una copia a media escala",
                 "fraction": r"12\times\dfrac{1}{2}",
                 "division": r"12\times\dfrac{1}{2}=6",
                 "note": "6 está por debajo de 12: el multiplicador era menor que 1.",
@@ -145,12 +145,12 @@ CONTENT = {
         {
             "symbol": r"b>1",
             "reads": "multiplicador mayor que uno",
-            "means": "el producto queda por encima de a",
+            "means": "si a es positivo, el producto queda por encima de a",
         },
         {
             "symbol": r"0<b<1",
             "reads": "multiplicador entre cero y uno",
-            "means": "el producto queda por debajo de a",
+            "means": "si a es positivo, el producto queda por debajo de a",
         },
         {
             "symbol": r"a\times 1=a",
@@ -178,7 +178,7 @@ CONTENT = {
                 "Media escala significa la mitad del ancho Y la mitad del alto: dos mitades, no una.",
                 "144 × 1/2 = 72: así queda si solo se reduce un lado.",
                 "72 × 1/2 = 36: ahora también el otro lado.",
-                "36 teselas. El aprendiz iba a pedir 288: ocho veces de más.",
+                "36 teselas. El aprendiz iba a pedir 288: ocho veces lo que hacía falta.",
                 "Multiplicar por 1/2 achicó dos veces seguidas, aunque las dos fueran multiplicaciones.",
             ],
             "solution": r"$144\times\dfrac{1}{2}\times\dfrac{1}{2}=36$",
@@ -209,8 +209,8 @@ CONTENT = {
             "eyebrow": "Trampa común",
             "title": "El aprendiz que pidió de más",
             "statement": (
-                "El aprendiz anota en la bodega: «El mosaico lleva 60 teselas. Lo quieren a "
-                "media escala, o sea multiplicado por 1/2. Multiplicar agranda, así que pido 120»."
+                "El aprendiz anota en la bodega: «La cenefa lleva 60 teselas. La quieren a la "
+                "mitad de largo, o sea multiplicada por 1/2. Multiplicar agranda, así que pido 120»."
             ),
             "latex": r"60\times\dfrac{1}{2}=120",
             "trap": True,
@@ -228,8 +228,8 @@ CONTENT = {
                         "right": "Multiplicar por un número entre 0 y 1 da un resultado menor",
                     },
                     {
-                        "wrong": "Media escala pide el doble de teselas",
-                        "right": "Media escala pide la mitad",
+                        "wrong": "La mitad de largo pide el doble de teselas",
+                        "right": "La mitad de largo pide la mitad de teselas",
                     },
                 ],
             },
@@ -313,8 +313,9 @@ CONTENT = {
         "insight": (
             "El método 1 reparte un factor sobre una suma (distributiva) y el método 2 "
             "reagrupa factores (asociativa). Las dos son propiedades de la multiplicación, "
-            "no atajos de cálculo, y se formalizan en el Nivel 3 (Asociativa y Distributiva). Con la división ninguna "
-            "de las dos vale — lo compruebas en el nodo siguiente."
+            "no atajos de cálculo, y se formalizan en el Nivel 3 (Asociativa y Distributiva). Con la "
+            "división no puedes reagrupar ni repartir el divisor así: lo compruebas en la lección "
+            "siguiente."
         ),
     },
     # --- Bloque 8 · Práctica ---------------------------------------------------
@@ -349,7 +350,7 @@ CONTENT = {
             "id": "E3",
             "kind": "numeric",
             "tipo": "estandar",
-            "prompt": "El cortador rompe 4 teselas por hilada y hay 9 hiladas. ¿Cuántas teselas perdió? (con signo)",
+            "prompt": "El cortador rompe 4 teselas por hilada y hay 9 hiladas. Anota la pérdida total con su signo.",
             "expr": r"9\times(-4)",
             "answer": "-36",
             "hints": {
@@ -366,7 +367,7 @@ CONTENT = {
             "options": [
                 {"id": "inverted", "text": "Multiplicó por 5 en vez de por 0,5; lo correcto es 10"},
                 {"id": "added", "text": "Sumó en vez de multiplicar"},
-                {"id": "decimal", "text": "Se le olvidó la coma en el resultado: es 10,0"},
+                {"id": "decimal", "text": "Solo puso mal la coma: el resultado es 1,00"},
                 {"id": "none", "text": "Ningún error, está bien"},
             ],
             "expected": "inverted",
@@ -470,7 +471,10 @@ CONTENT = {
     "closure": {
         "eyebrow": "La escalera de la multiplicación",
         "title": "¿El producto de dos elementos del conjunto vive en el conjunto?",
-        "intro": "La multiplicación no rompe ningún peldaño nuevo… salvo uno.",
+        "intro": (
+            "La multiplicación no rompe ningún peldaño de la escalera; como con la suma, solo "
+            "se le escapan los irracionales."
+        ),
         "rows": [
             {
                 "symbol": r"\mathbb{N}",
@@ -522,7 +526,7 @@ CONTENT = {
         ),
     },
     "abstraction_question": {
-        "prompt": "¿Qué comparten los tres casos trabajados en este nodo?",
+        "prompt": "¿Qué comparten los tres casos trabajados en esta lección?",
         "thumbnails": [
             r"144\times\tfrac{1}{2}\times\tfrac{1}{2}",
             r"7\times(-3)",
@@ -594,7 +598,7 @@ CONTENT = {
                 "options": [
                     {"id": "ten", "text": "10", "latex": r"10"},
                     {"id": "ninety", "text": "90", "latex": r"90"},
-                    {"id": "thirty_third", "text": "30,3", "latex": r"30{,}3"},
+                    {"id": "thirty_third", "text": "30 1/3", "latex": r"30\tfrac{1}{3}"},
                 ],
                 "expected": "ten",
                 "misconception_by_option": {
@@ -636,7 +640,7 @@ CONTENT = {
             "realmente para llegar a 100."
         ),
         "fb_e03_e4_decimal": (
-            "No es un problema de notación: 10 y 100 se llevan un cero de diferencia. "
+            "No es un problema de la coma: 1,00 vale 1, y la mitad de 20 no es 1. "
             "→ Calcula la mitad de 20."
         ),
         "fb_e03_e4_none": ("Compruébalo al revés: 100 ÷ 0,5 debería dar 20. → Haz esa división."),
@@ -658,7 +662,7 @@ CONTENT = {
     },
     "closing": (
         "Multiplicar es agrupar, y quien decide si el resultado sube o baja es el "
-        "multiplicador, no la operación. En el nodo siguiente la división va a hacer lo "
+        "multiplicador, no la operación. En la lección siguiente la división va a hacer lo "
         "mismo al revés: dividir puede agrandar."
     ),
     "validation_status": "F2_E03_11bloques",

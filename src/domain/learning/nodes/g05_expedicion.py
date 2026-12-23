@@ -74,7 +74,7 @@ CONTENT = {
                 "expected": "ok",
                 "misconception_by_option": {
                     "sq": "confunde_diferencia_con_cuadrado_perfecto",
-                    "none": "suma_de_cuadrados_es_factorizable",
+                    "none": "cree_que_la_diferencia_de_cuadrados_no_se_abre",
                 },
             },
             {
@@ -96,8 +96,9 @@ CONTENT = {
             "carga donde se anota en cuántos bultos quedó dividida, y una vez sellada no se "
             "vuelve a abrir.\n\n"
             "Salim deja una guía sobre el mostrador:\n\n"
-            "«Salía la remesa $12mx^{2}-12m$. El mozo vio dos términos que restaban, aplicó "
-            "el cotejo de huellas y anotó dos bultos. Firmó y precintó.»\n\n"
+            "«Salía la remesa $12mx^{2}-12m$. El mozo vio dos términos que restaban, forzó "
+            "el cotejo de huellas y anotó dos bultos: $(x+1)(12mx-12m)$. La cuenta es "
+            "cierta. Firmó y precintó.»\n\n"
             "«Antes había un 12 y una eme en los dos términos que nadie sacó. La remesa "
             "llegó a destino en dos bultos cuando eran tres, y hubo que romper el precinto.»"
         ),
@@ -168,7 +169,8 @@ CONTENT = {
         "perfecto o trinomio general · 4 → agrupación.\n"
         "3. Volver al paso 1 con cada factor obtenido.\n\n"
         "Se para cuando todos los factores son irreducibles. El resultado no depende del "
-        "camino elegido."
+        "camino elegido. Para contar bultos, el factor común (número y letras juntos) "
+        "cuenta como uno, y un factor elevado al cuadrado también cuenta como uno."
     ),
     "definition_symbols": [
         {
@@ -228,7 +230,10 @@ CONTENT = {
             "latex": r"5m^{4}+5m",
             "image_slot": False,
             "steps": [
-                "Tal cual: dos términos que suman, pero m⁴ y m no son ni cuadrados ni cubos exactos.",
+                (
+                    "Tal cual: dos términos que suman, pero 5m⁴ y 5m no son ni cuadrados ni "
+                    "cubos exactos."
+                ),
                 "Paso 1, factor común: 5 y la menor potencia de m, o sea 5m.",
                 "Queda 5m(m³ + 1).",
                 "Ahora sí: m³ y 1 son cubos exactos. Suma de cubos → (m + 1)(m² − m + 1).",
@@ -239,10 +244,7 @@ CONTENT = {
         {
             "eyebrow": "Trampa común",
             "title": "El mozo que precintó demasiado pronto",
-            "statement": (
-                "Vuelve la remesa de la apertura. El mozo saca el común, aplica un molde y "
-                "firma la guía:"
-            ),
+            "statement": ("Llega otra remesa. El mozo saca el común y firma la guía:"),
             "latex": r"5m^{5}-40m^{3}+80m",
             "trap": True,
             "image_slot": True,
@@ -306,7 +308,11 @@ CONTENT = {
                 "given_steps": [r"\text{común}: 2\ \Rightarrow\ 2(x^{3}+8)"],
                 "blanks": [
                     {"id": "P2-b1", "label": r"\sqrt[3]{8}=", "answer": "2"},
-                    {"id": "P2-b2", "label": r"\text{términos del segundo factor}=", "answer": "3"},
+                    {
+                        "id": "P2-b2",
+                        "label": r"\text{coeficiente del medio del trinomio, sin signo}=",
+                        "answer": "2",
+                    },
                 ],
             },
             {
@@ -336,7 +342,10 @@ CONTENT = {
                     r"3x^{2}\ \text{no es cuadrado exacto}",
                     r"\text{hay que volver atrás y sacar el }3",
                 ],
-                "note": "Se pierde un paso descartando un molde que sí aplicaba, pero después.",
+                "note": (
+                    "Se pierde un paso: se descarta un molde que sí aplicaba, solo que después "
+                    "de sacar el 3."
+                ),
             },
             {
                 "label": "Método 2 · Común primero",
@@ -416,7 +425,7 @@ CONTENT = {
             "hints": {
                 "n1": "Empieza por cuadrados: (x³ + 1)(x³ − 1).",
                 "n2": "Cada uno de esos dos es una suma o diferencia de cubos.",
-                "n3": "Cada uno se parte en dos: 2 × 2.",
+                "n3": "Cada uno se parte en dos: 2 · 2.",
             },
         },
         {
@@ -438,7 +447,7 @@ CONTENT = {
                 "cubo": "fb_g05_e4_cubo",
             },
             "misconception_by_option": {
-                "dif": "suma_de_cuadrados_es_factorizable",
+                "dif": "cree_que_la_diferencia_de_cuadrados_no_se_abre",
                 "comun": "no_saca_el_factor_comun_primero",
                 "cubo": "cree_que_ninguna_suma_se_factoriza",
             },
@@ -517,7 +526,7 @@ CONTENT = {
             "misconception_by_option": {
                 "true": "se_queda_en_el_primer_caso",
                 "true_comun": "se_queda_en_el_primer_caso",
-                "false_never": "cuenta_mal_los_terminos",
+                "false_never": "desprecia_la_comprobacion",
             },
             "hints": {
                 "n1": "Es la misma lección del pesaje de entrada, ahora sobre toda la cadena.",
@@ -618,8 +627,8 @@ CONTENT = {
     },
     "abstraction_question": {
         "prompt": (
-            "Las tres remesas se abren con moldes distintos. ¿Qué tienen en común los tres "
-            "primeros pasos?"
+            "Las tres remesas se abren de forma distinta. ¿Qué tienen en común sus primeros "
+            "pasos?"
         ),
         "thumbnails": [
             r"3x^{2}-27=3(x+3)(x-3)",
@@ -706,7 +715,7 @@ CONTENT = {
                 ],
                 "expected": "irred",
                 "misconception_by_option": {
-                    "dif": "suma_de_cuadrados_es_factorizable",
+                    "dif": "cree_que_la_diferencia_de_cuadrados_no_se_abre",
                     "cubo": "cree_que_ninguna_suma_se_factoriza",
                 },
             },

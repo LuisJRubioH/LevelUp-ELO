@@ -79,8 +79,8 @@ CONTENT = {
         "title": "Los dos listones que no encajaban",
         "body": (
             "En el fondo del almacén hay un banco largo con muescas. Los fardos de tres "
-            "bultos que no traen marca se despiezan aquí: se buscan dos listones cuyo largo "
-            "y cuya suma encajen en las muescas del banco.\n\n"
+            "bultos que no traen marca se despiezan aquí: se buscan dos listones cuyo "
+            "producto y cuya suma encajen en las muescas del banco.\n\n"
             "Salim señala un despiece a medio hacer:\n\n"
             "«El fardo pedía dos listones que multiplicaran 6 y sumaran 5. El mozo probó 1 y "
             "6: multiplican 6, perfecto. Los cortó y los llevó al banco.»\n\n"
@@ -125,7 +125,7 @@ CONTENT = {
             {
                 "label": "La suma decide",
                 "context": r"¿Cuál de las dos suma 5?",
-                "fraction": r"1+6=7\ \text{✗}\qquad 2+3=5\ \text{✓}",
+                "fraction": r"1+6=7\ \times\qquad 2+3=5\ \checkmark",
                 "division": r"(x+2)(x+3)",
                 "note": (
                     "El producto reduce a dos o tres candidatas; la suma elige una. Saltarse "
@@ -185,7 +185,7 @@ CONTENT = {
             "latex": r"x^{2}+4x+3",
             "image_slot": False,
             "steps": [
-                "Busco dos números que multipliquen 3: solo hay 1 · 3 (y −1 · −3).",
+                "Busco dos números que multipliquen 3: solo hay 1 · 3 (y (−1) · (−3)).",
                 "¿Cuál de esas suma 4? 1 + 3 = 4 ✓.",
                 "Los dos son positivos, así que los dos paréntesis suman.",
                 "Queda (x + 1)(x + 3).",
@@ -360,7 +360,7 @@ CONTENT = {
             },
             "hints": {
                 "n1": "Lista las parejas que multiplican 6.",
-                "n2": "Son 1·6 y 2·3.",
+                "n2": "Son 1 · 6 y 2 · 3.",
                 "n3": "¿Cuál de las dos suma 5?",
             },
         },
@@ -373,7 +373,7 @@ CONTENT = {
             "answer": "-5",
             "hints": {
                 "n1": "Producto positivo y suma negativa: los dos son negativos.",
-                "n2": "Parejas negativas que multiplican 20: −1·−20, −2·−10, −4·−5.",
+                "n2": "Parejas negativas que multiplican 20: (−1)(−20), (−2)(−10), (−4)(−5).",
                 "n3": "La que suma −9.",
             },
         },
@@ -404,7 +404,7 @@ CONTENT = {
             "answer": "3",
             "hints": {
                 "n1": "Lista las parejas de enteros positivos que multiplican 12.",
-                "n2": "Son 1·12, 2·6 y 3·4.",
+                "n2": "Son 1 · 12, 2 · 6 y 3 · 4.",
                 "n3": "Cada pareja da una suma distinta: 13, 8 y 7.",
             },
         },
@@ -500,7 +500,10 @@ CONTENT = {
             },
             "hints": {
                 "n1": "Para cada uno, lista las parejas que multiplican el último término.",
-                "n2": "En x² + x + 1 la única pareja entera es 1 y 1, que suma 2, no 1.",
+                "n2": (
+                    "En x² + x + 1 las únicas parejas enteras son 1 y 1 o −1 y −1, que suman 2 "
+                    "o −2, no 1."
+                ),
                 "n3": "Hay trinomios que simplemente no se abren con enteros. Son dos de los cuatro.",
             },
         },
@@ -515,28 +518,28 @@ CONTENT = {
         ),
         "rows": [
             {
-                "name": "2 y 3 en x²+5x+6",
+                "name": "2 y 3 en x² + 5x + 6",
                 "symbol": r"2\cdot 3=6,\ 2+3=5",
                 "latex": r"(x+2)(x+3)",
                 "closed": "yes",
                 "note": "Las dos condiciones. Encaja.",
             },
             {
-                "name": "1 y 6 en x²+5x+6",
+                "name": "1 y 6 en x² + 5x + 6",
                 "symbol": r"1\cdot 6=6,\ 1+6=7",
                 "latex": r"(x+1)(x+6)=x^{2}+7x+6",
                 "closed": "no",
                 "note": "Acierta el producto y falla la suma. Es el error de esta sala.",
             },
             {
-                "name": "−4 y −5 en x²−9x+20",
+                "name": "−4 y −5 en x² − 9x + 20",
                 "symbol": r"(-4)(-5)=20,\ -4-5=-9",
                 "latex": r"(x-4)(x-5)",
                 "closed": "yes",
                 "note": "Producto positivo con suma negativa: los dos números negativos.",
             },
             {
-                "name": "3 y −2 en x²+x−6",
+                "name": "3 y −2 en x² + x − 6",
                 "symbol": r"3\cdot(-2)=-6,\ 3-2=1",
                 "latex": r"(x+3)(x-2)",
                 "closed": "yes",
@@ -548,7 +551,7 @@ CONTENT = {
                 "latex": r"(2x+1)(x+3)",
                 "closed": "partial",
                 "note": (
-                    "El método sirve, pero la lista NO sale del 3: sale de 2·3 = 6. Se parte "
+                    "El método sirve, pero la lista NO sale del 3: sale de 2 · 3 = 6. Se parte "
                     "el medio con 6 y 1 y se agrupa. Mismo oficio, un paso más."
                 ),
             },
@@ -558,8 +561,8 @@ CONTENT = {
                 "latex": r"\text{no se factoriza con enteros}",
                 "closed": "no",
                 "note": (
-                    "La única pareja que multiplica 1 es 1 y 1, y suma 2. No es que no la "
-                    "encontremos: no existe."
+                    "Las únicas parejas que multiplican 1 son 1 y 1 (suman 2) y −1 y −1 (suman "
+                    "−2). Ninguna suma 1. No es que no la encontremos: no existe."
                 ),
             },
         ],
@@ -569,7 +572,10 @@ CONTENT = {
         ),
     },
     "abstraction_question": {
-        "prompt": "Los tres tienen el mismo último término. ¿Qué determina el signo de los dos factores?",
+        "prompt": (
+            "Los tres terminan en 6, con más o con menos. ¿Qué determina el signo de los dos "
+            "factores?"
+        ),
         "thumbnails": [
             r"x^{2}+5x+6=(x+2)(x+3)",
             r"x^{2}-5x+6=(x-2)(x-3)",
@@ -605,7 +611,7 @@ CONTENT = {
         "polya": {
             "comprender": "Hay que hallar la pareja y luego restar.",
             "planear": "Listo las parejas que multiplican 24 y elijo la que suma 11.",
-            "ejecutar": "1·24, 2·12, 3·8, 4·6. La que suma 11 es 3 y 8.",
+            "ejecutar": "1 · 24, 2 · 12, 3 · 8, 4 · 6. La que suma 11 es 3 y 8.",
             "comprobar": "(x + 3)(x + 8) = x² + 11x + 24 ✓. Y 8 − 3 = 5.",
         },
         "prompt": "¿Cuánto vale el mayor menos el menor?",
@@ -677,8 +683,8 @@ CONTENT = {
             "producto estampa otro trinomio."
         ),
         "fb_g03_e1_prod": (
-            "Multiplican 6, sí — pero suman 7. Estampa (x+1)(x+6) y sale x² + 7x + 6, no el "
-            "fardo original. Ese es el error del nodo."
+            "Multiplican 6, sí — pero suman 7. Estampa (x + 1)(x + 6) y sale x² + 7x + 6, no el "
+            "fardo original. Ese es el error de esta lección."
         ),
         "fb_g03_e1_sum": (
             "Solo vale una: 1 y 4 multiplican 4, no 6. La factorización de un trinomio con "

@@ -153,7 +153,7 @@ CONTENT = {
                 "label": "El saldo con paréntesis",
                 "context": r"$(x+3)-(x-2)=x+3-x+2=5$",
                 "fraction": r"\dfrac{5}{x-1}",
-                "division": r"x=3:\ \dfrac{5}{2}",
+                "division": r"x=3\ \Rightarrow\ \dfrac{5}{2}",
                 "note": (
                     "Ahora coincide. El paréntesis obliga a que el menos llegue a los dos "
                     "términos: −x y +2."
@@ -292,7 +292,7 @@ CONTENT = {
             "steps": [
                 "Original con x = 3: 3/1 − 4/3 = 5/3.",
                 "Saldo del ayudante con x = 3: (6 + 1)/(3 · 1) = 7/3. No cuadra.",
-                "Con paréntesis: 3x − (x + 1) = 2x − 1, y con x = 3 da 5/3 ✓.",
+                "Con paréntesis: 3x − (x + 1) = 2x − 1, y con x = 3 el saldo da 5/(3 · 1) = 5/3 ✓.",
                 "Regla para no volver a caer: el numerador que se resta entra entre paréntesis, siempre, aunque parezca que sobra.",
             ],
             "solution": (
@@ -375,9 +375,9 @@ CONTENT = {
             {
                 "label": "Método 2 · Probar con un número",
                 "steps": [
-                    r"x=3:\ \dfrac{6}{2}-\dfrac{1}{2}=\dfrac{5}{2}",
+                    r"x=3\ \Rightarrow\ \dfrac{6}{2}-\dfrac{1}{2}=\dfrac{5}{2}",
                     r"\dfrac{1}{3-1}=\dfrac{1}{2}",
-                    r"\dfrac{5}{2}\neq\dfrac{1}{2}\ \text{: el saldo no cuadra}",
+                    r"\dfrac{5}{2}\neq\dfrac{1}{2}\ \Rightarrow\ \text{el saldo no cuadra}",
                 ],
                 "note": "No depende de cómo se hizo la cuenta: compara contra el original.",
             },
@@ -459,8 +459,8 @@ CONTENT = {
             "kind": "single_select",
             "tipo": "estandar",
             "prompt": (
-                r"Para restar $\dfrac{1}{x^{2}-4}-\dfrac{1}{x+2}$, ¿por qué hay que "
-                "multiplicar la segunda fracción?"
+                r"Para restar $\dfrac{1}{x^{2}-4}-\dfrac{1}{x+2}$, ¿cómo hay que "
+                "amplificar la segunda fracción?"
             ),
             "options": [
                 {"id": "ok", "text": r"Por $\dfrac{x-2}{x-2}$, arriba y abajo"},
@@ -836,7 +836,7 @@ CONTENT = {
         ),
         "fb_d03_e6_neg": (
             "Sea c positivo o negativo, el menos de fuera le cambia el signo. Con c = −2: "
-            "10 − (3 − 2) = 9, y 10 − 3 − 2 = 5 no da 9."
+            "10 − (3 − 2) = 9, pero restando solo la b sale 10 − 3 + (−2) = 5, que no es 9."
         ),
         "fb_d03_e6_den": (
             "La parte de los numeradores es correcta, pero los denominadores iguales no se "

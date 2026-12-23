@@ -151,7 +151,7 @@ CONTENT = {
             "means": "en la resta el 0 solo sirve puesto detrás",
         },
         {
-            "symbol": r"a\div 1=a\ \text{pero}\ 1\div a\neq a",
+            "symbol": r"a\div 1=a\ \text{pero}\ 1\div a=\dfrac{1}{a}",
             "reads": "neutro por la derecha",
             "means": "en la división el 1 solo sirve puesto detrás",
         },
@@ -169,7 +169,7 @@ CONTENT = {
             "image_slot": False,
             "steps": [
                 "Banco de sumar: busco el número que sumado a 46 deja 46. Es el 0.",
-                "Compruebo que sirve para cualquier varilla: 7 + 0 = 7, −3 + 0 = −3. Siempre.",
+                "Compruebo que sirve para cualquier número: 7 + 0 = 7, −3 + 0 = −3. Siempre.",
                 "Banco de multiplicar: busco el número que multiplicado por 46 deja 46. No es el 0 (da 0): es el 1.",
                 "Compruebo: 7 × 1 = 7, −3 × 1 = −3. También siempre.",
                 "Dos operaciones, dos neutros distintos. Ninguna galga sirve para las dos.",

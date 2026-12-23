@@ -91,7 +91,11 @@ function LevelFourHub({ lesson, courseId, onBack, onFinish, finishing }: Props) 
           <p>{content?.welcome_text ?? ""}</p>
         </header>
 
-        <div className="level-presentation-media" role="img" aria-label="Imagen de KatIA aquí">
+        <div
+          className="level-presentation-media"
+          role="img"
+          aria-label={content?.image === null ? "Imagen de KatIA aquí" : (content?.title ?? "El Puerto de la Polis")}
+        >
           {/* `image: null` = el dibujo del hub aún no existe: se muestra el hueco, no el del Puerto. */}
           {content?.image === null ? (
             <div className="katia-story-placeholder">
@@ -152,7 +156,7 @@ function LevelFourHub({ lesson, courseId, onBack, onFinish, finishing }: Props) 
                 </button>
                 <div className={`n4-card-copy ${isOpened ? "revealed" : ""}`}>
                   <span>{card.destination}</span>
-                  {isOpened ? <p>{card.teaser}</p> : <p className="n4-card-closed">{content?.card_closed_hint ?? "Haz click en el muelle para ver su ruta."}</p>}
+                  {isOpened ? <p>{card.teaser}</p> : <p className="n4-card-closed">{content?.card_closed_hint ?? "Haz clic en el muelle para ver su ruta."}</p>}
                   {allOpened && canSail(card.node_id) && (
                     <button
                       type="button"
@@ -171,7 +175,7 @@ function LevelFourHub({ lesson, courseId, onBack, onFinish, finishing }: Props) 
 
         <footer className="lesson-footer trigger-footer">
           <div>
-            <span>{content?.gating_label ?? "Gating del puerto"}</span>
+            <span>{content?.gating_label ?? "Para seguir"}</span>
             <p>{content?.cards_hint ?? "Abre los seis muelles para habilitar la ruta de divisibilidad."}</p>
           </div>
           <Button size="lg" disabled={!allOpened} loading={finishing} onClick={onFinish}>

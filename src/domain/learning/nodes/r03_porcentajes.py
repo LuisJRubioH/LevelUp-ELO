@@ -71,17 +71,18 @@ CONTENT = {
     "katia": {
         "image": "/leccion/05-alg-n1-kemet/r03-porcentajes-katia.webp",
         "eyebrow": "KatIA · En el obrador del pan de oro",
-        "title": "Las cuatro láminas que faltaron",
+        "title": "Las cuatro láminas que sobraron",
         "body": (
             "El batihoja aplasta el oro hasta dejarlo en hojas finísimas. Se cuentan por "
             "láminas y no se pueden improvisar: el oro llega pesado desde el tesoro.\n\n"
             "Iuty repasa el encargo del muro:\n\n"
-            "«Eran cien láminas. El maestro mandó ampliar el friso y subimos el encargo un "
-            "veinte por ciento. A los tres días recortaron el friso y el encargo bajó un "
-            "veinte por ciento.»\n\n"
-            "«El escriba anotó que volvíamos a estar en cien y pidió el oro de cien. "
-            "Llegaron noventa y seis láminas y el batihoja no puede fabricar las otras "
-            "cuatro: el oro que falta no está en el obrador, está en el tesoro.»"
+            "«Eran cien láminas. El maestro mandó ampliar el friso y subimos el encargo "
+            "veinte de cada cien. A los tres días recortaron el friso y el encargo bajó "
+            "veinte de cada cien.»\n\n"
+            "«El escriba anotó que volvíamos a estar en cien y pidió al tesoro el oro de "
+            "cien. Pero el friso recortado solo lleva noventa y seis: sobraron cuatro "
+            "láminas, y ahora el tesorero pregunta por qué salió del tesoro oro que nadie "
+            "necesitaba.»"
         ),
         "question": "Si algo sube un tanto por ciento y luego baja el mismo, ¿vuelve a donde estaba?",
         "attempt": {
@@ -93,8 +94,8 @@ CONTENT = {
                 {"id": "c", "text": "Depende de si primero sube o primero baja"},
             ],
             "response": (
-                "Guarda tu respuesta. Al final vas a poder decir, sin calcular, qué "
-                "porcentaje de bajada SÍ deshace una subida del veinte por ciento."
+                "Guarda tu respuesta. Al final vas a poder decir qué porcentaje de subida "
+                "SÍ deshace una bajada del veinte por ciento."
             ),
         },
     },
@@ -175,7 +176,7 @@ CONTENT = {
             "steps": [
                 "El 15 % significa 15 de cada 100: la razón es 15/100.",
                 "Aplico la razón a las 240 láminas: (15/100) · 240.",
-                "15 · 240 = 3600, y 3600 ÷ 100 = 36.",
+                "15 · 240 = 3 600, y 3 600 ÷ 100 = 36.",
                 "Se pierden 36 láminas y quedan 204.",
                 "Compruebo: el 10 % son 24 y el 5 % son 12; 24 + 12 = 36 ✓.",
             ],
@@ -241,8 +242,9 @@ CONTENT = {
                 "Regla para no volver a caer: los porcentajes encadenados se multiplican, nunca se suman ni se restan.",
             ],
             "solution": (
-                "Quedan 96 láminas. Para volver a 100 desde 120 habría que bajar un 16,67 %, "
-                "y para volver a 120 desde 96, subir un 25 %: el porcentaje que deshace "
+                "Quedan 96 láminas. Si la subida hubiera sido del 25 %, la bajada del 20 % "
+                "habría devuelto las 100, porque 1,25 · 0,80 = 1. Y para deshacer una subida "
+                "del 20 % basta bajar un sexto, cerca del 16,7 %: el porcentaje que deshace "
                 "nunca es el mismo que el que hizo."
             ),
         },
@@ -255,14 +257,14 @@ CONTENT = {
                 "id": "P1",
                 "missing": "last",
                 "statement": "Calcula el 20 % de 350 láminas.",
-                "given_steps": [r"\dfrac{20}{100}\cdot 350", r"\dfrac{7000}{100}"],
-                "blanks": [{"id": "P1-b1", "label": r"7000\div 100=", "answer": "70"}],
+                "given_steps": [r"\dfrac{20}{100}\cdot 350", r"\dfrac{7\,000}{100}"],
+                "blanks": [{"id": "P1-b1", "label": r"7\,000\div 100=", "answer": "70"}],
             },
             {
                 "id": "P2",
                 "missing": "middle",
-                "statement": "Un encargo de 400 láminas sube un 25 %. ¿Cuántas quedan?",
-                "given_steps": [r"400\cdot 1{,}25"],
+                "statement": "Un encargo de 400 láminas sube un 25 %. ¿De cuántas láminas es ahora?",
+                "given_steps": [r"\dfrac{25}{100}\cdot 400"],
                 "blanks": [
                     {"id": "P2-b1", "label": r"25\%\ \text{de}\ 400=", "answer": "100"},
                     {"id": "P2-b2", "label": r"400+100=", "answer": "500"},
@@ -473,8 +475,8 @@ CONTENT = {
             "tipo": "transferencia",
             "prompt": (
                 "El obrador recibe 800 láminas. Un 25 % se aparta para el friso y del "
-                "resto se pierde un 20 % en merma. ¿Cuántas láminas quedan utilizables "
-                "después de la merma?"
+                "resto se pierde un 20 % en merma. ¿Cuántas láminas del resto quedan "
+                "utilizables después de la merma?"
             ),
             "expr": r"800\cdot 0{,}75\cdot 0{,}80",
             "answer": "480",
@@ -546,7 +548,7 @@ CONTENT = {
         ),
     },
     "abstraction_question": {
-        "prompt": "¿Qué comparten los tres encargos trabajados en este nodo?",
+        "prompt": "¿Qué comparten los tres encargos trabajados en esta lección?",
         "thumbnails": [r"15\%\ \text{de}\ 240", r"240\cdot 1{,}15", r"1{,}20\cdot 0{,}80"],
         "options": [
             {
@@ -574,7 +576,7 @@ CONTENT = {
     "closing_item": {
         "id": "CIERRE",
         "statement": (
-            "Encargo de cierre del obrador. Llegan 900 láminas de pan de oro. El maestro "
+            "Encargo de cierre del obrador. El encargo es de 900 láminas de pan de oro. El maestro "
             "amplía el friso y el encargo sube un 20 %; al día siguiente lo recorta y baja "
             "un 25 %. ¿Cuántas láminas quedan encargadas?"
         ),
@@ -582,7 +584,10 @@ CONTENT = {
             "comprender": "Son dos cambios encadenados, y el segundo se aplica sobre el resultado del primero.",
             "planear": "Escribo los factores: 1,20 y 0,75. Los multiplico y aplico el resultado a las 900.",
             "ejecutar": "1,20 · 0,75 = 0,90, y 900 · 0,90 = 810 láminas.",
-            "comprobar": "Paso a paso: 900 → 1080 → 810 ✓. Restando porcentajes habría salido 900 · 0,95 = 855, que son 45 láminas de oro que nadie tiene.",
+            "comprobar": (
+                "Paso a paso: 900 → 1 080 → 810 ✓. Restando porcentajes habría salido "
+                "900 · 0,95 = 855: 45 láminas de oro pedidas de más al tesoro."
+            ),
         },
         "prompt": "¿Cuántas láminas quedan encargadas?",
         "answer": "810",
@@ -656,7 +661,8 @@ CONTENT = {
             "Encadenar una subida y una bajada iguales siempre pierde, nunca gana. → 1,10 · 0,90 = 0,99."
         ),
         "fb_r03_e3_down": (
-            "Ahí se restó un 20 % de golpe. → Los dos cambios eran del 10 % cada uno."
+            "Ahí solo se aplicó la bajada, sobre las 200 de partida, y la subida se quedó "
+            "por el camino. → Primero 200 → 220; después se quita el 10 % de 220."
         ),
         "fb_r03_e4_order": (
             "El producto de los factores no cambia con el orden. → 0,70 · 1,30 y 1,30 · 0,70 dan 0,91."

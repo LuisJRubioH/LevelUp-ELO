@@ -138,7 +138,7 @@ CONTENT = {
         "cases": [
             {
                 "label": "La regla del distrito",
-                "context": "5 de cuota y 2 por mu: 0 mu → 5, 1 mu → 7, 2 mu → 9, 3 mu → 11",
+                "context": "5 de cuota y 2 por mu: 0 mu → 5; 1 mu → 7; 2 mu → 9; 3 mu → 11",
                 "fraction": r"y=2x+5",
                 "division": r"\text{sube }2\text{ por mu};\ \text{con }0\text{ mu paga }5",
                 "note": (
@@ -149,7 +149,7 @@ CONTENT = {
             },
             {
                 "label": "La regla del escribano",
-                "context": "0 mu → 2, 1 mu → 7, 2 mu → 12, 3 mu → 17",
+                "context": "0 mu → 2; 1 mu → 7; 2 mu → 12; 3 mu → 17",
                 "fraction": r"y=5x+2",
                 "division": r"\text{coincide solo en }x=1",
                 "note": (
@@ -260,8 +260,8 @@ CONTENT = {
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"y=5x+2",
             "error_note": (
-                "Puso con la x lo que se cobra una sola vez, y solo lo que se cobra por cada "
-                "mu. Probó con 1 mu, le salieron 7 medidas, y como la regla buena también da "
+                "Puso con la x lo que se cobra una sola vez, y dejó sin x lo que se cobra por "
+                "cada mu. Probó con 1 mu, le salieron 7 medidas, y como la regla buena también da "
                 "7 ahí, lo selló."
             ),
             "correct_version": {
@@ -321,7 +321,7 @@ CONTENT = {
                 "presentation": "avanzado",
                 "statement": (
                     r"Solo el planteamiento: un registro dice $3y=12x-9$. Deja la $y$ sola y "
-                    "di cuánto vale la cuota."
+                    "di cuánto vale el intercepto $b$."
                 ),
                 "given_steps": [],
                 "blanks": [{"id": "P3-b1", "label": r"b=", "answer": "-3"}],
@@ -765,7 +765,7 @@ CONTENT = {
             "Aquí se paga 4 tengas los mu que tengas: duplicar los mu no cambia nada. No es "
             "proporcional."
         ),
-        "fb_v03_e4_swap": ("La x tiene pendiente 1, pero el 4 va solo: con 0 mu cobra 4. Es afín."),
+        "fb_v03_e4_swap": ("La pendiente es 1, pero el 4 va solo: con 0 mu cobra 4. Es afín."),
         "fb_v03_e5_fine": (
             "La y lleva un 4 pegado, y la forma pide la y sola. Leídos tal cual, los números "
             "salen multiplicados por 4."

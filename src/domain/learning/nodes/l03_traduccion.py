@@ -285,7 +285,7 @@ CONTENT = {
                     "¿Cuánto vale si hay 6 jarras?"
                 ),
                 "given_steps": [],
-                "blanks": [{"id": "P3-b1", "label": r"2(j+4)=", "answer": "20"}],
+                "blanks": [{"id": "P3-b1", "label": r"\text{valor}=", "answer": "20"}],
             },
         ],
     },
@@ -315,7 +315,7 @@ CONTENT = {
         ],
         "question": "Con 4 cestas, ¿qué da cada registro, y cuál coincide con la frase?",
         "insight": (
-            "El triple de 4 son 12, y siete menos son 5. El método 2 da 3·4 − 7 = 5 ✓; el "
+            "El triple de 4 son 12, y siete menos son 5. El método 2 da 3 · 4 − 7 = 5 ✓; el "
             "método 1 da 7 − 12 = −5 ✗. Trocear en orden solo es fiable cuando todas las "
             "operaciones de la frase son sumas o productos; en cuanto aparece un «menos "
             "que» o un «entre», hay que nombrar primero la cantidad y construir alrededor."
@@ -376,7 +376,7 @@ CONTENT = {
             "options": [
                 {"id": "paren", "text": r"$2(c+5)$", "latex": r"2(c+5)"},
                 {"id": "flat", "text": r"$2c+5$", "latex": r"2c+5"},
-                {"id": "both", "text": r"$2c+10$… solo si se reparte después", "latex": r"2c+10"},
+                {"id": "both", "text": r"$(c+5)^{2}$", "latex": r"(c+5)^{2}"},
                 {"id": "swap", "text": r"$c+10$", "latex": r"c+10"},
             ],
             "expected": "paren",
@@ -388,7 +388,7 @@ CONTENT = {
             },
             "misconception_by_option": {
                 "flat": "ignora_la_agrupacion_de_la_frase",
-                "both": "confunde_forma_con_traduccion",
+                "both": "confunde_doble_con_cuadrado",
                 "swap": "confunde_la_operacion_dictada",
             },
             "hints": {
@@ -537,10 +537,13 @@ CONTENT = {
             },
             {
                 "symbol": r"\dfrac{c}{4}",
-                "name": "«c repartido entre cuatro»",
+                "name": "«Entre cuatro se reparten las c cestas»",
                 "closed": "no",
                 "latex": r"\dfrac{4}{c}\neq\dfrac{c}{4}",
-                "note": "Igual que la resta: lo que se reparte va arriba, se diga cuando se diga.",
+                "note": (
+                    "Igual que la resta: el cuatro se dijo primero, pero lo que se reparte va "
+                    "arriba, se diga cuando se diga."
+                ),
             },
             {
                 "symbol": r"2(c+4)",
@@ -550,11 +553,15 @@ CONTENT = {
                 "note": "No falla el orden sino la agrupación: la frase manda hacer la suma primero.",
             },
             {
-                "symbol": r"c-4\ \text{vs}\ 4-c",
-                "name": "«c menos que cuatro»",
+                "symbol": r"c-4",
+                "name": "«c menos cuatro»",
                 "closed": "partial",
-                "latex": r"4-c",
-                "note": "Cambiando dos palabras la frase cambia de bando: ahora sí es 4 − c. El orden literal acierta por casualidad.",
+                "latex": r"c-4",
+                "note": (
+                    "Sin el «que», la frase ya nombra primero a quien pierde, y la copia literal "
+                    "da c − 4, que está bien. Pero acierta por casualidad: la misma costumbre "
+                    "falla en «cuatro menos que c»."
+                ),
             },
         ],
         "outro": (
@@ -565,7 +572,7 @@ CONTENT = {
         ),
     },
     "abstraction_question": {
-        "prompt": "¿Qué comparten los tres encargos trabajados en este nodo?",
+        "prompt": "¿Qué comparten los tres encargos trabajados en esta lección?",
         "thumbnails": [r"2c+3", r"2(c+3)", r"c-5"],
         "options": [
             {
@@ -593,17 +600,20 @@ CONTENT = {
     "closing_item": {
         "id": "CIERRE",
         "statement": (
-            "Último encargo de la jornada: «el doble de las cestas que traiga la barca, "
-            "menos las cuatro que se quedan en el puerto». Hoy la barca trae 15 cestas. "
-            "¿Cuántas llegan a la Casa de la Vida?"
+            "Último encargo de la jornada: «pidan al granero el doble de las cestas que "
+            "traiga la barca, menos las cuatro que ya hay en el almacén». Hoy la barca trae "
+            "15 cestas. ¿Cuántas cestas hay que pedir al granero?"
         ),
         "polya": {
-            "comprender": "Hay una cantidad que cambia (las cestas de la barca) y una pérdida fija de cuatro.",
+            "comprender": (
+                "Hay una cantidad que cambia (las cestas de la barca) y una cantidad fija de "
+                "cuatro que se descuenta."
+            ),
             "planear": "Nombro primero: c son las cestas. El doble es 2c, y después se quitan 4: 2c − 4.",
             "ejecutar": "Con c = 15: 2 · 15 − 4 = 30 − 4 = 26.",
             "comprobar": "Al revés: 26 + 4 = 30, que es el doble de 15 ✓. Y no escribí 4 − 2c, que habría dado −26.",
         },
-        "prompt": "¿Cuántas cestas llegan?",
+        "prompt": "¿Cuántas cestas hay que pedir?",
         "answer": "26",
         "hints": {
             "n1": "Nombra las cestas de la barca con una letra antes de operar.",
@@ -659,7 +669,7 @@ CONTENT = {
                 "expected": "sum",
                 "misconception_by_option": {
                     "sub": "traduce_en_el_orden_de_las_palabras",
-                    "div": "traduce_en_el_orden_de_las_palabras",
+                    "div": "division_es_conmutativa",
                 },
             },
         ],
@@ -687,8 +697,8 @@ CONTENT = {
             "Así solo se dobla la c. → La frase dice «el doble de la SUMA»: primero se suma."
         ),
         "fb_l03_e3_both": (
-            "2c + 10 es el resultado de repartir el 2, no la traducción de la frase. → Se "
-            "pide el registro que dice lo mismo que la voz."
+            "El doble es multiplicar por 2, no elevar al cuadrado. → Con c = 3 la frase da "
+            "16, y (3 + 5)² da 64."
         ),
         "fb_l03_e3_swap": "Ahí se perdió el doble. → Prueba con c = 3 y compara con la frase.",
         "fb_l03_e4_op": "«Repartidas entre» sí es una división. → Lo que falla es quién va arriba.",

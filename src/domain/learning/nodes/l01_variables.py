@@ -55,7 +55,7 @@ CONTENT = {
                 "expected": "fourteen",
                 "misconception_by_option": {
                     "ten": "multiplica_solo_el_primer_sumando",
-                    "twentyfour": "pega_los_digitos_en_vez_de_operar",
+                    "twentyfour": "confunde_mas_con_por",
                 },
             },
             {
@@ -179,9 +179,9 @@ CONTENT = {
             "eyebrow": "Ejemplo 1 · En los estantes",
             "title": "Cuando parte de la cantidad sí se conoce",
             "statement": (
-                "Cada estante de la sala guarda la misma cantidad de rollos, que varía según "
-                "el estante, y además hay 2 rollos de consulta fuera del estante. Escribe "
-                "cuántos rollos hay en total por estante."
+                "Cada estante de la sala guarda una cantidad de rollos que cambia de un "
+                "estante a otro, y junto a cada estante hay además 2 rollos de consulta. "
+                "Escribe cuántos rollos le corresponden en total a un estante."
             ),
             "latex": r"r+2",
             "image_slot": False,
@@ -302,12 +302,12 @@ CONTENT = {
                 "missing": "statement_only",
                 "presentation": "avanzado",
                 "statement": (
-                    "Solo el planteamiento: la sala tiene el doble de lámparas que de mesas, "
-                    "y además 3 lámparas en la entrada. Si hay 7 mesas, ¿cuántas lámparas hay?"
+                    "Solo el planteamiento: en la sala hay 2 lámparas por cada mesa y además "
+                    "3 lámparas en la entrada. Si hay 7 mesas, ¿cuántas lámparas hay?"
                 ),
                 "given_steps": [],
                 "blanks": [
-                    {"id": "P3-b1", "label": r"2m+3=", "answer": "17"},
+                    {"id": "P3-b1", "label": r"\text{lámparas}=", "answer": "17"},
                 ],
             },
         ],
@@ -468,7 +468,10 @@ CONTENT = {
             "kind": "single_select",
             "tipo": "trampa",
             "confidence": "fija",
-            "prompt": r"En el registro $4t$, la $t$ está por «tablilla». ¿Qué representa exactamente la $t$?",
+            "prompt": (
+                r"En el registro $4t$, la $t$ se eligió por «tablilla». ¿Qué representa "
+                r"exactamente la $t$?"
+            ),
             "options": [
                 {"id": "count", "text": "El número de tablillas, una cantidad que puede cambiar"},
                 {"id": "label", "text": "La palabra «tablilla»: 4t son cuatro tablillas"},
@@ -497,7 +500,7 @@ CONTENT = {
             "id": "E6",
             "kind": "multi_select",
             "tipo": "estandar",
-            "prompt": "Selecciona TODAS las que son expresiones algebraicas (no ecuaciones).",
+            "prompt": "Selecciona TODAS las que son expresiones algebraicas (no igualdades).",
             "valid_options": ["a", "b", "c", "d"],
             "options": [
                 {"id": "a", "text": r"$3x+5$", "latex": r"3x+5"},
@@ -592,7 +595,7 @@ CONTENT = {
         ),
     },
     "abstraction_question": {
-        "prompt": "¿Qué comparten las tres expresiones trabajadas en este nodo?",
+        "prompt": "¿Qué comparten las tres expresiones trabajadas en esta lección?",
         "thumbnails": [r"3n", r"r+2", r"2c+1"],
         "options": [
             {
@@ -628,7 +631,7 @@ CONTENT = {
             "comprender": "Hay una cantidad que cambia (los escribas) y una que no (las 5 del archivo).",
             "planear": "Escribo la regla general primero: 3e + 5, con e el número de escribas. Después sustituyo.",
             "ejecutar": "Con e = 12: 3 · 12 + 5 = 36 + 5 = 41.",
-            "comprobar": "Sin la regla: 12 escribas × 3 = 36, más 5 del archivo = 41 ✓. Y si mañana llegan 20, el mismo rollo sirve: 3 · 20 + 5 = 65.",
+            "comprobar": "Sin la regla: 12 escribas · 3 = 36, más 5 del archivo = 41 ✓. Y si mañana llegan 20, el mismo rollo sirve: 3 · 20 + 5 = 65.",
         },
         "prompt": "¿Cuántas medidas hay que sacar?",
         "answer": "41",
@@ -688,7 +691,7 @@ CONTENT = {
                 "expected": "two",
                 "misconception_by_option": {
                     "seven": "confunde_coeficiente_con_constante",
-                    "k": "confunde_coeficiente_con_variable",
+                    "k": "confunde_variable_con_constante",
                 },
             },
         ],

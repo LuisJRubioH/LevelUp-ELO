@@ -30,7 +30,8 @@ CONTENT = {
     "finish_label": "Pasar al cuño de la cenefa",
     "title": "Al agrandar una lámina aparece una orla que nadie pidió",
     "intro": (
-        "En Kemet multiplicaste término a término y funcionó siempre. Aquí vas a "
+        "En Kemet repartiste un factor sobre cada término de un paréntesis y funcionó "
+        "siempre. Aquí vas a "
         "encontrarte con un producto que aparece tantas veces que conviene tener un "
         "troquel para él. Pero el troquel estampa tres piezas, y casi todo el mundo "
         "recuerda solo dos."
@@ -84,7 +85,8 @@ CONTENT = {
             "querían de lado 10: siete dedos y tres más. El aprendiz calculó el cobre "
             "necesario sumando lo que ocupa un cuadrado de 7 con lo que ocupa uno de 3. "
             "Cuarenta y nueve más nueve: cincuenta y ocho.»\n\n"
-            "«La lámina de lado 10 ocupa cien. Faltaron cuarenta y dos dedos de cobre, y "
+            "«La lámina de lado 10 ocupa cien. Faltaron cuarenta y dos dedos cuadrados de "
+            "cobre, y "
             "la lámina salió con un borde sin estampar.»"
         ),
         "question": "Al agrandar un cuadrado de lado 7 a lado 10, ¿dónde se metió el cobre que faltó?",
@@ -97,7 +99,7 @@ CONTENT = {
                 {"id": "nada", "text": "En ningún sitio: 49 + 9 debería bastar"},
             ],
             "response": (
-                "Guarda tu respuesta. Al final del nodo vas a poder señalar con el dedo "
+                "Guarda tu respuesta. Al final de la lección vas a poder señalar con el dedo "
                 "las piezas exactas que faltaban, y a decir cuántos dedos ocupa cada una."
             ),
         },
@@ -276,7 +278,11 @@ CONTENT = {
                 "statement": r"Desarrolla $(2x-3)^{2}$.",
                 "given_steps": [r"(2x)^{2}=4x^{2}", r"(-3)^{2}=9"],
                 "blanks": [
-                    {"id": "P2-b1", "label": r"2\cdot 2x\cdot 3=", "answer": "12"},
+                    {
+                        "id": "P2-b1",
+                        "label": r"\text{coeficiente de }2\cdot 2x\cdot 3=",
+                        "answer": "12",
+                    },
                     {"id": "P2-b2", "label": r"\text{con }x=1:\ 4-12+9=", "answer": "1"},
                 ],
             },
@@ -368,10 +374,17 @@ CONTENT = {
             "kind": "text_exact",
             "tipo": "estandar",
             "prompt": (
-                r"Desarrolla $(6x+1)^{2}$. Usa $\wedge$ para el exponente, así: 36x^2+12x+1. "
-                "No dejes espacios."
+                r"Desarrolla $(6x+1)^{2}$. Usa $\wedge$ para el exponente, así: 5y^2+3y+7. "
+                "Escribe primero el término con x², y no dejes espacios."
             ),
             "answer": "36x^2+12x+1",
+            "accepted": [
+                "36x^2+1+12x",
+                "12x+36x^2+1",
+                "12x+1+36x^2",
+                "1+36x^2+12x",
+                "1+12x+36x^2",
+            ],
             "hints": {
                 "n1": "Cuadrado del primero: (6x)² — se elevan el 6 y la x.",
                 "n2": "Orla: 2 · 6x · 1.",
@@ -469,7 +482,7 @@ CONTENT = {
             "misconception_by_option": {
                 "true": "binomio_cuadrado_falta_2ab",
                 "true_pos": "binomio_cuadrado_falta_2ab",
-                "false_never": "reparte_la_potencia_sobre_la_suma",
+                "false_never": "no_reparte_la_potencia_sobre_el_producto",
             },
             "hints": {
                 "n1": "Prueba con números: (2 + 3)² frente a 2² + 3².",
@@ -496,8 +509,8 @@ CONTENT = {
             "trap_options": ["prod", "quot"],
             "feedback_by_option": {"sum": "correct", "dif": "correct"},
             "misconception_by_option": {
-                "prod": "reparte_la_potencia_sobre_la_suma",
-                "quot": "reparte_la_potencia_sobre_la_suma",
+                "prod": "no_reparte_la_potencia_sobre_el_producto",
+                "quot": "no_reparte_la_potencia_sobre_el_producto",
             },
             "hints": {
                 "n1": "La orla aparece cuando dentro del paréntesis hay una suma o una resta.",
@@ -584,8 +597,8 @@ CONTENT = {
             {
                 "id": "structure",
                 "text": (
-                    "Siempre son tres términos con la misma estructura; cambian el "
-                    "coeficiente del primero y el signo de la orla"
+                    "Siempre son tres términos con la misma estructura; cambian los "
+                    "números y el signo de la orla"
                 ),
                 "correct": True,
             },
@@ -613,7 +626,7 @@ CONTENT = {
             "ejecutar": "4·2 + 5 = 13, y 13² = 169.",
             "comprobar": "Por el troquel, 16x² + 40x + 25 con x = 2 da 64 + 80 + 25 = 169 ✓.",
         },
-        "prompt": "¿Cuántos dedos de cobre ocupa la lámina?",
+        "prompt": "¿Cuántos dedos cuadrados de cobre ocupa la lámina?",
         "answer": "169",
         "hints": {
             "n1": "Primero calcula cuánto mide el lado con x = 2.",
@@ -686,8 +699,8 @@ CONTENT = {
             "da 58 y la lámina ocupa 100: faltan las dos tiras, 2·7·3 = 42."
         ),
         "fb_p01_e1_once": (
-            "Casi. La tira está, pero contada una sola vez. Son dos tiras iguales —x·b y "
-            "b·x—, por eso el término lleva un 2 delante."
+            "Casi. La tira está, pero contada una sola vez. Son dos tiras iguales —a·b y "
+            "b·a—, por eso el término lleva un 2 delante."
         ),
         "fb_p01_e1_double": (
             "Eso es duplicar el lado, no elevarlo al cuadrado. Elevar al cuadrado es "
@@ -709,8 +722,9 @@ CONTENT = {
             "diferencia, 12, es el doble producto."
         ),
         "fb_p01_e6_pos": (
-            "El signo no tiene nada que ver: (2 − 3)² = 1 y 2² − 3² = −5. La orla aparece "
-            "igual, restando."
+            "Con los dos positivos también falla: (2 + 3)² = 25, pero 2² + 3² = 13. El "
+            "signo no tiene nada que ver: la orla aparece siempre que dentro haya una suma "
+            "o una resta."
         ),
         "fb_p01_e6_never": (
             "Te pasaste al otro lado. Sobre un producto sí se reparte: (2 · 3)² = 36 y "

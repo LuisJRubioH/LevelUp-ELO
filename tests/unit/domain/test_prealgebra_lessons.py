@@ -42,6 +42,7 @@ from src.domain.learning.prealgebra import (
     curriculum_map_rows,
     evaluate_interaction,
     get_lesson,
+    path_summary,
     presentation_band,
     recommended_node_for_misconception,
     route_position,
@@ -428,6 +429,87 @@ def test_level_three_accepts_decimal_comma():
 
     assert decimal["selected_option"] == "0,125"
     assert decimal["is_expected"] is True
+
+
+# ── Punto de miles en respuestas numéricas ───────────────────────────────────
+
+
+@pytest.mark.parametrize(
+    "typed,expected",
+    [
+        ("1700", True),
+        ("1.700", True),  # punto de miles: su valor como miles es el esperado
+        ("1 700", True),
+        ("1.300", False),  # encaja con el patrón de miles pero no es lo esperado
+        ("1,700", False),  # con coma es un decimal, como siempre
+    ],
+)
+def test_numeric_answers_accept_a_thousands_point(typed, expected):
+    interaction = f"{N3_COMMUTATIVE_NODE_ID}-CIERRE"
+    result = evaluate_interaction(N3_COMMUTATIVE_NODE_ID, interaction, typed)
+
+    assert result["is_expected"] is expected
+    if expected:
+        assert result["selected_option"] == "1700"
+        assert result["misconception_tag"] is None
+
+
+def test_numeric_answers_accept_a_thousands_point_with_several_groups(monkeypatch):
+    monkeypatch.setitem(
+        _INTERACTION_RULES,
+        "PRUEBA-MILES",
+        {
+            "node_id": N3_COMMUTATIVE_NODE_ID,
+            "input_kind": "numeric",
+            "expected": "12000",
+            "misconception_by_option": {},
+            "feedback_by_result": {True: "correct", False: "default"},
+            "default_misconception": "error_conmutativa",
+        },
+    )
+
+    result = evaluate_interaction(N3_COMMUTATIVE_NODE_ID, "PRUEBA-MILES", "12.000")
+
+    assert result["selected_option"] == "12000"
+    assert result["is_expected"] is True
+
+
+@pytest.mark.parametrize("typed", ["1.5", "1,5"])
+def test_a_point_that_is_not_a_thousands_point_is_still_a_decimal_comma(typed):
+    node = "ALG-N4-D04-FRACCIONES-COMPLEJAS"
+    result = evaluate_interaction(node, f"{node}-D1", typed)
+
+    assert result["selected_option"] == "1,5"
+    assert result["is_expected"] is True
+
+
+# ── Cierre diagnóstico (B13): qué cuenta como error ──────────────────────────
+
+
+def test_level_summary_counts_only_practice_closing_and_post_diagnostic():
+    """La entrada («No hay nota») y el puente no cuentan: un fallo antes de la enseñanza
+    no es un concepto por repasar. La práctica, el cierre y el post-diagnóstico sí."""
+    node = INTEGERS_NODE_ID
+    tag = "magnitud_sin_signo"
+
+    def summary(*interaction_suffixes):
+        return path_summary(
+            lambda _node: "completed",
+            lambda node_id: [
+                {"interaction_id": f"{node_id}-{suffix}", "misconception_tag": tag}
+                for suffix in interaction_suffixes
+                if node_id == node
+            ],
+        )
+
+    before_teaching = summary("D1", "P1-b1")
+    assert before_teaching["overall_status"] == "strong"
+    assert before_teaching["review"] == []
+
+    for counted in ("E1", "CIERRE", "PD1"):
+        after_teaching = summary("D1", counted)
+        assert after_teaching["overall_status"] == "review", counted
+        assert [entry["node_id"] for entry in after_teaching["review"]] == [node], counted
 
 
 def test_n3_chains_into_n4_hub():

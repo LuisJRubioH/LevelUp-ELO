@@ -90,7 +90,7 @@ CONTENT = {
             "segunda, lo de la tarde. Las dos usan letras: c para las cuerdas que se "
             "gastan, h para las herramientas.\n\n"
             "«Necesito una sola lista», dice Bakenra, «o la cuadrilla va a bajar dos veces "
-            "al almacén. Pero el escriba de ayer me juntó las cuerdas con las herramientas "
+            "al almacén. Pero el escriba de ayer me juntó las cuerdas con los bloques "
             "y subieron con la mitad de lo que hacía falta.»"
         ),
         "question": "¿Qué se puede juntar en un registro y qué tiene que seguir separado?",
@@ -204,7 +204,8 @@ CONTENT = {
                 "El signo menos afecta a TODO lo del paréntesis: 5h + 4 − 2h − 1.",
                 "Junto los términos en h: 5h − 2h = 3h.",
                 "Junto las constantes: 4 − 1 = 3.",
-                "Queda 3h + 3. Compruebo con h = 10: (54) − (21) = 33, y 3 · 10 + 3 = 33 ✓.",
+                "Queda 3h + 3. Compruebo con h = 10: (50 + 4) − (20 + 1) = 54 − 21 = 33, "
+                "y 3 · 10 + 3 = 33 ✓.",
             ],
             "solution": r"$(5h+4)-(2h+1)=3h+3$",
         },
@@ -246,7 +247,10 @@ CONTENT = {
             "steps": [
                 "Sustituyo x = 2 e y = 5 en el original: 3 · 2 + 4 · 5 = 6 + 20 = 26.",
                 "Sustituyo en el resultado del escriba: 7 · 2 · 5 = 70. No es lo mismo.",
-                "Un solo contraejemplo basta: la igualdad es falsa, y la cuadrilla subió con 26 en vez de 70.",
+                (
+                    "Un solo contraejemplo basta: con esos valores el registro real vale 26 y el "
+                    "del escriba 70, así que la igualdad es falsa."
+                ),
             ],
             "solution": (
                 "3x + 4y ya está todo lo corto que puede estar. Cuando las partes literales "
@@ -289,8 +293,9 @@ CONTENT = {
                 "missing": "statement_only",
                 "presentation": "avanzado",
                 "statement": (
-                    "Solo el planteamiento: cada cuadrilla necesita 2 lotes de herramienta "
-                    "más 3 de repuesto. Con m cuadrillas la obra pide 2(m + 3) lotes. "
+                    "Solo el planteamiento: cada cuadrilla necesita 2 lotes de herramienta, "
+                    "y además se preparan los lotes de 3 cuadrillas de reserva. "
+                    "Con m cuadrillas la obra pide 2(m + 3) lotes. "
                     "¿Cuántos lotes con 7 cuadrillas?"
                 ),
                 "given_steps": [],
@@ -529,14 +534,14 @@ CONTENT = {
                 "name": "Letras distintas",
                 "closed": "no",
                 "latex": r"3x+2y",
-                "note": "No hay nada que sacar factor común: la suma se queda indicada.",
+                "note": "No hay ningún factor común que sacar: la suma se queda indicada.",
             },
             {
                 "symbol": r"3x^{2}+2x",
                 "name": "Misma letra, distinto exponente",
                 "closed": "no",
                 "latex": r"3x^{2}+2x",
-                "note": "x² y x son cantidades distintas. Con x = 3 valen 27 y 6.",
+                "note": "x² y x son cantidades distintas. Con x = 3, 3x² vale 27 y 2x vale 6.",
             },
             {
                 "symbol": r"5+3",
@@ -554,7 +559,7 @@ CONTENT = {
             },
             {
                 "symbol": r"2x+6",
-                "name": "Sin letra pero con factor común",
+                "name": "No semejantes, pero con factor común",
                 "closed": "partial",
                 "latex": r"=2(x+3)",
                 "note": "Como suma no se acortan. Como producto sí: es la distributiva al revés, y de ahí sale toda la factorización.",
@@ -567,7 +572,7 @@ CONTENT = {
         ),
     },
     "abstraction_question": {
-        "prompt": "¿Qué comparten los tres registros trabajados en este nodo?",
+        "prompt": "¿Qué comparten los tres registros trabajados en esta lección?",
         "thumbnails": [r"4r+3+2r", r"(5h+4)-(2h+1)", r"3x+4y"],
         "options": [
             {
@@ -616,7 +621,7 @@ CONTENT = {
     # --- Bloque 10 · Post-diagnóstico -----------------------------------------
     "post_diagnostic": {
         "compara_con": "diagnostic",
-        "intro": "Las mismas tres de la entrada, con otras cargas. Sin nota.",
+        "intro": "Tres preguntas como las de la entrada, ahora con lo que aprendiste. Sin nota.",
         "trigger_refuerzo": "sin_evidencia_avance",
         "resultados": ["avance", "sin_evidencia_de_avance"],
         "outcome_gain": "Avance: ya compruebas la parte literal antes de sumar coeficientes.",
@@ -681,7 +686,7 @@ CONTENT = {
         "default": "Compara la parte literal entera —letras y exponentes— antes de operar.",
         "fb_a02_e1_exp": (
             "Los exponentes se suman al MULTIPLICAR, no al sumar. → Comprueba con x = 2: "
-            "3 · 2 + 5 · 2 = 16, y 8 · 2 = 16."
+            "3 · 2 + 5 · 2 = 16, pero 8 · 2² = 32."
         ),
         "fb_a02_e1_mult": (
             "Ahí multiplicaste los coeficientes en vez de sumarlos. → Vuelve a leer el signo."

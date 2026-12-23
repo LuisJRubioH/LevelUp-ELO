@@ -152,7 +152,7 @@ CONTENT = {
             "means": "con la constante, la cuarta cantidad sale sola",
         },
         {
-            "symbol": r"\dfrac{a}{b}=\dfrac{d}{c}",
+            "symbol": r"\dfrac{4}{6}=\dfrac{x}{12}",
             "reads": "regla de tres inversa",
             "means": "la misma cuenta, con una razón dada la vuelta",
         },
@@ -307,8 +307,8 @@ CONTENT = {
             "El primero, porque obliga a nombrar la constante. Si el producto de lámparas "
             "por noches no significa nada en el problema, es que la relación no era "
             "inversa y hay que parar. El segundo funciona igual de bien y es más rápido, "
-            "pero depende de acordarse de dar la vuelta a una razón — el mismo tipo de "
-            "olvido que dejaba al silo de simiente sin sacos."
+            "pero depende de dar la vuelta a la razón correcta — el mismo despiste que "
+            "dejó sin sacos al silo de simiente."
         ),
     },
     # --- Bloque 8 · Práctica ---------------------------------------------------
@@ -545,7 +545,7 @@ CONTENT = {
             },
         ],
         "outro": (
-            "La quinta fila es la más importante de todo el nodo: dos cantidades pueden "
+            "La quinta fila es la más importante de toda la lección: dos cantidades pueden "
             "crecer juntas sin ser proporcionales. Que suban a la vez no basta — hay que "
             "comprobar si al doblar una se dobla la otra. Y la sexta cierra el aviso: "
             "las dos reglas de tres devuelven un número siempre, tenga sentido o no. "
@@ -553,7 +553,7 @@ CONTENT = {
         ),
     },
     "abstraction_question": {
-        "prompt": "¿Qué comparten los tres casos de la sala trabajados en este nodo?",
+        "prompt": "¿Qué comparten los tres casos de la sala trabajados en esta lección?",
         "thumbnails": [r"4\cdot 12=6\cdot 8", r"6\cdot 10=15\cdot 4", r"x\cdot 9=72"],
         "options": [
             {

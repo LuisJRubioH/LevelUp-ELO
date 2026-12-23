@@ -78,9 +78,9 @@ CONTENT = {
             "«Para una hilada hacen falta x² sillares, y hay que levantar x³ hiladas. El "
             "tallador pidió x⁶ sillares. Con x = 10 eso es un millón de piedras.»\n\n"
             "Bakenra deja la tablilla sobre el banco.\n\n"
-            "«La cantera entera ha sacado ochenta mil piedras en veinte años. El número "
-            "estaba mal, y lo peor es que sabía la regla: la dijo en voz alta antes de "
-            "escribirla.»"
+            "«Esta pirámide entera lleva cien mil piedras: el pedido es diez veces la obra. "
+            "El número estaba mal, y lo peor es que sabía la regla: la dijo en voz alta "
+            "antes de escribirla.»"
         ),
         "question": "Al multiplicar dos potencias de la misma letra, ¿qué pasa con los exponentes?",
         "attempt": {
@@ -189,7 +189,7 @@ CONTENT = {
             "title": "Multiplicar dos monomios",
             "statement": (
                 "Cada hilada lleva 3s sillares y hay que levantar 5s² hiladas, donde s es "
-                "el ancho del muro en varas. ¿Cuántos sillares hacen falta?"
+                "el ancho del muro en codos. ¿Cuántos sillares hacen falta?"
             ),
             "latex": r"(3s)(5s^{2})",
             "image_slot": False,
@@ -244,7 +244,7 @@ CONTENT = {
             ],
             "solution": (
                 "x² · x³ = x⁵. La cantera no tenía que sacar un millón de piedras sino cien "
-                "mil, que ya era bastante."
+                "mil, justo las que lleva la obra."
             ),
         },
     ],
@@ -256,9 +256,9 @@ CONTENT = {
                 "id": "P1",
                 "missing": "last",
                 "statement": r"Multiplica $(2f)(6f)$.",
-                "given_steps": [r"2\cdot 6=12", r"f^{1}\cdot f^{1}=f^{2}"],
+                "given_steps": [r"2\cdot 6=12"],
                 "blanks": [
-                    {"id": "P1-b1", "label": r"\text{coeficiente del resultado}=", "answer": "12"}
+                    {"id": "P1-b1", "label": r"\text{exponente de }f:\ 1+1=", "answer": "2"}
                 ],
             },
             {
@@ -352,9 +352,7 @@ CONTENT = {
             "id": "E2",
             "kind": "text_exact",
             "tipo": "estandar",
-            "prompt": (
-                r"Reparte el factor en $6(2f+5)$ y escribe el resultado. No dejes espacios."
-            ),
+            "prompt": (r"Reparte el factor en $6(2f+5)$ y escribe el resultado."),
             "answer": "12f+30",
             "accepted": ["30+12f"],
             "hints": {
@@ -513,7 +511,7 @@ CONTENT = {
                 "name": "Con exponente invisible",
                 "closed": "yes",
                 "latex": r"x^{1}\cdot x^{4}=x^{5}",
-                "note": "Una letra sola es elevada a 1. El mismo caso, con un 1 que no se escribe.",
+                "note": "Una letra sola está elevada a 1. El mismo caso, con un 1 que no se escribe.",
             },
             {
                 "symbol": r"(3x^{2})(4x^{3})",
@@ -548,11 +546,12 @@ CONTENT = {
             "La tercera fila es la que más se cobra en los exámenes: en un mismo monomio "
             "conviven dos cuentas distintas, y la mano tiende a aplicarle a los "
             "coeficientes lo que acaba de hacer con los exponentes. La última recuerda que "
-            "una suma no es un producto — 3x² y 4x³ ni se suman ni se juntan."
+            "una suma no es un producto: x² + x³ no se junta en un solo término y sus "
+            "exponentes no se tocan."
         ),
     },
     "abstraction_question": {
-        "prompt": "¿Qué comparten los tres pedidos trabajados en este nodo?",
+        "prompt": "¿Qué comparten los tres pedidos trabajados en esta lección?",
         "thumbnails": [r"4(2f+3)", r"(3s)(5s^{2})", r"x^{2}\cdot x^{3}"],
         "options": [
             {
@@ -677,8 +676,8 @@ CONTENT = {
             "→ Cuenta los factores desplegados."
         ),
         "fb_o03_e5_same": (
-            "Con exponentes iguales también se suman: x²·x² es x⁴, no x⁴ por casualidad "
-            "sino porque 2 + 2 = 4. → Prueba con x³·x³: son 6, no 9."
+            "Con exponentes iguales también se suman. En x²·x² da igual, porque 2 + 2 y "
+            "2 · 2 valen 4, pero es casualidad. → Prueba con x³·x³: son 6 factores, no 9."
         ),
         "fb_o03_e5_never": (
             "Te pasaste al otro extremo: en (x²)³ sí se multiplican. → Depende de la "

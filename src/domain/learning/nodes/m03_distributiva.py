@@ -78,7 +78,7 @@ CONTENT = {
             "El encargado escribió el pedido así: «triple de lo que hay en las dos cajas». "
             "El brazo trabajó bien. Después escribió otro pedido igual de corto — «triple de "
             "una caja de cuatro filas de dos» — y el brazo triplicó la fila Y triplicó la "
-            "columna. Salieron nueve veces los engranajes pedidos."
+            "columna. Salieron nueve veces los engranajes de la caja, en lugar de tres."
         ),
         "question": "¿Un factor que entra en un paréntesis se reparte a todo lo que hay dentro?",
         "image": "/leccion/03-prealg-n3-fabrica/m03-distributiva-katia-v4.webp",
@@ -128,8 +128,8 @@ CONTENT = {
     "definition_katex": r"a\times(b+c)=a\times b+a\times c",
     "definition": (
         "Multiplicar por una suma es lo mismo que multiplicar por cada sumando y después "
-        "sumar. Es la única propiedad que conecta dos operaciones distintas, y es la base "
-        "de todo lo que viene en álgebra."
+        "sumar. Conecta la multiplicación con la suma, y en álgebra la vas a usar todo el "
+        "tiempo."
     ),
     "definition_symbols": [
         {
@@ -204,35 +204,35 @@ CONTENT = {
             "eyebrow": "Trampa común",
             "title": "El brazo que repartió sobre un producto",
             "statement": (
-                "El encargado anota: «Pedido: 3 veces una caja de 4 filas de 2. Reparto el 3 "
-                "como siempre: 3 × 4 por 3 × 2, o sea 12 × 6 = 72 engranajes»."
+                "El encargado anota: «Pedido: 2 veces una caja de 5 filas de 3. Reparto el 2 "
+                "como siempre: 2 × 5 por 2 × 3, o sea 10 × 6 = 60 engranajes»."
             ),
-            "latex": r"3\times(4\times 2)=(3\times 4)\times(3\times 2)",
+            "latex": r"2\times(5\times 3)=(2\times 5)\times(2\times 3)",
             "trap": True,
             "image_slot": True,
             "image": "/leccion/03-prealg-n3-fabrica/m03-trampa-cajas.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
-            "error_latex": r"(3\times 4)\;\underline{\times}\;(3\times 2)",
-            "error_note": "Metió el 3 dos veces: una en las filas y otra en las columnas. El pedido se triplicó dos veces.",
+            "error_latex": r"(2\times 5)\;\underline{\times}\;(2\times 3)",
+            "error_note": "Metió el 2 dos veces: una en las filas y otra en las columnas. El pedido se duplicó dos veces.",
             "correct_version": {
-                "wrong_latex": r"3\times(4\times 2)=72",
-                "right_latex": r"3\times(4\times 2)=3\times 8=24",
+                "wrong_latex": r"2\times(5\times 3)=60",
+                "right_latex": r"2\times(5\times 3)=2\times 15=30",
                 "rows": [
                     {
                         "wrong": "El factor se reparte a todo lo que haya en el paréntesis",
                         "right": "Solo se reparte sobre sumas y restas, no sobre productos",
                     },
                     {
-                        "wrong": "4 filas de 2 son dos montones distintos",
-                        "right": "Son UN montón de 8, descrito por filas y columnas",
+                        "wrong": "5 filas de 3 son dos montones distintos",
+                        "right": "Son UN montón de 15, descrito por filas y columnas",
                     },
                 ],
             },
-            "explain_prompt": "¿Por qué 72 es imposible? Escribe la cuenta correcta.",
+            "explain_prompt": "¿Por qué 60 es imposible? Escribe la cuenta correcta.",
             "steps": [
-                "Cuenta lo que hay realmente: 4 filas de 2 son 8 engranajes en total.",
-                "El triple de 8 es 24, no 72. 72 es el triple del triple.",
-                "Repartir el 3 sobre un producto lo aplica dos veces: 3 × 3 = 9, y 9 × 8 = 72.",
+                "Cuenta lo que hay realmente: 5 filas de 3 son 15 engranajes en total.",
+                "El doble de 15 es 30, no 60. 60 es el doble del doble.",
+                "Repartir el 2 sobre un producto lo aplica dos veces: 2 × 2 = 4, y 4 × 15 = 60.",
             ],
             "solution": (
                 "La pregunta antes de repartir es: ¿lo de dentro son montones DISTINTOS que "
@@ -346,7 +346,7 @@ CONTENT = {
             "hints": {
                 "n1": "Primero cuenta lo que hay en la caja.",
                 "n2": "7 × 3 = 21 engranajes.",
-                "n3": "4 × 21 = …  (no repartas el 4)",
+                "n3": "4 × 21 = … (no repartas el 4)",
             },
         },
         {
@@ -489,7 +489,7 @@ CONTENT = {
                 "name": "Producto sobre producto",
                 "closed": "no",
                 "latex": r"3\times(4\times 2)\neq(3\times 4)\times(3\times 2)",
-                "note": "Un solo montón: repartir aplicaría el factor dos veces. Esta es la trampa del nodo.",
+                "note": "Un solo montón: repartir aplicaría el factor dos veces. Esta es la trampa de la estación.",
             },
             {
                 "symbol": r"\div\ \text{sobre}\ +",
@@ -520,12 +520,12 @@ CONTENT = {
         ),
     },
     "abstraction_question": {
-        "prompt": "¿Qué comparten los tres casos trabajados en este nodo?",
-        "thumbnails": [r"7\times(30+4)", r"8\times(50-3)", r"3\times(4\times 2)"],
+        "prompt": "¿Qué comparten los tres casos trabajados en esta estación?",
+        "thumbnails": [r"7\times(30+4)", r"8\times(50-3)", r"2\times(5\times 3)"],
         "options": [
             {
                 "id": "two_ops",
-                "text": "En los tres se mezclan dos operaciones distintas",
+                "text": "En los tres hay un factor por fuera de un paréntesis con dos números dentro",
                 "correct": True,
             },
             {

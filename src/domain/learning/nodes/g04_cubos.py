@@ -90,7 +90,7 @@ CONTENT = {
             "es un cubo, y anotó que venía de un solo tonel de medida $x+2$: escribió "
             "$(x+2)^{3}$.»\n\n"
             "«Probamos con $x=1$. La remesa arqueaba nueve; su tonel arqueaba veintisiete. "
-            "Sobraban dieciocho de un vino que no existía.»"
+            "Sobraban dieciocho de un aceite que no existía.»"
         ),
         "question": (
             "Si $x^{3}$ y $8$ son los dos cubos, ¿por qué $x^{3}+8$ no es lo mismo que "
@@ -138,7 +138,7 @@ CONTENT = {
                 "fraction": r"x^{3}+8=(x+2)(x^{2}-2x+4)",
                 "division": r"\text{binomio}\times\text{trinomio}",
                 "note": (
-                    "Estampando: x·x² − 2x² + 4x + 2x² − 4x + 8. Todo lo de en medio se anula "
+                    "Estampando: x³ − 2x² + 4x + 2x² − 4x + 8. Todo lo de en medio se anula "
                     "y quedan x³ y 8."
                 ),
             },
@@ -230,7 +230,7 @@ CONTENT = {
         {
             "eyebrow": "Trampa común",
             "title": "El mozo que arqueó un tonel de más",
-            "statement": ("Vuelve la remesa de la apertura. El mozo anota $x^{3}+1$ así:"),
+            "statement": ("Llega otra remesa como la de la apertura. El mozo anota $x^{3}+1$ así:"),
             "latex": r"x^{3}+1",
             "trap": True,
             "image_slot": True,
@@ -250,8 +250,8 @@ CONTENT = {
                         "right": "Salen de un binomio por un trinomio",
                     },
                     {
-                        "wrong": "(x+1)³ tiene dos términos",
-                        "right": "(x+1)³ = x³ + 3x² + 3x + 1: tiene cuatro",
+                        "wrong": "(x + 1)³ tiene dos términos",
+                        "right": "(x + 1)³ = x³ + 3x² + 3x + 1: tiene cuatro",
                     },
                 ],
             },
@@ -342,7 +342,11 @@ CONTENT = {
                     r"(x^{2}-4)(x^{4}+4x^{2}+16)",
                     r"(x+2)(x-2)(x^{4}+4x^{2}+16)",
                 ],
-                "note": "Llega a lo mismo, pero el trinomio de grado 4 aún se puede partir.",
+                "note": (
+                    "Todavía no termina: el trinomio de grado 4 aún se parte, "
+                    "x⁴ + 4x² + 16 = (x² + 2x + 4)(x² − 2x + 4), y no sale de ningún molde "
+                    "de esta sala."
+                ),
             },
         ],
         "question": "¿Por qué conviene empezar por la diferencia de cuadrados?",
@@ -690,7 +694,9 @@ CONTENT = {
         "states": {
             "repasar": "Te falta cerrar la práctica antes de salir hacia la sala de expedición.",
             "consolidacion": "Resuelto con ayuda: el molde ya está, falta que salga solo.",
-            "sin_ayuda": "Arqueo cuadrado. Distingues los dos moldes de tres sin dudar.",
+            "sin_ayuda": (
+                "Arqueo cuadrado. Distingues sin dudar la suma de cubos del cubo de un binomio."
+            ),
         },
         "note": "Zona segura: nada de esto mueve tu ELO.",
     },
@@ -702,11 +708,11 @@ CONTENT = {
             "trinomio. Un cubo de binomio tiene cuatro al desarrollarlo."
         ),
         "fb_g04_e1_cube": (
-            "Ese es el error del nodo. (x+2)³ = x³ + 6x² + 12x + 8, que tiene cuatro "
-            "términos. Con x = 1: la remesa arquea 9 y tu respuesta 27."
+            "Ese es el error de esta lección. (x + 2)³ = x³ + 6x² + 12x + 8, que tiene "
+            "cuatro términos. Con x = 1: la remesa arquea 9 y tu respuesta 27."
         ),
         "fb_g04_e1_conj": (
-            "Esa es la diferencia de cuadrados, y además esto suma. (x+2)(x−2) estampa "
+            "Esa es la diferencia de cuadrados, y además esto suma. (x + 2)(x − 2) estampa "
             "x² − 4, con exponente 2."
         ),
         "fb_g04_e1_sq": (
@@ -722,14 +728,14 @@ CONTENT = {
             "x² + 3x + 9."
         ),
         "fb_g04_e6_trap": (
-            "El exponente cambia las cosas. Estampa (x+2)(x² − 2x + 4): todo lo de en medio "
+            "El exponente cambia las cosas. Estampa (x + 2)(x² − 2x + 4): todo lo de en medio "
             "se anula y quedan x³ y 8."
         ),
         "fb_g04_e6_even": (
             "Justo al revés: es el exponente el que decide. Con 2 la suma no se abre, con 3 sí."
         ),
         "fb_g04_e6_cube": (
-            "Se abre, pero no así: (a+b)³ tiene cuatro términos al desarrollarlo. La suma de "
+            "Se abre, pero no así: (a + b)³ tiene cuatro términos al desarrollarlo. La suma de "
             "cubos da un binomio POR un trinomio."
         ),
     },

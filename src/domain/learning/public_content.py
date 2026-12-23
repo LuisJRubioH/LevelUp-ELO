@@ -85,6 +85,7 @@ PUBLIC_PATHS = frozenset(
         ".buildings[].building",
         ".buildings[].card",
         ".buildings[].id",
+        ".buildings[].name",
         ".buildings[].node_id",
         ".buildings[].operation",
         ".buildings[].symbol",

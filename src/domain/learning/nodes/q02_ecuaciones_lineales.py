@@ -147,8 +147,9 @@ CONTENT = {
                 "fraction": r"x=20+5",
                 "division": r"x=25\quad\Rightarrow\quad 25+5=30\neq 20",
                 "note": (
-                    "La comprobación falla. Al lado derecho se le sumó 5 sin quitárselo al "
-                    "izquierdo: la cuenta dejó de cuadrar."
+                    "La comprobación falla. Al lado izquierdo se le quitó el 5 y al derecho se "
+                    "le sumó: cada lado recibió una operación distinta y la cuenta dejó de "
+                    "cuadrar."
                 ),
             },
         ],
@@ -165,10 +166,11 @@ CONTENT = {
         r"ax+b=c\ \Rightarrow\ ax=c-b\ \Rightarrow\ x=\dfrac{c-b}{a}\qquad(a\neq 0)"
     ),
     "definition": (
-        "Una ecuación de PRIMER GRADO tiene la incógnita sin exponente. Para RESOLVERLA se "
-        "deja la x sola aplicando a los dos miembros el inverso de cada operación que tiene "
-        "encima, en el orden contrario al que se le aplicaron: primero se deshace la suma o "
-        "la resta (con el opuesto), después el producto o el cociente (con el recíproco). Al "
+        "Una ecuación de PRIMER GRADO tiene la incógnita con exponente 1: no aparece x², ni "
+        "x³, ni la x en un denominador. Para RESOLVERLA se deja la x sola aplicando a los dos "
+        "miembros el inverso de cada operación que tiene encima, en el orden contrario al que "
+        "se le aplicaron. En ax + b = c eso quiere decir: primero se deshace la suma o la "
+        "resta (con el opuesto), después el producto o el cociente (con el recíproco). Al "
         "final se sustituye el valor para comprobarlo."
     ),
     "definition_symbols": [
@@ -575,7 +577,10 @@ CONTENT = {
                 "symbol": r"x=-4",
                 "latex": r"-2x=8\ \Rightarrow\ x=\dfrac{8}{-2}",
                 "closed": "yes",
-                "note": "El recíproco de −2 es −1/2: el signo viaja con el número. −2 · (−4) = 8.",
+                "note": (
+                    r"El recíproco de −2 es $-\dfrac{1}{2}$: el signo viaja con el número. "
+                    "−2 · (−4) = 8."
+                ),
             },
             {
                 "name": "Acierta con el método equivocado",
@@ -731,7 +736,8 @@ CONTENT = {
         ),
         "fb_q02_e5_none": ("Sustituye: −7 · (−7) + 10 = 59, no −39. Antes de firmar, comprueba."),
         "fb_q02_e5_abs": (
-            "A la m la multiplica −7, con su signo. Su recíproco es −1/7, y −49 ÷ (−7) = 7."
+            r"A la m la multiplica −7, con su signo. Su recíproco es $-\dfrac{1}{7}$, y "
+            "−49 ÷ (−7) = 7."
         ),
         "fb_q02_e6_trap": (
             "Con x + 4 = 10, pasar el 4 sumando da 14, y 14 + 4 no es 10. Ese es el error "

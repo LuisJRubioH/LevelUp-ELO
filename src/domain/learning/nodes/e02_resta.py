@@ -43,7 +43,7 @@ CONTENT = {
                 "tipo": "diagnostico",
                 "prompt": r"¿Cuánto vale $6-11$?",
                 "options": [
-                    {"id": "minus_five", "text": "-5", "latex": r"-5"},
+                    {"id": "minus_five", "text": "−5", "latex": r"-5"},
                     {"id": "five", "text": "5", "latex": r"5"},
                     {"id": "cannot", "text": "No se puede: 6 es menor que 11"},
                 ],
@@ -196,7 +196,7 @@ CONTENT = {
                 "Escribo la resta: 0 − (−4).",
                 "Restar es sumar el opuesto, y el opuesto de −4 es +4: 0 + 4.",
                 "0 + 4 = 4. Quitar algo que colgaba POR DEBAJO de la línea sube la cuenta.",
-                "Por eso menos por menos da más: no es una regla arbitraria, es qué pasa al retirar un déficit.",
+                "Por eso restar un negativo hace subir la cuenta: no es una regla arbitraria, es lo que pasa al retirar una deuda.",
             ],
             "solution": r"$0-(-4)=4$",
         },
@@ -231,8 +231,8 @@ CONTENT = {
             },
             "explain_prompt": "¿Por qué 12 − 7 no responde la pregunta del cliente? Escribe la resta correcta.",
             "steps": [
-                "Comprueba al revés: si al cliente le sobraran 5, tendría 12 óbolos, no 7.",
-                "12 − 7 responde otra pregunta: cuánto le queda al ARCA de la Casa, no al cliente.",
+                "Comprueba al revés: si después de pagar los 12 le sobraran 5, habría llegado con 5 + 12 = 17 óbolos, no con 7.",
+                "12 − 7 responde otra pregunta: cuánto le FALTA por pagar después de entregar sus 7, no cuánto le sobra.",
                 "La resta correcta es 7 − 12 = −5, y el signo dice quién le debe a quién.",
             ],
             "solution": (
@@ -358,13 +358,13 @@ CONTENT = {
             "id": "E4",
             "kind": "single_select",
             "tipo": "detecta_error",
-            "prompt": "Un escriba anota «5 - 9 = 4». ¿Dónde está el error?",
+            "prompt": r"Un escriba anota «$5-9=4$». ¿Dónde está el error?",
             "options": [
-                {"id": "swapped", "text": "Restó al revés: hizo 9 - 5. Lo correcto es -4"},
+                {"id": "swapped", "text": r"Restó al revés: hizo $9-5$. Lo correcto es $-4$"},
                 {"id": "arith", "text": "Se equivocó en la aritmética: da 14"},
                 {
                     "id": "sign_only",
-                    "text": "El resultado debía ser 4 pero con otro signo por casualidad",
+                    "text": "El 4 está bien; el signo es solo un detalle de escritura",
                 },
                 {"id": "none", "text": "Ningún error, está bien"},
             ],
@@ -393,7 +393,10 @@ CONTENT = {
             "confidence": "fija",
             "prompt": r"¿Es verdadera o falsa? «Para cualesquiera $a$ y $b$: $a-b=b-a$.»",
             "options": [
-                {"id": "false_opposite", "text": "Falsa: dan opuestos, salvo cuando a = b"},
+                {
+                    "id": "false_opposite",
+                    "text": "Falsa: siempre dan opuestos, y solo coinciden cuando a = b",
+                },
                 {"id": "true", "text": "Verdadera: el orden no importa, como en la suma"},
                 {"id": "false_never", "text": "Falsa: nunca pueden coincidir"},
                 {"id": "true_positive", "text": "Verdadera solo si los dos son positivos"},
@@ -517,7 +520,7 @@ CONTENT = {
         ),
     },
     "abstraction_question": {
-        "prompt": "¿Qué comparten los tres casos trabajados en este nodo?",
+        "prompt": "¿Qué comparten los tres casos trabajados en esta lección?",
         "thumbnails": [r"7-12", r"0-(-4)", r"12-7"],
         "options": [
             {
@@ -543,7 +546,7 @@ CONTENT = {
         "statement": (
             "La cuenta del cliente cierra así en el muro: empezó debiendo 34 óbolos, "
             "pagó 20, y luego se le retiró una deuda de 9 que ya estaba saldada. "
-            "¿Cuánto debe al final?"
+            "¿Cómo queda su saldo al final, con su signo?"
         ),
         "polya": {
             "comprender": "Parto de −34, se paga 20 y se retira una deuda de 9. Me piden el saldo final.",
@@ -584,7 +587,7 @@ CONTENT = {
                 "tipo": "diagnostico",
                 "prompt": r"¿Cuánto vale $4-13$?",
                 "options": [
-                    {"id": "minus_nine", "text": "-9", "latex": r"-9"},
+                    {"id": "minus_nine", "text": "−9", "latex": r"-9"},
                     {"id": "nine", "text": "9", "latex": r"9"},
                     {"id": "cannot", "text": "No se puede"},
                 ],
@@ -632,8 +635,8 @@ CONTENT = {
             "5 − 9 como suma del opuesto y resuélvela."
         ),
         "fb_e02_e4_sign_only": (
-            "No es casualidad: el signo sale de que el minuendo es menor que el sustraendo. "
-            "→ Di qué resultado da 5 − 9 y por qué."
+            "El signo no es un detalle: sale de que el minuendo es menor que el sustraendo, "
+            "y 4 y −4 son números distintos. → Di qué resultado da 5 − 9 y por qué."
         ),
         "fb_e02_e4_none": (
             "Compruébalo: si 5 − 9 fuera 4, entonces 4 + 9 debería dar 5. → Calcula 4 + 9."
@@ -658,7 +661,7 @@ CONTENT = {
     },
     "closing": (
         "Restar es sumar el opuesto, y el orden manda. Aquí se rompió el primer peldaño de "
-        "la escalera. En el nodo siguiente vas a ver qué le pasa a la multiplicación cuando "
+        "la escalera. En la lección siguiente vas a ver qué le pasa a la multiplicación cuando "
         "el factor no es un número de contar."
     ),
     "validation_status": "F2_E02_11bloques",
