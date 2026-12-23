@@ -95,6 +95,7 @@ CONTENT = {
     },
     # --- Bloque 3 · Apertura de KatIA + intento genuino -----------------------
     "katia": {
+        "image": "/leccion/14-alg-n7-china/v02-muralla-katia.webp",
         "eyebrow": "KatIA · En la muralla de la ladera",
         "title": "El tramo que quedó tendido",
         "body": (
@@ -246,7 +247,8 @@ CONTENT = {
             ),
             "latex": r"m=\dfrac{6-2}{9-1}=\dfrac{4}{8}=\dfrac{1}{2}",
             "trap": True,
-            "image_slot": False,
+            "image_slot": True,
+            "image": "/leccion/14-alg-n7-china/v02-trampa-estacas.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"m=\dfrac{\Delta x}{\Delta y}=\dfrac{1}{2}",
             "error_note": (
