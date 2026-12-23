@@ -5480,6 +5480,1094 @@
         ]
     },
     {
+        "id": "OLI11-TG10-dcc0142280",
+        "content": "Un sector circular tiene radio $6$ cm y ángulo central $\\pi/3$ rad. ¿Cuál es su área?",
+        "difficulty": 750,
+        "topic": "Ángulos y su medida",
+        "subtopic": "arco y sector",
+        "options": [
+            "$6\\pi$ cm²",
+            "$2\\pi$ cm²",
+            "$12\\pi$ cm²",
+            "$36\\pi$ cm²"
+        ],
+        "correct_option": "$6\\pi$ cm²",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-de8f58d5c8",
+        "content": "Un arco de $15$ cm pertenece a una circunferencia de radio $5$ cm. ¿Cuánto mide, en radianes, el ángulo central que abarca?",
+        "difficulty": 950,
+        "topic": "Ángulos y su medida",
+        "subtopic": "arco y sector",
+        "options": [
+            "$\\frac{1}{3}$ rad",
+            "$3$ rad",
+            "$75$ rad",
+            "$3^\\circ$"
+        ],
+        "correct_option": "$3$ rad",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-0ad5ea3e31",
+        "content": "Una pista circular tiene radio $50$ m. Un corredor recorre $\\frac{2}{5}$ de vuelta. ¿Cuántos metros recorre?",
+        "difficulty": 1150,
+        "topic": "Ángulos y su medida",
+        "subtopic": "arco y sector",
+        "options": [
+            "$20\\pi$ m",
+            "$100\\pi$ m",
+            "$40\\pi$ m",
+            "$20$ m"
+        ],
+        "correct_option": "$40\\pi$ m",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-4806238706",
+        "content": "Martín dice que si se duplica el radio de un sector y se mantiene el ángulo, su área también se duplica. ¿Qué es correcto?",
+        "difficulty": 1250,
+        "topic": "Ángulos y su medida",
+        "subtopic": "arco y sector",
+        "options": [
+            "Tiene razón: el área es proporcional al radio",
+            "El área no cambia, porque el ángulo es el mismo",
+            "El área se multiplica por $2\\pi$",
+            "El área se multiplica por $4$, porque depende del cuadrado del radio"
+        ],
+        "correct_option": "El área se multiplica por $4$, porque depende del cuadrado del radio",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-a707593a6a",
+        "content": "¿Cuál es el ángulo de referencia de $\\frac{7\\pi}{6}$?",
+        "difficulty": 800,
+        "topic": "Ángulos y su medida",
+        "subtopic": "ángulo de referencia y coterminales",
+        "options": [
+            "$\\frac{\\pi}{6}$",
+            "$\\frac{5\\pi}{6}$",
+            "$\\frac{7\\pi}{6}$",
+            "$\\frac{\\pi}{3}$"
+        ],
+        "correct_option": "$\\frac{\\pi}{6}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-8a94efaba9",
+        "content": "¿Cuál de estos ángulos es coterminal con $-50^\\circ$?",
+        "difficulty": 900,
+        "topic": "Ángulos y su medida",
+        "subtopic": "ángulo de referencia y coterminales",
+        "options": [
+            "$50^\\circ$",
+            "$310^\\circ$",
+            "$130^\\circ$",
+            "$230^\\circ$"
+        ],
+        "correct_option": "$310^\\circ$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-d32188d548",
+        "content": "Un ángulo en posición normal mide $-\\frac{11\\pi}{4}$. ¿En qué cuadrante termina y cuál es su ángulo de referencia?",
+        "difficulty": 1100,
+        "topic": "Ángulos y su medida",
+        "subtopic": "ángulo de referencia y coterminales",
+        "options": [
+            "Segundo cuadrante, $\\frac{\\pi}{4}$",
+            "Cuarto cuadrante, $\\frac{3\\pi}{4}$",
+            "Tercer cuadrante, $\\frac{\\pi}{4}$",
+            "Primer cuadrante, $\\frac{\\pi}{4}$"
+        ],
+        "correct_option": "Tercer cuadrante, $\\frac{\\pi}{4}$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-f5008305f8",
+        "content": "Sofía afirma que $400^\\circ$ y $-320^\\circ$ son coterminales porque la suma de sus valores absolutos es $720^\\circ$. ¿Qué es correcto?",
+        "difficulty": 1250,
+        "topic": "Ángulos y su medida",
+        "subtopic": "ángulo de referencia y coterminales",
+        "options": [
+            "No son coterminales, porque uno es positivo y el otro negativo",
+            "Son coterminales porque la suma de valores absolutos es múltiplo de $360^\\circ$, como dice ella",
+            "No son coterminales, porque $400^\\circ$ pasa de una vuelta",
+            "Son coterminales, pero porque su diferencia, $720^\\circ$, es múltiplo de $360^\\circ$"
+        ],
+        "correct_option": "Son coterminales, pero porque su diferencia, $720^\\circ$, es múltiplo de $360^\\circ$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-db374ab987",
+        "content": "Una rueda gira a $3$ revoluciones por segundo. ¿Cuál es su velocidad angular en rad/s?",
+        "difficulty": 800,
+        "topic": "Ángulos y su medida",
+        "subtopic": "velocidad angular",
+        "options": [
+            "$6\\pi$ rad/s",
+            "$3\\pi$ rad/s",
+            "$3$ rad/s",
+            "$\\frac{3}{2\\pi}$ rad/s"
+        ],
+        "correct_option": "$6\\pi$ rad/s",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-a42868c794",
+        "content": "Un ventilador gira a $10\\pi$ rad/s. ¿Cuántas vueltas da en un minuto?",
+        "difficulty": 950,
+        "topic": "Ángulos y su medida",
+        "subtopic": "velocidad angular",
+        "options": [
+            "$5$ vueltas",
+            "$300$ vueltas",
+            "$600$ vueltas",
+            "$600\\pi$ vueltas"
+        ],
+        "correct_option": "$300$ vueltas",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-afaf4badaf",
+        "content": "La rueda de una bicicleta tiene radio $0{,}35$ m y gira a $20$ rad/s. Si la rueda no resbala, ¿a qué rapidez avanza la bicicleta?",
+        "difficulty": 1150,
+        "topic": "Ángulos y su medida",
+        "subtopic": "velocidad angular",
+        "options": [
+            "$57{,}1$ m/s",
+            "$14$ m/s",
+            "$7$ m/s",
+            "$44$ m/s"
+        ],
+        "correct_option": "$7$ m/s",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-dcbf0ef329",
+        "content": "En un carrusel, Ana va a $2$ m del centro y Beto a $4$ m. Beto dice que, como dan la vuelta al mismo tiempo, los dos van igual de rápido. ¿Qué es correcto?",
+        "difficulty": 1250,
+        "topic": "Ángulos y su medida",
+        "subtopic": "velocidad angular",
+        "options": [
+            "Tiene razón: los dos tienen la misma rapidez lineal",
+            "Ana va más rápido, porque está más cerca del centro",
+            "Beto tiene el doble de velocidad angular",
+            "Tienen la misma velocidad angular, pero la rapidez lineal de Beto es el doble"
+        ],
+        "correct_option": "Tienen la misma velocidad angular, pero la rapidez lineal de Beto es el doble",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-7b83e91805",
+        "content": "Dos lados de un triángulo miden $8$ cm y $5$ cm y forman un ángulo de $30^\\circ$. ¿Cuál es su área?",
+        "difficulty": 800,
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "área de un triángulo",
+        "options": [
+            "$10$ cm²",
+            "$20$ cm²",
+            "$10\\sqrt{3}$ cm²",
+            "$40$ cm²"
+        ],
+        "correct_option": "$10$ cm²",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-7eebdb801a",
+        "content": "Un triángulo tiene área $12$ m² y dos de sus lados miden $6$ m y $8$ m. ¿Cuánto vale el seno del ángulo que forman esos lados?",
+        "difficulty": 1000,
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "área de un triángulo",
+        "options": [
+            "$\\frac{1}{4}$",
+            "$\\frac{1}{2}$",
+            "$2$",
+            "$\\frac{\\sqrt{3}}{2}$"
+        ],
+        "correct_option": "$\\frac{1}{2}$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-24b2989801",
+        "content": "Un terreno triangular tiene lados de $20$ m y $30$ m que forman un ángulo de $150^\\circ$. Un bulto de abono cubre $25$ m². ¿Cuántos bultos se necesitan como mínimo?",
+        "difficulty": 1150,
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "área de un triángulo",
+        "options": [
+            "$12$ bultos",
+            "$11$ bultos",
+            "$6$ bultos",
+            "$24$ bultos"
+        ],
+        "correct_option": "$6$ bultos",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-97bf6ead56",
+        "content": "Dos triángulos tienen lados de $5$ m y $7$ m; en el primero forman $40^\\circ$ y en el segundo $140^\\circ$. Juan dice que el segundo tiene más área porque su ángulo es mayor. ¿Qué es correcto?",
+        "difficulty": 1300,
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "área de un triángulo",
+        "options": [
+            "Tiene razón: el área crece con el ángulo",
+            "El primero tiene más área porque su ángulo es agudo",
+            "No se pueden comparar sin conocer el tercer lado",
+            "Tienen la misma área, porque $\\sin40^\\circ=\\sin140^\\circ$"
+        ],
+        "correct_option": "Tienen la misma área, porque $\\sin40^\\circ=\\sin140^\\circ$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-4903144552",
+        "content": "La altura de una cabina de noria es $h(t)=10-8\\cos\\left(\\frac{\\pi t}{6}\\right)$ m, con $t$ en minutos. ¿Cuál es la razón de cambio media de la altura entre $t=0$ y $t=6$?",
+        "difficulty": 800,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "razón de cambio",
+        "options": [
+            "$\\frac{8}{3}$ m/min",
+            "$16$ m/min",
+            "$3$ m/min",
+            "$0$ m/min"
+        ],
+        "correct_option": "$\\frac{8}{3}$ m/min",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-7279b964f7",
+        "content": "Con $T(h)=20+5\\sin\\left(\\frac{\\pi h}{12}\\right)$ °C, ¿cuál es la razón de cambio media de la temperatura entre $h=0$ y $h=6$?",
+        "difficulty": 900,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "razón de cambio",
+        "options": [
+            "$5$ °C/h",
+            "$\\frac{5}{6}$ °C/h",
+            "$\\frac{25}{6}$ °C/h",
+            "$\\frac{6}{5}$ °C/h"
+        ],
+        "correct_option": "$\\frac{5}{6}$ °C/h",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-fee9c959fd",
+        "content": "La altura de una cabina de noria es $h(t)=12-10\\cos\\left(\\frac{\\pi t}{4}\\right)$ m, con $t$ en minutos. ¿En cuál de estos intervalos la cabina sube más metros?",
+        "difficulty": 1100,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "razón de cambio",
+        "options": [
+            "Entre $t=0$ y $t=1$",
+            "Entre $t=3$ y $t=4$",
+            "Entre $t=1$ y $t=2$",
+            "Entre $t=4$ y $t=5$"
+        ],
+        "correct_option": "Entre $t=1$ y $t=2$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-7f719e3e2c",
+        "content": "Para $y=\\sin x$, Laura dice que la razón de cambio media entre $0$ y $\\pi$ es $0$, así que la función no cambió en ese intervalo. ¿Qué es correcto?",
+        "difficulty": 1250,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "razón de cambio",
+        "options": [
+            "Tiene razón: si la razón media es $0$, la función es constante",
+            "La razón media es $\\frac{1}{\\pi}$, no $0$",
+            "La razón media es $\\frac{2}{\\pi}$, no $0$",
+            "La razón media es $0$ porque $\\sin0=\\sin\\pi$, pero la función sí cambió: subió hasta $1$ y volvió a bajar"
+        ],
+        "correct_option": "La razón media es $0$ porque $\\sin0=\\sin\\pi$, pero la función sí cambió: subió hasta $1$ y volvió a bajar",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-e5adbe75b5",
+        "content": "¿Cuál es el valor principal de $\\arccos\\left(\\frac{\\sqrt{2}}{2}\\right)$?",
+        "difficulty": 750,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "funciones inversas",
+        "options": [
+            "$\\frac{\\pi}{4}$",
+            "$\\frac{3\\pi}{4}$",
+            "$-\\frac{\\pi}{4}$",
+            "$\\frac{7\\pi}{4}$"
+        ],
+        "correct_option": "$\\frac{\\pi}{4}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-2dac025e3a",
+        "content": "¿Cuál es el valor principal de $\\arctan(-\\sqrt{3})$?",
+        "difficulty": 900,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "funciones inversas",
+        "options": [
+            "$\\frac{2\\pi}{3}$",
+            "$-\\frac{\\pi}{3}$",
+            "$\\frac{5\\pi}{3}$",
+            "$-\\frac{\\pi}{6}$"
+        ],
+        "correct_option": "$-\\frac{\\pi}{3}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-1d27130f8d",
+        "content": "Una escalera de $5$ m se apoya en una pared y su base queda a $2{,}5$ m de la pared. ¿Qué ángulo forma la escalera con el suelo?",
+        "difficulty": 1100,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "funciones inversas",
+        "options": [
+            "$\\arcsin\\left(\\frac{1}{2}\\right)=30^\\circ$",
+            "$\\arctan\\left(\\frac{1}{2}\\right)\\approx26{,}6^\\circ$",
+            "$\\arccos\\left(\\frac{1}{2}\\right)=60^\\circ$",
+            "$\\arccos(2)$"
+        ],
+        "correct_option": "$\\arccos\\left(\\frac{1}{2}\\right)=60^\\circ$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-889830153c",
+        "content": "Pedro afirma que $\\arcsin(\\sin x)=x$ para todo número real $x$. ¿Qué es correcto?",
+        "difficulty": 1300,
+        "topic": "Funciones trigonométricas",
+        "subtopic": "funciones inversas",
+        "options": [
+            "Tiene razón: son funciones inversas",
+            "Solo vale para $x$ en $[0,\\pi]$",
+            "Nunca vale, porque el arcoseno no es una función",
+            "Solo vale para $x$ en $\\left[-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right]$; por ejemplo, $\\arcsin(\\sin\\pi)=0$"
+        ],
+        "correct_option": "Solo vale para $x$ en $\\left[-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right]$; por ejemplo, $\\arcsin(\\sin\\pi)=0$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-f07d52f3c8",
+        "content": "Si $\\cos\\theta=\\frac{3}{5}$ y $\\theta$ es agudo, ¿cuánto vale $\\cos(2\\theta)$?",
+        "difficulty": 850,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "ángulo doble y medio",
+        "options": [
+            "$-\\frac{7}{25}$",
+            "$\\frac{6}{5}$",
+            "$\\frac{7}{25}$",
+            "$\\frac{24}{25}$"
+        ],
+        "correct_option": "$-\\frac{7}{25}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-9299454727",
+        "content": "Con la fórmula del ángulo medio y $30^\\circ$, ¿cuál es el valor exacto de $\\cos15^\\circ$?",
+        "difficulty": 1000,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "ángulo doble y medio",
+        "options": [
+            "$\\frac{\\sqrt{2-\\sqrt{3}}}{2}$",
+            "$\\frac{\\sqrt{2+\\sqrt{3}}}{2}$",
+            "$\\frac{\\sqrt{3}}{4}$",
+            "$\\frac{2+\\sqrt{3}}{4}$"
+        ],
+        "correct_option": "$\\frac{\\sqrt{2+\\sqrt{3}}}{2}$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-804b56cd18",
+        "content": "El alcance de un proyectil es $R=\\frac{v^2\\sin(2\\theta)}{g}$. Si $\\sin\\theta=\\frac{4}{5}$ con $\\theta$ agudo, ¿qué fracción de $\\frac{v^2}{g}$ alcanza?",
+        "difficulty": 1150,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "ángulo doble y medio",
+        "options": [
+            "$\\frac{8}{5}$",
+            "$\\frac{4}{5}$",
+            "$\\frac{24}{25}$",
+            "$\\frac{7}{25}$"
+        ],
+        "correct_option": "$\\frac{24}{25}$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-38533d961e",
+        "content": "Camilo dice que $\\sin(2x)=2\\sin x$ porque «el 2 sale del seno». ¿Qué valor de $x$ muestra que se equivoca?",
+        "difficulty": 1300,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "ángulo doble y medio",
+        "options": [
+            "$x=0$: $\\sin0=0=2\\sin0$",
+            "$x=\\pi$: $\\sin2\\pi=0=2\\sin\\pi$",
+            "Ninguno: la igualdad es una identidad",
+            "$x=\\frac{\\pi}{2}$: $\\sin\\pi=0$, pero $2\\sin\\frac{\\pi}{2}=2$"
+        ],
+        "correct_option": "$x=\\frac{\\pi}{2}$: $\\sin\\pi=0$, pero $2\\sin\\frac{\\pi}{2}=2$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-d0701a041b",
+        "content": "Para $\\sin x\\neq0$, ¿a qué expresión es igual $\\frac{1-\\cos^2x}{\\sin x}$?",
+        "difficulty": 850,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "verificación de identidades",
+        "options": [
+            "$\\sin x$",
+            "$\\cos x$",
+            "$1-\\cos x$",
+            "$\\tan x$"
+        ],
+        "correct_option": "$\\sin x$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-59e2a28065",
+        "content": "Para verificar $\\tan x+\\cot x=\\sec x\\csc x$ (con $\\sin x\\cos x\\neq0$), se escribe $\\frac{\\sin x}{\\cos x}+\\frac{\\cos x}{\\sin x}$. ¿Cuál es el paso correcto que sigue?",
+        "difficulty": 1000,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "verificación de identidades",
+        "options": [
+            "$\\frac{\\sin x+\\cos x}{\\cos x+\\sin x}=1$",
+            "$\\frac{\\sin^2x+\\cos^2x}{\\sin x\\cos x}=\\frac{1}{\\sin x\\cos x}$",
+            "$\\frac{\\sin x\\cos x}{\\cos x\\sin x}=1$",
+            "$\\frac{\\sin^2x+\\cos^2x}{\\sin x+\\cos x}$"
+        ],
+        "correct_option": "$\\frac{\\sin^2x+\\cos^2x}{\\sin x\\cos x}=\\frac{1}{\\sin x\\cos x}$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-bc3ec595b8",
+        "content": "Para probar que $\\cos^2x-\\sin^2x=1-2\\sin^2x$ es una identidad, Lucía comprueba $x=0$ y $x=\\frac{\\pi}{2}$; como se cumple en los dos, concluye que es identidad. ¿Qué es correcto?",
+        "difficulty": 1200,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "verificación de identidades",
+        "options": [
+            "Tiene razón: dos valores bastan para cualquier identidad",
+            "Le faltó un tercer valor para que fuera válido",
+            "Probar valores no basta; hay que transformar un lado en el otro, por ejemplo con $\\cos^2x=1-\\sin^2x$",
+            "No es identidad, porque falla en $x=\\frac{\\pi}{4}$"
+        ],
+        "correct_option": "Probar valores no basta; hay que transformar un lado en el otro, por ejemplo con $\\cos^2x=1-\\sin^2x$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-26c551af07",
+        "content": "Para $\\cos x\\neq0$, ¿cuál de estas igualdades es una identidad?",
+        "difficulty": 1300,
+        "topic": "Identidades y ecuaciones trigonométricas",
+        "subtopic": "verificación de identidades",
+        "options": [
+            "$\\sec x-\\tan x=1$",
+            "$\\sec^2x+\\tan^2x=1$",
+            "$\\tan^2x-\\sec^2x=1$",
+            "$\\sec^2x-\\tan^2x=1$"
+        ],
+        "correct_option": "$\\sec^2x-\\tan^2x=1$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-d4f8536caf",
+        "content": "¿Cuál es la distancia entre $A=(1,2)$ y $B=(7,10)$?",
+        "difficulty": 750,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "distancia y punto medio",
+        "options": [
+            "$10$",
+            "$100$",
+            "$14$",
+            "$\\sqrt{14}$"
+        ],
+        "correct_option": "$10$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-fd04f4da0f",
+        "content": "El punto medio de $\\overline{PQ}$ es $M=(2,-1)$ y $P=(-3,4)$. ¿Cuáles son las coordenadas de $Q$?",
+        "difficulty": 850,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "distancia y punto medio",
+        "options": [
+            "$\\left(-\\frac{1}{2},\\frac{3}{2}\\right)$",
+            "$(7,-6)$",
+            "$(5,-5)$",
+            "$(-1,3)$"
+        ],
+        "correct_option": "$(7,-6)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-3d62efbbba",
+        "content": "En un mapa medido en kilómetros, una casa está en $(-1,2)$ y una escuela en $(11,7)$. Un niño camina en línea recta de una a otra a $4$ km/h. ¿Cuánto tarda?",
+        "difficulty": 1050,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "distancia y punto medio",
+        "options": [
+            "$4$ h $15$ min",
+            "$3$ h $25$ min",
+            "$3$ h $15$ min",
+            "$42$ h $15$ min"
+        ],
+        "correct_option": "$3$ h $15$ min",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-7a5980744c",
+        "content": "Juan dice que el punto $(4,5)$ está a la misma distancia de $A=(0,2)$ y de $B=(8,2)$ porque su coordenada $x$ es el promedio de $0$ y $8$. ¿Qué es correcto?",
+        "difficulty": 1200,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "distancia y punto medio",
+        "options": [
+            "No: solo el punto medio $(4,2)$ está a la misma distancia de los dos",
+            "No: las distancias son $5$ y $\\sqrt{41}$",
+            "Tiene razón, pero solo porque $5$ es el promedio de las $y$",
+            "Tiene razón: $A$ y $B$ tienen la misma $y$, así que todo punto con $x=4$ está a la misma distancia de los dos"
+        ],
+        "correct_option": "Tiene razón: $A$ y $B$ tienen la misma $y$, así que todo punto con $x=4$ está a la misma distancia de los dos",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-26cd3831dd",
+        "content": "¿Cuál es la pendiente de la recta $3x+2y=6$?",
+        "difficulty": 800,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "la recta",
+        "options": [
+            "$-\\frac{3}{2}$",
+            "$\\frac{3}{2}$",
+            "$3$",
+            "$-\\frac{2}{3}$"
+        ],
+        "correct_option": "$-\\frac{3}{2}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-31da7b4683",
+        "content": "¿Qué recta es paralela a $y=-2x+5$ y pasa por $(1,4)$?",
+        "difficulty": 950,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "la recta",
+        "options": [
+            "$y=\\frac{1}{2}x+\\frac{7}{2}$",
+            "$y=-2x+6$",
+            "$y=-2x+4$",
+            "$y=-2x+5$"
+        ],
+        "correct_option": "$y=-2x+6$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-bf855ef23d",
+        "content": "Un taxi cobra un valor fijo más un valor por kilómetro: $3$ km cuestan $10\\,000$ pesos y $8$ km, $20\\,000$ pesos. ¿Cuál es el valor fijo, el que se cobra con $0$ km?",
+        "difficulty": 1100,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "la recta",
+        "options": [
+            "$2\\,000$ pesos",
+            "$3\\,333$ pesos",
+            "$4\\,000$ pesos",
+            "$0$ pesos"
+        ],
+        "correct_option": "$4\\,000$ pesos",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-8dae0e8723",
+        "content": "Ana dice que las rectas $y=2x+1$ y $y=-2x+1$ son perpendiculares porque sus pendientes tienen signos opuestos. ¿Qué es correcto?",
+        "difficulty": 1250,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "la recta",
+        "options": [
+            "Tiene razón: basta que las pendientes tengan signos opuestos",
+            "Son paralelas, porque cortan el eje $y$ en el mismo punto",
+            "Son perpendiculares, porque se cortan en $(0,1)$",
+            "No son perpendiculares: el producto de sus pendientes es $-4$, no $-1$"
+        ],
+        "correct_option": "No son perpendiculares: el producto de sus pendientes es $-4$, no $-1$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-673d98c48c",
+        "content": "¿Cuál es la ecuación de la circunferencia de centro $(-2,3)$ y radio $4$?",
+        "difficulty": 850,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "circunferencia",
+        "options": [
+            "$(x+2)^2+(y-3)^2=16$",
+            "$(x-2)^2+(y+3)^2=16$",
+            "$(x+2)^2+(y-3)^2=4$",
+            "$(x+2)^2+(y-3)^2=8$"
+        ],
+        "correct_option": "$(x+2)^2+(y-3)^2=16$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-d472357ccb",
+        "content": "¿El punto $(4,6)$ está dentro, sobre o fuera de la circunferencia $(x-1)^2+(y-2)^2=25$?",
+        "difficulty": 1000,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "circunferencia",
+        "options": [
+            "Dentro, porque $4<5$",
+            "Sobre la circunferencia, porque está a $5$ del centro",
+            "Fuera, porque $(4-1)+(6-2)=7>5$",
+            "Fuera, porque $25>5$"
+        ],
+        "correct_option": "Sobre la circunferencia, porque está a $5$ del centro",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-7ee7f6edbb",
+        "content": "Una antena en $(3,-1)$, en un plano medido en kilómetros, da señal hasta $5$ km, borde incluido. ¿Cuál de estos puntos queda sin señal?",
+        "difficulty": 1150,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "circunferencia",
+        "options": [
+            "$(6,3)$",
+            "$(0,2)$",
+            "$(7,3)$",
+            "$(3,4)$"
+        ],
+        "correct_option": "$(7,3)$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-f06efebc9f",
+        "content": "Andrés dice que $x^2+y^2-4x+6y+20=0$ es una circunferencia de centro $(2,-3)$. ¿Qué es correcto?",
+        "difficulty": 1350,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "circunferencia",
+        "options": [
+            "Tiene razón, y su radio es $\\sqrt{7}$",
+            "Tiene razón, y su radio es $\\sqrt{20}$",
+            "Es una circunferencia de centro $(-2,3)$",
+            "No representa ninguna circunferencia: al completar cuadrados queda $(x-2)^2+(y+3)^2=-7$"
+        ],
+        "correct_option": "No representa ninguna circunferencia: al completar cuadrados queda $(x-2)^2+(y+3)^2=-7$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-0ccee3de80",
+        "content": "¿Cuál es la directriz de la parábola $y^2=8x$?",
+        "difficulty": 850,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "parábola",
+        "options": [
+            "$x=-2$",
+            "$x=2$",
+            "$y=-2$",
+            "$x=-8$"
+        ],
+        "correct_option": "$x=-2$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-6d7fde94e1",
+        "content": "¿Hacia dónde abre la parábola $(x+1)^2=-6(y-2)$ y cuál es su vértice?",
+        "difficulty": 1000,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "parábola",
+        "options": [
+            "Hacia arriba; vértice $(-1,2)$",
+            "Hacia abajo; vértice $(-1,2)$",
+            "Hacia abajo; vértice $(1,-2)$",
+            "Hacia la izquierda; vértice $(-1,2)$"
+        ],
+        "correct_option": "Hacia abajo; vértice $(-1,2)$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-c019997d99",
+        "content": "Una antena parabólica mide $1$ m de diámetro y $0{,}125$ m de profundidad; su vértice está en el origen y su eje es vertical. ¿A qué altura sobre el vértice va el receptor, en el foco?",
+        "difficulty": 1200,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "parábola",
+        "options": [
+            "$2$ m",
+            "$0{,}125$ m",
+            "$0{,}5$ m",
+            "$0{,}25$ m"
+        ],
+        "correct_option": "$0{,}5$ m",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-37ef61c571",
+        "content": "Marta dice que en $x^2=-12y$ el foco está en $(0,3)$, porque $4p=12$ da $p=3$. ¿Qué es correcto?",
+        "difficulty": 1300,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "parábola",
+        "options": [
+            "Tiene razón: el foco es $(0,3)$",
+            "El foco es $(-3,0)$",
+            "El foco es $(0,-12)$",
+            "El foco es $(0,-3)$: $4p=-12$ y la parábola abre hacia abajo"
+        ],
+        "correct_option": "El foco es $(0,-3)$: $4p=-12$ y la parábola abre hacia abajo",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-9fed808529",
+        "content": "¿Cuánto mide el eje mayor de la elipse $\\frac{x^2}{36}+\\frac{y^2}{20}=1$?",
+        "difficulty": 900,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "elipse",
+        "options": [
+            "$12$",
+            "$6$",
+            "$36$",
+            "$2\\sqrt{20}$"
+        ],
+        "correct_option": "$12$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-1428992bcb",
+        "content": "Una elipse tiene centro en el origen, vértices en $(\\pm5,0)$ y focos en $(\\pm3,0)$. ¿Cuál es su ecuación?",
+        "difficulty": 1050,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "elipse",
+        "options": [
+            "$\\frac{x^2}{25}+\\frac{y^2}{9}=1$",
+            "$\\frac{x^2}{25}+\\frac{y^2}{16}=1$",
+            "$\\frac{x^2}{25}+\\frac{y^2}{34}=1$",
+            "$\\frac{x^2}{5}+\\frac{y^2}{4}=1$"
+        ],
+        "correct_option": "$\\frac{x^2}{25}+\\frac{y^2}{16}=1$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-8afe52c6e8",
+        "content": "Un arco semielíptico de un puente mide $20$ m de base y $6$ m de altura en el centro. ¿Qué altura tiene a $5$ m del centro?",
+        "difficulty": 1250,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "elipse",
+        "options": [
+            "$4{,}5$ m",
+            "$3$ m",
+            "$3\\sqrt{3}\\approx5{,}2$ m",
+            "$27$ m"
+        ],
+        "correct_option": "$3\\sqrt{3}\\approx5{,}2$ m",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-8db097c595",
+        "content": "Luis afirma que $\\frac{x^2}{9}+\\frac{y^2}{9}=1$ no es una elipse, porque los denominadores son iguales. ¿Qué es correcto?",
+        "difficulty": 1400,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "elipse",
+        "options": [
+            "Tiene razón: no representa ninguna cónica",
+            "Es una elipse con focos en $(\\pm3,0)$",
+            "Es una hipérbola, porque $a=b$",
+            "Es una circunferencia de radio $3$: la elipse con $a=b$, cuyos focos coinciden con el centro"
+        ],
+        "correct_option": "Es una circunferencia de radio $3$: la elipse con $a=b$, cuyos focos coinciden con el centro",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-dd3e4e85a7",
+        "content": "¿Cuáles son las asíntotas de $\\frac{x^2}{9}-\\frac{y^2}{4}=1$?",
+        "difficulty": 950,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "hipérbola",
+        "options": [
+            "$y=\\pm\\frac{2}{3}x$",
+            "$y=\\pm\\frac{3}{2}x$",
+            "$y=\\pm\\frac{4}{9}x$",
+            "$y=\\pm\\frac{9}{4}x$"
+        ],
+        "correct_option": "$y=\\pm\\frac{2}{3}x$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-81e994f0dd",
+        "content": "¿Cuáles son los vértices de la hipérbola $\\frac{y^2}{16}-\\frac{x^2}{9}=1$?",
+        "difficulty": 1100,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "hipérbola",
+        "options": [
+            "$(\\pm4,0)$",
+            "$(0,\\pm4)$",
+            "$(0,\\pm5)$",
+            "$(\\pm3,0)$"
+        ],
+        "correct_option": "$(0,\\pm4)$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-739d20333a",
+        "content": "Un punto $P$ se mueve de modo que la diferencia de sus distancias a $F_1=(-5,0)$ y $F_2=(5,0)$ es siempre $8$. ¿Qué ecuación describe sus posiciones posibles?",
+        "difficulty": 1300,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "hipérbola",
+        "options": [
+            "$\\frac{x^2}{16}+\\frac{y^2}{9}=1$",
+            "$\\frac{x^2}{64}-\\frac{y^2}{25}=1$",
+            "$\\frac{x^2}{16}-\\frac{y^2}{9}=1$",
+            "$\\frac{x^2}{16}-\\frac{y^2}{41}=1$"
+        ],
+        "correct_option": "$\\frac{x^2}{16}-\\frac{y^2}{9}=1$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-a12e38fdf3",
+        "content": "Rita dice que la hipérbola $\\frac{x^2}{4}-\\frac{y^2}{4}=1$ tiene asíntotas perpendiculares. ¿Qué es correcto?",
+        "difficulty": 1400,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "hipérbola",
+        "options": [
+            "No: las asíntotas de una hipérbola son paralelas",
+            "No: sus asíntotas son $y=\\pm4x$",
+            "No tiene asíntotas, porque $a=b$",
+            "Tiene razón: sus asíntotas son $y=x$ y $y=-x$, y el producto de sus pendientes es $-1$"
+        ],
+        "correct_option": "Tiene razón: sus asíntotas son $y=x$ y $y=-x$, y el producto de sus pendientes es $-1$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-51ac018cfd",
+        "content": "¿Qué cónica es la gráfica de $y=2x^2-3x+1$?",
+        "difficulty": 900,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "reconocer la cónica",
+        "options": [
+            "Una parábola",
+            "Una elipse",
+            "Una hipérbola",
+            "Una circunferencia"
+        ],
+        "correct_option": "Una parábola",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-367bbe68ac",
+        "content": "¿Qué cónica representa $9x^2-4y^2=36$?",
+        "difficulty": 1100,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "reconocer la cónica",
+        "options": [
+            "Una elipse de semiejes $2$ y $3$",
+            "Una hipérbola",
+            "Una parábola",
+            "Una circunferencia de radio $6$"
+        ],
+        "correct_option": "Una hipérbola",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-51179bbfb3",
+        "content": "¿Cuál de estas ecuaciones es una circunferencia?",
+        "difficulty": 1200,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "reconocer la cónica",
+        "options": [
+            "$2x^2+y^2-8x=0$",
+            "$x^2-y^2-8x=0$",
+            "$2x^2+2y^2-8x=0$",
+            "$x^2+2y-8x=0$"
+        ],
+        "correct_option": "$2x^2+2y^2-8x=0$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-ed55dff779",
+        "content": "Marco dice que $x^2+4y^2=0$ es una elipse porque los coeficientes de $x^2$ y $y^2$ son positivos y distintos. ¿Qué es correcto?",
+        "difficulty": 1350,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "reconocer la cónica",
+        "options": [
+            "Tiene razón: es una elipse de semiejes $1$ y $2$",
+            "Es una hipérbola",
+            "Es una parábola, porque no tiene término independiente",
+            "Es una elipse degenerada: el único punto que la cumple es $(0,0)$"
+        ],
+        "correct_option": "Es una elipse degenerada: el único punto que la cumple es $(0,0)$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-1100c0bdf3",
+        "content": "Se traslada el punto $P=(-2,5)$ con el vector $(4,-3)$. ¿Dónde queda?",
+        "difficulty": 900,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "transformaciones en el plano",
+        "options": [
+            "$(2,2)$",
+            "$(-6,8)$",
+            "$(2,8)$",
+            "$(-8,-15)$"
+        ],
+        "correct_option": "$(2,2)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-986835ef65",
+        "content": "Se refleja el punto $Q=(3,-4)$ sobre la recta $y=x$. ¿Dónde queda?",
+        "difficulty": 1000,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "transformaciones en el plano",
+        "options": [
+            "$(4,-3)$",
+            "$(-4,3)$",
+            "$(-3,4)$",
+            "$(3,4)$"
+        ],
+        "correct_option": "$(-4,3)$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-fde092c36b",
+        "content": "Se gira el punto $R=(5,2)$ $90^\\circ$ en sentido horario alrededor del origen. ¿Dónde queda?",
+        "difficulty": 1150,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "transformaciones en el plano",
+        "options": [
+            "$(-2,5)$",
+            "$(-5,-2)$",
+            "$(2,-5)$",
+            "$(5,-2)$"
+        ],
+        "correct_option": "$(2,-5)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-TG10-e14e8e8dfb",
+        "content": "Sara dice que trasladar un punto y después reflejarlo sobre el eje $x$ da lo mismo que reflejarlo primero y trasladarlo después. Con $P=(1,2)$ y el vector $(0,3)$, ¿qué es correcto?",
+        "difficulty": 1350,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "transformaciones en el plano",
+        "options": [
+            "Tiene razón: en los dos órdenes queda $(1,-5)$",
+            "Tiene razón: en los dos órdenes queda $(1,1)$",
+            "No da lo mismo: un orden da $(1,-5)$ y el otro $(-1,1)$",
+            "No da lo mismo: un orden da $(1,-5)$ y el otro $(1,1)$"
+        ],
+        "correct_option": "No da lo mismo: un orden da $(1,-5)$ y el otro $(1,1)$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
         "id": "OLI11-TG10-db67b89033",
         "content": "La válvula de una rueda de bicicleta de radio $35$ cm está tocando el suelo en $t=0$, y la rueda da una vuelta cada $0{,}5$ s. ¿Qué función da la altura $h$ de la válvula sobre el suelo, en cm, a los $t$ segundos?",
         "difficulty": 1000,
@@ -10245,6 +11333,346 @@
         "correct_option": "$f^{-1}(x)=\\dfrac{3x+1}{x-2}$, para $x\\ne2$",
         "tags": [
             "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-d69ad3bb63",
+        "content": "De estos cuatro números, solo uno es irracional. ¿Cuál es?",
+        "difficulty": 750,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "sistemas numéricos",
+        "options": [
+            "$\\sqrt{50}$",
+            "$\\sqrt{49}$",
+            "$0{,}\\overline{3}$",
+            "$-\\frac{7}{3}$"
+        ],
+        "correct_option": "$\\sqrt{50}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-4b67152053",
+        "content": "¿A qué conjuntos pertenece $-\\frac{12}{4}$?",
+        "difficulty": 900,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "sistemas numéricos",
+        "options": [
+            "Solo a $\\mathbb{Q}$, porque está escrito como fracción",
+            "$\\mathbb{Z}$, $\\mathbb{Q}$ y $\\mathbb{R}$",
+            "$\\mathbb{N}$, $\\mathbb{Z}$, $\\mathbb{Q}$ y $\\mathbb{R}$",
+            "Solo a $\\mathbb{R}$"
+        ],
+        "correct_option": "$\\mathbb{Z}$, $\\mathbb{Q}$ y $\\mathbb{R}$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-078593a320",
+        "content": "¿Qué fracción es igual a $0{,}\\overline{45}$?",
+        "difficulty": 1000,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "sistemas numéricos",
+        "options": [
+            "$\\frac{9}{20}$",
+            "$\\frac{1}{2}$",
+            "$\\frac{5}{11}$",
+            "$\\frac{41}{90}$"
+        ],
+        "correct_option": "$\\frac{5}{11}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-64b374f4a6",
+        "content": "Diana dice que la suma de dos números irracionales siempre es irracional. ¿Qué es correcto?",
+        "difficulty": 1200,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "sistemas numéricos",
+        "options": [
+            "Es verdadero: la suma conserva los decimales infinitos no periódicos",
+            "Es falso: $\\sqrt{2}+\\sqrt{3}$ es racional",
+            "Es verdadero solo para raíces cuadradas",
+            "Es falso: $\\sqrt{2}+(-\\sqrt{2})=0$, que es racional"
+        ],
+        "correct_option": "Es falso: $\\sqrt{2}+(-\\sqrt{2})=0$, que es racional",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-91d698ed16",
+        "content": "¿Qué intervalo representa $-3\\le x<2$?",
+        "difficulty": 800,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "intervalos",
+        "options": [
+            "$[-3,2)$",
+            "$(-3,2]$",
+            "$(-3,2)$",
+            "$[-3,2]$"
+        ],
+        "correct_option": "$[-3,2)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-099358417a",
+        "content": "Sean $A=(-\\infty,3]$ y $B=(-1,5)$. ¿Cuál es $A\\cup B$?",
+        "difficulty": 1000,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "intervalos",
+        "options": [
+            "$(-1,3]$",
+            "$(-\\infty,5)$",
+            "$(-\\infty,3]$",
+            "$(-\\infty,5]$"
+        ],
+        "correct_option": "$(-\\infty,5)$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-58dd18a96a",
+        "content": "Un medicamento se conserva entre $2$ °C y $8$ °C, extremos incluidos. Una nevera marca $5\\pm2$ °C. ¿Qué intervalo de temperaturas puede tener la nevera, y se conserva siempre el medicamento?",
+        "difficulty": 1100,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "intervalos",
+        "options": [
+            "$[3,7]$; no, porque no llega a $8$ °C",
+            "$[2,8]$; sí, porque coincide",
+            "$[3,7]$; sí, porque está dentro de $[2,8]$",
+            "$(3,7)$; no, porque excluye los extremos"
+        ],
+        "correct_option": "$[3,7]$; sí, porque está dentro de $[2,8]$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-bb37a5260c",
+        "content": "Mateo dice que $[2,5]\\cap[5,9]=\\varnothing$, porque los intervalos «solo se tocan». ¿Qué es correcto?",
+        "difficulty": 1250,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "intervalos",
+        "options": [
+            "Tiene razón: la intersección es vacía",
+            "La intersección es $[2,9]$",
+            "La intersección es $(5,5)$",
+            "La intersección es $\\{5\\}$: los dos intervalos incluyen el $5$"
+        ],
+        "correct_option": "La intersección es $\\{5\\}$: los dos intervalos incluyen el $5$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-47809d8390",
+        "content": "La gráfica de $g(x)=\\sqrt{x+2}-3$ se obtiene de la de $f(x)=\\sqrt{x}$ desplazándola:",
+        "difficulty": 800,
+        "topic": "Funciones",
+        "subtopic": "transformaciones de gráficas",
+        "options": [
+            "$2$ unidades a la izquierda y $3$ hacia abajo",
+            "$2$ unidades a la derecha y $3$ hacia abajo",
+            "$2$ unidades a la izquierda y $3$ hacia arriba",
+            "$3$ unidades a la izquierda y $2$ hacia abajo"
+        ],
+        "correct_option": "$2$ unidades a la izquierda y $3$ hacia abajo",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-853b514815",
+        "content": "El punto $(4,-1)$ está en la gráfica de $f$. ¿Qué punto está en la gráfica de $g(x)=f(-x)+2$?",
+        "difficulty": 1000,
+        "topic": "Funciones",
+        "subtopic": "transformaciones de gráficas",
+        "options": [
+            "$(4,1)$",
+            "$(-4,1)$",
+            "$(-4,-3)$",
+            "$(-4,-1)$"
+        ],
+        "correct_option": "$(-4,1)$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-e783f5ce73",
+        "content": "Una rampa tiene perfil $h(x)$. Se quiere otra igual, el doble de alta y corrida $3$ m a la derecha. ¿Qué función la describe?",
+        "difficulty": 1150,
+        "topic": "Funciones",
+        "subtopic": "transformaciones de gráficas",
+        "options": [
+            "$2h(x+3)$",
+            "$h(2x-3)$",
+            "$2h(x-3)$",
+            "$2h(x)-3$"
+        ],
+        "correct_option": "$2h(x-3)$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-2fae176aa0",
+        "content": "Elena dice que $f(2x)$ estira la gráfica de $f$ horizontalmente al doble. ¿Qué es correcto?",
+        "difficulty": 1300,
+        "topic": "Funciones",
+        "subtopic": "transformaciones de gráficas",
+        "options": [
+            "Tiene razón: el punto $(a,b)$ pasa a $(2a,b)$",
+            "La estira verticalmente al doble",
+            "La desplaza $2$ unidades a la izquierda",
+            "La comprime a la mitad: el punto $(a,b)$ de $f$ pasa a $\\left(\\frac{a}{2},b\\right)$"
+        ],
+        "correct_option": "La comprime a la mitad: el punto $(a,b)$ de $f$ pasa a $\\left(\\frac{a}{2},b\\right)$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-c707a2203d",
+        "content": "Resuelve $\\log_3(x-1)=2$.",
+        "difficulty": 800,
+        "topic": "Funciones",
+        "subtopic": "exponencial y logarítmica",
+        "options": [
+            "$x=10$",
+            "$x=7$",
+            "$x=9$",
+            "$x=3$"
+        ],
+        "correct_option": "$x=10$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-edc16ef0f0",
+        "content": "¿Cuál es el dominio de $f(x)=\\ln(5-x)$?",
+        "difficulty": 1000,
+        "topic": "Funciones",
+        "subtopic": "exponencial y logarítmica",
+        "options": [
+            "$(5,\\infty)$",
+            "$(-\\infty,5)$",
+            "$(-\\infty,5]$",
+            "Todos los reales"
+        ],
+        "correct_option": "$(-\\infty,5)$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-509f492a19",
+        "content": "Un cultivo de bacterias se duplica cada $3$ horas. Si hoy hay $500$, ¿cuántas habrá dentro de $12$ horas?",
+        "difficulty": 1200,
+        "topic": "Funciones",
+        "subtopic": "exponencial y logarítmica",
+        "options": [
+            "$4\\,000$",
+            "$2\\,000$",
+            "$8\\,000$",
+            "$6\\,000$"
+        ],
+        "correct_option": "$8\\,000$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-e157fc5f78",
+        "content": "Tomás dice que $\\log(a+b)=\\log a+\\log b$. ¿Qué ejemplo muestra que se equivoca?",
+        "difficulty": 1300,
+        "topic": "Funciones",
+        "subtopic": "exponencial y logarítmica",
+        "options": [
+            "$a=b=0$: los dos lados valen $0$",
+            "$a=b=10$: los dos lados valen $2$",
+            "Ninguno: es una propiedad de los logaritmos",
+            "$a=b=1$: $\\log2\\neq\\log1+\\log1=0$"
+        ],
+        "correct_option": "$a=b=1$: $\\log2\\neq\\log1+\\log1=0$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-d06d52c0ba",
+        "content": "¿Cuáles son las coordenadas cartesianas del punto polar $\\left(6,\\frac{\\pi}{2}\\right)$?",
+        "difficulty": 800,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "$(0,6)$",
+            "$(6,0)$",
+            "$(0,-6)$",
+            "$\\left(3,3\\sqrt{3}\\right)$"
+        ],
+        "correct_option": "$(0,6)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-5bff6197a4",
+        "content": "Escribe $(1,-\\sqrt{3})$ en coordenadas polares con $r>0$ y $0\\le\\theta<2\\pi$.",
+        "difficulty": 1000,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "$\\left(2,-\\frac{\\pi}{3}\\right)$",
+            "$\\left(2,\\frac{5\\pi}{3}\\right)$",
+            "$\\left(2,\\frac{2\\pi}{3}\\right)$",
+            "$\\left(4,\\frac{5\\pi}{3}\\right)$"
+        ],
+        "correct_option": "$\\left(2,\\frac{5\\pi}{3}\\right)$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-a9c2b8e56b",
+        "content": "¿Qué curva describe la ecuación polar $r=5$?",
+        "difficulty": 1150,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "La recta $x=5$",
+            "La recta que pasa por el origen con ángulo de $5$ rad",
+            "La circunferencia de centro en el origen y radio $5$",
+            "Una espiral"
+        ],
+        "correct_option": "La circunferencia de centro en el origen y radio $5$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "OLI11-PC11-7e012550ca",
+        "content": "Un faro en el origen ilumina hasta $8$ km. Un barco está en $(r,\\theta)=\\left(10,\\frac{\\pi}{6}\\right)$ y otro en $\\left(6,\\frac{4\\pi}{3}\\right)$, en kilómetros. ¿Qué es correcto?",
+        "difficulty": 1250,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "Solo el primero, porque su ángulo es menor",
+            "Los dos, porque sus ángulos están entre $0$ y $2\\pi$",
+            "Ninguno, porque el segundo está en el tercer cuadrante",
+            "Solo el segundo barco está dentro del alcance del faro"
+        ],
+        "correct_option": "Solo el segundo barco está dentro del alcance del faro",
+        "tags": [
+            "Modelación"
         ]
     },
     {

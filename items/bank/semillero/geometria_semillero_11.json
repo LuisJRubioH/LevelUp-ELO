@@ -709,6 +709,74 @@
         ]
     },
     {
+        "id": "SEM11-TG10-7b83e91805",
+        "content": "Dos lados de un triángulo miden $8$ cm y $5$ cm y forman un ángulo de $30^\\circ$. ¿Cuál es su área?",
+        "difficulty": 800,
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "área de un triángulo",
+        "options": [
+            "$10$ cm²",
+            "$20$ cm²",
+            "$10\\sqrt{3}$ cm²",
+            "$40$ cm²"
+        ],
+        "correct_option": "$10$ cm²",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "SEM11-TG10-7eebdb801a",
+        "content": "Un triángulo tiene área $12$ m² y dos de sus lados miden $6$ m y $8$ m. ¿Cuánto vale el seno del ángulo que forman esos lados?",
+        "difficulty": 1000,
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "área de un triángulo",
+        "options": [
+            "$\\frac{1}{4}$",
+            "$\\frac{1}{2}$",
+            "$2$",
+            "$\\frac{\\sqrt{3}}{2}$"
+        ],
+        "correct_option": "$\\frac{1}{2}$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "SEM11-TG10-24b2989801",
+        "content": "Un terreno triangular tiene lados de $20$ m y $30$ m que forman un ángulo de $150^\\circ$. Un bulto de abono cubre $25$ m². ¿Cuántos bultos se necesitan como mínimo?",
+        "difficulty": 1150,
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "área de un triángulo",
+        "options": [
+            "$12$ bultos",
+            "$11$ bultos",
+            "$6$ bultos",
+            "$24$ bultos"
+        ],
+        "correct_option": "$6$ bultos",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "SEM11-TG10-97bf6ead56",
+        "content": "Dos triángulos tienen lados de $5$ m y $7$ m; en el primero forman $40^\\circ$ y en el segundo $140^\\circ$. Juan dice que el segundo tiene más área porque su ángulo es mayor. ¿Qué es correcto?",
+        "difficulty": 1300,
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "área de un triángulo",
+        "options": [
+            "Tiene razón: el área crece con el ángulo",
+            "El primero tiene más área porque su ángulo es agudo",
+            "No se pueden comparar sin conocer el tercer lado",
+            "Tienen la misma área, porque $\\sin40^\\circ=\\sin140^\\circ$"
+        ],
+        "correct_option": "Tienen la misma área, porque $\\sin40^\\circ=\\sin140^\\circ$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
         "id": "SEM11-TG10-de232b2854",
         "content": "Un lote triangular tiene dos lados de $6$ m y $10$ m que forman un ángulo de $30^\\circ$. ¿Cuál es su área?",
         "difficulty": 850,
@@ -1562,6 +1630,550 @@
             "$\\left(6,-2\\right)$; $\\left(5,-4\\right)$."
         ],
         "correct_option": "$\\left(6,-2\\right)$; $\\left(5,-4\\right)$.",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "SEM11-TG10-d4f8536caf",
+        "content": "¿Cuál es la distancia entre $A=(1,2)$ y $B=(7,10)$?",
+        "difficulty": 750,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "distancia y punto medio",
+        "options": [
+            "$10$",
+            "$100$",
+            "$14$",
+            "$\\sqrt{14}$"
+        ],
+        "correct_option": "$10$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "SEM11-TG10-fd04f4da0f",
+        "content": "El punto medio de $\\overline{PQ}$ es $M=(2,-1)$ y $P=(-3,4)$. ¿Cuáles son las coordenadas de $Q$?",
+        "difficulty": 850,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "distancia y punto medio",
+        "options": [
+            "$\\left(-\\frac{1}{2},\\frac{3}{2}\\right)$",
+            "$(7,-6)$",
+            "$(5,-5)$",
+            "$(-1,3)$"
+        ],
+        "correct_option": "$(7,-6)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "SEM11-TG10-3d62efbbba",
+        "content": "En un mapa medido en kilómetros, una casa está en $(-1,2)$ y una escuela en $(11,7)$. Un niño camina en línea recta de una a otra a $4$ km/h. ¿Cuánto tarda?",
+        "difficulty": 1050,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "distancia y punto medio",
+        "options": [
+            "$4$ h $15$ min",
+            "$3$ h $25$ min",
+            "$3$ h $15$ min",
+            "$42$ h $15$ min"
+        ],
+        "correct_option": "$3$ h $15$ min",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "SEM11-TG10-7a5980744c",
+        "content": "Juan dice que el punto $(4,5)$ está a la misma distancia de $A=(0,2)$ y de $B=(8,2)$ porque su coordenada $x$ es el promedio de $0$ y $8$. ¿Qué es correcto?",
+        "difficulty": 1200,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "distancia y punto medio",
+        "options": [
+            "No: solo el punto medio $(4,2)$ está a la misma distancia de los dos",
+            "No: las distancias son $5$ y $\\sqrt{41}$",
+            "Tiene razón, pero solo porque $5$ es el promedio de las $y$",
+            "Tiene razón: $A$ y $B$ tienen la misma $y$, así que todo punto con $x=4$ está a la misma distancia de los dos"
+        ],
+        "correct_option": "Tiene razón: $A$ y $B$ tienen la misma $y$, así que todo punto con $x=4$ está a la misma distancia de los dos",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "SEM11-TG10-26cd3831dd",
+        "content": "¿Cuál es la pendiente de la recta $3x+2y=6$?",
+        "difficulty": 800,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "la recta",
+        "options": [
+            "$-\\frac{3}{2}$",
+            "$\\frac{3}{2}$",
+            "$3$",
+            "$-\\frac{2}{3}$"
+        ],
+        "correct_option": "$-\\frac{3}{2}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "SEM11-TG10-31da7b4683",
+        "content": "¿Qué recta es paralela a $y=-2x+5$ y pasa por $(1,4)$?",
+        "difficulty": 950,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "la recta",
+        "options": [
+            "$y=\\frac{1}{2}x+\\frac{7}{2}$",
+            "$y=-2x+6$",
+            "$y=-2x+4$",
+            "$y=-2x+5$"
+        ],
+        "correct_option": "$y=-2x+6$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "SEM11-TG10-bf855ef23d",
+        "content": "Un taxi cobra un valor fijo más un valor por kilómetro: $3$ km cuestan $10\\,000$ pesos y $8$ km, $20\\,000$ pesos. ¿Cuál es el valor fijo, el que se cobra con $0$ km?",
+        "difficulty": 1100,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "la recta",
+        "options": [
+            "$2\\,000$ pesos",
+            "$3\\,333$ pesos",
+            "$4\\,000$ pesos",
+            "$0$ pesos"
+        ],
+        "correct_option": "$4\\,000$ pesos",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "SEM11-TG10-8dae0e8723",
+        "content": "Ana dice que las rectas $y=2x+1$ y $y=-2x+1$ son perpendiculares porque sus pendientes tienen signos opuestos. ¿Qué es correcto?",
+        "difficulty": 1250,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "la recta",
+        "options": [
+            "Tiene razón: basta que las pendientes tengan signos opuestos",
+            "Son paralelas, porque cortan el eje $y$ en el mismo punto",
+            "Son perpendiculares, porque se cortan en $(0,1)$",
+            "No son perpendiculares: el producto de sus pendientes es $-4$, no $-1$"
+        ],
+        "correct_option": "No son perpendiculares: el producto de sus pendientes es $-4$, no $-1$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "SEM11-TG10-673d98c48c",
+        "content": "¿Cuál es la ecuación de la circunferencia de centro $(-2,3)$ y radio $4$?",
+        "difficulty": 850,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "circunferencia",
+        "options": [
+            "$(x+2)^2+(y-3)^2=16$",
+            "$(x-2)^2+(y+3)^2=16$",
+            "$(x+2)^2+(y-3)^2=4$",
+            "$(x+2)^2+(y-3)^2=8$"
+        ],
+        "correct_option": "$(x+2)^2+(y-3)^2=16$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "SEM11-TG10-d472357ccb",
+        "content": "¿El punto $(4,6)$ está dentro, sobre o fuera de la circunferencia $(x-1)^2+(y-2)^2=25$?",
+        "difficulty": 1000,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "circunferencia",
+        "options": [
+            "Dentro, porque $4<5$",
+            "Sobre la circunferencia, porque está a $5$ del centro",
+            "Fuera, porque $(4-1)+(6-2)=7>5$",
+            "Fuera, porque $25>5$"
+        ],
+        "correct_option": "Sobre la circunferencia, porque está a $5$ del centro",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "SEM11-TG10-7ee7f6edbb",
+        "content": "Una antena en $(3,-1)$, en un plano medido en kilómetros, da señal hasta $5$ km, borde incluido. ¿Cuál de estos puntos queda sin señal?",
+        "difficulty": 1150,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "circunferencia",
+        "options": [
+            "$(6,3)$",
+            "$(0,2)$",
+            "$(7,3)$",
+            "$(3,4)$"
+        ],
+        "correct_option": "$(7,3)$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "SEM11-TG10-f06efebc9f",
+        "content": "Andrés dice que $x^2+y^2-4x+6y+20=0$ es una circunferencia de centro $(2,-3)$. ¿Qué es correcto?",
+        "difficulty": 1350,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "circunferencia",
+        "options": [
+            "Tiene razón, y su radio es $\\sqrt{7}$",
+            "Tiene razón, y su radio es $\\sqrt{20}$",
+            "Es una circunferencia de centro $(-2,3)$",
+            "No representa ninguna circunferencia: al completar cuadrados queda $(x-2)^2+(y+3)^2=-7$"
+        ],
+        "correct_option": "No representa ninguna circunferencia: al completar cuadrados queda $(x-2)^2+(y+3)^2=-7$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "SEM11-TG10-0ccee3de80",
+        "content": "¿Cuál es la directriz de la parábola $y^2=8x$?",
+        "difficulty": 850,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "parábola",
+        "options": [
+            "$x=-2$",
+            "$x=2$",
+            "$y=-2$",
+            "$x=-8$"
+        ],
+        "correct_option": "$x=-2$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "SEM11-TG10-6d7fde94e1",
+        "content": "¿Hacia dónde abre la parábola $(x+1)^2=-6(y-2)$ y cuál es su vértice?",
+        "difficulty": 1000,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "parábola",
+        "options": [
+            "Hacia arriba; vértice $(-1,2)$",
+            "Hacia abajo; vértice $(-1,2)$",
+            "Hacia abajo; vértice $(1,-2)$",
+            "Hacia la izquierda; vértice $(-1,2)$"
+        ],
+        "correct_option": "Hacia abajo; vértice $(-1,2)$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "SEM11-TG10-c019997d99",
+        "content": "Una antena parabólica mide $1$ m de diámetro y $0{,}125$ m de profundidad; su vértice está en el origen y su eje es vertical. ¿A qué altura sobre el vértice va el receptor, en el foco?",
+        "difficulty": 1200,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "parábola",
+        "options": [
+            "$2$ m",
+            "$0{,}125$ m",
+            "$0{,}5$ m",
+            "$0{,}25$ m"
+        ],
+        "correct_option": "$0{,}5$ m",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "SEM11-TG10-37ef61c571",
+        "content": "Marta dice que en $x^2=-12y$ el foco está en $(0,3)$, porque $4p=12$ da $p=3$. ¿Qué es correcto?",
+        "difficulty": 1300,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "parábola",
+        "options": [
+            "Tiene razón: el foco es $(0,3)$",
+            "El foco es $(-3,0)$",
+            "El foco es $(0,-12)$",
+            "El foco es $(0,-3)$: $4p=-12$ y la parábola abre hacia abajo"
+        ],
+        "correct_option": "El foco es $(0,-3)$: $4p=-12$ y la parábola abre hacia abajo",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "SEM11-TG10-9fed808529",
+        "content": "¿Cuánto mide el eje mayor de la elipse $\\frac{x^2}{36}+\\frac{y^2}{20}=1$?",
+        "difficulty": 900,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "elipse",
+        "options": [
+            "$12$",
+            "$6$",
+            "$36$",
+            "$2\\sqrt{20}$"
+        ],
+        "correct_option": "$12$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "SEM11-TG10-1428992bcb",
+        "content": "Una elipse tiene centro en el origen, vértices en $(\\pm5,0)$ y focos en $(\\pm3,0)$. ¿Cuál es su ecuación?",
+        "difficulty": 1050,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "elipse",
+        "options": [
+            "$\\frac{x^2}{25}+\\frac{y^2}{9}=1$",
+            "$\\frac{x^2}{25}+\\frac{y^2}{16}=1$",
+            "$\\frac{x^2}{25}+\\frac{y^2}{34}=1$",
+            "$\\frac{x^2}{5}+\\frac{y^2}{4}=1$"
+        ],
+        "correct_option": "$\\frac{x^2}{25}+\\frac{y^2}{16}=1$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "SEM11-TG10-8afe52c6e8",
+        "content": "Un arco semielíptico de un puente mide $20$ m de base y $6$ m de altura en el centro. ¿Qué altura tiene a $5$ m del centro?",
+        "difficulty": 1250,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "elipse",
+        "options": [
+            "$4{,}5$ m",
+            "$3$ m",
+            "$3\\sqrt{3}\\approx5{,}2$ m",
+            "$27$ m"
+        ],
+        "correct_option": "$3\\sqrt{3}\\approx5{,}2$ m",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "SEM11-TG10-8db097c595",
+        "content": "Luis afirma que $\\frac{x^2}{9}+\\frac{y^2}{9}=1$ no es una elipse, porque los denominadores son iguales. ¿Qué es correcto?",
+        "difficulty": 1400,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "elipse",
+        "options": [
+            "Tiene razón: no representa ninguna cónica",
+            "Es una elipse con focos en $(\\pm3,0)$",
+            "Es una hipérbola, porque $a=b$",
+            "Es una circunferencia de radio $3$: la elipse con $a=b$, cuyos focos coinciden con el centro"
+        ],
+        "correct_option": "Es una circunferencia de radio $3$: la elipse con $a=b$, cuyos focos coinciden con el centro",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "SEM11-TG10-dd3e4e85a7",
+        "content": "¿Cuáles son las asíntotas de $\\frac{x^2}{9}-\\frac{y^2}{4}=1$?",
+        "difficulty": 950,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "hipérbola",
+        "options": [
+            "$y=\\pm\\frac{2}{3}x$",
+            "$y=\\pm\\frac{3}{2}x$",
+            "$y=\\pm\\frac{4}{9}x$",
+            "$y=\\pm\\frac{9}{4}x$"
+        ],
+        "correct_option": "$y=\\pm\\frac{2}{3}x$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "SEM11-TG10-81e994f0dd",
+        "content": "¿Cuáles son los vértices de la hipérbola $\\frac{y^2}{16}-\\frac{x^2}{9}=1$?",
+        "difficulty": 1100,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "hipérbola",
+        "options": [
+            "$(\\pm4,0)$",
+            "$(0,\\pm4)$",
+            "$(0,\\pm5)$",
+            "$(\\pm3,0)$"
+        ],
+        "correct_option": "$(0,\\pm4)$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "SEM11-TG10-739d20333a",
+        "content": "Un punto $P$ se mueve de modo que la diferencia de sus distancias a $F_1=(-5,0)$ y $F_2=(5,0)$ es siempre $8$. ¿Qué ecuación describe sus posiciones posibles?",
+        "difficulty": 1300,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "hipérbola",
+        "options": [
+            "$\\frac{x^2}{16}+\\frac{y^2}{9}=1$",
+            "$\\frac{x^2}{64}-\\frac{y^2}{25}=1$",
+            "$\\frac{x^2}{16}-\\frac{y^2}{9}=1$",
+            "$\\frac{x^2}{16}-\\frac{y^2}{41}=1$"
+        ],
+        "correct_option": "$\\frac{x^2}{16}-\\frac{y^2}{9}=1$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "SEM11-TG10-a12e38fdf3",
+        "content": "Rita dice que la hipérbola $\\frac{x^2}{4}-\\frac{y^2}{4}=1$ tiene asíntotas perpendiculares. ¿Qué es correcto?",
+        "difficulty": 1400,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "hipérbola",
+        "options": [
+            "No: las asíntotas de una hipérbola son paralelas",
+            "No: sus asíntotas son $y=\\pm4x$",
+            "No tiene asíntotas, porque $a=b$",
+            "Tiene razón: sus asíntotas son $y=x$ y $y=-x$, y el producto de sus pendientes es $-1$"
+        ],
+        "correct_option": "Tiene razón: sus asíntotas son $y=x$ y $y=-x$, y el producto de sus pendientes es $-1$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "SEM11-TG10-51ac018cfd",
+        "content": "¿Qué cónica es la gráfica de $y=2x^2-3x+1$?",
+        "difficulty": 900,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "reconocer la cónica",
+        "options": [
+            "Una parábola",
+            "Una elipse",
+            "Una hipérbola",
+            "Una circunferencia"
+        ],
+        "correct_option": "Una parábola",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "SEM11-TG10-367bbe68ac",
+        "content": "¿Qué cónica representa $9x^2-4y^2=36$?",
+        "difficulty": 1100,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "reconocer la cónica",
+        "options": [
+            "Una elipse de semiejes $2$ y $3$",
+            "Una hipérbola",
+            "Una parábola",
+            "Una circunferencia de radio $6$"
+        ],
+        "correct_option": "Una hipérbola",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "SEM11-TG10-51179bbfb3",
+        "content": "¿Cuál de estas ecuaciones es una circunferencia?",
+        "difficulty": 1200,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "reconocer la cónica",
+        "options": [
+            "$2x^2+y^2-8x=0$",
+            "$x^2-y^2-8x=0$",
+            "$2x^2+2y^2-8x=0$",
+            "$x^2+2y-8x=0$"
+        ],
+        "correct_option": "$2x^2+2y^2-8x=0$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "SEM11-TG10-ed55dff779",
+        "content": "Marco dice que $x^2+4y^2=0$ es una elipse porque los coeficientes de $x^2$ y $y^2$ son positivos y distintos. ¿Qué es correcto?",
+        "difficulty": 1350,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "reconocer la cónica",
+        "options": [
+            "Tiene razón: es una elipse de semiejes $1$ y $2$",
+            "Es una hipérbola",
+            "Es una parábola, porque no tiene término independiente",
+            "Es una elipse degenerada: el único punto que la cumple es $(0,0)$"
+        ],
+        "correct_option": "Es una elipse degenerada: el único punto que la cumple es $(0,0)$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "SEM11-TG10-1100c0bdf3",
+        "content": "Se traslada el punto $P=(-2,5)$ con el vector $(4,-3)$. ¿Dónde queda?",
+        "difficulty": 900,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "transformaciones en el plano",
+        "options": [
+            "$(2,2)$",
+            "$(-6,8)$",
+            "$(2,8)$",
+            "$(-8,-15)$"
+        ],
+        "correct_option": "$(2,2)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "SEM11-TG10-986835ef65",
+        "content": "Se refleja el punto $Q=(3,-4)$ sobre la recta $y=x$. ¿Dónde queda?",
+        "difficulty": 1000,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "transformaciones en el plano",
+        "options": [
+            "$(4,-3)$",
+            "$(-4,3)$",
+            "$(-3,4)$",
+            "$(3,4)$"
+        ],
+        "correct_option": "$(-4,3)$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "SEM11-TG10-fde092c36b",
+        "content": "Se gira el punto $R=(5,2)$ $90^\\circ$ en sentido horario alrededor del origen. ¿Dónde queda?",
+        "difficulty": 1150,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "transformaciones en el plano",
+        "options": [
+            "$(-2,5)$",
+            "$(-5,-2)$",
+            "$(2,-5)$",
+            "$(5,-2)$"
+        ],
+        "correct_option": "$(2,-5)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "SEM11-TG10-e14e8e8dfb",
+        "content": "Sara dice que trasladar un punto y después reflejarlo sobre el eje $x$ da lo mismo que reflejarlo primero y trasladarlo después. Con $P=(1,2)$ y el vector $(0,3)$, ¿qué es correcto?",
+        "difficulty": 1350,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "transformaciones en el plano",
+        "options": [
+            "Tiene razón: en los dos órdenes queda $(1,-5)$",
+            "Tiene razón: en los dos órdenes queda $(1,1)$",
+            "No da lo mismo: un orden da $(1,-5)$ y el otro $(-1,1)$",
+            "No da lo mismo: un orden da $(1,-5)$ y el otro $(1,1)$"
+        ],
+        "correct_option": "No da lo mismo: un orden da $(1,-5)$ y el otro $(1,1)$",
         "tags": [
             "Argumentación"
         ]

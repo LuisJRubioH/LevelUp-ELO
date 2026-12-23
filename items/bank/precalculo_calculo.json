@@ -3054,6 +3054,550 @@
         ]
     },
     {
+        "id": "PC11-d69ad3bb63",
+        "content": "De estos cuatro números, solo uno es irracional. ¿Cuál es?",
+        "difficulty": 750,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "sistemas numéricos",
+        "options": [
+            "$\\sqrt{50}$",
+            "$\\sqrt{49}$",
+            "$0{,}\\overline{3}$",
+            "$-\\frac{7}{3}$"
+        ],
+        "correct_option": "$\\sqrt{50}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "PC11-4b67152053",
+        "content": "¿A qué conjuntos pertenece $-\\frac{12}{4}$?",
+        "difficulty": 900,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "sistemas numéricos",
+        "options": [
+            "Solo a $\\mathbb{Q}$, porque está escrito como fracción",
+            "$\\mathbb{Z}$, $\\mathbb{Q}$ y $\\mathbb{R}$",
+            "$\\mathbb{N}$, $\\mathbb{Z}$, $\\mathbb{Q}$ y $\\mathbb{R}$",
+            "Solo a $\\mathbb{R}$"
+        ],
+        "correct_option": "$\\mathbb{Z}$, $\\mathbb{Q}$ y $\\mathbb{R}$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "PC11-078593a320",
+        "content": "¿Qué fracción es igual a $0{,}\\overline{45}$?",
+        "difficulty": 1000,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "sistemas numéricos",
+        "options": [
+            "$\\frac{9}{20}$",
+            "$\\frac{1}{2}$",
+            "$\\frac{5}{11}$",
+            "$\\frac{41}{90}$"
+        ],
+        "correct_option": "$\\frac{5}{11}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "PC11-64b374f4a6",
+        "content": "Diana dice que la suma de dos números irracionales siempre es irracional. ¿Qué es correcto?",
+        "difficulty": 1200,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "sistemas numéricos",
+        "options": [
+            "Es verdadero: la suma conserva los decimales infinitos no periódicos",
+            "Es falso: $\\sqrt{2}+\\sqrt{3}$ es racional",
+            "Es verdadero solo para raíces cuadradas",
+            "Es falso: $\\sqrt{2}+(-\\sqrt{2})=0$, que es racional"
+        ],
+        "correct_option": "Es falso: $\\sqrt{2}+(-\\sqrt{2})=0$, que es racional",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "PC11-91d698ed16",
+        "content": "¿Qué intervalo representa $-3\\le x<2$?",
+        "difficulty": 800,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "intervalos",
+        "options": [
+            "$[-3,2)$",
+            "$(-3,2]$",
+            "$(-3,2)$",
+            "$[-3,2]$"
+        ],
+        "correct_option": "$[-3,2)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "PC11-099358417a",
+        "content": "Sean $A=(-\\infty,3]$ y $B=(-1,5)$. ¿Cuál es $A\\cup B$?",
+        "difficulty": 1000,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "intervalos",
+        "options": [
+            "$(-1,3]$",
+            "$(-\\infty,5)$",
+            "$(-\\infty,3]$",
+            "$(-\\infty,5]$"
+        ],
+        "correct_option": "$(-\\infty,5)$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "PC11-58dd18a96a",
+        "content": "Un medicamento se conserva entre $2$ °C y $8$ °C, extremos incluidos. Una nevera marca $5\\pm2$ °C. ¿Qué intervalo de temperaturas puede tener la nevera, y se conserva siempre el medicamento?",
+        "difficulty": 1100,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "intervalos",
+        "options": [
+            "$[3,7]$; no, porque no llega a $8$ °C",
+            "$[2,8]$; sí, porque coincide",
+            "$[3,7]$; sí, porque está dentro de $[2,8]$",
+            "$(3,7)$; no, porque excluye los extremos"
+        ],
+        "correct_option": "$[3,7]$; sí, porque está dentro de $[2,8]$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "PC11-bb37a5260c",
+        "content": "Mateo dice que $[2,5]\\cap[5,9]=\\varnothing$, porque los intervalos «solo se tocan». ¿Qué es correcto?",
+        "difficulty": 1250,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "intervalos",
+        "options": [
+            "Tiene razón: la intersección es vacía",
+            "La intersección es $[2,9]$",
+            "La intersección es $(5,5)$",
+            "La intersección es $\\{5\\}$: los dos intervalos incluyen el $5$"
+        ],
+        "correct_option": "La intersección es $\\{5\\}$: los dos intervalos incluyen el $5$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "PC11-47809d8390",
+        "content": "La gráfica de $g(x)=\\sqrt{x+2}-3$ se obtiene de la de $f(x)=\\sqrt{x}$ desplazándola:",
+        "difficulty": 800,
+        "topic": "Funciones",
+        "subtopic": "transformaciones de gráficas",
+        "options": [
+            "$2$ unidades a la izquierda y $3$ hacia abajo",
+            "$2$ unidades a la derecha y $3$ hacia abajo",
+            "$2$ unidades a la izquierda y $3$ hacia arriba",
+            "$3$ unidades a la izquierda y $2$ hacia abajo"
+        ],
+        "correct_option": "$2$ unidades a la izquierda y $3$ hacia abajo",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "PC11-853b514815",
+        "content": "El punto $(4,-1)$ está en la gráfica de $f$. ¿Qué punto está en la gráfica de $g(x)=f(-x)+2$?",
+        "difficulty": 1000,
+        "topic": "Funciones",
+        "subtopic": "transformaciones de gráficas",
+        "options": [
+            "$(4,1)$",
+            "$(-4,1)$",
+            "$(-4,-3)$",
+            "$(-4,-1)$"
+        ],
+        "correct_option": "$(-4,1)$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "PC11-e783f5ce73",
+        "content": "Una rampa tiene perfil $h(x)$. Se quiere otra igual, el doble de alta y corrida $3$ m a la derecha. ¿Qué función la describe?",
+        "difficulty": 1150,
+        "topic": "Funciones",
+        "subtopic": "transformaciones de gráficas",
+        "options": [
+            "$2h(x+3)$",
+            "$h(2x-3)$",
+            "$2h(x-3)$",
+            "$2h(x)-3$"
+        ],
+        "correct_option": "$2h(x-3)$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "PC11-2fae176aa0",
+        "content": "Elena dice que $f(2x)$ estira la gráfica de $f$ horizontalmente al doble. ¿Qué es correcto?",
+        "difficulty": 1300,
+        "topic": "Funciones",
+        "subtopic": "transformaciones de gráficas",
+        "options": [
+            "Tiene razón: el punto $(a,b)$ pasa a $(2a,b)$",
+            "La estira verticalmente al doble",
+            "La desplaza $2$ unidades a la izquierda",
+            "La comprime a la mitad: el punto $(a,b)$ de $f$ pasa a $\\left(\\frac{a}{2},b\\right)$"
+        ],
+        "correct_option": "La comprime a la mitad: el punto $(a,b)$ de $f$ pasa a $\\left(\\frac{a}{2},b\\right)$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "PC11-c707a2203d",
+        "content": "Resuelve $\\log_3(x-1)=2$.",
+        "difficulty": 800,
+        "topic": "Funciones",
+        "subtopic": "exponencial y logarítmica",
+        "options": [
+            "$x=10$",
+            "$x=7$",
+            "$x=9$",
+            "$x=3$"
+        ],
+        "correct_option": "$x=10$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "PC11-edc16ef0f0",
+        "content": "¿Cuál es el dominio de $f(x)=\\ln(5-x)$?",
+        "difficulty": 1000,
+        "topic": "Funciones",
+        "subtopic": "exponencial y logarítmica",
+        "options": [
+            "$(5,\\infty)$",
+            "$(-\\infty,5)$",
+            "$(-\\infty,5]$",
+            "Todos los reales"
+        ],
+        "correct_option": "$(-\\infty,5)$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "PC11-509f492a19",
+        "content": "Un cultivo de bacterias se duplica cada $3$ horas. Si hoy hay $500$, ¿cuántas habrá dentro de $12$ horas?",
+        "difficulty": 1200,
+        "topic": "Funciones",
+        "subtopic": "exponencial y logarítmica",
+        "options": [
+            "$4\\,000$",
+            "$2\\,000$",
+            "$8\\,000$",
+            "$6\\,000$"
+        ],
+        "correct_option": "$8\\,000$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "PC11-e157fc5f78",
+        "content": "Tomás dice que $\\log(a+b)=\\log a+\\log b$. ¿Qué ejemplo muestra que se equivoca?",
+        "difficulty": 1300,
+        "topic": "Funciones",
+        "subtopic": "exponencial y logarítmica",
+        "options": [
+            "$a=b=0$: los dos lados valen $0$",
+            "$a=b=10$: los dos lados valen $2$",
+            "Ninguno: es una propiedad de los logaritmos",
+            "$a=b=1$: $\\log2\\neq\\log1+\\log1=0$"
+        ],
+        "correct_option": "$a=b=1$: $\\log2\\neq\\log1+\\log1=0$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "PC11-d06d52c0ba",
+        "content": "¿Cuáles son las coordenadas cartesianas del punto polar $\\left(6,\\frac{\\pi}{2}\\right)$?",
+        "difficulty": 800,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "$(0,6)$",
+            "$(6,0)$",
+            "$(0,-6)$",
+            "$\\left(3,3\\sqrt{3}\\right)$"
+        ],
+        "correct_option": "$(0,6)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "PC11-5bff6197a4",
+        "content": "Escribe $(1,-\\sqrt{3})$ en coordenadas polares con $r>0$ y $0\\le\\theta<2\\pi$.",
+        "difficulty": 1000,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "$\\left(2,-\\frac{\\pi}{3}\\right)$",
+            "$\\left(2,\\frac{5\\pi}{3}\\right)$",
+            "$\\left(2,\\frac{2\\pi}{3}\\right)$",
+            "$\\left(4,\\frac{5\\pi}{3}\\right)$"
+        ],
+        "correct_option": "$\\left(2,\\frac{5\\pi}{3}\\right)$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "PC11-a9c2b8e56b",
+        "content": "¿Qué curva describe la ecuación polar $r=5$?",
+        "difficulty": 1150,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "La recta $x=5$",
+            "La recta que pasa por el origen con ángulo de $5$ rad",
+            "La circunferencia de centro en el origen y radio $5$",
+            "Una espiral"
+        ],
+        "correct_option": "La circunferencia de centro en el origen y radio $5$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "PC11-7e012550ca",
+        "content": "Un faro en el origen ilumina hasta $8$ km. Un barco está en $(r,\\theta)=\\left(10,\\frac{\\pi}{6}\\right)$ y otro en $\\left(6,\\frac{4\\pi}{3}\\right)$, en kilómetros. ¿Qué es correcto?",
+        "difficulty": 1250,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "Solo el primero, porque su ángulo es menor",
+            "Los dos, porque sus ángulos están entre $0$ y $2\\pi$",
+            "Ninguno, porque el segundo está en el tercer cuadrante",
+            "Solo el segundo barco está dentro del alcance del faro"
+        ],
+        "correct_option": "Solo el segundo barco está dentro del alcance del faro",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "PC11-02e104cc27",
+        "content": "¿Cuál es el quinto término de $a_n=\\frac{n^2}{n+1}$?",
+        "difficulty": 800,
+        "topic": "Límites y continuidad",
+        "subtopic": "sucesiones y aproximación",
+        "options": [
+            "$\\frac{25}{6}$",
+            "$\\frac{16}{5}$",
+            "$5$",
+            "$\\frac{36}{7}$"
+        ],
+        "correct_option": "$\\frac{25}{6}$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "PC11-33bb5b6e64",
+        "content": "¿A qué valor se acerca $a_n=\\frac{5n+2}{n}$ cuando $n$ crece?",
+        "difficulty": 1000,
+        "topic": "Límites y continuidad",
+        "subtopic": "sucesiones y aproximación",
+        "options": [
+            "$2$",
+            "$5$",
+            "$7$",
+            "Crece sin límite"
+        ],
+        "correct_option": "$5$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "PC11-8ce4248bdf",
+        "content": "Un ahorro empieza con $200\\,000$ pesos y cada mes se agregan $50\\,000$, sin intereses. ¿Qué término general da el saldo al final del mes $n$?",
+        "difficulty": 1200,
+        "topic": "Límites y continuidad",
+        "subtopic": "sucesiones y aproximación",
+        "options": [
+            "$a_n=50\\,000+200\\,000n$",
+            "$a_n=250\\,000n$",
+            "$a_n=200\\,000+50\\,000n$",
+            "$a_n=200\\,000\\cdot1{,}25^n$"
+        ],
+        "correct_option": "$a_n=200\\,000+50\\,000n$",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "PC11-4bf1a72692",
+        "content": "Sara dice que $a_n=(-1)^n$ tiende a $0$ porque sus términos se cancelan de dos en dos. ¿Qué es correcto?",
+        "difficulty": 1250,
+        "topic": "Límites y continuidad",
+        "subtopic": "sucesiones y aproximación",
+        "options": [
+            "Tiene razón: tiende a $0$",
+            "Tiende a $1$, porque los términos pares valen $1$",
+            "Tiende a $-1$, porque empieza en $-1$",
+            "No tiende a ningún número: alterna entre $-1$ y $1$ sin acercarse a un valor"
+        ],
+        "correct_option": "No tiende a ningún número: alterna entre $-1$ y $1$ sin acercarse a un valor",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "PC11-2e8eb3cb64",
+        "content": "Una masa vale en realidad $50$ g y se mide $49{,}5$ g. ¿Cuál es el error relativo, en porcentaje?",
+        "difficulty": 800,
+        "topic": "Límites y continuidad",
+        "subtopic": "error y precisión",
+        "options": [
+            "$1\\,\\%$",
+            "$0{,}5\\,\\%$",
+            "$0{,}01\\,\\%$",
+            "$99\\,\\%$"
+        ],
+        "correct_option": "$1\\,\\%$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "PC11-f970ab7bf2",
+        "content": "Una cinta da las medidas al milímetro más cercano y marca $34{,}7$ cm. ¿Cuál es la mayor diferencia esperable con la longitud real?",
+        "difficulty": 1000,
+        "topic": "Límites y continuidad",
+        "subtopic": "error y precisión",
+        "options": [
+            "$\\pm0{,}1$ cm",
+            "$\\pm0{,}05$ cm",
+            "$\\pm0{,}5$ cm",
+            "$\\pm1$ cm"
+        ],
+        "correct_option": "$\\pm0{,}05$ cm",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "PC11-79faff8730",
+        "content": "Se usa $\\pi\\approx3{,}14$ para calcular el perímetro de una rueda de $70$ cm de diámetro. ¿Cuál es, aproximadamente, el error absoluto del perímetro?",
+        "difficulty": 1150,
+        "topic": "Límites y continuidad",
+        "subtopic": "error y precisión",
+        "options": [
+            "$\\approx0{,}0016$ cm",
+            "$\\approx0{,}22$ cm",
+            "$\\approx0{,}11$ cm",
+            "$\\approx0{,}06$ cm"
+        ],
+        "correct_option": "$\\approx0{,}11$ cm",
+        "tags": [
+            "Modelación"
+        ]
+    },
+    {
+        "id": "PC11-3060b471db",
+        "content": "Dos medidas: $A=100\\pm1$ m y $B=5\\pm1$ m. Felipe dice que son igual de precisas porque las dos tienen un error de $1$ m. ¿Qué es correcto?",
+        "difficulty": 1250,
+        "topic": "Límites y continuidad",
+        "subtopic": "error y precisión",
+        "options": [
+            "Tiene razón: el error absoluto es el mismo",
+            "$B$ es más precisa, porque su valor es más pequeño",
+            "No se pueden comparar, porque miden cosas distintas",
+            "$A$ es más precisa: su error relativo es $1\\,\\%$ y el de $B$, $20\\,\\%$"
+        ],
+        "correct_option": "$A$ es más precisa: su error relativo es $1\\,\\%$ y el de $B$, $20\\,\\%$",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
+        "id": "PC11-c0fb0bbed9",
+        "content": "Si $f'(x)=2x-6$, ¿en qué intervalo decrece $f$?",
+        "difficulty": 850,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "gráfica a partir de la derivada",
+        "options": [
+            "$(-\\infty,3)$",
+            "$(3,\\infty)$",
+            "$(-\\infty,-3)$",
+            "$(-\\infty,6)$"
+        ],
+        "correct_option": "$(-\\infty,3)$",
+        "tags": [
+            "Rutina"
+        ]
+    },
+    {
+        "id": "PC11-a61111bcf0",
+        "content": "Si $f'(x)=x(x-2)$, ¿qué tiene $f$ en $x=2$?",
+        "difficulty": 1000,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "gráfica a partir de la derivada",
+        "options": [
+            "Un máximo local",
+            "Un mínimo local",
+            "Un punto de inflexión sin extremo",
+            "Nada especial, porque $f'(2)\\neq0$"
+        ],
+        "correct_option": "Un mínimo local",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "PC11-973e8662ac",
+        "content": "Si $f''(x)=6x-12$, ¿dónde cambia la concavidad de $f$?",
+        "difficulty": 1200,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "gráfica a partir de la derivada",
+        "options": [
+            "En $x=12$",
+            "En $x=-2$",
+            "En $x=2$",
+            "En $x=6$"
+        ],
+        "correct_option": "En $x=2$",
+        "tags": [
+            "Interpretación"
+        ]
+    },
+    {
+        "id": "PC11-16ab3f83fb",
+        "content": "Si $f'(x)=x^3$, Iván dice que $f$ tiene un punto de inflexión en $x=0$, porque $f'(0)=0$. ¿Qué es correcto?",
+        "difficulty": 1300,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "gráfica a partir de la derivada",
+        "options": [
+            "Tiene razón: $f'(0)=0$ indica inflexión",
+            "Hay un máximo local",
+            "No pasa nada en $x=0$",
+            "En $x=0$ hay un mínimo local: $f'$ pasa de negativa a positiva"
+        ],
+        "correct_option": "En $x=0$ hay un mínimo local: $f'$ pasa de negativa a positiva",
+        "tags": [
+            "Argumentación"
+        ]
+    },
+    {
         "id": "PC11-df0cea448a",
         "content": "Una tabla contiene, en este orden, $\\sqrt{64}$, $0{,}\\overline{12}$ y $\\pi$. ¿Cómo se clasifican como racionales o irracionales?",
         "difficulty": 750,
