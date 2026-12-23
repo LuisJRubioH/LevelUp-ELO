@@ -25,8 +25,9 @@ Cada lote es un archivo `Implementacion/encargos/encargo27/loteN.json` con:
 - `items`: las preguntas, **ya escritas y validadas**: cópialas tal cual, sin cambiar ni una letra;
 - `figures`: una figura por archivo, con su tipo (`kind`) y sus datos.
 
-Hoy existen el **lote 1** (14 preguntas de estadística, 7 figuras) y el **lote 2** (11 preguntas de
-geometría, 9 figuras de un tipo nuevo, `plano`: ver la Parte A2). El planeador agregará los siguientes
+Hoy existen el **lote 1** (14 preguntas de estadística, 7 figuras), el **lote 2** (11 preguntas de
+geometría, 9 figuras de un tipo nuevo, `plano`: ver la Parte A2) y el **lote 3** (9 preguntas de
+álgebra y cálculo, 4 figuras, con los agregados de la Parte A3). El planeador agregará los siguientes
 en esta misma carpeta y te pasará la frase. Haz solo los lotes que existan, en orden. El script del planeador que
 escribió y comprobó cada lote está al lado (`loteN_planeador.py`): es para revisar, no lo corras ni
 lo cambies.
@@ -113,6 +114,18 @@ lote 1. Una primitiva desconocida termina con error y dice cuál. Agrega a
 Mira cada figura antes del commit: los textos no deben montarse unos sobre otros ni salirse del
 dibujo. Si pasa, no cambies las coordenadas del lote: ajusta el tamaño del texto o el margen en el
 script y dilo en el commit.
+
+## Parte A3 · Curvas y gráficas pequeñas (en el lote 3)
+
+Tres agregados al dibujante, con su prueba cada uno:
+
+- Primitiva `polyline` (`points`, `dashed`): una línea abierta que une los puntos en orden, del mismo
+  grosor que los segmentos. Sirve para las gráficas de funciones: el planeador ya calculó los
+  puntos y los dejó dentro de los límites del dibujo.
+- `axes` acepta `label_every`: escribe el número solo en una de cada `label_every` marcas (1 si
+  falta; con 2, los pares). `x_label` y `y_label` pueden traer *mathtext* (`$x$`).
+- Cada panel de `plano_panels` puede traer su propio `axes`, igual que un `plano`.
+- En `table`, una celda con texto vacío (`""`) se dibuja vacía, con sus bordes.
 
 ## Parte B · Las preguntas, en cada lote
 
