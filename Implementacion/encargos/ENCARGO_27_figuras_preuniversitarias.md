@@ -27,7 +27,8 @@ Cada lote es un archivo `Implementacion/encargos/encargo27/loteN.json` con:
 
 Hoy existen el **lote 1** (14 preguntas de estadística, 7 figuras), el **lote 2** (11 preguntas de
 geometría, 9 figuras de un tipo nuevo, `plano`: ver la Parte A2) y el **lote 3** (9 preguntas de
-álgebra y cálculo, 4 figuras, con los agregados de la Parte A3). El planeador agregará los siguientes
+álgebra y cálculo, 4 figuras, con los agregados de la Parte A3) y el **lote 4** (12 preguntas de
+estadística, 11 figuras, con los agregados de la Parte A4). El planeador agregará los siguientes
 en esta misma carpeta y te pasará la frase. Haz solo los lotes que existan, en orden. El script del planeador que
 escribió y comprobó cada lote está al lado (`loteN_planeador.py`): es para revisar, no lo corras ni
 lo cambies.
@@ -126,6 +127,16 @@ Tres agregados al dibujante, con su prueba cada uno:
   falta; con 2, los pares). `x_label` y `y_label` pueden traer *mathtext* (`$x$`).
 - Cada panel de `plano_panels` puede traer su propio `axes`, igual que un `plano`.
 - En `table`, una celda con texto vacío (`""`) se dibuja vacía, con sus bordes.
+
+## Parte A4 · Tablas en grupo y barras con números (en el lote 4)
+
+- Tipo nuevo `table_panels`: varias tablas pequeñas en una cuadrícula de `columns` columnas, cada
+  una con su `label` encima en negrita (por ejemplo «Tabla 1»). Todas usan el mismo `header`
+  (en negrita) y cada panel trae sus `rows`. Mismo estilo que `table`, sin `title` debajo.
+- `bar_panels` (y la parte de barras de `venn3_and_bar_panels`) acepta dos datos opcionales:
+  `y_step`, la distancia entre marcas del eje y (1 si falta; en el lote 4 hay una con `y_max` 800 y
+  `y_step` 100), y `show_values`, que escribe el valor de cada barra encima de ella.
+- Un `label` de panel puede ser largo («Gráfica 1: escenario 1»): que no se salga del panel.
 
 ## Parte B · Las preguntas, en cada lote
 
