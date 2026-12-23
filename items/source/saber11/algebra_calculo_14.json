@@ -1,0 +1,136 @@
+{
+    "items": [
+        {
+            "grade": 11,
+            "topic": "Álgebra y cálculo",
+            "subtopic": "funciones y sus gráficas",
+            "generico": false,
+            "competencia": "argumentacion",
+            "contexto": "matematico",
+            "difficulty": 1100,
+            "content": "Sea $P$ la gráfica de $y=x^2+4x+6$ y sea $Q$ la gráfica de $y=x^2-2x+2$, dibujadas en el mismo plano. Considera estas afirmaciones. I: $P$ y $Q$ coinciden. II: $P$ está a la izquierda de $Q$. III: $P$ está a la derecha de $Q$. IV: $P$ está más arriba que $Q$. V: $P$ está más abajo que $Q$. ¿Cuáles son verdaderas?",
+            "options": [
+                "II y IV",
+                "Solo I",
+                "II y V",
+                "III y IV"
+            ],
+            "correct_option": "II y IV",
+            "fuente": "Adaptada de un cuadernillo de admisión universitaria, con datos y redacción cambiados"
+        },
+        {
+            "grade": 11,
+            "topic": "Álgebra y cálculo",
+            "subtopic": "funciones y sus gráficas",
+            "generico": false,
+            "competencia": "interpretacion",
+            "contexto": "matematico",
+            "difficulty": 900,
+            "content": "Una función $f$ es creciente si $f(x_1)<f(x_2)$ siempre que $x_1<x_2$. ¿Cuál de las gráficas representa una función creciente?",
+            "options": [
+                "Gráfica 3",
+                "Gráfica 1",
+                "Gráfica 2",
+                "Gráfica 4"
+            ],
+            "correct_option": "Gráfica 3",
+            "fuente": "Adaptada de un cuadernillo de admisión universitaria, con datos y redacción cambiados",
+            "image": "algebra_calculo_14_01.png"
+        },
+        {
+            "grade": 11,
+            "topic": "Álgebra y cálculo",
+            "subtopic": "relaciones lineales y razones de cambio",
+            "generico": true,
+            "competencia": "interpretacion",
+            "contexto": "matematico",
+            "difficulty": 1000,
+            "content": "¿En cuál de las gráficas la parte sombreada es el conjunto $S=\\{(x,y):\\ -2\\le x\\le 1,\\ 0\\le y\\le x+2\\}$?",
+            "options": [
+                "Gráfica 2",
+                "Gráfica 1",
+                "Gráfica 3",
+                "Gráfica 4"
+            ],
+            "correct_option": "Gráfica 2",
+            "fuente": "Adaptada de un cuadernillo de admisión universitaria, con datos y redacción cambiados",
+            "image": "algebra_calculo_14_02.png"
+        },
+        {
+            "grade": 11,
+            "topic": "Álgebra y cálculo",
+            "subtopic": "funciones y sus gráficas",
+            "generico": false,
+            "competencia": "interpretacion",
+            "contexto": "matematico",
+            "difficulty": 1100,
+            "content": "La figura muestra las gráficas de dos funciones, $f$ y $g$. Considera estas afirmaciones. I: $f(2)=g(3)=0$. II: $f(0)>g(0)$. III: $g(x)>f(x)$ para todo $x$ del intervalo $[-1,2]$. IV: $f$ y $g$ cortan el eje $x$ en un solo punto cada una. V: $f(1)>g(1)$. ¿Cuáles son verdaderas?",
+            "options": [
+                "I y III",
+                "Solo I",
+                "II y IV",
+                "III y V"
+            ],
+            "correct_option": "I y III",
+            "fuente": "Adaptada de un cuadernillo de admisión universitaria, con datos y redacción cambiados",
+            "image": "algebra_calculo_14_03.png"
+        },
+        {
+            "grade": 11,
+            "topic": "Álgebra y cálculo",
+            "subtopic": "funciones y sus gráficas",
+            "generico": false,
+            "competencia": "interpretacion",
+            "contexto": "matematico",
+            "difficulty": 1050,
+            "content": "La función $f$ está definida así: $f(x)=2-x$ si $0\\le x\\le 2$, y $f(x)=1$ si $x>2$. En las gráficas, un punto relleno pertenece a la gráfica y un punto vacío no. ¿Cuál gráfica representa bien a $f$?",
+            "options": [
+                "Gráfica 3",
+                "Gráfica 1",
+                "Gráfica 2",
+                "Gráfica 4"
+            ],
+            "correct_option": "Gráfica 3",
+            "fuente": "Adaptada de un cuadernillo de admisión universitaria, con datos y redacción cambiados",
+            "image": "algebra_calculo_14_04.png"
+        },
+        {
+            "grade": 11,
+            "topic": "Álgebra y cálculo",
+            "subtopic": "relaciones lineales y razones de cambio",
+            "generico": true,
+            "competencia": "interpretacion",
+            "contexto": "matematico",
+            "difficulty": 1050,
+            "content": "¿En cuál de las gráficas la parte sombreada representa todos los puntos $(x,y)$ que cumplen $2x-y>4$? La línea de rayas no hace parte de la región.",
+            "options": [
+                "Gráfica 4",
+                "Gráfica 1",
+                "Gráfica 2",
+                "Gráfica 3"
+            ],
+            "correct_option": "Gráfica 4",
+            "fuente": "Adaptada de un cuadernillo de admisión universitaria, con datos y redacción cambiados",
+            "image": "algebra_calculo_14_05.png"
+        },
+        {
+            "grade": 11,
+            "topic": "Álgebra y cálculo",
+            "subtopic": "funciones y sus gráficas",
+            "generico": false,
+            "competencia": "interpretacion",
+            "contexto": "laboral",
+            "difficulty": 1050,
+            "content": "Un colegio arma grupos de teatro de máximo 25 estudiantes y asigna un profesor a cada grupo. En las gráficas, un punto relleno pertenece a la gráfica y un punto vacío no. ¿Cuál gráfica muestra bien cuántos profesores necesita según el número de inscritos, hasta 100?",
+            "options": [
+                "Gráfica 4",
+                "Gráfica 1",
+                "Gráfica 2",
+                "Gráfica 3"
+            ],
+            "correct_option": "Gráfica 4",
+            "fuente": "Adaptada de una prueba de competencias genéricas, con datos y redacción cambiados",
+            "image": "algebra_calculo_14_06.png"
+        }
+    ]
+}

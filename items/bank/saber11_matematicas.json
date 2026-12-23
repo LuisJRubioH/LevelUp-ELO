@@ -4174,6 +4174,145 @@
         "image_url": "items/assets/saber11/algebra_calculo_13_07.webp"
     },
     {
+        "id": "S11-549ffec774",
+        "content": "Sea $P$ la gráfica de $y=x^2+4x+6$ y sea $Q$ la gráfica de $y=x^2-2x+2$, dibujadas en el mismo plano. Considera estas afirmaciones. I: $P$ y $Q$ coinciden. II: $P$ está a la izquierda de $Q$. III: $P$ está a la derecha de $Q$. IV: $P$ está más arriba que $Q$. V: $P$ está más abajo que $Q$. ¿Cuáles son verdaderas?",
+        "difficulty": 1100,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "II y IV",
+            "Solo I",
+            "II y V",
+            "III y IV"
+        ],
+        "correct_option": "II y IV",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-f9b6c24d7b",
+        "content": "Una función $f$ es creciente si $f(x_1)<f(x_2)$ siempre que $x_1<x_2$. ¿Cuál de las gráficas representa una función creciente?",
+        "difficulty": 900,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "Gráfica 3",
+            "Gráfica 1",
+            "Gráfica 2",
+            "Gráfica 4"
+        ],
+        "correct_option": "Gráfica 3",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_14_01.webp"
+    },
+    {
+        "id": "S11-50188905e8",
+        "content": "¿En cuál de las gráficas la parte sombreada es el conjunto $S=\\{(x,y):\\ -2\\le x\\le 1,\\ 0\\le y\\le x+2\\}$?",
+        "difficulty": 1000,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "Gráfica 2",
+            "Gráfica 1",
+            "Gráfica 3",
+            "Gráfica 4"
+        ],
+        "correct_option": "Gráfica 2",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_14_02.webp"
+    },
+    {
+        "id": "S11-3175074869",
+        "content": "La figura muestra las gráficas de dos funciones, $f$ y $g$. Considera estas afirmaciones. I: $f(2)=g(3)=0$. II: $f(0)>g(0)$. III: $g(x)>f(x)$ para todo $x$ del intervalo $[-1,2]$. IV: $f$ y $g$ cortan el eje $x$ en un solo punto cada una. V: $f(1)>g(1)$. ¿Cuáles son verdaderas?",
+        "difficulty": 1100,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "I y III",
+            "Solo I",
+            "II y IV",
+            "III y V"
+        ],
+        "correct_option": "I y III",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_14_03.webp"
+    },
+    {
+        "id": "S11-4b123cbc5a",
+        "content": "La función $f$ está definida así: $f(x)=2-x$ si $0\\le x\\le 2$, y $f(x)=1$ si $x>2$. En las gráficas, un punto relleno pertenece a la gráfica y un punto vacío no. ¿Cuál gráfica representa bien a $f$?",
+        "difficulty": 1050,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "Gráfica 3",
+            "Gráfica 1",
+            "Gráfica 2",
+            "Gráfica 4"
+        ],
+        "correct_option": "Gráfica 3",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_14_04.webp"
+    },
+    {
+        "id": "S11-68ec83997c",
+        "content": "¿En cuál de las gráficas la parte sombreada representa todos los puntos $(x,y)$ que cumplen $2x-y>4$? La línea de rayas no hace parte de la región.",
+        "difficulty": 1050,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "Gráfica 4",
+            "Gráfica 1",
+            "Gráfica 2",
+            "Gráfica 3"
+        ],
+        "correct_option": "Gráfica 4",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_14_05.webp"
+    },
+    {
+        "id": "S11-1062fbdab4",
+        "content": "Un colegio arma grupos de teatro de máximo 25 estudiantes y asigna un profesor a cada grupo. En las gráficas, un punto relleno pertenece a la gráfica y un punto vacío no. ¿Cuál gráfica muestra bien cuántos profesores necesita según el número de inscritos, hasta 100?",
+        "difficulty": 1050,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "Gráfica 4",
+            "Gráfica 1",
+            "Gráfica 2",
+            "Gráfica 3"
+        ],
+        "correct_option": "Gráfica 4",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto laboral",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_14_06.webp"
+    },
+    {
         "id": "S11-b9d420101d",
         "content": "La gráfica muestra los kilogramos de material reciclable recogidos por un barrio durante cuatro días. ¿Cuántos kilogramos más se recogieron el jueves que el martes?",
         "difficulty": 800,
