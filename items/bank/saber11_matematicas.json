@@ -3820,6 +3820,499 @@
         ]
     },
     {
+        "id": "S11-1c24bd7397",
+        "content": "Una torre tiene 12 apartamentos de dos tipos. Cada apartamento de tipo A tiene 6 ventanas y cada uno de tipo B tiene 3. Si $x$ apartamentos son de tipo A, ¿qué expresión da el número total $v$ de ventanas de la torre?",
+        "difficulty": 850,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "$v=3x+36$",
+            "$v=9x+36$",
+            "$v=6x+36$",
+            "$v=3x+12$"
+        ],
+        "correct_option": "$v=3x+36$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-e00ddcfe27",
+        "content": "Un examen de admisión tiene 40 preguntas. Cada respuesta correcta suma 4 puntos y cada respuesta incorrecta o sin contestar resta 2 puntos. Si una aspirante obtuvo 70 puntos, ¿cuántas preguntas respondió bien?",
+        "difficulty": 900,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "25",
+            "20",
+            "30",
+            "35"
+        ],
+        "correct_option": "25",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-5205139e5a",
+        "content": "¿En cuál de las gráficas están representadas las funciones $f(x)=2x-1$ y $g(x)=x^2-1$?",
+        "difficulty": 950,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "Gráfica 2",
+            "Gráfica 1",
+            "Gráfica 3",
+            "Gráfica 4"
+        ],
+        "correct_option": "Gráfica 2",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_12_01.webp"
+    },
+    {
+        "id": "S11-08972f0d48",
+        "content": "La tabla muestra a qué precio compra y a qué precio vende una casa de cambio cada unidad de cuatro monedas. Para saber con qué moneda gana más por cada peso que invierte, el gerente sigue estos pasos. 1) Resta el precio de compra del precio de venta. 2) Divide ese resultado entre el precio de compra. 3) Escoge la moneda con el mayor resultado del paso 2. ¿Qué moneda escoge?",
+        "difficulty": 1000,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "Peso mexicano",
+            "Euro",
+            "Dólar estadounidense",
+            "Real brasileño"
+        ],
+        "correct_option": "Peso mexicano",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_12_02.webp"
+    },
+    {
+        "id": "S11-2b07ec0c44",
+        "content": "En un juego de batalla naval con coordenadas, una jugadora da dos pistas sobre dónde está su barco: el punto está en la recta $y=2x+1$ y también en la recta $y=-x+7$. Su rival dice que con esas pistas no se puede saber dónde está el barco. ¿Qué se puede decir de esa afirmación?",
+        "difficulty": 950,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "Es incorrecta, porque al igualar las dos ecuaciones se encuentra el único punto en que se cortan las rectas, $(2,5)$.",
+            "Es correcta, porque una recta tiene infinitos puntos y haría falta conocer una de las coordenadas.",
+            "Es correcta, porque las dos rectas son paralelas y no se cortan.",
+            "Es incorrecta, porque basta igualar cada ecuación a cero para encontrar el punto."
+        ],
+        "correct_option": "Es incorrecta, porque al igualar las dos ecuaciones se encuentra el único punto en que se cortan las rectas, $(2,5)$.",
+        "tags": [
+            "Argumentación",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-f1d50d3b68",
+        "content": "Un bosque de 80 hectáreas pierde cada mes el 15 % del área que tiene al comenzar ese mes. ¿Qué expresión da el área del bosque, en hectáreas, al cabo de 4 meses?",
+        "difficulty": 950,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "$80\\times\\left(\\dfrac{85}{100}\\right)^4$",
+            "$80\\times\\left(\\dfrac{15}{100}\\right)^4$",
+            "$80-80\\times\\left(\\dfrac{85}{100}\\right)^3$",
+            "$80-4\\times\\left(\\dfrac{15}{100}\\right)$"
+        ],
+        "correct_option": "$80\\times\\left(\\dfrac{85}{100}\\right)^4$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-17fdf3e5db",
+        "content": "¿Qué ecuación corresponde a la parábola de la figura?",
+        "difficulty": 850,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "$y=(x-3)^2$",
+            "$y=(x+3)^2$",
+            "$y=x^2-3$",
+            "$y=x^2+3$"
+        ],
+        "correct_option": "$y=(x-3)^2$",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_12_03.webp"
+    },
+    {
+        "id": "S11-7c44f2dd53",
+        "content": "Andrea pidió un préstamo de 5.000.000 pesos para pagar un semestre de universidad. Cada mes abona 1.000.000 pesos a la deuda y paga además un interés del 3 % sobre lo que debe al comenzar ese mes; la cuota del mes es el interés más el abono. La tabla muestra los dos primeros meses. ¿Cuánto paga Andrea de cuota en el mes 4?",
+        "difficulty": 950,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "1.060.000 pesos",
+            "1.090.000 pesos",
+            "1.030.000 pesos",
+            "1.000.000 pesos"
+        ],
+        "correct_option": "1.060.000 pesos",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_12_04.webp"
+    },
+    {
+        "id": "S11-b0d97522aa",
+        "content": "Andrea pidió un préstamo de 5.000.000 pesos para pagar un semestre de universidad. Cada mes abona 1.000.000 pesos a la deuda y paga además un interés del 3 % sobre lo que debe al comenzar ese mes; la cuota del mes es el interés más el abono. La tabla muestra los dos primeros meses. Andrea pide cambiar el plan por uno de 5 cuotas iguales en el que pague, en total, los mismos intereses que en el plan original. ¿De cuánto sería cada cuota?",
+        "difficulty": 1050,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "1.090.000 pesos",
+            "1.060.000 pesos",
+            "1.150.000 pesos",
+            "1.000.000 pesos"
+        ],
+        "correct_option": "1.090.000 pesos",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_12_04.webp"
+    },
+    {
+        "id": "S11-dd198c0be3",
+        "content": "La figura muestra la escala gráfica de un mapa, con sus marcas en centímetros. ¿Cuál de estas escalas, con las marcas en el mismo lugar, es equivalente a la de la figura?",
+        "difficulty": 900,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "Marcas 0; 3; 6 y 12, en metros",
+            "Marcas 0; 30; 60 y 120, en metros",
+            "Marcas 0; 300; 600 y 1 200, en milímetros",
+            "Marcas 0; 0,3; 0,6 y 1,2, en kilómetros"
+        ],
+        "correct_option": "Marcas 0; 3; 6 y 12, en metros",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_13_01.webp"
+    },
+    {
+        "id": "S11-687ccf1227",
+        "content": "La figura muestra los tres primeros pasos de una secuencia de triángulos hechos con círculos: en cada paso se agrega abajo una fila con un círculo más que la fila de abajo del paso anterior. Si la secuencia sigue, ¿en qué paso se forma por primera vez un triángulo con más de 30 círculos?",
+        "difficulty": 950,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "sucesiones y límites",
+        "options": [
+            "Paso 8",
+            "Paso 7",
+            "Paso 6",
+            "Paso 9"
+        ],
+        "correct_option": "Paso 8",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_13_02.webp"
+    },
+    {
+        "id": "S11-7b532f5a49",
+        "content": "En temporada de ofertas, una tienda rebaja un 15 % el precio de todos sus productos. Un televisor costaba 2.000.000 pesos. ¿Cuál de estas expresiones NO da el precio del televisor con el descuento?",
+        "difficulty": 900,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "$\\dfrac{0{,}85}{100}\\times 2.000.000$",
+            "$\\left(\\dfrac{100-15}{100}\\right)\\times 2.000.000$",
+            "$2.000.000-0{,}15\\times 2.000.000$",
+            "$2.000.000-\\dfrac{15}{100}\\times 2.000.000$"
+        ],
+        "correct_option": "$\\dfrac{0{,}85}{100}\\times 2.000.000$",
+        "tags": [
+            "Argumentación",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-71d5ec5de0",
+        "content": "En un mapa, dos pueblos están a 12 centímetros de distancia. En la realidad están a 60 kilómetros. ¿Cuántos kilómetros representa cada centímetro del mapa?",
+        "difficulty": 800,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "5",
+            "$\\dfrac{1}{5}$",
+            "48",
+            "72"
+        ],
+        "correct_option": "5",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-39e5c2b8b0",
+        "content": "¿Cuál de las gráficas corresponde a la función $y=\\left|4-x^2\\right|+1$?",
+        "difficulty": 1050,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "Gráfica 3",
+            "Gráfica 1",
+            "Gráfica 2",
+            "Gráfica 4"
+        ],
+        "correct_option": "Gráfica 3",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_13_03.webp"
+    },
+    {
+        "id": "S11-be9b6515df",
+        "content": "¿Qué ecuación corresponde a la gráfica de la figura?",
+        "difficulty": 1000,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "$y=2^{x-1}$",
+            "$y=2^{x}-1$",
+            "$y=2^{x}$",
+            "$y=(x-1)^2+1$"
+        ],
+        "correct_option": "$y=2^{x-1}$",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_13_04.webp"
+    },
+    {
+        "id": "S11-f14c1526b9",
+        "content": "La figura muestra la gráfica de una función $f$. ¿Qué igualdad se cumple para todo $x$?",
+        "difficulty": 1100,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "$f(-x)=-f(x)$",
+            "$f(-x)=f(x)$",
+            "$f(-x)=f(x)+1$",
+            "$f(-x)=-f(x)+1$"
+        ],
+        "correct_option": "$f(-x)=-f(x)$",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_13_05.webp"
+    },
+    {
+        "id": "S11-dadece4a8b",
+        "content": "La figura muestra la gráfica de una función cuadrática $y=x^2+ax+b$. Los puntos marcados son donde la curva corta los ejes. ¿Cuáles son los valores de $a$ y de $b$, en ese orden?",
+        "difficulty": 1050,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "$-5$ y $4$",
+            "$5$ y $4$",
+            "$-5$ y $-4$",
+            "$5$ y $-4$"
+        ],
+        "correct_option": "$-5$ y $4$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_13_06.webp"
+    },
+    {
+        "id": "S11-8dbb3bda63",
+        "content": "La gráfica muestra la relación entre el ancho $a$ y el largo $l$ de todos los rectángulos que tienen la misma área. ¿Cuál es el ancho del rectángulo que tiene 12 de largo?",
+        "difficulty": 1000,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "2",
+            "6",
+            "12",
+            "24"
+        ],
+        "correct_option": "2",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_13_07.webp"
+    },
+    {
+        "id": "S11-549ffec774",
+        "content": "Sea $P$ la gráfica de $y=x^2+4x+6$ y sea $Q$ la gráfica de $y=x^2-2x+2$, dibujadas en el mismo plano. Considera estas afirmaciones. I: $P$ y $Q$ coinciden. II: $P$ está a la izquierda de $Q$. III: $P$ está a la derecha de $Q$. IV: $P$ está más arriba que $Q$. V: $P$ está más abajo que $Q$. ¿Cuáles son verdaderas?",
+        "difficulty": 1100,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "II y IV",
+            "Solo I",
+            "II y V",
+            "III y IV"
+        ],
+        "correct_option": "II y IV",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-f9b6c24d7b",
+        "content": "Una función $f$ es creciente si $f(x_1)<f(x_2)$ siempre que $x_1<x_2$. ¿Cuál de las gráficas representa una función creciente?",
+        "difficulty": 900,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "Gráfica 3",
+            "Gráfica 1",
+            "Gráfica 2",
+            "Gráfica 4"
+        ],
+        "correct_option": "Gráfica 3",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_14_01.webp"
+    },
+    {
+        "id": "S11-50188905e8",
+        "content": "¿En cuál de las gráficas la parte sombreada es el conjunto $S=\\{(x,y):\\ -2\\le x\\le 1,\\ 0\\le y\\le x+2\\}$?",
+        "difficulty": 1000,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "Gráfica 2",
+            "Gráfica 1",
+            "Gráfica 3",
+            "Gráfica 4"
+        ],
+        "correct_option": "Gráfica 2",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_14_02.webp"
+    },
+    {
+        "id": "S11-3175074869",
+        "content": "La figura muestra las gráficas de dos funciones, $f$ y $g$. Considera estas afirmaciones. I: $f(2)=g(3)=0$. II: $f(0)>g(0)$. III: $g(x)>f(x)$ para todo $x$ del intervalo $[-1,2]$. IV: $f$ y $g$ cortan el eje $x$ en un solo punto cada una. V: $f(1)>g(1)$. ¿Cuáles son verdaderas?",
+        "difficulty": 1100,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "I y III",
+            "Solo I",
+            "II y IV",
+            "III y V"
+        ],
+        "correct_option": "I y III",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_14_03.webp"
+    },
+    {
+        "id": "S11-4b123cbc5a",
+        "content": "La función $f$ está definida así: $f(x)=2-x$ si $0\\le x\\le 2$, y $f(x)=1$ si $x>2$. En las gráficas, un punto relleno pertenece a la gráfica y un punto vacío no. ¿Cuál gráfica representa bien a $f$?",
+        "difficulty": 1050,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "Gráfica 3",
+            "Gráfica 1",
+            "Gráfica 2",
+            "Gráfica 4"
+        ],
+        "correct_option": "Gráfica 3",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_14_04.webp"
+    },
+    {
+        "id": "S11-68ec83997c",
+        "content": "¿En cuál de las gráficas la parte sombreada representa todos los puntos $(x,y)$ que cumplen $2x-y>4$? La línea de rayas no hace parte de la región.",
+        "difficulty": 1050,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "relaciones lineales y razones de cambio",
+        "options": [
+            "Gráfica 4",
+            "Gráfica 1",
+            "Gráfica 2",
+            "Gráfica 3"
+        ],
+        "correct_option": "Gráfica 4",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_14_05.webp"
+    },
+    {
+        "id": "S11-1062fbdab4",
+        "content": "Un colegio arma grupos de teatro de máximo 25 estudiantes y asigna un profesor a cada grupo. En las gráficas, un punto relleno pertenece a la gráfica y un punto vacío no. ¿Cuál gráfica muestra bien cuántos profesores necesita según el número de inscritos, hasta 100?",
+        "difficulty": 1050,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "funciones y sus gráficas",
+        "options": [
+            "Gráfica 4",
+            "Gráfica 1",
+            "Gráfica 2",
+            "Gráfica 3"
+        ],
+        "correct_option": "Gráfica 4",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto laboral",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/algebra_calculo_14_06.webp"
+    },
+    {
         "id": "S11-b9d420101d",
         "content": "La gráfica muestra los kilogramos de material reciclable recogidos por un barrio durante cuatro días. ¿Cuántos kilogramos más se recogieron el jueves que el martes?",
         "difficulty": 800,
@@ -5859,6 +6352,522 @@
             "Contexto matemático",
             "Contenido genérico"
         ]
+    },
+    {
+        "id": "S11-97c15f7a5e",
+        "content": "Con los dígitos 1, 3, 5 y 7, y pudiendo repetirlos, se forman números de tres cifras que empiezan por 5 o por 7 y terminan en 1 o en 3. ¿Cuántos números distintos se pueden formar?",
+        "difficulty": 800,
+        "topic": "Estadística",
+        "subtopic": "conteos con principios de suma y multiplicación",
+        "options": [
+            "16",
+            "8",
+            "12",
+            "24"
+        ],
+        "correct_option": "16",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-5bfc207fdb",
+        "content": "La tabla muestra las notas de una prueba de matemáticas de diez estudiantes de grados 10.° y 11.°. Respecto a todas las notas, ¿qué afirmación es correcta?",
+        "difficulty": 850,
+        "topic": "Estadística",
+        "subtopic": "promedio y rango",
+        "options": [
+            "La moda es mayor que la mediana.",
+            "La mediana y la moda son iguales.",
+            "El promedio es mayor que la mediana.",
+            "El promedio y la moda son iguales."
+        ],
+        "correct_option": "La moda es mayor que la mediana.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_12_01.webp"
+    },
+    {
+        "id": "S11-47e7dc3323",
+        "content": "Dos eventos son equiprobables si tienen la misma probabilidad. Con las notas de la tabla, ¿qué pareja de eventos es equiprobable?",
+        "difficulty": 950,
+        "topic": "Estadística",
+        "subtopic": "probabilidad",
+        "options": [
+            "Elegir al azar un estudiante de 10.° con nota 5 y elegir al azar un estudiante de 11.° con nota 3.",
+            "Elegir al azar un estudiante de 10.° con nota 1 y elegir al azar un estudiante de 11.° con nota 3.",
+            "Elegir al azar un estudiante de 10.° con nota mayor que 3 y elegir al azar un estudiante de 11.° con nota mayor que 3.",
+            "Elegir al azar un estudiante de 10.° con nota 5 y elegir al azar un estudiante de 11.° con nota 5."
+        ],
+        "correct_option": "Elegir al azar un estudiante de 10.° con nota 5 y elegir al azar un estudiante de 11.° con nota 3.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_12_01.webp"
+    },
+    {
+        "id": "S11-858bb194bc",
+        "content": "Una fábrica de ropa registró cuántas prendas de cada tipo vendió en cuatro años, como muestra la tabla. En 2021 la fábrica recibió 47.000.000 pesos por sus ventas. ¿Cuál fue el precio promedio de una prenda vendida ese año?",
+        "difficulty": 800,
+        "topic": "Estadística",
+        "subtopic": "promedio y rango",
+        "options": [
+            "50.000 pesos",
+            "47.000 pesos",
+            "117.500 pesos",
+            "40.000 pesos"
+        ],
+        "correct_option": "50.000 pesos",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_12_02.webp"
+    },
+    {
+        "id": "S11-f83b54d460",
+        "content": "Una fábrica de ropa registró cuántas prendas de cada tipo vendió en cuatro años, como muestra la tabla. ¿Cuál es el rango del total de prendas vendidas por año en esos cuatro años?",
+        "difficulty": 700,
+        "topic": "Estadística",
+        "subtopic": "promedio y rango",
+        "options": [
+            "200 prendas",
+            "3940 prendas",
+            "100 prendas",
+            "160 prendas"
+        ],
+        "correct_option": "200 prendas",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_12_02.webp"
+    },
+    {
+        "id": "S11-1381e32214",
+        "content": "Una fábrica de ropa registró cuántas prendas de cada tipo vendió en cuatro años, como muestra la tabla. Las camisas son de manga larga o de manga corta, y en 2020 se vendieron 390 de manga larga. Un empleado sigue estos pasos: 1) toma el total de camisas vendidas en 2020; 2) le resta las de manga larga; 3) divide ese resultado entre el total del paso 1; 4) multiplica por 100. ¿Qué resultado obtiene?",
+        "difficulty": 950,
+        "topic": "Estadística",
+        "subtopic": "probabilidad",
+        "options": [
+            "25 %",
+            "75 %",
+            "13 %",
+            "39 %"
+        ],
+        "correct_option": "25 %",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_12_02.webp"
+    },
+    {
+        "id": "S11-f640427d74",
+        "content": "Una profesora registró las edades de sus estudiantes en un diagrama de barras y encontró que la mediana de las edades es 16 años. ¿Cuál de las gráficas puede ser la que construyó?",
+        "difficulty": 900,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "Gráfica 1",
+            "Gráfica 2",
+            "Gráfica 3",
+            "Gráfica 4"
+        ],
+        "correct_option": "Gráfica 1",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_12_03.webp"
+    },
+    {
+        "id": "S11-e19b5239bf",
+        "content": "La tabla muestra el sexo (H: hombre, M: mujer) y la edad de los seis estudiantes de un curso. El profesor dice que la probabilidad de elegir, entre los hombres, a uno de 16 años es $\\dfrac{2}{6}$, porque hay 2 hombres de 16 años en un curso de 6 estudiantes. El razonamiento del profesor es incorrecto porque",
+        "difficulty": 950,
+        "topic": "Estadística",
+        "subtopic": "probabilidad",
+        "options": [
+            "usa a todos los estudiantes del curso, cuando solo debe contar a los hombres.",
+            "le falta contar a una estudiante de 16 años.",
+            "todos los estudiantes de 16 años son hombres.",
+            "solo debe contar a los estudiantes de 16 años."
+        ],
+        "correct_option": "usa a todos los estudiantes del curso, cuando solo debe contar a los hombres.",
+        "tags": [
+            "Argumentación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_12_04.webp"
+    },
+    {
+        "id": "S11-cc367249c8",
+        "content": "Un dado tiene tres caras con el número 1, dos caras con el 2 y una cara con el 3. En un juego, cada participante elige un número entre 2 y 6, se lanza el dado dos veces y gana quien eligió la suma de los dos resultados. ¿Qué afirmación es correcta?",
+        "difficulty": 1000,
+        "topic": "Estadística",
+        "subtopic": "probabilidad",
+        "options": [
+            "La probabilidad de ganar eligiendo el 3 es el triple de la de ganar eligiendo el 5.",
+            "La probabilidad de ganar eligiendo el 2 es el doble de la de ganar eligiendo el 5.",
+            "La probabilidad de ganar eligiendo el 4 es el doble de la de ganar eligiendo el 5.",
+            "La probabilidad de ganar eligiendo el 6 es la mitad de la de ganar eligiendo el 5."
+        ],
+        "correct_option": "La probabilidad de ganar eligiendo el 3 es el triple de la de ganar eligiendo el 5.",
+        "tags": [
+            "Argumentación",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-ab8df6ec92",
+        "content": "Laura separó 6 camisetas y 4 pantalones en una tienda, pero solo le alcanza para comprar 4 camisetas y 2 pantalones. ¿De cuántas maneras distintas puede escoger su compra?",
+        "difficulty": 950,
+        "topic": "Estadística",
+        "subtopic": "combinaciones y permutaciones",
+        "options": [
+            "90",
+            "21",
+            "360",
+            "24"
+        ],
+        "correct_option": "90",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-3c3b7ffce1",
+        "content": "En una carrera de observación se registraron estos tiempos, en horas: 3, 6, 11, 9, 8, 10, 9, 6, 10. Con ellos se dibujó el diagrama de caja de la figura, donde Li y Ls son el menor y el mayor dato, Q1 es el percentil 25, Q2 el percentil 50 y Q3 el percentil 75. El diagrama tiene un error. ¿Cuál?",
+        "difficulty": 1050,
+        "topic": "Estadística",
+        "subtopic": "varianza, percentiles, mediana y correlación",
+        "options": [
+            "Q2 debe ser la mediana de los datos, que es 9.",
+            "La distancia de Li a Q1 debe ser igual a la distancia de Q3 a Ls.",
+            "Q1 debe estar en el punto medio entre Li y Q2.",
+            "Q2 debe estar en el punto medio entre Li y Ls."
+        ],
+        "correct_option": "Q2 debe ser la mediana de los datos, que es 9.",
+        "tags": [
+            "Argumentación",
+            "Contexto comunitario",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_12_05.webp"
+    },
+    {
+        "id": "S11-f4756ed699",
+        "content": "Un torneo de natación tiene tres pruebas de estilo libre: 50, 100 y 200 metros. La figura muestra cuántas personas inscritas hay en cada prueba y en cada combinación de pruebas. ¿Qué expresión da la probabilidad de que una persona inscrita, elegida al azar, participe en más de una prueba?",
+        "difficulty": 900,
+        "topic": "Estadística",
+        "subtopic": "probabilidad",
+        "options": [
+            "$\\dfrac{2+1+3+2}{5+4+3+2+1+3+2}$",
+            "$\\dfrac{2}{5+4+3+2+1+3+2}$",
+            "$\\dfrac{2+1+3+2}{5+4+3}$",
+            "$\\dfrac{2+1+3}{5+4+3+2+1+3+2}$"
+        ],
+        "correct_option": "$\\dfrac{2+1+3+2}{5+4+3+2+1+3+2}$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_12_06.webp"
+    },
+    {
+        "id": "S11-7abf5ac708",
+        "content": "Un torneo de natación tiene tres pruebas de estilo libre: 50, 100 y 200 metros. La figura muestra cuántas personas inscritas hay en cada prueba y en cada combinación de pruebas. ¿Cuál de las gráficas de barras muestra bien el número de personas inscritas en cada prueba?",
+        "difficulty": 950,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "Gráfica 1",
+            "Gráfica 2",
+            "Gráfica 3",
+            "Gráfica 4"
+        ],
+        "correct_option": "Gráfica 1",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_12_07.webp"
+    },
+    {
+        "id": "S11-8f596792c1",
+        "content": "Cada huevo de chocolate trae una caja: el 30 % de las cajas son rojas y las demás son azules. Sin importar el color, cada caja tiene un 40 % de probabilidad de traer premio. ¿Cuál es la probabilidad de que un huevo traiga una caja roja sin premio?",
+        "difficulty": 900,
+        "topic": "Estadística",
+        "subtopic": "probabilidad",
+        "options": [
+            "0,18",
+            "0,12",
+            "0,42",
+            "0,9"
+        ],
+        "correct_option": "0,18",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-f25534cc13",
+        "content": "La tabla muestra la frecuencia acumulada del desempeño de los 40 estudiantes de un curso en un examen, ordenado de menor a mayor. ¿Qué afirmación es correcta?",
+        "difficulty": 900,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "12 estudiantes tuvieron un desempeño aceptable.",
+            "La mayoría de los estudiantes tuvo un desempeño sobresaliente o excelente.",
+            "28 estudiantes tuvieron un desempeño aceptable o mejor.",
+            "Más de la cuarta parte de los estudiantes tuvo un desempeño sobresaliente."
+        ],
+        "correct_option": "12 estudiantes tuvieron un desempeño aceptable.",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_13_01.webp"
+    },
+    {
+        "id": "S11-0bfc515961",
+        "content": "Una empresa preguntó a cada uno de sus 50 empleados cuántos hijos tiene. La tabla muestra los resultados. ¿Cuál de estos datos NO se puede calcular con la tabla?",
+        "difficulty": 950,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "El número de empleados que tienen exactamente 2 hijos.",
+            "El porcentaje de empleados que tienen hijos.",
+            "El número de empleados que tienen 3 hijos o más.",
+            "El porcentaje de empleados que tienen más de 4 hijos."
+        ],
+        "correct_option": "El número de empleados que tienen exactamente 2 hijos.",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_13_02.webp"
+    },
+    {
+        "id": "S11-d4214d23b5",
+        "content": "Una empresa preguntó a cada uno de sus 50 empleados cuántos hijos tiene. La tabla muestra los resultados. ¿Qué porcentaje de los empleados tiene 3 hijos o más?",
+        "difficulty": 850,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "36 %",
+            "28 %",
+            "18 %",
+            "8 %"
+        ],
+        "correct_option": "36 %",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_13_02.webp"
+    },
+    {
+        "id": "S11-5b88d56b94",
+        "content": "En una campaña de donación de sangre participaron 240 personas. La tabla muestra el porcentaje acumulado de donantes según su tipo de sangre. Si la mitad de los donantes del grupo O tiene sangre O−, ¿cuántos donantes tienen sangre O−?",
+        "difficulty": 1000,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "54",
+            "108",
+            "66",
+            "120"
+        ],
+        "correct_option": "54",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_13_03.webp"
+    },
+    {
+        "id": "S11-4dd9916c19",
+        "content": "Se preguntó a 800 nadadores cuál de cuatro estilos prefiere y se encontró esto. El 45 % del grupo son mujeres. La tercera parte de las mujeres prefiere el estilo libre. 110 hombres prefieren el estilo espalda. El 25 % de los hombres y 40 mujeres prefieren el estilo mariposa. El 30 % de los hombres y la mitad de las mujeres prefieren el estilo pecho. ¿Cuál de las tablas muestra bien esta información?",
+        "difficulty": 1050,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "Tabla 3",
+            "Tabla 1",
+            "Tabla 2",
+            "Tabla 4"
+        ],
+        "correct_option": "Tabla 3",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto personal",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_13_04.webp"
+    },
+    {
+        "id": "S11-51bf627919",
+        "content": "La tabla muestra el precio por barril y los barriles vendidos en marzo de los cinco tipos de crudo de una refinería. Para hallar el dinero que recibió la refinería en marzo, un empleado sigue estos pasos. 1) Halla el precio promedio de un barril: suma los cinco precios y divide entre 5. 2) Suma los barriles vendidos de los cinco tipos. 3) Multiplica los resultados de los pasos 1 y 2. ¿Qué se puede afirmar del procedimiento?",
+        "difficulty": 1000,
+        "topic": "Estadística",
+        "subtopic": "promedio y rango",
+        "options": [
+            "Es incorrecto, porque no tiene en cuenta que cada tipo de crudo tiene un precio y unas ventas distintos.",
+            "Es correcto, porque multiplica los barriles vendidos por el precio de cada tipo de crudo.",
+            "Es incorrecto, porque los resultados de los pasos 1 y 2 se deben sumar y no multiplicar.",
+            "Es correcto, porque tiene en cuenta el total de barriles vendidos de cada tipo de crudo."
+        ],
+        "correct_option": "Es incorrecto, porque no tiene en cuenta que cada tipo de crudo tiene un precio y unas ventas distintos.",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_13_05.webp"
+    },
+    {
+        "id": "S11-f4c1db91e2",
+        "content": "Una refinería dejará de vender el crudo de tipo 5 y proyecta las ventas de abril con dos escenarios. En el escenario 1, las ventas del tipo 3 aumentan un 10 % y las de los demás tipos no cambian. En el escenario 2, las ventas del tipo 3 no cambian y las de los demás tipos aumentan 30 barriles. En marzo se vendieron 600, 650, 500 y 700 barriles de los tipos 1, 2, 3 y 4. ¿En qué gráfica hay un error y por qué?",
+        "difficulty": 1050,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "En la gráfica 1, porque representa un aumento de 10 barriles y no del 10 %.",
+            "En la gráfica 1, porque no representa el aumento de los tipos 1, 2 y 4.",
+            "En la gráfica 2, porque representa un aumento de 30 barriles y no del 30 %.",
+            "En la gráfica 2, porque no representa el aumento del tipo 3."
+        ],
+        "correct_option": "En la gráfica 1, porque representa un aumento de 10 barriles y no del 10 %.",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_13_06.webp"
+    },
+    {
+        "id": "S11-5e545d1adb",
+        "content": "En un colegio, quien asiste a menos del 80 % de las clases de una materia la pierde. La tabla muestra a cuántas clases de cada materia asistió un estudiante. ¿Qué materias pierde por asistencia?",
+        "difficulty": 950,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "Sociales y química",
+            "Únicamente inglés",
+            "Química e inglés",
+            "Únicamente sociales"
+        ],
+        "correct_option": "Sociales y química",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_13_07.webp"
+    },
+    {
+        "id": "S11-a762c3f4ad",
+        "content": "Un cultivo de papa de dos variedades, A y B, produjo 600 bultos en 2019. En 2020 la producción total aumentó un 25 %. La tabla muestra qué porcentaje de la producción de cada año fue de cada variedad. ¿Qué afirmación es verdadera?",
+        "difficulty": 1000,
+        "topic": "Estadística",
+        "subtopic": "promedio y rango",
+        "options": [
+            "La producción de la variedad A en 2020 fue igual a la producción total de 2019.",
+            "La producción de la variedad B en 2020 fue mayor que en 2019.",
+            "La producción de la variedad A aumentó 150 bultos de 2019 a 2020.",
+            "La producción de la variedad B disminuyó 10 bultos de 2019 a 2020."
+        ],
+        "correct_option": "La producción de la variedad A en 2020 fue igual a la producción total de 2019.",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_13_08.webp"
+    },
+    {
+        "id": "S11-b83afd9e5e",
+        "content": "Un curso planea excursiones a tres páramos. La figura muestra cuántos estudiantes se inscribieron a cada páramo y a cada combinación de páramos. ¿Cuál de las gráficas de barras muestra bien cuántos estudiantes irán a cada páramo?",
+        "difficulty": 950,
+        "topic": "Estadística",
+        "subtopic": "conjuntos: unión, intersección y contenencia",
+        "options": [
+            "Gráfica 3",
+            "Gráfica 1",
+            "Gráfica 2",
+            "Gráfica 4"
+        ],
+        "correct_option": "Gráfica 3",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_13_09.webp"
+    },
+    {
+        "id": "S11-8083555431",
+        "content": "Un curso planea excursiones a tres páramos. La figura muestra cuántos estudiantes se inscribieron a cada páramo y a cada combinación de páramos. La entrada a cada páramo cuesta 20.000 pesos. Quien va a los tres páramos tiene un descuento del 20 % en cada entrada, y quien va a uno o a dos páramos tiene un descuento del 10 %. ¿Qué expresión da el dinero, en pesos, que se recoge por las entradas al páramo 2?",
+        "difficulty": 1050,
+        "topic": "Estadística",
+        "subtopic": "conjuntos: unión, intersección y contenencia",
+        "options": [
+            "$3\\times 20.000\\times 0{,}8+7\\times 20.000\\times 0{,}9$",
+            "$10\\times 20.000\\times 0{,}9$",
+            "$3\\times 20.000\\times 0{,}2+7\\times 20.000\\times 0{,}1$",
+            "$3\\times 20.000\\times 0{,}9+7\\times 20.000\\times 0{,}8$"
+        ],
+        "correct_option": "$3\\times 20.000\\times 0{,}8+7\\times 20.000\\times 0{,}9$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_13_10.webp"
+    },
+    {
+        "id": "S11-2d53b882bd",
+        "content": "La tabla muestra qué porcentaje de los usuarios de los estratos 1 y 2 de un municipio tiene cada servicio público. ¿Qué expresión da la fracción de usuarios del estrato 2 que no tienen alcantarillado?",
+        "difficulty": 900,
+        "topic": "Estadística",
+        "subtopic": "representación de datos en tablas y gráficas",
+        "options": [
+            "$1-0{,}35$",
+            "$1-0{,}20$",
+            "$1-\\dfrac{65}{100}$",
+            "$1-0{,}45$"
+        ],
+        "correct_option": "$1-0{,}35$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/estadistica_13_11.webp"
     },
     {
         "id": "S11-83ce98257b",
@@ -8306,5 +9315,380 @@
             "Contexto matemático",
             "Contenido genérico"
         ]
+    },
+    {
+        "id": "S11-1aa9571d7a",
+        "content": "En un plano cartesiano con unidades en centímetros se dibuja un círculo con centro en $(0,0)$. El punto $(9,12)$ está sobre la circunferencia del círculo. ¿Cuál es el área del círculo?",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "subtopic": "coordenadas cartesianas",
+        "options": [
+            "$225\\pi\\ \\text{cm}^2$",
+            "$144\\pi\\ \\text{cm}^2$",
+            "$81\\pi\\ \\text{cm}^2$",
+            "$441\\pi\\ \\text{cm}^2$"
+        ],
+        "correct_option": "$225\\pi\\ \\text{cm}^2$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-feb10d23f5",
+        "content": "Una fábrica de cerámica hace baldosas en forma de rombo como la de la figura. Sus diagonales miden 10 cm y 24 cm. ¿Cuál es el perímetro de una baldosa?",
+        "difficulty": 850,
+        "topic": "Geometría",
+        "subtopic": "teoremas de Pitágoras y Tales",
+        "options": [
+            "52 cm",
+            "26 cm",
+            "68 cm",
+            "34 cm"
+        ],
+        "correct_option": "52 cm",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_12_01.webp"
+    },
+    {
+        "id": "S11-e0fb89e718",
+        "content": "A la misma hora de la mañana se midieron las sombras de dos edificios, como muestra la figura. El edificio de 15 m proyecta una sombra de 6 m. ¿Cuánto mide la sombra del edificio de 35 m?",
+        "difficulty": 850,
+        "topic": "Geometría",
+        "subtopic": "congruencia y semejanza",
+        "options": [
+            "14 m",
+            "26 m",
+            "12,5 m",
+            "16 m"
+        ],
+        "correct_option": "14 m",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto comunitario",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_12_02.webp"
+    },
+    {
+        "id": "S11-c03e96d548",
+        "content": "La figura muestra una lata cilíndrica de diámetro $d$ y altura $a$, y su plantilla: dos círculos y un rectángulo. Para calcular el material de la lata se siguió este procedimiento. Paso 1: $A_c=\\pi\\left(\\dfrac{d}{2}\\right)^2$. Paso 2: $A_r=\\pi\\, d\\, a$. Paso 3: $A_T=A_c+A_r$. Paso 4: $A_T=\\pi\\left(\\dfrac{d}{2}\\right)^2+\\pi\\, d\\, a=\\pi\\, d\\left(\\dfrac{d}{4}+a\\right)$. ¿Qué se puede afirmar del procedimiento?",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "subtopic": "sólidos y sus medidas",
+        "options": [
+            "Es incorrecto, porque la plantilla tiene dos círculos y el procedimiento suma el área de uno solo.",
+            "Es correcto, porque suma el área de los círculos con el área del rectángulo.",
+            "Es incorrecto, porque el área de cada círculo es $\\pi d^2$.",
+            "Es correcto, porque el radio de cada círculo es $\\dfrac{d}{2}$."
+        ],
+        "correct_option": "Es incorrecto, porque la plantilla tiene dos círculos y el procedimiento suma el área de uno solo.",
+        "tags": [
+            "Argumentación",
+            "Contexto laboral",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_12_03.webp"
+    },
+    {
+        "id": "S11-6b520301a7",
+        "content": "En el triángulo rectángulo de la figura la hipotenusa mide 2 y el cateto vertical mide $W$. ¿Qué expresión es igual a la tangente del ángulo $\\alpha$?",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "subtopic": "teoremas de Pitágoras y Tales",
+        "options": [
+            "$\\dfrac{\\sqrt{4-W^2}}{W}$",
+            "$\\dfrac{W}{\\sqrt{4-W^2}}$",
+            "$\\dfrac{2}{W}$",
+            "$\\dfrac{\\sqrt{4+W^2}}{W}$"
+        ],
+        "correct_option": "$\\dfrac{\\sqrt{4-W^2}}{W}$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_12_04.webp"
+    },
+    {
+        "id": "S11-8c90e39b36",
+        "content": "La figura sombreada se obtuvo al recortar un semicírculo de un rectángulo de base $x$ y altura $2x$. El diámetro del semicírculo es el lado de arriba del rectángulo. ¿Cuál es el perímetro de la figura sombreada?",
+        "difficulty": 950,
+        "topic": "Geometría",
+        "subtopic": "figuras planas y sus medidas",
+        "options": [
+            "$x\\left(5+\\dfrac{\\pi}{2}\\right)$",
+            "$x\\left(6+\\dfrac{\\pi}{2}\\right)$",
+            "$x\\left(5+\\pi\\right)$",
+            "$x\\left(3+\\dfrac{\\pi}{2}\\right)$"
+        ],
+        "correct_option": "$x\\left(5+\\dfrac{\\pi}{2}\\right)$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_12_05.webp"
+    },
+    {
+        "id": "S11-e75b2331ca",
+        "content": "Un estudiante dibujó el anillo sombreado de la figura. Los puntos $(x,y)$ de un círculo de radio $r$ con centro en $(0,0)$ cumplen $x^2+y^2\\le r^2$. El estudiante dice que los puntos del anillo cumplen dos condiciones. Condición 1: $x^2+y^2\\ge 1$. Condición 2: $x^2+y^2\\le 3$. Su afirmación es incorrecta. ¿Por qué?",
+        "difficulty": 1050,
+        "topic": "Geometría",
+        "subtopic": "coordenadas cartesianas",
+        "options": [
+            "En la condición 2 falta elevar al cuadrado el radio del círculo grande.",
+            "En la condición 1 el radio del círculo pequeño debería ser el doble.",
+            "En la condición 2 el radio del círculo grande debería ser la mitad.",
+            "En la condición 1 se usó el diámetro del círculo pequeño y no su radio."
+        ],
+        "correct_option": "En la condición 2 falta elevar al cuadrado el radio del círculo grande.",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_12_06.webp"
+    },
+    {
+        "id": "S11-4c48f47a17",
+        "content": "Un niño quiere construir una cometa con forma de hexágono regular de lado $a=30$ cm, como el de la Figura 1. El material solo se vende en láminas circulares, así que debe recortar la cometa de un círculo, como en la Figura 2. ¿Cuál es el área del círculo más pequeño del que puede recortar la cometa?",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "subtopic": "polígonos y pirámides",
+        "options": [
+            "$900\\pi\\ \\text{cm}^2$",
+            "$675\\pi\\ \\text{cm}^2$",
+            "$225\\pi\\ \\text{cm}^2$",
+            "$3600\\pi\\ \\text{cm}^2$"
+        ],
+        "correct_option": "$900\\pi\\ \\text{cm}^2$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_12_07.webp"
+    },
+    {
+        "id": "S11-17cc9af229",
+        "content": "Una ingeniera dibujó el esquema de la figura para estudiar cómo se desplaza una viga. El borde de abajo es un segmento recto. ¿Cuál es la distancia entre los puntos $P$ y $P'$?",
+        "difficulty": 1050,
+        "topic": "Geometría",
+        "subtopic": "teoremas de Pitágoras y Tales",
+        "options": [
+            "10 cm",
+            "8,5 cm",
+            "9 cm",
+            "13 cm"
+        ],
+        "correct_option": "10 cm",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto laboral",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_12_08.webp"
+    },
+    {
+        "id": "S11-79917be5e0",
+        "content": "Un mapa del tesoro dice: camine 9 metros al norte, luego 3 metros al occidente, luego 3 metros al sur y por último 11 metros al oriente. Al terminar, ¿a qué distancia en línea recta está el buscador de su punto de partida?",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "subtopic": "coordenadas cartesianas",
+        "options": [
+            "10 m",
+            "14 m",
+            "12 m",
+            "26 m"
+        ],
+        "correct_option": "10 m",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto personal",
+            "Contenido genérico"
+        ]
+    },
+    {
+        "id": "S11-48a8907293",
+        "content": "Para trazar con regla y compás una recta paralela a la recta $m$ que pase por el punto $P$ se siguen estos pasos. 1) Se marca un punto $Q$ en la recta $m$. 2) Se traza el segmento $QP$. 3) Se traza la circunferencia $j$ con centro en $Q$ y radio $QP$, que corta a $m$ en $R$ y $R'$. 4) Se traza la circunferencia $k$ con centro en $P$ y radio $QP$. 5) Se traza la circunferencia $l$ con centro en $Q$ y radio $RP$, que corta a $k$ en $S$ y $T$. 6) Se traza la recta $n$ que pasa por $P$ y $S$. ¿En cuál de las gráficas la construcción está hecha como dicen los pasos?",
+        "difficulty": 1100,
+        "topic": "Geometría",
+        "subtopic": "paralelismo y perpendicularidad",
+        "options": [
+            "Gráfica 3",
+            "Gráfica 1",
+            "Gráfica 2",
+            "Gráfica 4"
+        ],
+        "correct_option": "Gráfica 3",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_12_09.webp"
+    },
+    {
+        "id": "S11-ae632f99d4",
+        "content": "En la figura, $F$ y $E$ están sobre el segmento $AC$, $BF\\cong ED$, $AE\\cong CF$ y $\\angle 1\\cong\\angle 2$. ¿Qué se puede afirmar con certeza?",
+        "difficulty": 1150,
+        "topic": "Geometría",
+        "subtopic": "congruencia y semejanza",
+        "options": [
+            "$\\angle 3\\cong\\angle 4$",
+            "$\\angle 1\\cong\\angle 5$",
+            "$\\angle 4\\cong\\angle 2$",
+            "$\\angle 3\\cong\\angle 5$"
+        ],
+        "correct_option": "$\\angle 3\\cong\\angle 4$",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_13_01.webp"
+    },
+    {
+        "id": "S11-8bdc52721e",
+        "content": "Si en un hexágono regular se trazan las tres diagonales que pasan por su centro, ¿cuántos triángulos equiláteros quedan formados?",
+        "difficulty": 850,
+        "topic": "Geometría",
+        "subtopic": "polígonos y pirámides",
+        "options": [
+            "6",
+            "3",
+            "4",
+            "12"
+        ],
+        "correct_option": "6",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-cd4943e41a",
+        "content": "¿Cuánto mide cada uno de los ángulos internos de un octágono regular?",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "subtopic": "polígonos y pirámides",
+        "options": [
+            "135°",
+            "120°",
+            "108°",
+            "145°"
+        ],
+        "correct_option": "135°",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-11a37777a2",
+        "content": "Un octaedro regular se puede armar pegando, por sus bases, dos pirámides iguales. ¿Qué forma tiene la base de cada pirámide y qué forma tienen sus caras laterales?",
+        "difficulty": 950,
+        "topic": "Geometría",
+        "subtopic": "polígonos y pirámides",
+        "options": [
+            "Base cuadrada y caras de triángulos equiláteros",
+            "Base triangular y caras de triángulos isósceles",
+            "Base cuadrada y caras de triángulos rectángulos",
+            "Base triangular y caras de triángulos rectángulos"
+        ],
+        "correct_option": "Base cuadrada y caras de triángulos equiláteros",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-dde9b65deb",
+        "content": "El triángulo $ABC$ de la figura es equilátero, $A=(-2,0)$, $B$ está sobre el eje $x$ y $C$ sobre el eje $y$. ¿Cuáles son las coordenadas de $C$?",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "subtopic": "coordenadas cartesianas",
+        "options": [
+            "$(0,\\,2\\sqrt{3})$",
+            "$(0,\\,2)$",
+            "$(0,\\,\\sqrt{3})$",
+            "$(2\\sqrt{3},\\,0)$"
+        ],
+        "correct_option": "$(0,\\,2\\sqrt{3})$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_13_02.webp"
+    },
+    {
+        "id": "S11-fd4ed8da7c",
+        "content": "Un cono de volumen $C$, un cilindro de volumen $D$ y una esfera de volumen $E$ tienen el mismo radio $r$, y la altura del cono y la del cilindro es igual al diámetro de la esfera, como en la figura. ¿Qué igualdad es correcta?",
+        "difficulty": 1100,
+        "topic": "Geometría",
+        "subtopic": "sólidos y sus medidas",
+        "options": [
+            "$C+E=D$",
+            "$C+D=E$",
+            "$2C=D$",
+            "$D=2E$"
+        ],
+        "correct_option": "$C+E=D$",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_13_03.webp"
+    },
+    {
+        "id": "S11-91bdc8f4c0",
+        "content": "Los puntos $P$, $Q$, $R$ y $S$ de la figura se trasladan 3 unidades a la izquierda y 2 unidades hacia abajo. ¿Cuáles son las coordenadas de los puntos nuevos, en el mismo orden?",
+        "difficulty": 950,
+        "topic": "Geometría",
+        "subtopic": "transformaciones en el plano",
+        "options": [
+            "$(-2,\\,0)$; $(0,\\,2)$; $(2,\\,-1)$; $(-1,\\,-3)$",
+            "$(4,\\,0)$; $(6,\\,2)$; $(8,\\,-1)$; $(5,\\,-3)$",
+            "$(-1,\\,-1)$; $(1,\\,1)$; $(3,\\,-2)$; $(0,\\,-4)$",
+            "$(-2,\\,4)$; $(0,\\,6)$; $(2,\\,3)$; $(-1,\\,1)$"
+        ],
+        "correct_option": "$(-2,\\,0)$; $(0,\\,2)$; $(2,\\,-1)$; $(-1,\\,-3)$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_13_04.webp"
+    },
+    {
+        "id": "S11-960f83c3bc",
+        "content": "El cuadrado de la figura se refleja respecto a la recta $y=1$ y después se traslada 2 unidades a la izquierda. ¿Cuál de estos puntos es un vértice de la figura obtenida?",
+        "difficulty": 1050,
+        "topic": "Geometría",
+        "subtopic": "transformaciones en el plano",
+        "options": [
+            "$(0,\\,-5)$",
+            "$(2,\\,-5)$",
+            "$(-1,\\,4)$",
+            "$(4,\\,-1)$"
+        ],
+        "correct_option": "$(0,\\,-5)$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_13_05.webp"
     }
 ]

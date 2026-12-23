@@ -1,0 +1,232 @@
+{
+    "items": [
+        {
+            "grade": 11,
+            "topic": "Estadística",
+            "subtopic": "representación de datos en tablas y gráficas",
+            "generico": true,
+            "competencia": "interpretacion",
+            "contexto": "comunitario",
+            "difficulty": 900,
+            "content": "La tabla muestra la frecuencia acumulada del desempeño de los 40 estudiantes de un curso en un examen, ordenado de menor a mayor. ¿Qué afirmación es correcta?",
+            "options": [
+                "12 estudiantes tuvieron un desempeño aceptable.",
+                "La mayoría de los estudiantes tuvo un desempeño sobresaliente o excelente.",
+                "28 estudiantes tuvieron un desempeño aceptable o mejor.",
+                "Más de la cuarta parte de los estudiantes tuvo un desempeño sobresaliente."
+            ],
+            "correct_option": "12 estudiantes tuvieron un desempeño aceptable.",
+            "fuente": "Adaptada de un simulacro local de matemáticas, con datos y redacción cambiados",
+            "image": "estadistica_13_01.png"
+        },
+        {
+            "grade": 11,
+            "topic": "Estadística",
+            "subtopic": "representación de datos en tablas y gráficas",
+            "generico": true,
+            "competencia": "argumentacion",
+            "contexto": "laboral",
+            "difficulty": 950,
+            "content": "Una empresa preguntó a cada uno de sus 50 empleados cuántos hijos tiene. La tabla muestra los resultados. ¿Cuál de estos datos NO se puede calcular con la tabla?",
+            "options": [
+                "El número de empleados que tienen exactamente 2 hijos.",
+                "El porcentaje de empleados que tienen hijos.",
+                "El número de empleados que tienen 3 hijos o más.",
+                "El porcentaje de empleados que tienen más de 4 hijos."
+            ],
+            "correct_option": "El número de empleados que tienen exactamente 2 hijos.",
+            "fuente": "Adaptada de un simulacro local de matemáticas, con datos y redacción cambiados",
+            "image": "estadistica_13_02.png"
+        },
+        {
+            "grade": 11,
+            "topic": "Estadística",
+            "subtopic": "representación de datos en tablas y gráficas",
+            "generico": true,
+            "competencia": "formulacion",
+            "contexto": "laboral",
+            "difficulty": 850,
+            "content": "Una empresa preguntó a cada uno de sus 50 empleados cuántos hijos tiene. La tabla muestra los resultados. ¿Qué porcentaje de los empleados tiene 3 hijos o más?",
+            "options": [
+                "36 %",
+                "28 %",
+                "18 %",
+                "8 %"
+            ],
+            "correct_option": "36 %",
+            "fuente": "Adaptada de un simulacro local de matemáticas, con datos y redacción cambiados",
+            "image": "estadistica_13_02.png"
+        },
+        {
+            "grade": 11,
+            "topic": "Estadística",
+            "subtopic": "representación de datos en tablas y gráficas",
+            "generico": true,
+            "competencia": "formulacion",
+            "contexto": "comunitario",
+            "difficulty": 1000,
+            "content": "En una campaña de donación de sangre participaron 240 personas. La tabla muestra el porcentaje acumulado de donantes según su tipo de sangre. Si la mitad de los donantes del grupo O tiene sangre O−, ¿cuántos donantes tienen sangre O−?",
+            "options": [
+                "54",
+                "108",
+                "66",
+                "120"
+            ],
+            "correct_option": "54",
+            "fuente": "Adaptada de un simulacro local de matemáticas, con datos y redacción cambiados",
+            "image": "estadistica_13_03.png"
+        },
+        {
+            "grade": 11,
+            "topic": "Estadística",
+            "subtopic": "representación de datos en tablas y gráficas",
+            "generico": true,
+            "competencia": "interpretacion",
+            "contexto": "personal",
+            "difficulty": 1050,
+            "content": "Se preguntó a 800 nadadores cuál de cuatro estilos prefiere y se encontró esto. El 45 % del grupo son mujeres. La tercera parte de las mujeres prefiere el estilo libre. 110 hombres prefieren el estilo espalda. El 25 % de los hombres y 40 mujeres prefieren el estilo mariposa. El 30 % de los hombres y la mitad de las mujeres prefieren el estilo pecho. ¿Cuál de las tablas muestra bien esta información?",
+            "options": [
+                "Tabla 3",
+                "Tabla 1",
+                "Tabla 2",
+                "Tabla 4"
+            ],
+            "correct_option": "Tabla 3",
+            "fuente": "Adaptada de un simulacro local de matemáticas, con datos y redacción cambiados",
+            "image": "estadistica_13_04.png"
+        },
+        {
+            "grade": 11,
+            "topic": "Estadística",
+            "subtopic": "promedio y rango",
+            "generico": true,
+            "competencia": "argumentacion",
+            "contexto": "laboral",
+            "difficulty": 1000,
+            "content": "La tabla muestra el precio por barril y los barriles vendidos en marzo de los cinco tipos de crudo de una refinería. Para hallar el dinero que recibió la refinería en marzo, un empleado sigue estos pasos. 1) Halla el precio promedio de un barril: suma los cinco precios y divide entre 5. 2) Suma los barriles vendidos de los cinco tipos. 3) Multiplica los resultados de los pasos 1 y 2. ¿Qué se puede afirmar del procedimiento?",
+            "options": [
+                "Es incorrecto, porque no tiene en cuenta que cada tipo de crudo tiene un precio y unas ventas distintos.",
+                "Es correcto, porque multiplica los barriles vendidos por el precio de cada tipo de crudo.",
+                "Es incorrecto, porque los resultados de los pasos 1 y 2 se deben sumar y no multiplicar.",
+                "Es correcto, porque tiene en cuenta el total de barriles vendidos de cada tipo de crudo."
+            ],
+            "correct_option": "Es incorrecto, porque no tiene en cuenta que cada tipo de crudo tiene un precio y unas ventas distintos.",
+            "fuente": "Adaptada de un simulacro local de matemáticas, con datos y redacción cambiados",
+            "image": "estadistica_13_05.png"
+        },
+        {
+            "grade": 11,
+            "topic": "Estadística",
+            "subtopic": "representación de datos en tablas y gráficas",
+            "generico": true,
+            "competencia": "argumentacion",
+            "contexto": "laboral",
+            "difficulty": 1050,
+            "content": "Una refinería dejará de vender el crudo de tipo 5 y proyecta las ventas de abril con dos escenarios. En el escenario 1, las ventas del tipo 3 aumentan un 10 % y las de los demás tipos no cambian. En el escenario 2, las ventas del tipo 3 no cambian y las de los demás tipos aumentan 30 barriles. En marzo se vendieron 600, 650, 500 y 700 barriles de los tipos 1, 2, 3 y 4. ¿En qué gráfica hay un error y por qué?",
+            "options": [
+                "En la gráfica 1, porque representa un aumento de 10 barriles y no del 10 %.",
+                "En la gráfica 1, porque no representa el aumento de los tipos 1, 2 y 4.",
+                "En la gráfica 2, porque representa un aumento de 30 barriles y no del 30 %.",
+                "En la gráfica 2, porque no representa el aumento del tipo 3."
+            ],
+            "correct_option": "En la gráfica 1, porque representa un aumento de 10 barriles y no del 10 %.",
+            "fuente": "Adaptada de un simulacro local de matemáticas, con datos y redacción cambiados",
+            "image": "estadistica_13_06.png"
+        },
+        {
+            "grade": 11,
+            "topic": "Estadística",
+            "subtopic": "representación de datos en tablas y gráficas",
+            "generico": true,
+            "competencia": "formulacion",
+            "contexto": "personal",
+            "difficulty": 950,
+            "content": "En un colegio, quien asiste a menos del 80 % de las clases de una materia la pierde. La tabla muestra a cuántas clases de cada materia asistió un estudiante. ¿Qué materias pierde por asistencia?",
+            "options": [
+                "Sociales y química",
+                "Únicamente inglés",
+                "Química e inglés",
+                "Únicamente sociales"
+            ],
+            "correct_option": "Sociales y química",
+            "fuente": "Adaptada de un simulacro local de matemáticas, con datos y redacción cambiados",
+            "image": "estadistica_13_07.png"
+        },
+        {
+            "grade": 11,
+            "topic": "Estadística",
+            "subtopic": "promedio y rango",
+            "generico": true,
+            "competencia": "argumentacion",
+            "contexto": "laboral",
+            "difficulty": 1000,
+            "content": "Un cultivo de papa de dos variedades, A y B, produjo 600 bultos en 2019. En 2020 la producción total aumentó un 25 %. La tabla muestra qué porcentaje de la producción de cada año fue de cada variedad. ¿Qué afirmación es verdadera?",
+            "options": [
+                "La producción de la variedad A en 2020 fue igual a la producción total de 2019.",
+                "La producción de la variedad B en 2020 fue mayor que en 2019.",
+                "La producción de la variedad A aumentó 150 bultos de 2019 a 2020.",
+                "La producción de la variedad B disminuyó 10 bultos de 2019 a 2020."
+            ],
+            "correct_option": "La producción de la variedad A en 2020 fue igual a la producción total de 2019.",
+            "fuente": "Adaptada de un simulacro local de matemáticas, con datos y redacción cambiados",
+            "image": "estadistica_13_08.png"
+        },
+        {
+            "grade": 11,
+            "topic": "Estadística",
+            "subtopic": "conjuntos: unión, intersección y contenencia",
+            "generico": true,
+            "competencia": "interpretacion",
+            "contexto": "comunitario",
+            "difficulty": 950,
+            "content": "Un curso planea excursiones a tres páramos. La figura muestra cuántos estudiantes se inscribieron a cada páramo y a cada combinación de páramos. ¿Cuál de las gráficas de barras muestra bien cuántos estudiantes irán a cada páramo?",
+            "options": [
+                "Gráfica 3",
+                "Gráfica 1",
+                "Gráfica 2",
+                "Gráfica 4"
+            ],
+            "correct_option": "Gráfica 3",
+            "fuente": "Adaptada de un simulacro local de matemáticas, con datos y redacción cambiados",
+            "image": "estadistica_13_09.png"
+        },
+        {
+            "grade": 11,
+            "topic": "Estadística",
+            "subtopic": "conjuntos: unión, intersección y contenencia",
+            "generico": true,
+            "competencia": "formulacion",
+            "contexto": "comunitario",
+            "difficulty": 1050,
+            "content": "Un curso planea excursiones a tres páramos. La figura muestra cuántos estudiantes se inscribieron a cada páramo y a cada combinación de páramos. La entrada a cada páramo cuesta 20.000 pesos. Quien va a los tres páramos tiene un descuento del 20 % en cada entrada, y quien va a uno o a dos páramos tiene un descuento del 10 %. ¿Qué expresión da el dinero, en pesos, que se recoge por las entradas al páramo 2?",
+            "options": [
+                "$3\\times 20.000\\times 0{,}8+7\\times 20.000\\times 0{,}9$",
+                "$10\\times 20.000\\times 0{,}9$",
+                "$3\\times 20.000\\times 0{,}2+7\\times 20.000\\times 0{,}1$",
+                "$3\\times 20.000\\times 0{,}9+7\\times 20.000\\times 0{,}8$"
+            ],
+            "correct_option": "$3\\times 20.000\\times 0{,}8+7\\times 20.000\\times 0{,}9$",
+            "fuente": "Adaptada de un simulacro local de matemáticas, con datos y redacción cambiados",
+            "image": "estadistica_13_10.png"
+        },
+        {
+            "grade": 11,
+            "topic": "Estadística",
+            "subtopic": "representación de datos en tablas y gráficas",
+            "generico": true,
+            "competencia": "formulacion",
+            "contexto": "comunitario",
+            "difficulty": 900,
+            "content": "La tabla muestra qué porcentaje de los usuarios de los estratos 1 y 2 de un municipio tiene cada servicio público. ¿Qué expresión da la fracción de usuarios del estrato 2 que no tienen alcantarillado?",
+            "options": [
+                "$1-0{,}35$",
+                "$1-0{,}20$",
+                "$1-\\dfrac{65}{100}$",
+                "$1-0{,}45$"
+            ],
+            "correct_option": "$1-0{,}35$",
+            "fuente": "Adaptada de un simulacro local de matemáticas, con datos y redacción cambiados",
+            "image": "estadistica_13_11.png"
+        }
+    ]
+}

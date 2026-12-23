@@ -1,0 +1,211 @@
+{
+    "items": [
+        {
+            "grade": 11,
+            "topic": "Geometría",
+            "subtopic": "coordenadas cartesianas",
+            "generico": true,
+            "competencia": "formulacion",
+            "contexto": "matematico",
+            "difficulty": 800,
+            "content": "En un plano cartesiano con unidades en centímetros se dibuja un círculo con centro en $(0,0)$. El punto $(9,12)$ está sobre la circunferencia del círculo. ¿Cuál es el área del círculo?",
+            "options": [
+                "$225\\pi\\ \\text{cm}^2$",
+                "$144\\pi\\ \\text{cm}^2$",
+                "$81\\pi\\ \\text{cm}^2$",
+                "$441\\pi\\ \\text{cm}^2$"
+            ],
+            "correct_option": "$225\\pi\\ \\text{cm}^2$",
+            "fuente": "Adaptada de un simulacro local de matemáticas, con datos y redacción cambiados"
+        },
+        {
+            "grade": 11,
+            "topic": "Geometría",
+            "subtopic": "teoremas de Pitágoras y Tales",
+            "generico": false,
+            "competencia": "formulacion",
+            "contexto": "laboral",
+            "difficulty": 850,
+            "content": "Una fábrica de cerámica hace baldosas en forma de rombo como la de la figura. Sus diagonales miden 10 cm y 24 cm. ¿Cuál es el perímetro de una baldosa?",
+            "options": [
+                "52 cm",
+                "26 cm",
+                "68 cm",
+                "34 cm"
+            ],
+            "correct_option": "52 cm",
+            "fuente": "Adaptada de un simulacro local de matemáticas, con datos y redacción cambiados",
+            "image": "geometria_12_01.png"
+        },
+        {
+            "grade": 11,
+            "topic": "Geometría",
+            "subtopic": "congruencia y semejanza",
+            "generico": false,
+            "competencia": "formulacion",
+            "contexto": "comunitario",
+            "difficulty": 850,
+            "content": "A la misma hora de la mañana se midieron las sombras de dos edificios, como muestra la figura. El edificio de 15 m proyecta una sombra de 6 m. ¿Cuánto mide la sombra del edificio de 35 m?",
+            "options": [
+                "14 m",
+                "26 m",
+                "12,5 m",
+                "16 m"
+            ],
+            "correct_option": "14 m",
+            "fuente": "Adaptada de un simulacro local de matemáticas, con datos y redacción cambiados",
+            "image": "geometria_12_02.png"
+        },
+        {
+            "grade": 11,
+            "topic": "Geometría",
+            "subtopic": "sólidos y sus medidas",
+            "generico": true,
+            "competencia": "argumentacion",
+            "contexto": "laboral",
+            "difficulty": 1000,
+            "content": "La figura muestra una lata cilíndrica de diámetro $d$ y altura $a$, y su plantilla: dos círculos y un rectángulo. Para calcular el material de la lata se siguió este procedimiento. Paso 1: $A_c=\\pi\\left(\\dfrac{d}{2}\\right)^2$. Paso 2: $A_r=\\pi\\, d\\, a$. Paso 3: $A_T=A_c+A_r$. Paso 4: $A_T=\\pi\\left(\\dfrac{d}{2}\\right)^2+\\pi\\, d\\, a=\\pi\\, d\\left(\\dfrac{d}{4}+a\\right)$. ¿Qué se puede afirmar del procedimiento?",
+            "options": [
+                "Es incorrecto, porque la plantilla tiene dos círculos y el procedimiento suma el área de uno solo.",
+                "Es correcto, porque suma el área de los círculos con el área del rectángulo.",
+                "Es incorrecto, porque el área de cada círculo es $\\pi d^2$.",
+                "Es correcto, porque el radio de cada círculo es $\\dfrac{d}{2}$."
+            ],
+            "correct_option": "Es incorrecto, porque la plantilla tiene dos círculos y el procedimiento suma el área de uno solo.",
+            "fuente": "Adaptada de un simulacro local de matemáticas, con datos y redacción cambiados",
+            "image": "geometria_12_03.png"
+        },
+        {
+            "grade": 11,
+            "topic": "Geometría",
+            "subtopic": "teoremas de Pitágoras y Tales",
+            "generico": false,
+            "competencia": "formulacion",
+            "contexto": "matematico",
+            "difficulty": 1000,
+            "content": "En el triángulo rectángulo de la figura la hipotenusa mide 2 y el cateto vertical mide $W$. ¿Qué expresión es igual a la tangente del ángulo $\\alpha$?",
+            "options": [
+                "$\\dfrac{\\sqrt{4-W^2}}{W}$",
+                "$\\dfrac{W}{\\sqrt{4-W^2}}$",
+                "$\\dfrac{2}{W}$",
+                "$\\dfrac{\\sqrt{4+W^2}}{W}$"
+            ],
+            "correct_option": "$\\dfrac{\\sqrt{4-W^2}}{W}$",
+            "fuente": "Adaptada de un simulacro local de matemáticas, con datos y redacción cambiados",
+            "image": "geometria_12_04.png"
+        },
+        {
+            "grade": 11,
+            "topic": "Geometría",
+            "subtopic": "figuras planas y sus medidas",
+            "generico": true,
+            "competencia": "formulacion",
+            "contexto": "matematico",
+            "difficulty": 950,
+            "content": "La figura sombreada se obtuvo al recortar un semicírculo de un rectángulo de base $x$ y altura $2x$. El diámetro del semicírculo es el lado de arriba del rectángulo. ¿Cuál es el perímetro de la figura sombreada?",
+            "options": [
+                "$x\\left(5+\\dfrac{\\pi}{2}\\right)$",
+                "$x\\left(6+\\dfrac{\\pi}{2}\\right)$",
+                "$x\\left(5+\\pi\\right)$",
+                "$x\\left(3+\\dfrac{\\pi}{2}\\right)$"
+            ],
+            "correct_option": "$x\\left(5+\\dfrac{\\pi}{2}\\right)$",
+            "fuente": "Adaptada de un simulacro local de matemáticas, con datos y redacción cambiados",
+            "image": "geometria_12_05.png"
+        },
+        {
+            "grade": 11,
+            "topic": "Geometría",
+            "subtopic": "coordenadas cartesianas",
+            "generico": true,
+            "competencia": "argumentacion",
+            "contexto": "matematico",
+            "difficulty": 1050,
+            "content": "Un estudiante dibujó el anillo sombreado de la figura. Los puntos $(x,y)$ de un círculo de radio $r$ con centro en $(0,0)$ cumplen $x^2+y^2\\le r^2$. El estudiante dice que los puntos del anillo cumplen dos condiciones. Condición 1: $x^2+y^2\\ge 1$. Condición 2: $x^2+y^2\\le 3$. Su afirmación es incorrecta. ¿Por qué?",
+            "options": [
+                "En la condición 2 falta elevar al cuadrado el radio del círculo grande.",
+                "En la condición 1 el radio del círculo pequeño debería ser el doble.",
+                "En la condición 2 el radio del círculo grande debería ser la mitad.",
+                "En la condición 1 se usó el diámetro del círculo pequeño y no su radio."
+            ],
+            "correct_option": "En la condición 2 falta elevar al cuadrado el radio del círculo grande.",
+            "fuente": "Adaptada de un simulacro local de matemáticas, con datos y redacción cambiados",
+            "image": "geometria_12_06.png"
+        },
+        {
+            "grade": 11,
+            "topic": "Geometría",
+            "subtopic": "polígonos y pirámides",
+            "generico": false,
+            "competencia": "formulacion",
+            "contexto": "personal",
+            "difficulty": 1000,
+            "content": "Un niño quiere construir una cometa con forma de hexágono regular de lado $a=30$ cm, como el de la Figura 1. El material solo se vende en láminas circulares, así que debe recortar la cometa de un círculo, como en la Figura 2. ¿Cuál es el área del círculo más pequeño del que puede recortar la cometa?",
+            "options": [
+                "$900\\pi\\ \\text{cm}^2$",
+                "$675\\pi\\ \\text{cm}^2$",
+                "$225\\pi\\ \\text{cm}^2$",
+                "$3600\\pi\\ \\text{cm}^2$"
+            ],
+            "correct_option": "$900\\pi\\ \\text{cm}^2$",
+            "fuente": "Adaptada de un simulacro local de matemáticas, con datos y redacción cambiados",
+            "image": "geometria_12_07.png"
+        },
+        {
+            "grade": 11,
+            "topic": "Geometría",
+            "subtopic": "teoremas de Pitágoras y Tales",
+            "generico": false,
+            "competencia": "formulacion",
+            "contexto": "laboral",
+            "difficulty": 1050,
+            "content": "Una ingeniera dibujó el esquema de la figura para estudiar cómo se desplaza una viga. El borde de abajo es un segmento recto. ¿Cuál es la distancia entre los puntos $P$ y $P'$?",
+            "options": [
+                "10 cm",
+                "8,5 cm",
+                "9 cm",
+                "13 cm"
+            ],
+            "correct_option": "10 cm",
+            "fuente": "Adaptada de un simulacro local de matemáticas, con datos y redacción cambiados",
+            "image": "geometria_12_08.png"
+        },
+        {
+            "grade": 11,
+            "topic": "Geometría",
+            "subtopic": "coordenadas cartesianas",
+            "generico": true,
+            "competencia": "formulacion",
+            "contexto": "personal",
+            "difficulty": 900,
+            "content": "Un mapa del tesoro dice: camine 9 metros al norte, luego 3 metros al occidente, luego 3 metros al sur y por último 11 metros al oriente. Al terminar, ¿a qué distancia en línea recta está el buscador de su punto de partida?",
+            "options": [
+                "10 m",
+                "14 m",
+                "12 m",
+                "26 m"
+            ],
+            "correct_option": "10 m",
+            "fuente": "Adaptada de un simulacro local de matemáticas, con datos y redacción cambiados"
+        },
+        {
+            "grade": 11,
+            "topic": "Geometría",
+            "subtopic": "paralelismo y perpendicularidad",
+            "generico": true,
+            "competencia": "interpretacion",
+            "contexto": "matematico",
+            "difficulty": 1100,
+            "content": "Para trazar con regla y compás una recta paralela a la recta $m$ que pase por el punto $P$ se siguen estos pasos. 1) Se marca un punto $Q$ en la recta $m$. 2) Se traza el segmento $QP$. 3) Se traza la circunferencia $j$ con centro en $Q$ y radio $QP$, que corta a $m$ en $R$ y $R'$. 4) Se traza la circunferencia $k$ con centro en $P$ y radio $QP$. 5) Se traza la circunferencia $l$ con centro en $Q$ y radio $RP$, que corta a $k$ en $S$ y $T$. 6) Se traza la recta $n$ que pasa por $P$ y $S$. ¿En cuál de las gráficas la construcción está hecha como dicen los pasos?",
+            "options": [
+                "Gráfica 3",
+                "Gráfica 1",
+                "Gráfica 2",
+                "Gráfica 4"
+            ],
+            "correct_option": "Gráfica 3",
+            "fuente": "Adaptada de un simulacro local de matemáticas, con datos y redacción cambiados",
+            "image": "geometria_12_09.png"
+        }
+    ]
+}
