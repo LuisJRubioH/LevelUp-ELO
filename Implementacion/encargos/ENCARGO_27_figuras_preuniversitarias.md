@@ -30,7 +30,8 @@ geometría, 9 figuras de un tipo nuevo, `plano`: ver la Parte A2) y el **lote 3*
 álgebra y cálculo, 4 figuras, con los agregados de la Parte A3) y el **lote 4** (12 preguntas de
 estadística, 11 figuras, con los agregados de la Parte A4) y el **lote 5** (9 preguntas de álgebra y
 cálculo, 7 figuras, con los agregados de la Parte A5) y el **lote 6** (7 preguntas de álgebra y
-cálculo, 6 figuras, con los agregados de la Parte A6). El planeador agregará los siguientes
+cálculo, 6 figuras, con los agregados de la Parte A6) y el **lote 7** (8 preguntas de geometría,
+5 figuras, sin nada nuevo que programar). El planeador agregará los siguientes
 en esta misma carpeta y te pasará la frase. Haz solo los lotes que existan, en orden. El script del planeador que
 escribió y comprobó cada lote está al lado (`loteN_planeador.py`): es para revisar, no lo corras ni
 lo cambies.
